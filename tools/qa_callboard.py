@@ -30,7 +30,7 @@ class _Party:
     def __init__(self, members):
         self.members, self.bench, self.copper, self.exp = members, [], 0, 0
 
-    def award_experience(self, n):
+    def award_experience(self, n, **_kw):
         self.exp += n
 
     def add_currency(self, n):

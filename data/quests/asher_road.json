@@ -32,6 +32,27 @@
   ],
   "ash_come_and_see": [
    "North Felwood"
+  ],
+  "ash_a_morning_of_it": [
+   "Desolace North"
+  ],
+  "ash_all_eight_chains": [
+   "Desolace North"
+  ],
+  "ash_a_line_on_the_hand": [
+   "South Felwood"
+  ],
+  "ash_he_didnt_know_me": [
+   "South Felwood"
+  ],
+  "ash_chalk_on_the_ice": [
+   "Winterspring South"
+  ],
+  "ash_the_same_door": [
+   "Winterspring South"
+  ],
+  "ash_company_on_the_beach": [
+   "Desolace South"
   ]
  },
  "there": {
@@ -59,6 +80,30 @@
    "ash_company",
    "ash_he_made_a_start",
    "ash_come_and_see"
+  ],
+  "asher_taurajo": [
+   "ash_before_you_go_up",
+   "ash_in_case_you_meet_her"
+  ],
+  "asher_road_north": [
+   "ash_left_handed",
+   "ash_a_morning_of_it",
+   "ash_all_eight_chains"
+  ],
+  "asher_trees": [
+   "ash_a_notch_in_the_horn",
+   "ash_a_line_on_the_hand",
+   "ash_he_didnt_know_me"
+  ],
+  "asher_snow": [
+   "ash_somebody_on_our_side",
+   "ash_chalk_on_the_ice",
+   "ash_the_same_door"
+  ],
+  "asher_porch": [
+   "ash_the_porch",
+   "ash_three_doors",
+   "ash_company_on_the_beach"
   ]
  },
  "quests": [
@@ -151,7 +196,7 @@
       "stamina": 6
      },
      "secondary_stats": {
-      "spell_power": 6
+      "spell_power": 5.7
      },
      "armor_type": "cloth",
      "armor_value": 26,
@@ -184,7 +229,7 @@
       "stamina": 7
      },
      "secondary_stats": {
-      "defense_rating": 3
+      "defense_rating": 3.4
      },
      "weapon_damage_min": 39,
      "weapon_damage_max": 53,
@@ -202,7 +247,7 @@
       "spirit": 3
      },
      "secondary_stats": {
-      "healing_power": 7
+      "healing_power": 7.4
      },
      "stat_template": "spi_healer"
     }
@@ -311,11 +356,11 @@
      "required_level": 27,
      "weapon_type": "wand",
      "primary_stats": {
-      "intellect": 6,
-      "stamina": 6
+      "intellect": 7,
+      "stamina": 7
      },
      "secondary_stats": {
-      "spell_power": 6
+      "spell_power": 6.5
      },
      "weapon_damage_min": 48,
      "weapon_damage_max": 65,
@@ -333,7 +378,7 @@
       "spirit": 4
      },
      "secondary_stats": {
-      "healing_power": 12
+      "healing_power": 11.6
      },
      "stat_template": "spi_healer"
     },
@@ -348,7 +393,7 @@
       "stamina": 13
      },
      "secondary_stats": {
-      "defense_rating": 6
+      "defense_rating": 6.3
      },
      "armor_type": "plate",
      "armor_value": 236,
@@ -487,8 +532,8 @@
      "required_level": 38,
      "primary_stats": {},
      "secondary_stats": {
-      "healing_power": 38,
-      "mp5": 3
+      "healing_power": 38.3,
+      "mp5": 3.3
      },
      "stat_template": "spi_healer"
     },
@@ -502,8 +547,8 @@
       "intellect": 8
      },
      "secondary_stats": {
-      "spell_power": 21,
-      "crit_chance_spell": 6
+      "spell_power": 20.5,
+      "crit_chance_spell": 5.5
      },
      "armor_type": "cloth",
      "armor_value": 56,
@@ -598,12 +643,11 @@
      "rarity": "rare",
      "required_level": 50,
      "primary_stats": {
-      "intellect": 12,
-      "spirit": 12
+      "intellect": 13,
+      "spirit": 13
      },
      "secondary_stats": {
-      "healing_power": 35,
-      "haste": 8
+      "healing_power": 33.4
      },
      "armor_type": "cloth",
      "armor_value": 86,
@@ -620,7 +664,7 @@
       "intellect": 10
      },
      "secondary_stats": {
-      "attack_power": 17
+      "attack_power": 17.3
      },
      "armor_type": "mail",
      "armor_value": 192,
@@ -637,7 +681,7 @@
       "stamina": 12
      },
      "secondary_stats": {
-      "spell_power": 16
+      "spell_power": 15.9
      },
      "stat_template": "int_caster"
     },
@@ -648,12 +692,11 @@
      "rarity": "rare",
      "required_level": 50,
      "primary_stats": {
-      "strength": 9,
-      "stamina": 12
+      "strength": 12,
+      "stamina": 15
      },
      "secondary_stats": {
-      "defense_rating": 11,
-      "dodge_rating": 7
+      "defense_rating": 7.7
      },
      "armor_type": "plate",
      "armor_value": 289,
@@ -806,7 +849,7 @@
       "spirit": 9
      },
      "secondary_stats": {
-      "healing_power": 24
+      "healing_power": 24.0
      },
      "armor_type": "cloth",
      "armor_value": 68,
@@ -823,13 +866,60 @@
       "stamina": 14
      },
      "secondary_stats": {
-      "spell_power": 14
+      "spell_power": 13.5
      },
      "stat_template": "int_caster"
     }
    ],
    "gear_reward_gear_level": 62,
    "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "ash_before_you_go_up",
+   "title": "Before You Go Up",
+   "giver_npc_id": "item:ashq_letter_6",
+   "zone": "eclipsed_taurajo",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "Friend, they're getting a crowd together in Mulgore to take the bluffs back, and I hear that you're going up with it. So am I, if they'll have me. I've come down to help. I've been in Eclipsed Taurajo for two days now, listening to people sharpen things, and I'd very much like to get started. Will you come and find me before you go anywhere near that hill? I'm just inside the east gate. I've got some new armor, and you'll laugh when you see it. There's also something that I ought to tell you about, and I'd sooner do that to your face.",
+   "objectives": [
+    {
+     "type": "deliver",
+     "target": "ashq_letter_6",
+     "count": 1,
+     "label": "Asher's letter, brought to him inside the east gate of Eclipsed Taurajo, in Mulgore"
+    }
+   ],
+   "accept_text": "Eclipsed Taurajo's in Mulgore, through Camp Taurajo in the south of the Barrens. He said that he's just inside the east gate.",
+   "turn_in_text": "Go on, laugh. It's all right, I did. The smith here had a try at the old plate, bless him, and then I found a fellow from Ohio who knew what he was doing. You can always tell when it's one of ours.\n\nSit down, will you? The coffee's better today, because somebody else made it.\n\nSo I've come to help. They've got a map over there, and one of the locals was good enough to explain it to me, twice. They do love a talk. I don't need the map. Point me at that hill, and I'll go through whatever's on it until there isn't any more. I've been looking forward to it all week, if you want to know the truth. Is that a bad thing to say?",
+   "next_quest_id": "ash_in_case_you_meet_her",
+   "reward_exp": 3620,
+   "reward_gold": 14600,
+   "turn_in_npc_id": "asher_taurajo"
+  },
+  {
+   "quest_id": "ash_in_case_you_meet_her",
+   "title": "In Case You Meet Her",
+   "giver_npc_id": "asher_taurajo",
+   "zone": "eclipsed_taurajo",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "You're looking at my face. You can ask me about it, I don't mind. I'd rather that you heard it from me, anyhow. Ask me whatever you like, and then I'll let you get on.",
+   "objectives": [
+    {
+     "type": "dialogue",
+     "topics": [
+      "face",
+      "helping",
+      "folks"
+     ]
+    }
+   ],
+   "accept_text": "Go on, then. I'm not going anywhere.",
+   "turn_in_text": "I feel better for that. Thank you.\n\nThey want me at the bottom of the hill, so that nothing gets round behind you. I told them that I'd sooner be at the top, and they said that they could see that. So that's where I'll be. You'll walk right past me on your way in, so stop when you do.",
+   "next_quest_id": "ash_the_bottom_of_the_hill",
+   "reward_exp": 0,
+   "reward_gold": 14600
   },
   {
    "quest_id": "ash_the_bottom_of_the_hill",
@@ -855,8 +945,657 @@
    "reward_exp": 0,
    "reward_gold": 0,
    "requires_quests": [
-    "ash_come_and_see"
+    "ash_in_case_you_meet_her"
    ]
+  },
+  {
+   "quest_id": "ash_left_handed",
+   "title": "Left-Handed",
+   "giver_npc_id": "item:ashq_letter_7",
+   "zone": "desolace_north",
+   "level_min": 35,
+   "level_max": 37,
+   "description": "Friend, so you've done it too. I heard about it, and I'll admit that I was pleased, because I'd started to think that I was the only one fool enough. I'm in Desolace, on the road below that old fortress in the north. There's a crowd of the Burning Blade here, calling things up as fast as they can talk. You wouldn't believe how much stronger I am. I put one down yesterday with my left hand, just to see if I could. I don't need any help with it. I'd only like to have somebody there to show.",
+   "objectives": [
+    {
+     "type": "deliver",
+     "target": "ashq_letter_7",
+     "count": 1,
+     "label": "Asher's letter, brought to him on the Burning Road, in Desolace North"
+    }
+   ],
+   "accept_text": "He's on the road that comes up through the middle of Desolace North, on the way to Thunder Axe Fortress. It sounds as if you'll hear him.",
+   "turn_in_text": "Watch this, will you? Do you see that boulder? Hold my cup for a second.\n\nThere you are! That used to take me a whole morning, and I'd be no use to anybody the next day. I'm not even breathing hard.\n\nNobody tells you how good it feels, do they? You get to the top of it, and you put it all down, and when you pick it up again it doesn't weigh anything. I've been going round lifting things. I must look like a fool, and I don't care.\n\nThere's a crowd of them up the road. I thought that we'd make a morning of it.",
+   "next_quest_id": "ash_a_morning_of_it",
+   "reward_exp": 2120,
+   "reward_gold": 8350,
+   "turn_in_npc_id": "asher_road_north",
+   "prestige": 1
+  },
+  {
+   "quest_id": "ash_a_morning_of_it",
+   "title": "A Morning of It",
+   "giver_npc_id": "asher_road_north",
+   "zone": "desolace_north",
+   "level_min": 35,
+   "level_max": 37,
+   "description": "I've been timing myself. I know that I shouldn't. There's a bunch of them out on the ground below the fortress, some with big swords and some who do the calling, and yesterday I got through one lot of them in the time that it takes to boil a pot. I believe that I could get it down to an egg. You take that side and I'll take this one, and I'll try to leave you a few.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Burning Blade Reaver",
+     "count": 7,
+     "zone": "desolace_north"
+    },
+    {
+     "type": "kill",
+     "target": "Burning Blade Summoner",
+     "count": 6,
+     "zone": "desolace_north"
+    }
+   ],
+   "accept_text": "Are you ready? I've already started counting.",
+   "turn_in_text": "Look at that, it's still boiling. You're quick, you know. I'm quicker, but you're quick.\n\nI remember when one of those would've kept me awake at night. I'd lie there and think about what I ought to have done differently. Now I lie there and I think about tomorrow.",
+   "next_quest_id": "ash_all_eight_chains",
+   "reward_exp": 2120,
+   "reward_gold": 8350,
+   "prestige": 1
+  },
+  {
+   "quest_id": "ash_all_eight_chains",
+   "title": "All Eight Chains",
+   "giver_npc_id": "asher_road_north",
+   "zone": "desolace_north",
+   "level_min": 37,
+   "level_max": 39,
+   "description": "They've got one in front of the fortress that they're proud of. His name's Karnuth, and he's got a notch out of his left horn where somebody had a go at him once, and they've got eight chains on him because seven didn't hold. I haven't met one yet, this time round, that I had to hit twice. I've got hopes for this one.",
+   "objectives": [
+    {
+     "type": "fight",
+     "target": "ash_the_chains",
+     "count": 1,
+     "label": "Go up to the gate of Thunder Axe Fortress with Asher, and meet Karnuth"
+    }
+   ],
+   "accept_text": "If he goes down in one then I'm going to be disappointed.",
+   "turn_in_text": "I had to hit him three times! Did you see that? He got a hand on me and everything.\n\nI could do this every day. I believe that I will. There's no top to it, is there? You just keep on getting better, and one day there won't be one of them anywhere who can stand up in front of you, and then it's finished. That's what I'm going to do. I'm going to finish it.\n\nThanks for coming to watch. It isn't the same with nobody there.",
+   "next_quest_id": null,
+   "reward_exp": 2240,
+   "reward_gold": 8850,
+   "prestige": 1,
+   "unique_item_defs": [
+    {
+     "name": "Ninth Chain",
+     "slot": "waist",
+     "item_level": 41,
+     "rarity": "rare",
+     "required_level": 38,
+     "primary_stats": {
+      "strength": 10,
+      "stamina": 12
+     },
+     "secondary_stats": {
+      "defense_rating": 6.0
+     },
+     "armor_type": "plate",
+     "armor_value": 223,
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Egg-Timer Loop",
+     "slot": "ring",
+     "item_level": 41,
+     "rarity": "rare",
+     "required_level": 38,
+     "primary_stats": {
+      "strength": 10,
+      "agility": 10
+     },
+     "secondary_stats": {},
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "Cup You Were Holding",
+     "slot": "off_hand",
+     "item_level": 41,
+     "rarity": "rare",
+     "required_level": 38,
+     "primary_stats": {
+      "intellect": 8,
+      "spirit": 8
+     },
+     "secondary_stats": {
+      "healing_power": 21.9
+     },
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Wraps for Lifting Boulders",
+     "slot": "wrist",
+     "item_level": 41,
+     "rarity": "rare",
+     "required_level": 38,
+     "primary_stats": {
+      "intellect": 10,
+      "stamina": 10
+     },
+     "secondary_stats": {
+      "spell_power": 10.1
+     },
+     "armor_type": "cloth",
+     "armor_value": 46,
+     "stat_template": "int_caster"
+    }
+   ],
+   "gear_reward_gear_level": 41,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "ash_a_notch_in_the_horn",
+   "title": "A Notch in the Horn",
+   "giver_npc_id": "item:ashq_letter_8",
+   "zone": "south_felwood",
+   "level_min": 51,
+   "level_max": 53,
+   "description": "Friend, this is going to sound strange, so I'd sooner say it to you than to anybody else. I'm in the south of Felwood, out past the sanctuary. One of those things came out of the trees last night, and it had a notch out of its left horn. I've killed that one. You were there with me. I stood and I looked at it for so long that it nearly got me. Will you come and tell me if I'm seeing things?",
+   "objectives": [
+    {
+     "type": "deliver",
+     "target": "ashq_letter_8",
+     "count": 1,
+     "label": "Asher's letter, brought to him in the middle of South Felwood, west of the Emerald Sanctuary"
+    }
+   ],
+   "accept_text": "Emerald Sanctuary's in the middle of South Felwood. He's in the open ground to the west of it.",
+   "turn_in_text": "It's good to see you. There's coffee, it's just there.\n\nI've been drawing them. I'm no hand at it, but have a look. This is the one with the short arm, and I put him down in Ashenvale. This one laughs. That's Karnuth, with the horn. I've seen all of these dead, and they're walking about up there by the border as if nothing had ever happened to them, and they looked at me as if they'd never seen me before in their lives.\n\nI thought that I was getting somewhere.",
+   "next_quest_id": "ash_a_line_on_the_hand",
+   "reward_exp": 3080,
+   "reward_gold": 12350,
+   "turn_in_npc_id": "asher_trees",
+   "prestige": 4
+  },
+  {
+   "quest_id": "ash_a_line_on_the_hand",
+   "title": "A Line on the Hand",
+   "giver_npc_id": "asher_trees",
+   "zone": "south_felwood",
+   "level_min": 51,
+   "level_max": 53,
+   "description": "I'd like to try something, and it's not very nice. We'll go up to the Fel Line, in the north of here, and when they go down I'll put a cut across the left hand, in the same place on every one of them. Then I'll wait, and I'll see what comes back with a line on it. You needn't watch that part. You do the first bit, and I'll do the cutting.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Felguard Sentry",
+     "count": 7,
+     "zone": "south_felwood"
+    },
+    {
+     "type": "kill",
+     "target": "Border Felhound",
+     "count": 6,
+     "zone": "south_felwood"
+    }
+   ],
+   "accept_text": "I've sharpened it. It'll be quick.",
+   "turn_in_text": "That's all of them, and they've all got a line.\n\nI sat up with the ones from Tuesday. They go, did you know that? It takes a few hours. There isn't even a mark on the grass after. I've buried a few things in my life, and I never had one get up and leave before.\n\nThere's something big moving about up there now. I don't need to look at his horn. I know his walk.",
+   "next_quest_id": "ash_he_didnt_know_me",
+   "reward_exp": 3080,
+   "reward_gold": 12350,
+   "prestige": 4
+  },
+  {
+   "quest_id": "ash_he_didnt_know_me",
+   "title": "He Didn't Know Me",
+   "giver_npc_id": "asher_trees",
+   "zone": "south_felwood",
+   "level_min": 53,
+   "level_max": 55,
+   "description": "He's got no chains on this time. I don't know who called him, and I don't suppose that he does either. I'd like to talk to him first, if he'll let me. I want to ask him if he remembers it. If he does then I've got some other questions. If he doesn't, well, then we'll do what we did the last time.",
+   "objectives": [
+    {
+     "type": "fight",
+     "target": "ash_the_same_one",
+     "count": 1,
+     "label": "Find Karnuth on the Fel Line, with Asher"
+    }
+   ],
+   "accept_text": "I'll do the talking. It won't take very long.",
+   "turn_in_text": "I said his name to him, and I told him where we'd met, and he only looked at me.\n\nSo I've killed him twice now, and he'll be up again in the spring. What's it for? I don't mean that it isn't worth doing. If he'd come down on a farm then somebody would've been hurt. I just always thought that there'd be fewer of them.\n\nDon't mind me, I'm tired. No, I'm not. That's the trouble. I'm never tired any more.",
+   "next_quest_id": null,
+   "reward_exp": 3200,
+   "reward_gold": 12850,
+   "prestige": 4,
+   "unique_item_defs": [
+    {
+     "name": "Hood of the Second Look",
+     "slot": "head",
+     "item_level": 57,
+     "rarity": "rare",
+     "required_level": 54,
+     "primary_stats": {
+      "agility": 13,
+      "intellect": 13
+     },
+     "secondary_stats": {
+      "attack_power": 22.8
+     },
+     "armor_type": "leather",
+     "armor_value": 158,
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "Pencil Worn to a Stub",
+     "slot": "ranged",
+     "item_level": 57,
+     "rarity": "rare",
+     "required_level": 54,
+     "weapon_type": "wand",
+     "primary_stats": {
+      "intellect": 12,
+      "stamina": 12
+     },
+     "secondary_stats": {
+      "spell_power": 12.4
+     },
+     "weapon_damage_min": 84,
+     "weapon_damage_max": 114,
+     "attack_speed": 1.9,
+     "stat_template": "int_caster"
+    },
+    {
+     "name": "Notched-Horn Pauldrons",
+     "slot": "shoulder",
+     "item_level": 57,
+     "rarity": "rare",
+     "required_level": 54,
+     "primary_stats": {
+      "strength": 16,
+      "stamina": 20
+     },
+     "secondary_stats": {
+      "defense_rating": 10.1
+     },
+     "armor_type": "plate",
+     "armor_value": 379,
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Drawing Under a Stone",
+     "slot": "off_hand",
+     "item_level": 57,
+     "rarity": "rare",
+     "required_level": 54,
+     "primary_stats": {
+      "intellect": 11,
+      "spirit": 11
+     },
+     "secondary_stats": {
+      "healing_power": 30.4
+     },
+     "stat_template": "spi_healer"
+    }
+   ],
+   "gear_reward_gear_level": 57,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "ash_somebody_on_our_side",
+   "title": "Somebody on Our Side",
+   "giver_npc_id": "item:ashq_letter_9",
+   "zone": "winterspring_south",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "Friend, I kept on asking how you stop them, and I ought to have asked who lets them in. They can't open a door from their side of it. There's always somebody on ours. I've been looking into that, and I've found a few. I'm in the south of Winterspring, by the top of the Darkwhisper, and there's a man in there who's opened the same door four times because he liked the light. Come when you can. I've made a start.",
+   "objectives": [
+    {
+     "type": "deliver",
+     "target": "ashq_letter_9",
+     "count": 1,
+     "label": "Asher's letter, brought to him above the Darkwhisper Approach, in Winterspring South"
+    }
+   ],
+   "accept_text": "The Darkwhisper Approach is in the south-east of Winterspring South, and he's on the high ground to the west of it.",
+   "turn_in_text": "You made good time. There's a pot there, if you'd like some. I've gone off it.\n\nThere were nine of them camped here on Monday, chalking on the ice. They weren't demons, they were only people. There was an old woman, and a fellow with a lute. I asked them to stop. I asked them twice, and then she picked up the chalk again.\n\nSo you won't have any bother on this side. I put them all together under the snow over there, and I said a few words, because somebody ought to.",
+   "next_quest_id": "ash_chalk_on_the_ice",
+   "reward_exp": 3620,
+   "reward_gold": 14600,
+   "turn_in_npc_id": "asher_snow",
+   "prestige": 7
+  },
+  {
+   "quest_id": "ash_chalk_on_the_ice",
+   "title": "Chalk on the Ice",
+   "giver_npc_id": "asher_snow",
+   "zone": "winterspring_south",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "They've left circles all the way down the Approach, and there's one of those things sitting by each of them like a dog by a door. I'd like to go down and rub them out, one at a time, from the top. It's only chalk. You'd think that it'd take more than that, wouldn't you? It's a stick of chalk, and somebody with nothing better to do, and then there's a farm that isn't there any more.",
+   "objectives": [
+    {
+     "type": "steps",
+     "zone": "winterspring_south",
+     "label": "Rub out the three circles on the Darkwhisper Approach with Asher, from the top to the bottom",
+     "spots": [
+      {
+       "x": 118,
+       "y": 128,
+       "r": 3,
+       "text": "It's a neat circle, with a candle stub at each corner. Asher puts his boot across it, twice, and the thing that was sitting beside it puts its head up and looks lost."
+      },
+      {
+       "x": 126,
+       "y": 136,
+       "r": 3,
+       "text": "This one's been done by somebody who was learning. It's been rubbed out and started again, and there's a small tidy note beside it that says WELL DONE. Asher rubs out the note as well."
+      },
+      {
+       "x": 120,
+       "y": 143,
+       "r": 3,
+       "text": "The last one's still warm, and the ice has gone soft underneath it. It takes him a while. \"There,\" he says. \"Nothing to it.\""
+      }
+     ]
+    },
+    {
+     "type": "kill",
+     "target": "Darkwhisper Felguard",
+     "count": 6,
+     "zone": "winterspring_south"
+    },
+    {
+     "type": "kill",
+     "target": "Darkwhisper Imp",
+     "count": 6,
+     "zone": "winterspring_south"
+    }
+   ],
+   "accept_text": "Mind that you don't step in the middle of one.",
+   "turn_in_text": "That's the last of the chalk. It's all over my gloves.\n\nI keep on thinking about it. I've spent all this time on the ones that come through, and I never gave a thought to the ones who hold the door for them. They all look so ordinary. That one had a lute.",
+   "next_quest_id": "ash_the_same_door",
+   "reward_exp": 3620,
+   "reward_gold": 14600,
+   "prestige": 7
+  },
+  {
+   "quest_id": "ash_the_same_door",
+   "title": "The Same Door",
+   "giver_npc_id": "asher_snow",
+   "zone": "winterspring_south",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "His name's Ostren Vale. He's opened it four times. He doesn't want anything from them, and he's never asked them for anything, he only likes to look at it. I had a talk with him on Tuesday. He was very pleasant. I told him what comes out of it, and where it goes, and he said that he was sorry to hear it, and then he asked me if I'd ever seen the color that it goes at the edges.",
+   "objectives": [
+    {
+     "type": "fight",
+     "target": "ash_the_light",
+     "count": 1,
+     "label": "Go down to the mouth of Darkwhisper Gorge with Asher, for Ostren Vale"
+    }
+   ],
+   "accept_text": "I've had my talk with him. I don't have anything else to say.",
+   "turn_in_text": "There, that's one door that'll stay shut.\n\nHe wasn't even sorry, did you notice? He looked at me as if I'd broken his fishing pole. They aren't wicked, most of them. They were never taught any better, and I don't believe that you can teach them. You can tell a man that he's going to burn his own house down, and he'll tell you that he likes the light.\n\nWell, it's late. You should get some sleep. I'm going to sit here for a while. I've got something that I want to think about.",
+   "next_quest_id": null,
+   "reward_exp": 3620,
+   "reward_gold": 14600,
+   "prestige": 7,
+   "unique_item_defs": [
+    {
+     "name": "Chalk-Dusted Gloves",
+     "slot": "hands",
+     "item_level": 66,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "intellect": 21,
+      "stamina": 21
+     },
+     "secondary_stats": {
+      "spell_power": 16.2
+     },
+     "armor_type": "cloth",
+     "armor_value": 96,
+     "stat_template": "int_caster"
+    },
+    {
+     "name": "Folding Chair Leg",
+     "slot": "main_hand",
+     "item_level": 66,
+     "rarity": "rare",
+     "required_level": 60,
+     "weapon_type": "mace_1h",
+     "primary_stats": {
+      "strength": 25,
+      "stamina": 30
+     },
+     "secondary_stats": {
+      "defense_rating": 11.7
+     },
+     "weapon_damage_min": 144,
+     "weapon_damage_max": 195,
+     "attack_speed": 2.6,
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "The Color at the Edges",
+     "slot": "neck",
+     "item_level": 66,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "intellect": 15,
+      "spirit": 15
+     },
+     "secondary_stats": {
+      "healing_power": 25.6
+     },
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Boots From the Far Side of the Fire",
+     "slot": "feet",
+     "item_level": 66,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "strength": 24,
+      "agility": 24
+     },
+     "secondary_stats": {},
+     "armor_type": "leather",
+     "armor_value": 193,
+     "stat_template": "agi_physical"
+    }
+   ],
+   "gear_reward_gear_level": 66,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "ash_the_porch",
+   "title": "The Porch",
+   "giver_npc_id": "item:ashq_letter_10",
+   "zone": "desolace_south",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "I've built it. It faces west, as I said that it would. It's on the Grey Strand, on the coast in the south of Desolace, where nobody comes. I've stopped hunting them. It doesn't do anything. You can kill every one of them twice a year until you're old, and they'll be back again by supper. It was never them. There's something wrong with the place itself, and it'll have to be put right from the bottom up. I'd like you to do something for me.",
+   "objectives": [
+    {
+     "type": "deliver",
+     "target": "ashq_letter_10",
+     "count": 1,
+     "label": "Asher's letter, brought to him on the Grey Strand, in Desolace South"
+    }
+   ],
+   "accept_text": "The Grey Strand's the whole west coast of Desolace South. He's near the bottom end of it.",
+   "turn_in_text": "You found it. There's a chair.\n\nI don't keep coffee now. It turned out that I didn't need it.\n\nThe one with the notch in his horn was on the road when I came down here. I killed him again, and I didn't feel anything about it, one way or the other. It used to feel so good. So I put the hammer down, and I sat here, and I listened, and I believe that I've understood what's the matter with this place. Nobody's looking after it. It's got a hundred different names to pray to, and nobody's got a hand on the wheel.",
+   "next_quest_id": "ash_three_doors",
+   "reward_exp": 3620,
+   "reward_gold": 14600,
+   "turn_in_npc_id": "asher_porch",
+   "prestige": 10
+  },
+  {
+   "quest_id": "ash_three_doors",
+   "title": "Three Doors",
+   "giver_npc_id": "asher_porch",
+   "zone": "desolace_south",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "I want to be certain about it, so I'd like you to check my work. There's the moonwell in Ashenvale, in the west. There's that altar in the Hinterlands, where we were. There's the chapel at Light's Hope. People go to all three of them, and they ask for things. I went to each one, and I asked what they mean to do about all this, and nobody told me. So I want you to go. Stand there and ask, and listen for as long as you like. Then come back and tell me exactly what you heard.",
+   "objectives": [
+    {
+     "type": "steps",
+     "zone": "ashenvale_west",
+     "label": "Ask at the moonwell in Ashenvale West",
+     "spots": [
+      {
+       "x": 110,
+       "y": 92,
+       "r": 4,
+       "text": "You ask the water. It's very clear and very quiet, and you can see your own face in it, and a few leaves going round."
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "zone": "hinterlands_east",
+     "label": "Ask at the Altar of Zul in Hinterlands East",
+     "spots": [
+      {
+       "x": 46,
+       "y": 122,
+       "r": 4,
+       "text": "The bowl's still in pieces, and somebody's put flowers on it. You ask, and the wind gets up a little, and then it drops."
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "zone": "lights_hope_chapel",
+     "label": "Ask at Light's Hope Chapel",
+     "spots": [
+      {
+       "x": 47,
+       "y": 40,
+       "r": 4,
+       "text": "There are candles lit, and somebody's singing under their breath. It's warm in here. You ask, and an old soldier looks round at you, and he moves up along the bench to make some room, and that's all that happens."
+      }
+     ]
+    }
+   ],
+   "accept_text": "Take as long as you need. I'll be here.",
+   "turn_in_text": "So it was some leaves, and some flowers, and a man who moved up on a bench.\n\nNo, you did it right. It's what I expected. They've had all this time, and that's what they've got to show for it.\n\nThen it'll have to be me. I don't mind. I've done harder things.",
+   "next_quest_id": "ash_company_on_the_beach",
+   "reward_exp": 3620,
+   "reward_gold": 14600,
+   "prestige": 10
+  },
+  {
+   "quest_id": "ash_company_on_the_beach",
+   "title": "Company on the Beach",
+   "giver_npc_id": "asher_porch",
+   "zone": "desolace_south",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "There's something coming along the beach. I heard it an hour ago. You can see to it, if you'd like to. I'll come down with you. It doesn't make any difference to me.",
+   "objectives": [
+    {
+     "type": "fight",
+     "target": "ash_the_strand",
+     "count": 1,
+     "label": "Go down to the water with Asher"
+    }
+   ],
+   "accept_text": "Mind the third step. I've left it loose, because it's supposed to creak.",
+   "turn_in_text": "Thank you for coming.\n\nI'm going away for a while. I'm going to build something, and it'll be better than this. I've got all of it in my head, every board of it, and I know just how it goes, because I had it right once before.\n\nI'll write to you when it's finished. You'll be very welcome there. You can leave the chair where it is.",
+   "next_quest_id": null,
+   "reward_exp": 3620,
+   "reward_gold": 14600,
+   "prestige": 10,
+   "unique_item_defs": [
+    {
+     "name": "Third-Step Greaves",
+     "slot": "legs",
+     "item_level": 69,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "strength": 32,
+      "stamina": 41
+     },
+     "secondary_stats": {
+      "defense_rating": 25
+     },
+     "armor_type": "plate",
+     "armor_value": 798,
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Cloak From the Back of the Chair",
+     "slot": "back",
+     "item_level": 69,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "strength": 25,
+      "agility": 25
+     },
+     "secondary_stats": {},
+     "armor_type": "cloth",
+     "armor_value": 102,
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "West-Facing Lantern",
+     "slot": "off_hand",
+     "item_level": 69,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "intellect": 14,
+      "spirit": 14
+     },
+     "secondary_stats": {
+      "healing_power": 36.8
+     },
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Hammer He Put Down",
+     "slot": "two_hand",
+     "item_level": 69,
+     "rarity": "rare",
+     "required_level": 60,
+     "weapon_type": "mace_2h",
+     "primary_stats": {
+      "strength": 60,
+      "stamina": 78
+     },
+     "secondary_stats": {
+      "defense_rating": 46
+     },
+     "weapon_damage_min": 230,
+     "weapon_damage_max": 311,
+     "attack_speed": 3.6,
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Ring Left on the Rail",
+     "slot": "ring",
+     "item_level": 69,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "intellect": 20,
+      "stamina": 20
+     },
+     "secondary_stats": {
+      "spell_power": 25
+     },
+     "stat_template": "int_caster"
+    }
+   ],
+   "gear_reward_gear_level": 69,
+   "gear_reward_rarity": "rare"
   }
  ]
 }

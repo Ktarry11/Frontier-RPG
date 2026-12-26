@@ -9,12 +9,16 @@
       "required_level": 44,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 21
+        "stamina": 18
       },
       "armor_value": 479,
       "block_value": 55,
       "stat_template": "str_physical",
-      "item_id": "slk_shield_with_lodgers"
+      "item_id": "slk_shield_with_lodgers",
+      "secondary_stats": {
+        "dodge_rating": 7,
+        "parry_rating": 6
+      }
     },
     {
       "name": "Anchor-Chain Belt",

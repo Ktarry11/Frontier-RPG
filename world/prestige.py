@@ -24,7 +24,7 @@ LEVEL, KILL_CAP, BEHIND = 60, 0.4, 3
 QUEST = "pr_look_down"
 #: quest files that a prestige leaves alone, besides Mulgore's story: friendships, dailies, trades, the town, and what teaches this
 KEEPS_FILES = ("mulgore_", "callboard", "caverns_dailies", "sea_dailies", "recruit_quests", "profession_quests", "specialisations", "town_intro", "harvest_finds",
-               "prestige", "climb_")
+               "prestige", "climb_", "asher_road")
 _KEPT = None
 
 
@@ -53,7 +53,22 @@ def kept_quests():
     return _KEPT
 
 
+def by_letter(quest):
+    """A quest that a letter started and that's been done. Kyle, 26 Dec 2026: "with prestige I don't think we need the quest start mail to be delivered.
+    Not the original ones. But we can have prestige unique ones." So it stays done, its letter doesn't come again, and whatever came after it opens again
+    with the person who gives it."""
+    from world.quest import QuestStatus
+    return quest.status == QuestStatus.COMPLETED and str(quest.giver_npc_id or "").startswith("item:") and quest.quest_id in {r["quest_id"] for r in _letters()}
+
+
+def _letters():
+    from world.quest_mail import rows
+    return rows()
+
+
 def keeps(quest):
+    if by_letter(quest):
+        return True
     from world.quest_manager import PRESTIGE_KEEPS_ZONES
     slug = {z.lower().replace("'", "").replace(" ", "_") for z in PRESTIGE_KEEPS_ZONES}
     return str(quest.zone or "").lower().replace("'", "").replace(" ", "_") in slug or quest.quest_id in kept_quests() or bool(getattr(quest, "daily", False))
@@ -124,7 +139,7 @@ def from_chest(character):
             character.inventory.remove(item)                        # not in a companion's own pack, where nobody'd look for it: it's in the chest
             item._chest_keep = True
             continue
-        elif len(character.inventory) > character.inventory_capacity():
+        elif len(character.inventory) > character.inventory_capacity:
             character.inventory.remove(item)                        # no room: it'll keep till the next level
             continue
         box.remove(item)
@@ -146,9 +161,14 @@ def _something_to_wear(character):
     """White clothes and a weapon, in the places that are empty now."""
     from entities.starting_gear import grant_starting_gear
     kept = {s: i for s, i in character.equipment.slots.items() if i is not None}
+    had = list(character.inventory)
     grant_starting_gear(character)
+    white = {i.name for s, i in character.equipment.slots.items() if i is not None and kept.get(s) is not i}
+    white |= {getattr(i, "name", None) for i in character.inventory if not any(i is h for h in had)}
     for s, i in kept.items():
         character.equipment.slots[s] = i
+    # last time's white clothes don't pile up in the bag (found by the climber monkey: forty pairs of Worn Boots by the eleventh)
+    character.inventory = [i for i in had if not (getattr(i, "name", None) in white and getattr(i, "rarity", None) == "common" and _needs(i) <= 1)]
 
 
 # ------------------------------------------------------------------------------------------------ doing it
@@ -195,13 +215,17 @@ def prestige(sm, character, start_id=None):
     reset_quests(character)
     from world import asher
     asher.sync(party, "")                                            # his quests have gone, so he has
+    from world.recruit_manager import get_recruit_manager
+    get_recruit_manager().recruited_ids.discard("asher")             # and he's outside that cave again
+    get_recruit_manager().dismissed_characters.pop("asher", None)
     from world import challenges
     challenges.begin(party)                                          # last climb's are over, and it's level 1: pick again
     _all_of_us(party)
     _home_they_go(party)
     box = getattr(party, "mail", None)
-    if box is not None:                                              # letters that start quests can come again, all but this one
-        box.sent_starters = {s for s in box.sent_starters if s == "prestige_invite"}
+    if box is not None:                                              # a letter that you never followed up can come again, and the rest never do
+        done = {r["id"] for r in _letters() if (q := _qm().quests.get(r["quest_id"])) is not None and q.ever_done}
+        box.sent_starters = {s for s in box.sent_starters if s in done}
     from world.start_zones import get_start
     st = get_start(start_id)
     tm = _tm()

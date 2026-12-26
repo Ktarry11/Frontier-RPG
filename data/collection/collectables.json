@@ -4117,6 +4117,7 @@
           "Cursed Villager",
           "Engineer Whirleygig",
           "Gatewarden Brannic",
+          "Haddo the Collector",
           "Haunted Servitor",
           "Hexed Thrall",
           "Hired to Fetch It Back",
@@ -4199,6 +4200,7 @@
           "Bael'dun Sergeant",
           "Captured Farmer",
           "Cursed Noble",
+          "Garrick Sloane, Who Wasn't",
           "Gorrek Passkeeper",
           "Hallow Sawyer",
           "Prisoner Eleven",
@@ -10657,7 +10659,8 @@
         "worn_by": [
           "Blight Cultist",
           "Cinderwell Zealot",
-          "Dustwind Storm-Witch"
+          "Dustwind Storm-Witch",
+          "Ostren Vale, Who Liked the Light"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -17330,7 +17333,8 @@
         "sprite": "assets/creatures/dw_fused_abomination.png",
         "worn_by": [
           "Fused Mass",
-          "Heaped Abomination"
+          "Heaped Abomination",
+          "Old Hungry, Who Walks in the Middle"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -20295,17 +20299,20 @@
     },
     {
       "id": "form_fw_boss_doom_lord",
-      "name": "Charm of Doomlord Kazrak",
+      "name": "Charm of Karnuth the Eight-Chained",
       "kind": "form",
-      "price": 4130000,
+      "price": 3780000,
       "rarity": "epic",
-      "blurb": "Walk the map as Doomlord Kazrak, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as Karnuth the Eight-Chained, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_fw_boss_doom_lord",
-        "form_name": "Doomlord Kazrak",
+        "form_name": "Karnuth the Eight-Chained",
         "sprite": "assets/creatures/fw_boss_doom_lord.png",
         "worn_by": [
-          "Doomlord Kazrak"
+          "Doomlord Kazrak",
+          "Karnuth the Eight-Chained",
+          "Karnuth, Come Back Again",
+          "Karnuth, Who Doesn't Know You"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -28981,6 +28988,7 @@
           "Drownbell Bosun",
           "Gaffer Thorne",
           "Hush-Boy Wrecker",
+          "Marl Oxley, Gunner of the Drownbell",
           "Southsea Swabbie",
           "Wrackline Bosun"
         ]
@@ -41229,6 +41237,7 @@
         "sprite": "assets/creatures/syndicate_rogue_2.png",
         "worn_by": [
           "Bandit Bombardier",
+          "Captain Rhosk",
           "Cartfall Scavenger",
           "Champion's Second",
           "Farm Poacher",
@@ -54509,6 +54518,120 @@
       "needs_art": false,
       "found_only": true,
       "source": "achievement:col_mount_150"
+    },
+    {
+      "id": "night_sky_courser",
+      "name": "Reins of the Night-Sky Courser",
+      "kind": "mount",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Look at its flank long enough and you'll find the star you were born under. It moves when you do.",
+      "effect": {
+        "mount_id": "night_sky_courser",
+        "mount_name": "Night-Sky Courser",
+        "tier": 1,
+        "achievement": "prestige_5"
+      },
+      "icon_id": "col_reins_nightmare",
+      "art": "col_night_sky_courser",
+      "needs_art": false,
+      "found_only": true,
+      "source": "achievement:prestige_5"
+    },
+    {
+      "id": "cruel_road_ram",
+      "name": "Reins of the Ram of the Cruel Road",
+      "kind": "mount",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "It pulled that chain out of a wall. Nobody's been brave enough to take it off.",
+      "effect": {
+        "mount_id": "cruel_road_ram",
+        "mount_name": "Ram of the Cruel Road",
+        "tier": 1,
+        "achievement": "challenge_cruel"
+      },
+      "icon_id": "col_reins_caged_thunder",
+      "art": "col_cruel_road_ram",
+      "needs_art": false,
+      "found_only": true,
+      "source": "achievement:challenge_cruel"
+    },
+    {
+      "id": "walked_alone_elk",
+      "name": "Reins of the Elk That Walked Alone",
+      "kind": "mount",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "One blanket, one cup and one lantern. It carries exactly what you had.",
+      "effect": {
+        "mount_id": "walked_alone_elk",
+        "mount_name": "Elk That Walked Alone",
+        "tier": 1,
+        "achievement": "challenge_alone"
+      },
+      "icon_id": "col_reins_jadehorn_elk",
+      "art": "col_walked_alone_elk",
+      "needs_art": false,
+      "found_only": true,
+      "source": "achievement:challenge_alone"
+    },
+    {
+      "id": "never_fell_lion",
+      "name": "Reins of the Lion That Never Fell",
+      "kind": "mount",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "There isn't a mark on it, and it would like you to notice.",
+      "effect": {
+        "mount_id": "never_fell_lion",
+        "mount_name": "Lion That Never Fell",
+        "tier": 1,
+        "achievement": "challenge_fall"
+      },
+      "icon_id": "col_reins_dawn",
+      "art": "col_never_fell_lion",
+      "needs_art": false,
+      "found_only": true,
+      "source": "achievement:challenge_fall"
+    },
+    {
+      "id": "long_climb_ox",
+      "name": "Reins of the Ox of the Long Climb",
+      "kind": "mount",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "It adds a stone to its back every time it reaches the top, and then it turns round and walks down.",
+      "effect": {
+        "mount_id": "long_climb_ox",
+        "mount_name": "Ox of the Long Climb",
+        "tier": 1,
+        "achievement": "prestige_20"
+      },
+      "icon_id": "col_reins_kodo",
+      "art": "col_long_climb_ox",
+      "needs_art": false,
+      "found_only": true,
+      "source": "achievement:prestige_20"
+    },
+    {
+      "id": "last_light_cat",
+      "name": "Reins of the Cat of the Last Dark",
+      "kind": "mount",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "It's the colour of the sky a few minutes before morning, which is when the hard nights end.",
+      "effect": {
+        "mount_id": "last_light_cat",
+        "mount_name": "Cat of the Last Dark",
+        "tier": 1,
+        "achievement": "challenges_8"
+      },
+      "icon_id": "col_reins_velvet_saber",
+      "art": "col_last_light_cat",
+      "needs_art": false,
+      "found_only": true,
+      "source": "achievement:challenges_8"
     },
     {
       "id": "crimson_codex_spellbound_construct",

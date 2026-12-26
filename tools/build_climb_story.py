@@ -22,7 +22,7 @@ import second_name as D          # noqa: E402
 
 Q, PRE = ROOT / "data" / "quests", "sn_"
 XP, GOLD = (lambda lv: 75 * lv + 60), (lambda lv: 320 * lv)
-TUNE = {"the_debt": (1.0, 1.0), "the_farm": (1.1, 1.0), "the_gunner": (1.1, 1.05), "the_wall": (1.2, 1.1), "the_toll": (1.5, 1.2)}
+TUNE = {"the_debt": (0.85, 0.5), "the_farm": (1.1, 2.0), "the_gunner": (1.2, 1.8), "the_wall": (1.2, 1.9), "the_toll": (1.5, 2.8)}      # tools/sim_quest_fight.py --level
 BOSS_TUNE = {"Haddo the Collector": (1.6, 0.9), "Captain Rhosk": (2.0, 0.8), "Marl Oxley, Gunner of the Drownbell": (2.4, 0.8), "Old Hungry, Who Walks in the Middle": (2.6, 0.8), "Garrick Sloane, Who Wasn't": (3.0, 0.9)}
 
 
@@ -72,12 +72,12 @@ class Maps:
         """A clear place a short walk from the way into a town."""
         t = self.zone(zone)
         at = None
-        for e in getattr(t, "exits", None) or getattr(t, "portals", None) or ():
-            to = getattr(e, "target_zone", None) or getattr(e, "destination", None) or getattr(e, "dest_zone", None) or (e.get("target_zone") or e.get("to") if isinstance(e, dict) else None)
-            if to and str(to).lower() == door.lower():
-                at = (getattr(e, "x", None) if not isinstance(e, dict) else e["x"], getattr(e, "y", None) if not isinstance(e, dict) else e["y"])
+        from world.portal_manager import PortalManager
+        for (x, y), to in next((v for k, v in PortalManager()._links.items() if k.lower() == zone.lower()), {}).items():
+            if str(to[0]).lower() == door.lower():
+                at = (x, y)
         if at is None:
-            raise SystemExit(f"no door from {zone} to {door}: {[vars(e) if hasattr(e, '__dict__') else e for e in (getattr(t, 'exits', None) or [])][:3]}")
+            raise SystemExit(f"no door from {zone} to {door}")
         walk = self.flood(t, at, 4000)
         for x, y in walk:
             if abs(x - at[0]) + abs(y - at[1]) >= steps and all(t.is_walkable(x + dx, y + dy) for dx in range(-3, 4) for dy in range(-3, 4)):
@@ -150,7 +150,7 @@ def write():
         n["gone_after"], n["facing"] = [n.pop("until")], "down"
         maps.npcs.append(n)
         npcs.append(n)
-    _merge(ROOT / "data/npcs/ambient_npcs.json", lambda d: d.update(npcs=[m for m in d["npcs"] if not m["npc_id"].startswith(PRE)] + npcs))
+    _merge(ROOT / "data/npcs/ambient_npcs.json", lambda d: d.update(npcs=[m for m in d["npcs"] if m["npc_id"] not in {x["npc_id"] for x in D.NPCS}] + npcs))
     qs = copy.deepcopy(D.QUESTS)
     for q in qs:
         lv = q["level_min"]

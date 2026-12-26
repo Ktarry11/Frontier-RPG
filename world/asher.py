@@ -21,6 +21,7 @@ from pathlib import Path
 
 _PATH = Path(__file__).resolve().parent.parent / "data" / "quests" / "asher_road.json"
 _ROAD = None
+ART = _PATH.parent.parent.parent / "assets" / "npcs" / "recruits"
 
 #: (level, how hard his own abilities hit against what's written in data/abilities/asher_unique.json). Measured with tools/sim_asher.py.
 POWER = ((5, 1.0), (8, 1.0), (17, 0.47), (27, 1.85), (39, 4.0), (52, 4.9), (62, 3.9), (65, 3.9))
@@ -110,6 +111,46 @@ def state(tm=None):
     return s if isinstance(s, dict) else None
 
 
+def look(level=None):
+    """Which of his three looks he's wearing (assets/npcs/recruits/asher_<n>, assets/ui/portraits/asher_<n>.png): what his family gave him in the Valley,
+    what he's picked up on the road since, and full plate at 60 (first seen at the foot of the Bluffs). Kyle, 26 Dec 2026: "2 or 3 sprites that change as you see him at higher level"."""
+    from world import player_difficulty
+    who = getattr(player_difficulty._PARTY, "player", None)
+    if level is None:
+        level = getattr(who, "level", 1)
+    return at_least(1 if level < 12 else 2 if level < 60 else 3)
+
+
+#: from this many prestiges on he isn't in the Valley or at the foot of the Bluffs any more
+GONE = 10
+
+
+def climbs():
+    from world import player_difficulty
+    return int(getattr(getattr(player_difficulty._PARTY, "player", None), "prestige_level", 0) or 0)
+
+
+def _seen():
+    """He's shown you the new armor, so he's in it from now on."""
+    from world.quest_manager import get_quest_manager
+    q = get_quest_manager().quests.get("ash_before_you_go_up")
+    return q is not None and q.ever_done
+
+
+def at_least(n):
+    """He never goes back to how he began, once you have: the third look from your first prestige, and the fourth from your tenth."""
+    p = climbs()
+    if p >= GONE:
+        return 4 if (ART / "asher_4" / "down.png").exists() else 3
+    return 3 if p or _seen() else n
+
+
+def picture(art_dir):
+    """The folder to draw him from, for the one that a camp or a recruit asks for."""
+    tail = str(art_dir).rsplit("asher", 1)[-1].strip("_/")
+    return f"assets/npcs/recruits/asher_{at_least(int(tail)) if tail else look()}"
+
+
 def is_him(c):
     return getattr(c, "recruit_id", None) == "asher"
 
@@ -125,6 +166,14 @@ def wanted(zone_name, qm=None):
         if q is not None and q.status == QuestStatus.ACTIVE and here in {zone_key(z) for z in zones}:
             return qid
     return None
+
+
+def gone(foot=False):
+    """Whether he's moved on for good from the cave, or from the foot of the Bluffs once what he's got to say there has been said."""
+    from world.quest import QuestStatus
+    from world.quest_manager import get_quest_manager
+    q = get_quest_manager().quests.get("ash_the_bottom_of_the_hill")
+    return climbs() >= GONE and (not foot or q is None or q.status == QuestStatus.COMPLETED)
 
 
 def at_camp(npc_id, qm=None):

@@ -24,33 +24,40 @@ import sim_endgame as SE     # noqa: E402
 import sim_viability as V    # noqa: E402
 
 
+LEVELS = False
+
+
 def run(cm, gen, fid, f, cfg, rep):
     random.seed(zlib.crc32(f"{fid}|{rep}".encode()))
     tier, buffs, cons, *rest = SE.CONFIGS[cfg]
     V.BUFFS, V.CONSUMABLES = buffs, cons
     with SE.quiet():
-        chars = [V.make(s, r, 60, tier, gen) for r, s in SE.PARTY]
+        chars = [V.make(s, r, min(60, f["level"]) if LEVELS else 60, tier, gen) for r, s in SE.PARTY]
         if rest and rest[0]:
             for c, (r, _s) in zip(chars, SE.PARTY):
                 SE.enchant_all(c, r)
     for i, c in enumerate(chars):
         c.name = f"{c.name}#{i}"
     roles = {id(c): r for c, (r, _s) in zip(chars, SE.PARTY)}
-    turns = 0
+    turns, low = 0, 1.0
     from world.difficulty import apply_health
     for wave in f["waves"]:
         foes = [SE.spawn(cm, n, f["level"], False) for n in wave]
         for x in foes:
             x.spawn_zone = f["zone"]
+            if LEVELS:
+                for what, by in (f.get("tune") or {}).items():
+                    setattr(x, f"_fight_{what}", float(by))
             apply_health(x)
         alive = [c for c in chars if c.is_alive()]
         if not alive:
-            return False, len(chars), turns
+            return False, len(chars), turns, 0
         won, _d, t, _hp = V.fight(alive, roles, foes)
         turns += t
+        low = min(low, sum(max(0, c.current_health) for c in chars) / max(1, sum(c.health for c in chars)))
         if not won:
-            return False, sum(1 for c in chars if not c.is_alive()), turns
-    return True, sum(1 for c in chars if not c.is_alive()), turns
+            return False, sum(1 for c in chars if not c.is_alive()), turns, low
+    return True, sum(1 for c in chars if not c.is_alive()), turns, low
 
 
 def main():
@@ -58,8 +65,11 @@ def main():
     ap.add_argument("ids", nargs="+")
     ap.add_argument("--configs", default="fresh_buffed,h66")
     ap.add_argument("--fights", type=int, default=8)
+    ap.add_argument("--level", action="store_true", help="a party of the fight's own level, with the fight's own tune")
     ap.add_argument("--tunes", help="JSON {name: {health, damage}} laid over the creatures' own")
     args = ap.parse_args()
+    global LEVELS
+    LEVELS = args.level
     if args.tunes:
         import world.difficulty as D
         over = json.loads(args.tunes)
@@ -77,7 +87,7 @@ def main():
             res = [run(cm, gen, fid, fj[fid], cfg, rep) for rep in range(args.fights)]
             w = sum(r[0] for r in res) / len(res)
             d = statistics.mean(r[1] for r in res if r[0]) if any(r[0] for r in res) else float("nan")
-            print(f"  {fid:32} win {w:5.0%}  deaths when won {d:3.1f}  turns {statistics.median(r[2] for r in res):.0f}",
+            print(f"  {fid:32} win {w:5.0%}  deaths when won {d:3.1f}  turns {statistics.median(r[2] for r in res):.0f}  health at the lowest wave's end {statistics.mean(r[3] for r in res):.0%}",
                   flush=True)
     return 0
 

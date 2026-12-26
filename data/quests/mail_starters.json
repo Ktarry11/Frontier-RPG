@@ -138,6 +138,136 @@
       "delay_hours": 0
     },
     {
+      "id": "prestige_invite",
+      "quest_id": "pr_the_cave_in_the_rock",
+      "trigger": {
+        "heroic": 1
+      },
+      "sender": "Atlas",
+      "subject": "When you've got a day",
+      "body": "You don't know me. I heard that you walked into one of the old places at its worst and walked out again, and I think that you'll have gone home and wondered what comes next. I wondered that too. There's an answer, and I can't put it in a letter, because you have to look at it. I live in a cave in Frostsaber Rock, in the north of Winterspring. Go in where the rock's worn down like a bowl. The cats up there won't bother you if you walk slowly. There's a fire, and there's somebody here who'll want to smell your hands. Atlas.",
+      "item": {
+        "id": "prq_atlas_letter",
+        "name": "Atlas's Letter",
+        "description": "It's a short letter in very careful writing. There's a white hair stuck to the wax.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 2
+    },
+    {
+      "id": "second_name_1",
+      "quest_id": "sn_eleven_nights",
+      "trigger": {
+        "prestige": 1,
+        "level": 12
+      },
+      "sender": "Delia Thorne",
+      "subject": "About your bill",
+      "body": "You don't know me, and until this spring I'd have said the same about you. Somebody with your name took my back room in Ratchet for eleven nights. He told everybody about the things that you've done, and he told it well, and then he went out through the window and he left the bill on the pillow. I've met two people since who say that they've really met you, and neither of them said anything about a mustache. I'd like to have a look at your face. I'm by the south end of the harbor, and I'm not angry any more, or not with you. Delia Thorne.",
+      "item": {
+        "id": "snq_letter_1",
+        "name": "Bill for Eleven Nights",
+        "description": "It's a long bill, and somebody's drawn a small mustache in the margin.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 2
+    },
+    {
+      "id": "second_name_2",
+      "quest_id": "sn_the_man_himself",
+      "trigger": {
+        "prestige": 2,
+        "level": 28,
+        "quest_done": "sn_your_good_name"
+      },
+      "sender": "Wendel Croft",
+      "subject": "I owe you a window",
+      "body": "I'm the one who used your name in Ratchet. I'm sorry about it, and I'm sorry about the window, and I've got nine silver put by for Miss Thorne. I wouldn't write to you if it was only that. I've done it again, and this time there are people in it. I told a farm full of families that I was you, and that I'd see them safe, and they believed me. There are a great many Syndicate between here and there and I'm one man with a borrowed sword. I'm in Tarren Mill. I've shaved it off, if that helps. Wendel Croft.",
+      "item": {
+        "id": "snq_letter_2",
+        "name": "Wendel Croft's Letter",
+        "description": "He started to sign it with your name, and he's crossed that out and signed his own.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 2
+    },
+    {
+      "id": "second_name_3",
+      "quest_id": "sn_we_have_buried_you",
+      "trigger": {
+        "prestige": 3,
+        "level": 42,
+        "quest_done": "sn_the_farm_road"
+      },
+      "sender": "Hesper Dunn",
+      "subject": "A matter of a stone",
+      "body": "I keep the tally at Steamwheedle Port, and I like things to add up. In the autumn we buried you at the end of the quay. I've got it written down, with the date and what the stone cost. Yesterday a sailor told me that he'd bought you a drink in Everlook this month, and he was sober when he said it. So I've got one of you too many, and I don't know which column to put you in. Would you come and stand in front of me, please? Hesper Dunn, Tally-Clerk.",
+      "item": {
+        "id": "snq_letter_3",
+        "name": "Page From a Tally Book",
+        "description": "Your name's on it, with a line through it, and the line's been drawn with a ruler.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 2
+    },
+    {
+      "id": "second_name_4",
+      "quest_id": "sn_nine_of_you",
+      "trigger": {
+        "prestige": 5,
+        "level": 53,
+        "quest_done": "sn_whose_name"
+      },
+      "sender": "Gravewarden Osric Vey",
+      "subject": "There are nine of you",
+      "body": "I write down everybody who comes to Light's Hope to fight, so that I know what to put over them afterward. This month I've written your name down nine times. One of them's a girl of about nineteen. One of them's a tauren. I asked them, and they all looked me in the eye and said that yes, that was their name, and what of it? I don't mind a lie, but I'll have to carve it. You'd better come and tell me what's going on. Osric Vey.",
+      "item": {
+        "id": "snq_letter_4",
+        "name": "The Gravewarden's List",
+        "description": "It's nine lines long, and they're all the same.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 2
+    },
+    {
+      "id": "second_name_5",
+      "quest_id": "sn_four_hundred_letters",
+      "trigger": {
+        "prestige": 10,
+        "level": 60,
+        "quest_done": "sn_hold_the_wall"
+      },
+      "sender": "Postmaster Quill Sparkfeather",
+      "subject": "You've got post",
+      "body": "I've got four hundred and twelve letters here with your name on them, and I've run out of shelf. I sent the first few on to you, and they came back, because they aren't for you. They're for the one who dug out the well at Bloodvenom, and the one who sat up with the sick at Brill, and the one who found the dog. Every one of them says thank you, and not one of them says it to the right person. You're the only one with that name whose address I've got. Please come to Everlook, and bring a bag. Quill Sparkfeather, Postmaster.",
+      "item": {
+        "id": "snq_letter_5",
+        "name": "Notice of Held Post",
+        "description": "It says that you have ten days, and somebody's gone over the ten and made it forever.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 2
+    },
+    {
+      "id": "second_name_6",
+      "quest_id": "sn_the_wrong_sort",
+      "trigger": {
+        "prestige": 20,
+        "level": 60,
+        "quest_done": "sn_what_they_said"
+      },
+      "sender": "Sergeant Marisol Reyes",
+      "subject": "Somebody's using it badly",
+      "body": "You told us once that it was all right, and we've been careful with it. There are more than two hundred of us now. I thought that you should hear this from one of us before you hear it from anybody else. There's a crew on the road south of the chapel who stop carts in your name. They say it's a toll for everything that you've done, and people pay it, because they think that they owe you. An old man gave them his horse. We'd like to go and see them, and we'd like it if you were there. We're at Light's Hope, and we've all got our boots on. Marisol.",
+      "item": {
+        "id": "snq_letter_6",
+        "name": "Folded Note From Light's Hope",
+        "description": "There are two hundred and eleven names on the back, and they're all their own.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 2
+    },
+    {
       "id": "asher_1",
       "quest_id": "ash_foot_of_the_peak",
       "trigger": {
@@ -146,7 +276,9 @@
       "sender": "Asher",
       "subject": "Asking a favor",
       "body": "Friend, it's Asher, from that cave in the Valley. I said that I'd go looking for more of them, and I've found some. A few of that same crowd got out the back way. They've gone up on Dreadmist Peak, in the west of the Barrens, and they've started on the wagons that use the road underneath it. I make it about thirty of them. There's one of me, and I've done that sum a few different ways now. If you've got a couple of days to spare then I'd be glad of you. I'm camped at the foot of the peak, on the east side, and there's coffee. I won't lie to you about the coffee. Asher",
-      "unless_quest": "vot_yarrog_baneshadow",
+      "unless_quest": [
+        "vot_yarrog_baneshadow"
+      ],
       "body_unless": "You don't know me. My name's Asher, and a wagon driver told me that you're good in a fight and that you don't mind being asked. There's a crowd up on Dreadmist Peak, in the west of the Barrens, that calls up demons, and they've started on the wagons that use the road underneath it. I make it about thirty of them. There's one of me, and I've done that sum a few different ways now. If you've got a couple of days to spare then I'd be glad to meet you. I'm camped at the foot of the peak, on the east side, and there's coffee. I won't lie to you about the coffee. Asher",
       "item": {
         "id": "ashq_letter_1",
@@ -225,21 +357,105 @@
       "delay_hours": 3
     },
     {
-      "id": "prestige_invite",
-      "quest_id": "pr_the_cave_in_the_rock",
+      "id": "asher_6",
+      "quest_id": "ash_before_you_go_up",
       "trigger": {
-        "heroic": 1
+        "level": 60
       },
-      "sender": "Atlas",
-      "subject": "When you've got a day",
-      "body": "You don't know me. I heard that you walked into one of the old places at its worst and walked out again, and I think that you'll have gone home and wondered what comes next. I wondered that too. There's an answer, and I can't put it in a letter, because you have to look at it. I live in a cave in Frostsaber Rock, in the north of Winterspring. Go in where the rock's worn down like a bowl. The cats up there won't bother you if you walk slowly. There's a fire, and there's somebody here who'll want to smell your hands. Atlas.",
+      "sender": "Asher",
+      "subject": "Before you go up",
+      "body": "Friend, they're getting a crowd together in Mulgore to take the bluffs back, and I hear that you're going up with it. So am I, if they'll have me. I've come down to help. I've been in Eclipsed Taurajo for two days now, listening to people sharpen things, and I'd very much like to get started. Will you come and find me before you go anywhere near that hill? I'm just inside the east gate. I've got some new armor, and you'll laugh when you see it. There's also something that I ought to tell you about, and I'd sooner do that to your face. Asher",
+      "unless_quest": [
+        "vot_yarrog_baneshadow",
+        "ash_foot_of_the_peak",
+        "ash_the_cold_trapper",
+        "ash_three_wagons",
+        "ash_up_a_tree",
+        "ash_company"
+      ],
+      "body_unless": "You don't know me. My name's Asher, and I keep on hearing about you. They're getting a crowd together in Mulgore to take the bluffs back, and people say that you're going up with it. So am I, if they'll have me. I've been in Eclipsed Taurajo for two days now, listening to people sharpen things, and I'd very much like to get started. Will you come and find me before you go anywhere near that hill? I'm just inside the east gate, in more armor than I know what to do with. There's something that I ought to tell you about, in case you run into it too, and I'd sooner do that to your face. Asher",
       "item": {
-        "id": "prq_atlas_letter",
-        "name": "Atlas's Letter",
-        "description": "It's a short letter in very careful writing. There's a white hair stuck to the wax.",
+        "id": "ashq_letter_6",
+        "name": "Asher's Sixth Letter",
+        "description": "It's in ink this time, and he's pressed hard.",
         "icon": "qi_letter"
       },
-      "delay_hours": 2
+      "delay_hours": 3
+    },
+    {
+      "id": "asher_7",
+      "quest_id": "ash_left_handed",
+      "trigger": {
+        "level": 35,
+        "prestige": 1
+      },
+      "sender": "Asher",
+      "subject": "You as well",
+      "body": "Friend, so you've done it too. I heard about it, and I'll admit that I was pleased, because I'd started to think that I was the only one fool enough. I'm in Desolace, on the road below that old fortress in the north. There's a crowd of the Burning Blade here, calling things up as fast as they can talk. You wouldn't believe how much stronger I am. I put one down yesterday with my left hand, just to see if I could. I don't need any help with it. I'd only like to have somebody there to show. Asher",
+      "item": {
+        "id": "ashq_letter_7",
+        "name": "Asher's Letter From Desolace",
+        "description": "The pencil's been pressed so hard that it's come through as a drawing on the back.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 3
+    },
+    {
+      "id": "asher_8",
+      "quest_id": "ash_a_notch_in_the_horn",
+      "trigger": {
+        "level": 51,
+        "prestige": 4,
+        "quest_done": "ash_all_eight_chains"
+      },
+      "sender": "Asher",
+      "subject": "I know this one",
+      "body": "Friend, this is going to sound strange, so I'd sooner say it to you than to anybody else. I'm in the south of Felwood, out past the sanctuary. One of those things came out of the trees last night, and it had a notch out of its left horn. I've killed that one. You were there with me. I stood and I looked at it for so long that it nearly got me. Will you come and tell me if I'm seeing things? Asher",
+      "item": {
+        "id": "ashq_letter_8",
+        "name": "Asher's Letter From Felwood",
+        "description": "There's a horn drawn in the corner, and it's been rubbed out and drawn again.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 3
+    },
+    {
+      "id": "asher_9",
+      "quest_id": "ash_somebody_on_our_side",
+      "trigger": {
+        "level": 60,
+        "prestige": 7,
+        "quest_done": "ash_he_didnt_know_me"
+      },
+      "sender": "Asher",
+      "subject": "I've been asking the wrong thing",
+      "body": "Friend, I kept on asking how you stop them, and I ought to have asked who lets them in. They can't open a door from their side of it. There's always somebody on ours. I've been looking into that, and I've found a few. I'm in the south of Winterspring, by the top of the Darkwhisper, and there's a man in there who's opened the same door four times because he liked the light. Come when you can. I've made a start. Asher",
+      "item": {
+        "id": "ashq_letter_9",
+        "name": "Asher's Letter From Winterspring",
+        "description": "It's in very neat ink, and there isn't one word crossed out.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 3
+    },
+    {
+      "id": "asher_10",
+      "quest_id": "ash_the_porch",
+      "trigger": {
+        "level": 60,
+        "prestige": 10,
+        "quest_done": "ash_the_same_door"
+      },
+      "sender": "Asher",
+      "subject": "The porch",
+      "body": "I've built it. It faces west, as I said that it would. It's on the Grey Strand, on the coast in the south of Desolace, where nobody comes. I've stopped hunting them. It doesn't do anything. You can kill every one of them twice a year until you're old, and they'll be back again by supper. It was never them. There's something wrong with the place itself, and it'll have to be put right from the bottom up. I'd like you to do something for me. Asher",
+      "item": {
+        "id": "ashq_letter_10",
+        "name": "Asher's Letter About the Porch",
+        "description": "The paper's very white. He's written it without a single mistake.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 3
     }
   ]
 }

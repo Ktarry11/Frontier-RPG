@@ -23,7 +23,7 @@ os.chdir(ROOT)
 os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
 os.environ.setdefault("SDL_AUDIODRIVER", "dummy")
 
-TRIGGERS = {"level", "quest_done", "heroic"}
+TRIGGERS = {"level", "quest_done", "heroic", "prestige"}
 
 
 class _Hero:

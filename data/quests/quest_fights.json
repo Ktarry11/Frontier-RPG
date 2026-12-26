@@ -8790,6 +8790,522 @@
       "won": "There are leaflets all the way down the steps. Albert's still standing in front of the door, and nobody's ever helped him with it before.",
       "objective": "un_he_is_reading"
     },
+    "oll_bring_them_all": {
+      "zone": "The Salt Mirror",
+      "at": [
+        134,
+        136
+      ],
+      "radius": 6,
+      "level": 36,
+      "waves": [
+        [
+          "Reflection, Loose",
+          "Reflection, Loose",
+          "Reflection, Loose"
+        ],
+        [
+          "Salt Crust, Walking",
+          "Salt Crust, Walking",
+          "Reflection, Loose"
+        ],
+        [
+          "Reflection, Loose",
+          "Reflection, Loose",
+          "Reflection, Loose",
+          "Salt Crust, Walking"
+        ]
+      ],
+      "where": "the edge of the Standing Water, west of Saltholm",
+      "intro": "They've all come out. There are three hundred of them, and they're standing in their bare feet in an inch of water, in a line as long as the town. Nobody's said very much. Dr. Villca's got a card with some words on it, and she's put it back in her pocket. Under all those feet, there are three hundred different skies, and something's coming up through one of them to see who it is.",
+      "between": [
+        "\"That's the harbor,\" somebody's saying, behind you. \"That's the harbor light. Papa, you can see the harbor light.\" There isn't a papa there, and nobody says so.",
+        "Old Mokra's gone along the line with a pile of blankets. She doesn't look down. She puts one around everybody who's stopped moving, and she does up the pin for them."
+      ],
+      "won": "It's so quiet that you can hear the water dry.\n\nOne by one they're finding the thing that they came for. Somebody's laughing at theirs. The captain's standing at the end of the row with his shoes in his hand, and there are fifty-one people standing with him, and he's not counting them.\n\nThen June looks at her watch. \"It's ten o'clock,\" she says, and she waves.",
+      "objective": "oll_bring_them_all"
+    },
+    "oll_down_off_the_hill": {
+      "zone": "The Red Lagoon",
+      "at": [
+        60,
+        142
+      ],
+      "radius": 6,
+      "level": 36,
+      "waves": [
+        [
+          "Andean Fox",
+          "Andean Fox",
+          "Andean Fox"
+        ],
+        [
+          "Devil in the Dust",
+          "Andean Fox",
+          "Andean Fox"
+        ],
+        [
+          "Andean Fox",
+          "Andean Fox",
+          "Devil in the Dust",
+          "Devil in the Dust"
+        ]
+      ],
+      "where": "the herd on the Bofedal",
+      "intro": "They come down off the hill in a line, with the bells going, and Reina's in front with her nose in the air. \"Stand in the wet,\" says Justa. \"They don't like to get their feet wet.\" She means the foxes. There are a good many eyes up there in the grass.",
+      "between": [
+        "\"That's nine, and that's ten!\" Justa's got a stone in a sling, and she's going round and round with it. \"I'm not counting the ones that bite!\"",
+        "Reina's stopped dead. She's put herself between the little ones and the hill, and she's laid back her ears, and she spits. It goes a remarkably long way."
+      ],
+      "won": "The last of the bells comes in past you. Justa's touching every one of them on the neck as they go by, and she's saying their names, and she gets to the end of it and there's nobody left over.\n\nReina comes and stands next to you. She doesn't spit. It's a great honor.",
+      "objective": "oll_down_off_the_hill"
+    },
+    "cb_wa_point_raid": {
+      "zone": "West Azshara",
+      "at": [
+        31,
+        154
+      ],
+      "radius": 3,
+      "level": 58,
+      "scales": false,
+      "waves": [
+        [
+          "Haldarr Rogue",
+          "Haldarr Trickster",
+          "Haldarr Rogue"
+        ],
+        [
+          "Haldarr Felsworn",
+          "Haldarr Felsworn",
+          "Haldarr Trickster"
+        ],
+        [
+          "Forlorn Doomguard",
+          "Haldarr Felsworn",
+          "Haldarr Rogue"
+        ]
+      ],
+      "intro": "The lumber stacks at Talrendis Point loom in the dark, and the first satyrs come over them laughing. More are coming up the beach behind them.",
+      "between": [
+        "The rogues fall back and the felsworn come forward, brands glowing, chanting to something on the Forlorn Ridge.",
+        "A doomguard steps out of a burst of green fire, bought and paid for, and the last of the felsworn rally to it."
+      ],
+      "won": "The beach is quiet, the lumber is still stacked and the satyrs that ran are running a long way. Talrendis Point holds.",
+      "objective": "cb_wa_point_raid",
+      "where": "the lumber stacks at Talrendis Point",
+      "callboard": true
+    },
+    "cb_dw_ravine_raid": {
+      "zone": "Deadwind West",
+      "at": [
+        56,
+        37
+      ],
+      "radius": 3,
+      "level": 58,
+      "scales": false,
+      "waves": [
+        [
+          "Grosh'gok Brute",
+          "Grosh'gok Two-Face",
+          "Grosh'gok Brute"
+        ],
+        [
+          "Grosh'gok Sore-Shaman",
+          "Chained Mauler",
+          "Grosh'gok Two-Face"
+        ],
+        [
+          "Chained Mauler",
+          "Grosh'gok Brute",
+          "Grosh'gok Sore-Shaman"
+        ]
+      ],
+      "intro": "The ravine narrows to a gap you could hold with a handful of people, and the first Grosh'gok come round the bend roaring.",
+      "between": [
+        "The brutes fall back, and the shamans come up behind the chained maulers, dragging them on their chains.",
+        "One last push comes round the bend, maulers off their chains and the shamans howling behind them."
+      ],
+      "won": "The ravine's full of quiet, and what's left of the raid is running back to the compound. The Crossing's safe for another night.",
+      "objective": "cb_dw_ravine_raid",
+      "where": "the mouth of Deadwind Ravine",
+      "callboard": true
+    },
+    "cb_de_rupture_fence": {
+      "zone": "Deadwind East",
+      "at": [
+        151,
+        95
+      ],
+      "radius": 3,
+      "level": 59,
+      "scales": false,
+      "waves": [
+        [
+          "Bloated Walker",
+          "Bloated Walker",
+          "Gorge Slagcrawler"
+        ],
+        [
+          "Fused Mass",
+          "Bloated Walker",
+          "Gorge Slagcrawler"
+        ],
+        [
+          "Many-Armed Thing",
+          "Fused Mass",
+          "Bloated Walker"
+        ]
+      ],
+      "intro": "The sample team kneels at the fence with their jars, and the first bloated walkers lurch out of the glow toward them.",
+      "between": [
+        "The walkers go down, and the fused masses roll out of the glow after them, slow and heavy.",
+        "The ground shakes, and a many-armed thing hauls itself up out of the glow, the last of them at its back."
+      ],
+      "won": "The team seals its last jar and stands up. Nothing else comes out of the glow. They walk back to the Watch with every sample and every hand.",
+      "objective": "cb_de_rupture_fence",
+      "where": "the fence at the Rupture",
+      "callboard": true
+    },
+    "sn_the_debt": {
+      "zone": "Central Barrens",
+      "level": 14,
+      "waves": [
+        [
+          "Road Bandit",
+          "Bandit Cutthroat"
+        ],
+        [
+          "Road Bandit",
+          "Bandit Cutthroat",
+          "Haddo the Collector"
+        ]
+      ],
+      "where": "the road outside Ratchet",
+      "intro": "\"You haven't got the mustache,\" says Haddo. He looks at his piece of paper, and he looks at you. \"But you answered to the name, so I expect you'll do.\"",
+      "between": [
+        "\"That's extra,\" says Haddo, looking at the two on the ground, and he twists the top of the stick. It comes off, and there's a blade in it."
+      ],
+      "won": "His paper's blown out of his hand. It says forty gold, and under that somebody's written \"for the boy's mother\", and it's been crossed out as if it didn't matter.",
+      "at": [
+        271,
+        270
+      ],
+      "radius": 4,
+      "objective": "sn_the_debt",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 0.85,
+        "damage": 0.5
+      }
+    },
+    "sn_the_farm": {
+      "zone": "Eastern Hillsbrad",
+      "level": 30,
+      "waves": [
+        [
+          "Syndicate Bandit",
+          "Syndicate Bandit",
+          "Syndicate Spellbinder"
+        ],
+        [
+          "Syndicate Bandit",
+          "Syndicate Spellbinder",
+          "Syndicate Bandit"
+        ],
+        [
+          "Captain Rhosk"
+        ]
+      ],
+      "where": "the gate of the Harrow farm",
+      "intro": "They stop at the gate. \"Which one of you is it?\" Rhosk calls out. \"Me,\" says Wendel, and he walks straight out toward them with his hands empty.",
+      "between": [
+        "Wendel's still talking. He's telling Rhosk about a siege, and it's one of yours, and he's got the ending wrong. Nobody's looking at you at all.",
+        "\"That's not him,\" says Rhosk, and he turns round, and he sees you."
+      ],
+      "won": "It's quiet, and a door opens in the farmhouse, and you can smell onions.",
+      "at": [
+        64,
+        40
+      ],
+      "radius": 4,
+      "objective": "sn_the_farm",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 1.1,
+        "damage": 2.0
+      }
+    },
+    "sn_the_gunner": {
+      "zone": "Northern Tanaris",
+      "level": 43,
+      "waves": [
+        [
+          "Drownbell Deckhand",
+          "Drownbell Powdermonkey",
+          "Drownbell Deckhand"
+        ],
+        [
+          "Marl Oxley, Gunner of the Drownbell"
+        ]
+      ],
+      "where": "the beach where the guns are drying",
+      "intro": "He's telling it again. He holds his arms out for the range, and he shuts one eye, and he does the noise, and somebody laughs. Then he sees who they're not laughing at.",
+      "between": [
+        "\"You're dead,\" says Oxley. He's backed up against the gun. \"I put you down myself. I saw the light go out.\""
+      ],
+      "won": "The gun goes over on its side in the sand, and the next wave comes up and fills it.",
+      "at": [
+        222,
+        64
+      ],
+      "radius": 4,
+      "objective": "sn_the_gunner",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 1.2,
+        "damage": 1.8
+      }
+    },
+    "sn_the_wall": {
+      "zone": "Eastern Plaguelands East",
+      "level": 55,
+      "waves": [
+        [
+          "Darrowshire Ghoul",
+          "Darrowshire Ghoul",
+          "Scar Bone Construct"
+        ],
+        [
+          "Scar Bone Construct",
+          "Darrowshire Ghoul",
+          "Darrowshire Ghoul",
+          "Darrowshire Ghoul"
+        ],
+        [
+          "Old Hungry, Who Walks in the Middle"
+        ]
+      ],
+      "where": "the low place in the wall",
+      "intro": "They come up the bank without any noise. The girl looks along the line, and she counts. \"Ten,\" she says, as if that settles it.",
+      "between": [
+        "Somebody asks if that was all of them, and the tauren says that it wasn't.",
+        "The rest of them have stopped, and they're moving apart to let it through. The old man from the well opens his eyes. \"Oh, that's ugly,\" he says, quite cheerfully."
+      ],
+      "won": "There's nothing left coming up the bank. All along the low place people are looking to the left and the right of them, and counting.",
+      "at": [
+        137,
+        67
+      ],
+      "radius": 4,
+      "objective": "sn_the_wall",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 1.2,
+        "damage": 1.9
+      }
+    },
+    "sn_the_toll": {
+      "zone": "Eastern Plaguelands East",
+      "level": 60,
+      "waves": [
+        [
+          "Tyr's Hand Marksman",
+          "Tyr's Hand Houndmaster",
+          "Tyr's Hand Crusader"
+        ],
+        [
+          "Tyr's Hand Crusader",
+          "Tyr's Hand Marksman",
+          "Tyr's Hand Crusader",
+          "Tyr's Hand Houndmaster"
+        ],
+        [
+          "Garrick Sloane, Who Wasn't"
+        ]
+      ],
+      "where": "the chain across the south road",
+      "intro": "\"There's a toll,\" says the man at the chain, and he points up at the board. Then he reads it, and he looks at you, and he looks at the two hundred people on the hill behind you.",
+      "between": [
+        "\"It's only a name!\" Sloane shouts, from the back of them. \"Anybody can have it!\" \"Yes,\" says Marisol. \"That's what it's for.\"",
+        "He's run out of people to stand behind. He takes his coat off, and he folds it, and he picks up a very large sword."
+      ],
+      "won": "He sits down in the road. The first of them's coming down the hill, and she stops in front of him, and she tells him who she is.",
+      "at": [
+        137,
+        67
+      ],
+      "radius": 4,
+      "objective": "sn_the_toll",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 1.5,
+        "damage": 2.8
+      }
+    },
+    "ash_the_chains": {
+      "zone": "Desolace North",
+      "at": [
+        100,
+        34
+      ],
+      "radius": 4,
+      "level": 37,
+      "waves": [
+        [
+          "Burning Blade Reaver",
+          "Burning Blade Summoner",
+          "Burning Blade Reaver"
+        ],
+        [
+          "Burning Blade Summoner",
+          "Blade-Bound Imp",
+          "Blade-Bound Imp",
+          "Burning Blade Reaver"
+        ],
+        [
+          "Karnuth the Eight-Chained"
+        ]
+      ],
+      "where": "the gate of Thunder Axe Fortress",
+      "intro": "\"Good morning to you all!\" Asher shouts, from a long way off. \"We've come to see the big one!\"",
+      "between": [
+        "\"That was very nice,\" says Asher. \"Is there any more?\"",
+        "They've stopped trying to hold him. They've let go of all eight chains at once, and they're running."
+      ],
+      "won": "He goes down on his face with the chains all round him. Asher stands there with his hands on his hips, grinning like a boy.",
+      "objective": "ash_the_chains",
+      "scales": true,
+      "rescale_kits": true,
+      "tune": {
+        "health": 1.5,
+        "damage": 1.3
+      },
+      "stars": true
+    },
+    "ash_the_same_one": {
+      "zone": "South Felwood",
+      "at": [
+        88,
+        26
+      ],
+      "radius": 4,
+      "level": 53,
+      "waves": [
+        [
+          "Felguard Sentry",
+          "Border Felhound",
+          "Felguard Sentry"
+        ],
+        [
+          "Karnuth, Who Doesn't Know You"
+        ]
+      ],
+      "where": "the Fel Line",
+      "intro": "\"Excuse me,\" says Asher. He sounds as if he's asking the way. They don't let him finish.",
+      "between": [
+        "He comes out between the trees, and there's the notch. Asher puts the hammer down. \"Karnuth,\" he says, \"it's only me.\" You can see him waiting for it, and it doesn't come."
+      ],
+      "won": "Asher sits down beside him on the grass, and he stays there until there's nothing left to sit beside.",
+      "objective": "ash_the_same_one",
+      "scales": true,
+      "rescale_kits": true,
+      "tune": {
+        "health": 2.0,
+        "damage": 1.9
+      },
+      "stars": true
+    },
+    "ash_the_light": {
+      "zone": "Winterspring South",
+      "at": [
+        122,
+        150
+      ],
+      "radius": 4,
+      "level": 60,
+      "waves": [
+        [
+          "Darkwhisper Felguard",
+          "Darkwhisper Felguard",
+          "Darkwhisper Imp",
+          "Darkwhisper Imp"
+        ],
+        [
+          "Darkwhisper Doomguard",
+          "Darkwhisper Felguard",
+          "Darkwhisper Imp"
+        ],
+        [
+          "Ostren Vale, Who Liked the Light"
+        ]
+      ],
+      "where": "the mouth of Darkwhisper Gorge",
+      "intro": "There's a green light on the snow, and a man's sitting in front of it on a folding chair. \"Oh, you came back!\" he says to Asher. \"Do you want to see it?\"",
+      "between": [
+        "\"They don't mean anything by it,\" says the man on the chair. \"They only come because it's open.\"",
+        "He folds up the chair, and he leans it against a rock where it won't get broken. \"I do wish that you wouldn't,\" he says."
+      ],
+      "won": "He asks if he can see it one more time. Asher says no, quite gently, and he puts it out.",
+      "objective": "ash_the_light",
+      "scales": true,
+      "rescale_kits": true,
+      "tune": {
+        "health": 2.2,
+        "damage": 2.2
+      },
+      "stars": true
+    },
+    "ash_the_strand": {
+      "zone": "Desolace South",
+      "at": [
+        14,
+        140
+      ],
+      "radius": 4,
+      "level": 60,
+      "waves": [
+        [
+          "Coven Felguard",
+          "Coven Felhound",
+          "Coven Felguard"
+        ],
+        [
+          "Coven Doomguard",
+          "Coven Infernal",
+          "Coven Felguard"
+        ],
+        [
+          "Karnuth, Come Back Again"
+        ]
+      ],
+      "where": "the water's edge on the Grey Strand",
+      "intro": "They're coming along the wet sand in a long line. Asher's looking over the tops of their heads, at the sun going down.",
+      "between": [
+        "Asher says that it's a pretty color. He isn't talking to you.",
+        "There's a notch in the left horn. Asher looks at it in the way that you'd look at a gate that you'd meant to mend."
+      ],
+      "won": "It's very quiet. The tide's already taking them. There isn't a mark on Asher, and he's gone back to looking at the sun.",
+      "objective": "ash_the_strand",
+      "scales": true,
+      "rescale_kits": true,
+      "tune": {
+        "health": 2.4,
+        "damage": 2.4
+      },
+      "stars": true
+    },
     "ash_dreadmist_den": {
       "zone": "Central Barrens",
       "at": [
@@ -9011,184 +9527,6 @@
         "health": 2.2,
         "damage": 1.6
       }
-    },
-    "oll_bring_them_all": {
-      "zone": "The Salt Mirror",
-      "at": [
-        134,
-        136
-      ],
-      "radius": 6,
-      "level": 36,
-      "waves": [
-        [
-          "Reflection, Loose",
-          "Reflection, Loose",
-          "Reflection, Loose"
-        ],
-        [
-          "Salt Crust, Walking",
-          "Salt Crust, Walking",
-          "Reflection, Loose"
-        ],
-        [
-          "Reflection, Loose",
-          "Reflection, Loose",
-          "Reflection, Loose",
-          "Salt Crust, Walking"
-        ]
-      ],
-      "where": "the edge of the Standing Water, west of Saltholm",
-      "intro": "They've all come out. There are three hundred of them, and they're standing in their bare feet in an inch of water, in a line as long as the town. Nobody's said very much. Dr. Villca's got a card with some words on it, and she's put it back in her pocket. Under all those feet, there are three hundred different skies, and something's coming up through one of them to see who it is.",
-      "between": [
-        "\"That's the harbor,\" somebody's saying, behind you. \"That's the harbor light. Papa, you can see the harbor light.\" There isn't a papa there, and nobody says so.",
-        "Old Mokra's gone along the line with a pile of blankets. She doesn't look down. She puts one around everybody who's stopped moving, and she does up the pin for them."
-      ],
-      "won": "It's so quiet that you can hear the water dry.\n\nOne by one they're finding the thing that they came for. Somebody's laughing at theirs. The captain's standing at the end of the row with his shoes in his hand, and there are fifty-one people standing with him, and he's not counting them.\n\nThen June looks at her watch. \"It's ten o'clock,\" she says, and she waves.",
-      "objective": "oll_bring_them_all"
-    },
-    "oll_down_off_the_hill": {
-      "zone": "The Red Lagoon",
-      "at": [
-        60,
-        142
-      ],
-      "radius": 6,
-      "level": 36,
-      "waves": [
-        [
-          "Andean Fox",
-          "Andean Fox",
-          "Andean Fox"
-        ],
-        [
-          "Devil in the Dust",
-          "Andean Fox",
-          "Andean Fox"
-        ],
-        [
-          "Andean Fox",
-          "Andean Fox",
-          "Devil in the Dust",
-          "Devil in the Dust"
-        ]
-      ],
-      "where": "the herd on the Bofedal",
-      "intro": "They come down off the hill in a line, with the bells going, and Reina's in front with her nose in the air. \"Stand in the wet,\" says Justa. \"They don't like to get their feet wet.\" She means the foxes. There are a good many eyes up there in the grass.",
-      "between": [
-        "\"That's nine, and that's ten!\" Justa's got a stone in a sling, and she's going round and round with it. \"I'm not counting the ones that bite!\"",
-        "Reina's stopped dead. She's put herself between the little ones and the hill, and she's laid back her ears, and she spits. It goes a remarkably long way."
-      ],
-      "won": "The last of the bells comes in past you. Justa's touching every one of them on the neck as they go by, and she's saying their names, and she gets to the end of it and there's nobody left over.\n\nReina comes and stands next to you. She doesn't spit. It's a great honor.",
-      "objective": "oll_down_off_the_hill"
-    },
-    "cb_wa_point_raid": {
-      "zone": "West Azshara",
-      "at": [
-        31,
-        154
-      ],
-      "radius": 3,
-      "level": 58,
-      "scales": false,
-      "waves": [
-        [
-          "Haldarr Rogue",
-          "Haldarr Trickster",
-          "Haldarr Rogue"
-        ],
-        [
-          "Haldarr Felsworn",
-          "Haldarr Felsworn",
-          "Haldarr Trickster"
-        ],
-        [
-          "Forlorn Doomguard",
-          "Haldarr Felsworn",
-          "Haldarr Rogue"
-        ]
-      ],
-      "intro": "The lumber stacks at Talrendis Point loom in the dark, and the first satyrs come over them laughing. More are coming up the beach behind them.",
-      "between": [
-        "The rogues fall back and the felsworn come forward, brands glowing, chanting to something on the Forlorn Ridge.",
-        "A doomguard steps out of a burst of green fire, bought and paid for, and the last of the felsworn rally to it."
-      ],
-      "won": "The beach is quiet, the lumber is still stacked and the satyrs that ran are running a long way. Talrendis Point holds.",
-      "objective": "cb_wa_point_raid",
-      "where": "the lumber stacks at Talrendis Point",
-      "callboard": true
-    },
-    "cb_dw_ravine_raid": {
-      "zone": "Deadwind West",
-      "at": [
-        56,
-        37
-      ],
-      "radius": 3,
-      "level": 58,
-      "scales": false,
-      "waves": [
-        [
-          "Grosh'gok Brute",
-          "Grosh'gok Two-Face",
-          "Grosh'gok Brute"
-        ],
-        [
-          "Grosh'gok Sore-Shaman",
-          "Chained Mauler",
-          "Grosh'gok Two-Face"
-        ],
-        [
-          "Chained Mauler",
-          "Grosh'gok Brute",
-          "Grosh'gok Sore-Shaman"
-        ]
-      ],
-      "intro": "The ravine narrows to a gap you could hold with a handful of people, and the first Grosh'gok come round the bend roaring.",
-      "between": [
-        "The brutes fall back, and the shamans come up behind the chained maulers, dragging them on their chains.",
-        "One last push comes round the bend, maulers off their chains and the shamans howling behind them."
-      ],
-      "won": "The ravine's full of quiet, and what's left of the raid is running back to the compound. The Crossing's safe for another night.",
-      "objective": "cb_dw_ravine_raid",
-      "where": "the mouth of Deadwind Ravine",
-      "callboard": true
-    },
-    "cb_de_rupture_fence": {
-      "zone": "Deadwind East",
-      "at": [
-        151,
-        95
-      ],
-      "radius": 3,
-      "level": 59,
-      "scales": false,
-      "waves": [
-        [
-          "Bloated Walker",
-          "Bloated Walker",
-          "Gorge Slagcrawler"
-        ],
-        [
-          "Fused Mass",
-          "Bloated Walker",
-          "Gorge Slagcrawler"
-        ],
-        [
-          "Many-Armed Thing",
-          "Fused Mass",
-          "Bloated Walker"
-        ]
-      ],
-      "intro": "The sample team kneels at the fence with their jars, and the first bloated walkers lurch out of the glow toward them.",
-      "between": [
-        "The walkers go down, and the fused masses roll out of the glow after them, slow and heavy.",
-        "The ground shakes, and a many-armed thing hauls itself up out of the glow, the last of them at its back."
-      ],
-      "won": "The team seals its last jar and stands up. Nothing else comes out of the glow. They walk back to the Watch with every sample and every hand.",
-      "objective": "cb_de_rupture_fence",
-      "where": "the fence at the Rupture",
-      "callboard": true
     }
   }
 }

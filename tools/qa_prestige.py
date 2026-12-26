@@ -120,8 +120,16 @@ def main():
 
         def _live_zone_manager(self):
             return None
+    from world.mail import Mailbox
+    old, going, his = (qm.quests[i] for i in ("mc_the_lights_below", "mc_a_tree_with_a_coast", "ash_what_they_promised"))
+    old.status = his.status = qm.quests["ash_foot_of_the_peak"].status = QuestStatus.COMPLETED
+    going.status = QuestStatus.ACTIVE
+    party.mail = Mailbox()
+    party.mail.sent_starters = {"underdark_invite", "worldtree_invite", "asher_1"}
     with contextlib.redirect_stdout(io.StringIO()):
         ok, line = P.prestige(Game(), hero, "deathknell")
+    check(party.mail.sent_starters == {"underdark_invite", "asher_1"}, f"the letters that won't come again: {sorted(party.mail.sent_starters)}")
+    check(old.status == QuestStatus.COMPLETED and his.status == QuestStatus.COMPLETED and going.status == QuestStatus.NOT_STARTED, "a letter's quest went the wrong way in a prestige")
     check(ok and hero.level == 1 and hero.prestige_level == 1, f"it didn't take: {line}")
     check(a.status == QuestStatus.NOT_STARTED and a.ever_done, "a quest can't be done again, or its doors shut")
     check(k.status == QuestStatus.COMPLETED, "Mulgore's story went back")

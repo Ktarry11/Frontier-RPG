@@ -28,7 +28,7 @@ class _Party:
         self.copper = 0
         self.exp = 0
 
-    def award_experience(self, n):
+    def award_experience(self, n, **_kw):
         self.exp += n
 
     def add_currency(self, n):

@@ -696,7 +696,22 @@ ACHIEVEMENT_MOUNTS = (
     ("menagerie_tortoise", "Menagerie Tortoise", "col_mount_150",
      "A stately tortoise carrying a little gilded pavilion, its shell inlaid with every animal you've ever ridden."),
 )
-for cid, name, ach, blurb in ACHIEVEMENT_MOUNTS:
+# Prestige and the challenges (sheet PM1, 26 Dec 2026), the same way
+PRESTIGE_MOUNTS = (
+    ("night_sky_courser", "Night-Sky Courser", "prestige_5",
+     "Look at its flank long enough and you'll find the star you were born under. It moves when you do."),
+    ("cruel_road_ram", "Ram of the Cruel Road", "challenge_cruel",
+     "It pulled that chain out of a wall. Nobody's been brave enough to take it off."),
+    ("walked_alone_elk", "Elk That Walked Alone", "challenge_alone",
+     "One blanket, one cup and one lantern. It carries exactly what you had."),
+    ("never_fell_lion", "Lion That Never Fell", "challenge_fall",
+     "There isn't a mark on it, and it would like you to notice."),
+    ("long_climb_ox", "Ox of the Long Climb", "prestige_20",
+     "It adds a stone to its back every time it reaches the top, and then it turns round and walks down."),
+    ("last_light_cat", "Cat of the Last Dark", "challenges_8",
+     "It's the colour of the sky a few minutes before morning, which is when the hard nights end."),
+)
+for cid, name, ach, blurb in ACHIEVEMENT_MOUNTS + PRESTIGE_MOUNTS:
     add(cid, f"Reins of the {name}", "mount", 750, "epic", blurb,
         {"mount_id": cid, "mount_name": name, "tier": 1, "achievement": ach}, "qi_trophy_cord", needs_art=True)
     ITEMS[-1].update(found_only=True, source=f"achievement:{ach}")
@@ -913,6 +928,8 @@ ITEMS[-1].update(found_only=True, source="quest:mq7_the_horn", art="col_keepsake
 
 # ---------------------------------------------------------------- the icons (Sheet D, delivered 18 Nov 2026)
 UNIQUE_REINS = {
+                "night_sky_courser": "nightmare", "cruel_road_ram": "caged_thunder", "walked_alone_elk": "jadehorn_elk",
+                "never_fell_lion": "dawn", "long_climb_ox": "kodo", "last_light_cat": "velvet_saber",
                 # the achievement mounts borrow the nearest reins until they have their own (sheets AM1 and AM2)
                 "frontier_twinskull": "gilded_bone_steed", "bone_crowned_nightmare": "nightmare",
                 "deepdelver_burrower": "timbermaw_great_badger", "long_road_elk": "jadehorn_elk",

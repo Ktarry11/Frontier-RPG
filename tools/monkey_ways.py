@@ -15,6 +15,8 @@ and what must always be true. Each of these goes round its own part of the game 
   student    every class at every tenth level: every talent bought and handed back, every skill used once
   hoarder    the bank, the mail, the auction house and the bags, until there's no room for anything
   stargazer  every class at 60 with a sky full of stars bought, swapped and given back anyhow, a boss fought with them, and then back to level 1 and up again
+  climber    ten prestiges and more, one after another, with real companions: challenges picked and dropped, builds saved and swapped, somebody sent home
+             and asked back, letters answered and their quests done, a save at every step, and every epic counted all the way through
   masher     clicks and keys on every screen, and nothing sensible at all
 """
 import argparse
@@ -50,7 +52,8 @@ class Player(Monkey):
 
     def hero(self, cls=None, level=60, friends=0):
         from entities.character import Character
-        self.sm.player = p = Character(name="Monkey", char_class=cls or self.rng.choice(self.classes), level=level)
+        p = Character(name="Monkey", char_class=cls or self.rng.choice(self.classes), level=level)
+        self.sm.player = p = Character.from_dict(p.to_dict())            # with what a character's race gives, as the creator does it
         p.enable_training(grandfather=True)
         self.zm = self.sm._live_zone_manager()
         party = self.sm.get_party()
@@ -555,6 +558,188 @@ class Player(Monkey):
         if lost:
             self.note("wrong", "gear lost in a prestige", f"{cls}: {lost}")
         self.a_save()
+
+    # ---------------------------------------------------------------- beginning again, over and over
+    def start_climber(self):
+        self.rounds(self.classes)
+
+    def _epics(self):
+        """Every epic that anybody in the crew owns, wherever it's got to: worn, carried, in the chest, or at home with them."""
+        from world.recruit_manager import get_recruit_manager
+        out = collections.Counter()
+        party = self.sm.get_party()
+        for m in list(party.members) + list(party.bench):
+            for i in list(m.equipment.slots.values()) + list(m.inventory) + list(getattr(m, "prestige_chest", None) or ()):
+                if str(getattr(i, "name", "")).startswith("Counted "):
+                    out[i.name] += 1
+        here = {getattr(m, "recruit_id", None) for m in list(party.members) + list(party.bench)}
+
+        def dig(o):
+            if isinstance(o, dict):
+                if str(o.get("name", "")).startswith("Counted "):
+                    out[o["name"]] += 1
+                for v in o.values():
+                    dig(v)
+            elif isinstance(o, (list, tuple)):
+                for v in o:
+                    dig(v)
+        from entities.guild_bank import get_guild_bank
+        for bank in (getattr(party, "bank", None), get_guild_bank()):
+            if bank is not None and hasattr(bank, "to_dict"):
+                dig(bank.to_dict())
+        for rid, snap in get_recruit_manager().dismissed_characters.items():
+            if rid not in here:
+                dig(snap)
+        return out
+
+    def _whole(self, when, want):
+        got = self._epics()
+        if got != want:
+            self.note("wrong", f"gear went missing or doubled {when}", f"gone: {dict(want - got)}  extra: {dict(got - want)}")
+            return got
+        return want
+
+    def do_climber(self):
+        from entities.loot_generator import LootGenerator
+        from world import asher, challenges as CH, constellation as C, player_difficulty as PD, prestige as P, quest_mail, testing as T
+        from world.quest import QuestStatus
+        from world.quest_manager import get_quest_manager
+        from world.recruit_manager import get_recruit_manager
+        from world.start_zones import get_available_starts
+        qm, rm, gen, rng = get_quest_manager(), get_recruit_manager(), LootGenerator(), self.rng
+        cls = self.job()
+        p = self.hero(cls=cls, level=60)
+        party = self.sm.get_party()
+        PD._PARTY = party
+        T.open_the_sky()
+        for q in qm.quests.values():
+            q.status, q.done_before = QuestStatus.COMPLETED if q.quest_id == P.QUEST else QuestStatus.NOT_STARTED, False
+        rm.recruited_ids.clear()
+        rm.dismissed_characters.clear()
+        CH.state(party)["kept"].clear()
+        CH.begin(party)
+        for rid in rng.sample([r for r in rm.recruits if r != "asher"], 7):
+            m = rm.recruits[rid].build_character(60)
+            if party.add_member(m):
+                rm.mark_recruited(rid)
+        count = 0
+        for m in list(party.members) + list(party.bench):
+            for slot in ("chest", "legs", "main_hand", "ring"):
+                it = gen.generate_item_for_class(m.char_class, 60, slot=slot, rarity="epic")
+                if it is None:
+                    continue
+                count += 1
+                it.name, it.required_level = f"Counted {count}", 60
+                if not m.equipment.equip(it):
+                    m.inventory.append(it)
+        want = self._epics()
+        for climb in range(1, rng.choice([3, 6, 11, 12]) + 1):
+            self.trail.append(f"climb {climb} as a {cls}")
+            # ---- before it: some of the sky, a build or two, and somebody sent home
+            for m in rng.sample(party.members, min(2, len(party.members))):
+                C.suggest(m)
+                if m.stars:
+                    C.save_build(m, "one")
+                    for _ in range(4):
+                        C.give_back(m, rng.choice(m.stars)) if m.stars else None
+                    C.use_build(m, 0)
+                if C.left(m) < 0:
+                    self.note("wrong", "more stars than points", f"{m.char_class}: {C.left(m)}")
+            if rng.random() < .5:
+                others = [m for m in list(party.members) + list(party.bench) if m is not p and getattr(m, "recruit_id", None)]
+                if others:
+                    m = rng.choice(others)
+                    rm.dismiss(m)
+                    party.remove_member(m)
+                    want = self._whole("when somebody was sent home", want)
+            ok, line = P.prestige(self.sm, p, rng.choice(get_available_starts()).start_id)
+            if not ok or p.level != 1 or p.prestige_level != climb:
+                self.note("wrong", "a prestige didn't take", f"climb {climb}: {line}")
+                return
+            want = self._whole("in a prestige", want)
+            self.zm = self.sm._live_zone_manager()
+            behind = [(m.name, m.prestige_level) for m in list(party.members) + list(party.bench) if getattr(m, "recruit_id", None) not in (None, "asher") and m.prestige_level < climb - P.BEHIND]
+            if behind:
+                self.note("wrong", "a companion's too far behind", str(behind))
+            # ---- at level 1: challenges, one of them dropped, and a save
+            for cid in rng.sample(list(CH.C), 6):
+                no = CH.why_not(cid, party)
+                ok, _line = CH.pick(cid, party)
+                if ok == bool(no):
+                    self.note("wrong", "a challenge says one thing and does another", f"{cid}: {no}")
+            on = [c["id"] for c in CH.active(party)]
+            if any(o in CH.C[c].get("clash", ()) for c in on for o in on):
+                self.note("wrong", "two challenges that don't go together", str(on))
+            if on and rng.random() < .5:
+                CH.drop(on[0], party)
+            on = [c["id"] for c in CH.active(party)]
+            self.sm.current_state = self.GS.OVERWORLD
+            self.sm.transition_to(self.GS.BANK)
+            for _ in range(8):
+                rng.choice([self.a_click, self.a_wheel])()
+                self.frame()
+            self.a_out()
+            self.sm.current_state = self.GS.OVERWORLD
+            self.a_save()
+            party, p = self.sm.get_party(), self.sm.get_party().player
+            PD._PARTY, qm, rm = party, get_quest_manager(), get_recruit_manager()
+            if [c["id"] for c in CH.active(party)] != on:
+                self.note("wrong", "a save changed the challenges", f"{on} -> {[c['id'] for c in CH.active(party)]}")
+            want = self._whole("in a save", want)
+            # ---- somebody at home's asked back, as they'd be asked
+            home = [r for r in rm.dismissed_characters if r != "asher"]
+            if home and rng.random() < .7:
+                rid = rng.choice(home)
+                if not rm.block_reason(rm.recruits[rid], p.level):
+                    m = rm.build_or_restore(rm.recruits[rid], p.level)
+                    if m is not None and party.add_member(m):
+                        rm.mark_recruited(rid)
+                        want = self._whole("when somebody came back", want)
+            # ---- up again, with whatever the post brings
+            crew = list(party.members) + list(party.bench)
+            seen = set()
+            while p.level < 60:
+                for m in crew:
+                    if m.level < 60 and m.level <= p.level:
+                        m.level_up()
+                if CH.can_pick(party):
+                    self.note("wrong", "a challenge can be picked past level 1", f"level {p.level}")
+                if CH.active(party) and p.level == 30:
+                    self.frame()
+                for r in quest_mail.rows():
+                    if r["id"] in seen or r["id"] in party.mail.sent_starters or not quest_mail.due(r, party, qm):
+                        continue
+                    seen.add(r["id"])
+                    party.mail.sent_starters.add(r["id"])
+                    qid = r["quest_id"]
+                    if r["trigger"].get("prestige", 0) > climb:
+                        self.note("wrong", "a letter came a climb early", r["id"])
+                    guard = 0
+                    while qid and guard < 12:
+                        guard += 1
+                        q = qm.quests.get(qid)
+                        if q is None or q.status != QuestStatus.NOT_STARTED or not qm.accept_quest(qid, p.level, p):
+                            break
+                        him = asher.sync(party, asher.road()["with"].get(qid, [""])[0])
+                        if (him == "came") != (qid in asher.road()["with"]):
+                            self.note("wrong", "Asher's in the wrong place", f"{qid}: {him}")
+                        for o in q.objectives:
+                            o.progress = o.count
+                        q.status = QuestStatus.READY_TO_TURN_IN
+                        asher.sync(party, "")
+                        if not qm.turn_in_quest(qid, p, party):
+                            self.note("wrong", f"wouldn't be turned in {qid}", str(qm.last_error))
+                        p.inventory[:] = [i for i in p.inventory if str(getattr(i, "name", "")).startswith("Counted ")]
+                        qid = q.next_quest_id
+            if any(asher.is_him(m) for m in list(party.members) + list(party.bench)):
+                self.note("wrong", "Asher never left", f"climb {climb}")
+            CH.tick(party)
+            want = self._whole("on the way up", want)
+            worn = [m.name for m in crew if getattr(m, "prestige_chest", None) and m.level >= 60 and [i for i in m.prestige_chest if (i.required_level or 1) <= 60]]
+            if worn and "green" not in on:
+                self.note("feels off", "something's still in the chest at 60", f"climb {climb}: {worn}")
+        self.a_save()
+        self._whole("at the end", want)
 
     # ---------------------------------------------------------------- keeping things
     def start_hoarder(self):
