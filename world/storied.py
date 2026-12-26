@@ -68,6 +68,16 @@ def by_zone():
     return out
 
 
+def yours(sid, player):
+    """Whether it's anywhere at all yet: some of them only are once you've prestiged so many times (`prestige`)."""
+    return int(getattr(player, "prestige_level", 0) or 0) >= int(everything()[sid].get("prestige", 0) or 0)
+
+
+def how_many(player):
+    """How many there are to find, for somebody who's got this far."""
+    return sum(yours(sid, player) or sid in found(player) for sid in everything())
+
+
 def in_zone(zone):
     from world.zone_keys import zone_key
     return by_zone().get(zone_key(zone or ""), [])
@@ -204,7 +214,7 @@ def at(zone, x, y, player, reach=1):
     for sid in in_zone(zone):
         d = everything()[sid]
         far = max(abs(d["x"] - x), abs(d["y"] - y))
-        if far <= reach and sid not in mine and (best is None or far < best[0]):
+        if far <= reach and sid not in mine and yours(sid, player) and (best is None or far < best[0]):
             best = (far, sid)
     return best[1] if best else None
 
@@ -212,7 +222,7 @@ def at(zone, x, y, player, reach=1):
 def lying(zone, player):
     """[(id, x, y)] of what's still out there in this zone, for the renderer. Never for a list, a map or a message."""
     mine = found(player)
-    return [(sid, everything()[sid]["x"], everything()[sid]["y"]) for sid in in_zone(zone) if sid not in mine]
+    return [(sid, everything()[sid]["x"], everything()[sid]["y"]) for sid in in_zone(zone) if sid not in mine and yours(sid, player)]
 
 
 def _give(player, item):
@@ -237,6 +247,8 @@ def counts(player):
     """{zone name: (found, how many there are)} for the pages. The count, and never a hint of where."""
     mine, out = found(player), {}
     for sid, d in everything().items():
+        if not (yours(sid, player) or sid in mine):
+            continue
         a, b = out.get(d["zone"], (0, 0))
         out[d["zone"]] = (a + (sid in mine), b + 1)
     return out

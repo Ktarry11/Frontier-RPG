@@ -463,7 +463,7 @@ class CollectionScreen(BaseScreen):
                 rows = C.by_tab(tab)
                 counts[tab] = (sum(1 for e in rows if C.learned(e["id"])), len(rows))
             from world import storied as S
-            counts["storied"] = (len(S.found(self.state_manager.player)), len(S.everything()))
+            counts["storied"] = (len(S.found(self.state_manager.player)), S.how_many(self.state_manager.player))
             everything = C.entries()
             score = None
             if self.tab == "achievement":
