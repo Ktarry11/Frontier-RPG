@@ -366,6 +366,7 @@ class Player(Monkey):
             self.note("wrong", f"nobody can wear {d['name']}", f"{d['slot']} {d.get('weapon_type')} {d.get('armor_type')}")
             return
         p = self.hero(cls, level=lv)
+        p.prestige_level = max(getattr(p, "prestige_level", 0) or 0, int(d.get("prestige") or 0))       # some only lie about for somebody who's been round
         self.zm.transition_to_zone(d["zone"], d["x"], d["y"], via_portal=False)
         self.sm.current_state = self.GS.OVERWORLD
         self.frame()
@@ -394,7 +395,7 @@ class Player(Monkey):
             if not ok:
                 self.note("wrong", f"chapter of {d['name']}", why)
         p.recalculate_stats() if hasattr(p, "recalculate_stats") else None
-        p.equipment.unequip(item.slot) if hasattr(p.equipment, "unequip") else None
+        p.equipment.unequip(item.slot) if hasattr(p.equipment, "unequip") and getattr(item, "slot", None) else None
         self.sm.transition_to(self.GS.INVENTORY)
         self.frame()
         self.sm.states[self.GS.INVENTORY]._draw_item_tooltip(self.sm.states[self.GS.INVENTORY].renderer.screen if hasattr(
