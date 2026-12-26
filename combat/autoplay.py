@@ -62,7 +62,7 @@ def allow(player, party, on):
 
 def can_have(member, player):
     """Only recruits, and only when the game's own switch is on: never your own character, never a friend's."""
-    return allowed(player) and bool(getattr(member, "recruit_id", None)) and member is not player
+    return allowed(player) and bool(getattr(member, "recruit_id", None) or getattr(member, "finder_guest", None)) and member is not player
 
 
 def is_on(member, player):

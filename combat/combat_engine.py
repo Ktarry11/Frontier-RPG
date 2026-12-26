@@ -1777,6 +1777,14 @@ class CombatEngine:
                                             boss=any(getattr(e, "is_boss", False) for e in self.enemies))
         except Exception:
             pass
+        # a stranger from the dungeon finder has a word to say when the last boss goes down
+        try:
+            from world import dungeon_finder
+            for e in self.enemies:
+                if getattr(e, "is_boss", False):
+                    dungeon_finder.on_fight(self.party, True, e.name)
+        except Exception as exc:                                   # noqa: BLE001
+            print(f"WARNING: dungeon finder line failed: {exc}")
 
         # XP is summed across every enemy, then awarded to the whole roster.
         # Active members get full value, benched get a reduced share.

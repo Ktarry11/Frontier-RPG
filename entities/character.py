@@ -491,6 +491,8 @@ class Character(StatusEffectMixin):
         # a recruit who plays their own turns, and whether this game allows it at all: both off (combat/autoplay.py)
         self.auto_battle = False
         self.auto_battle_allowed = False
+        # a stranger from the dungeon finder: which one (world/dungeon_finder.py). Their gear's their own
+        self.finder_guest = None
         self.recruit_id = None
         self.backstory = ""
 
@@ -4927,6 +4929,7 @@ class Character(StatusEffectMixin):
             "party_role": self.party_role,
             "auto_battle": self.auto_battle,
             "auto_battle_allowed": self.auto_battle_allowed,
+            "finder_guest": self.finder_guest,
             "recruit_id": self.recruit_id,
             "backstory": self.backstory,
             "background_sections": self.background_sections,
@@ -4968,6 +4971,7 @@ class Character(StatusEffectMixin):
         char.party_role = data.get("party_role") or None
         char.auto_battle = bool(data.get("auto_battle"))
         char.auto_battle_allowed = bool(data.get("auto_battle_allowed"))
+        char.finder_guest = data.get("finder_guest")
         char.locked_spec = data.get("locked_spec")
         char.recruit_id = data.get("recruit_id")
         char.backstory = data.get("backstory", "")
@@ -5278,7 +5282,7 @@ class Character(StatusEffectMixin):
         # same "the real enforcement point every path funnels through, not
         # just a cosmetic UI restriction" approach used for Shoot/Wand's
         # ranged-weapon gate in combat/combat_engine.py.
-        if getattr(self, "recruit_id", None) == "asher_coleman":
+        if getattr(self, "recruit_id", None) == "asher_coleman" or getattr(self, "finder_guest", None):
             return False
 
         if slot is None:
@@ -5369,7 +5373,7 @@ class Character(StatusEffectMixin):
         """
         # Same lock as equip_item above - Asher's gear can't be removed
         # either, not just "can't be replaced".
-        if getattr(self, "recruit_id", None) == "asher_coleman":
+        if getattr(self, "recruit_id", None) == "asher_coleman" or getattr(self, "finder_guest", None):
             return False
         # FRIENDSHIP: a recruit who doesn't know you well yet, or a proud one, won't hand gear
         # over (bonds design, decision 9). The refusal is said out loud, and nothing moves.

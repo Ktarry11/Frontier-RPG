@@ -1429,6 +1429,10 @@ class PartyScreen(BaseScreen):
             else:
                 buttons.append(("dismiss", "Dismiss"))
 
+        # a stranger from the dungeon finder is here for the run: you can look, but they look after themselves
+        if getattr(member, "finder_guest", None):
+            buttons = [b for b in buttons if b[0] not in ("gear", "talents", "skills", "background", "soul", "bench")]
+
         # start high enough that every row fits in the panel (a ninth button made three rows)
         per_row = max(1, (panel.width - 32 + gap) // (btn_w + gap))
         rows = (len(buttons) + per_row - 1) // per_row
