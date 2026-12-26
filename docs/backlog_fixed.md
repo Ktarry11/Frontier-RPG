@@ -52,6 +52,12 @@ Secrets stay counts and names only here too.
 |---|---|---|
 | The first eight of the gag maps: a cup, a ship's wheel, a crown, a keyhole, a spade, a hat, a jack-in-the-box and a swan | Redrawn and rewritten as a burial vault, a flooded hold, a frozen court, the far side of a seal, a plague pit, a sealed study, a workshop and a garden gone wild (`docs/place_standard.md`) | qa_mythic |
 
+## 25 Dec 2026 (the last twenty-nine mythics)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Twenty-nine dungeons with a heroic still had no mythic wing | Batches ten to thirteen (`tools/handbuilt_mythic_wings_10.py` to `_13.py`). Every dungeon that should have a wing has one now, 101 of them, and the whole list's in `docs/mythic_design.md` | qa_mythic |
+
 ## 25 Dec 2026 (the ninth eight mythics)
 
 | What was wrong | What fixed it | Guard |
