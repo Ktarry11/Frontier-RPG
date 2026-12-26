@@ -502,7 +502,7 @@ def open_the_sky():
     from world.quest import QuestStatus
     from world.quest_manager import get_quest_manager
     get_quest_manager().quests[prestige.QUEST].status = QuestStatus.COMPLETED
-    constellation.OPEN_TO = 6
+    constellation.OPEN_TO = 8
     return "Every star can be reached until you close the game. Press X."
 
 

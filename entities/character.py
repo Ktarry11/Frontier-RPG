@@ -133,7 +133,8 @@ class Character(StatusEffectMixin):
         self.prestige_level = 0
         self.prestige_points = 0                  # from before the constellation; nothing spends it
         # THE PRESTIGE CONSTELLATION (world/constellation.py): the stars that are lit, and which half of each choice
-        self.stars, self.star_picks, self.free_sky = [], {}, False
+        self.stars, self.star_picks, self.star_seconds, self.free_sky = [], {}, {}, False
+        self.star_plan = {"stars": [], "picks": {}}              # what they mean to light one day
         self.prestige_chest = []                  # what they were wearing when they began again (world/prestige.py)
 
         # Cosmetic appearance only - see world/race_registry.py for how
@@ -2793,6 +2794,7 @@ class Character(StatusEffectMixin):
             if self.training_enabled and getattr(ability, "trainable", False):
                 trained = self.trained_ranks.get(ability.ability_id, 0)
             ability.refresh_rank_for_level(self.level, trained)
+        self._star_knows = None
         self._autofill_hotbar()
 
     #: Ranks whose level requirement is at or below this are taught for free the moment you qualify (the starter kit).
@@ -2928,6 +2930,9 @@ class Character(StatusEffectMixin):
         immediately after every point change rather than waiting for the
         next level-up to notice.
         """
+        if getattr(self, "stars", None) is not None:              # what the constellation lends (world/constellation.py)
+            from world.constellation import sync_borrowed
+            sync_borrowed(self)
         unlocked_ids = set(self.get_talent_unlocked_abilities())
         newly = False
         # Any ability that one of this character's talent nodes grants ("unlock_ability") is talent-gated, whether or not
@@ -2947,7 +2952,7 @@ class Character(StatusEffectMixin):
             if not ability.requires_talent:
                 continue  # no talent gate on this ability - never touched here
             was = getattr(ability, "is_learned", True)
-            ability.talent_unlocked = ability.ability_id in unlocked_ids
+            ability.talent_unlocked = ability.ability_id in unlocked_ids or bool(getattr(ability, "borrowed_from", None))
             # Re-derive is_learned right away.  Spending a point only flipped talent_unlocked, and is_learned was only
             # recomputed on the next level-up/load, so a freshly taken talent did not teach its spell until then.
             ability.refresh_rank_for_level(self.level)
@@ -4123,9 +4128,9 @@ class Character(StatusEffectMixin):
         # absorb shields active takes this whole block as a cheap no-op
         # loop over zero matching effects, identical to before this
         # existed.
-        if getattr(self, "stars", None):
+        if getattr(self, "stars", None) or getattr(self, "_law", None):
             from combat import laws as _laws
-            amount = _laws.taken(self, amount)
+            amount = _laws.taken(self, amount, attacker)
         if hasattr(self, "_effects") and amount > 0:
             # A SHIELD HAS TO SAY SO. This used to soak the hit and
             # `return 0` in silence, so the log read "uses Crushing Blow for
@@ -4851,7 +4856,7 @@ class Character(StatusEffectMixin):
             "talent_points_available": self.talent_points_available,
             "prestige_level": self.prestige_level,
             "prestige_points": self.prestige_points,
-            "stars": list(self.stars), "star_picks": dict(self.star_picks), "free_sky": bool(self.free_sky),
+            "stars": list(self.stars), "star_picks": dict(self.star_picks), "star_seconds": dict(getattr(self, "star_seconds", None) or {}), "free_sky": bool(self.free_sky), "star_plan": getattr(self, "star_plan", None) or {},
             "prestige_chest": [dict(i.to_dict(), _chest_slot=getattr(i, "_chest_slot", None)) for i in self.prestige_chest],
             "experience": self.experience,
             "rested_xp": int(getattr(self, "rested_xp", 0) or 0),
@@ -4969,7 +4974,10 @@ class Character(StatusEffectMixin):
         char.prestige_points = data.get("prestige_points", 0)
         char.stars = [s for s in data.get("stars") or [] if isinstance(s, str)]
         char.star_picks = {k: int(v) for k, v in (data.get("star_picks") or {}).items()}
+        char.star_seconds = {k: int(v) for k, v in (data.get("star_seconds") or {}).items()}
         char.free_sky = bool(data.get("free_sky"))
+        _plan = data.get("star_plan") or {}
+        char.star_plan = {"stars": [s for s in _plan.get("stars") or [] if isinstance(s, str)], "picks": {k: int(v) for k, v in (_plan.get("picks") or {}).items()}}
         for d in data.get("prestige_chest") or []:
             from entities.item import Item
             item = Item.from_dict(d)

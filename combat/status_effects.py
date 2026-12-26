@@ -2133,6 +2133,9 @@ class StatusEffectMixin:
                         _eng.credit_tick_threat(_src, self, dealt, True)
                     except Exception:                          # noqa: BLE001
                         pass
+                if dealt > 0 and getattr(_src, "stars", None):
+                    from combat import laws as _laws
+                    messages.extend(_laws.tick(_src, self, dealt, True))
                 # A CURSE THAT TENDS THE PARTY (Wave 4, Graham): each tick heals the caster's side.
                 heal_pct = getattr(effect, "party_heal_pct", 0) or 0
                 healer = getattr(effect, "source_caster", None)
@@ -2179,6 +2182,9 @@ class StatusEffectMixin:
                         {"amount": healed, "target": self, "is_tick": True, "healed": self,
                          "ability_id": getattr(effect, "source_ability_id", None)},
                         engine=getattr(effect, "source_engine", None)) or [])
+                if healed > 0 and _hsrc is not None:
+                    from combat import laws as _laws
+                    messages.extend(_laws.tick(_hsrc, self, healed, False))
                 if getattr(effect, "tick_growth_pct", 0):
                     effect.potency = max(1, int(round(effect.potency * (1.0 + effect.tick_growth_pct / 100.0))))
                 if getattr(effect, "cleanses_each_tick", False):
