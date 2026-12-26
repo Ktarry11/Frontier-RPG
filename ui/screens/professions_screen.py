@@ -78,7 +78,7 @@ CRAFT_TABS = {
 #: THE TRADES RUN DOWN THE LEFT. They were a row of tabs right-aligned beside Close, and with all 15
 #: known the row ran off the left edge (Kyle, 14 Nov: "when eventhing is taught this needs better
 #: layout"). A column holds every trade at once, with its skill beside it.
-TAB_X = 20
+TAB_X = 30
 TAB_W = 176
 TAB_H = 30
 TAB_GAP = 4
@@ -501,13 +501,13 @@ class ProfessionsScreen(BaseScreen):
         tabs = self._tab_list()
         if self.active_tab not in {k for k, _ in tabs}:
             self.active_tab = tabs[0][0] if self.view_only and tabs else "overview"
-        base_title = {"overview": "PROFESSIONS", "smelting": "SMELTING", "upgrade": "UPGRADE GEAR",
-                      "rework": "REWORK FOUND GEAR"}.get(
-            self.active_tab, (CRAFT_TABS.get(self.active_tab, ("", "PROFESSIONS"))[1]).upper())
+        base_title = {"overview": "Professions", "smelting": "Smelting", "upgrade": "Upgrade Gear",
+                      "rework": "Rework Found Gear"}.get(
+            self.active_tab, (CRAFT_TABS.get(self.active_tab, ("", "Professions"))[1]).title())
         if subject is player and not self.view_only:
             title = base_title
         else:
-            title = f"{subject.name.upper()}'S {base_title}"
+            title = f"{subject.name}'s {base_title}"
         kit.heading(self.renderer, screen, title, (34, 18))
 
         # ---- The trades, down the left, each with its skill ----

@@ -7090,6 +7090,20 @@ def _load_universal_ability_data():
     return abilities
 
 
+def _can_ever_use(char_class, ability):
+    """Shoot and Wand are only for a class that can hold something to shoot with: a level 1 druid had both on its bar and could never use either
+    (26 Dec 2026)."""
+    need = getattr(ability, "requires_ranged_weapon", None)
+    if not need or need is True:
+        return True
+    kinds = [need] if isinstance(need, str) else list(need)
+    try:
+        from entities.proficiency import can_wear_weapon_type
+        return any(can_wear_weapon_type(char_class, k) for k in kinds)
+    except Exception:       # noqa: BLE001
+        return True
+
+
 def get_class_abilities(char_class):
     """Get the ability book for a class, loaded from data/abilities/.
 
@@ -7108,7 +7122,9 @@ def get_class_abilities(char_class):
         ability.trainable = not ability.requires_talent
         book.add_ability(ability)
     for entry in _load_universal_ability_data():
-        book.add_ability(_ability_from_data(entry))
+        ability = _ability_from_data(entry)
+        if _can_ever_use(char_class, ability):
+            book.add_ability(ability)
     # Flash Heal costs about what Heal does and heals less; Greater Heal costs more (combat/mana_economy.py)
     from combat.mana_economy import apply_heal_ladder
     apply_heal_ladder(book.get_all_abilities())

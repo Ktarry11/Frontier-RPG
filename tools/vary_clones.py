@@ -103,7 +103,12 @@ def solve(item, mix, lean):
     prim = {k: v for k, v in (item.get("primary_stats") or {}).items() if v}
     if not prim:
         return None
-    if lean and len(prim) > 1:
+    if lean == 2:                                                   # still nothing: spirit for stamina, or the other way about
+        swap = {"spirit": "stamina", "stamina": "spirit"}
+        if len({swap.get(k, k) for k in prim}) < len(prim) or not set(prim) & set(swap) or "intellect" not in prim:
+            return None
+        prim = {swap.get(k, k): v for k, v in prim.items()}
+    elif lean and len(prim) > 1:
         ks = list(prim)
         prim = dict(zip(ks, [prim[k] for k in ks[1:] + ks[:1]]))        # the same stats, weighted the other way
     rest, tot = 1 - sum(mix.values()), sum(prim.values())
@@ -111,7 +116,11 @@ def solve(item, mix, lean):
     def at(size):
         new["primary_stats"] = {k: max(1, int(round(size * rest * v / tot))) for k, v in prim.items()}
         new["secondary_stats"] = {k: int(round(size * w / COST.get(k, STAT_MOD.get(k, 1.0)))) for k, w in mix.items()}
-        return (C.budget_ratio(new) or 0) / C.target_for(new)
+        r = C.budget_ratio(new)
+        return worth(new) / worth(item) if r is None else r / C.target_for(new)      # held things have no line of their own, so they keep the worth they had
+
+    def worth(i):
+        return sum((i.get("primary_stats") or {}).values()) + sum(v * COST.get(k, STAT_MOD.get(k, 1.0)) for k, v in (i.get("secondary_stats") or {}).items())
 
     lo, hi = 1.0, 400.0
     for _ in range(24):
@@ -165,7 +174,7 @@ def fix(files):
             mixes = MIXES[_role(same[0])]
             mixes = mixes + [{k: round(w * f, 3) for k, w in m.items()} for f in (.8, 1.25) for m in mixes]
             done = None
-            for lean in (False, True):
+            for lean in (0, 1, 2):
                 for j in range(len(mixes)):
                     new = solve(same[0], mixes[(n + j) % len(mixes)], lean)
                     if new and not any(close(sig(new)[1], st) for st in taken[key[0]]):

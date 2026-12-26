@@ -34,7 +34,7 @@ class CastScreen(BaseScreen):
     # to clear the large font's full line height, or the header's descenders
     # are sliced off by the panel border - which is exactly what "Party" and
     # "Hero's Spells" were doing at the old 25px separation.
-    HEADER_Y = 68
+    HEADER_Y = 58
     PANEL_Y = 112
     PANEL_BOTTOM_MARGIN = 40
 
@@ -610,7 +610,7 @@ class CastScreen(BaseScreen):
 
         actor = self.selected_caster
         if actor is None:
-            self.renderer.draw_text(screen, "No party members available.",
+            self.renderer.draw_text(screen, "Pick somebody on the left to see their spells.",
                                     (self.ABILITY_X + 10, self.ABILITY_Y + 10),
                                     font_size=16, color=kit.CREAM_DIM)
             return
