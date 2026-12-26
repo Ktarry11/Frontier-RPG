@@ -108,12 +108,12 @@ it's what's already there made to mean something. It isn't more quests, more peo
 - Somebody who's the right level for the way in never meets the zone's highest creatures. The levels climb from the way in to the far side, and from the first map to the last.
 - It matters less from about 50 on, when everybody has a full party and good gear.
 - `tools/levelling_zone.py` refuses a map that runs over more than 5 levels (4 from level 20 to 50), and a creature that's outside its map's levels.
-- The first one done this way is The Undelivered (24 to 27) and The Long Address (26 to 29), the back and the front of one envelope.
+- The first one done this way is The Undelivered (24 to 27) and The Long Address (26 to 29), a chalk dale and the high down over it.
 
 ## Not too tacky (Kyle, 24 Dec 2026: "Also don't make the zones *TOO* tacky.")
 
-- **A place first, a picture second.** It's a real landscape, with trees and grass and weather that you'd believe, and the drawing is something that you work out from the map. If the drawing's the first thing that you see at eye level, then it's too loud.
-- **He's said it twice** (25 Dec 2026, after the Penny, the Snow Globe and the Mantelpiece: "Remember not too tacky bro. Lots of good zones though"). Those three are as far as it goes. The next zones are country first: hills, coast, forest, ruins, with one strange thing in them, and the map isn't an object.
+- **A place, and not a picture of a thing.** It's a real landscape, with trees and grass and weather that you'd believe. Nothing's outline is an object any more: the envelope, the penny, the snow globe, the
+  fireplace and the rest were all drawn again on 25 Dec 2026 ("these are real places bro"). A hill figure, a shadow or a ring of banks in a real landscape is fine.
 - **One strange thing to a zone.** Everything else in it is ordinary, and takes that one thing seriously.
 - **Quiet colours.** Nothing at full brightness over a big area: no pure red, no blazing gold, no ink-blue stripes. Lay it darker and duller than the texture was drawn.
 - **People aren't there to be funny.** They've got jobs and troubles, and some of them happen to be funny about it. No jokes about droppings and the like. About one creature name in three can be a wink, and the rest are what you'd call the thing if it lived there.

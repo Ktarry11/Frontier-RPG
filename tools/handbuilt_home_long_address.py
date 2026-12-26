@@ -1,15 +1,15 @@
 """
 Hand-built The Long Address (224x168), level 26-29, over the edge from the Undelivered (docs/undelivered_brief.md, 24 Dec 2026).
 
-THE DRAWING. It's the front of the envelope, and you'd never know: green downs under white cliffs, with oak hangers and a windmill, and long lines cut in the turf down to the
-chalk, the way people cut horses and giants. It's only from the
-map that you can see it's handwriting. There's a stamp in the top right-hand corner, a postmark beside it, and the ink's been knocked over at the bottom left.
+THE PLACE. High chalk down, all of it, with white cliffs under the edge, oak hangers and a windmill. Somebody's cut long lines in the turf down to the chalk, the way people cut
+horses and giants, and the grass has had most of them back. You'd have to be a bird to see that it's handwriting. There's a great old court of blue tile up in the corner with
+steps to it, a double ring of bank and ditch beside that, and a black tarn at the bottom of the hill.
 
-    The Address ............. the middle (112,92): three lines of it
-    The Stamp ............... the top right corner (190,34): the Dead Letter Office
-    The Cancelled Ground .... next to it (140,44): two rings and four long waves
-    The Sender's Corner ..... the top left (44,36): a cottage with nobody in it
-    The Blot ................ the bottom left corner (36,134): the Inkwell
+    The Address ............. the middle (112,92): what's left of it
+    The Stamp ............... the blue court (190,34): the Dead Letter Office
+    The Cancelled Ground .... next to it (140,44): the old double ring
+    The Sender's Corner ..... the north-west (44,36): a cottage with nobody in it
+    The Blot ................ the black tarn (36,134): the Inkwell
     The Lower Edge .......... the south-east (170,132): birches, and the road to Arathi
 
 HARD CONTRACTS (world/homebrew_zones.py)
@@ -36,42 +36,44 @@ SHEET = K.sheet(
     lake_shallow=(_D + "dw_black_pond.png", 1.3, 0.6, (0.7, 0.78, 1.2)), lake_deep=(_D + "dw_black_pond.png", 0.95, 0.6, (0.7, 0.76, 1.2)), stream_bed=_D + "dw_black_pond.png",
     beach=(_F + "fe_river_mud.png", 0.86, 0.7, (0.86, 0.9, 1.08)), wet_sand=(_F + "fe_river_mud.png", 0.62, 0.7, (0.8, 0.88, 1.12)), rocky_ground=(_S + "sk_white_stone.png", 1.0, 0.5, (1.0, 0.99, 0.94)),
     cliff_a=(_S + "sk_white_stone.png", 1.3, 0.6, (1.0, 0.99, 0.95)), cliff_b=(_S + "sk_white_stone.png", 1.2, 0.6, (1.0, 0.99, 0.95)), satyr_earth=(_F + "fe_leaf_litter.png", 0.9, 0.5, (0.94, 1.0, 0.86)))
-L_, T_, R_, B_ = 12, 14, 212, 156
 S = Shapes(W, H, 613)
-SHEETP = S.rect(L_, T_, R_, B_, 5.0, 1) + S.rect(-8, 78, 20, 93, 0.3, 2) + S.rect(204, 86, 232, 101, 0.3, 3)
-STAMP = S.rect(168, 16, 212, 54, 0.05, 30)
-#: the perforations: a bite out of the edge every four tiles, where it's stuck over the paper
-BITES = S.many([S.ell(168, y, 1.4, 1.4) for y in range(18, 55, 4)] + [S.ell(x, 54, 1.4, 1.4) for x in range(170, 213, 4)])
-STAMPRIM = STAMP - S.rect(171.5, 19.5, 208.5, 50.5)
-FRANK = S.many([S.ring(166, 48, 13, 0.9, 0.1, 33), S.ring(166, 48, 9.5, 0.7, 0.1, 34)] + [S.stroke([(x, 44 + 4 * i + (1.6 if (x // 6) % 2 else -1.6)) for x in range(116, 153, 6)], 1.0, 0.05, seed=35 + i) for i in range(4)])
+DOWN = S.poly([(14, 60), (26, 36), (22, 22), (48, 16), (76, 24), (100, 14), (132, 19), (156, 13), (186, 10), (211, 16), (214, 44), (204, 66), (212, 84), (213, 104), (202, 122), (211, 144), (186, 155), (156, 148), (128, 157), (96, 150), (70, 157), (40, 154), (12, 156), (16, 126), (24, 108), (13, 96)], 3.4, seed=1) \
+    + S.rect(-8, 78, 26, 93, 0.3, 2) + S.rect(200, 86, 232, 101, 0.3, 3) + S.ell(30, 130, 10, 9, 0, 1.0, 4)
+#: a cliff or two standing out in it, with the down going round them
+STACKS = S.many([S.poly([(88, 34), (104, 38), (120, 36), (118, 43), (100, 46), (86, 42)], 1.6, seed=5), S.poly([(192, 104), (206, 108), (200, 115), (186, 112)], 1.4, seed=6), S.poly([(76, 134), (94, 132), (98, 140), (82, 142)], 1.4, seed=7), S.poly([(24, 60), (40, 62), (44, 70), (28, 70)], 1.4, seed=8)])
+#: the court: blue tile, and the weather's had the edges of it
+STAMP = S.poly([(170, 20), (186, 16), (208, 18), (210, 34), (207, 50), (192, 54), (174, 52), (168, 38)], 1.8, seed=30) + S.ell(172, 57, 3, 2, 0, 0.6, 31) + S.ell(164, 28, 2.4, 2, 0, 0.6, 32)
+#: a double ring, as old as anything on the down, with a way in on the south-west
+FRANK = S.ring(142, 46, 15, 1.1, 0.7, 33, 0.86) + S.ring(142, 46, 10.5, 0.8, 0.6, 34, 0.86) - S.ell(130, 56, 7, 6, 0, 0.6, 35) - S.ell(154, 40, 4, 4, 0, 0.6, 36)
 
 
-def _hand(x0, x1, y, amp, seed):
-    """A line of somebody's handwriting."""
+def _hand(x0, x1, y0, y1, amp, seed, gone):
+    """A line of somebody's handwriting, going along the slope. `gone`: where the turf's grown back over it."""
     import math
     import random
     r = random.Random(seed)
     pts, x, k = [], x0, 0
     while x < x1:
-        pts.append((x, y + math.sin(k * 1.35) * amp * r.uniform(0.5, 1.15) + (r.uniform(-4, -2) if r.random() < .14 else 0)))
-        x, k = x + 1.9, k + 1
-    return S.stroke(pts, 1.0, 0.05, seed=seed)
+        f = (x - x0) / (x1 - x0)
+        pts.append((x, y0 + (y1 - y0) * f + math.sin(f * math.pi) * 3 + math.sin(k * 1.15) * amp * r.uniform(0.5, 1.2)))
+        x, k = x + 2.4, k + 1
+    return S.stroke(pts, 0.95, 0.35, seed=seed) - S.many([S.ell(gx, y0 + (y1 - y0) * (gx - x0) / (x1 - x0) + 2, w, 8, 0, 1.0, seed + 40 + i) for i, (gx, w) in enumerate(gone)])
 
 
-#: three lines, a good long way apart, with a road's width between the words
-ADDRESS = S.many([_hand(70, 100, 78, 2.6, 61), _hand(110, 158, 78, 2.6, 62), _hand(62, 92, 98, 2.6, 63), _hand(102, 128, 98, 2.6, 64), _hand(138, 164, 98, 2.6, 65), _hand(70, 112, 118, 2.6, 66), _hand(124, 160, 118, 2.6, 67)])
-#: whoever sent it, very small, in the top corner
-SENDER = S.many([S.stroke([(x, y) for x in range(22, 22 + ln, 7)], 0.7, 0.15, smooth=False, seed=80 + i) for i, (y, ln) in enumerate(((24, 34), (30, 42), (36, 28)))])
-BLOT = S.many([S.ell(33, 143, 9, 6, 0, 1.0, 70), S.ell(47, 137, 4.6, 3.2, 20, 0.6, 71), S.ell(20, 146, 3.6, 3, 0, 0.6, 72), S.ell(54, 148, 3, 2.4, 0, 0.4, 73), S.ell(60, 142, 1.8, 1.5, 0, 0.3, 74), S.ell(25, 121, 2.6, 2.0, 0, 0.3, 75)])
-STAIN = S.many([S.ell(36, 140, 22, 13, 0, 3.0, 76), S.ell(60, 146, 8, 5, 0, 1.6, 77)])
-LINES = ADDRESS + FRANK + SENDER
-ROCK = S.rect(-20, -20, 250, 190) - SHEETP
-ROADS = {"main": ([(-2, 85), (24, 87), (58, 88), (104, 88), (134, 88), (172, 90), (226, 93)], 2.6), "stamp": ([(172, 90), (182, 74), (188, 60), (190, 36)], 2.2), "blot": ([(44, 88), (44, 108), (38, 122), (32, 134)], 2.2),
+ADDRESS = S.many([_hand(74, 116, 80, 74, 2.8, 61, [(92, 3)]), _hand(126, 162, 74, 79, 2.6, 62, [(150, 3)]), _hand(66, 104, 104, 98, 2.6, 63, [(82, 3)]), _hand(122, 160, 101, 108, 2.8, 65, [(138, 3)]), _hand(98, 128, 120, 117, 2.4, 66, [(112, 3)])])
+BLOT = S.poly([(20, 146), (24, 138), (36, 137), (42, 141), (52, 138), (57, 144), (50, 150), (36, 151), (24, 152)], 1.6, seed=70) + S.ell(22, 122, 2.6, 2.0, 0, 0.6, 75) + S.ell(62, 134, 2.6, 1.8, 20, 0.6, 74)
+STAIN = S.many([S.ell(38, 143, 25, 13, 0, 4.0, 76), S.ell(60, 136, 8, 5, 0, 2.0, 77), S.ell(24, 124, 7, 6, 0, 2.0, 78)])
+LINES = ADDRESS + FRANK
+#: heather over the high down, and poppies and the rest of it lower
+HEATH = S.many([S.ell(100, 58, 22, 7, 0, 3.0, 80), S.ell(182, 124, 16, 8, 0, 2.8, 81), S.ell(56, 74, 12, 7, 0, 2.4, 82), S.ell(150, 66, 14, 5, 0, 2.2, 83), S.ell(24, 46, 9, 6, 0, 2.0, 84), S.ell(110, 146, 18, 6, 0, 2.4, 85)])
+FLOWERS = S.many([S.ell(136, 132, 20, 7, 0, 2.6, 86), S.ell(88, 118, 14, 6, 0, 2.4, 87), S.ell(196, 76, 9, 6, 0, 2.0, 88), S.ell(66, 36, 12, 6, 0, 2.2, 89)])
+ROCK = (S.rect(-20, -20, 250, 190) - DOWN) + STACKS
+ROADS = {"main": ([(-2, 85), (24, 87), (52, 92), (84, 88), (112, 91), (142, 88), (172, 92), (226, 93)], 2.6), "stamp": ([(172, 90), (182, 74), (188, 60), (190, 36)], 2.2), "blot": ([(44, 88), (44, 108), (38, 122), (32, 134)], 2.2),
          "corner": ([(36, 86), (40, 66), (46, 48)], 1.8)}
 #: hangers of oak along the foot of the cliffs, and copses out on the down
 WOODS = S.many([S.stroke([(18, 58), (24, 68), (20, 76)], 5, 2.0, seed=90), S.stroke([(74, 18), (96, 24), (112, 18)], 6, 2.5, seed=91), S.stroke([(74, 150), (104, 148), (132, 152), (150, 147)], 6.5, 3.0, seed=92), S.stroke([(176, 152), (202, 146), (208, 122)], 6.5, 2.5, seed=93),
                 S.ell(204, 72, 9, 7, 0, 2.0, 94), S.ell(96, 56, 7, 5, 0, 1.6, 95), S.ell(178, 118, 8, 6, 0, 1.6, 96), S.ell(68, 66, 6, 4, 0, 1.4, 97), S.ell(16, 106, 6, 7, 0, 1.4, 98)])
-KEEP_CLEAR = ADDRESS.grow(3) + FRANK.grow(2) + SENDER.grow(2) + STAMP.grow(3) + STAIN.grow(2)
+KEEP_CLEAR = ADDRESS.grow(3) + FRANK.grow(2) + STAMP.grow(3) + STAIN.grow(2)
 SPEC = ZoneSpec(NAME, W, H, ROADS, rivers=[], lakes={}, deep_shrink={}, mesas=[], ridges=[], woods=[], belts=[], clearings=[], rim={}, rock_rim={"north": 2, "south": 2}, gaps=[("ell", 4, 84, 9, 9), ("ell", 220, 92, 9, 9), ("ell", 190, 29, 8, 7), ("ell", 30, 129, 7, 7)], fords=[],
                 thicket=None, rock=ROCK, water=BLOT, water_deep=2.0, wood=WOODS, clear=KEEP_CLEAR)
 CLEARINGS = [(10, 85, 10, 8), (214, 93, 10, 8), (190, 36, 12, 10), (46, 44, 9, 7)]
@@ -103,19 +105,20 @@ def dress(L):
     # ---- sheep country: hurdles, ricks and a mill, with somebody's washing nowhere to be seen
     K.put(L, [("cs_windmill", 146, 140, 12)], road_ok=True, nudge=6)
     K.put(L, [("ek_haystack", 158, 136, 5), ("ek_farm_fence", 132, 136, 3), ("ek_farm_fence", 138, 136, 3), ("ek_farm_fence", 126, 136, 3), ("ek_scarecrow", 120, 132, 5), ("ek_haystack", 80, 54, 5), ("ek_farm_fence", 84, 66, 3), ("ek_farm_fence", 90, 66, 3)], nudge=5)
-    # ---- the Postmark
+    # ---- the double ring
     K.put(L, [("mail_sacks", 124, 30, 3), ("dw_wagon_wreck", 142, 28, 4), ("ip_crates", 114, 60, 3)], nudge=5)
     # ---- the Lower Edge
     K.put(L, [("parcel_cart", 180, 134, 4), ("ip_trunk", 128, 142, 3), ("mail_sacks", 200, 124, 3), ("ip_crates_sacks", 156, 146, 4), ("asp_boulder", 100, 144, 4)], nudge=5)
     # ---- the Blot
     K.put(L, [("na_candle_ring", 50, 122, 3), ("uc_lectern", 18, 134, 3), ("dw_bone_heap", 58, 152, 3), ("ip_chair", 44, 126, 3)], nudge=5)
-    # ---- the Stamp: a border of lamps, and a queue rope to the door
+    # ---- the blue court: lamps round it, and a queue rope to the door
     K.put(L, [("wt_rope_post", 184, 38, 2), ("wt_rope_post", 196, 38, 2), ("wt_rope_post", 184, 44, 2), ("wt_rope_post", 196, 44, 2), ("uf_warden_statue", 178, 28, 5), ("uf_warden_statue", 202, 28, 5), ("spirit_brazier", 174, 48, 3), ("spirit_brazier", 206, 48, 3), ("mail_sacks", 200, 40, 3)], solid=False, nudge=4)
 
 
 
 dress_module(globals(), SPEC, rock_h=2.6,
-             ground=[("stamp", (_C + "cs_blue_flagstones.png", 1.0, 0.6, (1.14, 1.0, 0.86)), STAMP - BITES, 9.0, 0.3, True), ("stamprim", (_S + "sk_white_stone.png", 1.3, 0.45, (1.02, 1.0, 0.96)), STAMPRIM - BITES, 11.0, 0.3, True),
-                     ("stain", (_F + "fe_river_mud.png", 0.7, 0.7, (0.84, 0.9, 1.1)), STAIN, 5.0, 2.4, True), ("ink", (_S + "sk_white_stone.png", 1.3, 0.45, (1.02, 1.0, 0.96)), LINES, 10.0, 0.5, True)],
+             ground=[("heath", (_S + "sk_heather.png", 0.92, 0.7, (1.0, 1.0, 1.0)), HEATH, 3.0, 2.6), ("flowers", ("aspen/materials/asp_wildflower.png", 1.05, 0.8, (1.0, 1.0, 0.98)), FLOWERS, 3.0, 2.4),
+                     ("stamp", (_C + "cs_blue_flagstones.png", 1.0, 0.6, (1.14, 1.0, 0.86)), STAMP, 5.0, 1.2, True),
+                     ("stain", (_F + "fe_river_mud.png", 0.7, 0.7, (0.84, 0.9, 1.1)), STAIN, 5.0, 2.4, True), ("ink", (_S + "sk_white_stone.png", 1.3, 0.45, (1.02, 1.0, 0.96)), LINES, 6.0, 0.8, True)],
              glows=[(S.many([S.ell(106, 105, 1, 1)]), (255, 200, 120), 6.0, 0.3), (S.many([S.ell(174, 49, 1, 1), S.ell(206, 49, 1, 1)]), (150, 200, 255), 5.0, 0.3)])
 K.install(globals(), SPEC, "It's all green down, and there's a wind. Somebody's cut the turf away in long white lines, right down to the chalk, and they loop, and they cross, and they stop, and they go on. You'd have to be a bird to see what it said.", 6119, TREES, CLUTTER, spacing=7.5, grove_keep=0.55)

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Companions who fight alone (combat/autoplay.py): off unless it's asked for, and every spec can do it.
+"""Companions on Auto-Battle (combat/autoplay.py): off unless it's asked for, and every spec can do it.
 
     PYTHONPATH=.:tools python3 tools/qa_autoplay.py
 
@@ -28,30 +28,30 @@ def main():
     pal.recruit_id = "ama_priest"
     party = Party(hero)
     party.add_member(pal)
-    check(not autoplay.allowed(hero) and not pal.fights_alone, "it's on for a new character")
-    pal.fights_alone = True
-    check(not autoplay.is_on(pal, hero), "a companion can fight alone with the Menu's switch off")
+    check(not autoplay.allowed(hero) and not pal.auto_battle, "it's on for a new character")
+    pal.auto_battle = True
+    check(not autoplay.is_on(pal, hero), "a companion can be on Auto-Battle with the Menu's switch off")
     autoplay.allow(hero, party, True)
-    check(autoplay.is_on(pal, hero), "a companion set to fight alone doesn't")
-    hero.fights_alone = True
+    check(autoplay.is_on(pal, hero), "a companion set to Auto-Battle isn't on it")
+    hero.auto_battle = True
     check(not autoplay.is_on(hero, hero), "your own character can be played for you")
     back = Character.from_dict(pal.to_dict())
-    check(back.fights_alone and Character.from_dict(hero.to_dict()).companions_may_fight_alone, "a save forgets it")
+    check(back.auto_battle and Character.from_dict(hero.to_dict()).auto_battle_allowed, "a save forgets it")
     old = hero.to_dict()
-    for k in ("fights_alone", "companions_may_fight_alone"):
+    for k in ("auto_battle", "auto_battle_allowed"):
         old.pop(k)
-    check(not Character.from_dict(old).companions_may_fight_alone, "an old save turns it on")
+    check(not Character.from_dict(old).auto_battle_allowed, "an old save turns it on")
 
     class Engine:
         player = hero
-    check(autoplay.acting_alone(Engine, pal), "the turn isn't theirs")
+    check(autoplay.acting_auto(Engine, pal), "the turn isn't theirs")
     e = Engine()
     autoplay.take_back(e, pal)
-    check(not autoplay.acting_alone(e, pal), "you can't take somebody back in a fight")
+    check(not autoplay.acting_auto(e, pal), "you can't take somebody back in a fight")
     autoplay.take_back(e, pal)
-    check(autoplay.acting_alone(e, pal), "you can't hand them back")
+    check(autoplay.acting_auto(e, pal), "you can't hand them back")
     autoplay.allow(hero, party, False)
-    check(not pal.fights_alone, "turning it off leaves somebody set to it")
+    check(not pal.auto_battle, "turning it off leaves somebody set to it")
 
     # everybody can: each spec takes its turns in a real fight, at a low level and at 60
     with SE.quiet():
@@ -74,7 +74,7 @@ def main():
     V.fight = real
     for b in bad:
         print("  -", b)
-    print("companions who fight alone: " + (f"FAILED ({len(bad)})" if bad else f"OK (off until it's asked for; {len(specs)} specs, {won} of {n} fights won)"))
+    print("companions on Auto-Battle: " + (f"FAILED ({len(bad)})" if bad else f"OK (off until it's asked for; {len(specs)} specs, {won} of {n} fights won)"))
     return 1 if bad else 0
 
 

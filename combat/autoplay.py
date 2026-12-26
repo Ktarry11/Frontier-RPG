@@ -1,11 +1,11 @@
-"""Recruits who fight for themselves.
+"""Auto-Battle: recruits who play their own turns.
 
 Kyle, 25 Dec 2026: "I'm curious if we could make recruits act on their own... so you don't need to play them. I can not stress enough
 how this can be activated or deactivated. Since I'd never personally want my characters automatically controlled. But I know my friend does."
 
-THE SWITCH. It's off, and there are two of them. The game's own is on the Menu ("Companions fight alone", saved on your character as
-`companions_may_fight_alone`), and until that's on nothing anywhere else even mentions it. With it on, each companion has a button of their
-own on the Party screen (`fights_alone`), and those start off too. Your own character never has one, and neither has a friend's in co-op.
+THE SWITCH. It's off, and there are two of them. The game's own is on the Menu ("Auto-Battle", saved on your character as
+`auto_battle_allowed`), and until that's on nothing anywhere else even mentions it. With it on, each companion has a button of their
+own on the Party screen (`auto_battle`), and those start off too. Your own character never has one, and neither has a friend's in co-op.
 In a fight, click somebody's tag to play them yourself for the rest of it, and click it again to hand them back.
 
 HOW THEY PLAY. It's the careful player out of the simulators that every fight in the game was fitted with (tools/sim_viability.py, "smart"),
@@ -17,9 +17,16 @@ playing by the same rules as you: the same abilities, costs, cooldowns, targets 
   5. heals, worst off first; then cleansing, when nobody's in danger
   6. a mana tool, a defensive, a stun, a big cooldown on a big enemy
   7. the best attack they've got
-They aren't perfect. They don't plan two turns ahead, they won't throw a bomb, and they never spend anything rare. When a boss asks the
-party a question it's still you who answers.
+When a boss asks the party a question it's still you who answers.
+
+HOW GOOD THEY ARE: middling, on purpose. "I don't want auto to be better than players though. Can we... midline? Like sure, quests and shit,
+perhaps. Some Dungeons. But if auto players can clear raids easily... maybe not." (Kyle, the same evening; the first version played every
+hint in the game perfectly and beat the careful simulator.) So they miss things, the way people do: each of them notices a warning, a cast,
+or a loose enemy only some of the time, and doesn't look again for a few turns. They press the wrong button sometimes, and they heal later than
+a good healer would. It's worse in a heroic, and in a mythic or a raid they're out of their depth (SKILL). Nothing they do hits any softer. tools/sim_autoplay.py measures where that leaves them.
 """
+import random
+
 from combat.status_effects import EffectType
 
 OFFENSIVE = {"damage", "spell_damage", "spell_dot", "dot", "ranged_damage", "damage_and_heal", "damage_and_restore_mana"}
@@ -28,6 +35,11 @@ MITIGATION = {"damage_taken_pct", "physical_damage_taken_pct", "magic_damage_tak
               "block", "dodge", "parry", "block_value_pct", "max_health_pct"}
 POWER = ("attack_power", "spell_power", "crit", "damage_pct", "damage_dealt", "haste", "strength", "agility", "intellect", "healing_power")
 LOW_MANA, FULL_MANA = 0.25, 0.9
+#: how good they are, by the kind of fight: how often each of them notices what it's asking for, how often they reach for one of their next
+#: few best buttons instead of the best, the health a healer starts healing at, and how often they lose their head and only swing at something
+SKILL = {"normal": (0.2, 0.35, 0.6, 0.0), "heroic": (0.12, 0.45, 0.55, 0.05), "raid": (0.03, 0.75, 0.45, 0.2)}
+#: how many of their own turns go by before they look again, and the health that anybody else starts looking after themselves at
+LOOK_AGAIN, SELF_AT = 3, 0.4
 #: a member's own turns between two potions, and between two ordinary defensives
 POTION_EVERY, DEFEND_EVERY = 6, 4
 #: the form each druid fights in when no spell of theirs says so
@@ -37,15 +49,15 @@ SPEC_FORM = {"druid_balance": "moonkin", "druid_feral": "cat", "druid_guardian":
 # ------------------------------------------------------------------------------------------------ the switch
 def allowed(player):
     """The game's own switch, on the Menu."""
-    return bool(getattr(player, "companions_may_fight_alone", False))
+    return bool(getattr(player, "auto_battle_allowed", False))
 
 
 def allow(player, party, on):
     """Turn it on or off. Off puts everybody back in your hands, so turning it on again starts from nobody."""
-    player.companions_may_fight_alone = bool(on)
+    player.auto_battle_allowed = bool(on)
     if not on:
         for m in list(party.members) + list(getattr(party, "bench", []) or []):
-            m.fights_alone = False
+            m.auto_battle = False
 
 
 def can_have(member, player):
@@ -54,10 +66,10 @@ def can_have(member, player):
 
 
 def is_on(member, player):
-    return can_have(member, player) and bool(getattr(member, "fights_alone", False))
+    return can_have(member, player) and bool(getattr(member, "auto_battle", False))
 
 
-def acting_alone(engine, actor):
+def acting_auto(engine, actor):
     """This member's turn is theirs to take."""
     return is_on(actor, engine.player) and id(actor) not in getattr(engine, "_taken_back", ())
 
@@ -154,6 +166,17 @@ def _is_melee(char):
     return basic is not None and not getattr(basic, "requires_ranged_weapon", None)
 
 
+def kind_of(engine):
+    """normal, heroic, or raid (which is a mythic, a leviathan and the end of the world's bosses too)."""
+    kind = engine.__dict__.get("_auto_kind")
+    if kind is None:
+        from combat.encounters.raid import RaidBoss, RaidTrash
+        from world import heroic, mythic
+        hard = any(isinstance(s, (RaidBoss, RaidTrash)) for s in getattr(engine, "_encounters", None) or [])
+        kind = engine.__dict__["_auto_kind"] = "raid" if hard or mythic.active() else "heroic" if heroic.active() else "normal"
+    return kind
+
+
 # ------------------------------------------------------------------------------------------------ taking a turn
 class Turn:
     """One turn for one recruit, by the same calls the combat screen makes."""
@@ -167,6 +190,7 @@ class Turn:
         if kit is None or kit[0] is not engine or kit[1].form != getattr(actor, "current_form", None):
             kit = actor.__dict__["_auto_kit"] = (engine, Kit(actor, self.role))
         self.kit = kit[1]
+        self.notice, self.slip, self.heal_at, self.panic = SKILL[kind_of(engine)]
         self.allies = [c for c in engine.living_allies() if not is_removed(c)] or [actor]
         self.people = [c for c in self.allies if hasattr(c, "ability_book") and c not in engine.pets] or [actor]
         self.foes = engine.enemies_in_reach(actor)
@@ -178,9 +202,22 @@ class Turn:
         self.memo["turn"] += 1
         self.turn = self.memo["turn"]
         try:
-            self.asked = encounters.hints(engine)
+            self.asked = self._spotted(encounters.hints(engine))
         except Exception:                                           # noqa: BLE001 - a hint is a help, never a reason to stop
             self.asked = {}
+
+    def _spotted(self, hints):
+        """What the fight's asking for, less whatever this one hasn't noticed."""
+        out = {}
+        for k, v in hints.items():
+            if isinstance(v, (list, tuple)):
+                v = [x for x in v if self.noticed(k, x[0] if isinstance(x, tuple) else x)]
+            elif isinstance(v, dict):
+                v = v if self.noticed(k) else {}
+            elif v is not None and not self.noticed(k, None if isinstance(v, str) else v):
+                v = None
+            out[k] = v
+        return out
 
     # ---- casting, by the player's own rules
     def cast(self, ability, target):
@@ -206,7 +243,19 @@ class Turn:
             return False
         return bool(self.engine.execute_ability(self.actor, ability.ability_id, target)[0])
 
+    def noticed(self, what, who=None):
+        """Whether this one's spotted it. They get one look, and then not another for LOOK_AGAIN turns."""
+        seen = self.memo.setdefault("seen", {})
+        key = (what, id(who))
+        if key not in seen or self.turn - seen[key][1] >= LOOK_AGAIN:
+            seen[key] = (random.random() < self.notice, self.turn)
+        return seen[key][0]
+
     def first(self, abilities, target):
+        abilities = list(abilities)
+        if len(abilities) > 1 and random.random() < self.slip:
+            i = random.randrange(1, min(4, len(abilities)))
+            abilities.insert(0, abilities.pop(i))
         return any(self.cast(a, target) for a in abilities)
 
     @property
@@ -215,6 +264,10 @@ class Turn:
 
     # ---- the jobs, in order
     def play(self):
+        if self.panic and random.random() < self.panic and self.foes:
+            basic = self.actor.ability_book.get_ability(self.actor.get_basic_attack_id() or "")
+            if basic is not None and self.cast(basic, random.choice(self.foes)) and self.done:
+                return
         self.potion()
         for job in (self.tank, self.stop_a_cast, self.brace, self.asked_for, self.heal, self.cleanse, self.raise_up, self.stay_alive, self.fight):
             for _ in range(3):                                      # a free action leaves the turn with them: go round again
@@ -258,11 +311,11 @@ class Turn:
         want = self.asked.get("taunt")
         loose = [want] if want is not None and want.is_alive() else []
         loose += [f for f in self.foes if self.engine._aggro.get(f) not in (None, self.actor) and f not in loose]
-        return any(self.first(self.kit.taunts, f) for f in loose)
+        return any(self.noticed("loose", f) and self.first(self.kit.taunts, f) for f in loose)
 
     def stop_a_cast(self):
         from combat.windup import winding
-        for f in [f for f in self.foes if winding(f)] + list(self.asked.get("interrupt", [])):
+        for f in [f for f in self.foes if winding(f) and self.noticed("cast", f)] + list(self.asked.get("interrupt", [])):
             held = getattr(f, "_windup", None)
             if f.is_alive() and not (held and held.get("kind") == "cast") and self.first(self.kit.breaks, f):
                 return True
@@ -271,7 +324,7 @@ class Turn:
     def brace(self):
         from combat.boss_tricks import bracing_on
         from combat.encounters.base import braced, is_defensive
-        coming = [t for t in (bracing_on(f) for f in self.foes) if t is not None and t.is_alive()]
+        coming = [t for t in (bracing_on(f) for f in self.foes) if t is not None and t.is_alive() and self.noticed("crush", t)]
         coming += [a for a in self.asked.get("defend", []) if a.is_alive() and a not in coming]
         if self.actor in coming and not braced(self.actor) and self.first(self.kit.defensives, self.actor):
             return True
@@ -302,7 +355,7 @@ class Turn:
         return False
 
     def heal(self):
-        line = 0.8 if self.role == "healer" else 0.45
+        line = self.heal_at if self.role == "healer" else SELF_AT
         if _frac(self.hurt) >= line or not (self.role == "healer" or self.hurt is self.actor):
             return False
         heals = self._not_again(self.kit.heals)
@@ -322,7 +375,7 @@ class Turn:
         want = [(a, s) for a, s in self.asked.get("dispel", []) if a.is_alive()]
         for c in sorted(self.people, key=_frac):
             for e in list(getattr(c, "active_effects", []) or []):
-                if getattr(e, "dispel_type", None) and e.effect_type in (EffectType.DEBUFF, EffectType.DOT) and (self.role == "healer" or c is self.actor):
+                if getattr(e, "dispel_type", None) and self.noticed("illness", e) and e.effect_type in (EffectType.DEBUFF, EffectType.DOT) and (self.role == "healer" or c is self.actor):
                     want.append((c, e.dispel_type))
         for ally, school in want:
             for a in self.kit.dispels:
@@ -345,7 +398,7 @@ class Turn:
                 return True
         big = any(getattr(f, "is_boss", False) for f in self.foes)
         # a tank keeps the big one for the hit that it can see coming, and only panics under 30%
-        floor = 0.3 if self.role == "tank" and big and self.asked.get("defend") is not None else 0.6
+        floor = 0.3 if self.role == "tank" and big else SELF_AT
         if _frac(a) < floor and self.turn - self.memo.get("defend", -99) >= DEFEND_EVERY and self.first(self.kit.defensives, a):
             self.memo["defend"] = self.turn
             return True
@@ -386,7 +439,7 @@ class Turn:
             attacks = sorted(attacks, key=lambda a: a.effect_type not in ("dot", "spell_dot"))
         foe = foes[0]
         big = getattr(foe, "is_boss", False)
-        if (big and _frac(foe) > 0.15) or len(foes) >= 4:
+        if ((big and _frac(foe) > 0.15) or len(foes) >= 4) and self.noticed("moment", foe):
             live = _live(self.actor)
             if self.first([c for c in self.kit.cooldowns if c.ability_id not in live], self.actor):
                 return True

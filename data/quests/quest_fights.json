@@ -8508,93 +8508,6 @@
       "won": "The last one in the line's Auntie No. She stands there for so long that somebody goes to get her a chair. She holds the penny up to her mouth, and she whispers something to it, and she lets go.\n\nThere's a plink. She looks at all of them. \"Well,\" she says. \"I've said yes.\"",
       "objective": "wsh_a_turn_each"
     },
-    "un_always_a_dog": {
-      "zone": "The Undelivered",
-      "at": [
-        176,
-        106
-      ],
-      "radius": 5,
-      "level": 26,
-      "waves": [
-        [
-          "Postman's Dog",
-          "Postman's Dog"
-        ],
-        [
-          "Postman's Dog",
-          "Postman's Dog",
-          "Postman's Dog"
-        ]
-      ],
-      "where": "the crates in Return to Sender",
-      "intro": "Kit puts one foot over the line. There's a growl, and it comes from behind the crates, and then there's another one, and it comes from behind you.",
-      "between": [
-        "\"There's always one more,\" says Kit. \"It's in the training.\""
-      ],
-      "won": "The last one rolls over. Kit looks at it for a while, and then he bends down and scratches its stomach. \"Oh,\" he says. \"Is that all it was?\"",
-      "objective": "un_always_a_dog"
-    },
-    "un_final_reminder": {
-      "zone": "The Undelivered",
-      "at": [
-        22,
-        88
-      ],
-      "radius": 5,
-      "level": 26,
-      "waves": [
-        [
-          "Small-Print Imp",
-          "Small-Print Imp"
-        ],
-        [
-          "Junk Mailer",
-          "Small-Print Imp",
-          "Junk Mailer"
-        ]
-      ],
-      "where": "the west toll-gate",
-      "intro": "\"We've come about the toll,\" says a small red person with a very long piece of paper. \"It seems that you've been undercharging. Since the beginning.\"",
-      "between": [
-        "\"There's also the matter of interest,\" says somebody taller, and he puts his foot in the gate."
-      ],
-      "won": "The long piece of paper's still going, all by itself, off down the road. Jessamy treads on the end of it.",
-      "objective": "un_final_reminder"
-    },
-    "un_he_is_reading": {
-      "zone": "The Long Address",
-      "at": [
-        190,
-        48
-      ],
-      "radius": 5,
-      "level": 27,
-      "waves": [
-        [
-          "Junk Mailer",
-          "Junk Mailer"
-        ],
-        [
-          "Junk Mailer",
-          "Ink-Fishing Heron",
-          "Junk Mailer"
-        ],
-        [
-          "Junk Mailer",
-          "Junk Mailer",
-          "Junk Mailer"
-        ]
-      ],
-      "where": "the bottom of the Stamp",
-      "intro": "They come up the steps with their arms full. \"Is the householder in?\" says the one at the front, and he's already got a foot past you.",
-      "between": [
-        "\"Perhaps we could interest you in a carpet,\" says the next lot.",
-        "\"This is a courtesy call,\" say the last three, and there's nothing courteous about it."
-      ],
-      "won": "There are leaflets all the way down the steps. Albert's still standing in front of the door, and nobody's ever helped him with it before.",
-      "objective": "un_he_is_reading"
-    },
     "wav_the_end": {
       "zone": "Under the Wave",
       "at": [
@@ -8897,6 +8810,93 @@
       "objective": "cb_de_rupture_fence",
       "where": "the fence at the Rupture",
       "callboard": true
+    },
+    "un_always_a_dog": {
+      "zone": "The Undelivered",
+      "at": [
+        176,
+        106
+      ],
+      "radius": 5,
+      "level": 26,
+      "waves": [
+        [
+          "Postman's Dog",
+          "Postman's Dog"
+        ],
+        [
+          "Postman's Dog",
+          "Postman's Dog",
+          "Postman's Dog"
+        ]
+      ],
+      "where": "the crates in Return to Sender",
+      "intro": "Kit puts one foot over the line. There's a growl, and it comes from behind the crates, and then there's another one, and it comes from behind you.",
+      "between": [
+        "\"There's always one more,\" says Kit. \"It's in the training.\""
+      ],
+      "won": "The last one rolls over. Kit looks at it for a while, and then he bends down and scratches its stomach. \"Oh,\" he says. \"Is that all it was?\"",
+      "objective": "un_always_a_dog"
+    },
+    "un_final_reminder": {
+      "zone": "The Undelivered",
+      "at": [
+        22,
+        88
+      ],
+      "radius": 5,
+      "level": 26,
+      "waves": [
+        [
+          "Small-Print Imp",
+          "Small-Print Imp"
+        ],
+        [
+          "Junk Mailer",
+          "Small-Print Imp",
+          "Junk Mailer"
+        ]
+      ],
+      "where": "the west toll-gate",
+      "intro": "\"We've come about the toll,\" says a small red person with a very long piece of paper. \"It seems that you've been undercharging. Since the beginning.\"",
+      "between": [
+        "\"There's also the matter of interest,\" says somebody taller, and he puts his foot in the gate."
+      ],
+      "won": "The long piece of paper's still going, all by itself, off down the road. Jessamy treads on the end of it.",
+      "objective": "un_final_reminder"
+    },
+    "un_he_is_reading": {
+      "zone": "The Long Address",
+      "at": [
+        190,
+        48
+      ],
+      "radius": 5,
+      "level": 27,
+      "waves": [
+        [
+          "Junk Mailer",
+          "Junk Mailer"
+        ],
+        [
+          "Junk Mailer",
+          "Ink-Fishing Heron",
+          "Junk Mailer"
+        ],
+        [
+          "Junk Mailer",
+          "Junk Mailer",
+          "Junk Mailer"
+        ]
+      ],
+      "where": "the bottom of the Stamp",
+      "intro": "They come up the steps with their arms full. \"Is the householder in?\" says the one at the front, and he's already got a foot past you.",
+      "between": [
+        "\"Perhaps we could interest you in a carpet,\" says the next lot.",
+        "\"This is a courtesy call,\" say the last three, and there's nothing courteous about it."
+      ],
+      "won": "There are leaflets all the way down the steps. Albert's still standing in front of the door, and nobody's ever helped him with it before.",
+      "objective": "un_he_is_reading"
     }
   }
 }
