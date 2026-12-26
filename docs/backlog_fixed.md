@@ -7,6 +7,14 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 25 Dec 2026 (the mail)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Kyle: "The mailbox is underutilized for our game and the recruits should behave closer to real humans" | `world/friend_post.py`. About every four levels one of your friends writes: something out of a dungeon (a present, or cash on delivery at a friend's price if it's good), materials or a recipe when you take up a trade or get to 100 in it, an order that you can fill for money from the mailbox, a word after a big boss, or only that they haven't seen you. 84 recruits have seven letters each in their own words (`tools/friend_letters/`), and nobody writes the same one twice | `qa_friend_post` |
+| "Some quests you complete for people might send you gifts afterwards" | `world/thank_yous.py`: sixteen people write a day or two after you've helped them, to say how it turned out, with something to eat or drink | `qa_friend_post` |
+| "Random dungeon finder too. Random heroic and mythic too" | Three buttons along the top of the Atlas, each one picking from what you've cleared on that difficulty. Mythics have "Find a group" now as well | `qa_dungeon_finder` |
+
 ## 25 Dec 2026 (the dungeon finder)
 
 | What was wrong | What fixed it | Guard |

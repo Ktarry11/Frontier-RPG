@@ -107,6 +107,24 @@ def main():
         check(len(party.members) == 1 and not party.bench and F.state() is None, f"{d['run']}: somebody never went home")
         zm.transition_to_zone(*home, via_portal=False)
 
+    # ---- the random ones: nothing on mythic until one's cleared, then that one, and never twice in a day
+    check(F.any_of("mythic", sm)[0] is None, "a random mythic without a mythic cleared")
+    seen = {F.any_of("normal", sm)[0]["run"] for _ in range(60)}
+    check(len(seen) > 8, f"a random dungeon is always one of {len(seen)}")
+    check(all(x["levels"][1] >= 52 for x in runs if x["run"] in seen), "a random dungeon at 60 is for children")
+    m = next(x for x in runs if x.get("mythic") and F.door(x))
+    for b in atlas.bosses_for(m, "mythic"):
+        rec.killed.setdefault(b, {})["mythic"] = 1
+    got, no = F.any_of("mythic", sm)
+    check(got is m, f"the one mythic that's cleared isn't offered: {no}")
+    if got:
+        from world import mythic
+        ok, line = F.go(sm, got, "mythic", F.pick(party))
+        check(ok and mythic.active(zm.current_zone.name), f"a random mythic isn't a mythic: {line}")
+        zm.transition_to_zone(*home, via_portal=False)
+        check(len(party.members) == 1, "somebody never went home from the mythic")
+        check(F.any_of("mythic", sm)[0] is None, "the same mythic twice in a day")
+
     # ---- friends come before strangers, and go home friends
     bm, rm = get_bond_manager(), get_recruit_manager()
     pal = next(r for r in rm.recruits.values() if bm.get(r.recruit_id) and F._role_of_spec(r.spec, r.gear_theme) == "healer" and r.is_available())

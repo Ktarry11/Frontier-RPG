@@ -36,6 +36,7 @@ class MailScreen(BaseScreen):
         self.take_money_btn = Button((WIN.right - 136, WIN.y + 380, 116, 30), "Take")
         self.take_all_btn = Button((lx, WIN.bottom - 52, 130, 34), "Take All")
         self.cod_btn = Button((lx, WIN.bottom - 52, 210, 34), "Pay")
+        self.order_btn = Button((WIN.right - 176, WIN.y + 380, 156, 34), "Send it to them")
         self.delete_btn = Button((WIN.right - 276, WIN.bottom - 52, 126, 34), "Delete")
         self.return_btn = Button((WIN.right - 142, WIN.bottom - 52, 126, 34), "Return")
         self.prev_btn = Button((WIN.x + 16, WIN.bottom - 52, 90, 34), "Prev")
@@ -194,6 +195,11 @@ class MailScreen(BaseScreen):
                     self._say(f"Sent back to {cur.sender}.", theme.TEXT)
                     self.open_id = None
                     return
+            elif cur.order and self.order_btn.clicked(event):
+                from world import friend_post
+                ok, msg = friend_post.send_order(cur, self.party, self.box, self.now)
+                self._say(msg, theme.OK if ok else theme.BAD)
+                return
             else:
                 if self.take_money_btn.clicked(event) and cur.copper:
                     n = self.box.take_money(cur, self.party)
@@ -384,7 +390,7 @@ class MailScreen(BaseScreen):
                 screen.blit(ui_icon("parcel", 20), (tag_x - 22, rr.y + 30))
             d = x.days_left(self.now)
             if d is not None:
-                r.draw_text(screen, f"{d} days", (tag_x - 52, rr.y + 46), size="small", color=theme.TEXT_DIM)
+                r.draw_text(screen, f"{d} days", (tag_x - 52, rr.y + 42), size="small", color=theme.TEXT_DIM)
         r.draw_text(screen, f"Page {self.page + 1} of {pages}", (WIN.x + 226, WIN.bottom - 44), size="small",
                     color=theme.TEXT_DIM, center=True)
         self.prev_btn.enabled = self.page > 0
@@ -424,6 +430,16 @@ class MailScreen(BaseScreen):
             r.draw_text(screen, "Money", (lx, WIN.y + 386), color=theme.TEXT_DIM)
             draw_coins(r, screen, cur.copper, (lx + 70, WIN.y + 388), size="normal", icon=16)
             self.take_money_btn.draw(r, screen)
+        elif cur.order:
+            # something a friend's asked you to make (world/friend_post.py)
+            from world import friend_post
+            o, got = cur.order, friend_post.have(cur, self.player)
+            r.draw_text(screen, r.truncate(f"{o['name']}: {min(got, o['n'])} of {o['n']} on you", 330, size="normal"), (lx, WIN.y + 384),
+                        color=theme.OK if got >= o["n"] else theme.TEXT_DIM)
+            r.draw_text(screen, "They'll pay", (lx, WIN.y + 408), size="small", color=theme.TEXT_DIM)
+            draw_coins(r, screen, o["pay"], (lx + 78, WIN.y + 408), size="small", icon=14)
+            self.order_btn.enabled = got >= o["n"]
+            self.order_btn.draw(r, screen)
         for i, g in enumerate(cur.goods):
             rr = self._item_rect(i)
             draw_icon(screen, self.icons, (g["kind"], g["data"].get("icon_id") or "", g["data"].get("material_type") or "",
