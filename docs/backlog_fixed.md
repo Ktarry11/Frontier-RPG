@@ -7,6 +7,12 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 25 Dec 2026 (companions who fight alone)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Kyle, for a friend: "make recruits act on their own... so you don't need to play them. I can not stress enough how this can be activated or deactivated" | `combat/autoplay.py`. A switch on the Menu, off for everybody; with it on, each companion gets their own button on the Party screen, off too; and a tag on their card in a fight takes them back for that fight. They play by the simulators' careful rules, with their own potions. Your own character is always yours | `qa_autoplay`, `tools/sim_autoplay.py` |
+
 ## 25 Dec 2026 (the seventh eight mythics)
 
 | What was wrong | What fixed it | Guard |

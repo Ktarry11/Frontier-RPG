@@ -17,15 +17,14 @@ How this file works:
 
 ## THE LAST BUILD OF T1 (Kyle, 25 Dec 2026)
 
-Five things, his words in short. Questions first, then built in an order we agree on.
+Five things, his words in short (one of them's done: companions who fight alone). Questions first, then built in an order we agree on.
 
 - **Asher**, more of him from 1 to 60. The plan's in the Project and it stays there.
 - **The mail**, "closer to how real humans would act": gifts, drops with cash on delivery, recipes and materials, people asking you to make
   them something and paying for it. Seldom, tasteful, and never a letter with no reason to exist.
 - **A dungeon finder** for dungeons you've already cleared: register your party, and it fills in whoever's missing.
-- **Recruits who play themselves**, for people who'd rather only play their own character. Off unless somebody turns it on, and easy to turn off.
 - **Prestige**, gated: a letter after your first heroic, a cave in Winterspring, and how deep into the constellations you can go depends on
-  what you've cleared (`docs/prestige_constellation.md`). The biggest build of the five.
+  what you've cleared (`docs/prestige_constellation.md`). The biggest build of them all.
 
 ## NEXT (Kyle, 24 Dec 2026)
 
