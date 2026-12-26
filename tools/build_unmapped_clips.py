@@ -66,7 +66,10 @@ def _bfs(walk, start):
 
 def cut(tm, x0, y0, w, h, rng):
     """A clip of this window, or None."""
-    walk = {(x, y) for y in range(y0, y0 + h) for x in range(x0, x0 + w) if tm.is_walkable(x, y)}
+    # a secret room behind a wall that isn't one is walkable where it is, and it's shut once it's been cut out: sixteen bosses were walled up in them
+    # until the delver went round (26 Dec 2026)
+    shut = set(getattr(tm, "secret_walkable", ()) or ())
+    walk = {(x, y) for y in range(y0, y0 + h) for x in range(x0, x0 + w) if (x, y) not in shut and tm.is_walkable(x, y)}
     if len(walk) < WALKABLE * w * h:
         return None
     # the biggest piece of walkable ground
@@ -124,6 +127,19 @@ def cut(tm, x0, y0, w, h, rng):
             "arena": [arena[0] - x0, arena[1] - y0], "pulls": [[p[0] - x0, p[1] - y0] for p in pulls]}
 
 
+def arrives(c, zm):
+    """Can you walk from the start to the boss and every fight once it's been cut out? (The last word on it, whatever the reason.)"""
+    from world.unmapped import clips as C
+    tm = C.build(c, zm, 1)
+    if tm is None:
+        return False
+    walk = {(x, y) for y in range(tm.height) for x in range(tm.width) if tm.is_walkable(x, y)}
+    if tuple(c["start"]) not in walk:
+        return False
+    got, _p = _bfs(walk, tuple(c["start"]))
+    return all(tuple(t) in got for t in [c["arena"], *c["pulls"]])
+
+
 def maps(zm, enc):
     """Every map that it ought to have looked at: tools/qa_kept_up.py asks whether it has."""
     from world.town.town_map import TOWN_ZONE
@@ -163,7 +179,7 @@ def main():
                 if any(abs(x0 - k["x"]) < w and abs(y0 - k["y"]) < h for k in kept):
                     continue            # never two clips over the same ground
                 c = cut(tm, x0, y0, w, h, rng)
-                if c:
+                if c and arrives(dict(c, zone=name, table_zone=tz, table_kind=kind, cave=cave, trash=trash), zm):
                     kept.append(c)
         rng.shuffle(kept)
         for c in kept[:PER_ZONE]:

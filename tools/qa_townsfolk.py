@@ -57,7 +57,7 @@ def _non_residents():
     for f in glob.glob("data/quests/*.json"):
         d = json.load(open(f, encoding="utf-8"))
         for q in (d.get("quests") if isinstance(d, dict) else None) or []:
-            if not q.get("world_chain"):          # somebody a long chain stops to talk to still lives where they lived
+            if not q.get("world_chain") and not q.get("prestige"):          # somebody a long chain stops to talk to still lives where they lived, and so does somebody who only has a job for you once you've prestiged
                 out |= {q.get("giver_npc_id"), q.get("turn_in_npc_id")}
     return out
 

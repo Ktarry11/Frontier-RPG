@@ -9527,6 +9527,379 @@
         "health": 2.2,
         "damage": 1.6
       }
+    },
+    "fr_the_rent": {
+      "zone": "Badlands South",
+      "level": 46,
+      "waves": [
+        [
+          "Shadowforge Warrior",
+          "Shadowforge Flame Keeper",
+          "Shadowforge Ambusher"
+        ],
+        [
+          "Quartermaster Skarn Emberledger",
+          "Shadowforge Flame Keeper"
+        ]
+      ],
+      "where": "the road outside Kargath",
+      "intro": "She's got a pencil behind each ear, and she's brought a set of scales with her on a trolley. \"With the interest,\" says Skarn Emberledger, \"it comes to one canyon.\"",
+      "between": [
+        "\"I'm adding that on,\" she says. She licks the pencil, she writes three names down, and then she takes a hammer off the trolley."
+      ],
+      "won": "The scales have tipped over. She picks up one of the little weights and looks at it, and then she puts it in her pocket and goes home.",
+      "at": [
+        16,
+        60
+      ],
+      "radius": 4,
+      "objective": "fr_the_rent",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 0.95,
+        "damage": 0.95
+      }
+    },
+    "fr_the_likeness": {
+      "zone": "Southern Stranglethorn",
+      "level": 42,
+      "waves": [
+        [
+          "Bloodsail Bosun",
+          "Bloodsail Cannoneer",
+          "Bloodsail Swab"
+        ],
+        [
+          "Corrie Vance, Who's You"
+        ]
+      ],
+      "where": "the cape road, outside Booty Bay",
+      "intro": "She's halfway through telling them about the ogre when she sees you. She's wearing your old armor, or something very like it. \"Oh, bother,\" she says. \"Lads, there's an impostor.\"",
+      "between": [
+        "\"I've been practicing this bit,\" says the woman who says that she's you, and she does the thing with her sword that you do. It's quite good. She's a bit slow on the turn."
+      ],
+      "won": "\"All right, all right, you do it better!\" She's sitting in the road with her hands up, laughing. \"You drop your shoulder. I'd never have got that from the stories.\"",
+      "at": [
+        41,
+        141
+      ],
+      "radius": 4,
+      "objective": "fr_the_likeness",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 1.1,
+        "damage": 1.25
+      }
+    },
+    "kr_the_drumhead": {
+      "zone": "The Ascendant Bastions",
+      "level": 57,
+      "waves": [
+        [
+          "Bastion Legionary",
+          "Ascendancy Storm Caller",
+          "Causeway Construct Hound"
+        ],
+        [
+          "Provost Isaura Venn",
+          "Bastion Shield Drone"
+        ]
+      ],
+      "where": "the causeway, outside the road to Aurelion",
+      "intro": "There are two drums, and a very young man standing between them with no gloves on. The Provost's got a paper in her hand, and she's smoothing it flat. \"We've an audience,\" says Isaura Venn. \"I'd hoped for one.\"",
+      "between": [
+        "\"You'll do as well as he would,\" she says, and she hands the paper to a drummer, and she draws. Behind her the young man looks at the open road, and then he runs."
+      ],
+      "won": "One of the drums has rolled off the edge. It booms every time that it hits something, all the way down, for a very long time.",
+      "at": [
+        18,
+        206
+      ],
+      "radius": 4,
+      "objective": "kr_the_drumhead",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 1.0,
+        "damage": 1.0
+      }
+    },
+    "sr_the_count": {
+      "zone": "Central Barrens",
+      "level": 16,
+      "waves": [
+        [
+          "Kolkar Marauder",
+          "Kolkar Stormer"
+        ],
+        [
+          "Kolkar Taskmaster",
+          "Kolkar Marauder",
+          "Orrag, Who Kept Count"
+        ]
+      ],
+      "where": "the road outside the Crossroads",
+      "intro": "He's stopped his riders a good way back from the gate, so that nobody'll be hurt who isn't on the list. He's got a long string of beads, and he holds it up so that you can see it.",
+      "between": [
+        "\"I was going to say all of their names,\" says Orrag. \"I practiced it. It takes too long.\" He puts the beads down on a flat stone, out of the way."
+      ],
+      "won": "The rest of them don't run. They come up in twos and they pick him up, and one of them looks at you and touches his own chest, and he doesn't take the beads.",
+      "at": [
+        164,
+        150
+      ],
+      "radius": 4,
+      "objective": "sr_the_count",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 0.8,
+        "damage": 0.6
+      }
+    },
+    "sr_the_chorus": {
+      "zone": "Silverpine South",
+      "level": 19,
+      "waves": [
+        [
+          "Feral Worgen",
+          "Wall Wraith",
+          "Feral Worgen"
+        ],
+        [
+          "Wallbreaker Worgen",
+          "Feral Worgen",
+          "The Chorusmaster"
+        ]
+      ],
+      "where": "the foot of the wall",
+      "intro": "They come down off the top of it head first, without any sound at all. A long way behind them, on the other side, somebody's halfway through a line about a girl and a gate.",
+      "between": [
+        "He's very big, and he's wearing half of a drum major's coat. He opens his mouth, and what comes out of it's the next line, and it's perfectly in tune."
+      ],
+      "won": "He's still humming when he stops moving. It takes you a while to notice that the humming's coming from over the wall.",
+      "at": [
+        82,
+        17
+      ],
+      "radius": 4,
+      "objective": "sr_the_chorus",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 0.9,
+        "damage": 0.55
+      }
+    },
+    "sr_the_saw": {
+      "zone": "The Gilded Canopy",
+      "level": 15,
+      "waves": [
+        [
+          "Gnawed Rotbark",
+          "Gnawer Root-Borer",
+          "Gnawer Root-Borer"
+        ],
+        [
+          "What the Hauler Turned Into"
+        ]
+      ],
+      "where": "the roots below Loftwood",
+      "intro": "You can hear the saw. It runs for a bit, and it catches, and it runs again. Everything in the Rootward that can walk is walking away from it, and it's coming this way.",
+      "between": [
+        "It pushes two trees apart to look at you. There's a bird's nest in its shoulder, with a bird in it, and it's holding that arm very still."
+      ],
+      "won": "It lowers itself down onto its knees, and it sets its good hand flat on the ground, and the saw runs down. The bird hasn't moved.",
+      "at": [
+        110,
+        60
+      ],
+      "radius": 4,
+      "objective": "sr_the_saw",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 0.75,
+        "damage": 0.8
+      }
+    },
+    "mr_the_deed": {
+      "zone": "Eastern Hillsbrad",
+      "level": 27,
+      "waves": [
+        [
+          "Syndicate Bandit",
+          "Syndicate Bandit",
+          "Syndicate Spellbinder"
+        ],
+        [
+          "Durnholde Watchman",
+          "Syndicate Spellbinder",
+          "Edric Vaun, Who Had the Papers"
+        ]
+      ],
+      "where": "the road outside Tarren Mill",
+      "intro": "He's brought a folding desk. He's set it up in the middle of the road, and he's got the deed on it with a stone at each corner. \"I'd like it noted,\" he says, \"that I asked nicely.\"",
+      "between": [
+        "\"You'll be hearing from me about the wages,\" says Edric Vaun, looking at the men on the ground. He takes his spectacles off, and he folds them up, and he turns out to have a mace."
+      ],
+      "won": "The desk's gone over. The deed blows across the road and fetches up against the wheel of a hay cart, and nobody goes after it.",
+      "at": [
+        64,
+        40
+      ],
+      "radius": 4,
+      "objective": "mr_the_deed",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 1.0,
+        "damage": 1.15
+      }
+    },
+    "mr_the_warden": {
+      "zone": "Arathi Central",
+      "level": 35,
+      "waves": [
+        [
+          "Bound Sentinel",
+          "Ring Wisp",
+          "Bound Sentinel"
+        ],
+        [
+          "Dunmog, Who Was Given the Ring"
+        ]
+      ],
+      "where": "the stones on the road outside Hammerfall",
+      "intro": "He's very big, and he's holding a stone in each hand as if they were buckets. There's light coming out between his teeth. \"Dunmog sorry,\" he says. \"It make Dunmog stand up straight.\"",
+      "between": [
+        "The little lights all go into him, one after another, and he makes a small noise each time. \"Is a lot,\" says Dunmog. \"Please hit Dunmog now.\""
+      ],
+      "won": "It goes out of him all at once, straight up, like a flock of birds. He sits down in the road with a bump. \"Oh,\" says Dunmog. \"Is quiet in there now.\"",
+      "at": [
+        151,
+        63
+      ],
+      "radius": 4,
+      "objective": "mr_the_warden",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 1.0,
+        "damage": 1.4
+      }
+    },
+    "hr_the_borrowed_one": {
+      "zone": "The Salt Road",
+      "level": 59,
+      "waves": [
+        [
+          "Post Spitter",
+          "Post Digger",
+          "Post Wasp"
+        ],
+        [
+          "The One That Learned Your Name",
+          "Post Wasp"
+        ]
+      ],
+      "where": "the road at the foot of the Hold",
+      "intro": "It's standing in the road with its back to you, and it's got your cloak on, or the shape of one. It turns round. It's got nearly everything right. \"I was born in a hut,\" it says, in your voice. \"I was born in a crypt. I was born on a boat.\"",
+      "between": [
+        "\"Which one was it?\" says the thing with your face. It's really asking. Then the face comes open down the middle, and there are far too many legs in there."
+      ],
+      "won": "It's folded up on the sand, and it's gone back to being something small with a shell. \"I'll start again,\" it says, very quietly, and it's nobody's voice in particular.",
+      "at": [
+        101,
+        19
+      ],
+      "radius": 4,
+      "objective": "hr_the_borrowed_one",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 1.0,
+        "damage": 0.9
+      }
+    },
+    "hr_the_soft_voice": {
+      "zone": "Western Plaguelands South",
+      "level": 54,
+      "waves": [
+        [
+          "Scarlet Outrider",
+          "Scarlet Field Chaplain",
+          "Scarlet Outrider"
+        ],
+        [
+          "Inquisitor Marguerite Sole",
+          "Scarlet Field Chaplain"
+        ]
+      ],
+      "where": "the road outside the Bulwark",
+      "intro": "She's got a kind face, and she's holding a lantern, and she's soaked through. \"You've come a long way round to get here, haven't you?\" says Marguerite Sole. \"You must be so tired. Come home with me.\"",
+      "between": [
+        "\"I'd hoped that you'd be sensible,\" she says, and she sets the lantern down on the wet road, and she takes her gloves off a finger at a time."
+      ],
+      "won": "The lantern's gone out. She's still talking, but there isn't anybody listening to it, and after a while she seems to notice.",
+      "at": [
+        13,
+        88
+      ],
+      "radius": 4,
+      "objective": "hr_the_soft_voice",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 1.1,
+        "damage": 1.0
+      }
+    },
+    "xr_the_hat": {
+      "zone": "The Unfinished Hills",
+      "level": 61,
+      "waves": [
+        [
+          "Rough Cut",
+          "Chisel-Hand",
+          "Rough Cut"
+        ],
+        [
+          "The One With Tam's Hat On",
+          "Fevered Clay"
+        ]
+      ],
+      "where": "the path in from the Shore, in the Unfinished Hills",
+      "intro": "It's got a very small hat on, right on the top. It bends down, and down, until its face is level with yours, and it's got a thumbprint where the nose should be. \"EVENING,\" it says. \"I'M TAM, IS THERE ANY PEPPER?\"",
+      "between": [
+        "\"TAM DOES THIS,\" it tells you, and it cracks its knuckles, and bits come off. Somebody shouts, from inside its coat pocket, that he's never done that in his life."
+      ],
+      "won": "It sits down with a thump, and it takes the hat off, and it holds it out to you in two fingers. A cross man with no hat climbs out of its pocket, and he pats it on the knee, and he says that it was the voice that needed work.",
+      "at": [
+        18,
+        150
+      ],
+      "radius": 4,
+      "objective": "xr_the_hat",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 1.0,
+        "damage": 1.5
+      }
     }
   }
 }

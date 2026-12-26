@@ -17,10 +17,13 @@ and what must always be true. Each of these goes round its own part of the game 
   stargazer  every class at 60 with a sky full of stars bought, swapped and given back anyhow, a boss fought with them, and then back to level 1 and up again
   climber    ten prestiges and more, one after another, with real companions: challenges picked and dropped, builds saved and swapped, somebody sent home
              and asked back, letters answered and their quests done, a save at every step, and every epic counted all the way through
+  delver     every piece of every map that the Unmapped's cut from: can you stand where it starts, get to its fights and its boss, and is there loot
+  settler    every building and every prop there is for The Claim, put down, drawn, moved, taken back and saved
   masher     clicks and keys on every screen, and nothing sensible at all
 """
 import argparse
 import collections
+import json
 import os
 import random
 import sys
@@ -740,6 +743,115 @@ class Player(Monkey):
                 self.note("feels off", "something's still in the chest at 60", f"climb {climb}: {worn}")
         self.a_save()
         self._whole("at the end", want)
+
+    # ---------------------------------------------------------------- the Unmapped, and the town
+    def start_delver(self):
+        from world.unmapped import clips as C
+        self.rounds(range(len(C.clips())))
+        self.hero(level=60, friends=4)
+
+    def do_delver(self):
+        from collections import deque
+        from world.unmapped import bosses as B, clips as C, curses as Cu, run as R
+        n = self.job()
+        clip = C.clips()[n]
+        self.trail.append(f"unmapped {n} ({clip['zone']})")
+        if self.done % 60 == 0:
+            self.hero(level=self.rng.choice([20, 40, 60, 60]), friends=4)
+        p, zm, party = self.sm.player, self.zm, self.sm.get_party()
+        run = R.start(zm, p, 1, rng=self.rng, party=party)
+        if run is None:
+            self.note("wrong", "the Unmapped wouldn't open", clip["zone"])
+            return
+        run.depth = self.rng.choice([1, 3, 7, 15, 30])
+        run.clear()
+        boss = B.pick(self.rng, avoid=[], depth=run.depth)
+        run.doors = [{"clip": clip, "boss": boss, "plan": {}, "weird": None}]
+        try:
+            run.doors[0]["plan"] = run._plan(run.doors[0], self.rng)
+        except Exception:                                        # noqa: BLE001
+            self.caught(f"planning {clip['zone']}")
+        if not R.go_on(zm, 0, self.rng):
+            self.note("wrong", "a door in the Unmapped doesn't open", clip["zone"])
+            R.leave(zm)
+            return
+        t = zm.current_zone
+        here = (zm.player_x, zm.player_y)
+        if not t.is_walkable(*here):
+            self.note("wrong", "the Unmapped starts you inside something", clip["zone"])
+        seen, q = {here}, deque([here])
+        while q:
+            x, y = q.popleft()
+            for c in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)):
+                if c not in seen and t.is_walkable(*c):
+                    seen.add(c)
+                    q.append(c)
+        used = run.clip                                          # a mirrored depth's flipped, and so is where everything is in it
+        for name, spot in [("the boss", used["arena"])] + [("a fight", s) for s in used["pulls"]]:
+            if not any((spot[0] + a, spot[1] + b) in seen for a in range(-3, 4) for b in range(-3, 4)):
+                self.note("wrong", f"you can't get to {name} in the Unmapped, {n}", clip['zone'])
+        for _ in range(4):
+            self.a_walk()
+            self.frame()
+        if self.rng.random() < .4:
+            run.take_curse(self.rng.choice(sorted(Cu.CURSES)) if hasattr(Cu, "CURSES") else "old_blood")
+        run.clear()
+        run.roll_doors(self.rng)
+        if len(run.doors) < 2:
+            self.note("wrong", "nowhere to go on to in the Unmapped", f"{clip['zone']}: {len(run.doors)} doors")
+        self.frame()
+        R.leave(zm)
+        R.pop_notice()
+        self.sm.current_state = self.GS.OVERWORLD
+        self.frame()
+
+    def start_settler(self):
+        from world.town import catalog as Cat
+        self.rounds(sorted(Cat.items()))
+        self.hero(level=60)
+
+    def do_settler(self):
+        from world.town import build as Bu, catalog as Cat, state as St
+        from world.town.town_map import TOWN_ZONE
+        if self.done % 90 == 0:
+            St.reset_town()
+        town = St.get_town()
+        if not town.founded:
+            from world.town.biomes import BIOMES
+            town.found(self.rng.choice(sorted(BIOMES)))
+            self.zm.transition_to_zone(TOWN_ZONE, via_portal=False)
+        iid = self.job()
+        self.trail.append(f"town {iid}")
+        it = Cat.get(iid)
+        if it is None or not os.path.exists(it["sprite"]):
+            self.note("wrong", "nothing to draw it with in the town", iid)
+            return
+        x0, y0, x1, y1 = (c * St.CHUNK for c in town.bounds())
+        x1, y1 = x1 + St.CHUNK, y1 + St.CHUNK
+        before = [dict(r) for r in town.placed]
+        rec = None
+        for _ in range(60):
+            try_ = {"uid": town._next_uid, "item": iid, "x": self.rng.randint(int(x0) + 2, int(x1) - 2), "y": self.rng.randint(int(y0) + 2, int(y1) - 2), "rot": 0, "mirror": False}
+            if Bu.why_not(town, try_) is None:
+                rec = town.place(iid, try_["x"], try_["y"])
+                break
+        if rec is None:
+            if len(town.placed) > 25:                            # full: clear some of it away and go on
+                for r in [r for r in town.placed if not (Cat.get(r["item"]) or {}).get("fixed")][8:]:
+                    town.remove(r["uid"])
+            return
+        self.zm.player_x, self.zm.player_y = rec["x"], rec["y"] + 2
+        self.sm.current_state = self.GS.OVERWORLD
+        for _ in range(3):
+            self.frame()
+        again = St.TownState()
+        again.load_dict(json.loads(json.dumps(town.to_dict())))
+        if sorted((r["item"], r["x"], r["y"]) for r in again.placed) != sorted((r["item"], r["x"], r["y"]) for r in town.placed):
+            self.note("wrong", "a save moved something in the town", iid)
+        if self.rng.random() < .5 and not it.get("fixed"):
+            town.remove(rec["uid"])
+            if len(town.placed) != len(before):
+                self.note("wrong", "taking it back took something else", iid)
 
     # ---------------------------------------------------------------- keeping things
     def start_hoarder(self):

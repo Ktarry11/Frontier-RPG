@@ -1,0 +1,958 @@
+{
+ "_notes": "Written by tools/build_climb_story.py from tools/home_roads.py. A prestige never resets these, and `prestige` is how many of them it takes to see each one.",
+ "quests": [
+  {
+   "quest_id": "hm_nephew",
+   "title": "Nervous Doesn't Cover It",
+   "giver_npc_id": "durotar_vot_road_traveler",
+   "zone": "durotar",
+   "level_min": 6,
+   "level_max": 10,
+   "prestige": 1,
+   "description": "I'm heading down to the Valley to see my nephew off. It's his first trial. I said that to you once before, didn't I? It was my sister's eldest, that time. There's always one of them who's just about to start.\n\nI've made him a cake, and it's got candied boar in it, and the quilboar have been down on the road since sunup, throwing spikes about. They don't want the road. They only like to see a cart go over. I've got two good legs and one bad kodo, and he goes in at noon, and I've never missed one of them yet.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "hm_road_nail",
+     "count": 6
+    },
+    {
+     "type": "kill",
+     "target": "Tamed Razorback",
+     "count": 5,
+     "zone": "durotar"
+    }
+   ],
+   "accept_text": "Mind your feet. I trod on one in the year of the floods, and I still know when it's going to rain.",
+   "turn_in_text": "Look at him, he's trying so hard not to look round. Now he's looked round. Go on and wave, you're worth ten of me.\n\nHe did well. He cried a bit, and he hit it anyway. That's the family motto, or it ought to be.",
+   "next_quest_id": "hm_ridge_ache",
+   "reward_exp": 1530,
+   "reward_gold": 5760
+  },
+  {
+   "quest_id": "hm_ridge_ache",
+   "title": "It Comes Up Through the Saddle",
+   "giver_npc_id": "durotar_orgrimmar_gate_guard",
+   "zone": "durotar",
+   "level_min": 8,
+   "level_max": 12,
+   "prestige": 1,
+   "description": "The gates of Orgrimmar are close, now. Prove yourself worthy, and so on. I say it forty times a day. You can take the rest as read, you've been in and out of there more than I have.\n\nHere's something that I've not told anybody. It's my wolf. She won't stand on the north side of the road any more, she only shakes. I took my boots off to see what was the matter, and you can feel it, it comes up through your feet, it goes 'tick, tick, tick' like a cooling pan. It's the lizards. There's a storm in that ridge, and they've been soaking it up for a month and not letting it out. When they do, I'd like to be somewhere else. I can't be, I'm the guard. So bring me their scales, before it goes off by itself.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "hm_thunder_scale",
+     "count": 7
+    },
+    {
+     "type": "kill",
+     "target": "Static Hatchling",
+     "count": 4,
+     "zone": "durotar"
+    }
+   ],
+   "accept_text": "Do it with something that's got a wooden handle. I'm being perfectly serious.",
+   "turn_in_text": "Stick them in the bucket, and stand away from the bucket.\n\nShe's lying down on the north side, look. She's got her chin on my foot. I'd forgotten what it's like when nothing's humming.",
+   "next_quest_id": null,
+   "reward_exp": 1980,
+   "reward_gold": 7680,
+   "unique_item_defs": [
+    {
+     "name": "Bucket Lid That Still Hums",
+     "slot": "off_hand",
+     "item_level": 14,
+     "rarity": "rare",
+     "required_level": 11,
+     "weapon_type": "shield",
+     "primary_stats": {
+      "stamina": 6
+     },
+     "armor_value": 142,
+     "block_value": 16,
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Boots Off the North Side",
+     "slot": "feet",
+     "item_level": 14,
+     "rarity": "rare",
+     "required_level": 11,
+     "primary_stats": {
+      "agility": 4,
+      "stamina": 4
+     },
+     "secondary_stats": {},
+     "armor_type": "leather",
+     "armor_value": 31,
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "Candied Boar Ring",
+     "slot": "ring",
+     "item_level": 14,
+     "rarity": "rare",
+     "required_level": 11,
+     "primary_stats": {
+      "intellect": 3,
+      "spirit": 4
+     },
+     "secondary_stats": {},
+     "stat_template": "int_caster"
+    }
+   ],
+   "gear_reward_gear_level": 14,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "hm_grandfathers_net",
+   "title": "Little Blue Eyes",
+   "giver_npc_id": "echo_isles_net_mender",
+   "zone": "echo_isles",
+   "level_min": 10,
+   "level_max": 14,
+   "prestige": 1,
+   "description": "The nets don't mend themselves, and the sea doesn't care that my hands ache. I'll be saying that on my deathbed.\n\nMy grandfather painted the floats. Every one of them's got an eye on it, a little blue one, so that the net can see the way back to the beach. It's silly, and I paint them too. And something's been cutting them off. They're not eating the fish, they're only taking the floats! I sat in the reeds, and I saw it. It's the murlocs on the Durotar side. They've got them strung up over their nests, with the eyes all facing in. They've got new spawn, and I think that they don't want them to be frightened of the dark. I'd let them have it, if I wasn't down to my last two nets.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "hm_net_float",
+     "count": 6
+    },
+    {
+     "type": "kill",
+     "target": "Murloc Tidehunter",
+     "count": 5,
+     "zone": "durotar"
+    }
+   ],
+   "accept_text": "You could leave them the one. I'll not count that carefully.",
+   "turn_in_text": "I make that one short.\n\nWell, there was a big wind that night. I expect it blew off, and I expect that it blew right into somebody's nest. These things happen at sea.",
+   "next_quest_id": "hm_the_plan",
+   "reward_exp": 2430,
+   "reward_gold": 9600
+  },
+  {
+   "quest_id": "hm_the_plan",
+   "title": "A Boat, a Crew and a Plan",
+   "giver_npc_id": "echo_isles_goblin_salvager",
+   "zone": "echo_isles",
+   "level_min": 12,
+   "level_max": 16,
+   "prestige": 1,
+   "description": "I said that I needed a boat, a crew and a plan. I've got a boat, and it floats! I've got a crew, he's called Bill, he's asleep. I'm one for three on the plan.\n\nThis is it. There's eleven hundred gold's worth of Kul Tiran brass on that wreck. The first time that I met you, I thought about the gold. Then I went and I lived next to that wreck for four years. I know the names on the bunks. I've been polishing the bell. I don't want to sell it, I want to *sail* it. I'm short of fittings, and the drowned lads have got them in their pockets, and they've got a captain who thinks that he's still in charge. I've got nothing against him. I'd just like to be asked on board.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "hm_ship_brass",
+     "count": 7
+    },
+    {
+     "type": "kill_boss",
+     "target": "Captain Morrow",
+     "count": 1,
+     "zone": "echo_isles"
+    }
+   ],
+   "accept_text": "If he salutes you, then salute him back. It costs nothing, and it's his ship.",
+   "turn_in_text": "That's every last hinge. I've put his hat up over the wheel, where he can see out.\n\nI took her round the point last night, just me and Bill, no lights. She went like a swan. I've turned down nine offers since breakfast, and one of them was from my mother.",
+   "next_quest_id": null,
+   "reward_exp": 2880,
+   "reward_gold": 11520,
+   "unique_item_defs": [
+    {
+     "name": "Dritt's Third Part of a Plan",
+     "slot": "off_hand",
+     "item_level": 18,
+     "rarity": "rare",
+     "required_level": 15,
+     "primary_stats": {
+      "intellect": 4,
+      "stamina": 4
+     },
+     "secondary_stats": {
+      "spell_power": 5.4
+     },
+     "stat_template": "int_caster"
+    },
+    {
+     "name": "Little Blue Eye",
+     "slot": "neck",
+     "item_level": 18,
+     "rarity": "rare",
+     "required_level": 15,
+     "primary_stats": {
+      "intellect": 3,
+      "spirit": 3
+     },
+     "secondary_stats": {
+      "healing_power": 7.0
+     },
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Kul Tiran Boarding Axe",
+     "slot": "main_hand",
+     "item_level": 18,
+     "rarity": "rare",
+     "required_level": 15,
+     "weapon_type": "axe_1h",
+     "primary_stats": {
+      "strength": 5,
+      "stamina": 6
+     },
+     "secondary_stats": {
+      "defense_rating": 3.2
+     },
+     "weapon_damage_min": 37,
+     "weapon_damage_max": 51,
+     "attack_speed": 2.6,
+     "stat_template": "str_physical"
+    }
+   ],
+   "gear_reward_gear_level": 18,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "hm_mask_for_you",
+   "title": "One With No Name on It",
+   "giver_npc_id": "wc_ozji_maskkeeper",
+   "zone": "echo_isles",
+   "level_min": 13,
+   "level_max": 17,
+   "prestige": 3,
+   "description": "Every mask on dis island has a family an' a name, mon. I keep dem both. I got three hundred an' eleven, an' I can say dem in de dark.\n\nI got one here dat I never told nobody about. It came up on de beach de mornin' after de sky change. It's new wood. It's got no name on it, an' I put it on de wall, an' every time I turn my back it's lookin' at de door. An' den you walk in, all small again, an' it stop. It don' look at de door no more. It look at *you*. I t'ink dat it's been waitin' for you to come round enough times. But a mask want coconut oil, fresh, or it won' talk to nobody. De crabs been hoardin' dem.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "hm_coconut",
+     "count": 6
+    },
+    {
+     "type": "kill",
+     "target": "Flatfin Stinger",
+     "count": 5,
+     "zone": "echo_isles"
+    }
+   ],
+   "accept_text": "Don' look at it when you go out. It's shy, an' it's proud, an' dat's a bad pair.",
+   "turn_in_text": "You hold still, an' I put it up to your face, just for a breath.\n\nIt got nothin' to say. I never had one do dat. It say dat it's *listenin'*. It say you go an' do de rest of it, an' it'll put de name on after.",
+   "next_quest_id": null,
+   "reward_exp": 3105,
+   "reward_gold": 12480,
+   "unique_item_defs": [
+    {
+     "name": "Mask That's Listening",
+     "slot": "head",
+     "item_level": 19,
+     "rarity": "rare",
+     "required_level": 16,
+     "primary_stats": {
+      "intellect": 4,
+      "spirit": 4
+     },
+     "secondary_stats": {
+      "healing_power": 10.1
+     },
+     "armor_type": "cloth",
+     "armor_value": 26,
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Coconut-Oiled Bow",
+     "slot": "ranged",
+     "item_level": 19,
+     "rarity": "rare",
+     "required_level": 16,
+     "weapon_type": "bow",
+     "primary_stats": {
+      "strength": 5,
+      "agility": 5
+     },
+     "secondary_stats": {},
+     "weapon_damage_min": 33,
+     "weapon_damage_max": 45,
+     "attack_speed": 2.8,
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "Three Hundred and Twelfth Name",
+     "slot": "neck",
+     "item_level": 19,
+     "rarity": "rare",
+     "required_level": 16,
+     "primary_stats": {
+      "strength": 4,
+      "stamina": 5
+     },
+     "secondary_stats": {
+      "defense_rating": 2.5
+     },
+     "stat_template": "str_physical"
+    }
+   ],
+   "gear_reward_gear_level": 19,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "hm_widow_field",
+   "title": "What the Fields Are For",
+   "giver_npc_id": "wt_solliden_farmer",
+   "zone": "brill",
+   "level_min": 6,
+   "level_max": 10,
+   "prestige": 1,
+   "description": "I still walk out to tend them every morning. I told you that I don't know why. You didn't say anything clever about it, and I was obliged to you.\n\nI know why, now. There was a lad came by, one of the new ones, he'd only been up for a day. He was from a farm. He saw me with the hoe, and he took the other one, and he did the next row. He never spoke. He did it right to the end, and his shoulders came down. And I thought, that's what it's for. It's for *that*. I've got nine of them now, of a morning. I'd like us to put something in that might come up. There's good seed yet in the old barn, if you can get it off the ones who've forgotten what to do with it.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "hm_seed_corn",
+     "count": 7
+    },
+    {
+     "type": "kill",
+     "target": "Agamand Servant",
+     "count": 5,
+     "zone": "western_tirisfal"
+    }
+   ],
+   "accept_text": "If one of them should stop, and look at his hands, then you leave that one be. Send him over to me.",
+   "turn_in_text": "That's a full sack, that is. We'll have it in by Friday.\n\nThere's one of them who used to be a bandmaster. He's got them hoeing in time.",
+   "next_quest_id": "hm_scarecrows",
+   "reward_exp": 1530,
+   "reward_gold": 5760
+  },
+  {
+   "quest_id": "hm_scarecrows",
+   "title": "They Don't Climb the Ladder",
+   "giver_npc_id": "sp_df_farmhand",
+   "zone": "silverpine_north",
+   "level_min": 13,
+   "level_max": 17,
+   "prestige": 1,
+   "description": "I sleep in the barn. The scarecrows don't climb the ladder. I used to say 'so far', but I've stopped saying it, because one of them did.\n\nI woke up, and it was stood there at the top. It didn't do a thing. It'd got its hat in its hand. It held out its arm to me, and there was no *hand* on it, somebody'd had it off, and it was sort of showing me. Then it went back down again. There were eleven of them out there in the field last night, and none of them have got any hands. It's the Harrowers. They've been taking them to make themselves longer. I'm frightened to death of the lot of them, but fair's fair. Fetch me the hands, and I'll sew.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "hm_straw_hand",
+     "count": 6
+    },
+    {
+     "type": "kill",
+     "target": "Blighted Crow",
+     "count": 5,
+     "zone": "silverpine_north"
+    }
+   ],
+   "accept_text": "I've got some string, and I've got a needle. I've not got any idea which hand goes on who.",
+   "turn_in_text": "I did it by moonlight. They lined up. They were ever so patient, and they held each other's hats.\n\nI've not seen a crow since. And I woke up this morning, and somebody'd put a blanket on me.",
+   "next_quest_id": null,
+   "reward_exp": 3105,
+   "reward_gold": 12480,
+   "unique_item_defs": [
+    {
+     "name": "Hat Held by a Scarecrow",
+     "slot": "head",
+     "item_level": 19,
+     "rarity": "rare",
+     "required_level": 16,
+     "primary_stats": {
+      "strength": 6,
+      "agility": 6
+     },
+     "secondary_stats": {},
+     "armor_type": "leather",
+     "armor_value": 52,
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "Ninth Man's Hoe",
+     "slot": "two_hand",
+     "item_level": 19,
+     "rarity": "rare",
+     "required_level": 16,
+     "weapon_type": "polearm",
+     "primary_stats": {
+      "strength": 10,
+      "stamina": 15
+     },
+     "secondary_stats": {
+      "defense_rating": 9
+     },
+     "weapon_damage_min": 53,
+     "weapon_damage_max": 72,
+     "attack_speed": 3.3,
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Blanket From Nobody",
+     "slot": "back",
+     "item_level": 19,
+     "rarity": "rare",
+     "required_level": 16,
+     "primary_stats": {
+      "intellect": 3,
+      "spirit": 3
+     },
+     "secondary_stats": {
+      "healing_power": 7.4
+     },
+     "armor_type": "cloth",
+     "armor_value": 19,
+     "stat_template": "spi_healer"
+    }
+   ],
+   "gear_reward_gear_level": 19,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "hm_moss_boots",
+   "title": "Off the Path",
+   "giver_npc_id": "sp_rh_acolyte",
+   "zone": "silverpine_north",
+   "level_min": 13,
+   "level_max": 17,
+   "prestige": 2,
+   "description": "The moss on these stones isn't growing, it's feeding. I told you to keep to the path, and I expect that you didn't, because nobody does.\n\nI've studied it now for four years. I've been feeding it, a bit, on the quiet. What it eats is grief! It gets into a grave that somebody's cried on, and it takes it all in. I thought that that was horrible. Then the Mourner came up from the Sepulcher, the one who can't remember who it's for. They sat down on the moss for an hour, and they got up, and they said, 'I feel a bit better.' I'd like to put some of it by the gate, in a pot. It'll have to be the clean sort. There's bad moss out there as well, that's been eating other things, and it's got legs.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "hm_clean_moss",
+     "count": 6
+    },
+    {
+     "type": "kill",
+     "target": "Skeletal Groundskeeper",
+     "count": 5,
+     "zone": "silverpine_north"
+    }
+   ],
+   "accept_text": "Try to think of something dull while you're carrying it.",
+   "turn_in_text": "I've put it next to the bench. There's been a line.\n\nIt's had a flower! Just a grey one. The Mourner's asked if they can take it home and look after it. They've never wanted to look after a thing before.",
+   "next_quest_id": null,
+   "reward_exp": 3105,
+   "reward_gold": 12480
+  },
+  {
+   "quest_id": "hm_lakes_tally",
+   "title": "The Lake Keeps a Tally",
+   "giver_npc_id": "sp_ferryman",
+   "zone": "silverpine_south",
+   "level_min": 17,
+   "level_max": 21,
+   "prestige": 1,
+   "description": "The boat goes where the lake lets it. The lake keeps a tally. I don't say it to be mysterious, it's a real one, it's on the bottom of the boat. I turn her over in the winter to do the tar, and there's another scratch, for everybody that I've carried who didn't come back over.\n\nYou've got one. You've got a good many. I noticed it when I was on my back under there with a brush. It scratches you in, and then it's got to scratch you *out* again, and it's getting very cross about it. The keel's nearly through. I'm going to have to talk to it. It'd help if I'd got the drowned ferrymen out from under it first. They're the ones who hold the nail.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Bloated Corpse",
+     "count": 7,
+     "zone": "silverpine_south"
+    },
+    {
+     "type": "kill_boss",
+     "target": "Drowned Ferryman",
+     "count": 1,
+     "zone": "silverpine_south"
+    }
+   ],
+   "accept_text": "Pay up front. No, I mean it, it'll want to see that you've paid.",
+   "turn_in_text": "That's holding now. I've put a patch on, and I've shown it the patch.\n\nWe've come to an arrangement. It's not going to scratch you in any more. It's just going to leave a gap, and it says that you know what you owe.",
+   "next_quest_id": null,
+   "reward_exp": 4005,
+   "reward_gold": 16320,
+   "unique_item_defs": [
+    {
+     "name": "Nail That Kept the Tally",
+     "slot": "main_hand",
+     "item_level": 23,
+     "rarity": "rare",
+     "required_level": 20,
+     "weapon_type": "dagger",
+     "primary_stats": {
+      "strength": 4,
+      "agility": 4
+     },
+     "secondary_stats": {
+      "attack_power": 13
+     },
+     "weapon_damage_min": 45,
+     "weapon_damage_max": 61,
+     "attack_speed": 1.7,
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "Paid-Up-Front Ring",
+     "slot": "ring",
+     "item_level": 23,
+     "rarity": "rare",
+     "required_level": 20,
+     "primary_stats": {
+      "intellect": 3,
+      "spirit": 3
+     },
+     "secondary_stats": {
+      "healing_power": 8.9
+     },
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Tarred Keel Vest",
+     "slot": "chest",
+     "item_level": 23,
+     "rarity": "rare",
+     "required_level": 20,
+     "primary_stats": {
+      "strength": 8,
+      "stamina": 10
+     },
+     "secondary_stats": {
+      "defense_rating": 4.8
+     },
+     "armor_type": "mail",
+     "armor_value": 120,
+     "stat_template": "str_physical"
+    }
+   ],
+   "gear_reward_gear_level": 23,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "hm_my_road",
+   "title": "His Road, His Rules",
+   "giver_npc_id": "nb_road_warden",
+   "zone": "northern_barrens",
+   "level_min": 14,
+   "level_max": 18,
+   "prestige": 1,
+   "description": "It's the Gold Road, it's my road, and it's my rules. You pay the toll or you don't. You never have. I've got you down for sixty-one pennies.\n\nI don't care about the pennies. I stamp them, do you see, there's a little H on each one. I give them to the lame ones, and to the kids who come through with nothing, and I tell them to show it at the Crossroads, and Ruka gives them a dinner. It's not written down anywhere. It's just a thing that we do. And the bandits have found out about it. They've been taking them off children! There's a grown man down there with a belly like a kodo, eating a dinner that was meant for a little girl with one shoe.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "hm_toll_coin",
+     "count": 8
+    },
+    {
+     "type": "kill",
+     "target": "Bandit Outrider",
+     "count": 4,
+     "zone": "northern_barrens"
+    }
+   ],
+   "accept_text": "I'd come myself, but somebody's got to stand here and look like a miserable old goat.",
+   "turn_in_text": "That's the lot. I'll have to go to a new stamp. I'll do a K next, so they don't guess.\n\nWe'll call it sixty-one pennies, and we're square. Don't you dare tell anybody that I'm nice.",
+   "next_quest_id": "hm_clean_oil",
+   "reward_exp": 3330,
+   "reward_gold": 13440
+  },
+  {
+   "quest_id": "hm_clean_oil",
+   "title": "From a Safe Distance",
+   "giver_npc_id": "nb_sludge_inspector",
+   "zone": "northern_barrens",
+   "level_min": 17,
+   "level_max": 21,
+   "prestige": 1,
+   "description": "I used to work for the Venture Company, and now I watch them work from a safe distance, with a large wrench. I've got a larger one now. I've had time.\n\nLet me show you something. This is what comes up, it's black, and it'll take the skin off your hand. And *this* is out of the same hole. It's clear as water. It burns with no smoke, it doesn't stink, you could run a lamp in a nursery on it. They've been getting it up for a year, and they've been mixing sludge into it, because if folk found out that there was a clean sort then nobody'd buy the other. I need enough of it to show to Gazlowe. He's a crook, but he's got grandchildren.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "hm_clean_oil",
+     "count": 7
+    },
+    {
+     "type": "kill_boss",
+     "target": "Supervisor Lugwizzle",
+     "count": 1,
+     "zone": "northern_barrens"
+    }
+   ],
+   "accept_text": "It doesn't smell. If you can smell something, that's not oil, and you should run.",
+   "turn_in_text": "He lit it, and he put his face right over it, and he breathed in. He didn't say anything for a bit. Then he shouted for his lawyer.\n\nThere's a lamp in the window of every house in Ratchet tonight. I walked down the whole street. I'd left the wrench at home.",
+   "next_quest_id": null,
+   "reward_exp": 4005,
+   "reward_gold": 16320,
+   "unique_item_defs": [
+    {
+     "name": "Larger Wrench",
+     "slot": "main_hand",
+     "item_level": 23,
+     "rarity": "rare",
+     "required_level": 20,
+     "weapon_type": "mace_1h",
+     "primary_stats": {
+      "strength": 6,
+      "stamina": 8
+     },
+     "secondary_stats": {
+      "defense_rating": 4.1
+     },
+     "weapon_damage_min": 45,
+     "weapon_damage_max": 61,
+     "attack_speed": 2.6,
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Smokeless Lamp",
+     "slot": "off_hand",
+     "item_level": 23,
+     "rarity": "rare",
+     "required_level": 20,
+     "primary_stats": {
+      "intellect": 5,
+      "stamina": 5
+     },
+     "secondary_stats": {
+      "spell_power": 6.9
+     },
+     "stat_template": "int_caster"
+    },
+    {
+     "name": "Safe-Distance Gloves",
+     "slot": "hands",
+     "item_level": 23,
+     "rarity": "rare",
+     "required_level": 20,
+     "primary_stats": {
+      "strength": 3,
+      "agility": 3
+     },
+     "secondary_stats": {
+      "attack_power": 11
+     },
+     "armor_type": "leather",
+     "armor_value": 52,
+     "stat_template": "agi_physical"
+    }
+   ],
+   "gear_reward_gear_level": 23,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "hm_argue_boars",
+   "title": "If You Like Arguing",
+   "giver_npc_id": "cb_quilboar_ranger",
+   "zone": "central_barrens",
+   "level_min": 16,
+   "level_max": 20,
+   "prestige": 1,
+   "description": "There's boars to the left, there's boars to the right, and there's a road down the middle, and it's a pleasant walk if you like arguing. That's my joke. I've had it for years, and I think that I've got to retire it.\n\nThey've stopped fighting us. They're fighting each other. The Bristleback on the one side and the Razormane on the other, over a bit of a thorn hedge that you could jump across. I sat up in a tree and I listened. I've picked up some of the grunting. One side says that the hedge was planted by somebody's grandmother, and the other says that so did theirs. It's the same grandmother! They've forgotten that they're cousins. The road's shut, the carts can't get through, and it's going to be all the Barrens by the autumn. Take the loudest ones out of it, on both sides, the same number of each. It's got to be fair, or they'll notice.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Bristleback Raider",
+     "count": 6,
+     "zone": "central_barrens"
+    },
+    {
+     "type": "kill",
+     "target": "Razormane Veteran",
+     "count": 6,
+     "zone": "central_barrens"
+    }
+   ],
+   "accept_text": "Six and six. If you do a seventh, then you've got to go back and even it up.",
+   "turn_in_text": "It's gone quiet. I went down there at dusk. They were sat along both sides of that hedge, and nobody was saying anything, and there was a very old sow going along the row with a bucket, giving all of them a drink.\n\nI think that's grandmother. She gave me one too. It was awful.",
+   "next_quest_id": "hm_shaman_hedge",
+   "reward_exp": 3780,
+   "reward_gold": 15360
+  },
+  {
+   "quest_id": "hm_shaman_hedge",
+   "title": "The Loudest of the Lot",
+   "giver_npc_id": "cb_quilboar_ranger",
+   "zone": "central_barrens",
+   "level_min": 17,
+   "level_max": 21,
+   "prestige": 2,
+   "description": "The hedge held for a whole season. I thought that I'd got a treaty to my name. I'd started to think about a statue.\n\nThere's one on each side who won't have it. There's Thulg, for the Razormane, and there's Grunka for the Bristleback, and neither of them's got a thing to do unless there's a war. They've each been round to see the old sow, and told her that the other one's been at the water. I don't know how you explain to a warchief that he's boring everybody. I'll walk with you as far as the hedge. The old sow's going to sit on the top of it, and she's bringing a stool. She'd like to watch.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "Wardchief Thulg",
+     "count": 1,
+     "zone": "central_barrens"
+    },
+    {
+     "type": "kill_boss",
+     "target": "Sow-Mother Grunka",
+     "count": 1,
+     "zone": "central_barrens"
+    }
+   ],
+   "accept_text": "It doesn't matter which one you do first. They'll each say that it should've been the other.",
+   "turn_in_text": "That's the pair of them, and I heard a sort of cheer go up from both sides. The old sow got down off the hedge, and she picked up her stool, and she patted me, just here.\n\nShe's cut a gap in it. It's about as wide as a cart. She's put a gate on, and there isn't any latch.",
+   "next_quest_id": null,
+   "reward_exp": 4005,
+   "reward_gold": 16320,
+   "unique_item_defs": [
+    {
+     "name": "Gate With No Latch",
+     "slot": "off_hand",
+     "item_level": 23,
+     "rarity": "rare",
+     "required_level": 20,
+     "weapon_type": "shield",
+     "primary_stats": {
+      "stamina": 10
+     },
+     "armor_value": 234,
+     "block_value": 27,
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Old Sow's Ladle",
+     "slot": "main_hand",
+     "item_level": 23,
+     "rarity": "rare",
+     "required_level": 20,
+     "weapon_type": "mace_1h",
+     "primary_stats": {
+      "intellect": 5,
+      "spirit": 5
+     },
+     "secondary_stats": {
+      "healing_power": 12.3
+     },
+     "weapon_damage_min": 45,
+     "weapon_damage_max": 61,
+     "attack_speed": 2.6,
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Hedge-Cousin's Thorn",
+     "slot": "main_hand",
+     "item_level": 23,
+     "rarity": "rare",
+     "required_level": 20,
+     "weapon_type": "dagger",
+     "primary_stats": {
+      "strength": 8,
+      "agility": 8
+     },
+     "secondary_stats": {},
+     "weapon_damage_min": 45,
+     "weapon_damage_max": 61,
+     "attack_speed": 1.7,
+     "stat_template": "agi_physical"
+    }
+   ],
+   "gear_reward_gear_level": 23,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "hm_village_on_a_tusk",
+   "title": "Now It's Bones, Hyenas and Me",
+   "giver_npc_id": "sb_bonehunter",
+   "zone": "southern_barrens",
+   "level_min": 19,
+   "level_max": 23,
+   "prestige": 1,
+   "description": "Giants walked this plain once. Now it's bones, and hyenas, and me. I like the company. You're all right as well, in small amounts.\n\nI found something. There was an old bull went down by the Rift, and when I came to do the tusks, there was a picture on one. It's scratched on, ever so small. It's a village, and it's got a fence, and a well, and a dog. I thought, some herder's done that, to pass the time. So I went back and looked at the others, that I've had in my shed for thirty years. It's on *all* of them. It's the same village. The oldest one's from before there were any tauren. I want to see the really old ones. There's a few of them still up on their feet. Either somebody's been following those herds since the start of the world with a needle, or I don't know what.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "hm_old_tusk",
+     "count": 6
+    },
+    {
+     "type": "kill",
+     "target": "Bone-Dust Wraith",
+     "count": 5,
+     "zone": "southern_barrens"
+    }
+   ],
+   "accept_text": "Turn it to the light and squint. If you see the dog, then you've got it.",
+   "turn_in_text": "I've laid them all out in the order that they're in. The well's getting deeper, and there's a tree that gets bigger. The dog's always there. It's the same dog.\n\nAnd on this last one there's a road, and there's somebody walking up it. I've had my glass on it. I'd say that it was you, but the hat's wrong.",
+   "next_quest_id": "hm_stand_well_back",
+   "reward_exp": 4455,
+   "reward_gold": 18240
+  },
+  {
+   "quest_id": "hm_stand_well_back",
+   "title": "But I Know a Hole When I See One",
+   "giver_npc_id": "sb_crater_digger",
+   "zone": "southern_barrens",
+   "level_min": 21,
+   "level_max": 25,
+   "prestige": 1,
+   "description": "Fizzwick Boltcog, licensed excavator! I *am* now. I've got the certificate. I sat an exam. Nyx did the drawing part.\n\nSo this is official. That crater's getting bigger, by about a yard a week, and it isn't us. It's the Modan lot. They've dug in from the other side, and they've gone under it, and they're putting in charges to bring the middle down. I've seen the plan. It's a lovely bit of work, except that the fellow who drew it's got it upside down. If they light it, it won't drop. It'll go *up*. It'll go up as far as Ratchet. I've written to them. I got a letter back, and it says that they don't take advice from amateurs. Get the fuses off them, please. I've never been so frightened by a man's handwriting.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "hm_fuse_tin",
+     "count": 6
+    },
+    {
+     "type": "kill",
+     "target": "Modan Overseer",
+     "count": 4,
+     "zone": "southern_barrens"
+    }
+   ],
+   "accept_text": "Don't put them near the oil. Don't put them near *me*, I'm smoking, I only do it when I'm nervous.",
+   "turn_in_text": "I've counted, and that's every fuse on the drawing. I've got them in the pond.\n\nThey sent a dwarf over with a white flag. He'd turned the plan the other way up. He'd gone the color of milk. He didn't say anything, he shook my hand for about a minute, and he's left us a barrel.",
+   "next_quest_id": null,
+   "reward_exp": 4905,
+   "reward_gold": 20160,
+   "unique_item_defs": [
+    {
+     "name": "Excavator's Actual Certificate",
+     "slot": "off_hand",
+     "item_level": 27,
+     "rarity": "rare",
+     "required_level": 24,
+     "primary_stats": {
+      "intellect": 6,
+      "stamina": 6
+     },
+     "secondary_stats": {
+      "spell_power": 8.1
+     },
+     "stat_template": "int_caster"
+    },
+    {
+     "name": "Pond-Damp Fuse Belt",
+     "slot": "waist",
+     "item_level": 27,
+     "rarity": "rare",
+     "required_level": 24,
+     "primary_stats": {
+      "strength": 4,
+      "agility": 4
+     },
+     "secondary_stats": {
+      "attack_power": 13
+     },
+     "armor_type": "leather",
+     "armor_value": 61,
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "Tusk With a Dog on It",
+     "slot": "neck",
+     "item_level": 27,
+     "rarity": "rare",
+     "required_level": 24,
+     "primary_stats": {
+      "strength": 5,
+      "stamina": 6
+     },
+     "secondary_stats": {
+      "defense_rating": 3.5
+     },
+     "stat_template": "str_physical"
+    }
+   ],
+   "gear_reward_gear_level": 27,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "hm_one_eye",
+   "title": "Somewhere After That",
+   "giver_npc_id": "crossroads_retired_warrior",
+   "zone": "crossroads",
+   "level_min": 18,
+   "level_max": 22,
+   "prestige": 5,
+   "description": "I lost the eye at Ashenvale. I lost the taste for fighting somewhere after that. You've heard that. You bought me a drink, on the first time through, and you didn't ask me where.\n\nI'll tell you, then, since you keep on coming by. It was here. It was on that bench. I'd been home for a week, and there was a boy practicing with a stick, and he was doing it wrong, and I opened my mouth to tell him how. And I thought, if I tell him, then he'll go. So I never said. He went anyway. I look at you, and you've been down that road and back so many times that there's a groove in it. I've one eye, but I'm not blind. So what was I meant to say to him?",
+   "objectives": [
+    {
+     "type": "dialogue",
+     "topics": [
+      "teach",
+      "stay",
+      "sorry"
+     ],
+     "choose": true
+    }
+   ],
+   "accept_text": "I'm only asking. I've got the bench until sundown, and it's my round.",
+   "turn_in_text": "Well, he's called Dresk, and he guards the caravans, and he's forty now. He's stood over there by the well, look, holding his spear as if it was a broom.\n\nI'm going to go and tell him about his elbow. It's twenty years late, and he'll be insufferable. Hold my drink.",
+   "next_quest_id": null,
+   "reward_exp": 1410,
+   "reward_gold": 5760,
+   "unique_item_defs": [
+    {
+     "name": "Thokk's Spare Patch",
+     "slot": "head",
+     "item_level": 24,
+     "rarity": "rare",
+     "required_level": 21,
+     "primary_stats": {
+      "strength": 8,
+      "agility": 8
+     },
+     "secondary_stats": {},
+     "armor_type": "leather",
+     "armor_value": 66,
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "Practice Stick, Twenty Years On",
+     "slot": "main_hand",
+     "item_level": 24,
+     "rarity": "rare",
+     "required_level": 21,
+     "weapon_type": "sword_1h",
+     "primary_stats": {
+      "strength": 7,
+      "stamina": 8
+     },
+     "secondary_stats": {
+      "defense_rating": 4.3
+     },
+     "weapon_damage_min": 47,
+     "weapon_damage_max": 64,
+     "attack_speed": 2.4,
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "My Round",
+     "slot": "ring",
+     "item_level": 24,
+     "rarity": "rare",
+     "required_level": 21,
+     "primary_stats": {
+      "intellect": 3,
+      "spirit": 3
+     },
+     "secondary_stats": {
+      "healing_power": 9.3
+     },
+     "stat_template": "spi_healer"
+    }
+   ],
+   "gear_reward_gear_level": 24,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "hm_still_not_moving",
+   "title": "Don't Ask About the Vulture",
+   "giver_npc_id": "durotar_razorhill_road_merchant",
+   "zone": "durotar",
+   "level_min": 7,
+   "level_max": 11,
+   "prestige": 2,
+   "description": "The road's clear between here and Razor Hill, or it mostly is. There was a thing with a vulture yesterday, don't ask.\n\nYou always ask, so all right. It's been the same vulture since you were last down here. It took my hat, and I took it back, and it's been personal. It doesn't come by itself now. It's got *friends*. It's told the harpies on the coast. I can't put a stall up without something coming out of the sun and going off with a melon. I've been wearing a pan. I've tried an apology. I left it out on a rock, in writing. It ate it.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Coastal Harpy",
+     "count": 7,
+     "zone": "durotar"
+    },
+    {
+     "type": "kill",
+     "target": "Saltcrust Crab",
+     "count": 5,
+     "zone": "durotar"
+    }
+   ],
+   "accept_text": "The crabs are only witnesses, but I don't trust them.",
+   "turn_in_text": "There's nothing up there, there's only sky. I took the pan off. It felt very odd, like losing a tooth.\n\nIt came down this morning, all by itself, on foot. It put my hat down in front of me, and it stood there. I gave it a melon. Neither of us is ever going to speak of it.",
+   "next_quest_id": null,
+   "reward_exp": 1755,
+   "reward_gold": 6720
+  }
+ ]
+}
