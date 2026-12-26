@@ -7,6 +7,14 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 26 Dec 2026 (everybody writes)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| 70 friends had no letters, so they never wrote | Seven each, in their own voices: 1,078 letters from 154 people, and no two of them say the same thing | `build_friend_letters`, `qa_friend_post` |
+
+---
+
 ## 26 Dec 2026 (Asher)
 
 | What was wrong | What fixed it | Guard |

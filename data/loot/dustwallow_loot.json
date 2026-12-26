@@ -79,12 +79,16 @@
       "required_level": 38,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 18
+        "stamina": 16
       },
       "armor_value": 418,
       "block_value": 48,
       "stat_template": "str_physical",
-      "item_id": "dwm_gate_that_was_also_a_shield"
+      "item_id": "dwm_gate_that_was_also_a_shield",
+      "secondary_stats": {
+        "defense_rating": 8,
+        "parry_rating": 5
+      }
     },
     {
       "name": "Toll-Bag Belt",

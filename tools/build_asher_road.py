@@ -47,6 +47,8 @@ GREET = {
     "asher_crater": "Well, look who it is. I've saved you a cup.",
     "asher_foot": "I've got the bottom of the hill. You go on and see about the top.",
 }
+FIRES = {"asher_peak": "There's a pot on, and it's been on for some time.", "asher_wastes": "It's been built up high on the one side, where there's a blanket.", "asher_gate": "It's a very small fire, and there's a wall of stones around it so that it can't be seen from the gate.",
+         "asher_altar": "It's gone out. Whoever lit it has been up a tree.", "asher_crater": "The same pot's hanging over it, with a patch on the side.", "asher_foot": "There are two cups beside it."}
 MOBS = {"Dreadmist Cultist": CB, "Dreadmist Imp": CB, "Demonspawn Grunt": AE, "Fel Imp": AE, "Vilebranch Headhunter": HE, "Vilebranch Soul-Drummer": HE, "Felbrand Felguard": NF, "Felbrand Hellhound": NF}
 
 
@@ -373,9 +375,12 @@ def write():
             base = {"zone": z, "gender": "male", "race": "human"}
             d["npcs"].append({"npc_id": c, "name": "Asher", "x": at[0], "y": at[1], **base, "greeting": GREET[c], "art_dir": "assets/npcs/recruits/asher", "sprite_scale": 1.05,
                               **({"appears_after": ["ash_come_and_see"], "greeting_after_raid": {"fallen_bluff": "I saw the smoke change up there, and I knew. Sit down. No, sit down, you've earned it. It's the same coffee."}} if c == "asher_foot" else {})})
-            d["npcs"].append({"npc_id": c + "_fire", "name": "Campfire", "x": fire[0], "y": fire[1], **base, "greeting": "There's a pot on, and it's been on for some time.", "prop": FIRE, "sprite_scale": 0.9, "hidden": True,
+            d["npcs"].append({"npc_id": c + "_fire", "name": "Campfire", "x": fire[0], "y": fire[1], **base, "greeting": FIRES[c], "prop": FIRE, "sprite_scale": 0.9, "hidden": True,
                               **({"appears_after": ["ash_come_and_see"]} if c == "asher_foot" else {})})
     _merge(ROOT / "data/npcs/ambient_npcs.json", camps)
+    import subprocess
+    for args in (["vary_clones.py", "--write"], ["curve_pass.py"]):
+        subprocess.run([sys.executable, str(ROOT / "tools" / args[0]), *args[1:]], check=True, stdout=subprocess.DEVNULL, cwd=ROOT)
 
 
 #: how each fight's sized (tools/sim_asher.py --fights): he does a lot of the work, so there's a lot of it
