@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """How well the recruits fight for themselves (combat/autoplay.py), next to a careless player and a careful one.
 
-    PYTHONPATH=.:tools python3 tools/sim_autoplay.py [--fights 4] [--bosses 10] [--heroic] [--seed 1]
+    PYTHONPATH=.:tools python3 tools/sim_autoplay.py [--fights 4] [--bosses 10] [--heroic | --raids] [--seed 1]
 
 The same fights three times each: the same bosses, gear and dice, with the party played carelessly, carefully (tools/sim_viability.py)
 and by themselves. Every spec gets a turn in the party. It counts the fights won, who died, and how long it took, and any turn somebody
@@ -16,11 +16,17 @@ import sim_viability as V
 import sim_role_balance as R
 
 
+HOW = ("careless", "smart", "auto")
+HEROIC, KIND = False, [""]
+
+
 def by_themselves(chars, roles, foes):
     """tools/sim_viability.fight, with every member's turn taken by combat/autoplay.py."""
     from combat import autoplay
     from combat.combat_engine import CombatEngine
     from entities.party import Party
+    if HEROIC:
+        autoplay.SKILL["normal"] = autoplay.SKILL["heroic"]
     party = Party(chars[0])
     for c in chars[1:]:
         party.add_member(c)
@@ -46,7 +52,26 @@ def by_themselves(chars, roles, foes):
                 engine.execute_pet_action()
             else:
                 engine.execute_monster_action()
+    KIND[0] = autoplay.kind_of(engine)
     return bool(getattr(engine, "victory", False)), sum(1 for c in chars if c.current_health <= 0), turns, {}
+
+
+def raids(a):
+    import fit_raids as FR
+    rig, real, tot = FR.Rig(), V.fight, {}
+    for key, (zone, bosses) in FR.RAIDS.items():
+        for names in random.Random(a.seed).sample(bosses, min(a.bosses, len(bosses))):
+            line = f"{key[:14]:15s}{names[0][:30]:31s}"
+            for how in HOW:
+                V.fight = by_themselves if how == "auto" else real
+                w, d, t = rig.many(zone, names, 72, a.fights, "smart" if how == "auto" else how)
+                tot.setdefault(how, []).append((w, d))
+                line += f" | {how} {w:4.0%} {d:.1f} dead" + (f" ({KIND[0]})" if how == "auto" else "")
+            print(line, flush=True)
+    V.fight = real
+    for how, xs in tot.items():
+        print(f"{how:9s} wins {sum(x[0] for x in xs) / len(xs):4.0%}, {sum(x[1] for x in xs) / len(xs):.2f} dead")
+    return 0
 
 
 def main():
@@ -55,7 +80,18 @@ def main():
     ap.add_argument("--bosses", type=int, default=10)
     ap.add_argument("--heroic", action="store_true")
     ap.add_argument("--seed", type=int, default=1)
+    ap.add_argument("--raids", action="store_true", help="every tier 1 raid's bosses, in raid gear (item level 72)")
+    ap.add_argument("--set", default="", help="try other numbers: raid=0.03/0.6/0.5,heroic=0.1/0.4/0.6")
+    ap.add_argument("--only-auto", action="store_true")
     a = ap.parse_args()
+    from combat import autoplay
+    for kv in filter(None, a.set.split(",")):
+        autoplay.SKILL[kv.split("=")[0]] = tuple(float(x) for x in kv.split("=")[1].split("/"))
+    global HOW, HEROIC
+    HEROIC = a.heroic
+    HOW = ("auto",) if a.only_auto else HOW
+    if a.raids:
+        return raids(a)
     rng = random.Random(a.seed)
     with SE.quiet():
         from entities.loot_generator import LootGenerator
@@ -73,8 +109,8 @@ def main():
     for run, boss, r in rows:
         lv = 60 if a.heroic else min(60, r["levels"][1])
         line = f"{run[:26]:27s}{boss[:28]:29s}{lv:3d}"
-        for how in ("careless", "smart", "alone"):
-            V.POLICY, V.fight = how, (by_themselves if how == "alone" else real)
+        for how in HOW:
+            V.POLICY, V.fight = how, (by_themselves if how == "auto" else real)
             won = dead = turns = 0
             for i in range(a.fights):
                 pick = random.Random(f"{boss}{i}")

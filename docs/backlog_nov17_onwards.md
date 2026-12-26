@@ -17,7 +17,7 @@ How this file works:
 
 ## THE LAST BUILD OF T1 (Kyle, 25 Dec 2026)
 
-Five things, his words in short (one of them's done: companions who fight alone). Questions first, then built in an order we agree on.
+Five things, his words in short (one of them's done: companions on Auto-Battle). Questions first, then built in an order we agree on.
 
 - **Asher**, more of him from 1 to 60. The plan's in the Project and it stays there.
 - **The mail**, "closer to how real humans would act": gifts, drops with cash on delivery, recipes and materials, people asking you to make
@@ -90,5 +90,4 @@ Five things, his words in short (one of them's done: companions who fight alone)
   caster and tank shield split itself is built).
 
 ## 8. Parked by Kyle (not anytime soon)
-- **The prestige constellation** (design only, `docs/prestige_constellation.md`).
 - **An hp5 tank.**

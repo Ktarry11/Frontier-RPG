@@ -421,9 +421,9 @@ class PartyScreen(BaseScreen):
                 from combat.party_role import next_role, LABEL
                 target.party_role = next_role(target)
                 self._notify(f"{target.name} is now your {LABEL[target.party_role].lower() if target.party_role != 'dps' else 'DPS'}.")
-            elif action == "alone":
-                target.fights_alone = not target.fights_alone
-                self._notify(f"{target.name} plays their own turns now." if target.fights_alone else f"You're playing {target.name}'s turns now.")
+            elif action == "auto":
+                target.auto_battle = not target.auto_battle
+                self._notify(f"{target.name} is on Auto-Battle now." if target.auto_battle else f"You're playing {target.name}'s turns now.")
             elif action == "gear":
                 self._open_gear(target)
             elif action == "talents":
@@ -1403,7 +1403,7 @@ class PartyScreen(BaseScreen):
         # only there once the Menu's own switch is on (combat/autoplay.py)
         from combat import autoplay
         if autoplay.can_have(member, party.player):
-            buttons.append(("alone", "Fights alone: Yes" if member.fights_alone else "Fights alone: No"))
+            buttons.append(("auto", "Auto-Battle: On" if member.auto_battle else "Auto-Battle: Off"))
         buttons.append(("gear", "Gear"))
         buttons.append(("talents", "Talents"))
         buttons.append(("skills", "Skills"))

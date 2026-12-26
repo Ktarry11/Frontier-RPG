@@ -1,5 +1,5 @@
 """
-The Undelivered (24-27) and The Long Address (26-29), between Eastern Hillsbrad and Arathi, the back and the front of one envelope: where every letter ends up that never got there. Read by tools/levelling_zone.py; the maps are
+The Undelivered (24-27) and The Long Address (26-29), between Eastern Hillsbrad and Arathi, a chalk dale and the high down over it: where every letter ends up that never got there. Read by tools/levelling_zone.py; the maps are
 tools/handbuilt_home_undelivered.py, handbuilt_home_long_address.py and handbuilt_home_undelivered_deeps.py, the fights are combat/encounters/undelivered.py, and the plan is docs/undelivered_brief.md.
 
 THE STORY. Letters that go astray blow in here, and the posties of Postmark used to pick them up and take them on. Then the Postmaster General shut the doors, and nothing's

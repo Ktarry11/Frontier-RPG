@@ -489,8 +489,8 @@ class Character(StatusEffectMixin):
         # tank / healer / dps picked on the Party screen, None = what the spec is built for (combat/party_role.py)
         self.party_role = None
         # a recruit who plays their own turns, and whether this game allows it at all: both off (combat/autoplay.py)
-        self.fights_alone = False
-        self.companions_may_fight_alone = False
+        self.auto_battle = False
+        self.auto_battle_allowed = False
         self.recruit_id = None
         self.backstory = ""
 
@@ -4925,8 +4925,8 @@ class Character(StatusEffectMixin):
             "row": self.row,
             "locked_spec": self.locked_spec,
             "party_role": self.party_role,
-            "fights_alone": self.fights_alone,
-            "companions_may_fight_alone": self.companions_may_fight_alone,
+            "auto_battle": self.auto_battle,
+            "auto_battle_allowed": self.auto_battle_allowed,
             "recruit_id": self.recruit_id,
             "backstory": self.backstory,
             "background_sections": self.background_sections,
@@ -4966,8 +4966,8 @@ class Character(StatusEffectMixin):
         # defaults set by __init__ are the correct fallback.
         char.row = data.get("row") or None
         char.party_role = data.get("party_role") or None
-        char.fights_alone = bool(data.get("fights_alone"))
-        char.companions_may_fight_alone = bool(data.get("companions_may_fight_alone"))
+        char.auto_battle = bool(data.get("auto_battle"))
+        char.auto_battle_allowed = bool(data.get("auto_battle_allowed"))
         char.locked_spec = data.get("locked_spec")
         char.recruit_id = data.get("recruit_id")
         char.backstory = data.get("backstory", "")

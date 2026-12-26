@@ -7,11 +7,11 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
-## 25 Dec 2026 (companions who fight alone)
+## 25 Dec 2026 (Auto-Battle)
 
 | What was wrong | What fixed it | Guard |
 |---|---|---|
-| Kyle, for a friend: "make recruits act on their own... so you don't need to play them. I can not stress enough how this can be activated or deactivated" | `combat/autoplay.py`. A switch on the Menu, off for everybody; with it on, each companion gets their own button on the Party screen, off too; and a tag on their card in a fight takes them back for that fight. They play by the simulators' careful rules, with their own potions. Your own character is always yours | `qa_autoplay`, `tools/sim_autoplay.py` |
+| Kyle, for a friend: "make recruits act on their own... so you don't need to play them. I can not stress enough how this can be activated or deactivated" | `combat/autoplay.py`. A switch on the Menu, off for everybody; with it on, each companion gets their own button on the Party screen, off too; and a tag on their card in a fight takes them back for that fight. They're middling on purpose ("I don't want auto to be better than players though"): a party of them wins about two in three of the same dungeon bosses that a careful player wins seven in ten of, one in four on heroic, and one in eight in a raid. Your own character is always yours | `qa_autoplay`, `tools/sim_autoplay.py` |
 
 ## 25 Dec 2026 (the seventh eight mythics)
 
@@ -63,6 +63,7 @@ Secrets stay counts and names only here too.
 | What was wrong | What fixed it | Guard |
 |---|---|---|
 | Eleven open maps were drawn as a snow globe, a fireplace, a penny, a shooting star, an ox's skull, a fiddle, a wave from the side, a kite, a birdcage, a leaf and a mitten (Kyle: "Avoid gag maps. This is still a serious rpg", and "Don't lose too much creativity") | They're a valley under glass, a giant's longhouse, an island with a fallen queen on it, a crater, canyon country, a fishing cove, a hill of water, an island in the sky, an aviary, a wood by a lake and a white valley. Their people, stories and quests are the same, and the words that gave the joke away have changed. The Long Shadow kept its shadow, because that's the wonder of the place | `tools/levelling_zone.py` |
+| The last two gag maps were the back and the front of an envelope, with the seal, the stamp, the postmark and the address on them | A chalk dale with a red hill fort in it, and a high down with a blue court, an old double ring, a black tarn, and what's left of somebody's writing cut in the turf (`tools/handbuilt_home_undelivered.py`, `tools/handbuilt_home_long_address.py`) | qa_portals |
 | Twelve small caves were a crook, a cowbell, a drum, an accordion, a raindrop, a bell, a crab, an ink bottle, a bucket, a cake, a cracker and a nut | They're a lambing cave, a cave that hums, a blowhole, a cave the sea breathes through, and so on | qa_cave_spots |
 | Ten of them have new names, and a save made in one would have dropped you at the start of the world | The old names are put right when a save loads (`world/zone_renames.py`) | |
 
