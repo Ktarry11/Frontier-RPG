@@ -210,6 +210,10 @@ def main():
             print(f"  - {j[0]}: its map picture is out of date (tools/bake_zone_maps.py)")
         print("zone maps OK" if not jobs else f"FAILED ({len(jobs)})")
         return 1 if jobs else 0
+    if "--remark" in sys.argv:                  # only after tools/convert_chunks_webp.py --again: the same ground in smaller files, so the same picture
+        for j in jobs:
+            marks[j[0]] = now[j[0]]
+        jobs = []
     with ProcessPoolExecutor(2) as ex:
         for n in ex.map(paint, jobs):
             marks[n] = now[n]

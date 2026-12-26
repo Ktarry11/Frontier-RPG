@@ -75,7 +75,7 @@ class Runner:
         self.screen.render(self.surface)
         return (time.perf_counter() - t) * 1000
 
-    def visit(self, name, frames=240, places=3):
+    def visit(self, name, frames=240, places=3, at=()):
         t = time.perf_counter()
         self.zm.transition_to_zone(name, via_portal=False)
         zone = self.zm.current_zone
@@ -86,11 +86,11 @@ class Runner:
         times = []
         keys = self.screen.keys_pressed
         rnd = random.Random(name)
-        for x, y in spots(zone, places):
+        for x, y in (list(at) or spots(zone, places)):
             self.zm.player_x, self.zm.player_y = x, y
             self.frame()                                   # arriving by magic isn't a frame anybody sees
             way, stuck, was = rnd.choice("WASD"), 0, (x, y)
-            for _ in range(frames // places):
+            for _ in range(frames // (len(at) or places)):
                 for k in "WASD":
                     keys[k] = k == way
                 times.append(self.frame())
@@ -115,6 +115,7 @@ def main():
     ap.add_argument("--frames", type=int, default=240)
     ap.add_argument("--out", default="")
     ap.add_argument("--profile")
+    ap.add_argument("--towns", action="store_true", help="every city and every town, walking about in front of its inn (Kyle, 26 Dec 2026: \"Ensure frame rates. In major cities, each town\")")
     a = ap.parse_args()
     t = time.perf_counter()
     r = Runner()
@@ -130,13 +131,20 @@ def main():
         pstats.Stats(p).sort_stats("tottime").print_stats(28)
         pstats.Stats(p).sort_stats("cumtime").print_stats(45)
         return 0
+    inns = {}
+    if a.towns:
+        from world.fast_travel import destinations
+        for d in destinations(r.zm):
+            inns.setdefault(d["zone"], []).append((d["x"], d["y"]))
+        for c in ("Orgrimmar", "Undercity", "Aurelion"):
+            inns.setdefault(c, [])
     names = [z if isinstance(z, str) else z.name for z in r.zm.zones]
     rows = {}
     for n in names:
-        if a.only.lower() not in n.lower():
+        if a.only.lower() not in n.lower() or (a.towns and n not in inns):
             continue
         try:
-            row = r.visit(n, a.frames)
+            row = r.visit(n, a.frames, at=[(x, y) for x, y in inns.get(n, []) for _ in range(2)])
         except Exception as e:                             # noqa: BLE001 - one broken map mustn't stop the rest
             row = None
             print(f"  {n}: {type(e).__name__}: {e}", flush=True)
