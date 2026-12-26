@@ -18,7 +18,7 @@ import pygame
 
 from config import SCREEN_HEIGHT, SCREEN_WIDTH
 from core.game_states import GameState
-from ui import kit
+from ui import kit, sky_art
 from ui.screens.base_screen import BaseScreen
 from ui.market_widgets import TextBox
 from world import constellation as C
@@ -377,6 +377,10 @@ class ConstellationScreen(BaseScreen):
 
     def _night(self):
         """The dark behind it all: painted once."""
+        if self._back is None and sky_art.picture("night.jpg") is not None:
+            self._back = pygame.transform.smoothscale(sky_art.picture("night.jpg"), (round(VIEW.h * 16 / 9), VIEW.h)).subsurface(
+                ((round(VIEW.h * 16 / 9) - VIEW.w) // 2, 0, VIEW.w, VIEW.h)).copy()
+            self._back.fill((205, 205, 212), special_flags=pygame.BLEND_RGB_MULT)       # the stars you can light have to be the brightest thing on it
         if self._back is None:
             rnd, W, H = random.Random(11), VIEW.w, VIEW.h
             small = pygame.Surface((W // 8, H // 8))
@@ -460,6 +464,17 @@ class ConstellationScreen(BaseScreen):
             if r > 5 and -r < sx < W + r and -r < sy < H + r:
                 im = self._cloud(col, r)
                 pic.blit(im, (sx - r, sy - r), special_flags=pygame.BLEND_RGB_ADD)
+        mine = C.home(self.who).split(".")[0]
+        for k, (gx, gy, wide, round_) in sky_art.figures(st, sky["ring"]).items():
+            x, y = self._spin(gx, gy)
+            sx, sy, r = x * z + ox, y * z + oy, wide * z * 0.72
+            if -r < sx < W + r and -r < sy < H + r:
+                im = sky_art.figure(k, wide * z, round_ + self.turn, (0.62 if k == mine else 0.40) * (1.0 if z < 0.7 else 0.8))
+                if im is not None:
+                    pic.blit(im, (sx - im.get_width() / 2, sy - im.get_height() / 2), special_flags=pygame.BLEND_RGB_ADD)
+        im = sky_art.figure("heart", 760 * z, 0, 0.5 if deep >= 6 else 0.3)
+        if im is not None:
+            pic.blit(im, (ox - im.get_width() / 2, oy - im.get_height() / 2), special_flags=pygame.BLEND_RGB_ADD)
         if z > 0.14:
             f = "small" if z < 0.3 else "normal"
             for cls in sky["ring"]:
@@ -501,8 +516,12 @@ class ConstellationScreen(BaseScreen):
                 k = {"lit": 1, "near": 0.9, "dark": 0.55, "shut": 0.3}[state]
                 pygame.draw.circle(pic, (255, 236, 180) if state == "lit" else tuple(int(c * k) for c in v), (sx, sy), 2 if state == "lit" else 1)
                 continue
-            im = self._art(s["kind"], state, px)
-            pic.blit(im, (sx - im.get_width() / 2, sy - im.get_height() / 2))
+            medal = sky_art.medal(i, state, round(px * 1.3)) if px > 5 else None
+            if medal is None or state in ("lit", "near"):
+                im = self._art(s["kind"], state, px)
+                pic.blit(im, (sx - im.get_width() / 2, sy - im.get_height() / 2))
+            if medal is not None:
+                pic.blit(medal, (sx - medal.get_width() / 2, sy - medal.get_height() / 2))
 
     def _clouds(self):
         """[(where, how wide, color)]: a cloud behind every class's part of the sky, in the color of its icon, and one behind each corridor and the heart."""

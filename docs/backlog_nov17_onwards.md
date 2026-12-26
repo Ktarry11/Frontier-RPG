@@ -21,12 +21,12 @@ Five things, his words in short. Auto-Battle, the dungeon finder, the mail, Pres
 
 - **Asher**: built 26 Dec. Five meetings from 15 to 57, each one starting with a letter, and he's at the foot of the Bluffs after that (`world/asher.py`, `tools/build_asher_road.py`).
 - **The mail**: built, and all 154 friends have letters of their own.
-- **Prestige**: built 26 Dec (`docs/prestige_built.md`). Left: the gates past the Fallen Bluffs open when Tier 2 and Tier 3 are built, and Atlas and Helada want pictures of their own.
+- **Prestige**: built 26 Dec (`docs/prestige_built.md`). Left: the gates past the Fallen Bluffs open when Tier 2 and Tier 3 are built. Atlas and Helada have their own pictures now, and so does the sky (26 Dec).
 
 ## NEXT (Kyle, 24 Dec 2026)
 
 - **The next few zones are WoW originals with a Frontier twist** (Kyle, 25 Dec 2026), and not too tacky: country first, one strange thing. Counted that morning, the thin levels are Kalimdor 13 to 18, the Eastern Kingdoms 49 to 51, and Caelora 22 to 24. Darkshore is done, and so is Caelora 34 to 36 (the Old Light, 26 Dec). **The order Kyle set at 08:59 on 25 Dec: the hidden zones (done), the Hinterlands (48 to 51), two new zones off the Crystalline Underdark (37 to 41, and 40 to 44), then more mythic wings, with the monkeys going the whole time**
-- **Hidden levels under the homebrew dungeons.** The skull zones and frontier zones that Kyle asked for on 25 Dec 2026 are in: every homebrew zone over level 6 has one now, and the game has 48 skull and 16 frontier. What's left of that is a hidden level for some of the new dungeons (there are 8 in the game). Every new zone from here on gets its own as it is built. Names and counts only, never where
+- **Hidden levels under the homebrew dungeons.** The skull zones and frontier zones that Kyle asked for on 25 Dec 2026 are in: every homebrew zone over level 6 has one now, and the game has 48 skull and 16 frontier. What's left of that is a hidden level for some of the new dungeons (there are 9 in the game, and the first of the homebrew ones is done). Every new zone from here on gets its own as it is built. Names and counts only, never where
 - More levelling zones in Kalimdor, the Eastern Kingdoms and Caelora, homebrew like the Underdark, each with its dungeon (same brief). Thirteen are built, from 6 to 50, and Dustwallow Marsh with them (the `docs/*_brief.md` of each)
 
 ## 1. Next builds (Kyle, 21 Dec 2026)

@@ -15,23 +15,23 @@ ZONES = {
         open={"The Underbed": "handbuilt_underbed"}, deeps="handbuilt_underbed_deeps", dungeon=("The Pumphouse",),
         doors=[("Durotar", (25, 67), (25, 70), "cave_entrances/ent_sinkhole_stairs", (7, 6), "The Underbed", (190, 94)),
                ("Central Barrens", (262, 46), (262, 49), "cave_entrances/ent_sinkhole_stairs", (7, 6), "The Underbed", (10, 94))],
-        biome="mythical_forest", backgrounds={"The Underbed": "drowned_seep", "The Pumphouse": "cb_tithe_yards", "The Long Drop": "drowned_seep"}, effects="UNDERBED"),
+        biome="mythical_forest", backgrounds={"The Underbed": "hb_underbed", "The Pumphouse": "cb_tithe_yards", "The Long Drop": "drowned_seep"}, effects="UNDERBED"),
     "The Quiet Kingdom": dict(
         open={"The Quiet Kingdom": "handbuilt_home_quiet_kingdom"}, deeps="handbuilt_home_quiet_kingdom_deeps", dungeon=("The King's Second Funeral",),
         doors=[("Silverpine North", (78, 44), (78, 47), "cave_entrances/ent_gate_lychgate", (7, 7), "The Quiet Kingdom", (10, 111)),
                ("Eastern Tirisfal", (72, 13), (72, 16), "cave_entrances/ent_gate_lychgate", (7, 7), "The Quiet Kingdom", (198, 111))],
-        biome="mythical_forest", backgrounds={"The Quiet Kingdom": "aridens_watch", "The King's Second Funeral": "cb_undercroft", "The Paupers' Vault": "dw_depths"}, effects="QUIET_KINGDOM"),
+        biome="mythical_forest", backgrounds={"The Quiet Kingdom": "hb_quiet_kingdom", "The King's Second Funeral": "cb_undercroft", "The Paupers' Vault": "dw_depths"}, effects="QUIET_KINGDOM"),
     "The Open Cage": dict(
         open={"The Open Cage": "handbuilt_home_open_cage"}, deeps="handbuilt_home_open_cage_deeps", dungeon=("The Clutch",),
         doors=[("The Gilded Canopy", (30, 78), (30, 81), "cave_entrances/ent_gate_rope_bridge", (7, 7), "The Open Cage", (196, 147)),
                ("The Lenswold", (126, 12), (126, 15), "cave_entrances/ent_gate_ae_marble_arch", (7, 7), "The Open Cage", (104, 16))],
-        biome="mythical_forest", backgrounds={"The Open Cage": "sky", "The Clutch": "bs_egg_cave", "Inside the Bell": "cb_bonded_stores"}, effects="OPEN_CAGE"),
+        biome="mythical_forest", backgrounds={"The Open Cage": "hb_open_cage", "The Clutch": "bs_egg_cave", "Inside the Bell": "cb_bonded_stores"}, effects="OPEN_CAGE"),
     "The Undelivered": dict(
         open={"The Undelivered": "handbuilt_home_undelivered", "The Long Address": "handbuilt_home_long_address"}, deeps="handbuilt_home_undelivered_deeps", dungeon=("The Dead Letter Office",),
         doors=[("Eastern Hillsbrad", (70, 86), (70, 89), "cave_entrances/ent_gate_tollgate", (7, 7), "The Undelivered", (10, 85)),
                ("Arathi West", (100, 48), (100, 51), "cave_entrances/ent_gate_tollgate", (7, 7), "The Long Address", (214, 93)),
                ("The Undelivered", (112, 144), (112, 147), "cave_entrances/ent_gate_tollgate", (7, 7), "The Long Address", (10, 85))],
-        biome="mythical_forest", backgrounds={"The Undelivered": "cb_orrery_gardens", "The Long Address": "cb_orrery_gardens", "The Dead Letter Office": "cb_athenaeum_sealed_wing", "The Inkwell": "dw_depths"}, effects="UNDELIVERED"),
+        biome="mythical_forest", backgrounds={"The Undelivered": "hb_undelivered", "The Long Address": "hb_undelivered", "The Dead Letter Office": "cb_athenaeum_sealed_wing", "The Inkwell": "dw_depths"}, effects="UNDELIVERED"),
     # a real place, for once, and the only one of these that isn't homebrew from top to bottom (docs/dustwallow_brief.md)
     "Dustwallow Marsh": dict(
         open={"The Drowned Road": "handbuilt_home_dustwallow_road", "Where Theramore Was": "handbuilt_home_dustwallow_rim", "The Wyrmbog": "handbuilt_home_dustwallow_wyrmbog", "Brackenwall Village": "handbuilt_home_brackenwall"},
@@ -48,63 +48,63 @@ ZONES = {
         doors=[("Badlands South", (52, 142), (52, 145), "cave_entrances/ent_sinkhole_stairs", (7, 6), "The Low Sky", (11, 120)),
                ("The Gorge Rim", (38, 94), (38, 97), "cave_entrances/ent_sinkhole_stairs", (7, 6), "The Dark Quarter", (209, 129)),
                ("The Low Sky", (228, 121), (221, 122), "", (1, 1), "The Dark Quarter", (112, 11))],
-        biome="mythical_forest", backgrounds={"The Low Sky": "dm_evening_before", "The Dark Quarter": "dw_depths", "The Cabinet of Stars": "cb_athenaeum_sealed_wing", "The Flue": "dw_gorge", "The Spinning Room": "cb_strangled_sanctuary"}, effects="LOW_SKY"),
+        biome="mythical_forest", backgrounds={"The Low Sky": "hb_low_sky", "The Dark Quarter": "hb_dark_quarter", "The Cabinet of Stars": "cb_athenaeum_sealed_wing", "The Flue": "dw_gorge", "The Spinning Room": "cb_strangled_sanctuary"}, effects="LOW_SKY"),
     # a river that turned round (docs/backwater_brief.md)
     "The Backwater": dict(
         open={"The Backwater": "handbuilt_home_backwater", "The Headwaters": "handbuilt_home_headwaters"}, deeps="handbuilt_home_backwater_deeps", dungeon=("The First Spring",),
         doors=[("Silverpine South", (140, 130), (140, 133), "cave_entrances/ent_gate_tollgate", (7, 7), "The Backwater", (11, 79)),
                ("Western Hillsbrad", (130, 20), (130, 23), "cave_entrances/ent_gate_logs", (7, 7), "The Headwaters", (213, 151)),
                ("The Backwater", (158, 10), (158, 17), "", (1, 1), "The Headwaters", (84, 196))],
-        biome="mythical_forest", backgrounds={"The Backwater": "mossy_forest", "The Headwaters": "mossy_forest", "The First Spring": "cb_cistern_grotto", "The Pump House": "cb_undercroft", "The Old Mouth": "coast"}, effects="BACKWATER"),
+        biome="mythical_forest", backgrounds={"The Backwater": "hb_backwater", "The Headwaters": "hb_headwaters", "The First Spring": "cb_cistern_grotto", "The Pump House": "cb_undercroft", "The Old Mouth": "coast"}, effects="BACKWATER"),
     # a beach in the sky, and the tide's gone out (docs/slack_tide_brief.md)
     "The Slack Tide": dict(
         open={"The Slack Tide": "handbuilt_home_slack_tide", "The Thunderhead": "handbuilt_home_thunderhead"}, deeps="handbuilt_home_slack_tide_deeps", dungeon=("The Weather House",),
         doors=[("The Veyrward March", (214, 140), (214, 143), "cave_entrances/ent_gate_rope_bridge", (7, 7), "The Slack Tide", (27, 83)),
                ("The Drydock Reach", (186, 28), (186, 31), "cave_entrances/ent_gate_rope_bridge", (7, 7), "The Thunderhead", (205, 35)),
                ("The Slack Tide", (220, 132), (213, 133), "", (1, 1), "The Thunderhead", (21, 165))],
-        biome="mythical_forest", backgrounds={"The Slack Tide": "sky", "The Thunderhead": "sky", "The Weather House": "cb_athenaeum_sealed_wing", "The Puddle": "drowned_seep", "The Still Middle": "sky"}, effects="SLACK_TIDE"),
+        biome="mythical_forest", backgrounds={"The Slack Tide": "hb_slack_tide", "The Thunderhead": "hb_thunderhead", "The Weather House": "cb_athenaeum_sealed_wing", "The Puddle": "drowned_seep", "The Still Middle": "sky"}, effects="SLACK_TIDE"),
     # a salt flat that holds the sky you used to have (docs/old_light_brief.md)
     "The Old Light": dict(
         open={"The Salt Mirror": "handbuilt_home_salt_mirror", "The Red Lagoon": "handbuilt_home_red_lagoon"}, deeps="handbuilt_home_old_light_deeps", dungeon=("The Cut", "The Cut: Under the Salt"),
         doors=[("The Stonefallen", (178, 14), (178, 17), "cave_entrances/ent_gate_rope_bridge", (7, 7), "The Salt Mirror", (214, 180)),
                ("The Veyrward March", (50, 10), (50, 13), "cave_entrances/ent_gate_rope_bridge", (7, 7), "The Red Lagoon", (108, 196)),
                ("The Salt Mirror", (12, 180), (20, 178), "", (1, 1), "The Red Lagoon", (204, 17))],
-        biome="savanna", backgrounds={"The Salt Mirror": "sky", "The Red Lagoon": "savanna", "The Cut": "cb_undercroft", "The Cut: Under the Salt": "sky", "The Old Shore": "coast", "The Morning Sun": "bd_slot_canyons"}, effects="OLD_LIGHT"),
+        biome="savanna", backgrounds={"The Salt Mirror": "hb_salt_mirror", "The Red Lagoon": "hb_red_lagoon", "The Cut": "cb_undercroft", "The Cut: Under the Salt": "sky", "The Old Shore": "coast", "The Morning Sun": "bd_slot_canyons"}, effects="OLD_LIGHT"),
     # a man's shadow, and there isn't a man (docs/long_shadow_brief.md)
     "The Long Shadow": dict(
         open={"The Long Shadow": "handbuilt_home_long_shadow", "The Old Herd": "handbuilt_home_old_herd"}, deeps="handbuilt_home_long_shadow_deeps", dungeon=("The Drover's Rest",),
         doors=[("Central Barrens", (12, 95), (12, 98), "cave_entrances/ent_gate_sandstone", (7, 7), "The Long Shadow", (210, 75)),
                ("Desolace North", (182, 93), (182, 96), "cave_entrances/ent_gate_kodo_tusks", (7, 7), "The Old Herd", (17, 23)),
                ("The Long Shadow", (6, 74), (13, 75), "", (1, 1), "The Old Herd", (215, 23))],
-        biome="savanna", backgrounds={"The Long Shadow": "savanna", "The Old Herd": "bd_slot_canyons", "The Drover's Rest": "cb_severed_vein", "The Lambing Cave": "bd_slot_canyons", "The Bell Cave": "cb_severed_vein"}, effects="LONG_SHADOW"),
+        biome="savanna", backgrounds={"The Long Shadow": "hb_long_shadow", "The Old Herd": "hb_old_herd", "The Drover's Rest": "cb_severed_vein", "The Lambing Cave": "bd_slot_canyons", "The Bell Cave": "cb_severed_vein"}, effects="LONG_SHADOW"),
     # a wood that walks (docs/wandering_wood_brief.md)
     "The Wandering Wood": dict(
         open={"The Wandering Wood": "handbuilt_home_wandering_wood", "The Winter Ground": "handbuilt_home_winter_ground"}, deeps="handbuilt_home_wandering_wood_deeps", dungeon=("The House That Stayed",),
         doors=[("Eastern Tirisfal", (32, 24), (32, 27), "cave_entrances/ent_gate_logs", (7, 7), "The Wandering Wood", (108, 192)),
                ("Silverpine North", (74, 92), (74, 95), "cave_entrances/ent_gate_snow_logs", (7, 7), "The Winter Ground", (186, 67)),
                ("The Wandering Wood", (108, 10), (108, 17), "", (1, 1), "The Winter Ground", (104, 192))],
-        biome="mythical_forest", backgrounds={"The Wandering Wood": "aw_aspen_wilderness", "The Winter Ground": "ws_spruce_snowfield", "The House That Stayed": "cb_loftwood", "The Hollow Log": "cb_rootward", "The Nest": "cb_rootmothers_hollow"}, effects="WANDERING_WOOD"),
+        biome="mythical_forest", backgrounds={"The Wandering Wood": "hb_wandering_wood", "The Winter Ground": "hb_winter_ground", "The House That Stayed": "cb_loftwood", "The Hollow Log": "cb_rootward", "The Nest": "cb_rootmothers_hollow"}, effects="WANDERING_WOOD"),
     # a wave that stopped to listen (docs/standing_sea_brief.md)
     "The Standing Sea": dict(
         open={"Under the Wave": "handbuilt_home_under_the_wave", "The Standing Sea": "handbuilt_home_standing_sea"}, deeps="handbuilt_home_standing_sea_deeps", dungeon=("The Big One",),
         doors=[("Northern Stranglethorn", (28, 126), (28, 129), "cave_entrances/ent_gate_tollgate", (7, 7), "Under the Wave", (110, 180)),
                ("Arathi East", (86, 24), (86, 27), "cave_entrances/ent_gate_rope_bridge", (7, 7), "The Standing Sea", (212, 161)),
                ("Under the Wave", (110, 6), (110, 13), "", (1, 1), "The Standing Sea", (17, 169))],
-        biome="coastal", backgrounds={"Under the Wave": "coast", "The Standing Sea": "cv_stopped_sea", "The Big One": "cv_stopped_sea", "The Thunder Hole": "cb_cistern_grotto", "The Breathing Cave": "drowned_seep"}, effects="STANDING_SEA"),
+        biome="coastal", backgrounds={"Under the Wave": "hb_under_the_wave", "The Standing Sea": "cv_stopped_sea", "The Big One": "cv_stopped_sea", "The Thunder Hole": "cb_cistern_grotto", "The Breathing Cave": "drowned_seep"}, effects="STANDING_SEA"),
     # the bottom of every well (docs/wishing_well_brief.md)
     "The Wishing Well": dict(
         open={"The Sunken Queen": "handbuilt_home_the_penny", "The Falling Star": "handbuilt_home_falling_star"}, deeps="handbuilt_home_wishing_well_deeps", dungeon=("The Unanswered",),
         doors=[("Southern Barrens", (94, 58), (94, 61), "cave_entrances/ent_exit_wishing_well", (6, 6), "The Sunken Queen", (110, 192)),
                ("Ashenvale East", (102, 132), (102, 135), "cave_entrances/ent_exit_wishing_well", (6, 6), "The Falling Star", (43, 180)),
                ("The Sunken Queen", (110, 12), (110, 19), "", (1, 1), "The Falling Star", (203, 28))],
-        biome="mythical_forest", backgrounds={"The Sunken Queen": "mossy_forest", "The Falling Star": "mg_the_full", "The Unanswered": "mg_empty_glade", "The Frog's Well": "cb_cistern_grotto", "The Birthday Table": "cb_lenswold"}, effects="WISHING_WELL"),
+        biome="mythical_forest", backgrounds={"The Sunken Queen": "hb_sunken_queen", "The Falling Star": "hb_falling_star", "The Unanswered": "mg_empty_glade", "The Frog's Well": "cb_cistern_grotto", "The Birthday Table": "cb_lenswold"}, effects="WISHING_WELL"),
     # a valley under a giant's glass, and the hall it stands beside (docs/snow_globe_brief.md)
     "The Glass Vale": dict(
         open={"The Glass Vale": "handbuilt_home_snow_globe", "The Giant's Hall": "handbuilt_home_mantelpiece"}, deeps="handbuilt_home_snow_globe_deeps", dungeon=("The Great Cat's Den",),
         doors=[("Durotar", (76, 64), (76, 67), "cave_entrances/ent_gate_snow_logs", (7, 7), "The Glass Vale", (30, 95)),
                ("Western Tirisfal", (66, 48), (66, 51), "cave_entrances/ent_gate_snow_logs", (7, 7), "The Glass Vale", (178, 95)),
                ("The Glass Vale", (104, 204), (104, 196), "", (1, 1), "The Giant's Hall", (64, 42))],
-        biome="mythical_forest", backgrounds={"The Glass Vale": "ws_spruce_snowfield", "The Giant's Hall": "cv_lodge", "The Great Cat's Den": "cv_lodge", "The Walnut": "st_heartwood", "The Midwinter Chest": "cb_athenaeum_academy"}, effects={"The Glass Vale": "SNOW_GLOBE", "The Giant's Hall": "MANTELPIECE"}),
+        biome="mythical_forest", backgrounds={"The Glass Vale": "hb_glass_vale", "The Giant's Hall": "cv_lodge", "The Great Cat's Den": "cv_lodge", "The Walnut": "st_heartwood", "The Midwinter Chest": "cb_athenaeum_academy"}, effects={"The Glass Vale": "SNOW_GLOBE", "The Giant's Hall": "MANTELPIECE"}),
     # the fog that came in with a fishing village in it (docs/darkshore_brief.md). Ratchet's boat puts in at the town, and the town's the way between the two halves (Kyle, 25 Dec 2026)
     "Darkshore": dict(
         open={"Darkshore North": "handbuilt_home_darkshore_north", "Darkshore South": "handbuilt_home_darkshore_south", "Auberdine": "handbuilt_home_auberdine"}, deeps="handbuilt_home_darkshore_deeps", dungeon=("The Lamplit House",),
@@ -112,7 +112,7 @@ ZONES = {
                ("Ashenvale West", (66, 12), (66, 15), "cave_entrances/ent_moonlit_arch", (7, 6), "Darkshore South", (112, 220)),
                ("Auberdine", (102, 10), (102, 17), "", (1, 1), "Darkshore North", (106, 214)),
                ("Auberdine", (104, 106), (104, 98), "", (1, 1), "Darkshore South", (104, 18))],
-        biome="coastal", backgrounds={"Darkshore North": "fe_fog_groves", "Darkshore South": "fe_fog_groves", "Auberdine": "cb_wrack_shore", "The Lamplit House": "dm_evening_before", "Cliffspring Falls": "mg_drowned_moon", "Blackwood Den": "cb_rootmothers_hollow"}, effects="DARKSHORE"),
+        biome="coastal", backgrounds={"Darkshore North": "hb_darkshore", "Darkshore South": "hb_darkshore", "Auberdine": "cb_wrack_shore", "The Lamplit House": "dm_evening_before", "Cliffspring Falls": "mg_drowned_moon", "Blackwood Den": "cb_rootmothers_hollow"}, effects="DARKSHORE"),
     # the stair with one more step on it every morning (docs/hinterlands_brief.md)
     "The Hinterlands": dict(
         open={"Hinterlands West": "handbuilt_home_hinterlands_west", "Hinterlands East": "handbuilt_home_hinterlands_east"}, deeps="handbuilt_home_hinterlands_deeps", dungeon=("Jintha'Alor", "The Stair Under the Stair"),
@@ -120,19 +120,19 @@ ZONES = {
                ("Western Plaguelands South", (172, 92), (172, 95), "cave_entrances/ent_gate_pass_cairns", (7, 6), "Hinterlands West", (92, 18)),
                ("Arathi East", (81, 8), (81, 11), "cave_entrances/ent_gate_rope_bridge", (7, 6), "Hinterlands East", (208, 210)),
                ("Hinterlands West", (218, 112), (210, 112), "", (1, 1), "Hinterlands East", (16, 112))],
-        biome="mythical_forest", backgrounds={"Hinterlands West": "fe_giant_forest", "Hinterlands East": "fe_giant_forest", "Jintha'Alor": "mountain", "The Stair Under the Stair": "dark_dungeon", "The Weaver's Cut": "bs_egg_cave", "Skulk Rock": "mossy_dungeon"}, effects="HINTERLANDS"),
+        biome="mythical_forest", backgrounds={"Hinterlands West": "hb_hinterlands", "Hinterlands East": "hb_hinterlands", "Jintha'Alor": "mountain", "The Stair Under the Stair": "dark_dungeon", "The Weaver's Cut": "bs_egg_cave", "Skulk Rock": "mossy_dungeon"}, effects="HINTERLANDS"),
     # three thousand years of candle wax, past the place where the light stops (docs/tallows_brief.md)
     "The Tallows": dict(
         open={"The Tallows": "handbuilt_home_tallows", "The Long Gutter": "handbuilt_home_long_gutter"}, deeps="handbuilt_home_tallows_deeps", dungeon=("The Dipping House",),
         doors=[("The Crystalline Underdark", (10, 152), (15, 153), "cave_entrances/ent_gate_crystal_arch", (7, 6), "The Tallows", (208, 122)),
                ("The Tallows", (8, 134), (16, 134), "", (1, 1), "The Long Gutter", (192, 60))],
-        biome="crystal", backgrounds={"The Tallows": "sg_cauldron", "The Long Gutter": "sg_cauldron", "The Dipping House": "fire_dungeon", "The Cold Stubs": "dark_dungeon"}, effects="TALLOWS"),
+        biome="crystal", backgrounds={"The Tallows": "hb_tallows", "The Long Gutter": "hb_tallows", "The Dipping House": "fire_dungeon", "The Cold Stubs": "dark_dungeon"}, effects="TALLOWS"),
     # white sheep, white grass, and nobody there knows (docs/hush_brief.md)
     "The Hush": dict(
         open={"The White Fold": "handbuilt_home_white_fold", "The Far Bells": "handbuilt_home_far_bells"}, deeps="handbuilt_home_hush_deeps", dungeon=("The Last Lamp", "The Last Lamp: Under the Oil"),
         doors=[("The Long Gutter", (40, 222), (42, 214), "", (1, 1), "The White Fold", (198, 30)),
                ("The White Fold", (8, 152), (16, 152), "", (1, 1), "The Far Bells", (208, 96))],
-        biome="crystal", backgrounds={"The White Fold": "deadwind_west", "The Far Bells": "deadwind_west", "The Last Lamp": "dw_depths", "The Last Lamp: Under the Oil": "dw_depths", "The Moonmilk": "glittervein"}, effects="HUSH"),
+        biome="crystal", backgrounds={"The White Fold": "hb_hush", "The Far Bells": "hb_hush", "The Last Lamp": "dw_depths", "The Last Lamp: Under the Oil": "dw_depths", "The Moonmilk": "glittervein"}, effects="HUSH"),
 }
 
 

@@ -913,6 +913,73 @@ def build_first_kraal():
     return zone, L
 
 
+# ============================================================================ THE PAINTED DARK
+# Under the Oil's hidden level (26 Dec 2026), placed blind. There was a second light in the Hush and nobody up there knows
+# (docs/hush_brief.md). The lampwright's girl took a candle end down past the barrels and painted everything she could
+# remember before it ran out. The Mogao caves and Altamira: one long gallery bent round a drop, painted rooms cut into
+# the outside of it, and the candle on a flame-shaped rock in the middle that you only reach from the far end.
+PD_PORTAL = (36, 121)
+PD_LIGHT = (68, 58)
+PD_FIRST = (96, 94)
+PD_CHESTS = [(68, 50), (121, 78), (12, 62)]
+PD_ROOMS = {"The Red Room": (17, 87, 9, 8), "The Yellow Room": (13, 60, 8, 8), "The Blue Room": (27, 24, 11, 9), "The Room With a Window": (68, 13, 13, 8),
+            "The Room of Faces": (109, 24, 11, 8), "The Unfinished Wall": (120, 74, 9, 9)}
+
+
+def build_painted_dark():
+    zone, L = _layer(
+        "The Painted Dark", 136, 128,
+        "There's a red cow on the wall, as big as a cart. Somebody's done her from memory, and got the legs wrong, and gone back and done them "
+        "again. There's a whole hillside behind her. It goes on around the corner, and it's all still wet.",
+        "The Far Bells", PD_PORTAL)
+    b = L.b
+    cavern(b, 36, 116, 10, 5, 0, 0.3)                                  # The Dry Barrels
+    tube(b, [(37, 113), (41, 104), (47, 96)], 7)
+    tube(b, _ring(68, 60, 40, 122, 412, 20), 10, ph=0.4)                # the Long Gallery
+    for (x, y, rx, ry) in PD_ROOMS.values():
+        a = math.atan2(y - 60, x - 68)
+        tube(b, [(x, y), (68 + 40 * math.cos(a), 60 + 40 * math.sin(a))], 6)
+        cavern(b, x, y, rx, ry, 0, x * 0.1)
+    cavern(b, 94, 92, 12, 9, 0, 1.4)                                   # The Mixing Floor
+    tube(b, [(88, 88), (80, 82), (72, 74)], 6)                         # the only way across to the candle
+    for y in range(34, 77):                                            # The Candle's Rock, the shape of a flame
+        t = (y - 34) / 42
+        half = 15.5 * math.sin(math.pi * t ** 1.55) ** 0.8 if 0 < t < 1 else 0
+        lean = 4 * math.sin(t * 3.1 + 0.4) * (1 - t)
+        for x in range(50, 88):
+            if abs(x + 0.5 - 68 - lean) <= half:
+                b._open(x, y)
+
+    rooms = [("The Dry Barrels", 24, 109, 24, 14), ("The Mixing Floor", 81, 82, 27, 21), ("The Candle's Rock", 51, 34, 35, 42)]
+    rooms += [(n, x - rx - 1, y - ry - 1, rx * 2 + 3, ry * 2 + 3) for n, (x, y, rx, ry) in PD_ROOMS.items()]
+    lv = 45
+    packs = [
+        [(38, 88, "Miner in Red Ochre", lv), (34, 82, "Miner in Red Ochre", lv)],
+        [(28, 58, "Yellow Ram", lv), (28, 52, "Yellow Ram", lv), (13, 60, "Miner in Red Ochre", lv)],
+        [(44, 28, "Moth in Lamp Blue", lv), (50, 24, "Moth in Lamp Blue", lv), (28, 24, "Miner in Red Ochre", lv)],
+        [(86, 25, "Yellow Ram", lv + 1), (92, 29, "Miner in Red Ochre", lv + 1)],
+        [(107, 56, "Moth in Lamp Blue", lv + 1), (108, 64, "Yellow Ram", lv + 1), (107, 70, "Moth in Lamp Blue", lv + 1)],
+    ]
+    bosses = [(PD_LIGHT[0], PD_LIGHT[1], "The Second Light"), (PD_FIRST[0], PD_FIRST[1], "The First Thing She Drew")]
+    _close(L, zone, PD_PORTAL, bosses, packs, PD_CHESTS, rooms)
+
+    p = L.prop
+    KW, PS = "assets/tiles/tallows/props/", "assets/tiles/plaguelands_secrets/props/"
+    p("kw_oil_barrels", 29, 114, 4, solid="core", where=KW)
+    p("kw_oil_barrels", 44, 115, 4, solid="core", where=KW)
+    p("ps_painted_lion_slab", 12, 84, 5, solid="core", where=PS)
+    p("ps_painted_cave", 22, 84, 5, solid="core", where=PS)
+    p("ps_painted_cave", 68, 9, 6, solid="core", where=PS)
+    p("ps_painted_lion_slab", 113, 20, 5, solid="core", where=PS)
+    p("ps_painted_lion_slab", 23, 19, 5, solid="core", where=PS)
+    p("kw_white_stalagmite", 9, 56, 5, solid="core", where=KW)
+    p("kw_white_stalagmite", 122, 68, 5, solid="core", where=KW)
+    p("kw_white_stalagmite", 88, 98, 5, solid="core", where=KW)
+    p("kw_great_candle", 68, 45, 8, solid="core", where=KW)
+    L.finish([PD_PORTAL, PD_LIGHT, PD_FIRST] + PD_CHESTS)
+    return zone, L
+
+
 # ======================================================================= registry for the world
 BUILDS = {
     "The Cinderwell": (build_cinderwell, "cinderwell"),
@@ -926,13 +993,15 @@ BUILDS = {
     "The Palimpsest Vault": (build_palimpsest, "palimpsest_vault"),
     "The Captives' Deep": (build_captives_deep, "captives_deep"),
     "The First Kraal": (build_first_kraal, "first_kraal"),
+    "The Painted Dark": (build_painted_dark, "painted_dark"),
 }
 
 #: the portal tile of each layer (its way in and out)
 PORTALS = {"The Cinderwell": CW_PORTAL, "The Dreaming Root": DR_PORTAL, "The Ossuary Below": OB_PORTAL,
            "The Lightless Reach": LR_PORTAL, "The Blood Pits": BP_PORTAL, "The Unwritten Stacks": US_PORTAL,
            "The World-Root Hollow": WR_PORTAL, "The Thornheart Warren": TW_PORTAL,
-           "The Palimpsest Vault": PV_PORTAL, "The Captives' Deep": CD_PORTAL, "The First Kraal": FK_PORTAL}
+           "The Palimpsest Vault": PV_PORTAL, "The Captives' Deep": CD_PORTAL, "The First Kraal": FK_PORTAL,
+           "The Painted Dark": PD_PORTAL}
 
 
 #: the people living down in the frontier zones: npc id -> (zone, x, y)

@@ -9,6 +9,7 @@ again. (RC1 was asked for a second time on 21 Nov off a stale 17 Nov note, thoug
 
 | Sheet | What | Where | Notes |
 |---|---|---|---|
+| *one figure* | Lord Serpentis, a male night elf druid, for the next creature sheet that has a cell free | Wailing Caverns | DB1's cell 7 and cell 10 were both women |
 | *optional* | Two keepsake re-rolls: Esteban's radiation badge (came back a sheriff's star), Emre's first lock pick (came back a pickaxe) | `keepsake` docs | Only if wanted |
 
 ## Delivered and in the game
@@ -19,6 +20,7 @@ faction art, caelora start and canopy, and mulgore art.
 
 | Doc | Sheets | Landed |
 |---|---|---|
+| `t1_finish_art_prompts.md` | AT1, AT2 (Atlas and Helada), CN1 to CN4 (the Prestige sky), DB1 to DB4 (96 dungeon bosses), BG1 to BG3 (24 combat backdrops). All thirteen landed; `tools/slice_t1_finish.py`. One spare: `db_serpent_priestess` (Lord Serpentis came back as a woman, so he still wears the old picture) | 26 Dec |
 | `mulgore_cutscene_prompts.md` | ML1 to ML4: Mulgore's lookout cutscene (the ledge, the chasm, Bloodhoof's fires, the bluffs) | 5 Dec |
 | `mulgore_warcamp_art_prompts.md` | MW1 (the war camp's 24 buildings), MW2 (the Act 1 allies and the gate sergeant), MW3 (Torvah and the Act 2 allies) | 30 Nov to 5 Dec |
 | `t1_set_icon_prompts.md` | the 180 T1 set icons, ten sheets | 5 Dec |

@@ -493,7 +493,7 @@ class QuestDialogScreen(BaseScreen):
         zone, the notices cycle through by day (Kyle, 3 Dec 2026)."""
         from ui import theme
         y = self._render_board_tabs(screen, 74)
-        board = pygame.Rect(40, y, SCREEN_WIDTH - 80, SCREEN_HEIGHT - y - 92)
+        board = pygame.Rect(40, y, SCREEN_WIDTH - 80 - self._portrait_room(), SCREEN_HEIGHT - y - 92)
         self.renderer.draw_panel(screen, board)
         inner = board.inflate(-28, -28)
         cards = self._board_cards()
@@ -921,6 +921,15 @@ class QuestDialogScreen(BaseScreen):
     def update(self, dt):
         pass
 
+    def _portrait(self):
+        """The few people outside the party with a painted portrait of their own (assets/ui/portraits/npc_<id>.png)."""
+        from ui.recruit_portrait import get_recruit_portrait
+        return get_recruit_portrait(f"npc_{getattr(self.npc, 'npc_id', '')}", 330)
+
+    def _portrait_room(self):
+        face = self._portrait()
+        return face.get_width() + 70 if face is not None else 0
+
     def render(self, screen):
         _bd.fill(screen, self._backdrop_key(), (10, 10, 15))
 
@@ -932,6 +941,9 @@ class QuestDialogScreen(BaseScreen):
             name_w = side[0][2].x - 40 - 16
         self.renderer.draw_text(screen, self.renderer.truncate(self.npc.name, name_w, size="large"), (40, 30),
                                 size="large", color=COLOR_GOLD)
+        face = self._portrait()
+        if face is not None:
+            screen.blit(face, (SCREEN_WIDTH - face.get_width() - 86, SCREEN_HEIGHT - face.get_height()))
         if getattr(self.npc, "shared_by", None):
             # a co-op friend's shared quest (coop/quests.py): the giver's words, and who passed it on
             self.renderer.draw_text(screen, f"Shared by {self.npc.shared_by}", (40, 66), font_size=16,
@@ -1002,7 +1014,7 @@ class QuestDialogScreen(BaseScreen):
                 self.renderer.draw_text(screen, "Nothing more on this tab today.", (40, y + 8), color=(170, 170, 180))
         if greeting:
             y = self._draw_wrapped_text(screen, greeting, (40, y),
-                                        max_width=SCREEN_WIDTH - 80,
+                                        max_width=SCREEN_WIDTH - 80 - self._portrait_room(),
                                         color=(190, 186, 172))
             y += 14
 
@@ -1087,7 +1099,7 @@ class QuestDialogScreen(BaseScreen):
 
     def _render_greeting(self, screen):
         greeting = getattr(self.npc, "greeting", "") or f"{self.npc.name} has nothing more to say right now."
-        self._draw_wrapped_text(screen, greeting, (40, 100), max_width=SCREEN_WIDTH - 80)
+        self._draw_wrapped_text(screen, greeting, (40, 100), max_width=SCREEN_WIDTH - 80 - self._portrait_room())
 
         if self._has_action_row():
             for label, _action, rect in self._greeting_buttons():
@@ -1122,7 +1134,7 @@ class QuestDialogScreen(BaseScreen):
         # screenshot Kyle sent. description is the body here because it is
         # the longer, authored prose; accept_text still has its own job on
         # the accept-confirmation path below.
-        BODY_W = SCREEN_WIDTH - 80
+        BODY_W = SCREEN_WIDTH - 80 - self._portrait_room()
 
         # REWARDS ARE PINNED TO THE BOTTOM AND THE PROSE SCROLLS ABOVE
         # THEM. Flowing everything top-down meant a long quest pushed the
@@ -1404,7 +1416,7 @@ class QuestDialogScreen(BaseScreen):
         count = len(choices)
         if count == 0:
             return
-        available_w = SCREEN_WIDTH - 80
+        available_w = SCREEN_WIDTH - 80 - self._portrait_room()
         gap = 12
         card_w = min(180, (available_w - (count - 1) * gap) // count)
         card_h = 130
@@ -1480,17 +1492,17 @@ class QuestDialogScreen(BaseScreen):
             # Shouldn't happen - get_in_progress_dialogue_quests only
             # returns quests that have one - but fails soft to the plain
             # accept_text rather than a blank screen if data ever drifts.
-            self._draw_wrapped_text(screen, quest.accept_text, (40, 130), max_width=SCREEN_WIDTH - 80)
+            self._draw_wrapped_text(screen, quest.accept_text, (40, 130), max_width=SCREEN_WIDTH - 80 - self._portrait_room())
             return
 
         if self.selected_topic is not None:
             topic_data = get_topic(quest.quest_id, self.selected_topic)
             response = topic_data["response"] if topic_data else "..."
-            self._draw_wrapped_text(screen, response, (40, 140), max_width=SCREEN_WIDTH - 80)
+            self._draw_wrapped_text(screen, response, (40, 140), max_width=SCREEN_WIDTH - 80 - self._portrait_room())
             self.renderer.draw_button(screen, self.dialogue_back_button, "Back")
             return
 
-        end = self._draw_wrapped_text(screen, quest.accept_text, (40, 130), max_width=SCREEN_WIDTH - 80,
+        end = self._draw_wrapped_text(screen, quest.accept_text, (40, 130), max_width=SCREEN_WIDTH - 80 - self._portrait_room(),
                                       line_height=22)
 
         self.topic_button_rects = []
@@ -1524,7 +1536,7 @@ class QuestDialogScreen(BaseScreen):
             fallback=self.state_manager.player.level)
 
         self.renderer.draw_text(screen, quest.title, (40, 90), color=COLOR_WHITE)
-        end = self._draw_wrapped_text(screen, quest.turn_in_text, (40, 130), max_width=SCREEN_WIDTH - 80)
+        end = self._draw_wrapped_text(screen, quest.turn_in_text, (40, 130), max_width=SCREEN_WIDTH - 80 - self._portrait_room())
 
         scaled_exp = quest.get_scaled_exp_reward(player_level)
         reward_lines = [f"Reward: {scaled_exp} XP"] if scaled_exp else []

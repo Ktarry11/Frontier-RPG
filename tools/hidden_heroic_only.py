@@ -181,4 +181,6 @@ HIDDEN_HEROIC_ONLY = {
                                "It's got a chip in the rim, and she knows whose it is.", "frontier"),
     "The Idaw": ("hh_call_on_your_right", "Call on Your Right", "head", "armor", "leather", "skirmisher",
                  "It's the good side. You get up, and you go to work, and everything goes well.", "frontier"),
+    "The Second Light": ("hh_every_color_she_had_left", "Every Color She Had Left", "back", "armor", None, "healer",
+                         "It's a painter's rag, and it's as long as you are, and she never got one of them to match.", "skull"),
 }

@@ -53165,6 +53165,97 @@
    ],
    "how": "prop"
   },
+  "knife_for_sharpening_charcoal": {
+   "name": "Knife for Sharpening Charcoal",
+   "slot": "main_hand",
+   "item_level": 50,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "dagger",
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 17
+   },
+   "secondary_stats": {
+    "spell_power": 38
+   },
+   "armor_value": 0,
+   "required_level": 47,
+   "sell_price": 13750,
+   "flavor_text": "It's got a black thumb worn into the handle, and it's a small thumb.",
+   "identity": "caster",
+   "icon_id": "gear_epic_dagger_2",
+   "weapon_damage_min": 114,
+   "weapon_damage_max": 155,
+   "attack_speed": 1.9,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "cast:burn",
+    "Try It Again Lighter",
+    "fire"
+   ],
+   "zone": "The Painted Dark",
+   "place": "The Room With a Window",
+   "x": 68,
+   "y": 10,
+   "scene": "It's on the floor under the window, next to a stub of charcoal. You sit down where she'd have been sitting. From here the field goes back for miles.",
+   "asked": [
+    "The Room With a Window",
+    "cave~window",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "apron_with_every_color_on_it": {
+   "name": "Apron With Every Color on It",
+   "slot": "waist",
+   "item_level": 48,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 8,
+    "intellect": 6
+   },
+   "secondary_stats": {
+    "healing_power": 33
+   },
+   "armor_value": 54,
+   "required_level": 45,
+   "sell_price": 7372,
+   "flavor_text": "You could tell what she'd been doing all week by the pockets.",
+   "identity": "healer",
+   "icon_id": "gear_inv_belt_35",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "heal:share",
+    "There's Some Left Over",
+    null
+   ],
+   "zone": "The Painted Dark",
+   "place": "The Unfinished Wall",
+   "x": 123,
+   "y": 67,
+   "scene": "It's folded up on a dry stone with the brush laid on top of it, the way you'd leave it for the morning.",
+   "asked": [
+    "The Unfinished Wall",
+    "stalagmite",
+    "rare"
+   ],
+   "how": "prop"
+  },
   "walt_dempseys_pocket_watch": {
    "name": "Walt Dempsey's Pocket Watch",
    "slot": "trinket",

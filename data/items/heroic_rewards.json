@@ -169,7 +169,8 @@
     "The Last Deep Pool": "hh_willow_that_leaned_in",
     "What the Sea Left to Mind the Place": "hh_back_in_a_minute",
     "The Berg That Grounded": "hh_ninety_one_cups",
-    "The Idaw": "hh_call_on_your_right"
+    "The Idaw": "hh_call_on_your_right",
+    "The Second Light": "hh_every_color_she_had_left"
   },
   "sets": {
     "fq_starcrossed": {
@@ -11117,6 +11118,32 @@
       "identity": "skirmisher",
       "icon_id": "gear_epic_hh_call_on_your_right",
       "heroic_only": "The Idaw",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_every_color_she_had_left": {
+      "name": "Every Color She Had Left",
+      "slot": "back",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 13,
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "healing_power": 57
+      },
+      "armor_value": 124,
+      "required_level": 60,
+      "sell_price": 23192,
+      "flavor_text": "It's a painter's rag, and it's as long as you are, and she never got one of them to match.",
+      "identity": "healer",
+      "icon_id": "gear_epic_hh_every_color_she_had_left",
+      "heroic_only": "The Second Light",
       "hidden_heroic": true,
       "bound": true,
       "never_on_shelf": true
