@@ -3175,6 +3175,54 @@ SPECS["The Flooded Forest"] = dict(
 )
 
 
+# ================================================================================ THE OLD LIGHT'S (26 Dec 2026)
+# THE VALLEY OF DOVES. Cappadocia, in the middle of Turkey: soft pale rock that the rain's cut into chimneys, and people have cut into houses, and cut into the houses' roofs for the birds. THE TWIG: one dry stream bed that
+# bends, with side valleys off it to the left and to the right, no two level with each other, and a round bowl at the end of the longest.
+SPECS["The Valley of Doves"] = dict(
+    slug="valley_of_doves", W=146, H=132, region="The Red Lagoon", seed=1411,
+    desc="They're chimneys. There are hundreds of them, as tall as a church, and they're all made of the same pale rock, and they've got doors in. Somebody's cut windows up near the top, much too small for a person. Something lands in one of them, and it folds up its wings, and it looks at you sideways.",
+    mode="canyon", shore_w=1.2,
+    lakes=[(112, 34, 5, 3, 0)], rivers=[], flats=[],
+    open=[(72, 112, 17, 10, 0), (28, 88, 16, 11, 14), (112, 82, 19, 12, -12), (36, 40, 18, 13, -20), (108, 34, 22, 15, 16), (70, 62, 12, 9, 0)],
+    outline=[],
+    passes=[([(72, 131), (72, 112)], 9), (_bent([(72, 112), (64, 96), (72, 80), (70, 62), (58, 48), (36, 40)]), 13), (_bent([(66, 98), (48, 94), (28, 88)]), 10), (_bent([(72, 80), (92, 78), (112, 82)]), 10), (_bent([(70, 62), (88, 50), (108, 34)]), 11), (_bent([(28, 88), (18, 66), (30, 46)]), 7)],
+    rocks=[(30, 38, 3, 3), (44, 46, 2.6, 2.6), (106, 86, 3, 2.6), (120, 78, 2.6, 2.6), (24, 90, 2.6, 2.4), (100, 30, 3, 2.6), (118, 42, 2.6, 2.4)],
+    rock_lines=[], roads=[(_bent([(72, 131), (71, 112), (64, 96), (72, 80), (70, 62), (58, 48), (40, 42)]), 2.0)],
+    portal=(72, 130),
+    giver=("hz_doves_zeynep", (80, 114)),
+    subzones=[("The Valley of Doves", 0, 0, 146, 132), ("The Orchard", 52, 98, 42, 26), ("The Pigeon Houses", 8, 74, 40, 28), ("The Leaning Chimneys", 90, 68, 44, 28), ("The Painted Room", 14, 24, 44, 32), ("The High Bowl", 84, 16, 48, 36)],
+    materials={"land": ("southern_needles/materials/sn_sandstone_pale", "stonetalon/materials/st_pumice_gravel"), "orchard": ("aspen/materials/asp_grass_summer", "aspen/materials/asp_turf_grazed"), "white": ("shimmering_flats/materials/sf_dust_hardpan", None), "road": ("stonetalon/materials/st_pumice_gravel", None),
+               "water_s": ("feralas/ground/fe_river_shallow", None), "water_d": ("feralas/ground/fe_river_deep", None), "rock": ("southern_needles/materials/sn_layered_stone", "southern_needles/materials/sn_sandstone_pale")},
+    regions={"orchard": [(74, 112, 13, 7), (112, 34, 10, 6), (24, 82, 6, 4)], "white": [(36, 40, 12, 8), (112, 82, 13, 7), (72, 62, 7, 5)]},
+    tint=(1.0, 1.0, 1.0), dark=0.0,
+    scatter=[("ds_badland_hoodoo", "assets/tiles/desolace/props/", 7, "core", 13, "edge", 1412, 9), ("ds_badland_hoodoo", "assets/tiles/desolace/props/", 5, "core", 8, "land", 1413, 13), ("sk_blossom_tree", "assets/tiles/sky/props/", 6, "core", 8, (58, 102, 92, 122), 1414, 6), ("sn_grass_tuft", H2_SN, 2, False, 12, "land", 1415, 7)],
+    props=[("ds_badland_hoodoo", "assets/tiles/desolace/props/", 36, 34, 11, "core"), ("ds_badland_hoodoo", "assets/tiles/desolace/props/", 110, 76, 12, "core"), ("ds_badland_hoodoo", "assets/tiles/desolace/props/", 22, 84, 10, "core"), ("ds_badland_hoodoo", "assets/tiles/desolace/props/", 98, 40, 10, "core"),
+           ("tb_home_adobe_1", H2_BLD, 86, 109, 7, "core"), ("tb_home_adobe_3", H2_BLD, 34, 82, 8, "core"), ("sk_blossom_tree", "assets/tiles/sky/props/", 118, 30, 6, "core"), ("sn_clay_vessel", H2_SN, 88, 116, 2, "core"), ("sn_drying_rack", H2_SN, 66, 106, 3, "core")],
+)
+# EIGHTEEN FLOORS DOWN. Derinkuyu, under the same rock: a town for twenty thousand people, with wells, and stables, and a wine press, and round stone doors that only shut from the inside. THE ROOT: it goes down and it
+# forks, and every fork's got a room on the end of it, and no two go the same way.
+SPECS["Eighteen Floors Down"] = dict(
+    slug="eighteen_floors", W=152, H=140, region="The Red Lagoon", seed=1421,
+    desc="It's a kitchen. There's soot on the ceiling, and a hole for the smoke. Past that there's a stable, with a trough cut out of the wall, and past that there's a stair, and it goes down to another kitchen. There's a round stone as tall as you are in a slot by the door. It rolls shut from this side.",
+    mode="canyon", shore_w=1.0,
+    lakes=[(128, 58, 5, 4, 0), (24, 62, 4, 3, 0)], rivers=[], flats=[],
+    open=[(76, 124, 14, 9, 0), (40, 108, 15, 9, 8), (116, 106, 16, 10, -10), (26, 66, 15, 10, 0), (76, 78, 17, 11, 0), (124, 62, 15, 11, 12), (44, 26, 17, 11, -8), (106, 24, 20, 13, 6)],
+    outline=[],
+    passes=[([(76, 139), (76, 124)], 9), (_bent([(76, 124), (58, 116), (40, 108)]), 8), (_bent([(76, 124), (96, 118), (116, 106)]), 8), (_bent([(40, 108), (30, 90), (26, 66)]), 8), (_bent([(40, 106), (60, 94), (76, 78)]), 8), (_bent([(116, 106), (128, 84), (124, 62)]), 8), (_bent([(114, 104), (98, 90), (80, 78)]), 7), (_bent([(26, 66), (30, 46), (44, 26)]), 8), (_bent([(76, 78), (84, 54), (104, 28)]), 9), (_bent([(124, 62), (122, 44), (108, 26)]), 8), ([(44, 26), (74, 16), (104, 22)], 7)],
+    rocks=[(76, 74, 2.4, 2.4), (106, 22, 2.6, 2.6), (44, 28, 2.2, 2.2), (116, 106, 2.2, 2.2)],
+    rock_lines=[], roads=[], portal=(76, 138),
+    giver=("hz_eighteen_eleni", (84, 126)),
+    subzones=[("Eighteen Floors Down", 0, 0, 152, 140), ("The First Kitchen", 58, 112, 38, 24), ("The Stables", 22, 96, 36, 24), ("The Wine Press", 98, 94, 38, 26), ("The Schoolroom", 8, 52, 38, 30), ("The Crossways", 56, 64, 40, 28), ("The Well", 106, 48, 38, 30), ("The Chapel", 24, 12, 42, 28), ("The Eighteenth Floor", 82, 8, 46, 32)],
+    materials={"land": ("southern_needles/materials/sn_stone_terrace", "southern_needles/materials/sn_sandstone_pale"), "straw": ("southern_needles/materials/sn_straw", None), "paved": ("shimmering_flats/materials/tan_flagstone_buried", None), "carved": ("shimmering_flats/materials/tan_paving_carved", None),
+               "water_s": ("feralas/ground/fe_river_shallow", None), "water_d": ("feralas/ground/fe_river_deep", None), "rock": ("southern_needles/materials/sn_layered_stone", "southern_needles/materials/sn_sandstone_pale")},
+    regions={"straw": [(40, 108, 12, 7)], "paved": [(76, 78, 13, 8), (76, 124, 10, 6)], "carved": [(106, 24, 14, 9), (44, 26, 11, 7)]},
+    tint=(0.98, 0.94, 0.88), dark=0.17,
+    scatter=[("sn_clay_vessel", H2_SN, 2, "core", 12, "edge", 1422, 9), ("gs_lantern_post", "assets/buildings/", 4, "core", 9, "edge", 1423, 14), ("ip_barrel_stack", "assets/props/interiors/", 3, "core", 6, "edge", 1424, 16)],
+    props=[("sn_water_trough", H2_SN, 34, 104, 3, "core"), ("sn_water_trough", H2_SN, 46, 112, 3, "core"), ("ip_bench", "assets/props/interiors/", 22, 62, 3, "core"), ("ip_bench", "assets/props/interiors/", 30, 62, 3, "core"), ("ip_bench", "assets/props/interiors/", 22, 70, 3, "core"), ("ip_bench", "assets/props/interiors/", 30, 70, 3, "core"),
+           ("campfire_ring", "assets/tiles/burning_blade_coven/props/", 70, 122, 2, "core"), ("ek_millstone_shelter", H2_BLD, 114, 98, 6, "core")],
+)
+
+
 PORTALS = {n: s["portal"] for n, s in SPECS.items()}
 
 #: hidden zones whose door is not a room in a wall but stands on a secret island

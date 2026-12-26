@@ -41,8 +41,9 @@ from tools import handbuilt_mythic_wings_10 as W10  # noqa: E402  (and the tenth
 from tools import handbuilt_mythic_wings_11 as W11  # noqa: E402  (and the eleventh)
 from tools import handbuilt_mythic_wings_12 as W12  # noqa: E402  (and the twelfth)
 from tools import handbuilt_mythic_wings_13 as W13  # noqa: E402  (and the thirteenth)
+from tools import handbuilt_mythic_wings_14 as W14  # noqa: E402  (and the Old Light's)
 FIRST = (LAKE, WAKING, CELLAR, DRYSIDE, RETURNS, CONFESS, CELL, UPSIDE)
-FLOORS = DUNGEONS = FIRST + W2.FLOORS + W3.FLOORS + W4.FLOORS + W5.FLOORS + W6.FLOORS + W7.FLOORS + W8.FLOORS + W9.FLOORS + W10.FLOORS + W11.FLOORS + W12.FLOORS + W13.FLOORS
+FLOORS = DUNGEONS = FIRST + W2.FLOORS + W3.FLOORS + W4.FLOORS + W5.FLOORS + W6.FLOORS + W7.FLOORS + W8.FLOORS + W9.FLOORS + W10.FLOORS + W11.FLOORS + W12.FLOORS + W13.FLOORS + W14.FLOORS
 WHOLE = {f: f for f in FLOORS}
 #: run -> (the old map the door's on, the door, and two tiles below where you stand when you come back out: the portal table takes two off)
 OUTSIDE = {
@@ -54,14 +55,14 @@ OUTSIDE = {
     "Scarlet Monastery: Cathedral": ("Scarlet Monastery: Cathedral", (65, 3), (65, 8)),
     "Uldaman": ("Uldaman: The Hall of Records", (131, 89), (131, 94)),
     "The Gravity Foundry": ("The Gravity Foundry: The Keelworks", (36, 122), (36, 127)),
-    **W2.OUTSIDE, **W3.OUTSIDE, **W4.OUTSIDE, **W5.OUTSIDE, **W6.OUTSIDE, **W7.OUTSIDE, **W8.OUTSIDE, **W9.OUTSIDE, **W10.OUTSIDE, **W11.OUTSIDE, **W12.OUTSIDE, **W13.OUTSIDE,
+    **W2.OUTSIDE, **W3.OUTSIDE, **W4.OUTSIDE, **W5.OUTSIDE, **W6.OUTSIDE, **W7.OUTSIDE, **W8.OUTSIDE, **W9.OUTSIDE, **W10.OUTSIDE, **W11.OUTSIDE, **W12.OUTSIDE, **W13.OUTSIDE, **W14.OUTSIDE,
 }
 RUN = dict(zip(FLOORS, OUTSIDE))
 REGION = {f: OUTSIDE[RUN[f]][0] for f in FLOORS}
-SLUG = {LAKE: "lake", WAKING: "waking", CELLAR: "cellar", DRYSIDE: "dryside", RETURNS: "returns", CONFESS: "confess", CELL: "cell", UPSIDE: "upside", **W2.SLUG, **W3.SLUG, **W4.SLUG, **W5.SLUG, **W6.SLUG, **W7.SLUG, **W8.SLUG, **W9.SLUG, **W10.SLUG, **W11.SLUG, **W12.SLUG, **W13.SLUG}
-SIZE = {LAKE: (150, 140), WAKING: (164, 160), CELLAR: (156, 132), DRYSIDE: (160, 140), RETURNS: (160, 122), CONFESS: (130, 152), CELL: (164, 164), UPSIDE: (164, 144), **W2.SIZE, **W3.SIZE, **W4.SIZE, **W5.SIZE, **W6.SIZE, **W7.SIZE, **W8.SIZE, **W9.SIZE, **W10.SIZE, **W11.SIZE, **W12.SIZE, **W13.SIZE}
-DOOR = {LAKE: (75, 139), WAKING: (82, 159), CELLAR: (3, 66), DRYSIDE: (80, 3), RETURNS: (36, 121), CONFESS: (65, 151), CELL: (82, 163), UPSIDE: (82, 143), **W2.DOOR, **W3.DOOR, **W4.DOOR, **W5.DOOR, **W6.DOOR, **W7.DOOR, **W8.DOOR, **W9.DOOR, **W10.DOOR, **W11.DOOR, **W12.DOOR, **W13.DOOR}
-START = {LAKE: (75, 131), WAKING: (82, 151), CELLAR: (11, 66), DRYSIDE: (80, 11), RETURNS: (36, 113), CONFESS: (65, 143), CELL: (82, 155), UPSIDE: (82, 135), **W2.START, **W3.START, **W4.START, **W5.START, **W6.START, **W7.START, **W8.START, **W9.START, **W10.START, **W11.START, **W12.START, **W13.START}
+SLUG = {LAKE: "lake", WAKING: "waking", CELLAR: "cellar", DRYSIDE: "dryside", RETURNS: "returns", CONFESS: "confess", CELL: "cell", UPSIDE: "upside", **W2.SLUG, **W3.SLUG, **W4.SLUG, **W5.SLUG, **W6.SLUG, **W7.SLUG, **W8.SLUG, **W9.SLUG, **W10.SLUG, **W11.SLUG, **W12.SLUG, **W13.SLUG, **W14.SLUG}
+SIZE = {LAKE: (150, 140), WAKING: (164, 160), CELLAR: (156, 132), DRYSIDE: (160, 140), RETURNS: (160, 122), CONFESS: (130, 152), CELL: (164, 164), UPSIDE: (164, 144), **W2.SIZE, **W3.SIZE, **W4.SIZE, **W5.SIZE, **W6.SIZE, **W7.SIZE, **W8.SIZE, **W9.SIZE, **W10.SIZE, **W11.SIZE, **W12.SIZE, **W13.SIZE, **W14.SIZE}
+DOOR = {LAKE: (75, 139), WAKING: (82, 159), CELLAR: (3, 66), DRYSIDE: (80, 3), RETURNS: (36, 121), CONFESS: (65, 151), CELL: (82, 163), UPSIDE: (82, 143), **W2.DOOR, **W3.DOOR, **W4.DOOR, **W5.DOOR, **W6.DOOR, **W7.DOOR, **W8.DOOR, **W9.DOOR, **W10.DOOR, **W11.DOOR, **W12.DOOR, **W13.DOOR, **W14.DOOR}
+START = {LAKE: (75, 131), WAKING: (82, 151), CELLAR: (11, 66), DRYSIDE: (80, 11), RETURNS: (36, 113), CONFESS: (65, 143), CELL: (82, 155), UPSIDE: (82, 135), **W2.START, **W3.START, **W4.START, **W5.START, **W6.START, **W7.START, **W8.START, **W9.START, **W10.START, **W11.START, **W12.START, **W13.START, **W14.START}
 DESC = {
     LAKE: "There used to be a lake of fire here. It's gone, and it's left a ring for every inch that it went down. The floor's still warm, and there's a hole in the middle of it, and "
           "something's stood up on the bottom and is looking about for its blanket.",
@@ -72,7 +73,7 @@ DESC = {
     CONFESS: "You can hear whispering, and it's coming up out of the floor. You catch a word of it. It's something that you did once, and you've never told anybody.",
     CELL: "Every lamp in here points the same way. So does every face. They're all looking at one little room in the middle with the door open, and now, one after another, they're looking at you.",
     UPSIDE: "You climb up through the hatch, and then you're lying on your back. That's the ceiling. It's covered in dropped spanners. A long way up, which is down, somebody shouts, \"Mind out!\"",
-    **W2.DESC, **W3.DESC, **W4.DESC, **W5.DESC, **W6.DESC, **W7.DESC, **W8.DESC, **W9.DESC, **W10.DESC, **W11.DESC, **W12.DESC, **W13.DESC,
+    **W2.DESC, **W3.DESC, **W4.DESC, **W5.DESC, **W6.DESC, **W7.DESC, **W8.DESC, **W9.DESC, **W10.DESC, **W11.DESC, **W12.DESC, **W13.DESC, **W14.DESC,
 }
 MG, FE, DM, AZ, WT, CS = "moonglade/ground/mg_", "feralas/ground/fe_", "dire_maul/ground/dm_", "azshara/ground/az_", "worldtree/ground/wt_", "caelora/ground/cs_"
 SK, UF, DW, PL = "sky/ground/", "underforge/ground/uf_", "deadwind/ground/dw_", "plaguelands/ground/pl_"
@@ -313,6 +314,7 @@ PLANS.update(W10.build(ring, grid, each))
 PLANS.update(W11.build(ring, grid, each))
 PLANS.update(W12.build(ring, grid, each))
 PLANS.update(W13.build(ring, grid, each))
+PLANS.update(W14.build(ring, grid, each))
 TRASH.update(W2.TRASH)
 TRASH.update(W3.TRASH)
 TRASH.update(W4.TRASH)
@@ -325,9 +327,10 @@ TRASH.update(W10.TRASH)
 TRASH.update(W11.TRASH)
 TRASH.update(W12.TRASH)
 TRASH.update(W13.TRASH)
+TRASH.update(W14.TRASH)
 _DUST = {"sprites": ["p_mote_arcane"], "count": 8, "size": 0.35, "fall": -2, "wind": 1, "sway": 8, "spin": 0}
 EFFECTS = {f: dict(shade={"layer": "shade_cave_vignette", "strength": s}, particles=_DUST) for f, s in
-           ((LAKE, .24), (WAKING, .06), (CELLAR, .24), (DRYSIDE, .16), (RETURNS, .16), (CONFESS, .26), (CELL, .16), (UPSIDE, .12), *W2.SHADES.items(), *W3.SHADES.items(), *W4.SHADES.items(), *W5.SHADES.items(), *W6.SHADES.items(), *W7.SHADES.items(), *W8.SHADES.items(), *W9.SHADES.items(), *W10.SHADES.items(), *W11.SHADES.items(), *W12.SHADES.items(), *W13.SHADES.items())}
+           ((LAKE, .24), (WAKING, .06), (CELLAR, .24), (DRYSIDE, .16), (RETURNS, .16), (CONFESS, .26), (CELL, .16), (UPSIDE, .12), *W2.SHADES.items(), *W3.SHADES.items(), *W4.SHADES.items(), *W5.SHADES.items(), *W6.SHADES.items(), *W7.SHADES.items(), *W8.SHADES.items(), *W9.SHADES.items(), *W10.SHADES.items(), *W11.SHADES.items(), *W12.SHADES.items(), *W13.SHADES.items(), *W14.SHADES.items())}
 
 
 def packs(name):

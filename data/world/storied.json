@@ -30401,6 +30401,186 @@
    ],
    "how": "prop"
   },
+  "knot_that_means_hurry": {
+   "name": "Knot That Means 'Hurry'",
+   "slot": "neck",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 12,
+    "stamina": 7
+   },
+   "secondary_stats": {
+    "attack_power": 29
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "There's a knot for a number, and there's a knot for a village, and there's this one.",
+   "identity": "agility",
+   "icon_id": "gear_inv_jewelry_necklace_10",
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "haste": 0.2
+   },
+   "does": [
+    "swing:again",
+    "She'd Tied It Herself",
+    null
+   ],
+   "zone": "The Cut: The Slow Room",
+   "place": "The First Crossing",
+   "x": 53,
+   "y": 90,
+   "scene": "It's in the wall, a finger deep, and it's as red as the day that it was dyed.",
+   "asked": [
+    "The First Crossing",
+    "pinnacles~cairn",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "muleteers_hat": {
+   "name": "Muleteer's Hat",
+   "slot": "head",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "intellect": 18
+   },
+   "secondary_stats": {
+    "spell_power": 42
+   },
+   "armor_value": 83,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "He's in the beam behind you with his hand up to his head.",
+   "identity": "caster",
+   "icon_id": "gear_inv_helmet_02",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "spirit": 0.2
+   },
+   "does": [
+    "cast:stat",
+    "He'd Only Put It Down",
+    "intellect"
+   ],
+   "zone": "The Cut: The Slow Room",
+   "place": "The Caravan",
+   "x": 118,
+   "y": 133,
+   "scene": "It's on top of the trunk. He's been reaching for it since 1583.",
+   "asked": [
+    "The Caravan",
+    "trunks~sledge~bones",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "orange_still_good": {
+   "name": "Orange, Still Good",
+   "slot": "trinket",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 11,
+    "intellect": 9
+   },
+   "secondary_stats": {
+    "healing_power": 47
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "You can smell it through the salt.",
+   "identity": "healer",
+   "icon_id": "gear_epic_trinket_1",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
+   },
+   "does": [
+    "heal:mend",
+    "He'd Have Wanted Somebody to Have One",
+    null
+   ],
+   "zone": "The Cut: The Slow Room",
+   "place": "The Road That Was Here",
+   "x": 143,
+   "y": 102,
+   "scene": "It rolled off the back of the truck. It's in a block about as big as your head, and when you pick it up it comes away clean in your hand.",
+   "asked": [
+    "The Road That Was Here",
+    "sledge~stack~pinnacles",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "shard_that_isnt_finished": {
+   "name": "Shard That Isn't Finished",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "dagger",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 15,
+    "intellect": 13
+   },
+   "secondary_stats": {
+    "attack_power": 46
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It's longer than it was this morning.",
+   "identity": "hunter",
+   "icon_id": "gear_epic_dagger_1",
+   "weapon_damage_min": 135,
+   "weapon_damage_max": 183,
+   "attack_speed": 1.7,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.3,
+    "intellect": 0.167,
+    "stamina": 0.15,
+    "attack_power": 0.217,
+    "crit_chance_physical": 0.167
+   },
+   "does": [
+    "crit:strike",
+    "Come Back in a Thousand Years",
+    "frost"
+   ],
+   "zone": "The Cut: The Slow Room",
+   "place": "The Slow Room",
+   "x": 93,
+   "y": 70,
+   "scene": "It's at the foot of the big one, standing up by itself, very small and very straight. It's trying.",
+   "asked": [
+    "The Slow Room",
+    "pinnacles",
+    "epic"
+   ],
+   "how": "prop"
+  },
   "jacket_folded": {
    "name": "Jacket, Folded",
    "slot": "chest",

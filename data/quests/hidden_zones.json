@@ -18141,6 +18141,540 @@
         }
       ],
       "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_doves_rings",
+      "title": "Two Hundred Pairs",
+      "giver_npc_id": "hz_doves_zeynep",
+      "zone": "the_valley_of_doves",
+      "level_min": 37,
+      "level_max": 39,
+      "elite": false,
+      "description": "You'll have seen the little windows. Those aren't for people. My great-grandfather cut the ones on this side, and he'd hang from a rope to do it, and he painted a border around each so that a dove would know which was hers. We never ate them. It's what they leave behind, you put it on the apricots, and there isn't an apricot like it in the world. When we came down here they all went up at once. I counted two hundred pairs, and I sat on the roof with my arms out, and I'd got a hundred and forty back by dark. There's kites now. They hang over the orchard with the sun behind them. I find the rings. I'd like to know which ones it was, so that I can stop leaving the light on for them.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "doves_ring",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Kite Over the Orchard",
+          "count": 5
+        }
+      ],
+      "reward_exp": 4042,
+      "reward_gold": 15466,
+      "accept_text": "They come down out of the sun. Stand by the trunk, and you'll have somewhere to go.",
+      "turn_in_text": "That's number eleven, she was a good one, she'd ride on my hat. This is ninety, and that's ninety's sister.\n\nI'll write them in the book. We've got a book that goes back to 1840. It's mostly just numbers, and then there's the odd one that's got a name, and you wonder what she did.\n\nThere was a new pair in my great-grandfather's window this morning. They weren't mine. They'd come from somewhere, and they'd seen the border.",
+      "unique_item_defs": [
+        {
+          "name": "Painted-Window Band",
+          "slot": "ring",
+          "item_level": 41,
+          "rarity": "rare",
+          "required_level": 37,
+          "primary_stats": {
+            "stamina": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "label": "Ring (Int/Spi/Healing)"
+        },
+        {
+          "name": "Rope-Cutter's Harness",
+          "slot": "waist",
+          "item_level": 41,
+          "rarity": "rare",
+          "required_level": 37,
+          "primary_stats": {
+            "strength": 11,
+            "agility": 11
+          },
+          "armor_type": "leather",
+          "armor_value": 93,
+          "label": "Leather Belt (Agi/Crit)"
+        },
+        {
+          "name": "Dove-Ringed Gauntlets",
+          "slot": "hands",
+          "item_level": 41,
+          "rarity": "rare",
+          "required_level": 37,
+          "primary_stats": {
+            "strength": 10,
+            "stamina": 12
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "armor_type": "mail",
+          "armor_value": 149,
+          "label": "Mail Gloves (Str/Sta)"
+        }
+      ],
+      "next_quest_id": "hz_doves_chimney"
+    },
+    {
+      "quest_id": "hz_doves_chimney",
+      "title": "The Whole Front Wall (Elite)",
+      "giver_npc_id": "hz_doves_zeynep",
+      "zone": "the_valley_of_doves",
+      "level_min": 39,
+      "level_max": 41,
+      "elite": true,
+      "description": "This rock's as soft as cheese when you cut into it, and then the air gets to it and it goes hard. So people did. They cut a room, and when there was a baby they cut another one. My grandmother was born in that tall one, on the third floor. The government made them all move out in the fifties, because it had started to come down. She'd go back on Sundays and sweep it. It's got up. I don't know how else I can say it. It's walking about by the leaning ones with her front door hanging open, and the smaller ones have gone after it, like ducks. I think that it's looking for somebody to live in it. It's not being gentle about it, it's put a wall through my drying shed. Would you make it sit down? You might go up and shut the door, too, if you can.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Oldest Chimney",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Tufa Walker",
+          "count": 5
+        }
+      ],
+      "reward_exp": 7410,
+      "reward_gold": 29640,
+      "accept_text": "It leans before it falls. You've got about as long as it takes to say, 'Oh, no.'",
+      "turn_in_text": "You went in? Was the shelf still there? She'd got a shelf by the window, she'd cut it herself, and it wasn't straight.\n\nIt still isn't straight. Oh, I'm so glad.\n\nI took my broom up there this afternoon. I did the stair, and I did the step. I sat in the window for a bit with my feet out. I think that I could hear it settle.",
+      "unique_item_defs": [
+        {
+          "name": "Crooked Shelf",
+          "slot": "off_hand",
+          "item_level": 43,
+          "rarity": "rare",
+          "required_level": 39,
+          "weapon_type": "shield",
+          "primary_stats": {
+            "stamina": 19
+          },
+          "armor_value": 438,
+          "block_value": 51,
+          "label": "Shield (Sta/Def)"
+        },
+        {
+          "name": "Sunday Broom",
+          "slot": "two_hand",
+          "item_level": 43,
+          "rarity": "rare",
+          "required_level": 39,
+          "weapon_type": "staff",
+          "primary_stats": {
+            "intellect": 33,
+            "spirit": 33
+          },
+          "weapon_damage_min": 42,
+          "weapon_damage_max": 57,
+          "attack_speed": 3.2,
+          "label": "Staff (Int/Spi)"
+        },
+        {
+          "name": "Third-Floor Cloak",
+          "slot": "back",
+          "item_level": 43,
+          "rarity": "rare",
+          "required_level": 39,
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "label": "Cloak (Agi/Int/AP)"
+        }
+      ],
+      "next_quest_id": "hz_doves_rain"
+    },
+    {
+      "quest_id": "hz_doves_rain",
+      "title": "Three Weeks in the Spring (Elite)",
+      "giver_npc_id": "hz_doves_zeynep",
+      "zone": "the_valley_of_doves",
+      "level_min": 39,
+      "level_max": 41,
+      "elite": true,
+      "description": "It was all flat, once, and level with the top of those. There were three volcanoes, and they covered everything in ash, and then it rained. That's all that anybody's ever done here. It rained for three weeks every spring, and it went down the same grooves, and it took a little bit more. It made all of this, and it's also what'll be the end of it. You can't have the one without the other. It hasn't rained since we landed. I was glad, for the first year. Now there's a storm sitting up in the high bowl with three springs in it, and it's going to come down in one go, and there won't be a chimney left standing. I don't want you to stop it. The apricots need it! I'd only like you to break it up a bit, so that we can have it in the usual amounts.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Rain That Cut the Valley",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Nose-Horned Viper",
+          "count": 4
+        }
+      ],
+      "reward_exp": 7410,
+      "reward_gold": 29640,
+      "accept_text": "When it starts to run, then get up onto something. It'll take the ground away first, and it'll come for you after.",
+      "turn_in_text": "Do you smell that? That's wet dust. There isn't a better smell.\n\nIt's just raining. It's only raining, look, it's dripping off my hat! There's a small brown river going by my door, and it's about as wide as my foot, and it's got a leaf in it.\n\nThat's another inch off the valley. I don't mind. It'll be a very long time before it gets to my great-grandfather's window. Will you stay and have an apricot?",
+      "unique_item_defs": [
+        {
+          "name": "Usual Amount",
+          "slot": "neck",
+          "item_level": 43,
+          "rarity": "rare",
+          "required_level": 39,
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 6
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "label": "Necklace (Int/Spi)"
+        },
+        {
+          "name": "Wet-Dust Leggings",
+          "slot": "legs",
+          "item_level": 43,
+          "rarity": "rare",
+          "required_level": 39,
+          "primary_stats": {
+            "agility": 17,
+            "stamina": 17
+          },
+          "armor_type": "leather",
+          "armor_value": 141,
+          "label": "Leather Legs (Agi/Sta)"
+        },
+        {
+          "name": "Groove-Finder",
+          "slot": "main_hand",
+          "item_level": 43,
+          "rarity": "rare",
+          "required_level": 39,
+          "weapon_type": "axe_1h",
+          "primary_stats": {
+            "agility": 10,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "weapon_damage_min": 77,
+          "weapon_damage_max": 104,
+          "attack_speed": 2.6,
+          "label": "Axe (Agi/Int/AP)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_eighteen_slates",
+      "title": "The Second Go's a Lot Better",
+      "giver_npc_id": "hz_eighteen_eleni",
+      "zone": "eighteen_floors_down",
+      "level_min": 40,
+      "level_max": 42,
+      "elite": false,
+      "description": "I'm eighty-one, and I'm not supposed to be here. I was on a tour. I'd come from Thessaloniki, with my granddaughter, on a bus. My mother was born in the village up there. It was a Greek village, and a Turkish village, both, and they'd borrow each other's salt. Then in 1923 two men sat down at a table somewhere and signed a paper, and everybody who went to the one church had to go, and she'd got two weeks to pack. She'd tell me about this place. When there was trouble they'd come down here, all of them, with the goats. They might be down for a month. There was a school, so that nobody would fall behind. I was standing in it, with my hand on the wall, when the lights went. I can't go up until I've seen the rest. There's old lamps in there that have never been put out, and they've got at the slates. My mother's was one of them. Would you look?",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "eighteen_slate",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Granary Rat",
+          "count": 5
+        }
+      ],
+      "reward_exp": 4370,
+      "reward_gold": 16720,
+      "accept_text": "They'll flare up when they see you. I think it's only that they're pleased to have somebody to be a light for.",
+      "turn_in_text": "Alpha, beta, gamma. She's done her deltas backward. This one's in Turkish, that'd be the baker's girl.\n\nAnd that one's *hers*. She always put a bird in the corner. She put one in the corner of my school reports.\n\nI'm going to sit down for a minute.\n\nShe told me that she'd left it on the desk, because she was coming back on the Monday.",
+      "unique_item_defs": [
+        {
+          "name": "Bird in the Corner",
+          "slot": "off_hand",
+          "item_level": 44,
+          "rarity": "rare",
+          "required_level": 40,
+          "weapon_type": "tome",
+          "primary_stats": {
+            "stamina": 9,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "label": "Off-Hand (Int/Spi/Healing)"
+        },
+        {
+          "name": "Schoolroom Slippers",
+          "slot": "feet",
+          "item_level": 44,
+          "rarity": "rare",
+          "required_level": 40,
+          "primary_stats": {
+            "intellect": 10,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "armor_type": "cloth",
+          "armor_value": 49,
+          "label": "Cloth Boots (Int/SP/Crit)"
+        },
+        {
+          "name": "Goat-Bell Collar",
+          "slot": "neck",
+          "item_level": 44,
+          "rarity": "rare",
+          "required_level": 40,
+          "primary_stats": {
+            "stamina": 12
+          },
+          "secondary_stats": {
+            "defense_rating": 8,
+            "dodge_rating": 5
+          },
+          "label": "Necklace (Sta/Def)"
+        }
+      ],
+      "next_quest_id": "hz_eighteen_well"
+    },
+    {
+      "quest_id": "hz_eighteen_well",
+      "title": "They Never Told Them Where It Came Up",
+      "giver_npc_id": "hz_eighteen_eleni",
+      "zone": "eighteen_floors_down",
+      "level_min": 41,
+      "level_max": 43,
+      "elite": false,
+      "description": "They were clever, you know. They'd got fifty air shafts, and they'd dug wells at the bottom that didn't go up to the top, so that nobody could put anything in the water. If you came from outside and you found the well up in the village, then you'd only found the one that they wanted you to find. My mother's job was the bucket. She was seven. I've come over thirsty. I've had half a bottle of water since Tuesday, and I've been saving it. The well's over to the east, past the wine press, and I can hear it. But there's webs right across the stair. They're so old that they've gone gray, and there's something that keeps mending them. I'm not frightened of a spider. I'm frightened of the stairs, and I'd like to have both of my hands for the wall.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Cellar Spider, Eleventh Floor",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Oil Lamp, Still Going",
+          "count": 4
+        }
+      ],
+      "reward_exp": 4479,
+      "reward_gold": 17138,
+      "accept_text": "Knock on the wall as you go. They'd do that, so that everybody'd know that it was a neighbor.",
+      "turn_in_text": "Give me your arm. How many's that? That's thirty-one, and I counted them all.\n\nIt's so cold! It tastes of pennies. She always said that the water in Thessaloniki tasted of nothing.\n\nThere's a groove in the stone here, right along the lip. That's from the rope. You put your finger in. That'll be hers, and it's everybody else's. It's about two thousand years of somebody's turn to do the bucket.",
+      "unique_item_defs": [
+        {
+          "name": "Rope Groove",
+          "slot": "wrist",
+          "item_level": 45,
+          "rarity": "rare",
+          "required_level": 41,
+          "primary_stats": {
+            "strength": 10,
+            "stamina": 12
+          },
+          "secondary_stats": {
+            "defense_rating": 7
+          },
+          "armor_type": "plate",
+          "armor_value": 245,
+          "label": "Plate Bracers (Str/Sta)"
+        },
+        {
+          "name": "Somebody's Turn",
+          "slot": "ring",
+          "item_level": 45,
+          "rarity": "rare",
+          "required_level": 41,
+          "primary_stats": {
+            "intellect": 11,
+            "spirit": 11
+          },
+          "label": "Ring (Int/Spi)"
+        },
+        {
+          "name": "Thirty-One Steps",
+          "slot": "legs",
+          "item_level": 45,
+          "rarity": "rare",
+          "required_level": 41,
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "attack_power": 21,
+            "crit_chance_physical": 6
+          },
+          "armor_type": "mail",
+          "armor_value": 236,
+          "label": "Mail Legs (Agi/Int/AP)"
+        }
+      ],
+      "next_quest_id": "hz_eighteen_stone"
+    },
+    {
+      "quest_id": "hz_eighteen_stone",
+      "title": "Only From the Inside (Elite)",
+      "giver_npc_id": "hz_eighteen_eleni",
+      "zone": "eighteen_floors_down",
+      "level_min": 42,
+      "level_max": 44,
+      "elite": true,
+      "description": "That's the door. It's a millstone, really. It's half a ton, and it stands in a slot, and you put your shoulder to it and it rolls across. You can't shift it from out there, there's nothing to get hold of. There's one on every floor. If they got through the first then you'd go down to the next and you'd shut that. It's shut now, it's rolled right across the middle of the crossways, and it won't let anybody by, and I think I know why. There are people knocking. I've heard them. They're on the other side, and they say that they're cousins, and that it's quite safe, and won't you come up. My mother told me about that. You never opened to a voice. You'd ask them for the name of the priest's dog. You'll need to send off the knockers, and then somebody's got to tell that stone that it can stand down.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Stone That Shuts",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Knock From the Other Side",
+          "count": 5
+        }
+      ],
+      "reward_exp": 7980,
+      "reward_gold": 31920,
+      "accept_text": "It's not stupid, it's only careful. Don't get between it and the wall.",
+      "turn_in_text": "It rolled back by itself? It went right into its slot?\n\nIt'll have been waiting for somebody to say that it was over. Nobody'd told it. They'd gone up the last time, and everybody was so happy to see the sky, and they'd have run straight past.\n\nI asked them for the name of the dog. I couldn't help it. I put my mouth up to the hole in the middle, and I asked.\n\nThere was one who knew. It was very quiet, and it said, 'Karabas.' I've left that one alone.",
+      "unique_item_defs": [
+        {
+          "name": "Name of the Priest's Dog",
+          "slot": "neck",
+          "item_level": 46,
+          "rarity": "rare",
+          "required_level": 42,
+          "primary_stats": {
+            "agility": 8
+          },
+          "secondary_stats": {
+            "hit_rating": 6,
+            "crit_chance_physical": 6
+          },
+          "label": "Necklace (Agi/Hit/Crit)"
+        },
+        {
+          "name": "Shoulder to the Stone",
+          "slot": "shoulder",
+          "item_level": 46,
+          "rarity": "rare",
+          "required_level": 42,
+          "primary_stats": {
+            "stamina": 17
+          },
+          "secondary_stats": {
+            "defense_rating": 11,
+            "dodge_rating": 8
+          },
+          "armor_type": "plate",
+          "armor_value": 306,
+          "label": "Plate Shoulders (Sta/Def)"
+        },
+        {
+          "name": "Millstone Hammer",
+          "slot": "main_hand",
+          "item_level": 46,
+          "rarity": "rare",
+          "required_level": 42,
+          "weapon_type": "mace_2h",
+          "primary_stats": {
+            "strength": 35,
+            "stamina": 35
+          },
+          "weapon_damage_min": 111,
+          "weapon_damage_max": 150,
+          "attack_speed": 3.6,
+          "label": "Two-Hand Mace (Str/Sta)"
+        }
+      ],
+      "next_quest_id": "hz_eighteen_riders"
+    },
+    {
+      "quest_id": "hz_eighteen_riders",
+      "title": "Every Summer (Elite)",
+      "giver_npc_id": "hz_eighteen_eleni",
+      "zone": "eighteen_floors_down",
+      "level_min": 42,
+      "level_max": 44,
+      "elite": true,
+      "description": "I used to ask her who it was that they were hiding from. She'd say, 'It depends which year.' There was always somebody. It'd be horses, and dust on the road, and they'd burn the orchard, and they'd stop for a week and then they'd go. They had different flags. She said that you never saw the flag, you only saw the dust. After a while it's not even an army anymore. It's just the thing that comes in the summer. It's got in. It's on the eighteenth floor. In two thousand years it hadn't got past the fifth! It's down there in the dark, with its horses, and there's nobody left for it to be after, and it's still looking. I'm the last one. I'm the last person alive who was ever told how to shut that door. I'd very much like to go home on the bus, and to be able to say that it's gone.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "What They Went Down There to Get Away From",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Outrider in the Air Shaft",
+          "count": 4
+        }
+      ],
+      "reward_exp": 7980,
+      "reward_gold": 31920,
+      "accept_text": "It'll light something, and it'll wait for you to come out and look. Don't come out. Make it come in to you.",
+      "turn_in_text": "Say it again. It's *gone?*\n\nThen it's all right. You can all come up!\n\nI'm sorry, I had to shout it. Somebody ought to have shouted it.\n\nListen, do you hear that? It's feet, it's a great many feet, and somebody's goat. They're going by us, up the stairs, and there's a small one who's running, and she's got a bucket.\n\nGive me your arm. We'll go up behind them, and we'll take it slowly. I've left the slate on the desk. It's the right place for it. I've put a bird in the other corner.",
+      "unique_item_defs": [
+        {
+          "name": "All of You Can Come Up",
+          "slot": "two_hand",
+          "item_level": 46,
+          "rarity": "rare",
+          "required_level": 42,
+          "weapon_type": "staff",
+          "primary_stats": {
+            "stamina": 29,
+            "intellect": 29
+          },
+          "secondary_stats": {
+            "healing_power": 33
+          },
+          "weapon_damage_min": 45,
+          "weapon_damage_max": 61,
+          "attack_speed": 3.2,
+          "label": "Staff (Int/Spi/Healing)"
+        },
+        {
+          "name": "Dust-on-the-Road Cloak",
+          "slot": "back",
+          "item_level": 46,
+          "rarity": "rare",
+          "required_level": 42,
+          "primary_stats": {
+            "strength": 11,
+            "agility": 11
+          },
+          "label": "Cloak (Agi/Crit)"
+        },
+        {
+          "name": "Fifth-Floor Breastplate",
+          "slot": "chest",
+          "item_level": 46,
+          "rarity": "rare",
+          "required_level": 42,
+          "primary_stats": {
+            "strength": 12,
+            "stamina": 14
+          },
+          "secondary_stats": {
+            "defense_rating": 14,
+            "dodge_rating": 9
+          },
+          "armor_type": "plate",
+          "armor_value": 362,
+          "label": "Plate Chest (Str/Sta)"
+        }
+      ],
+      "next_quest_id": null
     }
   ]
 }

@@ -147,6 +147,10 @@ HIDDEN_HEROIC_ONLY = {
     "The Last Bit of Snow": ("hh_first_one_she_ever_saw", "First One She Ever Saw", "off_hand", "weapon", "tome", "spirit_healer",
                              "It's a daffodil. There are nine thousand others, and this is the one that she cried at.", "skull"),
     # ---- Darkshore, Dustwallow, the Headwaters and the Standing Sea (25 Dec 2026)
+    "The Rain That Cut the Valley": ("hh_another_inch_off_the_valley", "Another Inch Off the Valley", "main_hand", "weapon", "axe_1h", "hunter_keen",
+                                     "It's never been in a hurry, and it hasn't missed a spring yet.", "skull"),
+    "What They Went Down There to Get Away From": ("hh_goat_that_knew_the_way", "Goat That Knew the Way Up", "neck", "armor", None, "bear",
+                                                   "It's a bell. She'd have been the first one out.", "frontier"),
     "The Third Troll": ("hh_sunrise_you_outran", "Sunrise You Outran", "back", "armor", None, "strength",
                         "It's pink on the inside, and it's a quarter of an hour long.", "skull"),
     "The Sill That Gave Way": ("hh_sixteen_in_a_row", "Sixteen in a Row", "waist", "armor", "cloth", "healer",

@@ -8,7 +8,7 @@ A mythic run is a heroic run with more on top, so everything that asks `world/he
 
 | | Heroic | Mythic 1 |
 |---|---|---|
-| Where | every dungeon | all one hundred and one that have a heroic, bar the hidden places, which never get a wing |
+| Where | every dungeon | all one hundred and two that have a heroic, bar the hidden places, which never get a wing |
 | Opens | level 60 | once the account's beaten that dungeon's last boss on heroic (the one with its heroic-only item) |
 | How often | once a market day | once a market day, counted apart from the heroic |
 | Bosses drop | item level 66 to 69, blue | item level 73, all epic, and the card says **Mythic** in bold green |
@@ -125,6 +125,7 @@ Each opens off the old map by a door that's there on every run and shut on all b
 | The Old Drag | The River Gate | Warden Grekka, Both Hands on the Wheel; The River, Leaning on the Door |
 | The Spire's Root | The Founders' Table | Paymaster Orsine Kelt; Old Bramwold, Who Laid the Table |
 | The Tide-Spire | The Harbor Book | Scribe Vezhari, Who Can Read Some of It; The Harbormaster |
+| The Cut | The Slow Room | The Runner, Nearly There; What the Salt Has Kept |
 
 ## Affixes
 One from each of three lists, picked by the market day's number (`affixes_of`), so everybody's are the same. They're the Unmapped's own (`world/unmapped/affixes.py`) and run on its rule. The

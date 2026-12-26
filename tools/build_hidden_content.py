@@ -1899,7 +1899,7 @@ def write_people():
     fresh = (quests() + plaguelands_quests() + worldtree_quests() + caelora_quests() + lowfold_quests() + sky124_quests()
              + winterspring_quests() + wetlands_hidden_quests() + badlands_hidden_quests() + gorge_hidden_quests()
              + steppes_hidden_quests() + sea_hidden_quests() + desolace_hidden_quests() + ungoro_hidden_quests()
-             + silithus_hidden_quests() + homebrew_hidden_quests() + homebrew_hidden_quests_2() + homebrew_hidden_quests_3() + homebrew_hidden_quests_4())
+             + silithus_hidden_quests() + homebrew_hidden_quests() + homebrew_hidden_quests_2() + homebrew_hidden_quests_3() + homebrew_hidden_quests_4() + homebrew_hidden_quests_5())
     try:
         prev = json.loads((DATA / "quests/hidden_zones.json").read_text(encoding="utf-8"))["quests"]
     except (OSError, ValueError, KeyError):
@@ -6819,6 +6819,145 @@ def homebrew_hidden_quests_4():
           "Keep one hand on a tree. They've been doing this for a lot longer than you have.",
           "Listen to that. That's the sound I've been waiting for, it's the trees dripping.\n\nIt's going down. It's already down past the first branch. By next month I'll have my garden back, and it'll have all of that good black mud on it, and I'll walk there in my bare feet.\n\nI've cut the mark. I didn't need the table. You cut yours underneath it, that's where the visitors go. There's a bit of a gap above you. I'm keeping that one for my grandson.",
           R(_FF[1], ("Doorpost Knife", "main_hand", "of the Assassin", None, "dagger", "Dagger (Agi/Hit/Crit)"), ("Good Black Mud", "feet", "of the Champion", "plate", None, "Plate Boots (Str/Sta)"), ("Barefoot-Garden Robe", "chest", "of the Prophet", "cloth", None, "Cloth Chest (Int/Spi/Healing)")), elite=True),
+    ]
+
+
+# ---- behind the Old Light (26 Dec 2026): Cappadocia, and the town that's cut under it
+_VD, _EF = (37, 39), (40, 42)
+
+ZONES["The Valley of Doves"] = dict(
+    kind="skull", parent="The Red Lagoon", levels=_VD,
+    creatures={
+        "Kite Over the Orchard": _creature("beast_fast", _VD[0], False, "vulture_3", DMG("Rakes", 0.95), DMG("Folds Up and Falls", 1.6, 3), DEB("Between You and the Sun", agility=-15)),
+        "Shepherd's Dog, Alone": _creature("beast_fast", _VD[0], False, "sdb_kennel_hound", DMG("Bites", 1.05), BUF("Spiked Collar", armor=55), DMG("Has You Down", 1.5, 3)),
+        "Tufa Walker": _creature("elemental_bruiser", _VD[0], False, "golem_stone_3", DMG("Soft Stone"), DMG("The Hat Comes Off", 1.6, 3), BUF("Ash and Rain", armor=65)),
+        "Nose-Horned Viper": _creature("beast_fast", _VD[1], False, "serpent_2", DMG("Strikes"), DOT("Venom in the Heel", 0.45, sch="nature"), DEB("Under the Vine", agility=-16)),
+        "The Oldest Chimney": _creature("elemental_bruiser", _VD[1], True, "mountain_giant_sandstone",
+            DMG("Shrugs"), DMG("Its Whole Front Wall", 1.9, 4), BUF("Ten Million Years of Ash", armor=90, magic_resistance=50), DEB("Dust in Your Eyes", agility=-20), DMG("Somebody's Stair", 1.3, 3)),
+        "The Rain That Cut the Valley": _creature("elemental_caster", _VD[1], True, "sk_storm_elemental",
+            DMG("Down the Same Old Groove", sch="nature"), DMG("Takes Another Inch", 1.8, 4, "nature"), DOT("Runs Off With the Ground", 0.5, sch="nature", d=4), DEB("Slippery as Soap", agility=-20, strength=-18), DMG("Off the Plateau", 1.3, 3, "nature")),
+    },
+    encounters=_skull_table("The Valley of Doves", {"Tufa Walker": 3, "Kite Over the Orchard": 3}, {
+        "The Valley of Doves": {"Tufa Walker": 3, "Kite Over the Orchard": 3},
+        "The Orchard": {"Kite Over the Orchard": 4, "Shepherd's Dog, Alone": 2},
+        "The Pigeon Houses": {"Nose-Horned Viper": 5},
+        "The Leaning Chimneys": {"Tufa Walker": 4, "The Oldest Chimney": 0},
+        "The Painted Room": {"Shepherd's Dog, Alone": 3, "Nose-Horned Viper": 2},
+        "The High Bowl": {"Tufa Walker": 3, "Kite Over the Orchard": 2, "The Rain That Cut the Valley": 0}}),
+    weights={},
+    loot={
+        "The Oldest Chimney": [
+            ("Door in the Rock", "off_hand", "of the Defender", "There's a hinge on it, and there was a family behind it until 1952.", None, "shield"),
+            ("Basalt Cap", "head", "of the Bear", "It's the hard bit on the top. That's what's kept the rain off the rest of it.", "plate", None, "epic"),
+            ("Ash-Pale Hauberk", "chest", "of the Hunt", "It was a cloud, once, and it came down hot.", "mail", None),
+            ("Soot Off the Kitchen Ceiling", "ring", "of the Sorcerer", "It's eleven hundred years of suppers.", None, None),
+            ("Stair-Cutter's Pick", "main_hand", "of the Champion", "You could do a room in a month. It'd be hard by the time that you'd moved in.", None, "axe_1h"),
+        ],
+        "The Rain That Cut the Valley": [
+            ("Mantle of the Wet Spring", "shoulder", "of the Prophet", "It only rains for about three weeks. It's always been enough.", "cloth", None),
+            ("Rill-Cut Leggings", "legs", "of the Tiger", "The seams all run downhill.", "leather", None),
+            ("Vine-Dresser's Knife", "main_hand", "of the Assassin", "It's got a hook on it for the grapes.", None, "dagger"),
+            ("Raindrop on a Dove's Back", "neck", "of the Physician", "It just sits there, and it's perfectly round.", None, None),
+            ("Plateau-Walker's Boots", "feet", "of the Hunt", "You can feel through the soles where it's hollow.", "mail", None),
+        ],
+    },
+)
+ZONES["Eighteen Floors Down"] = dict(
+    kind="frontier", frontier_type="open", parent="The Valley of Doves", region="The Red Lagoon", levels=_EF,
+    creatures={
+        "Cellar Spider, Eleventh Floor": _creature("beast_fast", _EF[0], False, "spider_4", DMG("Fangs"), DOT("Very Old Venom", 0.45, sch="nature"), DEB("Web Over the Stair", agility=-18)),
+        "Granary Rat": _creature("beast_fast", _EF[0], False, "rat_plague_2", DMG("Gnaws", 0.95), DMG("There's Always Another One", 1.5, 3), BUF("Fat on Barley", armor=50)),
+        "Oil Lamp, Still Going": _creature("elemental_caster", _EF[0], False, "tf_cold_store_wisp", DMG("Spits", sch="fire"), DOT("Hot Oil", 0.45, sch="fire"), DEB("Smoke With Nowhere to Go", intellect=-18, spirit=-18)),
+        "Knock From the Other Side": _creature("undead_caster", _EF[1], False, "cs_hollow_shade", DMG("Three Knocks", sch="shadow"), DMG("Says It's Your Brother", 1.6, 3, "shadow"), DEB("Don't Open It", spirit=-20, strength=-18)),
+        "Outrider in the Air Shaft": _creature("undead_warrior", _EF[1], False, "hb_unburied_rider", DMG("Lance"), DMG("Finds the Way In", 1.6, 3), DEB("Hoofbeats Overhead", agility=-20)),
+        "The Stone That Shuts": _creature("elemental_bruiser", _EF[1], True, "sr_boss_root_sentinel",
+            DMG("Half a Ton"), DMG("Rolls Across", 1.9, 4), BUF("Only Opens From the Inside", armor=110, magic_resistance=70), DEB("Your Hand's in the Slot", agility=-24, strength=-24), DMG("Grinds in the Groove", 1.3, 3)),
+        "What They Went Down There to Get Away From": _creature("undead_warrior", _EF[1], True, "strat_deathcharger",
+            DMG("Dust on the Road"), DMG("All of Them at a Gallop", 1.9, 4, "shadow"), DEB("They've Seen Your Smoke", agility=-24, spirit=-24), DOT("Burns the Orchard First", 0.55, sch="fire", d=4), DMG("Comes Back Every Summer", 1.3, 3)),
+    },
+    encounters=_skull_table("Eighteen Floors Down", {"Granary Rat": 3, "Cellar Spider, Eleventh Floor": 3}, {
+        "Eighteen Floors Down": {"Granary Rat": 3, "Cellar Spider, Eleventh Floor": 3},
+        "The First Kitchen": {"Granary Rat": 4, "Oil Lamp, Still Going": 2},
+        "The Stables": {"Outrider in the Air Shaft": 4},
+        "The Wine Press": {"Granary Rat": 5},
+        "The Schoolroom": {"Oil Lamp, Still Going": 5},
+        "The Crossways": {"Knock From the Other Side": 3, "Cellar Spider, Eleventh Floor": 2, "The Stone That Shuts": 0},
+        "The Well": {"Cellar Spider, Eleventh Floor": 5},
+        "The Chapel": {"Knock From the Other Side": 4},
+        "The Eighteenth Floor": {"Outrider in the Air Shaft": 3, "Knock From the Other Side": 2, "What They Went Down There to Get Away From": 0}}),
+    weights={},
+    loot={
+        "The Stone That Shuts": [
+            ("Round Door of the Eighth Floor", "off_hand", "of the Defender", "There's a hole in the middle for a spear, and for having a look.", None, "shield", "epic"),
+            ("Groove-Worn Greaves", "legs", "of the Champion", "They only bend the one way.", "plate", None),
+            ("Doorkeeper's Belt", "waist", "of the Bear", "It took four people to shut it, and she was one of them.", "plate", None),
+            ("Miller's Gloves", "hands", "of the Hunt", "It was the same men who did the millstones.", "mail", None),
+            ("Peephole", "neck", "of the Owl", "You hold it up, and you wait until they've gone by.", None, None),
+        ],
+        "What They Went Down There to Get Away From": [
+            ("Bridle Without a Horse", "ring", "of the Assassin", "It still jingles, about an hour before dark.", None, None),
+            ("Raider's Long Coat", "chest", "of the Tiger", "It's got pockets for other people's spoons.", "leather", None),
+            ("Lance of the Next Summer", "two_hand", "of the Hunt", "There was always one.", None, "polearm", "epic"),
+            ("Veil Against the Dust", "head", "of the Invoker", "You could tell how many there were by how high it went.", "cloth", None),
+            ("Torch for the Orchard", "ranged", "of the Sorcerer", "They'd burn the trees, and then they'd wait to see who came up.", None, "wand"),
+        ],
+    },
+)
+NPCS["hz_doves_zeynep"] = dict(name="Zeynep Kaya, Dove-Keeper", zone="The Valley of Doves", race="human", gender="female", variant=35,
+                               greeting="Hos geldin. Come in under the tree, it's cooler. Put your hand out flat, and don't close it, and don't look at them. They'd like it to be their own idea.")
+NPCS["hz_eighteen_eleni"] = dict(name="Eleni Sarafoglou", zone="Eighteen Floors Down", race="human", gender="female", variant=60,
+                                 greeting="Mind your head. They were all much smaller than you are. My mother said that you could tell who'd been born down here, because they'd duck when they came into a cathedral.")
+DROPS["Kite Over the Orchard"] = ("doves_ring", "Leg Ring", "It's a small brass one, off a pigeon, and it's got a number on it and a very tiny tulip.", 0.75)
+DROPS["Oil Lamp, Still Going"] = ("eighteen_slate", "School Slate", "Somebody's done the alphabet on it, twice, and the second go's a lot better.", 0.75)
+NODE_PARENT.update({"The Valley of Doves": "red_lagoon", "Eighteen Floors Down": "red_lagoon"})
+HOMEBREW_LEVELS.update({"The Valley of Doves": list(_VD), "Eighteen Floors Down": list(_EF)})
+
+
+def homebrew_hidden_quests_5():
+    v, e = "the_valley_of_doves", "eighteen_floors_down"
+    return [
+        Q("hz_doves_rings", "Two Hundred Pairs", "hz_doves_zeynep", v, _VD[0], [_F("doves_ring", 6), _K("Kite Over the Orchard", 5)],
+          "You'll have seen the little windows. Those aren't for people. My great-grandfather cut the ones on this side, and he'd hang from a rope to do it, and he painted a border around each so that a dove would know which was hers. We never ate them. It's what they leave behind, you put it on the apricots, and there isn't an apricot like it in the world. "
+          "When we came down here they all went up at once. I counted two hundred pairs, and I sat on the roof with my arms out, and I'd got a hundred and forty back by dark. There's kites now. They hang over the orchard with the sun behind them. I find the rings. I'd like to know which ones it was, so that I can stop leaving the light on for them.",
+          "They come down out of the sun. Stand by the trunk, and you'll have somewhere to go.",
+          "That's number eleven, she was a good one, she'd ride on my hat. This is ninety, and that's ninety's sister.\n\nI'll write them in the book. We've got a book that goes back to 1840. It's mostly just numbers, and then there's the odd one that's got a name, and you wonder what she did.\n\nThere was a new pair in my great-grandfather's window this morning. They weren't mine. They'd come from somewhere, and they'd seen the border.",
+          R(_VD[0], ("Painted-Window Band", "ring", "of the Physician", None, None, "Ring (Int/Spi/Healing)"), ("Rope-Cutter's Harness", "waist", "of the Tiger", "leather", None, "Leather Belt (Agi/Crit)"), ("Dove-Ringed Gauntlets", "hands", "of the Champion", "mail", None, "Mail Gloves (Str/Sta)")), nxt="hz_doves_chimney"),
+        Q("hz_doves_chimney", "The Whole Front Wall", "hz_doves_zeynep", v, _VD[1], [_K("The Oldest Chimney", 1), _K("Tufa Walker", 5)],
+          "This rock's as soft as cheese when you cut into it, and then the air gets to it and it goes hard. So people did. They cut a room, and when there was a baby they cut another one. My grandmother was born in that tall one, on the third floor. The government made them all move out in the fifties, because it had started to come down. She'd go back on Sundays and sweep it. "
+          "It's got up. I don't know how else I can say it. It's walking about by the leaning ones with her front door hanging open, and the smaller ones have gone after it, like ducks. I think that it's looking for somebody to live in it. It's not being gentle about it, it's put a wall through my drying shed. Would you make it sit down? You might go up and shut the door, too, if you can.",
+          "It leans before it falls. You've got about as long as it takes to say, 'Oh, no.'",
+          "You went in? Was the shelf still there? She'd got a shelf by the window, she'd cut it herself, and it wasn't straight.\n\nIt still isn't straight. Oh, I'm so glad.\n\nI took my broom up there this afternoon. I did the stair, and I did the step. I sat in the window for a bit with my feet out. I think that I could hear it settle.",
+          R(_VD[1], ("Crooked Shelf", "off_hand", "of the Defender", None, "shield", "Shield (Sta/Def)"), ("Sunday Broom", "two_hand", "of the Owl", None, "staff", "Staff (Int/Spi)"), ("Third-Floor Cloak", "back", "of the Hunt", None, None, "Cloak (Agi/Int/AP)")), nxt="hz_doves_rain", elite=True),
+        Q("hz_doves_rain", "Three Weeks in the Spring", "hz_doves_zeynep", v, _VD[1], [_K("The Rain That Cut the Valley", 1), _K("Nose-Horned Viper", 4)],
+          "It was all flat, once, and level with the top of those. There were three volcanoes, and they covered everything in ash, and then it rained. That's all that anybody's ever done here. It rained for three weeks every spring, and it went down the same grooves, and it took a little bit more. It made all of this, and it's also what'll be the end of it. You can't have the one without the other. "
+          "It hasn't rained since we landed. I was glad, for the first year. Now there's a storm sitting up in the high bowl with three springs in it, and it's going to come down in one go, and there won't be a chimney left standing. I don't want you to stop it. The apricots need it! I'd only like you to break it up a bit, so that we can have it in the usual amounts.",
+          "When it starts to run, then get up onto something. It'll take the ground away first, and it'll come for you after.",
+          "Do you smell that? That's wet dust. There isn't a better smell.\n\nIt's just raining. It's only raining, look, it's dripping off my hat! There's a small brown river going by my door, and it's about as wide as my foot, and it's got a leaf in it.\n\nThat's another inch off the valley. I don't mind. It'll be a very long time before it gets to my great-grandfather's window. Will you stay and have an apricot?",
+          R(_VD[1], ("Usual Amount", "neck", "of the Prophet", None, None, "Necklace (Int/Spi)"), ("Wet-Dust Leggings", "legs", "of the Monkey", "leather", None, "Leather Legs (Agi/Sta)"), ("Groove-Finder", "main_hand", "of the Hunt", None, "axe_1h", "Axe (Agi/Int/AP)")), elite=True),
+        Q("hz_eighteen_slates", "The Second Go's a Lot Better", "hz_eighteen_eleni", e, _EF[0], [_F("eighteen_slate", 6), _K("Granary Rat", 5)],
+          "I'm eighty-one, and I'm not supposed to be here. I was on a tour. I'd come from Thessaloniki, with my granddaughter, on a bus. My mother was born in the village up there. It was a Greek village, and a Turkish village, both, and they'd borrow each other's salt. Then in 1923 two men sat down at a table somewhere and signed a paper, and everybody who went to the one church had to go, and she'd got two weeks to pack. "
+          "She'd tell me about this place. When there was trouble they'd come down here, all of them, with the goats. They might be down for a month. There was a school, so that nobody would fall behind. I was standing in it, with my hand on the wall, when the lights went. I can't go up until I've seen the rest. There's old lamps in there that have never been put out, and they've got at the slates. My mother's was one of them. Would you look?",
+          "They'll flare up when they see you. I think it's only that they're pleased to have somebody to be a light for.",
+          "Alpha, beta, gamma. She's done her deltas backward. This one's in Turkish, that'd be the baker's girl.\n\nAnd that one's *hers*. She always put a bird in the corner. She put one in the corner of my school reports.\n\nI'm going to sit down for a minute.\n\nShe told me that she'd left it on the desk, because she was coming back on the Monday.",
+          R(_EF[0], ("Bird in the Corner", "off_hand", "of the Physician", None, "tome", "Off-Hand (Int/Spi/Healing)"), ("Schoolroom Slippers", "feet", "of the Sorcerer", "cloth", None, "Cloth Boots (Int/SP/Crit)"), ("Goat-Bell Collar", "neck", "of the Defender", None, None, "Necklace (Sta/Def)")), nxt="hz_eighteen_well"),
+        Q("hz_eighteen_well", "They Never Told Them Where It Came Up", "hz_eighteen_eleni", e, _EF[0] + 1, [_K("Cellar Spider, Eleventh Floor", 6), _K("Oil Lamp, Still Going", 4)],
+          "They were clever, you know. They'd got fifty air shafts, and they'd dug wells at the bottom that didn't go up to the top, so that nobody could put anything in the water. If you came from outside and you found the well up in the village, then you'd only found the one that they wanted you to find. My mother's job was the bucket. She was seven. "
+          "I've come over thirsty. I've had half a bottle of water since Tuesday, and I've been saving it. The well's over to the east, past the wine press, and I can hear it. But there's webs right across the stair. They're so old that they've gone gray, and there's something that keeps mending them. I'm not frightened of a spider. I'm frightened of the stairs, and I'd like to have both of my hands for the wall.",
+          "Knock on the wall as you go. They'd do that, so that everybody'd know that it was a neighbor.",
+          "Give me your arm. How many's that? That's thirty-one, and I counted them all.\n\nIt's so cold! It tastes of pennies. She always said that the water in Thessaloniki tasted of nothing.\n\nThere's a groove in the stone here, right along the lip. That's from the rope. You put your finger in. That'll be hers, and it's everybody else's. It's about two thousand years of somebody's turn to do the bucket.",
+          R(_EF[0] + 1, ("Rope Groove", "wrist", "of the Champion", "plate", None, "Plate Bracers (Str/Sta)"), ("Somebody's Turn", "ring", "of the Owl", None, None, "Ring (Int/Spi)"), ("Thirty-One Steps", "legs", "of the Hunt", "mail", None, "Mail Legs (Agi/Int/AP)")), nxt="hz_eighteen_stone"),
+        Q("hz_eighteen_stone", "Only From the Inside", "hz_eighteen_eleni", e, _EF[1], [_K("The Stone That Shuts", 1), _K("Knock From the Other Side", 5)],
+          "That's the door. It's a millstone, really. It's half a ton, and it stands in a slot, and you put your shoulder to it and it rolls across. You can't shift it from out there, there's nothing to get hold of. There's one on every floor. If they got through the first then you'd go down to the next and you'd shut that. "
+          "It's shut now, it's rolled right across the middle of the crossways, and it won't let anybody by, and I think I know why. There are people knocking. I've heard them. They're on the other side, and they say that they're cousins, and that it's quite safe, and won't you come up. My mother told me about that. You never opened to a voice. You'd ask them for the name of the priest's dog. You'll need to send off the knockers, and then somebody's got to tell that stone that it can stand down.",
+          "It's not stupid, it's only careful. Don't get between it and the wall.",
+          "It rolled back by itself? It went right into its slot?\n\nIt'll have been waiting for somebody to say that it was over. Nobody'd told it. They'd gone up the last time, and everybody was so happy to see the sky, and they'd have run straight past.\n\nI asked them for the name of the dog. I couldn't help it. I put my mouth up to the hole in the middle, and I asked.\n\nThere was one who knew. It was very quiet, and it said, 'Karabas.' I've left that one alone.",
+          R(_EF[1], ("Name of the Priest's Dog", "neck", "of the Assassin", None, None, "Necklace (Agi/Hit/Crit)"), ("Shoulder to the Stone", "shoulder", "of the Defender", "plate", None, "Plate Shoulders (Sta/Def)"), ("Millstone Hammer", "main_hand", "of the Bear", None, "mace_2h", "Two-Hand Mace (Str/Sta)")), nxt="hz_eighteen_riders", elite=True),
+        Q("hz_eighteen_riders", "Every Summer", "hz_eighteen_eleni", e, _EF[1], [_K("What They Went Down There to Get Away From", 1), _K("Outrider in the Air Shaft", 4)],
+          "I used to ask her who it was that they were hiding from. She'd say, 'It depends which year.' There was always somebody. It'd be horses, and dust on the road, and they'd burn the orchard, and they'd stop for a week and then they'd go. They had different flags. She said that you never saw the flag, you only saw the dust. After a while it's not even an army anymore. It's just the thing that comes in the summer. "
+          "It's got in. It's on the eighteenth floor. In two thousand years it hadn't got past the fifth! It's down there in the dark, with its horses, and there's nobody left for it to be after, and it's still looking. I'm the last one. I'm the last person alive who was ever told how to shut that door. I'd very much like to go home on the bus, and to be able to say that it's gone.",
+          "It'll light something, and it'll wait for you to come out and look. Don't come out. Make it come in to you.",
+          "Say it again. It's *gone?*\n\nThen it's all right. You can all come up!\n\nI'm sorry, I had to shout it. Somebody ought to have shouted it.\n\nListen, do you hear that? It's feet, it's a great many feet, and somebody's goat. They're going by us, up the stairs, and there's a small one who's running, and she's got a bucket.\n\nGive me your arm. We'll go up behind them, and we'll take it slowly. I've left the slate on the desk. It's the right place for it. I've put a bird in the other corner.",
+          R(_EF[1], ("All of You Can Come Up", "two_hand", "of the Physician", None, "staff", "Staff (Int/Spi/Healing)"), ("Dust-on-the-Road Cloak", "back", "of the Tiger", None, None, "Cloak (Agi/Crit)"), ("Fifth-Floor Breastplate", "chest", "of the Champion", "plate", None, "Plate Chest (Str/Sta)")), elite=True),
     ]
 
 

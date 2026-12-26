@@ -105,7 +105,9 @@ def check(S, D, DD, ros, kits, loot, rows):
     for p in (ROOT / "data").rglob("*.json"):
         if p != LOOT and "/saves/" not in str(p):
             used.update(re.findall(r'"name": "([^"]+)"', p.read_text(encoding="utf-8", errors="ignore")))
-    bad += [f"{n} is already the name of something" for n in names if n in used or names.count(n) > 1]
+    # what it's already written keeps its name: some of the wings' own abilities have come to share one since (26 Dec 2026)
+    kept = {i["name"] for v in json.loads(LOOT.read_text(encoding="utf-8")).values() if isinstance(v, list) for i in v if isinstance(i, dict)} if LOOT.exists() else set()
+    bad += [f"{n} is already the name of something" for n in names if (n in used and n not in kept) or names.count(n) > 1]
     from tools.build_tempest_quests import voice_problems
     bad += [f"lore {k}: {p}" for k, t in {**DD.LORE, **DD.BOSS_LORE, **D.DESC}.items() for p in voice_problems(t)]
     return bad

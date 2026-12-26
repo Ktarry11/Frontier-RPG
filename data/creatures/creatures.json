@@ -56404,7 +56404,7 @@
         60
       ],
       "is_boss": false,
-      "ability_kit": "thirst_mad_kolkar"
+      "ability_kit": "thirst_mad_centaur"
     },
     "Clear Water, Walking": {
       "template": "elemental_bruiser",
@@ -58542,6 +58542,167 @@
       ],
       "is_boss": true,
       "ability_kit": "the_one_that_goes_at_dawn",
+      "boss_multiplier": 2.5
+    },
+    "Traveler, Kept": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "traveler,_kept"
+    },
+    "Crystal, Nearly Finished": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "crystal,_nearly_finished"
+    },
+    "Deer in the Clear Part": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "deer_in_the_clear_part"
+    },
+    "The Runner, Nearly There": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_runner,_nearly_there",
+      "boss_multiplier": 2.8,
+      "mythic_only": true
+    },
+    "What the Salt Has Kept": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "what_the_salt_has_kept",
+      "boss_multiplier": 3.2,
+      "mythic_only": true
+    },
+    "Kite Over the Orchard": {
+      "template": "beast_fast",
+      "level_range": [
+        37,
+        37
+      ],
+      "ability_kit": "hidden_kite_over_the_orchard"
+    },
+    "Shepherd's Dog, Alone": {
+      "template": "beast_fast",
+      "level_range": [
+        37,
+        37
+      ],
+      "ability_kit": "hidden_shepherds_dog_alone"
+    },
+    "Tufa Walker": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        37,
+        37
+      ],
+      "ability_kit": "hidden_tufa_walker"
+    },
+    "Nose-Horned Viper": {
+      "template": "beast_fast",
+      "level_range": [
+        39,
+        39
+      ],
+      "ability_kit": "hidden_nosehorned_viper"
+    },
+    "The Oldest Chimney": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        39,
+        39
+      ],
+      "ability_kit": "hidden_the_oldest_chimney",
+      "is_boss": true,
+      "boss_multiplier": 2.5
+    },
+    "The Rain That Cut the Valley": {
+      "template": "elemental_caster",
+      "level_range": [
+        39,
+        39
+      ],
+      "ability_kit": "hidden_the_rain_that_cut_the_valley",
+      "is_boss": true,
+      "boss_multiplier": 2.5
+    },
+    "Cellar Spider, Eleventh Floor": {
+      "template": "beast_fast",
+      "level_range": [
+        40,
+        40
+      ],
+      "ability_kit": "hidden_cellar_spider_eleventh_floor"
+    },
+    "Granary Rat": {
+      "template": "beast_fast",
+      "level_range": [
+        40,
+        40
+      ],
+      "ability_kit": "hidden_granary_rat"
+    },
+    "Oil Lamp, Still Going": {
+      "template": "elemental_caster",
+      "level_range": [
+        40,
+        40
+      ],
+      "ability_kit": "hidden_oil_lamp_still_going"
+    },
+    "Knock From the Other Side": {
+      "template": "undead_caster",
+      "level_range": [
+        42,
+        42
+      ],
+      "ability_kit": "hidden_knock_from_the_other_side"
+    },
+    "Outrider in the Air Shaft": {
+      "template": "undead_warrior",
+      "level_range": [
+        42,
+        42
+      ],
+      "ability_kit": "hidden_outrider_in_the_air_shaft"
+    },
+    "The Stone That Shuts": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        42,
+        42
+      ],
+      "ability_kit": "hidden_the_stone_that_shuts",
+      "is_boss": true,
+      "boss_multiplier": 2.5
+    },
+    "What They Went Down There to Get Away From": {
+      "template": "undead_warrior",
+      "level_range": [
+        42,
+        42
+      ],
+      "ability_kit": "hidden_what_they_went_down_there_to_get_away_from",
+      "is_boss": true,
       "boss_multiplier": 2.5
     }
   }

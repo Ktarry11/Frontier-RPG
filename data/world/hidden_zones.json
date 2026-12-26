@@ -1140,6 +1140,37 @@
       ],
       "multi_drop": 2,
       "epic_chance": 0.08
+    },
+    "The Valley of Doves": {
+      "kind": "skull",
+      "parent": "The Red Lagoon",
+      "levels": [
+        37,
+        39
+      ],
+      "region": null,
+      "bosses": [
+        "The Oldest Chimney",
+        "The Rain That Cut the Valley"
+      ],
+      "multi_drop": 2,
+      "epic_chance": 0.05
+    },
+    "Eighteen Floors Down": {
+      "kind": "frontier",
+      "parent": "The Valley of Doves",
+      "levels": [
+        40,
+        42
+      ],
+      "region": "The Red Lagoon",
+      "frontier_type": "open",
+      "bosses": [
+        "The Stone That Shuts",
+        "What They Went Down There to Get Away From"
+      ],
+      "multi_drop": 2,
+      "epic_chance": 0.08
     }
   }
 }
