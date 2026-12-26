@@ -223,8 +223,8 @@ def door_refusal(zone_name, x, y):
     if q is None:
         return gate[1]
     if len(gate) > 2 and gate[2] == "taken":
-        return None if q.status != QuestStatus.NOT_STARTED else gate[1]
-    return None if q.status == QuestStatus.COMPLETED else gate[1]
+        return None if q.status != QuestStatus.NOT_STARTED or q.ever_done else gate[1]
+    return None if q.ever_done else gate[1]
 
 
 def fallback_for(zone_name):

@@ -985,6 +985,7 @@ class QuestManager:
         definition on the next launch, see Quest.apply_saved_state."""
         return {"quest_states": [q.to_dict() for q in self.quests.values()
                                   if q.status != QuestStatus.NOT_STARTED],
+                "done_before": sorted(q.quest_id for q in self.quests.values() if q.done_before),       # a prestige ago
                 "journal_sections": {tab: dict(v) for tab, v in getattr(self, "journal_sections", {}).items()},
                 "daily_done": {k: list(v) for k, v in (getattr(self, "daily_done", {}) or {}).items()},
                 "commendations_week": list(getattr(self, "commendations_week", None) or []),
@@ -1005,6 +1006,11 @@ class QuestManager:
         self.tracker_folded = bool(data.get("tracker_folded"))
         pin = data.get("map_pin")
         self.map_pin = pin if isinstance(pin, dict) and {"zone", "x", "y"} <= set(pin) else None
+        for q in self.quests.values():
+            q.done_before = False
+        for qid in data.get("done_before") or ():
+            if qid in self.quests:
+                self.quests[qid].done_before = True
         for q_state in data.get("quest_states", []):
             quest = self.quests.get(q_state["quest_id"])
             if quest:
@@ -1012,8 +1018,8 @@ class QuestManager:
 
 
 #: PRESTIGE NEVER RESETS THESE (docs/mulgore_brief.md; Kyle, 30 Nov 2026: prestige "restarts you to lvl 1 and
-#: refreshes each quest except here"). Prestige doesn't reset any quests yet; whatever builds that reset must skip
-#: every quest whose zone is in this set, and the scripted fights and world changes those quests left behind.
+#: refreshes each quest except here"). world/prestige.reset_quests skips every quest whose zone is in this set (and every
+#: quest in the mulgore files), so the scripted fights and world changes those quests left behind stay.
 PRESTIGE_KEEPS_ZONES = frozenset({"Eclipsed Taurajo", "The Quillboar Ground", "Narache", "The Survivors' Cave", "The Bloodhoof Approach", "Western Mulgore", "The Venture Co. Mine",
                                     "The Fallen Bluff Approach"})
 

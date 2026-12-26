@@ -1227,10 +1227,12 @@ class PortalManager:
                 (170, 177): ("Winterspring East", 26, 5),           # down to East's north way: arrive (26,5)
                 (44, 148): ("The Winterfall Deeps", 34, 139),       # the Deeps' west door: arrive (34,139)
                 (156, 148): ("The Winterfall Deeps", 146, 139),     # the Deeps' east door: arrive (146,139)
+                (45, 30): ("The Long Thaw", 30, 87),                # in the bowl of Frostsaber Rock: Atlas's cave (world/prestige.py)
             },
             # Winterspring's caves (tools/handbuilt_winterspring_caves.py)
             "The Frostfire Grotto": {(70, 129): ("Winterspring West", 130, 155)},
             "The Ice Thistle Caves": {(72, 137): ("Winterspring East", 170, 143)},
+            "The Long Thaw": {(30, 91): ("Winterspring North", 45, 33)},
             "The Winterfall Deeps": {
                 (34, 143): ("Winterspring North", 44, 151),         # out the west door
                 (146, 143): ("Winterspring North", 156, 151),       # out the east door: one cave, two doors

@@ -131,7 +131,10 @@ class Character(StatusEffectMixin):
         #: rested exp from a night in your own bed (world/town/house.py): kill exp counts double until it's used up
         self.rested_xp = 0
         self.prestige_level = 0
-        self.prestige_points = 0
+        self.prestige_points = 0                  # from before the constellation; nothing spends it
+        # THE PRESTIGE CONSTELLATION (world/constellation.py): the stars that are lit, and which half of each choice
+        self.stars, self.star_picks, self.free_sky = [], {}, False
+        self.prestige_chest = []                  # what they were wearing when they began again (world/prestige.py)
 
         # Cosmetic appearance only - see world/race_registry.py for how
         # these three resolve to an actual sprite folder. Purely visual:
@@ -886,6 +889,12 @@ class Character(StatusEffectMixin):
                     totals[key] = totals.get(key, 0) + value
         except Exception:
             pass
+        # THE PRESTIGE CONSTELLATION (world/constellation.py): the same pool again
+        if getattr(self, "stars", None):
+            from world.constellation import effects as _star_effects
+            for key, value in _star_effects(self).items():
+                if isinstance(totals.get(key, 0), (int, float)):
+                    totals[key] = totals.get(key, 0) + value
         if getattr(self, "soul_runes", None):
             try:
                 from world.runes import effects as _rune_effects
@@ -1557,6 +1566,9 @@ class Character(StatusEffectMixin):
         # worn - equip, unequip, load, creation, and the death wipe (clear_status_effects
         # recalculates), which would otherwise strip a trinket's proc until the next swap.
         self._sync_equipment_procs()
+        if getattr(self, "stars", None) is not None:
+            from world.constellation import sync_procs as _star_procs
+            _star_procs(self)
         self._sync_item_uses()
         # Gear (with its gems and enchantments) carries RATINGS since 15 Nov ("+20 Crit Rating");
         # everything below reads percent, so they're turned back here (entities/power_scale.py).
@@ -2315,6 +2327,9 @@ class Character(StatusEffectMixin):
             pct = heirloom_xp_pct(self)
         except Exception:
             pct = 0
+        if self.prestige_level:
+            from world.prestige import xp_pct
+            pct += xp_pct(self)                      # quicker every time round
         if pct and amount > 0:
             amount = int(round(amount * (1 + pct / 100.0)))
         self.experience += amount
@@ -2386,6 +2401,9 @@ class Character(StatusEffectMixin):
         except Exception:
             pass
 
+        if self.prestige_chest:
+            from world.prestige import from_chest
+            self.last_from_chest = from_chest(self)            # what they were wearing before, as they can wear it again
         self.current_health = self.health
         self.current_mana = self.mana
 
@@ -3088,25 +3106,10 @@ class Character(StatusEffectMixin):
                     break
     
     def prestige(self):
-        """Prestige: reset level, gain prestige level."""
-        from config import PRESTIGE_LEVEL
-        if self.level >= PRESTIGE_LEVEL:
-            self.prestige_level += 1
-            self.prestige_points += 1
-            self.level = 1
-            self.experience = 0
-            # Re-derive core stats for level 1. Without this the character
-            # kept their level-60 Strength/Stamina/etc. after prestiging,
-            # since level scaling used to only ever run at creation.
-            self._apply_level_scaling()
-            self._recalculate_derived_stats()
-            self._refresh_ability_ranks()
-            self._grant_talent_points()
-            self.current_health = self.health
-            self.current_mana = self.mana
-            return True
-        return False
-    
+        """Back to level 1 with everything else kept (world/prestige.py). True when it happened."""
+        from world.prestige import begin_again
+        return begin_again(self)
+
     # ------------------------------------------------------------------
     # Generic resource access
     # ------------------------------------------------------------------
@@ -4120,6 +4123,9 @@ class Character(StatusEffectMixin):
         # absorb shields active takes this whole block as a cheap no-op
         # loop over zero matching effects, identical to before this
         # existed.
+        if getattr(self, "stars", None):
+            from combat import laws as _laws
+            amount = _laws.taken(self, amount)
         if hasattr(self, "_effects") and amount > 0:
             # A SHIELD HAS TO SAY SO. This used to soak the hit and
             # `return 0` in silence, so the log read "uses Crushing Blow for
@@ -4562,12 +4568,14 @@ class Character(StatusEffectMixin):
         # overheal_to_shield (Hana Tamihana, Never Turn Your Back On It: "any healing beyond
         # full health becomes a shield instead of being wasted"). The shield tops up rather
         # than stacks, and cannot grow past OVERHEAL_SHIELD_CAP of maximum health.
-        if spare >= 1 and hasattr(self, "get_status_stat_mod") and self.get_status_stat_mod("overheal_to_shield") > 0:
+        from combat import laws as _laws
+        _spare_too = _laws.spare_share() if spare >= 1 else 0.0          # the healer's own star (combat/laws.py)
+        if spare >= 1 and hasattr(self, "get_status_stat_mod") and (self.get_status_stat_mod("overheal_to_shield") > 0 or _spare_too):
             from combat.status_effects import StatusEffect, EffectType
             cap = int(self.health * self.OVERHEAL_SHIELD_CAP)
             old = next((e for e in self._effects() if e.effect_id == "overheal_shield"), None)
             # a share under 1 (Arcane Reservoir, the Unmapped) keeps that much of the spare; 1 or more keeps it all
-            share = min(1.0, self.get_status_stat_mod("overheal_to_shield"))
+            share = min(1.0, max(_spare_too, self.get_status_stat_mod("overheal_to_shield")))
             total = min(cap, int(spare * share) + (old.absorb if old else 0))
             if old:
                 self._effects().remove(old)
@@ -4596,6 +4604,9 @@ class Character(StatusEffectMixin):
 
     def restore_resources_between_turns(self):
         """Restore resources when turn ends (for next turn)."""
+        if getattr(self, "stars", None):
+            from combat import laws as _laws
+            _laws.turn(self)
         from combat.abilities import get_class_resource, ResourceType
         resource = get_class_resource(self.char_class, self)
 
@@ -4840,6 +4851,8 @@ class Character(StatusEffectMixin):
             "talent_points_available": self.talent_points_available,
             "prestige_level": self.prestige_level,
             "prestige_points": self.prestige_points,
+            "stars": list(self.stars), "star_picks": dict(self.star_picks), "free_sky": bool(self.free_sky),
+            "prestige_chest": [dict(i.to_dict(), _chest_slot=getattr(i, "_chest_slot", None)) for i in self.prestige_chest],
             "experience": self.experience,
             "rested_xp": int(getattr(self, "rested_xp", 0) or 0),
             "strength": self.strength,
@@ -4954,6 +4967,14 @@ class Character(StatusEffectMixin):
                                          max(1, int(entry["current_health"])))
         char.prestige_level = data.get("prestige_level", 0)
         char.prestige_points = data.get("prestige_points", 0)
+        char.stars = [s for s in data.get("stars") or [] if isinstance(s, str)]
+        char.star_picks = {k: int(v) for k, v in (data.get("star_picks") or {}).items()}
+        char.free_sky = bool(data.get("free_sky"))
+        for d in data.get("prestige_chest") or []:
+            from entities.item import Item
+            item = Item.from_dict(d)
+            item._chest_slot = d.get("_chest_slot")
+            char.prestige_chest.append(item)
         char.experience = data.get("experience", 0)
         char.rested_xp = int(data.get("rested_xp", 0) or 0)
         char.strength = data["strength"]

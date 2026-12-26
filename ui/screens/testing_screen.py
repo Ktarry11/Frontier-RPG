@@ -202,6 +202,9 @@ class TestingScreen(BaseScreen):
         y += 60
         self._button(screen, pygame.Rect(20, y, 200, 40), "Heal everyone", lambda: self._do(lambda: T.heal_party(party)),
                      (60, 90, 70))
+        # the constellation (25 Dec 2026): to try stars without sixty levels a time
+        self._button(screen, pygame.Rect(230, y, 200, 40), "Open the whole sky", lambda: self._do(T.open_the_sky), (60, 60, 110))
+        self._button(screen, pygame.Rect(440, y, 200, 40), "+5 prestiges, everyone", lambda: self._do(lambda: T.add_prestiges(party, 5)), (60, 60, 110))
         # ONE MEMBER'S LEVEL (Kyle, 21 Nov 2026: "We need an option to select party member's level in our test menu")
         y += 60
         self.renderer.draw_text(screen, "One member at a time: up goes through the real catch-up; down rebuilds a "

@@ -1,10 +1,6 @@
 # The Prestige Constellation
 
-**Status: DESIGN ONLY — NOT BEING BUILT.** Kyle, 7 Nov 2026: *"So im gunna
-drump some stuff for you to convert to a full markdown and keep. We WONT do
-this yet."* This document is the consolidated record of that dump. Nothing
-here is implemented, and nothing here should be implemented until Kyle says
-so. It is a concept library, not a specification.
+**Status: BUILT, 26 Dec 2026. What's in the game is described in `docs/prestige_built.md`.** This is the older record of Kyle's ideas (7 Nov 2026), kept for what hasn't been used yet.
 
 Reference point: **Path of Exile's passive skill tree.** Kyle: *"I will want
 it like Path of Exile!"*

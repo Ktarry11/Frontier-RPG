@@ -497,6 +497,7 @@ ZONE_BACKGROUND = {
     "The Slumps": "ws_tundra_river",
     "The Deeps' West Door": "ws_deep_dens",
     "The Deeps' East Door": "ws_deep_dens",
+    "The Long Thaw": "ws_ice_cavern",             # nobody fights in here
     "The Winterfall Deeps": "ws_deep_dens",       # North's two-door cave: the dens, and ice from the Throat on
     "The West Dens": "ws_deep_dens",
     "The East Dens": "ws_deep_dens",

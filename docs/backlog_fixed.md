@@ -7,6 +7,16 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 26 Dec 2026 (Prestige)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Kyle: "very PoE like..so absolutely monstrous in size. For you and recruits. Everyone will start different zones" | The constellation: 5,639 stars, every class with its own picture and its own part of the sky, all 100 specs with stars of their own, 24 keystones, and a screen to look round it (X). `docs/prestige_built.md` | `qa_prestige`, `sim_prestige` |
+| Prestige was a button at 60 for one talent point | Atlas writes after the first heroic, and teaches it in his cave in Winterspring. Back to level 1 with everything but your levels, 5 points a time and more from big clears, and how deep you can go depends on what's been cleared | `qa_prestige` |
+| A pet's strength didn't follow its owner's when that changed with the pet already out | It does for stars | `sim_prestige` |
+
+---
+
 ## 25 Dec 2026 (the mail)
 
 | What was wrong | What fixed it | Guard |

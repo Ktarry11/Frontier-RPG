@@ -8,7 +8,7 @@ THE TABLE. data/quests/mail_starters.json, a list of:
 
     {"id":        "pearlwatch_invite",               unique, and the key the save remembers it by
      "quest_id":  "pw_the_uncharted_east",            the quest the item starts
-     "trigger":   {"level": 60}                       or {"quest_done": "<quest id>"}, or both (both must hold)
+     "trigger":   {"level": 60}                       or {"quest_done": "<quest id>"} or {"heroic": 1}, or any together (all must hold)
      "sender":    "Captain Fizzle Brightwake",        who it's from
      "subject":   "Work for somebody who can swim",
      "body":      "...",                              the letter itself, in the sender's voice
@@ -66,6 +66,10 @@ def due(row, party, qm):
     who = _player(party)
     if "level" in trig and int(getattr(who, "level", 0) or 0) < int(trig["level"]):
         return False
+    if "heroic" in trig:                                  # that many different dungeons cleared on heroic (Atlas's letter)
+        from world.constellation import clears
+        if clears()["heroic"] < int(trig["heroic"]) or int(getattr(who, "level", 0) or 0) < 60:
+            return False
     if "quest_done" in trig:
         other = qm.quests.get(trig["quest_done"])
         if other is None or other.status != QuestStatus.COMPLETED:

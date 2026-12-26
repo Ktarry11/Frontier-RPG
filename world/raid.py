@@ -198,9 +198,8 @@ def unlocked(raid_id, tm=None):
     if q:
         try:
             from world.quest_manager import get_quest_manager
-            from world.quest import QuestStatus
             quest = get_quest_manager().quests.get(q)
-            if quest is not None and quest.status == QuestStatus.COMPLETED:
+            if quest is not None and quest.ever_done:
                 tm.raid_unlocks = set(getattr(tm, "raid_unlocks", set()) or set()) | {raid_id}
                 return True
         except Exception:                   # noqa: BLE001

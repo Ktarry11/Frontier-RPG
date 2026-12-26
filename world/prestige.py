@@ -1,0 +1,229 @@
+"""Prestige: back to level 1, with everything else kept, and five more stars to light.
+
+Kyle, 25 Dec 2026: "I want the Prestige to be basically gated. After clearing a heroic dungeon, Atlas sends you a letter to summon you to
+Winter Spring to his Cave. He will teach you how to Prestige." "So everything but levels. The story quests in mulgore don't reset." Recruits:
+"Each on their own, at 60." The levelling: "a bit faster every time."
+
+WHAT GOES      the level, and the talent points and skills that came with it. Quests can be done again, except Mulgore's story and the
+               ones in PRESTIGE_KEEPS_ZONES (world/quest_manager.py). A door that a quest opened stays open (`ever_done`).
+WHAT STAYS     everything else: gold, bags, bank, mounts, trades, reputation, friends, the Collection, the Atlas, the town. What you were
+               wearing goes in the chest that Atlas keeps for you (`chest`), and it comes back to hand piece by piece as you can wear it.
+TAUGHT         once you've finished Atlas's quest (`QUEST`), which his letter starts.
+FASTER         XP_A_PRESTIGE more experience for each prestige you've done, up to XP_MOST.
+COMPANIONS     one at a time, at 60, whether or not you do. One who's been through it and is still climbing doesn't jump to your level when
+               you ask them back, and nobody who's prestiged earns more than KILL_CAP of a level from one fight: they climb it, they aren't
+               carried. If you go back to 1 and they don't, they go home until you're in their company again.
+"""
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+XP_A_PRESTIGE, XP_MOST = 10, 100
+LEVEL, KILL_CAP = 60, 0.4
+QUEST = "pr_look_down"
+#: quest files that a prestige leaves alone, besides Mulgore's story: friendships, dailies, trades, the town, and what teaches this
+KEEPS_FILES = ("mulgore_", "callboard", "caverns_dailies", "sea_dailies", "recruit_quests", "profession_quests", "specialisations", "town_intro", "harvest_finds",
+               "prestige")
+_KEPT = None
+
+
+def _qm():
+    from world.quest_manager import get_quest_manager
+    return get_quest_manager()
+
+
+def taught():
+    q = _qm().quests.get(QUEST)
+    return q is not None and q.ever_done
+
+
+def xp_pct(character):
+    return min(XP_MOST, XP_A_PRESTIGE * int(getattr(character, "prestige_level", 0) or 0))
+
+
+def kept_quests():
+    """The ids that a prestige never resets."""
+    global _KEPT
+    if _KEPT is None:
+        _KEPT = set()
+        for f in (ROOT / "data" / "quests").glob("*.json"):
+            if f.name.startswith(KEEPS_FILES):
+                _KEPT |= {q["quest_id"] for q in json.loads(f.read_text(encoding="utf-8")).get("quests", [])}
+    return _KEPT
+
+
+def keeps(quest):
+    from world.quest_manager import PRESTIGE_KEEPS_ZONES
+    slug = {z.lower().replace("'", "").replace(" ", "_") for z in PRESTIGE_KEEPS_ZONES}
+    return str(quest.zone or "").lower().replace("'", "").replace(" ", "_") in slug or quest.quest_id in kept_quests() or bool(getattr(quest, "daily", False))
+
+
+def reset_quests(player=None):
+    """Everything that can be done again can be done again. Returns how many."""
+    from world.quest import QuestStatus
+    n = 0
+    for q in _qm().quests.values():
+        if q.status == QuestStatus.NOT_STARTED or keeps(q):
+            continue
+        q.done_before = q.done_before or q.status == QuestStatus.COMPLETED
+        q.status = QuestStatus.NOT_STARTED
+        n += 1
+        for o in q.objectives:
+            o.progress = 0
+            o.topics_asked = []
+    if player is not None:                             # things carried for quests that aren't being done any more
+        player.inventory = [i for i in player.inventory if getattr(i, "category", None) != "quest" or getattr(i, "starts_quest_id", None) in kept_quests()]
+    return n
+
+
+def why_not(character, sm=None):
+    """None when they can prestige now, else a line saying why not."""
+    if not taught():
+        return "Nobody's taught you how yet."
+    if character.level < LEVEL:
+        return f"{character.name} is level {character.level}. It has to be {LEVEL}."
+    if getattr(character, "finder_guest", None):
+        return f"{character.name} is only here for the dungeon."
+    if getattr(character, "tw_saved", None):
+        return "Not while you're timewalking."
+    try:
+        from coop.group import get_groups
+        if get_groups().mates():
+            return "You're in a group with other players. It's for when you're on your own."
+    except Exception:                                               # noqa: BLE001 - no co-op running
+        pass
+    return None
+
+
+# ------------------------------------------------------------------------------------------------ the chest
+def chest(character):
+    c = getattr(character, "prestige_chest", None)
+    if not isinstance(c, list):
+        c = character.prestige_chest = []
+    return c
+
+
+def _needs(item):
+    return int(getattr(item, "required_level", 0) or 0)
+
+
+def from_chest(character):
+    """What they can wear again comes back: onto them if it's better than what's there, and into the bag if it isn't. Returns the names."""
+    back, box = [], chest(character)
+    for item in sorted(box, key=lambda i: -(getattr(i, "item_level", 0) or 0)):
+        if _needs(item) > character.level:
+            continue
+        character.inventory.append(item)
+        slot = getattr(item, "_chest_slot", None)
+        worn = character.equipment.slots.get(slot) if slot else None
+        better = worn is None or (getattr(worn, "item_level", 0) or 0) < (getattr(item, "item_level", 0) or 0)
+        if better and character.equip_item(item, slot=slot):
+            pass
+        elif len(character.inventory) > character.inventory_capacity():
+            character.inventory.remove(item)                        # no room: it'll keep till the next level
+            continue
+        box.remove(item)
+        back.append(item.name)
+    return back
+
+
+def _pack_away(character):
+    """Everything that's worn and can't be worn at level 1 goes in the chest; what can be stays on."""
+    for slot, item in list(character.equipment.slots.items()):
+        if item is None or _needs(item) <= 1:
+            continue
+        character.equipment.slots[slot] = None
+        item._chest_slot = slot
+        chest(character).append(item)
+
+
+def _something_to_wear(character):
+    """White clothes and a weapon, in the places that are empty now."""
+    from entities.starting_gear import grant_starting_gear
+    kept = {s: i for s, i in character.equipment.slots.items() if i is not None}
+    grant_starting_gear(character)
+    for s, i in kept.items():
+        character.equipment.slots[s] = i
+
+
+# ------------------------------------------------------------------------------------------------ doing it
+def begin_again(character):
+    """The level goes and a prestige comes. Character.prestige() is this."""
+    if character.level < LEVEL:
+        return False
+    if hasattr(character, "revert_form") and getattr(character, "current_form", None):
+        character.revert_form()
+    character.dismiss_pet()
+    for tree in character.talent_trees.values():
+        for node in tree.nodes.values():
+            while node.points_spent > 0:
+                node.refund_point()
+    _pack_away(character)
+    character.prestige_level += 1
+    character.level, character.experience = 1, 0
+    character.free_sky = True
+    _something_to_wear(character)
+    character.hotbar_autofilled_ids = set()
+    character._apply_level_scaling()
+    character._grant_talent_points()
+    character._recalculate_derived_stats()
+    character._refresh_ability_ranks()
+    character._sync_talent_unlocked_abilities()
+    character._sync_talent_procs()
+    character._prune_unlearned_hotbar()
+    character._autofill_hotbar()
+    character.current_health, character.current_mana = character.health, character.mana
+    return True
+
+
+def prestige(sm, character, start_id=None):
+    """The whole thing, for you or for a companion. -> (ok, line). `start_id`: where you wake up, when it's you (world/start_zones.py)."""
+    no = why_not(character, sm)
+    if no:
+        return False, no
+    party = sm.get_party()
+    if not begin_again(character):
+        return False, "It didn't take."
+    if character is not party.player:
+        return True, f"{character.name} begins again. Prestige {character.prestige_level}."
+    reset_quests(character)
+    _home_they_go(party)
+    box = getattr(party, "mail", None)
+    if box is not None:                                              # letters that start quests can come again, all but this one
+        box.sent_starters = {s for s in box.sent_starters if s == "prestige_invite"}
+    from world.start_zones import get_start
+    st = get_start(start_id)
+    tm = _tm()
+    tm.bind = {"zone": st.zone_name, "x": st.x, "y": st.y, "name": st.label}
+    zm = sm._live_zone_manager()
+    if zm is not None:
+        zm.transition_to_zone(st.zone_name, st.x, st.y, via_portal=False)
+    return True, f"Prestige {character.prestige_level}. You've {_left(character)} to spend in the sky."
+
+
+def _left(character):
+    from world.constellation import left
+    n = left(character)
+    return f"{n} point" + ("" if n == 1 else "s")
+
+
+def _tm():
+    from world.travel_manager import get_travel_manager
+    return get_travel_manager()
+
+
+def _home_they_go(party):
+    """Companions who are far above you now wait at home, with no hard feelings and no break to sit out."""
+    from world.bond_manager import get_bond_manager
+    from world.recruit_manager import CATCHUP, get_recruit_manager
+    bm, rm, gone = get_bond_manager(), get_recruit_manager(), []
+    for m in list(party.members) + list(party.bench):
+        if m is party.player or m.level - party.player.level <= CATCHUP:
+            continue
+        b = bm.get(getattr(m, "recruit_id", None))
+        if b is not None and b.in_party:
+            b.in_party, b.last_with_you = False, bm.deeds
+        rm.dismiss(m)
+        party.remove_member(m)
+        gone.append(m.name)
+    return gone
