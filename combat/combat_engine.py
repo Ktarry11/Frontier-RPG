@@ -1571,6 +1571,8 @@ class CombatEngine:
             low[rid] = min(low.get(rid, 1.0), frac)
             if m.current_health <= 0 and rid not in order:
                 order.append(rid)
+                from world import challenges
+                challenges.note_fall(self.party, m)
 
     def _check_combat_end(self):
         """Check for victory (all enemies down) or defeat (party wiped)."""
@@ -1590,6 +1592,8 @@ class CombatEngine:
             except Exception:                                      # noqa: BLE001
                 pass
             self.combat_log.append("Defeat! The party has been wiped out!")
+            from world import challenges
+            challenges.after_fight(self.party, False)
             try:
                 from world.bond_manager import get_bond_manager
                 order = getattr(self, "_down_order", [])
@@ -1810,7 +1814,9 @@ class CombatEngine:
                 if member is None or member in self.party.members or getattr(member, "_coop_owner", None) \
                         or not member.is_alive():
                     continue
-                gained = member.gain_experience(exp_reward + spend_rested(member, exp_reward))
+                from world import challenges as _ch
+                due = _ch.xp(self.party, exp_reward + spend_rested(member, exp_reward), "kill")
+                gained = member.gain_experience(due) if due else 0
                 if gained:
                     levelled.append((member, gained))
         for member, levels in levelled:
@@ -2184,6 +2190,8 @@ class CombatEngine:
                             flawless = flawless and bool(whole.get("up"))
                             solo = solo and int(whole.get("n") or 2) <= 1
                         _atlas.record().note_killed(enemy.name, diff == "heroic", flawless, solo)
+                        from world import challenges
+                        challenges.note_boss(self.party, enemy.name)
                         if getattr(self, "mythic", False):          # a mythic kill counts as a heroic one, and as itself
                             _atlas.record().note_killed(enemy.name, "mythic", flawless, solo)
                         try:                       # and the clears that write the next chapter of a Storied thing

@@ -29,6 +29,8 @@ from entities.guild_bank import SLOTS as GUILD_SLOTS, get_guild_bank
 #: and the Collection's free tabs (Tome of the Deep Vault) come after it.
 GUILD_TAB = "guild"
 GUILD_RECT = MAX_TABS
+#: Atlas's Chest (world/atlas_chest.py): what prestiges have taken off you and your companions
+CHEST_TAB = "chest"
 
 
 class _GuildAsTab:
@@ -114,6 +116,7 @@ class BankScreen(BaseScreen):
         self.renderer = Renderer()
         self.icon_ui_helper = icon_ui_helper or getattr(state_manager, "icon_ui_helper", None)
         self.active_tab = 0
+        self._chest = None
         self.message = ""
         self.hover = None          # ("bank"|"player", index) for the tooltip
         self.filter = "all"        # a GEAR_SUBTABS key: what stays lit on both grids
@@ -127,6 +130,11 @@ class BankScreen(BaseScreen):
             else getattr(self.state_manager, "party", None)
         if self._cellar():
             return (self._cellar(), party)
+        if self.active_tab == CHEST_TAB:
+            if self._chest is None or self._chest.party is not party:
+                from world.atlas_chest import Chest
+                self._chest = Chest(party)
+            return (self._chest, party)
         if self.active_tab == GUILD_TAB:
             return (_GuildAsTab(get_guild_bank()), party)
         return (getattr(party, "bank", None), party)
@@ -150,6 +158,13 @@ class BankScreen(BaseScreen):
             if self.active_tab == GUILD_TAB:
                 self.active_tab = 0
         return self._cellar_bank
+
+    def _chest_shown(self, party):
+        """The chest's tab is there once anybody's prestiged, or as soon as there's something in it."""
+        if self._cellar() is not None or party is None:
+            return False
+        from world.atlas_chest import count
+        return bool(getattr(party.player, "prestige_level", 0) or count(party))
 
     def _save_cellar(self):
         if getattr(self, "_cellar_bank", None) is not None:
@@ -185,6 +200,7 @@ class BankScreen(BaseScreen):
         self.close_rect = pygame.Rect(SCREEN_WIDTH - 60, 10, 46, 48)
         self.deposit_all_rect = pygame.Rect(PLAYER_X, PLAYER_Y - 44, 190, 34)
         # Kyle, 16 Nov 2026: Tusk sells the Craftsman Codex (world/craftsman_codex.py), one more profession slot
+        self.chest_rect = pygame.Rect(BANK_X + 4 * (TAB_W + 6) - 6, BANK_Y - 34, 138, 28)
         self.codex_rect = pygame.Rect(PLAYER_X + 198, PLAYER_Y - 44, 286, 34)
         # the filter row sits under the bank grid; render measures each button to its label
         self.filter_y = BANK_Y + rows * (CELL + GAP) + 4
@@ -197,6 +213,8 @@ class BankScreen(BaseScreen):
     def _sort_tab(self, bank):
         """Tidy the strongbox in view. The guild bank goes through its own transact so the vault file
         and this character are saved together, as every other guild move is."""
+        if self.active_tab == CHEST_TAB:
+            return
         if self.active_tab == GUILD_TAB:
             g = bank.guild
             before = list(g.slots)
@@ -234,6 +252,10 @@ class BankScreen(BaseScreen):
                     self.hover = ("player", i)
             return
 
+        if event.type == pygame.MOUSEWHEEL and self.active_tab == CHEST_TAB:
+            bank.page = max(0, min(bank.pages - 1, bank.page - event.y))
+            return
+
         if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
             self.state_manager.transition_to(GameState.OVERWORLD)
             return
@@ -249,6 +271,10 @@ class BankScreen(BaseScreen):
         if self.codex_rect.collidepoint(pos):
             from world import craftsman_codex
             ok, self.message = craftsman_codex.buy(player, party)
+            return
+
+        if self.chest_rect.collidepoint(pos) and self._chest_shown(party):
+            self.active_tab, self._chest, self.message = CHEST_TAB, None, ""
             return
 
         # --- tabs: owned ones switch, the next one is for sale
@@ -292,6 +318,9 @@ class BankScreen(BaseScreen):
             return
 
         # --- deposit everything that fits, which is what the button is for
+        if self.active_tab == CHEST_TAB and (self.deposit_all_rect.collidepoint(pos) or any(r.collidepoint(pos) and i < len(player.inventory) for i, r in enumerate(self.player_rects))):
+            self.message = "Nothing goes in here by hand. Pick another tab to store things."
+            return
         if self.deposit_all_rect.collidepoint(pos):
             moved = 0
             for item in list(player.inventory):
@@ -432,14 +461,23 @@ class BankScreen(BaseScreen):
                 # padlocks with prices on them is a shop window, and this is a vault.
                 kit.button(screen, r, "btn_off", 90)
 
+        if self._chest_shown(party):
+            self.renderer.draw_button(screen, self.chest_rect, "Atlas's Chest", color=(70, 90, 130) if self.active_tab == CHEST_TAB else COLOR_DARK_GRAY)
+        elif self.active_tab == CHEST_TAB:
+            self.active_tab = 0
+            bank, party = self._bank()
+
         # --- the two grids
         shown = self._slots_shown()
-        if self.active_tab != GUILD_TAB and self.active_tab >= len(bank.tabs):
+        if self.active_tab not in (GUILD_TAB, CHEST_TAB) and self.active_tab >= len(bank.tabs):
             self.active_tab = 0                 # another save was loaded, with fewer tabs bought (a monkey, 24 Dec 2026)
         if self.active_tab == GUILD_TAB:
             g = get_guild_bank()
             header, sub = (f"Guild Bank  {g.used}/{g.capacity}",
                            "Shared by every character on this install.")
+        elif self.active_tab == CHEST_TAB:
+            header = f"Atlas's Chest  {len(bank.rows)}"
+            sub = f"Page {bank.page + 1} of {bank.pages}. The wheel turns it." if bank.pages > 1 else "Gear goes back on by itself."
         else:
             used = sum(1 for s in bank.tabs[self.active_tab] if s is not None)
             header, sub = f"{bank.tab_name(self.active_tab)}  {used}/{SLOTS_PER_TAB}", None
@@ -484,6 +522,8 @@ class BankScreen(BaseScreen):
         if not self.hover:
             return
         side, i = self.hover
+        if side == "bank" and self.active_tab == CHEST_TAB and bank.get(None, i) is not None:
+            self.renderer.draw_text_shadow(screen, bank.waits(i), (BANK_X, self.filter_y + 34), self.renderer.bold(14), color=kit.GILT)
         item = bank.get(self.active_tab, i) if side == "bank" else (
             player.inventory[i] if i < len(player.inventory) else None)
         if item is None:

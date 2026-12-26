@@ -260,6 +260,9 @@ def can_equip(character, item, slot=None):
     `reason` is empty when allowed, and otherwise a short player-facing string
     the inventory UI can surface in the tooltip.
     """
+    from world.challenges import no_wear
+    if no_wear(character, item):
+        return False, no_wear(character, item)
     armor_type = getattr(item, "armor_type", None)
     if not can_wear_armor_type(character.char_class, armor_type):
         display = str(armor_type).capitalize()

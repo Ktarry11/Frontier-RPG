@@ -166,12 +166,18 @@ class TravelManager:
             return "You don't have a town to go home to yet."
         if current_zone == TOWN_ZONE and visiting() is None:
             return f"You're already in {t.name}."
-        if self.town_steps_left > 0:
+        if self.town_steps_left > 0 and not self._free_recall():
             return f"Your recall stone is recharging ({self.town_steps_left} steps)."
         return None
 
+    @staticmethod
+    def _free_recall():
+        """No wait on it once you've prestiged. Kyle, 26 Dec 2026: "allow players to go to The Claim after prestige whenever they want"."""
+        from world.player_difficulty import _PARTY
+        return bool(getattr(getattr(_PARTY, "player", None), "prestige_level", 0))
+
     def use_town_recall(self):
-        self.town_steps_left = self.hearth_cooldown()
+        self.town_steps_left = 0 if self._free_recall() else self.hearth_cooldown()
         self.mounted = False
         return True
 
@@ -326,6 +332,9 @@ class TravelManager:
 
     def mount_block_reason(self, in_cave, in_sea=None, mount=None):
         in_sea = self.in_sea if in_sea is None else in_sea
+        from world.challenges import no_ride
+        if no_ride():
+            return no_ride()
         if self.riding_rank < 1:
             return "You haven't learned to ride yet. Find a riding trainer (level 20)."
         if not self.all_mounts():

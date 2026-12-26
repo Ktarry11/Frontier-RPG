@@ -346,6 +346,9 @@ class TravelServiceScreen(BaseScreen):
             self._fly(arg)
 
     def _fly(self, node_id):
+        from world.challenges import no_ride
+        if no_ride():
+            return self._say(no_ride(), RED)
         travel = get_travel_manager()
         here = self._current_node()
         node = travel.nodes().get(node_id)

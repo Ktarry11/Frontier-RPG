@@ -59,7 +59,9 @@ class QuestObjective:
 
     def __init__(self, objective_type, target=None, count=1, zone=None,
                  target_x=None, target_y=None, radius=6, alt_targets=None,
-                 topics=None, label=None, spots=None, wrong=None):
+                 topics=None, label=None, spots=None, wrong=None, choose=False):
+        #: DIALOGUE-only: any one of the topics is an answer, and it settles it (a choice made by saying something)
+        self.choose = bool(choose)
         #: STEPS-only (24 Dec 2026, Kyle: "Ensure quests have quality and not everything is kill 6 x. Gather 6 x"). [{"x", "y", "text", "r"}] in the order
         #: they have to be done in, each with what happens when you do it; `wrong` is what happens when you go to one out of turn, and it's back to
         #: the beginning. With no `wrong`, the order's only the order and nothing's lost.
@@ -149,6 +151,8 @@ class QuestObjective:
             # Complete once every topic in `topics` has been asked at
             # least once - order doesn't gate completion, see
             # topics_asked's docstring above for why.
+            if self.choose:
+                return bool(self.topics_asked)
             return all(t in self.topics_asked for t in self.topics)
         return self.progress >= self.count
 
@@ -231,7 +235,7 @@ class QuestObjective:
             # quest's own authored data (re-derivable from the quest JSON
             # on load), but topics_asked is live player state that only
             # exists here.
-            "topics": list(self.topics),
+            "topics": list(self.topics), "choose": self.choose,
             "topics_asked": list(self.topics_asked),
         }
 
@@ -242,7 +246,7 @@ class QuestObjective:
             target=data.get("target"),
             count=data.get("count", 1),
             zone=data.get("zone"),
-            topics=data.get("topics"),
+            topics=data.get("topics"), choose=data.get("choose", False),
         )
         obj.progress = data.get("progress", 0)
         obj.topics_asked = data.get("topics_asked", [])

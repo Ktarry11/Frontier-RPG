@@ -48,6 +48,19 @@ def clean(data):
 
 
 def get(cat, what):
+    """What a kind of place is set to. With any challenge on, nobody's own setting counts (Kyle, 26 Dec 2026: "when on a challenge you can't adjust
+    difficultly beyond base ... It'd be silly to do a cruel road and then drop everything to 50% manually lol"): it's 1x, or what the challenge says."""
+    if locked():
+        from world.challenges import world_floor
+        return world_floor(cat, what, _PARTY) or DEFAULT
+    return chosen(cat, what)
+
+
+def locked():
+    return bool(_PARTY is not None and (getattr(_PARTY, "challenges", None) or {}).get("on"))
+
+
+def chosen(cat, what):
     table = getattr(_PARTY, "difficulty", None) if _PARTY is not None else None
     if not table:
         return DEFAULT

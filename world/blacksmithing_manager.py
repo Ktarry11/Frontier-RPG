@@ -188,7 +188,8 @@ class BlacksmithingManager:
                 skill = recipe.get("skill_required", 0)
                 item_level = max(1, int(skill * 60 / 300) + 1)
             xp = max(5, int(get_exp_needed_for_level(max(1, item_level)) * 0.02))
-            character.gain_experience(xp)
+            from world.challenges import craft_xp
+            character.gain_experience(craft_xp(character, xp))
         except Exception:
             pass
 

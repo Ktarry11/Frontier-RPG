@@ -134,6 +134,9 @@ class Character(StatusEffectMixin):
         self.prestige_points = 0                  # from before the constellation; nothing spends it
         # THE PRESTIGE CONSTELLATION (world/constellation.py): the stars that are lit, and which half of each choice
         self.stars, self.star_picks, self.star_seconds, self.free_sky = [], {}, {}, False
+        self.star_builds = []                     # whole skies put by (world/constellation.py)
+        self.challenge_points = 0                 # for the sky, from challenges kept to 60 (world/challenges.py)
+        self.climbing = False                     # a companion who prestiged by themselves, and isn't back at 60 yet (world/prestige.py)
         self.star_plan = {"stars": [], "picks": {}}              # what they mean to light one day
         self.prestige_chest = []                  # what they were wearing when they began again (world/prestige.py)
 
@@ -4856,8 +4859,8 @@ class Character(StatusEffectMixin):
             "talent_points_available": self.talent_points_available,
             "prestige_level": self.prestige_level,
             "prestige_points": self.prestige_points,
-            "stars": list(self.stars), "star_picks": dict(self.star_picks), "star_seconds": dict(getattr(self, "star_seconds", None) or {}), "free_sky": bool(self.free_sky), "star_plan": getattr(self, "star_plan", None) or {},
-            "prestige_chest": [dict(i.to_dict(), _chest_slot=getattr(i, "_chest_slot", None)) for i in self.prestige_chest],
+            "stars": list(self.stars), "star_picks": dict(self.star_picks), "star_seconds": dict(getattr(self, "star_seconds", None) or {}), "free_sky": bool(self.free_sky), "star_builds": list(getattr(self, "star_builds", None) or []), "challenge_points": int(getattr(self, "challenge_points", 0) or 0), "climbing": bool(getattr(self, "climbing", False)), "star_plan": getattr(self, "star_plan", None) or {},
+            "prestige_chest": [dict(i.to_dict(), _chest_slot=getattr(i, "_chest_slot", None), _chest_keep=bool(getattr(i, "_chest_keep", False))) for i in self.prestige_chest],
             "experience": self.experience,
             "rested_xp": int(getattr(self, "rested_xp", 0) or 0),
             "strength": self.strength,
@@ -4975,13 +4978,15 @@ class Character(StatusEffectMixin):
         char.stars = [s for s in data.get("stars") or [] if isinstance(s, str)]
         char.star_picks = {k: int(v) for k, v in (data.get("star_picks") or {}).items()}
         char.star_seconds = {k: int(v) for k, v in (data.get("star_seconds") or {}).items()}
-        char.free_sky = bool(data.get("free_sky"))
+        char.star_builds = [b for b in data.get("star_builds") or [] if isinstance(b, dict) and isinstance(b.get("stars"), list)]
+        char.challenge_points = int(data.get("challenge_points", 0) or 0)
+        char.free_sky, char.climbing = bool(data.get("free_sky")), bool(data.get("climbing"))
         _plan = data.get("star_plan") or {}
         char.star_plan = {"stars": [s for s in _plan.get("stars") or [] if isinstance(s, str)], "picks": {k: int(v) for k, v in (_plan.get("picks") or {}).items()}}
         for d in data.get("prestige_chest") or []:
             from entities.item import Item
             item = Item.from_dict(d)
-            item._chest_slot = d.get("_chest_slot")
+            item._chest_slot, item._chest_keep = d.get("_chest_slot"), bool(d.get("_chest_keep"))
             char.prestige_chest.append(item)
         char.experience = data.get("experience", 0)
         char.rested_xp = int(data.get("rested_xp", 0) or 0)

@@ -32,7 +32,11 @@
 - **Planning**: stars can be planned without spending, at any depth, and the plan's saved.
 - **Kept**: gold, bags, bank, mounts, trades, reputation, skills that were paid for, stars, companions and how they feel about you. What was worn goes in Atlas's chest and comes back by itself as it can be worn.
 - **Quests**: everything can be done again but Mulgore's story, companions' own quests, trade quests, callboard contracts and Atlas's own. Doors a quest once opened stay open (`Quest.ever_done`).
-- **Companions** far above you go home until you're near their level again. One who has prestiged climbs at their own level, can't be caught up by asking them back, and one fight gives them at most 40% of a level.
+- **Gear** goes in Atlas's Chest, a tab of the bank for you and every companion, with names on it. It goes back on as each person reaches its level, or it can be taken out by hand.
+- **Companions** with you begin again when you do. The ones at home keep up with your level, and nobody's ever more than three prestiges behind you (their new stars are lit for them, and the first change is free). One who prestiges by themselves climbs at their own level and can't be caught up by asking them back. One fight gives anybody who's prestiged at most 40% of a level.
+- **Challenges** (`world/challenges.py`): seventeen, picked at level 1 in the Difficulty window, dropped at any time, never picked up again on the same climb. What's still on at 60 pays 1 to 5 points each to everybody there, with a title and an achievement. While one's on, nobody's own difficulty or experience settings count.
+- **Builds**: six whole skies can be put by and changed between for nothing.
+- **The Claim**: the recall stone has no wait once you've prestiged.
 - **Quicker**: 10% more experience a prestige, up to 100%.
 - **Changing your mind**: the first "Start Over" after each prestige is free. After that it's 1 gold a point. The two halves of a choice can be swapped for nothing.
 

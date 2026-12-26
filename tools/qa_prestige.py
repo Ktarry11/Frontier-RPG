@@ -155,6 +155,8 @@ def main():
     rm.dismiss(dan)
     check(rm.join_level(r, 60) == dan.level, "asking Dan back catches him up")
 
+    _nothing_lost(check, C, P)
+
     # ---- what it costs to change your mind
     hero.prestige_level, hero.free_sky = 5, False
     C.suggest(hero)
@@ -192,6 +194,115 @@ def main():
         print("  -", x)
     print("prestige: " + (f"FAILED ({len(bad)})" if bad else f"OK ({len(sky['stars'])} stars, {len(SPEC_GEAR) - 1} specs)"))
     return 1 if bad else 0
+
+
+def _nothing_lost(check, C, P):
+    """Kyle, 26 Dec 2026: "nothing is lost. This is 100% important. Imagine clearing fallen bluffs, recruit gets an incredible weapon and its lost."
+    Every piece is counted by name through a prestige, going home, catching up, a save, and the bank's tab."""
+    from entities.character import Character
+    from entities.loot_generator import LootGenerator
+    from entities.party import Party
+    from world import atlas_chest, prestige
+    from world.recruit_manager import get_recruit_manager
+    rm, gen = get_recruit_manager(), LootGenerator()
+    rm.recruited_ids.clear()
+    rm.dismissed_characters.clear()
+    me = Character("Me", "Druid", 60)
+    party = Party(me)
+    ids = [r for r in ("dan_warrior", *sorted(rm.recruits)) if r != "asher"][:4]
+    n, names = [0], set()
+
+    def treasure(c, slot, level=60):
+        it = gen.generate_item_for_class(c.char_class, level, slot=slot, rarity="epic")
+        n[0] += 1
+        it.name = f"Treasure {n[0]}"
+        it.required_level, it.item_level = level, level + 15
+        c.equipment.slots[slot] = it
+        names.add(it.name)
+    crew = []
+    for rid in ids:
+        c = rm.recruits[rid].build_character(60)
+        while c.level < 60:
+            c.level_up()
+        rm.recruited_ids.add(rid)
+        crew.append(c)
+        for slot in ("head", "chest", "main_hand"):
+            treasure(c, slot)
+    for slot in ("head", "chest"):
+        treasure(me, slot)
+    for c in crew[:3]:
+        party.add_member(c)
+    rm.dismiss(crew[3])                                            # one was sent home at 60 before any of it
+
+    def everywhere():
+        out = []
+        for m in [party.player] + [x for x in list(party.members) + list(party.bench) if x is not party.player]:
+            out += [i.name for i in m.equipment.slots.values() if i] + [i.name for i in m.inventory] + [i.name for i in m.prestige_chest]
+        for rid, s in rm.dismissed_characters.items():
+            if rid not in rm.recruited_ids:
+                c = Character.from_dict(s)
+                out += [i.name for i in c.equipment.slots.values() if i] + [i.name for i in c.inventory] + [i.name for i in c.prestige_chest]
+        return sorted(x for x in out if x.startswith("Treasure"))
+    check(everywhere() == sorted(names), "the count's wrong before it starts")
+
+    class Game:
+        player = me
+
+        def get_party(self):
+            return party
+
+        def _live_zone_manager(self):
+            return None
+    ok, line = P.prestige(Game(), me, "deathknell")
+    check(ok and all(c.level == 1 and c.prestige_level == 1 for c in crew[:3]), f"your companions didn't begin again with you: {line}")
+    check(everywhere() == sorted(names), f"a prestige lost {sorted(names - set(everywhere()))}")
+    check(atlas_chest.count(party) >= 11, "the bank's tab doesn't show it")
+    party2 = Party.from_dict(json.loads(json.dumps(party.to_dict())), Character.from_dict(json.loads(json.dumps(me.to_dict()))))
+    check(atlas_chest.count(party2) == atlas_chest.count(party), "a save loses some of the chest")
+    party = party2
+    from world import player_difficulty
+    player_difficulty.bind(party)
+    me = party.player
+    home = next(m for m in party.members if m is not me)
+    rid = home.recruit_id
+    rm.dismiss(home)
+    party.remove_member(home)
+    check(everywhere() == sorted(names), "sending somebody home loses it")
+    while me.level < 45:
+        me.level_up()
+    check(rm.join_level(rm.recruits[rid], 45) == 45, f"somebody at home isn't at your level: {rm.join_level(rm.recruits[rid], 45)}")
+    for who in (rid, ids[3]):
+        back = rm.build_or_restore(rm.recruits[who], 45)
+        check(back is not None and back.level == 45, f"{who} can't be asked back at 45")
+        if back is not None:
+            rm.recruited_ids.add(who)
+            rm.dismissed_characters.pop(who, None)
+            party.add_member(back)
+            while back.level < 60:
+                back.level_up()
+    for m in party.members:
+        while m.level < 60:
+            m.level_up()
+    check(everywhere() == sorted(names), f"by 60 again there's {sorted(names - set(everywhere()))} missing, or two of {len(everywhere())}/{len(names)}")
+    check(all(any(str(i.name).startswith("Treasure") for i in m.equipment.slots.values() if i) for m in party.members), "somebody isn't wearing their own things again")
+    # the tab hands things over, once
+    c = Character("Box", "Mage", 60)
+    it = gen.generate_item_for_class("Mage", 60, slot="head", rarity="epic")
+    it._chest_slot, it._chest_keep = "head", True
+    c.prestige_chest.append(it)
+    p3 = Party(c)
+    rm.dismissed_characters.clear()
+    box = atlas_chest.Chest(p3)
+    got = box.withdraw(None, 0)
+    check(got is it and not c.prestige_chest and box.get(None, 0) is None, "the chest gives a thing out twice, or not at all")
+    # nobody's ever more than three behind
+    c.prestige_level = 9
+    player_difficulty.bind(p3)
+    rm.recruited_ids.clear()
+    new = rm.build_or_restore(rm.recruits[ids[0]], 60)
+    check(new.prestige_level == 6 and C.spent(new) > 0, f"a companion you've never used is at prestige {new.prestige_level} when you're at 9")
+    rm.recruited_ids.clear()
+    rm.dismissed_characters.clear()
 
 
 def _families(check, sky):

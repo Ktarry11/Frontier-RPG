@@ -10,20 +10,21 @@ WHAT STAYS     everything else: gold, bags, bank, mounts, trades, reputation, fr
                wearing goes in the chest that Atlas keeps for you (`chest`), and it comes back to hand piece by piece as you can wear it.
 TAUGHT         once you've finished Atlas's quest (`QUEST`), which his letter starts.
 FASTER         XP_A_PRESTIGE more experience for each prestige you've done, up to XP_MOST.
-COMPANIONS     one at a time, at 60, whether or not you do. One who's been through it and is still climbing doesn't jump to your level when
-               you ask them back, and nobody who's prestiged earns more than KILL_CAP of a level from one fight: they climb it, they aren't
-               carried. If you go back to 1 and they don't, they go home until you're in their company again.
+COMPANIONS     everybody with you begins again when you do (Kyle, 26 Dec 2026: "when you prestige they do as well"), and so do the ones at home, who
+               keep up with your level from then on. "For recruits you don't use they're never more than 3 prestige below you" (BEHIND, `keep_up`).
+               They can do it by themselves too, at 60, one at a time: then they climb it (`climbing`), and asking them back doesn't carry them.
+               Nobody who's prestiged earns more than KILL_CAP of a level from one fight.
 """
 import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 XP_A_PRESTIGE, XP_MOST = 10, 100
-LEVEL, KILL_CAP = 60, 0.4
+LEVEL, KILL_CAP, BEHIND = 60, 0.4, 3
 QUEST = "pr_look_down"
 #: quest files that a prestige leaves alone, besides Mulgore's story: friendships, dailies, trades, the town, and what teaches this
 KEEPS_FILES = ("mulgore_", "callboard", "caverns_dailies", "sea_dailies", "recruit_quests", "profession_quests", "specialisations", "town_intro", "harvest_finds",
-               "prestige")
+               "prestige", "climb_")
 _KEPT = None
 
 
@@ -111,7 +112,7 @@ def from_chest(character):
     """What they can wear again comes back: onto them if it's better than what's there, and into the bag if it isn't. Returns the names."""
     back, box = [], chest(character)
     for item in sorted(box, key=lambda i: -(getattr(i, "item_level", 0) or 0)):
-        if _needs(item) > character.level:
+        if _needs(item) > character.level or getattr(item, "_chest_keep", False):
             continue
         character.inventory.append(item)
         slot = getattr(item, "_chest_slot", None)
@@ -119,6 +120,10 @@ def from_chest(character):
         better = worn is None or (getattr(worn, "item_level", 0) or 0) < (getattr(item, "item_level", 0) or 0)
         if better and character.equip_item(item, slot=slot):
             pass
+        elif getattr(character, "recruit_id", None):
+            character.inventory.remove(item)                        # not in a companion's own pack, where nobody'd look for it: it's in the chest
+            item._chest_keep = True
+            continue
         elif len(character.inventory) > character.inventory_capacity():
             character.inventory.remove(item)                        # no room: it'll keep till the next level
             continue
@@ -185,10 +190,14 @@ def prestige(sm, character, start_id=None):
     if not begin_again(character):
         return False, "It didn't take."
     if character is not party.player:
+        character.climbing = True                                    # by themselves: asking them back later doesn't carry them up it
         return True, f"{character.name} begins again. Prestige {character.prestige_level}."
     reset_quests(character)
     from world import asher
     asher.sync(party, "")                                            # his quests have gone, so he has
+    from world import challenges
+    challenges.begin(party)                                          # last climb's are over, and it's level 1: pick again
+    _all_of_us(party)
     _home_they_go(party)
     box = getattr(party, "mail", None)
     if box is not None:                                              # letters that start quests can come again, all but this one
@@ -196,6 +205,7 @@ def prestige(sm, character, start_id=None):
     from world.start_zones import get_start
     st = get_start(start_id)
     tm = _tm()
+    tm.town_steps_left = 0                                           # The Claim's yours to go to from the first step
     tm.bind = {"zone": st.zone_name, "x": st.x, "y": st.y, "name": st.label}
     zm = sm._live_zone_manager()
     if zm is not None:
@@ -212,6 +222,52 @@ def _left(character):
 def _tm():
     from world.travel_manager import get_travel_manager
     return get_travel_manager()
+
+
+def _again(character, counts=True):
+    """A companion begins again because you have: the same as if they'd done it themselves, whatever level they'd got to."""
+    was, before = character.level, character.prestige_level
+    if character.level < LEVEL:
+        character.level = LEVEL                                      # begin_again wants 60; they get there in your company every time
+    begin_again(character)
+    if not counts:
+        character.prestige_level = before
+    character.climbing = False
+    return was
+
+
+def _all_of_us(party):
+    """Everybody with you, and everybody at home, begins again beside you."""
+    me = party.player
+    for m in list(party.members) + list(party.bench):
+        if m is me or getattr(m, "recruit_id", None) in (None, "asher") or getattr(m, "finder_guest", None) or getattr(m, "_coop_owner", None):
+            continue
+        if m.level > 1:
+            _again(m)
+        keep_up(m, me)
+    from world.recruit_manager import get_recruit_manager
+    rm = get_recruit_manager()
+    for rid, snap in rm.dismissed_characters.items():                # done when they're next asked along (RecruitManager.build_or_restore)
+        if rid != "asher" and rid not in rm.recruited_ids and int(snap.get("level") or 1) > 1:
+            snap["begin_again"], snap["climbing"] = True, False
+
+
+def keep_up(character, player=None):
+    """A companion's never more than BEHIND prestiges behind you. The stars for the ones they're given are lit for them, and the first change is free."""
+    if player is None:
+        from world.player_difficulty import _PARTY
+        player = getattr(_PARTY, "player", None)
+    if player is None or character is player or not getattr(character, "recruit_id", None) or character.recruit_id == "asher":
+        return 0
+    floor = int(getattr(player, "prestige_level", 0) or 0) - BEHIND
+    n = floor - int(getattr(character, "prestige_level", 0) or 0)
+    if n <= 0:
+        return 0
+    character.prestige_level = floor
+    character.free_sky = True
+    from world.constellation import suggest
+    suggest(character)
+    return n
 
 
 def _home_they_go(party):

@@ -246,6 +246,7 @@ def all_achievements():
     _challenges(out, runs)
     _more(out)
     _unmapped(out)
+    _prestige(out)
     _LIST = out
     return out
 
@@ -422,6 +423,60 @@ def _r(n, steps):
     i = steps.index(n) / max(1, len(steps) - 1)
     return "common" if i < 0.2 else "uncommon" if i < 0.45 else "rare" if i < 0.7 else "epic" if i < 0.95 \
         else "legendary"
+
+
+def _prestige(out):
+    """Prestige, the sky and the challenges (Kyle, 26 Dec 2026: "Titles are good too and achievements")."""
+    from world import challenges as CH
+    cat = "Prestige"
+    S = (1, 3, 5, 10, 15, 20, 30, 50)
+    for n, title in zip(S, ("the Reborn", None, "Five Times Over", "Child of the Night Sky", None, "the Constellation", None, "Older Than the Stars")):
+        _a(out, f"prestige_{n}", cat, "Look Down" if n == 1 else f"Prestige {n}", f"Go back to level 1 and begin again{'' if n == 1 else f' {n} times'}.", _r(n, S), n, ("prestige",), title)
+    S = (25, 100, 250, 500, 1000)
+    for n, title in zip(S, (None, "the Starlit", None, "Lamplighter of the Sky", "Who Lit the Night")):
+        _a(out, f"stars_{n}", cat, f"{n:,} Stars", f"Have {n:,} stars lit at the same time.", _r(n, S), n, ("stars",), title)
+    for n, title in ((1, None), (3, "the Borrower")):
+        _a(out, f"borrow_{n}", cat, "Can I Keep It?" if n == 1 else "Never Gave Them Back", f"Have {'an ability' if n == 1 else '3 abilities'} borrowed from {'another class' if n == 1 else 'other classes'}.", "uncommon" if n == 1 else "rare", n, ("borrowed",), title)
+    S = (3, 10, 31)
+    for n, title in zip(S, (None, "the Jack of All Skies", "Every Class at Once")):
+        _a(out, f"skywalk_{n}", cat, f"Stars of {n} Classes", f"Have stars lit in {n if n < 31 else 'all 31'} classes' parts of the sky.", _r(n, S), n if n < 31 else 30, ("sky_classes",), title)
+    S = (1, 5, 15, 40)
+    for n, title in zip(S, (None, None, None, "the Disciplined")):
+        _a(out, f"disciplines_{n}", cat, f"{n} Discipline{'s' if n > 1 else ''}", f"Have {n} discipline{'s' if n > 1 else ''} of the outer sky lit.", _r(n, S), n, ("disciplines",), title)
+    S = (1, 5, 20)
+    for n, title in zip(S, (None, None, "Shepherd of the Reborn")):
+        _a(out, f"crew_prestige_{n}", cat, f"{n} Reborn Companion{'s' if n > 1 else ''}", f"Have {n} companion{'s' if n > 1 else ''} who {'have' if n > 1 else 'has'} prestiged.", _r(n, S), n, ("crew_prestige",), title)
+    for c in CH.C.values():
+        _a(out, f"challenge_{c['id']}", "Challenges", c["name"], f"Reach level 60 with this challenge on: {c['text']}", "epic" if c["points"] > 3 else "rare" if c["points"] > 1 else "uncommon", 1, ("challenge", c["id"]), c["title"])
+    S = (3, 8, len(CH.C))
+    for n, title in zip(S, (None, "the Contrary", "Who Did It the Hard Way")):
+        _a(out, f"challenges_{n if n < len(CH.C) else 'all'}", "Challenges", f"{n} Challenges Kept" if n < len(CH.C) else "Every Challenge Kept", f"Keep {n if n < len(CH.C) else f'all {n}'} different challenges to level 60, on any number of climbs.", _r(n, S), n, ("challenges",), title)
+    S = (3, 5, 8)
+    for n, title in zip(S, (None, "the Glutton for Punishment", "Who Should Have Known Better")):
+        _a(out, f"challenge_stack_{n}", "Challenges", f"{n} at Once", f"Reach level 60 with {n} challenges on at the same time.", _r(n, S), n, ("challenge_stack",), title)
+
+
+def _sky_measure(k, m, player, party):
+    from world import challenges as CH, constellation as S
+    if k == "prestige":
+        return int(getattr(player, "prestige_level", 0) or 0)
+    if k == "stars":
+        return len(getattr(player, "stars", None) or ())
+    if k == "borrowed":
+        return len(S.borrowed(player)) if getattr(player, "stars", None) else 0
+    if k == "sky_classes":
+        return S.classes_lit(player) if getattr(player, "stars", None) else 0
+    if k == "disciplines":
+        st = S.sky()["stars"] if getattr(player, "stars", None) else {}
+        return sum(1 for s in getattr(player, "stars", None) or () if s in st and st[s]["kind"] in ("discipline", "beyond"))
+    if k == "crew_prestige":
+        from world.recruit_manager import get_recruit_manager
+        crew = [x for x in (list(party.members) + list(party.bench) if party is not None else []) if x is not player]
+        return sum(1 for x in crew if getattr(x, "prestige_level", 0)) + sum(1 for x in get_recruit_manager().dismissed_characters.values() if x.get("prestige_level"))
+    s = CH.state(party)
+    if k == "challenge":
+        return int(s["kept"].get(m[1], 0) > 0)
+    return len(s["kept"]) if k == "challenges" else int(s.get("most", 0) or 0)
 
 
 def _unmapped(out):
@@ -821,6 +876,8 @@ def progress(a, player=None, party=None):
             return _zone_done_counts().get(m[1], 0)
         if k == "stories":
             return sum(1 for aid in _ids_with("zone_", "zone_all_") if done(aid))
+        if k in ("prestige", "stars", "borrowed", "sky_classes", "disciplines", "crew_prestige", "challenge", "challenges", "challenge_stack"):
+            return _sky_measure(k, m, player, party)
         if k == "level":
             return int(getattr(player, "level", 0) or 0)
         if k == "prof":
@@ -1151,7 +1208,7 @@ def art_of(a):
 
 
 # ---------------------------------------------------------------------- for the Collection's tab
-CATS = ["Zones", "Quest Chains", "Dungeons", "Raids", "Callboards", "Challenges", "Exploring", "Secrets", "Character", "Professions", "Companions", "Factions",
+CATS = ["Zones", "Quest Chains", "Dungeons", "Raids", "Callboards", "Challenges", "Prestige", "Exploring", "Secrets", "Character", "Professions", "Companions", "Factions",
         "Mounts", "Collection", "Your Town", "The Unmapped"]
 
 

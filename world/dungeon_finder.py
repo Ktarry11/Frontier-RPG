@@ -75,6 +75,9 @@ def offered(d, diff):
 
 def why_not(d, diff, sm):
     """None when you can go now, else a line saying why you can't."""
+    from world import challenges
+    if any("most" in c or c["id"] == "kin" for c in challenges.active()):
+        return "Your challenge says who can come with you, so the finder can't fill your party."
     from world.zone_classification import is_dungeon
     zm, hero = sm._live_zone_manager(), sm.player
     if state():

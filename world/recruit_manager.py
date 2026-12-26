@@ -542,6 +542,35 @@ class RecruitNPC:
                 char.equip_item(item)
 
 
+def _began_again():
+    """Whether you've ever prestiged in this game."""
+    from world.player_difficulty import _PARTY
+    return bool(getattr(getattr(_PARTY, "player", None), "prestige_level", 0))
+
+
+def _into_the_chest(character, item, slot=None):
+    """Something good that a companion has outgrown goes in Atlas's Chest instead of nowhere (world/atlas_chest.py). Kyle, 26 Dec 2026: "nothing is
+    lost. This is 100% important." White and green things that anybody could find again are still sold off along the way."""
+    if getattr(character, "recruit_id", None) == "asher" or str(getattr(item, "rarity", "common")) in ("poor", "common", "uncommon") and not getattr(item, "storied", None):
+        return
+    item._chest_slot, item._chest_keep = slot, True
+    if item not in character.prestige_chest:
+        character.prestige_chest.append(item)
+
+
+def _salvage(character, snapshot):
+    """A saved companion that wouldn't load: whatever of their gear does load goes in the chest."""
+    from entities.item import Item
+    rows = [d for d in (snapshot.get("equipment") or {}).values() if isinstance(d, dict)] + list(snapshot.get("inventory") or []) + list(snapshot.get("prestige_chest") or [])
+    for d in rows:
+        try:
+            it = Item.from_dict(d)
+            it._chest_slot, it._chest_keep = None, True
+            character.prestige_chest.append(it)
+        except Exception:                                           # noqa: BLE001 - this piece is what wouldn't load
+            continue
+
+
 class RecruitManager:
     """
     Loads recruit definitions and tracks where every companion currently is.
@@ -773,6 +802,7 @@ class RecruitManager:
                 continue
             if fresh is None:
                 continue
+            _into_the_chest(character, item, slot)
             # Straight into the slot. NOT through equip_item, which would push
             # the old piece into their pack - they replaced that gear years ago
             # and did not carry the corpse of it around. See the module
@@ -784,6 +814,9 @@ class RecruitManager:
         # they were carrying rather than hauling them the whole way. Anything
         # without an item_level (quest items and the like) is left alone, because
         # that is not gear and not theirs to throw out.
+        for it in character.inventory:
+            if getattr(it, "item_level", None) is not None and it.item_level < character.level - CATCHUP:
+                _into_the_chest(character, it)
         character.inventory = [
             it for it in character.inventory
             if getattr(it, "item_level", None) is None
@@ -810,8 +843,12 @@ class RecruitManager:
         """
         lvl = recruit.effective_level(player_level)
         snap = self.dismissed_characters.get(recruit.recruit_id)
-        if snap and snap.get("prestige_level"):
+        if snap and snap.get("climbing") and int(snap.get("level") or 1) < 60:
             return int(snap.get("level") or 1)             # they're climbing it again by themselves (world/prestige.py)
+        if snap and _began_again():
+            # they went back to the beginning when you did, so where they were first met doesn't matter any more: they're about your level
+            was = 1 if snap.get("begin_again") else int(snap.get("level") or 1)
+            return max(1, was, min(60, int(player_level or 1)))
         if snap and snap.get("level"):
             lvl = max(lvl, int(snap["level"]))
         return lvl
@@ -820,6 +857,10 @@ class RecruitManager:
         """None if this companion will come with you, else a line saying why not."""
         if player_level is None:
             return None
+        from world import challenges
+        no = challenges.no_company(challenges.party(), recruit.char_class) if recruit.recruit_id != "asher" else None
+        if no:
+            return no
         lvl = self.join_level(recruit, player_level)
         gap = lvl - int(player_level)
         if gap > CATCHUP:
@@ -846,6 +887,10 @@ class RecruitManager:
             from entities.character import Character
             try:
                 char = Character.from_dict(snapshot)
+                from world.prestige import _again, keep_up
+                if snapshot.get("begin_again"):
+                    _again(char, counts=False)
+                keep_up(char)
                 # Asher's loadout is fixed and hand-authored and the player can
                 # never alter it, so he catches up in level but not in kit.
                 return self._catch_up(char, self.join_level(recruit, player_level),
@@ -855,7 +900,13 @@ class RecruitManager:
                 # fresh build rather than making the NPC permanently dead.
                 print(f"Could not restore {recruit.name} from snapshot "
                       f"({exc}); rebuilding from scratch.")
-        return recruit.build_character(player_level)
+                fresh = recruit.build_character(player_level)
+                _salvage(fresh, snapshot)
+                return fresh
+        char = recruit.build_character(player_level)
+        from world.prestige import keep_up
+        keep_up(char)
+        return char
 
     def is_recruited(self, recruit_id):
         return recruit_id in self.recruited_ids
