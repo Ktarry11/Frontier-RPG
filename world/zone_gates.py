@@ -50,8 +50,19 @@ ZONE_MIN_LEVEL = {
     'The Challenger Deep': 60,
 }
 
+#: zone -> how many times you've to have prestiged to go in (Kyle, 26 Dec 2026: "As the world grows. Eventually I'll want prestige only zones etc.")
+ZONE_MIN_PRESTIGE = {
+    "The Round Road": 1, "The Eighty-Eighth": 1, "The Whirl": 1, "The Kitchen on the Pass": 1,          # docs/round_road_brief.md
+}
+
+#: what you're told at the door until then: what it looks like, and then what to do about it
+_PRESTIGE_REFUSALS = {
+    "The Round Road": "It's an old red gate with moss on it, and you can see straight through to the trees on the other side. You walk through it, and you're in Ashenvale. It might be different for somebody who's been round once already. (Opens at prestige {n}.)",
+}
+
 #: Where a player who is in a gated zone without the level for it (prestige) is put: outside its front door.
 ZONE_FALLBACK = {
+    **{z: ("Ashenvale East", 62, 174) for z in ("The Round Road", "The Eighty-Eighth", "The Whirl", "The Kitchen on the Pass")},
     "Eclipsed Taurajo": ("Camp Taurajo", 3, 25),
     "The Quillboar Ground": ("Camp Taurajo", 3, 25),
     "Narache": ("Camp Taurajo", 3, 25),
@@ -113,6 +124,10 @@ def min_level(zone_name):
     return ZONE_MIN_LEVEL.get(zone_name, 0)
 
 
+def min_prestige(zone_name):
+    return ZONE_MIN_PRESTIGE.get(zone_name, 0)
+
+
 def refusal(zone_name, player):
     """The message a player gets when they're turned away from zone_name, or None if they may go in."""
     # A RAID (world/raid.py) opens at 60, once you've unlocked it
@@ -123,6 +138,9 @@ def refusal(zone_name, player):
             return r
     except Exception:                       # noqa: BLE001
         pass
+    times = min_prestige(zone_name)
+    if times and player is not None and int(getattr(player, "prestige_level", 0) or 0) < times:
+        return _PRESTIGE_REFUSALS.get(zone_name, "You can't get into {zone} yet. It opens at prestige {n}.").format(zone=zone_name, n=times)
     need = min_level(zone_name)
     if not need or player is None or getattr(player, "level", 0) >= need:
         return None

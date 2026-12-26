@@ -85,6 +85,7 @@ def _load():
     from combat.encounters import low_sky  # noqa: F401  (the Cabinet of Stars, the Flue and the Spinning Room)
     from combat.encounters import backwater  # noqa: F401  (the First Cup, the Pump House and the Old Mouth)
     from combat.encounters import slack_tide  # noqa: F401  (the Office of Tomorrow's Weather, the Puddle and the Still Middle)
+    from combat.encounters import round_road  # noqa: F401  (the Eighty-Eighth, the Whirl and the Kitchen on the Pass)
     from combat.encounters import long_shadow  # noqa: F401  (the Drover's Boot, the Dropped Crook and the Cowbell)
     from combat.encounters import wandering_wood  # noqa: F401  (the House That Stayed, the Hollow Log and the Nest)
     from combat.encounters import standing_sea  # noqa: F401  (the Big One, the Big Drum and the Squeezebox)
