@@ -485,13 +485,27 @@ class Player(Monkey):
         p = self.hero(cls=cls, level=60, friends=4)
         party, sky = self.sm.get_party(), C.sky()
         T.open_the_sky()
-        C.OPEN_TO = self.rng.choice([1, 2, 4, 6, 6])
+        C.OPEN_TO = self.rng.choice([1, 2, 4, 6, 8, 8])
         ids = list(sky["stars"])
+        lends = [i for i in ids if sky["stars"][i]["kind"] == "borrow"]
         for m in list(party.members):
             m.prestige_level = self.rng.randint(1, 60)
             for _ in range(self.rng.randint(3, 25)):
                 do = self.rng.random()
-                if do < .6:
+                if do < .12:                                   # something from another class
+                    s = sky["stars"][self.rng.choice(lends)]
+                    C.take(m, s["id"], pick=self.rng.randrange(len(s["options"])))
+                elif do < .18:
+                    C.plan_to(m, self.rng.choice(ids))
+                elif do < .22:
+                    C.follow_plan(m)
+                elif do < .28 and m.stars:
+                    sid = self.rng.choice(m.stars)
+                    if sky["stars"][sid].get("options"):
+                        C.also(m, sid, self.rng.randrange(len(sky["stars"][sid]["options"])))
+                elif do < .3 and C.seconds(m):
+                    C.drop_second(m, self.rng.choice(sorted(C.seconds(m))))
+                elif do < .6:
                     s = sky["stars"][self.rng.choice(ids)]
                     C.take(m, s["id"], pick=self.rng.randrange(len(s["options"])) if s.get("options") else None)
                 elif do < .8 and m.stars:

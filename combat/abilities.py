@@ -1291,6 +1291,13 @@ class Ability:
         return f"{kind}, any one enemy" if ranged else f"{kind}, one enemy in the front row"
 
     def get_tooltip_lines(self, caster=None):
+        """The tooltip (see _tooltip_lines), and whose ability it is when it's been borrowed from another class."""
+        lines = self._tooltip_lines(caster)
+        if self.borrowed_from and lines:
+            lines.insert(1, f"Borrowed from the {self.borrowed_from}")
+        return lines
+
+    def _tooltip_lines(self, caster=None):
         """Real hover-tooltip content for this ability, at its CURRENT rank.
 
         EFFECT VALUES stay RAW - straight off current_rank, before Spell
@@ -3101,10 +3108,13 @@ class Ability:
         """Use the ability (see _use_core). A totem that lands also takes its element's place on the caster's totem
         bar (combat/totems.py), whether it was cast on its own or by Call of the Ancestors."""
         _was, _laws.HEALER = _laws.HEALER, caster if getattr(caster, "stars", None) else None
+        _own = _laws.lend_power(self, caster) if self.borrowed_from else None
         try:
             result = self._use_core(caster, target, party=party, in_combat=in_combat, free=free, engine=engine)
         finally:
             _laws.HEALER = _was
+            if _own:
+                _laws.take_power_back(caster, _own)
         try:
             ok = result[0] if isinstance(result, tuple) else bool(result)
         except Exception:                                       # noqa: BLE001
@@ -3797,6 +3807,8 @@ class Ability:
     self_stun_turns = 0
     #: A heal that brings the target up by exactly this share of their maximum health, however
     #: little the base heal did (Hana Tamihana: "heals them for 60% of their maximum").
+    #: from the Prestige constellation (world/constellation.py): the class that lent it, and the level that class learns it at
+    borrowed_from, borrowed_level = None, 0
     heals_pct_max = 0.0
     drains_party_pct = 0.0             # Esteban's Sworn heal: every other ally gives this share of max health
     pet_mods = None                    # stat mods put on the caster's pets as well (Ryan's demon)

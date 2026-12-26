@@ -7,6 +7,17 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 26 Dec 2026 (the Prestige sky, rebuilt)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Prestige was percentages: it made a build stronger, and never made a new one | 12,768 stars (it had 5,639): abilities borrowed from other classes, 219 disciplines that change how a fight goes, raw stats, stars that work for whoever lights them (`docs/prestige_built.md`) | `qa_prestige`, the `stargazer` monkey |
+| Choices were two options, and sometimes one of them was for another job | Four for every big star, all for the same job, and no downsides outside the keystones | `tools/build_constellation.py` refuses fewer than four |
+| You could only go down from where you began, and every class's part looked the same | One spec goes up, the rest go down, lanes go to both sides, and a landing goes anywhere. The whole sky's bent, and no two clusters match | the builder's own checks |
+| No way to plan a build before you could pay for it | "Plan a Build", saved with the character | `qa_prestige` |
+
+---
+
 ## 26 Dec 2026 (Kyle's thirteen sheets, and a hidden level)
 
 | What was wrong | What fixed it | Guard |

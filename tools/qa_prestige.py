@@ -69,19 +69,19 @@ def main():
             continue
         cls = next(c for c in sorted(sky["ring"], key=len, reverse=True) if spec.startswith(c.lower().replace(" ", "_") + "_"))
         c = Character("X", cls, 60)
-        c.prestige_level = 12
+        c.prestige_level = 24
         tag = f"{cls.lower().replace(' ', '_')}.{spec[len(cls) + 1:]}"
-        for what in ("n1", "n2", "c"):
+        for what in ("n1", "n2", "c", "m1", "m2"):
             ok, line = C.take(c, f"{tag}.{what}")
             check(ok, f"{spec}: {what}: {line}")
         eff, lit = c.get_talent_effects(), C.effects(c)
         for k, v in lit.items():
             check(abs((eff.get(k) or 0)) >= abs(v) * 0.999 or k in ("star_healing", "star_hot"), f"{spec}: {k} never reaches the character")
-        for i in (0, 1):
+        for i in range(4):
             C.choose(c, f"{tag}.c", i)
             o = C.star(f"{tag}.c")["options"][i]
             hung = [e for e in c._effects() if e.effect_id.startswith(C.PROC_PREFIX + tag + ".c_")]
-            check(len(hung) == len(o.get("procs", ())), f"{spec}: {o['name']}'s proc isn't on them")
+            check(len(hung) == len([p for p in o.get("procs", ()) if p.get("else") or any(i in C.knows(c) for i in p.get("ability_filter") or C.knows(c))]), f"{spec}: {o['name']}'s proc isn't on them")
         back = Character.from_dict(json.loads(json.dumps(c.to_dict())))
         check(back.stars == c.stars and back.star_picks == c.star_picks and back.health == c.health and abs(back.attack_power - c.attack_power) < 1, f"{spec}: a save changes them")
         C.reset(c)
@@ -89,6 +89,9 @@ def main():
         c.prestige_level = 4
         n = C.suggest(c)
         check(n >= 12 and C.left(c) >= 0, f"{spec}: 'spend for me' lit {n}")
+
+    _families(check, sky)
+    _borrowing(check, C)
 
     # ---- the rules, one by one, in a real fight's numbers
     _laws(check)
@@ -184,11 +187,118 @@ def main():
     scr.rite = None
     scr._click("warrior.arms.c")
     scr.render(surf)
-    check(scr.pick is not None and len(scr.pick["rects"]) == 2, "a choice doesn't open")
+    check(scr.pick is not None and len({i for _r, i, _b in scr.pick["rects"]}) == 4, "a choice doesn't open")
     for x in bad[:40]:
         print("  -", x)
     print("prestige: " + (f"FAILED ({len(bad)})" if bad else f"OK ({len(sky['stars'])} stars, {len(SPEC_GEAR) - 1} specs)"))
     return 1 if bad else 0
+
+
+def _families(check, sky):
+    """Every rule of the families that any star uses can be asked about in a real fight without falling over, and says something."""
+    from combat import laws as L
+    from entities.character import Character
+    used = {}
+    for s in sky["stars"].values():
+        for x in s.get("options") or [s]:
+            for k, v in (x.get("effects") or {}).items():
+                if k.startswith("law_"):
+                    used[k[4:]] = v
+    c = Character("L", "Druid", 60)
+    foe = Character("F", "Warrior", 60)
+    import build_constellation as B
+    for k, v in used.items():
+        check(k in B.LAWS or L.words(k, v), f"law {k} has no words")
+        if k.startswith(("if_", "per_")):
+            fam, key = k.split("_", 1)[0], k.split("_", 1)[1].rpartition("_")[0]
+            test = (L.IF if fam == "if" else L.PER)[key][2]
+            ab = c.ability_book.get_all_abilities()[0]
+            try:
+                test(c, ab, foe, {}) if fam == "if" else test(c, {})
+            except (TypeError, AttributeError) as e:
+                check(k.endswith("_taken") and fam == "if", f"law {k} falls over: {e}")
+
+
+def _borrowing(check, C):
+    """Kyle, 26 Dec 2026: "I want a fucking druid that can apply hots to a beacon of light character while bubbling lmao"."""
+    from combat import laws as L
+    from entities.character import Character
+    c, friend, other = Character("Fern", "Druid", 60), Character("Bo", "Warrior", 60), Character("Al", "Warrior", 60)
+    c.prestige_level = 40
+    cost = {}
+    for sid, want in (("paladin.lend1", "paladin_beacon_of_light"), ("paladin.lend0", "paladin_divine_shield"), ("warrior.lend0", "warrior_mortal_strike")):
+        pick = next(i for i, o in enumerate(C.star(sid)["options"]) if o["borrow"] == want)
+        before = C.spent(c)
+        ok, line = C.take(c, sid, pick)
+        cost[sid] = C.spent(c) - before
+        a = c.ability_book.get_ability(want)
+        check(ok and a is not None and a.is_learned and a.resource_type.value == "mana" and a.cost > 0, f"borrowing {want}: {line}")
+    check(cost["paladin.lend1"] <= 26, f"the first borrowed ability from across the sky costs {cost['paladin.lend1']}")
+    check(C.why_not(c, "mage.lend0") is not None, "a fourth borrowed ability")
+    c = Character.from_dict(json.loads(json.dumps(c.to_dict())))
+    check(all(getattr(c.ability_book.get_ability(i), "is_learned", False) for i in ("paladin_beacon_of_light", "paladin_divine_shield")), "a save loses what's borrowed")
+
+    class Engine:
+        allies, enemies, party = [c, friend, other], [], [c, friend, other]
+    e = Engine()
+    L.begin(e.allies, e)
+    for m in e.allies:
+        m.current_health = m.health // 4
+    side = e.allies
+    ok, line = c.ability_book.get_ability("paladin_beacon_of_light").use(c, friend, party=side)
+    check(ok, f"the Beacon won't light: {line}")
+    ok, line = c.ability_book.get_ability("paladin_divine_shield").use(c, c, party=side)
+    check(ok and any(x.effect_id == "paladin_divine_shield" for x in c.active_effects), f"no bubble: {line}")
+    ok, line = c.ability_book.get_ability("druid_rejuvenation").use(c, other, party=side)
+    was = friend.current_health
+    other.tick_status_effects() if hasattr(other, "tick_status_effects") else other._tick_status_effects()
+    check(ok and friend.current_health > was, f"a Druid's Rejuvenation doesn't reach the Beacon: {line}")
+    lit = [s for s in c.stars if C.star(s)["kind"] == "borrow"]
+    C.give_back(c, lit[0])
+    check(c.ability_book.get_ability("paladin_beacon_of_light") is None, "it's still there after it's given back")
+    C.reset(c)
+    check(not [a for a in c.ability_book.get_all_abilities() if getattr(a, "borrowed_from", None)], "borrowed abilities outlive their stars")
+    # every ability on every shelf can be carried, and cast, by somebody who fights with something else altogether
+    import contextlib
+    foe = _dummy()
+    for who in ("Mage", "Warrior", "Rogue"):
+        for sid, s in C.sky()["stars"].items():
+            if s["kind"] != "borrow" or s["lender"] == who:
+                continue
+            for i, o in enumerate(s["options"]):
+                b = Character("B", who, 60)
+                b.stars, b.star_picks = [sid], {sid: i}
+                C.refresh(b)
+                a = b.ability_book.get_ability(o["borrow"])
+                if a is None or not a.is_learned:
+                    check(False, f"{who} can't carry {o['borrow']}")
+                    continue
+                b.gain_resource(a.resource_type, 10 ** 5)
+                foe.current_health = foe.max_health if hasattr(foe, "max_health") else foe.health
+                if a.execute_threshold_pct if hasattr(a, "execute_threshold_pct") else 0:
+                    foe.current_health = max(1, int(foe.health * 0.1))
+                t = b if (a.target_type or "enemy") in ("self", "ally", "party", "pet") else foe
+                b.current_health = max(1, b.health // 2)
+                E = type("E", (), {"allies": [b], "enemies": [foe], "party": [b]})()
+                L.begin([b], E)
+                try:
+                    with contextlib.redirect_stdout(io.StringIO()):
+                        got = a.use(b, [b] if a.target_type == "party" else [foe] if a.target_type == "enemy_aoe" else t, party=[b])
+                    ok, line = got if isinstance(got, tuple) else (got, "")
+                    if not ok:
+                        BORROW_NOTES.setdefault(o["borrow"], set()).add(f"{who}: {line}")
+                except Exception as ex:                                     # noqa: BLE001
+                    check(False, f"{who} casting {o['borrow']}: {type(ex).__name__}: {ex}")
+    for k, v in sorted(BORROW_NOTES.items()):
+        print("  note:", k, sorted(v)[:3])
+
+
+BORROW_NOTES = {}
+
+
+def _dummy():
+    from entities.monster import Monster
+    return Monster("Dummy", "humanoid_warrior", 60)
 
 
 def _laws(check):
@@ -209,7 +319,8 @@ def _laws(check):
     def rule(**kw):
         c.stars = ["warrior.star"]
         c.star_picks = {}
-        c._star_effects = ((("warrior.star",), ()), {f"law_{k}": v for k, v in kw.items()})
+        from world import constellation as C
+        c._star_effects = (C.star_key(c), {f"law_{k}": v for k, v in kw.items()})
         c._law = {}
         c.current_health = c.health
 

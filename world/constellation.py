@@ -8,6 +8,10 @@ POINTS            5 a prestige, and a few more from big clears (`cleared_points`
 HOW DEEP          a star's gate is what you have to have cleared (GATES). Nothing's hidden: you can look at all of it from the first day.
 WHAT THEY DO      the same pool that talents and runes feed (Character.get_talent_effects), procs hung on the character like a talent's
                   (`sync_procs`), and combat/laws.py for the rules that a number can't say.
+BORROWED           a star beside each class's beginning lends one of its abilities (kind "borrow"). BORROW_MOST at once, and each costs more than the
+                  one before (BORROW_MORE). `sync_borrowed` puts them in the book, paid for with whatever that person fights with.
+BOTH WAYS          a choice can be had twice: another of its options as well, for SECOND_TIMES what the star costs, once you're deep enough
+                  (`also`, char.star_seconds).
 TAKING ONE BACK   a gold a point, as long as nothing else hangs on it. All of it's free once after every prestige.
 """
 import heapq
@@ -21,7 +25,11 @@ PROC_PREFIX = "star_proc_"
 REFUND_COPPER = 10000
 #: gate -> (what opens it, the short name)
 GATES = {1: ("Clear a heroic dungeon", "Heroic"), 2: ("Clear a mythic dungeon", "Mythic"), 3: ("Clear a tier one raid", "Tier 1"),
-         4: ("Clear the Fallen Bluffs", "Tier 1.5"), 5: ("Clear a tier two raid", "Tier 2"), 6: ("Clear a tier three raid", "Tier 3")}
+         4: ("Clear the Fallen Bluffs", "Tier 1.5"), 5: ("Clear a tier two raid", "Tier 2"), 6: ("Clear a tier three raid", "Tier 3"), 7: ("Clear a tier four raid", "Tier 4"), 8: ("Clear a tier five raid", "Tier 5")}
+#: abilities from other classes: how many, and what each one costs on top of the star
+BORROW_MOST, BORROW_MORE = 3, (0, 6, 14)
+#: a second option of the same choice: how many times the star's price, and the gate that has to be open
+SECOND_TIMES, SECOND_GATE = 3, 3
 TIER_ONE = ("gallery_zero", "sunless_call", "underforge")
 
 
@@ -33,11 +41,60 @@ def sky():
     for a, b in d["lines"]:
         near.setdefault(a, []).append(b)
         near.setdefault(b, []).append(a)
-    return {"stars": {s["id"]: s for s in d["stars"]}, "near": near, "lines": d["lines"], "ring": d["ring"], "corridors": d["corridors"], "districts": d["districts"]}
+    for a in d["landings"]:                              # any landing to any other, in a step
+        near[a] += [b for b in d["landings"] if b != a]
+    return {"landings": d["landings"], "stars": {s["id"]: s for s in d["stars"]}, "near": near, "lines": d["lines"], "ring": d["ring"], "corridors": d["corridors"], "districts": d["districts"]}
 
 
 def star(sid):
     return sky()["stars"].get(sid)
+
+
+def slug(cls):
+    return str(cls).lower().replace(" ", "_")
+
+
+def seconds(character):
+    p = getattr(character, "star_seconds", None)
+    if not isinstance(p, dict):
+        p = character.star_seconds = {}
+    return p
+
+
+def lent_by_others(character, stars=None):
+    """The lit stars that lend them something, in the order they were lit (a second option of one counts again)."""
+    st, me, out = sky()["stars"], slug(character.char_class), []
+    for sid in owned(character) if stars is None else stars:
+        s = st.get(sid)
+        if s and s["kind"] == "borrow" and slug(s["lender"]) != me:
+            out.append(sid)
+            if stars is None and sid in seconds(character):
+                out.append(sid)
+    return out
+
+
+def borrowed(character):
+    """The ids of the abilities they've borrowed."""
+    out = []
+    for sid in dict.fromkeys(lent_by_others(character)):
+        o = star(sid)["options"]
+        for i in (picks(character).get(sid, 0), seconds(character).get(sid)):
+            if i is not None and 0 <= i < len(o):
+                out.append(o[i]["borrow"])
+    return out[:BORROW_MOST]
+
+
+def classes_lit(character):
+    """How many other classes they've lit stars of."""
+    st, me = sky()["stars"], slug(character.char_class)
+    return len({s.split(".")[0] for s in owned(character) if s in st and st[s]["region"] in sky()["ring"] and not st[s].get("start") and st[s]["kind"] != "landing"} - {me})
+
+
+def price(character, sid):
+    """What this star would cost them now, by itself."""
+    s = star(sid)
+    n = len(lent_by_others(character)) if s["kind"] == "borrow" and slug(s["lender"]) != slug(character.char_class) else 0
+    return s["cost"] + (BORROW_MORE[min(n, BORROW_MOST - 1)] if s["kind"] == "borrow" else 0)
 
 
 def home(character):
@@ -155,7 +212,8 @@ def points(character):
 
 def spent(character):
     st = sky()["stars"]
-    return sum(st[s]["cost"] for s in owned(character) if s in st)
+    return (sum(st[s]["cost"] for s in owned(character) if s in st) + sum(BORROW_MORE[min(i, BORROW_MOST - 1)] for i in range(len(lent_by_others(character))))
+            + sum(st[s]["cost"] * SECOND_TIMES for s in seconds(character) if s in st))
 
 
 def left(character):
@@ -173,13 +231,16 @@ def why_not(character, sid, gate=None):
         return "Nobody's taught you how yet."
     if s["gate"] > (depth() if gate is None else gate):
         return GATES[s["gate"]][0] + " to reach this far."
+    if s["kind"] == "borrow" and sid not in owned(character) and slug(s["lender"]) != slug(character.char_class) and len(lent_by_others(character)) >= BORROW_MOST:
+        return f"{character.name} already has {BORROW_MOST} borrowed abilities, and that's the most anybody can have."
     return None
 
 
-def path(character, sid):
-    """The cheapest way from what they've got to this star: ([ids in order], points), or (None, 0) when there isn't one."""
-    st, near, deep = sky()["stars"], sky()["near"], depth()
-    have = set(owned(character)) | {home(character)}
+def path(character, sid, also=(), any_depth=False):
+    """The cheapest way from what they've got to this star: ([ids in order], points), or (None, 0) when there isn't one. `also`: stars to count as theirs
+    (a plan's). `any_depth`: as if every gate were open."""
+    st, near, deep = sky()["stars"], sky()["near"], 99 if any_depth else depth()
+    have = set(owned(character)) | {home(character)} | set(also)
     if sid in have:
         return [], 0
     if sid not in st or st[sid]["gate"] > deep:
@@ -205,7 +266,7 @@ def path(character, sid):
     while at not in have:
         way.append(at)
         at = back[at]
-    return way[::-1], dist[sid]
+    return way[::-1], dist[sid] + price(character, sid) - st[sid]["cost"]
 
 
 def take(character, sid, pick=None):
@@ -217,30 +278,162 @@ def take(character, sid, pick=None):
         return False, f"{character.name} has that one."
     way, cost = path(character, sid)
     if way is None:
-        return False, "You can't get there from here yet."
+        return False, "None of your stars lead there yet."
     if cost > left(character):
-        return False, f"That's {cost} points away, and there {'is' if left(character) == 1 else 'are'} {left(character)} to spend."
+        return False, f"That costs {cost} points, and you have {left(character)}."
     owned(character).extend(way)
     for s in way:
         if star(s).get("options"):
             picks(character)[s] = pick if s == sid and pick is not None else picks(character).get(s, 0)
     refresh(character)
-    return True, f"{star(sid)['name']}." if len(way) == 1 else f"{star(sid)['name']}, and the {len(way) - 1} on the way."
+    return True, f"{star(sid)['name']}." if len(way) == 1 else f"{star(sid)['name']}, and the {len(way) - 1} leading to it."
+
+
+# ------------------------------------------------------------------------------------------------ planning it
+def plan(character):
+    """{"stars": [ids in the order they'd be lit], "picks": {id: option}}: what they mean to do, however far off it is. Kept with a save."""
+    p = getattr(character, "star_plan", None)
+    if not isinstance(p, dict) or "stars" not in p:
+        p = character.star_plan = {"stars": [], "picks": {}}
+    if any(s in owned(character) for s in p["stars"]):
+        p["stars"] = [s for s in p["stars"] if s not in owned(character)]
+    return p
+
+
+def plan_to(character, sid, pick=None):
+    """Put a star and the way to it in the plan, whatever it costs. -> (ok, line)."""
+    p, s = plan(character), star(sid)
+    if s is None or sid in owned(character) or s.get("start"):
+        return False, "That one's lit already."
+    if sid not in p["stars"]:
+        others = [x for x in p["stars"] if star(x)["kind"] == "borrow" and slug(star(x)["lender"]) != slug(character.char_class)]
+        if s["kind"] == "borrow" and slug(s["lender"]) != slug(character.char_class) and len(others) + len(lent_by_others(character)) >= BORROW_MOST:
+            return False, f"That'd be more than {BORROW_MOST} borrowed abilities."
+        way, _cost = path(character, sid, p["stars"], any_depth=True)
+        if way is None:
+            return False, "There's no way there."
+        p["stars"] += way
+    if pick is not None:
+        p["picks"][sid] = int(pick)
+    return True, f"{s['name']}: planned."
+
+
+def unplan(character, sid):
+    """Take a star out of the plan, and whatever only hung on it."""
+    p = plan(character)
+    p["stars"] = [s for s in p["stars"] if s != sid]
+    near, seen, todo = sky()["near"], set(owned(character)) | {home(character)}, list(set(owned(character)) | {home(character)})
+    want = set(p["stars"])
+    while todo:
+        for b in near.get(todo.pop(), ()):
+            if b in want and b not in seen:
+                seen.add(b)
+                todo.append(b)
+    p["stars"] = [s for s in p["stars"] if s in seen]
+    p["picks"] = {k: v for k, v in p["picks"].items() if k in p["stars"]}
+
+
+def plan_cost(character):
+    st, p = sky()["stars"], plan(character)
+    n = len(lent_by_others(character))
+    lent = [s for s in p["stars"] if st[s]["kind"] == "borrow" and slug(st[s]["lender"]) != slug(character.char_class)]
+    return sum(st[s]["cost"] for s in p["stars"] if s in st) + sum(BORROW_MORE[min(n + i, BORROW_MOST - 1)] for i in range(len(lent)))
+
+
+def follow_plan(character):
+    """Light as much of the plan as they can pay for and get to, in the order it was made. -> how many."""
+    p, n = plan(character), 0
+    for sid in list(p["stars"]):
+        if why_not(character, sid):
+            continue
+        way, cost = path(character, sid)
+        if way is None or len(way) != 1 or cost > left(character):
+            continue
+        owned(character).append(sid)
+        if star(sid).get("options"):
+            picks(character)[sid] = p["picks"].get(sid, 0)
+        n += 1
+    if n:
+        plan(character)
+        refresh(character)
+    return n
+
+
+def planned_totals(character):
+    """The numbers of the whole plan together with what's lit, for the side of the screen: {key: amount}."""
+    st, p, out = sky()["stars"], plan(character), dict(effects(character))
+    for sid in p["stars"]:
+        s = st[sid]
+        x = s["options"][p["picks"].get(sid, 0)] if s.get("options") else s
+        if "borrow" in x:
+            x = {"effects": x["own"]} if slug(s["lender"]) == slug(character.char_class) else {}
+        _add(out, x, knows(character), getattr(character, "level", 60))
+    return out
 
 
 def choose(character, sid, pick):
     """The other half of a choice that's already been made: free, whenever you like, out of a fight."""
     if sid not in owned(character) or not star(sid).get("options"):
         return False
+    if seconds(character).get(sid) == int(pick):             # they've both of them: they change places
+        seconds(character)[sid] = picks(character).get(sid, 0)
     picks(character)[sid] = int(pick)
     refresh(character)
     return True
+
+
+def why_not_also(character, sid):
+    """Why they can't have a second option of a choice they've made, or None."""
+    s = star(sid)
+    if sid in seconds(character):
+        return "You have two of these, and that's the most."
+    if (depth() < SECOND_GATE):
+        return f"{GATES[SECOND_GATE][0]} to have two at once."
+    if s["kind"] == "borrow" and slug(s["lender"]) != slug(character.char_class) and len(lent_by_others(character)) >= BORROW_MOST:
+        return f"{character.name} already has {BORROW_MOST} borrowed abilities."
+    if also_price(character, sid) > left(character):
+        return f"A second one at the same time costs {also_price(character, sid)} points, and you have {left(character)}."
+    return None
+
+
+def also_price(character, sid):
+    s = star(sid)
+    return s["cost"] * SECOND_TIMES + price(character, sid) - s["cost"]
+
+
+def also(character, sid, pick):
+    """Take a second option of a choice as well. -> (ok, line)."""
+    if sid not in owned(character) or not star(sid).get("options") or pick == picks(character).get(sid, 0):
+        return False, "Pick a different one."
+    no = why_not_also(character, sid)
+    if no:
+        return False, no
+    seconds(character)[sid] = int(pick)
+    refresh(character)
+    return True, f"{star(sid)['options'][pick]['name']} as well."
+
+
+def drop_second(character, sid, payer=None):
+    """Give the second one back, a gold a point like anything else. -> (ok, line)."""
+    if sid not in seconds(character):
+        return False, "There's no second one."
+    cost = star(sid)["cost"] * SECOND_TIMES * REFUND_COPPER
+    if payer is not None:
+        if payer.copper < cost:
+            from entities.coins import coins
+            return False, f"It'd cost {coins(cost)}."
+        payer.remove_currency(cost)
+    seconds(character).pop(sid)
+    refresh(character)
+    return True, "You gave the second one back."
 
 
 def hangs_on(character, sid):
     """The stars that would be cut off if this one went."""
     have = set(owned(character)) - {sid}
     near, seen, todo = sky()["near"], {home(character)}, [home(character)]
+    if not have:
+        return set()
     while todo:
         for b in near.get(todo.pop(), ()):
             if b in have and b not in seen:
@@ -249,13 +442,24 @@ def hangs_on(character, sid):
     return have - seen
 
 
+def give_back_price(character, sid):
+    """What letting go of a star, and of whatever hangs on it, costs."""
+    gone = {sid, *hangs_on(character, sid)}
+    before, kept = spent(character), (character.stars, seconds(character))
+    character.stars = [s for s in kept[0] if s not in gone]
+    character.star_seconds = {s: i for s, i in kept[1].items() if s not in gone}
+    cost = (before - spent(character)) * REFUND_COPPER
+    character.stars, character.star_seconds = kept
+    return cost
+
+
 def give_back(character, sid, payer=None):
     """-> (ok, line). A gold a point, from the player's purse."""
     if sid not in owned(character):
         return False, "That one isn't yours."
     cut = hangs_on(character, sid)
     gone = [sid, *cut]
-    price = sum(star(s)["cost"] for s in gone) * REFUND_COPPER
+    price = give_back_price(character, sid)
     if payer is not None:
         if payer.copper < price:
             from entities.coins import coins
@@ -264,8 +468,9 @@ def give_back(character, sid, payer=None):
     for s in gone:
         owned(character).remove(s)
         picks(character).pop(s, None)
+        seconds(character).pop(s, None)
     refresh(character)
-    return True, "Let go." if len(gone) == 1 else f"Let go, and {len(gone) - 1} that hung on it."
+    return True, "You gave that star back." if len(gone) == 1 else f"You gave back that star and {len(gone) - 1} that needed it."
 
 
 def reset(character, payer=None):
@@ -278,7 +483,7 @@ def reset(character, payer=None):
             from entities.coins import coins
             return False, f"It'd cost {coins(price)}."
         payer.remove_currency(price)
-    character.stars, character.star_picks, character.free_sky = [], {}, False
+    character.stars, character.star_picks, character.star_seconds, character.free_sky = [], {}, {}, False
     refresh(character)
     return True, "The sky's empty again."
 
@@ -304,31 +509,66 @@ def suggest(character):
 # ------------------------------------------------------------------------------------------------ what they do
 def _live(character):
     """[(key, name, thing with effects and procs)] of every star that's lit."""
-    st, out = sky()["stars"], []
+    st, me, out = sky()["stars"], slug(character.char_class), []
     for sid in owned(character):
         s = st.get(sid)
         if s is None:
             continue
         if s.get("options"):
-            i = picks(character).get(sid, 0)
+            i, j = picks(character).get(sid, 0), seconds(character).get(sid)
             o = s["options"][i if 0 <= i < len(s["options"]) else 0]
-            out.append((sid, o["name"], o))
+            for tag, x in ((sid, o), *(((sid + "+", s["options"][j]),) if j is not None and 0 <= j < len(s["options"]) else ())):
+                if "borrow" in x:                          # its own class gets more out of it, and everybody else gets the ability
+                    x = {"name": x["name"], "effects": x["own"]} if slug(s["lender"]) == me else {"name": x["name"]}
+                out.append((tag, x["name"], x))
         else:
             out.append((sid, s["name"], s))
     return out
+
+
+#: a stat by itself ("raw_*", as much as it is at level 60) -> (the talent pool's name for it, what one point is there): the pool's spell power and healing
+#: are lifted onto the item scale afterward (entities/power_scale.py), and it counts crit and haste in percent
+RAW_INTO = {"crit_rating": ("crit_chance", 0.1), "haste_rating": ("haste", 0.1), "spell_power": ("spell_power", 1 / 1.875), "healing_power": ("healing_power", 1 / 2.5)}
+
+
+def knows(character):
+    """The ids of the abilities they can use, for the stars about one ability. Worked out again whenever the book changes (Character calls `sync_borrowed`)."""
+    k = getattr(character, "_star_knows", None)
+    if k is None:
+        book = getattr(character, "ability_book", None)
+        k = character._star_knows = frozenset(a.ability_id for a in book.get_all_abilities() if getattr(a, "is_learned", True)) if book else frozenset()
+    return k
+
+
+def _add(out, thing, known, level):
+    others = thing.get("else") or {}
+    lost = [i for i in others if i not in known]
+    for k, v in (thing.get("effects") or {}).items():
+        if k.startswith("raw_"):
+            into, one = RAW_INTO.get(k[4:], (k[4:], 1))
+            k, v = into, max(1, round(v * min(60, level) / 60)) * one
+        elif any(k.startswith(f"ability_{i}_") for i in lost):
+            continue
+        out[k] = round(out.get(k, 0) + v, 5)
+    for i in lost:
+        for k, v in others[i].items():
+            out[k] = round(out.get(k, 0) + v, 5)
+
+
+def star_key(character):
+    return (len(character.stars), character.stars[-1], getattr(character, "_star_turn", 0), knows(character), getattr(character, "level", 60))
 
 
 def effects(character):
     """Everything the lit stars add to the talent pool. Kept until a star changes."""
     if not getattr(character, "stars", None):
         return {}
-    key = (tuple(character.stars), tuple(sorted(picks(character).items())))
+    known, level, key = knows(character), getattr(character, "level", 60), star_key(character)
     kept = getattr(character, "_star_effects", None)
     if kept is None or kept[0] != key:
         out = {}
         for _k, _n, thing in _live(character):
-            for k, v in (thing.get("effects") or {}).items():
-                out[k] = round(out.get(k, 0) + v, 4)
+            _add(out, thing, known, level)
         kept = character._star_effects = (key, out)
     return kept[1]
 
@@ -339,10 +579,14 @@ def sync_procs(character):
     if not have and not getattr(character, "stars", None):
         return
     from combat.status_effects import EffectType, StatusEffect
-    wanted = {}
+    wanted, known = {}, knows(character)
     for sid, name, thing in _live(character):
         for j, p in enumerate(thing.get("procs") or ()):
-            wanted[f"{PROC_PREFIX}{sid}_{j}"] = (name, p)
+            only = p.get("ability_filter")
+            if only and not any(i in known for i in only):
+                p = p.get("else")
+            if p:
+                wanted[f"{PROC_PREFIX}{sid}_{j}"] = (name, {k: v for k, v in p.items() if k != "else"})
     stale = {e.effect_id for e in have if e.effect_id not in wanted or e.proc != wanted[e.effect_id][1]}
     if stale:
         character.active_effects = [e for e in character._effects() if e.effect_id not in stale]
@@ -353,8 +597,98 @@ def sync_procs(character):
                                                          source_name=name, real_time_seconds=None, proc=dict(p)))
 
 
+def sync_borrowed(character):
+    """Put what they've borrowed in their book, take out what they've given back, and note what they know (Character._sync_talent_unlocked_abilities)."""
+    book = getattr(character, "ability_book", None)
+    if book is None:
+        return
+    want = borrowed(character) if getattr(character, "stars", None) else []
+    have = [a for a in book.get_all_abilities() if getattr(a, "borrowed_from", None)]
+    gone = [a for a in have if a.ability_id not in want]
+    for a in gone:
+        del book.abilities[a.ability_id]
+    fresh = [i for i in want if i not in book.abilities]
+    for i in fresh:
+        a = _lend(character, i)
+        if a is not None:
+            book.add_ability(a)
+    for a in book.get_all_abilities():
+        if getattr(a, "borrowed_from", None):
+            a.refresh_rank_for_level(character.level)
+            _price(character, a)
+    character._star_knows = None
+    if gone and hasattr(character, "_prune_unlearned_hotbar"):
+        character._prune_unlearned_hotbar()
+    if fresh and hasattr(character, "_autofill_hotbar"):
+        character._autofill_hotbar()
+
+
+#: what an ability leaves behind when it's borrowed: whatever only its own class has
+NOT_LENT = ("requires_form", "secondary_cost", "generates", "specs", "requires_talent", "tide", "pressure", "current", "wave", "spends_all", "per_stack_damage", "per_stack_norm", "trainable")
+
+
+def _lender_of(aid):
+    return next((c for c in sorted(sky()["ring"], key=len, reverse=True) if aid.startswith(slug(c) + "_")), None)
+
+
+def _lend(character, aid):
+    from combat.abilities import _ability_from_data, _load_class_ability_data
+    cls = _lender_of(aid)
+    row = next((r for r in _load_class_ability_data(cls) if r.get("ability_id") == aid), None)
+    if row is None:
+        return None
+    a = _ability_from_data({k: v for k, v in row.items() if k not in NOT_LENT})
+    a.requires_talent, a.talent_unlocked, a.trainable = True, True, False          # known at once, whatever level it's learned at
+    a.borrowed_from, a.borrowed_level = cls, a.ranks[0]["level_req"]
+    a._lent_ranks, a._lent_resource = [dict(r) for r in a.ranks], a.resource_type
+    return a
+
+
+@lru_cache(maxsize=512)
+def lent_ability(aid):
+    """One of the abilities on the shelves, as its own class has it, for a picture or a tooltip."""
+    from combat.abilities import get_class_abilities
+    cls = _lender_of(aid)
+    return get_class_abilities(cls).get_ability(aid) if cls else None
+
+
+def _middle_cost(abilities, resource, level):
+    """What an ordinary ability of a class costs at a level, in one of its resources."""
+    out = []
+    for a in abilities:
+        if a.resource_type != resource or getattr(a, "borrowed_from", None):
+            continue
+        r = [r["cost"] for r in getattr(a, "_lent_ranks", None) or a.ranks if r["level_req"] <= level and r.get("cost")]
+        if r:
+            out.append(r[-1])
+    out.sort()
+    return out[len(out) // 2] if out else 0
+
+
+@lru_cache(maxsize=256)
+def _native_cost(cls, resource, level):
+    from combat.abilities import get_class_abilities
+    return _middle_cost(get_class_abilities(cls).get_all_abilities(), resource, level) or 25
+
+
+def _price(character, a):
+    """A borrowed ability's paid for with what its borrower fights with, and costs them as much of it as it would cost its own class."""
+    from combat.abilities import get_class_resource
+    mine = get_class_resource(character.char_class)
+    level = max(10, character.level)
+    usual = _middle_cost(character.ability_book.get_all_abilities(), mine, level) or 25
+    a.resource_type = mine
+    for r, was in zip(a.ranks, a._lent_ranks):
+        c = was.get("cost") or 0
+        at = max(level, r["level_req"])
+        r["cost"] = max(1, round(usual * max(0.4, min(2.5, c / _native_cost(a.borrowed_from, a._lent_resource, at))))) if c else 0
+
+
 def refresh(character):
+    character._star_turn = getattr(character, "_star_turn", 0) + 1
     character._star_effects = None
+    if getattr(character, "ability_book", None) is not None:
+        sync_borrowed(character)
     if hasattr(character, "_recalculate_derived_stats"):
         hp = character.current_health / max(1, character.health)
         character._recalculate_derived_stats()

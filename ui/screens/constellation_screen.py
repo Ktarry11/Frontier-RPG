@@ -9,6 +9,7 @@ YOUR SKY'S THE RIGHT WAY UP. The ring's turned so that whoever you're looking at
   click a choice            both halves, and you pick. Click one you've got to change your mind, for nothing
   right click one of yours  give it back, a gold a point (twice, if others hang on it)
   type                      find every star that says that
+  Plan                      the same clicks, but nothing's bought: the way's drawn in blue, the side adds it up, and it's kept until it can be paid for
 Nothing's drawn that isn't on the screen, and a view that hasn't moved is kept as one picture.
 """
 import math
@@ -25,20 +26,25 @@ from world import constellation as C
 
 SIDE = pygame.Rect(0, 0, 268, SCREEN_HEIGHT)
 VIEW = pygame.Rect(268, 0, SCREEN_WIDTH - 268, SCREEN_HEIGHT)
-NEAR, FAR = 1.15, 0.052
+NEAR, FAR = 1.15, 0.029
+REACH = 11400                       # how far out the sky goes
+WHOLE = 0.0305
 GOLD, WHITE, GREY, GREEN, RED, BLUE = (240, 208, 130), (232, 236, 246), (150, 164, 196), (130, 226, 150), (238, 140, 126), (140, 184, 255)
 SMALL = ("small", "belt", "deep")
 SIZE = {"small": 9, "belt": 9, "deep": 10, "notable": 19, "road": 17, "choice": 22, "great": 27, "corridor": 21, "crossing": 24, "comet": 19, "keystone": 27, "herald": 24,
-        "legend": 34, "centre": 42}
+        "legend": 34, "centre": 42, "borrow": 23, "landing": 18, "discipline": 24, "beyond": 30}
 WHAT = {"small": "Star", "belt": "Star", "deep": "Star", "notable": "Notable", "road": "Notable", "choice": "Choice", "great": "Great Choice", "corridor": "Notable",
-        "crossing": "Crossing", "comet": "Comet", "keystone": "Keystone", "herald": "Herald", "legend": "Legend", "centre": "The First Star"}
+        "crossing": "Crossing", "comet": "Comet", "keystone": "Keystone", "herald": "Herald", "legend": "Legend", "centre": "The First Star", "borrow": "Borrowed Ability", "landing": "Landing",
+        "discipline": "Discipline", "beyond": "Discipline"}
 TINT = {"small": (150, 178, 236), "belt": (120, 212, 204), "deep": (206, 156, 236), "notable": (250, 214, 130), "road": (250, 214, 130), "choice": (255, 176, 96), "great": (255, 140, 92),
-        "corridor": (120, 236, 206), "crossing": (120, 236, 206), "comet": (190, 220, 255), "keystone": (236, 120, 120), "herald": (214, 140, 255), "legend": (255, 224, 150), "centre": (255, 255, 255)}
+        "corridor": (120, 236, 206), "crossing": (120, 236, 206), "comet": (190, 220, 255), "keystone": (236, 120, 120), "herald": (214, 140, 255), "legend": (255, 224, 150), "centre": (255, 255, 255), "borrow": (130, 240, 160),
+        "landing": (190, 220, 255), "discipline": (150, 190, 255), "beyond": (226, 150, 255)}
 
 
 class ConstellationScreen(BaseScreen):
     def __init__(self, state_manager, icon_ui_helper=None):
         super().__init__(state_manager)
+        self.icon_ui_helper, self._icons = icon_ui_helper, {}
         self.who = None                     # whose sky it is
         self.cx, self.cy, self.zoom, self.turn = 0.0, 0.0, 0.5, 0.0
         self.said, self.said_ok = "", True
@@ -46,6 +52,7 @@ class ConstellationScreen(BaseScreen):
         self.pick = None                    # a choice that's open: {"id", "own", "rects"}
         self.rite = None                    # Atlas's panel: {"who", "start", "rects", "sure"}
         self.teacher = False
+        self.planning = False               # clicks make a plan instead of buying (C.plan)
         self.sure = None                    # a star you've right clicked once
         self.find = TextBox((14, SCREEN_HEIGHT - 104, 240, 28), max_len=24, placeholder="Find a star...")
         self._found, self._found_for = set(), None
@@ -145,7 +152,7 @@ class ConstellationScreen(BaseScreen):
         self._bound()
 
     def _bound(self):
-        self.cx, self.cy = max(-6000, min(6000, self.cx)), max(-6000, min(6000, self.cy))
+        self.cx, self.cy = max(-REACH, min(REACH, self.cx)), max(-REACH, min(REACH, self.cy))
 
     def _leave(self):
         self.state_manager.transition_to(self.back_to)
@@ -161,7 +168,12 @@ class ConstellationScreen(BaseScreen):
                     if d < best:
                         best, self.hover = d, i
         if self.hover != old:
-            self._way = C.path(self.who, self.hover) if self.hover and self.hover not in C.owned(self.who) else None
+            self._way = None
+            if self.hover and self.hover not in C.owned(self.who):
+                extra = C.plan(self.who)["stars"] if self.planning else ()
+                self._way = C.path(self.who, self.hover, extra)
+                if self._way[0] is None or self.planning:           # shut for now, but it's still so many points away
+                    self._way = C.path(self.who, self.hover, extra, any_depth=True)
             self.sure = None
 
     def _say(self, text, ok=True):
@@ -170,6 +182,17 @@ class ConstellationScreen(BaseScreen):
     def _click(self, sid):
         s = C.star(sid)
         have = sid in C.owned(self.who)
+        if self.planning and not have:
+            if s.get("options"):
+                self.pick = {"id": sid, "own": False, "no": None, "rects": [], "plan": True}
+            elif sid in C.plan(self.who)["stars"]:
+                C.unplan(self.who, sid)
+                self._say("Taken out of the plan.")
+            else:
+                ok, line = C.plan_to(self.who, sid)
+                self._say(line, ok)
+            self._way = None
+            return
         if s.get("options"):
             no = None if have else C.why_not(self.who, sid)
             self.pick = {"id": sid, "own": have, "no": no, "rects": []}
@@ -182,13 +205,16 @@ class ConstellationScreen(BaseScreen):
 
     def _let_go(self, sid):
         if sid not in C.owned(self.who):
+            if self.planning and sid in C.plan(self.who)["stars"]:
+                C.unplan(self.who, sid)
+                self._say("Taken out of the plan, along with any stars that needed it.")
             return
         from entities.coins import coins
         cut = C.hangs_on(self.who, sid)
-        price = sum(C.star(s)["cost"] for s in [sid, *cut]) * C.REFUND_COPPER
+        price = C.give_back_price(self.who, sid)
         if self.sure != sid:
             self.sure = sid
-            more = f", and the {len(cut)} that hang on it" if cut else ""
+            more = f" and the {len(cut)} that need it" if cut else ""
             self._say(f"Right click again to give it back{more}, for {coins(price)}.", True)
             return
         ok, line = C.give_back(self.who, sid, self.state_manager.get_party())
@@ -209,10 +235,19 @@ class ConstellationScreen(BaseScreen):
                 self._look_at(self.who)
             elif what == "whole":
                 self.cx = self.cy = 0.0
-                self.zoom = 0.056
+                self.zoom = WHOLE
+            elif what == "plan":
+                self.planning = not self.planning
+                self._say("Click stars to plan a build. Nothing is spent until you click Light It." if self.planning else "Clicking a star buys it again.")
+            elif what == "follow":
+                n = C.follow_plan(self.who)
+                self._say(f"{n} star{'s' if n != 1 else ''} of the plan lit." if n else "You can't afford or reach the next star in your plan yet.", bool(n))
+            elif what == "unplan":
+                self.who.star_plan = {"stars": [], "picks": {}}
+                self._say("The plan's cleared.")
             elif what == "spend":
                 n = C.suggest(self.who)
-                self._say(f"{n} star{'s' if n != 1 else ''} lit." if n else "There's nothing to spend, or nowhere near enough to spend it on.", bool(n))
+                self._say(f"{n} star{'s' if n != 1 else ''} lit." if n else "You don't have enough points for another star.", bool(n))
             elif what == "reset":
                 from entities.coins import coins
                 if self.sure != "all":
@@ -233,49 +268,124 @@ class ConstellationScreen(BaseScreen):
         if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
             self.pick = None
         elif event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
-            for r, i in p["rects"]:
+            for r, i, both in sorted(p["rects"], key=lambda q: not q[2]):
                 if r.collidepoint(event.pos):
-                    if p["own"]:
-                        C.choose(self.who, p["id"], i)
-                        self._say(C.star(p["id"])["options"][i]["name"] + ".")
+                    sid, name = p["id"], C.star(p["id"])["options"][i]["name"]
+                    if p.get("plan"):
+                        ok, line = C.plan_to(self.who, sid, i)
+                        self._say(f"{name}: planned." if ok else line, ok)
+                    elif both == "also":
+                        ok, line = C.also(self.who, sid, i)
+                        self._say(line, ok)
+                    elif both == "drop":
+                        ok, line = C.drop_second(self.who, sid, self.state_manager.get_party())
+                        self._say(line, ok)
+                    elif p["own"]:
+                        C.choose(self.who, sid, i)
+                        self._say(name + ".")
                     else:
-                        ok, line = C.take(self.who, p["id"], pick=i)
-                        self._say(line if not ok else C.star(p["id"])["options"][i]["name"] + ".", ok)
+                        ok, line = C.take(self.who, sid, pick=i)
+                        lent = ok and C.star(sid)["kind"] == "borrow" and C.slug(C.star(sid)["lender"]) != C.slug(self.who.char_class)
+                        self._say(line if not ok else f"{name} is in {'your' if self.who is self.state_manager.get_party().player else self.who.name + chr(39) + 's'} spellbook now, under Borrowed." if lent else name + ".", ok)
                     self.pick = None
                     return
             self.pick = None
         elif event.type == pygame.MOUSEBUTTONDOWN and event.button == 3:
             self.pick = None
 
+    def _said(self, sid, o):
+        """[(text, color)] of one option, for whoever's sky it is."""
+        s, out = C.star(sid), []
+        if "borrow" in o:
+            if C.slug(s["lender"]) == C.slug(self.who.char_class):
+                return [(o["own_text"], WHITE)]
+            return [(o["text"], WHITE)]
+        out.append((o["text"], WHITE))
+        lost = [i for i in o.get("else") or {} if i not in C.knows(self.who)]
+        if lost or (o.get("else_text") and not o.get("else")):
+            out.append((o["else_text"], (150, 200, 255)))
+        return out
+
     def _render_pick(self, screen):
-        p, s = self.pick, C.star(self.pick["id"])
-        n = len(s["options"])
+        p, s, r = self.pick, C.star(self.pick["id"]), self.renderer
+        sid, n, who = p["id"], len(s["options"]), self.who
         self._scrim(screen)
-        w = 300
-        box = pygame.Rect(0, 0, n * w + (n + 1) * 22, 300)
+        w, icons = 820, s["kind"] == "borrow"
+        inner = w - 44 - (64 if icons else 24) - 130
+        rows = []
+        for o in s["options"]:
+            said = [(line, col) for text, col in self._said(sid, o) for line in r.wrap_text(text, inner, size="small")]
+            rows.append((o, said, max(50, 34 + 17 * len(said))))
+        box = pygame.Rect(0, 0, w, 96 + sum(h + 8 for _o, _s, h in rows) + 14)
         box.center = VIEW.center
+        box.top = max(4, box.top)
         kit.panel(screen, box, "case", 0.36, shadow=True, clasp=False, sheer=64)
-        r = self.renderer
-        way, cost = ([], 0) if p["own"] else C.path(self.who, p["id"])
-        r.draw_text(screen, "Change your mind" if p["own"] else WHAT[s["kind"]], (box.centerx, box.y + 24), size="large", color=GOLD, center=True)
-        sub = "It's free, and it's for as long as you like." if p["own"] else p["no"] or (f"{cost} point{'s' if cost != 1 else ''}" + (f", with the {len(way) - 1} stars on the way" if way and len(way) > 1 else "")
-                                                                                       + f". You've {C.left(self.who)}." if way is not None else "There's no way here yet.")
-        r.draw_text(screen, sub, (box.centerx, box.y + 58), color=RED if p["no"] else GREY, center=True)
-        p["rects"] = []
-        for i, o in enumerate(s["options"]):
-            c = pygame.Rect(box.x + 22 + i * (w + 22), box.y + 80, w, 196)
-            on = p["own"] and C.picks(self.who).get(p["id"], 0) == i
-            hot = c.collidepoint(pygame.mouse.get_pos()) and not p["no"]
+        foreign = icons and C.slug(s["lender"]) != C.slug(who.char_class)
+        head = "Borrow an ability" if foreign else s["name"]
+        r.draw_text(screen, head, (box.centerx, box.y + 26), size="large", color=GOLD, center=True)
+        if p["own"]:
+            sub, col = "Switching to a different one is free.", GREY
+            if sid not in C.seconds(who):
+                no2 = C.why_not_also(who, sid)
+                sub += f" {no2}" if no2 else f" You can also have two at once, for {C.also_price(who, sid)} more points."
+        elif p["no"]:
+            sub, col = p["no"], RED
+        else:
+            planning = p.get("plan")
+            way, cost = C.path(who, sid, C.plan(who)["stars"] if planning else (), any_depth=bool(planning))
+            col = GREY
+            if way is None:
+                sub = "None of your stars lead here yet."
+            else:
+                k, left = len(way) - 1, C.left(who)
+                sub = f"Costs {cost} point{'s' if cost != 1 else ''}" + (f", counting the {f'{k} stars that lead' if k > 1 else 'star that leads'} to it." if k > 0 else ".")
+                if not planning:
+                    sub += f" You have {left} point{'s' if left != 1 else ''}."
+                if foreign:
+                    sub += f" This would be borrowed ability {len(C.lent_by_others(who)) + 1} of {C.BORROW_MOST}."
+        r.draw_text(screen, r.truncate(sub, w - 40), (box.centerx, box.y + 63), color=col, center=True)
+        p["rects"], y = [], box.y + 84
+        mouse, picked, second = pygame.mouse.get_pos(), C.picks(who).get(sid, 0), C.seconds(who).get(sid)
+        if p.get("plan"):
+            picked = C.plan(who)["picks"].get(sid, 0) if sid in C.plan(who)["stars"] else None
+        for i, (o, said, h) in enumerate(rows):
+            c = pygame.Rect(box.x + 22, y, w - 44, h)
+            on = (p["own"] or p.get("plan")) and i in (picked, second)
+            hot = c.collidepoint(mouse) and not p["no"]
             kit.plate(screen, c, (34, 44, 82) if on else (28, 36, 66) if hot else (16, 20, 40), GOLD if on or hot else (70, 84, 130))
-            r.draw_text(screen, o["name"], (c.centerx, c.y + 20), color=GOLD, center=True)
-            y = c.y + 46
-            for line in r.wrap_text(o["text"], w - 28, size="normal"):
-                r.draw_text(screen, line, (c.x + 14, y), color=WHITE)
-                y += 21
+            x = c.x + 14
+            if icons:
+                self._ability_icon(screen, o["borrow"], pygame.Rect(c.x + 10, c.centery - 20, 40, 40))
+                x = c.x + 62
+            r.draw_text(screen, o["name"], (x, c.y + 7), color=GOLD)
+            yy = c.y + 30
+            for line, lc in said:
+                r.draw_text(screen, line, (x, yy), size="small", color=lc)
+                yy += 17
+            tag = pygame.Rect(c.right - 122, c.centery - 14, 112, 28)
             if on:
-                r.draw_text(screen, "Yours", (c.centerx, c.bottom - 18), size="small", color=GREEN, center=True)
+                if i == second and p["own"]:
+                    r.draw_button(screen, tag, "Give back")
+                    p["rects"].append((tag, i, "drop"))
+                else:
+                    r.draw_text(screen, "Planned" if p.get("plan") else "Yours", tag.center, size="small", color=GREEN, center=True)
+            elif p["own"] and second is None and C.why_not_also(who, sid) is None:
+                r.draw_button(screen, tag, "Take it too")
+                p["rects"].append((tag, i, "also"))
             if not p["no"]:
-                p["rects"].append((c, i))
+                p["rects"].append((c, i, ""))
+            y += h + 8
+
+    def _ability_icon(self, screen, aid, rect):
+        """A borrowed ability's own picture."""
+        if aid not in self._icons:
+            a, im = C.lent_ability(aid), None
+            if a is not None and self.icon_ui_helper is not None:
+                im = self.icon_ui_helper.get_ability_icon_surface(a, size=rect.w)
+            self._icons[aid] = im
+        if self._icons[aid] is not None:
+            screen.blit(self._icons[aid], rect)
+        pygame.draw.rect(screen, (150, 126, 70), rect, 1)
 
     # ------------------------------------------------------------ Atlas's part
     def _open_rite(self):
@@ -424,7 +534,7 @@ class ConstellationScreen(BaseScreen):
                 if state == "lit":
                     pygame.draw.circle(s, (255, 252, 236), (c, c), int(m * 0.46))
             else:
-                pts = {"notable": 4, "road": 4, "corridor": 4, "comet": 4, "choice": 6, "crossing": 6, "great": 8, "keystone": 5, "herald": 6, "legend": 8, "centre": 12}[kind]
+                pts = {"notable": 4, "road": 4, "corridor": 4, "comet": 4, "choice": 6, "crossing": 6, "great": 8, "keystone": 5, "herald": 6, "legend": 8, "centre": 12, "borrow": 3, "landing": 4, "discipline": 7, "beyond": 9}[kind]
                 pygame.draw.circle(s, (10, 14, 34), (c, c), int(m * 0.98))
                 pygame.draw.circle(s, col, (c, c), int(m * 0.98), max(2, int(m * 0.11)))
                 shape = []
@@ -432,14 +542,14 @@ class ConstellationScreen(BaseScreen):
                     rad, ang = m * (0.80 if i % 2 == 0 else 0.34 if pts < 8 else 0.5), math.pi * i / pts - math.pi / 2
                     shape.append((c + rad * math.cos(ang), c + rad * math.sin(ang)))
                 pygame.draw.polygon(s, (255, 248, 224) if state == "lit" else col, shape)
-                if kind in ("choice", "great", "crossing", "legend"):
+                if kind in ("choice", "great", "crossing", "legend", "borrow", "discipline", "beyond"):
                     pygame.draw.circle(s, col, (c, c), int(m * 0.72), max(1, int(m * 0.05)))
             self._stars_art[key] = pygame.transform.smoothscale(s, (R * 2, R * 2))
         return self._stars_art[key]
 
     def _sky(self, screen):
         have = set(C.owned(self.who))
-        key = (round(self.cx, 1), round(self.cy, 1), round(self.zoom, 4), id(self.who), len(have), tuple(sorted(C.picks(self.who).items())), C.depth())
+        key = (round(self.cx, 1), round(self.cy, 1), round(self.zoom, 4), id(self.who), len(have), tuple(sorted(C.picks(self.who).items())), C.depth(), tuple(C.plan(self.who)["stars"]) if self.planning or C.plan(self.who)["stars"] else ())
         if self._kept[0] != key:
             pic = self._night().copy()
             self._draw_sky(pic, have)
@@ -475,6 +585,10 @@ class ConstellationScreen(BaseScreen):
         im = sky_art.figure("heart", 760 * z, 0, 0.5 if deep >= 6 else 0.3)
         if im is not None:
             pic.blit(im, (ox - im.get_width() / 2, oy - im.get_height() / 2), special_flags=pygame.BLEND_RGB_ADD)
+        if z > 0.2:
+            for i in pos:
+                if st[i]["kind"] in ("discipline", "beyond"):
+                    self._label(pic, st[i]["name"], pos[i][0], pos[i][1] + 34 * z + 14, "small")
         if z > 0.14:
             f = "small" if z < 0.3 else "normal"
             for cls in sky["ring"]:
@@ -488,6 +602,16 @@ class ConstellationScreen(BaseScreen):
                 x, y = at[d["id"] + ".legend"]
                 self._label(pic, d["name"], x * z + ox, (y + 92) * z + oy, f)
         wide = z > 0.32
+        plan = set(C.plan(self.who)["stars"])
+        lands = [i for i in sky["landings"] if i in have or i in plan]
+        for a in lands:                                       # where they've stepped across the sky
+            for b in lands:
+                if a < b:
+                    pa, pb = ((at[q][0] * z + ox, at[q][1] * z + oy) for q in (a, b))
+                    n = max(8, min(400, int(math.dist(pa, pb) / 9)))
+                    for i in range(0, n, 2):
+                        q0, q1 = ((pa[0] + (pb[0] - pa[0]) * t / n, pa[1] + (pb[1] - pa[1]) * t / n) for t in (i, i + 1))
+                        pygame.draw.line(pic, (190, 200, 150) if a in have and b in have else (96, 140, 220), q0, q1, 2)
         for a, b in sky["lines"]:
             if a not in pos and b not in pos:
                 continue
@@ -498,6 +622,8 @@ class ConstellationScreen(BaseScreen):
                 if wide:
                     pygame.draw.line(pic, (120, 92, 40), pa, pb, 6)
                 pygame.draw.line(pic, (255, 224, 146), pa, pb, 2)
+            elif plan and (a in plan or b in plan) and (a in plan or a in have) and (b in plan or b in have):
+                pygame.draw.line(pic, (110, 170, 255), pa, pb, 3)
             elif comet:
                 n = 26
                 for i in range(0, n, 2):
@@ -510,7 +636,18 @@ class ConstellationScreen(BaseScreen):
         for i, (sx, sy) in pos.items():
             s = st[i]
             state = "lit" if i in have else "shut" if s["gate"] > deep else "near" if any(b in have for b in near.get(i, ())) else "dark"
+            if i in plan:
+                pygame.draw.circle(pic, (130, 184, 255), (sx, sy), max(3, int(SIZE[s["kind"]] * z ** 0.8) + 4), 2)
             px = max(2, int(round(SIZE[s["kind"]] * (z ** 0.8) * 0.98)))
+            if z < 0.05:                                       # the whole sky at once: only specks, and the big ones a bit bigger
+                k = {"lit": 1, "near": 0.9, "dark": 0.6, "shut": 0.32}[state]
+                big = s["kind"] not in SMALL
+                col = (255, 236, 180) if state == "lit" else tuple(int(c * k) for c in TINT[s["kind"]])
+                if big or state == "lit":
+                    pygame.draw.circle(pic, col, (sx, sy), 2)
+                elif 0 <= sx < W and 0 <= sy < H:
+                    pic.set_at((int(sx), int(sy)), col)
+                continue
             if z < 0.16 and s["kind"] in SMALL:
                 v = TINT[s["kind"]]
                 k = {"lit": 1, "near": 0.9, "dark": 0.55, "shut": 0.3}[state]
@@ -604,8 +741,8 @@ class ConstellationScreen(BaseScreen):
         if self._way and self._way[0]:
             ids, cost = self._way
             enough = cost <= C.left(self.who)
-            col = (150, 240, 170) if enough else (240, 150, 130)
-            have = set(C.owned(self.who)) | {C.home(self.who)}
+            col = (140, 190, 255) if self.planning else (150, 240, 170) if enough and not C.why_not(self.who, self.hover) else (240, 150, 130)
+            have = set(C.owned(self.who)) | {C.home(self.who)} | (set(C.plan(self.who)["stars"]) if self.planning else set())
             start = next((b for b in C.sky()["near"][ids[0]] if b in have), ids[0])
             pts = [self.to_screen(self._at[i]) for i in [start, *ids]]
             pygame.draw.lines(screen, col, False, pts, 3)
@@ -615,6 +752,8 @@ class ConstellationScreen(BaseScreen):
             self._found_for, q = self.find.text, self.find.text.strip().lower()
             self._found = set() if len(q) < 3 else {i for i, s in C.sky()["stars"].items()
                                                    if q in (s["name"] + " " + s["text"] + " " + " ".join(o["name"] + " " + o["text"] for o in s.get("options", ()))).lower()}
+        if len(self._found) > 1200:
+            self._found = set()
         for i in self._found:
             x, y = self.to_screen(self._at[i])
             if VIEW.left - 9 < x < VIEW.right + 9 and -9 < y < VIEW.bottom + 9:
@@ -626,29 +765,43 @@ class ConstellationScreen(BaseScreen):
 
     def _card(self, screen, sid):
         s, r, have = C.star(sid), self.renderer, sid in C.owned(self.who)
-        lines = [("Pick one" if s.get("options") and not have else s["name"] if not s.get("options") else "Your choice", GOLD, "normal")]
-        lines.append((f"{WHAT[s['kind']]}, {s['region']}" + ("" if s.get("start") else f"   {s['cost']} point{'s' if s['cost'] != 1 else ''}"), GREY, "small"))
-        w = 330
+        lines = [(s["name"], GOLD, "normal")]
+        cost = C.price(self.who, sid) if not have else s["cost"]
+        lines.append((f"{WHAT[s['kind']]}, {s['region']}" + ("" if s.get("start") else f"   {cost} point{'s' if cost != 1 else ''}"), GREY, "small"))
+        w = 330 if not s.get("options") else 400
         if s.get("options"):
-            on = C.picks(self.who).get(sid, 0) if have else None
+            on = C.picks(self.who).get(sid, 0) if have else C.plan(self.who)["picks"].get(sid, 0) if sid in C.plan(self.who)["stars"] else None
+            two = C.seconds(self.who).get(sid) if have else None
+            if s["kind"] == "borrow":
+                mine = C.slug(s["lender"]) == C.slug(self.who.char_class)
+                lines += [(x, WHITE, "small") for x in r.wrap_text("Pick one of your own abilities to improve." if mine else f"Pick one of the {s['lender']}'s abilities to use as your own.", w - 24, size="small")]
             for i, o in enumerate(s["options"]):
-                lines.append((o["name"] + ("   (yours)" if i == on else ""), GREEN if i == on else BLUE, "normal"))
-                lines += [(x, WHITE, "small") for x in r.wrap_text(o["text"], w - 24, size="small")]
+                got = i in (on, two) and on is not None
+                lines.append((o["name"] + (("   (yours)" if have else "   (planned)") if got else ""), GREEN if got else BLUE, "normal"))
+                if s["kind"] != "borrow" or got:
+                    lines += [(x, col, "small") for text, col in self._said(sid, o) for x in r.wrap_text(text, w - 24, size="small")]
         else:
-            lines += [(x, WHITE, "normal") for x in r.wrap_text(s["text"], w - 24, size="normal")]
+            for text, col in self._said(sid, s):
+                lines += [(x, col, "normal") for x in r.wrap_text(text, w - 24, size="normal")]
         no = None if have else C.why_not(self.who, sid)
         if have:
-            lines.append(("Right click to give it back." if not s.get("options") else "Click to change your mind. Right click to give it back.", GREY, "small"))
+            lines.append(("Right click to give it back." if not s.get("options") else "Click to switch. Right click to give it back.", GREY, "small"))
         elif s.get("start"):
             pass
+        elif sid in C.plan(self.who)["stars"]:
+            lines.append(("In your plan." + (" Right click to take it out." if self.planning else ""), (140, 190, 255), "small"))
+        elif self.planning and self._way and self._way[0] is not None:
+            lines.append((f"Adds {self._way[1]} point{'s' if self._way[1] != 1 else ''} to your plan.", (140, 190, 255), "small"))
         elif no:
-            lines.append((no, RED, "small"))
+            lines += [(x, RED, "small") for x in r.wrap_text(no, w - 24, size="small")]
+            if self._way and self._way[0]:
+                lines.append((f"It'll cost {self._way[1]} points to get here from your stars.", GREY, "small"))
         elif self._way and self._way[0]:
             n, cost = len(self._way[0]), self._way[1]
             left = C.left(self.who)
-            lines.append((f"{cost} point{'s' if cost != 1 else ''}" + (f" with the {n - 1} on the way." if n > 1 else ".") + f" You've {left}.", GREEN if cost <= left else RED, "small"))
+            lines.append((f"Costs {cost} point{'s' if cost != 1 else ''}" + (f", counting the {f'{n - 1} stars that lead' if n > 2 else 'star that leads'} to it." if n > 1 else ".") + f" You have {left}.", GREEN if cost <= left else RED, "small"))
         else:
-            lines.append(("There's no way here yet from what you've lit.", RED, "small"))
+            lines.append(("None of your stars lead here yet.", RED, "small"))
         h = 20 + sum(22 if z != "small" else 18 for _t, _c, z in lines)
         x, y = pygame.mouse.get_pos()
         box = pygame.Rect(x + 22, y + 14, w, h)
@@ -700,19 +853,35 @@ class ConstellationScreen(BaseScreen):
             on = g <= deep
             pygame.draw.circle(screen, GREEN if on else (70, 84, 130), (25, y + 8), 5, 0 if on else 1)
             r.draw_text(screen, short, (38, y), size="small", color=WHITE if on else GREY)
-            r.draw_text(screen, "open" if on else {1: "a heroic", 2: "a mythic", 3: "a raid", 4: "Fallen Bluffs", 5: "not yet", 6: "not yet"}[g], (150, y), size="small", color=GREEN if on else (104, 118, 156))
+            r.draw_text(screen, "open" if on else {1: "a heroic", 2: "a mythic", 3: "a raid", 4: "Fallen Bluffs"}.get(g, "not yet"), (150, y), size="small", color=GREEN if on else (104, 118, 156))
             y += 19
         y += 8
         got = C.cleared_points()
-        if got and C.is_open(who):
+        pl = C.plan(who)
+        if self.planning or pl["stars"]:
+            need = C.plan_cost(who)
+            r.draw_text(screen, "Your plan", (18, y), color=(140, 190, 255))
+            y += 22
+            r.draw_text(screen, f"{len(pl['stars'])} star{'s' if len(pl['stars']) != 1 else ''}, {need} points", (18, y), size="small", color=WHITE)
+            y += 17
+            more = max(0, need - (total - used))
+            r.draw_text(screen, "You can afford all of it." if not more else f"About {math.ceil(more / C.POINTS_A_PRESTIGE)} more prestige{'s' if more > C.POINTS_A_PRESTIGE else ''} to go", (18, y), size="small", color=GREEN if not more else GREY)
+            y += 20
+            for k, (what, label) in enumerate((("follow", "Light It"), ("unplan", "Clear It"))):
+                c = pygame.Rect(14 + k * 122, y, 118, 28)
+                r.draw_button(screen, c, label)
+                self._buttons.append((c, what))
+            y += 36
+        elif got and C.is_open(who):
             r.draw_text(screen, "From what you've cleared", (18, y), color=GOLD)
             y += 23
-            for what, n in got[:5 if self.teacher else 7]:
+            for what, n in got[:max(0, (SCREEN_HEIGHT - 232 - (46 if self.teacher else 0) - y) // 17)]:
                 r.draw_text(screen, r.truncate(what, 190, size="small"), (18, y), size="small", color=GREY)
                 r.draw_text(screen, f"+{n}", (222, y), size="small", color=GREEN)
                 y += 17
-        by = SCREEN_HEIGHT - 212
-        rows = [[("home", "My Stars"), ("whole", "Whole Sky")], [("spend", "Spend for Me"), ("reset", "Start Over")]]
+        by = SCREEN_HEIGHT - 224
+        rows = [[("home", "My Stars"), ("whole", "Whole Sky")], [("plan", "Planning" if self.planning else "Plan a Build"), ("spend", "Spend for Me"), ("reset", "Start Over")]]
+        rows = [rows[0], rows[1][:2], rows[1][2:]]
         for row in rows:
             for k, (what, label) in enumerate(row):
                 c = pygame.Rect(14 + k * 122, by, 118, 34)

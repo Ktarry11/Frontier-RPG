@@ -138,6 +138,8 @@ class SkillsScreen(BaseScreen):
              see spellbook_tree_map.PHYSICAL_TREE_OVERRIDES' comment).
         Returns a tree_id string, or "core".
         """
+        if getattr(ability, "borrowed_from", None):               # lent by another class (world/constellation.py)
+            return "borrowed"
         if getattr(ability, "requires_talent", False):
             tree_id = unlock_map.get(ability.ability_id)
             if tree_id:
@@ -222,7 +224,7 @@ class SkillsScreen(BaseScreen):
             if tab_key not in groups:
                 groups[tab_key] = []
                 tree = player.talent_trees.get(tab_key)
-                label = tree.spec_label if tree else tab_key
+                label = tree.spec_label if tree else {"borrowed": "Borrowed"}.get(tab_key, tab_key)
                 # Trim the redundant class-name prefix real spec_name
                 # values carry ("Mage Fire" -> "Fire") since the tab bar
                 # already lives inside this specific character's
