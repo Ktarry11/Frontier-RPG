@@ -8703,114 +8703,6 @@
       "won": "There's one left. It's a very small crab, and it isn't fighting. It's got something in its claw, and it puts it down on the step, and it goes and sits next to it.",
       "objective": "bkw_the_step"
     },
-    "cb_wa_point_raid": {
-      "zone": "West Azshara",
-      "at": [
-        31,
-        154
-      ],
-      "radius": 3,
-      "level": 58,
-      "scales": false,
-      "waves": [
-        [
-          "Haldarr Rogue",
-          "Haldarr Trickster",
-          "Haldarr Rogue"
-        ],
-        [
-          "Haldarr Felsworn",
-          "Haldarr Felsworn",
-          "Haldarr Trickster"
-        ],
-        [
-          "Forlorn Doomguard",
-          "Haldarr Felsworn",
-          "Haldarr Rogue"
-        ]
-      ],
-      "intro": "The lumber stacks at Talrendis Point loom in the dark, and the first satyrs come over them laughing. More are coming up the beach behind them.",
-      "between": [
-        "The rogues fall back and the felsworn come forward, brands glowing, chanting to something on the Forlorn Ridge.",
-        "A doomguard steps out of a burst of green fire, bought and paid for, and the last of the felsworn rally to it."
-      ],
-      "won": "The beach is quiet, the lumber is still stacked and the satyrs that ran are running a long way. Talrendis Point holds.",
-      "objective": "cb_wa_point_raid",
-      "where": "the lumber stacks at Talrendis Point",
-      "callboard": true
-    },
-    "cb_dw_ravine_raid": {
-      "zone": "Deadwind West",
-      "at": [
-        56,
-        37
-      ],
-      "radius": 3,
-      "level": 58,
-      "scales": false,
-      "waves": [
-        [
-          "Grosh'gok Brute",
-          "Grosh'gok Two-Face",
-          "Grosh'gok Brute"
-        ],
-        [
-          "Grosh'gok Sore-Shaman",
-          "Chained Mauler",
-          "Grosh'gok Two-Face"
-        ],
-        [
-          "Chained Mauler",
-          "Grosh'gok Brute",
-          "Grosh'gok Sore-Shaman"
-        ]
-      ],
-      "intro": "The ravine narrows to a gap you could hold with a handful of people, and the first Grosh'gok come round the bend roaring.",
-      "between": [
-        "The brutes fall back, and the shamans come up behind the chained maulers, dragging them on their chains.",
-        "One last push comes round the bend, maulers off their chains and the shamans howling behind them."
-      ],
-      "won": "The ravine's full of quiet, and what's left of the raid is running back to the compound. The Crossing's safe for another night.",
-      "objective": "cb_dw_ravine_raid",
-      "where": "the mouth of Deadwind Ravine",
-      "callboard": true
-    },
-    "cb_de_rupture_fence": {
-      "zone": "Deadwind East",
-      "at": [
-        151,
-        95
-      ],
-      "radius": 3,
-      "level": 59,
-      "scales": false,
-      "waves": [
-        [
-          "Bloated Walker",
-          "Bloated Walker",
-          "Gorge Slagcrawler"
-        ],
-        [
-          "Fused Mass",
-          "Bloated Walker",
-          "Gorge Slagcrawler"
-        ],
-        [
-          "Many-Armed Thing",
-          "Fused Mass",
-          "Bloated Walker"
-        ]
-      ],
-      "intro": "The sample team kneels at the fence with their jars, and the first bloated walkers lurch out of the glow toward them.",
-      "between": [
-        "The walkers go down, and the fused masses roll out of the glow after them, slow and heavy.",
-        "The ground shakes, and a many-armed thing hauls itself up out of the glow, the last of them at its back."
-      ],
-      "won": "The team seals its last jar and stands up. Nothing else comes out of the glow. They walk back to the Watch with every sample and every hand.",
-      "objective": "cb_de_rupture_fence",
-      "where": "the fence at the Rupture",
-      "callboard": true
-    },
     "un_always_a_dog": {
       "zone": "The Undelivered",
       "at": [
@@ -9119,6 +9011,184 @@
         "health": 2.2,
         "damage": 1.6
       }
+    },
+    "oll_bring_them_all": {
+      "zone": "The Salt Mirror",
+      "at": [
+        134,
+        136
+      ],
+      "radius": 6,
+      "level": 36,
+      "waves": [
+        [
+          "Reflection, Loose",
+          "Reflection, Loose",
+          "Reflection, Loose"
+        ],
+        [
+          "Salt Crust, Walking",
+          "Salt Crust, Walking",
+          "Reflection, Loose"
+        ],
+        [
+          "Reflection, Loose",
+          "Reflection, Loose",
+          "Reflection, Loose",
+          "Salt Crust, Walking"
+        ]
+      ],
+      "where": "the edge of the Standing Water, west of Saltholm",
+      "intro": "They've all come out. There are three hundred of them, and they're standing in their bare feet in an inch of water, in a line as long as the town. Nobody's said very much. Dr. Villca's got a card with some words on it, and she's put it back in her pocket. Under all those feet, there are three hundred different skies, and something's coming up through one of them to see who it is.",
+      "between": [
+        "\"That's the harbor,\" somebody's saying, behind you. \"That's the harbor light. Papa, you can see the harbor light.\" There isn't a papa there, and nobody says so.",
+        "Old Mokra's gone along the line with a pile of blankets. She doesn't look down. She puts one around everybody who's stopped moving, and she does up the pin for them."
+      ],
+      "won": "It's so quiet that you can hear the water dry.\n\nOne by one they're finding the thing that they came for. Somebody's laughing at theirs. The captain's standing at the end of the row with his shoes in his hand, and there are fifty-one people standing with him, and he's not counting them.\n\nThen June looks at her watch. \"It's ten o'clock,\" she says, and she waves.",
+      "objective": "oll_bring_them_all"
+    },
+    "oll_down_off_the_hill": {
+      "zone": "The Red Lagoon",
+      "at": [
+        60,
+        142
+      ],
+      "radius": 6,
+      "level": 36,
+      "waves": [
+        [
+          "Andean Fox",
+          "Andean Fox",
+          "Andean Fox"
+        ],
+        [
+          "Devil in the Dust",
+          "Andean Fox",
+          "Andean Fox"
+        ],
+        [
+          "Andean Fox",
+          "Andean Fox",
+          "Devil in the Dust",
+          "Devil in the Dust"
+        ]
+      ],
+      "where": "the herd on the Bofedal",
+      "intro": "They come down off the hill in a line, with the bells going, and Reina's in front with her nose in the air. \"Stand in the wet,\" says Justa. \"They don't like to get their feet wet.\" She means the foxes. There are a good many eyes up there in the grass.",
+      "between": [
+        "\"That's nine, and that's ten!\" Justa's got a stone in a sling, and she's going round and round with it. \"I'm not counting the ones that bite!\"",
+        "Reina's stopped dead. She's put herself between the little ones and the hill, and she's laid back her ears, and she spits. It goes a remarkably long way."
+      ],
+      "won": "The last of the bells comes in past you. Justa's touching every one of them on the neck as they go by, and she's saying their names, and she gets to the end of it and there's nobody left over.\n\nReina comes and stands next to you. She doesn't spit. It's a great honor.",
+      "objective": "oll_down_off_the_hill"
+    },
+    "cb_wa_point_raid": {
+      "zone": "West Azshara",
+      "at": [
+        31,
+        154
+      ],
+      "radius": 3,
+      "level": 58,
+      "scales": false,
+      "waves": [
+        [
+          "Haldarr Rogue",
+          "Haldarr Trickster",
+          "Haldarr Rogue"
+        ],
+        [
+          "Haldarr Felsworn",
+          "Haldarr Felsworn",
+          "Haldarr Trickster"
+        ],
+        [
+          "Forlorn Doomguard",
+          "Haldarr Felsworn",
+          "Haldarr Rogue"
+        ]
+      ],
+      "intro": "The lumber stacks at Talrendis Point loom in the dark, and the first satyrs come over them laughing. More are coming up the beach behind them.",
+      "between": [
+        "The rogues fall back and the felsworn come forward, brands glowing, chanting to something on the Forlorn Ridge.",
+        "A doomguard steps out of a burst of green fire, bought and paid for, and the last of the felsworn rally to it."
+      ],
+      "won": "The beach is quiet, the lumber is still stacked and the satyrs that ran are running a long way. Talrendis Point holds.",
+      "objective": "cb_wa_point_raid",
+      "where": "the lumber stacks at Talrendis Point",
+      "callboard": true
+    },
+    "cb_dw_ravine_raid": {
+      "zone": "Deadwind West",
+      "at": [
+        56,
+        37
+      ],
+      "radius": 3,
+      "level": 58,
+      "scales": false,
+      "waves": [
+        [
+          "Grosh'gok Brute",
+          "Grosh'gok Two-Face",
+          "Grosh'gok Brute"
+        ],
+        [
+          "Grosh'gok Sore-Shaman",
+          "Chained Mauler",
+          "Grosh'gok Two-Face"
+        ],
+        [
+          "Chained Mauler",
+          "Grosh'gok Brute",
+          "Grosh'gok Sore-Shaman"
+        ]
+      ],
+      "intro": "The ravine narrows to a gap you could hold with a handful of people, and the first Grosh'gok come round the bend roaring.",
+      "between": [
+        "The brutes fall back, and the shamans come up behind the chained maulers, dragging them on their chains.",
+        "One last push comes round the bend, maulers off their chains and the shamans howling behind them."
+      ],
+      "won": "The ravine's full of quiet, and what's left of the raid is running back to the compound. The Crossing's safe for another night.",
+      "objective": "cb_dw_ravine_raid",
+      "where": "the mouth of Deadwind Ravine",
+      "callboard": true
+    },
+    "cb_de_rupture_fence": {
+      "zone": "Deadwind East",
+      "at": [
+        151,
+        95
+      ],
+      "radius": 3,
+      "level": 59,
+      "scales": false,
+      "waves": [
+        [
+          "Bloated Walker",
+          "Bloated Walker",
+          "Gorge Slagcrawler"
+        ],
+        [
+          "Fused Mass",
+          "Bloated Walker",
+          "Gorge Slagcrawler"
+        ],
+        [
+          "Many-Armed Thing",
+          "Fused Mass",
+          "Bloated Walker"
+        ]
+      ],
+      "intro": "The sample team kneels at the fence with their jars, and the first bloated walkers lurch out of the glow toward them.",
+      "between": [
+        "The walkers go down, and the fused masses roll out of the glow after them, slow and heavy.",
+        "The ground shakes, and a many-armed thing hauls itself up out of the glow, the last of them at its back."
+      ],
+      "won": "The team seals its last jar and stands up. Nothing else comes out of the glow. They walk back to the Watch with every sample and every hand.",
+      "objective": "cb_de_rupture_fence",
+      "where": "the fence at the Rupture",
+      "callboard": true
     }
   }
 }

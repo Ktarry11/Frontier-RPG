@@ -1,0 +1,947 @@
+{
+  "_notes": "The Salt Mirror's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/old_light_data.py.",
+  "The Ram's Head of Tunupa": [
+    {
+      "name": "Slab of the Old Shoreline",
+      "slot": "off_hand",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 15
+      },
+      "armor_value": 387,
+      "block_value": 45,
+      "stat_template": "str_physical",
+      "item_id": "oll_slab_of_the_old_shoreline",
+      "secondary_stats": {
+        "defense_rating": 8
+      }
+    },
+    {
+      "name": "Salt-Rimed Pauldrons",
+      "slot": "shoulder",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "strength": 11,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "defense_rating": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 253,
+      "stat_template": "str_physical",
+      "item_id": "oll_salt_rimed_pauldrons"
+    },
+    {
+      "name": "Tunupa's Tear",
+      "slot": "neck",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 18,
+        "mp5": 1
+      },
+      "stat_template": "spi_healer",
+      "item_id": "oll_tunupas_tear"
+    },
+    {
+      "name": "Forty-Thousand-Summer Boots",
+      "slot": "feet",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "agility": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "attack_power": 12
+      },
+      "armor_type": "mail",
+      "armor_value": 138,
+      "stat_template": "agi_physical",
+      "item_id": "oll_forty_thousand_summer_boots"
+    }
+  ],
+  "Your Own Good Self": [
+    {
+      "name": "Gloves on the Other Hand",
+      "slot": "hands",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "strength": 10,
+        "agility": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 86,
+      "stat_template": "agi_physical",
+      "item_id": "oll_gloves_on_the_other_hand"
+    },
+    {
+      "name": "Mirrored Edge",
+      "slot": "main_hand",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "agility": 13,
+        "stamina": 13
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 69,
+      "weapon_damage_max": 94,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "oll_mirrored_edge"
+    },
+    {
+      "name": "Hood With Your Face In",
+      "slot": "head",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "intellect": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "spell_power": 11
+      },
+      "armor_type": "cloth",
+      "armor_value": 52,
+      "stat_template": "int_caster",
+      "item_id": "oll_hood_with_your_face_in"
+    },
+    {
+      "name": "Ripple in a Ring",
+      "slot": "ring",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "intellect": 6,
+        "spirit": 6
+      },
+      "secondary_stats": {
+        "healing_power": 15
+      },
+      "stat_template": "spi_healer",
+      "item_id": "oll_ripple_in_a_ring"
+    }
+  ],
+  "The Grey Cat of the Puna": [
+    {
+      "name": "Grey Cat's Ruff",
+      "slot": "back",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "spirit": 4,
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "healing_power": 19
+      },
+      "armor_type": "cloth",
+      "armor_value": 40,
+      "stat_template": "spi_healer",
+      "item_id": "oll_grey_cats_ruff",
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Rock-Watcher's Leggings",
+      "slot": "legs",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "strength": 16,
+        "agility": 16
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 131,
+      "stat_template": "agi_physical",
+      "item_id": "oll_rock_watchers_leggings"
+    },
+    {
+      "name": "Uphill Claw",
+      "slot": "main_hand",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "agility": 11,
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "attack_power": 14
+      },
+      "weapon_damage_min": 72,
+      "weapon_damage_max": 98,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "oll_uphill_claw"
+    },
+    {
+      "name": "Herder's Lost Bell",
+      "slot": "neck",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "defense_rating": 7,
+        "dodge_rating": 5
+      },
+      "stat_template": "str_physical",
+      "item_id": "oll_herders_lost_bell"
+    }
+  ],
+  "The Voice Between the Stations": [
+    {
+      "name": "Headphones, Still Warm",
+      "slot": "head",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "spell_power": 20,
+        "crit_chance_spell": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 55,
+      "stat_template": "int_caster",
+      "item_id": "oll_headphones,_still_warm"
+    },
+    {
+      "name": "Aerial With a Bend in It",
+      "slot": "ranged",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "spell_power": 9
+      },
+      "weapon_damage_min": 61,
+      "weapon_damage_max": 83,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "oll_aerial_with_a_bend_in_it"
+    },
+    {
+      "name": "Static-Shock Mitts",
+      "slot": "hands",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "agility": 6,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "attack_power": 18
+      },
+      "armor_type": "mail",
+      "armor_value": 145,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "oll_static_shock_mitts",
+      "identity": "hunter",
+      "spread_role": "phys"
+    },
+    {
+      "name": "Half of a Weather Report",
+      "slot": "off_hand",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 37,
+        "mp5": 3
+      },
+      "stat_template": "spi_healer",
+      "item_id": "oll_half_of_a_weather_report"
+    }
+  ],
+  "Cutter-Boss Rusk": [
+    {
+      "name": "Rusk's Third Crowbar",
+      "slot": "main_hand",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "spirit": 7,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "healing_power": 22
+      },
+      "weapon_damage_min": 69,
+      "weapon_damage_max": 94,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "oll_rusks_third_crowbar",
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Pit-Prop Shield",
+      "slot": "off_hand",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 13
+      },
+      "armor_value": 387,
+      "block_value": 45,
+      "stat_template": "str_physical",
+      "item_id": "oll_pit_prop_shield",
+      "secondary_stats": {
+        "dodge_rating": 8
+      }
+    },
+    {
+      "name": "Cutter's Knee-Pads",
+      "slot": "legs",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "strength": 13,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "defense_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 299,
+      "stat_template": "str_physical",
+      "item_id": "oll_cutters_knee_pads"
+    },
+    {
+      "name": "Saw-Pit Jerkin",
+      "slot": "chest",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "strength": 15,
+        "agility": 15
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 124,
+      "stat_template": "agi_physical",
+      "item_id": "oll_saw_pit_jerkin"
+    }
+  ],
+  "The Salt That Healed": [
+    {
+      "name": "Scab of the White Floor",
+      "slot": "chest",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "defense_rating": 11,
+        "dodge_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 307,
+      "stat_template": "str_physical",
+      "item_id": "oll_scab_of_the_white_floor"
+    },
+    {
+      "name": "Crust-Fingered Gloves",
+      "slot": "hands",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 21,
+        "mp5": 2
+      },
+      "armor_type": "cloth",
+      "armor_value": 44,
+      "stat_template": "spi_healer",
+      "item_id": "oll_crust_fingered_gloves"
+    },
+    {
+      "name": "Overnight Bracers",
+      "slot": "wrist",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "intellect": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 141,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "oll_overnight_bracers"
+    },
+    {
+      "name": "Seam That Won't Show",
+      "slot": "ring",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "strength": 7,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "defense_rating": 5
+      },
+      "stat_template": "str_physical",
+      "item_id": "oll_seam_that_wont_show"
+    }
+  ],
+  "First Officer Whitlock": [
+    {
+      "name": "Whitlock's Checklist",
+      "slot": "off_hand",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {
+        "healing_power": 19
+      },
+      "stat_template": "spi_healer",
+      "item_id": "oll_whitlocks_checklist"
+    },
+    {
+      "name": "Four-Stripe Mantle",
+      "slot": "shoulder",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "intellect": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "spell_power": 12
+      },
+      "armor_type": "cloth",
+      "armor_value": 54,
+      "stat_template": "int_caster",
+      "item_id": "oll_four_stripe_mantle"
+    },
+    {
+      "name": "Sensible Shoes for a Crash",
+      "slot": "feet",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 21,
+        "mp5": 2
+      },
+      "armor_type": "cloth",
+      "armor_value": 44,
+      "stat_template": "spi_healer",
+      "item_id": "oll_sensible_shoes_for_a_crash"
+    },
+    {
+      "name": "Second Set of Controls",
+      "slot": "main_hand",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 14,
+        "agility": 14
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 71,
+      "weapon_damage_max": 96,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "oll_second_set_of_controls"
+    }
+  ],
+  "What Looks Up": [
+    {
+      "name": "Hand Pressed to the Other Side",
+      "slot": "hands",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "spell_power": 16,
+        "crit_chance_spell": 4
+      },
+      "armor_type": "cloth",
+      "armor_value": 44,
+      "stat_template": "int_caster",
+      "item_id": "oll_hand_pressed_to_the_other_side"
+    },
+    {
+      "name": "Upside-Down Cloak",
+      "slot": "back",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "agility": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "attack_power": 11
+      },
+      "armor_type": "cloth",
+      "armor_value": 39,
+      "stat_template": "agi_physical",
+      "item_id": "oll_upside_down_cloak"
+    },
+    {
+      "name": "Stillwater Staff",
+      "slot": "two_hand",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "weapon_type": "staff",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 55,
+        "mp5": 5
+      },
+      "weapon_damage_min": 39,
+      "weapon_damage_max": 53,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "oll_stillwater_staff"
+    },
+    {
+      "name": "Belt That Buckles Backward",
+      "slot": "waist",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "strength": 8,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 212,
+      "stat_template": "str_physical",
+      "item_id": "oll_belt_that_buckles_backward"
+    }
+  ],
+  "The Moon You Had": [
+    {
+      "name": "Moonlight Off a Kitchen Floor",
+      "slot": "chest",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "intellect": 9,
+        "spirit": 9
+      },
+      "secondary_stats": {
+        "healing_power": 25
+      },
+      "armor_type": "cloth",
+      "armor_value": 65,
+      "stat_template": "spi_healer",
+      "item_id": "oll_moonlight_off_a_kitchen_floor"
+    },
+    {
+      "name": "Tide-Puller's Ring",
+      "slot": "ring",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "spell_power": 9
+      },
+      "stat_template": "int_caster",
+      "item_id": "oll_tide_pullers_ring"
+    },
+    {
+      "name": "Crescent Hatchet",
+      "slot": "main_hand",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "agility": 9,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "attack_power": 16
+      },
+      "weapon_damage_min": 72,
+      "weapon_damage_max": 98,
+      "attack_speed": 2.6,
+      "stat_template": "agi_physical",
+      "item_id": "oll_crescent_hatchet"
+    },
+    {
+      "name": "Hauberk of the Near Side",
+      "slot": "chest",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "intellect": 9,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "spell_power": 21,
+        "crit_chance_spell": 6
+      },
+      "armor_type": "mail",
+      "armor_value": 210,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "oll_hauberk_of_the_near_side"
+    }
+  ],
+  "Captain Lowell Pruitt": [
+    {
+      "name": "Captain's Shirt, Sleeves Rolled",
+      "slot": "chest",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "agility": 16,
+        "stamina": 16
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 131,
+      "stat_template": "agi_physical",
+      "item_id": "oll_captains_shirt,_sleeves_rolled"
+    },
+    {
+      "name": "Flashlight He Held for Them",
+      "slot": "ranged",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "spell_power": 15,
+        "crit_chance_spell": 4
+      },
+      "weapon_damage_min": 61,
+      "weapon_damage_max": 83,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "oll_flashlight_he_held_for_them"
+    },
+    {
+      "name": "Hundred and Twelve",
+      "slot": "neck",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "defense_rating": 10
+      },
+      "stat_template": "str_physical",
+      "item_id": "oll_hundred_and_twelve"
+    },
+    {
+      "name": "Fire Axe From Behind the Seat",
+      "slot": "two_hand",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 23,
+        "stamina": 31
+      },
+      "secondary_stats": {
+        "defense_rating": 18
+      },
+      "weapon_damage_min": 98,
+      "weapon_damage_max": 133,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "oll_fire_axe_from_behind_the_seat"
+    }
+  ],
+  "The Last Night of It": [
+    {
+      "name": "Porch Lamp, Going Out",
+      "slot": "ranged",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "weapon_type": "wand",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 19,
+        "mp5": 1
+      },
+      "weapon_damage_min": 61,
+      "weapon_damage_max": 83,
+      "attack_speed": 1.9,
+      "stat_template": "spi_healer",
+      "item_id": "oll_porch_lamp,_going_out"
+    },
+    {
+      "name": "Cowl of the Shut Door",
+      "slot": "head",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "intellect": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "spell_power": 12
+      },
+      "armor_type": "cloth",
+      "armor_value": 55,
+      "stat_template": "int_caster",
+      "item_id": "oll_cowl_of_the_shut_door"
+    },
+    {
+      "name": "Leggings of the Long Look",
+      "slot": "legs",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "agility": 11,
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "attack_power": 19
+      },
+      "armor_type": "mail",
+      "armor_value": 210,
+      "stat_template": "agi_physical",
+      "item_id": "oll_leggings_of_the_long_look"
+    },
+    {
+      "name": "Dark Between Two Stars",
+      "slot": "main_hand",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 14,
+        "agility": 14
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 72,
+      "weapon_damage_max": 98,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "oll_dark_between_two_stars"
+    }
+  ],
+  "The Reef, Remembering": [
+    {
+      "name": "Coral-Knuckled Mace",
+      "slot": "main_hand",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "intellect": 13,
+        "stamina": 13
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 69,
+      "weapon_damage_max": 94,
+      "attack_speed": 2.6,
+      "stat_template": "str_int_hybrid",
+      "item_id": "oll_coral_knuckled_mace"
+    },
+    {
+      "name": "Fan-Coral Mantle",
+      "slot": "shoulder",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "spell_power": 19,
+        "crit_chance_spell": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 52,
+      "stat_template": "int_caster",
+      "item_id": "oll_fan_coral_mantle"
+    },
+    {
+      "name": "Clam-Shell Bulwark",
+      "slot": "off_hand",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 17
+      },
+      "armor_value": 387,
+      "block_value": 45,
+      "stat_template": "str_physical",
+      "item_id": "oll_clam_shell_bulwark"
+    },
+    {
+      "name": "Wading Leggings of the Dry Sea",
+      "slot": "legs",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "agility": 15,
+        "stamina": 15
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 124,
+      "stat_template": "agi_physical",
+      "item_id": "oll_wading_leggings_of_the_dry_sea"
+    }
+  ],
+  "The One That Goes at Dawn": [
+    {
+      "name": "Dawn-Scalded Helm",
+      "slot": "head",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "defense_rating": 10,
+        "dodge_rating": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 266,
+      "stat_template": "str_physical",
+      "item_id": "oll_dawn_scalded_helm"
+    },
+    {
+      "name": "Kettle-Bottom Girdle",
+      "slot": "waist",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {
+        "healing_power": 17
+      },
+      "armor_type": "cloth",
+      "armor_value": 45,
+      "stat_template": "spi_healer",
+      "item_id": "oll_kettle_bottom_girdle"
+    },
+    {
+      "name": "Sulfur-Yellow Spear",
+      "slot": "two_hand",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 21,
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "attack_power": 38
+      },
+      "weapon_damage_min": 98,
+      "weapon_damage_max": 133,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "oll_sulfur_yellow_spear"
+    },
+    {
+      "name": "Steam-Pressed Robe",
+      "slot": "chest",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "intellect": 14,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "spell_power": 14
+      },
+      "armor_type": "cloth",
+      "armor_value": 65,
+      "stat_template": "int_caster",
+      "item_id": "oll_steam_pressed_robe"
+    }
+  ]
+}

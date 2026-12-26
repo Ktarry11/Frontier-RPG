@@ -243512,6 +243512,1278 @@
         "mana_cost": 0,
         "school": "nature"
       }
+    ],
+    "salt_crust,_walking": [
+      {
+        "name": "Flat Hand",
+        "kind": "damage",
+        "amount": 156,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Six-Sided",
+        "kind": "damage",
+        "amount": 126,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Dries You Out",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -16
+        }
+      }
+    ],
+    "blue_tailed_skink": [
+      {
+        "name": "Quick Bite",
+        "kind": "damage",
+        "amount": 150,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Drops Its Tail",
+        "kind": "damage",
+        "amount": 129,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Licks the Salt Off You",
+        "kind": "dot",
+        "amount": 40,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "rim_condor": [
+      {
+        "name": "Hooked Beak",
+        "kind": "damage",
+        "amount": 154,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Folds Its Wings",
+        "kind": "damage",
+        "amount": 132,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Ten Feet of Shadow",
+        "kind": "dot",
+        "amount": 41,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "reflection,_loose": [
+      {
+        "name": "Cold Hand, Same as Yours",
+        "kind": "damage",
+        "amount": 154,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "A Step Behind You",
+        "kind": "damage",
+        "amount": 129,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Ripples",
+        "kind": "dot",
+        "amount": 41,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "salt_cutter": [
+      {
+        "name": "Long Saw",
+        "kind": "damage",
+        "amount": 154,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Pry Bar",
+        "kind": "damage",
+        "amount": 132,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Salt in the Cut",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "hill_scorpion": [
+      {
+        "name": "Pincers",
+        "kind": "damage",
+        "amount": 150,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Tail Over the Top",
+        "kind": "damage",
+        "amount": 129,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Under the Stone",
+        "kind": "dot",
+        "amount": 40,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "the_rams_head_of_tunupa": [
+      {
+        "name": "Shoulder of the Mountain",
+        "kind": "damage",
+        "amount": 275,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Forty Thousand Summers",
+        "kind": "damage",
+        "amount": 220,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Cracks From Side to Side",
+        "kind": "damage",
+        "amount": 233,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Shoulder of the Mountain, Again",
+        "kind": "damage",
+        "amount": 467,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Sheds a Slab",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 41
+        }
+      }
+    ],
+    "your_own_good_self": [
+      {
+        "name": "Does What You Did",
+        "kind": "damage",
+        "amount": 275,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Does It Better",
+        "kind": "damage",
+        "amount": 220,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Looks Tired",
+        "kind": "damage",
+        "amount": 233,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Does What You Did, Again",
+        "kind": "damage",
+        "amount": 467,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Won't Let You Go First",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 4,
+        "self_only": true,
+        "stat_mods": {},
+        "absorb": 330,
+        "authored_mechanic": "shield"
+      }
+    ],
+    "jamess_flamingo": [
+      {
+        "name": "Bent Beak",
+        "kind": "damage",
+        "amount": 158,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "All Turn at Once",
+        "kind": "damage",
+        "amount": 135,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Wings Out",
+        "kind": "dot",
+        "amount": 42,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "andean_fox": [
+      {
+        "name": "Nips and Runs",
+        "kind": "damage",
+        "amount": 158,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Egg on Its Chin",
+        "kind": "damage",
+        "amount": 135,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Round the Back",
+        "kind": "dot",
+        "amount": 42,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "borax_hulk": [
+      {
+        "name": "White Fist",
+        "kind": "damage",
+        "amount": 164,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Crumbles on You",
+        "kind": "damage",
+        "amount": 132,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Burns in a Graze",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -16
+        }
+      }
+    ],
+    "devil_in_the_dust": [
+      {
+        "name": "Red Grit",
+        "kind": "damage",
+        "amount": 162,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Round and Round",
+        "kind": "damage",
+        "amount": 136,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Takes Your Hat",
+        "kind": "dot",
+        "amount": 43,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "copper_thief": [
+      {
+        "name": "Bolt Cutters",
+        "kind": "damage",
+        "amount": 162,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Coil of Wire",
+        "kind": "damage",
+        "amount": 139,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Off Into the Dark",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "scalding_spray": [
+      {
+        "name": "Boiling",
+        "kind": "damage",
+        "amount": 162,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Sulfur",
+        "kind": "damage",
+        "amount": 136,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "fire",
+        "is_aoe": true
+      },
+      {
+        "name": "Where You Were Standing",
+        "kind": "dot",
+        "amount": 43,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "the_grey_cat_of_the_puna": [
+      {
+        "name": "You Didn't Hear It",
+        "kind": "damage",
+        "amount": 289,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "By the Neck",
+        "kind": "damage",
+        "amount": 231,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Drags It Uphill",
+        "kind": "damage",
+        "amount": 245,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "You Didn't Hear It, Again",
+        "kind": "damage",
+        "amount": 491,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Watches You From the Rocks",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 43
+        }
+      }
+    ],
+    "the_voice_between_the_stations": [
+      {
+        "name": "Hiss",
+        "kind": "damage",
+        "amount": 289,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Half a Word",
+        "kind": "damage",
+        "amount": 231,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Turns Itself Up",
+        "kind": "damage",
+        "amount": 245,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Hiss, Again",
+        "kind": "damage",
+        "amount": 491,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Loses the Signal",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 43
+        }
+      }
+    ],
+    "passenger,_row_thirty": [
+      {
+        "name": "Safety Card",
+        "kind": "damage",
+        "amount": 158,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Elbows",
+        "kind": "damage",
+        "amount": 135,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Has to Get Home",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "cabin_crew": [
+      {
+        "name": "Please Sit Down",
+        "kind": "damage",
+        "amount": 158,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "holy"
+      },
+      {
+        "name": "Brace",
+        "kind": "damage",
+        "amount": 132,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "holy",
+        "is_aoe": true
+      },
+      {
+        "name": "Points Out the Exits",
+        "kind": "dot",
+        "amount": 42,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "holy",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "block_that_got_up": [
+      {
+        "name": "Square Corner",
+        "kind": "damage",
+        "amount": 164,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Leans",
+        "kind": "damage",
+        "amount": 132,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Salt Dust",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -16
+        }
+      }
+    ],
+    "cutter_boss_rusk": [
+      {
+        "name": "Crowbar",
+        "kind": "damage",
+        "amount": 343,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Drops the Block",
+        "kind": "damage",
+        "amount": 440,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Straight Down",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Half as Long Again",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 55
+        }
+      }
+    ],
+    "the_salt_that_healed": [
+      {
+        "name": "Closes Its Hand",
+        "kind": "damage",
+        "amount": 352,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "The Whole Sheet Shuts",
+        "kind": "damage",
+        "amount": 451,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "New Crust",
+        "kind": "dot",
+        "amount": 70,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Over the Top of You",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 56
+        }
+      }
+    ],
+    "first_officer_whitlock": [
+      {
+        "name": "Checklist",
+        "kind": "damage",
+        "amount": 352,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "holy"
+      },
+      {
+        "name": "Final Approach",
+        "kind": "damage",
+        "amount": 451,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "holy"
+      },
+      {
+        "name": "Says It Again, Louder",
+        "kind": "dot",
+        "amount": 70,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "holy",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Has the Controls",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "holy",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 56
+        }
+      }
+    ],
+    "reflection_with_nobody_over_it": [
+      {
+        "name": "Reaches Up",
+        "kind": "damage",
+        "amount": 162,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Still Smiling",
+        "kind": "damage",
+        "amount": 136,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Takes Your Place",
+        "kind": "dot",
+        "amount": 43,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "homesick_light": [
+      {
+        "name": "Old Glow",
+        "kind": "damage",
+        "amount": 162,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Somebody's Porch Lamp",
+        "kind": "damage",
+        "amount": 136,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "Gone When You Look",
+        "kind": "dot",
+        "amount": 43,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "falling_passenger": [
+      {
+        "name": "Grabs at You",
+        "kind": "damage",
+        "amount": 168,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Still Going",
+        "kind": "damage",
+        "amount": 136,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "Hasn't Landed",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -16
+        }
+      }
+    ],
+    "blackout": [
+      {
+        "name": "One Goes Out",
+        "kind": "damage",
+        "amount": 168,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Then the Next",
+        "kind": "damage",
+        "amount": 136,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "Whole Streets at a Time",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -16
+        }
+      }
+    ],
+    "what_looks_up": [
+      {
+        "name": "Opens Its Eyes",
+        "kind": "damage",
+        "amount": 352,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Changes Places With You",
+        "kind": "damage",
+        "amount": 451,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Palm to Palm",
+        "kind": "dot",
+        "amount": 70,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Knows Your Face",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 56
+        }
+      }
+    ],
+    "the_moon_you_had": [
+      {
+        "name": "Pale Light",
+        "kind": "damage",
+        "amount": 361,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Full, and Very Close",
+        "kind": "damage",
+        "amount": 462,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Pulls at the Water",
+        "kind": "dot",
+        "amount": 72,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Same Side as Always",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 57
+        }
+      }
+    ],
+    "captain_lowell_pruitt": [
+      {
+        "name": "Flashlight",
+        "kind": "damage",
+        "amount": 361,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Brace, Brace",
+        "kind": "damage",
+        "amount": 462,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "This Is Your Captain",
+        "kind": "dot",
+        "amount": 72,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Rolls Up His Sleeves",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 57
+        }
+      }
+    ],
+    "the_last_night_of_it": [
+      {
+        "name": "Dims",
+        "kind": "damage",
+        "amount": 361,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "All the Lights in the World",
+        "kind": "damage",
+        "amount": 462,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "No More After This",
+        "kind": "dot",
+        "amount": 72,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "dispel_type": "curse"
+      },
+      {
+        "name": "Shuts the Door Quietly",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 57
+        }
+      }
+    ],
+    "ghost_shrimp_of_the_reef": [
+      {
+        "name": "Snaps",
+        "kind": "damage",
+        "amount": 150,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Flicks Backward",
+        "kind": "damage",
+        "amount": 129,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Glass Legs",
+        "kind": "dot",
+        "amount": 40,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "eel_in_the_coral": [
+      {
+        "name": "Out of the Hole",
+        "kind": "damage",
+        "amount": 154,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Back in the Hole",
+        "kind": "damage",
+        "amount": 132,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Tight Knot",
+        "kind": "dot",
+        "amount": 41,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "the_reef,_remembering": [
+      {
+        "name": "Coral Fist",
+        "kind": "damage",
+        "amount": 343,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "The Tide That Was Here",
+        "kind": "damage",
+        "amount": 440,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "High Water",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      },
+      {
+        "name": "Stinging Fronds",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 55
+        }
+      }
+    ],
+    "fumarole": [
+      {
+        "name": "Hot Breath",
+        "kind": "damage",
+        "amount": 164,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Yellow Smoke",
+        "kind": "damage",
+        "amount": 132,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "fire",
+        "is_aoe": true
+      },
+      {
+        "name": "Cracks the Ground",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -16
+        }
+      }
+    ],
+    "mud_pot": [
+      {
+        "name": "Blup",
+        "kind": "damage",
+        "amount": 162,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Hot Gray Slap",
+        "kind": "damage",
+        "amount": 136,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Up to the Knee",
+        "kind": "dot",
+        "amount": 43,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "the_one_that_goes_at_dawn": [
+      {
+        "name": "Draws Its Breath In",
+        "kind": "damage",
+        "amount": 361,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Right on Time",
+        "kind": "damage",
+        "amount": 462,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Fifty Feet Straight Up",
+        "kind": "dot",
+        "amount": 72,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Comes Down as Rain",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 57
+        }
+      }
     ]
   }
 }

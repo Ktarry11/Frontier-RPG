@@ -644,6 +644,8 @@ ICON_PINS = {"hb_hand_of_the_queen": "gear_inv_gauntlets_15", "hb_admirals_long_
 SEA_ICON = {"The Heart Below": "gear_epic_hx_hide_of_the_oldest_herd"}
 
 HEROIC_ONLY = {
+    "Captain Lowell Pruitt": ("ol_four_seconds", "Four Seconds", "ring", "armor", None, "precise_caster",
+                              "That's how long he froze for. She's never told him, and she isn't going to.", "gear_epic_four_seconds"),
     "The Mouth": ("hu_second_to_last_light", "What Thirty People Walked Toward", "trinket", "armor", None, "haste_caster",
                   "It's cold, and it's about as big as an egg, and it's very pretty. You'd have gone to see what it was. Anybody would.", "gear_epic_what_thirty_walked_toward"),
     "King Guttering the Twentieth": ("tl_is_that_all_it_was", "Is That All It Was", "ring", "armor", None, "fire",

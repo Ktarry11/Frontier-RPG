@@ -4029,6 +4029,7 @@
         "form_name": "Grey Follower",
         "sprite": "assets/creatures/az_timber_wolf.png",
         "worn_by": [
+          "Andean Fox",
           "Autumn Timber Wolf",
           "Glacial River Wolf",
           "Grey Follower",
@@ -7601,24 +7602,23 @@
     },
     {
       "id": "form_cs_glasswater_crab",
-      "name": "Charm of the Septum Crab",
+      "name": "Charm of the Ghost Shrimp of the Reef",
       "kind": "form",
-      "price": 180000,
-      "rarity": "common",
-      "blurb": "Walk the map as Septum Crab. Nobody sells this one.",
+      "price": 950000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Ghost Shrimp of the Reef.",
       "effect": {
         "form_id": "form_cs_glasswater_crab",
-        "form_name": "Septum Crab",
+        "form_name": "Ghost Shrimp of the Reef",
         "sprite": "assets/creatures/cs_glasswater_crab.png",
         "worn_by": [
+          "Ghost Shrimp of the Reef",
           "Septum Crab"
         ]
       },
-      "icon_id": "col_charm_beast",
+      "icon_id": "col_charm_spirit",
       "art": "col_form_cs_glasswater_crab",
-      "needs_art": false,
-      "found_only": true,
-      "secret": true
+      "needs_art": false
     },
     {
       "id": "form_cs_glimmer_newt",
@@ -9399,6 +9399,7 @@
         "sprite": "assets/creatures/cs_salvage_bandit.png",
         "worn_by": [
           "Breakyard Salvager",
+          "Cabin Crew",
           "Hold Cutthroat",
           "Tide-Line Scavenger",
           "Wants His Penny Back"
@@ -9567,6 +9568,7 @@
         "form_name": "Sealed Fellow",
         "sprite": "assets/creatures/cs_sealed_fellow.png",
         "worn_by": [
+          "Falling Passenger",
           "Pallbearer",
           "Sealed Fellow",
           "The Pallbearers"
@@ -9810,7 +9812,8 @@
         "sprite": "assets/creatures/cs_squall_wraith.png",
         "worn_by": [
           "Half-Grown Thunderhead",
-          "Squall Wraith"
+          "Squall Wraith",
+          "The Voice Between the Stations"
         ]
       },
       "icon_id": "col_charm_spirit",
@@ -9831,6 +9834,7 @@
         "worn_by": [
           "Bluelight Wisp",
           "Fallen Spark",
+          "Homesick Light",
           "The First Star",
           "The Star That Went Wrong",
           "Wish That Wants to Go"
@@ -13244,7 +13248,8 @@
         "worn_by": [
           "Kelp-Grown Bollard",
           "The Holdfast Colossus",
-          "The Mark Thirty Feet Up"
+          "The Mark Thirty Feet Up",
+          "The Reef, Remembering"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -13809,6 +13814,7 @@
         "form_name": "The Starved Light",
         "sprite": "assets/creatures/dh_starved_light.png",
         "worn_by": [
+          "The Moon You Had",
           "The Ninth Lamp, Still Gold",
           "The Starved Light"
         ]
@@ -15669,18 +15675,19 @@
     },
     {
       "id": "form_dw_mud_horror",
-      "name": "Charm of the Tarn Horror",
+      "name": "Charm of the Mud Pot",
       "kind": "form",
-      "price": 2390000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Tarn Horror.",
+      "price": 690000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Mud Pot.",
       "effect": {
         "form_id": "form_dw_mud_horror",
-        "form_name": "Tarn Horror",
+        "form_name": "Mud Pot",
         "sprite": "assets/creatures/dw_mud_horror.png",
         "worn_by": [
           "Drain Horror",
           "Hollow Mudhorror",
+          "Mud Pot",
           "Mud That Slid",
           "Tarn Horror",
           "The Blockage",
@@ -16163,6 +16170,7 @@
         "form_name": "Shard Diviner",
         "sprite": "assets/creatures/elemental_air_1.png",
         "worn_by": [
+          "Devil in the Dust",
           "Resonance",
           "Seam Singer",
           "Shard Diviner",
@@ -16362,6 +16370,7 @@
           "Detention Flame",
           "Flame Elemental",
           "Flame Oracle Ysmel",
+          "Fumarole",
           "Living Slag",
           "Molten Brute",
           "Molten Elemental",
@@ -16457,6 +16466,7 @@
           "Meltwater Elemental",
           "Meltwater Spirit",
           "Rime Elemental",
+          "Scalding Spray",
           "Slack Water",
           "Snowdrift With Eyes",
           "Spraywater Elemental",
@@ -21996,6 +22006,7 @@
         "form_name": "Silt Eel",
         "sprite": "assets/creatures/kelp_silt_eel.png",
         "worn_by": [
+          "Eel in the Coral",
           "Moon-Hungry Eel",
           "Silt Eel",
           "The One That Got Away"
@@ -23611,6 +23622,7 @@
         "worn_by": [
           "Basalt Lizard",
           "Bloom Lizard",
+          "Blue-Tailed Skink",
           "Crag Lizard",
           "Glare Lizard",
           "Greater Plainstrider",
@@ -25193,7 +25205,8 @@
           "The Held Breath",
           "The River, That Night",
           "Wet Clay Hand",
-          "White Water"
+          "White Water",
+          "Your Own Good Self"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -26830,6 +26843,85 @@
       "needs_art": false
     },
     {
+      "id": "form_ol_captain",
+      "name": "Charm of Captain Lowell Pruitt",
+      "kind": "form",
+      "price": 3060000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Captain Lowell Pruitt, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_ol_captain",
+        "form_name": "Captain Lowell Pruitt",
+        "sprite": "assets/creatures/ol_captain.png",
+        "worn_by": [
+          "Captain Lowell Pruitt"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_ol_captain",
+      "needs_art": false
+    },
+    {
+      "id": "form_ol_flamingo",
+      "name": "Charm of the James's Flamingo",
+      "kind": "form",
+      "price": 760000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a James's Flamingo.",
+      "effect": {
+        "form_id": "form_ol_flamingo",
+        "form_name": "James's Flamingo",
+        "sprite": "assets/creatures/ol_flamingo.png",
+        "worn_by": [
+          "James's Flamingo"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ol_flamingo",
+      "needs_art": false
+    },
+    {
+      "id": "form_ol_reflection",
+      "name": "Charm of the Reflection, Loose",
+      "kind": "form",
+      "price": 940000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Reflection, Loose.",
+      "effect": {
+        "form_id": "form_ol_reflection",
+        "form_name": "Reflection, Loose",
+        "sprite": "assets/creatures/ol_reflection.png",
+        "worn_by": [
+          "Reflection With Nobody Over It",
+          "Reflection, Loose",
+          "What Looks Up"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ol_reflection",
+      "needs_art": false
+    },
+    {
+      "id": "form_ol_salt_golem",
+      "name": "Charm of the Salt Crust, Walking",
+      "kind": "form",
+      "price": 1080000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Salt Crust, Walking.",
+      "effect": {
+        "form_id": "form_ol_salt_golem",
+        "form_name": "Salt Crust, Walking",
+        "sprite": "assets/creatures/ol_salt_golem.png",
+        "worn_by": [
+          "Block That Got Up",
+          "Salt Crust, Walking"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ol_salt_golem",
+      "needs_art": false
+    },
+    {
       "id": "form_ooze_acid_2",
       "name": "Charm of the Deviate Ooze",
       "kind": "form",
@@ -26920,6 +27012,7 @@
           "Mother Canopy",
           "Shelf Prowler",
           "Shoal Stalker",
+          "The Grey Cat of the Puna",
           "The Yule Cat"
         ]
       },
@@ -31591,6 +31684,7 @@
         "sprite": "assets/creatures/sc_boss_crowbar_dunn.png",
         "worn_by": [
           "\"Crowbar\" Dunn",
+          "Cutter-Boss Rusk",
           "The Landlord of the Cheap Seats"
         ]
       },
@@ -32359,6 +32453,7 @@
         "form_name": "Splitstone Sentry",
         "sprite": "assets/creatures/sc_splitstone_sentry.png",
         "worn_by": [
+          "First Officer Whitlock",
           "Splitstone Sentry",
           "Splitstone Watchman"
         ]
@@ -32379,6 +32474,7 @@
         "form_name": "Splitstone Tunneler",
         "sprite": "assets/creatures/sc_splitstone_tunneler.png",
         "worn_by": [
+          "Salt-Cutter",
           "Splitstone Blaster",
           "Splitstone Tunneler"
         ]
@@ -32993,6 +33089,7 @@
           "Crustback Scorpid",
           "Glass Scorpid",
           "Gobi Scorpion",
+          "Hill Scorpion",
           "Kargath Road Scorpid",
           "Labyrinth Scorpion",
           "Long Grey Scorpid",
@@ -34653,6 +34750,7 @@
         "form_name": "Glacier Hulk",
         "sprite": "assets/creatures/sf_glacier_hulk.png",
         "worn_by": [
+          "Borax Hulk",
           "Breath-Hardened Hulk",
           "Channel Hulk",
           "Glacier Hulk",
@@ -35753,7 +35851,8 @@
           "Mazthoril Crystal Guardian",
           "Molten Crystal Elemental",
           "Snowbound Revenant",
-          "The Pale Moon"
+          "The Pale Moon",
+          "The Ram's Head of Tunupa"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -35936,6 +36035,7 @@
         "form_name": "Hollow Storm",
         "sprite": "assets/creatures/sk_hollow_storm.png",
         "worn_by": [
+          "Blackout",
           "Hollow Storm",
           "The Cloud in the Cave",
           "The Hollow Storm",
@@ -38965,7 +39065,8 @@
         "sprite": "assets/creatures/sun_shadow_of_tethys.png",
         "worn_by": [
           "Shadow of Tethys",
-          "The Last Drop"
+          "The Last Drop",
+          "The Last Night of It"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -39250,6 +39351,7 @@
         "form_name": "Raider's Rest Smuggler",
         "sprite": "assets/creatures/syndicate_rogue_1.png",
         "worn_by": [
+          "Copper Thief",
           "Gavin the Fence",
           "Looter-Chief Bazz",
           "Mastmaster Corbin Ake",
@@ -39283,6 +39385,7 @@
           "Cartfall Scavenger",
           "Champion's Second",
           "Farm Poacher",
+          "Passenger, Row Thirty",
           "Road Bandit",
           "Shade-Cutter",
           "Syndicate Prowler",
@@ -42302,6 +42405,7 @@
         "worn_by": [
           "Eleven Hundred Noons",
           "The First Star Tonight",
+          "The One That Goes at Dawn",
           "The Sun That Came Through"
         ]
       },
@@ -42654,7 +42758,8 @@
         "form_name": "Rime Colossus",
         "sprite": "assets/creatures/vh_rime_colossus.png",
         "worn_by": [
-          "Rime Colossus"
+          "Rime Colossus",
+          "The Salt That Healed"
         ]
       },
       "icon_id": "col_charm_giant",
@@ -42849,6 +42954,7 @@
           "Desolace Vulture",
           "Gravegull",
           "Jackdaw With a Blanket",
+          "Rim Condor",
           "Thermal Vulture",
           "Trail Vulture"
         ]

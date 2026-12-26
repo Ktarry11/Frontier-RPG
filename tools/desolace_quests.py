@@ -530,7 +530,7 @@ def build():
         "clear the crabs off the rocks.",
         [k("Shadowprey Shore Crab", 7, zone=DM)],
         "Flip them if you can, because they're all claw and shell from the front and soft as bread underneath.",
-        "The nets dried clean last night, and not one of them's got a new hole in it.\\n\\nI'll mend the old holes "
+        "The nets dried clean last night, and not one of them's got a new hole in it.\n\nI'll mend the old holes "
         "tomorrow. Sit with me if you like, because the work goes quicker with somebody to talk to.",
         zone=TOWN))
     A(Q("dsx_maraudine_on_the_road", "Maraudine on the Road", KAZU, 34, 34, "Kazu's",
@@ -541,7 +541,7 @@ def build():
         "marauders and the wranglers.",
         [k("Maraudine Marauder", 6, zone=DM), k("Maraudine Wrangler", 4, zone=DM)],
         "The wranglers fight from behind the kodo they've taken, so be careful you don't hit the kodo.",
-        "Two carts came in this morning with their kodo still pulling them, and the carters are drinking to you.\\n\\n"
+        "Two carts came in this morning with their kodo still pulling them, and the carters are drinking to you.\n\n"
         "The stoneshapers are still out there, though. They're the ones who make the others brave.",
         nxt="dsx_the_stoneshapers", zone=TOWN))
     A(Q("dsx_the_stoneshapers", "The Stoneshapers", KAZU, 35, 35, "Kazu's",
@@ -552,7 +552,7 @@ def build():
         "Shadowprey Road and kill the stoneshapers.",
         [k("Maraudine Stoneshaper", 6, zone=DM)],
         "When the ground starts to shake under you, step off it, because the stoneshaper's about to lift it.",
-        "No new holes in the road, and the old one's nearly filled.\\n\\nThe raiders hang back now when they see a "
+        "No new holes in the road, and the old one's nearly filled.\n\nThe raiders hang back now when they see a "
         "cart, and that's all I need from them. I don't need them to like us.",
         zone=TOWN))
     A(Q("dsx_khan_hratha", "Khan Hratha", CRIER, 35, 35, "Moz'ji's",
@@ -562,7 +562,7 @@ def build():
         "and I'd like one morning to shout that he's dead. Find Khan Hratha on the Shadowprey Road and kill him.",
         [boss("Khan Hratha", DM)],
         "He rides with the raiders, so find the biggest raiding party on the road and you'll have found him.",
-        "Khan Hratha's dead, and I've already told the whole beach, twice.\\n\\nThe carters are saying they'll run the "
+        "Khan Hratha's dead, and I've already told the whole beach, twice.\n\nThe carters are saying they'll run the "
         "road at night now. I'm saying they're mad, but I said it quietly, so they'd still go.",
         zone=TOWN, elite=True))
     A(Q("dsx_names_on_the_long_grey", "Names on the Long Grey", NITA, 33, 33, "Nita's",
@@ -573,7 +573,7 @@ def build():
         "and kill the scorpids along the way in.",
         [k("Long Grey Scorpid", 7, zone=DM)],
         "They bury themselves until only the sting shows, so watch the ground for anything that's shaped like a dead twig.",
-        "Four people walked in today, and all four of them walked in on their own feet.\\n\\nI read their names out at "
+        "Four people walked in today, and all four of them walked in on their own feet.\n\nI read their names out at "
         "the fire, and somebody in the crowd shouted when she heard one of them. That happens about once a month, "
         "and it's the best thing that ever happens here.",
         zone=TOWN))
@@ -585,7 +585,7 @@ def build():
         "vultures off my timber.",
         [k("Long Grey Vulture", 7, zone=DM)],
         "They take off heavy, so hit them on the ground while they're still trying to get into the air.",
-        "The stacks are clean, and the wood's drying the way it's meant to.\\n\\nI've got enough for six huts now, and "
+        "The stacks are clean, and the wood's drying the way it's meant to.\n\nI've got enough for six huts now, and "
         "Nita's got six families at the top of her list waiting for a roof.",
         nxt="dsx_timber_for_freewater", zone=TOWN))
     A(Q("dsx_timber_for_freewater", "Timber for Freewater", OZENJI, 34, 34, "Ozenji's",
@@ -596,7 +596,7 @@ def build():
         "and tell him the next lot costs better iron.",
         [deliver("dsq_freewater_planks", "Take the planks to Brakhun at Freewater")],
         "It's heavy, so carry it on your shoulder, and don't carry it on your back, or you'll never stand up straight again.",
-        "Ozenji's planks, and they're straight, too, which I didn't expect from anything that came off a wreck.\\n\\n"
+        "Ozenji's planks, and they're straight, too, which I didn't expect from anything that came off a wreck.\n\n"
         "Tell him I'll make better iron when I've got a better forge, and I'll have a better forge when he "
         "sends me more planks. That's how this works out here. Stay and drink from the spring, because everyone "
         "here did, the first day.",
@@ -611,7 +611,7 @@ def build():
         "me dustcoat hides.",
         [fetch("dsq_dustcoat_hide", 6)],
         "Shake the hides out before you roll them up, or you'll carry half the Long Grey home in them.",
-        "These are good hides, and there's a blanket in every one of them.\\n\\nNita's got a family of four from "
+        "These are good hides, and there's a blanket in every one of them.\n\nNita's got a family of four from "
         "Thunder Bluff sleeping under one cloak. They won't be tonight.",
         zone=TOWN))
     A(Q("dsx_lizard_tails", "Lizard Tails", TAHWA, 34, 34, "Tahwa's",
@@ -622,7 +622,7 @@ def build():
         "Go out to the Desert Gold and bring me lizard tails.",
         [fetch("dsq_lizard_tail", 6)],
         "They drop the tail and run if you frighten them, so it's quicker if you don't let them see you coming.",
-        "That's a whole pot of tails, and they're still gold with the pollen.\\n\\nRoast lizard on the beach tonight. "
+        "That's a whole pot of tails, and they're still gold with the pollen.\n\nRoast lizard on the beach tonight. "
         "The trolls will love it, the tauren will chew it for a very long time, and the Earthborn will ask what they're eating "
         "and then have seconds.",
         zone=TOWN))
@@ -634,7 +634,7 @@ def build():
         "to the Desert Gold and bring me the moths' dust.",
         [fetch("dsq_moth_dust", 6)],
         "Brush the dust off into paper, and don't touch your eyes afterward, because it stings like you wouldn't believe.",
-        "That's a lot of dust, and some of it's already telling me things.\\n\\nThere's poppy in there, and desert gold, "
+        "That's a lot of dust, and some of it's already telling me things.\n\nThere's poppy in there, and desert gold, "
         "and a sharp thing I can't place, the same sharp thing that's in the air all over the field. I'd like a "
         "second opinion before anyone eats a single petal.",
         nxt="dsx_a_sample_for_oshana", zone=TOWN))
@@ -645,7 +645,7 @@ def build():
         "is underlined twice. Take her the vial and my notes, and ask her if she's ever smelled it before.",
         [deliver("dsq_gold_vial", "Take Vashira's vial and notes to Oshana at Freewater")],
         "Keep the stopper in and the vial upright, because that one's pretty strong stuff.",
-        "I know that smell, and I wish I didn't.\\n\\nThat's what the ground smells like where the Maraudine go down "
+        "I know that smell, and I wish I didn't.\n\nThat's what the ground smells like where the Maraudine go down "
         "into their mother's caves. Whatever feeds those flowers is coming up from underneath, from the "
         "same place. Tell Vashira not to let anyone eat from that field, and then come back to me, because the field "
         "needs looking after.",
@@ -662,7 +662,7 @@ def build():
         "to the Saltglass, and tell me what you find at the end of it.",
         [explore(*TRAIL_END, "Follow the Old Kodo Trail to where the Saltglass cuts it", zone=DM)],
         "Walk beside the trail, not on it, because the ghost herd doesn't step aside for anybody.",
-        "Bones in the salt, all lying the same way, and all of them facing the Bone Fields.\\n\\nThey walked as far as "
+        "Bones in the salt, all lying the same way, and all of them facing the Bone Fields.\n\nThey walked as far as "
         "they could, and the salt took them before they got there. Some of them didn't stay down, either, and that's "
         "what I'm afraid of.",
         nxt="dsx_ghosts_of_the_herd", zone=TOWN))
@@ -674,7 +674,7 @@ def build():
         "gently if you can.",
         [k("Ghost of the Herd", 6, zone=DM)],
         "They aren't evil, they're just lost, so make it quick, and say something kind while you do it.",
-        "The trail's quieter, and the ones that are left pass through without stopping.\\n\\nI went up last night and "
+        "The trail's quieter, and the ones that are left pass through without stopping.\n\nI went up last night and "
         "sang for the ones you laid down. I think a few of them heard me, and I think they turned toward the Bone "
         "Fields when they went.",
         nxt="dsx_the_bone_fields", zone=TOWN))
@@ -686,7 +686,7 @@ def build():
         "listening. Go to the Bone Fields and put the risen kodo and the herdwalkers back to rest.",
         [k("Risen Kodo", 6, zone=DM), k("Restless Herdwalker", 4, zone=DM)],
         "Don't stand in the middle of the Fields for long, because the bones will start to move under your feet.",
-        "The Fields are lying still for now, and that's more than they've done in three years.\\n\\nThey'll get up again, "
+        "The Fields are lying still for now, and that's more than they've done in three years.\n\nThey'll get up again, "
         "though, because whatever's waking them hasn't gone back to sleep. The oldest of them has, at least, if you "
         "can believe that.",
         zone=TOWN))
@@ -698,7 +698,7 @@ def build():
         "Unburied Matriarch to rest.",
         [boss("The Unburied Matriarch", DM)],
         "She'll call the herd up around her when she's hurt, so stand where the bones are thinnest when you fight her.",
-        "She's down, and the whole Field went quiet around her when she fell.\\n\\nI sang her song last night, all the "
+        "She's down, and the whole Field went quiet around her when she fell.\n\nI sang her song last night, all the "
         "way through, the first time anyone's sung it to her in a thousand years. I hope she heard it.",
         zone=TOWN, elite=True))
     A(Q("dsx_a_ghost_walkers_bell", "A Ghost Walker's Bell", "item:dsq_ghost_walker_bell", 36, 36, "Bell's",
@@ -708,7 +708,7 @@ def build():
         "Saltreader reads the trail in Shadowprey Village, and she'll know what to do with it.",
         [deliver("dsq_ghost_walker_bell", "Take the Ghost Walker's bell to Waya Saltreader in Shadowprey Village")],
         "It rings louder the closer you get to Shadowprey, as if it knows where it's going.",
-        "That's Honaw's bell, and I'd know it anywhere, because I braided that cord myself.\\n\\nHe went out to the Bone "
+        "That's Honaw's bell, and I'd know it anywhere, because I braided that cord myself.\n\nHe went out to the Bone "
         "Fields the summer the land moved and never came back. I'll hang his bell on the post by the fire, so the "
         "walk-ins can hear it ring, and I'll tell them it's somebody's way home.",
         turn_in_npc_id=WAYA, zone=DM))
@@ -720,7 +720,7 @@ def build():
         "Go up the Old Kodo Trail and put the old bulls down.",
         [k("Old Bull Kodo", 5, zone=DM)],
         "They'll charge from a long way off, so step aside at the last moment and let them run past you.",
-        "The carts came down the trail today without a scratch on them.\\n\\nWaya went up after you and sat with the "
+        "The carts came down the trail today without a scratch on them.\n\nWaya went up after you and sat with the "
         "bulls for a while. She says they were tired, and I believe her.",
         zone=TOWN))
 
@@ -733,7 +733,7 @@ def build():
         "their spearheads off the wranglers.",
         [fetch("dsq_crystal_spearhead", 6)],
         "Handle them by the base, because the edges can open your hand before you've felt a thing.",
-        "Look at the edge on that, and it's just one flake of stone, struck once.\\n\\nThere's crystal in the hills "
+        "Look at the edge on that, and it's just one flake of stone, struck once.\n\nThere's crystal in the hills "
         "past the trail, and I'm going to try it. If it works, I'll put my name on the first one and I'll tell "
         "everyone a centaur taught me.",
         zone=TOWN))
@@ -745,7 +745,7 @@ def build():
         "kill the scouts on the stakes.",
         [k("Magram Scout", 6, zone=DM)],
         "They'll be up on the stakes, so wait for them to climb down, or knock them off if you can.",
-        "I flew over Magram Village this morning, and nobody shot at me once.\\n\\nMy wyvern's wing is healing, and "
+        "I flew over Magram Village this morning, and nobody shot at me once.\n\nMy wyvern's wing is healing, and "
         "she's stopped flinching when we pass the stakes. That's worth more to me than you'd think.",
         zone=TOWN))
     A(Q("dsx_windchaser_feathers", "Windchaser Feathers", TIKKI, 35, 35, "Tikki's",
@@ -755,7 +755,7 @@ def build():
         "south-west, below the Desert Gold. Go to Gelkis Village and bring me windchaser feathers.",
         [fetch("dsq_windchaser_feather", 6)],
         "Listen for the humming, because you'll hear them coming long before you see them.",
-        "These still hum, and the thread's spun so fine I can hardly see it.\\n\\nThere's no enchantment in it at all, "
+        "These still hum, and the thread's spun so fine I can hardly see it.\n\nThere's no enchantment in it at all, "
         "just thread twisted so tight it sings. I've been an enchanter for twenty years, and I'm embarrassed.",
         zone=TOWN))
 
@@ -769,7 +769,7 @@ def build():
         "western edge, and break the walkers you find there.",
         [explore(*SALT_EDGE, "Find the Saltglass's western edge", zone=DM), k("Saltglass Walker", 6, zone=DM)],
         "Don't walk out on the crust where it's darker, because there's brine under it, and it's deeper than it looks.",
-        "That's forty yards further west than it was a month ago.\\n\\nThe walkers are dead, and the edge should hold "
+        "That's forty yards further west than it was a month ago.\n\nThe walkers are dead, and the edge should hold "
         "for a while. I'd like to tell you the pan is just salt, but in fifteen years I never saw salt move like that.",
         zone=TOWN))
     A(Q("dsx_borax", "Borax", ROY, 36, 36, "Haskins's",
@@ -780,7 +780,7 @@ def build():
         "basilisks' gizzards.",
         [fetch("dsq_salt_gizzard", 6)],
         "Same as the ones in the Breaks, don't look them in the eye, and I'm going to keep saying it.",
-        "That's borax, sure as I'm standing here, and it's clean, too.\\n\\nMy granddad would laugh at me, hauling "
+        "That's borax, sure as I'm standing here, and it's clean, too.\n\nMy granddad would laugh at me, hauling "
         "borax at my age. He'd be glad of it, though, I think. It paid for his house.",
         zone=TOWN))
     A(Q("dsx_old_greyshell", "Old Greyshell", GRENZIK, 36, 36, "Grenzik's",
@@ -791,7 +791,7 @@ def build():
         "Old Greyshell.",
         [boss("Old Greyshell", SINK)],
         "It's in the shallows on the salt flat, and it's slow, so don't let it get hold of you.",
-        "That's a shell plate as wide as I am, and it'll take a week to cut.\\n\\nThe first shield goes to the "
+        "That's a shell plate as wide as I am, and it'll take a week to cut.\n\nThe first shield goes to the "
         "gate, because Kazu's been asking for one for months. The next one's yours, if you want it.",
         zone=TOWN, elite=True))
     A(Q("dsx_the_brine_mourner", "The Brine Mourner", HEADMAN, 37, 37, "Ro'tash's",
@@ -802,7 +802,7 @@ def build():
         "down into the Salt Sink and kill the Brine Mourner.",
         [boss("The Brine Mourner", SINK)],
         "The way down to the deep lake is through the neck at the bottom of the flat, so keep going until there's nowhere further down.",
-        "The Mourner's gone, and the walk-ins by the pan slept through the night.\\n\\nWaya says the ghost herd walked "
+        "The Mourner's gone, and the walk-ins by the pan slept through the night.\n\nWaya says the ghost herd walked "
         "out of the Saltglass last night, for the first time, and turned toward the Bone Fields. I don't know what "
         "you did down there, but keep doing it.",
         zone=TOWN, elite=True))
@@ -816,7 +816,7 @@ def build():
         "Wrangler drives his kodo through it on the way west. Break both of them, so my people can drink in peace.",
         [k("Gelkis Outrunner", 6, zone=DM), k("Magram Wrangler", 5, zone=DM)],
         "Neither of them will thank you, and both of them will call you the other clan's friend, so let them.",
-        "No riders through the spring for three days, and the foals are playing in the water again.\\n\\nThe Gelkis "
+        "No riders through the spring for three days, and the foals are playing in the water again.\n\nThe Gelkis "
         "will say you took the Magram's side, and the Magram will say you took the Gelkis's. Here, nobody "
         "takes sides, and you're welcome at the spring.",
         nxt="dsx_the_shamans_drums", zone=DM))
@@ -828,7 +828,7 @@ def build():
         "keep the war going.",
         [k("Gelkis Mystic", 5, zone=DM), k("Magram Boneshaper", 5, zone=DM)],
         "Break the drums as well if you can, because a drum's going to outlive the shaman who beat it.",
-        "The drums are quiet in both villages, and the night was quiet too.\\n\\nThey'll find new shamans, because "
+        "The drums are quiet in both villages, and the night was quiet too.\n\nThey'll find new shamans, because "
         "they always do. Maybe one of the new ones will listen to a quiet night and wonder why it felt so good.",
         zone=DM))
     A(Q("dsx_tihras_old_band", "Tihra's Old Band", TIHRA, 36, 37, "Tihra's",
@@ -838,7 +838,7 @@ def build():
         "Jehn. Go to Magram Village and kill the marauders before they find me first.",
         [k("Magram Marauder", 6, zone=DM)],
         "They fight in pairs, and they always circle to the left, because that's how I was taught.",
-        "That's my old band broken, and I can't say I feel nothing about it.\\n\\nThe one who'll never stop "
+        "That's my old band broken, and I can't say I feel nothing about it.\n\nThe one who'll never stop "
         "coming is Jehn himself. He told me once that a deserter's worse than a Gelkis, and he meant it.",
         nxt="dsx_khan_jehn", zone=DM))
     A(Q("dsx_khan_jehn", "Khan Jehn", TIHRA, 37, 37, "Tihra's",
@@ -848,7 +848,7 @@ def build():
         "because if I did, I'd be what he made me again. Go to Magram Village and kill Khan Jehn for me.",
         [boss("Khan Jehn", DM)],
         "He'll call his marauders round him, so kill them first, or you'll be fighting the whole village.",
-        "Jehn's dead, and the Magram are already arguing over who'll be khan.\\n\\nThey'll be arguing for a while. "
+        "Jehn's dead, and the Magram are already arguing over who'll be khan.\n\nThey'll be arguing for a while. "
         "Nobody at this spring will be sorry, and some of us will even sleep.",
         zone=DM, elite=True))
     A(Q("dsx_the_bloomdrunk", "The Bloomdrunk", OSHANA, 35, 35, "Oshana's",
@@ -858,7 +858,7 @@ def build():
         "can't cure them, and I've tried. Go to the Desert Gold and put the bloomdrunk kodo out of their misery.",
         [k("Bloomdrunk Kodo", 6, zone=DM)],
         "They don't see straight, so let them miss you once and then close in while they're turning.",
-        "That's a kindness, and I'm sorry it had to be you who did it.\\n\\nI've told Vashira to keep everyone away "
+        "That's a kindness, and I'm sorry it had to be you who did it.\n\nI've told Vashira to keep everyone away "
         "from the flowers until we know more. She agreed, and she sent me a jar of honey, so she must be worried.",
         zone=DM))
     A(Q("dsx_earthcallers_stones", "Earthcaller's Stones", BRAKHUN, 35, 35, "Brakhun's",
@@ -868,7 +868,7 @@ def build():
         "bend the first time somebody hits it. Go to Gelkis Village and bring me the earthcallers' stones.",
         [fetch("dsq_earthcaller_stone", 6)],
         "Don't let one of them drop the stone near your feet, because it'll be the last thing you hear.",
-        "Feel the weight of that, and it's no bigger than an egg.\\n\\nThere's something in the stone that isn't stone. "
+        "Feel the weight of that, and it's no bigger than an egg.\n\nThere's something in the stone that isn't stone. "
         "I'm going to put one in the forge and see what comes out, and I'll warn the camp first.",
         zone=DM))
     A(Q("dsx_the_salt_is_coming", "The Salt Is Coming", EHRENE, 36, 36, "Ehrene's",
@@ -879,7 +879,7 @@ def build():
         "carry. Go to the Saltglass and kill the rattlers in the brine pools.",
         [k("Brine Rattler", 6, zone=DM)],
         "Their venom's salty, so if you're bitten, drink, and drink a lot, because it'll dry you out from the inside.",
-        "The pools are quiet, and the rattlers won't come any closer this season.\\n\\nThe salt still will, of course. "
+        "The pools are quiet, and the rattlers won't come any closer this season.\n\nThe salt still will, of course. "
         "I can carry water, but I can't carry a spring.",
         zone=DM))
     A(Q("dsx_khan_shaka", "Khan Shaka", KADESH, 36, 36, "Kadesh's",
@@ -890,7 +890,7 @@ def build():
         "and kill Khan Shaka, so he never does.",
         [boss("Khan Shaka", DM)],
         "He calls the earth up round him like a wall, so get inside it before it's closed.",
-        "Shaka's dead, and I haven't had to lift my weapon.\\n\\nI thought I'd feel something when I heard it, but I "
+        "Shaka's dead, and I haven't had to lift my weapon.\n\nI thought I'd feel something when I heard it, but I "
         "don't. Maybe that's what being free feels like, or maybe it just takes longer than I thought.",
         zone=DM, elite=True))
 
@@ -903,7 +903,7 @@ def build():
         "south of the road down from the middle. Go out into the waste and kill the scorpids for me.",
         [k("Ashback Scorpid", 7, zone=DSO)],
         "The ground's hot enough to burn through your boots if you stand still, so keep moving while you fight.",
-        "I've got shell enough to quench a hundred blades, and a burn on my thumb from the first one.\\n\\nThe ash "
+        "I've got shell enough to quench a hundred blades, and a burn on my thumb from the first one.\n\nThe ash "
         "comes off them in the forge with a smell like a burnt hillside. Smith Bazzu says it's the best smell he's "
         "ever hated.",
         zone=TOWN))
@@ -916,7 +916,7 @@ def build():
         [k("Strand Crawler", 7, zone=DSO)],
         "They're slow out of the water and quick in it, so fight them high up on the shingle.",
         "The boats came back from the south whole, with fish in them, and the fishers slept on the Strand without "
-        "waking once.\\n\\nThat's all I've ever wanted from the sea. I'd like to think it's all the sea wants from us, but "
+        "waking once.\n\nThat's all I've ever wanted from the sea. I'd like to think it's all the sea wants from us, but "
         "I know better.",
         zone=TOWN))
     A(Q("dsx_shades_on_the_wrecks", "Shades on the Wrecks", OZENJI, 38, 38, "Ozenji's",
@@ -927,7 +927,7 @@ def build():
         "Go down to the Grey Strand and lay the shades to rest.",
         [k("Strand Highborne Shade", 6, zone=DSO)],
         "They don't like being looked at, so look at them, and they'll come to you.",
-        "The wrecks are quiet, and I sawed a whole keel last night without a single scream.\\n\\nI said a few words "
+        "The wrecks are quiet, and I sawed a whole keel last night without a single scream.\n\nI said a few words "
         "over it before I started, the way the Ghost Walkers would. It felt right, even if they couldn't hear me.",
         zone=TOWN))
     A(Q("dsx_salvage_rights", "Salvage Rights", NIX, 37, 37, "Rattlegear's",
@@ -938,7 +938,7 @@ def build():
         "something about it. Go down to the Grey Strand and get my salvage back off the crawlers.",
         [fetch("dsq_crawler_salvage", 6)],
         "Anything that's shiny is mine, and anything that ticks is extra mine, so don't keep it.",
-        "That's a gear box, a brass fitting and something that plays music when you open it.\\n\\nI'll sell the "
+        "That's a gear box, a brass fitting and something that plays music when you open it.\n\nI'll sell the "
         "music thing last, because I like it. Don't tell anyone I said that, because it's bad for business.",
         zone=TOWN))
 
@@ -950,7 +950,7 @@ def build():
         "a whole sea's worth. Go out to the Mirror Flats and bring me mirrorback steaks.",
         [fetch("dsq_mirrorback_steak", 6)],
         "It's hard to see them against the mirror, so look for the reflection that's moving the wrong way.",
-        "That's a winter's worth of meat, and it's already salted for me.\\n\\nI've never had anything delivered "
+        "That's a winter's worth of meat, and it's already salted for me.\n\nI've never had anything delivered "
         "to me ready to cook before. If you ever stop adventuring, I've got a job for you.",
         zone=TOWN))
     A(Q("dsx_wisps_on_the_mirror", "Wisps on the Mirror", TERESA, 38, 38, "Ochoa's",
@@ -961,7 +961,7 @@ def build():
         "and smiling. Go out to the Mirror Flats and put out the wisps.",
         [k("Mirror Wisp", 6, zone=DSO)],
         "Don't look at what they show you, and if you see somebody you know out there, it isn't them.",
-        "The flats are only salt again, and that's all I want them to be.\\n\\nI saw one, you know, when I was out "
+        "The flats are only salt again, and that's all I want them to be.\n\nI saw one, you know, when I was out "
         "there checking on you. It showed me the visitor centre at Furnace Creek, with the lights on. I didn't "
         "follow it, and I'm still not sure why.",
         zone=TOWN))
@@ -973,7 +973,7 @@ def build():
         "let the pilgrims stop walking.",
         [k("Salt-Lost Pilgrim", 6, zone=DSO)],
         "If any of them is carrying something with a name on it, bring it to me, because I'll read it out at the fire.",
-        "Six names I can cross off the waiting side of the list, and write on the other one.\\n\\nI'll read them all "
+        "Six names I can cross off the waiting side of the list, and write on the other one.\n\nI'll read them all "
         "out tonight. Their families aren't here to hear it, but somebody ought to say the names out loud.",
         nxt="dsx_the_pilgrim_of_salt", zone=TOWN))
     A(Q("dsx_the_pilgrim_of_salt", "The Pilgrim of Salt", NITA, 39, 39, "Nita's",
@@ -984,7 +984,7 @@ def build():
         "end the Pilgrim of Salt's walk.",
         [boss("The Pilgrim of Salt", DSO)],
         "It walks the middle of the flats, so let the others come to you first, or you'll fight them all together.",
-        "The Pilgrim's down, and the others went down with it, all at once, like they'd been waiting.\\n\\nI'm "
+        "The Pilgrim's down, and the others went down with it, all at once, like they'd been waiting.\n\nI'm "
         "going to walk out to the flats tomorrow with the list and read it to the salt. That's not practical, "
         "but I don't care.",
         nxt="dsx_the_list", zone=TOWN))
@@ -996,7 +996,7 @@ def build():
         "Colossals, and Mojache is beyond that. Take my list to Brann Tallgrass at Camp Mojache.",
         [deliver("dsq_nitas_list", "Take Nita's list to Brann Tallgrass at Camp Mojache in Feralas")],
         "Don't fold it, because the pages are older than they look and they'll split along the creases.",
-        "Nita Longwalker's list, and it's twice as long as mine.\\n\\nGive me a moment, because I need to sit down. "
+        "Nita Longwalker's list, and it's twice as long as mine.\n\nGive me a moment, because I need to sit down. "
         "There's a woman on this page looking for her brother, and her brother's been sleeping in my camp for two "
         "years. I'll copy mine out for Nita tonight, and you'll have to carry it back, because nobody else can be "
         "trusted with it.",
@@ -1013,7 +1013,7 @@ def build():
         "Spears and break the kodo-takers.",
         [k("Maraudine Kodo-Taker", 6, zone=DSO)],
         "Stay clear of the kodo themselves, because they're frightened, and a frightened kodo kicks harder than a centaur.",
-        "The valley's quieter, and the kodo in the pens are still alive.\\n\\nThe Ghost Walker at Badwater says she's "
+        "The valley's quieter, and the kodo in the pens are still alive.\n\nThe Ghost Walker at Badwater says she's "
         "going to try and walk them back north. I said I'd shout it when she does, and I'm going to shout it loud.",
         zone=TOWN))
     A(Q("dsx_the_ravines_door", "The Ravine's Door", TERESA, 39, 39, "Ochoa's",
@@ -1025,7 +1025,7 @@ def build():
         [explore(*RAVINE_DOOR, "Climb Maraudon's Ravine to the crystal door", zone=DSO),
          k("Ravine Earthshard", 6, zone=DSO)],
         "The walls are loose, so keep to the middle of the cut, and don't touch the crystal when you reach it.",
-        "You went right up to the door, and it was warm, wasn't it?\\n\\nThe Maraudine guard it as if something "
+        "You went right up to the door, and it was warm, wasn't it?\n\nThe Maraudine guard it as if something "
         "inside needs guarding. I've seen people guard a mine shaft like that, and it was never because of what "
         "they'd dug out, it was because of what they'd dug into.",
         zone=TOWN))
@@ -1038,7 +1038,7 @@ def build():
         "the imps quiet while I take it. Get up on the Coven Rim, kill the imps, and look down into the pit for me.",
         [explore(*RIM_WATCH, "Look down into Mannoroc Coven from the rim", zone=DSO), k("Rim Imp", 6, zone=DSO)],
         "Lie flat when you look over the edge, because whatever's down there looks up.",
-        "Then you saw it, and it's worse than my last count.\\n\\nI'll write it down anyway, and I'll send it to "
+        "Then you saw it, and it's worse than my last count.\n\nI'll write it down anyway, and I'll send it to "
         "Orgrimmar with your name on it as well as mine. Maybe two names will make them read it.",
         nxt="dsx_hounds_of_the_coven", zone=TOWN))
     A(Q("dsx_hounds_of_the_coven", "Hounds of the Coven", MURKA, 39, 39, "Murka's",
@@ -1048,7 +1048,7 @@ def build():
         "because nobody could. Go down into Mannoroc Coven and kill the felhounds and the houndmasters who run them.",
         [k("Coven Felhound", 6, zone=DSO), k("Coven Houndmaster", 3, zone=DSO)],
         "Kill the houndmaster first if you can, because the hounds don't fight as hard without him.",
-        "That's the hounds broken, and Grashk can walk the slope again without looking behind him.\\n\\nThere's "
+        "That's the hounds broken, and Grashk can walk the slope again without looking behind him.\n\nThere's "
         "something bigger down there than hounds, though. The satyrs aren't calling imps any more.",
         nxt="dsx_the_coven_guard", zone=TOWN))
     A(Q("dsx_the_coven_guard", "The Coven Guard", MURKA, 40, 40, "Murka's",
@@ -1059,7 +1059,7 @@ def build():
         "the bottom of Mannoroc Coven and kill the felguard and the doomguard.",
         [k("Coven Felguard", 5, zone=DSO), k("Coven Doomguard", 3, zone=DSO)],
         "The doomguard will try to stay above you, so make it come down, because it can't fight you from up there.",
-        "That's fewer demons on the floor of the pit than there were this morning, and I'll write that down too.\\n\\n"
+        "That's fewer demons on the floor of the pit than there were this morning, and I'll write that down too.\n\n"
         "Whoever's calling them is still down there, though. The satyrs call him the Hellmaster, and they're more "
         "afraid of him than they are of us.",
         nxt="dsx_hellmaster_vaalzhor", zone=TOWN))
@@ -1070,7 +1070,7 @@ def build():
         "bottom of Mannoroc Coven and kill Hellmaster Vaal'zhor.",
         [boss("Hellmaster Vaal'zhor", DSO)],
         "He calls a guard round him when he's hurt, so save something for the end of the fight.",
-        "Vaal'zhor's dead, and the circles at the bottom of the pit went dark one after another.\\n\\nI've written "
+        "Vaal'zhor's dead, and the circles at the bottom of the pit went dark one after another.\n\nI've written "
         "to Orgrimmar a fifth time. I told them the Coven's count has gone down for the first time since I got "
         "here, and that I'd like better boots.",
         zone=TOWN, elite=True))
@@ -1082,7 +1082,7 @@ def build():
         "shadowstalkers.",
         [k("Rim Shadowstalker", 6, zone=DSO)],
         "They'll come out of the shadow behind you, so keep a rock at your back.",
-        "My wyvern landed on the rim this morning, and nobody came out of the rocks.\\n\\nGrashk got his letters, "
+        "My wyvern landed on the rim this morning, and nobody came out of the rocks.\n\nGrashk got his letters, "
         "and one of them was from Orgrimmar. He read it and laughed for a long time, and he wouldn't tell me why.",
         zone=TOWN))
     A(Q("dsx_the_masklord", "The Masklord", ZALJANI, 40, 40, "Zal'jani's",
@@ -1093,7 +1093,7 @@ def build():
         "Hollow of Masks with your friends and kill Masklord Xal'thoren.",
         [boss("Masklord Xal'thoren", MASKS)],
         "Break the masks on the walls as you go, because every one you break is one more soul he can't use.",
-        "Xal'thoren's dead, and every mask in his hall cracked down the middle when he fell.\\n\\nThe loa let me "
+        "Xal'thoren's dead, and every mask in his hall cracked down the middle when he fell.\n\nThe loa let me "
         "sleep last night. I dreamed of a road full of people walking home, and none of them were wearing faces "
         "that weren't their own.",
         zone=TOWN, elite=True))
@@ -1107,7 +1107,7 @@ def build():
         "Feralas Road and clear the raiders and the tricksters off it.",
         [k("Coven Raider", 6, zone=DSO), k("Coven Trickster", 4, zone=DSO)],
         "If you see two of me, hit the one who isn't complaining, because I'm always complaining.",
-        "The road's clear, and my cart's going south tomorrow with a fresh load of brass on it.\\n\\nI'm going to "
+        "The road's clear, and my cart's going south tomorrow with a fresh load of brass on it.\n\nI'm going to "
         "charge the tauren extra for the danger. Don't look at me like that, because danger costs money, and you "
         "were the danger.",
         zone=TOWN))
@@ -1119,7 +1119,7 @@ def build():
         "Splitjaw.",
         [boss("Old Splitjaw", DSO)],
         "It's always behind you and never in front, so turn round every so often, and you'll see it.",
-        "Old Splitjaw's dead, and my driver's agreed to come back for double pay.\\n\\nI'll pay it, too, because "
+        "Old Splitjaw's dead, and my driver's agreed to come back for double pay.\n\nI'll pay it, too, because "
         "the mules cost more than the driver does. Don't tell him I said that either.",
         zone=TOWN))
 
@@ -1132,7 +1132,7 @@ def build():
         "Grotto in Maraudon and kill Lord Vyletongue.",
         [boss("Lord Vyletongue", GROTTO)],
         "When his ward goes up, stop casting, and I mean it, because I've seen what it does to a mage.",
-        "Vyletongue's dead, and he was still talking when he went down, wasn't he?\\n\\nI'll enchant something nice "
+        "Vyletongue's dead, and he was still talking when he went down, wasn't he?\n\nI'll enchant something nice "
         "for you, something quiet. It'll be the most peaceful thing I've ever made.",
         zone=TOWN, elite=True))
     A(Q("dsx_celebras_the_cursed", "Celebras the Cursed", ZALJANI, 46, 47, "Zal'jani's",
@@ -1143,7 +1143,7 @@ def build():
         "into the Wicked Grotto in Maraudon and release Celebras the Cursed.",
         [boss("Celebras the Cursed", GROTTO)],
         "When the curse tightens, it'll hurt more every turn, so don't let the fight run long after that.",
-        "Celebras is gone, and the loa say the grove down there turned green for a moment when he fell.\\n\\nOnly for "
+        "Celebras is gone, and the loa say the grove down there turned green for a moment when he fell.\n\nOnly for "
         "a moment, but they say it's the first green that grove's seen in ten thousand years. I'll take it.",
         zone=TOWN, elite=True))
     A(Q("dsx_noxxion", "Noxxion", VASHIRA, 46, 47, "Vashira's",
@@ -1154,7 +1154,7 @@ def build():
         "Foulspore Cavern in Maraudon and kill Noxxion.",
         [boss("Noxxion", FOULSPORE)],
         "Kill its spawn as they come, because they'll pile up on you faster than you think.",
-        "Noxxion's dead, and the springs in the south will clear, slowly.\\n\\nI tasted the water at Badwater "
+        "Noxxion's dead, and the springs in the south will clear, slowly.\n\nI tasted the water at Badwater "
         "yesterday, and it only tasted of salt. You don't know how good salt can taste until you've drunk poison.",
         zone=TOWN, elite=True))
     A(Q("dsx_the_foulspore_heart", "The Foulspore Heart", ZALJANI, 48, 49, "Zal'jani's",
@@ -1166,7 +1166,7 @@ def build():
         [boss("The Foulspore Heart", FOULSPORE)],
         "At the end it just grows, so save your best for when it starts, and don't stop.",
         "The Heart's dead, and Oshana sent word this morning that the flowers in the gold field have started to "
-        "close.\\n\\nThey'll be ordinary flowers in a season, she says, and she sounded sorry about it. So am I, a "
+        "close.\n\nThey'll be ordinary flowers in a season, she says, and she sounded sorry about it. So am I, a "
         "little, because they were beautiful.",
         zone=TOWN, elite=True))
     A(Q("dsx_tinkerer_gizlock", "Tinkerer Gizlock", NIX, 49, 50, "Rattlegear's",
@@ -1178,7 +1178,7 @@ def build():
         [boss("Tinkerer Gizlock", FALLS)],
         "Stop the big bomb before it goes off, because if it goes, the whole camp goes with it, and you'll go too.",
         "Gizlock's dead, and I'm told the bomb didn't go off, which is a shame, because I'd have heard it from "
-        "here.\\n\\nI'll write to his mother, and I'll be kind about it. He still owes me the money, though, so his "
+        "here.\n\nI'll write to his mother, and I'll be kind about it. He still owes me the money, though, so his "
         "mother's going to get that letter too.",
         zone=TOWN, elite=True))
     A(Q("dsx_glimmerback", "Glimmerback", ROY, 49, 50, "Haskins's",
@@ -1189,7 +1189,7 @@ def build():
         "kill Glimmerback.",
         [boss("Glimmerback", FALLS)],
         "While its shell's up, any spell you throw at it comes right back at you, so let the fighters work.",
-        "That's a crystal shell plate as big as a door, and it's full of light.\\n\\nI'm going to hang it in the "
+        "That's a crystal shell plate as big as a door, and it's full of light.\n\nI'm going to hang it in the "
         "window of the walk-in camp, so the light comes through in colours in the mornings. That's worth more than "
         "selling it.",
         zone=TOWN, elite=True))
@@ -1201,7 +1201,7 @@ def build():
         "bottom of Earth Song Falls in Maraudon and end Princess Theradras's grief.",
         [boss("Princess Theradras", FALLS)],
         "Her grief keeps coming at the end, so make sure you've got enough left in you when it starts.",
-        "Theradras is gone, and the whole of Maraudon shook when she fell.\\n\\nThe loa are quiet tonight, for "
+        "Theradras is gone, and the whole of Maraudon shook when she fell.\n\nThe loa are quiet tonight, for "
         "the first time since I came to Desolace. Elder Varekh sent word that the Kolkar spear at his spring is "
         "still standing, and somebody's left a Magram one beside it.",
         zone=TOWN, elite=True))
@@ -1216,7 +1216,7 @@ def build():
         "to see what's below. Go down into the Hollow Below and kill Gravemaw.",
         [boss("Gravemaw", HB_BURIAL)],
         "It hits like a landslide, so brace when it rears up, and don't stand bunched up behind your tank.",
-        "Gravemaw's dead, and I flew over the barrow this morning and saw lights moving under the ground.\\n\\nI "
+        "Gravemaw's dead, and I flew over the barrow this morning and saw lights moving under the ground.\n\nI "
         "don't know if that's good news, but it's news. Somebody has to go further down now, and I'm glad it won't "
         "be me.",
         zone=TOWN, elite=True))
@@ -1228,7 +1228,7 @@ def build():
         "crystal before I die. Go down through the Hollow Below and bring Stonewarden Korgath down.",
         [boss("Stonewarden Korgath", HB_DEPTHS)],
         "He'll throw everything he's got at you at the end, so keep something back for when the gate comes down.",
-        "That's his heart, and it's still warm.\\n\\nI've been turning it over all morning. The grain runs the "
+        "That's his heart, and it's still warm.\n\nI've been turning it over all morning. The grain runs the "
         "wrong way for anything that grew, so somebody made it, and I'd give a lot to know who.",
         zone=TOWN, elite=True))
     A(Q("dsx_what_the_kodo_hear", "What the Kodo Hear", CRIER, 60, 60, "Moz'ji's",
@@ -1239,7 +1239,7 @@ def build():
         "stopped. Go to the bottom of the Hollow Below and silence the Heart Below.",
         [boss("The Heart Below", HB_SANCTUARY)],
         "At the end it wakes up and hits harder every turn, so don't let the fight drag once that starts.",
-        "It's quiet, isn't it? I mean the Bone Fields.\\n\\nThere's an old kodo standing at the edge of the "
+        "It's quiet, isn't it? I mean the Bone Fields.\n\nThere's an old kodo standing at the edge of the "
         "graves this morning, and it hasn't lain down. It's just standing there, looking round like it's wondering "
         "how it got there. That's my news for the week, and it's the best I've had all year.",
         zone=TOWN, elite=True))
@@ -1251,7 +1251,7 @@ def build():
         "grandmother's kodo to be free, and mine too. Go down into the Hollow Below and kill Spiritcaller Yorga.",
         [boss("Spiritcaller Yorga", HB_BURIAL)],
         "Stop her calling the well when you can, and don't leave anyone she binds stuck for long.",
-        "The spirit tender says she felt them go past last night, a whole herd of them.\\n\\nI'd like to think "
+        "The spirit tender says she felt them go past last night, a whole herd of them.\n\nI'd like to think "
         "my grandmother's kodo was at the front. She'd have been, too. She never let another kodo walk ahead "
         "of her.",
         zone="camp_mojache", elite=True))
@@ -1263,7 +1263,7 @@ def build():
         "spring has broken the oldest rule we have. Go down into the Hollow Below and put High Shaman Tharok to rest.",
         [boss("High Shaman Tharok", HB_DEPTHS)],
         "When he starts his chant, stop him, and when his ward goes up, stop casting. He'll make you pay for either.",
-        "Then the spring can go back to being a spring.\\n\\nI'm too old to go and see it for myself. Tell me "
+        "Then the spring can go back to being a spring.\n\nI'm too old to go and see it for myself. Tell me "
         "what the water looked like. Was it clear when you left?",
         zone="orgrimmar", elite=True))
     A(Q("dsx_who_stitched_it", "Who Stitched It?", PELL, 60, 60, "Pell's",
@@ -1275,7 +1275,7 @@ def build():
         "Chained Abomination.",
         [boss("The Chained Abomination", HB_SANCTUARY)],
         "When it rears back to snap a chain, brace, and don't let its horrors pile up on your healer.",
-        "These are the stitches, then. Look at the knots.\\n\\nNobody's tied a knot like that in a thousand "
+        "These are the stitches, then. Look at the knots.\n\nNobody's tied a knot like that in a thousand "
         "years. Whoever made it wasn't a necromancer at all. I think it was a surgeon, and I think they were trying "
         "to save something.",
         zone="undercity", elite=True))
@@ -1288,7 +1288,7 @@ def build():
         "round the camp and drive the hyenas off.",
         [k("Saltfang Hyena", 7, zone=DSO)],
         "They're mostly cowards, so kill the first one quickly and the rest will think twice.",
-        "Quiet nights, and nobody dragged off, which is the best thing I can say about anywhere down here.\\n\\n"
+        "Quiet nights, and nobody dragged off, which is the best thing I can say about anywhere down here.\n\n"
         "I've got a few bandages made out of old sails now. They're not good, but they're bandages.",
         zone=DSO))
     A(Q("dsx_brine_for_the_wounded", "Brine for the Wounded", ASHAKI, 38, 38, "Asha'ki's",
@@ -1299,7 +1299,7 @@ def build():
         "Flats and bring me the brine out of the crawlers' shells.",
         [fetch("dsq_shell_brine", 6)],
         "Keep the stopper in, because the brine goes bad the moment it's touched the air.",
-        "That's enough brine for every burn in the camp, and some to send back up to Shadowprey.\\n\\nI've got a "
+        "That's enough brine for every burn in the camp, and some to send back up to Shadowprey.\n\nI've got a "
         "satyr's arrow wound in the next tent that's gone green to the bone. By tomorrow it'll be just a wound, "
         "and I can work with just a wound.",
         zone=DSO))
@@ -1311,7 +1311,7 @@ def build():
         "and read the gauges for me, and tell me what's lying around it.",
         [explore(*FLATS_STATION, "Read Dr. Bose's instruments out on the Mirror Flats", zone=DSO)],
         "The gauge on the left is the one I care about, and the one on the right's broken, so ignore it.",
-        "That number's impossible, and so is that one.\\n\\nThe brine's warmer than the air, and it's getting warmer "
+        "That number's impossible, and so is that one.\n\nThe brine's warmer than the air, and it's getting warmer "
         "every week, as if something underneath is heating it. There's only one place under this map that's "
         "hot enough, and it's got a ring of cliffs round it.",
         nxt="dsx_readings_from_the_rim", zone=DSO))
@@ -1323,7 +1323,7 @@ def build():
         "the edge of the basin.",
         [explore(*RIM_EDGE, "Plant Dr. Bose's probe on the Coven Rim, over the basin", zone=DSO)],
         "Push it in up to the kettle, and then get off the edge, because I'll read it from here.",
-        "It's reading, and it's reading hot, hotter than anything I measured on Earth outside a volcano.\\n\\nThe "
+        "It's reading, and it's reading hot, hotter than anything I measured on Earth outside a volcano.\n\nThe "
         "demons didn't just sink the Coven into the bottom of Badwater. They're heating it. I don't know what for, "
         "but I'd like Legionnaire Murka to know before they finish.",
         zone=DSO))
@@ -1335,7 +1335,7 @@ def build():
         "it. Go out into the Sunken Waste and drive the vultures off the herd.",
         [k("Scorched Vulture", 7, zone=DSO)],
         "They fly up when you come near, so wait for them to land again, because they'll always come back down.",
-        "The herd's lying down in peace, and I'll sing them home tonight.\\n\\nWaya sent word from Shadowprey that "
+        "The herd's lying down in peace, and I'll sing them home tonight.\n\nWaya sent word from Shadowprey that "
         "the herd in the north has stopped walking into the salt. I don't know what changed, but I think it's "
         "something you did.",
         zone=DSO))
@@ -1347,7 +1347,7 @@ def build():
         "kill the spearwardens and the earthshapers.",
         [k("Maraudine Spearwarden", 6, zone=DSO), k("Maraudine Earthshaper", 4, zone=DSO)],
         "Leave the pen gates shut until the fighting's done, or the kodo will run straight into it.",
-        "The pens are open, and I'm walking the herd north tomorrow, all forty of them.\\n\\nMoz'ji in Shadowprey "
+        "The pens are open, and I'm walking the herd north tomorrow, all forty of them.\n\nMoz'ji in Shadowprey "
         "says he'll shout it on the beach when we come in. I told him to shout quietly, because the kodo don't like "
         "noise, and he looked at me like I'd asked him to stop breathing.",
         zone=DSO))
@@ -1358,7 +1358,7 @@ def build():
         "Mannoroc Coven and kill the satyrs and the hellcallers.",
         [k("Mannoroc Satyr", 6, zone=DSO), k("Mannoroc Hellcaller", 4, zone=DSO)],
         "A hellcaller who's halfway through a call will finish it even dying, so kill them before they start.",
-        "That's fewer circles burning tonight, and I'll write it down for Murka.\\n\\nShe sends my reports on to "
+        "That's fewer circles burning tonight, and I'll write it down for Murka.\n\nShe sends my reports on to "
         "Orgrimmar with hers. Between the two of us, they might even read one.",
         zone=DSO))
     A(Q("dsx_infernals_in_the_basin", "Infernals in the Basin", GRASHK, 40, 40, "Grashk's",
@@ -1368,7 +1368,7 @@ def build():
         "need a scientist to tell me that a burning rock is bad. Go down into Mannoroc Coven and break the infernals.",
         [k("Coven Infernal", 5, zone=DSO)],
         "They're slow, and they hit like a falling wall, so don't be standing where they're going to swing.",
-        "The infernals are rubble, and the floor of the pit's cooling, which Dr. Bose is very happy about.\\n\\nI "
+        "The infernals are rubble, and the floor of the pit's cooling, which Dr. Bose is very happy about.\n\nI "
         "don't understand half of what she says, but I understand when she's happy. It's rare enough to notice.",
         zone=DSO))
     return out

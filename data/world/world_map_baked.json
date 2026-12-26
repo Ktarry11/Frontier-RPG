@@ -1500,6 +1500,12 @@
        "kind": "cave"
       },
       {
+       "to": "The Long Thaw",
+       "x": 45,
+       "y": 30,
+       "kind": "cave"
+      },
+      {
        "to": "The Winterfall Deeps",
        "x": 156,
        "y": 148,
@@ -5874,6 +5880,12 @@
        "continent": "caelora"
       },
       {
+       "to": "The Salt Mirror",
+       "x": 178,
+       "y": 14,
+       "continent": "caelora"
+      },
+      {
        "to": "The Rootdark",
        "x": 247,
        "y": 112,
@@ -5983,6 +5995,12 @@
       }
      ],
      "next": [
+      {
+       "to": "The Red Lagoon",
+       "x": 50,
+       "y": 10,
+       "continent": "caelora"
+      },
       {
        "to": "The Drydock Reach",
        "x": 196,
@@ -6109,6 +6127,74 @@
        "to": "The Gilded Canopy",
        "x": 199,
        "y": 141,
+       "continent": "caelora"
+      }
+     ]
+    },
+    "The Salt Mirror": {
+     "w": 236,
+     "h": 204,
+     "levels": [
+      33,
+      35
+     ],
+     "thumb": "the_salt_mirror.png",
+     "ways": [
+      {
+       "to": "The Cut",
+       "x": 46,
+       "y": 30,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Old Shore",
+       "x": 110,
+       "y": 86,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Red Lagoon",
+       "x": 12,
+       "y": 180,
+       "continent": "caelora"
+      },
+      {
+       "to": "The Stonefallen",
+       "x": 222,
+       "y": 180,
+       "continent": "caelora"
+      }
+     ]
+    },
+    "The Red Lagoon": {
+     "w": 232,
+     "h": 212,
+     "levels": [
+      35,
+      37
+     ],
+     "thumb": "the_red_lagoon.png",
+     "ways": [
+      {
+       "to": "The Morning Sun",
+       "x": 26,
+       "y": 66,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Veyrward March",
+       "x": 108,
+       "y": 204,
+       "continent": "caelora"
+      },
+      {
+       "to": "The Salt Mirror",
+       "x": 204,
+       "y": 8,
        "continent": "caelora"
       }
      ]
@@ -7763,6 +7849,12 @@
    "y": 14,
    "continent": "eastern_kingdoms"
   },
+  "The Morning Sun": {
+   "zone": "The Red Lagoon",
+   "x": 26,
+   "y": 66,
+   "continent": "caelora"
+  },
   "The Spore Gallery": {
    "zone": "The Rootdark",
    "x": 24,
@@ -7791,6 +7883,18 @@
    "zone": "The Rootdark",
    "x": 228,
    "y": 120,
+   "continent": "caelora"
+  },
+  "The Cut": {
+   "zone": "The Salt Mirror",
+   "x": 46,
+   "y": 30,
+   "continent": "caelora"
+  },
+  "The Old Shore": {
+   "zone": "The Salt Mirror",
+   "x": 110,
+   "y": 86,
    "continent": "caelora"
   },
   "Cenarion Hold": {
@@ -8259,6 +8363,12 @@
    "zone": "Winterspring North",
    "x": 44,
    "y": 148,
+   "continent": "kalimdor"
+  },
+  "The Long Thaw": {
+   "zone": "Winterspring North",
+   "x": 45,
+   "y": 30,
    "continent": "kalimdor"
   },
   "Mazthoril": {
@@ -9250,6 +9360,12 @@
    "x": 128,
    "y": 54,
    "continent": "kalimdor"
+  },
+  "The Cut: Under the Salt": {
+   "zone": "The Salt Mirror",
+   "x": 46,
+   "y": 30,
+   "continent": "caelora"
   },
   "The Foundations: The Deep Moorings": {
    "zone": "Where Theramore Was",

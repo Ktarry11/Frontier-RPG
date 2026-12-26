@@ -630,6 +630,11 @@ BACKWATER = {
     "shade": {"layer": "shade_cloud_shadows", "strength": 0.12, "tile": 20, "drift": (1.6, 0.4)},
     "glows": {"strength": 0.9},
 }
+#: the Old Light: high, and dry, and very clear (26 Dec 2026)
+OLD_LIGHT = {
+    "shade": {"layer": "shade_cloud_shadows", "strength": 0.08, "tile": 22, "drift": (1.2, 0.3)},
+    "glows": {"strength": 0.9},
+}
 #: the Slack Tide: too bright, and nothing moving (25 Dec 2026)
 SLACK_TIDE = {
     "glows": {"strength": 0.9},

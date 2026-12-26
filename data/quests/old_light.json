@@ -1,0 +1,2882 @@
+{
+  "quests": [
+    {
+      "quest_id": "oll_shoes_off",
+      "title": "Shoes Off",
+      "giver_npc_id": "oll_edge",
+      "zone": "salt_mirror",
+      "level_min": 33,
+      "level_max": 35,
+      "description": "You've got the look of somebody who's walked over a lot of things. Take them off, and put them there with the rest. It's only an inch deep, and it's harder than stone. You'll be fine. I've lived up here all my life, and there was nothing off this end but weather. Then one morning I came out with my tea, and there was a white floor, as far as I could see, and there was a man on it with a llama. They call it the Salt Mirror. By rights it ought to show you what's over your head, and that's a bright blue day. You go out and stand on it, and look straight down between your own feet. Don't do it all at once. There are three good places on the way in to town. I'd have a bit of a sit-down in between.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "salt_mirror",
+          "label": "Look down into the small pool above the town, then at the water's edge by Saltholm, then a little way out on the mirror",
+          "spots": [
+            {
+              "x": 196,
+              "y": 120,
+              "text": "It's a small pool, no bigger than a room. You look down, and it's dark. There are stars in it. You look up, and it's the middle of the day.",
+              "r": 3
+            },
+            {
+              "x": 158,
+              "y": 142,
+              "text": "You're on the edge of the big water. You know that one there, and the three in a row. You could always find those. You've not been able to find them for years.",
+              "r": 3
+            },
+            {
+              "x": 136,
+              "y": 128,
+              "text": "You walk out a little way. There's nothing under you but night, all the way down, and it holds. You catch yourself listening for something that you used to hear at about this time.",
+              "r": 3
+            }
+          ],
+          "wrong": "Tobin said to take it a bit at a time. Start with the small pool, north-east of the town."
+        }
+      ],
+      "accept_text": "If you go a bit wobbly, then look at your toes. They're always your own.",
+      "turn_in_text": "You've seen it, then. You've got that face on. I'll not ask you what was in it, it's a rule that we've got.\n\nMine's only got the one thing different. There's a star in it that my brother was looking at, the last time that we were speaking. It went out when I was nine. It's in there, though.\n\nGo on into Saltholm, and find June. She's the one who's looking down and smiling.",
+      "next_quest_id": "oll_whose_moon_is_that",
+      "reward_exp": 2120,
+      "reward_gold": 8350,
+      "unique_item_defs": [
+        {
+          "name": "Barefoot Bracers",
+          "slot": "wrist",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3,
+            "spirit": 3
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 62,
+          "required_level": 33,
+          "sell_price": 2133,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_bracer_01"
+        },
+        {
+          "name": "Barefoot Vambraces",
+          "slot": "wrist",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 8,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 150,
+          "required_level": 33,
+          "sell_price": 2133,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_bracer_16"
+        },
+        {
+          "name": "Barefoot Sash",
+          "slot": "waist",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 6
+          },
+          "secondary_stats": {
+            "nature_spell_power": 17
+          },
+          "armor_value": 31,
+          "required_level": 33,
+          "sell_price": 2346,
+          "identity": "nature",
+          "icon_id": "gear_inv_belt_20"
+        }
+      ],
+      "gear_reward_gear_level": 36,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oll_whose_moon_is_that",
+      "title": "Ten O'Clock",
+      "giver_npc_id": "oll_june",
+      "zone": "salt_mirror",
+      "level_min": 33,
+      "level_max": 35,
+      "description": "Oh, hi, sorry, just give me one second. Okay, I'm all yours. I do this at ten. I had a car full of laundry, I was driving home from school for the weekend, and I'd pulled over because of the sky. I never got there. That's my moon, right there. See the porch light? No, I guess that you wouldn't. It's not the moon that you've all got up here, with the wrong face on it. It's the real one. I found it by accident. I walked out here to be by myself, and I looked down, and I just sat. I sat right down in the water. So I got a job washing dishes, and I'm staying. You looked too, didn't you? You went kind of quiet. Go ahead, you can say it. I won't think that it's weird.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "mine",
+            "wave",
+            "hard"
+          ]
+        }
+      ],
+      "accept_text": "Everybody whispers, the first time. You don't have to whisper.",
+      "turn_in_text": "Thanks for that. Most people ask me what it is, and I don't know what it is. I just know who it's for.\n\nListen, if you're looking for work, then you should go talk to Eusebio, he runs the salt. He's got something going wrong out at the Cones. He won't say so, but he's been sharpening a rake.",
+      "next_quest_id": "oll_what_grows_back",
+      "requires_quests": [
+        "oll_shoes_off"
+      ],
+      "reward_exp": 2120,
+      "reward_gold": 8350,
+      "unique_item_defs": [
+        {
+          "name": "Moonwatcher's Mace",
+          "slot": "main_hand",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 0,
+          "required_level": 33,
+          "sell_price": 4052,
+          "identity": "strength",
+          "icon_id": "gear_inv_mace_11",
+          "weapon_damage_min": 50,
+          "weapon_damage_max": 68,
+          "attack_speed": 2.4,
+          "block_value": 0
+        },
+        {
+          "name": "Moonwatcher's Jerkin",
+          "slot": "chest",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7
+          },
+          "secondary_stats": {
+            "attack_power": 16,
+            "hit_rating": 5
+          },
+          "armor_value": 90,
+          "required_level": 33,
+          "sell_price": 4265,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_chest_leather_02"
+        },
+        {
+          "name": "Moonwatcher's Leggings",
+          "slot": "legs",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 45,
+          "required_level": 33,
+          "sell_price": 4265,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_pants_10"
+        }
+      ],
+      "gear_reward_gear_level": 36,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oll_what_grows_back",
+      "title": "It Grows Back",
+      "giver_npc_id": "oll_salter",
+      "zone": "salt_mirror",
+      "level_min": 33,
+      "level_max": 35,
+      "description": "This is how you do it. You scrape it up into a heap, as high as your chest, and you leave it, and the water runs out of the bottom. My grandfather had this same row. You take it away, and in the rainy season it all comes back as flat as a bed. We've been taking it for four hundred years, and there's ten thousand million tons. I like a job that you can't finish. But it's been growing back wrong. It used to take a season, and now it's a night. It comes up thick, and it's angry, and it's got up on its feet. I had a slab walk off with my wheelbarrow! It's as though something had hurt it. You know how your hand goes hard, if you keep on rubbing it in the same place. Would you break up a few of them for me? We'll sell what's left. It's still salt.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Salt Crust, Walking",
+          "count": 8,
+          "zone": "salt_mirror"
+        }
+      ],
+      "accept_text": "Hit it on the lines. It's all six-sided, and it wants to come apart along the edges.",
+      "turn_in_text": "That's three good heaps, and it's very clean. I'll put your name on a bag.\n\nIt's from the north-west, isn't it? They're all walking away from there. That's the Hard Pan. There are some people out there who've been digging. I took them for prospectors, and I sold them two saws.\n\nI ought to have asked what it was for. A man who buys a saw that long wants to go down.",
+      "next_quest_id": "oll_mine_went_out",
+      "requires_quests": [
+        "oll_whose_moon_is_that"
+      ],
+      "reward_exp": 2120,
+      "reward_gold": 8350,
+      "unique_item_defs": [
+        {
+          "name": "Salt-Raker's Hauberk",
+          "slot": "chest",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 144,
+          "required_level": 33,
+          "sell_price": 4265,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_chain_12"
+        },
+        {
+          "name": "Salt-Raker's Breastplate",
+          "slot": "chest",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 14,
+            "hit_rating": 6
+          },
+          "armor_value": 216,
+          "required_level": 33,
+          "sell_price": 4265,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_chest_plate10"
+        },
+        {
+          "name": "Salt-Raker's Pendant",
+          "slot": "neck",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 11,
+            "haste": 6
+          },
+          "armor_value": 0,
+          "required_level": 33,
+          "sell_price": 2559,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        }
+      ],
+      "gear_reward_gear_level": 36,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oll_mine_went_out",
+      "title": "Nothing There",
+      "giver_npc_id": "oll_mokra",
+      "zone": "salt_mirror",
+      "level_min": 33,
+      "level_max": 35,
+      "description": "They told you about me, did they? I'm the one who looks at nothing. I'd a sky down there as well. It had a big red world in it, and there was a wind that used to come over the grass at Nagrand, and you could see it come. I'm an old woman, and I'd lost that one twice already. I came up here, and there it was, and I'd go out every night and tell my mother what I'd had for my supper. It stopped in the winter. I'd gone out as usual, and there was my own face, and the clouds. I thought that I'd come to the wrong puddle. I'd like you to do something for me, and you're not to tell June. Go out on the big water. There are people's reflections out there that have come loose, and they walk about. I want to know if mine's one of them. If she is, then put her down gently. I don't like to think that she's still waiting for me to come.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Reflection, Loose",
+          "count": 7,
+          "zone": "salt_mirror"
+        }
+      ],
+      "accept_text": "They'll do whatever you do, and a bit late. So don't stand still. They like it when you stand still.",
+      "turn_in_text": "She wasn't there. You looked at all of them, and there wasn't one with a tusk gone on the left.\n\nThen she's gone in, and I'm glad of it. She'd always say, 'Mokra, it's late, come in.'\n\nI wrote it down. I write everything down, I've got it here. It was the ninth night after the first frost. I don't suppose that it's of any use to anybody. But there's a clever woman up at the Red Lagoon with a telescope, and I've thought, for a while now, that somebody ought to show it to her.",
+      "next_quest_id": "oll_the_ninth_night",
+      "requires_quests": [
+        "oll_what_grows_back"
+      ],
+      "reward_exp": 2120,
+      "reward_gold": 8350,
+      "unique_item_defs": [
+        {
+          "name": "Blanket-Bearer's Cuffs",
+          "slot": "wrist",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 14,
+            "haste": 6
+          },
+          "armor_value": 31,
+          "required_level": 33,
+          "sell_price": 2133,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_bracer_14"
+        },
+        {
+          "name": "Blanket-Bearer's Gauntlets",
+          "slot": "hands",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {
+            "attack_power": 10,
+            "hit_rating": 5
+          },
+          "armor_value": 100,
+          "required_level": 33,
+          "sell_price": 2773,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_gauntlets_30"
+        },
+        {
+          "name": "Blanket-Bearer's Grips",
+          "slot": "hands",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {
+            "attack_power": 10,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 62,
+          "required_level": 33,
+          "sell_price": 2773,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_gauntlets_30"
+        }
+      ],
+      "gear_reward_gear_level": 36,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oll_the_ninth_night",
+      "title": "The Ninth Night After the First Frost",
+      "giver_npc_id": "oll_mokra",
+      "zone": "salt_mirror",
+      "level_min": 34,
+      "level_max": 36,
+      "description": "It's only a book. It's got my suppers in it, mostly. But I've put a mark on every night that I went out, and what I could see, and there's a page where the marks stop. You'll go out by the Long White, and it's down at the far end in the south-west. You go through, and it's all different, and it's red. She came down here from a mountain, with her telescopes, and she's by herself with it. Dr. Villca, they call her. She came in here to buy bread in the autumn, and she stood next to me on the water for a time. She asked me what I'd got, and I told her. She asked me if it had been getting any fainter. I thought that it was an odd sort of question. I've been thinking about it since the winter.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ollq_book",
+          "count": 1,
+          "label": "Take Mokra's book to Dr. Amparo Villca, at the Dishes above the Red Lagoon"
+        }
+      ],
+      "accept_text": "Don't let it get wet. There's a recipe in there that I've only got the one copy of.",
+      "turn_in_text": "You're letting the light in. I'm sorry, please, sit. What is it?\n\nShe wrote it down. She wrote down *every night*. Do you know what I'd have given for this? Look, here she puts 'faint', and here it's 'faint, and it might be my eyes', and then it's three weeks of 'can't be sure'. Then there's a line.\n\nOh, no, that's right where it ought to be.\n\nI was so hoping that she'd be wrong.",
+      "next_quest_id": "oll_the_same_sum",
+      "turn_in_npc_id": "oll_astronomer",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ollq_book",
+            "name": "Mokra's Supper Book",
+            "description": "It's got a leather cover, and it smells of onions. There's a small neat mark against every night, and then there's a page where there isn't.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "oll_mine_went_out"
+      ],
+      "reward_exp": 2180,
+      "reward_gold": 8600,
+      "unique_item_defs": [
+        {
+          "name": "Date-Keeper's Handguards",
+          "slot": "hands",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "block_value": 6,
+            "defense_rating": 5
+          },
+          "armor_value": 154,
+          "required_level": 34,
+          "sell_price": 2937,
+          "identity": "bulwark",
+          "icon_id": "gear_inv_gauntlets_08"
+        },
+        {
+          "name": "Date-Keeper's Blade",
+          "slot": "main_hand",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_1h",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 0,
+          "required_level": 34,
+          "sell_price": 4292,
+          "identity": "agility",
+          "icon_id": "gear_inv_sword_08",
+          "weapon_damage_min": 52,
+          "weapon_damage_max": 70,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Date-Keeper's Robe",
+          "slot": "chest",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 21,
+            "crit_chance_spell": 7
+          },
+          "armor_value": 46,
+          "required_level": 34,
+          "sell_price": 4518,
+          "identity": "arcane_crit",
+          "icon_id": "gear_inv_shirt_black_01"
+        }
+      ],
+      "gear_reward_gear_level": 37,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oll_the_same_sum",
+      "title": "The Same Sum",
+      "giver_npc_id": "oll_astronomer",
+      "zone": "red_lagoon",
+      "level_min": 35,
+      "level_max": 37,
+      "description": "I'll tell you what it is, and then you'll wish that I hadn't. It's only light. That's all it's ever been. It left home before anything happened to us. It was already on its way, and it's still coming in, a bit at a time, and the salt catches it. Nobody down there's looking at their home. They're looking at a letter that was posted years ago. Mokra's had the furthest to come, and it's run out. So it does run out. I've got hers, and I've got a few others, and if I could get the big dish turning then I'd be able to tell you to the night. I can't, because somebody's been stealing the insides of it. There's a gang of them, all along the Dishes and down the Leg. They want the copper. They've thrown away the only part of it that matters. Would you get it back for me? And would you ask me anything you'd like to, because I've not said this out loud to anybody.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ollq_receiver",
+          "count": 5
+        },
+        {
+          "type": "kill",
+          "target": "Copper Thief",
+          "count": 6,
+          "zone": "red_lagoon"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "sure",
+            "when"
+          ]
+        }
+      ],
+      "accept_text": "It's gold on the inside, and it'll be cold. They'll have it in with the scrap.",
+      "turn_in_text": "Listen to that, it's turning! It's like a big slow door.\n\nIt's forty, it isn't forty-one. I've asked it every way that I know.\n\nIn forty nights that girl's going to go out at ten o'clock and look down, and she'll see her own face. And there's a man on the Hard Pan who's got fifty people digging. He thinks that it's a hole. He thinks that there's somewhere on the other side of it. Kwame told me, he comes up here when he can't sleep.\n\nI know what I've got to do. I'd just like somebody to go and stop that man first.",
+      "next_quest_id": "oll_a_hundred_and_twelve",
+      "requires_quests": [
+        "oll_the_ninth_night"
+      ],
+      "reward_exp": 2240,
+      "reward_gold": 8850,
+      "unique_item_defs": [
+        {
+          "name": "Star-Counter's Cap",
+          "slot": "head",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "agility": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 8,
+            "dodge_rating": 5
+          },
+          "armor_value": 80,
+          "required_level": 35,
+          "sell_price": 3823,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_44"
+        },
+        {
+          "name": "Star-Counter's Band",
+          "slot": "ring",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "haste": 5
+          },
+          "armor_value": 0,
+          "required_level": 35,
+          "sell_price": 2867,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_21"
+        },
+        {
+          "name": "Star-Counter's Coif",
+          "slot": "head",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 20,
+            "haste": 5
+          },
+          "armor_value": 129,
+          "required_level": 35,
+          "sell_price": 3823,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_helmet_39"
+        }
+      ],
+      "gear_reward_gear_level": 38,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oll_a_hundred_and_twelve",
+      "title": "A Hundred and Twelve",
+      "giver_npc_id": "oll_purser",
+      "zone": "salt_mirror",
+      "level_min": 34,
+      "level_max": 36,
+      "description": "You've been up to the doctor. She's told you, then. She told me a month ago, and I've been carrying it about like a hot plate. I was the purser. We'd left Lima at eleven at night, and we were half full, and I'd just got the coffee on. Then there wasn't any ground. The captain put her down on this, in the dark, with no lights, on a floor that he'd never seen. We didn't lose anyone. He stood at the bottom of the slide and he counted them off. A hundred and twelve. He told every one of them, 'I'm going to get you home.' He said it to their faces. I was there. In the morning the plane had gone through, and the salt had healed over it, and he looked down, and he saw the stars. He's a good man, and I don't know what to do. They've still got their boarding passes. The cutters keep them in their top pockets. Bring me what you can of them. I've a list, and I'd like to be able to cross people off it.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ollq_pass",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Salt-Cutter",
+          "count": 6,
+          "zone": "salt_mirror"
+        }
+      ],
+      "accept_text": "They're not bad people. They'll hit you with a saw, but they'll say that they're sorry.",
+      "turn_in_text": "Mrs. Ortega, fourteen A. She had the window. This is the Lindqvist boy's father. And this one's mine. I gave it to him. I'd forgotten that I'd given it to him.\n\nI stopped digging in the spring. I was down there with a bucket, and I thought, 'Kwame, it's a year, and nobody's said the word *airplane* since Christmas.' They'd got all the way around it, you know. The shape of it's still there. The plane had gone, and we'd just gone on cutting.\n\nWhat they're digging for now isn't the plane.",
+      "next_quest_id": "oll_the_cut",
+      "requires_quests": [
+        "oll_the_same_sum"
+      ],
+      "reward_exp": 2180,
+      "reward_gold": 8600,
+      "unique_item_defs": [
+        {
+          "name": "Purser's Gloves",
+          "slot": "hands",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3,
+            "spirit": 2
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 32,
+          "required_level": 34,
+          "sell_price": 2937,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_gauntlets_01"
+        },
+        {
+          "name": "Purser's Helm",
+          "slot": "head",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 188,
+          "required_level": 34,
+          "sell_price": 3614,
+          "identity": "crusader",
+          "icon_id": "gear_inv_helmet_43"
+        },
+        {
+          "name": "Purser's Greaves",
+          "slot": "feet",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 102,
+          "required_level": 34,
+          "sell_price": 2937,
+          "identity": "crusader",
+          "icon_id": "gear_inv_boots_02"
+        }
+      ],
+      "gear_reward_gear_level": 37,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oll_the_cut",
+      "title": "Straight Down",
+      "giver_npc_id": "oll_purser",
+      "zone": "salt_mirror",
+      "level_min": 35,
+      "level_max": 37,
+      "description": "There's a man named Rusk who does the cutting. He was a salt man, one of Eusebio's, and he'd never leave a job half done. The captain asked him how you'd put a hole in it, and he said that you can't, it'll close up behind you. So they've been cutting it faster. He's out along the port wing. Then there's what he's cut. Eusebio's right, it's sore. There's a great piece of it on the other side that's done nothing but heal, day and night, for a year, and it's got a sort of a mind to it now. It'll shut over the whole trench one of these nights with everybody down there. Somebody's got to take the saw off Rusk, and somebody's got to let the salt lie down. I'd go myself. They'd listen to me for about a minute, and then somebody'd hand me a bucket.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Cutter-Boss Rusk",
+          "count": 1,
+          "zone": "cut"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Salt That Healed",
+          "count": 1,
+          "zone": "cut"
+        }
+      ],
+      "accept_text": "When the salt draws itself up, get out from under. It doesn't fall, it closes.",
+      "turn_in_text": "Rusk's at the bar. Rosalba's put a beer in front of him, and he's not drunk any of it. He's looking at his hands. He told me that he hasn't seen them flat for a year.\n\nAnd the Cones have stopped walking about. Eusebio went and lay down on it with his ear to the ground. He says that it's purring.\n\nThere's only the crew left, and that's Dana. I'd hoped that she'd have talked him out of it by now.",
+      "next_quest_id": "oll_first_officer",
+      "requires_quests": [
+        "oll_a_hundred_and_twelve"
+      ],
+      "reward_exp": 2912,
+      "reward_gold": 11505,
+      "unique_item_defs": [
+        {
+          "name": "Pit-Hand's Boots",
+          "slot": "feet",
+          "item_level": 39,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 19,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 88,
+          "required_level": 35,
+          "sell_price": 4920,
+          "identity": "mender",
+          "icon_id": "gear_inv_boots_wolf"
+        },
+        {
+          "name": "Pit-Hand's Sabatons",
+          "slot": "feet",
+          "item_level": 39,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 14,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 212,
+          "required_level": 35,
+          "sell_price": 4920,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_boots_03"
+        },
+        {
+          "name": "Pit-Hand's Hood",
+          "slot": "head",
+          "item_level": 39,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "spell_power": 16,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 54,
+          "required_level": 35,
+          "sell_price": 6055,
+          "identity": "frost",
+          "icon_id": "gear_inv_helmet_02"
+        }
+      ],
+      "gear_reward_gear_level": 39,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "oll_first_officer",
+      "title": "She Has Control",
+      "giver_npc_id": "oll_purser",
+      "zone": "salt_mirror",
+      "level_min": 35,
+      "level_max": 37,
+      "description": "Dana Whitlock's the first officer. I've flown with her for six years. She does everything twice, and she writes down the time. I'll tell you something that I've not told anybody else. I was in the galley when it happened, and I'd got the curtain open. The captain froze. It was only about four seconds. She said, 'I've got it,' and she put us down, and then she said, 'You've got it,' and he's never known. He thinks that it was him. She's not told him. She hasn't told him that she thinks he's wrong about the hole, either. No, she has. She'll have said it twice, and she'll have logged it, and then she'll have picked up a shovel. She's in the nose, and she's between you and the way down. You won't get by her with an argument, because I've tried it.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "First Officer Whitlock",
+          "count": 1,
+          "zone": "cut"
+        }
+      ],
+      "accept_text": "She'll tell you what she's going to do before she does it. She can't help it. Listen for it.",
+      "turn_in_text": "She came up by herself. She handed me her log. It's all in here. 'Day three hundred and nine. I've advised the captain that I don't believe there's a way through. He thanked me.' It's there again on the next line.\n\nI said to her, 'Dana, why did you stay?' and she said, 'He'd counted a hundred and twelve, and I wasn't going to be the one to make it a hundred and eleven.'\n\nHe's gone down. He's on the other side of it, and he's by himself. She says that he's walking.",
+      "next_quest_id": "oll_the_captain",
+      "requires_quests": [
+        "oll_the_cut"
+      ],
+      "reward_exp": 2912,
+      "reward_gold": 11505,
+      "unique_item_defs": [
+        {
+          "name": "Crew-Mate's Spear",
+          "slot": "main_hand",
+          "item_level": 39,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 20
+          },
+          "secondary_stats": {
+            "attack_power": 52,
+            "haste": 17
+          },
+          "armor_value": 0,
+          "required_level": 35,
+          "sell_price": 9462,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_weapon_halberd_02",
+          "weapon_damage_min": 96,
+          "weapon_damage_max": 130,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Crew-Mate's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 39,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 18,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 108,
+          "required_level": 35,
+          "sell_price": 6055,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_shoulder_26"
+        },
+        {
+          "name": "Crew-Mate's Slippers",
+          "slot": "feet",
+          "item_level": 39,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 18,
+            "haste": 5
+          },
+          "armor_value": 44,
+          "required_level": 35,
+          "sell_price": 4920,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_boots_plate_01"
+        }
+      ],
+      "gear_reward_gear_level": 39,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "oll_the_captain",
+      "title": "This Is Your Captain",
+      "giver_npc_id": "oll_purser",
+      "zone": "salt_mirror",
+      "level_min": 36,
+      "level_max": 37,
+      "description": "They broke through on Sunday. I didn't know. Dana told me. It's nine feet of salt, and then there's nothing, there's just the sky, and it's got everything in it. There's a coast, she said, and there are lights all the way along. The captain stood there for a long time. Then he took off his jacket, and he folded it up, and he went out along the salt to find the way down to it. There isn't one. The doctor's sure. It's only light, you could walk toward it until you fell off the end. There are things out there as well. There's all of those reflections, with nobody to be, and there's that moon. If he gets as far as the end of the salt, then he'll jump. He'll think that it's his job to go first. Bring him back up to me. I don't care if you've got to knock him down to do it, and I don't believe that he'll come any other way.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "What Looks Up",
+          "count": 1,
+          "zone": "cut:_under_the_salt"
+        },
+        {
+          "type": "kill_boss",
+          "target": "Captain Lowell Pruitt",
+          "count": 1,
+          "zone": "cut:_under_the_salt"
+        }
+      ],
+      "accept_text": "He'll want you to sit down and fasten your belt. He means it kindly.",
+      "turn_in_text": "He's in the inn. He's in the last chair in the row, next to the wall. That's where he always put himself, on a flight that he wasn't flying.\n\nHe said, 'I told them, Kwame. I told every one of them.' I said that I knew that he had.\n\nI said, 'You said that you'd get them home, Lowell, and you put them down on a floor with nobody hurt, and there was a woman with soup.' I said, 'What did you think that it was going to look like?'\n\nHe's asleep now. Dana's got his shoes.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "oll_first_officer"
+      ],
+      "reward_exp": 2912,
+      "reward_gold": 11505,
+      "unique_item_defs": [
+        {
+          "name": "Homebound Spaulders",
+          "slot": "shoulder",
+          "item_level": 39,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 173,
+          "required_level": 36,
+          "sell_price": 6055,
+          "identity": "hunter",
+          "icon_id": "gear_inv_shoulder_21"
+        },
+        {
+          "name": "Homebound Pauldrons",
+          "slot": "shoulder",
+          "item_level": 39,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 18,
+            "strength": 7
+          },
+          "secondary_stats": {
+            "parry_rating": 7
+          },
+          "armor_value": 259,
+          "required_level": 36,
+          "sell_price": 6055,
+          "identity": "warden",
+          "icon_id": "gear_inv_shoulder_20"
+        },
+        {
+          "name": "Homebound Cloak",
+          "slot": "back",
+          "item_level": 39,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5
+          },
+          "secondary_stats": {
+            "attack_power": 14,
+            "hit_rating": 5
+          },
+          "armor_value": 39,
+          "required_level": 36,
+          "sell_price": 4163,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_misc_cape_04"
+        }
+      ],
+      "gear_reward_gear_level": 39,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "oll_bring_them_all",
+      "title": "Bring Them All Out",
+      "giver_npc_id": "oll_astronomer",
+      "zone": "red_lagoon",
+      "level_min": 36,
+      "level_max": 37,
+      "description": "I'm certain now, so I've got no excuse. It's forty nights. I've written it on a card. I was going to pin it to the door of the inn, and then go home and put my head under the pillow, and Kwame's told me that I can't. He says that if you've got to tell people something then you stand there while they hear it. So this is what I'd like. We'll tell all of them, and all at once, and then we'll go out on the water together. Everybody who's got something down there can have one good long look, and they'll know that it's a long look, and there'll be somebody next to them. Nobody will have to find it out by themselves at ten o'clock at night, the way that Mokra did. It'll be three hundred people standing on that crust, though, and it'll bring up everything that's loose. Would you stand with us?",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "oll_bring_them_all",
+          "count": 1,
+          "label": "Stand with the people of Saltholm at the edge of the Standing Water"
+        }
+      ],
+      "accept_text": "It's this, or it's Mokra's way, and it can't be both. You can't tell half of a town.",
+      "turn_in_text": "I had a speech. I'd got as far as 'My friends', and then June said, 'It's going to stop, isn't it?' They'd all known, or a lot of them had. They'd been so careful of each other. There wasn't one person in that town who hadn't been keeping it from somebody.\n\nWe stayed out until it got light. Rosalba brought the chairs.\n\nThere are thirty-nine left, and nobody's missed one. They go out together now. I've found out what comes after it, too, I thought that nobody would want to know, but they do. It'll be our own sky. It'll just be a mirror. It's going to be *beautiful*, you know. It always was.",
+      "next_quest_id": "oll_a_sky_for_ambrose",
+      "requires_quests": [
+        "oll_the_captain"
+      ],
+      "excludes_quests": [
+        "oll_one_at_a_time"
+      ],
+      "reward_exp": 2240,
+      "reward_gold": 8850,
+      "unique_item_defs": [
+        {
+          "name": "Last-Look Mantle",
+          "slot": "shoulder",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 8
+          },
+          "secondary_stats": {
+            "nature_spell_power": 21
+          },
+          "armor_value": 40,
+          "required_level": 36,
+          "sell_price": 3823,
+          "identity": "nature",
+          "icon_id": "gear_inv_shoulder_10"
+        },
+        {
+          "name": "Last-Look Girdle",
+          "slot": "waist",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 105,
+          "required_level": 36,
+          "sell_price": 2628,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_21"
+        },
+        {
+          "name": "Last-Look Belt",
+          "slot": "waist",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "hit_rating": 5
+          },
+          "armor_value": 66,
+          "required_level": 36,
+          "sell_price": 2628,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_14"
+        }
+      ],
+      "gear_reward_gear_level": 38,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oll_one_at_a_time",
+      "title": "One at a Time",
+      "giver_npc_id": "oll_mokra",
+      "zone": "salt_mirror",
+      "level_min": 36,
+      "level_max": 37,
+      "description": "She's told me, that clever one. She cried on my shoulder, and I gave her the soup. She wants to stand them all in a row and tell them the date. I don't say that she's wrong. But I've buried a good few people, and I never once wished that I'd been given the day. If you'd told me it was the ninth night after the frost, then I'd have had nothing out of the eight that went before it. Let them have it. I'll be out there. I'll do what I should've had done for me, and I'll sit on the bench with a blanket, and when it's somebody's turn, then I'll see it in their back, and I'll go over. If anybody asks me straight out, then I'll tell them straight. It's got to be safe for them to stand there, though. There's reflections come up right to the edge of the town, and there are cutters who haven't been told that it's over. Clear me a bit of quiet, would you?",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Reflection, Loose",
+          "count": 6,
+          "zone": "salt_mirror"
+        },
+        {
+          "type": "kill",
+          "target": "Salt-Cutter",
+          "count": 5,
+          "zone": "salt_mirror"
+        }
+      ],
+      "accept_text": "It's this, or it's the doctor's way, and it can't be both. You can always tell somebody tomorrow, but you can't untell them.",
+      "turn_in_text": "There were two last night. One was that dwarf from the kitchen. He looked for a while, and then he looked at me, and I had the blanket ready. He said, 'It was only a pit head. It was only the lamp on a pit head.' I said that I knew.\n\nThe doctor came and sat with me. She's not bad at it. She holds their hands, and she doesn't explain anything.\n\nJune asked me. She came and sat down right here, and she said, 'It's going to stop, isn't it?' So I told her, thirty-nine. She thought about it, and she said, 'Then I've got thirty-nine.' And she went out, and it was ten o'clock, and she waved.",
+      "next_quest_id": "oll_a_sky_for_ambrose",
+      "requires_quests": [
+        "oll_the_captain"
+      ],
+      "excludes_quests": [
+        "oll_bring_them_all"
+      ],
+      "reward_exp": 2240,
+      "reward_gold": 8850,
+      "unique_item_defs": [
+        {
+          "name": "Quiet-Footed Waistguard",
+          "slot": "waist",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4
+          },
+          "secondary_stats": {
+            "attack_power": 13,
+            "hit_rating": 5
+          },
+          "armor_value": 158,
+          "required_level": 36,
+          "sell_price": 2628,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_belt_05"
+        },
+        {
+          "name": "Quiet-Footed Staff",
+          "slot": "main_hand",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 16
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 44
+          },
+          "armor_value": 0,
+          "required_level": 36,
+          "sell_price": 5973,
+          "identity": "shadow",
+          "icon_id": "gear_inv_staff_32",
+          "weapon_damage_min": 29,
+          "weapon_damage_max": 39,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Quiet-Footed Sash",
+          "slot": "waist",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 33,
+          "required_level": 36,
+          "sell_price": 2628,
+          "identity": "healer",
+          "icon_id": "gear_inv_belt_12"
+        }
+      ],
+      "gear_reward_gear_level": 38,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oll_a_sky_for_ambrose",
+      "title": "A Sky for Somebody Else",
+      "giver_npc_id": "oll_photo",
+      "zone": "salt_mirror",
+      "level_min": 36,
+      "level_max": 37,
+      "description": "I've been thinking about what I'm for. I've got two thousand plates, and I take one of everybody who asks me, and you'll never guess, it keeps. I've got them all in the cold room, and they haven't faded. The light's in the glass. So whatever happens to the water, they'll have that. It's not the same, but it's something to put on a wall. There was a woman through here from a town on the coast, away over in Kalimdor. Auberdine, it's called. She told me that there's been a fog on it for three years, and nobody's seen the sky at all. There's an old fisherman there, and he sits on the pier every night with his face turned up. She let me take her plate, and she's got the most wonderful stars on it, over a harbor. I made another one. Would you take it to him? She said that everybody calls him Uncle Ambrose.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ollq_plate",
+          "count": 1,
+          "label": "Take the glass plate to Uncle Ambrose Tobin, on the pier at Auberdine"
+        }
+      ],
+      "accept_text": "Hold it up to a lamp. You've got to have something behind it.",
+      "turn_in_text": "What's this, my love? It's a bit of window.\n\nHold it up to the lamp, she said?\n\nWell, now, that's the Plough. That's the Plough over Lunenburg, and there's the Pole Star, and there's the light on Battery Point, and it's *lit*. I've come in under that for sixty years.\n\nI can't see it here. I've sat out, and I've sat out. I'd got so that I thought I'd made it up.\n\nI'll put it in the kitchen window. We'll have the lamp behind it of an evening. Then if there's anybody out there in this, they'll have something to steer by.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "dsh_oldman",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ollq_plate",
+            "name": "Glass Plate of a Harbor at Night",
+            "description": "It looks like nothing at all until you've got a light behind it.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "oll_bring_them_all",
+        "oll_one_at_a_time"
+      ],
+      "reward_exp": 2240,
+      "reward_gold": 8850,
+      "unique_item_defs": [
+        {
+          "name": "Plate-Carrier's Breeches",
+          "slot": "legs",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 95,
+          "required_level": 36,
+          "sell_price": 4778,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_pants_08"
+        },
+        {
+          "name": "Plate-Carrier's Pendant",
+          "slot": "neck",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11,
+            "hit_rating": 5
+          },
+          "armor_value": 0,
+          "required_level": 36,
+          "sell_price": 2867,
+          "identity": "physical",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        },
+        {
+          "name": "Plate-Carrier's Legguards",
+          "slot": "legs",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 8,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 20,
+            "haste": 5
+          },
+          "armor_value": 152,
+          "required_level": 36,
+          "sell_price": 4778,
+          "identity": "healer",
+          "icon_id": "gear_inv_pants_05"
+        }
+      ],
+      "gear_reward_gear_level": 38,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oll_dont_lick_the_walls",
+      "title": "Please Don't Lick the Walls",
+      "giver_npc_id": "oll_innkeeper",
+      "zone": "salt_mirror",
+      "level_min": 33,
+      "level_max": 35,
+      "description": "Everything that you see's made of salt. My husband cut the blocks, and it took him two years, and it's stood up for thirty. You mustn't get it wet, and you mustn't lean on it in a warm coat, and you mustn't lick it. I tell everybody, and everybody does it. I've got a corner in the dining room that's worn right away, and it's all *tourists*. Now it's lizards. They've got blue tails, and they're as long as a horse, and they come up to the back wall at night and they lick! I can hear them through my pillow. They've gone clean through into the linen cupboard. Would you send some of them off? Eusebio says that they're a protected species. I said to him, 'So am I.'",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Blue-Tailed Skink",
+          "count": 7,
+          "zone": "salt_mirror"
+        },
+        {
+          "type": "fetch",
+          "target": "ollq_tail",
+          "count": 4
+        }
+      ],
+      "accept_text": "They'll drop their tail when you catch hold of it, and then you'll be standing there with a tail.",
+      "turn_in_text": "Is it still moving? Take it out of my dining room, please!\n\nI slept like a stone. I've put a new block in the cupboard, and Teofilo's painted a lizard on it with a line through it. I don't believe that they can read, but it's made me feel better.\n\nThere was a man at breakfast who asked me if the walls were really salt. I watched him. He waited until I'd gone into the kitchen.",
+      "next_quest_id": "oll_a_room_for_mokra",
+      "reward_exp": 2120,
+      "reward_gold": 8350,
+      "unique_item_defs": [
+        {
+          "name": "Hotel-Keeper's Leggings",
+          "slot": "legs",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "spell_power": 13,
+            "crit_chance_spell": 7
+          },
+          "armor_value": 45,
+          "required_level": 33,
+          "sell_price": 4265,
+          "identity": "battlemage",
+          "icon_id": "gear_inv_pants_07"
+        },
+        {
+          "name": "Hotel-Keeper's Legplates",
+          "slot": "legs",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 216,
+          "required_level": 33,
+          "sell_price": 4265,
+          "identity": "crusader",
+          "icon_id": "gear_inv_pants_12"
+        },
+        {
+          "name": "Hotel-Keeper's Wristguards",
+          "slot": "wrist",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "nature_spell_power": 14,
+            "haste": 5
+          },
+          "armor_value": 100,
+          "required_level": 33,
+          "sell_price": 2133,
+          "identity": "storm",
+          "icon_id": "gear_inv_bracer_14"
+        }
+      ],
+      "gear_reward_gear_level": 36,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oll_a_room_for_mokra",
+      "title": "A Room for Mokra",
+      "giver_npc_id": "oll_innkeeper",
+      "zone": "salt_mirror",
+      "level_min": 33,
+      "level_max": 35,
+      "description": "I've got a guest who won't come in. She paid me for a month, in the autumn, and she's never slept in the bed. It's the old orc lady. She sits out there on that bench until it's nearly light, and then she goes and walks up and down. I've put a hot brick in her bed every night since the winter, and every morning it's cold and it's in the same place. I don't know what I've done. I thought that it might be the mattress. I'd ask her, but she's got a way of looking at you as though you were a very long way off. Take her this blanket. It's vicuna, it was my mother's, and there's nothing warmer. Say that it's part of the room. If she thinks that it's a present, then she'll give it back.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ollq_blanket",
+          "count": 1,
+          "label": "Take the vicuna blanket to Old Mokra, on her bench at the west side of Saltholm"
+        }
+      ],
+      "accept_text": "Don't stay and watch her put it on. She'd hate that.",
+      "turn_in_text": "It's part of the room, is it? That's what she said.\n\nThat's never part of the room. That's somebody's mother's. I know what a thing feels like when it's been somebody's mother's.\n\nI don't sleep, that's all. There's nothing the matter with her bed. I'd got used to stopping up late, and then I'd got nothing to stop up for, and I didn't know how to stop.\n\nTell her that I'll come in tonight. Tell her that she can leave out the brick.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "oll_mokra",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ollq_blanket",
+            "name": "Vicuna Blanket",
+            "description": "You can hardly feel that you're holding it, and your hands have gone warm.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "oll_dont_lick_the_walls"
+      ],
+      "reward_exp": 2120,
+      "reward_gold": 8350,
+      "unique_item_defs": [
+        {
+          "name": "Key-Holder's Bracers",
+          "slot": "wrist",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 62,
+          "required_level": 33,
+          "sell_price": 2133,
+          "identity": "feral",
+          "icon_id": "gear_inv_bracer_17"
+        },
+        {
+          "name": "Key-Holder's Vambraces",
+          "slot": "wrist",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5
+          },
+          "secondary_stats": {
+            "attack_power": 13,
+            "haste": 5
+          },
+          "armor_value": 150,
+          "required_level": 33,
+          "sell_price": 2133,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_bracer_19"
+        },
+        {
+          "name": "Key-Holder's Cuffs",
+          "slot": "wrist",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "holy_spell_power": 17
+          },
+          "armor_value": 31,
+          "required_level": 33,
+          "sell_price": 2133,
+          "identity": "holy",
+          "icon_id": "gear_inv_bracer_13"
+        }
+      ],
+      "gear_reward_gear_level": 36,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oll_condors",
+      "title": "Ten Feet of Shadow",
+      "giver_npc_id": "oll_edge",
+      "zone": "salt_mirror",
+      "level_min": 33,
+      "level_max": 35,
+      "description": "I walk the edge every morning. I've got a stick, and I give it a poke, and if it sounds all right then I give it another. That's all of it. You'd be surprised how many people want to come and stand right at the rim and look over. I say to them, 'It's nine miles. It's the same view if you stand here.' Now I've got condors. They came with it. They've got a wing on them as long as my boat, and they don't flap, they only lean. They've worked out that if they come over low, with the sun behind them, then people step back. I had a woman from the Undercity go off on Thursday, and she was very nice about it, she'd got a parachute. The next one won't have. Would you go along the rim, and teach them some manners?",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Rim Condor",
+          "count": 7,
+          "zone": "salt_mirror"
+        }
+      ],
+      "accept_text": "Watch the ground, and not the sky. You'll see the shadow a good second before you hear it.",
+      "turn_in_text": "That's a lot better. I did the whole of the east side this morning, and I only had the one look at me, and he was thinking about it.\n\nIt's holding, you know. I've poked every inch of it for three years. I kept on expecting it to fall off. You would, wouldn't you, if somebody put down something that size on the edge of your garden.\n\nI'd miss it now. I'd not known that I was lonely.",
+      "next_quest_id": null,
+      "reward_exp": 2120,
+      "reward_gold": 8350,
+      "unique_item_defs": [
+        {
+          "name": "Rim-Walker's Hatchet",
+          "slot": "main_hand",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "axe_1h",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 14,
+            "hit_rating": 5
+          },
+          "armor_value": 0,
+          "required_level": 33,
+          "sell_price": 4052,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_axe_17",
+          "weapon_damage_min": 50,
+          "weapon_damage_max": 68,
+          "attack_speed": 2.5,
+          "block_value": 0
+        },
+        {
+          "name": "Rim-Walker's Jerkin",
+          "slot": "chest",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 16,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 90,
+          "required_level": 33,
+          "sell_price": 4265,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_chest_leather_06"
+        },
+        {
+          "name": "Rim-Walker's Robe",
+          "slot": "chest",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 45,
+          "required_level": 33,
+          "sell_price": 4265,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_shirt_01"
+        }
+      ],
+      "gear_reward_gear_level": 36,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oll_nine_hundred_years",
+      "title": "Nine Hundred Years Old",
+      "giver_npc_id": "oll_guide",
+      "zone": "salt_mirror",
+      "level_min": 33,
+      "level_max": 35,
+      "description": "This is Incahuasi. The old people called it the Inca's House, and the tourists call it Fish Island, because of the shape. You can only see it from the plane. That one there's the grandfather. It's a finger's width in a year, and you can count it up. When he was as high as your knee, there were men running along here with messages tied up in string. They flower for one night, and it's a white one, as big as a plate. The bats came for it, at home. There aren't any bats. I do it myself, with a paintbrush. I start at sundown and I go from the one to the next, and I've usually done by four. But I've got scorpions this year, and they're climbing up and nipping off the buds. I'm on a ladder in the dark, with a paintbrush! Would you clear them off the hill? Bring me any of the flowers that you find, too. I might still be able to use them.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hill Scorpion",
+          "count": 7,
+          "zone": "salt_mirror"
+        },
+        {
+          "type": "fetch",
+          "target": "ollq_flower",
+          "count": 4
+        }
+      ],
+      "accept_text": "They go under the flat stones when it's hot. Give the stone a kick first, and then stand back.",
+      "turn_in_text": "These'll do nicely. There's still dust on this one, look, it's like gold. I'll do the grandfather tonight.\n\nHe'll have fruit by the end of the summer. Then I'll put the seeds in, down there by the tail, where it's sandy. They'll be as high as my knee when I'm dead, and my grandson's dead, and *his* grandson.\n\nSomebody did it for me, didn't they? They weren't thinking of me. They were only thinking that somebody'd be here.",
+      "next_quest_id": "oll_the_reef",
+      "reward_exp": 2120,
+      "reward_gold": 8350,
+      "unique_item_defs": [
+        {
+          "name": "Island Guide's Hauberk",
+          "slot": "chest",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 144,
+          "required_level": 33,
+          "sell_price": 4265,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_09"
+        },
+        {
+          "name": "Island Guide's Breastplate",
+          "slot": "chest",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "block_value": 9,
+            "defense_rating": 5
+          },
+          "armor_value": 216,
+          "required_level": 33,
+          "sell_price": 4265,
+          "identity": "bulwark",
+          "icon_id": "gear_inv_chest_plate03"
+        },
+        {
+          "name": "Island Guide's Band",
+          "slot": "ring",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3
+          },
+          "secondary_stats": {
+            "attack_power": 8,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 0,
+          "required_level": 33,
+          "sell_price": 2559,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_jewelry_ring_19"
+        }
+      ],
+      "gear_reward_gear_level": 36,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oll_the_reef",
+      "title": "It Heard You Splash",
+      "giver_npc_id": "oll_guide",
+      "zone": "salt_mirror",
+      "level_min": 33,
+      "level_max": 35,
+      "description": "Put your hand on this. It's rough, isn't it? It's not stone, it's coral. The whole hill's a reef, all the way down. There was a lake here once that you couldn't have seen across. Forty thousand years ago it dried up, and it left the salt, and it left this. I've got a cave where I used to take the school parties. There's a clam in there that you could sleep in. I went in last week, and it was wet. There's pools in there now. And the coral had moved. I know every bit of that cave, and there was a piece of it in the doorway, and it was as tall as a truck, and it had its arms out. It wasn't after me. It was reaching for the water. It was a living thing for nine thousand years, and somebody's gone and splashed. I can't have children in there. Would you go and tell it that it's not come back?",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Reef, Remembering",
+          "count": 1,
+          "zone": "old_shore"
+        }
+      ],
+      "accept_text": "It'll open right out, like a hand. That's when you want to be behind it.",
+      "turn_in_text": "It's lain down again, has it? In the back, where the deep part was?\n\nThat's where I would've gone.\n\nI took a bucket in there afterward, and I filled up the clam. It's only a clam's worth. I thought that it could have that. I sat with it for a bit.\n\nIt's a funny thing. Everybody's out there looking down at something that was over a long time ago, and I'd got one in the hill the whole time.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "oll_nine_hundred_years"
+      ],
+      "reward_exp": 2756,
+      "reward_gold": 10855,
+      "unique_item_defs": [
+        {
+          "name": "Reef-Walker's Gloves",
+          "slot": "hands",
+          "item_level": 37,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "frost_spell_power": 22
+          },
+          "armor_value": 42,
+          "required_level": 33,
+          "sell_price": 4405,
+          "identity": "frost",
+          "icon_id": "gear_inv_gauntlets_05"
+        },
+        {
+          "name": "Reef-Walker's Gauntlets",
+          "slot": "hands",
+          "item_level": 37,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 15,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 134,
+          "required_level": 33,
+          "sell_price": 4405,
+          "identity": "mail_caster",
+          "icon_id": "gear_inv_gauntlets_08"
+        },
+        {
+          "name": "Reef-Walker's Grips",
+          "slot": "hands",
+          "item_level": 37,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 11,
+            "agility": 7
+          },
+          "secondary_stats": {
+            "dodge_rating": 5
+          },
+          "armor_value": 84,
+          "required_level": 33,
+          "sell_price": 4405,
+          "identity": "bear",
+          "icon_id": "gear_inv_gauntlets_05"
+        }
+      ],
+      "gear_reward_gear_level": 37,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "oll_a_blade_that_keeps",
+      "title": "Something That Doesn't Rust",
+      "giver_npc_id": "oll_smith",
+      "zone": "salt_mirror",
+      "level_min": 33,
+      "level_max": 35,
+      "description": "Look at that! That was a good axe! It belonged to a lad who'd left it out for *one night*. I could push my thumb through it. I've been smithing for ninety years, and I've had fires, and I've had floods, and I've never been so insulted by a place in all my life. I'll not be beaten by a condiment. It wants silver in it. My grandmother did the fittings on a boat that way, and it's still going. You put a skin of it over the iron, as thin as an eggshell, and the salt can't get its teeth in. There's silver in the rocks, out at the edges of the flat and over in the red country. You bring me some of that. I'll do Eusebio's rakes, and then I'll do yours, and then I'm going to do every hinge in this town.",
+      "objectives": [
+        {
+          "type": "gather",
+          "target": "ore_silver",
+          "count": 4
+        }
+      ],
+      "accept_text": "It's the dull gray stuff that looks as though it's not worth the trouble. That's how it's lasted.",
+      "turn_in_text": "That's the stuff. Give me an hour.\n\nThere, now look at it. I've had that rake lying in a bucket of brine since breakfast, and you could shave in it.\n\nDo you know, I went and had a look at my own sky last night. I've been here for two years, and I'd never bothered. There was a chimney in it. It was *our* chimney. It wanted sweeping.\n\nI'll do the hinges tomorrow.",
+      "next_quest_id": null,
+      "reward_exp": 2120,
+      "reward_gold": 8350,
+      "unique_item_defs": [
+        {
+          "name": "Rust-Proof Cap",
+          "slot": "head",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 17,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 76,
+          "required_level": 33,
+          "sell_price": 3412,
+          "identity": "mender",
+          "icon_id": "gear_inv_helmet_02"
+        },
+        {
+          "name": "Rust-Proof Cloak",
+          "slot": "back",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 27,
+          "required_level": 33,
+          "sell_price": 2346,
+          "identity": "agility",
+          "icon_id": "gear_inv_misc_cape_20"
+        },
+        {
+          "name": "Rust-Proof Coif",
+          "slot": "head",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 5,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 12,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 122,
+          "required_level": 33,
+          "sell_price": 3412,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_helmet_40"
+        }
+      ],
+      "gear_reward_gear_level": 36,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oll_quinoa",
+      "title": "My Aunt's Feet",
+      "giver_npc_id": "oll_cook",
+      "zone": "salt_mirror",
+      "level_min": 33,
+      "level_max": 35,
+      "description": "You put the potato out on the roof in the winter, and it freezes, and in the morning you tread on it, and then you do that for a week. It comes up as light as a cork, and it'll keep for ten years. We call that *chuno*. My aunt did it with her bare feet. She'd got the best feet in Potosi for a potato. I've still got a sack of hers. I'm making it last. I'm short of something green, though. I've been doing without, and people have been very good about it, and I've been watching them chew. There's a red one that they call kingsblood, and it grows around the edges of the lagoon and up in the red country. It's a bit like what my mother put in. It's not the same. I put in more salt and I don't think about it. Could you get me an armful?",
+      "objectives": [
+        {
+          "type": "gather",
+          "target": "herb_kingsblood",
+          "count": 5
+        }
+      ],
+      "accept_text": "Pick the small ones. The big ones don't taste of anything but coins.",
+      "turn_in_text": "Give it here. I'll just tear it, you don't want to cut it.\n\nGo on, sit down with it. Well, what do you think?\n\nThat's *nearly* it. That's nearer than I've been. If you shut your eyes, and you had a bit of a cold, that's my mother's.\n\nI gave a bowl of it to the captain's lot, out on the Hard Pan. They ate it standing up. There was one old lady who put down her spoon, and she said, 'Oh, I'd forgotten that I was hungry.'",
+      "next_quest_id": null,
+      "reward_exp": 2120,
+      "reward_gold": 8350,
+      "unique_item_defs": [
+        {
+          "name": "Soup-Stirrer's Slippers",
+          "slot": "feet",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 6
+          },
+          "secondary_stats": {
+            "nature_spell_power": 17
+          },
+          "armor_value": 31,
+          "required_level": 33,
+          "sell_price": 2773,
+          "identity": "nature",
+          "icon_id": "gear_inv_boots_07"
+        },
+        {
+          "name": "Soup-Stirrer's Helm",
+          "slot": "head",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5
+          },
+          "secondary_stats": {
+            "attack_power": 13,
+            "hit_rating": 5
+          },
+          "armor_value": 183,
+          "required_level": 33,
+          "sell_price": 3412,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_helmet_15"
+        },
+        {
+          "name": "Soup-Stirrer's Greaves",
+          "slot": "feet",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {
+            "attack_power": 11,
+            "hit_rating": 5
+          },
+          "armor_value": 100,
+          "required_level": 33,
+          "sell_price": 2773,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_boots_05"
+        }
+      ],
+      "gear_reward_gear_level": 36,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oll_seat_thirty_one_c",
+      "title": "Seat 31C",
+      "giver_npc_id": "oll_purser",
+      "zone": "salt_mirror",
+      "level_min": 34,
+      "level_max": 36,
+      "description": "Where did you get that? That's one of ours. It's the card from the seat pocket, with the exits on it. It's got writing on the back. Do you mind if I sit down?\n\nIt's Mr. Abiola. He was in thirty-one C, on the aisle, because of his knee. 'My dear Funmi. I'm digging a hole, and you'd laugh at me. I've got a blister, and I'm sixty-eight, and I'm the slowest one here, and they let me hold the lamp. I looked down tonight and I could see our street. Your light was on. You always leave it on.' It goes on like that, all the way around the edge. He'll have dropped it. He'll be beside himself. He's in with the rest of them, down in the trench, and I can't get to him for those blocks that get up and walk. If you could thin them out a bit, down in the starboard side, then I could get in there with a chair for him. I'd like to give it back to him myself.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Block That Got Up",
+          "count": 5,
+          "zone": "cut"
+        }
+      ],
+      "accept_text": "He's got a brown cardigan on. If you see him, tell him that I've got it, and that I've only read the front.",
+      "turn_in_text": "I found him. He was sitting on an upturned bucket, and he was holding the lamp up for nobody, they'd all gone off for their break.\n\nI gave it to him, and he said, 'Did you read it?' and I said, 'Only the front.' And he said, 'It's a good thing. The back's all about her cooking.'\n\nHe's in room nine. He's got a bed next to the window. He's asked me if we could leave a light on in it, at night. I said that we could do that.",
+      "next_quest_id": null,
+      "reward_exp": 2180,
+      "reward_gold": 8600,
+      "unique_item_defs": [
+        {
+          "name": "Letter-Finder's Boots",
+          "slot": "feet",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {
+            "attack_power": 11,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 64,
+          "required_level": 34,
+          "sell_price": 2937,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_boots_plate_06"
+        },
+        {
+          "name": "Letter-Finder's Sabatons",
+          "slot": "feet",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 10,
+            "strength": 7
+          },
+          "secondary_stats": {
+            "parry_rating": 5
+          },
+          "armor_value": 154,
+          "required_level": 34,
+          "sell_price": 2937,
+          "identity": "warden",
+          "icon_id": "gear_inv_boots_plate_07"
+        },
+        {
+          "name": "Letter-Finder's Mantle",
+          "slot": "shoulder",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 39,
+          "required_level": 34,
+          "sell_price": 3614,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_shoulder_20"
+        }
+      ],
+      "gear_reward_gear_level": 37,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oll_your_own_self",
+      "title": "It Took My Chair",
+      "giver_npc_id": "oll_shop",
+      "zone": "salt_mirror",
+      "level_min": 34,
+      "level_max": 35,
+      "description": "I'm going to tell you something, and I'd like you not to laugh. I went out on the water with my chair, and I sat down, and I got up to fetch my hat. When I turned around, there was somebody sitting in it. It was me. He'd got my jacket on, and it fitted him better. He'd got a better hat! He nodded at me, as if I'd come to read the meter. He's been out there ever since. He does everybody. He'll be you, if you go. He'll do what you do, and he'll be a small bit better at it, and he'll look sorry for you. Sele says that there's one of those in there for each of us, and that this one's got tired of waiting to be told what to do. I want my chair back. I don't want to know what he'd have done with the shop.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Your Own Good Self",
+          "count": 1,
+          "zone": "salt_mirror"
+        }
+      ],
+      "accept_text": "Do something stupid. I mean it. He won't want to copy it, and it'll put him off.",
+      "turn_in_text": "That's my chair. It's still warm, I don't like that.\n\nWhat did you do? You fell over? *On purpose?* Did he do it too?\n\nHe *thought* about it! That's what I can't stand about him, he'd think about it.\n\nI've had a good look at the shop. I've moved the hats to the front, and I've done the window. I know that I said that I didn't want to know. I could just sort of tell, from how he was sitting.",
+      "next_quest_id": null,
+      "reward_exp": 2120,
+      "reward_gold": 8350,
+      "unique_item_defs": [
+        {
+          "name": "Second-Best Tome",
+          "slot": "off_hand",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "armor_value": 0,
+          "required_level": 34,
+          "sell_price": 2559,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_tome_1",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Second-Best Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 76,
+          "required_level": 34,
+          "sell_price": 3412,
+          "identity": "agility",
+          "icon_id": "gear_inv_shoulder_17"
+        },
+        {
+          "name": "Second-Best Sash",
+          "slot": "waist",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "spell_power": 9,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 31,
+          "required_level": 34,
+          "sell_price": 2346,
+          "identity": "battlemage",
+          "icon_id": "gear_inv_belt_21"
+        }
+      ],
+      "gear_reward_gear_level": 36,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oll_pink",
+      "title": "What Makes Them Pink",
+      "giver_npc_id": "oll_tech",
+      "zone": "red_lagoon",
+      "level_min": 35,
+      "level_max": 37,
+      "description": "It's the lake. There's a sort of a weed that grows in it, and it's red, and they stand there with their heads upside down and strain it out. That's all they eat. They're born gray! They go pink because that's what's for dinner. I find that very cheering, I don't know why. I've got a hundred tons of broken telescope, and I go down there at lunch and look at a bird that's the color of its own soup. There's foxes getting the eggs. They nest out on the white part, on a little heap of mud, and it's one egg each, and they take it in turns to sit. The foxes aren't being wicked. It's only that there used to be fewer of them, and there used to be other things to eat. I've no idea what happens if a whole year goes by with no gray ones. Would you go around the shore for me? If you find an egg that they've not broken, then put it back on a heap. They'll take it. They're not fussy about whose it is.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Andean Fox",
+          "count": 7,
+          "zone": "red_lagoon"
+        },
+        {
+          "type": "fetch",
+          "target": "ollq_egg",
+          "count": 3
+        }
+      ],
+      "accept_text": "Don't run, or the whole lot'll go up. It's very beautiful, and it's no use to anybody.",
+      "turn_in_text": "You got three of them! Did you see who took them?\n\nThe one with the bent leg? She's been sitting on an empty heap since Monday. I had to stop going down there.\n\nThe doctor told me about the forty nights. She thought that I'd want to go home and look. I've been, I had a look. It was a car park in Pune, and it was raining. I came back up here.\n\nThere'll be gray ones by the time it stops. I'd rather look at that.",
+      "next_quest_id": "oll_three_dishes",
+      "reward_exp": 2240,
+      "reward_gold": 8850,
+      "unique_item_defs": [
+        {
+          "name": "Bird-Minder's Spaulders",
+          "slot": "shoulder",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 14,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 129,
+          "required_level": 35,
+          "sell_price": 3823,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_shoulder_25"
+        },
+        {
+          "name": "Bird-Minder's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 193,
+          "required_level": 35,
+          "sell_price": 3823,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_05"
+        },
+        {
+          "name": "Bird-Minder's Pendant",
+          "slot": "neck",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 16
+          },
+          "armor_value": 0,
+          "required_level": 35,
+          "sell_price": 2867,
+          "identity": "arcane",
+          "icon_id": "gear_inv_jewelry_necklace_10"
+        }
+      ],
+      "gear_reward_gear_level": 38,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oll_three_dishes",
+      "title": "Point It at Something",
+      "giver_npc_id": "oll_tech",
+      "zone": "red_lagoon",
+      "level_min": 35,
+      "level_max": 37,
+      "description": "Right, I've had my lunch, and I'm not going to cry about it. There were sixty-six of these, on a plateau, and you ran them all together, and it was the same as if you'd got one that was sixteen kilometers across. I've got three. One of them's pointing at the floor. But you can do quite a lot with three, if they all look at the same place. There's a crank on the back of each, and it's got to be done by hand, and it's got to be done in order, or they'll fight. You start with the west one, and you turn it until it clicks. Then it's the east one. Then you come back and do the big one in the middle. I'll be in here with the headphones on. I'm not expecting anything. I'd only like to hear it *hum*.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "red_lagoon",
+          "label": "Turn the west dish, then the east dish, then the big one in the middle",
+          "spots": [
+            {
+              "x": 98,
+              "y": 38,
+              "text": "You find the crank, and you put your back into it. It groans, and a bird flies out, and the whole thing starts to come around, and then it clicks.",
+              "r": 3
+            },
+            {
+              "x": 142,
+              "y": 34,
+              "text": "This one's stiffer. There's a lunchbox jammed in the gears, and it's got a name on it, and the name isn't Priyanka. You pull it out, and it clicks.",
+              "r": 3
+            },
+            {
+              "x": 118,
+              "y": 36,
+              "text": "It's the big one. You turn it, and all three of them move at once, very slowly, like people looking up. Then somebody inside the hut screams.",
+              "r": 3
+            }
+          ],
+          "wrong": "They've got to be done in order. Priyanka said west, and then east, and then the middle."
+        }
+      ],
+      "accept_text": "If it bites, then you've got your sleeve in it.",
+      "turn_in_text": "Come here, quick, put this on your ear. Can you hear that?\n\nIt's a man. He's reading the weather! He's saying that there's a front coming in, and that people ought to take in their washing. It's *years* old. It left before we did, it's only just got here.\n\nI know him. He did the early one. I used to get dressed to that man.\n\nDon't tell me what it means. I know what it means, I'm an engineer. Just let me have it until he's finished with the tides.",
+      "next_quest_id": "oll_dead_air",
+      "requires_quests": [
+        "oll_pink"
+      ],
+      "reward_exp": 2240,
+      "reward_gold": 8850,
+      "unique_item_defs": [
+        {
+          "name": "Signal-Finder's Leggings",
+          "slot": "legs",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "holy_spell_power": 25
+          },
+          "armor_value": 47,
+          "required_level": 35,
+          "sell_price": 4778,
+          "identity": "holy",
+          "icon_id": "gear_inv_pants_wolf"
+        },
+        {
+          "name": "Signal-Finder's Girdle",
+          "slot": "waist",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4,
+            "spirit": 3
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 105,
+          "required_level": 35,
+          "sell_price": 2628,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_belt_04"
+        },
+        {
+          "name": "Signal-Finder's Belt",
+          "slot": "waist",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 66,
+          "required_level": 35,
+          "sell_price": 2628,
+          "identity": "healer",
+          "icon_id": "gear_inv_belt_21"
+        }
+      ],
+      "gear_reward_gear_level": 38,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oll_dead_air",
+      "title": "Between the Stations",
+      "giver_npc_id": "oll_tech",
+      "zone": "red_lagoon",
+      "level_min": 36,
+      "level_max": 37,
+      "description": "I had it for three nights. I had the weather, and there was a bit of a football match, and there was a woman singing, and I don't know who she was. Then there was something else on the line. It sounds like static, and then it doesn't. It's got words in it, only they're bits of other people's. It said my name, and it used the football man for the first half and the singer for the second. It's come down the dish. I think that it was out there in the gap, where there's no station, and we went and pointed something at it. It's up here now, going around the pads at night, and it turns itself up. I can't get the weather for it. I'm not frightened of it, I'm *furious*. I waited three years for that. Go and find where it's got to, would you, and switch it off.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Voice Between the Stations",
+          "count": 1,
+          "zone": "red_lagoon"
+        }
+      ],
+      "accept_text": "It goes quiet right before it does something. If you can hear yourself think, then it's time to duck.",
+      "turn_in_text": "Oh, that's lovely, that's proper silence. You can hear the wires.\n\nHe came back on. He did the tides, and then he said, 'And that's all from me.' He always says that. I said, 'Thank you,' out loud, like an idiot.\n\nI've written it all out. I'm going to read it, down at the inn, for anybody who'd like it. I know that it's three years old. People have asked me what the weather was going to be, the day after. They never got to find out.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "oll_three_dishes"
+      ],
+      "reward_exp": 2912,
+      "reward_gold": 11505,
+      "unique_item_defs": [
+        {
+          "name": "Static-Breaker's Waistguard",
+          "slot": "waist",
+          "item_level": 39,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 212,
+          "required_level": 36,
+          "sell_price": 4163,
+          "identity": "crusader",
+          "icon_id": "gear_inv_belt_20"
+        },
+        {
+          "name": "Static-Breaker's Shield",
+          "slot": "off_hand",
+          "item_level": 39,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "spell_power": 15,
+            "crit_chance_spell": 6
+          },
+          "armor_value": 238,
+          "required_level": 36,
+          "sell_price": 6055,
+          "identity": "battlemage",
+          "icon_id": "gear_inv_shield_01",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 27
+        },
+        {
+          "name": "Static-Breaker's Cuffs",
+          "slot": "wrist",
+          "item_level": 39,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 22
+          },
+          "armor_value": 44,
+          "required_level": 36,
+          "sell_price": 3785,
+          "identity": "void",
+          "icon_id": "gear_inv_bracer_19"
+        }
+      ],
+      "gear_reward_gear_level": 39,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "oll_down_off_the_hill",
+      "title": "Ten and Reina",
+      "giver_npc_id": "oll_herder",
+      "zone": "red_lagoon",
+      "level_min": 35,
+      "level_max": 37,
+      "description": "I've got eleven. That's ten, and there's Reina. You don't count Reina, she counts you. I take them up on the hill in the morning, where it's dry, and I bring them down here at night to the wet. It's good grass, it's the only good grass there is. My mother did it, and her mother, and I don't know that anybody ever told us to. It's getting them down that's the trouble. It's the last mile, when the light's going. The foxes used to run when they saw me. They've got bolder, and there are such a lot of them, and I'm fifty-seven, and I've only the one good arm for a sling. I lost Paloma that way on Friday. I don't want to talk about Paloma. If there was somebody to stand down here at the bottom, by the water, while I bring them in, then I believe that I could do it.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "oll_down_off_the_hill",
+          "count": 1,
+          "label": "Stand on the Bofedal while Justa brings the herd down"
+        }
+      ],
+      "accept_text": "Stand up straight, and don't look at Reina.",
+      "turn_in_text": "Ten, and Reina. That's all of them, that's every one!\n\nShe stood next to you. She doesn't do that. She didn't do that for my husband.\n\nI'll make you a tassel. It's red and it's green, and it goes through the ear. If you'd sooner not, then I'll put it on your bag. It's so that the mountain knows whose you are.\n\nIt doesn't matter which mountain. They all talk to each other.",
+      "next_quest_id": "oll_the_grey_cat",
+      "reward_exp": 2240,
+      "reward_gold": 8850,
+      "unique_item_defs": [
+        {
+          "name": "Tassel-Tier's Breeches",
+          "slot": "legs",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "haste": 5
+          },
+          "armor_value": 95,
+          "required_level": 35,
+          "sell_price": 4778,
+          "identity": "feral",
+          "icon_id": "gear_inv_pants_05"
+        },
+        {
+          "name": "Tassel-Tier's Band",
+          "slot": "ring",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 16
+          },
+          "armor_value": 0,
+          "required_level": 35,
+          "sell_price": 2867,
+          "identity": "arcane",
+          "icon_id": "gear_inv_jewelry_ring_10"
+        },
+        {
+          "name": "Tassel-Tier's Legguards",
+          "slot": "legs",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 16
+          },
+          "secondary_stats": {
+            "crit_chance_spell": 6,
+            "haste": 5
+          },
+          "armor_value": 152,
+          "required_level": 35,
+          "sell_price": 4778,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_01"
+        }
+      ],
+      "gear_reward_gear_level": 38,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oll_the_grey_cat",
+      "title": "The Grey Cat",
+      "giver_npc_id": "oll_herder",
+      "zone": "red_lagoon",
+      "level_min": 36,
+      "level_max": 37,
+      "description": "It wasn't a fox that took Paloma. I've let everybody think so, because if I said it, then they'd none of them walk to the Stone Tree. It was the cat. There's one on every mountain, and you don't see it. You see its feet, in the frost, and it's walked all the way around your house, and it's stood for a while at the door. We'd leave it something. That was the arrangement, a bit of meat on a flat stone, in August, and it left us alone. I put out the stone when we came here. It wasn't touched. I don't think that it knows the arrangement. It's a cat from somewhere else, or it's a cat that's lost its mountain. It's up around the Stone Tree. It's had two of the neighbor's, and it's had Paloma, and on Sunday I found the feet by my tent, and they were side by side. It'd sat down.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Grey Cat of the Puna",
+          "count": 1,
+          "zone": "red_lagoon"
+        }
+      ],
+      "accept_text": "You'll not hear it. You'll just know. When you know, then turn around.",
+      "turn_in_text": "Was it a big one? It was old?\n\nThey only come down when they're old, and they can't catch the deer. I'd thought that it would be young.\n\nI'll put a stone up there for it. I'll put a bit of coca on it, and I'll put some for Paloma as well. They can sort it out between them.\n\nReina's been standing outside my tent all night. I told her that it was finished, and she looked at me as if I ought to have asked her in the first place.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "oll_down_off_the_hill"
+      ],
+      "reward_exp": 2240,
+      "reward_gold": 8850,
+      "unique_item_defs": [
+        {
+          "name": "Cat-Tracker's Robe",
+          "slot": "chest",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "frost_spell_power": 25
+          },
+          "armor_value": 47,
+          "required_level": 36,
+          "sell_price": 4778,
+          "identity": "frost",
+          "icon_id": "gear_inv_chest_cloth_32"
+        },
+        {
+          "name": "Cat-Tracker's Legplates",
+          "slot": "legs",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 228,
+          "required_level": 36,
+          "sell_price": 4778,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_02"
+        },
+        {
+          "name": "Cat-Tracker's Wristguards",
+          "slot": "wrist",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "haste": 6
+          },
+          "armor_value": 105,
+          "required_level": 36,
+          "sell_price": 2389,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_14"
+        }
+      ],
+      "gear_reward_gear_level": 38,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oll_forty_degrees",
+      "title": "Forty Degrees Exactly",
+      "giver_npc_id": "oll_baths",
+      "zone": "red_lagoon",
+      "level_min": 35,
+      "level_max": 37,
+      "description": "Get in, lad, if you're getting in! You're letting the draft at my shoulders. Please yourself, then. I'd a bad hip for thirty years. I fell down a shaft in Loch Modan, and I walked like a gate. I came through here to look at the rocks, and I put one foot in this, and I've not been out since, other than for beer. There's all sorts in the ground here, and it's as thin as a pie crust. There's always been a bit of spitting. But it's got up, now. It gets out of the hole and it walks around, and it's *boiling*. It was in my pool on Tuesday. I went from forty degrees to about ninety, and I went over that wall in my skin, and there was a school of flamingos watching. Knock a few of them back down the hole, will you, and I'll be able to get back in.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Scalding Spray",
+          "count": 8,
+          "zone": "red_lagoon"
+        }
+      ],
+      "accept_text": "Stay on the yellow. If it's gray, and it's wobbling, then it's not ground.",
+      "turn_in_text": "That's forty degrees. That's forty degrees *exactly*. Oh, that's the stuff.\n\nYou can laugh. I'm a hundred and sixty. There's nobody left who knew me when I could run. I sit here, and it holds me up, and I look at the birds, and I've started to think that I might be happy. I'd not have known it if it'd bitten me.\n\nIt nearly did, on the Tuesday.",
+      "next_quest_id": "oll_right_on_time",
+      "reward_exp": 2240,
+      "reward_gold": 8850,
+      "unique_item_defs": [
+        {
+          "name": "Bath-Keeper's Bracers",
+          "slot": "wrist",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5
+          },
+          "secondary_stats": {
+            "attack_power": 11,
+            "hit_rating": 5
+          },
+          "armor_value": 66,
+          "required_level": 35,
+          "sell_price": 2389,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_bracer_10"
+        },
+        {
+          "name": "Bath-Keeper's Vambraces",
+          "slot": "wrist",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "defense_rating": 6,
+            "dodge_rating": 5
+          },
+          "armor_value": 158,
+          "required_level": 35,
+          "sell_price": 2389,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_bracer_09"
+        },
+        {
+          "name": "Bath-Keeper's Gloves",
+          "slot": "hands",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "armor_value": 33,
+          "required_level": 35,
+          "sell_price": 3106,
+          "identity": "sturdy_caster",
+          "icon_id": "gear_inv_gauntlets_24"
+        }
+      ],
+      "gear_reward_gear_level": 38,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "oll_right_on_time",
+      "title": "Right on Time",
+      "giver_npc_id": "oll_baths",
+      "zone": "red_lagoon",
+      "level_min": 36,
+      "level_max": 37,
+      "description": "There's a big one. It's in the cave back there, and you can hear it from here, that sort of a roar. The lass with the llamas told me about it. It'd only go off at dawn, back where it came from. They'd drive people up in the freezing dark to see it, and it was never late, not by a minute. *Sol de Manana*, she called it, the Morning Sun. It's not gone off since it got here. I don't think that it knows when it's supposed to. The sun doesn't come up over the right hill. So it's been drawing its breath in, and it's been doing that for three years. I'm sitting on top of it with no trousers on! You'll have to go in there and set it off. I'd do it from the side, and I'd do it a bit at a time, and I'd not be standing over it.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The One That Goes at Dawn",
+          "count": 1,
+          "zone": "morning_sun"
+        }
+      ],
+      "accept_text": "It goes quiet, and then it sucks in. When your ears pop, you've got about as long as it takes to say it.",
+      "turn_in_text": "I saw it! I saw it from the bath! It came right up through the hill, as high as a steeple, and there was a rainbow in it, and it came down as warm as tea! There wasn't a bird on that lake that kept its feet.\n\nThe lass with the llamas came running. She said, 'What time is it?' and I hadn't a clock, so I said, 'It's *morning*.'\n\nIt's gone off again since. It's every day now. It's decided for itself. We've all started setting our watches by it, and I don't think that it's right, and nobody minds.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "oll_forty_degrees"
+      ],
+      "reward_exp": 2912,
+      "reward_gold": 11505,
+      "unique_item_defs": [
+        {
+          "name": "Dawn-Riser's Tome",
+          "slot": "off_hand",
+          "item_level": 39,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 21
+          },
+          "armor_value": 0,
+          "required_level": 36,
+          "sell_price": 4542,
+          "identity": "caster",
+          "icon_id": "gear_inv_tome_4",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Dawn-Riser's Jerkin",
+          "slot": "chest",
+          "item_level": 39,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 16,
+            "agility": 11
+          },
+          "secondary_stats": {
+            "dodge_rating": 8
+          },
+          "armor_value": 127,
+          "required_level": 36,
+          "sell_price": 7569,
+          "identity": "bear",
+          "icon_id": "gear_inv_chest_leather_01"
+        },
+        {
+          "name": "Dawn-Riser's Hood",
+          "slot": "head",
+          "item_level": 39,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 10
+          },
+          "secondary_stats": {
+            "nature_spell_power": 28
+          },
+          "armor_value": 54,
+          "required_level": 36,
+          "sell_price": 6055,
+          "identity": "nature",
+          "icon_id": "gear_inv_helmet_24"
+        }
+      ],
+      "gear_reward_gear_level": 39,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "oll_borax",
+      "title": "White Under the Fingernails",
+      "giver_npc_id": "oll_photo",
+      "zone": "salt_mirror",
+      "level_min": 35,
+      "level_max": 37,
+      "description": "You've got to coat the plate yourself. It's silver, and it's salt, and there's a fixer. I had everything in one bag, and I've been eking it out. I'm down to the last inch of the fixer. If I don't have that then the picture comes up, and it's lovely, and you've got about a minute, and it goes black. You can make it from borax. There are islands of it in the red lake, and there's a whole white shore. It looks like the salt, but it isn't, and you'll know because it gets under your fingernails and it won't come out. Only it's got big, and it's got fists. I went down with a bucket, and it stood up. I took its picture, and I ran. It's quite a good picture. Would you break me up some of it? I've got ninety people who've asked me for a plate, and I can't tell them why I'm in a hurry.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Borax Hulk",
+          "count": 7,
+          "zone": "red_lagoon"
+        }
+      ],
+      "accept_text": "Keep your gloves on. It doesn't hurt, it only makes everything taste of soap.",
+      "turn_in_text": "That's enough for a thousand. I can do everybody!\n\nYou know, then. I thought that you might. I worked it out from the plates. I've got one of Mokra's from the autumn, and I've got one from the week after, and you hold the two of them together, and there are stars that aren't there.\n\nI didn't say anything. I just started to work faster.\n\nWould you like yours done? It's no trouble. Stand there, and look down, and don't smile unless you want to.",
+      "next_quest_id": null,
+      "reward_exp": 2240,
+      "reward_gold": 8850,
+      "unique_item_defs": [
+        {
+          "name": "Glass-Coater's Hauberk",
+          "slot": "chest",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "nature_spell_power": 28,
+            "haste": 8
+          },
+          "armor_value": 152,
+          "required_level": 35,
+          "sell_price": 4778,
+          "identity": "storm",
+          "icon_id": "gear_inv_chest_chain_17"
+        },
+        {
+          "name": "Glass-Coater's Breastplate",
+          "slot": "chest",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 228,
+          "required_level": 35,
+          "sell_price": 4778,
+          "identity": "crusader",
+          "icon_id": "gear_inv_chest_plate14"
+        },
+        {
+          "name": "Glass-Coater's Cloak",
+          "slot": "back",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 16
+          },
+          "armor_value": 29,
+          "required_level": 35,
+          "sell_price": 2628,
+          "identity": "arcane",
+          "icon_id": "gear_inv_misc_cape_06"
+        }
+      ],
+      "gear_reward_gear_level": 38,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}

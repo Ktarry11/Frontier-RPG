@@ -23797,6 +23797,472 @@
    }
   ]
  },
+ "Cutter-Boss Rusk": {
+  "normal": [
+   {
+    "name": "Crowbar",
+    "text": "Deals 552 Physical damage to one party member."
+   },
+   {
+    "name": "Drops the Block",
+    "text": "Deals 2,127 Physical damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Straight Down",
+    "text": "Deals 329 Physical damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Half as Long Again",
+    "text": "Increases attack power by 55 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Drops the Block on You",
+    "text": "Marks the tank and strikes 2 turns later for 3,841 Physical damage. If the target isn't braced, 20% of the damage carries to everyone else in their row."
+   },
+   {
+    "name": "Salt in the Wound",
+    "text": "Stacks on a party member in the back row: deals 323 Physical damage every turn per stack, up to 3 stacks. Lasts 8 turns."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Crowbar",
+    "text": "Deals 2,688 Physical damage to one party member."
+   },
+   {
+    "name": "Drops the Block",
+    "text": "Deals 10,344 Physical damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Straight Down",
+    "text": "Deals 1,600 Physical damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Half as Long Again",
+    "text": "Increases attack power by 55 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Drops the Block on You",
+    "text": "Marks the tank and strikes 2 turns later for 9,490 Physical damage. If the target isn't braced, 40% of the damage carries to everyone else in their row."
+   },
+   {
+    "name": "Salt in the Wound",
+    "text": "Stacks on a party member in the back row: deals 677 Physical damage every turn per stack, up to 3 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "Cuts Faster Every Time",
+    "text": "Damage dealt increases by 5% every turn, up to 25%."
+   }
+  ]
+ },
+ "First Officer Whitlock": {
+  "normal": [
+   {
+    "name": "Checklist",
+    "text": "Deals 408 Holy damage to one party member."
+   },
+   {
+    "name": "Final Approach",
+    "text": "Deals 1,569 Holy damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Says It Again, Louder",
+    "text": "Magic. Deals 243 Holy damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Has the Controls",
+    "text": "Increases attack power by 56 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Reads You the Checklist",
+    "text": "Casts for 2 turns, then deals 1,331 Holy damage to every party member. Each time it lands unanswered, First Officer Whitlock deals 3% more damage for the rest of the fight."
+   },
+   {
+    "name": "\"I Have Control\"",
+    "text": "Marks a party member other than the tank. 1 turn later it takes their next turn and uses it itself. Someone who's braced keeps their turn."
+   },
+   {
+    "name": "Cabin Crew, to Your Stations",
+    "text": "Summons a Cabin Crew."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Checklist",
+    "text": "Deals 1,987 Holy damage to one party member."
+   },
+   {
+    "name": "Final Approach",
+    "text": "Deals 7,632 Holy damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Says It Again, Louder",
+    "text": "Magic. Deals 1,186 Holy damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Has the Controls",
+    "text": "Increases attack power by 56 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Reads You the Checklist",
+    "text": "Casts for 2 turns, then deals 3,841 Holy damage to every party member. Each time it lands unanswered, First Officer Whitlock deals 9% more damage for the rest of the fight."
+   },
+   {
+    "name": "\"I Have Control\"",
+    "text": "Marks a party member other than the tank. 2 turns later it takes their next turn and uses it itself. Someone who's braced keeps their turn."
+   },
+   {
+    "name": "Cabin Crew, to Your Stations",
+    "text": "Summons 2 Cabin Crews."
+   },
+   {
+    "name": "It's in the Log",
+    "text": "Magic. Dooms a party member other than the tank. After 3 turns it deals 4,519 Holy damage to them, and 50% of that to everyone else in their row. Halved if they're braced."
+   }
+  ]
+ },
+ "The Salt That Healed": {
+  "normal": [
+   {
+    "name": "Closes Its Hand",
+    "text": "Deals 583 Frost damage to one party member."
+   },
+   {
+    "name": "The Whole Sheet Shuts",
+    "text": "Deals 2,242 Frost damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "New Crust",
+    "text": "Magic. Deals 348 Frost damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Over the Top of You",
+    "text": "Increases attack power by 56 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Closes Over the Trench",
+    "text": "After 2 turns, deals 2,828 Frost damage shared evenly across the party."
+   },
+   {
+    "name": "Crusted Over",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until The Salt That Healed takes 1,913 damage. Deals 582 Frost damage to them every turn while held."
+   },
+   {
+    "name": "Dry as a Bone",
+    "text": "Magic. Slows the healer: Haste reduced by 30 for 3 turns."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Closes Its Hand",
+    "text": "Deals 2,760 Frost damage to one party member."
+   },
+   {
+    "name": "The Whole Sheet Shuts",
+    "text": "Deals 10,600 Frost damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "New Crust",
+    "text": "Magic. Deals 1,648 Frost damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Over the Top of You",
+    "text": "Increases attack power by 56 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Closes Over the Trench",
+    "text": "After 2 turns, deals 7,682 Frost damage shared evenly across the party."
+   },
+   {
+    "name": "Crusted Over",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until The Salt That Healed takes 18,536 damage. Deals 1,807 Frost damage to them every turn while held."
+   },
+   {
+    "name": "Dry as a Bone",
+    "text": "Magic. Slows the healer: Haste reduced by 45 for 4 turns."
+   },
+   {
+    "name": "Harder Than It Was",
+    "text": "Reduces damage taken by 60% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
+   }
+  ]
+ },
+ "Captain Lowell Pruitt": {
+  "normal": [
+   {
+    "name": "Flashlight",
+    "text": "Deals 615 Physical damage to one party member."
+   },
+   {
+    "name": "Brace, Brace",
+    "text": "Deals 2,363 Physical damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "This Is Your Captain",
+    "text": "Deals 369 Physical damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Rolls Up His Sleeves",
+    "text": "Increases attack power by 57 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "\"Brace, Brace\"",
+    "text": "After 2 turns, deals 3,637 Physical damage shared evenly across the party."
+   },
+   {
+    "name": "\"Remain Seated, Please\"",
+    "text": "Casts for 2 turns, then deals 1,369 Holy damage to every party member. Each time it lands unanswered, Captain Lowell Pruitt deals 3% more damage for the rest of the fight."
+   },
+   {
+    "name": "Does Up Your Belt",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until Captain Lowell Pruitt takes 1,829 damage. Deals 684 Physical damage to them every turn while held."
+   },
+   {
+    "name": "Passengers, Falling",
+    "text": "From 40% health: Summons a Falling Passenger."
+   },
+   {
+    "name": "He Isn't Stopping",
+    "text": "From 40% health: Damage dealt increases by 3% every turn, up to 12%."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Flashlight",
+    "text": "Deals 2,829 Physical damage to one party member."
+   },
+   {
+    "name": "Brace, Brace",
+    "text": "Deals 10,864 Physical damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "This Is Your Captain",
+    "text": "Deals 1,696 Physical damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Rolls Up His Sleeves",
+    "text": "Increases attack power by 57 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "\"Brace, Brace\"",
+    "text": "After 2 turns, deals 8,134 Physical damage shared evenly across the party."
+   },
+   {
+    "name": "\"Remain Seated, Please\"",
+    "text": "Casts for 2 turns, then deals 3,841 Holy damage to every party member. Each time it lands unanswered, Captain Lowell Pruitt deals 9% more damage for the rest of the fight."
+   },
+   {
+    "name": "Does Up Your Belt",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until Captain Lowell Pruitt takes 16,984 damage. Deals 1,626 Physical damage to them every turn while held."
+   },
+   {
+    "name": "Passengers, Falling",
+    "text": "From 40% health: Summons 2 Falling Passengers."
+   },
+   {
+    "name": "He Isn't Stopping",
+    "text": "From 40% health: Damage dealt increases by 5% every turn, up to 25%."
+   },
+   {
+    "name": "Final Call",
+    "text": "Magic. Dooms a party member other than the tank. After 3 turns it deals 4,519 Holy damage to them, and 50% of that to everyone else in their row. Halved if they're braced."
+   }
+  ]
+ },
+ "The Last Night of It": {
+  "normal": [
+   {
+    "name": "Dims",
+    "text": "Deals 467 Shadow damage to one party member."
+   },
+   {
+    "name": "All the Lights in the World",
+    "text": "Deals 1,796 Shadow damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "No More After This",
+    "text": "Curse. Deals 280 Shadow damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Shuts the Door Quietly",
+    "text": "Increases attack power by 57 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Lights Out",
+    "text": "After 2 turns, deals 4,707 Shadow damage shared evenly across the party."
+   },
+   {
+    "name": "One Goes Out",
+    "text": "Magic. Dooms a party member other than the tank. After 3 turns it deals 2,567 Shadow damage to them, and 30% of that to everyone else in their row. Halved if they're braced."
+   },
+   {
+    "name": "Getting Thin",
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 20% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 30% of what's left strikes the whole party as Shadow damage."
+   },
+   {
+    "name": "Whole Streets of It",
+    "text": "From 50% health: Summons a Blackout."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Dims",
+    "text": "Deals 2,150 Shadow damage to one party member."
+   },
+   {
+    "name": "All the Lights in the World",
+    "text": "Deals 8,256 Shadow damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "No More After This",
+    "text": "Curse. Deals 1,288 Shadow damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Shuts the Door Quietly",
+    "text": "Increases attack power by 57 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Lights Out",
+    "text": "After 2 turns, deals 7,682 Shadow damage shared evenly across the party."
+   },
+   {
+    "name": "One Goes Out",
+    "text": "Magic. Dooms a party member other than the tank. After 3 turns it deals 4,519 Shadow damage to them, and 50% of that to everyone else in their row. Halved if they're braced."
+   },
+   {
+    "name": "Getting Thin",
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 26% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 42% of what's left strikes the whole party as Shadow damage."
+   },
+   {
+    "name": "Whole Streets of It",
+    "text": "From 50% health: Summons a Blackout."
+   }
+  ]
+ },
+ "The Moon You Had": {
+  "normal": [
+   {
+    "name": "Pale Light",
+    "text": "Deals 344 Arcane damage to one party member."
+   },
+   {
+    "name": "Full, and Very Close",
+    "text": "Deals 1,323 Arcane damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Pulls at the Water",
+    "text": "Magic. Deals 206 Arcane damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Same Side as Always",
+    "text": "Increases attack power by 57 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "High Tide",
+    "text": "Marks one row and strikes it 2 turns later, dealing 1,925 Arcane damage to each party member in it."
+   },
+   {
+    "name": "Pulls at You",
+    "text": "Magic. Stacks on a party member in the back row: deals 342 Arcane damage every turn per stack, up to 3 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "White in the Face",
+    "text": "Magic. Slows the healer: Haste reduced by 35 for 3 turns."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Pale Light",
+    "text": "Deals 1,867 Arcane damage to one party member."
+   },
+   {
+    "name": "Full, and Very Close",
+    "text": "Deals 7,170 Arcane damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Pulls at the Water",
+    "text": "Magic. Deals 1,119 Arcane damage to one party member every turn for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Same Side as Always",
+    "text": "Increases attack power by 57 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "High Tide",
+    "text": "Marks one row and strikes it 2 turns later, dealing 4,971 Arcane damage to each party member in it."
+   },
+   {
+    "name": "Pulls at You",
+    "text": "Magic. Stacks on a party member in the back row: deals 677 Arcane damage every turn per stack, up to 3 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "White in the Face",
+    "text": "Magic. Slows the healer: Haste reduced by 50 for 4 turns."
+   },
+   {
+    "name": "There's No Air on It",
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 26% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 42% of what's left strikes the whole party as Arcane damage."
+   }
+  ]
+ },
+ "What Looks Up": {
+  "normal": [
+   {
+    "name": "Opens Its Eyes",
+    "text": "Deals 396 Frost damage to one party member."
+   },
+   {
+    "name": "Changes Places With You",
+    "text": "Deals 1,525 Frost damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Knows Your Face",
+    "text": "Increases attack power by 56 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Palm to Palm",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until What Looks Up takes 1,488 damage. Deals 748 Frost damage to them every turn while held."
+   },
+   {
+    "name": "Does What You Do",
+    "text": "For 2 turns, every offensive spell cast at What Looks Up deals 831 Arcane damage back to its caster."
+   },
+   {
+    "name": "There's One of Each of You",
+    "text": "From 45% health: Summons a Reflection With Nobody Over It."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Opens Its Eyes",
+    "text": "Deals 1,932 Frost damage to one party member."
+   },
+   {
+    "name": "Changes Places With You",
+    "text": "Deals 7,420 Frost damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Knows Your Face",
+    "text": "Increases attack power by 56 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Palm to Palm",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until What Looks Up takes 12,357 damage. Deals 1,807 Frost damage to them every turn while held."
+   },
+   {
+    "name": "Does What You Do",
+    "text": "For 2 turns, every offensive spell cast at What Looks Up deals 1,807 Arcane damage back to its caster."
+   },
+   {
+    "name": "There's One of Each of You",
+    "text": "From 45% health: Summons 2 Reflection With Nobody Over Its."
+   },
+   {
+    "name": "Knows You by Name",
+    "text": "Curse. Dooms a party member other than the tank. After 3 turns it deals 4,519 Shadow damage to them, and 50% of that to everyone else in their row. Halved if they're braced."
+   }
+  ]
+ },
  "Hallwarden Bjarnok": {
   "normal": [
    {

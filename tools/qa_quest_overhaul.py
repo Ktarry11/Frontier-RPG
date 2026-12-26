@@ -287,6 +287,8 @@ def main():
     if _cg.returncode:
         bad.append("chunk grid: " + _cg.stdout.strip()[-300:])
     # The ground's loaded once, and nothing lives in a town (25 Dec 2026)
+    # a backslash and an n, on the screen, where there ought to be a new line: 173 of them, in three zones, for days (26 Dec 2026)
+    bad += [f"{_p.name}: {_n} new lines that would show as a backslash and an n" for _p in sorted(Path(ROOT, "data/quests").glob("*.json")) for _n in [_p.read_text(encoding="utf-8").count("\\\\n")] if _n]
     for _t in ("qa_ground_once", "qa_town_safe"):
         _tr = _sp.run([sys.executable, f"tools/{_t}.py"], capture_output=True, text=True)
         if _tr.returncode:

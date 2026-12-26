@@ -63,6 +63,13 @@ ZONES = {
                ("The Drydock Reach", (186, 28), (186, 31), "cave_entrances/ent_gate_rope_bridge", (7, 7), "The Thunderhead", (205, 35)),
                ("The Slack Tide", (220, 132), (213, 133), "", (1, 1), "The Thunderhead", (21, 165))],
         biome="mythical_forest", backgrounds={"The Slack Tide": "sky", "The Thunderhead": "sky", "The Weather House": "cb_athenaeum_sealed_wing", "The Puddle": "drowned_seep", "The Still Middle": "sky"}, effects="SLACK_TIDE"),
+    # a salt flat that holds the sky you used to have (docs/old_light_brief.md)
+    "The Old Light": dict(
+        open={"The Salt Mirror": "handbuilt_home_salt_mirror", "The Red Lagoon": "handbuilt_home_red_lagoon"}, deeps="handbuilt_home_old_light_deeps", dungeon=("The Cut", "The Cut: Under the Salt"),
+        doors=[("The Stonefallen", (178, 14), (178, 17), "cave_entrances/ent_gate_rope_bridge", (7, 7), "The Salt Mirror", (214, 180)),
+               ("The Veyrward March", (50, 10), (50, 13), "cave_entrances/ent_gate_rope_bridge", (7, 7), "The Red Lagoon", (108, 196)),
+               ("The Salt Mirror", (12, 180), (20, 178), "", (1, 1), "The Red Lagoon", (204, 17))],
+        biome="savanna", backgrounds={"The Salt Mirror": "sky", "The Red Lagoon": "savanna", "The Cut": "cb_undercroft", "The Cut: Under the Salt": "sky", "The Old Shore": "coast", "The Morning Sun": "bd_slot_canyons"}, effects="OLD_LIGHT"),
     # a man's shadow, and there isn't a man (docs/long_shadow_brief.md)
     "The Long Shadow": dict(
         open={"The Long Shadow": "handbuilt_home_long_shadow", "The Old Herd": "handbuilt_home_old_herd"}, deeps="handbuilt_home_long_shadow_deeps", dungeon=("The Drover's Rest",),

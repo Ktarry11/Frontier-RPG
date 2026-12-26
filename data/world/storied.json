@@ -30311,6 +30311,183 @@
    ],
    "how": "prop"
   },
+  "window_seat": {
+   "name": "Window Seat",
+   "slot": "off_hand",
+   "item_level": 39,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "shield",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 18,
+    "strength": 6
+   },
+   "secondary_stats": {
+    "block_value": 16
+   },
+   "armor_value": 514,
+   "required_level": 36,
+   "sell_price": 8365,
+   "flavor_text": "It's a square of something clear, and it's got a scratch in it like a wing.",
+   "identity": "shield_tank",
+   "icon_id": "gear_epic_shield_1",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 60,
+   "mix": {
+    "stamina": 0.5,
+    "strength": 0.28,
+    "defense_rating": 0.22
+   },
+   "does": [
+    "block:strike",
+    "Fourteen A",
+    "frost"
+   ],
+   "zone": "The Cut",
+   "place": "The Aisle",
+   "x": 86,
+   "y": 149,
+   "scene": "It's in the wall, in the row where it would've been. You put your eye up against it. There's a wing, and there's a light on the end of it, going on and off.",
+   "asked": [
+    "The Aisle",
+    "lantern~bench",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "rusks_first_glove": {
+   "name": "Rusk's First Glove",
+   "slot": "hands",
+   "item_level": 38,
+   "rarity": "rare",
+   "armor_type": "plate",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 8,
+    "stamina": 5
+   },
+   "secondary_stats": {
+    "attack_power": 21
+   },
+   "armor_value": 207,
+   "required_level": 35,
+   "sell_price": 4620,
+   "flavor_text": "It's set in the shape of a saw.",
+   "identity": "strength",
+   "icon_id": "gear_inv_gauntlets_30",
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.38,
+    "attack_power": 0.2
+   },
+   "does": [
+    "hit:stat",
+    "He Hasn't Seen His Hands Flat",
+    "strength"
+   ],
+   "zone": "The Cut",
+   "place": "The Port Wing",
+   "x": 26,
+   "y": 135,
+   "scene": "It's lying in the trench, still holding on. You've got to talk to it a bit.",
+   "asked": [
+    "The Port Wing",
+    "sledge~stack~crates",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "jacket_folded": {
+   "name": "Jacket, Folded",
+   "slot": "chest",
+   "item_level": 40,
+   "rarity": "epic",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 16,
+    "stamina": 9
+   },
+   "secondary_stats": {
+    "attack_power": 44
+   },
+   "armor_value": 169,
+   "required_level": 37,
+   "sell_price": 8800,
+   "flavor_text": "It's got four gold bars on the cuff, and a hundred and twelve pencil marks on the lining.",
+   "identity": "agility",
+   "icon_id": "gear_epic_chest_leather_1",
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "crit:mark",
+    "He Always Hangs It Up",
+    null
+   ],
+   "zone": "The Cut: Under the Salt",
+   "place": "The First Step",
+   "x": 89,
+   "y": 148,
+   "scene": "It's on the ledge, right at the start of the salt, folded into a neat square. He'd put a stone on it so that it wouldn't blow away. There isn't any wind.",
+   "asked": [
+    "The First Step",
+    "lantern~pinnacles",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "porch_light": {
+   "name": "Porch Light",
+   "slot": "trinket",
+   "item_level": 40,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 12
+   },
+   "secondary_stats": {
+    "spell_power": 26
+   },
+   "armor_value": 0,
+   "required_level": 37,
+   "sell_price": 8800,
+   "flavor_text": "It was on its way for a long time, and it was only going to the end of the street.",
+   "identity": "caster",
+   "icon_id": "gear_epic_trinket_2",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "cast:burn",
+    "You Always Leave It On",
+    "arcane"
+   ],
+   "zone": "The Cut: Under the Salt",
+   "place": "The Small One",
+   "x": 136,
+   "y": 112,
+   "scene": "It's hanging there, about as high as a door. You put your hand around it, and it's warm, and somebody a very long way off says, 'Is that you?'",
+   "asked": [
+    "The Small One",
+    "pinnacles",
+    "epic"
+   ],
+   "how": "prop"
+  },
   "assistants_abacus_bent": {
    "name": "Assistant's Abacus, Bent",
    "slot": "main_hand",
@@ -50229,6 +50406,51 @@
    ],
    "how": "prop"
   },
+  "guides_good_watch": {
+   "name": "Guide's Good Watch",
+   "slot": "ring",
+   "item_level": 38,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 6,
+    "intellect": 5
+   },
+   "secondary_stats": {
+    "attack_power": 20
+   },
+   "armor_value": 0,
+   "required_level": 35,
+   "sell_price": 4620,
+   "flavor_text": "It's stopped at dawn. It's right once in every day.",
+   "identity": "hunter",
+   "icon_id": "gear_inv_jewelry_ring_26",
+   "mix": {
+    "agility": 0.3,
+    "intellect": 0.167,
+    "stamina": 0.15,
+    "attack_power": 0.217,
+    "crit_chance_physical": 0.167
+   },
+   "does": [
+    "crit:energy",
+    "Set It by the Ground",
+    null
+   ],
+   "zone": "The Morning Sun",
+   "place": "The Way In",
+   "x": 78,
+   "y": 101,
+   "scene": "It's hanging on a nail by the door, where he could see it from the truck. You wind it. The floor gives a sort of a cough.",
+   "asked": [
+    "The Way In",
+    "vents~fountain",
+    "rare"
+   ],
+   "how": "place"
+  },
   "tuning_fork_for_a_mountain": {
    "name": "Tuning Fork for a Mountain",
    "slot": "trinket",
@@ -51429,6 +51651,50 @@
     "The Shell",
     "boat~net~bone",
     "uncommon"
+   ],
+   "how": "prop"
+  },
+  "cup_of_the_old_lake": {
+   "name": "Cup of the Old Lake",
+   "slot": "off_hand",
+   "item_level": 36,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 7,
+    "intellect": 6
+   },
+   "secondary_stats": {
+    "healing_power": 30
+   },
+   "armor_value": 0,
+   "required_level": 33,
+   "sell_price": 4147,
+   "flavor_text": "He filled it up from his own bottle, and he sat with it.",
+   "identity": "healer",
+   "icon_id": "gear_inv_tome_8",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "heal:share",
+    "One Clam's Worth",
+    null
+   ],
+   "zone": "The Old Shore",
+   "place": "The Hinge",
+   "x": 48,
+   "y": 103,
+   "scene": "It's in the lip of the big clam, and it's full to the brim. You drink it, and it's salt, and it's older than anybody.",
+   "asked": [
+    "The Hinge",
+    "clam~coral",
+    "rare"
    ],
    "how": "prop"
   },
@@ -54751,6 +55017,330 @@
    ],
    "how": "prop"
   },
+  "lunchbox_out_of_the_gears": {
+   "name": "Lunchbox Out of the Gears",
+   "slot": "off_hand",
+   "item_level": 38,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "shield",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 13,
+    "strength": 5
+   },
+   "secondary_stats": {
+    "block_value": 12
+   },
+   "armor_value": 387,
+   "required_level": 35,
+   "sell_price": 4620,
+   "flavor_text": "It says 'Not Priyanka' on it, and it's stopped a hundred tons of telescope.",
+   "identity": "shield_tank",
+   "icon_id": "gear_inv_shield_02",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 45,
+   "mix": {
+    "stamina": 0.417,
+    "strength": 0.233,
+    "defense_rating": 0.183,
+    "block_rating": 0.167
+   },
+   "does": [
+    "block:stat",
+    "Whose Is It?",
+    "armor"
+   ],
+   "zone": "The Red Lagoon",
+   "place": "The Dishes",
+   "x": 97,
+   "y": 27,
+   "scene": "It's back on the desk, with a dent in it that's the shape of a cog. There's a sandwich in it, and you leave that where it is.",
+   "asked": [
+    "The Dishes",
+    "telescope~desk~crates~observatory",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "feather_still_gray": {
+   "name": "Feather, Still Gray",
+   "slot": "off_hand",
+   "item_level": 38,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 7,
+    "intellect": 6
+   },
+   "secondary_stats": {
+    "healing_power": 32
+   },
+   "armor_value": 0,
+   "required_level": 35,
+   "sell_price": 4620,
+   "flavor_text": "They go pink because of what's for dinner.",
+   "identity": "healer",
+   "icon_id": "gear_inv_tome_8",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "heal:mend",
+    "Not Pink Yet",
+    null
+   ],
+   "zone": "The Red Lagoon",
+   "place": "The Water's Edge",
+   "x": 76,
+   "y": 143,
+   "scene": "It's caught on the white part, and it's about as long as your finger. She'll be so pleased.",
+   "asked": [
+    "The Water's Edge",
+    "bench~skull~tent",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "glass_plate_blank": {
+   "name": "Glass Plate, Blank",
+   "slot": "off_hand",
+   "item_level": 38,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "tome",
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 11
+   },
+   "secondary_stats": {
+    "spell_power": 23
+   },
+   "armor_value": 0,
+   "required_level": 35,
+   "sell_price": 4620,
+   "flavor_text": "She'd put it down to run.",
+   "identity": "caster",
+   "icon_id": "gear_inv_tome_8",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "spell_hit_rating": 0.2
+   },
+   "does": [
+    "cast:mark",
+    "Hold It Up to the Lamp",
+    null
+   ],
+   "zone": "The Red Lagoon",
+   "place": "The Borax Shore",
+   "x": 153,
+   "y": 103,
+   "scene": "It's leaning on a stone, facing the lake. When you tilt it there's a great white fist, coming right at you, and it's a very good likeness.",
+   "asked": [
+    "The Borax Shore",
+    "bench~telescope~cairn",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "bath_towel_of_the_last_resort": {
+   "name": "Bath Towel of the Last Resort",
+   "slot": "back",
+   "item_level": 38,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 10,
+    "agility": 6
+   },
+   "secondary_stats": {
+    "dodge_rating": 5
+   },
+   "armor_value": 38,
+   "required_level": 35,
+   "sell_price": 4620,
+   "flavor_text": "It says 'Property of the Thelsamar Baths'. He says that it was a gift.",
+   "identity": "bear",
+   "icon_id": "gear_inv_misc_cape_11",
+   "mix": {
+    "stamina": 0.417,
+    "agility": 0.267,
+    "dodge_rating": 0.15,
+    "defense_rating": 0.167
+   },
+   "does": [
+    "hit:mend",
+    "Over the Wall in His Skin",
+    null
+   ],
+   "zone": "The Red Lagoon",
+   "place": "Morning Ground",
+   "x": 40,
+   "y": 103,
+   "scene": "It's hanging on a vent, and it's bone dry, and it's as warm as toast. There's a pair of boots under it, and nobody in them.",
+   "asked": [
+    "Morning Ground",
+    "vents~fountain~barrel~bench",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "bell_on_a_red_tassel": {
+   "name": "Bell on a Red Tassel",
+   "slot": "neck",
+   "item_level": 40,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 10,
+    "stamina": 6
+   },
+   "secondary_stats": {
+    "attack_power": 26
+   },
+   "armor_value": 0,
+   "required_level": 37,
+   "sell_price": 8800,
+   "flavor_text": "It's got a small flat note, and there isn't one of the others that sounds like it.",
+   "identity": "agility",
+   "icon_id": "gear_epic_neck_3",
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "haste": 0.2
+   },
+   "does": [
+    "kill:stat",
+    "Paloma",
+    "agility"
+   ],
+   "zone": "The Red Lagoon",
+   "place": "The Stone Tree",
+   "x": 188,
+   "y": 149,
+   "scene": "It's on the flat stone, right in the middle, and it hasn't been dropped. Something brought it back.",
+   "asked": [
+    "The Stone Tree",
+    "stack~stone~arch~cairn",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "sling_with_one_stone_left": {
+   "name": "Sling With One Stone Left",
+   "slot": "main_hand",
+   "item_level": 38,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "fist_weapon",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 7,
+    "intellect": 6
+   },
+   "secondary_stats": {
+    "attack_power": 24
+   },
+   "armor_value": 0,
+   "required_level": 35,
+   "sell_price": 4620,
+   "flavor_text": "It's braided out of three colors, and it cracks like a whip.",
+   "identity": "hunter",
+   "icon_id": "gear_inv_weapon_shortblade_05",
+   "weapon_damage_min": 69,
+   "weapon_damage_max": 94,
+   "attack_speed": 1.8,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.3,
+    "intellect": 0.167,
+    "stamina": 0.15,
+    "attack_power": 0.217,
+    "crit_chance_physical": 0.167
+   },
+   "does": [
+    "swing:again",
+    "Round and Round",
+    null
+   ],
+   "zone": "The Red Lagoon",
+   "place": "The Bofedal",
+   "x": 59,
+   "y": 148,
+   "scene": "It's on the hitching post, and the stone's in it. She's got it ready.",
+   "asked": [
+    "The Bofedal",
+    "tent~rack~trough~post",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "walking_stick_for_a_thin_place": {
+   "name": "Walking Stick for a Thin Place",
+   "slot": "main_hand",
+   "item_level": 38,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "mace_1h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 10,
+    "stamina": 6
+   },
+   "secondary_stats": {
+    "attack_power": 26
+   },
+   "armor_value": 0,
+   "required_level": 35,
+   "sell_price": 4620,
+   "flavor_text": "It's narrow here, and it's a long way, and somebody was sensible.",
+   "identity": "strength",
+   "icon_id": "gear_inv_mace_08",
+   "weapon_damage_min": 69,
+   "weapon_damage_max": 94,
+   "attack_speed": 2.8,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "hit_rating": 0.2
+   },
+   "does": [
+    "hit:sunder",
+    "Don't Look Down",
+    null
+   ],
+   "zone": "The Red Lagoon",
+   "place": "The Leg",
+   "x": 116,
+   "y": 181,
+   "scene": "It's standing up in the cairn. There are notches down one side of it, and it's one for each time that they didn't look.",
+   "asked": [
+    "The Leg",
+    "cairn~signpost",
+    "rare"
+   ],
+   "how": "prop"
+  },
   "rigger_totess_knot_again": {
    "name": "Rigger Totes's Knot Again",
    "slot": "waist",
@@ -55682,6 +56272,368 @@
     "rare"
    ],
    "how": "place"
+  },
+  "blanket_pin_of_the_long_night": {
+   "name": "Blanket Pin of the Long Night",
+   "slot": "neck",
+   "item_level": 36,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 5,
+    "intellect": 4
+   },
+   "secondary_stats": {
+    "healing_power": 22
+   },
+   "armor_value": 0,
+   "required_level": 33,
+   "sell_price": 4147,
+   "flavor_text": "It's brass, and it's bent from being done up in the dark.",
+   "identity": "healer",
+   "icon_id": "gear_inv_jewelry_necklace_07",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
+   },
+   "does": [
+    "heal:ward",
+    "She Does Up the Pin",
+    null
+   ],
+   "zone": "The Salt Mirror",
+   "place": "Saltholm",
+   "x": 167,
+   "y": 139,
+   "scene": "It's under the bench on the west side, where somebody sat until it was light. It's stuck in the salt like a flag.",
+   "asked": [
+    "Saltholm",
+    "bench~stack~table~lantern",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "poking_stick": {
+   "name": "Poking Stick",
+   "slot": "main_hand",
+   "item_level": 36,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "staff",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 12,
+    "stamina": 8
+   },
+   "secondary_stats": {
+    "dodge_rating": 5
+   },
+   "armor_value": 41,
+   "required_level": 33,
+   "sell_price": 4147,
+   "flavor_text": "He gives the edge a poke with it every morning, and if it sounds all right then he gives it another.",
+   "identity": "bear_weapon",
+   "icon_id": "gear_inv_staff_05",
+   "weapon_damage_min": 89,
+   "weapon_damage_max": 121,
+   "attack_speed": 3.3,
+   "block_value": 0,
+   "mix": {
+    "stamina": 0.417,
+    "agility": 0.267,
+    "dodge_rating": 0.15,
+    "defense_rating": 0.167
+   },
+   "does": [
+    "hit:slow",
+    "It Sounds All Right",
+    null
+   ],
+   "zone": "The Salt Mirror",
+   "place": "The Rim Road",
+   "x": 195,
+   "y": 154,
+   "scene": "It's stood up by the signpost with a mark on it for every day that the island hasn't fallen off. You're on the end of it.",
+   "asked": [
+    "The Rim Road",
+    "signpost~pinnacles~bridge",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "rake_with_somebodys_name_on": {
+   "name": "Rake With Somebody's Name On",
+   "slot": "main_hand",
+   "item_level": 36,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "polearm",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 10,
+    "stamina": 6
+   },
+   "secondary_stats": {
+    "attack_power": 23
+   },
+   "armor_value": 0,
+   "required_level": 33,
+   "sell_price": 4147,
+   "flavor_text": "There are four names burned into the handle, and the last one's Eusebio.",
+   "identity": "agility",
+   "icon_id": "gear_inv_spear_01",
+   "weapon_damage_min": 89,
+   "weapon_damage_max": 121,
+   "attack_speed": 3.6,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "hit_rating": 0.2
+   },
+   "does": [
+    "swing:splash",
+    "Grandfather's Row",
+    "frost"
+   ],
+   "zone": "The Salt Mirror",
+   "place": "The Cones",
+   "x": 184,
+   "y": 82,
+   "scene": "It's laid along the top of a heap, teeth down. There's room on the handle for one more.",
+   "asked": [
+    "The Cones",
+    "pinnacles~stack~sledge",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "sunglasses_four_oclock": {
+   "name": "Sunglasses, Four O'Clock",
+   "slot": "head",
+   "item_level": 38,
+   "rarity": "epic",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 13,
+    "stamina": 8
+   },
+   "secondary_stats": {
+    "attack_power": 34
+   },
+   "armor_value": 136,
+   "required_level": 35,
+   "sell_price": 7942,
+   "flavor_text": "Everybody thinks that they don't.",
+   "identity": "agility",
+   "icon_id": "gear_epic_head_leather_1",
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "crit:stat",
+    "You'll Want Them",
+    "haste"
+   ],
+   "zone": "The Salt Mirror",
+   "place": "The Polygons",
+   "x": 188,
+   "y": 45,
+   "scene": "They're on top of the cairn, folded, and they've been looking at the sun for three years. You put them on, and you can see all the way to the edge.",
+   "asked": [
+    "The Polygons",
+    "telescope~cairn~pinnacles",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "paintbrush_for_pollen": {
+   "name": "Paintbrush for Pollen",
+   "slot": "ranged",
+   "item_level": 36,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "wand",
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 5,
+    "intellect": 4
+   },
+   "secondary_stats": {
+    "healing_power": 22
+   },
+   "armor_value": 0,
+   "required_level": 33,
+   "sell_price": 4147,
+   "flavor_text": "He starts at sundown, and he goes from the one to the next, and he's done by four.",
+   "identity": "healer",
+   "icon_id": "gear_inv_wand_03",
+   "weapon_damage_min": 56,
+   "weapon_damage_max": 76,
+   "attack_speed": 1.8,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "heal:linger",
+    "One Night in the Year",
+    null
+   ],
+   "zone": "The Salt Mirror",
+   "place": "Fish Island",
+   "x": 123,
+   "y": 97,
+   "scene": "It's stuck behind a thorn at about head height, with gold dust all the way up the handle. He's been looking for it everywhere.",
+   "asked": [
+    "Fish Island",
+    "saguaro~cactus~cairn",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "star_that_doesnt_move": {
+   "name": "Star That Doesn't Move",
+   "slot": "ring",
+   "item_level": 38,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 11
+   },
+   "secondary_stats": {
+    "spell_power": 25
+   },
+   "armor_value": 0,
+   "required_level": 35,
+   "sell_price": 7942,
+   "flavor_text": "All the rest of them go around, a very little, if you've got the patience.",
+   "identity": "caster",
+   "icon_id": "gear_epic_ring_of_the_bent_nail",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "spell:strike",
+    "It's Not a Star",
+    "arcane"
+   ],
+   "zone": "The Salt Mirror",
+   "place": "The Standing Water",
+   "x": 101,
+   "y": 169,
+   "scene": "You bend down for it, and somebody underneath bends up. You both get hold of it at the same time. They let go first.",
+   "asked": [
+    "The Standing Water",
+    "pinnacles~cactus~bench",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "coffee_jug_from_row_nine": {
+   "name": "Coffee Jug From Row Nine",
+   "slot": "trinket",
+   "item_level": 36,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 5,
+    "intellect": 4
+   },
+   "secondary_stats": {
+    "healing_power": 22
+   },
+   "armor_value": 0,
+   "required_level": 33,
+   "sell_price": 4147,
+   "flavor_text": "It holds eleven cups. It's still got a bit of the galley's tape on it.",
+   "identity": "healer",
+   "icon_id": "gear_inv_jewelry_talisman_09",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "heal:mana",
+    "Milk and Sugar?",
+    null
+   ],
+   "zone": "The Salt Mirror",
+   "place": "The Hard Pan",
+   "x": 66,
+   "y": 49,
+   "scene": "It's hung on the hoist with the buckets. Somebody's been bringing it round to the diggers. It's how you'd know that there was a purser.",
+   "asked": [
+    "The Hard Pan",
+    "tent~hoist~crates~stack",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "shoes_left_at_the_door": {
+   "name": "Shoes Left at the Door",
+   "slot": "feet",
+   "item_level": 36,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "intellect": 9
+   },
+   "secondary_stats": {
+    "spell_power": 20
+   },
+   "armor_value": 40,
+   "required_level": 33,
+   "sell_price": 4147,
+   "flavor_text": "They were set down side by side, with the laces tucked in.",
+   "identity": "caster",
+   "icon_id": "gear_inv_boots_plate_04",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "spirit": 0.2
+   },
+   "does": [
+    "cast:stat",
+    "They're Always Your Own",
+    "spirit"
+   ],
+   "zone": "The Salt Mirror",
+   "place": "The Long White",
+   "x": 45,
+   "y": 125,
+   "scene": "They're at the very end of a long line of shoes, and they fit you. You leave yours.",
+   "asked": [
+    "The Long White",
+    "cairn~bench~ribs~signpost",
+    "rare"
+   ],
+   "how": "prop"
   },
   "third_glass_of_tea": {
    "name": "Third Glass of Tea",

@@ -95,6 +95,7 @@ def _load():
     from combat.encounters import asher_road  # noqa: F401  (the five fights on Asher's road)
     from combat.encounters import tallows  # noqa: F401  (the Dipping House and the Cold Stubs)
     from combat.encounters import hush  # noqa: F401  (the Last Lamp, both floors, and the Moonmilk)
+    from combat.encounters import old_light  # noqa: F401  (the Cut, both floors, the Old Shore and the Morning Sun)
     from combat.encounters import underbed  # noqa: F401  (the Pumphouse and the Long Drop)
     from combat.encounters import mythic_wings  # noqa: F401  (the eight wings that only open on a mythic run)
     from combat.encounters import mythic_wings_2  # noqa: F401  (and the second eight)
