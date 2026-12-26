@@ -7,6 +7,18 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 26 Dec 2026 (Kyle's thirteen sheets, and a hidden level)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| 166 of the 677 dungeon bosses wore a picture that half the game wears: Aku'mai, Kresh and Mutanus were bears | Kyle drew 96 and 95 are on the bosses they were drawn for (`tools/slice_t1_finish.py`, `tools/t1_finish_names.py`). Lord Serpentis is still waiting for his | `qa_creature_sprites` |
+| 29 of the homebrew maps, and Darkshore and the Hinterlands, borrowed somewhere else's fight background | 24 painted for them (`world/homebrew_zones.py`) | `qa_combat_backgrounds` |
+| The Prestige sky was dots and lines | A figure of light behind each class's stars, a medallion for each keystone, crossing and legend, and a painted night (`ui/sky_art.py`) | `qa_prestige` |
+| Atlas and Helada had stand-in pictures, and his cave told a story that wasn't his | Kyle's own art, a portrait when you talk to him, and the cave and his words put right | `tools/build_prestige_content.py` |
+| None of the homebrew dungeons had a hidden level | The first has one, for 45 to 47, with two bosses and two Storied items | `qa_hidden_zones` |
+
+---
+
 ## 26 Dec 2026 (behind the Old Light, and mythic bosses that nobody'd measured)
 
 | What was wrong | What fixed it | Guard |

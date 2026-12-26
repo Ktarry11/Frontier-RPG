@@ -19,6 +19,7 @@ os.chdir(ROOT)
 os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
 
 from tools import bake_durotar_caves as BD                # noqa: E402
+from tools import painted_dark_walls as WALLS             # noqa: E402
 from tools.bake_durotar_caves import M, dim              # noqa: E402
 
 CS = "caves/seamless/"
@@ -266,6 +267,33 @@ SPECS["first_kraal"] = lambda: dict(
 )
 
 
+# Under the Oil's (26 Dec 2026): the Hush's white limestone, and every color that nobody upstairs has a word for
+PD = "tallows/ground/kw_limestone"
+SPECS["painted_dark"] = lambda: dict(
+    build="build_painted_dark", seed=912, slug="painted_dark",
+    materials={
+        "floor":  M(dim(PD, 0.62)),
+        "oil":    M(dim("tallows/ground/kw_oil_stone", 0.9)),
+        "flow":   M(dim("tallows/ground/kw_flowstone", 0.72)),
+        "red":    M(BD.tint(PD, (0.74, 0.24, 0.15), "pd_red")),
+        "ochre":  M(BD.tint(PD, (0.86, 0.60, 0.20), "pd_ochre")),
+        "blue":   M(BD.tint(PD, (0.24, 0.42, 0.66), "pd_blue")),
+        "sky":    M(BD.tint(PD, (0.42, 0.64, 0.80), "pd_sky")),
+        "field":  M(BD.tint(PD, (0.40, 0.54, 0.22), "pd_field")),
+        "frame":  M(BD.tint(PD, (0.40, 0.22, 0.13), "pd_frame")),
+        "black":  M(BD.tint(PD, (0.17, 0.13, 0.12), "pd_black")),
+        "wall":   M(dim("tallows/ground/kw_chalk_cliff", 0.42), None, 2.0),
+    },
+    floor_keys=["floor", "oil", "flow", "red", "ochre", "blue", "sky", "field", "frame", "black"],
+    wall_keys=["wall"],
+    floors={"oil": [(36, 116, 12, 4)], "flow": [(68, 58, 18, 24)]},
+    floor_shapes={k: WALLS.pigment(k) for k in ("red", "ochre", "blue", "sky", "field", "frame", "black")},
+    walls={}, pools=[], glow_floors=("flow",),
+    cfg=dict(ao=0.5, depth=0.9, lip=14, lip_col=(0.8, 0.7, 0.5), deep_dark=0.4, foam_col=(220, 210, 180),
+             glows=[("d_flow", (120, 82, 36), 9.0, 0.5)]),
+)
+
+
 class _C:
     BAKED = "assets/tiles/hidden/{}/baked"
 
@@ -279,7 +307,7 @@ def _attach_builds():
     from tools import handbuilt_hidden_layers as H
     for name in ("build_cinderwell", "build_dreaming_root", "build_ossuary", "build_lightless_reach",
                  "build_blood_pits", "build_unwritten_stacks", "build_world_root",
-                 "build_thornheart", "build_palimpsest", "build_captives_deep", "build_first_kraal"):
+                 "build_thornheart", "build_palimpsest", "build_captives_deep", "build_first_kraal", "build_painted_dark"):
         setattr(_C, name, staticmethod(getattr(H, name)))
 
 

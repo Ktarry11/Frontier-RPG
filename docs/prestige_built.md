@@ -15,6 +15,7 @@
 | The stars that change how a fight goes (a fourth ability free, a blow that doesn't kill you) | `combat/laws.py` |
 | Going back to level 1, the chest, quests, where you wake up | `world/prestige.py` |
 | The screen (X, the character sheet, or Atlas) | `ui/screens/constellation_screen.py` |
+| The pictures in the sky: a figure behind every class, medallions, the night (Kyle, 26 Dec) | `ui/sky_art.py`, `assets/ui/sky`, cut by `tools/slice_t1_finish.py` |
 | Atlas's cave, the Long Thaw; his letter and his two quests | `tools/handbuilt_winterspring_caves.py`, `tools/build_prestige_content.py`, `data/quests/prestige.json` |
 | The check, and the sum of how strong it is | `tools/qa_prestige.py`, `tools/sim_prestige.py` |
 

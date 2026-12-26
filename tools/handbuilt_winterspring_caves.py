@@ -16,7 +16,7 @@ names, bosses, loot and quests.
                          the cups. They're set out in a line from both dens to Grumbar's pot, and every one's been filled for whoever's next.
   THE LONG THAW          in the bowl of Frostsaber Rock, Winterspring North (45,29). Nobody fights in here. Atlas lives in it, with Helada
                          (world/prestige.py). What you remember: the pool. It's frozen hard and as clear as glass, and there are stars in
-                         it, and they aren't the ones that are over your head. The block that he was in is still there, broken open.
+                         it, and they aren't the ones that are over your head. And the far corner.
 
 HARD CONTRACTS (world/portal_manager.py): the doors and the starts in each plan, and the Deeps' second door (EAST_DOOR).
 THE BUILDING is tools/cave_kit.py.
@@ -142,7 +142,7 @@ P_THAW = _plan(
     rooms={
         "The Way In": room(lobes((31, 78, 11, 9), (38, 70, 9, 8)), "snow", "wall_ice", []),
         "The Still Pool": room(lobes((46, 46, 24, 17), (64, 40, 19, 17)), "ice", "wall_ice", []),
-        "The Broken Ice": room(lobes((24, 22, 14, 10), (36, 28, 11, 9)), "ice", "wall_ice", []),
+        "The Far Corner": room(lobes((24, 22, 14, 10), (36, 28, 11, 9)), "ice", "wall_ice", []),
         "By the Fire": room(lobes((86, 60, 12, 10), (78, 53, 9, 8)), "earth", "wall", []),
     },
     links=[([(38, 70), (43, 58)], 13, "snow"), ([(36, 30), (44, 38)], 14, "ice"), ([(78, 54), (68, 46)], 12, "earth")],
@@ -151,7 +151,8 @@ P_THAW = _plan(
     pools=[(55, 42, 15, 9.5, 0)], water=(_NIGHT, 1.0, _NIGHT, 1.0), glows=[("pool", (120, 150, 255), 3.0, .30)],
     bosses=[], final=None, chests=[], edge=[("ud_ice_stalagmites", 4), ("ps_ice_boulder_frozen", 3)], bits=[],
     dressing=[
-        # what's left of the block he was in
+        # the far corner: the ring, and the bottles, stood up in rows
+        ("na_shackle_stake", 24, 16, 6, "core"), ("ws_bottle_rows", 20, 19, 2, "core"), ("ws_bottle_rows", 27, 19, 2, "core"), ("ws_bottle_rows", 23, 20, 2, False),
         ("ps_glacier_seracs", 16, 17, 6, "core"), ("ps_glacier_seracs", 30, 17, 5, "core"), ("ps_ice_boulder_frozen", 13, 25, 4, "core"), ("ps_ice_boulder_frozen", 29, 30, 3, "core"),
         # where they live
         ("tm_bonfire_pit", 87, 59, 5, "core"), ("ps_hide_rack", 94, 55, 3, "core"), ("tm_woodpile", 82, 53, 3, "core"), ("tm_supply_cache", 94, 64, 4, "core"), ("den_nest_mound", 80, 64, 4, False),

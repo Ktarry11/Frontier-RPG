@@ -6961,5 +6961,41 @@ def homebrew_hidden_quests_5():
     ]
 
 
+# ============================================================================ UNDER THE OIL (26 Dec 2026)
+# A layer. Nobody in the Hush knows that there was a second light, and nobody in the Hush is told.
+_PD = (45, 47)
+ZONES["The Painted Dark"] = dict(
+    kind="layer", parent="The Last Lamp: Under the Oil", region="The Far Bells", levels=_PD,
+    creatures={
+        "Miner in Red Ochre": _creature("humanoid_warrior", 45, False, "pd_red_miner", DMG("Painted Pick"), DMG("Steps Off the Wall", 1.5, 3), DEB("Wet Red Hand", sch="physical", armor=-45)),
+        "Yellow Ram": _creature("beast_large", 45, False, "pd_ochre_ram", DMG("Six Legs of Kicking"), DMG("Comes Down the Hillside", 1.5, 3, "physical"), BUF("Another Coat", armor=80)),
+        "Moth in Lamp Blue": _creature("elemental_caster", 45, False, "pd_blue_moth", DMG("Blue Dust", sch="magic"), DOT("In Your Eyes", 0.4), DEB("Around and Around", intellect=-22, agility=-18)),
+        "The First Thing She Drew": _creature("beast_fast", 46, True, "pd_first_drawing",
+            DMG("Teeth, From Memory"), DMG("Runs Along the Wall", 1.9, 3), DOT("Drags You Down the Stone", 0.5, sch="physical", d=4),
+            DEB("Smudged", sch="physical", agility=-26, attack_power=-30), BUF("Goes Back Over the Lines", armor=100)),
+        "The Second Light": _creature("elemental_caster", 47, True, "pd_second_light",
+            DMG("Falls on Your Face", sch="fire"), DMG("Burns Down an Inch", 2.0, 4, "fire"), DOT("Hot Wax", 0.55, sch="fire", d=4),
+            DEB("Every Color at Once", intellect=-28, agility=-24), DMG("Needs Something to Burn", 1.5, 5, "fire"), BUF("Won't Go Out", armor=90, magic_resistance=60)),
+    },
+    weights={"Miner in Red Ochre": 3, "Yellow Ram": 2, "Moth in Lamp Blue": 2},
+    loot={
+        "The First Thing She Drew": [
+            ("Brush Made From Her Own Hair", "main_hand", "of the Invoker", "It's red as far as the handle, and there's a thumbprint.", None, "wand", "epic"),
+            ("Ochre-Handed Gauntlets", "hands", "of the Champion", "She'd put her hand flat on the wall, and blow the red over it.", "plate", None),
+            ("Coat of Her Brother's Dog", "chest", "of the Tiger", "It's the wrong color. She'd only ever felt it, after the lamps went.", "leather", None),
+            ("Crushed-Blue Leggings", "legs", "of the Sorcerer", "She ground up the good plates to get this blue.", "cloth", None),
+        ],
+        "The Second Light": [
+            ("The Last Inch and a Half", "off_hand", "of the Physician", "She worked it out. An inch was one wall, if she was quick about it.", None, "tome", "epic"),
+            ("Shield With a Field on It", "off_hand", "of the Defender", "There's a gate in the corner of the field, and it's been left open.", None, "shield"),
+            ("Lampwright's Girl's Hood", "head", "of the Hunt", "She pulled it up when she went past him with the candle.", "mail", None),
+            ("Ring of Dried Yellow", "ring", "of the Assassin", "It was the first color she ran out of. She'd done a lot of sun.", None, None),
+            ("Sleeve for Wiping Your Eyes", "wrist", "of the Owl", "There's paint on it, and there's salt.", "cloth", None),
+        ],
+    },
+)
+HOMEBREW_LEVELS.update({"The Painted Dark": list(_PD)})
+
+
 if __name__ == "__main__":
     main()

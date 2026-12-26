@@ -58,7 +58,7 @@ ROSTER = {
     "Blackout": _m("elemental_bruiser", 36, 37, "sk_hollow_storm", "bruiser", "shadow", ["One Goes Out", "Then the Next", "Whole Streets at a Time"], UNDER),
     "What Looks Up": _m("elemental_caster", 36, 36, "ol_reflection", "boss", "frost", ["Opens Its Eyes", "Palm to Palm", "Knows Your Face"], UNDER, 2.5),
     "The Moon You Had": _m("elemental_caster", 37, 37, "dh_starved_light", "boss", "arcane", ["Pale Light", "Pulls at the Water", "Same Side as Always"], UNDER, 2.5),
-    "Captain Lowell Pruitt": _m("humanoid_warrior", 37, 37, "ol_captain", "boss", "physical", ["Flashlight", "This Is Your Captain", "Rolls Up His Sleeves"], UNDER, 2.7),
+    "Captain Lowell Pruitt": _m("humanoid_warrior", 37, 37, "db_captain_lowell_pruitt", "boss", "physical", ["Flashlight", "This Is Your Captain", "Rolls Up His Sleeves"], UNDER, 2.7),
     "The Last Night of It": _m("elemental_caster", 37, 37, "sun_shadow_of_tethys", "boss", "shadow", ["Dims", "No More After This", "Shuts the Door Quietly"], UNDER, 2.6),
     # ---------------------------------------------------------------- the caves
     "Ghost Shrimp of the Reef": _m("beast_fast", 33, 34, "cs_glasswater_crab", "beast", "physical", ["Snaps", "Flicks Backward", "Glass Legs"], SHORE),

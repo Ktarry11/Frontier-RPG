@@ -33,6 +33,7 @@ HIDDEN = {"The Far Bank": ("The Old Herd", "tools.handbuilt_home_old_herd", "The
           "The Skeleton Coast": ("The Falling Star", "tools.handbuilt_home_falling_star", "There's fog coming out of this, and it's cold, and there's orange sand in the bottom of it."),
           "The Valley of Doves": ("The Red Lagoon", "tools.handbuilt_home_red_lagoon", "There's a feather on the ground here, and it's gray, and it isn't off anything that lives by that lake. Somebody's painted a small red border on the rock."),
           "Eighteen Floors Down": ("The Valley of Doves", None, "There's a round stone, as tall as you are, and it's been rolled to one side. There's a draft, and it smells of old suppers."),
+          "The Painted Dark": ("The Last Lamp: Under the Oil", "tools.handbuilt_home_hush_deeps", "There's a handprint on the wall in here, and it's red. It's small. Somebody's come down this way in a hurry, and there isn't any oil on the floor."),
           "The Tsingy": ("The Skeleton Coast", None, "The rock's got an edge to it here. There's a bit of blue rope tied around the first one."),
           "The Flooded Forest": ("The Wet Season", None, "There's black water in the sand, and there's a leaf floating on it that's as big as a door."),
           # the two that are behind one of those: the parent's a hidden map itself (tools/handbuilt_skull_zones.py)
@@ -41,14 +42,16 @@ HIDDEN = {"The Far Bank": ("The Old Herd", "tools.handbuilt_home_old_herd", "The
 
 
 def main():
-    from tools.handbuilt_skull_zones import PORTALS
+    from tools.handbuilt_skull_zones import PORTALS as SKULL_PORTALS
+    from tools.handbuilt_hidden_layers import PORTALS as LAYER_PORTALS
+    PORTALS = {**LAYER_PORTALS, **SKULL_PORTALS}
     doc = json.loads(D.PATH.read_text(encoding="utf-8"))
     keep = [s for s in doc["secrets"] if not s.get(TAG)]
     out = []
     for to, (parent, name, found) in HIDDEN.items():
         mod = importlib.import_module(name or "tools.handbuilt_skull_zones")
         with contextlib.redirect_stdout(io.StringIO()):
-            tm = mod.generate() if name else mod.build_zone(parent)
+            tm = mod.generate_floor(parent) if name and hasattr(mod, "generate_floor") else mod.generate() if name else mod.build_zone(parent)
         taken = P3.taken_tiles(keep + out, parent)
         cands = P3.glades(tm, taken) or P3.nooks(tm, taken)
         cands = [c for c in cands if name and D._hinted(tm, mod, dict(c, kind="glade"), 11)] or cands

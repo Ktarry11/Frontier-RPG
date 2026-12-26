@@ -245521,6 +245521,214 @@
         "mana_cost": 0,
         "school": "physical"
       }
+    ],
+    "hidden_miner_in_red_ochre": [
+      {
+        "name": "Painted Pick",
+        "kind": "damage",
+        "amount": 196,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Steps Off the Wall",
+        "kind": "damage",
+        "amount": 294,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Wet Red Hand",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": -45
+        }
+      }
+    ],
+    "hidden_yellow_ram": [
+      {
+        "name": "Six Legs of Kicking",
+        "kind": "damage",
+        "amount": 196,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Comes Down the Hillside",
+        "kind": "damage",
+        "amount": 294,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Another Coat",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 80
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_moth_in_lamp_blue": [
+      {
+        "name": "Blue Dust",
+        "kind": "damage",
+        "amount": 196,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "magic"
+      },
+      {
+        "name": "In Your Eyes",
+        "kind": "dot",
+        "amount": 78,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3
+      },
+      {
+        "name": "Around and Around",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -22,
+          "agility": -18
+        }
+      }
+    ],
+    "hidden_the_first_thing_she_drew": [
+      {
+        "name": "Teeth, From Memory",
+        "kind": "damage",
+        "amount": 386,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Runs Along the Wall",
+        "kind": "damage",
+        "amount": 732,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Drags You Down the Stone",
+        "kind": "dot",
+        "amount": 193,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 4
+      },
+      {
+        "name": "Smudged",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -26,
+          "attack_power": -30
+        }
+      },
+      {
+        "name": "Goes Back Over the Lines",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 100
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_the_second_light": [
+      {
+        "name": "Falls on Your Face",
+        "kind": "damage",
+        "amount": 386,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Burns Down an Inch",
+        "kind": "damage",
+        "amount": 772,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Hot Wax",
+        "kind": "dot",
+        "amount": 212,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 4
+      },
+      {
+        "name": "Every Color at Once",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -28,
+          "agility": -24
+        }
+      },
+      {
+        "name": "Needs Something to Burn",
+        "kind": "damage",
+        "amount": 579,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Won't Go Out",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 90,
+          "magic_resistance": 60
+        },
+        "self_only": true
+      }
     ]
   }
 }
