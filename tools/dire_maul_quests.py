@@ -97,7 +97,7 @@ def build():
         [explore(52, 60, "Go through the gate into Dire Maul's Broken Court")],
         "It's north of the camp and up the old stone road, and you'll smell the ogres before you see it.",
         "Krueg sent you, did he? Good, because I've got an elf on one side of me and a stair that goes nowhere on the "
-        "other.\\n\\nThere's a way east into some gardens, a way west with lamps on it, and the north way's full of "
+        "other.\n\nThere's a way east into some gardens, a way west with lamps on it, and the north way's full of "
         "ogres. Pick whichever one you like least and start there.",
         zone=MOJ, turn_in_npc_id=GRATHOK))
     A(Q("dm_what_shandris_asked", "What Shandris Asked", SHANDRIS, 58, 58, "Shandris's",
@@ -107,7 +107,7 @@ def build():
         "Find her in the Broken Court, behind Dire Maul's gate, and take her my orders.",
         [deliver("dmq_shandris_orders", "Take Shandris's orders to Sentinel Elyndra in Dire Maul's Broken Court")],
         "She'll tell you she's fine, and I'd like you to look at her when she says it.",
-        "I'm fine, and I can see from your face that the General told you I'd say that.\\n\\nI couldn't leave, that's "
+        "I'm fine, and I can see from your face that the General told you I'd say that.\n\nI couldn't leave, that's "
         "all. There's a clock in this court that's been stopped since before my mother was born, and last night I heard "
         "it tick.",
         zone=FEA, turn_in_npc_id=ELYNDRA, nxt="dm_the_stopped_clock",
@@ -122,7 +122,7 @@ def build():
         "clock says then.",
         [fetch("dmq_hour_hand", 1), fetch("dmq_minute_hand", 1), fetch("dmq_second_hand", 1)],
         "They'll each be at the far end of their own part of the city, and they won't be giving anything away.",
-        "Hold it steady while I set them. The big one goes first.\\n\\nThere. Do you hear that? It's running, and it's "
+        "Hold it steady while I set them. The big one goes first.\n\nThere. Do you hear that? It's running, and it's "
         "running at supper time. I can smell candles coming up that stair, and somebody's playing a harp.",
         elite=True))
 
@@ -134,7 +134,7 @@ def build():
         "everybody so, and he's gone to ground in the Warpwood Quarter in Dire Maul. Go in there and kill Pusillin.",
         [boss("Pusillin", EAST)],
         "He'll run and he'll throw things, and he'll have family with him, so don't chase him into a corner on your own.",
-        "So he's dead, and I hope he wasn't laughing when you did it.\\n\\nOne of the kodo put her weight on the bad leg this "
+        "So he's dead, and I hope he wasn't laughing when you did it.\n\nOne of the kodo put her weight on the bad leg this "
         "morning. I told her what you did, and I think she liked it.",
         zone=MOJ, elite=True))
     A(Q("dm_seeds_that_bite", "Seeds That Bite", HERBS, 58, 59, "Windsong's",
@@ -145,7 +145,7 @@ def build():
         "me the striped seeds the Whip Lashers carry.",
         [fetch("dmq_lasher_seed", 8)],
         "Don't keep them in a pocket you're fond of, because they've been known to chew.",
-        "Look at that, they're still turning over. I'll plant them behind the camp with a wall round them.\\n\\nIf one "
+        "Look at that, they're still turning over. I'll plant them behind the camp with a wall round them.\n\nIf one "
         "comes up white, I'm sending it to Feathermoon. If one comes up the other way, I'm sending it to somebody I "
         "don't like.",
         zone=MOJ))
@@ -157,7 +157,7 @@ def build():
         "Lethtendris before the web's any bigger.",
         [boss("Lethtendris", EAST)],
         "If you find yourself furious with the people beside you, that's her, so go for the web and not for them.",
-        "It's gone quiet. I didn't know how loud it was until just now.\\n\\nI've apologised to the child. She'd "
+        "It's gone quiet. I didn't know how loud it was until just now.\n\nI've apologised to the child. She'd "
         "forgotten all about it, and she gave me a shell.",
         zone=FEA, elite=True))
     A(Q("dm_what_the_garden_was", "What the Garden Was", THAERON, 60, 60, "Thaeron's",
@@ -168,7 +168,7 @@ def build():
         "the Warpwood Quarter in Dire Maul and end it for Alzzin the Wildshaper.",
         [boss("Alzzin the Wildshaper", EAST)],
         "He'll change on you, bark first and then the wolf, and at the end he won't be anything I'd know.",
-        "Thank you. I'd rather remember the stag.\\n\\nWas there anything left? You saw the glasshouse whole? With the "
+        "Thank you. I'd rather remember the stag.\n\nWas there anything left? You saw the glasshouse whole? With the "
         "beds in flower? Sit down, please, and tell me what was growing in them.",
         zone=FEA, elite=True))
 
@@ -182,7 +182,7 @@ def build():
         [fetch("dmq_name_ribbon", 10)],
         "Some of them might still know what the ribbon's for, so be quick about it, and be as kind as they'll let you.",
         "Vaelorn, and Ilsariel, and this one's only got a flower on it, so perhaps she was very small when they made "
-        "it.\\n\\nI'll write the flower down too. It's somebody's name, and it's the only one we've got.",
+        "it.\n\nI'll write the flower down too. It's somebody's name, and it's the only one we've got.",
         zone=FEA))
     A(Q("dm_ten_thousand_years_of_supper", "Ten Thousand Years of Supper", AERITH, 60, 60, "Aerith's",
         "People keep asking how the Highborne in that city lived so long without the Well. I've stood on this wall for "
@@ -193,7 +193,7 @@ def build():
         [boss("Immol'thar", WEST)],
         "His eyes come off and go hunting by themselves, so keep somebody near whoever's looking after you.",
         "So he's dead, and there's nothing left for them to drink. I wonder if they knew that when they came at "
-        "you.\\n\\nI'll sleep better, and so will Mojache, and I doubt anybody will tell them why.",
+        "you.\n\nI'll sleep better, and so will Mojache, and I doubt anybody will tell them why.",
         zone=FEA, elite=True))
     A(Q("dm_the_prince_of_nobody", "The Prince of Nobody", SHANDRIS, 60, 60, "Moonfeather",
         "Elyndra's written at last, and I've read it more than once. There were hundreds of them when the doors closed. "
@@ -203,7 +203,7 @@ def build():
         "to Prince Tortheldrin.",
         [boss("Prince Tortheldrin", WEST)],
         "He'll tell you he did it for them, and he might even believe it, so don't stand there and argue.",
-        "Then it's finished, and nobody's left to be prince of.\\n\\nI knew him a little, before. He was kind to "
+        "Then it's finished, and nobody's left to be prince of.\n\nI knew him a little, before. He was kind to "
         "servants, and he couldn't dance. I've been trying all morning to work out which day it was that he "
         "changed.",
         zone=FEA, elite=True))
@@ -216,7 +216,7 @@ def build():
         "Gordok Brutes in the Gordok Commons all carry it. Go up to Dire Maul and get me their grog.",
         [fetch("dmq_gordok_grog", 8)],
         "Don't drink any on the way back, because I'll be able to tell, and so will everybody else.",
-        "That's the stuff, and it's still fizzing. Stand back a little.\\n\\nYou'll have the first bowl. If your "
+        "That's the stuff, and it's still fizzing. Stand back a little.\n\nYou'll have the first bowl. If your "
         "tongue goes numb, that's only the grog saying hello, and it wears off by the evening.",
         zone=MOJ))
     A(Q("dm_the_drum_and_the_horn", "The Drum and the Horn", DRUMMER, 59, 59, "Achak's",
@@ -227,7 +227,7 @@ def build():
         "Fengus's horn.",
         [boss("Guard Fengus", NORTH)],
         "He'll set the dogs on somebody first and blow the horn after, and you'll want to stop him at the horn.",
-        "I played last night, all the way to the end, and nobody woke up.\\n\\nI'd forgotten how that song finishes. "
+        "I played last night, all the way to the end, and nobody woke up.\n\nI'd forgotten how that song finishes. "
         "It's a good ending, and I'll teach it to you if you've got the time.",
         zone=MOJ, elite=True))
     A(Q("dm_whoever_beats_the_king", "Whoever Beats the King", GRATHOK, 60, 60, "Gatebreaker's",
@@ -237,7 +237,7 @@ def build():
         "elf would say she held it alone. Go into the Gordok Commons and beat King Gordok.",
         [boss("King Gordok", NORTH)],
         "He's got a clever one with two heads standing behind him, so don't leave either of them on his own for long.",
-        "So you're the king of the ogres. I thought you'd look different.\\n\\nThey'll have picked another one by "
+        "So you're the king of the ogres. I thought you'd look different.\n\nThey'll have picked another one by "
         "tomorrow, but he'll be thinking about you when he does, and he'll stay on his side of the gate.",
         elite=True))
 
@@ -250,7 +250,7 @@ def build():
         "list. Go down into the Evening Before and get past Captain Thalendir for me.",
         [boss("Captain Thalendir", DEEP)],
         "He was the most reliable man I ever met, so please don't expect him to look the other way.",
-        "Of course he didn't let you by. He once turned the prince away for being out of uniform.\\n\\nHe'll be back on "
+        "Of course he didn't let you by. He once turned the prince away for being out of uniform.\n\nHe'll be back on "
         "that gate the next time you go down. They all will. I can't decide if that's the worst thing I've ever heard "
         "or the kindest.",
         zone=WEST, requires_quests=["dm_the_stopped_clock"], nxt="dm_the_sky_that_stopped", elite=True))
@@ -263,7 +263,7 @@ def build():
         [fetch("dmq_star_leaf", 6), boss("Starwright Ilthalas", DEEP)],
         "He'll try to wind the evening back if it goes against him, and you mustn't let him finish.",
         "Here it is. Every star's where it should be until a little after the second course, and then he's written the "
-        "same line eleven times.\\n\\nI was on page forty. I remember it, because somebody shouted in the avenue, and I "
+        "same line eleven times.\n\nI was on page forty. I remember it, because somebody shouted in the avenue, and I "
         "was annoyed at losing my place.",
         zone=WEST, nxt="dm_how_it_ends", elite=True))
     A(Q("dm_how_it_ends", "How It Ends", LYDROS, 60, 60, "Evening's",
@@ -275,7 +275,7 @@ def build():
         [boss("Prince Tortheldrin, the Evening Before", DEEP)],
         "You don't have to tell him the truth, and I won't ask you what you said.",
         "He made you do it, didn't he? He worked out what he'd become, and he decided he'd rather you stopped him "
-        "there.\\n\\nThat's the boy I remember. I've hated him for such a long time that I'd forgotten there was "
+        "there.\n\nThat's the boy I remember. I've hated him for such a long time that I'd forgotten there was "
         "somebody else to miss. Thank you, and please take something from the shelf, I'd like you to have it.",
         zone=WEST, elite=True))
     A(Q("dm_a_letter_for_the_morning", "A Letter for the Morning", "item:dmq_letter_for_morning", 58, 60, "Lamplighter's",
@@ -285,7 +285,7 @@ def build():
         [deliver("dmq_letter_for_morning", "Take the letter to Lorekeeper Lydros in the Shen'dralar Library")],
         "It's only a letter, and it's ten thousand years late, so another hour won't hurt.",
         "That's my sister's hand. She'd have given it to a servant on her way in to supper, so I couldn't argue with "
-        "her about it.\\n\\nIt says I'm to stop reading at the table, and that she's asked the cook to save me a pear. "
+        "her about it.\n\nIt says I'm to stop reading at the table, and that she's asked the cook to save me a pear. "
         "That's all it says. I'm going to sit down for a minute, if you don't mind.",
         zone=COURT, turn_in_npc_id=LYDROS))
     A(Q("dm_the_wrong_trees", "The Wrong Trees", ELENA, 58, 60, "Elena's",
@@ -296,7 +296,7 @@ def build():
         "Dire Maul, stand in the Moon Garden for a minute, and tell me what it's like?",
         [explore(98, 82, "Stand in the Moon Garden, in the Evening Before", zone=DEEP, radius=6)],
         "You needn't say anything to them, because I don't think there's anything you could say.",
-        "Lamps in the water, and a harp, and nobody looking up. All right.\\n\\nWe had a barbecue, the night before "
+        "Lamps in the water, and a harp, and nobody looking up. All right.\n\nWe had a barbecue, the night before "
         "ours. My brother burned everything, and we stayed out until it got cold. I think I'd have liked to be told, "
         "and I think I'd have asked for one more hour first.",
         zone=FEA, requires_quests=["dm_the_stopped_clock"]))

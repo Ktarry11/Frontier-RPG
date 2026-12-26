@@ -3,6 +3,7 @@
   "mark": "frontier_mark",
   "heroic_only_chance": 0.2,
   "heroic_only": {
+    "Captain Lowell Pruitt": "ol_four_seconds",
     "The Mouth": "hu_second_to_last_light",
     "King Guttering the Twentieth": "tl_is_that_all_it_was",
     "Chief Engineer Grix Fullbore": "hb_fullbores_pressure_gauge",
@@ -6918,6 +6919,30 @@
       "bound": true,
       "never_drops": true,
       "set_id": "fq_binders_covenant"
+    },
+    "ol_four_seconds": {
+      "name": "Four Seconds",
+      "slot": "ring",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "spell_power": 31,
+        "spell_hit_rating": 12
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 13709,
+      "flavor_text": "That's how long he froze for. She's never told him, and she isn't going to.",
+      "identity": "precise_caster",
+      "icon_id": "gear_epic_four_seconds",
+      "heroic_only": "Captain Lowell Pruitt",
+      "bound": true
     },
     "hu_second_to_last_light": {
       "name": "What Thirty People Walked Toward",

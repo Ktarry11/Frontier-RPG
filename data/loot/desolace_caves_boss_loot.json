@@ -235,12 +235,15 @@
       "required_level": 35,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 17
+        "stamina": 13
       },
       "armor_value": 387,
       "block_value": 45,
       "stat_template": "str_physical",
-      "item_id": "desc_greyshells_shell_buckler"
+      "item_id": "desc_greyshells_shell_buckler",
+      "secondary_stats": {
+        "defense_rating": 10
+      }
     },
     {
       "name": "Salt-Scoured Greaves",

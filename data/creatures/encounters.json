@@ -20786,6 +20786,188 @@
           }
         }
       }
+    },
+    "The Salt Mirror": {
+      "name": "The Salt Mirror",
+      "open_zone": {
+        "name": "The Salt Mirror",
+        "creatures": {
+          "Salt Crust, Walking": 4,
+          "Blue-Tailed Skink": 3,
+          "Rim Condor": 2
+        }
+      },
+      "subzones": {
+        "Saltholm": {
+          "name": "Saltholm",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Rim Road": {
+          "name": "The Rim Road",
+          "creatures": {
+            "Rim Condor": 5,
+            "Blue-Tailed Skink": 3
+          }
+        },
+        "The Cones": {
+          "name": "The Cones",
+          "creatures": {
+            "Salt Crust, Walking": 6,
+            "Blue-Tailed Skink": 3
+          }
+        },
+        "The Polygons": {
+          "name": "The Polygons",
+          "creatures": {
+            "Salt Crust, Walking": 5,
+            "Rim Condor": 3,
+            "The Ram's Head of Tunupa": 0
+          }
+        },
+        "Fish Island": {
+          "name": "Fish Island",
+          "creatures": {
+            "Hill Scorpion": 6,
+            "Blue-Tailed Skink": 2
+          }
+        },
+        "The Standing Water": {
+          "name": "The Standing Water",
+          "creatures": {
+            "Reflection, Loose": 6,
+            "Your Own Good Self": 0
+          }
+        },
+        "The Hard Pan": {
+          "name": "The Hard Pan",
+          "creatures": {
+            "Salt-Cutter": 7
+          }
+        },
+        "The Long White": {
+          "name": "The Long White",
+          "creatures": {
+            "Blue-Tailed Skink": 4,
+            "Reflection, Loose": 3,
+            "Rim Condor": 2
+          }
+        }
+      },
+      "caves": {
+        "The Cut": {
+          "name": "The Cut",
+          "creatures": {
+            "Block That Got Up": 4,
+            "Cabin Crew": 4,
+            "Passenger, Row Thirty": 4,
+            "Salt-Cutter": 4,
+            "Cutter-Boss Rusk": 0,
+            "First Officer Whitlock": 0,
+            "The Salt That Healed": 0
+          }
+        },
+        "The Cut: Under the Salt": {
+          "name": "The Cut: Under the Salt",
+          "creatures": {
+            "Blackout": 4,
+            "Falling Passenger": 4,
+            "Homesick Light": 4,
+            "Reflection With Nobody Over It": 4,
+            "Captain Lowell Pruitt": 0,
+            "The Last Night of It": 0,
+            "The Moon You Had": 0,
+            "What Looks Up": 0
+          }
+        },
+        "The Old Shore": {
+          "name": "The Old Shore",
+          "creatures": {
+            "Eel in the Coral": 4,
+            "Ghost Shrimp of the Reef": 4,
+            "The Reef, Remembering": 0
+          }
+        }
+      }
+    },
+    "The Red Lagoon": {
+      "name": "The Red Lagoon",
+      "open_zone": {
+        "name": "The Red Lagoon",
+        "creatures": {
+          "Andean Fox": 4,
+          "Devil in the Dust": 3,
+          "Borax Hulk": 2
+        }
+      },
+      "subzones": {
+        "The Stair": {
+          "name": "The Stair",
+          "creatures": {
+            "Andean Fox": 4,
+            "Devil in the Dust": 3
+          }
+        },
+        "The Dishes": {
+          "name": "The Dishes",
+          "creatures": {
+            "Copper Thief": 5,
+            "The Voice Between the Stations": 0
+          }
+        },
+        "The Water's Edge": {
+          "name": "The Water's Edge",
+          "creatures": {
+            "James's Flamingo": 6,
+            "Andean Fox": 3
+          }
+        },
+        "The Borax Shore": {
+          "name": "The Borax Shore",
+          "creatures": {
+            "Borax Hulk": 6,
+            "James's Flamingo": 2
+          }
+        },
+        "Morning Ground": {
+          "name": "Morning Ground",
+          "creatures": {
+            "Scalding Spray": 7
+          }
+        },
+        "The Stone Tree": {
+          "name": "The Stone Tree",
+          "creatures": {
+            "Devil in the Dust": 5,
+            "Andean Fox": 2,
+            "The Grey Cat of the Puna": 0
+          }
+        },
+        "The Bofedal": {
+          "name": "The Bofedal",
+          "creatures": {
+            "Andean Fox": 5,
+            "Devil in the Dust": 2
+          }
+        },
+        "The Leg": {
+          "name": "The Leg",
+          "creatures": {
+            "Copper Thief": 4,
+            "Devil in the Dust": 3
+          }
+        }
+      },
+      "caves": {
+        "The Morning Sun": {
+          "name": "The Morning Sun",
+          "creatures": {
+            "Fumarole": 4,
+            "Mud Pot": 4,
+            "The One That Goes at Dawn": 0
+          }
+        }
+      }
     }
   }
 }

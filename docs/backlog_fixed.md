@@ -7,6 +7,15 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 26 Dec 2026 (the Old Light)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Caelora had one zone between 34 and 36 | The Salt Mirror (33 to 35) and the Red Lagoon (35 to 37): a salt flat that holds the sky you used to have, and the red country above it. Saltholm, the Cut on two floors, two caves, 30 quests with a choice at the end, 21 Storied items (`docs/old_light_brief.md`) | `levelling_zone`, `qa_quest_overhaul` |
+| 173 lines in the Hush, Desolace and Dire Maul quests showed a backslash and an "n" on the screen where there should've been a new line | Put right in the quests and in the tools that write them | `qa_quest_overhaul` |
+
+---
+
 ## 26 Dec 2026 (nine more hidden places)
 
 | What was wrong | What fixed it | Guard |
