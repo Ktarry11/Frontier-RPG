@@ -8,7 +8,7 @@ A mythic run is a heroic run with more on top, so everything that asks `world/he
 
 | | Heroic | Mythic 1 |
 |---|---|---|
-| Where | every dungeon | sixty-four: Ragefire Chasm, Wailing Caverns, Blackfathom Deeps, Shadowfang Keep, the Scarlet Cathedral, Uldaman, the Meridian Athenaeum, the Gravity Foundry; then Razorfen Kraul, Durnholde Keep, the Thunderwell, Thunder Axe Fortress, Scholomance, the Eighth Ring, the King's Second Funeral, the Pumphouse; then Stromgarde Keep, the Widow's Lair, the Plume's Throat, the Black Ordu, Stratholme (the Scarlet side), Ambermill Tower, Vorgrun Hall's Frozen Deep, Maraudon's Earth Song Falls; then the Lapidary, the Dead Letter Office, the Eldest Sequoia, the Foundations, the Scarlet Library, the Oubliette, Dire Maul's Capital Gardens, Khaz Varun; then the Drover's Boot, the Scarlet Armory, the Slipways, Maraudon's Wicked Grotto, the Cabinet of Stars, the Mother Vein, the Exclusion Zone, Hearthglen; then the House That Stayed, the Office of Tomorrow's Weather, the Clutch, Jaedenar, the Marrow Shaft, Stratholme (the Service Entrance), Grom's Rest, the First Cup; then the Sleeping Cat, the Dandelion, the Big One, Gurbashi Arena, the Bloodsail Raider, Mazthoril, Darkwhisper Gorge, the Scarlet Graveyard; then Jintha'Alor, the Stair Under the Stair, the Dipping House, the Last Lamp, the Hall of Sorting, the Royal Hive, the Founders' Deep, Tin Tamat |
+| Where | every dungeon | all one hundred and one that have a heroic, bar the hidden places, which never get a wing |
 | Opens | level 60 | once the account's beaten that dungeon's last boss on heroic (the one with its heroic-only item) |
 | How often | once a market day | once a market day, counted apart from the heroic |
 | Bosses drop | item level 66 to 69, blue | item level 73, all epic, and the card says **Mythic** in bold green |
@@ -20,66 +20,111 @@ A mythic run is a heroic run with more on top, so everything that asks `world/he
 A mythic kill counts as a heroic one for quests, achievements and Storied chapters.
 
 ## The wings
-Each opens off the old map by a door that's there on every run and shut on all but this one. Each is drawn as the shape of what it is (`tools/handbuilt_mythic_wings.py`).
+Each opens off the old map by a door that's there on every run and shut on all but this one. Each is a place with a reason to be there, and it's got a landmark that you'd spot from across the room (`docs/place_standard.md`). The maps are `tools/handbuilt_mythic_wings.py` and its numbered neighbors. The table's written from the code, so run it again when a wing's added.
 
-| Dungeon | What opens | The wing | Its two bosses |
-|---|---|---|---|
-| Ragefire Chasm | a rockslide's been pushed out from the other side | The Drained Lake, a lake of fire that's been let out like a bath | Old Scald, Who Kept It Warm; What Was Asleep on the Bottom |
-| Wailing Caverns | the roots let go | The Waking Side, an open eye where everybody's having the day that they dreamt | The Stag Naralex Dreamed; The Dream With Nobody In It |
-| Shadowfang Keep | the cellar door | The Howling Cellar, a bottle on its side with a table laid for thirteen | The Cellarman, Who Only Sniffs; The Thirteenth Guest |
-| Blackfathom Deeps | the water goes out of a stair | The Dry Side, five aisles that meet at a well | The Last of the Tide; The One Holding Its Breath |
-| The Meridian Athenaeum | a bookcase swings | Late Returns, an open book | Miss Ondine Fell, the Late Desk; The Longest Overdue |
-| The Scarlet Cathedral | the little door behind the altar | The Confessional, a keyhole | The Father Who Heard It All; Everything You Ever Said in There |
-| Uldaman | a Titan door with no handle | The Empty Cell, a ring of guards round nobody | The Warden of an Empty Room; The Escapee, Back for Its Blanket |
-| The Gravity Foundry | a hatch in the ceiling | The Upside Floor, everything that's ever been dropped | The Hauler That Let Go; Inspector Vauss, Still Falling |
-| Razorfen Kraul | the thorns pull back | The Listening Ear | The Stone They Prayed To; What the Boar God Heard |
-| Durnholde Keep | a way under the fighting pit | The Betting Floor, terraces round a ring that's still in use | The Keeper of the Pit; The Undefeated |
-| The Thunderwell | up, to where the weather's kept while it's small | The Storm Nursery | Stormwright Volta; The Storm That Wouldn't Break |
-| Thunder Axe Fortress | the ground under the name | The Axe, haft and head | Keeper of the Edge; The Axe That Was Here First |
-| Scholomance | the door that says no pupils | The Staff Room, an apple | The Invigilator; The Last Examiner |
-| The Eighth Ring | the drawing of the next one | The Ninth Ring, not built yet | The Draughtsman's First Mistake; The Ring Nobody Built |
-| The King's Second Funeral | an open grave with no name on | The Third Funeral, an hourglass, and it's yours | The Undertaker Below; The One in Your Place |
-| The Pumphouse | the hatch on the tank that nobody opens | Tank Nine | The Last Man Sent to Look; Nine, Up to the Brim |
-| Stromgarde Keep | a barred gate, and somebody saying "Halt" | The Raised Hand | The Garrison of One; The Stone King of Arathor |
-| The Widow's Lair | a silk curtain | The Wedding, a ring with a stone in it | The Twelfth Suitor; The First Husband |
-| The Plume's Throat | the rock pops | The Hiccup, five bubbles and each one's bigger | The Geyser Under the Ridge; The Next Eruption |
-| The Black Ordu | a burnt gate, kicked down from the inside | The Burned Herd, a horseshoe | The Grey Mare, Still Smoking; The One They Were All Following |
-| Stratholme | the shop door | The Toy Shop, a jack-in-the-box | The Doll Nobody Collected; The Toymaker's Masterpiece |
-| Ambermill Tower | the hat falls off the shelf | The Hat | The Archmage's Familiar; What Was Reaching Back |
-| Vorgrun Hall: The Frozen Deep | a small door, for giants | The First Snowflake | The Watcher in the Snow; The First Winter |
-| Maraudon: Earth Song Falls | a slab with a hand-print on it | The Broken Heart, in two halves | The Flower That Grew Anyway; Grief, Wearing Her Face |
-| The Lapidary | the wall splits along the grain | The Flawed Stone, the side of a cut gem with a crack in it | The Apprentice's Work; The Flaw in the Great Stone |
-| The Dead Letter Office | the slot in the wall is big enough now | Return to Sender, a sealed envelope | The Night Sorter; The Letter You Didn't Send |
-| The Eldest Sequoia | a knot falls out | The Acorn | The Hollow's Owl; The Tree It Would've Been |
-| The Foundations | a watertight door | The Other Light, a lighthouse that points down | The Keeper of the Other Light; What It Was a Signal For |
-| Scarlet Monastery: Library | a grille with its lock off | The Banned Shelf, a padlock undone | The Censor; The Book That Reads You |
-| The Oubliette | a door you'd forgotten | The Tip of the Tongue, a question mark | The One Whose Name They Took; What Kept the Names |
-| Dire Maul: The Capital Gardens | a gap in the hedge | The Topiary, a swan | The Gardener, Who Kept Clipping; What the Garden Wanted to Be |
-| Khaz Varun | the back wall of the mountain | The Cradle | The Last of the Singing; What They Were Singing To |
-| The Drover's Rest | a plug of wool | The Other Sock | The Last Dog He Had; What Was Calling Like a Calf |
-| Scarlet Monastery: Armory | the door to the top shelf | The Empty Helm, a great helm from the front | The Squire of the Vault; The Armor That Wears Them |
-| The Slipways | a plate in the deck | The Anchor That Went Up | The Shipwright Who Struck Her Off; The Ship They Never Launched |
-| Maraudon: The Wicked Grotto | the end of a barrel | The Last Vintage, a bunch of grapes | The Keeper of the Cellar; What the Wine Remembers |
-| The Cabinet of Stars | the moon's drawer | The Night Off, a crescent with a star in its arms | The Star That Went Wrong; The Side That Nobody Sees |
-| The Mother Vein | a wall that says 'Don't Knock' | The Other Miner, a pick | The Canary, Still Singing; The One Digging the Other Way |
-| The Exclusion Zone | a door that isn't on the plans | The Fourth Reactor, the sign on its own door | The Night Shift, Clocking On; Half a Life |
-| Hearthglen | a chapel gate on the latch | The Vigil, a candle | The Verger, Who Snuffs Them; The Light They Left On |
-| The House That Stayed | the kettle's been moved off the hob | The Good Kettle | The Fire She Left Lit; What's Come Up Under the House |
-| The Weather House | somebody's opened one indoors | The Umbrella Stand | The Keeper of the Vault; The Storm They Locked Up |
-| The Clutch | the sixth egg | Sunny Side, a frying pan | The Egg-Eater; What Would Have Been the Fifth |
-| Jaedenar | a circle in red | The One They Got Wrong, a summoning star with six points | The Apprentice Who Drew It; The One Who Came Instead |
-| The Marrow Shaft | a bone that's been picked clean | The Wishbone | The Eldest of the Gnawers; The Light in the Marrow |
-| Stratholme: Service Entrance | a key under the mat | The Latchkey | The Lodger on the Stair; The Landlady of Stratholme |
-| Grom's Rest | the hole that the axe made | Where It Landed, an axe in the ground | The Pilgrim Who Stayed; The Blow That's Still Falling |
-| The First Spring | the lip of the cup | The Last Drop, and its ripple | The Last Priest of the Pouring; The Thirst Under the Hill |
-| The Great Cat's Den | the tuft that she's been lying on | The Ball of Wool | The Wildcat in the Wall; The Rat King, Tied by the Tails |
-| The Unanswered | a gap in the clover | The Fourth Leaf, a clover | The Lamplighter Who Went Down; The First Thing Anybody Wanted |
-| The Big One | a line that goes straight down | The Hook | The Wrecker With the Lamp; What the Fleet Was Running From |
-| Gurbashi Arena | the gate that the winner goes out by | The Winner's Cup | The Pit-Master, Who Buried Them; Every Fight He Ever Won |
-| The Bloodsail Raider | the wheelhouse | The Wheel | The Boy Who Went Down With Her; Her First Captain, Still at the Helm |
-| Mazthoril | the bottom of the heap | The Crown | The Thief Who Came Back for More; The King Under the Hoard |
-| Darkwhisper Gorge | the door with the seals on it | The Keyhole | The Sealwright, Who Left a Gap; What's Been Looking Back |
-| Scarlet Monastery: Graveyard | the last grave | The Spade | The Sexton, Working Nights; The One They Buried Too Soon |
+| Dungeon | The wing | Its two bosses |
+|---|---|---|
+| Ragefire Chasm | The Drained Lake | Old Scald, Who Kept It Warm; What Was Asleep on the Bottom |
+| Wailing Caverns | The Dreamers' Meadow | The Stag Naralex Dreamed; The Dream With Nobody In It |
+| Shadowfang Keep | The Howling Cellar | The Cellarman, Who Only Sniffs; The Thirteenth Guest |
+| Blackfathom Deeps | The Dry Side | The Last of the Tide; The One Holding Its Breath |
+| The Meridian Athenaeum | Late Returns | Miss Ondine Fell, the Late Desk; The Longest Overdue |
+| Scarlet Monastery: Cathedral | The Confessional | The Father Who Heard It All; Everything You Ever Said in There |
+| Uldaman | The Empty Cell | The Warden of an Empty Room; The Escapee, Back for Its Blanket |
+| The Gravity Foundry | The Upside Floor | The Hauler That Let Go; Inspector Vauss, Still Falling |
+| Razorfen Kraul | The God's Hollow | The Stone They Prayed To; What the Boar God Heard |
+| Durnholde Keep | The Fighting Pit | The Keeper of the Pit; The Undefeated |
+| The Thunderwell | The Breaking Cages | Stormwright Volta; The Storm That Wouldn't Break |
+| Thunder Axe Fortress | The Axe Barrow | Keeper of the Edge; The Axe That Was Here First |
+| Scholomance | The Examination Hall | The Invigilator; The Last Examiner |
+| The Eighth Ring | The Ninth Ring | The Draughtsman's First Mistake; The Ring Nobody Built |
+| The King's Second Funeral | The Waiting Crypt | The Undertaker Below; The One in Your Place |
+| The Pumphouse | The Ninth Tank | The Last Man Sent to Look; Nine, Up to the Brim |
+| Stromgarde Keep | The Held Gate | The Garrison of One; The Stone King of Arathor |
+| Widow's Lair | The Husbands' Gallery | The Twelfth Suitor; The First Husband |
+| The Plume's Throat | The Rising Chamber | The Geyser Under the Ridge; The Next Eruption |
+| The Black Ordu | The Burned Herd | The Grey Mare, Still Smoking; The One They Were All Following |
+| Stratholme | The Toymaker's Workshop | The Doll Nobody Collected; The Toymaker's Masterpiece |
+| Ambermill Tower | The Sealed Study | The Archmage's Familiar; What Was Reaching Back |
+| Vorgrun Hall: The Frozen Deep | Where Winter Started | The Watcher in the Snow; The First Winter |
+| Maraudon: Earth Song Falls | Zaetar's Grave | The Flower That Grew Anyway; Grief, Wearing Her Face |
+| The Lapidary | The Eleventh Hall | The Apprentice's Work; The Flaw in the Great Stone |
+| The Dead Letter Office | The Unsent Room | The Night Sorter; The Letter You Didn't Send |
+| The Eldest Sequoia | The Heartwood Hollow | The Hollow's Owl; The Tree It Would've Been |
+| The Foundations | The Other Light | The Keeper of the Other Light; What It Was a Signal For |
+| Scarlet Monastery: Library | The Sealed Stacks | The Censor; The Book That Reads You |
+| The Oubliette | The Unnamed Cells | The One Whose Name They Took; What Kept the Names |
+| Dire Maul: The Capital Gardens | The Overgrown Terrace | The Gardener, Who Kept Clipping; What the Garden Wanted to Be |
+| Khaz Varun, the Black Hollow | The Singers' Hollow | The Last of the Singing; What They Were Singing To |
+| The Drover's Rest | The Blind Canyon | The Last Dog He Had; What Was Calling Like a Calf |
+| Scarlet Monastery: Armory | The Relic Vault | The Squire of the Vault; The Armor That Wears Them |
+| The Admiralty Yards: The Slipways | The Condemned Slip | The Shipwright Who Struck Her Off; The Ship They Never Launched |
+| Maraudon: The Wicked Grotto | The Satyr Cellars | The Keeper of the Cellar; What the Wine Remembers |
+| The Cabinet of Stars | The Dark Room | The Star That Went Wrong; The Side That Nobody Sees |
+| The Mother Vein | The Far Workings | The Canary, Still Singing; The One Digging the Other Way |
+| The Exclusion Zone | The Fourth Reactor | The Night Shift, Clocking On; Half a Life |
+| Hearthglen | The Vigil | The Verger, Who Snuffs Them; The Light They Left On |
+| The House That Stayed | The Root Cellar | The Fire She Left Lit; What's Come Up Under the House |
+| The Weather House | The Storm Vault | The Keeper of the Vault; The Storm They Locked Up |
+| The Clutch | Where They Fell | The Egg-Eater; What Would Have Been the Fifth |
+| Jaedenar | The One They Got Wrong | The Apprentice Who Drew It; The One Who Came Instead |
+| The Marrow Shaft | The Old Bones | The Eldest of the Gnawers; The Light in the Marrow |
+| Stratholme: Service Entrance | The Carters' Rest | The Lodger on the Stair; The Landlady of Stratholme |
+| Grom's Rest | The Deep Cut | The Pilgrim Who Stayed; The Blow That's Still Falling |
+| The First Spring | The Dry Font | The Last Priest of the Pouring; The Thirst Under the Hill |
+| The Great Cat's Den | Behind the Wall | The Wildcat in the Wall; The Rat King, Tied by the Tails |
+| The Unanswered | The First Lamp | The Lamplighter Who Went Down; The First Thing Anybody Wanted |
+| The Big One | The Drowned Fleet | The Wrecker With the Lamp; What the Fleet Was Running From |
+| Gurbashi Arena | The Champions' Vault | The Pit-Master, Who Buried Them; Every Fight He Ever Won |
+| The Bloodsail Raider | The Flooded Hold | The Boy Who Went Down With Her; Her First Captain, Still at the Helm |
+| Mazthoril | The Buried Court | The Thief Who Came Back for More; The King Under the Hoard |
+| Darkwhisper Gorge | The Far Side | The Sealwright, Who Left a Gap; What's Been Looking Back |
+| Scarlet Monastery: Graveyard | The Fever Pit | The Sexton, Working Nights; The One They Buried Too Soon |
+| Jintha'Alor | Above the Last Step | Tazul, Who Kept On Climbing; The Wind at the Top of It |
+| The Stair Under the Stair | The White Roost | The Bird That Came Back for It; The Long Way Down |
+| The Dipping House | The Chapel of Stubs | Sister Wane, Who Reads the Names; The Dark Between the Candles |
+| The Last Lamp | The Lower Store | Orrin's Apprentice, Still Looking; The Watch-Book of the Last Night |
+| The Hall of Sorting | The Struck Gallery | Everything That Was Crossed Out; The Word That Was Never Put Down |
+| The Royal Hive | The Nursery | The Governess; The Princess, Ever So Pleased to Meet You |
+| The Founders' Deep | The Eighth Tomb | The Notary, Witnessing; The Eighth Founder |
+| Tin Tamat | The Caravanserai | The Caravan Master, Waiting for Morning; The Dune That Came Down |
+| Sunken Grotto of the Deep | The Low-Tide Stair | Sesska, Who Reads the Tide; What the Shrine Was Facing |
+| The Hanging Deep | The Granary of Veyl | Alderman Pell, Who Barred the Door; The Four Hundred |
+| The Lamplit House | The Empty Chair | Mistress Aluneth, Dinner for Nine; The Guest in the Ninth Chair |
+| The Broodspiral | The Bottom of the Dig | The Digger That Got There; What Knocked From the Other Side |
+| Shadowpine Altar | The Asking Room | The Clerk of the Thirteenth Seat; What the Circle Asked For |
+| Plague Depths | The Volunteers' Ward | Matron Vail, on Her Rounds; The Volunteer in Bed Forty |
+| Vorgrun Hall: The Upper Hall | The Kings' Row | Ingrith, Who Held the Row; King Halvard, Who Stopped the Song |
+| The Deep Bloom | The Room It Got Right | The Under-Librarian It Grew; Somebody It Remembered |
+| The Sundered Bastion: The Keep | The Signal Loft | Signalman Peder Lunt; Every Answer They Never Got |
+| The Sundered Bastion: The Footings | The Ninth Pier | Foreman Idris Cole, Nine Short; The Weight of the Wall |
+| The Lashings | The Tenth Hull | The Diver They Didn't Pull Up; Tomas Rake, Cut Loose |
+| The Admiralty Yards: The Flagship | The Keel Bay | Master Shipwright Tobias Anvil; The Limb They Laid Her On |
+| Maraudon: Foulspore Cavern | The Bitter Spring | Khur, Who Carried the Water; What Fell In the Spring |
+| The Galleon's Weather Deck | The Prisoners' Deck | Doctor Emmeline Voight, Below; Captain Matthias Oram, Nineteen Years |
+| The Emberdeep | The Far Landing | The Ferryman of the Lake; Who the Boat Was For |
+| The Rotroot Deeps | The Clean Den | Den-Mother Ursha, Sweeping Up; The Root That Was Kind to Her |
+| Dire Maul: The Gordok Commons | The Hall of Beaten Kings | Grub, Who Counts the Kings; Gordok, the First One |
+| Dire Maul: The Warpwood Quarter | The Locked Garden | Under-Gardener Pellas, Ten Thousand Springs; The Rose She Named After Herself |
+| The Barrow Dens | Underneath | Aelthir, Who Lay Down First; Who They Were Talking To |
+| The Empty Glade | The House With a Light On | Bramble, a Very Good Dog; The Girl Who Waved |
+| The Drowned Palace | The Handmaidens' Gallery | Chamber-Guard Veloran, Faithful; Azenda, First Lady of the Bath |
+| Dire Maul: The Evening Before | The Morning After | Old Corvaren, Putting Out the Lamps; The Morning That Came |
+| The Ascendant Spire | The General's Rooms | Colonel-Adjutant Iven Marr; The Armor She Left Standing |
+| The Black Chimneys | Survey Camp Nine | Leota, Who Kept the Stove Lit; The Voice on the Line |
+| The Coral Throne | The Oldest Street | Overseer Szalith, Who Found the Street; The Sentinel Nobody Chained |
+| The Drowned Fleet | The Grand Saloon | Mister Aldous Hale, Purser; Everyone From Below |
+| The Drowned Lantern | The House of the Nine | Usher Meloue, Who Took Them Their Supper; The Ninth Lamp, Still Gold |
+| The Drowned Moon | The Gift House | Novice Aelyra, Who Learned Its Name; The Moon in the Water, as It Was |
+| The Festival House | The Orangery | Mistress Oriane, With All the Keys; Lord Ilmaren, Who Gave the Party |
+| The Hive's Throat | The Shut Gallery | Waxer Tzik, Who Seals the Cracks; The Scream |
+| The Hollow Below: The Ancient Burial Grounds | The White Pasture | Old Hashka, Who Followed the Herd; The First Mother of the Herd |
+| The Hour That Stuck | The Slipway | Coxswain Joss Tull; The Ninth Wave |
+| The Makers' Yard | The Clay Pit | The Digger, Who Wasn't Called In; The Rest of the Clay |
+| The Ninth Generation | The Museum | Curator Yazreth, Do Not Touch; The Last Soldier, Under Glass |
+| The Old Drag | The River Gate | Warden Grekka, Both Hands on the Wheel; The River, Leaning on the Door |
+| The Spire's Root | The Founders' Table | Paymaster Orsine Kelt; Old Bramwold, Who Laid the Table |
+| The Tide-Spire | The Harbor Book | Scribe Vezhari, Who Can Read Some of It; The Harbormaster |
 
 ## Affixes
 One from each of three lists, picked by the market day's number (`affixes_of`), so everybody's are the same. They're the Unmapped's own (`world/unmapped/affixes.py`) and run on its rule. The

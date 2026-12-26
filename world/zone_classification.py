@@ -114,6 +114,10 @@ DUNGEONS = [
     "Jintha'Alor: Above the Last Step", "The Stair Under the Stair: The White Roost", "The Dipping House: The Chapel of Stubs", "The Last Lamp: The Lower Store",
     "The Hall of Sorting: The Struck Gallery", "The Royal Hive: The Nursery", "The Founders' Deep: The Eighth Tomb", "Tin Tamat: The Caravanserai",
     "Sunken Grotto of the Deep: The Low-Tide Stair", "The Hanging Deep: The Granary of Veyl", "The Lamplit House: The Empty Chair", "The Broodspiral: The Bottom of the Dig", "Shadowpine Altar: The Asking Room", "Plague Depths: The Volunteers' Ward", "Vorgrun Hall: The Kings' Row", "The Deep Bloom: The Room It Got Right",
+    "The Sundered Bastion: The Signal Loft", "The Sundered Bastion: The Ninth Pier", "The Lashings: The Tenth Hull", "The Admiralty Yards: The Keel Bay", "Maraudon: The Bitter Spring", "The Galleon's Weather Deck: The Prisoners' Deck", "The Emberdeep: The Far Landing", "The Rotroot Deeps: The Clean Den",
+    "Dire Maul: The Hall of Beaten Kings", "Dire Maul: The Locked Garden", "The Barrow Dens: Underneath", "The Empty Glade: The House With a Light On", "The Drowned Palace: The Handmaidens' Gallery", "Dire Maul: The Morning After", "The Ascendant Spire: The General's Rooms", "The Black Chimneys: Survey Camp Nine",
+    "The Coral Throne: The Oldest Street", "The Drowned Fleet: The Grand Saloon", "The Drowned Lantern: The House of the Nine", "The Drowned Moon: The Gift House", "The Festival House: The Orangery", "The Hive's Throat: The Shut Gallery", "The Hollow Below: The White Pasture", "The Hour That Stuck: The Slipway",
+    "The Makers' Yard: The Clay Pit", "The Ninth Generation: The Museum", "The Old Drag: The River Gate", "The Spire's Root: The Founders' Table", "The Tide-Spire: The Harbor Book",
     # the Unwound Hours' five, heroic only (tools/build_caverns_deeps.py, 24 Dec 2026)
     "The Hour That Stuck: Half Past", "The Hour That Stuck: One Minute To", "The Hour That Stuck", "The Makers' Yard",
     "The Festival House", "The Ninth Generation", "The Old Drag: The First Camp", "The Old Drag",
