@@ -465,6 +465,13 @@ class Quest:
             "objectives": [o.to_dict() for o in self.objectives],
         }
 
+    #: done once already, before a prestige put it back (world/prestige.py): doors it opened stay open
+    done_before = False
+
+    @property
+    def ever_done(self):
+        return self.done_before or self.status == QuestStatus.COMPLETED
+
     def apply_saved_state(self, data):
         """Restore live progress from a save - the authored fields
         (title/description/rewards/chain) always come from the JSON

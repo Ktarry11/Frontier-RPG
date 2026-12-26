@@ -1145,6 +1145,11 @@ class StatusEffectMixin:
                 and any(getattr(e, "refuses_ally_buffs", False) for e in self._effects())):
             return f"{self.name} takes nothing from {effect.name}."
 
+        if (effect.effect_type == EffectType.DEBUFF and getattr(self, "stars", None)
+                and (effect.is_stun or (effect.stat_mods or {}).get("silenced"))):
+            from combat import laws as _laws
+            if _laws.shrugs(self, effect):
+                return f"{self.name} shrugs off {effect.name}!"
         if effect.effect_type == EffectType.DEBUFF and effect.is_stun:
             if self.get_status_stat_mod("cc_immune") > 0:
                 return f"{self.name} is immune to {effect.name}!"
@@ -1973,6 +1978,9 @@ class StatusEffectMixin:
             self._note_proc(
                 f"{self.name} is held at {floor} health by {effect.name}")
             return max(0, self.current_health - floor)
+        if getattr(self, "stars", None):
+            from combat import laws as _laws
+            return _laws.death_save(self, actual)
         return actual
 
     # NOTE: scaling_multiplier lives on StatusEffect (see that class); this

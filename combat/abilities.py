@@ -20,6 +20,7 @@ import re
 from enum import Enum
 from combat.rank_generator import generate_ranks
 from combat.status_effects import StatusEffect, EffectType, _UNSET, DamageSchool
+from combat import laws as _laws
 
 
 # ----------------------------------------------------------------------
@@ -2054,6 +2055,8 @@ class Ability:
         if deal and getattr(caster, "_last_ability_id", None) == self.ability_id:
             run = getattr(self, "_repeat_run", 0)
             cost *= max(float(deal.get("floor", 20)) / 100.0, 1.0 - float(deal.get("pct", 0)) / 100.0 * run)
+        if caster is not None:
+            cost = _laws.cost(self, caster, cost)
         return max(0, int(round(cost)))
 
     #: proc numbers Elemental Weapons grows: a share of the swing, a flat hit or heal, a HoT's size
@@ -2328,6 +2331,8 @@ class Ability:
                 caster.active_effects = [e for e in caster._effects() if e is not guaranteed_effect]
                 return True, self.CRIT_DAMAGE_MULTIPLIER
 
+        if getattr(caster, "stars", None) and _laws.has(caster, "heal_no_crit" if school == "healing" else "no_crit"):
+            return False, 1.0
         key = "crit_chance_physical" if school == "physical" else "crit_chance_spell"
         crit_chance = getattr(caster, key, 0.0) or 0.0
 
@@ -3067,11 +3072,13 @@ class Ability:
                 elif cur_hp / max_hp > 0.8:
                     need = self._talent(caster, "heal_healthy_target_pct")
             # the aura balances healers' kits against each other, so it sits outside the cap (ability_scaling)
-            return spec * aura * (1.0 + buff_pct / 100.0) * (1.0 + need) * _tide_power(self, caster, school, recipient)
+            # and so are the constellation's stars (combat/laws.py): a prestige is power on top, not a share of the same +25%
+            return (spec * aura * (1.0 + buff_pct / 100.0) * (1.0 + need) * _tide_power(self, caster, school, recipient)
+                    * _laws.power(self, caster, school, recipient))
         # stacks a spend-all spender used multiply the whole hit, so +20% a stack is +20% a stack (1.0 otherwise)
         spent = self._spend_all_factor() if school != "healing" else 1.0
         return ((1.0 + per_ability) * (1.0 + global_key) * (1.0 + buff_pct / 100.0) * aura * spent * _crew_bonus(caster)
-                * _tide_power(self, caster, school, recipient))
+                * _tide_power(self, caster, school, recipient) * _laws.power(self, caster, school, recipient))
 
     def is_available(self):
         """Check if ability is off cooldown."""
@@ -3093,7 +3100,11 @@ class Ability:
     def use(self, caster, target=None, party=None, in_combat=True, free=False, engine=None):
         """Use the ability (see _use_core). A totem that lands also takes its element's place on the caster's totem
         bar (combat/totems.py), whether it was cast on its own or by Call of the Ancestors."""
-        result = self._use_core(caster, target, party=party, in_combat=in_combat, free=free, engine=engine)
+        _was, _laws.HEALER = _laws.HEALER, caster if getattr(caster, "stars", None) else None
+        try:
+            result = self._use_core(caster, target, party=party, in_combat=in_combat, free=free, engine=engine)
+        finally:
+            _laws.HEALER = _was
         try:
             ok = result[0] if isinstance(result, tuple) else bool(result)
         except Exception:                                       # noqa: BLE001
@@ -3656,6 +3667,8 @@ class Ability:
                          "ability_id": self.ability_id}, engine=engine)
 
             _hf.close_echo_room(caster)
+            if in_combat and not free:
+                proc_msgs += _laws.after(self, caster, events, cost, engine)        # the constellation's rules (combat/laws.py)
 
             # Drain any ON_DAMAGE_TAKEN proc messages the recipient(s)
             # queued during take_damage() above (Character has no direct

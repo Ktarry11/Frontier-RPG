@@ -785,7 +785,7 @@ def _zone_done_counts():
     if _ZONE_DONE["key"] != key:
         counts = {}
         for q in qm.quests.values():
-            if q.status == QuestStatus.COMPLETED:
+            if q.ever_done:
                 z = getattr(q, "zone", None)
                 counts[z] = counts.get(z, 0) + 1
         _ZONE_DONE["key"], _ZONE_DONE["counts"] = key, counts
@@ -893,7 +893,7 @@ def progress(a, player=None, party=None):
             from world.quest_manager import get_quest_manager
             from world.quest import QuestStatus
             q = get_quest_manager().quests.get(m[1])
-            return 1 if q is not None and q.status == QuestStatus.COMPLETED else 0
+            return 1 if q is not None and q.ever_done else 0
         if k == "chains_done":
             return sum(1 for aid in _ids_with("chain_") if done(aid))
         if k == "tally":

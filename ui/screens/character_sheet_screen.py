@@ -128,14 +128,8 @@ class CharacterSheetScreen(BaseScreen, _book.Leaves):
                 return
 
             if self.prestige_button.collidepoint(mouse_pos):
-                if player.prestige():
-                    print(f"Prestige! Now level {player.prestige_level}, back to level 1")
-                    # back at 1 inside a level-gated zone (Mulgore is 60): put outside its front door
-                    from world.zone_gates import refusal, fallback_for
-                    zm = self.state_manager._live_zone_manager()
-                    here = zm.current_zone.name if zm and zm.current_zone else None
-                    if here and refusal(here, player) and fallback_for(here):
-                        zm.transition_to_zone(*fallback_for(here), via_portal=False)
+                self.state_manager.states[GameState.CONSTELLATION].open(who=player, back_to=GameState.CHARACTER_SHEET)
+                self.state_manager.transition_to(GameState.CONSTELLATION)
                 return
 
     # ------------------------------------------------------------------ drawing
@@ -255,11 +249,13 @@ class CharacterSheetScreen(BaseScreen, _book.Leaves):
         if self.view_only:
             self._their_party(screen, L, y)
         else:
-            y = self._render_can_equip(screen, player, L.x + 2, y, L.width - 4, L.bottom - (52 if player.level >= PRESTIGE_LEVEL else 0))
-            if player.level >= PRESTIGE_LEVEL:
-                self.prestige_button = pygame.Rect(L.right - 170, L.bottom - 36, 168, 36)
-                self._pen(screen, "Gain +1 Prestige Level & talent point!", (L.x + 2, L.bottom - 28), size=13, colour=INK_SOFT)
-                self.renderer.draw_button(screen, self.prestige_button, "PRESTIGE!", color=(100, 150, 100))
+            y = self._render_can_equip(screen, player, L.x + 2, y, L.width - 4, L.bottom - 52)
+            from world import constellation as _sky
+            self.prestige_button = pygame.Rect(L.right - 170, L.bottom - 36, 168, 36)
+            n = _sky.left(player)
+            said = f"{n} point{'s' if n != 1 else ''} to spend in the sky" if n > 0 else f"Prestige {player.prestige_level}" if player.prestige_level else "The stars you'll light one day"
+            self._pen(screen, said, (L.x + 2, L.bottom - 28), size=13, colour=INK_GREEN if n > 0 else INK_SOFT)
+            self.renderer.draw_button(screen, self.prestige_button, "Constellation", color=(70, 90, 130))
 
     def _how_leaf(self, screen, R, player, stats):
         from combat.status_effects import DamageSchool

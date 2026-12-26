@@ -566,6 +566,10 @@ def services_for_npc(npc):
         services.append("train_prof")
     if str(npc_id or "").startswith("storykeeper_") and "stories" not in services:
         services.append("stories")                       # awakens the chapters of Storied things (ui/story_book.py)
+    if npc_id == "atlas":
+        from world.prestige import taught
+        if taught():
+            services.append("prestige")                      # back to level 1, and the stars (world/prestige.py)
     # A jewelcrafting trainer is the town's jeweller: they'll take gems out of sockets for a fee
     # (world/jewelcrafting.py, Kyle 14 Nov 2026).
     from world.profession_manager import professions_for_trainer

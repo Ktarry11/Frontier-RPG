@@ -17,14 +17,11 @@ How this file works:
 
 ## THE LAST BUILD OF T1 (Kyle, 25 Dec 2026)
 
-Five things, his words in short. Auto-Battle, the dungeon finder and the mail are done. On 25 Dec at bedtime he put Prestige next ("massively work on the Prestige"), and Asher after it.
+Five things, his words in short. Auto-Battle, the dungeon finder, the mail and Prestige are done. Asher's next.
 
 - **Asher**, more of him from 1 to 60. The plan's in the Project and it stays there.
 - **The mail**: built. Still to write: letters of their own for the last 70 recruits or so (`tools/friend_letters/`, seven each); until then those ones don't write.
-- **Prestige**, gated: a letter after your first heroic, Atlas's cave in Winterspring (he's alive, and Helada's with him), and how deep into the constellation you can go depends on what you've cleared, one step at a
-  time: heroic, mythic, T1, T1.5, T2 and on. "Very PoE like, so absolutely monstrous in size. For you and recruits." 2,000 stars or more from the first day, everybody starting in their own part of it, 5 points a prestige
-  and a few more from big clears. You keep everything but your levels, and quests can be done again, except Mulgore's story. Recruits prestige one at a time, at 60. Levelling's a bit faster every time
-  (`docs/prestige_constellation.md`). The biggest build of them all.
+- **Prestige**: built 26 Dec (`docs/prestige_built.md`). Left: the gates past the Fallen Bluffs open when Tier 2 and Tier 3 are built, and Atlas and Helada want pictures of their own.
 
 ## NEXT (Kyle, 24 Dec 2026)
 

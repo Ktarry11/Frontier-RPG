@@ -36,10 +36,10 @@ MG = "assets/tiles/moonglade/props/"
 CE = "assets/tiles/cave_entrances/"
 BLD = "assets/buildings/"
 
-DEEPS = "The Winterfall Deeps"
+DEEPS, THAW = "The Winterfall Deeps", "The Long Thaw"
 PORTALS = {(30, 177): "Winterspring West", (170, 177): "Winterspring East",
-           (44, 148): DEEPS, (156, 148): DEEPS}
-ARRIVALS = [(30, 174), (170, 174), (44, 151), (156, 151)]
+           (44, 148): DEEPS, (156, 148): DEEPS, (45, 30): THAW}
+ARRIVALS = [(30, 174), (170, 174), (44, 151), (156, 151), (45, 33)]
 START = (30, 170)
 
 LUSH = 0.0
@@ -106,7 +106,7 @@ PEAKS = S.many([S.poly([(74, -20), (128, -20), (126, 6), (118, 16), (110, 30), (
 STEPS = [S.ell(173, 92, r, r * 1.05, 0, 1.0, seed=38 + i) for i, r in enumerate((17, 11.5, 6.5))]
 CLEARINGS = [(30, 170, 7, 8), (170, 170, 7, 8), (56, 100, 11, 9), (45, 44, 10, 11), (165, 90, 9, 8), (44, 150, 7, 5), (156, 150, 7, 5)]
 HIDDEN_DOOR = (104, 55)
-GAPS = [("ell", 30, 177, 6, 6), ("ell", 170, 177, 6, 6), ("ell", 44, 149, 6, 5), ("ell", 156, 150, 6, 5), ("ell", 165, 90, 9, 8), ("ell", HIDDEN_DOOR[0], HIDDEN_DOOR[1], 5, 5), ("ell", 46, 46, 8, 8)]
+GAPS = [("ell", 30, 177, 6, 6), ("ell", 170, 177, 6, 6), ("ell", 44, 149, 6, 5), ("ell", 156, 150, 6, 5), ("ell", 165, 90, 9, 8), ("ell", HIDDEN_DOOR[0], HIDDEN_DOOR[1], 5, 5), ("ell", 46, 46, 8, 8), ("ell", 45, 32, 5, 5)]
 SPRUCE = S.many([S.poly([(20, 104), (34, 100), (38, 118), (24, 124)], 1.8, seed=41), S.poly([(76, 40), (88, 44), (88, 62), (78, 60)], 1.6, seed=42), S.poly([(108, 136), (120, 136), (118, 148), (106, 148)], 1.4, seed=43),
                  S.poly([(172, 126), (184, 130), (180, 144), (170, 140)], 1.6, seed=44), S.poly([(88, 142), (98, 140), (100, 152), (90, 154)], 1.4, seed=45), S.poly([(136, 142), (146, 144), (144, 156), (134, 156)], 1.4, seed=46), S.poly([(60, 66), (66, 60), (68, 68)], 1.0, seed=47)])
 SPEC = ZoneSpec(NAME, W, H, ROADS, lakes=LAKES, deep_shrink=DEEP_SHRINK, fords=FORDS, clearings=CLEARINGS, gaps=GAPS, rock=(PEAKS - GLACIER.grow(1)) + ROCK, chasm=SPLITS, water=STRANDS - GLACIER, water_deep=1.0, wood=SPRUCE - GLACIER)
@@ -145,7 +145,7 @@ def road_dist(gx, gy, names=None):
     return SPEC.road_dist(gx, gy, names)
 
 
-CAVES = {(44, 148): ("ent_plague_cave", 7, 5), (156, 148): ("ent_root_cave", 7, 5)}
+CAVES = {(44, 148): ("ent_plague_cave", 7, 5), (156, 148): ("ent_root_cave", 7, 5), (45, 30): ("ent_door_wellstone", 7, 5)}
 
 SUBZONES = [
     ("The Frozen North", 0, 0, 200, 180, "Winterspring North"),

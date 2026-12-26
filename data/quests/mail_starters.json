@@ -136,6 +136,23 @@
         "icon": "qi_letter"
       },
       "delay_hours": 0
+    },
+    {
+      "id": "prestige_invite",
+      "quest_id": "pr_the_cave_in_the_rock",
+      "trigger": {
+        "heroic": 1
+      },
+      "sender": "Atlas",
+      "subject": "When you've got a day",
+      "body": "You don't know me. I heard that you walked into one of the old places at its worst and walked out again, and I think that you'll have gone home and wondered what comes next. I wondered that too. There's an answer, and I can't put it in a letter, because you have to look at it. I live in a cave in Frostsaber Rock, in the north of Winterspring. Go in where the rock's worn down like a bowl. The cats up there won't bother you if you walk slowly. There's a fire, and there's somebody here who'll want to smell your hands. Atlas.",
+      "item": {
+        "id": "prq_atlas_letter",
+        "name": "Atlas's Letter",
+        "description": "It's a short letter in very careful writing. There's a white hair stuck to the wax.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 2
     }
   ]
 }

@@ -112,6 +112,8 @@ class CombatEngine:
                      or ([m.active_pet] if getattr(m, "active_pet", None) else [])]
 
         self.combatants = self.allies + self.pets + self.enemies
+        from combat import laws as _laws
+        _laws.begin(self.allies, self)                       # the constellation's rules start again (combat/laws.py)
         # Every fight starts with no totems down (combat/totems.py).
         for _a in self.allies:
             if hasattr(_a, "active_totems"):

@@ -33,20 +33,18 @@ def _landmark_key(lm):
         return lm["open_sprite"] if active() else lm["sprite_key"]
     for q, spr in reversed(lm.get("later") or ()):
         try:
-            from world.quest import QuestStatus
             from world.quest_manager import get_quest_manager
             quest = get_quest_manager().quests.get(q)
-            if quest is not None and quest.status == QuestStatus.COMPLETED:
+            if quest is not None and quest.ever_done:
                 return spr
         except Exception:
             pass
     q = lm.get("after_quest")
     if q:
         try:
-            from world.quest import QuestStatus
             from world.quest_manager import get_quest_manager
             quest = get_quest_manager().quests.get(q)
-            if quest is not None and quest.status == QuestStatus.COMPLETED:
+            if quest is not None and quest.ever_done:
                 return lm.get("after_sprite") or lm["sprite_key"]
         except Exception:
             pass

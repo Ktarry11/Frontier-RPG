@@ -494,3 +494,20 @@ def nudge_pair(a, b, step):
     rm._milestone(r, key)
     return (f"{bm.name_of(a)} and {bm.name_of(b)}: {STATE_NAMES[r.state]} (affinity {int(r.affinity)}). "
             f"Their moment plays in the banter panel back in the world.")
+
+
+def open_the_sky():
+    """What Atlas teaches is known, and every gate in the constellation is open until the game's closed (nothing's written in the Atlas's record)."""
+    from world import constellation, prestige
+    from world.quest import QuestStatus
+    from world.quest_manager import get_quest_manager
+    get_quest_manager().quests[prestige.QUEST].status = QuestStatus.COMPLETED
+    constellation.OPEN_TO = 6
+    return "Every star can be reached until you close the game. Press X."
+
+
+def add_prestiges(party, n):
+    """Prestiges without the climb: levels, gear and quests stay as they are."""
+    for m in everyone(party):
+        m.prestige_level += n
+    return f"{n} more prestiges each: {n * 5} points to spend."

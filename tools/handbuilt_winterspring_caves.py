@@ -14,17 +14,20 @@ names, bosses, loot and quests.
   THE WINTERFALL DEEPS   under Winterspring North, two doors (44,148) and (156,148), 58-60. THE ARCH. A big den up from each door, the Rot
                          Hollow where they meet, the Throat, and the Ice Cavern. Come in one door and out the other. What you remember:
                          the cups. They're set out in a line from both dens to Grumbar's pot, and every one's been filled for whoever's next.
+  THE LONG THAW          in the bowl of Frostsaber Rock, Winterspring North (45,29). Nobody fights in here. Atlas lives in it, with Helada
+                         (world/prestige.py). What you remember: the pool. It's frozen hard and as clear as glass, and there are stars in
+                         it, and they aren't the ones that are over your head. The block that he was in is still there, broken open.
 
 HARD CONTRACTS (world/portal_manager.py): the doors and the starts in each plan, and the Deeps' second door (EAST_DOOR).
 THE BUILDING is tools/cave_kit.py.
 """
 from tools.cave_kit import CaveKit, lobes, rect, room
 
-GROTTO, THISTLE, DEEPS = "The Frostfire Grotto", "The Ice Thistle Caves", "The Winterfall Deeps"
-CAVES = (GROTTO, THISTLE, DEEPS)
-SLUG = {GROTTO: "frostfire_grotto", THISTLE: "ice_thistle_caves", DEEPS: "winterfall_deeps"}
+GROTTO, THISTLE, DEEPS, THAW = "The Frostfire Grotto", "The Ice Thistle Caves", "The Winterfall Deeps", "The Long Thaw"
+CAVES = (GROTTO, THISTLE, DEEPS, THAW)
+SLUG = {GROTTO: "frostfire_grotto", THISTLE: "ice_thistle_caves", DEEPS: "winterfall_deeps", THAW: "long_thaw"}
 BAKED = {n: f"assets/tiles/winterspring/baked_{SLUG[n]}" for n in CAVES}
-PARENT = {GROTTO: "Winterspring West", THISTLE: "Winterspring East", DEEPS: "Winterspring North"}
+PARENT = {GROTTO: "Winterspring West", THISTLE: "Winterspring East", DEEPS: "Winterspring North", THAW: "Winterspring North"}
 #: the Deeps' second way in, and where you stand
 EAST_DOOR, EAST_START = (146, 143), (146, 139)
 STM, UD, CS, AZ = "stonetalon/materials/st_", "underdark/materials/ud_", "caves/seamless/", "azshara/ground/az_"
@@ -132,7 +135,30 @@ P_DEEPS = _plan(
         ("tm_war_banner", 97, 11, 4, "core"),
     ])
 
-KIT = CaveKit("winterspring", {GROTTO: P_GROTTO, THISTLE: P_THISTLE, DEEPS: P_DEEPS})
+_NIGHT = "winterspring/materials/ws_night_ice"
+P_THAW = _plan(
+    THAW, 1193, size=(104, 92), door=(30, 91), start=(30, 87),
+    desc="A cave in the bowl of Frostsaber Rock, with a fire going. There's a pool in the middle that's frozen as clear as glass, and it's got more stars in it than the sky has.",
+    rooms={
+        "The Way In": room(lobes((31, 78, 11, 9), (38, 70, 9, 8)), "snow", "wall_ice", []),
+        "The Still Pool": room(lobes((46, 46, 24, 17), (64, 40, 19, 17)), "ice", "wall_ice", []),
+        "The Broken Ice": room(lobes((24, 22, 14, 10), (36, 28, 11, 9)), "ice", "wall_ice", []),
+        "By the Fire": room(lobes((86, 60, 12, 10), (78, 53, 9, 8)), "earth", "wall", []),
+    },
+    links=[([(38, 70), (43, 58)], 13, "snow"), ([(36, 30), (44, 38)], 14, "ice"), ([(78, 54), (68, 46)], 12, "earth")],
+    floors={"earth": ("silverpine/materials/sp_root_earth", .92), "ice": (UD + "ice_floor", .52), "snow": (UD + "frost_rock", .80)},
+    walls={"wall": (UD + "rock_wall", .66), "wall_ice": (UD + "ice_wall", .64)},
+    pools=[(55, 42, 15, 9.5, 0)], water=(_NIGHT, 1.0, _NIGHT, 1.0), glows=[("pool", (120, 150, 255), 3.0, .30)],
+    bosses=[], final=None, chests=[], edge=[("ud_ice_stalagmites", 4), ("ps_ice_boulder_frozen", 3)], bits=[],
+    dressing=[
+        # what's left of the block he was in
+        ("ps_glacier_seracs", 16, 17, 6, "core"), ("ps_glacier_seracs", 30, 17, 5, "core"), ("ps_ice_boulder_frozen", 13, 25, 4, "core"), ("ps_ice_boulder_frozen", 29, 30, 3, "core"),
+        # where they live
+        ("tm_bonfire_pit", 87, 59, 5, "core"), ("ps_hide_rack", 94, 55, 3, "core"), ("tm_woodpile", 82, 53, 3, "core"), ("tm_supply_cache", 94, 64, 4, "core"), ("den_nest_mound", 80, 64, 4, False),
+        ("ud_ice_stalagmites", 74, 28, 4, "core"), ("ud_ice_stalagmites", 27, 52, 4, "core"), ("ps_mammoth_skull", 24, 76, 4, "core"),
+    ])
+
+KIT = CaveKit("winterspring", {GROTTO: P_GROTTO, THISTLE: P_THISTLE, DEEPS: P_DEEPS, THAW: P_THAW})
 BOSSES, CHESTS, ROOM_NAMES = KIT.BOSSES, KIT.CHESTS, KIT.ROOM_NAMES
 SIZE = {n: p["size"] for n, p in KIT.plans.items()}
 DESC = {n: p["desc"] for n, p in KIT.plans.items()}

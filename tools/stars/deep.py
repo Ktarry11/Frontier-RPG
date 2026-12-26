@@ -1,0 +1,130 @@
+"""The rest of the sky: the six corridors, the comets, the Keystone Ring, and the heart (tools/build_constellation.py)."""
+
+# ---------------------------------------------------------------- the six corridors. `pool`: what their small stars give
+CORRIDORS = [
+ dict(id="warpath", name="The Warpath", members=["Tinker", "Warrior", "Barbarian", "Guardian", "Knight of Xoroth", "Templar"],
+      about="Weapons, armor, and what you do when somebody hits you.",
+      pool=["g:physical_damage:1", "g:stamina_pct:1", "g:armor_pct:1", "g:strength_pct:1", "g:max_health_pct:1", "g:crit_damage_physical:2", "g:block_value_pct:2"],
+      wheels=[("Drilled Until It's Boring", "g:physical_damage:4; g:hit_rating:1"), ("Old Dent", "g:physical_damage_taken_pct:-3; g:armor_pct:3"),
+              ("Answer in Kind", "@hurt 20 2 > bonusphysical 90"), ("Grindstone", "g:armor_penetration_pct:4; g:crit_damage_physical:6")],
+      choice=[("Heavier", "@crit 30 2 > buff dmg 10 2"), ("Faster", "@crit 30 2 > buff haste 14 2"), ("Harder to Kill", "@hurt 20 2 > buff taken -8 2")]),
+ dict(id="covenant", name="The Divine Covenant", members=["Paladin", "Sun Cleric", "Priest"],
+      about="Healing, shields, and giving up something of your own for somebody else.",
+      pool=["g:healing_done_star:1", "g:spirit_pct:1", "g:intellect_pct:1", "g:holy_damage_pct:2", "g:max_mana_pct:1", "g:healing_taken_pct:1", "g:max_health_pct:1"],
+      wheels=[("Rest When They're Resting", "g:spirit_pct:4; g:max_mana_pct:3"), ("Clean Hands", "g:healing_done_star:5"),
+              ("Turn the Page and Begin Again", "@healcrit 100 1 > res mana 2%"), ("A Light Left On", "g:low_health_healing_pct:10")],
+      choice=[("Give It All", "law:triage:20"), ("Give It Round", "@heal 25 1 > spread 25"), ("Give It Back", "@hit 25 1 > smart 40")]),
+ dict(id="pact", name="The Forbidden Pact", members=["Bloodmage", "Warlock", "Felsworn", "Cultist", "Necromancer", "Reaper"],
+      about="Curses, servants, blood, and what's left when something dies.",
+      pool=["g:shadow_damage_pct:2", "g:dot_damage:1", "g:pet_damage:2", "g:stamina_pct:1", "g:spell_damage:1", "g:max_health_pct:1", "g:low_health_damage_pct:2"],
+      wheels=[("Interest", "g:dot_damage:6; g:shadow_damage_pct:3"), ("Company", "g:pet_damage:6; g:pet_health:8"),
+              ("What They Had On Them", "law:kill_heal:6; @kill 100 0 > res mana 6%"), ("Blackened Fingers", "g:spell_damage:3; g:crit_damage_spell:5")],
+      choice=[("Owed", "law:reaping:5"), ("Overdue", "g:dot_damage:12"), ("Paid in Company", "g:pet_damage:14")]),
+ dict(id="predator", name="The Predator's Path", members=["Witch Doctor", "Venomancer", "Rogue", "Witch Hunter", "Ranger", "Hunter"],
+      about="Finding the soft place, and putting something in it.",
+      pool=["g:agility_pct:1", "g:crit_damage_pct:1", "g:nature_damage_pct:2", "g:dot_damage:1", "g:haste:1", "g:low_health_damage_pct:2", "g:physical_damage:1"],
+      wheels=[("Downwind", "g:crit_chance:2"), ("Limping", "g:low_health_damage_pct:9"),
+              ("Know Where the Bone Isn't", "g:armor_penetration_pct:5; g:crit_damage_pct:3"), ("Two Days Behind It", "@crit 25 2 > foe taken 5 2")],
+      choice=[("Finish It", "g:low_health_damage_pct:15"), ("Follow It", "law:same_target:3"), ("Let the Poison Do It", "g:dot_damage:12")]),
+ dict(id="primal", name="The Primal Convergence", members=["Hunter", "Primalist", "Druid", "Shaman", "Stormbringer", "Tideweaver"],
+      about="Weather, roots, beasts, and the shapes you can take.",
+      pool=["g:nature_damage_pct:2", "g:spirit_pct:1", "g:max_health_pct:1", "g:pet_health:2", "g:healing_done_star:1", "g:all_stats_pct:1", "g:frost_damage_pct:2"],
+      wheels=[("Bark and Fur", "g:armor_pct:4; g:healing_taken_pct:4"), ("Rain on a Tin Roof", "g:nature_damage_pct:5; g:frost_damage_pct:5"),
+              ("Four Legs, Two Legs", "g:all_stats_pct:3"), ("Something Follows You Home", "g:pet_damage:8; g:pet_armor:8")],
+      choice=[("Grow", "g:hot_star:10; g:max_health_pct:4"), ("Howl", "@crit 30 2 > buff haste 14 2"), ("Flood", "g:aoe_damage:14")]),
+ dict(id="nexus", name="The Arcane Nexus", members=["Pyromancer", "Mage", "Starcaller", "Chronomancer", "Runemaster"],
+      about="Spells, the time they take, and what they cost.",
+      pool=["g:spell_damage:1", "g:intellect_pct:1", "g:arcane_damage_pct:2", "g:fire_damage_pct:2", "g:haste:1", "g:max_mana_pct:1", "g:crit_damage_spell:2"],
+      wheels=[("Marginalia", "g:intellect_pct:4"), ("Shorter Words", "g:haste:4"),
+              ("Do the Reading", "g:all_ability_cost_pct:5"), ("Chalk Dust", "g:spell_damage:3; g:spell_penetration:15")],
+      choice=[("Once More, With Feeling", "@hit 18 1 > bonus 60"), ("Once, Properly", "g:crit_damage_spell:14"), ("While There's Time", "@crit 25 2 > turn all 1")]),
+]
+
+#: the comets: rare, dear shortcuts from one side of the sky to the other. (class, class, name, payload)
+COMETS = [
+ ("Warrior", "Shaman", "The Storm in the Shield Wall", "g:strength_pct:2; g:nature_damage_pct:5"),
+ ("Paladin", "Bloodmage", "The Red Sacrament", "g:healing_taken_pct:6; g:max_health_pct:3"),
+ ("Rogue", "Chronomancer", "Gone Before It Happened", "g:haste:3; g:dodge:2"),
+ ("Mage", "Warlock", "The Banned Shelf", "g:spell_damage:3; g:max_mana_pct:4"),
+ ("Necromancer", "Witch Doctor", "The Long Table of the Dead", "g:pet_damage:6; g:dot_damage:5"),
+ ("Tinker", "Pyromancer", "The Accident", "g:fire_damage_pct:6; g:aoe_damage:5"),
+]
+
+# ---------------------------------------------------------------- the Keystone Ring: each one changes how you fight, and costs you something
+KEYSTONES = [
+ ("Glass Cannon", "g:all_damage:30; g:damage_taken_pct:20"),
+ ("Last Stand", "g:max_health_pct:-15; g:damage_taken_pct:-18"),
+ ("Blood Price", "law:blood_price:50"),
+ ("Critical Momentum", "@crit 100 1 > buff dmg 12 1; g:all_damage:-3"),
+ ("Unstoppable", "law:first_cc:1; g:stun_duration_reduction_pct:30"),
+ ("Perfect Timing", "law:every_fourth:55"),
+ ("Overwhelming Force", "g:armor_penetration_pct:25; g:all_ability_cost_pct:-15"),
+ ("Iron Will", "law:fresh:25; g:max_health_pct:-5"),
+ ("Relentless", "law:relentless:4"),
+ ("Steady Hands", "law:no_crit:32"),
+ ("All or Nothing", "g:crit_damage_pct:45; g:crit_chance:-6"),
+ ("Slow and Certain", "g:haste:-10; g:all_damage:22"),
+ ("The Quiet Healer", "law:heal_no_crit:22"),
+ ("Mercy", "g:healing_done_star:25; g:all_damage:-40"),
+ ("The Sword Arm", "g:all_damage:16; g:healing_taken_pct:-30"),
+ ("Open Hands", "law:overheal_shield:60; g:all_damage:-10"),
+ ("Alone in the Dark", "law:alone:22"),
+ ("The Pack Eats First", "g:pet_damage:35; g:all_damage:-10"),
+ ("Plague Season", "g:dot_damage:30; g:crit_chance:-5"),
+ ("Wide Net", "g:aoe_damage:35; law:single_worse:12"),
+ ("One Throat", "law:single_better:18; g:aoe_damage:-30"),
+ ("Stand in the Doorway", "g:threat_generation_pct:40; g:damage_taken_pct:-10; g:all_damage:-10"),
+ ("Cold Blood", "law:first_strike:120; g:all_damage:-6"),
+ ("Deep Breath", "g:max_mana_pct:25; g:all_ability_cost_pct:-8; g:spell_damage:5"),
+]
+
+# ---------------------------------------------------------------- the heart: six districts, each with two legends and what leads up to them
+HEART = [
+ dict(id="colossus", name="The Colossus", about="Strength, weight, and hitting back.",
+      pool=["g:max_health_pct:2", "g:armor_pct:2", "g:strength_pct:2", "g:physical_damage:2"],
+      wheels=[("Taller Than the Gate", "g:max_health_pct:8; g:stamina_pct:5"), ("Stone Remembers", "g:damage_taken_pct:-6")],
+      legends=[("The World Breaker", "law:relentless:7; g:all_ability_cost_pct:-20"), ("The Mountain Stays", "law:hardening:7; g:haste:-5")]),
+ dict(id="divine", name="The Divine", about="Mending, sheltering, and giving yourself away.",
+      pool=["g:healing_done_star:2", "g:spirit_pct:2", "g:intellect_pct:2", "g:max_mana_pct:2"],
+      wheels=[("Never Out of Reach", "g:healing_done_star:8"), ("Clear as Glass", "g:max_mana_pct:8; g:heal_cost_pct:6")],
+      legends=[("The Last Light", "law:triage:45; law:healthy_less:20"), ("Everybody Goes Home", "law:death_save:60; law:overheal_shield:50")]),
+ dict(id="archmage", name="The Archmage", about="Spells, cooldowns, and where the power comes from.",
+      pool=["g:spell_damage:2", "g:intellect_pct:2", "g:haste:1", "g:crit_damage_spell:3"],
+      wheels=[("Nine Books at Once", "g:spell_damage:6; g:intellect_pct:4"), ("The Second Clock", "@hit 20 1 > turn all 1")],
+      legends=[("Echoing Magic", "@hit 100 2 > bonus 45"), ("The Empty Well", "law:rested:30; g:all_ability_cost_pct:-25")]),
+ dict(id="harbinger", name="The Harbinger", about="Endings, servants, curses, and slow fires.",
+      pool=["g:dot_damage:2", "g:shadow_damage_pct:3", "g:pet_damage:3", "g:low_health_damage_pct:4"],
+      wheels=[("Bell for the Tenth Hour", "g:dot_damage:10"), ("They Know the Way", "g:pet_damage:12; g:pet_health:12")],
+      legends=[("The Long Procession", "law:reaping:10"), ("Nobody Leaves the Table", "law:afflicted:24; g:crit_chance:-5")]),
+ dict(id="hunter", name="The Predator", about="The one good cut, and the moment for it.",
+      pool=["g:crit_damage_pct:3", "g:agility_pct:2", "g:low_health_damage_pct:4", "g:haste:1"],
+      wheels=[("Already Behind You", "g:crit_chance:4"), ("Nowhere Left to Run", "g:low_health_damage_pct:18")],
+      legends=[("The Grand Deception", "law:first_strike:250; g:crit_chance:-4"), ("The Patient Knife", "law:same_target:8; g:aoe_damage:-20")]),
+ dict(id="ascendant", name="The Ascendant", about="Weather, growth, and changing shape.",
+      pool=["g:all_stats_pct:1", "g:nature_damage_pct:3", "g:fire_damage_pct:3", "g:frost_damage_pct:3"],
+      wheels=[("Two Skins", "g:all_stats_pct:5"), ("The Storm Knows Your Name", "@crit 25 1 > splash 45")],
+      legends=[("Every Element", "g:fire_damage_pct:16; g:frost_damage_pct:16; g:nature_damage_pct:16; g:healing_done_star:12"), ("The Wild Hunt", "g:pet_damage:30; g:all_stats_pct:5")]),
+]
+CENTRE = ("The First Star", "g:all_stats_pct:8; g:all_damage:6; g:healing_done_star:6; g:damage_taken_pct:-6")
+
+# ---------------------------------------------------------------- what the small stars give, by what a spec does
+SMALL = {
+ "str_physical": ["g:strength_pct:1", "g:physical_damage:1", "g:stamina_pct:1", "g:crit_damage_physical:2", "g:max_health_pct:1", "g:armor_penetration_pct:1"],
+ "agi_physical": ["g:agility_pct:1", "g:physical_damage:1", "g:crit_damage_physical:2", "g:max_health_pct:1", "g:stamina_pct:1", "g:haste:1"],
+ "int_caster": ["g:intellect_pct:1", "g:spell_damage:1", "g:crit_damage_spell:2", "g:max_mana_pct:1", "g:max_health_pct:1", "g:haste:1"],
+ "str_int_hybrid": ["g:strength_pct:1", "g:intellect_pct:1", "g:spell_damage:1", "g:physical_damage:1", "g:max_health_pct:1", "g:stamina_pct:1"],
+ "agi_int_hybrid": ["g:agility_pct:1", "g:intellect_pct:1", "g:spell_damage:1", "g:physical_damage:1", "g:max_health_pct:1", "g:stamina_pct:1"],
+ "spi_healer": ["g:spirit_pct:1", "g:spell_damage:1", "g:crit_damage_spell:2", "g:max_health_pct:1", "g:max_mana_pct:1", "g:intellect_pct:1"],
+ "tank": ["g:stamina_pct:1", "g:armor_pct:1", "g:max_health_pct:1", "g:threat_generation_pct:3", "g:physical_damage_taken_pct:-1", "g:magic_damage_taken_pct:-1", "g:healing_taken_pct:1"],
+ "healer": ["g:intellect_pct:1", "g:spirit_pct:1", "g:healing_done_star:1", "g:max_mana_pct:1", "g:max_health_pct:1", "g:heal_cost_pct:1", "g:stamina_pct:1"],
+}
+#: names for the small ones, by what they give
+SMALL_NAMES = {
+ "strength_pct": "Strength", "agility_pct": "Agility", "intellect_pct": "Intellect", "spirit_pct": "Spirit", "stamina_pct": "Stamina", "all_stats_pct": "Every Stat",
+ "physical_damage": "Physical Damage", "spell_damage": "Spell Damage", "crit_damage_physical": "Harder Criticals", "crit_damage_spell": "Harder Criticals", "crit_damage_pct": "Harder Criticals",
+ "max_health_pct": "Health", "max_mana_pct": "Mana", "haste": "Haste", "armor_pct": "Armor", "armor_penetration_pct": "Armor Penetration", "threat_generation_pct": "Threat",
+ "physical_damage_taken_pct": "Toughness", "magic_damage_taken_pct": "Warding", "healing_taken_pct": "Healing Received", "healing_done_star": "Healing", "heal_cost_pct": "Cheaper Healing",
+ "holy_damage_pct": "Holy Damage", "shadow_damage_pct": "Shadow Damage", "nature_damage_pct": "Nature Damage", "fire_damage_pct": "Fire Damage", "frost_damage_pct": "Frost Damage",
+ "arcane_damage_pct": "Arcane Damage", "dot_damage": "Damage Over Time", "pet_damage": "Companion Damage", "pet_health": "Companion Health", "low_health_damage_pct": "Finishing",
+ "block_value_pct": "Block Value", "all_damage": "All Damage", "damage_taken_pct": "Damage Taken",
+}

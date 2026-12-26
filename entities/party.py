@@ -394,7 +394,12 @@ class Party:
                 # RESTED (world/town/house.py): a night in your own bed doubles kill exp until the rest runs out
                 from world.town.house import spend_rested
                 bonus = spend_rested(member, amount)
-            gained = member.gain_experience(amount + bonus)
+            earned = amount + bonus
+            if kill and getattr(member, "prestige_level", 0) and getattr(member, "recruit_id", None):
+                from config import get_exp_needed_for_level
+                from world.prestige import KILL_CAP               # beginning again is a climb, not a carry (world/prestige.py)
+                earned = min(earned, int(get_exp_needed_for_level(member.level) * KILL_CAP))
+            gained = member.gain_experience(earned)
             if gained:
                 levelled.append((member, gained))
 

@@ -257,7 +257,7 @@ class RecruitNPC:
 
         from world.quest import QuestStatus
         fel_taint_started = fel_taint.status != QuestStatus.NOT_STARTED
-        baneshadow_done = baneshadow.status == QuestStatus.COMPLETED
+        baneshadow_done = baneshadow.ever_done
         return fel_taint_started and not baneshadow_done
 
     def build_character(self, player_level=None):
@@ -806,6 +806,8 @@ class RecruitManager:
         """
         lvl = recruit.effective_level(player_level)
         snap = self.dismissed_characters.get(recruit.recruit_id)
+        if snap and snap.get("prestige_level"):
+            return int(snap.get("level") or 1)             # they're climbing it again by themselves (world/prestige.py)
         if snap and snap.get("level"):
             lvl = max(lvl, int(snap["level"]))
         return lvl

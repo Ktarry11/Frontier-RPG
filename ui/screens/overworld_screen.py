@@ -50,8 +50,8 @@ class OverworldScreen(BaseScreen):
         self.tab_column_x = SCREEN_WIDTH - 190
         self.tab_column_y = 20
         self.tab_w = 170
-        self.tab_h = 43              # 48 until the Collection tab joined the column (18 Nov 2026)
-        self.tab_gap = 8
+        self.tab_h = 41              # 48 until the Collection tab joined the column (18 Nov 2026)
+        self.tab_gap = 7
         self.tab_rects = {}  # action -> rect, built in render()
         
         # Encounter toggle
@@ -367,6 +367,13 @@ class OverworldScreen(BaseScreen):
             if event.key == pygame.K_j:
                 self._release_movement_keys()
                 self.state_manager.transition_to(GameState.ATLAS)
+                return
+
+            # The prestige constellation (world/constellation.py): yours to look at from the first day
+            if event.key == pygame.K_x:
+                self._release_movement_keys()
+                self.state_manager.states[GameState.CONSTELLATION].open()
+                self.state_manager.transition_to(GameState.CONSTELLATION)
                 return
 
             # Quest Journal - was a dead placeholder tab ("L" advertised
@@ -1541,6 +1548,10 @@ class OverworldScreen(BaseScreen):
                 self.state_manager.transition_to(GameState.PROFESSIONS)
             elif action == "soul":
                 self._open_soul()
+            elif action == "constellation":
+                self._release_movement_keys()
+                self.state_manager.states[GameState.CONSTELLATION].open()
+                self.state_manager.transition_to(GameState.CONSTELLATION)
             elif action == "atlas":
                 self.state_manager.transition_to(GameState.ATLAS)
             elif action == "collection":
@@ -1590,6 +1601,7 @@ class OverworldScreen(BaseScreen):
             # character. So anywhere."
             ("collection", "Collection (U)"),
             ("atlas", "Dungeon Atlas (J)"),
+            ("constellation", "Constellation (X)"),
         ]
 
         y = menu_rect.bottom + 14
