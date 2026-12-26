@@ -7,6 +7,14 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 26 Dec 2026 (nine more hidden places)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Seven of the homebrew zones had no skull zone or frontier zone (Kyle: "you're not forgetting skull and frontier zones and Dungeons I hope") | Seven skull zones and two frontiers, from 11 to 49, and each one is somewhere on Earth: the Black Beach, the Sixteen Lakes, the Crater Floor, the Skeleton Coast, the Turlough, the Wet Season, the Garden Under the Roof, and past two of those the Tsingy and the Flooded Forest. 58 creatures with their own abilities, 18 bosses, 90 boss items, 30 quests and nine heroic-only epics | `qa_hidden_zones`, `qa_hidden_heroics`, `qa_secrets` |
+
+---
+
 ## 26 Dec 2026 (everybody writes)
 
 | What was wrong | What fixed it | Guard |

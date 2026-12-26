@@ -1899,7 +1899,7 @@ def write_people():
     fresh = (quests() + plaguelands_quests() + worldtree_quests() + caelora_quests() + lowfold_quests() + sky124_quests()
              + winterspring_quests() + wetlands_hidden_quests() + badlands_hidden_quests() + gorge_hidden_quests()
              + steppes_hidden_quests() + sea_hidden_quests() + desolace_hidden_quests() + ungoro_hidden_quests()
-             + silithus_hidden_quests() + homebrew_hidden_quests() + homebrew_hidden_quests_2())
+             + silithus_hidden_quests() + homebrew_hidden_quests() + homebrew_hidden_quests_2() + homebrew_hidden_quests_3() + homebrew_hidden_quests_4())
     try:
         prev = json.loads((DATA / "quests/hidden_zones.json").read_text(encoding="utf-8"))["quests"]
     except (OSError, ValueError, KeyError):
@@ -6244,6 +6244,581 @@ def homebrew_hidden_quests_2():
           "It's going to tell you something bad about yourself. You just say, 'Yes, I know,' and you keep on walking.",
           "Did you hear that? That's my gong. Did you hear that one? That's Apo Dulnuan's! That's across the valley, that's his gong! And that's another one!\n\nThey're coming out. Look at them, they've all got their hats on.\n\nThat's eleven families. We'll have that wall up by Friday. You'll stay and eat. It's chicken, it's pinikpikan, and don't ask how it's made. And there's rice. There's always a bit more than there was.",
           R(_BT[1], ("Gong of Eleven Houses", "off_hand", "of the Defender", None, "shield", "Shield (Str/Sta)"), ("Yes, I Know", "neck", "of the Assassin", None, None, "Necklace (Agi/Hit/Crit)"), ("Good-Day Spaulders", "shoulder", "of the Hunt", "mail", None, "Mail Shoulders (Agi/Int/AP)")), elite=True),
+    ]
+
+
+# ============================================================================ THE UNDELIVERED, THE LOW SKY AND THE SLACK TIDE (26 Dec 2026)
+# Three skull zones, and all three are real places that came down with the Integration: the Burren, Son Doong and the Lencois Maranhenses.
+_TL, _GR, _WS = (28, 30), (47, 49), (44, 46)
+
+ZONES["The Turlough"] = dict(
+    kind="skull", parent="The Undelivered", levels=_TL,
+    creatures={
+        "Pavement Goat": _creature("beast_large", _TL[0], False, "er_ringgoat", DMG("Butts"), DMG("Down Off the Ledge", 1.5, 3), BUF("Plants Its Feet", armor=50)),
+        "Loose Clint": _creature("elemental_bruiser", _TL[0], False, "golem_stone_2", DMG("Rocks Underfoot"), DMG("Tips Over on You", 1.5, 3), BUF("Limestone", armor=65)),
+        "Hooded Crow of the Burren": _creature("beast_fast", _TL[0], False, "dw_many_eyed_crow", DMG("Goes for the Eyes", 0.95), DOT("Picks at It", 0.4, sch="physical"), DEB("Mobs You", agility=-12)),
+        "Winter Water": _creature("elemental_caster", _TL[1], False, "elemental_water", DMG("Comes Up Through the Grass", sch="frost"), DEB("Cold to the Bone", strength=-14, agility=-14), DMG("Fills the Hollow", 1.5, 3, "frost")),
+        "The Glas Gaibhnenn": _creature("beast_large", _TL[1], True, "ps_steppe_bison",
+            DMG("Horns"), DMG("Runs You Down", 1.8, 3), BUF("Seven Sons' Watch", armor=80, magic_resistance=50), DEB("Bellow", attack_power=-30, strength=-16), DMG("Hooves in the Rock", 1.3, 4)),
+        "The Lake, Coming Back": _creature("elemental_caster", _TL[1], True, "um_mother_undertow",
+            DMG("Up From the Swallow Hole", sch="frost"), DMG("Forty Fields Under", 1.8, 4, "frost"), DOT("In Over Your Boots", 0.5, sch="frost", d=4), DEB("The Pull of It", agility=-18, strength=-18), DMG("Rises Another Foot", 1.3, 3, "frost")),
+    },
+    encounters=_skull_table("The Turlough", {"Pavement Goat": 3, "Loose Clint": 3}, {
+        "The Turlough": {"Pavement Goat": 3, "Loose Clint": 3},
+        "The Green Road": {"Pavement Goat": 4, "Hooded Crow of the Burren": 2},
+        "The Dry Lake": {"Winter Water": 4, "The Lake, Coming Back": 0},
+        "The Hazel Wood": {"Hooded Crow of the Burren": 4},
+        "The Winter Road": {"Pavement Goat": 3, "Hooded Crow of the Burren": 2},
+        "The Portal Tomb": {"Loose Clint": 4, "The Glas Gaibhnenn": 0}}),
+    weights={},
+    loot={
+        "The Glas Gaibhnenn": [
+            ("Sieve That Never Filled", "off_hand", "of the Defender", "They told her that she'd fill any vessel she was milked into, and then a woman brought this one.", None, "shield"),
+            ("Grey Cow's Halter", "neck", "of the Bear", "It's plaited out of rushes, and it hasn't worn anywhere.", None, None, "epic"),
+            ("Drover's Winter Coat", "chest", "of the Hunt", "The rest of Ireland brings the cattle down in the autumn. In Clare they walk them up the hill.", "mail", None),
+            ("Seven Sons' Treads", "feet", "of the Champion", "They wore out seven sets of iron shoes in walking after her, one son to each day.", "plate", None),
+            ("Horn of the Glas", "main_hand", "of the Tiger", "She shed it on the pavement, and there's still a hollow there that's the shape of it.", None, "dagger"),
+        ],
+        "The Lake, Coming Back": [
+            ("Gentian-Blue Mantle", "shoulder", "of the Prophet", "The flower's that same blue, and it's no bigger than your fingernail.", "cloth", None),
+            ("Boat Rope, Tied High", "waist", "of the Monkey", "The knot's eleven feet up the post, and in January that's just about right.", "leather", None),
+            ("Swallow-Hole Stave", "two_hand", "of the Invoker", "If you put your ear against the end of it, you can hear the water going away.", None, "staff"),
+            ("Ring of the Black Tidemark", "ring", "of the Owl", "There's a moss that only grows as high as the lake does.", None, None),
+            ("Turlough-Fisher's Gauntlets", "hands", "of the Defender", "You can fish the field in the winter, and you can mow it in the summer.", "plate", None),
+        ],
+    },
+)
+ZONES["The Garden Under the Roof"] = dict(
+    kind="skull", parent="The Dark Quarter", levels=_GR,
+    creatures={
+        "Roof Swiftlet": _creature("beast_fast", _GR[0], False, "dw_fused_bat", DMG("Wing", 0.95), DEB("Clicks in the Dark", intellect=-14, spirit=-14), DMG("All of the Colony", 1.5, 3)),
+        "Cave Centipede": _creature("vermin_sneaky", _GR[0], False, "cs_gnawer_root_borer", DMG("Bites"), DOT("Venom in the Wrist", 0.45, sch="magic"), DMG("Drops Off the Wall", 1.5, 3)),
+        "Macaque From the Doline": _creature("beast_fast", _GR[0], False, "cs_goldback_ape", DMG("Scratches"), DEB("Has Your Pack Open", strength=-14), DMG("Throws a Rock", 1.4, 3)),
+        "Pale River Eel": _creature("beast_fast", _GR[1], False, "md_blind_eel", DMG("Bites"), DMG("Shock", 1.5, 3, "nature"), DEB("Slick With It", agility=-16)),
+        "Rockfall That's Settling": _creature("elemental_bruiser", _GR[1], False, "golem_stone_3", DMG("Slides"), DMG("Another Piece Comes Down", 1.6, 3), BUF("Finds Its Level", armor=70)),
+        "The Cloud in the Cave": _creature("elemental_caster", _GR[1], True, "sk_hollow_storm",
+            DMG("Rolls Down the Passage", sch="nature"), DMG("Breaks Against the Roof", 1.8, 4, "nature"), DEB("You Can't See Your Feet", agility=-20, intellect=-20), DOT("Wet Through", 0.5, sch="nature", d=4), DMG("The Mountain Breathes Out", 1.3, 3, "nature")),
+        "The Wall at the End": _creature("elemental_bruiser", _GR[1], True, "hz_mar_boss_weeping_stone",
+            DMG("Flowstone"), DMG("Three Hundred Feet of It", 1.9, 4), BUF("Another Skin of Lime", armor=95, magic_resistance=60), DEB("Mud to the Waist", agility=-22), DMG("Leans Out Over You", 1.3, 3)),
+    },
+    encounters=_skull_table("The Garden Under the Roof", {"Roof Swiftlet": 3, "Cave Centipede": 3}, {
+        "The Garden Under the Roof": {"Roof Swiftlet": 3, "Cave Centipede": 3},
+        "The Way Down": {"Rockfall That's Settling": 3, "Roof Swiftlet": 3},
+        "The River Bend": {"Pale River Eel": 4, "Cave Centipede": 2},
+        "The First Garden": {"Macaque From the Doline": 5, "The Cloud in the Cave": 0},
+        "The Long Dark": {"Cave Centipede": 4, "Pale River Eel": 2},
+        "The White Wall": {"Rockfall That's Settling": 4, "The Wall at the End": 0}}),
+    weights={},
+    loot={
+        "The Cloud in the Cave": [
+            ("Hood of the Second Weather", "head", "of the Prophet", "It was a dry day outside, and it was raining in here.", "cloth", None),
+            ("Swiftlet's-Nest Clasp", "neck", "of the Physician", "People climb a hundred feet of bamboo for one of these, and then they make soup out of it.", None, None, "epic"),
+            ("Cloud-Wet Leggings", "legs", "of the Tiger", "They haven't been dry since the day that they were made.", "leather", None),
+            ("Shaft of Noon Light", "main_hand", "of the Sorcerer", "The sun gets in for about an hour, and it moves across the floor like somebody looking for something.", None, "sword_1h"),
+            ("Mistwalker's Shoulders", "shoulder", "of the Hunt", "You hear the river well before you see it.", "mail", None),
+        ],
+        "The Wall at the End": [
+            ("Flowstone Bulwark", "off_hand", "of the Defender", "It grew at about the thickness of a coin in every hundred years.", None, "shield"),
+            ("Climber's Last Bolt", "main_hand", "of the Champion", "It's got a scrap of tape on it, with a date. Everything below it had been climbed, and nothing above it had.", None, "mace_1h"),
+            ("Cave-Pearl Ring", "ring", "of the Owl", "Water dripped on a grain of sand for a very long time, and it kept on turning over.", None, None),
+            ("Breastplate of the Hand of Dog", "chest", "of the Bear", "It's named after a rock down there that somebody thought looked like a paw, and it does.", "plate", None),
+            ("Head-Torch Wrappings", "wrist", "of the Invoker", "There was a spare set of batteries sewn into the lining, and somebody had needed them.", "cloth", None),
+        ],
+    },
+)
+ZONES["The Wet Season"] = dict(
+    kind="skull", parent="The Slack Tide", levels=_WS,
+    creatures={
+        "Trap-Jaw of the Lagoon": _creature("beast_fast", _WS[0], False, "abyss_gulper_eel", DMG("Bites", 1.05), DMG("Out of the Shallows", 1.6, 3), DOT("Holds On and Rolls", 0.4, sch="physical")),
+        "Slider From the Mud": _creature("beast_large", _WS[0], False, "swamp_snapping_turtle", DMG("Snaps"), BUF("Pulls Its Head In", armor=70), DMG("Walks Over You", 1.4, 3)),
+        "Caracara on the Ridge": _creature("beast_fast", _WS[0], False, "vulture_2", DMG("Talons", 0.95), DEB("Kicks Sand Up", agility=-14, intellect=-10), DMG("Down the Lee Side", 1.5, 3)),
+        "Walking Dune": _creature("elemental_bruiser", _WS[1], False, "um_sand_held_knight", DMG("Leans on You"), DMG("The Crest Lets Go", 1.6, 3), BUF("Half a Mile of Sand", armor=65)),
+        "Dry Wind": _creature("elemental_caster", _WS[1], False, "elemental_air_2", DMG("Grit", sch="nature"), DOT("Takes the Water Out of You", 0.45, sch="nature"), DEB("Squinting", agility=-14)),
+        "The Bull With the Star": _creature("beast_large", _WS[1], True, "ls_shadow_kodo",
+            DMG("Horns"), DMG("Out of the Foam at a Run", 1.9, 3), BUF("Friday, and a Full Moon", attack_power=34, armor=60), DEB("It Looks at You", strength=-20, agility=-20), DMG("Turns, and Comes Again", 1.3, 4)),
+        "The Dry Half of the Year": _creature("elemental_caster", _WS[1], True, "elemental_fire_4",
+            DMG("Straight Down", sch="fire"), DMG("The Whole Lagoon Gone", 1.8, 4, "fire"), DOT("Cracked Mud", 0.5, sch="fire", d=4), DEB("Your Mouth's Full of Sand", intellect=-20, spirit=-20), DMG("July to December", 1.3, 3, "fire")),
+    },
+    encounters=_skull_table("The Wet Season", {"Caracara on the Ridge": 3, "Walking Dune": 3}, {
+        "The Wet Season": {"Caracara on the Ridge": 3, "Walking Dune": 3},
+        "The First Sheets": {"Slider From the Mud": 3, "Caracara on the Ridge": 3},
+        "The Blue Lagoon": {"Trap-Jaw of the Lagoon": 5, "Slider From the Mud": 2},
+        "The Leaning Dunes": {"Walking Dune": 4, "Trap-Jaw of the Lagoon": 2},
+        "The Buried Cashews": {"Caracara on the Ridge": 4, "The Bull With the Star": 0},
+        "The Windward End": {"Dry Wind": 4, "Walking Dune": 2, "The Dry Half of the Year": 0}}),
+    weights={},
+    loot={
+        "The Bull With the Star": [
+            ("Star From Its Forehead", "ring", "of the Champion", "It came off in your hand, and the sand shook, and then it seemed to think better of it.", None, None, "epic"),
+            ("Black-Hide Jerkin", "chest", "of the Tiger", "There's sea salt all through the hair.", "leather", None),
+            ("Horns of the Enchanted Isle", "head", "of the Bear", "On the right sort of night you can see a palace in the dunes behind him.", "plate", None),
+            ("Moonlit Girdle", "waist", "of the Prophet", "It's only silver for the three nights.", "cloth", None),
+            ("King Sebastian's Longsword", "two_hand", "of the Bear", "He rode into a battle in Morocco four hundred years ago, and nobody found him, and plenty of people have kept looking.", None, "sword_2h"),
+        ],
+        "The Dry Half of the Year": [
+            ("Cracked-Mud Visage", "head", "of the Sorcerer", "The fish go down into it before it sets, and they wait.", "cloth", None),
+            ("Sun-Split Paddle", "two_hand", "of the Hunt", "It's no good for a boat until February.", None, "polearm"),
+            ("Dune-Line Greaves", "legs", "of the Hunt", "The wind's combed them all the one way.", "mail", None),
+            ("Cashew-Wood Rod", "ranged", "of the Invoker", "The tree was buried to its top branches, and it had flowers on them.", None, "wand"),
+            ("Last of the Lagoon", "neck", "of the Owl", "There's about a spoonful left, and it's still that blue.", None, None),
+        ],
+    },
+)
+NPCS["hz_turlough_nora"] = dict(name="Nuala Considine", zone="The Turlough", race="human", gender="female", variant=63,
+                                greeting="Mind where you put your feet, there's an orchid by your left one. That's it. Now, you've come from the post, have you? You've got the look of somebody who's been reading other people's letters.")
+NPCS["hz_garden_khanh"] = dict(name="Tran Van Duc", zone="The Garden Under the Roof", race="human", gender="male", variant=33,
+                               greeting="Stay on the rope, please. It's a long way down on that side. I dropped a cooking pot there in our first year, and I counted to six.")
+NPCS["hz_wetseason_raimundo"] = dict(name="Raimundo Garces", zone="The Wet Season", race="human", gender="male", variant=41,
+                                     greeting="Oi, friend. Take your shoes off, you won't want them. The sand doesn't get hot here, it's too white for it.")
+DROPS["Hooded Crow of the Burren"] = ("turlough_seed", "Twist of Gentian Seed", "It's in a bit of folded paper, and there's a grid number on it, and a date.", 0.75)
+DROPS["Macaque From the Doline"] = ("garden_kit", "Piece of the Expedition's Kit", "It's a carabiner, or it's a spoon, or it's half of a very good map.", 0.75)
+DROPS["Slider From the Mud"] = ("wetseason_float", "Net Float", "It's cork, and it's got an 'R' burned into it.", 0.75)
+NODE_PARENT.update({"The Turlough": "undelivered", "The Garden Under the Roof": "dark_quarter", "The Wet Season": "slack_tide"})
+HOMEBREW_LEVELS.update({"The Turlough": list(_TL), "The Garden Under the Roof": list(_GR), "The Wet Season": list(_WS)})
+
+
+def homebrew_hidden_quests_3():
+    t, g, w = "the_turlough", "the_garden_under_the_roof", "the_wet_season"
+    return [
+        Q("hz_turlough_seed", "Forty Years of Squares", "hz_turlough_nora", t, _TL[0], [_F("turlough_seed", 6), _K("Pavement Goat", 5)],
+          "I'm a botanist, or I was. I had a grant for three summers, and I stopped for forty. You mark out a square of this pavement with string, and you get down on your knees, and you count what's in it. There are flowers here from the Arctic, and there are flowers from Spain, and they're growing in the same crack. "
+          "Nobody's ever fully explained it. We all came down together, the stone and the string and myself, and the first thing I did was count my squares, and they were all there. But I'd put my seed by, in papers, and the crows have had the lot. They've got a taste for the string as well. And the goats have found that the best grass is inside the squares, so I've lost six of those since Sunday.",
+          "The crows are up in the hazel, on the west side. They'll come at your face, so I'd wear a hat.",
+          "That's my writing. 'Square nineteen, the spring gentian, May.' I was thirty-one when I folded that.\n\nIf we'd lost these, then I'd have had to trust that they'd come up by themselves. I expect that they would. They've been doing it for ten thousand years, and nobody was counting.\n\nI'd still sooner have the seed.",
+          R(_TL[0], ("String-Marker's Gloves", "hands", "of the Prophet", "cloth", None, "Cloth Gloves (Int/Spi/Healing)"), ("Botanist's Hand Lens", "neck", "of the Owl", None, None, "Necklace (Int/Spi)"), ("Goat-Track Boots", "feet", "of the Monkey", "leather", None, "Leather Boots (Agi/Sta)")), nxt="hz_turlough_cow"),
+        Q("hz_turlough_cow", "The Seventh Son", "hz_turlough_nora", t, _TL[1], [_K("The Glas Gaibhnenn", 1), _K("Loose Clint", 5)],
+          "There's a story in this parish about a grey cow. She belonged to a smith who lived up on the hill, and she'd fill any bucket that you put under her. He had seven sons, and it took one of them to mind her on each day of the week, because she'd walk so far. You'll see hollows in the rock, and people used to tell you that they were her footprints. I told them that it was rainwater. I've published on it. "
+          "Well, she's up at the old tomb. She's as tall as my cottage, and she's walking in circles around it, and she's making hollows. There's nobody left to mind her, and she's got very wild. She's shaken the pavement loose, and some of it's following her about. I can't have her in the squares. I'd ask one of the sons, but I believe that they're all dead.",
+          "She turns to the left. It's a thing that you notice when you've watched her for a week.",
+          "She went down on the grass, and she had a drink, and then she lay down? She'll be tired. She's been walking since before there was a parish.\n\nI went and I measured one of the hollows. It isn't rainwater. I'll have to write to the journal, if there's still a journal.\n\nI've told her that I'll do the Sundays.",
+          R(_TL[1], ("Smith's Seventh Hammer", "main_hand", "of the Champion", None, "mace_1h", "Mace (Str/Sta)"), ("Tomb-Slab Pauldrons", "shoulder", "of the Defender", "plate", None, "Plate Shoulders (Sta/Def)"), ("Cow-Minder's Cloak", "back", "of the Hunt", None, None, "Cloak (Agi/Int/AP)")), nxt="hz_turlough_lake", elite=True),
+        Q("hz_turlough_lake", "Where the Lake Goes", "hz_turlough_nora", t, _TL[1], [_K("The Lake, Coming Back", 1), _K("Winter Water", 5)],
+          "You'll have seen a boat tied up in a field. That's a turlough. It means a dry lake. All the summer it's grass, and you could play hurling on it. Then there's a wet week in October, and the water comes up out of a hole in the middle, and by the morning you've got swans. In the spring it goes back down again, and it doesn't leave by any stream, because there isn't one. There's only the hole. "
+          "It's been dry since we landed. I'd thought that the water had been left behind at home. But I was down there last night, and I could hear it underneath, and it's angry, and it isn't going to stop at the tidemark. It's been shut down there for years, and it'll come up all at once and it'll have my cottage. If you met it at the hole and took the temper out of it, I think that it'd rise as it ought to.",
+          "The grass goes dark first, and then it's round your ankles. Keep moving, and don't let it get behind you.",
+          "Come here to the door. Do you see that line of moss on the wall? It's black, and it's dead level. It grows as high as the lake comes in a good year, and no higher.\n\nIt's stopped right on it. That's to the inch.\n\nAnd would you look at that. There are two swans on it already. I'd love to know where they were waiting.",
+          R(_TL[1], ("Oar for a Hayfield", "two_hand", "of the Tiger", None, "staff", "Staff (Str/Agi)"), ("Black-Moss Robe", "chest", "of the Sorcerer", "cloth", None, "Cloth Chest (Int/SP/Crit)"), ("Swan-Down Bracers", "wrist", "of the Hunt", "mail", None, "Mail Bracers (Agi/Int/AP)")), elite=True),
+        Q("hz_garden_kit", "Everything We Carried", "hz_garden_khanh", g, _GR[0], [_F("garden_kit", 6), _K("Cave Centipede", 5)],
+          "I was a porter. There were thirty of us, and we carried for the people with the cameras. It's two days through the forest, and then you go down on a rope, and then you walk for as long as you like. You could put a street in here, with the buildings on it. The roof's come down in two places, and the sun gets in, and there's a forest on each heap. "
+          "On the last night we'd camped on the sand, and there was a noise, and in the morning the way out went somewhere else. The others have gone up to your side. I stopped, because somebody's got to keep the rope. The monkeys used to stay in the trees, and now they come down and they take our things. I'd signed for all of it. There's centipedes in the sleeping bags, too, and I'm not a man who screams, but I did.",
+          "Shake out your boots. I'll say that to you every morning, and one morning you'll be glad.",
+          "That's the stove. That's the lid of the pot, but it isn't the pot. That's Mr. Huy's spoon, he's had that since he was in the army.\n\nI'll write it all down in the book, and I'll put 'returned'. The company won't be asking. But I signed for it.\n\nSit down, there's coffee. We carried the coffee as well, and the monkeys didn't want it.",
+          R(_GR[0], ("Porter's Head-Strap", "head", "of the Bear", "plate", None, "Plate Helm (Str/Sta)"), ("Rope-Keeper's Gloves", "hands", "of the Tiger", "leather", None, "Leather Gloves (Agi/Crit)"), ("Mr. Huy's Spoon", "neck", "of the Prophet", None, None, "Necklace (Int/Spi)")), nxt="hz_garden_river"),
+        Q("hz_garden_river", "When the Water's Up", "hz_garden_khanh", g, _GR[0] + 1, [_K("Pale River Eel", 6), _K("Rockfall That's Settling", 4)],
+          "There's two seasons in here. In the dry one you can wade it, and you hold on to the person in front. In the wet one it comes up ninety meters, and it fills the passage, and there's a lake where we're sitting. You can see the mud on the walls, up there, higher than a church. We always left in August. "
+          "I can't tell you what month we're in. It's been rising by about a hand each day. I want to put a line across at the bend, so that somebody could get over in the dark if they had to. But there's eels in it that haven't got any eyes, and they'll give you a kick like a horse. And the rockfall by the entrance hasn't finished falling. You put a peg into it, and it gets up.",
+          "They can't see you, but they can feel you put your foot in. So put it in slowly.",
+          "The line's across, and it's tight. I went over and I came back, and I had a full pot on my back, and I didn't spill it.\n\nMy wife used to ask me what it was like, and I'd say that it was dark, and that it was heavy. She'd say, 'Duc, they came from the other side of the world to look at it.' So one year I took her in.\n\nShe didn't say anything for an hour. Then she said that I ought to have told her.",
+          R(_GR[0] + 1, ("Line Across the Bend", "waist", "of the Hunt", "mail", None, "Mail Belt (Agi/Int/AP)"), ("Eel-Proof Waders", "legs", "of the Defender", "plate", None, "Plate Legs (Sta/Def)"), ("Carbide Lamp", "off_hand", "of the Sorcerer", None, "tome", "Off-Hand (Int/SP/Crit)")), nxt="hz_garden_cloud"),
+        Q("hz_garden_cloud", "Its Own Weather", "hz_garden_khanh", g, _GR[1], [_K("The Cloud in the Cave", 1), _K("Roof Swiftlet", 5)],
+          "The cave's so big that it makes its own clouds. The warm air comes in at the garden, and it meets the cold air from the river, and there's a fog. It would come through the camp at about four in the afternoon, and it'd be gone for supper. The scientists put little machines out to measure it. It was a nice cloud. "
+          "It hasn't gone home for a long time now. It sits on the garden, and it's got thunder in it, and the trees aren't getting any sun. You only get an hour of it in the day down here. They've grown to a hundred feet on an hour a day, and it's taken that off them. They're dropping their leaves. I walked under them when I was twenty-six, and I'd be sorry if it was me who let them go.",
+          "You'll lose sight of each other, so talk the whole time. It doesn't matter what you say.",
+          "Wait there a minute, it's nearly the time.\n\nDo you see it, there, on the ferns? It comes down from that corner, and it goes across, and it finishes on that big one with the split trunk.\n\nThe photographers used to run up and down and shout at each other. I'd put my pack down, and I'd stand in it. It's the only place in the whole cave where you can feel warm.",
+          R(_GR[1], ("Hour of Sun", "ring", "of the Physician", None, None, "Ring (Int/Spi/Healing)"), ("Doline-Climber's Mail", "chest", "of the Hunt", "mail", None, "Mail Chest (Agi/Int/AP)"), ("Fern-Shade Cowl", "head", "of the Tiger", "leather", None, "Leather Helm (Agi/Crit)")), nxt="hz_garden_wall", elite=True),
+        Q("hz_garden_wall", "The Wall at the End", "hz_garden_khanh", g, _GR[1], [_K("The Wall at the End", 1)],
+          "At the far end there's a wall. It's white, and it's wet, and it's as tall as a building with thirty floors. The first people who found it sat down in the mud and they ate their lunch, and they went home. It took them another year to come back with enough bolts. When they got to the top of it they found a hole, and they put their heads out, and it was the jungle, and it was night. "
+          "That's the other way out. If the river comes up, then nobody's going to leave by my rope, and we'll have to go over the wall. I went down to look at the bolts, and they're all there, and so is the ladder. But the wall's moved. It's come forty paces nearer to the camp, and it turned around to look at me. I'm a porter. I can carry a boat on my back, but I can't carry you past that.",
+          "It's slow on its feet. It's been standing still for three million years, and it's out of practice.",
+          "It's gone back to where it was, and it's holding the ladder up for us. I'd call that decent of it.\n\nI climbed it. I'd carried those bolts in, you know, and the ladder, and all the rope, and there was never a turn for the porters. So today I had my turn. I put my head out.\n\nIt isn't Vietnam. I knew that it wouldn't be. It smelled a little bit like it, though, and there were frogs.",
+          R(_GR[1], ("Ladder-Bolt Maul", "two_hand", "of the Bear", None, "mace_2h", "Two-Hand Mace (Str/Sta)"), ("White-Wall Vestment", "chest", "of the Prophet", "cloth", None, "Cloth Chest (Int/Spi/Healing)"), ("Porter's Turn", "feet", "of the Champion", "plate", None, "Plate Boots (Str/Sta)")), elite=True),
+        Q("hz_wetseason_nets", "Between One Rain and the Next", "hz_wetseason_raimundo", w, _WS[0], [_F("wetseason_float", 6), _K("Caracara on the Ridge", 5)],
+          "For half of the year I've got a house by the sea, and I'm a fisherman there. Then the rain comes, and it fills up all of the hollows, and there are a thousand lagoons where there was nothing at all, and there are fish in them. I don't know where they come from. My father said that they sleep in the mud. My daughter's a teacher, and she says that the birds bring the eggs in on their feet. "
+          "So we walk in with the nets, and we build a hut out of palm, and we stay until it's dry. I was in my hut when it all went over. I had my nets out in the near lagoon, and the turtles have gone off with them, floats and all. They're wearing them. And the caracaras have worked out that a man who's on his own can only look one way at a time.",
+          "Look at the ridge line before you go over. If there's one bird sitting up there, then there are four on the other side.",
+          "Six of them, that's enough to hold up one net. One net's enough for me.\n\nI cooked some with coconut, and with a bit of lime. You'll find that there's sand in it. There's sand in everything. I found some in my ear, and I haven't been home for years.\n\nIt's peaceful, isn't it? My daughter says that you can see it from the moon.",
+          R(_WS[0], ("Cork-Float Collar", "neck", "of the Monkey", None, None, "Necklace (Agi/Sta)"), ("Net-Mender's Bracers", "wrist", "of the Prophet", "cloth", None, "Cloth Bracers (Int/Spi/Healing)"), ("Lagoon-Walker's Greaves", "legs", "of the Champion", "plate", None, "Plate Legs (Str/Sta)")), nxt="hz_wetseason_dry"),
+        Q("hz_wetseason_dry", "The Other Half of the Year", "hz_wetseason_raimundo", w, _WS[1], [_K("The Dry Half of the Year", 1), _K("Dry Wind", 5)],
+          "I used to have a mark on a stick, to show me when to pack up. The water goes down by a finger, and then by two fingers, and you've got about three weeks. It's stayed on the top mark since I've been here. It's been the wet season for years, and I'd got used to that. A man could be happy. "
+          "This morning it was down by a hand. I walked up to the windward end, and that's where it is, the dry season. It's come to look for us. I'd say that it's every dry season that we didn't have, and they're all in the one place, and it's drinking the lagoons one at a time. I'm not against it. The sand needs its turn. But the fish have got to have time to go down into the mud, and they can't do that in an afternoon.",
+          "Go in the evening, and carry your water, and don't stop in the hollows. It'll be hotter down there than up on the top.",
+          "There, it's stopped at the third mark. I'll give it another finger by Sunday.\n\nThat's how it should be. I've been standing here and watching the little ones go down, and they put their noses in, and they wriggle, and then there's only a bubble.\n\nI ought to have been missing it, shouldn't I? You can't look forward to the rain if it's already here.",
+          R(_WS[1], ("Raimundo's Marked Stick", "two_hand", "of the Physician", None, "staff", "Staff (Int/Spi/Healing)"), ("Dry-Season Hood", "head", "of the Hunt", "mail", None, "Mail Helm (Agi/Int/AP)"), ("Windward Mantle", "shoulder", "of the Tiger", "leather", None, "Leather Shoulders (Agi/Crit)")), nxt="hz_wetseason_bull", elite=True),
+        Q("hz_wetseason_bull", "A King Under the Sand", "hz_wetseason_raimundo", w, _WS[1], [_K("The Bull With the Star", 1), _K("Walking Dune", 4)],
+          "I'll tell you a thing that we don't tell to visitors. There was a king of Portugal, and he was called Sebastian, and he was twenty-four, and he went to a war and he didn't come back. That's more than four hundred years ago. In my village they'll tell you where he is. He's under the dunes, with his whole court, and on certain nights he comes out as a black bull, with a star on his forehead. "
+          "If a brave man strikes the star, then the king's free, and his city comes up out of the sand, and my country goes down under the sea to make room for it. So you can understand that people are careful. He's over by the buried cashew trees. He's been stamping, and the dunes are getting up to go to him. Go and fight him, and tire him out, so that he'll sleep. But I'm asking you, friend. Whatever you do, don't hit the star.",
+          "He'll come at you from the wet side. He always comes up out of the foam, even when there isn't any sea.",
+          "You're here, and I'm here, and there isn't a city. So you were careful, or else you missed.\n\nI heard him lie down. It went right through the ground, and my cups moved.\n\nMy mother always called him the poor boy, she wouldn't call him the king. He was twenty-four, and he'd been told that he couldn't lose. I put a bit of fish out for him on Fridays.",
+          R(_WS[1], ("Court Under the Dunes", "off_hand", "of the Defender", None, "shield", "Shield (Str/Sta)"), ("Fish for a Friday", "ring", "of the Prophet", None, None, "Ring (Int/Spi)"), ("Star-Shy Blade", "main_hand", "of the Assassin", None, "sword_1h", "Sword (Agi/Hit/Crit)")), elite=True),
+    ]
+
+
+# ---- and six behind the first homebrew zones (26 Dec 2026): Plitvice, Ngorongoro, the Skeleton Coast, Iceland's south shore, and two frontiers, the Tsingy of Madagascar and the flooded forest on the Rio Negro
+_SL, _CF, _SC, _BB, _TS, _FF = (16, 18), (18, 20), (25, 27), (11, 13), (28, 30), (47, 49)
+
+ZONES["The Black Beach"] = dict(
+    kind="skull", parent="The Giant's Hall", levels=_BB,
+    creatures={
+        "Ewe Off the Hill": _creature("beast_large", _BB[0], False, "ram", DMG("Butts You"), DMG("Runs at the Dog, and It's You", 1.4, 3), BUF("Thick Wool", armor=25)),
+        "Skua": _creature("beast_fast", _BB[0], False, "cs_stormcrest_gull", DMG("Dives on Your Head", 0.95), DEB("Won't Leave Off", agility=-7), DMG("Takes the Top of Your Ear", 1.4, 3)),
+        "Broken Column": _creature("elemental_bruiser", _BB[1], False, "elemental_earth_2", DMG("Falls on You"), BUF("Six-Sided", armor=35), DMG("Another One Goes", 1.5, 3)),
+        "White Water": _creature("elemental_caster", _BB[1], False, "md_moonwater", DMG("Up the Beach", sch="frost"), DEB("In Your Boots", agility=-8), DMG("Backwash", 1.4, 3, "frost")),
+        "The Third Troll": _creature("beast_large", _BB[1], True, "rl_maw_of_stone",
+            DMG("Half a Fist"), DMG("Brings the Mast Down", 1.7, 3), BUF("Stone to the Shoulder", armor=55, magic_resistance=30), DEB("Bellows at the Sun", attack_power=-14, agility=-9), DMG("Drags Its Leg", 1.2, 4)),
+        "The Wave Nobody Counted": _creature("elemental_caster", _BB[1], True, "sun_spume_elemental",
+            DMG("Further Up Than the Last One", sch="frost"), DMG("All the Way to the Cliff", 1.7, 4, "frost"), DEB("Takes Your Feet", agility=-10, strength=-10), DOT("Black Sand in It", 0.4, sch="frost", d=4), DMG("Goes Back Out With You", 1.2, 3, "frost")),
+    },
+    encounters=_skull_table("The Black Beach", {"Broken Column": 2, "Skua": 3}, {
+        "The Black Beach": {"Broken Column": 2, "Skua": 3},
+        "The Home Field": {"Ewe Off the Hill": 5},
+        "The Sands": {"White Water": 4, "Skua": 2, "The Wave Nobody Counted": 0},
+        "The Columns": {"Broken Column": 4, "The Third Troll": 0},
+        "The Meltwater": {"White Water": 2, "Ewe Off the Hill": 3}}),
+    weights={},
+    loot={
+        "The Third Troll": [
+            ("Spar of the Three-Master", "two_hand", "of the Bear", "They nearly had her up the beach. They only wanted another quarter of an hour.", None, "mace_2h"),
+            ("Troll-Knuckle Ring", "ring", "of the Champion", "It's stone on the one side, and on the other side it isn't.", None, None),
+            ("Sun-Struck Pauldrons", "shoulder", "of the Defender", "He put his arm up to keep the light off his face.", "mail", None),
+            ("Basalt-Column Greaves", "legs", "of the Bear", "They're six-sided, and you can't get the pair the wrong way round.", "mail", None),
+            ("Rope for a Whole Ship", "waist", "of the Monkey", "It'd go around you eleven times.", "leather", None),
+        ],
+        "The Wave Nobody Counted": [
+            ("Black-Sand Slippers", "feet", "of the Prophet", "You'll be shaking it out for years.", "cloth", None),
+            ("Surf-Watcher's Hood", "head", "of the Owl", "You don't turn your back on it. Everybody who lives here says that.", "cloth", None),
+            ("Shard of the Skerry", "main_hand", "of the Tiger", "It's as black as a tooth, and it's a good deal sharper.", None, "dagger"),
+            ("Seventh-Wave Cloak", "back", "of the Hunt", "They say it's the seventh that you've got to look out for. It's whichever one you weren't looking at.", None, None),
+            ("Eiderdown Wraps", "wrist", "of the Physician", "She lines the nest with it, and you wait until she's finished before you take any.", "cloth", None),
+        ],
+    },
+)
+ZONES["The Sixteen Lakes"] = dict(
+    kind="skull", parent="The Quiet Kingdom", levels=_SL,
+    creatures={
+        "Bear in the Beeches": _creature("beast_large", _SL[0], False, "fe_ironfur_bear", DMG("Paw"), DMG("Up on Its Hind Legs", 1.5, 3), BUF("Fat for the Winter", armor=35)),
+        "Wolf Off the Ridge": _creature("beast_fast", _SL[0], False, "az_timber_wolf", DMG("Bite"), DOT("Doesn't Let Go", 0.35, sch="physical"), DMG("From the Other Side", 1.4, 3)),
+        "Lake-Bottom Crayfish": _creature("beast_large", _SL[0], False, "cs_pool_crayfish", DMG("Pinches"), BUF("Lime on Its Back", armor=45), DEB("Has You by the Boot", agility=-10)),
+        "Spill": _creature("elemental_caster", _SL[1], False, "cs_water_wisp", DMG("Over the Sill", sch="frost"), DMG("Finds the Gap", 1.5, 3, "frost"), DEB("Wet Moss", agility=-11)),
+        "The Sill That Gave Way": _creature("elemental_bruiser", _SL[1], True, "cs_moss_golem",
+            DMG("Lime and Moss"), DMG("The Whole Lake Behind It", 1.8, 4, "frost"), BUF("Grows Back", armor=70, magic_resistance=40), DEB("Knee-Deep and Rising", agility=-14), DMG("A Tree Comes With It", 1.2, 3)),
+        "Leaf-Fall": _creature("elemental_caster", _SL[1], True, "sk_wind_wyrm",
+            DMG("Down the Valley", sch="nature"), DMG("Every Leaf at Once", 1.7, 3, "nature"), DEB("You Can't See the Boards", agility=-14, intellect=-14), DOT("Cold Off the Tops", 0.45, sch="nature", d=4), DMG("Turns at the Falls", 1.2, 4, "nature")),
+    },
+    encounters=_skull_table("The Sixteen Lakes", {"Wolf Off the Ridge": 3, "Bear in the Beeches": 2}, {
+        "The Sixteen Lakes": {"Wolf Off the Ridge": 3, "Bear in the Beeches": 2},
+        "The Lower Boards": {"Lake-Bottom Crayfish": 4, "Spill": 2},
+        "The Beeches": {"Bear in the Beeches": 4, "Leaf-Fall": 0},
+        "The Middle Lakes": {"Spill": 4, "Lake-Bottom Crayfish": 2},
+        "The Upper Lake": {"Wolf Off the Ridge": 3, "Spill": 2, "The Sill That Gave Way": 0}}),
+    weights={},
+    loot={
+        "The Sill That Gave Way": [
+            ("Travertine Wall", "off_hand", "of the Defender", "It's a leaf, and then it's a leaf with lime on it, and then it's a dam. It takes about a year to a finger's width.", None, "shield"),
+            ("Moss-Grown Hauberk", "chest", "of the Hunt", "It's still growing.", "mail", None),
+            ("Board-Walker's Boots", "feet", "of the Monkey", "The boards don't have a rail. You get to like it.", "leather", None),
+            ("Trout-Blue Pendant", "neck", "of the Prophet", "They hang in the water by the hundred, and they all point the same way.", None, None),
+            ("Driftwood Knocker", "main_hand", "of the Champion", "It had been in the lake for four thousand years, and it still smelled of tree.", None, "mace_1h"),
+        ],
+        "Leaf-Fall": [
+            ("Beechmast Robe", "chest", "of the Invoker", "There's a fortnight when the whole valley's that color, and then there's a windy night.", "cloth", None),
+            ("Gold-Leaf Circlet", "head", "of the Owl", "It's only leaves, and it's never dropped one.", "cloth", None),
+            ("Ridge-Wind Handwraps", "hands", "of the Tiger", "You can lean on it, up there.", "leather", None),
+            ("Beech Rod of the Black Queen", "two_hand", "of the Sorcerer", "The valley was dying of thirst, and she came down from the mountain, and it rained until there were lakes.", None, "staff"),
+            ("November Band", "ring", "of the Hunt", "That's when you get it to yourself.", None, None),
+        ],
+    },
+)
+ZONES["The Crater Floor"] = dict(
+    kind="skull", parent="The Open Cage", levels=_CF,
+    creatures={
+        "Clan Hyena": _creature("beast_fast", _CF[0], False, "hyena_2", DMG("Bites"), DOT("Goes for the Belly", 0.35, sch="physical"), BUF("Whoops for the Others", attack_power=9)),
+        "Floor Buffalo": _creature("beast_large", _CF[0], False, "ps_steppe_bison", DMG("Horns"), DMG("Puts Its Head Down", 1.5, 3), BUF("Boss of Horn", armor=45)),
+        "Marabou": _creature("beast_fast", _CF[0], False, "bog_heron_stalker", DMG("Stabs", 0.95), DEB("Waits for You to Slow Down", strength=-10), DMG("Straight Through", 1.5, 3)),
+        "Soda Wind": _creature("elemental_caster", _CF[1], False, "elemental_air_3", DMG("Stings", sch="nature"), DOT("In Your Eyes", 0.35, sch="nature"), DEB("White Dust", agility=-11, intellect=-9)),
+        "The Matriarch of the Munge": _creature("beast_fast", _CF[1], True, "fe_hyena",
+            DMG("Cracks Bone"), DMG("All of Her Daughters", 1.7, 3), BUF("First to Eat", attack_power=16, armor=30), DEB("Laughs, and You Don't", strength=-15, agility=-15), DOT("Eighty Teeth's Worth", 0.45, sch="physical", d=4)),
+        "The Old Bull of Lerai": _creature("beast_large", _CF[1], True, "ps_woolly_rhino",
+            DMG("Horn"), DMG("From Standing to Here", 1.9, 4), BUF("Hide Like a Wagon Tire", armor=80, magic_resistance=40), DEB("Tramples Your Feet", agility=-16), DMG("Swings Round on You", 1.2, 3)),
+    },
+    encounters=_skull_table("The Crater Floor", {"Floor Buffalo": 3, "Clan Hyena": 2}, {
+        "The Crater Floor": {"Floor Buffalo": 3, "Clan Hyena": 2},
+        "The Soda Lake": {"Soda Wind": 4, "Marabou": 3},
+        "The Fever Trees": {"Marabou": 3, "The Old Bull of Lerai": 0},
+        "The Long Grass": {"Floor Buffalo": 5},
+        "The Kopjes": {"Clan Hyena": 4, "The Matriarch of the Munge": 0},
+        "Under the Wall": {"Soda Wind": 2, "Floor Buffalo": 3}}),
+    weights={},
+    loot={
+        "The Matriarch of the Munge": [
+            ("Hyena-Queen's Collar", "neck", "of the Tiger", "It's the daughters who inherit. The sons have to go and find somewhere else to be.", None, None),
+            ("Bone-Cracker", "main_hand", "of the Bear", "They'll eat the hooves, and they'll eat the horns if they're let.", None, "fist_weapon"),
+            ("Spotted-Hide Leggings", "legs", "of the Monkey", "It's harder to see in long grass than you'd think.", "leather", None),
+            ("Night-Whoop Hood", "head", "of the Sorcerer", "It goes up at the end, like a question.", "cloth", None),
+            ("Termite-Clay Cuffs", "wrist", "of the Hunt", "They're baked as hard as a pot.", "mail", None),
+        ],
+        "The Old Bull of Lerai": [
+            ("Black-Horn Cudgel", "main_hand", "of the Champion", "He'd broken it himself, on a tree. That's the only way that anybody ought to have one.", None, "mace_1h"),
+            ("Fever-Tree Bow", "ranged", "of the Longbow", "The bark's yellow, and it comes off on your hand like chalk.", None, "bow"),
+            ("Wallow-Mud Breastplate", "chest", "of the Defender", "It keeps the flies off.", "mail", None),
+            ("Oxpecker's Perch", "shoulder", "of the Prophet", "There were always two on him, and they'd shout if they saw you first.", "cloth", None),
+            ("Lerai Signet", "ring", "of the Bear", "The forest's got the same name as the trees do, in Maa.", None, None),
+        ],
+    },
+)
+ZONES["The Skeleton Coast"] = dict(
+    kind="skull", parent="The Falling Star", levels=_SC,
+    creatures={
+        "Strandwolf": _creature("beast_fast", _SC[0], False, "hyena_1", DMG("Bites"), DOT("Has Hold of Your Arm", 0.4, sch="physical"), DEB("Circles in the Fog", agility=-13)),
+        "Black-Backed Jackal": _creature("beast_fast", _SC[0], False, "cs_rift_jackal", DMG("Snaps", 0.95), DMG("In and Out", 1.5, 3), BUF("Never Stands Still", agility=12)),
+        "Hand Off the Eduard": _creature("undead_warrior", _SC[1], False, "drowned_sailor_2", DMG("Boathook"), DMG("Sand Runs Out of Him", 1.5, 3), DEB("Asks You for Water", spirit=-14, intellect=-12)),
+        "Fog Off the Benguela": _creature("elemental_caster", _SC[1], False, "sk_cloud_elemental", DMG("Cold and Wet", sch="frost"), DEB("You've Lost the Sea", agility=-13, intellect=-12), DOT("Salt on Everything", 0.4, sch="frost")),
+        "The Master of the Eduard": _creature("undead_caster", _SC[1], True, "cv_drowned_keeper",
+            DMG("Rings the Bell", sch="shadow"), DMG("Four Hundred Yards of Sand", 1.8, 4, "shadow"), DEB("Nobody's Coming", strength=-18, spirit=-18), DOT("Fog in the Lungs", 0.5, sch="shadow", d=4), DMG("Fires a Rocket", 1.3, 3, "fire")),
+        "The Iron That Fell": _creature("elemental_bruiser", _SC[1], True, "ab_slag_colossus",
+            DMG("Sixty Tons"), DMG("Comes Down Again", 1.9, 4, "fire"), BUF("Hasn't Got a Scratch on It", armor=90, magic_resistance=50), DEB("Pulls at Your Buckles", agility=-18), DMG("Still Hot in the Middle", 1.3, 3, "fire")),
+    },
+    encounters=_skull_table("The Skeleton Coast", {"Strandwolf": 3, "Black-Backed Jackal": 3}, {
+        "The Skeleton Coast": {"Strandwolf": 3, "Black-Backed Jackal": 3},
+        "The Gravel Plain": {"Black-Backed Jackal": 4},
+        "The Fog Line": {"Hand Off the Eduard": 3, "Fog Off the Benguela": 3, "The Master of the Eduard": 0},
+        "The Colony": {"Strandwolf": 4, "Black-Backed Jackal": 3},
+        "The Iron That Fell": {"Black-Backed Jackal": 2, "The Iron That Fell": 0},
+        "The Roaring Dunes": {"Fog Off the Benguela": 3, "Strandwolf": 2}}),
+    weights={},
+    loot={
+        "The Master of the Eduard": [
+            ("Bell of the Eduard", "off_hand", "of the Owl", "They rang it for nine days. You can hear it a long way in fog, but there was nobody to hear it.", None, "tome"),
+            ("Ship-Master's Greatcoat", "chest", "of the Prophet", "It's too warm for the desert, and it isn't warm enough for the beach.", "cloth", None),
+            ("Sand-Scoured Cutlass", "main_hand", "of the Tiger", "It's been polished by the wind every day for a hundred years.", None, "sword_1h"),
+            ("Oilskin of the Middle Watch", "back", "of the Monkey", "He'd felt her touch at ten past four, and he'd thought that it was a whale.", None, None),
+            ("Last Rocket", "ranged", "of the Invoker", "He kept one back. They always keep one back.", None, "wand"),
+        ],
+        "The Iron That Fell": [
+            ("Star-Iron Breastplate", "chest", "of the Champion", "A farmer found it with his plow. It was eighty thousand years after it landed, and nobody had moved it since.", "mail", None),
+            ("Sky-Metal Gauntlets", "hands", "of the Defender", "There isn't any crater. It must have come in very low and very flat, like a stone off a pond.", "mail", None),
+            ("Meteorite Splitter", "two_hand", "of the Bear", "People have tried to cut a piece off to take home. You can see where they gave up.", None, "axe_2h"),
+            ("Nickel-Bright Band", "ring", "of the Hunt", "It's older than the ground is.", None, None),
+            ("Roaring-Dune Treads", "feet", "of the Assassin", "When you slide down the steep side the whole hill hums, and you can feel it in your teeth.", "leather", None),
+        ],
+    },
+)
+ZONES["The Tsingy"] = dict(
+    kind="frontier", frontier_type="open", parent="The Skeleton Coast", region="The Falling Star", levels=_TS,
+    creatures={
+        "Sifaka on the Points": _creature("beast_fast", _TS[0], False, "wt_powder_monkey", DMG("Kicks Off You", 0.95), DEB("Throws Fruit", agility=-14), DMG("Jumps Thirty Feet", 1.5, 3)),
+        "Leaf-Tailed Gecko": _creature("beast_fast", _TS[0], False, "wt_bark_lizard", DMG("Bites"), DMG("Was the Tree All Along", 1.6, 3), DEB("Red Mouth", spirit=-12, strength=-12)),
+        "Blade That Snapped": _creature("elemental_bruiser", _TS[0], False, "golem_stone_4", DMG("Edge"), DOT("Cuts Through the Boot", 0.45, sch="physical"), BUF("Limestone Teeth", armor=60)),
+        "Crocodile in the Cave River": _creature("beast_large", _TS[1], False, "crocolisk_2", DMG("Clamps"), DMG("Rolls", 1.6, 3), DEB("Two Eyes in the Dark", agility=-15)),
+        "Fossa": _creature("beast_fast", _TS[1], False, "panther_1", DMG("Claws", 1.05), DMG("Head First Down the Trunk", 1.6, 3), DOT("By the Scruff", 0.4, sch="physical")),
+        "The Vorompatra": _creature("beast_large", _TS[1], True, "cv_running_bird",
+            DMG("Kick"), DMG("Ten Feet Tall", 1.9, 4), BUF("Sitting on an Egg", attack_power=26, armor=50), DEB("Booms", intellect=-20, strength=-20), DMG("Runs Straight Over You", 1.3, 3)),
+        "The Stone You Walk on Tiptoe": _creature("elemental_bruiser", _TS[1], True, "mar_deepstone_behemoth",
+            DMG("A Thousand Points"), DMG("The Whole Row of Them", 1.8, 4), DOT("Through the Sole", 0.55, sch="physical", d=4), BUF("Rings When It's Hit", armor=85, magic_resistance=55), DMG("The Gap Closes", 1.3, 3)),
+    },
+    encounters=_skull_table("The Tsingy", {"Blade That Snapped": 3, "Leaf-Tailed Gecko": 3}, {
+        "The Tsingy": {"Blade That Snapped": 3, "Leaf-Tailed Gecko": 3},
+        "The Foot of the Blades": {"Leaf-Tailed Gecko": 4},
+        "The Lower Cracks": {"Fossa": 3, "Leaf-Tailed Gecko": 3},
+        "The Hanging Forest": {"Sifaka on the Points": 5, "Fossa": 2, "The Vorompatra": 0},
+        "The Blue Hole": {"Crocodile in the Cave River": 4},
+        "The High Points": {"Blade That Snapped": 4, "Sifaka on the Points": 2, "The Stone You Walk on Tiptoe": 0}}),
+    weights={},
+    loot={
+        "The Vorompatra": [
+            ("Shell of the Greatest Egg", "off_hand", "of the Defender", "People used to carry water in them. One would hold enough for a family for three days.", None, "shield", "epic"),
+            ("Giant's-Quill Mantle", "shoulder", "of the Owl", "They aren't for flying. She was half a ton.", "cloth", None),
+            ("Elephant-Bird Spur", "main_hand", "of the Assassin", "It's as long as your hand, and she had six of them.", None, "dagger"),
+            ("Runner's Leggings", "legs", "of the Tiger", "She was only seen off a few hundred years ago, and that's hardly any time.", "leather", None),
+            ("Nest-Straw Girdle", "waist", "of the Prophet", "It's still warm on the one side.", "cloth", None),
+        ],
+        "The Stone You Walk on Tiptoe": [
+            ("Tiptoe Boots", "feet", "of the Assassin", "That's what the name means. It's the only way that you can walk on it.", "leather", None),
+            ("Karst-Blade Glaive", "two_hand", "of the Hunt", "The rain did it. Rain did all of it.", None, "polearm"),
+            ("Ringing-Stone Helm", "head", "of the Champion", "If you knock on it, it gives you a note, and it's an A.", "mail", None, "epic"),
+            ("Point-Climber's Gloves", "hands", "of the Monkey", "The fingertips have been replaced four times.", "leather", None),
+            ("Blue-Hole Drop", "neck", "of the Invoker", "It's a bead of water, and it's never got around to falling.", None, None),
+        ],
+    },
+)
+ZONES["The Flooded Forest"] = dict(
+    kind="frontier", frontier_type="open", parent="The Wet Season", region="The Slack Tide", levels=_FF,
+    creatures={
+        "Black Caiman": _creature("beast_large", _FF[0], False, "bayou_alligator", DMG("Clamps On", 1.05), BUF("Lies Quite Still", armor=60), DMG("The Whole of It at Once", 1.6, 3)),
+        "Pirarucu": _creature("beast_large", _FF[0], False, "md_boss_fish", DMG("Slams"), BUF("Armored Scales", armor=75), DMG("Comes Up for Air Under You", 1.6, 3)),
+        "Hoatzin": _creature("beast_fast", _FF[0], False, "cv_fever_bird", DMG("Hisses and Flaps", 0.95), DEB("Smells Like a Cowshed", spirit=-18, intellect=-14), DMG("Claws on Its Wings", 1.5, 3)),
+        "Slack Water": _creature("elemental_caster", _FF[1], False, "elemental_water", DMG("Black and Still", sch="shadow"), DEB("Which Way's Up", agility=-18, intellect=-16), DOT("Under the Leaves", 0.45, sch="shadow")),
+        "Fig With Its Arms Full": _creature("beast_basic", _FF[1], False, "vine_strangler_2", DMG("Lashes"), DOT("One Root at a Time", 0.45, sch="nature"), DEB("Arms Pinned", strength=-18)),
+        "The Boiuna": _creature("beast_large", _FF[1], True, "lev_kelp_serpent",
+            DMG("Coils"), DMG("Pulls the Boat Under", 1.9, 4), DEB("Two Lamps on the Water", agility=-22, spirit=-22), DOT("Tighter When You Breathe Out", 0.55, sch="physical", d=4), DMG("Tail Across the Channel", 1.3, 3)),
+        "The Mark Thirty Feet Up": _creature("elemental_caster", _FF[1], True, "dg_holdfast_colossus",
+            DMG("Over the Landing", sch="nature"), DMG("The River and All Its Trees", 1.8, 4, "nature"), DEB("Off Your Feet", agility=-22, strength=-22), DOT("Up to Your Chin", 0.55, sch="nature", d=4), DMG("Brings a House With It", 1.3, 3, "nature")),
+    },
+    encounters=_skull_table("The Flooded Forest", {"Fig With Its Arms Full": 3, "Hoatzin": 3}, {
+        "The Flooded Forest": {"Fig With Its Arms Full": 3, "Hoatzin": 3},
+        "The Landing": {"Hoatzin": 4, "Fig With Its Arms Full": 2},
+        "The Island": {"Fig With Its Arms Full": 4, "Hoatzin": 2},
+        "The Drowned Trees": {"Slack Water": 4, "Pirarucu": 2, "The Mark Thirty Feet Up": 0},
+        "The Black Water": {"Black Caiman": 4, "The Boiuna": 0},
+        "The Fruiting Branches": {"Pirarucu": 4, "Slack Water": 2}}),
+    weights={},
+    loot={
+        "The Boiuna": [
+            ("Black-Snake Belt", "waist", "of the Tiger", "It's cut from a skin that she'd finished with. It ran the length of the village.", "leather", None),
+            ("Eyes of the Boiuna", "ring", "of the Sorcerer", "People have rowed toward them, and thought that it was a steamer with her lamps lit.", None, None, "epic"),
+            ("Scale-Backed Cuirass", "chest", "of the Hunt", "Each one's as big as a dinner plate.", "mail", None),
+            ("Channel-Cutter", "two_hand", "of the Bear", "They'll tell you that she made the river by crawling down it.", None, "axe_2h"),
+            ("Coil-Marked Vambraces", "wrist", "of the Defender", "They fit very snugly.", "plate", None),
+        ],
+        "The Mark Thirty Feet Up": [
+            ("Floodwood Staff", "two_hand", "of the Physician", "It spent half of its life under water, and it flowered anyway.", None, "staff", "epic"),
+            ("High-Water Hood", "head", "of the Invoker", "There's a line around it, and it's the same line that's on the trees.", "cloth", None),
+            ("River-Dolphin's Tooth", "neck", "of the Prophet", "It was given. You'd not want one that was taken.", None, None),
+            ("Rubber-Tapper's Boots", "feet", "of the Assassin", "They were poured, and not sewn, and they don't let in a drop.", "leather", None),
+            ("Acai-Dyed Sleeves", "wrist", "of the Owl", "It doesn't come out. You might as well do the whole shirt.", "cloth", None),
+        ],
+    },
+)
+NPCS["hz_blackbeach_gudrun"] = dict(name="Gudrun Arnadottir", zone="The Black Beach", race="human", gender="female", variant=52,
+                                    greeting="You'll have coffee. It wasn't a question. Sit there, and don't stand with your back to the sea, even up here. It's a good habit to have.")
+NPCS["hz_lakes_dragica"] = dict(name="Dragica Vukelic, Warden", zone="The Sixteen Lakes", race="human", gender="female", variant=38,
+                                greeting="Stay on the boards, please. No swimming, and no dogs, and don't pick up the lime. Listen to me. There's been nobody to say it to for years, and it still comes out by itself.")
+NPCS["hz_crater_naserian"] = dict(name="Naserian Lekishon", zone="The Crater Floor", race="human", gender="female", variant=27,
+                                  greeting="Sopa. Stand here by the fire, and look at the grass, and not at me. You see the ears? That's better. Now we can talk.")
+NPCS["hz_skeleton_petrus"] = dict(name="Petrus Shikongo", zone="The Skeleton Coast", race="human", gender="male", variant=47,
+                                  greeting="Good morning. I grade the road. It's four hundred kilometers of salt, and I do it once in a week, and in all that time I might see one car. So you'll excuse me if I talk.")
+NPCS["hz_tsingy_hery"] = dict(name="Hery Rakotomalala", zone="The Tsingy", race="human", gender="male", variant=29,
+                              greeting="Mora mora. That means slowly, slowly. It isn't manners, it's the rock. If you fall over here you'll need to be sewn up.")
+NPCS["hz_flooded_iracema"] = dict(name="Iracema Barroso", zone="The Flooded Forest", race="human", gender="female", variant=55,
+                                  greeting="Get up out of the water, my child, you don't know who's in it. There, that's better. My house goes up and down with the river, so mind the step. It wasn't there this morning.")
+DROPS["Skua"] = ("blackbeach_line", "Bit of Red Wool", "It's off a mitten, and it's been pulled about.", 0.75)
+DROPS["Lake-Bottom Crayfish"] = ("lakes_tag", "Brass Lake Marker", "There's a number stamped on it, and it's got lime all round the edge.", 0.75)
+DROPS["Marabou"] = ("crater_bead", "Glass Bead", "It's blue, or it's white, or it's red, and every one of them means something.", 0.75)
+DROPS["Hand Off the Eduard"] = ("skeleton_letter", "Page From the Log of the Eduard", "The ink's run. You can make out 'fog', and you can make out 'no water'.", 0.75)
+DROPS["Sifaka on the Points"] = ("tsingy_rope", "Length of Climbing Rope", "It's got tooth marks in it. They're quite small.", 0.75)
+DROPS["Hoatzin"] = ("flooded_seed", "Floating Seed", "It's in a husk as light as a cork. It's meant to go a long way before it stops.", 0.75)
+NODE_PARENT.update({"The Black Beach": "giants_hall", "The Sixteen Lakes": "quiet_kingdom", "The Crater Floor": "open_cage", "The Skeleton Coast": "falling_star", "The Tsingy": "falling_star", "The Flooded Forest": "slack_tide"})
+HOMEBREW_LEVELS.update({"The Black Beach": list(_BB), "The Sixteen Lakes": list(_SL), "The Crater Floor": list(_CF), "The Skeleton Coast": list(_SC), "The Tsingy": list(_TS), "The Flooded Forest": list(_FF)})
+
+
+def homebrew_hidden_quests_4():
+    b, l, c, s, t, f = "the_black_beach", "the_sixteen_lakes", "the_crater_floor", "the_skeleton_coast", "the_tsingy", "the_flooded_forest"
+    return [
+        # ------------------------------------------------------------------------------------- the Black Beach
+        Q("hz_blackbeach_wool", "Red Mittens", "hz_blackbeach_gudrun", b, _BB[0], [_F("blackbeach_line", 6), _K("Ewe Off the Hill", 5)],
+          "This is my grandfather's farm, and it was his grandfather's. There's the hill, and the house, and then there's the sea, and after that you don't get to anything until you're at the South Pole. We've got eighty sheep. We put them up on the hill in June, and in September the whole parish goes up to bring them in. It was September when it happened. I was the only one who'd gone up. "
+          "So they're still out, and they've been out for years, and they've forgotten about people. They'll have you over. I've been knitting to pass the time, and I hang it on the line, and those big brown birds have been taking it to line their nests with. That's eleven mittens. I don't mind about the wool. I mind that there's an odd number.",
+          "Hold a stick up above your head. The skua goes for the highest thing, and you'd sooner it was the stick.",
+          "Let me see. That's a thumb, and that's a cuff, and that's most of a left hand. I can work with that.\n\nI've counted the sheep through the gate, and there are eighty-three. There weren't eighty-three. I'm not going to argue with it.\n\nYou'll take a pair, when they're done. They won't match.",
+          R(_BB[0], ("Mittens That Don't Match", "hands", "of the Prophet", "cloth", None, "Cloth Gloves (Int/Spi/Healing)"), ("Sheep-Gate Latch", "main_hand", "of the Champion", None, "mace_1h", "Mace (Str/Sta)"), ("Round-Up Boots", "feet", "of the Monkey", "leather", None, "Leather Boots (Agi/Sta)")), nxt="hz_blackbeach_wave"),
+        Q("hz_blackbeach_wave", "Don't Turn Your Back", "hz_blackbeach_gudrun", b, _BB[1], [_K("The Wave Nobody Counted", 1), _K("White Water", 5)],
+          "People come here to take pictures. They come in a bus, and they've got the wrong shoes on, and they walk down to the edge with their backs to it so as to be in the picture. I've told them. There's a sign. You get six ordinary ones, and they come up to there, and you think that you've got the measure of it. Then there's one that nobody counted, and it comes all the way to the cliff. "
+          "It took my brother's dog, and it very nearly had my brother. We were lucky. Since we came down here that one's stopped going back out again. It stays on the sands, and it goes up and down, and it's looking for somebody who isn't paying attention. I can't bring the sheep along the beach road while it's there. You look as though you'd pay attention.",
+          "Watch it the whole time. When it goes out a long way, that's when it's coming.",
+          "It's gone out, and it's stayed out. Look, you can see the skerries right down to the weed.\n\nI walked along the edge this morning. I'd not done that since I was a girl. I didn't turn my back on it, mind you.\n\nThere was a stick lying there, right at the tideline, with teeth marks in it. I threw it back in for him.",
+          R(_BB[1], ("Tide-Watcher's Staff", "two_hand", "of the Owl", None, "staff", "Staff (Int/Spi)"), ("Wrong Shoes", "feet", "of the Sorcerer", "cloth", None, "Cloth Boots (Int/SP/Crit)"), ("Beach-Road Hauberk", "chest", "of the Defender", "mail", None, "Mail Chest (Sta/Def)")), nxt="hz_blackbeach_troll", elite=True),
+        Q("hz_blackbeach_troll", "A Quarter of an Hour", "hz_blackbeach_gudrun", b, _BB[1], [_K("The Third Troll", 1), _K("Broken Column", 4)],
+          "Do you see the rocks out in the water? There are three of them. Two of those are trolls, and the tall one's a ship. They'd gone out in the night to steal her, and they were pulling her up to their cave, and they took too long over it. The sun came up. That's what happens to a troll. My grandfather used to tell it, and he'd always finish by saying that there'd been a third one, and that he'd got nearly to the cliff. "
+          "He's in the columns. The sun only caught the half of him, and he's been standing there with one arm made of rock since before there was a church here. Now he's got the other arm loose. He's pulling the cliff to pieces to get at the ship. I'm sorry for him, but it's my cliff, and there's puffins in it.",
+          "He's slow on his right side. That's the side that was facing east.",
+          "He asked you what time it was? He'll have wanted to know if there was still long enough.\n\nThe sun's on him now, and it's all of him this time. He's got his face turned to the others. I think that he looks more comfortable.\n\nI told him that they very nearly did it. It was a good ship. It was only a quarter of an hour.",
+          R(_BB[1], ("Quarter-Hour Glass", "neck", "of the Hunt", None, None, "Necklace (Agi/Int/AP)"), ("Cliff-Puffin's Cloak", "back", "of the Prophet", None, None, "Cloak (Int/Spi)"), ("Left Arm of the Third", "main_hand", "of the Bear", None, "mace_2h", "Two-Hand Mace (Str/Sta)")), elite=True),
+        # ------------------------------------------------------------------------------------- the Sixteen Lakes
+        Q("hz_lakes_tags", "One to Sixteen", "hz_lakes_dragica", l, _SL[0], [_F("lakes_tag", 6), _K("Spill", 5)],
+          "There are sixteen of them, and I'm the warden for all sixteen. They make themselves, did you know? The water's got lime in it, and it catches on the moss, and it turns the moss into stone. Then it grows more moss on that. So every year each dam's a little bit higher, and each lake's a little bit deeper. I measure them on the first of the month. There's a brass plate at the edge of each one. "
+          "Then we were moved. I came out of the hut, and I went around with my book, and I got to fourteen. I've been around it a hundred times, and I get fourteen, or I get seventeen. The crayfish have had the plates off. They like anything that shines. And the water won't stay behind the sills, it gets up and it walks to the next one. If I don't know which lake's which, then I can't tell you if they're growing.",
+          "The boards are slippery where they're green. The rest of them are slippery as well, but it's worse where they're green.",
+          "Number nine, number four, number twelve. Oh, that's number one! That's from the top, that's come a very long way down.\n\nI've been around, and it's sixteen. I did it twice.\n\nThey've grown, too. The big sill's up by a thumb since I was last able to do it. I've written it in the book, and I've put today's date. I had to guess at that.",
+          R(_SL[0], ("Warden's Ring of Keys", "waist", "of the Bear", "mail", None, "Mail Belt (Str/Sta)"), ("Lime-Dipped Twig", "ranged", "of the Sorcerer", None, "wand", "Wand (Int/SP/Crit)"), ("Mossy-Board Boots", "feet", "of the Tiger", "leather", None, "Leather Boots (Agi/Crit)")), nxt="hz_lakes_leaves"),
+        Q("hz_lakes_leaves", "The Best Week of the Year", "hz_lakes_dragica", l, _SL[1], [_K("Leaf-Fall", 1), _K("Bear in the Beeches", 4)],
+          "Everybody wants to come in the summer. I tell them to come at the end of October. The beeches go yellow, and then they go the color of a fox, and it's all in the water as well, upside down. It's a week. Sometimes it's nine days. Then there's a night when the wind gets up, and in the morning they're bare, and I put the chain across the gate and I go home to my sister's. "
+          "It's been that week ever since we came here. I thought that it was the kindest thing. But the leaves have started to come down, and they aren't landing. They're going around and around up there in the beechwood, and it's got a shape to it, and it's pulled up two trees that were older than the kingdom next door. The bears should be asleep, too, and they can't settle. I believe that it's tired. It's been the last week of October for years.",
+          "It comes down the valley, and it turns when it gets to the falls. Be standing somewhere else by then.",
+          "Do you hear how quiet it is? It's only one or two of them coming down, one at a time, the way that they should.\n\nI'm going to put the chain on the gate. I haven't got a sister to go to, not down here, but I'm going to put it on anyway.\n\nThen it'll snow. I'd forgotten that it did that. The falls freeze, and you can walk behind them.",
+          R(_SL[1], ("Chain Across the Gate", "neck", "of the Champion", None, None, "Necklace (Str/Sta)"), ("End-of-October Cloak", "back", "of the Sorcerer", None, None, "Cloak (Int/SP/Crit)"), ("Bear-Asleep Mantle", "shoulder", "of the Monkey", "leather", None, "Leather Shoulders (Agi/Sta)")), nxt="hz_lakes_sill", elite=True),
+        Q("hz_lakes_sill", "The Black Queen's Rain", "hz_lakes_dragica", l, _SL[1], [_K("The Sill That Gave Way", 1), _K("Wolf Off the Ridge", 5)],
+          "There weren't always lakes. My grandmother told it like this. There was a river, and it dried up, and the animals were dying, and everybody prayed for rain. The Black Queen came down off the mountain with all of her people. She took pity on them, and there was thunder, and it rained for days, and when it had finished there were sixteen lakes. She'd left them behind her, like a present. "
+          "The top one holds up all the rest of them. If its dam goes, then it takes the next, and that one takes the next. And I went up there this morning, and the dam had got up. It's four thousand years of moss and stone, and it's standing on the bank, and it's got the lake leaning on its back. It's not a wicked thing. I think that it's worn out with holding. The wolves have gone up there as well, for the fish that it's spilling.",
+          "Don't get below it. Whatever you do to it, you do it from the side.",
+          "It's lain down again. It's gone back into just the same place, and the moss has closed over the crack.\n\nI put my hand on it. It's cold, and you can feel it going by on the other side, the whole lake.\n\nI'll look in on it on the first of the month. It'll have grown by the width of a hair. I'll tell it so. I think that everybody ought to be told.",
+          R(_SL[1], ("Hair's Width of Stone", "ring", "of the Physician", None, None, "Ring (Int/Spi/Healing)"), ("Top-Lake Bulwark", "off_hand", "of the Defender", None, "shield", "Shield (Sta/Def)"), ("Queen's-Rain Hauberk", "chest", "of the Hunt", "mail", None, "Mail Chest (Agi/Int/AP)")), elite=True),
+        # ------------------------------------------------------------------------------------- the Crater Floor
+        Q("hz_crater_beads", "Every Color Means Something", "hz_crater_naserian", c, _CF[0], [_F("crater_bead", 6), _K("Clan Hyena", 5)],
+          "My mother brought cattle down here for the salt when she was small. Then there was a rule, and we weren't to live on the floor anymore, and we went up to the rim. I came back down as a ranger, with a radio. She thought that was very funny. It's an old mountain that fell into itself. The wall goes all the way round, and the animals could climb it, but they don't. They've got everything here. "
+          "She made me a collar when I got the job. There's white in it for milk, and blue for the sky, and red's for being brave. The string broke on the day that we came down, and it went everywhere, and those big bald birds have eaten the lot. They'll eat a boot. I've found about a third of it. I'm not going to tell you how. The hyenas are after the birds, so you'll have to be quick, or I'll be looking in the hyenas.",
+          "The birds stand by the lake, and they look like a lot of old men waiting for a bus. Don't feel sorry for them.",
+          "Wash them again. Wash them once more after that.\n\nThis is the orange, that's for a guest. That's the green, and that's for the land. I'd thought that I'd have to make it up from what I'd got left, and it would have said something quite different.\n\nThere, does it sit straight? She'd say that the string was bad. She'd be right, it was my string.",
+          R(_CF[0], ("Beaded Collar", "neck", "of the Bear", None, None, "Necklace (Str/Sta)"), ("Ranger's Sleeves", "wrist", "of the Hunt", "mail", None, "Mail Bracers (Agi/Int/AP)"), ("Lakeside Sandals", "feet", "of the Prophet", "cloth", None, "Cloth Boots (Int/Spi/Healing)")), nxt="hz_crater_matriarch"),
+        Q("hz_crater_matriarch", "Whose Floor It Is", "hz_crater_naserian", c, _CF[1], [_K("The Matriarch of the Munge", 1), _K("Floor Buffalo", 4)],
+          "People come to see the lions. They think that the lion hunts, and that the hyena steals it. On this floor it's the other way about. There are a hundred of them in one family, and it's run by the grandmother, and she knows every one of her daughters by her voice. I've got nothing against her. I've drawn all of their spots in my book, so that I know who's who. "
+          "But she's learned something since we came here. She's learned that there isn't anybody on the rim. She's been taking them up the road at night, and there's a village next door that's got children in it. I've put thorns across, and she sat and watched me do it. She's got the buffalo so upset that they'll charge a tree. You needn't kill all of them. You need to show her where the line is, and she'll tell the rest.",
+          "She'll look at you, and then she'll look away as if she's bored. That's when the others are behind you.",
+          "She's moved the den. She's taken them back to the west side, where they've always been, and she carried the little ones herself.\n\nShe stopped on the way, and she looked at me. We've known each other for eleven years, she and I. I've got her in my book as 'F1'.\n\nI've crossed that out. I've put 'Grandmother'.",
+          R(_CF[1], ("Book of Spots", "off_hand", "of the Owl", None, "tome", "Off-Hand (Int/Spi)"), ("Thorn-Fence Gauntlets", "hands", "of the Defender", "mail", None, "Mail Gloves (Sta/Def)"), ("Grandmother's Tooth", "main_hand", "of the Tiger", None, "dagger", "Dagger (Str/Agi)")), nxt="hz_crater_bull", elite=True),
+        Q("hz_crater_bull", "The One in the Fever Trees", "hz_crater_naserian", c, _CF[1], [_K("The Old Bull of Lerai", 1), _K("Soda Wind", 5)],
+          "When my mother was a girl there were more than a hundred black rhino on this floor. When I started there were fourteen. You sit up all night with a rifle and a flask, and you listen for a car that shouldn't be there. That's the job, that's nearly all of it. The Old Bull's the oldest one that we've got. I've sat up with him for more nights than I've sat up with my own son. "
+          "The wind off the lake's gone bad, and it's got into his eyes. He can't see, and he couldn't see much to begin with. He's in the yellow trees, and he's hitting everything he can hear, and he's opened his shoulder. I need to get close enough to wash them out. That'll take about two minutes, and he won't give me two minutes. Will you wear him out for me? You mustn't let him run on that shoulder. And please, bring me back the same number that I started with.",
+          "He hears you before he smells you, and he can't see you at all. Get a tree in between, and then get another one.",
+          "Hold the lamp. Hold it there, a bit lower. There's a good old man, that's nearly the worst of it.\n\nHe's looking at me. He's got very long eyelashes, nobody ever expects that.\n\nThat's him up. Listen to him, he's gone straight back to eating. That's fourteen, and I'll put it on the radio. I still do that, every night at six o'clock. I say, 'Fourteen, all well.' One day there'll be somebody who says it back.",
+          R(_CF[1], ("Six O'Clock Radio", "off_hand", "of the Physician", None, "tome", "Off-Hand (Int/Spi/Healing)"), ("Night-Watch Coat", "chest", "of the Monkey", "leather", None, "Leather Chest (Agi/Sta)"), ("Fourteen, All Well", "ring", "of the Champion", None, None, "Ring (Str/Sta)")), elite=True),
+        # ------------------------------------------------------------------------------------- the Skeleton Coast
+        Q("hz_skeleton_road", "Four Hundred Kilometers of Salt", "hz_skeleton_petrus", s, _SC[0], [_K("Strandwolf", 5), _K("Black-Backed Jackal", 6)],
+          "You make it out of salt, the road. You put down gravel, and you wet it with sea water, and the sun sets it as hard as tar. Then the fog comes in and makes it slippery, and the sand comes over it, and I come along with the grader and I put it right again. My wife used to ask me who it was for. I'd say, 'It's for whoever's coming.' "
+          "I've got about eleven kilometers of it here, and then it stops, and there's a red cliff where Terrace Bay ought to be. I've been keeping it up. But there's strandwolves along the seal beach, and they've started to follow the grader. They're brown, and they're shaggy, and they think that I'm going to drop dead. The jackals think so too, and they've been eating the seat.",
+          "They'll keep level with you, just inside the fog. If you stop, they'll stop. So don't stop.",
+          "I drove it with the window open this morning, and nobody ran alongside. It was nearly lonely.\n\nCome, I'll show you. There, look down the length of that. You could roll an egg on it.\n\nYou're the first who's come along it. I've been trying to think how to say this. It was for you, then. I'd wondered who it was.",
+          R(_SC[0], ("Grader-Blade Axe", "main_hand", "of the Bear", None, "axe_2h", "Two-Hand Axe (Str/Sta)"), ("Salt-Road Boots", "feet", "of the Hunt", "mail", None, "Mail Boots (Agi/Int/AP)"), ("Half a Seat Cover", "back", "of the Tiger", None, None, "Cloak (Agi/Crit)")), nxt="hz_skeleton_log"),
+        Q("hz_skeleton_log", "The Eduard", "hz_skeleton_petrus", s, _SC[1], [_F("skeleton_letter", 6), _K("The Master of the Eduard", 1)],
+          "She's the biggest one on my road. She ran aground in the fog, a hundred and some years ago, and the beach has been growing ever since. Now she's four hundred meters from the water, and she's got a jackal in the wheelhouse. The old people say that when a man got off one of these ships, he'd kiss the sand, because he was saved. Then he'd walk up to the top of the dune, and he'd look. That's why it's called what it's called. "
+          "Her crew's still with her. They come out when it's thick, and they walk up to the road and they ask me for water. I give it to them, and it runs straight through. It's the master who won't let them go. He's up on the bridge, and he's ringing for somebody to come. If I'd got the pages of the log, I could read it out over the radio, the way that it should've been done. And somebody's got to make him stop ringing.",
+          "He'll put a rocket up. Look at the ground when he does it, or you'll not see anything else for a minute.",
+          "'Four in the morning. Fog, and no soundings. I believe we are well clear of the land.' That's in a very neat hand.\n\nI've read out all of the names. There were nineteen, and I read them twice, and I gave the position. I said that it was a long way from anywhere, but that there's a road now.\n\nThey went past me at sundown, all of them together. They were walking along it. One of the young ones said that it was a good road.",
+          R(_SC[1], ("Neat Hand of the Master", "off_hand", "of the Invoker", None, "tome", "Off-Hand (Int/SP)"), ("Wheelhouse Mantle", "shoulder", "of the Prophet", "cloth", None, "Cloth Shoulders (Int/Spi/Healing)"), ("Nineteen Names", "neck", "of the Champion", None, None, "Necklace (Str/Sta)")), nxt="hz_skeleton_iron", elite=True),
+        Q("hz_skeleton_iron", "The Heaviest Thing There Is", "hz_skeleton_petrus", s, _SC[1], [_K("The Iron That Fell", 1), _K("Fog Off the Benguela", 4)],
+          "My uncle was a guide at the farm where they found the big one. You know, the meteorite. It's the largest in the world, and it's as big as a van, and it's flat on the top. It's solid iron. A man was plowing with an ox, and the plow stopped dead with a screech. He'd have been cross! It'd been lying there for eighty thousand years, and it was one hand below the grass. My uncle used to let the children climb up on it. "
+          "Well, it's here. I don't know how. I'd say that when they were picking us up it was simply too heavy to put anywhere on purpose. It's at the end of my road, and it's hot, and it lifts up and it drops, and each time it drops I lose fifty meters. The grader's compass points straight at it. I've nothing big enough to move it, and nor did anybody else, ever. Will you go and have a word?",
+          "Take off anything loose that's made of iron, and put it in your pack. Then sit on your pack.",
+          "It's sitting down. I put my hand flat on it, and it's gone cold, and you can see your face.\n\nI've finished the road off there. I've made a bit of a circle, so that you can turn a car, and I've put a bench. It isn't Terrace Bay. But a road's got to go to something.\n\nI climbed up on it. My uncle never let me do that. He said that I was too big.",
+          R(_SC[1], ("End-of-the-Road Sign", "off_hand", "of the Defender", None, "shield", "Shield (Str/Sta)"), ("Compass That Points at It", "ring", "of the Sorcerer", None, None, "Ring (Int/SP/Crit)"), ("Turning-Circle Greaves", "legs", "of the Bear", "mail", None, "Mail Legs (Str/Sta)")), elite=True),
+        # ------------------------------------------------------------------------------------- the Tsingy
+        Q("hz_tsingy_rope", "Slowly, Slowly", "hz_tsingy_hery", t, _TS[0], [_F("tsingy_rope", 6), _K("Blade That Snapped", 5)],
+          "I was a guide. You put a harness on people, and you clip them to the wire, and you take them through the middle of it. There are ladders, and there are bridges, and there's one place where you've got to take off your pack and breathe out. They all say the same thing when they get to the top. They don't say anything. It was the sea floor once, and the rain's been sharpening it ever since. "
+          "The night that it happened, I'd left my harness on a hook, and in the morning I'd still got the hook. The bridges have come down. I want to put them back, for the ones who live on the top. There's a whole forest up there, and it can't get to the other half. The sifakas have been cutting up my rope to play with. They don't mean anything by it. The rock does, though. There's pieces that have snapped off, and they've gone looking for people to stand on.",
+          "You put the whole foot down flat, and then you put the weight on it. Don't ever grab. You'd open your hand.",
+          "That's eighty meters, if I tie the short bits. I've got a good knot for that. My grandfather had it off a sailor.\n\nThere was one sitting on that point there, and she watched me the whole time. She's got a baby on her back. I threw her an end of it, and she held on to it.\n\nI wouldn't say that she was helping. But she held on to it.",
+          R(_TS[0], ("Grandfather's Knot", "waist", "of the Assassin", "leather", None, "Leather Belt (Agi/Hit/Crit)"), ("Guide's Clip", "ring", "of the Hunt", None, None, "Ring (Agi/Int/AP)"), ("Whole-Foot Boots", "feet", "of the Defender", "mail", None, "Mail Boots (Sta/Def)")), nxt="hz_tsingy_river"),
+        Q("hz_tsingy_river", "The River Underneath", "hz_tsingy_hery", t, _TS[0] + 1, [_K("Crocodile in the Cave River", 5), _K("Leaf-Tailed Gecko", 5)],
+          "It's all hollow, under here. The rain goes in at the top through the cracks, and it makes caves, and it makes a river, and it comes out in the blue hole over to the northeast. That's the only sweet water on the plateau. I send a bucket down on a string. Last week I pulled up the string. "
+          "There've always been a few crocodiles in the caves. They go in when it's dry, and they sleep, and you step over them. I've done it, with nine Belgians behind me. But they're not sleeping now. They're in the hole, and they've got nothing to eat but whoever's thirsty. You'll see the geckos on the way, or rather you won't. They look like a dead leaf until you put your hand on it. They'd make you jump, and this isn't a place to jump.",
+          "If you see two red lights down there and they're close together, it's a small one. If they're a long way apart, then come away from the edge.",
+          "Oh, that's cold! That's rain that fell when I was a boy, that is. It takes that long to come down.\n\nThe sifakas have been already. They don't drink, you know, hardly at all, they get it from the leaves. They only came down to look at it.\n\nI've put a bucket out for the crocodiles as well. I've put it on the far side. They were here first.",
+          R(_TS[0] + 1, ("String With No Bucket", "two_hand", "of the Hunt", None, "polearm", "Polearm (Agi/Int/AP)"), ("Dead-Leaf Hood", "head", "of the Assassin", "leather", None, "Leather Helm (Agi/Hit/Crit)"), ("Sweet-Water Sash", "waist", "of the Physician", "cloth", None, "Cloth Belt (Int/Spi/Healing)")), nxt="hz_tsingy_bird"),
+        Q("hz_tsingy_bird", "The Biggest Bird There Ever Was", "hz_tsingy_hery", t, _TS[1], [_K("The Vorompatra", 1), _K("Fossa", 4)],
+          "In the town there's a shop, and it's got an egg in the window. It's as big as my head. It's bigger, it's as big as a bucket. That's the vorompatra. She was taller than that ladder, and she weighed as much as a cow and a half, and she couldn't fly, and she ate fruit. She lived here for longer than there'd been people. Then there were people, and she'd gone inside a few hundred years. We did that. I always told the visitors, I didn't leave it out. "
+          "She's in the hanging forest. I saw her. I sat down on the rock without looking, and I've got the holes to show for it. There's one egg, and there's a pair of fossas after it, and she'll come at anything that gets close, because the last time that something with two legs came close, she lost all the rest of them. Drive off the fossas. She won't let you do it quietly. Only don't kill her. I couldn't explain that to anybody.",
+          "She'll give you one warning. It's very low, and you'll feel it in your stomach.",
+          "She's sat back down on it? And she let you walk away? Then I'll not go near her, and I'll not tell a soul.\n\nI've been thinking about that shop. He wanted four hundred thousand for it, and it was empty. I used to stand and look at it on my way to work.\n\nThis one isn't empty. I put my ear to the ground, over behind the big tree. You can hear it tapping.",
+          R(_TS[1], ("Tapping From Inside", "neck", "of the Physician", None, None, "Necklace (Int/Spi/Healing)"), ("Fossa-Claw", "main_hand", "of the Tiger", None, "fist_weapon", "Fist (Str/Agi)"), ("Seat of Hery's Trousers", "legs", "of the Champion", "mail", None, "Mail Legs (Str/Sta)")), nxt="hz_tsingy_stone", elite=True),
+        Q("hz_tsingy_stone", "Where You Walk on Tiptoe", "hz_tsingy_hery", t, _TS[1], [_K("The Stone You Walk on Tiptoe", 1)],
+          "If you hit it, it rings. Go on, that one there, with your knuckle. Every blade's got a different note, and if you know them you can find your way in the dark. My father taught it to me. He'd stand at the bottom, and he'd say, 'Where are you?' and I'd knock, and he'd know. "
+          "There's one up on the high points that's wrong. It's a whole row of them, all joined together at the root, and it's been moving over at night and shutting the cracks. It shut the one that goes to the hanging forest. If it shuts the rest, then that's the sifakas on one side and their fruit on the other. I've knocked on it, and it doesn't ring, it growls. I'd put the last bridge up tomorrow, if I could be sure that there'd be another side to tie it to.",
+          "Don't go in between two of them, not even for a second. You'll hear it change its note before it closes.",
+          "Listen to this. I'm going to knock, and you tell me.\n\nThat's an A! That's a perfect A, it's as clear as a glass. It's let go of the crack, and there's a wind coming through.\n\nThe bridge is up. I went over it, and I looked back, and there were eleven of them sitting in a row behind me, and they were all waiting for their turn. They're not frightened of the drop. They wanted to see how you did it.",
+          R(_TS[1], ("Perfect A", "main_hand", "of the Champion", None, "mace_1h", "Mace (Str/Sta)"), ("Last-Bridge Hauberk", "chest", "of the Hunt", "mail", None, "Mail Chest (Agi/Int/AP)"), ("Eleven in a Row", "shoulder", "of the Owl", "cloth", None, "Cloth Shoulders (Int/Spi)")), elite=True),
+        # ------------------------------------------------------------------------------------- the Flooded Forest
+        Q("hz_flooded_seeds", "What the River Carries", "hz_flooded_iracema", f, _FF[0], [_F("flooded_seed", 6), _K("Fig With Its Arms Full", 5)],
+          "For half of the year I walk to my garden, and for the other half I paddle over the top of it. That's the igapo. The river comes up as high as a house, and it stays for six months, and the trees stand there in it and hold their breath. And that's when they fruit! They drop it in the water, and the fish come in between the branches and eat it, and they carry the seeds away. There are fish up in the trees, my child. My grandson thought that was the way it was everywhere. "
+          "The water isn't going anywhere, down here. It goes around. So the seeds come around too, and they've nowhere to land, and it's always the same ones. Those smelly birds are hoarding them. If you fetch me some, I'll put them in the ground with my own hand, up on the island. You'll have to cut back the strangler figs. They've got no manners, they've started taking the trees while they're still in leaf.",
+          "You'll smell the bird before you see it. It's like a cow that's been eating flowers.",
+          "That's a rubber tree, and that's a cedar. That's an ucuuba. And I don't know that one, and I'm seventy-four, and I know them all.\n\nI'll put it by the step. Then I'll be there when it comes up, and I can ask it.\n\nMy grandson would have eaten it. He ate everything. He'll be eleven now, and he'll be eating them out of house and home.",
+          R(_FF[0], ("Seed Nobody Knows", "neck", "of the Prophet", None, None, "Necklace (Int/Spi)"), ("Fig-Cutter's Blade", "main_hand", "of the Tiger", None, "sword_1h", "Sword (Str/Agi)"), ("High-Garden Gloves", "hands", "of the Physician", "cloth", None, "Cloth Gloves (Int/Spi/Healing)")), nxt="hz_flooded_boto"),
+        Q("hz_flooded_boto", "The Man in the White Hat", "hz_flooded_iracema", f, _FF[0] + 1, [_K("Black Caiman", 5), _K("Pirarucu", 4)],
+          "There's a pink dolphin in this river. We call him the boto. On a night when there's a party, he comes up out of the water, and he's a handsome man in a white suit, and he keeps his hat on, because he's still got a hole in the top of his head. He dances with all the girls, and in the morning he's gone. I danced with somebody like that in 1969. My mother asked me about his hat. I've told you, you don't know who's in the water. "
+          "He comes by the step at sundown, and he breathes out, and I say good evening. He's not been for a week. The big caimans have moved into the black water, and they're as long as a canoe, and they hiss at him. And the pirarucu have got up into his channel, and those are the size of a man, and they're in a mood. He's an old gentleman now. I don't like to think of him being hissed at.",
+          "Don't get between a mother caiman and the bank. I'd say the same about any mother, but this one's got more teeth.",
+          "Shh, he's there, by the post. Did you hear it?\n\nGood evening, you old thing! You're a week late!\n\nHe's got a scar on his back, on the left-hand side. The one that I danced with had one just there, I'd felt it through his shirt. I've never told that to anybody. You can have it, you've earned it.",
+          R(_FF[0] + 1, ("White Hat", "head", "of the Sorcerer", "cloth", None, "Cloth Helm (Int/SP/Crit)"), ("Caiman-Bank Leggings", "legs", "of the Monkey", "leather", None, "Leather Legs (Agi/Sta)"), ("Pirarucu-Scale Bulwark", "off_hand", "of the Defender", None, "shield", "Shield (Sta/Def)")), nxt="hz_flooded_boiuna"),
+        Q("hz_flooded_boiuna", "Two Lamps on the Water", "hz_flooded_iracema", f, _FF[1], [_K("The Boiuna", 1)],
+          "If you're out at night, and you see two lights coming up the river, and they're low down, and they're a good way apart, then you'll think that it's a steamer. You'll think, 'That's good, they'll give me a tow.' My husband's brother rowed toward them. We found the oar. "
+          "It's the Boiuna. She's the black snake, she's the mother of the river, and when she turns over in her sleep then the bank falls in. She's in the big pool on the west side. It's a small river now, it only goes around, and she can't stretch out. Each time that she's gone by the bank's a bit further back, and I've moved the house twice. I wouldn't ask you to kill her. I don't believe that you could. I'd ask you to make her go to the bottom and lie down. When she's asleep the water's like glass.",
+          "When the lights go out she's not gone away. She's shut her eyes, and it's because she's underneath you.",
+          "It's gone flat. Look at that, you could put your cup down on it.\n\nI'll tell you what my grandmother told me. It isn't the snake that you've got to be frightened of. She's only big. You've got to be frightened of not looking, on a dark night, because you want it to be a boat so much.\n\nI put a candle on the water for his brother. It went around once, and it came back, and it'd still not blown out.",
+          R(_FF[1], ("Brother's Oar", "two_hand", "of the Bear", None, "mace_2h", "Two-Hand Mace (Str/Sta)"), ("Glass-Water Ring", "ring", "of the Owl", None, None, "Ring (Int/Spi)"), ("Black-River Hauberk", "chest", "of the Hunt", "mail", None, "Mail Chest (Agi/Int/AP)")), nxt="hz_flooded_mark", elite=True),
+        Q("hz_flooded_mark", "As High as the House", "hz_flooded_iracema", f, _FF[1], [_K("The Mark Thirty Feet Up", 1), _K("Slack Water", 5)],
+          "Look up at that trunk. You see where it's dark, and then it's pale? It's all to the one line, right through the forest. That's as high as the river gets. When I was a girl my father cut a mark in the doorpost each year, with the date on it, and we'd all guess. The biggest was in fifty-three, and he had to stand on the table. "
+          "The river does it because of the rain a thousand miles off, and it goes down again because it's got a sea to go to. This one's got nowhere to go. It's been coming up behind the drowned trees, and it's not stopping at the line. It's got a whole flood in it that hasn't been let down for years. When it comes, it won't be a flood, it'll be a wall, and it'll take the landing and my island and that seed. It wants to go down. Every river does. You'd only be helping it.",
+          "Keep one hand on a tree. They've been doing this for a lot longer than you have.",
+          "Listen to that. That's the sound I've been waiting for, it's the trees dripping.\n\nIt's going down. It's already down past the first branch. By next month I'll have my garden back, and it'll have all of that good black mud on it, and I'll walk there in my bare feet.\n\nI've cut the mark. I didn't need the table. You cut yours underneath it, that's where the visitors go. There's a bit of a gap above you. I'm keeping that one for my grandson.",
+          R(_FF[1], ("Doorpost Knife", "main_hand", "of the Assassin", None, "dagger", "Dagger (Agi/Hit/Crit)"), ("Good Black Mud", "feet", "of the Champion", "plate", None, "Plate Boots (Str/Sta)"), ("Barefoot-Garden Robe", "chest", "of the Prophet", "cloth", None, "Cloth Chest (Int/Spi/Healing)")), elite=True),
     ]
 
 

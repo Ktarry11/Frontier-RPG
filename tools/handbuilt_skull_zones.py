@@ -2958,6 +2958,223 @@ SPECS["The Batad Terraces"] = dict(
 )
 
 
+# ================================================================================ THE UNDELIVERED, THE LOW SKY AND THE SLACK TIDE (26 Dec 2026)
+def _bent(pts, step=6):
+    """A line drawn through its points as a curve, so that a dune's back or a river's bend has no elbows in it."""
+    p = [pts[0], *pts, pts[-1]]
+    out = []
+    for a, b, c, d in zip(p, p[1:], p[2:], p[3:]):
+        for k in range(step):
+            u = k / step
+            out.append(tuple(round(0.5 * (2 * b[m] + (c[m] - a[m]) * u + (2 * a[m] - 5 * b[m] + 4 * c[m] - d[m]) * u * u + (3 * b[m] - a[m] - 3 * c[m] + d[m]) * u ** 3), 2) for m in (0, 1)))
+    return out + [pts[-1]]
+
+
+# THE TURLOUGH. The Burren, in County Clare: miles of bare grey limestone with flowers in the cracks, and a lake that goes away. THE EYE: the dry lake's a long green eye in the middle, with the hole it goes down for
+# a pupil, and the pavement goes round it in shelves, each with its own gaps.
+SPECS["The Turlough"] = dict(
+    slug="turlough", W=138, H=122, region="The Undelivered", seed=1241,
+    desc="It's all stone, as far as you can see, and it's grey, and it's been scrubbed. Then you look down, and there's a gentian in the crack. There's a green place in the middle of it, and there's a tidemark round the edge, and a boat tied to a post, and no water at all.",
+    mode="canyon", shore_w=1.4,
+    lakes=[(71, 59, 6, 3.6, 8), (47, 66, 3, 2, 0)], rivers=[], flats=[], open=[],
+    outline=[[(10, 104), (7, 78), (14, 50), (30, 26), (54, 12), (82, 8), (108, 16), (126, 36), (131, 62), (126, 90), (110, 108), (84, 114), (56, 116), (30, 114)]],
+    passes=[([(58, 120), (58, 108)], 10)],
+    rocks=[(24, 92, 5, 3), (112, 30, 6, 4), (98, 98, 5, 3)],
+    rock_lines=[(_bent([(26, 74), (33, 58), (46, 46)]), 2.2), (_bent([(58, 39), (72, 36), (88, 38)]), 2.2), (_bent([(101, 46), (110, 57), (109, 69)]), 2.2), (_bent([(98, 80), (84, 86), (68, 88)]), 2.2), (_bent([(53, 86), (40, 82)]), 2.2),
+                (_bent([(16, 64), (22, 46), (34, 32)]), 2.0), (_bent([(50, 24), (70, 19), (86, 21)]), 2.0), (_bent([(118, 50), (122, 66), (118, 82)]), 2.0), (_bent([(30, 100), (42, 101)]), 1.7), (_bent([(74, 101), (90, 100)]), 1.7)],
+    roads=[(_bent([(58, 119), (59, 100), (60, 84), (56, 70), (58, 58), (50, 40), (42, 24)]), 2.6)],
+    portal=(58, 119),
+    giver=("hz_turlough_nora", (66, 107)),
+    subzones=[("The Turlough", 0, 0, 138, 122), ("The Dry Lake", 36, 42, 70, 42), ("The Hazel Wood", 14, 20, 34, 34), ("The Winter Road", 48, 9, 46, 24), ("The Portal Tomb", 98, 22, 30, 40), ("The Green Road", 24, 86, 70, 30)],
+    materials={"land": ("aspen/materials/asp_granite", "feralas/ground/fe_granite"), "clints": ("stonetalon/materials/st_granite_lichen", None), "lake": ("feralas/ground/fe_moss", "aspen/materials/asp_grass_summer"), "wood": ("aspen/materials/asp_mossy_roots", None), "meadow": ("aspen/materials/asp_wildflower", None), "wetstone": ("shimmering_flats/materials/cen_limestone_wet", None),
+               "water_s": ("feralas/ground/fe_river_shallow", None), "water_d": ("feralas/ground/fe_river_deep", None), "rock": ("aspen/materials/asp_talus", None), "road": ("aspen/materials/asp_turf_grazed", None)},
+    regions={"lake": [(71, 62, 34, 17)], "wetstone": [(71, 59, 10, 6)], "clints": [(24, 60, 6, 9), (96, 92, 9, 5), (62, 102, 9, 5), (104, 26, 8, 5), (124, 70, 5, 8)], "wood": [(29, 38, 11, 11)], "meadow": [(112, 44, 8, 9), (76, 28, 16, 4), (32, 106, 14, 5), (92, 106, 12, 4), (18, 80, 6, 9)]},
+    tint=(1.1, 1.12, 1.14), dark=0.02,
+    scatter=[("mg_lupins", H2_MG, 2, False, 16, "land", 1242, 9), ("mg_star_flowers", H2_MG, 2, False, 18, "land", 1243, 8), ("asp_boulder_lichen", H2_AS, 3, "core", 9, "edge", 1244, 13), ("mg_fern", H2_MG, 2, False, 14, "edge", 1245, 8)],
+    props=[("mg_twisted_tree", H2_MG, 24, 34, 6, "core"), ("mg_twisted_tree", H2_MG, 36, 42, 6, "core"), ("mg_silver_birch", H2_MG, 30, 28, 7, "core"), ("mg_twisted_tree", H2_MG, 22, 46, 5, "core"), ("mg_silver_birch", H2_MG, 40, 34, 7, "core"), ("sn_cairn", H2_SN, 88, 14, 4, "core"),
+           ("mg_sunken_stone", H2_MG, 114, 40, 5, "core"), ("mg_sunken_stone", H2_MG, 120, 44, 4, "core"), ("sn_cairn", H2_SN, 108, 36, 3, "core"), ("stv_rowboat", STV, 88, 74, 4, "core"), ("ek_cottage_small", H2_BLD, 74, 107, 6, "core"), ("sn_stone_pile", H2_SN, 46, 100, 3, "core"), ("mg_reed_bed", H2_MG, 80, 54, 3, False), ("mg_reed_bed", H2_MG, 60, 64, 3, False)],
+)
+# THE GARDEN UNDER THE ROOF. Son Doong, in Quang Binh: a cave so big that the roof's fallen in twice, and there's a jungle growing on each heap, and it's got clouds of its own. THE RIVER BEND: a single huge passage bending
+# twice, dark, then green, then dark, then green again, with the river along one wall and a white wall at the end of it.
+SPECS["The Garden Under the Roof"] = dict(
+    slug="garden_under_the_roof", W=152, H=126, region="The Low Sky", seed=1251,
+    desc="It's a cave, and there's a cloud in it. You can hear a river somewhere under your left foot. A long way off there's a hole in the roof with the sun coming down through it in a solid bar, and where it lands there are trees, and they're full-grown, and there are birds going round the tops of them.",
+    mode="canyon", shore_w=1.3,
+    lakes=[(124, 30, 7, 5, 0)], rivers=[(_bent([(12, 96), (26, 104), (44, 104), (58, 92), (62, 76), (76, 64), (96, 66), (112, 58), (118, 42), (124, 30)]), 5.5)], flats=[(40, 104, 3, 4), (62, 79, 4, 3), (96, 66, 4, 4), (115, 50, 4, 3)], open=[],
+    outline=[[(6, 112), (6, 88), (16, 76), (34, 74), (44, 62), (46, 42), (58, 28), (78, 22), (94, 28), (106, 24), (112, 12), (132, 8), (146, 20), (146, 44), (134, 62), (128, 80), (110, 90), (90, 90), (76, 98), (70, 112), (52, 120), (26, 122)]],
+    passes=[([(28, 124), (28, 112)], 10)],
+    rocks=[(20, 90, 4, 3), (54, 108, 4, 3), (88, 78, 4, 3), (134, 50, 4, 3)],
+    rock_lines=[(_bent([(30, 86), (42, 84)]), 2.4), (_bent([(78, 44), (90, 40)]), 2.2), (_bent([(112, 78), (120, 70)]), 2.2)],
+    roads=[],
+    portal=(28, 123),
+    giver=("hz_garden_khanh", (36, 113)),
+    subzones=[("The Garden Under the Roof", 0, 0, 152, 126), ("The Way Down", 6, 74, 42, 48), ("The River Bend", 48, 72, 46, 46), ("The First Garden", 46, 24, 48, 42), ("The Long Dark", 86, 54, 48, 36), ("The White Wall", 108, 8, 40, 42)],
+    materials={"land": ("underdark/materials/ud_dim_ground", "aspen/materials/asp_grey_gravel"), "garden": ("feralas/ground/fe_fern_floor", "feralas/ground/fe_moss"), "thick": ("stranglethorn/materials/stv_fern", None), "sand": ("feralas/ground/fe_beach_sand", None), "daylight": ("feralas/ground/fe_moss", None), "calcite": ("shimmering_flats/materials/cen_limestone_wet", None),
+               "water_s": ("feralas/ground/fe_river_shallow", None), "water_d": ("feralas/ground/fe_river_deep", None), "rock": ("underdark/materials/ud_rock_wall", None)},
+    regions={"garden": [(68, 46, 21, 17), (118, 74, 9, 8)], "thick": [(60, 38, 9, 7), (80, 52, 9, 6), (66, 54, 6, 4), (118, 76, 5, 4)], "daylight": [(70, 44, 8, 6)], "sand": [(34, 98, 12, 5), (74, 84, 12, 5), (104, 74, 10, 5)], "calcite": [(128, 22, 16, 11)]},
+    tint=(1.04, 1.06, 1.02), dark=0.07,
+    scatter=[("stv_tree_fern", STV, 4, "core", 14, (48, 30, 90, 62), 1252, 6), ("stv_fern_clump", STV, 2, False, 16, (48, 30, 90, 62), 1253, 4), ("ud_stalagmites", UDP, 4, "core", 12, "edge", 1254, 13), ("stv_elephant_ear", STV, 3, False, 8, (110, 66, 128, 84), 1255, 4)],
+    props=[("stv_fig_hollow", STV, 68, 40, 9, "core"), ("stv_liana_arch", STV, 56, 52, 6, "core"), ("fe_giant_tree", H2_FE, 82, 36, 9, "core"), ("fe_giant_tree", H2_FE, 60, 34, 8, "core"), ("ud_stalagmites", UDP, 50, 96, 7, "core"), ("ud_stalagmites", UDP, 98, 82, 6, "core"),
+           ("ud_moss_curtain", UDP, 72, 58, 4, False), ("ud_field_desk", UDP, 42, 111, 3, "core"), ("ud_survey_tripod", UDP, 32, 104, 3, False), ("ud_stalagmites", UDP, 136, 16, 7, "core"), ("ud_stalagmites", UDP, 118, 16, 6, "core"), ("stv_elephant_ear", STV, 86, 56, 3, False)],
+)
+# THE WET SEASON. The Lencois Maranhenses, in the northeast of Brazil: white dunes to the horizon, and a blue lagoon in the hollow of every one, for the half of the year when it's rained. THE SHEETS: long bent dunes,
+# all leaning the one way, none the same length, and the lagoons lying in the crooks of them.
+SPECS["The Wet Season"] = dict(
+    slug="wet_season", W=146, H=124, region="The Slack Tide", seed=1261,
+    desc="It's sand, and it's so white that you think it's snow until you've got your boots off. It goes up and down like a bed that somebody's just got out of. Down in the hollow there's water, and it's bluer than the sky, and there are fish in it, and nobody can tell you how they got there.",
+    mode="canyon", shore_w=1.6,
+    lakes=[(38, 93, 8, 4.5, 14), (100, 94, 15, 6, 172), (26, 57, 6, 5, 20), (66, 62, 17, 8, 12), (112, 58, 7, 5, 60), (50, 28, 7, 3.6, 16), (92, 30, 15, 5.5, 172), (124, 40, 4, 3, 0)], rivers=[], flats=[], open=[],
+    outline=[[(10, 108), (7, 80), (10, 48), (20, 24), (42, 12), (76, 8), (110, 11), (132, 26), (139, 54), (137, 86), (124, 108), (96, 116), (62, 114), (34, 116)]],
+    passes=[([(66, 122), (66, 108)], 10)],
+    rocks=[],
+    rock_lines=[(_bent([(20, 102), (28, 86), (46, 82), (56, 86)]), 3.0), (_bent([(78, 104), (76, 90), (90, 82), (112, 80), (126, 86)]), 3.4), (_bent([(17, 74), (15, 56), (24, 45), (38, 47)]), 2.8), (_bent([(44, 72), (42, 56), (56, 46), (78, 46), (92, 53)]), 3.6), (_bent([(100, 70), (100, 54), (112, 47), (126, 51)]), 3.0), (_bent([(68, 36), (74, 21), (94, 19), (112, 24)]), 3.2), (_bent([(36, 36), (42, 21), (56, 19)]), 2.6)],
+    roads=[],
+    portal=(66, 121),
+    giver=("hz_wetseason_raimundo", (76, 109)),
+    subzones=[("The Wet Season", 0, 0, 146, 124), ("The First Sheets", 26, 80, 72, 36), ("The Blue Lagoon", 46, 50, 36, 28), ("The Leaning Dunes", 86, 42, 50, 38), ("The Buried Cashews", 8, 40, 34, 40), ("The Windward End", 34, 9, 92, 32)],
+    materials={"land": ("shimmering_flats/materials/sf_salt_ripple", None), "ripple": ("feralas/ground/fe_beach_sand", None), "grove": ("aspen/materials/asp_grass_summer", None), "wet": ("shimmering_flats/materials/sf_salt_glazed", None),
+               "water_s": ("stranglethorn/materials/stv_sea_s", None), "water_d": ("stranglethorn/materials/stv_sea_d", None), "rock": ("feralas/ground/fe_beach_sand", None)},
+    regions={"ripple": [(118, 98, 12, 7), (70, 14, 24, 4), (132, 66, 5, 14), (58, 104, 16, 5), (24, 84, 10, 8), (56, 44, 8, 6), (100, 34, 8, 6), (86, 76, 9, 5)], "grove": [(16, 70, 7, 9), (30, 70, 6, 5)], "wet": [(38, 93, 11, 7), (100, 94, 18, 9), (26, 57, 9, 8), (66, 62, 20, 11), (112, 58, 10, 8), (50, 28, 10, 6), (92, 30, 18, 8)]},
+    tint=(1.02, 1.02, 1.02), dark=0.0,
+    scatter=[("fe_reeds", H2_FE, 3, False, 14, "shore", 1262, 9), ("stv_bleached_log", STV, 3, "core", 7, "land", 1263, 16), ("palm_lean_a", H2_CP, 6, "core", 5, (9, 58, 26, 82), 1264, 5)],
+    props=[("palm_cluster", H2_CP, 88, 110, 7, "core"), ("palm_lean_b", H2_CP, 56, 110, 6, "core"), ("palm_cluster", H2_CP, 14, 62, 7, "core"), ("gs_hut_round", H2_BLD, 86, 105, 6, "core"), ("stv_rowboat", STV, 80, 103, 4, "core"), ("stv_fish_rack", STV, 72, 107, 3, "core"), ("stv_fish_net", STV, 62, 104, 3, False), ("stv_boat_wreck", STV, 126, 48, 6, "core"), ("palm_lean_a", H2_CP, 78, 68, 6, "core")],
+)
+
+
+H2_CO, H2_BR = "assets/tiles/coastal_props/", "assets/tiles/barrens/props/"
+# THE SIXTEEN LAKES. Plitvice, in Croatia: a chain of lakes that build their own dams out of lime and moss, each one spilling into the next. THE STAIR: a long bent valley with the lakes coming down the middle of it, and
+# boards over the sills where one lake lets go into another, so that you're always crossing under a fall.
+SPECS["The Sixteen Lakes"] = dict(
+    slug="sixteen_lakes", W=124, H=140, region="The Quiet Kingdom", seed=1271,
+    desc="You can hear it before you're out of the trees. It's water, and it's coming down everywhere, over moss, and under the boards that you're standing on. The lakes go away up the valley one above another. They're all a different blue, and the leaves have just turned.",
+    mode="canyon", shore_w=1.4,
+    lakes=[(80, 20, 15, 7, 8), (64, 37, 8, 4.5, -10), (76, 50, 7, 4, 10), (57, 61, 12, 5.5, -12), (74, 75, 8, 4.5, 10), (54, 86, 7, 4, 0), (66, 100, 14, 6.5, 8), (48, 115, 8, 4, -8)],
+    rivers=[(_bent([(80, 20), (72, 30), (64, 37), (71, 44), (76, 50), (66, 56), (57, 61), (68, 69), (74, 75), (63, 81), (54, 86), (60, 94), (66, 100), (56, 109), (48, 115)]), 3.6)],
+    flats=[(72, 30, 4, 3), (70, 44, 4, 3), (67, 56, 4, 3), (67, 69, 4, 3), (64, 81, 4, 3), (60, 94, 4, 3), (57, 108, 4, 3)], open=[],
+    outline=[[(24, 128), (17, 110), (25, 92), (20, 74), (29, 54), (40, 38), (48, 18), (68, 6), (98, 7), (109, 22), (102, 42), (93, 56), (97, 76), (104, 94), (97, 114), (82, 130), (54, 135), (34, 134)]],
+    passes=[([(66, 138), (66, 126)], 9)],
+    rocks=[(36, 80, 4, 3), (90, 96, 4, 3), (92, 32, 4, 3)], rock_lines=[(_bent([(36, 104), (32, 98), (38, 92)]), 2.0), (_bent([(82, 62), (88, 66), (90, 72)]), 2.0)],
+    roads=[(_bent([(66, 137), (72, 118), (84, 106), (86, 90), (76, 84), (64, 81), (46, 76), (42, 64), (48, 50), (58, 46), (70, 44), (84, 40), (76, 31), (62, 26)]), 2.0)],
+    portal=(66, 137),
+    giver=("hz_lakes_dragica", (76, 124)),
+    subzones=[("The Sixteen Lakes", 0, 0, 124, 140), ("The Lower Boards", 38, 90, 48, 34), ("The Beeches", 18, 66, 28, 42), ("The Middle Lakes", 44, 44, 46, 42), ("The Upper Lake", 50, 6, 58, 32)],
+    materials={"land": ("aspen/materials/asp_turf_grazed", "aspen/materials/asp_duff_gold"), "beech": ("aspen/materials/asp_duff_gold", "aspen/materials/asp_duff_brown"), "moss": ("feralas/ground/fe_moss", None), "sill": ("stranglethorn/materials/stv_stream", None), "road": ("hillsbrad/materials/hb_planks", None),
+               "water_s": ("stranglethorn/materials/stv_sea_s", None), "water_d": ("stranglethorn/materials/stv_sea_d", None), "rock": ("aspen/materials/asp_granite", "aspen/materials/asp_granite_lichen")},
+    regions={"beech": [(30, 84, 11, 20), (92, 98, 10, 16), (98, 22, 9, 12)], "moss": [(80, 20, 19, 10), (64, 37, 11, 7), (76, 50, 10, 6), (57, 61, 15, 8), (74, 75, 11, 7), (54, 86, 10, 6), (66, 100, 17, 9), (48, 115, 11, 6)],
+             "sill": [(72, 30, 4, 3), (70, 44, 4, 3), (67, 56, 4, 3), (67, 69, 4, 3), (64, 81, 4, 3), (60, 94, 4, 3), (57, 108, 4, 3)]},
+    tint=(1.0, 1.0, 0.98), dark=0.03,
+    scatter=[("asp_aspen_tall", H2_AS, 7, "core", 14, "edge", 1272, 8), ("asp_aspen_clump", H2_AS, 6, "core", 9, "edge", 1273, 11), ("mg_fern", H2_MG, 2, False, 14, "shore", 1274, 7), ("asp_pine_tall", H2_AS, 8, "core", 7, "edge", 1275, 15)],
+    props=[("fe_small_falls", H2_FE, 77, 32, 4, False), ("fe_small_falls", H2_FE, 73, 57, 4, False), ("fe_small_falls", H2_FE, 60, 72, 4, False), ("fe_small_falls", H2_FE, 53, 97, 4, False), ("ek_cottage_small", H2_BLD, 84, 121, 6, "core"), ("stv_rowboat", STV, 88, 108, 4, "core"), ("mg_mossy_log", H2_MG, 40, 106, 3, "core"), ("asp_aspen_fallen", H2_AS, 30, 70, 4, "core")],
+)
+# THE CRATER FLOOR. Ngorongoro, in Tanzania: a volcano that fell in, with a wall two thousand feet high the whole way round it, and more animals on the floor than anywhere. THE HOOF: a wide flat floor bitten in at one side by a
+# spur of the wall, with the soda lake in the crook and the fever trees in the heel.
+SPECS["The Crater Floor"] = dict(
+    slug="crater_floor", W=148, H=124, region="The Open Cage", seed=1281,
+    desc="There's a wall round it, and it goes the whole way round, and it's blue because it's so far off. There's a cloud lying along the top and coming down over the edge like milk. The rest of it's grass, and it's flat, and everything that lives here is out in the open and looking at you.",
+    mode="canyon", shore_w=2.4,
+    lakes=[(52, 58, 16, 8, -14), (112, 86, 6, 4, 0), (98, 30, 5, 3, 10)], rivers=[(_bent([(98, 30), (88, 38), (76, 44), (66, 54)]), 2.6)], flats=[(84, 40, 4, 3)], open=[],
+    outline=[[(22, 106), (9, 84), (9, 54), (22, 28), (46, 12), (80, 7), (112, 12), (134, 30), (141, 56), (137, 86), (120, 108), (96, 116), (74, 113), (68, 98), (58, 93), (48, 100), (42, 112)]],
+    passes=[([(96, 122), (96, 108)], 10)],
+    rocks=[(30, 82, 3, 2.4), (120, 50, 3.4, 2.6), (74, 24, 3, 2.4), (90, 66, 2.6, 2), (124, 70, 2.4, 2)], rock_lines=[],
+    roads=[(_bent([(96, 121), (94, 98), (82, 80), (84, 58), (84, 40), (70, 28), (44, 28), (26, 46)]), 2.0)],
+    portal=(96, 121),
+    giver=("hz_crater_naserian", (106, 104)),
+    subzones=[("The Crater Floor", 0, 0, 148, 124), ("The Soda Lake", 30, 44, 46, 30), ("The Fever Trees", 100, 72, 38, 32), ("The Long Grass", 84, 14, 54, 44), ("The Kopjes", 12, 64, 34, 44), ("Under the Wall", 18, 10, 54, 30)],
+    materials={"land": ("aspen/materials/asp_grass_dry", "aspen/materials/asp_grass_seed"), "grazed": ("aspen/materials/asp_turf_grazed", None), "salt": ("shimmering_flats/materials/sf_dust_hardpan", None), "shade": ("feralas/ground/fe_moss", "aspen/materials/asp_turf_grazed"), "marsh": ("feralas/ground/fe_marsh_grass", None), "road": ("aspen/materials/asp_dry_dirt", None),
+               "water_s": ("shimmering_flats/materials/sf_salt_glazed", None), "water_d": ("hillsbrad/materials/hb_pool_shallow", None), "rock": ("stonetalon/materials/st_granite_lichen", "stonetalon/materials/st_granite_cliff")},
+    regions={"salt": [(52, 58, 22, 13)], "grazed": [(90, 90, 14, 9), (30, 34, 12, 8), (70, 80, 9, 7), (20, 66, 7, 9)], "shade": [(116, 88, 13, 12)], "marsh": [(98, 30, 10, 7), (84, 40, 7, 5)]},
+    tint=(1.02, 1.0, 0.98), dark=0.02,
+    scatter=[("br_umbrella_acacia", H2_BR, 7, "core", 9, (100, 70, 136, 102), 1282, 7), ("acacia_tree", H2_BR, 6, "core", 7, "edge", 1283, 17), ("br_termite_mound", H2_BR, 3, "core", 7, "land", 1284, 20), ("asp_grass_tussock", H2_AS, 2, False, 16, "land", 1285, 8)],
+    props=[("sn_cairn", H2_SN, 34, 78, 3, "core"), ("asp_boulder_split", H2_AS, 24, 88, 4, "core"), ("asp_boulder", H2_AS, 36, 92, 4, "core"), ("br_baobab", H2_BR, 70, 34, 9, "core"), ("dw_canvas_tent", H2_BLD, 112, 108, 5, "core"), ("tau_cook_fire", H2_AS, 104, 110, 2, "core"), ("stv_lily_pads", STV, 110, 84, 2, False)],
+)
+# THE SKELETON COAST. Namibia: the desert goes straight down into the sea, and there's a fog on it, and the beach is all ships. THE COMB: long orange dunes running down to the water like the teeth of a comb, each one a
+# different length, with gravel between them, and what the sea's thrown up lying at the open end.
+SPECS["The Skeleton Coast"] = dict(
+    slug="skeleton_coast", W=160, H=108, region="The Falling Star", seed=1291,
+    desc="It's desert, and it's orange, and it doesn't stop until it's in the sea. There's a fog lying on the beach. There's a ship in it, the right way up, and she's four hundred yards from the water with sand in her as high as the rail.",
+    mode="canyon", shore_w=2.2,
+    lakes=[(30, 4, 46, 13, 6), (90, 2, 40, 15, -4), (142, 4, 34, 12, 8)], rivers=[], flats=[], open=[],
+    outline=[[(-6, -8), (166, -8), (166, 40), (153, 62), (150, 84), (132, 98), (104, 102), (74, 99), (46, 102), (20, 96), (8, 78), (6, 50), (-6, 36)]],
+    passes=[([(86, 106), (86, 94)], 10)],
+    rocks=[(138, 78, 5, 4), (20, 40, 3, 2.4)],
+    rock_lines=[(_bent([(26, 90), (30, 72), (28, 52), (33, 38)]), 3.0), (_bent([(52, 100), (54, 80), (60, 64)]), 3.4), (_bent([(76, 66), (74, 50), (79, 36)]), 2.8), (_bent([(106, 100), (104, 82), (100, 66), (104, 50)]), 3.4), (_bent([(124, 72), (126, 54), (122, 40)]), 3.0)],
+    roads=[], portal=(86, 105),
+    giver=("hz_skeleton_petrus", (94, 92)),
+    subzones=[("The Skeleton Coast", 0, 0, 160, 108), ("The Gravel Plain", 56, 70, 48, 34), ("The Fog Line", 34, 18, 72, 28), ("The Colony", 106, 16, 50, 30), ("The Iron That Fell", 108, 56, 44, 42), ("The Roaring Dunes", 6, 40, 48, 58)],
+    materials={"land": ("shimmering_flats/materials/sf_dust_hardpan", "stonetalon/materials/st_pumice_gravel"), "dune": ("shimmering_flats/materials/tan_dune_ripple", None), "beach": ("feralas/ground/fe_beach_sand", None), "shingle": ("feralas/ground/fe_shingle", None), "iron": ("stonetalon/materials/st_scoria", None),
+               "water_s": ("hillsbrad/materials/hb_sea_shallow", None), "water_d": ("hillsbrad/materials/hb_sea_deep", None), "rock": ("shimmering_flats/materials/tan_dust_drift", None)},
+    regions={"dune": [(28, 66, 9, 28), (56, 82, 9, 18), (76, 52, 7, 16), (104, 76, 9, 24), (124, 56, 8, 18)], "beach": [(30, 22, 46, 9), (90, 22, 44, 8), (144, 20, 30, 9)], "shingle": [(132, 28, 12, 5)], "iron": [(136, 74, 11, 9)]},
+    tint=(0.99, 1.0, 1.03), dark=0.03,
+    scatter=[("stv_driftwood", STV, 3, False, 9, (8, 20, 152, 34), 1292, 11), ("sn_dead_shrub", H2_SN, 2, False, 12, (8, 40, 148, 96), 1293, 9), ("sn_rib_bones", H2_SN, 4, "core", 4, (10, 22, 150, 40), 1294, 22)],
+    props=[("shipwreck_full", H2_CP, 62, 34, 10, "core"), ("shipwreck_hull", "assets/tiles/cursed_isle/props/", 114, 26, 7, "core"), ("stv_wreck_bow", STV, 18, 26, 6, "core"), ("stv_wreck_hull", STV, 92, 28, 6, "core"), ("ev_home_log_cabin", H2_BLD, 80, 82, 6, "core"), ("sn_cairn", H2_SN, 128, 82, 3, "core"), ("sn_cairn", H2_SN, 146, 80, 3, "core")],
+)
+# THE BLACK BEACH. Iceland, under the glaciers: black sand, basalt in columns, and three stacks out in the surf that used to be trolls. THE CLAW: a river comes down off the ice in the east and frays into five on the sand, and
+# the grass comes down between them in fingers.
+SPECS["The Black Beach"] = dict(
+    slug="black_beach", W=136, H=108, region="The Giant's Hall", seed=1301,
+    desc="The sand's black. It's really black, like the inside of a stove, and the sea comes in on it dead white. There's a green hill behind you with sheep on it, and the cliff's all in columns, as though somebody had stood it up out of pencils. There are three big rocks out in the waves, and they're leaning.",
+    mode="canyon", shore_w=2.0,
+    lakes=[(6, 30, 17, 40, 6), (10, 88, 20, 26, -10)], rivers=[(_bent([(130, 40), (108, 44), (88, 42), (62, 34), (38, 28), (20, 26)]), 3.4), (_bent([(88, 42), (70, 48), (48, 50), (22, 52)]), 3.0), (_bent([(70, 48), (58, 60), (42, 68), (24, 72)]), 2.6)],
+    flats=[(100, 44, 4, 3), (60, 34, 4, 3), (56, 50, 4, 3), (50, 64, 3, 3), (34, 51, 3, 3), (36, 29, 3, 3)], open=[],
+    outline=[[(-6, -6), (30, 5), (58, 9), (84, 7), (110, 14), (130, 30), (129, 52), (122, 74), (108, 90), (82, 98), (52, 99), (30, 114), (-6, 114)]],
+    passes=[([(82, 106), (82, 92)], 10)],
+    rocks=[(13, 34, 2.6, 2.6), (10, 44, 2.2, 2.4), (15, 60, 2.0, 2.2), (96, 26, 4, 3)], rock_lines=[(_bent([(66, 20), (78, 24), (90, 25)]), 2.2), (_bent([(92, 60), (102, 64), (110, 62)]), 2.2)],
+    roads=[(_bent([(82, 105), (80, 86), (74, 72), (62, 62)]), 2.0)], portal=(82, 105),
+    giver=("hz_blackbeach_gudrun", (92, 87)),
+    subzones=[("The Black Beach", 0, 0, 136, 108), ("The Home Field", 64, 68, 54, 32), ("The Sands", 24, 40, 42, 50), ("The Columns", 34, 6, 60, 26), ("The Meltwater", 84, 28, 46, 32)],
+    materials={"land": ("feralas/ground/fe_deep_sand", None), "grass": ("feralas/ground/fe_highland_meadow", "feralas/ground/fe_lush_grass"), "moss": ("feralas/ground/fe_moss", None), "stones": ("feralas/ground/fe_shingle", None), "road": ("aspen/materials/asp_turf_grazed", None),
+               "water_s": ("hillsbrad/materials/hb_sea_shallow", None), "water_d": ("hillsbrad/materials/hb_sea_deep", None), "rock": ("stonetalon/materials/st_basalt_cliff", None)},
+    regions={"grass": [(92, 80, 26, 15), (116, 60, 9, 13), (60, 14, 22, 6), (106, 28, 12, 9)], "moss": [(80, 58, 11, 6), (72, 40, 8, 4), (44, 40, 9, 4)], "stones": [(100, 44, 6, 4), (58, 42, 5, 3), (36, 60, 6, 4)]},
+    tint=(1.0, 1.02, 1.05), dark=0.03,
+    scatter=[("mg_lupins", H2_MG, 2, False, 14, (66, 66, 118, 98), 1302, 6), ("stv_driftwood", STV, 3, False, 7, (24, 18, 54, 96), 1303, 11), ("asp_boulder_lichen", H2_AS, 3, "core", 8, "edge", 1304, 14)],
+    props=[("sg_turf_house", "assets/tiles/searing_gorge/props/", 102, 82, 7, "core"), ("sg_turf_house", "assets/tiles/searing_gorge/props/", 72, 88, 6, "core"), ("sn_cairn", H2_SN, 66, 58, 3, "core"), ("sn_rib_bones", H2_SN, 40, 80, 5, "core"), ("stv_fish_rack", STV, 86, 78, 3, "core"), ("stv_rowboat", STV, 40, 92, 4, "core")],
+)
+# THE TSINGY. Bemaraha, in Madagascar: a forest made of stone, a thousand blades of it, with real forest standing in the cracks. THE GRAIN: the rock's all split the one way, on the slant, and you go along the grain until there's
+# a gap to go across it. No two blades are the same length.
+SPECS["The Tsingy"] = dict(
+    slug="tsingy", W=142, H=136, region="The Falling Star", seed=1311,
+    desc="It's rock, and it's been sharpened. It stands up in blades as tall as a church, hundreds of them, all leaning the one way, and there's sky on the top and there's forest at the bottom. Something white goes over your head from one point to the next one. It doesn't look down.",
+    mode="canyon", shore_w=1.3,
+    lakes=[(104, 34, 7, 5, 0)], rivers=[(_bent([(104, 34), (92, 44), (80, 44), (68, 52), (60, 66), (46, 74), (22, 78)]), 3.4)], flats=[(86, 45, 4, 3), (63, 60, 4, 3), (36, 77, 4, 3)], open=[],
+    outline=[[(20, 122), (8, 100), (10, 72), (20, 44), (36, 22), (62, 9), (96, 8), (122, 20), (134, 44), (133, 76), (124, 104), (104, 122), (72, 128), (42, 128)]],
+    passes=[([(72, 134), (72, 122)], 9)],
+    rocks=[(62, 100, 4, 3), (108, 60, 4, 3)],
+    rock_lines=[([(30, 112), (46, 92)], 4.0), ([(52, 118), (56, 113)], 3.4), ([(22, 96), (32, 86)], 3.2), ([(84, 118), (104, 94)], 4.2), ([(108, 108), (118, 95)], 3.2), ([(72, 98), (92, 74)], 4.4), ([(98, 82), (118, 60)], 3.8), ([(50, 90), (66, 70)], 3.4),
+                ([(76, 66), (90, 56)], 3.2), ([(24, 62), (42, 40)], 4.2), ([(44, 62), (56, 46)], 3.4), ([(54, 32), (66, 20)], 3.4), ([(72, 34), (88, 18)], 4.0), ([(110, 48), (122, 36)], 3.2), ([(94, 24), (104, 16)], 2.8)],
+    roads=[], portal=(72, 133),
+    giver=("hz_tsingy_hery", (80, 124)),
+    subzones=[("The Tsingy", 0, 0, 142, 136), ("The Foot of the Blades", 40, 104, 60, 30), ("The Lower Cracks", 10, 78, 46, 38), ("The Hanging Forest", 60, 54, 62, 50), ("The Blue Hole", 88, 18, 40, 32), ("The High Points", 18, 12, 66, 48)],
+    materials={"land": ("aspen/materials/asp_grey_gravel", "stranglethorn/materials/stv_jungle_b"), "forest": ("feralas/ground/fe_fern_floor", "stranglethorn/materials/stv_jungle_b"), "roots": ("stranglethorn/materials/stv_root", None), "red": ("aspen/materials/asp_red_dust", None),
+               "water_s": ("feralas/ground/fe_river_shallow", None), "water_d": ("stranglethorn/materials/stv_sea_d", None), "rock": ("feralas/ground/fe_sea_cliff", None)},
+    regions={"forest": [(90, 88, 15, 8), (62, 82, 9, 8), (38, 100, 8, 9), (34, 52, 8, 8), (100, 70, 8, 6)], "roots": [(80, 88, 6, 5), (44, 70, 7, 5)], "red": [(72, 118, 16, 7), (62, 40, 9, 6), (122, 82, 6, 10)]},
+    tint=(1.0, 1.01, 1.02), dark=0.05,
+    scatter=[("stv_tree_buttress", STV, 7, "core", 10, "edge", 1312, 13), ("stv_fern_clump", STV, 2, False, 16, "edge", 1313, 7), ("stv_screw_pine", STV, 5, "core", 9, "edge", 1314, 13), ("stv_root_tangle", STV, 3, False, 8, "edge", 1315, 14)],
+    props=[("br_baobab", H2_BR, 64, 116, 10, "core"), ("br_baobab", H2_BR, 124, 84, 10, "core"), ("br_baobab", H2_BR, 62, 40, 9, "core"), ("moj_tent_small", H2_BLD, 90, 124, 5, "core"), ("stv_cookfire_orc", STV, 84, 119, 2, "core"), ("sn_rope_railing", H2_SN, 86, 42, 3, False)],
+)
+# THE FLOODED FOREST. The igapo, on the Rio Negro: for half of the year the river's thirty feet up the trees, and the fish eat the fruit off the branches. THE EDDY: a black river going round a big island in the middle, with
+# the drowned forest standing in the slack water on the outside of the bend.
+SPECS["The Flooded Forest"] = dict(
+    slug="flooded_forest", W=156, H=128, region="The Slack Tide", seed=1321,
+    desc="The forest's standing in the river. The water's black, and it's perfectly still, so there's a second forest hanging upside down underneath the first one. You can't find the line where they join. Something breathes out, quite close, and it's pink.",
+    mode="canyon", shore_w=4.6,
+    lakes=[(26, 60, 20, 26, 12), (74, 22, 38, 13, -6), (126, 46, 19, 25, -14), (118, 92, 22, 14, 18), (56, 100, 30, 12, 8)],
+    rivers=[(_bent([(4, 62), (20, 62), (32, 40), (60, 24), (90, 22), (118, 38), (124, 60), (118, 88), (92, 98), (60, 100), (36, 86), (24, 66)]), 6.0)],
+    flats=[(74, 20, 6, 14), (124, 68, 22, 5), (90, 98, 6, 12), (40, 88, 12, 5), (30, 44, 12, 5), (14, 76, 6, 6), (140, 30, 6, 5)], open=[],
+    outline=[[(-4, 74), (10, 92), (24, 110), (54, 118), (92, 120), (126, 114), (146, 94), (149, 62), (142, 30), (122, 10), (86, 6), (48, 8), (20, 20), (6, 40), (-4, 52)]],
+    passes=[([(92, 126), (92, 114)], 10)],
+    rocks=[], rock_lines=[(_bent([(66, 54), (78, 48), (90, 50)]), 2.4), (_bent([(70, 76), (82, 78), (92, 72)]), 2.4)],
+    roads=[], portal=(92, 125),
+    giver=("hz_flooded_iracema", (102, 114)),
+    subzones=[("The Flooded Forest", 0, 0, 156, 128), ("The Landing", 72, 96, 48, 30), ("The Island", 50, 40, 56, 46), ("The Drowned Trees", 104, 70, 44, 42), ("The Black Water", 10, 16, 54, 44), ("The Fruiting Branches", 92, 8, 54, 38)],
+    materials={"land": ("feralas/ground/fe_loam_roots", "feralas/ground/fe_fern_floor"), "green": ("stranglethorn/materials/stv_fern", "feralas/ground/fe_fern_floor"), "roots": ("stranglethorn/materials/stv_root", None), "bar": ("feralas/ground/fe_beach_sand", None),
+               "water_s": ("feralas/ground/fe_reed_water", None), "water_d": ("hillsbrad/materials/hb_sea_deep", None), "rock": ("stranglethorn/materials/stv_root", None)},
+    regions={"green": [(78, 64, 15, 12), (28, 98, 10, 7), (140, 62, 6, 14), (60, 14, 14, 5)], "roots": [(108, 104, 10, 6), (20, 34, 8, 8), (136, 36, 7, 8)], "bar": [(76, 38, 9, 3), (98, 84, 7, 3), (92, 110, 9, 4)]},
+    tint=(1.0, 1.02, 0.99), dark=0.05,
+    scatter=[("stv_mangrove", STV, 6, "core", 16, "shore", 1322, 9), ("stv_tree_buttress", STV, 8, "core", 9, "edge", 1323, 15), ("stv_lily_pads", STV, 2, False, 14, "shore", 1324, 8), ("stv_tree_vined", STV, 8, "core", 7, (54, 42, 104, 84), 1325, 10)],
+    props=[("ev_home_stilts", H2_BLD, 80, 113, 7, "core"), ("gs_hut_round", H2_BLD, 110, 111, 6, "core"), ("outrigger_canoe", H2_CO, 86, 106, 4, "core"), ("stv_fish_rack", STV, 98, 108, 3, "core"), ("stv_tree_dead_giant", STV, 130, 78, 9, "core"), ("stv_fig_hollow", STV, 78, 60, 9, "core"), ("stv_bleached_log", STV, 58, 74, 3, "core")],
+)
+
+
 PORTALS = {n: s["portal"] for n, s in SPECS.items()}
 
 #: hidden zones whose door is not a room in a wall but stands on a secret island

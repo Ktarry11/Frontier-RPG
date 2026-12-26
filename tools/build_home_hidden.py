@@ -24,6 +24,15 @@ HIDDEN = {"The Far Bank": ("The Old Herd", "tools.handbuilt_home_old_herd", "The
           "The Shady Rest": ("The Drowned Road", "tools.handbuilt_home_dustwallow_road", "There's a flagstone, and it's black, and it's still hot. You can smell woodsmoke, and somebody's supper."),
           "The Old Bed": ("The Headwaters", "tools.handbuilt_home_headwaters", "The ground's all round stones back here, and they're bone dry, and they go off downhill in a line."),
           "Low Water": ("The Standing Sea", "tools.handbuilt_home_standing_sea", "There's a wet footprint, and it's going down, and there's another one in front of it."),
+          "The Turlough": ("The Undelivered", "tools.handbuilt_home_undelivered", "It's bare grey stone back here, and it's been washed. There's a small blue flower in the crack, and it's never seen a sorting office."),
+          "The Garden Under the Roof": ("The Dark Quarter", "tools.handbuilt_home_dark_quarter", "There's a rope, and it goes down. There's a warm wind coming up, and you can smell leaves."),
+          "The Wet Season": ("The Slack Tide", "tools.handbuilt_home_slack_tide", "There's white sand on the ground here, as fine as flour. Somebody's left their shoes."),
+          "The Black Beach": ("The Giant's Hall", "tools.handbuilt_home_mantelpiece", "There's a draft down here at the level of your knees, and it's salt. There's a pinch of black sand on the boards."),
+          "The Sixteen Lakes": ("The Quiet Kingdom", "tools.handbuilt_home_quiet_kingdom", "You can hear water, and there isn't any. There's one yellow leaf lying here, and it's wet."),
+          "The Crater Floor": ("The Open Cage", "tools.handbuilt_home_open_cage", "It smells of warm grass and cattle in here. The ground goes down, and it goes on going down."),
+          "The Skeleton Coast": ("The Falling Star", "tools.handbuilt_home_falling_star", "There's fog coming out of this, and it's cold, and there's orange sand in the bottom of it."),
+          "The Tsingy": ("The Skeleton Coast", None, "The rock's got an edge to it here. There's a bit of blue rope tied around the first one."),
+          "The Flooded Forest": ("The Wet Season", None, "There's black water in the sand, and there's a leaf floating on it that's as big as a door."),
           # the two that are behind one of those: the parent's a hidden map itself (tools/handbuilt_skull_zones.py)
           "The Tickle": ("Noon", None, "There's a cold wind coming out of this, and there's snow in it, and it smells of frying bread."),
           "The Batad Terraces": ("Low Water", None, "Somebody's cut a step here. It's green on the top, and there's another one above it.")}
