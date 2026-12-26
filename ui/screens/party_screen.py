@@ -183,7 +183,7 @@ class PartyScreen(BaseScreen):
         self.message = None
         self.message_timer = 0.0
 
-        # Asher Coleman's dismiss-refusal line (see the "dismiss" action
+        # Asher's dismiss-refusal line (see the "dismiss" action
         # handler below) - separate from self.message since it's a longer
         # in-character quote needing its own wrapped, warmer-toned render,
         # not the short green status-toast self.message is built for.
@@ -326,7 +326,7 @@ class PartyScreen(BaseScreen):
         snapshotted and they can be re-hired in their home town at the exact
         level and gear they left with.
 
-        Asher Coleman is the one exception (Kyle, 2026-09-09: "we can't
+        Asher is the one exception (Kyle, 2026-09-09: "we can't
         remove him from the party" / "if we try to remove him, he won't
         let us? 'slightly' pushy - but not too much"): this method simply
         refuses to act on him, same enforcement pattern as his locked gear/

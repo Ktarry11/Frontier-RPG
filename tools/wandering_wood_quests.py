@@ -58,7 +58,7 @@ QUESTS = [
       "The back's all right? I've been sick with worry about the back!\n\nI didn't drop that. I threw it. I'd blown it every morning for a month, and I'd got up on the box, and I'd got everybody holding on to the rails with their eyes shut. And nothing happened, and they'd all look at me.\n\nI'm glad to have it, though. It might only want asking again.",
       T, turn_in_npc_id=ANSEL, nxt="wwd_under_the_wheels", grant_items=carry("wwdq_whistle", "Walkmaster's Whistle", "It's got teeth-marks in it. There are a good many of them.")),
     Q("wwd_under_the_wheels", "Under the Wheels", ANSEL, "Walkmaster's", 10, 12,
-      "We've got to be ready. If he gives the nod then we've got about as long as it takes to say it, and then the floor's going up. So the wheels have got to be clear. There's boars asleep under the whole of the east side. They follow us about for the acorns. They've never had a chance to get this fat before, because they've always had to jog. And there are twigs all over the Stalk. "
+      "We've got to be ready. If he gives the nod then we've got about as long as it takes to say it, and then the floor's going up. So the wheels have got to be clear. There's boars asleep under the whole of the east side. They follow us about for the acorns. They've never had a chance to get this fat before, because they've always had to jog. And there are twigs all over the South Road. "
       "Those are the little ones. They think that they've been left behind, poor things, and they'll scratch the eyes out of anybody who comes past. I need the lot of them shifted.",
       [kill("Acorn-Fed Boar", 6, zone=T), kill("Twig That Got Left Behind", 4, zone=T)],
       "If you hear me shout 'Hold on!', then you grab something that's nailed down.",
@@ -94,7 +94,7 @@ QUESTS = [
       "It's quieter now. I took the lamp up to the top of the rise, and I could see it quite plainly. It isn't a star. It's a kitchen window.\n\nAnd there's a tree, and he's all red. He's sat down in the snow with his back to us, and he's got the whole house in his lap.\n\nHe heard me. He pulled it in a bit closer.",
       U, nxt="wwd_hallow_and_sons"),
     Q("wwd_hallow_and_sons", "Hallow and Sons", MEG, "Saw-Stopper's", 13, 16,
-      "There's something else. I didn't want to say it until you'd had something hot. Can you hear it, over there on the Thumb? It goes 'back', and it goes 'forth'. That's a sawpit. They're called Hallow and Sons, and they've been after our wood for as long as anybody can remember, and they never could, because it wouldn't stand still. "
+      "There's something else. I didn't want to say it until you'd had something hot. Can you hear it, over there on the Side Valley? It goes 'back', and it goes 'forth'. That's a sawpit. They're called Hallow and Sons, and they've been after our wood for as long as anybody can remember, and they never could, because it wouldn't stand still. "
       "They know that it's stopped. They've got axemen, and they've got sawyers, and they've built a road to take it away on. If he won't get up, then there won't be anything for him to go back to. I want their blades.",
       [kill("Hallow Axeman", 6, zone=U), fetch("wwdq_blade", 4)],
       "You mind your fingers. They're not nice men, but they do keep a good edge.",
@@ -154,7 +154,7 @@ QUESTS = [
     Q("wwd_catch_his_round", "Catching His Round", EUSTACE, "Runner's", 10, 13,
       "I'll tell you how it works. I get here, and it's gone. I follow the holes. I get to about here, and I'm out of breath, and I haven't got any, I haven't had any in years, and I throw the sack at the last cart and I shout 'Post!' I've never had to go up to a door before. I went up to all of them, and I knocked, and people gave me tea. "
       "I've got one left, and it's been in the bottom of the bag for two years. It's for a Mr. P. Hallow, Junior, and it only says 'Near the Wood'. Well, he'll be near it now. I've got a bad leg from all the tea. Would you do me this one?",
-      [deliver("wwdq_letter", "Take the old letter to Mr. Percival Hallow, Junior, at the Thumb in the Winter Ground")],
+      [deliver("wwdq_letter", "Take the old letter to Mr. Percival Hallow, Junior, at the Side Valley in the Winter Ground")],
       "You've got to shout 'Post!' It isn't delivered if you don't.",
       "It's for me? It's my own handwriting.\n\nI wrote to a tree. I was nineteen. I'd seen it go by, from the window of Father's office, the whole wood of it, with the lamps lit, and people waving. I wrote and I asked if there was any room. I never heard, and I thought, 'Well, that's what comes of being silly.'\n\nIt never got there. It wasn't that they'd said no. You'll have to excuse me. I think that I need to go and stand outside.",
       T, turn_in_npc_id=PERCIVAL, nxt="wwd_very_neat_writing", grant_items=carry("wwdq_letter", "Letter, Two Years Late", "It says 'Not Known at This Address' on it. It says it eleven times, in eleven different places.")),
@@ -188,7 +188,7 @@ QUESTS = [
       "There's not a peep. They've all got their heads down on their arms. I've not got the heart to wake them up.\n\nI've been thinking about what I'll do for geography. I'm going to do 'here'. I'm going to ask them to draw me what's out of the window, and when they've all drawn it, I'll say, 'Now what's behind it?'\n\nWe've never been anywhere for long enough to find out.",
       T),
     Q("wwd_what_was_dropped", "What Was Dropped", ROSALIND, "Picker-Up's", 10, 12,
-      "It's hats, mostly. You lean out, and you wave, and off it goes. I've got a cart for them. It's all labelled. When we stopped, I put the cart down over by the West Lobe, and I went to have a sit. I went back for it on the Thursday, and there was a heap of leaves on it, and the heap had legs. There are spiders in there now, and they've got into the hats. They're wearing them, for all I know. "
+      "It's hats, mostly. You lean out, and you wave, and off it goes. I've got a cart for them. It's all labelled. When we stopped, I put the cart down over by the West Grove, and I went to have a sit. I went back for it on the Thursday, and there was a heap of leaves on it, and the heap had legs. There are spiders in there now, and they've got into the hats. They're wearing them, for all I know. "
       "It's thirty years of people's best hats, and I've promised them back. I'm not afraid of a horse, and I'm not afraid of a fire. I don't do spiders.",
       [kill("Leaf-Pile Spider", 7, zone=T), fetch("wwdq_hat", 4)],
       "If it's a leaf then it'll crunch. If it doesn't crunch, then run.",
@@ -209,28 +209,28 @@ QUESTS = [
       "It's for Nan's clock? She'd be the only person in the world who'd remember that at a time like this. Or Tibby would.\n\nWe've got no need for it here. The ground doesn't go anywhere. I put my cup down on it, and I still look back at it, to see if it's stopped where I left it.\n\nI'll keep it for her. She'll need it for the trip home. There, I've said 'the trip home'. I hadn't said it before.",
       T, turn_in_npc_id=MEG, grant_items=carry("wwdq_strap", "Strap for a Clock", "It's got a brass buckle on it, and it's lined with felt, so that it won't scratch the wood. It must've taken her a week.")),
     Q("wwd_something_wonderful", "Something Wonderful", HESTER, "Sapwife's", 10, 12,
-      "There's an old one who fell over. It'd be four hundred years ago. He's lying out at the end of the West Lobe, and they walk round him, every time, and they go a bit slowly when they do. I go and sit with him. I've had my ear against him for years, and there was never anything to hear. There's something now, and it's munching. It's got a hundred weevils in there with it. "
+      "There's an old one who fell over. It'd be four hundred years ago. He's lying out at the end of the West Grove, and they walk round him, every time, and they go a bit slowly when they do. I go and sit with him. I've had my ear against him for years, and there was never anything to hear. There's something now, and it's munching. It's got a hundred weevils in there with it. "
       "I don't like to grudge anything its dinner. But if he goes, then they'll have nothing to slow down for. There's an Old Weevil who's been at it for longer than any of them. If you stopped him then the rest would lose interest.",
       [boss("Old Weevil, Who's Nearly Through", L), kill("Weevil, Eating", 5, zone=L)],
       "It's a good big door. You'll not need to duck. He was a big tree.",
       "I can't hear a thing, and that's the best sound in the world.\n\nHe'd got to within a yard of the end? All of that way, in the dark? What did he think there was?\n\nI went round there, to the end that he was going for. I moved the ivy. It's just the sky, and the lake, and all of our lights coming on. I'd say that he'd have been quite pleased.",
       T),
     Q("wwd_white_crosses", "White Crosses", GILES, "Woodward's", 11, 13,
-      "I'm the woodward. It's an old job. You walk round, and you look at each one, and you say good morning. Last week they started to have crosses on, in whitewash. They come over the lake at night, in little boats, and they go along the High Lobes and they put a cross on every tree that's straight. I washed them all off. I was up until four. They were back on by breakfast. "
+      "I'm the woodward. It's an old job. You walk round, and you look at each one, and you say good morning. Last week they started to have crosses on, in whitewash. They come over the lake at night, in little boats, and they go along the High Groves and they put a cross on every tree that's straight. I washed them all off. I was up until four. They were back on by breakfast. "
       "They're called markers. They work for a timber firm. They aren't very big, but there's a good few of them, and they've got hatchets. I want them off my trees, and I'd like the paint.",
       [kill("Hallow Tree-Marker", 7, zone=T), fetch("wwdq_paint", 4)],
       "They'll try and put one on you. Don't stand up too straight.",
       "That's a lot of paint. I know just what to do with that.\n\nI was up all night again, but I didn't mind it. I've put a cross on everything. I've done the inn, and I've done the pig. I've done forty rocks, and a duck, and I've done the end of the lake. If they come back for what's got a cross on it, then they'll have to take the lot.\n\nI did one on my own front door. It looks quite smart.",
       T, nxt="wwd_second_coat"),
     Q("wwd_second_coat", "Second Coat", GILES, "Whitewasher's", 12, 13,
-      "They've sent the big fellow. He's called Whitewash Pete, and he's got a brush that you'd paint a barn with. He's not fooled. He came by at dawn, and he looked at the pig, and he laughed. He's going along the High Lobes with a few of the markers to carry for him, and he's doing them all over again, and he's doing it properly. It's two coats, and it's got glue in it. "
+      "They've sent the big fellow. He's called Whitewash Pete, and he's got a brush that you'd paint a barn with. He's not fooled. He came by at dawn, and he looked at the pig, and he laughed. He's going along the High Groves with a few of the markers to carry for him, and he's doing them all over again, and he's doing it properly. It's two coats, and it's got glue in it. "
       "If that dries then I'll never get it off. I went and I stood in front of the big maple with my arms out. He painted round me.",
       [kill("Whitewash Pete", 1, zone=T), kill("Hallow Tree-Marker", 3, zone=T)],
       "He's quick for his size. You watch the bucket. He throws it.",
       "It's still wet! I got it off with my sleeves.\n\nThat's the outline of me, on that maple. I couldn't bring myself to do that bit. You can see where my arms go, and my hat.\n\nI came by this morning to say hello to it, and it'd moved. It wasn't much. One of the branches had come down, about so far, and it's round the shoulders.",
       T),
     Q("wwd_late", "We're Late", SISSY, "Antler-Follower's", 12, 13,
-      "There's a stag who comes with us. He's got leaves on his antlers, and he's older than the inn. He goes up and down the line at night, to see that we're all keeping up. I've always felt better for knowing that there were two of us. It's sent him wrong, the stopping. He thinks that it's our fault. He's got all of the lost twigs going along behind him. He's up at the Tip, and he puts his head down, and he drives people into the water. "
+      "There's a stag who comes with us. He's got leaves on his antlers, and he's older than the inn. He goes up and down the line at night, to see that we're all keeping up. I've always felt better for knowing that there were two of us. It's sent him wrong, the stopping. He thinks that it's our fault. He's got all of the lost twigs going along behind him. He's up at the Front of the Wood, and he puts his head down, and he drives people into the water. "
       "He put the whole of the choir in the lake. He's only trying to get us going. But he's as big as a cart, and he'll drown somebody.",
       [kill("The Stag With a Town on His Mind", 1, zone=T), kill("Twig That Got Left Behind", 4, zone=T)],
       "I've always said good night to him. I'd like you to say it for me.",
@@ -261,13 +261,13 @@ QUESTS = [
       U),
     Q("wwd_crosscut", "Measure Twice", PERCIVAL, "Hallow's", 15, 16,
       "Father isn't here. He doesn't care for the cold. He's sent Crosscut Bill. He's our foreman, and he's cut down more trees than there are, if you see what I mean. He doesn't believe in paper. I showed him the contract, and he ate it. He says that he's got forty men and a deadline, and he's going over that lake on Friday with a two-man saw, and he does both ends himself. "
-      "I can't sack him. I've had a go at it. I went in there, and I said, 'You're dismissed,' and he patted me on the head. He'll be down on the Thumb with his axemen. I'd be very much obliged if you could dismiss him.",
+      "I can't sack him. I've had a go at it. I went in there, and I said, 'You're dismissed,' and he patted me on the head. He'll be down on the Side Valley with his axemen. I'd be very much obliged if you could dismiss him.",
       [kill("Foreman Crosscut Bill", 1, zone=U), kill("Hallow Axeman", 4, zone=U)],
       "You ought to know that he's paid by the foot. He'll look at you, and he'll do the sum.",
       "They've all gone home! They looked at Bill, and they looked at me, and I said, 'You're all paid until Christmas.' I haven't the faintest idea if that's true. They gave me three cheers.\n\nFather'll be furious. I found that I'd thought of that, and I was still standing up.\n\nI've kept one saw. I'm going to make a bed. It'll need to be quite a narrow one. I'm told that it swings.",
       U),
     Q("wwd_big_drift", "Over the Top of the Door", MEG, "Snow-Clearer's", 15, 16,
-      "You know how the drifts get up and wander about? There's one that they all stand back for. I saw it on the first night. I took it for a hill. It comes down off the Fingers when the wind's in the north, and it lies down on something, and in the morning there's only a smooth place. We had ten tents. We've got nine. It's all right, he was out looking at the stars. "
+      "You know how the drifts get up and wander about? There's one that they all stand back for. I saw it on the first night. I took it for a hill. It comes down off the Upper Vale when the wind's in the north, and it lies down on something, and in the morning there's only a smooth place. We had ten tents. We've got nine. It's all right, he was out looking at the stars. "
       "It's working its way along to Nan's. He's got his back to it, and he won't see it coming. I'm not having the Big Drift lie down on that house.",
       [kill("The Big Drift", 1, zone=U), kill("Snowdrift With Eyes", 4, zone=U)],
       "Tie a rope to yourself. Tie it to something that isn't also snow.",
@@ -276,7 +276,7 @@ QUESTS = [
     Q("wwd_the_list", "The List of Trees", "item:wwdq_list", "Price-Taker's", 13, 16,
       "It's a list of trees. It goes on for pages and pages, and it's in beautiful writing. There's an ash, and there's a maple, and there's a price next to each of them. It gets to the end, and there's a big one there, and it says 'Red, and very old, and there's a house in it'. There was a price next to that. It's been crossed out, hard enough to go through the paper, and it says 'Sorry' over the top. "
       "There's a man in Tanglefoot whose job is to say good morning to every one of them. He'd want to see their names, even if it's only this.",
-      [deliver("wwdq_list", "Take the list of trees to Woodward Giles Coppice, on the High Lobes of the Wandering Wood")],
+      [deliver("wwdq_list", "Take the list of trees to Woodward Giles Coppice, on the High Groves of the Wandering Wood")],
       "You fold it up small. It's quite heavy, for a piece of paper.",
       "They've got them all down. He's got a price on that ash? She's the best tree to climb in the wood. My dad proposed to my mum up her.\n\nI've been meaning to do one of these for years. I've got them all in my head, and I'm not going to be here for as long as they are. I'm going to use the back of it.\n\nI'll leave the prices off. What does that say at the bottom, 'Sorry'? I'd like to know who's sorry. You'd better tell him that he's down as well. I'll put him between the birches.",
       U, turn_in_npc_id=GILES),

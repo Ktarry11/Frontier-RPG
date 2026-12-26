@@ -12,9 +12,8 @@ Kyle's answers (6 Dec 2026):
   - **The Horn scout:** Starleaf Arrows and Bolts, Arcanite Shot, greater beast lures, Ember-Glazed Ribs and
     Starfall Wine (hunting and trail goods). Nothing for stealth, because the game has no stealth.
 - **A spot for Asher** (Kyle, 6 Dec 2026: "save a spot for Asher at the foot of the bluffs"). A place at the siege
-  camp is kept clear and reserved for Asher Coleman: a named NPC position (`ft_asher`) with nobody in it yet, and kept
-  free of props. Nothing is written for him in Act 7. His profile's guardrails apply to whatever goes there later
-  (`Asher_Coleman_Character_Profile.docx`, `ashers_rise_raid_compendium.md`).
+  camp is kept clear and reserved for Asher: a named NPC position (`ft_asher`) with nobody in it yet, and kept
+  free of props. Nothing is written for him in Act 7.
 - **Thunderhorn Water Well:** we got there too late.
 - **The rises** loom over the top of the map, but they are the raid's (Kyle: "The rises are part of the raid though.
   Keep it in mind"). The map shows them and never lets you climb them.

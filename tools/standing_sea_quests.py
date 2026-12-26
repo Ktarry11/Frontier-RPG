@@ -4,7 +4,7 @@ from tools.dustwallow_quests import ask, stand, steps
 from tools.levelling_zone import Q
 from tools.shattered_reaches_quests import boss, carry, deliver, gather
 
-T, U, B, D, X = "under_the_wave", "standing_sea", "big_one", "big_drum", "squeezebox"
+T, U, B, D, X = "under_the_wave", "standing_sea", "big_one", "thunder_hole", "breathing_cave"
 (DORRIT, NIBS, ANGUS, ELSPETH, BARNABY, TIKK, HORTENSE, WILMA, ALFIE, IGNATZ, MAREN) = ("wav_innkeeper", "wav_shop", "wav_smith", "wav_fiddle", "wav_squeeze", "wav_tikk", "wav_mayor", "wav_cook", "wav_window", "wav_clock", "wav_priest")
 NESSA, ODO, CECILY, KIT, ISLA = "wav_gate", "wav_pier", "wav_lens", "wav_diver", "wav_bride"
 BRITTA, OAKUM, AMARA, KALEO, MORAG = "wav_salvor", "wav_carpenter", "wav_doctor", "wav_surfer", "wav_angler"
@@ -23,7 +23,7 @@ CALLED = {"Crab in Three-Four Time": "crabs", "Gull Who Can't Stand the Tune": "
           "The Undertow": "Undertow", "The Big One, Listening": "Big One", "Crab on the Off-Beat": "crabs", "Boom That Came Back": "booms", "Old Thump, Who Keeps Time": "Old Thump", "Jelly With a Wheeze": "jellies", "Small Flat Note": "notes", "The Eel With a Tune in Him": "eel"}
 
 FIGHTS = {
-    "wav_the_end": dict(zone="Under the Wave", at=[110, 78], radius=5, level=37, waves=[["Hush-Boy Wrecker", "Hush-Boy Wrecker", "Hush-Boy Wrecker"], ["Gull Who Can't Stand the Tune", "Gull Who Can't Stand the Tune", "Hush-Boy Wrecker"], ["Hush-Boy Wrecker", "Hush-Boy Wrecker", "Tide-Hound Off the Lead", "Tide-Hound Off the Lead"]], where="the High Bout, right underneath it",
+    "wav_the_end": dict(zone="Under the Wave", at=[110, 78], radius=5, level=37, waves=[["Hush-Boy Wrecker", "Hush-Boy Wrecker", "Hush-Boy Wrecker"], ["Gull Who Can't Stand the Tune", "Gull Who Can't Stand the Tune", "Hush-Boy Wrecker"], ["Hush-Boy Wrecker", "Hush-Boy Wrecker", "Tide-Hound Off the Lead", "Tide-Hound Off the Lead"]], where="the High Green, right underneath it",
                         intro="She's walked up here by herself, and she's put her chin down on the fiddle. The whole of Friday's standing behind her, and they're holding hands. There are men coming up the beach with wax in their ears, and they're running.", between=["She's gone round it for the last time. You can hear where it usually turns back. It doesn't turn back.", "It's a bit that you've never heard, and nobody else has, either. It goes up, and it goes on going up, and the whole sea's leaning down to hear it."],
                         won="It's only one note. It's quite a small one, and she holds it, and she holds it, and she takes her bow away.\n\nThe whole beach holds its breath. Then all that water lets go of its own breath. It comes down like somebody sitting on the end of your bed. It goes round your ankles, and it's warm, and it goes back out, and it's a flat sea with the sun on it."),
 }
@@ -66,10 +66,10 @@ QUESTS = [
       "Oh, that's lovely. I could hear the back row.\n\nCome here, and don't look up. Look at my feet. There's a drip.\n\nThere's never been a drip. It landed right there on the Tuesday, and there was another one on the Wednesday. I've kept my foot on it. Would you ask Ignatz to go and measure it? Don't let the Mayor hear you.",
       T, nxt="wav_an_inch"),
     Q("wav_an_inch", "About an Inch", IGNATZ, "Inch-Taker's", 34, 37,
-      "There's a drip? No, no, that's quite impossible. I've been measuring that wave since I was forty, and it's never moved by the width of a hair. I've got brass pins. I put them in the ground, all along the High Bout, exactly under the front edge of it, and I go up every spring, and I look at the pins, and then I eat a sandwich. "
+      "There's a drip? No, no, that's quite impossible. I've been measuring that wave since I was forty, and it's never moved by the width of a hair. I've got brass pins. I put them in the ground, all along the High Green, exactly under the front edge of it, and I go up every spring, and I look at the pins, and then I eat a sandwich. "
       "I'm not going up there now. My hands have gone all funny. You go up, and you stand on each of the pins, and you look straight up, and you come and tell me what you see. I'm hoping that you'll tell me that you see the edge.",
       [steps([(92, 68, "You're standing on a brass pin. You look up, and you're looking at the sky, and there's a green edge to it, and it's right over your head."), (110, 72, "You look up. There isn't any sky. There's a fish, and it's about forty feet up, and it's looking down at the pin."), (126, 68, "The edge has gone past you. You have to turn round to find it. A drop of water lands on your nose, and it's cold."), (138, 80, "There's a chair here, and a crust. This is where he has his sandwich. It's in the shade, and the grass under it's still yellow from the sun.")],
-             "Stand on each of Ignatz's brass pins at the High Bout, going from the west to the east", T, wrong="He said that they've got to be done in order, or it isn't science. Go back to the one in the west.")],
+             "Stand on each of Ignatz's brass pins at the High Green, going from the west to the east", T, wrong="He said that they've got to be done in order, or it isn't science. Go back to the one in the west.")],
       "Take my hat. It won't help at all, but I'd feel better.",
       "The chair was in the shade?\n\nI chose that spot for the sun. That's not an inch, then. That's more like four feet.\n\nIt's leaning in. It's been as still as a church for sixty years, and it's leaning in. You mustn't tell anybody! No, that's wrong, you must tell somebody. Tell Barnaby, he plays the squeezebox. He'll know if it's something that we've done.",
       T, nxt="wav_the_bit_you_leave_out"),
@@ -124,9 +124,9 @@ QUESTS = [
       T),
     # ================================================================ the choice
     Q("wav_play_the_end", "Eleven Bars", ELSPETH, "Last Turn", 37, 39,
-      "I want to finish it. I wrote it to be finished. I don't know what it'll do. I think that it'll do what anybody does, it'll have a bit of a sigh, and it'll find its hat. But it's a very big hat. I've told them all, and I said that anybody who wants to go up to the Button should go. They've all come and stood behind me, the daft things. They're holding hands. "
+      "I want to finish it. I wrote it to be finished. I don't know what it'll do. I think that it'll do what anybody does, it'll have a bit of a sigh, and it'll find its hat. But it's a very big hat. I've told them all, and I said that anybody who wants to go up to the Landing should go. They've all come and stood behind me, the daft things. They're holding hands. "
       "Those Hush Boys know that something's up. They've seen us all on the beach, and they'll come running, and I can't stop halfway through. If I stop there then it really will come down. So I'll do the eleven bars, and you do the rest.",
-      [stand("wav_the_end", "Stand by Elspeth at the High Bout while she plays the end of the tune")],
+      [stand("wav_the_end", "Stand by Elspeth at the High Green while she plays the end of the tune")],
       "It's this or Barnaby's way, and there's no taking it back. Once it's heard the end, then it's heard it.",
       "Listen to that!\n\nNo, have a proper listen. There isn't anything. I've not heard nothing since I was nineteen! There's a bird. There's somebody's shutters.\n\nIt went right round my feet, before it left. It was as warm as a bath. I said, 'You're very welcome.'\n\nAll of those ships are just sitting there on the sand. There's a rowboat, a little one, and there's a boy getting out of it. He's got flowers. Oh, somebody go and fetch my sister.",
       T, requires_quests=["wav_what_it_wants"], excludes_quests=["wav_give_it_a_part"], nxt="wav_late"),
@@ -155,20 +155,20 @@ QUESTS = [
     Q("wav_cover_for_me", "Cover for Me", TIKK, "Relief Drummer's", 34, 37,
       "Hey, you've got hands! How are you with a spoon? I've got the spoons, and I've got the big drum, and I've got a bucket, and I've got to get from the one to the other of them before it goes round again. I've not had a sit-down since Thursday. I'm going to shut my eyes for one verse. It's only the one. "
       "You do the drum, and you do the bench, and then it's the bucket, and it finishes off on the door of the boat shed, because it's got a good knock on it. If you miss one then don't look up. If you do look up, then smile.",
-      [steps([(111, 103, "You hit the drum. It's got a dent in it, just where you'd hit it. You don't look up."), (104, 110, "You go along the back of the bench with two spoons. Somebody's worn a groove in it. A woman goes past with her shopping, and she's walking in time, and she doesn't know that she is."), (92, 107, "It's a bucket. It goes 'tock'. There's a drip that lands in it, right after you, and it's on the beat."), (120, 101, "You knock on the door of the boat shed, twice, and somebody inside says 'Come in!' They must've said it every five minutes for twenty years.")],
+      [steps([(111, 103, "You hit the drum. It's got a dent in it, just where you'd hit it. You don't look up."), (104, 110, "You go along the back of the bench with two spoons. Somebody's worn a groove in it. A woman goes past with her shopping, and she's walking in time, and she doesn't know that she is."), (92, 107, "It's a bucket. It goes 'tock'. There's a drip that lands in it, right after you, and it's on the beat."), (120, 103, "You knock on the door of the boat shed, twice, and somebody inside says 'Come in!' They must've said it every five minutes for twenty years.")],
              "Play Tikk's part: the drum, the bench, the bucket and the boat shed door, in that order", T, wrong="You've come in at the wrong place. Everybody's looking at you, and so's something else. Start again on the drum!", r=2)],
       "It goes 'boom, ticka, tock, knock-knock'. You can't go wrong. I mean that you mustn't.",
       "Is it over? Is it still up there? Oh, thank goodness.\n\nI had a dream! I haven't had one of those in years. I was on a beach, and there wasn't anything over it. There was just this big empty blue. I didn't like it at all.\n\nYou rushed the bucket a bit. It didn't mind. I think that it quite likes it when there's somebody new.",
       T),
     Q("wav_green_windows", "All the Windows Are Green", ALFIE, "Window-Cleaner's", 34, 37,
       "I do all of the windows in Friday, and I do them on a Friday, and it's always Friday, so you can see how I'm fixed. It's the light, you see. It comes down through that lot, and everything goes a bit green. People think that it's dirt. I've been up a ladder all of my life, trying to get the green off. And now there's drips! They come off the front of it, and they don't soak in like a decent drip. They get up. "
-      "There was one on Mrs. Bass's kitchen window with its hands round its face, looking in. There's a lot of drips about up at the High Bout. I've only got the one cloth.",
+      "There was one on Mrs. Bass's kitchen window with its hands round its face, looking in. There's a lot of drips about up at the High Green. I've only got the one cloth.",
       [kill("Drip Off the Wave", 7, zone=T)],
       "You want to go in little circles, and don't forget the corners. It works on glass, anyhow.",
       "That's a proper job. Do you know what one of them had in it? It had a little tiny shrimp. I've put him in a jam jar. He's looking at the green, and he thinks it's great.\n\nI had a thought, when I was up there. I've never seen one of these windows clean. I wouldn't know if I had.\n\nI might leave it for a week. I'll just let them all be green. I'll see if anybody says anything.",
       T),
     Q("wav_off_the_lead", "Off the Lead", HORTENSE, "Mayoral", 35, 37,
-      "I'm the Mayor of Friday, and I'm perfectly aware that there's a drip. I've known since the Tuesday. Everybody's been so careful not to tell me, and I didn't like to spoil it. What I don't know is what to do about the dogs. They're coming in along the Low Bout in packs. They're half fish, and they've got gold collars on, so they're somebody's. I had one sit down on my foot. It weighed as much as a pony, and then it ate my hat. "
+      "I'm the Mayor of Friday, and I'm perfectly aware that there's a drip. I've known since the Tuesday. Everybody's been so careful not to tell me, and I didn't like to spoil it. What I don't know is what to do about the dogs. They're coming in along the Low Green in packs. They're half fish, and they've got gold collars on, so they're somebody's. I had one sit down on my foot. It weighed as much as a pony, and then it ate my hat. "
       "I think that they run along in front of a big sea, as they do with a coach. They've got tired of waiting. I need those hounds off the beach, and I'd like the collars, so that we can write to the owner.",
       [kill("Tide-Hound Off the Lead", 6, zone=T), fetch("wavq_collar", 4)],
       "They don't sit. I've tried it in my mayoral voice.",
@@ -182,7 +182,7 @@ QUESTS = [
       "That's the stuff. You give it a good twist, and in it goes. Do you see how they come over? They don't stop playing, they just sort of lean.\n\nI put a bowl out, every night, at the end of the pier. I know it's silly. It's been stood out there for sixty years, and nobody's ever offered it so much as a biscuit.\n\nIt was empty this morning. It'll have been a gull. The bowl had been washed.",
       T),
     Q("wav_plugs", "I Didn't Ask What They Were For", NIBS, "Fathom's", 35, 37,
-      "I've got something to say, and I'd like you not to shout. I sell earplugs. It's a fair trade! There's one tune, and it's been on for sixty years, and people get a baby off to sleep with them. So a man came in, and he bought two hundred pairs, and he paid in gold. I didn't ask. I was so pleased. I bought myself a coat. And then there were these wreckers all along the Low Bout, and they can't hear a thing you say to them. "
+      "I've got something to say, and I'd like you not to shout. I sell earplugs. It's a fair trade! There's one tune, and it's been on for sixty years, and people get a baby off to sleep with them. So a man came in, and he bought two hundred pairs, and he paid in gold. I didn't ask. I was so pleased. I bought myself a coat. And then there were these wreckers all along the Low Green, and they can't hear a thing you say to them. "
       "I've got a horrible feeling that I've gone and killed everybody. I've got the gold here, and I can't spend it. Would you get them back? You'll have to hit them. They won't hear you ask.",
       [kill("Hush-Boy Wrecker", 7, zone=T), fetch("wavq_plug", 4)],
       "They've got a little 'N' on. I was so proud of that.",
@@ -190,20 +190,20 @@ QUESTS = [
       T, nxt="wav_quiet_jack"),
     Q("wav_quiet_jack", "Quiet Jack", ODO, "Pier-Master's", 36, 37,
       "I saw who bought them. I was sat on this bollard. He's called Quiet Jack Tarry, and he's the head of the Hush Boys, and he's never raised his voice in his life. He came down here one night and he stood next to me, and he looked up at it, and he said, 'There's a hundred thousand gold in that.' He said it like you'd say that it was a nice evening. I said, 'There's four hundred people under it.' He said, 'Yes.' "
-      "He's in the Low Bout, with a few of his wreckers round him. He's waiting for it to get dark. I'm sixty-eight, and I've got a boathook. I was going to go myself.",
+      "He's in the Low Green, with a few of his wreckers round him. He's waiting for it to get dark. I'm sixty-eight, and I've got a boathook. I was going to go myself.",
       [kill("Quiet Jack Tarry", 1, zone=T), kill("Hush-Boy Wrecker", 3, zone=T)],
       "He'll talk to you very nicely. You're not to listen to him.",
       "Did he say anything, at the end? No, I don't suppose so. It isn't his way.\n\nI'll tell you what I keep on thinking about. He'd taken his plugs out. He'd come down here without them in, that night, and he stood here for a good twenty minutes. I thought, 'He's working something out.' But he was tapping his foot.\n\nYou'd think that it'd be enough, wouldn't you? You'd think that you'd only have to hear it.",
       T),
     Q("wav_old_thump", "In Four", TIKK, "Drumskin", 34, 36,
-      "There's somebody else on the drums. I'm not being funny. There's a cave over in the west of the Low Bout, and it's as round as a plate, and there's a big old crab in there who's called Old Thump. He was a good lad. He kept time for us. I'd be flagging, about four in the morning, and I'd hear him, 'boom, boom', under the floor, and I'd pick it up again. He's gone wrong. It'll be all the leaning. "
+      "There's somebody else on the drums. I'm not being funny. There's a cave over in the west of the Low Green, and the sea gets in under the floor of it and goes 'boom', and there's a big old crab in there who's called Old Thump. He was a good lad. He kept time for us. I'd be flagging, about four in the morning, and I'd hear him, 'boom, boom', under the floor, and I'd pick it up again. He's gone wrong. It'll be all the leaning. "
       "He's got faster, and he's got louder, and he's got a whole gang of crabs on the off-beat, and the band's all over the place. If he's got it going at that speed then somebody's going to drop a note.",
       [boss("Old Thump, Who Keeps Time", D), kill("Crab on the Off-Beat", 5, zone=D)],
       "Go in on the beat, and I'm being serious. He'll get you if you come in between.",
       "Can you hear that? It's lovely and slow. We're all back together. Barnaby's got his eyes shut.\n\nYou found what? You found two sticks, and they're as long as a boat, and they're lying across the floor of it? He never used those. He couldn't have picked them up.\n\nThen whose are they?\n\nI wish that you hadn't told me that. I was going to have a nap.",
       T),
     Q("wav_front_row", "The Front Row", KIT, "Diver's", 35, 37,
-      "I go under for clams, off the Low Bout. It's all nice and shallow. There's an old ray who comes in. He's gold, and he's as big as a mainsail, and he's come in every evening for as long as I've been diving. He lies down on the bottom, right by the pier, and he puts his wings flat, and he listens. He's got the best seat in the house. I've gone and lain down next to him, before now. But he's felt the big one move. "
+      "I go under for clams, off the Low Green. It's all nice and shallow. There's an old ray who comes in. He's gold, and he's as big as a mainsail, and he's come in every evening for as long as I've been diving. He lies down on the bottom, right by the pier, and he puts his wings flat, and he listens. He's got the best seat in the house. I've gone and lain down next to him, before now. But he's felt the big one move. "
       "He's trying to keep us all out from under it, I think. He's taken the bottom out of four boats, and he's got the crabs worked up. I had to swim for it. I've known him for thirty years.",
       [kill("The Ray Who Came to Listen", 1, zone=T), kill("Crab in Three-Four Time", 5, zone=T)],
       "Watch his tail. I'm sorry to ask you. I'd rather that it was quick.",
@@ -277,8 +277,8 @@ QUESTS = [
       U),
     Q("wav_his_side", "Mr. Orrin's Side", "item:wavq_seat", "Wedding Guest's", 36, 39,
       "It's a place card, and it's for a wedding. It's been folded once and it's been put away carefully, by somebody who'd been invited, and who'd put on a clean shirt, and who was going to be late. It says 'Mr. Orrin's Side' on it. There's a ring on the back where he'd stood his mug. "
-      "There's an old woman who lives by herself, on the High Bout, in the shade. It was her wedding. She'd want to know that they were on their way, and she'd want to know that they hadn't forgotten.",
-      [deliver("wavq_seat", "Take the place card to Isla Rook, at the High Bout under the wave")],
+      "There's an old woman who lives by herself, on the High Green, in the shade. It was her wedding. She'd want to know that they were on their way, and she'd want to know that they hadn't forgotten.",
+      [deliver("wavq_seat", "Take the place card to Isla Rook, at the High Green under the wave")],
       "You put it in your own top pocket. It's still a bit damp.",
       "That's my writing! I did forty of those. I did them at that table, and I got ink on the cat.\n\nI thought that nobody'd come from his side. I'd looked down the aisle, before I went to put my dress on, and there were twenty empty chairs. I was so cross with him. I thought, 'He's not told them.'\n\nThey were coming. They were all on the boat. Of course they were, he'd have gone round every one of them and knocked.\n\nI'll put this back where it goes. I kept the chairs.",
       U, turn_in_npc_id=ISLA),

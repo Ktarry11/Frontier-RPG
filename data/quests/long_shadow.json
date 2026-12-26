@@ -609,7 +609,7 @@
       "zone": "long_shadow",
       "level_min": 27,
       "level_max": 30,
-      "description": "It's a counting-stick. There's a notch on it for each of them, and there are two hundred and eleven. When my grandmother gave the herd over, she broke it down the middle, and she kept this half, and she said that we'd send it if he ever got up. I don't think that she thought we'd have to. You go out past his heels, and it's down through the gate and along the horn. You'll hear them before you see them. You won't see them. You'll be all right if you keep your hand out flat.",
+      "description": "It's a counting-stick. There's a notch on it for each of them, and there are two hundred and eleven. When my grandmother gave the herd over, she broke it down the middle, and she kept this half, and she said that we'd send it if he ever got up. I don't think that she thought we'd have to. You go out past his heels, and it's down through the gate and along the canyon. You'll hear them before you see them. You won't see them. You'll be all right if you keep your hand out flat.",
       "objectives": [
         {
           "type": "deliver",
@@ -711,7 +711,7 @@
       "zone": "old_herd",
       "level_min": 28,
       "level_max": 30,
-      "description": "I do it with a lamp. You hold it low, and they come out long, and you go along and you touch each one of them on the nose. Two hundred and eleven, every night, and it's the same two hundred and eleven. They've stopped standing still for it. They can feel him moving. I had the bulls come through camp last night, and there wasn't anything there, and there isn't any camp left on that side. If they all go at once then they'll go down the horn and straight over Brim. I need the wild ones turned back. The cows'll follow each other. You'll have to be a good deal ruder to the bulls.",
+      "description": "I do it with a lamp. You hold it low, and they come out long, and you go along and you touch each one of them on the nose. Two hundred and eleven, every night, and it's the same two hundred and eleven. They've stopped standing still for it. They can feel him moving. I had the bulls come through camp last night, and there wasn't anything there, and there isn't any camp left on that side. If they all go at once then they'll go down the canyon and straight over Brim. I need the wild ones turned back. The cows'll follow each other. You'll have to be a good deal ruder to the bulls.",
       "objectives": [
         {
           "type": "kill",
@@ -813,19 +813,19 @@
       "zone": "old_herd",
       "level_min": 28,
       "level_max": 30,
-      "description": "You believe me? You're not only being kind? It's in the Left Ear. That's what we call it, that canyon, and it's a good name for it. There's a cave at the end with a hum coming out of it. I've stood there. I've never gone in. I was afraid that I'd find out it was the wind. It'll be the bellwether. There's one in every herd, he goes in front with a bell on, and all the rest of them walk behind him and they don't have to think. If he's been stuck in there for all this time, with nothing but echoes for company, then he'll be half mad. Fetch him out for me.",
+      "description": "You believe me? You're not only being kind? It's in the West Box. That's what we call it, that canyon, because there's only the one way out. There's a cave at the end with a hum coming out of it. I've stood there. I've never gone in. I was afraid that I'd find out it was the wind. It'll be the bellwether. There's one in every herd, he goes in front with a bell on, and all the rest of them walk behind him and they don't have to think. If he's been stuck in there for all this time, with nothing but echoes for company, then he'll be half mad. Fetch him out for me.",
       "objectives": [
         {
           "type": "kill_boss",
           "target": "The Bellwether",
           "count": 1,
-          "zone": "cowbell"
+          "zone": "bell_cave"
         },
         {
           "type": "kill",
           "target": "Bit of an Echo",
           "count": 5,
-          "zone": "cowbell"
+          "zone": "bell_cave"
         }
       ],
       "accept_text": "Take some cotton for your ears. It's very loud when you're close. I've always wanted to know what it's like when you're close.",
@@ -2492,25 +2492,25 @@
       "zone": "long_shadow",
       "level_min": 25,
       "level_max": 27,
-      "description": "You've seen what he's got in his hand? It's a crook. It's a good one, and it's got a nice bit of a curl to it. My gran told me that he had two, and he threw the old one at a wolf, and he missed. I said, 'How do you know that he missed?' And she took me up to that hill in the north, and she showed me the hole. It goes in on one side, and it goes up, and it goes round. She's still in there. She's got a pack of her own now, and they've been coming down at night, and they sit on his arm, and they howl at him. I think that she wants him to throw something. You'd better go and be thrown at. I mean, you'd better go and see to her.",
+      "description": "You've seen what he's got in his hand? It's a crook. It's a good one, and it's got a nice bit of a curl to it. My gran told me that he had two, and he threw the old one at a wolf, and he missed. I said, 'How do you know that he missed?' And she took me up to that hill in the north, and she showed me the cave where he used to bring the ewes in. There's a place in the wall where he'd hung it. She's still in there. She's got a pack of her own now, and they've been coming down at night, and they sit on his arm, and they howl at him. I think that she wants him to throw something. You'd better go and be thrown at. I mean, you'd better go and see to her.",
       "objectives": [
         {
           "type": "kill_boss",
           "target": "The Wolf He Never Caught",
           "count": 1,
-          "zone": "dropped_crook"
+          "zone": "lambing_cave"
         },
         {
           "type": "kill",
           "target": "Grey Follower",
           "count": 4,
-          "zone": "dropped_crook"
+          "zone": "lambing_cave"
         },
         {
           "type": "kill",
           "target": "Runt of the Pack",
           "count": 4,
-          "zone": "dropped_crook"
+          "zone": "lambing_cave"
         }
       ],
       "accept_text": "She'll be a good age. Don't you go feeling sorry for her until after.",
@@ -2792,7 +2792,7 @@
       "zone": "old_herd",
       "level_min": 28,
       "level_max": 30,
-      "description": "I sit up here so that I can think, and I haven't had a thought all the way through since the spring. It's those harpies. They've got the whole of the left horn, and they throw rocks. They don't throw them at the herd, because there's nothing to hit. So they throw them at me. They've had my hat three times, and it's not a very good hat. I've asked them nicely, and I've got a lump. There are feathers in my soup. If you'd thin them out, then you can keep the hat.",
+      "description": "I sit up here so that I can think, and I haven't had a thought all the way through since the spring. It's those harpies. They've got the whole of the west canyon, and they throw rocks. They don't throw them at the herd, because there's nothing to hit. So they throw them at me. They've had my hat three times, and it's not a very good hat. I've asked them nicely, and I've got a lump. There are feathers in my soup. If you'd thin them out, then you can keep the hat.",
       "objectives": [
         {
           "type": "kill",
@@ -2889,7 +2889,7 @@
       "zone": "old_herd",
       "level_min": 30,
       "level_max": 31,
-      "description": "I spoke too soon. They've got an aunt. She came down off the top ledge this morning, and she picked up a rock as big as I am, and she looked at it, and she put it down again and she got a bigger one. She's called Auntie Cutbank. I've heard them say it. They say it the way that you'd say 'weather'. She's somewhere along the Left Horn, and there'll be harpies with her. I've not got a lot of hill left to sit on. I'd be grateful.",
+      "description": "I spoke too soon. They've got an aunt. She came down off the top ledge this morning, and she picked up a rock as big as I am, and she looked at it, and she put it down again and she got a bigger one. She's called Auntie Cutbank. I've heard them say it. They say it the way that you'd say 'weather'. She's somewhere along the West Canyon, and there'll be harpies with her. I've not got a lot of hill left to sit on. I'd be grateful.",
       "objectives": [
         {
           "type": "kill",
@@ -2987,7 +2987,7 @@
       "zone": "old_herd",
       "level_min": 28,
       "level_max": 30,
-      "description": "There's a gang in the Right Ear, and they've done what I couldn't. They've worked out that you can't put a rope on a shadow, but you can put a fence round one if you build it at noon, when they're small. They've got about thirty penned up in there. I know a buyer that they'll be going to. He makes ink. I was a thief for thirty years, and I slept like a baby, and now I lie there and I can hear them walking round and round. I'm going to open those gates. I'd like somebody there who can still see their feet when they look down.",
+      "description": "There's a gang in the East Box, and they've done what I couldn't. They've worked out that you can't put a rope on a shadow, but you can put a fence round one if you build it at noon, when they're small. They've got about thirty penned up in there. I know a buyer that they'll be going to. He makes ink. I was a thief for thirty years, and I slept like a baby, and now I lie there and I can hear them walking round and round. I'm going to open those gates. I'd like somebody there who can still see their feet when they look down.",
       "objectives": [
         {
           "type": "fight",
@@ -3075,7 +3075,7 @@
       "zone": "old_herd",
       "level_min": 30,
       "level_max": 31,
-      "description": "Everybody who's ever done my job has got one of these. Mine's got no brand on him, and no notch on anybody's stick. He's not one of the two hundred and eleven. He was running wild in this canyon before the Drover ever got here, and he's all bones now, and he goes through fences. The other herd-thieves tell stories about him. He's put nine of them in the ground. I'm not after him for money. He's been going for the calves. He'll be down the Blaze, about where the grass is worst. I had one go at him in my life, and I've got a bad knee, and I'm proud of it.",
+      "description": "Everybody who's ever done my job has got one of these. Mine's got no brand on him, and no notch on anybody's stick. He's not one of the two hundred and eleven. He was running wild in this canyon before the Drover ever got here, and he's all bones now, and he goes through fences. The other herd-thieves tell stories about him. He's put nine of them in the ground. I'm not after him for money. He's been going for the calves. He'll be down the Draw, about where the grass is worst. I had one go at him in my life, and I've got a bad knee, and I'm proud of it.",
       "objectives": [
         {
           "type": "kill",
@@ -3178,7 +3178,7 @@
         {
           "type": "steps",
           "zone": "old_herd",
-          "label": "Go along the canyon from the Left Horn to the Right, and put a stone on each of the four cairns",
+          "label": "Go along from the West Canyon to the East Canyon, and put a stone on each of the four cairns",
           "spots": [
             {
               "x": 74,
@@ -3199,13 +3199,13 @@
               "r": 3
             },
             {
-              "x": 170,
-              "y": 56,
+              "x": 168,
+              "y": 55,
               "text": "The last one's nearly fallen down. You build it up again, and it takes you a while. You put your stone on. You feel that you ought to say something, so you say that you're all right.",
               "r": 3
             }
           ],
-          "wrong": "You've missed one, and it's seen you go by. Start again from the Left Horn."
+          "wrong": "You've missed one, and it's seen you go by. Start again from the West Canyon."
         }
       ],
       "accept_text": "It wants to be a stone that you like the look of. They'll be able to tell.",

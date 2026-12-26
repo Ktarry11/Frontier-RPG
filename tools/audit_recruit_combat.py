@@ -599,7 +599,7 @@ def gear_gaps(recruit, character):
     two_handed = str(getattr(main, "weapon_type", "") or "").endswith("_2h") or getattr(main, "weapon_type", "") in (
         "staff", "polearm", "bow", "gun", "crossbow")
     # THREE MORE THINGS THE BUILDER SKIPS ON PURPOSE, so the audit skips them too (17 Nov 2026):
-    # - Asher Coleman's loadout is hand-authored and permanent (RecruitNPC._build_asher_kit), not a theme kit.
+    # - Asher's loadout is hand-authored and permanent (RecruitNPC._build_asher_kit), not a theme kit.
     # - A one-hander in the off hand is dual wielding, which is trained at 20 and spec-gated (can_dual_wield); a
     #   recruit met below that carries no second weapon, by design.
     # - A weapon the class cannot use at all (can_wear_weapon_type), which equip_item would refuse anyway.

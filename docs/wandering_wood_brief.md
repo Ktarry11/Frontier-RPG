@@ -12,7 +12,7 @@ ends are written.
 
 | | |
 |---|---|
-| Maps | Two open ones. The Wandering Wood, 10-13 (216x208): an oak leaf, gone gold, lying on a lake, and its veins are the roads. The Winter Ground, 13-16 (212x208): a mitten, with a star of frozen ponds knitted into the back of it |
+| Maps | Two open ones. The Wandering Wood, 10-13 (216x208): an old wood gone gold on the shore of a lake. The Winter Ground, 13-16 (212x208): a white valley with a chain of frozen ponds down the middle of it |
 | Shared sheet | `tools/wanderwood_kit.py`; maps `tools/handbuilt_home_wandering_wood.py`, `handbuilt_home_winter_ground.py`; the deeps in `handbuilt_home_wandering_wood_deeps.py` |
 | Ways in | A log gate in Eastern Tirisfal, and a snowy one in Silverpine North |
 | Town | Tanglefoot, and a camp at Halfway |

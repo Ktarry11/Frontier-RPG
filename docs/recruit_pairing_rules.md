@@ -49,4 +49,4 @@ Every batch adds to the group, not just pairs:
 
 ## Still in force
 No romance between recruits; rivals still share a party; pair effects are mood only; the voice rules; nothing on Valentina's sun conclusion or Marisol's
-brother (Kyle, 28 Nov 2026: Neil, Kesten and Mohammed are not on hold); nothing hints at the wish; don't touch Asher.
+brother (Kyle, 28 Nov 2026: Neil, Kesten and Mohammed are not on hold); nothing hints at why the Integration happened; don't touch Asher.

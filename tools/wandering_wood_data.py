@@ -63,10 +63,10 @@ HEAVY = {"The Draft Under the Door": "Slams Every Door in the House", "Ivy, Maki
 HEROIC_ONLY = ("The First Frost",)
 TABLES = {
     WOOD: {"open_zone": {"Acorn-Fed Boar": 4, "Leaf-Pile Spider": 3, "Owl, Up Too Early": 3}, "subzones": {
-        "Tanglefoot": None, "The Stalk": {"Acorn-Fed Boar": 5, "Twig That Got Left Behind": 5}, "The Tip": {"Twig That Got Left Behind": 5, "Owl, Up Too Early": 3, "The Stag With a Town on His Mind": 0}, "The High Lobes": {"Hallow Tree-Marker": 7, "Owl, Up Too Early": 3, "Whitewash Pete": 0},
-        "The East Lobe": {"Acorn-Fed Boar": 6, "Leaf-Pile Spider": 3}, "The West Lobe": {"Leaf-Pile Spider": 6, "Twig That Got Left Behind": 3}, "The Near Lobes": {"Leaf-Pile Spider": 4, "Owl, Up Too Early": 5}}},
+        "Tanglefoot": None, "The South Road": {"Acorn-Fed Boar": 5, "Twig That Got Left Behind": 5}, "The Front of the Wood": {"Twig That Got Left Behind": 5, "Owl, Up Too Early": 3, "The Stag With a Town on His Mind": 0}, "The High Groves": {"Hallow Tree-Marker": 7, "Owl, Up Too Early": 3, "Whitewash Pete": 0},
+        "The East Grove": {"Acorn-Fed Boar": 6, "Leaf-Pile Spider": 3}, "The West Grove": {"Leaf-Pile Spider": 6, "Twig That Got Left Behind": 3}, "The Near Groves": {"Leaf-Pile Spider": 4, "Owl, Up Too Early": 5}}},
     WINTER: {"open_zone": {"Thin Winter Lynx": 4, "Snowdrift With Eyes": 4}, "subzones": {
-        "The Cuff": {"Thin Winter Lynx": 5, "Snowdrift With Eyes": 4}, "Halfway": None, "The Palm": {"Heron on One Leg": 6, "Thin Winter Lynx": 3}, "The Thumb": {"Hallow Axeman": 5, "Hallow Sawyer": 4, "Foreman Crosscut Bill": 0}, "The Fingers": {"Snowdrift With Eyes": 5, "Thin Winter Lynx": 3, "The Big Drift": 0}}},
+        "The Mouth": {"Thin Winter Lynx": 5, "Snowdrift With Eyes": 4}, "Halfway": None, "The Ponds": {"Heron on One Leg": 6, "Thin Winter Lynx": 3}, "The Side Valley": {"Hallow Axeman": 5, "Hallow Sawyer": 4, "Foreman Crosscut Bill": 0}, "The Upper Vale": {"Snowdrift With Eyes": 5, "Thin Winter Lynx": 3, "The Big Drift": 0}}},
 }
 _N = {"ore_tin": 4, "ore_rough_iron": 1, "ore_silver": 1, "herb_mageroyal": 3, "herb_briarthorn": 3, "wood_ashwood": 4}
 NODES = {"wandering_wood": {"slots": 22, "active_percent": 0.45, "table": _N}, "winter_ground": {"slots": 20, "active_percent": 0.45, "table": {**_N, "ore_tin": 5}}}

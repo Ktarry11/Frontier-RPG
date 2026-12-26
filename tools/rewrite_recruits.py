@@ -23,7 +23,7 @@ forty-four CVs.
 THE SECTION KEYS ARE FIXED. ui/screens/background_screen.py draws exactly the four tabs in
 Character.BACKGROUND_SECTION_KEYS, so the variety has to live in the prose.
 
-ASHER COLEMAN IS NEVER TOUCHED. He is hand-authored and fixed by Kyle's standing instruction;
+ASHER IS NEVER TOUCHED. He is hand-authored and fixed by Kyle's standing instruction;
 this refuses to write to him even if a batch names him.
 
 --check re-runs the measurements above over the current data, so the mould cannot creep back in

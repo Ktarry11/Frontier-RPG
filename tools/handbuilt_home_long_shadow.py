@@ -10,7 +10,7 @@ tiles long. There isn't a man. Nobody's ever found anything that casts it. It's 
     The Knees ............ the west (54,75)                                              The Heel ........... the far west, where his boots are, and the way down
 
 HARD CONTRACTS (world/homebrew_zones.py)
-  (218, 74) <-> Central Barrens   (6, 74) <-> The Old Herd   (128, 12) <-> The Dropped Crook
+  (218, 74) <-> Central Barrens   (6, 74) <-> The Old Herd   (128, 12) <-> The Lambing Cave
 """
 from tools import longshadow_kit as D
 from tools.longshadow_kit import K
@@ -19,7 +19,7 @@ from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 BAKED_DIR = "assets/tiles/long_shadow/baked_man"
 NAME, REGION = "The Long Shadow", D.REGION
 W, H = 226, 150
-HERD, CROOK = "The Old Herd", "The Dropped Crook"
+HERD, CROOK = "The Old Herd", "The Lambing Cave"
 DOORS = {(218, 74): ("Central Barrens", (210, 75)), (6, 74): (HERD, (13, 75)), (128, 12): (CROOK, (128, 19))}
 CAVES = {(6, 74): ("ent_gate_kodo_tusks", 7, 7), (218, 74): ("ent_town_tauren_totems", 7, 7), (128, 12): ("ent_savanna_cave", 8, 7)}
 START = (210, 75)

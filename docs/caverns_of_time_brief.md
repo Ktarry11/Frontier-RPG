@@ -18,17 +18,17 @@
 - **The first two of the old gods of this world's own story:** **Oryon, the Eternal Hunter**, and **Morrigan, the Blood Sovereign**.
   - Oryon is hunting her.
   - Morrigan is feeding on the past, and one whole age is hers.
-  - Nobody fights either of them, ever: "I can not stress enough how badly a primordial would fuck players up. God no."
+  - Nobody fights either of them, ever.
 - **The hub** belongs to Oryon's hunters, and so does the rep.
 
 ## What the game must never say
-- The words "Primordial" and "Theodoric". They're called by their own names and titles.
+- What the two of them are. They're called by their own names and titles, and nobody has a word for it.
 - Who or what caused the Integration, or that anybody did. The age without it shows the world as it would've been, and nobody in it
   gives a reason.
-- That Oryon knows the player from before. He's far too interested in you, and he won't say why.
+- Why Oryon is so interested in you. He won't say, and nobody asks him twice.
 
 ## How the two of them behave
-**Oryon** (from `claude/lore_primordials_EMBARGOED.md`): late twenties to look at, a scarred brown duster, a frayed scarf the colour
+**Oryon**: late twenties to look at, a scarred brown duster, a frayed scarf the colour
 of ash. **Playful, flirty, and still an ancient god** (Kyle, 23 Dec 2026: "Playful, flirty. But we are less than dirt under his nails").
 - He means the flirting, and he'd forget your name if you died in the middle of it. Both of those are true at once, and that's how he's
   written. He never explains himself, never apologises, and never treats anybody down there as an equal, his own hunters included.

@@ -25,8 +25,8 @@ from pathlib import Path
 _PATH = Path(__file__).resolve().parent.parent / "data/items/spec_gear.json"
 _CACHE = None
 
-#: What a recruit with no spec at all falls back to. Only one does - Asher
-#: Coleman, whose gear_theme is null and whose kit is hash-locked and built
+#: What a recruit with no spec at all falls back to. Only one does - Asher,
+#: whose gear_theme is null and whose kit is hash-locked and built
 #: by hand anyway, so this never actually fires for him either.
 _DEFAULT = {
     "role": "melee_dps",

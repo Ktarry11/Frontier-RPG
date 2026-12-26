@@ -65,13 +65,13 @@ PLANS[OFFICE] = dict(
 )
 PLANS[INKWELL] = dict(
     seed=2012,
-    rooms={"The Neck": room(rect(46, 92, 78, 126, 4), "glass", edge=[("uf_blueprint_lectern", 3), ("gs_lantern_post", 5)]), "The Lip": room(rect(38, 112, 86, 122, 4), "glass", **_bare), "The Bottle": room(lobes((62, 54, 50, 42)), "glass", edge=[("cs_scroll_crate", 3), ("uc_lectern", 3), ("gs_lantern_post", 5), ("ip_chair", 3)]),
-           "_ink": room(lobes((62, 50, 40, 32)), "ink", **_bare), "_isle": room(lobes((62, 40, 20, 14)), "stain", **_bare), "_way": room(rect(56, 44, 68, 96), "stain", **_bare)},
-    links=[([(62, 98), (62, 84)], 14, "glass")], pools=[(36, 50, 9, 12, 0), (88, 50, 9, 12, 0), (62, 21, 14, 4, 0)], water=(DW + "black_pond", .8, DW + "black_pond", 1.0), solid_pools=0.75,
+    rooms={"The Neck": room(lobes((62, 112, 16, 11)), "glass", edge=[("uf_blueprint_lectern", 3), ("gs_lantern_post", 5)]), "The Bottle": room(lobes((60, 56, 42, 32), (92, 40, 17, 14)), "glass", edge=[("cs_scroll_crate", 3), ("uc_lectern", 3), ("gs_lantern_post", 5), ("ip_chair", 3)]),
+           "_ink": room(lobes((60, 54, 32, 23)), "ink", **_bare), "_isle": room(lobes((60, 44, 19, 13)), "stain", **_bare), "_way": room(poly((54, 44), (66, 44), (70, 72), (66, 100), (56, 100), (52, 72)), "stain", **_bare), "The Blotter": room(lobes((20, 104, 13, 11)), "glass", edge=[("cs_scroll_crate", 3)])},
+    links=[([(62, 112), (62, 128)], 13, "glass"), ([(62, 106), (61, 86)], 14, "glass"), ([(50, 112), (30, 106)], 9, "glass")], pools=[(34, 52, 8, 12, 0), (88, 58, 9, 9, 0), (62, 25, 13, 4, 0)], water=(DW + "black_pond", .8, DW + "black_pond", 1.0), solid_pools=0.75,
     floors={"glass": (CS + "blue_flagstones", .5), "ink": (DW + "black_rock", .7), "stain": (CS + "blue_slate", .75)}, walls={"wall": (DW + "rock_wall", .3)}, glows=[("pool", (110, 140, 255), 3.0, .26)],
-    bosses=[(62, 38, "The Last Drop")], final="The Last Drop", fixed_spawns=False,
-    dressing=[*each(4, ("ab_lectern", 50, 36), ("ab_lectern", 74, 36)), *each(5, ("gs_lantern_post", 54, 70), ("gs_lantern_post", 70, 70))],
-    bits=[], chests=[(20, 60), (104, 60), (42, 118), (82, 118)],
+    bosses=[(60, 42, "The Last Drop")], final="The Last Drop", fixed_spawns=False,
+    dressing=[*each(4, ("ab_lectern", 48, 40), ("ab_lectern", 72, 40)), *each(5, ("gs_lantern_post", 52, 72), ("gs_lantern_post", 70, 72))],
+    bits=[], chests=[(16, 104), (102, 40), (24, 72)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
 SC, FB, CC, PP, RM = "Sorting Clerk, Night Shift", "Flock of Final Reminders", "Second-Class Porter", "Paper Cut", "Red-Ink Man"

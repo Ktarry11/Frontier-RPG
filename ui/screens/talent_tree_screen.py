@@ -125,7 +125,7 @@ class TalentTreeScreen:
         could happily be respecced into Shadow. The player has no
         locked_spec and keeps all three trees.
 
-        Asher Coleman is locked out of EVERY tree, including his own
+        Asher is locked out of EVERY tree, including his own
         nominal locked_spec ("paladin_retribution") - unlike a normal
         recruit, his kit isn't "one tree's worth of normal Paladin
         talents", it's exactly two fixed, hand-authored abilities that

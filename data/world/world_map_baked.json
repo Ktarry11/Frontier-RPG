@@ -567,7 +567,7 @@
        "continent": "kalimdor"
       },
       {
-       "to": "The Snow Globe",
+       "to": "The Glass Vale",
        "x": 76,
        "y": 64,
        "continent": "kalimdor"
@@ -952,7 +952,7 @@
      ],
      "next": [
       {
-       "to": "The Penny",
+       "to": "The Sunken Queen",
        "x": 94,
        "y": 58,
        "continent": "kalimdor"
@@ -2127,7 +2127,7 @@
      "thumb": "the_long_shadow.png",
      "ways": [
       {
-       "to": "The Dropped Crook",
+       "to": "The Lambing Cave",
        "x": 128,
        "y": 12,
        "kind": "cave"
@@ -2158,7 +2158,7 @@
      "thumb": "the_old_herd.png",
      "ways": [
       {
-       "to": "The Cowbell",
+       "to": "The Bell Cave",
        "x": 44,
        "y": 88,
        "kind": "cave"
@@ -2472,17 +2472,17 @@
      ],
      "next": []
     },
-    "The Penny": {
+    "The Sunken Queen": {
      "w": 220,
      "h": 212,
      "levels": [
       20,
       23
      ],
-     "thumb": "the_penny.png",
+     "thumb": "the_sunken_queen.png",
      "ways": [
       {
-       "to": "The Bucket",
+       "to": "The Frog's Well",
        "x": 176,
        "y": 66,
        "kind": "cave"
@@ -2519,7 +2519,7 @@
        "kind": "dungeon"
       },
       {
-       "to": "The Birthday",
+       "to": "The Birthday Table",
        "x": 204,
        "y": 104,
        "kind": "cave"
@@ -2533,21 +2533,21 @@
        "continent": "kalimdor"
       },
       {
-       "to": "The Penny",
+       "to": "The Sunken Queen",
        "x": 204,
        "y": 20,
        "continent": "kalimdor"
       }
      ]
     },
-    "The Snow Globe": {
+    "The Glass Vale": {
      "w": 208,
      "h": 216,
      "levels": [
       6,
       9
      ],
-     "thumb": "the_snow_globe.png",
+     "thumb": "the_glass_vale.png",
      "ways": [
       {
        "to": "The Walnut",
@@ -2564,7 +2564,7 @@
        "continent": "kalimdor"
       },
       {
-       "to": "The Mantelpiece",
+       "to": "The Giant's Hall",
        "x": 104,
        "y": 204,
        "continent": "kalimdor"
@@ -2577,14 +2577,14 @@
       }
      ]
     },
-    "The Mantelpiece": {
+    "The Giant's Hall": {
      "w": 224,
      "h": 196,
      "levels": [
       8,
       11
      ],
-     "thumb": "the_mantelpiece.png",
+     "thumb": "the_giant_s_hall.png",
      "ways": [
       {
        "to": "The Great Cat's Den",
@@ -2593,7 +2593,7 @@
        "kind": "dungeon"
       },
       {
-       "to": "The Cracker",
+       "to": "The Midwinter Chest",
        "x": 190,
        "y": 142,
        "kind": "cave"
@@ -2601,7 +2601,7 @@
      ],
      "next": [
       {
-       "to": "The Snow Globe",
+       "to": "The Glass Vale",
        "x": 64,
        "y": 34,
        "continent": "kalimdor"
@@ -2698,7 +2698,7 @@
        "continent": "eastern_kingdoms"
       },
       {
-       "to": "The Snow Globe",
+       "to": "The Glass Vale",
        "x": 66,
        "y": 48,
        "continent": "kalimdor"
@@ -4605,7 +4605,7 @@
      "thumb": "under_the_wave.png",
      "ways": [
       {
-       "to": "The Big Drum",
+       "to": "The Thunder Hole",
        "x": 72,
        "y": 146,
        "kind": "cave"
@@ -4642,7 +4642,7 @@
        "kind": "dungeon"
       },
       {
-       "to": "The Squeezebox",
+       "to": "The Breathing Cave",
        "x": 200,
        "y": 74,
        "kind": "cave"
@@ -7505,7 +7505,7 @@
    "y": 96,
    "continent": "kalimdor"
   },
-  "The Birthday": {
+  "The Birthday Table": {
    "zone": "The Falling Star",
    "x": 204,
    "y": 104,
@@ -7521,6 +7521,18 @@
    "zone": "The Forgotten Coast",
    "x": 62,
    "y": 118,
+   "continent": "kalimdor"
+  },
+  "The Great Cat's Den": {
+   "zone": "The Giant's Hall",
+   "x": 112,
+   "y": 176,
+   "continent": "kalimdor"
+  },
+  "The Midwinter Chest": {
+   "zone": "The Giant's Hall",
+   "x": 190,
+   "y": 142,
    "continent": "kalimdor"
   },
   "The Glimmerpools": {
@@ -7540,6 +7552,12 @@
    "x": 98,
    "y": 58,
    "continent": "caelora"
+  },
+  "The Walnut": {
+   "zone": "The Glass Vale",
+   "x": 152,
+   "y": 48,
+   "continent": "kalimdor"
   },
   "The Slave Tunnels": {
    "zone": "The Gorge Rim",
@@ -7649,7 +7667,7 @@
    "y": 44,
    "continent": "eastern_kingdoms"
   },
-  "The Dropped Crook": {
+  "The Lambing Cave": {
    "zone": "The Long Shadow",
    "x": 128,
    "y": 12,
@@ -7678,18 +7696,6 @@
    "x": 130,
    "y": 16,
    "continent": "eastern_kingdoms"
-  },
-  "The Great Cat's Den": {
-   "zone": "The Mantelpiece",
-   "x": 112,
-   "y": 176,
-   "continent": "kalimdor"
-  },
-  "The Cracker": {
-   "zone": "The Mantelpiece",
-   "x": 190,
-   "y": 142,
-   "continent": "kalimdor"
   },
   "Shriekhollow": {
    "zone": "The Middle Boughs",
@@ -7721,7 +7727,7 @@
    "y": 198,
    "continent": "caelora"
   },
-  "The Cowbell": {
+  "The Bell Cave": {
    "zone": "The Old Herd",
    "x": 44,
    "y": 88,
@@ -7744,12 +7750,6 @@
    "x": 152,
    "y": 68,
    "continent": "caelora"
-  },
-  "The Bucket": {
-   "zone": "The Penny",
-   "x": 176,
-   "y": 66,
-   "continent": "kalimdor"
   },
   "The Paupers' Vault": {
    "zone": "The Quiet Kingdom",
@@ -7841,12 +7841,6 @@
    "y": 44,
    "continent": "caelora"
   },
-  "The Walnut": {
-   "zone": "The Snow Globe",
-   "x": 152,
-   "y": 48,
-   "continent": "kalimdor"
-  },
   "The Lapidary": {
    "zone": "The South Shardcut",
    "x": 110,
@@ -7865,7 +7859,7 @@
    "y": 26,
    "continent": "eastern_kingdoms"
   },
-  "The Squeezebox": {
+  "The Breathing Cave": {
    "zone": "The Standing Sea",
    "x": 200,
    "y": 74,
@@ -7936,6 +7930,12 @@
    "x": 174,
    "y": 104,
    "continent": "caelora"
+  },
+  "The Frog's Well": {
+   "zone": "The Sunken Queen",
+   "x": 176,
+   "y": 66,
+   "continent": "kalimdor"
   },
   "Spearhold": {
    "zone": "The Sunward Crown",
@@ -8141,7 +8141,7 @@
    "y": 134,
    "continent": "caverns"
   },
-  "The Big Drum": {
+  "The Thunder Hole": {
    "zone": "Under the Wave",
    "x": 72,
    "y": 146,
@@ -8279,6 +8279,12 @@
    "y": 152,
    "continent": "kalimdor"
   },
+  "Sunken Grotto of the Deep: The Low-Tide Stair": {
+   "zone": "Durotar",
+   "x": 120,
+   "y": 40,
+   "continent": "kalimdor"
+  },
   "Ragefire Chasm: The Drained Lake": {
    "zone": "Orgrimmar",
    "x": 34,
@@ -8319,6 +8325,12 @@
    "zone": "The Fallen Bluff Approach",
    "x": 90,
    "y": 43,
+   "continent": "kalimdor"
+  },
+  "The Broodspiral: The Bottom of the Dig": {
+   "zone": "Southern Barrens",
+   "x": 225,
+   "y": 220,
    "continent": "kalimdor"
   },
   "Razorfen Kraul: The God's Hollow": {
@@ -8465,11 +8477,53 @@
    "y": 150,
    "continent": "eastern_kingdoms"
   },
+  "The Drowned Fleet: The Grand Saloon": {
+   "zone": "Southern Stranglethorn",
+   "x": 36,
+   "y": 150,
+   "continent": "eastern_kingdoms"
+  },
+  "The Tide-Spire: The Harbor Book": {
+   "zone": "Southern Stranglethorn",
+   "x": 36,
+   "y": 150,
+   "continent": "eastern_kingdoms"
+  },
+  "The Coral Throne: The Oldest Street": {
+   "zone": "Southern Stranglethorn",
+   "x": 36,
+   "y": 150,
+   "continent": "eastern_kingdoms"
+  },
+  "The Black Chimneys: Survey Camp Nine": {
+   "zone": "Southern Stranglethorn",
+   "x": 36,
+   "y": 150,
+   "continent": "eastern_kingdoms"
+  },
   "The Drowned Lantern": {
    "zone": "Southern Stranglethorn",
    "x": 36,
    "y": 150,
    "continent": "eastern_kingdoms"
+  },
+  "The Drowned Lantern: The House of the Nine": {
+   "zone": "Southern Stranglethorn",
+   "x": 36,
+   "y": 150,
+   "continent": "eastern_kingdoms"
+  },
+  "The Lashings: The Tenth Hull": {
+   "zone": "Northern Tanaris",
+   "x": 222,
+   "y": 26,
+   "continent": "kalimdor"
+  },
+  "The Royal Hive: The Nursery": {
+   "zone": "The Black Strand",
+   "x": 138,
+   "y": 115,
+   "continent": "kalimdor"
   },
   "The Cistern": {
    "zone": "Glittervein",
@@ -8507,13 +8561,31 @@
    "y": 30,
    "continent": "eastern_kingdoms"
   },
+  "The Galleon's Weather Deck: The Prisoners' Deck": {
+   "zone": "The Bloodsail Anchorage",
+   "x": 48,
+   "y": 30,
+   "continent": "eastern_kingdoms"
+  },
   "The Rotroot Deeps": {
    "zone": "West Azshara",
    "x": 62,
    "y": 4,
    "continent": "kalimdor"
   },
+  "The Rotroot Deeps: The Clean Den": {
+   "zone": "West Azshara",
+   "x": 62,
+   "y": 4,
+   "continent": "kalimdor"
+  },
   "The Drowned Palace: The Queen's Vault": {
+   "zone": "East Azshara",
+   "x": 178,
+   "y": 92,
+   "continent": "kalimdor"
+  },
+  "The Drowned Palace: The Handmaidens' Gallery": {
    "zone": "East Azshara",
    "x": 178,
    "y": 92,
@@ -8537,6 +8609,12 @@
    "y": 93,
    "continent": "eastern_kingdoms"
   },
+  "Vorgrun Hall: The Kings' Row": {
+   "zone": "The Stonefallen",
+   "x": 40,
+   "y": 26,
+   "continent": "caelora"
+  },
   "Vorgrun Hall: Where Winter Started": {
    "zone": "The Stonefallen",
    "x": 26,
@@ -8547,6 +8625,12 @@
    "zone": "The Rootdark",
    "x": 108,
    "y": 12,
+   "continent": "caelora"
+  },
+  "The Founders' Deep: The Eighth Tomb": {
+   "zone": "The Crownlands",
+   "x": 184,
+   "y": 196,
    "continent": "caelora"
   },
   "The Lapidary: The Eleventh Hall": {
@@ -8567,6 +8651,12 @@
    "y": 200,
    "continent": "caelora"
   },
+  "The Hanging Deep: The Granary of Veyl": {
+   "zone": "The Shattered Reaches",
+   "x": 134,
+   "y": 162,
+   "continent": "caelora"
+  },
   "Jaedenar: The One They Got Wrong": {
    "zone": "North Felwood",
    "x": 19,
@@ -8579,7 +8669,19 @@
    "y": 175,
    "continent": "kalimdor"
   },
+  "The Makers' Yard: The Clay Pit": {
+   "zone": "The Unfinished Hills",
+   "x": 176,
+   "y": 14,
+   "continent": "caverns"
+  },
   "The Hour That Stuck: Half Past": {
+   "zone": "The Stopped Sea",
+   "x": 176,
+   "y": 146,
+   "continent": "caverns"
+  },
+  "The Hour That Stuck: The Slipway": {
    "zone": "The Stopped Sea",
    "x": 176,
    "y": 146,
@@ -8591,16 +8693,52 @@
    "y": 146,
    "continent": "caverns"
   },
+  "The Festival House: The Orangery": {
+   "zone": "The Moon Road",
+   "x": 104,
+   "y": 20,
+   "continent": "caverns"
+  },
+  "The Ninth Generation: The Museum": {
+   "zone": "The Long Burning",
+   "x": 142,
+   "y": 10,
+   "continent": "caverns"
+  },
   "The Old Drag: The First Camp": {
    "zone": "Under the Drag",
    "x": 86,
    "y": 134,
    "continent": "caverns"
   },
+  "The Old Drag: The River Gate": {
+   "zone": "Under the Drag",
+   "x": 86,
+   "y": 134,
+   "continent": "caverns"
+  },
+  "Tin Tamat: The Caravanserai": {
+   "zone": "The Drowned Dunes",
+   "x": 58,
+   "y": 122,
+   "continent": "kalimdor"
+  },
   "The Hive's Throat: The Hundred Mouths": {
    "zone": "The Hivelands",
    "x": 48,
    "y": 66,
+   "continent": "kalimdor"
+  },
+  "The Hive's Throat: The Shut Gallery": {
+   "zone": "The Hivelands",
+   "x": 48,
+   "y": 66,
+   "continent": "kalimdor"
+  },
+  "The Hall of Sorting: The Struck Gallery": {
+   "zone": "The Understory",
+   "x": 152,
+   "y": 16,
    "continent": "kalimdor"
   },
   "The Plume's Throat: The Rising Chamber": {
@@ -8610,6 +8748,12 @@
    "continent": "kalimdor"
   },
   "The Hollow Below: The Hidden Depths": {
+   "zone": "Desolace Middle",
+   "x": 156,
+   "y": 58,
+   "continent": "kalimdor"
+  },
+  "The Hollow Below: The White Pasture": {
    "zone": "Desolace Middle",
    "x": 156,
    "y": 58,
@@ -8723,6 +8867,12 @@
    "y": 113,
    "continent": "caelora"
   },
+  "The Spire's Root: The Founders' Table": {
+   "zone": "Aurelion",
+   "x": 114,
+   "y": 113,
+   "continent": "caelora"
+  },
   "The Spire's Root: The Anchor Heart": {
    "zone": "Aurelion",
    "x": 114,
@@ -8747,10 +8897,28 @@
    "y": 38,
    "continent": "caelora"
   },
+  "The Sundered Bastion: The Signal Loft": {
+   "zone": "The Veyrward March",
+   "x": 139,
+   "y": 150,
+   "continent": "caelora"
+  },
+  "The Sundered Bastion: The Ninth Pier": {
+   "zone": "The Veyrward March",
+   "x": 131,
+   "y": 178,
+   "continent": "caelora"
+  },
   "The Admiralty Yards: The Condemned Slip": {
    "zone": "The Drydock Reach",
    "x": 104,
    "y": 193,
+   "continent": "caelora"
+  },
+  "The Admiralty Yards: The Keel Bay": {
+   "zone": "The Drydock Reach",
+   "x": 150,
+   "y": 189,
    "continent": "caelora"
   },
   "The Thunderwell: The Breaking Cages": {
@@ -8783,13 +8951,37 @@
    "y": 54,
    "continent": "caelora"
   },
+  "The Ascendant Spire: The General's Rooms": {
+   "zone": "The Ascendant Bastions",
+   "x": 160,
+   "y": 54,
+   "continent": "caelora"
+  },
   "The Storm-Well": {
    "zone": "The Celestial Expanse",
    "x": 90,
    "y": 156,
    "continent": "caelora"
   },
+  "The Barrow Dens: Underneath": {
+   "zone": "Moonglade",
+   "x": 30,
+   "y": 149,
+   "continent": "kalimdor"
+  },
+  "The Empty Glade: The House With a Light On": {
+   "zone": "Moonglade",
+   "x": 100,
+   "y": 19,
+   "continent": "kalimdor"
+  },
   "The Drowned Moon: The Full": {
+   "zone": "Moonglade",
+   "x": 100,
+   "y": 93,
+   "continent": "kalimdor"
+  },
+  "The Drowned Moon: The Gift House": {
    "zone": "Moonglade",
    "x": 100,
    "y": 93,
@@ -8843,6 +9035,12 @@
    "y": 8,
    "continent": "eastern_kingdoms"
   },
+  "The Emberdeep: The Far Landing": {
+   "zone": "The Ashen Reach",
+   "x": 115,
+   "y": 132,
+   "continent": "eastern_kingdoms"
+  },
   "Khaz Varun: The Singers' Hollow": {
    "zone": "Tempest Shallows",
    "x": 102,
@@ -8861,6 +9059,12 @@
    "y": 74,
    "continent": "eastern_kingdoms"
   },
+  "The Deep Bloom: The Room It Got Right": {
+   "zone": "The Crystalline Underdark",
+   "x": 34,
+   "y": 142,
+   "continent": "eastern_kingdoms"
+  },
   "Gallery Zero": {
    "zone": "The Crystalline Underdark",
    "x": 72,
@@ -8877,6 +9081,12 @@
    "zone": "Silverpine South",
    "x": 48,
    "y": 144,
+   "continent": "eastern_kingdoms"
+  },
+  "Shadowpine Altar: The Asking Room": {
+   "zone": "Fenris Isle",
+   "x": 30,
+   "y": 55,
    "continent": "eastern_kingdoms"
   },
   "Scholomance: Lower Halls": {
@@ -8919,6 +9129,12 @@
    "zone": "Western Plaguelands North",
    "x": 100,
    "y": 6,
+   "continent": "eastern_kingdoms"
+  },
+  "Plague Depths: The Volunteers' Ward": {
+   "zone": "Undercity",
+   "x": 100,
+   "y": 185,
    "continent": "eastern_kingdoms"
   },
   "The King's Second Funeral: The Waiting Crypt": {
@@ -8982,7 +9198,7 @@
    "continent": "eastern_kingdoms"
   },
   "The Great Cat's Den: Behind the Wall": {
-   "zone": "The Mantelpiece",
+   "zone": "The Giant's Hall",
    "x": 112,
    "y": 176,
    "continent": "kalimdor"
@@ -8999,11 +9215,41 @@
    "y": 26,
    "continent": "eastern_kingdoms"
   },
+  "Jintha'Alor: Above the Last Step": {
+   "zone": "Hinterlands East",
+   "x": 28,
+   "y": 176,
+   "continent": "eastern_kingdoms"
+  },
+  "The Stair Under the Stair: The White Roost": {
+   "zone": "Hinterlands East",
+   "x": 104,
+   "y": 176,
+   "continent": "eastern_kingdoms"
+  },
+  "The Dipping House: The Chapel of Stubs": {
+   "zone": "The Long Gutter",
+   "x": 62,
+   "y": 44,
+   "continent": "eastern_kingdoms"
+  },
+  "The Last Lamp: The Lower Store": {
+   "zone": "The Far Bells",
+   "x": 40,
+   "y": 40,
+   "continent": "eastern_kingdoms"
+  },
   "The Last Lamp: Under the Oil": {
    "zone": "The Far Bells",
    "x": 40,
    "y": 40,
    "continent": "eastern_kingdoms"
+  },
+  "The Lamplit House: The Empty Chair": {
+   "zone": "Darkshore South",
+   "x": 128,
+   "y": 54,
+   "continent": "kalimdor"
   },
   "The Foundations: The Deep Moorings": {
    "zone": "Where Theramore Was",

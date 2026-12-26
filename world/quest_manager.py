@@ -37,7 +37,7 @@ class QuestManager:
         self.quests_by_collector = {}  # npc_id -> list[quest_id] handed in to that NPC (usually the giver)
         self.last_error = None        # why the last accept_quest refused (shown by the dialog), else None
         # Set by turn_in_quest for one-off scripted companion departures
-        # (currently just Asher Coleman's after the Baneshadow quest) -
+        # (currently just Asher's after the Baneshadow quest) -
         # None the rest of the time. See turn_in_quest's docstring.
         self.departure_message = None
         #: callboard dailies done, quest_id -> the market day it was handed in (world/callboard.py)
@@ -608,7 +608,7 @@ class QuestManager:
                 if hasattr(objective, "topics_asked"):
                     objective.topics_asked = []
 
-        # Asher Coleman leaves the party permanently the moment this
+        # Asher leaves the party permanently the moment this
         # specific quest is turned in (Kyle, 2026-09-07: "after the
         # baneshadow quest he leaves the party to 'explore' the world").
         # Scripted here rather than as a general "companion leaves on

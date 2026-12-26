@@ -1,5 +1,5 @@
 """
-The Penny (20-23) and the Falling Star (22-25), at the bottom of every well in Kalimdor, with the town of Ha'penny, the Dandelion and two caves. Read by tools/levelling_zone.py; the maps are
+The Sunken Queen (20-23) and the Falling Star (22-25), at the bottom of every well in Kalimdor, with the town of Ha'penny, the Dandelion and two caves. Read by tools/levelling_zone.py; the maps are
 tools/handbuilt_home_the_penny.py, handbuilt_home_falling_star.py and handbuilt_home_wishing_well_deeps.py, the fights are combat/encounters/wishing_well.py, the quests are
 tools/wishing_well_quests.py, and the plan is docs/wishing_well_brief.md.
 
@@ -10,8 +10,8 @@ same night, and thought it: 'I wish it was my turn.'
 from tools import handbuilt_home_the_penny as TW
 
 KEY, PREFIX = "wishing_well", "wsh"
-PENNY, STAR = "The Penny", "The Falling Star"
-DANDY, BUCKET, CAKE = "The Unanswered", "The Bucket", "The Birthday"
+PENNY, STAR = "The Sunken Queen", "The Falling Star"
+DANDY, BUCKET, CAKE = "The Unanswered", "The Frog's Well", "The Birthday Table"
 PARENT, DEEPS = STAR, "handbuilt_home_wishing_well_deeps"
 PARENTS = {BUCKET: PENNY}
 OPEN = {PENNY: "handbuilt_home_the_penny", STAR: "handbuilt_home_falling_star"}
@@ -64,14 +64,14 @@ HEAVY = {"The Pony That Got Too Big": "Thinks He's a Lap Dog", "The Small Print"
 HEROIC_ONLY = ("The Last Breath Somebody Wished On",)
 TABLES = {
     PENNY: {"open_zone": {"Nearly a Pony": 4, "Wish That It'd Stop Raining": 3, "Green on the Copper": 2}, "subzones": {
-        "Ha'penny": None, "Under the Rope": {"Nearly a Pony": 6, "Wish That It'd Stop Raining": 3}, "Her Crown": {"Green on the Copper": 5, "Nearly a Pony": 3, "The Wish for a Million Gold": 0}, "The Milled Edge": {"Green on the Copper": 6, "Wish That It'd Stop Raining": 2},
+        "Ha'penny": None, "Under the Rope": {"Nearly a Pony": 6, "Wish That It'd Stop Raining": 3}, "Her Crown": {"Green on the Copper": 5, "Nearly a Pony": 3, "The Wish for a Million Gold": 0}, "The Penny Shore": {"Green on the Copper": 6, "Wish That It'd Stop Raining": 2},
         "Her Nose": {"Nearly a Pony": 6, "Green on the Copper": 3}, "The Date": {"Wants His Penny Back": 8, "Green on the Copper": 2, "Longshanks Grubb": 0}, "Her Good Name": {"Wish to Be a Bit Taller": 6, "Wish That It'd Stop Raining": 5}}},
     STAR: {"open_zone": {"Moth, Following a Star": 4, "Wish That Nobody Heard": 3}, "subzones": {
         "Last Resort": None, "The Near Point": {"Moth, Following a Star": 6, "Wish That Nobody Heard": 3}, "The Star": {"Moth, Following a Star": 5, "Wish That Nobody Heard": 4}, "The High Tail": {"Spark Off the Tail": 6, "Said It in Anger": 5, "The First Star Tonight": 0},
         "The Middle Tail": {"Wish That Nobody Heard": 6, "Said It in Anger": 4, "The Wish That Everybody'd Be Quiet": 0}, "The Low Tail": {"Hired to Fetch It Back": 7, "Spark Off the Tail": 2}, "The Far End": {"Spark Off the Tail": 4, "Moth, Following a Star": 4}}},
 }
 _N = {"ore_tin": 3, "ore_silver": 4, "ore_iron": 2, "herb_liferoot": 5, "herb_bruiseweed": 3, "herb_wild_steelbloom": 2, "wood_goldenleaf_tree": 3}
-NODES = {"penny": {"slots": 24, "active_percent": 0.45, "table": _N}, "falling_star": {"slots": 20, "active_percent": 0.45, "table": {**_N, "ore_iron": 4, "ore_gold": 1}}}
+NODES = {"sunken_queen": {"slots": 24, "active_percent": 0.45, "table": _N}, "falling_star": {"slots": 20, "active_percent": 0.45, "table": {**_N, "ore_iron": 4, "ore_gold": 1}}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 
 
@@ -132,11 +132,11 @@ TOWN = dict(
 COUNSEL = set(TOWN["vendors"]) | set(TOWN["people"])
 HUB_GIVERS = COUNSEL | {"wsh_keeper", "wsh_nurse"}
 ELSEWHERE = {
-    "wsh_rope": ("penny", (115, 187), ("Jem Tackle on the Rope", "human", "male", 25, "left", "You came down lovely. They mostly scream. That blue bit up there's the sky, and it's about as big as a sixpence. When it goes dark, that's not the night. It's only somebody leaning over.")),
-    "wsh_nose": ("penny", (74, 100), ("Ada Buff, Noses", "human", "female", 52, "left", "It's for luck. They all give it a rub on the way past, and it's gone a different color from the rest of her. I've got a special cloth. She's ticklish. You'd not think it, but you do it right there, and the whole ground goes.")),
-    "wsh_date": ("penny", (60, 162), ("Professor Numis Tolland", "human", "male", 20, "down", "Do you see that? That's either a nought, or it's a six that's had a very hard life. I've written two papers on it. The second one was to say that I was sorry about the first.")),
-    "wsh_crown": ("penny", (118, 66), ("Linus Broom, Crown-Sweeper", "human", "male", 34, "right", "I do the five points, and by the time I've done the last one, the first one's all over gold again. My wife asks me what I've done all day. I say, 'I've been sweeping up money.' It's stopped being funny.")),
-    "wsh_letters": ("penny", (172, 104), ("Mabel Serif, Letters", "human", "female", 23, "right", "I've done from that 'M' to that 'G', and it's taken me nine years. You mustn't hurry an 'S'. You've got to breathe out all of the way round it. Mind where you're standing. You're on the comma.")),
+    "wsh_rope": ("sunken_queen", (115, 187), ("Jem Tackle on the Rope", "human", "male", 25, "left", "You came down lovely. They mostly scream. That blue bit up there's the sky, and it's about as big as a sixpence. When it goes dark, that's not the night. It's only somebody leaning over.")),
+    "wsh_nose": ("sunken_queen", (74, 100), ("Ada Buff, Noses", "human", "female", 52, "left", "It's for luck. They all give it a rub on the way past, and it's gone a different color from the rest of her. I've got a special cloth. She's ticklish. You'd not think it, but you do it right there, and the whole ground goes.")),
+    "wsh_date": ("sunken_queen", (60, 162), ("Professor Numis Tolland", "human", "male", 20, "down", "Do you see that? That's either a nought, or it's a six that's had a very hard life. I've written two papers on it. The second one was to say that I was sorry about the first.")),
+    "wsh_crown": ("sunken_queen", (118, 66), ("Linus Broom, Crown-Sweeper", "human", "male", 34, "right", "I do the five points, and by the time I've done the last one, the first one's all over gold again. My wife asks me what I've done all day. I say, 'I've been sweeping up money.' It's stopped being funny.")),
+    "wsh_letters": ("sunken_queen", (172, 104), ("Mabel Serif, Letters", "human", "female", 23, "right", "I've done from that 'M' to that 'G', and it's taken me nine years. You mustn't hurry an 'S'. You've got to breathe out all of the way round it. Mind where you're standing. You're on the comma.")),
     "wsh_keeper": ("falling_star", (73, 148), ("Keeper Josiah Lull", "human", "male", 44, "down", "You've come in at a good bit. The bear's just got home. Sit down there, and don't mind if one of them gets in your lap. They're only what didn't happen. They're no trouble at all.")),
     "wsh_nurse": ("falling_star", (82, 150), ("Nurse Harriet Balm", "human", "female", 21, "left", "There, now. 'I wish I'd said goodbye.' That's what it is, isn't it? There, you've got some color in you already. Oh, hello. I didn't see you there. You're not one of mine, are you? You've got a bit of a look.")),
     "wsh_sorry": ("falling_star", (150, 121), ("Dominic Sorrel", "human", "male", 31, "right", "I'm not one of them. I've put the sack down, look. I just need a minute. It's a long way to come for a penny.")),

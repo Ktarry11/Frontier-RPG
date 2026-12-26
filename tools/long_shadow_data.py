@@ -11,7 +11,7 @@ from tools import handbuilt_home_long_shadow as TW
 
 KEY, PREFIX = "long_shadow", "lsh"
 SHADOW, HERD = "The Long Shadow", "The Old Herd"
-BOOT, CROOK, BELL = "The Drover's Rest", "The Dropped Crook", "The Cowbell"
+BOOT, CROOK, BELL = "The Drover's Rest", "The Lambing Cave", "The Bell Cave"
 PARENT, DEEPS = HERD, "handbuilt_home_long_shadow_deeps"
 PARENTS = {CROOK: SHADOW}
 OPEN = {SHADOW: "handbuilt_home_long_shadow", HERD: "handbuilt_home_old_herd"}
@@ -70,8 +70,8 @@ TABLES = {
         "Brim": None, "The Hatband": {"Scorpion on the Line": 5, "Shade-Cutter": 3}, "The Buttons": {"One of His Dogs": 5, "Shade-Cutter": 3}, "The Long Arm": {"Shade-Cutter": 6, "Noon Vulture": 3, "Snip, Who Moves the Line": 0},
         "The Pockets": {"One of His Dogs": 4, "Scorpion on the Line": 4}, "The Glare": {"Glare Lizard": 6, "Noon Vulture": 4, "Big Noon": 0}, "The Knees": {"Sunstruck Hyena": 6, "Scorpion on the Line": 3}, "The Heel": {"One of His Dogs": 6, "Sunstruck Hyena": 2}}},
     HERD: {"open_zone": {"Cow That Isn't There": 5, "Horn-Ridge Harpy": 3, "Walking Cairn": 2}, "subzones": {
-        "The Right Horn": {"Cow That Isn't There": 6, "Horn-Ridge Harpy": 3}, "The Left Horn": {"Horn-Ridge Harpy": 6, "Walking Cairn": 3, "Auntie Cutbank": 0}, "The Brow": {"Walking Cairn": 5, "Bull That Isn't There": 4}, "The Right Ear": {"Herd-Thief Outrider": 8},
-        "The Left Ear": {"Cow That Isn't There": 4, "Walking Cairn": 5}, "The Blaze": {"Bull That Isn't There": 6, "Cow That Isn't There": 3, "The Bull With No Brand": 0}, "Spur": None}},
+        "The East Canyon": {"Cow That Isn't There": 6, "Horn-Ridge Harpy": 3}, "The West Canyon": {"Horn-Ridge Harpy": 6, "Walking Cairn": 3, "Auntie Cutbank": 0}, "The Table": {"Walking Cairn": 5, "Bull That Isn't There": 4}, "The East Box": {"Herd-Thief Outrider": 8},
+        "The West Box": {"Cow That Isn't There": 4, "Walking Cairn": 5}, "The Draw": {"Bull That Isn't There": 6, "Cow That Isn't There": 3, "The Bull With No Brand": 0}, "Spur": None}},
 }
 _N = {"ore_iron": 4, "ore_silver": 1, "ore_gold": 1, "herb_kingsblood": 3, "herb_wild_steelbloom": 3, "herb_liferoot": 2, "herb_bruiseweed": 2, "wood_ashwood": 1}
 NODES = {"long_shadow": {"slots": 22, "active_percent": 0.45, "table": _N}, "old_herd": {"slots": 24, "active_percent": 0.45, "table": {**_N, "ore_iron": 5}}}
@@ -101,7 +101,7 @@ POOLS = {
 }
 LORE = {
     BOOT: "A giant came through here with his cattle, a very long time ago, and this is where he camped. His rope's still on the wall, and his blankets are still on the ground. He took off his boot to get a stone out of it. He put it back on again in a great hurry, and he left everything else where it was.",
-    CROOK: "He had two crooks, a good one and an old one. He threw the old one at a wolf. It went in at the side of a mountain, and it stuck there until somebody pulled it out. The wolf thought that it was very funny, and she moved in.",
+    CROOK: "He had two crooks, a good one and an old one. He threw the old one at a wolf, and he missed. She waited until he'd gone, and then she moved into his lambing cave. It's got straw in it, and it's out of the wind, and she thinks that it's very funny.",
     BELL: "You put a bell on the one that the rest of them follow, and then you don't have to go looking. It fell off. It rolled into a canyon, and it's still ringing, and there's something in there that's still waiting for the others to catch up.",
     "Cobb, Who's Mending the Harness": "He found the biggest harness in the world, and he thought that it was the biggest job in the world. He's been mending it for eleven years. He's nearly finished one strap. He won't have it that nobody's coming back for it, and he doesn't let his men say so either.",
     "The Stone From His Boot": "It isn't much of a stone, for a giant. It's about as big as a house. It was always there, on the same place, for nine hundred miles. He threw it at the wall when he'd got it out. It's the reason that he stopped here, and it's had a long time to think about that.",

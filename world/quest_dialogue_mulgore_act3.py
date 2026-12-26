@@ -4,7 +4,7 @@ world/quest_dialogue_mulgore.py, merged in by world/quest_dialogue.py.
 
 THE FIVE (Kyle, 5 Dec 2026): completely gone, harmless, talkative, wrong in every sentence. The cannibalism is strongly
 suggested and never said: nobody names it, and nothing here describes gore. They talk about what happened to them,
-never why (the wish embargo). The allies who die in Act 4 (Hakan, Bertrand, Sasha, Danny, Ottavin) get light flags
+never why. The allies who die in Act 4 (Hakan, Bertrand, Sasha, Danny, Ottavin) get light flags
 here and nothing more. Leaders say "your planet"; the Earthborn say Earth. VOICE: Act 1's rules exactly, and no
 narrator tics.
 """

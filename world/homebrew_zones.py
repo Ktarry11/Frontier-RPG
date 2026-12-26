@@ -69,7 +69,7 @@ ZONES = {
         doors=[("Central Barrens", (12, 95), (12, 98), "cave_entrances/ent_gate_sandstone", (7, 7), "The Long Shadow", (210, 75)),
                ("Desolace North", (182, 93), (182, 96), "cave_entrances/ent_gate_kodo_tusks", (7, 7), "The Old Herd", (17, 23)),
                ("The Long Shadow", (6, 74), (13, 75), "", (1, 1), "The Old Herd", (215, 23))],
-        biome="savanna", backgrounds={"The Long Shadow": "savanna", "The Old Herd": "bd_slot_canyons", "The Drover's Rest": "cb_severed_vein", "The Dropped Crook": "bd_slot_canyons", "The Cowbell": "cb_severed_vein"}, effects="LONG_SHADOW"),
+        biome="savanna", backgrounds={"The Long Shadow": "savanna", "The Old Herd": "bd_slot_canyons", "The Drover's Rest": "cb_severed_vein", "The Lambing Cave": "bd_slot_canyons", "The Bell Cave": "cb_severed_vein"}, effects="LONG_SHADOW"),
     # a wood that walks (docs/wandering_wood_brief.md)
     "The Wandering Wood": dict(
         open={"The Wandering Wood": "handbuilt_home_wandering_wood", "The Winter Ground": "handbuilt_home_winter_ground"}, deeps="handbuilt_home_wandering_wood_deeps", dungeon=("The House That Stayed",),
@@ -83,21 +83,21 @@ ZONES = {
         doors=[("Northern Stranglethorn", (28, 126), (28, 129), "cave_entrances/ent_gate_tollgate", (7, 7), "Under the Wave", (110, 180)),
                ("Arathi East", (86, 24), (86, 27), "cave_entrances/ent_gate_rope_bridge", (7, 7), "The Standing Sea", (212, 161)),
                ("Under the Wave", (110, 6), (110, 13), "", (1, 1), "The Standing Sea", (17, 169))],
-        biome="coastal", backgrounds={"Under the Wave": "coast", "The Standing Sea": "cv_stopped_sea", "The Big One": "cv_stopped_sea", "The Big Drum": "cb_cistern_grotto", "The Squeezebox": "drowned_seep"}, effects="STANDING_SEA"),
+        biome="coastal", backgrounds={"Under the Wave": "coast", "The Standing Sea": "cv_stopped_sea", "The Big One": "cv_stopped_sea", "The Thunder Hole": "cb_cistern_grotto", "The Breathing Cave": "drowned_seep"}, effects="STANDING_SEA"),
     # the bottom of every well (docs/wishing_well_brief.md)
     "The Wishing Well": dict(
-        open={"The Penny": "handbuilt_home_the_penny", "The Falling Star": "handbuilt_home_falling_star"}, deeps="handbuilt_home_wishing_well_deeps", dungeon=("The Unanswered",),
-        doors=[("Southern Barrens", (94, 58), (94, 61), "cave_entrances/ent_exit_wishing_well", (6, 6), "The Penny", (110, 192)),
+        open={"The Sunken Queen": "handbuilt_home_the_penny", "The Falling Star": "handbuilt_home_falling_star"}, deeps="handbuilt_home_wishing_well_deeps", dungeon=("The Unanswered",),
+        doors=[("Southern Barrens", (94, 58), (94, 61), "cave_entrances/ent_exit_wishing_well", (6, 6), "The Sunken Queen", (110, 192)),
                ("Ashenvale East", (102, 132), (102, 135), "cave_entrances/ent_exit_wishing_well", (6, 6), "The Falling Star", (43, 180)),
-               ("The Penny", (110, 12), (110, 19), "", (1, 1), "The Falling Star", (203, 28))],
-        biome="mythical_forest", backgrounds={"The Penny": "mossy_forest", "The Falling Star": "mg_the_full", "The Unanswered": "mg_empty_glade", "The Bucket": "cb_cistern_grotto", "The Birthday": "cb_lenswold"}, effects="WISHING_WELL"),
-    # somebody's mantelpiece, at a quarter to twelve (docs/snow_globe_brief.md)
-    "The Snow Globe": dict(
-        open={"The Snow Globe": "handbuilt_home_snow_globe", "The Mantelpiece": "handbuilt_home_mantelpiece"}, deeps="handbuilt_home_snow_globe_deeps", dungeon=("The Great Cat's Den",),
-        doors=[("Durotar", (76, 64), (76, 67), "cave_entrances/ent_gate_snow_logs", (7, 7), "The Snow Globe", (30, 95)),
-               ("Western Tirisfal", (66, 48), (66, 51), "cave_entrances/ent_gate_snow_logs", (7, 7), "The Snow Globe", (178, 95)),
-               ("The Snow Globe", (104, 204), (104, 196), "", (1, 1), "The Mantelpiece", (64, 42))],
-        biome="mythical_forest", backgrounds={"The Snow Globe": "ws_spruce_snowfield", "The Mantelpiece": "cv_lodge", "The Great Cat's Den": "cv_lodge", "The Walnut": "st_heartwood", "The Cracker": "cb_athenaeum_academy"}, effects={"The Snow Globe": "SNOW_GLOBE", "The Mantelpiece": "MANTELPIECE"}),
+               ("The Sunken Queen", (110, 12), (110, 19), "", (1, 1), "The Falling Star", (203, 28))],
+        biome="mythical_forest", backgrounds={"The Sunken Queen": "mossy_forest", "The Falling Star": "mg_the_full", "The Unanswered": "mg_empty_glade", "The Frog's Well": "cb_cistern_grotto", "The Birthday Table": "cb_lenswold"}, effects="WISHING_WELL"),
+    # a valley under a giant's glass, and the hall it stands beside (docs/snow_globe_brief.md)
+    "The Glass Vale": dict(
+        open={"The Glass Vale": "handbuilt_home_snow_globe", "The Giant's Hall": "handbuilt_home_mantelpiece"}, deeps="handbuilt_home_snow_globe_deeps", dungeon=("The Great Cat's Den",),
+        doors=[("Durotar", (76, 64), (76, 67), "cave_entrances/ent_gate_snow_logs", (7, 7), "The Glass Vale", (30, 95)),
+               ("Western Tirisfal", (66, 48), (66, 51), "cave_entrances/ent_gate_snow_logs", (7, 7), "The Glass Vale", (178, 95)),
+               ("The Glass Vale", (104, 204), (104, 196), "", (1, 1), "The Giant's Hall", (64, 42))],
+        biome="mythical_forest", backgrounds={"The Glass Vale": "ws_spruce_snowfield", "The Giant's Hall": "cv_lodge", "The Great Cat's Den": "cv_lodge", "The Walnut": "st_heartwood", "The Midwinter Chest": "cb_athenaeum_academy"}, effects={"The Glass Vale": "SNOW_GLOBE", "The Giant's Hall": "MANTELPIECE"}),
     # the fog that came in with a fishing village in it (docs/darkshore_brief.md). Ratchet's boat puts in at the town, and the town's the way between the two halves (Kyle, 25 Dec 2026)
     "Darkshore": dict(
         open={"Darkshore North": "handbuilt_home_darkshore_north", "Darkshore South": "handbuilt_home_darkshore_south", "Auberdine": "handbuilt_home_auberdine"}, deeps="handbuilt_home_darkshore_deeps", dungeon=("The Lamplit House",),

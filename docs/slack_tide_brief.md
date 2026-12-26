@@ -11,7 +11,7 @@ is in a drawer, and the drawer won't shut. Nobody's wicked, and people are going
 
 | | |
 |---|---|
-| Maps | Two open ones. The Slack Tide, 42-44: a kite with a tail of bows, all beach round the edge. The Thunderhead, 44-46: a storm cloud shaped like an anvil |
+| Maps | Two open ones. The Slack Tide, 42-44: a green island in the sky and a chain of four little ones on a rope, all beach round the edge. The Thunderhead, 44-46: a storm cloud shaped like an anvil |
 | Shared sheet | `tools/slacktide_kit.py`; maps `tools/handbuilt_home_slack_tide.py`, `handbuilt_home_thunderhead.py`; the deeps in `handbuilt_home_slack_tide_deeps.py` |
 | Ways in | Rope bridges from the Veyrward March and the Drydock Reach |
 | Town | Slackwater |

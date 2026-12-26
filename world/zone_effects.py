@@ -657,12 +657,12 @@ WISHING_WELL = {
     "weather": [{"layer": "atm_golden_motes", "strength": 0.34, "floor": 0.2, "tile": 16, "speed": (1, -3)}],
     "glows": {"strength": 0.9},
 }
-#: the Snow Globe: the snow never quite settles, and there's a fire on somewhere (25 Dec 2026)
+#: the Glass Vale: the snow never quite settles, and there's a fire on somewhere (25 Dec 2026)
 SNOW_GLOBE = {
     "weather": [{"layer": "wx_snow_light", "strength": 0.3, "floor": 0.14, "tile": 14, "speed": (4, 16)}],
     "glows": {"strength": 0.9},
 }
-#: the Mantelpiece: dust in the firelight, and it's indoors
+#: the Giant's Hall: dust in the firelight, and it's indoors
 MANTELPIECE = {
     "weather": [{"layer": "atm_golden_motes", "strength": 0.26, "floor": 0.14, "tile": 18, "speed": (2, -3)}],
     "glows": {"strength": 0.9},

@@ -57,14 +57,13 @@ PLANS[PUMP] = dict(
 PLANS[MOUTH] = dict(
     seed=3303,
     rooms={
-        "The Doorstep": room(rect(66, 92, 86, 107, 4), "sand", edge=[("stv_buoy", 3), ("dw_bone_heap", 3)]), "The Shell": room(lobes((76, 58, 38, 28)), "shingle", edge=[("stv_boat_wreck", 5), ("stv_cargo_net", 3), ("dw_bone_heap", 3)]),
-        "The Left Claw": room(poly((8, 36), (10, 14), (26, 6), (44, 10), (32, 18), (30, 24), (44, 26), (40, 38), (24, 44)), "sand", edge=[("dw_bone_heap", 3), ("stv_buoy", 3)]), "The Right Claw": room(poly((144, 36), (142, 14), (126, 6), (108, 10), (120, 18), (122, 24), (108, 26), (112, 38), (128, 44)), "sand", edge=[("stv_barrel_stack", 3), ("stv_buoy", 3)]),
-        "_l1": room(lobes((16, 62, 7, 5)), "sand", **_bare), "_l2": room(lobes((18, 82, 7, 5)), "sand", **_bare), "_r1": room(lobes((136, 62, 7, 5)), "sand", **_bare), "_r2": room(lobes((134, 82, 7, 5)), "sand", **_bare), "_back": room(lobes((76, 50, 18, 12)), "rock", **_bare),
+        "The Doorstep": room(lobes((76, 96, 13, 8)), "sand", edge=[("stv_buoy", 3), ("dw_bone_heap", 3)]), "The Shell": room(lobes((74, 56, 34, 23), (98, 48, 15, 12)), "shingle", edge=[("stv_boat_wreck", 5), ("stv_cargo_net", 3), ("dw_bone_heap", 3)]),
+        "The Long Pools": room(poly((8, 70), (20, 58), (38, 60), (46, 74), (42, 96), (24, 102), (10, 92)), "sand", edge=[("dw_bone_heap", 3), ("stv_buoy", 3)]), "The Wrack Line": room(poly((112, 30), (128, 24), (144, 32), (146, 54), (134, 62), (116, 54)), "sand", edge=[("stv_barrel_stack", 3), ("stv_buoy", 3)]), "The Sill": room(lobes((62, 14, 18, 9)), "rock", edge=[("stv_cargo_net", 3)]), "_back": room(lobes((74, 50, 18, 12)), "rock", **_bare),
     },
-    links=[([(76, 96), (76, 82)], 13, "sand"), ([(50, 42), (34, 36)], 10, "sand"), ([(102, 42), (118, 36)], 10, "sand"), ([(42, 60), (18, 62)], 6, "sand"), ([(46, 72), (20, 81)], 6, "sand"), ([(110, 60), (134, 62)], 6, "sand"), ([(106, 72), (132, 81)], 6, "sand")],
-    pools=[(54, 64, 6, 4, 0), (98, 64, 6, 4, 0), (76, 74, 7, 3, 0)], water=(FE + "sea_shallow", .9, FE + "sea_mid", .9), solid_pools=0.8,
-    floors={"sand": (FE + "deep_sand", 1.3), "shingle": ("backwater/shingle_even", .85), "rock": ("backwater/tide_rock_even", .9)}, walls={"wall": (FE + "sea_cliff", .42)}, glows=[("rock", (190, 230, 255), 3.0, .12)],
-    bosses=[(76, 48, "The Landlord of the Low Tide")], final="The Landlord of the Low Tide", fixed_spawns=False, dressing=[*each(4, ("ek_signpost", 58, 56), ("ek_signpost", 94, 56), ("ek_signpost", 70, 90))], bits=[], chests=[(16, 62), (134, 82)],
+    links=[([(76, 96), (76, 108)], 13, "sand"), ([(76, 92), (75, 76)], 13, "sand"), ([(52, 66), (36, 76)], 10, "sand"), ([(106, 46), (122, 42)], 10, "sand"), ([(68, 36), (64, 22)], 9, "rock"), ([(76, 14), (104, 18), (122, 32)], 7, "rock")],
+    pools=[(24, 76, 8, 6, 0), (34, 90, 6, 4, 0), (96, 62, 6, 4, 0), (54, 60, 5, 4, 0), (134, 44, 6, 7, 0)], water=(FE + "sea_shallow", .9, FE + "sea_mid", .9), solid_pools=0.8,
+    floors={"sand": (FE + "deep_sand", 1.3), "shingle": ("backwater/shingle_even", .85), "rock": ("backwater/tide_rock_even", .9)}, walls={"wall": (FE + "sea_cliff", .42)}, glows=[("rock", (190, 230, 255), 3.0, .14)],
+    bosses=[(74, 48, "The Landlord of the Low Tide")], final="The Landlord of the Low Tide", fixed_spawns=False, dressing=[*each(4, ("ek_signpost", 58, 54), ("ek_signpost", 90, 54), ("ek_signpost", 68, 88))], bits=[], chests=[(16, 88), (122, 32), (56, 14)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
 FL, HE, CR, SD, WC, PN = "Homeward Drop", "Hill Herring", "Captain's Man", "Salvage Hand", "Wall-Climbing Crayfish", "Font Maiden"

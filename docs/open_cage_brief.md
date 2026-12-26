@@ -8,7 +8,7 @@ Nobody knows who hung it. There was a bird in it that everybody calls Her, and o
 
 | | |
 |---|---|
-| Map | The Open Cage, 208x200 (`tools/handbuilt_home_open_cage.py`): the bars are roads, and there's a perch, a swing, a mirror, a bell, two dishes and a tray |
+| Map | The Open Cage, 208x200 (`tools/handbuilt_home_open_cage.py`): an old Aetherian aviary, a garden half a mile across under a dome of gold bars. The people in it call its parts after a birdcage's: the Perch is the promenade, the Swing's the high nest, the Mirror and the Water Dish are pools, and the Bell's a tower |
 | Ways in | A rope bridge from the west of the Gilded Canopy, and a marble gate on the Lenswold's landing terrace |
 | Town | Husk: inn, shop, smith, mailbox, tailoring, leatherworking and cooking |
 | Dungeon | The Clutch, 15-19, an egg with a crack across it: the Weaver, Auntie Magpie, Somebody Else's Egg, What Was Going to Be a Bird, the Cuckoo; on heroic, the One That Jumped |

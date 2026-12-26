@@ -24,7 +24,7 @@ FOUR CLAIMS:
      This is the half that fails quietly: max_health_pct is a FRACTION in the
      bonus pool while the kits author percent points, so an unconverted 10
      reads as +1000%. Measured before the fix: Dan's health went 388 -> 5236.
-  3. ASHER COLEMAN GETS NOTHING. His book is exactly his two abilities.
+  3. ASHER GETS NOTHING. His book is exactly his two abilities.
   4. Kit and racial abilities land in the spellbook's CORE tab, where the
      data file says they belong.
 
@@ -170,7 +170,7 @@ def main():
         return 1
 
     print("  every recruit holds their kit, the passives move real stats by the "
-          "right amount,\n  and Asher Coleman is untouched")
+          "right amount,\n  and Asher is untouched")
     print("\nPASS")
     return 0
 

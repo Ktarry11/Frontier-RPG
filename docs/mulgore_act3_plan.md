@@ -9,7 +9,7 @@ Agreed with Kyle on 5 Dec 2026:
 - **The survivors' cave** (Kyle, 5 Dec 2026, adding to the brief): five Earthborn who arrived in the Integration with
   no idea what was happening, and were **murdered, over and over, and kept coming back**. That's what broke them.
   Everything else that dies under the eclipse comes back as an abomination. These five come back as themselves. Nobody
-  knows why, and nobody in the game explains it (the wish embargo: they talk about what happened to them, never why).
+  knows why, and nobody in the game explains it (they talk about what happened to them, never why).
 
 - **A full mission to reclaim Mulgore** (Kyle, 5 Dec 2026: "I want this to feel like a full mission to reclaim
   mulgore, hence the town being Eclipsed T until bloodhoof is liberated which is HUGE for the 4th attempt"). Eclipsed
@@ -80,7 +80,7 @@ is very wrong.
 looking for the edge. In Act 5 there's **a body, and it's Augie's**, and he doesn't get up: the first of them who
 stayed dead. Ruth doesn't add a mark for him, and the cookfire is lit. (If Joel was left behind, he's the one who won't look at you.)
 
-**Guards on this:** suggestion only, no gore described in dialogue or quest text, no one ever names it. The wish embargo
+**Guards on this:** suggestion only, no gore described in dialogue or quest text, no one ever names it. The usual rule
 holds: they talk about what happened to them, never why. The art shows the cave (the fire, the wall, the sorted
 bones) as supernatural horror, the way Mulgore's sheets already handle it.
 

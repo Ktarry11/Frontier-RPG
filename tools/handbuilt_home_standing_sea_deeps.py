@@ -13,7 +13,7 @@ HARD CONTRACTS (world/homebrew_zones.py): DOOR, START and OUTSIDE.
 from tools.cave_kit import CaveKit, lobes, poly, rect, room
 from tools.handbuilt_mythic_wings import each
 
-BIG, DRUM, BOX = "The Big One", "The Big Drum", "The Squeezebox"
+BIG, DRUM, BOX = "The Big One", "The Thunder Hole", "The Breathing Cave"
 FLOORS = (BIG, DRUM, BOX)
 FRIDAY, SEA = "Under the Wave", "The Standing Sea"
 REGION = {BIG: SEA, DRUM: FRIDAY, BOX: SEA}
@@ -24,7 +24,7 @@ OUTSIDE = {BIG: (150, 26), DRUM: (72, 146), BOX: (200, 74)}
 FAST = (84, 92)
 DESC = {
     BIG: "You're inside the wave. It's green, and it's cold, and there are ships hanging in it with their lamps still lit. It's very quiet. It's the quiet that you get in a room when somebody's holding up one finger, and everybody's stopped to hear.",
-    DRUM: "It's round, and the floor gives. You put your foot down, and it says 'boom', a long way under you. Something in here says 'boom' back.",
+    DRUM: "It's a sea cave, and the swell gets in underneath it. You put your foot down, and it says 'boom', a long way under you, and there's a puff of spray up at the back. Then something in here says 'boom' back.",
     BOX: "It's all folds. The walls go in, and they go out, and there's a wind that goes up it and comes down it again. It's very nearly a tune.",
 }
 WT, FE, MG = "worldtree/ground/", "feralas/ground/", "moonglade/ground/"
@@ -47,18 +47,17 @@ PLANS[BIG] = dict(
 )
 PLANS[DRUM] = dict(
     seed=3702,
-    rooms={"The Way In": room(rect(51, 88, 69, 110, 2), "sand", edge=[("sn_driftwood_salt", 3)]), "The Skin": room(lobes((60, 50, 38, 34)), "rim", edge=[]), "_skin": room(lobes((60, 50, 31, 27)), "skin", **_bare),
-           "_stick1": room(poly((30, 20), (35, 17), (92, 64), (88, 70)), "stick", **_bare), "_nob1": room(lobes((33, 19, 5, 5)), "stick", **_bare), "_stick2": room(poly((90, 20), (85, 17), (28, 64), (32, 70)), "stick", **_bare), "_nob2": room(lobes((87, 19, 5, 5)), "stick", **_bare)},
-    links=[([(60, 98), (60, 74)], 13, "sand")], pools=[], floors={"sand": (FE + "fe_beach_sand", .85), "rim": (WT + "wt_carved_bark", .85), "skin": ("sky/ground/sk_lake_sand", .95), "stick": (WT + "wt_heartwood_floor", .9)}, walls={"wall": (FE + "fe_sea_cliff", .45)}, glows=[("skin", (255, 220, 170), 3.0, .08)],
-    bosses=[(60, 38, "Old Thump, Who Keeps Time")], final="Old Thump, Who Keeps Time", fixed_spawns=False, dressing=[], bits=[], chests=[(28, 52), (92, 52)],
+    rooms={"The Way In": room(lobes((60, 98, 12, 9)), "sand", edge=[("sn_driftwood_salt", 3)]), "The Skin": room(lobes((58, 50, 36, 26), (84, 38, 16, 13)), "shelf", edge=[("cv_tide_rocks", 4), ("cv_driftwood", 3)]), "_wet": room(lobes((58, 48, 22, 15)), "wet", **_bare), "The Blowhole": room(lobes((22, 18, 12, 9)), "sand", edge=[("cv_tide_rocks", 4)])},
+    links=[([(60, 98), (60, 110)], 13, "sand"), ([(60, 94), (59, 74)], 13, "sand"), ([(38, 34), (28, 24)], 9, "shelf")], pools=[(34, 58, 8, 5, 0), (84, 58, 8, 5, 0), (90, 34, 6, 4, 0)], water=(FE + "fe_sea_shallow", .95, FE + "fe_sea_mid", .95), solid_pools=0.8,
+    floors={"sand": (FE + "fe_beach_sand", .8), "shelf": ("caverns/ground/cv_g1_19", .9), "wet": ("caverns/ground/cv_g1_15", .85)}, walls={"wall": (FE + "fe_sea_cliff", .45)}, glows=[("wet", (170, 230, 255), 4.0, .18)],
+    bosses=[(60, 42, "Old Thump, Who Keeps Time")], final="Old Thump, Who Keeps Time", fixed_spawns=False, dressing=[*each(11, ("cv_splash", 58, 32)), *each(5, ("stv_boat_wreck", 30, 44))], bits=[], chests=[(18, 18), (92, 46)],
 )
-_PLEATS = {f"_p{i}": room(rect(42 + i * 9, 14 + (6 if i % 2 else 0), 50 + i * 9, 62 - (6 if i % 2 else 0), 1), "red" if i % 2 == 0 else "dark", **_bare) for i in range(8)}
 PLANS[BOX] = dict(
     seed=3703,
-    rooms={"The Way In": room(rect(69, 64, 87, 86, 2), "sand", edge=[("fe_clam_basin", 3)]), "The Folds": room(rect(40, 16, 116, 60, 1), "dark", edge=[]), **_PLEATS, "The Buttons": room(rect(10, 10, 40, 66, 5), "wood", edge=[]), "The Keys": room(rect(114, 10, 146, 66, 5), "wood", edge=[]),
-           **{f"_b{i}{j}": room(lobes((18 + i * 7, 20 + j * 9, 2, 2)), "pearl", **_bare) for i in range(3) for j in range(5)}, **{f"_k{j}": room(rect(126, 15 + j * 7, 142, 20 + j * 7, 0), "pearl", **_bare) for j in range(7)}},
-    links=[([(78, 76), (78, 50)], 13, "sand"), ([(34, 38), (122, 38)], 15, "dark")], pools=[], floors={"sand": (FE + "fe_beach_sand", .8), "red": (WT + "wt_carved_bark", .9), "dark": (WT + "wt_rot_bark", .6), "wood": (WT + "wt_heartwood_floor", .75), "pearl": ("cold_lands/ground/cl_snow_wind", .95)}, walls={"wall": (FE + "fe_sea_deep", .34)}, glows=[("pearl", (255, 245, 225), 2.0, .12)],
-    bosses=[(24, 38, "The Eel With a Tune in Him")], final="The Eel With a Tune in Him", fixed_spawns=False, dressing=[], bits=[], chests=[(136, 38), (120, 16)],
+    rooms={"The Way In": room(lobes((78, 74, 12, 8)), "sand", edge=[("fe_clam_basin", 3)]), "The Folds": room(poly((44, 22), (70, 12), (104, 16), (118, 32), (108, 52), (76, 56), (48, 48)), "shelf", edge=[("fe_clam_basin", 3), ("cv_tide_rocks", 4)]), "The Low Note": room(lobes((22, 38, 16, 17)), "deep", edge=[("sea_tube_sponges", 5)]), "The High Notes": room(lobes((138, 24, 12, 13)), "sand", edge=[("sea_tube_sponges", 5)])},
+    links=[([(78, 74), (78, 86)], 13, "sand"), ([(78, 68), (78, 48)], 13, "sand"), ([(50, 36), (30, 38)], 13, "shelf"), ([(112, 32), (130, 26)], 9, "shelf")], pools=[(98, 34, 7, 5, 0)], water=(FE + "fe_sea_shallow", .95, FE + "fe_sea_mid", .95), solid_pools=0.8,
+    floors={"sand": (FE + "fe_beach_sand", .8), "shelf": ("caverns/ground/cv_g1_19", .95), "deep": (FE + "fe_sea_deep", .95)}, walls={"wall": (FE + "fe_sea_deep", .34)}, glows=[("deep", (150, 220, 255), 4.0, .2)],
+    bosses=[(22, 38, "The Eel With a Tune in Him")], final="The Eel With a Tune in Him", fixed_spawns=False, dressing=[*each(8, ("sea_tube_sponges", 20, 26), ("sea_tube_sponges", 78, 18)), *each(6, ("sea_sea_fan", 60, 24), ("sea_sea_fan", 104, 46))], bits=[], chests=[(142, 26), (58, 44)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
 BA, LF, CW, SG, SK = "Sailor, Still Bailing", "Lantern-Fish That Got Lost", "Pocket of Cold Water", "Siren Who's Forgotten Hers", "Crab in the Captain's Hat"

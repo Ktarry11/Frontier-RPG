@@ -16,9 +16,9 @@ from tools.cave_kit import CaveKit, lobes, poly, rect, room
 from tools.handbuilt_mythic_wings import each
 from tools.handbuilt_mythic_wings_4 import _arc
 
-DANDY, BUCKET, CAKE = "The Unanswered", "The Bucket", "The Birthday"
+DANDY, BUCKET, CAKE = "The Unanswered", "The Frog's Well", "The Birthday Table"
 FLOORS = (DANDY, BUCKET, CAKE)
-PENNY, STAR = "The Penny", "The Falling Star"
+PENNY, STAR = "The Sunken Queen", "The Falling Star"
 REGION = {DANDY: STAR, BUCKET: PENNY, CAKE: STAR}
 SIZE = {DANDY: (176, 184), BUCKET: (112, 112), CAKE: (132, 116)}
 DOOR = {DANDY: (88, 183), BUCKET: (56, 111), CAKE: (66, 115)}
@@ -27,8 +27,8 @@ OUTSIDE = {DANDY: (72, 96), BUCKET: (176, 66), CAKE: (204, 104)}
 FAST = (88, 76)
 DESC = {
     DANDY: "It's a round stone hall, and it's very quiet, and it's full of lamps. There's one for every wish that couldn't be granted. Some of them have gone out. Somebody's written on a card for each of them, and they've all got the same word on, and it's 'Sorry'.",
-    BUCKET: "It's the bucket. It's wood, and there's a hoop round it, and it's hanging a little bit to the one side. Somebody's left it a third full. There's a pair of eyes in the water, and they're looking at you as if you might be royalty.",
-    CAKE: "It's icing. It's up to your ankles. There are five candles, each of them as tall as a church, and four of them have been blown out. There's writing on it, in blue, and it says 'Happy Birth', and then it runs out of cake.",
+    BUCKET: "It's a well inside a well. The walls are old round brick, and there's moss all the way up, and there's a wooden landing with a bucket on a hook. Somebody's left a comb on the side. There's a pair of eyes in the water, and they're looking at you as if you might be royalty.",
+    CAKE: "It's a long room, and it's been got ready for a party. There's bunting up, and there's a table with forty places laid, and nobody ever sat down. There are five candles at the far end, in iron stands, each of them as tall as a door. Four of them have been blown out.",
 }
 WT, FE, CS, SK, CL, MG = "worldtree/ground/", "feralas/ground/", "caelora/ground/", "sky/ground/", "cold_lands/ground/", "moonglade/ground/"
 _bare = dict(edge=[], bits=[])
@@ -55,18 +55,17 @@ PLANS[DANDY] = dict(
 )
 PLANS[BUCKET] = dict(
     seed=3802,
-    rooms={"The Way In": room(rect(47, 92, 65, 106, 2), "sand", edge=[]), "The Bucket": room(poly((22, 40), (90, 40), (82, 94), (30, 94)), "wood", edge=[("ip_barrel_stack", 3)]), "_hoop": room(rect(24, 52, 88, 57, 0), "iron", **_bare), "_hoop2": room(rect(27, 78, 85, 83, 0), "iron", **_bare), "_wet": room(lobes((56, 45, 33, 7)), "water", **_bare)},
-    links=[([(56, 98), (56, 88)], 13, "sand"), (_arc(56, 42, 36, 32, 180, 360, 30), 7, "iron"), ([(56, 12), (56, 4)], 5, "rope")], pools=[], floors={"sand": (CS + "cs_gold_sand", .85), "wood": (WT + "wt_heartwood_floor", .8), "iron": (SK + "ab_iron_plates", .7), "water": (CS + "cs_wellstone_water", .8), "rope": ("southern_needles/materials/sn_rope_matting", .85)}, walls={"wall": ("plaguelands/ground/pl_mossy_flag", .4)}, glows=[("water", (160, 220, 255), 3.0, .16)],
-    bosses=[(56, 54, "The Frog, Not a Prince")], final="The Frog, Not a Prince", fixed_spawns=False, dressing=[], bits=[], chests=[(24, 28), (76, 88)],
+    rooms={"The Way In": room(rect(47, 92, 65, 106, 2), "brick", edge=[]), "The Landing": room(rect(36, 72, 76, 86, 1), "wood", edge=[("ip_barrel_stack", 3)]), "The Well Floor": room(lobes((54, 42, 34, 27), (80, 34, 20, 18)), "moss", edge=[("mg_lily_cluster", 3)]), "The Pantry": room(rect(4, 74, 24, 92, 1), "brick", edge=[("ip_barrel_stack", 3)])},
+    links=[([(56, 98), (56, 108)], 11, "brick"), ([(56, 96), (56, 80)], 13, "wood"), ([(56, 76), (56, 60)], 13, "wood"), ([(40, 80), (18, 82)], 7, "wood")], pools=[(72, 32, 17, 10, 0), (30, 46, 5, 4, 0)], water=(MG + "mg_lake_moonstone", 1.0, MG + "mg_lake_deep", .9), solid_pools=0.8,
+    floors={"brick": ("plaguelands/ground/pl_mossy_flag", .9), "wood": (WT + "wt_heartwood_floor", .8), "moss": (FE + "fe_moss_stones", .8)}, walls={"wall": ("plaguelands/ground/pl_mossy_flag", .4)}, glows=[("pool", (160, 220, 255), 3.0, .2), ("moss", (200, 240, 220), 2.0, .1)],
+    bosses=[(52, 48, "The Frog, Not a Prince")], final="The Frog, Not a Prince", fixed_spawns=False, dressing=[*each(8, ("gz_buckets_rope", 44, 28)), *each(4, ("mg_lily_cluster", 60, 30), ("mg_lily_cluster", 82, 40))], bits=[], chests=[(10, 84), (92, 46)],
 )
-_CX = (26, 46, 66, 86, 106)
 PLANS[CAKE] = dict(
     seed=3803,
-    rooms={"The Plate": room(lobes((66, 98, 58, 9)), "plate", edge=[]), "The Cake": room(rect(16, 52, 116, 96, 4), "sponge", edge=[]), "_jam": room(rect(16, 72, 116, 77, 0), "jam", **_bare), "The Icing": room(rect(14, 44, 118, 58, 3), "icing", **_bare), **{f"_drip{i}": room(rect(x - 4, 56, x + 4, 56 + 6 + (i * 5) % 9, 3), "icing", **_bare) for i, x in enumerate((24, 40, 58, 78, 96, 110))},
-           **{f"_c{i}": room(rect(x - 4, 20, x + 4, 46, 1), "blue" if i % 2 else "pink", **_bare) for i, x in enumerate(_CX)}, "The Flame": room(poly((66, 4), (72, 12), (71, 18), (66, 21), (61, 18), (60, 12)), "flame", **_bare)},
-    links=[([(66, 100), (66, 112)], 13, "plate"), ([(66, 98), (66, 80)], 13, "plate")], pools=[],
-    floors={"plate": (CS + "cs_star_tiles", .75), "sponge": (CS + "cs_gold_sand", .88), "jam": ("plaguelands/ground/pl_cathedral_runner", .9), "icing": (CL + "cl_snow_wind", .96), "pink": ("plaguelands/ground/pl_cathedral_runner", 1.0), "blue": (SK + "ab_blue_carpet", .95), "flame": (SK + "ae_gold_floor", 1.0)}, walls={"wall": ("deadwind/ground/dw_rock_wall", .34)}, glows=[("flame", (255, 200, 100), 9.0, .5), ("icing", (255, 246, 240), 2.0, .1)],
-    bosses=[(66, 36, "The Candle That Won't Go Out")], final="The Candle That Won't Go Out", fixed_spawns=False, dressing=[], bits=[], chests=[(26, 28), (106, 28)],
+    rooms={"The Hall Door": room(rect(54, 92, 78, 108, 1), "wood", edge=[]), "The Long Table": room(rect(14, 46, 118, 86, 3), "wood", edge=[("ip_barrel_stack", 3), ("ip_trunk", 3)]), "_cloth": room(rect(30, 58, 102, 74, 1), "cloth", **_bare), "The Top End": room(poly((34, 14), (98, 14), (106, 26), (98, 40), (34, 40), (26, 26)), "stone", edge=[])},
+    links=[([(66, 98), (66, 112)], 13, "wood"), ([(66, 94), (66, 80)], 13, "wood"), ([(66, 50), (66, 34)], 15, "stone")], pools=[],
+    floors={"wood": (WT + "wt_heartwood_floor", .74), "cloth": ("plaguelands/ground/pl_cathedral_runner", .85), "stone": (CS + "cs_star_tiles", .75)}, walls={"wall": ("deadwind/ground/dw_rock_wall", .4)}, glows=[("stone", (255, 200, 100), 6.0, .3), ("cloth", (255, 214, 150), 2.4, .12)],
+    bosses=[(66, 28, "The Candle That Won't Go Out")], final="The Candle That Won't Go Out", fixed_spawns=False, dressing=[*each(6, *[("dm_banquet_w", x, 64) for x in (36, 52, 80, 96)]), *each(5, ("sn_streamers", 30, 50), ("sn_streamers", 66, 50), ("sn_streamers", 102, 50)), *each(8, ("sm_candelabra", 38, 24), ("sm_candelabra", 50, 20), ("sm_candelabra", 82, 20), ("sm_candelabra", 94, 24)), *each(11, ("sm_candelabra", 66, 22))], bits=[], chests=[(20, 80), (112, 80)],
 )
 _SPREAD = ((0, 0), (3, 1), (-3, 1), (1, 4), (-2, -3))
 GF, FL, HW, AP, SE = "Lamp-Moth", "Dust of an Old Wish", "Half a Wish", "Second Thought", "Wish That Wants to Go"

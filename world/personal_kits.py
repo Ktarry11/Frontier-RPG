@@ -34,11 +34,10 @@ INNATE. No ranks, no talent gate, no level requirement, per the data's own
 docstring. You have them because you are you.
 
 =============================================================================
-ASHER COLEMAN IS EXCLUDED, DELIBERATELY
+ASHER IS EXCLUDED, DELIBERATELY
 =============================================================================
 
-Kyle, 6 Nov: "dont touch Asher, he is a going to be a raid boss and religious
-family annihilator. we can leave him as a treat later." He has no entry in
+Kyle, 6 Nov: "dont touch Asher." He has no entry in
 personal_kits.json and must not gain one here: his ability book is exactly his
 two unique abilities (world/recruit_manager.build_asher_ability_book) and
 tools/qa_asher_locked.py hash-locks his record. Keyed by recruit_id, this file

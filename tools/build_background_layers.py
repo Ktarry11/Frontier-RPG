@@ -24,7 +24,7 @@ THE BAR, checked before anything is written:
   * the tics Kyle named: "the X of Y" summing-up phrases, "X because Y" reveal sentences, "not X but Y" turns, "the
     kind of man who" labels;
   * no four-word run shared by three or more recruits, so the roster doesn't read as one writer in different hats;
-  * the banned words ("Theodoric", "Primordial"), and Asher Coleman is never touched.
+  * the banned words ("Theodoric", "Primordial"), and Asher is never touched.
 """
 import collections
 import importlib
