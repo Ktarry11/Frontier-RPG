@@ -46,9 +46,9 @@ class MenuScreen(BaseScreen):
         self.world_shot = None          # the frame the game was showing when it opened, drawn dimmed behind
         pw, ph = 280, 56
         px = SCREEN_WIDTH // 2 - pw // 2
-        py = SCREEN_HEIGHT // 2 - 2 * (ph + 12)
+        py = SCREEN_HEIGHT // 2 - 5 * (ph + 12) // 2 - 6
         self.pause_buttons = {k: pygame.Rect(px, py + i * (ph + 12) + 40, pw, ph)
-                              for i, k in enumerate(("resume", "save", "load", "coop", "title"))}
+                              for i, k in enumerate(("resume", "save", "load", "coop", "alone", "title"))}
         #: the Co-op panel (ui/coop_panel.py) while it's open over the in-game menu
         self.coop_panel = None
 
@@ -169,6 +169,14 @@ class MenuScreen(BaseScreen):
         elif b["coop"].collidepoint(pos):
             from ui.coop_panel import CoopPanel
             self.coop_panel = CoopPanel(self.renderer, self.state_manager)
+        elif b["alone"].collidepoint(pos):
+            # companions who play their own turns: off unless somebody wants it (combat/autoplay.py)
+            from combat import autoplay
+            hero = self.state_manager.player
+            on = not autoplay.allowed(hero)
+            autoplay.allow(hero, self.state_manager.get_party(), on)
+            self._notify("Each companion has a button for it on the Party screen now. You're still playing all of them until you press one." if on
+                         else "You're playing everybody's turns again.")
         elif b["title"].collidepoint(pos):
             self.in_game = False
             self.slot_mode = None
@@ -203,10 +211,15 @@ class MenuScreen(BaseScreen):
             coop_label = f"Co-op ({co.count} playing)" if co.connected else "Co-op"
         except Exception:                                       # noqa: BLE001
             coop_label = "Co-op"
+        from combat import autoplay
+        alone_label = "Companions fight alone: " + ("On" if autoplay.allowed(self.state_manager.player) else "Off")
         for key, label in (("resume", "Resume"), ("save", "Save Game"), ("load", "Load Game"),
-                           ("coop", coop_label), ("title", "Quit to Title")):
+                           ("coop", coop_label), ("alone", alone_label), ("title", "Quit to Title")):
             self.renderer.draw_button(screen, b[key], label)
         if self.message:
+            strip = pygame.Rect(0, 0, self.renderer.font_normal.size(self.message)[0] + 40, 30)
+            strip.center = (SCREEN_WIDTH // 2, panel.bottom + 32)
+            pygame.draw.rect(screen, (16, 18, 30), strip, border_radius=6)
             self.renderer.draw_text(screen, self.message, (SCREEN_WIDTH // 2, panel.bottom + 24),
                                     color=self.message_color, center=True)
 

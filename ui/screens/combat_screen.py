@@ -459,6 +459,8 @@ class CombatScreen(BaseScreen):
                 _coop_names = _h.assemble(party, get_groups().leader())
             except Exception as exc:                            # noqa: BLE001
                 print(f"co-op fight: couldn't add the group: {exc}")
+        from combat import autoplay
+        autoplay.get_ready(party)                       # whoever fights alone has put their own stances and blessings up
         self.combat_engine = CombatEngine(player, enemy, party=party,
                                           enemies=enemies, zone=combat_zone_key)  # loot_dropped resets to None here
         self.combat_engine.loot_window = _h is None     # and to pick up what dropped (ui/victory_window.py)
@@ -773,6 +775,9 @@ class CombatScreen(BaseScreen):
             mouse_pos = event.pos
             player = self.state_manager.player
             
+            if self._click_alone_tag(mouse_pos):
+                return
+
             # The player controls EVERY party member (FF-style), so the gate
             # is "is an ally acting", not "is the player acting".
             if not self._acting_member():
@@ -889,8 +894,42 @@ class CombatScreen(BaseScreen):
             # connected, the turn isn't ours to take here, except while coop/fight.py is doing their choice
             if self._coop_friend_turn(actor):
                 return None
+            from combat import autoplay
+            if autoplay.acting_alone(self.combat_engine, actor):
+                return None                 # a companion who's playing their own turn (combat/autoplay.py)
             return actor
         return None
+
+    #: how long somebody who fights alone thinks about it, so that you can follow what's going on
+    ALONE_SECONDS = 0.7
+
+    def _take_turn_alone(self, actor, dt):
+        """A companion set to fight alone takes the turn. True while it's theirs."""
+        from combat import autoplay
+        engine = self.combat_engine
+        if actor is None or not engine.is_active or not engine.is_ally(actor) or not autoplay.acting_alone(engine, actor) \
+                or self._coop_friend_turn(actor):
+            self._alone_wait = 0.0
+            return False
+        self._alone_wait = getattr(self, "_alone_wait", 0.0) + dt
+        if self._alone_wait < self.ALONE_SECONDS:
+            return True
+        self._alone_wait = 0.0
+        before = len(engine.combat_log)
+        autoplay.take_turn(engine, actor)
+        self.message_log.extend(engine.combat_log[before:])
+        return True
+
+    def _click_alone_tag(self, pos):
+        """The tag on a companion's card: play them yourself for this fight, or hand them back."""
+        for rect, member in getattr(self, "_alone_tags", []):
+            if rect.collidepoint(pos):
+                from combat import autoplay
+                yours = autoplay.take_back(self.combat_engine, member)
+                self.targeting_mode = None
+                self.message_log.append(f"You're playing {member.name} for the rest of this fight." if yours else f"{member.name} is fighting alone again.")
+                return True
+        return False
 
     # ------------------------------------------------------------ co-op group fights (coop/fight.py)
     def _coop_fights(self):
@@ -1591,6 +1630,9 @@ class CombatScreen(BaseScreen):
             self.combat_engine.execute_monster_action()
             new_lines = self.combat_engine.combat_log[before:]
             self.message_log.extend(new_lines)
+            return
+
+        self._take_turn_alone(actor, dt)
     
     # ------------------------------------------------------------------
     # STATUS EFFECT DISPLAY
@@ -2349,6 +2391,8 @@ class CombatScreen(BaseScreen):
         from entities.party import FRONT_ROW
         from combat.abilities import get_class_resource, get_class_secondary_resource, ResourceType
 
+        from combat import autoplay as _autoplay
+        self._alone_tags = []
         strip_bottom = self._hotbar_panel_top() - 10  # clears the real hotbar panel top with a small gap
         card_h = self.PARTY_CARD_H
         card_gap = 12
@@ -2426,6 +2470,17 @@ class CombatScreen(BaseScreen):
                 pygame.draw.rect(screen, (240, 170, 60), tag_rect, 1)
                 self.renderer.draw_text(screen, tag, (tag_rect.centerx, tag_rect.y + 1), color=(255, 215, 140),
                                         size="small", center=True)
+
+            # somebody who can fight alone wears a tag, and clicking it takes them back for this fight (combat/autoplay.py)
+            if _autoplay.is_on(member, party.player) and member.is_alive():
+                alone = _autoplay.acting_alone(self.combat_engine, member)
+                word, tone = ("ALONE", (120, 200, 235)) if alone else ("YOU", (236, 206, 130))
+                tag_rect = pygame.Rect(0, 0, self.renderer.font_small.size(word)[0] + 12, 18)
+                tag_rect.topright = (card_rect.right - (42 if _warned else 6), card_rect.y + 5)
+                pygame.draw.rect(screen, (14, 18, 30), tag_rect, border_radius=4)
+                pygame.draw.rect(screen, tone, tag_rect, 1, border_radius=4)
+                self.renderer.draw_text(screen, word, (tag_rect.centerx, tag_rect.y + 1), color=tone, size="small", center=True)
+                self._alone_tags.append((tag_rect, member))
 
             tx = card_rect.x + 8
             ty = card_rect.y + 6
