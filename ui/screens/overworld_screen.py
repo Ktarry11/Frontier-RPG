@@ -355,6 +355,10 @@ class OverworldScreen(BaseScreen):
                 self.state_manager.transition_to(GameState.PARTY)
                 return
             # The Soul (Runecrafting's runes go in it)
+            if event.key == pygame.K_v:          # the spellbook was the one button here with no key (26 Dec 2026)
+                self._release_movement_keys()
+                self.state_manager.transition_to(GameState.SKILLS)
+                return
             if event.key == pygame.K_o:
                 self._open_soul()
                 return
@@ -1130,12 +1134,7 @@ class OverworldScreen(BaseScreen):
             self._diff_blit(screen, label(v), 15, col, "bold" if i == pick else "regular", midtop=(cx, ty + 18))
 
     def _diff_button(self, screen, rect, text):
-        from ui import theme
-        hover = rect.collidepoint(pygame.mouse.get_pos())
-        self.renderer.draw_vgradient(screen, rect, theme.BTN_TOP_HOVER if hover else theme.BTN_TOP,
-                                     theme.BTN_BOTTOM_HOVER if hover else theme.BTN_BOTTOM)
-        pygame.draw.rect(screen, theme.FRAME_SELECTED if hover else theme.FRAME, rect, 1)
-        self._diff_blit(screen, text, 15, theme.TEXT_HEADING if hover else theme.TEXT, center=rect.center)
+        self.renderer.draw_button(screen, rect, text)
 
     def _render_difficulty(self, screen):
         """Experience, then monster health and damage for each of the four kinds of place, each set on its own from
@@ -1687,7 +1686,7 @@ class OverworldScreen(BaseScreen):
             ("map", "Map (M)"),
             ("party", "Party (P)"),
             ("quest", "Quest Journal (L)"),
-            ("skills", "Skills"),
+            ("skills", "Skills (V)"),
             ("professions", "Professions (K)"),
             # Kyle, 14 Nov 2026: "need some way to easily find our soul to apply runes" - it was only
             # reachable from a party member's buttons on the Party screen.

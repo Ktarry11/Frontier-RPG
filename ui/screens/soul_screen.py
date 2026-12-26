@@ -14,9 +14,9 @@ from ui.scrollbar import ScrollBar, GUTTER
 from ui import kit
 from ui import backdrops as _bd
 
-SLOT_X, SLOT_Y, SLOT_W, SLOT_H = 20, 110, 560, 96
+SLOT_X, SLOT_Y, SLOT_W, SLOT_H = 34, 110, 560, 96
 LIST_X = SLOT_X + SLOT_W + 30
-LIST_W = SCREEN_WIDTH - LIST_X - 20
+LIST_W = SCREEN_WIDTH - LIST_X - 34
 ROW_H = 54
 ROLE_COLOURS = {"tank": (120, 170, 230), "damage": (230, 120, 110), "healing": (130, 220, 140),
                 "any": (200, 190, 150)}
@@ -120,9 +120,9 @@ class SoulScreen(BaseScreen):
         who = self._who()
         _bd.fill(screen, "menu_camp", (10, 10, 16))
         kit.panel(screen, pygame.Rect(2, 2, SCREEN_WIDTH - 4, SCREEN_HEIGHT - 4), "case", 0.36, shadow=False, clasp=False, sheer=64)
-        kit.heading(self.renderer, screen, f"{who.name.upper()}'S SOUL", (34, 18))
+        kit.heading(self.renderer, screen, f"{who.name}'s Soul", (34, 18))
         self.renderer.draw_text(screen, "Three runes and one Capstone. Pick a slot, then a rune from your bags. "
-                                        "Imprinting over a rune destroys it.", (20, 66), color=(170, 170, 180))
+                                        "Imprinting over a rune destroys it.", (34, 60), color=(170, 170, 180))
         self.renderer.draw_button(screen, self.close_button, "Close")
 
         self.slot_rects = []

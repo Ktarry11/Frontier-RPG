@@ -484,7 +484,7 @@ class PartyScreen(BaseScreen):
             small = _orn("crest", w=44, h=44)
             screen.blit(small, (16, 16))
             tx = 68
-        self.renderer.draw_text(screen, "PARTY", (tx, 20),
+        self.renderer.draw_text(screen, "Party", (tx, 20),
                                 size="large", color=COLOR_GOLD)
         # the friendship test lives in the test menu's Friendship tab now (Kyle, 18 Dec 2026)
         for rect, label in ((self.close_button, "Close"),):
@@ -506,9 +506,9 @@ class PartyScreen(BaseScreen):
         self._render_roster(screen, party)
         self._render_detail(screen, party)
 
-        hint = ("Click a member to select | Rows change incoming damage | "
-                f"Benched members earn {int(BENCH_XP_RATIO * 100)}% XP | "
-                "ESC or P to close")
+        hint = ("Click somebody to pick them. Melee can't reach the back row while somebody's in front. "
+                f"Anybody on the bench earns {int(BENCH_XP_RATIO * 100)}% experience. "
+                "Esc or P closes this.")
         self.renderer.draw_text(screen, hint, (20, SCREEN_HEIGHT - 34),
                                 font_size=14, color=COLOR_MUTED)
 

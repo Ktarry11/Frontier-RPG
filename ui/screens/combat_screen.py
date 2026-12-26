@@ -8,6 +8,7 @@ from config import (
 )
 from core.game_states import GameState
 from ui.sprite_loader import get_creature_sprite
+from ui import kit
 from combat.combat_engine import CombatEngine
 from combat.status_effects import EffectType, is_displayable_buff
 from ui.screens.base_screen import BaseScreen
@@ -2033,9 +2034,13 @@ class CombatScreen(BaseScreen):
                 name_color = COLOR_GOLD
                 suffix = "  <-"
             else:
-                name_color = COLOR_RED
+                name_color = (255, 138, 118)
                 suffix = ""
 
+            # a dark plate behind the words, so they read over sand and snow as well as they do over a cave (26 Dec 2026)
+            back = pygame.Surface((card_w + 16, 82 if alive else 46), pygame.SRCALPHA)
+            pygame.draw.rect(back, (8, 10, 22, 165), back.get_rect(), border_radius=6)
+            screen.blit(back, (x - 8, y - 8))
             # Name plate, centered over the card.
             #
             # ONE LINE, NOT TWO. Kyle, 2026-10-31: "we could have something like Boss Name (lvl x)
@@ -2877,7 +2882,7 @@ class CombatScreen(BaseScreen):
             panel_surf.fill((6, 6, 10, 220))
             screen.blit(panel_surf, log_panel.topleft)
 
-        self.renderer.draw_text(screen, "Combat Log", (center_x, center_y), size="large", color=COLOR_GOLD)
+        self.renderer.draw_text(screen, "Combat Log", (center_x, center_y), font_size=20, color=COLOR_GOLD)
         # THE UNMAPPED's affixes on this fight (combat/encounters/unmapped.py), along the log's heading
         _um = next((sc for sc in getattr(self.combat_engine, "_encounters", []) or []
                     if type(sc).__name__ == "UnmappedRule"), None)
@@ -3429,7 +3434,7 @@ class CombatScreen(BaseScreen):
         second column rather than shrink past clickable. The ally side has room
         for two columns before the enemy panel.
         """
-        top, bottom = 120, SCREEN_HEIGHT - 70
+        top, bottom = 120, SCREEN_HEIGHT - 84
         avail = bottom - top
         if count <= 0:
             return []
@@ -3455,38 +3460,39 @@ class CombatScreen(BaseScreen):
         first time a Necromancer brought four minions.
         """
         compact = rect.height < 62
-        self.renderer.draw_text(screen, combatant.name, (rect.x + 10, rect.y + 4),
-                                size="small", color=text_color)
+        r = max(15, min(27, rect.height // 2 - 5))
+        self.renderer.draw_class_portrait(screen, (rect.x + 12 + r, rect.centery), r, self._timeline_face(combatant, r * 2), border_color=text_color, border_width=2)
+        x = rect.x + 24 + 2 * r
+        self.renderer.draw_text(screen, combatant.name, (x, rect.y + 5), size="small", color=text_color)
         if not compact:
-            self.renderer.draw_text(screen, subtitle, (rect.x + 10, rect.y + 22),
-                                    size="small", color=text_color)
-        bar_h = 16 if compact else 26
-        bar_y = rect.bottom - bar_h - 6
-        # Buff icons only get their own gutter when the row is wide enough to spare
-        # one; in a three-column layout the bar needs the whole width.
-        roomy = rect.width >= 300
-        bar_w = max(50, rect.width - (120 if roomy else 20))
-        self.renderer.draw_health_bar(screen, (rect.x + 10, bar_y),
-                                      combatant.current_health,
-                                      getattr(combatant, "health", None)
-                                      or combatant.max_health,
-                                      width=bar_w, height=bar_h,
-                                      bar_color=bar_color,
-                                      # "379/1379" overflows a narrow bar and reads as
-                                      # garbage on top of the next one.
-                                      show_text=bar_w >= 110)
+            self.renderer.draw_text(screen, subtitle, (x, rect.y + 23), size="small", color=kit.CREAM_DIM)
+        bar_h = 14 if compact else 22
+        bar_y = rect.bottom - bar_h - 7
+        roomy = rect.width >= 300                      # the buffs only get a gutter of their own where there's room for one
+        bar_w = max(50, rect.right - x - (112 if roomy else 12))
+        self.renderer.draw_health_bar(screen, (x, bar_y), combatant.current_health,
+                                      getattr(combatant, "health", None) or combatant.max_health, width=bar_w, height=bar_h, bar_color=bar_color,
+                                      show_text=bar_w >= 110)       # "379/1379" overflows a narrow bar
         if roomy:
-            self._draw_buff_icons(screen, combatant, (rect.right - 100, rect.y + 4))
+            self._draw_buff_icons(screen, combatant, (rect.right - 100, rect.y + 5))
 
     def _render_targeting(self, screen):
         """Render the targeting UI: highlight valid targets, store rects for hit-testing."""
-        screen.fill((20, 20, 20))
+        # over the battlefield, dimmed, in the same navy and gold as everything else. (It was a black page: 26 Dec 2026.)
+        if self.combat_background:
+            screen.blit(self.combat_background, (0, 0))
+        dim = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.SRCALPHA)
+        dim.fill((6, 9, 22, 150))
+        screen.blit(dim, (0, 0))
+        for x in (40, SCREEN_WIDTH - 440):
+            kit.panel(screen, pygame.Rect(x - 20, 66, 440, SCREEN_HEIGHT - 130), "case", 0.4, clasp=False)
         self._targeting_rects = []  # Track rects for hit-testing
         
         ability_id, slot_index, ability, actor = self.targeting_mode
         msg = f"{ability.name}: choose a target"
-        self.renderer.draw_text(screen, msg, (40, 30),
-                                size="large", color=COLOR_GOLD)
+        kit.heading(self.renderer, screen, msg, (40, 18))
+        for x, label in ((40, "Your party"), (SCREEN_WIDTH - 440, "Enemies")):
+            self.renderer.draw_text(screen, label, (x + 4, 88), font_size=18, color=kit.GILT)
 
         # Draw all combatants with highlighting for valid targets.
         # Row is 80px tall for easy clicking; the HP bar itself is a boxy
@@ -3504,33 +3510,27 @@ class CombatScreen(BaseScreen):
         for ally, rect in zip(allies, self._target_row_rects(len(allies), 40, 400)):
             is_valid = ally in self.targeting_valid_targets
             is_hovered = ally is self.targeting_hovered
-            color = COLOR_GOLD if is_hovered else (COLOR_GREEN if is_valid else COLOR_DARK_GRAY)
-            if is_valid:
-                pygame.draw.rect(screen, (60, 80, 60), rect)  # green tint
-                if is_hovered:
-                    pygame.draw.rect(screen, COLOR_GOLD, rect, 3)  # gold border
+            color = COLOR_GOLD if is_hovered else ((150, 230, 165) if is_valid else (120, 126, 148))
+            kit.plate(screen, rect, (24, 48, 40) if is_valid else (18, 22, 38), COLOR_GOLD if is_hovered else ((96, 190, 120) if is_valid else (60, 66, 90)), 3 if is_hovered else 1)
             self._draw_target_row(screen, ally, rect, color, COLOR_GREEN,
-                                  f"Lv {ally.level} {ally.char_class}")
+                                  f"Level {ally.level} {ally.char_class}")
             self._targeting_rects.append((ally, rect))
 
         foes = list(self.combat_engine.enemies)
         for foe, rect in zip(foes, self._target_row_rects(len(foes), SCREEN_WIDTH - 440, 400)):
             is_valid = foe in self.targeting_valid_targets
             is_hovered = foe is self.targeting_hovered
-            color = COLOR_GOLD if is_hovered else (COLOR_RED if is_valid else COLOR_DARK_GRAY)
-            if is_valid:
-                pygame.draw.rect(screen, (80, 40, 40), rect)  # red tint
-                if is_hovered:
-                    pygame.draw.rect(screen, COLOR_GOLD, rect, 3)  # gold border
+            color = COLOR_GOLD if is_hovered else ((255, 170, 150) if is_valid else (120, 126, 148))
+            kit.plate(screen, rect, (56, 24, 30) if is_valid else (18, 22, 38), COLOR_GOLD if is_hovered else ((210, 96, 80) if is_valid else (60, 66, 90)), 3 if is_hovered else 1)
             from combat import rows as _rows
-            tag = f"Lv {foe.level}  {'BACK' if _rows.row_of(foe) == _rows.BACK_ROW else 'FRONT'}"
+            tag = f"Level {foe.level}, {'back' if _rows.row_of(foe) == _rows.BACK_ROW else 'front'} row"
             if foe.is_alive() and not is_valid:
-                tag += "  - out of reach"
+                tag += ", out of reach"
             self._draw_target_row(screen, foe, rect, color, COLOR_RED, tag)
             self._targeting_rects.append((foe, rect))
 
         # Instructions
         self.renderer.draw_text(screen,
                                 "Click a highlighted target, or press Esc to cancel.",
-                                (40, SCREEN_HEIGHT - 50),
-                                size="small", color=COLOR_WHITE)
+                                (40, SCREEN_HEIGHT - 46),
+                                size="small", color=kit.CREAM)

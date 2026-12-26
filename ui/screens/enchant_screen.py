@@ -17,10 +17,10 @@ from ui.scrollbar import ScrollBar, GUTTER
 from ui import kit
 from ui import backdrops as _bd
 
-LIST_X, LIST_Y, LIST_W, ROW_H = 20, 100, 430, 56
+LIST_X, LIST_Y, LIST_W, ROW_H = 34, 100, 430, 56
 SCROLL_ROW = 46
 PANEL_X = LIST_X + LIST_W + 30
-PANEL_W = SCREEN_WIDTH - PANEL_X - 20
+PANEL_W = SCREEN_WIDTH - PANEL_X - 34
 GREEN = (30, 255, 0)
 
 
@@ -191,12 +191,12 @@ class EnchantScreen(BaseScreen):
         from world import enchanting as E
         _bd.fill(screen, "craft_arcane", (12, 12, 18))
         kit.panel(screen, pygame.Rect(2, 2, SCREEN_WIDTH - 4, SCREEN_HEIGHT - 4), "case", 0.36, shadow=False, clasp=False, sheer=64)
-        kit.heading(self.renderer, screen, "ENCHANTING", (34, 18))
+        kit.heading(self.renderer, screen, "Enchanting", (34, 18))
         for mode, rect in self.tab_rects.items():
             self._pill(screen, rect, mode.capitalize(), mode == self.mode)
         hint = ("Pick a piece of gear, then click an enchantment scroll that fits it." if self.mode == "enchant"
                 else "Pick a green, blue or purple item from your bags. Disenchanting destroys it.")
-        self.renderer.draw_text(screen, hint, (20, 66), color=(170, 170, 180))
+        self.renderer.draw_text(screen, hint, (34, 66), color=(170, 170, 180))
         self.renderer.draw_button(screen, self.close_button, "Close")
 
         gear = self._gear()

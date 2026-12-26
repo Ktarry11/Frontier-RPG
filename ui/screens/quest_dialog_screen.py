@@ -932,6 +932,8 @@ class QuestDialogScreen(BaseScreen):
 
     def render(self, screen):
         _bd.fill(screen, self._backdrop_key(), (10, 10, 15))
+        # the same navy cloth as every other menu, thin enough to see the desk through (26 Dec 2026: the words ran over the painting)
+        kit.panel(screen, pygame.Rect(2, 2, SCREEN_WIDTH - 4, SCREEN_HEIGHT - 4), "case", 0.36, shadow=False, clasp=False, sheer=110)
 
         # NPC name banner, kept clear of the service buttons that share the header row (an innkeeper who sells and banks
         # has four: a long name like "Quartermaster Horg of the Long Supply Line" ran under Shop)
@@ -1076,11 +1078,11 @@ class QuestDialogScreen(BaseScreen):
             self.renderer.draw_text(screen, quest.title, (rect.x + 36, rect.y + 8),
                                     color=title_col)
 
-            right = f"lvl {quest.level_min}" if kind == "offer" else "Complete" if kind == "turn_in" else "Talk"
+            right = f"Level {quest.level_min}" if kind == "offer" else "Complete" if kind == "turn_in" else "Talk"
             right_col = (200, 90, 90) if too_low else (
                 (120, 220, 120) if kind == "turn_in" else (160, 160, 160))
             self.renderer.draw_text(screen, right,
-                                    (rect.right - 90, rect.y + 10),
+                                    (rect.right - 90, rect.y + 7),
                                     color=right_col, font_size=16)
 
             self.menu_rects.append(rect)
@@ -1214,7 +1216,7 @@ class QuestDialogScreen(BaseScreen):
 
         level_text = f"Requires level {quest.level_min}"
         if quest.level_max:
-            level_text += f" (recommended through {quest.level_max})"
+            level_text += f", and best before level {quest.level_max + 1}"
         level_color = COLOR_WHITE if available else (200, 90, 90)
         self.renderer.draw_text(screen, level_text, (40, y), color=level_color)
         y += 28
@@ -1361,7 +1363,7 @@ class QuestDialogScreen(BaseScreen):
             self.renderer.draw_button(screen, self.accept_button, "Accept")
         else:
             self.renderer.draw_button(screen, self.accept_button, "Accept", color=(50, 50, 50))
-            self.renderer.draw_text(screen, "Too low level", (self.accept_button.x, self.accept_button.y - 24),
+            self.renderer.draw_text(screen, f"Opens at level {quest.level_min}", (self.accept_button.x, self.accept_button.y - 24),
                                     color=(200, 90, 90), font_size=16)
         self.renderer.draw_button(screen, self.decline_button, "Not Now")
         return info_y
@@ -1381,7 +1383,10 @@ class QuestDialogScreen(BaseScreen):
         # (Kyle, 23 Nov 2026). The label's stat tag, the "(Str/Agi)" part, is kept after it.
         from ui.item_kind import item_kind
         kind = item_kind(item)
-        tag = label[label.index("("):] if "(" in label and label.endswith(")") else ""
+        # read off the item, not the label: a sword that had been given Agility still said "(Str)" (26 Dec 2026)
+        prim = getattr(item, "primary_stats", None) or {}
+        names = [n for k, n in (("strength", "Str"), ("agility", "Agi"), ("intellect", "Int"), ("spirit", "Spi"), ("stamina", "Sta")) if prim.get(k)]
+        tag = f"({'/'.join(names)})" if names and "(" in label else ""
         if kind:
             return f"{kind} {tag}".strip()
         if label and label != item.name:

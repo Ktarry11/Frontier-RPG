@@ -24,6 +24,9 @@ Five things, his words in short. Auto-Battle, the dungeon finder, the mail, Pres
 - **Prestige**: built 26 Dec, and the sky rebuilt the same day (`docs/prestige_built.md`). The gates past the Fallen Bluffs open when Tiers 2 to 5 are built. Still to build:
   - Quests that only appear once you've prestiged: "about 10-15% more quests for prestige", which is 550 to 800, in batches, zone by zone. 253 are in, over twelve batches (`tools/build_climb_story.py` lists them), from level 1 to 60 and from prestige 1 to 20: the story across climbs, Asher's, every continent, the sea, the Unwound Hours, the homebrew zones and 18 dungeons. Next: the cities, the rest of the dungeons, the towns that haven't got one, and more at prestige 3, 5, 10 and 20.
   - "As the world grows. Eventually I'll want prestige only zones etc."
+  - **Prestige-only zones** (Kyle, 26 Dec 2026: "Try to have about 4-5 maps per prestige band. P1, p5, p10, p25"). Counted in open maps, the way the Barrens is three; dungeons and caves come on top. 16 to 20 maps. The gate's `ZONE_MIN_PRESTIGE` in world/zone_gates.py. Pull from docs/zone_ideas_kyle.md first.
+    - Prestige 1: The Round Road (22 to 25), 1 map, half built and parked on the `round-road` branch (Kyle, 26 Dec 2026: "This is fine for now. Let's get everything stable."). 3 or 4 more to go.
+    - Prestige 5, prestige 10 and prestige 25: 4 or 5 each, not started.
   - A prestige gate for doors and zones.
 
 ## NEXT (Kyle, 24 Dec 2026)
