@@ -20,7 +20,7 @@ How this file works:
 Five things, his words in short. Auto-Battle, the dungeon finder, the mail, Prestige and Asher are done.
 
 - **Asher**: built 26 Dec. Five meetings from 15 to 57, each one starting with a letter, and he's at the foot of the Bluffs after that (`world/asher.py`, `tools/build_asher_road.py`).
-- **The mail**: built. Still to write: letters of their own for the last 70 recruits or so (`tools/friend_letters/`, seven each); until then those ones don't write.
+- **The mail**: built, and all 154 friends have letters of their own.
 - **Prestige**: built 26 Dec (`docs/prestige_built.md`). Left: the gates past the Fallen Bluffs open when Tier 2 and Tier 3 are built, and Atlas and Helada want pictures of their own.
 
 ## NEXT (Kyle, 24 Dec 2026)
