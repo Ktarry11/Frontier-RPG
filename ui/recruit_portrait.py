@@ -10,9 +10,25 @@ _PORTRAIT_DIR = "assets/ui/portraits"
 _cache = _Shelf(60)
 
 
+def _now(recruit_id):
+    """Asher looks different as you climb (world/asher.look). At one of his camps it's how he looks there."""
+    if recruit_id == "asher":
+        from world.asher import look
+        return f"asher_{look()}"
+    if recruit_id.startswith("npc_asher_"):
+        from world.asher import at_least
+        return f"asher_{at_least(3 if recruit_id in ASHERS_LAST else 2)}"
+    return recruit_id
+
+
+#: the two places on the first climb where he's in the last of his armor
+ASHERS_LAST = ("npc_asher_taurajo", "npc_asher_foot")
+
+
 def get_recruit_portrait(recruit_id, height=None):
     if not recruit_id:
         return None
+    recruit_id = _now(recruit_id)
     key = (recruit_id, height)
     if key in _cache:
         return _cache[key]
@@ -36,6 +52,7 @@ def get_recruit_face(recruit_id, size):
     """Square head-and-shoulders thumbnail (top square of the bust) for roster rows, or None."""
     if not recruit_id:
         return None
+    recruit_id = _now(recruit_id)
     key = (recruit_id, "face", size)
     if key in _cache:
         return _cache[key]

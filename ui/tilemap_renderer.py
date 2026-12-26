@@ -1474,6 +1474,9 @@ class TilemapRenderer:
                 # assets/npcs/recruits/<recruit_id>/down.png; always drawn facing
                 # down. Falls back to the generic human variant if it is missing.
                 custom = f"assets/npcs/recruits/{recruit.recruit_id}"
+                if recruit.recruit_id == "asher":
+                    from world.asher import picture
+                    custom = picture(custom)
                 if os.path.exists(f"{custom}/down.png"):
                     sprite = get_npc_sprite(custom, "down", tile_height=tile_h)
                 if sprite is None:
@@ -1542,6 +1545,9 @@ class TilemapRenderer:
                     continue
                 leader_path = getattr(npc, "art_dir", None) or \
                     f"assets/npcs/leaders/{getattr(npc, 'art_of', None) or getattr(npc, 'npc_id', '')}"
+                if "/recruits/asher" in leader_path:
+                    from world.asher import picture
+                    leader_path = picture(leader_path)
                 if os.path.exists(f"{leader_path}/down.png"):
                     sprite = get_npc_sprite(leader_path, getattr(npc, "facing", "down"),
                                             tile_height=tile_h)

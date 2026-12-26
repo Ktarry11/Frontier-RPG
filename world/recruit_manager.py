@@ -161,7 +161,7 @@ class RecruitNPC:
         # self.backstory means those recruits keep working with zero
         # changes needed to their existing data.
         self.background_sections = data.get("background_sections", {})
-        self.greeting = data.get("greeting", "")
+        self._greeting, self._greeting_prestige = data.get("greeting", ""), data.get("greeting_prestige") or {}
         self.gear_theme = data.get("gear_theme")
         self.npc_color = data.get("npc_color", "#FFFFFF")  # Bright color for visibility
 
@@ -257,8 +257,9 @@ class RecruitNPC:
 
         from world.quest import QuestStatus
         fel_taint_started = fel_taint.status != QuestStatus.NOT_STARTED
-        baneshadow_done = baneshadow.ever_done
-        return fel_taint_started and not baneshadow_done
+        baneshadow_done = baneshadow.status == QuestStatus.COMPLETED        # this climb's: a prestige puts him back at the cave (world/prestige.py)
+        from world.asher import gone
+        return fel_taint_started and not baneshadow_done and not gone()
 
     def build_character(self, player_level=None):
         """
@@ -314,6 +315,21 @@ class RecruitNPC:
         from world.personal_kits import grant
         grant(char)
         return char
+
+    @property
+    def greeting(self):
+        """What they say when you meet them. `greeting_prestige`: {prestiges: line} for somebody who says something else by then."""
+        if self._greeting_prestige:
+            from world import player_difficulty
+            n = int(getattr(getattr(player_difficulty._PARTY, "player", None), "prestige_level", 0) or 0)
+            for at in sorted(map(int, self._greeting_prestige), reverse=True):
+                if n >= at:
+                    return self._greeting_prestige[str(at)]
+        return self._greeting
+
+    @greeting.setter
+    def greeting(self, line):
+        self._greeting = line
 
     @staticmethod
     def build_asher_ability_book(char):

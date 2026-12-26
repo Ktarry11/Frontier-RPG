@@ -65,7 +65,7 @@ def findings():
         def add_currency(self, n):
             self.copper += n
 
-        def award_experience(self, n):
+        def award_experience(self, n, **_kw):
             pass
 
     # 2

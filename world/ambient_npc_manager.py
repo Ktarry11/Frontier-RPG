@@ -234,10 +234,12 @@ class AmbientNPCManager:
         """False until the quests a story NPC arrives after are completed (AmbientNPC.appears_after), and again once
         any quest they leave after is (AmbientNPC.gone_after)."""
         if str(getattr(npc, "npc_id", "")).startswith("asher_"):                         # he's only at a camp of his while there's work there (world/asher.py)
-            from world.asher import at_camp
+            from world.asher import at_camp, gone
             here = at_camp(npc.npc_id)
             if here is not None:
                 return here
+            if npc.npc_id.startswith("asher_foot") and gone(True):
+                return False
         if getattr(npc, "prestige", 0):
             from world.quest_manager import _prestige_level
             if _prestige_level() < npc.prestige:

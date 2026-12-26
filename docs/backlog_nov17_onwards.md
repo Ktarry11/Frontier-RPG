@@ -22,9 +22,9 @@ Five things, his words in short. Auto-Battle, the dungeon finder, the mail, Pres
 - **Asher**: built 26 Dec. Five meetings from 15 to 57, each one starting with a letter, and he's at the foot of the Bluffs after that (`world/asher.py`, `tools/build_asher_road.py`).
 - **The mail**: built, and all 154 friends have letters of their own.
 - **Prestige**: built 26 Dec, and the sky rebuilt the same day (`docs/prestige_built.md`). The gates past the Fallen Bluffs open when Tiers 2 to 5 are built. Still to build:
-  - Quests that only appear once you've prestiged: "about 10-15% more quests for prestige. And maybe have some additional ones for prestige 5 and prestige 10 and 20 etc." That's 550 to 800, written in batches, zone by zone, starting with a story that runs across the climbs.
+  - Quests that only appear once you've prestiged: "about 10-15% more quests for prestige", which is 550 to 800, in batches, zone by zone. The first 32 are in (the story across climbs, and Asher's).
   - "As the world grows. Eventually I'll want prestige only zones etc."
-  - Mounts and looks of their own for the challenges (Kyle: "Rewards could be more prestige points, mounts, titles, unique sprites etc"). Titles, achievements and points are in; the mounts and looks want art.
+  - Storied items that only prestige gives (Kyle: "we can have different storied items exclusive to prestige"), and a prestige gate for doors and zones.
 
 ## NEXT (Kyle, 24 Dec 2026)
 

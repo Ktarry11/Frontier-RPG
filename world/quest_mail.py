@@ -92,8 +92,8 @@ def letter_for(row, now):
     body = row.get("body", "")
     if row.get("unless_quest"):                               # somebody that you may have met already, or may not have (Asher)
         qm = _quest_manager()
-        q = qm.quests.get(row["unless_quest"]) if qm else None
-        if q is None or not q.ever_done:
+        met = row["unless_quest"] if isinstance(row["unless_quest"], list) else [row["unless_quest"]]
+        if not any(q.ever_done for q in (qm.quests.get(i) for i in met) if q is not None and qm):
             body = row.get("body_unless") or body
     return Letter(row["sender"], row["subject"], body=body, goods=[G.pack(item)], kind="parcel",
                   sent_at=now, arrives_at=arrives, sender_kind="npc")

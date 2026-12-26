@@ -2645,8 +2645,8 @@ def _mounts_and_prizes():
     bad = []
     ids = {a["id"] for a in A.all_achievements()}
     ms = [e for e in C.entries() if e["kind"] == "mount" and (e.get("effect") or {}).get("achievement")]
-    if len(ms) != 12:
-        bad.append(f"{len(ms)} achievement mounts, wanted 12")
+    if len(ms) != 18:
+        bad.append(f"{len(ms)} achievement mounts, wanted 18")
     for e in ms:
         aid = e["effect"]["achievement"]
         if aid not in ids:

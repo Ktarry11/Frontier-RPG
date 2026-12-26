@@ -58748,6 +58748,132 @@
       "ability_kit": "hidden_the_second_light",
       "is_boss": true,
       "boss_multiplier": 2.5
+    },
+    "Haddo the Collector": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        14,
+        14
+      ],
+      "is_boss": true,
+      "ability_kit": "haddo_the_collector",
+      "boss_multiplier": 1.7,
+      "tune": {
+        "health": 1.6,
+        "damage": 0.9
+      }
+    },
+    "Captain Rhosk": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        30,
+        30
+      ],
+      "is_boss": true,
+      "ability_kit": "captain_rhosk",
+      "boss_multiplier": 1.9,
+      "tune": {
+        "health": 2.0,
+        "damage": 0.8
+      }
+    },
+    "Marl Oxley, Gunner of the Drownbell": {
+      "template": "humanoid_ranged",
+      "level_range": [
+        43,
+        43
+      ],
+      "is_boss": true,
+      "ability_kit": "marl_oxley,_gunner_of_the_drownbell",
+      "boss_multiplier": 2.0,
+      "tune": {
+        "health": 2.4,
+        "damage": 0.8
+      }
+    },
+    "Old Hungry, Who Walks in the Middle": {
+      "template": "undead_beast",
+      "level_range": [
+        55,
+        55
+      ],
+      "is_boss": true,
+      "ability_kit": "old_hungry,_who_walks_in_the_middle",
+      "boss_multiplier": 2.2,
+      "tune": {
+        "health": 2.6,
+        "damage": 0.8
+      }
+    },
+    "Garrick Sloane, Who Wasn't": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "garrick_sloane,_who_wasnt",
+      "boss_multiplier": 2.4,
+      "tune": {
+        "health": 3.0,
+        "damage": 0.9
+      }
+    },
+    "Karnuth the Eight-Chained": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        38,
+        38
+      ],
+      "is_boss": true,
+      "ability_kit": "karnuth_the_eight_chained",
+      "boss_multiplier": 2.0,
+      "tune": {
+        "health": 3.0,
+        "damage": 0.9
+      }
+    },
+    "Karnuth, Who Doesn't Know You": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        54,
+        54
+      ],
+      "is_boss": true,
+      "ability_kit": "karnuth,_who_doesnt_know_you",
+      "boss_multiplier": 2.2,
+      "tune": {
+        "health": 3.4,
+        "damage": 1.0
+      }
+    },
+    "Ostren Vale, Who Liked the Light": {
+      "template": "humanoid_caster",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "ostren_vale,_who_liked_the_light",
+      "boss_multiplier": 2.2,
+      "tune": {
+        "health": 4.0,
+        "damage": 0.7
+      }
+    },
+    "Karnuth, Come Back Again": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        62,
+        62
+      ],
+      "is_boss": true,
+      "ability_kit": "karnuth,_come_back_again",
+      "boss_multiplier": 2.4,
+      "tune": {
+        "health": 3.4,
+        "damage": 1.6
+      }
     }
   }
 }

@@ -188,7 +188,7 @@ def switches(check):
         class _P:
             members, bench, player = [hero], [], hero
 
-            def award_experience(self, x):
+            def award_experience(self, x, **_kw):
                 pass
 
             def add_currency(self, g):

@@ -7,6 +7,15 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 26 Dec 2026 (the first quests that only open when you prestige, Asher's looks, and a monkey that climbs)
+
+- **A story across climbs**: six letters and 20 quests that open at prestige 1, 2, 3, 5, 10 and 20 (`tools/build_climb_story.py`, `tools/qa_climb_story.py`). Its fights grow with your stars.
+- **Asher**: four looks with a portrait each, changing as you climb (`world/asher.look`). A sixth letter at 60 asks you to Eclipsed Taurajo before you go up the Bluffs. Four more letters and 12 quests come at prestige 1, 4, 7 and 10 (`tools/build_asher_road.py`).
+- **Letters after a prestige**: one that you've already followed up doesn't come again, its quest stays done, and what came after it opens again with whoever gives it (`world/prestige.by_letter`).
+- **Six mounts** from prestige 5 and 20, the challenges Cruel Road, Alone and Never Fall, and eight different challenges kept (sheet PM1).
+- **The climber monkey** (`tools/monkey_ways.py --way climber`): prestiges over and over with seven companions, and counts every epic all the way through. It found a crash when somebody levelled with full bags and something waiting in the chest, and white clothes piling up in companions' bags at every prestige. Both are put right.
+- `tools/sim_quest_fight.py --level`: a quest fight against a party of its own level, with the fight's own tune.
+
 ## 26 Dec 2026 (prestige: nobody loses anything, and challenges)
 
 | What was wrong | What fixed it | Guard |
