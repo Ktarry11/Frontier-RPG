@@ -14,6 +14,7 @@ and what must always be true. Each of these goes round its own part of the game 
   brawler    every creature in the game, in packs of one to three, with somebody of its level who fights properly
   student    every class at every tenth level: every talent bought and handed back, every skill used once
   hoarder    the bank, the mail, the auction house and the bags, until there's no room for anything
+  stargazer  every class at 60 with a sky full of stars bought, swapped and given back anyhow, a boss fought with them, and then back to level 1 and up again
   masher     clicks and keys on every screen, and nothing sensible at all
 """
 import argparse
@@ -286,12 +287,14 @@ class Player(Monkey):
         self.rounds(self.creatures)
 
     def do_brawler(self):
+        self._brawl(self.job())
+
+    def _brawl(self, name, p=None):
         from sim_class_balance import plan
-        name = self.job()
         lo = (self.cm.creatures[name].get("level_range") or [10, 10])[-1]
         lv = max(1, min(60, lo))
         boss = self.cm.creatures[name].get("is_boss")
-        p = self.hero(level=lv, friends=4 if boss else self.rng.randint(0, 2))
+        p = p or self.hero(level=lv, friends=4 if boss else self.rng.randint(0, 2))
         zone = self.zm.current_zone.name if self.zm.current_zone else None
         foes = [f for f in (self.cm.spawn_creature(name, zone_name=zone) for _ in range(1 if boss else self.rng.choice([1, 1, 2, 3]))) if f]
         self.trail.append(f"fight {name} x{len(foes)} as {p.char_class} {lv}")
@@ -469,6 +472,75 @@ class Player(Monkey):
         t._reset_all_talents() if hasattr(t, "_reset_all_talents") else None
         self.frame()
         self.sm.transition_to(self.GS.OVERWORLD)
+
+    # ---------------------------------------------------------------- the stars
+    def start_stargazer(self):
+        from world import constellation as C
+        self.rounds(sorted(C.sky()["ring"]))
+
+    def do_stargazer(self):
+        from world import constellation as C, prestige as P, testing as T
+        from world.start_zones import get_available_starts
+        cls = self.job()
+        p = self.hero(cls=cls, level=60, friends=4)
+        party, sky = self.sm.get_party(), C.sky()
+        T.open_the_sky()
+        C.OPEN_TO = self.rng.choice([1, 2, 4, 6, 6])
+        ids = list(sky["stars"])
+        for m in list(party.members):
+            m.prestige_level = self.rng.randint(1, 60)
+            for _ in range(self.rng.randint(3, 25)):
+                do = self.rng.random()
+                if do < .6:
+                    s = sky["stars"][self.rng.choice(ids)]
+                    C.take(m, s["id"], pick=self.rng.randrange(len(s["options"])) if s.get("options") else None)
+                elif do < .8 and m.stars:
+                    sid = self.rng.choice(m.stars)
+                    if sky["stars"][sid].get("options"):
+                        C.choose(m, sid, self.rng.randrange(len(sky["stars"][sid]["options"])))
+                elif m.stars:
+                    C.give_back(m, self.rng.choice(m.stars))
+            C.suggest(m)
+            if C.left(m) < 0:
+                self.note("wrong", "more stars than points", f"{m.char_class}: {C.left(m)}")
+        self.trail.append(f"stars {cls}: {[len(m.stars) for m in party.members]}")
+        from entities.character import Character
+        was, now = self.bare_health(p), self.bare_health(Character.from_dict(p.to_dict()))
+        if was != now:
+            self.note("wrong", "a save changed max health under the stars", f"{cls}: {was} -> {now}")
+        s = self.sm.states[self.GS.CONSTELLATION]
+        s.open(teacher=self.rng.random() < .5)
+        self.sm.transition_to(self.GS.CONSTELLATION)
+        for _ in range(40):
+            self.rng.choices([self.a_click, self.a_wheel, self.a_drag, self.a_key], [12, 4, 4, 1])[0]()
+            self.frame()
+        self.a_out()
+        self.sm.current_state = self.GS.OVERWORLD
+        p = self.sm.get_party().player
+        self._brawl(self.rng.choice([n for n in self.creatures if self.cm.creatures[n].get("is_boss") and (self.cm.creatures[n].get("level_range") or [1])[-1] >= 58]), p)
+        self.sm.current_state = self.GS.OVERWORLD
+        for m in party.members:
+            m.current_health = m.health
+        if p.level < 60:
+            return
+        worn = {k: i.name for k, i in p.equipment.slots.items() if i}
+        n = p.prestige_level
+        ok, line = P.prestige(self.sm, p, self.rng.choice(get_available_starts()).start_id)
+        if not ok or p.level != 1 or p.prestige_level != n + 1:
+            self.note("wrong", "a prestige didn't take", f"{cls}: {line}")
+        self.frame()
+        for _ in range(12):
+            self.a_walk()
+            self.frame()
+        self.a_out()
+        while p.level < 60:
+            p.level_up()
+        if p.prestige_chest:
+            self.note("wrong", "the chest didn't empty by 60", f"{cls}: {[i.name for i in p.prestige_chest]}")
+        lost = [i for i in worn.values() if i not in {x.name for x in p.equipment.slots.values() if x} | {getattr(x, "name", "") for x in p.inventory}]
+        if lost:
+            self.note("wrong", "gear lost in a prestige", f"{cls}: {lost}")
+        self.a_save()
 
     # ---------------------------------------------------------------- keeping things
     def start_hoarder(self):
