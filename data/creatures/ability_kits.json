@@ -246104,6 +246104,463 @@
           "attack_power": 92
         }
       }
+    ],
+    "orrag,_who_kept_count": [
+      {
+        "name": "Counting Spear",
+        "kind": "damage",
+        "amount": 177,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "The Last Bead",
+        "kind": "damage",
+        "amount": 227,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "One for Each",
+        "kind": "dot",
+        "amount": 35,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Won't Lose His Place",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 28
+        }
+      }
+    ],
+    "the_chorusmaster": [
+      {
+        "name": "Claw on the Beat",
+        "kind": "damage",
+        "amount": 203,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Everybody Now",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Second Verse",
+        "kind": "dot",
+        "amount": 40,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "From the Top",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 32
+        }
+      }
+    ],
+    "what_the_hauler_turned_into": [
+      {
+        "name": "Saw Arm",
+        "kind": "damage",
+        "amount": 168,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Fells Whatever's Next",
+        "kind": "damage",
+        "amount": 216,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Drops a Bough",
+        "kind": "dot",
+        "amount": 33,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      },
+      {
+        "name": "Mends With Bark",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 27
+        }
+      }
+    ],
+    "edric_vaun,_who_had_the_papers": [
+      {
+        "name": "Notary's Mace",
+        "kind": "damage",
+        "amount": 273,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Notice to Quit",
+        "kind": "damage",
+        "amount": 350,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Clause Four",
+        "kind": "dot",
+        "amount": 54,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Calls the Bailiffs",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 43
+        }
+      }
+    ],
+    "dunmog,_who_was_given_the_ring": [
+      {
+        "name": "Swings a Stone",
+        "kind": "damage",
+        "amount": 343,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Drops Both Stones",
+        "kind": "damage",
+        "amount": 440,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Light Through the Teeth",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Stands Up Straighter",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 55
+        }
+      }
+    ],
+    "the_one_that_learned_your_name": [
+      {
+        "name": "Too Many Legs",
+        "kind": "damage",
+        "amount": 553,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Tries Being You",
+        "kind": "damage",
+        "amount": 708,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Says It in Your Voice",
+        "kind": "dot",
+        "amount": 110,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      },
+      {
+        "name": "Gets the Beginning Wrong",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 88
+        }
+      }
+    ],
+    "inquisitor_marguerite_sole": [
+      {
+        "name": "Gentle Correction",
+        "kind": "damage",
+        "amount": 510,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "holy"
+      },
+      {
+        "name": "For Your Own Good",
+        "kind": "damage",
+        "amount": 652,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "holy"
+      },
+      {
+        "name": "Calls You by Your Name",
+        "kind": "dot",
+        "amount": 102,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "holy",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Come Home",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "holy",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 81
+        }
+      }
+    ],
+    "quartermaster_skarn_emberledger": [
+      {
+        "name": "Hammer Off the Trolley",
+        "kind": "damage",
+        "amount": 440,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Final Demand",
+        "kind": "damage",
+        "amount": 563,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Compound Interest",
+        "kind": "dot",
+        "amount": 88,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Throws the Weights",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 70
+        }
+      }
+    ],
+    "corrie_vance,_whos_you": [
+      {
+        "name": "Drops a Shoulder",
+        "kind": "damage",
+        "amount": 405,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Your Best Move",
+        "kind": "damage",
+        "amount": 518,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Does the Thing With the Sword",
+        "kind": "dot",
+        "amount": 81,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Tells the One About the Ogre",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 64
+        }
+      }
+    ],
+    "provost_isaura_venn": [
+      {
+        "name": "By the Book",
+        "kind": "damage",
+        "amount": 536,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Sentence to Be Carried Out",
+        "kind": "damage",
+        "amount": 686,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Drumhead Verdict",
+        "kind": "dot",
+        "amount": 107,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Reads You the Charge",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 85
+        }
+      }
+    ],
+    "the_one_with_tams_hat_on": [
+      {
+        "name": "Cracks Its Knuckles",
+        "kind": "damage",
+        "amount": 571,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Asks for the Pepper",
+        "kind": "damage",
+        "amount": 731,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Does Tam's Walk",
+        "kind": "dot",
+        "amount": 114,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Thumbprint",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 91
+        }
+      }
     ]
   }
 }

@@ -1,0 +1,1215 @@
+{
+ "_notes": "Written by tools/build_climb_story.py from tools/sky_roads.py. A prestige never resets these, and `prestige` is how many of them it takes to see each one.",
+ "quests": [
+  {
+   "quest_id": "kr_kitchen_floor",
+   "title": "A Kitchen Floor",
+   "giver_npc_id": "sr_quarter_crew",
+   "zone": "shattered_reaches",
+   "level_min": 7,
+   "level_max": 11,
+   "prestige": 1,
+   "description": "Lowmere was my home before it was a ruin, and I've got a bee in my bonnet about a floor.\n\nThere's an old woman down at Anchorhold who won't eat. She used to have a kitchen with a blue tiled floor, and her husband laid it, and he did it badly, and there was one by the stove that rocked. She's got a roof now, and she's got a bed, and she stands there of a morning with her foot out, feeling for it. I know that kitchen. I've been in it. The looters had it up last week, and they're hawking it round the Reach at a copper a tile. I want it back, all of it, and I want the one that rocks.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "kr_lowmere_tile",
+     "count": 8
+    },
+    {
+     "type": "kill",
+     "target": "Lowmere Rubblekin",
+     "count": 4,
+     "zone": "shattered_reaches"
+    }
+   ],
+   "accept_text": "You'll know the one. It's got a chip out of the corner, and gravy in the chip.",
+   "turn_in_text": "That's the whole fish. We laid it last night while she was asleep, me and Dex and that big soft sergeant, in our socks.\n\nShe came out this morning and she stepped on it, and it went clonk. She stood there for ages, going clonk, clonk. Then she asked if there was any bread.",
+   "next_quest_id": "kr_second_opinion",
+   "reward_exp": 1755,
+   "reward_gold": 6720
+  },
+  {
+   "quest_id": "kr_second_opinion",
+   "title": "Anchors Don't Wear Out",
+   "giver_npc_id": "ah_lysander",
+   "zone": "anchorhold",
+   "level_min": 8,
+   "level_max": 12,
+   "prestige": 1,
+   "description": "I told you that anchors don't wear out. It was the first thing that I ever said to you, and I was very sure about it, and I've been sure about it in front of three committees.\n\nI was wrong, they do. I've got it here, and I've checked it six times. I'd got it into my head that somebody had to be doing it, because that's a thing that you can stop. Some of it was somebody. But some of it's only that they're old, and nobody went round and looked after them, for a thousand years, because we'd all agreed that they didn't wear out. So I'm going to go round and look after them. I've bought some overalls. I need sound crystal to patch with, and there isn't a pylon on the Reach that'll let me near it.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "kr_good_crystal",
+     "count": 6
+    },
+    {
+     "type": "kill",
+     "target": "Shard Drone",
+     "count": 5,
+     "zone": "shattered_reaches"
+    }
+   ],
+   "accept_text": "Give it a flick. If it rings then I want it, and if it goes 'tock' then leave it there.",
+   "turn_in_text": "It's holding up. It's the ugliest job that anybody's ever done, and the Warden asked me if I'd used porridge. It's holding, though.\n\nThere are four thousand anchors. I did one on Monday, and I've done one today. I've worked it out, and I'd rather not tell you what it came to.",
+   "next_quest_id": null,
+   "reward_exp": 1980,
+   "reward_gold": 7680,
+   "unique_item_defs": [
+    {
+     "name": "Tile That Rocks",
+     "slot": "neck",
+     "item_level": 14,
+     "rarity": "rare",
+     "required_level": 11,
+     "primary_stats": {
+      "strength": 3,
+      "stamina": 4
+     },
+     "secondary_stats": {},
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Surveyor's New Overalls",
+     "slot": "chest",
+     "item_level": 14,
+     "rarity": "rare",
+     "required_level": 11,
+     "primary_stats": {
+      "agility": 6,
+      "stamina": 6
+     },
+     "secondary_stats": {},
+     "armor_type": "leather",
+     "armor_value": 45,
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "Crystal That Rang",
+     "slot": "ring",
+     "item_level": 14,
+     "rarity": "rare",
+     "required_level": 11,
+     "primary_stats": {
+      "intellect": 3,
+      "spirit": 4
+     },
+     "secondary_stats": {},
+     "stat_template": "int_caster"
+    }
+   ],
+   "gear_reward_gear_level": 14,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "kr_hedge_school",
+   "title": "The Hedges Have Opinions",
+   "giver_npc_id": "cl_gardener",
+   "zone": "crownlands",
+   "level_min": 19,
+   "level_max": 23,
+   "prestige": 1,
+   "description": "My house went off to the city and left me with the gardens. I told you I'd kept the paths open. I've gone and done something else now, and I'd like you to tell me if I'm in trouble.\n\nThere's a topiary bear in the west walk, and it kept getting out. So I stopped cutting it back into a bear. I thought, let's see what you want to be. I gave it a year. It's a boat! It's got a sail. It's been going up and down that lawn in the evenings, very slowly, and the swans have started to follow it. The others have all heard about it. There's a peacock who wants to be a staircase. They've got hold of my shears, and they're doing it to each other, and it's not going well.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "kr_bent_shears",
+     "count": 6
+    },
+    {
+     "type": "kill",
+     "target": "Honeyguard Wasp",
+     "count": 5,
+     "zone": "crownlands"
+    }
+   ],
+   "accept_text": "Don't try to reason with the hedge wyrm. He's always wanted to be a hedge wyrm.",
+   "turn_in_text": "I'll take those, and I'll go round myself, and I'll ask them one at a time. There's no hurry. There's nobody coming to look.\n\nThe family wrote. They want to know if everything's as they left it. I've written back, 'Not a leaf.' It's quite true, if you think about it.",
+   "next_quest_id": "kr_founders_feet",
+   "reward_exp": 4455,
+   "reward_gold": 18240
+  },
+  {
+   "quest_id": "kr_founders_feet",
+   "title": "They've Stopped at the Gate",
+   "giver_npc_id": "cl_monument_keeper",
+   "zone": "crownlands",
+   "level_min": 21,
+   "level_max": 25,
+   "prestige": 1,
+   "description": "I polished the founders for forty years, and then they got down and walked. You helped me with that. I'd got fond of them, and I didn't like to see it.\n\nThey've come back. It's not to their plinths. They're standing at the north gate, eleven of them, in a line, and they're facing the Ascendancy's garrison. They aren't doing anything. They've been there for four nights. I went along with my cloth, and I did their feet, because somebody ought to, and there's writing on the soles. I never knew. I'd never seen the bottom of them. It says, 'This is for everybody.' The garrison's sent for hammers. I can't fight a garrison. I've got a cloth.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "North Gate Sentinel",
+     "count": 7,
+     "zone": "crownlands"
+    },
+    {
+     "type": "kill",
+     "target": "North Gate Warden",
+     "count": 5,
+     "zone": "crownlands"
+    }
+   ],
+   "accept_text": "Go round behind the third one. He's got a big cloak, and you'll not be seen till you're on them.",
+   "turn_in_text": "They've gone back up. I heard it in the night, eleven thumps. They've each of them got it wrong, they're all on the wrong plinths.\n\nI'm not going to move them. I've turned the name plates round to match. The First Founder's now a lady with a goose.",
+   "next_quest_id": null,
+   "reward_exp": 4905,
+   "reward_gold": 20160,
+   "unique_item_defs": [
+    {
+     "name": "Boat-Shaped Clipping",
+     "slot": "neck",
+     "item_level": 27,
+     "rarity": "rare",
+     "required_level": 24,
+     "primary_stats": {
+      "intellect": 4,
+      "spirit": 4
+     },
+     "secondary_stats": {
+      "healing_power": 10.5
+     },
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Lady With a Goose",
+     "slot": "off_hand",
+     "item_level": 27,
+     "rarity": "rare",
+     "required_level": 24,
+     "primary_stats": {
+      "intellect": 6,
+      "stamina": 6
+     },
+     "secondary_stats": {
+      "spell_power": 8.1
+     },
+     "stat_template": "int_caster"
+    },
+    {
+     "name": "Polishing Cloth Bandolier",
+     "slot": "waist",
+     "item_level": 27,
+     "rarity": "rare",
+     "required_level": 24,
+     "primary_stats": {
+      "strength": 7,
+      "agility": 7
+     },
+     "secondary_stats": {},
+     "armor_type": "leather",
+     "armor_value": 61,
+     "stat_template": "agi_physical"
+    }
+   ],
+   "gear_reward_gear_level": 27,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "kr_ring_accounts",
+   "title": "What the Beacon Said Back",
+   "giver_npc_id": "cr_signaller",
+   "zone": "coffer_ring",
+   "level_min": 20,
+   "level_max": 24,
+   "prestige": 3,
+   "description": "I send the flashes, and I write down what they send back. I've got nineteen years of it in boxes. It's numbers, mostly. I told you once that I wasn't sure what I'd been writing down.\n\nI had a cold last month, and I couldn't sleep, so I read them. If you leave out the Ascendancy's lot, there's something left over. It's every sixth night, at the same time, and it's very faint, and it isn't coming off a skiff. It's coming off the Wrack Shore, and there's nobody there. It says, 'Your light is a little to the left tonight.' It's been saying that for nineteen years. It's been *helping*. I've gone and looked, and I couldn't get within half a mile of it for the rocs.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Wrack Roc",
+     "count": 7,
+     "zone": "coffer_ring"
+    },
+    {
+     "type": "kill",
+     "target": "Squall Wraith",
+     "count": 5,
+     "zone": "coffer_ring"
+    }
+   ],
+   "accept_text": "It's sixth night tonight. I'm going to send it something back. I've been trying to think what.",
+   "turn_in_text": "I sent, 'Thank you. Who is it?' and then I had to sit down.\n\nIt was ages. Then it said, 'I used to have your job.' And then it said, 'Up a bit.'",
+   "next_quest_id": null,
+   "reward_exp": 4680,
+   "reward_gold": 19200
+  },
+  {
+   "quest_id": "kr_prize_marrow",
+   "title": "Best in Show",
+   "giver_npc_id": "tf_furrow_miller",
+   "zone": "tilting_fields",
+   "level_min": 24,
+   "level_max": 28,
+   "prestige": 1,
+   "description": "The fair's back on, and I've been made a judge. It's a poisoned chalice, is judging. I did the marrows in the year that you came, and there are two sisters in Bracewell who still cross the road.\n\nI've got a scheme. It's the bread that everybody minds about. So this year, everybody's to bake with the same flour, and then there can't be any argument. It wants to be the best that there is, out of the Long Furrows, and I had nine sacks of it put by, and the weevils have had the lot. They've not eaten it. They've got it stacked up in the bottom field in a very nice pyramid. They're storing it. I respect that, but I've got forty bakers coming on Saturday.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "kr_weevil_corn",
+     "count": 7
+    },
+    {
+     "type": "kill_boss",
+     "target": "Champion Hogsworth",
+     "count": 1,
+     "zone": "tilting_fields"
+    }
+   ],
+   "accept_text": "Hogsworth's on the pyramid. He's not in the show this year, and he's taken it hard.",
+   "turn_in_text": "It's all gone off beautifully. I gave it to both of the sisters.\n\nThey've joined forces. They're not speaking to *me* now, but they went home arm in arm, and I consider that the finest piece of judging of my career.",
+   "next_quest_id": "kr_the_low_side",
+   "reward_exp": 5580,
+   "reward_gold": 23040
+  },
+  {
+   "quest_id": "kr_the_low_side",
+   "title": "The Low Side of the Orchard",
+   "giver_npc_id": "tf_orchard_widow",
+   "zone": "tilting_fields",
+   "level_min": 25,
+   "level_max": 29,
+   "prestige": 1,
+   "description": "I told you that I'd pick these trees until they slid off the edge. Well, we've had a bit of a surprise.\n\nThe low side went, in the big wind. It was nine trees, with the ground still on. I watched it go, and I waved, I don't know why. I thought that that'd be the end of it. Then Tuesday last, a pear came up. It came *up*, out of the cloud, in a basket, on a rope, and there was a note with it. It said, 'Yours, I think. There are plenty more. They're doing nicely on our side.' They landed in Lanternhang's net! He planted those. I want to go down and see them. I'm seventy-one, and I'll be going in a basket, and there are mantises all the way along the edge.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Orchard Mantis",
+     "count": 7,
+     "zone": "tilting_fields"
+    },
+    {
+     "type": "kill",
+     "target": "Pearbore Beetle",
+     "count": 6,
+     "zone": "tilting_fields"
+    }
+   ],
+   "accept_text": "I've packed a clean blouse, and I've packed his pruning knife. I shan't look down.",
+   "turn_in_text": "They've put lamps in them! They've got little lamps all through the branches, because there isn't any sun. The bairns down there had never seen a tree with anything on it.\n\nI showed them how to twist. I've been asked back for the picking. I've got two orchards, now, one the right way up.",
+   "next_quest_id": "kr_in_the_net",
+   "turn_in_npc_id": "lh_ladderwarden",
+   "reward_exp": 5805,
+   "reward_gold": 24000
+  },
+  {
+   "quest_id": "kr_in_the_net",
+   "title": "Everything That Falls",
+   "giver_npc_id": "rd_catch_keeper",
+   "zone": "rootdark",
+   "level_min": 26,
+   "level_max": 30,
+   "prestige": 1,
+   "description": "Everything that falls through the Drop lands in my net. I sort it into piles. I've done it for thirty years, and you know what the piles are, there's carts, there's crates, there's boots. I've one that's only left boots.\n\nI've had to start a new one. It was the pears that did it. Nobody's ever wanted anything back before, you see. I'd got it into my head that once a thing had fallen, it was finished with. Now I've a heap here with string on it, and bows. I've got a doll with a note pinned to it. It's all things that somebody was just about to give to somebody. It's a good half of it that I haven't got. The harpies are lined with it, and the Gnawers like the paper.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "kr_caught_thing",
+     "count": 7
+    },
+    {
+     "type": "kill",
+     "target": "Mat Gnawer",
+     "count": 5,
+     "zone": "rootdark"
+    }
+   ],
+   "accept_text": "Don't look inside of them. I'd a peep in one, and I had to go and have a lie down.",
+   "turn_in_text": "That's sixty-one parcels, and there's a name on forty-four of them. The basketmaster's taking them round. She's got a list, and a hat.\n\nSome of them are nine years late. She had a man on the Reach yesterday who opened his, and it was a wooden horse, and he's thirty. He rode it round the yard.",
+   "next_quest_id": null,
+   "reward_exp": 6030,
+   "reward_gold": 24960,
+   "unique_item_defs": [
+    {
+     "name": "Left Boot, Best of Thirty Years",
+     "slot": "feet",
+     "item_level": 32,
+     "rarity": "rare",
+     "required_level": 29,
+     "primary_stats": {
+      "strength": 9,
+      "agility": 9
+     },
+     "secondary_stats": {},
+     "armor_type": "leather",
+     "armor_value": 72,
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "Nine Years Late",
+     "slot": "ring",
+     "item_level": 32,
+     "rarity": "rare",
+     "required_level": 29,
+     "primary_stats": {
+      "intellect": 5,
+      "spirit": 5
+     },
+     "secondary_stats": {
+      "healing_power": 12.4
+     },
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Pruning Knife From Both Orchards",
+     "slot": "main_hand",
+     "item_level": 32,
+     "rarity": "rare",
+     "required_level": 29,
+     "weapon_type": "axe_1h",
+     "primary_stats": {
+      "strength": 9,
+      "stamina": 12
+     },
+     "secondary_stats": {
+      "defense_rating": 5.7
+     },
+     "weapon_damage_min": 60,
+     "weapon_damage_max": 81,
+     "attack_speed": 2.6,
+     "stat_template": "str_physical"
+    }
+   ],
+   "gear_reward_gear_level": 32,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "kr_last_oath",
+   "title": "I, Merrit",
+   "giver_npc_id": "lh_warden_widow",
+   "zone": "lanternhang",
+   "level_min": 29,
+   "level_max": 33,
+   "prestige": 2,
+   "description": "My husband carried the last warden's lantern into the Hollow, and it came back up the rope by itself. I've had it on my table ever since, and it's never gone out. I've never put any oil in it.\n\nI've been to see Edric. He's the only one left who took the oath, and he said that he couldn't teach anybody to be a warden. I said, 'I'm not asking you to teach me, I'm asking you to hold the book.' I said it last night, on the root, in my good shoes, with my own name in it. I'm fifty-three, and my knees hurt. Old Halric's down there by himself, holding that hall, and he thinks that he's the last. I'm going to walk in and tell him that he isn't. I'd like you to go in front for the first bit. I'm not a fool.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Wardenbane Gnawer",
+     "count": 7,
+     "zone": "rootdark"
+    },
+    {
+     "type": "kill",
+     "target": "Hollow Echo",
+     "count": 5,
+     "zone": "rootdark"
+    }
+   ],
+   "accept_text": "It's got brighter, hasn't it? It's not just me?",
+   "turn_in_text": "He was asleep, sat up, with his sword across his knees. I put the lantern down by him, and he woke, and he saw it, and he said, 'You took your time, Hollin.' He thought that I was my husband.\n\nI said, 'Yes, I'm sorry, I'm here now. You go to bed.'\n\nThis was in with the shields. Halric says that it's yours, and that he doesn't want to hear about it.",
+   "next_quest_id": null,
+   "reward_exp": 6705,
+   "reward_gold": 27840,
+   "unique_item_defs": [
+    {
+     "name": "Lantern That Wanted No Oil",
+     "slot": "off_hand",
+     "item_level": 35,
+     "rarity": "rare",
+     "required_level": 32,
+     "primary_stats": {
+      "intellect": 7,
+      "spirit": 7
+     },
+     "secondary_stats": {
+      "healing_power": 18.7
+     },
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Good Shoes on the Root",
+     "slot": "feet",
+     "item_level": 35,
+     "rarity": "rare",
+     "required_level": 32,
+     "primary_stats": {
+      "intellect": 8,
+      "stamina": 8
+     },
+     "secondary_stats": {
+      "spell_power": 8.6
+     },
+     "armor_type": "cloth",
+     "armor_value": 39,
+     "stat_template": "int_caster"
+    },
+    {
+     "name": "Hollin's Shield Strap",
+     "slot": "waist",
+     "item_level": 35,
+     "rarity": "rare",
+     "required_level": 32,
+     "primary_stats": {
+      "strength": 7,
+      "stamina": 9
+     },
+     "secondary_stats": {
+      "defense_rating": 5.1
+     },
+     "armor_type": "mail",
+     "armor_value": 127,
+     "stat_template": "str_physical"
+    }
+   ],
+   "gear_reward_gear_level": 35,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "kr_priyas_kettle",
+   "title": "One Rod, One Kettle",
+   "giver_npc_id": "rh_earthborn",
+   "zone": "rodhaven",
+   "level_min": 30,
+   "level_max": 34,
+   "prestige": 1,
+   "description": "I'm the only person on this rock who knows what these rods do, and I've spent five years explaining it to people, with diagrams. They nod at me, and they still leave a saucer of milk out for the lightning.\n\nSo I've given up on diagrams. I'm going to make tea. I've got a kettle, and I've got forty feet of cable, and I've got the biggest battery that anybody's ever built, or I'll have it as soon as I can get enough good glass. If I can catch one bolt, and keep it, then I can boil that kettle for eleven years. I'd like to see them leave milk out for *that*. It's got to be the clear sort. The cloudy ones go off.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "kr_clear_glass",
+     "count": 7
+    },
+    {
+     "type": "kill",
+     "target": "Charged Boar",
+     "count": 5,
+     "zone": "stormbelt"
+    }
+   ],
+   "accept_text": "When I say that they go off, I do mean my eyebrows.",
+   "turn_in_text": "Stand on the rubber mat, please, there's one coming.\n\nThat's a cup of tea. That's a cup of tea, out of the sky! The whole street's come out to look.\n\nHannelore's asked me if it'd run a lamp. Then she asked me if it'd run a pump, for the terraces. I hadn't even thought of that. I only wanted a cup of tea.",
+   "next_quest_id": "kr_borrowed_coal",
+   "reward_exp": 6930,
+   "reward_gold": 28800
+  },
+  {
+   "quest_id": "kr_borrowed_coal",
+   "title": "Coal Thieves",
+   "giver_npc_id": "kw_tentwarden",
+   "zone": "kindlewatch",
+   "level_min": 31,
+   "level_max": 35,
+   "prestige": 1,
+   "description": "I speak for the tents. I've shouted at that steward about coal every week for five winters, and we've got to the point where we have it over breakfast. She does me an egg.\n\nIt's the thieves. We've been hitting them for years, haven't we? You've hit a good few. One of mine followed a trail home last week, a little lad, he's nine, he thought it was his cat. They've got a hole in the ice with thirty of them in it. There are babies in there. They aren't stealing it to sell. I'd never thought to ask, and neither had you. I'm not soft. There's a gang of them that takes it off the rest and burns it for sport, and you can hit those until your arm drops off. But whatever you get back off them's going down that hole, and I'm carrying it.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "kr_warm_coal",
+     "count": 6
+    },
+    {
+     "type": "kill",
+     "target": "Coal Thief Firestarter",
+     "count": 6,
+     "zone": "stonefallen"
+    }
+   ],
+   "accept_text": "Their boss is still the same one. Don't you believe a word that she says about her back.",
+   "turn_in_text": "They thought that I'd come to smoke them out. There was an old one stood up in front of the others with a spoon.\n\nI put the sack down. I said, 'It's Thursdays, and you'll queue like everybody else.' They're in the outer ring now, next to the Welshman. He's teaching them hymns.",
+   "next_quest_id": null,
+   "reward_exp": 7155,
+   "reward_gold": 29760,
+   "unique_item_defs": [
+    {
+     "name": "Mitten Off a Sack of Coal",
+     "slot": "hands",
+     "item_level": 39,
+     "rarity": "rare",
+     "required_level": 36,
+     "primary_stats": {
+      "intellect": 6,
+      "spirit": 6
+     },
+     "secondary_stats": {
+      "healing_power": 17.0
+     },
+     "armor_type": "cloth",
+     "armor_value": 44,
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Second Verse",
+     "slot": "neck",
+     "item_level": 39,
+     "rarity": "rare",
+     "required_level": 36,
+     "primary_stats": {
+      "strength": 7,
+      "stamina": 9
+     },
+     "secondary_stats": {
+      "defense_rating": 5.0
+     },
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Queue-Like-Everybody Cloak",
+     "slot": "back",
+     "item_level": 39,
+     "rarity": "rare",
+     "required_level": 36,
+     "primary_stats": {
+      "strength": 9,
+      "agility": 9
+     },
+     "secondary_stats": {},
+     "armor_type": "cloth",
+     "armor_value": 39,
+     "stat_template": "agi_physical"
+    }
+   ],
+   "gear_reward_gear_level": 39,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "kr_sung_over",
+   "title": "Sung Over",
+   "giver_npc_id": "kw_kharad_elder",
+   "zone": "kindlewatch",
+   "level_min": 34,
+   "level_max": 38,
+   "prestige": 2,
+   "description": "I was young when they still sang over the chains. I told you that. I said that nobody'd done it for a long time, and I said it sadly, and you went away and killed a great many things for me, and I was very grateful.\n\nI had a visit from your steward's little girl. She said, 'Do you know the words?' I said that of course I did. She said, 'Then why don't you do it?' I'd an answer. I opened my mouth, and I couldn't find it. There've been Kharad standing on those Steps for three hundred years, stuck fast, and I've walked past them, and been sad. I'm going to go up there tonight and sing. I'm very out of practice. It'll wake everything else first, that's how it goes, the cold things don't like it. I shall need to get to the end of the second verse.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Breath Wraith",
+     "count": 7,
+     "zone": "stonefallen"
+    },
+    {
+     "type": "kill",
+     "target": "Rimeborn Shardling",
+     "count": 7,
+     "zone": "stonefallen"
+    }
+   ],
+   "accept_text": "I'm told that I'm flat. There's nobody left who'd know.",
+   "turn_in_text": "The one with the broken hand looked at me. He only looked. The ice came off one of his eyes, and he looked at me, and he said, 'You're flat.'\n\nI've never been so happy in all my life. I'm going up again tomorrow.",
+   "next_quest_id": null,
+   "reward_exp": 7830,
+   "reward_gold": 32640,
+   "unique_item_defs": [
+    {
+     "name": "Mitten Off a Sack of Coal",
+     "slot": "hands",
+     "item_level": 39,
+     "rarity": "rare",
+     "required_level": 36,
+     "primary_stats": {
+      "intellect": 6,
+      "spirit": 6
+     },
+     "secondary_stats": {
+      "healing_power": 17.0
+     },
+     "armor_type": "cloth",
+     "armor_value": 44,
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Second Verse",
+     "slot": "neck",
+     "item_level": 39,
+     "rarity": "rare",
+     "required_level": 36,
+     "primary_stats": {
+      "strength": 7,
+      "stamina": 9
+     },
+     "secondary_stats": {
+      "defense_rating": 5.0
+     },
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Queue-Like-Everybody Cloak",
+     "slot": "back",
+     "item_level": 39,
+     "rarity": "rare",
+     "required_level": 36,
+     "primary_stats": {
+      "strength": 9,
+      "agility": 9
+     },
+     "secondary_stats": {},
+     "armor_type": "cloth",
+     "armor_value": 39,
+     "stat_template": "agi_physical"
+    }
+   ],
+   "gear_reward_gear_level": 39,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "kr_ribbons",
+   "title": "A Name on the Back",
+   "giver_npc_id": "wr_veyr_prisoner",
+   "zone": "wardenrise",
+   "level_min": 37,
+   "level_max": 41,
+   "prestige": 1,
+   "description": "You're staring at me. You did that the last time as well, but I've had the ropes off since then, and it's ruder now.\n\nI'll tell you why I'm still here. I could've gone. They've left the window open for a year. I've been sewing. It's a thing that we do, we put a ribbon on the spear, and there's a name on the back of it, and it's whoever'll cry. When one of us goes down in that trench, your people take the spear for the iron, and they throw the ribbon in the mud. So somebody's mother's up there on the cliffs, waiting to be told, and nobody's going to. The surgeon's said that he'll let me have a mail kite. I need you to bring me the ribbons. You'll be killing them anyway, I'm not a child. You could just pick them up.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "kr_veyr_ribbon",
+     "count": 8
+    },
+    {
+     "type": "kill",
+     "target": "Bone-Picker Vulture",
+     "count": 5,
+     "zone": "veyrward_march"
+    }
+   ],
+   "accept_text": "If there's one that says 'Skirra', then don't show it to me until I'm sitting down.",
+   "turn_in_text": "That's eight, and I can do them tonight. I put where, and I put when, and I put 'It was quick.' I've put that on all of them.\n\nThe Commander came by. She didn't say anything. She'd got a box with her, and it was ours, the letters that come here for the ones on this side who can't get them. She put it down next to mine, and she sharpened my pen.",
+   "next_quest_id": "kr_notched",
+   "reward_exp": 8505,
+   "reward_gold": 35520
+  },
+  {
+   "quest_id": "kr_notched",
+   "title": "Where You'd Only Find It If You Knew",
+   "giver_npc_id": "rb_riveter",
+   "zone": "ribhold",
+   "level_min": 41,
+   "level_max": 45,
+   "prestige": 1,
+   "description": "The flagship took my hand. I told you about it, and then you went and did something about the flagship, and I bought you a drink. We never talked about the other thing.\n\nI was the one who hung those plates. I'd put a notch in one rivet out of every fifty. It's just a little one, it's inside, you'd only find it if you knew. A plate that's hung on those is good for about three years, and then it isn't. I did it for nine hulls. I was very angry. Well, it's been about three years. They aren't all warships now. The Guild got two of them back, and they're carrying people. I've told the Skymaster, and he's got them down. But they're putting my old plates in the new hulls, over on the slips, and the machines don't know the difference. I want every one of those rivets.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "kr_true_rivet",
+     "count": 8
+    },
+    {
+     "type": "kill",
+     "target": "Slip Enforcer",
+     "count": 5,
+     "zone": "drydock_reach"
+    }
+   ],
+   "accept_text": "I did good work, that's what makes me so cross. You'll have a job seeing them.",
+   "turn_in_text": "That's the lot. I kept count. I never told anybody, but I kept count.\n\nI'm going to go and tell the Guild what I did. Rosalind says that she's coming with me, and Adair says that he'd always known, he'd found one the first week. He never said a word. He'd just written the dates on his calendar.",
+   "next_quest_id": null,
+   "reward_exp": 9405,
+   "reward_gold": 39360,
+   "unique_item_defs": [
+    {
+     "name": "The Fiftieth Rivet",
+     "slot": "ring",
+     "item_level": 46,
+     "rarity": "rare",
+     "required_level": 43,
+     "primary_stats": {
+      "strength": 10,
+      "stamina": 12
+     },
+     "secondary_stats": {
+      "defense_rating": 5.9
+     },
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Sharpened Pen of the Wardenrise",
+     "slot": "ranged",
+     "item_level": 46,
+     "rarity": "rare",
+     "required_level": 43,
+     "weapon_type": "wand",
+     "primary_stats": {
+      "intellect": 10,
+      "stamina": 10
+     },
+     "secondary_stats": {
+      "spell_power": 10.0
+     },
+     "weapon_damage_min": 70,
+     "weapon_damage_max": 94,
+     "attack_speed": 1.9,
+     "stat_template": "int_caster"
+    },
+    {
+     "name": "Ribbon With No Name Yet",
+     "slot": "neck",
+     "item_level": 46,
+     "rarity": "rare",
+     "required_level": 43,
+     "primary_stats": {
+      "strength": 11,
+      "agility": 11
+     },
+     "secondary_stats": {},
+     "stat_template": "agi_physical"
+    }
+   ],
+   "gear_reward_gear_level": 46,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "kr_long_note",
+   "title": "One Long Note",
+   "giver_npc_id": "ce_whale_watcher",
+   "zone": "celestial_expanse",
+   "level_min": 50,
+   "level_max": 54,
+   "prestige": 1,
+   "description": "I've got eleven years of whales, now. There were the ones off Maui, and then there are these. I used to think that I was the luckiest woman in two worlds. I still think so, but I've got a problem.\n\nThey've stopped answering me. I play them the old recordings, the humpbacks. They always used to come over. Last spring they started to go quiet, and look at each other, and move off. And then I was listening to it myself, late, and I'm an idiot. It's a song from one place, from one winter. They'd *learned* it. They've had it for years. I've been playing them the same record since I got here. They've made a new one. They leave it in the stones, did you know that? The rays pick them up. I'd like to learn to say something that's this year's.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "kr_whale_song",
+     "count": 7
+    },
+    {
+     "type": "kill",
+     "target": "Rift Crawler",
+     "count": 5,
+     "zone": "celestial_expanse"
+    }
+   ],
+   "accept_text": "Hold them against your teeth if you want to hear it properly. I know that it looks silly.",
+   "turn_in_text": "I've got it. It's one long note, and then a gap. That's all it is. I tried for a week to work out what the note meant.\n\nIt's the gap. You're supposed to put something in it. They've left a gap, and it's exactly as long as one of *mine*.",
+   "next_quest_id": "kr_burn_after",
+   "reward_exp": 11430,
+   "reward_gold": 48000
+  },
+  {
+   "quest_id": "kr_burn_after",
+   "title": "Recipe for Soup",
+   "giver_npc_id": "ab_archive_clerk",
+   "zone": "ascendant_bastions",
+   "level_min": 55,
+   "level_max": 59,
+   "prestige": 1,
+   "description": "I copy everything before I burn it. I'm not brave. I've got four trunks full under the coal, and I've memorized where I've put them, and I still wake up every night thinking that I can smell smoke.\n\nI want to tell you what's in them. Everybody thinks that it's secrets. Some of it is. But they've had me burning everything that came out of the eastern houses, and do you know what most of it was? It was recipes. It was somebody's sums, and a child's drawing of a dog. I've got nine hundred pages about jam. They weren't frightened of what those people knew. They just wanted there not to have been any. They've started doing it themselves, without sending it to me, because I've been slow. I need you to get between those pages and the fire.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "kr_banned_page",
+     "count": 8
+    },
+    {
+     "type": "kill",
+     "target": "Cinder-Script Wisp",
+     "count": 5,
+     "zone": "ascendant_bastions"
+    }
+   ],
+   "accept_text": "If it looks as though it doesn't matter, then that's the one that I want.",
+   "turn_in_text": "It's the soup. I made it. I don't cook, I made it in a coal scuttle, on my break. It wants a good deal more salt.\n\nThere was a house in the east, and it had a kitchen, and this was what it smelled of. Nobody alive knew that until about ten minutes ago. Would you like some?",
+   "next_quest_id": null,
+   "reward_exp": 12555,
+   "reward_gold": 52800,
+   "unique_item_defs": [
+    {
+     "name": "Coal-Scuttle Ladle",
+     "slot": "main_hand",
+     "item_level": 60,
+     "rarity": "rare",
+     "required_level": 57,
+     "weapon_type": "mace_1h",
+     "primary_stats": {
+      "intellect": 12,
+      "spirit": 12
+     },
+     "secondary_stats": {
+      "healing_power": 32.0
+     },
+     "weapon_damage_min": 104,
+     "weapon_damage_max": 141,
+     "attack_speed": 2.6,
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Nine Hundred Pages About Jam",
+     "slot": "off_hand",
+     "item_level": 60,
+     "rarity": "rare",
+     "required_level": 57,
+     "primary_stats": {
+      "intellect": 14,
+      "stamina": 14
+     },
+     "secondary_stats": {
+      "spell_power": 18.0
+     },
+     "stat_template": "int_caster"
+    },
+    {
+     "name": "Soot-Sleeved Jerkin",
+     "slot": "chest",
+     "item_level": 60,
+     "rarity": "rare",
+     "required_level": 57,
+     "primary_stats": {
+      "strength": 24,
+      "agility": 24
+     },
+     "secondary_stats": {},
+     "armor_type": "leather",
+     "armor_value": 196,
+     "stat_template": "agi_physical"
+    }
+   ],
+   "gear_reward_gear_level": 60,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "kr_the_unsent",
+   "title": "The Wrong Side of the Gangway",
+   "giver_npc_id": "wc_marcus_greer",
+   "zone": "ascendant_bastions",
+   "level_min": 57,
+   "level_max": 60,
+   "prestige": 3,
+   "description": "I weld warships for people who think I'm a clever monkey, and I've been doing it for a long time, and I've gotten real good at not hearing things.\n\nThere's a kid. He's a lieutenant, he's got the boots and everything, and he comes down on the night shift and sits on an oil drum. He's called Teague. He doesn't talk, he just watches me work. Last night he says, 'If somebody wanted to walk off this rock, which way would he go?' I kept my mask down. I said, 'I wouldn't know, sir, I'm just the help.' And he nodded, and he left his gloves. He's going tonight, and they know about it. There's a Provost called Isaura Venn, and she's got a squad on the causeway, and she's going to make a thing of it, with drums. I can't be there. I've got a seam to finish. But I figured that you go for walks.",
+   "objectives": [
+    {
+     "type": "fight",
+     "target": "kr_the_drumhead",
+     "count": 1,
+     "label": "Go for a walk on the causeway, outside Aurelion's road"
+    }
+   ],
+   "accept_text": "I didn't say anything. I'm just the help.",
+   "turn_in_text": "He made it to the soup kitchen, in the city. Mother Marsh put an apron on him. He's peeling, he's terrible at it.\n\nI've still got his gloves. They're real nice. I've been wearing them on the gun carriages, and you know something? My seams have got a whole lot worse.",
+   "next_quest_id": null,
+   "reward_exp": 8670,
+   "reward_gold": 36480,
+   "unique_item_defs": [
+    {
+     "name": "Lieutenant's Real Nice Gloves",
+     "slot": "hands",
+     "item_level": 62,
+     "rarity": "rare",
+     "required_level": 59,
+     "primary_stats": {
+      "strength": 16,
+      "stamina": 19
+     },
+     "secondary_stats": {
+      "defense_rating": 9.0
+     },
+     "armor_type": "plate",
+     "armor_value": 367,
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Worse-Seam Torch",
+     "slot": "ranged",
+     "item_level": 62,
+     "rarity": "rare",
+     "required_level": 59,
+     "weapon_type": "wand",
+     "primary_stats": {
+      "intellect": 9,
+      "stamina": 9
+     },
+     "secondary_stats": {
+      "spell_power": 23,
+      "crit_chance_spell": 6
+     },
+     "weapon_damage_min": 91,
+     "weapon_damage_max": 123,
+     "attack_speed": 1.9,
+     "stat_template": "int_caster"
+    },
+    {
+     "name": "Terrible Peeler",
+     "slot": "main_hand",
+     "item_level": 62,
+     "rarity": "rare",
+     "required_level": 59,
+     "weapon_type": "dagger",
+     "primary_stats": {
+      "strength": 16,
+      "agility": 16
+     },
+     "secondary_stats": {
+      "attack_power": 29,
+      "haste": 9
+     },
+     "weapon_damage_min": 107,
+     "weapon_damage_max": 145,
+     "attack_speed": 1.7,
+     "stat_template": "agi_physical"
+    }
+   ],
+   "gear_reward_gear_level": 62,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "kr_the_last_green",
+   "title": "Not the Last",
+   "giver_npc_id": "ff_gardener",
+   "zone": "fading_firmament",
+   "level_min": 58,
+   "level_max": 60,
+   "prestige": 1,
+   "description": "Every garden on this island went grey but the one tree. I come out every morning to see if it's still green. I've told everybody that it's the last, and they come and stand under it, and take their hats off. It's got quite a crowd, on a Sunday.\n\nI don't want it to be the last. Everybody's so *moved*. I'm a gardener! I don't want a monument, I want compost. It threw seed this year, for the first time, and I went to gather it, and there was hardly any left. The moths had been. They're drawn to it. They're as grey as everything else, and they've been carrying it off, and I found out what they're doing. They eat it, and for about an hour they go green. I can't say that I blame them. But I want it back.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "kr_green_seed",
+     "count": 7
+    },
+    {
+     "type": "kill",
+     "target": "Ash Puffball",
+     "count": 5,
+     "zone": "fading_firmament"
+    }
+   ],
+   "accept_text": "Keep them in your breast pocket, next to something warm.",
+   "turn_in_text": "I've put them in every pot in Lastlight. I put them in boots. The Magistrate's got three in her filing cabinet.\n\nI don't suppose that they'll all come up. One will, though. I'm going to stand next to it, with my arms folded, and if anybody takes their hat off, I'll set the hose on them.",
+   "next_quest_id": "kr_eleven_children",
+   "reward_exp": 13230,
+   "reward_gold": 55680
+  },
+  {
+   "quest_id": "kr_eleven_children",
+   "title": "The Test",
+   "giver_npc_id": "ff_child_minder",
+   "zone": "lastlight",
+   "level_min": 59,
+   "level_max": 60,
+   "prestige": 1,
+   "description": "There are eleven children in Lastlight. There are twelve, now! Sipho found her in a crate. I teach them their letters, and their sums, and how you tie yourself on.\n\nThey've set me a test. I'd told them all about the ground. I told them that it goes on for as far as you can walk, and that nobody has to tie themselves to anything. And Ruvo, he's eight, put his hand up, and he said, 'Miss, is that true, or is it like the dog that went to live on a farm?' I'd like to show them. We've got the skiff for a day, and a man with a carpet of real grass at the other end. I've got twelve children to take down that road, and there's an army on it. I'd like there not to be, just until teatime.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Column Legionary",
+     "count": 8,
+     "zone": "fading_firmament"
+    },
+    {
+     "type": "kill",
+     "target": "Column Storm Caller",
+     "count": 6,
+     "zone": "fading_firmament"
+    }
+   ],
+   "accept_text": "We'll be the ones singing. It's a very long song, and it's about a bus.",
+   "turn_in_text": "They got off, and they stood on it, and not one of them moved. They wouldn't let go of the rail. Then the little new one sat down, bump, and she looked at her hand, and there was a worm.\n\nRuvo's asked if he can say sorry about the dog. I said that there *was* a dog. It's just that I'd rather not talk about him.",
+   "next_quest_id": null,
+   "reward_exp": 13455,
+   "reward_gold": 56640,
+   "unique_item_defs": [
+    {
+     "name": "Seed From the Filing Cabinet",
+     "slot": "ring",
+     "item_level": 64,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "intellect": 13,
+      "spirit": 13
+     },
+     "secondary_stats": {
+      "healing_power": 24.8
+     },
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Twelve-Child Tether",
+     "slot": "waist",
+     "item_level": 64,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "strength": 18,
+      "stamina": 22
+     },
+     "secondary_stats": {
+      "defense_rating": 9.3
+     },
+     "armor_type": "plate",
+     "armor_value": 413,
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Song About a Bus",
+     "slot": "neck",
+     "item_level": 64,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "intellect": 16,
+      "stamina": 16
+     },
+     "secondary_stats": {
+      "spell_power": 14.0
+     },
+     "stat_template": "int_caster"
+    }
+   ],
+   "gear_reward_gear_level": 64,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "kr_what_she_taught",
+   "title": "What I Didn't Teach Her",
+   "giver_npc_id": "ff_orla",
+   "zone": "lastlight",
+   "level_min": 60,
+   "level_max": 60,
+   "prestige": 5,
+   "description": "I taught Maelis to read the anchors. You'll have heard me say so. You've put her down for me, and I asked you to, and then I sat with her until it was over. You've done that more than once, now. I don't understand how, and I don't need to. I've noticed that it hurts you less than it did. I don't like that.\n\nI've had time to go over it. I taught her everything. I taught her where each of them was weakest, and I was so proud of how fast she was. There's one lesson that I left out. I'd meant to do it the next term. I never told her that you're supposed to be afraid of it. There's a new general at the Moorage. He's never been taught at all, he's only got her notes. I want you to go through his marines, and I want you to be careful, and slow, and I'd like it if you were a bit afraid.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Moorage Marine",
+     "count": 8,
+     "zone": "fading_firmament"
+    },
+    {
+     "type": "kill",
+     "target": "Ascendant Battlemage",
+     "count": 6,
+     "zone": "fading_firmament"
+    }
+   ],
+   "accept_text": "Come back and tell me how it was. I don't want the number, I want to know how it was.",
+   "turn_in_text": "Your hands are shaking. I'm sorry, but that's good. Sit down here, and I'll do the kettle.\n\nThis was to be hers, on the day that she finished. I've never known who to give it to. I think that it's for somebody who can still be frightened after all that.",
+   "next_quest_id": null,
+   "reward_exp": 0,
+   "reward_gold": 57600,
+   "unique_item_defs": [
+    {
+     "name": "Ring for a Finished Student",
+     "slot": "ring",
+     "item_level": 66,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "intellect": 19,
+      "stamina": 19
+     },
+     "secondary_stats": {
+      "spell_power": 14.4
+     },
+     "stat_template": "int_caster"
+    },
+    {
+     "name": "Hands That Still Shake",
+     "slot": "hands",
+     "item_level": 66,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "strength": 24,
+      "agility": 24
+     },
+     "secondary_stats": {},
+     "armor_type": "leather",
+     "armor_value": 193,
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "The Lesson She Left Out",
+     "slot": "off_hand",
+     "item_level": 66,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "intellect": 13,
+      "spirit": 13
+     },
+     "secondary_stats": {
+      "healing_power": 35.2
+     },
+     "stat_template": "spi_healer"
+    }
+   ],
+   "gear_reward_gear_level": 66,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "kr_nine_hundred_years",
+   "title": "The Shortest One in the Record",
+   "giver_npc_id": "au_plaza_herald",
+   "zone": "aurelion",
+   "level_min": 55,
+   "level_max": 59,
+   "prestige": 10,
+   "description": "Every proclamation for nine hundred years was read out from this step, and I've got them all by heart. The one that opened the gates to the ground was the shortest. It was four words. I told you so on the day that you walked in, and I've told you so on every one of the days that you've walked in since.\n\nI keep a tally, you know. It's a herald's habit. You've come through that gate, for the first time, eleven times. I've bowed at you on each of them. And it's been put to me by the council that there ought to be something for it, in the record. They've been at it for a month, and they've got it up to nine pages. I've read it. It's got 'whereas' in it. I'm not going to do it. You tell me what it should say, and I'll read that.",
+   "objectives": [
+    {
+     "type": "dialogue",
+     "topics": [
+      "still",
+      "nothing",
+      "gate"
+     ],
+     "choose": true
+    }
+   ],
+   "accept_text": "I've cleared the plaza. That's to say that there's a man with a broom, and he's promised to be quiet.",
+   "turn_in_text": "It's read, then, and it's in the book. It's shorter than four words, near enough, so I'm calling that the record.\n\nThe man with the broom clapped. He says that he's been sweeping under me for thirty-one years, and that's the first one that he's followed.",
+   "next_quest_id": null,
+   "reward_exp": 4185,
+   "reward_gold": 17600,
+   "unique_item_defs": [
+    {
+     "name": "Shortest Proclamation",
+     "slot": "neck",
+     "item_level": 63,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "strength": 15,
+      "stamina": 18
+     },
+     "secondary_stats": {
+      "defense_rating": 8.1
+     },
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Plaza Sweeper's Staff",
+     "slot": "two_hand",
+     "item_level": 63,
+     "rarity": "rare",
+     "required_level": 60,
+     "weapon_type": "staff",
+     "primary_stats": {
+      "intellect": 29,
+      "stamina": 29
+     },
+     "secondary_stats": {
+      "spell_power": 73,
+      "crit_chance_spell": 20
+     },
+     "weapon_damage_min": 67,
+     "weapon_damage_max": 91,
+     "attack_speed": 3.2,
+     "stat_template": "int_caster"
+    },
+    {
+     "name": "Herald's Eleventh Bow",
+     "slot": "waist",
+     "item_level": 63,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "strength": 20,
+      "agility": 20
+     },
+     "secondary_stats": {},
+     "armor_type": "leather",
+     "armor_value": 162,
+     "stat_template": "agi_physical"
+    }
+   ],
+   "gear_reward_gear_level": 63,
+   "gear_reward_rarity": "rare"
+  }
+ ]
+}

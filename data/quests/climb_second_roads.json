@@ -1,0 +1,984 @@
+{
+ "_notes": "Written by tools/build_climb_story.py from tools/second_roads.py. A prestige never resets these, and `prestige` is how many of them it takes to see each one.",
+ "quests": [
+  {
+   "quest_id": "sr_ledger",
+   "title": "The Column Marked You",
+   "giver_npc_id": "crossroads_quartermaster",
+   "zone": "crossroads",
+   "level_min": 12,
+   "level_max": 16,
+   "prestige": 1,
+   "description": "I count everything that comes through here, and I count it again when it goes. I've got a column in the book for you. It's got forty-one arrows in it, and two water skins, and a mule. You signed for all of it, and you said that you'd bring back what was left.\n\nI'm not asking for the arrows. I know where the arrows are. They're in centaur. But the caravans have been short on the south road ever since you moved on, and it's the same clan doing it, and they've got the mule. I've seen her. She's wearing beads. I'd like to close that column.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Kolkar Marauder",
+     "count": 7,
+     "zone": "central_barrens"
+    },
+    {
+     "type": "kill",
+     "target": "Kolkar Drudge",
+     "count": 6,
+     "zone": "central_barrens"
+    }
+   ],
+   "accept_text": "She answers to Button. She bites on the left.",
+   "turn_in_text": "You didn't bring the mule. No, I can see from here, she's up on the ridge with a foal, and there's a centaur boy brushing her. She looks well.\n\nI'll put down that she's been transferred.",
+   "next_quest_id": "sr_slow_rider",
+   "reward_exp": 2880,
+   "reward_gold": 11520
+  },
+  {
+   "quest_id": "sr_slow_rider",
+   "title": "The Slow Way",
+   "giver_npc_id": "crossroads_runner",
+   "zone": "crossroads",
+   "level_min": 13,
+   "level_max": 17,
+   "prestige": 1,
+   "description": "I can't stop. No, I can, I've got to, I've hurt my foot. I've run this road nine hundred times, and I found out this morning that I couldn't tell you one single thing about it. I know how long it takes. That's all I know. Somebody asked me if the flowers were out by the Forgotten Pools, and I said, what flowers?\n\nYou've been up and down it as well, haven't you? You must've gone past everything. Would you go and look at it for me, and go slowly? There are three people along the road that I shout at every day, and I've never heard what they shout back.",
+   "objectives": [
+    {
+     "type": "steps",
+     "spots": [
+      {
+       "x": 86,
+       "y": 146,
+       "text": "The herder doesn't get up. \"Tell him that the flowers are out,\" she says. \"I've been telling him for a week. He goes by like a thrown rock.\" They are, too. They're all along the bank, and they're blue, and you'd never seen them either."
+      },
+      {
+       "x": 87,
+       "y": 148,
+       "text": "\"I shout, 'How's your mother?'\" says the farmer. \"She had a chest. I've been shouting it for two years. He shouts back 'Nightfall!'\" He leans on the fence. \"So I suppose I'd thought that she was poorly.\""
+      },
+      {
+       "x": 205,
+       "y": 218,
+       "text": "The goblin says that he doesn't shout anything, he only holds out a cup of water. He's been holding out a cup of water every morning for two years. He's got quite good at pouring it back."
+      }
+     ],
+     "label": "Go slowly down the road in the Central Barrens, and hear what they shout back",
+     "zone": "central_barrens"
+    }
+   ],
+   "accept_text": "It'll feel wrong for the first half a mile. Keep on going.",
+   "turn_in_text": "He's been asking how my mother is? For two years?\n\nI've got to go back down there. I'm going to walk. I'm going to walk the whole way, and I'm going to be so late.",
+   "next_quest_id": "sr_old_water",
+   "reward_exp": 2070,
+   "reward_gold": 8320
+  },
+  {
+   "quest_id": "sr_old_water",
+   "title": "What the Water Kept",
+   "giver_npc_id": "cb_waterkeeper",
+   "zone": "central_barrens",
+   "level_min": 14,
+   "level_max": 18,
+   "prestige": 1,
+   "description": "I told you, once, that the water remembers every traveler. You were nice about it. You thought that it was only something that I say.\n\nIt's been saying your name since the new moon. It isn't angry. The pilgrims at the Forgotten Pools are up again, the ones that you laid to rest, and I think that they've heard that you were coming, and they wanted to see how it all turned out for you. They won't lie down until they've seen you. The murlocs have moved in on top of them, too, and there's no peace for anybody. Go and be looked at. It won't take very long.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Drowned Pilgrim",
+     "count": 6,
+     "zone": "central_barrens"
+    },
+    {
+     "type": "kill",
+     "target": "Murloc Flesheater",
+     "count": 6,
+     "zone": "central_barrens"
+    }
+   ],
+   "accept_text": "You might take your hat off, if you've got one.",
+   "turn_in_text": "They've gone down smiling, all of them. I don't get that very often.\n\nThis came up on the bank after they'd gone, and it's bone dry. I've lived beside water for my whole life, and I've never seen it give anybody something dry.",
+   "next_quest_id": null,
+   "reward_exp": 3330,
+   "reward_gold": 13440,
+   "unique_item_defs": [
+    {
+     "name": "Dry Out of the Water",
+     "slot": "back",
+     "item_level": 19,
+     "rarity": "rare",
+     "required_level": 16,
+     "primary_stats": {
+      "intellect": 3,
+      "spirit": 3
+     },
+     "secondary_stats": {
+      "healing_power": 7.4
+     },
+     "armor_type": "cloth",
+     "armor_value": 19,
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Button's Old Beads",
+     "slot": "neck",
+     "item_level": 19,
+     "rarity": "rare",
+     "required_level": 16,
+     "primary_stats": {
+      "strength": 5,
+      "agility": 5
+     },
+     "secondary_stats": {},
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "Pilgrim's Kept Belt",
+     "slot": "waist",
+     "item_level": 19,
+     "rarity": "rare",
+     "required_level": 16,
+     "primary_stats": {
+      "strength": 4,
+      "stamina": 5
+     },
+     "secondary_stats": {
+      "defense_rating": 2.8
+     },
+     "armor_type": "mail",
+     "armor_value": 69,
+     "stat_template": "str_physical"
+    }
+   ],
+   "gear_reward_gear_level": 19,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "sr_the_first_time_he_ran",
+   "title": "The Bounty With Your Face On It",
+   "giver_npc_id": "crossroads_bounty_reader",
+   "zone": "crossroads",
+   "level_min": 15,
+   "level_max": 19,
+   "prestige": 2,
+   "description": "Don't look at the board. No, don't, look at me. Act as if I'm telling you about my knee.\n\nThere's a new one up. It's got your face on it, and it's a good likeness, and it's from the centaur. They've clubbed together. It's nine kodo and a drum, and that's more than they've ever put up for anybody. There's a rider called Orrag, Who Kept Count, and he was a colt when you first came down this road, and he's written down every one of them that you ever killed. He's coming to the crossroads to collect. I'd have thought that you'd like to meet him outside.",
+   "objectives": [
+    {
+     "type": "fight",
+     "target": "sr_the_count",
+     "count": 1,
+     "label": "Meet Orrag, Who Kept Count, on the road outside the Crossroads"
+    }
+   ],
+   "accept_text": "I tore the bottom off it, so nobody else can claim it. That's a crime, by the way.",
+   "turn_in_text": "He'd a string of beads with him. One for each of them. I've got it here, somebody picked it up. It's as long as this table.\n\nI don't know what you do with a thing like that. I'd thought of putting it up on the board. It'd be a bounty that nobody could take.",
+   "next_quest_id": null,
+   "reward_exp": 2370,
+   "reward_gold": 9600,
+   "unique_item_defs": [
+    {
+     "name": "Nine Kodo and a Drum",
+     "slot": "chest",
+     "item_level": 21,
+     "rarity": "rare",
+     "required_level": 18,
+     "primary_stats": {
+      "strength": 7,
+      "stamina": 8
+     },
+     "secondary_stats": {
+      "defense_rating": 4.4
+     },
+     "armor_type": "mail",
+     "armor_value": 110,
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Torn-Off Bottom of a Bounty",
+     "slot": "off_hand",
+     "item_level": 21,
+     "rarity": "rare",
+     "required_level": 18,
+     "primary_stats": {
+      "intellect": 5,
+      "stamina": 5
+     },
+     "secondary_stats": {
+      "spell_power": 6.3
+     },
+     "stat_template": "int_caster"
+    },
+    {
+     "name": "Orrag's Marking Knife",
+     "slot": "main_hand",
+     "item_level": 21,
+     "rarity": "rare",
+     "required_level": 18,
+     "weapon_type": "dagger",
+     "primary_stats": {
+      "strength": 8,
+      "agility": 8
+     },
+     "secondary_stats": {},
+     "weapon_damage_min": 42,
+     "weapon_damage_max": 57,
+     "attack_speed": 1.7,
+     "stat_template": "agi_physical"
+    }
+   ],
+   "gear_reward_gear_level": 21,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "sr_somebody_elses_hero",
+   "title": "Somebody Else Did It",
+   "giver_npc_id": "farwatch_officer",
+   "zone": "northern_barrens",
+   "level_min": 16,
+   "level_max": 20,
+   "prestige": 4,
+   "description": "They tell a story in the guardroom about the night that Far Watch nearly went. You'll have heard it. There's a stranger in it who holds the gate by themselves, with a broken door for a shield. I was here. I know who it was. It was you, and it wasn't a door, it was a table.\n\nThey've got it that it was Kragg's own brother who did it. A tall orc, very handsome. I let it go for years. Now there's a lad here who's going to stand on that same spot tomorrow, all by himself, because of the tall orc. I want you to tell me what I ought to say to him.",
+   "objectives": [
+    {
+     "type": "dialogue",
+     "topics": [
+      "truth",
+      "leave",
+      "table"
+     ],
+     "choose": true
+    }
+   ],
+   "accept_text": "He's a good lad. He's got a door picked out.",
+   "turn_in_text": "I'll do that, then. I'm glad that I asked you.\n\nHe'll be all right. I've put two others on with him, and I've told them that it's for the company.",
+   "next_quest_id": null,
+   "reward_exp": 1260,
+   "reward_gold": 5120
+  },
+  {
+   "quest_id": "sr_three_times_buried",
+   "title": "The Same Corpse",
+   "giver_npc_id": "sp_north_cemetery_keeper",
+   "zone": "silverpine_north",
+   "level_min": 12,
+   "level_max": 16,
+   "prestige": 1,
+   "description": "I'll have buried him five times now. I told you about him, when you were here before, and you laughed, and I didn't mind it. He's a small man with a mustache. He gets up, and he walks to the gate, and he stands there with his hat in his hands, and he waits. Then I bury him again.\n\nI never thought to ask what he was waiting for. You'd think that I would've. There are husks all through the hill tonight, and I can't get near the gate for them. If you'd clear me a way through, then I'm going to go and stand next to him, and see what comes.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Risen Husk",
+     "count": 6,
+     "zone": "silverpine_north"
+    },
+    {
+     "type": "kill",
+     "target": "Skeletal Groundskeeper",
+     "count": 5,
+     "zone": "silverpine_north"
+    }
+   ],
+   "accept_text": "I've brought my good hat. It seemed only right.",
+   "turn_in_text": "It was the coach. There used to be one to the Undercity, or to what it was before, and it stopped at the gate at a quarter past nine. He'd got a ticket.\n\nI punched it for him. I'd only got my nail punch, but he didn't seem to mind it. He got up into nothing at all, and he sat down, and he went.",
+   "next_quest_id": "sr_the_names_worn",
+   "reward_exp": 2880,
+   "reward_gold": 11520
+  },
+  {
+   "quest_id": "sr_the_names_worn",
+   "title": "Worn Smooth",
+   "giver_npc_id": "sepulcher_gravestone_reader",
+   "zone": "sepulcher",
+   "level_min": 13,
+   "level_max": 17,
+   "prestige": 1,
+   "description": "I read them out loud, every evening. Half of them have worn away to nothing, and I just put my hand on those. I'd always thought that somebody ought to hear them who wasn't dead.\n\nYou've been dead, though, haven't you? A few times, from what I hear. And you've got up, and gone on with things. You're neither one of us nor one of them. I think that you'd be the right person to ask. There are three stones here that I can feel something on, and I can't make it out. My fingers have gone. Would you go round, and tell me what they say?",
+   "objectives": [
+    {
+     "type": "steps",
+     "spots": [
+      {
+       "x": 76,
+       "y": 36,
+       "text": "You put your cheek on the stone, and you look along it with the light behind you. There's a name, and it's gone, and there's a line under it. It says that she was fond of her tea."
+      },
+      {
+       "x": 53,
+       "y": 38,
+       "text": "This one's been carved over twice. The name's gone, but somebody's cut a little boat into the corner, and somebody else has come along later and cut a second one next to it."
+      },
+      {
+       "x": 46,
+       "y": 20,
+       "text": "It isn't worn at all. It was never finished. It says HERE LIES, and there's the mark where the chisel stopped, and then there's just the stone. The Commander's standing behind you. \"I know,\" he says. \"I had to go. There was an alarm.\""
+      }
+     ],
+     "label": "Read the three worn stones in the Sepulcher",
+     "zone": "sepulcher"
+    }
+   ],
+   "accept_text": "You have to do it sideways, with the light low.",
+   "turn_in_text": "'She was fond of her tea.' That's the whole of it? They could've put anything.\n\nI'm going to read that one first from now on.",
+   "next_quest_id": "sr_hob_again",
+   "reward_exp": 2070,
+   "reward_gold": 8320
+  },
+  {
+   "quest_id": "sr_hob_again",
+   "title": "Three More Since I Died",
+   "giver_npc_id": "sp_farthing_gaffer",
+   "zone": "silverpine_north",
+   "level_min": 14,
+   "level_max": 18,
+   "prestige": 1,
+   "description": "You got old Hob for me, the last time. I was obliged to you. I'd had him from a pup, you know, before he went wrong, and I couldn't do it myself.\n\nWell, he'd had pups. I didn't know it. They've been coming down to the house at night, and they've got his ears, every one of them, and they sit outside the kitchen door. I put a plate out. I know I oughtn't. There's one that isn't wrong at all, she's only thin. The rest of them have gone the way that he went, and they'll have her by the end of the week. I can't do it any better than I could the last time.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Farthing Hound",
+     "count": 7,
+     "zone": "silverpine_north"
+    },
+    {
+     "type": "kill",
+     "target": "Worg Prowler",
+     "count": 4,
+     "zone": "silverpine_north"
+    }
+   ],
+   "accept_text": "She's got a white foot. For pity's sake mind the one with the white foot.",
+   "turn_in_text": "She's in by the stove. She's eaten a whole chair leg.\n\nI said that I'd farmed for forty years, and three more since I died. I'd got to thinking that three was about enough. I'll have to go on for a bit now, won't I? She'll need the walking.",
+   "next_quest_id": null,
+   "reward_exp": 3330,
+   "reward_gold": 13440,
+   "unique_item_defs": [
+    {
+     "name": "White-Foot's First Collar",
+     "slot": "neck",
+     "item_level": 20,
+     "rarity": "rare",
+     "required_level": 17,
+     "primary_stats": {
+      "intellect": 3,
+      "spirit": 3
+     },
+     "secondary_stats": {
+      "healing_power": 7.8
+     },
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Gaffer's Walking Boots",
+     "slot": "feet",
+     "item_level": 20,
+     "rarity": "rare",
+     "required_level": 17,
+     "primary_stats": {
+      "strength": 6,
+      "agility": 6
+     },
+     "secondary_stats": {},
+     "armor_type": "leather",
+     "armor_value": 45,
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "Kitchen-Door Shield",
+     "slot": "off_hand",
+     "item_level": 20,
+     "rarity": "rare",
+     "required_level": 17,
+     "weapon_type": "shield",
+     "primary_stats": {
+      "stamina": 9
+     },
+     "armor_value": 204,
+     "block_value": 23,
+     "stat_template": "str_physical"
+    }
+   ],
+   "gear_reward_gear_level": 20,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "sr_the_wall_sang",
+   "title": "It Sang Back",
+   "giver_npc_id": "sp_south_march_sergeant",
+   "zone": "silverpine_south",
+   "level_min": 17,
+   "level_max": 21,
+   "prestige": 2,
+   "description": "I've got a man on the Greymane Wall who won't come down. He says that there's somebody singing on the other side of it. I told him that there's nobody on the other side of it, that's why there's a wall. So I went up there myself, and there is.\n\nIt's a soldiers' song. It's one of ours, from before. They do a line, and then they stop, and they wait. I didn't sing back. I'm a sergeant. But they're coming over to find out why nobody's answering, and the ones who are coming over aren't the ones who are singing. There's a big one with them, and the others call him the Chorusmaster. I'd like you to be there when they land.",
+   "objectives": [
+    {
+     "type": "fight",
+     "target": "sr_the_chorus",
+     "count": 1,
+     "label": "Stand under the Greymane Wall when the Chorusmaster comes over it"
+    }
+   ],
+   "accept_text": "If you know the second verse then keep it to yourself.",
+   "turn_in_text": "It stopped when he went down. Then it started again, a bit further along, very quietly, and it was only the one voice.\n\nMy man sang back to it. I heard him. I've put him down for sentry duty up there every night from now on, as a punishment. He was delighted.",
+   "next_quest_id": null,
+   "reward_exp": 2670,
+   "reward_gold": 10880,
+   "unique_item_defs": [
+    {
+     "name": "Half a Drum Major's Coat",
+     "slot": "chest",
+     "item_level": 24,
+     "rarity": "rare",
+     "required_level": 21,
+     "primary_stats": {
+      "intellect": 8,
+      "stamina": 8
+     },
+     "secondary_stats": {
+      "spell_power": 8.5
+     },
+     "armor_type": "cloth",
+     "armor_value": 39,
+     "stat_template": "int_caster"
+    },
+    {
+     "name": "Mace That Keeps Time",
+     "slot": "main_hand",
+     "item_level": 24,
+     "rarity": "rare",
+     "required_level": 21,
+     "weapon_type": "mace_1h",
+     "primary_stats": {
+      "strength": 7,
+      "stamina": 8
+     },
+     "secondary_stats": {
+      "defense_rating": 4.3
+     },
+     "weapon_damage_min": 47,
+     "weapon_damage_max": 64,
+     "attack_speed": 2.6,
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Second-Verse Wraps",
+     "slot": "wrist",
+     "item_level": 24,
+     "rarity": "rare",
+     "required_level": 21,
+     "primary_stats": {
+      "intellect": 4,
+      "spirit": 4
+     },
+     "secondary_stats": {
+      "healing_power": 10.5
+     },
+     "armor_type": "cloth",
+     "armor_value": 27,
+     "stat_template": "spi_healer"
+    }
+   ],
+   "gear_reward_gear_level": 24,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "sr_ferrymans_tally",
+   "title": "The Lake's Tally",
+   "giver_npc_id": "sp_ferryman",
+   "zone": "silverpine_south",
+   "level_min": 18,
+   "level_max": 22,
+   "prestige": 4,
+   "description": "I told you that the lake keeps a tally. You've crossed it with me a fair few times now, and you've never asked me what it's a tally of.\n\nIt's who owes who. It isn't money. There's a great deal of money down there, and the lake doesn't care about it. It's things like, he said that he'd come back for me. She told him that she'd learned to swim. I hear them through the bottom of the boat. You've got one down there as well. I wasn't going to say. It's a small one. It's from the first time that you came over. Do you want to know what it was?",
+   "objectives": [
+    {
+     "type": "dialogue",
+     "topics": [
+      "know",
+      "guess",
+      "keep"
+     ],
+     "choose": true
+    }
+   ],
+   "accept_text": "I'll ship the oars. It doesn't like being talked over.",
+   "turn_in_text": "There we are, that's off the tally. I felt the boat come up a bit.\n\nI've got one down there too, you know. I've never told anybody. I'd like to have it wiped off one of these days, but I'd have to see her first.",
+   "next_quest_id": null,
+   "reward_exp": 1410,
+   "reward_gold": 5760
+  },
+  {
+   "quest_id": "sr_the_horn_answers",
+   "title": "Three Short and One Long",
+   "giver_npc_id": "dsh_horn",
+   "zone": "auberdine",
+   "level_min": 13,
+   "level_max": 17,
+   "prestige": 1,
+   "description": "Hold your ears. There she goes. Four minutes, and then again. You were here when she was only a boiler and a bad idea, so you'll appreciate this.\n\nI've been getting something back. It isn't the echo. I know the echo, I'm on first-name terms with the echo. This is three short ones and a long one, and it's coming from the Long Strand, on the days when the fog's right down. It's a ship's answer. There's no ship. It's thick with shingle crawlers along there, and I'm no fighter, I'm a boilermaker. Would you go along it and listen for me? If there's somebody out there who's been answering us all this time then I want to know who I've been waking up.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Shingle Crawler",
+     "count": 9,
+     "zone": "darkshore_north"
+    }
+   ],
+   "accept_text": "If you hear it, then don't shout. Fog does funny things with shouting.",
+   "turn_in_text": "It's a whale? You're having me on. It's a whale, and it's sitting out there past the bar, and it's been answering my boiler every four minutes for two years?\n\nI've got to tell Nan. Oh, that's ruined me. I'm going to have to put her on a proper schedule now. You can't keep a lady waiting.",
+   "next_quest_id": "sr_the_last_bench",
+   "reward_exp": 2070,
+   "reward_gold": 8320
+  },
+  {
+   "quest_id": "sr_the_last_bench",
+   "title": "The Last Bench",
+   "giver_npc_id": "dsh_druid",
+   "zone": "auberdine",
+   "level_min": 14,
+   "level_max": 18,
+   "prestige": 1,
+   "description": "You've remembered it. You walked all the way along the pier, and you sat down on the second to last one. Most people forget.\n\nI've never told you who I'm waiting for, and you never asked me, and I've thought about that. I'll be honest with you, I'm not so sure any more myself. I've been coming here for a long time. I know that there was somebody, and that they liked the last bench. I can't bring back the face. There are three people in the town who'd know. I haven't the courage to ask them. Would you do it, and only tell me if it's something that I'd want?",
+   "objectives": [
+    {
+     "type": "steps",
+     "spots": [
+      {
+       "x": 80,
+       "y": 92,
+       "text": "Nan puts her spoon down. \"It was himself,\" she says. \"He'd sit on the last one, with his boots off, and she'd come down the pier to him with a lantern. Every evening, my duck. You could've set your clock.\""
+      },
+      {
+       "x": 94,
+       "y": 38,
+       "text": "The smith's got a kettle upside down over his fist. \"She used to say that she'd got the better view,\" he says. \"I asked her once what she could see from there. She said, him.\""
+      },
+      {
+       "x": 68,
+       "y": 53,
+       "text": "The harbormistress turns the book back a long way, and she puts her finger on a line, and she turns it round for you. It's the passenger list for the Silverwake. She doesn't say anything, and she closes it very gently."
+      }
+     ],
+     "label": "Ask three people in Auberdine who used to sit on the last bench",
+     "zone": "auberdine"
+    }
+   ],
+   "accept_text": "I'll stay here, in case she comes this evening.",
+   "turn_in_text": "It was me? I was the one who sat there. She'd come down in the evenings and she'd sit here, on this one, where I am, and she'd wait for me to finish work.\n\nThen I've got it the wrong way round. She wasn't late.\n\nWould you sit with me for a while? You can have the last one. I don't think that it's taken.",
+   "next_quest_id": "sr_the_town_that_says_good_evening",
+   "reward_exp": 2220,
+   "reward_gold": 8960
+  },
+  {
+   "quest_id": "sr_the_town_that_says_good_evening",
+   "title": "Good Evening, Again",
+   "giver_npc_id": "dsh_anaya",
+   "zone": "darkshore_south",
+   "level_min": 16,
+   "level_max": 20,
+   "prestige": 1,
+   "description": "Good evening, and forgive me, I'd offer you a chair. You've been here before. I'm certain of it, and it's the strangest feeling, because I'm never certain of anything. Everybody who comes here is new. I say good evening, and they're new. You came in at the gate and I thought, oh, it's them.\n\nI don't want to lose it. I've been standing here holding on to it, like a cup that's too full. The others are all beginning to notice, and some of them have taken it badly. They don't like there to be a yesterday. Would you quiet them? Then come back to me quickly, and tell me your name, and I'll see if I can keep it.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Highborne Shade",
+     "count": 7,
+     "zone": "darkshore_south"
+    },
+    {
+     "type": "kill",
+     "target": "Fog Stalker",
+     "count": 4,
+     "zone": "darkshore_south"
+    }
+   ],
+   "accept_text": "I'll be saying it over to myself while you're gone. It's them, it's them.",
+   "turn_in_text": "Good evening, and forgive me, I'd offer you a... No, wait, I know you.\n\nYou went to quiet the others, and you've come back, and you've got mud on the left boot, and that's new, and I noticed it.\n\nI've had two things happen to me, one after the other. I'd forgotten that they did that.",
+   "next_quest_id": null,
+   "reward_exp": 3780,
+   "reward_gold": 15360,
+   "unique_item_defs": [
+    {
+     "name": "Mud Off the Left Boot",
+     "slot": "feet",
+     "item_level": 22,
+     "rarity": "rare",
+     "required_level": 19,
+     "primary_stats": {
+      "strength": 6,
+      "agility": 6
+     },
+     "secondary_stats": {},
+     "armor_type": "leather",
+     "armor_value": 49,
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "Good Evening's Ring",
+     "slot": "ring",
+     "item_level": 22,
+     "rarity": "rare",
+     "required_level": 19,
+     "primary_stats": {
+      "intellect": 4,
+      "stamina": 4
+     },
+     "secondary_stats": {
+      "spell_power": 4.8
+     },
+     "stat_template": "int_caster"
+    },
+    {
+     "name": "Lantern From the Second Bench",
+     "slot": "off_hand",
+     "item_level": 22,
+     "rarity": "rare",
+     "required_level": 19,
+     "primary_stats": {
+      "intellect": 4,
+      "spirit": 4
+     },
+     "secondary_stats": {
+      "healing_power": 11.7
+     },
+     "stat_template": "spi_healer"
+    }
+   ],
+   "gear_reward_gear_level": 22,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "sr_moss_ear_sleeps",
+   "title": "Moss-Ear Has a Question",
+   "giver_npc_id": "dsh_bear",
+   "zone": "darkshore_south",
+   "level_min": 18,
+   "level_max": 22,
+   "prestige": 4,
+   "description": "You come back. You always come back. Moss-Ear counts on his paw. You come, you go, you come, you go, and you are small again each time, like a cub. Moss-Ear thinks, this is a bear who sleeps through the winter. This is just what bears do. Go in big, come out thin.\n\nSo Moss-Ear asks. When you go in the cave to sleep, and it is dark, and you do not know if there is a spring. How do you lie down?",
+   "objectives": [
+    {
+     "type": "dialogue",
+     "topics": [
+      "tired",
+      "friends",
+      "dont_know"
+     ],
+     "choose": true
+    }
+   ],
+   "accept_text": "Moss-Ear is not asking for Moss-Ear. Moss-Ear is asking for a friend, who is also Moss-Ear.",
+   "turn_in_text": "This is good. This is a good answer, and Moss-Ear will take it into the cave.\n\nYou will come in spring. Moss-Ear will be thin. You will say, who is this handsome cub?",
+   "next_quest_id": null,
+   "reward_exp": 1410,
+   "reward_gold": 5760
+  },
+  {
+   "quest_id": "sr_what_grew_after",
+   "title": "What Grew After",
+   "giver_npc_id": "lw_oriel",
+   "zone": "loftwood",
+   "level_min": 11,
+   "level_max": 15,
+   "prestige": 1,
+   "description": "I keep the numbers. I expect that you'll remember that nobody liked them. The Keepers said to let it grow, and the Pruners said to cut it, and you went off down the lift, and I kept on counting, because somebody has to find out who was right.\n\nI've got it now. It's taken me all this while, and I wanted you to be the first to know. Neither of them was. There's one place in the whole of the Gold Wilds that's doing properly, and it's where you did a bit of both and then left it alone. I'd like to see if it works twice. The beetles want thinning, and the stags have gone sap-mad again. Do a bit, and then stop.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Bark-Chewer Beetle",
+     "count": 6,
+     "zone": "gilded_canopy"
+    },
+    {
+     "type": "kill",
+     "target": "Sap-Mad Stag",
+     "count": 5,
+     "zone": "gilded_canopy"
+    }
+   ],
+   "accept_text": "The stopping's the difficult part. Nobody ever does that part.",
+   "turn_in_text": "You really stopped! You've no idea how rare that is.\n\nI'm going to show this to Sylvane and to Halden, on the same afternoon, in the same room. They're both going to be furious. I've been looking forward to it for a year.",
+   "next_quest_id": "sr_the_deserters_tree",
+   "reward_exp": 2655,
+   "reward_gold": 10560
+  },
+  {
+   "quest_id": "sr_the_deserters_tree",
+   "title": "It Said Thank You",
+   "giver_npc_id": "gc_defector",
+   "zone": "gilded_canopy",
+   "level_min": 12,
+   "level_max": 16,
+   "prestige": 1,
+   "description": "You kept my secret. You could've had a medal for me, and you never said one word. I've thought about that a good deal, up here.\n\nI went back to it. The tree that screamed. I couldn't leave it alone. I'd only got halfway through, you see. I've been binding it up, every night for a year, with whatever I could get. It's healed now, and it's got a scar on it as wide as my arm. And last week I put my ear on it, and it said something else. They're going to fell it on Thursday. The Overseer's got it on a list. I can't go down there, they know my face. Could you make it so that there's nobody left to do it on Thursday?",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Ascendancy Feller",
+     "count": 7,
+     "zone": "gilded_canopy"
+    },
+    {
+     "type": "kill",
+     "target": "Sap Tapper",
+     "count": 5,
+     "zone": "gilded_canopy"
+    }
+   ],
+   "accept_text": "It's the one with the bandages. They think that it's a joke.",
+   "turn_in_text": "I sat with my back against it the whole day, and nobody came.\n\nIt was only the one word. I'm not going to tell you what it was, because I think that it was meant for the two of us, and you ought to go and hear it yourself.\n\nIt dropped this when I leaned on it. I didn't pull it off, it just came down into my lap.",
+   "next_quest_id": null,
+   "reward_exp": 2880,
+   "reward_gold": 11520,
+   "unique_item_defs": [
+    {
+     "name": "Fell in His Lap",
+     "slot": "main_hand",
+     "item_level": 18,
+     "rarity": "rare",
+     "required_level": 15,
+     "weapon_type": "mace_1h",
+     "primary_stats": {
+      "intellect": 4,
+      "spirit": 4
+     },
+     "secondary_stats": {
+      "healing_power": 9.6
+     },
+     "weapon_damage_min": 37,
+     "weapon_damage_max": 51,
+     "attack_speed": 2.6,
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Bandage-Bark Vest",
+     "slot": "chest",
+     "item_level": 18,
+     "rarity": "rare",
+     "required_level": 15,
+     "primary_stats": {
+      "strength": 7,
+      "agility": 7
+     },
+     "secondary_stats": {},
+     "armor_type": "leather",
+     "armor_value": 59,
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "Thursday's Gauntlets",
+     "slot": "hands",
+     "item_level": 18,
+     "rarity": "rare",
+     "required_level": 15,
+     "primary_stats": {
+      "strength": 4,
+      "stamina": 5
+     },
+     "secondary_stats": {
+      "defense_rating": 2.6
+     },
+     "armor_type": "mail",
+     "armor_value": 65,
+     "stat_template": "str_physical"
+    }
+   ],
+   "gear_reward_gear_level": 18,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "sr_something_with_a_saw",
+   "title": "Something With a Saw",
+   "giver_npc_id": "lw_halden",
+   "zone": "loftwood",
+   "level_min": 14,
+   "level_max": 18,
+   "prestige": 2,
+   "description": "Sylvane and I haven't spoken civilly for eleven years, and she came to my door last night. So you can imagine.\n\nThere's a machine. You put down most of what was at the Felling Camp the last time, and one of the haulers went over the edge, and we all thought that was the end of it, and we were wrong. It landed in the Rootward, and it's been down there ever since with the saw still running, and it's had to mend itself out of whatever was lying about. It's got branches now. It's got bark on it. It thinks that it's a tree, and it thinks that all of the other trees are in its way. She'd like it to be laid down gently. I'd like it laid down.",
+   "objectives": [
+    {
+     "type": "fight",
+     "target": "sr_the_saw",
+     "count": 1,
+     "label": "Meet the thing that fell in the Rootward, outside Loftwood"
+    }
+   ],
+   "accept_text": "Take it from the left. The left arm's the one that's still a saw.",
+   "turn_in_text": "So it's stopped. I went to the rail, when I heard it stop. So did she.\n\nWe've agreed on something. It's the first time. We're going to leave it where it fell, and let it be whichever one it wants.",
+   "next_quest_id": null,
+   "reward_exp": 2220,
+   "reward_gold": 8960,
+   "unique_item_defs": [
+    {
+     "name": "Bird's-Nest Pauldron",
+     "slot": "shoulder",
+     "item_level": 20,
+     "rarity": "rare",
+     "required_level": 17,
+     "primary_stats": {
+      "strength": 5,
+      "stamina": 6
+     },
+     "secondary_stats": {
+      "defense_rating": 3.6
+     },
+     "armor_type": "mail",
+     "armor_value": 88,
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Sawtooth Off the Left Arm",
+     "slot": "main_hand",
+     "item_level": 20,
+     "rarity": "rare",
+     "required_level": 17,
+     "weapon_type": "sword_1h",
+     "primary_stats": {
+      "strength": 7,
+      "agility": 7
+     },
+     "secondary_stats": {},
+     "weapon_damage_min": 41,
+     "weapon_damage_max": 55,
+     "attack_speed": 2.4,
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "Circlet of Whichever It Wants",
+     "slot": "head",
+     "item_level": 20,
+     "rarity": "rare",
+     "required_level": 17,
+     "primary_stats": {
+      "intellect": 5,
+      "stamina": 5
+     },
+     "secondary_stats": {
+      "spell_power": 6.0
+     },
+     "armor_type": "cloth",
+     "armor_value": 27,
+     "stat_template": "int_caster"
+    }
+   ],
+   "gear_reward_gear_level": 20,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "sr_window_nine_again",
+   "title": "It's Looking Up",
+   "giver_npc_id": "lz_platform_reader",
+   "zone": "lenswold",
+   "level_min": 16,
+   "level_max": 20,
+   "prestige": 1,
+   "description": "All of the instruments point down. You know that, you were here the night that I found out what they were pointing at, and we agreed that we wouldn't talk about it at dinner.\n\nThere's one that's turned. It's only the one. It's on the Landing Terrace, it isn't even a good one, it's what they used to teach the first years on. It swung round about an hour ago. It's pointing at the gate. It's pointing at the exact height of a person's head. I followed the line of it. It's you, isn't it? Could you go and see if it follows you? The sweepers and the stray lenses have all got very excited, so you'll need to mind yourself.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Stray Lens",
+     "count": 6,
+     "zone": "lenswold"
+    },
+    {
+     "type": "kill",
+     "target": "Terrace Sweeper Orb",
+     "count": 5,
+     "zone": "lenswold"
+    }
+   ],
+   "accept_text": "If it does anything, then tell me what. I don't mind what it is, I only want to be told.",
+   "turn_in_text": "It followed you all the way along the terrace, and it dipped, once, when you got to the end?\n\nThey're not meant to be able to do that. There's no joint for it.\n\nI think that it was saying hello. I'm going to put 'calibration drift'.",
+   "next_quest_id": "sr_shut_from_inside",
+   "reward_exp": 3780,
+   "reward_gold": 15360
+  },
+  {
+   "quest_id": "sr_shut_from_inside",
+   "title": "The Page They Left Out",
+   "giver_npc_id": "ls_dean",
+   "zone": "lowstair",
+   "level_min": 17,
+   "level_max": 21,
+   "prestige": 1,
+   "description": "I was hoping to catch you by yourself. You've been into the Athenaeum. You've been in there more than once, I think, and I'm not asking you how, because I'd have to write it down.\n\nThe Provost has the record of the night that they shut the doors. It says that it was unanimous. I've got a page here which isn't in the record, and it says that it wasn't. Somebody voted against it. There's a line through the name. I'd like to know who they were. I'd like to say it out loud, one time, in this hall. There are three people here who've each got a bit of it, and none of them knows that the others do.",
+   "objectives": [
+    {
+     "type": "steps",
+     "spots": [
+      {
+       "x": 26,
+       "y": 70,
+       "text": "\"There's a borrower's card,\" she whispers. \"It's the only one with a thumbprint on it instead of a signature. It only says Aldery, staff. She'd had out the same book eleven times. It was a book of songs.\""
+      },
+      {
+       "x": 26,
+       "y": 22,
+       "text": "He takes a broom down off two hooks on the wall. He says that it was in the observatory, on the inside of the door, and it'd been jammed through the handles. \"Somebody'd tried to keep it open,\" he says. The name TAMSIN's been burned into it with a lens."
+      },
+      {
+       "x": 24,
+       "y": 66,
+       "text": "She's got the list of the sealed doors, and who'd sealed each one, and the last line's in a different hand. It says that the outside door was shut by the youngest, because she was the only one who asked if there was anybody still coming. It gives her age."
+      }
+     ],
+     "label": "Get the three pieces of a name from the Librarian, the Astronomer and the Vault-Clerk, in Lowstair",
+     "zone": "lowstair"
+    }
+   ],
+   "accept_text": "Do please be discreet. I've got a pension.",
+   "turn_in_text": "Her name was Tamsin Aldery. She was nineteen, and she was the one who swept up.\n\nThey let her have a vote because they were being fair, and she said no, and they wrote down that it was unanimous.\n\nI'm going to read that into the minutes this evening. I've changed my mind about the pension.",
+   "next_quest_id": null,
+   "reward_exp": 2670,
+   "reward_gold": 10880,
+   "unique_item_defs": [
+    {
+     "name": "Tamsin's Broom",
+     "slot": "two_hand",
+     "item_level": 23,
+     "rarity": "rare",
+     "required_level": 20,
+     "weapon_type": "staff",
+     "primary_stats": {
+      "intellect": 13,
+      "spirit": 13
+     },
+     "secondary_stats": {
+      "healing_power": 22.1
+     },
+     "weapon_damage_min": 25,
+     "weapon_damage_max": 34,
+     "attack_speed": 3.2,
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Thumbprint Seal",
+     "slot": "ring",
+     "item_level": 23,
+     "rarity": "rare",
+     "required_level": 20,
+     "primary_stats": {
+      "strength": 6,
+      "agility": 6
+     },
+     "secondary_stats": {},
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "Gloves of the One Who Said No",
+     "slot": "hands",
+     "item_level": 23,
+     "rarity": "rare",
+     "required_level": 20,
+     "primary_stats": {
+      "intellect": 6,
+      "stamina": 6
+     },
+     "secondary_stats": {
+      "spell_power": 5.6
+     },
+     "armor_type": "cloth",
+     "armor_value": 26,
+     "stat_template": "int_caster"
+    }
+   ],
+   "gear_reward_gear_level": 23,
+   "gear_reward_rarity": "rare"
+  }
+ ]
+}

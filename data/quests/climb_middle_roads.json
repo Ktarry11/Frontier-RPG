@@ -1,0 +1,1034 @@
+{
+ "_notes": "Written by tools/build_climb_story.py from tools/middle_roads.py. A prestige never resets these, and `prestige` is how many of them it takes to see each one.",
+ "quests": [
+  {
+   "quest_id": "mr_splinter",
+   "title": "Slow, Like a Splinter",
+   "giver_npc_id": "splintertree_barracks_sergeant",
+   "zone": "splintertree_post",
+   "level_min": 21,
+   "level_max": 25,
+   "prestige": 1,
+   "description": "I send warriors north, and they come back changed. I told you that. I said it as if it was the weather. You went north three times for me, and you came back every time, and I never asked you what it was like up there. That's been bothering me.\n\nI've got eleven of them sitting in the barracks who don't talk. I don't know how to start. I'm a sergeant, I know how to shout. What I do know is that they'd rest better if they heard that the Throne was quiet, for one night. Go and make it quiet. Then I'll go in and tell them so, and I'll sit down when I've said it, and I'll see what happens.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Satyr Ravager",
+     "count": 6,
+     "zone": "ashenvale_east"
+    },
+    {
+     "type": "kill",
+     "target": "Satyr Soulstealer",
+     "count": 6,
+     "zone": "ashenvale_east"
+    }
+   ],
+   "accept_text": "I've borrowed some cards. I don't know any games. Perhaps one of them does.",
+   "turn_in_text": "I said it, and I sat down. Nobody said anything for about an hour. Then Mokk said that it was the smell that he minded, and somebody else said, oh, the smell, and that was it. They were at it till the sun came up.\n\nI only listened. I've never been so tired.",
+   "next_quest_id": "mr_stump",
+   "reward_exp": 4905,
+   "reward_gold": 20160
+  },
+  {
+   "quest_id": "mr_stump",
+   "title": "Four Hundred and Six",
+   "giver_npc_id": "warsong_foreman",
+   "zone": "ashenvale_east",
+   "level_min": 22,
+   "level_max": 26,
+   "prestige": 1,
+   "description": "You gave me a hard time about that stump. You'll have forgotten. You were about so high, you'd got a sword that was too big for you, and you said, 'How old was it?' I told you to get on with your work.\n\nI went back and counted. Four hundred and six. I've counted all of them since. I can't stop doing it. I've got a crew of thirty who think that I've lost my mind, because I've started leaving the ones over three hundred. Now I've got the elves shooting at me for cutting, and my own lot grumbling at me for not cutting enough, and the bears are in the camp because nobody's minding the edges. Would you see to the bears? I can manage the rest.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Ashenvale Grizzly",
+     "count": 7,
+     "zone": "ashenvale_east"
+    },
+    {
+     "type": "kill",
+     "target": "Timberling",
+     "count": 5,
+     "zone": "ashenvale_east"
+    }
+   ],
+   "accept_text": "If you go past the big one on the hill, that's six hundred and eleven. You can say good morning to it.",
+   "turn_in_text": "It's quieter without them. You can hear the trees creak.\n\nOrgrimmar's written to me about the numbers. I've written back that there's been a lot of rain. How old was it? What a thing to ask a man.",
+   "next_quest_id": "mr_wardens_grief",
+   "reward_exp": 5130,
+   "reward_gold": 21120
+  },
+  {
+   "quest_id": "mr_wardens_grief",
+   "title": "Quiet, Please",
+   "giver_npc_id": "raynewood_warden",
+   "zone": "ashenvale_east",
+   "level_min": 23,
+   "level_max": 27,
+   "prestige": 1,
+   "description": "You've learned to walk quietly. The last time that you were here I heard you from the road.\n\nI've a favor to ask, and it isn't a warden's favor. There's an orc who comes to the edge of the trees. He's a big man, with sawdust in his beard. He takes his hat off, and he looks at the oldest one for a while, and then he goes away again. My sisters want to put an arrow in him. I've told them that they mayn't, and I haven't been able to tell them why. There are cats and spiders along that path which won't ask my permission. I'd like him to be able to get there and back. You needn't let him know.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Nightsaber Stalker",
+     "count": 6,
+     "zone": "ashenvale_east"
+    },
+    {
+     "type": "kill",
+     "target": "Forest Spider",
+     "count": 6,
+     "zone": "ashenvale_east"
+    }
+   ],
+   "accept_text": "He's generally here at dusk. I've left a lamp in the fork of the ash, so he'll think that it's always been there.",
+   "turn_in_text": "He came, and he stood under it for a quarter of an hour. He'd brought a bucket of water with him, all the way from the camp, and he poured it on the roots, and he looked round as though somebody might've seen him.\n\nI had to go and stand behind something. I've hated them for a long time, and I'd got so good at it.",
+   "next_quest_id": null,
+   "reward_exp": 5355,
+   "reward_gold": 22080,
+   "unique_item_defs": [
+    {
+     "name": "Lamp From the Fork of the Ash",
+     "slot": "off_hand",
+     "item_level": 28,
+     "rarity": "rare",
+     "required_level": 25,
+     "primary_stats": {
+      "intellect": 6,
+      "spirit": 6
+     },
+     "secondary_stats": {
+      "healing_power": 14.9
+     },
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Hat Held in Both Hands",
+     "slot": "head",
+     "item_level": 28,
+     "rarity": "rare",
+     "required_level": 25,
+     "primary_stats": {
+      "strength": 8,
+      "stamina": 9
+     },
+     "secondary_stats": {
+      "defense_rating": 5.0
+     },
+     "armor_type": "mail",
+     "armor_value": 124,
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Six Hundred and Eleven Rings",
+     "slot": "ring",
+     "item_level": 28,
+     "rarity": "rare",
+     "required_level": 25,
+     "primary_stats": {
+      "strength": 7,
+      "agility": 7
+     },
+     "secondary_stats": {},
+     "stat_template": "agi_physical"
+    }
+   ],
+   "gear_reward_gear_level": 28,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "mr_barrow_voice",
+   "title": "Voices From the Barrow",
+   "giver_npc_id": "splintertree_watch_sentry",
+   "zone": "splintertree_post",
+   "level_min": 24,
+   "level_max": 28,
+   "prestige": 3,
+   "description": "Dey still talkin' down dere, mon. You shut dem up twice. I t'ank you for it, bot' times. But I been sittin' here a lot of nights, an' I been listenin', an' I got a t'ing to say, an' de Overseer won't hear it.\n\nIt ain't de cult. De cult come an' go. It's de ones underneat', de old dead ones. Dey ain't sayin' anyt'ing bad. I t'ink dey tryin' to tell de cult to get off dere roof. Dey been very patient about it. So I say we help. You go down an' take de weight off dem, an' I sit up here, an' I tell you if dey go quiet.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Twilight Acolyte",
+     "count": 6,
+     "zone": "ashenvale_east"
+    },
+    {
+     "type": "kill",
+     "target": "Twilight Geomancer",
+     "count": 6,
+     "zone": "ashenvale_east"
+    }
+   ],
+   "accept_text": "Knock before you go in. It costs you nothin'.",
+   "turn_in_text": "Hush now an' listen, mon. I don't hear a t'ing, do you?\n\nNo, wait, dere's one of dem. He say, he say t'ank you. He say you got heavy boots.",
+   "next_quest_id": null,
+   "reward_exp": 5580,
+   "reward_gold": 23040
+  },
+  {
+   "quest_id": "mr_the_wheel_stopped",
+   "title": "The Day It Stopped",
+   "giver_npc_id": "tarren_mill_miller",
+   "zone": "tarren_mill",
+   "level_min": 22,
+   "level_max": 26,
+   "prestige": 1,
+   "description": "The wheel's turned every day for sixty years. I told you that, and I was proud of it. It stopped on Tuesday.\n\nIt was only for an hour. There was a branch in it. But I stood there in the quiet, and I could hear the whole village come out of their doors, one after another, and nobody said a word. The Forsaken came out as well, and they were all of them just standing there in the road looking at my mill. I got it going again. I'd like to know what we'd do, if it was longer. There's a dam up at the Hollow, and the gnolls have been taking the wood out of it to burn, and it won't stand another month. It doesn't matter who holds the town. Somebody's got to mind the water.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Mudsnout Gnoll",
+     "count": 7,
+     "zone": "eastern_hillsbrad"
+    },
+    {
+     "type": "kill",
+     "target": "Mudsnout Shaman",
+     "count": 4,
+     "zone": "eastern_hillsbrad"
+    }
+   ],
+   "accept_text": "Bring back whatever timber you can carry. I'll walk up and put it in myself.",
+   "turn_in_text": "Do you know who turned up to mend it? The commander did, and she brought six of the dead with her, up to their waists in it. There was a man from Southshore with a mallet. Nobody'd told him to come. He said that they get the water after us.\n\nNobody talked about it. We just passed each other planks.",
+   "next_quest_id": "mr_marshals_daughter",
+   "reward_exp": 5130,
+   "reward_gold": 21120
+  },
+  {
+   "quest_id": "mr_marshals_daughter",
+   "title": "The Marshal's Hat",
+   "giver_npc_id": "hbw_southpoint_commander",
+   "zone": "western_hillsbrad",
+   "level_min": 23,
+   "level_max": 27,
+   "prestige": 1,
+   "description": "You brought me Field Marshal Calder's hat, back when. I'd asked for it. I had it up on the wall. It's a good hat.\n\nThere's a girl come to the foot of the tower. She's about seventeen. She's been there since yesterday, and she's got a flag of truce that's made out of a pillowcase, and she wants her father's hat. My archers are very keen on doing something about it. I've told them that they're to wait for you. The militia followed her up, you see, and they aren't carrying pillowcases. If you were to go down there and send them home then I could take it to her, and nobody on this tower would have to have seen me do it.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Hillsbrad Militiaman",
+     "count": 7,
+     "zone": "western_hillsbrad"
+    },
+    {
+     "type": "kill",
+     "target": "Hillsbrad Farmhand",
+     "count": 4,
+     "zone": "western_hillsbrad"
+    }
+   ],
+   "accept_text": "I'll have to brush it. It's got cobwebs on.",
+   "turn_in_text": "I gave it to her. She put it on. It came down over her ears.\n\nShe asked me if it was you who did it. I said that I couldn't recall. She said, 'He was going to be awful about my wedding.' And she laughed, and then she didn't. I walked her as far as the bridge.",
+   "next_quest_id": "mr_three_who_hold_the_wall",
+   "reward_exp": 5355,
+   "reward_gold": 22080
+  },
+  {
+   "quest_id": "mr_three_who_hold_the_wall",
+   "title": "Who Holds the Middle",
+   "giver_npc_id": "tarren_mill_commander",
+   "zone": "tarren_mill",
+   "level_min": 24,
+   "level_max": 28,
+   "prestige": 1,
+   "description": "Alterac to the north, Southshore to the south, and we hold the middle. I must've said that to you a dozen times. I had a map on the wall with a line on it.\n\nI've taken it down. I don't know what to put up in its place. I've three people in this town who hated one another when you were last here, and I looked out of my window this morning, and I couldn't work out what I was looking at. You've got fresh eyes, or you've got very old ones, I'm not certain which. Go round and see. Then come and tell me what I'm really holding.",
+   "objectives": [
+    {
+     "type": "steps",
+     "spots": [
+      {
+       "x": 33,
+       "y": 72,
+       "text": "The farrier's shoeing a horse, and there's a Forsaken deathguard holding its head for him. The deathguard's talking to it. He used to have one just like her, he says. The farrier's gone on hammering a good while after the nail's in."
+      },
+      {
+       "x": 83,
+       "y": 59,
+       "text": "The sapper's drawing a tunnel in the dirt with a stick, and a dwarf's sitting across from him, telling him that it'd fall on his head. The dwarf takes the stick. \"There,\" he says. \"Now it won't.\" Then they both look up and see you, and the dwarf rubs it out with his boot."
+      },
+      {
+       "x": 53,
+       "y": 50,
+       "text": "The magistrate's got two farmers in front of him, and only one of them's alive, and it's about a fence. He's been listening for an hour. In the end he asks them who's going to look after the hedge. They both say that they will."
+      }
+     ],
+     "label": "Look in on three people in Tarren Mill who used to hate each other",
+     "zone": "tarren_mill"
+    }
+   ],
+   "accept_text": "Don't tell them that I sent you. They'd tidy up.",
+   "turn_in_text": "So it's a town. That's all that it is. I'd got so used to it being a position.\n\nI've no idea how to command a town. I suppose that you begin by asking them things.",
+   "next_quest_id": null,
+   "reward_exp": 3720,
+   "reward_gold": 15360,
+   "unique_item_defs": [
+    {
+     "name": "Waders From the Mill Dam",
+     "slot": "feet",
+     "item_level": 29,
+     "rarity": "rare",
+     "required_level": 26,
+     "primary_stats": {
+      "strength": 7,
+      "stamina": 8
+     },
+     "secondary_stats": {
+      "defense_rating": 4.2
+     },
+     "armor_type": "mail",
+     "armor_value": 105,
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Drawn Line of the Middle",
+     "slot": "waist",
+     "item_level": 29,
+     "rarity": "rare",
+     "required_level": 26,
+     "primary_stats": {
+      "intellect": 6,
+      "stamina": 6
+     },
+     "secondary_stats": {
+      "spell_power": 7.1
+     },
+     "armor_type": "cloth",
+     "armor_value": 32,
+     "stat_template": "int_caster"
+    },
+    {
+     "name": "Passed-Plank Gloves",
+     "slot": "hands",
+     "item_level": 29,
+     "rarity": "rare",
+     "required_level": 26,
+     "primary_stats": {
+      "strength": 8,
+      "agility": 8
+     },
+     "secondary_stats": {},
+     "armor_type": "leather",
+     "armor_value": 65,
+     "stat_template": "agi_physical"
+    }
+   ],
+   "gear_reward_gear_level": 29,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "mr_varths_brother",
+   "title": "The Man Who Bought the Keep",
+   "giver_npc_id": "hbe_mill_magistrate",
+   "zone": "tarren_mill",
+   "level_min": 27,
+   "level_max": 31,
+   "prestige": 2,
+   "description": "I've been the law in this town since before you first came through it, and I've had dwarves, gnolls and a dead thane in that chair. I've never had anything like this.\n\nThere's a man come out of Stromgarde with a deed. It's a real one. I've had it in my hand. His great-grandfather bought that keep, with money, from the crown, and nobody ever paid him back. His name's Edric Vaun, and he's got sixty hired men, and he's going to turn everybody out of it by the end of the day, and after that he's going to turn everybody out of the valley, because it's on the deed. I've read it twice. He's quite right. I'd like you to be there when he gets to the end of his papers.",
+   "objectives": [
+    {
+     "type": "fight",
+     "target": "mr_the_deed",
+     "count": 1,
+     "label": "Meet Edric Vaun and his hired men on the road outside Tarren Mill"
+    }
+   ],
+   "accept_text": "I'd say that you should argue it with him, but I tried, and he's very good.",
+   "turn_in_text": "I've still got the deed. It's perfectly legal. I've been sitting here trying to think who I ought to give it to.\n\nI'm going to put it in the mill, under the leg of the table that rocks. It'll be the most use that anybody's had out of it.",
+   "next_quest_id": null,
+   "reward_exp": 4170,
+   "reward_gold": 17280,
+   "unique_item_defs": [
+    {
+     "name": "Vaun's Folded Spectacles",
+     "slot": "head",
+     "item_level": 32,
+     "rarity": "rare",
+     "required_level": 29,
+     "primary_stats": {
+      "intellect": 9,
+      "stamina": 9
+     },
+     "secondary_stats": {
+      "spell_power": 9.6
+     },
+     "armor_type": "cloth",
+     "armor_value": 44,
+     "stat_template": "int_caster"
+    },
+    {
+     "name": "Mace From Behind the Desk",
+     "slot": "main_hand",
+     "item_level": 32,
+     "rarity": "rare",
+     "required_level": 29,
+     "weapon_type": "mace_1h",
+     "primary_stats": {
+      "intellect": 6,
+      "spirit": 6
+     },
+     "secondary_stats": {
+      "healing_power": 17.1
+     },
+     "weapon_damage_min": 60,
+     "weapon_damage_max": 81,
+     "attack_speed": 2.6,
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Hired Man's Good Coat",
+     "slot": "chest",
+     "item_level": 32,
+     "rarity": "rare",
+     "required_level": 29,
+     "primary_stats": {
+      "strength": 13,
+      "agility": 13
+     },
+     "secondary_stats": {},
+     "armor_type": "leather",
+     "armor_value": 105,
+     "stat_template": "agi_physical"
+    }
+   ],
+   "gear_reward_gear_level": 32,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "mr_the_letter_that_was_answered",
+   "title": "What's Growing on the Blowdown",
+   "giver_npc_id": "sr_transplant_geologist",
+   "zone": "sun_rock_retreat",
+   "level_min": 27,
+   "level_max": 31,
+   "prestige": 1,
+   "description": "I worked on a mountain just like that one, back home, after it blew. People kept asking me how long it'd be until it was a forest again, and I'd say, about two hundred years, and they'd go away sad. Nobody ever asked me how long it'd be until there was anything.\n\nIt's three years. There's a flower. It's a silly little purple thing, a lupine, and it comes up through the ash all by itself, and it makes the ground so that something else can grow there. I went out on the Blowdown this morning, and there's one. Everything that's hungry for forty miles is going to find it. Give me a week. Keep the elk and the vultures off that slope for one week, and there'll be nine of them.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Grey Elk",
+     "count": 6,
+     "zone": "stonetalon_east"
+    },
+    {
+     "type": "kill",
+     "target": "Ash Vulture",
+     "count": 6,
+     "zone": "stonetalon_east"
+    }
+   ],
+   "accept_text": "It's by the third dead cedar. Please don't step on it. I've put a ring of stones round it, and I've apologized to it.",
+   "turn_in_text": "There are eleven! There are eleven of them, and there's a bee. I don't know where the bee came from. There can't have been a flower within thirty miles of here, and there's a bee.\n\nI'm sorry, I've got ash on my face, haven't I?",
+   "next_quest_id": "mr_rim_watch",
+   "reward_exp": 6255,
+   "reward_gold": 25920
+  },
+  {
+   "quest_id": "mr_rim_watch",
+   "title": "Somebody Waved",
+   "giver_npc_id": "sr_rim_watcher",
+   "zone": "sun_rock_retreat",
+   "level_min": 28,
+   "level_max": 32,
+   "prestige": 1,
+   "description": "I watch the dark over there so the people who came from it don't have to. You'll know what I'm talking about. You've been in it, and you came back out. I've never asked you about that, and I'm not going to now.\n\nI only want to tell somebody. There's one of the risen ones who comes to the edge. She was a tauren, a big woman. Every evening, she comes as far as the light goes, and she stops. I wave at her. I've always done it, I don't know why. Last night she waved. The others have noticed her. They don't like it. They've been turning round to look at her. I think that they're going to pull her back down with them, and I'd like you to be in the way.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Risen Tauren",
+     "count": 7,
+     "zone": "stonetalon_east"
+    },
+    {
+     "type": "kill",
+     "target": "Rim Carrion Bird",
+     "count": 5,
+     "zone": "stonetalon_east"
+    }
+   ],
+   "accept_text": "She's got a blue cloth tied on the left horn. If you see that, then you go round.",
+   "turn_in_text": "She's sitting down. Look, there, right where the light stops. I've never seen one of them sit.\n\nI've put a cup out, on this side. I'll put another one there tomorrow. I'm not in any hurry.",
+   "next_quest_id": null,
+   "reward_exp": 6480,
+   "reward_gold": 26880,
+   "unique_item_defs": [
+    {
+     "name": "Blue Cloth Off the Left Horn",
+     "slot": "neck",
+     "item_level": 33,
+     "rarity": "rare",
+     "required_level": 30,
+     "primary_stats": {
+      "intellect": 5,
+      "spirit": 5
+     },
+     "secondary_stats": {
+      "healing_power": 12.8
+     },
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Bee in Thirty Miles of Ash",
+     "slot": "ring",
+     "item_level": 33,
+     "rarity": "rare",
+     "required_level": 30,
+     "primary_stats": {
+      "intellect": 6,
+      "stamina": 6
+     },
+     "secondary_stats": {
+      "spell_power": 7.2
+     },
+     "stat_template": "int_caster"
+    },
+    {
+     "name": "Cup-Bearer's Breastplate",
+     "slot": "chest",
+     "item_level": 33,
+     "rarity": "rare",
+     "required_level": 30,
+     "primary_stats": {
+      "strength": 11,
+      "stamina": 14
+     },
+     "secondary_stats": {
+      "defense_rating": 6.9
+     },
+     "armor_type": "mail",
+     "armor_value": 173,
+     "stat_template": "str_physical"
+    }
+   ],
+   "gear_reward_gear_level": 33,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "mr_everyone_who_was",
+   "title": "One Name Too Many",
+   "giver_npc_id": "fw_rememberer",
+   "zone": "freewind_post",
+   "level_min": 31,
+   "level_max": 35,
+   "prestige": 1,
+   "description": "I hold the names. Everyone who was in the city when the ground took it, in order. I say them through once a season, and it takes most of a night. I've been doing it since before you first came up that ramp.\n\nI said them last night. There was one more at the end than there's ever been. I didn't put it there. I opened my mouth, and it was the next one, as if it'd been there all the time, and it was yours. I don't make mistakes about this. It's the only thing that I do. So I'd like you to go about and do something, please. Go out on the mesa and knock some of the Galak off it. Make a noise. I want to be able to stand here and hear that you're alive.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Galak Outrider",
+     "count": 7,
+     "zone": "southern_thousand_needles"
+    },
+    {
+     "type": "kill",
+     "target": "Galak Windcatcher",
+     "count": 5,
+     "zone": "southern_thousand_needles"
+    }
+   ],
+   "accept_text": "Shout something, now and then. I'll be listening for it.",
+   "turn_in_text": "I heard you. You're a terrible singer.\n\nI said them again while you were gone, and I stopped where I used to stop, and there wasn't anything after it. I waited for a long time to be certain.\n\nI think that it was there because you keep on putting it down. A name's a thing that you're supposed to carry. Try and keep hold of it.",
+   "next_quest_id": "mr_bridge_two_hours",
+   "reward_exp": 7155,
+   "reward_gold": 29760
+  },
+  {
+   "quest_id": "mr_bridge_two_hours",
+   "title": "Before Anyone Crosses",
+   "giver_npc_id": "fw_bridge_keeper",
+   "zone": "freewind_post",
+   "level_min": 32,
+   "level_max": 36,
+   "prestige": 1,
+   "description": "I check every rope, on all three spans, each morning, before anybody crosses. It takes me two hours. I told you once that nobody'd ever asked me to do it. You said, 'Thank you.' You were just going by, and you didn't stop.\n\nI've thought about that on most mornings since. I'm not telling you so that you'll be pleased with yourself. I want to do it for somebody else, and I'm no good at it, it comes out wrong. There are three people here who do a thing that nobody sees. I've watched them for years. Would you say it to them for me? You've got the way of it.",
+   "objectives": [
+    {
+     "type": "steps",
+     "spots": [
+      {
+       "x": 180,
+       "y": 102,
+       "text": "She stays up for an hour after her watch is over, every night, in case the next one's tired. You say it on your way past. She doesn't turn round. After a bit you can see her wipe her face on her arm."
+      },
+      {
+       "x": 98,
+       "y": 48,
+       "text": "He puts an extra water skin on the last wagon, and he writes it down as spillage. You say it over your shoulder. \"What are you thanking me for?\" he shouts after you. \"It was spilled, that's all!\""
+      },
+      {
+       "x": 98,
+       "y": 111,
+       "text": "She straightens the little ones' practice nails after they've gone home, so that they'll think they did it right. You say it, and you keep walking, and there's a noise behind you like somebody walking into a post."
+      }
+     ],
+     "label": "Thank three people at Freewind Post for something that nobody sees them do",
+     "zone": "freewind_post"
+    }
+   ],
+   "accept_text": "Just say it as you're going by, and don't stop. It's better if they've got nobody to say anything back to.",
+   "turn_in_text": "I could see their faces from up here. The smith walked into a post.\n\nIt's not much, is it? It's two words. You'd think that we'd have worked it out by now.",
+   "next_quest_id": null,
+   "reward_exp": 4920,
+   "reward_gold": 20480,
+   "unique_item_defs": [
+    {
+     "name": "Third-Span Climbing Boots",
+     "slot": "feet",
+     "item_level": 37,
+     "rarity": "rare",
+     "required_level": 34,
+     "primary_stats": {
+      "strength": 10,
+      "agility": 10
+     },
+     "secondary_stats": {},
+     "armor_type": "leather",
+     "armor_value": 84,
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "Straightened-Nail Hammer",
+     "slot": "main_hand",
+     "item_level": 37,
+     "rarity": "rare",
+     "required_level": 34,
+     "weapon_type": "mace_1h",
+     "primary_stats": {
+      "strength": 11,
+      "stamina": 13
+     },
+     "secondary_stats": {
+      "defense_rating": 6.6
+     },
+     "weapon_damage_min": 68,
+     "weapon_damage_max": 92,
+     "attack_speed": 2.6,
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Spillage",
+     "slot": "neck",
+     "item_level": 37,
+     "rarity": "rare",
+     "required_level": 34,
+     "primary_stats": {
+      "intellect": 5,
+      "spirit": 5
+     },
+     "secondary_stats": {
+      "healing_power": 14.3
+     },
+     "stat_template": "spi_healer"
+    }
+   ],
+   "gear_reward_gear_level": 37,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "mr_which_clan",
+   "title": "We Don't Ask",
+   "giver_npc_id": "dm_unclaimed_elder",
+   "zone": "desolace_middle",
+   "level_min": 34,
+   "level_max": 38,
+   "prestige": 1,
+   "description": "Everybody who drinks at this spring left a clan to get here. We don't ask which one, and you won't either. I told you that the last time. You nodded, and you drank, and you went, and then I sat and I thought, that one's left something as well.\n\nYou've left a good deal more since then. You've got the look. So I'm not asking. But there's a thing that we do here for people who've come through twice. We take one night's watch off the others, and we give it to them, and in the morning they've got a place by the water, and it's theirs. The Magram are out tonight. It's a bad watch. That's rather the point of it.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Magram Scout",
+     "count": 6,
+     "zone": "desolace_middle"
+    },
+    {
+     "type": "kill",
+     "target": "Magram Mauler",
+     "count": 6,
+     "zone": "desolace_middle"
+    }
+   ],
+   "accept_text": "You can stop whenever you like. Nobody's counting but me.",
+   "turn_in_text": "It's morning, and nobody came through.\n\nThat's your stone, there, the flat one. It'll be warm by noon. You don't have to come and sit on it. It's only that it'll be here, and nobody else will.",
+   "next_quest_id": "mr_foals",
+   "reward_exp": 7830,
+   "reward_gold": 32640
+  },
+  {
+   "quest_id": "mr_foals",
+   "title": "With the Foals Still in It",
+   "giver_npc_id": "dm_unclaimed_scout",
+   "zone": "desolace_middle",
+   "level_min": 35,
+   "level_max": 39,
+   "prestige": 1,
+   "description": "I rode for the Magram until the day that they told me to burn a Gelkis camp, with the foals still in it. You know that. I tell everybody that. What I don't tell people is that I wasn't the only one who was sent.\n\nThe other one did it. He was my cousin. He's got a band of his own now, and he's never said a word about it, and I've heard that he can't sleep unless there's a fire lit. There's one foal who got out. She's grown now, and she's here. She's over by the spring, and she's just found out who he is. She's going to go after him by herself, and there are forty of them. I can't stop her. But I could see to it that there weren't forty.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Magram Wrangler",
+     "count": 7,
+     "zone": "desolace_middle"
+    },
+    {
+     "type": "kill",
+     "target": "Magram Boneshaper",
+     "count": 5,
+     "zone": "desolace_middle"
+    }
+   ],
+   "accept_text": "Leave my cousin alone. He'll be the one sitting by himself, next to a fire. That one's hers.",
+   "turn_in_text": "She's back, and she's all right. She walked right up to him, and he looked at her, and he knew what she was, straight away, from the scar. He said, 'I've been keeping it lit in case any of you were cold.'\n\nShe didn't do it. She sat down. I don't know what they said, she won't tell me. He's let the fire go out.",
+   "next_quest_id": null,
+   "reward_exp": 8055,
+   "reward_gold": 33600,
+   "unique_item_defs": [
+    {
+     "name": "Warm-by-Noon Stone",
+     "slot": "ring",
+     "item_level": 40,
+     "rarity": "rare",
+     "required_level": 37,
+     "primary_stats": {
+      "intellect": 6,
+      "spirit": 6
+     },
+     "secondary_stats": {
+      "healing_power": 15.5
+     },
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Greaves of a Bad Watch",
+     "slot": "legs",
+     "item_level": 40,
+     "rarity": "rare",
+     "required_level": 37,
+     "primary_stats": {
+      "strength": 13,
+      "stamina": 16
+     },
+     "secondary_stats": {
+      "defense_rating": 8.4
+     },
+     "armor_type": "mail",
+     "armor_value": 210,
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Cloak From Beside His Fire",
+     "slot": "back",
+     "item_level": 40,
+     "rarity": "rare",
+     "required_level": 37,
+     "primary_stats": {
+      "strength": 10,
+      "agility": 10
+     },
+     "secondary_stats": {},
+     "armor_type": "cloth",
+     "armor_value": 40,
+     "stat_template": "agi_physical"
+    }
+   ],
+   "gear_reward_gear_level": 40,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "mr_herd_goes_round",
+   "title": "The Herd Goes Round",
+   "giver_npc_id": "dn_ghostwalker_elder",
+   "zone": "desolace_north",
+   "level_min": 33,
+   "level_max": 37,
+   "prestige": 4,
+   "description": "Sit down with me. You've walked the old trail with us. You've done it four times, by my count, and I've been keeping it, because I had a wager with my grandson.\n\nHe says that you're lost. I said, no, that's how a herd goes. It goes out, and it comes round, and it goes out again, and it's never the same grass. The young ones think that the trail goes somewhere. It takes a long time to see that it doesn't, and that it isn't sad. I'd like you to settle it for us. He's just there, behind the tent, he's listening. What are you doing it for?",
+   "objectives": [
+    {
+     "type": "dialogue",
+     "topics": [
+      "grass",
+      "lost",
+      "company"
+     ],
+     "choose": true
+    }
+   ],
+   "accept_text": "You needn't make it clever, he's only nine.",
+   "turn_in_text": "He's gone off to think about it. He'll be a while.\n\nI've won a knife. It's my own knife, I'd lost it to him in the spring. That's the way with a herd, too.",
+   "next_quest_id": null,
+   "reward_exp": 2535,
+   "reward_gold": 10560
+  },
+  {
+   "quest_id": "mr_shepherd_axe",
+   "title": "Ask Me About It",
+   "giver_npc_id": "arathi_moor_shepherd",
+   "zone": "arathi_west",
+   "level_min": 30,
+   "level_max": 34,
+   "prestige": 1,
+   "description": "I was an axe thrower. Ask me about it, and I'll tell you at length. Well, you did ask me, and you sat on that rock there for the whole of it, and you were the only one who ever has. I got to the end, and I didn't know what to do, because nobody'd ever let me get to the end before.\n\nI've been thinking about it since. I've been telling it all wrong. I always leave out the last one that I threw. I'm not going to tell you now. I'm going to walk up on the High Moor this evening and say it to the stags. They won't mind it. But the moor's full of ogres again, and the kites follow me about because they've got used to there being something at the end of it. Would you clear me an evening?",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Boulderfist Ogre",
+     "count": 6,
+     "zone": "arathi_west"
+    },
+    {
+     "type": "kill",
+     "target": "Carrion Kite",
+     "count": 6,
+     "zone": "arathi_west"
+    }
+   ],
+   "accept_text": "If you hear somebody talking up there, then that's only me.",
+   "turn_in_text": "I said it. It took hardly any time. I'd thought that it'd take all night.\n\nThey all looked up, at the end, the whole herd. Then they went on eating.\n\nI've still got the axe. It's been in the bottom of my bag. I don't want to throw it at anybody, and it's a good axe, and I thought of you.",
+   "next_quest_id": "mr_ninety_names",
+   "reward_exp": 6930,
+   "reward_gold": 28800
+  },
+  {
+   "quest_id": "mr_ninety_names",
+   "title": "Ninety and One",
+   "giver_npc_id": "arathi_wall_warden",
+   "zone": "arathi_west",
+   "level_min": 31,
+   "level_max": 35,
+   "prestige": 1,
+   "description": "I stood at this gap for a year and a half before anybody came through it, and then it was you. I've told that story so often that people do my voice.\n\nI kept a list, do you remember? It had ninety names on it. They were all the people who'd gone out through that gap before I got here, and who hadn't come back. I'd given up on it. I only read it at night to keep my hand in. Well, one of them's walked in. She's about sixty. She went out when she was nineteen, to look at the sea, and she liked it. She says that there are others, on the road behind her, and that they're slow. There are Syndicate on that road.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Syndicate Footpad",
+     "count": 7,
+     "zone": "arathi_west"
+    },
+    {
+     "type": "kill",
+     "target": "Syndicate Prowler",
+     "count": 5,
+     "zone": "arathi_west"
+    }
+   ],
+   "accept_text": "I've got the kettle on, and I've got a pencil. I've never got to cross one off before.",
+   "turn_in_text": "That's seven of them! It's seven, and two of them have brought children, and one of them's brought a goat.\n\nI've got eighty-three left. I'm going to stand here for as long as it takes. I used to say that as if it was a sad thing.",
+   "next_quest_id": null,
+   "reward_exp": 7155,
+   "reward_gold": 29760,
+   "unique_item_defs": [
+    {
+     "name": "The Last One That He Threw",
+     "slot": "two_hand",
+     "item_level": 36,
+     "rarity": "rare",
+     "required_level": 33,
+     "weapon_type": "axe_2h",
+     "primary_stats": {
+      "strength": 21,
+      "stamina": 28
+     },
+     "secondary_stats": {
+      "defense_rating": 16
+     },
+     "weapon_damage_min": 89,
+     "weapon_damage_max": 121,
+     "attack_speed": 3.6,
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Pencil for Eighty-Three",
+     "slot": "ranged",
+     "item_level": 36,
+     "rarity": "rare",
+     "required_level": 33,
+     "weapon_type": "wand",
+     "primary_stats": {
+      "intellect": 8,
+      "stamina": 8
+     },
+     "secondary_stats": {
+      "spell_power": 7.8
+     },
+     "weapon_damage_min": 56,
+     "weapon_damage_max": 76,
+     "attack_speed": 1.9,
+     "stat_template": "int_caster"
+    },
+    {
+     "name": "Goat-Bell Necklace",
+     "slot": "neck",
+     "item_level": 36,
+     "rarity": "rare",
+     "required_level": 33,
+     "primary_stats": {
+      "strength": 9,
+      "agility": 9
+     },
+     "secondary_stats": {},
+     "stat_template": "agi_physical"
+    }
+   ],
+   "gear_reward_gear_level": 36,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "mr_the_second_warden",
+   "title": "The Ring Wants a Warden",
+   "giver_npc_id": "arathi_ring_scholar",
+   "zone": "arathi_central",
+   "level_min": 34,
+   "level_max": 38,
+   "prestige": 2,
+   "description": "Four circles, one line. You put down the Ring Warden for me, and I wrote a very good paper about it. I'm afraid that I left something out of the paper.\n\nIt was a job, being the Warden. It wasn't a monster, it was a post, and you made a vacancy. It's been open ever since, and the Ring's been looking for somebody who'd do. It's had a stag, and it had a tinker for a while. It's just found itself an ogre. He was called Dunmog, and he was the stupidest one in the hall, and he used to carry the water. He's holding up the stones now, and he's got light coming out of his mouth. He's asked for you by name. He's very sorry about it, and he says that it hurts.",
+   "objectives": [
+    {
+     "type": "fight",
+     "target": "mr_the_warden",
+     "count": 1,
+     "label": "Go to Dunmog, Who Was Given the Ring, outside Hammerfall"
+    }
+   ],
+   "accept_text": "I've worked out how to close the post. I need about as long as it'd take you to hit an ogre a good many times.",
+   "turn_in_text": "It's shut, and there's nobody needed. I've written VACANCY WITHDRAWN on the big stone, in chalk, and I felt it go.\n\nHe's all right! He's sitting up. He wants to know who's been bringing the water.",
+   "next_quest_id": null,
+   "reward_exp": 5220,
+   "reward_gold": 21760,
+   "unique_item_defs": [
+    {
+     "name": "Vacancy Withdrawn",
+     "slot": "off_hand",
+     "item_level": 39,
+     "rarity": "rare",
+     "required_level": 36,
+     "primary_stats": {
+      "intellect": 9,
+      "stamina": 9
+     },
+     "secondary_stats": {
+      "spell_power": 11.7
+     },
+     "stat_template": "int_caster"
+    },
+    {
+     "name": "Dunmog's Water Yoke",
+     "slot": "shoulder",
+     "item_level": 39,
+     "rarity": "rare",
+     "required_level": 36,
+     "primary_stats": {
+      "strength": 11,
+      "stamina": 14
+     },
+     "secondary_stats": {
+      "defense_rating": 6.9
+     },
+     "armor_type": "mail",
+     "armor_value": 173,
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Quiet After the Ring",
+     "slot": "ring",
+     "item_level": 39,
+     "rarity": "rare",
+     "required_level": 36,
+     "primary_stats": {
+      "intellect": 6,
+      "spirit": 6
+     },
+     "secondary_stats": {
+      "healing_power": 15.1
+     },
+     "stat_template": "spi_healer"
+    }
+   ],
+   "gear_reward_gear_level": 39,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "mr_ambrose_supper",
+   "title": "Supper's at Six",
+   "giver_npc_id": "mh_josette",
+   "zone": "menethil_harbor",
+   "level_min": 33,
+   "level_max": 37,
+   "prestige": 1,
+   "description": "You look like you've been rode hard, cher. Sit down there. I had you in this same chair, the last time, with that arm hanging off you, and you kept telling me that you were in a hurry. Everybody's in a hurry. I had a whole ward full of folks in a hurry, back in Houma, and I'll tell you what I told them. The water doesn't care.\n\nI've started doing a supper. It's Thursdays, at six o'clock, and it's for everybody. It's for the three sides that brother Brannoc's always hollering at, and anybody who's come down the road. You put your weapon in the tub by the door. But I've got nobody who'll walk home after it, with the gators as bad as they are. I need that path cleared from here to the bend.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Wetlands Crocolisk",
+     "count": 6,
+     "zone": "wetlands_north"
+    },
+    {
+     "type": "kill",
+     "target": "Mosshide Gnoll",
+     "count": 6,
+     "zone": "wetlands_north"
+    }
+   ],
+   "accept_text": "You're coming to it as well. I wasn't asking you.",
+   "turn_in_text": "That was forty-one people, and there were thirty-nine chairs. That orc sat on the coal box the whole night with his plate on his knees, and he had thirds.\n\nSomebody'd left this in the tub when they went home. I've asked all of them, and none of them'll own up to it. Every one of them looked at you.",
+   "next_quest_id": null,
+   "reward_exp": 7605,
+   "reward_gold": 31680,
+   "unique_item_defs": [
+    {
+     "name": "Left in the Tub by the Door",
+     "slot": "main_hand",
+     "item_level": 38,
+     "rarity": "rare",
+     "required_level": 35,
+     "weapon_type": "sword_1h",
+     "primary_stats": {
+      "strength": 13,
+      "agility": 13
+     },
+     "secondary_stats": {},
+     "weapon_damage_min": 69,
+     "weapon_damage_max": 94,
+     "attack_speed": 2.4,
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "Thursday Apron",
+     "slot": "chest",
+     "item_level": 38,
+     "rarity": "rare",
+     "required_level": 35,
+     "primary_stats": {
+      "intellect": 9,
+      "spirit": 9
+     },
+     "secondary_stats": {
+      "healing_power": 23.9
+     },
+     "armor_type": "cloth",
+     "armor_value": 62,
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Coal-Box Gauntlets",
+     "slot": "hands",
+     "item_level": 38,
+     "rarity": "rare",
+     "required_level": 35,
+     "primary_stats": {
+      "strength": 9,
+      "stamina": 11
+     },
+     "secondary_stats": {
+      "defense_rating": 5.5
+     },
+     "armor_type": "mail",
+     "armor_value": 138,
+     "stat_template": "str_physical"
+    }
+   ],
+   "gear_reward_gear_level": 38,
+   "gear_reward_rarity": "rare"
+  }
+ ]
+}

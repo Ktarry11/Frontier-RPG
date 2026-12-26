@@ -7,6 +7,13 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 26 Dec 2026 (193 more prestige quests, two more monkeys, and bosses that had been walled up)
+
+- **193 more quests that only open when you prestige**, in ten batches: `tools/second_roads.py` (11 to 18), `middle_roads.py` (Ashenvale to the Wetlands), `far_roads.py` (the Badlands to Un'Goro), `high_roads.py` (the Steppes to the Plaguelands), `sky_roads.py` (Caelora), `deep_roads.py` (the sea and the Unwound Hours), `odd_roads.py` (the homebrew zones), `under_roads.py` (18 dungeons, two or three bosses each), `home_roads.py` (the first twenty levels, again) and `long_roads.py` (the middle and the high country, again). 253 in all: kills, things to gather, bosses, fights of their own, talks and errands, at prestige 1 to 10.
+- `tools/build_climb_story.py` takes things to gather (`ITEMS`) and named bosses now, and finds every fight's place before it writes a file.
+- **Two monkeys** (`tools/monkey_ways.py`): the delver walks every piece of the Unmapped to its boss, and the settler places everything that The Claim can build. The settler was clean.
+- **Sixteen pieces of the Unmapped had their boss shut in a secret room** (the delver found it): the piece was cut from a map where the false wall lets you through, and once it's been cut out it's only a wall. `tools/build_unmapped_clips.py` leaves secret rooms out, and walks every piece it cuts before it keeps it. 3,385 pieces.
+
 ## 26 Dec 2026 (first steps again, Storied things for people who've come back, and keeping The Claim and the Unmapped up to date)
 
 - **28 more prestige quests** (`tools/first_steps_again.py`): the four places that people start in, and the towns just after. Three a place at prestige 1, one more at 3, one more at 5. `tools/build_climb_story.py` takes any number of batches now; each is a file of its own.

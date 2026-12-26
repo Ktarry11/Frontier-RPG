@@ -1,0 +1,1060 @@
+{
+ "_notes": "Written by tools/build_climb_story.py from tools/high_roads.py. A prestige never resets these, and `prestige` is how many of them it takes to see each one.",
+ "quests": [
+  {
+   "quest_id": "hr_less_moving",
+   "title": "I'd Like to Move Less",
+   "giver_npc_id": "es_storm_watcher",
+   "zone": "east_steppes",
+   "level_min": 53,
+   "level_max": 57,
+   "prestige": 1,
+   "description": "I told you once that I'd like to move less. It wasn't much of a joke. When the ogres call the storm the grass catches, and then we take down eleven tents and forty horses, and we go. We've done it thirty-one times.\n\nElder Dorj found something the last time. The lightning had come down on the old camp after we'd left it, and it hadn't burned. Everything round it was black, and there was one ring of green grass, with a lump of glass in the middle. It'd drunk it! It drank up the storm. If I had enough of that, I could put it all the way round the camp, and we could sit in the middle of it, and listen to it rain. The spirits up at the altar are full of the stuff.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "hr_storm_glass",
+     "count": 7
+    },
+    {
+     "type": "kill",
+     "target": "Altar Stormcaller",
+     "count": 5,
+     "zone": "east_steppes"
+    }
+   ],
+   "accept_text": "Carry it in wool. If your hair starts to stand up, put it down and walk backwards.",
+   "turn_in_text": "They called one last night. I sat in the door of my tent. It came down eleven times, and each time it went into the glass and hummed.\n\nMy little brother's planted onions. He's never lived anywhere long enough to see one come up. He's been out there since dawn, looking at the dirt.",
+   "next_quest_id": "hr_same_fires",
+   "reward_exp": 12105,
+   "reward_gold": 50880
+  },
+  {
+   "quest_id": "hr_same_fires",
+   "title": "One Fire Too Many",
+   "giver_npc_id": "fc_lookout",
+   "zone": "flame_crest",
+   "level_min": 55,
+   "level_max": 59,
+   "prestige": 1,
+   "description": "I count the fires at Blackrock every night. I've done it for years. They count ours as well, I'd imagine. There'll be some poor devil sitting up there in the wind, just the same as me.\n\nHe's been putting out a lantern on the wall at the end of his watch. I thought that it was a signal, and I had half the ridge stand to. Then I tried putting one out myself, and he did it again. We've been doing that for a month. Last night he didn't light his, and there was a warband on the south road an hour later. He was telling me. I don't know who he is, but he's an orc, and he told me. I want that warband gone before somebody up there works out how we knew.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Warcamp Grunt",
+     "count": 7,
+     "zone": "west_steppes"
+    },
+    {
+     "type": "kill",
+     "target": "Warcamp Warcaller",
+     "count": 5,
+     "zone": "west_steppes"
+    }
+   ],
+   "accept_text": "I'm going to light mine as usual. If he lights his then I'll know that he's still there.",
+   "turn_in_text": "There, that's him. It's a bit late, and it's in a different window. They've moved him to a better post!\n\nOne of these days that gate's going to come open, and I'll be going up there with everybody else. I'm going to have to ask every single one of them if he's got a lantern.",
+   "next_quest_id": null,
+   "reward_exp": 12555,
+   "reward_gold": 52800,
+   "unique_item_defs": [
+    {
+     "name": "Lantern on the Other Wall",
+     "slot": "off_hand",
+     "item_level": 60,
+     "rarity": "rare",
+     "required_level": 57,
+     "primary_stats": {
+      "intellect": 12,
+      "spirit": 12
+     },
+     "secondary_stats": {
+      "healing_power": 32.0
+     },
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Storm-Drunk Bracers",
+     "slot": "wrist",
+     "item_level": 60,
+     "rarity": "rare",
+     "required_level": 57,
+     "primary_stats": {
+      "strength": 13,
+      "stamina": 17
+     },
+     "secondary_stats": {
+      "defense_rating": 8.7
+     },
+     "armor_type": "plate",
+     "armor_value": 327,
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Onion-Bed Trowel",
+     "slot": "main_hand",
+     "item_level": 60,
+     "rarity": "rare",
+     "required_level": 57,
+     "weapon_type": "dagger",
+     "primary_stats": {
+      "strength": 14,
+      "agility": 14
+     },
+     "secondary_stats": {
+      "attack_power": 26,
+      "haste": 8
+     },
+     "weapon_damage_min": 104,
+     "weapon_damage_max": 141,
+     "attack_speed": 1.7,
+     "stat_template": "agi_physical"
+    }
+   ],
+   "gear_reward_gear_level": 60,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "hr_tea_and_shouting",
+   "title": "He Drinks the Tea Now",
+   "giver_npc_id": "fc_envoy",
+   "zone": "flame_crest",
+   "level_min": 54,
+   "level_max": 58,
+   "prestige": 2,
+   "description": "You'll remember how it was when I first came up here. Your Commander shouted, and I drank tea.\n\nI must tell you what's happened. He came to my tent last night. He didn't knock, he never does. He sat down, and I gave him a bowl, and he drank it, and he didn't say a word for an hour. Then I heard somebody shouting, and it was me. I'd been shouting at him about the hay. I haven't raised my voice since I was eleven years old! He was so pleased. He said that I'd got a good chest for it. So now I'm worried that we've caught each other, like a cold. You've known the both of us for longer than anybody. Which of us has got worse?",
+   "objectives": [
+    {
+     "type": "dialogue",
+     "topics": [
+      "neither",
+      "him",
+      "you"
+     ],
+     "choose": true
+    }
+   ],
+   "accept_text": "I'd ask the Commander, but he'd only listen to me.",
+   "turn_in_text": "I'm going to write that down, and I'm going to send it to Aigerim, and she'll laugh so much that the horses will run away.\n\nYou're to take this. It's the bowl that he used. He's asked for his own one, with a handle on it. He says that a warrior oughtn't to have to hold it with both hands.",
+   "next_quest_id": null,
+   "reward_exp": 4110,
+   "reward_gold": 17280
+  },
+  {
+   "quest_id": "hr_still_here",
+   "title": "I'd Like to Still Be Standing Here",
+   "giver_npc_id": "es_treant_elder",
+   "zone": "emerald_sanctuary",
+   "level_min": 52,
+   "level_max": 56,
+   "prestige": 1,
+   "description": "I said to you that I was standing here before the glade was cleansed, and that I'd like to still be standing here after. That's the kind of thing that a tree says. It isn't very exciting, but I've done it.\n\nI've been thinking about what comes next. I'm not used to it. The others go and hit the green things, and it's very good of them, but I'm eleven hundred years old, and I know what I'm for. I'm for acorns. I dropped some, up in the Irontree Woods, when I was young, before it all went bad. I'd like to know if any of them are mine. The sick ones have been holding on to them. I don't think that they know why. I expect that it's because it's the last thing that they remember about being a tree.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "hr_fel_acorn",
+     "count": 7
+    },
+    {
+     "type": "kill",
+     "target": "Plaguefang Wolf",
+     "count": 6,
+     "zone": "north_felwood"
+    }
+   ],
+   "accept_text": "Don't hurry on my account. I shan't be going anywhere.",
+   "turn_in_text": "Let me smell them. That one's a stranger, and that's a stranger. Oh, that's my nephew.\n\nThis one's mine. It's the crooked one. Put it down there by my foot, please, where I can see it. In four hundred years I shall have somebody to talk to.",
+   "next_quest_id": "hr_the_drums",
+   "reward_exp": 11880,
+   "reward_gold": 49920
+  },
+  {
+   "quest_id": "hr_the_drums",
+   "title": "What the Face Should Be",
+   "giver_npc_id": "th_carver",
+   "zone": "timbermaw_hold",
+   "level_min": 54,
+   "level_max": 58,
+   "prestige": 1,
+   "description": "There was a totem in the yard that was waiting for its last face. I told you that I wouldn't carve one for somebody who wasn't dead. I must've said that to everybody. I was quite pompous about it.\n\nThe Elders have decided. They want me to put a Deadwood on it. It isn't an Elder, and it isn't a hero, it's just a Deadwood, a cousin, so that when they come home they'll see that they were kept a place. I've got a chisel in my hand, and I've been standing here for two days. I can't remember what they looked like before. Barrowpaw says that there are some in Felpaw who still tend their gardens. They're as sick as the others, and they'll go for your throat, but the rows are straight. Go and put the sick ones to rest for me, and look at them while you do it. Then come and tell me what you saw.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Deadwood Gardener",
+     "count": 6,
+     "zone": "north_felwood"
+    },
+    {
+     "type": "kill",
+     "target": "Deadwood Warrior",
+     "count": 6,
+     "zone": "north_felwood"
+    }
+   ],
+   "accept_text": "I've got plenty of wood, so I can afford to get it wrong a few times.",
+   "turn_in_text": "She'd got soil on her nose? Then I'll put that in. Nobody's ever put soil on a totem.\n\nThere, it's finished. I think that it's the best one that I've ever made. It isn't fierce at all. It looks as if you've just called its name, and it's turned round.",
+   "next_quest_id": null,
+   "reward_exp": 12330,
+   "reward_gold": 51840,
+   "unique_item_defs": [
+    {
+     "name": "Soil on Her Nose",
+     "slot": "ring",
+     "item_level": 59,
+     "rarity": "rare",
+     "required_level": 56,
+     "primary_stats": {
+      "intellect": 9,
+      "spirit": 9
+     },
+     "secondary_stats": {
+      "healing_power": 22.9
+     },
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Carver's Second Chisel",
+     "slot": "main_hand",
+     "item_level": 59,
+     "rarity": "rare",
+     "required_level": 56,
+     "weapon_type": "dagger",
+     "primary_stats": {
+      "strength": 20,
+      "agility": 20
+     },
+     "secondary_stats": {},
+     "weapon_damage_min": 103,
+     "weapon_damage_max": 139,
+     "attack_speed": 1.7,
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "Yard Totem Shoulders",
+     "slot": "shoulder",
+     "item_level": 59,
+     "rarity": "rare",
+     "required_level": 56,
+     "primary_stats": {
+      "strength": 16,
+      "stamina": 20
+     },
+     "secondary_stats": {
+      "defense_rating": 10.5
+     },
+     "armor_type": "plate",
+     "armor_value": 393,
+     "stat_template": "str_physical"
+    }
+   ],
+   "gear_reward_gear_level": 59,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "hr_tapping_back",
+   "title": "What's Digging",
+   "giver_npc_id": "th_deep_warden_b",
+   "zone": "timbermaw_hold",
+   "level_min": 55,
+   "level_max": 59,
+   "prestige": 3,
+   "description": "We take turns listening at the gate. I told you that some nights there's something on the other side, and that it's digging. I've listened to it for so long that I'd know it anywhere.\n\nIt's stopped digging. It knocks now. It isn't trying to get in. It does it about the same time that we have our supper, and it's quite soft. Grothar says that I'm not to do anything about it, and he's right. I knocked back. I'm not proud of it. I only did it the once. And it's gone and told somebody, because there've been satyrs at the bottom of the pass every night since, looking for a way round. Will you see to them? I won't do it again. I don't think that I'll do it again.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Haldarr Rogue",
+     "count": 6,
+     "zone": "west_azshara"
+    },
+    {
+     "type": "kill",
+     "target": "Haldarr Felsworn",
+     "count": 6,
+     "zone": "west_azshara"
+    }
+   ],
+   "accept_text": "Please don't mention it to Grothar. He's got a bad heart.",
+   "turn_in_text": "Thank you. It's been quiet tonight.\n\nI put my ear on the stone, just at supper time. I could hear it breathing. I think that it had its ear on the other side.",
+   "next_quest_id": null,
+   "reward_exp": 12555,
+   "reward_gold": 52800
+  },
+  {
+   "quest_id": "hr_ordinary_keys",
+   "title": "The Key to the Coal Cellar",
+   "giver_npc_id": "tl_archaeologist",
+   "zone": "talrendis_landing",
+   "level_min": 55,
+   "level_max": 59,
+   "prestige": 1,
+   "description": "Everybody wants the big key. It's gold and moonstone, and it's as long as your arm, and I had to give it to both sides at once in the middle of the yard, so that nobody could hit anybody. I've had enough of important keys.\n\nHere's what I've been doing with my evenings. I've been finding the little ones. There were four thousand houses in Eldarath, and somebody locked up every one of them that night, and they put the key in their pocket, because they thought that they were coming back. The shades have still got them. I'd like to put them in a case, with the numbers of the houses. It wouldn't be gold. I think that it'd be the only thing in the whole museum that anybody remembered.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "hr_wet_key",
+     "count": 8
+    },
+    {
+     "type": "kill",
+     "target": "Mennar Mana Wyrm",
+     "count": 5,
+     "zone": "central_azshara"
+    }
+   ],
+   "accept_text": "They don't like you taking them. Say what it's for, it seems to help.",
+   "turn_in_text": "Number forty-one, Weaver's Row. There's a bit of string on it, look, and there's a bead. That's so that you could find it in the dark at the bottom of your bag.\n\nMine's just the same. I've still got it, for my flat in Enugu. I'll put that in as well, I think. I'll put it at the end of the row, and I won't label it.",
+   "next_quest_id": "hr_last_of_the_watch",
+   "reward_exp": 12555,
+   "reward_gold": 52800
+  },
+  {
+   "quest_id": "hr_last_of_the_watch",
+   "title": "The New Gate at Valormok",
+   "giver_npc_id": "az_valormok_grunt",
+   "zone": "west_azshara",
+   "level_min": 54,
+   "level_max": 58,
+   "prestige": 1,
+   "description": "I was the last of the watch who didn't leave. That's done with. I've got nine of them now! They just walked up. There's two of them who deserted in the first place, and I didn't say a word about it. I gave them a broom each.\n\nWe've hung the gate. The furbolg's totem is on it, over the top, and it scowls at you. It's a very good gate, only the wood's green, and it won't shut properly till it's dried. The Haldarr have noticed that it doesn't shut. I held this place by myself for a year, and I wasn't scared, there wasn't anything to lose. I've got nine now. I haven't slept since Tuesday.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Haldarr Trickster",
+     "count": 6,
+     "zone": "west_azshara"
+    },
+    {
+     "type": "kill_boss",
+     "target": "Vrexx the Hornbreaker",
+     "count": 1,
+     "zone": "west_azshara"
+    }
+   ],
+   "accept_text": "I'll keep them behind the wall. They'll want to come with you, because they're idiots.",
+   "turn_in_text": "The gate's shut! It went by itself, in the night. There was this great big creak, and then a clunk, and every one of us sat up.\n\nI said, 'That's the gate.' Then I went to sleep. They tell me that I snore. I never had anybody to tell me.",
+   "next_quest_id": null,
+   "reward_exp": 12330,
+   "reward_gold": 51840,
+   "unique_item_defs": [
+    {
+     "name": "Bar of the New Gate",
+     "slot": "two_hand",
+     "item_level": 60,
+     "rarity": "rare",
+     "required_level": 57,
+     "weapon_type": "mace_2h",
+     "primary_stats": {
+      "strength": 36,
+      "stamina": 46
+     },
+     "secondary_stats": {
+      "defense_rating": 27
+     },
+     "weapon_damage_min": 141,
+     "weapon_damage_max": 191,
+     "attack_speed": 3.6,
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Number Forty-One, Weaver's Row",
+     "slot": "neck",
+     "item_level": 60,
+     "rarity": "rare",
+     "required_level": 57,
+     "primary_stats": {
+      "intellect": 13,
+      "stamina": 13
+     },
+     "secondary_stats": {
+      "spell_power": 13.1
+     },
+     "stat_template": "int_caster"
+    },
+    {
+     "name": "Deserter's Broom Gloves",
+     "slot": "hands",
+     "item_level": 60,
+     "rarity": "rare",
+     "required_level": 57,
+     "primary_stats": {
+      "strength": 16,
+      "agility": 16
+     },
+     "secondary_stats": {},
+     "armor_type": "leather",
+     "armor_value": 136,
+     "stat_template": "agi_physical"
+    }
+   ],
+   "gear_reward_gear_level": 60,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "hr_copybook",
+   "title": "Marked Out of Ten",
+   "giver_npc_id": "chd_transcriber",
+   "zone": "cenarion_hold",
+   "level_min": 56,
+   "level_max": 60,
+   "prestige": 1,
+   "description": "Come and see this, and don't tell the Archdruid. You know that I used to teach. I've got nineteen years of marking in these hands, and you can't just turn that off.\n\nThe hive's started to do homework. There's one of them at the Listening Posts, a digger. It's been writing out sentences, and leaving them under a stone, where I'd find them. So I corrected one. I couldn't help myself. I put it back, and the next day there was another, and it'd got it right. That was in the spring. There are nine of them doing it now. I've got a class! Then the rest of the Posts found out, and they've been taking the pages off them. I want my homework back.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "hr_salt_book",
+     "count": 7
+    },
+    {
+     "type": "kill",
+     "target": "Post Wasp",
+     "count": 5,
+     "zone": "salt_road"
+    }
+   ],
+   "accept_text": "My nine have got a dab of blue on the shell. You're to leave those alone, they've got a test on Friday.",
+   "turn_in_text": "Look at this one. 'Dear Miss, I didn't do it because they ate it.' I've been waiting for that for my entire career.\n\nI know what it is, out there. I know what it's done. But I'll tell you what I used to tell the principal. If they're writing to you, then they aren't doing anything else.",
+   "next_quest_id": "hr_said_it_was_you",
+   "reward_exp": 12780,
+   "reward_gold": 53760
+  },
+  {
+   "quest_id": "hr_said_it_was_you",
+   "title": "Somebody Only You'd Know",
+   "giver_npc_id": "chd_sentinel",
+   "zone": "cenarion_hold",
+   "level_min": 59,
+   "level_max": 60,
+   "prestige": 1,
+   "description": "I've turned you away from this gate four times this week. You'll not remember it, because it wasn't you.\n\nThe first one couldn't do the hands. The second one was very good, and it asked for a drink, and it poured it into its ear. But last night I had one that I'd have let in. It had your walk. I asked it for something that only you'd know, and it told me about the beginning. It knew about the hut, and the first road, and it cried. I'd got my hand on the bar, and then it told me the whole thing again, and it was different. It'd got you starting somewhere else. You've begun more than once, haven't you? It's heard all of them. It doesn't know that they're supposed to be one person. It's still out there, on the road, and it's very upset. I'd like for there to be only the one of you.",
+   "objectives": [
+    {
+     "type": "fight",
+     "target": "hr_the_borrowed_one",
+     "count": 1,
+     "label": "Meet the one that says it's you, on the road outside Cenarion Hold"
+    }
+   ],
+   "accept_text": "If you both come back, then I'm going to ask you what I had for breakfast, and I'll shoot the one who knows.",
+   "turn_in_text": "Right, what was my breakfast? Good, you've no idea, so come in.\n\nI did wonder about it, afterward. It'd got every story of yours that anybody's told in earshot of the sand. It must've thought that if it learned enough of them then it'd be somebody.",
+   "next_quest_id": null,
+   "reward_exp": 8970,
+   "reward_gold": 37760,
+   "unique_item_defs": [
+    {
+     "name": "Cloak It Got Nearly Right",
+     "slot": "back",
+     "item_level": 64,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "strength": 19,
+      "agility": 19
+     },
+     "secondary_stats": {},
+     "armor_type": "cloth",
+     "armor_value": 76,
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "Somebody's Good Name",
+     "slot": "ring",
+     "item_level": 64,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "strength": 16,
+      "stamina": 19
+     },
+     "secondary_stats": {
+      "defense_rating": 8.3
+     },
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Red Ink for Nine Pupils",
+     "slot": "off_hand",
+     "item_level": 64,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "intellect": 15,
+      "stamina": 15
+     },
+     "secondary_stats": {
+      "spell_power": 19.2
+     },
+     "stat_template": "int_caster"
+    }
+   ],
+   "gear_reward_gear_level": 64,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "hr_still_laughing",
+   "title": "A Bag With Somebody Laughing In It",
+   "giver_npc_id": "chd_scholar",
+   "zone": "cenarion_hold",
+   "level_min": 59,
+   "level_max": 60,
+   "prestige": 4,
+   "description": "I sharpened my pens, and I put my notebooks in a trunk, and I sat on the trunk. I lasted nine days.\n\nI've been over them all again. I thought that the hive collected words, you see. But there's one sort of bag that I'd put to one side, because I couldn't transcribe it. They're from that street of theirs, from the Neighbours. It's people laughing. There's nothing else in them. They've got dozens. They can't use it for anything, it isn't a word, it doesn't open a gate. They've just kept it, and I've found that they take them out and listen to them when there's nobody about. I'd like as many as you can get. I know what you have to do to get them. I've thought about that, and I've put it in my notes.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "hr_amber_bag",
+     "count": 8
+    },
+    {
+     "type": "kill",
+     "target": "Hive Longleg",
+     "count": 5,
+     "zone": "hivelands"
+    }
+   ],
+   "accept_text": "If you should hear your own, then you're welcome to keep it.",
+   "turn_in_text": "That's Akli, the caravan man, and he's been dead for two years. That's a child, and I don't know whose. That one's me! When did I ever laugh like that?\n\nI'll send Akli's to his brother. I haven't the faintest notion what I'll say to the Archdruid. We always asked if it was learning to be like us. I don't think that anybody asked if it was lonely.",
+   "next_quest_id": null,
+   "reward_exp": 13455,
+   "reward_gold": 56640
+  },
+  {
+   "quest_id": "hr_ten_thousand",
+   "title": "The Everlook Ten Thousand",
+   "giver_npc_id": "ev_dazzle",
+   "zone": "everlook",
+   "level_min": 57,
+   "level_max": 60,
+   "prestige": 1,
+   "description": "It's happening, it's the Everlook Ten Thousand! It's not ten thousand of anything, I just like how it sounds on the posters.\n\nI've got nineteen sleds. I've got a goblin in a barrel, and I've got the woman from Fairbanks, who's going to win it, and I've got a troll who's under the impression that it's a swimming race. What I haven't got is a course. I put out two hundred flags on Monday, all the way over the tarn and down across the flats, and by Tuesday something had eaten them. Nobody can race if they don't know which way to go. They'll do it anyway, but they'll do it in nineteen directions.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "hr_race_flag",
+     "count": 6
+    },
+    {
+     "type": "kill",
+     "target": "Flats Grizzly",
+     "count": 5,
+     "zone": "winterspring_north"
+    }
+   ],
+   "accept_text": "I'll take them chewed. I'll tell everybody that it's a feature.",
+   "turn_in_text": "What a race! Karin won it by a mile, and then she went back round for the troll. He'd found some water. He's very happy.\n\nI made eleven hundred gold, and I spent twelve hundred on bandages. It's the best day of my life, and I'm going to do it again next year, and it'll be the Everlook Hundred Thousand.",
+   "next_quest_id": "hr_old_air",
+   "reward_exp": 13005,
+   "reward_gold": 54720
+  },
+  {
+   "quest_id": "hr_old_air",
+   "title": "Old Air",
+   "giver_npc_id": "ws_n_glacier_eske",
+   "zone": "winterspring_north",
+   "level_min": 58,
+   "level_max": 60,
+   "prestige": 1,
+   "description": "I've got readings going back three winters now, and I've got a drawer full of ice. I'd like to show you something. Put your ear down by the glass. I'm dropping a bit in.\n\nThat popping's the bubbles. That's air, and it was shut in when the snow came down. In Fairbanks I could go back a hundred thousand years, a layer at a time, and tell you what the sky was like. So I did it with this. I went down through your world, and then I hit the join, and I went on down, and it was mine. I knew it at once. It's got soot in it. It's got a bit of lead, from about when my mother was born. I want the layer right at the join. Whatever the sky was on that day, it's in there. The giants bring it up from the bottom, on their feet.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "hr_blue_ice",
+     "count": 6
+    },
+    {
+     "type": "kill",
+     "target": "Glacier Revenant",
+     "count": 5,
+     "zone": "winterspring_north"
+    }
+   ],
+   "accept_text": "Keep it cold, and please don't put it in a drink. Bud did that.",
+   "turn_in_text": "I dropped it in, and I put my nose over the glass like an idiot.\n\nIt was rain. It was only rain on a warm road, and somebody's cut grass, and it was a Thursday. I'd forgotten that it was a Thursday. I had to go outside for a while.",
+   "next_quest_id": null,
+   "reward_exp": 13230,
+   "reward_gold": 55680,
+   "unique_item_defs": [
+    {
+     "name": "Runner-Up's Goggles",
+     "slot": "head",
+     "item_level": 63,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "strength": 25,
+      "agility": 25
+     },
+     "secondary_stats": {},
+     "armor_type": "leather",
+     "armor_value": 198,
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "Air From a Thursday",
+     "slot": "neck",
+     "item_level": 63,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "intellect": 12,
+      "spirit": 12
+     },
+     "secondary_stats": {
+      "healing_power": 24.4
+     },
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Core-Driller's Treads",
+     "slot": "feet",
+     "item_level": 63,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "strength": 17,
+      "stamina": 20
+     },
+     "secondary_stats": {
+      "defense_rating": 9.2
+     },
+     "armor_type": "plate",
+     "armor_value": 389,
+     "stat_template": "str_physical"
+    }
+   ],
+   "gear_reward_gear_level": 63,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "hr_sorrels_pool",
+   "title": "One Guest at a Time",
+   "giver_npc_id": "ws_springs_sabine",
+   "zone": "winterspring_west",
+   "level_min": 56,
+   "level_max": 60,
+   "prestige": 2,
+   "description": "Welcome to the lodge! It's got a sign, it's got a bell, and it's got one towel. I've had guests. I had two of them on the same day once, and I didn't know where to look.\n\nI'll tell you what the trouble is. There's a chimaera chick in the end pool. I must've missed it. It'd have been in the egg when you came and cleared them out. It's about as big as a dog, and it's got two heads, and one of them's frightened of the other one. It's been eating soap. I ought to do something about it, and I've been calling it Maurice. The wolves can smell it. They've been up on the rim every night, a few more each time. I've only got a mop.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Winterspring Snow Wolf",
+     "count": 7,
+     "zone": "winterspring_west"
+    },
+    {
+     "type": "kill",
+     "target": "Shardtooth Bear",
+     "count": 5,
+     "zone": "winterspring_west"
+    }
+   ],
+   "accept_text": "If he comes up to you, then say hello to both of them. The left one gets jealous.",
+   "turn_in_text": "Not a single howl all night. He slept on my feet. He's got one hot end and one cold end, and it's perfect, I should've had one years ago.\n\nA couple came up from Everlook this morning, and they asked me if he bites. I said, 'Which one?' They've booked in for the week.",
+   "next_quest_id": null,
+   "reward_exp": 12780,
+   "reward_gold": 53760
+  },
+  {
+   "quest_id": "hr_what_is_under",
+   "title": "What's It Like, the Second Time?",
+   "giver_npc_id": "ev_rosalie",
+   "zone": "everlook",
+   "level_min": 58,
+   "level_max": 60,
+   "prestige": 5,
+   "description": "You've got a minute, haven't you? Sit down by me. I've been watching you come through this gate for years, and I don't think that anybody up here's asked you a proper question.\n\nMy people followed the caribou. It's the same trail every year, up in the spring and back in the fall. When I was small, I asked my grandmother if she wasn't bored of it. She said, 'You think that it's the same because you're only looking at the ground.' I didn't know what she meant. I was fifty before I did. So I'm asking you. You've been up this mountain, and you went back down to the bottom of it, and you've walked all the way up again, and I've counted you doing it. What do you look at?",
+   "objectives": [
+    {
+     "type": "dialogue",
+     "topics": [
+      "people",
+      "light",
+      "feet"
+     ],
+     "choose": true
+    }
+   ],
+   "accept_text": "I'm not in a hurry. The caribou aren't due until Thursday.",
+   "turn_in_text": "She'd have liked you. She'd have made you carry something, but she'd have liked you.\n\nThis was hers. It's for walking. It's been up and down that trail more than two hundred times, and I'm too old to take it any further, and it's no good to it to be hanging on a wall.",
+   "next_quest_id": null,
+   "reward_exp": 4410,
+   "reward_gold": 18560,
+   "unique_item_defs": [
+    {
+     "name": "Grandmother's Walking Stick",
+     "slot": "two_hand",
+     "item_level": 63,
+     "rarity": "rare",
+     "required_level": 60,
+     "weapon_type": "staff",
+     "primary_stats": {
+      "intellect": 41,
+      "spirit": 41
+     },
+     "secondary_stats": {
+      "healing_power": 60.5
+     },
+     "weapon_damage_min": 67,
+     "weapon_damage_max": 91,
+     "attack_speed": 3.2,
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Two Hundred Springs",
+     "slot": "feet",
+     "item_level": 63,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "strength": 20,
+      "agility": 20
+     },
+     "secondary_stats": {},
+     "armor_type": "leather",
+     "armor_value": 162,
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "Porcupine River Beadwork",
+     "slot": "waist",
+     "item_level": 63,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "intellect": 17,
+      "stamina": 17
+     },
+     "secondary_stats": {
+      "spell_power": 15.5
+     },
+     "armor_type": "cloth",
+     "armor_value": 81,
+     "stat_template": "int_caster"
+    }
+   ],
+   "gear_reward_gear_level": 63,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "hr_inside_out",
+   "title": "Turned Inside Out",
+   "giver_npc_id": "wpl_pf_flamekeeper",
+   "zone": "bulwark",
+   "level_min": 52,
+   "level_max": 56,
+   "prestige": 1,
+   "description": "I wore the red for a year. I tell everybody so, and I tell them first, before somebody else can. It gets easier. It doesn't get easy.\n\nThere's been a thing happening on the road. My scouts have been finding tabards. They're Scarlet ones, and they've been turned inside out. There's one under a hedge, and there's one hung up on a gate. That's what I did with mine. I hadn't the nerve to throw it away, so I just turned it round, so that you couldn't see, and I walked west. I never told anybody that. They're trying to get here, and they're being caught. The outriders have got orders to bring the tabards back. Get them off them, and thin out whoever's doing the catching.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "hr_red_tabard",
+     "count": 6
+    },
+    {
+     "type": "kill",
+     "target": "Andorhal Skeletal Archer",
+     "count": 5,
+     "zone": "western_plaguelands_south"
+    }
+   ],
+   "accept_text": "If you meet somebody with no tabard on at all, and they're shaking, tell them that there's soup.",
+   "turn_in_text": "That's six tabards, and I've four of the lads in the kitchen, and none of them'll look at me. I know just what that's like.\n\nI'll put mine on the table with the rest of them. I've still got it. Then I'll see who picks up a spoon first.",
+   "next_quest_id": "hr_the_red_letter",
+   "reward_exp": 11880,
+   "reward_gold": 49920
+  },
+  {
+   "quest_id": "hr_the_red_letter",
+   "title": "Come to Collect",
+   "giver_npc_id": "wpl_pf_drillmaster",
+   "zone": "bulwark",
+   "level_min": 53,
+   "level_max": 57,
+   "prestige": 1,
+   "description": "Half of mine came out of the Crusade, and half came off the road. You've heard me say it. I've stopped being able to tell which is which, and I was very happy about that until this morning.\n\nThere's an Inquisitor on the road. Her name's Marguerite Sole. She trained half of them, and she knows them all by their first names. She hasn't come to fight, she says, she's come to take her children home, and she's standing out there in the rain calling them, one after another, in a lovely soft voice. I've got grown men in there with their hands over their ears. I could order them not to listen. I'd rather that she stopped talking.",
+   "objectives": [
+    {
+     "type": "fight",
+     "target": "hr_the_soft_voice",
+     "count": 1,
+     "label": "Meet Inquisitor Marguerite Sole on the road outside the Bulwark"
+    }
+   ],
+   "accept_text": "She'll know your name too. She'll have asked somebody. Don't let it bother you.",
+   "turn_in_text": "It went quiet, and nobody moved. Then the youngest one got up, he's nineteen, and he said, 'She never got my name right.' And they laughed. They couldn't stop.\n\nWe've done four hours of drill since then. They asked for it. I've got a hoarse throat, and I'm going to have to buy them all a drink.",
+   "next_quest_id": null,
+   "reward_exp": 8070,
+   "reward_gold": 33920,
+   "unique_item_defs": [
+    {
+     "name": "Hoarse Drillmaster's Whistle",
+     "slot": "neck",
+     "item_level": 59,
+     "rarity": "rare",
+     "required_level": 56,
+     "primary_stats": {
+      "strength": 12,
+      "stamina": 15
+     },
+     "secondary_stats": {
+      "defense_rating": 7.6
+     },
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Lantern Left in the Rain",
+     "slot": "off_hand",
+     "item_level": 59,
+     "rarity": "rare",
+     "required_level": 56,
+     "primary_stats": {
+      "intellect": 12,
+      "spirit": 12
+     },
+     "secondary_stats": {
+      "healing_power": 31.5
+     },
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Vest With the Red Side In",
+     "slot": "chest",
+     "item_level": 59,
+     "rarity": "rare",
+     "required_level": 56,
+     "primary_stats": {
+      "strength": 23,
+      "agility": 23
+     },
+     "secondary_stats": {},
+     "armor_type": "leather",
+     "armor_value": 193,
+     "stat_template": "agi_physical"
+    }
+   ],
+   "gear_reward_gear_level": 59,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "hr_something_ordinary",
+   "title": "Something Ordinary",
+   "giver_npc_id": "epl_cg_widow",
+   "zone": "lights_hope_chapel",
+   "level_min": 56,
+   "level_max": 60,
+   "prestige": 1,
+   "description": "I said that I'd go back to the stead in the spring and plant something. I said it to you, on the day that you laid the last of them down. I expect that you thought it was just a thing that people say.\n\nI've been every spring. Nothing's come up. It's grey, and it's sour, and it doesn't even grow weeds. I've tried it with beans, and I've tried it with kale. Then last week I saw a crow in the top field, and it was eating something. There's nothing out there to eat! I got down on my hands and knees in what it'd left behind. It was wheat. It's getting it from somewhere. I don't care where. Those birds have got crops full of clean seed, and I've a field.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "hr_clean_seed",
+     "count": 7
+    },
+    {
+     "type": "kill",
+     "target": "Marris Farmhand",
+     "count": 5,
+     "zone": "eastern_plaguelands_west"
+    }
+   ],
+   "accept_text": "The hands have started walking again. They would do, it's nearly harvest.",
+   "turn_in_text": "It's come up! Come and see, you've got to get right down and look along it. There, d'you see? It's green, and it's only about as long as an eyelash.\n\nI've got nobody left to tell. So I went and told all the stones. And then I thought, well, there's you.",
+   "next_quest_id": "hr_kinder_mushroom",
+   "reward_exp": 12780,
+   "reward_gold": 53760
+  },
+  {
+   "quest_id": "hr_kinder_mushroom",
+   "title": "Away From the Light",
+   "giver_npc_id": "epl_cg_mycologist",
+   "zone": "lights_hope_chapel",
+   "level_min": 57,
+   "level_max": 60,
+   "prestige": 1,
+   "description": "It grew back. I told you that the vale would die off within a week, and I was very pleased to have been right, and then it grew back. I've had to write a second paper.\n\nHere's the thing. It isn't the same one. The old Mass went toward anything warm, and it ate it. This one goes away. I had some of it on a slide, and I brought the lamp over, and it hid. I've studied fungi for twenty-three years, and I've never seen one be shy. I think that it remembers what happened to the last one. I think that it remembers you. The slimes are eating it, and so are the walkers, because it won't fight back. I'd like some samples, and I'd like it to have a little peace and quiet.",
+   "objectives": [
+    {
+     "type": "fetch",
+     "target": "hr_spore_glass",
+     "count": 6
+    },
+    {
+     "type": "kill",
+     "target": "Cult Plaguebringer",
+     "count": 5,
+     "zone": "eastern_plaguelands_west"
+    }
+   ],
+   "accept_text": "Walk slowly when you're out there, please. Try not to look like yourself.",
+   "turn_in_text": "It's come out from under the log. It's putting up caps, tiny ones, they're blue. I haven't got the lamp on, I'm drawing them by feel.\n\nThe Gravewarden says that there's a clean patch round it. The ground's gone brown. It isn't eating the dead at all. It's eating what's wrong with them.",
+   "next_quest_id": null,
+   "reward_exp": 13005,
+   "reward_gold": 54720,
+   "unique_item_defs": [
+    {
+     "name": "Eyelash of Green Wheat",
+     "slot": "ring",
+     "item_level": 62,
+     "rarity": "rare",
+     "required_level": 59,
+     "primary_stats": {
+      "intellect": 9,
+      "spirit": 9
+     },
+     "secondary_stats": {
+      "healing_power": 24.0
+     },
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Shy Blue Caps",
+     "slot": "head",
+     "item_level": 62,
+     "rarity": "rare",
+     "required_level": 59,
+     "primary_stats": {
+      "intellect": 20,
+      "stamina": 20
+     },
+     "secondary_stats": {
+      "spell_power": 18.6
+     },
+     "armor_type": "cloth",
+     "armor_value": 93,
+     "stat_template": "int_caster"
+    },
+    {
+     "name": "Top Field Plough Blade",
+     "slot": "main_hand",
+     "item_level": 62,
+     "rarity": "rare",
+     "required_level": 59,
+     "weapon_type": "axe_1h",
+     "primary_stats": {
+      "strength": 19,
+      "stamina": 24
+     },
+     "secondary_stats": {
+      "defense_rating": 11.0
+     },
+     "weapon_damage_min": 107,
+     "weapon_damage_max": 145,
+     "attack_speed": 2.6,
+     "stat_template": "str_physical"
+    }
+   ],
+   "gear_reward_gear_level": 62,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "hr_squires_boots",
+   "title": "Polishing His Own Boots",
+   "giver_npc_id": "epl_lh_squire",
+   "zone": "lights_hope_chapel",
+   "level_min": 58,
+   "level_max": 60,
+   "prestige": 2,
+   "description": "I'm not his squire any more. I'm Ser Tomas! They did it on Sunday, in the chapel, with the sword and everything, and my knees shook. Then on Monday I got up at five to polish his boots, and he was sitting there, and he'd done mine.\n\nI don't know what to do. I've never had anybody do my boots. He says that that's how it finishes, and that nobody ever tells you. He's old now. He gets out of breath on the chapel steps. He always rode up to the gate at Stratholme on the anniversary, and he read their names out. He can't do it this year. I'm going to do it. But I've got a voice like a goose, and there are a lot of things on that road that don't like being read to.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Gate Death Knight",
+     "count": 7,
+     "zone": "eastern_plaguelands_west"
+    },
+    {
+     "type": "kill",
+     "target": "Gate Gargoyle",
+     "count": 5,
+     "zone": "eastern_plaguelands_west"
+    }
+   ],
+   "accept_text": "I'll start when you've gone round the bend. I don't want you to hear me do it.",
+   "turn_in_text": "I read them all. My voice went on Mardenholde, and I had to stop, and then somebody took it up from behind me. He'd followed us, on foot! He'd done the whole road in his good boots.\n\nI told him off all the way home. I've never told him off before. He was delighted.",
+   "next_quest_id": null,
+   "reward_exp": 13230,
+   "reward_gold": 55680
+  },
+  {
+   "quest_id": "hr_many_moments",
+   "title": "The Same Tuesday",
+   "giver_npc_id": "wc_petro_hnatiuk",
+   "zone": "bulwark",
+   "level_min": 60,
+   "level_max": 60,
+   "prestige": 10,
+   "description": "I sit with the pyres. It's twelve a day, and I count them, and I've told you that counting's a kind of praying, if you do it slowly. You've sat down next to me more times than anybody has.\n\nI've counted you as well. I hope that you don't mind it. I used to count people going by on my street, back home, and I'd always know the ones who were going somewhere from the ones who were only going. You were going somewhere, the first few times. You had your chin out. I don't see that now. You come up that road as if it's your own street. I'd like to light one for you. It isn't for the dead, I don't mean it like that. It's for the ones that you were. There've been ten of them at least, and nobody ever sat with them. I'll need the road quiet for as long as it takes to burn.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "Andorhal Abomination",
+     "count": 8,
+     "zone": "western_plaguelands_south"
+    },
+    {
+     "type": "kill",
+     "target": "Andorhal Necromancer",
+     "count": 8,
+     "zone": "western_plaguelands_south"
+    }
+   ],
+   "accept_text": "You needn't say anything over it. I'll do the counting.",
+   "turn_in_text": "That's the last of the smoke. It went straight up. That's good, where I come from.\n\nI counted ten, and I left a space at the end. You'll be back, and I'll be sitting here, and I'll say, 'Eleven,' and you'll sit down.",
+   "next_quest_id": null,
+   "reward_exp": 0,
+   "reward_gold": 57600,
+   "unique_item_defs": [
+    {
+     "name": "Space Left at the End",
+     "slot": "ring",
+     "item_level": 66,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "strength": 18,
+      "stamina": 21
+     },
+     "secondary_stats": {
+      "defense_rating": 8.5
+     },
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Slow Counting Beads",
+     "slot": "neck",
+     "item_level": 66,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "intellect": 15,
+      "spirit": 15
+     },
+     "secondary_stats": {
+      "healing_power": 25.6
+     },
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Smoke That Went Straight Up",
+     "slot": "ranged",
+     "item_level": 66,
+     "rarity": "rare",
+     "required_level": 60,
+     "weapon_type": "wand",
+     "primary_stats": {
+      "intellect": 19,
+      "stamina": 19
+     },
+     "secondary_stats": {
+      "spell_power": 14.4
+     },
+     "weapon_damage_min": 122,
+     "weapon_damage_max": 166,
+     "attack_speed": 1.9,
+     "stat_template": "int_caster"
+    }
+   ],
+   "gear_reward_gear_level": 66,
+   "gear_reward_rarity": "rare"
+  }
+ ]
+}
