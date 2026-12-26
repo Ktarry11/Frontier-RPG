@@ -124,6 +124,13 @@ def cut(tm, x0, y0, w, h, rng):
             "arena": [arena[0] - x0, arena[1] - y0], "pulls": [[p[0] - x0, p[1] - y0] for p in pulls]}
 
 
+def maps(zm, enc):
+    """Every map that it ought to have looked at: tools/qa_kept_up.py asks whether it has."""
+    from world.town.town_map import TOWN_ZONE
+    return [n for n in sorted(zm.zones) if n != TOWN_ZONE and not n.startswith("Frontier Claim") and not getattr(zm.zones[n]["tilemap"], "is_town_interior", False)
+            and table_for(enc, zm.zones[n]["tilemap"])]
+
+
 def main():
     from world.zone_manager import ZoneManager
     from world.hidden_zones import is_hidden
@@ -132,7 +139,7 @@ def main():
     zm = ZoneManager()
     enc = json.loads((ROOT / "data" / "creatures" / "encounters.json").read_text(encoding="utf-8"))
     creatures = json.loads((ROOT / "data" / "creatures" / "creatures.json").read_text(encoding="utf-8"))["creatures"]
-    out = []
+    out, looked = [], []
     rng = random.Random(1)
     for name in sorted(zm.zones):
         tm = zm.zones[name]["tilemap"]
@@ -142,6 +149,7 @@ def main():
         if not got:
             continue
         tz, kind, cave, table = got
+        looked.append(name)
         trash = {c: w for c, w in table.items() if c in creatures and not creatures[c].get("is_boss")
                  and not creatures[c].get("quest_only") and w > 0}
         if len(trash) < 2:
@@ -166,7 +174,7 @@ def main():
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({"_about": "The Unmapped's depths, cut from the world by tools/build_unmapped_clips.py. "
                                          "Coordinates are the clip's top-left in its zone; start, arena and pulls are "
-                                         "inside the clip.", "clips": out}, indent=1) + "\n", encoding="utf-8")
+                                         "inside the clip.", "looked": looked, "clips": out}, indent=1) + "\n", encoding="utf-8")
     zones = len({c["zone"] for c in out})
     print(f"{len(out)} clips from {zones} maps ({sum(c['hidden'] for c in out)} hidden) -> {OUT.relative_to(ROOT)}")
 

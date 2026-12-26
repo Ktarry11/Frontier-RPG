@@ -68,15 +68,26 @@ def mix_of(role, level):
     return ident, {k: round(v, 3) for k, v in mix.items() if v > .02}
 
 
+#: id -> how many prestiges it takes before it lies anywhere
+CLIMB = {}
+
+
 def rows():
+    CLIMB.clear()
     for f in sorted((ROOT / "tools/storied_rows").glob("*.txt")):
+        climb = 0
         for n, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
             line = line.strip()
             if not line or line.startswith("#"):
                 continue
+            if line.startswith("@"):                                 # from here on they're only for somebody who's prestiged this many times
+                climb = int(line[1:])
+                continue
             cells = [c.strip() for c in line.split("|")]
             if len(cells) != 11:
                 raise SystemExit(f"{f.name}:{n}: {len(cells)} fields, not 11: {line[:90]}")
+            if climb:
+                CLIMB[slug(cells[3])] = climb
             yield f"{f.name}:{n}", cells
 
 
@@ -319,6 +330,8 @@ def main():
                 bad.append(f"{where} {name}: nowhere in {place!r} of {zone}")
             taken.append(spot)
             d.update(zone=zone, place=place, x=spot[0], y=spot[1], scene=scene, asked=[place, props, quality], how=how)
+            if sid in CLIMB:
+                d["prestige"] = CLIMB[sid]
             out[sid] = d
     bad += things_you_use(ground, out, old, names, hows, a.only)
     bad += [f"{n} is written {k} times" for n, k in names.items() if k > 1]

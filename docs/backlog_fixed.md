@@ -7,6 +7,14 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 26 Dec 2026 (first steps again, Storied things for people who've come back, and keeping The Claim and the Unmapped up to date)
+
+- **28 more prestige quests** (`tools/first_steps_again.py`): the four places that people start in, and the towns just after. Three a place at prestige 1, one more at 3, one more at 5. `tools/build_climb_story.py` takes any number of batches now; each is a file of its own.
+- **37 Storied items that aren't there until you've prestiged** (`tools/storied_rows/10_again.txt`; `@3` over a row is how many times it takes). They aren't counted in the Collection before that either.
+- **The Unmapped** is cut from 596 maps now (it was 369), so everything built since 23 Dec is in it.
+- **The Claim** has 167 more props to build with, from every zone since 11 Dec. What's left out is by name now, so new art can't shift it.
+- **`tools/qa_kept_up.py`** fails when either of those is behind the game, and says what to run.
+
 ## 26 Dec 2026 (the first quests that only open when you prestige, Asher's looks, and a monkey that climbs)
 
 - **A story across climbs**: six letters and 20 quests that open at prestige 1, 2, 3, 5, 10 and 20 (`tools/build_climb_story.py`, `tools/qa_climb_story.py`). Its fights grow with your stars.

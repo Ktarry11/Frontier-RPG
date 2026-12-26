@@ -95,10 +95,46 @@ def main():
             nxt = [d["quest_id"] for d in defs if d["quest_id"] not in seen and str(d["prestige"]) == climb and qm._is_unlocked(d["quest_id"])]
             qid = nxt[0] if nxt else None
     check(set(seen) == set(mine), f"never reached: {sorted(set(mine) - set(seen))}")
+    # ---- every other batch: nothing before its climb, everything on it, and each one can be taken, done and handed in, in its order
+    import build_climb_story as B
+    count = len(mine)
+    for batch in B.BATCHES[1:]:
+        B.turn_to(batch)
+        rows_ = json.loads((ROOT / f"data/quests/{B.FILE}.json").read_text(encoding="utf-8"))["quests"]
+        if [q["quest_id"] for q in rows_] != [q["quest_id"] for q in batch.QUESTS]:
+            bad.append(f"{B.FILE}.json is behind tools/{batch.__name__}.py")
+        mine += [q["quest_id"] for q in rows_]
+        first = {q["quest_id"] for q in rows_} - {q["next_quest_id"] for q in rows_}
+        for d in rows_:
+            qid, q = d["quest_id"], qm.quests[d["quest_id"]]
+            who = q.giver_npc_id
+            check(who in npcs or str(who).startswith("item:"), f"{qid}: nobody's called {who}")
+            check((q.turn_in_npc_id or who) in npcs, f"{qid}: nobody to hand it in to")
+            hero.prestige_level = int(q.prestige) - 1
+            check(qid not in {x.quest_id for x in qm.get_offerable_quests(who, 60)}, f"{qid} is offered a climb early")
+            hero.prestige_level = int(q.prestige)
+            for lv, there in ((d["level_min"], True), (60, True)):
+                if lv > 0:
+                    check((qid in {x.quest_id for x in qm.get_offerable_quests(who, lv)}) == (there and (qid in first or qm._is_unlocked(qid))), f"{qid} at level {lv}")
+            hero.level = 60
+            check(qm.accept_quest(qid, 60, hero), f"{qid} can't be taken: {qm.last_error}")
+            for o in q.objectives:
+                if o.objective_type.value == "kill":
+                    check(o.target in cm.creatures, f"{qid}: there's no {o.target}")
+                if o.objective_type.value == "dialogue":
+                    check(len(o.topics) > 1, f"{qid}: no choice of answers")
+                    o.ask_topic(o.topics[-1])
+                    check(o.is_complete(), f"{qid}: one answer doesn't settle it")
+                o.progress = o.count
+            q.status = QuestStatus.READY_TO_TURN_IN
+            with contextlib.redirect_stdout(io.StringIO()):
+                qm.turn_in_quest(qid, hero, party)
+            check(q.status == QuestStatus.COMPLETED, f"{qid} won't hand in: {qm.last_error}")
+            count += 1
     check(set(mine) <= P.kept_quests(), "a prestige wipes some of it")
     for b in bad:
         print("  -", b)
-    print(f"the climb's story: {'OK' if not bad else f'{len(bad)} problems'} ({len(seen)} quests played through)")
+    print(f"the climb's story: {'OK' if not bad else f'{len(bad)} problems'} ({count} quests played through)")
     return 1 if bad else 0
 
 

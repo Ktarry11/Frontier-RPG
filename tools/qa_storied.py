@@ -237,8 +237,27 @@ def _walk(S):
     return bad
 
 
+def climbs():
+    """The ones that are only there once you've prestiged: never lying about, counted or picked up before their time."""
+    class Who:
+        storied, prestige_level = None, 0
+    from world import storied as S
+    bad, late = [], {k: d for k, d in S.everything().items() if d.get("prestige")}
+    if len(late) < 30:
+        bad.append(f"only {len(late)} for people who've prestiged")
+    for sid, d in late.items():
+        who = Who()
+        who.storied = {}
+        for n, there in ((0, False), (d["prestige"] - 1, False), (d["prestige"], True), (50, True)):
+            who.prestige_level = n
+            if (sid in {i for i, _x, _y in S.lying(d["zone"], who)}) != there or (S.at(d["zone"], d["x"], d["y"], who, 0) == sid) != there:
+                bad.append(f"{d['name']}: {'missing' if there else 'there'} at prestige {n}")
+    return bad
+
+
 if __name__ == "__main__":
     b, n, mid = findings("--places" in sys.argv)
+    b += climbs()
     for x in b:
         print("FAIL", x)
     print(f"storied: {n} pieces, worth {mid:.0%} more than an ordinary one in the middle; {len(b)} problems")
