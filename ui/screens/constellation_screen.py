@@ -342,7 +342,7 @@ class ConstellationScreen(BaseScreen):
         text = [(f"Back to level 1. {pts} to spend in the sky, and {min(P.XP_MOST, P.XP_A_PRESTIGE * (who.prestige_level + 1))}% more experience from then on.", WHITE),
                 ("Gold, bags, mounts, trades, reputation, skills you've paid for and stars are all kept. What's being worn goes in Atlas's chest and comes back as it can be worn.", WHITE)]
         if me:
-            text += [("Every quest can be done again, except Mulgore's story.", WHITE),
+            text += [("The world's quests can be done again. Mulgore's story and your companions' own quests stay done.", WHITE),
                      ("Companions who are far above you go home. They'll be there when you're near them again. Anybody here at 60 can begin again too, before you do.", GREY)]
         else:
             text += [(f"{who.name} climbs it again at your side, and can't be caught up by asking them back.", GREY)]
