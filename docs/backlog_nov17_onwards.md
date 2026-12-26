@@ -21,14 +21,10 @@ Five things, his words in short. Auto-Battle, the dungeon finder, the mail, Pres
 
 - **Asher**: built 26 Dec. Five meetings from 15 to 57, each one starting with a letter, and he's at the foot of the Bluffs after that (`world/asher.py`, `tools/build_asher_road.py`).
 - **The mail**: built, and all 154 friends have letters of their own.
-- **Prestige**: built 26 Dec, and the sky rebuilt the same day (`docs/prestige_built.md`). The gates past the Fallen Bluffs open when Tiers 2 to 5 are built. Kyle's answers that morning, still to build:
-  - Atlas's Chest as a tab of the bank, for you and every recruit, with names on what's in it. Nothing's ever lost ("This is 100% important").
-  - Everybody with you prestiges when you do. Recruits you don't use are never more than 3 prestiges behind you, and can still be asked along.
-  - The Claim's recall stone is free, from level 1, any time, and takes you back to where you were.
-  - Several star builds saved, to swap between outside a fight.
-  - A harder open world and harder dungeons, on or off, for extra points at 60.
-  - New quests that only appear once you've prestiged.
-  - Titles and achievements for all of it.
+- **Prestige**: built 26 Dec, and the sky rebuilt the same day (`docs/prestige_built.md`). The gates past the Fallen Bluffs open when Tiers 2 to 5 are built. Still to build:
+  - Quests that only appear once you've prestiged: "about 10-15% more quests for prestige. And maybe have some additional ones for prestige 5 and prestige 10 and 20 etc." That's 550 to 800, written in batches, zone by zone, starting with a story that runs across the climbs.
+  - "As the world grows. Eventually I'll want prestige only zones etc."
+  - Mounts and looks of their own for the challenges (Kyle: "Rewards could be more prestige points, mounts, titles, unique sprites etc"). Titles, achievements and points are in; the mounts and looks want art.
 
 ## NEXT (Kyle, 24 Dec 2026)
 

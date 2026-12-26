@@ -1473,6 +1473,9 @@ class Market:
         return True, "Cancelled. It's in your mail." + (f" The cut on the bid cost {_c(fee)}." if fee else "")
 
     def place_bid(self, party, auction_id, amount, market):
+        from world.challenges import no_buy
+        if no_buy(auction=True):
+            return False, no_buy(auction=True)
         a = self.books[market].get(auction_id)
         if a is None:
             return False, "That auction's gone."
@@ -1494,6 +1497,9 @@ class Market:
         return True, f"Bid placed on {a.name}. You're the high bidder."
 
     def buyout(self, party, auction_id, market):
+        from world.challenges import no_buy
+        if no_buy(auction=True):
+            return False, no_buy(auction=True)
         a = self.books[market].get(auction_id)
         if a is None:
             return False, "That auction's gone."

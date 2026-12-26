@@ -137,6 +137,9 @@ class Consumable:
         """Check if character can use this consumable."""
         if character.level < self.required_level:
             return False
+        from world.challenges import no_potion
+        if no_potion(self.consumable_type):
+            return False
         if self.consumable_type == "revive":
             return True    # Al'ar Down is used FOR the fallen, from the bag (InventoryScreen._use_revive)
         if getattr(character, "current_health", 1) <= 0:

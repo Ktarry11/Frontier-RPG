@@ -53,6 +53,8 @@ class ConstellationScreen(BaseScreen):
         self.rite = None                    # Atlas's panel: {"who", "start", "rects", "sure"}
         self.teacher = False
         self.planning = False               # clicks make a plan instead of buying (C.plan)
+        self.wardrobe = None                # the saved builds, when they're open: {"rects", "sure"}
+        self.build_name = TextBox((0, 0, 260, 30), max_len=24, placeholder="Name this build...")
         self.sure = None                    # a star you've right clicked once
         self.find = TextBox((14, SCREEN_HEIGHT - 104, 240, 28), max_len=24, placeholder="Find a star...")
         self._found, self._found_for = set(), None
@@ -65,7 +67,7 @@ class ConstellationScreen(BaseScreen):
     def open(self, who=None, teacher=False, back_to=GameState.OVERWORLD):
         party = self.state_manager.get_party()
         self.teacher, self.back_to = teacher, back_to
-        self.pick = self.rite = self.sure = None
+        self.pick = self.rite = self.sure = self.wardrobe = None
         self.said, self.find.text = "", ""
         self._look_at(who or party.player)
 
@@ -103,6 +105,8 @@ class ConstellationScreen(BaseScreen):
             return self._rite_event(event)
         if self.pick is not None:
             return self._pick_event(event)
+        if self.wardrobe is not None:
+            return self._builds_event(event)
         if self.find.handle(event):
             return None
         if event.type == pygame.KEYDOWN:
@@ -236,6 +240,8 @@ class ConstellationScreen(BaseScreen):
             elif what == "whole":
                 self.cx = self.cy = 0.0
                 self.zoom = WHOLE
+            elif what == "builds":
+                self.wardrobe, self.build_name.text = {"rects": [], "sure": None}, ""
             elif what == "plan":
                 self.planning = not self.planning
                 self._say("Click stars to plan a build. Nothing is spent until you click Light It." if self.planning else "Clicking a star buys it again.")
@@ -387,6 +393,74 @@ class ConstellationScreen(BaseScreen):
             screen.blit(self._icons[aid], rect)
         pygame.draw.rect(screen, (150, 126, 70), rect, 1)
 
+    # ------------------------------------------------------------ saved builds
+    def _builds_event(self, event):
+        w = self.wardrobe
+        if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
+            self.wardrobe = None
+            return
+        if self.build_name.handle(event):
+            return
+        if event.type != pygame.MOUSEBUTTONDOWN or event.button != 1:
+            return
+        what = next((q for r, q in w["rects"] if r.collidepoint(event.pos)), None)
+        if what is None:
+            return
+        do, i = what
+        if do in ("over", "drop") and w["sure"] != what:
+            w["sure"] = what
+            return
+        w["sure"] = None
+        if do == "close":
+            self.wardrobe = None
+        elif do == "save":
+            ok, line = C.save_build(self.who, self.build_name.text)
+            self._say(line, ok)
+            self.build_name.text = "" if ok else self.build_name.text
+        elif do == "over":
+            self._say(C.save_build(self.who, C.builds(self.who)[i]["name"], i)[1])
+        elif do == "drop":
+            self._say(f"{C.drop_build(self.who, i)} is deleted.")
+        elif do == "use":
+            ok, line = C.use_build(self.who, i)
+            self._say(line, ok)
+            self.wardrobe = None
+
+    def _render_builds(self, screen):
+        r, w, rows = self.renderer, self.wardrobe, C.builds(self.who)
+        self._scrim(screen)
+        box = pygame.Rect(0, 0, 720, 216 + 54 * max(1, len(rows)))
+        box.center = VIEW.center
+        kit.panel(screen, box, "case", 0.36, shadow=True, clasp=False, sheer=64)
+        r.draw_text(screen, "Builds", (box.centerx, box.y + 28), size="large", color=GOLD, center=True)
+        r.draw_text(screen, "Save the stars you have lit now, and switch between builds for free.", (box.centerx, box.y + 62), color=GREY, center=True)
+        w["rects"], y = [], box.y + 88
+        now = set(C.owned(self.who))
+        if not rows:
+            r.draw_text(screen, "Nothing saved yet.", (box.centerx, y + 22), color=GREY, center=True)
+        for i, b in enumerate(rows):
+            on = set(b["stars"]) == now and b["picks"] == C.picks(self.who) and (b.get("seconds") or {}) == C.seconds(self.who)
+            c = pygame.Rect(box.x + 26, y, box.w - 52, 46)
+            kit.plate(screen, c, (34, 44, 82) if on else (16, 20, 40), GOLD if on else (70, 84, 130))
+            r.draw_text(screen, r.truncate(b["name"], 210), (c.x + 14, c.y + 5), color=GOLD if on else WHITE)
+            big = sum(1 for s in b["stars"] if (C.star(s) or {}).get("options"))
+            r.draw_text(screen, f"{len(b['stars'])} stars, {big} choice{'s' if big != 1 else ''}" + ("   (on now)" if on else ""), (c.x + 14, c.y + 25), size="small", color=GREEN if on else GREY)
+            x = c.right - 8
+            for do, label, wide in (("drop", "Delete", 92), ("over", "Save over", 112), ("use", "Use", 78)):
+                if do == "use" and on:
+                    continue
+                x -= wide + 6
+                t = pygame.Rect(x, c.y + 8, wide, 30)
+                r.draw_button(screen, t, "Sure?" if w["sure"] == (do, i) else label, **({"color": (58, 92, 66)} if do == "use" else {}))
+                w["rects"].append((t, (do, i)))
+            y += 54
+        self.build_name.rect.topleft = (box.x + 26, box.bottom - 56)
+        self.build_name.draw(r, screen)
+        for x, wide, label, do in ((box.x + 300, 190, "Save what's lit now", "save"), (box.right - 136, 110, "Close", "close")):
+            t = pygame.Rect(x, box.bottom - 58, wide, 34)
+            r.draw_button(screen, t, label)
+            w["rects"].append((t, (do, 0)))
+
     # ------------------------------------------------------------ Atlas's part
     def _open_rite(self):
         from world.start_zones import get_available_starts
@@ -421,6 +495,7 @@ class ConstellationScreen(BaseScreen):
                     if me:
                         self.teacher = False
                         self.back_to = GameState.OVERWORLD
+                        self.state_manager.states[GameState.OVERWORLD].offer_challenges = True
 
     def _render_rite(self, screen):
         from world import prestige as P
@@ -450,10 +525,11 @@ class ConstellationScreen(BaseScreen):
         y += 30
         pts = f"{C.POINTS_A_PRESTIGE} points"
         text = [(f"Back to level 1. {pts} to spend in the sky, and {min(P.XP_MOST, P.XP_A_PRESTIGE * (who.prestige_level + 1))}% more experience from then on.", WHITE),
-                ("Gold, bags, mounts, trades, reputation, skills you've paid for and stars are all kept. What's being worn goes in Atlas's chest and comes back as it can be worn.", WHITE)]
+                ("Gold, bags, mounts, trades, reputation, skills you've paid for and stars are all kept. What's being worn goes in Atlas's Chest, comes back on as you reach its level, and is in the bank until then.", WHITE)]
         if me:
             text += [("The world's quests can be done again. Mulgore's story and your companions' own quests stay done.", WHITE),
-                     ("Companions who are far above you go home. They'll be there when you're near them again. Anybody here at 60 can begin again too, before you do.", GREY)]
+                     ("Everybody with you begins again too, and their gear goes in the chest with yours. Anybody at home will be about your level when you ask them along.", WHITE),
+                     ("You can pick challenges when you wake up.", GREY)]
         else:
             text += [(f"{who.name} climbs it again at your side, and can't be caught up by asking them back.", GREY)]
         for t, col in text:
@@ -720,11 +796,13 @@ class ConstellationScreen(BaseScreen):
             self._render_rite(screen)
         elif self.pick is not None:
             self._render_pick(screen)
+        elif self.wardrobe is not None:
+            self._render_builds(screen)
         elif self.hover:
             self._card(screen, self.hover)
 
     def _hold_keys(self):
-        if self.find.focus or self.pick or self.rite:
+        if self.find.focus or self.pick or self.rite or self.wardrobe:
             return
         k, step = pygame.key.get_pressed(), 9 / self.zoom
         dx = (k[pygame.K_RIGHT] - k[pygame.K_LEFT]) * step
@@ -880,7 +958,7 @@ class ConstellationScreen(BaseScreen):
                 r.draw_text(screen, f"+{n}", (222, y), size="small", color=GREEN)
                 y += 17
         by = SCREEN_HEIGHT - 224
-        rows = [[("home", "My Stars"), ("whole", "Whole Sky")], [("plan", "Planning" if self.planning else "Plan a Build"), ("spend", "Spend for Me"), ("reset", "Start Over")]]
+        rows = [[("home", "My Stars"), ("whole", "Whole Sky")], [("plan", "Planning" if self.planning else "Plan a Build"), ("spend", "Spend for Me"), ("builds", "Builds"), ("reset", "Start Over")]]
         rows = [rows[0], rows[1][:2], rows[1][2:]]
         for row in rows:
             for k, (what, label) in enumerate(row):

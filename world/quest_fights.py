@@ -30,6 +30,17 @@ def fights():
     return _FIGHTS
 
 
+def star_strength():
+    """How much harder a prestige quest's fight is for this party ("stars": true). Kyle, 26 Dec 2026: "How do we capture the essence of the fact that
+    players will be stronger by then". 120 points spent is about twice the damage and half again the staying power (tools/sim_prestige.py), so
+    that's what the enemies get, by what the people who are there have lit between them."""
+    from world.constellation import spent
+    from world.player_difficulty import _PARTY
+    who = [m for m in getattr(_PARTY, "members", None) or () if getattr(m, "stars", None) is not None]
+    n = sum(spent(m) for m in who) / len(who) if who else 0
+    return {"health": 1 + n / 120, "damage": 1 + n / 240}
+
+
 class QuestFightRunner:
     """The fight in progress, if any: which one, and which wave is up."""
 
@@ -105,9 +116,13 @@ class QuestFightRunner:
                     rescale_kit(m, sum(d["level_range"]) / 2.0)
             if m is not None:
                 # "tune": {health, damage}: a creature built to be met alone, met here with company
-                for what, by in (f.get("tune") or {}).items():
+                tune = dict(f.get("tune") or {})
+                if f.get("stars"):
+                    for what, by in star_strength().items():
+                        tune[what] = tune.get(what, 1.0) * by
+                for what, by in tune.items():
                     setattr(m, f"_fight_{what}", float(by))
-                if f.get("tune"):
+                if tune:
                     from world.difficulty import apply_health
                     apply_health(m)
                 m.location_type = "open"

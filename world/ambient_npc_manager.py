@@ -89,6 +89,7 @@ class AmbientNPC:
         self.plays_cutscene = data.get("plays_cutscene")
         #: Someone who arrives with the story (Mulgore's Act 2, 5 Dec 2026: Torvah walks in after Hesk falls, the Act 2
         #: allies come down after the Turn): not in the world until every quest listed here is completed.
+        self.prestige = int(data.get("prestige") or 0)             # only there for somebody who's prestiged this many times
         self.appears_after = list(data.get("appears_after") or [])
         #: Someone who leaves with the story (Mulgore's Act 3: Joel is gone from the survivors' cave once you take him):
         #: out of the world as soon as ANY quest listed here is completed.
@@ -237,6 +238,10 @@ class AmbientNPCManager:
             here = at_camp(npc.npc_id)
             if here is not None:
                 return here
+        if getattr(npc, "prestige", 0):
+            from world.quest_manager import _prestige_level
+            if _prestige_level() < npc.prestige:
+                return False
         if not npc.appears_after and not getattr(npc, "gone_after", None):
             return True
         try:

@@ -374,7 +374,7 @@ class Party:
     # Progression
     # ------------------------------------------------------------------
 
-    def award_experience(self, amount, kill=False):
+    def award_experience(self, amount, kill=False, source=None, quest=None):
         """
         Give XP to the whole roster. Active members earn full value; benched
         members earn BENCH_XP_RATIO of it so they trail without rotting.
@@ -382,6 +382,10 @@ class Party:
         Returns [(member, levels_gained), ...] for members who levelled, so
         the combat log can announce them.
         """
+        from world import challenges                                # some climbs only learn from quests, or fights, or making things
+        amount = challenges.xp(self, amount, source or ("kill" if kill else "other"), quest)
+        if amount <= 0:
+            return []
         levelled = []
         for member in self.members:
             # THE DEAD LEARN NOTHING. Kyle, 12 Nov 2026: "IF one character is alive after a
@@ -458,6 +462,7 @@ class Party:
             "copper": self.copper,
             "xp_rate": self.xp_rate,
             "difficulty": self.difficulty,
+            "challenges": getattr(self, "challenges", None) or {},
             "bank": self.bank.to_dict(),
             "mail": self.mail.to_dict() if self.mail is not None else None,
             "market": self.market.to_dict() if self.market is not None else None,
@@ -478,6 +483,7 @@ class Party:
         party.xp_rate = data.get("xp_rate", DEFAULT) if data.get("xp_rate", DEFAULT) in RATES else DEFAULT
         from world.player_difficulty import clean as _clean_difficulty
         party.difficulty = _clean_difficulty(data.get("difficulty"))
+        party.challenges = dict(data.get("challenges") or {})
         for entry in data.get("members", []):
             party.members.append(Character.from_dict(entry))
         # a potion on a recruit's bar may be one of the hero's (Character.relink_bars)

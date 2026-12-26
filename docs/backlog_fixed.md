@@ -7,6 +7,19 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 26 Dec 2026 (prestige: nobody loses anything, and challenges)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Gear could be lost for good: a companion who caught up with you while they were at home had what they'd outgrown thrown away, and one whose save wouldn't load was made again from nothing | It all goes in Atlas's Chest, a tab of the bank with everybody's names on what's theirs (`world/atlas_chest.py`). What a prestige took off goes back on by itself | `qa_prestige` counts every named piece through a prestige, going home, catching up, a save and 60 again |
+| Companions had to prestige one at a time, and one at home at 60 couldn't come with somebody at level 1 | Everybody with you begins again when you do, the ones at home keep up with your level, and nobody's more than three prestiges behind you | `qa_prestige` |
+| The Claim's recall stone made you wait | It doesn't, once you've prestiged | none |
+| One set of stars at a time | Six saved builds, changed for nothing | none |
+| No reason to climb it a different way | Seventeen challenges, picked at level 1 and dropped whenever you like, that pay points, titles and achievements at 60 (`world/challenges.py`). The Difficulty window's locked while one's on | `qa_challenges` |
+| No achievements for any of it | 47 of them, in Prestige and Challenges | `qa_challenges` |
+
+---
+
 ## 26 Dec 2026 (the Prestige sky, rebuilt)
 
 | What was wrong | What fixed it | Guard |

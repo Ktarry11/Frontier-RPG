@@ -21,6 +21,9 @@ def bind(party):
 
 
 def current():
+    from world.player_difficulty import locked
+    if locked():                                       # a challenge is on (world/challenges.py)
+        return DEFAULT
     rate = getattr(_PARTY, "xp_rate", DEFAULT) if _PARTY is not None else DEFAULT
     return rate if rate in RATES else DEFAULT
 

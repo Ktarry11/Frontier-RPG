@@ -30,6 +30,12 @@ def same_zone(target, zone):
     from world.zone_keys import zone_key
     return target == zone or zone_key(target) == zone_key(zone)
 
+def _prestige_level():
+    """How many times the player's prestiged (for quests and people that are only there afterward)."""
+    from world.player_difficulty import _PARTY
+    return int(getattr(getattr(_PARTY, "player", None), "prestige_level", 0) or 0)
+
+
 class QuestManager:
     def __init__(self):
         self.quests = {}              # quest_id -> Quest (authored definition + live state)
@@ -105,7 +111,7 @@ class QuestManager:
                 target_y=o.get("target_y"),
                 radius=o.get("radius", 6),
                 alt_targets=o.get("alt_targets"),
-                topics=o.get("topics"),
+                topics=o.get("topics"), choose=o.get("choose", False),
                 label=o.get("label"),
                 spots=o.get("spots"),
                 wrong=o.get("wrong"),
@@ -161,6 +167,7 @@ class QuestManager:
         )
         # A CHOICE (Deadwind, 18 Nov 2026: the last egg goes to Morwen or to Halyna, never both). A quest listing
         # others under excludes_quests closes for good once any of them is taken, so picking one side locks the other.
+        quest.prestige = int(q_def.get("prestige") or 0)             # only for somebody who's prestiged this many times
         quest.excludes_quests = list(q_def.get("excludes_quests") or [])
         # AFTER EITHER SIDE (Mulgore Act 6: the miners come home whether you spared Gazzik or not): at least one of
         # requires_any_quests must be completed
@@ -314,6 +321,8 @@ class QuestManager:
         quest (any zone, any giver) must be COMPLETED too."""
         quest = self.quests.get(quest_id)
         if quest is not None:
+            if getattr(quest, "prestige", 0) and _prestige_level() < quest.prestige:
+                return False
             for req in quest.requires_quests:
                 other = self.quests.get(req)
                 if other is None or other.status != QuestStatus.COMPLETED:
@@ -553,7 +562,7 @@ class QuestManager:
             from combat.difficulty import party_average_level
             scaled_exp = quest.get_scaled_exp_reward(
                 party_average_level(party, fallback=player.level))
-            party.award_experience(scaled_exp)
+            party.award_experience(scaled_exp, source="quest", quest=quest)
         if quest.reward_gold:
             # Gold is NEVER scaled by level, per Kyle's explicit ruling -
             # only EXP adjusts for level difference (see

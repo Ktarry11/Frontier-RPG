@@ -600,6 +600,11 @@ class VendorScreen(BaseScreen):
             self._show_message(f"{lock[2]} to buy this.", COLOR_RED)
             return
 
+        from world.challenges import no_buy
+        if self._is_gear(item) and no_buy(gear=True):
+            self._show_message(no_buy(gear=True), COLOR_RED)
+            return
+
         qty = self.buy_qty if self._stackable(item) else 1
         left = self._stock_left(item)
         if left is not None:

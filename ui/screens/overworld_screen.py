@@ -1041,7 +1041,10 @@ class OverworldScreen(BaseScreen):
         pygame.draw.polygon(screen, jewel, [(cx, cy - 6), (cx + 6, cy), (cx, cy + 6), (cx - 6, cy)])
         self._diff_blit(screen, "Difficulty", 16, (240, 220, 160) if hover else (222, 210, 170), "bold",
                         midleft=(r.x + 32, r.centery - 1))
-        self._diff_blit(screen, f"EXP {label(current())}", 13, (214, 180, 96) if current() != 1.0 else (150, 142, 128),
+        from world import challenges as CH
+        k = len(CH.active())
+        said = f"{k} challenge{'s' if k != 1 else ''} on" if k else "challenges" if CH.can_pick() else f"EXP {label(current())}"
+        self._diff_blit(screen, said, 13, (214, 180, 96) if k or CH.can_pick() or current() != 1.0 else (150, 142, 128),
                         "italic", midright=(r.right - 14, r.centery))
 
     # THE DIFFICULTY WINDOW. Kyle, 25 Nov 2026: "Make the tabbed window look nice and elegant... not slop lol". One tab
@@ -1068,7 +1071,7 @@ class OverworldScreen(BaseScreen):
 
     def _diff_tabs(self):
         from world import player_difficulty as pd
-        return [("xp", "Experience", 0)] + [(c, t, {"skull": 1, "frontier": 2}.get(c, 0)) for c, t in pd.CATEGORIES]
+        return [("vows", "Challenges", 0), ("xp", "Experience", 0)] + [(c, t, {"skull": 1, "frontier": 2}.get(c, 0)) for c, t in pd.CATEGORIES]
 
     @staticmethod
     def _diff_change_text(v, noun):
@@ -1081,7 +1084,9 @@ class OverworldScreen(BaseScreen):
         """A track with a notch per step. The stretch from 1x to the chosen step is lit (warm for harder, cool for
         easier), the chosen notch is a gold jewel, and the step labels sit under the notches."""
         from ui import theme
-        mouse = pygame.mouse.get_pos()
+        from world import player_difficulty
+        shut = player_difficulty.locked()
+        mouse = pygame.mouse.get_pos() if not shut else (-9, -9)
         x0, x1 = area.x + 44, area.right - 44
         self._diff_blit(screen, title, 18, theme.TEXT, "bold", topleft=(area.x + 28, y))
         tone = theme.TEXT_DIM if abs(chosen - 1.0) < 1e-9 else (self.DIFF_HARDER if chosen > 1 else self.DIFF_EASIER)
@@ -1092,7 +1097,7 @@ class OverworldScreen(BaseScreen):
         pygame.draw.line(screen, (12, 11, 14), (x0, ty + 1), (x1, ty + 1), 6)
         pygame.draw.line(screen, (58, 52, 44), (x0, ty), (x1, ty), 4)
         one = values.index(1.0) if 1.0 in values else 0
-        pick = values.index(chosen) if chosen in values else one
+        pick = values.index(chosen) if chosen in values else min(range(len(values)), key=lambda i: abs(values[i] - chosen))
         if pick != one:
             a, b = sorted((xs[one], xs[pick]))
             pygame.draw.line(screen, self.DIFF_HARDER if pick > one else self.DIFF_EASIER, (a, ty), (b, ty), 4)
@@ -1102,7 +1107,8 @@ class OverworldScreen(BaseScreen):
             hit = pygame.Rect(cx - 30, ty - 22, 60, 58)
             if hit.collidepoint(mouse):
                 hovered = i
-            self.difficulty_rects.append((hit, action_of(v)))
+            if not shut:
+                self.difficulty_rects.append((hit, action_of(v)))
         for i, v in enumerate(values):
             cx = int(xs[i])
             if i == pick:
@@ -1151,7 +1157,7 @@ class OverworldScreen(BaseScreen):
 
         # heading, and a gold rule with a jewel in its middle
         self._diff_blit(screen, "Difficulty", 30, theme.TEXT_HEADING, "bold", topleft=(panel.x + 32, panel.y + 20))
-        self._diff_blit(screen, "These set how hard the world is. At 1x everywhere it plays as it was tuned.",
+        self._diff_blit(screen, "How hard the world is. At 1x, with no challenges on, it plays as it was tuned.",
                         15, theme.TEXT_DIM, "italic", topleft=(panel.x + 34, panel.y + 62))
         ry = panel.y + 94
         pygame.draw.line(screen, theme.FRAME_INNER, (panel.x + 32, ry), (panel.right - 32, ry), 1)
@@ -1163,7 +1169,7 @@ class OverworldScreen(BaseScreen):
         gap, tx, tw_all = 8, panel.x + 32, panel.width - 64
         tw = (tw_all - gap * (len(tabs) - 1)) // len(tabs)
         ty, th = panel.y + 112, 58
-        body = pygame.Rect(panel.x + 32, ty + th - 1, tw_all, 270)
+        body = pygame.Rect(panel.x + 32, ty + th - 1, tw_all, 294)
         for n, (key, title, n_sk) in enumerate(tabs):
             r = pygame.Rect(tx + n * (tw + gap), ty, tw, th)
             on = key == tab
@@ -1181,17 +1187,23 @@ class OverworldScreen(BaseScreen):
             name = self._diff_font(15, "bold").render(title, True, name_col)
             mark = skull(14) if n_sk else None
             mw = (mark.get_width() + 3) * n_sk if mark else 0
+            if name.get_width() + mw > tw - 14:
+                name = self._diff_font(13, "bold").render(title, True, name_col)
             nx = r.centerx - (name.get_width() + mw + (4 if mark else 0)) // 2
             screen.blit(name, (nx, r.y + 9))
             for k in range(n_sk):
                 screen.blit(mark, (nx + name.get_width() + 5 + k * (mark.get_width() + 3), r.y + 12))
             # what it's set to, small underneath
-            if key == "xp":
+            if key == "vows":
+                from world import challenges as CH
+                k = len(CH.active())
+                sub, changed = (f"{k} on" if k else "pick at level 1" if CH.can_pick() else "none on"), bool(k)
+            elif key == "xp":
                 v = current()
                 sub, changed = xp_label(v), v != 1.0
             else:
                 h, d = pd.get(key, "health"), pd.get(key, "damage")
-                sub, changed = f"HP {pd.label(h)}   Dmg {pd.label(d)}", (h != 1.0 or d != 1.0)
+                sub, changed = f"HP {pd.label(round(h, 2))}   Dmg {pd.label(round(d, 2))}", (h != 1.0 or d != 1.0)
             self._diff_blit(screen, sub, 12, theme.ACCENT if changed else (112, 106, 98), "italic",
                             midtop=(r.centerx, r.y + 34))
             self.difficulty_rects.append((r, ("tab", key)))
@@ -1203,14 +1215,19 @@ class OverworldScreen(BaseScreen):
         pygame.draw.line(screen, (30, 28, 34), (on_r.x + 1, body.y), (on_r.right - 2, body.y), 1)
 
         blurbs = {
+            "vows": "",
             "xp": "How much experience quests and kills give you.",
             "open": "The open world, its rares, and the small caves along the way.",
             "dungeon": "Five-player dungeons, bosses and trash alike, and every heroic run.",
             "skull": "Hidden places, marked with one skull beside their name.",
             "frontier": "The deepest hidden places, marked with two skulls.",
         }
-        self._diff_blit(screen, blurbs[tab], 15, theme.TEXT_DIM, "italic", topleft=(body.x + 28, body.y + 20))
-        if tab == "xp":
+        shut = tab != "vows" and pd.locked()
+        self._diff_blit(screen, "Your challenge sets this. Your own settings come back when it's over." if shut else blurbs[tab], 15, self.DIFF_HARDER if shut else theme.TEXT_DIM,
+                        "italic", topleft=(body.x + 28, body.y + 20))
+        if tab == "vows":
+            self._diff_challenges(screen, body)
+        elif tab == "xp":
             self._diff_slider(screen, body, body.y + 100, "Experience from quests and kills", "experience",
                               RATES, current(), lambda v: ("xp", v), xp_label)
         else:
@@ -1230,13 +1247,91 @@ class OverworldScreen(BaseScreen):
         self.difficulty_rects.append((reset, ("reset",)))
         self.difficulty_rects.append((done, ("close",)))
 
+    def _diff_challenges(self, screen, body):
+        """The challenges (world/challenges.py): two columns to switch on at level 1 and off whenever you like, and what the one under the mouse
+        asks of you along the bottom."""
+        from ui import theme
+        from world import challenges as CH
+        party = self.state_manager.get_party()
+        s, free = CH.state(party), CH.can_pick(party)
+        mouse, shown = pygame.mouse.get_pos(), None
+        w, h, rows = (body.width - 40) // 2, 22, (len(CH.C) + 1) // 2
+        for i, c in enumerate(CH.C.values()):
+            r = pygame.Rect(body.x + 14 + (i // rows) * (w + 12), body.y + 10 + (i % rows) * (h + 2), w, h)
+            on, lost, no = c["id"] in s["on"], c["id"] in s["lost"], CH.why_not(c["id"], party)
+            hover = r.collidepoint(mouse)
+            if hover:
+                shown = (c, on, lost, no)
+                pygame.draw.rect(screen, (46, 42, 50), r, border_radius=5)
+            box = pygame.Rect(r.x + 6, r.centery - 7, 14, 14)
+            pygame.draw.rect(screen, (20, 19, 23), box)
+            pygame.draw.rect(screen, theme.ACCENT if on else theme.FRAME_INNER, box, 1)
+            if on:
+                pygame.draw.rect(screen, theme.ACCENT, box.inflate(-6, -6))
+            col = theme.TEXT_HEADING if on else (170, 96, 84) if lost else theme.TEXT if free and not no else (112, 106, 98)
+            self._diff_blit(screen, c["name"], 15, col, "bold" if on else "regular", midleft=(r.x + 28, r.centery - 1))
+            kept = s["kept"].get(c["id"], 0)
+            tail = "lost" if lost else f"+{c['points']} point{'s' if c['points'] != 1 else ''}"
+            self._diff_blit(screen, (f"kept {kept} time{'s' if kept != 1 else ''}   " if kept else "") + tail, 13, theme.ACCENT if on else (112, 106, 98), "italic", midright=(r.right - 8, r.centery - 1))
+            if on or (free and not no):
+                self.difficulty_rects.append((r, ("vow", c["id"])))
+        lines = []
+        if shown:
+            c, on, lost, no = shown
+            text = c["text"]
+            if on and c["id"] == "clock" and not free:
+                text += " Done: " + (", ".join(d for d, _n, done in CH.clock_left(party) if done) or "none yet") + "."
+            lines = [(text, theme.TEXT)]
+            if lost:
+                lines.append((s["lost"][c["id"]], (200, 120, 104)))
+            elif not on and no:
+                lines.append((no, (200, 150, 104)))
+            elif on and getattr(self, "_vow_sure", None) == c["id"]:
+                lines.append(("Click again to drop it. You can't pick it up again on this climb.", (220, 160, 104)))
+        else:
+            lines = [("Pick as many as you like at level 1, and drop any of them whenever you like. Whatever's still on at level 60 gives you points for the sky, "
+                      "an achievement and a title.", theme.TEXT_DIM)]
+        y = body.y + 14 + rows * (h + 2)
+        for text, col in lines:
+            for line in self._diff_wrap(text, 14, body.width - 40):
+                self._diff_blit(screen, line, 14, col, "regular", topleft=(body.x + 18, y))
+                y += 18
+
+    def _diff_wrap(self, text, size, width):
+        f, out, cur = self._diff_font(size), [], ""
+        for word in text.split():
+            t = f"{cur} {word}".strip()
+            if f.size(t)[0] > width and cur:
+                out.append(cur)
+                cur = word
+            else:
+                cur = t
+        return out + [cur]
+
     def _difficulty_pick(self, action):
         party = self.state_manager.get_party()
         kind = action[0]
+        if kind == "vow":
+            from world import challenges as CH
+            cid = action[1]
+            if not CH.on(cid, party):
+                ok, line = CH.pick(cid, party)
+            elif CH.can_pick(party) or getattr(self, "_vow_sure", None) == cid:
+                ok, line = CH.drop(cid, party)
+            else:
+                self._vow_sure = cid
+                return
+            self._vow_sure = None
+            self._notify(line, (230, 200, 120))
+            return
+        self._vow_sure = None
+        from world.player_difficulty import locked as is_locked
         if kind == "close":
             self.difficulty_open = False
         elif kind == "tab":
             self.difficulty_tab = action[1]
+        elif kind in ("xp", "diff", "reset") and is_locked():
+            self._notify("Your challenge sets the difficulty.", (230, 200, 120))
         elif kind == "xp":
             from world.xp_rate import set_rate, label
             if set_rate(party, action[1]):
@@ -1969,7 +2064,8 @@ class OverworldScreen(BaseScreen):
                 skill_mid = current_skill
             eff_level = max(1, int(skill_mid * 60 / 300) + 1)
             xp = max(3, int(get_exp_needed_for_level(eff_level) * 0.01))
-            player.gain_experience(xp)
+            from world.challenges import craft_xp
+            player.gain_experience(craft_xp(player, xp))
         except Exception:
             pass
 
@@ -3407,6 +3503,13 @@ class OverworldScreen(BaseScreen):
         if self._ach_t < 0.25:
             return
         self._ach_t = 0.0
+        from world import challenges
+        party = self.state_manager.get_party()
+        said = challenges.tick(party)
+        if said:
+            self._notify(" ".join(said[:2]), color=(240, 200, 150), duration=6.0)
+        if party is not None and party.player.level == 1 and self.__dict__.pop("offer_challenges", False):
+            self.difficulty_open, self.difficulty_tab = True, "vows"        # a new climb: Atlas's "Begin Again" sets it
         try:
             from world import achievements as A
             new = A.check_step(self.state_manager.player, self.state_manager.get_party())

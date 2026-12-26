@@ -207,7 +207,7 @@ def points(character):
     """Everything they've ever earned."""
     if not is_open(character):
         return 0
-    return POINTS_A_PRESTIGE * int(getattr(character, "prestige_level", 0) or 0) + sum(n for _w, n in cleared_points())
+    return POINTS_A_PRESTIGE * int(getattr(character, "prestige_level", 0) or 0) + sum(n for _w, n in cleared_points()) + int(getattr(character, "challenge_points", 0) or 0)
 
 
 def spent(character):
@@ -338,6 +338,60 @@ def plan_cost(character):
     n = len(lent_by_others(character))
     lent = [s for s in p["stars"] if st[s]["kind"] == "borrow" and slug(st[s]["lender"]) != slug(character.char_class)]
     return sum(st[s]["cost"] for s in p["stars"] if s in st) + sum(BORROW_MORE[min(n + i, BORROW_MOST - 1)] for i in range(len(lent)))
+
+
+BUILDS_MOST = 6
+
+
+def builds(character):
+    """[{"name", "stars", "picks", "seconds"}]: whole skies they've put by, to change into outside a fight (Kyle, 26 Dec 2026)."""
+    b = getattr(character, "star_builds", None)
+    if not isinstance(b, list):
+        b = character.star_builds = []
+    return b
+
+
+def save_build(character, name, at=None):
+    """Put what's lit by, as a new one or over an old one. -> (ok, line)."""
+    row = {"name": (name or "").strip()[:24] or f"Build {len(builds(character)) + 1}", "stars": list(owned(character)), "picks": dict(picks(character)), "seconds": dict(seconds(character))}
+    if at is None:
+        if len(builds(character)) >= BUILDS_MOST:
+            return False, f"You can keep {BUILDS_MOST} builds. Save over one, or delete one."
+        builds(character).append(row)
+    else:
+        builds(character)[at] = row
+    return True, f"Saved as {row['name']}."
+
+
+def use_build(character, at):
+    """Change into one: free. Anything it can't pay for or can't reach any more is left out. -> (ok, line)."""
+    b, st = builds(character)[at], sky()["stars"]
+    character.stars, character.star_picks, character.star_seconds = [], {}, {}
+    todo, left_out = [s for s in b["stars"] if s in st], 0
+    again = True
+    while again and todo:                                            # in the order they join up, so that nothing's lit hanging in the air
+        again = False
+        have = set(owned(character)) | {home(character)}
+        for sid in list(todo):
+            if any(n in have for n in sky()["near"].get(sid, ())) and why_not(character, sid) is None and price(character, sid) <= left(character):
+                owned(character).append(sid)
+                have.add(sid)
+                if st[sid].get("options"):
+                    picks(character)[sid] = min(int(b["picks"].get(sid, 0)), len(st[sid]["options"]) - 1)
+                todo.remove(sid)
+                again = True
+    for sid, i in (b.get("seconds") or {}).items():
+        if sid in owned(character) and i != picks(character).get(sid, 0) and why_not_also(character, sid) is None:
+            seconds(character)[sid] = int(i)
+        else:
+            left_out += 1
+    refresh(character)
+    left_out += len(todo)
+    return True, f"{b['name']} is on." + (f" {left_out} star{'s' if left_out != 1 else ''} of it couldn't be lit." if left_out else "")
+
+
+def drop_build(character, at):
+    return builds(character).pop(at)["name"]
 
 
 def follow_plan(character):
