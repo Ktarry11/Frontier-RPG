@@ -7,6 +7,15 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 26 Dec 2026 (behind the Old Light, and mythic bosses that nobody'd measured)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| The Cut had no mythic wing, and the Old Light had no hidden places | The Slow Room, with the Runner and What the Salt Has Kept, a new ability each for the Cut's seven, and a skull zone (the Valley of Doves, 37 to 39) with a frontier zone past it (Eighteen Floors Down, 40 to 42) | `qa_mythic`, `qa_hidden_zones` |
+| About 270 bosses in dungeons built since the first mythics had never been measured on mythic, and most of them hit far too hard there | Each one fitted by fights, the way that the first lot were | `tools/sim_mythic.py --old --new` |
+
+---
+
 ## 26 Dec 2026 (the Old Light)
 
 | What was wrong | What fixed it | Guard |

@@ -31,6 +31,8 @@ HIDDEN = {"The Far Bank": ("The Old Herd", "tools.handbuilt_home_old_herd", "The
           "The Sixteen Lakes": ("The Quiet Kingdom", "tools.handbuilt_home_quiet_kingdom", "You can hear water, and there isn't any. There's one yellow leaf lying here, and it's wet."),
           "The Crater Floor": ("The Open Cage", "tools.handbuilt_home_open_cage", "It smells of warm grass and cattle in here. The ground goes down, and it goes on going down."),
           "The Skeleton Coast": ("The Falling Star", "tools.handbuilt_home_falling_star", "There's fog coming out of this, and it's cold, and there's orange sand in the bottom of it."),
+          "The Valley of Doves": ("The Red Lagoon", "tools.handbuilt_home_red_lagoon", "There's a feather on the ground here, and it's gray, and it isn't off anything that lives by that lake. Somebody's painted a small red border on the rock."),
+          "Eighteen Floors Down": ("The Valley of Doves", None, "There's a round stone, as tall as you are, and it's been rolled to one side. There's a draft, and it smells of old suppers."),
           "The Tsingy": ("The Skeleton Coast", None, "The rock's got an edge to it here. There's a bit of blue rope tied around the first one."),
           "The Flooded Forest": ("The Wet Season", None, "There's black water in the sand, and there's a leaf floating on it that's as big as a door."),
           # the two that are behind one of those: the parent's a hidden map itself (tools/handbuilt_skull_zones.py)

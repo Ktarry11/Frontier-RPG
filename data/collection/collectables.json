@@ -3463,6 +3463,7 @@
           "Rower With No Water",
           "Shadowsong Sentinel",
           "Stall-Keeper's Shade",
+          "Traveler, Kept",
           "Unarrived Watchman",
           "Unresting Guardian",
           "Watchman of Ameth'Aran"
@@ -5254,7 +5255,6 @@
           "Kolkar Raider",
           "Kolkar Taskmaster",
           "Kolkar Windseer",
-          "Thirst-Mad Centaur",
           "Warlord Krellian"
         ]
       },
@@ -8017,6 +8017,7 @@
         "form_name": "Second Thought",
         "sprite": "assets/creatures/cs_hollow_shade.png",
         "worn_by": [
+          "Knock From the Other Side",
           "Lost Guest",
           "Patch of Dark",
           "Runny Blot",
@@ -9631,6 +9632,7 @@
         "form_name": "Waking Shard",
         "sprite": "assets/creatures/cs_shard_elemental_dim.png",
         "worn_by": [
+          "Crystal, Nearly Finished",
           "Grinding-Dust Elemental",
           "Waking Shard"
         ]
@@ -12515,7 +12517,8 @@
         "form_name": "Magram Marauder",
         "sprite": "assets/creatures/dc_magram_marauder.png",
         "worn_by": [
-          "Magram Marauder"
+          "Magram Marauder",
+          "Thirst-Mad Centaur"
         ]
       },
       "icon_id": "col_charm_humanoid",
@@ -19623,7 +19626,8 @@
           "Taragaman the Hungerer",
           "The Crusher",
           "The Last Eruption",
-          "The Weight of the Floor"
+          "The Weight of the Floor",
+          "Tufa Walker"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -20902,6 +20906,7 @@
         "sprite": "assets/creatures/hb_unburied_rider.png",
         "worn_by": [
           "Herder Who Went Back for Them",
+          "Outrider in the Air Shaft",
           "Unburied Rider"
         ]
       },
@@ -25352,6 +25357,7 @@
           "Column Watcher",
           "Sandstone Colossus",
           "The Leaning Watcher",
+          "The Oldest Chimney",
           "The Road, Which Goes On"
         ]
       },
@@ -26922,6 +26928,25 @@
       "needs_art": false
     },
     {
+      "id": "form_ol_salt_keeper",
+      "name": "Charm of What the Salt Has Kept",
+      "kind": "form",
+      "price": 3860000,
+      "rarity": "epic",
+      "blurb": "Walk the map as What the Salt Has Kept, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_ol_salt_keeper",
+        "form_name": "What the Salt Has Kept",
+        "sprite": "assets/creatures/ol_salt_keeper.png",
+        "worn_by": [
+          "What the Salt Has Kept"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ol_salt_keeper",
+      "needs_art": false
+    },
+    {
       "id": "form_ooze_acid_2",
       "name": "Charm of the Deviate Ooze",
       "kind": "form",
@@ -27561,7 +27586,8 @@
           "Purser Glint, Still Collecting",
           "Somebody's Neighbor",
           "The Dalson Ghost",
-          "The Man With the List"
+          "The Man With the List",
+          "The Runner, Nearly There"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -29381,6 +29407,7 @@
           "Cave Skitterer",
           "Cloud Rat",
           "Gorged Larva",
+          "Granary Rat",
           "Grandfather Rat",
           "Hulk Rat",
           "Lame Old Rat",
@@ -33514,7 +33541,8 @@
         "worn_by": [
           "Good Dog",
           "Kennel Hound",
-          "Rex, Who's Had Nine Postmen"
+          "Rex, Who's Had Nine Postmen",
+          "Shepherd's Dog, Alone"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -34570,6 +34598,7 @@
           "Hetaera",
           "Molten Serpent",
           "Moor Adder",
+          "Nose-Horned Viper",
           "Rope Adder"
         ]
       },
@@ -35989,6 +36018,7 @@
         "form_name": "Sunhorn Stag",
         "sprite": "assets/creatures/sk_golden_stag.png",
         "worn_by": [
+          "Deer in the Clear Part",
           "Old Sunantler",
           "Pale Stag",
           "Sunhorn Stag",
@@ -36370,6 +36400,7 @@
           "Overflow Elemental",
           "Rumble",
           "Stormbank Elemental",
+          "The Rain That Cut the Valley",
           "Thunderhead Squall"
         ]
       },
@@ -36869,6 +36900,7 @@
         "worn_by": [
           "Brood Tunnel-Guard",
           "Cauldron Lava Spider",
+          "Cellar Spider, Eleventh Floor",
           "Darkmist Weaver",
           "Gloom Spider",
           "Nest Guardian",
@@ -37244,7 +37276,8 @@
         "form_name": "The Root Sentinel",
         "sprite": "assets/creatures/sr_boss_root_sentinel.png",
         "worn_by": [
-          "The Root Sentinel"
+          "The Root Sentinel",
+          "The Stone That Shuts"
         ]
       },
       "icon_id": "col_charm_plant",
@@ -38771,7 +38804,8 @@
         "sprite": "assets/creatures/strat_deathcharger.png",
         "worn_by": [
           "Black-Branded Steed",
-          "Old Never-Been-Ridden"
+          "Old Never-Been-Ridden",
+          "What They Went Down There to Get Away From"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -39978,7 +40012,8 @@
         "form_name": "Cold-Store Wisp",
         "sprite": "assets/creatures/tf_cold_store_wisp.png",
         "worn_by": [
-          "Cold-Store Wisp"
+          "Cold-Store Wisp",
+          "Oil Lamp, Still Going"
         ]
       },
       "icon_id": "col_charm_spirit",
@@ -43016,6 +43051,7 @@
           "Altiplano Condor",
           "Badlands Vulture",
           "Egg-Tipper",
+          "Kite Over the Orchard",
           "Ledge Crag-Crow",
           "Long Grey Vulture",
           "Rim Carrion Bird",

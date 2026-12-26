@@ -1457,11 +1457,12 @@
       "weapon_type": "tome",
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 22,
-        "spirit": 17
+        "intellect": 31,
+        "spirit": 24
       },
       "secondary_stats": {
-        "healing_power": 95
+        "healing_power": 80,
+        "haste": 19
       },
       "armor_value": 0,
       "required_level": 60,
@@ -1646,11 +1647,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 39
+        "intellect": 61
       },
       "secondary_stats": {
-        "spell_power": 107,
-        "crit_chance_spell": 20
+        "spell_power": 78,
+        "crit_chance_spell": 22
       },
       "armor_value": 869,
       "required_level": 60,
@@ -3623,10 +3624,11 @@
       "weapon_type": "staff",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 93
+        "intellect": 129
       },
       "secondary_stats": {
-        "frost_spell_power": 254
+        "spell_power": 162,
+        "haste": 42
       },
       "armor_value": 0,
       "required_level": 60,
@@ -8556,11 +8558,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 57
+        "intellect": 52
       },
       "secondary_stats": {
-        "spell_power": 73,
-        "haste": 19
+        "spell_power": 65,
+        "spell_hit_rating": 18
       },
       "armor_value": 229,
       "required_level": 60,
@@ -13900,11 +13902,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 52
+        "intellect": 57
       },
       "secondary_stats": {
-        "spell_power": 66,
-        "crit_chance_spell": 18
+        "spell_power": 73,
+        "haste": 19
       },
       "armor_value": 229,
       "required_level": 60,
@@ -16878,11 +16880,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 61
+        "intellect": 68
       },
       "secondary_stats": {
-        "spell_power": 78,
-        "crit_chance_spell": 22
+        "spell_power": 86,
+        "haste": 22
       },
       "armor_value": 869,
       "required_level": 60,
@@ -18908,11 +18910,11 @@
       "weapon_type": "staff",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 129
+        "intellect": 116
       },
       "secondary_stats": {
-        "spell_power": 162,
-        "haste": 42
+        "spell_power": 147,
+        "spell_hit_rating": 40
       },
       "armor_value": 0,
       "required_level": 60,
@@ -20820,11 +20822,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 68
+        "intellect": 61
       },
       "secondary_stats": {
-        "spell_power": 86,
-        "haste": 22
+        "spell_power": 78,
+        "spell_hit_rating": 21
       },
       "armor_value": 869,
       "required_level": 60,
@@ -23082,12 +23084,12 @@
       "weapon_type": "tome",
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 31,
-        "spirit": 24
+        "intellect": 40,
+        "spirit": 31
       },
       "secondary_stats": {
-        "healing_power": 80,
-        "haste": 19
+        "healing_power": 61,
+        "haste": 26
       },
       "armor_value": 0,
       "required_level": 60,
@@ -23254,6 +23256,233 @@
         "describe": "Your critical strikes have a 16% chance to grant 268 Attack Power for 3 turns. Can't happen again for 4 turns."
       },
       "icon_id": "gear_epic_chip_with_a_name_on"
+    }
+  ],
+  "The Runner, Nearly There": [
+    {
+      "name": "Sandals of the Royal Road",
+      "slot": "feet",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "stamina": 46,
+        "agility": 31
+      },
+      "secondary_stats": {
+        "dodge_rating": 23
+      },
+      "armor_value": 376,
+      "required_level": 60,
+      "sell_price": 31812,
+      "identity": "bear",
+      "icon_id": "gear_epic_feet_leather_1",
+      "item_id": "sdg_sandals_of_the_royal_road",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Conch Shell for the Next Post",
+      "slot": "off_hand",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 22,
+        "spirit": 17
+      },
+      "secondary_stats": {
+        "healing_power": 95
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 29365,
+      "identity": "high_healer",
+      "icon_id": "gear_epic_tome_3",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "item_id": "sdg_conch_shell_for_the_next_post"
+    },
+    {
+      "name": "Runner's Feathered Band",
+      "slot": "head",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 41,
+        "intellect": 34
+      },
+      "secondary_stats": {
+        "attack_power": 68,
+        "haste": 21
+      },
+      "armor_value": 735,
+      "required_level": 60,
+      "sell_price": 39153,
+      "identity": "hunter",
+      "icon_id": "gear_epic_head_mail_1",
+      "item_id": "sdg_runners_feathered_band"
+    },
+    {
+      "name": "Sling-Stone Wraps",
+      "slot": "wrist",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 28,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "attack_power": 73
+      },
+      "armor_value": 376,
+      "required_level": 60,
+      "sell_price": 24471,
+      "identity": "agility",
+      "icon_id": "gear_epic_wrist_leather_1",
+      "item_id": "sdg_sling_stone_wraps"
+    }
+  ],
+  "What the Salt Has Kept": [
+    {
+      "name": "Beam Off the Slow Room",
+      "slot": "main_hand",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 93
+      },
+      "secondary_stats": {
+        "frost_spell_power": 254
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 61177,
+      "identity": "frost",
+      "icon_id": "gear_epic_staff_2",
+      "weapon_damage_min": 151,
+      "weapon_damage_max": 204,
+      "attack_speed": 3.1,
+      "block_value": 0,
+      "item_id": "sdg_beam_off_the_slow_room"
+    },
+    {
+      "name": "Gauntlets Grown to Fit",
+      "slot": "hands",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 26
+      },
+      "secondary_stats": {
+        "block_value": 34,
+        "defense_rating": 19
+      },
+      "armor_value": 903,
+      "required_level": 60,
+      "sell_price": 31812,
+      "identity": "bulwark",
+      "icon_id": "gear_epic_hands_plate_1",
+      "item_id": "sdg_gauntlets_grown_to_fit"
+    },
+    {
+      "name": "Clear-Salt Legguards",
+      "slot": "legs",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 39
+      },
+      "secondary_stats": {
+        "spell_power": 107,
+        "crit_chance_spell": 20
+      },
+      "armor_value": 869,
+      "required_level": 60,
+      "sell_price": 48942,
+      "identity": "mail_caster",
+      "icon_id": "gear_epic_legs_mail_1",
+      "item_id": "sdg_clear_salt_legguards"
+    },
+    {
+      "name": "Mantle of Four Hundred Years",
+      "slot": "shoulder",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 52
+      },
+      "secondary_stats": {
+        "spell_power": 66,
+        "crit_chance_spell": 18
+      },
+      "armor_value": 229,
+      "required_level": 60,
+      "sell_price": 39153,
+      "identity": "arcane_crit",
+      "icon_id": "gear_epic_shoulder_cloth_1",
+      "item_id": "sdg_mantle_of_four_hundred_years"
+    },
+    {
+      "name": "Message in Knots",
+      "slot": "trinket",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 37,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 25
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 37230,
+      "flavor_text": "It's a string with forty more strings tied to it. Nobody's left who can read it. She said it out loud to you, though, before she went on.",
+      "identity": "a_crit",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 16,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "my14_knots",
+          "name": "Two Hills to Go",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 268
+          },
+          "on_target": false
+        },
+        "describe": "Your critical strikes have a 16% chance to grant 268 Attack Power for 3 turns. Can't happen again for 4 turns."
+      },
+      "icon_id": "gear_epic_message_in_knots"
     }
   ]
 }

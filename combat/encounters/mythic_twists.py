@@ -472,6 +472,14 @@ TWISTS = {
     "Lampwright Orrin, Who Kept It": _absorb("Shuts the Shutters", school="fire", first=5),
     "The Last Lamp, Still Lit": _reflect("Shines It Back", first=6),
     "The Mouth": _spread("Cold off Its Breath", dispel="magic", school="frost", first=5),
+    # ---------------------------------------------------------------- the Cut
+    "Cutter-Boss Rusk": _hold("Shored Up With the Props", first=5),
+    "The Salt That Healed": _spread("Gets Into Every Scratch", dispel="magic", school="frost", first=5),
+    "First Officer Whitlock": _vuln("Off the Glide Path", first=4),
+    "What Looks Up": _steal("Goes Where You Were Going", first=5),
+    "The Moon You Had": _doom("Sets, and You With It", dispel="magic", school="arcane", first=5),
+    "Captain Lowell Pruitt": _blow("Puts You in the Crash Position", first=5),
+    "The Last Night of It": _slow("Too Late to Be Up", dispel="magic", school="shadow", first=6),
     # ---------------------------------------------------------------- the Hall of Sorting
     "The Intake Warden": _vuln("Marked for Testing", first=4),
     "Curator Threnn": _slow("Kept Still for the Record", dispel="magic", school="arcane", first=5),

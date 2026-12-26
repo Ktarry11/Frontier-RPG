@@ -20,6 +20,7 @@ Built 26 Dec 2026, the way `docs/underbed_brief.md` lays out. Homebrew, in the s
 | Town | Saltholm, all of it built out of salt |
 | Dungeon | The Cut, 35-36, the shape of the plane that isn't there any more (Cutter-Boss Rusk, the Salt That Healed, First Officer Whitlock), and Under the Salt, 36-37, the Southern Cross (What Looks Up, the Moon You Had, Captain Lowell Pruitt, and on heroic the Last Night of It) |
 | Caves | The Old Shore, 33-35, a reef (the Reef, Remembering). The Morning Sun, 35-37, a geyser (the One That Goes at Dawn) |
+| Mythic | The Slow Room: the Runner, Nearly There, and What the Salt Has Kept |
 | Quests | 30, and about half of them have something to kill or gather in them. One goes out to Uncle Ambrose in Auberdine |
 | Storied items | 21 |
 | Hidden caches | 8 |

@@ -26,8 +26,8 @@ Five things, his words in short. Auto-Battle, the dungeon finder, the mail, Pres
 ## NEXT (Kyle, 24 Dec 2026)
 
 - **The next few zones are WoW originals with a Frontier twist** (Kyle, 25 Dec 2026), and not too tacky: country first, one strange thing. Counted that morning, the thin levels are Kalimdor 13 to 18, the Eastern Kingdoms 49 to 51, and Caelora 22 to 24. Darkshore is done, and so is Caelora 34 to 36 (the Old Light, 26 Dec). **The order Kyle set at 08:59 on 25 Dec: the hidden zones (done), the Hinterlands (48 to 51), two new zones off the Crystalline Underdark (37 to 41, and 40 to 44), then more mythic wings, with the monkeys going the whole time**
-- **Hidden levels under the homebrew dungeons.** The skull zones and frontier zones that Kyle asked for on 25 Dec 2026 are in: every homebrew zone over level 6 has one now, and the game has 47 skull and 15 frontier. What's left of that is a hidden level for some of the new dungeons (there are 8 in the game). Every new zone from here on gets its own as it is built. Names and counts only, never where
-- More levelling zones in Kalimdor, the Eastern Kingdoms and Caelora, homebrew like the Underdark, each with its dungeon (same brief). Twelve are built, from 6 to 50, and Dustwallow Marsh with them (the `docs/*_brief.md` of each)
+- **Hidden levels under the homebrew dungeons.** The skull zones and frontier zones that Kyle asked for on 25 Dec 2026 are in: every homebrew zone over level 6 has one now, and the game has 48 skull and 16 frontier. What's left of that is a hidden level for some of the new dungeons (there are 8 in the game). Every new zone from here on gets its own as it is built. Names and counts only, never where
+- More levelling zones in Kalimdor, the Eastern Kingdoms and Caelora, homebrew like the Underdark, each with its dungeon (same brief). Thirteen are built, from 6 to 50, and Dustwallow Marsh with them (the `docs/*_brief.md` of each)
 
 ## 1. Next builds (Kyle, 21 Dec 2026)
 - **Asked for on 24 Dec 2026** (Kyle): "the whole multi-player aspected", tested with a host and friends in separate games: grouping, quests,

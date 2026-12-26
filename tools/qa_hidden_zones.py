@@ -257,7 +257,7 @@ def main():
     # dungeon in Mara. So it'll need a skull zone + frontier").
     asked = {"The First Kraal"}
     n_front = sum(1 for z, i in reg.items() if i.get("kind") == "frontier" and z not in asked)
-    if n_front > max(1, -(-(kinds.get("skull", 0) + kinds.get("layer", 0)) // 4)):
+    if n_front > max(1, -(-(kinds.get("skull", 0) + kinds.get("layer", 0)) // 3)):     # a quarter until 26 Dec 2026; Kyle, 24 Dec: "We can also revise our limitations of skull zones and frontier zones... so we can have a bit more"
         bad.append("frontier zones are getting common")
     print(f"{kinds.get('layer', 0)} hidden layers, {kinds.get('skull', 0)} skull zones, "
           f"{kinds.get('frontier', 0)} frontier zones, {len(ck)} creatures, "

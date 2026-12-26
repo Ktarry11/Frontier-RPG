@@ -153,6 +153,8 @@
     "The Bloop": "hh_hush_of_the_hadal_deep",
     "The Calf, All Grown Up": "hh_hat_washed_up",
     "The Last Bit of Snow": "hh_first_one_she_ever_saw",
+    "The Rain That Cut the Valley": "hh_another_inch_off_the_valley",
+    "What They Went Down There to Get Away From": "hh_goat_that_knew_the_way",
     "The Third Troll": "hh_sunrise_you_outran",
     "The Sill That Gave Way": "hh_sixteen_in_a_row",
     "The Old Bull of Lerai": "hh_eyelashes_nobody_expects",
@@ -10640,6 +10642,63 @@
       "attack_speed": 0.0,
       "block_value": 0,
       "heroic_only": "The Last Bit of Snow",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_another_inch_off_the_valley": {
+      "name": "Another Inch Off the Valley",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "axe_1h",
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 24,
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "attack_power": 57,
+        "crit_chance_physical": 12
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 40058,
+      "flavor_text": "It's never been in a hurry, and it hasn't missed a spring yet.",
+      "identity": "hunter_keen",
+      "icon_id": "gear_epic_hh_another_inch_off_the_valley",
+      "weapon_damage_min": 208,
+      "weapon_damage_max": 282,
+      "attack_speed": 2.6,
+      "block_value": 0,
+      "heroic_only": "The Rain That Cut the Valley",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_goat_that_knew_the_way": {
+      "name": "Goat That Knew the Way Up",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "stamina": 32,
+        "agility": 22
+      },
+      "secondary_stats": {
+        "dodge_rating": 17
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "It's a bell. She'd have been the first one out.",
+      "identity": "bear",
+      "icon_id": "gear_epic_hh_goat_that_knew_the_way_up",
+      "heroic_only": "What They Went Down There to Get Away From",
       "hidden_heroic": true,
       "bound": true,
       "never_on_shelf": true
