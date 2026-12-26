@@ -2286,7 +2286,8 @@
         "sprite": "assets/creatures/abyss_trench_horror.png",
         "worn_by": [
           "Trench Horror",
-          "Well Horror"
+          "Well Horror",
+          "What the Shrine Was Facing"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -3422,6 +3423,7 @@
           "Bone-Bound Guard",
           "Court Sentinel",
           "Fallen Watcher",
+          "Footman With Nine Plates",
           "Moonguard Sentinel",
           "Shadowsong Sentinel",
           "Stall-Keeper's Shade",
@@ -3448,6 +3450,7 @@
         "worn_by": [
           "Bound Highborne Servant",
           "Housekeeper Ysille",
+          "Kitchen Maid, Run Off Her Feet",
           "Lingering Highborne",
           "Promenade Handmaiden",
           "Queen's Handmaiden",
@@ -3635,6 +3638,7 @@
         "worn_by": [
           "Bitter Reaches Wavecaller",
           "High Priestess Naz'eth",
+          "Sesska, Who Reads the Tide",
           "Tide-Priestess Sel'thira",
           "Zin-Azshari Tidecaller",
           "Zin-Malor Priestess"
@@ -7229,6 +7233,7 @@
           "Roost Mite",
           "Seam Mite",
           "Socket Mite",
+          "Weevil Swarm",
           "Workings Mite"
         ]
       },
@@ -8496,6 +8501,7 @@
           "A Strongly Worded Letter",
           "Fine Collector",
           "Sealed Parcel",
+          "Shelf With Roots",
           "The Joke That Nobody Got",
           "The Watch-Book of the Last Night",
           "Torn Page",
@@ -9115,24 +9121,23 @@
     },
     {
       "id": "form_cs_rogue_scholar",
-      "name": "Charm of Fellow Aldric Penmore, Who Walled It",
+      "name": "Charm of The Under-Librarian It Grew",
       "kind": "form",
-      "price": 1690000,
-      "rarity": "rare",
-      "blurb": "Walk the map as Fellow Aldric Penmore, Who Walled It. Nobody sells this one.",
+      "price": 4690000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Under-Librarian It Grew, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_cs_rogue_scholar",
-        "form_name": "Fellow Aldric Penmore, Who Walled It",
+        "form_name": "The Under-Librarian It Grew",
         "sprite": "assets/creatures/cs_rogue_scholar.png",
         "worn_by": [
-          "Fellow Aldric Penmore, Who Walled It"
+          "Fellow Aldric Penmore, Who Walled It",
+          "The Under-Librarian It Grew"
         ]
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_cs_rogue_scholar",
-      "needs_art": false,
-      "found_only": true,
-      "secret": true
+      "needs_art": false
     },
     {
       "id": "form_cs_root_crawler",
@@ -9269,6 +9274,7 @@
           "Large Lie",
           "Ruin Shade",
           "The First Thing Anybody Wanted",
+          "The Guest in the Ninth Chair",
           "The Smudge",
           "Whetted Shade"
         ]
@@ -9700,7 +9706,8 @@
         "form_name": "Glowcap Walker",
         "sprite": "assets/creatures/cs_sporecap_walker.png",
         "worn_by": [
-          "Glowcap Walker"
+          "Glowcap Walker",
+          "Spore-Grown Page"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -11621,6 +11628,7 @@
         "form_name": "Under-Porter",
         "sprite": "assets/creatures/cv_steward.png",
         "worn_by": [
+          "Alderman Pell, Who Barred the Door",
           "Silver-Fingered Steward",
           "Under-Porter"
         ]
@@ -13096,16 +13104,17 @@
     },
     {
       "id": "form_dg_hollow_archivist",
-      "name": "Charm of The Hollow Archivist",
+      "name": "Charm of the Neighbor From Four Doors Down",
       "kind": "form",
-      "price": 7310000,
-      "rarity": "epic",
-      "blurb": "Walk the map as The Hollow Archivist, which most people only ever see at the end of a dungeon.",
+      "price": 3440000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Neighbor From Four Doors Down.",
       "effect": {
         "form_id": "form_dg_hollow_archivist",
-        "form_name": "The Hollow Archivist",
+        "form_name": "Neighbor From Four Doors Down",
         "sprite": "assets/creatures/dg_hollow_archivist.png",
         "worn_by": [
+          "Neighbor From Four Doors Down",
           "The Hollow Archivist"
         ]
       },
@@ -15420,7 +15429,8 @@
         "sprite": "assets/creatures/dw_leaking_ogre.png",
         "worn_by": [
           "Exclusion Ogre",
-          "Gorlash the Glutton"
+          "Gorlash the Glutton",
+          "The Volunteer in Bed Forty"
         ]
       },
       "icon_id": "col_charm_giant",
@@ -16724,7 +16734,8 @@
         "form_name": "The Choir of Elders",
         "sprite": "assets/creatures/fb_choir_of_elders.png",
         "worn_by": [
-          "The Choir of Elders"
+          "The Choir of Elders",
+          "The Four Hundred"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -19220,6 +19231,7 @@
           "Fever Ghoul",
           "Fleshflayer Ghoul",
           "The Ashwretch Brood",
+          "Volunteer, Bed Eleven",
           "Withering Ghoul"
         ]
       },
@@ -19745,7 +19757,8 @@
         "sprite": "assets/creatures/gz_open_door.png",
         "worn_by": [
           "The Open Door",
-          "The Side That Nobody Sees"
+          "The Side That Nobody Sees",
+          "What Knocked From the Other Side"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -21831,6 +21844,7 @@
         "worn_by": [
           "Ancestral Smith",
           "Kharad Frozen at His Post",
+          "Last Breath of a King",
           "Restless Herdwalker",
           "The Seedbed Warden"
         ]
@@ -21872,6 +21886,7 @@
         "form_name": "Vault-Thane Brask",
         "sprite": "assets/creatures/kh_champion.png",
         "worn_by": [
+          "Ingrith, Who Held the Row",
           "Vault-Thane Brask"
         ]
       },
@@ -21954,6 +21969,7 @@
         "form_name": "Vault Sleeper",
         "sprite": "assets/creatures/kh_infantry.png",
         "worn_by": [
+          "Shield-Brother of the Row",
           "Vault Sleeper"
         ]
       },
@@ -22132,6 +22148,25 @@
       },
       "icon_id": "col_charm_humanoid",
       "art": "col_form_kh_waking_guardian",
+      "needs_art": false
+    },
+    {
+      "id": "form_kh_youngling",
+      "name": "Charm of the Kharad Youth in a Dead Man's Mail",
+      "kind": "form",
+      "price": 2940000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Kharad Youth in a Dead Man's Mail.",
+      "effect": {
+        "form_id": "form_kh_youngling",
+        "form_name": "Kharad Youth in a Dead Man's Mail",
+        "sprite": "assets/creatures/kh_youngling.png",
+        "worn_by": [
+          "Kharad Youth in a Dead Man's Mail"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kh_youngling",
       "needs_art": false
     },
     {
@@ -24547,16 +24582,17 @@
     },
     {
       "id": "form_md_boss_moondream",
-      "name": "Charm of The Wish With No Penny",
+      "name": "Charm of the Moonlight, Coming Down the Stair",
       "kind": "form",
-      "price": 1670000,
+      "price": 2560000,
       "rarity": "rare",
-      "blurb": "Walk the map as The Wish With No Penny, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as a Moonlight, Coming Down the Stair.",
       "effect": {
         "form_id": "form_md_boss_moondream",
-        "form_name": "The Wish With No Penny",
+        "form_name": "Moonlight, Coming Down the Stair",
         "sprite": "assets/creatures/md_boss_moondream.png",
         "worn_by": [
+          "Moonlight, Coming Down the Stair",
           "The Dream With Nobody In It",
           "The Moon's Dream of Itself",
           "The Wish With No Penny"
@@ -24598,6 +24634,7 @@
         "sprite": "assets/creatures/md_boss_nurse.png",
         "worn_by": [
           "Cage Attendant",
+          "Mistress Aluneth, Dinner for Nine",
           "The Night Nurse"
         ]
       },
@@ -24930,6 +24967,7 @@
         "form_name": "Tank Drip",
         "sprite": "assets/creatures/md_moonwater.png",
         "worn_by": [
+          "Cold Off the Bottom Step",
           "Living Moonwater",
           "Pocket of Cold Water",
           "Tank Drip",
@@ -25034,6 +25072,7 @@
         "form_name": "Sleepwalking Wakened",
         "sprite": "assets/creatures/md_sleepwalker_b.png",
         "worn_by": [
+          "Borrowed Face",
           "Sleepwalker, Long Lost",
           "Sleepwalking Wakened"
         ]
@@ -25952,6 +25991,7 @@
           "Naga Myrmidon",
           "Naga Warrior",
           "Saltspine Warrior",
+          "Stair-Bound Myrmidon",
           "Ves'thalla the Shrinekeeper",
           "Weir-Builder"
         ]
@@ -27277,6 +27317,25 @@
       "needs_art": false
     },
     {
+      "id": "form_pl_forsaken_apothecary",
+      "name": "Charm of the Sister With the Tray",
+      "kind": "form",
+      "price": 2490000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Sister With the Tray.",
+      "effect": {
+        "form_id": "form_pl_forsaken_apothecary",
+        "form_name": "Sister With the Tray",
+        "sprite": "assets/creatures/pl_forsaken_apothecary.png",
+        "worn_by": [
+          "Sister With the Tray"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_pl_forsaken_apothecary",
+      "needs_art": false
+    },
+    {
       "id": "form_pl_frenzied_ghoul",
       "name": "Charm of the Frenzied Ghoul",
       "kind": "form",
@@ -27432,6 +27491,7 @@
         "form_name": "Plague Hound",
         "sprite": "assets/creatures/pl_plaguehound.png",
         "worn_by": [
+          "Hound From the Kennel",
           "Plague Hound"
         ]
       },
@@ -27599,7 +27659,8 @@
           "Searing Blade Ward-Priest",
           "Seer Sshara",
           "Sister Mollis",
-          "Sleepwalking Druid"
+          "Sleepwalking Druid",
+          "The Clerk of the Thirteenth Seat"
         ]
       },
       "icon_id": "col_charm_drowned",
@@ -29205,6 +29266,7 @@
         "worn_by": [
           "Boom That Came Back",
           "Hollow Echo",
+          "Hum From Behind the Door",
           "The Echo, Which Won't Stop",
           "The Other You",
           "What Kept the Names",
@@ -29868,7 +29930,8 @@
         "worn_by": [
           "Hollowmother",
           "The Last Dog He Had",
-          "The Thirteenth Guest"
+          "The Thirteenth Guest",
+          "What the Circle Asked For"
         ]
       },
       "icon_id": "col_charm_bird",
@@ -30192,6 +30255,7 @@
         "form_name": "The Rime King",
         "sprite": "assets/creatures/rl_rime_king.png",
         "worn_by": [
+          "King Halvard, Who Stopped the Song",
           "The Cold Front",
           "The First Winter",
           "The Rime King"
@@ -32534,6 +32598,7 @@
           "Lady Ermina Vael",
           "Lady Much Better",
           "Miss Ondine Fell, the Late Desk",
+          "Somebody It Remembered",
           "The Lady Who Wore the Same Red",
           "The Lady With the Lamp",
           "The Weeping Committee"
@@ -32617,6 +32682,7 @@
           "Aunt Lavinia, Who Only Writes for Money",
           "Lady Illucia Barov",
           "Madam Speaker, Who Has the Floor",
+          "Matron Vail, on Her Rounds",
           "The Best Dancer"
         ]
       },
@@ -34876,6 +34942,7 @@
         "form_name": "The Throat",
         "sprite": "assets/creatures/si_boss_throat.png",
         "worn_by": [
+          "The Digger That Got There",
           "The Throat"
         ]
       },
@@ -34937,6 +35004,7 @@
           "Hive Digger",
           "Post Digger",
           "Row-Keeper Ixith",
+          "Sapper of the Last Turn",
           "Throat Digger"
         ]
       },
@@ -35004,6 +35072,7 @@
         "form_name": "Post Scuttler",
         "sprite": "assets/creatures/si_scuttler.png",
         "worn_by": [
+          "Brush-Footed Scourer",
           "Floorboard Scuttler",
           "Hive Nursemaid",
           "Hive Scuttler",
@@ -39973,6 +40042,7 @@
         "form_name": "Tide-Wrecker Crab",
         "sprite": "assets/creatures/tide_lurker_2.png",
         "worn_by": [
+          "Barnacle Pilgrim",
           "Blindwater Lurker",
           "Lightless Lurker",
           "Shell-Grown Lurker",
@@ -41936,16 +42006,17 @@
     },
     {
       "id": "form_um_tolling_bell",
-      "name": "Charm of The Tolling Bell",
+      "name": "Charm of the Bell That Won't Leave Off",
       "kind": "form",
-      "price": 6670000,
-      "rarity": "epic",
-      "blurb": "Walk the map as The Tolling Bell, which most people only ever see at the end of a dungeon.",
+      "price": 3260000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Bell That Won't Leave Off.",
       "effect": {
         "form_id": "form_um_tolling_bell",
-        "form_name": "The Tolling Bell",
+        "form_name": "Bell That Won't Leave Off",
         "sprite": "assets/creatures/um_tolling_bell.png",
         "worn_by": [
+          "Bell That Won't Leave Off",
           "The Bell She Lost",
           "The Bell Under the Harbor",
           "The Clapper",
@@ -43621,6 +43692,7 @@
         "form_name": "Feral Worgen",
         "sprite": "assets/creatures/worgen_2.png",
         "worn_by": [
+          "Circle Member, Second Seat",
           "Feral Worgen",
           "Feral Worgen Stalker",
           "Shadowfang Darksoul",
@@ -44578,6 +44650,7 @@
           "Gorge the Corpsegrinder",
           "Hollowhorn",
           "Lordaeron Remnant",
+          "Miller's Boy, Still Holding On",
           "Mindless Undead",
           "Murk the Bloated",
           "Plague Zombie",
@@ -44612,6 +44685,7 @@
           "Marris Farmhand",
           "Mourning Spirit",
           "Old Barnacle-Beard",
+          "Orderly Who Doesn't Blink",
           "Plague Picker",
           "Risen Husk",
           "Skeletal Groundskeeper",

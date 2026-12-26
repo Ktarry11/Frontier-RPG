@@ -113,6 +113,7 @@ DUNGEONS = [
     "The Bloodsail Raider: The Flooded Hold", "Mazthoril: The Buried Court", "Darkwhisper Gorge: The Far Side", "Scarlet Graveyard: The Fever Pit",
     "Jintha'Alor: Above the Last Step", "The Stair Under the Stair: The White Roost", "The Dipping House: The Chapel of Stubs", "The Last Lamp: The Lower Store",
     "The Hall of Sorting: The Struck Gallery", "The Royal Hive: The Nursery", "The Founders' Deep: The Eighth Tomb", "Tin Tamat: The Caravanserai",
+    "Sunken Grotto of the Deep: The Low-Tide Stair", "The Hanging Deep: The Granary of Veyl", "The Lamplit House: The Empty Chair", "The Broodspiral: The Bottom of the Dig", "Shadowpine Altar: The Asking Room", "Plague Depths: The Volunteers' Ward", "Vorgrun Hall: The Kings' Row", "The Deep Bloom: The Room It Got Right",
     # the Unwound Hours' five, heroic only (tools/build_caverns_deeps.py, 24 Dec 2026)
     "The Hour That Stuck: Half Past", "The Hour That Stuck: One Minute To", "The Hour That Stuck", "The Makers' Yard",
     "The Festival House", "The Ninth Generation", "The Old Drag: The First Camp", "The Old Drag",
