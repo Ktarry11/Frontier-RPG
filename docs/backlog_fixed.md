@@ -16,6 +16,7 @@ Secrets stay counts and names only here too.
 | Kyle: "double check the UI and QoL things too" | Every menu opened on a level 1 character and looked at. Picking a target's on the battlefield (it was a black page). Quests, saves, the Esc menu and the barber are navy and gold. Enemy names have a plate behind them. The party screen said rows change damage, which they don't. Shorthand's written out. The spellbook has a key, V |
 | Shoot and Wand on the bar of a class that can hold neither | Only a class that can use one starts with it (`combat/abilities._can_ever_use`) |
 | Kyle: "Ensure frame rates. In major cities, each town" | `tools/frame_test.py --towns`: 102 cities and towns, 6.7 ms a frame, and the slowest is 13.8 ms where 16.7 is 60 a second |
+| Kyle: "How sensitive does our game need to be to play co-op? 100% identical versions?" | A friend on another update can still join, and both sides are told in chat which build each has. A zip from GitHub now knows its own build number (`BUILD.txt`, `.gitattributes`), so it shows on the title screen |
 | Does a new character carry anything over? | `tools/qa_new_character.py`: no. `tools/sim_newcomer.py`: alone at level 1, every class wins at least five fights in six |
 
 ## 26 Dec 2026 (193 more prestige quests, two more monkeys, and bosses that had been walled up)
