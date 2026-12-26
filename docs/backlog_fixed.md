@@ -52,6 +52,13 @@ Secrets stay counts and names only here too.
 |---|---|---|
 | The first eight of the gag maps: a cup, a ship's wheel, a crown, a keyhole, a spade, a hat, a jack-in-the-box and a swan | Redrawn and rewritten as a burial vault, a flooded hold, a frozen court, the far side of a seal, a plague pit, a sealed study, a workshop and a garden gone wild (`docs/place_standard.md`) | qa_mythic |
 
+## 25 Dec 2026 (the ninth eight mythics)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Eight more dungeons had no mythic wing | A stair that only shows at low tide, a granary, an empty chair, the bottom of a dig, an asking room, a volunteers' ward, a row of kings and a room that came out right (`tools/handbuilt_mythic_wings_9.py`) | qa_mythic |
+| The last rooms of new wings were a floor and a boss (Kyle: "So a balance between real place, some iconic looks, and gorgeousness and memorable") | Every new wing has a landmark behind its last boss and a ring of things round it, and the rule's written down (`docs/place_standard.md`, "Real, iconic, gorgeous") | none |
+
 ## 25 Dec 2026 (the eighth eight mythics, and no more gag maps)
 
 | What was wrong | What fixed it | Guard |

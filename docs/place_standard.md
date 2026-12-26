@@ -12,7 +12,19 @@ Kyle, 25 Dec 2026: "Avoid gag maps. This is still a serious rpg", and "Subtle no
 - A map is somewhere: a summit, a chapel, a store, a tomb, an inn. It's never drawn as the outline of an object (a kettle, a sock, a hat, a kite), and nobody's asked to walk about on a giant one.
 - The name says what the place is. The joke, if there's one at all, belongs to a person or to an item that you find there, and there's no more than one of them to a map.
 - A boss has a reason to be there that would hold up if you told it to somebody with a straight face.
-- The mythic wings up to the seventh batch were drawn as objects. They're being redrawn as places, eight at a time (`docs/backlog_nov17_onwards.md`).
+- The mythic wings up to the seventh batch were drawn as objects. They were all redrawn as places on 25 Dec 2026.
+
+### Real, iconic, gorgeous
+Kyle, 25 Dec 2026: "So a balance between real place, some iconic looks, and gorgeousness and memorable."
+- **Real:** somebody built it, lived in it, worked in it or was locked in it, and you can see what they were doing when they stopped.
+- **Strange is good.** Kyle, the same evening: "Don't lose too much creativity." Real doesn't mean ordinary. A wave that's been standing on a beach since the clock
+  stopped, a pasture a mile underground, a harbor book carved up the inside of a spire: they're wild, and there's a reason for each of them. What goes is the wink.
+- **Iconic:** there's one thing in it that you'd spot from across the room, standing by itself, bigger than anything near it (h 9 to 16), and it's what the
+  place is about: a throne, a gate, a tree, a bell. It goes right behind the last boss, about four tiles up from where it stands.
+- **Gorgeous:** the last room has three or four kinds of thing round the landmark in a loose ring, its own ground and its own light, so that you'd stop at
+  the door and look. The first boss's room gets a smaller version. A plain floor with a boss on it isn't finished.
+- The camera shows about 28 tiles by 20. If the landmark and the boss can't both be in the picture, they're too far apart.
+- No two dungeons in one batch have the same skeleton, and rooms aren't all ovals.
 
 ### What every one of them has
 1. **One thing you'd tell a friend about.** It's a sentence, it's written down before the map's drawn, and it's about somebody having done

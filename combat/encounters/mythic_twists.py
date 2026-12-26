@@ -503,6 +503,55 @@ TWISTS = {
     "Eight O'Clock": _soak("The Eighth One", first=5),
     "The Mayor of Tin Tamat": _reflect("Shakes You by the Hand", first=5),
     "The Understudy": _steal("Does It Better Than You", first=5),
+    # ---------------------------------------------------------------- Sunken Grotto of the Deep
+    "Old Ironshell": _wall("Pulls Everything In", first=6),
+    "Captain Silas Blackwake": _steal("Pressed Into the Crew", first=5),
+    "Ves'thalla the Shrinekeeper": _doom("Promised to the Tide", school="frost", dispel="magic", first=4),
+    # ---------------------------------------------------------------- The Hanging Deep
+    "Foreman Corvin Ash": _steal("Written Into the Ledger", first=5),
+    "Old Galewing": _row("Comes Down Out of the Bell Tower", first=5),
+    "The Anchor-Warden": _doom("Marked as Loose Material", school="arcane", dispel="magic", first=3),
+    "Brood-Mother Skarn": _spread("Hatches Under the Skin", school="nature", dispel="disease", first=3),
+    "The Underjaw": _vuln("Has the Shoulder Out"),
+    # ---------------------------------------------------------------- The Lamplit House
+    "Housekeeper Ysille": _vuln("Beats You Like a Rug"),
+    "Star-Reader Velanor": _slow("Loses Count of the Hours", dispel="magic", school="arcane", first=4),
+    "The Evening Choir": _doom("Written on the Last Page", school="shadow", dispel="curse", first=4),
+    "The Held Breath": _remove("Drawn Down the Well", school="physical", first=6),
+    "Watch-Captain Theladris": _reflect("Nobody Means Nobody", first=6),
+    # ---------------------------------------------------------------- The Broodspiral
+    "Carapace Warden": _reflect("Turns the Hard Side", first=6),
+    "The Broodkeeper": _slow("Resin Round the Feet", dispel="magic", school="nature", first=4),
+    "Larval Broodguard": _soak("Rolls Over in the Ring"),
+    "Broodspiral Queen": _remove("Sealed Into a Cell", school="physical", first=6),
+    "Mother Amberwing": _spread("Dust Off Four Wings", school="nature", dispel="poison", first=4),
+    "Gnash the Hollow-Maw": _blow("Comes Up Through the Floor"),
+    "Chitterlord Skrix": _doom("Marked for the Swarm", school="nature", dispel="poison", first=4),
+    "The Deep Mandible": _vuln("Finds the Soft Joint"),
+    # ---------------------------------------------------------------- Shadowpine Altar
+    "Bonewarden Aldric": _absorb("Puts On Another Rib Cage", school="shadow", first=6),
+    "Curse Keeper Tael": _hold("Fed to the Stone", school="arcane", first=5),
+    "Alpha Fenris": _doom("The First Bite", school="shadow", dispel="curse", first=4),
+    # ---------------------------------------------------------------- Plague Depths
+    "Plagueweaver Vex": _stack("Taught It a New Trick", school="nature", dispel="disease", first=4),
+    "The Infected Noble": _reflect("One Does Not Touch the Coat", first=6),
+    "Plague Keeper Voss": _doom("Entered Under 'Deceased'", school="shadow", dispel="disease", first=4),
+    "Vile Plague Abomination": _soak("Bursts a Seam", school="nature"),
+    "Dark Sorcerer Zul'keth": _steal("Relieved of Your Post", first=6),
+    "The First Trial": _slow("Been Awake for Years", dispel="disease", school="nature", first=5),
+    # ---------------------------------------------------------------- Vorgrun Hall: The Upper Hall
+    "Hallwarden Bjarnok": _reflect("Turns You at the Gate", first=6),
+    "The Tomb-Choir": _stack("Out of Tune", school="frost", dispel="magic", first=4),
+    "Keeper Saldrun": _vuln("Hammered Thin"),
+    "Queen Asvra the Frostcrowned": _steal("Banished From Court", first=6),
+    "The Coldhearth": _absorb("Banks Itself Up", school="frost", first=6),
+    # ---------------------------------------------------------------- The Deep Bloom
+    "The Index": _doom("Filed Under 'Former Readers'", school="arcane", dispel="magic", first=4),
+    "The Second Copy": _reflect("Does It Again, Slightly Off", first=6),
+    "The Scriptor": _hold("Written Into the Margin", school="arcane", first=5),
+    "Errata": _spread("Misprints", school="nature", dispel="disease", first=4),
+    "The Deep Bloom": _soak("The Whole Building Breathes", school="nature"),
+    "The Appendix": _slow("See Also", dispel="magic", school="arcane", first=5),
 }
 
 
