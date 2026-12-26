@@ -152,6 +152,15 @@
     "The Bloop": "hh_hush_of_the_hadal_deep",
     "The Calf, All Grown Up": "hh_hat_washed_up",
     "The Last Bit of Snow": "hh_first_one_she_ever_saw",
+    "The Third Troll": "hh_sunrise_you_outran",
+    "The Sill That Gave Way": "hh_sixteen_in_a_row",
+    "The Old Bull of Lerai": "hh_eyelashes_nobody_expects",
+    "The Iron That Fell": "hh_eighty_thousand_years_in_a_field",
+    "The Vorompatra": "hh_first_crack_in_the_shell",
+    "The Mark Thirty Feet Up": "hh_mark_kept_for_a_grandson",
+    "The Lake, Coming Back": "hh_boat_tied_in_a_field",
+    "The Wall at the End": "hh_porters_turn_at_the_top",
+    "The Dry Half of the Year": "hh_rain_on_the_first_of_january",
     "Eleven Hundred Noons": "hh_shade_you_brought_with_you",
     "The Night It Burned": "hh_last_one_out",
     "The Last Deep Pool": "hh_willow_that_leaned_in",
@@ -10606,6 +10615,260 @@
       "attack_speed": 0.0,
       "block_value": 0,
       "heroic_only": "The Last Bit of Snow",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_sunrise_you_outran": {
+      "name": "Sunrise You Outran",
+      "slot": "back",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 19,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "attack_power": 48
+      },
+      "armor_value": 124,
+      "required_level": 60,
+      "sell_price": 23192,
+      "flavor_text": "It's pink on the inside, and it's a quarter of an hour long.",
+      "identity": "strength",
+      "icon_id": "gear_epic_hh_sunrise_you_outran",
+      "heroic_only": "The Third Troll",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_sixteen_in_a_row": {
+      "name": "Sixteen in a Row",
+      "slot": "waist",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 14,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "healing_power": 64
+      },
+      "armor_value": 140,
+      "required_level": 60,
+      "sell_price": 23192,
+      "flavor_text": "It's sixteen blue stones, and each one's a shade darker than the one above it.",
+      "identity": "healer",
+      "icon_id": "gear_epic_hh_sixteen_in_a_row",
+      "heroic_only": "The Sill That Gave Way",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_eyelashes_nobody_expects": {
+      "name": "Great Grey Shoulder",
+      "slot": "shoulder",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 47,
+        "strength": 19
+      },
+      "secondary_stats": {
+        "defense_rating": 38
+      },
+      "armor_value": 824,
+      "required_level": 60,
+      "sell_price": 33733,
+      "flavor_text": "There's a scar on it, and somebody's washed it out with a steady hand.",
+      "identity": "tank",
+      "icon_id": "gear_epic_hh_great_grey_shoulder",
+      "heroic_only": "The Old Bull of Lerai",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_eighty_thousand_years_in_a_field": {
+      "name": "Eighty Thousand Years in a Field",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 78,
+        "stamina": 64
+      },
+      "secondary_stats": {
+        "attack_power": 85
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 52708,
+      "flavor_text": "The plow just stopped.",
+      "identity": "strength",
+      "icon_id": "gear_epic_hh_eighty_thousand_years_in_a_field",
+      "weapon_damage_min": 281,
+      "weapon_damage_max": 381,
+      "attack_speed": 3.4,
+      "block_value": 0,
+      "heroic_only": "The Iron That Fell",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_first_crack_in_the_shell": {
+      "name": "First Crack in the Shell",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "spell_power": 58,
+        "spell_hit_rating": 23
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "There's a beak in it, and it's very small, and it's already cross.",
+      "identity": "precise_caster",
+      "icon_id": "gear_epic_hh_first_crack_in_the_shell",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "heroic_only": "The Vorompatra",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_mark_kept_for_a_grandson": {
+      "name": "Mark Kept for a Grandson",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "dagger",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 34
+      },
+      "secondary_stats": {
+        "frost_spell_power": 93
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 41305,
+      "flavor_text": "She cut it high up, because he'll be tall.",
+      "identity": "frost",
+      "icon_id": "gear_epic_hh_mark_kept_for_a_grandson",
+      "weapon_damage_min": 220,
+      "weapon_damage_max": 298,
+      "attack_speed": 1.6,
+      "block_value": 0,
+      "heroic_only": "The Mark Thirty Feet Up",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_boat_tied_in_a_field": {
+      "name": "Boat Tied in a Field",
+      "slot": "off_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 38,
+        "strength": 16
+      },
+      "secondary_stats": {
+        "defense_rating": 31
+      },
+      "armor_value": 1262,
+      "required_level": 60,
+      "sell_price": 33733,
+      "flavor_text": "Strangers laugh at it in August.",
+      "identity": "tank",
+      "icon_id": "gear_epic_hh_boat_tied_in_a_field",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 147,
+      "heroic_only": "The Lake, Coming Back",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_porters_turn_at_the_top": {
+      "name": "First Up the White Wall",
+      "slot": "hands",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 19,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "attack_power": 51,
+        "hit_rating": 10
+      },
+      "armor_value": 281,
+      "required_level": 60,
+      "sell_price": 27408,
+      "flavor_text": "There's lime worked into the seams, and there's a name inside the cuff that isn't in any of the books.",
+      "identity": "skirmisher",
+      "icon_id": "gear_epic_hh_first_up_the_white_wall",
+      "heroic_only": "The Wall at the End",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_rain_on_the_first_of_january": {
+      "name": "Rain on the First of January",
+      "slot": "two_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 43,
+        "intellect": 34
+      },
+      "secondary_stats": {
+        "healing_power": 188
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 52708,
+      "flavor_text": "Everybody comes out of the houses to stand in it.",
+      "identity": "healer",
+      "icon_id": "gear_epic_hh_rain_on_the_first_of_january",
+      "weapon_damage_min": 114,
+      "weapon_damage_max": 155,
+      "attack_speed": 3.3,
+      "block_value": 0,
+      "heroic_only": "The Dry Half of the Year",
       "hidden_heroic": true,
       "bound": true,
       "never_on_shelf": true

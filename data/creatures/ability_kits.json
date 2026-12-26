@@ -241380,6 +241380,2138 @@
           "attack_power": 88
         }
       }
+    ],
+    "hidden_pavement_goat": [
+      {
+        "name": "Butts",
+        "kind": "damage",
+        "amount": 115,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Down Off the Ledge",
+        "kind": "damage",
+        "amount": 173,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Plants Its Feet",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 50
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_loose_clint": [
+      {
+        "name": "Rocks Underfoot",
+        "kind": "damage",
+        "amount": 115,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Tips Over on You",
+        "kind": "damage",
+        "amount": 173,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Limestone",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 65
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_hooded_crow_of_the_burren": [
+      {
+        "name": "Goes for the Eyes",
+        "kind": "damage",
+        "amount": 109,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Picks at It",
+        "kind": "dot",
+        "amount": 46,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Mobs You",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -12
+        }
+      }
+    ],
+    "hidden_winter_water": [
+      {
+        "name": "Comes Up Through the Grass",
+        "kind": "damage",
+        "amount": 134,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Cold to the Bone",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "strength": -14,
+          "agility": -14
+        }
+      },
+      {
+        "name": "Fills the Hollow",
+        "kind": "damage",
+        "amount": 201,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost"
+      }
+    ],
+    "hidden_the_glas_gaibhnenn": [
+      {
+        "name": "Horns",
+        "kind": "damage",
+        "amount": 287,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Runs You Down",
+        "kind": "damage",
+        "amount": 517,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Seven Sons' Watch",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 80,
+          "magic_resistance": 50
+        },
+        "self_only": true
+      },
+      {
+        "name": "Bellow",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "attack_power": -30,
+          "strength": -16
+        }
+      },
+      {
+        "name": "Hooves in the Rock",
+        "kind": "damage",
+        "amount": 373,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_the_lake_coming_back": [
+      {
+        "name": "Up From the Swallow Hole",
+        "kind": "damage",
+        "amount": 287,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Forty Fields Under",
+        "kind": "damage",
+        "amount": 517,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "In Over Your Boots",
+        "kind": "dot",
+        "amount": 144,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 4
+      },
+      {
+        "name": "The Pull of It",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -18,
+          "strength": -18
+        }
+      },
+      {
+        "name": "Rises Another Foot",
+        "kind": "damage",
+        "amount": 373,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost"
+      }
+    ],
+    "hidden_roof_swiftlet": [
+      {
+        "name": "Wing",
+        "kind": "damage",
+        "amount": 190,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Clicks in the Dark",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -14,
+          "spirit": -14
+        }
+      },
+      {
+        "name": "All of the Colony",
+        "kind": "damage",
+        "amount": 299,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_cave_centipede": [
+      {
+        "name": "Bites",
+        "kind": "damage",
+        "amount": 200,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Venom in the Wrist",
+        "kind": "dot",
+        "amount": 90,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3
+      },
+      {
+        "name": "Drops Off the Wall",
+        "kind": "damage",
+        "amount": 299,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_macaque_from_the_doline": [
+      {
+        "name": "Scratches",
+        "kind": "damage",
+        "amount": 200,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Has Your Pack Open",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "strength": -14
+        }
+      },
+      {
+        "name": "Throws a Rock",
+        "kind": "damage",
+        "amount": 279,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_pale_river_eel": [
+      {
+        "name": "Bites",
+        "kind": "damage",
+        "amount": 203,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Shock",
+        "kind": "damage",
+        "amount": 305,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Slick With It",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -16
+        }
+      }
+    ],
+    "hidden_rockfall_thats_settling": [
+      {
+        "name": "Slides",
+        "kind": "damage",
+        "amount": 203,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Another Piece Comes Down",
+        "kind": "damage",
+        "amount": 325,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Finds Its Level",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 70
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_the_cloud_in_the_cave": [
+      {
+        "name": "Rolls Down the Passage",
+        "kind": "damage",
+        "amount": 387,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Breaks Against the Roof",
+        "kind": "damage",
+        "amount": 697,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "You Can't See Your Feet",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -20,
+          "intellect": -20
+        }
+      },
+      {
+        "name": "Wet Through",
+        "kind": "dot",
+        "amount": 194,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 4
+      },
+      {
+        "name": "The Mountain Breathes Out",
+        "kind": "damage",
+        "amount": 503,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      }
+    ],
+    "hidden_the_wall_at_the_end": [
+      {
+        "name": "Flowstone",
+        "kind": "damage",
+        "amount": 387,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Three Hundred Feet of It",
+        "kind": "damage",
+        "amount": 735,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Another Skin of Lime",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 95,
+          "magic_resistance": 60
+        },
+        "self_only": true
+      },
+      {
+        "name": "Mud to the Waist",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -22
+        }
+      },
+      {
+        "name": "Leans Out Over You",
+        "kind": "damage",
+        "amount": 503,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_trapjaw_of_the_lagoon": [
+      {
+        "name": "Bites",
+        "kind": "damage",
+        "amount": 199,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Out of the Shallows",
+        "kind": "damage",
+        "amount": 303,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Holds On and Rolls",
+        "kind": "dot",
+        "amount": 76,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "hidden_slider_from_the_mud": [
+      {
+        "name": "Snaps",
+        "kind": "damage",
+        "amount": 189,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Pulls Its Head In",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 70
+        },
+        "self_only": true
+      },
+      {
+        "name": "Walks Over You",
+        "kind": "damage",
+        "amount": 265,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_caracara_on_the_ridge": [
+      {
+        "name": "Talons",
+        "kind": "damage",
+        "amount": 180,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Kicks Sand Up",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -14,
+          "intellect": -10
+        }
+      },
+      {
+        "name": "Down the Lee Side",
+        "kind": "damage",
+        "amount": 284,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_walking_dune": [
+      {
+        "name": "Leans on You",
+        "kind": "damage",
+        "amount": 198,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "The Crest Lets Go",
+        "kind": "damage",
+        "amount": 316,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Half a Mile of Sand",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 65
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_dry_wind": [
+      {
+        "name": "Grit",
+        "kind": "damage",
+        "amount": 198,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Takes the Water Out of You",
+        "kind": "dot",
+        "amount": 89,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3
+      },
+      {
+        "name": "Squinting",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -14
+        }
+      }
+    ],
+    "hidden_the_bull_with_the_star": [
+      {
+        "name": "Horns",
+        "kind": "damage",
+        "amount": 386,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Out of the Foam at a Run",
+        "kind": "damage",
+        "amount": 732,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Friday, and a Full Moon",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "attack_power": 34,
+          "armor": 60
+        },
+        "self_only": true
+      },
+      {
+        "name": "It Looks at You",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "strength": -20,
+          "agility": -20
+        }
+      },
+      {
+        "name": "Turns, and Comes Again",
+        "kind": "damage",
+        "amount": 501,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_the_dry_half_of_the_year": [
+      {
+        "name": "Straight Down",
+        "kind": "damage",
+        "amount": 386,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "The Whole Lagoon Gone",
+        "kind": "damage",
+        "amount": 694,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Cracked Mud",
+        "kind": "dot",
+        "amount": 193,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 4
+      },
+      {
+        "name": "Your Mouth's Full of Sand",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -20,
+          "spirit": -20
+        }
+      },
+      {
+        "name": "July to December",
+        "kind": "damage",
+        "amount": 501,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire"
+      }
+    ],
+    "hidden_ewe_off_the_hill": [
+      {
+        "name": "Butts You",
+        "kind": "damage",
+        "amount": 45,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Runs at the Dog, and It's You",
+        "kind": "damage",
+        "amount": 64,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Thick Wool",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 25
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_skua": [
+      {
+        "name": "Dives on Your Head",
+        "kind": "damage",
+        "amount": 43,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Won't Leave Off",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -7
+        }
+      },
+      {
+        "name": "Takes the Top of Your Ear",
+        "kind": "damage",
+        "amount": 64,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_broken_column": [
+      {
+        "name": "Falls on You",
+        "kind": "damage",
+        "amount": 48,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Six-Sided",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 35
+        },
+        "self_only": true
+      },
+      {
+        "name": "Another One Goes",
+        "kind": "damage",
+        "amount": 72,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_white_water": [
+      {
+        "name": "Up the Beach",
+        "kind": "damage",
+        "amount": 48,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "In Your Boots",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -8
+        }
+      },
+      {
+        "name": "Backwash",
+        "kind": "damage",
+        "amount": 67,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost"
+      }
+    ],
+    "hidden_the_third_troll": [
+      {
+        "name": "Half a Fist",
+        "kind": "damage",
+        "amount": 113,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Brings the Mast Down",
+        "kind": "damage",
+        "amount": 192,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Stone to the Shoulder",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 55,
+          "magic_resistance": 30
+        },
+        "self_only": true
+      },
+      {
+        "name": "Bellows at the Sun",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "attack_power": -14,
+          "agility": -9
+        }
+      },
+      {
+        "name": "Drags Its Leg",
+        "kind": "damage",
+        "amount": 136,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_the_wave_nobody_counted": [
+      {
+        "name": "Further Up Than the Last One",
+        "kind": "damage",
+        "amount": 113,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "All the Way to the Cliff",
+        "kind": "damage",
+        "amount": 192,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Takes Your Feet",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -10,
+          "strength": -10
+        }
+      },
+      {
+        "name": "Black Sand in It",
+        "kind": "dot",
+        "amount": 45,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 4
+      },
+      {
+        "name": "Goes Back Out With You",
+        "kind": "damage",
+        "amount": 136,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost"
+      }
+    ],
+    "hidden_bear_in_the_beeches": [
+      {
+        "name": "Paw",
+        "kind": "damage",
+        "amount": 53,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Up on Its Hind Legs",
+        "kind": "damage",
+        "amount": 80,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Fat for the Winter",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 35
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_wolf_off_the_ridge": [
+      {
+        "name": "Bite",
+        "kind": "damage",
+        "amount": 53,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Doesn't Let Go",
+        "kind": "dot",
+        "amount": 19,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "From the Other Side",
+        "kind": "damage",
+        "amount": 74,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_lakebottom_crayfish": [
+      {
+        "name": "Pinches",
+        "kind": "damage",
+        "amount": 53,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Lime on Its Back",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 45
+        },
+        "self_only": true
+      },
+      {
+        "name": "Has You by the Boot",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -10
+        }
+      }
+    ],
+    "hidden_spill": [
+      {
+        "name": "Over the Sill",
+        "kind": "damage",
+        "amount": 58,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Finds the Gap",
+        "kind": "damage",
+        "amount": 86,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Wet Moss",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -11
+        }
+      }
+    ],
+    "hidden_the_sill_that_gave_way": [
+      {
+        "name": "Lime and Moss",
+        "kind": "damage",
+        "amount": 149,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "The Whole Lake Behind It",
+        "kind": "damage",
+        "amount": 267,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Grows Back",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 70,
+          "magic_resistance": 40
+        },
+        "self_only": true
+      },
+      {
+        "name": "Knee-Deep and Rising",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -14
+        }
+      },
+      {
+        "name": "A Tree Comes With It",
+        "kind": "damage",
+        "amount": 178,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_leaffall": [
+      {
+        "name": "Down the Valley",
+        "kind": "damage",
+        "amount": 149,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Every Leaf at Once",
+        "kind": "damage",
+        "amount": 253,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "You Can't See the Boards",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -14,
+          "intellect": -14
+        }
+      },
+      {
+        "name": "Cold Off the Tops",
+        "kind": "dot",
+        "amount": 67,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 4
+      },
+      {
+        "name": "Turns at the Falls",
+        "kind": "damage",
+        "amount": 178,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature"
+      }
+    ],
+    "hidden_clan_hyena": [
+      {
+        "name": "Bites",
+        "kind": "damage",
+        "amount": 58,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Goes for the Belly",
+        "kind": "dot",
+        "amount": 20,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Whoops for the Others",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "attack_power": 9
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_floor_buffalo": [
+      {
+        "name": "Horns",
+        "kind": "damage",
+        "amount": 58,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Puts Its Head Down",
+        "kind": "damage",
+        "amount": 86,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Boss of Horn",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 45
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_marabou": [
+      {
+        "name": "Stabs",
+        "kind": "damage",
+        "amount": 55,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Waits for You to Slow Down",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "strength": -10
+        }
+      },
+      {
+        "name": "Straight Through",
+        "kind": "damage",
+        "amount": 86,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_soda_wind": [
+      {
+        "name": "Stings",
+        "kind": "damage",
+        "amount": 62,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "In Your Eyes",
+        "kind": "dot",
+        "amount": 22,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3
+      },
+      {
+        "name": "White Dust",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -11,
+          "intellect": -9
+        }
+      }
+    ],
+    "hidden_the_matriarch_of_the_munge": [
+      {
+        "name": "Cracks Bone",
+        "kind": "damage",
+        "amount": 165,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "All of Her Daughters",
+        "kind": "damage",
+        "amount": 280,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "First to Eat",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "attack_power": 16,
+          "armor": 30
+        },
+        "self_only": true
+      },
+      {
+        "name": "Laughs, and You Don't",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "strength": -15,
+          "agility": -15
+        }
+      },
+      {
+        "name": "Eighty Teeth's Worth",
+        "kind": "dot",
+        "amount": 74,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 4
+      }
+    ],
+    "hidden_the_old_bull_of_lerai": [
+      {
+        "name": "Horn",
+        "kind": "damage",
+        "amount": 165,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "From Standing to Here",
+        "kind": "damage",
+        "amount": 314,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hide Like a Wagon Tire",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 80,
+          "magic_resistance": 40
+        },
+        "self_only": true
+      },
+      {
+        "name": "Tramples Your Feet",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -16
+        }
+      },
+      {
+        "name": "Swings Round on You",
+        "kind": "damage",
+        "amount": 198,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_strandwolf": [
+      {
+        "name": "Bites",
+        "kind": "damage",
+        "amount": 87,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Has Hold of Your Arm",
+        "kind": "dot",
+        "amount": 35,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Circles in the Fog",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -13
+        }
+      }
+    ],
+    "hidden_blackbacked_jackal": [
+      {
+        "name": "Snaps",
+        "kind": "damage",
+        "amount": 83,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "In and Out",
+        "kind": "damage",
+        "amount": 130,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Never Stands Still",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "agility": 12
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_hand_off_the_eduard": [
+      {
+        "name": "Boathook",
+        "kind": "damage",
+        "amount": 106,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Sand Runs Out of Him",
+        "kind": "damage",
+        "amount": 159,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Asks You for Water",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "spirit": -14,
+          "intellect": -12
+        }
+      }
+    ],
+    "hidden_fog_off_the_benguela": [
+      {
+        "name": "Cold and Wet",
+        "kind": "damage",
+        "amount": 106,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "You've Lost the Sea",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -13,
+          "intellect": -12
+        }
+      },
+      {
+        "name": "Salt on Everything",
+        "kind": "dot",
+        "amount": 42,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3
+      }
+    ],
+    "hidden_the_master_of_the_eduard": [
+      {
+        "name": "Rings the Bell",
+        "kind": "damage",
+        "amount": 238,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Four Hundred Yards of Sand",
+        "kind": "damage",
+        "amount": 428,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Nobody's Coming",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "strength": -18,
+          "spirit": -18
+        }
+      },
+      {
+        "name": "Fog in the Lungs",
+        "kind": "dot",
+        "amount": 119,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 4
+      },
+      {
+        "name": "Fires a Rocket",
+        "kind": "damage",
+        "amount": 309,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire"
+      }
+    ],
+    "hidden_the_iron_that_fell": [
+      {
+        "name": "Sixty Tons",
+        "kind": "damage",
+        "amount": 238,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Comes Down Again",
+        "kind": "damage",
+        "amount": 452,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Hasn't Got a Scratch on It",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 90,
+          "magic_resistance": 50
+        },
+        "self_only": true
+      },
+      {
+        "name": "Pulls at Your Buckles",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -18
+        }
+      },
+      {
+        "name": "Still Hot in the Middle",
+        "kind": "damage",
+        "amount": 309,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire"
+      }
+    ],
+    "hidden_sifaka_on_the_points": [
+      {
+        "name": "Kicks Off You",
+        "kind": "damage",
+        "amount": 109,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Throws Fruit",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -14
+        }
+      },
+      {
+        "name": "Jumps Thirty Feet",
+        "kind": "damage",
+        "amount": 173,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_leaftailed_gecko": [
+      {
+        "name": "Bites",
+        "kind": "damage",
+        "amount": 115,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Was the Tree All Along",
+        "kind": "damage",
+        "amount": 184,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Red Mouth",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "spirit": -12,
+          "strength": -12
+        }
+      }
+    ],
+    "hidden_blade_that_snapped": [
+      {
+        "name": "Edge",
+        "kind": "damage",
+        "amount": 115,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Cuts Through the Boot",
+        "kind": "dot",
+        "amount": 52,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Limestone Teeth",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 60
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_crocodile_in_the_cave_river": [
+      {
+        "name": "Clamps",
+        "kind": "damage",
+        "amount": 134,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Rolls",
+        "kind": "damage",
+        "amount": 214,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Two Eyes in the Dark",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -15
+        }
+      }
+    ],
+    "hidden_fossa": [
+      {
+        "name": "Claws",
+        "kind": "damage",
+        "amount": 141,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Head First Down the Trunk",
+        "kind": "damage",
+        "amount": 214,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "By the Scruff",
+        "kind": "dot",
+        "amount": 54,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "hidden_the_vorompatra": [
+      {
+        "name": "Kick",
+        "kind": "damage",
+        "amount": 287,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Ten Feet Tall",
+        "kind": "damage",
+        "amount": 545,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Sitting on an Egg",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "attack_power": 26,
+          "armor": 50
+        },
+        "self_only": true
+      },
+      {
+        "name": "Booms",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -20,
+          "strength": -20
+        }
+      },
+      {
+        "name": "Runs Straight Over You",
+        "kind": "damage",
+        "amount": 373,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_the_stone_you_walk_on_tiptoe": [
+      {
+        "name": "A Thousand Points",
+        "kind": "damage",
+        "amount": 287,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "The Whole Row of Them",
+        "kind": "damage",
+        "amount": 517,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Through the Sole",
+        "kind": "dot",
+        "amount": 158,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 4
+      },
+      {
+        "name": "Rings When It's Hit",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 85,
+          "magic_resistance": 55
+        },
+        "self_only": true
+      },
+      {
+        "name": "The Gap Closes",
+        "kind": "damage",
+        "amount": 373,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_black_caiman": [
+      {
+        "name": "Clamps On",
+        "kind": "damage",
+        "amount": 210,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Lies Quite Still",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 60
+        },
+        "self_only": true
+      },
+      {
+        "name": "The Whole of It at Once",
+        "kind": "damage",
+        "amount": 319,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_pirarucu": [
+      {
+        "name": "Slams",
+        "kind": "damage",
+        "amount": 200,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Armored Scales",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 75
+        },
+        "self_only": true
+      },
+      {
+        "name": "Comes Up for Air Under You",
+        "kind": "damage",
+        "amount": 319,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_hoatzin": [
+      {
+        "name": "Hisses and Flaps",
+        "kind": "damage",
+        "amount": 190,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Smells Like a Cowshed",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "spirit": -18,
+          "intellect": -14
+        }
+      },
+      {
+        "name": "Claws on Its Wings",
+        "kind": "damage",
+        "amount": 299,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_slack_water": [
+      {
+        "name": "Black and Still",
+        "kind": "damage",
+        "amount": 203,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Which Way's Up",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -18,
+          "intellect": -16
+        }
+      },
+      {
+        "name": "Under the Leaves",
+        "kind": "dot",
+        "amount": 91,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3
+      }
+    ],
+    "hidden_fig_with_its_arms_full": [
+      {
+        "name": "Lashes",
+        "kind": "damage",
+        "amount": 203,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "One Root at a Time",
+        "kind": "dot",
+        "amount": 91,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3
+      },
+      {
+        "name": "Arms Pinned",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "strength": -18
+        }
+      }
+    ],
+    "hidden_the_boiuna": [
+      {
+        "name": "Coils",
+        "kind": "damage",
+        "amount": 387,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Pulls the Boat Under",
+        "kind": "damage",
+        "amount": 735,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Two Lamps on the Water",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -22,
+          "spirit": -22
+        }
+      },
+      {
+        "name": "Tighter When You Breathe Out",
+        "kind": "dot",
+        "amount": 213,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 4
+      },
+      {
+        "name": "Tail Across the Channel",
+        "kind": "damage",
+        "amount": 503,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_the_mark_thirty_feet_up": [
+      {
+        "name": "Over the Landing",
+        "kind": "damage",
+        "amount": 387,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "The River and All Its Trees",
+        "kind": "damage",
+        "amount": 697,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Off Your Feet",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -22,
+          "strength": -22
+        }
+      },
+      {
+        "name": "Up to Your Chin",
+        "kind": "dot",
+        "amount": 213,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 4
+      },
+      {
+        "name": "Brings a House With It",
+        "kind": "damage",
+        "amount": 503,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      }
     ]
   }
 }

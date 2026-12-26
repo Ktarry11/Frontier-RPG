@@ -1270,11 +1270,10 @@
       "flavor_text": "Strung with something that isn't gut.",
       "weapon_type": "bow",
       "primary_stats": {
-        "agility": 3
+        "agility": 6
       },
       "secondary_stats": {
-        "attack_power": 6,
-        "crit_chance_physical": 5
+        "attack_power": 9
       },
       "weapon_damage_min": 41,
       "weapon_damage_max": 56,
@@ -10166,11 +10165,10 @@
       "required_level": 22,
       "flavor_text": "They don't make a sound on the stairs.",
       "primary_stats": {
-        "agility": 7
+        "agility": 8
       },
       "secondary_stats": {
-        "hit_rating": 5,
-        "crit_chance_physical": 5
+        "attack_power": 14
       },
       "armor_type": "leather",
       "armor_value": 72
@@ -10385,10 +10383,13 @@
       "flavor_text": "It goes up, and it goes down.",
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 14
+        "stamina": 11
       },
       "armor_value": 316,
-      "block_value": 36
+      "block_value": 36,
+      "secondary_stats": {
+        "dodge_rating": 6
+      }
     },
     {
       "name": "Millstone on a Stick",
@@ -10935,6 +10936,1476 @@
       },
       "armor_type": "mail",
       "armor_value": 115
+    }
+  ],
+  "The Glas Gaibhnenn": [
+    {
+      "name": "Sieve That Never Filled",
+      "slot": "off_hand",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 28,
+      "flavor_text": "They told her that she'd fill any vessel she was milked into, and then a woman brought this one.",
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 16
+      },
+      "armor_value": 357,
+      "block_value": 41
+    },
+    {
+      "name": "Grey Cow's Halter",
+      "slot": "neck",
+      "item_level": 35,
+      "rarity": "epic",
+      "required_level": 28,
+      "flavor_text": "It's plaited out of rushes, and it hasn't worn anywhere.",
+      "primary_stats": {
+        "strength": 11,
+        "stamina": 11
+      }
+    },
+    {
+      "name": "Drover's Winter Coat",
+      "slot": "chest",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 28,
+      "flavor_text": "The rest of Ireland brings the cattle down in the autumn. In Clare they walk them up the hill.",
+      "primary_stats": {
+        "agility": 10,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "attack_power": 17
+      },
+      "armor_type": "mail",
+      "armor_value": 183
+    },
+    {
+      "name": "Seven Sons' Treads",
+      "slot": "feet",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 28,
+      "flavor_text": "They wore out seven sets of iron shoes in walking after her, one son to each day.",
+      "primary_stats": {
+        "strength": 7,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "defense_rating": 8,
+        "parry_rating": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 190
+    },
+    {
+      "name": "Horn of the Glas",
+      "slot": "main_hand",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 28,
+      "flavor_text": "She shed it on the pavement, and there's still a hollow there that's the shape of it.",
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 12,
+        "agility": 12
+      },
+      "weapon_damage_min": 64,
+      "weapon_damage_max": 87,
+      "attack_speed": 1.7
+    }
+  ],
+  "The Lake, Coming Back": [
+    {
+      "name": "Gentian-Blue Mantle",
+      "slot": "shoulder",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 28,
+      "flavor_text": "The flower's that same blue, and it's no bigger than your fingernail.",
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {
+        "healing_power": 19
+      },
+      "armor_type": "cloth",
+      "armor_value": 48
+    },
+    {
+      "name": "Boat Rope, Tied High",
+      "slot": "waist",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 28,
+      "flavor_text": "The knot's eleven feet up the post, and in January that's just about right.",
+      "primary_stats": {
+        "agility": 10,
+        "stamina": 10
+      },
+      "armor_type": "leather",
+      "armor_value": 79
+    },
+    {
+      "name": "Swallow-Hole Stave",
+      "slot": "two_hand",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 28,
+      "flavor_text": "If you put your ear against the end of it, you can hear the water going away.",
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 26
+      },
+      "secondary_stats": {
+        "spell_power": 32,
+        "crit_chance_spell": 8
+      },
+      "weapon_damage_min": 35,
+      "weapon_damage_max": 48,
+      "attack_speed": 3.2
+    },
+    {
+      "name": "Ring of the Black Tidemark",
+      "slot": "ring",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 28,
+      "flavor_text": "There's a moss that only grows as high as the lake does.",
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      }
+    },
+    {
+      "name": "Turlough-Fisher's Gauntlets",
+      "slot": "hands",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 28,
+      "flavor_text": "You can fish the field in the winter, and you can mow it in the summer.",
+      "primary_stats": {
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "defense_rating": 7,
+        "dodge_rating": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 190
+    }
+  ],
+  "The Cloud in the Cave": [
+    {
+      "name": "Hood of the Second Weather",
+      "slot": "head",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 47,
+      "flavor_text": "It was a dry day outside, and it was raining in here.",
+      "primary_stats": {
+        "intellect": 11,
+        "spirit": 11
+      },
+      "secondary_stats": {
+        "healing_power": 29
+      },
+      "armor_type": "cloth",
+      "armor_value": 74
+    },
+    {
+      "name": "Swiftlet's-Nest Clasp",
+      "slot": "neck",
+      "item_level": 54,
+      "rarity": "epic",
+      "required_level": 47,
+      "flavor_text": "People climb a hundred feet of bamboo for one of these, and then they make soup out of it.",
+      "primary_stats": {
+        "stamina": 12,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "healing_power": 20
+      }
+    },
+    {
+      "name": "Cloud-Wet Leggings",
+      "slot": "legs",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 47,
+      "flavor_text": "They haven't been dry since the day that they were made.",
+      "primary_stats": {
+        "strength": 21,
+        "agility": 21
+      },
+      "armor_type": "leather",
+      "armor_value": 177
+    },
+    {
+      "name": "Shaft of Noon Light",
+      "slot": "main_hand",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 47,
+      "flavor_text": "The sun gets in for about an hour, and it moves across the floor like somebody looking for something.",
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "intellect": 15,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "spell_power": 16
+      },
+      "weapon_damage_min": 95,
+      "weapon_damage_max": 128,
+      "attack_speed": 2.4
+    },
+    {
+      "name": "Mistwalker's Shoulders",
+      "slot": "shoulder",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 47,
+      "flavor_text": "You hear the river well before you see it.",
+      "primary_stats": {
+        "agility": 13,
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "attack_power": 22
+      },
+      "armor_type": "mail",
+      "armor_value": 239
+    }
+  ],
+  "The Wall at the End": [
+    {
+      "name": "Flowstone Bulwark",
+      "slot": "off_hand",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 47,
+      "flavor_text": "It grew at about the thickness of a coin in every hundred years.",
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 24
+      },
+      "armor_value": 550,
+      "block_value": 64
+    },
+    {
+      "name": "Climber's Last Bolt",
+      "slot": "main_hand",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 47,
+      "flavor_text": "It's got a scrap of tape on it, with a date. Everything below it had been climbed, and nothing above it had.",
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 15,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "defense_rating": 10
+      },
+      "weapon_damage_min": 95,
+      "weapon_damage_max": 128,
+      "attack_speed": 2.6
+    },
+    {
+      "name": "Cave-Pearl Ring",
+      "slot": "ring",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 47,
+      "flavor_text": "Water dripped on a grain of sand for a very long time, and it kept on turning over.",
+      "primary_stats": {
+        "intellect": 13,
+        "spirit": 13
+      }
+    },
+    {
+      "name": "Breastplate of the Hand of Dog",
+      "slot": "chest",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 47,
+      "flavor_text": "It's named after a rock down there that somebody thought looked like a paw, and it does.",
+      "primary_stats": {
+        "strength": 21,
+        "stamina": 21
+      },
+      "armor_type": "plate",
+      "armor_value": 425
+    },
+    {
+      "name": "Head-Torch Wrappings",
+      "slot": "wrist",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 47,
+      "flavor_text": "There was a spare set of batteries sewn into the lining, and somebody had needed them.",
+      "primary_stats": {
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "spell_power": 22,
+        "crit_chance_spell": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 61
+    }
+  ],
+  "The Bull With the Star": [
+    {
+      "name": "Star From Its Forehead",
+      "slot": "ring",
+      "item_level": 51,
+      "rarity": "epic",
+      "required_level": 44,
+      "flavor_text": "It came off in your hand, and the sand shook, and then it seemed to think better of it.",
+      "primary_stats": {
+        "strength": 13,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      }
+    },
+    {
+      "name": "Black-Hide Jerkin",
+      "slot": "chest",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 44,
+      "flavor_text": "There's sea salt all through the hair.",
+      "primary_stats": {
+        "strength": 20,
+        "agility": 20
+      },
+      "armor_type": "leather",
+      "armor_value": 167
+    },
+    {
+      "name": "Horns of the Enchanted Isle",
+      "slot": "head",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 44,
+      "flavor_text": "On the right sort of night you can see a palace in the dunes behind him.",
+      "primary_stats": {
+        "strength": 17,
+        "stamina": 17
+      },
+      "armor_type": "plate",
+      "armor_value": 339
+    },
+    {
+      "name": "Moonlit Girdle",
+      "slot": "waist",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 44,
+      "flavor_text": "It's only silver for the three nights.",
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {
+        "healing_power": 21,
+        "crit_chance_spell": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 57
+    },
+    {
+      "name": "King Sebastian's Longsword",
+      "slot": "two_hand",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 44,
+      "flavor_text": "He rode into a battle in Morocco four hundred years ago, and nobody found him, and plenty of people have kept looking.",
+      "weapon_type": "sword_2h",
+      "primary_stats": {
+        "strength": 39,
+        "stamina": 39
+      },
+      "weapon_damage_min": 121,
+      "weapon_damage_max": 164,
+      "attack_speed": 3.4
+    }
+  ],
+  "The Dry Half of the Year": [
+    {
+      "name": "Cracked-Mud Visage",
+      "slot": "head",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 44,
+      "flavor_text": "The fish go down into it before it sets, and they wait.",
+      "primary_stats": {
+        "intellect": 15,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "spell_power": 15
+      },
+      "armor_type": "cloth",
+      "armor_value": 70
+    },
+    {
+      "name": "Sun-Split Paddle",
+      "slot": "two_hand",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 44,
+      "flavor_text": "It's no good for a boat until February.",
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 36,
+        "intellect": 36
+      },
+      "secondary_stats": {
+        "attack_power": 20
+      },
+      "weapon_damage_min": 121,
+      "weapon_damage_max": 164,
+      "attack_speed": 3.3
+    },
+    {
+      "name": "Dune-Line Greaves",
+      "slot": "legs",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 44,
+      "flavor_text": "The wind's combed them all the one way.",
+      "primary_stats": {
+        "agility": 14,
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "attack_power": 24
+      },
+      "armor_type": "mail",
+      "armor_value": 267
+    },
+    {
+      "name": "Cashew-Wood Rod",
+      "slot": "ranged",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 44,
+      "flavor_text": "The tree was buried to its top branches, and it had flowers on them.",
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "spell_power": 19,
+        "crit_chance_spell": 5
+      },
+      "weapon_damage_min": 76,
+      "weapon_damage_max": 103,
+      "attack_speed": 1.9
+    },
+    {
+      "name": "Last of the Lagoon",
+      "slot": "neck",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 44,
+      "flavor_text": "There's about a spoonful left, and it's still that blue.",
+      "primary_stats": {
+        "intellect": 12,
+        "spirit": 12
+      }
+    }
+  ],
+  "The Third Troll": [
+    {
+      "name": "Spar of the Three-Master",
+      "slot": "two_hand",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 11,
+      "flavor_text": "They nearly had her up the beach. They only wanted another quarter of an hour.",
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 14,
+        "stamina": 14
+      },
+      "weapon_damage_min": 51,
+      "weapon_damage_max": 69,
+      "attack_speed": 3.6
+    },
+    {
+      "name": "Troll-Knuckle Ring",
+      "slot": "ring",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 11,
+      "flavor_text": "It's stone on the one side, and on the other side it isn't.",
+      "primary_stats": {
+        "strength": 4,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "defense_rating": 2
+      }
+    },
+    {
+      "name": "Sun-Struck Pauldrons",
+      "slot": "shoulder",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 11,
+      "flavor_text": "He put his arm up to keep the light off his face.",
+      "primary_stats": {
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "defense_rating": 4,
+        "dodge_rating": 3
+      },
+      "armor_type": "mail",
+      "armor_value": 79
+    },
+    {
+      "name": "Basalt-Column Greaves",
+      "slot": "legs",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 11,
+      "flavor_text": "They're six-sided, and you can't get the pair the wrong way round.",
+      "primary_stats": {
+        "strength": 7,
+        "stamina": 7
+      },
+      "armor_type": "mail",
+      "armor_value": 94
+    },
+    {
+      "name": "Rope for a Whole Ship",
+      "slot": "waist",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 11,
+      "flavor_text": "It'd go around you eleven times.",
+      "primary_stats": {
+        "agility": 5,
+        "stamina": 5
+      },
+      "armor_type": "leather",
+      "armor_value": 40
+    }
+  ],
+  "The Wave Nobody Counted": [
+    {
+      "name": "Black-Sand Slippers",
+      "slot": "feet",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 11,
+      "flavor_text": "You'll be shaking it out for years.",
+      "primary_stats": {
+        "intellect": 3,
+        "spirit": 3
+      },
+      "secondary_stats": {
+        "healing_power": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 20
+    },
+    {
+      "name": "Surf-Watcher's Hood",
+      "slot": "head",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 11,
+      "flavor_text": "You don't turn your back on it. Everybody who lives here says that.",
+      "primary_stats": {
+        "intellect": 6,
+        "spirit": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 24
+    },
+    {
+      "name": "Shard of the Skerry",
+      "slot": "main_hand",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 11,
+      "flavor_text": "It's as black as a tooth, and it's a good deal sharper.",
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 6,
+        "agility": 7
+      },
+      "weapon_damage_min": 37,
+      "weapon_damage_max": 51,
+      "attack_speed": 1.7
+    },
+    {
+      "name": "Seventh-Wave Cloak",
+      "slot": "back",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 11,
+      "flavor_text": "They say it's the seventh that you've got to look out for. It's whichever one you weren't looking at.",
+      "primary_stats": {
+        "agility": 3,
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "attack_power": 5
+      }
+    },
+    {
+      "name": "Eiderdown Wraps",
+      "slot": "wrist",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 11,
+      "flavor_text": "She lines the nest with it, and you wait until she's finished before you take any.",
+      "primary_stats": {
+        "stamina": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "healing_power": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 20
+    }
+  ],
+  "The Sill That Gave Way": [
+    {
+      "name": "Travertine Wall",
+      "slot": "off_hand",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 16,
+      "flavor_text": "It's a leaf, and then it's a leaf with lime on it, and then it's a dam. It takes about a year to a finger's width.",
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 8
+      },
+      "armor_value": 234,
+      "block_value": 27,
+      "secondary_stats": {
+        "dodge_rating": 5
+      }
+    },
+    {
+      "name": "Moss-Grown Hauberk",
+      "slot": "chest",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 16,
+      "flavor_text": "It's still growing.",
+      "primary_stats": {
+        "agility": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 5
+      },
+      "armor_type": "mail",
+      "armor_value": 120
+    },
+    {
+      "name": "Board-Walker's Boots",
+      "slot": "feet",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 16,
+      "flavor_text": "The boards don't have a rail. You get to like it.",
+      "primary_stats": {
+        "agility": 6,
+        "stamina": 6
+      },
+      "armor_type": "leather",
+      "armor_value": 52
+    },
+    {
+      "name": "Trout-Blue Pendant",
+      "slot": "neck",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 16,
+      "flavor_text": "They hang in the water by the hundred, and they all point the same way.",
+      "primary_stats": {
+        "intellect": 1,
+        "spirit": 1
+      },
+      "secondary_stats": {
+        "healing_power": 13
+      }
+    },
+    {
+      "name": "Driftwood Knocker",
+      "slot": "main_hand",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 16,
+      "flavor_text": "It had been in the lake for four thousand years, and it still smelled of tree.",
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 6,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "defense_rating": 4
+      },
+      "weapon_damage_min": 45,
+      "weapon_damage_max": 61,
+      "attack_speed": 2.6
+    }
+  ],
+  "Leaf-Fall": [
+    {
+      "name": "Beechmast Robe",
+      "slot": "chest",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 16,
+      "flavor_text": "There's a fortnight when the whole valley's that color, and then there's a windy night.",
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "spell_power": 14,
+        "crit_chance_spell": 4
+      },
+      "armor_type": "cloth",
+      "armor_value": 37
+    },
+    {
+      "name": "Gold-Leaf Circlet",
+      "slot": "head",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 16,
+      "flavor_text": "It's only leaves, and it's never dropped one.",
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 31
+    },
+    {
+      "name": "Ridge-Wind Handwraps",
+      "slot": "hands",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 16,
+      "flavor_text": "You can lean on it, up there.",
+      "primary_stats": {
+        "strength": 6,
+        "agility": 6
+      },
+      "armor_type": "leather",
+      "armor_value": 52
+    },
+    {
+      "name": "Beech Rod of the Black Queen",
+      "slot": "two_hand",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 16,
+      "flavor_text": "The valley was dying of thirst, and she came down from the mountain, and it rained until there were lakes.",
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 16,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "spell_power": 12
+      },
+      "weapon_damage_min": 25,
+      "weapon_damage_max": 34,
+      "attack_speed": 3.2
+    },
+    {
+      "name": "November Band",
+      "slot": "ring",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 16,
+      "flavor_text": "That's when you get it to yourself.",
+      "primary_stats": {
+        "agility": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "attack_power": 7
+      }
+    }
+  ],
+  "The Matriarch of the Munge": [
+    {
+      "name": "Hyena-Queen's Collar",
+      "slot": "neck",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 18,
+      "flavor_text": "It's the daughters who inherit. The sons have to go and find somewhere else to be.",
+      "primary_stats": {
+        "strength": 6,
+        "agility": 6
+      }
+    },
+    {
+      "name": "Bone-Cracker",
+      "slot": "main_hand",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 18,
+      "flavor_text": "They'll eat the hooves, and they'll eat the horns if they're let.",
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "strength": 9,
+        "stamina": 9
+      },
+      "weapon_damage_min": 48,
+      "weapon_damage_max": 66,
+      "attack_speed": 1.8
+    },
+    {
+      "name": "Spotted-Hide Leggings",
+      "slot": "legs",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 18,
+      "flavor_text": "It's harder to see in long grass than you'd think.",
+      "primary_stats": {
+        "agility": 10,
+        "stamina": 10
+      },
+      "armor_type": "leather",
+      "armor_value": 82
+    },
+    {
+      "name": "Night-Whoop Hood",
+      "slot": "head",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 18,
+      "flavor_text": "It goes up at the end, like a question.",
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "spell_power": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 34
+    },
+    {
+      "name": "Termite-Clay Cuffs",
+      "slot": "wrist",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 18,
+      "flavor_text": "They're baked as hard as a pot.",
+      "primary_stats": {
+        "agility": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "attack_power": 8
+      },
+      "armor_type": "mail",
+      "armor_value": 90
+    }
+  ],
+  "The Old Bull of Lerai": [
+    {
+      "name": "Black-Horn Cudgel",
+      "slot": "main_hand",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 18,
+      "flavor_text": "He'd broken it himself, on a tree. That's the only way that anybody ought to have one.",
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 8,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "defense_rating": 4
+      },
+      "weapon_damage_min": 48,
+      "weapon_damage_max": 66,
+      "attack_speed": 2.6
+    },
+    {
+      "name": "Fever-Tree Bow",
+      "slot": "ranged",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 18,
+      "flavor_text": "The bark's yellow, and it comes off on your hand like chalk.",
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 3
+      },
+      "secondary_stats": {
+        "attack_power": 6,
+        "crit_chance_physical": 5
+      },
+      "weapon_damage_min": 41,
+      "weapon_damage_max": 56,
+      "attack_speed": 2.8
+    },
+    {
+      "name": "Wallow-Mud Breastplate",
+      "slot": "chest",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 18,
+      "flavor_text": "It keeps the flies off.",
+      "primary_stats": {
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 7,
+        "dodge_rating": 5
+      },
+      "armor_type": "mail",
+      "armor_value": 131
+    },
+    {
+      "name": "Oxpecker's Perch",
+      "slot": "shoulder",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 18,
+      "flavor_text": "There were always two on him, and they'd shout if they saw you first.",
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 13
+      },
+      "armor_type": "cloth",
+      "armor_value": 34
+    },
+    {
+      "name": "Lerai Signet",
+      "slot": "ring",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 18,
+      "flavor_text": "The forest's got the same name as the trees do, in Maa.",
+      "primary_stats": {
+        "strength": 6,
+        "stamina": 6
+      }
+    }
+  ],
+  "The Master of the Eduard": [
+    {
+      "name": "Bell of the Eduard",
+      "slot": "off_hand",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 25,
+      "flavor_text": "They rang it for nine days. You can hear it a long way in fog, but there was nobody to hear it.",
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 10,
+        "spirit": 10
+      }
+    },
+    {
+      "name": "Ship-Master's Greatcoat",
+      "slot": "chest",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 25,
+      "flavor_text": "It's too warm for the desert, and it isn't warm enough for the beach.",
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {
+        "healing_power": 22,
+        "haste": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 52
+    },
+    {
+      "name": "Sand-Scoured Cutlass",
+      "slot": "main_hand",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 25,
+      "flavor_text": "It's been polished by the wind every day for a hundred years.",
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 11,
+        "agility": 11
+      },
+      "weapon_damage_min": 60,
+      "weapon_damage_max": 81,
+      "attack_speed": 2.4
+    },
+    {
+      "name": "Oilskin of the Middle Watch",
+      "slot": "back",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 25,
+      "flavor_text": "He'd felt her touch at ten past four, and he'd thought that it was a whale.",
+      "primary_stats": {
+        "agility": 8,
+        "stamina": 8
+      }
+    },
+    {
+      "name": "Last Rocket",
+      "slot": "ranged",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 25,
+      "flavor_text": "He kept one back. They always keep one back.",
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "spell_power": 12,
+        "crit_chance_spell": 3
+      },
+      "weapon_damage_min": 51,
+      "weapon_damage_max": 69,
+      "attack_speed": 1.9
+    }
+  ],
+  "The Iron That Fell": [
+    {
+      "name": "Star-Iron Breastplate",
+      "slot": "chest",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 25,
+      "flavor_text": "A farmer found it with his plow. It was eighty thousand years after it landed, and nobody had moved it since.",
+      "primary_stats": {
+        "strength": 8,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "defense_rating": 10,
+        "dodge_rating": 6
+      },
+      "armor_type": "mail",
+      "armor_value": 168
+    },
+    {
+      "name": "Sky-Metal Gauntlets",
+      "slot": "hands",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 25,
+      "flavor_text": "There isn't any crater. It must have come in very low and very flat, like a stone off a pond.",
+      "primary_stats": {
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "defense_rating": 6,
+        "dodge_rating": 4
+      },
+      "armor_type": "mail",
+      "armor_value": 116
+    },
+    {
+      "name": "Meteorite Splitter",
+      "slot": "two_hand",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 25,
+      "flavor_text": "People have tried to cut a piece off to take home. You can see where they gave up.",
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 25,
+        "stamina": 25
+      },
+      "weapon_damage_min": 81,
+      "weapon_damage_max": 109,
+      "attack_speed": 3.6
+    },
+    {
+      "name": "Nickel-Bright Band",
+      "slot": "ring",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 25,
+      "flavor_text": "It's older than the ground is.",
+      "primary_stats": {
+        "agility": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "attack_power": 14
+      }
+    },
+    {
+      "name": "Roaring-Dune Treads",
+      "slot": "feet",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 25,
+      "flavor_text": "When you slide down the steep side the whole hill hums, and you can feel it in your teeth.",
+      "primary_stats": {
+        "agility": 7
+      },
+      "secondary_stats": {
+        "hit_rating": 5,
+        "crit_chance_physical": 5
+      },
+      "armor_type": "leather",
+      "armor_value": 72
+    }
+  ],
+  "The Vorompatra": [
+    {
+      "name": "Shell of the Greatest Egg",
+      "slot": "off_hand",
+      "item_level": 38,
+      "rarity": "epic",
+      "required_level": 28,
+      "flavor_text": "People used to carry water in them. One would hold enough for a family for three days.",
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 21
+      },
+      "armor_value": 501,
+      "block_value": 58
+    },
+    {
+      "name": "Giant's-Quill Mantle",
+      "slot": "shoulder",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 28,
+      "flavor_text": "They aren't for flying. She was half a ton.",
+      "primary_stats": {
+        "intellect": 13,
+        "spirit": 13
+      },
+      "armor_type": "cloth",
+      "armor_value": 52
+    },
+    {
+      "name": "Elephant-Bird Spur",
+      "slot": "main_hand",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 28,
+      "flavor_text": "It's as long as your hand, and she had six of them.",
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 9
+      },
+      "secondary_stats": {
+        "hit_rating": 7,
+        "crit_chance_physical": 7
+      },
+      "weapon_damage_min": 69,
+      "weapon_damage_max": 94,
+      "attack_speed": 1.7
+    },
+    {
+      "name": "Runner's Leggings",
+      "slot": "legs",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 28,
+      "flavor_text": "She was only seen off a few hundred years ago, and that's hardly any time.",
+      "primary_stats": {
+        "strength": 15,
+        "agility": 15
+      },
+      "armor_type": "leather",
+      "armor_value": 124
+    },
+    {
+      "name": "Nest-Straw Girdle",
+      "slot": "waist",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 28,
+      "flavor_text": "It's still warm on the one side.",
+      "primary_stats": {
+        "intellect": 6,
+        "spirit": 6
+      },
+      "secondary_stats": {
+        "healing_power": 17
+      },
+      "armor_type": "cloth",
+      "armor_value": 43
+    }
+  ],
+  "The Boiuna": [
+    {
+      "name": "Black-Snake Belt",
+      "slot": "waist",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 47,
+      "flavor_text": "It's cut from a skin that she'd finished with. It ran the length of the village.",
+      "primary_stats": {
+        "strength": 16,
+        "agility": 16
+      },
+      "armor_type": "leather",
+      "armor_value": 129
+    },
+    {
+      "name": "Eyes of the Boiuna",
+      "slot": "ring",
+      "item_level": 57,
+      "rarity": "epic",
+      "required_level": 47,
+      "flavor_text": "People have rowed toward them, and thought that it was a steamer with her lamps lit.",
+      "primary_stats": {
+        "intellect": 15,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "spell_power": 16
+      }
+    },
+    {
+      "name": "Scale-Backed Cuirass",
+      "slot": "chest",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 47,
+      "flavor_text": "Each one's as big as a dinner plate.",
+      "primary_stats": {
+        "agility": 16,
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "attack_power": 27
+      },
+      "armor_type": "mail",
+      "armor_value": 299
+    },
+    {
+      "name": "Channel-Cutter",
+      "slot": "two_hand",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 47,
+      "flavor_text": "They'll tell you that she made the river by crawling down it.",
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 43,
+        "stamina": 43
+      },
+      "weapon_damage_min": 134,
+      "weapon_damage_max": 182,
+      "attack_speed": 3.6
+    },
+    {
+      "name": "Coil-Marked Vambraces",
+      "slot": "wrist",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 47,
+      "flavor_text": "They fit very snugly.",
+      "primary_stats": {
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "defense_rating": 11,
+        "dodge_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 310
+    }
+  ],
+  "The Stone You Walk on Tiptoe": [
+    {
+      "name": "Tiptoe Boots",
+      "slot": "feet",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 28,
+      "flavor_text": "That's what the name means. It's the only way that you can walk on it.",
+      "primary_stats": {
+        "agility": 8
+      },
+      "secondary_stats": {
+        "hit_rating": 6,
+        "crit_chance_physical": 6
+      },
+      "armor_type": "leather",
+      "armor_value": 86
+    },
+    {
+      "name": "Karst-Blade Glaive",
+      "slot": "two_hand",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 28,
+      "flavor_text": "The rain did it. Rain did all of it.",
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 27,
+        "intellect": 27
+      },
+      "secondary_stats": {
+        "attack_power": 15
+      },
+      "weapon_damage_min": 94,
+      "weapon_damage_max": 127,
+      "attack_speed": 3.3
+    },
+    {
+      "name": "Ringing-Stone Helm",
+      "slot": "head",
+      "item_level": 38,
+      "rarity": "epic",
+      "required_level": 28,
+      "flavor_text": "If you knock on it, it gives you a note, and it's an A.",
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "armor_type": "mail",
+      "armor_value": 218
+    },
+    {
+      "name": "Point-Climber's Gloves",
+      "slot": "hands",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 28,
+      "flavor_text": "The fingertips have been replaced four times.",
+      "primary_stats": {
+        "agility": 10,
+        "stamina": 10
+      },
+      "armor_type": "leather",
+      "armor_value": 86
+    },
+    {
+      "name": "Blue-Hole Drop",
+      "slot": "neck",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 28,
+      "flavor_text": "It's a bead of water, and it's never got around to falling.",
+      "primary_stats": {
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "spell_power": 14,
+        "crit_chance_spell": 4
+      }
+    }
+  ],
+  "The Mark Thirty Feet Up": [
+    {
+      "name": "Floodwood Staff",
+      "slot": "two_hand",
+      "item_level": 57,
+      "rarity": "epic",
+      "required_level": 47,
+      "flavor_text": "It spent half of its life under water, and it flowered anyway.",
+      "weapon_type": "staff",
+      "primary_stats": {
+        "stamina": 43,
+        "intellect": 43
+      },
+      "secondary_stats": {
+        "healing_power": 53
+      },
+      "weapon_damage_min": 71,
+      "weapon_damage_max": 96,
+      "attack_speed": 3.2
+    },
+    {
+      "name": "High-Water Hood",
+      "slot": "head",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 47,
+      "flavor_text": "There's a line around it, and it's the same line that's on the trees.",
+      "primary_stats": {
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "spell_power": 29,
+        "crit_chance_spell": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 79
+    },
+    {
+      "name": "River-Dolphin's Tooth",
+      "slot": "neck",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 47,
+      "flavor_text": "It was given. You'd not want one that was taken.",
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {
+        "healing_power": 21,
+        "crit_chance_spell": 5
+      }
+    },
+    {
+      "name": "Rubber-Tapper's Boots",
+      "slot": "feet",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 47,
+      "flavor_text": "They were poured, and not sewn, and they don't let in a drop.",
+      "primary_stats": {
+        "agility": 12
+      },
+      "secondary_stats": {
+        "hit_rating": 9,
+        "crit_chance_physical": 9
+      },
+      "armor_type": "leather",
+      "armor_value": 129
+    },
+    {
+      "name": "Acai-Dyed Sleeves",
+      "slot": "wrist",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 47,
+      "flavor_text": "It doesn't come out. You might as well do the whole shirt.",
+      "primary_stats": {
+        "intellect": 16,
+        "spirit": 16
+      },
+      "armor_type": "cloth",
+      "armor_value": 64
     }
   ]
 }

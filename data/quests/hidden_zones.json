@@ -15845,6 +15845,2302 @@
         }
       ],
       "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_turlough_seed",
+      "title": "Forty Years of Squares",
+      "giver_npc_id": "hz_turlough_nora",
+      "zone": "the_turlough",
+      "level_min": 28,
+      "level_max": 30,
+      "elite": false,
+      "description": "I'm a botanist, or I was. I had a grant for three summers, and I stopped for forty. You mark out a square of this pavement with string, and you get down on your knees, and you count what's in it. There are flowers here from the Arctic, and there are flowers from Spain, and they're growing in the same crack. Nobody's ever fully explained it. We all came down together, the stone and the string and myself, and the first thing I did was count my squares, and they were all there. But I'd put my seed by, in papers, and the crows have had the lot. They've got a taste for the string as well. And the goats have found that the best grass is inside the squares, so I've lost six of those since Sunday.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "turlough_seed",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Pavement Goat",
+          "count": 5
+        }
+      ],
+      "reward_exp": 3058,
+      "reward_gold": 11704,
+      "accept_text": "The crows are up in the hazel, on the west side. They'll come at your face, so I'd wear a hat.",
+      "turn_in_text": "That's my writing. 'Square nineteen, the spring gentian, May.' I was thirty-one when I folded that.\n\nIf we'd lost these, then I'd have had to trust that they'd come up by themselves. I expect that they would. They've been doing it for ten thousand years, and nobody was counting.\n\nI'd still sooner have the seed.",
+      "unique_item_defs": [
+        {
+          "name": "String-Marker's Gloves",
+          "slot": "hands",
+          "item_level": 32,
+          "rarity": "rare",
+          "required_level": 28,
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "armor_type": "cloth",
+          "armor_value": 36,
+          "label": "Cloth Gloves (Int/Spi/Healing)"
+        },
+        {
+          "name": "Botanist's Hand Lens",
+          "slot": "neck",
+          "item_level": 32,
+          "rarity": "rare",
+          "required_level": 28,
+          "primary_stats": {
+            "intellect": 8,
+            "spirit": 8
+          },
+          "label": "Necklace (Int/Spi)"
+        },
+        {
+          "name": "Goat-Track Boots",
+          "slot": "feet",
+          "item_level": 32,
+          "rarity": "rare",
+          "required_level": 28,
+          "primary_stats": {
+            "agility": 9,
+            "stamina": 9
+          },
+          "armor_type": "leather",
+          "armor_value": 72,
+          "label": "Leather Boots (Agi/Sta)"
+        }
+      ],
+      "next_quest_id": "hz_turlough_cow"
+    },
+    {
+      "quest_id": "hz_turlough_cow",
+      "title": "The Seventh Son (Elite)",
+      "giver_npc_id": "hz_turlough_nora",
+      "zone": "the_turlough",
+      "level_min": 30,
+      "level_max": 32,
+      "elite": true,
+      "description": "There's a story in this parish about a grey cow. She belonged to a smith who lived up on the hill, and she'd fill any bucket that you put under her. He had seven sons, and it took one of them to mind her on each day of the week, because she'd walk so far. You'll see hollows in the rock, and people used to tell you that they were her footprints. I told them that it was rainwater. I've published on it. Well, she's up at the old tomb. She's as tall as my cottage, and she's walking in circles around it, and she's making hollows. There's nobody left to mind her, and she's got very wild. She's shaken the pavement loose, and some of it's following her about. I can't have her in the squares. I'd ask one of the sons, but I believe that they're all dead.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Glas Gaibhnenn",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Loose Clint",
+          "count": 5
+        }
+      ],
+      "reward_exp": 5700,
+      "reward_gold": 22800,
+      "accept_text": "She turns to the left. It's a thing that you notice when you've watched her for a week.",
+      "turn_in_text": "She went down on the grass, and she had a drink, and then she lay down? She'll be tired. She's been walking since before there was a parish.\n\nI went and I measured one of the hollows. It isn't rainwater. I'll have to write to the journal, if there's still a journal.\n\nI've told her that I'll do the Sundays.",
+      "unique_item_defs": [
+        {
+          "name": "Smith's Seventh Hammer",
+          "slot": "main_hand",
+          "item_level": 34,
+          "rarity": "rare",
+          "required_level": 30,
+          "weapon_type": "mace_1h",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "defense_rating": 9,
+            "dodge_rating": 5
+          },
+          "weapon_damage_min": 63,
+          "weapon_damage_max": 85,
+          "attack_speed": 2.6,
+          "label": "Mace (Str/Sta)"
+        },
+        {
+          "name": "Tomb-Slab Pauldrons",
+          "slot": "shoulder",
+          "item_level": 34,
+          "rarity": "rare",
+          "required_level": 30,
+          "primary_stats": {
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "defense_rating": 8,
+            "dodge_rating": 6
+          },
+          "armor_type": "plate",
+          "armor_value": 226,
+          "label": "Plate Shoulders (Sta/Def)"
+        },
+        {
+          "name": "Cow-Minder's Cloak",
+          "slot": "back",
+          "item_level": 34,
+          "rarity": "rare",
+          "required_level": 30,
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "label": "Cloak (Agi/Int/AP)"
+        }
+      ],
+      "next_quest_id": "hz_turlough_lake"
+    },
+    {
+      "quest_id": "hz_turlough_lake",
+      "title": "Where the Lake Goes (Elite)",
+      "giver_npc_id": "hz_turlough_nora",
+      "zone": "the_turlough",
+      "level_min": 30,
+      "level_max": 32,
+      "elite": true,
+      "description": "You'll have seen a boat tied up in a field. That's a turlough. It means a dry lake. All the summer it's grass, and you could play hurling on it. Then there's a wet week in October, and the water comes up out of a hole in the middle, and by the morning you've got swans. In the spring it goes back down again, and it doesn't leave by any stream, because there isn't one. There's only the hole. It's been dry since we landed. I'd thought that the water had been left behind at home. But I was down there last night, and I could hear it underneath, and it's angry, and it isn't going to stop at the tidemark. It's been shut down there for years, and it'll come up all at once and it'll have my cottage. If you met it at the hole and took the temper out of it, I think that it'd rise as it ought to.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Lake, Coming Back",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Winter Water",
+          "count": 5
+        }
+      ],
+      "reward_exp": 5700,
+      "reward_gold": 22800,
+      "accept_text": "The grass goes dark first, and then it's round your ankles. Keep moving, and don't let it get behind you.",
+      "turn_in_text": "Come here to the door. Do you see that line of moss on the wall? It's black, and it's dead level. It grows as high as the lake comes in a good year, and no higher.\n\nIt's stopped right on it. That's to the inch.\n\nAnd would you look at that. There are two swans on it already. I'd love to know where they were waiting.",
+      "unique_item_defs": [
+        {
+          "name": "Oar for a Hayfield",
+          "slot": "two_hand",
+          "item_level": 34,
+          "rarity": "rare",
+          "required_level": 30,
+          "weapon_type": "staff",
+          "primary_stats": {
+            "strength": 26,
+            "agility": 26
+          },
+          "weapon_damage_min": 34,
+          "weapon_damage_max": 47,
+          "attack_speed": 3.2,
+          "label": "Staff (Str/Agi)"
+        },
+        {
+          "name": "Black-Moss Robe",
+          "slot": "chest",
+          "item_level": 34,
+          "rarity": "rare",
+          "required_level": 30,
+          "primary_stats": {
+            "intellect": 12,
+            "stamina": 12
+          },
+          "secondary_stats": {
+            "spell_power": 12
+          },
+          "armor_type": "cloth",
+          "armor_value": 55,
+          "label": "Cloth Chest (Int/SP/Crit)"
+        },
+        {
+          "name": "Swan-Down Bracers",
+          "slot": "wrist",
+          "item_level": 34,
+          "rarity": "rare",
+          "required_level": 30,
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_type": "mail",
+          "armor_value": 123,
+          "label": "Mail Bracers (Agi/Int/AP)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_garden_kit",
+      "title": "Everything We Carried",
+      "giver_npc_id": "hz_garden_khanh",
+      "zone": "the_garden_under_the_roof",
+      "level_min": 47,
+      "level_max": 49,
+      "elite": false,
+      "description": "I was a porter. There were thirty of us, and we carried for the people with the cameras. It's two days through the forest, and then you go down on a rope, and then you walk for as long as you like. You could put a street in here, with the buildings on it. The roof's come down in two places, and the sun gets in, and there's a forest on each heap. On the last night we'd camped on the sand, and there was a noise, and in the morning the way out went somewhere else. The others have gone up to your side. I stopped, because somebody's got to keep the rope. The monkeys used to stay in the trees, and now they come down and they take our things. I'd signed for all of it. There's centipedes in the sleeping bags, too, and I'm not a man who screams, but I did.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "garden_kit",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Cave Centipede",
+          "count": 5
+        }
+      ],
+      "reward_exp": 5134,
+      "reward_gold": 19646,
+      "accept_text": "Shake out your boots. I'll say that to you every morning, and one morning you'll be glad.",
+      "turn_in_text": "That's the stove. That's the lid of the pot, but it isn't the pot. That's Mr. Huy's spoon, he's had that since he was in the army.\n\nI'll write it all down in the book, and I'll put 'returned'. The company won't be asking. But I signed for it.\n\nSit down, there's coffee. We carried the coffee as well, and the monkeys didn't want it.",
+      "unique_item_defs": [
+        {
+          "name": "Porter's Head-Strap",
+          "slot": "head",
+          "item_level": 51,
+          "rarity": "rare",
+          "required_level": 47,
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 11
+          },
+          "armor_type": "plate",
+          "armor_value": 339,
+          "label": "Plate Helm (Str/Sta)",
+          "secondary_stats": {
+            "attack_power": 19,
+            "crit_chance_physical": 6
+          }
+        },
+        {
+          "name": "Rope-Keeper's Gloves",
+          "slot": "hands",
+          "item_level": 51,
+          "rarity": "rare",
+          "required_level": 47,
+          "primary_stats": {
+            "strength": 14,
+            "agility": 14
+          },
+          "armor_type": "leather",
+          "armor_value": 115,
+          "label": "Leather Gloves (Agi/Crit)"
+        },
+        {
+          "name": "Mr. Huy's Spoon",
+          "slot": "neck",
+          "item_level": 51,
+          "rarity": "rare",
+          "required_level": 47,
+          "primary_stats": {
+            "intellect": 7,
+            "spirit": 7
+          },
+          "secondary_stats": {
+            "healing_power": 20
+          },
+          "label": "Necklace (Int/Spi)"
+        }
+      ],
+      "next_quest_id": "hz_garden_river"
+    },
+    {
+      "quest_id": "hz_garden_river",
+      "title": "When the Water's Up",
+      "giver_npc_id": "hz_garden_khanh",
+      "zone": "the_garden_under_the_roof",
+      "level_min": 48,
+      "level_max": 50,
+      "elite": false,
+      "description": "There's two seasons in here. In the dry one you can wade it, and you hold on to the person in front. In the wet one it comes up ninety meters, and it fills the passage, and there's a lake where we're sitting. You can see the mud on the walls, up there, higher than a church. We always left in August. I can't tell you what month we're in. It's been rising by about a hand each day. I want to put a line across at the bend, so that somebody could get over in the dark if they had to. But there's eels in it that haven't got any eyes, and they'll give you a kick like a horse. And the rockfall by the entrance hasn't finished falling. You put a peg into it, and it gets up.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Pale River Eel",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Rockfall That's Settling",
+          "count": 4
+        }
+      ],
+      "reward_exp": 5244,
+      "reward_gold": 20064,
+      "accept_text": "They can't see you, but they can feel you put your foot in. So put it in slowly.",
+      "turn_in_text": "The line's across, and it's tight. I went over and I came back, and I had a full pot on my back, and I didn't spill it.\n\nMy wife used to ask me what it was like, and I'd say that it was dark, and that it was heavy. She'd say, 'Duc, they came from the other side of the world to look at it.' So one year I took her in.\n\nShe didn't say anything for an hour. Then she said that I ought to have told her.",
+      "unique_item_defs": [
+        {
+          "name": "Line Across the Bend",
+          "slot": "waist",
+          "item_level": 52,
+          "rarity": "rare",
+          "required_level": 48,
+          "primary_stats": {
+            "agility": 10,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_type": "mail",
+          "armor_value": 189,
+          "label": "Mail Belt (Agi/Int/AP)"
+        },
+        {
+          "name": "Eel-Proof Waders",
+          "slot": "legs",
+          "item_level": 52,
+          "rarity": "rare",
+          "required_level": 48,
+          "primary_stats": {
+            "stamina": 23
+          },
+          "secondary_stats": {
+            "defense_rating": 15,
+            "dodge_rating": 10
+          },
+          "armor_type": "plate",
+          "armor_value": 409,
+          "label": "Plate Legs (Sta/Def)"
+        },
+        {
+          "name": "Carbide Lamp",
+          "slot": "off_hand",
+          "item_level": 52,
+          "rarity": "rare",
+          "required_level": 48,
+          "weapon_type": "tome",
+          "primary_stats": {
+            "intellect": 14,
+            "stamina": 14
+          },
+          "secondary_stats": {
+            "spell_power": 14
+          },
+          "label": "Off-Hand (Int/SP/Crit)"
+        }
+      ],
+      "next_quest_id": "hz_garden_cloud"
+    },
+    {
+      "quest_id": "hz_garden_cloud",
+      "title": "Its Own Weather (Elite)",
+      "giver_npc_id": "hz_garden_khanh",
+      "zone": "the_garden_under_the_roof",
+      "level_min": 49,
+      "level_max": 51,
+      "elite": true,
+      "description": "The cave's so big that it makes its own clouds. The warm air comes in at the garden, and it meets the cold air from the river, and there's a fog. It would come through the camp at about four in the afternoon, and it'd be gone for supper. The scientists put little machines out to measure it. It was a nice cloud. It hasn't gone home for a long time now. It sits on the garden, and it's got thunder in it, and the trees aren't getting any sun. You only get an hour of it in the day down here. They've grown to a hundred feet on an hour a day, and it's taken that off them. They're dropping their leaves. I walked under them when I was twenty-six, and I'd be sorry if it was me who let them go.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Cloud in the Cave",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Roof Swiftlet",
+          "count": 5
+        }
+      ],
+      "reward_exp": 9310,
+      "reward_gold": 37240,
+      "accept_text": "You'll lose sight of each other, so talk the whole time. It doesn't matter what you say.",
+      "turn_in_text": "Wait there a minute, it's nearly the time.\n\nDo you see it, there, on the ferns? It comes down from that corner, and it goes across, and it finishes on that big one with the split trunk.\n\nThe photographers used to run up and down and shout at each other. I'd put my pack down, and I'd stand in it. It's the only place in the whole cave where you can feel warm.",
+      "unique_item_defs": [
+        {
+          "name": "Hour of Sun",
+          "slot": "ring",
+          "item_level": 53,
+          "rarity": "rare",
+          "required_level": 49,
+          "primary_stats": {
+            "stamina": 9,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "label": "Ring (Int/Spi/Healing)"
+        },
+        {
+          "name": "Doline-Climber's Mail",
+          "slot": "chest",
+          "item_level": 53,
+          "rarity": "rare",
+          "required_level": 49,
+          "primary_stats": {
+            "agility": 15,
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "attack_power": 27,
+            "haste": 8
+          },
+          "armor_type": "mail",
+          "armor_value": 278,
+          "label": "Mail Chest (Agi/Int/AP)"
+        },
+        {
+          "name": "Fern-Shade Cowl",
+          "slot": "head",
+          "item_level": 53,
+          "rarity": "rare",
+          "required_level": 49,
+          "primary_stats": {
+            "strength": 18,
+            "agility": 18
+          },
+          "armor_type": "leather",
+          "armor_value": 147,
+          "label": "Leather Helm (Agi/Crit)"
+        }
+      ],
+      "next_quest_id": "hz_garden_wall"
+    },
+    {
+      "quest_id": "hz_garden_wall",
+      "title": "The Wall at the End (Elite)",
+      "giver_npc_id": "hz_garden_khanh",
+      "zone": "the_garden_under_the_roof",
+      "level_min": 49,
+      "level_max": 51,
+      "elite": true,
+      "description": "At the far end there's a wall. It's white, and it's wet, and it's as tall as a building with thirty floors. The first people who found it sat down in the mud and they ate their lunch, and they went home. It took them another year to come back with enough bolts. When they got to the top of it they found a hole, and they put their heads out, and it was the jungle, and it was night. That's the other way out. If the river comes up, then nobody's going to leave by my rope, and we'll have to go over the wall. I went down to look at the bolts, and they're all there, and so is the ladder. But the wall's moved. It's come forty paces nearer to the camp, and it turned around to look at me. I'm a porter. I can carry a boat on my back, but I can't carry you past that.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Wall at the End",
+          "count": 1
+        }
+      ],
+      "reward_exp": 9310,
+      "reward_gold": 37240,
+      "accept_text": "It's slow on its feet. It's been standing still for three million years, and it's out of practice.",
+      "turn_in_text": "It's gone back to where it was, and it's holding the ladder up for us. I'd call that decent of it.\n\nI climbed it. I'd carried those bolts in, you know, and the ladder, and all the rope, and there was never a turn for the porters. So today I had my turn. I put my head out.\n\nIt isn't Vietnam. I knew that it wouldn't be. It smelled a little bit like it, though, and there were frogs.",
+      "unique_item_defs": [
+        {
+          "name": "Ladder-Bolt Maul",
+          "slot": "two_hand",
+          "item_level": 53,
+          "rarity": "rare",
+          "required_level": 49,
+          "weapon_type": "mace_2h",
+          "primary_stats": {
+            "strength": 25,
+            "stamina": 25
+          },
+          "weapon_damage_min": 126,
+          "weapon_damage_max": 170,
+          "attack_speed": 3.6,
+          "label": "Two-Hand Mace (Str/Sta)",
+          "secondary_stats": {
+            "attack_power": 45,
+            "crit_chance_physical": 13
+          }
+        },
+        {
+          "name": "White-Wall Vestment",
+          "slot": "chest",
+          "item_level": 53,
+          "rarity": "rare",
+          "required_level": 49,
+          "primary_stats": {
+            "intellect": 11,
+            "spirit": 11
+          },
+          "secondary_stats": {
+            "healing_power": 30,
+            "crit_chance_spell": 8
+          },
+          "armor_type": "cloth",
+          "armor_value": 86,
+          "label": "Cloth Chest (Int/Spi/Healing)"
+        },
+        {
+          "name": "Porter's Turn",
+          "slot": "feet",
+          "item_level": 53,
+          "rarity": "rare",
+          "required_level": 49,
+          "primary_stats": {
+            "strength": 9,
+            "stamina": 12
+          },
+          "secondary_stats": {
+            "defense_rating": 11,
+            "dodge_rating": 7
+          },
+          "armor_type": "plate",
+          "armor_value": 289,
+          "label": "Plate Boots (Str/Sta)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_wetseason_nets",
+      "title": "Between One Rain and the Next",
+      "giver_npc_id": "hz_wetseason_raimundo",
+      "zone": "the_wet_season",
+      "level_min": 44,
+      "level_max": 46,
+      "elite": false,
+      "description": "For half of the year I've got a house by the sea, and I'm a fisherman there. Then the rain comes, and it fills up all of the hollows, and there are a thousand lagoons where there was nothing at all, and there are fish in them. I don't know where they come from. My father said that they sleep in the mud. My daughter's a teacher, and she says that the birds bring the eggs in on their feet. So we walk in with the nets, and we build a hut out of palm, and we stay until it's dry. I was in my hut when it all went over. I had my nets out in the near lagoon, and the turtles have gone off with them, floats and all. They're wearing them. And the caracaras have worked out that a man who's on his own can only look one way at a time.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "wetseason_float",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Caracara on the Ridge",
+          "count": 5
+        }
+      ],
+      "reward_exp": 4807,
+      "reward_gold": 18392,
+      "accept_text": "Look at the ridge line before you go over. If there's one bird sitting up there, then there are four on the other side.",
+      "turn_in_text": "Six of them, that's enough to hold up one net. One net's enough for me.\n\nI cooked some with coconut, and with a bit of lime. You'll find that there's sand in it. There's sand in everything. I found some in my ear, and I haven't been home for years.\n\nIt's peaceful, isn't it? My daughter says that you can see it from the moon.",
+      "unique_item_defs": [
+        {
+          "name": "Cork-Float Collar",
+          "slot": "neck",
+          "item_level": 48,
+          "rarity": "rare",
+          "required_level": 44,
+          "primary_stats": {
+            "agility": 12,
+            "stamina": 12
+          },
+          "label": "Necklace (Agi/Sta)"
+        },
+        {
+          "name": "Net-Mender's Bracers",
+          "slot": "wrist",
+          "item_level": 48,
+          "rarity": "rare",
+          "required_level": 44,
+          "primary_stats": {
+            "intellect": 8,
+            "spirit": 8
+          },
+          "secondary_stats": {
+            "healing_power": 21
+          },
+          "armor_type": "cloth",
+          "armor_value": 54,
+          "label": "Cloth Bracers (Int/Spi/Healing)"
+        },
+        {
+          "name": "Lagoon-Walker's Greaves",
+          "slot": "legs",
+          "item_level": 48,
+          "rarity": "rare",
+          "required_level": 44,
+          "primary_stats": {
+            "strength": 16,
+            "stamina": 20
+          },
+          "secondary_stats": {
+            "defense_rating": 10
+          },
+          "armor_type": "plate",
+          "armor_value": 378,
+          "label": "Plate Legs (Str/Sta)"
+        }
+      ],
+      "next_quest_id": "hz_wetseason_dry"
+    },
+    {
+      "quest_id": "hz_wetseason_dry",
+      "title": "The Other Half of the Year (Elite)",
+      "giver_npc_id": "hz_wetseason_raimundo",
+      "zone": "the_wet_season",
+      "level_min": 46,
+      "level_max": 48,
+      "elite": true,
+      "description": "I used to have a mark on a stick, to show me when to pack up. The water goes down by a finger, and then by two fingers, and you've got about three weeks. It's stayed on the top mark since I've been here. It's been the wet season for years, and I'd got used to that. A man could be happy. This morning it was down by a hand. I walked up to the windward end, and that's where it is, the dry season. It's come to look for us. I'd say that it's every dry season that we didn't have, and they're all in the one place, and it's drinking the lagoons one at a time. I'm not against it. The sand needs its turn. But the fish have got to have time to go down into the mud, and they can't do that in an afternoon.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Dry Half of the Year",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Dry Wind",
+          "count": 5
+        }
+      ],
+      "reward_exp": 8740,
+      "reward_gold": 34960,
+      "accept_text": "Go in the evening, and carry your water, and don't stop in the hollows. It'll be hotter down there than up on the top.",
+      "turn_in_text": "There, it's stopped at the third mark. I'll give it another finger by Sunday.\n\nThat's how it should be. I've been standing here and watching the little ones go down, and they put their noses in, and they wriggle, and then there's only a bubble.\n\nI ought to have been missing it, shouldn't I? You can't look forward to the rain if it's already here.",
+      "unique_item_defs": [
+        {
+          "name": "Raimundo's Marked Stick",
+          "slot": "two_hand",
+          "item_level": 50,
+          "rarity": "rare",
+          "required_level": 46,
+          "weapon_type": "staff",
+          "primary_stats": {
+            "stamina": 31,
+            "intellect": 31
+          },
+          "secondary_stats": {
+            "healing_power": 36
+          },
+          "weapon_damage_min": 48,
+          "weapon_damage_max": 66,
+          "attack_speed": 3.2,
+          "label": "Staff (Int/Spi/Healing)"
+        },
+        {
+          "name": "Dry-Season Hood",
+          "slot": "head",
+          "item_level": 50,
+          "rarity": "rare",
+          "required_level": 46,
+          "primary_stats": {
+            "agility": 12,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_type": "mail",
+          "armor_value": 222,
+          "label": "Mail Helm (Agi/Int/AP)"
+        },
+        {
+          "name": "Windward Mantle",
+          "slot": "shoulder",
+          "item_level": 50,
+          "rarity": "rare",
+          "required_level": 46,
+          "primary_stats": {
+            "strength": 17,
+            "agility": 17
+          },
+          "armor_type": "leather",
+          "armor_value": 138,
+          "label": "Leather Shoulders (Agi/Crit)"
+        }
+      ],
+      "next_quest_id": "hz_wetseason_bull"
+    },
+    {
+      "quest_id": "hz_wetseason_bull",
+      "title": "A King Under the Sand (Elite)",
+      "giver_npc_id": "hz_wetseason_raimundo",
+      "zone": "the_wet_season",
+      "level_min": 46,
+      "level_max": 48,
+      "elite": true,
+      "description": "I'll tell you a thing that we don't tell to visitors. There was a king of Portugal, and he was called Sebastian, and he was twenty-four, and he went to a war and he didn't come back. That's more than four hundred years ago. In my village they'll tell you where he is. He's under the dunes, with his whole court, and on certain nights he comes out as a black bull, with a star on his forehead. If a brave man strikes the star, then the king's free, and his city comes up out of the sand, and my country goes down under the sea to make room for it. So you can understand that people are careful. He's over by the buried cashew trees. He's been stamping, and the dunes are getting up to go to him. Go and fight him, and tire him out, so that he'll sleep. But I'm asking you, friend. Whatever you do, don't hit the star.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Bull With the Star",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Walking Dune",
+          "count": 4
+        }
+      ],
+      "reward_exp": 8740,
+      "reward_gold": 34960,
+      "accept_text": "He'll come at you from the wet side. He always comes up out of the foam, even when there isn't any sea.",
+      "turn_in_text": "You're here, and I'm here, and there isn't a city. So you were careful, or else you missed.\n\nI heard him lie down. It went right through the ground, and my cups moved.\n\nMy mother always called him the poor boy, she wouldn't call him the king. He was twenty-four, and he'd been told that he couldn't lose. I put a bit of fish out for him on Fridays.",
+      "unique_item_defs": [
+        {
+          "name": "Court Under the Dunes",
+          "slot": "off_hand",
+          "item_level": 50,
+          "rarity": "rare",
+          "required_level": 46,
+          "weapon_type": "shield",
+          "primary_stats": {
+            "stamina": 22
+          },
+          "armor_value": 510,
+          "block_value": 59,
+          "label": "Shield (Str/Sta)"
+        },
+        {
+          "name": "Fish for a Friday",
+          "slot": "ring",
+          "item_level": 50,
+          "rarity": "rare",
+          "required_level": 46,
+          "primary_stats": {
+            "intellect": 7,
+            "spirit": 7
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "label": "Ring (Int/Spi)"
+        },
+        {
+          "name": "Star-Shy Blade",
+          "slot": "main_hand",
+          "item_level": 50,
+          "rarity": "rare",
+          "required_level": 46,
+          "weapon_type": "sword_1h",
+          "primary_stats": {
+            "agility": 13
+          },
+          "secondary_stats": {
+            "hit_rating": 10,
+            "crit_chance_physical": 10
+          },
+          "weapon_damage_min": 88,
+          "weapon_damage_max": 120,
+          "attack_speed": 2.4,
+          "label": "Sword (Agi/Hit/Crit)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_blackbeach_wool",
+      "title": "Red Mittens",
+      "giver_npc_id": "hz_blackbeach_gudrun",
+      "zone": "the_black_beach",
+      "level_min": 11,
+      "level_max": 13,
+      "elite": false,
+      "description": "This is my grandfather's farm, and it was his grandfather's. There's the hill, and the house, and then there's the sea, and after that you don't get to anything until you're at the South Pole. We've got eighty sheep. We put them up on the hill in June, and in September the whole parish goes up to bring them in. It was September when it happened. I was the only one who'd gone up. So they're still out, and they've been out for years, and they've forgotten about people. They'll have you over. I've been knitting to pass the time, and I hang it on the line, and those big brown birds have been taking it to line their nests with. That's eleven mittens. I don't mind about the wool. I mind that there's an odd number.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "blackbeach_line",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Ewe Off the Hill",
+          "count": 5
+        }
+      ],
+      "reward_exp": 1201,
+      "reward_gold": 4598,
+      "accept_text": "Hold a stick up above your head. The skua goes for the highest thing, and you'd sooner it was the stick.",
+      "turn_in_text": "Let me see. That's a thumb, and that's a cuff, and that's most of a left hand. I can work with that.\n\nI've counted the sheep through the gate, and there are eighty-three. There weren't eighty-three. I'm not going to argue with it.\n\nYou'll take a pair, when they're done. They won't match.",
+      "unique_item_defs": [
+        {
+          "name": "Mittens That Don't Match",
+          "slot": "hands",
+          "item_level": 15,
+          "rarity": "rare",
+          "required_level": 11,
+          "primary_stats": {
+            "intellect": 2,
+            "spirit": 2
+          },
+          "secondary_stats": {
+            "healing_power": 7
+          },
+          "armor_type": "cloth",
+          "armor_value": 17,
+          "label": "Cloth Gloves (Int/Spi/Healing)"
+        },
+        {
+          "name": "Sheep-Gate Latch",
+          "slot": "main_hand",
+          "item_level": 15,
+          "rarity": "rare",
+          "required_level": 11,
+          "weapon_type": "mace_1h",
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "defense_rating": 3
+          },
+          "weapon_damage_min": 33,
+          "weapon_damage_max": 44,
+          "attack_speed": 2.6,
+          "label": "Mace (Str/Sta)"
+        },
+        {
+          "name": "Round-Up Boots",
+          "slot": "feet",
+          "item_level": 15,
+          "rarity": "rare",
+          "required_level": 11,
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 4
+          },
+          "armor_type": "leather",
+          "armor_value": 34,
+          "label": "Leather Boots (Agi/Sta)"
+        }
+      ],
+      "next_quest_id": "hz_blackbeach_wave"
+    },
+    {
+      "quest_id": "hz_blackbeach_wave",
+      "title": "Don't Turn Your Back (Elite)",
+      "giver_npc_id": "hz_blackbeach_gudrun",
+      "zone": "the_black_beach",
+      "level_min": 13,
+      "level_max": 15,
+      "elite": true,
+      "description": "People come here to take pictures. They come in a bus, and they've got the wrong shoes on, and they walk down to the edge with their backs to it so as to be in the picture. I've told them. There's a sign. You get six ordinary ones, and they come up to there, and you think that you've got the measure of it. Then there's one that nobody counted, and it comes all the way to the cliff. It took my brother's dog, and it very nearly had my brother. We were lucky. Since we came down here that one's stopped going back out again. It stays on the sands, and it goes up and down, and it's looking for somebody who isn't paying attention. I can't bring the sheep along the beach road while it's there. You look as though you'd pay attention.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Wave Nobody Counted",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "White Water",
+          "count": 5
+        }
+      ],
+      "reward_exp": 2470,
+      "reward_gold": 9880,
+      "accept_text": "Watch it the whole time. When it goes out a long way, that's when it's coming.",
+      "turn_in_text": "It's gone out, and it's stayed out. Look, you can see the skerries right down to the weed.\n\nI walked along the edge this morning. I'd not done that since I was a girl. I didn't turn my back on it, mind you.\n\nThere was a stick lying there, right at the tideline, with teeth marks in it. I threw it back in for him.",
+      "unique_item_defs": [
+        {
+          "name": "Tide-Watcher's Staff",
+          "slot": "two_hand",
+          "item_level": 17,
+          "rarity": "rare",
+          "required_level": 13,
+          "weapon_type": "staff",
+          "primary_stats": {
+            "intellect": 13,
+            "spirit": 13
+          },
+          "weapon_damage_min": 19,
+          "weapon_damage_max": 26,
+          "attack_speed": 3.2,
+          "label": "Staff (Int/Spi)"
+        },
+        {
+          "name": "Wrong Shoes",
+          "slot": "feet",
+          "item_level": 17,
+          "rarity": "rare",
+          "required_level": 13,
+          "primary_stats": {
+            "intellect": 4,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "spell_power": 4
+          },
+          "armor_type": "cloth",
+          "armor_value": 19,
+          "label": "Cloth Boots (Int/SP/Crit)"
+        },
+        {
+          "name": "Beach-Road Hauberk",
+          "slot": "chest",
+          "item_level": 17,
+          "rarity": "rare",
+          "required_level": 13,
+          "primary_stats": {
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "defense_rating": 5,
+            "dodge_rating": 3
+          },
+          "armor_type": "mail",
+          "armor_value": 89,
+          "label": "Mail Chest (Sta/Def)"
+        }
+      ],
+      "next_quest_id": "hz_blackbeach_troll"
+    },
+    {
+      "quest_id": "hz_blackbeach_troll",
+      "title": "A Quarter of an Hour (Elite)",
+      "giver_npc_id": "hz_blackbeach_gudrun",
+      "zone": "the_black_beach",
+      "level_min": 13,
+      "level_max": 15,
+      "elite": true,
+      "description": "Do you see the rocks out in the water? There are three of them. Two of those are trolls, and the tall one's a ship. They'd gone out in the night to steal her, and they were pulling her up to their cave, and they took too long over it. The sun came up. That's what happens to a troll. My grandfather used to tell it, and he'd always finish by saying that there'd been a third one, and that he'd got nearly to the cliff. He's in the columns. The sun only caught the half of him, and he's been standing there with one arm made of rock since before there was a church here. Now he's got the other arm loose. He's pulling the cliff to pieces to get at the ship. I'm sorry for him, but it's my cliff, and there's puffins in it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Third Troll",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Broken Column",
+          "count": 4
+        }
+      ],
+      "reward_exp": 2470,
+      "reward_gold": 9880,
+      "accept_text": "He's slow on his right side. That's the side that was facing east.",
+      "turn_in_text": "He asked you what time it was? He'll have wanted to know if there was still long enough.\n\nThe sun's on him now, and it's all of him this time. He's got his face turned to the others. I think that he looks more comfortable.\n\nI told him that they very nearly did it. It was a good ship. It was only a quarter of an hour.",
+      "unique_item_defs": [
+        {
+          "name": "Quarter-Hour Glass",
+          "slot": "neck",
+          "item_level": 17,
+          "rarity": "rare",
+          "required_level": 13,
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "label": "Necklace (Agi/Int/AP)"
+        },
+        {
+          "name": "Cliff-Puffin's Cloak",
+          "slot": "back",
+          "item_level": 17,
+          "rarity": "rare",
+          "required_level": 13,
+          "primary_stats": {
+            "intellect": 2,
+            "spirit": 2
+          },
+          "secondary_stats": {
+            "healing_power": 7
+          },
+          "label": "Cloak (Int/Spi)"
+        },
+        {
+          "name": "Left Arm of the Third",
+          "slot": "main_hand",
+          "item_level": 17,
+          "rarity": "rare",
+          "required_level": 13,
+          "weapon_type": "mace_2h",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 13
+          },
+          "weapon_damage_min": 48,
+          "weapon_damage_max": 66,
+          "attack_speed": 3.6,
+          "label": "Two-Hand Mace (Str/Sta)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_lakes_tags",
+      "title": "One to Sixteen",
+      "giver_npc_id": "hz_lakes_dragica",
+      "zone": "the_sixteen_lakes",
+      "level_min": 16,
+      "level_max": 18,
+      "elite": false,
+      "description": "There are sixteen of them, and I'm the warden for all sixteen. They make themselves, did you know? The water's got lime in it, and it catches on the moss, and it turns the moss into stone. Then it grows more moss on that. So every year each dam's a little bit higher, and each lake's a little bit deeper. I measure them on the first of the month. There's a brass plate at the edge of each one. Then we were moved. I came out of the hut, and I went around with my book, and I got to fourteen. I've been around it a hundred times, and I get fourteen, or I get seventeen. The crayfish have had the plates off. They like anything that shines. And the water won't stay behind the sills, it gets up and it walks to the next one. If I don't know which lake's which, then I can't tell you if they're growing.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "lakes_tag",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Spill",
+          "count": 5
+        }
+      ],
+      "reward_exp": 1747,
+      "reward_gold": 6688,
+      "accept_text": "The boards are slippery where they're green. The rest of them are slippery as well, but it's worse where they're green.",
+      "turn_in_text": "Number nine, number four, number twelve. Oh, that's number one! That's from the top, that's come a very long way down.\n\nI've been around, and it's sixteen. I did it twice.\n\nThey've grown, too. The big sill's up by a thumb since I was last able to do it. I've written it in the book, and I've put today's date. I had to guess at that.",
+      "unique_item_defs": [
+        {
+          "name": "Warden's Ring of Keys",
+          "slot": "waist",
+          "item_level": 20,
+          "rarity": "rare",
+          "required_level": 16,
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 6
+          },
+          "armor_type": "mail",
+          "armor_value": 72,
+          "label": "Mail Belt (Str/Sta)"
+        },
+        {
+          "name": "Lime-Dipped Twig",
+          "slot": "ranged",
+          "item_level": 20,
+          "rarity": "rare",
+          "required_level": 16,
+          "weapon_type": "wand",
+          "primary_stats": {
+            "intellect": 4,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "spell_power": 4
+          },
+          "weapon_damage_min": 34,
+          "weapon_damage_max": 47,
+          "attack_speed": 1.9,
+          "label": "Wand (Int/SP/Crit)"
+        },
+        {
+          "name": "Mossy-Board Boots",
+          "slot": "feet",
+          "item_level": 20,
+          "rarity": "rare",
+          "required_level": 16,
+          "primary_stats": {
+            "strength": 6,
+            "agility": 6
+          },
+          "armor_type": "leather",
+          "armor_value": 45,
+          "label": "Leather Boots (Agi/Crit)"
+        }
+      ],
+      "next_quest_id": "hz_lakes_leaves"
+    },
+    {
+      "quest_id": "hz_lakes_leaves",
+      "title": "The Best Week of the Year (Elite)",
+      "giver_npc_id": "hz_lakes_dragica",
+      "zone": "the_sixteen_lakes",
+      "level_min": 18,
+      "level_max": 20,
+      "elite": true,
+      "description": "Everybody wants to come in the summer. I tell them to come at the end of October. The beeches go yellow, and then they go the color of a fox, and it's all in the water as well, upside down. It's a week. Sometimes it's nine days. Then there's a night when the wind gets up, and in the morning they're bare, and I put the chain across the gate and I go home to my sister's. It's been that week ever since we came here. I thought that it was the kindest thing. But the leaves have started to come down, and they aren't landing. They're going around and around up there in the beechwood, and it's got a shape to it, and it's pulled up two trees that were older than the kingdom next door. The bears should be asleep, too, and they can't settle. I believe that it's tired. It's been the last week of October for years.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Leaf-Fall",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Bear in the Beeches",
+          "count": 4
+        }
+      ],
+      "reward_exp": 3420,
+      "reward_gold": 13680,
+      "accept_text": "It comes down the valley, and it turns when it gets to the falls. Be standing somewhere else by then.",
+      "turn_in_text": "Do you hear how quiet it is? It's only one or two of them coming down, one at a time, the way that they should.\n\nI'm going to put the chain on the gate. I haven't got a sister to go to, not down here, but I'm going to put it on anyway.\n\nThen it'll snow. I'd forgotten that it did that. The falls freeze, and you can walk behind them.",
+      "unique_item_defs": [
+        {
+          "name": "Chain Across the Gate",
+          "slot": "neck",
+          "item_level": 22,
+          "rarity": "rare",
+          "required_level": 18,
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "defense_rating": 3
+          },
+          "label": "Necklace (Str/Sta)"
+        },
+        {
+          "name": "End-of-October Cloak",
+          "slot": "back",
+          "item_level": 22,
+          "rarity": "rare",
+          "required_level": 18,
+          "primary_stats": {
+            "intellect": 4,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "spell_power": 5
+          },
+          "label": "Cloak (Int/SP/Crit)"
+        },
+        {
+          "name": "Bear-Asleep Mantle",
+          "slot": "shoulder",
+          "item_level": 22,
+          "rarity": "rare",
+          "required_level": 18,
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 7
+          },
+          "armor_type": "leather",
+          "armor_value": 61,
+          "label": "Leather Shoulders (Agi/Sta)"
+        }
+      ],
+      "next_quest_id": "hz_lakes_sill"
+    },
+    {
+      "quest_id": "hz_lakes_sill",
+      "title": "The Black Queen's Rain (Elite)",
+      "giver_npc_id": "hz_lakes_dragica",
+      "zone": "the_sixteen_lakes",
+      "level_min": 18,
+      "level_max": 20,
+      "elite": true,
+      "description": "There weren't always lakes. My grandmother told it like this. There was a river, and it dried up, and the animals were dying, and everybody prayed for rain. The Black Queen came down off the mountain with all of her people. She took pity on them, and there was thunder, and it rained for days, and when it had finished there were sixteen lakes. She'd left them behind her, like a present. The top one holds up all the rest of them. If its dam goes, then it takes the next, and that one takes the next. And I went up there this morning, and the dam had got up. It's four thousand years of moss and stone, and it's standing on the bank, and it's got the lake leaning on its back. It's not a wicked thing. I think that it's worn out with holding. The wolves have gone up there as well, for the fish that it's spilling.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Sill That Gave Way",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Wolf Off the Ridge",
+          "count": 5
+        }
+      ],
+      "reward_exp": 3420,
+      "reward_gold": 13680,
+      "accept_text": "Don't get below it. Whatever you do to it, you do it from the side.",
+      "turn_in_text": "It's lain down again. It's gone back into just the same place, and the moss has closed over the crack.\n\nI put my hand on it. It's cold, and you can feel it going by on the other side, the whole lake.\n\nI'll look in on it on the first of the month. It'll have grown by the width of a hair. I'll tell it so. I think that everybody ought to be told.",
+      "unique_item_defs": [
+        {
+          "name": "Hair's Width of Stone",
+          "slot": "ring",
+          "item_level": 22,
+          "rarity": "rare",
+          "required_level": 18,
+          "primary_stats": {
+            "stamina": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 6
+          },
+          "label": "Ring (Int/Spi/Healing)"
+        },
+        {
+          "name": "Top-Lake Bulwark",
+          "slot": "off_hand",
+          "item_level": 22,
+          "rarity": "rare",
+          "required_level": 18,
+          "weapon_type": "shield",
+          "primary_stats": {
+            "stamina": 10
+          },
+          "armor_value": 224,
+          "block_value": 26,
+          "label": "Shield (Sta/Def)"
+        },
+        {
+          "name": "Queen's-Rain Hauberk",
+          "slot": "chest",
+          "item_level": 22,
+          "rarity": "rare",
+          "required_level": 18,
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_type": "mail",
+          "armor_value": 115,
+          "label": "Mail Chest (Agi/Int/AP)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_crater_beads",
+      "title": "Every Color Means Something",
+      "giver_npc_id": "hz_crater_naserian",
+      "zone": "the_crater_floor",
+      "level_min": 18,
+      "level_max": 20,
+      "elite": false,
+      "description": "My mother brought cattle down here for the salt when she was small. Then there was a rule, and we weren't to live on the floor anymore, and we went up to the rim. I came back down as a ranger, with a radio. She thought that was very funny. It's an old mountain that fell into itself. The wall goes all the way round, and the animals could climb it, but they don't. They've got everything here. She made me a collar when I got the job. There's white in it for milk, and blue for the sky, and red's for being brave. The string broke on the day that we came down, and it went everywhere, and those big bald birds have eaten the lot. They'll eat a boot. I've found about a third of it. I'm not going to tell you how. The hyenas are after the birds, so you'll have to be quick, or I'll be looking in the hyenas.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "crater_bead",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Clan Hyena",
+          "count": 5
+        }
+      ],
+      "reward_exp": 1966,
+      "reward_gold": 7524,
+      "accept_text": "The birds stand by the lake, and they look like a lot of old men waiting for a bus. Don't feel sorry for them.",
+      "turn_in_text": "Wash them again. Wash them once more after that.\n\nThis is the orange, that's for a guest. That's the green, and that's for the land. I'd thought that I'd have to make it up from what I'd got left, and it would have said something quite different.\n\nThere, does it sit straight? She'd say that the string was bad. She'd be right, it was my string.",
+      "unique_item_defs": [
+        {
+          "name": "Beaded Collar",
+          "slot": "neck",
+          "item_level": 22,
+          "rarity": "rare",
+          "required_level": 18,
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 5
+          },
+          "label": "Necklace (Str/Sta)"
+        },
+        {
+          "name": "Ranger's Sleeves",
+          "slot": "wrist",
+          "item_level": 22,
+          "rarity": "rare",
+          "required_level": 18,
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_type": "mail",
+          "armor_value": 79,
+          "label": "Mail Bracers (Agi/Int/AP)"
+        },
+        {
+          "name": "Lakeside Sandals",
+          "slot": "feet",
+          "item_level": 22,
+          "rarity": "rare",
+          "required_level": 18,
+          "primary_stats": {
+            "intellect": 4,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 10
+          },
+          "armor_type": "cloth",
+          "armor_value": 24,
+          "label": "Cloth Boots (Int/Spi/Healing)"
+        }
+      ],
+      "next_quest_id": "hz_crater_matriarch"
+    },
+    {
+      "quest_id": "hz_crater_matriarch",
+      "title": "Whose Floor It Is (Elite)",
+      "giver_npc_id": "hz_crater_naserian",
+      "zone": "the_crater_floor",
+      "level_min": 20,
+      "level_max": 22,
+      "elite": true,
+      "description": "People come to see the lions. They think that the lion hunts, and that the hyena steals it. On this floor it's the other way about. There are a hundred of them in one family, and it's run by the grandmother, and she knows every one of her daughters by her voice. I've got nothing against her. I've drawn all of their spots in my book, so that I know who's who. But she's learned something since we came here. She's learned that there isn't anybody on the rim. She's been taking them up the road at night, and there's a village next door that's got children in it. I've put thorns across, and she sat and watched me do it. She's got the buffalo so upset that they'll charge a tree. You needn't kill all of them. You need to show her where the line is, and she'll tell the rest.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Matriarch of the Munge",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Floor Buffalo",
+          "count": 4
+        }
+      ],
+      "reward_exp": 3800,
+      "reward_gold": 15200,
+      "accept_text": "She'll look at you, and then she'll look away as if she's bored. That's when the others are behind you.",
+      "turn_in_text": "She's moved the den. She's taken them back to the west side, where they've always been, and she carried the little ones herself.\n\nShe stopped on the way, and she looked at me. We've known each other for eleven years, she and I. I've got her in my book as 'F1'.\n\nI've crossed that out. I've put 'Grandmother'.",
+      "unique_item_defs": [
+        {
+          "name": "Book of Spots",
+          "slot": "off_hand",
+          "item_level": 24,
+          "rarity": "rare",
+          "required_level": 20,
+          "weapon_type": "tome",
+          "primary_stats": {
+            "intellect": 7,
+            "spirit": 7
+          },
+          "label": "Off-Hand (Int/Spi)"
+        },
+        {
+          "name": "Thorn-Fence Gauntlets",
+          "slot": "hands",
+          "item_level": 24,
+          "rarity": "rare",
+          "required_level": 20,
+          "primary_stats": {
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "defense_rating": 5,
+            "dodge_rating": 3
+          },
+          "armor_type": "mail",
+          "armor_value": 87,
+          "label": "Mail Gloves (Sta/Def)"
+        },
+        {
+          "name": "Grandmother's Tooth",
+          "slot": "main_hand",
+          "item_level": 24,
+          "rarity": "rare",
+          "required_level": 20,
+          "weapon_type": "dagger",
+          "primary_stats": {
+            "strength": 9,
+            "agility": 9
+          },
+          "weapon_damage_min": 47,
+          "weapon_damage_max": 64,
+          "attack_speed": 1.7,
+          "label": "Dagger (Str/Agi)"
+        }
+      ],
+      "next_quest_id": "hz_crater_bull"
+    },
+    {
+      "quest_id": "hz_crater_bull",
+      "title": "The One in the Fever Trees (Elite)",
+      "giver_npc_id": "hz_crater_naserian",
+      "zone": "the_crater_floor",
+      "level_min": 20,
+      "level_max": 22,
+      "elite": true,
+      "description": "When my mother was a girl there were more than a hundred black rhino on this floor. When I started there were fourteen. You sit up all night with a rifle and a flask, and you listen for a car that shouldn't be there. That's the job, that's nearly all of it. The Old Bull's the oldest one that we've got. I've sat up with him for more nights than I've sat up with my own son. The wind off the lake's gone bad, and it's got into his eyes. He can't see, and he couldn't see much to begin with. He's in the yellow trees, and he's hitting everything he can hear, and he's opened his shoulder. I need to get close enough to wash them out. That'll take about two minutes, and he won't give me two minutes. Will you wear him out for me? You mustn't let him run on that shoulder. And please, bring me back the same number that I started with.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Old Bull of Lerai",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Soda Wind",
+          "count": 5
+        }
+      ],
+      "reward_exp": 3800,
+      "reward_gold": 15200,
+      "accept_text": "He hears you before he smells you, and he can't see you at all. Get a tree in between, and then get another one.",
+      "turn_in_text": "Hold the lamp. Hold it there, a bit lower. There's a good old man, that's nearly the worst of it.\n\nHe's looking at me. He's got very long eyelashes, nobody ever expects that.\n\nThat's him up. Listen to him, he's gone straight back to eating. That's fourteen, and I'll put it on the radio. I still do that, every night at six o'clock. I say, 'Fourteen, all well.' One day there'll be somebody who says it back.",
+      "unique_item_defs": [
+        {
+          "name": "Six O'Clock Radio",
+          "slot": "off_hand",
+          "item_level": 24,
+          "rarity": "rare",
+          "required_level": 20,
+          "weapon_type": "tome",
+          "primary_stats": {
+            "stamina": 5,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 9
+          },
+          "label": "Off-Hand (Int/Spi/Healing)"
+        },
+        {
+          "name": "Night-Watch Coat",
+          "slot": "chest",
+          "item_level": 24,
+          "rarity": "rare",
+          "required_level": 20,
+          "primary_stats": {
+            "agility": 9,
+            "stamina": 9
+          },
+          "armor_type": "leather",
+          "armor_value": 78,
+          "label": "Leather Chest (Agi/Sta)"
+        },
+        {
+          "name": "Fourteen, All Well",
+          "slot": "ring",
+          "item_level": 24,
+          "rarity": "rare",
+          "required_level": 20,
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 3
+          },
+          "label": "Ring (Str/Sta)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_skeleton_road",
+      "title": "Four Hundred Kilometers of Salt",
+      "giver_npc_id": "hz_skeleton_petrus",
+      "zone": "the_skeleton_coast",
+      "level_min": 25,
+      "level_max": 27,
+      "elite": false,
+      "description": "You make it out of salt, the road. You put down gravel, and you wet it with sea water, and the sun sets it as hard as tar. Then the fog comes in and makes it slippery, and the sand comes over it, and I come along with the grader and I put it right again. My wife used to ask me who it was for. I'd say, 'It's for whoever's coming.' I've got about eleven kilometers of it here, and then it stops, and there's a red cliff where Terrace Bay ought to be. I've been keeping it up. But there's strandwolves along the seal beach, and they've started to follow the grader. They're brown, and they're shaggy, and they think that I'm going to drop dead. The jackals think so too, and they've been eating the seat.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Strandwolf",
+          "count": 5
+        },
+        {
+          "type": "kill",
+          "target": "Black-Backed Jackal",
+          "count": 6
+        }
+      ],
+      "reward_exp": 2731,
+      "reward_gold": 10450,
+      "accept_text": "They'll keep level with you, just inside the fog. If you stop, they'll stop. So don't stop.",
+      "turn_in_text": "I drove it with the window open this morning, and nobody ran alongside. It was nearly lonely.\n\nCome, I'll show you. There, look down the length of that. You could roll an egg on it.\n\nYou're the first who's come along it. I've been trying to think how to say this. It was for you, then. I'd wondered who it was.",
+      "unique_item_defs": [
+        {
+          "name": "Grader-Blade Axe",
+          "slot": "main_hand",
+          "item_level": 29,
+          "rarity": "rare",
+          "required_level": 25,
+          "weapon_type": "axe_2h",
+          "primary_stats": {
+            "strength": 22,
+            "stamina": 22
+          },
+          "weapon_damage_min": 74,
+          "weapon_damage_max": 101,
+          "attack_speed": 3.6,
+          "label": "Two-Hand Axe (Str/Sta)"
+        },
+        {
+          "name": "Salt-Road Boots",
+          "slot": "feet",
+          "item_level": 29,
+          "rarity": "rare",
+          "required_level": 25,
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_type": "mail",
+          "armor_value": 105,
+          "label": "Mail Boots (Agi/Int/AP)"
+        },
+        {
+          "name": "Half a Seat Cover",
+          "slot": "back",
+          "item_level": 29,
+          "rarity": "rare",
+          "required_level": 25,
+          "primary_stats": {
+            "strength": 7,
+            "agility": 7
+          },
+          "label": "Cloak (Agi/Crit)"
+        }
+      ],
+      "next_quest_id": "hz_skeleton_log"
+    },
+    {
+      "quest_id": "hz_skeleton_log",
+      "title": "The Eduard (Elite)",
+      "giver_npc_id": "hz_skeleton_petrus",
+      "zone": "the_skeleton_coast",
+      "level_min": 27,
+      "level_max": 29,
+      "elite": true,
+      "description": "She's the biggest one on my road. She ran aground in the fog, a hundred and some years ago, and the beach has been growing ever since. Now she's four hundred meters from the water, and she's got a jackal in the wheelhouse. The old people say that when a man got off one of these ships, he'd kiss the sand, because he was saved. Then he'd walk up to the top of the dune, and he'd look. That's why it's called what it's called. Her crew's still with her. They come out when it's thick, and they walk up to the road and they ask me for water. I give it to them, and it runs straight through. It's the master who won't let them go. He's up on the bridge, and he's ringing for somebody to come. If I'd got the pages of the log, I could read it out over the radio, the way that it should've been done. And somebody's got to make him stop ringing.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "skeleton_letter",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "The Master of the Eduard",
+          "count": 1
+        }
+      ],
+      "reward_exp": 5130,
+      "reward_gold": 20520,
+      "accept_text": "He'll put a rocket up. Look at the ground when he does it, or you'll not see anything else for a minute.",
+      "turn_in_text": "'Four in the morning. Fog, and no soundings. I believe we are well clear of the land.' That's in a very neat hand.\n\nI've read out all of the names. There were nineteen, and I read them twice, and I gave the position. I said that it was a long way from anywhere, but that there's a road now.\n\nThey went past me at sundown, all of them together. They were walking along it. One of the young ones said that it was a good road.",
+      "unique_item_defs": [
+        {
+          "name": "Neat Hand of the Master",
+          "slot": "off_hand",
+          "item_level": 31,
+          "rarity": "rare",
+          "required_level": 27,
+          "weapon_type": "tome",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 14,
+            "crit_chance_spell": 4
+          },
+          "label": "Off-Hand (Int/SP)"
+        },
+        {
+          "name": "Wheelhouse Mantle",
+          "slot": "shoulder",
+          "item_level": 31,
+          "rarity": "rare",
+          "required_level": 27,
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 6
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_type": "cloth",
+          "armor_value": 43,
+          "label": "Cloth Shoulders (Int/Spi/Healing)"
+        },
+        {
+          "name": "Nineteen Names",
+          "slot": "neck",
+          "item_level": 31,
+          "rarity": "rare",
+          "required_level": 27,
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "defense_rating": 4
+          },
+          "label": "Necklace (Str/Sta)"
+        }
+      ],
+      "next_quest_id": "hz_skeleton_iron"
+    },
+    {
+      "quest_id": "hz_skeleton_iron",
+      "title": "The Heaviest Thing There Is (Elite)",
+      "giver_npc_id": "hz_skeleton_petrus",
+      "zone": "the_skeleton_coast",
+      "level_min": 27,
+      "level_max": 29,
+      "elite": true,
+      "description": "My uncle was a guide at the farm where they found the big one. You know, the meteorite. It's the largest in the world, and it's as big as a van, and it's flat on the top. It's solid iron. A man was plowing with an ox, and the plow stopped dead with a screech. He'd have been cross! It'd been lying there for eighty thousand years, and it was one hand below the grass. My uncle used to let the children climb up on it. Well, it's here. I don't know how. I'd say that when they were picking us up it was simply too heavy to put anywhere on purpose. It's at the end of my road, and it's hot, and it lifts up and it drops, and each time it drops I lose fifty meters. The grader's compass points straight at it. I've nothing big enough to move it, and nor did anybody else, ever. Will you go and have a word?",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Iron That Fell",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Fog Off the Benguela",
+          "count": 4
+        }
+      ],
+      "reward_exp": 5130,
+      "reward_gold": 20520,
+      "accept_text": "Take off anything loose that's made of iron, and put it in your pack. Then sit on your pack.",
+      "turn_in_text": "It's sitting down. I put my hand flat on it, and it's gone cold, and you can see your face.\n\nI've finished the road off there. I've made a bit of a circle, so that you can turn a car, and I've put a bench. It isn't Terrace Bay. But a road's got to go to something.\n\nI climbed up on it. My uncle never let me do that. He said that I was too big.",
+      "unique_item_defs": [
+        {
+          "name": "End-of-the-Road Sign",
+          "slot": "off_hand",
+          "item_level": 31,
+          "rarity": "rare",
+          "required_level": 27,
+          "weapon_type": "shield",
+          "primary_stats": {
+            "stamina": 14
+          },
+          "armor_value": 316,
+          "block_value": 36,
+          "label": "Shield (Str/Sta)"
+        },
+        {
+          "name": "Compass That Points at It",
+          "slot": "ring",
+          "item_level": 31,
+          "rarity": "rare",
+          "required_level": 27,
+          "primary_stats": {
+            "intellect": 7,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "spell_power": 7
+          },
+          "label": "Ring (Int/SP/Crit)"
+        },
+        {
+          "name": "Turning-Circle Greaves",
+          "slot": "legs",
+          "item_level": 31,
+          "rarity": "rare",
+          "required_level": 27,
+          "primary_stats": {
+            "strength": 12,
+            "stamina": 12
+          },
+          "armor_type": "mail",
+          "armor_value": 162,
+          "label": "Mail Legs (Str/Sta)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_tsingy_rope",
+      "title": "Slowly, Slowly",
+      "giver_npc_id": "hz_tsingy_hery",
+      "zone": "the_tsingy",
+      "level_min": 28,
+      "level_max": 30,
+      "elite": false,
+      "description": "I was a guide. You put a harness on people, and you clip them to the wire, and you take them through the middle of it. There are ladders, and there are bridges, and there's one place where you've got to take off your pack and breathe out. They all say the same thing when they get to the top. They don't say anything. It was the sea floor once, and the rain's been sharpening it ever since. The night that it happened, I'd left my harness on a hook, and in the morning I'd still got the hook. The bridges have come down. I want to put them back, for the ones who live on the top. There's a whole forest up there, and it can't get to the other half. The sifakas have been cutting up my rope to play with. They don't mean anything by it. The rock does, though. There's pieces that have snapped off, and they've gone looking for people to stand on.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "tsingy_rope",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Blade That Snapped",
+          "count": 5
+        }
+      ],
+      "reward_exp": 3058,
+      "reward_gold": 11704,
+      "accept_text": "You put the whole foot down flat, and then you put the weight on it. Don't ever grab. You'd open your hand.",
+      "turn_in_text": "That's eighty meters, if I tie the short bits. I've got a good knot for that. My grandfather had it off a sailor.\n\nThere was one sitting on that point there, and she watched me the whole time. She's got a baby on her back. I threw her an end of it, and she held on to it.\n\nI wouldn't say that she was helping. But she held on to it.",
+      "unique_item_defs": [
+        {
+          "name": "Grandfather's Knot",
+          "slot": "waist",
+          "item_level": 32,
+          "rarity": "rare",
+          "required_level": 28,
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "hit_rating": 5,
+            "crit_chance_physical": 5
+          },
+          "armor_type": "leather",
+          "armor_value": 72,
+          "label": "Leather Belt (Agi/Hit/Crit)"
+        },
+        {
+          "name": "Guide's Clip",
+          "slot": "ring",
+          "item_level": 32,
+          "rarity": "rare",
+          "required_level": 28,
+          "primary_stats": {
+            "agility": 5,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "label": "Ring (Agi/Int/AP)"
+        },
+        {
+          "name": "Whole-Foot Boots",
+          "slot": "feet",
+          "item_level": 32,
+          "rarity": "rare",
+          "required_level": 28,
+          "primary_stats": {
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "defense_rating": 6,
+            "dodge_rating": 4
+          },
+          "armor_type": "mail",
+          "armor_value": 116,
+          "label": "Mail Boots (Sta/Def)"
+        }
+      ],
+      "next_quest_id": "hz_tsingy_river"
+    },
+    {
+      "quest_id": "hz_tsingy_river",
+      "title": "The River Underneath",
+      "giver_npc_id": "hz_tsingy_hery",
+      "zone": "the_tsingy",
+      "level_min": 29,
+      "level_max": 31,
+      "elite": false,
+      "description": "It's all hollow, under here. The rain goes in at the top through the cracks, and it makes caves, and it makes a river, and it comes out in the blue hole over to the northeast. That's the only sweet water on the plateau. I send a bucket down on a string. Last week I pulled up the string. There've always been a few crocodiles in the caves. They go in when it's dry, and they sleep, and you step over them. I've done it, with nine Belgians behind me. But they're not sleeping now. They're in the hole, and they've got nothing to eat but whoever's thirsty. You'll see the geckos on the way, or rather you won't. They look like a dead leaf until you put your hand on it. They'd make you jump, and this isn't a place to jump.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Crocodile in the Cave River",
+          "count": 5
+        },
+        {
+          "type": "kill",
+          "target": "Leaf-Tailed Gecko",
+          "count": 5
+        }
+      ],
+      "reward_exp": 3168,
+      "reward_gold": 12122,
+      "accept_text": "If you see two red lights down there and they're close together, it's a small one. If they're a long way apart, then come away from the edge.",
+      "turn_in_text": "Oh, that's cold! That's rain that fell when I was a boy, that is. It takes that long to come down.\n\nThe sifakas have been already. They don't drink, you know, hardly at all, they get it from the leaves. They only came down to look at it.\n\nI've put a bucket out for the crocodiles as well. I've put it on the far side. They were here first.",
+      "unique_item_defs": [
+        {
+          "name": "String With No Bucket",
+          "slot": "two_hand",
+          "item_level": 33,
+          "rarity": "rare",
+          "required_level": 29,
+          "weapon_type": "polearm",
+          "primary_stats": {
+            "agility": 23,
+            "intellect": 23
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "weapon_damage_min": 83,
+          "weapon_damage_max": 112,
+          "attack_speed": 3.3,
+          "label": "Polearm (Agi/Int/AP)"
+        },
+        {
+          "name": "Dead-Leaf Hood",
+          "slot": "head",
+          "item_level": 33,
+          "rarity": "rare",
+          "required_level": 29,
+          "primary_stats": {
+            "agility": 8
+          },
+          "secondary_stats": {
+            "hit_rating": 6,
+            "crit_chance_physical": 6
+          },
+          "armor_type": "leather",
+          "armor_value": 91,
+          "label": "Leather Helm (Agi/Hit/Crit)"
+        },
+        {
+          "name": "Sweet-Water Sash",
+          "slot": "waist",
+          "item_level": 33,
+          "rarity": "rare",
+          "required_level": 29,
+          "primary_stats": {
+            "stamina": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 11
+          },
+          "armor_type": "cloth",
+          "armor_value": 37,
+          "label": "Cloth Belt (Int/Spi/Healing)"
+        }
+      ],
+      "next_quest_id": "hz_tsingy_bird"
+    },
+    {
+      "quest_id": "hz_tsingy_bird",
+      "title": "The Biggest Bird There Ever Was (Elite)",
+      "giver_npc_id": "hz_tsingy_hery",
+      "zone": "the_tsingy",
+      "level_min": 30,
+      "level_max": 32,
+      "elite": true,
+      "description": "In the town there's a shop, and it's got an egg in the window. It's as big as my head. It's bigger, it's as big as a bucket. That's the vorompatra. She was taller than that ladder, and she weighed as much as a cow and a half, and she couldn't fly, and she ate fruit. She lived here for longer than there'd been people. Then there were people, and she'd gone inside a few hundred years. We did that. I always told the visitors, I didn't leave it out. She's in the hanging forest. I saw her. I sat down on the rock without looking, and I've got the holes to show for it. There's one egg, and there's a pair of fossas after it, and she'll come at anything that gets close, because the last time that something with two legs came close, she lost all the rest of them. Drive off the fossas. She won't let you do it quietly. Only don't kill her. I couldn't explain that to anybody.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Vorompatra",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Fossa",
+          "count": 4
+        }
+      ],
+      "reward_exp": 5700,
+      "reward_gold": 22800,
+      "accept_text": "She'll give you one warning. It's very low, and you'll feel it in your stomach.",
+      "turn_in_text": "She's sat back down on it? And she let you walk away? Then I'll not go near her, and I'll not tell a soul.\n\nI've been thinking about that shop. He wanted four hundred thousand for it, and it was empty. I used to stand and look at it on my way to work.\n\nThis one isn't empty. I put my ear to the ground, over behind the big tree. You can hear it tapping.",
+      "unique_item_defs": [
+        {
+          "name": "Tapping From Inside",
+          "slot": "neck",
+          "item_level": 34,
+          "rarity": "rare",
+          "required_level": 30,
+          "primary_stats": {
+            "stamina": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 10
+          },
+          "label": "Necklace (Int/Spi/Healing)"
+        },
+        {
+          "name": "Fossa-Claw",
+          "slot": "main_hand",
+          "item_level": 34,
+          "rarity": "rare",
+          "required_level": 30,
+          "weapon_type": "fist_weapon",
+          "primary_stats": {
+            "strength": 12,
+            "agility": 12
+          },
+          "weapon_damage_min": 63,
+          "weapon_damage_max": 85,
+          "attack_speed": 1.8,
+          "label": "Fist (Str/Agi)"
+        },
+        {
+          "name": "Seat of Hery's Trousers",
+          "slot": "legs",
+          "item_level": 34,
+          "rarity": "rare",
+          "required_level": 30,
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 14
+          },
+          "secondary_stats": {
+            "defense_rating": 7
+          },
+          "armor_type": "mail",
+          "armor_value": 178,
+          "label": "Mail Legs (Str/Sta)"
+        }
+      ],
+      "next_quest_id": "hz_tsingy_stone"
+    },
+    {
+      "quest_id": "hz_tsingy_stone",
+      "title": "Where You Walk on Tiptoe (Elite)",
+      "giver_npc_id": "hz_tsingy_hery",
+      "zone": "the_tsingy",
+      "level_min": 30,
+      "level_max": 32,
+      "elite": true,
+      "description": "If you hit it, it rings. Go on, that one there, with your knuckle. Every blade's got a different note, and if you know them you can find your way in the dark. My father taught it to me. He'd stand at the bottom, and he'd say, 'Where are you?' and I'd knock, and he'd know. There's one up on the high points that's wrong. It's a whole row of them, all joined together at the root, and it's been moving over at night and shutting the cracks. It shut the one that goes to the hanging forest. If it shuts the rest, then that's the sifakas on one side and their fruit on the other. I've knocked on it, and it doesn't ring, it growls. I'd put the last bridge up tomorrow, if I could be sure that there'd be another side to tie it to.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Stone You Walk on Tiptoe",
+          "count": 1
+        }
+      ],
+      "reward_exp": 5700,
+      "reward_gold": 22800,
+      "accept_text": "Don't go in between two of them, not even for a second. You'll hear it change its note before it closes.",
+      "turn_in_text": "Listen to this. I'm going to knock, and you tell me.\n\nThat's an A! That's a perfect A, it's as clear as a glass. It's let go of the crack, and there's a wind coming through.\n\nThe bridge is up. I went over it, and I looked back, and there were eleven of them sitting in a row behind me, and they were all waiting for their turn. They're not frightened of the drop. They wanted to see how you did it.",
+      "unique_item_defs": [
+        {
+          "name": "Perfect A",
+          "slot": "main_hand",
+          "item_level": 34,
+          "rarity": "rare",
+          "required_level": 30,
+          "weapon_type": "mace_1h",
+          "primary_stats": {
+            "strength": 10,
+            "stamina": 12
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "weapon_damage_min": 63,
+          "weapon_damage_max": 85,
+          "attack_speed": 2.6,
+          "label": "Mace (Str/Sta)"
+        },
+        {
+          "name": "Last-Bridge Hauberk",
+          "slot": "chest",
+          "item_level": 34,
+          "rarity": "rare",
+          "required_level": 30,
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_type": "mail",
+          "armor_value": 178,
+          "label": "Mail Chest (Agi/Int/AP)"
+        },
+        {
+          "name": "Eleven in a Row",
+          "slot": "shoulder",
+          "item_level": 34,
+          "rarity": "rare",
+          "required_level": 30,
+          "primary_stats": {
+            "intellect": 11,
+            "spirit": 11
+          },
+          "armor_type": "cloth",
+          "armor_value": 47,
+          "label": "Cloth Shoulders (Int/Spi)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_flooded_seeds",
+      "title": "What the River Carries",
+      "giver_npc_id": "hz_flooded_iracema",
+      "zone": "the_flooded_forest",
+      "level_min": 47,
+      "level_max": 49,
+      "elite": false,
+      "description": "For half of the year I walk to my garden, and for the other half I paddle over the top of it. That's the igapo. The river comes up as high as a house, and it stays for six months, and the trees stand there in it and hold their breath. And that's when they fruit! They drop it in the water, and the fish come in between the branches and eat it, and they carry the seeds away. There are fish up in the trees, my child. My grandson thought that was the way it was everywhere. The water isn't going anywhere, down here. It goes around. So the seeds come around too, and they've nowhere to land, and it's always the same ones. Those smelly birds are hoarding them. If you fetch me some, I'll put them in the ground with my own hand, up on the island. You'll have to cut back the strangler figs. They've got no manners, they've started taking the trees while they're still in leaf.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "flooded_seed",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Fig With Its Arms Full",
+          "count": 5
+        }
+      ],
+      "reward_exp": 5134,
+      "reward_gold": 19646,
+      "accept_text": "You'll smell the bird before you see it. It's like a cow that's been eating flowers.",
+      "turn_in_text": "That's a rubber tree, and that's a cedar. That's an ucuuba. And I don't know that one, and I'm seventy-four, and I know them all.\n\nI'll put it by the step. Then I'll be there when it comes up, and I can ask it.\n\nMy grandson would have eaten it. He ate everything. He'll be eleven now, and he'll be eating them out of house and home.",
+      "unique_item_defs": [
+        {
+          "name": "Seed Nobody Knows",
+          "slot": "neck",
+          "item_level": 51,
+          "rarity": "rare",
+          "required_level": 47,
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 6
+          },
+          "secondary_stats": {
+            "healing_power": 19,
+            "crit_chance_spell": 5
+          },
+          "label": "Necklace (Int/Spi)"
+        },
+        {
+          "name": "Fig-Cutter's Blade",
+          "slot": "main_hand",
+          "item_level": 51,
+          "rarity": "rare",
+          "required_level": 47,
+          "weapon_type": "sword_1h",
+          "primary_stats": {
+            "strength": 17,
+            "agility": 17
+          },
+          "weapon_damage_min": 90,
+          "weapon_damage_max": 122,
+          "attack_speed": 2.4,
+          "label": "Sword (Str/Agi)"
+        },
+        {
+          "name": "High-Garden Gloves",
+          "slot": "hands",
+          "item_level": 51,
+          "rarity": "rare",
+          "required_level": 47,
+          "primary_stats": {
+            "stamina": 10,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_type": "cloth",
+          "armor_value": 57,
+          "label": "Cloth Gloves (Int/Spi/Healing)"
+        }
+      ],
+      "next_quest_id": "hz_flooded_boto"
+    },
+    {
+      "quest_id": "hz_flooded_boto",
+      "title": "The Man in the White Hat",
+      "giver_npc_id": "hz_flooded_iracema",
+      "zone": "the_flooded_forest",
+      "level_min": 48,
+      "level_max": 50,
+      "elite": false,
+      "description": "There's a pink dolphin in this river. We call him the boto. On a night when there's a party, he comes up out of the water, and he's a handsome man in a white suit, and he keeps his hat on, because he's still got a hole in the top of his head. He dances with all the girls, and in the morning he's gone. I danced with somebody like that in 1969. My mother asked me about his hat. I've told you, you don't know who's in the water. He comes by the step at sundown, and he breathes out, and I say good evening. He's not been for a week. The big caimans have moved into the black water, and they're as long as a canoe, and they hiss at him. And the pirarucu have got up into his channel, and those are the size of a man, and they're in a mood. He's an old gentleman now. I don't like to think of him being hissed at.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Black Caiman",
+          "count": 5
+        },
+        {
+          "type": "kill",
+          "target": "Pirarucu",
+          "count": 4
+        }
+      ],
+      "reward_exp": 5244,
+      "reward_gold": 20064,
+      "accept_text": "Don't get between a mother caiman and the bank. I'd say the same about any mother, but this one's got more teeth.",
+      "turn_in_text": "Shh, he's there, by the post. Did you hear it?\n\nGood evening, you old thing! You're a week late!\n\nHe's got a scar on his back, on the left-hand side. The one that I danced with had one just there, I'd felt it through his shirt. I've never told that to anybody. You can have it, you've earned it.",
+      "unique_item_defs": [
+        {
+          "name": "White Hat",
+          "slot": "head",
+          "item_level": 52,
+          "rarity": "rare",
+          "required_level": 48,
+          "primary_stats": {
+            "intellect": 15,
+            "stamina": 15
+          },
+          "secondary_stats": {
+            "spell_power": 16
+          },
+          "armor_type": "cloth",
+          "armor_value": 72,
+          "label": "Cloth Helm (Int/SP/Crit)"
+        },
+        {
+          "name": "Caiman-Bank Leggings",
+          "slot": "legs",
+          "item_level": 52,
+          "rarity": "rare",
+          "required_level": 48,
+          "primary_stats": {
+            "agility": 20,
+            "stamina": 20
+          },
+          "armor_type": "leather",
+          "armor_value": 170,
+          "label": "Leather Legs (Agi/Sta)"
+        },
+        {
+          "name": "Pirarucu-Scale Bulwark",
+          "slot": "off_hand",
+          "item_level": 52,
+          "rarity": "rare",
+          "required_level": 48,
+          "weapon_type": "shield",
+          "primary_stats": {
+            "stamina": 20
+          },
+          "armor_value": 530,
+          "block_value": 61,
+          "label": "Shield (Sta/Def)",
+          "secondary_stats": {
+            "dodge_rating": 8,
+            "parry_rating": 6
+          }
+        }
+      ],
+      "next_quest_id": "hz_flooded_boiuna"
+    },
+    {
+      "quest_id": "hz_flooded_boiuna",
+      "title": "Two Lamps on the Water (Elite)",
+      "giver_npc_id": "hz_flooded_iracema",
+      "zone": "the_flooded_forest",
+      "level_min": 49,
+      "level_max": 51,
+      "elite": true,
+      "description": "If you're out at night, and you see two lights coming up the river, and they're low down, and they're a good way apart, then you'll think that it's a steamer. You'll think, 'That's good, they'll give me a tow.' My husband's brother rowed toward them. We found the oar. It's the Boiuna. She's the black snake, she's the mother of the river, and when she turns over in her sleep then the bank falls in. She's in the big pool on the west side. It's a small river now, it only goes around, and she can't stretch out. Each time that she's gone by the bank's a bit further back, and I've moved the house twice. I wouldn't ask you to kill her. I don't believe that you could. I'd ask you to make her go to the bottom and lie down. When she's asleep the water's like glass.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Boiuna",
+          "count": 1
+        }
+      ],
+      "reward_exp": 9310,
+      "reward_gold": 37240,
+      "accept_text": "When the lights go out she's not gone away. She's shut her eyes, and it's because she's underneath you.",
+      "turn_in_text": "It's gone flat. Look at that, you could put your cup down on it.\n\nI'll tell you what my grandmother told me. It isn't the snake that you've got to be frightened of. She's only big. You've got to be frightened of not looking, on a dark night, because you want it to be a boat so much.\n\nI put a candle on the water for his brother. It went around once, and it came back, and it'd still not blown out.",
+      "unique_item_defs": [
+        {
+          "name": "Brother's Oar",
+          "slot": "two_hand",
+          "item_level": 53,
+          "rarity": "rare",
+          "required_level": 49,
+          "weapon_type": "mace_2h",
+          "primary_stats": {
+            "strength": 40,
+            "stamina": 40
+          },
+          "weapon_damage_min": 126,
+          "weapon_damage_max": 170,
+          "attack_speed": 3.6,
+          "label": "Two-Hand Mace (Str/Sta)"
+        },
+        {
+          "name": "Glass-Water Ring",
+          "slot": "ring",
+          "item_level": 53,
+          "rarity": "rare",
+          "required_level": 49,
+          "primary_stats": {
+            "intellect": 13,
+            "spirit": 13
+          },
+          "label": "Ring (Int/Spi)"
+        },
+        {
+          "name": "Black-River Hauberk",
+          "slot": "chest",
+          "item_level": 53,
+          "rarity": "rare",
+          "required_level": 49,
+          "primary_stats": {
+            "agility": 15,
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "attack_power": 25
+          },
+          "armor_type": "mail",
+          "armor_value": 278,
+          "label": "Mail Chest (Agi/Int/AP)"
+        }
+      ],
+      "next_quest_id": "hz_flooded_mark"
+    },
+    {
+      "quest_id": "hz_flooded_mark",
+      "title": "As High as the House (Elite)",
+      "giver_npc_id": "hz_flooded_iracema",
+      "zone": "the_flooded_forest",
+      "level_min": 49,
+      "level_max": 51,
+      "elite": true,
+      "description": "Look up at that trunk. You see where it's dark, and then it's pale? It's all to the one line, right through the forest. That's as high as the river gets. When I was a girl my father cut a mark in the doorpost each year, with the date on it, and we'd all guess. The biggest was in fifty-three, and he had to stand on the table. The river does it because of the rain a thousand miles off, and it goes down again because it's got a sea to go to. This one's got nowhere to go. It's been coming up behind the drowned trees, and it's not stopping at the line. It's got a whole flood in it that hasn't been let down for years. When it comes, it won't be a flood, it'll be a wall, and it'll take the landing and my island and that seed. It wants to go down. Every river does. You'd only be helping it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Mark Thirty Feet Up",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Slack Water",
+          "count": 5
+        }
+      ],
+      "reward_exp": 9310,
+      "reward_gold": 37240,
+      "accept_text": "Keep one hand on a tree. They've been doing this for a lot longer than you have.",
+      "turn_in_text": "Listen to that. That's the sound I've been waiting for, it's the trees dripping.\n\nIt's going down. It's already down past the first branch. By next month I'll have my garden back, and it'll have all of that good black mud on it, and I'll walk there in my bare feet.\n\nI've cut the mark. I didn't need the table. You cut yours underneath it, that's where the visitors go. There's a bit of a gap above you. I'm keeping that one for my grandson.",
+      "unique_item_defs": [
+        {
+          "name": "Doorpost Knife",
+          "slot": "main_hand",
+          "item_level": 53,
+          "rarity": "rare",
+          "required_level": 49,
+          "weapon_type": "dagger",
+          "primary_stats": {
+            "agility": 12
+          },
+          "secondary_stats": {
+            "hit_rating": 9,
+            "crit_chance_physical": 9
+          },
+          "weapon_damage_min": 93,
+          "weapon_damage_max": 126,
+          "attack_speed": 1.7,
+          "label": "Dagger (Agi/Hit/Crit)"
+        },
+        {
+          "name": "Good Black Mud",
+          "slot": "feet",
+          "item_level": 53,
+          "rarity": "rare",
+          "required_level": 49,
+          "primary_stats": {
+            "strength": 12,
+            "stamina": 15
+          },
+          "secondary_stats": {
+            "defense_rating": 8
+          },
+          "armor_type": "plate",
+          "armor_value": 289,
+          "label": "Plate Boots (Str/Sta)"
+        },
+        {
+          "name": "Barefoot-Garden Robe",
+          "slot": "chest",
+          "item_level": 53,
+          "rarity": "rare",
+          "required_level": 49,
+          "primary_stats": {
+            "intellect": 13,
+            "spirit": 13
+          },
+          "secondary_stats": {
+            "healing_power": 33
+          },
+          "armor_type": "cloth",
+          "armor_value": 86,
+          "label": "Cloth Chest (Int/Spi/Healing)"
+        }
+      ],
+      "next_quest_id": null
     }
   ]
 }

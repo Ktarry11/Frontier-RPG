@@ -153,12 +153,16 @@
       "required_level": 51,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 24
+        "stamina": 21
       },
       "armor_value": 550,
       "block_value": 64,
       "stat_template": "str_physical",
-      "item_id": "hin_grandfathers_front_door"
+      "item_id": "hin_grandfathers_front_door",
+      "secondary_stats": {
+        "defense_rating": 11,
+        "parry_rating": 7
+      }
     },
     {
       "name": "Snapjaw Greaves",
@@ -307,11 +311,12 @@
       "rarity": "rare",
       "required_level": 50,
       "primary_stats": {
-        "agility": 15,
-        "intellect": 15
+        "agility": 13,
+        "intellect": 13
       },
       "secondary_stats": {
-        "attack_power": 25
+        "attack_power": 24,
+        "crit_chance_physical": 7
       },
       "armor_type": "mail",
       "armor_value": 278,
