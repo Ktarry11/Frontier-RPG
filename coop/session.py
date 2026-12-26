@@ -466,7 +466,19 @@ class Session:
             self._system(f"You've lost touch with the host ({why}).")
 
     def _hello(self):
-        return {"t": "hello", "v": PROTOCOL, "id": self.id, "name": self._name}
+        return {"t": "hello", "v": PROTOCOL, "id": self.id, "name": self._name, "build": self._build()}
+
+    @staticmethod
+    def _build():
+        from world.build_info import local_build
+        return list(local_build())
+
+    def _warn_build(self, name, theirs):
+        """A friend on another update can still play; both sides are told, once, when they join."""
+        from world.build_info import different
+        why = different(theirs) if theirs else None
+        if why:
+            self._system(f"{name}'s game is a different version from yours. {why}")
 
     def _handle(self, tag, msg):
         t = msg.get("t")
@@ -526,8 +538,9 @@ class Session:
                                                      "gender": q.gender, "variant": q.variant, "hp": q.hp,
                                                      "mhp": q.mhp},
                                               (q.zone, q.x, q.y, q.facing, q.busy)))
-            c.send({"t": "welcome", "id": pid, "players": players})
+            c.send({"t": "welcome", "id": pid, "players": players, "build": self._build()})
             self._system(f"{p.name} joined.")
+            self._warn_build(p.name, msg.get("build"))
             self._broadcast({"t": "joined", "from": pid, "name": p.name}, skip=tag)
             return
         pid = c.player_id
@@ -574,6 +587,7 @@ class Session:
                     self._apply(card["id"], dict(card["pos"], t="pos"))
             names = ", ".join(p.name for p in self.peers.values())
             self._system(f"You've joined the game. Here now: {names}." if names else "You've joined the game.")
+            self._warn_build(self.host_name or "The host", msg.get("build"))
             return
         if t == "full":
             self.stop(quiet=True)

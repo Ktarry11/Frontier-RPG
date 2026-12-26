@@ -74,20 +74,21 @@ def local_build():
         return _local
 
     # 1. a real git clone - the normal case for both of us
-    stamp = _git("log", "-1", "--format=%h|%cd", "--date=format:%Y-%m-%d")
+    stamp = _git("log", "-1", "--format=%H|%cd", "--date=format:%Y-%m-%d")
     if stamp and "|" in stamp:
         short, date = stamp.split("|", 1)
-        _local = (short, date)
+        _local = (short[:10], date)
         return _local
 
-    # 2. a BUILD.txt written when a copy was packaged, same format
+    # 2. BUILD.txt. GitHub fills it in with the commit when it makes a zip (.gitattributes, export-subst: 26 Dec 2026), so
+    #    somebody with a download and somebody with a clone read the same number
     build_file = ROOT / "BUILD.txt"
     try:
         if build_file.exists():
             text = build_file.read_text(encoding="utf-8").strip()
-            if "|" in text:
+            if "|" in text and not text.startswith("$"):
                 short, date = text.split("|", 1)
-                _local = (short.strip(), date.strip())
+                _local = (short.strip()[:10], date.strip())
                 return _local
     except OSError:
         pass
@@ -100,6 +101,18 @@ def local_build():
     except (OSError, ValueError):
         _local = ("unknown", "unknown")
     return _local
+
+
+def different(theirs):
+    """What to tell somebody whose friend's on another update, or None. `theirs` is the friend's [build, date]; a copy that can't say which it is isn't
+    called different (Kyle, 26 Dec 2026: "How sensitive does our game need to be to play co-op? 100% identical versions?")."""
+    try:
+        mine, theirs = local_build(), (str(theirs[0])[:10], str(theirs[1])[:10])
+    except (TypeError, IndexError, KeyError):
+        return None
+    if mine[0] in ("local", "unknown") or theirs[0] in ("local", "unknown", "") or mine[0] == theirs[0]:
+        return None
+    return f"You have build {mine[0]} from {mine[1]}, and they have {theirs[0]} from {theirs[1]}. New places, fights and items might not work together until you're both on the same one."
 
 
 def _check_remote():
