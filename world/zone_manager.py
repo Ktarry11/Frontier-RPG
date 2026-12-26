@@ -667,6 +667,13 @@ class ZoneManager:
             leave_if_away(self, zone_name)
         except Exception as exc:             # noqa: BLE001
             print(f"WARNING: town visit hook failed: {exc}")
+        try:                                 # the walk out of a dungeon finder's run goes back to where you asked (world/dungeon_finder.py)
+            from world.dungeon_finder import way_out
+            back = way_out(getattr(leaving, "name", None), zone_name, via_portal)
+            if back:
+                (zone_name, spawn_x, spawn_y), via_portal = back, False
+        except Exception as exc:             # noqa: BLE001
+            print(f"WARNING: dungeon finder hook failed: {exc}")
         new_zone = self.get_zone_by_name(zone_name)
         if new_zone:
             try:                             # leaving the Unmapped any way but its gate ends the run
@@ -828,6 +835,11 @@ class ZoneManager:
                 recruit_mail.meet(party, new_zone)
 
             self._enforce_asher_leash(leaving, new_zone)
+            try:                             # out of the dungeons: the finder's run is over, and everybody it found goes home
+                from world.dungeon_finder import on_zone_change as _finder_zone
+                _finder_zone(new_zone.name, party)
+            except Exception as exc:         # noqa: BLE001
+                print(f"WARNING: dungeon finder hook failed: {exc}")
 
             # Entering a cave lays out a fresh set of fixed spawns; leaving
             # clears them. Because populate() wipes the previous layout, this

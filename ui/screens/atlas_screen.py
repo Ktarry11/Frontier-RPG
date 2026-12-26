@@ -29,6 +29,13 @@ RARITY = {"common": (235, 235, 235), "uncommon": (30, 255, 0), "rare": (0, 112, 
 PANEL, PANEL_EDGE, SELECTED = (18, 18, 26), (60, 60, 78), (44, 52, 78)
 
 
+class _Role:
+    """Just enough of a person to draw their role badge (combat/party_role.draw_role_icon)."""
+
+    def __init__(self, role):
+        self.party_role = role
+
+
 class AtlasScreen(BaseScreen):
     def __init__(self, state_manager, icon_ui_helper=None):
         super().__init__(state_manager)
@@ -44,6 +51,11 @@ class AtlasScreen(BaseScreen):
         self.drop_rects = []          # (rect, item name) for the found drops: hover shows the item's card
         self._items = {}              # (boss, diff, name) -> Item, built once
         self._page_h = 0
+        # THE DUNGEON FINDER (world/dungeon_finder.py): the button on a cleared dungeon's page, and who it's found
+        self.find_rect = None
+        self.offer = None             # {"d", "diff", "found", "no": ids you've said no to} while it's asking you
+        self.offer_rects = []         # [(rect, "go" | "again" | "no")]
+        self.finder_line = ""
 
     # ------------------------------------------------------------ data
     def _visible(self):
@@ -101,6 +113,9 @@ class AtlasScreen(BaseScreen):
 
     # ------------------------------------------------------------ input
     def handle_event(self, event):
+        if self.offer is not None:
+            self._offer_event(event)
+            return
         new = self.bar.handle_event(event, self.scroll)
         if new is not None:
             self.scroll = new
@@ -129,8 +144,11 @@ class AtlasScreen(BaseScreen):
             return
         for rect, run in self.rows:
             if rect.collidepoint(pos):
-                self.run, self.boss, self.page_scroll = run, None, 0
+                self.run, self.boss, self.page_scroll, self.finder_line = run, None, 0, ""
                 return
+        if self.find_rect and self.find_rect.collidepoint(pos):
+            self._ask_finder(self._entry(self.run))
+            return
         if self.back_rect and self.back_rect.collidepoint(pos):
             self.boss, self.page_scroll = None, 0
             return
@@ -142,6 +160,81 @@ class AtlasScreen(BaseScreen):
             if rect.collidepoint(pos):
                 self.boss, self.page_scroll = boss, 0
                 return
+
+    # ------------------------------------------------------------ the dungeon finder
+    def _ask_finder(self, d):
+        from world import dungeon_finder as finder
+        no = finder.why_not(d, self.diff, self.state_manager)
+        if no:
+            self.finder_line = no
+            return
+        self.finder_line = ""
+        self.offer = {"d": d, "diff": self.diff, "found": finder.pick(self.state_manager.get_party()), "no": set()}
+
+    def _offer_event(self, event):
+        from world import dungeon_finder as finder
+        said = None
+        if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
+            said = "no"
+        elif event.type == pygame.KEYDOWN and event.key in (pygame.K_RETURN, pygame.K_SPACE):
+            said = "go"
+        elif event.type == pygame.MOUSEBUTTONDOWN and getattr(event, "button", 1) == 1:
+            said = next((what for rect, what in self.offer_rects if rect.collidepoint(event.pos)), None)
+        o = self.offer
+        if said == "no":
+            self.offer = None
+        elif said == "again":
+            for f in o["found"]:
+                if f["kind"] != "bench":
+                    o["no"].add(f["who"]["id"] if f["kind"] == "stranger" else f["who"].recruit_id)
+            o["found"] = finder.pick(self.state_manager.get_party(), but=o["no"])
+        elif said == "go":
+            self.offer = None
+            ok, line = finder.go(self.state_manager, o["d"], o["diff"], o["found"])
+            if not ok:
+                self.finder_line = line
+                return
+            world = self.state_manager.states.get(GameState.OVERWORLD)
+            if world is not None and hasattr(world, "_notify"):
+                world._notify(line, (150, 210, 255), duration=6.0)
+            self.state_manager.transition_to(GameState.OVERWORLD)
+
+    def _render_offer(self, screen):
+        """Who's coming, before anybody goes anywhere."""
+        from combat.party_role import LABEL, draw_role_icon, role_of
+        from ui.recruit_portrait import get_recruit_face
+        from world import atlas
+        o, party = self.offer, self.state_manager.get_party()
+        scrim = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.SRCALPHA)
+        scrim.fill((4, 6, 14, 190))
+        screen.blit(scrim, (0, 0))
+        box = pygame.Rect(0, 0, 640, 496)
+        box.center = (SCREEN_WIDTH // 2, SCREEN_HEIGHT // 2)
+        kit.panel(screen, box, "case", 0.36, shadow=True, clasp=False, sheer=64)
+        name = atlas.display_name(o["d"]["run"]) + (" (Heroic)" if o["diff"] == "heroic" else "")
+        self.renderer.draw_text(screen, self.renderer.truncate(name, box.w - 60, size="large"), (box.centerx, box.y + 26), size="large", color=COLOR_GOLD, center=True)
+        rows = [(m.name, role_of(m), "You" if m is party.player else f"Level {m.level} {m.char_class}, with you already", getattr(m, "recruit_id", None), GREY) for m in party.members]
+        rows += [(f["name"], f["role"], f["about"], f["who"].recruit_id if f["kind"] != "stranger" else None, GREEN) for f in o["found"]]
+        y = box.y + 76
+        for who, role, about, rid, tone in rows[:5]:
+            r = pygame.Rect(box.x + 34, y, box.w - 68, 58)
+            kit.plate(screen, r, PANEL, PANEL_EDGE)
+            face = get_recruit_face(rid, 46) if rid else None
+            if face is not None:
+                screen.blit(face, (r.x + 8, r.y + 6))
+            draw_role_icon(screen, _Role(role), pygame.Rect(r.x + 64, r.y + 14, 30, 30))
+            self.renderer.draw_text(screen, who, (r.x + 106, r.y + 8), color=COLOR_WHITE)
+            self.renderer.draw_text(screen, about, (r.x + 106, r.y + 32), size="small", color=tone)
+            self.renderer.draw_text(screen, LABEL[role], (r.right - 74, r.y + 19), color=GOLD)
+            y += 64
+        self.offer_rects = []
+        labels = [("go", "Go")] + ([("again", "Somebody else")] if any(f["kind"] != "bench" for f in o["found"]) else []) + [("no", "Never mind")]
+        x = box.centerx - (len(labels) * 176 - 14) // 2
+        for what, label in labels:
+            r = pygame.Rect(x, box.bottom - 72, 162, 44)
+            self.renderer.draw_button(screen, r, label)
+            self.offer_rects.append((r, what))
+            x += 176
 
     # ------------------------------------------------------------ drawing
     def render(self, screen):
@@ -159,7 +252,7 @@ class AtlasScreen(BaseScreen):
             self.run = vis[0]["run"]
         self._list(screen, vis, rec)
         d = self._entry(self.run) if self.run else None
-        self.boss_rects, self.tab_rects, self.back_rect, self.drop_rects = [], [], None, []
+        self.boss_rects, self.tab_rects, self.back_rect, self.drop_rects, self.find_rect = [], [], None, [], None
         page = pygame.Rect(PAGE_X, TOP, PAGE_W, SCREEN_HEIGHT - TOP - 20)
         kit.plate(screen, page, PANEL, PANEL_EDGE)
         if d is None:
@@ -173,6 +266,9 @@ class AtlasScreen(BaseScreen):
             y = self._dungeon_page(screen, d, rec, page, y)
         screen.set_clip(clip)
         self._page_h = max(0, (y + self.page_scroll) - (page.bottom - 20))
+        if self.offer is not None:
+            self._render_offer(screen)
+            return
         self._hover(screen, page)
 
     def _hover(self, screen, page):
@@ -242,6 +338,12 @@ class AtlasScreen(BaseScreen):
         y = self._wrap(screen, story or "Its story hasn't been written into the Atlas yet.", x, y, w,
                        color=COLOR_WHITE if story else DIM) + 10
         y = self._tabs(screen, x, y, self._diffs(d))
+        from world import dungeon_finder as finder
+        if finder.offered(d, self.diff):
+            self.find_rect = pygame.Rect(page.right - 18 - 170, y - 50, 170, 36)
+            self.renderer.draw_button(screen, self.find_rect, "Find a group", color=(58, 92, 66))
+            if self.finder_line:
+                y = self._wrap(screen, self.finder_line, x, y, w, color=(240, 170, 140), size="small", gap=19) + 6
         if self.diff == "mythic":
             y = self._mythic_page(screen, d, x, y, w)
         rules = rec.rules.get(d["run"]) or []

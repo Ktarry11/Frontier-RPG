@@ -222,6 +222,8 @@ class GameStateManager:
         from world.unmapped.run import UNMAPPED_ZONE
         get_bond_manager().on_wipe(party, at_dungeon_door=bool(here and is_dungeon(here)),
                                    unmapped=fell_in == UNMAPPED_ZONE)
+        from world import dungeon_finder
+        dungeon_finder.on_fight(party, False, None)
         # the combat screen goes to the spirit healer's screen (ui/screens/spirit_rest_screen.py) with these
         # numbers, so there's no overworld toast saying the same thing a second time
         return self.last_wipe["lines"]

@@ -7,6 +7,12 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 25 Dec 2026 (the dungeon finder)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Kyle: "a dungeon finder for Dungeons you've already done... For when players are feeling lazy" | `world/dungeon_finder.py`, on the pages of the Dungeon Atlas. A cleared dungeon (Normal or Heroic, never a hidden place, a raid or a mythic) has a button on its page. It fills whatever your party's missing from your bench, then friends, then 28 strangers in their own gear (`data/npcs/finder_strangers.json`), puts you inside the door, and puts you back where you were when you walk out | `qa_dungeon_finder` |
+
 ## 25 Dec 2026 (Auto-Battle)
 
 | What was wrong | What fixed it | Guard |
