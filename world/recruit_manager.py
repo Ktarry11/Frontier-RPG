@@ -241,7 +241,7 @@ class RecruitNPC:
             return False
         if not self._faction_gate_met():
             return False
-        if self.recruit_id != "asher_coleman":
+        if self.recruit_id != "asher":
             return True
 
         from world.quest_manager import get_quest_manager
@@ -289,7 +289,7 @@ class RecruitNPC:
         # loadout the player can never alter - see _build_asher_kit for the
         # full rationale. Every other recruit falls through to the normal
         # path below unaffected.
-        if self.recruit_id == "asher_coleman":
+        if self.recruit_id == "asher":
             self._build_asher_kit(char)
             return char
 
@@ -342,19 +342,27 @@ class RecruitNPC:
         try:
             with open(_abilities_dir() / "asher_unique.json", "r", encoding="utf-8") as f:
                 data = json.load(f)
+            from world.asher import power
+            much = power(char.level)                       # he gets a lot stronger (world/asher.py)
             for entry in data.get("abilities", []):
-                book.add_ability(_ability_from_data(entry))
+                if entry["ranks"][0]["level_req"] > max(5, char.level):
+                    continue
+                ability = _ability_from_data(entry)
+                if much != 1.0 and entry["effect_type"] != "buff":
+                    ability.power_scale = much
+                book.add_ability(ability)
         except Exception:
             pass  # fails soft to an empty book rather than crashing recruitment
         char.ability_book = book
 
-        # His bar is EXACTLY his two abilities. Character.__init__ had already auto-filled the bar with the
+        # His bar is EXACTLY his own abilities. Character.__init__ had already auto-filled the bar with the
         # generic Paladin list; those ids are not in this book, so they crashed the combat screen
         # (ability_book.get_ability() -> None) and showed up as blank "?" blocks on the skills screen.
         if hasattr(char, "hotbar"):
             size = max(len(char.hotbar), 20)
-            char.hotbar = ["asher_wrath", "asher_resignation"] + [None] * (size - 2)
-            char.hotbar_autofilled_ids = {"asher_wrath", "asher_resignation"}
+            mine = [a.ability_id for a in book.get_all_abilities()]
+            char.hotbar = mine + [None] * (size - len(mine))
+            char.hotbar_autofilled_ids = set(mine)
         if hasattr(char, "extra_slots"):
             char.extra_slots = [None] * len(char.extra_slots)
 
@@ -398,7 +406,7 @@ class RecruitNPC:
                 # random pick, so his breastplate came out plate11 on one build and plate14 on
                 # the next and nobody could tell because a save keeps whatever it rolled. Kyle
                 # already asked for exactly this on the mace below; the armour never got it.
-                icon_id=pick_armor_icon(slot, "plate", seed=f"asher_coleman:{slot}"),
+                icon_id=pick_armor_icon(slot, "plate", seed=f"asher:{slot}"),
             )
 
         chest = armor_item("chest", {"strength": 2, "stamina": 1}, "Family Breastplate")
@@ -423,11 +431,7 @@ class RecruitNPC:
             icon_id="gear_inv_hammer_05",
         )
 
-        # The ring: white (common), zero stats on purpose - this is not
-        # gear, it's the one object in his kit that belongs to Rachel and
-        # not to the mission. Never explained in dialogue pre-reveal (see
-        # the handoff profile, Section 7) - players should be free to form
-        # their own theories about it long before any answer exists.
+        # The ring: white (common), with no stats on purpose. It isn't gear.
         ring = Item(
             item_id=f"asher_ring_{uuid.uuid4().hex[:6]}",
             name="Worn Wedding Ring", slot="ring", item_level=1,
@@ -751,7 +755,7 @@ class RecruitManager:
         # Asher excepted, same as the regear above and for the same reason: he is a fixed,
         # hand-authored companion who has to come back exactly as he left, and a build is part of
         # "exactly". build_character does not need this guard because he returns early there.
-        if getattr(character, "recruit_id", None) != "asher_coleman":
+        if getattr(character, "recruit_id", None) != "asher":
             character.auto_spend_talents()
 
         if not (gained and regear):
@@ -845,7 +849,7 @@ class RecruitManager:
                 # Asher's loadout is fixed and hand-authored and the player can
                 # never alter it, so he catches up in level but not in kit.
                 return self._catch_up(char, self.join_level(recruit, player_level),
-                                      regear=recruit.recruit_id != "asher_coleman")
+                                      regear=recruit.recruit_id != "asher")
             except Exception as exc:
                 # Never let a bad snapshot block re-hiring; fall back to a
                 # fresh build rather than making the NPC permanently dead.

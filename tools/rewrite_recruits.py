@@ -42,7 +42,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 os.chdir(ROOT)
 
-NEVER_TOUCH = {"asher_coleman"}
+NEVER_TOUCH = {"asher"}
 
 BATCH_MODULES = [
     "tools.writing.recruits_batch1",

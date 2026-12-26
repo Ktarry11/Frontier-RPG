@@ -135,7 +135,7 @@ LINES = {
    "dungeon_clear": [L("Too cold out here. Find me another hole.", R)],
    "town_arrive": [L("Somewhere here sells food. That's all I want from a town.")],
  },
- "asher_coleman": {
+ "asher": {
    "town_arrive": [L("Folks look tired here. You wanna stop a while?")],
    "dungeon_clear": [L("You did all right in there. You know that, right?")],
    "close_call": [L("Hey. Hey, you're all right. Breathe out first. Then in.", R)],

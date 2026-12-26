@@ -28,7 +28,7 @@ def main():
     out, bad = {}, []
     for f in sorted((ROOT / "tools/friend_letters").glob("b*.py")):
         for rid, rows in importlib.import_module(f"friend_letters.{f.stem}").L.items():
-            if rid not in recruits or rid == "asher_coleman":
+            if rid not in recruits or rid == "asher":
                 bad.append(f"{rid} isn't a recruit who writes")
             if rid in out:
                 bad.append(f"{rid} is written twice")

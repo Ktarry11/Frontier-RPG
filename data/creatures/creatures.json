@@ -57621,6 +57621,90 @@
       "ability_kit": "the_harbormaster",
       "boss_multiplier": 3.2,
       "mythic_only": true
+    },
+    "Gorrakh, Who Was Promised": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        16,
+        16
+      ],
+      "is_boss": true,
+      "ability_kit": "gorrakh,_who_was_promised",
+      "boss_multiplier": 1.9,
+      "tune": {
+        "health": 2.0,
+        "damage": 1.2
+      }
+    },
+    "Velkoris the Buyer": {
+      "template": "humanoid_caster",
+      "level_range": [
+        27,
+        27
+      ],
+      "is_boss": true,
+      "ability_kit": "velkoris_the_buyer",
+      "boss_multiplier": 2.1,
+      "tune": {
+        "health": 4.4,
+        "damage": 0.42
+      }
+    },
+    "Questioner Tull": {
+      "template": "humanoid_caster",
+      "level_range": [
+        38,
+        38
+      ],
+      "is_boss": true,
+      "ability_kit": "questioner_tull",
+      "boss_multiplier": 1.7,
+      "tune": {
+        "health": 2.0,
+        "damage": 0.62
+      }
+    },
+    "Captain Aldous Frey": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        38,
+        38
+      ],
+      "is_boss": true,
+      "ability_kit": "captain_aldous_frey",
+      "boss_multiplier": 1.7,
+      "tune": {
+        "health": 2.0,
+        "damage": 0.62
+      }
+    },
+    "Zanjali, Who Holds the Bowl": {
+      "template": "humanoid_caster",
+      "level_range": [
+        51,
+        51
+      ],
+      "is_boss": true,
+      "ability_kit": "zanjali,_who_holds_the_bowl",
+      "boss_multiplier": 2.2,
+      "tune": {
+        "health": 6.0,
+        "damage": 0.7
+      }
+    },
+    "Azgoroth of the Crater": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        59,
+        59
+      ],
+      "is_boss": true,
+      "ability_kit": "azgoroth_of_the_crater",
+      "boss_multiplier": 2.4,
+      "tune": {
+        "health": 2.4,
+        "damage": 2.0
+      }
     }
   }
 }

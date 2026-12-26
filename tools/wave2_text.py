@@ -29,7 +29,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 SRC = ROOT / "tools" / "wave2"
-NEVER_TOUCH = {"asher_coleman"}
+NEVER_TOUCH = {"asher"}
 PILOT = {"kesten_the_catalogued", "adrian_templar", "tarek_templar"}
 
 TEXT_FIELDS = ("greeting", "backstory", "before", "adjustment", "now", "forward")

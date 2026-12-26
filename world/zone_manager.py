@@ -619,13 +619,13 @@ class ZoneManager:
 
         if left_name == self.ASHER_ZONE and here != self.ASHER_ZONE:
             asher = next((m for m in party.members
-                          if getattr(m, "recruit_id", None) == "asher_coleman"), None)
+                          if getattr(m, "recruit_id", None) == "asher"), None)
             if asher is not None:
                 rm.dismiss(asher)
                 party.remove_member(asher)
                 self._asher_leashed = True
                 get_banter_manager().say(
-                    "asher_coleman", asher.name,
+                    "asher", asher.name,
                     "\"I'll hold here, brother. That filth don't get to wander out "
                     "behind us while we're off somewhere else.\" He settles in facing "
                     "the dark. \"Come back when you're ready. I'll be right here.\"",
@@ -633,18 +633,18 @@ class ZoneManager:
             return
 
         if here == self.ASHER_ZONE and getattr(self, "_asher_leashed", False):
-            if any(getattr(m, "recruit_id", None) == "asher_coleman" for m in party.members):
+            if any(getattr(m, "recruit_id", None) == "asher" for m in party.members):
                 self._asher_leashed = False
                 return
-            recruit = rm.recruits.get("asher_coleman")
+            recruit = rm.recruits.get("asher")
             if recruit is None:
                 return
             char = rm.build_or_restore(recruit, getattr(party.player, "level", None))
             if char is not None and party.add_member(char):
-                rm.mark_recruited("asher_coleman")
+                rm.mark_recruited("asher")
                 self._asher_leashed = False
                 get_banter_manager().say(
-                    "asher_coleman", char.name,
+                    "asher", char.name,
                     "\"Knew you'd be back.\" Asher is already on his feet. "
                     "\"Let's finish it.\"",
                     hold=6.0)

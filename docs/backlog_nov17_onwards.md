@@ -17,9 +17,9 @@ How this file works:
 
 ## THE LAST BUILD OF T1 (Kyle, 25 Dec 2026)
 
-Five things, his words in short. Auto-Battle, the dungeon finder, the mail and Prestige are done. Asher's next.
+Five things, his words in short. Auto-Battle, the dungeon finder, the mail, Prestige and Asher are done.
 
-- **Asher**, more of him from 1 to 60. The plan's in the Project and it stays there.
+- **Asher**: built 26 Dec. Five meetings from 15 to 57, each one starting with a letter, and he's at the foot of the Bluffs after that (`world/asher.py`, `tools/build_asher_road.py`).
 - **The mail**: built. Still to write: letters of their own for the last 70 recruits or so (`tools/friend_letters/`, seven each); until then those ones don't write.
 - **Prestige**: built 26 Dec (`docs/prestige_built.md`). Left: the gates past the Fallen Bluffs open when Tier 2 and Tier 3 are built, and Atlas and Helada want pictures of their own.
 

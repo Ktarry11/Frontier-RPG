@@ -63,7 +63,7 @@ def main():
             bad.append(f"{c.name} lists a racial passive")
         if PK.racial_of(c) is not None:
             bad.append(f"{c.name} is given a racial block")
-        if rec.recruit_id != "asher_coleman":
+        if rec.recruit_id != "asher":
             mine = [n for n, source, _l in entries if source == "Personal"]
             own = [a for a in c.ability_book.abilities if str(a).startswith("personal_")]
             if not mine or not own:

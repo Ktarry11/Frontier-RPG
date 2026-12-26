@@ -187,6 +187,8 @@ def prestige(sm, character, start_id=None):
     if character is not party.player:
         return True, f"{character.name} begins again. Prestige {character.prestige_level}."
     reset_quests(character)
+    from world import asher
+    asher.sync(party, "")                                            # his quests have gone, so he has
     _home_they_go(party)
     box = getattr(party, "mail", None)
     if box is not None:                                              # letters that start quests can come again, all but this one

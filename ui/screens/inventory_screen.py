@@ -385,7 +385,7 @@ class InventoryScreen(BaseScreen):
         """Gear left in a companion's own pack by the old swap bug goes back to the player's bag, as far as it has
         room. Nothing else puts gear there, so anything found is a piece that was lost."""
         player = self.state_manager.player
-        if subject is None or subject is player or getattr(subject, "recruit_id", None) == "asher_coleman":
+        if subject is None or subject is player or getattr(subject, "recruit_id", None) == "asher":
             return 0
         moved = 0
         for it in list(getattr(subject, "inventory", []) or []):

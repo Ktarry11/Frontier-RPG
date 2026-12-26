@@ -5023,7 +5023,7 @@ class Character(StatusEffectMixin):
         # permanent gear with fresh random item_ids on every call, which
         # would silently discard whatever gear state this save actually
         # has.
-        if char.recruit_id == "asher_coleman":
+        if char.recruit_id == "asher":
             from world.recruit_manager import RecruitNPC
             RecruitNPC.build_asher_ability_book(char)
         # Missing key = pre-fix save; seed from whatever's currently
@@ -5189,12 +5189,12 @@ class Character(StatusEffectMixin):
             kept = pet.current_health
             pet._apply_template_stats()
             pet.current_health = min(pet.max_health, max(1, int(kept)))
-        if char.recruit_id == "asher_coleman":
-            # Kyle (2026-10-22): Asher's surname stays hidden early in the game; migrate older saves.
+        if char.recruit_id == "asher":
+            # Kyle (2026-10-22): he only goes by the one name; older saves are put right.
             char.name = "Asher"
             for it in char.equipment.slots.values():
-                if it is not None and getattr(it, "name", "").startswith("Coleman Family "):
-                    it.name = it.name.replace("Coleman Family ", "Family ")
+                if it is not None and " Family " in getattr(it, "name", ""):
+                    it.name = "Family " + it.name.split(" Family ", 1)[1]
         char.relink_bars([char.consumables])      # potions on the bars (Party.from_dict tries the hero's too)
         return char
 
@@ -5303,7 +5303,7 @@ class Character(StatusEffectMixin):
         # same "the real enforcement point every path funnels through, not
         # just a cosmetic UI restriction" approach used for Shoot/Wand's
         # ranged-weapon gate in combat/combat_engine.py.
-        if getattr(self, "recruit_id", None) == "asher_coleman" or getattr(self, "finder_guest", None):
+        if getattr(self, "recruit_id", None) == "asher" or getattr(self, "finder_guest", None):
             return False
 
         if slot is None:
@@ -5394,7 +5394,7 @@ class Character(StatusEffectMixin):
         """
         # Same lock as equip_item above - Asher's gear can't be removed
         # either, not just "can't be replaced".
-        if getattr(self, "recruit_id", None) == "asher_coleman" or getattr(self, "finder_guest", None):
+        if getattr(self, "recruit_id", None) == "asher" or getattr(self, "finder_guest", None):
             return False
         # FRIENDSHIP: a recruit who doesn't know you well yet, or a proud one, won't hand gear
         # over (bonds design, decision 9). The refusal is said out loud, and nothing moves.

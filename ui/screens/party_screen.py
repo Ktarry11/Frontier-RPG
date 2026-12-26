@@ -341,7 +341,7 @@ class PartyScreen(BaseScreen):
         party = self._party()
         if self._is_player(character):
             return
-        if getattr(character, "recruit_id", None) == "asher_coleman":
+        if getattr(character, "recruit_id", None) == "asher":
             return
 
         from world.bond_manager import get_bond_manager
@@ -440,26 +440,12 @@ class PartyScreen(BaseScreen):
                     soul.start(target, return_state=GameState.PARTY)
                     self.state_manager.transition_to(GameState.SOUL)
             elif action == "dismiss":
-                if getattr(target, "recruit_id", None) == "asher_coleman":
-                    # Kyle: "if we try to remove him, he won't let us? -
-                    # 'slightly' pushy - but not too much. We still want
-                    # him likeable." One warm, firm line in his own voice -
-                    # no confirm dialog at all, since there's nothing to
-                    # confirm; the button simply doesn't do what it does
-                    # for anyone else. Never escalates on repeat clicks
-                    # (no "he's getting annoyed" ramp) - same easy warmth
-                    # every time, matching how the character profile says
-                    # he should never read as strained or defensive about
-                    # anything. Uses its own field (self.asher_refusal_line)
-                    # rather than self._notify()/self.message, which is a
-                    # single short line hardcoded to COLOR_GREEN elsewhere
-                    # in this screen - this is a longer in-character quote
-                    # that needs its own wrapped rendering and a warmer,
-                    # parchment-gold tone to read as dialogue, not a status
-                    # toast.
+                if getattr(target, "recruit_id", None) == "asher":
+                    # Kyle: "if we try to remove him, he won't let us? - 'slightly' pushy - but not too much. We still want him likeable." One warm line
+                    # and no confirm dialog, with a field of its own because it's too long for a toast.
                     self.asher_refusal_line = (
                         "\"Now hold on, brother.\" Asher doesn't move. "
-                        "\"Real people got to stick together out here. "
+                        "\"Folks got to stick together out here. "
                         "I'm not going anywhere just yet.\""
                     )
                     self.asher_refusal_timer = 4.5

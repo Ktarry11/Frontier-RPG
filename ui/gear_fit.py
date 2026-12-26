@@ -33,7 +33,7 @@ def who_wants(item, members, cmap=None):
     users, ups = [], []
     for m in members:
         try:
-            if getattr(m, "recruit_id", None) == "asher_coleman":
+            if getattr(m, "recruit_id", None) == "asher":
                 continue
             eq = m.equipment
             if not eq.has_slot_for(item):

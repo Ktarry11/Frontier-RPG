@@ -13,6 +13,7 @@ THE TABLE. data/quests/mail_starters.json, a list of:
      "subject":   "Work for somebody who can swim",
      "body":      "...",                              the letter itself, in the sender's voice
      "item":      {"id": "pw_salvage_contract", "name": "A Salvage Contract", "description": "...", "icon": "qi_letter"},
+     "unless_quest": "<quest id>", "body_unless": "...",   the letter for somebody who's never done that quest (optional)
      "delay_hours": 0}                                market hours after the trigger before it arrives (optional)
 
 ONCE ONLY. A letter is posted the first time its trigger holds and the quest hasn't been taken, finished or
@@ -86,7 +87,13 @@ def letter_for(row, now):
     item = LootItem(it["id"], it["name"], category="quest", description=it.get("description", ""),
                     icon_id=it.get("icon"), starts_quest_id=row["quest_id"])
     arrives = now + float(row.get("delay_hours", 0) or 0)
-    return Letter(row["sender"], row["subject"], body=row.get("body", ""), goods=[G.pack(item)], kind="parcel",
+    body = row.get("body", "")
+    if row.get("unless_quest"):                               # somebody that you may have met already, or may not have (Asher)
+        qm = _quest_manager()
+        q = qm.quests.get(row["unless_quest"]) if qm else None
+        if q is None or not q.ever_done:
+            body = row.get("body_unless") or body
+    return Letter(row["sender"], row["subject"], body=body, goods=[G.pack(item)], kind="parcel",
                   sent_at=now, arrives_at=arrives, sender_kind="npc")
 
 

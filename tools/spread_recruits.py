@@ -47,7 +47,7 @@ sys.path.insert(0, str(ROOT))
 os.chdir(ROOT)
 
 #: Never moved, never re-levelled. See the module docstring.
-FIXED = {"asher_coleman"}
+FIXED = {"asher"}
 
 #: The huddle cap. Two is "you might meet a pair travelling together"; six is a queue.
 PER_ZONE = 2

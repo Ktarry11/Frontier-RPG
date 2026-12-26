@@ -41,6 +41,8 @@ def main():
             for k, rid in full.items():
                 kw = k.split()
                 if (len(kw) == 1 and n == k) or (len(kw) > 1 and words[-len(kw):] == kw):
+                    if rid == "asher" and f == "ambient_npcs.json" and nm == "Asher":
+                        continue                    # it is him, at one of his camps (world/asher.py)
                     bad.append(f"{f}: '{nm}' shares {rid}'s name")
     for b in bad:
         print("FAIL", b)

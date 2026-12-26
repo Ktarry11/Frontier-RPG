@@ -160,7 +160,7 @@ def _friends(party, level):
     with_you = {getattr(m, "recruit_id", None) for m in party.members + party.bench}
     for rid, r in rm.recruits.items():
         b = bm.get(rid)
-        if b is None or not b.stints or rid in with_you or rm.is_recruited(rid) or rid == "asher_coleman" or b.angry or getattr(b, "invite", None):
+        if b is None or not b.stints or rid in with_you or rm.is_recruited(rid) or rid == "asher" or b.angry or getattr(b, "invite", None):
             continue
         if not bm.can_hire(rid)[0] or not r.is_available() or rm.block_reason(r, level):
             continue

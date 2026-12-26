@@ -15,7 +15,7 @@ from scipy import ndimage
 
 COLS, ROWS = 6, 4
 IDS = ["dan_warrior", "ama_priest", "silas_rogue", "rosa_hunter", "marco_paladin", "sophia_mage",
-       "ryan_warlock", "carolina_shaman", "amber_druid", "marcus_stormbringer", "ivan_warrior", "asher_coleman",
+       "ryan_warlock", "carolina_shaman", "amber_druid", "marcus_stormbringer", "ivan_warrior", "asher",
        "owen_cultist", "mateo_starcaller", "pasang_primalist", "haruto_runemaster", "liam_suncleric", "marta_tinker",
        "callum_venomancer", "emre_rogue", "bakyt_hunter", "henrik_mage", "anjali_druid", "hana_shaman"]
 

@@ -19,6 +19,7 @@ missing pieces simply fall back to their defaults (empty party, everyone
 un-recruited, start of Valley of Trials).
 """
 import json
+import re
 from pathlib import Path
 from config import SAVE_VERSION
 
@@ -140,7 +141,7 @@ class SaveSystem:
             return None
         try:
             with open(save_path, "r", encoding="utf-8") as f:
-                save_data = json.load(f)
+                save_data = json.loads(re.sub(r"\basher_col[a-z]+", "asher", f.read()))        # one recruit's id got shorter, 26 Dec 2026
         except (json.JSONDecodeError, OSError) as exc:
             print(f"Could not read save '{filename}': {exc}")
             return None

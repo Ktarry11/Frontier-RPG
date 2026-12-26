@@ -299,28 +299,11 @@ B["ivan_warrior"] = dict(
             "keep going until something is better than him.\n\n"
             "He says it like a joke about retiring. Nobody who has trained with him takes it as one.")
 
-B["asher_coleman"] = dict(
-    before="Deep South, Bible Belt, and you can hear it inside three words. He will tell you about the "
-           "place and not about himself, and he is so warm about it that you get most of the way home "
-           "before you notice.\n\n"
-           "What anyone actually knows: he came through like everybody else, and he says the fall felt "
-           "less like falling than like being carried. He laughs that off before it turns into a "
-           "sermon. He always laughs it off.",
-    adjustment="There is no record of Asher having an adjustment, and that is the strangest thing "
-               "about him.\n\n"
-               "Everyone else can name their bad year. He was camped outside the Burning Blade Coven "
-               "within days, alone, waiting for nobody in particular, on the grounds that somebody "
-               "ought to be and it might as well be him. He asked no questions about where he was. He "
-               "has still not asked any.",
-    now="Wherever you are. He does not take contracts and he does not go home, and the one time "
-        "somebody tried to send him back he was simply there the next morning, perfectly friendly "
-        "about it.\n\n"
-        "He never asks why you are doing something. He asks if you could use the help, like it is the "
-        "easiest question in the world, and it is very difficult to say no to.",
-    forward="He has never stated a want. Not once, to anyone, in three years.\n\n"
-            "Asked, he turns it around and asks about yours, and he is so interested that it works "
-            "every time. You will not notice he has done it until later, and then you will notice "
-            "he has done it before.")
+B["asher"] = dict(
+    before="Asher's from Alabama, out past where the paved road stops, and you can hear it inside three words. He coached Little League on Saturdays, and he'll tell you about it if you let him. They lost nearly every game for three seasons, and he can still give you the batting order.\n\nHe went to the same church his whole life. If somebody's roof came off in a storm then he'd be up there on the Sunday afternoon with everybody else, and there'd be potato salad after. He says that was most of what he knew how to do, and that it's turned out to be plenty.",
+    adjustment='He says that the fall into this world felt less like falling and more like being carried. He laughs when he says it, because he knows how it sounds.\n\nHe came down in the Valley of Trials. The first thing he found that was any use was a big two-handed mace, and he picked it up because it was the closest thing there to a hammer. Then somebody told him that there were demons in a cave up the hill, and that people were getting hurt. He was sitting outside it with a fire going by that evening.',
+    now="He goes where the demons are, and he tries to get there before they've hurt anybody. You'll find him on a bad road somewhere, with a pot of coffee on, and he'll pour you some. It isn't good coffee, and he knows it.\n\nPeople remember him for the small things. He carries the heavier pack. He's up first, and he's got the fire lit. He writes when he says that he'll write, and when he could use a hand he asks for one, and he always says thank you.",
+    forward="He'd like to see a road that you could walk from one sea to the other without carrying anything heavier than your lunch. He knows that's a lot for one man to ask for, and he says that's why he asks his friends.\n\nHe'd like to learn how to cook something that isn't eggs. After that he'd like a porch, and somebody to sit on it with, and a long evening with nothing on the list.")
 
 B["owen_cultist"] = dict(
     before="Twenty-two years of mine rescue in the South Wales valleys. He went down when everyone "

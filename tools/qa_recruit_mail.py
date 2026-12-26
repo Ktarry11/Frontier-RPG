@@ -74,7 +74,7 @@ def main():
             check(not voice_problems(t), f"{rid} {k}: {voice_problems(t)}")
             check(("{town}" in t) == (k == "mail_yes"), f"{rid} {k}: the town token is wrong: {t!r}")
             check("{" not in t.replace("{town}", ""), f"{rid} {k}: a stray token: {t!r}")
-    check("asher_coleman" not in bm.bonds, "Asher has letters")
+    check("asher" not in bm.bonds, "Asher has letters")
 
     # 2
     b = bm.bonds["cristobal_knight"]

@@ -157,9 +157,9 @@ def main():
         raise SystemExit(f"not in recruits.json: {missing}")
 
     import hashlib
-    asher = by_id.get("asher_coleman")
+    asher = by_id.get("asher")
     if asher is None:
-        raise SystemExit("asher_coleman missing - refusing to run")
+        raise SystemExit("asher missing - refusing to run")
     asher_before = hashlib.sha256(json.dumps(asher, sort_keys=True).encode()).hexdigest()
 
     print(f"{'recruit':24}{'from':34}{'to':34}level")
@@ -184,7 +184,7 @@ def main():
     RECRUITS.write_text(json.dumps(doc, indent=2) + "\n", encoding="utf-8")
     after_doc = json.loads(RECRUITS.read_text(encoding="utf-8"))
     arows = after_doc["recruits"] if isinstance(after_doc, dict) and "recruits" in after_doc else after_doc
-    a2 = next(r for r in arows if r["recruit_id"] == "asher_coleman")
+    a2 = next(r for r in arows if r["recruit_id"] == "asher")
     if hashlib.sha256(json.dumps(a2, sort_keys=True).encode()).hexdigest() != asher_before:
         raise SystemExit("Asher changed - this should be impossible")
     print(f"\nmoved {changes}; Asher unchanged")
