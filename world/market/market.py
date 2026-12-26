@@ -954,7 +954,11 @@ class Market:
         try:
             from world import quest_mail
             quest_mail.process(self.clock, self.party, self.mail)
-        except Exception as e:          # nor must a quest's letter
+            from world import friend_post
+            friend_post.process(self.clock, self.party, self.mail, self.rng)
+            from world import thank_yous
+            thank_yous.process(self.clock, self.party, self.mail)
+        except Exception as e:          # nor must a quest's letter, or a friend's
             import logging
             logging.getLogger(__name__).warning("quest letters: %s", e)
         try:

@@ -4,8 +4,9 @@ Kyle, 25 Dec 2026: "Kind of like a dungeon finder for Dungeons you've already do
 finder will match up with whoever is missing and slot you into a dungeon you've cleared before. For when players are feeling lazy."
 And, the same evening: friends first, then strangers; the normal loot and nothing extra.
 
-WHERE. In the Dungeon Atlas (J), on the page of any dungeon that's been cleared, on Normal or on Heroic, whichever tab you're on. Never a
-hidden place, a raid or a mythic: those you walk to.
+WHERE. In the Dungeon Atlas (J), on the page of any dungeon that's been cleared, on Normal, Heroic or Mythic, whichever tab you're on. Never a
+hidden place or a raid: those you walk to. And at the top of the Atlas, "Random Dungeon", "Random Heroic" and "Random Mythic" (Kyle: "Random
+dungeon finder too. Random heroic and mythic too"): one of the places you've cleared on that difficulty and could go to now (`any_of`).
 
 WHO. A full party is a tank, a healer and three who hit things. Whatever's missing is filled in this order:
   1. somebody on your own bench who does that job
@@ -23,6 +24,7 @@ import random
 from pathlib import Path
 
 PATH = Path(__file__).resolve().parent.parent / "data" / "npcs" / "finder_strangers.json"
+DIFFS = ("normal", "heroic", "mythic")
 PARTY = ("tank", "healer", "dps", "dps", "dps")
 _STRANGERS = None
 
@@ -68,7 +70,7 @@ def door(d):
 
 def offered(d, diff):
     """Whether the finder has anything to say about this page at all."""
-    return d.get("kind") != "raid" and not d.get("hidden") and diff in ("normal", "heroic") and cleared(d, diff) and door(d) is not None
+    return d.get("kind") != "raid" and not d.get("hidden") and diff in DIFFS and cleared(d, diff) and door(d) is not None
 
 
 def why_not(d, diff, sm):
@@ -86,16 +88,46 @@ def why_not(d, diff, sm):
             return "You're in a group with other players. The finder's for when you're on your own."
     except Exception:                                               # noqa: BLE001 - no co-op running
         pass
-    need = 60 if diff == "heroic" else d["levels"][0]
+    need = 60 if diff != "normal" else d["levels"][0]
     if hero.level < need:
         return f"You need to be level {need} for this one."
     if diff == "heroic":
         from world import heroic
         if heroic.locked_today(door(d)[0], heroic.market_clock(sm.get_party())):
             return "You've already done this one on heroic today."
+    if diff == "mythic":
+        from world import heroic, mythic
+        no = mythic.why_not(d["run"], heroic.market_clock(sm.get_party()))
+        if no:
+            return no
     if not any(m.is_alive() for m in sm.get_party().members):
         return "Everybody's dead."
     return None
+
+
+def any_of(diff, sm, rng=None, but=None):
+    """(a dungeon, None) for one of the ones you've cleared on this difficulty, or (None, why there isn't one). On Normal it's one that's
+    near your level, when there are any. `but`: the run that you've just been offered."""
+    from world.atlas import catalogue
+    rng = rng or random
+    known = [d for d in catalogue() if offered(d, diff)]
+    if not known:
+        what = {"normal": "a dungeon", "heroic": "a heroic dungeon", "mythic": "a mythic dungeon"}[diff]
+        return None, f"You haven't cleared {what} yet. The finder only goes to places that you've cleared."
+    able, no = [], None
+    for d in known:
+        w = why_not(d, diff, sm)
+        if w is None:
+            able.append(d)
+        else:
+            no = w
+    if not able:
+        return None, no if len(known) == 1 or "today" not in no else f"You've done every {diff} that you've cleared today."
+    able = [d for d in able if d["run"] != but] or able
+    if diff == "normal":
+        lv = sm.player.level
+        able = [d for d in able if d["levels"][1] >= min(lv, 60) - 8] or able
+    return rng.choice(able), None
 
 
 # ------------------------------------------------------------------------------------------------ who's coming
@@ -200,7 +232,12 @@ def go(sm, d, diff, found):
     from world.recruit_manager import get_recruit_manager
     zm, party, tm = sm._live_zone_manager(), sm.get_party(), _tm()
     to = door(d)
-    if diff == "heroic":
+    if diff == "mythic":
+        from world import heroic, mythic
+        ok, msg = mythic.start(d["run"], heroic.market_clock(party), tm)
+        if not ok:
+            return False, msg
+    elif diff == "heroic":
         from world import heroic
         only = heroic.heroic_only(to[0])
         ok, msg = (heroic.walk_in_heroic_only if only else heroic.start)(to[0], heroic.market_clock(party), tm)

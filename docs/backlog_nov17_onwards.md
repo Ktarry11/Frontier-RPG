@@ -17,11 +17,10 @@ How this file works:
 
 ## THE LAST BUILD OF T1 (Kyle, 25 Dec 2026)
 
-Five things, his words in short. Auto-Battle and the dungeon finder are done. The order that he picked: the mail, then Asher, then Prestige.
+Five things, his words in short. Auto-Battle, the dungeon finder and the mail are done. On 25 Dec at bedtime he put Prestige next ("massively work on the Prestige"), and Asher after it.
 
 - **Asher**, more of him from 1 to 60. The plan's in the Project and it stays there.
-- **The mail** (about one letter from a friend every 4 levels), "closer to how real humans would act": gifts, drops with cash on delivery, recipes and materials, people asking you to make
-  them something and paying for it. Seldom, tasteful, and never a letter with no reason to exist.
+- **The mail**: built. Still to write: letters of their own for the last 70 recruits or so (`tools/friend_letters/`, seven each); until then those ones don't write.
 - **Prestige**, gated: a letter after your first heroic, Atlas's cave in Winterspring (he's alive, and Helada's with him), and how deep into the constellation you can go depends on what you've cleared, one step at a
   time: heroic, mythic, T1, T1.5, T2 and on. "Very PoE like, so absolutely monstrous in size. For you and recruits." 2,000 stars or more from the first day, everybody starting in their own part of it, 5 points a prestige
   and a few more from big clears. You keep everything but your levels, and quests can be done again, except Mulgore's story. Recruits prestige one at a time, at 60. Levelling's a bit faster every time

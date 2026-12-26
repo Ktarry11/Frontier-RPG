@@ -56,6 +56,8 @@ class AtlasScreen(BaseScreen):
         self.offer = None             # {"d", "diff", "found", "no": ids you've said no to} while it's asking you
         self.offer_rects = []         # [(rect, "go" | "again" | "no")]
         self.finder_line = ""
+        self.random_rects = []        # [(rect, difficulty)] along the top
+        self.random_line = ""
 
     # ------------------------------------------------------------ data
     def _visible(self):
@@ -146,6 +148,10 @@ class AtlasScreen(BaseScreen):
             if rect.collidepoint(pos):
                 self.run, self.boss, self.page_scroll, self.finder_line = run, None, 0, ""
                 return
+        for rect, diff in self.random_rects:
+            if rect.collidepoint(pos):
+                self._random(diff)
+                return
         if self.find_rect and self.find_rect.collidepoint(pos):
             self._ask_finder(self._entry(self.run))
             return
@@ -171,6 +177,14 @@ class AtlasScreen(BaseScreen):
         self.finder_line = ""
         self.offer = {"d": d, "diff": self.diff, "found": finder.pick(self.state_manager.get_party()), "no": set()}
 
+    def _random(self, diff):
+        """Random Dungeon, Random Heroic and Random Mythic."""
+        from world import dungeon_finder as finder
+        d, no = finder.any_of(diff, self.state_manager)
+        self.random_line = no or ""
+        if d is not None:
+            self.offer = {"d": d, "diff": diff, "found": finder.pick(self.state_manager.get_party()), "no": set()}
+
     def _offer_event(self, event):
         from world import dungeon_finder as finder
         said = None
@@ -192,7 +206,7 @@ class AtlasScreen(BaseScreen):
             self.offer = None
             ok, line = finder.go(self.state_manager, o["d"], o["diff"], o["found"])
             if not ok:
-                self.finder_line = line
+                self.finder_line = self.random_line = line
                 return
             world = self.state_manager.states.get(GameState.OVERWORLD)
             if world is not None and hasattr(world, "_notify"):
@@ -211,7 +225,7 @@ class AtlasScreen(BaseScreen):
         box = pygame.Rect(0, 0, 640, 496)
         box.center = (SCREEN_WIDTH // 2, SCREEN_HEIGHT // 2)
         kit.panel(screen, box, "case", 0.36, shadow=True, clasp=False, sheer=64)
-        name = atlas.display_name(o["d"]["run"]) + (" (Heroic)" if o["diff"] == "heroic" else "")
+        name = atlas.display_name(o["d"]["run"]) + ("" if o["diff"] == "normal" else f" ({o['diff'].capitalize()})")
         self.renderer.draw_text(screen, self.renderer.truncate(name, box.w - 60, size="large"), (box.centerx, box.y + 26), size="large", color=COLOR_GOLD, center=True)
         rows = [(m.name, role_of(m), "You" if m is party.player else f"Level {m.level} {m.char_class}, with you already", getattr(m, "recruit_id", None), GREY) for m in party.members]
         rows += [(f["name"], f["role"], f["about"], f["who"].recruit_id if f["kind"] != "stranger" else None, GREEN) for f in o["found"]]
@@ -245,8 +259,13 @@ class AtlasScreen(BaseScreen):
         kit.heading(self.renderer, screen, "Dungeon Atlas", (34, 14))
         vis = self._visible()
         cleared = sum(1 for d in vis if d["bosses"] and all(rec.has_fought(b) for b in d["bosses"]))
-        self.renderer.draw_text(screen, f"Shared by every character on this install.  {len(vis)} places known, "
-                                        f"{cleared} fully explored.", (LEFT, 62), color=GREY)
+        self.renderer.draw_text(screen, self.random_line or f"Shared by every character on this install.  {len(vis)} places known, "
+                                        f"{cleared} fully explored.", (LEFT, 62), color=(240, 170, 140) if self.random_line else GREY)
+        self.random_rects = []
+        for i, diff in enumerate(("normal", "heroic", "mythic")):
+            r = pygame.Rect(self.close_rect.x - 12 - (3 - i) * 172, 22, 164, 44)
+            self.renderer.draw_button(screen, r, "Random " + ("Dungeon" if diff == "normal" else diff.capitalize()), color=(58, 92, 66))
+            self.random_rects.append((r, diff))
         self.renderer.draw_button(screen, self.close_rect, "Close (J)")
         if self.run is None and vis:
             self.run = vis[0]["run"]

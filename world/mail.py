@@ -33,7 +33,7 @@ KIND_ICON = {
 
 class Letter:
     __slots__ = ("id", "sender", "subject", "body", "copper", "goods", "kind", "sent_at", "arrives_at", "read",
-                 "can_return", "sender_kind", "to", "note", "cod")
+                 "can_return", "sender_kind", "to", "note", "cod", "order")
 
     def __init__(self, sender, subject, body="", copper=0, goods=None, kind="letter", sent_at=0.0, arrives_at=None,
                  can_return=False, sender_kind="npc", to=None, note=None, cod=0):
@@ -54,6 +54,8 @@ class Letter:
         #: Cash on delivery: what you pay to take the items. Kyle, 15 Nov 2026: "the seller can send you a Cash on
         #: Delivery of like.... 1-5 additional ones for cheap... I do this in WoW to cut out the AH cut myself".
         self.cod = int(cod or 0)
+        #: something a friend's asked you to make, and what they'll pay for it (world/friend_post.py)
+        self.order = None
 
     @property
     def empty(self):
@@ -100,6 +102,8 @@ class Mailbox:
         self.outgoing = []          # letters you sent, on their way to a recruit
         #: mail starters already posted (world/quest_mail.py): each one comes once, ever
         self.sent_starters = set()
+        #: what world/friend_post.py remembers: when the next letter's due, who wrote last, what they've said
+        self.friends = {}
 
     # ------------------------------------------------------------ in
     def deliver(self, letter):
@@ -245,7 +249,7 @@ class Mailbox:
     # ------------------------------------------------------------ save
     def to_dict(self):
         return {"letters": [x.to_dict() for x in self.letters], "next_id": self.next_id,
-                "outgoing": self.outgoing, "sent_starters": sorted(self.sent_starters)}
+                "outgoing": self.outgoing, "sent_starters": sorted(self.sent_starters), "friends": self.friends}
 
     @classmethod
     def from_dict(cls, d):
@@ -254,6 +258,7 @@ class Mailbox:
         box.next_id = int((d or {}).get("next_id", len(box.letters) + 1))
         box.outgoing = list((d or {}).get("outgoing", []))
         box.sent_starters = set((d or {}).get("sent_starters", []))
+        box.friends = dict((d or {}).get("friends") or {})
         return box
 
 

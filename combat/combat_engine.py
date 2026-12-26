@@ -1783,6 +1783,8 @@ class CombatEngine:
             for e in self.enemies:
                 if getattr(e, "is_boss", False):
                     dungeon_finder.on_fight(self.party, True, e.name)
+                    from world import friend_post
+                    friend_post.note_boss(self.party, e.name)       # your friends hear about the big ones
         except Exception as exc:                                   # noqa: BLE001
             print(f"WARNING: dungeon finder line failed: {exc}")
 
