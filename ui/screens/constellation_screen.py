@@ -50,6 +50,7 @@ class ConstellationScreen(BaseScreen):
         self.find = TextBox((14, SCREEN_HEIGHT - 104, 240, 28), max_len=24, placeholder="Find a star...")
         self._found, self._found_for = set(), None
         self._kept, self._stars_art, self._back = (None, None), {}, None
+        self._mist, self._puffs = None, {}
         self._faces, self._buttons, self._at = [], [], {}
         self.back_to = GameState.OVERWORLD
 
@@ -452,6 +453,13 @@ class ConstellationScreen(BaseScreen):
             sx, sy = x * z + ox, y * z + oy
             if -90 < sx < W + 90 and -90 < sy < H + 90:
                 pos[i] = (sx, sy)
+        for (gx, gy), wide, col in self._clouds():
+            x, y = self._spin(gx, gy)
+            r = int(wide * z)
+            sx, sy = x * z + ox, y * z + oy
+            if r > 5 and -r < sx < W + r and -r < sy < H + r:
+                im = self._cloud(col, r)
+                pic.blit(im, (sx - r, sy - r), special_flags=pygame.BLEND_RGB_ADD)
         if z > 0.14:
             f = "small" if z < 0.3 else "normal"
             for cls in sky["ring"]:
@@ -495,6 +503,51 @@ class ConstellationScreen(BaseScreen):
                 continue
             im = self._art(s["kind"], state, px)
             pic.blit(im, (sx - im.get_width() / 2, sy - im.get_height() / 2))
+
+    def _clouds(self):
+        """[(where, how wide, color)]: a cloud behind every class's part of the sky, in the color of its icon, and one behind each corridor and the heart."""
+        if self._mist is None:
+            sky, self._mist = C.sky(), []
+            st = sky["stars"]
+            for cls in sky["ring"]:
+                k = cls.lower().replace(" ", "_")
+                col = self._color_of(cls)
+                for end, wide in ((".star", 560), (".gate", 640)):
+                    s = st[k + end]
+                    self._mist.append(((s["x"] * 0.95, s["y"] * 0.95), wide, col))
+            for cor in sky["corridors"]:
+                s = st[cor["id"] + ".cross"]
+                self._mist.append(((s["x"], s["y"]), 700, (14, 44, 40)))
+            for d in sky["districts"]:
+                s = st[d["id"] + ".legend"]
+                self._mist.append(((s["x"], s["y"]), 620, (44, 18, 34)))
+        return self._mist
+
+    @staticmethod
+    def _color_of(cls):
+        import colorsys
+        from ui.class_portrait import get_class_icon
+        im = get_class_icon(cls, 16)
+        x = y = 0.0
+        if im is not None:
+            for i in range(256):
+                r, g, b = im.get_at((i % 16, i // 16))[:3]
+                h, s, v = colorsys.rgb_to_hsv(r / 255, g / 255, b / 255)
+                x, y = x + math.cos(h * math.tau) * s * v, y + math.sin(h * math.tau) * s * v
+        return tuple(int(c * 58) for c in colorsys.hsv_to_rgb((math.atan2(y, x) / math.tau) % 1, 0.72, 1))
+
+    def _cloud(self, col, r):
+        """One soft cloud, made small and stretched; the last few sizes are kept."""
+        key = (col, r)
+        if key not in self._puffs:
+            if len(self._puffs) > 90:
+                self._puffs.clear()
+            s = pygame.Surface((48, 48))
+            for k in range(24, 0, -1):
+                f = (1 - k / 24) ** 1.6
+                pygame.draw.circle(s, tuple(int(c * f) for c in col), (24, 24), k)
+            self._puffs[key] = pygame.transform.smoothscale(s, (r * 2, r * 2))
+        return self._puffs[key]
 
     def _label(self, pic, text, x, y, size):
         if -120 < x < VIEW.w + 120 and -30 < y < VIEW.h + 30:
