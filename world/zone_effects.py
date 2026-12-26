@@ -635,6 +635,12 @@ OLD_LIGHT = {
     "shade": {"layer": "shade_cloud_shadows", "strength": 0.08, "tile": 22, "drift": (1.2, 0.3)},
     "glows": {"strength": 0.9},
 }
+#: the Round Road: cedar shade, a bit of mist, and leaves coming down (26 Dec 2026)
+ROUND_ROAD = {
+    "shade": {"layer": "shade_canopy_dapple", "strength": 0.14, "tile": 12, "drift": (1.0, 0.3)},
+    "weather": [{"layer": "atm_golden_motes", "strength": 0.2, "floor": 0.1, "tile": 16, "speed": (-2, -1)}],
+    "glows": {"strength": 1.0},
+}
 #: the Slack Tide: too bright, and nothing moving (25 Dec 2026)
 SLACK_TIDE = {
     "glows": {"strength": 0.9},

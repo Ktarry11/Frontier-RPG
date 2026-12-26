@@ -133,6 +133,11 @@ ZONES = {
         doors=[("The Long Gutter", (40, 222), (42, 214), "", (1, 1), "The White Fold", (198, 30)),
                ("The White Fold", (8, 152), (16, 152), "", (1, 1), "The Far Bells", (208, 96))],
         biome="crystal", backgrounds={"The White Fold": "hb_hush", "The Far Bells": "hb_hush", "The Last Lamp": "dw_depths", "The Last Lamp: Under the Oil": "dw_depths", "The Moonmilk": "glittervein"}, effects="HUSH"),
+    # a pilgrim road that goes in a circle, and you've to have been round once (docs/round_road_brief.md; prestige 1, world/zone_gates.py)
+    "The Round Road": dict(
+        open={"The Round Road": "handbuilt_home_round_road"}, deeps="handbuilt_home_round_road_deeps", dungeon=("The Eighty-Eighth",),
+        doors=[("Ashenvale East", (62, 170), (62, 174), "round_road/props/rr_red_gate", (8, 8), "The Round Road", (116, 198))],
+        biome="mythical_forest", backgrounds={"The Round Road": "rr_cedar_road", "The Red Valley": "rr_red_gorge", "The Vine Bridge": "rr_red_gorge", "The Cape": "coast", "The Eighty-Eighth": "rr_staff_hall", "The Whirl": "coast", "The Kitchen on the Pass": "rr_staff_hall"}, effects="ROUND_ROAD"),
 }
 
 
