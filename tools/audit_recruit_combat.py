@@ -584,7 +584,7 @@ def gear_gaps(recruit, character):
     from entities.spec_gear import profile as spec_profile
     prof = spec_profile(getattr(recruit, "spec", None))
     theme = GEAR_THEMES.get(recruit.gear_theme) or GEAR_THEMES.get(prof["role"])
-    if not theme or getattr(recruit, "recruit_id", None) == "asher_coleman":
+    if not theme or getattr(recruit, "recruit_id", None) == "asher":
         return []
     slots = character.equipment.slots or {}
     gaps = []

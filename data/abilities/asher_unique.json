@@ -1,5 +1,5 @@
 {
-  "_notes": "Asher's unique kit (Kyle, 2026-09-07). NOT loaded through the normal per-class ability pipeline (combat/abilities.py's get_class_abilities/_load_class_ability_data) - Asher is a fixed-level, unchangeable companion whose entire kit is exactly these two abilities, nothing else from the normal Paladin/Retribution list. See world/recruit_manager.py's build_character() override for how this file gets loaded directly into a standalone AbilityBook instead. Single rank each (rank 1 only) since he's permanently level 5 and never levels up or re-specs - there's no rank progression to author.",
+  "_notes": "Asher's own abilities, written by hand. Not a class's: world/recruit_manager.py (build_asher_ability_book) puts them straight in his book, and how strong they are at his level comes from world/asher.py (POWER). A new one every ten levels.",
   "abilities": [
     {
       "ability_id": "asher_wrath",
@@ -42,6 +42,117 @@
         }
       ],
       "icon_id": "asher_resignation"
+    },
+    {
+      "ability_id": "asher_answer",
+      "name": "Asher's Answer",
+      "resource_type": "mana",
+      "cooldown": 2,
+      "effect_type": "damage",
+      "damage_school": "holy",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Holy damage to one enemy.",
+      "target_type": "enemy",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 15,
+          "cost": 20,
+          "effect_value": 150
+        }
+      ],
+      "icon_id": "asher_answer"
+    },
+    {
+      "ability_id": "asher_mercy",
+      "name": "Asher's Mercy",
+      "resource_type": "mana",
+      "cooldown": 2,
+      "effect_type": "damage",
+      "damage_school": "holy",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Heavy Holy damage to one enemy that's below 25% health.",
+      "target_type": "enemy",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 25,
+          "cost": 0,
+          "effect_value": 300
+        }
+      ],
+      "icon_id": "asher_mercy",
+      "execute_threshold_pct": 25
+    },
+    {
+      "ability_id": "asher_watch",
+      "name": "Asher's Watch",
+      "resource_type": "mana",
+      "cooldown": 7,
+      "effect_type": "buff",
+      "damage_school": "holy",
+      "duration": 3,
+      "stat_mods": {
+        "damage_taken_pct": -0.15
+      },
+      "description": "Your party takes 15% less damage for 3 turns.",
+      "target_type": "party",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 35,
+          "cost": 60,
+          "effect_value": 100
+        }
+      ],
+      "icon_id": "asher_watch",
+      "buff_scope": "combat",
+      "cast_speed": "instant",
+      "is_instant": true
+    },
+    {
+      "ability_id": "asher_amen",
+      "name": "Asher's Amen",
+      "resource_type": "mana",
+      "cooldown": 6,
+      "effect_type": "damage",
+      "damage_school": "holy",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Heavy Holy damage to all enemies.",
+      "target_type": "enemy_aoe",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 45,
+          "cost": 40,
+          "effect_value": 200
+        }
+      ],
+      "icon_id": "asher_amen"
+    },
+    {
+      "ability_id": "asher_shelter",
+      "name": "Asher's Shelter",
+      "resource_type": "mana",
+      "cooldown": 8,
+      "effect_type": "heal",
+      "damage_school": "holy",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Heals the whole party for a great deal.",
+      "target_type": "party",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 55,
+          "cost": 120,
+          "effect_value": 220
+        }
+      ],
+      "icon_id": "asher_shelter"
     }
   ]
 }

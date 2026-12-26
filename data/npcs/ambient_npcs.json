@@ -51588,6 +51588,165 @@
       "greeting": "She's a frostsaber, and she's bigger than your horse. She breathes out, and there's frost on your sleeve. Then she puts her chin back down on her paws. You think that you've been let in.",
       "prop": "assets/npcs/unique/helada.png",
       "sprite_scale": 1.7
+    },
+    {
+      "npc_id": "asher_peak",
+      "name": "Asher",
+      "x": 84,
+      "y": 40,
+      "zone": "Central Barrens",
+      "gender": "male",
+      "race": "human",
+      "greeting": "Good morning to you. Mind the pot, it's hot. It's not good, but it's hot.",
+      "art_dir": "assets/npcs/recruits/asher",
+      "sprite_scale": 1.05
+    },
+    {
+      "npc_id": "asher_peak_fire",
+      "name": "Campfire",
+      "x": 86,
+      "y": 41,
+      "zone": "Central Barrens",
+      "gender": "male",
+      "race": "human",
+      "greeting": "There's a pot on, and it's been on for some time.",
+      "prop": "assets/buildings/tm_bonfire_pit.png",
+      "sprite_scale": 0.9,
+      "hidden": true
+    },
+    {
+      "npc_id": "asher_wastes",
+      "name": "Asher",
+      "x": 150,
+      "y": 158,
+      "zone": "Ashenvale East",
+      "gender": "male",
+      "race": "human",
+      "greeting": "Come and get warm. It's a cold sort of place, for somewhere that's on fire.",
+      "art_dir": "assets/npcs/recruits/asher",
+      "sprite_scale": 1.05
+    },
+    {
+      "npc_id": "asher_wastes_fire",
+      "name": "Campfire",
+      "x": 152,
+      "y": 159,
+      "zone": "Ashenvale East",
+      "gender": "male",
+      "race": "human",
+      "greeting": "There's a pot on, and it's been on for some time.",
+      "prop": "assets/buildings/tm_bonfire_pit.png",
+      "sprite_scale": 0.9,
+      "hidden": true
+    },
+    {
+      "npc_id": "asher_gate",
+      "name": "Asher",
+      "x": 54,
+      "y": 46,
+      "zone": "Eastern Tirisfal",
+      "gender": "male",
+      "race": "human",
+      "greeting": "Keep your voice down, friend, they've got a fellow with a bow up there and he's bored.",
+      "art_dir": "assets/npcs/recruits/asher",
+      "sprite_scale": 1.05
+    },
+    {
+      "npc_id": "asher_gate_fire",
+      "name": "Campfire",
+      "x": 56,
+      "y": 45,
+      "zone": "Eastern Tirisfal",
+      "gender": "male",
+      "race": "human",
+      "greeting": "There's a pot on, and it's been on for some time.",
+      "prop": "assets/buildings/tm_bonfire_pit.png",
+      "sprite_scale": 0.9,
+      "hidden": true
+    },
+    {
+      "npc_id": "asher_altar",
+      "name": "Asher",
+      "x": 74,
+      "y": 112,
+      "zone": "Hinterlands East",
+      "gender": "male",
+      "race": "human",
+      "greeting": "Pull up a root. I've been here long enough that I've got a favorite.",
+      "art_dir": "assets/npcs/recruits/asher",
+      "sprite_scale": 1.05
+    },
+    {
+      "npc_id": "asher_altar_fire",
+      "name": "Campfire",
+      "x": 76,
+      "y": 113,
+      "zone": "Hinterlands East",
+      "gender": "male",
+      "race": "human",
+      "greeting": "There's a pot on, and it's been on for some time.",
+      "prop": "assets/buildings/tm_bonfire_pit.png",
+      "sprite_scale": 0.9,
+      "hidden": true
+    },
+    {
+      "npc_id": "asher_crater",
+      "name": "Asher",
+      "x": 72,
+      "y": 88,
+      "zone": "North Felwood",
+      "gender": "male",
+      "race": "human",
+      "greeting": "Well, look who it is. I've saved you a cup.",
+      "art_dir": "assets/npcs/recruits/asher",
+      "sprite_scale": 1.05
+    },
+    {
+      "npc_id": "asher_crater_fire",
+      "name": "Campfire",
+      "x": 74,
+      "y": 89,
+      "zone": "North Felwood",
+      "gender": "male",
+      "race": "human",
+      "greeting": "There's a pot on, and it's been on for some time.",
+      "prop": "assets/buildings/tm_bonfire_pit.png",
+      "sprite_scale": 0.9,
+      "hidden": true
+    },
+    {
+      "npc_id": "asher_foot",
+      "name": "Asher",
+      "x": 114,
+      "y": 56,
+      "zone": "The Fallen Bluff Approach",
+      "gender": "male",
+      "race": "human",
+      "greeting": "I've got the bottom of the hill. You go on and see about the top.",
+      "art_dir": "assets/npcs/recruits/asher",
+      "sprite_scale": 1.05,
+      "appears_after": [
+        "ash_come_and_see"
+      ],
+      "greeting_after_raid": {
+        "fallen_bluff": "I saw the smoke change up there, and I knew. Sit down. No, sit down, you've earned it. It's the same coffee."
+      }
+    },
+    {
+      "npc_id": "asher_foot_fire",
+      "name": "Campfire",
+      "x": 116,
+      "y": 57,
+      "zone": "The Fallen Bluff Approach",
+      "gender": "male",
+      "race": "human",
+      "greeting": "There's a pot on, and it's been on for some time.",
+      "prop": "assets/buildings/tm_bonfire_pit.png",
+      "sprite_scale": 0.9,
+      "hidden": true,
+      "appears_after": [
+        "ash_come_and_see"
+      ]
     }
   ]
 }

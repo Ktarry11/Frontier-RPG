@@ -3159,6 +3159,25 @@
       "needs_art": false
     },
     {
+      "id": "form_as_crater_lord",
+      "name": "Charm of Azgoroth of the Crater",
+      "kind": "form",
+      "price": 7320000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Azgoroth of the Crater, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_as_crater_lord",
+        "form_name": "Azgoroth of the Crater",
+        "sprite": "assets/creatures/as_crater_lord.png",
+        "worn_by": [
+          "Azgoroth of the Crater"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_as_crater_lord",
+      "needs_art": false
+    },
+    {
       "id": "form_ay_boss_fenn",
       "name": "Charm of Shipwright Dorcas Fenn",
       "kind": "form",
@@ -12823,7 +12842,8 @@
         "form_name": "Demonspawn Grunt",
         "sprite": "assets/creatures/demon_brute_1.png",
         "worn_by": [
-          "Demonspawn Grunt"
+          "Demonspawn Grunt",
+          "Gorrakh, Who Was Promised"
         ]
       },
       "icon_id": "col_charm_demon",
@@ -19030,23 +19050,24 @@
     },
     {
       "id": "form_fw_satyr_lord",
-      "name": "Charm of Hellmaster Vaal'zhor",
+      "name": "Charm of Velkoris the Buyer",
       "kind": "form",
-      "price": 4860000,
-      "rarity": "epic",
-      "blurb": "Walk the map as Hellmaster Vaal'zhor, which most people only ever see at the end of a dungeon.",
+      "price": 1920000,
+      "rarity": "rare",
+      "blurb": "Walk the map as Velkoris the Buyer, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_fw_satyr_lord",
-        "form_name": "Hellmaster Vaal'zhor",
+        "form_name": "Velkoris the Buyer",
         "sprite": "assets/creatures/fw_satyr_lord.png",
         "worn_by": [
           "Haldarr the Hornlord",
           "Hellmaster Vaal'zhor",
           "Prince Aelvorn the Unmade",
+          "Velkoris the Buyer",
           "Warlord Seth'rak"
         ]
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_beast",
       "art": "col_form_fw_satyr_lord",
       "needs_art": false
     },
@@ -32459,7 +32480,8 @@
         "worn_by": [
           "Crimson Sorcerer",
           "High Inquisitor Faulk",
-          "Inquisitor Vellan Rook"
+          "Inquisitor Vellan Rook",
+          "Questioner Tull"
         ]
       },
       "icon_id": "col_charm_humanoid",
@@ -32631,6 +32653,7 @@
         "form_name": "Scarlet Picket",
         "sprite": "assets/creatures/scarlet_crusader.png",
         "worn_by": [
+          "Captain Aldous Frey",
           "Hollow Crusader",
           "Scarlet Convert",
           "Scarlet Initiate",
@@ -40547,7 +40570,8 @@
           "Vilebranch Soul-Drummer",
           "Voodoo Adept",
           "Witherbark Shadowcaster",
-          "Witherbark Venomweaver"
+          "Witherbark Venomweaver",
+          "Zanjali, Who Holds the Bowl"
         ]
       },
       "icon_id": "col_charm_wolf",

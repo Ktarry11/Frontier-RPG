@@ -522,6 +522,9 @@ class QuestManager:
         on_turn_in = (quest.grant_items or {}).get("on_turn_in")
         if on_turn_in:
             self._grant(player, on_turn_in, quest_id)
+        if quest_id.startswith("ash_"):
+            from world.asher import gift
+            gift(quest_id, player)
         # your town's intro pays in town goods (world/town/intro.py)
         if quest_id.startswith("town_"):
             from world.town.intro import on_turn_in as _town_turn_in
@@ -624,7 +627,7 @@ class QuestManager:
         self.departure_message = None
         if quest_id == "vot_yarrog_baneshadow":
             asher = next((m for m in party.members + party.bench
-                          if getattr(m, "recruit_id", None) == "asher_coleman"), None)
+                          if getattr(m, "recruit_id", None) == "asher"), None)
             if asher is not None:
                 party.remove_member(asher)
                 self.departure_message = (

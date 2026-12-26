@@ -44,7 +44,7 @@ from tools.wave2_text import TICS, STOP  # noqa: E402
 
 SRC = ROOT / "tools" / "wave3"
 OUT = ROOT / "data" / "npcs" / "relationships.json"
-NEVER_TOUCH = {"asher_coleman"}
+NEVER_TOUCH = {"asher"}
 
 TALK, HUMOUR, MANNER, PACE = {"quiet", "middle", "talker"}, {"joker", "dry", "earnest"}, \
     {"blunt", "gentle", "formal"}, {"careful", "steady", "bold"}

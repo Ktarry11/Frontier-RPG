@@ -153,6 +153,93 @@
         "icon": "qi_letter"
       },
       "delay_hours": 2
+    },
+    {
+      "id": "asher_1",
+      "quest_id": "ash_foot_of_the_peak",
+      "trigger": {
+        "level": 15
+      },
+      "sender": "Asher",
+      "subject": "Asking a favor",
+      "body": "Friend, it's Asher, from that cave in the Valley. I said that I'd go looking for more of them, and I've found some. A few of that same crowd got out the back way. They've gone up on Dreadmist Peak, in the west of the Barrens, and they've started on the wagons that use the road underneath it. I make it about thirty of them. There's one of me, and I've done that sum a few different ways now. If you've got a couple of days to spare then I'd be glad of you. I'm camped at the foot of the peak, on the east side, and there's coffee. I won't lie to you about the coffee. Asher",
+      "unless_quest": "vot_yarrog_baneshadow",
+      "body_unless": "You don't know me. My name's Asher, and a wagon driver told me that you're good in a fight and that you don't mind being asked. There's a crowd up on Dreadmist Peak, in the west of the Barrens, that calls up demons, and they've started on the wagons that use the road underneath it. I make it about thirty of them. There's one of me, and I've done that sum a few different ways now. If you've got a couple of days to spare then I'd be glad to meet you. I'm camped at the foot of the peak, on the east side, and there's coffee. I won't lie to you about the coffee. Asher",
+      "item": {
+        "id": "ashq_letter_1",
+        "name": "Asher's First Letter",
+        "description": "It's written in pencil, on the back of a feed bill, in a neat, square hand.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 3
+    },
+    {
+      "id": "asher_2",
+      "quest_id": "ash_the_cold_trapper",
+      "trigger": {
+        "level": 25
+      },
+      "sender": "Asher",
+      "subject": "There's something here that's buying",
+      "body": "Friend, I hope that this finds you well, and dry, which is more than I am. I'm in Ashenvale, in the south-east corner, by a place that they call the Demon Wastes. There's something in there that buys things from people. A trapper came through my camp last week. He'd sold it his next ten winters for one good one, and he thought he'd been clever, and now he can't get warm. I walked in to have a word with it, and there were a good many more of them than I'd been told. I walked out again pretty quick. I'd like to go back with a friend. Asher",
+      "item": {
+        "id": "ashq_letter_2",
+        "name": "Asher's Second Letter",
+        "description": "It's been wet at some point, and it's been dried flat under something heavy.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 3
+    },
+    {
+      "id": "asher_3",
+      "quest_id": "ash_three_wagons",
+      "trigger": {
+        "level": 36
+      },
+      "sender": "Asher",
+      "subject": "Can you come soon",
+      "body": "Friend, this one won't keep, so I'll be short. There's a road in the north of Tirisfal, up by the Monastery, and there are men in red stopping people on it. They say they're looking for the plague. If you've got a cough, then you don't get to go home. They've got three wagons outside the gate with folks locked inside, and I can hear them from where I'm sitting. I can open a lock. I can't open three and keep a whole watch post busy while I do it. I'm just south of the gate. Come as soon as you can. Asher",
+      "item": {
+        "id": "ashq_letter_3",
+        "name": "Asher's Third Letter",
+        "description": "The pencil's gone through the paper in two places.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 3
+    },
+    {
+      "id": "asher_4",
+      "quest_id": "ash_up_a_tree",
+      "trigger": {
+        "level": 47
+      },
+      "sender": "Asher",
+      "subject": "I'm up a tree",
+      "body": "Friend, I'm writing this up a tree, so you'll have to forgive the hand. I'm in the Hinterlands, on the east side, and there's an altar in the south-west of it that the trolls here climb up to at night. They've been taking people off the beach road. They carry them up there, and then they come down again and they aren't carrying anybody. I've sat here for three nights to see how many there are and which way they walk. I know that now, and I'd be obliged if you'd come and help me do something about it. I'd also be obliged for a sandwich. Asher",
+      "item": {
+        "id": "ashq_letter_4",
+        "name": "Asher's Fourth Letter",
+        "description": "There's a bit of bark stuck to it.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 3
+    },
+    {
+      "id": "asher_5",
+      "quest_id": "ash_company",
+      "trigger": {
+        "level": 57
+      },
+      "sender": "Asher",
+      "subject": "No hurry on this one",
+      "body": "Friend, I believe I've found where a good few of them have been getting in. It's in the north of Felwood. Something came down out of the sky there a long time ago, and it left a hole, and the hole doesn't stop where it ought to. I've been here about a month. I've made a start, and you'll see it on your way in. I won't tell you that I can't manage, because I expect I would. I'd just like the company for the last of it. You've been good company. I'll keep the fire going. Asher",
+      "item": {
+        "id": "ashq_letter_5",
+        "name": "Asher's Fifth Letter",
+        "description": "It's the same pencil. It must be about an inch long by now.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 3
     }
   ]
 }

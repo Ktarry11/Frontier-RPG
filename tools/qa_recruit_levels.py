@@ -104,7 +104,7 @@ def main():
     from entities.loot_generator import LootGenerator
     gen = LootGenerator()
     mgr = MGR
-    probe = next(r for r in recs if r.recruit_id != "asher_coleman" and r.level <= 20)
+    probe = next(r for r in recs if r.recruit_id != "asher" and r.level <= 20)
     left = probe.build_character(probe.level + CATCHUP)      # hired around their own level
     for sl in ("chest", "legs"):
         try:
@@ -162,7 +162,7 @@ def main():
           f"unspent {old_tp}->{back.talent_points_available})\n")
 
     # 6. the gate sees the snapshot, not just the authored level
-    vet = next(r for r in recs if r.recruit_id != "asher_coleman" and r.level <= 20)
+    vet = next(r for r in recs if r.recruit_id != "asher" and r.level <= 20)
     high = vet.build_character(50)
     MGR.mark_recruited(vet.recruit_id)
     MGR.dismiss(high)
@@ -194,7 +194,7 @@ def main():
     # is the entire design of him, so his item levels are flavour and not a stat budget. Catch-up
     # still applies to his LEVEL, so a player who backtracks to the Burning Blade Coven chain late
     # does not get a level 5 companion; it is only this one claim he sits outside.
-    for r in sorted((x for x in recs if x.recruit_id != "asher_coleman"),
+    for r in sorted((x for x in recs if x.recruit_id != "asher"),
                     key=lambda x: x.level)[:GEAR_SAMPLE]:
         for pl in (None, 30, 55):
             char = r.build_character(pl)

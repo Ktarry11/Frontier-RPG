@@ -8897,6 +8897,228 @@
       ],
       "won": "There are leaflets all the way down the steps. Albert's still standing in front of the door, and nobody's ever helped him with it before.",
       "objective": "un_he_is_reading"
+    },
+    "ash_dreadmist_den": {
+      "zone": "Central Barrens",
+      "at": [
+        50,
+        44
+      ],
+      "radius": 4,
+      "level": 16,
+      "waves": [
+        [
+          "Dreadmist Cultist",
+          "Dreadmist Cultist",
+          "Dreadmist Warlock"
+        ],
+        [
+          "Dreadmist Imp",
+          "Dreadmist Imp",
+          "Dreadmist Warlock"
+        ],
+        [
+          "Gorrakh, Who Was Promised"
+        ]
+      ],
+      "where": "the den on Dreadmist Peak",
+      "intro": "Somebody's singing, inside, and he's flat. \"Keep on with that, Hob!\" Asher shouts back at him. The whole den turns round to look at you.",
+      "between": [
+        "\"There's more in the back,\" Asher says. \"There's always more in the back.\"",
+        "The last of them has stopped looking at you, and he's looking behind him. It's got tired of waiting."
+      ],
+      "won": "It goes down like a wall, and it's quiet, and then somebody in the back starts on the second verse.",
+      "objective": "ash_dreadmist_den",
+      "scales": true,
+      "rescale_kits": true,
+      "tune": {
+        "health": 1.0,
+        "damage": 1.1
+      }
+    },
+    "ash_the_buyer": {
+      "zone": "Ashenvale East",
+      "at": [
+        168,
+        184
+      ],
+      "radius": 4,
+      "level": 27,
+      "waves": [
+        [
+          "Demonspawn Grunt",
+          "Demonspawn Grunt",
+          "Fel Imp"
+        ],
+        [
+          "Fel Imp",
+          "Fel Imp",
+          "Demonspawn Grunt",
+          "Voidwalker Remnant"
+        ],
+        [
+          "Velkoris the Buyer"
+        ]
+      ],
+      "where": "the bottom of the Demon Wastes",
+      "intro": "\"You've come back!\" says a voice, and it's a lovely voice. \"And you've brought somebody. Do sit down. These gentlemen will see to you.\"",
+      "between": [
+        "\"I really could do something about that temper,\" says the voice. \"I could give you a very good price on it.\"",
+        "\"Is that a no?\" He's come out into the light, and he's smiling, and he's holding a pen. \"Then I'll have to ask you to settle up.\""
+      ],
+      "won": "All the paper that he had on him comes loose at once. Asher's already picking it up, and he's got a match in his teeth.",
+      "objective": "ash_the_buyer",
+      "scales": true,
+      "rescale_kits": true,
+      "tune": {
+        "health": 1.6,
+        "damage": 1.4
+      }
+    },
+    "ash_the_road": {
+      "zone": "Eastern Tirisfal",
+      "at": [
+        70,
+        40
+      ],
+      "radius": 4,
+      "level": 36,
+      "waves": [
+        [
+          "Scarlet Zealot",
+          "Scarlet Zealot",
+          "Scarlet Bowman"
+        ],
+        [
+          "Scarlet Zealot",
+          "Scarlet Preacher",
+          "Scarlet Bowman",
+          "Scarlet Zealot"
+        ]
+      ],
+      "where": "the road below the wagons",
+      "intro": "The bell's going up at the post. Asher walks out to the middle of the road, and he puts the head of the mace down on the stones, and he leans on it. \"This'll do,\" he says.",
+      "between": [
+        "There's another lot coming down from the gate, and these ones have had time to get their boots on. \"Couple more minutes,\" Asher says. \"They're nearly at the hill.\""
+      ],
+      "won": "There's nobody else coming. You look back, and there's a lantern going over the top of the hill, and then there isn't.",
+      "objective": "ash_the_road",
+      "scales": true,
+      "rescale_kits": true,
+      "tune": {
+        "health": 1.4,
+        "damage": 1.4
+      }
+    },
+    "ash_the_watch_post": {
+      "zone": "Eastern Tirisfal",
+      "at": [
+        54,
+        28
+      ],
+      "radius": 4,
+      "level": 37,
+      "waves": [
+        [
+          "Scarlet Zealot",
+          "Scarlet Preacher",
+          "Scarlet Bowman"
+        ],
+        [
+          "Captain Aldous Frey",
+          "Questioner Tull"
+        ]
+      ],
+      "where": "the Scarlet watch post",
+      "intro": "There's a light on in the post, and somebody's reading a list of names out loud, and then he stops. \"We're closed,\" he says.",
+      "between": [
+        "The captain takes his helmet down off the hook, and he's in no hurry. The other one licks his pencil. \"Do you feel at all unwell?\" he asks you."
+      ],
+      "won": "The list's on the floor. Asher picks it up and he looks at it for as long as it takes to read, and then he puts it in the stove.",
+      "objective": "ash_the_watch_post",
+      "scales": true,
+      "rescale_kits": true,
+      "tune": {
+        "health": 1.7,
+        "damage": 1.4
+      }
+    },
+    "ash_the_altar": {
+      "zone": "Hinterlands East",
+      "at": [
+        46,
+        122
+      ],
+      "radius": 4,
+      "level": 50,
+      "waves": [
+        [
+          "Vilebranch Headhunter",
+          "Vilebranch Headhunter",
+          "Vilebranch Soul-Drummer"
+        ],
+        [
+          "Vilebranch Headhunter",
+          "Vilebranch Soul-Drummer",
+          "Vilebranch Headhunter",
+          "Vilebranch Soul-Drummer"
+        ],
+        [
+          "Zanjali, Who Holds the Bowl"
+        ]
+      ],
+      "where": "the Altar of Zul",
+      "intro": "Asher goes up the front of it with the mace on his shoulder, singing at the top of his voice. Every head on the hill comes round.",
+      "between": [
+        "\"That was only the first verse,\" Asher tells them.",
+        "The priest hasn't moved. He's been filling the bowl from a jug, and he sets the jug down, very carefully, and he turns round."
+      ],
+      "won": "On the far side of the stone there are two women sitting back to back, and one of them says, \"Well, it's about time.\"",
+      "objective": "ash_the_altar",
+      "scales": true,
+      "rescale_kits": true,
+      "tune": {
+        "health": 1.8,
+        "damage": 1.4
+      }
+    },
+    "ash_the_crater": {
+      "zone": "North Felwood",
+      "at": [
+        46,
+        90
+      ],
+      "radius": 4,
+      "level": 59,
+      "waves": [
+        [
+          "Felbrand Felguard",
+          "Felbrand Felguard",
+          "Felbrand Hellhound"
+        ],
+        [
+          "Felbrand Infernal",
+          "Felbrand Felguard",
+          "Felbrand Infernal"
+        ],
+        [
+          "Azgoroth of the Crater"
+        ]
+      ],
+      "where": "the edge of the Felbrand Crater",
+      "intro": "The fires go low, all of them at once. \"There's a few that he was keeping back,\" Asher says. He gets up, and he puts his cup down where it won't be stepped on.",
+      "between": [
+        "The ground jumps. Something's got hold of the edge, and it's pulling. \"That's him,\" says Asher. \"Told you he'd come.\"",
+        "It takes a long time for all of him to get here. He stands up, and he goes on standing up. \"Evening,\" says Asher."
+      ],
+      "won": "The hole pulls itself shut behind him with a sound like a big door, a long way down. Then you can hear the frogs.",
+      "objective": "ash_the_crater",
+      "scales": true,
+      "rescale_kits": true,
+      "tune": {
+        "health": 2.2,
+        "damage": 1.6
+      }
     }
   }
 }

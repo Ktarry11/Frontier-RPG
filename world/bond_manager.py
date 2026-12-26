@@ -911,7 +911,7 @@ def apply_test_levels(levels):
         return
     for rid, lvl in (levels or {}).items():
         r = recruits.get(rid)
-        if r is not None and rid != "asher_coleman":
+        if r is not None and rid != "asher":
             r.level = int(lvl)
 
 

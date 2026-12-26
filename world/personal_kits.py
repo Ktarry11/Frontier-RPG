@@ -83,7 +83,7 @@ KITS_PATH = ROOT / "data" / "npcs" / "personal_kits.json"
 RACIALS_PATH = ROOT / "data" / "races" / "racials.json"
 
 #: Never gains a personal kit. See the module docstring.
-EXCLUDED_RECRUIT_IDS = {"asher_paladin", "asher_coleman", "asher"}
+EXCLUDED_RECRUIT_IDS = {"asher_paladin", "asher"}
 
 _kits = None
 _racials = None

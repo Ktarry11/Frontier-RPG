@@ -32,7 +32,7 @@ MAX_LEVEL = 58   # 17 Nov 2026: sheet 4 put companions at 51-58 for the top of t
 
 #: Asher is camped at the Burning Blade Coven by design, is leashed there, and
 #: his text is hash-locked. He is the one deliberate exception.
-EXEMPT = {"asher_coleman"}
+EXEMPT = {"asher"}
 
 
 def arrival_points():

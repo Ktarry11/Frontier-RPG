@@ -7,6 +7,15 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 26 Dec 2026 (Asher)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Kyle: "He will be something that will appear numerous times from 1-60 as he mails the player asking for assistance" | Five letters, about ten levels apart: Dreadmist Peak, the Demon Wastes, the Monastery's gate, the Altar of Zul and the Felbrand Crater. Fifteen quests, six fights, and he's at the foot of the Fallen Bluffs at the end | `qa_asher_road` |
+| "When you go to assist him he will join your party and force someone on the bench for the duration of the quest. He gets a shit load stronger as the game progresses" | He's in the party while there's work to do and you're where it is, and whoever sat down gets up again after. A new ability every ten levels, and from 1.2 to about 2.8 times an ordinary damage dealer | `qa_asher_road`, `sim_asher` |
+
+---
+
 ## 26 Dec 2026 (Prestige)
 
 | What was wrong | What fixed it | Guard |

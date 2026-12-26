@@ -72,7 +72,7 @@ def main():
 
     checked = 0
     for rec in recruits:
-        if rec.recruit_id == "asher_coleman":
+        if rec.recruit_id == "asher":
             continue
         # Caught up as far as a level-60 player can drag them. 17 Nov 2026: sheet 4 put companions at 51-58, and
         # "+20" asked a level-58 reaper to hold 74 levels of points in a tree built for 60.
@@ -100,9 +100,9 @@ def main():
                            f"{spent_all} are accounted for in their trees")
 
     # 4. Asher, through both doors
-    asher = next((r for r in recruits if r.recruit_id == "asher_coleman"), None)
+    asher = next((r for r in recruits if r.recruit_id == "asher"), None)
     if asher is None:
-        bad.append("asher_coleman is not in the roster at all")
+        bad.append("asher is not in the roster at all")
     else:
         base = asher.build_character()
         again = asher.build_character()
@@ -116,7 +116,7 @@ def main():
             bad.append("Asher had talents auto-spent; he is hand-authored and must not be")
 
     # 5. a reset really refunds it
-    probe = next((r for r in recruits if r.recruit_id != "asher_coleman"), None)
+    probe = next((r for r in recruits if r.recruit_id != "asher"), None)
     if probe is not None:
         c = probe.build_character(probe.level + 20)
         before = sum(t.total_points_spent() for t in c.talent_trees.values())

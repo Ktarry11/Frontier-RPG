@@ -40,7 +40,7 @@ KITS = ROOT / "data" / "npcs" / "personal_kits.json"
 #: how much stronger than a character trait
 SWORN = 1.15
 COOLDOWN = (12, 15)
-EXCLUDED = {"asher_paladin", "asher_coleman", "asher"}
+EXCLUDED = {"asher_paladin", "asher"}
 BASE_KEYS = {"ability_id", "name", "from", "engine", "effect_type", "target_type", "resource_type",
              "cooldown", "duration", "stat_mods", "description", "ranks", "is_instant"}
 DOC_KEYS = {"from", "engine"}

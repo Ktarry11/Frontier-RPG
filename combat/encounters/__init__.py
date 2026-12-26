@@ -92,6 +92,7 @@ def _load():
     from combat.encounters import snow_globe  # noqa: F401  (the Cat, the Walnut and the Cracker)
     from combat.encounters import darkshore  # noqa: F401  (the Lamplit House, Cliffspring Falls and Blackwood Den)
     from combat.encounters import hinterlands  # noqa: F401  (Jintha'Alor, the Stair Under the Stair, the Weaver's Cut and Skulk Rock)
+    from combat.encounters import asher_road  # noqa: F401  (the five fights on Asher's road)
     from combat.encounters import tallows  # noqa: F401  (the Dipping House and the Cold Stubs)
     from combat.encounters import hush  # noqa: F401  (the Last Lamp, both floors, and the Moonmilk)
     from combat.encounters import underbed  # noqa: F401  (the Pumphouse and the Long Drop)

@@ -549,9 +549,9 @@ def main():
     have = {r["recruit_id"] for r in rows}
 
     # Guard the things Kyle told me not to touch.
-    asher = next((r for r in rows if r["recruit_id"] == "asher_coleman"), None)
+    asher = next((r for r in rows if r["recruit_id"] == "asher"), None)
     if asher is None:
-        raise SystemExit("asher_coleman is missing from recruits.json - refusing to run")
+        raise SystemExit("asher is missing from recruits.json - refusing to run")
     import hashlib
     asher_before = hashlib.sha256(json.dumps(asher, sort_keys=True).encode()).hexdigest()
 
@@ -604,7 +604,7 @@ def main():
 
     after = json.loads(RECRUITS.read_text(encoding="utf-8"))
     arows = after["recruits"] if isinstance(after, dict) and "recruits" in after else after
-    a2 = next(r for r in arows if r["recruit_id"] == "asher_coleman")
+    a2 = next(r for r in arows if r["recruit_id"] == "asher")
     if hashlib.sha256(json.dumps(a2, sort_keys=True).encode()).hexdigest() != asher_before:
         raise SystemExit("Asher's record changed - this should be impossible")
     print(f"\nmerged {len(todo)}; recruits.json now holds {len(arows)}; Asher unchanged")

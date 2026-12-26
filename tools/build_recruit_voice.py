@@ -38,7 +38,7 @@ os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
 SECTIONS = ("before", "adjustment", "now", "forward")
 STAGES = ("stranger", "acquaintance", "companion", "friend", "sworn", "sworn_bad", "sworn_soft")
 CAP = 760
-NEVER = {"asher_coleman"}
+NEVER = {"asher"}
 #: endings Kyle hasn't called yet: the stage text for these stays as it is
 PENDING = {("neil_felsworn", "sworn"), ("neil_felsworn", "sworn_bad"), ("neil_felsworn", "sworn_soft"),
            ("valentina_starcaller", "sworn"), ("valentina_starcaller", "sworn_bad"),

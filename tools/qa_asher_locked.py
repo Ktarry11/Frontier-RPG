@@ -18,7 +18,8 @@ TEXT_FIELDS = ("name", "greeting", "backstory")
 
 #: 15 Nov 2026: one dash in the backstory became ", and" in the [47] recruit-backstory dash pass (afc9e69).
 #: Punctuation only - the same words, nothing added or hinted.
-EXPECTED = "ddff0f98c0d856605f962064bbf9cd614d2644c32ba3ba798a1c91acda3fde30"
+#: 26 Dec 2026: Kyle had his Background page and backstory written again (his greeting's the same).
+EXPECTED = "acfee4ba14ac6de71efc65a3746ea5d46e8ff482352965433a329e77aa6cda56"
 
 
 def asher_text():
@@ -26,7 +27,7 @@ def asher_text():
     rs = doc["recruits"] if isinstance(doc, dict) and "recruits" in doc else doc
     it = rs if isinstance(rs, list) else list(rs.values())
     for r in it:
-        if r.get("recruit_id") == "asher_coleman":
+        if r.get("recruit_id") == "asher":
             parts = [str(r.get(f, "")) for f in TEXT_FIELDS]
             secs = r.get("background_sections") or {}
             for k in sorted(secs):
@@ -38,19 +39,17 @@ def asher_text():
 def main():
     text = asher_text()
     if text is None:
-        print("  FAIL - asher_coleman is not in recruits.json at all")
+        print("  FAIL - asher is not in recruits.json at all")
         return 1
     got = hashlib.sha256(text.encode("utf-8")).hexdigest()
-    print(f"  asher_coleman text sha256: {got}")
+    print(f"  asher text sha256: {got}")
     if EXPECTED == "SET_ON_FIRST_RUN":
         print("\n  EXPECTED is unset. Paste the hash above into EXPECTED and re-run.")
         return 1
     if got != EXPECTED:
         print(f"  expected:                  {EXPECTED}")
         print("\n  FAIL - Asher's player-facing text changed.")
-        print("  His text is frozen because it is the setup for a later raid reveal that")
-        print("  nothing in the game may hint at yet. If this was deliberate, update")
-        print("  EXPECTED in this file in the same commit.")
+        print("  It's hand-written. If this was deliberate, update EXPECTED in this file in the same commit.")
         return 1
     print("\nPASS - unchanged")
     return 0

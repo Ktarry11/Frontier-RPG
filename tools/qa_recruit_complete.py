@@ -20,7 +20,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-EXCLUDED = {"asher_coleman", "asher_paladin", "asher"}
+EXCLUDED = {"asher_paladin", "asher"}
 
 
 def load(rel):

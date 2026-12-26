@@ -45,8 +45,8 @@ def main():
                         sized += 1
                         centaur = scale == 1.3 and node.get("npc_id") in CENTAUR
                         giant = scale == 1.55 and (ROOT / "assets/npcs/leaders" / str(node.get("npc_id"))).is_dir()
-                        one_off = node.get("npc_id") in ("cvb_clerk", "cvh_lost_maker") or \
-                            str(node.get("npc_id")).startswith("storykeeper_")   # a small imp of a clerk, a maker, and Kyle's "larger. Like not a normal NPC"
+                        one_off = node.get("npc_id") in ("cvb_clerk", "cvh_lost_maker", "atlas", "helada") or \
+                            str(node.get("npc_id")).startswith(("storykeeper_", "asher_"))   # a small imp of a clerk, a maker, and Kyle's "larger. Like not a normal NPC"
                         if not node.get("is_banker") and not giant and not centaur and not one_off:
                             bad.append(f"{node['name']} ({node.get('zone')}): sprite_scale {scale} "
                                        f"and not a banker")

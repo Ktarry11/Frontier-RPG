@@ -75,7 +75,7 @@ def main():
         ch = r.build_character()
         have = {a.ability_id for a in ch.ability_book.get_all_abilities()}
 
-        if rid == "asher_coleman":
+        if rid == "asher":
             if have != {"asher_wrath", "asher_resignation"}:
                 findings.append(f"Asher's book is {sorted(have)}, must be exactly his two")
             continue

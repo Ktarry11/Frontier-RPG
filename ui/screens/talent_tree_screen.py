@@ -139,7 +139,7 @@ class TalentTreeScreen:
         """
         if not self.character:
             return False
-        if getattr(self.character, "recruit_id", None) == "asher_coleman":
+        if getattr(self.character, "recruit_id", None) == "asher":
             return True
         locked = getattr(self.character, "locked_spec", None)
         if not locked:

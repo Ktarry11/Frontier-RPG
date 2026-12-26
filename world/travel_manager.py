@@ -85,6 +85,7 @@ class TravelManager:
         self.raid_first_kills = set()
         # timewalking (world/timewalking.py): the run in progress and the market day each run was last entered
         self.timewalk_run = None
+        self.asher = None                   # he's with you on the road (world/asher.py)
         self.finder = None                  # a run from the dungeon finder in progress (world/dungeon_finder.py)
         self.timewalk_locks = {}
         self.active_title = None
@@ -479,6 +480,7 @@ class TravelManager:
             "raid_first_kills": sorted(getattr(self, "raid_first_kills", set()) or ()),
             "timewalk_run": getattr(self, "timewalk_run", None),
             "finder": getattr(self, "finder", None),
+            "asher": getattr(self, "asher", None),
             "timewalk_locks": dict(getattr(self, "timewalk_locks", {}) or {}),
             "active_title": self.active_title,
             "visited_zones": sorted(getattr(self, "visited_zones", set())),
@@ -540,6 +542,7 @@ class TravelManager:
         self.raid_saves = {str(k): {"week": int(v.get("week", -1)), "killed": [str(x) for x in v.get("killed", [])]}
                            for k, v in (data.get("raid_saves") or {}).items() if isinstance(v, dict)}
         self.raid_first_kills = {str(x) for x in (data.get("raid_first_kills") or [])}
+        self.asher = data.get("asher") if isinstance(data.get("asher"), dict) else None
         self.finder = data.get("finder") if isinstance(data.get("finder"), dict) else None
         self.timewalk_run = data.get("timewalk_run") if isinstance(data.get("timewalk_run"), str) else None
         self.timewalk_locks = {k: int(v) for k, v in (data.get("timewalk_locks") or {}).items()
