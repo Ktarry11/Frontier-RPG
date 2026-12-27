@@ -1,863 +1,863 @@
 {
- "_notes": "Written by tools/build_climb_story.py from tools/city_roads.py. A prestige never resets these, and `prestige` is how many of them it takes to see each one.",
- "quests": [
-  {
-   "quest_id": "ct_other_hand",
-   "title": "The Other Hand",
-   "giver_npc_id": "org_tf_veteran",
-   "zone": "orgrimmar",
-   "level_min": 8,
-   "level_max": 12,
-   "prestige": 1,
-   "description": "You were good. I saw you go out through that gate the last time, and I thought, there's one who'll never need me. Now you're back, with none of it left in your arms, and I'm the only man in this yard who knows what that's like.\n\nI woke up at the Dark Portal, and I went to pick up my axe, and nothing happened. It took me a year to stop reaching for things. The trick isn't to get back what you had. It's to stop waiting for it. The Kolkar have been running in close to the road. They're quick, and they'll make you look slow. Go and be slow at them until it starts to work.",
-   "objectives": [
+  "_notes": "Written by tools/build_climb_story.py from tools/city_roads.py. A prestige never resets these, and `prestige` is how many of them it takes to see each one.",
+  "quests": [
     {
-     "type": "kill",
-     "target": "Kolkar Outrunner",
-     "count": 6,
-     "zone": "durotar"
+      "quest_id": "ct_other_hand",
+      "title": "The Other Hand",
+      "giver_npc_id": "org_tf_veteran",
+      "zone": "orgrimmar",
+      "level_min": 8,
+      "level_max": 12,
+      "prestige": 1,
+      "description": "You were good. I saw you go out through that gate the last time, and I thought, there's one who'll never need me. Now you're back, with none of it left in your arms, and I'm the only man in this yard who knows what that's like.\n\nI woke up at the Dark Portal, and I went to pick up my axe, and nothing happened. It took me a year to stop reaching for things. The trick isn't to get back what you had. It's to stop waiting for it. The Kolkar have been running in close to the road. They're quick, and they'll make you look slow. Go and be slow at them until it starts to work.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Kolkar Outrunner",
+          "count": 6,
+          "zone": "durotar"
+        },
+        {
+          "type": "kill",
+          "target": "Kolkar Wrangler",
+          "count": 4,
+          "zone": "durotar"
+        }
+      ],
+      "accept_text": "Don't fight them the way you used to. You'll only miss.",
+      "turn_in_text": "You've got dust all down one side. You fell off your own swing, didn't you? I did that for months.\n\nThe third or fourth one was different, though. I can see it on you. You did something that you'd never have done back when you were strong.",
+      "next_quest_id": null,
+      "reward_exp": 1980,
+      "reward_gold": 7680,
+      "unique_item_defs": [
+        {
+          "name": "Throg's Spare Strap",
+          "slot": "waist",
+          "item_level": 16,
+          "rarity": "rare",
+          "required_level": 13,
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 5
+          },
+          "secondary_stats": {},
+          "armor_type": "mail",
+          "armor_value": 58,
+          "stat_template": "str_physical"
+        },
+        {
+          "name": "Wrong-Handed Dirk",
+          "slot": "main_hand",
+          "item_level": 16,
+          "rarity": "rare",
+          "required_level": 13,
+          "weapon_type": "dagger",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 5
+          },
+          "secondary_stats": {},
+          "weapon_damage_min": 34,
+          "weapon_damage_max": 46,
+          "attack_speed": 1.7,
+          "stat_template": "agi_physical"
+        },
+        {
+          "name": "Dust Down One Side",
+          "slot": "back",
+          "item_level": 16,
+          "rarity": "rare",
+          "required_level": 13,
+          "primary_stats": {
+            "intellect": 4,
+            "spirit": 4
+          },
+          "secondary_stats": {},
+          "armor_type": "cloth",
+          "armor_value": 16,
+          "stat_template": "int_caster"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "rare"
     },
     {
-     "type": "kill",
-     "target": "Kolkar Wrangler",
-     "count": 4,
-     "zone": "durotar"
-    }
-   ],
-   "accept_text": "Don't fight them the way you used to. You'll only miss.",
-   "turn_in_text": "You've got dust all down one side. You fell off your own swing, didn't you? I did that for months.\n\nThe third or fourth one was different, though. I can see it on you. You did something that you'd never have done back when you were strong.",
-   "next_quest_id": null,
-   "reward_exp": 1980,
-   "reward_gold": 7680,
-   "unique_item_defs": [
-    {
-     "name": "Throg's Spare Strap",
-     "slot": "waist",
-     "item_level": 16,
-     "rarity": "rare",
-     "required_level": 13,
-     "primary_stats": {
-      "strength": 4,
-      "stamina": 5
-     },
-     "secondary_stats": {},
-     "armor_type": "mail",
-     "armor_value": 58,
-     "stat_template": "str_physical"
+      "quest_id": "ct_seat_by_fire",
+      "title": "The Seat by the Fire",
+      "giver_npc_id": "org_tf_inn_regular",
+      "zone": "orgrimmar",
+      "level_min": 9,
+      "level_max": 13,
+      "prestige": 1,
+      "description": "Everybody thinks that I want that chair because it's warm. I'll tell you something about it, because you've been away, and you've come back, and you don't laugh at people.\n\nI was at the front when we broke the camp gates. There was a girl on the other side of the first one, nine or ten years old, and she'd got hold of the bars, and she wouldn't let go of them even when they were lying on the ground. I had to open her fingers. Then I ran on, because there were more gates. Gryshka's got a scar across her left hand, right where a bar would go. I've sat in that chair for eleven years, and I've never asked her. What would you do?",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "ask",
+            "leave",
+            "sit"
+          ],
+          "choose": true
+        }
+      ],
+      "accept_text": "Keep your voice down. She hears everything that's said in here.",
+      "turn_in_text": "I'll think about it. I've been thinking about it for eleven years, so there isn't any hurry.\n\nShe's put a cushion on it. Did you see? She didn't say anything. It was there when I came down this morning.",
+      "next_quest_id": null,
+      "reward_exp": 735,
+      "reward_gold": 2880
     },
     {
-     "name": "Wrong-Handed Dirk",
-     "slot": "main_hand",
-     "item_level": 16,
-     "rarity": "rare",
-     "required_level": 13,
-     "weapon_type": "dagger",
-     "primary_stats": {
-      "agility": 5,
-      "stamina": 5
-     },
-     "secondary_stats": {},
-     "weapon_damage_min": 34,
-     "weapon_damage_max": 46,
-     "attack_speed": 1.7,
-     "stat_template": "agi_physical"
+      "quest_id": "ct_gray_one",
+      "title": "The Gray One's Gone",
+      "giver_npc_id": "org_tf_kennel_keeper",
+      "zone": "orgrimmar",
+      "level_min": 8,
+      "level_max": 12,
+      "prestige": 3,
+      "description": "You remember the gray pup, the one who bit the general? He's as big as a pony now, and he's chewed through a door. It wasn't a small door.\n\nI know where he's gone. He's up in the rocks, watching the prowlers and the hyenas, because he thinks that they're having a better time than he is. I can't drag him home. You can't drag a wolf like that anywhere. But if there was a heap of meat by the kennel door, and it was *their* meat, and it smelled as if somebody had gone out and won it, then I think that he'd want to know who.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ct_haunch",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Durotar Prowler",
+          "count": 5,
+          "zone": "durotar"
+        }
+      ],
+      "accept_text": "Don't wash your hands afterwards. He'll want to smell them.",
+      "turn_in_text": "He came in at supper time. He walked straight past me, and he ate the lot, and then he went and lay down where you'd been standing.\n\nI've had a word with the general. He's agreed to stay on the other side of the street.",
+      "next_quest_id": null,
+      "reward_exp": 1980,
+      "reward_gold": 7680,
+      "unique_item_defs": [
+        {
+          "name": "Door With a Bite Out of It",
+          "slot": "off_hand",
+          "item_level": 16,
+          "rarity": "rare",
+          "required_level": 13,
+          "weapon_type": "shield",
+          "primary_stats": {
+            "stamina": 7
+          },
+          "armor_value": 163,
+          "block_value": 19,
+          "stat_template": "str_physical"
+        },
+        {
+          "name": "Unwashed Gloves",
+          "slot": "hands",
+          "item_level": 16,
+          "rarity": "rare",
+          "required_level": 13,
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 5
+          },
+          "secondary_stats": {},
+          "armor_type": "leather",
+          "armor_value": 36,
+          "stat_template": "agi_physical"
+        },
+        {
+          "name": "The General's Bandage",
+          "slot": "wrist",
+          "item_level": 16,
+          "rarity": "rare",
+          "required_level": 13,
+          "primary_stats": {
+            "intellect": 3,
+            "spirit": 3
+          },
+          "secondary_stats": {
+            "healing_power": 7
+          },
+          "armor_type": "cloth",
+          "armor_value": 18,
+          "stat_template": "spi_healer"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "rare"
     },
     {
-     "name": "Dust Down One Side",
-     "slot": "back",
-     "item_level": 16,
-     "rarity": "rare",
-     "required_level": 13,
-     "primary_stats": {
-      "intellect": 4,
-      "spirit": 4
-     },
-     "secondary_stats": {},
-     "armor_type": "cloth",
-     "armor_value": 16,
-     "stat_template": "int_caster"
-    }
-   ],
-   "gear_reward_gear_level": 16,
-   "gear_reward_rarity": "rare"
-  },
-  {
-   "quest_id": "ct_seat_by_fire",
-   "title": "The Seat by the Fire",
-   "giver_npc_id": "org_tf_inn_regular",
-   "zone": "orgrimmar",
-   "level_min": 9,
-   "level_max": 13,
-   "prestige": 1,
-   "description": "Everybody thinks that I want that chair because it's warm. I'll tell you something about it, because you've been away, and you've come back, and you don't laugh at people.\n\nI was at the front when we broke the camp gates. There was a girl on the other side of the first one, nine or ten years old, and she'd got hold of the bars, and she wouldn't let go of them even when they were lying on the ground. I had to open her fingers. Then I ran on, because there were more gates. Gryshka's got a scar across her left hand, right where a bar would go. I've sat in that chair for eleven years, and I've never asked her. What would you do?",
-   "objectives": [
-    {
-     "type": "dialogue",
-     "topics": [
-      "ask",
-      "leave",
-      "sit"
-     ],
-     "choose": true
-    }
-   ],
-   "accept_text": "Keep your voice down. She hears everything that's said in here.",
-   "turn_in_text": "I'll think about it. I've been thinking about it for eleven years, so there isn't any hurry.\n\nShe's put a cushion on it. Did you see? She didn't say anything. It was there when I came down this morning.",
-   "next_quest_id": null,
-   "reward_exp": 735,
-   "reward_gold": 2880
-  },
-  {
-   "quest_id": "ct_gray_one",
-   "title": "The Gray One's Gone",
-   "giver_npc_id": "org_tf_kennel_keeper",
-   "zone": "orgrimmar",
-   "level_min": 8,
-   "level_max": 12,
-   "prestige": 3,
-   "description": "You remember the gray pup, the one who bit the general? He's as big as a pony now, and he's chewed through a door. It wasn't a small door.\n\nI know where he's gone. He's up in the rocks, watching the prowlers and the hyenas, because he thinks that they're having a better time than he is. I can't drag him home. You can't drag a wolf like that anywhere. But if there was a heap of meat by the kennel door, and it was *their* meat, and it smelled as if somebody had gone out and won it, then I think that he'd want to know who.",
-   "objectives": [
-    {
-     "type": "fetch",
-     "target": "ct_haunch",
-     "count": 6
+      "quest_id": "ct_genuine",
+      "title": "Certified Genuine",
+      "giver_npc_id": "org_market_relics",
+      "zone": "orgrimmar",
+      "level_min": 10,
+      "level_max": 14,
+      "prestige": 3,
+      "description": "I sort the real from the fake. I've told people that for years, and I've mostly meant it. So I want you to hear this from me.\n\nThere's a trade in you. It started after your second time round. Somebody sold a boot, and somebody else sold the other boot, and now there are nine boots. There's a man at the auction hall with your tooth. I can't stop it, but I'd like to put my mark on anything that's honest, and I've got no way of telling, and you'd know. Three people in this city paid good money, and I'd be glad if you went and had a look at what they got.",
+      "objectives": [
+        {
+          "type": "steps",
+          "spots": [
+            {
+              "x": 16,
+              "y": 97,
+              "text": "She's got your tooth on a chain. It's a boar's. She bought it in the morning and she meant to sell it on by the afternoon, and that was a year ago. \"It's an investment,\" says Nettle Quickcoin, and she tucks it back inside her collar."
+            },
+            {
+              "x": 105,
+              "y": 135,
+              "text": "Porter Ugra's got your bucket. You never owned a bucket. He carries it up from the well every morning, and he's told his children about it. \"That one's been all over the world,\" he says. He's looking at you a bit too hard. You tell him that you'd wondered where it had got to."
+            },
+            {
+              "x": 144,
+              "y": 51,
+              "text": "The grunt's got a boot. It's a left one, and it's several sizes too big for you. She's got it standing by her post with a flower in it. \"I know that it isn't yours,\" says Kazka, before you can speak. \"I'd paid for it by then. I like having it there. I stand up straighter.\""
+            }
+          ],
+          "label": "See what three people in Orgrimmar have bought",
+          "zone": "orgrimmar"
+        }
+      ],
+      "accept_text": "Be kind about it. They saved up.",
+      "turn_in_text": "None of them? Not even the bucket?\n\nAnd you told the porter that it was yours. Well, I can't very well certify that, can I? I'll put my mark on it anyway. I'll use the small stamp.",
+      "next_quest_id": null,
+      "reward_exp": 1620,
+      "reward_gold": 6400
     },
     {
-     "type": "kill",
-     "target": "Durotar Prowler",
-     "count": 5,
-     "zone": "durotar"
-    }
-   ],
-   "accept_text": "Don't wash your hands afterwards. He'll want to smell them.",
-   "turn_in_text": "He came in at supper time. He walked straight past me, and he ate the lot, and then he went and lay down where you'd been standing.\n\nI've had a word with the general. He's agreed to stay on the other side of the street.",
-   "next_quest_id": null,
-   "reward_exp": 1980,
-   "reward_gold": 7680,
-   "unique_item_defs": [
-    {
-     "name": "Door With a Bite Out of It",
-     "slot": "off_hand",
-     "item_level": 16,
-     "rarity": "rare",
-     "required_level": 13,
-     "weapon_type": "shield",
-     "primary_stats": {
-      "stamina": 7
-     },
-     "armor_value": 163,
-     "block_value": 19,
-     "stat_template": "str_physical"
+      "quest_id": "ct_three_days",
+      "title": "Three Days Outside the Hall",
+      "giver_npc_id": "org_tf_hall_petitioner",
+      "zone": "orgrimmar",
+      "level_min": 9,
+      "level_max": 13,
+      "prestige": 5,
+      "description": "It's been three days. That's what I say to anybody who asks, because that's how it feels. You've been in and out of that gate as a stranger five times now. I've been counting, because I've got nothing else to do. You know perfectly well that it hasn't been three days.\n\nThey'll see me tomorrow. They really will this time, I've got it in writing. And I've started to be frightened of it. I've never even been to look at that plot. What if it's horrible? Somebody told me that there was a house on it once, and that the river's full of teeth. Would you go and see whether there's anything left of the doorstep?",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Southfury Crocolisk",
+          "count": 8,
+          "zone": "durotar"
+        },
+        {
+          "type": "fetch",
+          "target": "ct_slate",
+          "count": 4
+        }
+      ],
+      "accept_text": "If it's horrible, then I'd like you to tell me. I think that I would, anyway.",
+      "turn_in_text": "This is off the step? Somebody stood there every evening. You can feel it with your thumb. They stood there and they looked at the river.\n\nI don't think I'll wait until tomorrow. I'm going down there to put these back. If the Warchief wants me, then he can come and knock.",
+      "next_quest_id": null,
+      "reward_exp": 2205,
+      "reward_gold": 8640,
+      "unique_item_defs": [
+        {
+          "name": "Boots for a Riverbank",
+          "slot": "feet",
+          "item_level": 17,
+          "rarity": "rare",
+          "required_level": 14,
+          "primary_stats": {
+            "strength": 5,
+            "agility": 5
+          },
+          "secondary_stats": {},
+          "armor_type": "leather",
+          "armor_value": 38,
+          "stat_template": "agi_physical"
+        },
+        {
+          "name": "Petition, Never Handed In",
+          "slot": "off_hand",
+          "item_level": 17,
+          "rarity": "rare",
+          "required_level": 14,
+          "primary_stats": {
+            "intellect": 4,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "spell_power": 5
+          },
+          "stat_template": "int_caster"
+        },
+        {
+          "name": "Ring for Looking at the River",
+          "slot": "ring",
+          "item_level": 17,
+          "rarity": "rare",
+          "required_level": 14,
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "stat_template": "str_physical"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "rare"
     },
     {
-     "name": "Unwashed Gloves",
-     "slot": "hands",
-     "item_level": 16,
-     "rarity": "rare",
-     "required_level": 13,
-     "primary_stats": {
-      "agility": 4,
-      "stamina": 5
-     },
-     "secondary_stats": {},
-     "armor_type": "leather",
-     "armor_value": 36,
-     "stat_template": "agi_physical"
+      "quest_id": "ct_news_at_well",
+      "title": "The News Never Is",
+      "giver_npc_id": "org_tf_well_gossip",
+      "zone": "orgrimmar",
+      "level_min": 11,
+      "level_max": 15,
+      "prestige": 10,
+      "description": "Water in the morning and news in the afternoon. I've had the news about you ten times now. Every time, somebody runs up here with their bucket still empty, and they say, they've come back, they've come in at the gate with nothing, just like before! And we all say, no!\n\nOnly it isn't news any more. That's what I wanted to tell you. Yesterday somebody said it, and nobody put their bucket down. It's just a thing that happens here, like the wind getting up. I thought that you might be sorry about that. Go for a walk, and look at how they are with you now, and then come and tell me if you are.",
+      "objectives": [
+        {
+          "type": "steps",
+          "spots": [
+            {
+              "x": 97,
+              "y": 120,
+              "text": "Doughmaster Fennel's got her arms in flour up to the elbow. She doesn't look up. There's a loaf on the end of the counter with nobody's name on it, still warm. It's the kind that you always buy."
+            },
+            {
+              "x": 35,
+              "y": 63,
+              "text": "Grandfather Morok's listening to something that you can't hear. He moves over on the bench to make room for you, and he goes on listening."
+            },
+            {
+              "x": 182,
+              "y": 170,
+              "text": "\"Oh good, it's you,\" says Gorkul, and he hands you a rope with a kodo on the end of it. \"Hold her for a second, will you? She only stands still for people that she knows.\" She puts her chin on your shoulder. It weighs about as much as you do."
+            }
+          ],
+          "label": "Walk past three people in Orgrimmar and see what they do",
+          "zone": "orgrimmar"
+        }
+      ],
+      "accept_text": "Don't make a face at them. Just walk by.",
+      "turn_in_text": "They didn't stare, and they didn't stop talking, and one of them gave you a job to do. That isn't being forgotten, you know. That's what we do with people who live here.\n\nHere, you can carry this one back for me. It's the heavy one.",
+      "next_quest_id": null,
+      "reward_exp": 1770,
+      "reward_gold": 7040
     },
     {
-     "name": "The General's Bandage",
-     "slot": "wrist",
-     "item_level": 16,
-     "rarity": "rare",
-     "required_level": 13,
-     "primary_stats": {
-      "intellect": 3,
-      "spirit": 3
-     },
-     "secondary_stats": {
-      "healing_power": 7
-     },
-     "armor_type": "cloth",
-     "armor_value": 18,
-     "stat_template": "spi_healer"
-    }
-   ],
-   "gear_reward_gear_level": 16,
-   "gear_reward_rarity": "rare"
-  },
-  {
-   "quest_id": "ct_genuine",
-   "title": "Certified Genuine",
-   "giver_npc_id": "org_market_relics",
-   "zone": "orgrimmar",
-   "level_min": 10,
-   "level_max": 14,
-   "prestige": 3,
-   "description": "I sort the real from the fake. I've told people that for years, and I've mostly meant it. So I want you to hear this from me.\n\nThere's a trade in you. It started after your second time round. Somebody sold a boot, and somebody else sold the other boot, and now there are nine boots. There's a man at the auction hall with your tooth. I can't stop it, but I'd like to put my mark on anything that's honest, and I've got no way of telling, and you'd know. Three people in this city paid good money, and I'd be glad if you went and had a look at what they got.",
-   "objectives": [
-    {
-     "type": "steps",
-     "spots": [
-      {
-       "x": 16,
-       "y": 97,
-       "text": "She's got your tooth on a chain. It's a boar's. She bought it in the morning and she meant to sell it on by the afternoon, and that was a year ago. \"It's an investment,\" says Nettle Quickcoin, and she tucks it back inside her collar."
-      },
-      {
-       "x": 105,
-       "y": 135,
-       "text": "Porter Ugra's got your bucket. You never owned a bucket. He carries it up from the well every morning, and he's told his children about it. \"That one's been all over the world,\" he says. He's looking at you a bit too hard. You tell him that you'd wondered where it had got to."
-      },
-      {
-       "x": 144,
-       "y": 51,
-       "text": "The grunt's got a boot. It's a left one, and it's several sizes too big for you. She's got it standing by her post with a flower in it. \"I know that it isn't yours,\" says Kazka, before you can speak. \"I'd paid for it by then. I like having it there. I stand up straighter.\""
-      }
-     ],
-     "label": "See what three people in Orgrimmar have bought",
-     "zone": "orgrimmar"
-    }
-   ],
-   "accept_text": "Be kind about it. They saved up.",
-   "turn_in_text": "None of them? Not even the bucket?\n\nAnd you told the porter that it was yours. Well, I can't very well certify that, can I? I'll put my mark on it anyway. I'll use the small stamp.",
-   "next_quest_id": null,
-   "reward_exp": 1620,
-   "reward_gold": 6400
-  },
-  {
-   "quest_id": "ct_three_days",
-   "title": "Three Days Outside the Hall",
-   "giver_npc_id": "org_tf_hall_petitioner",
-   "zone": "orgrimmar",
-   "level_min": 9,
-   "level_max": 13,
-   "prestige": 5,
-   "description": "It's been three days. That's what I say to anybody who asks, because that's how it feels. You've been in and out of that gate as a stranger five times now. I've been counting, because I've got nothing else to do. You know perfectly well that it hasn't been three days.\n\nThey'll see me tomorrow. They really will this time, I've got it in writing. And I've started to be frightened of it. I've never even been to look at that plot. What if it's horrible? Somebody told me that there was a house on it once, and that the river's full of teeth. Would you go and see whether there's anything left of the doorstep?",
-   "objectives": [
-    {
-     "type": "kill",
-     "target": "Southfury Crocolisk",
-     "count": 8,
-     "zone": "durotar"
+      "quest_id": "ct_sergeant_twice",
+      "title": "Fought Them Alive, Fought Them Dead",
+      "giver_npc_id": "ucf_tf_veteran",
+      "zone": "undercity",
+      "level_min": 10,
+      "level_max": 14,
+      "prestige": 1,
+      "description": "Sit down here a minute. You've got the look of a recruit, and you've got the eyes of somebody who's drawn a pension. I had that myself, the first week after I woke up. I knew every drill in the book, and my knees bent the wrong way.\n\nI tell the young ones what the Scourge was like. They listen, and they nod, and then I see them practicing against straw. There's a whole company of the real thing still standing about in the east of Tirisfal, waiting for an order that's never going to come. I'd go myself. I've been told that I'm not to. Thin them out for me, and I'll bring the recruits up on to the wall to watch you do it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Scourge Warrior",
+          "count": 6,
+          "zone": "eastern_tirisfal"
+        },
+        {
+          "type": "kill",
+          "target": "Scourge Ghoul",
+          "count": 6,
+          "zone": "eastern_tirisfal"
+        }
+      ],
+      "accept_text": "Take the ghouls first. They're faster, and nobody ever believes me.",
+      "turn_in_text": "They saw it. There wasn't a word out of them, all the way back down the stairs. Then young Hull asked me whether it was always that untidy.\n\nI told him yes. I've been trying to get somebody to ask me that for nine years.",
+      "next_quest_id": null,
+      "reward_exp": 2430,
+      "reward_gold": 9600,
+      "unique_item_defs": [
+        {
+          "name": "Pension Medal",
+          "slot": "neck",
+          "item_level": 18,
+          "rarity": "rare",
+          "required_level": 15,
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "stat_template": "str_physical"
+        },
+        {
+          "name": "Straw Man's Hood",
+          "slot": "head",
+          "item_level": 18,
+          "rarity": "rare",
+          "required_level": 15,
+          "primary_stats": {
+            "strength": 6,
+            "agility": 6
+          },
+          "secondary_stats": {},
+          "armor_type": "leather",
+          "armor_value": 49,
+          "stat_template": "agi_physical"
+        },
+        {
+          "name": "Lowe's Book of Drill",
+          "slot": "off_hand",
+          "item_level": 18,
+          "rarity": "rare",
+          "required_level": 15,
+          "primary_stats": {
+            "intellect": 4,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 10
+          },
+          "stat_template": "spi_healer"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "rare"
     },
     {
-     "type": "fetch",
-     "target": "ct_slate",
-     "count": 4
-    }
-   ],
-   "accept_text": "If it's horrible, then I'd like you to tell me. I think that I would, anyway.",
-   "turn_in_text": "This is off the step? Somebody stood there every evening. You can feel it with your thumb. They stood there and they looked at the river.\n\nI don't think I'll wait until tomorrow. I'm going down there to put these back. If the Warchief wants me, then he can come and knock.",
-   "next_quest_id": null,
-   "reward_exp": 2205,
-   "reward_gold": 8640,
-   "unique_item_defs": [
-    {
-     "name": "Boots for a Riverbank",
-     "slot": "feet",
-     "item_level": 17,
-     "rarity": "rare",
-     "required_level": 14,
-     "primary_stats": {
-      "strength": 5,
-      "agility": 5
-     },
-     "secondary_stats": {},
-     "armor_type": "leather",
-     "armor_value": 38,
-     "stat_template": "agi_physical"
+      "quest_id": "ct_too_cheerful",
+      "title": "Too Cheerful by Half",
+      "giver_npc_id": "ucf_tf_poet",
+      "zone": "undercity",
+      "level_min": 9,
+      "level_max": 13,
+      "prestige": 1,
+      "description": "I've had a letter from a reader! It's four pages long, and it says that my new verses are 'relentless'. I think that it's a compliment. It's hard to be sure, down here.\n\nThe trouble is that I never see their faces. I pin a new one up by the stairs, and I go away and hide, and when I come back it's gone. Somebody's taking them. I don't know whether they're being kept or burned. You've got one of those faces that people don't mind having in the room. Would you go round the quarter and find out where they've got to? I've put a mark on the back of each one, so there's no mistaking them.",
+      "objectives": [
+        {
+          "type": "steps",
+          "spots": [
+            {
+              "x": 194,
+              "y": 110,
+              "text": "It's pasted on the wall over the vats, and it's been varnished against the steam. The corners are curling. Greta Mould can't feel her hands, so she's been following the lines along with her elbow. \"I do the washing in time to it,\" she says."
+            },
+            {
+              "x": 87,
+              "y": 190,
+              "text": "Recruit Hull's got it folded up small inside his gauntlet. He goes as red as a dead man can. \"It's for the drill,\" he says. \"You step on the long words.\" He shows you, and it's true. He's the only one in the line who's never out of step."
+            },
+            {
+              "x": 102,
+              "y": 63,
+              "text": "Widow Plume takes off her hat, and she looks both ways, and she lets you see the lining. There are six of them in there. \"If you tell him,\" says the biggest gossip in the Undercity, \"I'll never speak to you again.\""
+            }
+          ],
+          "label": "Find out where three of Nathaniel Ashe's verses went",
+          "zone": "undercity"
+        }
+      ],
+      "accept_text": "If they've been burned, then say that you couldn't find them.",
+      "turn_in_text": "She's got it inside her *hat*?\n\nI've always written about the spring, because it's the only thing that I was ever any good at. I thought that it'd be cruel, down here. It never crossed my mind that somebody might want to carry it about with them.",
+      "next_quest_id": null,
+      "reward_exp": 1470,
+      "reward_gold": 5760
     },
     {
-     "name": "Petition, Never Handed In",
-     "slot": "off_hand",
-     "item_level": 17,
-     "rarity": "rare",
-     "required_level": 14,
-     "primary_stats": {
-      "intellect": 4,
-      "stamina": 4
-     },
-     "secondary_stats": {
-      "spell_power": 5
-     },
-     "stat_template": "int_caster"
+      "quest_id": "ct_from_the_inside",
+      "title": "Knocking From the Inside",
+      "giver_npc_id": "ucf_tf_apoth_runner",
+      "zone": "undercity",
+      "level_min": 30,
+      "level_max": 34,
+      "prestige": 1,
+      "description": "I told you that one of the jars knocked. I shouldn't have told anybody, but I did, and I ran, and I've been running ever since, on account of that being my job. Well, it's knocked again. It does it in threes.\n\nIt isn't the jar that worries me. It's that something down in the Depths has started knocking back. I can hear it through the floor of the lift. There are things loose down there that were jars themselves once, if you see what I mean, and they're trying to get to it. I'd like there to be a few less of them before I've got to go past with the next one.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Failed Experiment",
+          "count": 5,
+          "zone": "undercity"
+        },
+        {
+          "type": "kill",
+          "target": "Plague Spore",
+          "count": 6,
+          "zone": "undercity"
+        }
+      ],
+      "accept_text": "I'll be at the top of the stairs. I'll be *right* at the top.",
+      "turn_in_text": "It's gone quiet. I went by with the tray, and there wasn't so much as a scratch.\n\nI knocked on the lid, just the once, to be friendly. It waited a bit. Then it knocked back, ever so gently. I don't think that it wanted to get out at all. I think that it was frightened of them too.",
+      "next_quest_id": null,
+      "reward_exp": 6930,
+      "reward_gold": 28800,
+      "unique_item_defs": [
+        {
+          "name": "Lid That Knocks Back",
+          "slot": "off_hand",
+          "item_level": 38,
+          "rarity": "rare",
+          "required_level": 35,
+          "primary_stats": {
+            "intellect": 9,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "stat_template": "int_caster"
+        },
+        {
+          "name": "Runner's Better Shoes",
+          "slot": "feet",
+          "item_level": 38,
+          "rarity": "rare",
+          "required_level": 35,
+          "primary_stats": {
+            "strength": 10,
+            "agility": 10
+          },
+          "secondary_stats": {},
+          "armor_type": "leather",
+          "armor_value": 86,
+          "stat_template": "agi_physical"
+        },
+        {
+          "name": "Top-of-the-Stairs Mace",
+          "slot": "main_hand",
+          "item_level": 38,
+          "rarity": "rare",
+          "required_level": 35,
+          "weapon_type": "mace_1h",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "defense_rating": 7
+          },
+          "weapon_damage_min": 69,
+          "weapon_damage_max": 94,
+          "attack_speed": 2.6,
+          "stat_template": "str_physical"
+        }
+      ],
+      "gear_reward_gear_level": 38,
+      "gear_reward_rarity": "rare"
     },
     {
-     "name": "Ring for Looking at the River",
-     "slot": "ring",
-     "item_level": 17,
-     "rarity": "rare",
-     "required_level": 14,
-     "primary_stats": {
-      "strength": 3,
-      "stamina": 4
-     },
-     "secondary_stats": {
-      "defense_rating": 2
-     },
-     "stat_template": "str_physical"
-    }
-   ],
-   "gear_reward_gear_level": 17,
-   "gear_reward_rarity": "rare"
-  },
-  {
-   "quest_id": "ct_news_at_well",
-   "title": "The News Never Is",
-   "giver_npc_id": "org_tf_well_gossip",
-   "zone": "orgrimmar",
-   "level_min": 11,
-   "level_max": 15,
-   "prestige": 10,
-   "description": "Water in the morning and news in the afternoon. I've had the news about you ten times now. Every time, somebody runs up here with their bucket still empty, and they say, they've come back, they've come in at the gate with nothing, just like before! And we all say, no!\n\nOnly it isn't news any more. That's what I wanted to tell you. Yesterday somebody said it, and nobody put their bucket down. It's just a thing that happens here, like the wind getting up. I thought that you might be sorry about that. Go for a walk, and look at how they are with you now, and then come and tell me if you are.",
-   "objectives": [
-    {
-     "type": "steps",
-     "spots": [
-      {
-       "x": 97,
-       "y": 120,
-       "text": "Doughmaster Fennel's got her arms in flour up to the elbow. She doesn't look up. There's a loaf on the end of the counter with nobody's name on it, still warm. It's the kind that you always buy."
-      },
-      {
-       "x": 35,
-       "y": 63,
-       "text": "Grandfather Morok's listening to something that you can't hear. He moves over on the bench to make room for you, and he goes on listening."
-      },
-      {
-       "x": 182,
-       "y": 170,
-       "text": "\"Oh good, it's you,\" says Gorkul, and he hands you a rope with a kodo on the end of it. \"Hold her for a second, will you? She only stands still for people that she knows.\" She puts her chin on your shoulder. It weighs about as much as you do."
-      }
-     ],
-     "label": "Walk past three people in Orgrimmar and see what they do",
-     "zone": "orgrimmar"
-    }
-   ],
-   "accept_text": "Don't make a face at them. Just walk by.",
-   "turn_in_text": "They didn't stare, and they didn't stop talking, and one of them gave you a job to do. That isn't being forgotten, you know. That's what we do with people who live here.\n\nHere, you can carry this one back for me. It's the heavy one.",
-   "next_quest_id": null,
-   "reward_exp": 1770,
-   "reward_gold": 7040
-  },
-  {
-   "quest_id": "ct_sergeant_twice",
-   "title": "Fought Them Alive, Fought Them Dead",
-   "giver_npc_id": "ucf_tf_veteran",
-   "zone": "undercity",
-   "level_min": 10,
-   "level_max": 14,
-   "prestige": 1,
-   "description": "Sit down here a minute. You've got the look of a recruit, and you've got the eyes of somebody who's drawn a pension. I had that myself, the first week after I woke up. I knew every drill in the book, and my knees bent the wrong way.\n\nI tell the young ones what the Scourge was like. They listen, and they nod, and then I see them practicing against straw. There's a whole company of the real thing still standing about in the east of Tirisfal, waiting for an order that's never going to come. I'd go myself. I've been told that I'm not to. Thin them out for me, and I'll bring the recruits up on to the wall to watch you do it.",
-   "objectives": [
-    {
-     "type": "kill",
-     "target": "Scourge Warrior",
-     "count": 6,
-     "zone": "eastern_tirisfal"
+      "quest_id": "ct_proper_stone",
+      "title": "A Proper Stone",
+      "giver_npc_id": "ucf_tf_deeps_lurker",
+      "zone": "undercity",
+      "level_min": 9,
+      "level_max": 13,
+      "prestige": 3,
+      "description": "I've got eleven graves with nothing on them. I dug them, and I squared off the corners, and I've got the stones cut and ready, and I can't put them up. I don't know who anybody is.\n\nThey came down from the Agamand place on a cart, and nobody wrote anything on the ticket. But I had a look at the coats. Somebody up at that house used to sew a name into every collar, the servants and the family alike, in the same blue thread. The ones who are still walking about up there have got theirs on. If I had enough of those, then I could work out who's missing.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ct_coat_name",
+          "count": 8
+        },
+        {
+          "type": "kill",
+          "target": "Agamand Servant",
+          "count": 5,
+          "zone": "western_tirisfal"
+        }
+      ],
+      "accept_text": "You'll have to cut the thread. Go careful with it, it's good thread.",
+      "turn_in_text": "Eight of yours, and three that I could guess at. That's all eleven.\n\nI've put 'Cook' on one of them. It's all that was on her collar. I didn't like to leave it at that, so I've carved a spoon.",
+      "next_quest_id": null,
+      "reward_exp": 2205,
+      "reward_gold": 8640,
+      "unique_item_defs": [
+        {
+          "name": "Spoon Cut in Slate",
+          "slot": "neck",
+          "item_level": 17,
+          "rarity": "rare",
+          "required_level": 14,
+          "primary_stats": {
+            "intellect": 2,
+            "spirit": 2
+          },
+          "secondary_stats": {
+            "healing_power": 7
+          },
+          "stat_template": "spi_healer"
+        },
+        {
+          "name": "Squared-Corner Spade",
+          "slot": "two_hand",
+          "item_level": 17,
+          "rarity": "rare",
+          "required_level": 14,
+          "weapon_type": "polearm",
+          "primary_stats": {
+            "strength": 10,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "defense_rating": 8
+          },
+          "weapon_damage_min": 48,
+          "weapon_damage_max": 66,
+          "attack_speed": 3.3,
+          "stat_template": "str_physical"
+        },
+        {
+          "name": "Blue-Thread Collar",
+          "slot": "chest",
+          "item_level": 17,
+          "rarity": "rare",
+          "required_level": 14,
+          "primary_stats": {
+            "intellect": 6,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "spell_power": 6
+          },
+          "armor_type": "cloth",
+          "armor_value": 27,
+          "stat_template": "int_caster"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "rare"
     },
     {
-     "type": "kill",
-     "target": "Scourge Ghoul",
-     "count": 6,
-     "zone": "eastern_tirisfal"
-    }
-   ],
-   "accept_text": "Take the ghouls first. They're faster, and nobody ever believes me.",
-   "turn_in_text": "They saw it. There wasn't a word out of them, all the way back down the stairs. Then young Hull asked me whether it was always that untidy.\n\nI told him yes. I've been trying to get somebody to ask me that for nine years.",
-   "next_quest_id": null,
-   "reward_exp": 2430,
-   "reward_gold": 9600,
-   "unique_item_defs": [
-    {
-     "name": "Pension Medal",
-     "slot": "neck",
-     "item_level": 18,
-     "rarity": "rare",
-     "required_level": 15,
-     "primary_stats": {
-      "strength": 4,
-      "stamina": 5
-     },
-     "secondary_stats": {
-      "defense_rating": 2
-     },
-     "stat_template": "str_physical"
+      "quest_id": "ct_same_sky",
+      "title": "Where the House Was",
+      "giver_npc_id": "ucf_tf_ruins_wanderer",
+      "zone": "undercity",
+      "level_min": 10,
+      "level_max": 14,
+      "prestige": 5,
+      "description": "I go up every evening to where my house was, and I look at the sky, and I come back down. I've done it for so long that I don't know what else I'd do with an evening.\n\nLast night there was a man there. He's alive, and he's got a barrow, and he was measuring. He's going to build. He was very nice about it. He asked me if I knew whose the land was, and I said that I didn't. I don't know why I said that. You're somebody who goes back to the same place over and over. When you get there and it's different, what do you do?",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "tell",
+            "help",
+            "elsewhere"
+          ],
+          "choose": true
+        }
+      ],
+      "accept_text": "I won't mind what you say. I only want to hear somebody say it.",
+      "turn_in_text": "I went up tonight, a bit earlier than I usually do. I showed him where the well is. He'd have been digging for a month.\n\nHe's going to put the bedroom on the east side. I told him that he'd want it there, for the mornings. He didn't ask me how I knew.",
+      "next_quest_id": null,
+      "reward_exp": 810,
+      "reward_gold": 3200
     },
     {
-     "name": "Straw Man's Hood",
-     "slot": "head",
-     "item_level": 18,
-     "rarity": "rare",
-     "required_level": 15,
-     "primary_stats": {
-      "strength": 6,
-      "agility": 6
-     },
-     "secondary_stats": {},
-     "armor_type": "leather",
-     "armor_value": 49,
-     "stat_template": "agi_physical"
+      "quest_id": "ct_he_measured_you",
+      "title": "He's Got Your Measurements",
+      "giver_npc_id": "uc_undertaker",
+      "zone": "undercity",
+      "level_min": 10,
+      "level_max": 14,
+      "prestige": 10,
+      "description": "Business is slow, as I say. I'll be honest with you, though, because we've known each other for some time. I had very high hopes of you.\n\nI measured you up the first time that you came through. I do that with everybody, it's only a glance. Then you went, and I thought, there we are, and I put the wood by. And back you came! I've had that wood in the shop for ten of your lifetimes. It's *beautiful* wood. I can't sell it to anybody else, because of the shoulders. There are some people from the Cult out in the east who'll be needing a box, or who ought to be, and I've got to do something with my hands.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Cult Acolyte",
+          "count": 6,
+          "zone": "eastern_tirisfal"
+        },
+        {
+          "type": "kill",
+          "target": "Cult Fanatic",
+          "count": 6,
+          "zone": "eastern_tirisfal"
+        }
+      ],
+      "accept_text": "I'll want them reasonably flat, if you can manage it.",
+      "turn_in_text": "That's twelve of them! I've had the lamps lit all night. I've not been so happy since the fever.\n\nI've made something out of yours, in the end. It's a wardrobe. It's got a very good door on it. I kept the shoulders.",
+      "next_quest_id": null,
+      "reward_exp": 2430,
+      "reward_gold": 9600,
+      "unique_item_defs": [
+        {
+          "name": "Offcut of Beautiful Wood",
+          "slot": "two_hand",
+          "item_level": 18,
+          "rarity": "rare",
+          "required_level": 15,
+          "weapon_type": "staff",
+          "primary_stats": {
+            "intellect": 12,
+            "stamina": 12
+          },
+          "secondary_stats": {
+            "spell_power": 10
+          },
+          "weapon_damage_min": 20,
+          "weapon_damage_max": 28,
+          "attack_speed": 3.2,
+          "stat_template": "int_caster"
+        },
+        {
+          "name": "Glance-Measured Vest",
+          "slot": "chest",
+          "item_level": 18,
+          "rarity": "rare",
+          "required_level": 15,
+          "primary_stats": {
+            "strength": 7,
+            "agility": 7
+          },
+          "secondary_stats": {},
+          "armor_type": "leather",
+          "armor_value": 59,
+          "stat_template": "agi_physical"
+        },
+        {
+          "name": "Very Good Door",
+          "slot": "off_hand",
+          "item_level": 18,
+          "rarity": "rare",
+          "required_level": 15,
+          "weapon_type": "shield",
+          "primary_stats": {
+            "stamina": 8
+          },
+          "armor_value": 183,
+          "block_value": 21,
+          "stat_template": "str_physical"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "rare"
     },
     {
-     "name": "Lowe's Book of Drill",
-     "slot": "off_hand",
-     "item_level": 18,
-     "rarity": "rare",
-     "required_level": 15,
-     "primary_stats": {
-      "intellect": 4,
-      "spirit": 4
-     },
-     "secondary_stats": {
-      "healing_power": 10
-     },
-     "stat_template": "spi_healer"
-    }
-   ],
-   "gear_reward_gear_level": 18,
-   "gear_reward_rarity": "rare"
-  },
-  {
-   "quest_id": "ct_too_cheerful",
-   "title": "Too Cheerful by Half",
-   "giver_npc_id": "ucf_tf_poet",
-   "zone": "undercity",
-   "level_min": 9,
-   "level_max": 13,
-   "prestige": 1,
-   "description": "I've had a letter from a reader! It's four pages long, and it says that my new verses are 'relentless'. I think that it's a compliment. It's hard to be sure, down here.\n\nThe trouble is that I never see their faces. I pin a new one up by the stairs, and I go away and hide, and when I come back it's gone. Somebody's taking them. I don't know whether they're being kept or burned. You've got one of those faces that people don't mind having in the room. Would you go round the quarter and find out where they've got to? I've put a mark on the back of each one, so there's no mistaking them.",
-   "objectives": [
-    {
-     "type": "steps",
-     "spots": [
-      {
-       "x": 194,
-       "y": 110,
-       "text": "It's pasted on the wall over the vats, and it's been varnished against the steam. The corners are curling. Greta Mould can't feel her hands, so she's been following the lines along with her elbow. \"I do the washing in time to it,\" she says."
-      },
-      {
-       "x": 87,
-       "y": 190,
-       "text": "Recruit Hull's got it folded up small inside his gauntlet. He goes as red as a dead man can. \"It's for the drill,\" he says. \"You step on the long words.\" He shows you, and it's true. He's the only one in the line who's never out of step."
-      },
-      {
-       "x": 102,
-       "y": 63,
-       "text": "Widow Plume takes off her hat, and she looks both ways, and she lets you see the lining. There are six of them in there. \"If you tell him,\" says the biggest gossip in the Undercity, \"I'll never speak to you again.\""
-      }
-     ],
-     "label": "Find out where three of Nathaniel Ashe's verses went",
-     "zone": "undercity"
-    }
-   ],
-   "accept_text": "If they've been burned, then say that you couldn't find them.",
-   "turn_in_text": "She's got it inside her *hat*?\n\nI've always written about the spring, because it's the only thing that I was ever any good at. I thought that it'd be cruel, down here. It never crossed my mind that somebody might want to carry it about with them.",
-   "next_quest_id": null,
-   "reward_exp": 1470,
-   "reward_gold": 5760
-  },
-  {
-   "quest_id": "ct_from_the_inside",
-   "title": "Knocking From the Inside",
-   "giver_npc_id": "ucf_tf_apoth_runner",
-   "zone": "undercity",
-   "level_min": 30,
-   "level_max": 34,
-   "prestige": 1,
-   "description": "I told you that one of the jars knocked. I shouldn't have told anybody, but I did, and I ran, and I've been running ever since, on account of that being my job. Well, it's knocked again. It does it in threes.\n\nIt isn't the jar that worries me. It's that something down in the Depths has started knocking back. I can hear it through the floor of the lift. There are things loose down there that were jars themselves once, if you see what I mean, and they're trying to get to it. I'd like there to be a few less of them before I've got to go past with the next one.",
-   "objectives": [
-    {
-     "type": "kill",
-     "target": "Failed Experiment",
-     "count": 5,
-     "zone": "undercity"
+      "quest_id": "ct_next_year",
+      "title": "The Council Keeps Saying Next Year",
+      "giver_npc_id": "au_tf_rest_mason",
+      "zone": "aurelion",
+      "level_min": 55,
+      "level_max": 59,
+      "prestige": 1,
+      "description": "You'd like to see the plans? Nobody's asked me that since the spring. Here's the outer street, and here's the pump, and here are the sixty-one houses that I built with my own hands. I've got the drains right this time.\n\nIt's taken me two years, and I showed it to old Marta, and she looked at it for a long while. She said that it was lovely. She said it the way you'd say it about somebody else's baby. There's something wrong with it, and nobody'll tell me what. They'd tell you. You're from the ground, and they think that you don't know anything. Go round the Rest, and ask them what I've left out.",
+      "objectives": [
+        {
+          "type": "steps",
+          "spots": [
+            {
+              "x": 69,
+              "y": 42,
+              "text": "Marta Ashlane smooths out the blanket on her knees. \"There was a step outside the baker's that was never right,\" she says. \"Everybody caught their foot on it. You'd hear it from upstairs, a trip and then a word, and you'd know who was home by the word.\""
+            },
+            {
+              "x": 51,
+              "y": 66,
+              "text": "Fiddler Ansel Moor thinks about it with his chin on the fiddle. \"The outer rail hummed,\" he says. \"One of the bolts had gone. It was a shade under a G. All the old songs are in it, that's why nobody can get them right in here.\""
+            },
+            {
+              "x": 35,
+              "y": 61,
+              "text": "\"There was a dog,\" says Corwin Fask. \"He wasn't anybody's. He had his dinner at a different house every night, and he had a list, and he never missed one out. You were somebody, if he'd been to yours.\" He looks at the plans. \"There's nowhere on that for him to lie down.\""
+            }
+          ],
+          "label": "Ask three people in the Eighth's Rest what the plans have left out",
+          "zone": "aurelion"
+        }
+      ],
+      "accept_text": "Write it down exactly as they say it. I'll know what it means.",
+      "turn_in_text": "It's a loose rail, a dog that wasn't anybody's, and a step that everybody tripped on.\n\nI fixed that step. I went back there four times to fix it, and it always worked loose again. I was ashamed of it.\n\nI'm going to need a new sheet of paper. I've got to work out how to build it wrong.",
+      "next_quest_id": null,
+      "reward_exp": 8370,
+      "reward_gold": 35200
     },
     {
-     "type": "kill",
-     "target": "Plague Spore",
-     "count": 6,
-     "zone": "undercity"
-    }
-   ],
-   "accept_text": "I'll be at the top of the stairs. I'll be *right* at the top.",
-   "turn_in_text": "It's gone quiet. I went by with the tray, and there wasn't so much as a scratch.\n\nI knocked on the lid, just the once, to be friendly. It waited a bit. Then it knocked back, ever so gently. I don't think that it wanted to get out at all. I think that it was frightened of them too.",
-   "next_quest_id": null,
-   "reward_exp": 6930,
-   "reward_gold": 28800,
-   "unique_item_defs": [
-    {
-     "name": "Lid That Knocks Back",
-     "slot": "off_hand",
-     "item_level": 38,
-     "rarity": "rare",
-     "required_level": 35,
-     "primary_stats": {
-      "intellect": 9,
-      "stamina": 9
-     },
-     "secondary_stats": {
-      "spell_power": 11
-     },
-     "stat_template": "int_caster"
+      "quest_id": "ct_two_ports",
+      "title": "The Whole Route Anyway",
+      "giver_npc_id": "au_tf_dock_captain",
+      "zone": "aurelion",
+      "level_min": 56,
+      "level_max": 60,
+      "prestige": 3,
+      "description": "It was four ports when I started, and now it's two. We fly out over the other two regardless. I bring her down low, and I sound the horn, and we wait for as long as it'd take to unload. Then we go on.\n\nMy boy's coming with me next year. He's learned every knot there is. Last night he asked me what the waiting's for, and I opened my mouth, and I couldn't tell him. The company wants to cut it. It'd save a day and a half, and there's sense in that. You've gone round and round the same road yourself, they say, and nobody's making you. What would you tell the lad?",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "horn",
+            "home",
+            "stop"
+          ],
+          "choose": true
+        }
+      ],
+      "accept_text": "He's just over there. He's pretending to coil a rope.",
+      "turn_in_text": "I had him up on the bridge with me, and I told him what you'd said. He thought about it. Then he asked if he could be the one to sound the horn.\n\nI've written to the company. I've told them that it's a matter of safety. It *is*, in a way.",
+      "next_quest_id": null,
+      "reward_exp": 4260,
+      "reward_gold": 17920
     },
     {
-     "name": "Runner's Better Shoes",
-     "slot": "feet",
-     "item_level": 38,
-     "rarity": "rare",
-     "required_level": 35,
-     "primary_stats": {
-      "strength": 10,
-      "agility": 10
-     },
-     "secondary_stats": {},
-     "armor_type": "leather",
-     "armor_value": 86,
-     "stat_template": "agi_physical"
+      "quest_id": "ct_what_they_think",
+      "title": "What the Ground Thinks of Us",
+      "giver_npc_id": "au_tf_tutor",
+      "zone": "aurelion",
+      "level_min": 57,
+      "level_max": 60,
+      "prestige": 3,
+      "description": "I've taught the same first year for thirty-one years, and I've got it down to the minute. I know where they'll laugh. Then three of them asked me what the ground thinks of us, and I said that it was a very good question, and I rang the bell eleven minutes early.\n\nI could ask the Embassy. They'd give me a statement. I don't want a statement, I want to know what somebody says about us when they're tired and their feet hurt. I can't go and ask them myself. I'd arrive in this robe, and they'd stand up straight. Would you go? There are three of them about the city who've been here long enough to have an opinion.",
+      "objectives": [
+        {
+          "type": "steps",
+          "spots": [
+            {
+              "x": 199,
+              "y": 165,
+              "text": "\"They listen,\" says Daniel Okonkwo. \"I taught fourteen-year-olds in Leeds for nine years, and I'd never had anybody listen to me like that. I went home and I couldn't sleep.\" He rubs his eyes. \"They've never asked me one thing about myself, mind you. It was all about the cow.\""
+            },
+            {
+              "x": 196,
+              "y": 52,
+              "text": "\"Very good at doors,\" says Durza Ironhand. \"Every door here shuts like a kiss. They've got no idea about soup.\" She watches a ship going out. \"They're scared,\" she says, more quietly. \"They lost a street, and they're all still walking as if it might be theirs next. I'd have expected that to make them meaner.\""
+            },
+            {
+              "x": 142,
+              "y": 157,
+              "text": "Hulda Grainmane doesn't take her eyes off the sun. \"They're lonely,\" she says. \"They've been up here for such a long time, telling each other that they weren't. Then somebody knocked.\" She thinks about it. \"They did answer the door.\""
+            }
+          ],
+          "label": "Find out what three people from the ground think of Aurelion",
+          "zone": "aurelion"
+        }
+      ],
+      "accept_text": "Don't soften it. I've been marked by experts.",
+      "turn_in_text": "'They're very good at doors, and they've got no idea about soup.' Oh, that's going on the board.\n\nI read them all three out, exactly as you'd put them down. Nobody wrote a word. They were too busy arguing. I've never had an argument in that room before! I let it run on right through the bell.",
+      "next_quest_id": null,
+      "reward_exp": 8670,
+      "reward_gold": 36480
     },
     {
-     "name": "Top-of-the-Stairs Mace",
-     "slot": "main_hand",
-     "item_level": 38,
-     "rarity": "rare",
-     "required_level": 35,
-     "weapon_type": "mace_1h",
-     "primary_stats": {
-      "strength": 11,
-      "stamina": 13
-     },
-     "secondary_stats": {
-      "defense_rating": 7
-     },
-     "weapon_damage_min": 69,
-     "weapon_damage_max": 94,
-     "attack_speed": 2.6,
-     "stat_template": "str_physical"
+      "quest_id": "ct_he_knows_the_step",
+      "title": "The Evening Ships",
+      "giver_npc_id": "au_tf_dock_watcher",
+      "zone": "aurelion",
+      "level_min": 58,
+      "level_max": 60,
+      "prestige": 5,
+      "description": "You've seen me here every time that you've come through, haven't you? I've seen you, too. You're always in a hurry, and you always slow down when you get to me. I've noticed that. I've been grateful for it.\n\nI want to tell you something, and I don't want you to be kind about it. I've stopped looking for his ship. I couldn't say when it was. I came down one evening, the same as always, and a skiff came in with all its lamps lit, and I was looking at the *lamps*. I went home and I cried, because I'd forgotten to be sad. I still come. It's only that I come for the ships now. Is that a terrible thing?",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "no",
+            "he",
+            "lamps"
+          ],
+          "choose": true
+        }
+      ],
+      "accept_text": "Sit down a minute, there's room. The seven o'clock's due.",
+      "turn_in_text": "There it is, look. That's the seven o'clock. She always comes in a bit too fast, and he always gets away with it.\n\nI used to know the name of one ship out here. I know forty-four of them now. He'd have liked that. He was always on at me to learn them.",
+      "next_quest_id": null,
+      "reward_exp": 4410,
+      "reward_gold": 18560
     }
-   ],
-   "gear_reward_gear_level": 38,
-   "gear_reward_rarity": "rare"
-  },
-  {
-   "quest_id": "ct_proper_stone",
-   "title": "A Proper Stone",
-   "giver_npc_id": "ucf_tf_deeps_lurker",
-   "zone": "undercity",
-   "level_min": 9,
-   "level_max": 13,
-   "prestige": 3,
-   "description": "I've got eleven graves with nothing on them. I dug them, and I squared off the corners, and I've got the stones cut and ready, and I can't put them up. I don't know who anybody is.\n\nThey came down from the Agamand place on a cart, and nobody wrote anything on the ticket. But I had a look at the coats. Somebody up at that house used to sew a name into every collar, the servants and the family alike, in the same blue thread. The ones who are still walking about up there have got theirs on. If I had enough of those, then I could work out who's missing.",
-   "objectives": [
-    {
-     "type": "fetch",
-     "target": "ct_coat_name",
-     "count": 8
-    },
-    {
-     "type": "kill",
-     "target": "Agamand Servant",
-     "count": 5,
-     "zone": "western_tirisfal"
-    }
-   ],
-   "accept_text": "You'll have to cut the thread. Go careful with it, it's good thread.",
-   "turn_in_text": "Eight of yours, and three that I could guess at. That's all eleven.\n\nI've put 'Cook' on one of them. It's all that was on her collar. I didn't like to leave it at that, so I've carved a spoon.",
-   "next_quest_id": null,
-   "reward_exp": 2205,
-   "reward_gold": 8640,
-   "unique_item_defs": [
-    {
-     "name": "Spoon Cut in Slate",
-     "slot": "neck",
-     "item_level": 17,
-     "rarity": "rare",
-     "required_level": 14,
-     "primary_stats": {
-      "intellect": 2,
-      "spirit": 2
-     },
-     "secondary_stats": {
-      "healing_power": 7
-     },
-     "stat_template": "spi_healer"
-    },
-    {
-     "name": "Squared-Corner Spade",
-     "slot": "two_hand",
-     "item_level": 17,
-     "rarity": "rare",
-     "required_level": 14,
-     "weapon_type": "polearm",
-     "primary_stats": {
-      "strength": 10,
-      "stamina": 13
-     },
-     "secondary_stats": {
-      "defense_rating": 8
-     },
-     "weapon_damage_min": 48,
-     "weapon_damage_max": 66,
-     "attack_speed": 3.3,
-     "stat_template": "str_physical"
-    },
-    {
-     "name": "Blue-Thread Collar",
-     "slot": "chest",
-     "item_level": 17,
-     "rarity": "rare",
-     "required_level": 14,
-     "primary_stats": {
-      "intellect": 6,
-      "stamina": 6
-     },
-     "secondary_stats": {
-      "spell_power": 6
-     },
-     "armor_type": "cloth",
-     "armor_value": 27,
-     "stat_template": "int_caster"
-    }
-   ],
-   "gear_reward_gear_level": 17,
-   "gear_reward_rarity": "rare"
-  },
-  {
-   "quest_id": "ct_same_sky",
-   "title": "Where the House Was",
-   "giver_npc_id": "ucf_tf_ruins_wanderer",
-   "zone": "undercity",
-   "level_min": 10,
-   "level_max": 14,
-   "prestige": 5,
-   "description": "I go up every evening to where my house was, and I look at the sky, and I come back down. I've done it for so long that I don't know what else I'd do with an evening.\n\nLast night there was a man there. He's alive, and he's got a barrow, and he was measuring. He's going to build. He was very nice about it. He asked me if I knew whose the land was, and I said that I didn't. I don't know why I said that. You're somebody who goes back to the same place over and over. When you get there and it's different, what do you do?",
-   "objectives": [
-    {
-     "type": "dialogue",
-     "topics": [
-      "tell",
-      "help",
-      "elsewhere"
-     ],
-     "choose": true
-    }
-   ],
-   "accept_text": "I won't mind what you say. I only want to hear somebody say it.",
-   "turn_in_text": "I went up tonight, a bit earlier than I usually do. I showed him where the well is. He'd have been digging for a month.\n\nHe's going to put the bedroom on the east side. I told him that he'd want it there, for the mornings. He didn't ask me how I knew.",
-   "next_quest_id": null,
-   "reward_exp": 810,
-   "reward_gold": 3200
-  },
-  {
-   "quest_id": "ct_he_measured_you",
-   "title": "He's Got Your Measurements",
-   "giver_npc_id": "uc_undertaker",
-   "zone": "undercity",
-   "level_min": 10,
-   "level_max": 14,
-   "prestige": 10,
-   "description": "Business is slow, as I say. I'll be honest with you, though, because we've known each other for some time. I had very high hopes of you.\n\nI measured you up the first time that you came through. I do that with everybody, it's only a glance. Then you went, and I thought, there we are, and I put the wood by. And back you came! I've had that wood in the shop for ten of your lifetimes. It's *beautiful* wood. I can't sell it to anybody else, because of the shoulders. There are some people from the Cult out in the east who'll be needing a box, or who ought to be, and I've got to do something with my hands.",
-   "objectives": [
-    {
-     "type": "kill",
-     "target": "Cult Acolyte",
-     "count": 6,
-     "zone": "eastern_tirisfal"
-    },
-    {
-     "type": "kill",
-     "target": "Cult Fanatic",
-     "count": 6,
-     "zone": "eastern_tirisfal"
-    }
-   ],
-   "accept_text": "I'll want them reasonably flat, if you can manage it.",
-   "turn_in_text": "That's twelve of them! I've had the lamps lit all night. I've not been so happy since the fever.\n\nI've made something out of yours, in the end. It's a wardrobe. It's got a very good door on it. I kept the shoulders.",
-   "next_quest_id": null,
-   "reward_exp": 2430,
-   "reward_gold": 9600,
-   "unique_item_defs": [
-    {
-     "name": "Offcut of Beautiful Wood",
-     "slot": "two_hand",
-     "item_level": 18,
-     "rarity": "rare",
-     "required_level": 15,
-     "weapon_type": "staff",
-     "primary_stats": {
-      "intellect": 12,
-      "stamina": 12
-     },
-     "secondary_stats": {
-      "spell_power": 10
-     },
-     "weapon_damage_min": 20,
-     "weapon_damage_max": 28,
-     "attack_speed": 3.2,
-     "stat_template": "int_caster"
-    },
-    {
-     "name": "Glance-Measured Vest",
-     "slot": "chest",
-     "item_level": 18,
-     "rarity": "rare",
-     "required_level": 15,
-     "primary_stats": {
-      "strength": 7,
-      "agility": 7
-     },
-     "secondary_stats": {},
-     "armor_type": "leather",
-     "armor_value": 59,
-     "stat_template": "agi_physical"
-    },
-    {
-     "name": "Very Good Door",
-     "slot": "off_hand",
-     "item_level": 18,
-     "rarity": "rare",
-     "required_level": 15,
-     "weapon_type": "shield",
-     "primary_stats": {
-      "stamina": 8
-     },
-     "armor_value": 183,
-     "block_value": 21,
-     "stat_template": "str_physical"
-    }
-   ],
-   "gear_reward_gear_level": 18,
-   "gear_reward_rarity": "rare"
-  },
-  {
-   "quest_id": "ct_next_year",
-   "title": "The Council Keeps Saying Next Year",
-   "giver_npc_id": "au_tf_rest_mason",
-   "zone": "aurelion",
-   "level_min": 55,
-   "level_max": 59,
-   "prestige": 1,
-   "description": "You'd like to see the plans? Nobody's asked me that since the spring. Here's the outer street, and here's the pump, and here are the sixty-one houses that I built with my own hands. I've got the drains right this time.\n\nIt's taken me two years, and I showed it to old Marta, and she looked at it for a long while. She said that it was lovely. She said it the way you'd say it about somebody else's baby. There's something wrong with it, and nobody'll tell me what. They'd tell you. You're from the ground, and they think that you don't know anything. Go round the Rest, and ask them what I've left out.",
-   "objectives": [
-    {
-     "type": "steps",
-     "spots": [
-      {
-       "x": 69,
-       "y": 42,
-       "text": "Marta Ashlane smooths out the blanket on her knees. \"There was a step outside the baker's that was never right,\" she says. \"Everybody caught their foot on it. You'd hear it from upstairs, a trip and then a word, and you'd know who was home by the word.\""
-      },
-      {
-       "x": 51,
-       "y": 66,
-       "text": "Fiddler Ansel Moor thinks about it with his chin on the fiddle. \"The outer rail hummed,\" he says. \"One of the bolts had gone. It was a shade under a G. All the old songs are in it, that's why nobody can get them right in here.\""
-      },
-      {
-       "x": 35,
-       "y": 61,
-       "text": "\"There was a dog,\" says Corwin Fask. \"He wasn't anybody's. He had his dinner at a different house every night, and he had a list, and he never missed one out. You were somebody, if he'd been to yours.\" He looks at the plans. \"There's nowhere on that for him to lie down.\""
-      }
-     ],
-     "label": "Ask three people in the Eighth's Rest what the plans have left out",
-     "zone": "aurelion"
-    }
-   ],
-   "accept_text": "Write it down exactly as they say it. I'll know what it means.",
-   "turn_in_text": "It's a loose rail, a dog that wasn't anybody's, and a step that everybody tripped on.\n\nI fixed that step. I went back there four times to fix it, and it always worked loose again. I was ashamed of it.\n\nI'm going to need a new sheet of paper. I've got to work out how to build it wrong.",
-   "next_quest_id": null,
-   "reward_exp": 8370,
-   "reward_gold": 35200
-  },
-  {
-   "quest_id": "ct_two_ports",
-   "title": "The Whole Route Anyway",
-   "giver_npc_id": "au_tf_dock_captain",
-   "zone": "aurelion",
-   "level_min": 56,
-   "level_max": 60,
-   "prestige": 3,
-   "description": "It was four ports when I started, and now it's two. We fly out over the other two regardless. I bring her down low, and I sound the horn, and we wait for as long as it'd take to unload. Then we go on.\n\nMy boy's coming with me next year. He's learned every knot there is. Last night he asked me what the waiting's for, and I opened my mouth, and I couldn't tell him. The company wants to cut it. It'd save a day and a half, and there's sense in that. You've gone round and round the same road yourself, they say, and nobody's making you. What would you tell the lad?",
-   "objectives": [
-    {
-     "type": "dialogue",
-     "topics": [
-      "horn",
-      "home",
-      "stop"
-     ],
-     "choose": true
-    }
-   ],
-   "accept_text": "He's just over there. He's pretending to coil a rope.",
-   "turn_in_text": "I had him up on the bridge with me, and I told him what you'd said. He thought about it. Then he asked if he could be the one to sound the horn.\n\nI've written to the company. I've told them that it's a matter of safety. It *is*, in a way.",
-   "next_quest_id": null,
-   "reward_exp": 4260,
-   "reward_gold": 17920
-  },
-  {
-   "quest_id": "ct_what_they_think",
-   "title": "What the Ground Thinks of Us",
-   "giver_npc_id": "au_tf_tutor",
-   "zone": "aurelion",
-   "level_min": 57,
-   "level_max": 60,
-   "prestige": 3,
-   "description": "I've taught the same first year for thirty-one years, and I've got it down to the minute. I know where they'll laugh. Then three of them asked me what the ground thinks of us, and I said that it was a very good question, and I rang the bell eleven minutes early.\n\nI could ask the Embassy. They'd give me a statement. I don't want a statement, I want to know what somebody says about us when they're tired and their feet hurt. I can't go and ask them myself. I'd arrive in this robe, and they'd stand up straight. Would you go? There are three of them about the city who've been here long enough to have an opinion.",
-   "objectives": [
-    {
-     "type": "steps",
-     "spots": [
-      {
-       "x": 199,
-       "y": 165,
-       "text": "\"They listen,\" says Daniel Okonkwo. \"I taught fourteen-year-olds in Leeds for nine years, and I'd never had anybody listen to me like that. I went home and I couldn't sleep.\" He rubs his eyes. \"They've never asked me one thing about myself, mind you. It was all about the cow.\""
-      },
-      {
-       "x": 196,
-       "y": 52,
-       "text": "\"Very good at doors,\" says Durza Ironhand. \"Every door here shuts like a kiss. They've got no idea about soup.\" She watches a ship going out. \"They're scared,\" she says, more quietly. \"They lost a street, and they're all still walking as if it might be theirs next. I'd have expected that to make them meaner.\""
-      },
-      {
-       "x": 142,
-       "y": 157,
-       "text": "Hulda Grainmane doesn't take her eyes off the sun. \"They're lonely,\" she says. \"They've been up here for such a long time, telling each other that they weren't. Then somebody knocked.\" She thinks about it. \"They did answer the door.\""
-      }
-     ],
-     "label": "Find out what three people from the ground think of Aurelion",
-     "zone": "aurelion"
-    }
-   ],
-   "accept_text": "Don't soften it. I've been marked by experts.",
-   "turn_in_text": "'They're very good at doors, and they've got no idea about soup.' Oh, that's going on the board.\n\nI read them all three out, exactly as you'd put them down. Nobody wrote a word. They were too busy arguing. I've never had an argument in that room before! I let it run on right through the bell.",
-   "next_quest_id": null,
-   "reward_exp": 8670,
-   "reward_gold": 36480
-  },
-  {
-   "quest_id": "ct_he_knows_the_step",
-   "title": "The Evening Ships",
-   "giver_npc_id": "au_tf_dock_watcher",
-   "zone": "aurelion",
-   "level_min": 58,
-   "level_max": 60,
-   "prestige": 5,
-   "description": "You've seen me here every time that you've come through, haven't you? I've seen you, too. You're always in a hurry, and you always slow down when you get to me. I've noticed that. I've been grateful for it.\n\nI want to tell you something, and I don't want you to be kind about it. I've stopped looking for his ship. I couldn't say when it was. I came down one evening, the same as always, and a skiff came in with all its lamps lit, and I was looking at the *lamps*. I went home and I cried, because I'd forgotten to be sad. I still come. It's only that I come for the ships now. Is that a terrible thing?",
-   "objectives": [
-    {
-     "type": "dialogue",
-     "topics": [
-      "no",
-      "he",
-      "lamps"
-     ],
-     "choose": true
-    }
-   ],
-   "accept_text": "Sit down a minute, there's room. The seven o'clock's due.",
-   "turn_in_text": "There it is, look. That's the seven o'clock. She always comes in a bit too fast, and he always gets away with it.\n\nI used to know the name of one ship out here. I know forty-four of them now. He'd have liked that. He was always on at me to learn them.",
-   "next_quest_id": null,
-   "reward_exp": 4410,
-   "reward_gold": 18560
-  }
- ]
+  ]
 }

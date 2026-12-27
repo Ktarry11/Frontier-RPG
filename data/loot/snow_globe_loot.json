@@ -9,11 +9,9 @@
       "required_level": 9,
       "primary_stats": {
         "strength": 2,
-        "stamina": 3
+        "stamina": 4
       },
-      "secondary_stats": {
-        "defense_rating": 2
-      },
+      "secondary_stats": {},
       "armor_type": "cloth",
       "armor_value": 12,
       "stat_template": "str_physical",
@@ -45,12 +43,10 @@
       "item_level": 12,
       "rarity": "rare",
       "required_level": 9,
-      "primary_stats": {
-        "stamina": 3
-      },
+      "primary_stats": {},
       "secondary_stats": {
-        "defense_rating": 2,
-        "dodge_rating": 2
+        "defense_rating": 5,
+        "dodge_rating": 5
       },
       "armor_type": "plate",
       "armor_value": 65,
@@ -83,11 +79,10 @@
       "required_level": 9,
       "weapon_type": "wand",
       "primary_stats": {
-        "intellect": 2
+        "intellect": 4
       },
       "secondary_stats": {
-        "spell_power": 4,
-        "crit_chance_spell": 1
+        "spell_power": 3
       },
       "weapon_damage_min": 24,
       "weapon_damage_max": 32,
@@ -175,11 +170,11 @@
       "required_level": 11,
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "strength": 4,
-        "stamina": 5
+        "strength": 3,
+        "stamina": 4
       },
       "secondary_stats": {
-        "defense_rating": 3
+        "defense_rating": 5
       },
       "weapon_damage_min": 31,
       "weapon_damage_max": 42,
@@ -297,11 +292,10 @@
       "required_level": 9,
       "weapon_type": "tome",
       "primary_stats": {
-        "intellect": 2
+        "intellect": 3
       },
       "secondary_stats": {
-        "spell_power": 6,
-        "crit_chance_spell": 2
+        "spell_power": 6
       },
       "stat_template": "int_caster",
       "item_id": "sgl_rent_book"
@@ -349,11 +343,11 @@
       "rarity": "rare",
       "required_level": 9,
       "primary_stats": {
-        "strength": 4,
-        "stamina": 5
+        "strength": 3,
+        "stamina": 4
       },
       "secondary_stats": {
-        "defense_rating": 3
+        "defense_rating": 5
       },
       "armor_type": "mail",
       "armor_value": 63,
@@ -369,12 +363,10 @@
       "rarity": "rare",
       "required_level": 10,
       "primary_stats": {
-        "strength": 2,
+        "strength": 3,
         "stamina": 3
       },
-      "secondary_stats": {
-        "defense_rating": 2
-      },
+      "secondary_stats": {},
       "stat_template": "str_physical",
       "item_id": "sgl_red_ribbon_collar"
     },
@@ -386,11 +378,10 @@
       "required_level": 10,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "stamina": 5
+        "stamina": 2
       },
       "secondary_stats": {
-        "defense_rating": 3,
-        "dodge_rating": 2
+        "dodge_rating": 6
       },
       "weapon_damage_min": 29,
       "weapon_damage_max": 40,
@@ -459,11 +450,10 @@
       "rarity": "rare",
       "required_level": 11,
       "primary_stats": {
-        "stamina": 6
+        "stamina": 3
       },
       "secondary_stats": {
-        "defense_rating": 3,
-        "dodge_rating": 2
+        "dodge_rating": 5
       },
       "armor_type": "plate",
       "armor_value": 93,
@@ -607,11 +597,10 @@
       "rarity": "rare",
       "required_level": 8,
       "primary_stats": {
-        "stamina": 5
+        "stamina": 2
       },
       "secondary_stats": {
-        "defense_rating": 3,
-        "dodge_rating": 2
+        "dodge_rating": 6
       },
       "armor_type": "plate",
       "armor_value": 86,
@@ -625,11 +614,10 @@
       "rarity": "rare",
       "required_level": 8,
       "primary_stats": {
-        "intellect": 2
+        "intellect": 3
       },
       "secondary_stats": {
-        "spell_power": 4,
-        "crit_chance_spell": 1
+        "spell_power": 3
       },
       "stat_template": "int_caster",
       "item_id": "sgl_cotton_wool_beard"

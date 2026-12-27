@@ -10233,13 +10233,17 @@
           "required_level": 60,
           "weapon_type": "dagger",
           "primary_stats": {
-            "strength": 26,
-            "agility": 26
+            "strength": 16,
+            "agility": 16
           },
           "weapon_damage_min": 129,
           "weapon_damage_max": 175,
           "attack_speed": 1.7,
-          "label": "Dagger (Agi/Crit)"
+          "label": "Dagger (Agi/Crit)",
+          "secondary_stats": {
+            "attack_power": 28,
+            "crit_chance_physical": 9
+          }
         },
         {
           "name": "Still Wood Leggings",
@@ -12416,11 +12420,12 @@
           "rarity": "rare",
           "required_level": 60,
           "primary_stats": {
-            "strength": 18,
-            "stamina": 22
+            "strength": 14,
+            "stamina": 17
           },
           "secondary_stats": {
-            "defense_rating": 9
+            "defense_rating": 16,
+            "dodge_rating": 10
           },
           "armor_type": "plate",
           "armor_value": 413,
@@ -14165,7 +14170,7 @@
             "stamina": 8
           },
           "secondary_stats": {
-            "defense_rating": 4
+            "defense_rating": 5
           },
           "armor_type": "plate",
           "armor_value": 157,
@@ -14393,7 +14398,7 @@
             "stamina": 7
           },
           "secondary_stats": {
-            "defense_rating": 3
+            "defense_rating": 5
           },
           "armor_type": "plate",
           "armor_value": 125,
@@ -14530,7 +14535,7 @@
             "stamina": 9
           },
           "secondary_stats": {
-            "defense_rating": 4
+            "defense_rating": 5
           },
           "weapon_damage_min": 48,
           "weapon_damage_max": 66,
@@ -14772,7 +14777,7 @@
           },
           "secondary_stats": {
             "defense_rating": 6,
-            "dodge_rating": 4
+            "dodge_rating": 5
           },
           "armor_type": "plate",
           "armor_value": 152,
@@ -16681,10 +16686,10 @@
           "weapon_type": "mace_1h",
           "primary_stats": {
             "strength": 4,
-            "stamina": 5
+            "stamina": 4
           },
           "secondary_stats": {
-            "defense_rating": 3
+            "defense_rating": 5
           },
           "weapon_damage_min": 33,
           "weapon_damage_max": 44,
@@ -16774,11 +16779,11 @@
           "rarity": "rare",
           "required_level": 13,
           "primary_stats": {
-            "stamina": 8
+            "stamina": 7
           },
           "secondary_stats": {
             "defense_rating": 5,
-            "dodge_rating": 3
+            "dodge_rating": 5
           },
           "armor_type": "mail",
           "armor_value": 89,
@@ -16975,7 +16980,7 @@
             "stamina": 5
           },
           "secondary_stats": {
-            "defense_rating": 3
+            "defense_rating": 5
           },
           "label": "Necklace (Str/Sta)"
         },
@@ -17207,11 +17212,11 @@
           "rarity": "rare",
           "required_level": 20,
           "primary_stats": {
-            "stamina": 8
+            "stamina": 7
           },
           "secondary_stats": {
             "defense_rating": 5,
-            "dodge_rating": 3
+            "dodge_rating": 5
           },
           "armor_type": "mail",
           "armor_value": 87,
@@ -17300,10 +17305,10 @@
           "required_level": 20,
           "primary_stats": {
             "strength": 5,
-            "stamina": 6
+            "stamina": 5
           },
           "secondary_stats": {
-            "defense_rating": 3
+            "defense_rating": 5
           },
           "label": "Ring (Str/Sta)"
         }
@@ -17422,7 +17427,7 @@
           },
           "secondary_stats": {
             "spell_power": 14,
-            "crit_chance_spell": 4
+            "crit_chance_spell": 5
           },
           "label": "Off-Hand (Int/SP)"
         },
@@ -17454,7 +17459,7 @@
             "stamina": 8
           },
           "secondary_stats": {
-            "defense_rating": 4
+            "defense_rating": 5
           },
           "label": "Necklace (Str/Sta)"
         }
@@ -17602,7 +17607,7 @@
           },
           "secondary_stats": {
             "defense_rating": 6,
-            "dodge_rating": 4
+            "dodge_rating": 5
           },
           "armor_type": "mail",
           "armor_value": 116,
