@@ -933,7 +933,7 @@ class PartyScreen(BaseScreen):
             ("Armor", self._armor_line(member), "armor"),
         ], x, y)
 
-        y = block("OFFENCE", [
+        y = block("OFFENSE", [
             ("Attack power", self._num(getattr(member, "attack_power", 0)), "attack_power"),
             ("Ranged AP", self._num(getattr(member, "ranged_attack_power", 0)), "ranged_attack_power"),
             ("Spell power", self._num(getattr(member, "spell_power", 0)), "spell_power"),
@@ -943,7 +943,7 @@ class PartyScreen(BaseScreen):
             ("Haste", self._num(getattr(member, "haste", 0), pct=True), "haste"),
         ], x, y)
 
-        y2 = block("DEFENCE", [
+        y2 = block("DEFENSE", [
             ("Dodge", self._num(getattr(member, "dodge", 0), pct=True), "dodge"),
             ("Parry", self._num(getattr(member, "parry", 0), pct=True), "parry"),
             ("Block chance", self._num(getattr(member, "block_chance", 0), pct=True), "block_chance"),
@@ -1048,7 +1048,8 @@ class PartyScreen(BaseScreen):
         x = min(pos[0] + 18, SCREEN_WIDTH - w - 8)
         y = min(pos[1] + 14, SCREEN_HEIGHT - h - 8)
         box = pygame.Rect(x, y, w, h)
-        kit.plate(screen, box, (16, 16, 22), (196, 158, 74), 1)
+        pygame.draw.rect(screen, (14, 14, 22), box, border_radius=6)                # solid: the numbers behind it were showing through
+        pygame.draw.rect(screen, (196, 158, 74), box, 1, border_radius=6)
         for i, (t, kind) in enumerate(wrapped):
             self.renderer.draw_text(screen, t, (x + 10, y + 7 + i * 19), size="small", color=colours.get(kind))
 

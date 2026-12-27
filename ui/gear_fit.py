@@ -55,6 +55,8 @@ def who_wants(item, members, cmap=None):
             worn = [eq.get_equipped(sl) for sl in slots]
             weakest = min(worn, key=lambda w: (getattr(w, "item_level", 0) or 0) if w is not None else 0)
             have = (getattr(weakest, "item_level", 0) or 0) if weakest is not None else 0
+            if tmpl and theirs and tmpl != theirs and getattr(weakest, "stat_template", None) == theirs:
+                continue                                    # it would do, and what they've got there now was made for them
             gain = (getattr(item, "item_level", 0) or 0) - have
             if gain > 0 and (getattr(item, "required_level", 0) or 0) <= m.level:
                 ups.append((m, gain, weakest))
@@ -127,6 +129,7 @@ def under_card(sm, screen, item, box):
         at.bottom = box.y - 4
     if at.y < 0:
         return box
+    pygame.draw.rect(screen, (14, 14, 22), at, border_radius=6)
     kit.plate(screen, at, (22, 22, 32), (90, 90, 110), 1)
     strip(sm.states[GameState.INVENTORY].renderer, screen, item, party, at.x + 10, at.y + 8, at.w - 20)
     return box.union(at)
