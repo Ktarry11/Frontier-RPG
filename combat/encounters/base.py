@@ -329,6 +329,8 @@ class Encounter:
         return set_damage(self.boss, power)
 
     def hit(self, ally, amount, school="physical"):
+        if ally is None:
+            return 0
         before = ally.current_health
         ally.take_damage(int(amount), school, attacker=self.boss)
         dealt = int(before - max(0, ally.current_health))
