@@ -51903,22 +51903,6 @@
       "sprite_scale": 2.1
     },
     {
-      "npc_id": "sn_wendel",
-      "name": "Wendel Croft",
-      "zone": "tarren_mill",
-      "race": "human",
-      "gender": "male",
-      "appearance_variant": 3,
-      "prestige": 2,
-      "greeting": "I've been practicing what I'd say to you, and I've forgotten all of it. My name's Wendel.",
-      "x": 34,
-      "y": 72,
-      "gone_after": [
-        "sn_whose_name"
-      ],
-      "facing": "down"
-    },
-    {
       "npc_id": "asher_peak",
       "name": "Asher",
       "x": 84,
@@ -52371,6 +52355,22 @@
       "race": "human",
       "appearance_variant": 38,
       "facing": "left"
+    },
+    {
+      "npc_id": "sn_wendel",
+      "name": "Wendel Croft",
+      "zone": "tarren_mill",
+      "race": "human",
+      "gender": "male",
+      "appearance_variant": 3,
+      "prestige": 2,
+      "greeting": "I've been practicing what I'd say to you, and I've forgotten all of it. My name's Wendel.",
+      "x": 34,
+      "y": 72,
+      "gone_after": [
+        "sn_whose_name"
+      ],
+      "facing": "down"
     }
   ]
 }

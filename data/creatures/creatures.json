@@ -59337,6 +59337,55 @@
       "is_boss": true,
       "ability_kit": "the_old_woman_with_the_good_knife",
       "boss_multiplier": 2.4
+    },
+    "Walker, Heading Home": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "walker,_heading_home"
+    },
+    "Lantern Lit for Somebody Else": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "lantern_lit_for_somebody_else"
+    },
+    "Crow That Knows Both Ways": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "crow_that_knows_both_ways"
+    },
+    "The Man Who Turned Round": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_man_who_turned_round",
+      "boss_multiplier": 2.8,
+      "mythic_only": true
+    },
+    "The Road, Coming the Other Way": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_road,_coming_the_other_way",
+      "boss_multiplier": 3.2,
+      "mythic_only": true
     }
   }
 }

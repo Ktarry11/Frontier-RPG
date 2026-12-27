@@ -155,119 +155,6 @@
       "delay_hours": 2
     },
     {
-      "id": "second_name_1",
-      "quest_id": "sn_eleven_nights",
-      "trigger": {
-        "prestige": 1,
-        "level": 12
-      },
-      "sender": "Delia Thorne",
-      "subject": "About your bill",
-      "body": "You don't know me, and until this spring I'd have said the same about you. Somebody with your name took my back room in Ratchet for eleven nights. He told everybody about the things that you've done, and he told it well, and then he went out through the window and he left the bill on the pillow. I've met two people since who say that they've really met you, and neither of them said anything about a mustache. I'd like to have a look at your face. I'm by the south end of the harbor, and I'm not angry any more, or not with you. Delia Thorne.",
-      "item": {
-        "id": "snq_letter_1",
-        "name": "Bill for Eleven Nights",
-        "description": "It's a long bill, and somebody's drawn a small mustache in the margin.",
-        "icon": "qi_letter"
-      },
-      "delay_hours": 2
-    },
-    {
-      "id": "second_name_2",
-      "quest_id": "sn_the_man_himself",
-      "trigger": {
-        "prestige": 2,
-        "level": 28,
-        "quest_done": "sn_your_good_name"
-      },
-      "sender": "Wendel Croft",
-      "subject": "I owe you a window",
-      "body": "I'm the one who used your name in Ratchet. I'm sorry about it, and I'm sorry about the window, and I've got nine silver put by for Miss Thorne. I wouldn't write to you if it was only that. I've done it again, and this time there are people in it. I told a farm full of families that I was you, and that I'd see them safe, and they believed me. There are a great many Syndicate between here and there and I'm one man with a borrowed sword. I'm in Tarren Mill. I've shaved it off, if that helps. Wendel Croft.",
-      "item": {
-        "id": "snq_letter_2",
-        "name": "Wendel Croft's Letter",
-        "description": "He started to sign it with your name, and he's crossed that out and signed his own.",
-        "icon": "qi_letter"
-      },
-      "delay_hours": 2
-    },
-    {
-      "id": "second_name_3",
-      "quest_id": "sn_we_have_buried_you",
-      "trigger": {
-        "prestige": 3,
-        "level": 42,
-        "quest_done": "sn_the_farm_road"
-      },
-      "sender": "Hesper Dunn",
-      "subject": "A matter of a stone",
-      "body": "I keep the tally at Steamwheedle Port, and I like things to add up. In the autumn we buried you at the end of the quay. I've got it written down, with the date and what the stone cost. Yesterday a sailor told me that he'd bought you a drink in Everlook this month, and he was sober when he said it. So I've got one of you too many, and I don't know which column to put you in. Would you come and stand in front of me, please? Hesper Dunn, Tally-Clerk.",
-      "item": {
-        "id": "snq_letter_3",
-        "name": "Page From a Tally Book",
-        "description": "Your name's on it, with a line through it, and the line's been drawn with a ruler.",
-        "icon": "qi_letter"
-      },
-      "delay_hours": 2
-    },
-    {
-      "id": "second_name_4",
-      "quest_id": "sn_nine_of_you",
-      "trigger": {
-        "prestige": 5,
-        "level": 53,
-        "quest_done": "sn_whose_name"
-      },
-      "sender": "Gravewarden Osric Vey",
-      "subject": "There are nine of you",
-      "body": "I write down everybody who comes to Light's Hope to fight, so that I know what to put over them afterward. This month I've written your name down nine times. One of them's a girl of about nineteen. One of them's a tauren. I asked them, and they all looked me in the eye and said that yes, that was their name, and what of it? I don't mind a lie, but I'll have to carve it. You'd better come and tell me what's going on. Osric Vey.",
-      "item": {
-        "id": "snq_letter_4",
-        "name": "The Gravewarden's List",
-        "description": "It's nine lines long, and they're all the same.",
-        "icon": "qi_letter"
-      },
-      "delay_hours": 2
-    },
-    {
-      "id": "second_name_5",
-      "quest_id": "sn_four_hundred_letters",
-      "trigger": {
-        "prestige": 10,
-        "level": 60,
-        "quest_done": "sn_hold_the_wall"
-      },
-      "sender": "Postmaster Quill Sparkfeather",
-      "subject": "You've got post",
-      "body": "I've got four hundred and twelve letters here with your name on them, and I've run out of shelf. I sent the first few on to you, and they came back, because they aren't for you. They're for the one who dug out the well at Bloodvenom, and the one who sat up with the sick at Brill, and the one who found the dog. Every one of them says thank you, and not one of them says it to the right person. You're the only one with that name whose address I've got. Please come to Everlook, and bring a bag. Quill Sparkfeather, Postmaster.",
-      "item": {
-        "id": "snq_letter_5",
-        "name": "Notice of Held Post",
-        "description": "It says that you have ten days, and somebody's gone over the ten and made it forever.",
-        "icon": "qi_letter"
-      },
-      "delay_hours": 2
-    },
-    {
-      "id": "second_name_6",
-      "quest_id": "sn_the_wrong_sort",
-      "trigger": {
-        "prestige": 20,
-        "level": 60,
-        "quest_done": "sn_what_they_said"
-      },
-      "sender": "Sergeant Marisol Reyes",
-      "subject": "Somebody's using it badly",
-      "body": "You told us once that it was all right, and we've been careful with it. There are more than two hundred of us now. I thought that you should hear this from one of us before you hear it from anybody else. There's a crew on the road south of the chapel who stop carts in your name. They say it's a toll for everything that you've done, and people pay it, because they think that they owe you. An old man gave them his horse. We'd like to go and see them, and we'd like it if you were there. We're at Light's Hope, and we've all got our boots on. Marisol.",
-      "item": {
-        "id": "snq_letter_6",
-        "name": "Folded Note From Light's Hope",
-        "description": "There are two hundred and eleven names on the back, and they're all their own.",
-        "icon": "qi_letter"
-      },
-      "delay_hours": 2
-    },
-    {
       "id": "asher_1",
       "quest_id": "ash_foot_of_the_peak",
       "trigger": {
@@ -456,6 +343,119 @@
         "icon": "qi_letter"
       },
       "delay_hours": 3
+    },
+    {
+      "id": "second_name_1",
+      "quest_id": "sn_eleven_nights",
+      "trigger": {
+        "prestige": 1,
+        "level": 12
+      },
+      "sender": "Delia Thorne",
+      "subject": "About your bill",
+      "body": "You don't know me, and until this spring I'd have said the same about you. Somebody with your name took my back room in Ratchet for eleven nights. He told everybody about the things that you've done, and he told it well, and then he went out through the window and he left the bill on the pillow. I've met two people since who say that they've really met you, and neither of them said anything about a mustache. I'd like to have a look at your face. I'm by the south end of the harbor, and I'm not angry any more, or not with you. Delia Thorne.",
+      "item": {
+        "id": "snq_letter_1",
+        "name": "Bill for Eleven Nights",
+        "description": "It's a long bill, and somebody's drawn a small mustache in the margin.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 2
+    },
+    {
+      "id": "second_name_2",
+      "quest_id": "sn_the_man_himself",
+      "trigger": {
+        "prestige": 2,
+        "level": 28,
+        "quest_done": "sn_your_good_name"
+      },
+      "sender": "Wendel Croft",
+      "subject": "I owe you a window",
+      "body": "I'm the one who used your name in Ratchet. I'm sorry about it, and I'm sorry about the window, and I've got nine silver put by for Miss Thorne. I wouldn't write to you if it was only that. I've done it again, and this time there are people in it. I told a farm full of families that I was you, and that I'd see them safe, and they believed me. There are a great many Syndicate between here and there and I'm one man with a borrowed sword. I'm in Tarren Mill. I've shaved it off, if that helps. Wendel Croft.",
+      "item": {
+        "id": "snq_letter_2",
+        "name": "Wendel Croft's Letter",
+        "description": "He started to sign it with your name, and he's crossed that out and signed his own.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 2
+    },
+    {
+      "id": "second_name_3",
+      "quest_id": "sn_we_have_buried_you",
+      "trigger": {
+        "prestige": 3,
+        "level": 42,
+        "quest_done": "sn_the_farm_road"
+      },
+      "sender": "Hesper Dunn",
+      "subject": "A matter of a stone",
+      "body": "I keep the tally at Steamwheedle Port, and I like things to add up. In the autumn we buried you at the end of the quay. I've got it written down, with the date and what the stone cost. Yesterday a sailor told me that he'd bought you a drink in Everlook this month, and he was sober when he said it. So I've got one of you too many, and I don't know which column to put you in. Would you come and stand in front of me, please? Hesper Dunn, Tally-Clerk.",
+      "item": {
+        "id": "snq_letter_3",
+        "name": "Page From a Tally Book",
+        "description": "Your name's on it, with a line through it, and the line's been drawn with a ruler.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 2
+    },
+    {
+      "id": "second_name_4",
+      "quest_id": "sn_nine_of_you",
+      "trigger": {
+        "prestige": 5,
+        "level": 53,
+        "quest_done": "sn_whose_name"
+      },
+      "sender": "Gravewarden Osric Vey",
+      "subject": "There are nine of you",
+      "body": "I write down everybody who comes to Light's Hope to fight, so that I know what to put over them afterward. This month I've written your name down nine times. One of them's a girl of about nineteen. One of them's a tauren. I asked them, and they all looked me in the eye and said that yes, that was their name, and what of it? I don't mind a lie, but I'll have to carve it. You'd better come and tell me what's going on. Osric Vey.",
+      "item": {
+        "id": "snq_letter_4",
+        "name": "The Gravewarden's List",
+        "description": "It's nine lines long, and they're all the same.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 2
+    },
+    {
+      "id": "second_name_5",
+      "quest_id": "sn_four_hundred_letters",
+      "trigger": {
+        "prestige": 10,
+        "level": 60,
+        "quest_done": "sn_hold_the_wall"
+      },
+      "sender": "Postmaster Quill Sparkfeather",
+      "subject": "You've got post",
+      "body": "I've got four hundred and twelve letters here with your name on them, and I've run out of shelf. I sent the first few on to you, and they came back, because they aren't for you. They're for the one who dug out the well at Bloodvenom, and the one who sat up with the sick at Brill, and the one who found the dog. Every one of them says thank you, and not one of them says it to the right person. You're the only one with that name whose address I've got. Please come to Everlook, and bring a bag. Quill Sparkfeather, Postmaster.",
+      "item": {
+        "id": "snq_letter_5",
+        "name": "Notice of Held Post",
+        "description": "It says that you have ten days, and somebody's gone over the ten and made it forever.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 2
+    },
+    {
+      "id": "second_name_6",
+      "quest_id": "sn_the_wrong_sort",
+      "trigger": {
+        "prestige": 20,
+        "level": 60,
+        "quest_done": "sn_what_they_said"
+      },
+      "sender": "Sergeant Marisol Reyes",
+      "subject": "Somebody's using it badly",
+      "body": "You told us once that it was all right, and we've been careful with it. There are more than two hundred of us now. I thought that you should hear this from one of us before you hear it from anybody else. There's a crew on the road south of the chapel who stop carts in your name. They say it's a toll for everything that you've done, and people pay it, because they think that they owe you. An old man gave them his horse. We'd like to go and see them, and we'd like it if you were there. We're at Light's Hope, and we've all got our boots on. Marisol.",
+      "item": {
+        "id": "snq_letter_6",
+        "name": "Folded Note From Light's Hope",
+        "description": "There are two hundred and eleven names on the back, and they're all their own.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 2
     }
   ]
 }

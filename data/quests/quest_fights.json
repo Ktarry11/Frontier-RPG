@@ -8968,192 +8968,6 @@
       "where": "the fence at the Rupture",
       "callboard": true
     },
-    "sn_the_debt": {
-      "zone": "Central Barrens",
-      "level": 14,
-      "waves": [
-        [
-          "Road Bandit",
-          "Bandit Cutthroat"
-        ],
-        [
-          "Road Bandit",
-          "Bandit Cutthroat",
-          "Haddo the Collector"
-        ]
-      ],
-      "where": "the road outside Ratchet",
-      "intro": "\"You haven't got the mustache,\" says Haddo. He looks at his piece of paper, and he looks at you. \"But you answered to the name, so I expect you'll do.\"",
-      "between": [
-        "\"That's extra,\" says Haddo, looking at the two on the ground, and he twists the top of the stick. It comes off, and there's a blade in it."
-      ],
-      "won": "His paper's blown out of his hand. It says forty gold, and under that somebody's written \"for the boy's mother\", and it's been crossed out as if it didn't matter.",
-      "at": [
-        271,
-        270
-      ],
-      "radius": 4,
-      "objective": "sn_the_debt",
-      "scales": true,
-      "rescale_kits": true,
-      "stars": true,
-      "tune": {
-        "health": 0.85,
-        "damage": 0.5
-      }
-    },
-    "sn_the_farm": {
-      "zone": "Eastern Hillsbrad",
-      "level": 30,
-      "waves": [
-        [
-          "Syndicate Bandit",
-          "Syndicate Bandit",
-          "Syndicate Spellbinder"
-        ],
-        [
-          "Syndicate Bandit",
-          "Syndicate Spellbinder",
-          "Syndicate Bandit"
-        ],
-        [
-          "Captain Rhosk"
-        ]
-      ],
-      "where": "the gate of the Harrow farm",
-      "intro": "They stop at the gate. \"Which one of you is it?\" Rhosk calls out. \"Me,\" says Wendel, and he walks straight out toward them with his hands empty.",
-      "between": [
-        "Wendel's still talking. He's telling Rhosk about a siege, and it's one of yours, and he's got the ending wrong. Nobody's looking at you at all.",
-        "\"That's not him,\" says Rhosk, and he turns round, and he sees you."
-      ],
-      "won": "It's quiet, and a door opens in the farmhouse, and you can smell onions.",
-      "at": [
-        64,
-        40
-      ],
-      "radius": 4,
-      "objective": "sn_the_farm",
-      "scales": true,
-      "rescale_kits": true,
-      "stars": true,
-      "tune": {
-        "health": 1.1,
-        "damage": 2.0
-      }
-    },
-    "sn_the_gunner": {
-      "zone": "Northern Tanaris",
-      "level": 43,
-      "waves": [
-        [
-          "Drownbell Deckhand",
-          "Drownbell Powdermonkey",
-          "Drownbell Deckhand"
-        ],
-        [
-          "Marl Oxley, Gunner of the Drownbell"
-        ]
-      ],
-      "where": "the beach where the guns are drying",
-      "intro": "He's telling it again. He holds his arms out for the range, and he shuts one eye, and he does the noise, and somebody laughs. Then he sees who they're not laughing at.",
-      "between": [
-        "\"You're dead,\" says Oxley. He's backed up against the gun. \"I put you down myself. I saw the light go out.\""
-      ],
-      "won": "The gun goes over on its side in the sand, and the next wave comes up and fills it.",
-      "at": [
-        222,
-        64
-      ],
-      "radius": 4,
-      "objective": "sn_the_gunner",
-      "scales": true,
-      "rescale_kits": true,
-      "stars": true,
-      "tune": {
-        "health": 1.2,
-        "damage": 1.8
-      }
-    },
-    "sn_the_wall": {
-      "zone": "Eastern Plaguelands East",
-      "level": 55,
-      "waves": [
-        [
-          "Darrowshire Ghoul",
-          "Darrowshire Ghoul",
-          "Scar Bone Construct"
-        ],
-        [
-          "Scar Bone Construct",
-          "Darrowshire Ghoul",
-          "Darrowshire Ghoul",
-          "Darrowshire Ghoul"
-        ],
-        [
-          "Old Hungry, Who Walks in the Middle"
-        ]
-      ],
-      "where": "the low place in the wall",
-      "intro": "They come up the bank without any noise. The girl looks along the line, and she counts. \"Ten,\" she says, as if that settles it.",
-      "between": [
-        "Somebody asks if that was all of them, and the tauren says that it wasn't.",
-        "The rest of them have stopped, and they're moving apart to let it through. The old man from the well opens his eyes. \"Oh, that's ugly,\" he says, quite cheerfully."
-      ],
-      "won": "There's nothing left coming up the bank. All along the low place people are looking to the left and the right of them, and counting.",
-      "at": [
-        137,
-        67
-      ],
-      "radius": 4,
-      "objective": "sn_the_wall",
-      "scales": true,
-      "rescale_kits": true,
-      "stars": true,
-      "tune": {
-        "health": 1.2,
-        "damage": 1.9
-      }
-    },
-    "sn_the_toll": {
-      "zone": "Eastern Plaguelands East",
-      "level": 60,
-      "waves": [
-        [
-          "Tyr's Hand Marksman",
-          "Tyr's Hand Houndmaster",
-          "Tyr's Hand Crusader"
-        ],
-        [
-          "Tyr's Hand Crusader",
-          "Tyr's Hand Marksman",
-          "Tyr's Hand Crusader",
-          "Tyr's Hand Houndmaster"
-        ],
-        [
-          "Garrick Sloane, Who Wasn't"
-        ]
-      ],
-      "where": "the chain across the south road",
-      "intro": "\"There's a toll,\" says the man at the chain, and he points up at the board. Then he reads it, and he looks at you, and he looks at the two hundred people on the hill behind you.",
-      "between": [
-        "\"It's only a name!\" Sloane shouts, from the back of them. \"Anybody can have it!\" \"Yes,\" says Marisol. \"That's what it's for.\"",
-        "He's run out of people to stand behind. He takes his coat off, and he folds it, and he picks up a very large sword."
-      ],
-      "won": "He sits down in the road. The first of them's coming down the hill, and she stops in front of him, and she tells him who she is.",
-      "at": [
-        137,
-        67
-      ],
-      "radius": 4,
-      "objective": "sn_the_toll",
-      "scales": true,
-      "rescale_kits": true,
-      "stars": true,
-      "tune": {
-        "health": 1.5,
-        "damage": 2.8
-      }
-    },
     "ash_the_chains": {
       "zone": "Desolace North",
       "at": [
@@ -9968,6 +9782,192 @@
       ],
       "won": "It takes the whole of the afternoon. They go past you in twos, up into the cloud, and every one of them bobs their head to you as they go by. You can hear the bells for a long time after you can't see them.\n\nLinnea's the last one. She stops with one foot on the bottom step. \"I haven't decided yet,\" she says, and she goes up.",
       "objective": "rnd_all_of_them"
+    },
+    "sn_the_debt": {
+      "zone": "Central Barrens",
+      "level": 14,
+      "waves": [
+        [
+          "Road Bandit",
+          "Bandit Cutthroat"
+        ],
+        [
+          "Road Bandit",
+          "Bandit Cutthroat",
+          "Haddo the Collector"
+        ]
+      ],
+      "where": "the road outside Ratchet",
+      "intro": "\"You haven't got the mustache,\" says Haddo. He looks at his piece of paper, and he looks at you. \"But you answered to the name, so I expect you'll do.\"",
+      "between": [
+        "\"That's extra,\" says Haddo, looking at the two on the ground, and he twists the top of the stick. It comes off, and there's a blade in it."
+      ],
+      "won": "His paper's blown out of his hand. It says forty gold, and under that somebody's written \"for the boy's mother\", and it's been crossed out as if it didn't matter.",
+      "at": [
+        271,
+        270
+      ],
+      "radius": 4,
+      "objective": "sn_the_debt",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 0.85,
+        "damage": 0.5
+      }
+    },
+    "sn_the_farm": {
+      "zone": "Eastern Hillsbrad",
+      "level": 30,
+      "waves": [
+        [
+          "Syndicate Bandit",
+          "Syndicate Bandit",
+          "Syndicate Spellbinder"
+        ],
+        [
+          "Syndicate Bandit",
+          "Syndicate Spellbinder",
+          "Syndicate Bandit"
+        ],
+        [
+          "Captain Rhosk"
+        ]
+      ],
+      "where": "the gate of the Harrow farm",
+      "intro": "They stop at the gate. \"Which one of you is it?\" Rhosk calls out. \"Me,\" says Wendel, and he walks straight out toward them with his hands empty.",
+      "between": [
+        "Wendel's still talking. He's telling Rhosk about a siege, and it's one of yours, and he's got the ending wrong. Nobody's looking at you at all.",
+        "\"That's not him,\" says Rhosk, and he turns round, and he sees you."
+      ],
+      "won": "It's quiet, and a door opens in the farmhouse, and you can smell onions.",
+      "at": [
+        64,
+        40
+      ],
+      "radius": 4,
+      "objective": "sn_the_farm",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 1.1,
+        "damage": 2.0
+      }
+    },
+    "sn_the_gunner": {
+      "zone": "Northern Tanaris",
+      "level": 43,
+      "waves": [
+        [
+          "Drownbell Deckhand",
+          "Drownbell Powdermonkey",
+          "Drownbell Deckhand"
+        ],
+        [
+          "Marl Oxley, Gunner of the Drownbell"
+        ]
+      ],
+      "where": "the beach where the guns are drying",
+      "intro": "He's telling it again. He holds his arms out for the range, and he shuts one eye, and he does the noise, and somebody laughs. Then he sees who they're not laughing at.",
+      "between": [
+        "\"You're dead,\" says Oxley. He's backed up against the gun. \"I put you down myself. I saw the light go out.\""
+      ],
+      "won": "The gun goes over on its side in the sand, and the next wave comes up and fills it.",
+      "at": [
+        222,
+        64
+      ],
+      "radius": 4,
+      "objective": "sn_the_gunner",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 1.2,
+        "damage": 1.8
+      }
+    },
+    "sn_the_wall": {
+      "zone": "Eastern Plaguelands East",
+      "level": 55,
+      "waves": [
+        [
+          "Darrowshire Ghoul",
+          "Darrowshire Ghoul",
+          "Scar Bone Construct"
+        ],
+        [
+          "Scar Bone Construct",
+          "Darrowshire Ghoul",
+          "Darrowshire Ghoul",
+          "Darrowshire Ghoul"
+        ],
+        [
+          "Old Hungry, Who Walks in the Middle"
+        ]
+      ],
+      "where": "the low place in the wall",
+      "intro": "They come up the bank without any noise. The girl looks along the line, and she counts. \"Ten,\" she says, as if that settles it.",
+      "between": [
+        "Somebody asks if that was all of them, and the tauren says that it wasn't.",
+        "The rest of them have stopped, and they're moving apart to let it through. The old man from the well opens his eyes. \"Oh, that's ugly,\" he says, quite cheerfully."
+      ],
+      "won": "There's nothing left coming up the bank. All along the low place people are looking to the left and the right of them, and counting.",
+      "at": [
+        137,
+        67
+      ],
+      "radius": 4,
+      "objective": "sn_the_wall",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 1.2,
+        "damage": 1.9
+      }
+    },
+    "sn_the_toll": {
+      "zone": "Eastern Plaguelands East",
+      "level": 60,
+      "waves": [
+        [
+          "Tyr's Hand Marksman",
+          "Tyr's Hand Houndmaster",
+          "Tyr's Hand Crusader"
+        ],
+        [
+          "Tyr's Hand Crusader",
+          "Tyr's Hand Marksman",
+          "Tyr's Hand Crusader",
+          "Tyr's Hand Houndmaster"
+        ],
+        [
+          "Garrick Sloane, Who Wasn't"
+        ]
+      ],
+      "where": "the chain across the south road",
+      "intro": "\"There's a toll,\" says the man at the chain, and he points up at the board. Then he reads it, and he looks at you, and he looks at the two hundred people on the hill behind you.",
+      "between": [
+        "\"It's only a name!\" Sloane shouts, from the back of them. \"Anybody can have it!\" \"Yes,\" says Marisol. \"That's what it's for.\"",
+        "He's run out of people to stand behind. He takes his coat off, and he folds it, and he picks up a very large sword."
+      ],
+      "won": "He sits down in the road. The first of them's coming down the hill, and she stops in front of him, and she tells him who she is.",
+      "at": [
+        137,
+        67
+      ],
+      "radius": 4,
+      "objective": "sn_the_toll",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 1.5,
+        "damage": 2.8
+      }
     }
   }
 }
