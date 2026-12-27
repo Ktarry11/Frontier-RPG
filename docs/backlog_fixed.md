@@ -8,11 +8,11 @@ seems broken again, the guard named beside it is the first place to look.
 Secrets stay counts and names only here too.
 
 
-## 27 Dec 2026 (last bosses, old checks, and 154 quests)
+## 27 Dec 2026 (last bosses, old checks, and 181 quests)
 
 - **Thirty-two last bosses have pictures of their own** (`docs/t1_boss_art_prompts.md`, `creature_sprites.LAST_BOSSES`): they'd been wearing somebody else's, or an old one in new colors. Every dungeon's last boss is his own now. Four raid bosses were on the list by mistake and keep the paintings that they had.
 - **`tools/gate_known.txt` is empty.** All 18 checks that were failing on 26 Dec pass. What was really wrong: a new character came out looking like the last one that was made, item cards were a little see-through, eight ore and wood nodes didn't fit their zone, a ring had no tool for its recipe, two crafted things shared an epic's icon, 180 ratings read as a percent, two Erythra shops sold stock from ten levels down, and pillars stood inside each other in the Tallows. The rest were checks that had gone out of date.
-- **154 more quests that open with a prestige**, 431 in all: Wide Roads, Salt Roads, By the Wayside and Up Country (`tools/wide_roads.py`, `salt_roads.py`, `wayside.py`, `upcountry.py`).
+- **181 more quests that open with a prestige**, 458 in all: Wide Roads, Salt Roads, By the Wayside, Up Country and Second Ends (`tools/wide_roads.py`, `salt_roads.py`, `wayside.py`, `upcountry.py`, `second_ends.py`).
 
 ## 27 Dec 2026 (Erythra, and the world maps painted)
 

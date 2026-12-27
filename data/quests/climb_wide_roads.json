@@ -99,11 +99,12 @@
           "rarity": "rare",
           "required_level": 60,
           "primary_stats": {
-            "intellect": 13,
-            "spirit": 13
+            "intellect": 10,
+            "spirit": 10
           },
           "secondary_stats": {
-            "healing_power": 34
+            "healing_power": 29,
+            "crit_chance_spell": 8
           },
           "stat_template": "spi_healer"
         }
@@ -250,11 +251,12 @@
           "rarity": "rare",
           "required_level": 60,
           "primary_stats": {
-            "intellect": 13,
-            "spirit": 13
+            "intellect": 11,
+            "spirit": 11
           },
           "secondary_stats": {
-            "healing_power": 25
+            "healing_power": 30,
+            "haste": 7
           },
           "stat_template": "spi_healer"
         },
@@ -1268,11 +1270,12 @@
           "required_level": 59,
           "weapon_type": "staff",
           "primary_stats": {
-            "intellect": 41,
-            "stamina": 41
+            "intellect": 27,
+            "stamina": 27
           },
           "secondary_stats": {
-            "spell_power": 53
+            "spell_power": 69,
+            "crit_chance_spell": 19
           },
           "weapon_damage_min": 59,
           "weapon_damage_max": 80,
@@ -2898,11 +2901,12 @@
           "rarity": "rare",
           "required_level": 47,
           "primary_stats": {
-            "intellect": 12,
-            "stamina": 12
+            "intellect": 8,
+            "stamina": 8
           },
           "secondary_stats": {
-            "spell_power": 15
+            "spell_power": 19,
+            "crit_chance_spell": 5
           },
           "stat_template": "int_caster"
         },
@@ -2964,11 +2968,12 @@
           "required_level": 51,
           "weapon_type": "staff",
           "primary_stats": {
-            "intellect": 36,
-            "stamina": 36
+            "intellect": 25,
+            "stamina": 25
           },
           "secondary_stats": {
-            "spell_power": 29
+            "spell_power": 62,
+            "haste": 16
           },
           "weapon_damage_min": 52,
           "weapon_damage_max": 70,
@@ -3048,11 +3053,12 @@
           "rarity": "rare",
           "required_level": 51,
           "primary_stats": {
-            "intellect": 11,
-            "spirit": 11
+            "intellect": 9,
+            "spirit": 9
           },
           "secondary_stats": {
-            "healing_power": 29
+            "healing_power": 25,
+            "haste": 6
           },
           "stat_template": "spi_healer"
         },
