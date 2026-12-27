@@ -148,6 +148,43 @@
       }
      ]
     },
+    "The Round Road": {
+     "w": 232,
+     "h": 212,
+     "levels": [
+      22,
+      25
+     ],
+     "thumb": "the_round_road.png",
+     "ways": [
+      {
+       "to": "The Eighty-Eighth",
+       "x": 120,
+       "y": 86,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Kitchen on the Pass",
+       "x": 150,
+       "y": 18,
+       "kind": "cave"
+      },
+      {
+       "to": "The Whirl",
+       "x": 212,
+       "y": 92,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Ashenvale East",
+       "x": 116,
+       "y": 206,
+       "continent": "kalimdor"
+      }
+     ]
+    },
     "Ashenvale East": {
      "w": 220,
      "h": 200,
@@ -193,7 +230,7 @@
        "to": "The Round Road",
        "x": 62,
        "y": 170,
-       "continent": "caelora"
+       "continent": "kalimdor"
       },
       {
        "to": "The Falling Star",
@@ -6137,43 +6174,6 @@
       }
      ]
     },
-    "The Round Road": {
-     "w": 232,
-     "h": 212,
-     "levels": [
-      22,
-      25
-     ],
-     "thumb": "the_round_road.png",
-     "ways": [
-      {
-       "to": "The Eighty-Eighth",
-       "x": 120,
-       "y": 86,
-       "kind": "dungeon"
-      },
-      {
-       "to": "The Kitchen on the Pass",
-       "x": 150,
-       "y": 18,
-       "kind": "cave"
-      },
-      {
-       "to": "The Whirl",
-       "x": 212,
-       "y": 92,
-       "kind": "cave"
-      }
-     ],
-     "next": [
-      {
-       "to": "Ashenvale East",
-       "x": 116,
-       "y": 206,
-       "continent": "kalimdor"
-      }
-     ]
-    },
     "The Salt Mirror": {
      "w": 236,
      "h": 204,
@@ -7932,19 +7932,19 @@
    "zone": "The Round Road",
    "x": 120,
    "y": 86,
-   "continent": "caelora"
+   "continent": "kalimdor"
   },
   "The Kitchen on the Pass": {
    "zone": "The Round Road",
    "x": 150,
    "y": 18,
-   "continent": "caelora"
+   "continent": "kalimdor"
   },
   "The Whirl": {
    "zone": "The Round Road",
    "x": 212,
    "y": 92,
-   "continent": "caelora"
+   "continent": "kalimdor"
   },
   "The Cut": {
    "zone": "The Salt Mirror",
@@ -9438,7 +9438,7 @@
    "zone": "The Round Road",
    "x": 120,
    "y": 86,
-   "continent": "caelora"
+   "continent": "kalimdor"
   },
   "The Foundations: The Deep Moorings": {
    "zone": "Where Theramore Was",

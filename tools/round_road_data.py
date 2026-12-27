@@ -33,7 +33,7 @@ ROSTER = {
     "Macaque With Your Staff": _m("beast_fast", 22, 23, "rr_macaque", "beast", "physical", ["Pokes You With It", "Shows Its Teeth", "Up a Tree"]),
     "Moss-Back Boar": _m("beast_large", 22, 23, "rr_moss_boar", "beast", "physical", ["Straight Down the Rows", "Gores", "Sheds a Fern"]),
     "Umbrella Nobody Came Back For": _m("elemental_caster", 23, 24, "rr_umbrella", "caster", "frost", ["Hops", "Shuts on You", "One Wet Eye"]),
-    "River Child": _m("humanoid_rogue", 23, 24, "rr_river_imp", "warrior", "frost", ["Pulls You Under", "Very Polite Bow", "Mustn't Spill"]),
+    "River Child": _m("humanoid_rogue", 23, 24, "rr_river_imp", "warrior", "frost", ["Pulls You Under", "Beautiful Manners", "Mustn't Spill"]),
     "Gorge Salamander": _m("beast_large", 23, 24, "rr_salamander", "beast", "nature", ["Wide Mouth", "Slime", "Looks Like a Rock"]),
     "Mountain Goblin, Very Proud": _m("humanoid_warrior", 24, 25, "rr_mountain_goblin", "warrior", "nature", ["Feather Fan", "Knocks You Down the Hill", "Tells You That You're Doing It Wrong"]),
     "Three-Legged Crow": _m("beast_fast", 23, 24, "rr_three_crow", "beast", "physical", ["Three Sets of Claws", "Knows the Way", "Out of the Sun"]),
@@ -115,7 +115,7 @@ TOWN = dict(
     map=TW, inn="rnd_innkeeper", trainers={"rnd_cook": ["cooking"], "rnd_herd": ["herbalism"], "rnd_weaver": ["leatherworking"]},
     box=("mailbox_rnd_innkeeper", (105, 168), "assets/tiles/market/props/mailbox_orc.png", "This is the mailbox. It's a round red one, as tall as you are, and somebody's knitted it a hat."),
     vendors={
-        "rnd_innkeeper": ("Innkeeper Haruko Miyata", "human", "female", 15, "down", 23, False, ["meal_kodo_ribs", "drink_birch_wine", "hunters_brace_platter", "cook_flour", "cook_honey", "cook_water", "salt"],
+        "rnd_innkeeper": ("Innkeeper Haruko Miyata", "human", "female", 15, "down", 23, False, ["meal_river_fish", "drink_spring_flask", "spiced_wine", "cook_flour", "cook_honey", "cook_water", "salt"],
                           "Shoes off, and put your staff in the rack, and give its foot a wash before you do your own. It's walked further than you have. Your bath's hot, supper's at six, and I can bind your hearth here. You'll be setting off again in the morning. Everybody always is."),
         "rnd_shop": ("Genta Oku, Hats and Sandals", "human", "male", 27, "left", 23, False, ["healing_potion_major", "mana_potion_major", "parchment", "vial_empty", "broadhead_arrows", "quarrel_bolts", "beast_lure"],
                      "You'll need a white coat, a hat, a bell and a book. I sell them in a bundle. There's a man here who's bought eleven pairs of sandals off me, and he asked for a discount, and I said, 'It's a circle, sir, I'll be seeing you.'"),

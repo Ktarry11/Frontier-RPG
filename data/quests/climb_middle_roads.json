@@ -167,6 +167,37 @@
    "reward_gold": 23040
   },
   {
+   "quest_id": "mr_red_gate",
+   "title": "The Gate That's Only a Gate",
+   "giver_npc_id": "splintertree_watch_sentry",
+   "zone": "splintertree_post",
+   "level_min": 21,
+   "level_max": 25,
+   "prestige": 1,
+   "description": "You been round de whole t'ing once an' you come back to de start. I can see it on you, mon. So I got a question.\n\nDere's a red gate standin' in de trees, down in de south-west. It ain't got a fence. I walk t'rough it, I'm still in Ashenvale. Urzok walk t'rough it, he's still in Ashenvale. An' den I see an old human woman in white, wit' a stick an' a little bell, an' she come *out* of it, an' she look at me, an' she say good mornin'. I t'ink it only open for somebody who already been round. Go an' see, would you? If I'm right den I want to know what's in dere. If I'm wrong den I ain't goin' to tell nobody dat I asked.",
+   "objectives": [
+    {
+     "type": "steps",
+     "zone": "ashenvale_east",
+     "label": "Look at the red gate in Ashenvale",
+     "spots": [
+      {
+       "x": 62,
+       "y": 176,
+       "r": 3,
+       "text": "It's an old red gate, and it's got moss on it. You look through it. There aren't any ash trees on the other side. There's a road, and it's going off to the left."
+      }
+     ]
+    }
+   ],
+   "accept_text": "If you ain't back by mornin', I'm goin' to say dat you went fishin'.",
+   "turn_in_text": "So you came in by the gate, and that means you've been round before, or it wouldn't have let you. I'm the first stamp. Did a troll send you? He's got lovely manners. He's been standing out there in the trees for a week, and he bows to it whenever he goes by.\n\nYou can tell him that it's a road, and that it goes in a circle, and that lunch is free.",
+   "next_quest_id": null,
+   "turn_in_npc_id": "rnd_stamps",
+   "reward_exp": 3270,
+   "reward_gold": 13440
+  },
+  {
    "quest_id": "mr_the_wheel_stopped",
    "title": "The Day It Stopped",
    "giver_npc_id": "tarren_mill_miller",

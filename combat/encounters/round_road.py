@@ -7,7 +7,7 @@ Several mechanics on normal; heroic keeps them, harder, and adds one.
   Everything They Carried  Gives You Something to Hold, stacks on the back row (dispel the curse); Sits Down on You, a warned blow on the tank (brace); below 45% it comes undone (kill what falls out). Heroic: heavier every time
   The Bell Nobody's Rung   Swings, everybody braces; Hum, a cast (interrupt it); Hands Underneath, holds somebody (break them free). Heroic: Nobody Heard, a healing absorb
   Everybody's Staff        Eighty-Eight Knocks, a row (brace); One Step Closer, a cast (interrupt it); below 60% it calls walkers (kill them); below 30% it won't let you leave. Heroic: Your Name's on One of Them, a doom (dispel the curse)
-  The Landlady (heroic)    Another Cup, a doom (dispel the poison); All the Way Round You, holds somebody; There's No Hurry, slows the healer; below 50% she's stopped being polite
+  The Landlady (heroic)    Another Cup, a doom (dispel the poison); All the Way Round You, holds somebody; There's No Hurry, slows the healer; below 50% she's stopped smiling
   The Carp                 Up the Falls, a warned blow on the tank; Round and Round, everybody braces. Heroic: Halfway to a Dragon, faster until the end
   The Old Woman            Sharpens It, a cast (interrupt it); Off the Bone, a bleed that stacks on the tank. Heroic: Stay for Supper, holds somebody
 """
@@ -71,7 +71,7 @@ class TheLandlady(Patterned):
     MECHS = [M("doom", "Another Cup", every=(7, 6), first=3, turns=(3, 3), power=(0.6, 1.0), spill=(0.3, 0.5), dispel="poison", school="nature"),
              M("remove", "All the Way Round You", every=(8, 6), first=5, turns=(3, 3), free=(0.06, 0.09), dot=(0.16, 0.4), school="physical"),
              M("slow", "There's No Hurry", at="healer", every=(7, 5), first=2, power=(35, 50), turns=(3, 4), dispel="magic", school="shadow"),
-             M("ramp", "She's Stopped Being Polite", phase=2, per=(4, 5), cap=(5, 5))]
+             M("ramp", "She's Stopped Smiling", phase=2, per=(4, 5), cap=(5, 5))]
 
 
 @boss("The Carp That Got Up the Falls")

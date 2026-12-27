@@ -64,6 +64,7 @@ def main():
         pass
     hero = Character("Hero", "Mage", 60)
     hero.party_role = "dps"
+    hero.prestige_level = 25                             # some of the doors want somebody who's been round before
     party = Party(hero)
     with contextlib.redirect_stdout(io.StringIO()):
         zm = ZoneManager()

@@ -195,7 +195,7 @@ def write():
             q["unique_item_defs"] = gifts[pool]
             q["gear_reward_gear_level"], q["gear_reward_rarity"] = gifts[pool][0]["item_level"], "rare"
         for o in q["objectives"]:
-            if o["type"] == "steps":
+            if o["type"] == "steps" and isinstance(o["spots"], str):      # a list is spots already placed by hand
                 zone, spots, wrong = D.SPOTS[o["spots"]]
                 got = []
                 for who, text in spots:
