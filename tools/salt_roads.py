@@ -136,7 +136,7 @@ QUESTS = [
       [kill("Nearly a Pony", 6, "sunken_queen"), kill("Wish That It'd Stop Raining", 5, "sunken_queen")],
       "If I'm not back by supper, it's because I've stopped to look at something.",
       "There's a *market*. There's a man up there who sells nothing but buttons. I bought a bun. I leaned over the edge of the well, and I looked down, and it went all dark at the bottom, and I thought, that's me doing that.\n\nI came back. It's my job, isn't it? I've a view of the whole thing now, though.", None, POOL="rung"),
-    q("ishaan_four", "Four Hundred and Six", "wbw_mayor", "nadir", 39, 1,
+    q("ishaan_four", "The Empty Ring on the Chart", "wbw_mayor", "nadir", 39, 1,
       "You'll remember that there's one short. It's four hundred and five fires in the west, and there ought to be one more. I said that nobody's ever lit it, because it's the khan's own. I've had it on the wall here, a little empty ring in pencil.\n\n"
       "There was a boy who came up to me with his hat off. He's one of the ones who got let go. He was a soldier, over there. He said, 'I know where it goes, sir. I carried the wood for it.' He'd like to put it back. He can't do it by himself, because he'd need a light from all the rest of them, that's how it's done, you take a bit from everybody's. There's some that would sooner have it dark. They go round with wet sacks.",
       [fetch("small_fire", 9), kill("Kolkar, Let Go", 4, "nadir")],
@@ -196,7 +196,7 @@ QUESTS = [
       [kill("Moth at the Candle", 6, "giants_hall"), boss("The Cuckoo Who's Never Been Let Out", "giants_hall")],
       "Be nice about it, with the cuckoo. She's had a very long wait.",
       "I let her have a turn. I opened the door and I said, 'Go on, then, my lad,' and she came out and she did it, just the one 'cuckoo'. She'd got ever such a small voice.\n\nThen she looked at the two of them dancing, and she shuffled up, and she made room. They all come out together now.", None, POOL="fortyone"),
-    q("ryosen_nearly", "Nearly There", "rnd_gate", "wendway", 25, 1,
+    q("ryosen_nearly", "All of Them Left Ones", "rnd_gate", "wendway", 25, 1,
       "I say, 'Nearly there.' They say, 'Nearly there!' and off they go down the road to the last one, and that's the end of them. I never get to hear how it was. I've sent off eight thousand people since the road was mended, and I've never seen a single one of them arrive.\n\n"
       "So I've asked the ones who come back past to tell me. Do you know what they say? They all tell me about something that happened at number twelve, or in a ditch. They've forgotten the last one altogether! There was a man who lost a sandal, and somebody gave him one of theirs, and they both went on hopping. I'd like to find those sandals. I want them for the altar. The monkeys have got a good many of them, and the rest go about by themselves.",
       [fetch("wet_sandal", 7), kill("Raccoon Dog in a Hat", 5, "wendway")],

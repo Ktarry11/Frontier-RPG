@@ -199,7 +199,7 @@
     },
     {
       "quest_id": "wr_cannot_unstitch",
-      "title": "The Seam",
+      "title": "Same as Usual",
       "giver_npc_id": "wpl_bulwark_surgeon",
       "zone": "bulwark",
       "level_min": 57,
@@ -904,35 +904,38 @@
     },
     {
       "quest_id": "wr_hanna_seeds",
-      "title": "Hanna's Potatoes",
+      "title": "Baba Hanna's Beans",
       "giver_npc_id": "dw_hanna",
       "zone": "deadwind_west",
       "level_min": 57,
       "level_max": 60,
       "prestige": 1,
-      "description": "I've put in potatoes. Everybody at the fence is shouting at me. The Corporal comes with his box that clicks, and he holds it over my potatoes and he makes a face, and I tell him that I grew potatoes for thirty years in a place where that box would've screamed at you, and I'm eighty-eight, and here I am.\n\nHe says that I can't eat them. I know that I can't eat them. I'm not a fool. I didn't put them in to eat. When you've got a garden, you get up in the morning and there's something that wants you. But the boars have found them, and those boars aren't right, and the wolves come after the boars. I won't have them in my rows.",
+      "description": "I had my potatoes. I had them all winter, boiled, with a bit of salt, and I'm not dead, and the Corporal has stopped holding his box over my supper. So now I'm putting in beans.\n\nI don't need beans. I'll tell you something, I don't even like them. But my sister did the beans and I did the potatoes, for thirty years, and we never mixed up the rows. I've got her seeds. They were in the lining of my coat. I've had them since the day that I buried her, and I've been waiting for a good enough place, and I'm eighty-eight, and this is the place that I've got. The wolves are lying in it. They've got lumps on them, poor things, and they won't be told.",
       "objectives": [
         {
           "type": "kill",
-          "target": "Pustule Boar",
+          "target": "Tumour Wolf",
           "count": 6,
           "zone": "deadwind_west"
         },
         {
           "type": "kill",
-          "target": "Tumour Wolf",
+          "target": "Fused Bat",
           "count": 5,
           "zone": "deadwind_west"
         }
       ],
       "accept_text": "Take Kashtan with you, he likes to feel useful. Don't let him eat anything.",
-      "turn_in_text": "They've flowered, did you see? They've got a little white flower on them, with a yellow middle, nobody ever looks. I made the Corporal come and look.\n\nHe took his cap off. He told me that his grandmother had a garden as well. We're going to put in some beans.",
+      "turn_in_text": "They've come up, all of them but two. She always said that you put in two for the crow.\n\nThe Corporal came to look. He took his cap off. He told me that his grandmother had a garden as well, and then he went and he got a stick, and he put it in for them to climb.",
       "next_quest_id": null,
+      "requires_quests": [
+        "dw_hannas_potatoes"
+      ],
       "reward_exp": 13005,
       "reward_gold": 54720,
       "unique_item_defs": [
         {
-          "name": "White Flower With a Yellow Middle",
+          "name": "Two for the Crow",
           "slot": "neck",
           "item_level": 64,
           "rarity": "rare",

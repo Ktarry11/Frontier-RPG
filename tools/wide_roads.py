@@ -64,7 +64,7 @@ QUESTS = [
       [fetch("seed_wheat", 8), kill("Felstone Cauldron Lord", 3, "western_plaguelands_south")],
       "If anybody asks you, then it's a weapon.",
       "There's a row of it! It's this high. I go out in the night and I look at it with a lamp.\n\nThe Executor found it. She stood there for some time, and I'd got a speech all ready. She told me that I'd planted it too close together. Her people were farmers.", None, POOL="seedbed"),
-    q("cannot_unstitch", "The Seam", "wpl_bulwark_surgeon", "bulwark", 57, 3,
+    q("cannot_unstitch", "Same as Usual", "wpl_bulwark_surgeon", "bulwark", 57, 3,
       "I've had the same arm on my table four times. It's Private Coyle's. It comes off at the elbow, I put it back, he thanks me, and he goes out there and he gets it pulled off again. Last week he brought it in under the other one, and he said, 'Same as usual, sir.'\n\n"
       "I didn't care for that. I'm a good surgeon. I don't want there to be a usual. It's the big ones in the fields that do it, they take hold and they don't let go, and there's a thing at the Writhing Haunt that they call the Mother that sends out more of them. Would you see to that? In the meantime I'm going to do the job properly, with the good thread, and it'll take me all night, and he can sit still for once in his death.",
       [kill("Haunt Banshee", 6, "western_plaguelands_south"), boss("Mother of the Haunt", "western_plaguelands_south")],
@@ -120,12 +120,12 @@ QUESTS = [
       "Bring the sugar tongs, if you see them. I've always wanted to know what it felt like.",
       "She looked lovely. He'd got his boots on the wrong feet, he was that frightened.\n\nI stood up, and I'd got my bit of paper, and I looked at the pair of them, and I put it away. I said, 'Well, here we all are.' It went down very well. There were people who cried.", None, POOL="wedding"),
     # ------------------------------------------------------------------------------------------------ the pass
-    q("hanna_seeds", "Hanna's Potatoes", "dw_hanna", "deadwind_west", 57, 1,
-      "I've put in potatoes. Everybody at the fence is shouting at me. The Corporal comes with his box that clicks, and he holds it over my potatoes and he makes a face, and I tell him that I grew potatoes for thirty years in a place where that box would've screamed at you, and I'm eighty-eight, and here I am.\n\n"
-      "He says that I can't eat them. I know that I can't eat them. I'm not a fool. I didn't put them in to eat. When you've got a garden, you get up in the morning and there's something that wants you. But the boars have found them, and those boars aren't right, and the wolves come after the boars. I won't have them in my rows.",
-      [kill("Pustule Boar", 6, "deadwind_west"), kill("Tumour Wolf", 5, "deadwind_west")],
+    q("hanna_seeds", "Baba Hanna's Beans", "dw_hanna", "deadwind_west", 57, 1,
+      "I had my potatoes. I had them all winter, boiled, with a bit of salt, and I'm not dead, and the Corporal has stopped holding his box over my supper. So now I'm putting in beans.\n\n"
+      "I don't need beans. I'll tell you something, I don't even like them. But my sister did the beans and I did the potatoes, for thirty years, and we never mixed up the rows. I've got her seeds. They were in the lining of my coat. I've had them since the day that I buried her, and I've been waiting for a good enough place, and I'm eighty-eight, and this is the place that I've got. The wolves are lying in it. They've got lumps on them, poor things, and they won't be told.",
+      [kill("Tumour Wolf", 6, "deadwind_west"), kill("Fused Bat", 5, "deadwind_west")],
       "Take Kashtan with you, he likes to feel useful. Don't let him eat anything.",
-      "They've flowered, did you see? They've got a little white flower on them, with a yellow middle, nobody ever looks. I made the Corporal come and look.\n\nHe took his cap off. He told me that his grandmother had a garden as well. We're going to put in some beans.", None, POOL="potato"),
+      "They've come up, all of them but two. She always said that you put in two for the crow.\n\nThe Corporal came to look. He took his cap off. He told me that his grandmother had a garden as well, and then he went and he got a stick, and he put it in for them to climb.", None, POOL="potato", requires_quests=["dw_hannas_potatoes"]),
     q("grull_song", "What Comes After the Second Verse", "dw_grull", "deadwind_west", 57, 2,
       "The little one in me's remembered some of it. It came to him while we were washing. He sang it straight out, two whole verses, and I'd got soap in both of my eyes, and I stood there and I cried like a calf. The big one didn't say a word. He only wanted to know what comes next.\n\n"
       "We don't know. The clan kept its songs on cords, you tie a knot for every word. After the singing stopped, they used them to hold up their trousers. I've seen them, they're all still wearing it, and not a one of them can read it. I want to put it back together. It's got a third verse, I'm *sure* that it has.",
@@ -328,7 +328,7 @@ POOLS = {
     "gangway": _three(9, ("Linnea's Clean Rope", "waist", T, _a("leather"), A), ("Hat With No Bats On It", "head", V, _a("cloth"), I), ("Ropes to the Right", "hands", C, _a("mail"), S)),
     "island": _three(19, ("Sunday Boots", "feet", P, _a("cloth"), H), ("Knife Left at Home", "main_hand", T, _w("dagger"), A), ("Slat From the North Bench", "two_hand", C, _w("mace_2h"), S)),
     "wedding": _three(21, ("Baron's Sugar Tongs", "main_hand", V, _w("wand"), I), ("Here We All Are", "ring", P, None, H), ("Boots on the Wrong Feet", "feet", C, _a("mail"), S)),
-    "potato": _three(57, ("White Flower With a Yellow Middle", "neck", P, None, H), ("Hanna's Spade", "two_hand", C, _w("axe_2h"), S), ("Kashtan's Old Collar", "waist", T, _a("leather"), A)),
+    "potato": _three(57, ("Two for the Crow", "neck", P, None, H), ("Hanna's Spade", "two_hand", C, _w("axe_2h"), S), ("Kashtan's Old Collar", "waist", T, _a("leather"), A)),
     "goatsong": _three(57, ("Fourth Verse", "off_hand", V, None, I), ("Belt You Can Sing", "waist", C, _a("plate"), S), ("What the Goat Ate", "head", T, _a("leather"), A)),
     "button": _three(58, ("Thirteenth Button", "ring", T, None, A), ("Vessa's Other Coat", "chest", V, _a("cloth"), I), ("Cuff With Nothing Missing", "wrist", C, _a("mail"), S)),
     "thursday": _three(58, ("The First Thursday", "neck", V, None, I), ("Groom's Curry Comb", "main_hand", C, _w("mace_1h"), S), ("Second Breakfast", "waist", P, _a("cloth"), H)),
