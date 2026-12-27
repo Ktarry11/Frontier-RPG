@@ -28,6 +28,7 @@ WIN, WIN_LAST, HITS_CAP = 0.72, 0.55, 1.25
 ABOUT = {WINGS: "How hard each boss of the mythic wings hits: read by combat/encounters/mythic_wings.py.", OLD: "What each ordinary boss's damage is multiplied by on a mythic run: read by world/mythic.factor."}
 SE.M.GEAR.setdefault("h69", ("rare", 9))
 SE.CONFIGS["h69_full"] = ("h69", True, True)
+PLUS = "--plus" in sys.argv       # a dungeon whose mythic is a +1 is fitted as a plain one, like all the others; --plus reports it as it is, in item level 73
 AFFIXES = [()]
 
 
@@ -57,11 +58,13 @@ def as_mythic():
     SE.spawn = spawn
     MY.active = lambda zone_name=None: True
     MY.running = lambda: list(AFFIXES[0])
+    if not PLUS:
+        MY.key_level = lambda zone_name: 0
 
 
 def main():
     ap = argparse.ArgumentParser()
-    for k in ("--wings", "--old", "--trash", "--report", "--new"):          # --new: only the ones with no row yet
+    for k in ("--wings", "--old", "--trash", "--report", "--new", "--plus"):          # --new: only the ones with no row yet
         ap.add_argument(k, action="store_true")
     ap.add_argument("--part", default="0/1")
     ap.add_argument("--only")
@@ -87,7 +90,7 @@ def main():
         for r in range(start, start + a.fights):
             SE.PARTY = [("tank", tanks[r % len(tanks)])] + party[1:]
             AFFIXES[0] = MY.affixes_of(r)
-            res.append(SE.one(cm, gen, boss, 60, True, "h69_full", pack=pack, rep=r, zone=zone))
+            res.append(SE.one(cm, gen, boss, 60, True, "h73_full" if PLUS else "h69_full", pack=pack, rep=r, zone=zone))
         SE.PARTY = party
         return sum(1 for x in res if x[0]) / len(res), sum(x[1] for x in res) / len(res), sum(x[2] for x in res) / len(res) / 5
 

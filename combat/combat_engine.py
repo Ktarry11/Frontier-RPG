@@ -1888,7 +1888,8 @@ class CombatEngine:
                 from world.heroic import item_level_for as _hilvl
                 _HEROIC_ILVL = _hilvl(self.zone)
                 if getattr(self, "mythic", False):
-                    from world.mythic import ITEM_LEVEL as _HEROIC_ILVL
+                    from world.mythic import item_level_for as _milvl
+                    _HEROIC_ILVL = _milvl(self.zone)
                 drops = get_fixed_boss_loot_all(enemy.name, heroic_ilvl=_HEROIC_ILVL if self.heroic else None)
                 if not drops and not shares_hoard(enemy.name):
                     drops = [self.loot_generator.generate_boss_loot(
@@ -1901,7 +1902,8 @@ class CombatEngine:
                 from world.heroic import trash_item_level_for as _htlvl
                 _HT = _htlvl(self.zone)
                 if getattr(self, "mythic", False):
-                    from world.mythic import TRASH_ITEM_LEVEL as _HT
+                    from world.mythic import trash_item_level_for as _mtlvl
+                    _HT = _mtlvl(self.zone)
                 drops = [self.loot_generator.generate_loot_for_creature(
                     creature_level=_HT, char_class=self.player.char_class, player_level=_HT)]
             else:

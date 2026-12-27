@@ -150,7 +150,8 @@ def main():
         eng._resolve_victory()
         gear = [i for i in eng.loot_gained if getattr(i, "is_gear", False) and not getattr(i, "recipe_id", None)]
         check(gear and all(i.item_level >= 69 and i.rarity == "epic" and i.heroic == "mythic" for i in gear), f"{boss} dropped {[(i.name, i.item_level, i.rarity, i.heroic) for i in gear]}")
-        check(any(i.item_level == M.ITEM_LEVEL for i in gear), f"{boss} dropped nothing at {M.ITEM_LEVEL}")
+        pays = M.item_level_for(zone)
+        check(any(i.item_level == pays for i in gear), f"{boss} dropped nothing at {pays}")
         check(hero.get_material_quantity(M.CROWN) == M.CROWNS_PER_BOSS, f"{boss} dropped {hero.get_material_quantity(M.CROWN)} Crowns")
         check(atlas.record().has_killed(boss, "mythic") and atlas.record().has_killed(boss, "heroic"), f"{boss}'s kill wasn't written down as both")
         from entities.item import Item
@@ -170,7 +171,7 @@ def main():
     seen = {}
     for s in ids:
         it = make_item(s)
-        if check(it is not None and it.item_level == M.ITEM_LEVEL and it.rarity == "epic", f"{s} makes {it and (it.name, it.item_level, it.rarity)}"):
+        if check(it is not None and it.item_level == M.item_level_for(atlas.run_of_boss(s[len("mythicdrop:"):].partition("|")[0])) and it.rarity == "epic", f"{s} makes {it and (it.name, it.item_level, it.rarity)}"):
             seen[it.name] = it
     from world.market import catalog as C
     check(M.CROWN not in {getattr(g, "id", g) for g in getattr(C, "goods", lambda: [])()}, "Frontier Crowns can be sold at the auction house")
@@ -179,7 +180,7 @@ def main():
         for b in dict.fromkeys(BAD):
             print("  -", b)
         return 1
-    print(f"PASS  Mythic 1: {len(M.WINGS)} dungeons, their wings, {len(seen)} pieces on the shelf at {M.ITEM_LEVEL}")
+    print(f"PASS  Mythic 1: {len(M.WINGS)} dungeons, their wings, {len(seen)} pieces on the shelf at {M.ITEM_LEVEL}, or {M.PLUS_ITEM_LEVEL[1]} from a +1")
     return 0
 
 

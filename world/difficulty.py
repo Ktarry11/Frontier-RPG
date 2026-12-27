@@ -282,6 +282,13 @@ def factor(monster, what):
         hk = (table().get("heroic_hidden") or {}).get(kind_of(monster))
         if hk:
             f *= float(hk.get(what, 1.0))
+        # A DUNGEON BEHIND A PRESTIGE (Kyle, 26 Dec 2026: "tuned to a higher level than the farshore"): its heroic. Its mythic is a +1
+        # instead (world/mythic.key_level), so that a +1 is the same thing in every dungeon
+        from world.heroic import prestige_of
+        times = prestige_of(getattr(monster, "spawn_zone", None))
+        if times and getattr(monster, "_mythic", None) is None:
+            row = (table().get("prestige") or {}).get(str(times)) or {}
+            f *= float((row.get("boss" if getattr(monster, "is_boss", False) else "trash") or {}).get(what, 1.0))
         # MYTHIC (world/mythic.py): stronger again, and stronger still under Tyrannical or Fortified
         if getattr(monster, "_mythic", None) is not None:
             from world.mythic import factor as _mythic

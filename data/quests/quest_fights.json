@@ -9900,6 +9900,74 @@
         "health": 1.0,
         "damage": 1.5
       }
+    },
+    "rnd_other_half": {
+      "zone": "The Round Road",
+      "at": [
+        50,
+        62
+      ],
+      "radius": 5,
+      "level": 24,
+      "waves": [
+        [
+          "River Child",
+          "River Child"
+        ],
+        [
+          "Gorge Salamander",
+          "River Child",
+          "River Child"
+        ],
+        [
+          "River Child",
+          "River Child",
+          "Gorge Salamander",
+          "River Child"
+        ]
+      ],
+      "where": "the near end of the vine bridge",
+      "intro": "The old bridge is down. It's lying in the river like a dropped ribbon, and there's one new vine across, and there are nineteen people on it, tying knots with their feet over nothing. \"Don't let anything pull it,\" says Yoshio. Down in the green water a lot of small round heads have come up to look.",
+      "between": [
+        "\"That's the second line!\" They're singing, out there. It's how they keep the knots in time, and there's a troll's voice in it, a bit behind, getting the words wrong.",
+        "One of the river children has stopped at the edge of the bank. He's holding on to a loose end. He looks at it, and he looks at you, and he hands it up to somebody, very carefully, so as not to spill. The others haven't noticed."
+      ],
+      "won": "Yoshio walks out to the middle. He jumps, once, with both feet. The whole thing swings out over the gorge and comes back, and nineteen people breathe out.\n\n\"There,\" he says. \"It's twelve hundred years old.\"",
+      "objective": "rnd_other_half"
+    },
+    "rnd_all_of_them": {
+      "zone": "The Round Road",
+      "at": [
+        168,
+        150
+      ],
+      "radius": 6,
+      "level": 25,
+      "waves": [
+        [
+          "Walker With No Face",
+          "Walker With No Face"
+        ],
+        [
+          "Lantern That Got Up",
+          "Walker With No Face",
+          "Lantern That Got Up"
+        ],
+        [
+          "Walker With No Face",
+          "Lantern That Got Up",
+          "Walker With No Face",
+          "Walker With No Face"
+        ]
+      ],
+      "where": "the bottom of the Steps",
+      "intro": "They've all come up from the garden. There are eleven hundred of them, in white, and you can hear the little bells. The Abbot's at the front in his good sandals. He's looking at the place where you said that the steps were, and he can't see a thing, and he's lifted his foot up anyway.",
+      "between": [
+        "\"I'm standing on something,\" says the Abbot. He sounds about six years old. \"I'm standing on something, and it isn't there.\" Behind him somebody's started to cry, and they've started to push.",
+        "Mori's got the flag up. \"Two at a time, please, ladies and gentlemen! Mind the gentleman's staff!\" Not one of them can see it, and they're all going up."
+      ],
+      "won": "It takes the whole of the afternoon. They go past you in twos, up into the cloud, and every one of them bobs their head to you as they go by. You can hear the bells for a long time after you can't see them.\n\nLinnea's the last one. She stops with one foot on the bottom step. \"I haven't decided yet,\" she says, and she goes up.",
+      "objective": "rnd_all_of_them"
     }
   }
 }

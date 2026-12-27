@@ -60,6 +60,8 @@ import sim_viability as V     # noqa: E402
 M.GEAR.setdefault("fresh", ("rare", 0))
 M.GEAR.setdefault("green", ("uncommon", 0))
 M.GEAR.setdefault("h66", ("rare", 6))
+M.GEAR.setdefault("h71", ("epic", 11))     # what somebody has on for a prestige 1 heroic, and h73 for a Mythic +1 or a prestige 5 heroic
+M.GEAR.setdefault("h73", ("epic", 13))
 M.GEAR.setdefault("t1", ("epic", 15))      # T1 is item level 75 since 7 Dec 2026
 
 CONFIGS = {
@@ -70,6 +72,8 @@ CONFIGS = {
     "fresh_full": ("fresh", True, True),
     "h66": ("h66", True, False),
     "h66_full": ("h66", True, True),
+    "h71_full": ("h71", True, True),
+    "h73_full": ("h73", True, True),
     "t1": ("t1", True, True, True),
     "fresh_prepared": ("fresh", True, True, True),
     "h66_prepared": ("h66", True, True, True),
