@@ -71,7 +71,7 @@ TABLES = {LAND: {"open_zone": {"Queue Jumper": 4, "Loose Page of the Guest List"
     "The King's Door": {"Funeral Tout": 5, "Loose Page of the Guest List": 3}, "The Last Stables": {"Hearse Horse": 4, "Night Groom": 4, "Old Never-Been-Ridden": 0},
     "The Crow Court": {"Court Crow": 5, "Mourning-Moth": 4, "Archduke of Crows": 0}}}}
 NODES = {"quiet_kingdom": {"slots": 20, "active_percent": 0.45, "table": {"ore_tin": 4, "ore_copper": 2, "ore_weakstone": 1, "ore_rough_iron": 2, "herb_mageroyal": 3, "herb_bruiseweed": 3, "herb_earthroot": 2, "wood_ashwood": 2},
-                           "fishing": {"slots": 4, "active_percent": 0.7, "table": {"fish_loch_frenzy": 3, "fish_sagefish": 3, "fish_bristle_whisker_catfish": 2}}}}
+                           "fishing": {"slots": 4, "active_percent": 0.7, "table": {"fish_loch_frenzy": 3, "fish_longjaw_mud_snapper": 3, "fish_bristle_whisker_catfish": 2}}}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 
 
