@@ -1283,6 +1283,8 @@ class Neyani(BluffBoss):
             self.hit_all(self.BLOOM, "nature")
         if self.every(2, 1):
             t = tank_of(self.engine) or self.pick()
+            if t is None:                                # the bloom took the last of them
+                return True
             e = self.effect(t, "fb_thorns")
             n = (getattr(e, "_layers", 0) if e else 0) + 1
             if n >= self.CAP:

@@ -338,6 +338,8 @@ class Encounter:
 
     def effect_on(self, target, eid, name, duration, stat_mods=None, kind="debuff", potency=0, school="physical",
                   dispel=None, is_stun=False, absorb=0):
+        if target is None:                               # everybody went down to something else this turn
+            return None
         self._atlas(name)
         etype = {"debuff": EffectType.DEBUFF, "buff": EffectType.BUFF, "dot": EffectType.DOT}[kind]
         old = self.effect(target, eid)
