@@ -656,6 +656,11 @@ ERYTHRA = {
     "particles": {"sprites": ["p_snow_red", "p_snow_red", "p_snow_rose"], "count": 46, "size": 0.44, "fall": 62, "wind": 5, "sway": 9, "spin": 12, "beat": 3.4, "hold": (170, 9)},
     "glows": {"strength": 0.9},
 }
+#: Arrebol: the evening coming down, as fine as flour (27 Dec 2026)
+ARREBOL = {
+    "weather": [{"layer": "atm_golden_motes", "strength": 0.24, "floor": 0.12, "tile": 15, "speed": (-1, 2)}],
+    "glows": {"strength": 0.9},
+}
 #: Nadir: night, and the light comes from underneath (27 Dec 2026)
 UNDER = {
     "weather": [{"layer": "atm_golden_motes", "strength": 0.12, "floor": 0.06, "tile": 16, "speed": (0, -3)}],

@@ -788,10 +788,12 @@
           "required_level": 23,
           "weapon_type": "dagger",
           "primary_stats": {
-            "strength": 9,
-            "agility": 9
+            "strength": 5,
+            "agility": 5
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 15
+          },
           "weapon_damage_min": 50,
           "weapon_damage_max": 68,
           "attack_speed": 1.7,

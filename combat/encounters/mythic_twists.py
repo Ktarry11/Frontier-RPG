@@ -487,6 +487,13 @@ TWISTS = {
     "The Anchor Nobody Weighed": _soak("Hits the Bottom", first=6),
     "The Last Wet Fathom": _slow("Up to Your Chin", dispel="magic", school="frost", first=4),
     "The Light at the Bottom": _doom("You Looked at It", first=4),
+    # ---------------------------------------------------------------- the Long Evening
+    "Gangmaster Ulick Sorrell": _slow("Up to the Shins in Spoil", dispel="magic", school="nature", first=5),
+    "The Afternoon, Let Out": _hold("Nodded Off in the Heat", school="fire", first=5),
+    "The Riddling Engine": _soak("Clears Its Trays", first=6),
+    "Lady Honoria Ashlar": _steal("Adds You to the Collection", first=5),
+    "The Night Underneath": _doom("Can't Find the Way Up", first=4),
+    "The Very First Evening": _spread("Gone All Pink", dispel="magic", school="fire", first=5),
     # ---------------------------------------------------------------- the Warmworks
     "Foreman Nix Brisk, Paid by the Ton": _vuln("Stood You in the Wrong Place", first=5),
     "The Big Shovel": _slow("Up to Your Knees in It", dispel="magic", school="fire", first=5),

@@ -148,11 +148,10 @@
       "rarity": "rare",
       "required_level": 23,
       "primary_stats": {
-        "stamina": 10
+        "stamina": 11
       },
       "secondary_stats": {
-        "defense_rating": 6,
-        "dodge_rating": 5
+        "dodge_rating": 6
       },
       "armor_type": "plate",
       "armor_value": 173,
@@ -596,11 +595,10 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "intellect": 3
+        "intellect": 5
       },
       "secondary_stats": {
-        "spell_power": 9,
-        "crit_chance_spell": 5
+        "spell_power": 12
       },
       "stat_template": "int_caster",
       "item_id": "bkw_cold_clear_ring"
@@ -636,7 +634,10 @@
       "armor_value": 275,
       "block_value": 32,
       "stat_template": "str_physical",
-      "item_id": "bkw_drip_worn_shield"
+      "item_id": "bkw_drip_worn_shield",
+      "secondary_stats": {
+        "parry_rating": 5
+      }
     },
     {
       "name": "Spring-Tempered Blade",

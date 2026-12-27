@@ -163,6 +163,11 @@ ZONES = {
         open={"Nadir": "handbuilt_home_under"}, deeps="handbuilt_home_under_deeps", dungeon=("The Well of Embers",),
         doors=[("Central Barrens", (176, 132), (176, 136), "cave_entrances/ent_un_well", (6, 6), "Nadir", (120, 17))],
         biome="crystal", backgrounds={"Nadir": "un_plain", "The Khan's Dark": "un_dark", "The Five Windows": "un_window", "The Great Window": "un_window", "The Broken Window": "un_window", "The Well of Embers": "un_embers", "The Deepest Well": "un_well", "The Kodo Road": "un_well"}, effects="UNDER"),
+    # hills made out of evenings, one thin stripe of color for each (docs/arrebol_brief.md; off the Crownlands, 22-24, and open to anybody)
+    "Arrebol": dict(
+        open={"Arrebol": "handbuilt_home_arrebol"}, deeps="handbuilt_home_arrebol_deeps", dungeon=("The Long Evening",),
+        doors=[("The Crownlands", (184, 94), (184, 98), "cave_entrances/ent_ar_way", (8, 8), "Arrebol", (104, 166))],
+        biome="savanna", backgrounds={"Arrebol": "ar_hills", "The Blue Week": "ar_week", "The Early Dark": "ar_dark", "Cutter's Row": "ar_quarry", "The Long Evening": "ar_quarry", "The Black Seam": "ar_seam", "The Wedding Cut": "ar_cut", "The Dark Shift": "ar_shift"}, effects="ARREBOL"),
     # a valley under forty years of warm red snow (docs/erythra_brief.md; prestige 5, world/zone_gates.py)
     "Erythra": dict(
         open={"Erythra": "handbuilt_home_erythra"}, deeps="handbuilt_home_erythra_deeps", dungeon=("The Warmworks",),

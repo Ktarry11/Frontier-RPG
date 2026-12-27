@@ -166,10 +166,12 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "agility": 7,
-        "stamina": 7
+        "agility": 3,
+        "stamina": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 12
+      },
       "armor_type": "cloth",
       "armor_value": 27,
       "stat_template": "agi_physical",
@@ -221,11 +223,12 @@
       "required_level": 24,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "strength": 8,
-        "stamina": 10
+        "strength": 7,
+        "stamina": 8
       },
       "secondary_stats": {
-        "defense_rating": 5
+        "defense_rating": 8,
+        "parry_rating": 5
       },
       "weapon_damage_min": 52,
       "weapon_damage_max": 70,

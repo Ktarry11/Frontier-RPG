@@ -1013,6 +1013,511 @@
    ],
    "how": "prop"
   },
+  "shawl_for_sitting_out_in": {
+   "name": "Shawl for Sitting Out In",
+   "slot": "back",
+   "item_level": 25,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 3,
+    "intellect": 3
+   },
+   "secondary_stats": {
+    "healing_power": 15
+   },
+   "armor_value": 25,
+   "required_level": 22,
+   "sell_price": 2000,
+   "flavor_text": "It's pink all down the left side, from the shoulder to the hem. She always had the same chair.",
+   "identity": "healer",
+   "icon_id": "gear_inv_misc_cape_11",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
+   },
+   "does": [
+    "heal:linger",
+    "Until It's Finished",
+    null
+   ],
+   "zone": "Arrebol",
+   "place": "Ocaso",
+   "x": 81,
+   "y": 105,
+   "scene": "It's over the back of a chair that somebody's left facing west.",
+   "asked": [
+    "Ocaso",
+    "line~house",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "basilios_first_lid": {
+   "name": "Basilio's First Lid",
+   "slot": "off_hand",
+   "item_level": 25,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "shield",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 9,
+    "strength": 3
+   },
+   "secondary_stats": {
+    "block_value": 8
+   },
+   "armor_value": 255,
+   "required_level": 22,
+   "sell_price": 2000,
+   "flavor_text": "He cut it too big, and he hung on to it, and he's told everybody that it was on purpose.",
+   "identity": "shield_tank",
+   "icon_id": "gear_inv_shield_02",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 29,
+   "mix": {
+    "stamina": 0.417,
+    "strength": 0.233,
+    "defense_rating": 0.183,
+    "block_rating": 0.167
+   },
+   "does": [
+    "block:stat",
+    "Until It Squeaks",
+    "block_value"
+   ],
+   "zone": "Arrebol",
+   "place": "Ocaso",
+   "x": 102,
+   "y": 101,
+   "scene": "It's leaning behind a stack of jars. It'd fit the well.",
+   "asked": [
+    "Ocaso",
+    "jars~kettle",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "rod_that_got_hit_seven_times": {
+   "name": "Rod That Got Hit Seven Times",
+   "slot": "main_hand",
+   "item_level": 27,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "staff",
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 19
+   },
+   "secondary_stats": {
+    "spell_power": 44
+   },
+   "armor_value": 0,
+   "required_level": 24,
+   "sell_price": 4009,
+   "flavor_text": "There are seven burns down the one side of it, a hand apart, and they get smaller.",
+   "identity": "caster",
+   "icon_id": "gear_epic_staff_of_the_noise_that_isnt_there",
+   "weapon_damage_min": 37,
+   "weapon_damage_max": 50,
+   "attack_speed": 2.9,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "crit:strike",
+    "Is That It?",
+    "nature"
+   ],
+   "zone": "Arrebol",
+   "place": "The Blue Week",
+   "x": 58,
+   "y": 23,
+   "scene": "It's standing up in the seventh storm, and it's still humming.",
+   "asked": [
+    "The Blue Week",
+    "spire~hoodoo",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "name_tag_with_no_name": {
+   "name": "Name Tag With No Name",
+   "slot": "neck",
+   "item_level": 25,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 5,
+    "stamina": 3
+   },
+   "secondary_stats": {
+    "attack_power": 12
+   },
+   "armor_value": 0,
+   "required_level": 22,
+   "sell_price": 2000,
+   "flavor_text": "It's a little brass plate on a string, polished, and there isn't anything on it.",
+   "identity": "agility",
+   "icon_id": "gear_inv_jewelry_necklace_10",
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "haste": 0.2
+   },
+   "does": [
+    "swing:stat",
+    "Nobody's Read You Yet",
+    "haste"
+   ],
+   "zone": "Arrebol",
+   "place": "The Undated",
+   "x": 118,
+   "y": 21,
+   "scene": "It's hanging from a peg that's been knocked into the arch. There's a whole row of pegs.",
+   "asked": [
+    "The Undated",
+    "arch~spire",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "horn_that_came_off_in_a_hundred": {
+   "name": "Horn That Came Off in a Hundred",
+   "slot": "main_hand",
+   "item_level": 25,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "mace_1h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 7,
+    "stamina": 4
+   },
+   "secondary_stats": {
+    "attack_power": 17
+   },
+   "armor_value": 0,
+   "required_level": 22,
+   "sell_price": 2000,
+   "flavor_text": "You could count the rings, if you'd got the afternoon free.",
+   "identity": "strength",
+   "icon_id": "gear_inv_mace_08",
+   "weapon_damage_min": 48,
+   "weapon_damage_max": 66,
+   "attack_speed": 2.5,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "hit:slow",
+    "He's Got Another",
+    null
+   ],
+   "zone": "Arrebol",
+   "place": "The Undated",
+   "x": 85,
+   "y": 15,
+   "scene": "It's wedged into a crack in the rock at exactly the height of a ram.",
+   "asked": [
+    "The Undated",
+    "hoodoo~rock",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "lamp_that_lights_up_your_hands": {
+   "name": "Lamp That Lights Up Your Hands",
+   "slot": "off_hand",
+   "item_level": 25,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 8
+   },
+   "secondary_stats": {
+    "spell_power": 17
+   },
+   "armor_value": 0,
+   "required_level": 22,
+   "sell_price": 2000,
+   "flavor_text": "You can see the flame, and you can see your fingers, and that's as far as it's prepared to go.",
+   "identity": "caster",
+   "icon_id": "gear_inv_tome_8",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "spell:slow",
+    "And Nothing Else",
+    null
+   ],
+   "zone": "Arrebol",
+   "place": "The Early Dark",
+   "x": 157,
+   "y": 60,
+   "scene": "It's sitting on the end of a cart, burning away, and you nearly fell over it.",
+   "asked": [
+    "The Early Dark",
+    "shrub~rock~cart",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "ivors_peg_for_tuesday": {
+   "name": "Ivor's Peg for Tuesday",
+   "slot": "main_hand",
+   "item_level": 27,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "dagger",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 8,
+    "stamina": 5
+   },
+   "secondary_stats": {
+    "attack_power": 20
+   },
+   "armor_value": 0,
+   "required_level": 24,
+   "sell_price": 4009,
+   "flavor_text": "It's got the date on it, and the time, and the word 'blast'.",
+   "identity": "agility",
+   "icon_id": "gear_epic_dagger_2",
+   "weapon_damage_min": 67,
+   "weapon_damage_max": 91,
+   "attack_speed": 1.8,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "crit:stat",
+    "Forty Feet Behind Him",
+    "attack_power"
+   ],
+   "zone": "Arrebol",
+   "place": "The Early Dark",
+   "x": 191,
+   "y": 61,
+   "scene": "It's in the ground, right where he said that it was, and he was right not to come back for it.",
+   "asked": [
+    "The Early Dark",
+    "spire~scaffold",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "wilfs_pick_handed_in": {
+   "name": "Wilf's Pick, Handed In",
+   "slot": "main_hand",
+   "item_level": 25,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "axe_2h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 7,
+    "stamina": 4
+   },
+   "secondary_stats": {
+    "attack_power": 17
+   },
+   "armor_value": 0,
+   "required_level": 22,
+   "sell_price": 2000,
+   "flavor_text": "There's a dent in the handle where he'd dropped it. He'd heard somebody singing.",
+   "identity": "strength",
+   "icon_id": "gear_inv_axe_02",
+   "weapon_damage_min": 66,
+   "weapon_damage_max": 89,
+   "attack_speed": 3.7,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "hit_rating": 0.2
+   },
+   "does": [
+    "hit:sunder",
+    "He Shaved First",
+    null
+   ],
+   "zone": "Arrebol",
+   "place": "Cutter's Row",
+   "x": 149,
+   "y": 79,
+   "scene": "It's hanging on the end of the rack, with the ticket still on.",
+   "asked": [
+    "Cutter's Row",
+    "rack~blocks",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "hetties_soft_brush": {
+   "name": "Hettie's Soft Brush",
+   "slot": "ranged",
+   "item_level": 25,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "wand",
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 3,
+    "intellect": 3
+   },
+   "secondary_stats": {
+    "healing_power": 15
+   },
+   "armor_value": 0,
+   "required_level": 22,
+   "sell_price": 2000,
+   "flavor_text": "It's goose feather, and it's got a hundred and one birthdays in it.",
+   "identity": "healer",
+   "icon_id": "gear_inv_wand_03",
+   "weapon_damage_min": 41,
+   "weapon_damage_max": 56,
+   "attack_speed": 1.8,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "heal:share",
+    "Mind the Fourteenth of April",
+    null
+   ],
+   "zone": "Arrebol",
+   "place": "The Long Year",
+   "x": 72,
+   "y": 135,
+   "scene": "It's on the boards at the end of the autumn, where she stops for her dinner.",
+   "asked": [
+    "The Long Year",
+    "scaffold~cairn",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "gloves_with_the_shine_left_on": {
+   "name": "Gloves With the Shine Left On",
+   "slot": "hands",
+   "item_level": 25,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "intellect": 6
+   },
+   "secondary_stats": {
+    "spell_power": 14
+   },
+   "armor_value": 28,
+   "required_level": 22,
+   "sell_price": 2000,
+   "flavor_text": "Her grandmother wore them, and they still haven't quite gone out.",
+   "identity": "caster",
+   "icon_id": "gear_inv_gauntlets_10",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "spirit": 0.2
+   },
+   "does": [
+    "cast:stat",
+    "One Basket Each",
+    "intellect"
+   ],
+   "zone": "Arrebol",
+   "place": "The Sieves",
+   "x": 149,
+   "y": 127,
+   "scene": "They're folded up in the bottom of a basket that nobody's used for six years.",
+   "asked": [
+    "The Sieves",
+    "jars~basket~pulley",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "boots_that_went_barefoot": {
+   "name": "Boots That Went Barefoot",
+   "slot": "feet",
+   "item_level": 25,
+   "rarity": "rare",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 5,
+    "agility": 5
+   },
+   "secondary_stats": {
+    "dodge_rating": 5
+   },
+   "armor_value": 56,
+   "required_level": 22,
+   "sell_price": 2000,
+   "flavor_text": "They've hardly been worn. Somebody took them off at the bottom, and didn't come back down for them.",
+   "identity": "bear",
+   "icon_id": "gear_inv_boots_08",
+   "mix": {
+    "stamina": 0.417,
+    "agility": 0.267,
+    "dodge_rating": 0.15,
+    "defense_rating": 0.167
+   },
+   "does": [
+    "dodge:mend",
+    "The Old Ones Are Cool",
+    null
+   ],
+   "zone": "Arrebol",
+   "place": "The Doorstep",
+   "x": 89,
+   "y": 163,
+   "scene": "They're side by side under the arch, with the socks tucked in.",
+   "asked": [
+    "The Doorstep",
+    "arch~cairn",
+    "rare"
+   ],
+   "how": "prop"
+  },
   "foreman_gruzaks_second_opinion": {
    "name": "Foreman Gruzak's Second Opinion",
    "slot": "main_hand",
@@ -36152,6 +36657,93 @@
    ],
    "how": "prop"
   },
+  "eleventh_lamp": {
+   "name": "Eleventh Lamp",
+   "slot": "off_hand",
+   "item_level": 26,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 8
+   },
+   "secondary_stats": {
+    "spell_power": 18
+   },
+   "armor_value": 0,
+   "required_level": 23,
+   "sell_price": 2163,
+   "flavor_text": "The number's been rubbed nearly flat by the one thumb.",
+   "identity": "caster",
+   "icon_id": "gear_inv_tome_8",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "spell:burn",
+    "Right, Lads, Up We Go",
+    "fire"
+   ],
+   "zone": "The Dark Shift",
+   "place": "The Lamp Pegs",
+   "x": 39,
+   "y": 110,
+   "scene": "There are eleven pegs, and it's under the last of them, on its side, with the glass whole.",
+   "asked": [
+    "The Lamp Pegs",
+    "crate~cart~blocks",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "crust_for_wednesday": {
+   "name": "Crust for Wednesday",
+   "slot": "trinket",
+   "item_level": 26,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 5,
+    "agility": 4
+   },
+   "secondary_stats": {
+    "dodge_rating": 5
+   },
+   "armor_value": 0,
+   "required_level": 23,
+   "sell_price": 2163,
+   "flavor_text": "It's as hard as a brick, and there's a bite out of it, and it's not a person's bite.",
+   "identity": "bear",
+   "icon_id": "gear_inv_jewelry_talisman_13",
+   "mix": {
+    "stamina": 0.417,
+    "agility": 0.267,
+    "dodge_rating": 0.15,
+    "defense_rating": 0.167
+   },
+   "does": [
+    "dodge:energy",
+    "On Account of That's the Day",
+    null
+   ],
+   "zone": "The Dark Shift",
+   "place": "The Bunks",
+   "x": 15,
+   "y": 49,
+   "scene": "It's on the end of a bunk with a saucer next to it. Somebody meant to take it down there tomorrow.",
+   "asked": [
+    "The Bunks",
+    "crate~barrel",
+    "rare"
+   ],
+   "how": "prop"
+  },
   "one_skate": {
    "name": "One Skate",
    "slot": "feet",
@@ -54147,6 +54739,234 @@
    "asked": [
     "The Barb",
     "mushroom~boulder~bones",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "wedge_out_of_the_gold": {
+   "name": "Wedge Out of the Gold",
+   "slot": "trinket",
+   "item_level": 26,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 5,
+    "stamina": 3
+   },
+   "secondary_stats": {
+    "attack_power": 13
+   },
+   "armor_value": 0,
+   "required_level": 23,
+   "sell_price": 2163,
+   "flavor_text": "It was meant to be sold by the ounce, and one of the cutters put it in his sock.",
+   "identity": "strength",
+   "icon_id": "gear_inv_jewelry_talisman_01",
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "hit:burn",
+    "As Thick as a Door",
+    "fire"
+   ],
+   "zone": "The Long Evening",
+   "place": "The Gold Face",
+   "x": 28,
+   "y": 113,
+   "scene": "It's down behind the footings. It's making its own small patch of three in the afternoon.",
+   "asked": [
+    "The Gold Face",
+    "crane~tower~scaffold",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "ticket_for_lot_one": {
+   "name": "Ticket for Lot One",
+   "slot": "off_hand",
+   "item_level": 27,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "tome",
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 10
+   },
+   "secondary_stats": {
+    "spell_power": 22
+   },
+   "armor_value": 0,
+   "required_level": 24,
+   "sell_price": 4009,
+   "flavor_text": "She's written on the back, in very small letters. It says, 'They told me that it was red.'",
+   "identity": "caster",
+   "icon_id": "gear_epic_tome_3",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "spell_hit_rating": 0.2
+   },
+   "does": [
+    "cast:mana",
+    "The First One That She Ever Opened",
+    null
+   ],
+   "zone": "The Long Evening",
+   "place": "The Salon",
+   "x": 109,
+   "y": 116,
+   "scene": "It's between two ledgers, and it's been taken out and put back so often that it's gone soft.",
+   "asked": [
+    "The Salon",
+    "bookshelf",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "shirt_you_cant_find_the_edges_of": {
+   "name": "Shirt You Can't Find the Edges Of",
+   "slot": "chest",
+   "item_level": 27,
+   "rarity": "epic",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 11,
+    "stamina": 6
+   },
+   "secondary_stats": {
+    "attack_power": 29
+   },
+   "armor_value": 114,
+   "required_level": 24,
+   "sell_price": 4009,
+   "flavor_text": "You've got to put it on by feel. It fits you perfectly, or you think that it does.",
+   "identity": "agility",
+   "icon_id": "gear_epic_chest_leather_1",
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "dodge:stat",
+    "It Didn't Make a Sound",
+    "agility"
+   ],
+   "zone": "The Long Evening",
+   "place": "The Black Seam",
+   "x": 170,
+   "y": 19,
+   "scene": "It's folded up in the dark. It might be part of the dark.",
+   "asked": [
+    "The Black Seam",
+    "rock~spire",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "collar_of_a_dog_being_sick": {
+   "name": "Collar of a Dog Being Sick",
+   "slot": "neck",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 15,
+    "agility": 10
+   },
+   "secondary_stats": {
+    "dodge_rating": 8
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "You wouldn't have bid on it either. He was a very good dog.",
+   "identity": "bear",
+   "icon_id": "gear_inv_jewelry_necklace_10",
+   "mix": {
+    "stamina": 0.417,
+    "agility": 0.267,
+    "dodge_rating": 0.15,
+    "crit_chance_physical": 0.167
+   },
+   "does": [
+    "dodge:mend",
+    "A Nice One, Though",
+    null
+   ],
+   "zone": "The Long Evening: The Cold Shelves",
+   "place": "The Odd Lots",
+   "x": 20,
+   "y": 82,
+   "scene": "It's round the neck of a jar on the bottom shelf, and the jar's empty, and there's somebody whistling.",
+   "asked": [
+    "The Odd Lots",
+    "bookshelf~jars",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "last_bid_still_raised": {
+   "name": "Last Bid, Still Raised",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "polearm",
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "agility": 18,
+    "intellect": 15
+   },
+   "secondary_stats": {
+    "attack_power": 54
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It's a paddle with the number nine on it, on the end of a very long pole, for somebody who sat at the back.",
+   "identity": "hunter",
+   "icon_id": "gear_epic_polearm_1",
+   "weapon_damage_min": 182,
+   "weapon_damage_max": 247,
+   "attack_speed": 3.6,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.3,
+    "intellect": 0.167,
+    "stamina": 0.15,
+    "attack_power": 0.217,
+    "spell_power": 0.167
+   },
+   "does": [
+    "crit:energy",
+    "Going, and Gone",
+    null
+   ],
+   "zone": "The Long Evening: The Cold Shelves",
+   "place": "The Long Aisle",
+   "x": 121,
+   "y": 134,
+   "scene": "It's leaning up against the shelves, and it's still up.",
+   "asked": [
+    "The Long Aisle",
+    "bookshelf",
     "epic"
    ],
    "how": "prop"
@@ -73766,6 +74586,94 @@
    "asked": [
     "The Loom",
     "egg",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "fiddle_that_comes_in_late": {
+   "name": "Fiddle That Comes In Late",
+   "slot": "off_hand",
+   "item_level": 25,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 5,
+    "intellect": 4
+   },
+   "secondary_stats": {
+    "healing_power": 21
+   },
+   "armor_value": 0,
+   "required_level": 22,
+   "sell_price": 2000,
+   "flavor_text": "It's always half a beat behind, and nobody ever minded, and after forty years they'd miss it.",
+   "identity": "healer",
+   "icon_id": "gear_inv_tome_8",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "heal:stat",
+    "The Second Reel",
+    "haste"
+   ],
+   "zone": "The Wedding Cut",
+   "place": "The Dance",
+   "x": 67,
+   "y": 12,
+   "scene": "It's on a cushion, and it's still warm from somebody's chin.",
+   "asked": [
+    "The Dance",
+    "tree~cushion~jars",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "one_that_wasnt_bruised": {
+   "name": "One That Wasn't Bruised",
+   "slot": "ring",
+   "item_level": 25,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 3,
+    "intellect": 3
+   },
+   "secondary_stats": {
+    "healing_power": 15
+   },
+   "armor_value": 0,
+   "required_level": 22,
+   "sell_price": 2000,
+   "flavor_text": "It's a curl of orange peel, dried as hard as brass, and it's just the right size for a finger.",
+   "identity": "healer",
+   "icon_id": "gear_inv_jewelry_ring_26",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "heal:mend",
+    "Half Each",
+    null
+   ],
+   "zone": "The Wedding Cut",
+   "place": "The Orange Trees",
+   "x": 73,
+   "y": 68,
+   "scene": "It's on the ground between two roots. There were a lot of oranges.",
+   "asked": [
+    "The Orange Trees",
+    "tree~boulder",
     "rare"
    ],
    "how": "prop"

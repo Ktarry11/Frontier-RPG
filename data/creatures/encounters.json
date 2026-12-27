@@ -22111,6 +22111,113 @@
           }
         }
       }
+    },
+    "Arrebol": {
+      "name": "Arrebol",
+      "open_zone": {
+        "name": "Arrebol",
+        "creatures": {
+          "Sundown Hare": 3,
+          "Ochre Fox": 4,
+          "Highband Goat": 3,
+          "Stripeback Lizard": 3,
+          "Evening Condor": 1
+        }
+      },
+      "subzones": {
+        "Ocaso": {
+          "name": "Ocaso",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Doorstep": {
+          "name": "The Doorstep",
+          "creatures": {
+            "Sundown Hare": 4,
+            "Ochre Fox": 4
+          }
+        },
+        "The Blue Week": {
+          "name": "The Blue Week",
+          "creatures": {
+            "Band Viper": 5,
+            "Highband Goat": 3,
+            "Last to Land": 0
+          }
+        },
+        "The Undated": {
+          "name": "The Undated",
+          "creatures": {
+            "Evening Condor": 5,
+            "Highband Goat": 4,
+            "Hundred-Stripe": 0
+          }
+        },
+        "The Early Dark": {
+          "name": "The Early Dark",
+          "creatures": {
+            "Dark That Came Early": 6,
+            "Early Owl": 5
+          }
+        },
+        "Cutter's Row": {
+          "name": "Cutter's Row",
+          "creatures": {
+            "Ashlar Carter": 6,
+            "Last Week's Dust": 2
+          }
+        },
+        "The Long Year": {
+          "name": "The Long Year",
+          "creatures": {
+            "Stripeback Lizard": 5,
+            "Band Viper": 2,
+            "Sundown Hare": 2
+          }
+        },
+        "The Sieves": {
+          "name": "The Sieves",
+          "creatures": {
+            "Loose Afternoon": 5,
+            "Last Week's Dust": 5,
+            "Somebody's Tuesday": 0
+          }
+        }
+      },
+      "caves": {
+        "The Long Evening": {
+          "name": "The Long Evening",
+          "creatures": {
+            "Ashlar Cutter": 4,
+            "Ashlar Sifter": 4,
+            "Bit of an Afternoon": 4,
+            "Dark Off the Seam": 4,
+            "Quarry Hound": 4,
+            "Gangmaster Ulick Sorrell": 0,
+            "Lady Honoria Ashlar": 0,
+            "The Afternoon, Let Out": 0,
+            "The Night Underneath": 0,
+            "The Riddling Engine": 0,
+            "The Very First Evening": 0
+          }
+        },
+        "The Wedding Cut": {
+          "name": "The Wedding Cut",
+          "creatures": {
+            "Bit of a Reel": 4,
+            "Bride's Side Goat": 4,
+            "The Guest Who Stayed On": 0
+          }
+        },
+        "The Dark Shift": {
+          "name": "The Dark Shift",
+          "creatures": {
+            "Owl Down the Hole": 4,
+            "Past the Third Prop": 4,
+            "Old Wednesday": 0
+          }
+        }
+      }
     }
   }
 }
