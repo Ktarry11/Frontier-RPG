@@ -14,6 +14,11 @@ It opens for a dungeon once the account has beaten that dungeon's last boss on h
 import random
 
 ITEM_LEVEL, TRASH_ITEM_LEVEL = 73, 70
+#: MYTHIC +1. Kyle, 26 Dec 2026: "Lets make mythic +1 as ilvl 76 and the P1 to P5 have M+1 as base". A dungeon that waits for a prestige has no
+#: plain mythic: its mythic is a +1. {key level: item level}; how much stronger a key level is, is monster_difficulty.json's "mythic_plus", and
+#: the same row is what any other dungeon's +1 will use when keys come
+PLUS_ITEM_LEVEL = {1: 76}
+LEVELS = (ITEM_LEVEL, *PLUS_ITEM_LEVEL.values())
 CROWNS_PER_BOSS = 5
 CROWN = "frontier_crown"
 SEASON = "Mythic 1"
@@ -332,6 +337,9 @@ WINGS = {
     "The Spire's Root": dict(zone="The Spire's Root: The Founders' Table", art=("dungeon_props/gothic_gate", "cave_entrances/ent_exit_tower_door"), how="door",
         shut="There's a pair of tall doors here with a wreath on them. There's a line of light underneath, and you can hear cutlery. There's a sign, and it's in three alphabets, and you think that it says 'Wipe Your Boots'.",
         opened="The doors are standing open. There's a trail of muddy footprints going in, and none of them stopped at the mat."),
+    "The Eighty-Eighth": dict(zone="The Eighty-Eighth: The Other Way Round", art=("round_road/props/rr_staff_rack", "cave_entrances/ent_rr_red_gate"), how="door",
+                    shut="There's a rack of staffs here, right up against the back wall. There's a draft coming from behind it, and it smells of cedar.",
+                    opened="Somebody's moved the rack. There's a red gate behind it, standing open, and the road goes on down the other side of the mountain."),
     "The Cut": dict(zone="The Cut: The Slow Room", art=("dungeon_props/bbc_rubble", "cave_entrances/ent_door_crystal_rift"), how="rockslide",
                     shut="The salt's thicker here, and it's as clear as glass. There's somebody standing on the other side of it. They've been standing there for a very long time.",
                     opened="The clear wall's come down in one piece. The air behind it is warm, and it's perfectly still, and it's four hundred years old."),
@@ -359,6 +367,36 @@ def _tm(tm=None):
         return tm
     from world.travel_manager import get_travel_manager
     return get_travel_manager()
+
+
+_RUNS = {}
+
+
+def run_of_wing(zone_name):
+    """The dungeon that this wing is part of, or None."""
+    if not _RUNS:
+        _RUNS.update({w["zone"]: run for run, w in WINGS.items()})
+    return _RUNS.get(zone_name)
+
+
+def key_level(zone_name):
+    """The lowest key level that this dungeon's mythic runs at: 0, or 1 behind a prestige."""
+    from world.heroic import prestige_of
+    return 1 if prestige_of(zone_name) else 0
+
+
+def label(zone_name):
+    k = key_level(zone_name)
+    return f"Mythic +{k}" if k else "Mythic"
+
+
+def item_level_for(zone_name):
+    """What a mythic boss drops here: 73, or its key level's."""
+    return PLUS_ITEM_LEVEL.get(key_level(zone_name), ITEM_LEVEL)
+
+
+def trash_item_level_for(zone_name):
+    return item_level_for(zone_name) - (ITEM_LEVEL - TRASH_ITEM_LEVEL)
 
 
 def has_mythic(run):
@@ -409,7 +447,7 @@ def start(run, clock, tm=None):
     tm.mythic_locks[run] = day_of(clock)
     tm.heroic_run = tm.mythic_run = run
     tm.mythic_affixes = affixes_of(day_of(clock))
-    return True, f"Mythic {run}: {names_of(tm.mythic_affixes)}. {WINGS[run]['opened']}"
+    return True, f"{label(run)} {run}: {names_of(tm.mythic_affixes)}. {WINGS[run]['opened']}"
 
 
 def active(zone_name=None):
@@ -492,6 +530,8 @@ def factor(monster, what):
     f = float((row.get("boss" if boss else "trash") or {}).get(what, 1.0))
     if boss and what == "damage":
         f *= norm(getattr(monster, "name", None))
+    plus = (table().get("mythic_plus") or {}).get(str(key_level(getattr(monster, "spawn_zone", None)))) or {}
+    f *= float((plus.get("boss" if boss else "trash") or {}).get(what, 1.0))
     today = getattr(monster, "_mythic", None) or ()
     if ("tyrannical" if boss else "fortified") in today:
         f *= 1.30 if what == "health" else 1.15
@@ -545,7 +585,7 @@ def crowns(count=CROWNS_PER_BOSS):
 
 
 def mythic_def(item_def, item_level=ITEM_LEVEL):
-    """A mythic boss's drop: the same piece at 73, and always epic."""
+    """A mythic boss's drop: the same piece at the mythic level, and always epic."""
     import copy
     from world.heroic import heroic_def
     d = copy.deepcopy(item_def)

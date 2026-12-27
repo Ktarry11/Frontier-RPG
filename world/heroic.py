@@ -45,6 +45,10 @@ HEROIC_ONLY = {"The Drowned Fleet": 69, "The Tide-Spire": 69, "The Coral Throne"
 #: "Heroic Ilvl 69 to match water zone"
 HEROIC_PAYS = {"The Barrow Dens": 69, "The Empty Glade": 69, "The Drowned Moon": 69, "The Drowned Moon: The Full": 69,       # Moonglade's three
                "Tin Tamat": 69, "The Hive's Throat": 69, "The Hive's Throat: The Hundred Mouths": 69}
+#: A DUNGEON BEHIND A PRESTIGE (world/zone_gates.ZONE_MIN_PRESTIGE) has a heroic a step above the Far Shores', and it pays for it. Kyle, 26 Dec 2026:
+#: "for heroics and mythics in P1 and P5 zones these will be tuned to a higher level than the farshore. No reason to have these as regular heroics".
+#: {the prestige it opens at: the item level its bosses drop}; how hard it is, is data/balance/monster_difficulty.json's "prestige" row
+PRESTIGE_PAYS = {1: 72, 5: 74}
 #: a market day is 24 market hours (world/market/market.py's clock)
 DAY_HOURS = 24.0
 
@@ -115,6 +119,15 @@ def heroic_only(zone_name):
     return name if name in HEROIC_ONLY else None
 
 
+def prestige_of(zone_name):
+    """How many prestiges the dungeon this is waits for (1 or 5), or 0. A display name or a combat key, and a wing counts as its dungeon."""
+    from world.mythic import run_of_wing
+    from world.zone_classification import dungeon_name
+    from world.zone_gates import min_prestige
+    n = min_prestige(zone_name) or min_prestige(dungeon_name(zone_name) or "") or min_prestige(run_of_wing(zone_name) or "")
+    return max((k for k in PRESTIGE_PAYS if k <= n), default=0)
+
+
 def item_level_for(zone_name):
     """What a heroic boss drops here: 66 in a dungeon, 68 in a skull zone or hidden level, 69 in a frontier zone, a
     heroic-only dungeon's own level, and 69 in Silithus's two."""
@@ -123,6 +136,9 @@ def item_level_for(zone_name):
         return HEROIC_ONLY[only]
     if zone_name:
         from world.zone_classification import dungeon_name
+        times = prestige_of(zone_name)
+        if times:
+            return PRESTIGE_PAYS[times]
         pays = HEROIC_PAYS.get(zone_name) or HEROIC_PAYS.get(dungeon_name(zone_name))
         if pays:
             return pays

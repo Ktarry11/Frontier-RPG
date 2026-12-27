@@ -126,6 +126,7 @@ Each opens off the old map by a door that's there on every run and shut on all b
 | The Spire's Root | The Founders' Table | Paymaster Orsine Kelt; Old Bramwold, Who Laid the Table |
 | The Tide-Spire | The Harbor Book | Scribe Vezhari, Who Can Read Some of It; The Harbormaster |
 | The Cut | The Slow Room | The Runner, Nearly There; What the Salt Has Kept |
+| The Eighty-Eighth (+1) | The Other Way Round | The Man Who Turned Round; The Road, Coming the Other Way |
 
 ## Affixes
 One from each of three lists, picked by the market day's number (`affixes_of`), so everybody's are the same. They're the Unmapped's own (`world/unmapped/affixes.py`) and run on its rule. The
@@ -141,6 +142,27 @@ run pays 40 to 70. What's bought is bound, and Crowns can't be sold.
 ## Numbers
 `data/balance/monster_difficulty.json` "mythic" is on top of heroic. `tools/sim_mythic.py` fits each boss to a careful party in item level 69 with buffs and consumables, under a different day's affixes each fight: about
 seven in ten for an ordinary boss, a bit over half for a wing's last.
+
+## Mythic +1, and the dungeons behind a prestige
+Kyle, 26 Dec 2026: "for heroics and mythics in P1 and P5 zones these will be tuned to a higher level than the farshore. No reason to have these as regular heroics", and then: "Lets make mythic +1 as ilvl 76 and the P1 to P5
+have M+1 as base". So a dungeon that waits for a prestige (`world/zone_gates.ZONE_MIN_PRESTIGE`) has no plain mythic. Its mythic is a +1, and its door says so.
+
+| | Heroic | Mythic |
+|---|---|---|
+| Everywhere else | 66 to 69 | 73 |
+| Prestige 1 | 72 | +1, 76 |
+| Prestige 5 | 74 | +1, 76 |
+
+The levels are `PRESTIGE_PAYS` in `world/heroic.py` and `PLUS_ITEM_LEVEL` in `world/mythic.py`. The strength is in `data/balance/monster_difficulty.json`: "prestige" for the heroics, "mythic_plus" by key level.
+
+The rest of Mythic+ comes later: "M+n won't fully come out until T1.5". What keeps it in step:
+1. Every boss is fitted to the same win rate WITHOUT the "mythic_plus" row (`mythic_bosses.json`, `mythic_wings.json`). That's the shared starting line. Never fit a key level into a boss's own number.
+2. A key level's strength is one row for every dungeon, so a +1 is a +1 everywhere.
+3. What +2 and up pay waits for T1.5. The T1 raids go up to 78 on normal, and to 87 on Unbound (`docs/raid_tiers_brief.md`).
+4. The point of the keys, in Kyle's words: "I like the M+n to keep Dungeons updated with raids and crafting." So with every new tier, what the keys pay goes up beside the raids and the crafting, and no dungeon gets left behind.
+5. Raising a piece instead of farming it (T1.5, not built). Kyle: "eventually introduce a system where you can spend mythic coins to upgrade mythic gear to your highest earned keystone. So if you cleared mythic +3 and want to
+upgrade equipment instead of farming. If you have the coins you can just do that". The coin is the Frontier Crown, and the cap is the highest key you've cleared. Still to set: the price of a step (it ought to be less than a
+fresh piece at that level, and to climb with each step). The Storied items' upgrades (the Storykeeper) are the model.
 
 ## Adding a dungeon
 The first boss stands in the only way through (`tools/qa_mythic.py` checks that you can't walk round it). A boss whose ordinary blows aren't physical goes through every tank's armour, so give the last one of a wing

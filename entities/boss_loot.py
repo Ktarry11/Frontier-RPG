@@ -292,8 +292,8 @@ def _heroic(item_def, heroic_ilvl):
     """In a heroic (world/heroic.py) a boss drops the same item, rebuilt at the heroic level."""
     if not heroic_ilvl:
         return item_def
-    from world.mythic import ITEM_LEVEL as _MYTHIC, mythic_def
-    if heroic_ilvl == _MYTHIC:
-        return mythic_def(item_def)
+    from world.mythic import LEVELS as _MYTHIC, mythic_def        # no heroic pays a mythic's level, so the number says which it was
+    if heroic_ilvl in _MYTHIC:
+        return mythic_def(item_def, heroic_ilvl)
     from world.heroic import heroic_def
     return heroic_def(item_def, heroic_ilvl)

@@ -21117,6 +21117,117 @@
           }
         }
       }
+    },
+    "The Round Road": {
+      "name": "The Round Road",
+      "open_zone": {
+        "name": "The Round Road",
+        "creatures": {
+          "White Fox on the Wall": 3,
+          "Raccoon Dog in a Hat": 3,
+          "Cedar Stump, Out for a Walk": 3
+        }
+      },
+      "subzones": {
+        "Number One": {
+          "name": "Number One",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Cedar Mile": {
+          "name": "The Cedar Mile",
+          "creatures": {
+            "Cedar Stump, Out for a Walk": 5,
+            "White Fox on the Wall": 4
+          }
+        },
+        "The Tea Hills": {
+          "name": "The Tea Hills",
+          "creatures": {
+            "Moss-Back Boar": 5,
+            "White Fox on the Wall": 2,
+            "Raccoon Dog in a Hat": 3,
+            "The Raccoon Dog Who Sold You That": 0
+          }
+        },
+        "The Hot Water": {
+          "name": "The Hot Water",
+          "creatures": {
+            "Macaque With Your Staff": 6,
+            "Raccoon Dog in a Hat": 3
+          }
+        },
+        "The Vine Bridge": {
+          "name": "The Vine Bridge",
+          "creatures": {
+            "River Child": 5,
+            "Gorge Salamander": 4,
+            "Longer Than the Bridge": 0
+          }
+        },
+        "The Red Valley": {
+          "name": "The Red Valley",
+          "creatures": {
+            "Mountain Goblin, Very Proud": 5,
+            "Three-Legged Crow": 4
+          }
+        },
+        "The Cape": {
+          "name": "The Cape",
+          "creatures": {
+            "Cliff Serow": 5,
+            "Umbrella Nobody Came Back For": 3,
+            "Somebody Very Small in a Big Hat": 0
+          }
+        },
+        "Eighty-Seven": {
+          "name": "Eighty-Seven",
+          "creatures": {
+            "Sandals, Worn Through": 6,
+            "Umbrella Nobody Came Back For": 3
+          }
+        },
+        "The Steps": {
+          "name": "The Steps",
+          "creatures": {
+            "Walker With No Face": 5,
+            "Lantern That Got Up": 5
+          }
+        }
+      },
+      "caves": {
+        "The Eighty-Eighth": {
+          "name": "The Eighty-Eighth",
+          "creatures": {
+            "Bundle That Nobody Wanted": 4,
+            "Hornet in the Rafters": 4,
+            "Temple Lantern": 4,
+            "Walker Who Nearly Got There": 4,
+            "Everybody's Staff": 0,
+            "Everything They Were Carrying": 0,
+            "The Bell Nobody's Rung": 0,
+            "The Landlady, Who'd Rather You Stayed": 0,
+            "The One Who Says Ah": 0,
+            "The One Who Says Um": 0
+          }
+        },
+        "The Whirl": {
+          "name": "The Whirl",
+          "creatures": {
+            "Salamander From Further Down": 4,
+            "Whirlpool Imp": 4,
+            "The Carp That Got Up the Falls": 0
+          }
+        },
+        "The Kitchen on the Pass": {
+          "name": "The Kitchen on the Pass",
+          "creatures": {
+            "Her Daughter-in-Law": 4,
+            "Pantry Hornet": 4,
+            "The Old Woman With the Good Knife": 0
+          }
+        }
+      }
     }
   }
 }

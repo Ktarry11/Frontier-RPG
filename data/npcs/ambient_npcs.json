@@ -52202,6 +52202,175 @@
       "appears_after": [
         "ash_in_case_you_meet_her"
       ]
+    },
+    {
+      "npc_id": "rnd_stamps",
+      "name": "Old Shigeru, Who Does the Stamps",
+      "zone": "round_road",
+      "x": 112,
+      "y": 168,
+      "greeting": "You've got your book? Good, open it flat. I do three red stamps and I write the name over the top, and you don't touch it until it's dry. This is Number One. There's eighty-eight of them. I've been in this chair for forty years, and I've never done anybody's last page, because that isn't here. They come back and show me, though. They used to.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 60,
+      "facing": "down"
+    },
+    {
+      "npc_id": "rnd_bus",
+      "name": "Takeshi Mori, Bus Driver",
+      "zone": "round_road",
+      "x": 110,
+      "y": 178,
+      "greeting": "We do it in nine days, by bus. There's thirty-one of them, and there's lunch. We'd got as far as Number Eighty-Seven, and I'd said, 'Last one tomorrow, ladies and gentlemen.' I haven't got a bus any more. I've still got the flag. They follow it. I daren't put it down.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 41,
+      "facing": "right"
+    },
+    {
+      "npc_id": "rnd_orc",
+      "name": "Grunt Urzok, Eleventh Time Round",
+      "zone": "round_road",
+      "x": 120,
+      "y": 184,
+      "greeting": "I'm on my eleventh. I took it up because I'd something to be sorry for. You carry it round, they told me, and you put it down at the end. So where's the end? It's not that I mind the walking. It's that I've started to get fond of what I'm carrying.",
+      "gender": "male",
+      "race": "orc",
+      "appearance_variant": 22,
+      "facing": "left"
+    },
+    {
+      "npc_id": "rnd_edmund",
+      "name": "Edmund Thrale, Deceased",
+      "zone": "round_road",
+      "x": 128,
+      "y": 182,
+      "greeting": "They wear white because it's what you're buried in. It's in case you die on the way. I turned up in mine. I said, 'I've come as I am,' and the lady at the inn laughed so much that she had to hold on to the door. Nobody'd laughed at me since I died. I've been round four times.",
+      "gender": "male",
+      "race": "forsaken",
+      "appearance_variant": 13,
+      "facing": "down"
+    },
+    {
+      "npc_id": "rnd_linnea",
+      "name": "Linnea Dahl, From Uppsala",
+      "zone": "round_road",
+      "x": 118,
+      "y": 176,
+      "greeting": "I've got a blister on my blister. I'd finished my exams, and I thought that I'd walk until I knew what I wanted to do. It's seven hundred miles. I'd given myself until the end of it to decide. So you can see that I'm not in as much of a hurry as the others.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 25,
+      "facing": "left"
+    },
+    {
+      "npc_id": "rnd_cook",
+      "name": "Mrs. Ito, Who Won't Take Money",
+      "zone": "round_road",
+      "x": 102,
+      "y": 176,
+      "greeting": "Sit down, sit down. It's a rice ball and it's a tangerine. No, you put that away! You don't pay a walker's lunch, you *give* it. If you're walking, then I'm walking, and I've never been further than the bridge. That's how it works. Eat the tangerine.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 52,
+      "facing": "down"
+    },
+    {
+      "npc_id": "rnd_kondo",
+      "name": "Mrs. Kondo, Who Can See Yellow",
+      "zone": "round_road",
+      "x": 106,
+      "y": 180,
+      "greeting": "Is that you, dear? You'll have to come a bit closer. No, I can't see you, but you've a nice shape. I'm eighty-three, and my daughter said, 'Mother, you'll never manage it,' so here I am. I follow the flag. It's a lovely yellow. I couldn't tell you what's round me, but I've smelled every bit of it.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 71,
+      "facing": "right"
+    },
+    {
+      "npc_id": "rnd_herd",
+      "name": "Akecheta Roundhorn",
+      "zone": "round_road",
+      "x": 94,
+      "y": 180,
+      "greeting": "My people have always gone round. You follow the herd, and the herd follows the grass, and you come back to the same river. When I heard that there were humans who did it too, and with no herd, I had to come and see. I asked one of them, 'What are you following?' and he showed me his stick.",
+      "gender": "male",
+      "race": "tauren",
+      "appearance_variant": 11,
+      "facing": "right"
+    },
+    {
+      "npc_id": "rnd_weaver",
+      "name": "Ama-Rae, Learning the Bridge",
+      "zone": "round_road",
+      "x": 138,
+      "y": 184,
+      "greeting": "Dey build dat bridge out of vines, mon, an' every t'ree years dey take it all down an' dey build it again. De same bridge. I say, 'Why you don' use rope?' an' de old man look at me like I asked him why he don' use a different mot'er.",
+      "gender": "female",
+      "race": "troll",
+      "appearance_variant": 18,
+      "facing": "left"
+    },
+    {
+      "npc_id": "mailbox_rnd_innkeeper",
+      "name": "Mailbox",
+      "zone": "round_road",
+      "x": 105,
+      "y": 168,
+      "greeting": "This is the mailbox. It's a round red one, as tall as you are, and somebody's knitted it a hat.",
+      "facing": "down",
+      "race": "human",
+      "appearance_variant": 0,
+      "is_mailbox": true,
+      "prop": "assets/tiles/market/props/mailbox_orc.png"
+    },
+    {
+      "npc_id": "rnd_tea",
+      "name": "Nozomi Hara, Tea Hills",
+      "zone": "round_road",
+      "x": 38,
+      "y": 104,
+      "greeting": "First flush is in the spring, and it's the best, and I drink it by myself with the door shut. That's my grandmother's hill, and that's my mother's, and the crooked one's mine. I talk to them. I tell them what the weather's going to do, and they let me know if I'm wrong.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 29,
+      "facing": "down"
+    },
+    {
+      "npc_id": "rnd_bridge",
+      "name": "Yoshio Kubo, Bridge-Weaver",
+      "zone": "round_road",
+      "x": 52,
+      "y": 60,
+      "greeting": "It moves when you walk on it. It's meant to. If it didn't move, then it'd break. You can see the river between your feet. I tell people, 'Look at the other side,' and they all look down. Everybody looks down. It's a very beautiful river.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 57,
+      "facing": "right"
+    },
+    {
+      "npc_id": "rnd_gate",
+      "name": "Abbot Ryosen, of Eighty-Seven",
+      "zone": "round_road",
+      "x": 174,
+      "y": 162,
+      "greeting": "Welcome to Eighty-Seven. It used to be a very quiet temple. You'd get a stamp, and you'd have a cup of tea, and you'd say, 'Nearly there!' and I'd say, 'Nearly there.' I've been saying it for four years to the same people. I've got eleven hundred of them camped in my garden.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 64,
+      "facing": "down"
+    },
+    {
+      "npc_id": "rnd_lamp",
+      "name": "Fumiko, on the Cape",
+      "zone": "round_road",
+      "x": 200,
+      "y": 62,
+      "greeting": "There's a cave down there where he sat, the first one, when he was young. It's only a hole in the rock. You can see the sky and the sea from it, and nothing else. So he took it for his name. I come down here when it's all too loud. It's two things. You can manage two things.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 38,
+      "facing": "left"
     }
   ]
 }

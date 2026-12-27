@@ -97897,6 +97897,80 @@
           "craftsman_codex_waymark": 500
         }
       }
+    },
+    {
+      "vendor_id": "rnd_innkeeper",
+      "name": "Innkeeper Haruko Miyata",
+      "zone": "round_road",
+      "x": 100,
+      "y": 171,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 23,
+      "sells_gear": false,
+      "race": "human",
+      "gender": "female",
+      "appearance_variant": 15,
+      "facing": "down",
+      "greeting": "Shoes off, and put your staff in the rack, and give its foot a wash before you do your own. It's walked further than you have. Your bath's hot, supper's at six, and I can bind your hearth here. You'll be setting off again in the morning. Everybody always is.",
+      "sells": [
+        "meal_kodo_ribs",
+        "drink_birch_wine",
+        "hunters_brace_platter",
+        "cook_flour",
+        "cook_honey",
+        "cook_water",
+        "salt"
+      ]
+    },
+    {
+      "vendor_id": "rnd_shop",
+      "name": "Genta Oku, Hats and Sandals",
+      "zone": "round_road",
+      "x": 128,
+      "y": 170,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 23,
+      "sells_gear": false,
+      "race": "human",
+      "gender": "male",
+      "appearance_variant": 27,
+      "facing": "left",
+      "greeting": "You'll need a white coat, a hat, a bell and a book. I sell them in a bundle. There's a man here who's bought eleven pairs of sandals off me, and he asked for a discount, and I said, 'It's a circle, sir, I'll be seeing you.'",
+      "sells": [
+        "healing_potion_major",
+        "mana_potion_major",
+        "parchment",
+        "vial_empty",
+        "broadhead_arrows",
+        "quarrel_bolts",
+        "beast_lure"
+      ]
+    },
+    {
+      "vendor_id": "rnd_smith",
+      "name": "Kanae Toda, Knives",
+      "zone": "round_road",
+      "x": 136,
+      "y": 171,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 23,
+      "sells_gear": true,
+      "race": "human",
+      "gender": "female",
+      "appearance_variant": 33,
+      "facing": "left",
+      "greeting": "I do kitchen knives. I don't do swords. Well, I do them. You fold it, and you fold it again, and you don't talk while you're doing it. Don't put it in the dish rack. If I hear that you've put it in the dish rack, then I'll come and get it back.",
+      "sells": [
+        "whetstone",
+        "flux_weak",
+        "coal"
+      ]
     }
   ]
 }

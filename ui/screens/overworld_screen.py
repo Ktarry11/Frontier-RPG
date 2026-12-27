@@ -2993,7 +2993,7 @@ class OverworldScreen(BaseScreen):
         _affixes = []
         if _heroic_now.active(zone.name):
             _affixes = _mythic_now.running()
-            _banner = f"~ {zone.name} - {'Mythic' if _affixes else 'Heroic'} ~"
+            _banner = f"~ {zone.name} - {_mythic_now.label(zone.name) if _affixes else 'Heroic'} ~"
         _bf = self.renderer._get_font("large", None)
         _bw = _bf.size(_banner)[0]
         _cx = VIEWPORT_X + VIEWPORT_WIDTH // 2
@@ -3200,8 +3200,8 @@ class OverworldScreen(BaseScreen):
         if mythic.has_mythic(zone):
             no = mythic.why_not(zone, clock, tm)
             affixes = mythic.todays(clock)
-            rows.append(("mythic", "Mythic (M)", no or f"Stronger than heroic, with a wing and two bosses that aren't there otherwise. Bosses drop "
-                         f"item level {mythic.ITEM_LEVEL} and {mythic.CROWNS_PER_BOSS} Frontier Crowns. Once a day.", not no))
+            rows.append(("mythic", f"{mythic.label(zone)} (M)", no or f"Stronger than heroic, with a wing and two bosses that aren't there otherwise. Bosses drop "
+                         f"item level {mythic.item_level_for(zone)} and {mythic.CROWNS_PER_BOSS} Frontier Crowns. Once a day.", not no))
         if self._timewalk_offered():
             tshut = timewalking.locked_today(zone, clock, tm)
             rows.append(("timewalk", "Timewalking (T)", "You've run it today. It opens again at the next market day." if tshut else
