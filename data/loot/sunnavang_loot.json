@@ -1,0 +1,822 @@
+{
+  "_notes": "Sunnavang's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/sunnavang_data.py.",
+  "Old Long-Whiskers": [
+    {
+      "name": "Whisker, Used as a Rapier",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 53,
+        "agility": 53
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "snv_whisker,_used_as_a_rapier"
+    },
+    {
+      "name": "Cheese-Colored Cape",
+      "slot": "back",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 38,
+        "stamina": 38
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 153,
+      "stat_template": "agi_physical",
+      "item_id": "snv_cheese_colored_cape"
+    },
+    {
+      "name": "Spring From the Big Trap",
+      "slot": "ring",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 29,
+        "stamina": 38
+      },
+      "secondary_stats": {
+        "defense_rating": 22
+      },
+      "stat_template": "str_physical",
+      "item_id": "snv_spring_from_the_big_trap"
+    },
+    {
+      "name": "Slippers Lined With a Sock",
+      "slot": "feet",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 34
+      },
+      "secondary_stats": {
+        "healing_power": 58,
+        "mp5": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 173,
+      "stat_template": "spi_healer",
+      "item_id": "snv_slippers_lined_with_a_sock"
+    }
+  ],
+  "The Raven Who Isn't Afraid of Tom": [
+    {
+      "name": "Straw Out of His Hat",
+      "slot": "head",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 50
+      },
+      "secondary_stats": {
+        "spell_power": 62,
+        "crit_chance_spell": 18
+      },
+      "armor_type": "cloth",
+      "armor_value": 211,
+      "stat_template": "int_caster",
+      "item_id": "snv_straw_out_of_his_hat"
+    },
+    {
+      "name": "Everything Shiny",
+      "slot": "neck",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 38,
+        "stamina": 38
+      },
+      "secondary_stats": {},
+      "stat_template": "str_int_hybrid",
+      "item_id": "snv_everything_shiny"
+    },
+    {
+      "name": "Wingbeat Longbow",
+      "slot": "ranged",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 26,
+        "intellect": 26
+      },
+      "secondary_stats": {
+        "attack_power": 48,
+        "haste": 15
+      },
+      "weapon_damage_min": 213,
+      "weapon_damage_max": 289,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "snv_wingbeat_longbow"
+    },
+    {
+      "name": "Tom's Other Glove",
+      "slot": "hands",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 34,
+        "stamina": 43
+      },
+      "secondary_stats": {
+        "defense_rating": 25
+      },
+      "armor_type": "plate",
+      "armor_value": 831,
+      "stat_template": "str_physical",
+      "item_id": "snv_toms_other_glove"
+    }
+  ],
+  "What's Had the Ducks": [
+    {
+      "name": "Pond-Bottom Greaves",
+      "slot": "legs",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 44,
+        "intellect": 44
+      },
+      "secondary_stats": {
+        "attack_power": 75
+      },
+      "armor_type": "mail",
+      "armor_value": 800,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "snv_pond_bottom_greaves"
+    },
+    {
+      "name": "Duck-Down Mantle",
+      "slot": "shoulder",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 42
+      },
+      "secondary_stats": {
+        "healing_power": 71,
+        "mp5": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 211,
+      "stat_template": "spi_healer",
+      "item_id": "snv_duck_down_mantle"
+    },
+    {
+      "name": "Tooth With a Feather on It",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 36,
+        "stamina": 46
+      },
+      "secondary_stats": {
+        "defense_rating": 45,
+        "parry_rating": 27
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "snv_tooth_with_a_feather_on_it"
+    },
+    {
+      "name": "Lily Pad With a Strap On",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 52
+      },
+      "armor_value": 1554,
+      "block_value": 181,
+      "stat_template": "str_physical",
+      "item_id": "snv_lily_pad_with_a_strap_on",
+      "secondary_stats": {
+        "defense_rating": 41
+      }
+    }
+  ],
+  "Long-Tail and Company": [
+    {
+      "name": "Eleven-Way Knot",
+      "slot": "waist",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 43,
+        "stamina": 43
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 346,
+      "stat_template": "agi_physical",
+      "item_id": "snv_eleven_way_knot"
+    },
+    {
+      "name": "Whatever They Agreed On",
+      "slot": "ring",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 20,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "spell_power": 51,
+        "crit_chance_spell": 14
+      },
+      "stat_template": "str_int_hybrid",
+      "item_id": "snv_whatever_they_agreed_on"
+    },
+    {
+      "name": "Gnawed Greathelm",
+      "slot": "head",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 42,
+        "dodge_rating": 28
+      },
+      "armor_type": "plate",
+      "armor_value": 1015,
+      "stat_template": "str_physical",
+      "item_id": "snv_gnawed_greathelm"
+    },
+    {
+      "name": "Tail-End Whip",
+      "slot": "ranged",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 20,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "spell_power": 51,
+        "crit_chance_spell": 14
+      },
+      "weapon_damage_min": 213,
+      "weapon_damage_max": 289,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "snv_tail_end_whip"
+    }
+  ],
+  "The Weevil in the Good Sack": [
+    {
+      "name": "Snout Drill",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 32,
+        "agility": 32
+      },
+      "secondary_stats": {
+        "attack_power": 57,
+        "hit_rating": 19
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "snv_snout_drill"
+    },
+    {
+      "name": "Good Sack, With a Hole in It",
+      "slot": "chest",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 50
+      },
+      "secondary_stats": {
+        "healing_power": 84,
+        "mp5": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 250,
+      "stat_template": "spi_healer",
+      "item_id": "snv_good_sack,_with_a_hole_in_it"
+    },
+    {
+      "name": "Weevil-Back Pauldrons",
+      "slot": "shoulder",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 41,
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 31
+      },
+      "armor_type": "plate",
+      "armor_value": 1015,
+      "stat_template": "str_physical",
+      "item_id": "snv_weevil_back_pauldrons"
+    },
+    {
+      "name": "Flour-Dusted Wraps",
+      "slot": "wrist",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "spell_power": 66,
+        "crit_chance_spell": 18
+      },
+      "armor_type": "cloth",
+      "armor_value": 173,
+      "stat_template": "int_caster",
+      "item_id": "snv_flour_dusted_wraps"
+    }
+  ],
+  "The Hay Devil in the Loft": [
+    {
+      "name": "Pitchfork From the Rafters",
+      "slot": "two_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 71,
+        "stamina": 92
+      },
+      "secondary_stats": {
+        "defense_rating": 88,
+        "dodge_rating": 53
+      },
+      "weapon_damage_min": 339,
+      "weapon_damage_max": 459,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "snv_pitchfork_from_the_rafters"
+    },
+    {
+      "name": "Hood of Going Round",
+      "slot": "head",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 53,
+        "stamina": 53
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 677,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "snv_hood_of_going_round"
+    },
+    {
+      "name": "Wisp in a Bottle",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "spell_power": 28,
+        "crit_chance_spell": 8
+      },
+      "stat_template": "int_caster",
+      "item_id": "snv_wisp_in_a_bottle"
+    },
+    {
+      "name": "Loft-Ladder Boots",
+      "slot": "feet",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 29,
+        "agility": 29
+      },
+      "secondary_stats": {
+        "attack_power": 54,
+        "haste": 17
+      },
+      "armor_type": "leather",
+      "armor_value": 346,
+      "stat_template": "agi_physical",
+      "item_id": "snv_loft_ladder_boots"
+    }
+  ],
+  "The Flail That Nobody's Holding": [
+    {
+      "name": "Swipple",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 32,
+        "stamina": 41
+      },
+      "secondary_stats": {
+        "defense_rating": 39,
+        "dodge_rating": 24
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "snv_swipple"
+    },
+    {
+      "name": "Threshing-Floor Legplates",
+      "slot": "legs",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 82
+      },
+      "secondary_stats": {
+        "defense_rating": 45,
+        "parry_rating": 27
+      },
+      "armor_type": "plate",
+      "armor_value": 1200,
+      "stat_template": "str_physical",
+      "item_id": "snv_threshing_floor_legplates"
+    },
+    {
+      "name": "Leather Hinge",
+      "slot": "wrist",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 43,
+        "stamina": 43
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 346,
+      "stat_template": "agi_physical",
+      "item_id": "snv_leather_hinge"
+    },
+    {
+      "name": "Handle, Worn by Four Hands",
+      "slot": "two_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 221,
+        "mp5": 19
+      },
+      "weapon_damage_min": 138,
+      "weapon_damage_max": 187,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "snv_handle,_worn_by_four_hands"
+    }
+  ],
+  "The Old Woman of the Last Sheaf": [
+    {
+      "name": "Her Red Ribbon",
+      "slot": "neck",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 20,
+        "spirit": 20
+      },
+      "secondary_stats": {
+        "healing_power": 55,
+        "mp5": 4
+      },
+      "stat_template": "spi_healer",
+      "item_id": "snv_her_red_ribbon"
+    },
+    {
+      "name": "Shawl of Plaited Straw",
+      "slot": "back",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 36
+      },
+      "secondary_stats": {
+        "spell_power": 46,
+        "crit_chance_spell": 13
+      },
+      "armor_type": "cloth",
+      "armor_value": 153,
+      "stat_template": "int_caster",
+      "item_id": "snv_shawl_of_plaited_straw"
+    },
+    {
+      "name": "Sickle That Cut Her",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "agility": 37,
+        "intellect": 37
+      },
+      "secondary_stats": {
+        "attack_power": 63
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 2.6,
+      "stat_template": "agi_physical",
+      "item_id": "snv_sickle_that_cut_her"
+    },
+    {
+      "name": "Harvest Home Hauberk",
+      "slot": "chest",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 48,
+        "stamina": 62
+      },
+      "secondary_stats": {
+        "defense_rating": 37
+      },
+      "armor_type": "mail",
+      "armor_value": 800,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "snv_harvest_home_hauberk"
+    }
+  ],
+  "Mistress Soot, Who Sleeps on the Sacks": [
+    {
+      "name": "Claw Left in the Door",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "strength": 53,
+        "agility": 53
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "snv_claw_left_in_the_door"
+    },
+    {
+      "name": "Black Fur Muffler",
+      "slot": "shoulder",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 53,
+        "stamina": 53
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 423,
+      "stat_template": "agi_physical",
+      "item_id": "snv_black_fur_muffler"
+    },
+    {
+      "name": "Bell That She Won't Wear",
+      "slot": "ring",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 22,
+        "spirit": 22
+      },
+      "secondary_stats": {
+        "healing_power": 60
+      },
+      "stat_template": "spi_healer",
+      "item_id": "snv_bell_that_she_wont_wear"
+    },
+    {
+      "name": "Saucer the Size of a Shield",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 52
+      },
+      "armor_value": 1554,
+      "block_value": 181,
+      "stat_template": "str_physical",
+      "item_id": "snv_saucer_the_size_of_a_shield",
+      "secondary_stats": {
+        "dodge_rating": 30
+      }
+    }
+  ],
+  "The Gentleman in the Velvet Coat": [
+    {
+      "name": "Second-Best Velvet Waistcoat",
+      "slot": "chest",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 38,
+        "agility": 38
+      },
+      "secondary_stats": {
+        "attack_power": 68,
+        "crit_chance_physical": 20
+      },
+      "armor_type": "leather",
+      "armor_value": 500,
+      "stat_template": "agi_physical",
+      "item_id": "snv_second_best_velvet_waistcoat"
+    },
+    {
+      "name": "His Good Spade",
+      "slot": "two_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 71,
+        "stamina": 92
+      },
+      "secondary_stats": {
+        "defense_rating": 88,
+        "dodge_rating": 53
+      },
+      "weapon_damage_min": 339,
+      "weapon_damage_max": 459,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "snv_his_good_spade"
+    },
+    {
+      "name": "Spectacles He Can't See Out Of",
+      "slot": "head",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 42
+      },
+      "secondary_stats": {
+        "healing_power": 71,
+        "mp5": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 211,
+      "stat_template": "spi_healer",
+      "item_id": "snv_spectacles_he_cant_see_out_of"
+    },
+    {
+      "name": "Tunnel-Smooth Sabatons",
+      "slot": "feet",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 28,
+        "dodge_rating": 17
+      },
+      "armor_type": "plate",
+      "armor_value": 831,
+      "stat_template": "str_physical",
+      "item_id": "snv_tunnel_smooth_sabatons"
+    }
+  ],
+  "The Turnip That Got Up": [
+    {
+      "name": "Taproot Cudgel",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "intellect": 47
+      },
+      "secondary_stats": {
+        "healing_power": 69,
+        "crit_chance_spell": 18
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "snv_taproot_cudgel"
+    },
+    {
+      "name": "Leaf-Top Epaulets",
+      "slot": "shoulder",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 37,
+        "intellect": 37
+      },
+      "secondary_stats": {
+        "attack_power": 63
+      },
+      "armor_type": "mail",
+      "armor_value": 677,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "snv_leaf_top_epaulets"
+    },
+    {
+      "name": "Peel, All in One Piece",
+      "slot": "waist",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 26,
+        "stamina": 34
+      },
+      "secondary_stats": {
+        "defense_rating": 32,
+        "dodge_rating": 19
+      },
+      "armor_type": "plate",
+      "armor_value": 831,
+      "stat_template": "str_physical",
+      "item_id": "snv_peel,_all_in_one_piece"
+    },
+    {
+      "name": "Lantern Cut Out of a Turnip",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "spell_power": 38,
+        "crit_chance_spell": 10
+      },
+      "stat_template": "int_caster",
+      "item_id": "snv_lantern_cut_out_of_a_turnip"
+    }
+  ]
+}

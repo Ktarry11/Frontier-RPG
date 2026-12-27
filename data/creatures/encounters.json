@@ -22468,6 +22468,124 @@
           }
         }
       }
+    },
+    "Sunnavang": {
+      "name": "Sunnavang",
+      "open_zone": {
+        "name": "Sunnavang",
+        "creatures": {
+          "Barley Mouse": 4,
+          "Field Raven": 3,
+          "Harvest Beetle": 3,
+          "Hedge Boar": 2
+        }
+      },
+      "subzones": {
+        "Sunnavang": {
+          "name": "Sunnavang",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Lying-Down": {
+          "name": "The Lying-Down",
+          "creatures": {
+            "Barley Mouse": 4,
+            "Harvest Beetle": 3
+          }
+        },
+        "The Standing Barley": {
+          "name": "The Standing Barley",
+          "creatures": {
+            "Barley Mouse": 5,
+            "Harvest Beetle": 4,
+            "Field Raven": 1,
+            "Old Long-Whiskers": 0
+          }
+        },
+        "The Cabbage Rows": {
+          "name": "The Cabbage Rows",
+          "creatures": {
+            "Cabbage Grub": 7,
+            "Mead-Drunk Wasp": 2
+          }
+        },
+        "Tall Tom": {
+          "name": "Tall Tom",
+          "creatures": {
+            "Field Raven": 5,
+            "Mead-Drunk Wasp": 5,
+            "The Raven Who Isn't Afraid of Tom": 0
+          }
+        },
+        "The Duck Pond": {
+          "name": "The Duck Pond",
+          "creatures": {
+            "Mead-Drunk Wasp": 4,
+            "Hedge Boar": 4,
+            "What's Had the Ducks": 0
+          }
+        },
+        "The Red Acre": {
+          "name": "The Red Acre",
+          "creatures": {
+            "Red Stalk": 8
+          }
+        },
+        "The Stooks": {
+          "name": "The Stooks",
+          "creatures": {
+            "Walking Stook": 6,
+            "Barley Mouse": 3
+          }
+        },
+        "The Furrows": {
+          "name": "The Furrows",
+          "creatures": {
+            "Field Raven": 5,
+            "Hedge Boar": 3
+          }
+        },
+        "The Fallow": {
+          "name": "The Fallow",
+          "creatures": {
+            "Field Raven": 2,
+            "Harvest Beetle": 2
+          }
+        }
+      },
+      "caves": {
+        "The Tithe Barn": {
+          "name": "The Tithe Barn",
+          "creatures": {
+            "Barn Rat": 4,
+            "Handful of Chaff": 4,
+            "Red Handful": 4,
+            "Sack-Weevil": 4,
+            "Long-Tail and Company": 0,
+            "Mistress Soot, Who Sleeps on the Sacks": 0,
+            "The Flail That Nobody's Holding": 0,
+            "The Hay Devil in the Loft": 0,
+            "The Old Woman of the Last Sheaf": 0,
+            "The Weevil in the Good Sack": 0
+          }
+        },
+        "The Mole Run": {
+          "name": "The Mole Run",
+          "creatures": {
+            "Blind Worm": 4,
+            "Mole's Cousin": 4,
+            "The Gentleman in the Velvet Coat": 0
+          }
+        },
+        "The Turnip Cellar": {
+          "name": "The Turnip Cellar",
+          "creatures": {
+            "Pantry Slug": 4,
+            "Woodlouse in the Dark": 4,
+            "The Turnip That Got Up": 0
+          }
+        }
+      }
     }
   }
 }

@@ -172,6 +172,11 @@ ZONES = {
     "Vidmark": dict(
         open={"Vidmark": "handbuilt_home_vidmark"}, deeps="handbuilt_home_vidmark_deeps", dungeon=("The Hollow Reeve",),
         doors=[("Skarhavn", (40, 19), (40, 23), "cave_entrances/ent_gate_pass_cairns", (8, 7), "Vidmark", (14, 114))], biome="savanna", backgrounds={"Vidmark": "th_steppe", "Langskygge": "th_shade", "The Reeve": "th_boots", "The Mother": "th_boots", "The Drummer": "th_boots", "The Short One": "th_shins", "The Bright Side": "th_shins", "The Hollow Reeve": "th_hollow", "Under Her Apron": "th_apron", "The Short One's Quarry": "th_quarry"}, effects="VIDMARK"),
+    # one farm, and the barley's as tall as trees (docs/sunnavang_brief.md; 60)
+    "Sunnavang": dict(
+        open={"Sunnavang": "handbuilt_home_sunnavang"}, deeps="handbuilt_home_sunnavang_deeps", dungeon=("The Tithe Barn",),
+        doors=[("Durotar", (103, 38), (103, 42), "coastal_props/zeppelin_orc", (12, 8), "Sunnavang", (34, 130))], biome="savanna",
+        backgrounds={"Sunnavang": "th_farm", "The Standing Barley": "th_barley", "The Lying-Down": "th_barley", "The Red Acre": "th_red", "The Cabbage Rows": "th_cabbage", "The Furrows": "th_furrows", "The Tithe Barn": "th_barn", "The Mole Run": "th_mole", "The Turnip Cellar": "th_cellar"}, effects="SUNNAVANG"),
     # hills made out of evenings, one thin stripe of color for each (docs/arrebol_brief.md; off the Crownlands, 22-24, and open to anybody)
     "Arrebol": dict(
         open={"Arrebol": "handbuilt_home_arrebol"}, deeps="handbuilt_home_arrebol_deeps", dungeon=("The Long Evening",),

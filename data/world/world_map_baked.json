@@ -696,6 +696,12 @@
        "continent": "kalimdor"
       },
       {
+       "to": "Sunnavang",
+       "x": 103,
+       "y": 38,
+       "continent": "thunvald"
+      },
+      {
        "to": "Echo Isles",
        "x": 110,
        "y": 150,
@@ -5870,6 +5876,12 @@
        "continent": "caelora"
       },
       {
+       "to": "Skarhavn",
+       "x": 222,
+       "y": 95,
+       "continent": "thunvald"
+      },
+      {
        "to": "The Ascendant Bastions",
        "x": 230,
        "y": 87,
@@ -7460,6 +7472,20 @@
        "y": 112,
        "kind": "dungeon"
       }
+     ],
+     "next": [
+      {
+       "to": "Vidmark",
+       "x": 40,
+       "y": 19,
+       "continent": "thunvald"
+      },
+      {
+       "to": "Aurelion",
+       "x": 136,
+       "y": 213,
+       "continent": "caelora"
+      }
      ]
     },
     "Vidmark": {
@@ -7488,6 +7514,51 @@
        "x": 206,
        "y": 64,
        "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Skarhavn",
+       "x": 6,
+       "y": 112,
+       "continent": "thunvald"
+      }
+     ]
+    },
+    "Sunnavang": {
+     "w": 276,
+     "h": 232,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "sunnavang.png",
+     "ways": [
+      {
+       "to": "The Mole Run",
+       "x": 22,
+       "y": 200,
+       "kind": "cave"
+      },
+      {
+       "to": "The Tithe Barn",
+       "x": 150,
+       "y": 34,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Turnip Cellar",
+       "x": 252,
+       "y": 24,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Durotar",
+       "x": 26,
+       "y": 128,
+       "continent": "kalimdor"
       }
      ]
     }
@@ -8304,6 +8375,24 @@
    "x": 150,
    "y": 40,
    "continent": "kalimdor"
+  },
+  "The Mole Run": {
+   "zone": "Sunnavang",
+   "x": 22,
+   "y": 200,
+   "continent": "thunvald"
+  },
+  "The Tithe Barn": {
+   "zone": "Sunnavang",
+   "x": 150,
+   "y": 34,
+   "continent": "thunvald"
+  },
+  "The Turnip Cellar": {
+   "zone": "Sunnavang",
+   "x": 252,
+   "y": 24,
+   "continent": "thunvald"
   },
   "Khaz Varun, the Black Hollow": {
    "zone": "Tempest Shallows",

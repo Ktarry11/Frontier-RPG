@@ -472,11 +472,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 15
+        "intellect": 24
       },
       "secondary_stats": {
-        "spell_power": 38,
-        "crit_chance_spell": 10
+        "spell_power": 30,
+        "crit_chance_spell": 8
       },
       "stat_template": "int_caster",
       "item_id": "skv_light_it_hadnt_digested"
@@ -637,11 +637,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 22,
-        "spirit": 22
+        "intellect": 20,
+        "spirit": 20
       },
       "secondary_stats": {
-        "healing_power": 60
+        "healing_power": 55,
+        "mp5": 4
       },
       "stat_template": "spi_healer",
       "item_id": "skv_low_water_mark"

@@ -10655,6 +10655,75 @@
       ],
       "won": "It's all over. The wardens have put their spears down, and they're looking at what the rest of them have done.\n\nThe whole of Langskygge's standing in a line. They're shoulder to shoulder, four hundred of them, with their backs to the sun. Nobody told them to. There's a brewer, and there's a wheelwright, and there's a very old man on a box. And their shadows have all run together, and it's as wide as a street, and it goes right over the camp from the one end to the other.\n\nUnder the cart somebody's stopped counting. A little girl with a peeling nose comes out. She looks at the shade. She puts one toe over the line.\n\n\"It's *cold!*\" she says.",
       "objective": "vdm_they_stood_up"
+    },
+    "snv_first_night": {
+      "zone": "Sunnavang",
+      "at": [
+        46,
+        128
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Barley Mouse",
+          "Barley Mouse",
+          "Barley Mouse"
+        ],
+        [
+          "Harvest Beetle",
+          "Harvest Beetle",
+          "Barley Mouse"
+        ],
+        [
+          "Barley Mouse",
+          "Harvest Beetle",
+          "Barley Mouse",
+          "Barley Mouse"
+        ]
+      ],
+      "where": "the Lying-Down, at night",
+      "intro": "It gets dark all at once down here. The light goes up the stalks, and it goes off the top, and that's the end of it.\n\nVrakka's got everybody round the fire with their backs to it. There's a rustling in the rows. It goes along on the one side, and it stops, and then it goes along on the other.\n\n\"That's the wind,\" says Nibs.\n\n\"The wind hasn't got a *tail*, Nibs,\" says Vrakka.",
+      "between": [
+        "\"They're *mice!*\" Nibs is shouting. He sounds quite insulted. \"They're only mice! I've got mice at *home!*\"",
+        "Zenjo's hitting one of them with the stick that he was cooking on. It's as long as he is. There's a new noise out there now, a sort of a clicking, like somebody walking in very big wooden shoes."
+      ],
+      "won": "The rows have gone quiet. You can hear the fire again.\n\nThen, a long way up, and a long way off, there's a light. It's a lantern. It's swinging, the way that it does when somebody's walking, and it's as high up as a mountain. There's a voice comes down with it.\n\n\"*Hello?*\" it says. \"*Is there something in my barley?*\"\n\nNobody says anything for a bit.\n\n\"Right,\" says Vrakka, very quietly. \"Nobody bite him.\"",
+      "objective": "snv_first_night"
+    },
+    "snv_the_beat": {
+      "zone": "Sunnavang",
+      "at": [
+        220,
+        104
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Red Stalk",
+          "Red Stalk"
+        ],
+        [
+          "Red Stalk",
+          "Red Stalk",
+          "Field Raven"
+        ],
+        [
+          "Red Stalk",
+          "Red Stalk",
+          "Red Stalk",
+          "Red Stalk"
+        ]
+      ],
+      "where": "the Red Acre",
+      "intro": "You stand in the middle of it, where Sigurd told you to. It's very quiet. The ground's soft, and it's warm.\n\nIt takes you a while to notice. It's in the stalks. They're all leaning over to the north, and they're all going up and down a little bit, very slowly, together. It's like being on somebody's chest when they're asleep.\n\nThen it misses one.\n\nThe whole field stops. It holds its breath. And right at the edge of it, all along the row, some of them turn round.",
+      "between": [
+        "It's started again, and it's faster. They're pulling up their feet. They come up out of the ground with a noise like a boot out of mud.",
+        "\"I only tipped it the once!\" Sigurd's yelling from the gate. \"It was *raining!*\""
+      ],
+      "won": "That's the end of it. The last of them goes over quite gently, and it lies there with its ear to the north.\n\nThe rest of the field's going up and down again, as slow as ever. You've got your hand on your own chest. You don't know how long you've had it there.\n\nIt isn't keeping the same time. You find that you're very glad about that.",
+      "objective": "snv_the_beat"
     }
   }
 }

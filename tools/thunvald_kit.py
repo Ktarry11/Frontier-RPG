@@ -55,3 +55,16 @@ def farm(**over):
 
 FARM_TREES = {"big": [_T("cs_sky_wheat", 11), _T("cs_sky_wheat", 12)], "mid": [_T("cs_sky_wheat", 8), _T("asp_grass_tussock", 3)], "small": [_T("asp_grass_tussock", 3), _T("th_barley_sheaf", 5)], "woods": [_T("cs_sky_wheat", 12), _T("cs_sky_wheat", 13), _T("cs_sky_wheat", 10)]}
 FARM_CLUTTER = [(0.012, 18, "asp_grass_tussock", 2, K.where("asp_grass_tussock"))]
+
+
+def boreal(**over):
+    """Barskog: snow, needles and frozen ground, and trunks as wide as towers."""
+    s = dict(forest_floor=g("packed_snow", 1.0, .50, (.98, .99, 1.03)), forest_grass=("frontier_town/ground/ft_snow_powder.png", 1.0, .50, (.98, .99, 1.03)), fern_floor=g("packed_snow", .92, .55), root_earth=g("frost_soil", 1.10, .7), needle_mulch=g("pine_needles", .82), bluebell=g("birch_leaves", .98), road_centre=g("frost_soil", 1.06), road_edge=g("packed_snow", .82, .6),
+             lake_shallow=g("glacier_ice", .96), lake_deep=g("glacier_ice", .72), stream_bed=g("river_stones", .9), lake_mud=g("frost_soil", .85), beach=g("packed_snow", 1.0), wet_sand=g("frost_soil", .9),
+             rocky_ground=g("frost_soil", .98), canopy=g("pine_needles", .50, .9, (.86, .98, 1.10)), cliff_a=("worldtree/ground/wt_lichen_bark.png", .92, .82), cliff_b=("worldtree/ground/wt_root_bark.png", .80, .85))
+    s.update(over)
+    return K.sheet(**s)
+
+
+BOREAL_TREES = {"big": [_T("ps_snow_pines", 12), _T("mg_silver_birch", 13)], "mid": [_T("ps_snow_pines", 9), _T("mg_silver_birch", 9)], "small": [_T("ps_snow_pines", 6), _T("asp_ferns", 2)], "woods": [_T("ps_snow_pines", 15), _T("ps_snow_pines", 13), _T("mg_silver_birch", 14)]}
+BOREAL_CLUTTER = [(0.006, 18, "asp_grass_tussock", 2, K.where("asp_grass_tussock"))]

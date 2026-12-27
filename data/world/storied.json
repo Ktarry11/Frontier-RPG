@@ -28553,6 +28553,506 @@
    ],
    "how": "prop"
   },
+  "altimeter_thats_quite_sure": {
+   "name": "Altimeter That's Quite Sure",
+   "slot": "trinket",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 12,
+    "stamina": 7
+   },
+   "secondary_stats": {
+    "attack_power": 29
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "He's hit it with a spanner, and he's hit it with a shoe. It won't be told.",
+   "identity": "agility",
+   "icon_id": "gear_inv_jewelry_talisman_05",
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "haste": 0.2
+   },
+   "does": [
+    "hit:again",
+    "Nine Thousand Feet",
+    null
+   ],
+   "zone": "Sunnavang",
+   "place": "The Lying-Down",
+   "x": 23,
+   "y": 113,
+   "scene": "It's in the ashes under the front end, and it's still ticking.",
+   "asked": [
+    "The Lying-Down",
+    "zeppelin~crate~barrel~wreck",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "giants_darning_needle": {
+   "name": "Giant's Darning Needle",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "polearm",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 21,
+    "stamina": 12
+   },
+   "secondary_stats": {
+    "attack_power": 54
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It's got a bit of blue wool in the eye of it. You don't like to take that out.",
+   "identity": "strength",
+   "icon_id": "gear_epic_polearm_2",
+   "weapon_damage_min": 182,
+   "weapon_damage_max": 247,
+   "attack_speed": 3.3,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "hit_rating": 0.2
+   },
+   "does": [
+    "hit:sunder",
+    "In Blue, at the Thumb",
+    null
+   ],
+   "zone": "Sunnavang",
+   "place": "The Standing Barley",
+   "x": 72,
+   "y": 34,
+   "scene": "It's stuck upright in the ground between two rows, so that he'd be able to find it again.",
+   "asked": [
+    "The Standing Barley",
+    "wheat",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "spoon_from_your_own_drawer": {
+   "name": "Spoon From Your Own Drawer",
+   "slot": "off_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "shield",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 20,
+    "strength": 8
+   },
+   "secondary_stats": {
+    "block_value": 19
+   },
+   "armor_value": 612,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "She said to leave the one, in case you got hungry in the night.",
+   "identity": "shield_tank",
+   "icon_id": "gear_inv_shield_02",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 71,
+   "mix": {
+    "stamina": 0.417,
+    "strength": 0.233,
+    "defense_rating": 0.183,
+    "block_rating": 0.167
+   },
+   "does": [
+    "block:ward",
+    "It's Lovely and Dry",
+    null
+   ],
+   "zone": "Sunnavang",
+   "place": "Sunnavang",
+   "x": 141,
+   "y": 67,
+   "scene": "It's leaning up against the leg of the long table, and somebody's polished it.",
+   "asked": [
+    "Sunnavang",
+    "table~pit~barrel",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "egg_six_years_of_them": {
+   "name": "Egg, Six Years of Them",
+   "slot": "neck",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 8,
+    "intellect": 7
+   },
+   "secondary_stats": {
+    "healing_power": 37
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It's only a bit of shell on a string. She made it when she was twelve.",
+   "identity": "healer",
+   "icon_id": "gear_inv_jewelry_necklace_10",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
+   },
+   "does": [
+    "heal:mana",
+    "I Don't Even Like Eggs",
+    null
+   ],
+   "zone": "Sunnavang",
+   "place": "Sunnavang",
+   "x": 111,
+   "y": 75,
+   "scene": "It's hung on the handle of a cart, round the back, where her mother wouldn't see it.",
+   "asked": [
+    "Sunnavang",
+    "hive~sheaf~cart",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "trowel_never_used_on_anybody": {
+   "name": "Trowel, Never Used on Anybody",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "dagger",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 14,
+    "stamina": 8
+   },
+   "secondary_stats": {
+    "attack_power": 35
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "She'd like it known that they were all quite dead when she met them.",
+   "identity": "agility",
+   "icon_id": "gear_inv_throwingknife_01",
+   "weapon_damage_min": 104,
+   "weapon_damage_max": 141,
+   "attack_speed": 1.8,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "swing:mark",
+    "Thirty Years in Brill",
+    null
+   ],
+   "zone": "Sunnavang",
+   "place": "The Cabbage Rows",
+   "x": 205,
+   "y": 50,
+   "scene": "It's in the soil at the foot of a cabbage, next to a very small umbrella stand.",
+   "asked": [
+    "The Cabbage Rows",
+    "cabbage~cart~kettle",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "sixty_years_of_hoarse": {
+   "name": "Sixty Years of Hoarse",
+   "slot": "off_hand",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 24
+   },
+   "secondary_stats": {
+    "spell_power": 54
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It's a speaking-trumpet. It's got a dent in it, where he threw it at the one on the hat.",
+   "identity": "caster",
+   "icon_id": "gear_inv_tome_3",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "spell:slow",
+    "HOY!",
+    null
+   ],
+   "zone": "Sunnavang",
+   "place": "Tall Tom",
+   "x": 105,
+   "y": 99,
+   "scene": "It's lying in the clover at the bottom of Tall Tom, and there's a feather sticking out of the end.",
+   "asked": [
+    "Tall Tom",
+    "scarecrow~hive",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "twelfth_ducks_little_hat": {
+   "name": "Twelfth Duck's Little Hat",
+   "slot": "head",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 21,
+    "agility": 14
+   },
+   "secondary_stats": {
+    "dodge_rating": 10
+   },
+   "armor_value": 166,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It's got a chin strap. You can't think who'd have tied it.",
+   "identity": "bear",
+   "icon_id": "gear_inv_helmet_25",
+   "mix": {
+    "stamina": 0.417,
+    "agility": 0.267,
+    "dodge_rating": 0.15,
+    "defense_rating": 0.167
+   },
+   "does": [
+    "dodge:mend",
+    "In There for a Very Long Time",
+    null
+   ],
+   "zone": "Sunnavang",
+   "place": "The Duck Pond",
+   "x": 148,
+   "y": 147,
+   "scene": "It's on the bank, drying out, and he's standing next to it, and he's thinking it over.",
+   "asked": [
+    "The Duck Pond",
+    "logs~reed",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "sigurds_spoon_put_down": {
+   "name": "Sigurd's Spoon, Put Down",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "mace_1h",
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 15,
+    "intellect": 12
+   },
+   "secondary_stats": {
+    "healing_power": 65
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It's worn down on the one side. That's thirty years of being careful.",
+   "identity": "healer",
+   "icon_id": "gear_epic_mace_1h_2",
+   "weapon_damage_min": 135,
+   "weapon_damage_max": 183,
+   "attack_speed": 2.7,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "heal:linger",
+    "He'll Have to Get Another Man",
+    null
+   ],
+   "zone": "Sunnavang",
+   "place": "The Red Acre",
+   "x": 201,
+   "y": 107,
+   "scene": "It's on the ground by the gatepost, and he's put a stone on it.",
+   "asked": [
+    "The Red Acre",
+    "jars~heap~cart",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "string_with_a_better_knot": {
+   "name": "String With a Better Knot",
+   "slot": "waist",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "agility": 11,
+    "intellect": 9
+   },
+   "secondary_stats": {
+    "attack_power": 35
+   },
+   "armor_value": 136,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It took him all day to work it out, and he's shown it to everybody.",
+   "identity": "hunter",
+   "icon_id": "gear_inv_belt_06",
+   "mix": {
+    "agility": 0.3,
+    "intellect": 0.167,
+    "stamina": 0.15,
+    "attack_power": 0.217,
+    "spell_power": 0.167
+   },
+   "does": [
+    "hit:stat",
+    "A Proper Job",
+    "agility"
+   ],
+   "zone": "Sunnavang",
+   "place": "The Stooks",
+   "x": 68,
+   "y": 177,
+   "scene": "It's round the middle of a stook, and the stook's looking quite cross about it.",
+   "asked": [
+    "The Stooks",
+    "sheaf~stook~haystack",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "hognis_straight_eye": {
+   "name": "Hogni's Straight Eye",
+   "slot": "ring",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 12,
+    "stamina": 7
+   },
+   "secondary_stats": {
+    "attack_power": 29
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "You don't look at your feet. You find that it works for nearly everything.",
+   "identity": "strength",
+   "icon_id": "gear_inv_jewelry_ring_26",
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "hit:strike",
+    "Look at the Far Hedge",
+    "nature"
+   ],
+   "zone": "Sunnavang",
+   "place": "The Furrows",
+   "x": 128,
+   "y": 199,
+   "scene": "It's where he was sitting, by the edge, and there's a dinner plate next to it.",
+   "asked": [
+    "The Furrows",
+    "anchor~logs~barrel",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "loaf_for_one": {
+   "name": "Loaf for One",
+   "slot": "trinket",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 8,
+    "intellect": 7
+   },
+   "secondary_stats": {
+    "healing_power": 37
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "There's nothing else in it. You wouldn't think that it'd go so far.",
+   "identity": "healer",
+   "icon_id": "gear_inv_jewelry_talisman_12",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "heal:share",
+    "It's Only Bread",
+    null
+   ],
+   "zone": "Sunnavang",
+   "place": "The Fallow",
+   "x": 241,
+   "y": 185,
+   "scene": "It's on a flat stone by the old man's door, for the birds.",
+   "asked": [
+    "The Fallow",
+    "cottage~hive~runestone",
+    "rare"
+   ],
+   "how": "prop"
+  },
   "grunt_mazkars_elf_phrasebook": {
    "name": "Grunt Mazkar's Elf Phrasebook",
    "slot": "off_hand",
@@ -58081,6 +58581,49 @@
    ],
    "how": "prop"
   },
+  "stone_about_a_worm": {
+   "name": "Stone About a Worm",
+   "slot": "off_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "intellect": 18
+   },
+   "secondary_stats": {
+    "spell_power": 42
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "You go round it with your thumb. It's a sad one, and then it isn't.",
+   "identity": "caster",
+   "icon_id": "gear_inv_idol_1",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "spirit": 0.2
+   },
+   "does": [
+    "spell:mana",
+    "Do You Read?",
+    null
+   ],
+   "zone": "The Mole Run",
+   "place": "The Library",
+   "x": 79,
+   "y": 51,
+   "scene": "It's on the end of the bottom shelf, and he's left a gap so that he'll know where it goes.",
+   "asked": [
+    "The Library",
+    "statue~torch",
+    "rare"
+   ],
+   "how": "prop"
+  },
   "pilgrims_pebble_carried_all_the_way": {
    "name": "Pilgrim's Pebble, Carried All the Way",
    "slot": "neck",
@@ -71689,6 +72232,145 @@
     "The Millwater Isles",
     "cart~cluster~gate",
     "uncommon"
+   ],
+   "how": "prop"
+  },
+  "minutes_of_the_last_meeting": {
+   "name": "Minutes of the Last Meeting",
+   "slot": "ranged",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "wand",
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 17
+   },
+   "secondary_stats": {
+    "spell_power": 39
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It's a stick with eleven sets of tooth marks on it, and they've all signed.",
+   "identity": "caster",
+   "icon_id": "gear_epic_wand_3",
+   "weapon_damage_min": 115,
+   "weapon_damage_max": 155,
+   "attack_speed": 1.8,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "spell:splash",
+    "It's Always Unanimous",
+    null
+   ],
+   "zone": "The Tithe Barn",
+   "place": "Under the Boards",
+   "x": 50,
+   "y": 137,
+   "scene": "It's down in a crack between two boards, and there's a tail going past it.",
+   "asked": [
+    "Under the Boards",
+    "crate~barrel~sheaf",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "her_seat_by_the_fire": {
+   "name": "Her Seat by the Fire",
+   "slot": "back",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 11,
+    "intellect": 9
+   },
+   "secondary_stats": {
+    "healing_power": 47
+   },
+   "armor_value": 78,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It's a shawl. It's been put round her every year by somebody who meant it.",
+   "identity": "healer",
+   "icon_id": "gear_epic_back_cloth_1",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "heal:ward",
+    "Stay With Us, It's Cold Out",
+    null
+   ],
+   "zone": "The Tithe Barn",
+   "place": "The Last Bay",
+   "x": 163,
+   "y": 126,
+   "scene": "It's folded over the back of a very small chair, a little way out of the light.",
+   "asked": [
+    "The Last Bay",
+    "sheaf~jars",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "lid_that_it_knocked_on": {
+   "name": "Lid That It Knocked On",
+   "slot": "off_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "shield",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 20,
+    "strength": 8
+   },
+   "secondary_stats": {
+    "block_value": 19
+   },
+   "armor_value": 612,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "There's a dent in the middle. It's been hit from the wrong side.",
+   "identity": "shield_tank",
+   "icon_id": "gear_inv_shield_02",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 71,
+   "mix": {
+    "stamina": 0.417,
+    "strength": 0.233,
+    "defense_rating": 0.183,
+    "hit_rating": 0.167
+   },
+   "does": [
+    "block:strike",
+    "Is That Stairs?",
+    "nature"
+   ],
+   "zone": "The Turnip Cellar",
+   "place": "The Long Shelves",
+   "x": 46,
+   "y": 80,
+   "scene": "It's rolled all the way to the end of the shelves, and it's still going round.",
+   "asked": [
+    "The Long Shelves",
+    "jars~barrel~crate",
+    "rare"
    ],
    "how": "prop"
   },

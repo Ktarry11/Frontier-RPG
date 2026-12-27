@@ -3,6 +3,7 @@
   "mark": "frontier_mark",
   "heroic_only_chance": 0.2,
   "heroic_only": {
+    "The Old Woman of the Last Sheaf": "snv_handful_from_before",
     "What He'd Rather You Didn't Know": "vdm_looked_after",
     "Hraudung, Who Wouldn't Turn Back": "skv_way_enough",
     "The Night Underneath": "arr_one_nights_worth",
@@ -6933,6 +6934,30 @@
       "bound": true,
       "never_drops": true,
       "set_id": "fq_binders_covenant"
+    },
+    "snv_handful_from_before": {
+      "name": "The Handful in the Middle",
+      "slot": "neck",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "healing_power": 37,
+        "crit_chance_spell": 11
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 13709,
+      "flavor_text": "It's a few plain seeds in a twist of cloth. She'd carried them through every winter that there's been.",
+      "identity": "healer_crit",
+      "icon_id": "gear_epic_hx_reserve_neck_1",
+      "heroic_only": "The Old Woman of the Last Sheaf",
+      "bound": true
     },
     "vdm_looked_after": {
       "name": "Shade Enough for Two",

@@ -1317,11 +1317,12 @@
           "weapon_type": "mace_1h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 12,
-            "stamina": 7
+            "strength": 15,
+            "stamina": 9
           },
           "secondary_stats": {
-            "attack_power": 32
+            "attack_power": 22,
+            "crit_chance_physical": 7
           },
           "armor_value": 0,
           "required_level": 60,
@@ -1342,11 +1343,12 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 15,
-            "stamina": 8
+            "strength": 18,
+            "stamina": 10
           },
           "secondary_stats": {
-            "attack_power": 38
+            "attack_power": 26,
+            "crit_chance_physical": 8
           },
           "armor_value": 185,
           "required_level": 60,
@@ -1363,11 +1365,12 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 11,
-            "spirit": 8
+            "intellect": 14,
+            "spirit": 10
           },
           "secondary_stats": {
-            "healing_power": 45
+            "healing_power": 34,
+            "mp5": 3
           },
           "armor_value": 92,
           "required_level": 60,

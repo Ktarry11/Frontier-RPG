@@ -5223,7 +5223,9 @@
         "worn_by": [
           "Beetle That Got Into the Warm",
           "Beetle in the Socket",
-          "Bone-Boring Beetle"
+          "Bone-Boring Beetle",
+          "Sack-Weevil",
+          "Woodlouse in the Dark"
         ]
       },
       "icon_id": "col_charm_insect",
@@ -9643,6 +9645,7 @@
         "worn_by": [
           "Carrion Fly",
           "Honeywing Wasp",
+          "Mead-Drunk Wasp",
           "Pipe Stinger"
         ]
       },
@@ -46849,6 +46852,26 @@
       "needs_art": false
     },
     {
+      "id": "form_th_barley_mouse",
+      "name": "Charm of the Barley Mouse",
+      "kind": "form",
+      "price": 3330000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Barley Mouse.",
+      "effect": {
+        "form_id": "form_th_barley_mouse",
+        "form_name": "Barley Mouse",
+        "sprite": "assets/creatures/th_barley_mouse.png",
+        "worn_by": [
+          "Barley Mouse",
+          "Barn Rat"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_barley_mouse",
+      "needs_art": false
+    },
+    {
       "id": "form_th_berserker",
       "name": "Charm of the Hookman of Skarde's",
       "kind": "form",
@@ -46865,6 +46888,63 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_th_berserker",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_blind_worm",
+      "name": "Charm of the Blind Worm",
+      "kind": "form",
+      "price": 2840000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Blind Worm.",
+      "effect": {
+        "form_id": "form_th_blind_worm",
+        "form_name": "Blind Worm",
+        "sprite": "assets/creatures/th_blind_worm.png",
+        "worn_by": [
+          "Blind Worm"
+        ]
+      },
+      "icon_id": "col_charm_serpent",
+      "art": "col_form_th_blind_worm",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_bog_boar",
+      "name": "Charm of the Hedge Boar",
+      "kind": "form",
+      "price": 2280000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Hedge Boar.",
+      "effect": {
+        "form_id": "form_th_bog_boar",
+        "form_name": "Hedge Boar",
+        "sprite": "assets/creatures/th_bog_boar.png",
+        "worn_by": [
+          "Hedge Boar"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_th_bog_boar",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_boss_barncat",
+      "name": "Charm of Mistress Soot, Who Sleeps on the Sacks",
+      "kind": "form",
+      "price": 4390000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Mistress Soot, Who Sleeps on the Sacks, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_boss_barncat",
+        "form_name": "Mistress Soot, Who Sleeps on the Sacks",
+        "sprite": "assets/creatures/th_boss_barncat.png",
+        "worn_by": [
+          "Mistress Soot, Who Sleeps on the Sacks"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_boss_barncat",
       "needs_art": false
     },
     {
@@ -46925,6 +47005,44 @@
       "needs_art": false
     },
     {
+      "id": "form_th_boss_flail",
+      "name": "Charm of The Flail That Nobody's Holding",
+      "kind": "form",
+      "price": 6240000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Flail That Nobody's Holding, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_boss_flail",
+        "form_name": "The Flail That Nobody's Holding",
+        "sprite": "assets/creatures/th_boss_flail.png",
+        "worn_by": [
+          "The Flail That Nobody's Holding"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_boss_flail",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_boss_haydevil",
+      "name": "Charm of The Hay Devil in the Loft",
+      "kind": "form",
+      "price": 5390000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Hay Devil in the Loft, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_boss_haydevil",
+        "form_name": "The Hay Devil in the Loft",
+        "sprite": "assets/creatures/th_boss_haydevil.png",
+        "worn_by": [
+          "The Hay Devil in the Loft"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_boss_haydevil",
+      "needs_art": false
+    },
+    {
       "id": "form_th_boss_heart",
       "name": "Charm of The Heart They Gave Him",
       "kind": "form",
@@ -46941,6 +47059,44 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_th_boss_heart",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_boss_lastsheaf",
+      "name": "Charm of The Old Woman of the Last Sheaf",
+      "kind": "form",
+      "price": 3270000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Old Woman of the Last Sheaf, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_boss_lastsheaf",
+        "form_name": "The Old Woman of the Last Sheaf",
+        "sprite": "assets/creatures/th_boss_lastsheaf.png",
+        "worn_by": [
+          "The Old Woman of the Last Sheaf"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_boss_lastsheaf",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_boss_longtail",
+      "name": "Charm of Long-Tail and Company",
+      "kind": "form",
+      "price": 6350000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Long-Tail and Company, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_boss_longtail",
+        "form_name": "Long-Tail and Company",
+        "sprite": "assets/creatures/th_boss_longtail.png",
+        "worn_by": [
+          "Long-Tail and Company"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_boss_longtail",
       "needs_art": false
     },
     {
@@ -46982,6 +47138,82 @@
       "needs_art": false
     },
     {
+      "id": "form_th_boss_turnip",
+      "name": "Charm of The Turnip That Got Up",
+      "kind": "form",
+      "price": 6750000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Turnip That Got Up, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_boss_turnip",
+        "form_name": "The Turnip That Got Up",
+        "sprite": "assets/creatures/th_boss_turnip.png",
+        "worn_by": [
+          "The Turnip That Got Up"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_boss_turnip",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_boss_velvet",
+      "name": "Charm of The Gentleman in the Velvet Coat",
+      "kind": "form",
+      "price": 5530000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Gentleman in the Velvet Coat, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_boss_velvet",
+        "form_name": "The Gentleman in the Velvet Coat",
+        "sprite": "assets/creatures/th_boss_velvet.png",
+        "worn_by": [
+          "The Gentleman in the Velvet Coat"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_boss_velvet",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_boss_weevil",
+      "name": "Charm of The Weevil in the Good Sack",
+      "kind": "form",
+      "price": 6330000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Weevil in the Good Sack, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_boss_weevil",
+        "form_name": "The Weevil in the Good Sack",
+        "sprite": "assets/creatures/th_boss_weevil.png",
+        "worn_by": [
+          "The Weevil in the Good Sack"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_boss_weevil",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_cabbage_grub",
+      "name": "Charm of the Cabbage Grub",
+      "kind": "form",
+      "price": 2540000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Cabbage Grub.",
+      "effect": {
+        "form_id": "form_th_cabbage_grub",
+        "form_name": "Cabbage Grub",
+        "sprite": "assets/creatures/th_cabbage_grub.png",
+        "worn_by": [
+          "Cabbage Grub"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_cabbage_grub",
+      "needs_art": false
+    },
+    {
       "id": "form_th_captain",
       "name": "Charm of Skarde Hook-Hand",
       "kind": "form",
@@ -47018,6 +47250,44 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_th_carver",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_cellar_slug",
+      "name": "Charm of the Pantry Slug",
+      "kind": "form",
+      "price": 3300000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Pantry Slug.",
+      "effect": {
+        "form_id": "form_th_cellar_slug",
+        "form_name": "Pantry Slug",
+        "sprite": "assets/creatures/th_cellar_slug.png",
+        "worn_by": [
+          "Pantry Slug"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_cellar_slug",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_chaff",
+      "name": "Charm of the Handful of Chaff",
+      "kind": "form",
+      "price": 3050000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Handful of Chaff.",
+      "effect": {
+        "form_id": "form_th_chaff",
+        "form_name": "Handful of Chaff",
+        "sprite": "assets/creatures/th_chaff.png",
+        "worn_by": [
+          "Handful of Chaff"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_chaff",
       "needs_art": false
     },
     {
@@ -47156,6 +47426,25 @@
       "needs_art": false
     },
     {
+      "id": "form_th_harvest_beetle",
+      "name": "Charm of the Harvest Beetle",
+      "kind": "form",
+      "price": 2590000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Harvest Beetle.",
+      "effect": {
+        "form_id": "form_th_harvest_beetle",
+        "form_name": "Harvest Beetle",
+        "sprite": "assets/creatures/th_harvest_beetle.png",
+        "worn_by": [
+          "Harvest Beetle"
+        ]
+      },
+      "icon_id": "col_charm_insect",
+      "art": "col_form_th_harvest_beetle",
+      "needs_art": false
+    },
+    {
       "id": "form_th_high_keeper",
       "name": "Charm of Keeper Aldis of the Polish",
       "kind": "form",
@@ -47172,6 +47461,25 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_th_high_keeper",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_moles_cousin",
+      "name": "Charm of the Mole's Cousin",
+      "kind": "form",
+      "price": 3330000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Mole's Cousin.",
+      "effect": {
+        "form_id": "form_th_moles_cousin",
+        "form_name": "Mole's Cousin",
+        "sprite": "assets/creatures/th_moles_cousin.png",
+        "worn_by": [
+          "Mole's Cousin"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_moles_cousin",
       "needs_art": false
     },
     {
@@ -47206,6 +47514,7 @@
         "sprite": "assets/creatures/th_ragged_raven.png",
         "worn_by": [
           "Cellar Raven",
+          "Field Raven",
           "Rack Raven"
         ]
       },
@@ -47309,6 +47618,25 @@
       "needs_art": false
     },
     {
+      "id": "form_th_rare_pond",
+      "name": "Charm of What's Had the Ducks",
+      "kind": "form",
+      "price": 4410000,
+      "rarity": "epic",
+      "blurb": "Walk the map as What's Had the Ducks, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_rare_pond",
+        "form_name": "What's Had the Ducks",
+        "sprite": "assets/creatures/th_rare_pond.png",
+        "worn_by": [
+          "What's Had the Ducks"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_rare_pond",
+      "needs_art": false
+    },
+    {
       "id": "form_th_rare_ram",
       "name": "Charm of Old Thunderhoof",
       "kind": "form",
@@ -47328,6 +47656,25 @@
       "needs_art": false
     },
     {
+      "id": "form_th_rare_raven",
+      "name": "Charm of The Raven Who Isn't Afraid of Tom",
+      "kind": "form",
+      "price": 7310000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Raven Who Isn't Afraid of Tom, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_rare_raven",
+        "form_name": "The Raven Who Isn't Afraid of Tom",
+        "sprite": "assets/creatures/th_rare_raven.png",
+        "worn_by": [
+          "The Raven Who Isn't Afraid of Tom"
+        ]
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_th_rare_raven",
+      "needs_art": false
+    },
+    {
       "id": "form_th_rare_ray",
       "name": "Charm of The One He Told Them About",
       "kind": "form",
@@ -47344,6 +47691,45 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_th_rare_ray",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_rare_whiskers",
+      "name": "Charm of Old Long-Whiskers",
+      "kind": "form",
+      "price": 5560000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Old Long-Whiskers, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_rare_whiskers",
+        "form_name": "Old Long-Whiskers",
+        "sprite": "assets/creatures/th_rare_whiskers.png",
+        "worn_by": [
+          "Old Long-Whiskers"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_rare_whiskers",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_red_stalk",
+      "name": "Charm of the Red Stalk",
+      "kind": "form",
+      "price": 2580000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Red Stalk.",
+      "effect": {
+        "form_id": "form_th_red_stalk",
+        "form_name": "Red Stalk",
+        "sprite": "assets/creatures/th_red_stalk.png",
+        "worn_by": [
+          "Red Handful",
+          "Red Stalk"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_red_stalk",
       "needs_art": false
     },
     {
@@ -47538,6 +47924,25 @@
       },
       "icon_id": "col_charm_beast",
       "art": "col_form_th_stone_boar",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_stook",
+      "name": "Charm of the Walking Stook",
+      "kind": "form",
+      "price": 2930000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Walking Stook.",
+      "effect": {
+        "form_id": "form_th_stook",
+        "form_name": "Walking Stook",
+        "sprite": "assets/creatures/th_stook.png",
+        "worn_by": [
+          "Walking Stook"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_stook",
       "needs_art": false
     },
     {

@@ -69,9 +69,11 @@ _THUNVALD = ("fallen_bluff", "unbound")
 ZONE_NEEDS_RAID = {z: _THUNVALD for z in (
     "Skarhavn", "The Upturned Keel", "The Salting Cellar", "The Bell Pool",          # docs/skarhavn_brief.md
     "Vidmark", "The Hollow Reeve", "Under Her Apron", "The Short One's Quarry",          # docs/vidmark_brief.md
+    "Sunnavang", "The Tithe Barn", "The Mole Run", "The Turnip Cellar",          # docs/sunnavang_brief.md
 )}
 #: what each of the ways in looks like until then
 _RAID_REFUSALS = {
+    "Sunnavang": "There's a zeppelin tied up here that hasn't got a number on it. You get as far as the ladder, and a goblin leans out. \"We go at noon,\" he says. You wait until noon. \"We go when it *clears,*\" he says, and he looks at the sky, and he pulls up the ladder. There's one very big cloud up there, and it hasn't moved all day.",
     "Skarhavn": "There's a little skiff tied up here, and a sign that says to help yourself. You take it out past the last of the lamps, and you sit there for an hour with the wind in your ears. Something very big goes by, a long way over your head. It doesn't stop.",
 }
 
@@ -106,6 +108,7 @@ _PRESTIGE_REFUSALS = {
 
 #: Where a player who is in a gated zone without the level for it (prestige) is put: outside its front door.
 ZONE_FALLBACK = {
+    **{z: ("Durotar", 103, 42) for z in ("Sunnavang", "The Tithe Barn", "The Mole Run", "The Turnip Cellar")},
     **{z: ("Aurelion", 222, 98) for z in ("Skarhavn", "The Upturned Keel", "The Salting Cellar", "The Bell Pool", "Vidmark", "The Hollow Reeve", "Under Her Apron", "The Short One's Quarry")},
     **{z: ("The Undelivered", 148, 16) for z in ("Erythra", "The Warmworks", "The Long Flue", "The Cold Cellar")},
     **{z: ("Central Barrens", 176, 136) for z in ("Nadir", "The Well of Embers", "The Deepest Well", "The Kodo Road")},

@@ -8,11 +8,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "strength": 41,
-        "stamina": 52
+        "strength": 32,
+        "stamina": 41
       },
       "secondary_stats": {
-        "defense_rating": 31
+        "defense_rating": 39,
+        "dodge_rating": 24
       },
       "armor_type": "plate",
       "armor_value": 1015,
@@ -402,9 +403,11 @@
       "rarity": "rare",
       "required_level": 60,
       "weapon_type": "staff",
-      "primary_stats": {},
+      "primary_stats": {
+        "spirit": 34
+      },
       "secondary_stats": {
-        "healing_power": 221,
+        "healing_power": 186,
         "mp5": 19
       },
       "weapon_damage_min": 138,
@@ -492,10 +495,13 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 38,
-        "stamina": 38
+        "intellect": 20,
+        "stamina": 20
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 51,
+        "crit_chance_spell": 14
+      },
       "stat_template": "str_int_hybrid",
       "item_id": "vdm_red_pebble,_still_warm"
     }
@@ -529,11 +535,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "stamina": 52
+        "stamina": 64
       },
       "secondary_stats": {
-        "defense_rating": 42,
-        "dodge_rating": 28
+        "defense_rating": 34,
+        "dodge_rating": 20
       },
       "armor_type": "plate",
       "armor_value": 1015,
@@ -547,11 +553,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 50
+        "intellect": 59
       },
       "secondary_stats": {
-        "healing_power": 84,
-        "mp5": 7
+        "healing_power": 81,
+        "mp5": 6
       },
       "armor_type": "cloth",
       "armor_value": 250,

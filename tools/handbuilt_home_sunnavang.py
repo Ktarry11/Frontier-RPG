@@ -72,8 +72,8 @@ NPC_POSITIONS = {"snv_innkeeper": (120, 52), "snv_shop": (166, 50), "snv_smith":
 SUBZONES = [("The Lying-Down", 14, 98, 56, 48, None), ("Sunnavang", 100, 20, 84, 56, None), ("The Cabbage Rows", 194, 8, 74, 58, None), ("Tall Tom", 98, 90, 50, 62, None), ("The Duck Pond", 148, 90, 38, 62, None), ("The Red Acre", 196, 74, 72, 70, None), ("The Stooks", 8, 166, 82, 58, None), ("The Furrows", 98, 162, 86, 62, None), ("The Fallow", 194, 154, 74, 68, None), ("The Standing Barley", 8, 8, 82, 150, None)]
 NO_TREES = [(140, 48, 46, 30), (140, 120, 48, 34), (140, 192, 46, 34), (232, 190, 40, 36), (46, 196, 44, 32), (42, 122, 28, 24), (232, 38, 40, 30), (232, 110, 40, 38)]
 CHEST_SPOTS = [(18, 20), (78, 150), (108, 220), (262, 214), (206, 60), (262, 82), (12, 90), (180, 96)]
-NPCS = {"cabbage": (228, 44), "tom": (128, 124), "pond": (150, 142), "red": (206, 118), "fallow": (230, 196), "furrow": (124, 214), "stook": (54, 200)}
-SPOTS = {"crash": [46, 128], "crash_b": [58, 122], "yard": [142, 60], "tom": [140, 126], "pond": [146, 128], "red_a": [220, 104], "red_b": [250, 126], "fallow": [244, 200], "fallow_b": [212, 178], "furrow": [126, 206], "furrow_b": [156, 180], "stook": [44, 188], "stook_b": [74, 208], "cab": [216, 28], "cab_b": [246, 52], "row_a": [30, 50], "row_b": [62, 34], "row_c": [30, 78]}
+NPCS = {"cabbage": (228, 44), "tom": (128, 124), "pond": (150, 142), "red": (206, 116), "fallow": (230, 196), "furrow": (124, 214), "stook": (54, 200)}
+SPOTS = {"crash": [46, 128], "crash_b": [58, 122], "yard": [142, 60], "tom": [140, 126], "pond": [146, 128], "red_a": [220, 104], "red_b": [250, 126], "fallow": [244, 200], "fallow_b": [212, 178], "furrow": [126, 206], "furrow_b": [156, 180], "stook": [44, 188], "stook_b": [74, 208], "cab": [216, 28], "cab_b": [246, 52], "row_a": [30, 50], "row_b": [62, 37], "row_c": [30, 78]}
 
 
 def _barley(L):

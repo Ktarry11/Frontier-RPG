@@ -190,7 +190,58 @@ def quarry():
     return stand(floor(_walled("scree", "marble_sand", (1.0, .97, .90), .60, .62), "marble_sand", .60, 5, 1.0, .6), [("sn_scaffold", .20, .74, .62, .06), ("sn_scaffold", .84, .74, .52, .08), ("cs_salvaged_blocks", .52, .72, .22, .10), ("th_stone_face", .66, .68, .26, .18)])
 
 
-ALL = dict(steppe=steppe, shade=shade, boots=boots, shins=shins, hollow=hollow, apron=apron, quarry=quarry, fjord=fjord, shingle=shingle, edge=edge, fell=fell, keel=keel, salt=salt, pool=pool)
+def _barley_wood(px, name="cs_sky_wheat", foot=.70, n=7):
+    rows = [(name, (i + .5) / n + (.02 if i % 2 else -.02), foot - .06, .78 + .05 * (i % 3), .34) for i in range(n)] + [(name, x, foot + .10, 1.05, .04) for x in (.04, .96)]
+    return stand(px, rows)
+
+
+def farm():
+    return stand(floor(_plain((.98, .92, .72)), "rutted_path", .60, 4, 1.1), [("cs_sky_wheat", .06, .62, .16, .3), ("cs_sky_wheat", .16, .62, .17, .3), ("cs_sky_wheat", .26, .62, .16, .3), ("th_barn", .76, .70, .56, .06), ("th_longhouse", .40, .67, .32, .14), ("th_barley_sheaf", .54, .76, .24, .0), ("th_giant_cart", .14, .80, .26, .0)])
+
+
+def barley():
+    px = floor(_plain((1.0, .90, .62), (.50, .62, .72)), "gold_grass", .62, 4, .95)
+    px = _barley_wood(px)
+    px[..., 2] = np.minimum(px[..., 2], px[..., 1] * .82)                  # the last of the pink off the edges of the cutouts
+    return np.clip(px * np.array((.94, .90, .84), np.float32), 0, 1)
+
+
+def red():
+    px = floor(_plain((.92, .66, .52), (.34, .26, .36)), "red_clay", .62, 4, .95)
+    px = _barley_wood(px, "th_red_barley", .70, 6)
+    px[..., 2] = np.minimum(px[..., 2], px[..., 1] * .95)
+    return np.clip(px * np.array((.96, .86, .84), np.float32), 0, 1)
+
+
+def cabbage():
+    return stand(floor(_plain(), "plowed", .60, 4, 1.15), [("cs_sky_cabbage", .16, .70, .44, .12), ("cs_sky_cabbage", .84, .72, .50, .06), ("cs_sky_cabbage", .52, .64, .22, .30), ("cs_sky_cabbage", .66, .63, .18, .34), ("cs_sky_cabbage", .36, .63, .18, .34)])
+
+
+def furrows():
+    return stand(floor(_plain((.92, .92, .90), (.30, .44, .70)), "plowed", .58, 3, 1.2), [("ek_scarecrow", .78, .62, .46, .24), ("th_great_anchor", .20, .74, .46, .02), ("th_barrel_and_mug", .92, .78, .18, .0)])
+
+
+def barn():
+    px = _walled("log_wall", "tarred_planks", (1.45, 1.12, .74), .60, .60, (3, 6))
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+    for c in (.20, .42, .66, .88):                         # sun through the boards, and the dust going through it
+        t = x / W - c - (y / H) * .16
+        px = px + (np.exp(-(t / .016) ** 2) * np.clip(1 - y / H * .9, 0, 1) * .34)[..., None] * np.array((1.0, .86, .54), np.float32)
+    return stand(np.clip(px, 0, 1), [("cs_haystack", .16, .74, .50, .08), ("th_barrel_and_mug", .86, .76, .44, .06), ("th_barley_sheaf", .66, .70, .42, .14), ("th_barley_sheaf", .36, .68, .34, .2)])
+
+
+def mole():
+    return stand(np.clip(_walled("plowed", "rutted_path", (1.0, .90, .86), .62, .46), 0, 1), [("cs_salvaged_blocks", .14, .76, .16, .1), ("th_crystal_torch", .84, .76, .30, .0)])
+
+
+def cellar():
+    px = _walled("block_wall", "studded_slabs", (1.05, .84, .80), .62, .50)
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+    px = px + (np.exp(-((y / H - .5) / .22) ** 2) * .16)[..., None] * np.array((1.0, .22, .14), np.float32)
+    return stand(np.clip(px, 0, 1), [("th_red_jars", .16, .72, .44, .04), ("th_red_jars", .84, .72, .44, .04), ("th_red_jars", .50, .66, .30, .16), ("th_barrel_and_mug", .34, .74, .28, .04)])
+
+
+ALL = dict(farm=farm, barley=barley, red=red, cabbage=cabbage, furrows=furrows, barn=barn, mole=mole, cellar=cellar, steppe=steppe, shade=shade, boots=boots, shins=shins, hollow=hollow, apron=apron, quarry=quarry, fjord=fjord, shingle=shingle, edge=edge, fell=fell, keel=keel, salt=salt, pool=pool)
 if __name__ == "__main__":
     for n in sys.argv[1:] or ALL:
         save("th_" + n, ALL[n]())
