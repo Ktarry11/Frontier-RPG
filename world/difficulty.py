@@ -337,6 +337,11 @@ def factor(monster, what):
     # ONE CREATURE'S OWN FIT (Kyle, 30 Nov 2026, on Mulgore: "We won't use a flat multiplier... each mob will be hand
     # crafted"): creatures.json "tune" {"health", "damage"}, fitted per creature with tools/sim_mulgore.py.
     f *= creature_tune(getattr(monster, "name", None), what)
+    # A HARDER RAID'S ORDINARY CREATURES (world/raid_tiers.py). Its bosses have rows of their own, read by combat/encounters/raid.py
+    if getattr(monster, "_raid_tier", "normal") != "normal" and not getattr(monster, "is_boss", False) and not getattr(monster, "is_summoned", False):
+        from world.raid_tiers import factor as _raid
+        from world.raid import raid_of_zone
+        f *= _raid(monster._raid_tier, what, trash=raid_of_zone(getattr(monster, "spawn_zone", None)) or True)
     # THE PLAYER'S OWN SETTING (world/player_difficulty.py; Kyle, 25 Nov 2026: "A way for my friend, or myself, to test
     # some things out"): last, on top of everything the game itself does, 1x unless they changed it in the Difficulty menu.
     from world.player_difficulty import multiplier as _player

@@ -125,6 +125,12 @@ def _item_from_def(item_def):
         use=item_def.get("use"),
         set_id=item_def.get("set_id"),
     ))
+    out.raid_tier = item_def.get("raid_tier")
+    if out.raid_tier:
+        from world.jewelcrafting import one_more
+        one_more(out)
+        from world.raid_tiers import grow_effects
+        grow_effects(out)
     out.heroic = item_def.get("heroic") or False          # True, or "mythic" (world/mythic.py)
     return out
 
@@ -253,7 +259,7 @@ def shares_hoard(boss_name):
     return boss_name in SHARED_HOARD
 
 
-def get_fixed_boss_loot_all(boss_name, heroic_ilvl=None):
+def get_fixed_boss_loot_all(boss_name, heroic_ilvl=None, raid_tier=None):
     """Every Item this boss drops, as a list - one for an ordinary boss,
     MULTI_DROP[boss_name] for one that drops several, and empty for a boss
     whose hoard belongs to somebody else.
@@ -284,12 +290,15 @@ def get_fixed_boss_loot_all(boss_name, heroic_ilvl=None):
         picks = random.sample(plain, min(count, len(plain)))
         if epics and random.random() < chance:
             picks = picks[:max(0, count - 1)] + [random.choice(epics)]
-        return [_item_from_def(_heroic(d, heroic_ilvl)) for d in picks]
-    return [_item_from_def(_heroic(d, heroic_ilvl)) for d in random.sample(pool, count)]
+        return [_item_from_def(_heroic(d, heroic_ilvl, raid_tier)) for d in picks]
+    return [_item_from_def(_heroic(d, heroic_ilvl, raid_tier)) for d in random.sample(pool, count)]
 
 
-def _heroic(item_def, heroic_ilvl):
+def _heroic(item_def, heroic_ilvl, raid_tier=None):
     """In a heroic (world/heroic.py) a boss drops the same item, rebuilt at the heroic level."""
+    if raid_tier:                                   # one of a raid's four difficulties (world/raid_tiers.py)
+        from world.raid_tiers import tier_def
+        return tier_def(item_def, raid_tier)
     if not heroic_ilvl:
         return item_def
     from world.mythic import LEVELS as _MYTHIC, mythic_def        # no heroic pays a mythic's level, so the number says which it was

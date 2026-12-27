@@ -117,10 +117,12 @@ def save(raid_id, tm=None):
     saves = getattr(tm, "raid_saves", None)
     if saves is None:
         tm.raid_saves = saves = {}
-    s = saves.get(raid_id)
+    from world.raid_tiers import save_key             # each difficulty has a week of its own
+    key = save_key(raid_id, tm)
+    s = saves.get(key)
     w = week()
     if not s or int(s.get("week", -1)) != w:
-        s = saves[raid_id] = {"week": w, "killed": []}
+        s = saves[key] = {"week": w, "killed": []}
     return s
 
 
@@ -346,6 +348,8 @@ def record_key(zone, key, tm=None):
     lines = []
     if key == f"boss|{final_boss(rid)}":
         tm.raid_first_kills = set(getattr(tm, "raid_first_kills", set()) or set()) | {rid}
+        from world import raid_tiers
+        raid_tiers.note_beaten(rid, raid_tiers.current(rid, None))
         # the account's key, every kill until the account has learned it (learning it is what opens the raid for
         # the alts, so a key nobody has learned yet must never be withheld)
         if not account_has_key(rid):
@@ -404,7 +408,8 @@ def trash_drops(enemy, zone_name, rng=random):
     epics = loot.get("_trash_epics") or []
     if epics and rng.random() < float(r.get("trash_epic_chance", 0.0)):
         from entities.boss_loot import _item_from_def
-        out.append(_item_from_def(rng.choice(epics)))
+        from world.raid_tiers import of_zone, tier_def
+        out.append(_item_from_def(tier_def(rng.choice(epics), of_zone(zone_name))))
     mat = loot.get("_material") or {}
     if mat.get("item_id") and rng.random() < float(r.get("material_chance", 0.0)):
         from entities.loot_item import LootItem

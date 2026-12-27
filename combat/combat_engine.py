@@ -1862,6 +1862,10 @@ class CombatEngine:
         # every material roll below asks material_tiers where it is (the pure 60 rule)
         from entities.material_tiers import set_active_zone
         set_active_zone(self.zone)
+        from world.raid_tiers import of_zone as _raid_tier_of
+        _raid_tier = _raid_tier_of(getattr(self.zone, "name", self.zone))       # "normal" anywhere but in a harder raid
+        if _raid_tier == "normal":                                             # or on a hunt, out in the open
+            _raid_tier = next((e._raid_tier for e in self.enemies if getattr(e, "is_boss", False) and getattr(e, "_raid_tier", "normal") != "normal"), "normal")
         for enemy in self.enemies:
             # A SUMMONED ADD DROPS NOTHING. A boss that calls for help every
             # six turns would otherwise be an infinite loot faucet for anyone
@@ -1890,7 +1894,7 @@ class CombatEngine:
                 if getattr(self, "mythic", False):
                     from world.mythic import item_level_for as _milvl
                     _HEROIC_ILVL = _milvl(self.zone)
-                drops = get_fixed_boss_loot_all(enemy.name, heroic_ilvl=_HEROIC_ILVL if self.heroic else None)
+                drops = get_fixed_boss_loot_all(enemy.name, heroic_ilvl=_HEROIC_ILVL if self.heroic else None, raid_tier=_raid_tier)
                 if not drops and not shares_hoard(enemy.name):
                     drops = [self.loot_generator.generate_boss_loot(
                         creature_level=(_HEROIC_ILVL if self.heroic else enemy.level + lift),
@@ -1927,6 +1931,19 @@ class CombatEngine:
                     drops = list(drops) + _raid_trash(enemy, getattr(self.zone, "name", self.zone))
                 except Exception as exc:    # noqa: BLE001
                     print(f"WARNING: raid trash loot failed: {exc}")
+            if _raid_tier != "normal":
+                # A HARDER RAID'S EMBERS: every boss drops that difficulty's, for raising crafted gear (world/raid_craft.py)
+                try:
+                    from world.gathering_manager import get_gathering_node_manager
+                    from world.raid_craft import drops as _embers
+                    for mid in _embers(_raid_tier, getattr(enemy, "is_boss", False), random):
+                        mat = get_gathering_node_manager().make_material_instance(mid)
+                        if mat is not None:
+                            self.player.add_material(mat)
+                            self.loot_gained.append(mat)
+                            self.combat_log.append(f"{enemy.name} dropped: {mat.name}.")
+                except Exception as exc:    # noqa: BLE001
+                    print(f"WARNING: raid ember drop failed: {exc}")
             if self.heroic and (getattr(enemy, "is_boss", False) or getattr(enemy, "_heroic", False)):
                 # heroic loot is worn at 60 whatever its level (world/heroic.WORN_AT)
                 from world.heroic import WORN_AT as _HEROIC_WORN
@@ -2098,7 +2115,7 @@ class CombatEngine:
             # (world/set_tokens.py: 20% a kill, guaranteed on a dungeon's last boss).
             from world import set_tokens as _set_tokens
             from world import class_books as _books       # Dire Maul's books, pages and binding pieces
-            for drop_def in list(self._get_loot_item_drops(enemy.name)) + _set_tokens.roll(enemy.name) \
+            for drop_def in list(self._get_loot_item_drops(enemy.name)) + _set_tokens.roll(enemy.name, raid_tier=_raid_tier) \
                     + _books.roll(enemy.name, self.player, self.party, heroic=bool(getattr(self, "heroic", False))):
                 import random as _random
                 if _random.random() > drop_def.get("chance", 1.0):
@@ -2176,7 +2193,7 @@ class CombatEngine:
         try:
             from world import atlas as _atlas
             dropped = {getattr(x, "name", None) for x in self.loot_gained} | set(self.loot_missed)
-            diff = "heroic" if _atlas._heroic(self) else "normal"
+            diff = "heroic" if _atlas._heroic(self) in (True, "mythic") else "normal"
             for enemy in self.enemies:
                 if getattr(enemy, "is_boss", False) and not getattr(enemy, "is_summoned", False) \
                         and getattr(enemy, "_unmapped", None) is None:     # the Atlas is for where they live

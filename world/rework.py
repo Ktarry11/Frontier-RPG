@@ -50,6 +50,11 @@ def trade_for(item):
     """The trade that reworks this piece, or None."""
     if item is None or getattr(item, "is_crafted", False) or getattr(item, "storied", None):   # a Storied thing grows by its chapters
         return None
+    return trade_of(item)
+
+
+def trade_of(item):
+    """The trade that a piece like this belongs to, crafted or found."""
     wt = getattr(item, "weapon_type", None)
     if wt:
         if wt == "gun":

@@ -377,7 +377,9 @@ def setup(cm, gen, boss, level, heroic):
         c.name = f"{c.name}#{i}"
     from world import mythic
     was = mythic.active
-    foe = E.spawn(cm, boss, level, bool(heroic))
+    foe = E.spawn(cm, boss, level, heroic in (True, "mythic"))
+    if heroic in ("uncharted", "untamed", "unbound"):
+        foe._raid_tier = heroic
     if heroic == "mythic":                              # its numbers and its new ability, with no affix on top (they change every market day)
         from world.difficulty import apply_health
         foe._mythic = ()
@@ -455,10 +457,10 @@ def main():
     for run, boss in bosses:
         lv = (cre.get(boss) or {}).get("level_range") or [60, 60]
         entry = {}
-        for diff, level, heroic in (("normal", lv[-1], False), ("heroic", 60, True), ("mythic", 60, "mythic")):
-            if heroic and boss in raids:              # a raid has the one difficulty
+        for diff, level, heroic in (("normal", lv[-1], False), ("heroic", 60, True), ("mythic", 60, "mythic"), *((t, lv[-1], t) for t in atlas.RAID_TIERS)):
+            if (heroic in (True, "mythic") and boss in raids) or (heroic in atlas.RAID_TIERS and boss not in raids):
                 continue
-            if (diff == "mythic" and boss not in mythic) or (diff != "mythic" and boss in wings):
+            if boss not in raids and ((diff == "mythic" and boss not in mythic) or (diff != "mythic" and boss in wings)):
                 continue
             try:
                 eng, foe = setup(cm, gen, boss, level, heroic)

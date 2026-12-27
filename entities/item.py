@@ -319,6 +319,9 @@ class Item:
         self.storied = None
         #: from a heroic: the card says so (world/heroic.py heroic_def)
         self.heroic = False
+        #: from a harder raid: "uncharted", "untamed" or "unbound" (world/raid_tiers.py)
+        self.raid_tier = None
+        self.plain_effects = None                        # what it did before its difficulty grew it (raid_tiers.grow_effects)
 
     def get_dps(self):
         """Damage per second for weapons. Returns 0 for non-weapons/shields.
@@ -448,9 +451,11 @@ class Item:
             "recipe_id": self.recipe_id,
             "storied": getattr(self, "storied", None),
             "waymark_bound": bool(getattr(self, "waymark_bound", False)),
+            **({"raid_tier": self.raid_tier} if getattr(self, "raid_tier", None) else {}),
             **({"heroic": self.heroic} if getattr(self, "heroic", False) else {}),       # True, or "mythic"
             "recipe_profession": self.recipe_profession,
             "proc": self.proc,
+            **({"plain_effects": self.plain_effects} if getattr(self, "plain_effects", None) else {}),
             "use": self.use,
             "collection_id": self.collection_id,
             "heirloom_id": self.heirloom_id,
@@ -502,6 +507,8 @@ class Item:
         item.heirloom_id = data.get("heirloom_id")
         item.waymark_bound = bool(data.get("waymark_bound", False))
         item.heroic = data.get("heroic") or False
+        item.raid_tier = data.get("raid_tier")
+        item.plain_effects = data.get("plain_effects")
         item.storied = data.get("storied")
         item.rework_count = int(data.get("rework_count", 0) or 0)
         item.rework_log = list(data.get("rework_log") or [])

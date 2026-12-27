@@ -15,6 +15,7 @@ party (Party.copper) - that split is deliberate, see entities/party.py.
 """
 import pygame
 from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_DARK_GRAY, COLOR_GOLD, COLOR_LIGHT_GRAY
+from ui.theme import ITEM_LEVEL
 from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
 from ui.sprite_loader import get_tile_sprite
@@ -167,6 +168,9 @@ def card_tags(item):
     """["Heroic"], ["Storied, Chapter 2"] or nothing: the green words under a card's name, on every screen that draws a card."""
     from world import storied
     mark, _next = storied.card_lines(item)
+    if getattr(item, "raid_tier", None):
+        from world.raid_tiers import name
+        return [name(item.raid_tier)]
     return [t for t, _k in mark] or ([{"mythic": "Mythic"}.get(item.heroic, "Heroic")] if getattr(item, "heroic", False) else [])
 
 
@@ -1266,7 +1270,7 @@ class InventoryScreen(BaseScreen):
         """A Storied flask, horn or toy: the same card a Storied piece of gear has, with its charges."""
         r, white, grey = self.renderer, COLOR_WHITE, (168, 172, 190)
         lines = [(item.name, item.get_rarity_color(), True)] + [(t, (30, 255, 0), True) for t in card_tags(item)]
-        lines.append((f"Item Level {item.item_level}  |  {item.rarity.capitalize()}", grey, False))
+        lines.append((f"Item Level {item.item_level}  |  {item.rarity.capitalize()}", ITEM_LEVEL, False))
         lines += [(t, (30, 255, 0), False) for t in r.wrap_text(item.says(), 290)]
         if not item.toy:
             lines.append((f"{item.charges} of {item.most} charges", white if item.charges else (220, 70, 70), False))
@@ -1557,33 +1561,6 @@ class InventoryScreen(BaseScreen):
                 return bag.inventory[shown[i]]
         return None
 
-    def _armor_reduction_note(self, item):
-        """
-        " (+1.8% phys reduction)" for an armor piece - how much this specific
-        item is actually worth, computed as the DIFFERENCE the piece makes at
-        the player's current armor rather than the piece's value in isolation.
-        Armor has diminishing returns, so a flat "12 armor = X%" would be a
-        lie that gets worse the more armor you already have.
-        """
-        if not item.armor_value:
-            return ""
-        # The "wearer" is the subject, not necessarily the player - otherwise
-        # a companion's armor tooltip quotes the player's mitigation curve.
-        player = self._get_subject()
-        if not player:
-            return ""
-        from entities.character import Character
-
-        current = player.armor
-        equipped = player.equipment.get_equipped(item.slot)
-        # Compare like for like: swapping, not stacking.
-        base = current - (equipped.armor_value if equipped else 0)
-        # Against something the character's own level - the same question the stat sheet's
-        # reduction figure answers - on the player armour curve.
-        gain = (Character.armor_mitigation_from(base + item.armor_value, player.level)
-                - Character.armor_mitigation_from(base, player.level)) * 100.0
-        return f"  ({gain:+.1f}% phys reduction)"
-
     def _draw_recipe_scroll_tooltip(self, screen, item, mouse_pos):
         """WoW-style recipe scroll tooltip. Kyle, 10 Nov: "patterns should show what they
         craft, what is needed to learn them... what level they are."
@@ -1763,7 +1740,7 @@ class InventoryScreen(BaseScreen):
         if getattr(item, "bag_capacity", 0):
             lines.append(f"{item.bag_capacity} Slot Bag")
         if item.armor_value:
-            lines.append(f"Armor: {item.armor_value}{self._armor_reduction_note(item)}")
+            lines.append(f"Armor: {item.armor_value}")
         if item.weapon_damage_max > 0:
             # A fitted attachment's bonus is already baked into these numbers
             # (attachment_manager.attach adds it at fit time), so it is named
@@ -1830,6 +1807,8 @@ class InventoryScreen(BaseScreen):
             from world.gear_sets import tooltip_lines
             palette = {"title": (255, 209, 0), "have": (255, 255, 160), "missing": (128, 128, 128),
                        "active": (30, 255, 0), "inactive": (128, 128, 128)}
+            if getattr(item, "raid_tier", None):          # a coloured card swallows a dim grey (Kyle, 26 Dec 2026)
+                palette["missing"] = palette["inactive"] = (186, 188, 202)
             block = tooltip_lines(item, self._get_subject())
             if block:
                 lines.append("")
@@ -1898,8 +1877,10 @@ class InventoryScreen(BaseScreen):
         # The card grows to its widest line (up to a limit) instead of letting a long line run out
         # through the border. Kyle, 14 Nov: "Ensure text is in the box."
         widest = max([self.renderer.font_normal.size(t)[0] for t in lines + [sell_line, heading] if t] + [self.renderer.bold(15).size(item.name)[0]])
-        box_w = min(460, max(300, widest + 22))
-        box_h = 20 * (len(lines) + (1 if sell_line else 0) + (1 if heading else 0)) + 16
+        tier = getattr(item, "raid_tier", None)
+        inset = 8 if tier else 0                         # a harder raid's frame is thicker, so what's written stands further in
+        box_w = min(460, max(300, widest + 22) + 2 * inset)
+        box_h = 20 * (len(lines) + (1 if sell_line else 0) + (1 if heading else 0)) + 16 + 2 * inset
         if below is not None:
             # a second ring or trinket: under the first compared card
             x = below.left
@@ -1916,9 +1897,16 @@ class InventoryScreen(BaseScreen):
             y = min(mouse_pos[1] + 16, SCREEN_HEIGHT - box_h - 10)
         rect = pygame.Rect(x, y, box_w, box_h)
 
-        kit.card(screen, rect, item.get_rarity_color())
+        if tier:                                         # from a harder raid: its own finish (ui/tier_card.py)
+            from ui import tier_card
+            tier_card.frame(screen, rect, tier)
+            if flavour_lines:                            # its own line gets a clean place to be read
+                n = min(flavour_lines) + (1 if heading else 0)
+                tier_card.quiet(screen, pygame.Rect(rect.x + inset + 3, y + 6 + inset + 20 * n, rect.w - 2 * inset - 6, 20 * len(flavour_lines) + 2))
+        else:
+            kit.card(screen, rect, item.get_rarity_color())
 
-        ty = y + 8
+        x, ty = x + inset, y + 8 + inset
         if heading:
             self.renderer.draw_text(screen, heading, (x + 10, ty), color=(150, 150, 160))
             ty += 20
@@ -1942,12 +1930,18 @@ class InventoryScreen(BaseScreen):
                 kind = warning_lines[i - first_warning][0]
                 color = (220, 70, 70) if kind == "blocked" else (220, 180, 70)
             else:
-                color = (168, 172, 190) if line == header else COLOR_WHITE
-            if 0 < i <= len(tag_lines):
+                color = ITEM_LEVEL if line == header else COLOR_WHITE
+            if tier and i == 0:
+                tier_card.title(screen, self.renderer.bold(16), line, (x + 10, ty - 4), tier)
+            elif tier and i == 1:
+                tier_card.ribbon(screen, self.renderer.bold(13), rect, ty - 1, tier)
+            elif 0 < i <= len(tag_lines):
                 self.renderer.draw_text_shadow(screen, line, (x + 10, ty - 1), self.renderer.bold(15), color=(30, 255, 0))
             elif i == 0:
                 self.renderer.draw_text_shadow(screen, line, (x + 10, ty - 1), self.renderer.bold(15), color=color)
             else:
+                if tier:
+                    self.renderer.draw_text(screen, line, (x + 11, ty + 1), color=(6, 5, 12))
                 self.renderer.draw_text(screen, line, (x + 10, ty), color=color)
             ty += 20
         if sell_line:

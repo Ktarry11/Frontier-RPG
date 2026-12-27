@@ -47,6 +47,7 @@ class QuestFightRunner:
     def __init__(self):
         self.fight_id = None
         self.wave = 0
+        self.tier = "normal"                 # a hunt's difficulty (world/raid_tiers.py)
 
     @property
     def active(self):
@@ -84,8 +85,8 @@ class QuestFightRunner:
                 return fid
         return None
 
-    def start(self, fight_id, creature_manager, party=None):
-        self.fight_id, self.wave = fight_id, 0
+    def start(self, fight_id, creature_manager, party=None, tier="normal"):
+        self.fight_id, self.wave, self.tier = fight_id, 0, tier
         # "scales": true (the recruits' personal quests, world/recruit_quests.py): a recruit becomes a Friend at any
         # level, so their fight meets the party where it is, never below its own level
         self.party_level = None
@@ -126,6 +127,8 @@ class QuestFightRunner:
                     from world.difficulty import apply_health
                     apply_health(m)
                 m.location_type = "open"
+                if self.tier != "normal":
+                    m._raid_tier = self.tier
                 out.append(m)
         return out
 
@@ -148,6 +151,10 @@ class QuestFightRunner:
         else:
             from world.quest_manager import get_quest_manager
             get_quest_manager().record_fight_won(self.fight_id)
+            from world.raid_tiers import hunt_of, note_beaten
+            hunt = hunt_of(self.fight_id)
+            if hunt:
+                note_beaten(hunt, self.tier)
         self.fight_id, self.wave = None, 0
         return None
 

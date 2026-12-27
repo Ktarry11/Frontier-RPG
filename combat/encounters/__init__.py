@@ -180,6 +180,14 @@ def attach(engine):
     if getattr(engine, "mythic", False):
         from combat.encounters.mythic_twists import twist_for
         scripts += [t for t in (twist_for(engine, e) for e in list(engine.enemies) if getattr(e, "is_boss", False)) if t is not None]
+    # A RAID BOSS on Untamed or Unbound has learned something (combat/encounters/raid_tiers.py)
+    if any(getattr(e, "_raid_tier", "normal") != "normal" for e in engine.enemies):
+        from combat.encounters.raid_tiers import learned_for
+        for s in list(scripts):
+            more = learned_for(engine, s.boss) if getattr(s, "RAID_BOSS", False) else None
+            if more is not None:
+                s.learned = more
+                scripts.append(more)
     engine._encounters = scripts
     for s in scripts:
         s.claim_kit()

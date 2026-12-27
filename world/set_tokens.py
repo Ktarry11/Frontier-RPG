@@ -30,7 +30,22 @@ def data():
 
 
 def token(token_id):
-    return data()["tokens"].get(token_id)
+    """A token's row. One from a harder raid is "<token>@<difficulty>" (world/raid_tiers.py): the same token by another name, and what it's traded for is that much better."""
+    base, _, tier = str(token_id).partition("@")
+    t = data()["tokens"].get(base)
+    if t is None or not tier:
+        return t
+    from world.raid_tiers import name
+    return {**t, "name": f"{name(tier)} {t['name']}", "raid_tier": tier}
+
+
+def _all_tokens():
+    from world.raid_tiers import TIERS
+    for token_id, t in data()["tokens"].items():
+        yield token_id, t
+        if t.get("tier") == "T1":
+            for tier in TIERS[1:]:
+                yield f"{token_id}@{tier}", token(f"{token_id}@{tier}")
 
 
 def token_item(token_id):
@@ -42,7 +57,7 @@ def token_item(token_id):
     return LootItem(token_id, t["name"], "material", t["description"], t.get("icon_id"), rarity="epic")
 
 
-def roll(boss_name, rng=random):
+def roll(boss_name, rng=random, raid_tier=None):
     """The token this boss drops on this kill, as a list of loot-item drop definitions (empty, or
     one). A boss marked guaranteed always drops one; any other rolls the shared chance. Which
     armour type it is, is picked evenly from the types that boss carries."""
@@ -54,7 +69,7 @@ def roll(boss_name, rng=random):
     # a raid boss carries T1 tokens for a pair of slots (tools/build_gallery_zero_loot.py): "tier" and "slots"
     tier = str(spec.get("tier", "T0")).lower()
     slot = rng.choice(spec["slots"]) if spec.get("slots") else spec["slot"]
-    token_id = f"{tier}_token_{slot}_{rng.choice(spec['types'])}"
+    token_id = f"{tier}_token_{slot}_{rng.choice(spec['types'])}" + (f"@{raid_tier}" if raid_tier and raid_tier != "normal" else "")
     t = token(token_id)
     if t is None:
         return []
@@ -82,7 +97,7 @@ def redeemable(player, party):
     from entities.loot_item import count_loot_items
     members = list(getattr(party, "members", []) or []) or [player]
     out = []
-    for token_id, t in data()["tokens"].items():
+    for token_id, t in _all_tokens():
         if count_loot_items(player, token_id) <= 0:
             continue
         for member in members:
@@ -110,6 +125,9 @@ def redeem(player, token_id, member):
     if not definition or definition.get("armor_type") != t["armor_type"]:
         return False, f"{member.name} does not wear {t['armor_type']}."
     piece = gear_sets.make_piece(set_id, t["slot"])
+    if piece is not None and t.get("raid_tier"):
+        from world.raid_tiers import raise_item
+        raise_item(piece, t["raid_tier"])
     if piece is None:
         return False, "That set has no piece for this slot."
     if not player.add_to_inventory(piece):

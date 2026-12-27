@@ -51,7 +51,8 @@ class RaidTrash(Patterned):
     RAID = ""
 
     def set_damage(self, power):
-        return int(super().set_damage(power) * trash_scale(self.RAID, "hits"))
+        from world.raid_tiers import factor
+        return int(super().set_damage(power) * trash_scale(self.RAID, "hits") * factor(getattr(self.boss, "_raid_tier", "normal"), "hits", trash=self.RAID))
 
     def start(self):
         super().start()
@@ -71,10 +72,15 @@ class RaidBoss(Patterned):
     #: short_failed() is what it costs. Both can be answered with whatever anyone brought.
     SHORT = {}
 
+    def tier(self, what):
+        """What the raid's difficulty multiplies this by (world/raid_tiers.py)."""
+        from world.raid_tiers import factor
+        return factor(getattr(self.boss, "_raid_tier", "normal"), what, self.boss.name)
+
     def v(self, key):
         got = super().v(key)
         if key == "kit_health":
-            return (got or 1.0) * scale(self.boss.name, "health")
+            return (got or 1.0) * scale(self.boss.name, "health") * self.tier("health")
         return got
 
     #: raw damage of one ordinary attack at kit 1.0. A geared tank takes about a twelfth of a physical one, on average,
@@ -95,7 +101,7 @@ class RaidBoss(Patterned):
             return
         power = getattr(self.boss, "ability_power_bonus", 0)
         now = max(1e-6, self.boss.damage_output_multiplier)
-        dial = scale(self.boss.name, "kit")
+        dial = scale(self.boss.name, "kit") * self.tier("kit")
 
         def of(table, ab):
             return table["physical" if ab.school == "physical" else "magic"] * dial
@@ -127,6 +133,10 @@ class RaidBoss(Patterned):
         used = super().monster_turn(monster)
         if used and not resting and self.short is None and self.boss.is_alive() and not self.boss_held():
             self.swing()
+        # what it's learned on a harder difficulty, on top of its turn (combat/encounters/raid_tiers.py)
+        more = getattr(self, "learned", None)
+        if monster is self.boss and more is not None and not resting and self.short is None and self.boss.is_alive():
+            more.go()
         return used
 
     def boss_held(self):
@@ -143,7 +153,7 @@ class RaidBoss(Patterned):
             self.engine.combat_log.append(line)
 
     def set_damage(self, power):
-        return int(super().set_damage(power) * scale(self.boss.name, "hits"))
+        return int(super().set_damage(power) * scale(self.boss.name, "hits") * self.tier("hits"))
 
     def start(self):
         self.short = None

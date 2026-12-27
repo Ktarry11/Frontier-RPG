@@ -1501,16 +1501,21 @@ class Character(StatusEffectMixin):
 
     def _gear_bend(self):
         """How far past the level 60 line the worn gear has grown: 1.0 in greens and early blues, about 1.9 in item
-        level 75 epics (entities/item_budget.gear_level). Dodge and parry bought with stats or ratings are divided by
-        it, the way a point already buys less at 60 than at 20, so raid gear lifts avoidance without a cap."""
+        level 75 epics (entities/item_budget.gear_level). What stats and ratings buy in percent is divided by it, the way a
+        point already buys less at 60 than at 20, so gear lifts percentages without a cap."""
+        # PAST 75 IT KEEPS UP COMPLETELY (Kyle, 26 Dec 2026: "that singular weapon gives 7% on its own. Doesn't agility give dodge too"): it used to
+        # let a set gain a little more with every level, and a bear in nothing but Agility and dodge went from 72% at 75 to 91% at 108.
         from entities.item_budget import gear_level
+        from entities.power_scale import STEADY_FROM
         worn = [i for i in self.equipment.slots.values()
                 if i is not None and getattr(i, "item_level", 0) and getattr(i, "slot", "") not in ("bag", "tabard")]
         base = sum(min(60, i.item_level) for i in worn)
+        #: the average level of what's worn, a big piece and a small one alike (power_scale: avoid_creep, armor_bend)
+        self._gear_average = sum(i.item_level for i in worn) / len(worn) if worn else 0.0
         if not base:
             return 1.0
         return max(1.0, sum(gear_level(i.item_level, getattr(i, "rarity", "common")) * min(60, i.item_level)
-                            / i.item_level for i in worn) / base)
+                            / min(STEADY_FROM, i.item_level) for i in worn) / base)
 
     def _main_hand_average(self):
         try:
@@ -1577,6 +1582,10 @@ class Character(StatusEffectMixin):
         # Gear (with its gems and enchantments) carries RATINGS since 15 Nov ("+20 Crit Rating");
         # everything below reads percent, so they're turned back here (entities/power_scale.py).
         bonuses = _PS.ratings_to_percent(self.equipment.get_total_stat_bonuses())
+        _steady = _PS.rating_steady(self._gear_bend(), self._gear_average)
+        for _key in _PS.STEADY_KEYS:                    # crit, haste, hit and armor penetration past item level 75
+            if bonuses.get(_key) and _steady > 1.0:
+                bonuses[_key] = bonuses[_key] / _steady
 
         # Fold talent stat effects into the same bonus pool as gear, so any
         # talent granting a raw stat (+STR, +crit, +armor, ...) flows through
@@ -1780,10 +1789,10 @@ class Character(StatusEffectMixin):
         # standing rule - so the only thing holding the number down is how
         # much a point of Agility is worth, which is the thing that was wrong.
         self.crit_chance_physical = (self.BASE_CRIT_PHYSICAL
-                                     + self._from_stat(self.AGI_PER_CRIT, eff_agility)
+                                     + self._from_stat(self.AGI_PER_CRIT, eff_agility) / _steady
                                      + bonuses.get("crit_chance_physical", 0))
         self.crit_chance_spell = (self.BASE_CRIT_SPELL
-                                  + self._from_stat(self.INT_PER_CRIT, _power_stat)
+                                  + self._from_stat(self.INT_PER_CRIT, _power_stat) / _steady
                                   + bonuses.get("crit_chance_spell", 0))
 
         # Hit Rating (Phase 5c): gear-only secondary stat, 1 rating = 1% less
@@ -1861,7 +1870,7 @@ class Character(StatusEffectMixin):
         # "harder to hit overall" stat, since the doc pairs it with
         # Dodge/Parry in suffixes like "of Eluding" rather than treating
         # it as its own distinct mechanic.
-        bend = self._gear_bend()
+        bend = self._gear_bend() / _PS.avoid_creep(self._gear_average)
         defense_bonus = bonuses.get("defense_rating", 0) * 0.5 / bend
         # BASE_DODGE: everybody can get out of the way of something. Kyle, 2026-10-28: "its
         # impossible for no tanks to have no dodge. agility should give dodge and each class
@@ -1928,7 +1937,7 @@ class Character(StatusEffectMixin):
             # a talent: a tank could triple its Strength and block exactly
             # as often as it did at level 1.
             self.block_chance = (self.BASE_BLOCK_CHANCE
-                                 + self._from_stat(self.STR_PER_BLOCK, eff_strength)
+                                 + self._from_stat(self.STR_PER_BLOCK, eff_strength) / _steady
                                  + bonuses.get("block", 0) + defense_bonus)
         self.block_chance = max(0.0, min(self.BLOCK_CHANCE_CAP, self.block_chance))
         # Parry previously ignored the bonus pool entirely, so gear and
@@ -1956,7 +1965,7 @@ class Character(StatusEffectMixin):
         # 0.1% per point of Intellect AND of Agility, so a geared 60 caster
         # was quietly carrying ~20% of it. Scaled with the others rather
         # than left as the one that still runs away.
-        self.haste = (self._from_stat(self.STAT_PER_HASTE, eff_intellect + eff_agility)
+        self.haste = (self._from_stat(self.STAT_PER_HASTE, eff_intellect + eff_agility) / _steady
                       + bonuses.get("haste", 0))
 
         # New real gear-suffix stats - see Character.__init__ for what
@@ -2066,6 +2075,9 @@ class Character(StatusEffectMixin):
         avatar_armor_bonus = 0.0
         if hasattr(self, "has_status_effect") and self.has_status_effect("primalist_earthen_avatar"):
             avatar_armor_bonus = self.get_talent_effect("conditional_avatar_armor_pct", 0.0) if hasattr(self, "get_talent_effect") else 0.0
+        # WHAT ARMOR'S WORTH, by the gear that it's on (power_scale.armor_bend): a form tank, whose armor is all that he's got, stays where he is
+        from combat.forms import get_form as _gf3
+        self._armor_bend = _PS.armor_bend(self._gear_average, bool((_gf3(getattr(self, "current_form", None)) or {}).get("no_parry")))
         self.armor = int((int(eff_stamina * 2) + self.equipment.get_total_armor()
                           + int(bonuses.get("armor", 0)) + shield_bonus)
                           * (1.0 + bonuses.get("armor_pct", 0) / 100.0 + avatar_armor_bonus))
@@ -3866,20 +3878,20 @@ class Character(StatusEffectMixin):
         return rating / (rating + denom)
 
     @classmethod
-    def armor_mitigation_from(cls, armor, attacker_level=None):
+    def armor_mitigation_from(cls, armor, attacker_level=None, bend=1.0):
         """Fraction of PHYSICAL damage a player-side character's armour stops.
 
         Same shape as mitigation_from, on PLAYER_MITIGATION_PER_LEVEL, capped at
         ARMOR_REDUCTION_CAP. The one place a character's armour becomes a percentage - damage
         taken, the stat sheet and the item card all ask here.
         """
-        armor = max(0, armor)
+        armor = max(0, armor) / max(1.0, bend)              # bend: entities/power_scale.armor_bend, the wearer's
         denom = cls.MITIGATION_BASE + cls.PLAYER_MITIGATION_PER_LEVEL * max(1, int(attacker_level or 1))
         return min(cls.ARMOR_REDUCTION_CAP, armor / (armor + denom))
 
     def get_physical_reduction_percent(self):
         """Current physical damage reduction from Armor, as a percentage."""
-        return self.armor_mitigation_from(self.armor, self.level) * 100.0
+        return self.armor_mitigation_from(self.armor, self.level, getattr(self, "_armor_bend", 1.0)) * 100.0
 
     def get_magic_reduction_percent(self):
         """Current magic damage reduction from Magic Resistance, as a percentage."""
@@ -4230,7 +4242,7 @@ class Character(StatusEffectMixin):
                 # defender cannot be pushed into negative Armor and start
                 # taking bonus damage from penetration alone.
                 effective_armor = max(0, int(effective_armor * (1.0 - min(1.0, pct)) - flat))
-            reduction = self.armor_mitigation_from(effective_armor, attacker_level)
+            reduction = self.armor_mitigation_from(effective_armor, attacker_level, getattr(self, "_armor_bend", 1.0))
         elif damage_type == "magic":
             # spell_penetration is the magic-side counterpart, and was equally
             # inert. Same ordering and same floor.

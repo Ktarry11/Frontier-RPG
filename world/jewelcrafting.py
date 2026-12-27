@@ -25,6 +25,7 @@ reward for matching.
 
 Data: data/jewelcrafting/gems.json, written by tools/build_jewelcrafting.py.
 """
+import math
 import json
 import random
 from functools import lru_cache
@@ -150,6 +151,32 @@ def bonus_active(item):
     return True
 
 
+#: SOCKETS ON BETTER GEAR (Kyle, 26 Dec 2026: "for sockets... we should improve them for higher ilvl", "Just fix up socket bonus or add additional gem slots", "It should be a bit of an
+#: incentive to go for them... But I don't want them crippling to NOT go for"). A gem is worth the same in anything, as an enchantment is. The bonus for matching them all is BONUS_WORTH
+#: times what's written on the item, half as much again for every socket after the first, and past 60 it climbs as the gear does (it was the same 5 on a 60 as on an 84, on a piece with
+#: four times the stats). It's worked out as it's read, so what people already have gets it. An Unbound piece has a socket more (`one_more`).
+BONUS_WORTH, BONUS_PER_SOCKET = 1.5, 0.5
+
+
+def bonus_stats(item):
+    """What this item's socket bonus gives when every gem fits."""
+    from entities.item_budget import gear_level
+    k = max(1.0, gear_level(int(getattr(item, "item_level", 0) or 0), getattr(item, "rarity", "rare")) / 60.0)
+    k *= BONUS_WORTH * (1 + BONUS_PER_SOCKET * max(0, len(sockets(item)) - 1))
+    return {s: max(v, int(v * k + 0.5)) for s, v in (getattr(item, "socket_bonus", None) or {}).items()}
+
+
+def one_more(item):
+    """A piece with sockets gets another when it's Unbound. It costs the piece nothing, and it's only ever given once."""
+    ss = sockets(item)
+    if ss and getattr(item, "raid_tier", None) == "unbound" and not any(s.get("extra") for s in ss):
+        import zlib
+        weights = TEMPLATE_COLOURS[_template_of(item)]
+        colour = random.Random(zlib.crc32(f"unbound:{item.name}".encode())).choices(list(weights), weights=list(weights.values()))[0]
+        ss.append({"color": colour, "gem": None, "extra": True})
+    return item
+
+
 def socket_stats(item):
     """Stats the item gains from its gems and, when every socket matches, its bonus."""
     out = {}
@@ -159,7 +186,7 @@ def socket_stats(item):
             for k, v in g["stats"].items():
                 out[k] = out.get(k, 0) + v
     if bonus_active(item):
-        for k, v in item.socket_bonus.items():
+        for k, v in bonus_stats(item).items():
             out[k] = out.get(k, 0) + v
     return out
 
@@ -289,7 +316,7 @@ def charge_sockets(item):
     """Take the sockets' cost off a hand-made item's stats and set its bonus. Called when the
     sockets are added, and again when a set piece is exchanged for another spec's version (the
     exchange writes that version's full stats back, and the gems in the sockets stay put)."""
-    n = len(sockets(item))
+    n = sum(1 for x in sockets(item) if not x.get("extra"))
     if not n:
         return item
     # A SMALL reduction (Kyle: "a small stat reduction on some blues"): the sockets take back
@@ -388,9 +415,9 @@ def describe_socket(s):
 
 
 #: tooltip colours by kind, shared by every screen that draws an item card
-SOCKET_COLOURS = {"red": (230, 90, 90), "yellow": (235, 210, 90), "blue": (110, 150, 240)}
+SOCKET_COLOURS = {"red": (242, 116, 110), "yellow": (240, 218, 110), "blue": (136, 174, 255)}
 TOOLTIP_PALETTE = {"empty": (150, 150, 150), "gem": (255, 255, 255), "bonus_on": (30, 255, 0),
-                   "bonus_off": (128, 128, 128)}
+                   "bonus_off": (214, 196, 246)}
 #: a gem's line on an item card is drawn in the gem's own colour (Kyle, 14 Nov 2026: "Colour the
 #: names ... based on colour of gems. So a +9 str would be red")
 GEM_TEXT_COLOURS = {"red": (235, 85, 85), "yellow": (240, 215, 90), "blue": (105, 150, 245),
@@ -425,7 +452,7 @@ def tooltip_lines(item):
             out.append((f"{name}: {stats}", f"gem:{g.get('color', '')}"))
         else:
             out.append((name, "empty"))
-    bonus = getattr(item, "socket_bonus", None) or {}
+    bonus = bonus_stats(item)
     if bonus and f != 1.0:
         bonus = {k: max(1, int(round(v * f))) for k, v in bonus.items()}
     if bonus:

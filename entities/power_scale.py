@@ -50,6 +50,46 @@ def lift_rating(stat, value):
     return whole(value * RATING_PER_PCT)
 
 
+# PAST ITEM LEVEL 75. Kyle, 26 Dec 2026, on the four raid difficulties: "So....I'm not sure if we are going to hit 100% dodge rate if we keep inflating numbers", "Or 100% crit etc". Dodge and parry were safe
+# already (Character._gear_bend divides them by how far the worn gear's grown). Crit, haste, hit and armor penetration weren't: a full item level 84 set of random epics put a Feral Druid at 60% crit, from 40% at 75. So past 75
+# those take more rating and more Agility or Intellect to the percent too, and the same build has the same percentages in every tier. Nothing at 75 or under changes, and there's no cap ("I don't want an artifical cap").
+STEADY_FROM = 75
+STEADY_KEYS = ("crit_chance_physical", "crit_chance_spell", "haste", "hit_rating", "spell_hit_rating", "armor_penetration_pct", "block_rating")
+
+
+#: BY THE END OF TIER 1 (item level 84, an Unbound raid). Kyle, the same evening: "make it a bit more distinct. I'd be fine with a well balanced tank getting to about 50-55% avoidance by end of T1". So the four raid
+#: difficulties do lift a build's percentages, by this much over what an item level 75 set gives, and after 84 they hold.
+END_OF_T1 = 84
+RISE = 0.12
+
+
+def _climb(level, lo, hi):
+    return max(0.0, min(1.0, (level - lo) / (hi - lo)))
+
+
+def avoid_creep(level):
+    """How much more dodge and parry gear of this average level buys than gear on the level 60 line does."""
+    return (1.0 + 0.12 * _climb(level, 60, STEADY_FROM)) * (1.0 + RISE * _climb(level, STEADY_FROM, END_OF_T1))
+
+
+def rating_steady(bend, level=0.0):
+    """What crit, haste, hit, block and armor penetration are divided by, for gear that's grown `bend` times past the level 60 line."""
+    from entities.item_budget import gear_level
+    return max(1.0, bend / (gear_level(STEADY_FROM, "epic") / STEADY_FROM)) / (1.0 + RISE * _climb(level, STEADY_FROM, END_OF_T1))
+
+
+#: ARMOR. Kyle, 26 Dec 2026: "I'm more concerned about the armor. It'd be nice if a fully geared tank in T1 had about 55-60% armor..gives room to grow." Gear's armor grows as its stats do, so a plate tank was at 53% at 60 and
+#: past the 75% cap in item level 75, and every piece after that was wasted. A point of it now stops less as the gear grows: 53% at 60, about 58% at 75, 62% at 84, 70% at 108. A form tank (no parry, no block) stays at about 74%.
+ARMOR_GROWS = 1.017
+
+
+def armor_bend(level, form=False):
+    from entities.item_budget import gear_level
+    if level <= 60:
+        return 1.0
+    return max(1.0, gear_level(level, "epic") / 60.0 / (1.0 if form else ARMOR_GROWS ** max(0.0, level - STEADY_FROM)))
+
+
 def ratings_to_percent(stats):
     """An item-sourced stat dict with its ratings turned back into percent (a new dict)."""
     out = dict(stats or {})
@@ -81,13 +121,10 @@ def item_stat_label(stat):
 
 
 def item_stat_line(stat, value):
-    """'+20 Crit Rating (2%)', '+64 Shadow Spell Power', '+19 Stamina'."""
+    """'+20 Crit Rating', '+64 Shadow Spell Power', '+19 Stamina'. Only the number: Kyle, 26 Dec 2026, "cards don't need to adjust based on player level. They'll just straight up say shit like... 60 dodge raiting", "All
+    the math is on the character sheet" (ui/stat_tooltips.py)."""
     v = int(value) if isinstance(value, float) and value == int(value) else value
-    line = f"+{v} {item_stat_label(stat)}"
-    if stat in RATING_KEYS and stat not in ("spell_penetration", "defense_rating"):
-        pct = value / RATING_PER_PCT
-        line += f" ({pct:g}%)"
-    return line
+    return f"+{v} {item_stat_label(stat)}"
 
 
 def lift(stat, value):

@@ -286,6 +286,9 @@ class ProfessionsScreen(BaseScreen):
                         self._attempt_rework(action, payload)
                         return
             if self.active_tab == "upgrade":
+                if getattr(self, "raise_button", None) is not None and self.selected_upgrade_item is not None and self.raise_button.collidepoint(event.pos):
+                    self._attempt_raise()
+                    return
                 for item, rect in self.upgrade_item_rects:
                     if rect.collidepoint(event.pos):
                         # Re-clicking the already-selected item deselects
@@ -1056,9 +1059,6 @@ class ProfessionsScreen(BaseScreen):
             def _get_subject(_s):
                 return self._get_subject()
 
-            def _armor_reduction_note(_s, it):
-                return InventoryScreen._armor_reduction_note(_s, it)
-
         try:
             InventoryScreen._draw_item_tooltip(_Card(), screen, item, mouse)
         except Exception:
@@ -1097,9 +1097,12 @@ class ProfessionsScreen(BaseScreen):
         #   - a crafted piece with an upgrade kit still available, or
         #   - a ranged weapon that can still take an attachment (which does
         #     NOT require is_crafted - a scope goes on a dropped rifle too).
-        eligible = [item for item in player.inventory
+        from world import raid_craft as RC
+        worn = [i for i in player.equipment.get_all_equipped() if RC.can_be_raised(i)]
+        eligible = worn + [item for item in player.inventory
                     if (getattr(item, "is_crafted", False) and get_kit_for_item(item) is not None)
-                    or (is_attachable(item) and attachments_for_item(item))]
+                    or (is_attachable(item) and attachments_for_item(item)) or RC.can_be_raised(item)]
+        self.raise_button = None
 
         if not eligible:
             self.renderer.draw_text(
@@ -1108,7 +1111,7 @@ class ProfessionsScreen(BaseScreen):
                 (PANEL_X, PANEL_Y), color=(150, 150, 150))
             self.renderer.draw_text(
                 screen,
-                "Crafted gear takes upgrade kits; guns, bows and crossbows take scopes and limbs.",
+                "Crafted gear takes upgrade kits. Guns, bows and crossbows take scopes and limbs. Raid embers raise crafted epics.",
                 (PANEL_X, PANEL_Y + 28), size="small", color=(120, 120, 120))
             self._draw_upgrade_message(screen)
             return
@@ -1122,21 +1125,26 @@ class ProfessionsScreen(BaseScreen):
             selected = item is self.selected_upgrade_item
             border_color = COLOR_GOLD if selected else (100, 100, 100)
             kit.plate(screen, rect, (30, 30, 35), border_color)
-            self.renderer.draw_text(screen, item.name, (rect.x + 10, rect.y + 6), color=COLOR_WHITE)
+            self.renderer.draw_text(screen, item.name, (rect.x + 10, rect.y + 2), color=COLOR_WHITE)
             status = f"{item.rarity.title()}"
             if getattr(item, "is_crafted", False):
                 status += f"   ({item.upgrade_count}/{MAX_UPGRADE_COUNT} upgrades used)"
+            if RC.can_be_raised(item):
+                status = f"{'Worn, i' if item in worn else 'I'}tem level {item.item_level}" + (f", {RC.NAMES[RC.tier_of(item)]}" if RC.tier_of(item) != "normal" else "") + f"   ({item.upgrade_count}/{MAX_UPGRADE_COUNT} kits)"
             if is_attachable(item):
                 fitted = attachment_label(item)
                 status += f"   [{fitted}]" if fitted else "   [no attachment]"
-            self.renderer.draw_text(screen, status, (rect.x + 10, rect.y + 24), size="small", color=COLOR_LIGHT_GRAY)
+            self.renderer.draw_text(screen, status, (rect.x + 10, rect.y + 20), size="small", color=COLOR_LIGHT_GRAY)
             self.upgrade_item_rects.append((item, rect))
             y += row_h
 
         # ---- Right-hand panel: the kit (singular) that fits the
         # currently-selected item, or a prompt to pick one ----
         panel_x = PANEL_X + list_width + 40
-        self.renderer.draw_text(screen, "APPLY KIT", (panel_x, PANEL_Y), color=COLOR_GOLD)
+        chosen = self.selected_upgrade_item
+        only_raise = chosen is not None and RC.can_be_raised(chosen) and not attachments_for_item(chosen) and get_kit_for_item(chosen) is None
+        if not only_raise:
+            self.renderer.draw_text(screen, "APPLY KIT", (panel_x, PANEL_Y), color=COLOR_GOLD)
 
         if self.selected_upgrade_item is None:
             self.renderer.draw_text(screen, "Select an item on the left.",
@@ -1148,6 +1156,12 @@ class ProfessionsScreen(BaseScreen):
         kit_id = get_kit_for_item(item) if getattr(item, "is_crafted", False) else None
         fits = attachments_for_item(item)
         next_y = PANEL_Y + 32
+        if RC.can_be_raised(item):
+            next_y = self._draw_raise(screen, player, item, panel_x, PANEL_Y if only_raise else SCREEN_HEIGHT - 250)
+            if kit_id is None and not fits:
+                self._draw_upgrade_message(screen)
+                return
+            next_y = PANEL_Y + 32
 
         if kit_id is None and fits:
             # Attachment-only item (a dropped rifle, or a crafted one whose
@@ -1208,6 +1222,35 @@ class ProfessionsScreen(BaseScreen):
             self._draw_attachment_buttons(screen, player, item, panel_x, rect.bottom + 16, fits)
 
         self._draw_upgrade_message(screen)
+
+    def _draw_raise(self, screen, player, item, x, y):
+        """A crafted epic's next raid difficulty: what it'd be, what it takes, and the button (world/raid_craft.py)."""
+        from ui import tier_card
+        from world import raid_craft as RC
+        to = RC.next_tier(item)
+        mat, n = RC.cost(item)
+        no = RC.why_not(player, item)
+        rect = pygame.Rect(x, y + 26, min(430, SCREEN_WIDTH - x - 40), 118)
+        self.renderer.draw_text(screen, "RAISE IT", (x, y), color=COLOR_GOLD)
+        tier_card.frame(screen, rect, to)
+        tier_card.title(screen, self.renderer.bold(20), RC.NAMES[to], (rect.x + 18, rect.y + 14), to)
+        self.renderer.draw_text(screen, f"Item level {item.item_level} to {item.item_level + RC.STEP}. Gems, enchantments and kits stay on it.",
+                                (rect.x + 18, rect.y + 44), size="small", color=COLOR_WHITE)
+        self.renderer.draw_text(screen, f"{n} {RC.NAMES[to]} Embers (you have {player.get_material_quantity(mat)}) and {RC.trade(item).title()} {RC.SKILL}",
+                                (rect.x + 18, rect.y + 64), size="small", color=COLOR_WHITE)
+        b = pygame.Rect(rect.x + 18, rect.y + 84, 130, 26)
+        self.renderer.draw_button(screen, b, "Raise it", color=None if no is None else (44, 44, 50))
+        if no:
+            self.renderer.draw_text(screen, no, (b.right + 12, b.y + 5), size="small", color=(255, 170, 160))
+        self.raise_button = b
+        return rect.bottom + 12
+
+    def _attempt_raise(self):
+        from world import raid_craft as RC
+        ok, msg = RC.raise_piece(self.state_manager.player, self.selected_upgrade_item)
+        self.upgrade_message, self.upgrade_message_color, self.upgrade_message_timer = msg, (140, 220, 160) if ok else (240, 140, 140), 4.0
+        if ok and not RC.can_be_raised(self.selected_upgrade_item):
+            self.selected_upgrade_item = None
 
     def _draw_attachment_buttons(self, screen, player, item, panel_x, y, fits):
         """One button per attachment that fits this weapon.
