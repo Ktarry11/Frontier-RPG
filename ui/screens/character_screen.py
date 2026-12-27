@@ -566,6 +566,9 @@ class CharacterCreationScreen(BaseScreen):
         # also the "select WHICH slot to save in" Kyle asked for. The game is
         # only entered once a slot is chosen, so a new character cannot be
         # played unsaved and cannot land anywhere by accident.
+        # the next one starts from a clean sheet, and doesn't come out looking like this one
+        self.selected_race_index = self.selected_gender_index = self.selected_variant = 0
+        self._start_touched = False
         self.state_manager.pending_new_character = True
         self.state_manager.transition_to(GameState.MENU)
     

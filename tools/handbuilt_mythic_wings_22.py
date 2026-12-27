@@ -53,7 +53,7 @@ def build(ring, grid, each):
         floors={"iron": (EY + "iron", 1.5), "packed": (EY + "soft", .66), "deep": (EY + "deep", .72), "rose": (EY + "soft", .98), "soft": (EY + "soft", .8), "white": (EY + "white", .82), "frost": (EY + "frost", .8), "pale": (EY + "white", .86), "red": (EY + "deep", 1.0)}, walls={"wall": (EY + "deep", .28)},
         glows=[("rose", (255, 180, 170), 4.0, .22), ("pale", (190, 220, 255), 6.0, .06), ("red", (255, 90, 90), 4.0, .3), ("soft", (255, 170, 150), 5.0, .12)],
         dressing=[*each(6, ("ey_cabin", 142, 62)), *each(5, ("ey_chimney", 116, 116), ("ey_chimney", 146, 116), ("ey_chimney_stone", 176, 126))],
-        chests=[(170, 64), (124, 134), (28, 116)], bosses=[(52, 124, "The Flake That Didn't Land"), (64, 42, "The Quiet Before the Knock")], final="The Quiet Before the Knock", bits=[],
+        chests=[(170, 64), (124, 134), (28, 116)], bosses=[(52, 106, "The Flake That Didn't Land"), (64, 42, "The Quiet Before the Knock")], final="The Quiet Before the Knock", bits=[],
         effects=dict(particles={"sprites": ["p_snow_red", "p_snow_rose"], "count": 70, "size": 0.34, "fall": 0, "wind": 0, "sway": 1.5, "spin": 0}),
     )}
 

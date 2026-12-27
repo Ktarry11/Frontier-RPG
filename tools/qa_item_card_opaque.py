@@ -95,6 +95,10 @@ def main():
     def same_pixels(rect, other):
         a = surf.subsurface(rect).copy()
         b = other.subsurface(rect).copy()
+        for im in (a, b):                                   # its corners are round, and the bag's supposed to show there
+            w, h = im.get_size()
+            for x, y in ((0, 0), (w - 6, 0), (0, h - 6), (w - 6, h - 6)):
+                im.fill((0, 0, 0), (x, y, 6, 6))
         return pygame.image.tostring(a, "RGB") == pygame.image.tostring(b, "RGB")
 
     n = 0

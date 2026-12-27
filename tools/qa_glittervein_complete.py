@@ -105,7 +105,7 @@ def main():
     down = {p: d for p, d in doors(SURFACE).items() if dest_zone(d) in (FLOOR1, FLOOR2)}
     if len(down) != 1 or dest_zone(next(iter(down.values()))) != FLOOR1:
         bad.append(f"ways into the dungeon from the surface: {down}")
-    into_f2 = [(z, p) for z in pm._links for p, d in doors(z).items() if dest_zone(d) == FLOOR2]
+    into_f2 = [(z, p) for z in pm._links for p, d in doors(z).items() if dest_zone(d) == FLOOR2 and not z.startswith(FLOOR1.split(":")[0] + ": The Far")]      # its mythic wing opens off it, and that's no way in from outside
     if {z for z, _p in into_f2} != {FLOOR1}:
         bad.append(f"the second floor is entered from {into_f2}")
     up = [d for d in doors(FLOOR2).values() if dest_zone(d) == SURFACE]

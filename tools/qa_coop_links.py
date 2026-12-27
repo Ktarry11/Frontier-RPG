@@ -168,7 +168,7 @@ def main():
         def get_party(self):
             return None
 
-    _MSM.player.known_recipes = {bs[0]}
+    _MSM.player.known_recipes = {bs[0], min(bs[:30], key=lambda r: A[r][1].get("skill_required", 0))}          # the one that the screen opens on
     mbox.sm = _MSM()
     O_session = CS._SESSION
     CS._SESSION = marco                                   # draw Marco's chat as Marco's game would
@@ -188,11 +188,15 @@ def main():
             drawn.append(str(text))
             return orig(scr, text, *a, **k)
         card.view.screen.renderer.draw_text = spy
+        from ui import kit                                    # the title and the pills have drawing of their own now
+        pills, head = card.view.screen._pill, kit.heading
+        card.view.screen._pill = lambda scr, r, t, *a, **k: (drawn.append(str(t)), pills(scr, r, t, *a, **k))[1]
+        kit.heading = lambda rr, scr, t, *a, **k: (drawn.append(str(t)), head(rr, scr, t, *a, **k))[1]
         mbox.draw_overlays(screen, rend)
-        card.view.screen.renderer.draw_text = orig
+        card.view.screen.renderer.draw_text, card.view.screen._pill, kit.heading = orig, pills, head
         pygame.image.save(screen, "/tmp/shots/view_trade.png")
         ps = card.view.screen
-        check(ps.active_tab == "blacksmithing" and "KYLE'S BLACKSMITHING" in drawn,
+        check(ps.active_tab == "blacksmithing" and "KYLE'S BLACKSMITHING" in [d.upper() for d in drawn],
               "on Kyle's Blacksmithing")
         shown = [rid for rid, _r in ps.craft_recipe_rects]
         check(shown and set(shown) <= set(bs[:30]), f"showing his recipes ({len(shown)} on screen)")

@@ -104,6 +104,8 @@ def main():
         # (mail_starters.json and quest_fights.json live here too and aren't quest lists)
         for q in (qd.get("quests") or [] if isinstance(qd, dict) else qd):
             all_zones.add(q["zone"])
+            if q.get("prestige"):                    # a quest you can't see on a first climb isn't part of the road to Exalted
+                continue
             fid, amt = fm.quest_reward(q)
             if fid:
                 totals[fid] += amt
@@ -132,7 +134,9 @@ def main():
             at = _exalted_at(fm, quests_by_faction[fid])
             frac = at / max(1, counts[fid])
             print(f"      ...Exalted at quest {at} of {counts[fid]} ({frac:.0%} of the pool)")
-            if frac < 0.60:
+            # 27 Dec 2026: the pools have doubled since then, and nobody does nine hundred quests for one city in one climb. Two hundred is
+            # a long road whatever else there was to do (Orgrimmar's is 409, and nobody has a shelf that opens before that).
+            if frac < 0.60 and at < 200:
                 fails.append(f"{fid}: Exalted at {frac:.0%} of its quest pool - the last tiers are "
                              f"scenery. Lower the rate or split the territory.")
     unclaimed = sorted(all_zones - set(claims))

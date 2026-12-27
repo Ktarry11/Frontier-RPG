@@ -21,10 +21,11 @@ def main():
     mats, levels, skill, kind, _high, zone_key = R.load()
     pools = json.load(open(ROOT / "data/gathering/node_pools.json", encoding="utf-8"))["zones"]
     bad = R.unfit(pools, levels, skill, kind, zone_key)
-    # negative control: copper in a level 40 zone must read as too low
-    fake = {"the_shimmering_flats": {"table": {"ore_copper": 1}}}
+    # negative control: copper in a level 57 zone must read as too low
+    low = next(m for m in sorted(skill) if skill[m] <= 75 and kind.get(m) in R.KINDS and not R.excused("the_salt_road", m, zone_key, R.KEEP))          # (copper's excused everywhere, since a quest wants some)
+    fake = {"the_salt_road": {"table": {low: 1}}}
     if not R.unfit(fake, levels, skill, kind, zone_key):
-        print("negative control failed: copper in the Shimmering Flats reads as fitting")
+        print("negative control failed: copper on the Salt Road reads as fitting")
         return 1
     print(f"{sum(len(p.get('table', {})) for p in pools.values())} node entries in {len(pools)} zones")
     if bad:
