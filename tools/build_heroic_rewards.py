@@ -615,12 +615,6 @@ def stock_rows(late=False):
 
 #: the sea's heroic-only dungeons' last bosses -> (item id, name, slot, kind, type, identity, flavour): epic at 69
 SEA_HEROIC_ONLY = {
-    "Whoever's Been Answering": ("dnc_button_off_his_good_coat", "Button Off His Good Coat", "neck", "armor", None, "strength_crit",
-                                 "It's tied on with a bit of red wool. It was the only thing that they had to send.", "gear_epic_button_off_his_good_coat"),
-    "What's Eating the Blossom": ("upd_which_ways_up", "Which Way's Up?", "off_hand", "weapon", "held", "arcane_crit",
-                                  "It's a small cushion, and she embroidered it herself. You can read it from either end.", "gear_epic_which_ways_up"),
-    "The Last Wet Fathom": ("pts_little_ones_shell", "It's in There if You Listen", "trinket", "armor", None, "high_healer",
-                            "It's a small shell, and it's still soft. Hold it up to your ear. You'd think that it was only your own blood going round, but it's a bit too slow for that.", "gear_epic_in_there_if_you_listen"),
     "Admiral Halloway Grey": ("hb_greys_sealed_orders", "Grey's Sealed Orders", "neck", "armor", None,
                               "strength_haste", "A sealed letter in an oilskin pouch on a chain. Nobody's opened it, "
                               "and the wax still looks fresh."),
@@ -650,6 +644,14 @@ ICON_PINS = {"hb_hand_of_the_queen": "gear_inv_gauntlets_15", "hb_admirals_long_
 SEA_ICON = {"The Heart Below": "gear_epic_hx_hide_of_the_oldest_herd"}
 
 HEROIC_ONLY = {
+    "What's Making Him Better": ("bnc_ring_that_tells_the_weather", "Ring That Tells the Weather", "ring", "armor", None, "rogue_crit",
+                 "It gets tight about an hour before the rain. You'll never be caught without a coat.", "gear_epic_ring_that_tells_the_weather"),
+    "The Bishop Who's Building a Stair": ("dnc_button_off_his_good_coat", "Button Off His Good Coat", "neck", "armor", None, "strength_crit",
+                                 "It's tied on with a bit of red wool. It was the only thing that they had to send.", "gear_epic_button_off_his_good_coat"),
+    "What's Eating the Blossom": ("upd_which_ways_up", "Which Way's Up?", "off_hand", "armor", None, "arcane_crit",
+                                  "It's a small cushion, and she embroidered it herself. You can read it from either end.", "gear_epic_which_ways_up"),
+    "The Last Wet Fathom": ("pts_little_ones_shell", "It's in There if You Listen", "trinket", "armor", None, "high_healer",
+                            "It's a small shell, and it's still soft. Hold it up to your ear. You'd think that it was only your own blood going round, but it's a bit too slow for that.", "gear_epic_in_there_if_you_listen"),
     "The Cloth of Every Color": ("clr_dress_for_the_dance", "Something to Wear to the Dance", "chest", "armor", "cloth", "haste_caster",
                                  "She cut it out of the last clean yard, on the kitchen table, in an evening. It's only got the one row of stitching, and it fits.", "gear_epic_dress_for_the_dance"),
     "Everybody's Staff": ("rnd_walked_here_twice", "Walked Here, Twice", "main_hand", "weapon", "staff", "high_healer",

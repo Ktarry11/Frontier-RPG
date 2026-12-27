@@ -4128,7 +4128,8 @@
           "Saltback",
           "Tenth Banner Bowman",
           "Thane Korrin Stonewatch",
-          "The Bellwarden"
+          "The Bellwarden",
+          "Tooth-Puller in a Kerchief"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -4661,6 +4662,487 @@
       },
       "icon_id": "col_charm_elemental",
       "art": "col_form_bloodelf_magister",
+      "needs_art": false
+    },
+    {
+      "id": "form_bn_bat",
+      "name": "Charm of the Bat With Very Good Hearing",
+      "kind": "form",
+      "price": 1340000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Bat With Very Good Hearing.",
+      "effect": {
+        "form_id": "form_bn_bat",
+        "form_name": "Bat With Very Good Hearing",
+        "sprite": "assets/creatures/bn_bat.png",
+        "worn_by": [
+          "Bat With Very Good Hearing",
+          "Leather-Wing Out of the Eaves"
+        ]
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_bn_bat",
+      "needs_art": false
+    },
+    {
+      "id": "form_bn_beetle",
+      "name": "Charm of the Bone-Boring Beetle",
+      "kind": "form",
+      "price": 1860000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Bone-Boring Beetle.",
+      "effect": {
+        "form_id": "form_bn_beetle",
+        "form_name": "Bone-Boring Beetle",
+        "sprite": "assets/creatures/bn_beetle.png",
+        "worn_by": [
+          "Beetle That Got Into the Warm",
+          "Beetle in the Socket",
+          "Bone-Boring Beetle"
+        ]
+      },
+      "icon_id": "col_charm_insect",
+      "art": "col_form_bn_beetle",
+      "needs_art": false
+    },
+    {
+      "id": "form_bn_boss_ache",
+      "name": "Charm of The Ache",
+      "kind": "form",
+      "price": 6130000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Ache, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_bn_boss_ache",
+        "form_name": "The Ache",
+        "sprite": "assets/creatures/bn_boss_ache.png",
+        "worn_by": [
+          "The Ache"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_bn_boss_ache",
+      "needs_art": false
+    },
+    {
+      "id": "form_bn_boss_better",
+      "name": "Charm of What's Making Him Better",
+      "kind": "form",
+      "price": 3720000,
+      "rarity": "epic",
+      "blurb": "Walk the map as What's Making Him Better, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_bn_boss_better",
+        "form_name": "What's Making Him Better",
+        "sprite": "assets/creatures/bn_boss_better.png",
+        "worn_by": [
+          "What's Making Him Better"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_bn_boss_better",
+      "needs_art": false
+    },
+    {
+      "id": "form_bn_boss_ear",
+      "name": "Charm of The Earwig, Fully Grown",
+      "kind": "form",
+      "price": 3580000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Earwig, Fully Grown, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_bn_boss_ear",
+        "form_name": "The Earwig, Fully Grown",
+        "sprite": "assets/creatures/bn_boss_ear.png",
+        "worn_by": [
+          "The Earwig, Fully Grown"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_bn_boss_ear",
+      "needs_art": false
+    },
+    {
+      "id": "form_bn_boss_knuckle",
+      "name": "Charm of What Cracks the Knuckles",
+      "kind": "form",
+      "price": 3070000,
+      "rarity": "epic",
+      "blurb": "Walk the map as What Cracks the Knuckles, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_bn_boss_knuckle",
+        "form_name": "What Cracks the Knuckles",
+        "sprite": "assets/creatures/bn_boss_knuckle.png",
+        "worn_by": [
+          "What Cracks the Knuckles"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_bn_boss_knuckle",
+      "needs_art": false
+    },
+    {
+      "id": "form_bn_boss_red",
+      "name": "Charm of The Red, Coming Back",
+      "kind": "form",
+      "price": 5200000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Red, Coming Back, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_bn_boss_red",
+        "form_name": "The Red, Coming Back",
+        "sprite": "assets/creatures/bn_boss_red.png",
+        "worn_by": [
+          "The Red, Coming Back"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_bn_boss_red",
+      "needs_art": false
+    },
+    {
+      "id": "form_bn_boss_splint",
+      "name": "Charm of Splint Number Nine",
+      "kind": "form",
+      "price": 5650000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Splint Number Nine, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_bn_boss_splint",
+        "form_name": "Splint Number Nine",
+        "sprite": "assets/creatures/bn_boss_splint.png",
+        "worn_by": [
+          "Splint Number Nine"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_bn_boss_splint",
+      "needs_art": false
+    },
+    {
+      "id": "form_bn_crab",
+      "name": "Charm of the Hip-Socket Crab",
+      "kind": "form",
+      "price": 1690000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Hip-Socket Crab.",
+      "effect": {
+        "form_id": "form_bn_crab",
+        "form_name": "Hip-Socket Crab",
+        "sprite": "assets/creatures/bn_crab.png",
+        "worn_by": [
+          "Hip-Socket Crab"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_bn_crab",
+      "needs_art": false
+    },
+    {
+      "id": "form_bn_eel",
+      "name": "Charm of the Eel on the Cord",
+      "kind": "form",
+      "price": 1330000,
+      "rarity": "rare",
+      "blurb": "Walk the map as an Eel on the Cord.",
+      "effect": {
+        "form_id": "form_bn_eel",
+        "form_name": "Eel on the Cord",
+        "sprite": "assets/creatures/bn_eel.png",
+        "worn_by": [
+          "Eel on the Cord"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_bn_eel",
+      "needs_art": false
+    },
+    {
+      "id": "form_bn_goat",
+      "name": "Charm of the Ridge-Back Goat",
+      "kind": "form",
+      "price": 1990000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Ridge-Back Goat.",
+      "effect": {
+        "form_id": "form_bn_goat",
+        "form_name": "Ridge-Back Goat",
+        "sprite": "assets/creatures/bn_goat.png",
+        "worn_by": [
+          "Ridge-Back Goat"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_bn_goat",
+      "needs_art": false
+    },
+    {
+      "id": "form_bn_golem",
+      "name": "Charm of the Splint That's Had Enough",
+      "kind": "form",
+      "price": 1380000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Splint That's Had Enough.",
+      "effect": {
+        "form_id": "form_bn_golem",
+        "form_name": "Splint That's Had Enough",
+        "sprite": "assets/creatures/bn_golem.png",
+        "worn_by": [
+          "Brace That Walks Its Rounds",
+          "Splint That's Had Enough"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_bn_golem",
+      "needs_art": false
+    },
+    {
+      "id": "form_bn_grub",
+      "name": "Charm of the Grub in the Meal",
+      "kind": "form",
+      "price": 2180000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Grub in the Meal.",
+      "effect": {
+        "form_id": "form_bn_grub",
+        "form_name": "Grub in the Meal",
+        "sprite": "assets/creatures/bn_grub.png",
+        "worn_by": [
+          "Grub in the Meal"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_bn_grub",
+      "needs_art": false
+    },
+    {
+      "id": "form_bn_hyena",
+      "name": "Charm of the Rust-Coat Hyena",
+      "kind": "form",
+      "price": 1880000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Rust-Coat Hyena.",
+      "effect": {
+        "form_id": "form_bn_hyena",
+        "form_name": "Rust-Coat Hyena",
+        "sprite": "assets/creatures/bn_hyena.png",
+        "worn_by": [
+          "Rust-Coat Hyena"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_bn_hyena",
+      "needs_art": false
+    },
+    {
+      "id": "form_bn_knitter",
+      "name": "Charm of the Knitter in the Struts",
+      "kind": "form",
+      "price": 1290000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Knitter in the Struts.",
+      "effect": {
+        "form_id": "form_bn_knitter",
+        "form_name": "Knitter in the Struts",
+        "sprite": "assets/creatures/bn_knitter.png",
+        "worn_by": [
+          "Knitter in the Struts",
+          "What Knits at Night"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_bn_knitter",
+      "needs_art": false
+    },
+    {
+      "id": "form_bn_marrow_ooze",
+      "name": "Charm of the Red Coming Up Through the Floor",
+      "kind": "form",
+      "price": 1950000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Red Coming Up Through the Floor.",
+      "effect": {
+        "form_id": "form_bn_marrow_ooze",
+        "form_name": "Red Coming Up Through the Floor",
+        "sprite": "assets/creatures/bn_marrow_ooze.png",
+        "worn_by": [
+          "Red Coming Up Through the Floor"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_bn_marrow_ooze",
+      "needs_art": false
+    },
+    {
+      "id": "form_bn_rare_hyena",
+      "name": "Charm of The One That Got the Kneecap",
+      "kind": "form",
+      "price": 6330000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The One That Got the Kneecap, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_bn_rare_hyena",
+        "form_name": "The One That Got the Kneecap",
+        "sprite": "assets/creatures/bn_rare_hyena.png",
+        "worn_by": [
+          "The One That Got the Kneecap"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_bn_rare_hyena",
+      "needs_art": false
+    },
+    {
+      "id": "form_bn_rare_splinter",
+      "name": "Charm of the Footstep, Still Walking",
+      "kind": "form",
+      "price": 2420000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Footstep, Still Walking.",
+      "effect": {
+        "form_id": "form_bn_rare_splinter",
+        "form_name": "Footstep, Still Walking",
+        "sprite": "assets/creatures/bn_rare_splinter.png",
+        "worn_by": [
+          "Footstep, Still Walking",
+          "Splinter"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_bn_rare_splinter",
+      "needs_art": false
+    },
+    {
+      "id": "form_bn_rare_vulture",
+      "name": "Charm of Old Patience",
+      "kind": "form",
+      "price": 5660000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Old Patience, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_bn_rare_vulture",
+        "form_name": "Old Patience",
+        "sprite": "assets/creatures/bn_rare_vulture.png",
+        "worn_by": [
+          "Old Patience"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_bn_rare_vulture",
+      "needs_art": false
+    },
+    {
+      "id": "form_bn_rattler",
+      "name": "Charm of the Tail Rattler",
+      "kind": "form",
+      "price": 2020000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Tail Rattler.",
+      "effect": {
+        "form_id": "form_bn_rattler",
+        "form_name": "Tail Rattler",
+        "sprite": "assets/creatures/bn_rattler.png",
+        "worn_by": [
+          "Tail Rattler"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_bn_rattler",
+      "needs_art": false
+    },
+    {
+      "id": "form_bn_spider",
+      "name": "Charm of the Spinner in the Ribs",
+      "kind": "form",
+      "price": 1360000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Spinner in the Ribs.",
+      "effect": {
+        "form_id": "form_bn_spider",
+        "form_name": "Spinner in the Ribs",
+        "sprite": "assets/creatures/bn_spider.png",
+        "worn_by": [
+          "Spinner in the Ribs"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_bn_spider",
+      "needs_art": false
+    },
+    {
+      "id": "form_bn_stag",
+      "name": "Charm of the Red-Leaf Hart",
+      "kind": "form",
+      "price": 1760000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Red-Leaf Hart.",
+      "effect": {
+        "form_id": "form_bn_stag",
+        "form_name": "Red-Leaf Hart",
+        "sprite": "assets/creatures/bn_stag.png",
+        "worn_by": [
+          "Red-Leaf Hart"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_bn_stag",
+      "needs_art": false
+    },
+    {
+      "id": "form_bn_vulture",
+      "name": "Charm of the Vulture With a Favorite Rib",
+      "kind": "form",
+      "price": 1960000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Vulture With a Favorite Rib.",
+      "effect": {
+        "form_id": "form_bn_vulture",
+        "form_name": "Vulture With a Favorite Rib",
+        "sprite": "assets/creatures/bn_vulture.png",
+        "worn_by": [
+          "Vulture With a Favorite Rib"
+        ]
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_bn_vulture",
+      "needs_art": false
+    },
+    {
+      "id": "form_bn_wing_dream",
+      "name": "Charm of What He's Dreaming About",
+      "kind": "form",
+      "price": 6270000,
+      "rarity": "epic",
+      "blurb": "Walk the map as What He's Dreaming About, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_bn_wing_dream",
+        "form_name": "What He's Dreaming About",
+        "sprite": "assets/creatures/bn_wing_dream.png",
+        "worn_by": [
+          "What He's Dreaming About"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_bn_wing_dream",
+      "needs_art": false
+    },
+    {
+      "id": "form_bn_wing_hand",
+      "name": "Charm of The Hand That's Still Holding On",
+      "kind": "form",
+      "price": 6800000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Hand That's Still Holding On, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_bn_wing_hand",
+        "form_name": "The Hand That's Still Holding On",
+        "sprite": "assets/creatures/bn_wing_hand.png",
+        "worn_by": [
+          "The Hand That's Still Holding On"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_bn_wing_hand",
       "needs_art": false
     },
     {
@@ -10594,6 +11076,7 @@
         "worn_by": [
           "Breakwater Gull",
           "Dry-Throated Gull",
+          "Gull He Remembers",
           "Gull That Wants Your Lunch",
           "Gull Who Can't Stand the Tune",
           "Salt-Blown Gull",
@@ -11530,19 +12013,20 @@
     },
     {
       "id": "form_cv_boss_last_wave",
-      "name": "Charm of The Last Wave",
+      "name": "Charm of the Wave That Comes Back",
       "kind": "form",
-      "price": 6610000,
-      "rarity": "epic",
-      "blurb": "Walk the map as The Last Wave, which most people only ever see at the end of a dungeon.",
+      "price": 3240000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Wave That Comes Back.",
       "effect": {
         "form_id": "form_cv_boss_last_wave",
-        "form_name": "The Last Wave",
+        "form_name": "Wave That Comes Back",
         "sprite": "assets/creatures/cv_boss_last_wave.png",
         "worn_by": [
           "The Big One, Listening",
           "The Last Wave",
-          "The Ninth Wave"
+          "The Ninth Wave",
+          "Wave That Comes Back"
         ]
       },
       "icon_id": "col_charm_drowned",
@@ -17819,7 +18303,8 @@
         "form_name": "Mason on the Bishop's Stair",
         "sprite": "assets/creatures/dn_mason.png",
         "worn_by": [
-          "Mason on the Bishop's Stair"
+          "Mason on the Bishop's Stair",
+          "Mason on the Night Shift"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -17973,11 +18458,50 @@
         "form_name": "Slate That Slid",
         "sprite": "assets/creatures/dn_slate_golem.png",
         "worn_by": [
+          "Hearthstone, Still Warm",
           "Slate That Slid"
         ]
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_dn_slate_golem",
+      "needs_art": false
+    },
+    {
+      "id": "form_dn_stair_boss",
+      "name": "Charm of The Last Step but One",
+      "kind": "form",
+      "price": 5420000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Last Step but One, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dn_stair_boss",
+        "form_name": "The Last Step but One",
+        "sprite": "assets/creatures/dn_stair_boss.png",
+        "worn_by": [
+          "The Last Step but One"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dn_stair_boss",
+      "needs_art": false
+    },
+    {
+      "id": "form_dn_stone_boss",
+      "name": "Charm of The Very Bottom Step",
+      "kind": "form",
+      "price": 3280000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Very Bottom Step, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dn_stone_boss",
+        "form_name": "The Very Bottom Step",
+        "sprite": "assets/creatures/dn_stone_boss.png",
+        "worn_by": [
+          "The Very Bottom Step"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dn_stone_boss",
       "needs_art": false
     },
     {
@@ -17992,6 +18516,7 @@
         "form_name": "Stone-Thief in a Wet Coat",
         "sprite": "assets/creatures/dn_warden.png",
         "worn_by": [
+          "Carrier, Two at a Time",
           "Stone-Thief in a Wet Coat"
         ]
       },
@@ -24094,6 +24619,7 @@
         "form_name": "Fallen Witch Doctor",
         "sprite": "assets/creatures/hin_fallen_doctor.png",
         "worn_by": [
+          "Doctor Achterberg, Who Set the Leg",
           "Fallen Witch Doctor"
         ]
       },
@@ -37048,6 +37574,8 @@
         "sprite": "assets/creatures/scarlet_priest.png",
         "worn_by": [
           "Inquisitor Marguerite Sole",
+          "Orderly in a Red Apron",
+          "Orderly on the Long Shift",
           "Scarlet Chaplain",
           "Scarlet Preacher",
           "Scarlet Zealot",
@@ -42443,6 +42971,7 @@
         "worn_by": [
           "Bit of Shell",
           "Crumb, Getting Ideas",
+          "Grit in the Joint",
           "Pumice Golem",
           "Pumice Shard",
           "The Rest of the Clay",
@@ -49614,7 +50143,8 @@
           "Sap-Blight Ooze",
           "Sapwell Ooze",
           "Spilled Vintage",
-          "The Amber Glut"
+          "The Amber Glut",
+          "Wax Mite"
         ]
       },
       "icon_id": "col_charm_elemental",

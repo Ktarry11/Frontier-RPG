@@ -120,6 +120,8 @@ def _load():
     from combat.encounters import mythic_wings_16  # noqa: F401  (and the Vat House's)
     from combat.encounters import mythic_wings_17  # noqa: F401  (and Full Fathom Five's)
     from combat.encounters import mythic_wings_18  # noqa: F401  (and the Crown's)
+    from combat.encounters import bone_country  # noqa: F401  (the Long Bone, the Ear and the Knuckle)
+    from combat.encounters import mythic_wings_20  # noqa: F401  (and the Long Bone's)
     from combat.encounters import mythic_wings_19  # noqa: F401  (and Evensong's)
 
 

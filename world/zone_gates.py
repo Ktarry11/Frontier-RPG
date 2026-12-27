@@ -57,10 +57,12 @@ ZONE_MIN_PRESTIGE = {
     "The Upside-Down Forest": 1, "The Crown": 1, "The Larder": 1, "Under the Pond": 1,          # docs/upside_down_brief.md
     "The Petrified Sea": 1, "Full Fathom Five": 1, "The Air Pocket": 1, "The Swim-Through": 1,          # docs/petrified_sea_brief.md
     "The Drowned Cathedral": 5, "Evensong": 5, "The Attic": 5, "The Font": 5,          # docs/drowned_cathedral_brief.md
+    "The Bone Country": 5, "The Long Bone": 5, "The Ear": 5, "The Knuckle": 5,          # docs/bone_country_brief.md
 }
 
 #: what you're told at the door until then: what it looks like, and then what to do about it
 _PRESTIGE_REFUSALS = {
+    "The Bone Country": "There are two white tusks coming up out of the sand, and they meet at the top. You go in under them, and there's some more sand. You've got a feeling, though, as if you'd just walked past somebody asleep. It might be different for somebody who's started again as often as you'd need to. (Opens at prestige {n}.)",
     "The Drowned Cathedral": "It's a rowing boat, tied up on the mud, with a lantern in the bow. You get in, and you row right out to the middle, and you look over the side. It's black, and there's nothing down there, and after a while you row back. It might be different for somebody who's started again as often as you'd need to. (Opens at prestige {n}.)",
     "The Round Road": "It's an old red gate with moss on it, and you can see straight through to the trees on the other side. You walk through it, and you're in Ashenvale. It might be different for somebody who's been round once already. (Opens at prestige {n}.)",
     "The Petrified Sea": "It's the front half of a ship, and it's run up on something. You walk round the bow, and there's only the beach, and ordinary waves coming in. It might be different for somebody who's started again once already. (Opens at prestige {n}.)",
@@ -70,6 +72,7 @@ _PRESTIGE_REFUSALS = {
 
 #: Where a player who is in a gated zone without the level for it (prestige) is put: outside its front door.
 ZONE_FALLBACK = {
+    **{z: ("The Abyssal Sands", 156, 140) for z in ("The Bone Country", "The Long Bone", "The Ear", "The Knuckle")},
     **{z: ("Eastern Plaguelands East", 80, 59) for z in ("The Drowned Cathedral", "Evensong", "The Attic", "The Font")},
     **{z: ("Ashenvale East", 62, 174) for z in ("The Round Road", "The Eighty-Eighth", "The Whirl", "The Kitchen on the Pass")},
     **{z: ("The Twin Colossals", 60, 70) for z in ("The Colorless Country", "The Vat House", "The Hare Warren", "The Ochre Pit")},
