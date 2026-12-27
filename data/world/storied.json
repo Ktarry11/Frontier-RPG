@@ -24853,6 +24853,374 @@
    "how": "prop",
    "prestige": 1
   },
+  "splinter_off_the_quay": {
+   "name": "Splinter Off the Quay",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "polearm",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 21,
+    "stamina": 12
+   },
+   "secondary_stats": {
+    "attack_power": 54
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It's only a splinter, to them. Somebody'd been saying that he would sand that rail since the spring.",
+   "identity": "strength",
+   "icon_id": "gear_epic_polearm_1",
+   "weapon_damage_min": 182,
+   "weapon_damage_max": 247,
+   "attack_speed": 3.5,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "hit:sunder",
+    "Mind Your Hands",
+    null
+   ],
+   "zone": "Skarhavn",
+   "place": "Skarhavn",
+   "x": 151,
+   "y": 73,
+   "scene": "It's sticking up out of the planks by the great anchor, and there's a very large sock caught on it.",
+   "asked": [
+    "Skarhavn",
+    "anchor~bollard",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "thimble_of_the_dark": {
+   "name": "Thimble of the Dark",
+   "slot": "trinket",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 8,
+    "intellect": 7
+   },
+   "secondary_stats": {
+    "healing_power": 37
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It holds about a quart. There's still an inch in the bottom, and it's still working.",
+   "identity": "healer",
+   "icon_id": "gear_inv_jewelry_talisman_05",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
+   },
+   "does": [
+    "heal:linger",
+    "It's What They Wash Them In",
+    null
+   ],
+   "zone": "Skarhavn",
+   "place": "Skarhavn",
+   "x": 123,
+   "y": 61,
+   "scene": "It's rolled under the feast table, and there's a cat asleep in the lee of it.",
+   "asked": [
+    "Skarhavn",
+    "table~pit~barrel",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "dagnas_second_best_boots": {
+   "name": "Dagna's Second-Best Boots",
+   "slot": "feet",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "mail",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 17,
+    "agility": 11
+   },
+   "secondary_stats": {
+    "dodge_rating": 9
+   },
+   "armor_value": 218,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "They're off. That's the point of them. You carry them, and you keep your grip.",
+   "identity": "bear",
+   "icon_id": "gear_inv_boots_plate_01",
+   "mix": {
+    "stamina": 0.417,
+    "agility": 0.267,
+    "dodge_rating": 0.15,
+    "strength": 0.167
+   },
+   "does": [
+    "hit:ward",
+    "It Isn't Your Arms",
+    null
+   ],
+   "zone": "Skarhavn",
+   "place": "Keelshade",
+   "x": 49,
+   "y": 81,
+   "scene": "They're side by side on a step, with the laces tucked in, and there's a wet footprint next to them going down to the oars.",
+   "asked": [
+    "Keelshade",
+    "rowboat~line~kettle",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "eye_that_a_raven_dropped": {
+   "name": "Eye That a Raven Dropped",
+   "slot": "ring",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 13
+   },
+   "secondary_stats": {
+    "spell_power": 30
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It's gone as hard as glass. It moves, a bit, if there's somebody coming.",
+   "identity": "caster",
+   "icon_id": "gear_inv_jewelry_ring_26",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "spell_hit_rating": 0.2
+   },
+   "does": [
+    "spell:mark",
+    "It's Looking Behind You",
+    null
+   ],
+   "zone": "Skarhavn",
+   "place": "The Drying Racks",
+   "x": 69,
+   "y": 131,
+   "scene": "It's on the ground, right under a rack, with a good deal of beak marks on it.",
+   "asked": [
+    "The Drying Racks",
+    "rack",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "oar_laid_down_to_ask": {
+   "name": "Oar Laid Down to Ask",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "staff",
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 27,
+    "intellect": 21
+   },
+   "secondary_stats": {
+    "healing_power": 118
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "You lay it on the ground in front of you, and you wait. You'd be surprised how often it works.",
+   "identity": "healer",
+   "icon_id": "gear_epic_staff_3",
+   "weapon_damage_min": 74,
+   "weapon_damage_max": 100,
+   "attack_speed": 3.1,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "heal:share",
+    "Is There Room for One More?",
+    null
+   ],
+   "zone": "Skarhavn",
+   "place": "The Shingle",
+   "x": 85,
+   "y": 171,
+   "scene": "It's black, and it's cold, and it's been put down so neatly that you feel bad about picking it up.",
+   "asked": [
+    "The Shingle",
+    "ship~ribs~longship",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "knife_that_carved_the_names": {
+   "name": "Knife That Carved the Names",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "dagger",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 14,
+    "stamina": 8
+   },
+   "secondary_stats": {
+    "attack_power": 35
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It's got a little heart on the handle, and an arrow through it, and the arrow's a fish.",
+   "identity": "agility",
+   "icon_id": "gear_inv_throwingknife_01",
+   "weapon_damage_min": 104,
+   "weapon_damage_max": 141,
+   "attack_speed": 1.8,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "haste": 0.2
+   },
+   "does": [
+    "swing:again",
+    "Quite Low Down",
+    null
+   ],
+   "zone": "Skarhavn",
+   "place": "The Oar",
+   "x": 174,
+   "y": 133,
+   "scene": "It's still stuck in the wood, at the end of the second name. She'd said yes before he'd finished.",
+   "asked": [
+    "The Oar",
+    "runestone~torch~bollard",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "label_marked_other": {
+   "name": "Label Marked 'Other'",
+   "slot": "neck",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_int_hybrid",
+   "primary_stats": {
+    "strength": 12,
+    "stamina": 7
+   },
+   "secondary_stats": {
+    "attack_power": 29
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "Somebody's crossed out 'other.' They've had three goes at what to put instead.",
+   "identity": "strength",
+   "icon_id": "gear_inv_jewelry_necklace_10",
+   "mix": {
+    "strength": 0.3,
+    "intellect": 0.167,
+    "stamina": 0.167,
+    "attack_power": 0.2,
+    "crit_chance_physical": 0.167
+   },
+   "does": [
+    "hit:mend",
+    "Excuse Me",
+    null
+   ],
+   "zone": "Skarhavn",
+   "place": "The Catch Yard",
+   "x": 219,
+   "y": 75,
+   "scene": "It's tied to the handle of a basket, and the basket's open.",
+   "asked": [
+    "The Catch Yard",
+    "bell~wreck~ship",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "runas_other_bucket": {
+   "name": "Runa's Other Bucket",
+   "slot": "off_hand",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "shield",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 27,
+    "strength": 10
+   },
+   "secondary_stats": {
+    "block_value": 24
+   },
+   "armor_value": 792,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "There's a hole in it. It doesn't matter, since there isn't any water.",
+   "identity": "shield_tank",
+   "icon_id": "gear_epic_shield_2",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 92,
+   "mix": {
+    "stamina": 0.417,
+    "strength": 0.233,
+    "defense_rating": 0.183,
+    "dodge_rating": 0.167
+   },
+   "does": [
+    "block:mend",
+    "She Couldn't Abide Wet Feet",
+    null
+   ],
+   "zone": "Skarhavn",
+   "place": "The Quiet Fleet",
+   "x": 211,
+   "y": 165,
+   "scene": "It's upside down in the bow of the long one, where you'd put it if you were coming back tomorrow.",
+   "asked": [
+    "The Quiet Fleet",
+    "runestone~barrow",
+    "epic"
+   ],
+   "how": "prop"
+  },
   "hammer_that_somebody_threw": {
    "name": "Hammer That Somebody Threw",
    "slot": "main_hand",
@@ -30537,6 +30905,54 @@
    "asked": [
     "The Bell",
     "skull~cairn",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "clapper_pushed_by_a_paw": {
+   "name": "Clapper, Pushed by a Paw",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "mace_1h",
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 11,
+    "intellect": 9
+   },
+   "secondary_stats": {
+    "healing_power": 51
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It's worn as smooth as an egg on one side, and it's about as high as an otter can reach.",
+   "identity": "healer",
+   "icon_id": "gear_inv_mace_08",
+   "weapon_damage_min": 104,
+   "weapon_damage_max": 141,
+   "attack_speed": 2.6,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
+   },
+   "does": [
+    "heal:stat",
+    "Nineteen Litters",
+    "spirit"
+   ],
+   "zone": "The Bell Pool",
+   "place": "The Water's Edge",
+   "x": 25,
+   "y": 22,
+   "scene": "It's lying in the shallows with a mussel on it. Somebody'd been using it as a plate.",
+   "asked": [
+    "The Water's Edge",
+    "stalagmite~runestone~boulder",
     "rare"
    ],
    "how": "prop"
@@ -63509,6 +63925,50 @@
    ],
    "how": "prop"
   },
+  "aunties_candle_end": {
+   "name": "Auntie's Candle-End",
+   "slot": "off_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 11,
+    "intellect": 9
+   },
+   "secondary_stats": {
+    "healing_power": 51
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It ought to have burned down by now. It's being very good about it.",
+   "identity": "healer",
+   "icon_id": "gear_inv_tome_8",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "heal:mana",
+    "I'll Be Two Minutes",
+    null
+   ],
+   "zone": "The Salting Cellar",
+   "place": "The First Room",
+   "x": 70,
+   "y": 83,
+   "scene": "It's stuck on the lid of a barrel, just inside the door, so that she'd be able to find her way back.",
+   "asked": [
+    "The First Room",
+    "barrel~salt",
+    "rare"
+   ],
+   "how": "prop"
+  },
   "horse_that_outran_a_dragon": {
    "name": "Horse That Outran a Dragon",
    "slot": "feet",
@@ -72395,6 +72855,93 @@
     "rare"
    ],
    "how": "place"
+  },
+  "cushion_from_the_ninth_bench": {
+   "name": "Cushion From the Ninth Bench",
+   "slot": "back",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 19,
+    "agility": 13
+   },
+   "secondary_stats": {
+    "dodge_rating": 10
+   },
+   "armor_value": 78,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "His wife had stuffed it with thistledown. It's gone flat on the one side, from leaning.",
+   "identity": "bear",
+   "icon_id": "gear_epic_back_cloth_1",
+   "mix": {
+    "stamina": 0.417,
+    "agility": 0.267,
+    "dodge_rating": 0.15,
+    "defense_rating": 0.167
+   },
+   "does": [
+    "dodge:stat",
+    "Since They Were Lads",
+    "agility"
+   ],
+   "zone": "The Upturned Keel",
+   "place": "The Rowing Deck",
+   "x": 100,
+   "y": 49,
+   "scene": "It's fallen up. You've got to climb on a bench to reach it.",
+   "asked": [
+    "The Rowing Deck",
+    "bench~torch",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "horn_that_he_didnt_blow": {
+   "name": "Horn That He Didn't Blow",
+   "slot": "off_hand",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 24
+   },
+   "secondary_stats": {
+    "spell_power": 54
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "You can blow it if you'd like to. It only makes the one sound, and it's a very quiet one.",
+   "identity": "caster",
+   "icon_id": "gear_inv_idol_1",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "cast:stat",
+    "Two Words Long",
+    "intellect"
+   ],
+   "zone": "The Upturned Keel",
+   "place": "The Prow",
+   "x": 210,
+   "y": 97,
+   "scene": "It's on its hook by the steering oar, in easy reach, and there's no wear on the strap at all.",
+   "asked": [
+    "The Prow",
+    "rack~stalagmite~banner",
+    "epic"
+   ],
+   "how": "prop"
   },
   "peg": {
    "name": "Peg",
