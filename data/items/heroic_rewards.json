@@ -3,6 +3,10 @@
   "mark": "frontier_mark",
   "heroic_only_chance": 0.2,
   "heroic_only": {
+    "What's Making Him Better": "bnc_ring_that_tells_the_weather",
+    "The Bishop Who's Building a Stair": "dnc_button_off_his_good_coat",
+    "What's Eating the Blossom": "upd_which_ways_up",
+    "The Last Wet Fathom": "pts_little_ones_shell",
     "The Cloth of Every Color": "clr_dress_for_the_dance",
     "Everybody's Staff": "rnd_walked_here_twice",
     "Captain Lowell Pruitt": "ol_four_seconds",
@@ -6924,6 +6928,102 @@
       "bound": true,
       "never_drops": true,
       "set_id": "fq_binders_covenant"
+    },
+    "bnc_ring_that_tells_the_weather": {
+      "name": "Ring That Tells the Weather",
+      "slot": "ring",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 11
+      },
+      "secondary_stats": {
+        "attack_power": 29,
+        "crit_chance_physical": 11
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 13709,
+      "flavor_text": "It gets tight about an hour before the rain. You'll never be caught without a coat.",
+      "identity": "rogue_crit",
+      "icon_id": "gear_epic_ring_that_tells_the_weather",
+      "heroic_only": "What's Making Him Better",
+      "bound": true
+    },
+    "dnc_button_off_his_good_coat": {
+      "name": "Button Off His Good Coat",
+      "slot": "neck",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 11
+      },
+      "secondary_stats": {
+        "attack_power": 29,
+        "crit_chance_physical": 11
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 13709,
+      "flavor_text": "It's tied on with a bit of red wool. It was the only thing that they had to send.",
+      "identity": "strength_crit",
+      "icon_id": "gear_epic_button_off_his_good_coat",
+      "heroic_only": "The Bishop Who's Building a Stair",
+      "bound": true
+    },
+    "upd_which_ways_up": {
+      "name": "Which Way's Up?",
+      "slot": "off_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 59,
+        "crit_chance_spell": 20
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 13709,
+      "flavor_text": "It's a small cushion, and she embroidered it herself. You can read it from either end.",
+      "identity": "arcane_crit",
+      "icon_id": "gear_epic_which_ways_up",
+      "heroic_only": "What's Eating the Blossom",
+      "bound": true
+    },
+    "pts_little_ones_shell": {
+      "name": "It's in There if You Listen",
+      "slot": "trinket",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 9,
+        "spirit": 7
+      },
+      "secondary_stats": {
+        "healing_power": 41
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15994,
+      "flavor_text": "It's a small shell, and it's still soft. Hold it up to your ear. You'd think that it was only your own blood going round, but it's a bit too slow for that.",
+      "identity": "high_healer",
+      "icon_id": "gear_epic_in_there_if_you_listen",
+      "heroic_only": "The Last Wet Fathom",
+      "bound": true
     },
     "clr_dress_for_the_dance": {
       "name": "Something to Wear to the Dance",

@@ -85,8 +85,8 @@ CREATURES = {
     "vulture": ("pl_carrion_vulture", RUST, .45), "grub": ("cs_blight_grub", MARROW, .3), "beetle": ("st_bark_beetle", IVORY, .25), "hyena": ("fe_hyena", RUST, .4), "stag": ("cs_sap_stag", RUST, .4), "spider": ("wt_canopy_spider", IVORY, .3), "crab": ("az_shore_crab", TEAL, .35), "eel": ("sea_reef_moray", MARROW, .3),
     "golem": ("sr_brace_golem", IVORY, .35), "rattler": ("cs_gilded_serpent", IVORY, .3), "bat": ("cs_shardlight_bat", RUST, .4), "goat": ("sk_sky_goat", IVORY, .4),
     "rare_vulture": ("vulture_3", TEAL, .35), "rare_hyena": ("hyena_2", GOLD, .35), "rare_splinter": ("sdb_footing_golem", IVORY, .2),
-    "marrow_ooze": ("mar_foulspore_ooze", MARROW, .2), "marrow_sprite": ("md_low_bear", MARROW, .2), "knitter": ("wt_canopy_spider", MARROW, .3),
-    "boss_drill": ("sc_slagged_golem", MARROW, .35), "boss_splint": ("cs_anchor_golem", IVORY, .3), "boss_red": ("st_sap_ooze", MARROW, .15), "boss_doctor": ("hin_fallen_doctor", None, 1), "boss_better": ("sr_heart_elemental", MARROW, .35), "boss_ache": ("fz_boss_wound_heart", TEAL, .3),
+    "marrow_ooze": ("mar_foulspore_ooze", MARROW, .2), "knitter": ("wt_canopy_spider", MARROW, .3),
+    "boss_splint": ("cs_anchor_golem", IVORY, .3), "boss_red": ("st_sap_ooze", MARROW, .15), "boss_doctor": ("hin_fallen_doctor", None, 1), "boss_better": ("sr_heart_elemental", MARROW, .35), "boss_ache": ("fz_boss_wound_heart", TEAL, .3),
     "boss_ear": ("ms_boss_skrrath", IVORY, .3), "boss_knuckle": ("sr_boss_stone_hand", IVORY, .25), "wing_hand": ("fb_obj_hand", IVORY, .2), "wing_dream": ("tw_boss_heart", GOLD, .3),
 }
 DOORS = {"ear": ("ent_wailing_maw", IVORY, .3), "knuckle": ("ent_tan", IVORY, .3), "break": ("ent_collapsed_mine", IVORY, .3), "tusks": ("crab_claw_arch", IVORY, .4)}

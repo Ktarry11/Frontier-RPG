@@ -43,6 +43,7 @@ W, H = 120, 92
 BAKED_DIR = BAKED
 #: the west gate: the desert road comes in here from Northern Tanaris
 PORTAL = (5, 47)
+START = (8, 47)
 
 
 def coast(y):
@@ -284,6 +285,11 @@ def build_steamwheedle_baked():
     dress(zone, L)
     finish(zone, L)
     return zone, L
+
+
+def build_layout():
+    """What the quest builders ask a town for (tools/build_shattered_reaches_quests.py)."""
+    return build_steamwheedle_baked()[1]
 
 
 def generate_steamwheedle_port():

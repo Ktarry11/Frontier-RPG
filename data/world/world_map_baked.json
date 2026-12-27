@@ -1581,6 +1581,12 @@
        "continent": "kalimdor"
       },
       {
+       "to": "The Bone Country",
+       "x": 156,
+       "y": 136,
+       "continent": "kalimdor"
+      },
+      {
        "to": "Glittervein",
        "x": 176,
        "y": 96,
@@ -2537,6 +2543,43 @@
        "y": 169,
        "continent": "kalimdor",
        "via": "Timbermaw Tunnel"
+      }
+     ]
+    },
+    "The Bone Country": {
+     "w": 240,
+     "h": 212,
+     "levels": [
+      47,
+      50
+     ],
+     "thumb": "the_bone_country.png",
+     "ways": [
+      {
+       "to": "The Ear",
+       "x": 80,
+       "y": 44,
+       "kind": "cave"
+      },
+      {
+       "to": "The Knuckle",
+       "x": 134,
+       "y": 154,
+       "kind": "cave"
+      },
+      {
+       "to": "The Long Bone",
+       "x": 170,
+       "y": 146,
+       "kind": "dungeon"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Abyssal Sands",
+       "x": 4,
+       "y": 90,
+       "continent": "kalimdor"
       }
      ]
     },
@@ -7620,6 +7663,24 @@
    "y": 30,
    "continent": "eastern_kingdoms"
   },
+  "The Ear": {
+   "zone": "The Bone Country",
+   "x": 80,
+   "y": 44,
+   "continent": "kalimdor"
+  },
+  "The Knuckle": {
+   "zone": "The Bone Country",
+   "x": 134,
+   "y": 154,
+   "continent": "kalimdor"
+  },
+  "The Long Bone": {
+   "zone": "The Bone Country",
+   "x": 170,
+   "y": 146,
+   "continent": "kalimdor"
+  },
   "Thorium Point": {
    "zone": "The Cauldron",
    "x": 100,
@@ -9707,6 +9768,12 @@
    "x": 118,
    "y": 72,
    "continent": "eastern_kingdoms"
+  },
+  "The Long Bone: The Dream": {
+   "zone": "The Bone Country",
+   "x": 170,
+   "y": 146,
+   "continent": "kalimdor"
   },
   "The Foundations: The Deep Moorings": {
    "zone": "Where Theramore Was",

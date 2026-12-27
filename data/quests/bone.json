@@ -1,0 +1,2216 @@
+{
+  "quests": [
+    {
+      "quest_id": "bnc_say_sorry",
+      "title": "Say Sorry First",
+      "giver_npc_id": "bnc_teeth",
+      "zone": "bone_country",
+      "level_min": 47,
+      "level_max": 48,
+      "description": "Mind your head! That's an eye tooth. You'll have come in off the sands, and I don't suppose that anybody's told you the rules. There's only the two. You call him 'Himself,' and you say sorry before you cut. It's easy enough, and you'll be doing it without thinking by the end of the week. I've got him looking lovely, for all the good it does. It's what comes in after me. There's a vulture on every molar. They've each got a rib that they like, and they sit on it and they wait, and I don't know what for, they've missed him by three thousand years. And the hyenas come in to chew. You can't blame them. If you were a hyena you'd think that you'd died and gone to Heaven. I don't want them put off their food for good. I only want them to go and do it somewhere else.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Vulture With a Favorite Rib",
+          "count": 7,
+          "zone": "bone_country"
+        },
+        {
+          "type": "kill",
+          "target": "Rust-Coat Hyena",
+          "count": 5,
+          "zone": "bone_country"
+        }
+      ],
+      "accept_text": "Wipe your feet on the way past. That's not a rule, it's only for me.",
+      "turn_in_text": "Now, that's a *smile*. You can see right to the back.\n\nI'll tell you a thing. I was up on the ladder while you were out, doing the big one. I said, 'Open a bit wider for me.' I always say it, it's a joke, I've said it every day for thirty years.\n\nYou'd better go up and see the Headwoman.",
+      "next_quest_id": "bnc_the_chalk_marks",
+      "reward_exp": 2900,
+      "reward_gold": 11600,
+      "unique_item_defs": [
+        {
+          "name": "Tooth-Sweeper's Leggings",
+          "slot": "legs",
+          "item_level": 49,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 31
+          },
+          "armor_value": 61,
+          "required_level": 47,
+          "sell_price": 8150,
+          "identity": "void",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Tooth-Sweeper's Girdle",
+          "slot": "waist",
+          "item_level": 49,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 17,
+            "crit_chance_spell": 7
+          },
+          "armor_value": 136,
+          "required_level": 47,
+          "sell_price": 4482,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_belt_12"
+        },
+        {
+          "name": "Tooth-Sweeper's Belt",
+          "slot": "waist",
+          "item_level": 49,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 11,
+            "agility": 7
+          },
+          "secondary_stats": {
+            "dodge_rating": 5
+          },
+          "armor_value": 85,
+          "required_level": 47,
+          "sell_price": 4482,
+          "identity": "bear",
+          "icon_id": "gear_inv_belt_22"
+        }
+      ],
+      "gear_reward_gear_level": 49,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bnc_the_chalk_marks",
+      "title": "Three Chalk Marks",
+      "giver_npc_id": "bnc_mayor",
+      "zone": "bone_country",
+      "level_min": 47,
+      "level_max": 48,
+      "description": "Shut the door. I don't want this all over the town, and it'll be all over the town by supper. I'm told that you've met Ignacio. Did he tell you what he said to it, and what it did? I don't hold with gossip. I hold with chalk. Last month I went out by myself, on a donkey, and I put a mark on the ground at the end of the thumb, and I put one at the hip, where the salt starts, and one at the Break. I drew a line round him, the way that you would with a pencil. I'd like you to go and look at them for me. I want to be told that I'm a silly old woman. I'd like that better than anything.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "bone_country",
+          "label": "Look at the Headwoman's chalk marks at the thumb, the hip and the Break",
+          "spots": [
+            {
+              "x": 116,
+              "y": 158,
+              "text": "Here's the chalk. It's a neat white line, and it's got an 'R' next to it. The end of the thumb's on the other side of it. It's nine feet on the other side of it, and there's a groove in the ground where it's been.",
+              "r": 3
+            },
+            {
+              "x": 184,
+              "y": 112,
+              "text": "The mark's here, at the edge of the salt. The bone's gone up off the line by about a hand's breadth. While you're looking at it, it comes back down.",
+              "r": 3
+            },
+            {
+              "x": 160,
+              "y": 150,
+              "text": "There's a chalk line, and it says, 'Gap, eleven inches.' There isn't a gap. You run your thumb along it. It's warm, and it's perfectly smooth, and then under your hand something ticks.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "Take the donkey. She knows the way, and she's very discreet.",
+      "turn_in_text": "It's moved by nine feet, then.\n\nWell, I'm not a silly old woman, then. That's a pity.\n\nThere are nine hundred and four of us. There's a baby due on Sunday. We've got the one road, and it goes out between his *teeth*. No, I'm quite all right. Pass me my hat.",
+      "next_quest_id": "bnc_two_hundred_and_eleven",
+      "requires_quests": [
+        "bnc_say_sorry"
+      ],
+      "reward_exp": 2900,
+      "reward_gold": 11600,
+      "unique_item_defs": [
+        {
+          "name": "Measurer's Waistguard",
+          "slot": "waist",
+          "item_level": 49,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 12
+          },
+          "secondary_stats": {
+            "defense_rating": 8,
+            "dodge_rating": 6
+          },
+          "armor_value": 204,
+          "required_level": 47,
+          "sell_price": 4482,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_belt_22"
+        },
+        {
+          "name": "Measurer's Blade",
+          "slot": "main_hand",
+          "item_level": 49,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_1h",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 23,
+            "hit_rating": 5
+          },
+          "armor_value": 0,
+          "required_level": 47,
+          "sell_price": 7742,
+          "identity": "physical",
+          "icon_id": "gear_inv_sword_01",
+          "weapon_damage_min": 66,
+          "weapon_damage_max": 90,
+          "attack_speed": 2.3,
+          "block_value": 0
+        },
+        {
+          "name": "Measurer's Cuffs",
+          "slot": "wrist",
+          "item_level": 49,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "spell_power": 14
+          },
+          "armor_value": 42,
+          "required_level": 47,
+          "sell_price": 4075,
+          "identity": "sturdy_caster",
+          "icon_id": "gear_inv_bracer_09"
+        }
+      ],
+      "gear_reward_gear_level": 49,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bnc_two_hundred_and_eleven",
+      "title": "Two Hundred and Eleven Bones",
+      "giver_npc_id": "bnc_undead",
+      "zone": "bone_country",
+      "level_min": 47,
+      "level_max": 48,
+      "description": "She's sent you to me. That's what they do when they're frightened. They come up here, and they look at my drawings, and they say, 'But he can't get *up*, Mr. Grange?' And I've always told them that there's nothing to do it with. There's no muscle, there's no sinew. You can't lift your arm with a bone. I'm not so sure about it now. I've been sitting here since you came in, and I've been looking at number fifty-six. It's all here. I've got it to the nearest inch. You can ask me anything that you like about him, and I'll tell you, and I'd be grateful, as a matter of fact. I find that I notice things when somebody else is asking.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "walk",
+            "hand",
+            "what"
+          ]
+        }
+      ],
+      "accept_text": "Don't lean on number nineteen. It hasn't been glued.",
+      "turn_in_text": "She used to do it with her thumb. I hadn't thought of that in years.\n\nIt's nothing to do with it, I don't expect. I'm going to make a note of it, all the same.\n\n'The left hand's held out. It isn't reaching. He'd *let go*.'",
+      "next_quest_id": null,
+      "requires_quests": [
+        "bnc_the_chalk_marks"
+      ],
+      "reward_exp": 2900,
+      "reward_gold": 11600,
+      "unique_item_defs": [
+        {
+          "name": "Anatomist's Breeches",
+          "slot": "legs",
+          "item_level": 49,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 28,
+            "crit_chance_spell": 6
+          },
+          "armor_value": 122,
+          "required_level": 47,
+          "sell_price": 8150,
+          "identity": "mender",
+          "icon_id": "gear_inv_pants_07"
+        },
+        {
+          "name": "Anatomist's Band",
+          "slot": "ring",
+          "item_level": 49,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 47,
+          "sell_price": 4890,
+          "identity": "arcane",
+          "icon_id": "gear_inv_jewelry_ring_08"
+        },
+        {
+          "name": "Anatomist's Legguards",
+          "slot": "legs",
+          "item_level": 49,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 9,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 21,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 196,
+          "required_level": 47,
+          "sell_price": 8150,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_pants_09"
+        }
+      ],
+      "gear_reward_gear_level": 49,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bnc_flour_and_grubs",
+      "title": "It's Softer Than Flour",
+      "giver_npc_id": "bnc_shop",
+      "zone": "bone_country",
+      "level_min": 47,
+      "level_max": 48,
+      "description": "I'm out of meal. I can't press a button without meal, and I can't do lime, and there's a woman coming in on Friday for four gross of small whites. It's only bone dust. It blows down off him, and it lies about on the flats, and you go out with a shovel. It's grubs that've done it. They used to be about so big, you'd put one on a hook. They've had something richer to eat this year. There's one out there as long as a sofa, and it came up through the bottom of the cart, and it had the shovel. They line their holes with the very best of it, you'll find a sack's worth in every one. Then there are beetles coming in after the grubs. I'm not a brave man. I'm in *buttons*.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "bncq_meal",
+          "count": 7
+        },
+        {
+          "type": "kill",
+          "target": "Bone-Boring Beetle",
+          "count": 4,
+          "zone": "bone_country"
+        }
+      ],
+      "accept_text": "They can't see you. They can feel you, though, so I shouldn't jump about.",
+      "turn_in_text": "Look at that! You could powder a baby with it. That's come down off the shoulder, that has.\n\nI pressed one, just to try, while you were washing your hands. It came out perfect. I've put it on the scales three times. It's heavier than it was when I put it down.",
+      "next_quest_id": null,
+      "reward_exp": 2900,
+      "reward_gold": 11600,
+      "unique_item_defs": [
+        {
+          "name": "Button-Maker's Robe",
+          "slot": "chest",
+          "item_level": 49,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 26,
+            "haste": 7
+          },
+          "armor_value": 61,
+          "required_level": 47,
+          "sell_price": 8150,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shirt_02"
+        },
+        {
+          "name": "Button-Maker's Legplates",
+          "slot": "legs",
+          "item_level": 49,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 7,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 30
+          },
+          "armor_value": 295,
+          "required_level": 47,
+          "sell_price": 8150,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_pants_10"
+        },
+        {
+          "name": "Button-Maker's Wristguards",
+          "slot": "wrist",
+          "item_level": 49,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 136,
+          "required_level": 47,
+          "sell_price": 4075,
+          "identity": "hunter",
+          "icon_id": "gear_inv_bracer_08"
+        }
+      ],
+      "gear_reward_gear_level": 49,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bnc_first_three_woods",
+      "title": "They've Got Wider",
+      "giver_npc_id": "bnc_ribs",
+      "zone": "bone_country",
+      "level_min": 48,
+      "level_max": 49,
+      "description": "I'll show you. That's my stick, it's four feet long, and it's been four feet long since I was ten. From the third rib to the fourth it's always been twenty-two sticks. You count it, go on. It's twenty-three and a bit. And they're all upset. You would be. There are spiders up in the rafters who'd got a thread from the one side to the other, their grandmothers had put it up, and they've all snapped. They're coming down and going for anybody who walks underneath. And there's a kind of a leather-wing that sleeps in the eaves of him, right up in the curve, and they've been shaken out in broad daylight. I can't get in to do the coppicing. Mind the harts, they're only rutting. I've had a word with the harts.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Spinner in the Ribs",
+          "count": 6,
+          "zone": "bone_country"
+        },
+        {
+          "type": "kill",
+          "target": "Leather-Wing Out of the Eaves",
+          "count": 4,
+          "zone": "bone_country"
+        }
+      ],
+      "accept_text": "You'll want to look up. Everybody looks where they're putting their feet, and that's how it gets you.",
+      "turn_in_text": "I've done them all again. Twenty-three and a bit, and twenty-three and a bit, and twenty-two. Then I sat down to have my sandwich, and I did it again, since I'd got the stick.\n\nIt was twenty-two and a bit. And it was twenty-three.\n\nIt's going in and out. You don't *think* that he's, no. No, he can't be. There's nothing in there but trees.",
+      "next_quest_id": "bnc_a_warm_glove",
+      "reward_exp": 2960,
+      "reward_gold": 11850,
+      "unique_item_defs": [
+        {
+          "name": "Rib-Walker's Bracers",
+          "slot": "wrist",
+          "item_level": 50,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 86,
+          "required_level": 48,
+          "sell_price": 4251,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_bracer_13"
+        },
+        {
+          "name": "Rib-Walker's Vambraces",
+          "slot": "wrist",
+          "item_level": 50,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "hit_rating": 6
+          },
+          "armor_value": 208,
+          "required_level": 48,
+          "sell_price": 4251,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_bracer_12"
+        },
+        {
+          "name": "Rib-Walker's Gloves",
+          "slot": "hands",
+          "item_level": 50,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 9
+          },
+          "secondary_stats": {
+            "nature_spell_power": 23
+          },
+          "armor_value": 43,
+          "required_level": 48,
+          "sell_price": 5527,
+          "identity": "nature",
+          "icon_id": "gear_inv_gauntlets_01"
+        }
+      ],
+      "gear_reward_gear_level": 50,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bnc_a_warm_glove",
+      "title": "As Warm as a Glove",
+      "giver_npc_id": "bnc_ribs",
+      "zone": "bone_country",
+      "level_min": 48,
+      "level_max": 49,
+      "description": "I've changed my mind about the harts. I don't want them hurt more than you can help, but I've got to have some of that velvet. They rub it off on the ribs, every year, and it hangs there in strips, and it's as red as a letterbox. It's for Yolanda's niece. The baby's due, and it's always been the first thing that they're wrapped in, here. It's from *him*, you see. You take your first look at the world, and you're looking at the inside of his head, and you're wrapped in something that he kept warm for you. That's how I came in, and my mother's still got it. They're not giving it up this year. They've got their heads down, all of them, and they've gone wild. And there are goats up on the ridge that've started to come down into the trees after the new bark.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "bncq_velvet",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Ridge-Back Goat",
+          "count": 4,
+          "zone": "bone_country"
+        }
+      ],
+      "accept_text": "If you can get it off the bone, then do. It's usually got a hart on the other end of it.",
+      "turn_in_text": "It's lovely, that, you go on and feel it. You'd never think that it'd been outdoors.\n\nI've thought about what I'd save. If we'd got to run, I mean, and there was only the one cart. Everybody's doing it. You go into a shop and there's somebody standing there looking at a clock.\n\nI'd take the velvet. And then I thought, 'And leave him out here with nobody?'",
+      "next_quest_id": null,
+      "requires_quests": [
+        "bnc_first_three_woods"
+      ],
+      "reward_exp": 2960,
+      "reward_gold": 11850,
+      "unique_item_defs": [
+        {
+          "name": "Coppicer's Spear",
+          "slot": "main_hand",
+          "item_level": 50,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 16
+          },
+          "secondary_stats": {
+            "attack_power": 41,
+            "hit_rating": 16
+          },
+          "armor_value": 0,
+          "required_level": 48,
+          "sell_price": 10629,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_weapon_halberd_08",
+          "weapon_damage_min": 91,
+          "weapon_damage_max": 123,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Coppicer's Jerkin",
+          "slot": "chest",
+          "item_level": 50,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 7,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 31
+          },
+          "armor_value": 125,
+          "required_level": 48,
+          "sell_price": 8503,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_chest_leather_05"
+        },
+        {
+          "name": "Coppicer's Hood",
+          "slot": "head",
+          "item_level": 50,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 26
+          },
+          "armor_value": 53,
+          "required_level": 48,
+          "sell_price": 6802,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_helmet_18"
+        }
+      ],
+      "gear_reward_gear_level": 50,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bnc_a_foot_of_water",
+      "title": "Up and Down by a Foot",
+      "giver_npc_id": "bnc_basin",
+      "zone": "bone_country",
+      "level_min": 48,
+      "level_max": 49,
+      "description": "Watch the wall. Watch my mark. The water's up to it now, so you count to thirty, slowly. There, do you see? It's gone down again. That's a *lake*. That's four acres of water, and it's going up and down like somebody's chest. I'm not sentimental, it's only salt. But the crabs don't like it, they get left high and dry, and then it all comes back in over their heads, and they've taken it out on us. They've had two rakes and a boot. They've got the best of the salt cakes tucked in underneath them, too, out of spite. And there's eels been coming down out of the canal, with the push of it. You touch one of those, and your whole arm goes. Raj had one round his ankle, and he kicked himself in the head.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "bncq_salt",
+          "count": 7
+        },
+        {
+          "type": "kill",
+          "target": "Eel on the Cord",
+          "count": 4,
+          "zone": "bone_country"
+        }
+      ],
+      "accept_text": "Do it when it's going out. I'd say that you've got about thirty seconds.",
+      "turn_in_text": "That's a good clean cake. I can get forty pence for that.\n\nI did a thing last night. I felt a fool. I couldn't sleep, so I came down and sat here, and I breathed in when it went up, and I breathed out when it went down.\n\nI've not slept like that since I was a girl.",
+      "next_quest_id": null,
+      "reward_exp": 2960,
+      "reward_gold": 11850,
+      "unique_item_defs": [
+        {
+          "name": "Salt-Raker's Hauberk",
+          "slot": "chest",
+          "item_level": 50,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 7,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 31
+          },
+          "armor_value": 200,
+          "required_level": 48,
+          "sell_price": 8503,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_chest_chain_12"
+        },
+        {
+          "name": "Salt-Raker's Breastplate",
+          "slot": "chest",
+          "item_level": 50,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 19,
+            "strength": 12
+          },
+          "secondary_stats": {
+            "parry_rating": 8
+          },
+          "armor_value": 301,
+          "required_level": 48,
+          "sell_price": 8503,
+          "identity": "warden",
+          "icon_id": "gear_inv_chest_plate10"
+        },
+        {
+          "name": "Salt-Raker's Cloak",
+          "slot": "back",
+          "item_level": 50,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 20
+          },
+          "armor_value": 38,
+          "required_level": 48,
+          "sell_price": 4677,
+          "identity": "arcane",
+          "icon_id": "gear_inv_misc_cape_06"
+        }
+      ],
+      "gear_reward_gear_level": 50,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bnc_good_night",
+      "title": "He Kept It",
+      "giver_npc_id": "bnc_troll",
+      "zone": "bone_country",
+      "level_min": 48,
+      "level_max": 48,
+      "description": "I been t'inkin' about it. Twenty year I say good night to him, an' it come back up de hole, 'Good night.' It's only an echo, mon, I ain't stupid. But you get used to it. An' den it stop comin' back. So I go in. I get as far as de drum. An' dere's somebody *talkin'*, very low, very quick, on de other side. It ain't him. I know what he sound like, he don't sound like not'in'. It's an earwig. It got to be twenty foot long. It been in dere since before anybody, an' it been tellin' him t'ings. I heard some of it. It say, 'Dey don't care about you. Dey cut you up for *buttons*.' You go in dere an' you shut it up. An' mind de mites.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Earwig, Fully Grown",
+          "count": 1,
+          "zone": "ear"
+        },
+        {
+          "type": "kill",
+          "target": "Wax Mite",
+          "count": 4,
+          "zone": "ear"
+        }
+      ],
+      "accept_text": "It goin' to talk to you too. So you got to sing. It don't matter what, I do de one about de goat.",
+      "turn_in_text": "It's gone quiet. It's a *good* quiet, now.\n\nI go in after you. I sit down by dat round window, an' I say, 'We say sorry first, mon, every time. You must've heard us.'\n\nAn' I wait. An' I say, 'Good night.'\n\nIt come back. Only it ain't an echo. It's about an hour after.",
+      "next_quest_id": null,
+      "reward_exp": 3770,
+      "reward_gold": 15080,
+      "unique_item_defs": [
+        {
+          "name": "Listener's Slippers",
+          "slot": "feet",
+          "item_level": 50,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "spell_power": 20
+          },
+          "armor_value": 56,
+          "required_level": 48,
+          "sell_price": 8290,
+          "identity": "sturdy_caster",
+          "icon_id": "gear_inv_boots_plate_01"
+        },
+        {
+          "name": "Listener's Gauntlets",
+          "slot": "hands",
+          "item_level": 50,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "nature_spell_power": 25,
+            "haste": 8
+          },
+          "armor_value": 181,
+          "required_level": 48,
+          "sell_price": 8290,
+          "identity": "storm",
+          "icon_id": "gear_inv_gauntlets_30"
+        },
+        {
+          "name": "Listener's Grips",
+          "slot": "hands",
+          "item_level": 50,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 23
+          },
+          "armor_value": 113,
+          "required_level": 48,
+          "sell_price": 8290,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_05"
+        }
+      ],
+      "gear_reward_gear_level": 50,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "bnc_all_one_night",
+      "title": "It Used to Be a View",
+      "giver_npc_id": "bnc_hand",
+      "zone": "bone_country",
+      "level_min": 48,
+      "level_max": 49,
+      "description": "Come and stand in my door. You're looking west. My father put the door there on purpose. You'd have the one finger on your left, and the one on your right, and the sun'd go down right in the middle, like an egg into a cup. That's my whole sky now, that bit there. We've packed twice. Kirsten's unpacked it all again, she says that he's never dropped anybody yet. I'd like to know what it sounds like inside. If I had a stiff finger then I'd know that it was going before you could see it. There's a gap in the joint, over there, and you can get in. You'll hear them, they go off like cannon. There's something in there that does it. It's got a fist. And there's a grit in the joint that's worn itself up into a sort of a man.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "What Cracks the Knuckles",
+          "count": 1,
+          "zone": "knuckle"
+        },
+        {
+          "type": "kill",
+          "target": "Grit in the Joint",
+          "count": 4,
+          "zone": "knuckle"
+        }
+      ],
+      "accept_text": "If it starts to close while you're in there, then come out. Don't stop for your hat.",
+      "turn_in_text": "Not a crack. I've had my ear on the wall all this time.\n\nHe's still closing, though. It's only that he's doing it quietly. I'd thought that it was a fist, you know. I'd thought, well, he's angry, and I'd be angry.\n\nYou don't make a fist like *that*. My granddaughter does that. She'll do it when she's asleep, and you put your finger in.",
+      "next_quest_id": null,
+      "reward_exp": 3848,
+      "reward_gold": 15405,
+      "unique_item_defs": [
+        {
+          "name": "Palm-Dweller's Handguards",
+          "slot": "hands",
+          "item_level": 51,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "hit_rating": 8
+          },
+          "armor_value": 278,
+          "required_level": 48,
+          "sell_price": 8642,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_gauntlets_19"
+        },
+        {
+          "name": "Palm-Dweller's Staff",
+          "slot": "main_hand",
+          "item_level": 51,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 28
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 77
+          },
+          "armor_value": 0,
+          "required_level": 48,
+          "sell_price": 16620,
+          "identity": "shadow",
+          "icon_id": "gear_inv_staff_18",
+          "weapon_damage_min": 49,
+          "weapon_damage_max": 67,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Palm-Dweller's Mantle",
+          "slot": "shoulder",
+          "item_level": 51,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "holy_spell_power": 36
+          },
+          "armor_value": 70,
+          "required_level": 48,
+          "sell_price": 10637,
+          "identity": "holy",
+          "icon_id": "gear_inv_shoulder_08"
+        }
+      ],
+      "gear_reward_gear_level": 51,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "bnc_beetles_in_the_beams",
+      "title": "I Lost a Bet",
+      "giver_npc_id": "bnc_orc",
+      "zone": "bone_country",
+      "level_min": 48,
+      "level_max": 49,
+      "description": "I'm down fourteen silver on that thumb. You want work? I've got work. I've got forty cutters standing about with their hands in their pockets, since the saws won't bite. It isn't only the saws. It's the beetles as well, they bore into him. They've always done it, and you'd get the odd hole. But he's gone soft and new just under the skin, and it's like bread to them, and there are thousands. They'll have that finger off him if they're let. I know what you're going to say. If the finger comes off, then it can't close. I thought about it. I'm not proud of it. I stood there with a saw in my hand, and I said sorry, and I couldn't do it. I'd only have been saying it to the *finger*. Go and kill me some beetles.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bone-Boring Beetle",
+          "count": 9,
+          "zone": "bone_country"
+        }
+      ],
+      "accept_text": "Turn them over. There's nothing on the bottom of a beetle.",
+      "turn_in_text": "That's a good deal better. Look, that hole's closing already. It's like watching paint dry, if you're a very patient painter.\n\nI'll tell you what gets me. There's my mother's initials on that knuckle, she cut there. They'd worn nearly flat. I went by this morning, and you can read them.",
+      "next_quest_id": null,
+      "reward_exp": 2960,
+      "reward_gold": 11850,
+      "unique_item_defs": [
+        {
+          "name": "Cutter-Boss's Cap",
+          "slot": "head",
+          "item_level": 50,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 106,
+          "required_level": 48,
+          "sell_price": 6802,
+          "identity": "strength",
+          "icon_id": "gear_inv_helmet_30"
+        },
+        {
+          "name": "Cutter-Boss's Pendant",
+          "slot": "neck",
+          "item_level": 50,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 19
+          },
+          "armor_value": 0,
+          "required_level": 48,
+          "sell_price": 5102,
+          "identity": "shadow_sturdy",
+          "icon_id": "gear_inv_jewelry_necklace_09"
+        },
+        {
+          "name": "Cutter-Boss's Coif",
+          "slot": "head",
+          "item_level": 50,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 169,
+          "required_level": 48,
+          "sell_price": 6802,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_helmet_47"
+        }
+      ],
+      "gear_reward_gear_level": 50,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bnc_the_other_end",
+      "title": "Down by the Tail",
+      "giver_npc_id": "bnc_innkeeper",
+      "zone": "bone_country",
+      "level_min": 49,
+      "level_max": 50,
+      "description": "It's my brother. He would go and live down at the tail. 'It's quiet,' he says. 'You get the sun.' And I've had no letter in nine days, and he always writes, he can't cook, and he likes me to feel sorry for him. It's twitching, or that's what the carter says. It's only the last three joints, and it's only at night. But there's rattlers under every one of those bones, and they've never liked being disturbed, and they've got two heads each, so that's twice the temper. The carter won't go past the ninth joint. If you'd clear a way through, then he'll take a pie down with him. I've got it in the oven. You can tell my brother that I'm not worried. You can tell him that it's steak.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Tail Rattler",
+          "count": 8,
+          "zone": "bone_country"
+        },
+        {
+          "type": "kill",
+          "target": "Rust-Coat Hyena",
+          "count": 4,
+          "zone": "bone_country"
+        }
+      ],
+      "accept_text": "You'll meet a hyena or two, but it's the rattlers that I'd mind. They can only strike with the one end at a time. It's working out which that's the trouble.",
+      "turn_in_text": "He's all right? You're telling me that he's *fine*?\n\nHe says what? 'It's rather nice, it rocks the bed.' It's been nine days! I'll kill him myself.\n\nHe's asked for another pie.",
+      "next_quest_id": null,
+      "reward_exp": 3020,
+      "reward_gold": 12100,
+      "unique_item_defs": [
+        {
+          "name": "Innkeeper's Sash",
+          "slot": "waist",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 22
+          },
+          "armor_value": 44,
+          "required_level": 49,
+          "sell_price": 4875,
+          "identity": "void",
+          "icon_id": "gear_inv_belt_12"
+        },
+        {
+          "name": "Innkeeper's Helm",
+          "slot": "head",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 8,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 259,
+          "required_level": 49,
+          "sell_price": 7091,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_helmet_26"
+        },
+        {
+          "name": "Innkeeper's Greaves",
+          "slot": "feet",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 141,
+          "required_level": 49,
+          "sell_price": 5762,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_07"
+        }
+      ],
+      "gear_reward_gear_level": 51,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bnc_a_business_matter",
+      "title": "A Business Matter",
+      "giver_npc_id": "bnc_goblin",
+      "zone": "bone_country",
+      "level_min": 48,
+      "level_max": 49,
+      "description": "I'm being *robbed*, that's what's happening! I had it all worked out. There's a gang of fellows in kerchiefs who've been at the teeth, and they've been getting eleven gold apiece for the chips, and it's not even *legal*. And did they come to me? They did not. Now, I've had my differences with the Headwoman. She's got a very hard hat. But I've lived here for six years. I've got a shelf. You go and take those chips back off them, and I'll see that they get stuck back in where they came from. I'm not charging. I don't want it getting about that I'm not charging. I went by there on Tuesday to have a look at the damage, professionally, and I looked up, and I don't mind telling you that I got something in my eye.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "bncq_chip",
+          "count": 7
+        }
+      ],
+      "accept_text": "They've got pry bars. I sold them the pry bars.",
+      "turn_in_text": "That's the lot! That's all of them. Ignacio's up there now with a pot of glue.\n\nI had a cable from Steamwheedle. They've gone up to *ninety* on the marrow. Ninety gold a bucket!\n\nI sent one back. It says, 'NOT FOR SALE STOP HE IS USING IT.'",
+      "next_quest_id": null,
+      "reward_exp": 2960,
+      "reward_gold": 11850,
+      "unique_item_defs": [
+        {
+          "name": "Prospector's Boots",
+          "slot": "feet",
+          "item_level": 50,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "hit_rating": 5
+          },
+          "armor_value": 86,
+          "required_level": 48,
+          "sell_price": 5527,
+          "identity": "physical",
+          "icon_id": "gear_inv_boots_plate_04"
+        },
+        {
+          "name": "Prospector's Sabatons",
+          "slot": "feet",
+          "item_level": 50,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "hit_rating": 5
+          },
+          "armor_value": 208,
+          "required_level": 48,
+          "sell_price": 5527,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_boots_04"
+        },
+        {
+          "name": "Prospector's Leggings",
+          "slot": "legs",
+          "item_level": 50,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "spell_power": 19,
+            "crit_chance_spell": 10
+          },
+          "armor_value": 62,
+          "required_level": 48,
+          "sell_price": 8503,
+          "identity": "battlemage",
+          "icon_id": "gear_inv_pants_wolf"
+        }
+      ],
+      "gear_reward_gear_level": 50,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bnc_if_found",
+      "title": "If Found, Please Return",
+      "giver_npc_id": "bnc_shop",
+      "zone": "bone_country",
+      "level_min": 49,
+      "level_max": 50,
+      "description": "Where did you get this? That's a maker's plate. That's off one of the Order's braces. 'If found, please return to him.' There's some more on the back. It's an address, it's Steamwheedle Port. I'd always thought that they made those things themselves. It says, 'Fittings by Marguerite, the Quay.' They'll be marching about all over the country with her name on them, and I don't suppose that she knows. She might know how to switch them off. It'd be worth your asking. I'd go, but I've got four gross of small whites. You could give her a comb for her trouble, I'll put one in the box. It's out of the shoulder, and it's the nicest one that I've got.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "steamwheedle_port",
+          "label": "Ask at Steamwheedle Port about the maker of the braces",
+          "spots": [
+            {
+              "x": 80,
+              "y": 30,
+              "text": "She's about ninety, and she's got a leather apron on, and she's mending a doll's leg. She looks at the plate for a long time. 'He came in with a drawing,' she says. 'He'd made it so small, on the paper. He said that it was for somebody who couldn't get up. I thought that it was for a *child*.' She writes something on a card. 'It's the third buckle,' she says. 'You just let it out a notch. Nobody could walk with it as tight as that.'",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "It's on the quay. You'll smell the leather.",
+      "turn_in_text": "The third buckle? As simple as that?\n\nI'll take the card round to Sister Colette. She'll want to do it herself, I think.\n\nDid she like the comb? She put it straight in? Well, that's very nice.",
+      "next_quest_id": null,
+      "reward_exp": 3020,
+      "reward_gold": 12100,
+      "unique_item_defs": [
+        {
+          "name": "Returned Hatchet",
+          "slot": "main_hand",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "axe_1h",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 20,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 0,
+          "required_level": 49,
+          "sell_price": 8421,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_axe_23",
+          "weapon_damage_min": 69,
+          "weapon_damage_max": 93,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Returned Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 13,
+            "agility": 9
+          },
+          "secondary_stats": {
+            "dodge_rating": 7
+          },
+          "armor_value": 108,
+          "required_level": 49,
+          "sell_price": 7091,
+          "identity": "bear",
+          "icon_id": "gear_inv_shoulder_14"
+        },
+        {
+          "name": "Returned Cuffs",
+          "slot": "wrist",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 16,
+            "crit_chance_spell": 7
+          },
+          "armor_value": 44,
+          "required_level": 49,
+          "sell_price": 4432,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_bracer_19"
+        }
+      ],
+      "gear_reward_gear_level": 51,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bnc_old_patience",
+      "title": "It Always Knew You'd Stop",
+      "giver_npc_id": "bnc_teeth",
+      "zone": "bone_country",
+      "level_min": 48,
+      "level_max": 48,
+      "description": "There's one of those vultures that I didn't tell you about, since I didn't want you to run into it on your first day. It's a blue one, and it lives out on the Meal. We call it Old Patience. It doesn't chase you. It'll come down about a hundred yards off, and it folds its wings, and it looks at you, and it's got a very kind sort of a face. And you think, 'I'll just sit down for a minute.' There was a carter, and there was a man with a mule. I've felt it myself. I'd had bad news. I looked up, and there it was on the fence, and it moved over to make room for me. I'm sixty-four, and I've got two teeth left to do today. I'm not ready to sit down. You go and tell it.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Old Patience",
+          "count": 1,
+          "zone": "bone_country"
+        }
+      ],
+      "accept_text": "Whatever you do, don't sit down, and I don't care how tired you are.",
+      "turn_in_text": "It's really gone, then?\n\nI feel about ten years younger. I've done five today. I've never done five.\n\nHe's got one at the back that I've never been able to reach. I think I'm going to go and borrow a ladder.",
+      "next_quest_id": null,
+      "reward_exp": 3770,
+      "reward_gold": 15080,
+      "unique_item_defs": [
+        {
+          "name": "Broom-Bearer's Spaulders",
+          "slot": "shoulder",
+          "item_level": 50,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 24,
+            "crit_chance_spell": 10
+          },
+          "armor_value": 222,
+          "required_level": 48,
+          "sell_price": 10203,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_shoulder_10"
+        },
+        {
+          "name": "Broom-Bearer's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 50,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 19
+          },
+          "secondary_stats": {
+            "defense_rating": 13,
+            "dodge_rating": 9
+          },
+          "armor_value": 333,
+          "required_level": 48,
+          "sell_price": 10203,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_shoulder_26"
+        },
+        {
+          "name": "Broom-Bearer's Band",
+          "slot": "ring",
+          "item_level": 50,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 23
+          },
+          "armor_value": 0,
+          "required_level": 48,
+          "sell_price": 7653,
+          "identity": "shadow_sturdy",
+          "icon_id": "gear_inv_jewelry_ring_13"
+        }
+      ],
+      "gear_reward_gear_level": 50,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "bnc_give_it_back",
+      "title": "The Best Jaw in the Country",
+      "giver_npc_id": "bnc_break",
+      "zone": "bone_country",
+      "level_min": 49,
+      "level_max": 49,
+      "description": "He'd be better by now if it wasn't for the knee. Mr. Grange'll tell you. There's a hole on his chart, and it says 'fifty-seven,' and there's nothing drawn in. There ought to be a kneecap. A hyena got it. I don't mean three thousand years ago, I mean my grandfather saw it. It was lying loose, it was about as big as a cart, and a pup came by and picked it up, and it wouldn't put it down. It's never put it down! It's grown up round it. It's as big as a horse, and it goes round the Long Thigh with a kneecap in its mouth, growling. I've got no bridge. I haven't got anything to do. I'd like to give him back his *knee*.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The One That Got the Kneecap",
+          "count": 1,
+          "zone": "bone_country"
+        }
+      ],
+      "accept_text": "I've tried a stick. It looked at the stick, and it looked at me.",
+      "turn_in_text": "You've got it! It's all over teeth. Here, take the other end.\n\nMr. Grange came down with his pencil. We put it back between us, it took eleven of us with ropes. It went in with a sort of a *click*, and everybody looked at each other.\n\nHe's put the number in. He did it in ink.",
+      "next_quest_id": null,
+      "reward_exp": 3848,
+      "reward_gold": 15405,
+      "unique_item_defs": [
+        {
+          "name": "Bridge-Keeper's Robe",
+          "slot": "chest",
+          "item_level": 51,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 15
+          },
+          "secondary_stats": {
+            "nature_spell_power": 44
+          },
+          "armor_value": 83,
+          "required_level": 49,
+          "sell_price": 13296,
+          "identity": "nature",
+          "icon_id": "gear_inv_chest_cloth_30"
+        },
+        {
+          "name": "Bridge-Keeper's Girdle",
+          "slot": "waist",
+          "item_level": 51,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 8,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 185,
+          "required_level": 49,
+          "sell_price": 7313,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_belt_10"
+        },
+        {
+          "name": "Bridge-Keeper's Belt",
+          "slot": "waist",
+          "item_level": 51,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 25,
+            "crit_chance_spell": 6
+          },
+          "armor_value": 115,
+          "required_level": 49,
+          "sell_price": 7313,
+          "identity": "mender",
+          "icon_id": "gear_inv_belt_15"
+        }
+      ],
+      "gear_reward_gear_level": 51,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "bnc_got_under_something",
+      "title": "It's Been in There for Years",
+      "giver_npc_id": "bnc_hand",
+      "zone": "bone_country",
+      "level_min": 49,
+      "level_max": 50,
+      "description": "Would you look at the end of the middle finger? It's gone red. You wouldn't think that a bone could go red. It's as tight as a drum, and if you put your hand near it then you can feel it throb. He's got a splinter. I'm not being funny. It's a great long white thing, off some other bone, I think, and it's worked its way in under there, and it's got up and it walks about, and then it goes back in and it *leans*. I had one once in my thumb for three days, and I'd have bitten anybody who came near me. He's had that for longer than we've had a town. If you were lying there, and you couldn't say. You'd close your hand, wouldn't you?",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Splinter",
+          "count": 1,
+          "zone": "bone_country"
+        }
+      ],
+      "accept_text": "Get hold of it low down, and pull it straight. If it snaps then we'll never get the rest of it out.",
+      "turn_in_text": "It's all come out in one piece. Look at the *size* of it!\n\nIt went down in about an hour. It's gone quite white again. Kirsten put some butter on it.\n\nHe hasn't stopped, though. I'd hoped that it was that. He's slowed down a bit, like you do when it's not hurting. But he's still reaching for something.",
+      "next_quest_id": null,
+      "reward_exp": 3926,
+      "reward_gold": 15730,
+      "unique_item_defs": [
+        {
+          "name": "Splinter-Puller's Waistguard",
+          "slot": "waist",
+          "item_level": 52,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 28
+          },
+          "armor_value": 283,
+          "required_level": 49,
+          "sell_price": 7617,
+          "identity": "healer",
+          "icon_id": "gear_inv_belt_28"
+        },
+        {
+          "name": "Splinter-Puller's Shield",
+          "slot": "off_hand",
+          "item_level": 52,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 15,
+            "strength": 5
+          },
+          "secondary_stats": {
+            "defense_rating": 11,
+            "dodge_rating": 6
+          },
+          "armor_value": 530,
+          "required_level": 49,
+          "sell_price": 11079,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_06",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 61
+        },
+        {
+          "name": "Splinter-Puller's Gloves",
+          "slot": "hands",
+          "item_level": 52,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 9,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 59,
+          "required_level": 49,
+          "sell_price": 9002,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_gauntlets_30"
+        }
+      ],
+      "gear_reward_gear_level": 52,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "bnc_eleven_years",
+      "title": "Four Thousand Times",
+      "giver_npc_id": "bnc_setter",
+      "zone": "bone_country",
+      "level_min": 49,
+      "level_max": 50,
+      "description": "You'll have seen them, up at the Break. They wear an apron, and they're ever so polite. I've still got mine. I've washed it, and I've ironed it, and I don't know who I think I'm going to give it to. Everybody here wants to know the same thing, and they won't come and ask me. They cross over the road. They think that I did it. I suppose that I did, I did a four-thousandth part of it. So you ask me. You've got an open sort of a face, and you aren't from here. I'll tell you anything that I know. I only want somebody to have asked, before you all go in there with swords.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "mean",
+            "doctor",
+            "left"
+          ]
+        }
+      ],
+      "accept_text": "Do sit down. That's the chair for visitors. You're the first one.",
+      "turn_in_text": "That's better out than in. Thank you.\n\nI'm going to go back. I don't mean to join. I'm going to go up there at six o'clock, when they say it, and I'm going to say something else.\n\nI don't know what yet. Would you come with me?",
+      "next_quest_id": "bnc_clear_the_rounds",
+      "reward_exp": 3020,
+      "reward_gold": 12100,
+      "unique_item_defs": [
+        {
+          "name": "Sister's Breeches",
+          "slot": "legs",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8
+          },
+          "secondary_stats": {
+            "attack_power": 24,
+            "hit_rating": 8
+          },
+          "armor_value": 127,
+          "required_level": 49,
+          "sell_price": 8864,
+          "identity": "assassin",
+          "icon_id": "gear_inv_pants_05"
+        },
+        {
+          "name": "Sister's Cloak",
+          "slot": "back",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 19
+          },
+          "armor_value": 39,
+          "required_level": 49,
+          "sell_price": 4875,
+          "identity": "shadow_sturdy",
+          "icon_id": "gear_inv_misc_cape_06"
+        },
+        {
+          "name": "Sister's Legguards",
+          "slot": "legs",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 22,
+            "hit_rating": 9
+          },
+          "armor_value": 204,
+          "required_level": 49,
+          "sell_price": 8864,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_pants_03"
+        }
+      ],
+      "gear_reward_gear_level": 51,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bnc_clear_the_rounds",
+      "title": "The Ninth Strap",
+      "giver_npc_id": "bnc_break",
+      "zone": "bone_country",
+      "level_min": 49,
+      "level_max": 50,
+      "description": "They've put a fence round it. That's *my bridge*. I've had my dinner on that spot every day for twenty-two years, and now I've got to show a pass. They were always all right, the Order. They'd give you a cup of tea. It's since the leg took, they've gone odd. They won't have any noise. They won't have a dog. They had old Lars off the road for *coughing*. And it's those braces that I can't stand. They were only ever supposed to be holding him. They get up, now, and they go round, and if you're standing about with a bit of a stoop then they'll come and straighten you. I can hear Lars from here. We've got to thin them out before Sister Colette goes up there, or she'll never get near.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Brace That Walks Its Rounds",
+          "count": 5,
+          "zone": "bone_country"
+        },
+        {
+          "type": "kill",
+          "target": "Orderly on the Long Shift",
+          "count": 5,
+          "zone": "bone_country"
+        }
+      ],
+      "accept_text": "The orderlies'll tell you to lie down, and I shouldn't do it if I were you.",
+      "turn_in_text": "That'll do it. I've had a look through the fence. There's a gap that you could drive a cart through.\n\nLars says that his back's never felt better, he's furious about it.\n\nShe's coming up the road now. She's got her apron on.",
+      "next_quest_id": "bnc_better_soon",
+      "requires_quests": [
+        "bnc_eleven_years"
+      ],
+      "reward_exp": 3020,
+      "reward_gold": 12100,
+      "unique_item_defs": [
+        {
+          "name": "Strap-Loosener's Hood",
+          "slot": "head",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 25,
+            "haste": 6
+          },
+          "armor_value": 54,
+          "required_level": 49,
+          "sell_price": 7091,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_helmet_06"
+        },
+        {
+          "name": "Strap-Loosener's Legplates",
+          "slot": "legs",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9
+          },
+          "secondary_stats": {
+            "attack_power": 21,
+            "crit_chance_physical": 9
+          },
+          "armor_value": 307,
+          "required_level": 49,
+          "sell_price": 8864,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_pants_06"
+        },
+        {
+          "name": "Strap-Loosener's Wristguards",
+          "slot": "wrist",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 141,
+          "required_level": 49,
+          "sell_price": 4432,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_bracer_04"
+        }
+      ],
+      "gear_reward_gear_level": 51,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bnc_better_soon",
+      "title": "Better Soon",
+      "giver_npc_id": "bnc_setter",
+      "zone": "bone_country",
+      "level_min": 49,
+      "level_max": 50,
+      "description": "It's ten to six. I can hear them lining up. I know all of their shoes. I've worked out what I'm going to do. I'm not going to shout. I've brought the book, it's the first Doctor's, it's a hundred years old. I took it with me when I left, and I've read it right through, and I don't think that anybody's ever done that. I'm going to read to them. They're good people, and they've been so tired for so long, and I think that if somebody'd only read it to them slowly. They'll try to put me out. The braces will. I'll need about a quarter of an hour. Do you think that you could get me a quarter of an hour?",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "bnc_better_soon",
+          "count": 1,
+          "label": "Stand with Sister Colette at the Break at six o'clock"
+        }
+      ],
+      "accept_text": "My knees are going. Look at that. He'd have a strap on me in a minute.",
+      "turn_in_text": "Nineteen of them came away with us! Nineteen, and the mop.\n\nThe rest have gone in to the Doctor. I called after them. I said, 'It isn't his leg! It was never his *leg*!' Somebody turned round.\n\nYou'll have to go in, won't you? Be as gentle as you can. He'll have his hand on the wall.",
+      "next_quest_id": "bnc_into_the_leg",
+      "requires_quests": [
+        "bnc_clear_the_rounds"
+      ],
+      "reward_exp": 3020,
+      "reward_gold": 12100,
+      "unique_item_defs": [
+        {
+          "name": "Sister Colette's Bracers",
+          "slot": "wrist",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 88,
+          "required_level": 49,
+          "sell_price": 4432,
+          "identity": "assassin",
+          "icon_id": "gear_inv_bracer_08"
+        },
+        {
+          "name": "Sister Colette's Vambraces",
+          "slot": "wrist",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "block_value": 9,
+            "defense_rating": 5
+          },
+          "armor_value": 212,
+          "required_level": 49,
+          "sell_price": 4432,
+          "identity": "bulwark",
+          "icon_id": "gear_inv_bracer_16"
+        },
+        {
+          "name": "Sister Colette's Slippers",
+          "slot": "feet",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "holy_spell_power": 23
+          },
+          "armor_value": 44,
+          "required_level": 49,
+          "sell_price": 5762,
+          "identity": "holy",
+          "icon_id": "gear_inv_boots_plate_03"
+        }
+      ],
+      "gear_reward_gear_level": 51,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bnc_into_the_leg",
+      "title": "It's Healed Over the Door",
+      "giver_npc_id": "bnc_orc",
+      "zone": "long_bone",
+      "level_min": 49,
+      "level_max": 50,
+      "description": "I've been in that leg a hundred times. My first job was carrying the lamp. You'd go in at the Break, and it was as dry as a biscuit, it was all little gray arches, and you could hear your own boots. I put my head in this morning. It's all gone red, and it's *warm*. There's that brace, the big one, they call it Number Nine, it's standing right in the way with its straps out. After that it's all wet, and it's got up, and it's walking about, and it's his blood. I don't know how else to say it to you. You'll have to go through the both of them. I hate it. I've spent my whole life telling cutters to be careful of him. You go in there, and you say sorry, and you mean it.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Splint Number Nine",
+          "count": 1,
+          "zone": "long_bone"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Red, Coming Back",
+          "count": 1,
+          "zone": "long_bone"
+        }
+      ],
+      "accept_text": "Put your hand flat on him first. You've got to say it out loud, mind.",
+      "turn_in_text": "So you did say it, then.\n\nI said it too, from out here. I've got my hand on him now. It's going like a clock.\n\nI thought I'd be frightened. It's only that he's *well*. I've never known him when he was well.",
+      "next_quest_id": "bnc_the_one_idea",
+      "requires_quests": [
+        "bnc_better_soon"
+      ],
+      "reward_exp": 3926,
+      "reward_gold": 15730,
+      "unique_item_defs": [
+        {
+          "name": "Marrow-Walker's Tome",
+          "slot": "off_hand",
+          "item_level": 52,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 31
+          },
+          "armor_value": 0,
+          "required_level": 49,
+          "sell_price": 8310,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_6",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Marrow-Walker's Jerkin",
+          "slot": "chest",
+          "item_level": 52,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "attack_power": 34
+          },
+          "armor_value": 170,
+          "required_level": 49,
+          "sell_price": 13849,
+          "identity": "feral",
+          "icon_id": "gear_inv_chest_leather_09"
+        },
+        {
+          "name": "Marrow-Walker's Mantle",
+          "slot": "shoulder",
+          "item_level": 52,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 36
+          },
+          "armor_value": 72,
+          "required_level": 49,
+          "sell_price": 11079,
+          "identity": "void",
+          "icon_id": "gear_inv_shoulder_31"
+        }
+      ],
+      "gear_reward_gear_level": 52,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "bnc_the_one_idea",
+      "title": "The One Idea",
+      "giver_npc_id": "bnc_mayor",
+      "zone": "long_bone",
+      "level_min": 49,
+      "level_max": 50,
+      "description": "I've had the bell rung. They're all down in the square, with their bundles. I've told them nine o'clock. If you aren't back by nine then we go out by the Teeth, and we don't look round. Here's what Mr. Grange says. It'll be knitting, right up past the red. That's what joins it. Then there'll be the Doctor. He'll talk to you, and it'll all make sense, so I should try not to listen. And then there's the thing that's making him better, and that's up at the top end, where it's growing. That's the one. If it finishes, then he'll have two good legs. He'll put his hand down on the ground to push himself up, and you know what's in his hand. I don't want him to be hurt. I want him *mended*. I'd just like him to be mended lying down.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "What Knits at Night",
+          "count": 1,
+          "zone": "long_bone"
+        },
+        {
+          "type": "kill_boss",
+          "target": "Doctor Achterberg, Who Set the Leg",
+          "count": 1,
+          "zone": "long_bone"
+        },
+        {
+          "type": "kill_boss",
+          "target": "What's Making Him Better",
+          "count": 1,
+          "zone": "long_bone"
+        }
+      ],
+      "accept_text": "It's nine o'clock, remember. I'll give you until five past.",
+      "turn_in_text": "It's four minutes past.\n\nIt's really stopped, and it's *sound*? Mr. Grange, sit down before you fall down. He's got two good legs, and he isn't getting up!\n\nTell them that they can unpack. Tell them, will somebody ring that, what is it, Torvald? What do you mean, it hasn't?\n\nIt's *still closing*?",
+      "next_quest_id": "bnc_a_verse_for_every_plank",
+      "requires_quests": [
+        "bnc_into_the_leg"
+      ],
+      "reward_exp": 3926,
+      "reward_gold": 15730,
+      "unique_item_defs": [
+        {
+          "name": "Headwoman's Hauberk",
+          "slot": "chest",
+          "item_level": 52,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 19
+          },
+          "secondary_stats": {
+            "nature_spell_power": 38,
+            "haste": 12
+          },
+          "armor_value": 273,
+          "required_level": 49,
+          "sell_price": 13849,
+          "identity": "storm",
+          "icon_id": "gear_inv_chest_chain"
+        },
+        {
+          "name": "Headwoman's Breastplate",
+          "slot": "chest",
+          "item_level": 52,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 14,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 34
+          },
+          "armor_value": 409,
+          "required_level": 49,
+          "sell_price": 13849,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_plate06"
+        },
+        {
+          "name": "Headwoman's Pendant",
+          "slot": "neck",
+          "item_level": 52,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 18,
+            "spell_hit_rating": 8
+          },
+          "armor_value": 0,
+          "required_level": 49,
+          "sell_price": 8310,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        }
+      ],
+      "gear_reward_gear_level": 52,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "bnc_a_verse_for_every_plank",
+      "title": "What Would You Want?",
+      "giver_npc_id": "bnc_tauren",
+      "zone": "bone_country",
+      "level_min": 49,
+      "level_max": 50,
+      "description": "They're all shouting in there. Come outside with me. I've been singing it over to myself, and I've got as far as the end, and there's a verse at the end that nobody sings. It doesn't scan, and the children leave it out. It goes, 'And what did he want at the end of the day? A hand in his hand, and she'd gone on her way.' I've known that since I was three. I never thought that it was about anybody. Aldous says that the thumb's worn smooth. Zekani says that he's keeping the good nights. Torvald says that it isn't a fist. He was walking with somebody. He'd let go so that she could go on. It isn't his leg that he's been fretting about. Go round to them, would you? They've each got the one piece of it, and they've never been in the same room.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "bone_country",
+          "label": "Take what you know to Brow, to the Palm and to the thumb",
+          "spots": [
+            {
+              "x": 64,
+              "y": 52,
+              "text": "Aldous Grange listens to you with his head on one side. Then he takes the drawing of the hand down off the wall, and he turns it over, and he starts to draw another hand on the back of it, going the other way. \"Yes,\" he says. \"Oh, my dear fellow, yes.\"",
+              "r": 3
+            },
+            {
+              "x": 112,
+              "y": 178,
+              "text": "\"We can't give him one of *those*,\" says Uncle Torvald. \"There isn't one.\" He looks about him. He looks at the big gray stone by the cabbage patch, that his father could never shift. He puts his palm on it, and it's still warm from the sun.",
+              "r": 3
+            },
+            {
+              "x": 116,
+              "y": 158,
+              "text": "You go and stand by the thumb. It's as high as a house. You lean on it, on the inside, where it's smooth, and you feel it move, ever so slightly, against your back.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "I'd go to the undead one first. He'll pretend that it's something in his eye.",
+      "turn_in_text": "So it's a stone.\n\nIt's round, and it's about the right size, and if we were to keep it warm. Forty of us could carry it. We could go tonight.\n\nIt isn't her. He'll know that it isn't her. But you've sat up with somebody, haven't you? It never is the one that they're asking for. You hold their hand all the same.",
+      "next_quest_id": "bnc_something_to_hold",
+      "requires_quests": [
+        "bnc_the_one_idea"
+      ],
+      "reward_exp": 3020,
+      "reward_gold": 12100,
+      "unique_item_defs": [
+        {
+          "name": "Song-Keeper's Sash",
+          "slot": "waist",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 18,
+            "spell_hit_rating": 7
+          },
+          "armor_value": 44,
+          "required_level": 49,
+          "sell_price": 4875,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_belt_21"
+        },
+        {
+          "name": "Song-Keeper's Gauntlets",
+          "slot": "hands",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 141,
+          "required_level": 49,
+          "sell_price": 5762,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_gauntlets_23"
+        },
+        {
+          "name": "Song-Keeper's Grips",
+          "slot": "hands",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 88,
+          "required_level": 49,
+          "sell_price": 5762,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_gauntlets_04"
+        }
+      ],
+      "gear_reward_gear_level": 51,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bnc_something_to_hold",
+      "title": "Something to Hold",
+      "giver_npc_id": "bnc_hand",
+      "zone": "bone_country",
+      "level_min": 50,
+      "level_max": 50,
+      "description": "They're coming down the arm now. Look at the lanterns! I've never seen all of Brow in one place before. They've got it on poles, and they've wrapped it up in every blanket in the town. We've moved the cabbages. We'll put it here, right in the middle, where the lines cross. And then somebody's got to stand by it. I've thought about it, and I've got to be one of them, I was born here. If he squeezes too hard, then I'd like it to be somebody that he knows. You don't have to do it. I'd think none the less of you. But there's things living in the cracks of him that won't like it when he moves, and they'll all come out at once, and I'm sixty, and I've only got a hoe.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "bnc_something_to_hold",
+          "count": 1,
+          "label": "Stand in the palm of his hand while it closes"
+        }
+      ],
+      "accept_text": "Stand here by me. Don't be frightened. He's never dropped anybody yet.",
+      "turn_in_text": "You can come and go between the fingers. I paced it out. You could get a cart through, and I've still got the sun until about four.\n\nWe do a rota. There's somebody comes down every evening with a lamp, and they light a fire on the one side of it, so that it'll keep warm for him through the night. It's Nibs on Thursdays. Don't tell him that I told you.\n\nWenona's put a new verse in. It's got no planks in it at all.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "bnc_a_verse_for_every_plank"
+      ],
+      "reward_exp": 3020,
+      "reward_gold": 12100,
+      "unique_item_defs": [
+        {
+          "name": "Hand-Holder's Handguards",
+          "slot": "hands",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 212,
+          "required_level": 50,
+          "sell_price": 5762,
+          "identity": "crusader",
+          "icon_id": "gear_inv_gauntlets_22"
+        },
+        {
+          "name": "Hand-Holder's Shield",
+          "slot": "off_hand",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 17,
+            "spell_hit_rating": 6
+          },
+          "armor_value": 238,
+          "required_level": 50,
+          "sell_price": 7091,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_shield_13",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 27
+        },
+        {
+          "name": "Hand-Holder's Leggings",
+          "slot": "legs",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "spell_power": 30,
+            "haste": 9
+          },
+          "armor_value": 63,
+          "required_level": 50,
+          "sell_price": 8864,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_pants_11"
+        }
+      ],
+      "gear_reward_gear_level": 51,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}

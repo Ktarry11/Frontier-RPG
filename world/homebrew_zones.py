@@ -153,6 +153,11 @@ ZONES = {
         open={"The Drowned Cathedral": "handbuilt_home_drowned"}, deeps="handbuilt_home_drowned_deeps", dungeon=("Evensong",),
         doors=[("Eastern Plaguelands East", (80, 55), (80, 59), "cave_entrances/ent_dn_boat", (8, 7), "The Drowned Cathedral", (116, 212))],
         biome="gothic", backgrounds={"The Drowned Cathedral": "dn_roofs", "The Copper Quarter": "dn_copper", "The Steeples": "dn_water", "Evensong": "dn_nave", "The Attic": "dn_attic", "The Font": "dn_font"}, effects="DROWNED"),
+    # one skeleton, and a town in the skull of it, and his hand's closing (docs/bone_country_brief.md; prestige 5, world/zone_gates.py)
+    "The Bone Country": dict(
+        open={"The Bone Country": "handbuilt_home_bone"}, deeps="handbuilt_home_bone_deeps", dungeon=("The Long Bone",),
+        doors=[("The Abyssal Sands", (156, 136), (156, 140), "cave_entrances/ent_bn_tusks", (9, 8), "The Bone Country", (13, 90))],
+        biome="savanna", backgrounds={"The Bone Country": "bn_flats", "The Ribwoods": "bn_ribwood", "The Canal": "bn_canal", "The Basin": "bn_canal", "The Long Bone": "bn_marrow", "The Ear": "bn_hollow", "The Knuckle": "bn_hollow"}, effects="BONE"),
     # a sea that's turned to stone, and the fish still swim in it (docs/petrified_sea_brief.md; prestige 1, world/zone_gates.py)
     "The Petrified Sea": dict(
         open={"The Petrified Sea": "handbuilt_home_petrified"}, deeps="handbuilt_home_petrified_deeps", dungeon=("Full Fathom Five",),

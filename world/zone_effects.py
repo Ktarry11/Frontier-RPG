@@ -651,6 +651,11 @@ PETRIFIED = {
     "weather": [{"layer": "atm_golden_motes", "strength": 0.12, "floor": 0.06, "tile": 18, "speed": (4, 1)}],
     "glows": {"strength": 0.9},
 }
+#: the Bone Country: dry and bright, with a little of him blowing about in it (26 Dec 2026)
+BONE = {
+    "weather": [{"layer": "atm_golden_motes", "strength": 0.16, "floor": 0.08, "tile": 14, "speed": (4, -1)}],
+    "glows": {"strength": 0.9},
+}
 #: the Drowned Cathedral: always evening, with a mist coming up off the water, and the lamps lit underneath (26 Dec 2026)
 DROWNED = {
     "shade": {"layer": "shade_haunted", "strength": 0.10},

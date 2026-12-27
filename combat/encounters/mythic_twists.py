@@ -487,6 +487,13 @@ TWISTS = {
     "The Anchor Nobody Weighed": _soak("Hits the Bottom", first=6),
     "The Last Wet Fathom": _slow("Up to Your Chin", dispel="magic", school="frost", first=4),
     "The Light at the Bottom": _doom("You Looked at It", first=4),
+    # ---------------------------------------------------------------- the Long Bone
+    "Splint Number Nine": _vuln("Out of Line", first=5),
+    "The Red, Coming Back": _absorb("Fills Up the Room", school="nature", first=6),
+    "What Knits at Night": _hold("Knitted In", school="physical", first=5),
+    "Doctor Achterberg, Who Set the Leg": _slow("Under Sedation", dispel="magic", school="holy", first=5),
+    "What's Making Him Better": _doom("You're Not Set Right", dispel="disease", school="nature", first=5),
+    "The Ache": _spread("Gets Into Your Bones", dispel="curse", school="frost", first=4),
     # ---------------------------------------------------------------- Evensong
     "The Ringer Who Can't Let Go": _doom("Ringing in Your Skull", dispel="magic", school="holy", first=5),
     "The Choir, All Breathing In": _wall("Closes Up the Ranks", first=6),
