@@ -1937,10 +1937,11 @@
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "int_caster",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 7
+          },
           "secondary_stats": {
-            "spell_power": 6,
-            "crit_chance_spell": 5
+            "spell_power": 6
           },
           "armor_value": 20,
           "required_level": 22,

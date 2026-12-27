@@ -5724,6 +5724,43 @@
       }
      ]
     },
+    "Arrebol": {
+     "w": 212,
+     "h": 178,
+     "levels": [
+      22,
+      24
+     ],
+     "thumb": "arrebol.png",
+     "ways": [
+      {
+       "to": "The Wedding Cut",
+       "x": 20,
+       "y": 60,
+       "kind": "cave"
+      },
+      {
+       "to": "The Long Evening",
+       "x": 182,
+       "y": 34,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Dark Shift",
+       "x": 192,
+       "y": 120,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Crownlands",
+       "x": 104,
+       "y": 176,
+       "continent": "caelora"
+      }
+     ]
+    },
     "The Crownlands": {
      "w": 200,
      "h": 260,
@@ -5769,6 +5806,12 @@
        "to": "Aurelion",
        "x": 100,
        "y": 258,
+       "continent": "caelora"
+      },
+      {
+       "to": "Arrebol",
+       "x": 184,
+       "y": 94,
        "continent": "caelora"
       },
       {
@@ -7461,6 +7504,24 @@
    "x": 44,
    "y": 34,
    "continent": "eastern_kingdoms"
+  },
+  "The Wedding Cut": {
+   "zone": "Arrebol",
+   "x": 20,
+   "y": 60,
+   "continent": "caelora"
+  },
+  "The Long Evening": {
+   "zone": "Arrebol",
+   "x": 182,
+   "y": 34,
+   "continent": "caelora"
+  },
+  "The Dark Shift": {
+   "zone": "Arrebol",
+   "x": 192,
+   "y": 120,
+   "continent": "caelora"
   },
   "Splintertree Post": {
    "zone": "Ashenvale East",
@@ -10257,6 +10318,12 @@
    "x": 176,
    "y": 112,
    "continent": "eastern_kingdoms"
+  },
+  "The Long Evening: The Cold Shelves": {
+   "zone": "Arrebol",
+   "x": 182,
+   "y": 34,
+   "continent": "caelora"
   },
   "The Foundations: The Deep Moorings": {
    "zone": "Where Theramore Was",

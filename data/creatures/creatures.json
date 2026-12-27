@@ -62175,6 +62175,55 @@
       "is_boss": true,
       "ability_kit": "old_wednesday",
       "boss_multiplier": 2.4
+    },
+    "Evening With the Lid Off": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "evening_with_the_lid_off"
+    },
+    "Unsold Lot": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "unsold_lot"
+    },
+    "What Keeps the Shelves": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "what_keeps_the_shelves"
+    },
+    "The Week Nobody Went Out": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_week_nobody_went_out",
+      "boss_multiplier": 2.8,
+      "mythic_only": true
+    },
+    "The Two Hundred and Six": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_two_hundred_and_six",
+      "boss_multiplier": 3.2,
+      "mythic_only": true
     }
   }
 }

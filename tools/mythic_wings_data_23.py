@@ -21,7 +21,7 @@ LOOT = {
 }
 TRINKETS = {
     "The Two Hundred and Six": ("Jar With Yours In", "c_haste", "You don't remember which evening it was. You take the lid off, and you do.",
-        pct("on_damaging_spell", 12, 5, "my23_yours", "One of the Good Ones", 4, {"spell_power": 118, "haste": 47}, "Your damaging spells have a 12% chance to grant 118 Spell Power and 4% more haste for 4 turns. Can't happen again for 5 turns.")),
+        pct("on_damage_cast", 12, 5, "my23_yours", "One of the Good Ones", 4, {"spell_power": 118, "haste": 47}, "Your damaging spells have a 12% chance to grant 118 Spell Power and 4% more haste for 4 turns. Can't happen again for 5 turns.")),
 }
 LORE = {SHELVES: "She only put the good ones in the long room. There were others that came up with them, gray ones, and brown ones, and one with a dog being sick in it. She'd paid for the digging, so she wouldn't throw them out. She had them put down here, and she locked the door. They'd been somebody's too. Now the seals have gone, and none of them ever got to finish."}
 BOSS_LORE = {

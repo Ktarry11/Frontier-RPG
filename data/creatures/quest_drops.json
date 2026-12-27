@@ -1111,17 +1111,17 @@
         "chance": 0.75
       },
       {
-        "item_id": "wy_crow_coat",
-        "name": "Scarecrow's Coat Button",
-        "category": "quest",
-        "description": "It's a wooden one, and somebody's sewn it back on twice.",
-        "chance": 0.75
-      },
-      {
         "item_id": "hm_seed_corn",
         "name": "Handful of Good Seed",
         "category": "quest",
         "description": "It's dry, it's gold, and nothing's wrong with it at all.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "wy_crow_coat",
+        "name": "Scarecrow's Coat Button",
+        "category": "quest",
+        "description": "It's a wooden one, and somebody's sewn it back on twice.",
         "chance": 0.75
       }
     ],
@@ -1142,17 +1142,17 @@
         "starts_quest": "brl_locket"
       },
       {
-        "item_id": "wy_crow_coat",
-        "name": "Scarecrow's Coat Button",
-        "category": "quest",
-        "description": "It's a wooden one, and somebody's sewn it back on twice.",
-        "chance": 0.75
-      },
-      {
         "item_id": "hm_seed_corn",
         "name": "Handful of Good Seed",
         "category": "quest",
         "description": "It's dry, it's gold, and nothing's wrong with it at all.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "wy_crow_coat",
+        "name": "Scarecrow's Coat Button",
+        "category": "quest",
+        "description": "It's a wooden one, and somebody's sewn it back on twice.",
         "chance": 0.75
       }
     ],
@@ -2416,17 +2416,17 @@
         "chance": 0.75
       },
       {
-        "item_id": "up_dry_boot",
-        "name": "Boot, Nearly Dry",
-        "category": "quest",
-        "description": "It's been stuffed with leaves by somebody who meant to come back for it.",
-        "chance": 0.75
-      },
-      {
         "item_id": "fr_ration_tin",
         "name": "Grom'gol Ration Tin",
         "category": "quest",
         "description": "Something's opened it neatly, eaten the lot, and put the lid back on.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "up_dry_boot",
+        "name": "Boot, Nearly Dry",
+        "category": "quest",
+        "description": "It's been stuffed with leaves by somebody who meant to come back for it.",
         "chance": 0.75
       }
     ],
@@ -3944,6 +3944,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "ra_crew_tag",
+        "name": "Ferry Crew Tag",
+        "category": "quest",
+        "description": "It's from the Likoni ferry, and it's been kept very clean.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_ts_brass",
         "name": "Wreck Brass Fitting",
         "category": "quest",
@@ -3951,13 +3958,6 @@
         "description": "A green-crusted brass fitting off an old hull, still solid under the crust.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "ra_crew_tag",
-        "name": "Ferry Crew Tag",
-        "category": "quest",
-        "description": "It's from the Likoni ferry, and it's been kept very clean.",
-        "chance": 0.75
       }
     ],
     "Ashfur Gorilla": [
@@ -4045,6 +4045,13 @@
         "world_chain": "the_drowned_choir"
       },
       {
+        "item_id": "ra_crew_tag",
+        "name": "Ferry Crew Tag",
+        "category": "quest",
+        "description": "It's from the Likoni ferry, and it's been kept very clean.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_ts_brass",
         "name": "Wreck Brass Fitting",
         "category": "quest",
@@ -4052,13 +4059,6 @@
         "description": "A green-crusted brass fitting off an old hull, still solid under the crust.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "ra_crew_tag",
-        "name": "Ferry Crew Tag",
-        "category": "quest",
-        "description": "It's from the Likoni ferry, and it's been kept very clean.",
-        "chance": 0.75
       }
     ],
     "Gate-Squatter Brawler": [
@@ -4172,6 +4172,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "ra_chart_strip",
+        "name": "Strip of an Old Chart",
+        "category": "quest",
+        "description": "Whoever drew it had never been told what to call anything.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_ar_pearl",
         "name": "Black Pearl",
         "category": "quest",
@@ -4179,13 +4186,6 @@
         "description": "A pearl as black as wet ash, with a faint green sheen when it catches the light.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "ra_chart_strip",
-        "name": "Strip of an Old Chart",
-        "category": "quest",
-        "description": "Whoever drew it had never been told what to call anything.",
-        "chance": 0.75
       }
     ],
     "Scourcoast Crab": [
@@ -4204,6 +4204,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "ra_chart_strip",
+        "name": "Strip of an Old Chart",
+        "category": "quest",
+        "description": "Whoever drew it had never been told what to call anything.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_ar_pearl",
         "name": "Black Pearl",
         "category": "quest",
@@ -4211,13 +4218,6 @@
         "description": "A pearl as black as wet ash, with a faint green sheen when it catches the light.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "ra_chart_strip",
-        "name": "Strip of an Old Chart",
-        "category": "quest",
-        "description": "Whoever drew it had never been told what to call anything.",
-        "chance": 0.75
       }
     ],
     "Steamvent Ooze": [
@@ -5535,6 +5535,13 @@
         "sell_price": 25
       },
       {
+        "item_id": "hr_spore_glass",
+        "name": "Slide of Vale Spores",
+        "category": "quest",
+        "description": "They're moving away from the light. They didn't use to mind it.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_ew_spore",
         "name": "Sealed Fungal Sample",
         "category": "quest",
@@ -5542,13 +5549,6 @@
         "description": "A jar of pale grey fungus that spreads very slowly across the inside of the glass.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "hr_spore_glass",
-        "name": "Slide of Vale Spores",
-        "category": "quest",
-        "description": "They're moving away from the light. They didn't use to mind it.",
-        "chance": 0.75
       }
     ],
     "Stone-Winged Gargoyle": [
@@ -5891,6 +5891,13 @@
         "world_chain": "local_seven"
       },
       {
+        "item_id": "hr_red_tabard",
+        "name": "Scarlet Tabard, Turned Inside Out",
+        "category": "quest",
+        "description": "Whoever had it had been wearing it that way for a while.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_ws_orders",
         "name": "Sealed Scarlet Orders",
         "category": "quest",
@@ -5898,13 +5905,6 @@
         "description": "A folded letter sealed in red wax, with a flame pressed into the seal and nothing written on the outside.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "hr_red_tabard",
-        "name": "Scarlet Tabard, Turned Inside Out",
-        "category": "quest",
-        "description": "Whoever had it had been wearing it that way for a while.",
-        "chance": 0.75
       }
     ],
     "Scarlet Field Chaplain": [
@@ -5935,6 +5935,13 @@
         "world_chain": "local_seven"
       },
       {
+        "item_id": "hr_red_tabard",
+        "name": "Scarlet Tabard, Turned Inside Out",
+        "category": "quest",
+        "description": "Whoever had it had been wearing it that way for a while.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_ws_orders",
         "name": "Sealed Scarlet Orders",
         "category": "quest",
@@ -5942,13 +5949,6 @@
         "description": "A folded letter sealed in red wax, with a flame pressed into the seal and nothing written on the outside.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "hr_red_tabard",
-        "name": "Scarlet Tabard, Turned Inside Out",
-        "category": "quest",
-        "description": "Whoever had it had been wearing it that way for a while.",
-        "chance": 0.75
       }
     ],
     "Scarlet Lumberjack": [
@@ -5970,6 +5970,13 @@
         "sell_price": 25
       },
       {
+        "item_id": "wr_saw_file",
+        "name": "Scarlet Saw File",
+        "category": "quest",
+        "description": "It's worn smooth in the middle, where a thumb goes.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_wn_plank",
         "name": "Seasoned Plank",
         "category": "quest",
@@ -5977,13 +5984,6 @@
         "description": "A straight plank of good oak, dried properly and stamped with a Scarlet mark that's easy to plane off.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "wr_saw_file",
-        "name": "Scarlet Saw File",
-        "category": "quest",
-        "description": "It's worn smooth in the middle, where a thumb goes.",
-        "chance": 0.75
       }
     ],
     "Scarlet Sawyer": [
@@ -6005,6 +6005,13 @@
         "sell_price": 25
       },
       {
+        "item_id": "wr_saw_file",
+        "name": "Scarlet Saw File",
+        "category": "quest",
+        "description": "It's worn smooth in the middle, where a thumb goes.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_wn_plank",
         "name": "Seasoned Plank",
         "category": "quest",
@@ -6012,13 +6019,6 @@
         "description": "A straight plank of good oak, dried properly and stamped with a Scarlet mark that's easy to plane off.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "wr_saw_file",
-        "name": "Scarlet Saw File",
-        "category": "quest",
-        "description": "It's worn smooth in the middle, where a thumb goes.",
-        "chance": 0.75
       }
     ],
     "Scarlet Woodsman Archer": [
@@ -7066,6 +7066,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "up_amber_moss",
+        "name": "Moss in Amber",
+        "category": "quest",
+        "description": "It's still green. You could swear that it's leaning toward the light.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_sf_wisp_light",
         "name": "Mote of Wisp-Light",
         "category": "quest",
@@ -7073,13 +7080,6 @@
         "description": "A soft pale light that sits in the palm like a warm pebble and doesn't cast a shadow.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "up_amber_moss",
-        "name": "Moss in Amber",
-        "category": "quest",
-        "description": "It's still green. You could swear that it's leaning toward the light.",
-        "chance": 0.75
       }
     ],
     "Dissolving Stag": [
@@ -7319,17 +7319,17 @@
         "chance": 0.75
       },
       {
-        "item_id": "up_sap_tap",
-        "name": "Bloodsail Sap Tap",
-        "category": "quest",
-        "description": "It's got a cork in it, and the cork's got teeth marks.",
-        "chance": 0.75
-      },
-      {
         "item_id": "lr_tap_spile",
         "name": "Bloodsail Tap",
         "category": "quest",
         "description": "It's still dripping, and it's gold, and it smells like the whole summer.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "up_sap_tap",
+        "name": "Bloodsail Sap Tap",
+        "category": "quest",
+        "description": "It's got a cork in it, and the cork's got teeth marks.",
         "chance": 0.75
       }
     ],
@@ -7547,17 +7547,17 @@
         "chance": 0.75
       },
       {
-        "item_id": "up_climb_ribbon",
-        "name": "Climber's Ribbon",
-        "category": "quest",
-        "description": "It's been rained on for thirty years, and it's still yellow.",
-        "chance": 0.75
-      },
-      {
         "item_id": "lr_storm_feather",
         "name": "Thunderhawk's Primary",
         "category": "quest",
         "description": "Hold it up, and all the hair on your arm points the same way.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "up_climb_ribbon",
+        "name": "Climber's Ribbon",
+        "category": "quest",
+        "description": "It's been rained on for thirty years, and it's still yellow.",
         "chance": 0.75
       }
     ],
@@ -7861,6 +7861,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "kr_banned_page",
+        "name": "Page That Was Meant to Be Burned",
+        "category": "quest",
+        "description": "It's a recipe for soup.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_ab_cinder_script",
         "name": "Scrap of Cinder-Script",
         "category": "quest",
@@ -7868,13 +7875,6 @@
         "description": "A curl of thin grey ash with glowing letters on it, which fade a little every time it's read.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "kr_banned_page",
-        "name": "Page That Was Meant to Be Burned",
-        "category": "quest",
-        "description": "It's a recipe for soup.",
-        "chance": 0.75
       }
     ],
     "Mounted Sky Lancer": [
@@ -8225,17 +8225,17 @@
         "chance": 0.75
       },
       {
-        "item_id": "wy_ramp_board",
-        "name": "Plank Off a Lost Island",
-        "category": "quest",
-        "description": "It's got somebody's height marked on it, in pencil, going up.",
-        "chance": 0.75
-      },
-      {
         "item_id": "kr_lowmere_tile",
         "name": "Blue Tile From Lowmere",
         "category": "quest",
         "description": "It's got half a fish on it.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "wy_ramp_board",
+        "name": "Plank Off a Lost Island",
+        "category": "quest",
+        "description": "It's got somebody's height marked on it, in pencil, going up.",
         "chance": 0.75
       }
     ],
@@ -9117,6 +9117,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "hr_race_flag",
+        "name": "Course Flag With Teeth Marks",
+        "category": "quest",
+        "description": "It says EVERLOOK TEN THOUSAND, and somebody's eaten the zeros.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_wsn_fur",
         "name": "Northern Fur",
         "category": "quest",
@@ -9124,13 +9131,6 @@
         "description": "A hank of coarse fur, red-brown or grey, with a soft undercoat as fine as down.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "hr_race_flag",
-        "name": "Course Flag With Teeth Marks",
-        "category": "quest",
-        "description": "It says EVERLOOK TEN THOUSAND, and somebody's eaten the zeros.",
-        "chance": 0.75
       }
     ],
     "Frostsaber Stalker": [
@@ -9248,6 +9248,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "hr_blue_ice",
+        "name": "Chip of Old Blue Ice",
+        "category": "quest",
+        "description": "There's a bubble in it. That's air from before there was anybody to breathe it.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_wsn_relic",
         "name": "Ice-Pressed Relic",
         "category": "quest",
@@ -9255,13 +9262,6 @@
         "description": "A carved stone or a worn buckle, pressed smooth by the glacier. Nobody alive can read the carving.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "hr_blue_ice",
-        "name": "Chip of Old Blue Ice",
-        "category": "quest",
-        "description": "There's a bubble in it. That's air from before there was anybody to breathe it.",
-        "chance": 0.75
       }
     ],
     "Mazthoril Drake": [
@@ -9300,6 +9300,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "wr_wind_bone",
+        "name": "Whistling Bone",
+        "category": "quest",
+        "description": "It only plays the one note, and it's a bit flat.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_wse_rot",
         "name": "Sealed Rot Sample",
         "category": "quest",
@@ -9307,13 +9314,6 @@
         "description": "A sealed jar holding a scraping of the Winterfall rot. It's a little darker every time you look at it.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "wr_wind_bone",
-        "name": "Whistling Bone",
-        "category": "quest",
-        "description": "It only plays the one note, and it's a bit flat.",
-        "chance": 0.75
       }
     ],
     "Darkwhisper Felguard": [
@@ -10175,6 +10175,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "hr_storm_glass",
+        "name": "Lump of Storm Glass",
+        "category": "quest",
+        "description": "It's where the lightning went into the ground. It's still got some in it.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_es_fetish",
         "name": "Humming Storm Fetish",
         "category": "quest",
@@ -10182,13 +10189,6 @@
         "description": "Feathers, teeth and copper wire bound into a knot, and it hums. Your hair stands up while you hold it.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "hr_storm_glass",
-        "name": "Lump of Storm Glass",
-        "category": "quest",
-        "description": "It's where the lightning went into the ground. It's still got some in it.",
-        "chance": 0.75
       }
     ],
     "Black Dragonspawn Burner": [
@@ -10218,6 +10218,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "wr_blue_scarf",
+        "name": "Blue Scarf, Scorched",
+        "category": "quest",
+        "description": "There was a knot in it once, and somebody meant it.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_ws_plaque",
         "name": "Kurgan Gold Plaque",
         "category": "quest",
@@ -10225,13 +10232,6 @@
         "description": "A little gold plaque of a stag with its legs folded under it, with a thread hole at each corner. It's very old and very cold.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "wr_blue_scarf",
-        "name": "Blue Scarf, Scorched",
-        "category": "quest",
-        "description": "There was a knot in it once, and somebody meant it.",
-        "chance": 0.75
       }
     ],
     "Golden Edge Wolf": [
@@ -10352,6 +10352,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "xr_ship_cutlery",
+        "name": "Fork Off the Leeward Star",
+        "category": "quest",
+        "description": "It's got LS on the handle, and a barnacle's been using it as a house.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_pl_crab_nacre",
         "name": "Nacre Ring",
         "category": "quest",
@@ -10359,13 +10366,6 @@
         "description": "A ring of mother-of-pearl grown round the edge of a crab's shell. It shines like oil on water.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "xr_ship_cutlery",
-        "name": "Fork Off the Leeward Star",
-        "category": "quest",
-        "description": "It's got LS on the handle, and a barnacle's been using it as a house.",
-        "chance": 0.75
       }
     ],
     "Lagoon Jelly": [
@@ -10462,6 +10462,13 @@
         "starts_quest_id": "pwq_drawn_before"
       },
       {
+        "item_id": "sa_driftwood",
+        "name": "Bit of Somebody's Boat",
+        "category": "quest",
+        "description": "It's painted yellow on the one side.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_or_wreck_fitting",
         "name": "Wreck-Brass Fitting",
         "category": "quest",
@@ -10469,13 +10476,6 @@
         "description": "A brass fitting off a ship older than anything goblins have built, crusted green but sound.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "sa_driftwood",
-        "name": "Bit of Somebody's Boat",
-        "category": "quest",
-        "description": "It's painted yellow on the one side.",
-        "chance": 0.75
       }
     ],
     "Spur Crab": [
@@ -10563,6 +10563,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "sa_bell_rivet",
+        "name": "Rivet With Tooth Marks",
+        "category": "quest",
+        "description": "Something's been trying to pull it out.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_hf_crawler_plate",
         "name": "Crawler Shell Plate",
         "category": "quest",
@@ -10570,13 +10577,6 @@
         "description": "A plate of shell as hard as iron and as light as cork.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "sa_bell_rivet",
-        "name": "Rivet With Tooth Marks",
-        "category": "quest",
-        "description": "Something's been trying to pull it out.",
-        "chance": 0.75
       }
     ],
     "Brine Court Siren": [
@@ -10732,6 +10732,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "xr_glow_letter",
+        "name": "Bead With a Light in It",
+        "category": "quest",
+        "description": "It goes long, long, short, long. That's somebody's name.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_gp_lantern_light",
         "name": "Abyssal Light",
         "category": "quest",
@@ -10739,13 +10746,6 @@
         "description": "A soft glowing bead that keeps its light for a month in a jar.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "xr_glow_letter",
-        "name": "Bead With a Light in It",
-        "category": "quest",
-        "description": "It goes long, long, short, long. That's somebody's name.",
-        "chance": 0.75
       }
     ],
     "Drowned Thrall": [
@@ -10765,6 +10765,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "sa_sea_glass",
+        "name": "Bead of Trench Glass",
+        "category": "quest",
+        "description": "It's got a light in it, and it's not a reflection.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_gp_diver_tag",
         "name": "Drowned Diver's Tag",
         "category": "quest",
@@ -10781,13 +10788,6 @@
         "description": "A buckle off a diving harness, green with age, with a maker's mark you can almost read.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "sa_sea_glass",
-        "name": "Bead of Trench Glass",
-        "category": "quest",
-        "description": "It's got a light in it, and it's not a reflection.",
-        "chance": 0.75
       }
     ],
     "Garden Octopus": [
@@ -10943,6 +10943,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "xr_ship_cutlery",
+        "name": "Fork Off the Leeward Star",
+        "category": "quest",
+        "description": "It's got LS on the handle, and a barnacle's been using it as a house.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_pl_cheek_pearl",
         "name": "Cheek-Kept Pearl",
         "category": "quest",
@@ -10950,13 +10957,6 @@
         "description": "A lagoon pearl, a little scratched and very slimy. Danilo can still read it.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "xr_ship_cutlery",
-        "name": "Fork Off the Leeward Star",
-        "category": "quest",
-        "description": "It's got LS on the handle, and a barnacle's been using it as a house.",
-        "chance": 0.75
       }
     ],
     "Murloc Brinecaller": [
@@ -11041,6 +11041,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "xr_bent_glaive",
+        "name": "Warden's Practice Glaive",
+        "category": "quest",
+        "description": "It's blunt on purpose. Somebody's sharpened it.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_hf_court_scale",
         "name": "Court Scale-Plate",
         "category": "quest",
@@ -11048,13 +11055,6 @@
         "description": "A plate of naga scale armour stamped with the crowned eel.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "xr_bent_glaive",
-        "name": "Warden's Practice Glaive",
-        "category": "quest",
-        "description": "It's blunt on purpose. Somebody's sharpened it.",
-        "chance": 0.75
       }
     ],
     "Brine Court Royal Guard": [
@@ -11118,6 +11118,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "xr_glow_letter",
+        "name": "Bead With a Light in It",
+        "category": "quest",
+        "description": "It goes long, long, short, long. That's somebody's name.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_gp_lantern_light",
         "name": "Abyssal Light",
         "category": "quest",
@@ -11125,13 +11132,6 @@
         "description": "A soft glowing bead that keeps its light for a month in a jar.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "xr_glow_letter",
-        "name": "Bead With a Light in It",
-        "category": "quest",
-        "description": "It goes long, long, short, long. That's somebody's name.",
-        "chance": 0.75
       }
     ],
     "Drowned Deepcaller": [
@@ -11486,17 +11486,17 @@
         "chance": 0.75
       },
       {
-        "item_id": "ra_rod_cable",
-        "name": "Length of Copper Cable",
-        "category": "quest",
-        "description": "Your teeth buzz if you hold it near them.",
-        "chance": 0.75
-      },
-      {
         "item_id": "kr_clear_glass",
         "name": "Clear Lightning Glass",
         "category": "quest",
         "description": "There's a branch in it, as fine as a hair, all the way through.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "ra_rod_cable",
+        "name": "Length of Copper Cable",
+        "category": "quest",
+        "description": "Your teeth buzz if you hold it near them.",
         "chance": 0.75
       }
     ],
@@ -12401,6 +12401,13 @@
         "sell_price": 420
       },
       {
+        "item_id": "sa_lamp_glass",
+        "name": "Lamp Chimney, Not Cracked",
+        "category": "quest",
+        "description": "It's the first one that you've found.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_us_name_plate",
         "name": "Keeper's Name Plate",
         "category": "quest",
@@ -12408,13 +12415,6 @@
         "description": "A brass plate no longer than your thumb. The mark on it's been polished by somebody, over and over, for a very long time.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "sa_lamp_glass",
-        "name": "Lamp Chimney, Not Cracked",
-        "category": "quest",
-        "description": "It's the first one that you've found.",
-        "chance": 0.75
       }
     ],
     "Stone Assessor": [
@@ -12872,6 +12872,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "sa_salt_block",
+        "name": "Cone of Clean Salt",
+        "category": "quest",
+        "description": "It's been licked, but only the once.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_dd_thin_shell",
         "name": "Thin Round Shell",
         "category": "quest",
@@ -12879,13 +12886,6 @@
         "description": "A black shell the size of a soup bowl. If you flick the edge of it, it goes on ringing for quite a while.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "sa_salt_block",
-        "name": "Cone of Clean Salt",
-        "category": "quest",
-        "description": "It's been licked, but only the once.",
-        "chance": 0.75
       }
     ],
     "Haboob": [
@@ -12916,6 +12916,13 @@
         "sell_price": 520
       },
       {
+        "item_id": "sa_word_shell",
+        "name": "Shell With a Word in It",
+        "category": "quest",
+        "description": "The word's 'hello'. You can't tell who it's to.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_hl_fresh_seed",
         "name": "Fresh Crystal Seed",
         "category": "quest",
@@ -12923,13 +12930,6 @@
         "description": "A splinter of amber wrapped in wet cloth. It's stopped humming, as if it knows that you're there.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "sa_word_shell",
-        "name": "Shell With a Word in It",
-        "category": "quest",
-        "description": "The word's 'hello'. You can't tell who it's to.",
-        "chance": 0.75
       }
     ],
     "Post Digger": [
@@ -12944,15 +12944,6 @@
         "sell_price": 560
       },
       {
-        "item_id": "cb_sr_claw_tip",
-        "name": "Hard Claw Tip",
-        "category": "quest",
-        "icon_id": "cb_bone_shard",
-        "description": "The last inch of a digging claw. It's scratched the inside of your bag already.",
-        "chance": 0.75,
-        "callboard": true
-      },
-      {
         "item_id": "hr_salt_book",
         "name": "Page From a Beetle's Copybook",
         "category": "quest",
@@ -12965,6 +12956,15 @@
         "category": "quest",
         "description": "It's a bit of cord that's been tied by somebody in a hurry.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_sr_claw_tip",
+        "name": "Hard Claw Tip",
+        "category": "quest",
+        "icon_id": "cb_bone_shard",
+        "description": "The last inch of a digging claw. It's scratched the inside of your bag already.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Hive Digger": [
@@ -13210,15 +13210,6 @@
         "sell_price": 480
       },
       {
-        "item_id": "cb_hl_resin_thread",
-        "name": "Length of Resin Thread",
-        "category": "quest",
-        "icon_id": "cb_silk_spool",
-        "description": "Yards of fine black thread that won't break and won't tangle. It's a bit sticky, and it smells of nothing.",
-        "chance": 0.75,
-        "callboard": true
-      },
-      {
         "item_id": "hr_amber_bag",
         "name": "Amber Voice Bag",
         "category": "quest",
@@ -13231,6 +13222,15 @@
         "category": "quest",
         "description": "The word's 'hello'. You can't tell who it's to.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_hl_resin_thread",
+        "name": "Length of Resin Thread",
+        "category": "quest",
+        "icon_id": "cb_silk_spool",
+        "description": "Yards of fine black thread that won't break and won't tangle. It's a bit sticky, and it smells of nothing.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Tamat Neighbour": [
@@ -13275,6 +13275,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "xr_unnamed_thing",
+        "name": "Something That Isn't Called Anything",
+        "category": "quest",
+        "description": "It's round, and it's warm, and you don't know the word for it, because there isn't one.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_fm_claw_bowl",
         "name": "Hollow Claw",
         "category": "quest",
@@ -13282,13 +13289,6 @@
         "description": "A claw as big as a soup bowl, and very nearly the same shape.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "xr_unnamed_thing",
-        "name": "Something That Isn't Called Anything",
-        "category": "quest",
-        "description": "It's round, and it's warm, and you don't know the word for it, because there isn't one.",
-        "chance": 0.75
       }
     ],
     "Wadewing": [
@@ -13345,6 +13345,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "xr_first_try",
+        "name": "A Maker's First Try",
+        "category": "quest",
+        "description": "It's a hand. It's got six fingers, and somebody's crossed one out.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_fm_smooth_clay",
         "name": "Smooth Clay",
         "category": "quest",
@@ -13352,13 +13359,6 @@
         "description": "A cool grey lump that takes the shape of your hand and then keeps it.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "xr_first_try",
-        "name": "A Maker's First Try",
-        "category": "quest",
-        "description": "It's a hand. It's got six fingers, and somebody's crossed one out.",
-        "chance": 0.75
       }
     ],
     "Block-Hauler": [
@@ -13406,6 +13406,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "xr_wish_slip",
+        "name": "Wish Off a Lantern",
+        "category": "quest",
+        "description": "'For Nana's knee.'",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_nb_moth_fringe",
         "name": "Moth Fringe",
         "category": "quest",
@@ -13413,13 +13420,6 @@
         "description": "A soft white tassel that catches light at the first touch of a flame, and burns for hours.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "xr_wish_slip",
-        "name": "Wish Off a Lantern",
-        "category": "quest",
-        "description": "'For Nana's knee.'",
-        "chance": 0.75
       }
     ],
     "Canal Serpent": [
@@ -13431,6 +13431,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "xr_wish_slip",
+        "name": "Wish Off a Lantern",
+        "category": "quest",
+        "description": "'For Nana's knee.'",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_nb_lamp_oil",
         "name": "Clear Lamp Oil",
         "category": "quest",
@@ -13438,13 +13445,6 @@
         "description": "A bulb of pale oil that hasn't any smell at all, which is what makes it so dear.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "xr_wish_slip",
-        "name": "Wish Off a Lantern",
-        "category": "quest",
-        "description": "'For Nana's knee.'",
-        "chance": 0.75
       }
     ],
     "Garden Engine": [
@@ -13546,6 +13546,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "xr_hinge",
+        "name": "One of Kurzul's Hinges",
+        "category": "quest",
+        "description": "It's a very good hinge.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_qa_safe_letter",
         "name": "Unposted Letter",
         "category": "quest",
@@ -13553,13 +13560,6 @@
         "description": "One sheet, folded in three. It says that they got here safely and that the weather's lovely.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "xr_hinge",
-        "name": "One of Kurzul's Hinges",
-        "category": "quest",
-        "description": "It's a very good hinge.",
-        "chance": 0.75
       }
     ],
     "Fever-Struck Boar": [
@@ -13704,6 +13704,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "xr_shop_sign",
+        "name": "Letter Off a Shop Sign",
+        "category": "quest",
+        "description": "It's a gold G. It came off the front of somewhere.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_oo_square_nails",
         "name": "Square-Cut Nail",
         "category": "quest",
@@ -13711,13 +13718,6 @@
         "description": "It's two hundred years old and it's as straight as the day it was made.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "xr_shop_sign",
-        "name": "Letter Off a Shop Sign",
-        "category": "quest",
-        "description": "It's a gold G. It came off the front of somewhere.",
-        "chance": 0.75
       }
     ],
     "Ivy Guard": [
@@ -13736,6 +13736,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "xr_shop_sign",
+        "name": "Letter Off a Shop Sign",
+        "category": "quest",
+        "description": "It's a gold G. It came off the front of somewhere.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_oo_red_tabard",
         "name": "Scrap of Red Tabard",
         "category": "quest",
@@ -13743,13 +13750,6 @@
         "description": "A hand's width of good red wool, with a bit of ivy growing through the weave.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "xr_shop_sign",
-        "name": "Letter Off a Shop Sign",
-        "category": "quest",
-        "description": "It's a gold G. It came off the front of somewhere.",
-        "chance": 0.75
       }
     ],
     "Roost Wyvern": [
@@ -13874,6 +13874,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "xr_green_wick",
+        "name": "Green Lamp Wick",
+        "category": "quest",
+        "description": "If you hold it next to your own hand, then your hand looks dead.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_lb_page_scrap",
         "name": "Singed Scrap of Page",
         "category": "quest",
@@ -13881,13 +13888,6 @@
         "description": "Most of a sentence, brown at the edges. There's a word on it that nobody here's used in a thousand years.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "xr_green_wick",
-        "name": "Green Lamp Wick",
-        "category": "quest",
-        "description": "If you hold it next to your own hand, then your hand looks dead.",
-        "chance": 0.75
       }
     ],
     "Tunnel Overseer": [
@@ -13979,17 +13979,17 @@
         "chance": 0.75
       },
       {
-        "item_id": "wy_wooden_leg",
-        "name": "Oak Leg",
-        "category": "quest",
-        "description": "It's a left one.",
-        "chance": 0.75
-      },
-      {
         "item_id": "or_dropped_fare",
         "name": "Four Coppers in a Twist of Paper",
         "category": "quest",
         "description": "It says 'for the ferry' on it.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "wy_wooden_leg",
+        "name": "Oak Leg",
+        "category": "quest",
+        "description": "It's a left one.",
         "chance": 0.75
       }
     ],
@@ -14408,17 +14408,17 @@
         "icon_id": "qi_trophy_cord"
       },
       {
-        "item_id": "up_cusco_wedge",
-        "name": "Mason's Wedge",
-        "category": "quest",
-        "description": "It's been hit eleven thousand times, always in the same place.",
-        "chance": 0.75
-      },
-      {
         "item_id": "lr_stone_drum",
         "name": "Vilebranch Drumskin",
         "category": "quest",
         "description": "It's still going, very faintly, a bit behind the beat.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "up_cusco_wedge",
+        "name": "Mason's Wedge",
+        "category": "quest",
+        "description": "It's been hit eleven thousand times, always in the same place.",
         "chance": 0.75
       }
     ],
@@ -14539,17 +14539,17 @@
         "chance": 0.75
       },
       {
-        "item_id": "up_ram_bell",
-        "name": "Bell Off a Strayed Ram",
-        "category": "quest",
-        "description": "Each one's got a different note, so that you'll know who's coming.",
-        "chance": 0.75
-      },
-      {
         "item_id": "or_good_wool",
         "name": "Wool Off a Strayed Ram",
         "category": "quest",
         "description": "It's got burrs in it, and a bell, and half a sandwich.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "up_ram_bell",
+        "name": "Bell Off a Strayed Ram",
+        "category": "quest",
+        "description": "Each one's got a different note, so that you'll know who's coming.",
         "chance": 0.75
       }
     ],
@@ -15228,6 +15228,13 @@
     ],
     "Cloud Serpent": [
       {
+        "item_id": "kr_whale_song",
+        "name": "Humming Pebble",
+        "category": "quest",
+        "description": "It hums one long note, and then it waits.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_ce_songstone",
         "name": "Songstone",
         "category": "quest",
@@ -15235,17 +15242,17 @@
         "description": "A smooth blue pebble that hums very softly when it's held, a note too low to hear and just about low enough to feel.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "kr_whale_song",
-        "name": "Humming Pebble",
-        "category": "quest",
-        "description": "It hums one long note, and then it waits.",
-        "chance": 0.75
       }
     ],
     "Skimming Ray": [
       {
+        "item_id": "kr_whale_song",
+        "name": "Humming Pebble",
+        "category": "quest",
+        "description": "It hums one long note, and then it waits.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_ce_songstone",
         "name": "Songstone",
         "category": "quest",
@@ -15253,16 +15260,16 @@
         "description": "A smooth blue pebble that hums very softly when it's held, a note too low to hear and just about low enough to feel.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "kr_whale_song",
-        "name": "Humming Pebble",
-        "category": "quest",
-        "description": "It hums one long note, and then it waits.",
-        "chance": 0.75
       }
     ],
     "Fel-Rotted Bear": [
+      {
+        "item_id": "hr_fel_acorn",
+        "name": "Acorn That Didn't Rot",
+        "category": "quest",
+        "description": "It's green on one side only.",
+        "chance": 0.75
+      },
       {
         "item_id": "cb_nf_ooze",
         "name": "Sealed Fel Sample",
@@ -15271,16 +15278,16 @@
         "description": "A stoppered flask of thick green fluid, faintly warm, which smells of rotting leaves.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "hr_fel_acorn",
-        "name": "Acorn That Didn't Rot",
-        "category": "quest",
-        "description": "It's green on one side only.",
-        "chance": 0.75
       }
     ],
     "Spectral Servant": [
+      {
+        "item_id": "lr_tumbled_glass",
+        "name": "Badge Off a Coat",
+        "category": "quest",
+        "description": "It's gone black. That's how you know that it was working.",
+        "chance": 0.75
+      },
       {
         "item_id": "cb_de_lace",
         "name": "Scrap of Phantom Lace",
@@ -15289,16 +15296,16 @@
         "description": "A scrap of grey lace you can see through, which weighs nothing and still somehow drags at the hand.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "lr_tumbled_glass",
-        "name": "Badge Off a Coat",
-        "category": "quest",
-        "description": "It's gone black. That's how you know that it was working.",
-        "chance": 0.75
       }
     ],
     "Vale Plague Slime": [
+      {
+        "item_id": "hr_spore_glass",
+        "name": "Slide of Vale Spores",
+        "category": "quest",
+        "description": "They're moving away from the light. They didn't use to mind it.",
+        "chance": 0.75
+      },
       {
         "item_id": "cb_ew_spore",
         "name": "Sealed Fungal Sample",
@@ -15307,16 +15314,16 @@
         "description": "A jar of pale grey fungus that spreads very slowly across the inside of the glass.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "hr_spore_glass",
-        "name": "Slide of Vale Spores",
-        "category": "quest",
-        "description": "They're moving away from the light. They didn't use to mind it.",
-        "chance": 0.75
       }
     ],
     "Crag Earth Elemental": [
+      {
+        "item_id": "lr_warm_ore",
+        "name": "Lump of Quiet Ore",
+        "category": "quest",
+        "description": "All the rest of it hums. This one's holding its breath.",
+        "chance": 0.75
+      },
       {
         "item_id": "cb_ar_scale",
         "name": "Fireproof Scale",
@@ -15325,17 +15332,17 @@
         "description": "A dark red scale, hot to the touch and hard as iron, that won't blacken in a forge fire.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "lr_warm_ore",
-        "name": "Lump of Quiet Ore",
-        "category": "quest",
-        "description": "All the rest of it hums. This one's holding its breath.",
-        "chance": 0.75
       }
     ],
     "Greyfall Moth": [
       {
+        "item_id": "kr_green_seed",
+        "name": "Seed That's Still Green",
+        "category": "quest",
+        "description": "It weighs hardly anything, and you find that you're holding it very carefully.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_ff_seed",
         "name": "Living Seed",
         "category": "quest",
@@ -15343,17 +15350,17 @@
         "description": "A tiny grey seed with the faintest green at its tip, which is more than most seeds up here can say.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "kr_green_seed",
-        "name": "Seed That's Still Green",
-        "category": "quest",
-        "description": "It weighs hardly anything, and you find that you're holding it very carefully.",
-        "chance": 0.75
       }
     ],
     "Pale Stag": [
       {
+        "item_id": "kr_green_seed",
+        "name": "Seed That's Still Green",
+        "category": "quest",
+        "description": "It weighs hardly anything, and you find that you're holding it very carefully.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_ff_seed",
         "name": "Living Seed",
         "category": "quest",
@@ -15361,16 +15368,16 @@
         "description": "A tiny grey seed with the faintest green at its tip, which is more than most seeds up here can say.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "kr_green_seed",
-        "name": "Seed That's Still Green",
-        "category": "quest",
-        "description": "It weighs hardly anything, and you find that you're holding it very carefully.",
-        "chance": 0.75
       }
     ],
     "Flats Grizzly": [
+      {
+        "item_id": "hr_race_flag",
+        "name": "Course Flag With Teeth Marks",
+        "category": "quest",
+        "description": "It says EVERLOOK TEN THOUSAND, and somebody's eaten the zeros.",
+        "chance": 0.75
+      },
       {
         "item_id": "cb_wsn_fur",
         "name": "Northern Fur",
@@ -15379,16 +15386,16 @@
         "description": "A hank of coarse fur, red-brown or grey, with a soft undercoat as fine as down.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "hr_race_flag",
-        "name": "Course Flag With Teeth Marks",
-        "category": "quest",
-        "description": "It says EVERLOOK TEN THOUSAND, and somebody's eaten the zeros.",
-        "chance": 0.75
       }
     ],
     "High Glacier Giant": [
+      {
+        "item_id": "hr_blue_ice",
+        "name": "Chip of Old Blue Ice",
+        "category": "quest",
+        "description": "There's a bubble in it. That's air from before there was anybody to breathe it.",
+        "chance": 0.75
+      },
       {
         "item_id": "cb_wsn_relic",
         "name": "Ice-Pressed Relic",
@@ -15397,16 +15404,16 @@
         "description": "A carved stone or a worn buckle, pressed smooth by the glacier. Nobody alive can read the carving.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "hr_blue_ice",
-        "name": "Chip of Old Blue Ice",
-        "category": "quest",
-        "description": "There's a bubble in it. That's air from before there was anybody to breathe it.",
-        "chance": 0.75
       }
     ],
     "Bound Storm Spirit": [
+      {
+        "item_id": "hr_storm_glass",
+        "name": "Lump of Storm Glass",
+        "category": "quest",
+        "description": "It's where the lightning went into the ground. It's still got some in it.",
+        "chance": 0.75
+      },
       {
         "item_id": "cb_es_fetish",
         "name": "Humming Storm Fetish",
@@ -15415,16 +15422,16 @@
         "description": "Feathers, teeth and copper wire bound into a knot, and it hums. Your hair stands up while you hold it.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "hr_storm_glass",
-        "name": "Lump of Storm Glass",
-        "category": "quest",
-        "description": "It's where the lightning went into the ground. It's still got some in it.",
-        "chance": 0.75
       }
     ],
     "Brine Court Tidehunter": [
+      {
+        "item_id": "xr_bent_glaive",
+        "name": "Warden's Practice Glaive",
+        "category": "quest",
+        "description": "It's blunt on purpose. Somebody's sharpened it.",
+        "chance": 0.75
+      },
       {
         "item_id": "cb_hf_court_scale",
         "name": "Court Scale-Plate",
@@ -15433,16 +15440,16 @@
         "description": "A plate of naga scale armour stamped with the crowned eel.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "xr_bent_glaive",
-        "name": "Warden's Practice Glaive",
-        "category": "quest",
-        "description": "It's blunt on purpose. Somebody's sharpened it.",
-        "chance": 0.75
       }
     ],
     "Street Constable": [
+      {
+        "item_id": "hr_amber_bag",
+        "name": "Amber Voice Bag",
+        "category": "quest",
+        "description": "If you hold it up to your ear, somebody's laughing in it.",
+        "chance": 0.75
+      },
       {
         "item_id": "cb_hl_resin_thread",
         "name": "Length of Resin Thread",
@@ -15451,16 +15458,16 @@
         "description": "Yards of fine black thread that won't break and won't tangle. It's a bit sticky, and it smells of nothing.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "hr_amber_bag",
-        "name": "Amber Voice Bag",
-        "category": "quest",
-        "description": "If you hold it up to your ear, somebody's laughing in it.",
-        "chance": 0.75
       }
     ],
     "Unarrived Watchman": [
+      {
+        "item_id": "xr_hinge",
+        "name": "One of Kurzul's Hinges",
+        "category": "quest",
+        "description": "It's a very good hinge.",
+        "chance": 0.75
+      },
       {
         "item_id": "cb_qa_safe_letter",
         "name": "Unposted Letter",
@@ -15469,13 +15476,6 @@
         "description": "One sheet, folded in three. It says that they got here safely and that the weather's lovely.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "xr_hinge",
-        "name": "One of Kurzul's Hinges",
-        "category": "quest",
-        "description": "It's a very good hinge.",
-        "chance": 0.75
       }
     ],
     "Kite Over the Orchard": [
@@ -15929,49 +15929,49 @@
     ],
     "Plaguewing Vulture": [
       {
-        "item_id": "up_hawk_ring",
-        "name": "Letter Ring From a Hawk",
-        "category": "quest",
-        "description": "There's a scrap of paper in it, rolled up small.",
-        "chance": 0.75
-      },
-      {
         "item_id": "hr_clean_seed",
         "name": "Seed Out of a Crow's Crop",
         "category": "quest",
         "description": "It's a grain of wheat. It's just ordinary, healthy wheat.",
         "chance": 0.75
+      },
+      {
+        "item_id": "up_hawk_ring",
+        "name": "Letter Ring From a Hawk",
+        "category": "quest",
+        "description": "There's a scrap of paper in it, rolled up small.",
+        "chance": 0.75
       }
     ],
     "Runaway Topiary": [
-      {
-        "item_id": "wy_pear_graft",
-        "name": "Cutting From an Old Pear",
-        "category": "quest",
-        "description": "The end's been wrapped in a wet cloth by somebody who knew how.",
-        "chance": 0.75
-      },
       {
         "item_id": "kr_bent_shears",
         "name": "Construct's Garden Shears",
         "category": "quest",
         "description": "They've been sharpened every day for four hundred years, and there's not much left of them.",
         "chance": 0.75
+      },
+      {
+        "item_id": "wy_pear_graft",
+        "name": "Cutting From an Old Pear",
+        "category": "quest",
+        "description": "The end's been wrapped in a wet cloth by somebody who knew how.",
+        "chance": 0.75
       }
     ],
     "Runoff": [
-      {
-        "item_id": "up_wax_window",
-        "name": "Little Wax Shutter",
-        "category": "quest",
-        "description": "It's from an upstairs window. There's a thumbprint in it.",
-        "chance": 0.75
-      },
       {
         "item_id": "or_soot_story",
         "name": "Bit of Soot With Something to Say",
         "category": "quest",
         "description": "It's trying to spell a name on the inside of your hand.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "up_wax_window",
+        "name": "Little Wax Shutter",
+        "category": "quest",
+        "description": "It's from an upstairs window. There's a thumbprint in it.",
         "chance": 0.75
       }
     ],
@@ -15991,315 +15991,21 @@
         "chance": 0.75
       }
     ],
-    "Haldarr Felsworn": [
-      {
-        "item_id": "cb_wa_brand",
-        "name": "Haldarr Fel Brand",
-        "category": "quest",
-        "icon_id": "cb_fel_brand",
-        "description": "A short iron brand with a sigil on its end that still glows faintly green when you breathe on it.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Haldarr Rogue": [
-      {
-        "item_id": "cb_wa_brand",
-        "name": "Haldarr Fel Brand",
-        "category": "quest",
-        "icon_id": "cb_fel_brand",
-        "description": "A short iron brand with a sigil on its end that still glows faintly green when you breathe on it.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Haldarr Trickster": [
-      {
-        "item_id": "cb_wa_brand",
-        "name": "Haldarr Fel Brand",
-        "category": "quest",
-        "icon_id": "cb_fel_brand",
-        "description": "A short iron brand with a sigil on its end that still glows faintly green when you breathe on it.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Autumn Timber Wolf": [
-      {
-        "item_id": "cb_wa_pelt",
-        "name": "Clean Western Pelt",
-        "category": "quest",
-        "icon_id": "cb_hide_russet",
-        "description": "A thick autumn pelt, scraped clean and rolled, smelling strongly of whatever it used to be.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Mere Thunderhide": [
-      {
-        "item_id": "cb_wa_pelt",
-        "name": "Clean Western Pelt",
-        "category": "quest",
-        "icon_id": "cb_hide_russet",
-        "description": "A thick autumn pelt, scraped clean and rolled, smelling strongly of whatever it used to be.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Ravencrest Shade": [
-      {
-        "item_id": "cb_wa_essence",
-        "name": "Grey Wisp in a Glass",
-        "category": "quest",
-        "icon_id": "cb_wisp_jar",
-        "description": "A stoppered glass with a thread of grey light turning slowly inside it, like smoke that can't decide where to go.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Shadowsong Sentinel": [
-      {
-        "item_id": "cb_wa_essence",
-        "name": "Grey Wisp in a Glass",
-        "category": "quest",
-        "icon_id": "cb_wisp_jar",
-        "description": "A stoppered glass with a thread of grey light turning slowly inside it, like smoke that can't decide where to go.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Legash Shadowcaster": [
-      {
-        "item_id": "cb_ca_fel_ash",
-        "name": "Fel-Scorched Ash",
-        "category": "quest",
-        "icon_id": "cb_ash_pouch",
-        "description": "A pinch of green-black ash that's still warm, and a little too eager to stick to your fingers.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Forlorn Imp": [
-      {
-        "item_id": "cb_ca_fel_ash",
-        "name": "Fel-Scorched Ash",
-        "category": "quest",
-        "icon_id": "cb_ash_pouch",
-        "description": "A pinch of green-black ash that's still warm, and a little too eager to stick to your fingers.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Forlorn Eredar": [
-      {
-        "item_id": "cb_ca_fel_ash",
-        "name": "Fel-Scorched Ash",
-        "category": "quest",
-        "icon_id": "cb_ash_pouch",
-        "description": "A pinch of green-black ash that's still warm, and a little too eager to stick to your fingers.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Azure Dragonspawn": [
-      {
-        "item_id": "cb_ca_scale",
-        "name": "Azure Scale",
-        "category": "quest",
-        "icon_id": "cb_scale_blue",
-        "description": "A thin blue scale that stings your palm a little, like holding a coin that's been out in a storm.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Azure Whelp": [
-      {
-        "item_id": "cb_ca_scale",
-        "name": "Azure Scale",
-        "category": "quest",
-        "icon_id": "cb_scale_blue",
-        "description": "A thin blue scale that stings your palm a little, like holding a coin that's been out in a storm.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Stormbay Tidehunter": [
-      {
-        "item_id": "cb_ca_pearl",
-        "name": "Storm Pearl",
-        "category": "quest",
-        "icon_id": "cb_pearl_storm",
-        "description": "A grey pearl with a white line through it like frozen lightning. It's cold, and it stays cold in your hand.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Stormbay Myrmidon": [
-      {
-        "item_id": "cb_ca_pearl",
-        "name": "Storm Pearl",
-        "category": "quest",
-        "icon_id": "cb_pearl_storm",
-        "description": "A grey pearl with a white line through it like frozen lightning. It's cold, and it stays cold in your hand.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Promenade Handmaiden": [
-      {
-        "item_id": "cb_ea_silver",
-        "name": "Drowned Highborne Silver",
-        "category": "quest",
-        "icon_id": "cb_highborne_silver",
-        "description": "A tarnished silver brooch, cup or comb, worked in the old Highborne style and crusted with ten thousand years of salt.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Court Tormented": [
-      {
-        "item_id": "cb_ea_silver",
-        "name": "Drowned Highborne Silver",
-        "category": "quest",
-        "icon_id": "cb_highborne_silver",
-        "description": "A tarnished silver brooch, cup or comb, worked in the old Highborne style and crusted with ten thousand years of salt.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Eldara Arcane Guardian": [
-      {
-        "item_id": "cb_ea_core",
-        "name": "Humming Arcane Core",
-        "category": "quest",
-        "icon_id": "cb_arcane_core",
-        "description": "A fist-sized lump of violet crystal that hums when you hold it, and hums louder when you put it down.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Eldara Mana Wyrm": [
-      {
-        "item_id": "cb_ea_core",
-        "name": "Humming Arcane Core",
-        "category": "quest",
-        "icon_id": "cb_arcane_core",
-        "description": "A fist-sized lump of violet crystal that hums when you hold it, and hums louder when you put it down.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Court Sentinel": [
-      {
-        "item_id": "cb_ea_core",
-        "name": "Humming Arcane Core",
-        "category": "quest",
-        "icon_id": "cb_arcane_core",
-        "description": "A fist-sized lump of violet crystal that hums when you hold it, and hums louder when you put it down.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Reef Shorecrab": [
-      {
-        "item_id": "cb_ea_brass",
-        "name": "Barnacled Brass Fitting",
-        "category": "quest",
-        "icon_id": "cb_brass_fitting",
-        "description": "A heavy brass hinge or cleat crusted with barnacles. Under the crust it's still bright, because brass doesn't care how long it's been under the sea.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Reef Hydra Hatchling": [
-      {
-        "item_id": "cb_ea_brass",
-        "name": "Barnacled Brass Fitting",
-        "category": "quest",
-        "icon_id": "cb_brass_fitting",
-        "description": "A heavy brass hinge or cleat crusted with barnacles. Under the crust it's still bright, because brass doesn't care how long it's been under the sea.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Forge Guardian": [
-      {
-        "item_id": "cb_ce_slag",
-        "name": "Bright Forge Slag",
-        "category": "quest",
-        "icon_id": "cb_forge_slag",
-        "description": "A knuckle of glassy slag that never quite stops glowing at the centre, warm in the hand an hour after it's picked up.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Ancestral Smith": [
-      {
-        "item_id": "cb_ce_slag",
-        "name": "Bright Forge Slag",
-        "category": "quest",
-        "icon_id": "cb_forge_slag",
-        "description": "A knuckle of glassy slag that never quite stops glowing at the centre, warm in the hand an hour after it's picked up.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Blacksand Scorpion": [
-      {
-        "item_id": "cb_bs_scale",
-        "name": "Ash-Dark Scale",
-        "category": "quest",
-        "icon_id": "cb_scale",
-        "description": "A thick plate of dark grey scale, rough as pumice on the outside and glassy on the inside.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Lakeshore Crocolisk": [
-      {
-        "item_id": "cb_sf_lake_hide",
-        "name": "Lakeshore Hide",
-        "category": "quest",
-        "icon_id": "cb_hide_green",
-        "description": "A heavy green hide, cold and slick on one side, that sheds water like a duck's back.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Restless Wisp": [
-      {
-        "item_id": "cb_sf_wisp_light",
-        "name": "Mote of Wisp-Light",
-        "category": "quest",
-        "icon_id": "cb_mote",
-        "description": "A soft pale light that sits in the palm like a warm pebble and doesn't cast a shadow.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Border Felhound": [
-      {
-        "item_id": "cb_sf_ichor",
-        "name": "Sealed Fel Ichor",
-        "category": "quest",
-        "icon_id": "cb_vial_green",
-        "description": "A stoppered vial of green ichor that slowly climbs the glass when nobody's watching it.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Felwood Imp": [
-      {
-        "item_id": "cb_sf_ichor",
-        "name": "Sealed Fel Ichor",
-        "category": "quest",
-        "icon_id": "cb_vial_green",
-        "description": "A stoppered vial of green ichor that slowly climbs the glass when nobody's watching it.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
     "Chain-Wind Elemental": [
+      {
+        "item_id": "sa_warden_link",
+        "name": "Splinter of the First Anchor",
+        "category": "quest",
+        "description": "It hums when you hold it out over the edge.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "up_wright_mark",
+        "name": "Wright's Mark",
+        "category": "quest",
+        "description": "It's a little stamp in the iron, and it means that somebody was sure.",
+        "chance": 0.75
+      },
       {
         "item_id": "cb_af_anchorlight",
         "name": "Anchorlight Mote",
@@ -16308,210 +16014,16 @@
         "description": "A bright gold mote that pulls gently toward the nearest chain, wherever you put it down.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "up_wright_mark",
-        "name": "Wright's Mark",
-        "category": "quest",
-        "description": "It's a little stamp in the iron, and it means that somebody was sure.",
-        "chance": 0.75
-      },
-      {
-        "item_id": "sa_warden_link",
-        "name": "Splinter of the First Anchor",
-        "category": "quest",
-        "description": "It hums when you hold it out over the edge.",
-        "chance": 0.75
-      }
-    ],
-    "Dropfield Stalker": [
-      {
-        "item_id": "cb_af_salvage",
-        "name": "Fourth Anchor Gearing",
-        "category": "quest",
-        "icon_id": "cb_gear",
-        "description": "A heavy brass gear as wide as a hand, every tooth still sharp after a thousand years in the cloud.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Ascendancy Crystal-Weaver": [
-      {
-        "item_id": "cb_af_crystal",
-        "name": "Ascendancy Cut Crystal",
-        "category": "quest",
-        "icon_id": "cb_cut_crystal",
-        "description": "A long thin crystal cut to a perfect point, which hums a single note when it's tapped.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Ascendancy Bomber Construct": [
-      {
-        "item_id": "cb_af_crystal",
-        "name": "Ascendancy Cut Crystal",
-        "category": "quest",
-        "icon_id": "cb_cut_crystal",
-        "description": "A long thin crystal cut to a perfect point, which hums a single note when it's tapped.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Canopy Panther": [
-      {
-        "item_id": "cb_ts_pelt",
-        "name": "Ash-Proof Pelt",
-        "category": "quest",
-        "icon_id": "cb_hide_dark",
-        "description": "A thick dark pelt with fur so close the ash just slides off it.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Cinderslope Flame Spirit": [
-      {
-        "item_id": "cb_ts_ember",
-        "name": "Living Ember",
-        "category": "quest",
-        "icon_id": "cb_ember_tin",
-        "description": "A coal that never stops glowing, warm right through the jar it's kept in.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Ashwing Whelp": [
-      {
-        "item_id": "cb_ts_ember",
-        "name": "Living Ember",
-        "category": "quest",
-        "icon_id": "cb_ember_tin",
-        "description": "A coal that never stops glowing, warm right through the jar it's kept in.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Shadow Council Acolyte": [
-      {
-        "item_id": "cb_nf_letters",
-        "name": "Shadow Council Letter",
-        "category": "quest",
-        "icon_id": "cb_cipher_letter",
-        "description": "A folded letter in a cramped hand, written in a cipher that changes every few lines.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Shadow Council Warlock": [
-      {
-        "item_id": "cb_nf_letters",
-        "name": "Shadow Council Letter",
-        "category": "quest",
-        "icon_id": "cb_cipher_letter",
-        "description": "A folded letter in a cramped hand, written in a cipher that changes every few lines.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Jaedenar Hound Handler": [
-      {
-        "item_id": "cb_nf_letters",
-        "name": "Shadow Council Letter",
-        "category": "quest",
-        "icon_id": "cb_cipher_letter",
-        "description": "A folded letter in a cramped hand, written in a cipher that changes every few lines.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Jadefire Rogue": [
-      {
-        "item_id": "cb_nf_horn",
-        "name": "Jadefire Horn",
-        "category": "quest",
-        "icon_id": "cb_jadefire_horn",
-        "description": "A curled black horn, warm to the touch, with green light deep in the grain.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Jadefire Hellcaller": [
-      {
-        "item_id": "cb_nf_horn",
-        "name": "Jadefire Horn",
-        "category": "quest",
-        "icon_id": "cb_jadefire_horn",
-        "description": "A curled black horn, warm to the touch, with green light deep in the grain.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Rotting Worg": [
-      {
-        "item_id": "cb_wn_hide",
-        "name": "Plagued Hide",
-        "category": "quest",
-        "icon_id": "cb_hide_grey",
-        "description": "A grey hide, tough as a boot sole, that needs a week of salting before anyone will touch it.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Cinder-Script Wisp": [
-      {
-        "item_id": "cb_ab_cinder_script",
-        "name": "Scrap of Cinder-Script",
-        "category": "quest",
-        "icon_id": "cb_cinder_script",
-        "description": "A curl of thin grey ash with glowing letters on it, which fade a little every time it's read.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Bastion Shield Drone": [
-      {
-        "item_id": "cb_ab_drone_core",
-        "name": "Drone Core",
-        "category": "quest",
-        "icon_id": "cb_drone_core",
-        "description": "A palm-sized crystal in a brass cage, humming faintly and warm to the touch.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Slipway Repair-Drone": [
-      {
-        "item_id": "cb_ab_drone_core",
-        "name": "Drone Core",
-        "category": "quest",
-        "icon_id": "cb_drone_core",
-        "description": "A palm-sized crystal in a brass cage, humming faintly and warm to the touch.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Glowsac Broodmother": [
-      {
-        "item_id": "cb_dw_glowsac",
-        "name": "Sealed Glowsac",
-        "category": "quest",
-        "icon_id": "cb_lead_jar",
-        "description": "A pale sac sealed in a lead-lined jar, glowing a sick yellow-green through the little window in the lid.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Deadwind Widow": [
-      {
-        "item_id": "cb_dw_glowsac",
-        "name": "Sealed Glowsac",
-        "category": "quest",
-        "icon_id": "cb_lead_jar",
-        "description": "A pale sac sealed in a lead-lined jar, glowing a sick yellow-green through the little window in the lid.",
-        "chance": 0.75,
-        "callboard": true
       }
     ],
     "Grosh'gok Brute": [
+      {
+        "item_id": "wr_clan_verse",
+        "name": "Knotted Cord",
+        "category": "quest",
+        "description": "Each knot's a word. The end of it's been chewed off.",
+        "chance": 0.75
+      },
       {
         "item_id": "cb_dw_charm",
         "name": "Grosh'gok Charm",
@@ -16520,354 +16032,52 @@
         "description": "A string of knuckle bones round a lump of glowing stone, knotted together with something that used to be gut.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "wr_clan_verse",
-        "name": "Knotted Cord",
-        "category": "quest",
-        "description": "Each knot's a word. The end of it's been chewed off.",
-        "chance": 0.75
-      }
-    ],
-    "Tarn Horror": [
-      {
-        "item_id": "cb_dw_ooze",
-        "name": "Sealed Ooze Sample",
-        "category": "quest",
-        "icon_id": "cb_lead_jar_grey",
-        "description": "A lead-lined jar of grey ooze that presses against the lid as if it wants out.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Shard Wraith": [
-      {
-        "item_id": "cb_de_shard",
-        "name": "Time-Shard",
-        "category": "quest",
-        "icon_id": "cb_time_shard",
-        "description": "A splinter of something clear and sharp, inside which a single drop of rain falls and falls and never lands.",
-        "chance": 0.75,
-        "callboard": true
       }
     ],
     "Many Moments": [
-      {
-        "item_id": "cb_de_shard",
-        "name": "Time-Shard",
-        "category": "quest",
-        "icon_id": "cb_time_shard",
-        "description": "A splinter of something clear and sharp, inside which a single drop of rain falls and falls and never lands.",
-        "chance": 0.75,
-        "callboard": true
-      },
       {
         "item_id": "wr_same_button",
         "name": "The Same Button",
         "category": "quest",
         "description": "You've picked up four of these, and they've all got the same scratch.",
         "chance": 0.75
-      }
-    ],
-    "Ballroom Phantom": [
+      },
       {
-        "item_id": "cb_de_lace",
-        "name": "Scrap of Phantom Lace",
+        "item_id": "cb_de_shard",
+        "name": "Time-Shard",
         "category": "quest",
-        "icon_id": "cb_phantom_lace",
-        "description": "A scrap of grey lace you can see through, which weighs nothing and still somehow drags at the hand.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Seep Wyrm": [
-      {
-        "item_id": "cb_de_scale",
-        "name": "Seep-Proof Scale",
-        "category": "quest",
-        "icon_id": "cb_scale_pale",
-        "description": "A dull grey scale, thin as paper and stiff as tin, which the Seep slides off like rain.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Hollow Mudhorror": [
-      {
-        "item_id": "cb_de_scale",
-        "name": "Seep-Proof Scale",
-        "category": "quest",
-        "icon_id": "cb_scale_pale",
-        "description": "A dull grey scale, thin as paper and stiff as tin, which the Seep slides off like rain.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Carrion Bat": [
-      {
-        "item_id": "cb_ee_badge",
-        "name": "Tarnished Ranger Badge",
-        "category": "quest",
-        "icon_id": "cb_ranger_badge",
-        "description": "A small silver leaf on a pin, tarnished black, with a name scratched on the back.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Hearth-Bound Storm": [
-      {
-        "item_id": "cb_ff_cinder",
-        "name": "Old Forge Cinder",
-        "category": "quest",
-        "icon_id": "cb_ember_tin_dim",
-        "description": "A cinder the size of a thumb, cold on the outside and faintly warm at its heart.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Column Legionary": [
-      {
-        "item_id": "cb_ff_orders",
-        "name": "Column Orders",
-        "category": "quest",
-        "icon_id": "cb_brass_tube",
-        "description": "A slim sealed tube of brass, holding a single page of orders in a tidy Ascendancy hand.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Column Storm Caller": [
-      {
-        "item_id": "cb_ff_orders",
-        "name": "Column Orders",
-        "category": "quest",
-        "icon_id": "cb_brass_tube",
-        "description": "A slim sealed tube of brass, holding a single page of orders in a tidy Ascendancy hand.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Winterspring Snow Wolf": [
-      {
-        "item_id": "cb_wsw_pelt",
-        "name": "Winterspring Pelt",
-        "category": "quest",
-        "icon_id": "cb_hide_grey",
-        "description": "A thick white pelt with a coat your hand disappears into. Vizzle wants them without holes in the middle.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Boreal Bull Elk": [
-      {
-        "item_id": "cb_wsw_pelt",
-        "name": "Winterspring Pelt",
-        "category": "quest",
-        "icon_id": "cb_hide_grey",
-        "description": "A thick white pelt with a coat your hand disappears into. Vizzle wants them without holes in the middle.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Kel'Theril Apparition": [
-      {
-        "item_id": "cb_wsw_ward",
-        "name": "Highborne Silver",
-        "category": "quest",
-        "icon_id": "cb_highborne_silver",
-        "description": "A curl of pale elven metal with a rune cut in it. Ten thousand years in the snow and not a spot of rust.",
+        "icon_id": "cb_time_shard",
+        "description": "A splinter of something clear and sharp, inside which a single drop of rain falls and falls and never lands.",
         "chance": 0.75,
         "callboard": true
       }
     ],
     "Winterfall Shaman": [
       {
-        "item_id": "cb_wse_rot",
-        "name": "Sealed Rot Sample",
-        "category": "quest",
-        "icon_id": "cb_sealed_jar_plague",
-        "description": "A sealed jar holding a scraping of the Winterfall rot. It's a little darker every time you look at it.",
-        "chance": 0.75,
-        "callboard": true
-      },
-      {
         "item_id": "wr_wind_bone",
         "name": "Whistling Bone",
         "category": "quest",
         "description": "It only plays the one note, and it's a bit flat.",
         "chance": 0.75
-      }
-    ],
-    "Rot-Fed Bear": [
+      },
       {
         "item_id": "cb_wse_rot",
         "name": "Sealed Rot Sample",
         "category": "quest",
         "icon_id": "cb_sealed_jar_plague",
         "description": "A sealed jar holding a scraping of the Winterfall rot. It's a little darker every time you look at it.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Ice Thistle Ravager": [
-      {
-        "item_id": "cb_wse_hide",
-        "name": "East Country Hide",
-        "category": "quest",
-        "icon_id": "cb_hide",
-        "description": "A heavy hide, white or grey, with fur thick enough to lose a glove in.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Ice Thistle Patriarch": [
-      {
-        "item_id": "cb_wse_hide",
-        "name": "East Country Hide",
-        "category": "quest",
-        "icon_id": "cb_hide",
-        "description": "A heavy hide, white or grey, with fur thick enough to lose a glove in.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Muskeg Wolf": [
-      {
-        "item_id": "cb_wse_hide",
-        "name": "East Country Hide",
-        "category": "quest",
-        "icon_id": "cb_hide",
-        "description": "A heavy hide, white or grey, with fur thick enough to lose a glove in.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Frostwhisper Wraith": [
-      {
-        "item_id": "cb_wse_light",
-        "name": "Bottled Cold Light",
-        "category": "quest",
-        "icon_id": "cb_wisp_jar",
-        "description": "A stoppered jar with a drifting light in it, pale blue or white. It moves to whichever side of the glass you're on.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Winterfall Doorguard": [
-      {
-        "item_id": "cb_wsn_relic",
-        "name": "Ice-Pressed Relic",
-        "category": "quest",
-        "icon_id": "cb_cut_crystal",
-        "description": "A carved stone or a worn buckle, pressed smooth by the glacier. Nobody alive can read the carving.",
-        "chance": 0.75,
-        "callboard": true
-      },
-      {
-        "item_id": "cb_wsn_sap",
-        "name": "Pot of Black Sap",
-        "category": "quest",
-        "icon_id": "cb_lead_jar",
-        "description": "A small clay pot sealed with wax, heavy for its size. The stuff inside is thick and very cold.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Darkwhisper Doomguard": [
-      {
-        "item_id": "cb_wss_ichor",
-        "name": "Flask of Fel Ichor",
-        "category": "quest",
-        "icon_id": "cb_vial_green",
-        "description": "A stoppered glass flask of green ichor. It's eating at the cork already.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Mazthoril Whelp": [
-      {
-        "item_id": "cb_wss_scale",
-        "name": "Blue Scale",
-        "category": "quest",
-        "icon_id": "cb_scale_blue",
-        "description": "A blue scale from Mazthoril's young, so cold it frosts your gloves.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Hyjal Border Sentry": [
-      {
-        "item_id": "cb_wss_seed",
-        "name": "Border Seed",
-        "category": "quest",
-        "icon_id": "cb_living_seed",
-        "description": "A thumb-sized seed already split open and sending out a white root. It's growing in your hand.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Granite Elemental": [
-      {
-        "item_id": "cb_es_mica",
-        "name": "Kopje Mica",
-        "category": "quest",
-        "icon_id": "cb_cut_crystal",
-        "description": "A flake of glittering mica the size of a palm, peeled off a basilisk's back or knocked out of a granite elemental. It shines like a mirror nobody's cleaned.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Dreadmaul Mauler": [
-      {
-        "item_id": "cb_es_fetish",
-        "name": "Humming Storm Fetish",
-        "category": "quest",
-        "icon_id": "cb_bone_charm",
-        "description": "Feathers, teeth and copper wire bound into a knot, and it hums. Your hair stands up while you hold it.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Ridge Worg Rider": [
-      {
-        "item_id": "cb_es_pelt",
-        "name": "Thick Steppe Pelt",
-        "category": "quest",
-        "icon_id": "cb_hide_grey",
-        "description": "A grey pelt with a winter undercoat coming in, dense enough to sleep on. It smells of grass smoke.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Dreadmaul Warhound": [
-      {
-        "item_id": "cb_es_pelt",
-        "name": "Thick Steppe Pelt",
-        "category": "quest",
-        "icon_id": "cb_hide_grey",
-        "description": "A grey pelt with a winter undercoat coming in, dense enough to sleep on. It smells of grass smoke.",
         "chance": 0.75,
         "callboard": true
       }
     ],
     "Kurgan Archer": [
       {
-        "item_id": "cb_ws_plaque",
-        "name": "Kurgan Gold Plaque",
-        "category": "quest",
-        "icon_id": "cb_highborne_silver",
-        "description": "A little gold plaque of a stag with its legs folded under it, with a thread hole at each corner. It's very old and very cold.",
-        "chance": 0.75,
-        "callboard": true
-      },
-      {
         "item_id": "wr_blue_scarf",
         "name": "Blue Scarf, Scorched",
         "category": "quest",
         "description": "There was a knot in it once, and somebody meant it.",
         "chance": 0.75
-      }
-    ],
-    "Kurgan Barrow-Shade": [
+      },
       {
         "item_id": "cb_ws_plaque",
         "name": "Kurgan Gold Plaque",
@@ -16878,159 +16088,14 @@
         "callboard": true
       }
     ],
-    "Burning Grass Elemental": [
-      {
-        "item_id": "cb_ws_ember",
-        "name": "Undying Ember",
-        "category": "quest",
-        "icon_id": "cb_ember_tin",
-        "description": "A coal the size of a walnut that won't go out, even in snow. It's warm through any glove and it ticks, very quietly, like it's counting.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Black Grass Hound": [
-      {
-        "item_id": "cb_ws_ash",
-        "name": "Pouch of Black Ash",
-        "category": "quest",
-        "icon_id": "cb_ash_pouch",
-        "description": "A leather pouch of ash so fine it pours like water. It doesn't smell of smoke. It smells of nothing, which is worse.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Burn Line Wraith": [
-      {
-        "item_id": "cb_ws_ash",
-        "name": "Pouch of Black Ash",
-        "category": "quest",
-        "icon_id": "cb_ash_pouch",
-        "description": "A leather pouch of ash so fine it pours like water. It doesn't smell of smoke. It smells of nothing, which is worse.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Glasshide Crawler": [
-      {
-        "item_id": "cb_sc_glass",
-        "name": "Shard of Scorch Glass",
-        "category": "quest",
-        "icon_id": "cb_vent_glass",
-        "description": "A black shard of glass with a thread of fire still moving inside it, very slowly, like a worm in amber.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Stronghold Grunt": [
-      {
-        "item_id": "cb_sc_orders",
-        "name": "Stronghold Orders",
-        "category": "quest",
-        "icon_id": "cb_cipher_letter",
-        "description": "A folded sheet of orders in an orc's cramped hand, with a great deal of underlining and one drawing of a very angry dragon.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Stronghold Shadowcaster": [
-      {
-        "item_id": "cb_sc_orders",
-        "name": "Stronghold Orders",
-        "category": "quest",
-        "icon_id": "cb_cipher_letter",
-        "description": "A folded sheet of orders in an orc's cramped hand, with a great deal of underlining and one drawing of a very angry dragon.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Stronghold Warcaller": [
-      {
-        "item_id": "cb_sc_orders",
-        "name": "Stronghold Orders",
-        "category": "quest",
-        "icon_id": "cb_cipher_letter",
-        "description": "A folded sheet of orders in an orc's cramped hand, with a great deal of underlining and one drawing of a very angry dragon.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Brine Court Scout": [
-      {
-        "item_id": "cb_or_witch_charm",
-        "name": "Quiet-Charm",
-        "category": "quest",
-        "icon_id": "cb_bone_charm",
-        "description": "A knot of shell, hair and something like scales. The water round it goes oddly still.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Spur Serpent": [
-      {
-        "item_id": "cb_or_serpent_scale",
-        "name": "Spur-Serpent Scale",
-        "category": "quest",
-        "icon_id": "cb_scale_blue",
-        "description": "A scale as hard as horn and as sharp as a hook already. Hana will finish it.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Frond Ray": [
-      {
-        "item_id": "cb_sc_gas_sac",
-        "name": "Lift-Gas Sac",
-        "category": "quest",
-        "icon_id": "cb_resin_sac",
-        "description": "A soft, bobbing sac of gas that wants to float up out of your hand.",
-        "chance": 0.75,
-        "callboard": true
-      },
-      {
-        "item_id": "cb_sc_crab_claw",
-        "name": "Sweet Crab Claw",
-        "category": "quest",
-        "icon_id": "cb_scale_red",
-        "description": "A big, sweet claw off a kelp crab, still in its shell. Marta will know what to do with it.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Murloc Bladdercaller": [
-      {
-        "item_id": "cb_sc_glow_thread",
-        "name": "Spool of Glow-Thread",
-        "category": "quest",
-        "icon_id": "cb_silk_spool",
-        "description": "A spool of the Oaren weavers' thread, still glowing faintly. It's knotted in murloc fashion, which is badly.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Hall Moray": [
-      {
-        "item_id": "cb_kh_hall_tooth",
-        "name": "Hooked Hall-Tooth",
-        "category": "quest",
-        "icon_id": "cb_bone_shard",
-        "description": "A curved tooth as sharp as glass. Skeezle has already priced it in his head.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Coilspawn": [
-      {
-        "item_id": "cb_kh_hall_tooth",
-        "name": "Hooked Hall-Tooth",
-        "category": "quest",
-        "icon_id": "cb_bone_shard",
-        "description": "A curved tooth as sharp as glass. Skeezle has already priced it in his head.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
     "Silt Eel": [
+      {
+        "item_id": "sa_bell_rivet",
+        "name": "Rivet With Tooth Marks",
+        "category": "quest",
+        "description": "Something's been trying to pull it out.",
+        "chance": 0.75
+      },
       {
         "item_id": "cb_hf_crawler_plate",
         "name": "Crawler Shell Plate",
@@ -17039,151 +16104,16 @@
         "description": "A plate of shell as hard as iron and as light as cork.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "sa_bell_rivet",
-        "name": "Rivet With Tooth Marks",
-        "category": "quest",
-        "description": "Something's been trying to pull it out.",
-        "chance": 0.75
-      }
-    ],
-    "Reef Shark": [
-      {
-        "item_id": "cb_rw_supply_tin",
-        "name": "Swallowed Supply Tin",
-        "category": "quest",
-        "icon_id": "cb_ember_tin_dim",
-        "description": "A dented tin of biscuits, still sealed, that has had a very strange week.",
-        "chance": 0.75,
-        "callboard": true
-      },
-      {
-        "item_id": "cb_rw_shark_tooth",
-        "name": "Reef Shark Tooth",
-        "category": "quest",
-        "icon_id": "cb_bone_shard",
-        "description": "A triangular tooth with a saw edge. Noz will hang it over a door.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Banded Sea Krait": [
-      {
-        "item_id": "cb_rw_venom_sac",
-        "name": "Krait Venom Sac",
-        "category": "quest",
-        "icon_id": "cb_vial_green",
-        "description": "A tiny sac of clear venom. Keep it well away from your mouth.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Ledge Lionfish": [
-      {
-        "item_id": "cb_rw_venom_sac",
-        "name": "Krait Venom Sac",
-        "category": "quest",
-        "icon_id": "cb_vial_green",
-        "description": "A tiny sac of clear venom. Keep it well away from your mouth.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Bumphead Brute": [
-      {
-        "item_id": "cb_cg_lamp_pearl",
-        "name": "Stolen Lamp-Pearl",
-        "category": "quest",
-        "icon_id": "cb_pearl",
-        "description": "A small pearl that glows a steady, gentle white. It belongs in a light-post.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Brine Court Coral-Cutter": [
-      {
-        "item_id": "cb_cg_thorn_spine",
-        "name": "Crown-of-Thorns Spine",
-        "category": "quest",
-        "icon_id": "cb_finger_bone",
-        "description": "A spine as long as your hand and sharp enough to go through a shell.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Crowned Eel": [
-      {
-        "item_id": "cb_bm_eel_crown",
-        "name": "Eel's Bone Crown",
-        "category": "quest",
-        "icon_id": "cb_highborne_silver",
-        "description": "A little ridge of bone shaped like a crown. It shines up beautifully, which is the problem.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Brine Court Eelmaster": [
-      {
-        "item_id": "cb_bm_eel_crown",
-        "name": "Eel's Bone Crown",
-        "category": "quest",
-        "icon_id": "cb_highborne_silver",
-        "description": "A little ridge of bone shaped like a crown. It shines up beautifully, which is the problem.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Smoker Elemental": [
-      {
-        "item_id": "cb_gp_vent_metal",
-        "name": "Vent-Grown Metal Flake",
-        "category": "quest",
-        "icon_id": "cb_forge_slag",
-        "description": "A flake of dark metal that grew inside a living shell. It's still warm.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Whisperspawn": [
-      {
-        "item_id": "cb_lt_cold_light",
-        "name": "Cold Light",
-        "category": "quest",
-        "icon_id": "cb_wisp_jar",
-        "description": "A mote of light that's gone cold and blue. The ward-keeper says it can be warmed.",
-        "chance": 0.75,
-        "callboard": true
-      },
-      {
-        "item_id": "cb_lt_old_buckle",
-        "name": "Corroded Diving Buckle",
-        "category": "quest",
-        "icon_id": "cb_gear",
-        "description": "A buckle off a diving harness, green with age, with a maker's mark you can almost read.",
-        "chance": 0.75,
-        "callboard": true
       }
     ],
     "Trench Hagfish": [
-      {
-        "item_id": "cb_lt_slime_jar",
-        "name": "Jar of Trench Slime",
-        "category": "quest",
-        "icon_id": "cb_lead_jar_grey",
-        "description": "A sealed jar of clear, very thick slime. The doctor says it's medicine.",
-        "chance": 0.75,
-        "callboard": true
-      },
       {
         "item_id": "sa_sea_glass",
         "name": "Bead of Trench Glass",
         "category": "quest",
         "description": "It's got a light in it, and it's not a reflection.",
         "chance": 0.75
-      }
-    ],
-    "Trench Horror": [
+      },
       {
         "item_id": "cb_lt_slime_jar",
         "name": "Jar of Trench Slime",
@@ -17194,128 +16124,14 @@
         "callboard": true
       }
     ],
-    "Fire Run Scorcher": [
-      {
-        "item_id": "cb_fp_clean_slag",
-        "name": "Clean Slag",
-        "category": "quest",
-        "icon_id": "cb_forge_slag",
-        "description": "A black lump, very smooth and much too heavy. It's been melted so often that it's given up being anything but metal.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Ashfoot Ankylosaur": [
-      {
-        "item_id": "cb_fp_ash_ribs",
-        "name": "Ash-Baked Meat",
-        "category": "quest",
-        "icon_id": "cb_ash_pouch",
-        "description": "A parcel of meat that's come off the animal already cooked. It's still too hot to hold for long, and it smells wonderful.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Ridge Gorilla": [
-      {
-        "item_id": "cb_fp_ash_ribs",
-        "name": "Ash-Baked Meat",
-        "category": "quest",
-        "icon_id": "cb_ash_pouch",
-        "description": "A parcel of meat that's come off the animal already cooked. It's still too hot to hold for long, and it smells wonderful.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Gorishi Wasp": [
-      {
-        "item_id": "cb_fp_wasp_wing",
-        "name": "Silithid Wing",
-        "category": "quest",
-        "icon_id": "cb_phantom_lace",
-        "description": "A clear, stiff wing as long as your arm. It hums very quietly if you hold it up to the wind.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Gorishi Reaver": [
-      {
-        "item_id": "cb_fp_wasp_wing",
-        "name": "Silithid Wing",
-        "category": "quest",
-        "icon_id": "cb_phantom_lace",
-        "description": "A clear, stiff wing as long as your arm. It hums very quietly if you hold it up to the wind.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Understory Mossback": [
-      {
-        "item_id": "cb_us_bright_moss",
-        "name": "Bright Moss",
-        "category": "quest",
-        "icon_id": "cb_living_seed",
-        "description": "A damp handful of moss that glows a soft green, bright enough to read by if you hold it close.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Garden Moth": [
-      {
-        "item_id": "cb_us_bright_moss",
-        "name": "Bright Moss",
-        "category": "quest",
-        "icon_id": "cb_living_seed",
-        "description": "A damp handful of moss that glows a soft green, bright enough to read by if you hold it close.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Gorishi Wallbreaker": [
-      {
-        "item_id": "cb_us_fresh_resin",
-        "name": "Fresh Resin",
-        "category": "quest",
-        "icon_id": "cb_resin_sac",
-        "description": "A soft orange lump that's still warm. There's something small in the middle of it, and it looks surprised.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Gorishi Swarmer": [
-      {
-        "item_id": "cb_us_fresh_resin",
-        "name": "Fresh Resin",
-        "category": "quest",
-        "icon_id": "cb_resin_sac",
-        "description": "A soft orange lump that's still warm. There's something small in the middle of it, and it looks surprised.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Dry Wash Pincer": [
-      {
-        "item_id": "cb_sr_claw_tip",
-        "name": "Hard Claw Tip",
-        "category": "quest",
-        "icon_id": "cb_bone_shard",
-        "description": "The last inch of a digging claw. It's scratched the inside of your bag already.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Borrowed Watchman": [
-      {
-        "item_id": "cb_dd_pocket_thing",
-        "name": "Small Thing From a Pocket",
-        "category": "quest",
-        "icon_id": "cb_gear",
-        "description": "A bone button with a thread still through it. Somebody sewed it on twice, because it kept coming off.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
     "Dune Addax": [
+      {
+        "item_id": "sa_salt_block",
+        "name": "Cone of Clean Salt",
+        "category": "quest",
+        "description": "It's been licked, but only the once.",
+        "chance": 0.75
+      },
       {
         "item_id": "cb_dd_horn_tip",
         "name": "Addax Horn Tip",
@@ -17324,440 +16140,21 @@
         "description": "A hand's length of spiral horn, worn smooth on one side.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "sa_salt_block",
-        "name": "Cone of Clean Salt",
-        "category": "quest",
-        "description": "It's been licked, but only the once.",
-        "chance": 0.75
-      }
-    ],
-    "Clay Grazer": [
-      {
-        "item_id": "cb_fm_smooth_clay",
-        "name": "Smooth Clay",
-        "category": "quest",
-        "icon_id": "cb_resin_sac",
-        "description": "A cool grey lump that takes the shape of your hand and then keeps it.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Fever-Lit Moth": [
-      {
-        "item_id": "cb_fm_peach_dust",
-        "name": "Peach-Coloured Dust",
-        "category": "quest",
-        "icon_id": "cb_vial_dust",
-        "description": "A pinch of dust that glows a little, like a lamp with a cloth over it.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Clipped Warden": [
-      {
-        "item_id": "cb_nb_blue_offcut",
-        "name": "Blue Glass Offcut",
-        "category": "quest",
-        "icon_id": "cb_cut_crystal",
-        "description": "A sliver of blue glass with one good edge. Hold it up, and the whole festival's under water.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Drowned Lamplighter": [
-      {
-        "item_id": "cb_ss_dry_wick",
-        "name": "Tin of Dry Wick",
-        "category": "quest",
-        "icon_id": "cb_ember_tin_dim",
-        "description": "A flat tin, sealed with tallow. Everything else on him was wet through, and this is bone dry.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Chained Flame": [
-      {
-        "item_id": "cb_lb_flame_wax",
-        "name": "Flame Wax",
-        "category": "quest",
-        "icon_id": "cb_mote_gold",
-        "description": "A lump of green wax that's warm all the way through. There's a thread of gold right down in the middle.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Street Constable, Second Class": [
-      {
-        "item_id": "cb_lb_page_scrap",
-        "name": "Singed Scrap of Page",
-        "category": "quest",
-        "icon_id": "cb_cinder_script",
-        "description": "Most of a sentence, brown at the edges. There's a word on it that nobody here's used in a thousand years.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Lady-in-Waiting": [
-      {
-        "item_id": "cb_rc_dance_card",
-        "name": "Old Dance Card",
-        "category": "quest",
-        "icon_id": "cb_order_slips",
-        "description": "It's a little folded card with a pencil on a thread. All of the names have been crossed out but one.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Red Glass Hound": [
-      {
-        "item_id": "cb_rc_glass_tooth",
-        "name": "Red Glass Tooth",
-        "category": "quest",
-        "icon_id": "cb_scale_red",
-        "description": "A long red tooth that rings like a wine glass if you tap it. It goes on ringing for a bit too long.",
-        "chance": 0.75,
-        "callboard": true
       }
     ],
     "Overloaded Construct": [
-      {
-        "item_id": "up_wright_mark",
-        "name": "Wright's Mark",
-        "category": "quest",
-        "description": "It's a little stamp in the iron, and it means that somebody was sure.",
-        "chance": 0.75
-      },
       {
         "item_id": "sa_survey_pin",
         "name": "Bent Survey Pin",
         "category": "quest",
         "description": "It was straight when it went in.",
         "chance": 0.75
-      }
-    ],
-    "Looting Deserter": [
+      },
       {
-        "item_id": "wy_ramp_board",
-        "name": "Plank Off a Lost Island",
+        "item_id": "up_wright_mark",
+        "name": "Wright's Mark",
         "category": "quest",
-        "description": "It's got somebody's height marked on it, in pencil, going up.",
-        "chance": 0.75
-      }
-    ],
-    "Bog Creature": [
-      {
-        "item_id": "wy_red_net",
-        "name": "Knot of Red Netting",
-        "category": "quest",
-        "description": "It's the color of a boy's cap.",
-        "chance": 0.75
-      }
-    ],
-    "Mire Leech": [
-      {
-        "item_id": "wy_red_net",
-        "name": "Knot of Red Netting",
-        "category": "quest",
-        "description": "It's the color of a boy's cap.",
-        "chance": 0.75
-      }
-    ],
-    "Pool Murloc": [
-      {
-        "item_id": "wy_ledger_leaf",
-        "name": "Leaf of the Caravan's Ledger",
-        "category": "quest",
-        "description": "Half of it's in Quickfinger's hand.",
-        "chance": 0.75
-      }
-    ],
-    "Barrens Hyena": [
-      {
-        "item_id": "wy_ledger_leaf",
-        "name": "Leaf of the Caravan's Ledger",
-        "category": "quest",
-        "description": "Half of it's in Quickfinger's hand.",
-        "chance": 0.75
-      }
-    ],
-    "Seam Mite": [
-      {
-        "item_id": "wy_flour_sack",
-        "name": "Dented Bread Tin",
-        "category": "quest",
-        "description": "There's still a crust in it.",
-        "chance": 0.75
-      }
-    ],
-    "Marsh Ooze": [
-      {
-        "item_id": "wy_third_ring",
-        "name": "Mooring Ring",
-        "category": "quest",
-        "description": "It's a sound one. It was only lost.",
-        "chance": 0.75
-      }
-    ],
-    "Deep Elem Digger": [
-      {
-        "item_id": "wy_bell_metal",
-        "name": "Lump of Bell Metal",
-        "category": "quest",
-        "description": "It came through a fire, and it's still got a note in it.",
-        "chance": 0.75
-      }
-    ],
-    "Tithe Yard Legionary": [
-      {
-        "item_id": "wy_lamp_oil",
-        "name": "Flask of Good Lamp Oil",
-        "category": "quest",
-        "description": "The Ascendancy's seal is on it, and somebody's scratched it.",
-        "chance": 0.75
-      }
-    ],
-    "Stray Lens": [
-      {
-        "item_id": "wy_star_lens",
-        "name": "Lens Ground for Looking Up",
-        "category": "quest",
-        "description": "Everything through it's a little bit farther away.",
-        "chance": 0.75
-      }
-    ],
-    "Daggerspine Murloc": [
-      {
-        "item_id": "wy_hum_pearl",
-        "name": "Pearl That Isn't One",
-        "category": "quest",
-        "description": "It hums in the key of a boat.",
-        "chance": 0.75
-      }
-    ],
-    "Daggerspine Siren": [
-      {
-        "item_id": "wy_hum_pearl",
-        "name": "Pearl That Isn't One",
-        "category": "quest",
-        "description": "It hums in the key of a boat.",
-        "chance": 0.75
-      }
-    ],
-    "Azurelode Kobold": [
-      {
-        "item_id": "wy_survey_tag",
-        "name": "Surveyor's Brass Tag",
-        "category": "quest",
-        "description": "It says 'Iversen', and a number.",
-        "chance": 0.75
-      }
-    ],
-    "Kobold Tunneler": [
-      {
-        "item_id": "wy_survey_tag",
-        "name": "Surveyor's Brass Tag",
-        "category": "quest",
-        "description": "It says 'Iversen', and a number.",
-        "chance": 0.75
-      }
-    ],
-    "Crown Survey Construct": [
-      {
-        "item_id": "wy_saw_blade",
-        "name": "Broken Saw Blade",
-        "category": "quest",
-        "description": "It fits a cut in a rope to the hair.",
-        "chance": 0.75
-      }
-    ],
-    "Furrow Gnawer": [
-      {
-        "item_id": "wy_saw_blade",
-        "name": "Broken Saw Blade",
-        "category": "quest",
-        "description": "It fits a cut in a rope to the hair.",
-        "chance": 0.75
-      }
-    ],
-    "Demonspawn Grunt": [
-      {
-        "item_id": "wy_tent_hinge",
-        "name": "Mess Tent Peg",
-        "category": "quest",
-        "description": "It's got little tooth marks round the top.",
-        "chance": 0.75
-      }
-    ],
-    "Listening Hound": [
-      {
-        "item_id": "up_ram_bell",
-        "name": "Bell Off a Strayed Ram",
-        "category": "quest",
-        "description": "Each one's got a different note, so that you'll know who's coming.",
-        "chance": 0.75
-      }
-    ],
-    "Bloodsail Powder Monkey": [
-      {
-        "item_id": "up_sap_tap",
-        "name": "Bloodsail Sap Tap",
-        "category": "quest",
-        "description": "It's got a cork in it, and the cork's got teeth marks.",
-        "chance": 0.75
-      }
-    ],
-    "Unfiled Squall": [
-      {
-        "item_id": "up_small_storm",
-        "name": "Squall in a Paper Bag",
-        "category": "quest",
-        "description": "It's cross, but it's only a little one.",
-        "chance": 0.75
-      }
-    ],
-    "Rumble": [
-      {
-        "item_id": "up_small_storm",
-        "name": "Squall in a Paper Bag",
-        "category": "quest",
-        "description": "It's cross, but it's only a little one.",
-        "chance": 0.75
-      }
-    ],
-    "Gnawer Lumber-Thief": [
-      {
-        "item_id": "up_bunk_token",
-        "name": "Bunk Token",
-        "category": "quest",
-        "description": "It's a number, and somebody's scratched a smile next to it.",
-        "chance": 0.75
-      }
-    ],
-    "Gale-Rider Harpy": [
-      {
-        "item_id": "up_climb_ribbon",
-        "name": "Climber's Ribbon",
-        "category": "quest",
-        "description": "It's been rained on for thirty years, and it's still yellow.",
-        "chance": 0.75
-      }
-    ],
-    "Shelf Stalker": [
-      {
-        "item_id": "up_lens_grit",
-        "name": "Pinch of Polishing Grit",
-        "category": "quest",
-        "description": "It's finer than flour, and it's worth more.",
-        "chance": 0.75
-      }
-    ],
-    "Granite Bear": [
-      {
-        "item_id": "up_cusco_wedge",
-        "name": "Mason's Wedge",
-        "category": "quest",
-        "description": "It's been hit eleven thousand times, always in the same place.",
-        "chance": 0.75
-      }
-    ],
-    "Rimfall Jackal": [
-      {
-        "item_id": "up_wage_slip",
-        "name": "Unsigned Wage Slip",
-        "category": "quest",
-        "description": "It's for two silver and a dinner.",
-        "chance": 0.75
-      }
-    ],
-    "Lancer Recruit": [
-      {
-        "item_id": "up_lance_pin",
-        "name": "Wing Pin, Bent Back Straight",
-        "category": "quest",
-        "description": "He'd thrown it away, and then he'd gone and looked for it.",
-        "chance": 0.75
-      }
-    ],
-    "Sap-Mad Stag": [
-      {
-        "item_id": "ra_ivy_seed",
-        "name": "Pod Off the Ivy",
-        "category": "quest",
-        "description": "It's ticking at you.",
-        "chance": 0.75
-      }
-    ],
-    "Botched Experiment": [
-      {
-        "item_id": "ra_case_card",
-        "name": "Specimen Card",
-        "category": "quest",
-        "description": "It says what it is, and somebody's written 'sorry' on the back.",
-        "chance": 0.75
-      }
-    ],
-    "One of His Dogs": [
-      {
-        "item_id": "ra_noon_post",
-        "name": "Line Post, Pulled Up",
-        "category": "quest",
-        "description": "There are four initials cut in it, all in the same family's hand.",
-        "chance": 0.75
-      }
-    ],
-    "Rod-Struck Elemental": [
-      {
-        "item_id": "ra_rod_cable",
-        "name": "Length of Copper Cable",
-        "category": "quest",
-        "description": "Your teeth buzz if you hold it near them.",
-        "chance": 0.75
-      }
-    ],
-    "Spit Scavenger Crab": [
-      {
-        "item_id": "ra_gull_thimble",
-        "name": "Thimble, Pecked",
-        "category": "quest",
-        "description": "It's far too small for a gull, and he'd worn it anyway.",
-        "chance": 0.75
-      }
-    ],
-    "Bloodsail Swab": [
-      {
-        "item_id": "ra_gull_thimble",
-        "name": "Thimble, Pecked",
-        "category": "quest",
-        "description": "It's far too small for a gull, and he'd worn it anyway.",
-        "chance": 0.75
-      }
-    ],
-    "Ravasaur Runner": [
-      {
-        "item_id": "ra_drawer_bone",
-        "name": "Bone the Size of Your Thumb",
-        "category": "quest",
-        "description": "It fits into another one, if you know which.",
-        "chance": 0.75
-      }
-    ],
-    "Young Diemetradon": [
-      {
-        "item_id": "ra_drawer_bone",
-        "name": "Bone the Size of Your Thumb",
-        "category": "quest",
-        "description": "It fits into another one, if you know which.",
-        "chance": 0.75
-      }
-    ],
-    "Loyalist Smelter": [
-      {
-        "item_id": "ra_plate_scrap",
-        "name": "Offcut of Rune Plate",
-        "category": "quest",
-        "description": "The rune's wrong. Whoever cut it knew that it was wrong.",
+        "description": "It's a little stamp in the iron, and it means that somebody was sure.",
         "chance": 0.75
       }
     ],
@@ -18498,6 +16895,1609 @@
         "category": "quest",
         "description": "You could swear that it turned over.",
         "chance": 0.75
+      }
+    ],
+    "Looting Deserter": [
+      {
+        "item_id": "wy_ramp_board",
+        "name": "Plank Off a Lost Island",
+        "category": "quest",
+        "description": "It's got somebody's height marked on it, in pencil, going up.",
+        "chance": 0.75
+      }
+    ],
+    "Bog Creature": [
+      {
+        "item_id": "wy_red_net",
+        "name": "Knot of Red Netting",
+        "category": "quest",
+        "description": "It's the color of a boy's cap.",
+        "chance": 0.75
+      }
+    ],
+    "Mire Leech": [
+      {
+        "item_id": "wy_red_net",
+        "name": "Knot of Red Netting",
+        "category": "quest",
+        "description": "It's the color of a boy's cap.",
+        "chance": 0.75
+      }
+    ],
+    "Pool Murloc": [
+      {
+        "item_id": "wy_ledger_leaf",
+        "name": "Leaf of the Caravan's Ledger",
+        "category": "quest",
+        "description": "Half of it's in Quickfinger's hand.",
+        "chance": 0.75
+      }
+    ],
+    "Barrens Hyena": [
+      {
+        "item_id": "wy_ledger_leaf",
+        "name": "Leaf of the Caravan's Ledger",
+        "category": "quest",
+        "description": "Half of it's in Quickfinger's hand.",
+        "chance": 0.75
+      }
+    ],
+    "Seam Mite": [
+      {
+        "item_id": "wy_flour_sack",
+        "name": "Dented Bread Tin",
+        "category": "quest",
+        "description": "There's still a crust in it.",
+        "chance": 0.75
+      }
+    ],
+    "Marsh Ooze": [
+      {
+        "item_id": "wy_third_ring",
+        "name": "Mooring Ring",
+        "category": "quest",
+        "description": "It's a sound one. It was only lost.",
+        "chance": 0.75
+      }
+    ],
+    "Deep Elem Digger": [
+      {
+        "item_id": "wy_bell_metal",
+        "name": "Lump of Bell Metal",
+        "category": "quest",
+        "description": "It came through a fire, and it's still got a note in it.",
+        "chance": 0.75
+      }
+    ],
+    "Tithe Yard Legionary": [
+      {
+        "item_id": "wy_lamp_oil",
+        "name": "Flask of Good Lamp Oil",
+        "category": "quest",
+        "description": "The Ascendancy's seal is on it, and somebody's scratched it.",
+        "chance": 0.75
+      }
+    ],
+    "Stray Lens": [
+      {
+        "item_id": "wy_star_lens",
+        "name": "Lens Ground for Looking Up",
+        "category": "quest",
+        "description": "Everything through it's a little bit farther away.",
+        "chance": 0.75
+      }
+    ],
+    "Daggerspine Murloc": [
+      {
+        "item_id": "wy_hum_pearl",
+        "name": "Pearl That Isn't One",
+        "category": "quest",
+        "description": "It hums in the key of a boat.",
+        "chance": 0.75
+      }
+    ],
+    "Daggerspine Siren": [
+      {
+        "item_id": "wy_hum_pearl",
+        "name": "Pearl That Isn't One",
+        "category": "quest",
+        "description": "It hums in the key of a boat.",
+        "chance": 0.75
+      }
+    ],
+    "Azurelode Kobold": [
+      {
+        "item_id": "wy_survey_tag",
+        "name": "Surveyor's Brass Tag",
+        "category": "quest",
+        "description": "It says 'Iversen', and a number.",
+        "chance": 0.75
+      }
+    ],
+    "Kobold Tunneler": [
+      {
+        "item_id": "wy_survey_tag",
+        "name": "Surveyor's Brass Tag",
+        "category": "quest",
+        "description": "It says 'Iversen', and a number.",
+        "chance": 0.75
+      }
+    ],
+    "Crown Survey Construct": [
+      {
+        "item_id": "wy_saw_blade",
+        "name": "Broken Saw Blade",
+        "category": "quest",
+        "description": "It fits a cut in a rope to the hair.",
+        "chance": 0.75
+      }
+    ],
+    "Furrow Gnawer": [
+      {
+        "item_id": "wy_saw_blade",
+        "name": "Broken Saw Blade",
+        "category": "quest",
+        "description": "It fits a cut in a rope to the hair.",
+        "chance": 0.75
+      }
+    ],
+    "Demonspawn Grunt": [
+      {
+        "item_id": "wy_tent_hinge",
+        "name": "Mess Tent Peg",
+        "category": "quest",
+        "description": "It's got little tooth marks round the top.",
+        "chance": 0.75
+      }
+    ],
+    "Listening Hound": [
+      {
+        "item_id": "up_ram_bell",
+        "name": "Bell Off a Strayed Ram",
+        "category": "quest",
+        "description": "Each one's got a different note, so that you'll know who's coming.",
+        "chance": 0.75
+      }
+    ],
+    "Bloodsail Powder Monkey": [
+      {
+        "item_id": "up_sap_tap",
+        "name": "Bloodsail Sap Tap",
+        "category": "quest",
+        "description": "It's got a cork in it, and the cork's got teeth marks.",
+        "chance": 0.75
+      }
+    ],
+    "Unfiled Squall": [
+      {
+        "item_id": "up_small_storm",
+        "name": "Squall in a Paper Bag",
+        "category": "quest",
+        "description": "It's cross, but it's only a little one.",
+        "chance": 0.75
+      }
+    ],
+    "Rumble": [
+      {
+        "item_id": "up_small_storm",
+        "name": "Squall in a Paper Bag",
+        "category": "quest",
+        "description": "It's cross, but it's only a little one.",
+        "chance": 0.75
+      }
+    ],
+    "Gnawer Lumber-Thief": [
+      {
+        "item_id": "up_bunk_token",
+        "name": "Bunk Token",
+        "category": "quest",
+        "description": "It's a number, and somebody's scratched a smile next to it.",
+        "chance": 0.75
+      }
+    ],
+    "Gale-Rider Harpy": [
+      {
+        "item_id": "up_climb_ribbon",
+        "name": "Climber's Ribbon",
+        "category": "quest",
+        "description": "It's been rained on for thirty years, and it's still yellow.",
+        "chance": 0.75
+      }
+    ],
+    "Shelf Stalker": [
+      {
+        "item_id": "up_lens_grit",
+        "name": "Pinch of Polishing Grit",
+        "category": "quest",
+        "description": "It's finer than flour, and it's worth more.",
+        "chance": 0.75
+      }
+    ],
+    "Granite Bear": [
+      {
+        "item_id": "up_cusco_wedge",
+        "name": "Mason's Wedge",
+        "category": "quest",
+        "description": "It's been hit eleven thousand times, always in the same place.",
+        "chance": 0.75
+      }
+    ],
+    "Rimfall Jackal": [
+      {
+        "item_id": "up_wage_slip",
+        "name": "Unsigned Wage Slip",
+        "category": "quest",
+        "description": "It's for two silver and a dinner.",
+        "chance": 0.75
+      }
+    ],
+    "Lancer Recruit": [
+      {
+        "item_id": "up_lance_pin",
+        "name": "Wing Pin, Bent Back Straight",
+        "category": "quest",
+        "description": "He'd thrown it away, and then he'd gone and looked for it.",
+        "chance": 0.75
+      }
+    ],
+    "Sap-Mad Stag": [
+      {
+        "item_id": "ra_ivy_seed",
+        "name": "Pod Off the Ivy",
+        "category": "quest",
+        "description": "It's ticking at you.",
+        "chance": 0.75
+      }
+    ],
+    "Botched Experiment": [
+      {
+        "item_id": "ra_case_card",
+        "name": "Specimen Card",
+        "category": "quest",
+        "description": "It says what it is, and somebody's written 'sorry' on the back.",
+        "chance": 0.75
+      }
+    ],
+    "One of His Dogs": [
+      {
+        "item_id": "ra_noon_post",
+        "name": "Line Post, Pulled Up",
+        "category": "quest",
+        "description": "There are four initials cut in it, all in the same family's hand.",
+        "chance": 0.75
+      }
+    ],
+    "Rod-Struck Elemental": [
+      {
+        "item_id": "ra_rod_cable",
+        "name": "Length of Copper Cable",
+        "category": "quest",
+        "description": "Your teeth buzz if you hold it near them.",
+        "chance": 0.75
+      }
+    ],
+    "Spit Scavenger Crab": [
+      {
+        "item_id": "ra_gull_thimble",
+        "name": "Thimble, Pecked",
+        "category": "quest",
+        "description": "It's far too small for a gull, and he'd worn it anyway.",
+        "chance": 0.75
+      }
+    ],
+    "Bloodsail Swab": [
+      {
+        "item_id": "ra_gull_thimble",
+        "name": "Thimble, Pecked",
+        "category": "quest",
+        "description": "It's far too small for a gull, and he'd worn it anyway.",
+        "chance": 0.75
+      }
+    ],
+    "Ravasaur Runner": [
+      {
+        "item_id": "ra_drawer_bone",
+        "name": "Bone the Size of Your Thumb",
+        "category": "quest",
+        "description": "It fits into another one, if you know which.",
+        "chance": 0.75
+      }
+    ],
+    "Young Diemetradon": [
+      {
+        "item_id": "ra_drawer_bone",
+        "name": "Bone the Size of Your Thumb",
+        "category": "quest",
+        "description": "It fits into another one, if you know which.",
+        "chance": 0.75
+      }
+    ],
+    "Loyalist Smelter": [
+      {
+        "item_id": "ra_plate_scrap",
+        "name": "Offcut of Rune Plate",
+        "category": "quest",
+        "description": "The rune's wrong. Whoever cut it knew that it was wrong.",
+        "chance": 0.75
+      }
+    ],
+    "Haldarr Felsworn": [
+      {
+        "item_id": "cb_wa_brand",
+        "name": "Haldarr Fel Brand",
+        "category": "quest",
+        "icon_id": "cb_fel_brand",
+        "description": "A short iron brand with a sigil on its end that still glows faintly green when you breathe on it.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Haldarr Rogue": [
+      {
+        "item_id": "cb_wa_brand",
+        "name": "Haldarr Fel Brand",
+        "category": "quest",
+        "icon_id": "cb_fel_brand",
+        "description": "A short iron brand with a sigil on its end that still glows faintly green when you breathe on it.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Haldarr Trickster": [
+      {
+        "item_id": "cb_wa_brand",
+        "name": "Haldarr Fel Brand",
+        "category": "quest",
+        "icon_id": "cb_fel_brand",
+        "description": "A short iron brand with a sigil on its end that still glows faintly green when you breathe on it.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Autumn Timber Wolf": [
+      {
+        "item_id": "cb_wa_pelt",
+        "name": "Clean Western Pelt",
+        "category": "quest",
+        "icon_id": "cb_hide_russet",
+        "description": "A thick autumn pelt, scraped clean and rolled, smelling strongly of whatever it used to be.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Mere Thunderhide": [
+      {
+        "item_id": "cb_wa_pelt",
+        "name": "Clean Western Pelt",
+        "category": "quest",
+        "icon_id": "cb_hide_russet",
+        "description": "A thick autumn pelt, scraped clean and rolled, smelling strongly of whatever it used to be.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Ravencrest Shade": [
+      {
+        "item_id": "cb_wa_essence",
+        "name": "Grey Wisp in a Glass",
+        "category": "quest",
+        "icon_id": "cb_wisp_jar",
+        "description": "A stoppered glass with a thread of grey light turning slowly inside it, like smoke that can't decide where to go.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Shadowsong Sentinel": [
+      {
+        "item_id": "cb_wa_essence",
+        "name": "Grey Wisp in a Glass",
+        "category": "quest",
+        "icon_id": "cb_wisp_jar",
+        "description": "A stoppered glass with a thread of grey light turning slowly inside it, like smoke that can't decide where to go.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Legash Shadowcaster": [
+      {
+        "item_id": "cb_ca_fel_ash",
+        "name": "Fel-Scorched Ash",
+        "category": "quest",
+        "icon_id": "cb_ash_pouch",
+        "description": "A pinch of green-black ash that's still warm, and a little too eager to stick to your fingers.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Forlorn Imp": [
+      {
+        "item_id": "cb_ca_fel_ash",
+        "name": "Fel-Scorched Ash",
+        "category": "quest",
+        "icon_id": "cb_ash_pouch",
+        "description": "A pinch of green-black ash that's still warm, and a little too eager to stick to your fingers.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Forlorn Eredar": [
+      {
+        "item_id": "cb_ca_fel_ash",
+        "name": "Fel-Scorched Ash",
+        "category": "quest",
+        "icon_id": "cb_ash_pouch",
+        "description": "A pinch of green-black ash that's still warm, and a little too eager to stick to your fingers.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Azure Dragonspawn": [
+      {
+        "item_id": "cb_ca_scale",
+        "name": "Azure Scale",
+        "category": "quest",
+        "icon_id": "cb_scale_blue",
+        "description": "A thin blue scale that stings your palm a little, like holding a coin that's been out in a storm.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Azure Whelp": [
+      {
+        "item_id": "cb_ca_scale",
+        "name": "Azure Scale",
+        "category": "quest",
+        "icon_id": "cb_scale_blue",
+        "description": "A thin blue scale that stings your palm a little, like holding a coin that's been out in a storm.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Stormbay Tidehunter": [
+      {
+        "item_id": "cb_ca_pearl",
+        "name": "Storm Pearl",
+        "category": "quest",
+        "icon_id": "cb_pearl_storm",
+        "description": "A grey pearl with a white line through it like frozen lightning. It's cold, and it stays cold in your hand.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Stormbay Myrmidon": [
+      {
+        "item_id": "cb_ca_pearl",
+        "name": "Storm Pearl",
+        "category": "quest",
+        "icon_id": "cb_pearl_storm",
+        "description": "A grey pearl with a white line through it like frozen lightning. It's cold, and it stays cold in your hand.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Promenade Handmaiden": [
+      {
+        "item_id": "cb_ea_silver",
+        "name": "Drowned Highborne Silver",
+        "category": "quest",
+        "icon_id": "cb_highborne_silver",
+        "description": "A tarnished silver brooch, cup or comb, worked in the old Highborne style and crusted with ten thousand years of salt.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Court Tormented": [
+      {
+        "item_id": "cb_ea_silver",
+        "name": "Drowned Highborne Silver",
+        "category": "quest",
+        "icon_id": "cb_highborne_silver",
+        "description": "A tarnished silver brooch, cup or comb, worked in the old Highborne style and crusted with ten thousand years of salt.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Eldara Arcane Guardian": [
+      {
+        "item_id": "cb_ea_core",
+        "name": "Humming Arcane Core",
+        "category": "quest",
+        "icon_id": "cb_arcane_core",
+        "description": "A fist-sized lump of violet crystal that hums when you hold it, and hums louder when you put it down.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Eldara Mana Wyrm": [
+      {
+        "item_id": "cb_ea_core",
+        "name": "Humming Arcane Core",
+        "category": "quest",
+        "icon_id": "cb_arcane_core",
+        "description": "A fist-sized lump of violet crystal that hums when you hold it, and hums louder when you put it down.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Court Sentinel": [
+      {
+        "item_id": "cb_ea_core",
+        "name": "Humming Arcane Core",
+        "category": "quest",
+        "icon_id": "cb_arcane_core",
+        "description": "A fist-sized lump of violet crystal that hums when you hold it, and hums louder when you put it down.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Reef Shorecrab": [
+      {
+        "item_id": "cb_ea_brass",
+        "name": "Barnacled Brass Fitting",
+        "category": "quest",
+        "icon_id": "cb_brass_fitting",
+        "description": "A heavy brass hinge or cleat crusted with barnacles. Under the crust it's still bright, because brass doesn't care how long it's been under the sea.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Reef Hydra Hatchling": [
+      {
+        "item_id": "cb_ea_brass",
+        "name": "Barnacled Brass Fitting",
+        "category": "quest",
+        "icon_id": "cb_brass_fitting",
+        "description": "A heavy brass hinge or cleat crusted with barnacles. Under the crust it's still bright, because brass doesn't care how long it's been under the sea.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Forge Guardian": [
+      {
+        "item_id": "cb_ce_slag",
+        "name": "Bright Forge Slag",
+        "category": "quest",
+        "icon_id": "cb_forge_slag",
+        "description": "A knuckle of glassy slag that never quite stops glowing at the centre, warm in the hand an hour after it's picked up.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Ancestral Smith": [
+      {
+        "item_id": "cb_ce_slag",
+        "name": "Bright Forge Slag",
+        "category": "quest",
+        "icon_id": "cb_forge_slag",
+        "description": "A knuckle of glassy slag that never quite stops glowing at the centre, warm in the hand an hour after it's picked up.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Blacksand Scorpion": [
+      {
+        "item_id": "cb_bs_scale",
+        "name": "Ash-Dark Scale",
+        "category": "quest",
+        "icon_id": "cb_scale",
+        "description": "A thick plate of dark grey scale, rough as pumice on the outside and glassy on the inside.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Lakeshore Crocolisk": [
+      {
+        "item_id": "cb_sf_lake_hide",
+        "name": "Lakeshore Hide",
+        "category": "quest",
+        "icon_id": "cb_hide_green",
+        "description": "A heavy green hide, cold and slick on one side, that sheds water like a duck's back.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Restless Wisp": [
+      {
+        "item_id": "cb_sf_wisp_light",
+        "name": "Mote of Wisp-Light",
+        "category": "quest",
+        "icon_id": "cb_mote",
+        "description": "A soft pale light that sits in the palm like a warm pebble and doesn't cast a shadow.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Border Felhound": [
+      {
+        "item_id": "cb_sf_ichor",
+        "name": "Sealed Fel Ichor",
+        "category": "quest",
+        "icon_id": "cb_vial_green",
+        "description": "A stoppered vial of green ichor that slowly climbs the glass when nobody's watching it.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Felwood Imp": [
+      {
+        "item_id": "cb_sf_ichor",
+        "name": "Sealed Fel Ichor",
+        "category": "quest",
+        "icon_id": "cb_vial_green",
+        "description": "A stoppered vial of green ichor that slowly climbs the glass when nobody's watching it.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Dropfield Stalker": [
+      {
+        "item_id": "cb_af_salvage",
+        "name": "Fourth Anchor Gearing",
+        "category": "quest",
+        "icon_id": "cb_gear",
+        "description": "A heavy brass gear as wide as a hand, every tooth still sharp after a thousand years in the cloud.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Ascendancy Crystal-Weaver": [
+      {
+        "item_id": "cb_af_crystal",
+        "name": "Ascendancy Cut Crystal",
+        "category": "quest",
+        "icon_id": "cb_cut_crystal",
+        "description": "A long thin crystal cut to a perfect point, which hums a single note when it's tapped.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Ascendancy Bomber Construct": [
+      {
+        "item_id": "cb_af_crystal",
+        "name": "Ascendancy Cut Crystal",
+        "category": "quest",
+        "icon_id": "cb_cut_crystal",
+        "description": "A long thin crystal cut to a perfect point, which hums a single note when it's tapped.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Canopy Panther": [
+      {
+        "item_id": "cb_ts_pelt",
+        "name": "Ash-Proof Pelt",
+        "category": "quest",
+        "icon_id": "cb_hide_dark",
+        "description": "A thick dark pelt with fur so close the ash just slides off it.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Cinderslope Flame Spirit": [
+      {
+        "item_id": "cb_ts_ember",
+        "name": "Living Ember",
+        "category": "quest",
+        "icon_id": "cb_ember_tin",
+        "description": "A coal that never stops glowing, warm right through the jar it's kept in.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Ashwing Whelp": [
+      {
+        "item_id": "cb_ts_ember",
+        "name": "Living Ember",
+        "category": "quest",
+        "icon_id": "cb_ember_tin",
+        "description": "A coal that never stops glowing, warm right through the jar it's kept in.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Shadow Council Acolyte": [
+      {
+        "item_id": "cb_nf_letters",
+        "name": "Shadow Council Letter",
+        "category": "quest",
+        "icon_id": "cb_cipher_letter",
+        "description": "A folded letter in a cramped hand, written in a cipher that changes every few lines.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Shadow Council Warlock": [
+      {
+        "item_id": "cb_nf_letters",
+        "name": "Shadow Council Letter",
+        "category": "quest",
+        "icon_id": "cb_cipher_letter",
+        "description": "A folded letter in a cramped hand, written in a cipher that changes every few lines.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Jaedenar Hound Handler": [
+      {
+        "item_id": "cb_nf_letters",
+        "name": "Shadow Council Letter",
+        "category": "quest",
+        "icon_id": "cb_cipher_letter",
+        "description": "A folded letter in a cramped hand, written in a cipher that changes every few lines.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Jadefire Rogue": [
+      {
+        "item_id": "cb_nf_horn",
+        "name": "Jadefire Horn",
+        "category": "quest",
+        "icon_id": "cb_jadefire_horn",
+        "description": "A curled black horn, warm to the touch, with green light deep in the grain.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Jadefire Hellcaller": [
+      {
+        "item_id": "cb_nf_horn",
+        "name": "Jadefire Horn",
+        "category": "quest",
+        "icon_id": "cb_jadefire_horn",
+        "description": "A curled black horn, warm to the touch, with green light deep in the grain.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Rotting Worg": [
+      {
+        "item_id": "cb_wn_hide",
+        "name": "Plagued Hide",
+        "category": "quest",
+        "icon_id": "cb_hide_grey",
+        "description": "A grey hide, tough as a boot sole, that needs a week of salting before anyone will touch it.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Cinder-Script Wisp": [
+      {
+        "item_id": "cb_ab_cinder_script",
+        "name": "Scrap of Cinder-Script",
+        "category": "quest",
+        "icon_id": "cb_cinder_script",
+        "description": "A curl of thin grey ash with glowing letters on it, which fade a little every time it's read.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Bastion Shield Drone": [
+      {
+        "item_id": "cb_ab_drone_core",
+        "name": "Drone Core",
+        "category": "quest",
+        "icon_id": "cb_drone_core",
+        "description": "A palm-sized crystal in a brass cage, humming faintly and warm to the touch.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Slipway Repair-Drone": [
+      {
+        "item_id": "cb_ab_drone_core",
+        "name": "Drone Core",
+        "category": "quest",
+        "icon_id": "cb_drone_core",
+        "description": "A palm-sized crystal in a brass cage, humming faintly and warm to the touch.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Glowsac Broodmother": [
+      {
+        "item_id": "cb_dw_glowsac",
+        "name": "Sealed Glowsac",
+        "category": "quest",
+        "icon_id": "cb_lead_jar",
+        "description": "A pale sac sealed in a lead-lined jar, glowing a sick yellow-green through the little window in the lid.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Deadwind Widow": [
+      {
+        "item_id": "cb_dw_glowsac",
+        "name": "Sealed Glowsac",
+        "category": "quest",
+        "icon_id": "cb_lead_jar",
+        "description": "A pale sac sealed in a lead-lined jar, glowing a sick yellow-green through the little window in the lid.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Tarn Horror": [
+      {
+        "item_id": "cb_dw_ooze",
+        "name": "Sealed Ooze Sample",
+        "category": "quest",
+        "icon_id": "cb_lead_jar_grey",
+        "description": "A lead-lined jar of grey ooze that presses against the lid as if it wants out.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Shard Wraith": [
+      {
+        "item_id": "cb_de_shard",
+        "name": "Time-Shard",
+        "category": "quest",
+        "icon_id": "cb_time_shard",
+        "description": "A splinter of something clear and sharp, inside which a single drop of rain falls and falls and never lands.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Ballroom Phantom": [
+      {
+        "item_id": "cb_de_lace",
+        "name": "Scrap of Phantom Lace",
+        "category": "quest",
+        "icon_id": "cb_phantom_lace",
+        "description": "A scrap of grey lace you can see through, which weighs nothing and still somehow drags at the hand.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Seep Wyrm": [
+      {
+        "item_id": "cb_de_scale",
+        "name": "Seep-Proof Scale",
+        "category": "quest",
+        "icon_id": "cb_scale_pale",
+        "description": "A dull grey scale, thin as paper and stiff as tin, which the Seep slides off like rain.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Hollow Mudhorror": [
+      {
+        "item_id": "cb_de_scale",
+        "name": "Seep-Proof Scale",
+        "category": "quest",
+        "icon_id": "cb_scale_pale",
+        "description": "A dull grey scale, thin as paper and stiff as tin, which the Seep slides off like rain.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Carrion Bat": [
+      {
+        "item_id": "cb_ee_badge",
+        "name": "Tarnished Ranger Badge",
+        "category": "quest",
+        "icon_id": "cb_ranger_badge",
+        "description": "A small silver leaf on a pin, tarnished black, with a name scratched on the back.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Hearth-Bound Storm": [
+      {
+        "item_id": "cb_ff_cinder",
+        "name": "Old Forge Cinder",
+        "category": "quest",
+        "icon_id": "cb_ember_tin_dim",
+        "description": "A cinder the size of a thumb, cold on the outside and faintly warm at its heart.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Column Legionary": [
+      {
+        "item_id": "cb_ff_orders",
+        "name": "Column Orders",
+        "category": "quest",
+        "icon_id": "cb_brass_tube",
+        "description": "A slim sealed tube of brass, holding a single page of orders in a tidy Ascendancy hand.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Column Storm Caller": [
+      {
+        "item_id": "cb_ff_orders",
+        "name": "Column Orders",
+        "category": "quest",
+        "icon_id": "cb_brass_tube",
+        "description": "A slim sealed tube of brass, holding a single page of orders in a tidy Ascendancy hand.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Winterspring Snow Wolf": [
+      {
+        "item_id": "cb_wsw_pelt",
+        "name": "Winterspring Pelt",
+        "category": "quest",
+        "icon_id": "cb_hide_grey",
+        "description": "A thick white pelt with a coat your hand disappears into. Vizzle wants them without holes in the middle.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Boreal Bull Elk": [
+      {
+        "item_id": "cb_wsw_pelt",
+        "name": "Winterspring Pelt",
+        "category": "quest",
+        "icon_id": "cb_hide_grey",
+        "description": "A thick white pelt with a coat your hand disappears into. Vizzle wants them without holes in the middle.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Kel'Theril Apparition": [
+      {
+        "item_id": "cb_wsw_ward",
+        "name": "Highborne Silver",
+        "category": "quest",
+        "icon_id": "cb_highborne_silver",
+        "description": "A curl of pale elven metal with a rune cut in it. Ten thousand years in the snow and not a spot of rust.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Rot-Fed Bear": [
+      {
+        "item_id": "cb_wse_rot",
+        "name": "Sealed Rot Sample",
+        "category": "quest",
+        "icon_id": "cb_sealed_jar_plague",
+        "description": "A sealed jar holding a scraping of the Winterfall rot. It's a little darker every time you look at it.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Ice Thistle Ravager": [
+      {
+        "item_id": "cb_wse_hide",
+        "name": "East Country Hide",
+        "category": "quest",
+        "icon_id": "cb_hide",
+        "description": "A heavy hide, white or grey, with fur thick enough to lose a glove in.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Ice Thistle Patriarch": [
+      {
+        "item_id": "cb_wse_hide",
+        "name": "East Country Hide",
+        "category": "quest",
+        "icon_id": "cb_hide",
+        "description": "A heavy hide, white or grey, with fur thick enough to lose a glove in.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Muskeg Wolf": [
+      {
+        "item_id": "cb_wse_hide",
+        "name": "East Country Hide",
+        "category": "quest",
+        "icon_id": "cb_hide",
+        "description": "A heavy hide, white or grey, with fur thick enough to lose a glove in.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Frostwhisper Wraith": [
+      {
+        "item_id": "cb_wse_light",
+        "name": "Bottled Cold Light",
+        "category": "quest",
+        "icon_id": "cb_wisp_jar",
+        "description": "A stoppered jar with a drifting light in it, pale blue or white. It moves to whichever side of the glass you're on.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Winterfall Doorguard": [
+      {
+        "item_id": "cb_wsn_relic",
+        "name": "Ice-Pressed Relic",
+        "category": "quest",
+        "icon_id": "cb_cut_crystal",
+        "description": "A carved stone or a worn buckle, pressed smooth by the glacier. Nobody alive can read the carving.",
+        "chance": 0.75,
+        "callboard": true
+      },
+      {
+        "item_id": "cb_wsn_sap",
+        "name": "Pot of Black Sap",
+        "category": "quest",
+        "icon_id": "cb_lead_jar",
+        "description": "A small clay pot sealed with wax, heavy for its size. The stuff inside is thick and very cold.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Darkwhisper Doomguard": [
+      {
+        "item_id": "cb_wss_ichor",
+        "name": "Flask of Fel Ichor",
+        "category": "quest",
+        "icon_id": "cb_vial_green",
+        "description": "A stoppered glass flask of green ichor. It's eating at the cork already.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Mazthoril Whelp": [
+      {
+        "item_id": "cb_wss_scale",
+        "name": "Blue Scale",
+        "category": "quest",
+        "icon_id": "cb_scale_blue",
+        "description": "A blue scale from Mazthoril's young, so cold it frosts your gloves.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Hyjal Border Sentry": [
+      {
+        "item_id": "cb_wss_seed",
+        "name": "Border Seed",
+        "category": "quest",
+        "icon_id": "cb_living_seed",
+        "description": "A thumb-sized seed already split open and sending out a white root. It's growing in your hand.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Granite Elemental": [
+      {
+        "item_id": "cb_es_mica",
+        "name": "Kopje Mica",
+        "category": "quest",
+        "icon_id": "cb_cut_crystal",
+        "description": "A flake of glittering mica the size of a palm, peeled off a basilisk's back or knocked out of a granite elemental. It shines like a mirror nobody's cleaned.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Dreadmaul Mauler": [
+      {
+        "item_id": "cb_es_fetish",
+        "name": "Humming Storm Fetish",
+        "category": "quest",
+        "icon_id": "cb_bone_charm",
+        "description": "Feathers, teeth and copper wire bound into a knot, and it hums. Your hair stands up while you hold it.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Ridge Worg Rider": [
+      {
+        "item_id": "cb_es_pelt",
+        "name": "Thick Steppe Pelt",
+        "category": "quest",
+        "icon_id": "cb_hide_grey",
+        "description": "A grey pelt with a winter undercoat coming in, dense enough to sleep on. It smells of grass smoke.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Dreadmaul Warhound": [
+      {
+        "item_id": "cb_es_pelt",
+        "name": "Thick Steppe Pelt",
+        "category": "quest",
+        "icon_id": "cb_hide_grey",
+        "description": "A grey pelt with a winter undercoat coming in, dense enough to sleep on. It smells of grass smoke.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Kurgan Barrow-Shade": [
+      {
+        "item_id": "cb_ws_plaque",
+        "name": "Kurgan Gold Plaque",
+        "category": "quest",
+        "icon_id": "cb_highborne_silver",
+        "description": "A little gold plaque of a stag with its legs folded under it, with a thread hole at each corner. It's very old and very cold.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Burning Grass Elemental": [
+      {
+        "item_id": "cb_ws_ember",
+        "name": "Undying Ember",
+        "category": "quest",
+        "icon_id": "cb_ember_tin",
+        "description": "A coal the size of a walnut that won't go out, even in snow. It's warm through any glove and it ticks, very quietly, like it's counting.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Black Grass Hound": [
+      {
+        "item_id": "cb_ws_ash",
+        "name": "Pouch of Black Ash",
+        "category": "quest",
+        "icon_id": "cb_ash_pouch",
+        "description": "A leather pouch of ash so fine it pours like water. It doesn't smell of smoke. It smells of nothing, which is worse.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Burn Line Wraith": [
+      {
+        "item_id": "cb_ws_ash",
+        "name": "Pouch of Black Ash",
+        "category": "quest",
+        "icon_id": "cb_ash_pouch",
+        "description": "A leather pouch of ash so fine it pours like water. It doesn't smell of smoke. It smells of nothing, which is worse.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Glasshide Crawler": [
+      {
+        "item_id": "cb_sc_glass",
+        "name": "Shard of Scorch Glass",
+        "category": "quest",
+        "icon_id": "cb_vent_glass",
+        "description": "A black shard of glass with a thread of fire still moving inside it, very slowly, like a worm in amber.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Stronghold Grunt": [
+      {
+        "item_id": "cb_sc_orders",
+        "name": "Stronghold Orders",
+        "category": "quest",
+        "icon_id": "cb_cipher_letter",
+        "description": "A folded sheet of orders in an orc's cramped hand, with a great deal of underlining and one drawing of a very angry dragon.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Stronghold Shadowcaster": [
+      {
+        "item_id": "cb_sc_orders",
+        "name": "Stronghold Orders",
+        "category": "quest",
+        "icon_id": "cb_cipher_letter",
+        "description": "A folded sheet of orders in an orc's cramped hand, with a great deal of underlining and one drawing of a very angry dragon.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Stronghold Warcaller": [
+      {
+        "item_id": "cb_sc_orders",
+        "name": "Stronghold Orders",
+        "category": "quest",
+        "icon_id": "cb_cipher_letter",
+        "description": "A folded sheet of orders in an orc's cramped hand, with a great deal of underlining and one drawing of a very angry dragon.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Brine Court Scout": [
+      {
+        "item_id": "cb_or_witch_charm",
+        "name": "Quiet-Charm",
+        "category": "quest",
+        "icon_id": "cb_bone_charm",
+        "description": "A knot of shell, hair and something like scales. The water round it goes oddly still.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Spur Serpent": [
+      {
+        "item_id": "cb_or_serpent_scale",
+        "name": "Spur-Serpent Scale",
+        "category": "quest",
+        "icon_id": "cb_scale_blue",
+        "description": "A scale as hard as horn and as sharp as a hook already. Hana will finish it.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Frond Ray": [
+      {
+        "item_id": "cb_sc_gas_sac",
+        "name": "Lift-Gas Sac",
+        "category": "quest",
+        "icon_id": "cb_resin_sac",
+        "description": "A soft, bobbing sac of gas that wants to float up out of your hand.",
+        "chance": 0.75,
+        "callboard": true
+      },
+      {
+        "item_id": "cb_sc_crab_claw",
+        "name": "Sweet Crab Claw",
+        "category": "quest",
+        "icon_id": "cb_scale_red",
+        "description": "A big, sweet claw off a kelp crab, still in its shell. Marta will know what to do with it.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Murloc Bladdercaller": [
+      {
+        "item_id": "cb_sc_glow_thread",
+        "name": "Spool of Glow-Thread",
+        "category": "quest",
+        "icon_id": "cb_silk_spool",
+        "description": "A spool of the Oaren weavers' thread, still glowing faintly. It's knotted in murloc fashion, which is badly.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Hall Moray": [
+      {
+        "item_id": "cb_kh_hall_tooth",
+        "name": "Hooked Hall-Tooth",
+        "category": "quest",
+        "icon_id": "cb_bone_shard",
+        "description": "A curved tooth as sharp as glass. Skeezle has already priced it in his head.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Coilspawn": [
+      {
+        "item_id": "cb_kh_hall_tooth",
+        "name": "Hooked Hall-Tooth",
+        "category": "quest",
+        "icon_id": "cb_bone_shard",
+        "description": "A curved tooth as sharp as glass. Skeezle has already priced it in his head.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Reef Shark": [
+      {
+        "item_id": "cb_rw_supply_tin",
+        "name": "Swallowed Supply Tin",
+        "category": "quest",
+        "icon_id": "cb_ember_tin_dim",
+        "description": "A dented tin of biscuits, still sealed, that has had a very strange week.",
+        "chance": 0.75,
+        "callboard": true
+      },
+      {
+        "item_id": "cb_rw_shark_tooth",
+        "name": "Reef Shark Tooth",
+        "category": "quest",
+        "icon_id": "cb_bone_shard",
+        "description": "A triangular tooth with a saw edge. Noz will hang it over a door.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Banded Sea Krait": [
+      {
+        "item_id": "cb_rw_venom_sac",
+        "name": "Krait Venom Sac",
+        "category": "quest",
+        "icon_id": "cb_vial_green",
+        "description": "A tiny sac of clear venom. Keep it well away from your mouth.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Ledge Lionfish": [
+      {
+        "item_id": "cb_rw_venom_sac",
+        "name": "Krait Venom Sac",
+        "category": "quest",
+        "icon_id": "cb_vial_green",
+        "description": "A tiny sac of clear venom. Keep it well away from your mouth.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Bumphead Brute": [
+      {
+        "item_id": "cb_cg_lamp_pearl",
+        "name": "Stolen Lamp-Pearl",
+        "category": "quest",
+        "icon_id": "cb_pearl",
+        "description": "A small pearl that glows a steady, gentle white. It belongs in a light-post.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Brine Court Coral-Cutter": [
+      {
+        "item_id": "cb_cg_thorn_spine",
+        "name": "Crown-of-Thorns Spine",
+        "category": "quest",
+        "icon_id": "cb_finger_bone",
+        "description": "A spine as long as your hand and sharp enough to go through a shell.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Crowned Eel": [
+      {
+        "item_id": "cb_bm_eel_crown",
+        "name": "Eel's Bone Crown",
+        "category": "quest",
+        "icon_id": "cb_highborne_silver",
+        "description": "A little ridge of bone shaped like a crown. It shines up beautifully, which is the problem.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Brine Court Eelmaster": [
+      {
+        "item_id": "cb_bm_eel_crown",
+        "name": "Eel's Bone Crown",
+        "category": "quest",
+        "icon_id": "cb_highborne_silver",
+        "description": "A little ridge of bone shaped like a crown. It shines up beautifully, which is the problem.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Smoker Elemental": [
+      {
+        "item_id": "cb_gp_vent_metal",
+        "name": "Vent-Grown Metal Flake",
+        "category": "quest",
+        "icon_id": "cb_forge_slag",
+        "description": "A flake of dark metal that grew inside a living shell. It's still warm.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Whisperspawn": [
+      {
+        "item_id": "cb_lt_cold_light",
+        "name": "Cold Light",
+        "category": "quest",
+        "icon_id": "cb_wisp_jar",
+        "description": "A mote of light that's gone cold and blue. The ward-keeper says it can be warmed.",
+        "chance": 0.75,
+        "callboard": true
+      },
+      {
+        "item_id": "cb_lt_old_buckle",
+        "name": "Corroded Diving Buckle",
+        "category": "quest",
+        "icon_id": "cb_gear",
+        "description": "A buckle off a diving harness, green with age, with a maker's mark you can almost read.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Trench Horror": [
+      {
+        "item_id": "cb_lt_slime_jar",
+        "name": "Jar of Trench Slime",
+        "category": "quest",
+        "icon_id": "cb_lead_jar_grey",
+        "description": "A sealed jar of clear, very thick slime. The doctor says it's medicine.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Fire Run Scorcher": [
+      {
+        "item_id": "cb_fp_clean_slag",
+        "name": "Clean Slag",
+        "category": "quest",
+        "icon_id": "cb_forge_slag",
+        "description": "A black lump, very smooth and much too heavy. It's been melted so often that it's given up being anything but metal.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Ashfoot Ankylosaur": [
+      {
+        "item_id": "cb_fp_ash_ribs",
+        "name": "Ash-Baked Meat",
+        "category": "quest",
+        "icon_id": "cb_ash_pouch",
+        "description": "A parcel of meat that's come off the animal already cooked. It's still too hot to hold for long, and it smells wonderful.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Ridge Gorilla": [
+      {
+        "item_id": "cb_fp_ash_ribs",
+        "name": "Ash-Baked Meat",
+        "category": "quest",
+        "icon_id": "cb_ash_pouch",
+        "description": "A parcel of meat that's come off the animal already cooked. It's still too hot to hold for long, and it smells wonderful.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Gorishi Wasp": [
+      {
+        "item_id": "cb_fp_wasp_wing",
+        "name": "Silithid Wing",
+        "category": "quest",
+        "icon_id": "cb_phantom_lace",
+        "description": "A clear, stiff wing as long as your arm. It hums very quietly if you hold it up to the wind.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Gorishi Reaver": [
+      {
+        "item_id": "cb_fp_wasp_wing",
+        "name": "Silithid Wing",
+        "category": "quest",
+        "icon_id": "cb_phantom_lace",
+        "description": "A clear, stiff wing as long as your arm. It hums very quietly if you hold it up to the wind.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Understory Mossback": [
+      {
+        "item_id": "cb_us_bright_moss",
+        "name": "Bright Moss",
+        "category": "quest",
+        "icon_id": "cb_living_seed",
+        "description": "A damp handful of moss that glows a soft green, bright enough to read by if you hold it close.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Garden Moth": [
+      {
+        "item_id": "cb_us_bright_moss",
+        "name": "Bright Moss",
+        "category": "quest",
+        "icon_id": "cb_living_seed",
+        "description": "A damp handful of moss that glows a soft green, bright enough to read by if you hold it close.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Gorishi Wallbreaker": [
+      {
+        "item_id": "cb_us_fresh_resin",
+        "name": "Fresh Resin",
+        "category": "quest",
+        "icon_id": "cb_resin_sac",
+        "description": "A soft orange lump that's still warm. There's something small in the middle of it, and it looks surprised.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Gorishi Swarmer": [
+      {
+        "item_id": "cb_us_fresh_resin",
+        "name": "Fresh Resin",
+        "category": "quest",
+        "icon_id": "cb_resin_sac",
+        "description": "A soft orange lump that's still warm. There's something small in the middle of it, and it looks surprised.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Dry Wash Pincer": [
+      {
+        "item_id": "cb_sr_claw_tip",
+        "name": "Hard Claw Tip",
+        "category": "quest",
+        "icon_id": "cb_bone_shard",
+        "description": "The last inch of a digging claw. It's scratched the inside of your bag already.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Borrowed Watchman": [
+      {
+        "item_id": "cb_dd_pocket_thing",
+        "name": "Small Thing From a Pocket",
+        "category": "quest",
+        "icon_id": "cb_gear",
+        "description": "A bone button with a thread still through it. Somebody sewed it on twice, because it kept coming off.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Clay Grazer": [
+      {
+        "item_id": "cb_fm_smooth_clay",
+        "name": "Smooth Clay",
+        "category": "quest",
+        "icon_id": "cb_resin_sac",
+        "description": "A cool grey lump that takes the shape of your hand and then keeps it.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Fever-Lit Moth": [
+      {
+        "item_id": "cb_fm_peach_dust",
+        "name": "Peach-Coloured Dust",
+        "category": "quest",
+        "icon_id": "cb_vial_dust",
+        "description": "A pinch of dust that glows a little, like a lamp with a cloth over it.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Clipped Warden": [
+      {
+        "item_id": "cb_nb_blue_offcut",
+        "name": "Blue Glass Offcut",
+        "category": "quest",
+        "icon_id": "cb_cut_crystal",
+        "description": "A sliver of blue glass with one good edge. Hold it up, and the whole festival's under water.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Drowned Lamplighter": [
+      {
+        "item_id": "cb_ss_dry_wick",
+        "name": "Tin of Dry Wick",
+        "category": "quest",
+        "icon_id": "cb_ember_tin_dim",
+        "description": "A flat tin, sealed with tallow. Everything else on him was wet through, and this is bone dry.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Chained Flame": [
+      {
+        "item_id": "cb_lb_flame_wax",
+        "name": "Flame Wax",
+        "category": "quest",
+        "icon_id": "cb_mote_gold",
+        "description": "A lump of green wax that's warm all the way through. There's a thread of gold right down in the middle.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Street Constable, Second Class": [
+      {
+        "item_id": "cb_lb_page_scrap",
+        "name": "Singed Scrap of Page",
+        "category": "quest",
+        "icon_id": "cb_cinder_script",
+        "description": "Most of a sentence, brown at the edges. There's a word on it that nobody here's used in a thousand years.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Lady-in-Waiting": [
+      {
+        "item_id": "cb_rc_dance_card",
+        "name": "Old Dance Card",
+        "category": "quest",
+        "icon_id": "cb_order_slips",
+        "description": "It's a little folded card with a pencil on a thread. All of the names have been crossed out but one.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Red Glass Hound": [
+      {
+        "item_id": "cb_rc_glass_tooth",
+        "name": "Red Glass Tooth",
+        "category": "quest",
+        "icon_id": "cb_scale_red",
+        "description": "A long red tooth that rings like a wine glass if you tap it. It goes on ringing for a bit too long.",
+        "chance": 0.75,
+        "callboard": true
       }
     ]
   }
