@@ -198196,6 +198196,15 @@
         "stat_mods": {
           "attack_power": 25
         }
+      },
+      {
+        "name": "Staff on Your Foot",
+        "kind": "damage",
+        "amount": 272,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "boss_rework": "turns_pass"
       }
     ],
     "mother_suet,_who_does_the_ham": [
@@ -201273,6 +201282,15 @@
         "stat_mods": {
           "attack_power": 28
         }
+      },
+      {
+        "name": "Takes the Shine Off You",
+        "kind": "damage",
+        "amount": 301,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "boss_rework": "turns_pass"
       }
     ],
     "somebody_elses_egg": [
@@ -216002,30 +216020,37 @@
       },
       {
         "name": "Not One Step Further",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 258,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3,
-        "stat_mods": {
-          "armor": 100,
-          "magic_resistance": 60
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 100,
+            "magic_resistance": 60
+          }
         },
-        "self_only": true
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Stamps",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 258,
         "cooldown": 4,
         "mana_cost": 12,
         "school": "magic",
-        "duration": 3,
-        "stat_mods": {
-          "agility": -20,
-          "intellect": -20
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "agility": -20,
+            "intellect": -20
+          }
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Bellows",
@@ -216175,29 +216200,36 @@
       },
       {
         "name": "Runs Rings Round You",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 127,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3,
-        "stat_mods": {
-          "agility": 14
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "agility": 14
+          }
         },
-        "self_only": true
+        "boss_rework": "turns_pass"
       },
       {
         "name": "What Day Is It",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 127,
         "cooldown": 4,
         "mana_cost": 12,
         "school": "magic",
-        "duration": 3,
-        "stat_mods": {
-          "intellect": -14,
-          "spirit": -14
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "intellect": -14,
+            "spirit": -14
+          }
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Kicks Off Your Hat",
@@ -216227,30 +216259,37 @@
       },
       {
         "name": "In the Shade of the Wall",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 127,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3,
-        "stat_mods": {
-          "armor": 70,
-          "magic_resistance": 40
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 70,
+            "magic_resistance": 40
+          }
         },
-        "self_only": true
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Drips on You",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 127,
         "cooldown": 4,
         "mana_cost": 12,
         "school": "magic",
-        "duration": 3,
-        "stat_mods": {
-          "agility": -14,
-          "strength": -14
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "agility": -14,
+            "strength": -14
+          }
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Won't Go",
@@ -224313,30 +224352,37 @@
       },
       {
         "name": "Five More Minutes",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 147,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3,
-        "stat_mods": {
-          "armor": 80,
-          "magic_resistance": 50
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 80,
+            "magic_resistance": 50
+          }
         },
-        "self_only": true
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Yawns, and So Do You",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 147,
         "cooldown": 4,
         "mana_cost": 12,
         "school": "magic",
-        "duration": 3,
-        "stat_mods": {
-          "agility": -16,
-          "intellect": -16
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "agility": -16,
+            "intellect": -16
+          }
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Snaps at a Fly",
@@ -225268,30 +225314,37 @@
       },
       {
         "name": "It Said It Wouldn't Be Long",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 314,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3,
-        "stat_mods": {
-          "armor": 120,
-          "magic_resistance": 70
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 120,
+            "magic_resistance": 70
+          }
         },
-        "self_only": true
+        "boss_rework": "turns_pass"
       },
       {
         "name": "You're Letting the Draft In",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 314,
         "cooldown": 4,
         "mana_cost": 12,
         "school": "magic",
-        "duration": 3,
-        "stat_mods": {
-          "strength": -24,
-          "agility": -24
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "strength": -24,
+            "agility": -24
+          }
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Shuts the Door",
@@ -241524,30 +241577,37 @@
       },
       {
         "name": "Seven Sons' Watch",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 244,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3,
-        "stat_mods": {
-          "armor": 80,
-          "magic_resistance": 50
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 80,
+            "magic_resistance": 50
+          }
         },
-        "self_only": true
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Bellow",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 244,
         "cooldown": 4,
         "mana_cost": 12,
         "school": "magic",
-        "duration": 3,
-        "stat_mods": {
-          "attack_power": -30,
-          "strength": -16
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": -30,
+            "strength": -16
+          }
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Hooves in the Rock",
@@ -241822,29 +241882,36 @@
       },
       {
         "name": "Another Skin of Lime",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 329,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3,
-        "stat_mods": {
-          "armor": 95,
-          "magic_resistance": 60
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 95,
+            "magic_resistance": 60
+          }
         },
-        "self_only": true
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Mud to the Waist",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 329,
         "cooldown": 4,
         "mana_cost": 12,
         "school": "magic",
-        "duration": 3,
-        "stat_mods": {
-          "agility": -22
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "agility": -22
+          }
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Leans Out Over You",
@@ -242025,30 +242092,37 @@
       },
       {
         "name": "Friday, and a Full Moon",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 328,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3,
-        "stat_mods": {
-          "attack_power": 34,
-          "armor": 60
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 34,
+            "armor": 60
+          }
         },
-        "self_only": true
+        "boss_rework": "turns_pass"
       },
       {
         "name": "It Looks at You",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 328,
         "cooldown": 4,
         "mana_cost": 12,
         "school": "magic",
-        "duration": 3,
-        "stat_mods": {
-          "strength": -20,
-          "agility": -20
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "strength": -20,
+            "agility": -20
+          }
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Turns, and Comes Again",
@@ -242248,30 +242322,37 @@
       },
       {
         "name": "Stone to the Shoulder",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 96,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3,
-        "stat_mods": {
-          "armor": 55,
-          "magic_resistance": 30
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 55,
+            "magic_resistance": 30
+          }
         },
-        "self_only": true
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Bellows at the Sun",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 96,
         "cooldown": 4,
         "mana_cost": 12,
         "school": "magic",
-        "duration": 3,
-        "stat_mods": {
-          "attack_power": -14,
-          "agility": -9
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": -14,
+            "agility": -9
+          }
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Drags Its Leg",
@@ -242472,29 +242553,36 @@
       },
       {
         "name": "Grows Back",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 127,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3,
-        "stat_mods": {
-          "armor": 70,
-          "magic_resistance": 40
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 70,
+            "magic_resistance": 40
+          }
         },
-        "self_only": true
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Knee-Deep and Rising",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 127,
         "cooldown": 4,
         "mana_cost": 12,
         "school": "magic",
-        "duration": 3,
-        "stat_mods": {
-          "agility": -14
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "agility": -14
+          }
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "A Tree Comes With It",
@@ -242697,30 +242785,37 @@
       },
       {
         "name": "First to Eat",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 140,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3,
-        "stat_mods": {
-          "attack_power": 16,
-          "armor": 30
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 16,
+            "armor": 30
+          }
         },
-        "self_only": true
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Laughs, and You Don't",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 140,
         "cooldown": 4,
         "mana_cost": 12,
         "school": "magic",
-        "duration": 3,
-        "stat_mods": {
-          "strength": -15,
-          "agility": -15
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "strength": -15,
+            "agility": -15
+          }
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Eighty Teeth's Worth",
@@ -242751,29 +242846,36 @@
       },
       {
         "name": "Hide Like a Wagon Tire",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 140,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3,
-        "stat_mods": {
-          "armor": 80,
-          "magic_resistance": 40
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 80,
+            "magic_resistance": 40
+          }
         },
-        "self_only": true
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Tramples Your Feet",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 140,
         "cooldown": 4,
         "mana_cost": 12,
         "school": "magic",
-        "duration": 3,
-        "stat_mods": {
-          "agility": -16
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "agility": -16
+          }
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Swings Round on You",
@@ -242976,29 +243078,36 @@
       },
       {
         "name": "Hasn't Got a Scratch on It",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 202,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3,
-        "stat_mods": {
-          "armor": 90,
-          "magic_resistance": 50
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 90,
+            "magic_resistance": 50
+          }
         },
-        "self_only": true
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Pulls at Your Buckles",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 202,
         "cooldown": 4,
         "mana_cost": 12,
         "school": "magic",
-        "duration": 3,
-        "stat_mods": {
-          "agility": -18
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "agility": -18
+          }
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Still Hot in the Middle",
@@ -243178,30 +243287,37 @@
       },
       {
         "name": "Sitting on an Egg",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 244,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3,
-        "stat_mods": {
-          "attack_power": 26,
-          "armor": 50
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 26,
+            "armor": 50
+          }
         },
-        "self_only": true
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Booms",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 244,
         "cooldown": 4,
         "mana_cost": 12,
         "school": "magic",
-        "duration": 3,
-        "stat_mods": {
-          "intellect": -20,
-          "strength": -20
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "intellect": -20,
+            "strength": -20
+          }
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Runs Straight Over You",
@@ -245185,29 +245301,36 @@
       },
       {
         "name": "Ten Million Years of Ash",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 302,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3,
-        "stat_mods": {
-          "armor": 90,
-          "magic_resistance": 50
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 90,
+            "magic_resistance": 50
+          }
         },
-        "self_only": true
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Dust in Your Eyes",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 302,
         "cooldown": 4,
         "mana_cost": 12,
         "school": "magic",
-        "duration": 3,
-        "stat_mods": {
-          "agility": -20
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "agility": -20
+          }
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Somebody's Stair",
@@ -245440,30 +245563,37 @@
       },
       {
         "name": "Only Opens From the Inside",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 317,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3,
-        "stat_mods": {
-          "armor": 110,
-          "magic_resistance": 70
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 110,
+            "magic_resistance": 70
+          }
         },
-        "self_only": true
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Your Hand's in the Slot",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 317,
         "cooldown": 4,
         "mana_cost": 12,
         "school": "magic",
-        "duration": 3,
-        "stat_mods": {
-          "agility": -24,
-          "strength": -24
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "agility": -24,
+            "strength": -24
+          }
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Grinds in the Groove",
@@ -245643,29 +245773,36 @@
       },
       {
         "name": "Smudged",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 328,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3,
-        "stat_mods": {
-          "agility": -26,
-          "attack_power": -30
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "agility": -26,
+            "attack_power": -30
+          }
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Goes Back Over the Lines",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 328,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3,
-        "stat_mods": {
-          "armor": 100
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 100
+          }
         },
-        "self_only": true
+        "boss_rework": "turns_pass"
       }
     ],
     "hidden_the_second_light": [
