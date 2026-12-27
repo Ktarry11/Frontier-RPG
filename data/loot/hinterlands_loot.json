@@ -82,10 +82,13 @@
       "rarity": "rare",
       "required_level": 50,
       "primary_stats": {
-        "strength": 13,
-        "agility": 13
+        "strength": 8,
+        "agility": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 15,
+        "crit_chance_physical": 5
+      },
       "armor_type": "cloth",
       "armor_value": 53,
       "stat_template": "agi_physical",

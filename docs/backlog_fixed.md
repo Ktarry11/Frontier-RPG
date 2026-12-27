@@ -12,7 +12,7 @@ Secrets stay counts and names only here too.
 
 - **Mythic +2, +3 and +4** in all 109 dungeons with a wing: item level 78, 80 and 82, opened one at a time by beating the wing, picked at the door. Crowns raise mythic gear up to the highest key you've beaten (`docs/mythic_keys.md`). Guard: `qa_mythic_keys`.
 - **Heroic and mythic bosses were about to drop their ordinary items**: the raid difficulties' "normal" was read as a difficulty in dungeons too. Caught by `qa_mythic` before it went out; `qa_heroic` asks the way a fight does now.
-- **16 more prestige quests, in the cities** (`tools/city_roads.py`): six in Orgrimmar, six in the Undercity and four in Aurelion, at prestige 1, 3, 5 and 10. 269 in all.
+- **24 more prestige quests**: 16 in the cities (`tools/city_roads.py`: six in Orgrimmar, six in the Undercity, four in Aurelion) and eight dungeons gone back into (`tools/deep_ends.py`), at prestige 1 to 10. 277 in all.
 - Four new zones grew herbs that don't exist, two of their trainers taught trades that don't exist, one wing's way out was painted over by a door, and the Tideweaver's damage trinket left out the spell that Tempest casts most.
 
 ## 27 Dec 2026 (prestige-only zones: Prestige 1 finished, Prestige 5 begun)

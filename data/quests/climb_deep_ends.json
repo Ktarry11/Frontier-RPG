@@ -1,0 +1,652 @@
+{
+ "_notes": "Written by tools/build_climb_story.py from tools/deep_ends.py. A prestige never resets these, and `prestige` is how many of them it takes to see each one.",
+ "quests": [
+  {
+   "quest_id": "de_understudies",
+   "title": "The Matinee",
+   "giver_npc_id": "qk_king",
+   "zone": "quiet_kingdom",
+   "level_min": 15,
+   "level_max": 19,
+   "prestige": 2,
+   "description": "I'd got as far as the baker. I'm going down the whole line, you know, I say good morning and I ask them who they are. I'd just got to the baker, and I heard the bells, and I thought, that's odd, that sounds like mine.\n\nThey've put it on again. It's the same funeral. It was very popular, they tell me. The poor man's back in my chair, and he didn't want to be, because he told me so himself, he'd got a job painting fences. There's a herald announcing nobody, and the committee's sold *tickets*. I can't have it. I've got four hundred people still to meet, and I can't be hearing my own bells all day.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "The Herald of Nobody in Particular",
+     "count": 1,
+     "zone": "kings_second_funeral"
+    },
+    {
+     "type": "kill_boss",
+     "target": "The Stand-In",
+     "count": 1,
+     "zone": "kings_second_funeral"
+    }
+   ],
+   "accept_text": "Go easy on the actor. Tell him that it closed, and that he was very good.",
+   "turn_in_text": "He's come out with his coat on. He walked right down the line until he got to me, and I said good morning, and I asked him who he was.\n\nHe had to think about it! He's going to come back tomorrow and tell me.",
+   "next_quest_id": null,
+   "reward_exp": 3555,
+   "reward_gold": 14400,
+   "unique_item_defs": [
+    {
+     "name": "Ticket to a Funeral",
+     "slot": "neck",
+     "item_level": 22,
+     "rarity": "rare",
+     "required_level": 19,
+     "primary_stats": {
+      "intellect": 4,
+      "stamina": 4
+     },
+     "secondary_stats": {
+      "spell_power": 4.8
+     },
+     "stat_template": "int_caster"
+    },
+    {
+     "name": "Fence-Painter's Gloves",
+     "slot": "hands",
+     "item_level": 22,
+     "rarity": "rare",
+     "required_level": 19,
+     "primary_stats": {
+      "strength": 6,
+      "agility": 6
+     },
+     "secondary_stats": {},
+     "armor_type": "leather",
+     "armor_value": 49,
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "Herald's Dented Bell",
+     "slot": "off_hand",
+     "item_level": 22,
+     "rarity": "rare",
+     "required_level": 19,
+     "weapon_type": "shield",
+     "primary_stats": {
+      "stamina": 10
+     },
+     "armor_value": 224,
+     "block_value": 26,
+     "stat_template": "str_physical"
+    }
+   ],
+   "gear_reward_gear_level": 22,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "de_return_to_sender",
+   "title": "It Went to Work Without Him",
+   "giver_npc_id": "un_doorman",
+   "zone": "long_address",
+   "level_min": 28,
+   "level_max": 32,
+   "prestige": 3,
+   "description": "You told me that there was nobody in that uniform. I've thought about it every day since. I watch every old man who goes past with no hat on, and I say good evening, in case.\n\nWell, the lamp's on up there again. It's sat back down at the desk. The coat did forty years with him in it, and I suppose that it doesn't know how to do anything else. It's stamping things. It's stamping things that haven't been *sent* yet, and there's a letter in the Chain that says that I'll be sorry if I don't pass it on to seven people. I don't know seven people. Would you go up? I'd like that coat brought down here, where I can look after it.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "The Chain Letter",
+     "count": 1,
+     "zone": "dead_letter_office"
+    },
+    {
+     "type": "kill_boss",
+     "target": "The Postmaster General",
+     "count": 1,
+     "zone": "dead_letter_office"
+    }
+   ],
+   "accept_text": "Mind the hat. I'd like to have the hat, if it's all the same.",
+   "turn_in_text": "I've put it on the hook behind my door, with a bit of cedar in the pocket. It kept twitching for the first hour. I read it the post, and it settled down.\n\nThere was an old fellow stopped outside tonight. He'd no hat on. He looked in at the coat for a good long time, and he said, 'You've got that hanging nicely,' and he went off up the road, whistling.",
+   "next_quest_id": null,
+   "reward_exp": 6480,
+   "reward_gold": 26880,
+   "unique_item_defs": [
+    {
+     "name": "Hat With Nobody Under It",
+     "slot": "head",
+     "item_level": 35,
+     "rarity": "rare",
+     "required_level": 32,
+     "primary_stats": {
+      "intellect": 7,
+      "spirit": 7
+     },
+     "secondary_stats": {
+      "healing_power": 18.7
+     },
+     "armor_type": "cloth",
+     "armor_value": 48,
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Stamp That Came Down Hard",
+     "slot": "main_hand",
+     "item_level": 35,
+     "rarity": "rare",
+     "required_level": 32,
+     "weapon_type": "mace_1h",
+     "primary_stats": {
+      "strength": 10,
+      "stamina": 12
+     },
+     "secondary_stats": {
+      "defense_rating": 6.2
+     },
+     "weapon_damage_min": 64,
+     "weapon_damage_max": 87,
+     "attack_speed": 2.6,
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Seventh Copy",
+     "slot": "off_hand",
+     "item_level": 35,
+     "rarity": "rare",
+     "required_level": 32,
+     "primary_stats": {
+      "intellect": 8,
+      "stamina": 8
+     },
+     "secondary_stats": {
+      "spell_power": 10.5
+     },
+     "stat_template": "int_caster"
+    }
+   ],
+   "gear_reward_gear_level": 35,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "de_lie_down",
+   "title": "Teaching It to Lie Down",
+   "giver_npc_id": "lsh_noon",
+   "zone": "long_shadow",
+   "level_min": 31,
+   "level_max": 35,
+   "prestige": 2,
+   "description": "I told it about the calf. It sat down, and it was very good about it, and we've had some nice evenings, the two of us. I bring my sewing.\n\nIt's getting up again. I don't think that it means any harm. I think that it's like my husband was, at the end. He'd *know*, and then he'd wake up in the night and he wouldn't know, and he'd be looking for his boots, because he'd left somebody out in the snow. I'd have to tell him all over again. They say that the first time's the worst. I'd say that it's the tenth, because you're the only one who's tired. I can't do it by myself tonight. That stone's come out of the boot again too, and it's rolling about in there.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "The Stone From His Boot",
+     "count": 1,
+     "zone": "drovers_rest"
+    },
+    {
+     "type": "kill_boss",
+     "target": "The Long Shadow, Getting Up",
+     "count": 1,
+     "zone": "drovers_rest"
+    }
+   ],
+   "accept_text": "Once it's sat down, hold still for a bit. It likes to know that somebody's there.",
+   "turn_in_text": "It's lying down. I told it about the calf, and it put its hand over its face, just as it did before, and I said, I know, I know.\n\nI've moved my chair in there. It isn't so dark, once you've got your eye in. If it's going to keep on getting up, then it ought to be able to see me from where it's lying.",
+   "next_quest_id": null,
+   "reward_exp": 7155,
+   "reward_gold": 29760,
+   "unique_item_defs": [
+    {
+     "name": "Ayasha's Second-Best Needle",
+     "slot": "main_hand",
+     "item_level": 38,
+     "rarity": "rare",
+     "required_level": 35,
+     "weapon_type": "dagger",
+     "primary_stats": {
+      "strength": 13,
+      "agility": 13
+     },
+     "secondary_stats": {},
+     "weapon_damage_min": 69,
+     "weapon_damage_max": 94,
+     "attack_speed": 1.7,
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "Chair Moved In Closer",
+     "slot": "off_hand",
+     "item_level": 38,
+     "rarity": "rare",
+     "required_level": 35,
+     "primary_stats": {
+      "intellect": 8,
+      "spirit": 8
+     },
+     "secondary_stats": {
+      "healing_power": 20.3
+     },
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "One Stitch, Holding",
+     "slot": "waist",
+     "item_level": 38,
+     "rarity": "rare",
+     "required_level": 35,
+     "primary_stats": {
+      "strength": 9,
+      "stamina": 11
+     },
+     "secondary_stats": {
+      "defense_rating": 5.5
+     },
+     "armor_type": "mail",
+     "armor_value": 138,
+     "stat_template": "str_physical"
+    }
+   ],
+   "gear_reward_gear_level": 38,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "de_eighty_percent",
+   "title": "Eighty Percent Chance of Finch",
+   "giver_npc_id": "slk_porter",
+   "zone": "thunderhead",
+   "level_min": 46,
+   "level_max": 50,
+   "prestige": 3,
+   "description": "He'd had such a nice time being wrong. He came down here every night for a month and told me what it was going to do tomorrow, and it never once did it, and we laughed until we had to hold on to the table.\n\nThen she sent for him. Director Fayre, who only does Fine. She said that the public had complained. They want to know where they are, she said, and he's soft, he can't bear to let people down. So he's gone back up to that Chart Room and he's picked up the pointer, and it's been bright and dry with a light breeze for *nineteen days*. The barley's dying. He's up there knowing it, and he can't put the thing down.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "Director Fayre, Who Only Does Fine",
+     "count": 1,
+     "zone": "weather_house"
+    },
+    {
+     "type": "kill_boss",
+     "target": "The Forecaster, Who's Never Wrong",
+     "count": 1,
+     "zone": "weather_house"
+    }
+   ],
+   "accept_text": "Leave the window open behind you. That's what did it, the last time.",
+   "turn_in_text": "Do you hear that? That's on the *roof*, that is. That's coming down in rods.\n\nHe's given me the pointer to keep. I've got it holding up my beans. He said that there'd be a fine spell by Thursday, and then he licked his finger and he put it up in the air, and he said, 'Or there won't.'",
+   "next_quest_id": null,
+   "reward_exp": 10530,
+   "reward_gold": 44160,
+   "unique_item_defs": [
+    {
+     "name": "Bean Pole With Gradations",
+     "slot": "two_hand",
+     "item_level": 53,
+     "rarity": "rare",
+     "required_level": 50,
+     "weapon_type": "staff",
+     "primary_stats": {
+      "intellect": 35,
+      "stamina": 35
+     },
+     "secondary_stats": {
+      "spell_power": 28.6
+     },
+     "weapon_damage_min": 51,
+     "weapon_damage_max": 69,
+     "attack_speed": 3.2,
+     "stat_template": "int_caster"
+    },
+    {
+     "name": "Oilskin for Thursday",
+     "slot": "back",
+     "item_level": 53,
+     "rarity": "rare",
+     "required_level": 50,
+     "primary_stats": {
+      "strength": 13,
+      "agility": 13
+     },
+     "secondary_stats": {},
+     "armor_type": "cloth",
+     "armor_value": 53,
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "Or There Won't",
+     "slot": "ring",
+     "item_level": 53,
+     "rarity": "rare",
+     "required_level": 50,
+     "primary_stats": {
+      "intellect": 8,
+      "spirit": 8
+     },
+     "secondary_stats": {
+      "healing_power": 20.6
+     },
+     "stat_template": "spi_healer"
+    }
+   ],
+   "gear_reward_gear_level": 53,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "de_one_more_count",
+   "title": "Thirty Thousand and One",
+   "giver_npc_id": "lsk_count",
+   "zone": "low_sky",
+   "level_min": 49,
+   "level_max": 53,
+   "prestige": 5,
+   "description": "I wrote it in the book, what you said that you'd have told him. It's on the last line, where the number goes. I look at it when I can't get off to sleep.\n\nHe's started again. I knew before anybody told me. I was lying there with the window open, and I found that I was counting along. He's back at the glass, and he's gone right back to one, because somebody left the lid off a jar, and it's put his figures out. I resigned from that place. I've got a letter that says so. But I keep on thinking of him up there, and nobody to hold the lamp. I'll come as far as the door with you. I don't think I can do the stairs.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "The Jar That Was Left Open",
+     "count": 1,
+     "zone": "cabinet_of_stars"
+    },
+    {
+     "type": "kill_boss",
+     "target": "The Astronomer Royal, Still Counting",
+     "count": 1,
+     "zone": "cabinet_of_stars"
+    }
+   ],
+   "accept_text": "If he gets to a round number, he'll look pleased. Wait until after that.",
+   "turn_in_text": "I did do the stairs, in the end. You were ahead of me, so you'll not have seen.\n\nI held the lamp for him. He didn't know me, but he said, 'Thank you, Slate,' like you'd say it to a chair that's always been there. Then he let me do one. I pointed at it, and I said, 'That one,' and he wrote it down.",
+   "next_quest_id": null,
+   "reward_exp": 11205,
+   "reward_gold": 47040,
+   "unique_item_defs": [
+    {
+     "name": "Slate's Letter of Resignation",
+     "slot": "off_hand",
+     "item_level": 56,
+     "rarity": "rare",
+     "required_level": 53,
+     "primary_stats": {
+      "intellect": 13,
+      "stamina": 13
+     },
+     "secondary_stats": {
+      "spell_power": 16.8
+     },
+     "stat_template": "int_caster"
+    },
+    {
+     "name": "Boots That Did the Stairs",
+     "slot": "feet",
+     "item_level": 56,
+     "rarity": "rare",
+     "required_level": 53,
+     "primary_stats": {
+      "intellect": 9,
+      "spirit": 9
+     },
+     "secondary_stats": {
+      "healing_power": 24.4
+     },
+     "armor_type": "cloth",
+     "armor_value": 63,
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Jar Lid, Screwed Down",
+     "slot": "neck",
+     "item_level": 56,
+     "rarity": "rare",
+     "required_level": 53,
+     "primary_stats": {
+      "strength": 12,
+      "stamina": 14
+     },
+     "secondary_stats": {
+      "defense_rating": 7.2
+     },
+     "stat_template": "str_physical"
+    }
+   ],
+   "gear_reward_gear_level": 56,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "de_read_the_names",
+   "title": "The Names That Weren't on the List",
+   "giver_npc_id": "au_councillor_memory",
+   "zone": "aurelion",
+   "level_min": 56,
+   "level_max": 60,
+   "prestige": 5,
+   "description": "I stood up and I read them out. It took four hours. I'd thought that there'd be shouting. There wasn't a sound. When I sat down, an old man at the back got to his feet, and he said one more name, and he asked me why it hadn't been on my list.\n\nI didn't have it. I've got nine hundred years of records, and I had to tell him that. Since then there've been forty more. They come to the door in the evening, and they give me a name, and they go away. The Oubliette's turnkeys have shut themselves back in down there, and the Head Turnkey keeps a book of his own. He writes down everybody that he's ever locked a door on. I want that book. I'll read it out if it takes me a week.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "Head Turnkey Jory Crask",
+     "count": 1,
+     "zone": "oubliette"
+    },
+    {
+     "type": "kill_boss",
+     "target": "Proctor Aldine Sere",
+     "count": 1,
+     "zone": "oubliette"
+    }
+   ],
+   "accept_text": "Don't read it yourself, on the way back up. You'd want to stop and sit down.",
+   "turn_in_text": "They're all here. He'd got lovely handwriting. He wrote down what each one of them was wearing.\n\nI've sent for the old man. His wife's on the ninth page. She'd a green scarf, it says. He told me that he'd forgotten the scarf. I'm going to begin with her.",
+   "next_quest_id": null,
+   "reward_exp": 12780,
+   "reward_gold": 53760,
+   "unique_item_defs": [
+    {
+     "name": "Green Scarf, Ninth Page",
+     "slot": "neck",
+     "item_level": 63,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "intellect": 12,
+      "spirit": 12
+     },
+     "secondary_stats": {
+      "healing_power": 24.4
+     },
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Crask's Ring of Keys",
+     "slot": "waist",
+     "item_level": 63,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "strength": 20,
+      "agility": 20
+     },
+     "secondary_stats": {},
+     "armor_type": "leather",
+     "armor_value": 162,
+     "stat_template": "agi_physical"
+    },
+    {
+     "name": "Four Hours Standing",
+     "slot": "feet",
+     "item_level": 63,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "strength": 17,
+      "stamina": 20
+     },
+     "secondary_stats": {
+      "defense_rating": 9.2
+     },
+     "armor_type": "plate",
+     "armor_value": 389,
+     "stat_template": "str_physical"
+    }
+   ],
+   "gear_reward_gear_level": 63,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "de_the_glow_again",
+   "title": "Page Fourteen",
+   "giver_npc_id": "rq_ellen_thwaite",
+   "zone": "aridens_watch",
+   "level_min": 59,
+   "level_max": 60,
+   "prestige": 3,
+   "description": "Page fourteen's still in the drawer. That's the page for if you don't come back. He wrote it for the first trip, and I wouldn't let him throw it out, because it's got such a nice thing in it about me.\n\nHe needs one more jar. He's gone over all of the readings, and there's a number that doesn't sit right, and he won't sleep until it does. It's a long way down, and something's got in there and it's drinking the light out of the samples, so whatever he puts down turns out to be nothing by the morning. He was going to go himself. He'd got as far as his hat. I've hidden the hat. Would you do it, and not tell him that I asked?",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "Archivist Nine",
+     "count": 1,
+     "zone": "exclusion_zone"
+    },
+    {
+     "type": "kill_boss",
+     "target": "The Glow-Eater",
+     "count": 1,
+     "zone": "exclusion_zone:_the_reactor_hall"
+    }
+   ],
+   "accept_text": "There's a sandwich in with the jars. It's for you, it's not a sample.",
+   "turn_in_text": "It sits right. He's written it in, and he's ruled a line under it, and he's asleep with his face on the bench.\n\nI took page fourteen out of the drawer and I read it over again. I think that I'll tell him I kept it. I'd like him to say it with his mouth.",
+   "next_quest_id": null,
+   "reward_exp": 13455,
+   "reward_gold": 56640,
+   "unique_item_defs": [
+    {
+     "name": "Hidden Hat",
+     "slot": "head",
+     "item_level": 65,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "intellect": 24,
+      "stamina": 24
+     },
+     "secondary_stats": {
+      "spell_power": 19.5
+     },
+     "armor_type": "cloth",
+     "armor_value": 111,
+     "stat_template": "int_caster"
+    },
+    {
+     "name": "Ruled Line",
+     "slot": "main_hand",
+     "item_level": 65,
+     "rarity": "rare",
+     "required_level": 60,
+     "weapon_type": "sword_1h",
+     "primary_stats": {
+      "strength": 23,
+      "stamina": 27
+     },
+     "secondary_stats": {
+      "defense_rating": 11.6
+     },
+     "weapon_damage_min": 136,
+     "weapon_damage_max": 185,
+     "attack_speed": 2.4,
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Not-a-Sample Pouch",
+     "slot": "waist",
+     "item_level": 65,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "strength": 23,
+      "agility": 23
+     },
+     "secondary_stats": {},
+     "armor_type": "leather",
+     "armor_value": 182,
+     "stat_template": "agi_physical"
+    }
+   ],
+   "gear_reward_gear_level": 65,
+   "gear_reward_rarity": "rare"
+  },
+  {
+   "quest_id": "de_good_evening",
+   "title": "Somebody Said Good Evening",
+   "giver_npc_id": "chd_elder",
+   "zone": "cenarion_hold",
+   "level_min": 60,
+   "level_max": 60,
+   "prestige": 10,
+   "description": "I sat here on this wall and I listened to nothing, and I told you that I'd thought I'd be pleased. That was a good while ago. I've got used to it since. I've even got to like it.\n\nLast night somebody wished me a good evening. It was in my own voice. It sounded a bit older than I remembered, and it was tired, and it had got the tune of it just right. I'd said it back before I could stop myself. So the Throat's filling up again, and I'm sending you down there again, and I'm the one who's been feeding it. There's a clerk down there who writes down all the words that come in. I'd like to know how many of them were mine.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "Clerk Ossik",
+     "count": 1,
+     "zone": "hives_throat"
+    },
+    {
+     "type": "kill_boss",
+     "target": "The Low Note",
+     "count": 1,
+     "zone": "hives_throat"
+    }
+   ],
+   "accept_text": "Don't talk to one another down there. Nod, if you've got to.",
+   "turn_in_text": "He'd kept them all on the one shelf. There are three hundred and six, and every single one of them is 'good evening'.\n\nI've thought about what to do. I'm going to go in and have my supper with the others. There's a girl in the kitchen who always says it to me, and I've only ever grunted.",
+   "next_quest_id": null,
+   "reward_exp": 0,
+   "reward_gold": 57600,
+   "unique_item_defs": [
+    {
+     "name": "Three Hundred and Seventh",
+     "slot": "ring",
+     "item_level": 68,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "intellect": 18,
+      "spirit": 18
+     },
+     "secondary_stats": {
+      "healing_power": 26.4
+     },
+     "stat_template": "spi_healer"
+    },
+    {
+     "name": "Nod If You've Got To",
+     "slot": "head",
+     "item_level": 68,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "strength": 26,
+      "stamina": 32
+     },
+     "secondary_stats": {
+      "defense_rating": 20
+     },
+     "armor_type": "plate",
+     "armor_value": 637,
+     "stat_template": "str_physical"
+    },
+    {
+     "name": "Ossik's Shelf Label",
+     "slot": "neck",
+     "item_level": 68,
+     "rarity": "rare",
+     "required_level": 60,
+     "primary_stats": {
+      "strength": 24,
+      "agility": 24
+     },
+     "secondary_stats": {},
+     "stat_template": "agi_physical"
+    }
+   ],
+   "gear_reward_gear_level": 68,
+   "gear_reward_rarity": "rare"
+  }
+ ]
+}
