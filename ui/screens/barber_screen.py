@@ -16,6 +16,7 @@ from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_GOLD
 from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
 from ui import backdrops as _bd
+from ui import kit
 
 FACINGS = ("down", "left", "right", "up")
 
@@ -88,17 +89,18 @@ class BarberScreen(BaseScreen):
         from ui.sprite_loader import get_npc_sprite
         from world.race_registry import sprite_base_path, get_race
         _bd.fill(screen, "menu_armoury", (18, 15, 22))
+        kit.panel(screen, pygame.Rect(2, 2, SCREEN_WIDTH - 4, SCREEN_HEIGHT - 4), "case", 0.36, shadow=False, clasp=False, sheer=90)
         self.hits = []
         p = self.state_manager.player
         race_id, gender_id = getattr(p, "race", None), getattr(p, "gender", None)
         race = get_race(race_id)
-        self.renderer.draw_text(screen, "THE BARBER'S CHAIR", (SCREEN_WIDTH // 2 - 150, 30), size="large", color=COLOR_GOLD)
+        kit.heading(self.renderer, screen, "The Barber's Chair", (34, 18))
         why = ("The look this character wore isn't in the game any more. Pick a new face; everything else stays as "
                "it is." if self.forced else "Pick a new face. Everything else stays as it is.")
         for i, line in enumerate(self.renderer.wrap_text(why, SCREEN_WIDTH - 200)[:2]):
-            self.renderer.draw_text(screen, line, (100, 82 + i * 22), color=(190, 185, 200))
+            self.renderer.draw_text(screen, line, (36, 62 + i * 22), color=(190, 185, 200))
         if not self.looks:
-            self.renderer.draw_text(screen, "There are no looks to pick for this race.", (100, 160), color=(230, 150, 130))
+            self.renderer.draw_text(screen, "There are no looks to pick for this race.", (36, 120), color=(230, 150, 130))
             return
         base = sprite_base_path(race_id, gender_id, self.looks[self.pick])
         th = int(SCREEN_HEIGHT * 0.36)

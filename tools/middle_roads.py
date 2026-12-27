@@ -47,6 +47,12 @@ QUESTS = [
       [kill("Twilight Acolyte", 6, "ashenvale_east"), kill("Twilight Geomancer", 6, "ashenvale_east")],
       "Knock before you go in. It costs you nothin'.",
       "Hush now an' listen, mon. I don't hear a t'ing, do you?\n\nNo, wait, dere's one of dem. He say, he say t'ank you. He say you got heavy boots."),
+    q("red_gate", "The Gate That's Only a Gate", "splintertree_watch_sentry", "splintertree_post", 21, 1,
+      "You been round de whole t'ing once an' you come back to de start. I can see it on you, mon. So I got a question.\n\nDere's a red gate standin' in de trees, down in de south-west. It ain't got a fence. I walk t'rough it, I'm still in Ashenvale. Urzok walk t'rough it, he's still in Ashenvale. An' den I see an old human woman in white, wit' a stick an' a little bell, an' she come *out* of it, an' she look at me, an' she say good mornin'. "
+      "I t'ink it only open for somebody who already been round. Go an' see, would you? If I'm right den I want to know what's in dere. If I'm wrong den I ain't goin' to tell nobody dat I asked.",
+      [{"type": "steps", "zone": "ashenvale_east", "label": "Look at the red gate in Ashenvale", "spots": [{"x": 62, "y": 176, "r": 3, "text": "It's an old red gate, and it's got moss on it. You look through it. There aren't any ash trees on the other side. There's a road, and it's going off to the left."}]}],
+      "If you ain't back by mornin', I'm goin' to say dat you went fishin'.",
+      "You came in by the gate? Good. Then you've been round before, or it wouldn't have let you. I'm the first stamp. Did a troll send you? He's got lovely manners. He's been standing out there in the trees for a week, and he bows to it whenever he goes by.\n\nYou can tell him that it's a road, and that it goes in a circle, and that lunch is free.", to="rnd_stamps"),
     # ------------------------------------------------------------------------------------------------ Hillsbrad
     q("the_wheel_stopped", "The Day It Stopped", "tarren_mill_miller", "tarren_mill", 22, 1,
       "The wheel's turned every day for sixty years. I told you that, and I was proud of it. It stopped on Tuesday.\n\nIt was only for an hour. There was a branch in it. But I stood there in the quiet, and I could hear the whole village come out of their doors, one after another, and nobody said a word. The Forsaken came out as well, and they were all of them just standing there in the road looking at my mill. "

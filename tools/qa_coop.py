@@ -110,6 +110,15 @@ def main():
     raw.close()
     check(b"refused" in got, "a different protocol version wasn't turned away")
     run(0.3)
+    # a friend on another update still gets in, and both sides are told (26 Dec 2026)
+    late = Session()
+    late._name, late._build = "Late", lambda: ["0123456789", "2026-01-01"]
+    late.join(f"127.0.0.1:{port}")
+    run(1.0, [late])
+    check(any("Late's game is a different version" in c[2] for c in H.chat), "the host wasn't told that a friend's on another update")
+    check(late.mode == "client", "a friend on another update was kept out")
+    late.stop(quiet=True)
+    run(0.3)
     # host leaving
     H.stop()
     time.sleep(0.4)

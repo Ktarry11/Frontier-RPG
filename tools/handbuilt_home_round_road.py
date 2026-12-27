@@ -21,7 +21,7 @@ NAME, REGION = "The Round Road", D.REGION
 W, H = 232, 212
 LAST, WHIRL, KITCHEN = "The Eighty-Eighth", "The Whirl", "The Kitchen on the Pass"
 DOORS = {(116, 206): ("Ashenvale East", (116, 198)), (120, 86): (LAST, (124, 93)), (212, 92): (WHIRL, (205, 94)), (150, 18): (KITCHEN, (150, 26))}
-CAVES = {(116, 206): ("rr_red_gate", 8, 8), (120, 86): ("rr_gatehouse", 10, 9), (212, 92): ("ent_sea_cave" if False else "fe_small_falls", 7, 7), (150, 18): ("rr_farmhouse", 9, 8)}
+CAVES = {(116, 206): ("ent_rr_red_gate", 8, 8), (120, 86): ("ent_rr_gatehouse", 10, 9), (212, 92): ("fe_small_falls", 7, 7), (150, 18): ("ent_rr_farmhouse", 9, 8)}
 START = (116, 198)
 SHEET = D.mountain()
 S = Shapes(W, H, 1501)
@@ -72,14 +72,14 @@ def dress(L):
     # ---- the Cedar Mile: the avenue, with a lantern between every two trees on the inside
     K.put(L, [("rr_great_cedar", 90, 158, 12), ("rr_great_cedar", 72, 166, 13), ("rr_great_cedar", 74, 150, 12), ("rr_great_cedar", 54, 158, 13), ("rr_great_cedar", 56, 140, 12), ("rr_great_cedar", 36, 146, 13), ("rr_stone_lantern", 82, 156, 5), ("rr_lantern_broken", 64, 158, 4), ("rr_stone_lantern", 62, 146, 5), ("rr_stone_lantern", 46, 146, 7), ("rr_wayside_shrine", 80, 168, 4), ("rr_jizo_row", 48, 130, 3)], nudge=5)
     # ---- the Tea Hills
-    rows = [(14, 84), (22, 86), (14, 91), (22, 93), (14, 104), (22, 105), (15, 110), (23, 111), (44, 98), (51, 100), (45, 105), (51, 108)]
-    K.put(L, [(("rr_tea_row" if i % 3 else "rr_tea_bush"), x, y, 2 if i % 3 else 2) for i, (x, y) in enumerate(rows)] + [("rr_farmhouse", 40, 92, 9), ("rr_waterwheel", 56, 76, 6), ("rr_persimmon_rack", 46, 88, 4), ("rr_persimmon", 32, 82, 8), ("rr_wayside_shrine", 26, 124, 4)], nudge=5)
+    rows = [(x + (j % 2), y) for xs, ys in (((13, 18, 23), (84, 87, 90, 93)), ((13, 18, 23, 27), (103, 106, 109, 112)), ((43, 48, 53), (97, 100, 103, 106, 109, 112))) for j, y in enumerate(ys) for x in xs]
+    K.put(L, [(("rr_tea_row" if i % 4 else "rr_tea_bush"), x, y, 2) for i, (x, y) in enumerate(rows)] + [("rr_farmhouse", 40, 92, 9), ("rr_waterwheel", 56, 76, 6), ("rr_persimmon_rack", 46, 88, 4), ("rr_persimmon", 32, 82, 8), ("rr_wayside_shrine", 26, 124, 4)], nudge=5)
     # ---- the Vine Bridge
     K.put(L, [("rr_vine_bridge", 54, 58, 6), ("rr_vine_bridge", 78, 38, 6), ("rr_wayside_shrine", 46, 62, 4), ("fe_river_boulders", 40, 34, 4), ("fe_moss_boulder", 84, 50, 4)], road_ok=True, nudge=5)
     # ---- the Red Valley
     K.put(L, [("rr_maple_red", x, y, h) for x, y, h in ((98, 22, 9), (112, 20, 8), (124, 22, 9), (136, 42, 8), (118, 42, 9), (104, 42, 8), (164, 34, 9), (160, 46, 8), (138, 20, 8))] + [("rr_maple_gold", 146, 46, 8), ("rr_maple_gold", 130, 44, 7), ("rr_stone_lantern", 120, 28, 5), ("rr_red_gate", 172, 42, 8), ("rr_marker", 142, 38, 3)], road_ok=True, nudge=5)
     # ---- the Cape
-    K.put(L, [("rr_wayside_shrine", 198, 56, 5), ("rr_jizo_row", 194, 72, 3), ("rr_red_gate", 202, 80, 7), ("rr_lantern_broken", 200, 106, 4), ("fe_sea_stack" if False else "fe_moss_boulder", 206, 50, 5)], road_ok=True, nudge=5)
+    K.put(L, [("rr_wayside_shrine", 198, 56, 5), ("rr_jizo_row", 194, 72, 3), ("rr_red_gate", 202, 80, 7), ("rr_lantern_broken", 200, 106, 4), ("fe_moss_boulder", 206, 50, 5)], road_ok=True, nudge=5)
     # ---- the Hot Water
     K.put(L, [("rr_hot_spring", 196, 126, 5), ("rr_hot_spring", 200, 140, 5), ("rr_hot_spring", 180, 134, 5), ("rr_water_basin", 186, 128, 4), ("rr_stone_lantern", 176, 120, 5), ("rr_firewood", 196, 146, 3)], nudge=5)
     # ---- Eighty-Seven, and eleven hundred people's tents

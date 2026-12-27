@@ -14,7 +14,12 @@ It's a real sort of place: a very old Japanese pilgrimage of eighty-eight temple
 | Dungeon | The Eighty-Eighth, 24-26: the One Who Says Ah, the One Who Says Um, the Bell Nobody's Rung, Everything They Were Carrying, Everybody's Staff; on heroic, the Landlady |
 | Caves | The Whirl, 23-24, and the Kitchen on the Pass, 24-25 |
 | Rares | 3 |
-| Quests | 21 (`tools/round_road_quests.py`) |
-| Art | Kyle's sheets RR1 to RR4, asked for on 26 Dec 2026 |
+| Mythic wing | The Other Way Round, on a Mythic +1 (`tools/handbuilt_mythic_wings_15.py`): the Man Who Turned Round; the Road, Coming the Other Way |
+| Loot | Heroic 72, Mythic +1 76 (`docs/mythic_design.md`) |
+| Quests | 23, and one from a sentry at Splintertree Post that brings you here (`tools/round_road_quests.py`, `tools/middle_roads.py`) |
+| Storied items | 20 |
+| Hidden caches | 4 |
+| Fights | `combat/encounters/round_road.py` |
+| Art | Kyle's sheets RR1 to RR4 (`tools/slice_round_road.py`), and thirteen of them in other colors |
 
 The builder is `tools/levelling_zone.py`; the recipe's in `docs/underbed_brief.md`.

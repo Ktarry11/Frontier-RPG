@@ -94,6 +94,10 @@ def why_not(d, diff, sm):
     need = 60 if diff != "normal" else d["levels"][0]
     if hero.level < need:
         return f"You need to be level {need} for this one."
+    from world.zone_gates import min_prestige
+    times = max((min_prestige(z) for z in [d["run"], *d["parts"]]), default=0)
+    if int(getattr(hero, "prestige_level", 0) or 0) < times:
+        return f"This one opens at prestige {times}."
     if diff == "heroic":
         from world import heroic
         if heroic.locked_today(door(d)[0], heroic.market_clock(sm.get_party())):

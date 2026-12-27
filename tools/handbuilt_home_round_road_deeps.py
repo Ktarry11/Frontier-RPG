@@ -73,7 +73,7 @@ def packs(name):
     return [(lvl, [(x + dx, y + dy, m) for m, (dx, dy) in zip(who, _SPREAD)]) for (x, y, lvl, who) in TRASH.get(name, ())]
 
 
-_DUST = {"sprites": ["p_mote_arcane"], "count": 6, "size": 0.3, "fall": -2, "wind": 1, "sway": 6, "spin": 0}
+_DUST = {"sprites": ["p_ember"], "count": 4, "size": 0.25, "fall": -2, "wind": 1, "sway": 6, "spin": 0}
 _SLUG = {LAST: "last", WHIRL: "whirl", KITCHEN: "kitchen"}
 for _f, _p in PLANS.items():
     _s = _SLUG[_f]

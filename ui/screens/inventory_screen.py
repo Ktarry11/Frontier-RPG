@@ -960,7 +960,7 @@ class InventoryScreen(BaseScreen):
         player = self.state_manager.player
         if subject is player and not self.view_only:      # a friend's (look only) is named, like a recruit's
             # each tab names itself (the Consumables tab said MATERIALS, seen 19 Dec 2026)
-            title = {"gear": "INVENTORY & EQUIPMENT", "consumables": "CONSUMABLES"}.get(self.active_tab, "MATERIALS")
+            title = {"gear": "Inventory and Equipment", "consumables": "Consumables"}.get(self.active_tab, "Materials")
         else:
             # A COMPANION'S NAME IS THE TITLE. Kyle, 2026-10-31: "there is a lot of weird overlap
             # in the top of the party screen." The old wording was "EINO VIRTANEN'S INVENTORY &
@@ -1385,7 +1385,12 @@ class InventoryScreen(BaseScreen):
         self.renderer.draw_text(screen, text, (r.centerx, r.y + 4), font_size=13, color=(60, 38, 22), center=True)
 
     def _say_over(self, screen, text, panel):
-        self.renderer.draw_text_shadow(screen, text, (panel.centerx, panel.centery - 30), self.renderer._get_font(None, 16), color=CREAM, center=True)
+        f = self.renderer._get_font(None, 16)
+        w, h = f.size(text)
+        plate = pygame.Rect(0, 0, w + 36, h + 18)
+        plate.center = (panel.centerx, panel.centery - 30)
+        kit.plate(screen, plate, (22, 26, 46), (150, 122, 62), 1)            # on a plate, so the slots don't run through the words
+        self.renderer.draw_text_shadow(screen, text, (panel.centerx, panel.centery - 30), f, color=CREAM, center=True)
 
     def _render_materials_tab(self, screen, subject):
         """Materials grid + profession skill readout. Kept as its own
