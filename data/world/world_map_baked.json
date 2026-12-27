@@ -3163,6 +3163,12 @@
        "x": 3,
        "y": 80,
        "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "The Drowned Cathedral",
+       "x": 80,
+       "y": 55,
+       "continent": "eastern_kingdoms"
       }
      ]
     },
@@ -3334,43 +3340,6 @@
        "to": "Eastern Hillsbrad",
        "x": 155,
        "y": 86,
-       "continent": "eastern_kingdoms"
-      }
-     ]
-    },
-    "The Upside-Down Forest": {
-     "w": 228,
-     "h": 208,
-     "levels": [
-      31,
-      34
-     ],
-     "thumb": "the_upside_down_forest.png",
-     "ways": [
-      {
-       "to": "Under the Pond",
-       "x": 14,
-       "y": 62,
-       "kind": "cave"
-      },
-      {
-       "to": "The Crown",
-       "x": 112,
-       "y": 94,
-       "kind": "dungeon"
-      },
-      {
-       "to": "The Larder",
-       "x": 212,
-       "y": 78,
-       "kind": "cave"
-      }
-     ],
-     "next": [
-      {
-       "to": "Eastern Hillsbrad",
-       "x": 112,
-       "y": 203,
        "continent": "eastern_kingdoms"
       }
      ]
@@ -4945,6 +4914,43 @@
       }
      ]
     },
+    "The Drowned Cathedral": {
+     "w": 236,
+     "h": 220,
+     "levels": [
+      56,
+      59
+     ],
+     "thumb": "the_drowned_cathedral.png",
+     "ways": [
+      {
+       "to": "The Font",
+       "x": 18,
+       "y": 134,
+       "kind": "cave"
+      },
+      {
+       "to": "Evensong",
+       "x": 118,
+       "y": 72,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Attic",
+       "x": 213,
+       "y": 101,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Eastern Plaguelands East",
+       "x": 116,
+       "y": 213,
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
     "The Low Sky": {
      "w": 232,
      "h": 188,
@@ -5195,6 +5201,43 @@
        "to": "The White Fold",
        "x": 216,
        "y": 96,
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "The Upside-Down Forest": {
+     "w": 228,
+     "h": 208,
+     "levels": [
+      31,
+      34
+     ],
+     "thumb": "the_upside_down_forest.png",
+     "ways": [
+      {
+       "to": "Under the Pond",
+       "x": 14,
+       "y": 62,
+       "kind": "cave"
+      },
+      {
+       "to": "The Crown",
+       "x": 112,
+       "y": 94,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Larder",
+       "x": 212,
+       "y": 78,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Eastern Hillsbrad",
+       "x": 112,
+       "y": 203,
        "continent": "eastern_kingdoms"
       }
      ]
@@ -7691,6 +7734,24 @@
    "y": 40,
    "continent": "eastern_kingdoms"
   },
+  "The Font": {
+   "zone": "The Drowned Cathedral",
+   "x": 18,
+   "y": 134,
+   "continent": "eastern_kingdoms"
+  },
+  "Evensong": {
+   "zone": "The Drowned Cathedral",
+   "x": 118,
+   "y": 72,
+   "continent": "eastern_kingdoms"
+  },
+  "The Attic": {
+   "zone": "The Drowned Cathedral",
+   "x": 213,
+   "y": 101,
+   "continent": "eastern_kingdoms"
+  },
   "Tin Tamat": {
    "zone": "The Drowned Dunes",
    "x": 58,
@@ -9639,6 +9700,12 @@
    "zone": "The Upside-Down Forest",
    "x": 112,
    "y": 94,
+   "continent": "eastern_kingdoms"
+  },
+  "Evensong: The Stair": {
+   "zone": "The Drowned Cathedral",
+   "x": 118,
+   "y": 72,
    "continent": "eastern_kingdoms"
   },
   "The Foundations: The Deep Moorings": {

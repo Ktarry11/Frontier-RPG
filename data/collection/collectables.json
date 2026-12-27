@@ -6291,7 +6291,8 @@
         "form_name": "Wall Grouper",
         "sprite": "assets/creatures/coral_wall_grouper.png",
         "worn_by": [
-          "Wall Grouper"
+          "Wall Grouper",
+          "Wishing Carp"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -15497,20 +15498,21 @@
     },
     {
       "id": "form_dg_drowned_chaplain",
-      "name": "Charm of The Drowned Chaplain",
+      "name": "Charm of the Verger With the Plate",
       "kind": "form",
-      "price": 4090000,
-      "rarity": "epic",
-      "blurb": "Walk the map as The Drowned Chaplain, which most people only ever see at the end of a dungeon.",
+      "price": 2510000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Verger With the Plate.",
       "effect": {
         "form_id": "form_dg_drowned_chaplain",
-        "form_name": "The Drowned Chaplain",
+        "form_name": "Verger With the Plate",
         "sprite": "assets/creatures/dg_drowned_chaplain.png",
         "worn_by": [
-          "The Drowned Chaplain"
+          "The Drowned Chaplain",
+          "Verger With the Plate"
         ]
       },
-      "icon_id": "col_charm_drowned",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_dg_drowned_chaplain",
       "needs_art": false
     },
@@ -17516,6 +17518,485 @@
       },
       "icon_id": "col_charm_demon",
       "art": "col_form_dm_wildspawn_hellcaller",
+      "needs_art": false
+    },
+    {
+      "id": "form_dn_answer_boss",
+      "name": "Charm of Whoever's Been Answering",
+      "kind": "form",
+      "price": 5760000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Whoever's Been Answering, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dn_answer_boss",
+        "form_name": "Whoever's Been Answering",
+        "sprite": "assets/creatures/dn_answer_boss.png",
+        "worn_by": [
+          "Whoever's Been Answering"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dn_answer_boss",
+      "needs_art": false
+    },
+    {
+      "id": "form_dn_bell_boss",
+      "name": "Charm of The Ringer Who Can't Let Go",
+      "kind": "form",
+      "price": 3580000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Ringer Who Can't Let Go, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dn_bell_boss",
+        "form_name": "The Ringer Who Can't Let Go",
+        "sprite": "assets/creatures/dn_bell_boss.png",
+        "worn_by": [
+          "The Ringer Who Can't Let Go"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dn_bell_boss",
+      "needs_art": false
+    },
+    {
+      "id": "form_dn_bishop_boss",
+      "name": "Charm of The Bishop Who's Building a Stair",
+      "kind": "form",
+      "price": 3890000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Bishop Who's Building a Stair, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dn_bishop_boss",
+        "form_name": "The Bishop Who's Building a Stair",
+        "sprite": "assets/creatures/dn_bishop_boss.png",
+        "worn_by": [
+          "The Bishop Who's Building a Stair"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dn_bishop_boss",
+      "needs_art": false
+    },
+    {
+      "id": "form_dn_choir_boss",
+      "name": "Charm of The Choir, All Breathing In",
+      "kind": "form",
+      "price": 5010000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Choir, All Breathing In, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dn_choir_boss",
+        "form_name": "The Choir, All Breathing In",
+        "sprite": "assets/creatures/dn_choir_boss.png",
+        "worn_by": [
+          "The Choir, All Breathing In"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dn_choir_boss",
+      "needs_art": false
+    },
+    {
+      "id": "form_dn_chorister",
+      "name": "Charm of the Chorister, Holding the Note",
+      "kind": "form",
+      "price": 3300000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Chorister, Holding the Note.",
+      "effect": {
+        "form_id": "form_dn_chorister",
+        "form_name": "Chorister, Holding the Note",
+        "sprite": "assets/creatures/dn_chorister.png",
+        "worn_by": [
+          "Chorister, Holding the Note"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dn_chorister",
+      "needs_art": false
+    },
+    {
+      "id": "form_dn_copper_golem",
+      "name": "Charm of the Copper Dome, Walking",
+      "kind": "form",
+      "price": 3020000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Copper Dome, Walking.",
+      "effect": {
+        "form_id": "form_dn_copper_golem",
+        "form_name": "Copper Dome, Walking",
+        "sprite": "assets/creatures/dn_copper_golem.png",
+        "worn_by": [
+          "Copper Dome, Walking"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dn_copper_golem",
+      "needs_art": false
+    },
+    {
+      "id": "form_dn_crow",
+      "name": "Charm of the Crow That Reads Over Your Shoulder",
+      "kind": "form",
+      "price": 2850000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Crow That Reads Over Your Shoulder.",
+      "effect": {
+        "form_id": "form_dn_crow",
+        "form_name": "Crow That Reads Over Your Shoulder",
+        "sprite": "assets/creatures/dn_crow.png",
+        "worn_by": [
+          "Crow That Reads Over Your Shoulder"
+        ]
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_dn_crow",
+      "needs_art": false
+    },
+    {
+      "id": "form_dn_dummy",
+      "name": "Charm of the Dressmaker's Dummy",
+      "kind": "form",
+      "price": 2410000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Dressmaker's Dummy.",
+      "effect": {
+        "form_id": "form_dn_dummy",
+        "form_name": "Dressmaker's Dummy",
+        "sprite": "assets/creatures/dn_dummy.png",
+        "worn_by": [
+          "Dressmaker's Dummy"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dn_dummy",
+      "needs_art": false
+    },
+    {
+      "id": "form_dn_eel",
+      "name": "Charm of the Font Eel",
+      "kind": "form",
+      "price": 2940000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Font Eel.",
+      "effect": {
+        "form_id": "form_dn_eel",
+        "form_name": "Font Eel",
+        "sprite": "assets/creatures/dn_eel.png",
+        "worn_by": [
+          "Eel Up the Downpipe",
+          "Font Eel"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dn_eel",
+      "needs_art": false
+    },
+    {
+      "id": "form_dn_gargoyle",
+      "name": "Charm of the Gargoyle Come Loose",
+      "kind": "form",
+      "price": 3050000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Gargoyle Come Loose.",
+      "effect": {
+        "form_id": "form_dn_gargoyle",
+        "form_name": "Gargoyle Come Loose",
+        "sprite": "assets/creatures/dn_gargoyle.png",
+        "worn_by": [
+          "Gargoyle Come Loose"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dn_gargoyle",
+      "needs_art": false
+    },
+    {
+      "id": "form_dn_gull",
+      "name": "Charm of the Gull Off the Weathervane",
+      "kind": "form",
+      "price": 3080000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Gull Off the Weathervane.",
+      "effect": {
+        "form_id": "form_dn_gull",
+        "form_name": "Gull Off the Weathervane",
+        "sprite": "assets/creatures/dn_gull.png",
+        "worn_by": [
+          "Gull Off the Weathervane"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dn_gull",
+      "needs_art": false
+    },
+    {
+      "id": "form_dn_gutter_rat",
+      "name": "Charm of the Gutter Rat, Bigger Than You'd Think",
+      "kind": "form",
+      "price": 2490000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Gutter Rat, Bigger Than You'd Think.",
+      "effect": {
+        "form_id": "form_dn_gutter_rat",
+        "form_name": "Gutter Rat, Bigger Than You'd Think",
+        "sprite": "assets/creatures/dn_gutter_rat.png",
+        "worn_by": [
+          "Gutter Rat, Bigger Than You'd Think"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_dn_gutter_rat",
+      "needs_art": false
+    },
+    {
+      "id": "form_dn_hat_boss",
+      "name": "Charm of Somebody's Best Hat",
+      "kind": "form",
+      "price": 6450000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Somebody's Best Hat, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dn_hat_boss",
+        "form_name": "Somebody's Best Hat",
+        "sprite": "assets/creatures/dn_hat_boss.png",
+        "worn_by": [
+          "Somebody's Best Hat"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dn_hat_boss",
+      "needs_art": false
+    },
+    {
+      "id": "form_dn_jelly",
+      "name": "Charm of the Jelly Like a Street Lamp",
+      "kind": "form",
+      "price": 3100000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Jelly Like a Street Lamp.",
+      "effect": {
+        "form_id": "form_dn_jelly",
+        "form_name": "Jelly Like a Street Lamp",
+        "sprite": "assets/creatures/dn_jelly.png",
+        "worn_by": [
+          "Jelly Like a Street Lamp",
+          "Jelly in the Rafters"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dn_jelly",
+      "needs_art": false
+    },
+    {
+      "id": "form_dn_lamp",
+      "name": "Charm of the Lamplighter, Still on His Rounds",
+      "kind": "form",
+      "price": 3120000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Lamplighter, Still on His Rounds.",
+      "effect": {
+        "form_id": "form_dn_lamp",
+        "form_name": "Lamplighter, Still on His Rounds",
+        "sprite": "assets/creatures/dn_lamp.png",
+        "worn_by": [
+          "Lamplighter, Still on His Rounds"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dn_lamp",
+      "needs_art": false
+    },
+    {
+      "id": "form_dn_mason",
+      "name": "Charm of the Mason on the Bishop's Stair",
+      "kind": "form",
+      "price": 2700000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Mason on the Bishop's Stair.",
+      "effect": {
+        "form_id": "form_dn_mason",
+        "form_name": "Mason on the Bishop's Stair",
+        "sprite": "assets/creatures/dn_mason.png",
+        "worn_by": [
+          "Mason on the Bishop's Stair"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dn_mason",
+      "needs_art": false
+    },
+    {
+      "id": "form_dn_organ_boss",
+      "name": "Charm of The Organ With the River in It",
+      "kind": "form",
+      "price": 5290000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Organ With the River in It, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dn_organ_boss",
+        "form_name": "The Organ With the River in It",
+        "sprite": "assets/creatures/dn_organ_boss.png",
+        "worn_by": [
+          "The Organ With the River in It"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dn_organ_boss",
+      "needs_art": false
+    },
+    {
+      "id": "form_dn_parishioner",
+      "name": "Charm of the Climber From Below",
+      "kind": "form",
+      "price": 3490000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Climber From Below.",
+      "effect": {
+        "form_id": "form_dn_parishioner",
+        "form_name": "Climber From Below",
+        "sprite": "assets/creatures/dn_parishioner.png",
+        "worn_by": [
+          "Climber From Below",
+          "Parishioner, Mid-Hymn"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dn_parishioner",
+      "needs_art": false
+    },
+    {
+      "id": "form_dn_pike",
+      "name": "Charm of the Pike in the Shallow End",
+      "kind": "form",
+      "price": 2960000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Pike in the Shallow End.",
+      "effect": {
+        "form_id": "form_dn_pike",
+        "form_name": "Pike in the Shallow End",
+        "sprite": "assets/creatures/dn_pike.png",
+        "worn_by": [
+          "Pike in the Shallow End",
+          "The Pike Who's Had Every Wish"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dn_pike",
+      "needs_art": false
+    },
+    {
+      "id": "form_dn_rare_cock",
+      "name": "Charm of The Cock Off the Steeple",
+      "kind": "form",
+      "price": 6870000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Cock Off the Steeple, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dn_rare_cock",
+        "form_name": "The Cock Off the Steeple",
+        "sprite": "assets/creatures/dn_rare_cock.png",
+        "worn_by": [
+          "The Cock Off the Steeple"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dn_rare_cock",
+      "needs_art": false
+    },
+    {
+      "id": "form_dn_rare_heron",
+      "name": "Charm of The Heron on the High Gutter",
+      "kind": "form",
+      "price": 7130000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Heron on the High Gutter, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dn_rare_heron",
+        "form_name": "The Heron on the High Gutter",
+        "sprite": "assets/creatures/dn_rare_heron.png",
+        "worn_by": [
+          "The Heron on the High Gutter"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dn_rare_heron",
+      "needs_art": false
+    },
+    {
+      "id": "form_dn_rare_kraken",
+      "name": "Charm of Eight Arms and an Umbrella",
+      "kind": "form",
+      "price": 4190000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Eight Arms and an Umbrella, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dn_rare_kraken",
+        "form_name": "Eight Arms and an Umbrella",
+        "sprite": "assets/creatures/dn_rare_kraken.png",
+        "worn_by": [
+          "Eight Arms and an Umbrella"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dn_rare_kraken",
+      "needs_art": false
+    },
+    {
+      "id": "form_dn_sexton_boss",
+      "name": "Charm of The Sexton Who Dug Up",
+      "kind": "form",
+      "price": 6320000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Sexton Who Dug Up, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dn_sexton_boss",
+        "form_name": "The Sexton Who Dug Up",
+        "sprite": "assets/creatures/dn_sexton_boss.png",
+        "worn_by": [
+          "The Sexton Who Dug Up"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dn_sexton_boss",
+      "needs_art": false
+    },
+    {
+      "id": "form_dn_slate_golem",
+      "name": "Charm of the Slate That Slid",
+      "kind": "form",
+      "price": 2350000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Slate That Slid.",
+      "effect": {
+        "form_id": "form_dn_slate_golem",
+        "form_name": "Slate That Slid",
+        "sprite": "assets/creatures/dn_slate_golem.png",
+        "worn_by": [
+          "Slate That Slid"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dn_slate_golem",
+      "needs_art": false
+    },
+    {
+      "id": "form_dn_warden",
+      "name": "Charm of the Stone-Thief in a Wet Coat",
+      "kind": "form",
+      "price": 3310000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Stone-Thief in a Wet Coat.",
+      "effect": {
+        "form_id": "form_dn_warden",
+        "form_name": "Stone-Thief in a Wet Coat",
+        "sprite": "assets/creatures/dn_warden.png",
+        "worn_by": [
+          "Stone-Thief in a Wet Coat"
+        ]
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_dn_warden",
       "needs_art": false
     },
     {
@@ -48946,7 +49427,8 @@
           "Glimmerwing Moth",
           "Lamp-Drunk Moth",
           "Leafwing Moth",
-          "Lichenwing Moth"
+          "Lichenwing Moth",
+          "Moth in the Winter Coats"
         ]
       },
       "icon_id": "col_charm_bird",

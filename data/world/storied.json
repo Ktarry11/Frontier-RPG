@@ -42132,6 +42132,51 @@
    ],
    "how": "prop"
   },
+  "penny_that_fell_up": {
+   "name": "Penny That Fell Up",
+   "slot": "ring",
+   "item_level": 58,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 10,
+    "intellect": 8
+   },
+   "secondary_stats": {
+    "attack_power": 29
+   },
+   "armor_value": 0,
+   "required_level": 55,
+   "sell_price": 10764,
+   "flavor_text": "There was a wish on it. You didn't hear it. You're nearly sure.",
+   "identity": "hunter",
+   "icon_id": "gear_inv_jewelry_ring_19",
+   "mix": {
+    "agility": 0.3,
+    "intellect": 0.167,
+    "stamina": 0.15,
+    "attack_power": 0.217,
+    "crit_chance_physical": 0.167
+   },
+   "does": [
+    "crit:stat",
+    "Heads, Both Times",
+    "haste"
+   ],
+   "zone": "The Font",
+   "place": "Where the Coins Go",
+   "x": 77,
+   "y": 21,
+   "scene": "It's on the ceiling. You've got to wait.",
+   "asked": [
+    "Where the Coins Go",
+    "statue~candelabra",
+    "rare"
+   ],
+   "how": "prop"
+  },
   "walt_holliss_rocking_chair_runner": {
    "name": "Walt Hollis's Rocking Chair Runner",
    "slot": "main_hand",
