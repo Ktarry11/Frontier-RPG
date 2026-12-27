@@ -92,3 +92,8 @@ Row 4, desert and fire: 19 fine white marble sand in soft ripples. 20 sand with 
 Row 5, cold and high: 25 clean wind-packed snow. 26 blue glacier ice. 27 bare gray mountain scree. 28 dark frozen soil with frost. 29 dense white cloud, soft, like a floor. 30 deep blue open sky seen from above with thin cloud.
 Row 6, giants' work: 31 huge gray paving slabs with iron studs. 32 broad dark tarred planks. 33 pale worn courtyard stone with blue crystal veins. 34 black iron floor plates. 35 a wall of huge rough gray blocks, seen straight on. 36 a wall of dark upright logs, seen straight on.
 ```
+
+## Where they are (27 Dec 2026)
+
+All seven sheets are painted and cut (`tools/slice_named_sheet.py`, and `tools/slice_kharad_people.py` for the people), and nothing on main uses any of it:
+`assets/creatures/th_*` (the 24 people, the 24 animals, `th_boss_*` and the four of the beast, `th_beast_*`), `assets/buildings/th_*` (16), `assets/props/th_*` (30), and `assets/tiles/thunvald/` (36).
