@@ -1,0 +1,25 @@
+# The four raid difficulties
+
+Kyle, 26 Dec 2026: "why not give raids either of these.... Normal → Uncharted → Untamed → Unbound", "To expand out T1 content". "Then you just use the same ass gear and just make it higher ilvl. Same with farshore raids and the raids in caelora, Tempest Isle, and underdark as well as the bluffs." "This means the T1 sets can also be higher ilvl and the set bonuses will be better too. Like a T1 normal to T1 max set will have better 2, 4, and 6 piece bonuses."
+He said yes to the names, to three item levels a step, and to building this before the rest of the prestige zones: "Just adjust numbers, new skills and test them thoroughly".
+
+| | Bosses drop | The biggest last boss | What changes |
+|---|---|---|---|
+| Normal | 75 | 78 | As it was |
+| Uncharted | 78 | 81 | Hits harder, more health |
+| Untamed | 81 | 84 | And one new ability a boss |
+| Unbound | 84 | 87 | And a new last phase on the end bosses |
+
+- **Raids**: all of `data/raids/raids.json`.
+- **Items** (`world/raid_tiers.py`, done): the same item, higher. Its card is drawn in its difficulty's finish (`ui/tier_card.py`, done): "different colours to inflate the ego. Unbound should look the most visually appealing and even Uncharted should look sexy".
+- **Sets**: each bonus gets better at each difficulty. A bonus is as strong as the lowest of the pieces it counts, taking the best ones first, so four Untamed pieces give the Untamed four-piece bonus and mixing never breaks a set.
+- **Unlocking**: beat a raid's last boss to open its next difficulty.
+- **Crafting** ("we also need to have the options to upgrade crafting to match"): skill stays at 325 and the material carries the level. Every boss on Uncharted, Untamed and Unbound drops that difficulty's raid material. Whoever has the trade at 325 raises a crafted epic one step with it, 75 to 78 to 81 to 84, in order. Sockets, enchants, kits and reworks stay on. Crafted sets' bonuses go up with it. The materials can be traded and sold: "I don't like bound stuff".
+- **Reworking** (`world/rework.py`) already carries over: a piece is learned by its name, so one lot of research covers all four.
+
+## Percentages past item level 75
+Kyle: "I'm not sure if we are going to hit 100% dodge rate if we keep inflating numbers", "Or 100% crit etc", "How will we plan for this for higher tiers", "As I don't want an artifical cap".
+- Dodge and parry: a point buys less as the worn gear grows (`Character._gear_bend`), as before.
+- Crit, haste, hit, armor penetration, and block: the same past 75 (`entities/power_scale.py` rating_steady). Nothing at 75 or under changed. An average full set: a Feral Druid's crit is 40% at 75, 43% at 84, 48% at 96, 53% at 108.
+- Armor: the cap is 75%, and every plate tank and form tank is at it in full 75s, so armor does nothing after that. **To build**: a harder raid's bosses go through more armor (the curve's constant grows with the difficulty's item level, `Character.armor_mitigation_from`), so that a tank in the right gear sits under the cap and better plate is worth having. Normal doesn't change.
+- Tiers overlap: Tier 2 starts at 81, not 84, so that somebody who only did the easier raids can step into it, and the numbers stay readable by Tier 5.

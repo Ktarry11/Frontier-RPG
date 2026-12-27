@@ -1507,7 +1507,7 @@ class VendorScreen(BaseScreen):
                 lines.append(f"+{val} {stat.replace('_', ' ').title()}")
             from entities.power_scale import item_stat_line
             for stat, val in item.secondary_stats.items():
-                lines.append(item_stat_line(stat, val))
+                lines.append(item_stat_line(stat, val, item))
             if item.weapon_damage_max:
                 from combat.weapon_damage import card_damage
                 lines.append("Damage: {}–{}".format(*card_damage(item)))

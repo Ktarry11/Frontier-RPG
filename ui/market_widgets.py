@@ -355,7 +355,7 @@ def good_lines(good, subject=None):
             out.append((f"+{val} {stat.replace('_', ' ').title()}", theme.TEXT))
         from entities.power_scale import item_stat_line
         for stat, val in (getattr(obj, "secondary_stats", {}) or {}).items():
-            out.append((item_stat_line(stat, val), (30, 255, 0)))
+            out.append((item_stat_line(stat, val, obj), (30, 255, 0)))
         try:
             from world.enchanting import tooltip_lines as _ench
             for line in _ench(obj):
