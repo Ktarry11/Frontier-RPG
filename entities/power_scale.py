@@ -50,6 +50,31 @@ def lift_rating(stat, value):
     return whole(value * RATING_PER_PCT)
 
 
+# PAST ITEM LEVEL 75. Kyle, 26 Dec 2026, on the four raid difficulties: "So....I'm not sure if we are going to hit 100% dodge rate if we keep inflating numbers", "Or 100% crit etc". Dodge and parry were safe
+# already (Character._gear_bend divides them by how far the worn gear's grown). Crit, haste, hit and armor penetration weren't: a full item level 84 set of random epics put a Feral Druid at 60% crit, from 40% at 75. So past 75
+# those take more rating and more Agility or Intellect to the percent too. Nothing at 75 or under changes, and a better set still gives a little more of each than the one before it.
+STEADY_FROM = 75
+STEADY_KEYS = ("crit_chance_physical", "crit_chance_spell", "haste", "hit_rating", "spell_hit_rating", "armor_penetration_pct", "block_rating")
+_AVOID_KEYS = ("dodge_rating", "dodge", "parry_rating", "defense_rating")
+
+
+def rating_steady(bend):
+    """What crit, haste, hit and armor penetration are divided by, for gear that's grown `bend` times past the level 60 line."""
+    from entities.item_budget import gear_level
+    return max(1.0, bend / (gear_level(STEADY_FROM, "epic") / STEADY_FROM))
+
+
+def rating_percent(stat, value, item=None):
+    """What a rating on this item is worth in percent, worn with things of its own level."""
+    pct = value / RATING_PER_PCT
+    lv = getattr(item, "item_level", 0) or 0
+    if item is not None and lv > 60:
+        from entities.item_budget import gear_level
+        bend = max(1.0, gear_level(lv, getattr(item, "rarity", None)) / lv)
+        pct /= bend if stat in _AVOID_KEYS else rating_steady(bend) if stat in STEADY_KEYS else 1.0
+    return round(pct, 1)
+
+
 def ratings_to_percent(stats):
     """An item-sourced stat dict with its ratings turned back into percent (a new dict)."""
     out = dict(stats or {})
@@ -80,12 +105,12 @@ def item_stat_label(stat):
     return ITEM_LABELS.get(stat, stat.replace("_", " ").title())
 
 
-def item_stat_line(stat, value):
+def item_stat_line(stat, value, item=None):
     """'+20 Crit Rating (2%)', '+64 Shadow Spell Power', '+19 Stamina'."""
     v = int(value) if isinstance(value, float) and value == int(value) else value
     line = f"+{v} {item_stat_label(stat)}"
     if stat in RATING_KEYS and stat not in ("spell_penetration", "defense_rating"):
-        pct = value / RATING_PER_PCT
+        pct = rating_percent(stat, value, item)
         line += f" ({pct:g}%)"
     return line
 

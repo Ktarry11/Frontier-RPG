@@ -1577,6 +1577,10 @@ class Character(StatusEffectMixin):
         # Gear (with its gems and enchantments) carries RATINGS since 15 Nov ("+20 Crit Rating");
         # everything below reads percent, so they're turned back here (entities/power_scale.py).
         bonuses = _PS.ratings_to_percent(self.equipment.get_total_stat_bonuses())
+        _steady = _PS.rating_steady(self._gear_bend())
+        for _key in _PS.STEADY_KEYS:                    # crit, haste, hit and armor penetration past item level 75
+            if bonuses.get(_key) and _steady > 1.0:
+                bonuses[_key] = bonuses[_key] / _steady
 
         # Fold talent stat effects into the same bonus pool as gear, so any
         # talent granting a raw stat (+STR, +crit, +armor, ...) flows through
@@ -1780,10 +1784,10 @@ class Character(StatusEffectMixin):
         # standing rule - so the only thing holding the number down is how
         # much a point of Agility is worth, which is the thing that was wrong.
         self.crit_chance_physical = (self.BASE_CRIT_PHYSICAL
-                                     + self._from_stat(self.AGI_PER_CRIT, eff_agility)
+                                     + self._from_stat(self.AGI_PER_CRIT, eff_agility) / _steady
                                      + bonuses.get("crit_chance_physical", 0))
         self.crit_chance_spell = (self.BASE_CRIT_SPELL
-                                  + self._from_stat(self.INT_PER_CRIT, _power_stat)
+                                  + self._from_stat(self.INT_PER_CRIT, _power_stat) / _steady
                                   + bonuses.get("crit_chance_spell", 0))
 
         # Hit Rating (Phase 5c): gear-only secondary stat, 1 rating = 1% less
@@ -1928,7 +1932,7 @@ class Character(StatusEffectMixin):
             # a talent: a tank could triple its Strength and block exactly
             # as often as it did at level 1.
             self.block_chance = (self.BASE_BLOCK_CHANCE
-                                 + self._from_stat(self.STR_PER_BLOCK, eff_strength)
+                                 + self._from_stat(self.STR_PER_BLOCK, eff_strength) / _steady
                                  + bonuses.get("block", 0) + defense_bonus)
         self.block_chance = max(0.0, min(self.BLOCK_CHANCE_CAP, self.block_chance))
         # Parry previously ignored the bonus pool entirely, so gear and
@@ -1956,7 +1960,7 @@ class Character(StatusEffectMixin):
         # 0.1% per point of Intellect AND of Agility, so a geared 60 caster
         # was quietly carrying ~20% of it. Scaled with the others rather
         # than left as the one that still runs away.
-        self.haste = (self._from_stat(self.STAT_PER_HASTE, eff_intellect + eff_agility)
+        self.haste = (self._from_stat(self.STAT_PER_HASTE, eff_intellect + eff_agility) / _steady
                       + bonuses.get("haste", 0))
 
         # New real gear-suffix stats - see Character.__init__ for what
