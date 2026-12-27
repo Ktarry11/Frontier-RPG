@@ -22111,6 +22111,124 @@
           }
         }
       }
+    },
+    "Skarhavn": {
+      "name": "Skarhavn",
+      "open_zone": {
+        "name": "Skarhavn",
+        "creatures": {
+          "Skar Eagle": 3,
+          "Fell Ram": 2,
+          "Silver Otter": 2,
+          "Rack Raven": 2
+        }
+      },
+      "subzones": {
+        "Skarhavn": {
+          "name": "Skarhavn",
+          "safe": true,
+          "creatures": {}
+        },
+        "Keelshade": {
+          "name": "Keelshade",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Drying Racks": {
+          "name": "The Drying Racks",
+          "creatures": {
+            "Rack Raven": 6,
+            "Skar Eagle": 3,
+            "Grandfather Herring-Thief": 0
+          }
+        },
+        "The Shingle": {
+          "name": "The Shingle",
+          "creatures": {
+            "Rower Who Got Up": 6,
+            "Bailer Who Got Up": 4
+          }
+        },
+        "The Oar": {
+          "name": "The Oar",
+          "creatures": {
+            "Silver Otter": 5,
+            "Skar Eagle": 2
+          }
+        },
+        "The Catch Yard": {
+          "name": "The Catch Yard",
+          "creatures": {
+            "Hookman of Skarde's": 5,
+            "Gutter of Skarde's": 4
+          }
+        },
+        "The Quiet Fleet": {
+          "name": "The Quiet Fleet",
+          "creatures": {
+            "Rower Who Got Up": 4,
+            "Bailer Who Got Up": 5
+          }
+        },
+        "The Pier's End": {
+          "name": "The Pier's End",
+          "creatures": {
+            "Sky Ray": 6,
+            "Skar Eagle": 3,
+            "The One He Told Them About": 0
+          }
+        },
+        "The High Grass": {
+          "name": "The High Grass",
+          "creatures": {
+            "Fell Ram": 6,
+            "Skar Eagle": 2,
+            "Old Thunderhoof": 0
+          }
+        },
+        "The Low Fell": {
+          "name": "The Low Fell",
+          "creatures": {
+            "Fell Ram": 5,
+            "Rack Raven": 3
+          }
+        }
+      },
+      "caves": {
+        "The Upturned Keel": {
+          "name": "The Upturned Keel",
+          "creatures": {
+            "Gutter of Skarde's": 4,
+            "Hookman of Skarde's": 4,
+            "Keel-Wight": 4,
+            "Lookout of the Keel": 4,
+            "Oarsman of the Keel": 4,
+            "What Lives in the Bilge": 4,
+            "Hraudung, Who Wouldn't Turn Back": 0,
+            "Skarde Hook-Hand": 0,
+            "The Bench That Kept Rowing": 0,
+            "The Ebb": 0,
+            "The Eel in the Mast-Step": 0,
+            "The Hand on the Rope": 0
+          }
+        },
+        "The Salting Cellar": {
+          "name": "The Salting Cellar",
+          "creatures": {
+            "Cellar Raven": 4,
+            "Crusted Thing": 4,
+            "The Cook Who Went for a Barrel": 0
+          }
+        },
+        "The Bell Pool": {
+          "name": "The Bell Pool",
+          "creatures": {
+            "Pool Otter": 4,
+            "Ringing in the Water": 4,
+            "Mother of the Holt": 0
+          }
+        }
+      }
     }
   }
 }

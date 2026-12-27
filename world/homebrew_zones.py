@@ -163,6 +163,11 @@ ZONES = {
         open={"Nadir": "handbuilt_home_under"}, deeps="handbuilt_home_under_deeps", dungeon=("The Well of Embers",),
         doors=[("Central Barrens", (176, 132), (176, 136), "cave_entrances/ent_un_well", (6, 6), "Nadir", (120, 17))],
         biome="crystal", backgrounds={"Nadir": "un_plain", "The Khan's Dark": "un_dark", "The Five Windows": "un_window", "The Great Window": "un_window", "The Broken Window": "un_window", "The Well of Embers": "un_embers", "The Deepest Well": "un_well", "The Kodo Road": "un_well"}, effects="UNDER"),
+    # THUNVALD (docs/thunvald_plan.md). Only on its own branch, and no door from the rest of the world leads here yet: F10's teleport is the way in
+    # a fjord, and the sea falls off the end of it (docs/skarhavn_brief.md; 60)
+    "Skarhavn": dict(
+        open={"Skarhavn": "handbuilt_home_skarhavn"}, deeps="handbuilt_home_skarhavn_deeps", dungeon=("The Upturned Keel",),
+        doors=[], biome="nautical", backgrounds={"Skarhavn": "th_fjord", "The Shingle": "th_shingle", "The Pier's End": "th_edge", "The Quiet Fleet": "th_fell", "The High Grass": "th_fell", "The Low Fell": "th_fell", "The Upturned Keel": "th_keel", "The Salting Cellar": "th_salt", "The Bell Pool": "th_pool"}, effects="SKARHAVN"),
     # a valley under forty years of warm red snow (docs/erythra_brief.md; prestige 5, world/zone_gates.py)
     "Erythra": dict(
         open={"Erythra": "handbuilt_home_erythra"}, deeps="handbuilt_home_erythra_deeps", dungeon=("The Warmworks",),

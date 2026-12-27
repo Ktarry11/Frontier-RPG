@@ -257795,6 +257795,998 @@
         "duration": 3,
         "dispel_type": "bleed"
       }
+    ],
+    "skar_eagle": [
+      {
+        "name": "Fish Breath",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Talons Like Boat Hooks",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Takes You for a Herring",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "silver_otter": [
+      {
+        "name": "Cracks You on Its Chest",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Slides Into You",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Wants to Play",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "sky_ray": [
+      {
+        "name": "Wing Tip",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Long Thin Tail",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Comes Up From Under",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "rack_raven": [
+      {
+        "name": "Goes for the Shiny Bits",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Heavy Black Beak",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Calls the Rest of Them",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "fell_ram": [
+      {
+        "name": "Crack of the Horns",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Static in the Wool",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Clears the Path",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "rower_who_got_up": [
+      {
+        "name": "Oar Handle",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Cold Grip",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Keeps the Stroke",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "bailer_who_got_up": [
+      {
+        "name": "Bucket of the Deep",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Weed Round Your Ankles",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Still Bailing",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "hookman_of_skardes": [
+      {
+        "name": "Gaff Hook",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Big Wet Boot",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Holds You Up by the Belt",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "gutter_of_skardes": [
+      {
+        "name": "Gutting Knife",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Throws a Fish at You",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Slippery Hands",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "the_one_he_told_them_about": [
+      {
+        "name": "Old Hook Still In",
+        "kind": "damage",
+        "amount": 450,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Shadow the Size of the Harbor",
+        "kind": "damage",
+        "amount": 360,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "Knows About Bait",
+        "kind": "damage",
+        "amount": 382,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Old Hook Still In, Again",
+        "kind": "damage",
+        "amount": 765,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Dives and Takes You With It",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 4,
+        "self_only": true,
+        "stat_mods": {},
+        "absorb": 540,
+        "authored_mechanic": "shield"
+      }
+    ],
+    "old_thunderhoof": [
+      {
+        "name": "Rolls Down the Fell",
+        "kind": "damage",
+        "amount": 450,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Horn Full of Weather",
+        "kind": "damage",
+        "amount": 360,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Stamps Twice",
+        "kind": "damage",
+        "amount": 382,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Rolls Down the Fell, Again",
+        "kind": "damage",
+        "amount": 765,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Doesn't Care for Company",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 67
+        }
+      }
+    ],
+    "grandfather_herring_thief": [
+      {
+        "name": "Took a Man's Hat Once",
+        "kind": "damage",
+        "amount": 450,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Beak Like a Plow",
+        "kind": "damage",
+        "amount": 360,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Drops You to See if You'll Crack",
+        "kind": "damage",
+        "amount": 382,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Took a Man's Hat Once, Again",
+        "kind": "damage",
+        "amount": 765,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Won't Share",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 67
+        }
+      }
+    ],
+    "oarsman_of_the_keel": [
+      {
+        "name": "Swings the Oar",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Salt in the Wound",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "In Time With the Rest",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "lookout_of_the_keel": [
+      {
+        "name": "Sees You Coming",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Lantern Full of Water",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Points at You",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "what_lives_in_the_bilge": [
+      {
+        "name": "Round Mouth",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Slime",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Ties Itself Round You",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "keel_wight": [
+      {
+        "name": "Cold Off the Bottom",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Speaks Your Name Wrong",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "No Air in Here",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "dispel_type": "curse"
+      }
+    ],
+    "skarde_hook_hand": [
+      {
+        "name": "The Hook",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Throws You Back",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "The Other Hand",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Weighs You Up",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "the_hand_on_the_rope": [
+      {
+        "name": "Closes",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Makes a Fist",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Rings the Bell",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Drags It Tight",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "the_bench_that_kept_rowing": [
+      {
+        "name": "Pull",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "All Nine Together",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "And Pull",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "And Pull Again",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "the_eel_in_the_mast_step": [
+      {
+        "name": "Swallows the Lamp",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Down in One",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Whole Length of It",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      },
+      {
+        "name": "Thrashes",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "hraudung,_who_wouldnt_turn_back": [
+      {
+        "name": "Order of the Day",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Hold Your Course",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Weight of the Water",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Goes Down With You",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "the_ebb": [
+      {
+        "name": "Takes the Floor Away",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "All the Way Out",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Long Pull Outward",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Nothing Under You",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "crusted_thing": [
+      {
+        "name": "Salt Fist",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Flakes",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Shuts Its Arms",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "cellar_raven": [
+      {
+        "name": "Had the Eyes Out of the Cod",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Flaps in Your Face",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Knows Where the Door Is",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "dispel_type": "curse"
+      }
+    ],
+    "the_cook_who_went_for_a_barrel": [
+      {
+        "name": "Ladle",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Drops the Lid on You",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Pinch of Salt",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      },
+      {
+        "name": "Nobody Leaves Hungry",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "pool_otter": [
+      {
+        "name": "Two at Once",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Slaps the Water",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Took Your Boot",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "ringing_in_the_water": [
+      {
+        "name": "Low Note",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Goes Through Your Teeth",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "And the Echo of It",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "mother_of_the_holt": [
+      {
+        "name": "Cracks You Like a Mussel",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Takes You to the Bottom",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Rolls Over and Over",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Behind You, Under You",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
     ]
   }
 }

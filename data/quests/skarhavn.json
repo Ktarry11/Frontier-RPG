@@ -1,0 +1,2253 @@
+{
+  "quests": [
+    {
+      "quest_id": "skv_under_the_size",
+      "title": "Under the Size",
+      "giver_npc_id": "skv_pier",
+      "zone": "skarhavn",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've got a notch cut in the rail, look. If it comes up to the notch then it's a keeper. You're not up to the notch. You're not up to the *old* notch. It isn't that I've anything against you. I've had a few of you, over the years. There's a whole street of you in the town now, in under Yngvar's boat, and they've got curtains. But there's a man called Skarde who'll want to see you first, and I don't care for how he sees things. So I'm thinking that I didn't catch you. I'm thinking that you were just standing here. You'd be doing something useful, if anybody asked. The eagles are at my bait again, they think that it's theirs, and they'll have you as well if you stand still. And there's the rays coming up after the eagles. Knock down a few of each, and look busy, and I'll go and have a word with Ketil.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Skar Eagle",
+          "count": 6,
+          "zone": "skarhavn"
+        },
+        {
+          "type": "kill",
+          "target": "Sky Ray",
+          "count": 4,
+          "zone": "skarhavn"
+        }
+      ],
+      "accept_text": "Don't go near the edge. I know that you've just come up it, but it's a good deal quicker going down.",
+      "turn_in_text": "That's my bait safe for a week! You've a good arm on you, for somebody I could put in my pocket.\n\nI've had my word with Ketil. He's got the tide board, down on the quay. He didn't laugh, and he laughs at everything.\n\nHere's your hat. It'd come off on the way up.",
+      "next_quest_id": "skv_what_you_are",
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Down-Fisher's Knife",
+          "slot": "main_hand",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 33
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 18401,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_15",
+          "weapon_damage_min": 97,
+          "weapon_damage_max": 131,
+          "attack_speed": 1.6,
+          "block_value": 0
+        },
+        {
+          "name": "Down-Fisher's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 10
+          },
+          "secondary_stats": {
+            "attack_power": 28,
+            "hit_rating": 10
+          },
+          "armor_value": 157,
+          "required_level": 60,
+          "sell_price": 15495,
+          "identity": "assassin",
+          "icon_id": "gear_inv_shoulder_24"
+        },
+        {
+          "name": "Down-Fisher's Sash",
+          "slot": "waist",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 11,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "healing_power": 27
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10653,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_belt_30"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "skv_what_you_are",
+      "title": "What You Are",
+      "giver_npc_id": "skv_harbor",
+      "zone": "skarhavn",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Bersi says that you were just standing there. He's a terrible liar. He goes pink. I've got to put you down as something. I've got a book, and there's a line for everything that comes over this quay. There's a column for fish, and there's a column for timber. There's one that says 'other,' and that one goes to Skarde. I've been looking at the page since breakfast. I had a woman out of there once, a dwarf, and she'd been tickling trout. She stood on my ledger and she read me the law of guests from beginning to end. She'd learned it in the basket, through the slats, from hearing us talk. I've had a bad feeling about that column ever since. So I'm asking you before I pick up the pen. You'd better ask me a few things as well. I'd sooner that you knew what you were standing on.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "law",
+            "skarde",
+            "oar"
+          ]
+        }
+      ],
+      "accept_text": "You can stand on the ledger, everybody does. I've put a bit of felt down.",
+      "turn_in_text": "You'll do it, then? Well, I'm glad, and I'm sorry.\n\nI'll leave the line empty until you're back. If you're not, then I'll put 'guest' anyway, and Skarde can come and argue it with me.\n\nGo and see Dagna, in Keelshade, before you do anything else. She's pulled one. She's the only one of you who has.",
+      "next_quest_id": "skv_curtains",
+      "requires_quests": [
+        "skv_under_the_size"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Tide-Keeper's Spaulders",
+          "slot": "shoulder",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 10
+          },
+          "secondary_stats": {
+            "attack_power": 27,
+            "crit_chance_physical": 10
+          },
+          "armor_value": 251,
+          "required_level": 60,
+          "sell_price": 15495,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_shoulder_25"
+        },
+        {
+          "name": "Tide-Keeper's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 12
+          },
+          "secondary_stats": {
+            "block_value": 15,
+            "defense_rating": 8
+          },
+          "armor_value": 377,
+          "required_level": 60,
+          "sell_price": 15495,
+          "identity": "bulwark",
+          "icon_id": "gear_inv_shoulder_31"
+        },
+        {
+          "name": "Tide-Keeper's Cloak",
+          "slot": "back",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 25
+          },
+          "armor_value": 57,
+          "required_level": 60,
+          "sell_price": 10653,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_16"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "skv_curtains",
+      "title": "They've Got Curtains",
+      "giver_npc_id": "skv_dagna",
+      "zone": "skarhavn",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Ketil's sent you to me to be frightened. Sit down on the bobbin. I'm not going to do it, I haven't got the time. I pulled mine twenty-eight years ago. I was four feet tall, and I still am. I'll tell you what nobody told me. It's not your arms, it's your feet, so take your boots off. The other thing is that you ought to know who you're doing it for. There are sixty-one of us down here. Every one of them's somebody who was only having a nice day out by the water. The most of them never pulled an oar, they couldn't. They're here because I'm here, and it's my word that's holding the roof up, and I'm not so young. If there were two of us then I'd sleep better. Go round and say how do you do. You needn't tell them why. They'll know, they've been watching you out of the windows since you came round the corner.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "skarhavn",
+          "label": "Say how do you do in Keelshade",
+          "spots": [
+            {
+              "x": 58,
+              "y": 84,
+              "text": "There's a line of washing, and there's a very old tauren pegging out socks. \"I caught it, you see,\" he says. \"It was a good strong bite. I thought, 'This'll feed the whole camp.' I wasn't going to let go of it.\" He looks up at the hull over your head. \"I've still not let go,\" he says. \"I've got the rod inside.\"",
+              "r": 3
+            },
+            {
+              "x": 66,
+              "y": 80,
+              "text": "Two gnomes are having an argument over a stove. They were on the same boat. He says that it was her idea to go out so far, and she says that it was his idea to stand up. They've been having it for eleven years. They both stop, and they move over on the bench, and there's a cup put out for you already.",
+              "r": 3
+            },
+            {
+              "x": 72,
+              "y": 82,
+              "text": "There's a school, and it's in a barrel. There isn't anybody in it at this time of day. Somebody's chalked up the lesson on the staves. 'WHAT TO DO IF YOU ARE PICKED UP. 1, go limp. 2, say your name. 3, say it LOUDER.'",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "Mind the gutter. It's only an inch deep to them.",
+      "turn_in_text": "They liked you. I had it by the back door before you'd got here.\n\nThere's one more thing. When you get out to the end, you'll see it. I'm not going to tell you what it's like. Everybody forgets where they are, down here. You've got a kettle, and you've got a bus to moan about, and you *forget*.\n\nSo don't stop pulling. You can look all you like, but don't stop.",
+      "next_quest_id": "skv_nine_strokes",
+      "requires_quests": [
+        "skv_what_you_are"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Copperlatch Leggings",
+          "slot": "legs",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 18
+          },
+          "secondary_stats": {
+            "frost_spell_power": 48
+          },
+          "armor_value": 92,
+          "required_level": 60,
+          "sell_price": 19369,
+          "identity": "frost",
+          "icon_id": "gear_inv_pants_05"
+        },
+        {
+          "name": "Copperlatch Girdle",
+          "slot": "waist",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 29,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 205,
+          "required_level": 60,
+          "sell_price": 10653,
+          "identity": "mail_caster",
+          "icon_id": "gear_inv_belt_05"
+        },
+        {
+          "name": "Copperlatch Belt",
+          "slot": "waist",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 16,
+            "agility": 11
+          },
+          "secondary_stats": {
+            "dodge_rating": 8
+          },
+          "armor_value": 128,
+          "required_level": 60,
+          "sell_price": 10653,
+          "identity": "bear",
+          "icon_id": "gear_inv_belt_33"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "skv_nine_strokes",
+      "title": "Nine Strokes Out",
+      "giver_npc_id": "skv_harbor",
+      "zone": "skarhavn",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "They're on the benches. I've told them who it's for, and there wasn't one who got up. Skarde's come down to watch. He's brought a chair. It's a plain thing. You go out to the end of the pier, and you get in, and you take hold. Eivor calls it. We go out until you can see over, and then we come home. If you let go of the oar then you're catch, and it's the basket, and I won't be able to say a word. There's ray about, and the eagles will have a look at you. The crew can't help you, they've got their hands full. They'd like to. You'll hear them wanting to. I had a cousin who let go on the eighth, and he was nine feet tall. I'm not telling you that to put you off. I'm telling you so that you'll know what they'll be saying about you tonight, if you don't.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "skv_nine_strokes",
+          "count": 1,
+          "label": "Pull an oar with Ketil's crew, out to the end and home"
+        }
+      ],
+      "accept_text": "You'll want your boots off. She'll have told you.",
+      "turn_in_text": "I've put it in the book. Look, I've done it in the red. 'One guest, crew of the *Second Helping*, who pulled bow.'\n\nSkarde's gone home, and he's left his chair.\n\nYou'd better get up to the hall. Hallvard's had them lay you a place, and it's *on* the table, so as you can reach. Don't fall in the soup. It's been done.",
+      "next_quest_id": "skv_eaten_my_bread",
+      "requires_quests": [
+        "skv_curtains"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Oar-Puller's Waistguard",
+          "slot": "waist",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 10,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 24
+          },
+          "armor_value": 308,
+          "required_level": 60,
+          "sell_price": 10653,
+          "identity": "crusader",
+          "icon_id": "gear_inv_belt_28"
+        },
+        {
+          "name": "Oar-Puller's Mace",
+          "slot": "main_hand",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 9,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 38
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 18401,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_05",
+          "weapon_damage_min": 97,
+          "weapon_damage_max": 131,
+          "attack_speed": 2.9,
+          "block_value": 0
+        },
+        {
+          "name": "Oar-Puller's Cuffs",
+          "slot": "wrist",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 27,
+            "haste": 7
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 9685,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_bracer_19"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "skv_eaten_my_bread",
+      "title": "If You've Eaten My Bread",
+      "giver_npc_id": "skv_jarl",
+      "zone": "skarhavn",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "THERE it is! That's who I've been hearing about! Get it something to sit on, somebody. Give it the salt cellar, it's got a cushion on. Now, you eat that. It's only a crumb, to me, but I baked it. There, that's done, and it can't be undone, and if there's a man in this hall who'd lay a hand on you then he'll have to come over me to do it. I'm not a small thing to come over. So you're mine, and I'm yours, and you can ask me whatever you like. I've been told that you people have a lot of questions. We don't keep secrets here. What would we want one for? We haven't done anything that we're ashamed of. Ask me about the lamp! Everybody asks about the lamp. Go on, I like telling it.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "drum",
+            "red",
+            "stops"
+          ]
+        }
+      ],
+      "accept_text": "Eat that up, there's a fish to come, and you'll want to stand well back when they bring it in.",
+      "turn_in_text": "You've gone quiet. Is it the ale? It took me like that, the first time I saw her. You think that there's a size a thing can be, and then there's something bigger.\n\nWell, I've talked. It's your turn now. Ketil's got a face on him like a wet week, and he won't tell me why. He'll tell you, though, since you're crew.",
+      "next_quest_id": "skv_an_hour_late",
+      "requires_quests": [
+        "skv_nine_strokes"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Jarl's Table Breeches",
+          "slot": "legs",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "healing_power": 41,
+            "crit_chance_spell": 10
+          },
+          "armor_value": 185,
+          "required_level": 60,
+          "sell_price": 19369,
+          "identity": "mender",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Jarl's Table Pendant",
+          "slot": "neck",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 24,
+            "hit_rating": 6
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 11622,
+          "identity": "physical",
+          "icon_id": "gear_inv_jewelry_amulet_05"
+        },
+        {
+          "name": "Jarl's Table Legguards",
+          "slot": "legs",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 13,
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "attack_power": 37
+          },
+          "armor_value": 297,
+          "required_level": 60,
+          "sell_price": 19369,
+          "identity": "earthen",
+          "icon_id": "gear_inv_pants_01"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "skv_an_hour_late",
+      "title": "An Hour Late",
+      "giver_npc_id": "skv_harbor",
+      "zone": "skarhavn",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've been writing it in wrong. You've seen it, haven't you? I saw you look at the board, and then you looked at the water. It's not been an hour, it's been nearer two. It goes out when she stops, and it comes in when she starts, and it's been a longer stop every time. I've got it all in a different book. I don't show it to Hallvard. He'd only say that she's old. But this last month it's gone out so far that there's been sea bed showing that I've got no name for. And there's something walking up it. Arna's got the beach. She came to me white as milk. She'd found footprints. I want you to go down on the Shingle and see where they go. You're the right size for not being noticed. Then come back up by the Quiet Fleet, and count the boats for me. There ought to be five, and there ought to be somebody in every one.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "skarhavn",
+          "label": "Follow the footprints up from the Shingle",
+          "spots": [
+            {
+              "x": 46,
+              "y": 180,
+              "text": "They're bare feet, and each one's as long as a bed. They're coming up out of the water in two rows. They're exactly the same distance apart, all the way up the beach. Whoever it was, they were in step.",
+              "r": 3
+            },
+            {
+              "x": 80,
+              "y": 176,
+              "text": "There's a place where they've all stopped. The pebbles have been pushed down in a ring. There's an oar lying in the middle of it, and it's black, and it's so cold that there's frost on it. They've put it down very carefully. It's been laid pointing at the town.",
+              "r": 3
+            },
+            {
+              "x": 230,
+              "y": 154,
+              "text": "It's the last boat in the row, and the stones have been moved. There's a gap at the end, just as wide as a pair of shoulders. The turf's been folded back, the way that you'd fold back a blanket. There's nobody in it.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "If you hear somebody counting, then don't stop to listen. Get behind a rock.",
+      "turn_in_text": "They were in step, and they'd laid down an oar.\n\nThat's how you ask to come aboard. You put your oar down, and you wait to be asked. My grandfather showed me. Nobody's done it like that for hundreds of years.\n\nThey're not coming for us. They're coming for a crew. They've got ninety benches, and they'll be some short.",
+      "next_quest_id": "skv_the_straight_course",
+      "requires_quests": [
+        "skv_eaten_my_bread"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Tide-Reader's Robe",
+          "slot": "chest",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 11,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 45
+          },
+          "armor_value": 92,
+          "required_level": 60,
+          "sell_price": 19369,
+          "identity": "healer",
+          "icon_id": "gear_inv_chest_cloth_11"
+        },
+        {
+          "name": "Tide-Reader's Legplates",
+          "slot": "legs",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 15
+          },
+          "secondary_stats": {
+            "attack_power": 41,
+            "haste": 13
+          },
+          "armor_value": 445,
+          "required_level": 60,
+          "sell_price": 19369,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_pants_14"
+        },
+        {
+          "name": "Tide-Reader's Wristguards",
+          "slot": "wrist",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 22,
+            "hit_rating": 9
+          },
+          "armor_value": 205,
+          "required_level": 60,
+          "sell_price": 9685,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_bracer_19"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "skv_the_straight_course",
+      "title": "The Straight Course",
+      "giver_npc_id": "skv_shingle",
+      "zone": "skarhavn",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I had to run. I've got long legs, and I've never been so glad of them. They're up as far as the big anchor now, and they've started before it's even dark. It's rowers, mostly. You'll see how they walk, they lean back at every other step. And there are bailers behind them, with buckets. They're tipping the water out, and there isn't any water. I got one of them down with a boathook, and a thing fell off him. Then he got up, and I left. I'd like you to get me some of those. It's a rivet, I think. If I'm right about it then there'll be a mark stamped on the head, a long straight line, and I hope that there isn't. It was a story that my mother told me when I wouldn't come in for my tea. I've been walking this beach for thirty years, telling myself that it was only a story.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "skvq_rivet",
+          "count": 7
+        },
+        {
+          "type": "kill",
+          "target": "Bailer Who Got Up",
+          "count": 6,
+          "zone": "skarhavn"
+        }
+      ],
+      "accept_text": "They won't look at you. They look at your hands, to see if you could hold an oar.",
+      "turn_in_text": "It's got the line on it. It's on all seven.\n\nThen it's the *Straight Course*. She went over the edge in my mother's mother's grandmother's time, with ninety men and Hraudung. They never found any of her. You wouldn't, would you? You'd have to look *underneath*.\n\nWhen the tide's right out you can hear them. I'd thought that it was the pier.",
+      "next_quest_id": "skv_two_words",
+      "requires_quests": [
+        "skv_an_hour_late"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Beach-Walker's Bracers",
+          "slot": "wrist",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 21,
+            "crit_chance_physical": 9
+          },
+          "armor_value": 128,
+          "required_level": 60,
+          "sell_price": 9685,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_bracer_05"
+        },
+        {
+          "name": "Beach-Walker's Vambraces",
+          "slot": "wrist",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 19,
+            "strength": 13
+          },
+          "secondary_stats": {
+            "parry_rating": 9
+          },
+          "armor_value": 308,
+          "required_level": 60,
+          "sell_price": 9685,
+          "identity": "warden",
+          "icon_id": "gear_inv_bracer_05"
+        },
+        {
+          "name": "Beach-Walker's Gloves",
+          "slot": "hands",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "fire_spell_power": 34
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 12590,
+          "identity": "fire",
+          "icon_id": "gear_inv_gauntlets_24"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "skv_two_words",
+      "title": "Two Words Long",
+      "giver_npc_id": "skv_skald",
+      "zone": "upturned_keel",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's verse ninety-one. I could sing it in my sleep, and I have, and my husband's complained. 'Straight he steered her, Hraudung the unbending.' It's a good line. It's a lie, and we all know it. It should say that ninety men asked him to turn her, and he'd said that he wouldn't, and he didn't like to look a fool. We gave him a verse. We've been singing it at people's namings! So there he is, down there, or up there, whichever it is. He's heard his whole harbor telling him for six hundred years that he was right. No wonder that he's still going. Yngvar knows where the hatch is, over by the east water. Somebody's got to go in and get through that crew to him. You'll come to the hand on the bell rope first, and it's still ringing. There's Skarde to get past as well. He went in on the last tide with his hooks. He's heard that there's a whole ship down there, and nobody's sorted it.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Skarde Hook-Hand",
+          "count": 1,
+          "zone": "upturned_keel"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Hand on the Rope",
+          "count": 1,
+          "zone": "upturned_keel"
+        }
+      ],
+      "accept_text": "Everything's upside down in there. You'll be walking on the deck beams. Look out for the benches, they're overhead, and they're not empty.",
+      "turn_in_text": "You heard the bell stop? So did I. I was in the bath.\n\nAnd Skarde's done. I'm not glad. I knew his father. Liv's sitting out on the wall by the yard with her apron off, and she's opened all of the baskets.\n\nThere's still the oars going. It's very faint. It's like somebody knocking, and they've been too well brought up to knock any louder.",
+      "next_quest_id": "skv_way_enough",
+      "requires_quests": [
+        "skv_the_straight_course"
+      ],
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Verse-Mender's Greataxe",
+          "slot": "main_hand",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "axe_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 56
+          },
+          "secondary_stats": {
+            "attack_power": 149,
+            "crit_chance_physical": 56
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 37356,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_axe_08",
+          "weapon_damage_min": 321,
+          "weapon_damage_max": 434,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Verse-Mender's Jerkin",
+          "slot": "chest",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 26,
+            "intellect": 20
+          },
+          "secondary_stats": {
+            "healing_power": 112
+          },
+          "armor_value": 471,
+          "required_level": 60,
+          "sell_price": 29885,
+          "identity": "healer",
+          "icon_id": "gear_inv_chest_leather_09"
+        },
+        {
+          "name": "Verse-Mender's Hood",
+          "slot": "head",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 38
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 103
+          },
+          "armor_value": 199,
+          "required_level": 60,
+          "sell_price": 23908,
+          "identity": "shadow",
+          "icon_id": "gear_inv_helmet_32"
+        }
+      ],
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "skv_way_enough",
+      "title": "Way Enough",
+      "giver_npc_id": "skv_skald",
+      "zone": "upturned_keel",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've been thinking about what you say to a man like that. You can't tell Hraudung that he was wrong. He knows it already, it's the only thing that he's ever thought about. Here's what you call, when you want a crew to stop. You don't shout 'stop.' You say, 'Way enough.' It means that you've come far enough. It means you can put it down, and nobody's going to think the less of you. He'd have said it ten thousand times in his life, coming in to that quay. He had one more to say, and it stuck in his throat. He won't say it for you. You'll have to go through the bench, and there's an eel in there that's as long as the nave. And then you'll have to knock him about until he's tired enough to hear it. It isn't pretty. I'm changing the verse. I'll have it done by the time that you're out, and I want him to be the first one who hears it.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Bench That Kept Rowing",
+          "count": 1,
+          "zone": "upturned_keel"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Eel in the Mast-Step",
+          "count": 1,
+          "zone": "upturned_keel"
+        },
+        {
+          "type": "kill_boss",
+          "target": "Hraudung, Who Wouldn't Turn Back",
+          "count": 1,
+          "zone": "upturned_keel"
+        }
+      ],
+      "accept_text": "If the rowing stops, then stand still. They'll want to look at one another. I should think that it'll be a long time since they did.",
+      "turn_in_text": "I sang it down the hatch. 'Ninety men asked him, and he was ashamed to.' It doesn't scan. I don't care.\n\nIt went quiet. And then there was a noise, and I couldn't think what it was, and I had to go and find my husband to ask him. It was oars going into the rack. It was one after another, and nobody was hurrying.\n\nHe's not said it yet, though. I'd have heard.",
+      "next_quest_id": "skv_big_tide",
+      "requires_quests": [
+        "skv_two_words"
+      ],
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Verse-Mender's Hauberk",
+          "slot": "chest",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 29
+          },
+          "secondary_stats": {
+            "healing_power": 106,
+            "mp5": 6
+          },
+          "armor_value": 755,
+          "required_level": 60,
+          "sell_price": 29885,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_chest_chain_16"
+        },
+        {
+          "name": "Verse-Mender's Breastplate",
+          "slot": "chest",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 65,
+            "strength": 26
+          },
+          "secondary_stats": {
+            "defense_rating": 52
+          },
+          "armor_value": 1132,
+          "required_level": 60,
+          "sell_price": 29885,
+          "identity": "tank",
+          "icon_id": "gear_inv_chest_plate11"
+        },
+        {
+          "name": "Verse-Mender's Band",
+          "slot": "ring",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 15
+          },
+          "secondary_stats": {
+            "attack_power": 59,
+            "hit_rating": 15
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 17931,
+          "identity": "physical",
+          "icon_id": "gear_inv_jewelry_ring_32"
+        }
+      ],
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "skv_big_tide",
+      "title": "The Harbor's Empty",
+      "giver_npc_id": "skv_seer",
+      "zone": "skarhavn",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Give me your hand. Put it there, next to mine. You feel that, and you tell me I'm an old woman. It's slowing down. It's been slowing down since noon. It'll stop tonight, and it'll be a long one, the longest that we've had. I was rocked to that. My mother used to say, 'Hush, she's only turning over.' I've never told anybody, but I've been counting the gaps for a good while now, and they go one way. When it stops then the sea will go out. It'll go right out, all of it, and the way will be open from the bottom of the world up to this step. They've put down their oars, and he still hasn't told them that they can come home. They'll walk up. Hallvard's got everybody who can hold an axe, and I've asked for you. They'll stop for one of their own crew. You pulled an oar. You're the last one that did.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "skv_big_tide",
+          "count": 1,
+          "label": "Hold the quay until the tide comes in"
+        }
+      ],
+      "accept_text": "Keep one hand on the stone. You'll know before the rest of us do.",
+      "turn_in_text": "He said it. I heard him say it, and I'm seventy yards up and half deaf.\n\nIt was a hundred and nine that time. I'd not like to tell you what I thought at a hundred. And then they all *laughed*, did you see? They were slapping one another on the back.\n\nShe was slow to start again. I had my hand flat on the stone, and I'd swear that she didn't want to.\n\nI'm the only one who's said that aloud. I'd be obliged to you if you didn't say who.",
+      "next_quest_id": "skv_put_it_back",
+      "requires_quests": [
+        "skv_way_enough"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Drum-Listener's Slippers",
+          "slot": "feet",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 29,
+            "crit_chance_spell": 10
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 12590,
+          "identity": "arcane_crit",
+          "icon_id": "gear_inv_boots_06"
+        },
+        {
+          "name": "Drum-Listener's Gauntlets",
+          "slot": "hands",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "nature_spell_power": 29,
+            "haste": 9
+          },
+          "armor_value": 205,
+          "required_level": 60,
+          "sell_price": 12590,
+          "identity": "storm",
+          "icon_id": "gear_inv_gauntlets_23"
+        },
+        {
+          "name": "Drum-Listener's Grips",
+          "slot": "hands",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 128,
+          "required_level": 60,
+          "sell_price": 12590,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_24"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "skv_put_it_back",
+      "title": "Put It Back",
+      "giver_npc_id": "skv_yard",
+      "zone": "skarhavn",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've done the baskets. There's 'metal,' and there's 'wood,' and I've burned the other label. I've been going through it all with that goblin, and he's told me what everything is. It isn't what we'd got written down. This is a bell. It says 'Booty Bay' on it, he read it out to me. He says that somebody'll have been ringing that when it was foggy, so that their friends could find the way in. It's been in with the scrap for six years. I keep on thinking about the fog. I'm too big to take it back. I'd go through the pier. I know that you've got a way down, you people have always got stones and things. Would you hang it up again? It goes on the end of the long dock. There was a wooden leg in with it as well, and that's got a name on. I'd like you to look at the water, while you're there, and tell me if you could see us.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "booty_bay",
+          "label": "Hang up the bell in Booty Bay",
+          "spots": [
+            {
+              "x": 108,
+              "y": 96,
+              "text": "There's a bracket at the end of the dock with nothing hanging on it. You hang up the bell. An old sailor's sitting on a barrel with one trouser leg pinned up, and he looks at the bell, and he looks at what you've got under your arm. \"I threw that at a seagull,\" he says. \"I was never so ashamed.\" You give it to him, and he holds it in his lap. \"Where in all the seas did you get it?\" he says, and you find that you've looked up.\n\nThere's just the sky up there. It's blue, and it's got one long thin cloud in it, dead straight, like the underside of a shelf.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "It doesn't matter if it takes you a while. It's waited for six years.",
+      "turn_in_text": "You could see a line? That'll be the shelf. That'll be *us*.\n\nI had a thought. I've been dropping things off the end of the pier all of my life. I had an apple core there on Thursday.\n\nI've made a new basket. It says 'Somebody's.' Ketil's put it in the book. He's ruled a line for it, and everything.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "skv_big_tide"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Basket-Opener's Handguards",
+          "slot": "hands",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 308,
+          "required_level": 60,
+          "sell_price": 12590,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_gauntlets_21"
+        },
+        {
+          "name": "Basket-Opener's Spear",
+          "slot": "main_hand",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 28,
+            "stamina": 17
+          },
+          "secondary_stats": {
+            "attack_power": 73
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 24212,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_halberd_11",
+          "weapon_damage_min": 130,
+          "weapon_damage_max": 177,
+          "attack_speed": 3.0,
+          "block_value": 0
+        },
+        {
+          "name": "Basket-Opener's Mantle",
+          "slot": "shoulder",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 12,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "healing_power": 31
+          },
+          "armor_value": 78,
+          "required_level": 60,
+          "sell_price": 15495,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_shoulder_10"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "skv_other",
+      "title": "The Other Shoe",
+      "giver_npc_id": "skv_human",
+      "zone": "skarhavn",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Where was it? In with the *bait*? That's my shoe, that's my left one. I've been going about in a slipper for four years. I was asleep, that's the stupid part. I'd got my hat over my face. I had one foot over the side of the boat, and it went in through the buckle. I came up all the way by my shoe! I looked at the undersides of birds for the best part of a day. And then when I got to the top a great big hand came down, and it took the shoe, and it shook me out of it. I went in 'other.' The shoe went in 'metal,' for the buckle. My Margaret gave me those. She'd saved for them. She'd have been standing on the jetty with the lamp. I'm not going back, my knees wouldn't have it, but I've got the pair now. I'd like to try to throw a letter down. The thing is that it'd blow about. I'd want something good and heavy to tie it on.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "skvq_barb",
+          "count": 5
+        }
+      ],
+      "accept_text": "It goes straight down, a ray's barb. The lads use them for plumb lines.",
+      "turn_in_text": "That's perfect, that's like a dart. I've written it small, so as to get it all in. I've told her about the haddock.\n\nI let it go off the end, right over the bay. I watched it until I couldn't see it.\n\nIt might be a day before it's down. She's always out on that jetty of a Thursday. I've put on both of my shoes.",
+      "next_quest_id": null,
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Pell Cap",
+          "slot": "head",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 12,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 157,
+          "required_level": 60,
+          "sell_price": 15495,
+          "identity": "strength",
+          "icon_id": "gear_inv_helmet_04"
+        },
+        {
+          "name": "Pell Cloak",
+          "slot": "back",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 24,
+            "hit_rating": 6
+          },
+          "armor_value": 57,
+          "required_level": 60,
+          "sell_price": 10653,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_12"
+        },
+        {
+          "name": "Pell Coif",
+          "slot": "head",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 15,
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "attack_power": 30
+          },
+          "armor_value": 251,
+          "required_level": 60,
+          "sell_price": 15495,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_helmet_38"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "skv_four_thousand",
+      "title": "Four Thousand Fish",
+      "giver_npc_id": "skv_racks",
+      "zone": "skarhavn",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I'll tell you what I dream about. I dream that I've turned them all, and I get to the end, and I've started at the wrong end. It's the winter, this. You're looking at it. It's what stands between this town and eating its own boots. And the ravens come over the fell in the morning, all together, and they each take the one eye. They don't take the fish! I could understand it if they took the fish. It's only the eye, and then they go on to the next. Nobody'll eat it with one eye gone, they say that it's looking at something behind you. I had my grandmother up on the roof with a drum, and they liked it. They brought their friends. You're a good small size. You could get in among the racks where I can't. I'd not call it glorious. I'd call it breakfast.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Rack Raven",
+          "count": 10,
+          "zone": "skarhavn"
+        }
+      ],
+      "accept_text": "Go down the rows, and keep the fish between you and them. They don't like to lose their place.",
+      "turn_in_text": "It's gone *quiet*. I've just heard the wind go through them. They all turn round together, look, like people in church.\n\nTake a fish. No, you'd never lift it. Take a fin.\n\nThere's one old devil who didn't come down with the rest of them. He's not a raven. You'll see the hat.",
+      "next_quest_id": "skv_grandfather",
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Split-Cod Sash",
+          "slot": "waist",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "frost_spell_power": 34
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10653,
+          "identity": "frost",
+          "icon_id": "gear_inv_belt_18"
+        },
+        {
+          "name": "Split-Cod Helm",
+          "slot": "head",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 10
+          },
+          "secondary_stats": {
+            "attack_power": 27,
+            "crit_chance_physical": 10
+          },
+          "armor_value": 377,
+          "required_level": 60,
+          "sell_price": 15495,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_helmet_39"
+        },
+        {
+          "name": "Split-Cod Greaves",
+          "slot": "feet",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 21,
+            "crit_chance_physical": 9
+          },
+          "armor_value": 205,
+          "required_level": 60,
+          "sell_price": 12590,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_boots_05"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "skv_grandfather",
+      "title": "You'll See the Hat",
+      "giver_npc_id": "skv_racks",
+      "zone": "skarhavn",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "He was an old bird when my mother was a girl. We call him Grandfather Herring-Thief, and it's not a joke, we lay a place for him at Midwinter. He takes the one fish from every rack. He's always done it, and it's fair, it's rent. But he took a man's hat last spring, and the man was still under it. It was one of yours, from Keelshade. He put him down again, right on the top of the ship hall, and he sat there and looked at him. And since then he's been bringing them to the nest. He doesn't hurt them, much. I think that he's trying to feed them up. I think that he's got muddled, he's lost his mate, and here's a lot of little things with big eyes, all shouting. I'm fond of him. But there were two of them that he dropped. He'll come down for a fight if you shout at him from the racks.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Grandfather Herring-Thief",
+          "count": 1,
+          "zone": "skarhavn"
+        }
+      ],
+      "accept_text": "Take your hat off before you go up. It's only sense.",
+      "turn_in_text": "Well, that's Midwinter spoiled.\n\nThey got the ladder up to the nest. There were three of them in it, safe and well. They'd got a blanket each. One of them's asked if somebody could keep an eye on the egg.\n\nThere's an *egg*. I've got it in with the bread, where it's warm. I've put the hat on it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "skv_four_thousand"
+      ],
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Split-Cod Boots",
+          "slot": "feet",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 21
+          },
+          "secondary_stats": {
+            "attack_power": 56,
+            "hit_rating": 21
+          },
+          "armor_value": 326,
+          "required_level": 60,
+          "sell_price": 19425,
+          "identity": "assassin",
+          "icon_id": "gear_inv_boots_08"
+        },
+        {
+          "name": "Split-Cod Sabatons",
+          "slot": "feet",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 23
+          },
+          "secondary_stats": {
+            "block_value": 31,
+            "defense_rating": 17
+          },
+          "armor_value": 784,
+          "required_level": 60,
+          "sell_price": 19425,
+          "identity": "bulwark",
+          "icon_id": "gear_inv_boots_plate_02"
+        },
+        {
+          "name": "Split-Cod Leggings",
+          "slot": "legs",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 33
+          },
+          "secondary_stats": {
+            "spell_power": 98,
+            "haste": 27
+          },
+          "armor_value": 235,
+          "required_level": 60,
+          "sell_price": 29885,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_pants_08"
+        }
+      ],
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "skv_static",
+      "title": "Everything I Knit",
+      "giver_npc_id": "skv_high",
+      "zone": "skarhavn",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Don't touch the gate! There, you've done it now. It'll wear off by the evening. You look like a dandelion. It's in the wool. It's always been in the wool, a bit, you'd get a snap off your vest of a morning. This year I've had a hat go off by itself. It's the storms, they're coming round by the east instead of over the top, and it all goes into the rams, and it's got to come out somewhere. They've had two walls down. They're running at one another from a mile off, and you can see it from the harbor. I've got to have them sheared, or somebody's going to be killed. They won't stand for me. You'd have to put them on their backs first. I'll want seven armfuls, and you'd best carry it on a stick. The old one, up at the top by the hand, you leave him to me. No, I can't do him either. We'll talk about him.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "skvq_wool",
+          "count": 7
+        },
+        {
+          "type": "kill",
+          "target": "Fell Ram",
+          "count": 5,
+          "zone": "skarhavn"
+        }
+      ],
+      "accept_text": "Let them come at you, and then don't be there. That's the whole of the trade.",
+      "turn_in_text": "You've got seven! Put it down over there, on the grass, a long way away from the other seven.\n\nI'm going to make a blanket for the Drum-men. They stand up there at Hjarteslag all night in the wind, waiting for her to stop. I thought that it might keep them awake.\n\nYou've still got a bit of it in your hair.",
+      "next_quest_id": "skv_thunderhoof",
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Ram-Caller's Staff",
+          "slot": "main_hand",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 28,
+            "stamina": 17
+          },
+          "secondary_stats": {
+            "attack_power": 73
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 24212,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_26",
+          "weapon_damage_min": 53,
+          "weapon_damage_max": 72,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Ram-Caller's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 19,
+            "agility": 13
+          },
+          "secondary_stats": {
+            "dodge_rating": 10
+          },
+          "armor_value": 157,
+          "required_level": 60,
+          "sell_price": 15495,
+          "identity": "bear",
+          "icon_id": "gear_inv_shoulder_25"
+        },
+        {
+          "name": "Ram-Caller's Cuffs",
+          "slot": "wrist",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 12
+          },
+          "secondary_stats": {
+            "nature_spell_power": 34
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 9685,
+          "identity": "nature",
+          "icon_id": "gear_inv_bracer_17"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "skv_thunderhoof",
+      "title": "The Weather in His Horns",
+      "giver_npc_id": "skv_high",
+      "zone": "skarhavn",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "That's him, up there by the stone hand. He's been standing like that since Sunday. He's not eating. He's *holding* it. Old Thunderhoof's my father's ram. He was the first one that I ever called. When there's too much in the air then the rest of them go silly, and he goes and stands on the highest place, and he takes it. He's done it all of his life. He puts his head up, and it comes down on him instead of on the flock. I've seen his horns lit up from one end to the other. But there's never been this much of it. He can't let it go. If he stays up there it'll cook him. If somebody fights him, though, then he'll use it. He'll use every bit of it. It's going to be the worst ten minutes of your life, and I can't think of any other way to do it. Knock it out of him. Would you do that?",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Old Thunderhoof",
+          "count": 1,
+          "zone": "skarhavn"
+        }
+      ],
+      "accept_text": "Take your buckles off. I'm not joking, now.",
+      "turn_in_text": "Did you see the *sky*? It went up from him like a tree!\n\nHe's lying down. No, he's all right. I've had my ear on him. He's had half a turnip, and he bit me.\n\nIt's the first time that he's lain down since I was married. They've all gone and lain down round him, look, with their backs to the wind.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "skv_static"
+      ],
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Ram-Caller's Spaulders",
+          "slot": "shoulder",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 30
+          },
+          "secondary_stats": {
+            "spell_power": 82,
+            "crit_chance_spell": 15
+          },
+          "armor_value": 638,
+          "required_level": 60,
+          "sell_price": 23908,
+          "identity": "mail_caster",
+          "icon_id": "gear_inv_shoulder_15"
+        },
+        {
+          "name": "Ram-Caller's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 28,
+            "intellect": 28
+          },
+          "secondary_stats": {
+            "attack_power": 75
+          },
+          "armor_value": 958,
+          "required_level": 60,
+          "sell_price": 23908,
+          "identity": "crusader",
+          "icon_id": "gear_inv_shoulder_31"
+        },
+        {
+          "name": "Ram-Caller's Pendant",
+          "slot": "neck",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 40
+          },
+          "secondary_stats": {
+            "defense_rating": 27,
+            "dodge_rating": 18
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 17931,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        }
+      ],
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "skv_got_away",
+      "title": "It Was This Long",
+      "giver_npc_id": "skv_pier",
+      "zone": "skarhavn",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It was THIS long. I'd show you, but I've not got the arms for it, and I've got the longest arms in Skarhavn. It's forty-one years ago. I'd have been a lad. She took the bait at sun-up, and I had her until it was dark, and she towed the pier. Look at it! It used to be straight. I got her up to the edge, and she put her eye over, and she looked at me. And the line went. I've told that story every night since then, and there's nobody who believes it. They say, 'Here's Bersi with his ray.' My wife believed me. She'd say, 'What color was her eye?' I never told her, I was saving it. I'm not asking you to do it for the money. I saw her on Monday. She came right underneath us, and all of the lamps went out, one after another, and they came on again behind her. She's still got my hook in. She won't come up while there's little ones about, so you'll want to clear a few of the rays off first.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The One He Told Them About",
+          "count": 1,
+          "zone": "skarhavn"
+        },
+        {
+          "type": "kill",
+          "target": "Sky Ray",
+          "count": 5,
+          "zone": "skarhavn"
+        }
+      ],
+      "accept_text": "It's gold, her eye is. I've never told anybody that.",
+      "turn_in_text": "That's my hook. I bent that hook on this rail.\n\nI thought that I'd be happier. I've got it in my hand, and it's just a hook. What'll I talk about now?\n\n...They'll say that you caught her, won't they? They'll say, 'It took somebody the size of a boot.' That's a *good* one. That's a better one. I'll say that I held the lamp.",
+      "next_quest_id": null,
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Down-Fisher's Robe",
+          "slot": "chest",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 44
+          },
+          "secondary_stats": {
+            "fire_spell_power": 121
+          },
+          "armor_value": 235,
+          "required_level": 60,
+          "sell_price": 29885,
+          "identity": "fire",
+          "icon_id": "gear_inv_chest_cloth_11"
+        },
+        {
+          "name": "Down-Fisher's Girdle",
+          "slot": "waist",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 23,
+            "intellect": 23
+          },
+          "secondary_stats": {
+            "attack_power": 61
+          },
+          "armor_value": 522,
+          "required_level": 60,
+          "sell_price": 16437,
+          "identity": "earthen",
+          "icon_id": "gear_inv_belt_29"
+        },
+        {
+          "name": "Down-Fisher's Belt",
+          "slot": "waist",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 18
+          },
+          "secondary_stats": {
+            "healing_power": 69,
+            "crit_chance_spell": 18
+          },
+          "armor_value": 326,
+          "required_level": 60,
+          "sell_price": 16437,
+          "identity": "mender",
+          "icon_id": "gear_inv_belt_14"
+        }
+      ],
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "skv_two_minutes",
+      "title": "She Said Two Minutes",
+      "giver_npc_id": "skv_innkeeper",
+      "zone": "skarhavn",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I'm out of salt. I've been out of salt since I was born. We send to Stenhald for it, on a sledge, and there's a whole cellar of it down on the Shingle, cut into the rock, and there's nobody will go in. It's my great-aunt. She's in there. She was the cook for the hall, and there was a feast on, and she went for a barrel. She said, 'I'll be two minutes.' That's a hundred and twelve years. You can hear her humming. My mother went as far as the door, and she called out, 'The guests have gone, Auntie!' and a voice said, 'Tell them that it's nearly ready.' She's got things in there with her. She's salted everything that ever went in to fetch her, and they've got up again. I don't want her hurt. But there's no other way to get a ladle off that woman. Go in, and get through the crusted ones, and tell her that it was a lovely dinner.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Cook Who Went for a Barrel",
+          "count": 1,
+          "zone": "salting_cellar"
+        },
+        {
+          "type": "kill",
+          "target": "Crusted Thing",
+          "count": 6,
+          "zone": "salting_cellar"
+        }
+      ],
+      "accept_text": "If she gives you something to taste, then say that it's perfect. Don't say that it needs anything.",
+      "turn_in_text": "She'd still got the *list*? Give it here. 'Forty for dinner. Cod, turnips, the good butter.' There's a tick next to everything but the salt.\n\nI've put the pan on. It's her pan. I'm doing it tonight, just the way that it's written, and I'm laying forty places.\n\nI know that they've all been dead for a hundred years. But she did say two minutes.",
+      "next_quest_id": null,
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Fullcup Waistguard",
+          "slot": "waist",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 27
+          },
+          "secondary_stats": {
+            "attack_power": 72,
+            "haste": 23
+          },
+          "armor_value": 784,
+          "required_level": 60,
+          "sell_price": 16437,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_belt_14"
+        },
+        {
+          "name": "Fullcup Greatsword",
+          "slot": "main_hand",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 71,
+            "stamina": 40
+          },
+          "secondary_stats": {
+            "attack_power": 179
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 37356,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_02",
+          "weapon_damage_min": 321,
+          "weapon_damage_max": 434,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Fullcup Gloves",
+          "slot": "hands",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 31
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 84
+          },
+          "armor_value": 163,
+          "required_level": 60,
+          "sell_price": 19425,
+          "identity": "shadow",
+          "icon_id": "gear_inv_gauntlets_15"
+        }
+      ],
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "skv_bell_pool",
+      "title": "Somebody Dropped It",
+      "giver_npc_id": "skv_smith",
+      "zone": "skarhavn",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It was my grandfather who dropped it. We don't say so. We say, 'It was dropped.' It's the best bell that's ever been cast in Thunvald. There's nine tons in it, and there's a note in there that would take the frost off a window. They were carrying it over the top, and one of them stopped to sneeze. It went down in the pool. The otters have got it now. They ring it all night long, and it's *flat*, it's a quarter-tone flat, there's a chip out of the lip. I've lain awake to that for sixty years. I'm not asking you to bring it up. I only want the otters out from round it, and that ringing that's got loose in the water. It's come off the bell altogether, and it's going round by itself. If I could just get down there with a file for one hour, then I'd die happy. There's an old mother otter, and she won't like it.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Mother of the Holt",
+          "count": 1,
+          "zone": "bell_pool"
+        },
+        {
+          "type": "kill",
+          "target": "Ringing in the Water",
+          "count": 5,
+          "zone": "bell_pool"
+        }
+      ],
+      "accept_text": "Put wool in your ears. If your teeth start to hum, then you're standing in the wrong place.",
+      "turn_in_text": "Listen, did you hear that? That's a true note, that's as clean as a whistle. I was in up to my neck, and there was a pup holding the lamp.\n\nWe're going to leave it down there. I asked my wife, and she said that it'd only wake the cat.\n\nIt's gone right down the fjord. You can feel it in the stones. It goes in between the beats of the Drum, and it doesn't half make it sound tired.",
+      "next_quest_id": null,
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Linkwright Breeches",
+          "slot": "legs",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 29
+          },
+          "secondary_stats": {
+            "attack_power": 79,
+            "crit_chance_physical": 29
+          },
+          "armor_value": 471,
+          "required_level": 60,
+          "sell_price": 29885,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_pants_05"
+        },
+        {
+          "name": "Linkwright Band",
+          "slot": "ring",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 40
+          },
+          "secondary_stats": {
+            "defense_rating": 27,
+            "dodge_rating": 18
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 17931,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_jewelry_ring_24"
+        },
+        {
+          "name": "Linkwright Legguards",
+          "slot": "legs",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 30
+          },
+          "secondary_stats": {
+            "attack_power": 81,
+            "hit_rating": 30
+          },
+          "armor_value": 755,
+          "required_level": 60,
+          "sell_price": 29885,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_pants_03"
+        }
+      ],
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "skv_ninetieth",
+      "title": "Eighty-Nine Oars",
+      "giver_npc_id": "skv_shipwright",
+      "zone": "skarhavn",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's got to be ninety. You can't have a ship with eighty-nine, she'd go round in a ring. Do you see that bridge? It's a beautiful piece of ash, that. It was cut for her. I went in for my dinner, and when I came out somebody'd laid it over the narrows, since they couldn't be bothered to go round. That's eleven years ago. There are people who've *proposed* on it. I can't get it back now, there'd be a riot. So I'm cutting a new one. I've got the wood. But I fletch my oars, it's an old trick, you put a line of feather down the back of the blade and it comes out of the water like a knife. I want eagle, and I want them long. And you could run those otters off the bridge while you're passing. They've been sliding down the blade, and they've had all of the paint off.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "skvq_feather",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Silver Otter",
+          "count": 6,
+          "zone": "skarhavn"
+        }
+      ],
+      "accept_text": "The tail, not the wing. If it bends then I don't want it.",
+      "turn_in_text": "Oh, those are good. Look at the length of that!\n\nI'll have her in the water by the spring. Ninety oars, and there'll be a bench for the short ones. I've measured Dagna.\n\nI had a look at the bridge, after. There were two names cut in it that I didn't know. They were very small, and they were quite low down. It isn't only our lot who've been proposing.",
+      "next_quest_id": null,
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Tarbrush Hood",
+          "slot": "head",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 35,
+            "crit_chance_spell": 12
+          },
+          "armor_value": 78,
+          "required_level": 60,
+          "sell_price": 15495,
+          "identity": "arcane_crit",
+          "icon_id": "gear_inv_helmet_63"
+        },
+        {
+          "name": "Tarbrush Legplates",
+          "slot": "legs",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 28,
+            "strength": 18
+          },
+          "secondary_stats": {
+            "parry_rating": 12
+          },
+          "armor_value": 445,
+          "required_level": 60,
+          "sell_price": 19369,
+          "identity": "warden",
+          "icon_id": "gear_inv_pants_12"
+        },
+        {
+          "name": "Tarbrush Wristguards",
+          "slot": "wrist",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 205,
+          "required_level": 60,
+          "sell_price": 9685,
+          "identity": "hunter",
+          "icon_id": "gear_inv_bracer_17"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "skv_mothers_boat",
+      "title": "Bailing Out My Mother",
+      "giver_npc_id": "skv_fleet",
+      "zone": "skarhavn",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You'll forgive me if I don't get up. I've only just got down. You can take the other bucket. It rained last night, and there's an inch in her. I know that it runs off! It's a ring of stones on a hill. But she couldn't abide wet feet. I've done it every time that it's rained for fifty-three years, and I do my grandmother as well, and I do the two at the end, since there's nobody left to do them. There's been somebody trampling about. They came in the night and they went along the row, and they stood at the end of each of them. They were asking for something. They were very civil about it. I heard them say, 'Is there an oar in there who'd come?' There was one who got up. That was Uncle Sten, he never could say no. Would you see to the other two for me? I can't manage the long one, with my back. And if those rowers come round again, dripping, you tell them that my mother's *resting*.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "skarhavn",
+          "label": "Bail out two of the stone boats",
+          "spots": [
+            {
+              "x": 212,
+              "y": 145,
+              "text": "It's the longest of them. You climb in over the stones, and you bail. There isn't anything in it but grass. You do it properly, all the same, from the one end to the other. When you've finished you find that you've stepped over the side and not through it.",
+              "r": 3
+            },
+            {
+              "x": 200,
+              "y": 164,
+              "text": "This one's only got half of a name on the stone. You bail it out. It's very quiet, and you can feel the Drum in the ground, a long way down, and while you're bending over it misses one. The whole hill waits. Then it goes on.",
+              "r": 3
+            }
+          ]
+        },
+        {
+          "type": "kill",
+          "target": "Rower Who Got Up",
+          "count": 6,
+          "zone": "skarhavn"
+        }
+      ],
+      "accept_text": "You'll want to start at the bow. She'd always have it done from the bow.",
+      "turn_in_text": "That's lovely and dry. You've made a better job of it than I do.\n\nI've had a word with Uncle Sten's stone. I told him, 'You've been very kind, and you're to come straight home when it's finished.'\n\nI put a bit of cake out. I don't hold with it, but he's had a long walk.",
+      "next_quest_id": null,
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Boat-Bailer's Bracers",
+          "slot": "wrist",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 10,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 128,
+          "required_level": 60,
+          "sell_price": 9685,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_16"
+        },
+        {
+          "name": "Boat-Bailer's Vambraces",
+          "slot": "wrist",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9
+          },
+          "secondary_stats": {
+            "attack_power": 22,
+            "hit_rating": 9
+          },
+          "armor_value": 308,
+          "required_level": 60,
+          "sell_price": 9685,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_bracer_04"
+        },
+        {
+          "name": "Boat-Bailer's Slippers",
+          "slot": "feet",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 11,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "healing_power": 27
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 12590,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_boots_03"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "skv_what_it_is",
+      "title": "What Is It, Then?",
+      "giver_npc_id": "skv_goblin",
+      "zone": "skarhavn",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I'm RICH, and I can't pick any of it up! That's a comedy. Somebody ought to put that on. They've got two hundred years of our stuff in that yard. They've got a Horde warship! It's got the sails on! They've been using it to keep a door open. I had a nice little arrangement, I'd tell them what a thing was for, and they'd laugh, and I'd get to keep something small. Then Skarde's lot moved in. The hookmen tip it out, and the gutters go through it, and what they can't sell they melt. They melted a *printing press*. I went to say something, and one of them picked me up and looked at the label in my vest. I said, 'I'm with the council,' and he put me down in a bucket. I'd like you to go and explain it to them. I'd like you to use a sword.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hookman of Skarde's",
+          "count": 6,
+          "zone": "skarhavn"
+        },
+        {
+          "type": "kill",
+          "target": "Gutter of Skarde's",
+          "count": 6,
+          "zone": "skarhavn"
+        }
+      ],
+      "accept_text": "Go for the shins. It's what we've got.",
+      "turn_in_text": "They've gone back over the fence. One of them was *limping*. I've never been so happy.\n\nI've been through the first heap. There's a crate from Ratchet with my cousin's name on it. There's a church organ. There's a parrot, he's fine, he's been living in the organ.\n\nI'm going to open a shop. I'm going to call it 'You Dropped This.'",
+      "next_quest_id": null,
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Salvage Staff",
+          "slot": "main_hand",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 20,
+            "intellect": 16
+          },
+          "secondary_stats": {
+            "healing_power": 84
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 24212,
+          "identity": "healer",
+          "icon_id": "gear_inv_staff_18",
+          "weapon_damage_min": 53,
+          "weapon_damage_max": 72,
+          "attack_speed": 3.1,
+          "block_value": 0
+        },
+        {
+          "name": "Salvage Jerkin",
+          "slot": "chest",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 13,
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "attack_power": 39
+          },
+          "armor_value": 185,
+          "required_level": 60,
+          "sell_price": 19369,
+          "identity": "feral",
+          "icon_id": "gear_inv_chest_leather_05"
+        },
+        {
+          "name": "Salvage Mantle",
+          "slot": "shoulder",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "frost_spell_power": 42
+          },
+          "armor_value": 78,
+          "required_level": 60,
+          "sell_price": 15495,
+          "identity": "frost",
+          "icon_id": "gear_inv_shoulder_08"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "skv_a_little_hair",
+      "title": "One Bigger Than the Last",
+      "giver_npc_id": "skv_troll",
+      "zone": "skarhavn",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You been out on de oar, I hear. I hear it all de way over here, dey was singin'. Now, I tell you somet'ing dat nobody else goin' to tell you. Dis place be good to me. I got no mosquitoes. But I was a hunter, mon, back in de Vale. I sit on dat pier at night wit' my feet over, an' I look down, an' I see de red go by. It come from de north. It come down like a little snow, only it be *warm*, an' it go down an' down, an' I t'ink, 'Dat be landin' on somebody.' I ask Hallvard. He say, 'I couldn't tell you.' He not lyin'. He never t'ought about it before. Dat's what keep me awake. I want you to go an' stan' in de t'ree high places where you can see de north, an' tell me what you see. I know what I see. I want to know if it's only because I'm small.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "skarhavn",
+          "label": "Look north from three high places",
+          "spots": [
+            {
+              "x": 48,
+              "y": 26,
+              "text": "You look between two stone legs as tall as a tower. There's a line of hills, and there's another behind it. A long way off, past all of them, there's a patch of sky that's got something in it. It's gray, and it goes up out of the top of the clouds. You'd thought that it was a mountain.",
+              "r": 3
+            },
+            {
+              "x": 220,
+              "y": 24,
+              "text": "You wait, up in the silver grass. The Drum goes. The gray thing isn't a mountain. You know, because mountains don't breathe out.",
+              "r": 3
+            },
+            {
+              "x": 138,
+              "y": 211,
+              "text": "It's getting dark. You sit with your feet over the end, next to where he must sit. It comes past on the wind, only a few of them, as big as plates, and red. One of them lands on your knee, and it's as warm as a hand.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "Go by youself. Dey a cheerful people. It's hard to look at a t'ing when somebody be slappin' you on de back.",
+      "turn_in_text": "So it breathe. It ain't only me dat see it.\n\nI like dese people, mon. I like dem more dan anybody I ever knew. Hallvard carry me home in his hat. An' he got a lamp on his table, an' I can't sit by it no more, an' I can't tell him why, he'd be so *hurt*.\n\nI don't know what you do about a t'ing like dat. I just know dat somebody ought to have looked.",
+      "next_quest_id": null,
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Twice-Caught Hauberk",
+          "slot": "chest",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 21
+          },
+          "secondary_stats": {
+            "nature_spell_power": 42,
+            "haste": 13
+          },
+          "armor_value": 297,
+          "required_level": 60,
+          "sell_price": 19369,
+          "identity": "storm",
+          "icon_id": "gear_inv_chest_chain_08"
+        },
+        {
+          "name": "Twice-Caught Breastplate",
+          "slot": "chest",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "healing_power": 50
+          },
+          "armor_value": 445,
+          "required_level": 60,
+          "sell_price": 19369,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate07"
+        },
+        {
+          "name": "Twice-Caught Cloak",
+          "slot": "back",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 16
+          },
+          "secondary_stats": {
+            "defense_rating": 11,
+            "dodge_rating": 7
+          },
+          "armor_value": 57,
+          "required_level": 60,
+          "sell_price": 10653,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_misc_cape_09"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}

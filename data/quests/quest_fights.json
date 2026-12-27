@@ -10448,6 +10448,77 @@
       "objective": "cb_de_rupture_fence",
       "where": "the fence at the Rupture",
       "callboard": true
+    },
+    "skv_nine_strokes": {
+      "zone": "Skarhavn",
+      "at": [
+        138,
+        211
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Skar Eagle",
+          "Skar Eagle",
+          "Skar Eagle"
+        ],
+        [
+          "Sky Ray",
+          "Skar Eagle",
+          "Sky Ray"
+        ],
+        [
+          "Sky Ray",
+          "Sky Ray",
+          "Sky Ray",
+          "Sky Ray"
+        ]
+      ],
+      "where": "the end of the pier, with your hands on an oar",
+      "intro": "They've tied a rope round the middle of an oar, so that you've got something to hold. There are thirty of them on the benches. You're standing on somebody's knee.\n\n\"It's nine strokes out,\" says Ketil. \"Anybody can do it out. It's with the water.\" He doesn't say anything about coming back.\n\n\"*Pull!*\" says Eivor, and thirty backs go over like one door shutting, and you go with them.",
+      "between": [
+        "That's three of them. The eagles have seen that there's something on the oar that's the right size for them. Nobody's stopped rowing. \"You keep on,\" says the knee that you're standing on. \"We'll sing a bit louder.\"",
+        "That's nine, and the noise has been getting up through your feet for some time. You look over the side, and you see the end of the sea.\n\nIt just goes. It goes over in one long green curve, and there are clouds down there, and there's something coming up through them with its wings out.\n\n\"Now *back!*\" roars Ketil."
+      ],
+      "won": "You don't remember all of it. There were eleven strokes on the way back, and somebody'd said that there'd be nine.\n\nYou can't open your hands. The knee that you're standing on belongs to a woman with one ear, and she takes hold of your fingers, one at a time, with two of hers, and she undoes them.\n\n\"That's an oar pulled,\" she says. \"Whose table's it eating at?\"\n\nAnd all thirty of them say, \"MINE!\"",
+      "objective": "skv_nine_strokes"
+    },
+    "skv_big_tide": {
+      "zone": "Skarhavn",
+      "at": [
+        129,
+        86
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Rower Who Got Up",
+          "Rower Who Got Up",
+          "Bailer Who Got Up"
+        ],
+        [
+          "Rower Who Got Up",
+          "Bailer Who Got Up",
+          "Rower Who Got Up",
+          "Bailer Who Got Up"
+        ],
+        [
+          "Rower Who Got Up",
+          "Rower Who Got Up",
+          "Rower Who Got Up",
+          "Rower Who Got Up"
+        ]
+      ],
+      "where": "the quay, when the tide's out",
+      "intro": "It's gone out. It went at four, and it hasn't stopped. There's no harbor. There's a wet black hill going down, with the longships lying about on it on their sides. Nobody's ever seen the bottom of it before, and somebody's found their anchor.\n\nVigdis has got her hand flat on the stone. She's got her eyes shut. \"It's stopped,\" she says. \"The Drum's stopped.\"\n\nThey're coming up the hill in rows. They're in step.",
+      "between": [
+        "\"I've got forty,\" says Vigdis. \"Forty, and nothing. They'll be running, up at Hjarteslag. They'll have the hammer up.\" She says it as if she was telling you about somebody lighting a stove.",
+        "It comes down the whole length of the sky, from the north. It's like one stroke on a drum that's as wide as the world. All of the windows ring. Every giant on the quay lets go of a breath, and a few of them laugh.\n\n\"*There* she goes,\" says Ketil. Far away down the black hill there's a white line, and it's coming back."
+      ],
+      "won": "They stop when the water gets to their knees. They all stop together, and they turn round.\n\nThere's a big one at the front with a crown on, and he hasn't got a face, but he's looking at the oars, and then he's looking at you. He puts up his hand, with the palm out flat.\n\n\"*Way enough,*\" says Hraudung.\n\nNinety oars go up. And the tide comes in over the top of them, as green as glass, right up to the third step, where it belongs.",
+      "objective": "skv_big_tide"
     }
   }
 }

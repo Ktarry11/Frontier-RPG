@@ -5,7 +5,7 @@ the Lapidary's builder and half the dungeons borrowed them from there; they've l
 import os
 from collections import deque
 
-_DIRS = ("assets/tiles/caelora/props/", "assets/tiles/sky/props/", "assets/buildings/")
+_DIRS = ("assets/tiles/caelora/props/", "assets/tiles/sky/props/", "assets/buildings/", "assets/props/")
 _PROP_INDEX = {}
 SKIPPED = []
 

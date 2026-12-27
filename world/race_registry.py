@@ -125,6 +125,9 @@ _OAREN_VARIANTS = [f"oaren_{i}" for i in range(1, 25)] + [f"oaren_w{i}" for i in
 # on the broken bridge. NPC-only, one each, single-facing like the furbolgs.
 # Brackenwall's people (24 Dec 2026, Kyle's DW1, docs/dustwallow_art_prompts.md): 24 of them, front-only, and then Grull at the end.
 _KOBOLD_VARIANTS = [f"kobold_{i}" for i in range(1, 25)]      # sheet KW1, 25 Dec 2026: every one of them's got a candle on
+#: the storm giants (sheet TV1, 27 Dec 2026), in this order: jarl brewer cook smith shipwright skald captain fisherman seer healer gate_guard shieldmaiden berserker herder hunter
+#: farmer miner carver drummer gatherer flenser chain_warden high_keeper thunder_striker
+_KHARAD_VARIANTS = [f"kharad_{i}" for i in range(1, 25)]
 _OGRE_VARIANTS = [f"ogre_b{i}" for i in range(1, 25)] + ["ogre_1"]
 _ECHO_VARIANTS = ["echo_1"]
 
@@ -251,6 +254,14 @@ RACE_OPTIONS = [
         genders=[GenderOption("male", "Male", "", _OGRE_VARIANTS),
                  GenderOption("female", "Female", "", _OGRE_VARIANTS)],
         available=False,      # NPC-only: Brackenwall Village, and Grull the Younger in Deadwind Pass
+    ),
+    RaceOption(
+        race_id="kharad",
+        label="Kharad",
+        race_folder="kharad",
+        genders=[GenderOption("male", "Male", "", _KHARAD_VARIANTS),
+                 GenderOption("female", "Female", "", _KHARAD_VARIANTS)],
+        available=False,      # NPC-only: the storm giants of Thunvald (docs/thunvald_plan.md)
     ),
     RaceOption(
         race_id="kobold",

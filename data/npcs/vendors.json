@@ -102665,6 +102665,80 @@
           "craftsman_codex_waymark": 500
         }
       }
+    },
+    {
+      "vendor_id": "skv_innkeeper",
+      "name": "Gudny Fullcup",
+      "zone": "skarhavn",
+      "x": 118,
+      "y": 58,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": false,
+      "race": "kharad",
+      "gender": "female",
+      "appearance_variant": 1,
+      "facing": "down",
+      "greeting": "SIT YOURSELF DOWN! I'm sorry, I've been told that I've got to do it quietly, for you people. There's a bench there, and there's a smaller bench on top of the bench, and there's a cushion. You'll have a thimble of the dark. It's what we wash the thimbles in. I can bind your hearth here, if you'd like to fall into the same bed twice.",
+      "sells": [
+        "meal_river_fish",
+        "drink_spring_flask",
+        "spiced_stew",
+        "cook_flour",
+        "cook_honey",
+        "cook_water",
+        "salt"
+      ]
+    },
+    {
+      "vendor_id": "skv_shop",
+      "name": "Ormar Keelhand",
+      "zone": "skarhavn",
+      "x": 146,
+      "y": 58,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": false,
+      "race": "kharad",
+      "gender": "male",
+      "appearance_variant": 4,
+      "facing": "left",
+      "greeting": "I build ships. That's my trade. But the wife said that you'd be wanting little things, in little bottles, and she's got better eyes than I have. They're all on the one shelf. You'll have to tell me what you're holding up, I can't make it out.",
+      "sells": [
+        "healing_potion_superior",
+        "mana_potion_superior",
+        "parchment",
+        "vial_empty",
+        "broadhead_arrows",
+        "quarrel_bolts",
+        "beast_lure"
+      ]
+    },
+    {
+      "vendor_id": "skv_smith",
+      "name": "Torgrim Linkwright",
+      "zone": "skarhavn",
+      "x": 160,
+      "y": 56,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": true,
+      "race": "kharad",
+      "gender": "male",
+      "appearance_variant": 3,
+      "facing": "left",
+      "greeting": "Hold it still, and hold it closer. Is that a *sword*? I thought that you'd got a splinter. I'll do it, I like fine work. I'm on links the rest of the time. It's the one link, over and over, as big as a barn, and it goes north on the sledge, and they send down for another.",
+      "sells": [
+        "whetstone",
+        "flux_weak",
+        "coal"
+      ]
     }
   ]
 }

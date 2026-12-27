@@ -1,0 +1,139 @@
+"""Thunvald's battle backgrounds: our own paintings with the giants' things standing in them, and a floor laid down in perspective out of their own ground (27 Dec 2026).
+
+    PYTHONPATH=. python3 tools/thunvald_backgrounds.py [name ...]
+"""
+import sys
+
+import cv2
+import numpy as np
+from PIL import Image
+
+from tools import caverns_kit as K
+from tools.colorless_backgrounds import load, save, tint
+
+W, H = 1536, 864
+
+
+def bg(name):
+    return cv2.resize(load(name), (W, H), interpolation=cv2.INTER_AREA)
+
+
+def tex(name):
+    return np.asarray(Image.open(f"assets/tiles/thunvald/th_{name}.png").convert("RGB"), np.float32) / 255
+
+
+def floor(px, name, top, repeat=5, light=1.0, far=.55, soft=26):
+    """Lay one of the ground tiles flat from the line `top` (0 to 1) down to your feet."""
+    t = tex(name)
+    n = t.shape[0]
+    big = np.tile(t, (repeat * 2, repeat * 2, 1))
+    s = n * repeat * 2
+    y0 = int(H * top)
+    src = np.float32([[0, 0], [s, 0], [s, s], [0, s]])
+    dst = np.float32([[W * .02, y0], [W * .98, y0], [W * 2.1, H * 1.25], [-W * 1.1, H * 1.25]])
+    m = cv2.getPerspectiveTransform(src, dst)
+    lay = cv2.warpPerspective(big, m, (W, H), flags=cv2.INTER_AREA, borderMode=cv2.BORDER_REFLECT)
+    y = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]
+    shade = far + (light - far) * np.clip((y - top) / (1 - top), 0, 1) ** .7
+    a = np.clip((np.arange(H, dtype=np.float32)[:, None, None] - y0) / soft, 0, 1)
+    return px * (1 - a) + np.clip(lay * shade, 0, 1) * a
+
+
+def stand(px, rows):
+    """[(picture, how far across, where its feet are, how tall, how much of the distance is in front of it)], back to front. All of it 0 to 1."""
+    for (n, x, foot, h, haze, *flip) in rows:
+        im = Image.open(K.where(n) + n + ".png").convert("RGBA")
+        im = im.crop(im.getbbox())
+        hh = int(H * h)
+        im = im.resize((max(1, int(im.width * hh / im.height)), hh), Image.LANCZOS)
+        if flip:
+            im = im.transpose(Image.FLIP_LEFT_RIGHT)
+        a = np.asarray(im, np.float32) / 255
+        x0, y0 = int(W * x - im.width / 2), int(H * foot - hh)
+        cx0, cy0, cx1, cy1 = max(0, x0), max(0, y0), min(W, x0 + im.width), min(H, y0 + hh)
+        if cx0 >= cx1 or cy0 >= cy1:
+            continue
+        a = a[cy0 - y0:cy1 - y0, cx0 - x0:cx1 - x0]
+        under = px[cy0:cy1, cx0:cx1]
+        # a shadow at its feet, so that it's standing on the ground and not in front of it
+        w = (cx1 - cx0) * .5
+        yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+        px = px * (1 - .42 * np.exp(-(((xx - W * x) / (w * .95)) ** 2 + ((yy - H * foot) / (hh * .07 + 4)) ** 2)))[..., None]
+        far = px[max(0, cy0 - 30):cy0 + 40, cx0:cx1].mean((0, 1)) if cy0 > 5 else np.array((.7, .8, .9), np.float32)
+        col = a[..., :3] * (1 - haze) + far * haze
+        px[cy0:cy1, cx0:cx1] = px[cy0:cy1, cx0:cx1] * (1 - a[..., 3:]) + col * a[..., 3:]
+        del under
+    return px
+
+
+def sky(px_top=(.30, .52, .82), low=(.78, .88, .96), clouds=.5):
+    y = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]
+    px = np.array(px_top, np.float32) * (1 - y) + np.array(low, np.float32) * y
+    c = np.asarray(Image.open("assets/tiles/thunvald/th_cloud_floor.png").convert("RGB").resize((W, W // 2), Image.LANCZOS), np.float32) / 255
+    c = cv2.GaussianBlur(np.concatenate([c, c[::-1]], 0)[:H], (0, 0), 2)
+    a = np.clip((np.repeat(y, W, 1) - .22) * 1.5, 0, 1) * clouds
+    return px * (1 - a) + c * a
+
+
+def fjord():
+    return stand(floor(bg("hb_headwaters") * np.array((.94, 1.0, 1.06), np.float32), "studded_slabs", .60, 4, .9), [("th_ship_hall", .22, .66, .50, .16), ("th_longhouse", .52, .63, .26, .26), ("th_watchtower", .83, .66, .46, .16), ("th_crystal_torch", .40, .76, .24, .0), ("th_shield_rack", .95, .82, .24, .0)])
+
+
+def shingle():
+    return stand(bg("coast") * np.array((1.12, 1.14, 1.18), np.float32), [("th_longship", .78, .82, .42, .10), ("th_great_anchor", .09, .86, .34, .0)])
+
+
+def edge():
+    px = sky()
+    y = np.arange(H, dtype=np.float32)[:, None]
+    x = np.arange(W, dtype=np.float32)[None]
+    lip = H * .53 + 5 * np.sin(x / 90) + 3 * np.sin(x / 37)
+    sea = cv2.resize(tex("open_sky")[:, :, ::-1][:, :, ::-1], (W, H)) * 0 + np.array((.10, .36, .42), np.float32)
+    streak = (np.sin(x * .11 + np.sin(x * .031) * 4) * .5 + .5) ** 3
+    sea = sea * (.8 + .5 * np.clip((y - lip) / 90, 0, 1))[..., None] + (streak * np.clip(1 - (y - lip) / 80, 0, 1) * .7)[..., None]
+    a = np.clip((y - lip) / 3, 0, 1)[..., None]
+    px = px * (1 - a) + np.clip(sea, 0, 1) * a
+    px = px + (np.exp(-((y - lip) / 7) ** 2) * .8)[..., None]                    # where it goes over
+    px = floor(np.clip(px, 0, 1), "tarred_planks", .64, 4, 1.35, .8, 6)
+    return stand(px, [("th_winch_house", .13, .74, .44, .02), ("th_chain_bollard", .88, .78, .22, .0), ("th_crystal_torch", .72, .72, .26, .0)])
+
+
+def fell():
+    return stand(bg("mountain") * np.array((.92, .95, 1.02), np.float32), [("th_stone_legs", .20, .60, .42, .30), ("th_stone_hand", .70, .62, .30, .22), ("th_runestone", .90, .80, .32, .0), ("th_wind_pine", .05, .78, .44, .0)])
+
+
+def keel():
+    y = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]
+    wall = cv2.resize(np.tile(tex("log_wall"), (3, 6, 1)), (W, H), interpolation=cv2.INTER_AREA)
+    x = np.linspace(-1, 1, W, dtype=np.float32)[None, :, None]
+    px = wall * (.20 + .42 * np.exp(-(x / .55) ** 2)) * np.array((.80, .92, 1.15), np.float32)
+    for k in range(-4, 5):                                                          # her ribs
+        c = k * .26
+        r = np.exp(-(((x - c * (1 + .5 * (.6 - y))) / .018) ** 2))
+        px = px * (1 - .8 * r) + np.array((.26, .19, .13), np.float32) * r * (1.2 - np.abs(x)) * .8
+    px = floor(np.clip(px, 0, 1), "tarred_planks", .58, 5, 1.05, .4, 4)
+    sk = sky()
+    for cx in (.30, .70):                                                           # the hatches, and it's a long way down
+        q = np.float32([[W * (cx - .085), H * .66], [W * (cx + .085), H * .66], [W * (cx + (.12 if cx > .5 else .10)), H * .75], [W * (cx - (.10 if cx > .5 else .12)), H * .75]])
+        m = np.zeros((H, W), np.float32)
+        cv2.fillConvexPoly(m, q.astype(np.int32), 1.0, cv2.LINE_AA)
+        glow = cv2.GaussianBlur(m, (0, 0), 60)[..., None]
+        px = px + glow * np.array((.30, .46, .62), np.float32) * .8
+        px = px * (1 - m[..., None]) + sk[::-1] * m[..., None]
+    return stand(np.clip(px, 0, 1), [("th_shield_rack", .08, .74, .28, .1), ("th_tarred_logs", .93, .76, .22, .1), ("th_crystal_torch", .50, .66, .26, .1)])
+
+
+def salt():
+    px = tint(bg("ws_ice_cavern"), (.93, .92, .90), 1.0)
+    return stand(np.clip(px * .92 + .05, 0, 1), [("th_barrel_and_mug", .14, .80, .34, .08), ("si_salt_stack", .88, .80, .30, .06), ("dh_barrels", .74, .70, .16, .2)])
+
+
+def pool():
+    px = bg("hb_sunken_queen")
+    return stand(tint(px, (.40, .62, .52), 1.05) * .5 + px * .5, [("sk_ancient_bell", .55, .72, .56, .16), ("th_runestone", .08, .84, .34, .04)])
+
+
+ALL = dict(fjord=fjord, shingle=shingle, edge=edge, fell=fell, keel=keel, salt=salt, pool=pool)
+if __name__ == "__main__":
+    for n in sys.argv[1:] or ALL:
+        save("th_" + n, ALL[n]())

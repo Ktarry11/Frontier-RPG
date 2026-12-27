@@ -656,6 +656,11 @@ ERYTHRA = {
     "particles": {"sprites": ["p_snow_red", "p_snow_red", "p_snow_rose"], "count": 46, "size": 0.44, "fall": 62, "wind": 5, "sway": 9, "spin": 12, "beat": 3.4, "hold": (170, 9)},
     "glows": {"strength": 0.9},
 }
+#: Skarhavn: cold bright sea air (Thunvald, 27 Dec 2026)
+SKARHAVN = {
+    "weather": [{"layer": "wx_sea_spray", "strength": 0.12, "floor": 0.04, "tile": 18, "speed": (4, 1)}, {"layer": "shade_cloud_shadows", "strength": 0.14, "floor": 0.06, "tile": 40, "speed": (3, 1)}],
+    "glows": {"strength": 0.9},
+}
 #: Nadir: night, and the light comes from underneath (27 Dec 2026)
 UNDER = {
     "weather": [{"layer": "atm_golden_motes", "strength": 0.12, "floor": 0.06, "tile": 16, "speed": (0, -3)}],

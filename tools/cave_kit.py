@@ -27,6 +27,8 @@ A plan is a dict:
     areas       {name: (x0, y0, x1, y1)} a named place made of more than one room
     packs       [(level, [(x, y, creature)])] a dungeon's trash, placed by hand; without it a cave rolls its own
     dressing    [(prop, x, y, height, "core" | "wall" | False)]
+    floor_shapes {key: (floor key, shape)} drawn on the floor with a clean curved edge (rings, petals, heaps, strata), later ones over earlier;
+                shape(x, y) takes arrays of tiles and is over 0 inside. contours(), petals() and heaps() below make them. Paint only: it moves nothing
     bits        [(prop, height)] low things lying about in the middle of the floor, walked straight over
     edge        [(prop, height)] for along the walls of any room that hasn't its own
 RULES THE KIT HOLDS: every link is at least 5 wide, every room can be reached, and a prop that finds no room is reported.
@@ -63,6 +65,50 @@ def poly(*pts):
     return ("lobes", [tuple(int(round(v)) for v in e)], list(pts))
 
 
+def _wobble(x, y, seed):
+    import numpy as np
+    return np.sin(x * .31 + seed) * .5 + np.sin(y * .37 + x * .11 + seed * 1.7) * .5 + np.sin((x - y) * .19 + seed * 2.3) * .6
+
+
+def contours(key, blobs, bands, rough=.05, seed=1, turn=0.0, jag=0.0):
+    """Rings that follow the lie of the ground, the way strata do. blobs is [(cx, cy, rx, ry)]: the hollows. bands is [(floor key, how far out it
+    reaches)], widest first, 1.0 being the edge of a hollow. jag makes the lines break like rock rather than flow like sand."""
+    import numpy as np
+
+    def far(x, y):
+        out = None
+        for (cx, cy, rx, ry) in blobs:
+            u, v = x - cx, y - cy
+            u, v = u * math.cos(turn) + v * math.sin(turn), -u * math.sin(turn) + v * math.cos(turn)
+            d = np.sqrt((u / rx) ** 2 + (v / ry) ** 2)
+            out = d if out is None else np.minimum(out, d) - .18 * np.exp(-np.abs(out - d) * 5)
+        out = out + rough * _wobble(x, y, seed)
+        if jag:
+            out = out + jag * (np.abs(((x * .23 + y * .09 + seed) % 1) - .5) - .25)
+        return out
+    return {f"{key}_{i}": (floor, (lambda r: lambda x, y: (r - far(x, y)) * 3)(reach)) for i, (floor, reach) in enumerate(bands)}
+
+
+def petals(key, cx, cy, rx, ry, bands, n=8, deep=.12, seed=0.0):
+    """Rings with petals to them, for a floor that somebody's danced on. bands as contours()."""
+    import numpy as np
+
+    def far(x, y, i):
+        u, v = (x - cx) / rx, (y - cy) / ry
+        a = np.arctan2(v, u)
+        return np.sqrt(u * u + v * v) * (1 + deep * np.cos(n * a + seed + i * math.pi))
+    return {f"{key}_{i}": (floor, (lambda r, j: lambda x, y: (r - far(x, y, j)) * 3)(reach, i)) for i, (floor, reach) in enumerate(bands)}
+
+
+def heaps(key, rows, seed=1):
+    """Heaps of something tipped out on a floor: rows of (floor key, x, y, across). Each has a paler or darker heart if you give it a second row."""
+    import numpy as np
+    out = {}
+    for i, (floor, cx, cy, r) in enumerate(rows):
+        out[f"{key}_{i}"] = (floor, (lambda cx, cy, r, s: lambda x, y: (1 + .10 * _wobble(x * 2.2, y * 2.2, s) - np.sqrt(((x - cx) / r) ** 2 + ((y - cy) / (r * .7)) ** 2)) * r * .5)(cx, cy, r, seed + i * 1.9))
+    return out
+
+
 def _poly_cells(pts, W, H):
     import numpy as np
     yy, xx = np.mgrid[0:H, 0:W]
@@ -80,11 +126,11 @@ LIGHTS = {"pale": (PALE, 2.4, .30), "warm": (WARM, 2.2, .34), "blue": (BLUE, 2.2
           "red": (RED, 2.2, .34)}
 SHINES = {
     "pale": ("dc_bleached_cluster", "pw_float_lantern", "dm_lamp_w", "vz_water_mirror"),
-    "warm": ("uf_forge_lantern", "uf_longhall_hearth", "uf_great_crucible", "ab_furnace", "gz_dig_lamp", "dw_iron_lamp", "dm_candelabrum", "dh_lamp_post", "dh_street_lamp", "dh_camp_hearth", "dh_memorial_stone", "dh_lightwell_lit", "cs_camp_kettle", "wt_root_offerings", "wt_sap_blister", "wt_sap_drip", "ab_furnace", "ff_camp_fire", "wt_cook_shelter", "wt_skull_bonfire",
+    "warm": ("th_fire_pit", "uf_forge_lantern", "uf_longhall_hearth", "uf_great_crucible", "ab_furnace", "gz_dig_lamp", "dw_iron_lamp", "dm_candelabrum", "dh_lamp_post", "dh_street_lamp", "dh_camp_hearth", "dh_memorial_stone", "dh_lightwell_lit", "cs_camp_kettle", "wt_root_offerings", "wt_sap_blister", "wt_sap_drip", "ab_furnace", "ff_camp_fire", "wt_cook_shelter", "wt_skull_bonfire",
              "sk_stone_lantern", "campfire_ring", "fe_ogre_bonfire", "dw_iron_lamp", "sn_campfire", "den_torch", "sm_candelabra", "candelabra", "ql_lantern_post", "dg_chandelier", "dg_wall_torch", "ps_stone_hearth",
              "ps_elven_lamp_post", "rf_brazier", "vot_fire_pit", "bbc_candelabra", "sm_altar", "den_campfire_ashes", "si_tea_fire",
              "strat_ziggurat_brazier", "di_brazier", "kh_brazier", "na_barrel_brazier", "gs_brazier", "ip_brazier", "orc_brazier", "di_blast_furnace", "di_smeltery", "di_forge_anvil", "kh_forge", "kh_ancestor_shrine"),
-    "blue": ("uf_runestone", "uf_lightning_rod", "uf_chained_stormstone", "uf_engine_cradle", "uf_grafted_anvil", "ab_test_core", "sun_shell_brazier", "sun_summoning_pylon", "bs_lamp_post", "dh_spirit_lantern", "dh_wardstone_lit", "az_leyline_node", "az_mana_tower", "az_glow_shrooms", "grotto_shell_altar", "az_tide_altar",
+    "blue": ("th_crystal_torch", "th_runestone", "uf_runestone", "uf_lightning_rod", "uf_chained_stormstone", "uf_engine_cradle", "uf_grafted_anvil", "ab_test_core", "sun_shell_brazier", "sun_summoning_pylon", "bs_lamp_post", "dh_spirit_lantern", "dh_wardstone_lit", "az_leyline_node", "az_mana_tower", "az_glow_shrooms", "grotto_shell_altar", "az_tide_altar",
              "cs_lamp_sign", "cs_cut_crystal_lantern", "cs_rope_rail_lantern", "sk_lightning_breach", "vy_lightning_spire", "vy_rune_pillar_lit", "ab_scroll_brazier", "ae_candelabra", "ab_storm_pillar",
              "wt_glow_crystals", "wt_glow_ferns", "wt_light_seed", "sk_crystal_blue", "ff_last_crystal", "sk_rune_circle_storm", "lk_updraft",
              "ab_quench_tank", "ab_glow_fan", "ab_sea_pen", "ab_glass_sponge", "ab_deep_clam", "sea_glow_clam", "dc_pillar_coral", "dc_giant_clam",
@@ -283,13 +329,18 @@ class CaveKit:
         if P.get("pools"):
             a, la, bb, lb = P["water"]
             mats["water_s"], mats["water_d"] = M(dim(a, la)), M(dim(bb, lb))
+        drawn = P.get("floor_shapes", {})                       # {key: (floor key it's painted with, shape(gx, gy) -> over 0 inside)}
+        for k, (tex, _sh) in drawn.items():
+            fk.append(k)
+            mats[k] = M(dim(*P["floors"][tex]))
         cfg = dict(ao=0.44, depth=0.88, lip=18, lip_col=(0.86, 0.88, 0.84), deep_dark=0.34, foam_col=(200, 215, 215), glows=[])
         cfg.update(P.get("cfg", {}))
         masks, cfg["glows"] = self._lights(name, floors)
         return dict(build="build_baked", seed=P["seed"], slug=P["slug"], materials=mats, floor_keys=fk,
                     wall_keys=["w_" + k for k in wk], floors={}, walls={}, floor_masks=floors,
                     wall_masks={"w_" + k: g for k, g in walls.items()}, no_smoothing=True,
-                    pools=[P["pools"]] if P.get("pools") else [], glow_masks=masks, glow_floors=tuple(masks), cfg=cfg)
+                    pools=[P["pools"]] if P.get("pools") else [], glow_masks=masks, glow_floors=tuple(masks), cfg=cfg,
+                    floor_shapes={k: sh for k, (_t, sh) in drawn.items()})
 
     def _lights(self, name, floors):
         """-> (what gives light, tile by tile, by kind; the baker's list of glows). A plan's own glows are ("pool" | a floor

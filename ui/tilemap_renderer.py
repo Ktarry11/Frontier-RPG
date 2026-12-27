@@ -68,7 +68,7 @@ _MARKERS = {"landmark", "npc", "chest", "boss_marker", "gathering_node", "water"
 _ROCK = {"cliff", "wall", "rock"}
 
 #: how much bigger than a person some peoples stand
-BIG_FOLK = {"ogre": 1.35}
+BIG_FOLK = {"ogre": 1.35, "kharad": 2.0}
 
 class TilemapRenderer:
     """Renders tilemaps as textured (or flat-color fallback) grids with camera viewport."""

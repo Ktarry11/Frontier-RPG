@@ -1,0 +1,797 @@
+{
+  "_notes": "Skarhavn's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/skarhavn_data.py.",
+  "The One He Told Them About": [
+    {
+      "name": "Hook It Kept",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 53,
+        "agility": 53
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "skv_hook_it_kept"
+    },
+    {
+      "name": "Cape Cut From a Shadow",
+      "slot": "back",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 38,
+        "stamina": 38
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 153,
+      "stat_template": "agi_physical",
+      "item_id": "skv_cape_cut_from_a_shadow"
+    },
+    {
+      "name": "Ray-Tail Lash",
+      "slot": "ranged",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 23
+      },
+      "secondary_stats": {
+        "spell_power": 58,
+        "crit_chance_spell": 16
+      },
+      "weapon_damage_min": 213,
+      "weapon_damage_max": 289,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "skv_ray_tail_lash"
+    },
+    {
+      "name": "Greaves of the Long Dive",
+      "slot": "feet",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 43
+      },
+      "secondary_stats": {
+        "defense_rating": 34,
+        "dodge_rating": 23
+      },
+      "armor_type": "plate",
+      "armor_value": 831,
+      "stat_template": "str_physical",
+      "item_id": "skv_greaves_of_the_long_dive"
+    }
+  ],
+  "Old Thunderhoof": [
+    {
+      "name": "Thunderhoof's Shed Horn",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 71,
+        "mp5": 6
+      },
+      "stat_template": "spi_healer",
+      "item_id": "skv_thunderhoofs_shed_horn"
+    },
+    {
+      "name": "Fell-Wool Mantle",
+      "slot": "shoulder",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 31,
+        "spirit": 31
+      },
+      "secondary_stats": {
+        "healing_power": 83
+      },
+      "armor_type": "cloth",
+      "armor_value": 211,
+      "stat_template": "spi_healer",
+      "item_id": "skv_fell_wool_mantle"
+    },
+    {
+      "name": "Hoof-Struck Maul",
+      "slot": "two_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 91,
+        "stamina": 117
+      },
+      "secondary_stats": {
+        "defense_rating": 69
+      },
+      "weapon_damage_min": 339,
+      "weapon_damage_max": 459,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "skv_hoof_struck_maul"
+    },
+    {
+      "name": "Hide With the Static Left In",
+      "slot": "chest",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 62,
+        "stamina": 62
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 800,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "skv_hide_with_the_static_left_in"
+    }
+  ],
+  "Grandfather Herring-Thief": [
+    {
+      "name": "Keelshade Sunday Hat",
+      "slot": "head",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 42,
+        "stamina": 42
+      },
+      "secondary_stats": {
+        "spell_power": 53
+      },
+      "armor_type": "cloth",
+      "armor_value": 211,
+      "stat_template": "int_caster",
+      "item_id": "skv_keelshade_sunday_hat"
+    },
+    {
+      "name": "Bow From the High Nest",
+      "slot": "ranged",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 27,
+        "intellect": 27
+      },
+      "secondary_stats": {
+        "attack_power": 46
+      },
+      "weapon_damage_min": 213,
+      "weapon_damage_max": 289,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "skv_bow_from_the_high_nest"
+    },
+    {
+      "name": "Fish-Scale Wristguards",
+      "slot": "wrist",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 43,
+        "stamina": 43
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 554,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "skv_fish_scale_wristguards"
+    },
+    {
+      "name": "Ring He'd Lined the Nest With",
+      "slot": "ring",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 41
+      },
+      "secondary_stats": {
+        "defense_rating": 27,
+        "dodge_rating": 19
+      },
+      "stat_template": "str_physical",
+      "item_id": "skv_ring_hed_lined_the_nest_with",
+      "identity": "tank_any",
+      "spread_role": "tank"
+    }
+  ],
+  "Skarde Hook-Hand": [
+    {
+      "name": "The Hook Itself",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 41,
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 31
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "skv_the_hook_itself"
+    },
+    {
+      "name": "Skarde's Belt, Taken In",
+      "slot": "waist",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 43,
+        "agility": 43
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 346,
+      "stat_template": "agi_physical",
+      "item_id": "skv_skardes_belt,_taken_in"
+    },
+    {
+      "name": "Weighing-Up Gauntlets",
+      "slot": "hands",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 22
+      },
+      "secondary_stats": {
+        "healing_power": 79,
+        "mp5": 4
+      },
+      "armor_type": "plate",
+      "armor_value": 831,
+      "stat_template": "spi_healer",
+      "item_id": "skv_weighing_up_gauntlets",
+      "identity": "plate_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Undersized Ring",
+      "slot": "ring",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 38,
+        "stamina": 38
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "skv_undersized_ring"
+    }
+  ],
+  "The Hand on the Rope": [
+    {
+      "name": "Bell-Rope Cord",
+      "slot": "waist",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 25,
+        "spirit": 25
+      },
+      "secondary_stats": {
+        "healing_power": 68
+      },
+      "armor_type": "cloth",
+      "armor_value": 173,
+      "stat_template": "spi_healer",
+      "item_id": "skv_bell_rope_cord"
+    },
+    {
+      "name": "Knuckle of the Hand",
+      "slot": "neck",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 38
+      },
+      "secondary_stats": {
+        "defense_rating": 30,
+        "dodge_rating": 20
+      },
+      "stat_template": "str_physical",
+      "item_id": "skv_knuckle_of_the_hand"
+    },
+    {
+      "name": "Handwraps, Wrung Out",
+      "slot": "hands",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 34,
+        "stamina": 34
+      },
+      "secondary_stats": {
+        "spell_power": 42
+      },
+      "armor_type": "cloth",
+      "armor_value": 173,
+      "stat_template": "int_caster",
+      "item_id": "skv_handwraps,_wrung_out"
+    },
+    {
+      "name": "Bell Off the Wrist",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "intellect": 42
+      },
+      "secondary_stats": {
+        "healing_power": 71,
+        "mp5": 6
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "skv_bell_off_the_wrist"
+    }
+  ],
+  "The Bench That Kept Rowing": [
+    {
+      "name": "Blade of the Ninth Oar",
+      "slot": "two_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 91,
+        "stamina": 117
+      },
+      "secondary_stats": {
+        "defense_rating": 69
+      },
+      "weapon_damage_min": 339,
+      "weapon_damage_max": 459,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "skv_blade_of_the_ninth_oar"
+    },
+    {
+      "name": "Rower's Shoulders",
+      "slot": "shoulder",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 53,
+        "agility": 53
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 423,
+      "stat_template": "agi_physical",
+      "item_id": "skv_rowers_shoulders"
+    },
+    {
+      "name": "Coat of the Same Stroke",
+      "slot": "chest",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 48,
+        "stamina": 62
+      },
+      "secondary_stats": {
+        "defense_rating": 37
+      },
+      "armor_type": "plate",
+      "armor_value": 1200,
+      "stat_template": "str_physical",
+      "item_id": "skv_coat_of_the_same_stroke"
+    },
+    {
+      "name": "Calluses",
+      "slot": "hands",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 43,
+        "stamina": 43
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 554,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "skv_calluses"
+    }
+  ],
+  "The Eel in the Mast-Step": [
+    {
+      "name": "Leggings, Eel-Slick",
+      "slot": "legs",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 62,
+        "stamina": 62
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 500,
+      "stat_template": "agi_physical",
+      "item_id": "skv_leggings,_eel_slick"
+    },
+    {
+      "name": "Light It Hadn't Digested",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "spell_power": 38,
+        "crit_chance_spell": 10
+      },
+      "stat_template": "int_caster",
+      "item_id": "skv_light_it_hadnt_digested"
+    },
+    {
+      "name": "Mast-Step Wedge",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 52
+      },
+      "armor_value": 1554,
+      "block_value": 181,
+      "stat_template": "str_physical",
+      "item_id": "skv_mast_step_wedge",
+      "secondary_stats": {
+        "defense_rating": 28,
+        "dodge_rating": 17
+      }
+    },
+    {
+      "name": "Coil of the Bilge",
+      "slot": "neck",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 30,
+        "stamina": 30
+      },
+      "secondary_stats": {
+        "spell_power": 39
+      },
+      "stat_template": "int_caster",
+      "item_id": "skv_coil_of_the_bilge"
+    }
+  ],
+  "Hraudung, Who Wouldn't Turn Back": [
+    {
+      "name": "Trident of the Set Course",
+      "slot": "two_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 71
+      },
+      "secondary_stats": {
+        "spell_power": 180,
+        "crit_chance_spell": 48
+      },
+      "weapon_damage_min": 138,
+      "weapon_damage_max": 187,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "skv_trident_of_the_set_course"
+    },
+    {
+      "name": "Crown That Went Down With Him",
+      "slot": "head",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 41,
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 31
+      },
+      "armor_type": "plate",
+      "armor_value": 1015,
+      "stat_template": "str_physical",
+      "item_id": "skv_crown_that_went_down_with_him"
+    },
+    {
+      "name": "Robe of the Last Order",
+      "slot": "chest",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 36,
+        "spirit": 36
+      },
+      "secondary_stats": {
+        "healing_power": 97
+      },
+      "armor_type": "cloth",
+      "armor_value": 250,
+      "stat_template": "spi_healer",
+      "item_id": "skv_robe_of_the_last_order"
+    },
+    {
+      "name": "Keel-Iron Sword",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 41,
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 31
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "skv_keel_iron_sword"
+    }
+  ],
+  "The Ebb": [
+    {
+      "name": "Boots With Nothing Under Them",
+      "slot": "feet",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 43,
+        "agility": 43
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 346,
+      "stat_template": "agi_physical",
+      "item_id": "skv_boots_with_nothing_under_them"
+    },
+    {
+      "name": "Veil of the Bare Sea Bed",
+      "slot": "back",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 30,
+        "stamina": 30
+      },
+      "secondary_stats": {
+        "spell_power": 39
+      },
+      "armor_type": "cloth",
+      "armor_value": 153,
+      "stat_template": "int_caster",
+      "item_id": "skv_veil_of_the_bare_sea_bed"
+    },
+    {
+      "name": "Low-Water Mark",
+      "slot": "ring",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 22,
+        "spirit": 22
+      },
+      "secondary_stats": {
+        "healing_power": 60
+      },
+      "stat_template": "spi_healer",
+      "item_id": "skv_low_water_mark"
+    },
+    {
+      "name": "Legplates, Left High and Dry",
+      "slot": "legs",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 63
+      },
+      "secondary_stats": {
+        "defense_rating": 48,
+        "dodge_rating": 33
+      },
+      "armor_type": "plate",
+      "armor_value": 1200,
+      "stat_template": "str_physical",
+      "item_id": "skv_legplates,_left_high_and_dry"
+    }
+  ],
+  "The Cook Who Went for a Barrel": [
+    {
+      "name": "Ladle for a Table of Forty",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 41,
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 31
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "skv_ladle_for_a_table_of_forty"
+    },
+    {
+      "name": "Brined Apron",
+      "slot": "chest",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 62,
+        "agility": 62
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 500,
+      "stat_template": "agi_physical",
+      "item_id": "skv_brined_apron"
+    },
+    {
+      "name": "Lid of the Great Barrel",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 69
+      },
+      "armor_value": 1554,
+      "block_value": 181,
+      "stat_template": "str_physical",
+      "item_id": "skv_lid_of_the_great_barrel"
+    },
+    {
+      "name": "Pinch in a Locket",
+      "slot": "neck",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 31
+      },
+      "secondary_stats": {
+        "healing_power": 52,
+        "mp5": 4
+      },
+      "stat_template": "spi_healer",
+      "item_id": "skv_pinch_in_a_locket"
+    }
+  ],
+  "Mother of the Holt": [
+    {
+      "name": "Otterskin Hood",
+      "slot": "head",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 53,
+        "stamina": 53
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 423,
+      "stat_template": "agi_physical",
+      "item_id": "skv_otterskin_hood"
+    },
+    {
+      "name": "Mussel-Cracking Stone",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "intellect": 31,
+        "spirit": 31
+      },
+      "secondary_stats": {
+        "healing_power": 83
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "skv_mussel_cracking_stone"
+    },
+    {
+      "name": "Slide-Smooth Links",
+      "slot": "legs",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 62,
+        "stamina": 62
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 800,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "skv_slide_smooth_links"
+    },
+    {
+      "name": "Cloak That Sheds Water",
+      "slot": "back",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 29,
+        "stamina": 38
+      },
+      "secondary_stats": {
+        "defense_rating": 22
+      },
+      "armor_type": "cloth",
+      "armor_value": 153,
+      "stat_template": "str_physical",
+      "item_id": "skv_cloak_that_sheds_water"
+    }
+  ]
+}

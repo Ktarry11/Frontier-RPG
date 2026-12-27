@@ -99,11 +99,14 @@ TAKES = {
 }
 
 
+#: a zone past level 60 gives better than its level says (tools/levelling_zone.py sets it)
+ILVL_LIFT = 0
+
 def author_rewards(q, used):
     import build_crafted_gear as C
     is_boss = any(o["type"] == "kill_boss" for o in q["objectives"])
     hi = q["level_max"]
-    ilvl = hi + 2 if (is_boss or q.get("elite")) else hi + 1
+    ilvl = (hi + 2 if (is_boss or q.get("elite")) else hi + 1) + ILVL_LIFT
     rarity = "rare" if (is_boss or q.get("elite")) else "uncommon"
     out, bad = [], []
     for (slot, kind, typ, ident) in q["_rewards"]:
