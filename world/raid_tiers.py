@@ -197,6 +197,8 @@ def raise_item(item, tier):
         if v:
             setattr(item, key, max(1, int(round(v * k))))
     item.raid_tier = None if tier == "normal" else tier
+    from world.jewelcrafting import one_more
+    one_more(item)
     return True
 
 

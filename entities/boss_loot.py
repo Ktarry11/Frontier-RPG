@@ -126,6 +126,9 @@ def _item_from_def(item_def):
         set_id=item_def.get("set_id"),
     ))
     out.raid_tier = item_def.get("raid_tier")
+    if out.raid_tier:
+        from world.jewelcrafting import one_more
+        one_more(out)
     out.heroic = item_def.get("heroic") or False          # True, or "mythic" (world/mythic.py)
     return out
 

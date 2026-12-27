@@ -212,7 +212,6 @@ class SocketScreen(BaseScreen):
                 pygame.draw.circle(screen, colour, (rect.x + 20, rect.centery), 11)
                 name, stats, fits = J.describe_socket(s)
                 if stats:
-                    stats = J.stat_text(J.gem_stats(item, J.cut(s["gem"])))
                     label = f"{name}: {stats}" + ("" if fits else "  (doesn't match)")
                     if self.mode == "remove":
                         from ui.coin_format import format_coins

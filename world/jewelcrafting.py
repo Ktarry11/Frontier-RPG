@@ -151,28 +151,26 @@ def bonus_active(item):
     return True
 
 
-#: SOCKETS GET BETTER WITH THE ITEM (Kyle, 26 Dec 2026: "for sockets... we should improve them for higher ilvl"). A gem's worth stops at level 60 (gem_budget's cap), so a
-#: socket was the same thing on a 60 as on an 84. Every 3 item levels past 75, a gem in the item gives this much more, and so does the bonus for matching them all.
-BETTER_FROM, BETTER_EVERY, GEM_BETTER, BONUS_BETTER = 75, 3, 0.10, 0.35
-
-
-def better(item):
-    """How many steps past 75 an item's sockets are: 78 is 1, 81 is 2, 84 is 3."""
-    return max(0, int(getattr(item, "item_level", 0) or 0) - BETTER_FROM) // BETTER_EVERY
-
-
-def _more(stats, k):
-    return {s: math.ceil(v * k - 1e-6) for s, v in stats.items()} if k > 1 else dict(stats)
-
-
-def gem_stats(item, gem):
-    """What a cut gem gives in this item."""
-    return _more(gem["stats"], 1 + GEM_BETTER * better(item))
+#: SOCKETS ON BETTER GEAR (Kyle, 26 Dec 2026: "for sockets... we should improve them for higher ilvl", and "Just fix up socket bonus or add additional gem slots"). A gem is worth the
+#: same in anything, as an enchantment is. What grows is the bonus for matching them all, every 3 item levels past 75, and an Unbound piece has a socket more (`one_more`).
+BETTER_FROM, BETTER_EVERY, BONUS_BETTER = 75, 3, 0.35
 
 
 def bonus_stats(item):
     """What this item's socket bonus gives when every gem fits."""
-    return _more(getattr(item, "socket_bonus", None) or {}, 1 + BONUS_BETTER * better(item))
+    k = 1 + BONUS_BETTER * (max(0, int(getattr(item, "item_level", 0) or 0) - BETTER_FROM) // BETTER_EVERY)
+    return {s: math.ceil(v * k - 1e-6) for s, v in (getattr(item, "socket_bonus", None) or {}).items()}
+
+
+def one_more(item):
+    """A piece with sockets gets another when it's Unbound. It costs the piece nothing, and it's only ever given once."""
+    ss = sockets(item)
+    if ss and getattr(item, "raid_tier", None) == "unbound" and not any(s.get("extra") for s in ss):
+        import zlib
+        weights = TEMPLATE_COLOURS[_template_of(item)]
+        colour = random.Random(zlib.crc32(f"unbound:{item.name}".encode())).choices(list(weights), weights=list(weights.values()))[0]
+        ss.append({"color": colour, "gem": None, "extra": True})
+    return item
 
 
 def socket_stats(item):
@@ -181,7 +179,7 @@ def socket_stats(item):
     for s in sockets(item):
         g = cut(s.get("gem")) if s.get("gem") else None
         if g:
-            for k, v in gem_stats(item, g).items():
+            for k, v in g["stats"].items():
                 out[k] = out.get(k, 0) + v
     if bonus_active(item):
         for k, v in bonus_stats(item).items():
@@ -314,7 +312,7 @@ def charge_sockets(item):
     """Take the sockets' cost off a hand-made item's stats and set its bonus. Called when the
     sockets are added, and again when a set piece is exchanged for another spec's version (the
     exchange writes that version's full stats back, and the gems in the sockets stay put)."""
-    n = len(sockets(item))
+    n = sum(1 for x in sockets(item) if not x.get("extra"))
     if not n:
         return item
     # A SMALL reduction (Kyle: "a small stat reduction on some blues"): the sockets take back
@@ -415,7 +413,7 @@ def describe_socket(s):
 #: tooltip colours by kind, shared by every screen that draws an item card
 SOCKET_COLOURS = {"red": (242, 116, 110), "yellow": (240, 218, 110), "blue": (136, 174, 255)}
 TOOLTIP_PALETTE = {"empty": (150, 150, 150), "gem": (255, 255, 255), "bonus_on": (30, 255, 0),
-                   "bonus_off": (214, 196, 246), "better": (214, 196, 246)}
+                   "bonus_off": (214, 196, 246)}
 #: a gem's line on an item card is drawn in the gem's own colour (Kyle, 14 Nov 2026: "Colour the
 #: names ... based on colour of gems. So a +9 str would be red")
 GEM_TEXT_COLOURS = {"red": (235, 85, 85), "yellow": (240, 215, 90), "blue": (105, 150, 245),
@@ -445,8 +443,8 @@ def tooltip_lines(item):
         name, stats, _fits = describe_socket(s)
         if stats:
             g = cut(s.get("gem")) or {}
-            if g.get("stats"):
-                stats = stat_text({k: max(1, int(round(v * f))) if f != 1.0 else v for k, v in gem_stats(item, g).items()}) or stats
+            if f != 1.0:
+                stats = stat_text({k: max(1, int(round(v * f))) for k, v in (g.get("stats") or {}).items()}) or stats
             out.append((f"{name}: {stats}", f"gem:{g.get('color', '')}"))
         else:
             out.append((name, "empty"))
@@ -455,8 +453,6 @@ def tooltip_lines(item):
         bonus = {k: max(1, int(round(v * f))) for k, v in bonus.items()}
     if bonus:
         out.append((f"Socket Bonus: {stat_text(bonus)}", "bonus_on" if bonus_active(item) else "bonus_off"))
-    if better(item):
-        out.append((f"Gems in this item are {round(100 * GEM_BETTER * better(item))}% stronger", "better"))
     return out
 
 
