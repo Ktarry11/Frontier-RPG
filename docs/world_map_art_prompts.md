@@ -1,234 +1,123 @@
-# World map paintings: Kalimdor, the Eastern Kingdoms, Caelora (v2)
+# World map paintings: Kalimdor, the Eastern Kingdoms, Caelora, the Unwound Hours (v3, 27 Dec 2026)
 
-Kyle, 2 Dec 2026: "I'll get art so we don't use blocks." Then, on the first Kalimdor painting: "We need to better
-explain where mountains are, walls, how echo isles looks etc....so more detail", and "Also include ALL of mulgore
-please".
+Kyle, 27 Dec 2026: "Now that the maps are all in....I think we should get the real continental maps. As art". The old guides were blocks, so this time the painter goes over the top of a layout that's joined up already.
 
-One painting per continent, **1024x1536, portrait**. Each lays over its continent exactly, so with each prompt
-**attach both guide images** from `assets/ui/world_map/guides/` (made by `tools/world_map_guides.py`):
+- The layouts: `assets/ui/world_map/guides/<continent>_base.png` and `<continent>_named.png`, made by `tools/world_map_base.py` out of every zone's own map. Run it again when a zone's added, then paint again only if it's worth it.
+- With each prompt, attach the two pictures, the plain one first.
+- What comes back goes in as `assets/ui/world_map/<continent>.webp`, stretched to the shape of the game's own map if it isn't quite right. `ui/world_map_view.py` finds it, and draws the fog, the names, the markers, and the zones that are underground in frames of their own.
 
-- `<continent>_guide.png` is every zone's REAL map in its place: blue is water, dark green is forest, brown is open
-  ground, sand is sand, grey is stone and city, and the darkest brown bands are cliffs and mountains. The painter
-  follows these shapes: the lakes, rivers, coasts and islands are where the guide has them.
-- `<continent>_guide_named.png` is the same with each zone's name, so the text below can say what goes where.
-- Mulgore's unbuilt zones are the red blocks marked "(planned)".
-
-**One thing the guide gets wrong on purpose:** every zone in the game has a cliff band round its own edge (that's how a
-map is closed), so the guide shows a dark brown frame round nearly every block. Those frames are NOT mountains on the
-world map. Paint mountains only where the text below says so; elsewhere neighbouring zones flow into each other.
-
-The game draws the fog, the names, the town marks and the "you are here" marker on top, so the paintings carry **no
-text, no labels, no icons, no borders and no frame**. Drop the finished files in as `assets/ui/world_map/kalimdor.png`,
-`eastern_kingdoms.png` and `caelora.png`.
-
----
-
-## 1. Kalimdor (attach `kalimdor_guide.png` and `kalimdor_guide_named.png`)
+## Kalimdor (attach `kalimdor_base.png`, then `kalimdor_named.png`)
 
 ```
-A hand-painted fantasy world map of one continent seen from straight above, in the style of a classic painted MMO
-world map: rich painterly terrain, soft relief shading so mountains, cliffs and canyons read clearly, rivers and roads
-faintly visible, deep blue ocean with a lighter shelf along the coasts. Portrait, 1024x1536. No text, no labels, no
-icons, no compass, no frame, no border.
+Repaint the FIRST attached image as a finished hand-painted fantasy world map, seen from straight above, in the style of a classic painted MMO world map. It's a rough layout that I made by joining game maps together, and I want it turned into one beautiful, seamless painting.
 
-FOLLOW THE ATTACHED GUIDES EXACTLY. The first guide shows every region's real map in its true place and size: keep
-every lake, river, coastline, island and sea inlet where the guide has it, and keep each region inside its own area.
-The regions join into one continent; the coast follows the guide's outer edge with natural ragged shores. The dark
-brown frame round each guide block is NOT a mountain range: only paint mountains where this text says. Blue around
-the land is open sea. Each region below is named as in the second guide.
+KEEP THE LAYOUT EXACTLY. Same picture shape (1654 x 2048, portrait), same coastline, and every region in the same place at the same size, because the game puts markers on top of it. Don't move, resize, add or leave out any region. The SECOND attached image is the same layout with each region's name written on it. It's only there so that you can follow the notes below. Don't paint any of that lettering.
 
-THE NORTH
-- North Felwood: a corrupted forest of black, twisted trees in a valley with mountain walls on its east (the slopes of
-  Hyjal) and west. A poisoned green river falls off the east wall into a glowing fel pool and runs south-west. A
-  scorched impact crater west of the centre. Dead grey ironwood forest in the north-west; a narrow tunnel mouth in the
-  mountains at the very top.
-- South Felwood: the same valley, half healed. Healthy old-growth forest in the south-west, a clean blue lake east of
-  the road, a river down the west side; the forest darkens and sickens toward the north edge.
-- Ashenvale West: deep night elf forest of tall blue-green trees. A long wild coast on the west with a sandy cove in
-  the north-west and a cliff headland. Silver rivers link three lakes down the middle; a moonwell clearing in the
-  centre; rocky highlands in the north-east.
-- Ashenvale East: the same forest, healthy in the west third, fraying to dead grey ground in the north (a rocky basin
-  with a stone throne), the east (ruined columns and purple crystals) and the scorched south-east (fel-green
-  braziers). A river runs north to south through the west third into a round pool. A Horde lumber camp of
-  palisades in the north-west.
-- West Azshara: an autumn forest of red and gold trees, mountains along the north with a pass, a lake in the
-  south-west, the road south to Orgrimmar.
-- Central Azshara: autumn forest and white marble ruins; a lake in the south-west; a big bay in the north-east with
-  stone spires standing in the water; a rocky headland east of the bay; a beach with shipwrecks on the south-east coast.
-- East Azshara: the coast where a drowned elven city is rising out of the sea: white and blue marble domes and
-  terraces half under water offshore, linked to the shore by a causeway; a tall elven tower on the northern cape; a
-  jagged reef off the south-east.
+WHAT TO CHANGE
+- The regions look like square tiles laid side by side. Blend them so that nobody could tell. Each kind of country should run naturally into the next with ragged, organic borders: foothills, thinning woods, sand blowing over grass.
+- The outer coast has straight sides and square corners. Give it a natural coast with bays, capes, cliffs, beaches and a few small rocks offshore, and stay within a few pixels of where it is now.
+- The plain blurry brown and gray patches between regions haven't been drawn yet. Paint them as wild country that joins their neighbors: hills, mountain ranges, forest, mist. No towns, no roads.
+- The big shapes inside the regions (lakes, craters, rings, skeletons, giant marks on the ground) are real places. Keep each one recognizable and paint it as real terrain.
+- Tiny trees and buildings should become painted textures of forest, and small painted hints of villages.
 
-THE MIDDLE
-- Stonetalon West: a volcano at the top with a crater lake inside a ring of rim, steam and lava; a band of giant
-  sequoia trees across the middle with one colossal tree at the centre; foggy redwood valleys in the south and
-  south-west; a cleared logging cut in the east.
-- Stonetalon East: the blast zone of that volcano: in the north and middle, a forest flattened in rows, every trunk
-  lying pointing away from the north-west, grey ash ground; rock spires in the north-east; untouched forest in the
-  south-west; a fortified rock (a town) east of centre; a closed, dark border in the south-east looking toward Mulgore.
-- Northern Barrens: dry savanna with a long meandering road north to south. Two east-west cliff walls across the north
-  with one gated gap (a palisade). Rounded dry hills in the west. Braided fens of pools and mud islets in the middle;
-  a ring of rock spires in the north-east; a black oil basin under the east cliffs; a headland and two bays on the
-  east coast.
-- Orgrimmar: a walled orc city of red stone and spiked timber roofs set in a red canyon, a cliff rim all round, one
-  great gate in the south, a north gate to Azshara, an avenue running north through walled districts to a central
-  plaza.
-- Durotar: red clay and red rock desert, a road from Orgrimmar's gate south to the sea; a rocky ridge in the north;
-  red cliffs along the coast; a small walled town (Razor Hill) mid-way; a headland with a ruined fort at the south.
-- Valley of Trials: a small red-rock valley ringed by cliffs, a few huts and a cave, south-west of Durotar.
-- Zeppelin Tower: a small timber mooring tower shaped like a cross, standing on the coast north-east of Durotar.
-- Echo Isles: an archipelago of SEVEN separate jungle islands in deep blue sea, off Durotar's coast: palm jungle, troll
-  huts, white sand. Three thin rope bridges cross between the main island and three others; pale turquoise shallows
-  wade between the rest; a lagoon of sand cays. Timber piers north and south. Keep every island where the guide shows
-  it.
-- Duskfall Woods and Amberleaf Glade: an island off the east coast between Azshara and Durotar. The north half is a
-  deep RED forest under a low dusk sun, with a dark tarn, and a headland with an elven spire at the top. The south half
-  is a gentle golden-amber glade round a lake, with a beach on the south shore and a naga cove in the south-east.
-- Central Barrens: golden savanna, scattered acacias and termite mounds. A road from the north to the south through a
-  walled crossroads town in the exact centre. A mountain massif in the north-west corner. A big blue lake in the
-  south-west with a cave in the bluff below it. Dry riverbeds. The sea along the east, with a pier town (Ratchet) in the
-  south-east.
+STYLE: rich painterly terrain, soft light from the upper left, relief shading so that mountains, cliffs and canyons read clearly, faint roads and rivers, deep color, a little aged-map warmth. The sea is deep blue, with a lighter turquoise shelf along the coasts. It has to look good when it's shrunk to a third of its size.
 
-MULGORE, THE WEST (all of it is under a permanent black eclipse: dark, red-lit, warped)
-- The Fallen Bluff Approach (planned, north-west): the great plain north of Bloodhoof leading up to THUNDER BLUFF, four
-  enormous flat-topped mesas at the top of the region, broken and overgrown with crimson growth, their rope lifts gone.
-  Dark grass, ruined tauren totems, a red glow under the black sun.
-- Bloodhoof (planned): a small ruined tauren village in the middle of Mulgore, its longhouses burned, ringed by a new
-  rough palisade.
-- Narache and the Gorge (planned, south-west): a scorched valley of demon pits and fel-burnt ground under red-black
-  sky, with mountains along the south; a deep gorge along its northern side separates it from Bloodhoof.
-- The Quillboar Ground: dark red earth and thorny bramble thickets; the great CHASM runs east-west along its north edge,
-  a black rift with a faint violet glow far down, and continues west as the gorge above Narache. Red rock outcrops and
-  a burial ground in the north-east, a huge lone rock in the middle north, a carved mountain massif with a ravine in
-  the south-west. Crimson growth spreads over the ground (no blood, no bodies). A walled war camp (Eclipsed Taurajo) on
-  its east edge, where it meets the Barrens.
-- Mulgore's edges: mountains along the west and south of all of Mulgore; open toward the Barrens in the east.
+NO text, letters, labels, numbers, icons, markers, compass, legend, frame, border or parchment edge anywhere.
 
-THE SOUTH
-- Southern Barrens: kodo-bone badlands. A winding dry canyon cuts west to east across the middle; a walled fort on a
-  plateau, a stepped quarry round a flooded pit, a bone plain with giant ribcage arches, a sinkhole in the south-east.
-- The Twin Colossals: Feralas's north coast: sea down the west side; two enormous granite arches standing over the
-  middle; rocky hills in the east; a great tree in the north-east.
-- The Forgotten Coast: misty rainforest of giant redwoods and ferns in fog; the whole west side and south-west corner
-  are sea with two islands off the shore (one north-west over a sandbar, one south-west); a domed elven ruin in the
-  north; high meadows and rock in the north-east.
-- The High Wilderness: Feralas's east arm: giant forest, gnoll hills in the north-east, silithid mounds in the
-  south-east, a river marsh in the south, a huge stone gate (Dire Maul) in the middle.
-- The Aspen Wilderness: a real mountain range running EAST TO WEST across the region: golden aspen forest on the
-  north slopes rising to snowy-gold peaks along the south, with one pass through; long ridges running north off the
-  divide.
-- Southern Thousand Needles: a dry canyon floor full of tall stone needle spires and mesas, the range's foothills.
-- The Shimmering Flats: a vast white salt pan, dead flat, broken by tall silithid hive mounds; a rim of rock round it.
-- Northern Tanaris: a wide desert strip read west to east: goblin city ruins, a broken troll step-pyramid in the west,
-  one road, a live port on the east coast.
-- The Abyssal Sands: open desert pocked with eleven deep collapse sinkholes, no roads.
-- Glittervein: a great round sunken valley (a cenote) with glittering crystal walls and a blue pool at its heart.
-- The small framed panel overlapping the bottom of the Abyssal Sands is UNDERGROUND (the Black Strand), the cavern
-  directly beneath those sands: paint it as a cutaway, as if the desert floor were broken open to show what lies below
-  it: black sand, glowing mushrooms, a dwarven town in the dark.
+NOTES ON THE REGIONS
+- THE NORTH: Darkshore is a dim gray and violet coast forest in mist. Moonglade is a green bowl of forest round a big moonlit lake. Winterspring is deep snow, pines and ice, with the icy town of Everlook in its middle. Felwood is a sick black forest with glowing green water, and it gets healthier toward the south. Tall snowy mountains fill the blank ground round Winterspring and Felwood.
+- Ashenvale is a deep blue-green ancient forest with a crescent lake in the west and dead purple ground in the east. Azshara is all red and gold autumn trees and white marble ruins, with a huge star of water in the west, and terraces dropping into the sea in the east.
+- Wendway, west of Ashenvale, is a green country with a dark round mountain in the middle and red woods to the north. Malachar, off the east coast, is a whole stormy sea turned to stone: green malachite waves with white quartz tops, a stone whirlpool, and a rose and amber coral hill. It joins the shore by a narrow reef.
+- THE MIDDLE: Stonetalon is misty sequoia mountains with a volcano. The Old Herd is dark red canyon country. The Barrens is a long golden savanna with green oases and dry ridges. The tall bay between the Barrens and Orgrimmar is open sea. Orgrimmar is a walled orc city in a red canyon, seen as a star of avenues. Durotar and the Valley of Trials are red desert and red cliffs. Echo Isles is a cluster of small jungle islands. Duskfall Woods and Amberleaf Glade are one autumn island far to the east.
+- MULGORE (the Fallen Bluff Approach, Western Mulgore, the Bloodhoof Approach, Narache, the Quillboar Ground) is a nightmare land under a permanent eclipse: black and blood-red earth, dark mesas, thorns, a deep purple shadow over it. The Long Shadow beside it is bright orange evening desert with one enormous green shadow lying on it.
+- Desolace is dry gray waste with a salt pan and a great dry sinkhole. Madderfell is a gray, colorless country with one red hill, one yellow hill and white chalk downs, and a thin stream of pure color running from each hill to the middle.
+- THE SOUTH: Feralas (the Twin Colossals, the Forgotten Coast, the High Wilderness) is giant rainforest with a wild western coast and a square ruined elven city. Dustwallow (the Drowned Road, Brackenwall Village, the Wyrmbog) is dark swamp, with glowing claw marks burned into the Wyrmbog. Where Theramore Was is a black star-shaped crater with the sea round it.
+- The Aspen Wilderness is snowy peaks over golden aspen woods. Southern Thousand Needles is red canyon with pale mesas. The Shimmering Flats is a white salt pan. Tanaris (Northern Tanaris, the Abyssal Sands, Glittervein) is golden desert with round black sinkholes and a turquoise crystal valley.
+- Un'Goro (the Terror Run, the Lakkari Basin, Fire Plume Ridge) is a sunken prehistoric jungle with a volcano in the middle and high cliffs all round it. Silithus (the Hivelands, the Salt Road, the Drowned Dunes) is yellow desert with giant insect hive marks, a white salt lake and long parallel dunes.
+- Ossara, in the south-east, is pale desert with ONE enormous skeleton lying on its side, half sunk in the sand: skull with an open mouth, ribs with red woods growing between them, spine, arm and leg. It should be readable at a glance.
 ```
 
-## 2. The Eastern Kingdoms (attach `eastern_kingdoms_guide.png` and `eastern_kingdoms_guide_named.png`)
+## The Eastern Kingdoms (attach `eastern_kingdoms_base.png`, then `eastern_kingdoms_named.png`)
 
 ```
-A hand-painted fantasy world map of one continent seen from straight above, in the style of a classic painted MMO
-world map: rich painterly terrain, soft relief shading so mountains, cliffs and gorges read clearly, faint roads and
-rivers, deep ocean with a lighter shelf along the coasts. Portrait, 1024x1536. No text, no labels, no icons, no
-compass, no frame, no border.
+Repaint the FIRST attached image as a finished hand-painted fantasy world map, seen from straight above, in the style of a classic painted MMO world map. It's a rough layout that I made by joining game maps together, and I want it turned into one beautiful, seamless painting.
 
-FOLLOW THE ATTACHED GUIDES EXACTLY. The first guide shows every region's real map in its true place and size: keep
-every lake, river, coast and island where the guide has it, and each region inside its own area. The dark brown frame
-round each guide block is NOT a mountain range: only paint mountains where this text says. Blue is open sea.
+KEEP THE LAYOUT EXACTLY. Same picture shape (1564 x 2048, portrait), same coastline, and every region in the same place at the same size, because the game puts markers on top of it. Don't move, resize, add or leave out any region. The SECOND attached image is the same layout with each region's name written on it. It's only there so that you can follow the notes below. Don't paint any of that lettering.
 
-THE EMPTY MIDDLE: the large area with no regions in it, between the northern regions and Deadwind, and the south-east,
-is land, but paint it plainly: low featureless hills and fields fading into grey mist. No towns, no roads, no
-landmarks.
+WHAT TO CHANGE
+- The regions look like square tiles laid side by side. Blend them so that nobody could tell. Each kind of country should run naturally into the next with ragged, organic borders: foothills, thinning woods, sand blowing over grass.
+- The outer coast has straight sides and square corners. Give it a natural coast with bays, capes, cliffs, beaches and a few small rocks offshore, and stay within a few pixels of where it is now.
+- The plain blurry brown and gray patches between regions haven't been drawn yet. Paint them as wild country that joins their neighbors: hills, mountain ranges, forest, mist. No towns, no roads.
+- The big shapes inside the regions (lakes, craters, rings, skeletons, giant marks on the ground) are real places. Keep each one recognizable and paint it as real terrain.
+- Tiny trees and buildings should become painted textures of forest, and small painted hints of villages.
 
-THE NORTH
-- Deathknell, Western Tirisfal, Eastern Tirisfal: gloomy grey-green glades, dead grass, dark pines; a sunken hollow
-  with a graveyard in the far west; a small village (Brill) on the road; the ruins of a great city in Eastern Tirisfal
-  over the way down to the Undercity. A walled red-roofed monastery on its own small hill in the north.
-- Western Plaguelands North and South, Eastern Plaguelands West and East: blighted country across the top: sickly
-  yellow-brown grass, dead trees, ruined farms and villages, plague-green rivers; a walled town and a watchtower on
-  the west side; a ruined city (Stratholme) at the north of Eastern Plaguelands West; a chapel on a hill in the far
-  east.
-- Silverpine North and South: dark pine forest down to a coast in the west; a walled village in the south-west; a keep
-  on a crag at the south.
-- Fenris Isle: an island of dark woods in a misty lake east of Silverpine, with a little village on it.
-- Western and Eastern Hillsbrad: green rolling foothills and farms; a coastal town on a bay in the south-west; a mill
-  town in the north-east hills; an old fortress in the east.
-- Arathi West, Central, East: open grassy highlands: a great stone wall with a gate across the west (Thoradin's Wall),
-  a moor behind it, a ruined fortress in the south-west; a basin with standing stone rings and a hilltop Horde town in
-  the middle; highlands running out to a drowned coast in the east with a harbour town.
-- The Ashen Reach and Tempest Shallows: one volcanic island off the east coast: black ash fields, lava cracks and a
-  smoking peak in the north half, a harbour town on its east shore; a stormy shallow sea full of wrecks round the
-  south half.
+STYLE: rich painterly terrain, soft light from the upper left, relief shading so that mountains, cliffs and canyons read clearly, faint roads and rivers, deep color, a little aged-map warmth. The sea is deep blue, with a lighter turquoise shelf along the coasts. It has to look good when it's shrunk to a third of its size.
 
-THE SOUTH
-- Deadwind West: a dead forest of grey bare trees; a ravine in the north-west; spider-webbed woods and a crag in the
-  north-east; a sickly stream running south-west into a black tarn; an old graveyard under a cliff in the south-east;
-  a quarantine fence at a tunnel mouth in the south-west.
-- Deadwind East: a deep black gorge running north to south down the west side; a rockslide frozen halfway down a cliff
-  in the north; a narrow valley east to a tall dark tower on a crag in the south-east; east of the middle a torn
-  crater with a faint sickly green glow and a rusted old fairground ferris wheel standing alone beside it.
-- Northern, Central, Southern Stranglethorn: dense tropical jungle. A river from the north range to the sea; a
-  troll stair-temple on a crag in the north-east; a mangrove lagoon; a river that goes over a waterfall into a pool in
-  the north-west of the middle; a gladiator arena on bare ground east of centre; ogre mesas in the north-east; a
-  terraced troll city half drowned by the sea in the south-east; beaches and wrecks along the south coast; a pirate
-  port town in a cove at the south-west tip.
-- The Crossing and The Bloodsail Anchorage: far out in open ocean, due west of the pirate port at Stranglethorn's
-  south-west tip, nowhere near any coast: one merchant ship under sail on deep blue water (The Crossing), and just
-  west of it a lone sand bar with a few rocks where a big pirate galleon and smaller ships lie at anchor (The
-  Bloodsail Anchorage).
-- Rootwater Isle, The Lower Boughs, The Middle Boughs, The Upper Boughs, The Cloudbreak: the WORLD TREE off the west
-  coast of Stranglethorn, painted as a column read bottom to top: a reef island where vast roots meet the sea at the
-  bottom; above it broad leafy boughs with troll villages on platforms; then a heart tier of mossy and rotting boughs;
-  then thin windy upper branches; at the very top a single narrow climb into bright cloud.
-- The small framed panel near the middle is UNDERGROUND (the Crystalline Underdark): paint it as a separate dark inset,
-  as if seen through a hole in the ground: glowing blue crystal and giant mushrooms, a small fortress inside.
+NO text, letters, labels, numbers, icons, markers, compass, legend, frame, border or parchment edge anywhere.
+
+NOTES ON THE REGIONS
+- THE FAR NORTH: the Winter Ground is quiet snow country in a ring of dark mountains. The Wandering Wood under it is a round golden autumn forest. The Plaguelands (four regions) are sick yellow-brown fields and dead woods with glowing green rivers. Vespermere, out in the sea to the east, is a drowned city: black still water with the roofs of forty towers standing out of it in slate blue, brick red and copper green, joined by plank bridges, with yellow lamplight shining up from underneath. The biggest roof is shaped like a cross.
+- Tirisfal and Deathknell are gloomy green-gray hills and pines, with a ruined city over the way to the Undercity and a small red-roofed monastery. Silverpine is dark blue-green pine forest cut by long slanting ravines. Fenris Isle is a dark wooded island in the middle of a lake. The Quiet Kingdom is a dark walled kingdom of round white towers.
+- ERYTHRA, the red square in the middle, is the most striking place on the map: a mountain valley under deep RED snow, soft crimson and rose, lying in wide rings like ripples in a pond. Three dark round hollows of pine forest show through it. There's white snow and ice along its north edge, one gigantic black iron ring lying in the south-west, and a pale stepped pit in the south-east. Put tall snowy mountains on all four sides of it.
+- The Headwaters is green forest with springs and streams running down into one river. The Undelivered and the Long Address are green chalk downs with white cliff edges and white figures cut in the turf. The Hinterlands is high wild forest, with a long beach on its east coast.
+- The Backwater is lush river meadows. Hillsbrad is green farmland. Arathi is open highland: a long blue river gorge in the west, glowing cracked ground in the middle, and a broken rocky coast in the east. The Ashen Reach and Tempest Shallows are one volcanic island: jungle, a black crater in the middle, pale beaches.
+- The Wetlands is dark marsh with a river spreading into many fingers, and Menethil Harbor is a port on its west coast. The Badlands is red rock desert with one long dark canyon. The Gorge Rim, the Cauldron and the Scorch are burned black mountains full of lava: a round lava lake with rings of rock, then cracked ground with fire in it. The Steppes are wide golden grassland with a river, a dragon-shaped white mark, and black burned ground in the south.
+- THE BIG BLANK LAND in the middle south, between Deadwind and the lava country, is unexplored. Paint high mountains on its north side, dark forest and hills fading into gray mist to the south, and nothing man-made.
+- Deadwind is dead gray-purple forest and black gorges, with an enormous spider web in the west and a green glow in the east. Stranglethorn (three regions) is dense tropical jungle with pools, waterfalls, a stone arena and a terraced troll city in the south-east.
+- THE WORLD TREE, the tall column off the west coast (Rootwater Isle, the Lower, Middle and Upper Boughs, the Cloudbreak), is one colossal tree seen as it climbs: roots in a turquoise reef at the bottom, then mossy boughs, then bare branches among white cloud, then a thin bright path up into the sky.
+- The Standing Sea is one gigantic frozen-in-place turquoise wave curling round a bay, with a white crest. Under the Wave is a pale sandy seabed ringed with coral. The Bloodsail Anchorage and the Crossing are a tiny sandbar and one ship, far out on open water in the south-west.
 ```
 
-## 3. Caelora (attach `caelora_guide.png` and `caelora_guide_named.png`)
+## Caelora (attach `caelora_base.png`, then `caelora_named.png`)
 
 ```
-A hand-painted fantasy map of a realm in the sky seen from above: floating islands on a sea of soft white and gold
-clouds, a golden sun low in the distance lighting the cloud tops, waterfalls pouring off island edges into the clouds,
-bridges and chains between islands. Painted MMO world map style, luminous. Portrait, 1024x1536. No text, no labels,
-no icons, no compass, no frame, no border.
+Repaint the FIRST attached image as a finished hand-painted fantasy world map, seen from straight above, in the style of a classic painted MMO world map. It's a rough layout that I made by joining game maps together, and I want it turned into one beautiful, seamless painting.
 
-FOLLOW THE ATTACHED GUIDES EXACTLY. Each region is land in exactly its guide area: follow its real shapes (in the
-first guide, blue is open sky, everything else is island). Regions next to each other are separate islands joined by
-long bridges, never one solid landmass. The dark brown frame round each guide block is NOT a cliff wall: paint island
-edges as natural cliffs dropping into cloud.
+KEEP THE LAYOUT EXACTLY. Same picture shape (1506 x 2048, portrait), and every region in the same place at the same size, because the game puts markers on top of it. Don't move, resize, add or leave out any region. The SECOND attached image is the same layout with each region's name written on it. It's only there so that you can follow the notes below. Don't paint any of that lettering.
 
-THE START ROUTE, TOP TO BOTTOM
-- The White Expanse: a calm snowy-white main island with a little town, farms down a stream, cracked old monuments in
-  the middle; three small islands round it joined by bridges (a shrine isle north-west, a crystal works east, a ragged
-  edge south-east); one great bridge south.
-- The Shattered Reaches: broken islands of cracked crystal pylons, a fort on one island, a storm-scorched isle far
-  east, great chains walked like bridges in the south-west, an anchor-head over a drop in the south.
-- The North Shardcut and The South Shardcut: a long quarry gorge cut down through the islands, an L shape: cut stone
-  walls, spoil heaps, lift heads and a mining town where the two arms meet.
-- The Gilded Canopy: sacred golden forest islands, one giant golden tree on the hub island with a village up in it,
-  a logging camp of stumps in the south-east, roots breaking the surface in the south-west.
-- The Lenswold: green terraced meadows with great glass lenses and an old domed academy, a stair down to the south-east.
-- The Coffer Ring: a ring-shaped island off the Lenswold: a lighthouse post at the north point, storm-torn rocks east,
-  a chewed rim west, cranes and docks in the south.
-- The Crownlands: rich farmland and a grand avenue south to the city, a noble estate island to the east.
+WHAT TO CHANGE
+- Some islands have straight cut edges. Give every one of them natural broken cliffs with the underside of the rock fading into cloud. They're separate islands, so never join them into one land, except where there's a bridge or a chain between them already.
+- The big shapes inside the regions (lakes, rings, spirals, giant marks on the ground) are real places. Keep each one recognizable and paint it as real terrain.
+- Tiny trees and buildings should become painted textures of forest, and small painted hints of villages.
 
-THE CENTRE AND BELOW
-- Aurelion: a vast, ancient floating city of white stone and bronze: a palace island at the heart, domes and spiral
-  towers, gardens of silver and gold trees, airship docks in the north-east, a broken outer ring in the north-west, a
-  sky-bridge landing in the south.
-- The Fading Firmament and The Ascendant Bastions (east): darker, failing islands: dark cold forges, an emptied town,
-  a single lit shrine; a military fortress island with arenas, warship slipways and four artillery platforms hanging
-  on chains.
-- The Celestial Expanse and The Anchorfields (below the city): a big meadow island with silver trees and a river that
-  pours off the edge; fallen stone war-golems on one island; ruin islets circling a broken citadel; walkable grey
-  cloud where sky whales feed; a field of colossal anchor towers holding the land down with chains, one island tipped
-  and tilting.
-- Lenswatch: a small survey camp island.
-- The Sunward Crown: the very top of the giant World Tree breaking up through the clouds: a horseshoe of huge
-  golden-leafed branches round a hollow, a waterfall of dew off its south edge, a ring of sunken stone in the cloud.
-- The Cloudbreak: a narrow climb where the tree's trunk comes up through the clouds at the bottom of the map.
+STYLE: rich painterly terrain, soft light from the upper left, relief shading so that mountains, cliffs and canyons read clearly, faint roads and rivers, deep color, a little aged-map warmth. There's no sea. Everything floats on an endless bed of soft white and pale gold cloud, lit by a low golden sun, with darker blue depths showing in the gaps between the clouds. Thin waterfalls pour off some of the island edges. It has to look good when it's shrunk to a third of its size.
+
+NO text, letters, labels, numbers, icons, markers, compass, legend, frame, border or parchment edge anywhere.
+
+NOTES ON THE REGIONS
+- The start of the road, at the top: the White Expanse is green and white meadow islands joined by white bridges. The Shattered Reaches is a chain of small broken islands with marble bridges. The Gilded Canopy is five round islands of golden forest. The North Shardcut is a long blue crystal quarry with a split down the middle, and the South Shardcut is the same in violet. The Lenswold is terraced green fields with silver trees. The Coffer Ring is a ring-shaped island of old stone. The Open Cage is a big domed island of golden meadow.
+- AURELION, right of the middle, is the grandest thing on the map: a vast ancient floating city of white stone and bronze, built in concentric rings with canals and domes, and a palace at its heart. Its outer ring is broken in the north-west. The Crownlands above it is a golden avenue of canals and estates.
+- The Fading Firmament is a dark, dying ring of gray islands round a spiral. The Ascendant Bastions is a military fortress shaped like a great bird, with a long row of docks under it. The Anchorfields is wide green meadow cut into blocks by canyons. The Celestial Expanse is green islands strung along a sky river, with one island of solid white cloud.
+- The west: the Salt Mirror is a white salt island round a deep blue lake with an old shipwreck in it. The Red Lagoon is a red-brown island with a crimson lake in a white ring. The Stonefallen is islands frozen solid, in blue ice and gray giants' ruins. The Veyrward March is war-torn border islands with watchtowers. The Stormbelt is a dark spiral of rock like a hurricane, with one calm green island in its eye. The Slack Tide is a green island with a tail of small ones. The Thunderhead is an anvil-shaped island of blue-white storm cloud.
+- THE ROOTDARK is the dark blue rectangle in the middle. It's the shadowy underside of an island. Lose the rectangle completely: paint black hanging cliffs and roots in the upper half, and brown root islands in the lower half, floating on the same cloud as the rest.
+- The Tilting Fields is tipping farmland islands. The Drydock Reach is shipyards with rows of wooden airships. The Sunward Crown, at the bottom, is a big golden forest island whose east side turns into walkable white cloud. Lenswatch is a small golden camp island. The Cloudbreak is a thin bright path climbing out of the clouds at the very bottom.
+```
+
+## The Unwound Hours (attach `caverns_base.png`, then `caverns_named.png`)
+
+```
+Repaint the FIRST attached image as a finished hand-painted fantasy world map, seen from straight above, in the style of a classic painted MMO world map. It's a rough layout that I made by joining game maps together, and I want it turned into one beautiful, seamless painting.
+
+KEEP THE LAYOUT EXACTLY. Same picture shape (2048 x 1562, landscape), and every region in the same place at the same size, because the game puts markers on top of it. Don't move, resize, add or leave out any region. The SECOND attached image is the same layout with each region's name written on it. It's only there so that you can follow the notes below. Don't paint any of that lettering.
+
+WHAT TO CHANGE
+- Some islands have straight cut edges. Give every one of them natural broken cliffs with the underside of the rock fading into the dark. They're separate islands, so never join them into one land, except where there's a bridge or a chain between them already.
+- The big shapes inside the regions (lakes, rings, spirals, giant marks on the ground) are real places. Keep each one recognizable and paint it as real terrain.
+- Tiny trees and buildings should become painted textures of forest, and small painted hints of villages.
+
+STYLE: rich painterly terrain, soft light from the upper left, relief shading so that mountains, cliffs and canyons read clearly, faint roads and rivers, deep color, a little aged-map warmth. There's no sea. These are eleven moments of time floating in an endless dark indigo and violet void, with slow golden drifts of sand and faint threads of golden light in it. It has to look good when it's shrunk to a third of its size.
+
+NO text, letters, labels, numbers, icons, markers, compass, legend, frame, border or parchment edge anywhere.
+
+NOTES ON THE REGIONS
+- The Unfinished Hills: green hills on the left that turn into bare gray stone, then into nothing but pale golden pencil lines on the right, as if the world hadn't been painted in yet. Keep that change very clear.
+- The Unnamed Shore: bright green prehistoric coast, with lakes shaped like enormous footprints.
+- The Quiet Azeroth: yellow savanna on the left and red desert on the right, with a river between them, empty and peaceful.
+- The Long Lodge: one gigantic wooden hall seen from above, with golden roads running out of it.
+- The Lantern Provinces: night-blue elven gardens with a huge crescent moon lake and canals. The Moon Road: silver-blue meadow with the phases of the moon laid in white stone across it.
+- The Stopped Sea: a golden path walks between two frozen walls of dark teal ocean.
+- The Grown-Over City: ruined city islands under jungle, round a square turquoise pool.
+- The Long Burning: scorched broken rock round a crescent of burning green fire.
+- Under the Drag: a long lamplit cavern street seen as if the roof were off.
+- The Red Court: black stone with crimson petals of ground turning round a red heart, like a rose.
 ```

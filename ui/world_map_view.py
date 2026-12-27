@@ -154,7 +154,7 @@ class WorldMapView:
     # ------------------------------------------------------------------ pictures
     def _art_for(self, cid):
         if cid not in self._art:
-            p = ART / f"{cid}.png"
+            p = next((q for q in (ART / f"{cid}{e}" for e in (".webp", ".jpg", ".png")) if q.exists()), ART / f"{cid}.png")
             try:
                 self._art[cid] = pygame.image.load(str(p)).convert() if p.exists() else None
             except Exception:
@@ -219,12 +219,12 @@ class WorldMapView:
         fog = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.SRCALPHA)
         for name, r, b, under in rects:
             seen = name in visited
-            if seen and art is None:
+            if seen and (art is None or under):             # the painting's the land. What's under it still goes over the top, in a frame
                 t = self._thumb(b.get("thumb", ""))
                 if t is not None:
                     screen.blit(pygame.transform.smoothscale(t, r.size), r.topleft)
                 pygame.draw.rect(screen, (40, 34, 26), r, 1)
-            if under and art is None and not seen:
+            if under and not seen:
                 pygame.draw.rect(screen, (40, 36, 52), r)
             if not seen:
                 pygame.draw.rect(fog, (14, 16, 24, 215), r)
