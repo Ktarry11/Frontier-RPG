@@ -125,9 +125,17 @@ def fit(rig, zone, names, want, goal, tier, fights, guess):
     row = table().setdefault(tier, {}).setdefault("bosses", {})[names[0]] = dict(guess)
     keep = row["hits"]
     row["hits"] = row["kit"] = max(0.6, keep * 0.6)
-    for _ in range(3):
-        _w, _d, acts = rig.many(zone, names, cap, 2, tier=tier)
-        row["health"] = max(0.6, min(16.0, row["health"] * min(2.2, max(0.45, goal / max(1.0, acts)))))
+    for i in range(5):                                   # only a fight that was won says how long the boss lasts
+        won = [t for w, _d, t in (rig.one(zone, names, cap, r, "smart", tier) for r in range(3)) if w]
+        if not won:
+            row["hits"] = row["kit"] = row["hits"] * 0.65
+            if i > 1:
+                row["health"] *= 0.75
+            continue
+        k = goal / max(1.0, st.mean(won))
+        row["health"] = max(0.6, min(16.0, row["health"] * min(1.8, max(0.55, k))))
+        if i > 1 and 0.88 < k < 1.14:
+            break
     lo, hi, seen = max(0.5, keep * 0.4), keep * 2.6, []
     for _ in range(5):
         x = (lo * hi) ** 0.5
