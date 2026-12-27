@@ -138,6 +138,11 @@ ZONES = {
         open={"The Round Road": "handbuilt_home_round_road"}, deeps="handbuilt_home_round_road_deeps", dungeon=("The Eighty-Eighth",),
         doors=[("Ashenvale East", (62, 170), (62, 174), "cave_entrances/ent_rr_red_gate", (8, 8), "The Round Road", (116, 198))],
         biome="mythical_forest", backgrounds={"The Round Road": "rr_cedar_road", "The Red Valley": "rr_red_gorge", "The Vine Bridge": "rr_red_gorge", "The Cape": "coast", "The Eighty-Eighth": "rr_staff_hall", "The Whirl": "coast", "The Kitchen on the Pass": "rr_staff_hall"}, effects="ROUND_ROAD"),
+    # dyers' country, and the color's been running out of it (docs/colorless_country_brief.md; prestige 1, world/zone_gates.py)
+    "The Colorless Country": dict(
+        open={"The Colorless Country": "handbuilt_home_colorless"}, deeps="handbuilt_home_colorless_deeps", dungeon=("The Vat House",),
+        doors=[("The Twin Colossals", (60, 66), (60, 70), "cave_entrances/ent_cc_arch", (8, 8), "The Colorless Country", (112, 196))],
+        biome="mythical_forest", backgrounds={"The Colorless Country": "cc_country", "The Madder Ring": "cc_madder", "The Weld Ring": "cc_weld", "The Woad Ring": "cc_woad", "The Vat House": "cc_vats", "The Hare Warren": "cc_warren", "The Ochre Pit": "cc_ochre"}, effects="COLORLESS"),
 }
 
 

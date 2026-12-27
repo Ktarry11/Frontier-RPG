@@ -53,16 +53,19 @@ ZONE_MIN_LEVEL = {
 #: zone -> how many times you've to have prestiged to go in (Kyle, 26 Dec 2026: "As the world grows. Eventually I'll want prestige only zones etc.")
 ZONE_MIN_PRESTIGE = {
     "The Round Road": 1, "The Eighty-Eighth": 1, "The Whirl": 1, "The Kitchen on the Pass": 1,          # docs/round_road_brief.md
+    "The Colorless Country": 1, "The Vat House": 1, "The Hare Warren": 1, "The Ochre Pit": 1,          # docs/colorless_country_brief.md
 }
 
 #: what you're told at the door until then: what it looks like, and then what to do about it
 _PRESTIGE_REFUSALS = {
     "The Round Road": "It's an old red gate with moss on it, and you can see straight through to the trees on the other side. You walk through it, and you're in Ashenvale. It might be different for somebody who's been round once already. (Opens at prestige {n}.)",
+    "The Colorless Country": "It's an arch of grey stones, and the grass is grey for a yard or so all round it. There's nothing on the other side but more of Feralas. It might be different for somebody who's started again once already. (Opens at prestige {n}.)",
 }
 
 #: Where a player who is in a gated zone without the level for it (prestige) is put: outside its front door.
 ZONE_FALLBACK = {
     **{z: ("Ashenvale East", 62, 174) for z in ("The Round Road", "The Eighty-Eighth", "The Whirl", "The Kitchen on the Pass")},
+    **{z: ("The Twin Colossals", 60, 70) for z in ("The Colorless Country", "The Vat House", "The Hare Warren", "The Ochre Pit")},
     "Eclipsed Taurajo": ("Camp Taurajo", 3, 25),
     "The Quillboar Ground": ("Camp Taurajo", 3, 25),
     "Narache": ("Camp Taurajo", 3, 25),

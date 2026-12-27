@@ -1,0 +1,2512 @@
+{
+  "quests": [
+    {
+      "quest_id": "clr_on_the_wall",
+      "title": "Put Something on the Wall",
+      "giver_npc_id": "clr_mayor",
+      "zone": "colorless_country",
+      "level_min": 43,
+      "level_max": 45,
+      "description": "You're new, so I'll tell you how it goes. You've got something on you with a color in it, because everybody has. It might be the lining of your coat. You don't have to give it to me. You only have to know that there's a place for it. They still come, you see. They walk in over the grey hills with a bird's feather, or half of a plate, wrapped up in a blanket, because they've heard that we've got a wall. There was a family last night, and they'd had to run the last two miles. The wolves have gone the same color as the ground. You don't see one until it's already made up its mind. The stags have gone strange as well, they'll come at you if they see anything bright. Would you clear the road for me? I'd like the next ones to be able to walk in.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Washed-Out Wolf",
+          "count": 7,
+          "zone": "colorless_country"
+        },
+        {
+          "type": "kill",
+          "target": "Paled Stag",
+          "count": 4,
+          "zone": "colorless_country"
+        }
+      ],
+      "accept_text": "Cover up your sleeve before you go. I'm sorry, but it's a very nice sleeve.",
+      "turn_in_text": "There was an old man came in this morning, on his own, and he hadn't seen a single one. He'd brought a tile. It's off his kitchen floor, and it's got a green leaf on it.\n\nHe wouldn't put it up until I'd found him a hammer of his own. I've put you a nail in, over by the door. There's no hurry.",
+      "next_quest_id": "clr_it_goes_downhill",
+      "reward_exp": 2720,
+      "reward_gold": 10850,
+      "unique_item_defs": [
+        {
+          "name": "Wall-Keeper's Longbow",
+          "slot": "ranged",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 11,
+            "hit_rating": 5
+          },
+          "armor_value": 0,
+          "required_level": 43,
+          "sell_price": 5710,
+          "identity": "assassin",
+          "icon_id": "gear_inv_weapon_bow_06",
+          "weapon_damage_min": 53,
+          "weapon_damage_max": 72,
+          "attack_speed": 2.9,
+          "block_value": 0
+        },
+        {
+          "name": "Wall-Keeper's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 97,
+          "required_level": 43,
+          "sell_price": 5710,
+          "identity": "feral",
+          "icon_id": "gear_inv_shoulder_28"
+        },
+        {
+          "name": "Wall-Keeper's Gloves",
+          "slot": "hands",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 39,
+          "required_level": 43,
+          "sell_price": 4639,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_gauntlets_14"
+        }
+      ],
+      "gear_reward_gear_level": 46,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "clr_it_goes_downhill",
+      "title": "It Goes Downhill",
+      "giver_npc_id": "clr_painter",
+      "zone": "colorless_country",
+      "level_min": 43,
+      "level_max": 45,
+      "description": "Everybody'll tell you that it's fading. That's what we say. We say, 'The color's fading,' and we shake our heads. I'm a house painter, and I'll tell you that it isn't. I know what fading looks like, it gets thin. This doesn't get thin. It goes *somewhere*. I painted the step red one night, and I sat down next to it with a lamp. At about two in the morning it slid off. It went over the edge, and along the gutter, and out under the gate, and off down the hill. It wasn't in any hurry. I lost it in the dark. But there are three rings of stones up there with the color still in them, and I've heard that there's something running out of every one. Go and look at them for me, will you? Tell me which way they're going.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "colorless_country",
+          "label": "Follow the three streams and see which way they're going",
+          "spots": [
+            {
+              "x": 76,
+              "y": 78,
+              "text": "It's about as wide as a cart, and it's red, and it makes no sound at all. You put your hand in it. It isn't wet. It parts round your fingers, and it joins up again, and it goes on down the hill.",
+              "r": 3
+            },
+            {
+              "x": 144,
+              "y": 72,
+              "text": "This one's yellow, and there are a dozen bees walking along the edge of it with their feet in. It's come from the northeast, and it's going the same way as the red.",
+              "r": 3
+            },
+            {
+              "x": 152,
+              "y": 116,
+              "text": "It's blue, and it's slower than the others. From here you can see all three. They come down off the hills, and they bend towards each other, and there's a big dark building at the bottom with a wheel on the side of it. It's got no lights on. The wheel's turning.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "I'm going to do the step in green tomorrow. I'm working up to it.",
+      "turn_in_text": "It was all three of them? And it's the Vat House.\n\nI've painted that door. I did it the summer before, it was forty coats, you've never seen a black like it. There were people in there singing.\n\nSo it isn't gone. I knew that it wasn't. I'm going to have to sit down for a minute. Somebody's *got* it.",
+      "next_quest_id": "clr_thread_through_the_needle",
+      "requires_quests": [
+        "clr_on_the_wall"
+      ],
+      "reward_exp": 2720,
+      "reward_gold": 10850,
+      "unique_item_defs": [
+        {
+          "name": "Doorstep Painter's Spaulders",
+          "slot": "shoulder",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "nature_spell_power": 21,
+            "haste": 7
+          },
+          "armor_value": 156,
+          "required_level": 43,
+          "sell_price": 5710,
+          "identity": "storm",
+          "icon_id": "gear_inv_shoulder_20"
+        },
+        {
+          "name": "Doorstep Painter's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 234,
+          "required_level": 43,
+          "sell_price": 5710,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_shoulder_05"
+        },
+        {
+          "name": "Doorstep Painter's Cloak",
+          "slot": "back",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 13,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 35,
+          "required_level": 43,
+          "sell_price": 3925,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_misc_cape_06"
+        }
+      ],
+      "gear_reward_gear_level": 46,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "clr_thread_through_the_needle",
+      "title": "Before I'd Got the End Through",
+      "giver_npc_id": "clr_tailor",
+      "zone": "colorless_country",
+      "level_min": 44,
+      "level_max": 45,
+      "description": "The wheel's turning. I didn't know that. I've been sitting here for four years telling people that I didn't know. I left forty people in there. I'd like to tell you that I ran, but I put my coat on, and I folded my apron up. I said, 'I'll see you all in the morning.' They'd have come out in the end, I thought. They'd have got hungry. Then in the second winter some of the dyers did come out, by the water gate, and they went into the pool. You'll have seen them. They wring their hands, and they ask you for their baskets. I know them all. Agnete's the one with the scarf. I can't do it. Would you be kind, and be quick, and let them go home?",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Drowned Dyer",
+          "count": 7,
+          "zone": "colorless_country"
+        }
+      ],
+      "accept_text": "If one of them asks you what the time is, then say that it's six o'clock. That's when we stopped.",
+      "turn_in_text": "Did Agnete have her scarf on? She knitted it on her breaks. It was to be a surprise for somebody, and she'd never say who.\n\nI've got her basket. I've got eleven of them, I picked them up off the bank, and they're all under my bed. I've been thinking that it's time I took them round to people's houses.",
+      "next_quest_id": "clr_eleven_baskets",
+      "requires_quests": [
+        "clr_it_goes_downhill"
+      ],
+      "reward_exp": 2720,
+      "reward_gold": 10850,
+      "unique_item_defs": [
+        {
+          "name": "Journeyman's Hood",
+          "slot": "head",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 18,
+            "crit_chance_spell": 7
+          },
+          "armor_value": 48,
+          "required_level": 44,
+          "sell_price": 5710,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_helmet_32"
+        },
+        {
+          "name": "Journeyman's Girdle",
+          "slot": "waist",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 127,
+          "required_level": 44,
+          "sell_price": 3925,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_belt_21"
+        },
+        {
+          "name": "Journeyman's Belt",
+          "slot": "waist",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 79,
+          "required_level": 44,
+          "sell_price": 3925,
+          "identity": "strength",
+          "icon_id": "gear_inv_belt_32"
+        }
+      ],
+      "gear_reward_gear_level": 46,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "clr_eleven_baskets",
+      "title": "Eleven Baskets",
+      "giver_npc_id": "clr_tailor",
+      "zone": "colorless_country",
+      "level_min": 44,
+      "level_max": 45,
+      "description": "I've done eight of them. I knocked, and I said who I was, and I held it out. One lady shut the door, and she opened it again. A man asked me in for soup. I'd been so sure that they'd hate me. I've got three left, and I've been walking up and down outside with them since noon. They're the ones that I sat with. There's Agnete's sister, she's by the tailor's. There's old Per's wife, she's across the square in the long house. And the last one's Orrin's. He never had a basket, he had a lunch tin, and he's got a boy who's down by the south gate. Would you come round with me? You needn't talk. I only want there to be two of us on the step.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "colorless_country",
+          "label": "Go round to the last three houses with Bertil",
+          "spots": [
+            {
+              "x": 94,
+              "y": 166,
+              "text": "Agnete's sister looks in the basket for a long time. There's a ball of wool, and it's grey, and there's a label on it in Agnete's writing. 'It's *green*,' she reads out. 'Don't you dare tell her.'",
+              "r": 3
+            },
+            {
+              "x": 130,
+              "y": 168,
+              "text": "She doesn't say anything. She takes the basket, and she takes Bertil's face in both hands, and she looks at him as if she was reading him. Then she goes back in, and you can hear her put the kettle on.",
+              "r": 3
+            },
+            {
+              "x": 116,
+              "y": 182,
+              "text": "He's about twelve feet from the door when he sees the tin. He's a big man, and he's got his father's shoulders. 'He's still in there,' he says. 'I know he is. I can feel it in my shoes, some nights.'",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "I've ironed my shirt. Do I look all right?",
+      "turn_in_text": "That's the last one. There's nothing under my bed. I looked, just to see.\n\nPer's wife wants me to come on Sunday. She's got his loom in the shed, and it's a good one, and it's only been standing there. I said that I didn't weave any more. She said, 'I didn't ask you if you did, I asked you if you'd have a look at it.'",
+      "next_quest_id": null,
+      "requires_quests": [
+        "clr_thread_through_the_needle"
+      ],
+      "reward_exp": 2720,
+      "reward_gold": 10850,
+      "unique_item_defs": [
+        {
+          "name": "Basket-Carrier's Waistguard",
+          "slot": "waist",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "defense_rating": 8,
+            "dodge_rating": 5
+          },
+          "armor_value": 191,
+          "required_level": 44,
+          "sell_price": 3925,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_belt_16"
+        },
+        {
+          "name": "Basket-Carrier's Staff",
+          "slot": "main_hand",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "spell_power": 38,
+            "crit_chance_spell": 15
+          },
+          "armor_value": 0,
+          "required_level": 44,
+          "sell_price": 8921,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_staff_25",
+          "weapon_damage_min": 34,
+          "weapon_damage_max": 46,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Basket-Carrier's Slippers",
+          "slot": "feet",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "holy_spell_power": 21
+          },
+          "armor_value": 39,
+          "required_level": 44,
+          "sell_price": 4639,
+          "identity": "holy",
+          "icon_id": "gear_inv_boots_plate_07"
+        }
+      ],
+      "gear_reward_gear_level": 46,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "clr_forty_verses",
+      "title": "Forty Verses",
+      "giver_npc_id": "clr_tailor",
+      "zone": "colorless_country",
+      "level_min": 44,
+      "level_max": 46,
+      "description": "Where did you get that? No, give it here, it's soaking, you'll tear it. It's the song. It was one verse each. You'd sing yours, and then you'd throw the shuttle, and the next one would come in, and it went all the way down the room and back. If somebody was off sick then we'd leave a gap for them. Here's Orrin, he was the bass, down in the blue room. You could feel it through your shoes. This one's Isaure's, it was always the last. This is me. I've got a terrible voice. I'm going to sit by the pool tonight, and I'm going to sing the whole of it. There's a good deal of that runoff about down there, and it gets on everything. Would you keep it off me? I'd like to get to the end.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Runoff, Unmixed",
+          "count": 8,
+          "zone": "colorless_country"
+        }
+      ],
+      "accept_text": "I shan't leave any gaps. I'll do them all.",
+      "turn_in_text": "I got to thirty-nine. I was as hoarse as a crow.\n\nThen I stopped, because the last one isn't mine. I sat there in the dark, and I left the gap. And it came up from inside the Vat House, ever so small, over the noise of the loom. She sang it. She'd been *counting*.",
+      "next_quest_id": null,
+      "reward_exp": 2780,
+      "reward_gold": 11100,
+      "unique_item_defs": [
+        {
+          "name": "Second Tenor's Breeches",
+          "slot": "legs",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8
+          },
+          "secondary_stats": {
+            "attack_power": 21,
+            "crit_chance_physical": 8
+          },
+          "armor_value": 117,
+          "required_level": 44,
+          "sell_price": 7467,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_pants_14"
+        },
+        {
+          "name": "Second Tenor's Pendant",
+          "slot": "neck",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "hit_rating": 5
+          },
+          "armor_value": 0,
+          "required_level": 44,
+          "sell_price": 4480,
+          "identity": "physical",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        },
+        {
+          "name": "Second Tenor's Legguards",
+          "slot": "legs",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 25
+          },
+          "armor_value": 188,
+          "required_level": 44,
+          "sell_price": 7467,
+          "identity": "hunter",
+          "icon_id": "gear_inv_pants_12"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "clr_holding_on",
+      "title": "Three Years in the Ground",
+      "giver_npc_id": "clr_madder",
+      "zone": "colorless_country",
+      "level_min": 44,
+      "level_max": 45,
+      "description": "Madder's a patient sort of plant. It's nothing to look at on top, and all of the red's down in the root, and you've got to leave it for three years. This lot was planted by my husband. He'd be cross with me. They ought to have been dug last autumn. I put the fork in, and it pulled *back*. I know how that sounds. They don't want to come up. They've felt it all going past them down the hill, and they've taken hold of what they've got. Some of them have got so full of it that they've pulled themselves up and gone for a walk. They're red to the elbow, and they'll drag you under if they catch hold of your foot. I can't have them loose in the rows. They'll set off the others.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Madder Root, Dug Up",
+          "count": 8,
+          "zone": "colorless_country"
+        }
+      ],
+      "accept_text": "Snap one, when you've done, and have a look inside. I still like to.",
+      "turn_in_text": "It's quieter up here now, and they've all settled down.\n\nI got down on my knees last night, and I talked to the first row. I told them that nobody was going to take it off them. I said that they could have another year if they wanted it. I could've sworn that they let go a bit. My husband used to do that with the hens.",
+      "next_quest_id": "clr_share_nothing",
+      "reward_exp": 2720,
+      "reward_gold": 10850,
+      "unique_item_defs": [
+        {
+          "name": "Root-Digger's Mantle",
+          "slot": "shoulder",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 25
+          },
+          "armor_value": 48,
+          "required_level": 44,
+          "sell_price": 5710,
+          "identity": "void",
+          "icon_id": "gear_inv_shoulder_05"
+        },
+        {
+          "name": "Root-Digger's Legplates",
+          "slot": "legs",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 28
+          },
+          "armor_value": 277,
+          "required_level": 44,
+          "sell_price": 7137,
+          "identity": "healer",
+          "icon_id": "gear_inv_pants_05"
+        },
+        {
+          "name": "Root-Digger's Wristguards",
+          "slot": "wrist",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 20,
+            "haste": 5
+          },
+          "armor_value": 127,
+          "required_level": 44,
+          "sell_price": 3569,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_bracer_14"
+        }
+      ],
+      "gear_reward_gear_level": 46,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "clr_share_nothing",
+      "title": "A Year Too Early",
+      "giver_npc_id": "clr_shop",
+      "zone": "colorless_country",
+      "level_min": 44,
+      "level_max": 45,
+      "description": "I buy things. I won't pretend that I don't. A man comes to my counter with something red, and I give him a fair price, and I don't ask. Well, I've started asking. There's a crowd of pickers up in the Madder Ring with sacks. They go in at night, and they pull up the roots by the armful, they're only two years old, they've hardly got any color in them. They boil it down, and they sell it by the spoonful to people who've sold their beds. One of them tried to sell it to *me*. I was a pickpocket for eleven years, I've done things that I'm not proud of, and I've never stolen anybody's red. Get back what you can, and I'll see that it gets to Tamsin. I'd like it if you were unpleasant about it.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "clrq_madder",
+          "count": 7
+        },
+        {
+          "type": "kill",
+          "target": "Picker With Red Hands",
+          "count": 3,
+          "zone": "colorless_country"
+        }
+      ],
+      "accept_text": "They'll offer you half. It's always half.",
+      "turn_in_text": "She's planted them again. They might take, she says.\n\nI had a woman in this morning who'd come to buy a spoonful. She'd got her wedding ring in her hand. I took her over to the wall, and I lifted her up so that she could get close to the flag, and I held her there until my arms gave out. I didn't charge her anything. Don't tell people.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "clr_holding_on"
+      ],
+      "reward_exp": 2720,
+      "reward_gold": 10850,
+      "unique_item_defs": [
+        {
+          "name": "Button-Seller's Bracers",
+          "slot": "wrist",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 10,
+            "agility": 7
+          },
+          "secondary_stats": {
+            "dodge_rating": 5
+          },
+          "armor_value": 79,
+          "required_level": 44,
+          "sell_price": 3569,
+          "identity": "bear",
+          "icon_id": "gear_inv_bracer_13"
+        },
+        {
+          "name": "Button-Seller's Vambraces",
+          "slot": "wrist",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "haste": 6
+          },
+          "armor_value": 191,
+          "required_level": 44,
+          "sell_price": 3569,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_bracer_13"
+        },
+        {
+          "name": "Button-Seller's Sash",
+          "slot": "waist",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 14,
+            "spell_hit_rating": 6
+          },
+          "armor_value": 39,
+          "required_level": 44,
+          "sell_price": 3925,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_belt_29"
+        }
+      ],
+      "gear_reward_gear_level": 46,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "clr_follow_the_bees",
+      "title": "Somebody Who's Hungry for It",
+      "giver_npc_id": "clr_bees",
+      "zone": "colorless_country",
+      "level_min": 44,
+      "level_max": 45,
+      "description": "The bees are the ones who found the yellow ring. We'd all been past it. It was foggy, and nobody'd looked up. I followed them with my hand on the old queen's box, and I walked out of the fog, and I cried. They go up every morning, and they come home every night with their legs yellow. That's what I put in the bread. It's only a pinch, and it doesn't do anything for you, but it makes it a *color*, and the children eat it. This last month some of them haven't come home. They've drunk so much of it that they've forgotten they were ever bees. They're as big as my hand, and they think that the hill's theirs. I'd like my pollen back, and I'd like the old ones to be able to get to the flowers.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "clrq_pollen",
+          "count": 7
+        },
+        {
+          "type": "kill",
+          "target": "Weld Bee",
+          "count": 3,
+          "zone": "colorless_country"
+        }
+      ],
+      "accept_text": "Move slowly, and hum. It doesn't matter what you hum, they aren't musical.",
+      "turn_in_text": "That's enough for forty loaves. Take the first one, it's by the window.\n\nI've told the little ones that it's the sun that does it. It nearly is. I had one of them ask me if he could have the end bit, and he didn't eat it. He's got it on the shelf over his bed.",
+      "next_quest_id": null,
+      "reward_exp": 2720,
+      "reward_gold": 10850,
+      "unique_item_defs": [
+        {
+          "name": "Bee-Keeper's Blade",
+          "slot": "main_hand",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 18,
+            "hit_rating": 6
+          },
+          "armor_value": 0,
+          "required_level": 44,
+          "sell_price": 6780,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_sword_23",
+          "weapon_damage_min": 62,
+          "weapon_damage_max": 85,
+          "attack_speed": 2.5,
+          "block_value": 0
+        },
+        {
+          "name": "Bee-Keeper's Jerkin",
+          "slot": "chest",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 25,
+            "hit_rating": 6
+          },
+          "armor_value": 115,
+          "required_level": 44,
+          "sell_price": 7137,
+          "identity": "physical",
+          "icon_id": "gear_inv_chest_leather_01"
+        },
+        {
+          "name": "Bee-Keeper's Leggings",
+          "slot": "legs",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 21,
+            "crit_chance_spell": 9
+          },
+          "armor_value": 57,
+          "required_level": 44,
+          "sell_price": 7137,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_pants_02"
+        }
+      ],
+      "gear_reward_gear_level": 46,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "clr_what_the_straw_wants",
+      "title": "It Wants to Be a Field",
+      "giver_npc_id": "clr_weld",
+      "zone": "colorless_country",
+      "level_min": 44,
+      "level_max": 45,
+      "description": "I stood those up. I did them when I first came, for the company. There were six of them, and I put my old coats on them, and I used to say good morning. I'd got names for them all. It's got into the straw. It *is* straw, so I suppose that it would. They've been going about the hill at night, picking up every bit of yellow that they can find, and stuffing it down their fronts. I followed them. I think that they're trying to be a field again. I'd let them get on with it, only they've been pulling it up by the roots, and there's a sickle, and one of them took a swing at a child. There are a great many more than six.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Straw Man, Still Yellow",
+          "count": 8,
+          "zone": "colorless_country"
+        }
+      ],
+      "accept_text": "If one of them's wearing a brown coat with a patch on the arm, that's Mustafa. He was always the nicest.",
+      "turn_in_text": "I found Mustafa's coat. I've spread out what was in him, over on the bare patch at the top.\n\nIt's come up. I went to look before breakfast. It isn't much, it's about as big as a tablecloth, but it's wheat, and it's standing up. So he did it. The rest of them were going about it the wrong way.",
+      "next_quest_id": "clr_extremely_cheerful",
+      "reward_exp": 2720,
+      "reward_gold": 10850,
+      "unique_item_defs": [
+        {
+          "name": "Hill-Watcher's Hauberk",
+          "slot": "chest",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 184,
+          "required_level": 44,
+          "sell_price": 7137,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_chest_chain_05"
+        },
+        {
+          "name": "Hill-Watcher's Breastplate",
+          "slot": "chest",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 18,
+            "strength": 12
+          },
+          "secondary_stats": {
+            "parry_rating": 8
+          },
+          "armor_value": 277,
+          "required_level": 44,
+          "sell_price": 7137,
+          "identity": "warden",
+          "icon_id": "gear_inv_chest_plate01"
+        },
+        {
+          "name": "Hill-Watcher's Band",
+          "slot": "ring",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 11,
+            "hit_rating": 5
+          },
+          "armor_value": 0,
+          "required_level": 44,
+          "sell_price": 4282,
+          "identity": "assassin",
+          "icon_id": "gear_inv_jewelry_ring_21"
+        }
+      ],
+      "gear_reward_gear_level": 46,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "clr_extremely_cheerful",
+      "title": "Extremely Cheerful",
+      "giver_npc_id": "clr_weld",
+      "zone": "colorless_country",
+      "level_min": 44,
+      "level_max": 45,
+      "description": "I'm perfectly all right. It's a lovely color! It's the color of the sun, and of egg yolks, and of lemons, and of butter, and I've been through all of them, I've got a list. I've been through it a good many times. Somebody's got to be up here. If the ring goes, then there ought to be somebody who saw it. I drew the short straw. I say that I drew it. I put my hand up. I'd only just come, and I didn't know anybody, and I thought that it would be a nice way to be useful. You haven't got to do anything. It's just that people come up here and they look at the hill. You're looking at me. Would you mind sitting down?",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "green",
+            "go_home",
+            "who_else"
+          ]
+        }
+      ],
+      "accept_text": "I made tea. It's yellow, I'm afraid.",
+      "turn_in_text": "Well, that's the longest that I've talked to anybody since the winter.\n\nI'm going to go down on Friday. I'm going to have a bath, and I'm going to stay for my dinner. Oda's coming up to sit with the hill, and she's bringing the bees. I've asked Benoit if there's a room without any windows.\n\nI'm not packing. I've been packed for two years.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "clr_what_the_straw_wants"
+      ],
+      "reward_exp": 2720,
+      "reward_gold": 10850,
+      "unique_item_defs": [
+        {
+          "name": "Cheerful Cuffs",
+          "slot": "wrist",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 39,
+          "required_level": 44,
+          "sell_price": 3569,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_19"
+        },
+        {
+          "name": "Cheerful Gauntlets",
+          "slot": "hands",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 14,
+            "hit_rating": 5
+          },
+          "armor_value": 127,
+          "required_level": 44,
+          "sell_price": 4639,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_gauntlets_30"
+        },
+        {
+          "name": "Cheerful Grips",
+          "slot": "hands",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 14,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 79,
+          "required_level": 44,
+          "sell_price": 4639,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_gauntlets_04"
+        }
+      ],
+      "gear_reward_gear_level": 46,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "clr_the_last_ones_left",
+      "title": "The Last Ones Left",
+      "giver_npc_id": "clr_woad",
+      "zone": "colorless_country",
+      "level_min": 45,
+      "level_max": 46,
+      "description": "There've been MacAras picking woad in the Blue Hollow for four generations, mother and daughter, and we'd never had a stick of trouble. Those lads down in the reeds were the ones who used to carry my baskets. They got hold of an idea. It was Domnhall's, he's always been the one for ideas. He said that it was all going, and that whoever had the most of it on him at the end would be the last man left with any. So they've painted themselves with it, every inch, and they've been drinking it. They've stopped knowing who I am. They go for anybody who comes near the ring. The herons have done the same, and I can't even be cross with a heron. Knock them down, and knock some sense into them, and don't let them get up again until they're sorry.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Woad-Painted Raider",
+          "count": 7,
+          "zone": "colorless_country"
+        },
+        {
+          "type": "kill",
+          "target": "Heron, Bluer Than It Was",
+          "count": 4,
+          "zone": "colorless_country"
+        }
+      ],
+      "accept_text": "Domnhall's got a scar on his chin. I gave him that. He was six, it was with a spoon.",
+      "turn_in_text": "I had three of them up at the house, last night, in blankets, with their teeth chattering. They'd been scrubbing at it. It doesn't come off, you know, not for a month, they've all got blue ears.\n\nI gave them their soup. I said, 'And what was the last man left going to *do*, tell me, with nobody to look at him?' They'd none of them thought of that.",
+      "next_quest_id": "clr_the_downhill_side",
+      "reward_exp": 2780,
+      "reward_gold": 11100,
+      "unique_item_defs": [
+        {
+          "name": "Woad-Wife's Handguards",
+          "slot": "hands",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 195,
+          "required_level": 45,
+          "sell_price": 4853,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_gauntlets_06"
+        },
+        {
+          "name": "Woad-Wife's Knife",
+          "slot": "main_hand",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 21,
+            "hit_rating": 5
+          },
+          "armor_value": 0,
+          "required_level": 45,
+          "sell_price": 7093,
+          "identity": "physical",
+          "icon_id": "gear_inv_weapon_shortblade_09",
+          "weapon_damage_min": 64,
+          "weapon_damage_max": 86,
+          "attack_speed": 1.6,
+          "block_value": 0
+        },
+        {
+          "name": "Woad-Wife's Robe",
+          "slot": "chest",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 6
+          },
+          "secondary_stats": {
+            "healing_power": 29
+          },
+          "armor_value": 58,
+          "required_level": 45,
+          "sell_price": 7467,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_shirt_purple_01"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "clr_the_downhill_side",
+      "title": "The Downhill Side",
+      "giver_npc_id": "clr_woad",
+      "zone": "colorless_country",
+      "level_min": 45,
+      "level_max": 46,
+      "description": "I walked right round the ring this morning, with my hand on the stones. There are twelve of them. There are meant to be twelve of them, my grandmother used to make us count. There are eleven, and a hole. It's on the downhill side. It isn't fallen over, there's nothing there, there's only a dent in the grass where it's been *taken*. It'll have been in the first year, with rollers, at night. And I asked the lads who'd want a thing like that, and Domnhall looked at his feet. He said that there was a lady came, and she'd paid them in silver. She'd been crying. She only wanted a bit of blue. I've got a cartload of rocks, and I've got clay, and I've got a strong back. Will you stand in front of me while I fill it in?",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "clr_hold_the_gap",
+          "count": 1,
+          "label": "Hold the gap in the Woad Ring while Ishbel fills it"
+        }
+      ],
+      "accept_text": "I'll be singing. It's to keep the time, so you needn't clap.",
+      "turn_in_text": "That's four years I've been blaming the weather.\n\nI'm not angry with her. I thought that I would be. I stood there last night with my hand on the new bit, and it's all lumps, my grandmother'd be ashamed of it. I thought, if my girl had wanted something, and it was only a wee bit of blue, and there was such a lot of it...\n\nWell, I'd have paid them in silver as well.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "clr_the_last_ones_left"
+      ],
+      "reward_exp": 2780,
+      "reward_gold": 11100,
+      "unique_item_defs": [
+        {
+          "name": "Gap-Stopper's Cap",
+          "slot": "head",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 24
+          },
+          "armor_value": 99,
+          "required_level": 45,
+          "sell_price": 5973,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_62"
+        },
+        {
+          "name": "Gap-Stopper's Cloak",
+          "slot": "back",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "hit_rating": 5
+          },
+          "armor_value": 36,
+          "required_level": 45,
+          "sell_price": 4107,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_19"
+        },
+        {
+          "name": "Gap-Stopper's Coif",
+          "slot": "head",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 16
+          },
+          "secondary_stats": {
+            "healing_power": 13,
+            "haste": 6
+          },
+          "armor_value": 159,
+          "required_level": 45,
+          "sell_price": 5973,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_44"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "clr_only_pale",
+      "title": "They're Only Pale",
+      "giver_npc_id": "clr_wood",
+      "zone": "colorless_country",
+      "level_min": 43,
+      "level_max": 45,
+      "description": "Put your hand on that one. Go on, take your glove off. You can feel it, can't you? It's slow, but it's going up. That tree's as alive as you are. People have started to come in here with saws. They say, 'It's all dead, Eskil, it'll only fall on somebody.' I've had to stand in front of an oak. I'll tell you what doesn't help. It's gone so quiet that it frightens them. The birds have left, apart from the owls, and you can't hear an owl. It'll take the hat off your head in broad daylight now, it can't tell when it's night. And the wolves have come in under the trees. If I could get a few people to walk through here and not be bitten, then they'd see. It wants visitors.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Owl Gone White",
+          "count": 6,
+          "zone": "colorless_country"
+        },
+        {
+          "type": "kill",
+          "target": "Washed-Out Wolf",
+          "count": 5,
+          "zone": "colorless_country"
+        }
+      ],
+      "accept_text": "I'll be the one who's talking to a birch. Don't mind me.",
+      "turn_in_text": "I brought eleven of them through this morning. I made them all take one glove off.\n\nThere was a lad with a saw. He stood there with his palm on the big oak for the longest time. He said, 'It's humming.' I said, 'That's right.' He's asked me what they were all called, and I've told him that it'll take a while.",
+      "next_quest_id": "clr_banners",
+      "reward_exp": 2720,
+      "reward_gold": 10850,
+      "unique_item_defs": [
+        {
+          "name": "Forester's Gloves",
+          "slot": "hands",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 18,
+            "haste": 6
+          },
+          "armor_value": 39,
+          "required_level": 43,
+          "sell_price": 4639,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_gauntlets_01"
+        },
+        {
+          "name": "Forester's Helm",
+          "slot": "head",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 234,
+          "required_level": 43,
+          "sell_price": 5710,
+          "identity": "crusader",
+          "icon_id": "gear_inv_helmet_49"
+        },
+        {
+          "name": "Forester's Greaves",
+          "slot": "feet",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "nature_spell_power": 16,
+            "haste": 6
+          },
+          "armor_value": 127,
+          "required_level": 43,
+          "sell_price": 4639,
+          "identity": "storm",
+          "icon_id": "gear_inv_boots_plate_03"
+        }
+      ],
+      "gear_reward_gear_level": 46,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "clr_banners",
+      "title": "The Hart With the Banners On",
+      "giver_npc_id": "clr_wood",
+      "zone": "colorless_country",
+      "level_min": 44,
+      "level_max": 45,
+      "description": "There was a day that they kept, in the old times, when the dyers would tie a ribbon on for every color they'd made that year. They'd catch the biggest stag in the wood, they'd tie them on to his antlers, and they'd let him go again. It was for luck. You'd see him for weeks afterwards, going through the trees like a parade. He's still got them on. I think that he's the last one that they did. It's four years, and they've held. He's the only thing in this whole wood with any color to him, and everybody who sees him wants a piece of it. They've been after him with nets, with crossbows. He's run half mad. He'll kill the next person he sees, or he'll break his heart. I've known him since he was a calf, and I can't get within a hundred yards. I don't like to ask you.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Hart With the Banners On",
+          "count": 1,
+          "zone": "colorless_country"
+        }
+      ],
+      "accept_text": "If you can get him to stop running, then that's all that I want.",
+      "turn_in_text": "He lay down? With his head in your lap?\n\nI've been to see him. I took the ribbons off, one at a time, and he let me. I've kept them for the wall. There's a mark on his neck where the knot was.\n\nHe got up when I'd done. He's as grey as the rest of them, you can't tell him from the trees. He walked off, and nobody so much as turned their head. He looked ever so pleased.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "clr_only_pale"
+      ],
+      "reward_exp": 3536,
+      "reward_gold": 14105,
+      "unique_item_defs": [
+        {
+          "name": "Hart-Watcher's Boots",
+          "slot": "feet",
+          "item_level": 47,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 106,
+          "required_level": 44,
+          "sell_price": 7280,
+          "identity": "feral",
+          "icon_id": "gear_inv_boots_wolf"
+        },
+        {
+          "name": "Hart-Watcher's Sabatons",
+          "slot": "feet",
+          "item_level": 47,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 256,
+          "required_level": 44,
+          "sell_price": 7280,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_plate_09"
+        },
+        {
+          "name": "Hart-Watcher's Hood",
+          "slot": "head",
+          "item_level": 47,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "holy_spell_power": 34
+          },
+          "armor_value": 65,
+          "required_level": 44,
+          "sell_price": 8960,
+          "identity": "holy",
+          "icon_id": "gear_inv_helmet_36"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "clr_white_on_white",
+      "title": "White on White",
+      "giver_npc_id": "clr_downs",
+      "zone": "colorless_country",
+      "level_min": 44,
+      "level_max": 45,
+      "description": "I've got two hundred sheep, and they're white, and it's white grass, and there's a white sky. I've never lost one yet. You don't look for the sheep. You look for the bit of the hill that's chewing. Now I'll tell you what I can't have. I can't have the hares boxing them. They used to keep to the top. They've got proud, since everything else went grey, and they come down here in a gang, and they stand up on their back legs and hit my lambs. There's something wrong with the flints, too. They've been lying in that chalk since before there was anybody, and they've started to sit up. If you hear a sort of a click behind you, that's one of them opening its eyes.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Boxing Hare",
+          "count": 6,
+          "zone": "colorless_country"
+        },
+        {
+          "type": "kill",
+          "target": "Flint-Back",
+          "count": 5,
+          "zone": "colorless_country"
+        }
+      ],
+      "accept_text": "Look for the bit that isn't chewing.",
+      "turn_in_text": "That'll do, Fly, come by! There's a good dog.\n\nThat's a black dog, by the way. She's *black*, she always was, and it's not gone. People walk all the way up here from the town to look at my dog. She thinks that it's because she's clever.",
+      "next_quest_id": "clr_old_jack",
+      "reward_exp": 2720,
+      "reward_gold": 10850,
+      "unique_item_defs": [
+        {
+          "name": "Shepherd's Mace",
+          "slot": "main_hand",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 21
+          },
+          "armor_value": 0,
+          "required_level": 44,
+          "sell_price": 6780,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_mace_11",
+          "weapon_damage_min": 62,
+          "weapon_damage_max": 85,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Shepherd's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 97,
+          "required_level": 44,
+          "sell_price": 5710,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_shoulder_13"
+        },
+        {
+          "name": "Shepherd's Slippers",
+          "slot": "feet",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 20
+          },
+          "armor_value": 39,
+          "required_level": 44,
+          "sell_price": 4639,
+          "identity": "void",
+          "icon_id": "gear_inv_boots_wolf"
+        }
+      ],
+      "gear_reward_gear_level": 46,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "clr_old_jack",
+      "title": "He Hadn't Moved",
+      "giver_npc_id": "clr_downs",
+      "zone": "colorless_country",
+      "level_min": 45,
+      "level_max": 45,
+      "description": "There's a story that we tell up here. When the grey came, it came up out of the bowl like the tide, and everybody ran. It got as far as the edge of the chalk. Old Jack was sitting there. He's a hare, he's as big as a calf, and he's got a torn ear. It came up as far as his front feet, and he looked at it, and it stopped. My father says that it's because we were white already, and there was nothing to take. I know which one I'd sooner believe. The dyers would leave a cabbage out for him every year, and nobody has since. He's got it into his head that the whole hill's against him. He's had the front door off my lambing shed. He's down in the warren, and he's got all the other hares stamping. I've got a cabbage, but I'm not going in there with it until somebody's had a word.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Old Jack, Who's Always Been White",
+          "count": 1,
+          "zone": "hare_warren"
+        },
+        {
+          "type": "kill",
+          "target": "Warren Hare",
+          "count": 5,
+          "zone": "hare_warren"
+        }
+      ],
+      "accept_text": "Mind your legs. He's one for the shins.",
+      "turn_in_text": "I took it down to him. I put it on the big stone, and I sat a good way off, and I looked the other way. That's manners, with a hare.\n\nIt took him an hour. I could hear him chewing. When I got up to go he was sitting in the doorway, with the leaf hanging out of his mouth, looking down the hill at all that grey. He looked as if he was only waiting for it to try again.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "clr_white_on_white"
+      ],
+      "reward_exp": 3536,
+      "reward_gold": 14105,
+      "unique_item_defs": [
+        {
+          "name": "Warren-Runner's Spaulders",
+          "slot": "shoulder",
+          "item_level": 47,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 208,
+          "required_level": 45,
+          "sell_price": 8960,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_shoulder_25"
+        },
+        {
+          "name": "Warren-Runner's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 47,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 19,
+            "strength": 7
+          },
+          "secondary_stats": {
+            "defense_rating": 14
+          },
+          "armor_value": 313,
+          "required_level": 45,
+          "sell_price": 8960,
+          "identity": "tank",
+          "icon_id": "gear_inv_shoulder_20"
+        },
+        {
+          "name": "Warren-Runner's Pendant",
+          "slot": "neck",
+          "item_level": 47,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "defense_rating": 9,
+            "dodge_rating": 6
+          },
+          "armor_value": 0,
+          "required_level": 45,
+          "sell_price": 6720,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "clr_how_hot_it_is",
+      "title": "How Hot It Is",
+      "giver_npc_id": "clr_smith",
+      "zone": "colorless_country",
+      "level_min": 45,
+      "level_max": 46,
+      "description": "I told you that it's the fire I miss. I'll tell you why, and it isn't sentiment. A fire talks. It's a dull red, and then it's a cherry, and then it's orange, and there's a straw color, and that's the one you want, and if it's white then you've burned it, lad, start again. My master hit me with a hammer until I could tell them apart. Now it's grey, and it's light grey. I've ruined nineteen blades this year. But there's a hole in the hill, out past the Madder Ring, where they used to dig red earth. It's never faded down there. I want a few lumps of it. I'm going to set them in a row along the hearth, from the yellow to the darkest, and then I'll have something to hold up next to it. The diggers dug through into something, and they've turned to clay themselves. You'll have to talk to whatever's at the bottom.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "clrq_ochre",
+          "count": 6
+        },
+        {
+          "type": "kill_boss",
+          "target": "What They Dug Past",
+          "count": 1,
+          "zone": "ochre_pit"
+        }
+      ],
+      "accept_text": "Bring me a good dark one. I've always been able to find a yellow.",
+      "turn_in_text": "Put them down there. No, that's cherry, it goes next to the orange.\n\nCome and look at this. It's still grey, it looks like nothing. But I hold up the third one, like that, and I squint, and it's the same grey. It's the *same grey*! That's as sweet a straw color as I ever saw in my life.\n\nPass me the tongs.",
+      "next_quest_id": null,
+      "reward_exp": 3614,
+      "reward_gold": 14430,
+      "unique_item_defs": [
+        {
+          "name": "Fire-Reader's Mantle",
+          "slot": "shoulder",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 25,
+            "crit_chance_spell": 10
+          },
+          "armor_value": 66,
+          "required_level": 45,
+          "sell_price": 9365,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_shoulder_31"
+        },
+        {
+          "name": "Fire-Reader's Girdle",
+          "slot": "waist",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 174,
+          "required_level": 45,
+          "sell_price": 6439,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_16"
+        },
+        {
+          "name": "Fire-Reader's Belt",
+          "slot": "waist",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "hit_rating": 7
+          },
+          "armor_value": 109,
+          "required_level": 45,
+          "sell_price": 6439,
+          "identity": "assassin",
+          "icon_id": "gear_inv_belt_03"
+        }
+      ],
+      "gear_reward_gear_level": 48,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "clr_grandmother_dust",
+      "title": "It's Been at the Flag",
+      "giver_npc_id": "clr_shop",
+      "zone": "colorless_country",
+      "level_min": 45,
+      "level_max": 45,
+      "description": "I went to look at the wall last night, with a candle, the way that I do. There's a hole in the flag. It was in the red. It had a neat little edge to it. I know a moth when I see one. My aunt had a fur coat. This one's as big as a barn door, and she's grey, so you can't see her. She comes in off the Downs after dark, and she folds herself up against the side of a house as if she was a shutter. She's had a bite out of the boat as well. That belonged to a little boy. I've been sitting up with a broom. I'm not somebody who sits up with a broom! She'll go home at sunrise, up on the chalk, and I'd like you to be there.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Grandmother Dust",
+          "count": 1,
+          "zone": "colorless_country"
+        }
+      ],
+      "accept_text": "Take a lamp. She can't help it, poor old thing. It's how they get all of them.",
+      "turn_in_text": "I've darned the flag. I used the lining of my own coat, it was the only red thing that I've got, apart from the button.\n\nIt doesn't match. You can see just where I did it. Odalys says that it's the best bit. I told her that she's soft in the head, and then I went back out and I looked at it for a while.",
+      "next_quest_id": null,
+      "reward_exp": 3536,
+      "reward_gold": 14105,
+      "unique_item_defs": [
+        {
+          "name": "Lamp-Holder's Waistguard",
+          "slot": "waist",
+          "item_level": 47,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 25
+          },
+          "armor_value": 256,
+          "required_level": 45,
+          "sell_price": 6160,
+          "identity": "healer",
+          "icon_id": "gear_inv_belt_08"
+        },
+        {
+          "name": "Lamp-Holder's Greataxe",
+          "slot": "main_hand",
+          "item_level": 47,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "axe_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 18
+          },
+          "secondary_stats": {
+            "attack_power": 48,
+            "crit_chance_physical": 18
+          },
+          "armor_value": 0,
+          "required_level": 45,
+          "sell_price": 14000,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_axe_23",
+          "weapon_damage_min": 113,
+          "weapon_damage_max": 153,
+          "attack_speed": 3.8,
+          "block_value": 0
+        },
+        {
+          "name": "Lamp-Holder's Sash",
+          "slot": "waist",
+          "item_level": 47,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 18,
+            "spell_hit_rating": 8
+          },
+          "armor_value": 53,
+          "required_level": 45,
+          "sell_price": 6160,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_belt_18"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "clr_three_in_a_jar",
+      "title": "They Won't Mix",
+      "giver_npc_id": "clr_troll",
+      "zone": "colorless_country",
+      "level_min": 45,
+      "level_max": 46,
+      "description": "You seen dat runoff down by de pool? It get up an' it walk around. It got all de red in it, an' de yellow an' de blue, all goin' round, an' dey don' never touch. You put red an' blue in *my* pot, you get purple before you can say your own name. So I been t'inkin'. It ain't dat dey can't mix. Dey don' *want* to. Dey know which field dey come from! You bring me some, in de jar, an' I sit down wit' it, an' I ask it nice, an' maybe I can get de red to come out by itself. If one jar can go home, mon, den all of it can go home. Dat's what I want to know. Mind your boots.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "clrq_runoff",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Runoff, Unmixed",
+          "count": 4,
+          "zone": "colorless_country"
+        }
+      ],
+      "accept_text": "Don' you shake it. It get upset.",
+      "turn_in_text": "You come look at dis! I put de jar in de window, on de side dat face de Madder Ring. I don' do not'in'. I went to bed.\n\nAn' dis mornin' de red's all on de one side. It's got its nose up against de glass! De yellow gone over dere, an' de blue dere. Dey all lookin' out of a different window.\n\nIt want to go *home*. You go tell Odalys. No, you wait, I'm goin' to tell her.",
+      "next_quest_id": null,
+      "reward_exp": 2780,
+      "reward_gold": 11100,
+      "unique_item_defs": [
+        {
+          "name": "Dye-Pot Stirrer's Breeches",
+          "slot": "legs",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 15,
+            "agility": 10
+          },
+          "secondary_stats": {
+            "dodge_rating": 7
+          },
+          "armor_value": 117,
+          "required_level": 45,
+          "sell_price": 7467,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_12"
+        },
+        {
+          "name": "Dye-Pot Stirrer's Band",
+          "slot": "ring",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "defense_rating": 7,
+            "dodge_rating": 5
+          },
+          "armor_value": 0,
+          "required_level": 45,
+          "sell_price": 4480,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_jewelry_ring_33"
+        },
+        {
+          "name": "Dye-Pot Stirrer's Legguards",
+          "slot": "legs",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "spell_power": 30,
+            "haste": 9
+          },
+          "armor_value": 188,
+          "required_level": 45,
+          "sell_price": 7467,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_pants_09"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "clr_nobody",
+      "title": "Nobody in Particular",
+      "giver_npc_id": "clr_undead",
+      "zone": "colorless_country",
+      "level_min": 45,
+      "level_max": 46,
+      "description": "I'm going to be honest with you, since you've got an honest sort of face. I walked up to the Blank last month. That's where it went first. There isn't any grass there, it's just white, and there's an arch, and there's nothing behind it. I'd thought that I might stay. You can see how it'd appeal. I've been a dead man for a good while now, and people scream. Up there nobody's anybody. I sat down, and it was very peaceful, and I'd got as far as not being sure what my name was. And one of them came and sat down next to me. It hadn't got a face. It put its hand on my arm, it was ever so friendly. I ran the whole way back. I've been thinking about it ever since. They were people. Would you go up there, and see if there's anybody left who knows who they were? And if there isn't, then I'd rather that they didn't have any more company.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "colorless_country",
+          "label": "Go through the arch in the middle of the Blank",
+          "spots": [
+            {
+              "x": 112,
+              "y": 24,
+              "text": "It's white in every direction. There's an arch, and you walk through it, and you're on the other side of it. You go to say your own name out loud, only to hear it, and there's quite a long pause first.",
+              "r": 3
+            }
+          ]
+        },
+        {
+          "type": "kill",
+          "target": "Nobody in Particular",
+          "count": 7,
+          "zone": "colorless_country"
+        }
+      ],
+      "accept_text": "Say your name as you go. I'd write it on your hand.",
+      "turn_in_text": "There wasn't anybody, was there? I thought not.\n\nI've had a card made. It says, 'Alasdair Mould,' and it says, 'Deceased.' I gave one to that lady, the one who took my arm. She read it, and she looked at me, properly. I waited for it. She said, 'Well, Mr. Mould, are you going up the hill again on Sunday?'",
+      "next_quest_id": null,
+      "reward_exp": 2780,
+      "reward_gold": 11100,
+      "unique_item_defs": [
+        {
+          "name": "Unremarkable Leggings",
+          "slot": "legs",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 29
+          },
+          "armor_value": 58,
+          "required_level": 45,
+          "sell_price": 7467,
+          "identity": "healer",
+          "icon_id": "gear_inv_pants_12"
+        },
+        {
+          "name": "Unremarkable Legplates",
+          "slot": "legs",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8
+          },
+          "secondary_stats": {
+            "attack_power": 20,
+            "crit_chance_physical": 8
+          },
+          "armor_value": 283,
+          "required_level": 45,
+          "sell_price": 7467,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_pants_05"
+        },
+        {
+          "name": "Unremarkable Wristguards",
+          "slot": "wrist",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 130,
+          "required_level": 45,
+          "sell_price": 3733,
+          "identity": "crusader",
+          "icon_id": "gear_inv_bracer_06"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "clr_purple",
+      "title": "The Rook Who Stole Purple",
+      "giver_npc_id": "clr_child",
+      "zone": "colorless_country",
+      "level_min": 46,
+      "level_max": 46,
+      "description": "It's for my little boy. He's four, and he's asleep, so keep your voice down. He was born the winter after, and he knows grey, and he knows light grey, and he knows the one on Zal'amari's jar. She told him that there's one called *purple*. She said that it's what you get if red and blue have a baby. He said, 'Can I see it?' and I had to say that there wasn't any. There was a bit. It was on a lady's hat, and a bird took it. It's a great big rook. It's got it all over itself, and it walks up and down on the roof of the Vat House, and it won't let anybody look for longer than a minute. I've told a lot of lies to that boy to keep him cheerful. I'd like to be able to tell him one thing and then *show* him.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Rook Who Stole Purple",
+          "count": 1,
+          "zone": "colorless_country"
+        }
+      ],
+      "accept_text": "It doesn't have to be a big piece.",
+      "turn_in_text": "I held it up in front of the window, and he didn't say anything at all. He always says something.\n\nThen he said, 'It's when it's nearly bedtime, and it's not dark yet, and you can still hear everybody talking downstairs.'\n\nI've been trying to think of a better way to put it ever since. I used to teach art.",
+      "next_quest_id": null,
+      "reward_exp": 3614,
+      "reward_gold": 14430,
+      "unique_item_defs": [
+        {
+          "name": "Purple-Finder's Bracers",
+          "slot": "wrist",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 22,
+            "crit_chance_spell": 6
+          },
+          "armor_value": 109,
+          "required_level": 46,
+          "sell_price": 5853,
+          "identity": "mender",
+          "icon_id": "gear_inv_bracer_05"
+        },
+        {
+          "name": "Purple-Finder's Vambraces",
+          "slot": "wrist",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "block_value": 10,
+            "defense_rating": 6
+          },
+          "armor_value": 261,
+          "required_level": 46,
+          "sell_price": 5853,
+          "identity": "bulwark",
+          "icon_id": "gear_inv_bracer_04"
+        },
+        {
+          "name": "Purple-Finder's Cuffs",
+          "slot": "wrist",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "fire_spell_power": 28
+          },
+          "armor_value": 54,
+          "required_level": 46,
+          "sell_price": 5853,
+          "identity": "fire",
+          "icon_id": "gear_inv_bracer_04"
+        }
+      ],
+      "gear_reward_gear_level": 48,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "clr_what_was_it_like",
+      "title": "What It Was Like",
+      "giver_npc_id": "clr_daughter",
+      "zone": "colorless_country",
+      "level_min": 45,
+      "level_max": 46,
+      "description": "You go in and out of the rings, don't you? I've seen you come back. You've always got something on your boots. I don't go. It's better if I don't. I've got used to it, I think that I might even like it, you can see the shapes of things. But I was doing the dishes, and I thought of that bowl, and I can say the word, I can say 'blue.' It's like having somebody's name and not being able to get the face. I don't want to *see* it. I only wondered if you'd tell me. You needn't make it pretty.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "blue",
+            "red",
+            "mother"
+          ]
+        }
+      ],
+      "accept_text": "You can sit down. It's a clean chair.",
+      "turn_in_text": "Thank you. That's what I wanted. I'd got it nearly right.\n\nShe used to sing the last verse, you know. All the other verses are about work, and hers is about going home. She'd come in at the door still humming it.\n\nI can hear that loom from here, when the wind's in the north. I expect that you thought it was a mill.",
+      "next_quest_id": "clr_the_sea_and_back",
+      "reward_exp": 2780,
+      "reward_gold": 11100,
+      "unique_item_defs": [
+        {
+          "name": "Mireille's Spear",
+          "slot": "main_hand",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 19,
+            "stamina": 12
+          },
+          "secondary_stats": {
+            "attack_power": 44
+          },
+          "armor_value": 0,
+          "required_level": 45,
+          "sell_price": 9333,
+          "identity": "agility",
+          "icon_id": "gear_inv_spear_05",
+          "weapon_damage_min": 86,
+          "weapon_damage_max": 117,
+          "attack_speed": 3.1,
+          "block_value": 0
+        },
+        {
+          "name": "Mireille's Jerkin",
+          "slot": "chest",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8
+          },
+          "secondary_stats": {
+            "attack_power": 21,
+            "hit_rating": 8
+          },
+          "armor_value": 117,
+          "required_level": 45,
+          "sell_price": 7467,
+          "identity": "assassin",
+          "icon_id": "gear_inv_chest_leather_02"
+        },
+        {
+          "name": "Mireille's Robe",
+          "slot": "chest",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 22,
+            "crit_chance_spell": 9
+          },
+          "armor_value": 58,
+          "required_level": 45,
+          "sell_price": 7467,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_shirt_green_01"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "clr_the_sea_and_back",
+      "title": "Go and Look at It for Me",
+      "giver_npc_id": "clr_daughter",
+      "zone": "colorless_country",
+      "level_min": 45,
+      "level_max": 46,
+      "description": "I've got something to ask you, and you'll think that it's a long way to go for it. There's a beach on the Feralas side, down past the Twin Colossals. She took me there. I was seven, and I'd had a fever. She'd carried me the last part on her back, and she put me down on the sand, and she said, 'There. That's what I'm trying to do, every day, in a bucket, and I've never got it yet.' I've been thinking that somebody ought to go and see that it's still that color. I'd go myself, only then I'd know. You'll have to stand in the same place. There's a flat rock.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "forgotten_coast",
+          "label": "Look at the sea from the flat rock on the Forgotten Coast",
+          "spots": [
+            {
+              "x": 56,
+              "y": 78,
+              "text": "It's still doing it. It's green where it's thin, and it's blue where it isn't, and further out there's a color that hasn't got a name. There's a flat rock. Somebody's scratched two lines on it, a tall one and a short one, holding hands.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "Take your time over it. That's what she'd say.",
+      "turn_in_text": "It's still there? All of it, and nobody's had to *hold on* to it?\n\nThere were two lines on the rock. I'd forgotten that I did that. I'd got a shell, and I pressed so hard that it broke.\n\nI want to go and get her. I don't care about the dress. I never cared about the dress, I wanted to go to the *dance*.",
+      "next_quest_id": "clr_the_water_gate",
+      "requires_quests": [
+        "clr_what_was_it_like"
+      ],
+      "reward_exp": 2780,
+      "reward_gold": 11100,
+      "unique_item_defs": [
+        {
+          "name": "Sea-Gazer's Hauberk",
+          "slot": "chest",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 24
+          },
+          "armor_value": 188,
+          "required_level": 45,
+          "sell_price": 7467,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_05"
+        },
+        {
+          "name": "Sea-Gazer's Breastplate",
+          "slot": "chest",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8
+          },
+          "secondary_stats": {
+            "attack_power": 21,
+            "crit_chance_physical": 8
+          },
+          "armor_value": 283,
+          "required_level": 45,
+          "sell_price": 7467,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_chest_plate11"
+        },
+        {
+          "name": "Sea-Gazer's Cloak",
+          "slot": "back",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "defense_rating": 7,
+            "dodge_rating": 5
+          },
+          "armor_value": 36,
+          "required_level": 45,
+          "sell_price": 4107,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_misc_cape_16"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "clr_the_water_gate",
+      "title": "By the Water Gate",
+      "giver_npc_id": "clr_tailor",
+      "zone": "colorless_country",
+      "level_min": 46,
+      "level_max": 47,
+      "description": "She told me. She walked right up to my loom, and she said, 'Bertil, how do I get in?' I haven't heard her raise her voice in four years. I've known that child since she was as high as a shuttle. It's a ring, that house. Nobody can go straight to the loom, it was so that the steam wouldn't get to the cloth. You go in at the drying hall, and you go round, and it's red, and yellow, and then blue. It was always that way. There's a vat in each of them, and they've been left on the boil for four years with nobody to skim them. The mordant's in the yellow one. That's the stuff that makes the color stay, and it'll take the skin off you. And Orrin's in the blue room. He went back for her, at the end, he was the only one of us who did. I don't think that he'll know you. Go round, and put the fires out. Then somebody can get to her.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "What Settled in the Red Vat",
+          "count": 1,
+          "zone": "vat_house"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Mordant",
+          "count": 1,
+          "zone": "vat_house"
+        },
+        {
+          "type": "kill_boss",
+          "target": "Blue-Handed Orrin",
+          "count": 1,
+          "zone": "vat_house"
+        }
+      ],
+      "accept_text": "Don't breathe in, in the yellow room. We used to hold our noses and run.",
+      "turn_in_text": "The fires are out. I can see it from here, there isn't any steam.\n\nHe was the best of us, was Orrin. He taught me to tie a weaver's knot. I'd got nine thumbs, and he sat with me until eight o'clock at night, and he said, 'It only has to hold, son. It doesn't have to be pretty.'\n\nShe'll be on her own now, with that thing. You'd better go quickly.",
+      "next_quest_id": "clr_the_last_row",
+      "requires_quests": [
+        "clr_the_sea_and_back"
+      ],
+      "reward_exp": 3692,
+      "reward_gold": 14755,
+      "unique_item_defs": [
+        {
+          "name": "Vat-Breaker's Gloves",
+          "slot": "hands",
+          "item_level": 49,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "holy_spell_power": 29
+          },
+          "armor_value": 55,
+          "required_level": 46,
+          "sell_price": 7946,
+          "identity": "holy",
+          "icon_id": "gear_inv_gauntlets_04"
+        },
+        {
+          "name": "Vat-Breaker's Gauntlets",
+          "slot": "hands",
+          "item_level": 49,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 27
+          },
+          "armor_value": 178,
+          "required_level": 46,
+          "sell_price": 7946,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_gauntlets_23"
+        },
+        {
+          "name": "Vat-Breaker's Grips",
+          "slot": "hands",
+          "item_level": 49,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 111,
+          "required_level": 46,
+          "sell_price": 7946,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_gauntlets_10"
+        }
+      ],
+      "gear_reward_gear_level": 49,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "clr_the_last_row",
+      "title": "The Last Row",
+      "giver_npc_id": "clr_daughter",
+      "zone": "colorless_country",
+      "level_min": 47,
+      "level_max": 47,
+      "description": "I'm coming as far as the door. I've got my good shoes on. Everybody calls her Isaure, and I call her Mum, and she won't look round for either. You'll have to stop her hands. I've been trying to think what I'd say, and it's all stupid. I was going to say, 'Mum, it's time for your dinner.' She's not a bad person. She started it because she loves me, and then she found out what it was doing, and she thought that if she kept it on the loom then at least it'd be *busy*. She's been holding it shut. She's been holding it shut with both hands for four years, and nobody ever went in to help her. So stop her, and then it'll get up. You'll know what to do about that. Don't let it look at you for too long.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Isaure Vell, Master Dyer",
+          "count": 1,
+          "zone": "vat_house"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Cloth of Every Color",
+          "count": 1,
+          "zone": "vat_house"
+        }
+      ],
+      "accept_text": "Tell her that it's six o'clock.",
+      "turn_in_text": "She's asleep in my bed, and she's got her shoes on, I couldn't get them off her. She put her hand up when I came in, and she felt my face, all over, like she was looking for something. She said, 'You've grown.' She said, 'I hadn't got the hem done.'\n\nI told her that it was lovely. I told her that I'd wear it.\n\nI've got a yard of it here. It isn't doing anything. It's only cloth. It's the ugliest thing that I ever saw in my life, it's got *everything* on it.",
+      "next_quest_id": "clr_what_to_have_first",
+      "requires_quests": [
+        "clr_the_water_gate"
+      ],
+      "reward_exp": 3692,
+      "reward_gold": 14755,
+      "unique_item_defs": [
+        {
+          "name": "Dressmaker's Handguards",
+          "slot": "hands",
+          "item_level": 49,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 21
+          },
+          "armor_value": 267,
+          "required_level": 47,
+          "sell_price": 7946,
+          "identity": "crusader",
+          "icon_id": "gear_inv_gauntlets_07"
+        },
+        {
+          "name": "Dressmaker's Staff",
+          "slot": "main_hand",
+          "item_level": 49,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 23,
+            "stamina": 14
+          },
+          "secondary_stats": {
+            "attack_power": 61
+          },
+          "armor_value": 0,
+          "required_level": 47,
+          "sell_price": 15281,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_18",
+          "weapon_damage_min": 47,
+          "weapon_damage_max": 64,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Dressmaker's Hood",
+          "slot": "head",
+          "item_level": 49,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 34
+          },
+          "armor_value": 68,
+          "required_level": 47,
+          "sell_price": 9780,
+          "identity": "void",
+          "icon_id": "gear_inv_helmet_19"
+        }
+      ],
+      "gear_reward_gear_level": 49,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "clr_what_to_have_first",
+      "title": "What to Have Back First",
+      "giver_npc_id": "clr_mayor",
+      "zone": "colorless_country",
+      "level_min": 46,
+      "level_max": 47,
+      "description": "It's all stopped running. Chidi came running up in with no trousers on. The step's still *red*. He did it last night, and it's still there, and he's sitting on the pavement, and he won't let anybody tread on it. So it's all in that pool, and it's got to come back up. Zal'amari says that it knows the way, and that we've only to let it. And we've had a meeting. I've never heard anything like it. Half of them want green first, for the trees. Eskil banged on the table. Hrolf wants red, and he won't say why. Somebody said *pink*, and there was a fight. I told them that I didn't think it was going to ask us. But there'll be others who've heard, and they'll have brought their sacks, and I don't want it to take one look at us and stop where it is. Will you stand by the water with us?",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "clr_first_back",
+          "count": 1,
+          "label": "Stand by the pool in the Run while the color comes back"
+        }
+      ],
+      "accept_text": "I've told Nadia to bring her boy. He ought to be able to see.",
+      "turn_in_text": "It's got as far as my window box. I sat and watched it from my kitchen. It did the geraniums, and then it had a rest.\n\nIt's going to take years. It's doing it a field at a time, and it does one leaf, and then it goes back and does it again. Bertil says that it's how anybody'd do it who cared about the work.\n\nThey asked me about the wall. Everybody can have their things back, there's no need for it now. I put a notice up, and nobody's come. I went out there this evening, and somebody had put up another nail.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "clr_the_last_row"
+      ],
+      "reward_exp": 2840,
+      "reward_gold": 11350,
+      "unique_item_defs": [
+        {
+          "name": "First Light's Cap",
+          "slot": "head",
+          "item_level": 48,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 101,
+          "required_level": 46,
+          "sell_price": 6243,
+          "identity": "feral",
+          "icon_id": "gear_inv_helmet_04"
+        },
+        {
+          "name": "First Light's Pendant",
+          "slot": "neck",
+          "item_level": 48,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 18
+          },
+          "armor_value": 0,
+          "required_level": 46,
+          "sell_price": 4683,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        },
+        {
+          "name": "First Light's Coif",
+          "slot": "head",
+          "item_level": 48,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "nature_spell_power": 23,
+            "haste": 7
+          },
+          "armor_value": 163,
+          "required_level": 46,
+          "sell_price": 6243,
+          "identity": "storm",
+          "icon_id": "gear_inv_helmet_39"
+        }
+      ],
+      "gear_reward_gear_level": 48,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}

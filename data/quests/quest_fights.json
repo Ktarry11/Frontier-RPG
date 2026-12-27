@@ -9968,6 +9968,74 @@
         "health": 1.0,
         "damage": 1.4
       }
+    },
+    "clr_hold_the_gap": {
+      "zone": "The Colorless Country",
+      "at": [
+        172,
+        124
+      ],
+      "radius": 5,
+      "level": 46,
+      "waves": [
+        [
+          "Woad-Painted Raider",
+          "Woad-Painted Raider"
+        ],
+        [
+          "Heron, Bluer Than It Was",
+          "Woad-Painted Raider",
+          "Woad-Painted Raider"
+        ],
+        [
+          "Woad-Painted Raider",
+          "Runoff, Unmixed",
+          "Woad-Painted Raider",
+          "Runoff, Unmixed"
+        ]
+      ],
+      "where": "the gap in the Woad Ring",
+      "intro": "There's a gap between two of the stones, on the downhill side, and the blue's going out through it like water under a door. Ishbel's got a cartload of rocks and a bucket of clay. \"Give me as long as it takes to sing a psalm,\" she says. \"A long one.\" Somebody's come up out of the reeds, and he's blue to the eyes.",
+      "between": [
+        "\"You're keeping it all for yourself!\" one of them shouts. Ishbel doesn't look up. \"I'm keeping it for *you*, Domnhall, you daft lump,\" she says, and she slaps on another handful.",
+        "It's got thinner. It was as wide as a road, and it's as wide as a rope. Something down the hill has noticed. The stream's stopped running away from you, and it's started to come back up."
+      ],
+      "won": "She puts the last stone in, and she leans on it with her whole back. The blue comes up against it, and it stops, and it starts to go round.\n\n\"It won't hold forever,\" says Ishbel. \"It'll hold until the spring.\"",
+      "objective": "clr_hold_the_gap"
+    },
+    "clr_first_back": {
+      "zone": "The Colorless Country",
+      "at": [
+        124,
+        108
+      ],
+      "radius": 6,
+      "level": 46,
+      "waves": [
+        [
+          "Picker With Red Hands",
+          "Picker With Red Hands"
+        ],
+        [
+          "Runoff, Unmixed",
+          "Picker With Red Hands",
+          "Runoff, Unmixed"
+        ],
+        [
+          "Drowned Dyer",
+          "Runoff, Unmixed",
+          "Drowned Dyer",
+          "Picker With Red Hands"
+        ]
+      ],
+      "where": "the pool at the bottom of the Run",
+      "intro": "The pool's moving. It's started to turn, very slowly, the other way about, and there's a thread of red coming up out of the middle of it. The whole town's walked down to look. Nobody's said anything. Then somebody at the back says, \"There's hundreds of pounds' worth there,\" and there's the sound of a sack being shaken out.",
+      "between": [
+        "The red's got as far as the bank. It goes up through the grass one blade at a time. It's so quiet that you can hear the grass. A mother's got her little boy up on her shoulders so that he can see it come.",
+        "They've come up out of the water, the ones in the aprons. They don't want to hurt anybody. They only want to know if it's time to start work."
+      ],
+      "won": "It goes past you. It goes up the hill, red in front and yellow after it, and the blue comes last, and it's taking its time. A woman in an apron stands and looks at her two hands. They're brown, and they've got freckles on. She laughs, and there's nobody there.\n\nFrom somewhere behind you a small voice says, \"What's *that* one called?\"",
+      "objective": "clr_first_back"
     }
   }
 }

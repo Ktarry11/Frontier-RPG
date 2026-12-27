@@ -1,0 +1,793 @@
+{
+  "_notes": "The Colorless Country's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/colorless_data.py.",
+  "The Hart With the Banners On": [
+    {
+      "name": "Ribbon Off the Left Antler",
+      "slot": "waist",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {
+        "healing_power": 19,
+        "crit_chance_spell": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 53,
+      "stat_template": "spi_healer",
+      "item_id": "clr_ribbon_off_the_left_antler"
+    },
+    {
+      "name": "Tine With a Banner On",
+      "slot": "main_hand",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 16,
+        "agility": 16
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 83,
+      "weapon_damage_max": 113,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "clr_tine_with_a_banner_on"
+    },
+    {
+      "name": "Hart-Hide Leggings",
+      "slot": "legs",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "primary_stats": {
+        "agility": 19,
+        "stamina": 19
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 154,
+      "stat_template": "agi_physical",
+      "item_id": "clr_hart_hide_leggings"
+    },
+    {
+      "name": "Bannered Shoulders",
+      "slot": "shoulder",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "primary_stats": {
+        "intellect": 16,
+        "stamina": 16
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 313,
+      "stat_template": "str_int_hybrid",
+      "item_id": "clr_bannered_shoulders"
+    }
+  ],
+  "Grandmother Dust": [
+    {
+      "name": "Coat With Four Holes in It",
+      "slot": "chest",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "primary_stats": {
+        "intellect": 16,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "spell_power": 17
+      },
+      "armor_type": "cloth",
+      "armor_value": 78,
+      "stat_template": "int_caster",
+      "item_id": "clr_coat_with_four_holes_in_it"
+    },
+    {
+      "name": "Powder-Grey Cloak",
+      "slot": "back",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "primary_stats": {
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "defense_rating": 8,
+        "dodge_rating": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 48,
+      "stat_template": "str_physical",
+      "item_id": "clr_powder_grey_cloak"
+    },
+    {
+      "name": "Lamp She Kept Coming To",
+      "slot": "off_hand",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 45,
+        "mp5": 4
+      },
+      "stat_template": "spi_healer",
+      "item_id": "clr_lamp_she_kept_coming_to"
+    },
+    {
+      "name": "Chewed Cuffs",
+      "slot": "wrist",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "primary_stats": {
+        "intellect": 13,
+        "stamina": 13
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 174,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "clr_chewed_cuffs"
+    }
+  ],
+  "The Rook Who Stole Purple": [
+    {
+      "name": "The Last of the Purple",
+      "slot": "ring",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "spell_power": 21
+      },
+      "stat_template": "int_caster",
+      "item_id": "clr_the_last_of_the_purple"
+    },
+    {
+      "name": "Shear-Beak",
+      "slot": "main_hand",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 13,
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "weapon_damage_min": 87,
+      "weapon_damage_max": 117,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "clr_shear_beak"
+    },
+    {
+      "name": "Rook's Good Bow",
+      "slot": "ranged",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 8,
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "attack_power": 14
+      },
+      "weapon_damage_min": 74,
+      "weapon_damage_max": 100,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "clr_rooks_good_bow"
+    },
+    {
+      "name": "Feathered Cowl",
+      "slot": "head",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "intellect": 10,
+        "spirit": 10
+      },
+      "secondary_stats": {
+        "healing_power": 26
+      },
+      "armor_type": "leather",
+      "armor_value": 136,
+      "stat_template": "spi_healer",
+      "item_id": "clr_feathered_cowl"
+    }
+  ],
+  "What Settled in the Red Vat": [
+    {
+      "name": "Ladle for the Red Vat",
+      "slot": "main_hand",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 13,
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "weapon_damage_min": 87,
+      "weapon_damage_max": 117,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "clr_ladle_for_the_red_vat"
+    },
+    {
+      "name": "Gloves, Red for Good",
+      "slot": "hands",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "intellect": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "spell_power": 12
+      },
+      "armor_type": "cloth",
+      "armor_value": 55,
+      "stat_template": "int_caster",
+      "item_id": "clr_gloves,_red_for_good"
+    },
+    {
+      "name": "Madder-Dyed Jerkin",
+      "slot": "chest",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "strength": 12,
+        "agility": 12
+      },
+      "secondary_stats": {
+        "attack_power": 22,
+        "crit_chance_physical": 7
+      },
+      "armor_type": "leather",
+      "armor_value": 160,
+      "stat_template": "agi_physical",
+      "item_id": "clr_madder_dyed_jerkin"
+    },
+    {
+      "name": "Rim Off the Vat",
+      "slot": "off_hand",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 19
+      },
+      "armor_value": 499,
+      "block_value": 58,
+      "stat_template": "str_physical",
+      "item_id": "clr_rim_off_the_vat",
+      "secondary_stats": {
+        "dodge_rating": 7,
+        "parry_rating": 6
+      }
+    }
+  ],
+  "The Mordant": [
+    {
+      "name": "Etched Breastplate",
+      "slot": "chest",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "defense_rating": 14,
+        "dodge_rating": 10
+      },
+      "armor_type": "plate",
+      "armor_value": 385,
+      "stat_template": "str_physical",
+      "item_id": "clr_etched_breastplate"
+    },
+    {
+      "name": "Alum Charm",
+      "slot": "neck",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {
+        "healing_power": 19
+      },
+      "stat_template": "spi_healer",
+      "item_id": "clr_alum_charm"
+    },
+    {
+      "name": "Wand With a Bitten End",
+      "slot": "ranged",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "spell_power": 18,
+        "crit_chance_spell": 5
+      },
+      "weapon_damage_min": 74,
+      "weapon_damage_max": 100,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "clr_wand_with_a_bitten_end"
+    },
+    {
+      "name": "Boots With No Soles Left",
+      "slot": "feet",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "agility": 13,
+        "stamina": 13
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 178,
+      "stat_template": "agi_physical",
+      "item_id": "clr_boots_with_no_soles_left"
+    }
+  ],
+  "Blue-Handed Orrin": [
+    {
+      "name": "Orrin's Long Pole",
+      "slot": "two_hand",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "weapon_type": "staff",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 71,
+        "mp5": 6
+      },
+      "weapon_damage_min": 47,
+      "weapon_damage_max": 64,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "clr_orrins_long_pole"
+    },
+    {
+      "name": "Blue to the Elbow",
+      "slot": "hands",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "intellect": 13,
+        "stamina": 13
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 178,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "clr_blue_to_the_elbow"
+    },
+    {
+      "name": "Belt He Hung His Keys On",
+      "slot": "waist",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "intellect": 13,
+        "stamina": 13
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 267,
+      "stat_template": "str_int_hybrid",
+      "item_id": "clr_belt_he_hung_his_keys_on"
+    },
+    {
+      "name": "Hood for the Fumes",
+      "slot": "head",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "strength": 16,
+        "agility": 16
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 136,
+      "stat_template": "agi_physical",
+      "item_id": "clr_hood_for_the_fumes"
+    }
+  ],
+  "Isaure Vell, Master Dyer": [
+    {
+      "name": "Master Dyer's Shears",
+      "slot": "main_hand",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 11,
+        "agility": 11
+      },
+      "secondary_stats": {
+        "attack_power": 19,
+        "crit_chance_physical": 6
+      },
+      "weapon_damage_min": 88,
+      "weapon_damage_max": 120,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "clr_master_dyers_shears"
+    },
+    {
+      "name": "Thimble",
+      "slot": "ring",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "primary_stats": {
+        "intellect": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "spell_power": 11
+      },
+      "stat_template": "int_caster",
+      "item_id": "clr_thimble"
+    },
+    {
+      "name": "Sleeves Rolled Up",
+      "slot": "wrist",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {
+        "healing_power": 22
+      },
+      "armor_type": "cloth",
+      "armor_value": 56,
+      "stat_template": "spi_healer",
+      "item_id": "clr_sleeves_rolled_up"
+    },
+    {
+      "name": "Measuring Tape, Knotted",
+      "slot": "neck",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "primary_stats": {
+        "strength": 10,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "defense_rating": 7
+      },
+      "stat_template": "str_physical",
+      "item_id": "clr_measuring_tape,_knotted"
+    }
+  ],
+  "The Cloth of Every Color": [
+    {
+      "name": "Robe From the Last Row",
+      "slot": "chest",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "primary_stats": {
+        "intellect": 12,
+        "spirit": 12
+      },
+      "secondary_stats": {
+        "healing_power": 32
+      },
+      "armor_type": "cloth",
+      "armor_value": 82,
+      "stat_template": "spi_healer",
+      "item_id": "clr_robe_from_the_last_row"
+    },
+    {
+      "name": "One Yard of Every Color",
+      "slot": "back",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "primary_stats": {
+        "agility": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 50,
+      "stat_template": "agi_physical",
+      "item_id": "clr_one_yard_of_every_color"
+    },
+    {
+      "name": "Loom Beam",
+      "slot": "two_hand",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 30,
+        "stamina": 38
+      },
+      "secondary_stats": {
+        "defense_rating": 23
+      },
+      "weapon_damage_min": 119,
+      "weapon_damage_max": 162,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "clr_loom_beam"
+    },
+    {
+      "name": "Selvage-Bound Wand",
+      "slot": "ranged",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "spell_power": 19,
+        "haste": 5
+      },
+      "weapon_damage_min": 75,
+      "weapon_damage_max": 102,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "clr_selvage_bound_wand"
+    }
+  ],
+  "The Moth That Found It": [
+    {
+      "name": "Wing-Scale Mantle",
+      "slot": "shoulder",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "primary_stats": {
+        "intellect": 14,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "spell_power": 15
+      },
+      "armor_type": "cloth",
+      "armor_value": 69,
+      "stat_template": "int_caster",
+      "item_id": "clr_wing_scale_mantle"
+    },
+    {
+      "name": "Moth-Fur Boots",
+      "slot": "feet",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "primary_stats": {
+        "strength": 14,
+        "agility": 14
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 113,
+      "stat_template": "agi_physical",
+      "item_id": "clr_moth_fur_boots"
+    },
+    {
+      "name": "Feeler Hoop",
+      "slot": "neck",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {
+        "healing_power": 19
+      },
+      "stat_template": "spi_healer",
+      "item_id": "clr_feeler_hoop"
+    },
+    {
+      "name": "Pauldrons With the Green Eaten Out",
+      "slot": "shoulder",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "primary_stats": {
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "defense_rating": 12,
+        "dodge_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 333,
+      "stat_template": "str_physical",
+      "item_id": "clr_pauldrons_with_the_green_eaten_out"
+    }
+  ],
+  "Old Jack, Who's Always Been White": [
+    {
+      "name": "Jack's Torn Ear",
+      "slot": "neck",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "primary_stats": {
+        "strength": 12,
+        "agility": 12
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "clr_jacks_torn_ear"
+    },
+    {
+      "name": "Hare-Fur Hood",
+      "slot": "head",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "primary_stats": {
+        "intellect": 9,
+        "spirit": 9
+      },
+      "secondary_stats": {
+        "healing_power": 27,
+        "haste": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 66,
+      "stat_template": "spi_healer",
+      "item_id": "clr_hare_fur_hood"
+    },
+    {
+      "name": "Back-Foot Greaves",
+      "slot": "feet",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "primary_stats": {
+        "strength": 11,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "defense_rating": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 261,
+      "stat_template": "str_physical",
+      "item_id": "clr_back_foot_greaves"
+    },
+    {
+      "name": "Warren-Dug Gloves",
+      "slot": "hands",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "primary_stats": {
+        "intellect": 13,
+        "stamina": 13
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 174,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "clr_warren_dug_gloves"
+    }
+  ],
+  "What They Dug Past": [
+    {
+      "name": "Pick That Went Through",
+      "slot": "main_hand",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 13,
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "weapon_damage_min": 87,
+      "weapon_damage_max": 117,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "clr_pick_that_went_through"
+    },
+    {
+      "name": "Clay-Baked Shield",
+      "slot": "off_hand",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 22
+      },
+      "armor_value": 499,
+      "block_value": 58,
+      "stat_template": "str_physical",
+      "item_id": "clr_clay_baked_shield"
+    },
+    {
+      "name": "Ochre-Handed Wraps",
+      "slot": "wrist",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "agility": 13,
+        "stamina": 13
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 111,
+      "stat_template": "agi_physical",
+      "item_id": "clr_ochre_handed_wraps"
+    },
+    {
+      "name": "Oldest Red There Is",
+      "slot": "ring",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "spell_power": 18,
+        "crit_chance_spell": 5
+      },
+      "stat_template": "int_caster",
+      "item_id": "clr_oldest_red_there_is"
+    }
+  ]
+}

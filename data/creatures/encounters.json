@@ -21243,6 +21243,110 @@
           }
         }
       }
+    },
+    "The Colorless Country": {
+      "name": "The Colorless Country",
+      "open_zone": {
+        "name": "The Colorless Country",
+        "creatures": {
+          "Paled Stag": 4,
+          "Washed-Out Wolf": 4,
+          "Owl Gone White": 2
+        }
+      },
+      "subzones": {
+        "Motley": {
+          "name": "Motley",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Pale Wood": {
+          "name": "The Pale Wood",
+          "creatures": {
+            "Washed-Out Wolf": 5,
+            "Owl Gone White": 4,
+            "Paled Stag": 2,
+            "The Hart With the Banners On": 0
+          }
+        },
+        "The Madder Ring": {
+          "name": "The Madder Ring",
+          "creatures": {
+            "Madder Root, Dug Up": 5,
+            "Picker With Red Hands": 4
+          }
+        },
+        "The Weld Ring": {
+          "name": "The Weld Ring",
+          "creatures": {
+            "Weld Bee": 5,
+            "Straw Man, Still Yellow": 4
+          }
+        },
+        "The Woad Ring": {
+          "name": "The Woad Ring",
+          "creatures": {
+            "Woad-Painted Raider": 5,
+            "Heron, Bluer Than It Was": 4
+          }
+        },
+        "The Chalk Downs": {
+          "name": "The Chalk Downs",
+          "creatures": {
+            "Boxing Hare": 5,
+            "Flint-Back": 4,
+            "Grandmother Dust": 0
+          }
+        },
+        "The Blank": {
+          "name": "The Blank",
+          "creatures": {
+            "Nobody in Particular": 6,
+            "Owl Gone White": 1
+          }
+        },
+        "The Run": {
+          "name": "The Run",
+          "creatures": {
+            "Runoff, Unmixed": 5,
+            "Drowned Dyer": 5,
+            "The Rook Who Stole Purple": 0
+          }
+        }
+      },
+      "caves": {
+        "The Vat House": {
+          "name": "The Vat House",
+          "creatures": {
+            "Bleached Guard": 4,
+            "Lint": 4,
+            "Loom Spider": 4,
+            "Vat Hand, Bleached Through": 4,
+            "Blue-Handed Orrin": 0,
+            "Isaure Vell, Master Dyer": 0,
+            "The Cloth of Every Color": 0,
+            "The Mordant": 0,
+            "The Moth That Found It": 0,
+            "What Settled in the Red Vat": 0
+          }
+        },
+        "The Hare Warren": {
+          "name": "The Hare Warren",
+          "creatures": {
+            "Chalk Sentry": 4,
+            "Warren Hare": 4,
+            "Old Jack, Who's Always Been White": 0
+          }
+        },
+        "The Ochre Pit": {
+          "name": "The Ochre Pit",
+          "creatures": {
+            "Digger, All Clay": 4,
+            "Picker Down the Pit": 4,
+            "What They Dug Past": 0
+          }
+        }
+      }
     }
   }
 }

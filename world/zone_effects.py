@@ -641,6 +641,11 @@ ROUND_ROAD = {
     "weather": [{"layer": "atm_golden_motes", "strength": 0.2, "floor": 0.1, "tile": 16, "speed": (-2, -1)}],
     "glows": {"strength": 1.0},
 }
+#: the Colorless Country: thin flat light, and a bit of white fluff going by (26 Dec 2026)
+COLORLESS = {
+    "weather": [{"layer": "atm_golden_motes", "strength": 0.1, "floor": 0.05, "tile": 18, "speed": (2, 1)}],
+    "glows": {"strength": 0.9},
+}
 #: the Slack Tide: too bright, and nothing moving (25 Dec 2026)
 SLACK_TIDE = {
     "glows": {"strength": 0.9},

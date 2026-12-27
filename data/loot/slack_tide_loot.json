@@ -557,10 +557,13 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "strength": 16,
-        "agility": 16
+        "strength": 10,
+        "agility": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 19,
+        "crit_chance_physical": 6
+      },
       "armor_type": "leather",
       "armor_value": 136,
       "stat_template": "agi_physical",
@@ -651,7 +654,8 @@
         "spirit": 7
       },
       "secondary_stats": {
-        "healing_power": 19
+        "healing_power": 20,
+        "haste": 5
       },
       "stat_template": "spi_healer",
       "item_id": "slk_ember_of_the_early_shift"
@@ -773,12 +777,16 @@
       "required_level": 46,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 22
+        "stamina": 19
       },
       "armor_value": 499,
       "block_value": 58,
       "stat_template": "str_physical",
-      "item_id": "slk_deckchair,_collapsed"
+      "item_id": "slk_deckchair,_collapsed",
+      "secondary_stats": {
+        "defense_rating": 10,
+        "parry_rating": 6
+      }
     },
     {
       "name": "Bracers With Not a Hair Out of Place",
