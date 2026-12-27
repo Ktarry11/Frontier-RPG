@@ -1025,11 +1025,12 @@
           "rarity": "rare",
           "required_level": 60,
           "primary_stats": {
-            "intellect": 15,
-            "stamina": 15
+            "intellect": 10,
+            "stamina": 10
           },
           "secondary_stats": {
-            "spell_power": 19
+            "spell_power": 16,
+            "spell_hit_rating": 9
           },
           "stat_template": "int_caster"
         },
@@ -2600,11 +2601,12 @@
           "rarity": "rare",
           "required_level": 36,
           "primary_stats": {
-            "intellect": 6,
-            "spirit": 6
+            "intellect": 3,
+            "spirit": 3
           },
           "secondary_stats": {
-            "healing_power": 15
+            "healing_power": 20,
+            "haste": 5
           },
           "stat_template": "spi_healer"
         }

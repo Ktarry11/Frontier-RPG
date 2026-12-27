@@ -66,7 +66,7 @@ def findings():
     dropped_by = {d["item_id"]: c for c, rows in drops.items() for d in rows}
     if R.get("sunless_call").get("unlock_quest") != ORDER[-1]:
         bad.append("raids.json's unlock_quest isn't the chain's last quest")
-    givers = Counter(q.giver_npc_id for q in qm.quests.values() if q.giver_npc_id)
+    givers = Counter(q.giver_npc_id for q in qm.quests.values() if q.giver_npc_id and not getattr(q, "prestige", 0))      # the ones a prestige opens come on top
     for qid in ORDER:
         q = qm.quests.get(qid)
         if q is None:
