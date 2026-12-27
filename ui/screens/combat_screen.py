@@ -496,6 +496,10 @@ class CombatScreen(BaseScreen):
                 f"Combat started: {len(party.members)} party members vs {foes}!")
         else:
             self.message_log.append(f"Combat started: {player.name} vs {foes}!")
+        # A TESTING SWITCH THAT'S STILL ON says so in every fight (Kyle, 27 Dec 2026: "why is salt lash one-shotting things at lvl1"): it's kept outside the characters, so it's on for a new one too
+        from world import testing as _testing
+        if _testing.on("one_hit"):
+            self.message_log.append("One-hit kills is on. You can turn it off in the Testing menu (F10).")
         # the next wave of a scripted quest fight comes in with its line (world/quest_fights.py)
         wave_line = getattr(self, "_wave_line", None)
         if wave_line:

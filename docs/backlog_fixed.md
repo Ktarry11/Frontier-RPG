@@ -8,6 +8,12 @@ seems broken again, the guard named beside it is the first place to look.
 Secrets stay counts and names only here too.
 
 
+## 27 Dec 2026 (one hit kills everything at level 1)
+
+| What | What fixed it | What keeps it fixed |
+|---|---|---|
+| "why is salt lash one-shotting things at lvl1" | It isn't the skill: Saltlash takes about 13% of a Deathknell creature at level 1, in the middle of what all the classes' first skills do. The Testing menu's one-hit kills switch is kept outside the characters, so it stays on for a new one. Every fight says so in its log now while it's on | the line in `ui/screens/combat_screen.py` |
+
 ## 27 Dec 2026 (Thunvald, behind a lock)
 
 Kyle: "you can wire in the portals and lock it behind clearing Fallen Bluffs on Unbound. Just so people don't go there." The plan and what's still to do is `docs/thunvald_plan.md`.
