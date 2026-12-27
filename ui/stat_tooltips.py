@@ -92,7 +92,7 @@ def _school_lines(member):
     heal = float(getattr(member, "healing_power", 0) or 0)
     lines = [(f"Spell Power {int(round(base))}", "title"), ("Adds to the damage of your spells.", "body"), *_from_lines(member, "spell_power")]
     if not any(float(getattr(member, f"{key}_spell_power", 0) or 0) for _n, key in SCHOOLS):
-        return lines + [("It's the same for every school: Arcane, Fire, Frost, Nature, Shadow and Holy.", "dim")]
+        return lines + [("It's the same for every school: Arcane, Fire, Frost, Nature, Shadow and Holy.", "dim"), (f"  Healing: {int(round(heal))}", "body")]
     lines.append(("Some of your gear adds more to one school:", "body"))
     for name, key in SCHOOLS:
         extra = float(getattr(member, f"{key}_spell_power", 0) or 0)
