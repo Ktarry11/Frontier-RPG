@@ -221,10 +221,13 @@
       "rarity": "rare",
       "required_level": 57,
       "primary_stats": {
-        "strength": 15,
-        "agility": 15
+        "strength": 9,
+        "agility": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 17,
+        "crit_chance_physical": 5
+      },
       "stat_template": "agi_physical",
       "item_id": "wsc_yeti_claw_pendant"
     }
