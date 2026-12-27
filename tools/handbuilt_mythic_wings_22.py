@@ -48,7 +48,7 @@ def build(ring, grid, each):
                **{f"_seam{k}": room(rect(120 + k * 15, 108, 121.6 + k * 15, 138, .3), "iron", **_bare) for k in range(4)},
                "What Hasn't Landed": room(lobes((52, 124, 30, 24)), "deep", edge=_STILL), **_flake(52, 124, 22, "rose", 2.8), "Somebody's Washing": room(poly((132, 60), (152, 52), (176, 58), (180, 74), (158, 84), (134, 78)), "soft", edge=[("cs_washing_line", 5), ("ey_chimney", 5)]),
                "Between Two Beats": room(lobes((64, 42, 48, 31)), "white", edge=[("ey_dead", 7), ("ps_ice_boulder_frozen", 7), ("ps_snow_boulder", 5)]), "_ring3": room(lobes((64, 42, 38, 24)), "frost", **_bare), "_ring2": room(lobes((64, 42, 30, 19)), "pale", **_bare), **_flake(64, 42, 21, "red", 2.6, side=math.pi / 6)},
-        links=[([(176, 160), (176, 174)], 13, "iron"), ([(176, 154), (170, 134)], 13, "packed"), ([(114, 122), (78, 124)], 14, "deep"), ([(152, 108), (154, 80)], 10, "soft"), ([(52, 102), (58, 70)], 14, "frost"), ([(138, 68), (108, 50)], 9, "soft")],
+        links=[([(176, 160), (176, 174)], 13, "iron"), ([(176, 154), (170, 134)], 13, "packed"), ([(114, 122), (78, 124)], 14, "deep"), ([(152, 108), (154, 80)], 10, "soft"), ([(52, 102), (58, 70)], 14, "frost")],
         pools=[], water=(EY + "deep", 1.0, EY + "deep", .7),
         floors={"iron": (EY + "iron", 1.5), "packed": (EY + "soft", .66), "deep": (EY + "deep", .72), "rose": (EY + "soft", .98), "soft": (EY + "soft", .8), "white": (EY + "white", .82), "frost": (EY + "frost", .8), "pale": (EY + "white", .86), "red": (EY + "deep", 1.0)}, walls={"wall": (EY + "deep", .28)},
         glows=[("rose", (255, 180, 170), 4.0, .22), ("pale", (190, 220, 255), 6.0, .06), ("red", (255, 90, 90), 4.0, .3), ("soft", (255, 170, 150), 5.0, .12)],

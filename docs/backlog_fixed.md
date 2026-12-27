@@ -8,6 +8,13 @@ seems broken again, the guard named beside it is the first place to look.
 Secrets stay counts and names only here too.
 
 
+## 27 Dec 2026 (Erythra, and the world maps painted)
+
+- **Erythra**, 27-30, prestige 5 (`docs/erythra_brief.md`): a town, the Warmworks and its mythic wing, two caves, three rares, 24 quests, 18 Storied pieces. Prestige 5 has four maps. The snow falls in a beat on the screen (`world/zone_effects.py`).
+- **All five world maps are Kyle's paintings** (`assets/ui/world_map/*.webp`, `docs/world_map_art_prompts.md`). Every zone's marker sits where the painter put the zone (`data/world/world_map_painted.json`). Where you haven't been is under mist. What's underground has a panel at the side.
+- **The Far Shores had half a map.** The sea is on one now, and the Unwound Hours' tab is there from the start. Kyle: "What about the farshore", "Far shore also has CoT though bro. We need that map".
+- **The names don't flood it.** Zoomed right out there's one name for each country (Winterspring, the Barrens), then the dungeon and cave markers, then every zone and town. Kyle: "We need to find a way so the map isn't flooded with text".
+
 ## 27 Dec 2026 (real names for the zones behind a prestige)
 
 Kyle: "Currently they're descriptions and not names". The Round Road is **Wendway**, the Colorless Country is **Madderfell**, the Petrified Sea is **Malachar**, the Upside-Down Forest is **Underbough**, the Drowned Cathedral is **Vespermere**, the Bone Country is **Ossara** and the World Below the World is **Nadir**. Files and picture folders keep their working titles. Saves are turned over as they load (`core/save_system.py` new_names). A new zone gets a name before it's built.

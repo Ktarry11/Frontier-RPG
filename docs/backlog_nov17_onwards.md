@@ -26,7 +26,7 @@ Five things, his words in short. Auto-Battle, the dungeon finder, the mail, Pres
   - "As the world grows. Eventually I'll want prestige only zones etc."
   - **Prestige-only zones** (Kyle, 26 Dec 2026: "Try to have about 4-5 maps per prestige band. P1, p5, p10, p25"). Counted in open maps, the way the Barrens is three; dungeons and caves come on top. Then, the same day: "we will only do P1 and P5 for now. As anything over P10 will start to need full T1 and lead into T2 eventually." So 8 to 10 maps now. The gate's `ZONE_MIN_PRESTIGE` in world/zone_gates.py. Pull from docs/zone_ideas_kyle.md first.
     - Prestige 1: done, 4 maps. A fifth if Kyle wants one.
-    - Prestige 5: 3 maps are in. 1 or 2 more to go. The Forgotten Kingdom and the Crimson Snowfields want Kyle's word first (docs/zone_ideas_kyle.md); the Wyrm's Grave and the Melted Kingdom don't.
+    - Prestige 5: 4 maps are in (Erythra was the Crimson Snowfields). Room for 1 more. The Forgotten Kingdom wants Kyle's word first (docs/zone_ideas_kyle.md); the Wyrm's Grave and the Melted Kingdom don't.
     - Prestige 10 and 25: parked until T2.
     - Art: Kyle, 26 Dec 2026: "we don't need that many more props or tiles or sprites except main bosses". Build from what's there.
   - A prestige gate for doors and zones.

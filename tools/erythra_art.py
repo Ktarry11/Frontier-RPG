@@ -17,8 +17,10 @@ N = 256
 RED, DEEP, ROSE = ((96, 14, 26), (204, 58, 62), (255, 206, 194)), ((48, 6, 18), (142, 28, 42), (232, 122, 112)), ((168, 60, 64), (240, 150, 140), (255, 238, 228))
 WHITE, IRON, SOOT = ((40, 58, 84), (146, 174, 204), (246, 251, 255)), ((14, 14, 20), (70, 72, 82), (168, 170, 180)), ((12, 6, 8), (58, 34, 34), (150, 96, 84))
 RUST = ((44, 12, 10), (150, 58, 34), (244, 188, 132))
+#: the ground's own reds: the hollows in it stay red, since anything darker looks like meat and not like snow
+SNOWY, TRODDEN = ((168, 44, 50), (214, 82, 82), (255, 214, 204)), ((112, 20, 34), (164, 42, 52), (236, 138, 126))
 GROUND = {  # name: (from, colors, how much is left, how bright)
-    "snow": ("cl_snow_wind", RED, .06, 1.0), "soft": ("ft_snow_powder", ROSE, .05, .96), "deep": ("cl_snow_trampled", DEEP, .06, 1.1), "packed": ("cl_snow_trampled", ROSE, .05, .86), "white": ("cl_snow_wind", WHITE, .2, 1.0), "frost": ("cl_scree_snow", WHITE, .3, .82), "iron": ("az_scree", IRON, .05, .8), "wall": ("cl_glacier_wall", DEEP, .06, .9),
+    "snow": ("cl_snow_wind", SNOWY, .06, .98), "soft": ("ft_snow_powder", ROSE, .05, .96), "deep": ("cl_snow_trampled", TRODDEN, .06, 1.0), "packed": ("cl_snow_trampled", ((188, 92, 92), (232, 150, 140), (255, 232, 222)), .05, .86), "white": ("cl_snow_wind", WHITE, .2, 1.0), "frost": ("cl_scree_snow", WHITE, .3, .82), "iron": ("az_scree", IRON, .05, .8), "wall": ("cl_glacier_wall", DEEP, .06, .9),
     "wall_white": ("cl_glacier_wall", WHITE, .3, .72),
 }
 PROPS = {  # name: (from, how high the snow's come up it, or None for a picture that's red all over)

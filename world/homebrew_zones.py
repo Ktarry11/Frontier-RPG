@@ -235,7 +235,7 @@ def _way_out(z, d, f):
 def install_doors(zones):
     """The holes that lead down to a new zone, cut into the old maps on every launch after the maps are ready."""
     for z in ZONES.values():
-        for old, (x, y), _land, art, (w, h), new, _to in z["doors"]:
+        for old, (x, y), (ox, oy), art, (w, h), new, _to in z["doors"]:
             tm = zones.get(old)
             if tm is None or any(lm.get("homebrew") == new for lm in tm.landmarks):
                 continue
@@ -243,6 +243,12 @@ def install_doors(zones):
                 continue
             tm.set_tile(x, y, "portal", "interaction")
             tm.collision_layer[y][x] = None
+            for lm in tm.landmarks:                              # a tree that was there first, hanging over the doorstep, is cut down to a smaller one on the same spot
+                lw, lh, foot = lm["width_tiles"], lm["height_tiles"], lm["anchor_y"] + lm["height_tiles"]
+                if not lm.get("homebrew") and lh >= 5 and lm["anchor_x"] + 1 <= ox < lm["anchor_x"] + lw - 1 and lm["anchor_y"] <= oy + 1 and foot > oy + 4:
+                    k = (foot - oy - 2) / lh
+                    nw = max(2, round(lw * k))
+                    lm.update(anchor_x=lm["anchor_x"] + (lw - nw) // 2, anchor_y=oy + 2, width_tiles=nw, height_tiles=foot - oy - 2)
             tm.landmarks.append({"sprite_key": f"assets/tiles/{art}.png", "homebrew": new, "anchor_x": x - w // 2, "anchor_y": y - h + 2, "width_tiles": w, "height_tiles": h, "rotation": 0})
 
 
