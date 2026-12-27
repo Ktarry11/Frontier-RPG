@@ -33,7 +33,7 @@
   },
   {
    "id": "p_uf_ilvane_anvil",
-   "name": "Mason's Anvil 2",
+   "name": "Mason's Anvil",
    "sprite": "assets/tiles/underforge/props/uf_ilvane_anvil.png",
    "height": 1.2,
    "solid": 0.6,
@@ -43,7 +43,7 @@
   },
   {
    "id": "p_ash_archery_butts",
-   "name": "Row of Archery Butts 2",
+   "name": "Row of Archery Butts",
    "sprite": "assets/tiles/ashenvale/props/ash_archery_butts.png",
    "height": 3.5,
    "solid": 0.2,
@@ -143,7 +143,7 @@
   },
   {
    "id": "p_fw_highborne_arch",
-   "name": "Violet Arch 2",
+   "name": "Violet Arch",
    "sprite": "assets/tiles/felwood/props/fw_highborne_arch.png",
    "height": 3.5,
    "solid": 0.2,
@@ -153,7 +153,7 @@
   },
   {
    "id": "p_fe_highborne_arch",
-   "name": "White Arch 2",
+   "name": "White Arch",
    "sprite": "assets/tiles/feralas/props/fe_highborne_arch.png",
    "height": 3.5,
    "solid": 0.2,
@@ -183,7 +183,7 @@
   },
   {
    "id": "p_ps_elven_arch",
-   "name": "Pale Arch 2",
+   "name": "Pale Arch",
    "sprite": "assets/tiles/plaguelands_secrets/props/ps_elven_arch.png",
    "height": 3.5,
    "solid": 0.2,
@@ -413,7 +413,7 @@
   },
   {
    "id": "p_ds_jars_baskets",
-   "name": "Clay Jars 2",
+   "name": "Clay Jars",
    "sprite": "assets/tiles/desolace/props/ds_jars_baskets.png",
    "height": 1,
    "solid": 0.4,
@@ -423,7 +423,7 @@
   },
   {
    "id": "p_murloc_hut_basket",
-   "name": "Fisher's Hut 2",
+   "name": "Fisher's Hut",
    "sprite": "assets/tiles/scuttle_coast/props/murloc_hut_basket.png",
    "height": 1,
    "solid": 0.4,
@@ -436,6 +436,16 @@
    "name": "Pearl Basket",
    "sprite": "assets/tiles/sea/props/pw_pearl_basket.png",
    "height": 1,
+   "solid": 0.4,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_rr_bell_shelter",
+   "name": "Bell Shelter",
+   "sprite": "assets/tiles/round_road/props/rr_bell_shelter.png",
+   "height": 2.2,
    "solid": 0.4,
    "tab": "street",
    "style": null,
@@ -473,7 +483,7 @@
   },
   {
    "id": "p_stv_ships_bell",
-   "name": "Ship's Bell 2",
+   "name": "Ship's Bell",
    "sprite": "assets/tiles/stranglethorn/props/stv_ships_bell.png",
    "height": 2.2,
    "solid": 0.4,
@@ -553,7 +563,7 @@
   },
   {
    "id": "p_dm_bench_r",
-   "name": "Cracked Bench 2",
+   "name": "Cracked Bench",
    "sprite": "assets/tiles/dire_maul/props/dm_bench_r.png",
    "height": 1.2,
    "solid": 0.6,
@@ -563,7 +573,7 @@
   },
   {
    "id": "p_dm_bench_w",
-   "name": "Draped Bench 2",
+   "name": "Draped Bench",
    "sprite": "assets/tiles/dire_maul/props/dm_bench_w.png",
    "height": 1.2,
    "solid": 0.6,
@@ -1082,6 +1092,16 @@
    "mirror": true
   },
   {
+   "id": "p_rr_vine_bridge",
+   "name": "Vine Bridge",
+   "sprite": "assets/tiles/round_road/props/rr_vine_bridge.png",
+   "height": 2,
+   "solid": 0.0,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
    "id": "p_sk_bridge_stub",
    "name": "Bridge Stub",
    "sprite": "assets/tiles/sky/props/sk_bridge_stub.png",
@@ -1185,6 +1205,16 @@
    "id": "p_mg_berry_bush",
    "name": "Berry Bush",
    "sprite": "assets/tiles/moonglade/props/mg_berry_bush.png",
+   "height": 1.8,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_rr_tea_bush",
+   "name": "Tea Bush",
+   "sprite": "assets/tiles/round_road/props/rr_tea_bush.png",
    "height": 1.8,
    "solid": 0.4,
    "tab": "nature",
@@ -1483,7 +1513,7 @@
   },
   {
    "id": "p_cs_mismatched_chairs",
-   "name": "Chairs Round a Fire 2",
+   "name": "Chairs Round a Fire",
    "sprite": "assets/tiles/caelora/props/cs_mismatched_chairs.png",
    "height": 1.3,
    "solid": 0.4,
@@ -1493,7 +1523,7 @@
   },
   {
    "id": "p_cv_antler_chair",
-   "name": "Antler Chair 2",
+   "name": "Antler Chair",
    "sprite": "assets/tiles/caverns/props/cv_antler_chair.png",
    "height": 1.3,
    "solid": 0.4,
@@ -1503,7 +1533,7 @@
   },
   {
    "id": "p_dm_chair",
-   "name": "Tall Chair 2",
+   "name": "Tall Chair",
    "sprite": "assets/tiles/dire_maul/props/dm_chair.png",
    "height": 1.3,
    "solid": 0.4,
@@ -1513,7 +1543,7 @@
   },
   {
    "id": "p_ab_officer_chair",
-   "name": "Officer's Chair 2",
+   "name": "Officer's Chair",
    "sprite": "assets/tiles/sky/props/ab_officer_chair.png",
    "height": 1.3,
    "solid": 0.4,
@@ -1853,7 +1883,7 @@
   },
   {
    "id": "p_gz_crystal_crewman",
-   "name": "Crystal Crewman 2",
+   "name": "Crystal Crewman",
    "sprite": "assets/tiles/gallery_zero/props/gz_crystal_crewman.png",
    "height": 2.5,
    "solid": 0.4,
@@ -2143,7 +2173,7 @@
   },
   {
    "id": "p_kw_stub_fence",
-   "name": "Candle Fence 2",
+   "name": "Candle Fence",
    "sprite": "assets/tiles/tallows/props/kw_stub_fence.png",
    "height": 1.5,
    "solid": 0.5,
@@ -2493,7 +2523,7 @@
   },
   {
    "id": "p_dm_fountain_r",
-   "name": "Dry Garden Fountain 2",
+   "name": "Dry Garden Fountain",
    "sprite": "assets/tiles/dire_maul/props/dm_fountain_r.png",
    "height": 3,
    "solid": 0.5,
@@ -2503,7 +2533,7 @@
   },
   {
    "id": "p_dm_fountain_w",
-   "name": "Garden Fountain 2",
+   "name": "Garden Fountain",
    "sprite": "assets/tiles/dire_maul/props/dm_fountain_w.png",
    "height": 3,
    "solid": 0.5,
@@ -2733,7 +2763,7 @@
   },
   {
    "id": "p_dm_lamp_r",
-   "name": "Broken Moon Lamp 2",
+   "name": "Broken Moon Lamp",
    "sprite": "assets/tiles/dire_maul/props/dm_lamp_r.png",
    "height": 2.5,
    "solid": 0.2,
@@ -2743,7 +2773,7 @@
   },
   {
    "id": "p_dm_lamp_w",
-   "name": "Moon Lamp 2",
+   "name": "Moon Lamp",
    "sprite": "assets/tiles/dire_maul/props/dm_lamp_w.png",
    "height": 2.5,
    "solid": 0.2,
@@ -2925,6 +2955,26 @@
    "id": "p_ps_bog_lantern_post",
    "name": "Bog Lantern Post",
    "sprite": "assets/tiles/plaguelands_secrets/props/ps_bog_lantern_post.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_rr_lantern_broken",
+   "name": "Lantern Broken",
+   "sprite": "assets/tiles/round_road/props/rr_lantern_broken.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_rr_stone_lantern",
+   "name": "Stone Lantern 2",
+   "sprite": "assets/tiles/round_road/props/rr_stone_lantern.png",
    "height": 2,
    "solid": 0.2,
    "tab": "street",
@@ -3353,7 +3403,7 @@
   },
   {
    "id": "p_murloc_hut_net",
-   "name": "Net-Mender's Hut 2",
+   "name": "Net-Mender's Hut",
    "sprite": "assets/tiles/scuttle_coast/props/murloc_hut_net.png",
    "height": 1.6,
    "solid": 0.4,
@@ -3403,7 +3453,7 @@
   },
   {
    "id": "p_palm_cluster",
-   "name": "Palm Clump 2",
+   "name": "Palm Clump",
    "sprite": "assets/tiles/echo_isles/props/palm_cluster.png",
    "height": 5,
    "solid": 0.15,
@@ -3413,7 +3463,7 @@
   },
   {
    "id": "p_palm_lean_a",
-   "name": "Leaning Palm 2",
+   "name": "Leaning Palm",
    "sprite": "assets/tiles/echo_isles/props/palm_lean_a.png",
    "height": 5,
    "solid": 0.15,
@@ -3423,7 +3473,7 @@
   },
   {
    "id": "p_palm_lean_b",
-   "name": "Leaning Palm, the Other Way 2",
+   "name": "Leaning Palm, the Other Way",
    "sprite": "assets/tiles/echo_isles/props/palm_lean_b.png",
    "height": 5,
    "solid": 0.15,
@@ -3463,7 +3513,7 @@
   },
   {
    "id": "p_stv_palm_young",
-   "name": "Young Palms 2",
+   "name": "Young Palms",
    "sprite": "assets/tiles/stranglethorn/props/stv_palm_young.png",
    "height": 5,
    "solid": 0.15,
@@ -3863,7 +3913,7 @@
   },
   {
    "id": "p_kw_stub_shelf",
-   "name": "Candle Shelf 2",
+   "name": "Candle Shelf",
    "sprite": "assets/tiles/tallows/props/kw_stub_shelf.png",
    "height": 2.2,
    "solid": 0.6,
@@ -4225,6 +4275,16 @@
    "id": "p_ps_quartermaster_stall",
    "name": "Quartermaster Stall",
    "sprite": "assets/tiles/plaguelands_secrets/props/ps_quartermaster_stall.png",
+   "height": 3,
+   "solid": 0.4,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_rr_tea_stall",
+   "name": "Tea Stall",
+   "sprite": "assets/tiles/round_road/props/rr_tea_stall.png",
    "height": 3,
    "solid": 0.4,
    "tab": "street",
@@ -4623,7 +4683,7 @@
   },
   {
    "id": "p_sea_table_coral",
-   "name": "Table Coral 2",
+   "name": "Table Coral",
    "sprite": "assets/tiles/sea/props/sea_table_coral.png",
    "height": 1.5,
    "solid": 0.6,
@@ -4973,7 +5033,7 @@
   },
   {
    "id": "p_cv_boat_on_swell",
-   "name": "Boat on a Swell 2",
+   "name": "Boat on a Swell",
    "sprite": "assets/tiles/caverns/props/cv_boat_on_swell.png",
    "height": 3,
    "solid": 0.4,
@@ -4983,7 +5043,7 @@
   },
   {
    "id": "p_dh_lightwell_dark",
-   "name": "Quiet Lightwell 2",
+   "name": "Quiet Lightwell",
    "sprite": "assets/tiles/dawnhaven/props/dh_lightwell_dark.png",
    "height": 3,
    "solid": 0.4,
