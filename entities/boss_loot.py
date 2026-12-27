@@ -125,6 +125,7 @@ def _item_from_def(item_def):
         use=item_def.get("use"),
         set_id=item_def.get("set_id"),
     ))
+    out.raid_tier = item_def.get("raid_tier")
     out.heroic = item_def.get("heroic") or False          # True, or "mythic" (world/mythic.py)
     return out
 
