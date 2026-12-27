@@ -480,6 +480,13 @@ TWISTS = {
     "The Moon You Had": _doom("Sets, and You With It", dispel="magic", school="arcane", first=5),
     "Captain Lowell Pruitt": _blow("Puts You in the Crash Position", first=5),
     "The Last Night of It": _slow("Too Late to Be Up", dispel="magic", school="shadow", first=6),
+    # ---------------------------------------------------------------- the Eighty-Eighth
+    "The One Who Says Ah": _hold("Foot on Your Chest", first=5),
+    "The One Who Says Um": _steal("Nods at Somebody Behind You", first=5),
+    "Everything They Were Carrying": _soak("Sets It All Down at Once", first=6),
+    "The Bell Nobody's Rung": _spread("Still in Your Ears", dispel="magic", school="nature", first=4),
+    "Everybody's Staff": _wall("Shoulder to Shoulder", first=6),
+    "The Landlady, Who'd Rather You Stayed": _blow("Shuts the Door Behind You", first=5),
     # ---------------------------------------------------------------- the Hall of Sorting
     "The Intake Warden": _vuln("Marked for Testing", first=4),
     "Curator Threnn": _slow("Kept Still for the Record", dispel="magic", school="arcane", first=5),

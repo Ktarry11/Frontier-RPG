@@ -99,7 +99,7 @@
       "spirit": 6
      },
      "secondary_stats": {
-      "healing_power": 14.9
+      "healing_power": 15
      },
      "stat_template": "spi_healer"
     },
@@ -114,7 +114,7 @@
       "stamina": 9
      },
      "secondary_stats": {
-      "defense_rating": 5.0
+      "defense_rating": 5
      },
      "armor_type": "mail",
      "armor_value": 124,
@@ -165,6 +165,37 @@
    "next_quest_id": null,
    "reward_exp": 5580,
    "reward_gold": 23040
+  },
+  {
+   "quest_id": "mr_red_gate",
+   "title": "The Gate That's Only a Gate",
+   "giver_npc_id": "splintertree_watch_sentry",
+   "zone": "splintertree_post",
+   "level_min": 21,
+   "level_max": 25,
+   "prestige": 1,
+   "description": "You been round de whole t'ing once an' you come back to de start. I can see it on you, mon. So I got a question.\n\nDere's a red gate standin' in de trees, down in de south-west. It ain't got a fence. I walk t'rough it, I'm still in Ashenvale. Urzok walk t'rough it, he's still in Ashenvale. An' den I see an old human woman in white, wit' a stick an' a little bell, an' she come *out* of it, an' she look at me, an' she say good mornin'. I t'ink it only open for somebody who already been round. Go an' see, would you? If I'm right den I want to know what's in dere. If I'm wrong den I ain't goin' to tell nobody dat I asked.",
+   "objectives": [
+    {
+     "type": "steps",
+     "zone": "ashenvale_east",
+     "label": "Look at the red gate in Ashenvale",
+     "spots": [
+      {
+       "x": 62,
+       "y": 176,
+       "r": 3,
+       "text": "It's an old red gate, and it's got moss on it. You look through it. There aren't any ash trees on the other side. There's a road, and it's going off to the left."
+      }
+     ]
+    }
+   ],
+   "accept_text": "If you ain't back by mornin', I'm goin' to say dat you went fishin'.",
+   "turn_in_text": "So you came in by the gate, and that means you've been round before, or it wouldn't have let you. I'm the first stamp. Did a troll send you? He's got lovely manners. He's been standing out there in the trees for a week, and he bows to it whenever he goes by.\n\nYou can tell him that it's a road, and that it goes in a circle, and that lunch is free.",
+   "next_quest_id": null,
+   "turn_in_npc_id": "rnd_stamps",
+   "reward_exp": 3270,
+   "reward_gold": 13440
   },
   {
    "quest_id": "mr_the_wheel_stopped",
@@ -274,7 +305,7 @@
       "stamina": 8
      },
      "secondary_stats": {
-      "defense_rating": 4.2
+      "defense_rating": 4
      },
      "armor_type": "mail",
      "armor_value": 105,
@@ -291,7 +322,7 @@
       "stamina": 6
      },
      "secondary_stats": {
-      "spell_power": 7.1
+      "spell_power": 7
      },
      "armor_type": "cloth",
      "armor_value": 32,
@@ -350,7 +381,7 @@
       "stamina": 9
      },
      "secondary_stats": {
-      "spell_power": 9.6
+      "spell_power": 10
      },
      "armor_type": "cloth",
      "armor_value": 44,
@@ -368,7 +399,7 @@
       "spirit": 6
      },
      "secondary_stats": {
-      "healing_power": 17.1
+      "healing_power": 17
      },
      "weapon_damage_min": 60,
      "weapon_damage_max": 81,
@@ -463,7 +494,7 @@
       "spirit": 5
      },
      "secondary_stats": {
-      "healing_power": 12.8
+      "healing_power": 13
      },
      "stat_template": "spi_healer"
     },
@@ -474,11 +505,11 @@
      "rarity": "rare",
      "required_level": 30,
      "primary_stats": {
-      "intellect": 6,
-      "stamina": 6
+      "intellect": 7,
+      "stamina": 7
      },
      "secondary_stats": {
-      "spell_power": 7.2
+      "spell_power": 7
      },
      "stat_template": "int_caster"
     },
@@ -493,7 +524,7 @@
       "stamina": 14
      },
      "secondary_stats": {
-      "defense_rating": 6.9
+      "defense_rating": 7
      },
      "armor_type": "mail",
      "armor_value": 173,
@@ -598,7 +629,7 @@
       "stamina": 13
      },
      "secondary_stats": {
-      "defense_rating": 6.6
+      "defense_rating": 7
      },
      "weapon_damage_min": 68,
      "weapon_damage_max": 92,
@@ -616,7 +647,7 @@
       "spirit": 5
      },
      "secondary_stats": {
-      "healing_power": 14.3
+      "healing_power": 14
      },
      "stat_template": "spi_healer"
     }
@@ -689,11 +720,12 @@
      "rarity": "rare",
      "required_level": 37,
      "primary_stats": {
-      "intellect": 6,
-      "spirit": 6
+      "intellect": 7,
+      "spirit": 7
      },
      "secondary_stats": {
-      "healing_power": 15.5
+      "healing_power": 13,
+      "haste": 5
      },
      "stat_template": "spi_healer"
     },
@@ -708,7 +740,7 @@
       "stamina": 16
      },
      "secondary_stats": {
-      "defense_rating": 8.4
+      "defense_rating": 8
      },
      "armor_type": "mail",
      "armor_value": 210,
@@ -848,7 +880,7 @@
       "stamina": 8
      },
      "secondary_stats": {
-      "spell_power": 7.8
+      "spell_power": 8
      },
      "weapon_damage_min": 56,
      "weapon_damage_max": 76,
@@ -906,7 +938,7 @@
       "stamina": 9
      },
      "secondary_stats": {
-      "spell_power": 11.7
+      "spell_power": 12
      },
      "stat_template": "int_caster"
     },
@@ -921,7 +953,7 @@
       "stamina": 14
      },
      "secondary_stats": {
-      "defense_rating": 6.9
+      "defense_rating": 7
      },
      "armor_type": "mail",
      "armor_value": 173,
@@ -938,7 +970,7 @@
       "spirit": 6
      },
      "secondary_stats": {
-      "healing_power": 15.1
+      "healing_power": 15
      },
      "stat_template": "spi_healer"
     }
@@ -1003,7 +1035,7 @@
       "spirit": 9
      },
      "secondary_stats": {
-      "healing_power": 23.9
+      "healing_power": 24
      },
      "armor_type": "cloth",
      "armor_value": 62,
@@ -1020,7 +1052,7 @@
       "stamina": 11
      },
      "secondary_stats": {
-      "defense_rating": 5.5
+      "defense_rating": 6
      },
      "armor_type": "mail",
      "armor_value": 138,

@@ -1,0 +1,790 @@
+{
+  "_notes": "The Round Road's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/round_road_data.py.",
+  "The Raccoon Dog Who Sold You That": [
+    {
+      "name": "Leaf, Sold as a Cloak",
+      "slot": "back",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "defense_rating": 5,
+        "dodge_rating": 3
+      },
+      "armor_type": "cloth",
+      "armor_value": 26,
+      "stat_template": "str_physical",
+      "item_id": "rnd_leaf,_sold_as_a_cloak"
+    },
+    {
+      "name": "Kettle With a Tail",
+      "slot": "off_hand",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 24,
+        "mp5": 2
+      },
+      "stat_template": "spi_healer",
+      "item_id": "rnd_kettle_with_a_tail"
+    },
+    {
+      "name": "Bill of Sale",
+      "slot": "neck",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "agility": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "rnd_bill_of_sale"
+    },
+    {
+      "name": "Genuine Silk Sash",
+      "slot": "waist",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "intellect": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "spell_power": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 29,
+      "stat_template": "int_caster",
+      "item_id": "rnd_genuine_silk_sash"
+    }
+  ],
+  "Longer Than the Bridge": [
+    {
+      "name": "One Plate of Very Many",
+      "slot": "chest",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "strength": 7,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "defense_rating": 9,
+        "dodge_rating": 5
+      },
+      "armor_type": "mail",
+      "armor_value": 147,
+      "stat_template": "str_physical",
+      "item_id": "rnd_one_plate_of_very_many"
+    },
+    {
+      "name": "Hundredth Boot",
+      "slot": "feet",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "strength": 8,
+        "agility": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 101,
+      "stat_template": "agi_physical",
+      "item_id": "rnd_hundredth_boot"
+    },
+    {
+      "name": "Bow With Spit on the String",
+      "slot": "ranged",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "haste": 5
+      },
+      "weapon_damage_min": 45,
+      "weapon_damage_max": 61,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "rnd_bow_with_spit_on_the_string"
+    },
+    {
+      "name": "Seven Times Round",
+      "slot": "ring",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "intellect": 1,
+        "spirit": 1
+      },
+      "secondary_stats": {
+        "healing_power": 16
+      },
+      "stat_template": "spi_healer",
+      "item_id": "rnd_seven_times_round"
+    }
+  ],
+  "Somebody Very Small in a Big Hat": [
+    {
+      "name": "The Big Hat",
+      "slot": "head",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {
+        "healing_power": 11,
+        "haste": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 37,
+      "stat_template": "spi_healer",
+      "item_id": "rnd_the_big_hat"
+    },
+    {
+      "name": "Rain That Followed You",
+      "slot": "back",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "agility": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 27,
+      "stat_template": "agi_physical",
+      "item_id": "rnd_rain_that_followed_you"
+    },
+    {
+      "name": "Red Clay Lantern",
+      "slot": "off_hand",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "crit_chance_spell": 5
+      },
+      "stat_template": "int_caster",
+      "item_id": "rnd_red_clay_lantern"
+    },
+    {
+      "name": "Tofu Knife",
+      "slot": "main_hand",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 5,
+        "agility": 5
+      },
+      "secondary_stats": {
+        "attack_power": 15
+      },
+      "weapon_damage_min": 52,
+      "weapon_damage_max": 70,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "rnd_tofu_knife"
+    }
+  ],
+  "The One Who Says Ah": [
+    {
+      "name": "Thunder Club of the Left Side",
+      "slot": "main_hand",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 8,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "defense_rating": 5
+      },
+      "weapon_damage_min": 52,
+      "weapon_damage_max": 70,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "rnd_thunder_club_of_the_left_side"
+    },
+    {
+      "name": "Red-Lacquered Shoulders",
+      "slot": "shoulder",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "defense_rating": 7,
+        "dodge_rating": 4
+      },
+      "armor_type": "plate",
+      "armor_value": 179,
+      "stat_template": "str_physical",
+      "item_id": "rnd_red_lacquered_shoulders"
+    },
+    {
+      "name": "Breath In",
+      "slot": "neck",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "spell_power": 6
+      },
+      "stat_template": "int_caster",
+      "item_id": "rnd_breath_in"
+    },
+    {
+      "name": "Gatekeeper's Bare Feet",
+      "slot": "feet",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "strength": 4,
+        "agility": 4
+      },
+      "secondary_stats": {
+        "attack_power": 13
+      },
+      "armor_type": "leather",
+      "armor_value": 61,
+      "stat_template": "agi_physical",
+      "item_id": "rnd_gatekeepers_bare_feet"
+    }
+  ],
+  "The One Who Says Um": [
+    {
+      "name": "Flat Blue Hand",
+      "slot": "hands",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "defense_rating": 5,
+        "dodge_rating": 4
+      },
+      "armor_type": "plate",
+      "armor_value": 147,
+      "stat_template": "str_physical",
+      "item_id": "rnd_flat_blue_hand"
+    },
+    {
+      "name": "Breath Out",
+      "slot": "neck",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 1,
+        "spirit": 1
+      },
+      "secondary_stats": {
+        "healing_power": 16
+      },
+      "stat_template": "spi_healer",
+      "item_id": "rnd_breath_out"
+    },
+    {
+      "name": "Shut-Mouth Mask",
+      "slot": "head",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "agility": 9,
+        "stamina": 9
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 74,
+      "stat_template": "agi_physical",
+      "item_id": "rnd_shut_mouth_mask"
+    },
+    {
+      "name": "Splinter of the Right Side",
+      "slot": "ranged",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "spell_power": 12
+      },
+      "weapon_damage_min": 44,
+      "weapon_damage_max": 59,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "rnd_splinter_of_the_right_side"
+    }
+  ],
+  "Everything They Were Carrying": [
+    {
+      "name": "Rope Off the Biggest Bundle",
+      "slot": "waist",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "strength": 6,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "defense_rating": 4
+      },
+      "armor_type": "plate",
+      "armor_value": 152,
+      "stat_template": "str_physical",
+      "item_id": "rnd_rope_off_the_biggest_bundle"
+    },
+    {
+      "name": "Somebody's Best Coat",
+      "slot": "chest",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "strength": 11,
+        "agility": 11
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 91,
+      "stat_template": "agi_physical",
+      "item_id": "rnd_somebodys_best_coat"
+    },
+    {
+      "name": "Trunk Lid With Stickers",
+      "slot": "off_hand",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 13
+      },
+      "armor_value": 285,
+      "block_value": 33,
+      "stat_template": "str_physical",
+      "item_id": "rnd_trunk_lid_with_stickers"
+    },
+    {
+      "name": "What Was at the Bottom",
+      "slot": "neck",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 12,
+        "mp5": 1
+      },
+      "stat_template": "spi_healer",
+      "item_id": "rnd_what_was_at_the_bottom"
+    }
+  ],
+  "The Bell Nobody's Rung": [
+    {
+      "name": "Sash off the Bell Rope",
+      "slot": "waist",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 12
+      },
+      "armor_type": "cloth",
+      "armor_value": 31,
+      "stat_template": "spi_healer",
+      "item_id": "rnd_sash_off_the_bell_rope"
+    },
+    {
+      "name": "Bronze Striker",
+      "slot": "two_hand",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 18,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "defense_rating": 13
+      },
+      "weapon_damage_min": 72,
+      "weapon_damage_max": 98,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "rnd_bronze_striker"
+    },
+    {
+      "name": "Hand From Underneath",
+      "slot": "hands",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "spell_power": 12,
+        "crit_chance_spell": 3
+      },
+      "armor_type": "cloth",
+      "armor_value": 31,
+      "stat_template": "int_caster",
+      "item_id": "rnd_hand_from_underneath"
+    },
+    {
+      "name": "One Clear Note",
+      "slot": "wrist",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 152,
+      "stat_template": "str_int_hybrid",
+      "item_id": "rnd_one_clear_note"
+    }
+  ],
+  "Everybody's Staff": [
+    {
+      "name": "Your Staff",
+      "slot": "two_hand",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "weapon_type": "staff",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 42,
+        "mp5": 3
+      },
+      "weapon_damage_min": 30,
+      "weapon_damage_max": 41,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "rnd_your_staff"
+    },
+    {
+      "name": "Same Two Travelers",
+      "slot": "two_hand",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 16,
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "attack_power": 27
+      },
+      "weapon_damage_min": 74,
+      "weapon_damage_max": 101,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "rnd_same_two_travelers"
+    },
+    {
+      "name": "White Coat, Eighty-Eight Stamps",
+      "slot": "chest",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "primary_stats": {
+        "intellect": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "spell_power": 10
+      },
+      "armor_type": "cloth",
+      "armor_value": 47,
+      "stat_template": "int_caster",
+      "item_id": "rnd_white_coat,_eighty_eight_stamps"
+    },
+    {
+      "name": "Hat With the Four Lines on It",
+      "slot": "head",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "primary_stats": {
+        "strength": 8,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "defense_rating": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 193,
+      "stat_template": "str_physical",
+      "item_id": "rnd_hat_with_the_four_lines_on_it"
+    }
+  ],
+  "The Landlady, Who'd Rather You Stayed": [
+    {
+      "name": "Yukata From the Peg",
+      "slot": "chest",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "primary_stats": {
+        "intellect": 9,
+        "spirit": 9
+      },
+      "secondary_stats": {
+        "healing_power": 15,
+        "haste": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 47,
+      "stat_template": "spi_healer",
+      "item_id": "rnd_yukata_from_the_peg"
+    },
+    {
+      "name": "Key to Room Forty-Four",
+      "slot": "neck",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "primary_stats": {
+        "strength": 4,
+        "agility": 4
+      },
+      "secondary_stats": {
+        "attack_power": 12
+      },
+      "stat_template": "agi_physical",
+      "item_id": "rnd_key_to_room_forty_four"
+    },
+    {
+      "name": "Very Long Scarf",
+      "slot": "back",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "primary_stats": {
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "defense_rating": 5,
+        "dodge_rating": 4
+      },
+      "armor_type": "cloth",
+      "armor_value": 29,
+      "stat_template": "str_physical",
+      "item_id": "rnd_very_long_scarf"
+    },
+    {
+      "name": "Tea-Whisk Wand",
+      "slot": "ranged",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 3,
+        "stamina": 3
+      },
+      "secondary_stats": {
+        "spell_power": 14
+      },
+      "weapon_damage_min": 47,
+      "weapon_damage_max": 63,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "rnd_tea_whisk_wand"
+    }
+  ],
+  "The Carp That Got Up the Falls": [
+    {
+      "name": "Scale From the Way Up",
+      "slot": "off_hand",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 10
+      },
+      "armor_value": 275,
+      "block_value": 32,
+      "stat_template": "str_physical",
+      "item_id": "rnd_scale_from_the_way_up",
+      "secondary_stats": {
+        "defense_rating": 6
+      }
+    },
+    {
+      "name": "Whirlpool Ring",
+      "slot": "ring",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 3,
+        "stamina": 3
+      },
+      "secondary_stats": {
+        "spell_power": 12
+      },
+      "stat_template": "int_caster",
+      "item_id": "rnd_whirlpool_ring"
+    },
+    {
+      "name": "Whisker-Wrapped Grips",
+      "slot": "hands",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "strength": 7,
+        "agility": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 61,
+      "stat_template": "agi_physical",
+      "item_id": "rnd_whisker_wrapped_grips"
+    },
+    {
+      "name": "Leggings of the Hundredth Try",
+      "slot": "legs",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 141,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "rnd_leggings_of_the_hundredth_try"
+    }
+  ],
+  "The Old Woman With the Good Knife": [
+    {
+      "name": "The Good Knife",
+      "slot": "main_hand",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 10,
+        "agility": 10
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 53,
+      "weapon_damage_max": 72,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "rnd_the_good_knife"
+    },
+    {
+      "name": "Kitchen Apron, Don't Ask",
+      "slot": "chest",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "strength": 9,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 6
+      },
+      "armor_type": "mail",
+      "armor_value": 147,
+      "stat_template": "str_physical",
+      "item_id": "rnd_kitchen_apron,_dont_ask"
+    },
+    {
+      "name": "White Hair Cord",
+      "slot": "neck",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "spell_power": 10,
+        "crit_chance_spell": 3
+      },
+      "stat_template": "int_caster",
+      "item_id": "rnd_white_hair_cord"
+    },
+    {
+      "name": "Daughter-in-Law's Slippers",
+      "slot": "feet",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 12
+      },
+      "armor_type": "cloth",
+      "armor_value": 31,
+      "stat_template": "spi_healer",
+      "item_id": "rnd_daughter_in_laws_slippers"
+    }
+  ]
+}

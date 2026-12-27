@@ -428,5 +428,41 @@
       "health": 1.35,
       "damage": 1.1
     }
+  },
+  "prestige": {
+    "_why": "Kyle, 26 Dec 2026: 'for heroics and mythics in P1 and P5 zones these will be tuned to a higher level than the farshore. No reason to have these as regular heroics'. On top of the heroic row, on a heroic run only, by the prestige that the dungeon waits for (world/heroic.PRESTIGE_PAYS). Measured with tools/sim_dungeon_bosses.py --heroic-config h71_full. The prestige 5 row is an estimate until there's a dungeon to measure it on.",
+    "1": {
+      "boss": {
+        "health": 1.45,
+        "damage": 1.9
+      },
+      "trash": {
+        "health": 1.5,
+        "damage": 1.6
+      }
+    },
+    "5": {
+      "boss": {
+        "health": 1.75,
+        "damage": 2.3
+      },
+      "trash": {
+        "health": 1.65,
+        "damage": 1.8
+      }
+    }
+  },
+  "mythic_plus": {
+    "_why": "Kyle, 26 Dec 2026: 'Lets make mythic +1 as ilvl 76 and the P1 to P5 have M+1 as base'. By key level, on top of the mythic row (world/mythic.key_level). Every boss is fitted to the same win rate without this row, so a key level means the same in every dungeon. Measured with tools/sim_mythic.py --plus: a careful party in item level 73 wins about seven in ten.",
+    "1": {
+      "boss": {
+        "health": 1.35,
+        "damage": 1.55
+      },
+      "trash": {
+        "health": 1.5,
+        "damage": 1.6
+      }
+    }
   }
 }

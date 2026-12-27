@@ -3,6 +3,7 @@
   "mark": "frontier_mark",
   "heroic_only_chance": 0.2,
   "heroic_only": {
+    "Everybody's Staff": "rnd_walked_here_twice",
     "Captain Lowell Pruitt": "ol_four_seconds",
     "The Mouth": "hu_second_to_last_light",
     "King Guttering the Twentieth": "tl_is_that_all_it_was",
@@ -6922,6 +6923,34 @@
       "bound": true,
       "never_drops": true,
       "set_id": "fq_binders_covenant"
+    },
+    "rnd_walked_here_twice": {
+      "name": "Walked Here, Twice",
+      "slot": "main_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 29,
+        "spirit": 23
+      },
+      "secondary_stats": {
+        "healing_power": 131
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 28561,
+      "flavor_text": "It's got your name on it, and it's got somebody else's name under that, and they're both worn down to about the same.",
+      "identity": "high_healer",
+      "icon_id": "gear_epic_walked_here_twice",
+      "weapon_damage_min": 79,
+      "weapon_damage_max": 107,
+      "attack_speed": 3.2,
+      "block_value": 0,
+      "heroic_only": "Everybody's Staff",
+      "bound": true
     },
     "ol_four_seconds": {
       "name": "Four Seconds",

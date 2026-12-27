@@ -299,8 +299,8 @@ def _heroic(item_def, heroic_ilvl, raid_tier=None):
         return tier_def(item_def, raid_tier)
     if not heroic_ilvl:
         return item_def
-    from world.mythic import ITEM_LEVEL as _MYTHIC, mythic_def
-    if heroic_ilvl == _MYTHIC:
-        return mythic_def(item_def)
+    from world.mythic import LEVELS as _MYTHIC, mythic_def        # no heroic pays a mythic's level, so the number says which it was
+    if heroic_ilvl in _MYTHIC:
+        return mythic_def(item_def, heroic_ilvl)
     from world.heroic import heroic_def
     return heroic_def(item_def, heroic_ilvl)

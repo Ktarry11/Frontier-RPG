@@ -8,6 +8,12 @@ seems broken again, the guard named beside it is the first place to look.
 Secrets stay counts and names only here too.
 
 
+## 26 Dec 2026 (The Round Road, and mythics that go past 73)
+
+- **The Round Road** (Prestige 1, levels 22 to 25): the zone, its town Number One, 23 quests, The Eighty-Eighth with its heroic, two caves, 20 Storied things, and a mythic wing (The Other Way Round) with two bosses. Everything in it came from art that we already had, and four sheets of its own.
+- **Prestige dungeons pay more than the Far Shores**: their heroics give item level 72 at Prestige 1 and 74 at Prestige 5, and their mythic is a +1, item level 76 (`world/heroic.py`, `world/mythic.py`, `docs/mythic_design.md`). Guards: `tools/qa_mythic.py`, `tools/qa_dungeon_finder.py`.
+- `tools/gate.sh` runs every check, two at a time, and lists what's new. `tools/gate_known.txt` holds what was failing already.
+
 ## 26 Dec 2026 (stable for a new player)
 
 | What | How |

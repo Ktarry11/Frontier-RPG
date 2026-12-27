@@ -442,8 +442,8 @@ def drop_item(boss, diff, name):
         for d in _load_boss_loot_tables().get(boss, []):
             if d.get("name") == name:
                 if diff == "mythic":
-                    from world.mythic import mythic_def
-                    return _item_from_def(mythic_def(d))
+                    from world.mythic import item_level_for as mythic_level, mythic_def
+                    return _item_from_def(mythic_def(d, mythic_level(run_of_boss(boss))))
                 return _item_from_def(_rebuild(d, item_level_for(run_of_boss(boss)) if diff == "heroic" else None))
         from entities.epic_drops import _pool, _item
         for d in _pool().get("dungeon", []):

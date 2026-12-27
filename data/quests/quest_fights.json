@@ -8860,300 +8860,6 @@
       "won": "The last of the bells comes in past you. Justa's touching every one of them on the neck as they go by, and she's saying their names, and she gets to the end of it and there's nobody left over.\n\nReina comes and stands next to you. She doesn't spit. It's a great honor.",
       "objective": "oll_down_off_the_hill"
     },
-    "cb_wa_point_raid": {
-      "zone": "West Azshara",
-      "at": [
-        31,
-        154
-      ],
-      "radius": 3,
-      "level": 58,
-      "scales": false,
-      "waves": [
-        [
-          "Haldarr Rogue",
-          "Haldarr Trickster",
-          "Haldarr Rogue"
-        ],
-        [
-          "Haldarr Felsworn",
-          "Haldarr Felsworn",
-          "Haldarr Trickster"
-        ],
-        [
-          "Forlorn Doomguard",
-          "Haldarr Felsworn",
-          "Haldarr Rogue"
-        ]
-      ],
-      "intro": "The lumber stacks at Talrendis Point loom in the dark, and the first satyrs come over them laughing. More are coming up the beach behind them.",
-      "between": [
-        "The rogues fall back and the felsworn come forward, brands glowing, chanting to something on the Forlorn Ridge.",
-        "A doomguard steps out of a burst of green fire, bought and paid for, and the last of the felsworn rally to it."
-      ],
-      "won": "The beach is quiet, the lumber is still stacked and the satyrs that ran are running a long way. Talrendis Point holds.",
-      "objective": "cb_wa_point_raid",
-      "where": "the lumber stacks at Talrendis Point",
-      "callboard": true
-    },
-    "cb_dw_ravine_raid": {
-      "zone": "Deadwind West",
-      "at": [
-        56,
-        37
-      ],
-      "radius": 3,
-      "level": 58,
-      "scales": false,
-      "waves": [
-        [
-          "Grosh'gok Brute",
-          "Grosh'gok Two-Face",
-          "Grosh'gok Brute"
-        ],
-        [
-          "Grosh'gok Sore-Shaman",
-          "Chained Mauler",
-          "Grosh'gok Two-Face"
-        ],
-        [
-          "Chained Mauler",
-          "Grosh'gok Brute",
-          "Grosh'gok Sore-Shaman"
-        ]
-      ],
-      "intro": "The ravine narrows to a gap you could hold with a handful of people, and the first Grosh'gok come round the bend roaring.",
-      "between": [
-        "The brutes fall back, and the shamans come up behind the chained maulers, dragging them on their chains.",
-        "One last push comes round the bend, maulers off their chains and the shamans howling behind them."
-      ],
-      "won": "The ravine's full of quiet, and what's left of the raid is running back to the compound. The Crossing's safe for another night.",
-      "objective": "cb_dw_ravine_raid",
-      "where": "the mouth of Deadwind Ravine",
-      "callboard": true
-    },
-    "cb_de_rupture_fence": {
-      "zone": "Deadwind East",
-      "at": [
-        151,
-        95
-      ],
-      "radius": 3,
-      "level": 59,
-      "scales": false,
-      "waves": [
-        [
-          "Bloated Walker",
-          "Bloated Walker",
-          "Gorge Slagcrawler"
-        ],
-        [
-          "Fused Mass",
-          "Bloated Walker",
-          "Gorge Slagcrawler"
-        ],
-        [
-          "Many-Armed Thing",
-          "Fused Mass",
-          "Bloated Walker"
-        ]
-      ],
-      "intro": "The sample team kneels at the fence with their jars, and the first bloated walkers lurch out of the glow toward them.",
-      "between": [
-        "The walkers go down, and the fused masses roll out of the glow after them, slow and heavy.",
-        "The ground shakes, and a many-armed thing hauls itself up out of the glow, the last of them at its back."
-      ],
-      "won": "The team seals its last jar and stands up. Nothing else comes out of the glow. They walk back to the Watch with every sample and every hand.",
-      "objective": "cb_de_rupture_fence",
-      "where": "the fence at the Rupture",
-      "callboard": true
-    },
-    "sn_the_debt": {
-      "zone": "Central Barrens",
-      "level": 14,
-      "waves": [
-        [
-          "Road Bandit",
-          "Bandit Cutthroat"
-        ],
-        [
-          "Road Bandit",
-          "Bandit Cutthroat",
-          "Haddo the Collector"
-        ]
-      ],
-      "where": "the road outside Ratchet",
-      "intro": "\"You haven't got the mustache,\" says Haddo. He looks at his piece of paper, and he looks at you. \"But you answered to the name, so I expect you'll do.\"",
-      "between": [
-        "\"That's extra,\" says Haddo, looking at the two on the ground, and he twists the top of the stick. It comes off, and there's a blade in it."
-      ],
-      "won": "His paper's blown out of his hand. It says forty gold, and under that somebody's written \"for the boy's mother\", and it's been crossed out as if it didn't matter.",
-      "at": [
-        271,
-        270
-      ],
-      "radius": 4,
-      "objective": "sn_the_debt",
-      "scales": true,
-      "rescale_kits": true,
-      "stars": true,
-      "tune": {
-        "health": 0.85,
-        "damage": 0.5
-      }
-    },
-    "sn_the_farm": {
-      "zone": "Eastern Hillsbrad",
-      "level": 30,
-      "waves": [
-        [
-          "Syndicate Bandit",
-          "Syndicate Bandit",
-          "Syndicate Spellbinder"
-        ],
-        [
-          "Syndicate Bandit",
-          "Syndicate Spellbinder",
-          "Syndicate Bandit"
-        ],
-        [
-          "Captain Rhosk"
-        ]
-      ],
-      "where": "the gate of the Harrow farm",
-      "intro": "They stop at the gate. \"Which one of you is it?\" Rhosk calls out. \"Me,\" says Wendel, and he walks straight out toward them with his hands empty.",
-      "between": [
-        "Wendel's still talking. He's telling Rhosk about a siege, and it's one of yours, and he's got the ending wrong. Nobody's looking at you at all.",
-        "\"That's not him,\" says Rhosk, and he turns round, and he sees you."
-      ],
-      "won": "It's quiet, and a door opens in the farmhouse, and you can smell onions.",
-      "at": [
-        64,
-        40
-      ],
-      "radius": 4,
-      "objective": "sn_the_farm",
-      "scales": true,
-      "rescale_kits": true,
-      "stars": true,
-      "tune": {
-        "health": 1.1,
-        "damage": 2.0
-      }
-    },
-    "sn_the_gunner": {
-      "zone": "Northern Tanaris",
-      "level": 43,
-      "waves": [
-        [
-          "Drownbell Deckhand",
-          "Drownbell Powdermonkey",
-          "Drownbell Deckhand"
-        ],
-        [
-          "Marl Oxley, Gunner of the Drownbell"
-        ]
-      ],
-      "where": "the beach where the guns are drying",
-      "intro": "He's telling it again. He holds his arms out for the range, and he shuts one eye, and he does the noise, and somebody laughs. Then he sees who they're not laughing at.",
-      "between": [
-        "\"You're dead,\" says Oxley. He's backed up against the gun. \"I put you down myself. I saw the light go out.\""
-      ],
-      "won": "The gun goes over on its side in the sand, and the next wave comes up and fills it.",
-      "at": [
-        222,
-        64
-      ],
-      "radius": 4,
-      "objective": "sn_the_gunner",
-      "scales": true,
-      "rescale_kits": true,
-      "stars": true,
-      "tune": {
-        "health": 1.2,
-        "damage": 1.8
-      }
-    },
-    "sn_the_wall": {
-      "zone": "Eastern Plaguelands East",
-      "level": 55,
-      "waves": [
-        [
-          "Darrowshire Ghoul",
-          "Darrowshire Ghoul",
-          "Scar Bone Construct"
-        ],
-        [
-          "Scar Bone Construct",
-          "Darrowshire Ghoul",
-          "Darrowshire Ghoul",
-          "Darrowshire Ghoul"
-        ],
-        [
-          "Old Hungry, Who Walks in the Middle"
-        ]
-      ],
-      "where": "the low place in the wall",
-      "intro": "They come up the bank without any noise. The girl looks along the line, and she counts. \"Ten,\" she says, as if that settles it.",
-      "between": [
-        "Somebody asks if that was all of them, and the tauren says that it wasn't.",
-        "The rest of them have stopped, and they're moving apart to let it through. The old man from the well opens his eyes. \"Oh, that's ugly,\" he says, quite cheerfully."
-      ],
-      "won": "There's nothing left coming up the bank. All along the low place people are looking to the left and the right of them, and counting.",
-      "at": [
-        137,
-        67
-      ],
-      "radius": 4,
-      "objective": "sn_the_wall",
-      "scales": true,
-      "rescale_kits": true,
-      "stars": true,
-      "tune": {
-        "health": 1.2,
-        "damage": 1.9
-      }
-    },
-    "sn_the_toll": {
-      "zone": "Eastern Plaguelands East",
-      "level": 60,
-      "waves": [
-        [
-          "Tyr's Hand Marksman",
-          "Tyr's Hand Houndmaster",
-          "Tyr's Hand Crusader"
-        ],
-        [
-          "Tyr's Hand Crusader",
-          "Tyr's Hand Marksman",
-          "Tyr's Hand Crusader",
-          "Tyr's Hand Houndmaster"
-        ],
-        [
-          "Garrick Sloane, Who Wasn't"
-        ]
-      ],
-      "where": "the chain across the south road",
-      "intro": "\"There's a toll,\" says the man at the chain, and he points up at the board. Then he reads it, and he looks at you, and he looks at the two hundred people on the hill behind you.",
-      "between": [
-        "\"It's only a name!\" Sloane shouts, from the back of them. \"Anybody can have it!\" \"Yes,\" says Marisol. \"That's what it's for.\"",
-        "He's run out of people to stand behind. He takes his coat off, and he folds it, and he picks up a very large sword."
-      ],
-      "won": "He sits down in the road. The first of them's coming down the hill, and she stops in front of him, and she tells him who she is.",
-      "at": [
-        137,
-        67
-      ],
-      "radius": 4,
-      "objective": "sn_the_toll",
-      "scales": true,
-      "rescale_kits": true,
-      "stars": true,
-      "tune": {
-        "health": 1.5,
-        "damage": 2.8
-      }
-    },
     "ash_the_chains": {
       "zone": "Desolace North",
       "at": [
@@ -9528,105 +9234,366 @@
         "damage": 1.6
       }
     },
-    "fr_the_rent": {
-      "zone": "Badlands South",
-      "level": 46,
+    "cb_wa_point_raid": {
+      "zone": "West Azshara",
+      "at": [
+        31,
+        154
+      ],
+      "radius": 3,
+      "level": 58,
+      "scales": false,
       "waves": [
         [
-          "Shadowforge Warrior",
-          "Shadowforge Flame Keeper",
-          "Shadowforge Ambusher"
+          "Haldarr Rogue",
+          "Haldarr Trickster",
+          "Haldarr Rogue"
         ],
         [
-          "Quartermaster Skarn Emberledger",
-          "Shadowforge Flame Keeper"
+          "Haldarr Felsworn",
+          "Haldarr Felsworn",
+          "Haldarr Trickster"
+        ],
+        [
+          "Forlorn Doomguard",
+          "Haldarr Felsworn",
+          "Haldarr Rogue"
         ]
       ],
-      "where": "the road outside Kargath",
-      "intro": "She's got a pencil behind each ear, and she's brought a set of scales with her on a trolley. \"With the interest,\" says Skarn Emberledger, \"it comes to one canyon.\"",
+      "intro": "The lumber stacks at Talrendis Point loom in the dark, and the first satyrs come over them laughing. More are coming up the beach behind them.",
       "between": [
-        "\"I'm adding that on,\" she says. She licks the pencil, she writes three names down, and then she takes a hammer off the trolley."
+        "The rogues fall back and the felsworn come forward, brands glowing, chanting to something on the Forlorn Ridge.",
+        "A doomguard steps out of a burst of green fire, bought and paid for, and the last of the felsworn rally to it."
       ],
-      "won": "The scales have tipped over. She picks up one of the little weights and looks at it, and then she puts it in her pocket and goes home.",
+      "won": "The beach is quiet, the lumber is still stacked and the satyrs that ran are running a long way. Talrendis Point holds.",
+      "objective": "cb_wa_point_raid",
+      "where": "the lumber stacks at Talrendis Point",
+      "callboard": true
+    },
+    "cb_dw_ravine_raid": {
+      "zone": "Deadwind West",
       "at": [
-        16,
-        60
+        56,
+        37
+      ],
+      "radius": 3,
+      "level": 58,
+      "scales": false,
+      "waves": [
+        [
+          "Grosh'gok Brute",
+          "Grosh'gok Two-Face",
+          "Grosh'gok Brute"
+        ],
+        [
+          "Grosh'gok Sore-Shaman",
+          "Chained Mauler",
+          "Grosh'gok Two-Face"
+        ],
+        [
+          "Chained Mauler",
+          "Grosh'gok Brute",
+          "Grosh'gok Sore-Shaman"
+        ]
+      ],
+      "intro": "The ravine narrows to a gap you could hold with a handful of people, and the first Grosh'gok come round the bend roaring.",
+      "between": [
+        "The brutes fall back, and the shamans come up behind the chained maulers, dragging them on their chains.",
+        "One last push comes round the bend, maulers off their chains and the shamans howling behind them."
+      ],
+      "won": "The ravine's full of quiet, and what's left of the raid is running back to the compound. The Crossing's safe for another night.",
+      "objective": "cb_dw_ravine_raid",
+      "where": "the mouth of Deadwind Ravine",
+      "callboard": true
+    },
+    "cb_de_rupture_fence": {
+      "zone": "Deadwind East",
+      "at": [
+        151,
+        95
+      ],
+      "radius": 3,
+      "level": 59,
+      "scales": false,
+      "waves": [
+        [
+          "Bloated Walker",
+          "Bloated Walker",
+          "Gorge Slagcrawler"
+        ],
+        [
+          "Fused Mass",
+          "Bloated Walker",
+          "Gorge Slagcrawler"
+        ],
+        [
+          "Many-Armed Thing",
+          "Fused Mass",
+          "Bloated Walker"
+        ]
+      ],
+      "intro": "The sample team kneels at the fence with their jars, and the first bloated walkers lurch out of the glow toward them.",
+      "between": [
+        "The walkers go down, and the fused masses roll out of the glow after them, slow and heavy.",
+        "The ground shakes, and a many-armed thing hauls itself up out of the glow, the last of them at its back."
+      ],
+      "won": "The team seals its last jar and stands up. Nothing else comes out of the glow. They walk back to the Watch with every sample and every hand.",
+      "objective": "cb_de_rupture_fence",
+      "where": "the fence at the Rupture",
+      "callboard": true
+    },
+    "rnd_other_half": {
+      "zone": "The Round Road",
+      "at": [
+        50,
+        62
+      ],
+      "radius": 5,
+      "level": 24,
+      "waves": [
+        [
+          "River Child",
+          "River Child"
+        ],
+        [
+          "Gorge Salamander",
+          "River Child",
+          "River Child"
+        ],
+        [
+          "River Child",
+          "River Child",
+          "Gorge Salamander",
+          "River Child"
+        ]
+      ],
+      "where": "the near end of the vine bridge",
+      "intro": "The old bridge is down. It's lying in the river like a dropped ribbon, and there's one new vine across, and there are nineteen people on it, tying knots with their feet over nothing. \"Don't let anything pull it,\" says Yoshio. Down in the green water a lot of small round heads have come up to look.",
+      "between": [
+        "\"That's the second line!\" They're singing, out there. It's how they keep the knots in time, and there's a troll's voice in it, a bit behind, getting the words wrong.",
+        "One of the river children has stopped at the edge of the bank. He's holding on to a loose end. He looks at it, and he looks at you, and he hands it up to somebody, very carefully, so as not to spill. The others haven't noticed."
+      ],
+      "won": "Yoshio walks out to the middle. He jumps, once, with both feet. The whole thing swings out over the gorge and comes back, and nineteen people breathe out.\n\n\"There,\" he says. \"It's twelve hundred years old.\"",
+      "objective": "rnd_other_half"
+    },
+    "rnd_all_of_them": {
+      "zone": "The Round Road",
+      "at": [
+        168,
+        150
+      ],
+      "radius": 6,
+      "level": 25,
+      "waves": [
+        [
+          "Walker With No Face",
+          "Walker With No Face"
+        ],
+        [
+          "Lantern That Got Up",
+          "Walker With No Face",
+          "Lantern That Got Up"
+        ],
+        [
+          "Walker With No Face",
+          "Lantern That Got Up",
+          "Walker With No Face",
+          "Walker With No Face"
+        ]
+      ],
+      "where": "the bottom of the Steps",
+      "intro": "They've all come up from the garden. There are eleven hundred of them, in white, and you can hear the little bells. The Abbot's at the front in his good sandals. He's looking at the place where you said that the steps were, and he can't see a thing, and he's lifted his foot up anyway.",
+      "between": [
+        "\"I'm standing on something,\" says the Abbot. He sounds about six years old. \"I'm standing on something, and it isn't there.\" Behind him somebody's started to cry, and they've started to push.",
+        "Mori's got the flag up. \"Two at a time, please, ladies and gentlemen! Mind the gentleman's staff!\" Not one of them can see it, and they're all going up."
+      ],
+      "won": "It takes the whole of the afternoon. They go past you in twos, up into the cloud, and every one of them bobs their head to you as they go by. You can hear the bells for a long time after you can't see them.\n\nLinnea's the last one. She stops with one foot on the bottom step. \"I haven't decided yet,\" she says, and she goes up.",
+      "objective": "rnd_all_of_them"
+    },
+    "sn_the_debt": {
+      "zone": "Central Barrens",
+      "level": 14,
+      "waves": [
+        [
+          "Road Bandit",
+          "Bandit Cutthroat"
+        ],
+        [
+          "Road Bandit",
+          "Bandit Cutthroat",
+          "Haddo the Collector"
+        ]
+      ],
+      "where": "the road outside Ratchet",
+      "intro": "\"You haven't got the mustache,\" says Haddo. He looks at his piece of paper, and he looks at you. \"But you answered to the name, so I expect you'll do.\"",
+      "between": [
+        "\"That's extra,\" says Haddo, looking at the two on the ground, and he twists the top of the stick. It comes off, and there's a blade in it."
+      ],
+      "won": "His paper's blown out of his hand. It says forty gold, and under that somebody's written \"for the boy's mother\", and it's been crossed out as if it didn't matter.",
+      "at": [
+        271,
+        270
       ],
       "radius": 4,
-      "objective": "fr_the_rent",
+      "objective": "sn_the_debt",
       "scales": true,
       "rescale_kits": true,
       "stars": true,
       "tune": {
-        "health": 0.95,
-        "damage": 0.95
+        "health": 0.85,
+        "damage": 0.5
       }
     },
-    "fr_the_likeness": {
-      "zone": "Southern Stranglethorn",
-      "level": 42,
+    "sn_the_farm": {
+      "zone": "Eastern Hillsbrad",
+      "level": 30,
       "waves": [
         [
-          "Bloodsail Bosun",
-          "Bloodsail Cannoneer",
-          "Bloodsail Swab"
+          "Syndicate Bandit",
+          "Syndicate Bandit",
+          "Syndicate Spellbinder"
         ],
         [
-          "Corrie Vance, Who's You"
+          "Syndicate Bandit",
+          "Syndicate Spellbinder",
+          "Syndicate Bandit"
+        ],
+        [
+          "Captain Rhosk"
         ]
       ],
-      "where": "the cape road, outside Booty Bay",
-      "intro": "She's halfway through telling them about the ogre when she sees you. She's wearing your old armor, or something very like it. \"Oh, bother,\" she says. \"Lads, there's an impostor.\"",
+      "where": "the gate of the Harrow farm",
+      "intro": "They stop at the gate. \"Which one of you is it?\" Rhosk calls out. \"Me,\" says Wendel, and he walks straight out toward them with his hands empty.",
       "between": [
-        "\"I've been practicing this bit,\" says the woman who says that she's you, and she does the thing with her sword that you do. It's quite good. She's a bit slow on the turn."
+        "Wendel's still talking. He's telling Rhosk about a siege, and it's one of yours, and he's got the ending wrong. Nobody's looking at you at all.",
+        "\"That's not him,\" says Rhosk, and he turns round, and he sees you."
       ],
-      "won": "\"All right, all right, you do it better!\" She's sitting in the road with her hands up, laughing. \"You drop your shoulder. I'd never have got that from the stories.\"",
+      "won": "It's quiet, and a door opens in the farmhouse, and you can smell onions.",
       "at": [
-        41,
-        141
+        64,
+        40
       ],
       "radius": 4,
-      "objective": "fr_the_likeness",
+      "objective": "sn_the_farm",
       "scales": true,
       "rescale_kits": true,
       "stars": true,
       "tune": {
         "health": 1.1,
-        "damage": 1.25
+        "damage": 2.0
       }
     },
-    "kr_the_drumhead": {
-      "zone": "The Ascendant Bastions",
-      "level": 57,
+    "sn_the_gunner": {
+      "zone": "Northern Tanaris",
+      "level": 43,
       "waves": [
         [
-          "Bastion Legionary",
-          "Ascendancy Storm Caller",
-          "Causeway Construct Hound"
+          "Drownbell Deckhand",
+          "Drownbell Powdermonkey",
+          "Drownbell Deckhand"
         ],
         [
-          "Provost Isaura Venn",
-          "Bastion Shield Drone"
+          "Marl Oxley, Gunner of the Drownbell"
         ]
       ],
-      "where": "the causeway, outside the road to Aurelion",
-      "intro": "There are two drums, and a very young man standing between them with no gloves on. The Provost's got a paper in her hand, and she's smoothing it flat. \"We've an audience,\" says Isaura Venn. \"I'd hoped for one.\"",
+      "where": "the beach where the guns are drying",
+      "intro": "He's telling it again. He holds his arms out for the range, and he shuts one eye, and he does the noise, and somebody laughs. Then he sees who they're not laughing at.",
       "between": [
-        "\"You'll do as well as he would,\" she says, and she hands the paper to a drummer, and she draws. Behind her the young man looks at the open road, and then he runs."
+        "\"You're dead,\" says Oxley. He's backed up against the gun. \"I put you down myself. I saw the light go out.\""
       ],
-      "won": "One of the drums has rolled off the edge. It booms every time that it hits something, all the way down, for a very long time.",
+      "won": "The gun goes over on its side in the sand, and the next wave comes up and fills it.",
       "at": [
-        18,
-        206
+        222,
+        64
       ],
       "radius": 4,
-      "objective": "kr_the_drumhead",
+      "objective": "sn_the_gunner",
       "scales": true,
       "rescale_kits": true,
       "stars": true,
       "tune": {
-        "health": 1.0,
-        "damage": 1.0
+        "health": 1.2,
+        "damage": 1.8
+      }
+    },
+    "sn_the_wall": {
+      "zone": "Eastern Plaguelands East",
+      "level": 55,
+      "waves": [
+        [
+          "Darrowshire Ghoul",
+          "Darrowshire Ghoul",
+          "Scar Bone Construct"
+        ],
+        [
+          "Scar Bone Construct",
+          "Darrowshire Ghoul",
+          "Darrowshire Ghoul",
+          "Darrowshire Ghoul"
+        ],
+        [
+          "Old Hungry, Who Walks in the Middle"
+        ]
+      ],
+      "where": "the low place in the wall",
+      "intro": "They come up the bank without any noise. The girl looks along the line, and she counts. \"Ten,\" she says, as if that settles it.",
+      "between": [
+        "Somebody asks if that was all of them, and the tauren says that it wasn't.",
+        "The rest of them have stopped, and they're moving apart to let it through. The old man from the well opens his eyes. \"Oh, that's ugly,\" he says, quite cheerfully."
+      ],
+      "won": "There's nothing left coming up the bank. All along the low place people are looking to the left and the right of them, and counting.",
+      "at": [
+        137,
+        67
+      ],
+      "radius": 4,
+      "objective": "sn_the_wall",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 1.2,
+        "damage": 1.9
+      }
+    },
+    "sn_the_toll": {
+      "zone": "Eastern Plaguelands East",
+      "level": 60,
+      "waves": [
+        [
+          "Tyr's Hand Marksman",
+          "Tyr's Hand Houndmaster",
+          "Tyr's Hand Crusader"
+        ],
+        [
+          "Tyr's Hand Crusader",
+          "Tyr's Hand Marksman",
+          "Tyr's Hand Crusader",
+          "Tyr's Hand Houndmaster"
+        ],
+        [
+          "Garrick Sloane, Who Wasn't"
+        ]
+      ],
+      "where": "the chain across the south road",
+      "intro": "\"There's a toll,\" says the man at the chain, and he points up at the board. Then he reads it, and he looks at you, and he looks at the two hundred people on the hill behind you.",
+      "between": [
+        "\"It's only a name!\" Sloane shouts, from the back of them. \"Anybody can have it!\" \"Yes,\" says Marisol. \"That's what it's for.\"",
+        "He's run out of people to stand behind. He takes his coat off, and he folds it, and he picks up a very large sword."
+      ],
+      "won": "He sits down in the road. The first of them's coming down the hill, and she stops in front of him, and she tells him who she is.",
+      "at": [
+        137,
+        67
+      ],
+      "radius": 4,
+      "objective": "sn_the_toll",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 1.5,
+        "damage": 2.8
       }
     },
     "sr_the_count": {
@@ -9731,72 +9698,71 @@
         "damage": 0.8
       }
     },
-    "mr_the_deed": {
-      "zone": "Eastern Hillsbrad",
-      "level": 27,
+    "fr_the_rent": {
+      "zone": "Badlands South",
+      "level": 46,
       "waves": [
         [
-          "Syndicate Bandit",
-          "Syndicate Bandit",
-          "Syndicate Spellbinder"
+          "Shadowforge Warrior",
+          "Shadowforge Flame Keeper",
+          "Shadowforge Ambusher"
         ],
         [
-          "Durnholde Watchman",
-          "Syndicate Spellbinder",
-          "Edric Vaun, Who Had the Papers"
+          "Quartermaster Skarn Emberledger",
+          "Shadowforge Flame Keeper"
         ]
       ],
-      "where": "the road outside Tarren Mill",
-      "intro": "He's brought a folding desk. He's set it up in the middle of the road, and he's got the deed on it with a stone at each corner. \"I'd like it noted,\" he says, \"that I asked nicely.\"",
+      "where": "the road outside Kargath",
+      "intro": "She's got a pencil behind each ear, and she's brought a set of scales with her on a trolley. \"With the interest,\" says Skarn Emberledger, \"it comes to one canyon.\"",
       "between": [
-        "\"You'll be hearing from me about the wages,\" says Edric Vaun, looking at the men on the ground. He takes his spectacles off, and he folds them up, and he turns out to have a mace."
+        "\"I'm adding that on,\" she says. She licks the pencil, she writes three names down, and then she takes a hammer off the trolley."
       ],
-      "won": "The desk's gone over. The deed blows across the road and fetches up against the wheel of a hay cart, and nobody goes after it.",
+      "won": "The scales have tipped over. She picks up one of the little weights and looks at it, and then she puts it in her pocket and goes home.",
       "at": [
-        64,
-        40
+        16,
+        60
       ],
       "radius": 4,
-      "objective": "mr_the_deed",
+      "objective": "fr_the_rent",
       "scales": true,
       "rescale_kits": true,
       "stars": true,
       "tune": {
-        "health": 1.0,
-        "damage": 1.15
+        "health": 0.95,
+        "damage": 0.95
       }
     },
-    "mr_the_warden": {
-      "zone": "Arathi Central",
-      "level": 35,
+    "fr_the_likeness": {
+      "zone": "Southern Stranglethorn",
+      "level": 42,
       "waves": [
         [
-          "Bound Sentinel",
-          "Ring Wisp",
-          "Bound Sentinel"
+          "Bloodsail Bosun",
+          "Bloodsail Cannoneer",
+          "Bloodsail Swab"
         ],
         [
-          "Dunmog, Who Was Given the Ring"
+          "Corrie Vance, Who's You"
         ]
       ],
-      "where": "the stones on the road outside Hammerfall",
-      "intro": "He's very big, and he's holding a stone in each hand as if they were buckets. There's light coming out between his teeth. \"Dunmog sorry,\" he says. \"It make Dunmog stand up straight.\"",
+      "where": "the cape road, outside Booty Bay",
+      "intro": "She's halfway through telling them about the ogre when she sees you. She's wearing your old armor, or something very like it. \"Oh, bother,\" she says. \"Lads, there's an impostor.\"",
       "between": [
-        "The little lights all go into him, one after another, and he makes a small noise each time. \"Is a lot,\" says Dunmog. \"Please hit Dunmog now.\""
+        "\"I've been practicing this bit,\" says the woman who says that she's you, and she does the thing with her sword that you do. It's quite good. She's a bit slow on the turn."
       ],
-      "won": "It goes out of him all at once, straight up, like a flock of birds. He sits down in the road with a bump. \"Oh,\" says Dunmog. \"Is quiet in there now.\"",
+      "won": "\"All right, all right, you do it better!\" She's sitting in the road with her hands up, laughing. \"You drop your shoulder. I'd never have got that from the stories.\"",
       "at": [
-        151,
-        63
+        41,
+        141
       ],
       "radius": 4,
-      "objective": "mr_the_warden",
+      "objective": "fr_the_likeness",
       "scales": true,
       "rescale_kits": true,
       "stars": true,
       "tune": {
-        "health": 1.0,
-        "damage": 1.4
+        "health": 1.1,
+        "damage": 1.25
       }
     },
     "hr_the_borrowed_one": {
@@ -9867,6 +9833,40 @@
         "damage": 1.0
       }
     },
+    "kr_the_drumhead": {
+      "zone": "The Ascendant Bastions",
+      "level": 57,
+      "waves": [
+        [
+          "Bastion Legionary",
+          "Ascendancy Storm Caller",
+          "Causeway Construct Hound"
+        ],
+        [
+          "Provost Isaura Venn",
+          "Bastion Shield Drone"
+        ]
+      ],
+      "where": "the causeway, outside the road to Aurelion",
+      "intro": "There are two drums, and a very young man standing between them with no gloves on. The Provost's got a paper in her hand, and she's smoothing it flat. \"We've an audience,\" says Isaura Venn. \"I'd hoped for one.\"",
+      "between": [
+        "\"You'll do as well as he would,\" she says, and she hands the paper to a drummer, and she draws. Behind her the young man looks at the open road, and then he runs."
+      ],
+      "won": "One of the drums has rolled off the edge. It booms every time that it hits something, all the way down, for a very long time.",
+      "at": [
+        18,
+        206
+      ],
+      "radius": 4,
+      "objective": "kr_the_drumhead",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 1.0,
+        "damage": 1.0
+      }
+    },
     "xr_the_hat": {
       "zone": "The Unfinished Hills",
       "level": 61,
@@ -9899,6 +9899,74 @@
       "tune": {
         "health": 1.0,
         "damage": 1.5
+      }
+    },
+    "mr_the_deed": {
+      "zone": "Eastern Hillsbrad",
+      "level": 27,
+      "waves": [
+        [
+          "Syndicate Bandit",
+          "Syndicate Bandit",
+          "Syndicate Spellbinder"
+        ],
+        [
+          "Durnholde Watchman",
+          "Syndicate Spellbinder",
+          "Edric Vaun, Who Had the Papers"
+        ]
+      ],
+      "where": "the road outside Tarren Mill",
+      "intro": "He's brought a folding desk. He's set it up in the middle of the road, and he's got the deed on it with a stone at each corner. \"I'd like it noted,\" he says, \"that I asked nicely.\"",
+      "between": [
+        "\"You'll be hearing from me about the wages,\" says Edric Vaun, looking at the men on the ground. He takes his spectacles off, and he folds them up, and he turns out to have a mace."
+      ],
+      "won": "The desk's gone over. The deed blows across the road and fetches up against the wheel of a hay cart, and nobody goes after it.",
+      "at": [
+        64,
+        40
+      ],
+      "radius": 4,
+      "objective": "mr_the_deed",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 1.0,
+        "damage": 1.15
+      }
+    },
+    "mr_the_warden": {
+      "zone": "Arathi Central",
+      "level": 35,
+      "waves": [
+        [
+          "Bound Sentinel",
+          "Ring Wisp",
+          "Bound Sentinel"
+        ],
+        [
+          "Dunmog, Who Was Given the Ring"
+        ]
+      ],
+      "where": "the stones on the road outside Hammerfall",
+      "intro": "He's very big, and he's holding a stone in each hand as if they were buckets. There's light coming out between his teeth. \"Dunmog sorry,\" he says. \"It make Dunmog stand up straight.\"",
+      "between": [
+        "The little lights all go into him, one after another, and he makes a small noise each time. \"Is a lot,\" says Dunmog. \"Please hit Dunmog now.\""
+      ],
+      "won": "It goes out of him all at once, straight up, like a flock of birds. He sits down in the road with a bump. \"Oh,\" says Dunmog. \"Is quiet in there now.\"",
+      "at": [
+        151,
+        63
+      ],
+      "radius": 4,
+      "objective": "mr_the_warden",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 1.0,
+        "damage": 1.4
       }
     }
   }
