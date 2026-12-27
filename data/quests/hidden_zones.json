@@ -9680,13 +9680,17 @@
           "required_level": 58,
           "weapon_type": "dagger",
           "primary_stats": {
-            "strength": 23,
-            "agility": 23
+            "strength": 16,
+            "agility": 16
           },
           "weapon_damage_min": 116,
           "weapon_damage_max": 157,
           "attack_speed": 1.9,
-          "label": "Dagger (Agi/Crit)"
+          "label": "Dagger (Agi/Crit)",
+          "secondary_stats": {
+            "crit_chance_physical": 10,
+            "hit_rating": 9
+          }
         },
         {
           "name": "Pride Hauberk",

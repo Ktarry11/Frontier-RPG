@@ -752,10 +752,13 @@
           "rarity": "rare",
           "required_level": 47,
           "primary_stats": {
-            "strength": 14,
-            "agility": 14
+            "strength": 9,
+            "agility": 9
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 15,
+            "crit_chance_physical": 5
+          },
           "armor_type": "leather",
           "armor_value": 113,
           "stat_template": "agi_physical"

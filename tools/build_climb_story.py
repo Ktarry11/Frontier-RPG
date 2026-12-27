@@ -37,10 +37,11 @@ import salt_roads               # noqa: E402
 import wayside                  # noqa: E402
 import upcountry                # noqa: E402
 import second_ends              # noqa: E402
+import round_again              # noqa: E402
 
 
 #: every batch of them. Each has its own prefix, its own quest file and its own block of sprite rules
-BATCHES = (second_name, first_steps_again, second_roads, middle_roads, far_roads, high_roads, sky_roads, deep_roads, odd_roads, under_roads, home_roads, long_roads, city_roads, deep_ends, wide_roads, salt_roads, wayside, upcountry, second_ends)
+BATCHES = (second_name, first_steps_again, second_roads, middle_roads, far_roads, high_roads, sky_roads, deep_roads, odd_roads, under_roads, home_roads, long_roads, city_roads, deep_ends, wide_roads, salt_roads, wayside, upcountry, second_ends, round_again)
 D = second_name
 
 Q, PRE, FILE, HEAD = ROOT / "data" / "quests", "sn_", "climb_story", "THE CLIMB'S STORY"
