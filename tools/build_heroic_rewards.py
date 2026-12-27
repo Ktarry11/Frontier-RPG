@@ -644,6 +644,8 @@ ICON_PINS = {"hb_hand_of_the_queen": "gear_inv_gauntlets_15", "hb_admirals_long_
 SEA_ICON = {"The Heart Below": "gear_epic_hx_hide_of_the_oldest_herd"}
 
 HEROIC_ONLY = {
+    "The Green Huntsman": ("bsk_the_fortieth_button", "The Fortieth Button", "ring", "armor", None, "hunter_haste",
+                            "It's off a green coat. He'd always thought that he must have lost it looking for you.", "gear_epic_hx_reserve_ring_2"),
     "The Old Woman of the Last Sheaf": ("snv_handful_from_before", "The Handful in the Middle", "neck", "armor", None, "healer_crit",
                                         "It's a few plain seeds in a twist of cloth. She'd carried them through every winter that there's been.", "gear_epic_hx_reserve_neck_1"),
     "What He'd Rather You Didn't Know": ("vdm_looked_after", "Shade Enough for Two", "back", "armor", None, "tank_block",

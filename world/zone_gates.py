@@ -70,9 +70,11 @@ ZONE_NEEDS_RAID = {z: _THUNVALD for z in (
     "Skarhavn", "The Upturned Keel", "The Salting Cellar", "The Bell Pool",          # docs/skarhavn_brief.md
     "Vidmark", "The Hollow Reeve", "Under Her Apron", "The Short One's Quarry",          # docs/vidmark_brief.md
     "Sunnavang", "The Tithe Barn", "The Mole Run", "The Turnip Cellar",          # docs/sunnavang_brief.md
+    "Barskog", "The Night Hall", "Inside the Grandmother", "The Winter Den",          # docs/barskog_brief.md
 )}
 #: what each of the ways in looks like until then
 _RAID_REFUSALS = {
+    "Barskog": "It's a stair. It goes up the side of the mountain, and every step's taller than you are. You get your fingers over the edge of the first one, and you hang there for a bit, and you drop off again. You'd want to be a good deal stronger than this. There's a long scratch in the stone, up at the top, where somebody else gave up.",
     "Sunnavang": "There's a zeppelin tied up here that hasn't got a number on it. You get as far as the ladder, and a goblin leans out. \"We go at noon,\" he says. You wait until noon. \"We go when it *clears,*\" he says, and he looks at the sky, and he pulls up the ladder. There's one very big cloud up there, and it hasn't moved all day.",
     "Skarhavn": "There's a little skiff tied up here, and a sign that says to help yourself. You take it out past the last of the lamps, and you sit there for an hour with the wind in your ears. Something very big goes by, a long way over your head. It doesn't stop.",
 }
@@ -108,6 +110,7 @@ _PRESTIGE_REFUSALS = {
 
 #: Where a player who is in a gated zone without the level for it (prestige) is put: outside its front door.
 ZONE_FALLBACK = {
+    **{z: ("Hinterlands West", 194, 26) for z in ("Barskog", "The Night Hall", "Inside the Grandmother", "The Winter Den")},
     **{z: ("Durotar", 103, 42) for z in ("Sunnavang", "The Tithe Barn", "The Mole Run", "The Turnip Cellar")},
     **{z: ("Aurelion", 222, 98) for z in ("Skarhavn", "The Upturned Keel", "The Salting Cellar", "The Bell Pool", "Vidmark", "The Hollow Reeve", "Under Her Apron", "The Short One's Quarry")},
     **{z: ("The Undelivered", 148, 16) for z in ("Erythra", "The Warmworks", "The Long Flue", "The Cold Cellar")},

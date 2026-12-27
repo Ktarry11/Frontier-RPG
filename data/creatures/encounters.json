@@ -22586,6 +22586,116 @@
           }
         }
       }
+    },
+    "Barskog": {
+      "name": "Barskog",
+      "open_zone": {
+        "name": "Barskog",
+        "creatures": {
+          "Three O'Clock Wolf": 4,
+          "Snow Lynx": 3,
+          "Birch Elk": 2,
+          "Walking Birch": 2,
+          "Snow Ape": 1
+        }
+      },
+      "subzones": {
+        "Kveldsro": {
+          "name": "Kveldsro",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Stair's Head": {
+          "name": "The Stair's Head",
+          "safe": true,
+          "creatures": {}
+        },
+        "Lamp Lane": {
+          "name": "Lamp Lane",
+          "creatures": {
+            "Three O'Clock Wolf": 5,
+            "Wick-Moth": 4,
+            "Old Half-Past-Four": 0
+          }
+        },
+        "The Root-Hole": {
+          "name": "The Root-Hole",
+          "creatures": {
+            "Snow Ape": 5,
+            "Birch Elk": 3
+          }
+        },
+        "The Elk Ford": {
+          "name": "The Elk Ford",
+          "creatures": {
+            "Birch Elk": 7,
+            "The Elk Who Holds the Ford": 0
+          }
+        },
+        "The Birch Rooms": {
+          "name": "The Birch Rooms",
+          "creatures": {
+            "Walking Birch": 6,
+            "Snow Lynx": 3,
+            "Soft Paws at the Door": 0
+          }
+        },
+        "The Huntsman's Table": {
+          "name": "The Huntsman's Table",
+          "creatures": {
+            "Rider at the Back": 5,
+            "Somebody Still Looking": 4
+          }
+        },
+        "The Stillness": {
+          "name": "The Stillness",
+          "creatures": {
+            "Somebody Still Looking": 6,
+            "Rider at the Back": 2
+          }
+        },
+        "The Long Trunk": {
+          "name": "The Long Trunk",
+          "creatures": {
+            "Snow Ape": 3,
+            "Wick-Moth": 3,
+            "Three O'Clock Wolf": 3
+          }
+        }
+      },
+      "caves": {
+        "The Night Hall": {
+          "name": "The Night Hall",
+          "creatures": {
+            "Guest at the Long Table": 4,
+            "Hound of the Hunt": 4,
+            "Rider Come In From the Dark": 4,
+            "Singer Who's Lost the Words": 4,
+            "The First Hound": 0,
+            "The Green Huntsman": 0,
+            "The Man Who Blows the Horn": 0,
+            "The Stag They've Never Caught": 0,
+            "Three Who Came In Together": 0,
+            "What Puts the Lamps Out": 0
+          }
+        },
+        "Inside the Grandmother": {
+          "name": "Inside the Grandmother",
+          "creatures": {
+            "Angry Splinter": 4,
+            "Grandmother's Beetle": 4,
+            "The Worm Who's Read Every Ring": 0
+          }
+        },
+        "The Winter Den": {
+          "name": "The Winter Den",
+          "creatures": {
+            "Dormouse With a Grudge": 4,
+            "Icicle, Dropped": 4,
+            "The She-Bear Who Was Nearly Asleep": 0
+          }
+        }
+      }
     }
   }
 }

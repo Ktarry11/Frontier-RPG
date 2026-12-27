@@ -63,28 +63,28 @@ CUTSCENES = {
     # THUNVALD'S THREE WAYS IN (docs/thunvald_cutscene_prompts.md; Kyle, 27 Dec 2026: "I want cutscenes for each"). Each plays the first time that you go that way, and it leaves you where the door does.
     "thunvald_hook": dict(
         shots=[
-            (TV + "th1_the_skiff.webp", 5.0, (0.0, 0.05, 0.85, 0.85), (0.15, 0.10, 0.85, 0.85), {}),
-            (TV + "th2_the_hook.webp", 6.0, (0.05, 0.30, 0.7, 0.7), (0.0, 0.0, 1.0, 1.0), {}),
-            (TV + "th3_hauled.webp", 4.0, (0.05, 0.12, 0.88, 0.88), (0.05, 0.0, 0.88, 0.88), {"shake": True}),
-            (TV + "th4_the_rail.webp", 7.0, (0.15, 0.25, 0.7, 0.7), (0.0, 0.0, 1.0, 1.0), {}),
+            (TV + "th1_the_skiff.webp", 6.0, (0.0, 0.04, 0.8, 0.8), (0.2, 0.14, 0.8, 0.8), {}),
+            (TV + "th2_the_hook.webp", 7.0, (0.14, 0.38, 0.6, 0.6), (0.0, 0.0, 1.0, 1.0), {}),
+            (TV + "th3_hauled.webp", 4.5, (0.1, 0.16, 0.8, 0.8), (0.1, 0.0, 0.8, 0.8), {"shake": True}),
+            (TV + "th4_the_rail.webp", 8.0, (0.34, 0.42, 0.55, 0.55), (0.0, 0.05, 1.0, 0.84), {}),
         ],
         then=None,
     ),
     "thunvald_zeppelin": dict(
         shots=[
-            (TV + "tz1_casting_off.webp", 5.0, (0.0, 0.1, 0.85, 0.85), (0.15, 0.05, 0.85, 0.85), {}),
-            (TV + "tz2_the_storm.webp", 5.0, (0.1, 0.1, 0.8, 0.8), (0.0, 0.0, 1.0, 1.0), {"shake": True}),
-            (TV + "tz3_going_down.webp", 4.0, (0.0, 0.0, 0.9, 0.9), (0.15, 0.15, 0.8, 0.8), {"shake": True}),
-            (TV + "tz4_the_field.webp", 8.0, (0.1, 0.3, 0.7, 0.7), (0.0, 0.0, 1.0, 1.0), {}),
+            (TV + "tz1_casting_off.webp", 6.0, (0.0, 0.0, 0.8, 0.8), (0.2, 0.0, 0.8, 0.8), {}),
+            (TV + "tz2_the_storm.webp", 5.5, (0.0, 0.12, 0.72, 0.72), (0.0, 0.0, 1.0, 1.0), {"shake": True}),
+            (TV + "tz3_going_down.webp", 4.5, (0.1, 0.0, 0.85, 0.85), (0.15, 0.1, 0.85, 0.85), {"shake": True, "flood_in": 1.0}),
+            (TV + "tz4_the_field.webp", 9.0, (0.16, 0.44, 0.62, 0.52), (0.0, 0.0, 1.0, 0.84), {"flood_out": 1.4}),
         ],
         then=None,
     ),
     "thunvald_stair": dict(
         shots=[
-            (TV + "ts1_the_first_step.webp", 5.0, (0.1, 0.2, 0.8, 0.8), (0.0, 0.0, 1.0, 1.0), {}),
-            (TV + "ts2_above_the_cloud.webp", 6.0, (0.0, 0.15, 0.8, 0.8), (0.2, 0.0, 0.8, 0.8), {}),
-            (TV + "ts3_the_pines.webp", 6.0, (0.1, 0.25, 0.75, 0.75), (0.1, 0.0, 0.8, 0.8), {}),
-            (TV + "ts4_the_gate.webp", 7.0, (0.0, 0.0, 1.0, 1.0), (0.2, 0.2, 0.65, 0.65), {}),
+            (TV + "ts1_the_first_step.webp", 6.5, (0.2, 0.42, 0.6, 0.52), (0.0, 0.04, 1.0, 0.84), {}),
+            (TV + "ts2_above_the_cloud.webp", 6.0, (0.0, 0.16, 0.82, 0.82), (0.18, 0.02, 0.82, 0.82), {}),
+            (TV + "ts3_the_pines.webp", 6.5, (0.18, 0.32, 0.66, 0.66), (0.14, 0.0, 0.8, 0.8), {}),
+            (TV + "ts4_the_gate.webp", 8.0, (0.0, 0.08, 1.0, 0.84), (0.21, 0.33, 0.6, 0.52), {}),
         ],
         then=None,
     ),
@@ -96,7 +96,8 @@ WAYS_IN = {("Aurelion", "Skarhavn"): "thunvald_hook", ("Durotar", "Sunnavang"): 
 #: learns it the first time any character sees the cutscene
 KEEPSAKES = {"crown": "keepsake_mural_shard",
              "mulgore_lookout": "keepsake_lookout_map",      # Keiko's Map Page (Kyle, 5 Dec 2026)
-             "mulgore_across": "keepsake_first_span_bolt"}   # A Bolt from the First Span (Act 3, 5 Dec 2026)
+             "mulgore_across": "keepsake_first_span_bolt",
+             "thunvald_hook": "keepsake_small_lantern", "thunvald_zeppelin": "keepsake_ear_of_barley", "thunvald_stair": "keepsake_pine_scale"}   # A Bolt from the First Span (Act 3, 5 Dec 2026)
 
 
 def _learn_keepsake(cid, commit=True):

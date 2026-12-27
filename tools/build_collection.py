@@ -875,6 +875,14 @@ add("keepsake_first_span_bolt", "A Bolt from the First Span", "keepsake", 0, "ep
     "col_keepsake_first_span_bolt" if (ROOT / "assets/icons/collection/col_keepsake_first_span_bolt.png").exists()
     else "qi_tablet")
 ITEMS[-1].update(found_only=True, source="cutscene:mulgore_across", art="col_keepsake_first_span_bolt")
+# THUNVALD'S THREE WAYS IN (docs/thunvald_cutscene_prompts.md, 27 Dec 2026). Their icons are cut out of Kyle's own paintings.
+for _kid, _name, _blurb, _from, _cid in (
+    ("small_lantern", "Lantern Off the Hook", "They'd tied it on for bait. It's as big as a cottage, or it was, and somebody's made you one that you can carry. Light it, and you're out on the clouds again, and there's something coming down.", "the way that you came up to Skarhavn", "thunvald_hook"),
+    ("ear_of_barley", "Beard Off the Barley", "It got stuck in your collar when you came down. It's as long as your arm. Hold it to your ear, and there's a wind, and then a good deal of shouting.", "the field that you fell in", "thunvald_zeppelin"),
+    ("pine_scale", "One Scale of a Pine Cone", "You could use it for a tray. You kept it so that somebody'd believe you. Put your hand flat on it, and you're standing at the bottom of the stair.", "the top of the giants' stair", "thunvald_stair"),
+):
+    add(f"keepsake_{_kid}", _name, "keepsake", 0, "epic", _blurb, {"from": _from, "cutscene": _cid}, f"col_keepsake_{_kid}")
+    ITEMS[-1].update(found_only=True, source=f"cutscene:{_cid}", art=f"col_keepsake_{_kid}")
 # MULGORE'S DEAD (docs/mulgore_act4_plan.md, Kyle's BK1): each of the five who fall taking Bloodhoof leaves something
 # behind, learned when the quest they fell in is turned in (world/quest_manager.turn_in_quest, source quest:<id>).
 # Keepsakes, never gear.

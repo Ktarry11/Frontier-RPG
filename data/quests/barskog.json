@@ -1,0 +1,1837 @@
+{
+  "quests": [
+    {
+      "quest_id": "bsk_in_by_three",
+      "title": "In by Three",
+      "giver_npc_id": "bsk_stair",
+      "zone": "barskog",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I'd like to stop and talk. I've thirty years of it saved up. But do you see that blue, between the trees? It wasn't there a minute ago. That's three o'clock. You've got to be in. I'll go down my own hole here, I've got a lid on it. But you want to be up at Kveldsro before the bolts go across. It's straight up Lamp Lane. You go from one lamp to the next one, and you don't step off to look at anything. I don't care how pretty it is. There are wolves come out with the dark. They're regular as a clock, we call them the Three O'Clock Wolves, and they'll be on the lane ahead of you. There's a good many of them, and you've only got little legs. So you'll have to knock down what you can't run past. There's always a lamp in the first window. You just look for that. And if it should all go very quiet, then you're to stand quite still, and you wait.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Three O'Clock Wolf",
+          "count": 8,
+          "zone": "barskog"
+        },
+        {
+          "type": "steps",
+          "zone": "barskog",
+          "label": "Get to the first lit window in Kveldsro",
+          "spots": [
+            {
+              "x": 122,
+              "y": 64,
+              "text": "It's the first house, and there's a lamp in the window. It's on the outside of the curtain. You stand there in the light of it for a second, to get your breath. You find that you feel a good deal better.\n\nThe door opens about an inch. There's an eye, a long way up. \"There's somebody *there,*\" says a voice, as if it had never happened before.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "Don't you stop and look back. I'm not saying that there's anything there. I'm just saying don't.",
+      "turn_in_text": "You got in! I didn't sleep. I lay there with my ear to the lid.\n\nThey'll be making a great fuss of you up there. They've had a bowl out on the end of that table every night for as long as there's been a table, for whoever comes. And you *came*. You don't know what that'll do to people.\n\nI've told these two. I'm not saying that they smiled. They've got nothing to do it with. But I've swept round them for thirty years, and I know when they're pleased.",
+      "next_quest_id": "bsk_end_of_the_table",
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Lane-Runner's Breeches",
+          "slot": "legs",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 14,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "healing_power": 34,
+            "mp5": 3
+          },
+          "armor_value": 185,
+          "required_level": 60,
+          "sell_price": 19369,
+          "identity": "healer",
+          "icon_id": "gear_inv_pants_wolf"
+        },
+        {
+          "name": "Lane-Runner's Pendant",
+          "slot": "neck",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 16,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 11622,
+          "identity": "agility",
+          "icon_id": "gear_inv_jewelry_amulet_05"
+        },
+        {
+          "name": "Lane-Runner's Legguards",
+          "slot": "legs",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 22
+          },
+          "secondary_stats": {
+            "healing_power": 31,
+            "crit_chance_spell": 8
+          },
+          "armor_value": 297,
+          "required_level": 60,
+          "sell_price": 19369,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_pants_10"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsk_end_of_the_table",
+      "title": "The Bowl on the End",
+      "giver_npc_id": "bsk_innkeeper",
+      "zone": "barskog",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Sit down, sit down! That bowl's yours. I've washed that bowl eleven thousand times, and it's never had a spoon in it. I've had to go and have a little cry in the pantry. You've got to understand how it is. We've got plenty. We've got a fire, and there's a whole tree to burn. And there's people out there in it with nothing, and we can't *do* anything. You can only put a bowl out, and a lamp, and hope. And then you hear that horn, and you put the bolt across, and you lie there, and you think, 'I've just shut the door on somebody.' It's not a nice thing to know about yourself. So you'll forgive us if we stare. Now, you'll be wanting to pay me, I know your sort. You can do me the one job. It's Halla, she'll not come and eat with the rest of us. She's got to sit by that window. You take her this, and stop with her for a bit. She'll like to have somebody to tell it to.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "barskog",
+          "label": "Take Halla her supper",
+          "spots": [
+            {
+              "x": 140,
+              "y": 67,
+              "text": "It's the smallest of the eleven houses. There's an old woman with her chair pulled up to the window, and she's trimming the lamp. She doesn't look round. \"You can put it down there,\" she says. \"I'll have it in a minute.\"\n\nShe looks at your reflection in the glass, and she sees how high up it comes. She puts the scissors down. \"Oh,\" she says. \"For just a second, there, you were about the right height.\"",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "Mind the step, it's icy. And don't you go any farther than the gate.",
+      "turn_in_text": "Did she eat it? She really ate *all* of it?\n\nI've been taking that woman her supper for thirty years, and I've been bringing half of it back.\n\nYou go and sit with her again, if she's asked you to. You've got a knack for it.\n\nI've put your things to dry on the hook by the fire. It's the low one. It was put in for a boy.",
+      "next_quest_id": "bsk_fifty_one_years",
+      "requires_quests": [
+        "bsk_in_by_three"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Wide-Door's Leggings",
+          "slot": "legs",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 23
+          },
+          "secondary_stats": {
+            "spell_power": 28,
+            "crit_chance_spell": 8
+          },
+          "armor_value": 92,
+          "required_level": 60,
+          "sell_price": 19369,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_pants_02"
+        },
+        {
+          "name": "Wide-Door's Legplates",
+          "slot": "legs",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 18,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 26,
+            "crit_chance_physical": 8
+          },
+          "armor_value": 445,
+          "required_level": 60,
+          "sell_price": 19369,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_pants_01"
+        },
+        {
+          "name": "Wide-Door's Wristguards",
+          "slot": "wrist",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 16
+          },
+          "secondary_stats": {
+            "spell_power": 20,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 205,
+          "required_level": 60,
+          "sell_price": 9685,
+          "identity": "storm",
+          "icon_id": "gear_inv_bracer_19"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsk_fifty_one_years",
+      "title": "He's Only Late",
+      "giver_npc_id": "bsk_lamps",
+      "zone": "barskog",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You've come back, and that's nice. People do come the once. Pull that stool over, and you'll be able to see out. That's the gate, and that's the end of the lane, and that's where I'd see him first. I've had a good long time to work it out. I've got the lamp set so that it falls just as far as the gatepost. I used to think about what I'd say to him. I had it all ready. It was quite a speech, I'd got to the end of it by the time that I was twenty. I'd shout at him a bit, and then I'd put the kettle on. I've forgotten most of it now. I think that I'd just say, 'Wipe your feet.' You can ask me about him, if you'd like to. They're all so careful with me. They say, 'your *loss*.' I didn't lose him. I know just where I was standing.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "sten",
+            "horn",
+            "lamp"
+          ]
+        }
+      ],
+      "accept_text": "I'll have to get up and do the wick at nine. You can hold the matches.",
+      "turn_in_text": "Well, I've said it now. There was a knock, and we didn't open it. I was nine years old, and I've carried that up and down these stairs ever since.\n\nDo you know, I feel lighter.\n\nThere's a woman in the village, a new one, she's very pale. She went out there when it was quiet, and she came back, and she's got a story about a *dog*. I'd like to know what she's got to say. I'd go and ask, but it's nearly nine.",
+      "next_quest_id": "bsk_stand_still",
+      "requires_quests": [
+        "bsk_end_of_the_table"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Window-Lamp Bracers",
+          "slot": "wrist",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 128,
+          "required_level": 60,
+          "sell_price": 9685,
+          "identity": "feral",
+          "icon_id": "gear_inv_bracer_09"
+        },
+        {
+          "name": "Window-Lamp Vambraces",
+          "slot": "wrist",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 10,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 308,
+          "required_level": 60,
+          "sell_price": 9685,
+          "identity": "strength",
+          "icon_id": "gear_inv_bracer_05"
+        },
+        {
+          "name": "Window-Lamp Cuffs",
+          "slot": "wrist",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "holy_spell_power": 34
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 9685,
+          "identity": "holy",
+          "icon_id": "gear_inv_bracer_14"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsk_stand_still",
+      "title": "Stand Still",
+      "giver_npc_id": "bsk_dead",
+      "zone": "barskog",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You've been sitting with Halla. I can smell the lamp oil on you. Has she got to the knock yet? She told me about that on a very bad night. I'll tell you what I haven't told them. They'd only be upset. I went out into the Stillness when it stopped, and there *were* people there. They were quite dead. One gets an eye for it. And I thought, 'Oh, well, here we go,' and I put my fists up. And they didn't want to hurt me. They wanted to know which way it was. They kept on pulling at me, they'd got hold of me by both arms. I thought that I'd come apart. And then there was a horn, and it wasn't a hunting sort of a horn at all. It was like when your mother calls you in for your tea. I'd like to be wrong. I'd like for somebody with a pulse to go and stand there, and tell me what they think. I'll lend you my candle.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "bsk_the_quiet",
+          "count": 1,
+          "label": "Stand in the Stillness when it goes quiet"
+        }
+      ],
+      "accept_text": "Don't run, whatever happens. That's how they all got there.",
+      "turn_in_text": "She took you by the sleeve! Look there, there's the wet.\n\nThen it isn't just me. I'm so relieved that I could sit down.\n\nIt's not a *hunt*, is it? It's never been one. That's a search party. They've been out there with a dog and a horn for goodness knows how long, and they're trying to bring everybody home.\n\nAnd we've all been barring the door.\n\nThere's a man down by the big stump who says that he was carried. They all think he's simple. You'd better go and listen to him.",
+      "next_quest_id": "bsk_late_home",
+      "requires_quests": [
+        "bsk_fifty_one_years"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Sleeve-Held Hatchet",
+          "slot": "main_hand",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "axe_1h",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 33
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 18401,
+          "identity": "hunter",
+          "icon_id": "gear_inv_axe_03",
+          "weapon_damage_min": 97,
+          "weapon_damage_max": 131,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Sleeve-Held Jerkin",
+          "slot": "chest",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 12
+          },
+          "secondary_stats": {
+            "attack_power": 34,
+            "hit_rating": 12
+          },
+          "armor_value": 185,
+          "required_level": 60,
+          "sell_price": 19369,
+          "identity": "assassin",
+          "icon_id": "gear_inv_chest_leather_07"
+        },
+        {
+          "name": "Sleeve-Held Robe",
+          "slot": "chest",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 13,
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "healing_power": 38
+          },
+          "armor_value": 92,
+          "required_level": 60,
+          "sell_price": 19369,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_46"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsk_late_home",
+      "title": "He Was Crying",
+      "giver_npc_id": "bsk_table",
+      "zone": "barskog",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You believe me? You're not only being kind? I've had a lot of people be kind. I'm fifty-eight now. I was six when it happened, and I told everybody, and they gave me hot milk. My mother made me promise not to say it any more, since it frightened Halla. So I come here in the evenings. This is where they sit down for a rest. That's what the stump's for. You can see that there've been people at it, there's a mark on it where he puts his cup. I bring them a bit of bread, sometimes, and it's always gone in the morning. It might be the birds. I've never had the nerve to stop and see. I run home at half past two like everybody else, and I put my bolts across, and I'm ashamed of myself. You ask me anything you like. I remember all of it. It's the only thing that's ever happened to me.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "coat",
+            "count",
+            "door"
+          ]
+        }
+      ],
+      "accept_text": "Would you like some of the bread? It's only their second best.",
+      "turn_in_text": "It's thirty-nine, every single time. He's been stood out there doing that sum since before there was a village.\n\nI've often wondered who it was. The one that he couldn't find. You'd think that there'd be a stone or something.\n\nThere's Eydis, over in the birches. They've put up a tree for everybody who ever got lost, with a name on, and it goes right back to the start. She'll know who the forty were.\n\nYou'd better take her something to go on, though. She's very exact.",
+      "next_quest_id": "bsk_forty_names",
+      "requires_quests": [
+        "bsk_stand_still"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Late-Home's Hauberk",
+          "slot": "chest",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 26
+          },
+          "secondary_stats": {
+            "attack_power": 23,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 297,
+          "required_level": 60,
+          "sell_price": 19369,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_chest_chain_05"
+        },
+        {
+          "name": "Late-Home's Breastplate",
+          "slot": "chest",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 29
+          },
+          "secondary_stats": {
+            "defense_rating": 15,
+            "dodge_rating": 9
+          },
+          "armor_value": 445,
+          "required_level": 60,
+          "sell_price": 19369,
+          "identity": "bulwark",
+          "icon_id": "gear_inv_chest_plate02"
+        },
+        {
+          "name": "Late-Home's Band",
+          "slot": "ring",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 16,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 11622,
+          "identity": "agility",
+          "icon_id": "gear_inv_jewelry_ring_08"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsk_forty_names",
+      "title": "Forty Names",
+      "giver_npc_id": "bsk_birch",
+      "zone": "barskog",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The first night? That's the old end, that is. The bark's come off some of those four times over. I don't guess at a name. If I put up the wrong one then that's somebody who's lost *twice*. I'll tell you how you do it, it's buttons. Everybody's got their own buttons in Barskog, you carve them for your children, and there's the house on the back. If I had a button then I could tell you whose it was to the day. So you'll have to go and get me some off the ones who are still looking. Somebody Still Looking, that's what we put on the tree when we don't know. They're at the Stillness, and round the old stump. I know that it's not a nice thing to ask. They'll hang on to you, and you'll have to be firm. But I think that they'd *want* to be told who they were. I know that I would. Get me nine, and I'll match them up against the old trees.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "bskq_button",
+          "count": 9
+        }
+      ],
+      "accept_text": "Say you're sorry when you take it. I always say sorry to them, when I'm pruning.",
+      "turn_in_text": "Let me see. That's Tveit, that's Lund. That's two of the Haug boys. That's my own *house* on there, look at that!\n\nI've got it. I've got all of them. They're all in the one row, right at the back, and they were planted on the same day. There are forty.\n\nI've read them out, and I've ticked off the ones you've brought me, and I've counted who it was that he found. And there's one tree left over. I had to scrape the moss off it.\n\nIt says, 'Hallvard, the Warden. He went to look for the others.'\n\nOh, the poor man. It's *him* that's missing. He's never counted himself.",
+      "next_quest_id": "bsk_a_place_laid",
+      "requires_quests": [
+        "bsk_late_home"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Bark-Reader's Gloves",
+          "slot": "hands",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "frost_spell_power": 34
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 12590,
+          "identity": "frost",
+          "icon_id": "gear_inv_gauntlets_03"
+        },
+        {
+          "name": "Bark-Reader's Gauntlets",
+          "slot": "hands",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 29,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 205,
+          "required_level": 60,
+          "sell_price": 12590,
+          "identity": "mail_caster",
+          "icon_id": "gear_inv_gauntlets_21"
+        },
+        {
+          "name": "Bark-Reader's Grips",
+          "slot": "hands",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 16,
+            "agility": 11
+          },
+          "secondary_stats": {
+            "dodge_rating": 8
+          },
+          "armor_value": 128,
+          "required_level": 60,
+          "sell_price": 12590,
+          "identity": "bear",
+          "icon_id": "gear_inv_gauntlets_23"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsk_a_place_laid",
+      "title": "A Place Laid",
+      "giver_npc_id": "bsk_dead",
+      "zone": "night_hall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "He forgot himself? In all of that time? I shouldn't laugh. I'm not laughing. I've just got something in what's left of my eye. Then somebody's got to go and tell him! And I know where. There's a gate in the northeast, between two trees, and there's nothing there by day. But at night there's a hall. I've stood outside of it. There was a fire, and a table, and I could see my name on a card. I didn't like to go in. I thought that I mightn't come out again. You'd come out. You've got somebody waiting up for you. They'll not let you just walk up to him, mind. There's the First Hound, she'll want to bring you back to the door. There's the Man Who Blows the Horn, and he's not used to being talked to. And there are Three Who Came In Together, and they'll each want to tell you about it. You'll have to get by them all. Be as gentle as you can.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The First Hound",
+          "count": 1,
+          "zone": "night_hall"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Man Who Blows the Horn",
+          "count": 1,
+          "zone": "night_hall"
+        },
+        {
+          "type": "kill_boss",
+          "target": "Three Who Came In Together",
+          "count": 1,
+          "zone": "night_hall"
+        }
+      ],
+      "accept_text": "Don't sit down at the table. It isn't that they'd hurt you. You'd be *comfortable*.",
+      "turn_in_text": "You've got snow on your shoulders, and it isn't melting.\n\nShe let go of your sleeve? She did it on her own? Then she thinks that you know where you're going. That's a great compliment, coming from her.\n\nHe asked you what? The man with the horn? He asked you if anybody could *hear* it?\n\nI hope that you told him. I do hope that you told him yes.",
+      "next_quest_id": "bsk_the_fortieth",
+      "requires_quests": [
+        "bsk_forty_names"
+      ],
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Night Hall's Handguards",
+          "slot": "hands",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 23,
+            "intellect": 23
+          },
+          "secondary_stats": {
+            "attack_power": 61
+          },
+          "armor_value": 784,
+          "required_level": 60,
+          "sell_price": 19425,
+          "identity": "crusader",
+          "icon_id": "gear_inv_gauntlets_05"
+        },
+        {
+          "name": "Night Hall's Shield",
+          "slot": "off_hand",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 31,
+            "strength": 11
+          },
+          "secondary_stats": {
+            "block_value": 28
+          },
+          "armor_value": 1466,
+          "required_level": 60,
+          "sell_price": 23908,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_02",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 171
+        },
+        {
+          "name": "Night Hall's Hood",
+          "slot": "head",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 28
+          },
+          "secondary_stats": {
+            "spell_power": 82,
+            "haste": 23
+          },
+          "armor_value": 199,
+          "required_level": 60,
+          "sell_price": 23908,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_helmet_34"
+        }
+      ],
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "bsk_the_fortieth",
+      "title": "The Fortieth",
+      "giver_npc_id": "bsk_lamps",
+      "zone": "night_hall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've heard about it. Constance came and told me. I'd to sit down on the stairs. Fifty-one years I've been frightened of that horn. I've been lying here, and I've been going over it. There was a knock, and it was a small one. He'd *brought* him. That man had come all of that way in the snow, and he'd got my brother by the hand, and he'd brought him to his own door. And we had our backs against it. I'm not going to cry about it now. I've got things to do. You go back in there, and you find him. They call him the Green Huntsman. He'll have a white stag by him, with lights on its horns, that's what they follow, and you'll not get near him with that in the way. You tell him to count again. You tell him to start with himself. And when you've done that, then you say that Halla's got the lamp lit, and that it's *open*.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Stag They've Never Caught",
+          "count": 1,
+          "zone": "night_hall"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Green Huntsman",
+          "count": 1,
+          "zone": "night_hall"
+        }
+      ],
+      "accept_text": "I've got to go and see Arnulf. He's not going to like it. I'm going to take the big spoon.",
+      "turn_in_text": "What did he do? Did he do it?\n\nHe put his hand on his own chest. And he said, '*Forty.*'\n\nAnd then he sat down.\n\nI expect that he was tired. I'd be tired.\n\nI've been to all eleven houses. I've said my piece. I told them about the knock, I said it out loud, right in the middle of the inn. You could have heard a pin. And then Arnulf got up, and he went out, and I thought, 'That's that.' You'd better go and see what he's doing. There's been a lot of banging.",
+      "next_quest_id": "bsk_three_bolts",
+      "requires_quests": [
+        "bsk_a_place_laid"
+      ],
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Huntsman's Cap",
+          "slot": "head",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 22
+          },
+          "secondary_stats": {
+            "healing_power": 84,
+            "crit_chance_spell": 22
+          },
+          "armor_value": 399,
+          "required_level": 60,
+          "sell_price": 23908,
+          "identity": "mender",
+          "icon_id": "gear_inv_helmet_13"
+        },
+        {
+          "name": "Huntsman's Cloak",
+          "slot": "back",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 23,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 58
+          },
+          "armor_value": 145,
+          "required_level": 60,
+          "sell_price": 16437,
+          "identity": "agility",
+          "icon_id": "gear_inv_misc_cape_02"
+        },
+        {
+          "name": "Huntsman's Coif",
+          "slot": "head",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 28,
+            "intellect": 28
+          },
+          "secondary_stats": {
+            "attack_power": 75
+          },
+          "armor_value": 638,
+          "required_level": 60,
+          "sell_price": 23908,
+          "identity": "earthen",
+          "icon_id": "gear_inv_helmet_10"
+        }
+      ],
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "bsk_three_bolts",
+      "title": "Three Bolts",
+      "giver_npc_id": "bsk_brother",
+      "zone": "barskog",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Hold that end. No, the other end, that's the heavy one. I've got them off mine. I thought I'd do hers next, and then I'll go along. I said to you that my father opened the door once, and that he saw who it was. I said that he never told us. Well, he *did*. He told me, right at the end. It was his brother. He'd got his arms out. And my father shut the door on him, and he put all three of them across, and he went and sat by the fire, and he never took his coat off again for as long as he lived. He was always cold. I've been a big man about it all of my life. 'Put your head under the pillow.' I've not had a night's sleep since I was thirty. I can do the doors. Orm's going to help, and it's his own bolts, so that's hard for him. But I can't tell them at the bottom of the lane. Would you do that? You go down, lamp by lamp. You tell them it's tonight.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "barskog",
+          "label": "Tell them down the length of Lamp Lane",
+          "spots": [
+            {
+              "x": 66,
+              "y": 126,
+              "text": "Snorri's there already, with his oil can. You tell him, and he stands there, and he looks down the lane, and you can see his lips going. He's counting lamps. \"I'll want more oil,\" he says. And then he says, \"I'll do the one at the Stillness as well. I'll do it *first.*\"",
+              "r": 3
+            },
+            {
+              "x": 36,
+              "y": 162,
+              "text": "There's a very small house here, set back, that you'd never noticed. An old man puts his head out. He hears you all the way to the end. \"My wife,\" he says. \"It was in the year of the big frost.\" He goes back in. After a minute, all down the front of the house, the shutters start to open.",
+              "r": 3
+            },
+            {
+              "x": 26,
+              "y": 206,
+              "text": "Kettil's got his broom out. He leans on his broom, and he looks up at the two stone men. \"They were put here to see who came,\" he says slowly. \"I'd always thought that it meant up the *stair.*\" He walks round behind them, and he looks. They've got their backs to the drop. They're both facing the wood.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "I've put the bolts in a heap. I'll make something out of them. I'll make a *gate* that hasn't got one.",
+      "turn_in_text": "That's the last of them. Eleven doors, and there's not a bolt on any of them.\n\nThere's a draft. I'd never thought of that. There's a draft right through the house, and it smells of pine.\n\nI'm more frightened than I've ever been, and I've not been cold all day. Isn't that funny?\n\nIt'll be three o'clock soon. Come and stand by me. You don't have to say anything.",
+      "next_quest_id": "bsk_eleven_lamps",
+      "requires_quests": [
+        "bsk_the_fortieth"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Bolt-Drawer's Slippers",
+          "slot": "feet",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 12
+          },
+          "secondary_stats": {
+            "nature_spell_power": 34
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 12590,
+          "identity": "nature",
+          "icon_id": "gear_inv_boots_05"
+        },
+        {
+          "name": "Bolt-Drawer's Helm",
+          "slot": "head",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13
+          },
+          "secondary_stats": {
+            "attack_power": 35,
+            "haste": 11
+          },
+          "armor_value": 377,
+          "required_level": 60,
+          "sell_price": 15495,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_helmet_46"
+        },
+        {
+          "name": "Bolt-Drawer's Greaves",
+          "slot": "feet",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 22,
+            "hit_rating": 9
+          },
+          "armor_value": 205,
+          "required_level": 60,
+          "sell_price": 12590,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_boots_plate_03"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsk_eleven_lamps",
+      "title": "Which Way It Is",
+      "giver_npc_id": "bsk_lamps",
+      "zone": "barskog",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Is my collar straight? I haven't got a glass. I gave it to Solveig, to put behind a candle. It's nearly three. I've worked out what's wrong with a lamp in a window. It says, 'We're here.' And that's all very well. But it doesn't say how you *get* here, does it? If you were out in that, and it had gone quiet, and you'd got yourself turned round, then you'd see eleven little lights, and you wouldn't know. So we're going to take them out. We're going to stand all down the lane with them, from the stair to my step, and there'll be one at every bend. Then they've only got to go from one to the next one. A child could do it. There'll be wolves after the light, and there'll be that other thing, that puts them out. I want you up at the top end, where it's narrow. I'm not going to have anybody stopping them tonight.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "bsk_eleven_doors",
+          "count": 1,
+          "label": "Keep Lamp Lane open until they've come home"
+        }
+      ],
+      "accept_text": "I've got the kettle on. I don't know what they have. I've made *everything*.",
+      "turn_in_text": "He wiped his feet.\n\nI didn't even have to tell him. He came in, and he wiped his feet, and he looked round, and he said, 'You've had a new roof.' And I'd fifty-one years of things to say to him, and I said, 'Did you get the goat?'\n\nThey don't stop for very long. They get warm, and they have a bit of soup, and they look at you. Then he puts his coat on. He says that there's always somebody else out there, and he's got a good loud whistle. So he goes.\n\nBut he comes *back*. He was in again last night. He'd put snow in my bed.\n\nI still light the lamp. It's only that I don't sit up any more. I've left it on the latch.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "bsk_three_bolts"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Lamp-Bearer's Boots",
+          "slot": "feet",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 21,
+            "crit_chance_physical": 9
+          },
+          "armor_value": 128,
+          "required_level": 60,
+          "sell_price": 12590,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_boots_03"
+        },
+        {
+          "name": "Lamp-Bearer's Sabatons",
+          "slot": "feet",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 19,
+            "strength": 13
+          },
+          "secondary_stats": {
+            "parry_rating": 9
+          },
+          "armor_value": 308,
+          "required_level": 60,
+          "sell_price": 12590,
+          "identity": "warden",
+          "icon_id": "gear_inv_boots_08"
+        },
+        {
+          "name": "Lamp-Bearer's Mantle",
+          "slot": "shoulder",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 9,
+            "spirit": 7
+          },
+          "secondary_stats": {
+            "healing_power": 38
+          },
+          "armor_value": 78,
+          "required_level": 60,
+          "sell_price": 15495,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_shoulder_05"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsk_chewed_wicks",
+      "title": "They Only Want the Light",
+      "giver_npc_id": "bsk_lane",
+      "zone": "barskog",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Did you see that? That was number four. I'd only just *done* number four. It's the moths. They come in off the wood at dusk, and they're the size of a goose. They go round and round the lamp, and they beat on the glass, and they've got it into their heads that they'd like to have it at home. So they've had the wicks out. They roll them up, and they carry them off under one arm. I've lit forty since dinner time. I don't hate them for it. If I'd nothing in my house but the dark then I'd want one too. But there's people that need that light. You thin them out for me, and get back what they've had, and I'll have the lane done by three. I want seven good wicks. If they've been chewed then it doesn't matter, you just turn them the other way up.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "bskq_wick",
+          "count": 7
+        },
+        {
+          "type": "kill",
+          "target": "Wick-Moth",
+          "count": 8,
+          "zone": "barskog"
+        }
+      ],
+      "accept_text": "Shut your mouth when you hit one. I'm telling you that for your own good.",
+      "turn_in_text": "That's the whole lane lit, and with ten minutes over! I've not had ten minutes over since I was married.\n\nI'll tell you what I did with it. I had one of the old lamps in the shed, with a crack in it. I've hung it up on a branch, a long way off, on the far side of the river. It isn't for anybody. It doesn't light up anything.\n\nYou should see them. They're so *happy*.",
+      "next_quest_id": null,
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Wick-Trimmer's Tome",
+          "slot": "off_hand",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 8,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 35
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 11622,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_8",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Wick-Trimmer's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 12,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 157,
+          "required_level": 60,
+          "sell_price": 15495,
+          "identity": "agility",
+          "icon_id": "gear_inv_shoulder_09"
+        },
+        {
+          "name": "Wick-Trimmer's Sash",
+          "slot": "waist",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 23,
+            "spell_hit_rating": 10
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10653,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_belt_28"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsk_for_a_bet",
+      "title": "The Fourth Step",
+      "giver_npc_id": "bsk_dwarf",
+      "zone": "barskog",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Let me tell you about the bet. It was me and Murgo, and we'd been hired to carry some boxes through the Hinterlands. And there's that stair. He said, 'I bet you a silver that you can't get up four of those.' So I did four. I sat on the edge, and I swung my legs, and I said, 'Pay up!' And he said, 'What can you see?' And I turned round to look, so that I could tell him. That's all I did. I turned *round*. I said, 'I'm only going to the corner.' That was nine months ago! He'll think I'm dead. Or he'll think that I've done it to get out of carrying the boxes. I can't leave now, I've not seen the river when it cracks. But I'd like him to know. He'll still be there, he's like that. He'll have built a hut. You've got a way of getting down there, haven't you? Tell him that I'm all right, and that he owes me a silver. And tell him what you can see. He did *ask*.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "hinterlands_west",
+          "label": "Find Murgo at the bottom of the giants' stair",
+          "spots": [
+            {
+              "x": 194,
+              "y": 26,
+              "text": "There's a hut at the bottom of the stair. It's quite a good one. There's an orc sitting outside of it on a stack of boxes, whittling, and he doesn't look up. \"It was the fourth step, was it?\" he says to you.\n\nYou tell him. He listens to all of it, the pine cone, and the ice, and the lamps. He's stopped whittling. When you've finished he sits there for a bit.\n\n\"Nine months,\" he says. \"I've counted those steps every morning. I got as far as the third.\" He feels in his pocket, and he gives you a silver, and it's been polished. Then he gets up, and he puts his hands flat on the first step, and he looks at the boxes. \"Nobody's going to pinch those,\" he says.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "He's got one ear. He'll say that he lost it in a war. He shut it in a door.",
+      "turn_in_text": "So he paid up! He gave you the *silver!* I was sure that he'd try to get out of it.\n\nWhat do you mean, he's coming up?\n\n...What, *now?* With his knees?\n\nI'd better go down and meet him. No, I'll stop here, and I'll wait on the top step, and I'll swing my legs. I want to see his face when he turns round.\n\nDo you think that he'd like the pine cone? I'm going to roll it over here.",
+      "next_quest_id": null,
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Bet-Winner's Spaulders",
+          "slot": "shoulder",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 33
+          },
+          "armor_value": 251,
+          "required_level": 60,
+          "sell_price": 15495,
+          "identity": "hunter",
+          "icon_id": "gear_inv_shoulder_11"
+        },
+        {
+          "name": "Bet-Winner's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 10
+          },
+          "secondary_stats": {
+            "attack_power": 28,
+            "hit_rating": 10
+          },
+          "armor_value": 377,
+          "required_level": 60,
+          "sell_price": 15495,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_shoulder_13"
+        },
+        {
+          "name": "Bet-Winner's Pendant",
+          "slot": "neck",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 30
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 11622,
+          "identity": "arcane",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsk_wasnt_there",
+      "title": "It Wasn't There a Minute Ago",
+      "giver_npc_id": "bsk_troll",
+      "zone": "barskog",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You see that tree? The white one, by the well? You keep an eye on that for me, mon. That one was over *there* when I had my breakfast. They walk about. It's only the birches. They get up in the afternoon, and they come and look in at the window. I wouldn't mind, but there's something in them that I've got to have. It's the water. You tap a birch in the spring, everybody does that. But these have got it running in the middle of *winter*, and there's nothing else in this whole country that isn't frozen solid. I had one drop on my tongue, and I could feel my toes. I'd forgotten that I'd got them! If I had a jug of that then I could do something about these people's chests. They all cough, have you heard them? They've been breathing lamp smoke since they were born. Six good measures would do it. You'll have to argue with the tree.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "bskq_sap",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Walking Birch",
+          "count": 6,
+          "zone": "barskog"
+        }
+      ],
+      "accept_text": "They're ticklish, mon. It's just under the third branch. You didn't hear it from me.",
+      "turn_in_text": "Look at that, it's *steaming*.\n\nI've made it up with a bit of honey. I took some round to old Halla first, and I said that it was for her cough. She had it, and she sat up, and she went pink. She said, 'I haven't been able to smell anything for ten years. Is that *snow?*'\n\nI'm staying the winter. My mama always said that you find out what you're for in the last place that you'd look. She never said it'd be this *cold*.",
+      "next_quest_id": null,
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Birch-Water Leggings",
+          "slot": "legs",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 18
+          },
+          "secondary_stats": {
+            "holy_spell_power": 48
+          },
+          "armor_value": 92,
+          "required_level": 60,
+          "sell_price": 19369,
+          "identity": "holy",
+          "icon_id": "gear_inv_pants_05"
+        },
+        {
+          "name": "Birch-Water Girdle",
+          "slot": "waist",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 205,
+          "required_level": 60,
+          "sell_price": 10653,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_belt_14"
+        },
+        {
+          "name": "Birch-Water Belt",
+          "slot": "waist",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 31
+          },
+          "armor_value": 128,
+          "required_level": 60,
+          "sell_price": 10653,
+          "identity": "healer",
+          "icon_id": "gear_inv_belt_03"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsk_elk_at_the_ford",
+      "title": "You Shall Go Round",
+      "giver_npc_id": "bsk_ford",
+      "zone": "barskog",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's gone flat. Did you hear? It's meant to be up *here*, and it's gone down to *there*. That's a crack. That's a crack that hasn't happened yet. It's the elk. They like to stand on it, and I don't mind that, they've got big flat feet. But there's one of them that's taken against the river. He's the old one, he holds the ford. He won't have anybody over. He gets out in the middle, where it's clear, and he puts his head down, and he *stamps*. And there's nothing under that ice! There's the ice, and there's a good long way of air. If he goes through then that's him gone, and he'll have taken the whole river with him, and my house. I've tried to tell him. I took my hat off, and I explained it. He put a hoof through my hat. You'll have to shift him. You do it from the bank side, and you do it with *light feet*.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Elk Who Holds the Ford",
+          "count": 1,
+          "zone": "barskog"
+        },
+        {
+          "type": "kill",
+          "target": "Birch Elk",
+          "count": 6,
+          "zone": "barskog"
+        }
+      ],
+      "accept_text": "If it sings out while you're on it, then lie down. Lie down flat, and spread yourself about.",
+      "turn_in_text": "Have a listen. It's come back up. That's a good clean note, that is. You could tune a harp to that.\n\nHe's gone and stood in the trees, and he's sulking. I had a look at where he'd been. He'd got it down as thin as a window. I lay on my front, and I put my face to it.\n\nThere were lights down there. There were hundreds. They were tiny little yellow ones, all in rows.\n\nThat's you, isn't it? That's where you're from. You've all got lamps in as well.",
+      "next_quest_id": null,
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Ice-Walker's Waistguard",
+          "slot": "waist",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 23,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "attack_power": 54,
+            "crit_chance_physical": 15
+          },
+          "armor_value": 784,
+          "required_level": 60,
+          "sell_price": 16437,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_belt_12"
+        },
+        {
+          "name": "Ice-Walker's Shield",
+          "slot": "off_hand",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 23
+          },
+          "secondary_stats": {
+            "spell_power": 67,
+            "haste": 19
+          },
+          "armor_value": 880,
+          "required_level": 60,
+          "sell_price": 23908,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_13",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 102
+        },
+        {
+          "name": "Ice-Walker's Cuffs",
+          "slot": "wrist",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 27,
+            "stamina": 18
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 82
+          },
+          "armor_value": 163,
+          "required_level": 60,
+          "sell_price": 14942,
+          "identity": "void",
+          "icon_id": "gear_inv_bracer_19"
+        }
+      ],
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "bsk_not_due",
+      "title": "She Wasn't Due",
+      "giver_npc_id": "bsk_root",
+      "zone": "barskog",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Put your hand on her. Go on, she won't mind. You feel that? She's still warm in the middle. They take a year to know that they're down. I've got to see to her properly. You don't just start in with a saw. You've got to go from the one end to the other, and you say what you're going to use her for, so that she'll know. She's going to be eleven roofs, and a bridge, and there'll be a cradle. It's a good end. I can't get near her! It's the apes. They've come down from the high wood, and they've got themselves all along the trunk like starlings, and they're pulling the bark off in sheets and *throwing* it. It's only that they're upset. She was their house. But they've had the ladder off me, and one of them's got my lunch, and I've a village to keep warm. Move them on for me. I'll leave them the top end. I'd already thought that they should have the top.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Snow Ape",
+          "count": 9,
+          "zone": "barskog"
+        }
+      ],
+      "accept_text": "If one of them sits on you then you go limp. They'll get bored with it.",
+      "turn_in_text": "I've been all the way along. I told her everything. It took me the whole afternoon.\n\nI'll tell you what I found when I got to the root end, though. It's all *cracked*, on the north side. It's every root. It's as if somebody'd hit the ground underneath of her with a hammer, and then they'd done it again, a bit harder.\n\nI've lived here all my life, and there's always been that thump. You don't notice it. I've been noticing it.\n\nIt never used to rattle the cups.",
+      "next_quest_id": null,
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Fallen-Wood Breeches",
+          "slot": "legs",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 13,
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "attack_power": 39
+          },
+          "armor_value": 185,
+          "required_level": 60,
+          "sell_price": 19369,
+          "identity": "feral",
+          "icon_id": "gear_inv_pants_14"
+        },
+        {
+          "name": "Fallen-Wood Band",
+          "slot": "ring",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 30
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 11622,
+          "identity": "arcane",
+          "icon_id": "gear_inv_jewelry_ring_08"
+        },
+        {
+          "name": "Fallen-Wood Legguards",
+          "slot": "legs",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 21
+          },
+          "secondary_stats": {
+            "nature_spell_power": 42,
+            "haste": 13
+          },
+          "armor_value": 297,
+          "required_level": 60,
+          "sell_price": 19369,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_07"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsk_black_ring",
+      "title": "The Black Ring",
+      "giver_npc_id": "bsk_trunk",
+      "zone": "barskog",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've got up to four hundred and eleven, and I can't go any farther. There's something in there ahead of me. It's going the same way, and it's *eating* it. There's nine hundred years in there, and nobody's ever had one of them down that was so old. I'd give my teeth to get to the middle. I want to see the black ring. There's one in every tree in Barskog, and it's as thin as a hair, and it's burned right in. It's always the same year. I've counted it back in forty stumps. Something happened, and every tree in the whole of this country stopped growing, on the one night. But they've all of them rotted out in the middle, you see, so I've never had the ring *before* it, to look at. It's in there, though. There are beetles, Grandmother's Beetles we call them, and there's a great worm that's reading its way in, and it's going to get to it first. You're small enough to go up the inside. Stop it for me. And look at that ring, and tell me what's on the other side of it.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Worm Who's Read Every Ring",
+          "count": 1,
+          "zone": "inside_the_grandmother"
+        },
+        {
+          "type": "kill",
+          "target": "Grandmother's Beetle",
+          "count": 5,
+          "zone": "inside_the_grandmother"
+        }
+      ],
+      "accept_text": "Mind the splinters. There's one in there as long as a boat.",
+      "turn_in_text": "You saw it? You *touched* it? What was there? What came before?\n\nThey're all of them as wide as your hand? They were good years. They were every one of them good years, right the way back to the seed.\n\nAnd then there's the black one. And after that they're thin.\n\nIt's when we put the chain on, isn't it? It's got to be. I did the sum twice. We've always said that it was the making of us, that year. We have a *feast*.\n\nI'm not going to write that down just yet. I'm going to sit here with my hand on her for a bit.",
+      "next_quest_id": null,
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Ring-Counter's Robe",
+          "slot": "chest",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 44
+          },
+          "secondary_stats": {
+            "frost_spell_power": 121
+          },
+          "armor_value": 235,
+          "required_level": 60,
+          "sell_price": 29885,
+          "identity": "frost",
+          "icon_id": "gear_inv_chest_cloth_11"
+        },
+        {
+          "name": "Ring-Counter's Legplates",
+          "slot": "legs",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 37,
+            "stamina": 21
+          },
+          "secondary_stats": {
+            "attack_power": 95
+          },
+          "armor_value": 1132,
+          "required_level": 60,
+          "sell_price": 29885,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Ring-Counter's Wristguards",
+          "slot": "wrist",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 28,
+            "intellect": 24
+          },
+          "secondary_stats": {
+            "attack_power": 55
+          },
+          "armor_value": 522,
+          "required_level": 60,
+          "sell_price": 14942,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_05"
+        }
+      ],
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "bsk_half_past_four",
+      "title": "He Gets There in the End",
+      "giver_npc_id": "bsk_smith",
+      "zone": "barskog",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You've met the three o'clock ones. They're only lads. There's another one that comes along after, Old Half-Past-Four, and he comes at half past four, and he's *slow*. He's older than I am. He's got about three teeth. All of the rest of them run at a thing, and if they miss it then they'll go and try something else. That's not his way. He gets your scent, and he starts to walk. I had him behind me once for eleven miles. Whenever I looked back he was just the same distance off, and he wasn't in any hurry at all. I got in, and I put the bolts across, and I sat on the floor with my back to the door. And I heard him lie down on the other side of it. He was there until the morning. I make a good bolt. I started making them *that night*. I'd like to sleep, just the once, without listening for him. He goes along Lamp Lane. You won't have to look. You just walk, and he'll turn up.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Old Half-Past-Four",
+          "count": 1,
+          "zone": "barskog"
+        }
+      ],
+      "accept_text": "Don't bother to run. It only makes you tired.",
+      "turn_in_text": "You didn't kill him. You brought him in *here*.\n\nLook at him. He's nothing but bones. He's just walked over to the fire, and he's lain down on the mat as if it was his. He's got his chin on my boot.\n\nHe wasn't hunting me, was he? He was cold. He was following me *home*.\n\nI've been sat on the one side of a door for twenty years, and he's been sat on the other. Well, I'm blowed. There's going to have to be some changes round here. Does he like cheese?",
+      "next_quest_id": null,
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Bolt-Maker's Bracers",
+          "slot": "wrist",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 26,
+            "stamina": 15
+          },
+          "secondary_stats": {
+            "attack_power": 65
+          },
+          "armor_value": 326,
+          "required_level": 60,
+          "sell_price": 14942,
+          "identity": "strength",
+          "icon_id": "gear_inv_bracer_13"
+        },
+        {
+          "name": "Bolt-Maker's Vambraces",
+          "slot": "wrist",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 45,
+            "strength": 18
+          },
+          "secondary_stats": {
+            "defense_rating": 36
+          },
+          "armor_value": 784,
+          "required_level": 60,
+          "sell_price": 14942,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_09"
+        },
+        {
+          "name": "Bolt-Maker's Gloves",
+          "slot": "hands",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 23
+          },
+          "secondary_stats": {
+            "spell_power": 67,
+            "haste": 19
+          },
+          "armor_value": 163,
+          "required_level": 60,
+          "sell_price": 19425,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_gauntlets_22"
+        }
+      ],
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "bsk_soft_paws",
+      "title": "Somebody's Had the Cream",
+      "giver_npc_id": "bsk_shop",
+      "zone": "barskog",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I'm not one to panic. But I'd like you to look at that jug. It was full last night. And the door was bolted, and it's bolted now. There's something that's been getting in. I've lain there and listened. There's no steps, it's just a sort of a *softness*, and it goes along the passage, and it goes up on the beam. Then there's a little click, and that's the lid. I got up with a candle on Tuesday, and there were two green lamps up in the roof, and soft paws going round at the door. I said, 'Who's that?' And they went out, one at a time. My aunt says it's a haunt. I say that a haunt doesn't leave hairs in the butter. It's a lynx, isn't it? It's got to be a lynx, but it's as black as your hat, and it's as big as a *bed*. I've followed it as far as the Birch Rooms. If you'd have a word with it, I'd be grateful. I don't mind sharing. It's just that I'd like to be *asked*.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Soft Paws at the Door",
+          "count": 1,
+          "zone": "barskog"
+        },
+        {
+          "type": "kill",
+          "target": "Snow Lynx",
+          "count": 5,
+          "zone": "barskog"
+        }
+      ],
+      "accept_text": "It'll be above you. Everybody looks behind them, and it's always above.",
+      "turn_in_text": "It's on the end of my bed. It was there when I woke up. It had its back to me, and it was pretending that I'd got into *its* bed.\n\nI've put a saucer down. I've cut a flap in the door. I know, with the winter coming on, but it can do the bolts anyway.\n\nI used to be scared of every creak in this house. I'd lie there going stiff. Now I hear one, and I think, 'That's only her.'\n\nI've slept right through. I didn't even hear the horn.",
+      "next_quest_id": null,
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Latch-Lifter's Tome",
+          "slot": "off_hand",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 34
+          },
+          "secondary_stats": {
+            "spell_power": 77
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 17931,
+          "identity": "caster",
+          "icon_id": "gear_inv_tome_3",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Latch-Lifter's Jerkin",
+          "slot": "chest",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 58,
+            "agility": 39
+          },
+          "secondary_stats": {
+            "dodge_rating": 30
+          },
+          "armor_value": 471,
+          "required_level": 60,
+          "sell_price": 29885,
+          "identity": "bear",
+          "icon_id": "gear_inv_chest_leather_08"
+        },
+        {
+          "name": "Latch-Lifter's Hood",
+          "slot": "head",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 38
+          },
+          "secondary_stats": {
+            "nature_spell_power": 103
+          },
+          "armor_value": 199,
+          "required_level": 60,
+          "sell_price": 23908,
+          "identity": "nature",
+          "icon_id": "gear_inv_helmet_57"
+        }
+      ],
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "bsk_nearly_asleep",
+      "title": "Five More Minutes",
+      "giver_npc_id": "bsk_stair",
+      "zone": "barskog",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I need somebody with small feet, and a clear conscience. It's about the Winter Den. I've done a dreadful thing. I was sweeping round the mouth of it, the way I do every year. You want it tidy, for when they come out. And I dropped the *broom*. It went all the way down. It went clang, and clang, and clang. They're all in there together, you see, there's bats, and there's hedgehogs, and there's an old She-Bear who keeps the count. She'll not settle until she's got every one of them in. She'd very nearly done it! And now they're all awake. There isn't a dormouse in there that hasn't got a grudge, and they're the size of a pony, and they're *furious*. You can't have that lot loose in the middle of winter, there's nothing for them to eat. There's only us. You'll have to go down and get them settled again. It'll be a firm sort of settling, I'm afraid. I'd sing to them, but I've been told not to.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The She-Bear Who Was Nearly Asleep",
+          "count": 1,
+          "zone": "winter_den"
+        },
+        {
+          "type": "kill",
+          "target": "Dormouse With a Grudge",
+          "count": 5,
+          "zone": "winter_den"
+        }
+      ],
+      "accept_text": "And if you happen to see a broom, then it's got a blue handle.",
+      "turn_in_text": "Shh, come away from the hole. Come over here.\n\nI had my ear to it. I heard her go round. 'That's you, and that's you, and that's the fox.' She counted them all in, and she got to the end, and there was a great long sigh. And then there was just the *breathing*.\n\nShe counted one too many. Did you notice? She'd got you down as well. I think you're expected back in November.\n\nYou can leave the broom. I don't like to ask her for it.",
+      "next_quest_id": null,
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Den-Sweeper's Hauberk",
+          "slot": "chest",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 35
+          },
+          "secondary_stats": {
+            "spell_power": 97,
+            "crit_chance_spell": 18
+          },
+          "armor_value": 755,
+          "required_level": 60,
+          "sell_price": 29885,
+          "identity": "mail_caster",
+          "icon_id": "gear_inv_chest_chain_11"
+        },
+        {
+          "name": "Den-Sweeper's Breastplate",
+          "slot": "chest",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 33,
+            "intellect": 33
+          },
+          "secondary_stats": {
+            "attack_power": 88
+          },
+          "armor_value": 1132,
+          "required_level": 60,
+          "sell_price": 29885,
+          "identity": "crusader",
+          "icon_id": "gear_inv_chest_plate03"
+        },
+        {
+          "name": "Den-Sweeper's Cloak",
+          "slot": "back",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 27
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 74
+          },
+          "armor_value": 145,
+          "required_level": 60,
+          "sell_price": 16437,
+          "identity": "arcane",
+          "icon_id": "gear_inv_misc_cape_15"
+        }
+      ],
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
+    }
+  ]
+}

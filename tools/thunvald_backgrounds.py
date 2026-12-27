@@ -241,7 +241,99 @@ def cellar():
     return stand(np.clip(px, 0, 1), [("th_red_jars", .16, .72, .44, .04), ("th_red_jars", .84, .72, .44, .04), ("th_red_jars", .50, .66, .30, .16), ("th_barrel_and_mug", .34, .74, .28, .04)])
 
 
-ALL = dict(farm=farm, barley=barley, red=red, cabbage=cabbage, furrows=furrows, barn=barn, mole=mole, cellar=cellar, steppe=steppe, shade=shade, boots=boots, shins=shins, hollow=hollow, apron=apron, quarry=quarry, fjord=fjord, shingle=shingle, edge=edge, fell=fell, keel=keel, salt=salt, pool=pool)
+def _night(px, k=.62):
+    """Three in the afternoon: blue, and dimmer the farther up you look."""
+    y = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]
+    return np.clip(px * np.array((.62, .78, 1.08), np.float32) * (k + .34 * y), 0, 1)
+
+
+def _lamps(px, rows, col=(1.0, .62, .26)):
+    """[(across, down, how wide, how bright)]"""
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    for (x, y, r, b) in rows:
+        d = np.sqrt((xx - W * x) ** 2 + (yy - H * y) ** 2) / (H * r)
+        px = px + (np.exp(-d ** 1.3 * 2.2) * b)[..., None] * np.array(col, np.float32)
+    return np.clip(px, 0, 1)
+
+
+def _trunks(px, rows, light=.34):
+    """The big ones: a wall with bark on it, and it goes up out of the picture. [(across, half its width, how far off)]"""
+    im = np.asarray(Image.open("assets/tiles/worldtree/ground/wt_root_bark.png").convert("RGB"), np.float32) / 255
+    big = cv2.resize(np.tile(im, (5, 4, 1)), (W, int(H * 1.3)))[:H]
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+    for (cx, half, haze) in rows:
+        foot = H * (.70 - .10 * haze)
+        flare = np.clip((y - foot + H * .16) / (H * .16), 0, 1) ** 2 * half * .5
+        t = (x / W - cx) / (half + flare)
+        a = np.clip((1 - np.abs(t)) * 40, 0, 1) * np.clip((foot + 12 * np.sin(x / 26) - y) / 5, 0, 1)
+        col = big * (np.sqrt(np.clip(1 - t * t, 0, 1)) * (1.2 - .35 * t))[..., None] * light * (1 - .5 * haze) + np.array((.10, .15, .26), np.float32) * haze
+        px = px * (1 - a[..., None]) + col * a[..., None]
+    return px
+
+
+def _wood_base(floor_="packed_snow", bright=1.0):
+    y = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]
+    px = np.repeat(np.array((.05, .08, .16), np.float32) * (1 - y) + np.array((.20, .30, .48), np.float32) * y, W, 1)
+    return floor(px, floor_, .56, 4, .92 * bright, .42, 40)
+
+
+def wood():
+    px = _trunks(_wood_base(), [(.30, .035, .8), (.56, .045, .7), (.80, .04, .8), (.12, .10, .25), (.92, .12, .1)])
+    px = stand(px, [("ps_snow_pines", .44, .64, .26, .5), ("ps_snow_pines", .68, .66, .32, .35)])
+    return _lamps(_night(px, .80), [(.50, .54, .05, .8)])
+
+
+def village():
+    px = stand(_trunks(_wood_base("frost_soil", 1.2), [(.08, .06, .7), (.94, .07, .6)]), [("th_cottage", .18, .66, .34, .14), ("th_stump_house", .48, .68, .50, .04), ("th_longhouse", .80, .68, .42, .08), ("ip_lantern_post", .33, .78, .34, .0)])
+    return _lamps(_night(px, .84), [(.56, .50, .16, .55), (.365, .52, .14, .7), (.80, .60, .16, .4), (.18, .58, .12, .4)])
+
+
+def lane():
+    px = stand(_trunks(_wood_base(), [(.10, .09, .3), (.93, .10, .2), (.40, .035, .8)]), [("ps_snow_pines", .28, .66, .30, .3), ("ip_lantern_post", .50, .61, .12, .3), ("ip_lantern_post", .62, .66, .20, .2), ("ip_lantern_post", .80, .78, .42, .0)])
+    return _lamps(_night(px, .82), [(.515, .52, .06, .7), (.64, .52, .10, .7), (.845, .46, .18, .9)])
+
+
+def birches():
+    px = stand(_wood_base("birch_leaves", 1.2), [("mg_silver_birch", x, .60 + .03 * (i % 3), .44, .45) for i, x in enumerate((.10, .24, .38, .52, .66, .80, .93))] + [("mg_silver_birch", .14, .74, .82, .05), ("mg_silver_birch", .86, .76, .90, .0)])
+    return _lamps(_night(px, .92), [(.5, .52, .22, .16)], (.6, .8, 1.0))
+
+
+def ford():
+    px = floor(_wood_base(), "glacier_ice", .62, 4, 1.05, .5, 20)
+    px = stand(px, [("ps_snow_pines", .10, .64, .40, .3), ("ps_snow_pines", .90, .65, .44, .25), ("ps_snow_pines", .30, .60, .20, .6), ("ps_snow_pines", .72, .60, .22, .6), ("th_runestone", .20, .76, .28, .0)])
+    return _lamps(_night(px, .90), [(.5, .92, .40, .22)], (.35, .75, 1.0))
+
+
+def still():
+    y = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]
+    px = np.repeat(np.array((.02, .03, .07), np.float32) * (1 - y) + np.array((.34, .46, .66), np.float32) * y, W, 1)
+    px = floor(px, "packed_snow", .58, 3, .86, .60, 90)
+    return _lamps(np.clip(px * np.array((.80, .92, 1.12), np.float32), 0, 1), [(.5, .74, .26, .22)])
+
+
+def hall():
+    px = _walled("log_wall", "tarred_planks", (1.30, 1.0, .78), .60, .52, (3, 7))
+    px = stand(px, [("th_shield_rack", .14, .66, .28, .16), ("th_shield_rack", .86, .66, .28, .16), ("th_war_banner", .34, .62, .40, .20), ("th_war_banner", .66, .62, .40, .20), ("th_feast_table", .22, .78, .28, .0), ("th_feast_table", .78, .78, .28, .0, 1), ("th_fire_pit", .50, .74, .30, .0)])
+    return _lamps(np.clip(px * np.array((.92, .94, 1.04), np.float32), 0, 1), [(.50, .62, .34, .42)])
+
+
+def rings():
+    im = np.asarray(Image.open("assets/tiles/worldtree/ground/wt_carved_bark.png").convert("RGB"), np.float32) / 255
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+    r = np.hypot((x - W * .5) / W, (y - H * .46) / H * .62) * 30
+    big = cv2.resize(np.tile(im, (3, 5, 1)), (W, H))
+    k = .52 + .26 * np.cos(r * 3.1 + .5 * np.sin(np.arctan2(y - H * .46, x - W * .5) * 5))
+    k = np.where(np.abs(r - 7.2) < .16, .08, k) * np.clip(1.25 - r / 17, .2, 1)
+    px = floor(np.clip(big * k[..., None] * 1.3, 0, 1), "stubble", .66, 5, .62, .30, 60)
+    return _lamps(px, [(.5, .46, .22, .24)])
+
+
+def den():
+    px = _walled("frost_soil", "pine_needles", (1.0, .92, .92), .62, .42)
+    return _lamps(stand(np.clip(px, 0, 1), [("vot_fallen_log", .16, .78, .24, .06), ("vot_fallen_log", .84, .76, .22, .1, 1), ("cs_haystack", .50, .72, .24, .2)]), [(.5, .66, .30, .20)])
+
+
+ALL = dict(wood=wood, village=village, lane=lane, birches=birches, ford=ford, still=still, hall=hall, rings=rings, den=den, farm=farm, barley=barley, red=red, cabbage=cabbage, furrows=furrows, barn=barn, mole=mole, cellar=cellar, steppe=steppe, shade=shade, boots=boots, shins=shins, hollow=hollow, apron=apron, quarry=quarry, fjord=fjord, shingle=shingle, edge=edge, fell=fell, keel=keel, salt=salt, pool=pool)
 if __name__ == "__main__":
     for n in sys.argv[1:] or ALL:
         save("th_" + n, ALL[n]())

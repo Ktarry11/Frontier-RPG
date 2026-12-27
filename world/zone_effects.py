@@ -666,6 +666,12 @@ SUNNAVANG = {
     "weather": [{"layer": "atm_golden_motes", "strength": 0.26, "floor": 0.12, "tile": 15, "speed": (2, 1)}, {"layer": "shade_cloud_shadows", "strength": 0.10, "floor": 0.04, "tile": 44, "speed": (2, 1)}],
     "glows": {"strength": 0.9},
 }
+#: Barskog: three in the afternoon, and the snow coming straight down, and the windows (Thunvald, 27 Dec 2026)
+BARSKOG = {
+    "shade": [{"layer": "shade_night", "strength": 0.34}, {"layer": "shade_cave_vignette", "strength": 0.12}],
+    "particles": {"sprites": ["p_snow_soft", "p_snow_soft", "p_snowflake"], "count": 34, "size": 0.40, "fall": 40, "wind": 0, "sway": 8, "spin": 8},
+    "glows": {"strength": 1.0, "kinds": [(("lantern_post", "stump_house"), (255, 178, 88), 4.2, 0.62), (("th_cottage", "th_longhouse", "fire_pit", "th_smithy"), (255, 170, 84), 3.4, 0.46), (("runestone", "stone_ring", "crystal_torch"), (120, 190, 255), 2.4, 0.34)]},
+}
 #: Erythra: red snow, coming down in a slow beat, and now and then it stops (27 Dec 2026)
 ERYTHRA = {
     "particles": {"sprites": ["p_snow_red", "p_snow_red", "p_snow_rose"], "count": 46, "size": 0.44, "fall": 62, "wind": 5, "sway": 9, "spin": 12, "beat": 3.4, "hold": (170, 9)},

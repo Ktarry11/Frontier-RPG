@@ -1695,10 +1695,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 12
+            "intellect": 16
           },
           "secondary_stats": {
-            "frost_spell_power": 34
+            "spell_power": 20,
+            "crit_chance_spell": 5
           },
           "armor_value": 64,
           "required_level": 60,
@@ -1715,10 +1716,10 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 11
+            "intellect": 16
           },
           "secondary_stats": {
-            "spell_power": 29,
+            "spell_power": 20,
             "crit_chance_spell": 5
           },
           "armor_value": 205,
@@ -1736,11 +1737,12 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "stamina": 16,
-            "agility": 11
+            "stamina": 14,
+            "agility": 9
           },
           "secondary_stats": {
-            "dodge_rating": 8
+            "defense_rating": 13,
+            "dodge_rating": 7
           },
           "armor_value": 128,
           "required_level": 60,
@@ -1857,7 +1859,7 @@
       "zone": "sunnavang",
       "level_min": 60,
       "level_max": 60,
-      "description": "I'm still sat here. I've had my dinner brought. I'm not getting up until I know what's underneath of me. It wasn't me who did the other thing, though. That's on my mind as well. I was plowing the Stooks, back in the spring, and the plow went through a *ceiling*. It wasn't sky that time. It was a sort of a room. There were shelves. I looked in, and there was a gentleman in there, in a black velvet coat, feeling along the wall to see what had happened to it. He was ever so polite. He said, 'I'm afraid that you've come in by the wrong door.' I put the turf back, and I ran. Well, he's stopped being polite. He's thrown up a heap as big as the farmhouse, and he's bringing the whole field down. He's got relations in, there's a cousin on every corner. Somebody's going to have to go in and talk to him. I'd go, but I'm not going anywhere that's *under* something.",
+      "description": "I'm still sat here. I've had my dinner brought. I'm not getting up until I know what's underneath of me. It wasn't me who did the other thing, though. That's on my mind as well. I was plowing the Stooks, back in the spring, and the plow went through a *ceiling*. It wasn't sky that time. It was a sort of a room. There were shelves. I looked in, and there was a gentleman in there, in a black velvet coat, feeling along the wall to see what had happened to it. He couldn't have been nicer about it. He said, 'I'm afraid that you've come in by the wrong door.' I put the turf back, and I ran. Well, he's not being nice about it now. He's thrown up a heap as big as the farmhouse, and he's bringing the whole field down. He's got relations in, there's a cousin on every corner. Somebody's going to have to go in and talk to him. I'd go, but I'm not going anywhere that's *under* something.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -1887,11 +1889,11 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 22
+            "intellect": 47
           },
           "secondary_stats": {
-            "healing_power": 84,
-            "crit_chance_spell": 22
+            "healing_power": 64,
+            "mp5": 5
           },
           "armor_value": 399,
           "required_level": 60,
@@ -1908,11 +1910,12 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 23,
-            "stamina": 13
+            "agility": 27,
+            "stamina": 16
           },
           "secondary_stats": {
-            "attack_power": 58
+            "attack_power": 39,
+            "crit_chance_physical": 12
           },
           "armor_value": 145,
           "required_level": 60,
@@ -1929,11 +1932,12 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 28,
-            "intellect": 28
+            "strength": 30,
+            "intellect": 30
           },
           "secondary_stats": {
-            "attack_power": 75
+            "attack_power": 55,
+            "crit_chance_physical": 16
           },
           "armor_value": 638,
           "required_level": 60,

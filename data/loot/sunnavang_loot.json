@@ -151,11 +151,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 44,
-        "intellect": 44
+        "agility": 38,
+        "intellect": 38
       },
       "secondary_stats": {
-        "attack_power": 75
+        "attack_power": 68,
+        "crit_chance_physical": 20
       },
       "armor_type": "mail",
       "armor_value": 800,
@@ -341,11 +342,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "strength": 41,
-        "stamina": 52
+        "strength": 36,
+        "stamina": 46
       },
       "secondary_stats": {
-        "defense_rating": 31
+        "defense_rating": 45,
+        "parry_rating": 27
       },
       "armor_type": "plate",
       "armor_value": 1015,
@@ -714,11 +716,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 42
+        "intellect": 50
       },
       "secondary_stats": {
-        "healing_power": 71,
-        "mp5": 6
+        "healing_power": 68,
+        "mp5": 5
       },
       "armor_type": "cloth",
       "armor_value": 211,
@@ -809,11 +811,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 15
+        "intellect": 23
       },
       "secondary_stats": {
-        "spell_power": 38,
-        "crit_chance_spell": 10
+        "spell_power": 30,
+        "haste": 8
       },
       "stat_template": "int_caster",
       "item_id": "snv_lantern_cut_out_of_a_turnip"

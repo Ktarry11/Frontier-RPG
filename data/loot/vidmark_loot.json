@@ -28,11 +28,12 @@
       "required_level": 60,
       "weapon_type": "wand",
       "primary_stats": {
-        "intellect": 30,
-        "stamina": 30
+        "intellect": 23,
+        "stamina": 23
       },
       "secondary_stats": {
-        "spell_power": 39
+        "spell_power": 57,
+        "haste": 15
       },
       "weapon_damage_min": 213,
       "weapon_damage_max": 289,
@@ -314,11 +315,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 49,
-        "stamina": 49
+        "intellect": 33,
+        "stamina": 33
       },
       "secondary_stats": {
-        "spell_power": 63
+        "spell_power": 82,
+        "crit_chance_spell": 23
       },
       "armor_type": "cloth",
       "armor_value": 250,
@@ -369,11 +371,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 25,
-        "spirit": 25
+        "intellect": 22,
+        "spirit": 22
       },
       "secondary_stats": {
-        "healing_power": 68
+        "healing_power": 61,
+        "mp5": 5
       },
       "armor_type": "cloth",
       "armor_value": 173,
@@ -593,11 +596,12 @@
       "required_level": 60,
       "weapon_type": "polearm",
       "primary_stats": {
-        "strength": 91,
-        "stamina": 117
+        "strength": 81,
+        "stamina": 104
       },
       "secondary_stats": {
-        "defense_rating": 69
+        "defense_rating": 99,
+        "parry_rating": 61
       },
       "weapon_damage_min": 339,
       "weapon_damage_max": 459,
@@ -628,11 +632,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 31,
-        "intellect": 31
+        "agility": 26,
+        "intellect": 26
       },
       "secondary_stats": {
-        "attack_power": 51
+        "attack_power": 48,
+        "crit_chance_physical": 14
       },
       "armor_type": "mail",
       "armor_value": 554,
@@ -666,11 +671,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "stamina": 38
+        "stamina": 46
       },
       "secondary_stats": {
-        "defense_rating": 30,
-        "dodge_rating": 20
+        "defense_rating": 25,
+        "dodge_rating": 15
       },
       "armor_type": "leather",
       "armor_value": 153,
@@ -722,10 +727,13 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "strength": 43,
-        "agility": 43
+        "strength": 26,
+        "agility": 26
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 48,
+        "crit_chance_physical": 14
+      },
       "armor_type": "leather",
       "armor_value": 346,
       "stat_template": "agi_physical",

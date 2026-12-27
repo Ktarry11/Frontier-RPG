@@ -28,7 +28,7 @@ Each road's two zones long, all three give the same item level, and nobody has t
 | **The farm road**, from Kalimdor | The zeppelin from Orgrimmar's tower crashes in a field of barley as tall as trees | Sunnavang, then Kvernfoss | What's in the red jars goes on the fields, and it's why the barley's as tall as trees |
 | **The old road**, from the Eastern Kingdoms | You climb a giants' stair up out of the Hinterlands, and the pines get bigger as you go | Barskog, then Haugland | The oldest graves are from before there was a chain, and they're buried with their backs to the north |
 
-Kyle, the same day: "One on EK, one on Kalimdor, one on Caelora", "zeppelin crash", "the caleora one is "hooked from the sea as a sky skif"", "I like the giant climb". Where each one starts is Claude's pick, and he's been told: Aurelion's docks (built), Orgrimmar's Zeppelin Tower, and the mountains in the Hinterlands.
+Kyle, the same day: "One on EK, one on Kalimdor, one on Caelora", "zeppelin crash", "the caleora one is "hooked from the sea as a sky skif"", "I like the giant climb". Where each one starts is Claude's pick, and he's been told: Aurelion's docks, the zeppelin by the tower road in Durotar, and the mountains in the northeast of the Hinterlands.
 
 ## The lock
 Kyle: "you can wire in the portals and lock it behind clearing Fallen Bluffs on Unbound. Just so people don't go there." So it doesn't have to stay on its own branch. Every map of it is in `world/zone_gates.ZONE_NEEDS_RAID`, and it's account wide. Until it opens it's not in the dungeon finder, on the world map's tabs, among the Atlas's pages, the achievements or the Storied count, and nobody sells or mails you anything from it. `tools/qa_thunvald_gate.py` checks all of that. **A new zone's maps go in that table, and its way in gets words of its own.** The Testing menu's teleport still goes there, so that we can look round.
@@ -85,9 +85,12 @@ Kept up to date in the same commit as the work. "Built" means that its checks pa
 | The giants' height: 2.1 to 3 times yours, on the map and in a fight | Built (27 Dec; Kyle: "These guys should be bigger than us. 2-3x") | `ui/tilemap_renderer.py` KHARAD_TALL, `ui/sprite_loader.py` GIANT_TILES |
 | Skarhavn, with the Upturned Keel, the Salting Cellar and the Bell Pool | Built (27 Dec), and joined up to Aurelion and Vidmark | `docs/skarhavn_brief.md` |
 | Vidmark, with the Hollow Reeve, Under Her Apron and the Short One's Quarry | Built (27 Dec) | `docs/vidmark_brief.md` |
-| Sunnavang, Kvernfoss, Barskog, Haugland, Stenhald | An idea: only what's in the tables above | |
+| Sunnavang, with the Tithe Barn, the Mole Run and the Turnip Cellar | Built (27 Dec) | `docs/sunnavang_brief.md` |
+| Barskog, with the Night Hall, Inside the Grandmother and the Winter Den | Built (27 Dec) | `docs/barskog_brief.md` |
+| Kvernfoss, Haugland, Stenhald | An idea: only what's in the tables above | |
 | The other twelve zones | An idea: only what's in the tables above | |
-| The three doors from the outside | Caelora's is in and locked. Kalimdor's and the Eastern Kingdoms' go in with their first zones | `docs/thunvald_plan.md`, the lock |
+| The three doors from the outside | All in, and locked (27 Dec) | the lock, above |
+| A cutscene for each door (Kyle: "I want cutscenes for each") | Wired in. Each one's switched off until its four paintings are there | `docs/thunvald_cutscene_prompts.md` |
 | The painted map of Thunvald, mythic wings, callboards, the raids | Not started | |
 
 ## What a zone has before it's called done

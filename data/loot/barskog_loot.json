@@ -1,0 +1,815 @@
+{
+  "_notes": "Barskog's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/barskog_data.py.",
+  "Soft Paws at the Door": [
+    {
+      "name": "Gloves That Don't Knock",
+      "slot": "hands",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 43,
+        "agility": 43
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 346,
+      "stat_template": "agi_physical",
+      "item_id": "bsk_gloves_that_dont_knock"
+    },
+    {
+      "name": "Cream-Jug Charm",
+      "slot": "neck",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 31
+      },
+      "secondary_stats": {
+        "healing_power": 52,
+        "mp5": 4
+      },
+      "stat_template": "spi_healer",
+      "item_id": "bsk_cream_jug_charm"
+    },
+    {
+      "name": "Latch, Lifted",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 53,
+        "stamina": 53
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "bsk_latch,_lifted"
+    },
+    {
+      "name": "Roof-Beam Cloak",
+      "slot": "back",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 38,
+        "stamina": 38
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 153,
+      "stat_template": "str_int_hybrid",
+      "item_id": "bsk_roof_beam_cloak"
+    }
+  ],
+  "The Elk Who Holds the Ford": [
+    {
+      "name": "Antler, Six Points of It",
+      "slot": "two_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 91,
+        "stamina": 117
+      },
+      "secondary_stats": {
+        "defense_rating": 69
+      },
+      "weapon_damage_min": 339,
+      "weapon_damage_max": 459,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "bsk_antler,_six_points_of_it"
+    },
+    {
+      "name": "River-Ice Breastplate",
+      "slot": "chest",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 63
+      },
+      "secondary_stats": {
+        "defense_rating": 48,
+        "dodge_rating": 33
+      },
+      "armor_type": "plate",
+      "armor_value": 1200,
+      "stat_template": "str_physical",
+      "item_id": "bsk_river_ice_breastplate"
+    },
+    {
+      "name": "Ford-Holder's Greaves",
+      "slot": "legs",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 44,
+        "intellect": 44
+      },
+      "secondary_stats": {
+        "attack_power": 75
+      },
+      "armor_type": "mail",
+      "armor_value": 800,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "bsk_ford_holders_greaves"
+    },
+    {
+      "name": "Frozen Breath Vial",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "spell_power": 38,
+        "crit_chance_spell": 10
+      },
+      "stat_template": "int_caster",
+      "item_id": "bsk_frozen_breath_vial"
+    }
+  ],
+  "Old Half-Past-Four": [
+    {
+      "name": "Third-Best Tooth",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 36,
+        "stamina": 46
+      },
+      "secondary_stats": {
+        "defense_rating": 45,
+        "parry_rating": 27
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "bsk_third_best_tooth"
+    },
+    {
+      "name": "Gray Muzzle Hood",
+      "slot": "head",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 53,
+        "agility": 53
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 423,
+      "stat_template": "agi_physical",
+      "item_id": "bsk_gray_muzzle_hood"
+    },
+    {
+      "name": "Patience, in Silver",
+      "slot": "ring",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 16,
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "healing_power": 72
+      },
+      "stat_template": "spi_healer",
+      "item_id": "bsk_patience,_in_silver",
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Pads Worn Smooth",
+      "slot": "feet",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 31,
+        "intellect": 31
+      },
+      "secondary_stats": {
+        "attack_power": 51
+      },
+      "armor_type": "mail",
+      "armor_value": 554,
+      "stat_template": "agi_physical",
+      "item_id": "bsk_pads_worn_smooth"
+    }
+  ],
+  "The First Hound": [
+    {
+      "name": "Collar With No Name On",
+      "slot": "neck",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 29,
+        "stamina": 38
+      },
+      "secondary_stats": {
+        "defense_rating": 22
+      },
+      "stat_template": "str_physical",
+      "item_id": "bsk_collar_with_no_name_on"
+    },
+    {
+      "name": "Cold-Nose Gauntlets",
+      "slot": "hands",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 31,
+        "intellect": 31
+      },
+      "secondary_stats": {
+        "attack_power": 51
+      },
+      "armor_type": "mail",
+      "armor_value": 554,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "bsk_cold_nose_gauntlets"
+    },
+    {
+      "name": "Lead That She Never Needed",
+      "slot": "ranged",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 30,
+        "stamina": 30
+      },
+      "secondary_stats": {
+        "spell_power": 39
+      },
+      "weapon_damage_min": 213,
+      "weapon_damage_max": 289,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "bsk_lead_that_she_never_needed"
+    },
+    {
+      "name": "Hound-Warmer",
+      "slot": "back",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 22,
+        "spirit": 22
+      },
+      "secondary_stats": {
+        "healing_power": 60
+      },
+      "armor_type": "cloth",
+      "armor_value": 153,
+      "stat_template": "spi_healer",
+      "item_id": "bsk_hound_warmer"
+    }
+  ],
+  "The Man Who Blows the Horn": [
+    {
+      "name": "Staff for Banging on Floors",
+      "slot": "two_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 71
+      },
+      "secondary_stats": {
+        "spell_power": 180,
+        "crit_chance_spell": 48
+      },
+      "weapon_damage_min": 138,
+      "weapon_damage_max": 187,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "bsk_staff_for_banging_on_floors"
+    },
+    {
+      "name": "Mantle of the Long Note",
+      "slot": "shoulder",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 41,
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 31
+      },
+      "armor_type": "plate",
+      "armor_value": 1015,
+      "stat_template": "str_physical",
+      "item_id": "bsk_mantle_of_the_long_note"
+    },
+    {
+      "name": "Mouthpiece, Still Warm",
+      "slot": "ring",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 31
+      },
+      "secondary_stats": {
+        "healing_power": 52,
+        "mp5": 4
+      },
+      "stat_template": "spi_healer",
+      "item_id": "bsk_mouthpiece,_still_warm"
+    },
+    {
+      "name": "Boots for Going Round Again",
+      "slot": "feet",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 43,
+        "stamina": 43
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 346,
+      "stat_template": "agi_physical",
+      "item_id": "bsk_boots_for_going_round_again"
+    }
+  ],
+  "Three Who Came In Together": [
+    {
+      "name": "Belt That Fits All Three",
+      "slot": "waist",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 43
+      },
+      "secondary_stats": {
+        "defense_rating": 34,
+        "dodge_rating": 23
+      },
+      "armor_type": "plate",
+      "armor_value": 831,
+      "stat_template": "str_physical",
+      "item_id": "bsk_belt_that_fits_all_three"
+    },
+    {
+      "name": "The One Lantern Between Them",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 15,
+        "spirit": 15
+      },
+      "secondary_stats": {
+        "healing_power": 41
+      },
+      "stat_template": "spi_healer",
+      "item_id": "bsk_the_one_lantern_between_them"
+    },
+    {
+      "name": "Robe of the Middle One",
+      "slot": "chest",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 49,
+        "stamina": 49
+      },
+      "secondary_stats": {
+        "spell_power": 63
+      },
+      "armor_type": "cloth",
+      "armor_value": 250,
+      "stat_template": "int_caster",
+      "item_id": "bsk_robe_of_the_middle_one"
+    },
+    {
+      "name": "Hatchet They Took Turns With",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 53,
+        "agility": 53
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 2.6,
+      "stat_template": "agi_physical",
+      "item_id": "bsk_hatchet_they_took_turns_with"
+    }
+  ],
+  "The Stag They've Never Caught": [
+    {
+      "name": "Crown of Fourteen Lamps",
+      "slot": "head",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 42
+      },
+      "secondary_stats": {
+        "healing_power": 71,
+        "mp5": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 211,
+      "stat_template": "spi_healer",
+      "item_id": "bsk_crown_of_fourteen_lamps"
+    },
+    {
+      "name": "Maul Like a Hoof Coming Down",
+      "slot": "two_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 81,
+        "stamina": 104
+      },
+      "secondary_stats": {
+        "dodge_rating": 74,
+        "parry_rating": 61
+      },
+      "weapon_damage_min": 339,
+      "weapon_damage_max": 459,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "bsk_maul_like_a_hoof_coming_down"
+    },
+    {
+      "name": "Leggings of the Near Miss",
+      "slot": "legs",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 43,
+        "stamina": 43
+      },
+      "secondary_stats": {
+        "attack_power": 77,
+        "haste": 24
+      },
+      "armor_type": "leather",
+      "armor_value": 500,
+      "stat_template": "agi_physical",
+      "item_id": "bsk_leggings_of_the_near_miss"
+    },
+    {
+      "name": "Snow-White Tassets",
+      "slot": "waist",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 43,
+        "stamina": 43
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 554,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "bsk_snow_white_tassets"
+    }
+  ],
+  "The Green Huntsman": [
+    {
+      "name": "Bow With a Light on the Tip",
+      "slot": "ranged",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 23,
+        "intellect": 23
+      },
+      "secondary_stats": {
+        "attack_power": 42,
+        "hit_rating": 14
+      },
+      "weapon_damage_min": 213,
+      "weapon_damage_max": 289,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "bsk_bow_with_a_light_on_the_tip"
+    },
+    {
+      "name": "Coat of Everybody's Coats",
+      "slot": "chest",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 43,
+        "agility": 43
+      },
+      "secondary_stats": {
+        "attack_power": 77,
+        "haste": 24
+      },
+      "armor_type": "leather",
+      "armor_value": 500,
+      "stat_template": "agi_physical",
+      "item_id": "bsk_coat_of_everybodys_coats"
+    },
+    {
+      "name": "Shield Hung by the Door",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 54
+      },
+      "armor_value": 1554,
+      "block_value": 181,
+      "stat_template": "str_physical",
+      "item_id": "bsk_shield_hung_by_the_door",
+      "secondary_stats": {
+        "defense_rating": 22,
+        "hit_rating": 15
+      }
+    },
+    {
+      "name": "Holly-Berry Seal",
+      "slot": "ring",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 23
+      },
+      "secondary_stats": {
+        "spell_power": 58,
+        "crit_chance_spell": 16
+      },
+      "stat_template": "int_caster",
+      "item_id": "bsk_holly_berry_seal"
+    }
+  ],
+  "What Puts the Lamps Out": [
+    {
+      "name": "Candle-Snuffer",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "intellect": 32
+      },
+      "secondary_stats": {
+        "spell_power": 80,
+        "crit_chance_spell": 21
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 2.6,
+      "stat_template": "int_caster",
+      "item_id": "bsk_candle_snuffer"
+    },
+    {
+      "name": "Shoulders Nobody Saw",
+      "slot": "shoulder",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 32,
+        "agility": 32
+      },
+      "secondary_stats": {
+        "attack_power": 58,
+        "crit_chance_physical": 17
+      },
+      "armor_type": "leather",
+      "armor_value": 423,
+      "stat_template": "agi_physical",
+      "item_id": "bsk_shoulders_nobody_saw"
+    },
+    {
+      "name": "Bracers of No Sound at All",
+      "slot": "wrist",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 43
+      },
+      "secondary_stats": {
+        "defense_rating": 34,
+        "dodge_rating": 23
+      },
+      "armor_type": "plate",
+      "armor_value": 831,
+      "stat_template": "str_physical",
+      "item_id": "bsk_bracers_of_no_sound_at_all"
+    },
+    {
+      "name": "Last Inch of Wick",
+      "slot": "neck",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 23,
+        "stamina": 23
+      },
+      "secondary_stats": {
+        "spell_power": 57,
+        "haste": 15
+      },
+      "stat_template": "str_int_hybrid",
+      "item_id": "bsk_last_inch_of_wick"
+    }
+  ],
+  "The Worm Who's Read Every Ring": [
+    {
+      "name": "Ring Number Nine Hundred",
+      "slot": "ring",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 38,
+        "stamina": 38
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "bsk_ring_number_nine_hundred"
+    },
+    {
+      "name": "Heartwood Hafted Axe",
+      "slot": "two_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 81,
+        "stamina": 104
+      },
+      "secondary_stats": {
+        "defense_rating": 99,
+        "parry_rating": 61
+      },
+      "weapon_damage_min": 339,
+      "weapon_damage_max": 459,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "bsk_heartwood_hafted_axe"
+    },
+    {
+      "name": "Page Made of Bark",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 14
+      },
+      "secondary_stats": {
+        "healing_power": 60,
+        "mp5": 6
+      },
+      "stat_template": "spi_healer",
+      "item_id": "bsk_page_made_of_bark"
+    },
+    {
+      "name": "Bore-Hole Bracers",
+      "slot": "wrist",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 31,
+        "intellect": 31
+      },
+      "secondary_stats": {
+        "attack_power": 51
+      },
+      "armor_type": "mail",
+      "armor_value": 554,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "bsk_bore_hole_bracers"
+    }
+  ],
+  "The She-Bear Who Was Nearly Asleep": [
+    {
+      "name": "Blanket She Was Using",
+      "slot": "back",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 38
+      },
+      "secondary_stats": {
+        "defense_rating": 30,
+        "dodge_rating": 20
+      },
+      "armor_type": "leather",
+      "armor_value": 153,
+      "stat_template": "str_physical",
+      "item_id": "bsk_blanket_she_was_using"
+    },
+    {
+      "name": "Claw, Trimmed for Winter",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "strength": 32,
+        "agility": 32
+      },
+      "secondary_stats": {
+        "attack_power": 58,
+        "crit_chance_physical": 17
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "bsk_claw,_trimmed_for_winter"
+    },
+    {
+      "name": "Mittens the Wrong Way Round",
+      "slot": "hands",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 25,
+        "spirit": 25
+      },
+      "secondary_stats": {
+        "healing_power": 68
+      },
+      "armor_type": "cloth",
+      "armor_value": 173,
+      "stat_template": "spi_healer",
+      "item_id": "bsk_mittens_the_wrong_way_round"
+    },
+    {
+      "name": "Den-Dark Legplates",
+      "slot": "legs",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 48,
+        "stamina": 62
+      },
+      "secondary_stats": {
+        "defense_rating": 37
+      },
+      "armor_type": "plate",
+      "armor_value": 1200,
+      "stat_template": "str_physical",
+      "item_id": "bsk_den_dark_legplates"
+    }
+  ]
+}

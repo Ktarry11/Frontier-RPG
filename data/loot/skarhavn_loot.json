@@ -85,11 +85,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "spirit": 14
+        "spirit": 34
       },
       "secondary_stats": {
-        "healing_power": 60,
-        "mp5": 6
+        "healing_power": 47,
+        "mp5": 4
       },
       "stat_template": "spi_healer",
       "item_id": "skv_thunderhoofs_shed_horn"
@@ -291,10 +291,13 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 38,
-        "stamina": 38
+        "agility": 23,
+        "stamina": 23
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 42,
+        "crit_chance_physical": 13
+      },
       "stat_template": "agi_physical",
       "item_id": "skv_undersized_ring"
     }
@@ -526,11 +529,11 @@
       "required_level": 60,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 71
+        "intellect": 111
       },
       "secondary_stats": {
-        "spell_power": 180,
-        "crit_chance_spell": 48
+        "spell_power": 141,
+        "crit_chance_spell": 40
       },
       "weapon_damage_min": 138,
       "weapon_damage_max": 187,
@@ -729,11 +732,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 31
+        "intellect": 35
       },
       "secondary_stats": {
-        "healing_power": 52,
-        "mp5": 4
+        "healing_power": 50,
+        "crit_chance_spell": 13
       },
       "stat_template": "spi_healer",
       "item_id": "skv_pinch_in_a_locket"

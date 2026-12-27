@@ -177,6 +177,11 @@ ZONES = {
         open={"Sunnavang": "handbuilt_home_sunnavang"}, deeps="handbuilt_home_sunnavang_deeps", dungeon=("The Tithe Barn",),
         doors=[("Durotar", (103, 38), (103, 42), "coastal_props/zeppelin_orc", (12, 8), "Sunnavang", (34, 130))], biome="savanna",
         backgrounds={"Sunnavang": "th_farm", "The Standing Barley": "th_barley", "The Lying-Down": "th_barley", "The Red Acre": "th_red", "The Cabbage Rows": "th_cabbage", "The Furrows": "th_furrows", "The Tithe Barn": "th_barn", "The Mole Run": "th_mole", "The Turnip Cellar": "th_cellar"}, effects="SUNNAVANG"),
+    # a winter forest that's dark by three, and there's a lamp in every window (docs/barskog_brief.md; 60)
+    "Barskog": dict(
+        open={"Barskog": "handbuilt_home_barskog"}, deeps="handbuilt_home_barskog_deeps", dungeon=("The Night Hall",),
+        doors=[("Hinterlands West", (194, 22), (194, 26), "cave_entrances/ent_exit_kharad_stair", (9, 8), "Barskog", (26, 216))], biome="mythical_forest",
+        backgrounds={"Barskog": "th_wood", "Kveldsro": "th_village", "Lamp Lane": "th_lane", "The Birch Rooms": "th_birches", "The Elk Ford": "th_ford", "The Stillness": "th_still", "The Night Hall": "th_hall", "Inside the Grandmother": "th_rings", "The Winter Den": "th_den"}, effects="BARSKOG"),
     # hills made out of evenings, one thin stripe of color for each (docs/arrebol_brief.md; off the Crownlands, 22-24, and open to anybody)
     "Arrebol": dict(
         open={"Arrebol": "handbuilt_home_arrebol"}, deeps="handbuilt_home_arrebol_deeps", dungeon=("The Long Evening",),

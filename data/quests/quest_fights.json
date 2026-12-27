@@ -10724,6 +10724,75 @@
       ],
       "won": "That's the end of it. The last of them goes over quite gently, and it lies there with its ear to the north.\n\nThe rest of the field's going up and down again, as slow as ever. You've got your hand on your own chest. You don't know how long you've had it there.\n\nIt isn't keeping the same time. You find that you're very glad about that.",
       "objective": "snv_the_beat"
+    },
+    "bsk_the_quiet": {
+      "zone": "Barskog",
+      "at": [
+        120,
+        194
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Somebody Still Looking",
+          "Somebody Still Looking"
+        ],
+        [
+          "Rider at the Back",
+          "Somebody Still Looking",
+          "Somebody Still Looking"
+        ],
+        [
+          "Rider at the Back",
+          "Rider at the Back",
+          "Somebody Still Looking",
+          "Somebody Still Looking"
+        ]
+      ],
+      "where": "the Stillness, after dark",
+      "intro": "You're standing in the middle of the snow with Constance's candle. There aren't any tracks here but your own. The wood's creaking, and there's an owl, and somewhere a long way under your feet there's that slow *thump*.\n\nAnd then there isn't.\n\nThere isn't an owl either. You say something, and you don't hear it. You look down for your tracks, so that you'll know which way you came, and there aren't any.\n\nThere's somebody standing just on the edge of the light. He's got his hand up. He's taken you for somebody else.",
+      "between": [
+        "They're all round the edge of it now. They don't look angry. They look like people on a quay, when the boat's come in, and they're trying to see. One of them's got hold of your coat.",
+        "You can see their mouths going. It's the same thing, over and over. You can't hear it, and then you find that you can read it. \"*Which way?*\" they're saying. \"*Which way is it?*\""
+      ],
+      "won": "There's a horn. You *hear* it. It's the only thing in the world, and it goes through you like a warm drink.\n\nThey all turn round. They go, one after another, off between the trees, and the last of them looks back, and he gives you a small sort of a wave.\n\nSomething's got you by the sleeve. It's a dog. She's white, and you can see the snow through her. She doesn't pull. She only leans. She walks you a step at a time over the whole of that dark field, and she doesn't let go until you've got your hand on a gatepost, and there's a lamp.\n\nWhen you look down there's a wet patch on your cuff, and that's all.",
+      "objective": "bsk_the_quiet"
+    },
+    "bsk_eleven_doors": {
+      "zone": "Barskog",
+      "at": [
+        84,
+        100
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Three O'Clock Wolf",
+          "Three O'Clock Wolf",
+          "Wick-Moth"
+        ],
+        [
+          "Three O'Clock Wolf",
+          "Snow Lynx",
+          "Three O'Clock Wolf"
+        ],
+        [
+          "Snow Ape",
+          "Three O'Clock Wolf",
+          "Snow Lynx",
+          "Three O'Clock Wolf"
+        ]
+      ],
+      "where": "Lamp Lane, at night",
+      "intro": "It's three o'clock. The bolts ought to be going across.\n\nInstead there's a door open. It's Ingunn's, and there's a great yellow slab of light lying out over the snow. There's another one. They're coming out. They've got their coats on over their nightshirts, and every one of them's carrying a lamp.\n\nThey go down the lane, and there's somebody at every bend. They hold them up. You can see it all from here, right down through the wood, as far as the stair. It's like a string of beads.\n\n\"They'll come for the light,\" says Snorri. He means the wolves. \"They always do. You keep them off, and I'll keep it lit.\"",
+      "between": [
+        "The big sound's stopped, the one underneath. You feel it go. Everything's as quiet as wool, and at the bottom of the lane, one of the lamps goes out.\n\nYngvild's got her mouth open, and she's singing. You can't hear it. She doesn't stop.",
+        "Another one's gone. And then, very slowly, somebody walks back down the lane in the dark, and lights it again off his own. You see that it's Arnulf. His hand's shaking so much that it takes him three tries."
+      ],
+      "won": "There's the horn.\n\nNobody goes in. Nobody puts their head under a pillow. Halla's standing on her step, with her lamp in both hands, and she's as white as the snow.\n\nThey come up the lane. They're all sizes. They've got scythes with them, and there's one with a fishing rod. They look at every lamp as they go by, and they look at the faces, and now and then one of them stops.\n\nThere's a boy. He's twelve, or he was. He's got a bit of rope over his shoulder, and on the end of it there's a goat.\n\n\"I got her,\" he says. He looks up at the old woman on the step, and he frowns a little. And then he says, \"*Halla?* You've got *tall.*\"",
+      "objective": "bsk_eleven_doors"
     }
   }
 }

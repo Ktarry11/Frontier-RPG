@@ -3,6 +3,7 @@
   "mark": "frontier_mark",
   "heroic_only_chance": 0.2,
   "heroic_only": {
+    "The Green Huntsman": "bsk_the_fortieth_button",
     "The Old Woman of the Last Sheaf": "snv_handful_from_before",
     "What He'd Rather You Didn't Know": "vdm_looked_after",
     "Hraudung, Who Wouldn't Turn Back": "skv_way_enough",
@@ -6934,6 +6935,30 @@
       "bound": true,
       "never_drops": true,
       "set_id": "fq_binders_covenant"
+    },
+    "bsk_the_fortieth_button": {
+      "name": "The Fortieth Button",
+      "slot": "ring",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 14
+      },
+      "secondary_stats": {
+        "attack_power": 38,
+        "haste": 12
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 13709,
+      "flavor_text": "It's off a green coat. He'd always thought that he must have lost it looking for you.",
+      "identity": "hunter_haste",
+      "icon_id": "gear_epic_hx_reserve_ring_2",
+      "heroic_only": "The Green Huntsman",
+      "bound": true
     },
     "snv_handful_from_before": {
       "name": "The Handful in the Middle",

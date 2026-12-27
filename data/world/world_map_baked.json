@@ -4990,6 +4990,12 @@
        "continent": "eastern_kingdoms"
       },
       {
+       "to": "Barskog",
+       "x": 194,
+       "y": 22,
+       "continent": "thunvald"
+      },
+      {
        "to": "Hinterlands East",
        "x": 218,
        "y": 112,
@@ -7561,6 +7567,43 @@
        "continent": "kalimdor"
       }
      ]
+    },
+    "Barskog": {
+     "w": 280,
+     "h": 240,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "barskog.png",
+     "ways": [
+      {
+       "to": "The Winter Den",
+       "x": 24,
+       "y": 136,
+       "kind": "cave"
+      },
+      {
+       "to": "Inside the Grandmother",
+       "x": 124,
+       "y": 88,
+       "kind": "cave"
+      },
+      {
+       "to": "The Night Hall",
+       "x": 238,
+       "y": 36,
+       "kind": "dungeon"
+      }
+     ],
+     "next": [
+      {
+       "to": "Hinterlands West",
+       "x": 26,
+       "y": 222,
+       "continent": "eastern_kingdoms"
+      }
+     ]
     }
    }
   }
@@ -7745,6 +7788,24 @@
    "x": 172,
    "y": 16,
    "continent": "eastern_kingdoms"
+  },
+  "The Winter Den": {
+   "zone": "Barskog",
+   "x": 24,
+   "y": 136,
+   "continent": "thunvald"
+  },
+  "Inside the Grandmother": {
+   "zone": "Barskog",
+   "x": 124,
+   "y": 88,
+   "continent": "thunvald"
+  },
+  "The Night Hall": {
+   "zone": "Barskog",
+   "x": 238,
+   "y": 36,
+   "continent": "thunvald"
   },
   "Hetaera's Grotto": {
    "zone": "Central Azshara",
