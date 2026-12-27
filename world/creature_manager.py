@@ -510,6 +510,11 @@ class CreatureManager:
             monster._timewalk = False
         # where it spawned, for the zone rows in data/balance/monster_difficulty.json ("zones", Deathknell's -15%)
         monster.spawn_zone = zone_name
+        try:
+            from world.raid_tiers import of_zone
+            monster._raid_tier = of_zone(zone_name)             # one of a raid's four difficulties
+        except Exception:                    # noqa: BLE001
+            monster._raid_tier = "normal"
 
         # A CREATURE RESISTS WHAT IT CASTS. The template gives a type
         # baseline (undead shrug off shadow, demons shrug off fire), but

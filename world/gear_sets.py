@@ -145,6 +145,10 @@ def exchange(item, variant):
     spec = ((variants(definition).get(variant) or {}).get("pieces") or {}).get(item.slot)
     if not spec or variant == getattr(item, "set_variant", None):
         return False
+    # a piece from a harder raid is changed at its ordinary level and raised again (world/raid_tiers.py). Its armor doesn't go down and up with it, so it can't drift
+    from world.raid_tiers import raise_item
+    tier, armor = getattr(item, "raid_tier", None), item.armor_value
+    raise_item(item, "normal")
     item.name = spec.get("name", item.name)
     if "primary_stats" in spec:
         item.primary_stats = dict(spec["primary_stats"])
@@ -157,45 +161,65 @@ def exchange(item, variant):
         # their cost comes off again (world/jewelcrafting.charge_sockets)
         from world.jewelcrafting import charge_sockets
         charge_sockets(item)
+    if tier:
+        raise_item(item, tier)
+        item.armor_value = armor
     item.hold_stamina()
     return True
 
 
-def active_bonuses(character):
-    """{stat: total} from every set bonus this character has earned - each version of each
-    set paying for its own piece count."""
-    slots = getattr(getattr(character, "equipment", None), "slots", None) or {}
-    set_ids = {getattr(item, "set_id", None) for item in slots.values() if item is not None}
-    out = {}
-    for sid in set_ids:
-        definition = get(sid)
-        if not definition:
-            continue
-        for version, n in version_counts(character, sid).items():
-            for need, bonus in bonuses_for(definition, version):
-                if n >= need:
-                    for stat, value in (bonus.get("stats") or {}).items():
-                        out[stat] = out.get(stat, 0) + value
-    return out
+def _kind(definition, version):
+    """Who a version of a set is for, for a bonus from a harder raid (world/raid_tiers.scaled_bonus)."""
+    v = variants(definition).get(version) or {}
+    if v.get("role") in ("tank", "healer"):
+        return v["role"]
+    first = next(iter((v.get("pieces") or {}).values()), {})
+    if not v:
+        lean = definition.get("lean") or ""
+        return next((k for k in ("tank", "healer", "caster") if k in lean), "damage")
+    return "caster" if "intellect" in (first.get("primary_stats") or {}) or "spell_power" in (first.get("secondary_stats") or {}) else "damage"
 
 
-def active_procs(character):
-    """[(key, name, proc)] for every earned set bonus that does something, for Character._sync_equipment_procs."""
+def earned(character):
+    """[(set id, definition, pieces needed, bonus)] for every bonus this character has. A BONUS IS AS STRONG AS THE LOWEST OF THE PIECES IT COUNTS, taking the ones from the hardest
+    raid first (26 Dec 2026): four Untamed pieces and two ordinary ones give the Untamed four-piece bonus and the ordinary six-piece one, and a mix never breaks a set."""
+    from world.raid_tiers import TIERS, index, scaled_bonus
     slots = getattr(getattr(character, "equipment", None), "slots", None) or {}
     out = []
     for sid in sorted({getattr(item, "set_id", None) for item in slots.values() if item is not None} - {None}):
         definition = get(sid)
         if not definition:
             continue
+        order = list(variants(definition))
         for version, n in version_counts(character, sid).items():
+            tiers = sorted((index(getattr(i, "raid_tier", None)) for i in slots.values()
+                            if i is not None and getattr(i, "set_id", None) == sid and (not order or getattr(i, "set_variant", None) == version)), reverse=True)
             for need, bonus in bonuses_for(definition, version):
-                if n >= need and isinstance(bonus.get("proc"), dict):
-                    out.append((f"set_{sid}_{need}", f"{definition.get('name', sid)} ({need})", bonus["proc"]))
-                # T1 (5 Dec 2026): a bonus may need two procs (a tank's block AND dodge, Grovekeeper's hit AND heal)
                 if n >= need:
-                    for i, p in enumerate(bonus.get("procs") or []):
-                        if isinstance(p, dict):
-                            out.append((f"set_{sid}_{need}_{i}", f"{definition.get('name', sid)} ({need})", p))
+                    out.append((sid, definition, need, scaled_bonus(bonus, TIERS[tiers[need - 1]], _kind(definition, version))))
+    return out
+
+
+def active_bonuses(character):
+    """{stat: total} from every set bonus this character has earned - each version of each
+    set paying for its own piece count."""
+    out = {}
+    for _sid, _d, _need, bonus in earned(character):
+        for stat, value in (bonus.get("stats") or {}).items():
+            out[stat] = out.get(stat, 0) + value
+    return out
+
+
+def active_procs(character):
+    """[(key, name, proc)] for every earned set bonus that does something, for Character._sync_equipment_procs."""
+    out = []
+    for sid, definition, need, bonus in earned(character):
+        if isinstance(bonus.get("proc"), dict):
+            out.append((f"set_{sid}_{need}", f"{definition.get('name', sid)} ({need})", bonus["proc"]))
+        # T1 (5 Dec 2026): a bonus may need two procs (a tank's block AND dodge, Grovekeeper's hit AND heal)
+        for i, p in enumerate(bonus.get("procs") or []):
+            if isinstance(p, dict):
+                out.append((f"set_{sid}_{need}_{i}", f"{definition.get('name', sid)} ({need})", p))
     return out
 
 
@@ -203,17 +227,10 @@ def active_effects(character):
     """{key: total} of the talent-channel effects earned set bonuses carry (T1, 5 Dec 2026): per-ability damage,
     healing, crit, cooldown, duration and cost (ability_<id>_*), in the units talents use. Folded into
     Character.get_talent_effects, so a set's "Lava Burst deals 15% more" is read exactly where a talent's is."""
-    slots = getattr(getattr(character, "equipment", None), "slots", None) or {}
     out = {}
-    for sid in {getattr(item, "set_id", None) for item in slots.values() if item is not None} - {None}:
-        definition = get(sid)
-        if not definition:
-            continue
-        for version, n in version_counts(character, sid).items():
-            for need, bonus in bonuses_for(definition, version):
-                if n >= need:
-                    for key, value in (bonus.get("effects") or {}).items():
-                        out[key] = out.get(key, 0) + value
+    for _sid, _d, _need, bonus in earned(character):
+        for key, value in (bonus.get("effects") or {}).items():
+            out[key] = out.get(key, 0) + value
     return out
 
 
@@ -273,8 +290,13 @@ def tooltip_lines(item, character=None):
     lines = [(f"{title} ({len(worn)}/{len(pieces)})", "title")]
     for slot, name in pieces.items():
         lines.append((f"  {name}", "have" if slot in worn else "missing"))
+    # what the bonus gives: at the strength it has now for one that's earned, and at this piece's for one that isn't yet
+    from world.raid_tiers import TIERS, index, scaled_bonus
+    tiers = sorted((index(getattr(slots[slot], "raid_tier", None)) for slot in worn), reverse=True)
     for need, bonus in bonuses_for(definition, shown):
-        lines.append((f"({need}) Set: {describe(bonus)}", "active" if len(worn) >= need else "inactive"))
+        on = len(worn) >= need
+        tier = TIERS[tiers[need - 1]] if on else (getattr(item, "raid_tier", None) or "normal")
+        lines.append((f"({need}) Set: {describe(scaled_bonus(bonus, tier, _kind(definition, shown)))}", "active" if on else "inactive"))
     options = exchange_options(item)
     if options:
         lines.append(("Exchange for: " + ", ".join(f"{name} ({label})" for _k, label, name in options), "missing"))

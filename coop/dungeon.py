@@ -122,6 +122,11 @@ def outside_door(zm, run):
     return best
 
 
+def _travel():
+    from world.travel_manager import get_travel_manager
+    return get_travel_manager()
+
+
 class Runs:
     def __init__(self, session, groups=None):
         self.co = session
@@ -219,6 +224,10 @@ class Runs:
         try:
             from world import heroic, timewalking
             from world import mythic
+            from world.raid import raid_of_zone
+            if raid_of_zone(zone) is not None:               # a raid's difficulty (world/raid_tiers.py)
+                from world.raid_tiers import of_zone
+                return of_zone(zone, tm=_travel())
             if mythic.active(zone):
                 return "mythic"
             if heroic.active(zone):
