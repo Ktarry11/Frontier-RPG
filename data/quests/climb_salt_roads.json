@@ -554,11 +554,11 @@
           "rarity": "rare",
           "required_level": 38,
           "primary_stats": {
-            "intellect": 6,
-            "spirit": 6
+            "intellect": 4,
+            "spirit": 4
           },
           "secondary_stats": {
-            "healing_power": 16
+            "healing_power": 20
           },
           "stat_template": "spi_healer"
         }
@@ -638,7 +638,8 @@
             "spirit": 6
           },
           "secondary_stats": {
-            "healing_power": 16
+            "healing_power": 11,
+            "crit_chance_spell": 5
           },
           "stat_template": "spi_healer"
         }
@@ -761,11 +762,11 @@
           "rarity": "rare",
           "required_level": 38,
           "primary_stats": {
-            "intellect": 9,
-            "stamina": 9
+            "intellect": 5,
+            "stamina": 5
           },
           "secondary_stats": {
-            "spell_power": 9
+            "spell_power": 19
           },
           "stat_template": "int_caster"
         },
@@ -876,11 +877,12 @@
           "rarity": "rare",
           "required_level": 41,
           "primary_stats": {
-            "intellect": 15,
-            "stamina": 15
+            "intellect": 11,
+            "stamina": 11
           },
           "secondary_stats": {
-            "spell_power": 16
+            "spell_power": 26,
+            "haste": 7
           },
           "armor_type": "cloth",
           "armor_value": 72,
@@ -960,11 +962,12 @@
           "required_level": 41,
           "weapon_type": "mace_1h",
           "primary_stats": {
-            "strength": 12,
-            "stamina": 15
+            "strength": 11,
+            "stamina": 13
           },
           "secondary_stats": {
-            "defense_rating": 8
+            "defense_rating": 13,
+            "parry_rating": 8
           },
           "weapon_damage_min": 79,
           "weapon_damage_max": 107,
@@ -1010,11 +1013,11 @@
           "rarity": "rare",
           "required_level": 27,
           "primary_stats": {
-            "intellect": 7,
-            "stamina": 7
+            "intellect": 6,
+            "stamina": 6
           },
           "secondary_stats": {
-            "spell_power": 7
+            "spell_power": 6
           },
           "stat_template": "int_caster"
         },
@@ -1287,11 +1290,12 @@
           "rarity": "rare",
           "required_level": 44,
           "primary_stats": {
-            "intellect": 7,
-            "spirit": 7
+            "intellect": 9,
+            "spirit": 9
           },
           "secondary_stats": {
-            "healing_power": 18
+            "healing_power": 15,
+            "haste": 6
           },
           "stat_template": "spi_healer"
         }
@@ -1582,11 +1586,12 @@
           "rarity": "rare",
           "required_level": 60,
           "primary_stats": {
-            "intellect": 30,
-            "stamina": 30
+            "intellect": 18,
+            "stamina": 18
           },
           "secondary_stats": {
-            "spell_power": 23
+            "spell_power": 46,
+            "crit_chance_spell": 13
           },
           "armor_type": "cloth",
           "armor_value": 139,
@@ -1824,7 +1829,7 @@
           "required_level": 14,
           "primary_stats": {
             "strength": 3,
-            "stamina": 4
+            "stamina": 3
           },
           "secondary_stats": {
             "defense_rating": 5
@@ -2097,11 +2102,11 @@
           "rarity": "rare",
           "required_level": 29,
           "primary_stats": {
-            "intellect": 5,
-            "spirit": 5
+            "intellect": 4,
+            "spirit": 4
           },
           "secondary_stats": {
-            "healing_power": 12
+            "healing_power": 15
           },
           "armor_type": "cloth",
           "armor_value": 32,
@@ -2164,7 +2169,7 @@
           "required_level": 15,
           "primary_stats": {
             "strength": 4,
-            "stamina": 5
+            "stamina": 4
           },
           "secondary_stats": {
             "defense_rating": 5
@@ -2544,11 +2549,12 @@
           "rarity": "rare",
           "required_level": 60,
           "primary_stats": {
-            "intellect": 14,
-            "spirit": 14
+            "intellect": 10,
+            "spirit": 10
           },
           "secondary_stats": {
-            "healing_power": 25
+            "healing_power": 29,
+            "crit_chance_spell": 8
           },
           "stat_template": "spi_healer"
         },
@@ -2577,11 +2583,12 @@
           "rarity": "rare",
           "required_level": 60,
           "primary_stats": {
-            "strength": 19,
-            "stamina": 23
+            "strength": 16,
+            "stamina": 20
           },
           "secondary_stats": {
-            "defense_rating": 10
+            "defense_rating": 19,
+            "parry_rating": 12
           },
           "armor_type": "plate",
           "armor_value": 437,
@@ -2790,11 +2797,12 @@
           "rarity": "rare",
           "required_level": 34,
           "primary_stats": {
-            "intellect": 5,
-            "spirit": 5
+            "intellect": 7,
+            "spirit": 7
           },
           "secondary_stats": {
-            "healing_power": 14
+            "healing_power": 11,
+            "haste": 5
           },
           "stat_template": "spi_healer"
         },
