@@ -1,4 +1,4 @@
-# The World Below the World (37-40), prestige 5
+# Nadir (37-40), prestige 5
 
 Kyle's idea (25 Dec 2026, `docs/zone_ideas_kyle.md`, number 6): "An enormous subterranean landscape where the ceiling is an upside-down replica of the surface world... entire civilizations living on the underside of the earth. Occasionally, something falls upward."
 
@@ -8,7 +8,7 @@ You go down a well, and you come up out of one. You're on the other side of the 
 
 | | |
 |---|---|
-| Map | The World Below the World, 240x232 (`tools/handbuilt_home_under.py`) |
+| Map | Nadir, 240x232 (`tools/handbuilt_home_under.py`) |
 | Subzones | The Other Crossroads (the town), the Five Windows, the Great Window, the Broken Window, the Low Herd, the Khan's Dark, the Thornfall, Dreadmist Hanging, the Long Gulf |
 | Way in | Central Barrens, prestige 5 |
 | Dungeon | The Well of Embers, 39-40 |

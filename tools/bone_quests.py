@@ -1,4 +1,4 @@
-"""The Bone Country's quests, talks and scripted fights (docs/bone_country_brief.md). Read by tools/bone_data.py. About half of them have something to kill or gather in them.
+"""Ossara's quests, talks and scripted fights (docs/bone_country_brief.md). Read by tools/bone_data.py. About half of them have something to kill or gather in them.
 
 HOW IT GOES. You learn some manners, and you learn that he's moving. The hand's closed by nine feet since the spring. Everybody's got an idea about it: the Order thinks that he'll get up, and the goblin wants to sell him by the bucket. You go into the leg, and you stop it
 from healing any further than it should. And his hand's still closing. It isn't the leg at all. He wants something to hold.
@@ -9,7 +9,7 @@ from tools.dustwallow_quests import ask, stand, steps
 from tools.levelling_zone import Q
 from tools.shattered_reaches_quests import boss
 
-R, L, E, K = "bone_country", "long_bone", "ear", "knuckle"
+R, L, E, K = "ossara", "long_bone", "ear", "knuckle"
 (YOLANDA, CHIDI, SIGRUN, RUTH, COLETTE, ZEKANI, MOKRA, ALDOUS, WENONA, RADEK, NIBS) = ("bnc_innkeeper", "bnc_shop", "bnc_smith", "bnc_mayor", "bnc_setter", "bnc_troll", "bnc_orc", "bnc_undead", "bnc_tauren", "bnc_carver", "bnc_goblin")
 IGNACIO, AOIFE, MEENAKSHI, TORVALD, KWAME = "bnc_teeth", "bnc_ribs", "bnc_basin", "bnc_hand", "bnc_break"
 AT = TW.SPOTS

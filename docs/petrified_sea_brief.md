@@ -1,4 +1,4 @@
-# The Petrified Sea (51-54), prestige 1
+# Malachar (51-54), prestige 1
 
 Kyle's idea (25 Dec 2026, `docs/zone_ideas_kyle.md`, number 1): "An enormous ancient ocean that has turned entirely to stone. Ships are embedded in the seabed. Whales have become enormous stone formations. Coral reefs have become mountains. But strange things still move beneath the petrified surface."
 
@@ -8,7 +8,7 @@ It's a whole sea with a storm on it, and it's malachite and lapis from one side 
 
 | | |
 |---|---|
-| Map | The Petrified Sea, 236x212 (`tools/handbuilt_home_petrified.py`): long green swells with white tops, and a whirlpool of stone in the north with a hole down the middle of it |
+| Map | Malachar, 236x212 (`tools/handbuilt_home_petrified.py`): long green swells with white tops, and a whirlpool of stone in the north with a hole down the middle of it |
 | Subzones | Dead Reckoning (the town, on the decks of three ships in the trough between two waves), the Long Swell (south-west), the Wreck Field (west), the Flat Calm (north-west, black and smooth, and you can see things going by underneath), the Eye (north, the whirl), the Kelp Stand (north-east, serpentine), the High Reef (east, coral as big as hills: rose, red and amber), the Pod (south-east, seven whales) |
 | Way in | East Azshara, prestige 1 |
 | Dungeon | Full Fathom Five, 53-54: the Grand Counter & Slab Company's shaft. It goes down through the green, the blue and the black, and under it all there's one fathom of sea that's still wet |

@@ -1,5 +1,5 @@
 """
-Hand-built: the World Below the World (240x232), level 37-40, prestige 5 (docs/world_below_brief.md, 27 Dec 2026).
+Hand-built: Nadir (240x232), level 37-40, prestige 5 (docs/world_below_brief.md, 27 Dec 2026).
 
 THE PLACE. It's the Barrens, from underneath, and it's night. You're standing on the other side of the same ground, foot to foot with whoever's up there. Every fire that they've lit shines through it, and so the stars are under your feet. The gold road's a
 milky way. The oases are windows, with somebody's noon in them. It's the Central Barrens' own map turned over, east for west, so if you know the one then you'll find your way about in the other.
@@ -18,7 +18,7 @@ from tools.under_kit import K
 from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 
 BAKED_DIR = "assets/tiles/under/baked"
-NAME, REGION = "The World Below the World", D.REGION
+NAME, REGION = "Nadir", D.REGION
 W, H = 240, 232
 EMBERS, DEEP, HERD = "The Well of Embers", "The Deepest Well", "The Kodo Road"
 HOST = ("Central Barrens", (0, 0))

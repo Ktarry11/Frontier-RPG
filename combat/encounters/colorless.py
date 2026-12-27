@@ -1,5 +1,5 @@
 """
-The Colorless Country's fights (tools/colorless_data.py, docs/colorless_country_brief.md): the Vat House (45-47), the Hare Warren (45) and the Ochre Pit (46).
+Madderfell's fights (tools/colorless_data.py, docs/colorless_country_brief.md): the Vat House (45-47), the Hare Warren (45) and the Ochre Pit (46).
 Several mechanics on normal; heroic keeps them, harder, and adds one.
 
   What Settled in the Red Vat   Scalding Madder, a warned row (brace); Doesn't Come Out, stacks on the tank (dispel the magic). Heroic: Fast Dye, a healing absorb

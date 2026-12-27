@@ -1,4 +1,4 @@
-# The Upside-Down Forest (31-34), prestige 1
+# Underbough (31-34), prestige 1
 
 Kyle's idea (25 Dec 2026, `docs/zone_ideas_kyle.md`, number 7): "An enormous forest where the trees grow roots upward and branches underground. Enormous exposed root systems form natural bridges. Hollow tree trunks contain entire settlements. Pools of water float between root structures. Small forests grow beneath larger forests. Creatures nest inside enormous root cavities."
 
@@ -8,7 +8,7 @@ The trees go down. You walk about among the roots, which are up in the air, and 
 
 | | |
 |---|---|
-| Map | The Upside-Down Forest, 228x208 (`tools/handbuilt_home_upside.py`): red-brown root country with four great wells in it, and at the bottom of each one there's a different color of treetops |
+| Map | Underbough, 228x208 (`tools/handbuilt_home_upside.py`): red-brown root country with four great wells in it, and at the bottom of each one there's a different color of treetops |
 | Subzones | Taproot (the town, in hollow trunks, south), the Old Well (the middle: pink blossom, a long way down), the Green Well (west), the Gold Well (north-east), the Red Well (east), the Hanging Water (north-west, pools in the air), the Nettery (north, where they catch the clouds), the Slip (south-west, a hole with nothing in it), the Low Wood (south-east, where young trees grow under the big ones, the ordinary way up, and they're embarrassed) |
 | Way in | Eastern Hillsbrad, prestige 1 |
 | Dungeon | The Crown, 33-34. You go down to get to the top: bark, then boughs, then leaves, then the blossom |

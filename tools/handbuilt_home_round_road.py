@@ -1,5 +1,5 @@
 """
-Hand-built: the Round Road (232x212), level 22-25, prestige 1 (docs/round_road_brief.md, 26 Dec 2026).
+Hand-built: Wendway (232x212), level 22-25, prestige 1 (docs/round_road_brief.md, 26 Dec 2026).
 
 THE PLACE. A pilgrim road that goes in a circle, with a mountain in the middle of it and the sea on one side. You come in at the bottom, at Number One, and you turn left. Everybody turns left.
 
@@ -17,7 +17,7 @@ from tools.round_kit import K
 from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 
 BAKED_DIR = "assets/tiles/round_road/baked"
-NAME, REGION = "The Round Road", D.REGION
+NAME, REGION = "Wendway", D.REGION
 W, H = 232, 212
 LAST, WHIRL, KITCHEN = "The Eighty-Eighth", "The Whirl", "The Kitchen on the Pass"
 DOORS = {(116, 206): ("Ashenvale East", (116, 198)), (120, 86): (LAST, (124, 93)), (212, 92): (WHIRL, (205, 94)), (150, 18): (KITCHEN, (150, 26))}

@@ -1,5 +1,5 @@
 """
-Hand-built: the Bone Country (240x212), level 47-50, prestige 5 (docs/bone_country_brief.md, 26 Dec 2026).
+Hand-built: Ossara (240x212), level 47-50, prestige 5 (docs/bone_country_brief.md, 26 Dec 2026).
 
 THE PLACE. It's one skeleton. It's lying on its side with its mouth open, and it's so big that nobody who lives on it has ever seen the shape; you can only tell from the map. You walk in between the teeth, and the town's in the skull. A river goes down the
 inside of the spine. There's a wood between each pair of ribs. There's a hand lying open in the south, and a leg that was broken, and a tail.
@@ -20,7 +20,7 @@ from tools.bone_kit import K
 from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 
 BAKED_DIR = "assets/tiles/bone_country/baked"
-NAME, REGION = "The Bone Country", D.REGION
+NAME, REGION = "Ossara", D.REGION
 W, H = 240, 212
 MARROW, EAR, KNUCKLE = "The Long Bone", "The Ear", "The Knuckle"
 HOST = ("The Abyssal Sands", (0, 0))

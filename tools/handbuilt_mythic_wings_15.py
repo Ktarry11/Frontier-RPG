@@ -1,5 +1,5 @@
 """
-Hand-built: the Round Road's mythic wing (docs/mythic_design.md, 26 Dec 2026). Read by tools/handbuilt_mythic_wings.py, which has the contracts, the helpers and the machinery.
+Hand-built: Wendway's mythic wing (docs/mythic_design.md, 26 Dec 2026). Read by tools/handbuilt_mythic_wings.py, which has the contracts, the helpers and the machinery.
 
 THE OTHER WAY ROUND (188x176), the Eighty-Eighth. Out of the back of the Staff Hall, where the road goes down the mountain again, at night. Some people walk it backwards. It's said that you'll meet somebody.
     The Back Step    The Lit Mile (the lanterns)    The Long Row (off to the side)    The Turn (1 the Man Who Turned Round)    The Tea Stall, Shut    The Red Mile    Where It Starts (2 the Road)

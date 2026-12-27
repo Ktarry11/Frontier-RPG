@@ -1,4 +1,4 @@
-# The Bone Country (47-50), prestige 5
+# Ossara (47-50), prestige 5
 
 Kyle's idea (25 Dec 2026, `docs/zone_ideas_kyle.md`, number 3): "An enormous desert made from the remains of something impossibly large. Not a graveyard. An entire ecosystem. Forests grow between ribs. Settlements occupy skulls. Rivers flow through spinal columns. The inhabitants have built a civilization around harvesting the minerals and resources found in the remains."
 
@@ -8,7 +8,7 @@ Nobody who lives there has ever seen the shape of it. They call it Himself. They
 
 | | |
 |---|---|
-| Map | The Bone Country, 240x212 (`tools/handbuilt_home_bone.py`): one skeleton lying on its side with its mouth open |
+| Map | Ossara, 240x212 (`tools/handbuilt_home_bone.py`): one skeleton lying on its side with its mouth open |
 | Subzones | Brow (the town, in the skull), the Teeth (the way in), the Canal (the river inside the spine), the Ribwoods, the Basin (a salt lake in the hip), the Long Thigh, the Open Hand, the Tail, the Meal |
 | Way in | The Abyssal Sands, prestige 5 |
 | Dungeon | The Long Bone, 49-50: in at the break, and along the inside of the thigh |

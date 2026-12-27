@@ -1,5 +1,5 @@
 """
-Hand-built: the Bone Country's dungeon and its two caves (docs/bone_country_brief.md, 26 Dec 2026).
+Hand-built: Ossara's dungeon and its two caves (docs/bone_country_brief.md, 26 Dec 2026).
 
 THE LONG BONE (204x176), level 49-50 ... in at the Break and along the inside of the thigh. It's one long bone, so it's one long shape: dry struts by the door, red the further you go, and white and wet and new at the end
     The Way In    The Dry End  1 Splint Number Nine    The Red Reach  2 The Red, Coming Back    The Loom  3 What Knits at Night    The Theater  4 Doctor Achterberg, Who Set the Leg
@@ -15,7 +15,7 @@ from tools.handbuilt_mythic_wings import each
 
 MARROW, EAR, KNUCKLE = "The Long Bone", "The Ear", "The Knuckle"
 FLOORS = (MARROW, EAR, KNUCKLE)
-COUNTRY = "The Bone Country"
+COUNTRY = "Ossara"
 REGION = {f: COUNTRY for f in FLOORS}
 SIZE = {MARROW: (204, 176), EAR: (124, 112), KNUCKLE: (116, 104)}
 DOOR = {MARROW: (28, 175), EAR: (62, 111), KNUCKLE: (58, 103)}

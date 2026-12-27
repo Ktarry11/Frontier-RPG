@@ -1,4 +1,4 @@
-"""The Colorless Country's battle backgrounds, made out of ones we've already got with the color let out of them (26 Dec 2026). Run once: PYTHONPATH=. python3 tools/colorless_backgrounds.py"""
+"""Madderfell's battle backgrounds, made out of ones we've already got with the color let out of them (26 Dec 2026). Run once: PYTHONPATH=. python3 tools/colorless_backgrounds.py"""
 import glob
 from pathlib import Path
 

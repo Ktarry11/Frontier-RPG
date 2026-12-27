@@ -24,6 +24,22 @@ from pathlib import Path
 from config import SAVE_VERSION
 
 
+
+#: the seven zones behind a prestige had working titles until 27 Dec 2026, and saves keep zones by name
+NEW_NAMES = {"Round Road": "Wendway", "Colorless Country": "Madderfell", "Petrified Sea": "Malachar", "Upside-Down Forest": "Underbough", "Drowned Cathedral": "Vespermere", "Bone Country": "Ossara",
+             "World Below the World": "Nadir"}
+
+
+def new_names(text):
+    """A save's text, with every zone that's been renamed under the name that it has now. A picture's path keeps its folder."""
+    for old, new in NEW_NAMES.items():
+        slug = old.lower().replace(" ", "_")
+        for was, now in ((old, new), (slug, new.lower()), (slug.replace("-", "_"), new.lower())):
+            if was in text:
+                text = re.sub(rf"(?<![\w/])(?:[Tt]he[ _])?{re.escape(was)}(?![\w/.])", now, text)
+    return text
+
+
 class SaveSystem:
     """Handles character save/load with versioning."""
 
@@ -141,7 +157,7 @@ class SaveSystem:
             return None
         try:
             with open(save_path, "r", encoding="utf-8") as f:
-                save_data = json.loads(re.sub(r"\basher_col[a-z]+", "asher", f.read()))        # one recruit's id got shorter, 26 Dec 2026
+                save_data = json.loads(new_names(re.sub(r"\basher_col[a-z]+", "asher", f.read())))        # one recruit's id got shorter, 26 Dec 2026
         except (json.JSONDecodeError, OSError) as exc:
             print(f"Could not read save '{filename}': {exc}")
             return None

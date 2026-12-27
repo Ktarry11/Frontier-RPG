@@ -1,5 +1,5 @@
 """
-The Drowned Cathedral's fights (tools/drowned_data.py, docs/drowned_cathedral_brief.md): Evensong (58-59), the Attic (57) and the Font (58).
+Vespermere's fights (tools/drowned_data.py, docs/drowned_cathedral_brief.md): Evensong (58-59), the Attic (57) and the Font (58).
 Several mechanics on normal; heroic keeps them, harder, and adds one.
 
   The Ringer Who Can't Let Go      Swings the Great Bell, everybody braces; Up With the Rope, takes somebody out (break them free). Heroic: Still in Your Teeth, slows the healer

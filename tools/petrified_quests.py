@@ -1,4 +1,4 @@
-"""The Petrified Sea's quests, talks and scripted fights (docs/petrified_sea_brief.md). Read by tools/petrified_data.py. About half of them have something to kill or gather in them.
+"""Malachar's quests, talks and scripted fights (docs/petrified_sea_brief.md). Read by tools/petrified_data.py. About half of them have something to kill or gather in them.
 
 HOW IT GOES. Everybody in the town ran onto the sea by accident, and they've stayed, and they live off the fish. There aren't any young fish this year. You find out where they come from, and what's got a pipe in it. In between, people tell you
 what they were going to do when they landed.
@@ -9,7 +9,7 @@ from tools.dustwallow_quests import ask, stand, steps
 from tools.levelling_zone import Q
 from tools.shattered_reaches_quests import boss
 
-R, V, A, T = "petrified_sea", "full_fathom_five", "air_pocket", "swim-through"
+R, V, A, T = "malachar", "full_fathom_five", "air_pocket", "swim-through"
 (FERGAL, XOCHITL, BRUNNA, PERPETUA, TOMASZ, ROKWEZI, TAHOMA, PHILIPPA, GHARZUL, TRIXI, INES) = ("pts_innkeeper", "pts_shop", "pts_smith", "pts_mayor", "pts_fisher", "pts_troll", "pts_tauren", "pts_undead", "pts_orc", "pts_goblin", "pts_ines")
 NED, VOGT, BOLO, SESI, AURELIO = "pts_wrecks", "pts_reef", "pts_kelp", "pts_pod", "pts_calm"
 AT = TW.SPOTS
@@ -27,11 +27,11 @@ CALLED = {"Fin in the Road": "fins", "Malachite Ray": "rays", "White Gull, Very 
           "The Grouper in the Shaft": "grouper", "Ganger Holt Slade": "Slade", "Ninety-One Needles": "needles", "The Anchor Nobody Weighed": "anchor", "The Last Wet Fathom": "fathom", "What's Been Breathing In Here": "breathing", "Bumphead, Dripping": "bumpheads", "The Moon That Swam In": "moon", "Tunnel Gurnard": "gurnards"}
 
 FIGHTS = {
-    "pts_new_arrival": dict(zone="The Petrified Sea", at=AT["nets"], radius=5, level=53, waves=[["Fin in the Road", "Fin in the Road"], ["Hammerhead, Living Up to It", "Fin in the Road", "Fin in the Road"], ["White Gull, Very Heavy", "Hammerhead, Living Up to It", "White Gull, Very Heavy", "Fin in the Road"]], where="the west side of Dead Reckoning",
+    "pts_new_arrival": dict(zone="Malachar", at=AT["nets"], radius=5, level=53, waves=[["Fin in the Road", "Fin in the Road"], ["Hammerhead, Living Up to It", "Fin in the Road", "Fin in the Road"], ["White Gull, Very Heavy", "Hammerhead, Living Up to It", "White Gull, Very Heavy", "Fin in the Road"]], where="the west side of Dead Reckoning",
                             intro="You hear it before you see it. It's a ship, and it's got everything set, and it's coming down the back of the wave with a noise like a saw. Then it stops, and nobody on it does. Perpetua's shouting for the blankets. There are nineteen people lying on the green, groaning, and there's a fin coming up the road, and there's another one behind it.",
                             between=["A cabin boy's sitting up. He's looking at the sea, and he's looking at his hand, flat on the top of it. \"You're all right, love,\" says Xochitl. \"It does that.\"", "They've got fourteen of them onto the deck. There's one old man who won't be carried. He's walking, by himself, very slowly, with his arms held out as if it might start moving."],
                             won="That's all nineteen. Fergal's got soup on, and it's gone to the end of the table. The captain's the last. He stands at the rail with a blanket on and he looks out at it.\n\n\"But it's on the *chart*,\" he says.\n\n\"There we are,\" says Xochitl."),
-    "pts_all_through_the_square": dict(zone="The Petrified Sea", at=AT["square"], radius=6, level=54, waves=[["Slab-Cutter", "Slab-Cutter"], ["Company Ganger", "Slab-Cutter", "Slab-Cutter"], ["Company Ganger", "Slab-Cutter", "Company Ganger", "Breaker, Mid-Fall"]], where="the square in Dead Reckoning, at night",
+    "pts_all_through_the_square": dict(zone="Malachar", at=AT["square"], radius=6, level=54, waves=[["Slab-Cutter", "Slab-Cutter"], ["Company Ganger", "Slab-Cutter", "Slab-Cutter"], ["Company Ganger", "Slab-Cutter", "Company Ganger", "Breaker, Mid-Fall"]], where="the square in Dead Reckoning, at night",
                                        intro="It's past midnight, and nobody's gone to bed. They're all along the rails with their lamps shut. Then Tomasz puts his finger up. There's a small sound, like somebody running a thumb down a comb, and there it is. It's a fin, and it's as long as your thumb. It's got another one behind it. \"Don't anybody *move*,\" says Perpetua. And there are boots on the planks.",
                                        between=["\"That's Company property!\" There's a man with a sack. He gets as far as the bell, and Gharzul's standing next to it. He doesn't do anything. He only looks down, and he says, \"Do you take salt?\"", "There are hundreds of them. They're coming up through the square in lines, and they go round people's feet. Philippa's got her skirt held up in both hands, and she's crying, and she doesn't seem to have noticed."],
                                        won="They've gone through. You can hear them going away down the trough, like rain on a long roof. The planks have got a thousand tiny scratches in them, all going the same way.\n\nNobody wants to be the first to talk. Then Fergal says that he'll put the kettle on, and somebody ought to fetch it back from the end of the table."),

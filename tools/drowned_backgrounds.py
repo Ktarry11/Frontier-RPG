@@ -1,4 +1,4 @@
-"""The Drowned Cathedral's battle backgrounds, made out of ones we've already got, with a roof to stand on (26 Dec 2026). Run once: PYTHONPATH=. python3 tools/drowned_backgrounds.py"""
+"""Vespermere's battle backgrounds, made out of ones we've already got, with a roof to stand on (26 Dec 2026). Run once: PYTHONPATH=. python3 tools/drowned_backgrounds.py"""
 import cv2
 import numpy as np
 from PIL import Image

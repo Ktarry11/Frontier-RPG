@@ -1,4 +1,4 @@
-# The Drowned Cathedral (56-59), prestige 5
+# Vespermere (56-59), prestige 5
 
 Kyle's idea (25 Dec 2026, `docs/zone_ideas_kyle.md`, number 9): "An enormous forest of ancient stone towers emerging from a black lake. The towers are the remains of a civilization that built its cities vertically. Bridges connecting tower rooftops. Small islands containing abandoned monasteries. Enormous bells beneath the water. Strange aquatic creatures. Ancient staircases descending into submerged districts. Nobody knows why the water never rises or falls."
 
@@ -8,7 +8,7 @@ It's a city that was built upward, and the water's come as far as the eaves, and
 
 | | |
 |---|---|
-| Map | The Drowned Cathedral, 236x220 (`tools/handbuilt_home_drowned.py`): about forty roofs in slate, clay, copper and lead, with planks between them, over black water with a lit city under it |
+| Map | Vespermere, 236x220 (`tools/handbuilt_home_drowned.py`): about forty roofs in slate, clay, copper and lead, with planks between them, over black water with a lit city under it |
 | Subzones | Eaves (the town, south), the Long Nave (the cathedral's own roof, shaped like a cross, in the middle), the Chimneys (east, clay, and somebody's still lighting the fires), the Copper Quarter (north-east, green domes), the Bishop's Leads (north), the Monasteries (west, three small roofs with gardens on them), the Gutters (south-east, narrow), the Steeples (north-west, where only the tips come up) |
 | Way in | Eastern Plaguelands East, prestige 5 |
 | Dungeon | Evensong, 58-59: down the bell tower and into the cathedral, which is full of water and full of people, and they're in the middle of a service |

@@ -1,8 +1,8 @@
-"""What the Colorless Country's map is made of (docs/colorless_country_brief.md): ground that we already had with the color taken out of it, and inside the rings the same ground with too much."""
+"""What Madderfell's map is made of (docs/colorless_country_brief.md): ground that we already had with the color taken out of it, and inside the rings the same ground with too much."""
 from tools import caverns_kit as K
 
 CS, MG, WS = "caelora/ground/", "moonglade/ground/", "frontier_town/ground/"
-REGION = "The Colorless Country"
+REGION = "Madderfell"
 #: a dye: red, yellow and blue. A material's (path, how bright, how much of its own color, tint), so a grey one takes the tint whole
 RED, YELLOW, BLUE = (1.55, 0.34, 0.36), (1.5, 1.22, 0.32), (0.34, 0.62, 1.6)
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Colorless Country's art (docs/colorless_country_brief.md): props, creatures and doors that we already had, each in grey or in one color that's too bright.
+"""Madderfell's art (docs/colorless_country_brief.md): props, creatures and doors that we already had, each in grey or in one color that's too bright.
 
     python3 tools/colorless_art.py
 

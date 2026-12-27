@@ -1,5 +1,5 @@
 """
-Hand-built: the Drowned Cathedral's dungeon and its two caves (docs/drowned_cathedral_brief.md, 26 Dec 2026).
+Hand-built: Vespermere's dungeon and its two caves (docs/drowned_cathedral_brief.md, 26 Dec 2026).
 
 EVENSONG (196x196), level 58-59 ... down the bell tower, and you come in at the back of the cathedral. It's full of water, and it's full of people, and the sun's coming through the windows from somewhere
     The Belfry  1 The Ringer Who Can't Let Go    The Turning Stair    The Choir Stalls  2 The Choir, All Breathing In    The Organ Loft  3 The Organ With the River in It
@@ -17,7 +17,7 @@ from tools.handbuilt_mythic_wings import each
 
 SONG, ATTIC, FONT = "Evensong", "The Attic", "The Font"
 FLOORS = (SONG, ATTIC, FONT)
-CITY = "The Drowned Cathedral"
+CITY = "Vespermere"
 REGION = {f: CITY for f in FLOORS}
 SIZE = {SONG: (196, 196), ATTIC: (124, 108), FONT: (116, 108)}
 DOOR = {SONG: (30, 195), ATTIC: (62, 107), FONT: (58, 107)}

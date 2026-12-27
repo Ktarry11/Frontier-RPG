@@ -1,4 +1,4 @@
-# The Round Road (22-25), prestige 1
+# Wendway (22-25), prestige 1
 
 Started 26 Dec 2026. The first place that only opens to somebody who's prestiged (Kyle, 26 Dec 2026: "As the world grows. Eventually I'll want prestige only zones etc.").
 
@@ -8,7 +8,7 @@ It's a real sort of place: a very old Japanese pilgrimage of eighty-eight temple
 
 | | |
 |---|---|
-| Map | The Round Road, 232x212: a ring round a mountain, with the sea on one side (`tools/handbuilt_home_round_road.py`) |
+| Map | Wendway, 232x212: a ring round a mountain, with the sea on one side (`tools/handbuilt_home_round_road.py`) |
 | Way in | A red gate in Ashenvale East, prestige 1 (`world/zone_gates.py` ZONE_MIN_PRESTIGE) |
 | Town | Number One |
 | Dungeon | The Eighty-Eighth, 24-26: the One Who Says Ah, the One Who Says Um, the Bell Nobody's Rung, Everything They Were Carrying, Everybody's Staff; on heroic, the Landlady |

@@ -1,5 +1,5 @@
 """
-The Round Road's fights (tools/round_road_data.py, docs/round_road_brief.md): the Eighty-Eighth (24-26), the Whirl (24) and the Kitchen on the Pass (25).
+Wendway's fights (tools/round_road_data.py, docs/round_road_brief.md): the Eighty-Eighth (24-26), the Whirl (24) and the Kitchen on the Pass (25).
 Several mechanics on normal; heroic keeps them, harder, and adds one.
 
   The One Who Says Ah      Breathes Out, a warned row (brace); Shouts You Down, slows the healer (dispel the magic). Heroic: The First Sound There Was, a cast (interrupt it)

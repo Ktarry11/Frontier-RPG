@@ -1,5 +1,5 @@
 """
-The Upside-Down Forest (31-34), with the town of Taproot, the Crown and two caves. Only for somebody who's prestiged. Read by tools/levelling_zone.py; the maps are tools/handbuilt_home_upside.py and
+Underbough (31-34), with the town of Taproot, the Crown and two caves. Only for somebody who's prestiged. Read by tools/levelling_zone.py; the maps are tools/handbuilt_home_upside.py and
 handbuilt_home_upside_deeps.py, the fights are combat/encounters/upside.py, the quests are tools/upside_quests.py, and the plan is docs/upside_down_brief.md.
 
 THE STORY. The trees go down. Their roots are up in the air, holding on to the clouds, and a crew of netters has been taking the clouds away by the barrel, so the trees are slipping. It all grew from one acorn, and Wilhelmina Oakes planted it
@@ -8,7 +8,7 @@ when she was six, and she put it in the wrong way up, and she's never told anybo
 from tools import handbuilt_home_upside as TW
 
 KEY, PREFIX = "upside", "upd"
-WOOD = "The Upside-Down Forest"
+WOOD = "Underbough"
 CROWN, LARDER, POND = "The Crown", "The Larder", "Under the Pond"
 PARENT, DEEPS = WOOD, "handbuilt_home_upside_deeps"
 OPEN = {WOOD: "handbuilt_home_upside"}
@@ -69,7 +69,7 @@ TABLES = {
         "The Low Wood": {"Boar, Mostly Moss": 5, "Red Squirrel With Opinions": 3, "The Hill That Walked Off": 0}}},
 }
 _N = {"herb_kingsblood": 3, "herb_liferoot": 3, "herb_fadeleaf": 2, "herb_goldthorn": 2, "ore_iron": 3, "ore_silver": 1, "ore_mithril": 1}
-NODES = {"upside-down_forest": {"slots": 26, "active_percent": 0.42, "table": _N}}
+NODES = {"underbough": {"slots": 26, "active_percent": 0.42, "table": _N}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 
 
@@ -132,11 +132,11 @@ TOWN = dict(
 COUNSEL = set(TOWN["vendors"]) | set(TOWN["people"])
 HUB_GIVERS = COUNSEL | {"upd_green", "upd_waters", "upd_low", "upd_slip", "upd_gold"}
 ELSEWHERE = {
-    "upd_green": ("upside-down_forest", TW.NPCS["green"], ("Tam Birkett, Forester", "human", "male", 28, "left", "I fell *in* love with this one. It's the greenest. You lie on your stomach, on a root, and put your chin on your hands, and it's all going on down there. There's weather. There's a pair of buzzards that I've been watching since March, and I've only ever seen the tops of them.")),
-    "upd_waters": ("upside-down_forest", TW.NPCS["waters"], ("Perla Vidal, Pool-Keeper", "human", "female", 55, "left", "I skim them. You get leaves, and you get frogs who've lost count. That little one over there's new, it was only a drop in the spring. They start off as a drop, on the end of a root, and if nobody walks into it, then it grows. I've put a flag on it. It's got two water boatmen already. They're very proud.")),
-    "upd_low": ("upside-down_forest", TW.NPCS["low"], ("Ulrika Frost, of the Nursery", "human", "female", 44, "right", "Hush, they can hear you. These are the little ones. They've come up the ordinary way, and they don't know why, and the big ones go over the top of them with their roots all waving about, and nobody says anything. I tell them that there's nothing wrong with it. I tell them that there are whole forests like that. I don't think that they believe me.")),
-    "upd_slip": ("upside-down_forest", TW.NPCS["slip"], ("Ignatius Boyle, at the Edge", "human", "male", 39, "left", "There were sixty of us in that one. We all got out, thank God, it was a Tuesday, and they were at market. It went in the time that it takes to say it. It let go of the sky, and there was a sort of a sigh, and there was a hole. I come and sit here. My hat's down there. I know that it's stupid, it's just that it was a very good hat.")),
-    "upd_gold": ("upside-down_forest", TW.NPCS["gold"], ("Shu-Fen Liang, Leaf-Catcher", "human", "female", 31, "right", "You've come at the wrong time of the year for it! In the autumn they come *up*. The whole Well lets go at once. They come up past you, gold, thousands of them, and they don't make a sound, and they go on up through the roots until you can't see them. I've got a net. I've never used it. I always think, 'I'll catch the next one.'")),
+    "upd_green": ("underbough", TW.NPCS["green"], ("Tam Birkett, Forester", "human", "male", 28, "left", "I fell *in* love with this one. It's the greenest. You lie on your stomach, on a root, and put your chin on your hands, and it's all going on down there. There's weather. There's a pair of buzzards that I've been watching since March, and I've only ever seen the tops of them.")),
+    "upd_waters": ("underbough", TW.NPCS["waters"], ("Perla Vidal, Pool-Keeper", "human", "female", 55, "left", "I skim them. You get leaves, and you get frogs who've lost count. That little one over there's new, it was only a drop in the spring. They start off as a drop, on the end of a root, and if nobody walks into it, then it grows. I've put a flag on it. It's got two water boatmen already. They're very proud.")),
+    "upd_low": ("underbough", TW.NPCS["low"], ("Ulrika Frost, of the Nursery", "human", "female", 44, "right", "Hush, they can hear you. These are the little ones. They've come up the ordinary way, and they don't know why, and the big ones go over the top of them with their roots all waving about, and nobody says anything. I tell them that there's nothing wrong with it. I tell them that there are whole forests like that. I don't think that they believe me.")),
+    "upd_slip": ("underbough", TW.NPCS["slip"], ("Ignatius Boyle, at the Edge", "human", "male", 39, "left", "There were sixty of us in that one. We all got out, thank God, it was a Tuesday, and they were at market. It went in the time that it takes to say it. It let go of the sky, and there was a sort of a sigh, and there was a hole. I come and sit here. My hat's down there. I know that it's stupid, it's just that it was a very good hat.")),
+    "upd_gold": ("underbough", TW.NPCS["gold"], ("Shu-Fen Liang, Leaf-Catcher", "human", "female", 31, "right", "You've come at the wrong time of the year for it! In the autumn they come *up*. The whole Well lets go at once. They come up past you, gold, thousands of them, and they don't make a sound, and they go on up through the roots until you can't see them. I've got a net. I've never used it. I always think, 'I'll catch the next one.'")),
 }
 FACTIONS = {}
 DEFAULT_FACTION = "orgrimmar"

@@ -1,5 +1,5 @@
 """
-Hand-built: the Petrified Sea (236x212), level 51-54, prestige 1 (docs/petrified_sea_brief.md, 26 Dec 2026).
+Hand-built: Malachar (236x212), level 51-54, prestige 1 (docs/petrified_sea_brief.md, 26 Dec 2026).
 
 THE PLACE. A sea with a storm on it, all of it stone. The swells run from the north to the south, each a hill of malachite with white quartz along the top, and you walk in the troughs. They all bend round the Eye, which is a whirlpool with a hole down the middle.
 
@@ -16,7 +16,7 @@ from tools.petrified_kit import K
 from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 
 BAKED_DIR = "assets/tiles/petrified/baked"
-NAME, REGION = "The Petrified Sea", D.REGION
+NAME, REGION = "Malachar", D.REGION
 W, H = 236, 212
 FATHOM, POCKET, SWIM = "Full Fathom Five", "The Air Pocket", "The Swim-Through"
 HOST = ("East Azshara", (0, 0))

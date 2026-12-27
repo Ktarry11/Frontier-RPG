@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Bone Country's art (docs/bone_country_brief.md): ivory to walk on and the inside of it, which is drawn here; and everything else is sand, leaves, trees and animals that we already had, in the country's own colors: cream, rust and a green-blue.
+"""Ossara's art (docs/bone_country_brief.md): ivory to walk on and the inside of it, which is drawn here; and everything else is sand, leaves, trees and animals that we already had, in the country's own colors: cream, rust and a green-blue.
 
     python3 tools/bone_art.py
 """

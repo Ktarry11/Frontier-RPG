@@ -120,3 +120,6 @@ The bar is in `docs/place_standard.md`, "Zones, subzones and towns".
 ## Next
 Nothing. Every open zone, Orgrimmar, and every town, subzone and sea map that was plain has been round (23 Dec 2026). A new place is drawn to
 `docs/place_standard.md` from the start.
+
+## A zone has a name, not a description
+Kyle, 27 Dec 2026, about seven zones that had been built under their working titles: "Currently they're descriptions and not names". Give it a proper one before the build, one word if it'll go, and check that nothing else in the game has it.

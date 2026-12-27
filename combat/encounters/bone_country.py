@@ -1,5 +1,5 @@
 """
-The Bone Country's fights (tools/bone_country_data.py, docs/bone_country_brief.md): the Long Bone (49-50), the Ear (47-48) and the Knuckle (48-49).
+Ossara's fights (tools/bone_country_data.py, docs/bone_country_brief.md): the Long Bone (49-50), the Ear (47-48) and the Knuckle (48-49).
 Several mechanics on normal; heroic keeps them, harder, and adds one.
 
   Splint Number Nine               Tightens, holds somebody; Three Straps and a Buckle, armor until it's worn down. Heroic: Pulls It Straight, a warned blow

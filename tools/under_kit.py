@@ -1,8 +1,8 @@
-"""What the World Below the World's map is made of (docs/world_below_brief.md): dark glass with lights in it, and the Barrens' own grass and trees with their colors turned round."""
+"""What Nadir's map is made of (docs/world_below_brief.md): dark glass with lights in it, and the Barrens' own grass and trees with their colors turned round."""
 from tools import caverns_kit as K
 
 UN = "under/ground/un_"
-REGION = "The World Below the World"
+REGION = "Nadir"
 
 
 def g(name, bright=1.0, color=1.0, tint=(1.0, 1.0, 1.0)):

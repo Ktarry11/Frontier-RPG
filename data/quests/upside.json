@@ -4,7 +4,7 @@
       "quest_id": "upd_an_inch_a_night",
       "title": "An Inch a Night",
       "giver_npc_id": "upd_mayor",
-      "zone": "upside-down_forest",
+      "zone": "underbough",
       "level_min": 31,
       "level_max": 33,
       "description": "You'll want to know which way's up. It's that way, and it's also that way. You'll pick it up. I'm Alderman Lis, and I do the drains, and the dances, and I do the measuring. Come and look at this nail. I put it in on the first of the month, and it was level with the sill. We're slipping, my friend. The whole tree is. It hangs from its roots, and the roots hold on to the clouds, and I can't think why there should be fewer clouds. And as if that weren't enough, there are moles. They're digging in the *roots*. They think that it's the ground! They fall out on people, and they weigh as much as a pig. And there are beetles going about on their backs, who think that they're walking. I can't have them loosening what we've got left. Could you clear the ones over the road?",
@@ -13,13 +13,13 @@
           "type": "kill",
           "target": "Sky Mole",
           "count": 7,
-          "zone": "upside-down_forest"
+          "zone": "underbough"
         },
         {
           "type": "kill",
           "target": "Beetle, Wrong Way Up",
           "count": 4,
-          "zone": "upside-down_forest"
+          "zone": "underbough"
         }
       ],
       "accept_text": "Look up as you go. I know that you'd normally look down, but look up.",
@@ -102,14 +102,14 @@
       "quest_id": "upd_what_they_hold",
       "title": "Holding Hands",
       "giver_npc_id": "upd_tauren",
-      "zone": "upside-down_forest",
+      "zone": "underbough",
       "level_min": 32,
       "level_max": 33,
       "description": "He's told you that it's settling. He's a kind man. I've lain on my back under every one of the big ones this week. I'd like you to do the same, and then tell me what you think. I may only be sad. There's a root over by the Green Well, and there's one by the Red, and there's one by the Gold. Find the end of each of them. You'll have to follow it up with your eyes, right up to the tips, and see what it's got hold of. There isn't any hurry. They don't like to be stared at, but they don't mind if you're lying down.",
       "objectives": [
         {
           "type": "steps",
-          "zone": "upside-down_forest",
+          "zone": "underbough",
           "label": "Lie down under the roots by the Green, Red and Gold Wells and see what they're holding",
           "spots": [
             {
@@ -212,7 +212,7 @@
       "quest_id": "upd_by_the_barrel",
       "title": "By the Barrel",
       "giver_npc_id": "upd_shop",
-      "zone": "upside-down_forest",
+      "zone": "underbough",
       "level_min": 33,
       "level_max": 34,
       "description": "I'm going to tell you something, and I'd like you to not look at me while I do it. I sold them the hooks. It was a very big order! He's called Drury, he's got a nice coat, and he paid cash. He said that it was for bales. I went up there on Sunday to see if he wanted any more, and they'd got a *cloud* on one. They've got a whole row of clouds on ropes, like cows. They wring them out in a barrel, and they put a lid on. It kept on trying to go back up. I've got one of my own hooks in my pocket now, I took it out of one. I don't sleep. Bring me the nets, as many as you can get off those netters, and I'll put them on a fire, and then I'm going to go up there and I'm going to stand on his foot.",
@@ -226,7 +226,7 @@
           "type": "kill",
           "target": "Cloud on a Rope",
           "count": 4,
-          "zone": "upside-down_forest"
+          "zone": "underbough"
         }
       ],
       "accept_text": "If a cloud's still got a hook in it, then it'll rain on you. It doesn't mean it.",
@@ -309,7 +309,7 @@
       "quest_id": "upd_please_hurry",
       "title": "Please Hurry",
       "giver_npc_id": "upd_postie",
-      "zone": "upside-down_forest",
+      "zone": "underbough",
       "level_min": 33,
       "level_max": 34,
       "description": "That's never been posted. Look, there's no stamp. You found it on one of them? Then it's lost mail, and lost mail's mine. It says, 'Dear Mr. Drury, we have had no rain since the winter. We've sold the bell to pay you. The first barrels were very good, but they don't last, so please hurry.' Oh, that's a real place. It's off my old round, there's a school. They don't *know*. They think that he's got it out of a well. I'm going to write them a letter. I'm going to tell them where it's been coming from. They're decent people, they'd sooner go thirsty. But there's a wagon of it on the road up there, and the netters are guarding it, and I'd like that one to get through first. They've been waiting long enough.",
@@ -318,7 +318,7 @@
           "type": "kill",
           "target": "Cloud-Netter",
           "count": 6,
-          "zone": "upside-down_forest"
+          "zone": "underbough"
         }
       ],
       "accept_text": "I'll drive the wagon. I've got a hat that says 'MAIL,' and nobody ever stops a hat.",
@@ -401,7 +401,7 @@
       "quest_id": "upd_slowly_now",
       "title": "Up, and Slowly",
       "giver_npc_id": "upd_shop",
-      "zone": "upside-down_forest",
+      "zone": "underbough",
       "level_min": 33,
       "level_max": 34,
       "description": "I didn't stand on his foot. I got there, and I saw it, and I forgot. There's one on the big winch. It's the biggest that I've ever seen, and it's got four of my hooks in it, and it's stopped pulling. It's just hanging there. I've had a look at the winch. I can let it out, but it's got to go slowly, because it's got the whole of the sky pulling on the one end and me on the other. It'll take me ten minutes. They're going to see it go, you can't hide a cloud. All I'm asking you for is ten minutes. I've got strong arms, and I've got a great deal to be sorry for.",
@@ -493,7 +493,7 @@
       "quest_id": "upd_drury",
       "title": "He's Got a Permit",
       "giver_npc_id": "upd_orc",
-      "zone": "upside-down_forest",
+      "zone": "underbough",
       "level_min": 34,
       "level_max": 34,
       "description": "The shopkeeper's told us all about it. He stood on a table, and he cried, and nobody shouted at him. In my clan somebody'd have lost an ear. I'm getting used to it. But there's still the one with the coat, and he's called Drury. He came to the inn. He put a paper on the bar and he said that it was a permit, and that it was for the sky, and that he'd be putting his men back up in the morning. He looked at me and he said, 'And what are you going to do about it?' I've got one bad knee, and I'm fifty-eight, and I've been trying for six years to be somebody who doesn't answer that question. So I'm asking you to answer it.",
@@ -502,7 +502,7 @@
           "type": "kill_boss",
           "target": "Drury, Who Sells It by the Barrel",
           "count": 1,
-          "zone": "upside-down_forest"
+          "zone": "underbough"
         }
       ],
       "accept_text": "He'll offer you a share. Everybody's got a face that they make when they're offered a share, and I'd like to know what yours is.",
@@ -790,7 +790,7 @@
       "quest_id": "upd_a_loaf_of_gold",
       "title": "I'm Not Going to Run",
       "giver_npc_id": "upd_mayor",
-      "zone": "upside-down_forest",
+      "zone": "underbough",
       "level_min": 34,
       "level_max": 34,
       "description": "It's coming up tonight. Tam's been on his stomach by the Well since noon, and he says that it's let go, and that it's rising about as fast as a balloon. There's only the one, and it's a whole wood. It's a whole *other* wood, my friend. Everybody's going to be there. I've had bunting done. But the trees will want to look, they always lean in, and there's some of them have had enough of people by now, and I wouldn't blame them. The bats'll come for the lamps. And I'm told that not all of Drury's men went home. She's eighty-six, and she's told me that she's going to go out on the root and catch it by herself, and I've never in my life been able to tell her what to do. Will you stay close?",
@@ -882,7 +882,7 @@
       "quest_id": "upd_told_nobody",
       "title": "What She's Never Told Anybody",
       "giver_npc_id": "upd_gardener",
-      "zone": "upside-down_forest",
+      "zone": "underbough",
       "level_min": 34,
       "level_max": 34,
       "description": "Shut the door, dear. Put the cat out. No, she can stay, she's deaf. They want me to say which way up. They've got a committee! They think that I'd know, because I'm so old. I've had eighty years of people asking me how it all started, and I've said, 'I couldn't tell you.' I *could* tell you. I was there. I was six, and I'd got mud on my pinafore. I've never said it to my husband, God rest him, and he fell in the Red Well twice. I'd like to say it the once. You've got a face like a shut door, I mean that nicely. Would you ask me?",
@@ -975,7 +975,7 @@
       "quest_id": "upd_only_the_tops",
       "title": "I've Only Ever Seen the Tops of Them",
       "giver_npc_id": "upd_green",
-      "zone": "upside-down_forest",
+      "zone": "underbough",
       "level_min": 32,
       "level_max": 33,
       "description": "Shh, get down. No, right down, on your front. You see them? They're going round. That's him, he's got the bent feather. They've got a chick this year, I can hear it. I'll tell you what I can't stand. It's the harts. I know, they're lovely, they've got leaves on. But they've started coming down to the edge to rub, and they've had half of the bank in, and it goes down there like a bomb. And there's a lot of spiders gone down for the winter, and they've got it into their heads to spin right across the Well, from side to side. She flew into it on Tuesday. I had to crawl out on a root with my penknife. I'd do it again. I'd sooner not have to, though. I was sick.",
@@ -984,13 +984,13 @@
           "type": "kill",
           "target": "Hart With Leaves On",
           "count": 6,
-          "zone": "upside-down_forest"
+          "zone": "underbough"
         },
         {
           "type": "kill",
           "target": "Spider Gone Down for the Winter",
           "count": 4,
-          "zone": "upside-down_forest"
+          "zone": "underbough"
         }
       ],
       "accept_text": "If you go out on the root, keep three things on it. It doesn't matter which three.",
@@ -1074,7 +1074,7 @@
       "quest_id": "upd_not_bridges",
       "title": "They Aren't Bridges",
       "giver_npc_id": "upd_orc",
-      "zone": "upside-down_forest",
+      "zone": "underbough",
       "level_min": 32,
       "level_max": 33,
       "description": "I'll tell you how you cross one. You don't look down, and you don't look at your feet. You pick something on the other side, and you walk to it as if it owed you money. I've been across all four of them now. It took me two years. But the roots over the Red Well have gone bad. They're tired, and nobody ever asked them if they'd mind being a bridge. There was a man on one last night, and it just rolled over, like somebody in bed. We got him by the braces. Some of them have come loose altogether, and they grab hold of you, because they want something to hold on to. And the boars don't help, they've been scratching their backsides on the ends. Clear me a way across. I promised that I'd take my granddaughter on Sunday.",
@@ -1083,13 +1083,13 @@
           "type": "kill",
           "target": "Root That Wants a Hand",
           "count": 6,
-          "zone": "upside-down_forest"
+          "zone": "underbough"
         },
         {
           "type": "kill",
           "target": "Boar, Mostly Moss",
           "count": 5,
-          "zone": "upside-down_forest"
+          "zone": "underbough"
         }
       ],
       "accept_text": "Say thank you when you get to the other side. It's only manners.",
@@ -1169,7 +1169,7 @@
       "quest_id": "upd_tuesdays",
       "title": "I'm Sick on Wednesdays",
       "giver_npc_id": "upd_postie",
-      "zone": "upside-down_forest",
+      "zone": "underbough",
       "level_min": 31,
       "level_max": 32,
       "description": "It's the squirrels. I've got a good name to keep up, I've never lost a letter in nineteen years, and I've got a sack here with a hole in it. They think that they're nuts. No, I mean that they think that the *letters* are nuts. They'll take anything that you look after. They bury them! They dig a little hole, and they pop it in, and they pat it down. I've got a love letter gone, and I've got a bill, and there's one with black round the edge that somebody's waiting for. You can get them back if you give the squirrel a shake. And there's a hoard of theirs, off by the Gold Well, with a proper door on it, and if there's one in there, then I'd bet my boots that there's more.",
@@ -1183,7 +1183,7 @@
           "type": "kill",
           "target": "Red Squirrel With Opinions",
           "count": 3,
-          "zone": "upside-down_forest"
+          "zone": "underbough"
         }
       ],
       "accept_text": "They'll tell you what they think of you. You mustn't take it to heart.",
@@ -1263,7 +1263,7 @@
       "quest_id": "upd_four_thousand",
       "title": "Four Thousand and Eleven",
       "giver_npc_id": "upd_postie",
-      "zone": "upside-down_forest",
+      "zone": "underbough",
       "level_min": 32,
       "level_max": 32,
       "description": "I put my ear to the door. There's somebody in there *counting*. I knocked, and I said, 'Post!' and it stopped, and there was a dreadful silence, and then it said, 'One.' I think I've made an enemy. It's a mole. They've got him in to do the stores, he's a professional, and every time that anybody knocks he's got to go back to the beginning. He's thrown a sack of hazels at me through the letterbox. The thing is, he's got two years of the mail in there. He's filed it. He's got it under 'Not Sure.' There's weevils in with it, and they're eating the addresses. You'll have to go in there and have it out with him. Try and let him get to the end of a row first.",
@@ -1361,7 +1361,7 @@
       "quest_id": "upd_a_drop",
       "title": "It Was Only a Drop in the Spring",
       "giver_npc_id": "upd_waters",
-      "zone": "upside-down_forest",
+      "zone": "underbough",
       "level_min": 31,
       "level_max": 33,
       "description": "That's nineteen big ones, and there's seven small. I know them all. That's Long Harriet, and that's the Sulky One. You can put your hand flat on the bottom of them, if you're gentle. It's like touching a cat. It's these sprites. They're cross, I don't know what about, it's their nature. They fly straight through the pools, for the noise of it! It goes 'plop,' and there's a hole, and everything that lives in there's suddenly out on the grass. I lost a Tuesday's worth of tadpoles. And the beetles have worked out that if a lot of them hang on to one side, then it tips. I'd like to see the little one get to the summer. It's only got two water boatmen, and one of them's shy.",
@@ -1370,13 +1370,13 @@
           "type": "kill",
           "target": "Cross Little Sprite",
           "count": 7,
-          "zone": "upside-down_forest"
+          "zone": "underbough"
         },
         {
           "type": "kill",
           "target": "Beetle, Wrong Way Up",
           "count": 4,
-          "zone": "upside-down_forest"
+          "zone": "underbough"
         }
       ],
       "accept_text": "Duck under them. They've got feelings.",
@@ -1459,7 +1459,7 @@
       "quest_id": "upd_other_way_up",
       "title": "It Thinks It's You",
       "giver_npc_id": "upd_troll",
-      "zone": "upside-down_forest",
+      "zone": "underbough",
       "level_min": 32,
       "level_max": 33,
       "description": "You know de big one, by de path, on de west side? I jump in dere every mornin'. You go up t'rough de bottom an' you come out inside, an' it's a whole little world, wit' a sun. Yesterday I come up, an' dere's a face. It's *dis* big. It's a newt, mon, a great big smilin' newt, an' it's standin' on de ceilin', an' it look at me like I'm de one who's upside down! An' it reach out, very kind, an' it pick me up by de foot, an' it try to put me de right way round. I nearly drown. It mean well. Dat's what make it so bad. It been doin' it to all of dem, de frogs an' de beetles are all standin' on dere heads. You go an' tell it dat we're fine.",
@@ -1556,7 +1556,7 @@
       "quest_id": "upd_little_ones_low",
       "title": "There's Nothing Wrong With It",
       "giver_npc_id": "upd_low",
-      "zone": "upside-down_forest",
+      "zone": "underbough",
       "level_min": 32,
       "level_max": 33,
       "description": "They've stopped growing. You can see it in the leaves. There's one over there who's started to lean, he's trying to get his head down to the ground, he wants to be like his father. I found him yesterday with a branch in the mud. It's what people *say*. The squirrels sit up there on the big ones, and they make remarks. I don't speak squirrel, but you can tell. And there are boars who come through every night and knock one of them flat, and they don't even look round. I've been up with them till all hours. I'm reading to them. It's a book about an orchard. Would you chase that lot off? They're only small. They need somebody big to be on their side for once.",
@@ -1565,13 +1565,13 @@
           "type": "kill",
           "target": "Red Squirrel With Opinions",
           "count": 5,
-          "zone": "upside-down_forest"
+          "zone": "underbough"
         },
         {
           "type": "kill",
           "target": "Boar, Mostly Moss",
           "count": 5,
-          "zone": "upside-down_forest"
+          "zone": "underbough"
         }
       ],
       "accept_text": "Say something nice about their leaves when you go by. Say it as if you hadn't meant them to hear.",
@@ -1651,7 +1651,7 @@
       "quest_id": "upd_the_hill",
       "title": "The Hill Got Up",
       "giver_npc_id": "upd_low",
-      "zone": "upside-down_forest",
+      "zone": "underbough",
       "level_min": 33,
       "level_max": 33,
       "description": "There's eleven of them missing. I counted, and I counted again. I'd planted a dozen on that little hill by the fence, because it got the light, and I went out there this morning with the watering can, and there wasn't a hill. There were *footprints*. It's a tortoise. It'd been asleep there for so long that it'd got grass, and I've gone and planted a copse on its back. It's woken up, and it's got eleven saplings on it, and it doesn't know what's tickling. It's gone right through the fence, and it's knocked down the shed. It'll have them all off under the first low root that it goes beneath. You'll have to stop it. Oh, do be careful of the third one from the left, because she bruises.",
@@ -1660,7 +1660,7 @@
           "type": "kill_boss",
           "target": "The Hill That Walked Off",
           "count": 1,
-          "zone": "upside-down_forest"
+          "zone": "underbough"
         }
       ],
       "accept_text": "It'll be the only hill that you can hear breathing.",
@@ -1746,7 +1746,7 @@
       "quest_id": "upd_a_very_good_hat",
       "title": "It Was a Very Good Hat",
       "giver_npc_id": "upd_slip",
-      "zone": "upside-down_forest",
+      "zone": "underbough",
       "level_min": 31,
       "level_max": 33,
       "description": "I'll tell you how it was. I was up a ladder. I'd got a nail in my mouth. There was a sigh, like when you let go of something heavy that you'd forgotten you were carrying, and I looked round, and the church had gone. People don't come here. I don't blame them. The trees along the edge have had enough, they saw it happen, and they've been swinging at anything that walks. I can't get any nearer than this. I was thinking that if I could get to the edge, just the once, I could look down and see if it's all right. I don't mean the hat. There was a dog that belonged to the smith. We never did find the dog.",
@@ -1755,11 +1755,11 @@
           "type": "kill",
           "target": "Tree That's Had Enough",
           "count": 7,
-          "zone": "upside-down_forest"
+          "zone": "underbough"
         },
         {
           "type": "steps",
-          "zone": "upside-down_forest",
+          "zone": "underbough",
           "label": "Look over the edge of the Slip",
           "spots": [
             {
@@ -1847,7 +1847,7 @@
       "quest_id": "upd_enough_rope",
       "title": "Enough Rope",
       "giver_npc_id": "upd_slip",
-      "zone": "upside-down_forest",
+      "zone": "underbough",
       "level_min": 32,
       "level_max": 33,
       "description": "I've got forty-one people! They came out of every door. Half of them have never spoken to me since. I've got a basket, and I've got a bell to put on it. What I haven't got is rope, not enough, he's only got four hundred feet. But there's that green thread. The spiders make it, down by the Well, and it's as thin as anything, and I've seen a deer hang from it. If I plait it nine times, it'd hold a horse. I'd need eight good reels. And Hilde wants some beetle shell to line the pulley with, she says that nothing's as slippery. She's been up all night with it. She told me that it was because she couldn't sleep, and she'd got four pairs of dog's boots on the anvil.",
@@ -1942,7 +1942,7 @@
       "quest_id": "upd_wrong_hole",
       "title": "Only the Wrong Hole",
       "giver_npc_id": "upd_undead",
-      "zone": "upside-down_forest",
+      "zone": "underbough",
       "level_min": 32,
       "level_max": 33,
       "description": "May I ask you something? You're alive, so I expect that you'd know. When you look down there, what do you think of? I'll tell you why I ask. I was down for eleven months. I don't talk about it. One's friends all went through the same thing, and one doesn't like to go on. I'd made up my mind about what there was, under things, and I'd got quite used to it. Then I moved here for the quiet, and I was putting out my rubbish, and I looked over the edge. I've been a bit shaky ever since. I wonder if I could just talk at you for a minute or two?",
@@ -2033,7 +2033,7 @@
       "quest_id": "upd_red_streak",
       "title": "He Fell Up",
       "giver_npc_id": "upd_nurse",
-      "zone": "upside-down_forest",
+      "zone": "underbough",
       "level_min": 32,
       "level_max": 32,
       "description": "I've had nine this week, and it's all from the one fox. I've got it on a chart. He jumps, do you see, and he doesn't come down. He lands on the underneath of a root, and he sits there and he laughs. And everybody who sees it thinks, 'I could do that.' I've had a farmer. I've had a priest. I had two brothers who'd bet each other, and I had their mother, who'd gone up to fetch them. He *waits* for them. He gives them a sort of a nod. I don't hold with hurting a fox, but he bit the priest. I've run out of plaster, and I'd like you to go and take him down a peg. Or up one.",
@@ -2042,7 +2042,7 @@
           "type": "kill_boss",
           "target": "The Fox Who Fell Up",
           "count": 1,
-          "zone": "upside-down_forest"
+          "zone": "underbough"
         }
       ],
       "accept_text": "Whatever he does, don't copy it. Put your hand on something, and keep it there.",
@@ -2121,7 +2121,7 @@
       "quest_id": "upd_the_next_one",
       "title": "I'll Catch the Next One",
       "giver_npc_id": "upd_gold",
-      "zone": "upside-down_forest",
+      "zone": "underbough",
       "level_min": 32,
       "level_max": 33,
       "description": "My sister and I used to come. She lives in Hammerfall now, she's got a shop. She always said, 'You're just going to stand there with that net, aren't you?' And I'd say, 'I'm choosing.' It's not the season, but there's always one or two that let go early. I'd got as far as putting my hand out, and an owl came up out of the ground and took it! The owls have gone and dug burrows, all round the edge, and they pop up like corks. They don't even want the leaves. They just don't like to see anybody else with one. And the bats over by the Old Well are as bad. If I could stand there for just one evening and not be flown at, I might do it. I might actually catch one.",
@@ -2130,13 +2130,13 @@
           "type": "kill",
           "target": "Owl in a Burrow",
           "count": 6,
-          "zone": "upside-down_forest"
+          "zone": "underbough"
         },
         {
           "type": "kill",
           "target": "Bat That Stands Up Straight",
           "count": 5,
-          "zone": "upside-down_forest"
+          "zone": "underbough"
         }
       ],
       "accept_text": "Knock on the ground first. They're better if they've been asked.",
@@ -2215,7 +2215,7 @@
       "quest_id": "upd_sister_in_hammerfall",
       "title": "She'll Know",
       "giver_npc_id": "upd_postie",
-      "zone": "upside-down_forest",
+      "zone": "underbough",
       "level_min": 33,
       "level_max": 34,
       "description": "I've never done this before. I've got a letter here that wants to go to Hammerfall, and that's three days there and three days back, and it's not on my round. I could put it in the big bag. It'd get there. But I was there when she caught it. I saw her face. It doesn't seem right to put a thing like that in the big bag. You're a traveler. You'll be going that way, sooner or later, everybody does. There's a gate, and there's a fire just inside it where they all stand about of an evening. She's got a shop, and she comes out to the fire when she's shut it. You needn't say anything. You just hold it out. I'd do it standing up straight, if I were you, and I'd say, 'Post.'",

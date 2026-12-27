@@ -1,4 +1,4 @@
-"""The World Below the World's battle backgrounds: the Barrens' own, turned round to the other side of the wheel, with the ground full of lights (27 Dec 2026). Run once: PYTHONPATH=. python3 tools/under_backgrounds.py"""
+"""Nadir's battle backgrounds: the Barrens' own, turned round to the other side of the wheel, with the ground full of lights (27 Dec 2026). Run once: PYTHONPATH=. python3 tools/under_backgrounds.py"""
 import cv2
 import numpy as np
 from PIL import Image

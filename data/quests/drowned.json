@@ -4,7 +4,7 @@
       "quest_id": "dnc_felt_slippers",
       "title": "Mind Your Boots",
       "giver_npc_id": "dnc_mayor",
-      "zone": "drowned_cathedral",
+      "zone": "vespermere",
       "level_min": 56,
       "level_max": 58,
       "description": "A very good evening to you. It's always evening, here, we keep their hours. You've come in heavy boots, I see. No, no, nobody ever knows. It's only that there's a family of five underneath you, and they've just this minute put the baby down. I'll be brief, then. We live on the roofs, and they live in the houses, and there's sixty feet of water in between, and neither of us makes a fuss. But it's got noisy up here. There are rats in the gutters as big as terriers, they gallop, there's no other word for it. And the gulls have taken to dropping things on the slates to crack them. I had a letter up on Tuesday. It said, 'We were sorry to hear that there's a war in Heaven.' I'd like to be able to tell them that it's over.",
@@ -13,13 +13,13 @@
           "type": "kill",
           "target": "Gutter Rat, Bigger Than You'd Think",
           "count": 8,
-          "zone": "drowned_cathedral"
+          "zone": "vespermere"
         },
         {
           "type": "kill",
           "target": "Gull Off the Weathervane",
           "count": 4,
-          "zone": "drowned_cathedral"
+          "zone": "vespermere"
         }
       ],
       "accept_text": "Tobias does a felt slipper. I'd take it as a kindness.",
@@ -99,14 +99,14 @@
       "quest_id": "dnc_the_bucket",
       "title": "The Bucket Comes Up at Six",
       "giver_npc_id": "dnc_bucket",
-      "zone": "drowned_cathedral",
+      "zone": "vespermere",
       "level_min": 56,
       "level_max": 58,
       "description": "You'll be the one with the shovel. Come and sit here, by the winch, and keep your voice down, this is the best bit. There, that's them ringing the little bell. There's nine tonight. Now, that's a loaf, that's easy, that's the Millers. This one wants to know if his leg'll get better. This one's from a little girl, and she'd like it to be her birthday again. I do what I can. You can't do legs. But I've got a candle here, and I've got a clean blanket, and there's a honey cake from the brothers with an 'E' on it. They've each got to go down their own chimney, or there's talk. I've done my knees in on that ladder. Would you take them round? You put it on the hook, and you let it down slowly, and you knock three times.",
       "objectives": [
         {
           "type": "steps",
-          "zone": "drowned_cathedral",
+          "zone": "vespermere",
           "label": "Let the candle, the blanket and the honey cake down three chimneys in Eaves",
           "spots": [
             {
@@ -209,7 +209,7 @@
       "quest_id": "dnc_stone_and_lime",
       "title": "Stone, and Rope, and Lime",
       "giver_npc_id": "dnc_bucket",
-      "zone": "drowned_cathedral",
+      "zone": "vespermere",
       "level_min": 58,
       "level_max": 59,
       "description": "I want you to look at these. I haven't shown the Provost. That's last month's. It's bread, and a dry Sunday, and could we look after Mother. And that's this week's. 'Please send stone.' That's all that it says. That one's the same, and so's that one. 'Please send rope.' 'Please send lime.' It's all in different hands, but they're the same words, as if somebody'd stood at the front and told them what to put. There isn't a please-and-thank-you among them that they've thought of for themselves. And there's been folk seen on the Bishop's Leads after dark, prying up the parapet, and every one of them's in a wet coat. They aren't from up here. Find out what they've got in those bags.",
@@ -223,7 +223,7 @@
           "type": "kill",
           "target": "Climber From Below",
           "count": 4,
-          "zone": "drowned_cathedral"
+          "zone": "vespermere"
         }
       ],
       "accept_text": "If they're ones who can climb, then they've been told that they may. I'd like to know who by.",
@@ -311,14 +311,14 @@
       "quest_id": "dnc_dinner_time",
       "title": "What's for Dinner at the Aldertons'",
       "giver_npc_id": "dnc_chimneys",
-      "zone": "drowned_cathedral",
+      "zone": "vespermere",
       "level_min": 56,
       "level_max": 58,
       "description": "You can tell a lot from a chimney. I've never met any of them, and I know who's burning the toast. I know when somebody's sitting up. I've got three that I'm worried about, and I've got a cough, and if I put my head down there and cough then they think it's thunder. You needn't do anything. Just put your ear down, and tell me how they sound. There's the Aldertons, that's the one with the two pots. There's old Mr. Finch by himself. And there's the school. I haven't smelled the school in a week. I don't know what I'll do if you tell me that it's cold.",
       "objectives": [
         {
           "type": "steps",
-          "zone": "drowned_cathedral",
+          "zone": "vespermere",
           "label": "Listen at the Aldertons' chimney, Mr. Finch's and the school's",
           "spots": [
             {
@@ -419,7 +419,7 @@
       "quest_id": "dnc_still_on_his_rounds",
       "title": "Still on His Rounds",
       "giver_npc_id": "dnc_chimneys",
-      "zone": "drowned_cathedral",
+      "zone": "vespermere",
       "level_min": 57,
       "level_max": 58,
       "description": "I'll tell you who'd know. There's a lamplighter. He does the whole of Tallow Street, and he goes in and out of everywhere, and he's come up here lately because he's run out of lamps. They've taken the posts, you see, for scaffolding. He's still got his pole, and he's still got to light *something*, it's all he's ever done. There's a dozen of them wandering about on my roofs with a naked flame, and they've been trying to light the pigeons. I had my eyebrows off. You'll have to put them out, I'm sorry to say. And mind the slates as you go by, they've started to come up by themselves and walk about. It's the nails. Somebody's been pulling the nails out from underneath.",
@@ -428,13 +428,13 @@
           "type": "kill",
           "target": "Lamplighter, Still on His Rounds",
           "count": 7,
-          "zone": "drowned_cathedral"
+          "zone": "vespermere"
         },
         {
           "type": "kill",
           "target": "Slate That Slid",
           "count": 4,
-          "zone": "drowned_cathedral"
+          "zone": "vespermere"
         }
       ],
       "accept_text": "Say 'Good evening' to him. He'll say it back. Whatever else he's forgotten, he's kept hold of that.",
@@ -516,7 +516,7 @@
       "quest_id": "dnc_tick_and_tock",
       "title": "Tick, and Tock",
       "giver_npc_id": "dnc_tiler",
-      "zone": "drowned_cathedral",
+      "zone": "vespermere",
       "level_min": 57,
       "level_max": 58,
       "description": "Walk across there for me, that's the way. Do you hear that? Tick, tick, tick, and there, that was a *tunk*. That's a gargoyle that's come off. They used to sit on the nave, all along the edge, and they'd spit when it rained. The nave's shaking. It's so slight that you'd have to be a tiler. It's that chipping noise, underneath, and it's shaken them loose, and they've got down and they're walking about, and they've been sitting so long that they're in a vile temper. They're heavy, too! There's one gone clean through a skylight. The people were at breakfast. I had to put a tarpaulin over it, and they thought that it was the end of the world, and they all got under the table.",
@@ -525,7 +525,7 @@
           "type": "kill",
           "target": "Gargoyle Come Loose",
           "count": 8,
-          "zone": "drowned_cathedral"
+          "zone": "vespermere"
         }
       ],
       "accept_text": "Hit them on the seam. Everybody's got a seam somewhere, and with a gargoyle it's behind the ear.",
@@ -605,7 +605,7 @@
       "quest_id": "dnc_a_bit_heavy",
       "title": "The Bread's a Bit Heavy",
       "giver_npc_id": "dnc_baker",
-      "zone": "drowned_cathedral",
+      "zone": "vespermere",
       "level_min": 57,
       "level_max": 58,
       "description": "I want to do them something special. It's the baker underneath, at number three. He's dead, I know that they're all dead, but he's a *baker*. I can smell his oven, he gets up at four, the same as me. We've been working back to back for eleven years, with a floor in the middle. He sent me a recipe! It came up in a tin, with a stone in it. It says, 'For whoever does the bread. Try it with eel.' It's for a pie. It wants a yard and a half of it, fresh, and I'm frightened of them, they come up the downpipes in the Gutters and they look at you. I'll do the pastry. If I get it right I'm going to send him down the first one, and I'm going to put the note in, 'From next door.'",
@@ -619,7 +619,7 @@
           "type": "kill",
           "target": "Gutter Rat, Bigger Than You'd Think",
           "count": 4,
-          "zone": "drowned_cathedral"
+          "zone": "vespermere"
         }
       ],
       "accept_text": "Don't let them get in the flour. I mean the rats, but I suppose that I mean both.",
@@ -702,7 +702,7 @@
       "quest_id": "dnc_stars_and_lamps",
       "title": "She's Called Vesper",
       "giver_npc_id": "dnc_copper",
-      "zone": "drowned_cathedral",
+      "zone": "vespermere",
       "level_min": 57,
       "level_max": 58,
       "description": "I'll show you. Put your eye there. That's Tallow Street, and that's the river stairs. Go left a bit. Now, do you see that one, all by itself, a bit yellower than the rest? She's up at three every night. I've got eleven hundred observations of her. I call her Vesper. Nine have gone out this month. I thought that it was my lens. They don't fade, they're there at midnight, and at one o'clock there's a gap, and it's always a whole house. It's walking up Tallow Street. She's the next but four. I need to get the big telescope pointed the right way, and I can't, because the domes have got up. They've come off their walls, and they roll about, and they ring. I want some sheets of copper off them as well, to make a longer tube. I've got to know if she's all right.",
@@ -711,7 +711,7 @@
           "type": "kill",
           "target": "Copper Dome, Walking",
           "count": 5,
-          "zone": "drowned_cathedral"
+          "zone": "vespermere"
         },
         {
           "type": "fetch",
@@ -797,7 +797,7 @@
       "quest_id": "dnc_midnight",
       "title": "It Crows at Midnight",
       "giver_npc_id": "dnc_orc",
-      "zone": "drowned_cathedral",
+      "zone": "vespermere",
       "level_min": 57,
       "level_max": 57,
       "description": "There's a chicken. It's green, it's eleven feet high, and it's off the top of the steeple. I've been told that it used to turn round very nicely. I don't mind that it walks about. I'm an orc, I've shared a tent with worse. It's that it crows, and it does it at *midnight*. It goes off like a siege horn, and every soul under the water thinks that it's morning, and they all get up. I can hear them. They get dressed, and they put the porridge on, and the children cry. And they look out of the window, and it's still dark, and it's always still dark, and they go back to bed. That's the only cruel thing that I've ever seen happen in this place. I want it stopped. I'd like it if you brought me a drumstick.",
@@ -806,7 +806,7 @@
           "type": "kill_boss",
           "target": "The Cock Off the Steeple",
           "count": 1,
-          "zone": "drowned_cathedral"
+          "zone": "vespermere"
         }
       ],
       "accept_text": "It points at you before it comes. It's a weathercock. It can't help pointing.",
@@ -886,7 +886,7 @@
       "quest_id": "dnc_quarter_of_an_hour",
       "title": "A Quarter of an Hour After Supper",
       "giver_npc_id": "dnc_monks",
-      "zone": "drowned_cathedral",
+      "zone": "vespermere",
       "level_min": 57,
       "level_max": 58,
       "description": "It's the crows. I'd never thought that I'd say an unkind word about a bird. They've learned to read. The brothers write the answers out for Agatha, on Sundays, we've got the best hand. And the crows come and look over our shoulders. They don't take them all. They take the *good* ones. There was a letter from a widow, and Brother Osric had written her pages and pages, and one of them had it off the desk before the ink was dry. They sit up on the nave, and they read them out to each other. I've heard them laugh. I'd like the prayers back, and I'd like the crows to be sorry. Then there's a kind of a jelly that comes over the wall at night, it shines, and it's been getting in the beehives.",
@@ -900,7 +900,7 @@
           "type": "kill",
           "target": "Jelly Like a Street Lamp",
           "count": 4,
-          "zone": "drowned_cathedral"
+          "zone": "vespermere"
         }
       ],
       "accept_text": "You mustn't read them yourself. Well, you may read the one on the top.",
@@ -984,7 +984,7 @@
       "quest_id": "dnc_a_very_long_way_down",
       "title": "A Very, Very Long Way Down",
       "giver_npc_id": "dnc_monks",
-      "zone": "drowned_cathedral",
+      "zone": "vespermere",
       "level_min": 58,
       "level_max": 58,
       "description": "It wasn't ours, the font. They built it up through the roof, so that it'd be nearer. They throw a penny in from underneath, and it falls *up*, and it lands in our basin, and we send them down a blessing. It's worked very well. They've stopped landing. I've had nothing for a month. Brother Osric leaned in to have a look, and there's a pike in there, as long as a pew. It's been catching them. It must've had thousands. And it spoke to him! It said, 'She only wanted him to look up from his paper.' He's not been right since. I don't know whose that was. I don't know if I ought to. They aren't meant to be heard by just *anybody*. You'd better go down the ladder, and let it out of there, and bring back what it's got.",
@@ -1083,7 +1083,7 @@
       "quest_id": "dnc_the_christmas_things",
       "title": "Something in the Box Room",
       "giver_npc_id": "dnc_innkeeper",
-      "zone": "drowned_cathedral",
+      "zone": "vespermere",
       "level_min": 56,
       "level_max": 57,
       "description": "It's Mrs. Henderson. She's knocking, but it isn't the usual. It's usually two, for 'your lodger snores.' It's been four all night, and I've looked it up in Agatha's book, and four's 'help.' It'll be the attic. It's the one dry room that they've got, and they never go up there, on account of it gives them the creeps. You can get in by the hatch, it's over on the clay roofs. They've got a trunk with a hat in it. It was for a wedding, two hundred years ago, and it never got worn. I'd be cross. I'd be *very* cross. She says that it's been trying itself on people. And there's a dressmaker's dummy up there as well that's started turning round. Would you see to it, dear? She's got the grandchildren staying.",
@@ -1177,7 +1177,7 @@
       "quest_id": "dnc_number_nine",
       "title": "The Third Window Along",
       "giver_npc_id": "dnc_undead",
-      "zone": "drowned_cathedral",
+      "zone": "vespermere",
       "level_min": 57,
       "level_max": 58,
       "description": "Everybody up here's very nice about it. They lower their voices when I come in. I was a hundred and ninety years dead before I noticed, and I find that people don't know quite what to say. They want me to tell them how I did it. Agatha does, and the Provost. They think that if I could only explain it, then they could put it in a letter, and everybody'd just look up from their dinner and go, 'Oh.' I don't think that it's like that. I've not talked about it. I'd like to try it on somebody who isn't going to write it down. It's ten to seven. If you stand here, you can see right in.",
@@ -1268,7 +1268,7 @@
       "quest_id": "dnc_shallow_end",
       "title": "Under the Plank",
       "giver_npc_id": "dnc_troll",
-      "zone": "drowned_cathedral",
+      "zone": "vespermere",
       "level_min": 58,
       "level_max": 59,
       "description": "You go off de end of dat steeple, you put your face in, an' it's a whole street, mon. It's better dan de t'eater. I go every day. I know all de windows. Only I can't go now, 'cause of de pike, an' dere's a jelly or two dat follow dem up. It used to be dey stay down deep. But de Bishop, he been knockin' down houses, an' all de mud come up, an' de pike come up wit' it. Dey lie right under de plank. You can't see dem. You jus' see a shadow, an' you t'ink, 'Dat's my shadow,' an' it ain't. One of dem had de paddle right out of my hand! An' I got to go back down. Dat little girl wit' de paper hat, she put a sign up in de window for me. I couldn't read it all. It say, 'WHEN ARE YOU.'",
@@ -1277,13 +1277,13 @@
           "type": "kill",
           "target": "Pike in the Shallow End",
           "count": 7,
-          "zone": "drowned_cathedral"
+          "zone": "vespermere"
         },
         {
           "type": "kill",
           "target": "Jelly Like a Street Lamp",
           "count": 4,
-          "zone": "drowned_cathedral"
+          "zone": "vespermere"
         }
       ],
       "accept_text": "Don' dangle not'in'. Not even a little bit.",
@@ -1366,7 +1366,7 @@
       "quest_id": "dnc_eight_umbrellas",
       "title": "It's Got My Umbrella",
       "giver_npc_id": "dnc_troll",
-      "zone": "drowned_cathedral",
+      "zone": "vespermere",
       "level_min": 59,
       "level_max": 59,
       "description": "Now, *dis* one, I ain't goin' near. It live under de bridges at de Steeples. You walk along, it's rainin', you got your umbrella up. An' somebody take hold of de handle. It ain't rude about it. It jus' take it. It got one arm for de umbrella, an' it got seven left over, an' it put dem all round de plank, an' it *squeeze*. We lost three bridges dis week. It got a man off dere last night, an' it held him up out of de wet de whole time wit' de umbrella over him, an' den it drop him. I t'ink it's gone a bit strange. It been listenin' to dem sayin' dere prayers. It ought to be de deep water for a t'ing like dat. You go an' tell it.",
@@ -1375,7 +1375,7 @@
           "type": "kill_boss",
           "target": "Eight Arms and an Umbrella",
           "count": 1,
-          "zone": "drowned_cathedral"
+          "zone": "vespermere"
         }
       ],
       "accept_text": "Take an old umbrella. I'm jus' sayin'.",
@@ -1458,7 +1458,7 @@
       "quest_id": "dnc_very_patient",
       "title": "It Doesn't Move",
       "giver_npc_id": "dnc_gutters",
-      "zone": "drowned_cathedral",
+      "zone": "vespermere",
       "level_min": 58,
       "level_max": 58,
       "description": "See that railing? The long gray one, at the far corner, next to the drainpipe? Well, that's not a railing. It's been there since Monday. I hung my coat on it. It's a heron, dear, it's about twelve feet tall, and it's the most patient creature that ever drew breath. It let me hang my coat on it! I went off for my tea, and I came back, and my dog was gone. It's still got the coat on. It's just stood there, waiting for me to come and fetch it, and I'm blowed if I will. I've got a grandson who comes along here of an evening to see the lights. There's an eel up every pipe along there as well, so mind your ankles. I'd do it myself, but I've only got the one good eye, and I keep on losing which of them's the drainpipe.",
@@ -1467,13 +1467,13 @@
           "type": "kill_boss",
           "target": "The Heron on the High Gutter",
           "count": 1,
-          "zone": "drowned_cathedral"
+          "zone": "vespermere"
         },
         {
           "type": "kill",
           "target": "Eel Up the Downpipe",
           "count": 4,
-          "zone": "drowned_cathedral"
+          "zone": "vespermere"
         }
       ],
       "accept_text": "Look at the feet. Drainpipes don't have knees.",
@@ -1552,7 +1552,7 @@
       "quest_id": "dnc_captain_at_ratchet",
       "title": "To Captain Amos Bell, at Ratchet",
       "giver_npc_id": "dnc_shop",
-      "zone": "drowned_cathedral",
+      "zone": "vespermere",
       "level_min": 58,
       "level_max": 59,
       "description": "Now where'd you come by that? That's not a prayer. That's got a *stamp* on it. It's two hundred years old! It was in a climber's coat? He'll have been on his way to the post when the water came. He's had it in his pocket all that time. 'To Captain Amos Bell, the Harbor Office, Ratchet.' I don't open other people's letters. It came open. It says, 'Dear Amos, it's raining again, but the Provost says that there's no cause for alarm. The baby's got your ears. Come home when you can.' He'll be long gone, of course. But there's a harbor office at Ratchet, I've had rope off them. There's a board on the wall with all of the captains' names on. I don't know, I'd just like it to have *got* there.",
@@ -1651,7 +1651,7 @@
       "quest_id": "dnc_a_different_lesson",
       "title": "He Was Saying a Different One",
       "giver_npc_id": "dnc_nave",
-      "zone": "drowned_cathedral",
+      "zone": "vespermere",
       "level_min": 58,
       "level_max": 59,
       "description": "I'll tell you what he was saying. I had to lie down on the slates to hear it. It ought to have been, 'Wait, and I say again, wait.' And it was, 'And they said, Go to, let us build.' It's the one about the tower. He knows how that ends, he's a doctor of divinity! They're coming up on the Leads tonight, the ones who've finished their shift. He's told them that the first course is laid, and that they may go and look. They'll think they're in Heaven. They'll be standing there in the wind with water running out of their ears, and there'll be nobody to meet them but Drogath. I'd like to be there. I'd like you there as well, because some of them have been told to bring back stone, and they've got crowbars.",
@@ -1946,7 +1946,7 @@
       "quest_id": "dnc_what_to_say",
       "title": "Not Today",
       "giver_npc_id": "dnc_bucket",
-      "zone": "drowned_cathedral",
+      "zone": "vespermere",
       "level_min": 59,
       "level_max": 59,
       "description": "We've been at it since eleven. There's forty of us in there, and there's a pot of ink gone. The Provost wants to put, 'It has come to our attention.' Luca wants to put in a pie. Octavia hasn't said anything, she's just sitting there with her gloves on. It's got to go in the bucket at six. We've told ourselves 'Not today' for two hundred years. My mother said it, and she died saying it, and I've got the pen in my hand and I don't know how it *starts*. You've been down there. You've seen them. I'm not asking you to write it, that wouldn't be right. I'm only asking you what you'd want somebody to say.",
@@ -2043,7 +2043,7 @@
       "quest_id": "dnc_six_o_clock",
       "title": "Six O'Clock",
       "giver_npc_id": "dnc_bucket",
-      "zone": "drowned_cathedral",
+      "zone": "vespermere",
       "level_min": 59,
       "level_max": 59,
       "description": "It's in the bucket, and it's on the hook. I've tied it, and I've untied it, and I've tied it again. The crows know. Look at them, along that ridge, they've been coming in since noon. They've read every letter that ever went up or down this rope, and they know what this one is. There's things in the water that know, too. They've had a nice quiet city down there with nobody in it who'd ever ask what the shadows were. I'm going to let it go now. I want you here until the answer comes. It might be a minute. It might be another two hundred years. I've brought a flask.",

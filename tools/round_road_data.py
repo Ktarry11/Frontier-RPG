@@ -1,5 +1,5 @@
 """
-The Round Road (22-25), with the village of Number One, the Eighty-Eighth and two caves. The first place that only opens to somebody who's prestiged. Read by tools/levelling_zone.py; the maps are
+Wendway (22-25), with the village of Number One, the Eighty-Eighth and two caves. The first place that only opens to somebody who's prestiged. Read by tools/levelling_zone.py; the maps are
 tools/handbuilt_home_round_road.py and handbuilt_home_round_road_deeps.py, the fights are combat/encounters/round_road.py, the quests are tools/round_road_quests.py, and the plan is
 docs/round_road_brief.md.
 
@@ -11,8 +11,8 @@ THE ONE RULE OF THE PLACE. You're never walking by yourself: there's you, and th
 """
 from tools import handbuilt_home_round_road as TW
 
-KEY, PREFIX = "round_road", "rnd"
-ROAD = "The Round Road"
+KEY, PREFIX = "wendway", "rnd"
+ROAD = "Wendway"
 LAST, WHIRL, KITCHEN = "The Eighty-Eighth", "The Whirl", "The Kitchen on the Pass"
 PARENT, DEEPS = ROAD, "handbuilt_home_round_road_deeps"
 OPEN = {ROAD: "handbuilt_home_round_road"}
@@ -26,7 +26,7 @@ def _m(template, lo, hi, sprite, shape, school, names, where=ROAD, mult=None):
 
 
 ROSTER = {
-    # ---------------------------------------------------------------- the Round Road
+    # ---------------------------------------------------------------- Wendway
     "Cedar Stump, Out for a Walk": _m("elemental_bruiser", 22, 23, "rr_cedar_stump", "bruiser", "nature", ["Root in the Path", "Leans", "Four Hundred Rings"]),
     "White Fox on the Wall": _m("beast_fast", 22, 23, "rr_white_fox", "beast", "fire", ["Nips", "Pale Fire", "Wasn't There a Minute Ago"]),
     "Raccoon Dog in a Hat": _m("humanoid_rogue", 22, 23, "rr_raccoon_dog", "warrior", "physical", ["Flask to the Ear", "Sells You a Leaf", "Drums on Its Stomach"]),
@@ -73,7 +73,7 @@ TABLES = {
         "The Cape": {"Cliff Serow": 5, "Umbrella Nobody Came Back For": 3, "Somebody Very Small in a Big Hat": 0}, "Eighty-Seven": {"Sandals, Worn Through": 6, "Umbrella Nobody Came Back For": 3}, "The Steps": {"Walker With No Face": 5, "Lantern That Got Up": 5}}},
 }
 _N = {"herb_bruiseweed": 3, "herb_wild_steelbloom": 2, "herb_kingsblood": 2, "ore_tin": 3, "ore_iron": 3, "ore_silver": 2, "ore_coal": 1}
-NODES = {"round_road": {"slots": 26, "active_percent": 0.42, "table": _N}}
+NODES = {"wendway": {"slots": 26, "active_percent": 0.42, "table": _N}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 
 
@@ -136,10 +136,10 @@ TOWN = dict(
 COUNSEL = set(TOWN["vendors"]) | set(TOWN["people"])
 HUB_GIVERS = COUNSEL | {"rnd_bridge", "rnd_tea", "rnd_gate", "rnd_lamp"}
 ELSEWHERE = {
-    "rnd_tea": ("round_road", TW.NPCS["tea"], ("Nozomi Hara, Tea Hills", "human", "female", 29, "down", "First flush is in the spring, and it's the best, and I drink it by myself with the door shut. That's my grandmother's hill, and that's my mother's, and the crooked one's mine. I talk to them. I tell them what the weather's going to do, and they let me know if I'm wrong.")),
-    "rnd_bridge": ("round_road", TW.NPCS["bridge"], ("Yoshio Kubo, Bridge-Weaver", "human", "male", 57, "right", "It moves when you walk on it. It's meant to. If it didn't move, then it'd break. You can see the river between your feet. I tell people, 'Look at the other side,' and they all look down. Everybody looks down. It's a very beautiful river.")),
-    "rnd_gate": ("round_road", TW.NPCS["gate"], ("Abbot Ryosen, of Eighty-Seven", "human", "male", 64, "down", "Welcome to Eighty-Seven. It used to be a very quiet temple. You'd get a stamp, and you'd have a cup of tea, and you'd say, 'Nearly there!' and I'd say, 'Nearly there.' I've been saying it for four years to the same people. I've got eleven hundred of them camped in my garden.")),
-    "rnd_lamp": ("round_road", TW.NPCS["cape"], ("Fumiko, on the Cape", "human", "female", 38, "left", "There's a cave down there where he sat, the first one, when he was young. It's only a hole in the rock. You can see the sky and the sea from it, and nothing else. So he took it for his name. I come down here when it's all too loud. It's two things. You can manage two things.")),
+    "rnd_tea": ("wendway", TW.NPCS["tea"], ("Nozomi Hara, Tea Hills", "human", "female", 29, "down", "First flush is in the spring, and it's the best, and I drink it by myself with the door shut. That's my grandmother's hill, and that's my mother's, and the crooked one's mine. I talk to them. I tell them what the weather's going to do, and they let me know if I'm wrong.")),
+    "rnd_bridge": ("wendway", TW.NPCS["bridge"], ("Yoshio Kubo, Bridge-Weaver", "human", "male", 57, "right", "It moves when you walk on it. It's meant to. If it didn't move, then it'd break. You can see the river between your feet. I tell people, 'Look at the other side,' and they all look down. Everybody looks down. It's a very beautiful river.")),
+    "rnd_gate": ("wendway", TW.NPCS["gate"], ("Abbot Ryosen, of Eighty-Seven", "human", "male", 64, "down", "Welcome to Eighty-Seven. It used to be a very quiet temple. You'd get a stamp, and you'd have a cup of tea, and you'd say, 'Nearly there!' and I'd say, 'Nearly there.' I've been saying it for four years to the same people. I've got eleven hundred of them camped in my garden.")),
+    "rnd_lamp": ("wendway", TW.NPCS["cape"], ("Fumiko, on the Cape", "human", "female", 38, "left", "There's a cave down there where he sat, the first one, when he was young. It's only a hole in the rock. You can see the sky and the sea from it, and nothing else. So he took it for his name. I come down here when it's all too loud. It's two things. You can manage two things.")),
 }
 FACTIONS = {}
 DEFAULT_FACTION = "orgrimmar"

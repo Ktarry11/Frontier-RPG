@@ -1,5 +1,5 @@
 """
-Hand-built: the Colorless Country's dungeon and its two caves (docs/colorless_country_brief.md, 26 Dec 2026).
+Hand-built: Madderfell's dungeon and its two caves (docs/colorless_country_brief.md, 26 Dec 2026).
 
 THE VAT HOUSE (188x180), level 45-47 ... a ring of great rooms with the loom in the middle of it. You go all the way round, red and then yellow and then blue, before there's a way in.
     The Drying Hall    The Red Room  1 What Settled in the Red Vat    The Yellow Room  2 The Mordant    The Blue Room  3 Blue-Handed Orrin    The Pattern Room  4 Isaure Vell, Master Dyer    The Loom  5 The Cloth of Every Color
@@ -15,7 +15,7 @@ from tools.handbuilt_mythic_wings import each
 
 VATS, WARREN, OCHRE = "The Vat House", "The Hare Warren", "The Ochre Pit"
 FLOORS = (VATS, WARREN, OCHRE)
-COUNTRY = "The Colorless Country"
+COUNTRY = "Madderfell"
 REGION = {f: COUNTRY for f in FLOORS}
 SIZE = {VATS: (188, 180), WARREN: (128, 112), OCHRE: (120, 116)}
 DOOR = {VATS: (94, 179), WARREN: (18, 111), OCHRE: (100, 115)}

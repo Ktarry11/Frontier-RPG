@@ -1,5 +1,5 @@
 """
-Hand-built: the Petrified Sea's dungeon and its two caves (docs/petrified_sea_brief.md, 26 Dec 2026).
+Hand-built: Malachar's dungeon and its two caves (docs/petrified_sea_brief.md, 26 Dec 2026).
 
 FULL FATHOM FIVE (188x184), level 53-54 ... the Company's shaft, and it's a fathom a room: green, then greener, then blue, then black, and at the bottom of it the sea's still wet
     The Shaft Head    The Green Fathom  1 The Grouper in the Shaft    The Cutting Floor  2 Ganger Holt Slade    The Blue Fathom  3 Ninety-One Needles    The Black Fathom  4 The Anchor Nobody Weighed
@@ -15,7 +15,7 @@ from tools.handbuilt_mythic_wings import each, ring
 
 FATHOM, POCKET, SWIM = "Full Fathom Five", "The Air Pocket", "The Swim-Through"
 FLOORS = (FATHOM, POCKET, SWIM)
-SEA = "The Petrified Sea"
+SEA = "Malachar"
 REGION = {f: SEA for f in FLOORS}
 SIZE = {FATHOM: (188, 184), POCKET: (128, 116), SWIM: (148, 104)}
 DOOR = {FATHOM: (28, 183), POCKET: (22, 115), SWIM: (16, 103)}

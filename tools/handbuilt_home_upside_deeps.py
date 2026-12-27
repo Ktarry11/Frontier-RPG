@@ -1,5 +1,5 @@
 """
-Hand-built: the Upside-Down Forest's dungeon and its two caves (docs/upside_down_brief.md, 26 Dec 2026).
+Hand-built: Underbough's dungeon and its two caves (docs/upside_down_brief.md, 26 Dec 2026).
 
 THE CROWN (184x188), level 33-34 ... you go down the inside of the Old Well to get to the top of the tree: bark, then boughs, then green leaves, then gold ones, and then it's all in flower
     The Bole  1 Old Hollow    The First Fork    The Owl's Bough  2 The Owl Who Sleeps Standing Up    The Rain Trap  3 Puddle That Fell In    The Gold Leaves  4 The Star-Moss
@@ -15,7 +15,7 @@ from tools.handbuilt_mythic_wings import each, ring
 
 CROWN, LARDER, POND = "The Crown", "The Larder", "Under the Pond"
 FLOORS = (CROWN, LARDER, POND)
-WOOD = "The Upside-Down Forest"
+WOOD = "Underbough"
 REGION = {f: WOOD for f in FLOORS}
 SIZE = {CROWN: (184, 188), LARDER: (124, 112), POND: (120, 104)}
 DOOR = {CROWN: (92, 187), LARDER: (104, 111), POND: (60, 103)}

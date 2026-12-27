@@ -4,7 +4,7 @@
       "quest_id": "rnd_a_clean_page",
       "title": "A Clean Page",
       "giver_npc_id": "rnd_stamps",
-      "zone": "round_road",
+      "zone": "wendway",
       "level_min": 22,
       "level_max": 24,
       "description": "You haven't got a book. Everybody's got a book. Here, I'll start you a clean one, and we'll say no more about it. It's three red stamps, and I write the name over the top, and then you blow on it. *There.* That's Number One, and now you're a walker, and people will give you tangerines. You go out of the gate and you turn left. Everybody turns left. The first bit's the Cedar Mile, and it's a thousand years old, and it's the best walk in the world. But the stumps have started to get up. When a tree's been standing in the one place for four hundred years, and it's been cut down, I don't suppose you can blame it for wanting to have a look around. They sit in the middle of the path, though, and they trip people. There's a fox, as well. There's always a fox. Clear me the way as far as the big lantern, and then come back and I'll see that your page is dry.",
@@ -13,13 +13,13 @@
           "type": "kill",
           "target": "Cedar Stump, Out for a Walk",
           "count": 7,
-          "zone": "round_road"
+          "zone": "wendway"
         },
         {
           "type": "kill",
           "target": "White Fox on the Wall",
           "count": 4,
-          "zone": "round_road"
+          "zone": "wendway"
         }
       ],
       "accept_text": "If you hear a stick tapping along next to you, and there's nobody there, then you're doing it right.",
@@ -102,7 +102,7 @@
       "quest_id": "rnd_walkers_lunch",
       "title": "You Don't Pay for a Walker's Lunch",
       "giver_npc_id": "rnd_cook",
-      "zone": "round_road",
+      "zone": "wendway",
       "level_min": 22,
       "level_max": 24,
       "description": "It's a rice ball, and it's a tangerine, and it's in a bit of cloth. I do sixty a day. I put them out on the wall at five in the morning. I don't stop to be thanked, it embarrasses everybody. I've been short, this last month. I counted out sixty, and people were still going by hungry. So I got up at four, and I sat behind the wall with a broom. They came along in a line! They'd each got a hat on, and a stick, and a little white coat made out of a pillowcase. They bowed to me. They each took one, and they went round the corner, and they took their hats off, and they were *raccoon dogs*. I didn't know what to do. They'd bowed so nicely. But I've got people going up to the Red Valley on nothing but water. See if you can get some of them back.",
@@ -116,7 +116,7 @@
           "type": "kill",
           "target": "Raccoon Dog in a Hat",
           "count": 3,
-          "zone": "round_road"
+          "zone": "wendway"
         }
       ],
       "accept_text": "Whatever they offer you for them, say no. It'll be a leaf.",
@@ -196,7 +196,7 @@
       "quest_id": "rnd_not_the_dish_rack",
       "title": "It's Walked Further Than You Have",
       "giver_npc_id": "rnd_innkeeper",
-      "zone": "round_road",
+      "zone": "wendway",
       "level_min": 22,
       "level_max": 24,
       "description": "When you come in at the door, you put your staff in the rack, and you wash its foot before you wash your own. That's the rule. It isn't a stick. It's *him*, the first one who ever walked it, and he's walked next to you all day, and he's got mud on him. I had thirty-one of them in that rack last night. I went out for the washing, and when I came back in there was a monkey going over the wall with four of them under its arm. They've got them up at the hot water. They sit in the pool all day with only their heads out, and they poke each other. There's an old gentleman upstairs who won't come out of his room. He's walked with that one since his wife died. He says that he can't very well go without them both.",
@@ -210,7 +210,7 @@
           "type": "kill",
           "target": "Macaque With Your Staff",
           "count": 3,
-          "zone": "round_road"
+          "zone": "wendway"
         }
       ],
       "accept_text": "Carry them upright, if you would. You wouldn't carry a person under your arm.",
@@ -292,7 +292,7 @@
       "quest_id": "rnd_something_to_carry",
       "title": "Something to Carry",
       "giver_npc_id": "rnd_orc",
-      "zone": "round_road",
+      "zone": "wendway",
       "level_min": 22,
       "level_max": 24,
       "description": "I'll tell you why I'm walking, because you haven't asked me. It was at a farm in Ashenvale. It wasn't a battle. There was a man in a doorway. I was eighteen, and I was frightened, and he'd only got a ladle. I've got the ladle. It's in my bag. You carry it round, and you put it down at the end, and nobody asks you what it was. I liked that. In the Horde they'd ask, and then they'd tell me that it was all right. It's not all right. I'm on my eleventh round. My feet are strong, and I get along with everybody, and I've started to talk to it. I caught myself this morning, I said, 'It's going to rain, ladle.' I don't want to get used to it. Walk the next bit with me. There's boar all over the Tea Hills, and there's nothing like somebody trying to kill you to keep you honest.",
@@ -301,7 +301,7 @@
           "type": "kill",
           "target": "Moss-Back Boar",
           "count": 8,
-          "zone": "round_road"
+          "zone": "wendway"
         }
       ],
       "accept_text": "I'll stay on the path. I've done enough of the other thing.",
@@ -382,7 +382,7 @@
       "quest_id": "rnd_genuine_silk",
       "title": "Genuine Silk",
       "giver_npc_id": "rnd_tea",
-      "zone": "round_road",
+      "zone": "wendway",
       "level_min": 23,
       "level_max": 24,
       "description": "I've been had. I'm so *angry*. I'm the fourth in my family to work this hill, and my grandmother could tell a liar by how he held his cup. A man came by in a big hat. He'd got a bolt of silk, blue, with cranes on it, and he said that it'd been his mother's. I gave him my whole spring picking. It was the first flush! I drink that by myself with the door shut! I got it home, and I unrolled it on the bed, and it was a leaf. It was one large leaf. I should've looked at his feet. You can always tell by the feet. He's got my tea up there on the ridge, and he's having a party with it, I can hear them drumming on their stomachs.",
@@ -391,7 +391,7 @@
           "type": "kill_boss",
           "target": "The Raccoon Dog Who Sold You That",
           "count": 1,
-          "zone": "round_road"
+          "zone": "wendway"
         }
       ],
       "accept_text": "He'll try to sell you something. He can't help it. He'd try and sell you his own tail.",
@@ -470,7 +470,7 @@
       "quest_id": "rnd_mustnt_spill",
       "title": "It Mustn't Spill",
       "giver_npc_id": "rnd_bridge",
-      "zone": "round_road",
+      "zone": "wendway",
       "level_min": 23,
       "level_max": 24,
       "description": "There are children in the river. They aren't children. They've got a shell, and a beak, and a bowl of water in the top of their heads, and they'll have you by the ankle, and that's the last that anybody'll see of you. My father told me that what you do is bow. They're very well brought up, and they've got to bow back, and all the water runs out of their heads, and then they can't move. I've done it for fifty years. It's always worked. But there's a great many of them now, and it's got into the salamanders as well, and I can't be bowing to all of that, I've got a bridge to see to. It's three years, and it's time to take it down. I'll have nineteen people hanging over that river on one vine. I'd like for there to be some room under them.",
@@ -479,13 +479,13 @@
           "type": "kill",
           "target": "River Child",
           "count": 7,
-          "zone": "round_road"
+          "zone": "wendway"
         },
         {
           "type": "kill",
           "target": "Gorge Salamander",
           "count": 5,
-          "zone": "round_road"
+          "zone": "wendway"
         }
       ],
       "accept_text": "Mind your manners. I'm not joking. It's the only thing that they respect.",
@@ -565,7 +565,7 @@
       "quest_id": "rnd_other_half_q",
       "title": "The Same Bridge",
       "giver_npc_id": "rnd_weaver",
-      "zone": "round_road",
+      "zone": "wendway",
       "level_min": 24,
       "level_max": 25,
       "description": "Dis is de day, mon. We cut her down dis mornin'. I had de knife in my hand, an' I couldn't do it. T'ree years I been learnin' dat bridge! De old man put his hand over mine, an' he push. She went down in de river like a big sigh. Now we make her again. It's de same vines, an' de same knots, an' de same song. I say to him, 'So where's de bridge now? Is it de one in de river, or is it de one dat we ain't made yet?' He say, 'It's in your hands, you're holding it up, pay attention.' So dat's me told. But dere's somet'in' down in dat water dat like to pull on a loose end. We only got de one line across. You stand on de bank, an' you don' let nobody touch it till de song is done.",
@@ -656,7 +656,7 @@
       "quest_id": "rnd_longer_than",
       "title": "Longer Than the Bridge",
       "giver_npc_id": "rnd_bridge",
-      "zone": "round_road",
+      "zone": "wendway",
       "level_min": 25,
       "level_max": 25,
       "description": "I didn't want to say it in front of the others. When the old bridge went into the river, something moved it out of the way. There's a story. There was a centipede that went seven times round a mountain, and it ate dragons. An archer shot it. He shot it twice, and the arrows bounced, and then he remembered something, and he licked the third one. It can't abide spit. That's the whole of the story. My mother used to tell it to me when I wouldn't eat my dinner. Well, there's one under my bridge. I measured it as it went by, against the posts. I've got ninety paces of bridge, and I got to ninety, and there was still more of it coming.",
@@ -665,7 +665,7 @@
           "type": "kill_boss",
           "target": "Longer Than the Bridge",
           "count": 1,
-          "zone": "round_road"
+          "zone": "wendway"
         }
       ],
       "accept_text": "Lick whatever you're going to hit it with. I know what it sounds like, but do it.",
@@ -751,7 +751,7 @@
       "quest_id": "rnd_one_perfect_leaf",
       "title": "Come As I Am",
       "giver_npc_id": "rnd_edmund",
-      "zone": "round_road",
+      "zone": "wendway",
       "level_min": 24,
       "level_max": 25,
       "description": "I died in a ditch outside Brill, and I got up again, and I was very cross about it for some years. Then I heard that there was a road where you dress for your own funeral and then go for a nice walk. I thought, 'Edmund, that's you.' I'd like to leave something at each of the temples. The living leave a coin. I haven't got a coin. I've been leaving a leaf, a red one, out of the Valley, it's the best color that there is, it's like being shouted at. But there are some gentlemen up there with very long noses and a great opinion of themselves, and they've been *collecting*. They've got the good ones pressed between boards. One of them told me that I wasn't fit to pick up a leaf, because I hadn't suffered. I showed him my ribs. He said that it wasn't the same thing.",
@@ -765,7 +765,7 @@
           "type": "kill",
           "target": "Mountain Goblin, Very Proud",
           "count": 3,
-          "zone": "round_road"
+          "zone": "wendway"
         }
       ],
       "accept_text": "They can't stand to be laughed at. I'd start with the nose.",
@@ -843,7 +843,7 @@
       "quest_id": "rnd_so_the_bears_know",
       "title": "So the Bears Know",
       "giver_npc_id": "rnd_herd",
-      "zone": "round_road",
+      "zone": "wendway",
       "level_min": 23,
       "level_max": 24,
       "description": "They all tie a bell on. It's a small one, it's brass, it goes on the bag. I asked what it was for, and a woman said that it was so the bears would know to be somewhere else. I thought that that was very courteous. I've been walking at the back. That's where I'd walk with a herd. You hear all of the bells in front of you, going up through the trees, and you know that they're all right. There are fewer of them this month. I went to look, and it's the crows, the ones with the three legs. They like anything that shines. So now I've got people in front of me, in the mist, and I can't hear them. A herd that can't hear itself comes apart. I've seen it happen. I'd like to put the bells back.",
@@ -857,7 +857,7 @@
           "type": "kill",
           "target": "Three-Legged Crow",
           "count": 3,
-          "zone": "round_road"
+          "zone": "wendway"
         }
       ],
       "accept_text": "In my grandmother's stories, a crow with three legs is showing you the way. I'd leave a few of them.",
@@ -934,7 +934,7 @@
       "quest_id": "rnd_the_flag",
       "title": "The Yellow Flag",
       "giver_npc_id": "rnd_bus",
-      "zone": "round_road",
+      "zone": "wendway",
       "level_min": 23,
       "level_max": 25,
       "description": "I've got thirty-one of them, and they've paid for nine days. It's been four years. I've done them a refund, on paper. Nobody'll take it. They're very good about it. They get up, they do their stretches, and they line up behind the flag. I go left. I've been saying the same things on the way round, there's a whole patter that goes with it. 'On your right you'll see the famous Cedar Mile.' They laugh in the same places. I was up in the night, and I thought, I've got to stop, I've got to tell them that I don't know how to get them home. I've been practicing. You've got a kind face, would you let me say it to you?",
@@ -1026,7 +1026,7 @@
       "quest_id": "rnd_something_to_hold",
       "title": "Something to Hold It By",
       "giver_npc_id": "rnd_smith",
-      "zone": "round_road",
+      "zone": "wendway",
       "level_min": 23,
       "level_max": 24,
       "description": "Everybody wants the blade. They pick it up, and they hold it to the light, and they say, 'Ooh.' Nobody ever looks at the handle. The handle's the bit that you'll be holding for forty years. I make mine out of cedar. It's got to be a stump that's been standing in the wet for a good long time. It goes hard, and it stops minding things. I used to go up the Mile with a saw, and pick one out, and say sorry to it. Now they've got up, and they won't hold still. And there's a serow on the Cape that's been at my horn pile, and I do the collars out of horn. So I've got nine blades on the bench, and they're the best that I've ever done, and you can't pick one of them up. Would you see to that for me? I'd go, but I'm not allowed to run any more.",
@@ -1035,13 +1035,13 @@
           "type": "kill",
           "target": "Cedar Stump, Out for a Walk",
           "count": 5,
-          "zone": "round_road"
+          "zone": "wendway"
         },
         {
           "type": "kill",
           "target": "Cliff Serow",
           "count": 6,
-          "zone": "round_road"
+          "zone": "wendway"
         }
       ],
       "accept_text": "Say sorry to the stumps, if you don't mind. I always do.",
@@ -1120,7 +1120,7 @@
       "quest_id": "rnd_hundredth_try",
       "title": "The Last Ten Feet",
       "giver_npc_id": "rnd_linnea",
-      "zone": "round_road",
+      "zone": "wendway",
       "level_min": 24,
       "level_max": 25,
       "description": "There's a fish. I know, but listen. There's a cave behind the falling water, down at the Cape, and there's a waterfall in it, and there's a *carp*, and it's as big as a bus, and it's trying to get up it. If it gets to the top it turns into a dragon. Fumiko told me. It's always the last ten feet. I went to watch it every day for a week. I thought that it'd be inspiring. It goes up, and it goes up, and then it falls off. And it's got angry. It's been thrashing around so much in there that the whirl's getting wider, and there was a boat, yesterday, that only just got out. I've done eleven exams, and I passed them all, and I sat there on a rock and I cried about a *fish*. The imps have come up to watch as well, there's a whole row of them, and they laugh at it every time that it falls. I think that somebody's got to tell it that it's allowed to stop.",
@@ -1214,7 +1214,7 @@
       "quest_id": "rnd_the_other_room",
       "title": "Don't Look in the Other Room",
       "giver_npc_id": "rnd_innkeeper",
-      "zone": "round_road",
+      "zone": "wendway",
       "level_min": 24,
       "level_max": 25,
       "description": "There's a hut on the pass, above the Red Valley. It's got a light on. I've told my guests for years, 'If you're caught out by the dark, there's an old woman up there who'll take you in.' I'd never met her. I'd only heard. I had a boy come back down on Monday, with no shoes on. He'd run the whole way. He'd been given soup. She'd told him to warm his feet, and she'd be just a minute, she only had to sharpen something, and he wasn't to look in the other room. So he'd looked. He won't say what he saw. He's sitting in my kitchen, holding on to the table. How many have I sent up there? I keep a book. I've been going through my book. I've got to the summer before last, and I can't turn the page.",
@@ -1302,14 +1302,14 @@
       "quest_id": "rnd_two_things",
       "title": "You Can Manage Two Things",
       "giver_npc_id": "rnd_lamp",
-      "zone": "round_road",
+      "zone": "wendway",
       "level_min": 24,
       "level_max": 25,
       "description": "Mind the edge. There, you can sit on that one, it's dry. You've come down out of the noise. I can always tell, people come round that rock with their shoulders up here. I look after the cave. There's nothing to do. I sweep it. It's where he stayed, the first one, before there was any road, when he was nineteen and he'd walked out on everybody. He looked out through the hole, and there was the sky, and there was the sea. That's all that's ever been in it. I've had kings in there, so I'm told, and they've all come out looking the same. Go in for a bit. Then come and tell me what you thought, or don't.",
       "objectives": [
         {
           "type": "steps",
-          "zone": "round_road",
+          "zone": "wendway",
           "label": "Look out of the cave on the Cape",
           "spots": [
             {
@@ -1405,7 +1405,7 @@
       "quest_id": "rnd_in_the_toe",
       "title": "In the Toe of a Sandal",
       "giver_npc_id": "rnd_gate",
-      "zone": "round_road",
+      "zone": "wendway",
       "level_min": 24,
       "level_max": 25,
       "description": "Where was this? It was in a *sandal*? Let me find my other glasses. It's been walked on, it's as thin as an onion skin. 'To whoever does my last stamp. I'm sorry about the state of the book. It got wet at Thirty-Eight, and a goat had some of it. I wanted to say that I didn't think that I'd get this far. I started because I'd lost my job, and I didn't want to tell my wife. I'm going to tell her when I get home. Would you mind writing something nice on the page? She's going to want to see it.' It's dated the night before. He'd have been standing right here. I know who that is, he does my gutters. He's never said a word. His sandals got up and walked off with it, along with everybody's. Go and get me some peace out there, would you? I'd like to be able to take a man to one side without being trodden on.",
@@ -1414,7 +1414,7 @@
           "type": "kill",
           "target": "Sandals, Worn Through",
           "count": 6,
-          "zone": "round_road"
+          "zone": "wendway"
         }
       ],
       "accept_text": "I'm going to go and make a pot of tea, and I'm going to put three cups out.",
@@ -1497,7 +1497,7 @@
       "quest_id": "rnd_nearly_there",
       "title": "Nearly There",
       "giver_npc_id": "rnd_gate",
-      "zone": "round_road",
+      "zone": "wendway",
       "level_min": 24,
       "level_max": 25,
       "description": "Welcome to Eighty-Seven. You're nearly there! I'm so sorry, I say it without thinking. I've said it to eleven hundred people, and they're all in my garden. I did send them on, to begin with. They'd go out by the back gate, and they'd walk for a day, and they'd come in by the front one, and there'd be Number One again. They'd look at me as if I'd done it. In the end they just sat down. They're tired, and it isn't their legs. They took their sandals off, and they put them in a pile by the wall, and I thought, well, that's sensible. And the pile got up. It's all of that walking, you see, it's got to go somewhere. It goes round and round my wall every night, left, right, left, right, with nobody in it. And it's set off the umbrellas, and they're hopping. None of us can sleep.",
@@ -1506,13 +1506,13 @@
           "type": "kill",
           "target": "Sandals, Worn Through",
           "count": 8,
-          "zone": "round_road"
+          "zone": "wendway"
         },
         {
           "type": "kill",
           "target": "Umbrella Nobody Came Back For",
           "count": 4,
-          "zone": "round_road"
+          "zone": "wendway"
         }
       ],
       "accept_text": "If you find a pair that fits you, I'd leave them. You don't know where they've been.",
@@ -1591,14 +1591,14 @@
       "quest_id": "rnd_the_wrong_way",
       "title": "The Wrong Way About",
       "giver_npc_id": "rnd_gate",
-      "zone": "round_road",
+      "zone": "wendway",
       "level_min": 25,
       "level_max": 25,
       "description": "There are *steps*? You can see steps? No, don't laugh at me, I'm an old man, I've got to sit. I'll tell you something that we don't put in the guidebook. There's a way of doing it backward. You start from the end, and you go round the other way. It's harder, because all the signs are facing away from you. They say that he's always just ahead, the first one. So if you turn round, and walk against everybody else, then sooner or later you'll meet him. And they say that you can only do it if you've already been. Have you been round *before*? You go and stand where the road turns, in three places, with your back to where you're going, and you tell me if you can still see them.",
       "objectives": [
         {
           "type": "steps",
-          "zone": "round_road",
+          "zone": "wendway",
           "label": "Turn round and look up at the mountain, from the Cedar Mile, the Vine Bridge and the Red Valley",
           "spots": [
             {
@@ -1700,7 +1700,7 @@
       "quest_id": "rnd_eleven_hundred",
       "title": "Two at a Time",
       "giver_npc_id": "rnd_gate",
-      "zone": "round_road",
+      "zone": "wendway",
       "level_min": 25,
       "level_max": 25,
       "description": "I've told them. I got up on the bell, and I said it. I said, 'There's a way up. You can't see it, and nor can I. There's somebody here who can.' There wasn't a sound. Then old Mrs. Kondo put her hand up, and she said that she couldn't see anything at all, and that it had never stopped her. We're going now. There are eleven hundred of us. We're going to go in twos, and hold on to the one in front, and we'll put our feet where you say. But there are others up there on the lower steps, in the mist. They've got no faces. I think they're the ones who tried it by themselves, in the first year, at night. They'll want to come with us, and they don't know how to do it gently. Would you stand at the bottom?",
@@ -1796,7 +1796,7 @@
       "quest_id": "rnd_ah_and_um",
       "title": "Ah and Um",
       "giver_npc_id": "rnd_gate",
-      "zone": "round_road",
+      "zone": "wendway",
       "level_min": 25,
       "level_max": 26,
       "description": "There's one on each side. There's one at every gate on the road, and I've walked past mine every morning for thirty years, and I say good morning to them. The one with his mouth open, he's saying the first sound that there is. The other one's saying the last. It's everything, between the two of them. Nothing gets by. They were left up there on their own. Nobody's told them good morning for four years. They were made to frighten off whatever's wicked, and I think they've been so frightened themselves that they can't tell any more. You'll have to go through them. I'm sorry for it. They were very fine work. When you've done it, there's a bell, just inside, on the left. You ring it. It's how you say that you've come.",
@@ -1900,7 +1900,7 @@
       "quest_id": "rnd_leaning_on_the_wall",
       "title": "Leaning on the Wall",
       "giver_npc_id": "rnd_kondo",
-      "zone": "round_road",
+      "zone": "wendway",
       "level_min": 26,
       "level_max": 26,
       "description": "It's where you leave your staff. You've leaned on him for seven hundred miles, and you get to the last one, and you don't need him any more. You put him on the wall with the rest of them, and you say thank you, and you walk down the hill with nothing in your hand. I did it when I was twenty. I cried like a baby. There were four thousand of them in that hall, on the night that it all came apart. They've been on that wall in the dark ever since, and there's been nobody. I don't know if you've ever been left somewhere. You'd start to wonder what you'd done. I think that they've got up. I think he's put himself together out of all of them, and he's standing in the door, and he won't let anybody finish, because he knows what they do when they've finished.",
@@ -1996,7 +1996,7 @@
       "quest_id": "rnd_put_it_down",
       "title": "Put It Down",
       "giver_npc_id": "rnd_orc",
-      "zone": "round_road",
+      "zone": "wendway",
       "level_min": 25,
       "level_max": 26,
       "description": "So it's open. I was at the back. I went up those steps with my eyes shut and the bag on my shoulder, and I got as far as the big room, and I couldn't go in. There's a thing in there, in the second hall, and it's made of what everybody put down. It's bundles, and trunks, it's seven hundred years' worth. It's as big as a siege tower. It looked at my bag. It held its arms out, like you would for a child. It *wants* it. And I thought, if I give it to that, then it's only going to be one more thing that it's got to carry. That isn't putting it down. That's only giving it to somebody else. You go and put a stop to it. I've got to think about this ladle.",
@@ -2086,14 +2086,14 @@
       "quest_id": "rnd_say_thank_you",
       "title": "Say Thank You at Number One",
       "giver_npc_id": "rnd_stamps",
-      "zone": "round_road",
+      "zone": "wendway",
       "level_min": 25,
       "level_max": 26,
       "description": "I heard the bell. I was doing somebody's page, and my hand jumped, and there's a line right across it. She says that she's going to have it framed. Now give me your book. No, I'm not going to stamp it, I've done yours. I only want to look. There it is, there's the last one, that's the Abbot's writing. He's got it a bit crooked. You think that you've finished, don't you? Everybody thinks so. There's one more thing, and it isn't in the guidebook, and nobody ever tells you. You've gone round, and you've come out where you started, and it's a circle, and it isn't shut. You've got to go to the first ones, and say thank you. You say it to the lantern, and you say it to the wall where you had your lunch, and you say it to the gate. *Then* it's a circle.",
       "objectives": [
         {
           "type": "steps",
-          "zone": "round_road",
+          "zone": "wendway",
           "label": "Say thank you to the big lantern, the wall and the red gate at Number One",
           "spots": [
             {

@@ -635,39 +635,39 @@ OLD_LIGHT = {
     "shade": {"layer": "shade_cloud_shadows", "strength": 0.08, "tile": 22, "drift": (1.2, 0.3)},
     "glows": {"strength": 0.9},
 }
-#: the Round Road: cedar shade, a bit of mist, and leaves coming down (26 Dec 2026)
+#: Wendway: cedar shade, a bit of mist, and leaves coming down (26 Dec 2026)
 ROUND_ROAD = {
     "shade": {"layer": "shade_canopy_dapple", "strength": 0.14, "tile": 12, "drift": (1.0, 0.3)},
     "weather": [{"layer": "atm_golden_motes", "strength": 0.2, "floor": 0.1, "tile": 16, "speed": (-2, -1)}],
     "glows": {"strength": 1.0},
 }
-#: the Colorless Country: thin flat light, and a bit of white fluff going by (26 Dec 2026)
+#: Madderfell: thin flat light, and a bit of white fluff going by (26 Dec 2026)
 COLORLESS = {
     "weather": [{"layer": "atm_golden_motes", "strength": 0.1, "floor": 0.05, "tile": 18, "speed": (2, 1)}],
     "glows": {"strength": 0.9},
 }
-#: the Petrified Sea: sun on polished stone, and salt in the air (26 Dec 2026)
+#: Malachar: sun on polished stone, and salt in the air (26 Dec 2026)
 PETRIFIED = {
     "weather": [{"layer": "atm_golden_motes", "strength": 0.12, "floor": 0.06, "tile": 18, "speed": (4, 1)}],
     "glows": {"strength": 0.9},
 }
-#: the World Below the World: night, and the light comes from underneath (27 Dec 2026)
+#: Nadir: night, and the light comes from underneath (27 Dec 2026)
 UNDER = {
     "weather": [{"layer": "atm_golden_motes", "strength": 0.12, "floor": 0.06, "tile": 16, "speed": (0, -3)}],
     "glows": {"strength": 1.0},
 }
-#: the Bone Country: dry and bright, with a little of him blowing about in it (26 Dec 2026)
+#: Ossara: dry and bright, with a little of him blowing about in it (26 Dec 2026)
 BONE = {
     "weather": [{"layer": "atm_golden_motes", "strength": 0.16, "floor": 0.08, "tile": 14, "speed": (4, -1)}],
     "glows": {"strength": 0.9},
 }
-#: the Drowned Cathedral: always evening, with a mist coming up off the water, and the lamps lit underneath (26 Dec 2026)
+#: Vespermere: always evening, with a mist coming up off the water, and the lamps lit underneath (26 Dec 2026)
 DROWNED = {
     "shade": {"layer": "shade_haunted", "strength": 0.10},
     "weather": [_fog("atm_mist", 0.10)],
     "glows": {"strength": 1.0},
 }
-#: the Upside-Down Forest: light coming up out of the ground, and leaves going the wrong way (26 Dec 2026)
+#: Underbough: light coming up out of the ground, and leaves going the wrong way (26 Dec 2026)
 UPSIDE = {
     "shade": {"layer": "shade_canopy_dapple", "strength": 0.10, "tile": 12, "drift": (-0.6, -0.5)},
     "weather": [{"layer": "atm_golden_motes", "strength": 0.24, "floor": 0.12, "tile": 14, "speed": (1, -5)}],

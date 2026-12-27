@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Drowned Cathedral's art (docs/drowned_cathedral_brief.md): roofs to walk about on, and the tops of buildings that we already had, coming up out of black water.
+"""Vespermere's art (docs/drowned_cathedral_brief.md): roofs to walk about on, and the tops of buildings that we already had, coming up out of black water.
 
     python3 tools/drowned_art.py
 """

@@ -1,5 +1,5 @@
 """
-Hand-built: the Drowned Cathedral (236x220), level 56-59, prestige 5 (docs/drowned_cathedral_brief.md, 26 Dec 2026).
+Hand-built: Vespermere (236x220), level 56-59, prestige 5 (docs/drowned_cathedral_brief.md, 26 Dec 2026).
 
 THE PLACE. A city with the water up to its eaves. You walk about on the roofs, and there are planks from one to the next, and underneath the water every window's still lit.
 
@@ -16,7 +16,7 @@ from tools.drowned_kit import K
 from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 
 BAKED_DIR = "assets/tiles/drowned/baked"
-NAME, REGION = "The Drowned Cathedral", D.REGION
+NAME, REGION = "Vespermere", D.REGION
 W, H = 236, 220
 SONG, ATTIC, FONT = "Evensong", "The Attic", "The Font"
 HOST = ("Eastern Plaguelands East", (0, 0))

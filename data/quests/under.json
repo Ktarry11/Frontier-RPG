@@ -4,7 +4,7 @@
       "quest_id": "wbw_look_down",
       "title": "Look Down",
       "giver_npc_id": "wbw_mayor",
-      "zone": "world_below_the_world",
+      "zone": "nadir",
       "level_min": 37,
       "level_max": 38,
       "description": "You've just climbed down a well, and you've come up out of one, and you're wondering which way's up. It's all right. I was sick in a bucket. Stand still for a minute, and don't look for the sky, there isn't one. Look at your feet. Those are fires. Every one's got somebody sitting at it, straight under your boots, with their feet toward yours. I keep the count. It's all I'm for. You'll have to learn to walk about down here before you're any use to me, and there's plenty that hunts by the light. The hyenas lie up round the small camps, and they wait for one of us to come and look at it. The raptors don't wait. I'd like there to be fewer of them on the road to the well, since it's the only road that we've got, and you look as if you can manage a hyena.",
@@ -13,13 +13,13 @@
           "type": "kill",
           "target": "Hyena, Other Side",
           "count": 7,
-          "zone": "world_below_the_world"
+          "zone": "nadir"
         },
         {
           "type": "kill",
           "target": "Raptor, Other Side",
           "count": 5,
-          "zone": "world_below_the_world"
+          "zone": "nadir"
         }
       ],
       "accept_text": "They're the same as the ones that you know. They'll come at you from the side that you're not used to, that's all.",
@@ -99,14 +99,14 @@
       "quest_id": "wbw_one_and_one_and_one",
       "title": "One, and One, and One",
       "giver_npc_id": "wbw_runner",
-      "zone": "world_below_the_world",
+      "zone": "nadir",
       "level_min": 37,
       "level_max": 38,
       "description": "I was past the second bend. I've done that road four hundred times, I could do it asleep. I keep my eyes on it, it's so bright, and you can see the wagons going by underneath you. And it went out. It didn't all go at once. There was one a long way off, and then a nearer one. I stood there. I couldn't make my legs go. It stopped when it got to the bend, and I don't know why it did. I've told the Watcher, and he's written it down. I want somebody to go and *look*. There are three camps along there that I used to wave to. I'd like to be told that they've only gone to bed.",
       "objectives": [
         {
           "type": "steps",
-          "zone": "world_below_the_world",
+          "zone": "nadir",
           "label": "Look at the three camps along the gold road",
           "spots": [
             {
@@ -210,7 +210,7 @@
       "quest_id": "wbw_the_other_one",
       "title": "Sole to Sole",
       "giver_npc_id": "wbw_undead",
-      "zone": "world_below_the_world",
+      "zone": "nadir",
       "level_min": 37,
       "level_max": 38,
       "description": "Put your hand on the ground. It's quite safe. Give it a moment, now. There, did you feel that? Somebody's just put theirs up against it. It isn't the person who's walking about on top. That one belongs to you. There's one for everybody. It's the first thing that you learn down here, and it takes some people very badly. I was a coroner for thirty years, up there, and I was a very good one, and I never knew the half of what I was signing for. You'll have some questions. I'd ask them now, if I were you, while it's quiet. It's a subject on which I'm the leading authority, and I'm sorry to say that I've only been at it for two years.",
@@ -304,7 +304,7 @@
       "quest_id": "wbw_warm_enough",
       "title": "It Never Gets Warm",
       "giver_npc_id": "wbw_innkeeper",
-      "zone": "world_below_the_world",
+      "zone": "nadir",
       "level_min": 37,
       "level_max": 38,
       "description": "I'm short of blankets. I had thirty, and I've given out thirty, and there were nine more down the well last night, off a caravan. They'd seen the light at the bottom, and they thought that it was an inn. Well, I suppose that they were right. The hyenas have got a good thick pelt on them. You wouldn't think it, they're such mean-looking things. I scrape it, and I back it with whatever's come down the wells. There was a very nice curtain. And there are scorpions under all the flat stones out there, they come in after the warm, and I found one in a cradle. I don't want to talk about that. It was asleep, and so was she. I'd just like there not to be another one.",
@@ -318,7 +318,7 @@
           "type": "kill",
           "target": "Scorpion Under the Stone",
           "count": 5,
-          "zone": "world_below_the_world"
+          "zone": "nadir"
         }
       ],
       "accept_text": "Shake your boots out in the morning. I shouldn't have to tell you that, but I've had to tell everybody.",
@@ -402,7 +402,7 @@
       "quest_id": "wbw_all_the_buckets",
       "title": "It Went the Other Way",
       "giver_npc_id": "wbw_shop",
-      "zone": "world_below_the_world",
+      "zone": "nadir",
       "level_min": 37,
       "level_max": 38,
       "description": "Somebody's let down a rope with a hook on it. It's a boy, I think, by the way that he jiggles it. He's lost his bucket. I've got his bucket, it's that red one. So I went to put it on the hook for him, and there's a well out by Dreadmist that I'd never seen before, and I thought, 'I'll use that, it's nearer.' It doesn't go up. I'd got the bucket in my hand, and I leaned over, and it *pulled*. That's a well that's going the other way. There are steps in it, and I went down six of them. There's crocolisks on the shelves, and they've got no eyes. There's water at the bottom, and there's something in the water. It's been lying there with its mouth open under every drip since the last rains. Zainab's got children in the house. I'd like to know that whatever's in the slow water can't get up those steps.",
@@ -497,7 +497,7 @@
       "quest_id": "wbw_noon",
       "title": "It's Noon Through There",
       "giver_npc_id": "wbw_windows",
-      "zone": "world_below_the_world",
+      "zone": "nadir",
       "level_min": 38,
       "level_max": 38,
       "description": "You'll have to shade your eyes. That's the Forgotten Pools, that is, from the bottom. It's the middle of the day. I come here when I can't remember what color grass is. They're all windows, every bit of water. The thing about a window is that it works both ways. The crocolisks down here have found out. They lie along the edge with their noses against it, and they wait for something to come and drink on the other side, and then they go *through*. There was a zebra. There was a woman doing her washing. I got to her in time, I got hold of her ankle, and I pushed. She'll think that it was a crocolisk that had her. I'd like them cleared off the edges, and the thunder lizards too. They come for the light, and they've cracked it in two places.",
@@ -506,13 +506,13 @@
           "type": "kill",
           "target": "Crocolisk at the Window",
           "count": 6,
-          "zone": "world_below_the_world"
+          "zone": "nadir"
         },
         {
           "type": "kill",
           "target": "Thunder Lizard, Other Side",
           "count": 4,
-          "zone": "world_below_the_world"
+          "zone": "nadir"
         }
       ],
       "accept_text": "Don't put your foot in it. You'd come up in the middle of somebody's picnic with a sword in your hand.",
@@ -591,7 +591,7 @@
       "quest_id": "wbw_sparks",
       "title": "I Can Hear His Hammer",
       "giver_npc_id": "wbw_smith",
-      "zone": "world_below_the_world",
+      "zone": "nadir",
       "level_min": 38,
       "level_max": 39,
       "description": "Do you hear that? He's just stopped. He'll have gone for his dinner. I set my day by him. I've never met him, and I couldn't tell you his name, and I know that he's got a bad left knee and he's left-handed. I've got an idea. If the light comes through from their side, then it'll go through from ours. Imogen says that it's so faint that you'd never see it, unless it was all in the one place. The thunder lizards have got a gland in the neck. It's where they keep the spark. If I had half a dozen of those, then I could make a lamp that'd shine up through the floor of that forge. Then if one of those cold ones ever came for him, he'd have a warning. He'd see it between his feet. I've told nobody else, they'd say that it was a daft use of my time.",
@@ -605,7 +605,7 @@
           "type": "kill",
           "target": "Vulture, Walking",
           "count": 4,
-          "zone": "world_below_the_world"
+          "zone": "nadir"
         }
       ],
       "accept_text": "Keep them apart in the bag. They don't get on, and there's a vulture that follows me when I've got one on me.",
@@ -689,7 +689,7 @@
       "quest_id": "wbw_the_names",
       "title": "They Can't Hear Me",
       "giver_npc_id": "wbw_thorn",
-      "zone": "world_below_the_world",
+      "zone": "nadir",
       "level_min": 38,
       "level_max": 39,
       "description": "I've sat with them for a year. They're not so bad, once they've nobody to be frightened of. They'd come in at night, and they'd sit by the thorns, and I'd say the old words with them, and after a while one of them would lie down. That was how it was supposed to go. They've stopped lying down. Something's told them that there's no need. The boar-men go straight by me now with their eyes shut. The thornweavers were the last who'd listen, and they've gone too. They've taken the speaking thorns, and those have got the names on. If you haven't said the name, then they can't rest. I don't want to fight them. I've been trying to talk to them for a month, and I've got a broken wrist. Get me the thorns. You'll have to put them down to do it, and I'll say the words for each one, I promise you that.",
@@ -703,7 +703,7 @@
           "type": "kill",
           "target": "Bristleback, Let Go",
           "count": 6,
-          "zone": "world_below_the_world"
+          "zone": "nadir"
         }
       ],
       "accept_text": "They won't cry out. It's worse when they don't, and I'd have you know that beforehand.",
@@ -783,7 +783,7 @@
       "quest_id": "wbw_thirty_last_night",
       "title": "Thirty Last Night",
       "giver_npc_id": "wbw_herd",
-      "zone": "world_below_the_world",
+      "zone": "nadir",
       "level_min": 38,
       "level_max": 39,
       "description": "Come and walk with me. You can talk, they don't mind it. This one's from the Raider's Rest, she was forty. That one's only a calf. When a kodo dies, up there, the other one comes here, and it finds the road, and it goes down it. It's the only creature that's ever known where it was going. There were always hyenas. They'd take a slow one, now and then, and that's how it is. But there've been too many kodos, and the hyenas have grown fat, and they've started to follow the line right in under the hill. And the one that goes at the back has stopped. It's turned round. It's always been the gentlest thing in the world, it's there so that nobody gets left, and now it won't let any of them by. It's got its head down. It counts them, you see. I think that it's counted too many, and it's broken its heart.",
@@ -878,7 +878,7 @@
       "quest_id": "wbw_the_name_on_the_tag",
       "title": "The Name on the Tag",
       "giver_npc_id": "wbw_broken",
-      "zone": "world_below_the_world",
+      "zone": "nadir",
       "level_min": 39,
       "level_max": 40,
       "description": "Where did you get that? Give it here, I can't read it in this light. That's Joss Tomlin's. He was in my section. He owed me a silver. He'll be one of them, then. I'd hoped that he wasn't. He'd got a sister at the Crossroads, she used to write to him every week, and he'd read it out to us, whether we wanted it or not. There was never anything found. They put 'missing,' and you know what that does to people. She'll have left a lamp on. I can't go back up. I've tried it, and I get to the top of the well, and the sun hits me, and I'm on my knees. You've got legs. You take it to her. You don't have to say where you found it.",
@@ -974,7 +974,7 @@
       "quest_id": "wbw_five_fires_along",
       "title": "The Fifth Fire Along",
       "giver_npc_id": "wbw_widow",
-      "zone": "world_below_the_world",
+      "zone": "nadir",
       "level_min": 38,
       "level_max": 39,
       "description": "Keep to that side, would you, dear? You're standing on somebody. This one's mine. It's a watch fire, you can tell because it's white, and it's up on a hill. That's my boy. Everybody's being very kind to me. They say, 'Come and sit in the inn, Mother, it's warmer.' They mean that he's on the west side, and that it's the west side that's going out. I can count. It was forty-one between him and the dark on Monday, and it was thirty this morning. I'm not going to sit in the inn. You can keep me company for a bit, if you like. Nobody asks me about him. They think that it'd upset me.",
@@ -1069,7 +1069,7 @@
       "quest_id": "wbw_thirty_between",
       "title": "Thirty Between Him and the Dark",
       "giver_npc_id": "wbw_orc",
-      "zone": "world_below_the_world",
+      "zone": "nadir",
       "level_min": 39,
       "level_max": 40,
       "description": "I've got twenty spears, and there's an old woman out there with a poker who's holding more ground than any of them. I'm going to push it back. Here's what I know. The ones that do it are gray, and they're slow, and they don't want a fight. It's what puts them out that I'm after, and that's the touch. Don't let one get past you with its hands free. The Kolkar are another matter. They ride with them, and they've got their weapons, and they were killers when they were alive. They carry off what's been put out. I watched them. They get their hands under it, and they *lift*, and there's a light in it still, a small one. So it isn't gone, it's only been taken. If you can get the embers back off them, then Imogen thinks that she can put them in the ground again.",
@@ -1083,7 +1083,7 @@
           "type": "kill",
           "target": "Kolkar, Let Go",
           "count": 5,
-          "zone": "world_below_the_world"
+          "zone": "nadir"
         }
       ],
       "accept_text": "If your hands go numb, then come away. Don't wait until you stop minding.",
@@ -1166,7 +1166,7 @@
       "quest_id": "wbw_the_gold_road",
       "title": "Hold Here",
       "giver_npc_id": "wbw_orc",
-      "zone": "world_below_the_world",
+      "zone": "nadir",
       "level_min": 39,
       "level_max": 40,
       "description": "They're coming back for them, and so would I. We've had seven off them, and they've never lost one before. It'll be tonight, and it'll be the whole road. I can't hold all of it. I've got twenty spears, and there are thirty fires, so I've put them where they'll do the most good, and there's one left over. It's a family called Hendry. They've got a wagon with a broken axle, and they ought to have been at the Crossroads on Tuesday. They're the furthest out. I went through it four times, and I kept on leaving them off, and I'm not going to do it. I'll stand on that one myself. I'm asking you to come and stand on it with me.",
@@ -1257,14 +1257,14 @@
       "quest_id": "wbw_red_star",
       "title": "The Red One in the West",
       "giver_npc_id": "wbw_stars",
-      "zone": "world_below_the_world",
+      "zone": "nadir",
       "level_min": 38,
       "level_max": 39,
       "description": "I've been keeping this chart for six years. I took it over from a man who'd kept it for thirty. There's a red one on the first page. It's never moved, and it's never gone out, and nobody's ever known whose it is. I've always meant to go and see. It's past the Kolkar tents, right out in the middle of the black. It ought to be gone. They've put out everything else for three miles. I looked this morning, and it was there. They've gone all the way round it. I don't understand that at all. I'd go myself, only I'm frightened, and I've got the seven to plant. Would you go and tell me what it is? It'd mean a great deal to me. I've said good night to it two thousand times.",
       "objectives": [
         {
           "type": "steps",
-          "zone": "world_below_the_world",
+          "zone": "nadir",
           "label": "Find out whose the red star is",
           "spots": [
             {
@@ -1361,7 +1361,7 @@
       "quest_id": "wbw_white_kodo",
       "title": "The One That Won't Go Down",
       "giver_npc_id": "wbw_tauren",
-      "zone": "world_below_the_world",
+      "zone": "nadir",
       "level_min": 38,
       "level_max": 38,
       "description": "There's a white one. It came down in my grandmother's time. It won't take the road with the rest of them. It walks round and round the outside of the herd, and it's been doing it for sixty years, and it's as gentle as snow. I've left it alone. I thought, 'It'll go when it's ready.' But it's been out in the dark, on the west side, and something's got at it. It's cold right through now, and it leans on things. It leaned on Nokoma, and she can't feel her arm. It leaned on a calf. I don't think that it means it. I think that it's trying to get warm. I'm the one who ought to do it, and I've stood in front of it three times with my spear, and it knows me. It always puts its head down so that I can scratch it. I'm asking you, since it doesn't know you.",
@@ -1370,7 +1370,7 @@
           "type": "kill_boss",
           "target": "The White Kodo",
           "count": 1,
-          "zone": "world_below_the_world"
+          "zone": "nadir"
         }
       ],
       "accept_text": "I'd scratch it behind the ear first. It won't make any difference, but I'd like it if you did.",
@@ -1450,7 +1450,7 @@
       "quest_id": "wbw_second_shadow",
       "title": "You've Got Two",
       "giver_npc_id": "wbw_gulf",
-      "zone": "world_below_the_world",
+      "zone": "nadir",
       "level_min": 39,
       "level_max": 39,
       "description": "Stand in front of the lantern. Now, turn round. How many shadows have you got? You've got the one. That's what you want. There was a man here on Friday, a rope-maker, and he'd got two. I didn't like to say anything. I thought that it was the light. One of them was his, and it did what he did, and the other one had got a tail. It's a raptor. It's a gray one, with stripes, and it walks behind you so close that you'll never see it unless there's a lamp in front. He went off along the edge of the Gulf, and he was whistling. I've got his hat. And there are the soldiers, they've been walking up and down along the edge all night, and they've still got their swords. I keep on looking over my shoulder, and I've only got this one lantern, and I need it for the ships.",
@@ -1459,13 +1459,13 @@
           "type": "kill_boss",
           "target": "Second Shadow",
           "count": 1,
-          "zone": "world_below_the_world"
+          "zone": "nadir"
         },
         {
           "type": "kill",
           "target": "Soldier, Let Go",
           "count": 5,
-          "zone": "world_below_the_world"
+          "zone": "nadir"
         }
       ],
       "accept_text": "Walk toward the light, and look at the ground. When there's one too many, then don't turn round, just hit it.",
@@ -1545,7 +1545,7 @@
       "quest_id": "wbw_it_dives_up",
       "title": "It Dives Up",
       "giver_npc_id": "wbw_gulf",
-      "zone": "world_below_the_world",
+      "zone": "nadir",
       "level_min": 40,
       "level_max": 40,
       "description": "Watch the ships' lamps. Don't watch the ships, watch the dark in between. Do you see something go across? It's a bird. It's a very, very big one. It nests on Dreadmist, on the end that hangs down. It doesn't fly up, there isn't an up for it to fly to. It lets go of the rock, and it *falls*, a long way out into the Gulf, and then it opens its wings and it comes at the lights from underneath. It thinks that they're fish. It had the mast light off a grain boat on Sunday. I could hear them shouting, very faintly. They'll have run on to the rocks if I hadn't. Well, I don't know that I did anything. But there were eleven men on that boat, and I'd like the next one not to have to depend on me. You'll find vultures all over the path up, they're after what it drops.",
@@ -1554,13 +1554,13 @@
           "type": "kill_boss",
           "target": "The Roc That Flies Down",
           "count": 1,
-          "zone": "world_below_the_world"
+          "zone": "nadir"
         },
         {
           "type": "kill",
           "target": "Vulture, Walking",
           "count": 4,
-          "zone": "world_below_the_world"
+          "zone": "nadir"
         }
       ],
       "accept_text": "Hang on to something. If you go over that edge, then I couldn't tell you where you'd stop.",
@@ -1846,14 +1846,14 @@
       "quest_id": "wbw_nowhere_to_sit",
       "title": "Nowhere to Sit",
       "giver_npc_id": "wbw_undead",
-      "zone": "world_below_the_world",
+      "zone": "nadir",
       "level_min": 39,
       "level_max": 40,
       "description": "It's not finished, I'm sorry to say. Everybody's dancing, and I'm the one who's come outside. Look over there, past the towers. You'll have to let your eyes get used to it. That's all of them. There are thousands. He's gone, and they don't know what to do. They're standing at the edge, and they won't come any nearer. They never wanted to hurt anybody, he'd only told them that it was the one way to be warm. Imogen showed me her book. She's got a red star in it, with a line underneath. 'They go round it.' I've been thinking about that. There's a grave with a fire on it, and it's the only one in the Barrens that's theirs. So we'll want another one. We'll want it a good deal bigger. Somebody's got to go round and ask, and I'm not very good at asking.",
       "objectives": [
         {
           "type": "steps",
-          "zone": "world_below_the_world",
+          "zone": "nadir",
           "label": "Ask the people on the other side to light a fire, any way that you can",
           "spots": [
             {
@@ -1957,7 +1957,7 @@
       "quest_id": "wbw_nobody_at_it",
       "title": "With Nobody at It",
       "giver_npc_id": "wbw_widow",
-      "zone": "world_below_the_world",
+      "zone": "nadir",
       "level_min": 40,
       "level_max": 40,
       "description": "It's outside the south wall. You can feel where they've stacked it. My boy's come in off the hill to help, I'd know those feet anywhere. When it's lit, then they'll come. All of them will. They'll have to cross the open ground, and there's hyenas out there, and worse, that've done very well out of people wandering about in the dark by themselves. I've got my poker. The Captain's got her spears. I'd like you to stand here, right in the middle, on the brightest part. It isn't to keep them off it. It's so that they'll see somebody there, and they'll know that they're expected. You've no idea what that does for a person.",

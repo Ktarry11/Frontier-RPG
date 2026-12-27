@@ -1,4 +1,4 @@
-"""The Colorless Country's quests, talks and scripted fights (docs/colorless_country_brief.md). Read by tools/colorless_data.py. More than half of them have something to kill or gather in them.
+"""Madderfell's quests, talks and scripted fights (docs/colorless_country_brief.md). Read by tools/colorless_data.py. More than half of them have something to kill or gather in them.
 
 HOW IT GOES. The town's on the edge of the bowl and everybody in it has saved something. The color's running downhill out of the last three rings and in at the back of the Vat House, and there's a woman in there who can't stop weaving. Her
 daughter's in the town, in grey, and nobody's told you who she is until you've known her for a while. When the cloth comes off the loom it all goes back, a field at a time, and people argue about what to have first.
@@ -9,7 +9,7 @@ from tools.dustwallow_quests import ask, stand, steps
 from tools.levelling_zone import Q
 from tools.shattered_reaches_quests import boss
 
-R, V, J, P = "colorless_country", "vat_house", "hare_warren", "ochre_pit"
+R, V, J, P = "madderfell", "vat_house", "hare_warren", "ochre_pit"
 (BENOIT, PILAR, HROLF, ODALYS, MIREILLE, CHIDI, ZAL, ALASDAIR, NADIA, ODA, BERTIL) = ("clr_innkeeper", "clr_shop", "clr_smith", "clr_mayor", "clr_daughter", "clr_painter", "clr_troll", "clr_undead", "clr_child", "clr_bees", "clr_tailor")
 TAMSIN, YUSUF, ISHBEL, ESKIL, ANNIS = "clr_madder", "clr_weld", "clr_woad", "clr_wood", "clr_downs"
 AT = TW.SPOTS
@@ -27,11 +27,11 @@ CALLED = {"Paled Stag": "stag", "Washed-Out Wolf": "wolves", "Owl Gone White": "
           "The Cloth of Every Color": "cloth", "Old Jack, Who's Always Been White": "Jack", "What They Dug Past": "hill", "Warren Hare": "hares"}
 
 FIGHTS = {
-    "clr_hold_the_gap": dict(zone="The Colorless Country", at=AT["blue_gap"], radius=5, level=46, waves=[["Woad-Painted Raider", "Woad-Painted Raider"], ["Heron, Bluer Than It Was", "Woad-Painted Raider", "Woad-Painted Raider"], ["Woad-Painted Raider", "Runoff, Unmixed", "Woad-Painted Raider", "Runoff, Unmixed"]], where="the gap in the Woad Ring",
+    "clr_hold_the_gap": dict(zone="Madderfell", at=AT["blue_gap"], radius=5, level=46, waves=[["Woad-Painted Raider", "Woad-Painted Raider"], ["Heron, Bluer Than It Was", "Woad-Painted Raider", "Woad-Painted Raider"], ["Woad-Painted Raider", "Runoff, Unmixed", "Woad-Painted Raider", "Runoff, Unmixed"]], where="the gap in the Woad Ring",
                              intro="There's a gap between two of the stones, on the downhill side, and the blue's going out through it like water under a door. Ishbel's got a cartload of rocks and a bucket of clay. \"Give me as long as it takes to sing a psalm,\" she says. \"A long one.\" Somebody's come up out of the reeds, and he's blue to the eyes.",
                              between=["\"You're keeping it all for yourself!\" one of them shouts. Ishbel doesn't look up. \"I'm keeping it for *you*, Domnhall, you daft lump,\" she says, and she slaps on another handful.", "It's got thinner. It was as wide as a road, and it's as wide as a rope. Something down the hill has noticed. The stream's stopped running away from you, and it's started to come back up."],
                              won="She puts the last stone in, and she leans on it with her whole back. The blue comes up against it, and it stops, and it starts to go round.\n\n\"It won't hold forever,\" says Ishbel. \"It'll hold until the spring.\""),
-    "clr_first_back": dict(zone="The Colorless Country", at=AT["pool"], radius=6, level=46, waves=[["Picker With Red Hands", "Picker With Red Hands"], ["Runoff, Unmixed", "Picker With Red Hands", "Runoff, Unmixed"], ["Drowned Dyer", "Runoff, Unmixed", "Drowned Dyer", "Picker With Red Hands"]], where="the pool at the bottom of the Run",
+    "clr_first_back": dict(zone="Madderfell", at=AT["pool"], radius=6, level=46, waves=[["Picker With Red Hands", "Picker With Red Hands"], ["Runoff, Unmixed", "Picker With Red Hands", "Runoff, Unmixed"], ["Drowned Dyer", "Runoff, Unmixed", "Drowned Dyer", "Picker With Red Hands"]], where="the pool at the bottom of the Run",
                            intro="The pool's moving. It's started to turn, very slowly, the other way about, and there's a thread of red coming up out of the middle of it. The whole town's walked down to look. Nobody's said anything. Then somebody at the back says, \"There's hundreds of pounds' worth there,\" and there's the sound of a sack being shaken out.",
                            between=["The red's got as far as the bank. It goes up through the grass one blade at a time. It's so quiet that you can hear the grass. A mother's got her little boy up on her shoulders so that he can see it come.", "They've come up out of the water, the ones in the aprons. They don't want to hurt anybody. They only want to know if it's time to start work."],
                            won="It goes past you. It goes up the hill, red in front and yellow after it, and the blue comes last, and it's taking its time. A woman in an apron stands and looks at her two hands. They're brown, and they've got freckles on. She laughs, and there's nobody there.\n\nFrom somewhere behind you a small voice says, \"What's *that* one called?\""),

@@ -8,6 +8,10 @@ seems broken again, the guard named beside it is the first place to look.
 Secrets stay counts and names only here too.
 
 
+## 27 Dec 2026 (real names for the zones behind a prestige)
+
+Kyle: "Currently they're descriptions and not names". The Round Road is **Wendway**, the Colorless Country is **Madderfell**, the Petrified Sea is **Malachar**, the Upside-Down Forest is **Underbough**, the Drowned Cathedral is **Vespermere**, the Bone Country is **Ossara** and the World Below the World is **Nadir**. Files and picture folders keep their working titles. Saves are turned over as they load (`core/save_system.py` new_names). A new zone gets a name before it's built.
+
 ## 27 Dec 2026 (keys to +4, and what the gate caught)
 
 - **Mythic +2, +3 and +4** in all 109 dungeons with a wing: item level 78, 80 and 82, opened one at a time by beating the wing, picked at the door. Crowns raise mythic gear up to the highest key you've beaten (`docs/mythic_keys.md`). Guard: `qa_mythic_keys`.

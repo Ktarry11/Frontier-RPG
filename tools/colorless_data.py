@@ -1,5 +1,5 @@
 """
-The Colorless Country (43-46), with the town of Motley, the Vat House and two caves. Only for somebody who's prestiged. Read by tools/levelling_zone.py; the maps are tools/handbuilt_home_colorless.py and
+Madderfell (43-46), with the town of Motley, the Vat House and two caves. Only for somebody who's prestiged. Read by tools/levelling_zone.py; the maps are tools/handbuilt_home_colorless.py and
 handbuilt_home_colorless_deeps.py, the fights are combat/encounters/colorless.py, the quests are tools/colorless_quests.py, and the plan is docs/colorless_country_brief.md.
 
 THE STORY. It's dyers' country, and the color's going out of it. It isn't dying. It's running downhill, in three thin streams, out of the last three rings of standing stones, and it all goes to the Vat House, where there's one bolt of cloth on
@@ -10,7 +10,7 @@ WHAT NOBODY KNOWS. Who put the stones up, or how they knew.
 from tools import handbuilt_home_colorless as TW
 
 KEY, PREFIX = "colorless", "clr"
-COUNTRY = "The Colorless Country"
+COUNTRY = "Madderfell"
 VATS, WARREN, OCHRE = "The Vat House", "The Hare Warren", "The Ochre Pit"
 PARENT, DEEPS = COUNTRY, "handbuilt_home_colorless_deeps"
 OPEN = {COUNTRY: "handbuilt_home_colorless"}
@@ -24,7 +24,7 @@ def _m(template, lo, hi, sprite, shape, school, names, where=COUNTRY, mult=None)
 
 
 ROSTER = {
-    # ---------------------------------------------------------------- the Colorless Country
+    # ---------------------------------------------------------------- Madderfell
     "Paled Stag": _m("beast_large", 43, 44, "cc_paled_stag", "beast", "physical", ["Lowers Its Head", "Grey Antlers", "Gone Before You Saw It"]),
     "Washed-Out Wolf": _m("beast_fast", 43, 44, "cc_washed_wolf", "beast", "physical", ["Grey Teeth", "Hamstring", "Calls the Others"]),
     "Owl Gone White": _m("beast_fast", 43, 44, "cc_grey_owl", "beast", "physical", ["Comes Down Without a Sound", "Rakes", "Turns Its Head Right Round"]),
@@ -70,7 +70,7 @@ TABLES = {
         "The Woad Ring": {"Woad-Painted Raider": 5, "Heron, Bluer Than It Was": 4}, "The Chalk Downs": {"Boxing Hare": 5, "Flint-Back": 4, "Grandmother Dust": 0}, "The Blank": {"Nobody in Particular": 6, "Owl Gone White": 1}, "The Run": {"Runoff, Unmixed": 5, "Drowned Dyer": 5, "The Rook Who Stole Purple": 0}}},
 }
 _N = {"herb_goldthorn": 3, "herb_khadgar": 2, "herb_fadeleaf": 2, "ore_mithril": 3, "ore_iron": 2, "ore_gold": 2, "ore_coal": 1}
-NODES = {"colorless_country": {"slots": 26, "active_percent": 0.42, "table": _N}}
+NODES = {"madderfell": {"slots": 26, "active_percent": 0.42, "table": _N}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 
 
@@ -132,11 +132,11 @@ TOWN = dict(
 COUNSEL = set(TOWN["vendors"]) | set(TOWN["people"])
 HUB_GIVERS = COUNSEL | {"clr_madder", "clr_weld", "clr_woad", "clr_wood", "clr_downs"}
 ELSEWHERE = {
-    "clr_madder": ("colorless_country", TW.NPCS["madder"], ("Goodwife Tamsin, of the Red Field", "human", "female", 50, "down", "Mind the plants, they're three years old. You can't hurry madder. You put it in the ground, and you go away and have a couple of children, and then you come back and dig it up. I was planning to dig this lot in the autumn, and I'm frightened to. It's holding on to the red, down there. I can feel it.")),
-    "clr_weld": ("colorless_country", TW.NPCS["weld"], ("Yusuf Demirci, of the Yellow Hill", "human", "male", 28, "right", "It's such a cheerful color, isn't it? I've been up here for four years with nothing to look at but yellow, and I'd like you to know that I'm *extremely* cheerful. I've started to dream in it. If you've got anything on you that's green, then I'd be glad to sit near it for a while.")),
-    "clr_woad": ("colorless_country", TW.NPCS["woad"], ("Ishbel MacAra, of the Blue Hollow", "human", "female", 55, "left", "My people went to war painted with this. It stops a cut from going bad, and it frightens the Romans. Those lads down in the reeds have remembered the second part. They think that if they're blue enough then they'll be the last ones left. I'm on their side, really. I only wish that they'd stop hitting folk.")),
-    "clr_wood": ("colorless_country", TW.NPCS["wood"], ("Eskil Bjornholt, Forester", "human", "male", 63, "right", "I used to know every tree in here by its green. You'd not think that there was a difference, and there were *dozens*. I go by the bark now, and I put my hand on them. They're not dead. People come in here and they lower their voices, and I tell them, 'They're only pale. You'd be pale.'")),
-    "clr_downs": ("colorless_country", TW.NPCS["downs"], ("Annis Flint, Shepherd", "human", "female", 31, "down", "It's no different up here, and that's a fact. It was white grass and white sheep and white hares when I was a girl, and we used to be a bit ashamed of it. We'd look down at the red and the yellow and the blue. Now they all come up here for a walk, because it looks like it's meant to.")),
+    "clr_madder": ("madderfell", TW.NPCS["madder"], ("Goodwife Tamsin, of the Red Field", "human", "female", 50, "down", "Mind the plants, they're three years old. You can't hurry madder. You put it in the ground, and you go away and have a couple of children, and then you come back and dig it up. I was planning to dig this lot in the autumn, and I'm frightened to. It's holding on to the red, down there. I can feel it.")),
+    "clr_weld": ("madderfell", TW.NPCS["weld"], ("Yusuf Demirci, of the Yellow Hill", "human", "male", 28, "right", "It's such a cheerful color, isn't it? I've been up here for four years with nothing to look at but yellow, and I'd like you to know that I'm *extremely* cheerful. I've started to dream in it. If you've got anything on you that's green, then I'd be glad to sit near it for a while.")),
+    "clr_woad": ("madderfell", TW.NPCS["woad"], ("Ishbel MacAra, of the Blue Hollow", "human", "female", 55, "left", "My people went to war painted with this. It stops a cut from going bad, and it frightens the Romans. Those lads down in the reeds have remembered the second part. They think that if they're blue enough then they'll be the last ones left. I'm on their side, really. I only wish that they'd stop hitting folk.")),
+    "clr_wood": ("madderfell", TW.NPCS["wood"], ("Eskil Bjornholt, Forester", "human", "male", 63, "right", "I used to know every tree in here by its green. You'd not think that there was a difference, and there were *dozens*. I go by the bark now, and I put my hand on them. They're not dead. People come in here and they lower their voices, and I tell them, 'They're only pale. You'd be pale.'")),
+    "clr_downs": ("madderfell", TW.NPCS["downs"], ("Annis Flint, Shepherd", "human", "female", 31, "down", "It's no different up here, and that's a fact. It was white grass and white sheep and white hares when I was a girl, and we used to be a bit ashamed of it. We'd look down at the red and the yellow and the blue. Now they all come up here for a walk, because it looks like it's meant to.")),
 }
 FACTIONS = {}
 DEFAULT_FACTION = "orgrimmar"

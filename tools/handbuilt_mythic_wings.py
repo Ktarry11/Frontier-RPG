@@ -42,7 +42,7 @@ from tools import handbuilt_mythic_wings_11 as W11  # noqa: E402  (and the eleve
 from tools import handbuilt_mythic_wings_12 as W12  # noqa: E402  (and the twelfth)
 from tools import handbuilt_mythic_wings_13 as W13  # noqa: E402  (and the thirteenth)
 from tools import handbuilt_mythic_wings_14 as W14  # noqa: E402  (and the Old Light's)
-from tools import handbuilt_mythic_wings_15 as W15  # noqa: E402  (and the Round Road's)
+from tools import handbuilt_mythic_wings_15 as W15  # noqa: E402  (and Wendway's)
 from tools import handbuilt_mythic_wings_16 as W16  # noqa: E402  (and the Vat House's)
 from tools import handbuilt_mythic_wings_17 as W17  # noqa: E402  (and Full Fathom Five's)
 from tools import handbuilt_mythic_wings_18 as W18  # noqa: E402  (and the Crown's)

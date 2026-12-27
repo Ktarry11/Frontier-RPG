@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The World Below the World's art (docs/world_below_brief.md): the Barrens, from underneath, at night. It's the Barrens' own pictures with every color turned round to the other side of the wheel, and a ground that's drawn here: dark glass, with the
+"""Nadir's art (docs/world_below_brief.md): the Barrens, from underneath, at night. It's the Barrens' own pictures with every color turned round to the other side of the wheel, and a ground that's drawn here: dark glass, with the
 fires of the people overhead shining up through it.
 
     python3 tools/under_art.py

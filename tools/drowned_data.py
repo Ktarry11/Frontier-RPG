@@ -1,5 +1,5 @@
 """
-The Drowned Cathedral (56-59), with the town of Eaves, Evensong and two caves. Only for somebody who's prestiged five times. Read by tools/levelling_zone.py; the maps are tools/handbuilt_home_drowned.py and
+Vespermere (56-59), with the town of Eaves, Evensong and two caves. Only for somebody who's prestiged five times. Read by tools/levelling_zone.py; the maps are tools/handbuilt_home_drowned.py and
 handbuilt_home_drowned_deeps.py, the fights are combat/encounters/drowned.py, the quests are tools/drowned_quests.py, and the plan is docs/drowned_cathedral_brief.md.
 
 THE STORY. The water's up to the eaves, and people live on the roofs. Everybody underneath is still at home with the lamps lit, and they don't know that they've drowned. They look up, and they see feet, and they think it's angels. They send
@@ -10,7 +10,7 @@ WHAT NOBODY KNOWS. Why the water's never gone up or down.
 from tools import handbuilt_home_drowned as TW
 
 KEY, PREFIX = "drowned", "dnc"
-CITY = "The Drowned Cathedral"
+CITY = "Vespermere"
 SONG, ATTIC, FONT = "Evensong", "The Attic", "The Font"
 PARENT, DEEPS = CITY, "handbuilt_home_drowned_deeps"
 OPEN = {CITY: "handbuilt_home_drowned"}
@@ -69,7 +69,7 @@ TABLES = {
         "The Steeples": {"Pike in the Shallow End": 4, "Jelly Like a Street Lamp": 3, "Eight Arms and an Umbrella": 0}}},
 }
 _N = {"herb_stranglekelp": 3, "herb_golden_sansam": 2, "herb_dreamfoil": 2, "ore_thorium": 3, "ore_mithril": 2, "ore_truesilver": 1}
-NODES = {"drowned_cathedral": {"slots": 22, "active_percent": 0.42, "table": _N}}
+NODES = {"vespermere": {"slots": 22, "active_percent": 0.42, "table": _N}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 
 
@@ -131,11 +131,11 @@ TOWN = dict(
 COUNSEL = set(TOWN["vendors"]) | set(TOWN["people"])
 HUB_GIVERS = COUNSEL | {"dnc_chimneys", "dnc_copper", "dnc_monks", "dnc_gutters", "dnc_nave"}
 ELSEWHERE = {
-    "dnc_chimneys": ("drowned_cathedral", TW.NPCS["chimneys"], ("Hob Sutter, Chimney Sweep", "human", "male", 28, "right", "They're all still going. You put your hand over that one, that's the Aldertons. They've got a leg of lamb on. I've swept that chimney for thirty years, from the top, and I've never seen the fireplace. I let my brush down, and somebody ties a sixpence to it, and I pull it up again.")),
-    "dnc_copper": ("drowned_cathedral", TW.NPCS["copper"], ("Ren Ishikawa, Astronomer", "human", "male", 31, "down", "It was an observatory. It still is, I suppose. I came for the sky, it's very dark here, and there's nothing in the way. Then I pointed it down by mistake. I've got a chart of it now. That's the baker's, that's the school, and that bright one's a lady who can't sleep. I've named her. I probably shouldn't have.")),
-    "dnc_monks": ("drowned_cathedral", TW.NPCS["monks"], ("Abbot Dunstan Vale", "human", "male", 63, "left", "We keep three roofs, and nine brothers, and some bees. We were an order of silence, before. Then we found out that they could hear us not talking. It worried them. There was a prayer about it. So now we sing for a quarter of an hour after supper, and I'm afraid that Brother Osric's very loud.")),
-    "dnc_gutters": ("drowned_cathedral", TW.NPCS["gutters"], ("Pearl Whitlow, Rat-Catcher", "human", "female", 55, "right", "You want to walk in the middle, dear, and put your one foot in front of the other. I've been up and down these since I was nine. My granny had this gutter. You get rats, and you get eels in the downpipes, and you get a lovely view. I had an offer to go and live on the ground. I said, 'What, and just have it go on in all directions?'")),
-    "dnc_nave": ("drowned_cathedral", TW.NPCS["nave"], ("Canon Lucian Marsh", "human", "male", 23, "down", "I'm the Canon of the cathedral, and I've never been inside it. I take the service from up here. I start when they start, I can feel it in my shoes, and I say all of the words. For two years I've been about a line ahead of the Bishop. And then last month I was saying the lesson, and I stopped, because he was saying a different one.")),
+    "dnc_chimneys": ("vespermere", TW.NPCS["chimneys"], ("Hob Sutter, Chimney Sweep", "human", "male", 28, "right", "They're all still going. You put your hand over that one, that's the Aldertons. They've got a leg of lamb on. I've swept that chimney for thirty years, from the top, and I've never seen the fireplace. I let my brush down, and somebody ties a sixpence to it, and I pull it up again.")),
+    "dnc_copper": ("vespermere", TW.NPCS["copper"], ("Ren Ishikawa, Astronomer", "human", "male", 31, "down", "It was an observatory. It still is, I suppose. I came for the sky, it's very dark here, and there's nothing in the way. Then I pointed it down by mistake. I've got a chart of it now. That's the baker's, that's the school, and that bright one's a lady who can't sleep. I've named her. I probably shouldn't have.")),
+    "dnc_monks": ("vespermere", TW.NPCS["monks"], ("Abbot Dunstan Vale", "human", "male", 63, "left", "We keep three roofs, and nine brothers, and some bees. We were an order of silence, before. Then we found out that they could hear us not talking. It worried them. There was a prayer about it. So now we sing for a quarter of an hour after supper, and I'm afraid that Brother Osric's very loud.")),
+    "dnc_gutters": ("vespermere", TW.NPCS["gutters"], ("Pearl Whitlow, Rat-Catcher", "human", "female", 55, "right", "You want to walk in the middle, dear, and put your one foot in front of the other. I've been up and down these since I was nine. My granny had this gutter. You get rats, and you get eels in the downpipes, and you get a lovely view. I had an offer to go and live on the ground. I said, 'What, and just have it go on in all directions?'")),
+    "dnc_nave": ("vespermere", TW.NPCS["nave"], ("Canon Lucian Marsh", "human", "male", 23, "down", "I'm the Canon of the cathedral, and I've never been inside it. I take the service from up here. I start when they start, I can feel it in my shoes, and I say all of the words. For two years I've been about a line ahead of the Bishop. And then last month I was saying the lesson, and I stopped, because he was saying a different one.")),
 }
 FACTIONS = {}
 DEFAULT_FACTION = "argent_dawn"

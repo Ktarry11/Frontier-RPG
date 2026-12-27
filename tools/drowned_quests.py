@@ -1,4 +1,4 @@
-"""The Drowned Cathedral's quests, talks and scripted fights (docs/drowned_cathedral_brief.md). Read by tools/drowned_data.py. About half of them have something to kill or gather in them.
+"""Vespermere's quests, talks and scripted fights (docs/drowned_cathedral_brief.md). Read by tools/drowned_data.py. About half of them have something to kill or gather in them.
 
 HOW IT GOES. You learn how to walk on a roof, and then you find out who's underneath it. The bucket comes up at six, and you help to answer it. The prayers have changed: it's stone now, and rope, and lime. The Bishop's building a stair to
 heaven out of people's houses. You go down to Evensong and you stop it, and then the town's got to write a letter, and it's the first true one that it's ever sent.
@@ -9,7 +9,7 @@ from tools.dustwallow_quests import ask, stand, steps
 from tools.levelling_zone import Q
 from tools.shattered_reaches_quests import boss
 
-R, V, A, F = "drowned_cathedral", "evensong", "attic", "font"
+R, V, A, F = "vespermere", "evensong", "attic", "font"
 (BERNADETTE, TOBIAS, INGRID, PROVOST, AGATHA, ZEKORO, DROGATH, OCTAVIA, KANOA, LUCA, MIRIAM) = ("dnc_innkeeper", "dnc_shop", "dnc_smith", "dnc_mayor", "dnc_bucket", "dnc_troll", "dnc_orc", "dnc_undead", "dnc_tauren", "dnc_baker", "dnc_tiler")
 HOB, REN, ABBOT, PEARL, CANON = "dnc_chimneys", "dnc_copper", "dnc_monks", "dnc_gutters", "dnc_nave"
 AT = TW.SPOTS
@@ -27,11 +27,11 @@ CALLED = {"Gutter Rat, Bigger Than You'd Think": "rats", "Gull Off the Weatherva
           "The Ringer Who Can't Let Go": "ringer", "The Choir, All Breathing In": "choir", "The Organ With the River in It": "organ", "The Sexton Who Dug Up": "sexton", "The Bishop Who's Building a Stair": "Bishop", "Somebody's Best Hat": "hat", "Dressmaker's Dummy": "dummy", "The Pike Who's Had Every Wish": "pike", "Font Eel": "eel"}
 
 FIGHTS = {
-    "dnc_top_of_the_ladder": dict(zone="The Drowned Cathedral", at=AT["leads"], radius=6, level=59, waves=[["Climber From Below", "Climber From Below"], ["Stone-Thief in a Wet Coat", "Climber From Below", "Climber From Below"], ["Stone-Thief in a Wet Coat", "Climber From Below", "Stone-Thief in a Wet Coat", "Climber From Below"]], where="the Bishop's Leads",
+    "dnc_top_of_the_ladder": dict(zone="Vespermere", at=AT["leads"], radius=6, level=59, waves=[["Climber From Below", "Climber From Below"], ["Stone-Thief in a Wet Coat", "Climber From Below", "Climber From Below"], ["Stone-Thief in a Wet Coat", "Climber From Below", "Stone-Thief in a Wet Coat", "Climber From Below"]], where="the Bishop's Leads",
                                   intro="There's a hand on the gutter. It's wet, and it's got a wedding ring on it. A man comes up over the edge, in his good coat, and he stands on the lead with the water running out of his sleeves, and he looks at the sky. \"Oh,\" he says. \"It's all so *big*.\" There are more of them behind him, and they've got crowbars, and they've been told that there's stone up here.",
                                   between=["Canon Marsh is talking to them. He's got his hands held out, and he's saying it in the old way, the way that they'd know. One of them's sat down. She's taken her shoes off, to let them dry. The others go round her.", "\"Is my mother here?\" somebody asks you. He's about sixty. \"She said that she'd wait by the gate.\""],
                                   won="They go back down. The Canon tells them that it isn't time, and they nod, as if they'd thought as much. The man with the ring's the last. He looks round at all of it once more, the clouds, and the birds, and Drogath's roof.\n\n\"It wants a bit of flashing round that chimney,\" he says, and he goes back down the ladder."),
-    "dnc_six_o_clock": dict(zone="The Drowned Cathedral", at=AT["bucket"], radius=5, level=59, waves=[["Crow That Reads Over Your Shoulder", "Crow That Reads Over Your Shoulder"], ["Gargoyle Come Loose", "Crow That Reads Over Your Shoulder", "Gargoyle Come Loose"], ["Pike in the Shallow End", "Crow That Reads Over Your Shoulder", "Gargoyle Come Loose", "Jelly Like a Street Lamp"]], where="the bucket at Eaves",
+    "dnc_six_o_clock": dict(zone="Vespermere", at=AT["bucket"], radius=5, level=59, waves=[["Crow That Reads Over Your Shoulder", "Crow That Reads Over Your Shoulder"], ["Gargoyle Come Loose", "Crow That Reads Over Your Shoulder", "Gargoyle Come Loose"], ["Pike in the Shallow End", "Crow That Reads Over Your Shoulder", "Gargoyle Come Loose", "Jelly Like a Street Lamp"]], where="the bucket at Eaves",
                             intro="It's half past five. The rope's gone down with the letter on it, and everybody in the town's here, and nobody's sitting. Agatha's got her hand on the winch. The water's as flat as a slate. And then there's a crow on the rail, and it's got its head on one side, and there's another one. They've never had a letter as good as that one.",
                             between=["The rope twitches. \"That's them,\" says Agatha. \"That's them opening it.\" All over the city, one after another, the lights are going out. Then they come back on.", "Nobody's said anything for ten minutes. You can see them, a long way down. They've come out into the street. There are hundreds of them, and they're all standing in the road with their hats in their hands, and they're looking up."],
                             won="It's six o'clock. The bell rings, underneath, and the rope goes tight.\n\nAgatha winds it up. It takes her four goes to get her fingers to work. There's one letter in it, and it isn't folded very small. It isn't folded at all. She reads it, and she hands it to the Provost, and she goes and stands by the rail with her back to everybody."),

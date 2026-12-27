@@ -1,5 +1,5 @@
 """
-The Round Road's mythic wing (tools/handbuilt_mythic_wings_15.py, tools/mythic_wings_data_15.py; docs/mythic_design.md). As the others (combat/encounters/mythic_wings.py): only ever met on a
+Wendway's mythic wing (tools/handbuilt_mythic_wings_15.py, tools/mythic_wings_data_15.py; docs/mythic_design.md). As the others (combat/encounters/mythic_wings.py): only ever met on a
 mythic run, four mechanics on the first and three phases on the last.
 """
 from combat.encounters import boss

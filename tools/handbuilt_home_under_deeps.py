@@ -1,5 +1,5 @@
 """
-Hand-built: the World Below the World's dungeon and its two caves (docs/world_below_brief.md, 27 Dec 2026).
+Hand-built: Nadir's dungeon and its two caves (docs/world_below_brief.md, 27 Dec 2026).
 
 THE WELL OF EMBERS (200x184), level 39-40 ... it's a great round shaft with a floor every so often, and a fire that somebody stole on every floor
     The Mouth    The First Fire  1 The Hand Over the Fire    The Old Watch  2 Sergeant Ruk, Still at His Post    The Drop  3 The Two Who Fell Together
@@ -17,7 +17,7 @@ from tools.handbuilt_mythic_wings import each
 
 EMBERS, DEEP, HERD = "The Well of Embers", "The Deepest Well", "The Kodo Road"
 FLOORS = (EMBERS, DEEP, HERD)
-BELOW = "The World Below the World"
+BELOW = "Nadir"
 REGION = {f: BELOW for f in FLOORS}
 SIZE = {EMBERS: (200, 184), DEEP: (116, 112), HERD: (128, 108)}
 DOOR = {EMBERS: (100, 183), DEEP: (58, 111), HERD: (16, 107)}

@@ -1,4 +1,4 @@
-"""The Upside-Down Forest's quests, talks and scripted fights (docs/upside_down_brief.md). Read by tools/upside_data.py. About half of them have something to kill or gather in them.
+"""Underbough's quests, talks and scripted fights (docs/upside_down_brief.md). Read by tools/upside_data.py. About half of them have something to kill or gather in them.
 
 HOW IT GOES. The town's slipping, an inch a night, and it's because somebody's carting the clouds away. You stop the winch, and you go down to the top of the tree, and it flowers. It sets one seed. The old lady who planted the first one's got to
 decide which way up it goes, and she tells you something that she's never told anybody.
@@ -9,7 +9,7 @@ from tools.dustwallow_quests import ask, stand, steps
 from tools.levelling_zone import Q
 from tools.shattered_reaches_quests import boss
 
-R, V, L, P = "upside-down_forest", "crown", "larder", "under_the_pond"
+R, V, L, P = "underbough", "crown", "larder", "under_the_pond"
 (ROSAMUND, KWABENA, HILDE, PIOTR, WILHELMINA, ZUNJI, MORGHA, CUTHBERT, HALONA, FEMI, SIGNE) = ("upd_innkeeper", "upd_shop", "upd_smith", "upd_mayor", "upd_gardener", "upd_troll", "upd_orc", "upd_undead", "upd_tauren", "upd_postie", "upd_nurse")
 TAM, PERLA, ULRIKA, IGNATIUS, SHUFEN = "upd_green", "upd_waters", "upd_low", "upd_slip", "upd_gold"
 AT = TW.SPOTS
@@ -27,11 +27,11 @@ CALLED = {"Sky Mole": "moles", "Red Squirrel With Opinions": "squirrels", "Beetl
           "The Owl Who Sleeps Standing Up": "owl", "Puddle That Fell In": "puddle", "The Star-Moss": "moss", "What's Eating the Blossom": "blossom", "The One Who's Been Counting": "counting", "Weevil in the Stores": "weevils", "The Newt on the Ceiling": "newt", "Diving Beetle": "beetles"}
 
 FIGHTS = {
-    "upd_hold_the_winch": dict(zone="The Upside-Down Forest", at=AT["winch"], radius=5, level=34, waves=[["Cloud-Netter", "Cloud-Netter"], ["Cloud on a Rope", "Cloud-Netter", "Cloud-Netter"], ["Cloud-Netter", "Cloud on a Rope", "Cloud-Netter", "Cloud-Netter"]], where="the big winch in the Nettery",
+    "upd_hold_the_winch": dict(zone="Underbough", at=AT["winch"], radius=5, level=34, waves=[["Cloud-Netter", "Cloud-Netter"], ["Cloud on a Rope", "Cloud-Netter", "Cloud-Netter"], ["Cloud-Netter", "Cloud on a Rope", "Cloud-Netter", "Cloud-Netter"]], where="the big winch in the Nettery",
                                intro="Kwabena's got his shoulder against the brake. \"It's got to go up *slowly*,\" he says. \"If we just let go, then it'll take the roof off somebody.\" There's a cloud on the end of the rope, as big as a church, and it's leaning. Behind you somebody says, \"Oi! That's paid for!\"",
                                between=["The rope goes out a yard at a time. The cloud's stopped straining. It's looking at the hole that it came from. \"Easy,\" says Kwabena. \"Easy, my darling.\"", "It's up among the roots now. One of them's moved. It's put out one long finger, and it's touched the edge of it. \"Did you *see* that?\" says Kwabena, and he nearly lets go."],
                                won="The end of the rope goes by your ear, and up, and it's gone.\n\nAll of the roots close on it, very gently, one after another, the way that you'd take a baby from somebody. And the whole wood creaks. It isn't slipping. It's going *up*, about an inch.\n\n\"That's one,\" says Kwabena. He's got something in his eye. \"How many have they got?\""),
-    "upd_which_way_up": dict(zone="The Upside-Down Forest", at=AT["old_edge"], radius=6, level=34, waves=[["Tree That's Had Enough", "Bat That Stands Up Straight"], ["Bat That Stands Up Straight", "Bat That Stands Up Straight", "Tree That's Had Enough"], ["Cloud-Netter", "Tree That's Had Enough", "Cloud-Netter", "Cloud-Netter"]], where="the edge of the Old Well",
+    "upd_which_way_up": dict(zone="Underbough", at=AT["old_edge"], radius=6, level=34, waves=[["Tree That's Had Enough", "Bat That Stands Up Straight"], ["Bat That Stands Up Straight", "Bat That Stands Up Straight", "Tree That's Had Enough"], ["Cloud-Netter", "Tree That's Had Enough", "Cloud-Netter", "Cloud-Netter"]], where="the edge of the Old Well",
                              intro="It comes up the middle of the Well, all by itself, turning over. It's a seed, and it's gold, and it's about as big as a loaf. You can't hear anybody breathing. Then every tree within a hundred yards leans in to look, and there's something flapping, and from the back there's a man's voice. \"What'd you say that a thing like that was worth?\"",
                              between=["Wilhelmina's walked right out along the root in her slippers. She's got her hands up, like you would for a bird. \"Come on, then,\" she says. \"I'm not going to run.\"", "It's going round her, quite slowly. It goes round three times. The big trees have stopped where they are, and they're all looking somewhere else, as if they'd been told that it was rude."],
                              won="It comes down in her two hands, and she sits down with a bump.\n\n\"It's warm,\" she says. \"I'd forgotten that. The other one was warm as well.\"\n\n\"What other one, Mrs. Oakes?\" says the Alderman, and she goes bright pink."),

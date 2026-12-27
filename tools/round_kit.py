@@ -1,8 +1,8 @@
-"""What the Round Road's map is made of (docs/round_road_brief.md): Kyle's sheets RR1 (buildings and props) and RR3 (ground), and some old cedars."""
+"""What Wendway's map is made of (docs/round_road_brief.md): Kyle's sheets RR1 (buildings and props) and RR3 (ground), and some old cedars."""
 from tools import caverns_kit as K
 
 RR, FE = "round_road/ground/", "feralas/ground/"
-REGION = "The Round Road"
+REGION = "Wendway"
 PAVING = (RR + "rr_old_paving.png", 0.98, 0.75, (1.0, 1.0, 0.97))
 TEMPLE = (RR + "rr_temple_paving.png", 0.98, 0.75, (1.0, 1.0, 0.98))
 GRAVEL = (RR + "rr_raked_gravel.png", 0.96, 0.8, (1.0, 1.0, 0.98))

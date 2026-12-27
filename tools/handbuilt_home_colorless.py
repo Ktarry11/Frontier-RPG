@@ -1,5 +1,5 @@
 """
-Hand-built: the Colorless Country (224x208), level 43-46, prestige 1 (docs/colorless_country_brief.md, 26 Dec 2026).
+Hand-built: Madderfell (224x208), level 43-46, prestige 1 (docs/colorless_country_brief.md, 26 Dec 2026).
 
 THE PLACE. A wide bowl of grey hills with three rings of standing stones in it, and inside each ring everything's the one color, blazing. A thin stream leaks out of each ring between two of the stones and runs down to
 the bottom of the bowl, red and yellow and blue, and the three of them meet at the Vat House's back door.
@@ -17,7 +17,7 @@ from tools.colorless_kit import K
 from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 
 BAKED_DIR = "assets/tiles/colorless/baked"
-NAME, REGION = "The Colorless Country", D.REGION
+NAME, REGION = "Madderfell", D.REGION
 W, H = 224, 208
 VATS, WARREN, OCHRE = "The Vat House", "The Hare Warren", "The Ochre Pit"
 HOST = ("The Twin Colossals", (0, 0))

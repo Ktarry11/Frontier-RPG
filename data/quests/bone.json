@@ -4,7 +4,7 @@
       "quest_id": "bnc_say_sorry",
       "title": "Say Sorry First",
       "giver_npc_id": "bnc_teeth",
-      "zone": "bone_country",
+      "zone": "ossara",
       "level_min": 47,
       "level_max": 48,
       "description": "Mind your head! That's an eye tooth. You'll have come in off the sands, and I don't suppose that anybody's told you the rules. There's only the two. You call him 'Himself,' and you say sorry before you cut. It's easy enough, and you'll be doing it without thinking by the end of the week. I've got him looking lovely, for all the good it does. It's what comes in after me. There's a vulture on every molar. They've each got a rib that they like, and they sit on it and they wait, and I don't know what for, they've missed him by three thousand years. And the hyenas come in to chew. You can't blame them. If you were a hyena you'd think that you'd died and gone to Heaven. I don't want them put off their food for good. I only want them to go and do it somewhere else.",
@@ -13,13 +13,13 @@
           "type": "kill",
           "target": "Vulture With a Favorite Rib",
           "count": 7,
-          "zone": "bone_country"
+          "zone": "ossara"
         },
         {
           "type": "kill",
           "target": "Rust-Coat Hyena",
           "count": 5,
-          "zone": "bone_country"
+          "zone": "ossara"
         }
       ],
       "accept_text": "Wipe your feet on the way past. That's not a rule, it's only for me.",
@@ -99,14 +99,14 @@
       "quest_id": "bnc_the_chalk_marks",
       "title": "Three Chalk Marks",
       "giver_npc_id": "bnc_mayor",
-      "zone": "bone_country",
+      "zone": "ossara",
       "level_min": 47,
       "level_max": 48,
       "description": "Shut the door. I don't want this all over the town, and it'll be all over the town by supper. I'm told that you've met Ignacio. Did he tell you what he said to it, and what it did? I don't hold with gossip. I hold with chalk. Last month I went out by myself, on a donkey, and I put a mark on the ground at the end of the thumb, and I put one at the hip, where the salt starts, and one at the Break. I drew a line round him, the way that you would with a pencil. I'd like you to go and look at them for me. I want to be told that I'm a silly old woman. I'd like that better than anything.",
       "objectives": [
         {
           "type": "steps",
-          "zone": "bone_country",
+          "zone": "ossara",
           "label": "Look at the Headwoman's chalk marks at the thumb, the hip and the Break",
           "spots": [
             {
@@ -214,7 +214,7 @@
       "quest_id": "bnc_two_hundred_and_eleven",
       "title": "Two Hundred and Eleven Bones",
       "giver_npc_id": "bnc_undead",
-      "zone": "bone_country",
+      "zone": "ossara",
       "level_min": 47,
       "level_max": 48,
       "description": "She's sent you to me. That's what they do when they're frightened. They come up here, and they look at my drawings, and they say, 'But he can't get *up*, Mr. Grange?' And I've always told them that there's nothing to do it with. There's no muscle, there's no sinew. You can't lift your arm with a bone. I'm not so sure about it now. I've been sitting here since you came in, and I've been looking at number fifty-six. It's all here. I've got it to the nearest inch. You can ask me anything that you like about him, and I'll tell you, and I'd be grateful, as a matter of fact. I find that I notice things when somebody else is asking.",
@@ -308,7 +308,7 @@
       "quest_id": "bnc_flour_and_grubs",
       "title": "It's Softer Than Flour",
       "giver_npc_id": "bnc_shop",
-      "zone": "bone_country",
+      "zone": "ossara",
       "level_min": 47,
       "level_max": 48,
       "description": "I'm out of meal. I can't press a button without meal, and I can't do lime, and there's a woman coming in on Friday for four gross of small whites. It's only bone dust. It blows down off him, and it lies about on the flats, and you go out with a shovel. It's grubs that've done it. They used to be about so big, you'd put one on a hook. They've had something richer to eat this year. There's one out there as long as a sofa, and it came up through the bottom of the cart, and it had the shovel. They line their holes with the very best of it, you'll find a sack's worth in every one. Then there are beetles coming in after the grubs. I'm not a brave man. I'm in *buttons*.",
@@ -322,7 +322,7 @@
           "type": "kill",
           "target": "Bone-Boring Beetle",
           "count": 4,
-          "zone": "bone_country"
+          "zone": "ossara"
         }
       ],
       "accept_text": "They can't see you. They can feel you, though, so I shouldn't jump about.",
@@ -402,7 +402,7 @@
       "quest_id": "bnc_first_three_woods",
       "title": "They've Got Wider",
       "giver_npc_id": "bnc_ribs",
-      "zone": "bone_country",
+      "zone": "ossara",
       "level_min": 48,
       "level_max": 49,
       "description": "I'll show you. That's my stick, it's four feet long, and it's been four feet long since I was ten. From the third rib to the fourth it's always been twenty-two sticks. You count it, go on. It's twenty-three and a bit. And they're all upset. You would be. There are spiders up in the rafters who'd got a thread from the one side to the other, their grandmothers had put it up, and they've all snapped. They're coming down and going for anybody who walks underneath. And there's a kind of a leather-wing that sleeps in the eaves of him, right up in the curve, and they've been shaken out in broad daylight. I can't get in to do the coppicing. Mind the harts, they're only rutting. I've had a word with the harts.",
@@ -411,13 +411,13 @@
           "type": "kill",
           "target": "Spinner in the Ribs",
           "count": 6,
-          "zone": "bone_country"
+          "zone": "ossara"
         },
         {
           "type": "kill",
           "target": "Leather-Wing Out of the Eaves",
           "count": 4,
-          "zone": "bone_country"
+          "zone": "ossara"
         }
       ],
       "accept_text": "You'll want to look up. Everybody looks where they're putting their feet, and that's how it gets you.",
@@ -496,7 +496,7 @@
       "quest_id": "bnc_a_warm_glove",
       "title": "As Warm as a Glove",
       "giver_npc_id": "bnc_ribs",
-      "zone": "bone_country",
+      "zone": "ossara",
       "level_min": 48,
       "level_max": 49,
       "description": "I've changed my mind about the harts. I don't want them hurt more than you can help, but I've got to have some of that velvet. They rub it off on the ribs, every year, and it hangs there in strips, and it's as red as a letterbox. It's for Yolanda's niece. The baby's due, and it's always been the first thing that they're wrapped in, here. It's from *him*, you see. You take your first look at the world, and you're looking at the inside of his head, and you're wrapped in something that he kept warm for you. That's how I came in, and my mother's still got it. They're not giving it up this year. They've got their heads down, all of them, and they've gone wild. And there are goats up on the ridge that've started to come down into the trees after the new bark.",
@@ -510,7 +510,7 @@
           "type": "kill",
           "target": "Ridge-Back Goat",
           "count": 4,
-          "zone": "bone_country"
+          "zone": "ossara"
         }
       ],
       "accept_text": "If you can get it off the bone, then do. It's usually got a hart on the other end of it.",
@@ -597,7 +597,7 @@
       "quest_id": "bnc_a_foot_of_water",
       "title": "Up and Down by a Foot",
       "giver_npc_id": "bnc_basin",
-      "zone": "bone_country",
+      "zone": "ossara",
       "level_min": 48,
       "level_max": 49,
       "description": "Watch the wall. Watch my mark. The water's up to it now, so you count to thirty, slowly. There, do you see? It's gone down again. That's a *lake*. That's four acres of water, and it's going up and down like somebody's chest. I'm not sentimental, it's only salt. But the crabs don't like it, they get left high and dry, and then it all comes back in over their heads, and they've taken it out on us. They've had two rakes and a boot. They've got the best of the salt cakes tucked in underneath them, too, out of spite. And there's eels been coming down out of the canal, with the push of it. You touch one of those, and your whole arm goes. Raj had one round his ankle, and he kicked himself in the head.",
@@ -611,7 +611,7 @@
           "type": "kill",
           "target": "Eel on the Cord",
           "count": 4,
-          "zone": "bone_country"
+          "zone": "ossara"
         }
       ],
       "accept_text": "Do it when it's going out. I'd say that you've got about thirty seconds.",
@@ -690,7 +690,7 @@
       "quest_id": "bnc_good_night",
       "title": "He Kept It",
       "giver_npc_id": "bnc_troll",
-      "zone": "bone_country",
+      "zone": "ossara",
       "level_min": 48,
       "level_max": 48,
       "description": "I been t'inkin' about it. Twenty year I say good night to him, an' it come back up de hole, 'Good night.' It's only an echo, mon, I ain't stupid. But you get used to it. An' den it stop comin' back. So I go in. I get as far as de drum. An' dere's somebody *talkin'*, very low, very quick, on de other side. It ain't him. I know what he sound like, he don't sound like not'in'. It's an earwig. It got to be twenty foot long. It been in dere since before anybody, an' it been tellin' him t'ings. I heard some of it. It say, 'Dey don't care about you. Dey cut you up for *buttons*.' You go in dere an' you shut it up. An' mind de mites.",
@@ -785,7 +785,7 @@
       "quest_id": "bnc_all_one_night",
       "title": "It Used to Be a View",
       "giver_npc_id": "bnc_hand",
-      "zone": "bone_country",
+      "zone": "ossara",
       "level_min": 48,
       "level_max": 49,
       "description": "Come and stand in my door. You're looking west. My father put the door there on purpose. You'd have the one finger on your left, and the one on your right, and the sun'd go down right in the middle, like an egg into a cup. That's my whole sky now, that bit there. We've packed twice. Kirsten's unpacked it all again, she says that he's never dropped anybody yet. I'd like to know what it sounds like inside. If I had a stiff finger then I'd know that it was going before you could see it. There's a gap in the joint, over there, and you can get in. You'll hear them, they go off like cannon. There's something in there that does it. It's got a fist. And there's a grit in the joint that's worn itself up into a sort of a man.",
@@ -882,7 +882,7 @@
       "quest_id": "bnc_beetles_in_the_beams",
       "title": "I Lost a Bet",
       "giver_npc_id": "bnc_orc",
-      "zone": "bone_country",
+      "zone": "ossara",
       "level_min": 48,
       "level_max": 49,
       "description": "I'm down fourteen silver on that thumb. You want work? I've got work. I've got forty cutters standing about with their hands in their pockets, since the saws won't bite. It isn't only the saws. It's the beetles as well, they bore into him. They've always done it, and you'd get the odd hole. But he's gone soft and new just under the skin, and it's like bread to them, and there are thousands. They'll have that finger off him if they're let. I know what you're going to say. If the finger comes off, then it can't close. I thought about it. I'm not proud of it. I stood there with a saw in my hand, and I said sorry, and I couldn't do it. I'd only have been saying it to the *finger*. Go and kill me some beetles.",
@@ -891,7 +891,7 @@
           "type": "kill",
           "target": "Bone-Boring Beetle",
           "count": 9,
-          "zone": "bone_country"
+          "zone": "ossara"
         }
       ],
       "accept_text": "Turn them over. There's nothing on the bottom of a beetle.",
@@ -970,7 +970,7 @@
       "quest_id": "bnc_the_other_end",
       "title": "Down by the Tail",
       "giver_npc_id": "bnc_innkeeper",
-      "zone": "bone_country",
+      "zone": "ossara",
       "level_min": 49,
       "level_max": 50,
       "description": "It's my brother. He would go and live down at the tail. 'It's quiet,' he says. 'You get the sun.' And I've had no letter in nine days, and he always writes, he can't cook, and he likes me to feel sorry for him. It's twitching, or that's what the carter says. It's only the last three joints, and it's only at night. But there's rattlers under every one of those bones, and they've never liked being disturbed, and they've got two heads each, so that's twice the temper. The carter won't go past the ninth joint. If you'd clear a way through, then he'll take a pie down with him. I've got it in the oven. You can tell my brother that I'm not worried. You can tell him that it's steak.",
@@ -979,13 +979,13 @@
           "type": "kill",
           "target": "Tail Rattler",
           "count": 8,
-          "zone": "bone_country"
+          "zone": "ossara"
         },
         {
           "type": "kill",
           "target": "Rust-Coat Hyena",
           "count": 4,
-          "zone": "bone_country"
+          "zone": "ossara"
         }
       ],
       "accept_text": "You'll meet a hyena or two, but it's the rattlers that I'd mind. They can only strike with the one end at a time. It's working out which that's the trouble.",
@@ -1066,7 +1066,7 @@
       "quest_id": "bnc_a_business_matter",
       "title": "A Business Matter",
       "giver_npc_id": "bnc_goblin",
-      "zone": "bone_country",
+      "zone": "ossara",
       "level_min": 48,
       "level_max": 49,
       "description": "I'm being *robbed*, that's what's happening! I had it all worked out. There's a gang of fellows in kerchiefs who've been at the teeth, and they've been getting eleven gold apiece for the chips, and it's not even *legal*. And did they come to me? They did not. Now, I've had my differences with the Headwoman. She's got a very hard hat. But I've lived here for six years. I've got a shelf. You go and take those chips back off them, and I'll see that they get stuck back in where they came from. I'm not charging. I don't want it getting about that I'm not charging. I went by there on Tuesday to have a look at the damage, professionally, and I looked up, and I don't mind telling you that I got something in my eye.",
@@ -1154,7 +1154,7 @@
       "quest_id": "bnc_if_found",
       "title": "If Found, Please Return",
       "giver_npc_id": "bnc_shop",
-      "zone": "bone_country",
+      "zone": "ossara",
       "level_min": 49,
       "level_max": 50,
       "description": "Where did you get this? That's a maker's plate. That's off one of the Order's braces. 'If found, please return to him.' There's some more on the back. It's an address, it's Steamwheedle Port. I'd always thought that they made those things themselves. It says, 'Fittings by Marguerite, the Quay.' They'll be marching about all over the country with her name on them, and I don't suppose that she knows. She might know how to switch them off. It'd be worth your asking. I'd go, but I've got four gross of small whites. You could give her a comb for her trouble, I'll put one in the box. It's out of the shoulder, and it's the nicest one that I've got.",
@@ -1254,7 +1254,7 @@
       "quest_id": "bnc_old_patience",
       "title": "It Always Knew You'd Stop",
       "giver_npc_id": "bnc_teeth",
-      "zone": "bone_country",
+      "zone": "ossara",
       "level_min": 48,
       "level_max": 48,
       "description": "There's one of those vultures that I didn't tell you about, since I didn't want you to run into it on your first day. It's a blue one, and it lives out on the Meal. We call it Old Patience. It doesn't chase you. It'll come down about a hundred yards off, and it folds its wings, and it looks at you, and it's got a very kind sort of a face. And you think, 'I'll just sit down for a minute.' There was a carter, and there was a man with a mule. I've felt it myself. I'd had bad news. I looked up, and there it was on the fence, and it moved over to make room for me. I'm sixty-four, and I've got two teeth left to do today. I'm not ready to sit down. You go and tell it.",
@@ -1263,7 +1263,7 @@
           "type": "kill_boss",
           "target": "Old Patience",
           "count": 1,
-          "zone": "bone_country"
+          "zone": "ossara"
         }
       ],
       "accept_text": "Whatever you do, don't sit down, and I don't care how tired you are.",
@@ -1342,7 +1342,7 @@
       "quest_id": "bnc_give_it_back",
       "title": "The Best Jaw in the Country",
       "giver_npc_id": "bnc_break",
-      "zone": "bone_country",
+      "zone": "ossara",
       "level_min": 49,
       "level_max": 49,
       "description": "He'd be better by now if it wasn't for the knee. Mr. Grange'll tell you. There's a hole on his chart, and it says 'fifty-seven,' and there's nothing drawn in. There ought to be a kneecap. A hyena got it. I don't mean three thousand years ago, I mean my grandfather saw it. It was lying loose, it was about as big as a cart, and a pup came by and picked it up, and it wouldn't put it down. It's never put it down! It's grown up round it. It's as big as a horse, and it goes round the Long Thigh with a kneecap in its mouth, growling. I've got no bridge. I haven't got anything to do. I'd like to give him back his *knee*.",
@@ -1351,7 +1351,7 @@
           "type": "kill_boss",
           "target": "The One That Got the Kneecap",
           "count": 1,
-          "zone": "bone_country"
+          "zone": "ossara"
         }
       ],
       "accept_text": "I've tried a stick. It looked at the stick, and it looked at me.",
@@ -1431,7 +1431,7 @@
       "quest_id": "bnc_got_under_something",
       "title": "It's Been in There for Years",
       "giver_npc_id": "bnc_hand",
-      "zone": "bone_country",
+      "zone": "ossara",
       "level_min": 49,
       "level_max": 50,
       "description": "Would you look at the end of the middle finger? It's gone red. You wouldn't think that a bone could go red. It's as tight as a drum, and if you put your hand near it then you can feel it throb. He's got a splinter. I'm not being funny. It's a great long white thing, off some other bone, I think, and it's worked its way in under there, and it's got up and it walks about, and then it goes back in and it *leans*. I had one once in my thumb for three days, and I'd have bitten anybody who came near me. He's had that for longer than we've had a town. If you were lying there, and you couldn't say. You'd close your hand, wouldn't you?",
@@ -1440,7 +1440,7 @@
           "type": "kill_boss",
           "target": "Splinter",
           "count": 1,
-          "zone": "bone_country"
+          "zone": "ossara"
         }
       ],
       "accept_text": "Get hold of it low down, and pull it straight. If it snaps then we'll never get the rest of it out.",
@@ -1525,7 +1525,7 @@
       "quest_id": "bnc_eleven_years",
       "title": "Four Thousand Times",
       "giver_npc_id": "bnc_setter",
-      "zone": "bone_country",
+      "zone": "ossara",
       "level_min": 49,
       "level_max": 50,
       "description": "You'll have seen them, up at the Break. They wear an apron, and they'll hold the door for you. I've still got mine. I've washed it, and I've ironed it, and I don't know who I think I'm going to give it to. Everybody here wants to know the same thing, and they won't come and ask me. They cross over the road. They think that I did it. I suppose that I did, I did a four-thousandth part of it. So you ask me. You've got an open sort of a face, and you aren't from here. I'll tell you anything that I know. I only want somebody to have asked, before you all go in there with swords.",
@@ -1615,7 +1615,7 @@
       "quest_id": "bnc_clear_the_rounds",
       "title": "The Ninth Strap",
       "giver_npc_id": "bnc_break",
-      "zone": "bone_country",
+      "zone": "ossara",
       "level_min": 49,
       "level_max": 50,
       "description": "They've put a fence round it. That's *my bridge*. I've had my dinner on that spot every day for twenty-two years, and now I've got to show a pass. They were always all right, the Order. They'd give you a cup of tea. It's since the leg took, they've gone odd. They won't have any noise. They won't have a dog. They had old Lars off the road for *coughing*. And it's those braces that I can't stand. They were only ever supposed to be holding him. They get up, now, and they go round, and if you're standing about with a bit of a stoop then they'll come and straighten you. I can hear Lars from here. We've got to thin them out before Sister Colette goes up there, or she'll never get near.",
@@ -1624,13 +1624,13 @@
           "type": "kill",
           "target": "Brace That Walks Its Rounds",
           "count": 5,
-          "zone": "bone_country"
+          "zone": "ossara"
         },
         {
           "type": "kill",
           "target": "Orderly on the Long Shift",
           "count": 5,
-          "zone": "bone_country"
+          "zone": "ossara"
         }
       ],
       "accept_text": "The orderlies'll tell you to lie down, and I shouldn't do it if I were you.",
@@ -1713,7 +1713,7 @@
       "quest_id": "bnc_better_soon",
       "title": "Better Soon",
       "giver_npc_id": "bnc_setter",
-      "zone": "bone_country",
+      "zone": "ossara",
       "level_min": 49,
       "level_max": 50,
       "description": "It's ten to six. I can hear them lining up. I know all of their shoes. I've worked out what I'm going to do. I'm not going to shout. I've brought the book, it's the first Doctor's, it's a hundred years old. I took it with me when I left, and I've read it right through, and I don't think that anybody's ever done that. I'm going to read to them. They're good people, and they've been so tired for so long, and I think that if somebody'd only read it to them slowly. They'll try to put me out. The braces will. I'll need about a quarter of an hour. Do you think that you could get me a quarter of an hour?",
@@ -2009,14 +2009,14 @@
       "quest_id": "bnc_a_verse_for_every_plank",
       "title": "What Would You Want?",
       "giver_npc_id": "bnc_tauren",
-      "zone": "bone_country",
+      "zone": "ossara",
       "level_min": 49,
       "level_max": 50,
       "description": "They're all shouting in there. Come outside with me. I've been singing it over to myself, and I've got as far as the end, and there's a verse at the end that nobody sings. It doesn't scan, and the children leave it out. It goes, 'And what did he want at the end of the day? A hand in his hand, and she'd gone on her way.' I've known that since I was three. I never thought that it was about anybody. Aldous says that the thumb's worn smooth. Zekani says that he's keeping the good nights. Torvald says that it isn't a fist. He was walking with somebody. He'd let go so that she could go on. It isn't his leg that he's been fretting about. Go round to them, would you? They've each got the one piece of it, and they've never been in the same room.",
       "objectives": [
         {
           "type": "steps",
-          "zone": "bone_country",
+          "zone": "ossara",
           "label": "Take what you know to Brow, to the Palm and to the thumb",
           "spots": [
             {
@@ -2120,7 +2120,7 @@
       "quest_id": "bnc_something_to_hold",
       "title": "Something to Hold",
       "giver_npc_id": "bnc_hand",
-      "zone": "bone_country",
+      "zone": "ossara",
       "level_min": 50,
       "level_max": 50,
       "description": "They're coming down the arm now. Look at the lanterns! I've never seen all of Brow in one place before. They've got it on poles, and they've wrapped it up in every blanket in the town. We've moved the cabbages. We'll put it here, right in the middle, where the lines cross. And then somebody's got to stand by it. I've thought about it, and I've got to be one of them, I was born here. If he squeezes too hard, then I'd like it to be somebody that he knows. You don't have to do it. I'd think none the less of you. But there's things living in the cracks of him that won't like it when he moves, and they'll all come out at once, and I'm sixty, and I've only got a hoe.",

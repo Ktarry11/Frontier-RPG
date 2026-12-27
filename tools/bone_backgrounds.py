@@ -1,4 +1,4 @@
-"""The Bone Country's battle backgrounds, made out of ones we've already got, with himself to stand on (26 Dec 2026). Run once: PYTHONPATH=. python3 tools/bone_backgrounds.py"""
+"""Ossara's battle backgrounds, made out of ones we've already got, with himself to stand on (26 Dec 2026). Run once: PYTHONPATH=. python3 tools/bone_backgrounds.py"""
 import cv2
 import numpy as np
 from PIL import Image

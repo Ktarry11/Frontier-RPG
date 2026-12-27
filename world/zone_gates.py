@@ -52,35 +52,35 @@ ZONE_MIN_LEVEL = {
 
 #: zone -> how many times you've to have prestiged to go in (Kyle, 26 Dec 2026: "As the world grows. Eventually I'll want prestige only zones etc.")
 ZONE_MIN_PRESTIGE = {
-    "The Round Road": 1, "The Eighty-Eighth": 1, "The Whirl": 1, "The Kitchen on the Pass": 1,          # docs/round_road_brief.md
-    "The Colorless Country": 1, "The Vat House": 1, "The Hare Warren": 1, "The Ochre Pit": 1,          # docs/colorless_country_brief.md
-    "The Upside-Down Forest": 1, "The Crown": 1, "The Larder": 1, "Under the Pond": 1,          # docs/upside_down_brief.md
-    "The Petrified Sea": 1, "Full Fathom Five": 1, "The Air Pocket": 1, "The Swim-Through": 1,          # docs/petrified_sea_brief.md
-    "The Drowned Cathedral": 5, "Evensong": 5, "The Attic": 5, "The Font": 5,          # docs/drowned_cathedral_brief.md
-    "The Bone Country": 5, "The Long Bone": 5, "The Ear": 5, "The Knuckle": 5,          # docs/bone_country_brief.md
-    "The World Below the World": 5, "The Well of Embers": 5, "The Deepest Well": 5, "The Kodo Road": 5,          # docs/world_below_brief.md
+    "Wendway": 1, "The Eighty-Eighth": 1, "The Whirl": 1, "The Kitchen on the Pass": 1,          # docs/round_road_brief.md
+    "Madderfell": 1, "The Vat House": 1, "The Hare Warren": 1, "The Ochre Pit": 1,          # docs/colorless_country_brief.md
+    "Underbough": 1, "The Crown": 1, "The Larder": 1, "Under the Pond": 1,          # docs/upside_down_brief.md
+    "Malachar": 1, "Full Fathom Five": 1, "The Air Pocket": 1, "The Swim-Through": 1,          # docs/petrified_sea_brief.md
+    "Vespermere": 5, "Evensong": 5, "The Attic": 5, "The Font": 5,          # docs/drowned_cathedral_brief.md
+    "Ossara": 5, "The Long Bone": 5, "The Ear": 5, "The Knuckle": 5,          # docs/bone_country_brief.md
+    "Nadir": 5, "The Well of Embers": 5, "The Deepest Well": 5, "The Kodo Road": 5,          # docs/world_below_brief.md
 }
 
 #: what you're told at the door until then: what it looks like, and then what to do about it
 _PRESTIGE_REFUSALS = {
-    "The World Below the World": "It's an old well with a good rope. You climb down for a while, and your boots touch the bottom, and it's dry. You put your hand on the ground. You could swear that somebody'd just put theirs up against it. It might be different for somebody who's started again as often as you'd need to. (Opens at prestige {n}.)",
-    "The Bone Country": "There are two white tusks coming up out of the sand, and they meet at the top. You go in under them, and there's some more sand. You've got a feeling, though, as if you'd just walked past somebody asleep. It might be different for somebody who's started again as often as you'd need to. (Opens at prestige {n}.)",
-    "The Drowned Cathedral": "It's a rowing boat, tied up on the mud, with a lantern in the bow. You get in, and you row right out to the middle, and you look over the side. It's black, and there's nothing down there, and after a while you row back. It might be different for somebody who's started again as often as you'd need to. (Opens at prestige {n}.)",
-    "The Round Road": "It's an old red gate with moss on it, and you can see straight through to the trees on the other side. You walk through it, and you're in Ashenvale. It might be different for somebody who's been round once already. (Opens at prestige {n}.)",
-    "The Petrified Sea": "It's the front half of a ship, and it's run up on something. You walk round the bow, and there's only the beach, and ordinary waves coming in. It might be different for somebody who's started again once already. (Opens at prestige {n}.)",
-    "The Upside-Down Forest": "Two big roots have come up out of the grass, and they've met over your head, like an arch. You go under it, and you're in Hillsbrad. It might be different for somebody who's started again once already. (Opens at prestige {n}.)",
-    "The Colorless Country": "It's an arch of grey stones, and the grass is grey for a yard or so all round it. There's nothing on the other side but more of Feralas. It might be different for somebody who's started again once already. (Opens at prestige {n}.)",
+    "Nadir": "It's an old well with a good rope. You climb down for a while, and your boots touch the bottom, and it's dry. You put your hand on the ground. You could swear that somebody'd just put theirs up against it. It might be different for somebody who's started again as often as you'd need to. (Opens at prestige {n}.)",
+    "Ossara": "There are two white tusks coming up out of the sand, and they meet at the top. You go in under them, and there's some more sand. You've got a feeling, though, as if you'd just walked past somebody asleep. It might be different for somebody who's started again as often as you'd need to. (Opens at prestige {n}.)",
+    "Vespermere": "It's a rowing boat, tied up on the mud, with a lantern in the bow. You get in, and you row right out to the middle, and you look over the side. It's black, and there's nothing down there, and after a while you row back. It might be different for somebody who's started again as often as you'd need to. (Opens at prestige {n}.)",
+    "Wendway": "It's an old red gate with moss on it, and you can see straight through to the trees on the other side. You walk through it, and you're in Ashenvale. It might be different for somebody who's been round once already. (Opens at prestige {n}.)",
+    "Malachar": "It's the front half of a ship, and it's run up on something. You walk round the bow, and there's only the beach, and ordinary waves coming in. It might be different for somebody who's started again once already. (Opens at prestige {n}.)",
+    "Underbough": "Two big roots have come up out of the grass, and they've met over your head, like an arch. You go under it, and you're in Hillsbrad. It might be different for somebody who's started again once already. (Opens at prestige {n}.)",
+    "Madderfell": "It's an arch of grey stones, and the grass is grey for a yard or so all round it. There's nothing on the other side but more of Feralas. It might be different for somebody who's started again once already. (Opens at prestige {n}.)",
 }
 
 #: Where a player who is in a gated zone without the level for it (prestige) is put: outside its front door.
 ZONE_FALLBACK = {
-    **{z: ("Central Barrens", 176, 136) for z in ("The World Below the World", "The Well of Embers", "The Deepest Well", "The Kodo Road")},
-    **{z: ("The Abyssal Sands", 156, 140) for z in ("The Bone Country", "The Long Bone", "The Ear", "The Knuckle")},
-    **{z: ("Eastern Plaguelands East", 80, 59) for z in ("The Drowned Cathedral", "Evensong", "The Attic", "The Font")},
-    **{z: ("Ashenvale East", 62, 174) for z in ("The Round Road", "The Eighty-Eighth", "The Whirl", "The Kitchen on the Pass")},
-    **{z: ("The Twin Colossals", 60, 70) for z in ("The Colorless Country", "The Vat House", "The Hare Warren", "The Ochre Pit")},
-    **{z: ("East Azshara", 150, 168) for z in ("The Petrified Sea", "Full Fathom Five", "The Air Pocket", "The Swim-Through")},
-    **{z: ("Eastern Hillsbrad", 26, 136) for z in ("The Upside-Down Forest", "The Crown", "The Larder", "Under the Pond")},
+    **{z: ("Central Barrens", 176, 136) for z in ("Nadir", "The Well of Embers", "The Deepest Well", "The Kodo Road")},
+    **{z: ("The Abyssal Sands", 156, 140) for z in ("Ossara", "The Long Bone", "The Ear", "The Knuckle")},
+    **{z: ("Eastern Plaguelands East", 80, 59) for z in ("Vespermere", "Evensong", "The Attic", "The Font")},
+    **{z: ("Ashenvale East", 62, 174) for z in ("Wendway", "The Eighty-Eighth", "The Whirl", "The Kitchen on the Pass")},
+    **{z: ("The Twin Colossals", 60, 70) for z in ("Madderfell", "The Vat House", "The Hare Warren", "The Ochre Pit")},
+    **{z: ("East Azshara", 150, 168) for z in ("Malachar", "Full Fathom Five", "The Air Pocket", "The Swim-Through")},
+    **{z: ("Eastern Hillsbrad", 26, 136) for z in ("Underbough", "The Crown", "The Larder", "Under the Pond")},
     "Eclipsed Taurajo": ("Camp Taurajo", 3, 25),
     "The Quillboar Ground": ("Camp Taurajo", 3, 25),
     "Narache": ("Camp Taurajo", 3, 25),

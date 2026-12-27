@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Petrified Sea's art (docs/petrified_sea_brief.md): what we already had of the sea, turned to stone. Every kind of thing's gone to its own kind of stone, so you can tell them apart from a long way off:
+"""Malachar's art (docs/petrified_sea_brief.md): what we already had of the sea, turned to stone. Every kind of thing's gone to its own kind of stone, so you can tell them apart from a long way off:
 the water's malachite and lapis, the foam's white quartz, the kelp's serpentine, the coral's rose quartz and carnelian and amber, and the ships and the whales are a warm grey.
 
     python3 tools/petrified_art.py

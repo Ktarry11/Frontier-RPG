@@ -1,5 +1,5 @@
 """
-Hand-built: the Upside-Down Forest (228x208), level 31-34, prestige 1 (docs/upside_down_brief.md, 26 Dec 2026).
+Hand-built: Underbough (228x208), level 31-34, prestige 1 (docs/upside_down_brief.md, 26 Dec 2026).
 
 THE PLACE. The trees go down. You're walking about among their roots, on bark and leaf mould, and there are four great round wells with treetops at the bottom of them. Big roots lie across the wells, and those are the bridges.
 
@@ -17,7 +17,7 @@ from tools.upside_kit import K
 from tools.zone_shapes import Shapes, ZoneSpec, dress_module
 
 BAKED_DIR = "assets/tiles/upside/baked"
-NAME, REGION = "The Upside-Down Forest", D.REGION
+NAME, REGION = "Underbough", D.REGION
 W, H = 228, 208
 CROWN, LARDER, POND = "The Crown", "The Larder", "Under the Pond"
 HOST = ("Eastern Hillsbrad", (0, 0))

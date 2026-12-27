@@ -1,9 +1,9 @@
-"""What the Drowned Cathedral's map is made of (docs/drowned_cathedral_brief.md): roofs, and the black water under them, and a city with its lights on."""
+"""What Vespermere's map is made of (docs/drowned_cathedral_brief.md): roofs, and the black water under them, and a city with its lights on."""
 from tools import caverns_kit as K
 
 SK = "sky/ground/sk_"
 DN, CL, DW, MG = "drowned/ground/dn_", "cold_lands/ground/cl_", "deadwind/ground/dw_", "moonglade/ground/mg_"
-REGION = "The Drowned Cathedral"
+REGION = "Vespermere"
 
 
 def r(name, bright=1.0, tint=(1.0, 1.0, 1.0)):

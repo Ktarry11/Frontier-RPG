@@ -1,8 +1,8 @@
-"""What the Bone Country's map is made of (docs/bone_country_brief.md): ivory for the bones, pale meal for the ground, and red leaves between the ribs."""
+"""What Ossara's map is made of (docs/bone_country_brief.md): ivory for the bones, pale meal for the ground, and red leaves between the ribs."""
 from tools import caverns_kit as K
 
 BN = "bone_country/ground/bn_"
-REGION = "The Bone Country"
+REGION = "Ossara"
 
 
 def g(name, bright=1.0, color=1.0, tint=(1.0, 1.0, 1.0)):

@@ -1,5 +1,5 @@
 """
-The World Below the World's fights (tools/under_data.py, docs/world_below_brief.md): the Well of Embers (39-40), the Deepest Well (37-38) and the Kodo Road (38-39).
+Nadir's fights (tools/under_data.py, docs/world_below_brief.md): the Well of Embers (39-40), the Deepest Well (37-38) and the Kodo Road (38-39).
 Several mechanics on normal; heroic keeps them, harder, and adds one.
 
   The Hand Over the Fire            Closes Over You, takes somebody out (break them free); Palm Down, everybody braces. Heroic: Cold Fingers, slows the healer

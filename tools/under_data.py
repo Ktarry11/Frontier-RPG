@@ -1,5 +1,5 @@
 """
-The World Below the World (37-40), with the town of the Other Crossroads, the Well of Embers and two caves. Only for somebody who's prestiged five times. Read by tools/levelling_zone.py; the maps are tools/handbuilt_home_under.py and
+Nadir (37-40), with the town of the Other Crossroads, the Well of Embers and two caves. Only for somebody who's prestiged five times. Read by tools/levelling_zone.py; the maps are tools/handbuilt_home_under.py and
 handbuilt_home_under_deeps.py, the fights are combat/encounters/world_below.py, the quests are tools/under_quests.py, and the plan is docs/world_below_brief.md.
 
 THE STORY. It's the Barrens from underneath, and the stars are the fires of the people overhead. There's one of everybody down here, sole to sole with them, and when somebody dies it's let go. There's been too much dying. A khan who was let go has found out
@@ -10,7 +10,7 @@ WHAT NOBODY KNOWS. What's further down.
 from tools import handbuilt_home_under as TW
 
 KEY, PREFIX = "under", "wbw"
-BELOW = "The World Below the World"
+BELOW = "Nadir"
 EMBERS, DEEP, HERD = "The Well of Embers", "The Deepest Well", "The Kodo Road"
 PARENT, DEEPS = BELOW, "handbuilt_home_under_deeps"
 OPEN = {BELOW: "handbuilt_home_under"}
@@ -66,7 +66,7 @@ TABLES = {
         "The Thornfall": {"Bristleback, Let Go": 5, "Thornweaver, Let Go": 4}, "Dreadmist, Hanging": {"One Who Puts Them Out": 3, "Vulture, Walking": 3, "The Roc That Flies Down": 0}, "The Long Gulf": {"Soldier, Let Go": 4, "One Who Puts Them Out": 2, "Second Shadow": 0}}},
 }
 _N = {"herb_khadgar": 3, "herb_fadeleaf": 2, "herb_goldthorn": 2, "ore_iron": 3, "ore_mithril": 2, "ore_gold": 1}
-NODES = {"world_below_the_world": {"slots": 24, "active_percent": 0.42, "table": _N}}
+NODES = {"nadir": {"slots": 24, "active_percent": 0.42, "table": _N}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 
 
@@ -128,11 +128,11 @@ TOWN = dict(
 COUNSEL = set(TOWN["vendors"]) | set(TOWN["people"])
 HUB_GIVERS = COUNSEL | {"wbw_windows", "wbw_herd", "wbw_broken", "wbw_thorn", "wbw_gulf"}
 ELSEWHERE = {
-    "wbw_windows": ("world_below_the_world", TW.NPCS["windows"], ("Rosalind Achebe, at the Windows", "human", "female", 29, "right", "It's noon, through there. It's always worth a look. You see the undersides of the ducks. There was a girl swimming last week, and she put her face in, with her eyes open, and she saw me. She didn't scream. She held up a fish.")),
-    "wbw_herd": ("world_below_the_world", TW.NPCS["herd"], ("Nokoma Slowstep", "tauren", "female", 13, "left", "I walk with them. I don't lead. You don't lead a thing like that. They come down here with their heads low, one behind another, and I walk along next to the last one until it's found its place in the line. There were four last month. There were thirty last night.")),
-    "wbw_broken": ("world_below_the_world", TW.NPCS["broken"], ("Corporal Wendell Pike", "human", "male", 38, "down", "There was a battle by that water. You'd never know it from the top, it's all grown over. But you look at the ground on this side. Every one of those marks is where somebody's stopped walking. They got up again, down here. They've been getting up for a year.")),
-    "wbw_thorn": ("world_below_the_world", TW.NPCS["thorn"], ("Bristle-Speaker Ughra", "orc", "male", 43, "right", "I speak their tongue. I was their prisoner for a winter. The boar-men think that this is where they come from, and that they were pushed up through the ground with the thorns. They've got it the wrong way about, but it's a good story, and I've stopped telling them so. Lately they can't hear me.")),
-    "wbw_gulf": ("world_below_the_world", TW.NPCS["gulf"], ("Pilot Annika Dahl", "human", "female", 27, "left", "That's the sea, there, or it's the bottom of it. You can see the ships' lamps going over, on a clear night, very small. I used to bring them in to Ratchet. I still stand here with a lantern. I know that they can't see it. I've never lost one while I was standing here.")),
+    "wbw_windows": ("nadir", TW.NPCS["windows"], ("Rosalind Achebe, at the Windows", "human", "female", 29, "right", "It's noon, through there. It's always worth a look. You see the undersides of the ducks. There was a girl swimming last week, and she put her face in, with her eyes open, and she saw me. She didn't scream. She held up a fish.")),
+    "wbw_herd": ("nadir", TW.NPCS["herd"], ("Nokoma Slowstep", "tauren", "female", 13, "left", "I walk with them. I don't lead. You don't lead a thing like that. They come down here with their heads low, one behind another, and I walk along next to the last one until it's found its place in the line. There were four last month. There were thirty last night.")),
+    "wbw_broken": ("nadir", TW.NPCS["broken"], ("Corporal Wendell Pike", "human", "male", 38, "down", "There was a battle by that water. You'd never know it from the top, it's all grown over. But you look at the ground on this side. Every one of those marks is where somebody's stopped walking. They got up again, down here. They've been getting up for a year.")),
+    "wbw_thorn": ("nadir", TW.NPCS["thorn"], ("Bristle-Speaker Ughra", "orc", "male", 43, "right", "I speak their tongue. I was their prisoner for a winter. The boar-men think that this is where they come from, and that they were pushed up through the ground with the thorns. They've got it the wrong way about, but it's a good story, and I've stopped telling them so. Lately they can't hear me.")),
+    "wbw_gulf": ("nadir", TW.NPCS["gulf"], ("Pilot Annika Dahl", "human", "female", 27, "left", "That's the sea, there, or it's the bottom of it. You can see the ships' lamps going over, on a clear night, very small. I used to bring them in to Ratchet. I still stand here with a lantern. I know that they can't see it. I've never lost one while I was standing here.")),
 }
 FACTIONS = {}
 DEFAULT_FACTION = "orgrimmar"

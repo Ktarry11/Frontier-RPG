@@ -1,5 +1,5 @@
 """
-Hand-built: the Round Road's dungeon and its two caves (docs/round_road_brief.md, 26 Dec 2026).
+Hand-built: Wendway's dungeon and its two caves (docs/round_road_brief.md, 26 Dec 2026).
 
 THE EIGHTY-EIGHTH (184x200), level 24-26 ... the last temple, up in the cloud. A gate with somebody on each side of it, a court with a bell, a long store where everybody put things down, and the hall where you leave your staff.
     The Gate  1 The One Who Says Ah  2 The One Who Says Um    The Bell Court  3 The Bell Nobody's Rung    The Store  4 Everything They Were Carrying    The Staff Hall  5 Everybody's Staff
@@ -15,7 +15,7 @@ from tools.handbuilt_mythic_wings import each
 
 LAST, WHIRL, KITCHEN = "The Eighty-Eighth", "The Whirl", "The Kitchen on the Pass"
 FLOORS = (LAST, WHIRL, KITCHEN)
-ROAD = "The Round Road"
+ROAD = "Wendway"
 REGION = {f: ROAD for f in FLOORS}
 SIZE = {LAST: (184, 200), WHIRL: (128, 120), KITCHEN: (112, 104)}
 DOOR = {LAST: (92, 199), WHIRL: (24, 119), KITCHEN: (56, 103)}

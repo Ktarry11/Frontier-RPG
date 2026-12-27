@@ -1,5 +1,5 @@
 """
-The Petrified Sea's fights (tools/petrified_data.py, docs/petrified_sea_brief.md): Full Fathom Five (53-54), the Air Pocket (53) and the Swim-Through (53).
+Malachar's fights (tools/petrified_data.py, docs/petrified_sea_brief.md): Full Fathom Five (53-54), the Air Pocket (53) and the Swim-Through (53).
 Several mechanics on normal; heroic keeps them, harder, and adds one.
 
   The Grouper in the Shaft       Opens Its Mouth, takes somebody out (break them free); Turns Round, a row. Heroic: Swallows the Lamp, slows the healer

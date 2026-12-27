@@ -134,40 +134,40 @@ ZONES = {
                ("The White Fold", (8, 152), (16, 152), "", (1, 1), "The Far Bells", (208, 96))],
         biome="crystal", backgrounds={"The White Fold": "hb_hush", "The Far Bells": "hb_hush", "The Last Lamp": "dw_depths", "The Last Lamp: Under the Oil": "dw_depths", "The Moonmilk": "glittervein"}, effects="HUSH"),
     # a pilgrim road that goes in a circle, and you've to have been round once (docs/round_road_brief.md; prestige 1, world/zone_gates.py)
-    "The Round Road": dict(
-        open={"The Round Road": "handbuilt_home_round_road"}, deeps="handbuilt_home_round_road_deeps", dungeon=("The Eighty-Eighth",),
-        doors=[("Ashenvale East", (62, 170), (62, 174), "cave_entrances/ent_rr_red_gate", (8, 8), "The Round Road", (116, 198))],
-        biome="mythical_forest", backgrounds={"The Round Road": "rr_cedar_road", "The Red Valley": "rr_red_gorge", "The Vine Bridge": "rr_red_gorge", "The Cape": "coast", "The Eighty-Eighth": "rr_staff_hall", "The Whirl": "coast", "The Kitchen on the Pass": "rr_staff_hall"}, effects="ROUND_ROAD"),
+    "Wendway": dict(
+        open={"Wendway": "handbuilt_home_round_road"}, deeps="handbuilt_home_round_road_deeps", dungeon=("The Eighty-Eighth",),
+        doors=[("Ashenvale East", (62, 170), (62, 174), "cave_entrances/ent_rr_red_gate", (8, 8), "Wendway", (116, 198))],
+        biome="mythical_forest", backgrounds={"Wendway": "rr_cedar_road", "The Red Valley": "rr_red_gorge", "The Vine Bridge": "rr_red_gorge", "The Cape": "coast", "The Eighty-Eighth": "rr_staff_hall", "The Whirl": "coast", "The Kitchen on the Pass": "rr_staff_hall"}, effects="ROUND_ROAD"),
     # dyers' country, and the color's been running out of it (docs/colorless_country_brief.md; prestige 1, world/zone_gates.py)
-    "The Colorless Country": dict(
-        open={"The Colorless Country": "handbuilt_home_colorless"}, deeps="handbuilt_home_colorless_deeps", dungeon=("The Vat House",),
-        doors=[("The Twin Colossals", (60, 66), (60, 70), "cave_entrances/ent_cc_arch", (8, 8), "The Colorless Country", (112, 196))],
-        biome="mythical_forest", backgrounds={"The Colorless Country": "cc_country", "The Madder Ring": "cc_madder", "The Weld Ring": "cc_weld", "The Woad Ring": "cc_woad", "The Vat House": "cc_vats", "The Hare Warren": "cc_warren", "The Ochre Pit": "cc_ochre"}, effects="COLORLESS"),
+    "Madderfell": dict(
+        open={"Madderfell": "handbuilt_home_colorless"}, deeps="handbuilt_home_colorless_deeps", dungeon=("The Vat House",),
+        doors=[("The Twin Colossals", (60, 66), (60, 70), "cave_entrances/ent_cc_arch", (8, 8), "Madderfell", (112, 196))],
+        biome="mythical_forest", backgrounds={"Madderfell": "cc_country", "The Madder Ring": "cc_madder", "The Weld Ring": "cc_weld", "The Woad Ring": "cc_woad", "The Vat House": "cc_vats", "The Hare Warren": "cc_warren", "The Ochre Pit": "cc_ochre"}, effects="COLORLESS"),
     # a wood that's the wrong way up, and the old lady who planted it (docs/upside_down_brief.md; prestige 1, world/zone_gates.py)
-    "The Upside-Down Forest": dict(
-        open={"The Upside-Down Forest": "handbuilt_home_upside"}, deeps="handbuilt_home_upside_deeps", dungeon=("The Crown",),
-        doors=[("Eastern Hillsbrad", (26, 132), (26, 136), "cave_entrances/ent_ud_arch", (8, 7), "The Upside-Down Forest", (112, 195))],
-        biome="mythical_forest", backgrounds={"The Upside-Down Forest": "cb_rootward", "The Hanging Water": "cb_glimmerpools", "The Low Wood": "fe_giant_forest", "The Crown": "ud_crown", "The Larder": "cb_rootmothers_hollow", "Under the Pond": "cb_glimmerpools"}, effects="UPSIDE"),
+    "Underbough": dict(
+        open={"Underbough": "handbuilt_home_upside"}, deeps="handbuilt_home_upside_deeps", dungeon=("The Crown",),
+        doors=[("Eastern Hillsbrad", (26, 132), (26, 136), "cave_entrances/ent_ud_arch", (8, 7), "Underbough", (112, 195))],
+        biome="mythical_forest", backgrounds={"Underbough": "cb_rootward", "The Hanging Water": "cb_glimmerpools", "The Low Wood": "fe_giant_forest", "The Crown": "ud_crown", "The Larder": "cb_rootmothers_hollow", "Under the Pond": "cb_glimmerpools"}, effects="UPSIDE"),
     # a city under sixty feet of water, with the lamps still lit, and the people who live on its roofs (docs/drowned_cathedral_brief.md; prestige 5, world/zone_gates.py)
-    "The Drowned Cathedral": dict(
-        open={"The Drowned Cathedral": "handbuilt_home_drowned"}, deeps="handbuilt_home_drowned_deeps", dungeon=("Evensong",),
-        doors=[("Eastern Plaguelands East", (80, 55), (80, 59), "cave_entrances/ent_dn_boat", (8, 7), "The Drowned Cathedral", (116, 212))],
-        biome="gothic", backgrounds={"The Drowned Cathedral": "dn_roofs", "The Copper Quarter": "dn_copper", "The Steeples": "dn_water", "Evensong": "dn_nave", "The Attic": "dn_attic", "The Font": "dn_font"}, effects="DROWNED"),
+    "Vespermere": dict(
+        open={"Vespermere": "handbuilt_home_drowned"}, deeps="handbuilt_home_drowned_deeps", dungeon=("Evensong",),
+        doors=[("Eastern Plaguelands East", (80, 55), (80, 59), "cave_entrances/ent_dn_boat", (8, 7), "Vespermere", (116, 212))],
+        biome="gothic", backgrounds={"Vespermere": "dn_roofs", "The Copper Quarter": "dn_copper", "The Steeples": "dn_water", "Evensong": "dn_nave", "The Attic": "dn_attic", "The Font": "dn_font"}, effects="DROWNED"),
     # one skeleton, and a town in the skull of it, and his hand's closing (docs/bone_country_brief.md; prestige 5, world/zone_gates.py)
-    "The Bone Country": dict(
-        open={"The Bone Country": "handbuilt_home_bone"}, deeps="handbuilt_home_bone_deeps", dungeon=("The Long Bone",),
-        doors=[("The Abyssal Sands", (156, 136), (156, 140), "cave_entrances/ent_bn_tusks", (9, 8), "The Bone Country", (13, 90))],
-        biome="savanna", backgrounds={"The Bone Country": "bn_flats", "The Ribwoods": "bn_ribwood", "The Canal": "bn_canal", "The Basin": "bn_canal", "The Long Bone": "bn_marrow", "The Ear": "bn_hollow", "The Knuckle": "bn_hollow"}, effects="BONE"),
+    "Ossara": dict(
+        open={"Ossara": "handbuilt_home_bone"}, deeps="handbuilt_home_bone_deeps", dungeon=("The Long Bone",),
+        doors=[("The Abyssal Sands", (156, 136), (156, 140), "cave_entrances/ent_bn_tusks", (9, 8), "Ossara", (13, 90))],
+        biome="savanna", backgrounds={"Ossara": "bn_flats", "The Ribwoods": "bn_ribwood", "The Canal": "bn_canal", "The Basin": "bn_canal", "The Long Bone": "bn_marrow", "The Ear": "bn_hollow", "The Knuckle": "bn_hollow"}, effects="BONE"),
     # the Barrens, from underneath, at night, and the stars are our campfires (docs/world_below_brief.md; prestige 5, world/zone_gates.py)
-    "The World Below the World": dict(
-        open={"The World Below the World": "handbuilt_home_under"}, deeps="handbuilt_home_under_deeps", dungeon=("The Well of Embers",),
-        doors=[("Central Barrens", (176, 132), (176, 136), "cave_entrances/ent_un_well", (6, 6), "The World Below the World", (120, 17))],
-        biome="crystal", backgrounds={"The World Below the World": "un_plain", "The Khan's Dark": "un_dark", "The Five Windows": "un_window", "The Great Window": "un_window", "The Broken Window": "un_window", "The Well of Embers": "un_embers", "The Deepest Well": "un_well", "The Kodo Road": "un_well"}, effects="UNDER"),
+    "Nadir": dict(
+        open={"Nadir": "handbuilt_home_under"}, deeps="handbuilt_home_under_deeps", dungeon=("The Well of Embers",),
+        doors=[("Central Barrens", (176, 132), (176, 136), "cave_entrances/ent_un_well", (6, 6), "Nadir", (120, 17))],
+        biome="crystal", backgrounds={"Nadir": "un_plain", "The Khan's Dark": "un_dark", "The Five Windows": "un_window", "The Great Window": "un_window", "The Broken Window": "un_window", "The Well of Embers": "un_embers", "The Deepest Well": "un_well", "The Kodo Road": "un_well"}, effects="UNDER"),
     # a sea that's turned to stone, and the fish still swim in it (docs/petrified_sea_brief.md; prestige 1, world/zone_gates.py)
-    "The Petrified Sea": dict(
-        open={"The Petrified Sea": "handbuilt_home_petrified"}, deeps="handbuilt_home_petrified_deeps", dungeon=("Full Fathom Five",),
-        doors=[("East Azshara", (150, 172), (150, 168), "cave_entrances/ent_pt_hull", (8, 7), "The Petrified Sea", (118, 199))],
-        biome="coast", backgrounds={"The Petrified Sea": "pt_swell", "The High Reef": "pt_reef", "Full Fathom Five": "pt_deep", "The Air Pocket": "pt_deep", "The Swim-Through": "pt_reef"}, effects="PETRIFIED"),
+    "Malachar": dict(
+        open={"Malachar": "handbuilt_home_petrified"}, deeps="handbuilt_home_petrified_deeps", dungeon=("Full Fathom Five",),
+        doors=[("East Azshara", (150, 172), (150, 168), "cave_entrances/ent_pt_hull", (8, 7), "Malachar", (118, 199))],
+        biome="coast", backgrounds={"Malachar": "pt_swell", "The High Reef": "pt_reef", "Full Fathom Five": "pt_deep", "The Air Pocket": "pt_deep", "The Swim-Through": "pt_reef"}, effects="PETRIFIED"),
 }
 
 

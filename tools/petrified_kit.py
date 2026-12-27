@@ -1,8 +1,8 @@
-"""What the Petrified Sea's map is made of (docs/petrified_sea_brief.md). The stones are tools/petrified_art.py's: malachite and lapis for the water, white quartz for the foam, and the reef's three colors."""
+"""What Malachar's map is made of (docs/petrified_sea_brief.md). The stones are tools/petrified_art.py's: malachite and lapis for the water, white quartz for the foam, and the reef's three colors."""
 from tools import caverns_kit as K
 
 PT = "petrified/ground/pt_"
-REGION = "The Petrified Sea"
+REGION = "Malachar"
 
 
 def g(name, bright=1.0, color=1.0, tint=(1.0, 1.0, 1.0)):

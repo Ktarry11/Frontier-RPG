@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Cut the four sheets for the Round Road (docs/round_road_brief.md, Kyle's art 26 Dec 2026).
+"""Cut the four sheets for Wendway (docs/round_road_brief.md, Kyle's art 26 Dec 2026).
 
     python3 tools/slice_round_road.py RR1.png RR2.png RR3.png RR4.png
 

@@ -116,7 +116,7 @@ def _load():
     from combat.encounters import mythic_wings_12  # noqa: F401  (and the twelfth)
     from combat.encounters import mythic_wings_13  # noqa: F401  (and the thirteenth)
     from combat.encounters import mythic_wings_14  # noqa: F401  (and the Old Light's)
-    from combat.encounters import mythic_wings_15  # noqa: F401  (and the Round Road's)
+    from combat.encounters import mythic_wings_15  # noqa: F401  (and Wendway's)
     from combat.encounters import mythic_wings_16  # noqa: F401  (and the Vat House's)
     from combat.encounters import mythic_wings_17  # noqa: F401  (and Full Fathom Five's)
     from combat.encounters import mythic_wings_18  # noqa: F401  (and the Crown's)

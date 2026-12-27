@@ -1,4 +1,4 @@
-"""The Round Road's mythic wing: who's in it, what they do, what they drop and what the Atlas says (docs/mythic_design.md). Read by tools/mythic_wings_data.py, which says how the rows read. The
+"""Wendway's mythic wing: who's in it, what they do, what they drop and what the Atlas says (docs/mythic_design.md). Read by tools/mythic_wings_data.py, which says how the rows read. The
 map's tools/handbuilt_mythic_wings_15.py and the bosses' scripts are combat/encounters/mythic_wings_15.py."""
 from tools import handbuilt_mythic_wings_15 as W
 from tools.build_underforge_loot import pct

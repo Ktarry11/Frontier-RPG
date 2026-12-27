@@ -1,4 +1,4 @@
-"""The Round Road's quests, talks and scripted fights (docs/round_road_brief.md). Read by tools/round_road_data.py. More than half of them have something to kill or gather in them.
+"""Wendway's quests, talks and scripted fights (docs/round_road_brief.md). Read by tools/round_road_data.py. More than half of them have something to kill or gather in them.
 
 HOW IT GOES. The road's a circle, and the last temple's missing, and nobody can finish. The steps up to it are there for anybody who's already been round once, and so far that's only you. Inside it, four thousand staffs have been waiting to see if anybody'd come back.
 Once it's open people can get to the end. The last thing that you do on a round road is go back to the first temple and say thank you, and that's when most of them ask what the weather's doing tomorrow.
@@ -9,7 +9,7 @@ from tools.dustwallow_quests import ask, stand, steps
 from tools.levelling_zone import Q
 from tools.shattered_reaches_quests import boss
 
-R, E88, W, P = "round_road", "eighty-eighth", "whirl", "kitchen_on_the_pass"
+R, E88, W, P = "wendway", "eighty-eighth", "whirl", "kitchen_on_the_pass"
 (HARUKO, KANAE, SHIGERU, MORI, URZOK, EDMUND, LINNEA, ITO, AKECHETA, AMA) = ("rnd_innkeeper", "rnd_smith", "rnd_stamps", "rnd_bus", "rnd_orc", "rnd_edmund", "rnd_linnea", "rnd_cook", "rnd_herd", "rnd_weaver")
 KONDO = "rnd_kondo"
 NOZOMI, YOSHIO, RYOSEN, FUMIKO = "rnd_tea", "rnd_bridge", "rnd_gate", "rnd_lamp"
@@ -28,11 +28,11 @@ CALLED = {"Cedar Stump, Out for a Walk": "stumps", "White Fox on the Wall": "fox
           "The One Who Says Ah": "gate", "The One Who Says Um": "gate", "Everything They Were Carrying": "bundles", "The Bell Nobody's Rung": "bell", "Everybody's Staff": "staff", "The Carp That Got Up the Falls": "carp", "The Old Woman With the Good Knife": "old woman", "Whirlpool Imp": "imps"}
 
 FIGHTS = {
-    "rnd_other_half": dict(zone="The Round Road", at=AT["bridge_end"], radius=5, level=24, waves=[["River Child", "River Child"], ["Gorge Salamander", "River Child", "River Child"], ["River Child", "River Child", "Gorge Salamander", "River Child"]], where="the near end of the vine bridge",
+    "rnd_other_half": dict(zone="Wendway", at=AT["bridge_end"], radius=5, level=24, waves=[["River Child", "River Child"], ["Gorge Salamander", "River Child", "River Child"], ["River Child", "River Child", "Gorge Salamander", "River Child"]], where="the near end of the vine bridge",
                            intro="The old bridge is down. It's lying in the river like a dropped ribbon, and there's one new vine across, and there are nineteen people on it, tying knots with their feet over nothing. \"Don't let anything pull it,\" says Yoshio. Down in the green water a lot of small round heads have come up to look.",
                            between=["\"That's the second line!\" They're singing, out there. It's how they keep the knots in time, and there's a troll's voice in it, a bit behind, getting the words wrong.", "One of the river children has stopped at the edge of the bank. He's holding on to a loose end. He looks at it, and he looks at you, and he hands it up to somebody, very carefully, so as not to spill. The others haven't noticed."],
                            won="Yoshio walks out to the middle. He jumps, once, with both feet. The whole thing swings out over the gorge and comes back, and nineteen people breathe out.\n\n\"There,\" he says. \"It's twelve hundred years old.\""),
-    "rnd_all_of_them": dict(zone="The Round Road", at=AT["steps_foot"], radius=6, level=25, waves=[["Walker With No Face", "Walker With No Face"], ["Lantern That Got Up", "Walker With No Face", "Lantern That Got Up"], ["Walker With No Face", "Lantern That Got Up", "Walker With No Face", "Walker With No Face"]], where="the bottom of the Steps",
+    "rnd_all_of_them": dict(zone="Wendway", at=AT["steps_foot"], radius=6, level=25, waves=[["Walker With No Face", "Walker With No Face"], ["Lantern That Got Up", "Walker With No Face", "Lantern That Got Up"], ["Walker With No Face", "Lantern That Got Up", "Walker With No Face", "Walker With No Face"]], where="the bottom of the Steps",
                             intro="They've all come up from the garden. There are eleven hundred of them, in white, and you can hear the little bells. The Abbot's at the front in his good sandals. He's looking at the place where you said that the steps were, and he can't see a thing, and he's lifted his foot up anyway.",
                             between=["\"I'm standing on something,\" says the Abbot. He sounds about six years old. \"I'm standing on something, and it isn't there.\" Behind him somebody's started to cry, and they've started to push.", "Mori's got the flag up. \"Two at a time, please, ladies and gentlemen! Mind the gentleman's staff!\" Not one of them can see it, and they're all going up."],
                             won="It takes the whole of the afternoon. They go past you in twos, up into the cloud, and every one of them bobs their head to you as they go by. You can hear the bells for a long time after you can't see them.\n\nLinnea's the last one. She stops with one foot on the bottom step. \"I haven't decided yet,\" she says, and she goes up."),

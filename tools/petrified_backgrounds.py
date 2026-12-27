@@ -1,4 +1,4 @@
-"""The Petrified Sea's battle backgrounds, made out of ones we've already got (26 Dec 2026). Run once: PYTHONPATH=. python3 tools/petrified_backgrounds.py"""
+"""Malachar's battle backgrounds, made out of ones we've already got (26 Dec 2026). Run once: PYTHONPATH=. python3 tools/petrified_backgrounds.py"""
 import numpy as np
 from PIL import Image
 

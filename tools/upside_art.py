@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Upside-Down Forest's art (docs/upside_down_brief.md): trees that we already had, put together the other way up. The roots are at the top, and what's coming out of the ground at the bottom is the leaves.
+"""Underbough's art (docs/upside_down_brief.md): trees that we already had, put together the other way up. The roots are at the top, and what's coming out of the ground at the bottom is the leaves.
 
     python3 tools/upside_art.py
 """

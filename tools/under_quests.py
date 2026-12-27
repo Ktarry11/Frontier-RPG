@@ -1,4 +1,4 @@
-"""The World Below the World's quests, talks and scripted fights (docs/world_below_brief.md). Read by tools/under_data.py. About half of them have something to kill or gather in them.
+"""Nadir's quests, talks and scripted fights (docs/world_below_brief.md). Read by tools/under_data.py. About half of them have something to kill or gather in them.
 
 HOW IT GOES. You learn to look down. The lights are people, and they're going out along the gold road, one after another. You find out what's doing it, and what it was, and that it's cold. You follow the stolen fires to the well where they're kept. Then
 there's everybody else who was let go, and they never did anybody any harm, and they've got nowhere to sit.
@@ -9,7 +9,7 @@ from tools.dustwallow_quests import ask, stand, steps
 from tools.levelling_zone import Q
 from tools.shattered_reaches_quests import boss
 
-R, M, D, H = "world_below_the_world", "well_of_embers", "deepest_well", "kodo_road"
+R, M, D, H = "nadir", "well_of_embers", "deepest_well", "kodo_road"
 (ZAINAB, GIDEON, HURGAN, ISHAAN, IMOGEN, KESJIN, DROGA, CORNELIUS, SAHKODA, TAMSIN, OYELARAN) = ("wbw_innkeeper", "wbw_shop", "wbw_smith", "wbw_mayor", "wbw_stars", "wbw_troll", "wbw_orc", "wbw_undead", "wbw_tauren", "wbw_runner", "wbw_widow")
 ROSALIND, NOKOMA, WENDELL, UGHRA, ANNIKA = "wbw_windows", "wbw_herd", "wbw_broken", "wbw_thorn", "wbw_gulf"
 AT = TW.SPOTS

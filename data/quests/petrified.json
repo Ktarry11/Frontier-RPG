@@ -4,7 +4,7 @@
       "quest_id": "pts_sea_rough",
       "title": "Sea, Rough",
       "giver_npc_id": "pts_mayor",
-      "zone": "petrified_sea",
+      "zone": "malachar",
       "level_min": 51,
       "level_max": 53,
       "description": "Welcome to Dead Reckoning. You're the thirty-second, and you're the first who's ever walked in on purpose. I'll put you in the log, like this. 'One arrival, on foot, dry.' Now I'll have to give you the talk. You can walk on it. It'll hold up a cathedral. What you can't do is to stop looking at it. They go through it the way that they'd go through water, and you'll see the fins come along the road with the gravel shutting up behind them. They've got bold this year. They come right up under the decks. We've always had an understanding with them, we take one in twenty and we leave the road alone, but they're hungry, and I've had two people bitten. The gulls are after the same dinner, and a gull here weighs what I do. I'd like it to be safe to get to the pump.",
@@ -13,13 +13,13 @@
           "type": "kill",
           "target": "Fin in the Road",
           "count": 8,
-          "zone": "petrified_sea"
+          "zone": "malachar"
         },
         {
           "type": "kill",
           "target": "White Gull, Very Heavy",
           "count": 3,
-          "zone": "petrified_sea"
+          "zone": "malachar"
         }
       ],
       "accept_text": "If the gravel stops moving, then you'd better stop too.",
@@ -99,14 +99,14 @@
       "quest_id": "pts_one_in_twenty",
       "title": "One in Twenty",
       "giver_npc_id": "pts_fisher",
-      "zone": "petrified_sea",
+      "zone": "malachar",
       "level_min": 51,
       "level_max": 53,
       "description": "She's right, there's no small ones. I've cut nine holes since the winter, and I've sat a week by each of them. I've had old fish. They come up slow, and they look at the hook, and they look at me. You start to think about what you're doing. My father showed me how to tell. You go to where the line's been, and you put your hand in as far as it'll go, and you feel for the wake. A big fish leaves a big one. A little fish, it's like a thread. I've got three holes out there, and I've lost my nerve for it. You've got younger hands. Would you put them in, and tell me if there's a thread?",
       "objectives": [
         {
           "type": "steps",
-          "zone": "petrified_sea",
+          "zone": "malachar",
           "label": "Put your hand down Tomasz's three fishing holes",
           "spots": [
             {
@@ -209,7 +209,7 @@
       "quest_id": "pts_nineteen",
       "title": "It Does That",
       "giver_npc_id": "pts_shop",
-      "zone": "petrified_sea",
+      "zone": "malachar",
       "level_min": 52,
       "level_max": 53,
       "description": "There's one due. I can feel it in my teeth. There's a wind out of Azshara and there isn't any moon, and somebody over there's saying, 'We'll make good time tonight.' We've got it down to an art. Perpetua does the shouting, and Fergal does soup, and I do the blankets. What I've never had is somebody to stand at the edge. They come off the front of the ship like peas, and they lie there, and it's the noise that does it, everything with teeth comes up to see. I lost one last time. He was a purser, and he was nearly at the steps. Will you stand there for me? You don't have to be nice to them. I'll be nice to them.",
@@ -302,7 +302,7 @@
       "quest_id": "pts_soft_knees",
       "title": "With Your Knees Soft",
       "giver_npc_id": "pts_troll",
-      "zone": "petrified_sea",
+      "zone": "malachar",
       "level_min": 51,
       "level_max": 53,
       "description": "De rays used to come up when I whistle. I had one, she was called Auntie. She had a big nick in her wing. I get on, an' I say, 'Take me round de reef, Auntie,' an' she take me round de reef. Now dey come up angry. Dey slap de ground. It ain't dem, mon, it's dat t'ing in de Eye, bangin' away all night long, it get in dey heads. I went by yesterday, an' dere was a whole flock of dem goin' round an' round, slappin' at not'in', an' dey near took a man's leg off. You can't talk to a ray when it's like dat. You got to put it down, quick, before it hurt somebody. I'd do it, but one of dem might be Auntie.",
@@ -311,7 +311,7 @@
           "type": "kill",
           "target": "Malachite Ray",
           "count": 8,
-          "zone": "petrified_sea"
+          "zone": "malachar"
         }
       ],
       "accept_text": "If you see one wit' a nick, you whistle. Two notes, up an' den down.",
@@ -391,7 +391,7 @@
       "quest_id": "pts_property_of",
       "title": "Property Of",
       "giver_npc_id": "pts_smith",
-      "zone": "petrified_sea",
+      "zone": "malachar",
       "level_min": 52,
       "level_max": 54,
       "description": "It thumps, does it? Then I'll tell you what it is, because I've been lying awake listening to it. It's a pump. There's a company set up in the Eye, the Grand Counter and Slab. They cut it up in sheets and they ship it off for kitchens. I didn't mind, there's plenty of sea. But I sold them their first wedges, and they're number sixes, and last week a lad came in and he asked me for a *nine*. Nobody wants a nine. You'd only want a nine for the black. They're cutting the black, they've gone right through all of it, and you don't put a pump in a hole unless it's wet. There's nowhere wet. There hasn't been for a thousand years. Get me some of the wedges off those cutters. I'd like to see how far down they've worn.",
@@ -405,7 +405,7 @@
           "type": "kill",
           "target": "Company Ganger",
           "count": 3,
-          "zone": "petrified_sea"
+          "zone": "malachar"
         }
       ],
       "accept_text": "Mind the gangers. They've got blasting powder, and they aren't careful with it.",
@@ -487,14 +487,14 @@
       "quest_id": "pts_where_they_come_from",
       "title": "Where They Come From",
       "giver_npc_id": "pts_calm",
-      "zone": "petrified_sea",
+      "zone": "malachar",
       "level_min": 52,
       "level_max": 54,
       "description": "I've got something to show you, and I've not told anybody. I thought that they'd say I'd been on my own too long. You'll have to lie down on your front, and put your hands round your eyes, like that. They go down. I've been here for four years, and that's what I've seen. When they're old, when they're so old that they've gone nearly white, they turn over, and they go straight down. They don't come up. And in the spring, a long way under, there'd be a light. It was a sort of a sparkle, like breath on a cold day, and it'd come *up*. I used to stay awake for it. I thought that it was the most wonderful thing I'd ever been shown. There hasn't been one since the thumping started. Go to the edge of the Eye, and look down past the works, and tell me if you can see it.",
       "objectives": [
         {
           "type": "steps",
-          "zone": "petrified_sea",
+          "zone": "malachar",
           "label": "Look down into the sea at the Flat Calm, and at the edge of the Eye",
           "spots": [
             {
@@ -595,7 +595,7 @@
       "quest_id": "pts_free_fish",
       "title": "No Extra Charge for the Fish",
       "giver_npc_id": "pts_goblin",
-      "zone": "petrified_sea",
+      "zone": "malachar",
       "level_min": 53,
       "level_max": 54,
       "description": "Okay, so, hi. I'm off the clock. Can I ask you a thing? You know how there's sometimes a fish in the slab? We don't charge for it. It's a feature. I had a customer send one back. She said that it'd *moved*. I laughed at her. I put it out by the back stairs. I went out for a sandwich, and I had a look at it, and its eye was over here. And when I'd finished my sandwich its eye was over *here*. I've sold four hundred of those. They're in *kitchens*. I went and told Slade, and he said, 'Then it's fresh, charge extra.' I've got a quota, I've got a mother, I can't be seen doing anything. But the breakers in the Eye come down on the works every time the powder goes off, and if a few cutters were to stop turning up as well, then nobody'd be cutting any slabs for a while. That'd just be weather.",
@@ -604,13 +604,13 @@
           "type": "kill",
           "target": "Slab-Cutter",
           "count": 7,
-          "zone": "petrified_sea"
+          "zone": "malachar"
         },
         {
           "type": "kill",
           "target": "Breaker, Mid-Fall",
           "count": 4,
-          "zone": "petrified_sea"
+          "zone": "malachar"
         }
       ],
       "accept_text": "I never said anything. I said, 'It wipes clean.'",
@@ -893,7 +893,7 @@
       "quest_id": "pts_little_ones",
       "title": "Little Ones Came Through",
       "giver_npc_id": "pts_mayor",
-      "zone": "petrified_sea",
+      "zone": "malachar",
       "level_min": 54,
       "level_max": 54,
       "description": "The Brother came running. He'd come the whole way across from the Calm, in his bare feet, and he couldn't get a word out. He just pointed down. It's coming up, and it's tonight. My grandmother says in the log that they always came through the town, right through the middle, it's the quickest way to the reef. She'd have everybody put their lamps out, and stand still. I've told them all. But some of Slade's men haven't been paid, and there's a fellow in Azshara who'll give you a gold piece for a live one in a jar. They'll be coming with sacks. I want one spring, just the one, where I can write it down. Will you stand in the square?",
@@ -989,7 +989,7 @@
       "quest_id": "pts_said_something_else",
       "title": "Breakers Ahead",
       "giver_npc_id": "pts_wrecks",
-      "zone": "petrified_sea",
+      "zone": "malachar",
       "level_min": 51,
       "level_max": 53,
       "description": "They're still at their posts, that's what gets me. That's my ship, the red one. She went in up to the gunwales, and there were some of the crew down in the bilge, and it came in and it set round them. It didn't kill them. I don't know what you'd call it. It's got into them. They've come up out of there with a stone leg, or they're stone up to here, and they don't know what year it is. They grab hold of your coat, and they say, 'Is it land?' I tell them that it is. They've started going for people who don't answer. I sang out, you know. I did sing out. It'd be a kindness if somebody could tell them that they're relieved.",
@@ -998,7 +998,7 @@
           "type": "kill",
           "target": "Crewman, Set to the Waist",
           "count": 8,
-          "zone": "petrified_sea"
+          "zone": "malachar"
         }
       ],
       "accept_text": "You say, 'You are relieved.' They'll say, 'I stand relieved.' They've got to be let say it.",
@@ -1078,7 +1078,7 @@
       "quest_id": "pts_whoever_has_the_watch",
       "title": "Whoever Has the Watch",
       "giver_npc_id": "pts_wrecks",
-      "zone": "petrified_sea",
+      "zone": "malachar",
       "level_min": 52,
       "level_max": 53,
       "description": "Where'd you get this? It's the captain's hand. It says, 'Whoever Has the Watch.' That was me. 'If you are reading this, then we have struck, and I expect that you think it's your doing. I set the course. I was told at Azshara that there was something wrong with the water, by a fisherman, and I didn't write it down, because I didn't want to look foolish. You've got the best eyes that I ever sailed with. Look after the brass.' He's gone and left me the *brass*. The hermits have got it, they've got a whole ship's worth, they've moved into the cannons and they won't come out. I'd like to get it back. I'm going to polish it. I'm going to do the whole lot.",
@@ -1092,7 +1092,7 @@
           "type": "kill",
           "target": "Hermit in a Cannon",
           "count": 3,
-          "zone": "petrified_sea"
+          "zone": "malachar"
         }
       ],
       "accept_text": "Stand to the side. One of them's still got a ball in.",
@@ -1171,7 +1171,7 @@
       "quest_id": "pts_three_hairs",
       "title": "Three Hairs",
       "giver_npc_id": "pts_reef",
-      "zone": "petrified_sea",
+      "zone": "malachar",
       "level_min": 52,
       "level_max": 53,
       "description": "There, do you see it? No, you won't see it, it takes a year. Put your cheek on it, it's *warm*. I've been on this reef since the spring that I got here, and I'm telling you that it's alive, and it's stone, and it's both. I can prove it. I need seven slivers off the growing edge, fresh, and I can't cut them, because if I put a chisel to it I'd be as bad as that Company. But the gurnards scrape it. They back up against it, and it comes off on their spines. Of course, they won't hold still. And the polyps have all come out, they think it's spring, they've been fooled by the noise. Be careful of those. It feels like being slapped by a chandelier.",
@@ -1185,7 +1185,7 @@
           "type": "kill",
           "target": "Rose-Quartz Polyp",
           "count": 4,
-          "zone": "petrified_sea"
+          "zone": "malachar"
         }
       ],
       "accept_text": "Don't put them in the same pocket. They'll join up.",
@@ -1269,7 +1269,7 @@
       "quest_id": "pts_the_widow",
       "title": "She Won't Be Set in a Ring",
       "giver_npc_id": "pts_reef",
-      "zone": "petrified_sea",
+      "zone": "malachar",
       "level_min": 53,
       "level_max": 53,
       "description": "I've had a jeweler here. He was a very charming man. He wanted to know if there was any amethyst. I said that there was one, and she's about nine feet across, and she's got claws. I did tell him. They call her the Widow. It's because of the husband. Somebody cut him up in the first year, he's in a crown somewhere, and she's been looking for him ever since, and she takes it out on anything that glitters. She had the jeweler's case, and she had his watch. She'd have had his buttons if he hadn't been quick. I wouldn't ask, but she's started to crush the reef to see if he's under it. She's had a whole year of my hairs in one night. There's an octopus or two gone the same way, they pick up on it.",
@@ -1278,13 +1278,13 @@
           "type": "kill_boss",
           "target": "The Amethyst Widow",
           "count": 1,
-          "zone": "petrified_sea"
+          "zone": "malachar"
         },
         {
           "type": "kill",
           "target": "Carnelian Octopus",
           "count": 4,
-          "zone": "petrified_sea"
+          "zone": "malachar"
         }
       ],
       "accept_text": "Take your rings off. I'd take everything off that you wouldn't want to lose.",
@@ -1368,7 +1368,7 @@
       "quest_id": "pts_it_rings",
       "title": "Roof Beams",
       "giver_npc_id": "pts_kelp",
-      "zone": "petrified_sea",
+      "zone": "malachar",
       "level_min": 52,
       "level_max": 53,
       "description": "Can you hear that? That's a B flat. The big ones go lower. When I first came I couldn't sleep for it, and now I can't sleep without. I've had to stop cutting. It's the eels. They used to stay down in the roots, but they've come up into the stems, and they lie along them, and they're the same green. You put your hand round what you think's a bit of kelp. I've got nine fingers, look. I had ten in the spring. And the snappers have sat down on all my stacks. I want some of their shell while you're at it. Fergal's asked me for bowls, deep ones, with a lip on the one side.",
@@ -1377,7 +1377,7 @@
           "type": "kill",
           "target": "Serpentine Eel",
           "count": 7,
-          "zone": "petrified_sea"
+          "zone": "malachar"
         },
         {
           "type": "fetch",
@@ -1461,7 +1461,7 @@
       "quest_id": "pts_facing_in",
       "title": "They All Turned Round",
       "giver_npc_id": "pts_pod",
-      "zone": "petrified_sea",
+      "zone": "malachar",
       "level_min": 53,
       "level_max": 54,
       "description": "I'll show you how they are. That's the old bull, he's on the outside. That's his sister. Those two are hers, and there's one that I think's only a friend. They could've run. A whale can outrun a storm. They made a ring, and they put their backs to it, and they put her in the middle. I come every day and I brush the grit off her. She's twelve feet long. I know it's silly. There's hammerheads that've been butting at the ring. It's that pump, it's got into their skulls, and they go for the nearest thing. They'd never have dared before. There's a bit out of the bull's side. He's stood there for a thousand years, and I'm not having it. And there's the jellies, they drift in over the top, and they sting her, and she can't so much as flinch.",
@@ -1470,13 +1470,13 @@
           "type": "kill",
           "target": "Hammerhead, Living Up to It",
           "count": 7,
-          "zone": "petrified_sea"
+          "zone": "malachar"
         },
         {
           "type": "kill",
           "target": "Quartz Jelly",
           "count": 5,
-          "zone": "petrified_sea"
+          "zone": "malachar"
         }
       ],
       "accept_text": "Walk round the outside. We don't go in the ring unless we're asked.",
@@ -1556,7 +1556,7 @@
       "quest_id": "pts_golden",
       "title": "He Goes By Like a Cloud",
       "giver_npc_id": "pts_troll",
-      "zone": "petrified_sea",
+      "zone": "malachar",
       "level_min": 52,
       "level_max": 52,
       "description": "You ain't seen Topaz? Oh, mon, you're walkin' along, an' everyt'ing go yellow, like somebody open a door. An' you look up, an' he's goin' by over de top of you, right t'rough de wave, an' de sun's comin' t'rough him. I used to t'ink, 'One day I'm goin' to ride dat one.' Everybody t'inks it. He's got a hook in him. I seen it. It's one of de Company's, a big iron one, wit' a chain, dey was tryin' to pull him out whole to put in a bank. He got away wit' it. It's gone bad, an' he's gone mad wit' it, an' he come down on a camp last week an' dere ain't no camp now. I don' want to ride him no more. I jus' want somebody to make it stop hurtin'.",
@@ -1565,7 +1565,7 @@
           "type": "kill_boss",
           "target": "Old Topaz",
           "count": 1,
-          "zone": "petrified_sea"
+          "zone": "malachar"
         }
       ],
       "accept_text": "You whistle first, mon. Maybe he ain't forgot dat somebody used to.",
@@ -1649,7 +1649,7 @@
       "quest_id": "pts_nine_stories",
       "title": "Nine Stories",
       "giver_npc_id": "pts_mayor",
-      "zone": "petrified_sea",
+      "zone": "malachar",
       "level_min": 52,
       "level_max": 53,
       "description": "We've a thing that we do after supper. There are nine of them, and it's one a night, and we go round. They're all about how it happened. Children always ask, and I think that it's better for them to have nine answers than one. People get very fond of their own. Fergal's is about a cook. Gharzul's has got a great deal of fighting in it, and the sea loses. I'll tell you any one of them that you like. I ought to say, before you ask, that nobody here knows. I've got the oldest log there is, and I've read it until the ink's come off on my thumb, and I don't either. I used to mind.",
@@ -1739,7 +1739,7 @@
       "quest_id": "pts_speech",
       "title": "A Position as a Governess",
       "giver_npc_id": "pts_undead",
-      "zone": "petrified_sea",
+      "zone": "malachar",
       "level_min": 52,
       "level_max": 53,
       "description": "Would you do something for me? It's a very small thing. I'd like you to stand there, and be somebody on a dock. I've had this speech for two years, and I've only ever said it to a barrel. I was going to be so good at it. I'd got a hat. I bought a ticket and I was too frightened to use it, so I got in the barrel instead, with the ticket in my hand, isn't that stupid? I wanted to land somewhere where nobody'd been to my funeral. And the ship stopped. Everybody else came off it screaming. I just sat there with my hat on. I thought, 'Well, I'm not there *yet*.' I've been not there yet ever since.",
@@ -1829,7 +1829,7 @@
       "quest_id": "pts_end_of_the_dock",
       "title": "The End of the Dock",
       "giver_npc_id": "pts_undead",
-      "zone": "petrified_sea",
+      "zone": "malachar",
       "level_min": 52,
       "level_max": 53,
       "description": "Since you've been so kind. The ticket was for Booty Bay. It's still good, it hasn't got a date on it. I'm not going. I've got the big ones at nine o'clock and the small ones at eleven. But I did promise somebody that I'd walk down that dock. It was only me that I promised. I've thought about it so often that I could draw it for you: there's the long pier, and there's a man selling fish, and it's morning. Would you go and do it? Walk all the way to the end. You could wear the hat, if you wanted. And then have a look at the sea, and tell me what it's doing.",
@@ -1932,7 +1932,7 @@
       "quest_id": "pts_a_boat_with_my_name",
       "title": "The Hat on the E",
       "giver_npc_id": "pts_ines",
-      "zone": "petrified_sea",
+      "zone": "malachar",
       "level_min": 52,
       "level_max": 54,
       "description": "There's a place in the Kelp where the stone's got a bubble in it. It's off by the far corner, and you can hear it, if you put your ear there. My husband's in it. He'd gone out to the boat for a net. He was on the bottom when it turned, he'd been diving for the anchor. No, I'm not a thousand years old. It still turns, a bit, here and there. It was a Tuesday. There was a soft place, and he'd gone down in it, and it shut. They cut in after him, and there was a bubble, and there was another one behind it, and they heard something breathing. They were so *pleased*. They came and got me. And it wasn't him. It's got his air. I've been mending nets for eight years. I'd like you to go in there and stop it, and I'd like you to bring me something of his, and I don't mind what it is.",
@@ -2026,7 +2026,7 @@
       "quest_id": "pts_dare",
       "title": "Right Through and Out the Other Side",
       "giver_npc_id": "pts_orc",
-      "zone": "petrified_sea",
+      "zone": "malachar",
       "level_min": 52,
       "level_max": 53,
       "description": "The children here have got a dare. You go in one end of the reef, and you come out of the other, and you've got to touch the window. I'm a warrior of forty years. I've broken the gate of Theramore. A girl of seven asked me if I was scared. I said that I was busy. I've been busy for a week. I'm too *wide*. I got as far as the red part and I stuck, and I had to be pulled out by the boots, and they were all very nice about it. That's what I can't bear, everybody here's always so nice. But I saw something. There's a light in there that goes up and down. It's big, and it's pale. The gurnards were all running from it. If those children go in there now, then it'll have them. You're thinner than I am. Go and clear it out. And touch the window for me.",
@@ -2120,7 +2120,7 @@
       "quest_id": "pts_dont_fish",
       "title": "The One They Don't Fish For",
       "giver_npc_id": "pts_fisher",
-      "zone": "petrified_sea",
+      "zone": "malachar",
       "level_min": 54,
       "level_max": 54,
       "description": "There's one hole that I didn't tell you about. It's out in the Calm, and it's my father's. I said that he sat for nineteen days, and he let a grouper go. That's what he told my mother. It wasn't a grouper. It's white, and it's as long as this ship. He'd got the line in his hand, and it came up under him, and it looked at him out of the one eye, and he said that it was like being read. He cut the line. He told me, 'There's one that we don't fish for, Tomek, and you leave it alone, and it'll leave us.' And it always has. But it's come in. It's followed the thumping, and it's gone wrong with it, it took a boat off the ice last night with two of the Company in it. I liked it better when I was scared of it and it was *out there*. I'm too old for this one. I've still got his knife.",
@@ -2129,7 +2129,7 @@
           "type": "kill_boss",
           "target": "The One They Don't Fish For",
           "count": 1,
-          "zone": "petrified_sea"
+          "zone": "malachar"
         }
       ],
       "accept_text": "If it looks at you, then look back. He said that he'd wished he had.",

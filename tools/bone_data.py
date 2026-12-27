@@ -1,5 +1,5 @@
 """
-The Bone Country (47-50), with the town of Brow, the Long Bone and two caves. Only for somebody who's prestiged five times. Read by tools/levelling_zone.py; the maps are tools/handbuilt_home_bone.py and
+Ossara (47-50), with the town of Brow, the Long Bone and two caves. Only for somebody who's prestiged five times. Read by tools/levelling_zone.py; the maps are tools/handbuilt_home_bone.py and
 handbuilt_home_bone_deeps.py, the fights are combat/encounters/bone_country.py, the quests are tools/bone_quests.py, and the plan is docs/bone_country_brief.md.
 
 THE STORY. The whole country's one skeleton, and people have lived off him for three hundred years. There's always been a break in his leg. In the spring it knitted, and now his hand's closing. The Order of the Splint thinks that he's going to get up.
@@ -10,7 +10,7 @@ WHAT NOBODY KNOWS. What he was, and whose hand he'd been holding.
 from tools import handbuilt_home_bone as TW
 
 KEY, PREFIX = "bone", "bnc"
-COUNTRY = "The Bone Country"
+COUNTRY = "Ossara"
 LONG, EAR, KNUCKLE = "The Long Bone", "The Ear", "The Knuckle"
 PARENT, DEEPS = COUNTRY, "handbuilt_home_bone_deeps"
 OPEN = {COUNTRY: "handbuilt_home_bone"}
@@ -71,7 +71,7 @@ TABLES = {
         "The Meal": {"Grub in the Meal": 5, "Bone-Boring Beetle": 3, "Rust-Coat Hyena": 2, "Old Patience": 0}}},
 }
 _N = {"herb_sungrass": 3, "herb_firebloom": 2, "herb_blindweed": 2, "ore_mithril": 3, "ore_thorium": 2, "ore_truesilver": 1}
-NODES = {"bone_country": {"slots": 24, "active_percent": 0.42, "table": _N}}
+NODES = {"ossara": {"slots": 24, "active_percent": 0.42, "table": _N}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 
 
@@ -133,11 +133,11 @@ TOWN = dict(
 COUNSEL = set(TOWN["vendors"]) | set(TOWN["people"])
 HUB_GIVERS = COUNSEL | {"bnc_teeth", "bnc_ribs", "bnc_basin", "bnc_hand", "bnc_break"}
 ELSEWHERE = {
-    "bnc_teeth": ("bone_country", TW.NPCS["teeth"], ("Old Ignacio Rivas, Who Does the Teeth", "human", "male", 64, "left", "There's fourteen that you can see. I do two a day, with a broom, and some sand, and on Sunday I do the tongue, or I do where it would've been. My wife says that he won't notice. I say that he's had his mouth open for three thousand years, and the least that we can do is keep it nice.")),
-    "bnc_ribs": ("bone_country", TW.NPCS["ribs"], ("Aoife Kinnell, Rib-Warden", "human", "female", 30, "down", "There's six woods, and I've got all six. They only grow in between the ribs. It's the shelter, and the lime. You get red in the first three, and gold in the next two, and nobody's ever known why the last one drops its leaves in May. I count them all in the spring. This year I had to walk further. They've got *wider*.")),
-    "bnc_basin": ("bone_country", TW.NPCS["basin"], ("Meenakshi Rao, Salt-Raker", "human", "female", 42, "right", "It's the best salt in the south, this. It comes down the spine, and it dries in the hip. You rake it before the sun's up, or it'll have your eyebrows. I've got a mark on that wall for the water, and it goes up and down by about a foot, as regular as you like. It never used to do that.")),
-    "bnc_hand": ("bone_country", TW.NPCS["hand"], ("Uncle Torvald Lund, of the Palm", "human", "male", 60, "right", "We're four houses and a cabbage patch. My father built here since you couldn't ask for a better windbreak, you've got a finger on every side. I used to be able to see the sunset, just there, between those two. I can't now. I thought that it was my eyes.")),
-    "bnc_break": ("bone_country", TW.NPCS["break"], ("Foreman Kwame Boateng", "human", "male", 34, "right", "I had the bridge. It was my whole job. You tarred the ropes in March, and you turned the planks. It was a hundred and ninety feet, when my dad had it. The last time that I went across it I did it in one step. I've still got the tar. I don't know what you're supposed to do with the tar.")),
+    "bnc_teeth": ("ossara", TW.NPCS["teeth"], ("Old Ignacio Rivas, Who Does the Teeth", "human", "male", 64, "left", "There's fourteen that you can see. I do two a day, with a broom, and some sand, and on Sunday I do the tongue, or I do where it would've been. My wife says that he won't notice. I say that he's had his mouth open for three thousand years, and the least that we can do is keep it nice.")),
+    "bnc_ribs": ("ossara", TW.NPCS["ribs"], ("Aoife Kinnell, Rib-Warden", "human", "female", 30, "down", "There's six woods, and I've got all six. They only grow in between the ribs. It's the shelter, and the lime. You get red in the first three, and gold in the next two, and nobody's ever known why the last one drops its leaves in May. I count them all in the spring. This year I had to walk further. They've got *wider*.")),
+    "bnc_basin": ("ossara", TW.NPCS["basin"], ("Meenakshi Rao, Salt-Raker", "human", "female", 42, "right", "It's the best salt in the south, this. It comes down the spine, and it dries in the hip. You rake it before the sun's up, or it'll have your eyebrows. I've got a mark on that wall for the water, and it goes up and down by about a foot, as regular as you like. It never used to do that.")),
+    "bnc_hand": ("ossara", TW.NPCS["hand"], ("Uncle Torvald Lund, of the Palm", "human", "male", 60, "right", "We're four houses and a cabbage patch. My father built here since you couldn't ask for a better windbreak, you've got a finger on every side. I used to be able to see the sunset, just there, between those two. I can't now. I thought that it was my eyes.")),
+    "bnc_break": ("ossara", TW.NPCS["break"], ("Foreman Kwame Boateng", "human", "male", 34, "right", "I had the bridge. It was my whole job. You tarred the ropes in March, and you turned the planks. It was a hundred and ninety feet, when my dad had it. The last time that I went across it I did it in one step. I've still got the tar. I don't know what you're supposed to do with the tar.")),
 }
 FACTIONS = {}
 DEFAULT_FACTION = "steamwheedle_cartel"

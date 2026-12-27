@@ -1,5 +1,5 @@
 """
-The Petrified Sea (51-54), with the town of Dead Reckoning, Full Fathom Five and two caves. Only for somebody who's prestiged. Read by tools/levelling_zone.py; the maps are tools/handbuilt_home_petrified.py and
+Malachar (51-54), with the town of Dead Reckoning, Full Fathom Five and two caves. Only for somebody who's prestiged. Read by tools/levelling_zone.py; the maps are tools/handbuilt_home_petrified.py and
 handbuilt_home_petrified_deeps.py, the fights are combat/encounters/petrified.py, the quests are tools/petrified_quests.py, and the plan is docs/petrified_sea_brief.md.
 
 THE STORY. The sea's stone, and the fish still swim in it. The people in the town have always lived off them, and this year there aren't any young ones. The Grand Counter & Slab Company's been cutting the sea up for kitchens, and its shaft's
@@ -10,7 +10,7 @@ WHAT NOBODY KNOWS. What turned it. There are nine stories, and they tell a diffe
 from tools import handbuilt_home_petrified as TW
 
 KEY, PREFIX = "petrified", "pts"
-SEA = "The Petrified Sea"
+SEA = "Malachar"
 FATHOM, POCKET, SWIM = "Full Fathom Five", "The Air Pocket", "The Swim-Through"
 PARENT, DEEPS = SEA, "handbuilt_home_petrified_deeps"
 OPEN = {SEA: "handbuilt_home_petrified"}
@@ -71,7 +71,7 @@ TABLES = {
         "The Kelp Stand": {"Serpentine Eel": 5, "Kelp-Stand Snapper": 4}, "The High Reef": {"Carnelian Octopus": 4, "Rose-Quartz Polyp": 4, "Spined Gurnard": 4, "The Amethyst Widow": 0}, "The Pod": {"Hammerhead, Living Up to It": 5, "Quartz Jelly": 4}, "The Eye": {"Slab-Cutter": 5, "Company Ganger": 3, "Breaker, Mid-Fall": 3}}},
 }
 _N = {"herb_sungrass": 2, "herb_stranglekelp": 4, "ore_mithril": 3, "ore_thorium": 3, "ore_gold": 2, "ore_truesilver": 1}
-NODES = {"petrified_sea": {"slots": 26, "active_percent": 0.42, "table": _N}}
+NODES = {"malachar": {"slots": 26, "active_percent": 0.42, "table": _N}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 
 
@@ -133,11 +133,11 @@ TOWN = dict(
 COUNSEL = set(TOWN["vendors"]) | set(TOWN["people"])
 HUB_GIVERS = COUNSEL | {"pts_wrecks", "pts_reef", "pts_kelp", "pts_pod", "pts_calm"}
 ELSEWHERE = {
-    "pts_wrecks": ("petrified_sea", TW.NPCS["wrecks"], ("Ned Garrow, Ship's Lookout", "human", "male", 28, "right", "I'd got the watch. I'd got the *best* eyes on the ship. I saw it, and I sang out, 'Breakers ahead!' and the captain said, 'They aren't breaking, Mr. Garrow,' and I looked, and he was right. They weren't. That was the whole trouble. I ought to have said something else, and I've been trying to think what.")),
-    "pts_reef": ("petrified_sea", TW.NPCS["reef"], ("Dr. Anneliese Vogt, Reef Surveyor", "human", "female", 44, "right", "It's *growing*. I've got a pin in it, there, that I put in on my first day, and it's moved by the width of a hair. A stone reef, and it's growing! I wrote to the Academy, and they wrote back that I must have knocked the pin. I'm on my fourth year. I'm up to three hairs.")),
-    "pts_kelp": ("petrified_sea", TW.NPCS["kelp"], ("Bolo Mbeki, Kelp-Cutter", "human", "male", 63, "left", "It rings when the wind gets in it. You'd call it a wood, I suppose. I cut the dead stems for roof beams, and I leave the ones that have still got a bend in them. You put your palm on it, like that. If it's warm then it's only resting. It's quiet work, and nobody's trying to sell me anything.")),
-    "pts_pod": ("petrified_sea", TW.NPCS["pod"], ("Sesi Akana, Who Counts the Whales", "human", "female", 55, "right", "There are seven. There are the four big ones, and the two half-grown, and then there's the little one, on the inside, where you'd put a little one. They'd all turned to go round her. You can see it from up on the wave. It was a very bad storm, and they'd every one of them turned their backs to it.")),
-    "pts_calm": ("petrified_sea", TW.NPCS["calm"], ("Brother Aurelio, of No Particular Order", "human", "male", 39, "up", "You can see right down, here. It's black, but it's clear, it's like looking into a cup of coffee. They go by underneath. I came out for an afternoon. I'd had an argument with an abbot. I sat down to think of what I ought to have said, and something the size of a church went past under my feet, and I couldn't remember what it had been about.")),
+    "pts_wrecks": ("malachar", TW.NPCS["wrecks"], ("Ned Garrow, Ship's Lookout", "human", "male", 28, "right", "I'd got the watch. I'd got the *best* eyes on the ship. I saw it, and I sang out, 'Breakers ahead!' and the captain said, 'They aren't breaking, Mr. Garrow,' and I looked, and he was right. They weren't. That was the whole trouble. I ought to have said something else, and I've been trying to think what.")),
+    "pts_reef": ("malachar", TW.NPCS["reef"], ("Dr. Anneliese Vogt, Reef Surveyor", "human", "female", 44, "right", "It's *growing*. I've got a pin in it, there, that I put in on my first day, and it's moved by the width of a hair. A stone reef, and it's growing! I wrote to the Academy, and they wrote back that I must have knocked the pin. I'm on my fourth year. I'm up to three hairs.")),
+    "pts_kelp": ("malachar", TW.NPCS["kelp"], ("Bolo Mbeki, Kelp-Cutter", "human", "male", 63, "left", "It rings when the wind gets in it. You'd call it a wood, I suppose. I cut the dead stems for roof beams, and I leave the ones that have still got a bend in them. You put your palm on it, like that. If it's warm then it's only resting. It's quiet work, and nobody's trying to sell me anything.")),
+    "pts_pod": ("malachar", TW.NPCS["pod"], ("Sesi Akana, Who Counts the Whales", "human", "female", 55, "right", "There are seven. There are the four big ones, and the two half-grown, and then there's the little one, on the inside, where you'd put a little one. They'd all turned to go round her. You can see it from up on the wave. It was a very bad storm, and they'd every one of them turned their backs to it.")),
+    "pts_calm": ("malachar", TW.NPCS["calm"], ("Brother Aurelio, of No Particular Order", "human", "male", 39, "up", "You can see right down, here. It's black, but it's clear, it's like looking into a cup of coffee. They go by underneath. I came out for an afternoon. I'd had an argument with an abbot. I sat down to think of what I ought to have said, and something the size of a church went past under my feet, and I couldn't remember what it had been about.")),
 }
 FACTIONS = {}
 DEFAULT_FACTION = "orgrimmar"
