@@ -69,7 +69,7 @@ TABLES = {
         "Motley": None, "The Pale Wood": {"Washed-Out Wolf": 5, "Owl Gone White": 4, "Paled Stag": 2, "The Hart With the Banners On": 0}, "The Madder Ring": {"Madder Root, Dug Up": 5, "Picker With Red Hands": 4}, "The Weld Ring": {"Weld Bee": 5, "Straw Man, Still Yellow": 4},
         "The Woad Ring": {"Woad-Painted Raider": 5, "Heron, Bluer Than It Was": 4}, "The Chalk Downs": {"Boxing Hare": 5, "Flint-Back": 4, "Grandmother Dust": 0}, "The Blank": {"Nobody in Particular": 6, "Owl Gone White": 1}, "The Run": {"Runoff, Unmixed": 5, "Drowned Dyer": 5, "The Rook Who Stole Purple": 0}}},
 }
-_N = {"herb_goldthorn": 3, "herb_khadgars_whisker": 2, "herb_wintersbite": 2, "ore_mithril": 3, "ore_iron": 2, "ore_gold": 2, "ore_coal": 1}
+_N = {"herb_goldthorn": 3, "herb_khadgar": 2, "herb_fadeleaf": 2, "ore_mithril": 3, "ore_iron": 2, "ore_gold": 2, "ore_coal": 1}
 NODES = {"colorless_country": {"slots": 26, "active_percent": 0.42, "table": _N}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 

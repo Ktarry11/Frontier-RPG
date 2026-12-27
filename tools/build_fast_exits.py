@@ -76,6 +76,7 @@ def main():
     ap.add_argument("--debug", action="store_true")
     a = ap.parse_args()
     from world.portal_manager import PortalManager
+    from world.exit_frames import is_entrance_art
     from world.zone_classification import is_dungeon
     tiles = load_world()
     creatures = json.loads((ROOT / "data/creatures/creatures.json").read_text(encoding="utf-8"))["creatures"]
@@ -137,6 +138,9 @@ def main():
                 continue
             if not all(t.is_walkable(x + dx, y + dy) for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))):
                 continue
+            if name not in reg and any(is_entrance_art(k["sprite_key"]) and k["anchor_x"] < x + 3 and x - 2 < k["anchor_x"] + k["width_tiles"]
+                                       and k["anchor_y"] <= y and y - 4 < k["anchor_y"] + k["height_tiles"] for k in t.landmarks):
+                continue                                       # its own frame would run into a door that's painted there
             far = abs(x - entry[0]) + abs(y - entry[1]) if entry else 0
             cands.append((-far, d, x, y))
         if not cands:

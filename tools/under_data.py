@@ -65,7 +65,7 @@ TABLES = {
         "The Broken Window": {"Crocolisk at the Window": 3, "Soldier, Let Go": 4, "Vulture, Walking": 2}, "The Low Herd": {"Kodo, Other Side": 6, "Hyena, Other Side": 2, "The White Kodo": 0}, "The Khan's Dark": {"Kolkar, Let Go": 4, "One Who Puts Them Out": 4},
         "The Thornfall": {"Bristleback, Let Go": 5, "Thornweaver, Let Go": 4}, "Dreadmist, Hanging": {"One Who Puts Them Out": 3, "Vulture, Walking": 3, "The Roc That Flies Down": 0}, "The Long Gulf": {"Soldier, Let Go": 4, "One Who Puts Them Out": 2, "Second Shadow": 0}}},
 }
-_N = {"herb_khadgars_whisker": 3, "herb_wintersbite": 2, "herb_goldthorn": 2, "ore_iron": 3, "ore_mithril": 2, "ore_gold": 1}
+_N = {"herb_khadgar": 3, "herb_fadeleaf": 2, "herb_goldthorn": 2, "ore_iron": 3, "ore_mithril": 2, "ore_gold": 1}
 NODES = {"world_below_the_world": {"slots": 24, "active_percent": 0.42, "table": _N}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 

@@ -70,7 +70,7 @@ TABLES = {
         "The Long Thigh": {"Orderly on the Long Shift": 4, "Brace That Walks Its Rounds": 4, "The One That Got the Kneecap": 0}, "The Open Hand": {"Bone-Boring Beetle": 4, "Leather-Wing Out of the Eaves": 2, "Splinter": 0}, "The Tail": {"Tail Rattler": 5, "Rust-Coat Hyena": 3},
         "The Meal": {"Grub in the Meal": 5, "Bone-Boring Beetle": 3, "Rust-Coat Hyena": 2, "Old Patience": 0}}},
 }
-_N = {"herb_sungrass": 3, "herb_gromsblood": 2, "herb_blindweed": 2, "ore_mithril": 3, "ore_thorium": 2, "ore_truesilver": 1}
+_N = {"herb_sungrass": 3, "herb_firebloom": 2, "herb_blindweed": 2, "ore_mithril": 3, "ore_thorium": 2, "ore_truesilver": 1}
 NODES = {"bone_country": {"slots": 24, "active_percent": 0.42, "table": _N}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 

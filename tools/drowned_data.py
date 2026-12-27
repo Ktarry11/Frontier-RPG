@@ -68,7 +68,7 @@ TABLES = {
         "The Bishop's Leads": {"Stone-Thief in a Wet Coat": 5, "Climber From Below": 4}, "The Monasteries": {"Crow That Reads Over Your Shoulder": 4, "Jelly Like a Street Lamp": 4}, "The Gutters": {"Gutter Rat, Bigger Than You'd Think": 4, "Eel Up the Downpipe": 4, "The Heron on the High Gutter": 0},
         "The Steeples": {"Pike in the Shallow End": 4, "Jelly Like a Street Lamp": 3, "Eight Arms and an Umbrella": 0}}},
 }
-_N = {"herb_stranglekelp": 3, "herb_gromsblood": 2, "herb_plaguebloom": 2, "ore_thorium": 3, "ore_mithril": 2, "ore_truesilver": 1}
+_N = {"herb_stranglekelp": 3, "herb_golden_sansam": 2, "herb_dreamfoil": 2, "ore_thorium": 3, "ore_mithril": 2, "ore_truesilver": 1}
 NODES = {"drowned_cathedral": {"slots": 22, "active_percent": 0.42, "table": _N}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 
