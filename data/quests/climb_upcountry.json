@@ -598,6 +598,9 @@
    "accept_text": "If you see a big one with a scar on his lip, I gave him that. It was over a mango.",
    "turn_in_text": "He'd brought the mango.\n\nWe sat there on that root till it was dark and we didn't fix anything. He thinks that I'm a traitor, and I think he's a fool. But he's got a daughter, and she throws left-handed like me, and he'd like her to have somebody to show her how it's done.",
    "next_quest_id": null,
+   "requires_quests": [
+    "rwq_the_bloodscalp_climb"
+   ],
    "reward_exp": 10080,
    "reward_gold": 42240,
    "unique_item_defs": [
@@ -813,7 +816,7 @@
   },
   {
    "quest_id": "up_odd_team",
-   "title": "The Lead Pair",
+   "title": "Left and Right",
    "giver_npc_id": "ab_teamster",
    "zone": "fourth_peg",
    "level_min": 47,
@@ -2549,7 +2552,7 @@
   },
   {
    "quest_id": "up_ray_window",
-   "title": "Downwind",
+   "title": "Which Way It's Blowing",
    "giver_npc_id": "dw_delgado",
    "zone": "deadwind_west",
    "level_min": 57,
@@ -2573,6 +2576,9 @@
    "accept_text": "Get upwind before you take the reading. Always be upwind.",
    "turn_in_text": "It's gone down by half. That's half of what it was in the first week that I wrote it down.\n\nI put it in the can. I just stood there. She was right to do it, you know? It wasn't sad. She knew that somebody was going to need to be able to say, 'Here's what it was, and here's what it is.' I wish I could show her a number that goes *down*.",
    "next_quest_id": null,
+   "requires_quests": [
+    "dw_downwind"
+   ],
    "reward_exp": 13005,
    "reward_gold": 54720,
    "unique_item_defs": [

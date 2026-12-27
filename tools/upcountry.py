@@ -93,7 +93,7 @@ QUESTS = [
       "My cousin Jaz is still down there with the Bloodscalp. We learned to throw on the same tree. Yesterday a spear came over the wall and it stuck in my door, and it had our mark on it, the one we made up when we were seven. It means 'come and play'. Under it he'd cut a time, and a place. It might be a trap. I'm going, and I'm going by myself, and I'm not taking a spear. All I'm asking is that there's nobody else on that path who's got a different idea.",
       [kill("Bloodscalp Berserker", 6, "rootwater_isle"), kill("Bloodscalp Axe-Thrower", 5, "rootwater_isle")],
       "If you see a big one with a scar on his lip, I gave him that. It was over a mango.",
-      "He'd brought the mango.\n\nWe sat there on that root till it was dark and we didn't fix anything. He thinks that I'm a traitor, and I think he's a fool. But he's got a daughter, and she throws left-handed like me, and he'd like her to have somebody to show her how it's done.", None, POOL="mango"),
+      "He'd brought the mango.\n\nWe sat there on that root till it was dark and we didn't fix anything. He thinks that I'm a traitor, and I think he's a fool. But he's got a daughter, and she throws left-handed like me, and he'd like her to have somebody to show her how it's done.", None, POOL="mango", requires_quests=["rwq_the_bloodscalp_climb"]),
     q("aroha_kauri", "The View", "lb_transplant", "mossroof", 45, 1,
       "I came up for the view, eh, and I've been stuck on the third branch for two years. There's always something! There's bark samples, and there's a rope, and somebody's cousin's got their foot caught.\n\n"
       "Ozzu's coming with me. Did he tell you? He's terrified, bless him. We've got it all planned out, except that there's a python who sleeps on the exact limb that we want, she's as long as a bus, and the howlers have worked out that if they shake the branch, then things fall off it. Things like Ozzu. I'm not leaving it another year. I had a mate at home who was always going to do the big one next summer.",
@@ -106,7 +106,7 @@ QUESTS = [
       [fetch("small_storm", 8), kill("Hail, by the Sack", 5, "thunderhead")],
       "Hold the bag by the top. And if it hums, put it down and walk away.",
       "That's everything up to Michaelmas. There's a gale who's been waiting since before I was born, I've given her a whole Saturday.\n\nThe Director came down to look. She stood in front of the timetable with her umbrella. Then she wrote herself in, at the bottom, in pencil. It says, 'Drizzle, if there's room.'", None, POOL="timetable"),
-    q("odd_team", "The Lead Pair", "ab_teamster", "fourth_peg", 47, 1,
+    q("odd_team", "Left and Right", "ab_teamster", "fourth_peg", 47, 1,
       "I went down. You'd cleared the way, and I went down there with a lamp, and I found the second cart, and I found the lead pair. I did what needed doing. It took me four days, on my own, and I didn't want help.\n\n"
       "Their names were Duchess and Bo. I've been driving a new team since the spring and I've not named them. I call them Left and Right. They're good animals. It isn't fair on them. I'd made up my mind to give them the old brasses, the ones off the harness, so there'd be something handed on. But the things that live in that hole had been at the harness before me.",
       [fetch("cart_brass", 7), kill("Pit Shrike", 6, "abyssal_sands")],
@@ -232,12 +232,12 @@ QUESTS = [
       [kill("Searing Lava Spider", 6, "gorge_rim"), kill("Fumarole Steamwalker", 6, "gorge_rim")],
       "Bring a towel. It isn't for the work, it's for afterward.",
       "It's forty-one degrees! I have a thermometer, and I'm not ashamed.\n\nThey had the peace talks in there, did you hear? It was only about who'd got whose wheelbarrow. But they'd not spoken for six years, the two of them, and it's very hard to keep up a feud with a duck on your knee.", None, POOL="towel"),
-    q("ray_window", "Downwind", "dw_delgado", "deadwind_west", 57, 1,
+    q("ray_window", "Which Way It's Blowing", "dw_delgado", "deadwind_west", 57, 1,
       "My grandmother kept a coffee can. She'd write down what the wind was doing, every single day, on a bit of paper, and she'd put it in the can. She did it for thirty-one years after they told her that there was nothing to worry about. I used to think that it was sad.\n\n"
       "I've got a can now. I started it the week that I got here. I write it down, which way it's blowing, and what the box says. And I'll tell you something, it's going down. It's not much. You'd never see it if you hadn't written it down every day. I need the reading from the bottom of the hollow to be sure of it, and I'm not sending one of my guys in there with those things soaking in it.",
       [kill("Sickwater Leech", 6, "deadwind_west"), kill("Dissolving Stag", 5, "deadwind_west")],
       "Get upwind before you take the reading. Always be upwind.",
-      "It's gone down by half. That's half of what it was in the first week that I wrote it down.\n\nI put it in the can. I just stood there. She was right to do it, you know? It wasn't sad. She knew that somebody was going to need to be able to say, 'Here's what it was, and here's what it is.' I wish I could show her a number that goes *down*.", None, POOL="coffeecan"),
+      "It's gone down by half. That's half of what it was in the first week that I wrote it down.\n\nI put it in the can. I just stood there. She was right to do it, you know? It wasn't sad. She knew that somebody was going to need to be able to say, 'Here's what it was, and here's what it is.' I wish I could show her a number that goes *down*.", None, POOL="coffeecan", requires_quests=["dw_downwind"]),
     q("idris_song", "Sung In", "ce_golem_scholar", "halcyon_rest", 51, 2,
       "It was sung in. The storm inside that core, I mean. I've got half of it on my desk, and at night, when it's quiet, it hums, and I've been humming it back without noticing. My landlady's asked me to stop.\n\n"
       "It isn't a war song! I'd assumed that it would be. It goes along, and then it goes back, and then it goes along again. It's a *rocking* tune. Whoever put that storm in there was getting it off to sleep. I'd like to hear it in one that's still whole. There are guardians up at the forges that are standing, but they won't stand still for me, and the smiths' shades object to visitors.",
