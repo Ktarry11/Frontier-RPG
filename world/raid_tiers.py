@@ -197,7 +197,9 @@ def factor(tier, what, name_=None, trash=None):
             _FACTORS = {}
     row = _FACTORS.get(tier) or {}
     if trash is not None:
-        return float((row.get("trash") or {}).get(what, 1.0))
+        rows = row.get("trash") or {}                    # by raid; one nobody has fitted takes the hardest there is
+        own = rows.get(trash) or max(rows.values(), key=lambda r: r.get("health", 1.0), default={})
+        return float(own.get(what, 1.0))
     own = (row.get("bosses") or {}).get(name_) or {}
     return float(own.get(what, (row.get("boss") or {}).get(what, 1.0)))
 
@@ -226,7 +228,20 @@ def raise_item(item, tier):
     item.raid_tier = None if tier == "normal" else tier
     from world.jewelcrafting import one_more
     one_more(item)
+    grow_effects(item)
     return True
+
+
+def grow_effects(item):
+    """What a trinket or a relic does, on this difficulty: its numbers grow as a set bonus's do, and its words say so. What it did to start with is kept, so a piece raised twice isn't grown twice."""
+    first = getattr(item, "plain_effects", None) or {"proc": item.proc, "use": item.use}
+    if not (first.get("proc") or first.get("use")):
+        return
+    item.plain_effects = first
+    tier = getattr(item, "raid_tier", None) or "normal"
+    for k in ("proc", "use"):
+        if first.get(k):
+            setattr(item, k, scaled_bonus({"proc": first[k]}, tier)["proc"] if index(tier) else dict(first[k]))
 
 
 #: A SET'S BONUSES, by difficulty. What's a share of something grows by SHARE, and a plain amount as the gear itself does

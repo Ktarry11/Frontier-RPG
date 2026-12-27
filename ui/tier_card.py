@@ -149,7 +149,8 @@ def _trim(out, r, tier):
                         pygame.draw.polygon(s, (*col[:3], int(col[3] * dim)), ((c, c), tip, side))
             for rad in (0.5, 0.54, 0.8):
                 pygame.draw.circle(s, (130, 210, 236, 52), (c, c), int(c * rad), k)
-        out.blit(_drawn((118, 118), rose), (r.right - 128, r.top + 50))      # up beside the short lines, clear of what's written at the foot
+        if r.h > 180:                                    # not on a door's short strip
+            out.blit(_drawn((118, 118), rose), (r.right - 128, r.top + 50))      # up beside the short lines, clear of what's written at the foot
 
         def gem(s, k):
             n = s.get_width()

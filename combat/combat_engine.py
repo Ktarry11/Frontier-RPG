@@ -1931,6 +1931,19 @@ class CombatEngine:
                     drops = list(drops) + _raid_trash(enemy, getattr(self.zone, "name", self.zone))
                 except Exception as exc:    # noqa: BLE001
                     print(f"WARNING: raid trash loot failed: {exc}")
+            if _raid_tier != "normal":
+                # A HARDER RAID'S EMBERS: every boss drops that difficulty's, for raising crafted gear (world/raid_craft.py)
+                try:
+                    from world.gathering_manager import get_gathering_node_manager
+                    from world.raid_craft import drops as _embers
+                    for mid in _embers(_raid_tier, getattr(enemy, "is_boss", False), random):
+                        mat = get_gathering_node_manager().make_material_instance(mid)
+                        if mat is not None:
+                            self.player.add_material(mat)
+                            self.loot_gained.append(mat)
+                            self.combat_log.append(f"{enemy.name} dropped: {mat.name}.")
+                except Exception as exc:    # noqa: BLE001
+                    print(f"WARNING: raid ember drop failed: {exc}")
             if self.heroic and (getattr(enemy, "is_boss", False) or getattr(enemy, "_heroic", False)):
                 # heroic loot is worn at 60 whatever its level (world/heroic.WORN_AT)
                 from world.heroic import WORN_AT as _HEROIC_WORN
