@@ -1503,14 +1503,18 @@ class Character(StatusEffectMixin):
         """How far past the level 60 line the worn gear has grown: 1.0 in greens and early blues, about 1.9 in item
         level 75 epics (entities/item_budget.gear_level). Dodge and parry bought with stats or ratings are divided by
         it, the way a point already buys less at 60 than at 20, so raid gear lifts avoidance without a cap."""
+        # PAST 75 IT KEEPS UP COMPLETELY (Kyle, 26 Dec 2026: "that singular weapon gives 7% on its own. Doesn't agility give dodge too"): it used to
+        # let a set gain a little more with every level, and a bear in nothing but Agility and dodge went from 72% at 75 to 91% at 108. The same
+        # build has the same percentages in every tier now, without a cap, and what's better about the better gear is everything else.
         from entities.item_budget import gear_level
+        from entities.power_scale import STEADY_FROM
         worn = [i for i in self.equipment.slots.values()
                 if i is not None and getattr(i, "item_level", 0) and getattr(i, "slot", "") not in ("bag", "tabard")]
         base = sum(min(60, i.item_level) for i in worn)
         if not base:
             return 1.0
         return max(1.0, sum(gear_level(i.item_level, getattr(i, "rarity", "common")) * min(60, i.item_level)
-                            / i.item_level for i in worn) / base)
+                            / min(STEADY_FROM, i.item_level) for i in worn) / base)
 
     def _main_hand_average(self):
         try:

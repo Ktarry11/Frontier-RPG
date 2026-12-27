@@ -52,7 +52,7 @@ def lift_rating(stat, value):
 
 # PAST ITEM LEVEL 75. Kyle, 26 Dec 2026, on the four raid difficulties: "So....I'm not sure if we are going to hit 100% dodge rate if we keep inflating numbers", "Or 100% crit etc". Dodge and parry were safe
 # already (Character._gear_bend divides them by how far the worn gear's grown). Crit, haste, hit and armor penetration weren't: a full item level 84 set of random epics put a Feral Druid at 60% crit, from 40% at 75. So past 75
-# those take more rating and more Agility or Intellect to the percent too. Nothing at 75 or under changes, and a better set still gives a little more of each than the one before it.
+# those take more rating and more Agility or Intellect to the percent too, and the same build has the same percentages in every tier. Nothing at 75 or under changes, and there's no cap ("I don't want an artifical cap").
 STEADY_FROM = 75
 STEADY_KEYS = ("crit_chance_physical", "crit_chance_spell", "haste", "hit_rating", "spell_hit_rating", "armor_penetration_pct", "block_rating")
 _AVOID_KEYS = ("dodge_rating", "dodge", "parry_rating", "defense_rating")
@@ -70,7 +70,7 @@ def rating_percent(stat, value, item=None):
     lv = getattr(item, "item_level", 0) or 0
     if item is not None and lv > 60:
         from entities.item_budget import gear_level
-        bend = max(1.0, gear_level(lv, getattr(item, "rarity", None)) / lv)
+        bend = max(1.0, gear_level(lv, getattr(item, "rarity", None)) / min(STEADY_FROM, lv))
         pct /= bend if stat in _AVOID_KEYS else rating_steady(bend) if stat in STEADY_KEYS else 1.0
     return round(pct, 1)
 
