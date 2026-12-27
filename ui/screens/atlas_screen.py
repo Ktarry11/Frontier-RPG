@@ -29,6 +29,11 @@ RARITY = {"common": (235, 235, 235), "uncommon": (30, 255, 0), "rare": (0, 112, 
 PANEL, PANEL_EDGE, SELECTED = (18, 18, 26), (60, 60, 78), (44, 52, 78)
 
 
+def atlas_tiers():
+    from world.atlas import RAID_TIERS
+    return RAID_TIERS
+
+
 class _Role:
     """Just enough of a person to draw their role badge (combat/party_role.draw_role_icon)."""
 
@@ -90,7 +95,7 @@ class AtlasScreen(BaseScreen):
         """The difficulties a run has: a heroic-only dungeon (world/heroic.HEROIC_ONLY) has no Normal."""
         from world.heroic import HEROIC_ONLY
         if d.get("kind") == "raid":
-            return ("normal",)
+            return ("normal",) + atlas_tiers()
         if any(p in HEROIC_ONLY for p in d.get("parts") or [d["run"]]):
             return ("heroic",)
         return ("normal", "heroic") + (("mythic",) if d.get("mythic") else ())
@@ -111,7 +116,7 @@ class AtlasScreen(BaseScreen):
 
     @staticmethod
     def _diff_name(diff, diffs):
-        return "Raid" if tuple(diffs) == ("normal",) else diff.capitalize()
+        return diff.capitalize()
 
     # ------------------------------------------------------------ input
     def handle_event(self, event):
@@ -438,7 +443,7 @@ class AtlasScreen(BaseScreen):
         self.renderer.draw_text(screen, "Abilities", (x, y), color=GOLD)
         y += 28
         if not rec.has_fought(self.boss, self.diff):
-            y = self._wrap(screen, "Not yet fought." if d.get("kind") == "raid" else f"Not yet fought on {self.diff}.", x + 14, y, w - 14, color=DIM)
+            y = self._wrap(screen, f"Not yet fought on {self.diff.capitalize() if d.get('kind') == 'raid' else self.diff}.", x + 14, y, w - 14, color=DIM)
         for name in [n for n in texts if n in seen]:
             self.renderer.draw_text(screen, name, (x + 14, y), color=COLOR_WHITE)
             y += 23

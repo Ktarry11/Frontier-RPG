@@ -2193,7 +2193,7 @@ class CombatEngine:
         try:
             from world import atlas as _atlas
             dropped = {getattr(x, "name", None) for x in self.loot_gained} | set(self.loot_missed)
-            diff = "heroic" if _atlas._heroic(self) else "normal"
+            diff = "heroic" if _atlas._heroic(self) in (True, "mythic") else "normal"
             for enemy in self.enemies:
                 if getattr(enemy, "is_boss", False) and not getattr(enemy, "is_summoned", False) \
                         and getattr(enemy, "_unmapped", None) is None:     # the Atlas is for where they live

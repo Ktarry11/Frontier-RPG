@@ -37,8 +37,14 @@ LORE = ROOT / "data" / "atlas" / "lore.json"
 DIFFS = ("normal", "heroic", "mythic")
 
 
+#: a raid has these on top of Normal
+RAID_TIERS = ("uncharted", "untamed", "unbound")
+
+
 def _d(heroic):
-    """The page a thing's written on: False, True or "mythic" -> normal, heroic or mythic."""
+    """The page a thing's written on: False, True or "mythic" -> normal, heroic or mythic. A raid's harder difficulties (world/raid_tiers.py) go by their own names."""
+    if heroic in RAID_TIERS:
+        return heroic
     return "mythic" if heroic == "mythic" else "heroic" if heroic else "normal"
 
 
@@ -104,10 +110,13 @@ class AtlasRecord:
         return bool(f) if diff is None else diff in f
 
     def seen_abilities(self, boss, diff):
-        return list((self.abilities.get(boss) or {}).get(diff) or [])
+        mine = self.abilities.get(boss) or {}
+        if diff in RAID_TIERS:                           # what it does on one it does on them all, and the page only lists what this one has
+            return list({n: 1 for d in ("normal",) + RAID_TIERS for n in mine.get(d) or []})
+        return list(mine.get(diff) or [])
 
     def seen_drops(self, boss, diff):
-        return list((self.drops.get(boss) or {}).get(diff) or [])
+        return list((self.drops.get(boss) or {}).get("normal" if diff in RAID_TIERS else diff) or [])       # the same things drop on all four
 
     # ------------------------------------------------------------------ the file
     def note_killed(self, boss, heroic=False, flawless=False, solo=False):
@@ -441,6 +450,9 @@ def drop_item(boss, diff, name):
         from world.heroic import item_level_for
         for d in _load_boss_loot_tables().get(boss, []):
             if d.get("name") == name:
+                if diff in RAID_TIERS:
+                    from world.raid_tiers import tier_def
+                    return _item_from_def(tier_def(d, diff))
                 if diff == "mythic":
                     from world.mythic import item_level_for as mythic_level, mythic_def
                     return _item_from_def(mythic_def(d, mythic_level(run_of_boss(boss))))
@@ -537,6 +549,9 @@ def _heroic(engine):
     """A heroic run: the engine's flag, or any boss in the fight spawned heroic. "mythic" on a mythic one."""
     if getattr(engine, "mythic", False):
         return "mythic"
+    for e in getattr(engine, "enemies", []) or []:
+        if getattr(e, "is_boss", False) and getattr(e, "_raid_tier", None) in RAID_TIERS:
+            return e._raid_tier
     return bool(getattr(engine, "heroic", False)) or any(
         getattr(e, "_heroic", False) for e in getattr(engine, "enemies", []) or [] if getattr(e, "is_boss", False))
 
@@ -584,7 +599,8 @@ def on_drop(engine, boss, item_name):
     try:
         name = boss if isinstance(boss, str) else getattr(boss, "name", "")
         if page_of_boss(name):
-            record().note_drop(name, item_name, _heroic(engine))
+            how = _heroic(engine)
+            record().note_drop(name, item_name, False if how in RAID_TIERS else how)
     except Exception as exc:
         print(f"WARNING: atlas drop hook: {exc}")
 

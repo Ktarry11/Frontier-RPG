@@ -177,6 +177,10 @@ class Learned(RaidBoss):
         self.last = LAST.get(monster.name) if last else None
         super().__init__(engine, monster)
         self.risen = 0
+        if self.last:
+            self.NORMAL = {"back": self.last["health"], "power": self.last["power"], "more": self.last["more"]}
+            self.ATLAS = ((self.last["name"], "The first time it falls, it gets up again with {pct:back} of its health. From then on everyone takes {dmg:power} "
+                           + self.last["school"].capitalize() + " damage every turn, and {dmg:more} more each turn after."),)
 
     def scale_kit(self):
         pass
@@ -205,6 +209,8 @@ class Learned(RaidBoss):
         self.boss.current_health = max(1, int(self.boss.max_health * self.last["health"]))
         self.boss.is_defeated = False
         self.risen = 1
+        from world import atlas
+        atlas.on_mechanic(self.engine, self.boss, self.last["name"])
         self.say(self.last["up"])
         warn(self.engine, "raid_last", f"{self.last['name']}: {self.last['job']}")
         return True
