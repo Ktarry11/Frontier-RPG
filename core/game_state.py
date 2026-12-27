@@ -279,6 +279,7 @@ class GameStateManager:
         write anywhere.
         """
         self.current_save_file = None
+        self.states[GameState.CHARACTER_CREATION].start_fresh()
 
     def _remember_slot(self, filename):
         """Which save file this session is playing.

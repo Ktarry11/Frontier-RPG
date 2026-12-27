@@ -41,6 +41,9 @@ SPRITE_DIR = Path(__file__).parent / "assets" / "creatures"
 REDRAWS = {'caelora_cs21', 'aurelion_dungeons_au1'}   # AU1 redraws HB1's Skrrath and Coldhearth
 
 SHEETS = {
+    # ---- the last bosses who were wearing somebody else's picture (docs/t1_boss_art_prompts.md, T1A and T1B, Kyle's art 27 Dec 2026)
+    't1_bosses_a': ['t1_old_ironshell', 't1_grix_fullbore', 't1_front_tree', 't1_maud_varrow', 't1_bazzalan', 't1_stand_in', 't1_cuckoo', 't1_held_breath', 't1_velaxis', 't1_atiesh', 't1_mother_tarn', 't1_arugal', 't1_ardenne', 't1_no_penny', 't1_perenolde', 't1_postmaster', 't1_pressed', 't1_blossom', 't1_big_one', 't1_khan', 't1_harbormaster', 't1_fayre', 't1_sallow', 't1_cloth'],
+    't1_bosses_b': ['t1_serpentis', 't1_astronomer', 't1_better', 't1_step', 't1_wet_fathom', 't1_ahnthera', 't1_bishop', 't1_chorus'],
     'hush_kw5': ['kw_white_ram', 'kw_listening_hound', 'kw_feeler_bird', 'kw_whisker_bear', 'kw_listening_crab', 'kw_pale_mole', 'kw_lamp_miner', 'kw_bell_knight', 'kw_lamp_golem', 'kw_listener', 'kw_lamp_keeper', 'kw_mouth'],
     'hush_tints': ['kw_thunderfoot', 'kw_far_hound', 'kw_ninth_hound', 'kw_table_for_eight', 'kw_barrel_crab', 'kw_milk_crawler', 'kw_one_who_answers', 'kw_learned_its_name', 'kw_oil_miner', 'kw_unlit_watch', 'kw_last_lamp', 'kw_milk_got_up', 'kw_curdled_drip'],
     # ---- the Tallows and the Hush (docs/underdark_expansion_art_prompts.md, KW5, Kyle's art 25 Dec 2026), and what's tinted from it
@@ -53,13 +56,13 @@ SHEETS = {
     'painted_dark_tints': ['pd_red_miner', 'pd_ochre_ram', 'pd_blue_moth', 'pd_first_drawing', 'pd_second_light'],  # a hidden level's paintings: five old pictures done in earth colors (26 Dec 2026)
     'round_road_rr2': ['rr_raccoon_dog', 'rr_river_imp', 'rr_white_fox', 'rr_mountain_goblin', 'rr_serow', 'rr_moss_boar', 'rr_macaque', 'rr_salamander', 'rr_centipede', 'rr_hornet', 'rr_three_crow', 'rr_walking_lantern', 'rr_umbrella', 'rr_sandal_beast', 'rr_long_neck', 'rr_hag', 'rr_mist_pilgrim', 'rr_cedar_stump', 'rr_boss_open_mouth', 'rr_boss_shut_mouth', 'rr_boss_bundles', 'rr_boss_bell', 'rr_boss_staffs', 'rr_boss_carp'],  # Kyle's sheet RR2, 26 Dec 2026
     'round_road_tints': ['rr_bundle', 'rr_daughter', 'rr_deep_salamander', 'rr_heading_home', 'rr_nearly_there', 'rr_night_crow', 'rr_night_lantern', 'rr_rain_child', 'rr_sold_you_that', 'rr_temple_lantern', 'rr_the_road', 'rr_turned_round', 'rr_whirl_imp'],  # thirteen of them in other colors (tools/slice_round_road.py)
-    'colorless_tints': ['cc_paled_stag', 'cc_washed_wolf', 'cc_grey_owl', 'cc_chalk_hare', 'cc_flint_back', 'cc_madder_root', 'cc_red_picker', 'cc_weld_bee', 'cc_straw_man', 'cc_woad_raider', 'cc_blue_heron', 'cc_runoff', 'cc_drowned_dyer', 'cc_nobody', 'cc_rare_stag', 'cc_rare_moth', 'cc_rare_rook', 'cc_vat_hand', 'cc_bleached_guard', 'cc_lint', 'cc_loom_spider', 'cc_boss_red_vat', 'cc_boss_mordant', 'cc_boss_orrin', 'cc_boss_vell', 'cc_boss_cloth', 'cc_boss_moth', 'cc_boss_hare', 'cc_boss_ochre', 'cc_ochre_digger', 'cc_warren_hare', 'cc_boss_fuller', 'cc_boss_linen', 'cc_fuller_hand'],  # tools/colorless_art.py
+    'colorless_tints': ['cc_paled_stag', 'cc_washed_wolf', 'cc_grey_owl', 'cc_chalk_hare', 'cc_flint_back', 'cc_madder_root', 'cc_red_picker', 'cc_weld_bee', 'cc_straw_man', 'cc_woad_raider', 'cc_blue_heron', 'cc_runoff', 'cc_drowned_dyer', 'cc_nobody', 'cc_rare_stag', 'cc_rare_moth', 'cc_rare_rook', 'cc_vat_hand', 'cc_bleached_guard', 'cc_lint', 'cc_loom_spider', 'cc_boss_red_vat', 'cc_boss_mordant', 'cc_boss_orrin', 'cc_boss_vell', 'cc_boss_moth', 'cc_boss_hare', 'cc_boss_ochre', 'cc_ochre_digger', 'cc_warren_hare', 'cc_boss_fuller', 'cc_boss_linen', 'cc_fuller_hand'],  # tools/colorless_art.py
     'petrified_tints': ['pt_fin', 'pt_hammer', 'pt_gurnard', 'pt_ray', 'pt_crab', 'pt_eel', 'pt_jelly', 'pt_polyp', 'pt_octopus', 'pt_turtle', 'pt_gull', 'pt_breaker', 'pt_sailor', 'pt_krait', 'pt_lantern', 'pt_hagfish', 'pt_diver', 'pt_rare_ray', 'pt_rare_crab', 'pt_rare_shark', 'pt_boss_grouper', 'pt_boss_urchin', 'pt_boss_anchor', 'pt_boss_lamp', 'pt_boss_whirl', 'pt_boss_tide', 'pt_boss_moon'],  # tools/petrified_art.py
-    'erythra_tints': ['ey_bear', 'ey_beetle', 'ey_boss_foreman', 'ey_boss_january', 'ey_boss_knock', 'ey_boss_madam', 'ey_boss_pressed', 'ey_boss_shovel', 'ey_boss_soot', 'ey_boss_white', 'ey_drift', 'ey_fox', 'ey_hare', 'ey_melt', 'ey_mole', 'ey_moth', 'ey_owl', 'ey_presser', 'ey_rare_bear', 'ey_rare_engine', 'ey_rare_fox', 'ey_shoveller', 'ey_soot_mole', 'ey_soot_moth', 'ey_stag', 'ey_white_stag', 'ey_white_walker', 'ey_white_wolf', 'ey_wing_flake', 'ey_wing_quiet', 'ey_wing_still', 'ey_wolf'],  # tools/erythra_art.py
-    'under_tints': ['un_boss_dark', 'un_boss_eater', 'un_boss_hand', 'un_boss_herd', 'un_boss_khan', 'un_boss_sergeant', 'un_boss_twins', 'un_boss_well', 'un_centaur', 'un_crocolisk', 'un_geomancer', 'un_grunt', 'un_hyena', 'un_kodo', 'un_lizard', 'un_quilboar', 'un_raptor', 'un_rare_kodo', 'un_rare_raptor', 'un_rare_roc', 'un_scorpion', 'un_snuffer', 'un_vulture', 'un_wing_feet', 'un_wing_sun'],
-    'bone_tints': ['bn_bat', 'bn_beetle', 'bn_boss_ache', 'bn_boss_better', 'bn_boss_ear', 'bn_boss_knuckle', 'bn_boss_red', 'bn_boss_splint', 'bn_crab', 'bn_eel', 'bn_goat', 'bn_golem', 'bn_grub', 'bn_hyena', 'bn_knitter', 'bn_marrow_ooze', 'bn_rare_hyena', 'bn_rare_splinter', 'bn_rare_vulture', 'bn_rattler', 'bn_spider', 'bn_stag', 'bn_vulture', 'bn_wing_dream', 'bn_wing_hand'],
-    'drowned_tints': ['dn_answer_boss', 'dn_bell_boss', 'dn_bishop_boss', 'dn_choir_boss', 'dn_chorister', 'dn_copper_golem', 'dn_crow', 'dn_dummy', 'dn_eel', 'dn_gargoyle', 'dn_gull', 'dn_gutter_rat', 'dn_hat_boss', 'dn_jelly', 'dn_lamp', 'dn_mason', 'dn_organ_boss', 'dn_parishioner', 'dn_pike', 'dn_rare_cock', 'dn_rare_heron', 'dn_rare_kraken', 'dn_sexton_boss', 'dn_slate_golem', 'dn_stair_boss', 'dn_stone_boss', 'dn_warden'],
-    'upside_tints': ['ud_bark_beetle', 'ud_root_crawler', 'ud_sky_mole', 'ud_squirrel', 'ud_burrow_owl', 'ud_ground_bat', 'ud_root_stag', 'ud_moss_boar', 'ud_spider', 'ud_sprite', 'ud_treant', 'ud_strangler', 'ud_netter', 'ud_cloud_ray', 'ud_leaf_mite', 'ud_rare_fox', 'ud_rare_moth', 'ud_rare_tortoise', 'ud_boss_squirrel', 'ud_boss_owl', 'ud_boss_netter', 'ud_boss_hollow', 'ud_boss_eater', 'ud_boss_mole', 'ud_boss_puddle', 'ud_newt', 'ud_boss_seed', 'ud_cabbage', 'ud_shadow', 'ud_boss_star', 'ud_crown_guard', 'ud_petal'],  # tools/upside_art.py
+    'erythra_tints': ['ey_bear', 'ey_beetle', 'ey_boss_foreman', 'ey_boss_january', 'ey_boss_knock', 'ey_boss_madam', 'ey_boss_shovel', 'ey_boss_soot', 'ey_boss_white', 'ey_drift', 'ey_fox', 'ey_hare', 'ey_melt', 'ey_mole', 'ey_moth', 'ey_owl', 'ey_presser', 'ey_rare_bear', 'ey_rare_engine', 'ey_rare_fox', 'ey_shoveller', 'ey_soot_mole', 'ey_soot_moth', 'ey_stag', 'ey_white_stag', 'ey_white_walker', 'ey_white_wolf', 'ey_wing_flake', 'ey_wing_quiet', 'ey_wing_still', 'ey_wolf'],  # tools/erythra_art.py
+    'under_tints': ['un_boss_dark', 'un_boss_eater', 'un_boss_hand', 'un_boss_herd', 'un_boss_sergeant', 'un_boss_twins', 'un_boss_well', 'un_centaur', 'un_crocolisk', 'un_geomancer', 'un_grunt', 'un_hyena', 'un_kodo', 'un_lizard', 'un_quilboar', 'un_raptor', 'un_rare_kodo', 'un_rare_raptor', 'un_rare_roc', 'un_scorpion', 'un_snuffer', 'un_vulture', 'un_wing_feet', 'un_wing_sun'],
+    'bone_tints': ['bn_bat', 'bn_beetle', 'bn_boss_ache', 'bn_boss_ear', 'bn_boss_knuckle', 'bn_boss_red', 'bn_boss_splint', 'bn_crab', 'bn_eel', 'bn_goat', 'bn_golem', 'bn_grub', 'bn_hyena', 'bn_knitter', 'bn_marrow_ooze', 'bn_rare_hyena', 'bn_rare_splinter', 'bn_rare_vulture', 'bn_rattler', 'bn_spider', 'bn_stag', 'bn_vulture', 'bn_wing_dream', 'bn_wing_hand'],
+    'drowned_tints': ['dn_answer_boss', 'dn_bell_boss', 'dn_choir_boss', 'dn_chorister', 'dn_copper_golem', 'dn_crow', 'dn_dummy', 'dn_eel', 'dn_gargoyle', 'dn_gull', 'dn_gutter_rat', 'dn_hat_boss', 'dn_jelly', 'dn_lamp', 'dn_mason', 'dn_organ_boss', 'dn_parishioner', 'dn_pike', 'dn_rare_cock', 'dn_rare_heron', 'dn_rare_kraken', 'dn_sexton_boss', 'dn_slate_golem', 'dn_stair_boss', 'dn_stone_boss', 'dn_warden'],
+    'upside_tints': ['ud_bark_beetle', 'ud_root_crawler', 'ud_sky_mole', 'ud_squirrel', 'ud_burrow_owl', 'ud_ground_bat', 'ud_root_stag', 'ud_moss_boar', 'ud_spider', 'ud_sprite', 'ud_treant', 'ud_strangler', 'ud_netter', 'ud_cloud_ray', 'ud_leaf_mite', 'ud_rare_fox', 'ud_rare_moth', 'ud_rare_tortoise', 'ud_boss_squirrel', 'ud_boss_owl', 'ud_boss_netter', 'ud_boss_hollow', 'ud_boss_mole', 'ud_boss_puddle', 'ud_newt', 'ud_boss_seed', 'ud_cabbage', 'ud_shadow', 'ud_boss_star', 'ud_crown_guard', 'ud_petal'],  # tools/upside_art.py
     'old_light_tints': ['ol_flamingo', 'ol_reflection', 'ol_salt_golem', 'ol_salt_keeper'],  # the Salt Mirror and the Red Lagoon: four old pictures in new colors
     'tallows_tints': ['kw_old_drizzle', 'kw_bee_in_charge', 'kw_captain_pinch', 'kw_forty_winks', 'kw_poured_guard', 'kw_bad_batch', 'kw_batch_wax', 'kw_last_inch', 'kw_cold_stub', 'kw_smoulder', 'kw_smoke_stayed', 'kw_draft_soot', 'kw_cold_runoff'],
     # ---- the dead trolls under Jintha'Alor, tinted from the trolls and ghosts we had (25 Dec 2026)
@@ -447,7 +450,7 @@ _RULES = [
     (r"^The\ Big\ Shovel$", "ey_boss_shovel"),
     (r"^The\ White\ That\ Got\ In$", "ey_boss_white"),
     (r"^Madam\ Merrick,\ Who\ Owns\ the\ Warm$", "ey_boss_madam"),
-    (r"^What\ They\ Pressed$", "ey_boss_pressed"),
+    (r"^What\ They\ Pressed$", "t1_pressed"),
     (r"^The\ Knock$", "ey_boss_knock"),
     (r"^Moth\ in\ the\ Flue$", "ey_soot_moth"),
     (r"^Chimney\ Mole$", "ey_soot_mole"),
@@ -478,7 +481,7 @@ _RULES = [
     (r"^Sergeant\ Ruk,\ Still\ at\ His\ Post$", "un_boss_sergeant"),
     (r"^The\ Two\ Who\ Fell\ Together$", "un_boss_twins"),
     (r"^What\ Eats\ the\ Lamps$", "un_boss_eater"),
-    (r"^The\ Khan\ Underfoot$", "un_boss_khan"),
+    (r"^The\ Khan\ Underfoot$", "t1_khan"),
     (r"^The\ First\ Dark$", "un_boss_dark"),
     (r"^Blind\ Crocolisk$", "un_crocolisk"),
     (r"^Scorpion\ on\ the\ Steps$", "un_scorpion"),
@@ -514,7 +517,7 @@ _RULES = [
     (r"^The\ Red,\ Coming\ Back$", "bn_boss_red"),
     (r"^What\ Knits\ at\ Night$", "bn_knitter"),
     (r"^Doctor\ Achterberg,\ Who\ Set\ the\ Leg$", "hin_fallen_doctor"),
-    (r"^What's\ Making\ Him\ Better$", "bn_boss_better"),
+    (r"^What's\ Making\ Him\ Better$", "t1_better"),
     (r"^The\ Ache$", "bn_boss_ache"),
     (r"^Wax\ Mite$", "wt_sap_ooze"),
     (r"^Bat\ With\ Very\ Good\ Hearing$", "bn_bat"),
@@ -548,7 +551,7 @@ _RULES = [
     (r"^The\ Choir,\ All\ Breathing\ In$", "dn_choir_boss"),
     (r"^The\ Organ\ With\ the\ River\ in\ It$", "dn_organ_boss"),
     (r"^The\ Sexton\ Who\ Dug\ Up$", "dn_sexton_boss"),
-    (r"^The\ Bishop\ Who's\ Building\ a\ Stair$", "dn_bishop_boss"),
+    (r"^The\ Bishop\ Who's\ Building\ a\ Stair$", "t1_bishop"),
     (r"^Whoever's\ Been\ Answering$", "dn_answer_boss"),
     (r"^Moth\ in\ the\ Winter\ Coats$", "wt_leafwing_moth"),
     (r"^Dressmaker's\ Dummy$", "dn_dummy"),
@@ -584,7 +587,7 @@ _RULES = [
     (r"^The\ Owl\ Who\ Sleeps\ Standing\ Up$", "ud_boss_owl"),
     (r"^Puddle\ That\ Fell\ In$", "ud_boss_puddle"),
     (r"^The\ Star\-Moss$", "ud_boss_star"),
-    (r"^What's\ Eating\ the\ Blossom$", "ud_boss_eater"),
+    (r"^What's\ Eating\ the\ Blossom$", "t1_blossom"),
     (r"^The\ Squirrel\ Who\ Remembers\ Where$", "ud_boss_squirrel"),
     (r"^Squirrel\ on\ Guard$", "ud_squirrel"),
     (r"^Weevil\ in\ the\ Stores$", "ud_leaf_mite"),
@@ -656,7 +659,7 @@ _RULES = [
     (r"^The\ Mordant$", "cc_boss_mordant"),
     (r"^Blue\-Handed\ Orrin$", "cc_boss_orrin"),
     (r"^Isaure\ Vell,\ Master\ Dyer$", "cc_boss_vell"),
-    (r"^The\ Cloth\ of\ Every\ Color$", "cc_boss_cloth"),
+    (r"^The\ Cloth\ of\ Every\ Color$", "t1_cloth"),
     (r"^The\ Moth\ That\ Found\ It$", "cc_boss_moth"),
     (r"^Warren\ Hare$", "cc_warren_hare"),
     (r"^Chalk\ Sentry$", "cc_flint_back"),
@@ -5781,7 +5784,46 @@ def _raid_sprites():
     return _RAID_SPRITES
 
 
+#: who wears which of T1A and T1B. By the whole name, and asked before anything else
+LAST_BOSSES = {
+    'Old Ironshell': 't1_old_ironshell',
+    'Chief Engineer Grix Fullbore': 't1_grix_fullbore',
+    'The Front Tree, Holding On': 't1_front_tree',
+    'Crew-Boss Maud Varrow': 't1_maud_varrow',
+    'Bazzalan': 't1_bazzalan',
+    'The Stand-In': 't1_stand_in',
+    "The Cuckoo, Who's Been Fed": 't1_cuckoo',
+    'The Held Breath': 't1_held_breath',
+    'Matriarch Velaxis': 't1_velaxis',
+    'Archmage Atiesh': 't1_atiesh',
+    'Old Mother Tarn, Who Wants It Back': 't1_mother_tarn',
+    'Archmage Arugal': 't1_arugal',
+    'Founder Casimir Ardenne': 't1_ardenne',
+    'The Wish With No Penny': 't1_no_penny',
+    'Baron Aliden Perenolde': 't1_perenolde',
+    'The Postmaster General': 't1_postmaster',
+    'What They Pressed': 't1_pressed',
+    "What's Eating the Blossom": 't1_blossom',
+    'The Big One, Listening': 't1_big_one',
+    'The Khan Underfoot': 't1_khan',
+    'The Harbormaster, Still Signing Them In': 't1_harbormaster',
+    'Director Fayre, Who Only Does Fine': 't1_fayre',
+    'Rear Admiral Corvina Sallow': 't1_sallow',
+    'The Cloth of Every Color': 't1_cloth',
+    'Lord Serpentis': 't1_serpentis',
+    'The Astronomer Royal, Still Counting': 't1_astronomer',
+    "What's Making Him Better": 't1_better',
+    'Step Nine Thousand and One': 't1_step',
+    'The Last Wet Fathom': 't1_wet_fathom',
+    "Hive-Mother Ahn'thera": 't1_ahnthera',
+    "The Bishop Who's Building a Stair": 't1_bishop',
+    'The Chorus of Nine': 't1_chorus',
+}
+
+
 def _sprite_for(name, template=None):
+    if name in LAST_BOSSES:
+        return LAST_BOSSES[name]
     if name in _UNMAPPED_SPRITES:
         return _UNMAPPED_SPRITES[name]
     if name in _raid_sprites():

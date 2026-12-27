@@ -179,7 +179,7 @@ QUESTS = [
       "I found the house. I'd only got a drawing to go by, it's my grandmother's grandmother's, and she'd done it from memory when she was very old. There's a blue door, and there's a cat on the wall. I'd always thought that she'd made up the cat.\n\n"
       "It's carved there. It's part of the wall. It's got an ear missing, and she'd drawn it with the ear missing. I sat on that step until the tide came in over my boots, and nobody troubled me, but there are people still walking up and down that street in their best clothes, and they haven't got any faces, and I don't think that they know that they're dead. Somebody ought to see them home. I tried to do it myself. One of them stopped and looked at me, and I think that she'd got my nose.",
       [kill("Promenade Noble", 6, "east_azshara"), kill("Promenade Handmaiden", 6, "east_azshara"), boss("The Weeping Duchess", "east_azshara")],
-      "Be polite to them. They were always very particular about that.",
+      "Mind your manners with them. They were always very particular about that.",
       "There's nobody left on it. It's only a street now, with weed on it, and there's a crab living in the baker's.\n\nI painted the door. I brought the paint all the way down from home. It won't last the winter, in that water, but I'll be back in the spring. I've done the cat as well.", None, POOL="bluedoor"),
     # ------------------------------------------------------------------------------------------------ grass, stone and salt
     q("aigerim_fire", "Grass After Fire", "ws_aigerim", "west_steppes", 56, 1,

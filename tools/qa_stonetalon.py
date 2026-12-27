@@ -110,7 +110,9 @@ def main():
     check(links.get(ES.TRUNK, {}).get(ES.T_UP, ("",))[0] == ES.CROWN, "the trunk's top doesn't lead onto the crown")
     check(links.get(ES.CROWN, {}).get(ES.C_IN, ("",))[0] == ES.TRUNK, "the crown has no way back down the trunk")
     check(links.get(ES.CROWN, {}).get(ES.C_OUT, ("",))[0] == "Stonetalon West", "the crown's far end goes nowhere")
-    into_crown = [z for z, d in links.items() for v in d.values() if v[0] == ES.CROWN and z != ES.TRUNK]
+    from world.mythic import WINGS as _W
+    WINGS = {w["zone"] for w in _W.values()}
+    into_crown = [z for z, d in links.items() for v in d.values() if v[0] == ES.CROWN and z != ES.TRUNK and z not in WINGS]      # a mythic wing hangs off the crown, and it isn't a way in
     check(not into_crown, f"a way into the crown that skips the trunk: {into_crown}")
     pools = json.loads((ROOT / "data/loot/stonetalon_boss_loot.json").read_text(encoding="utf-8"))
     for key in ("trunk", "crown"):

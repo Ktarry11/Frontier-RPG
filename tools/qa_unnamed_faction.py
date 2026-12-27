@@ -66,6 +66,8 @@ def tags(C, ident):
 def wants(spec):
     """What a spec wants, from its role and stat template (spec_gear.json)."""
     role, tpl = spec["role"], spec["stat_template"]
+    if role == "tank" and tpl == "spi_healer":              # the Leviathan holds on spirit, in cloth, and wears what a healer does
+        return {"tank", "healer"}
     if role in ("tank", "healer"):
         return {role}
     if tpl == "int_caster":

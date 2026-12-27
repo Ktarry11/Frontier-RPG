@@ -53,6 +53,7 @@ def main():
     ss.save_dir.mkdir(exist_ok=True)
 
     def make(name, cls):
+        sm.begin_new_character()                 # what the menu's New Character does
         sm.transition_to(GS.CHARACTER_CREATION)
         mk.screen.fill((0, 0, 0))
         sm.render(mk.screen)

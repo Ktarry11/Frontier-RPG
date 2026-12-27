@@ -2,6 +2,8 @@
 
 Kyle: "Give me needed art prompts outdated. For everything T1", and before that: "we don't need that many more props or tiles or sprites except main bosses". Every dungeon's last boss was checked (`creature_sprites.py`): these are the ones that borrow another creature's picture or are an old picture in other colors. Slice as T1A (6 x 4) and T1B (4 x 3).
 
+All 36 are painted. Four of the raid bosses (The Counterpart, The Drowning Hand, Shadow of Tethys, The Choir of Elders) already had paintings of their own in `data/raids/raid_sprites.json`, which the check did not read, so those keep the old ones.
+
 ## T1A (24)
 
 ```

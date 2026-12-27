@@ -51,7 +51,7 @@ ROSTER = {
     "The Mordant": _m("elemental_bruiser", 46, 46, "cc_boss_mordant", "boss", "nature", ["Eats Through Your Glove", "Burns", "Sharp Smell"], VATS, 2.5),
     "Blue-Handed Orrin": _m("humanoid_caster", 46, 46, "cc_boss_orrin", "boss", "frost", ["Pushes You Down With the Pole", "Cold to the Elbow", "Doesn't Hear You"], VATS, 2.5),
     "Isaure Vell, Master Dyer": _m("humanoid_caster", 47, 47, "cc_boss_vell", "boss", "shadow", ["Bodkin", "Loose End", "Won't Look Round"], VATS, 2.6),
-    "The Cloth of Every Color": _m("elemental_caster", 47, 47, "cc_boss_cloth", "boss", "arcane", ["Yard After Yard", "Lies Down on You", "Every Color but Yours"], VATS, 2.8),
+    "The Cloth of Every Color": _m("elemental_caster", 47, 47, "t1_cloth", "boss", "arcane", ["Yard After Yard", "Lies Down on You", "Every Color but Yours"], VATS, 2.8),
     "The Moth That Found It": _m("vermin_sneaky", 47, 47, "cc_boss_moth", "boss", "nature", ["Wing Like a Slammed Shutter", "Chews", "Flaps at the Lamp"], VATS, 2.7),
     # ---------------------------------------------------------------- the caves
     "Warren Hare": _m("beast_fast", 44, 45, "cc_warren_hare", "beast", "physical", ["Both Back Feet", "Round the Corner", "Nips"], WARREN),

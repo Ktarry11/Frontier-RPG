@@ -51,7 +51,7 @@ ROSTER = {
     "The Red, Coming Back": _m("elemental_bruiser", 50, 50, "bn_boss_red", "boss", "nature", ["Slow and Warm", "Goes Over Your Head", "Pulse"], LONG, 2.5),
     "What Knits at Night": _m("vermin_sneaky", 50, 50, "bn_knitter", "boss", "physical", ["Knit", "Bone Needle", "Counts Under Its Breath"], LONG, 2.6),
     "Doctor Achterberg, Who Set the Leg": _m("humanoid_caster", 50, 50, "hin_fallen_doctor", "boss", "holy", ["Reflex Hammer", "Very Clean Hands", "Notes in the Margin"], LONG, 2.6),
-    "What's Making Him Better": _m("elemental_bruiser", 50, 50, "bn_boss_better", "boss", "nature", ["New Bone", "Heals Over You", "Up He Gets"], LONG, 2.8),
+    "What's Making Him Better": _m("elemental_bruiser", 50, 50, "t1_better", "boss", "nature", ["New Bone", "Heals Over You", "Up He Gets"], LONG, 2.8),
     "The Ache": _m("elemental_caster", 50, 50, "bn_boss_ache", "boss", "frost", ["Damp", "Three in the Morning", "Right in the Joint"], LONG, 2.7),
     # ---------------------------------------------------------------- the caves
     "Wax Mite": _m("vermin_sneaky", 47, 48, "wt_sap_ooze", "beast", "nature", ["Sticky", "Crawls In", "Itches"], EAR),

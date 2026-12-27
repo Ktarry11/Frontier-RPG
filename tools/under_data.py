@@ -46,7 +46,7 @@ ROSTER = {
     "Sergeant Ruk, Still at His Post": _m("undead_warrior", 40, 40, "un_boss_sergeant", "boss", "fire", ["Grapeshot", "Butt of the Gun", "Holds the Line"], EMBERS, 2.5),
     "The Two Who Fell Together": _m("vermin_sneaky", 40, 40, "un_boss_twins", "boss", "nature", ["This One", "The Other One", "All Eight at Once"], EMBERS, 2.6),
     "What Eats the Lamps": _m("elemental_caster", 40, 40, "un_boss_eater", "boss", "fire", ["Needle Teeth", "Hangs Out Its Light", "Gulp"], EMBERS, 2.6),
-    "The Khan Underfoot": _m("humanoid_warrior", 40, 40, "un_boss_khan", "boss", "shadow", ["Long Axe", "Heel", "Knows Where You'll Step"], EMBERS, 2.8),
+    "The Khan Underfoot": _m("humanoid_warrior", 40, 40, "t1_khan", "boss", "shadow", ["Long Axe", "Heel", "Knows Where You'll Step"], EMBERS, 2.8),
     "The First Dark": _m("elemental_caster", 40, 40, "un_boss_dark", "boss", "shadow", ["Looks", "Looks Again", "Folds Over You"], EMBERS, 2.7),
     # ---------------------------------------------------------------- the caves
     "Blind Crocolisk": _m("beast_large", 37, 38, "un_crocolisk", "beast", "frost", ["Jaws", "Waits", "Rolls"], DEEP),

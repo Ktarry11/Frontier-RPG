@@ -50,7 +50,7 @@ ROSTER = {
     "The Big Shovel": _m("elemental_bruiser", 30, 30, "ey_boss_shovel", "boss", "physical", ["Saw Blade", "Other Saw Blade", "Full Steam"], WORKS, 2.5),
     "The White That Got In": _m("elemental_caster", 30, 30, "ey_boss_white", "boss", "frost", ["Bites Clean Through", "Cold Off Its Back", "Makes Itself at Home"], WORKS, 2.6),
     "Madam Merrick, Who Owns the Warm": _m("humanoid_caster", 30, 30, "ey_boss_madam", "boss", "frost", ["Cold Look", "Small Print", "Pulls Her Furs Round Her"], WORKS, 2.6),
-    "What They Pressed": _m("elemental_bruiser", 30, 30, "ey_boss_pressed", "boss", "fire", ["Hot Hand", "Sticks to You", "Wants to Be Snow"], WORKS, 2.8),
+    "What They Pressed": _m("elemental_bruiser", 30, 30, "t1_pressed", "boss", "fire", ["Hot Hand", "Sticks to You", "Wants to Be Snow"], WORKS, 2.8),
     "The Knock": _m("elemental_caster", 30, 30, "ey_boss_knock", "boss", "nature", ["Bright", "Loud", "Bright Again"], WORKS, 2.7),
     # ---------------------------------------------------------------- the caves
     "Moth in the Flue": _m("beast_fast", 27, 28, "ey_soot_moth", "beast", "shadow", ["Sooty Wings", "In Your Face", "All at Once"], FLUE),
@@ -112,9 +112,9 @@ TOWN = dict(
     map=TW, inn="ery_innkeeper", trainers={"ery_orc": ["skinning", "leatherworking"], "ery_undead": ["alchemy"], "ery_tauren": ["herbalism"], "ery_runner": ["tailoring"]},
     box=("mailbox_ery_innkeeper", (96, 131), "assets/tiles/market/props/mailbox_orc.png", "It's a mailbox. Somebody's knitted it a hat, and there's a small heap of red snow on the hat."),
     vendors={
-        "ery_innkeeper": ("Innkeeper Leocadia Thorn", "human", "female", 34, "down", 28, False, ["meal_river_fish", "drink_spring_flask", "spiced_wine", "mushroom_broth", "cook_flour", "cook_honey", "cook_water", "salt"],
+        "ery_innkeeper": ("Innkeeper Leocadia Thorn", "human", "female", 34, "down", 28, False, ["meal_river_fish", "drink_spring_flask", "spiced_stew", "cook_flour", "cook_honey", "cook_water", "salt"],
                           "Come in, and shake it off on the mat. You needn't bother with a fire, we've only got the one, and it's for looking at. Put your bed up against the north wall, it's got nine feet of snow on the other side of it, and you'll sleep like a baby. I can bind your hearth here, if you want."),
-        "ery_shop": ("Casimir Dole, Dry Goods", "human", "male", 28, "left", 28, False, ["healing_potion_greater", "mana_potion_greater", "parchment", "vial_empty", "broadhead_arrows", "quarrel_bolts", "beast_lure"],
+        "ery_shop": ("Casimir Dole, Dry Goods", "human", "male", 28, "left", 28, False, ["healing_potion_superior", "mana_potion_superior", "parchment", "vial_empty", "broadhead_arrows", "quarrel_bolts", "beast_lure"],
                      "It's all dry. That's the joke, and I've been making it for eleven years. I've got gloves that nobody's bought since my father's time. I'd sold four pairs by last Friday. I ought to be pleased about that, and I'm not."),
         "ery_smith": ("Brannoch Underhearth, Smith", "dwarf", "male", 14, "left", 28, True, ["whetstone", "flux_weak", "coal"],
                       "You'll never get a better quench than that stuff. You put a hot blade in it, and it doesn't scream, it sighs. I came here for a week to try it. My wife's sent me a letter asking which week I'd meant."),

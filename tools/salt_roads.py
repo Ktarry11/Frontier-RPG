@@ -94,7 +94,7 @@ QUESTS = [
       "You can smell it already, can't you? No, neither can I. I keep on thinking that I can.",
       "Well, there it is. It hasn't risen. It's about the weight of a boot.\n\nI gave the Steward the first slice. She put butter on it, and she stood there chewing, and she looked out at the snow. She said, 'That's summer, that is.' She had to go off and see to something.", None, POOL="loaf"),
     q("ingrid_ration", "Steward Halvorsen's Day Off", "kw_steward", "kindlewatch", 34, 3,
-      "I'm the one who decides who gets coal. I've done it every morning for four winters. I know who's got a baby, and who's got a cough, and who'll tell me that they're fine when they're not. I've never got it wrong. I've never once slept past four, either.\n\n"
+      "I'm the one who decides who gets coal. I've done it every morning for four winters. I know who's got a baby, and who's got a cough, and who'll tell me that they're fine when they're not. I've never got it wrong. I've not slept past four, either.\n\n"
       "They had a meeting without me. They've told me that I'm having a day off, and that Gethin's doing the coal. I said no, and they'd hidden my boots. So I'm going skating. There's a frozen tarn up there past the terraces, I've looked at it every day and I've wanted to, and I've never said. There's a lynx that dens beside it, and the wraiths come down at noon. I don't suppose that you'd go up first?",
       [kill("Snowdrift Lynx", 5, "stonefallen"), kill("Breath Wraith", 6, "stonefallen")],
       "I used to be good. I was nine, but I was good.",

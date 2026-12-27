@@ -49,7 +49,7 @@ ROSTER = {
     "The Owl Who Sleeps Standing Up": _m("beast_large", 34, 34, "ud_boss_owl", "boss", "physical", ["Wing Across the Ear", "Talons", "You Woke It"], CROWN, 2.5),
     "Puddle That Fell In": _m("elemental_caster", 34, 34, "ud_boss_puddle", "boss", "frost", ["Slaps You", "Cold All Down Your Back", "Wants to Go Home"], CROWN, 2.5),
     "The Star-Moss": _m("elemental_bruiser", 34, 34, "ud_boss_star", "boss", "arcane", ["Glowing Fist", "Spores Like Sparks", "Thinks It's the Sky"], CROWN, 2.6),
-    "What's Eating the Blossom": _m("beast_large", 34, 34, "ud_boss_eater", "boss", "nature", ["Mouth All the Way Round", "Sticky", "Room for One More"], CROWN, 2.8),
+    "What's Eating the Blossom": _m("beast_large", 34, 34, "t1_blossom", "boss", "nature", ["Mouth All the Way Round", "Sticky", "Room for One More"], CROWN, 2.8),
     "The Squirrel Who Remembers Where": _m("beast_large", 34, 34, "ud_boss_squirrel", "boss", "physical", ["Tail Like a Broom", "Front Teeth", "It Was HERE"], CROWN, 2.7),
     # ---------------------------------------------------------------- the caves
     "Squirrel on Guard": _m("beast_fast", 31, 32, "ud_squirrel", "beast", "physical", ["Halt", "Hazelnut", "Chatters for Help"], LARDER),
