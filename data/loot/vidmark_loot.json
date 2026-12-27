@@ -1,0 +1,809 @@
+{
+  "_notes": "Vidmark's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/vidmark_data.py.",
+  "Old Halfacre": [
+    {
+      "name": "Yoke That He Wouldn't Wear",
+      "slot": "shoulder",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 41,
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 31
+      },
+      "armor_type": "plate",
+      "armor_value": 1015,
+      "stat_template": "str_physical",
+      "item_id": "vdm_yoke_that_he_wouldnt_wear"
+    },
+    {
+      "name": "Ox-Tail Lash",
+      "slot": "ranged",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 30,
+        "stamina": 30
+      },
+      "secondary_stats": {
+        "spell_power": 39
+      },
+      "weapon_damage_min": 213,
+      "weapon_damage_max": 289,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "vdm_ox_tail_lash"
+    },
+    {
+      "name": "Turf-Backed Bulwark",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 57
+      },
+      "armor_value": 1554,
+      "block_value": 181,
+      "stat_template": "str_physical",
+      "item_id": "vdm_turf_backed_bulwark",
+      "secondary_stats": {
+        "dodge_rating": 23,
+        "parry_rating": 19
+      }
+    },
+    {
+      "name": "Halfacre's Bell",
+      "slot": "neck",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 22,
+        "spirit": 22
+      },
+      "secondary_stats": {
+        "healing_power": 60
+      },
+      "stat_template": "spi_healer",
+      "item_id": "vdm_halfacres_bell"
+    }
+  ],
+  "The King of the Hares": [
+    {
+      "name": "Crown of Forty Points",
+      "slot": "head",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 53,
+        "stamina": 53
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 423,
+      "stat_template": "agi_physical",
+      "item_id": "vdm_crown_of_forty_points"
+    },
+    {
+      "name": "Lucky Back Foot",
+      "slot": "ring",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 38,
+        "agility": 38
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "vdm_lucky_back_foot"
+    },
+    {
+      "name": "Leaping Greaves",
+      "slot": "feet",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 43,
+        "stamina": 43
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 554,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "vdm_leaping_greaves"
+    },
+    {
+      "name": "Scepter Made of a Carrot",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "intellect": 50
+      },
+      "secondary_stats": {
+        "healing_power": 68,
+        "mp5": 5
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "vdm_scepter_made_of_a_carrot"
+    }
+  ],
+  "The Weather Itself": [
+    {
+      "name": "Rain on the One Side",
+      "slot": "back",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 23
+      },
+      "secondary_stats": {
+        "spell_power": 58,
+        "crit_chance_spell": 16
+      },
+      "armor_type": "cloth",
+      "armor_value": 153,
+      "stat_template": "int_caster",
+      "item_id": "vdm_rain_on_the_one_side"
+    },
+    {
+      "name": "Thunder-Shod Maul",
+      "slot": "two_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 81,
+        "stamina": 104
+      },
+      "secondary_stats": {
+        "defense_rating": 99,
+        "parry_rating": 61
+      },
+      "weapon_damage_min": 339,
+      "weapon_damage_max": 459,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "vdm_thunder_shod_maul"
+    },
+    {
+      "name": "Hail-Dented Hauberk",
+      "slot": "chest",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 44,
+        "intellect": 44
+      },
+      "secondary_stats": {
+        "attack_power": 75
+      },
+      "armor_type": "mail",
+      "armor_value": 800,
+      "stat_template": "agi_physical",
+      "item_id": "vdm_hail_dented_hauberk"
+    },
+    {
+      "name": "Clear Spell After",
+      "slot": "ring",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 38,
+        "stamina": 38
+      },
+      "secondary_stats": {},
+      "stat_template": "str_int_hybrid",
+      "item_id": "vdm_clear_spell_after"
+    }
+  ],
+  "Grimulf, Who Minds the Boot": [
+    {
+      "name": "Bootlace as Long as a Street",
+      "slot": "waist",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 43,
+        "agility": 43
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 346,
+      "stat_template": "agi_physical",
+      "item_id": "vdm_bootlace_as_long_as_a_street"
+    },
+    {
+      "name": "Heel-Iron",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "spirit": 23,
+        "intellect": 18
+      },
+      "secondary_stats": {
+        "healing_power": 101
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "vdm_heel_iron",
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Keys to Every Stair",
+      "slot": "neck",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 38
+      },
+      "secondary_stats": {
+        "defense_rating": 30,
+        "dodge_rating": 20
+      },
+      "stat_template": "str_physical",
+      "item_id": "vdm_keys_to_every_stair"
+    },
+    {
+      "name": "Hobnailed Stompers",
+      "slot": "feet",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 34,
+        "stamina": 43
+      },
+      "secondary_stats": {
+        "defense_rating": 25
+      },
+      "armor_type": "plate",
+      "armor_value": 831,
+      "stat_template": "str_physical",
+      "item_id": "vdm_hobnailed_stompers"
+    }
+  ],
+  "The Draft in His Knee": [
+    {
+      "name": "Door That Kept Slamming",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 69
+      },
+      "armor_value": 1554,
+      "block_value": 181,
+      "stat_template": "str_physical",
+      "item_id": "vdm_door_that_kept_slamming"
+    },
+    {
+      "name": "Whistling Sleeves",
+      "slot": "chest",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 49,
+        "stamina": 49
+      },
+      "secondary_stats": {
+        "spell_power": 63
+      },
+      "armor_type": "cloth",
+      "armor_value": 250,
+      "stat_template": "int_caster",
+      "item_id": "vdm_whistling_sleeves"
+    },
+    {
+      "name": "Knee-Joint Oil",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 71,
+        "mp5": 6
+      },
+      "stat_template": "spi_healer",
+      "item_id": "vdm_knee_joint_oil"
+    },
+    {
+      "name": "Bow Strung With the Wind",
+      "slot": "ranged",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 23,
+        "intellect": 23
+      },
+      "secondary_stats": {
+        "attack_power": 42,
+        "crit_chance_physical": 13
+      },
+      "weapon_damage_min": 213,
+      "weapon_damage_max": 289,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "vdm_bow_strung_with_the_wind"
+    }
+  ],
+  "Keeper Aldis of the Polish": [
+    {
+      "name": "Rag She Did It With",
+      "slot": "hands",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 25,
+        "spirit": 25
+      },
+      "secondary_stats": {
+        "healing_power": 68
+      },
+      "armor_type": "cloth",
+      "armor_value": 173,
+      "stat_template": "spi_healer",
+      "item_id": "vdm_rag_she_did_it_with"
+    },
+    {
+      "name": "Mirror-Bright Pauldrons",
+      "slot": "shoulder",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 53,
+        "stamina": 53
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 677,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "vdm_mirror_bright_pauldrons"
+    },
+    {
+      "name": "Staff of the Second Coat",
+      "slot": "two_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 221,
+        "mp5": 19
+      },
+      "weapon_damage_min": 138,
+      "weapon_damage_max": 187,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "vdm_staff_of_the_second_coat"
+    },
+    {
+      "name": "Ring Worn Smooth",
+      "slot": "ring",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 42
+      },
+      "secondary_stats": {
+        "defense_rating": 28,
+        "dodge_rating": 19
+      },
+      "stat_template": "str_physical",
+      "item_id": "vdm_ring_worn_smooth",
+      "identity": "tank_any",
+      "spread_role": "tank"
+    }
+  ],
+  "The Heart They Gave Him": [
+    {
+      "name": "Chip of the Red Granite",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 53,
+        "agility": 53
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "vdm_chip_of_the_red_granite"
+    },
+    {
+      "name": "Belt From Inside the Ribs",
+      "slot": "waist",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 34,
+        "stamina": 43
+      },
+      "secondary_stats": {
+        "defense_rating": 25
+      },
+      "armor_type": "plate",
+      "armor_value": 831,
+      "stat_template": "str_physical",
+      "item_id": "vdm_belt_from_inside_the_ribs"
+    },
+    {
+      "name": "Heartbeat Drumhead",
+      "slot": "legs",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 62,
+        "stamina": 62
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 500,
+      "stat_template": "agi_physical",
+      "item_id": "vdm_heartbeat_drumhead"
+    },
+    {
+      "name": "Red Pebble, Still Warm",
+      "slot": "neck",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 38,
+        "stamina": 38
+      },
+      "secondary_stats": {},
+      "stat_template": "str_int_hybrid",
+      "item_id": "vdm_red_pebble,_still_warm"
+    }
+  ],
+  "What He'd Rather You Didn't Know": [
+    {
+      "name": "Sword He Threw Away",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 32,
+        "stamina": 41
+      },
+      "secondary_stats": {
+        "defense_rating": 39,
+        "dodge_rating": 24
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "vdm_sword_he_threw_away"
+    },
+    {
+      "name": "Helm That Looked Back",
+      "slot": "head",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 42,
+        "dodge_rating": 28
+      },
+      "armor_type": "plate",
+      "armor_value": 1015,
+      "stat_template": "str_physical",
+      "item_id": "vdm_helm_that_looked_back"
+    },
+    {
+      "name": "Robe of the Plain Truth",
+      "slot": "chest",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 50
+      },
+      "secondary_stats": {
+        "healing_power": 84,
+        "mp5": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 250,
+      "stat_template": "spi_healer",
+      "item_id": "vdm_robe_of_the_plain_truth"
+    },
+    {
+      "name": "Boots for Getting Home In",
+      "slot": "feet",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 26,
+        "agility": 26
+      },
+      "secondary_stats": {
+        "attack_power": 48,
+        "crit_chance_physical": 14
+      },
+      "armor_type": "leather",
+      "armor_value": 346,
+      "stat_template": "agi_physical",
+      "item_id": "vdm_boots_for_getting_home_in"
+    }
+  ],
+  "What's Nesting in His Eye": [
+    {
+      "name": "Lash as Long as a Spear",
+      "slot": "two_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 91,
+        "stamina": 117
+      },
+      "secondary_stats": {
+        "defense_rating": 69
+      },
+      "weapon_damage_min": 339,
+      "weapon_damage_max": 459,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "vdm_lash_as_long_as_a_spear"
+    },
+    {
+      "name": "Tear-Duct Crystal",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 18,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "spell_power": 23
+      },
+      "stat_template": "int_caster",
+      "item_id": "vdm_tear_duct_crystal"
+    },
+    {
+      "name": "Bracers of the Best View",
+      "slot": "wrist",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 31,
+        "intellect": 31
+      },
+      "secondary_stats": {
+        "attack_power": 51
+      },
+      "armor_type": "mail",
+      "armor_value": 554,
+      "stat_template": "agi_physical",
+      "item_id": "vdm_bracers_of_the_best_view"
+    },
+    {
+      "name": "Nest-Down Leggings",
+      "slot": "legs",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 36,
+        "spirit": 36
+      },
+      "secondary_stats": {
+        "healing_power": 97
+      },
+      "armor_type": "cloth",
+      "armor_value": 250,
+      "stat_template": "spi_healer",
+      "item_id": "vdm_nest_down_leggings"
+    }
+  ],
+  "The Bear That She Let In": [
+    {
+      "name": "Rug, Still Warm",
+      "slot": "back",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 38
+      },
+      "secondary_stats": {
+        "defense_rating": 30,
+        "dodge_rating": 20
+      },
+      "armor_type": "leather",
+      "armor_value": 153,
+      "stat_template": "str_physical",
+      "item_id": "vdm_rug,_still_warm"
+    },
+    {
+      "name": "Claw That Knocked First",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 41,
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 31
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "vdm_claw_that_knocked_first"
+    },
+    {
+      "name": "Apron-String Sash",
+      "slot": "waist",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 34
+      },
+      "secondary_stats": {
+        "healing_power": 58,
+        "mp5": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 173,
+      "stat_template": "spi_healer",
+      "item_id": "vdm_apron_string_sash"
+    },
+    {
+      "name": "Honey-Paw Mitts",
+      "slot": "hands",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 43,
+        "agility": 43
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 346,
+      "stat_template": "agi_physical",
+      "item_id": "vdm_honey_paw_mitts"
+    }
+  ],
+  "The Stroke He Didn't Strike": [
+    {
+      "name": "Chisel, Held Ninety Years",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 32,
+        "agility": 32
+      },
+      "secondary_stats": {
+        "attack_power": 58,
+        "crit_chance_physical": 17
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "vdm_chisel,_held_ninety_years"
+    },
+    {
+      "name": "Mallet of the Next Stroke",
+      "slot": "two_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 71,
+        "stamina": 92
+      },
+      "secondary_stats": {
+        "defense_rating": 88,
+        "dodge_rating": 53
+      },
+      "weapon_damage_min": 339,
+      "weapon_damage_max": 459,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "vdm_mallet_of_the_next_stroke"
+    },
+    {
+      "name": "Quarry-Dust Hood",
+      "slot": "head",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 32
+      },
+      "secondary_stats": {
+        "spell_power": 80,
+        "crit_chance_spell": 21
+      },
+      "armor_type": "cloth",
+      "armor_value": 211,
+      "stat_template": "int_caster",
+      "item_id": "vdm_quarry_dust_hood"
+    },
+    {
+      "name": "Shinplates of the Short One",
+      "slot": "legs",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 75
+      },
+      "secondary_stats": {
+        "defense_rating": 41,
+        "dodge_rating": 24
+      },
+      "armor_type": "plate",
+      "armor_value": 1200,
+      "stat_template": "str_physical",
+      "item_id": "vdm_shinplates_of_the_short_one"
+    }
+  ]
+}

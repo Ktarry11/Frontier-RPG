@@ -1,6 +1,6 @@
 # Skarhavn (60, band 1): the way into Thunvald
 
-`docs/thunvald_plan.md` has the plan for the whole land. It lives on the `thunvald` branch and nothing outside it leads here yet: F10's teleport menu.
+`docs/thunvald_plan.md` has the plan for the whole land. It's shut until you've beaten the Fallen Bluff on Unbound (`world/zone_gates.ZONE_NEEDS_RAID`).
 
 **The one thing you'd tell a friend:** the giants fish off the end of a pier, and there's no sea under it, there's us, and you come up on the hook.
 
@@ -10,8 +10,8 @@ It's a cold working harbor in a fjord, with black beaches and longships. You've 
 |---|---|
 | Map | Skarhavn, 264x232 (`tools/handbuilt_home_skarhavn.py`) |
 | Subzones | Skarhavn (the town), Keelshade, the Catch Yard, the Oar, the Drying Racks, the Shingle, the Quiet Fleet, the Pier's End, the High Grass, the Low Fell |
-| Way in | Not wired. When it opens: the long airship from Aurelion, and it gets hooked |
-| Way on | The pass in the northwest, to Vidmark (not built) |
+| Way in | The little skiff from Aurelion's docks, and it gets hooked. Shut until you've beaten the Fallen Bluff on Unbound |
+| Way on | The pass in the northwest, to Vidmark |
 | Dungeon | The Upturned Keel: one ship, hanging upside down under the shelf, with sky through the hatches |
 | Bosses | Skarde Hook-Hand; the Hand on the Rope; the Bench That Kept Rowing; the Eel in the Mast-Step; Hraudung, Who Wouldn't Turn Back; on heroic, the Ebb |
 | Caves | The Salting Cellar (six rooms, all the same; the Cook Who Went for a Barrel); the Bell Pool (Mother of the Holt) |

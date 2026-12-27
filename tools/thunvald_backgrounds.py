@@ -133,7 +133,64 @@ def pool():
     return stand(tint(px, (.40, .62, .52), 1.05) * .5 + px * .5, [("sk_ancient_bell", .55, .72, .56, .16), ("th_runestone", .08, .84, .34, .04)])
 
 
-ALL = dict(fjord=fjord, shingle=shingle, edge=edge, fell=fell, keel=keel, salt=salt, pool=pool)
+def _plain(low=(.96, .93, .80), top=(.24, .48, .84)):
+    """Grass as far as you can see, and weather going across it."""
+    px = sky(top, low, .55)
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+    for (base, amp, wave, col) in ((.57, .012, 210, (.66, .68, .62)), (.595, .010, 130, (.74, .64, .38))):      # low rises, a long way off
+        lip = H * (base + amp * np.sin(x / wave + base * 90) + amp * .5 * np.sin(x / wave * 2.7))
+        a = np.clip((y - lip) / 3, 0, 1)[..., None]
+        px = px * (1 - a) + np.array(col, np.float32) * a
+    return np.clip(px, 0, 1)
+
+
+def steppe():
+    return stand(floor(_plain(), "gold_grass", .62, 4, 1.0), [("th_stone_legs", .74, .66, .60, .34), ("th_stone_hand", .22, .68, .18, .28), ("th_runestone", .06, .80, .30, .0)])
+
+
+def _shaded(px, k=.62):
+    """In the shade of somebody a mile high: it's cooler and dimmer, and there's a bright line of sun a long way off."""
+    y = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]
+    a = np.clip((y - .60) / .05, 0, 1)
+    return px * (1 - a) + px * np.array((k * .82, k * .95, k * 1.12), np.float32) * a
+
+
+def shade():
+    return stand(_shaded(floor(_plain(), "gold_grass", .60, 4, 1.05), .66), [("th_brewhouse", .20, .70, .46, .10), ("th_longhouse", .50, .66, .26, .22), ("th_giant_cart", .80, .74, .26, .04), ("th_crystal_torch", .93, .80, .30, .0)])
+
+
+def boots():
+    return stand(_shaded(floor(_plain(), "gold_grass", .60, 4, 1.05), .74), [("th_stone_legs", .50, .74, 1.02, .12), ("th_worn_statue", .08, .78, .34, .04), ("th_crystal_torch", .90, .78, .28, .0)])
+
+
+def shins():
+    return stand(floor(_plain((1.0, .95, .78), (.40, .62, .88)), "cracked_clay", .62, 4, 1.05), [("th_stone_legs", .52, .70, .52, .10), ("sn_scaffold", .70, .72, .44, .10), ("sn_scaffold", .33, .72, .40, .12), ("cs_salvaged_blocks", .10, .82, .16, .0)])
+
+
+def _walled(wall, ground, warm=(1, 1, 1), top=.60, light=.5, rep=(4, 7)):
+    x = np.linspace(-1, 1, W, dtype=np.float32)[None, :, None]
+    px = cv2.resize(np.tile(tex(wall), (rep[0], rep[1], 1)), (W, H), interpolation=cv2.INTER_AREA) * (.22 + light * np.exp(-(x / .6) ** 2))
+    return floor(np.clip(px * np.array(warm, np.float32), 0, 1), ground, top, 5, .95, .45, 4)
+
+
+def hollow():
+    px = _walled("block_wall", "studded_slabs", (.95, 1.0, 1.10), .62, .62)
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+    for c in (.30, .70):                                   # light, down the whole inside of him from the mouth
+        t = x / W - c - (y / H - .1) * (.10 if c < .5 else -.10)
+        px = px + (np.exp(-(t / .035) ** 2) * np.clip(1 - y / H * 1.1, 0, 1) * .34)[..., None] * np.array((.9, 1.0, 1.1), np.float32)
+    return stand(np.clip(px, 0, 1), [("th_ancestor", .14, .76, .56, .16), ("th_ancestor", .86, .76, .56, .16, 1), ("th_worn_statue", .50, .66, .34, .30), ("sn_scaffold", .30, .72, .46, .14), ("th_crystal_torch", .68, .74, .28, .0)])
+
+
+def apron():
+    return stand(np.clip(_walled("log_wall", "tarred_planks", (1.35, 1.10, .82), .62, .72), 0, 1), [("th_fire_pit", .50, .74, .30, .0), ("th_feast_table", .20, .80, .28, .02), ("th_barrel_and_mug", .84, .80, .30, .02), ("th_beehive", .68, .68, .18, .1)])
+
+
+def quarry():
+    return stand(floor(_walled("scree", "marble_sand", (1.0, .97, .90), .60, .62), "marble_sand", .60, 5, 1.0, .6), [("sn_scaffold", .20, .74, .62, .06), ("sn_scaffold", .84, .74, .52, .08), ("cs_salvaged_blocks", .52, .72, .22, .10), ("th_stone_face", .66, .68, .26, .18)])
+
+
+ALL = dict(steppe=steppe, shade=shade, boots=boots, shins=shins, hollow=hollow, apron=apron, quarry=quarry, fjord=fjord, shingle=shingle, edge=edge, fell=fell, keel=keel, salt=salt, pool=pool)
 if __name__ == "__main__":
     for n in sys.argv[1:] or ALL:
         save("th_" + n, ALL[n]())

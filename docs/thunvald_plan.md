@@ -2,9 +2,8 @@
 
 "I think the next job is to build the entire Kharad sky continent, but we dont let people in it yet." "Full of diverse lands, enviornments, not just sky island on sky island on sky island. Some of the maps will be so big you forget youre on a sky island since the Kharad are giants." "I think the biggest impact of the lands would be forgetting youre in the sky until you DONT forget it and you're like "oh fuck! Right"".
 
-## The sandbox
-"Have it internally wired but no external wire. so it's built in a sandbox with no way for people to get in yet." It's all on the branch **`thunvald`**, and `main` hasn't got any of it. So nothing in it can turn up in the auction house, the dungeon finder, the Atlas, the callboards or a random drop in the game that people play. Fixes on `main` get merged into `thunvald` as they come. Opening day is a merge and three doors (below).
-To look round it on the branch: F10's teleport menu.
+## Where it's being built
+On the branch **`thunvald`** until its zones have passed their checks, and then it goes to `main` behind the lock (below). Fixes on `main` get merged in as they come. To look round it: the Testing menu's teleport (F10).
 
 ## The size of it
 15 to 20 zones, a capital, about 30 dungeons, one-off raid bosses, and four raids: three medium and one large. Every zone is level 60.
@@ -25,9 +24,15 @@ Each road's two zones long, all three give the same item level, and nobody has t
 
 | Road | How you arrive | Zones | What it shows you of the beast |
 |---|---|---|---|
-| **The sea road** | The long airship from Aurelion gets hooked, and it's hauled up | Skarhavn, then Vidmark | The tide goes out when its heart stops. They tell you over dinner, and they're proud |
-| **The farm road** | The Horde's zeppelin comes down in a field of barley as tall as trees | Sunnavang, then Kvernfoss | What's in the red jars goes on the fields, and it's why the barley's as tall as trees |
-| **The old road** | The giants' stair, up out of the Stonefallen in Caelora | Barskog, then Haugland | The oldest graves are from before there was a chain, and they're buried with their backs to the north |
+| **The sea road**, from Caelora | You take a little sky skiff out from the docks at Aurelion. Raiders who want to know about the surface have got a hook down, and they haul you up | Skarhavn, then Vidmark | The tide goes out when its heart stops. They tell you over dinner, and they're proud |
+| **The farm road**, from Kalimdor | The zeppelin from Orgrimmar's tower crashes in a field of barley as tall as trees | Sunnavang, then Kvernfoss | What's in the red jars goes on the fields, and it's why the barley's as tall as trees |
+| **The old road**, from the Eastern Kingdoms | You climb a giants' stair up out of the Hinterlands, and the pines get bigger as you go | Barskog, then Haugland | The oldest graves are from before there was a chain, and they're buried with their backs to the north |
+
+Kyle, the same day: "One on EK, one on Kalimdor, one on Caelora", "zeppelin crash", "the caleora one is "hooked from the sea as a sky skif"", "I like the giant climb". Where each one starts is Claude's pick, and he's been told: Aurelion's docks (built), Orgrimmar's Zeppelin Tower, and the mountains in the Hinterlands.
+
+## The lock
+Kyle: "you can wire in the portals and lock it behind clearing Fallen Bluffs on Unbound. Just so people don't go there." So it doesn't have to stay on its own branch. Every map of it is in `world/zone_gates.ZONE_NEEDS_RAID`, and it's account wide. Until it opens it's not in the dungeon finder, on the world map's tabs, among the Atlas's pages, the achievements or the Storied count, and nobody sells or mails you anything from it. `tools/qa_thunvald_gate.py` checks all of that. **A new zone's maps go in that table, and its way in gets words of its own.** The Testing menu's teleport still goes there, so that we can look round.
+When it opens for real, the raid it asks for should come down: whoever's beaten Unbound is already in item level 84, and the first zones give 74.
 
 ## Item levels
 Kyle: "first zone will give around ilvl 74. And yes these can be greens and blues. We want T2 raiding gear to likely start around 86 if possible." There are four steps, and each one's wide: a new zone goes in beside the others, not on top of them.
@@ -71,10 +76,23 @@ The names are made up, and they're checked against everything in the game. No tw
 3. **One in another time**, in the Unwound Hours. Medium.
 4. **The large one.** Kyle: "Last one or two we can decide later." Kongsfall is drawn with room for it.
 
+## Where it's at
+Kept up to date in the same commit as the work. "Built" means that its checks pass on the branch.
+
+| Piece | State | Brief |
+|---|---|---|
+| The art: 24 people, 24 animals, 12 bosses, the beast, 16 buildings, 30 things, 36 grounds | All painted and cut (27 Dec) | `docs/thunvald_art_prompts.md` |
+| The giants' height: 2.1 to 3 times yours, on the map and in a fight | Built (27 Dec; Kyle: "These guys should be bigger than us. 2-3x") | `ui/tilemap_renderer.py` KHARAD_TALL, `ui/sprite_loader.py` GIANT_TILES |
+| Skarhavn, with the Upturned Keel, the Salting Cellar and the Bell Pool | Built (27 Dec), and joined up to Aurelion and Vidmark | `docs/skarhavn_brief.md` |
+| Vidmark, with the Hollow Reeve, Under Her Apron and the Short One's Quarry | Built (27 Dec) | `docs/vidmark_brief.md` |
+| Sunnavang, Kvernfoss, Barskog, Haugland, Stenhald | An idea: only what's in the tables above | |
+| The other twelve zones | An idea: only what's in the tables above | |
+| The three doors from the outside | Caelora's is in and locked. Kalimdor's and the Eastern Kingdoms' go in with their first zones | `docs/thunvald_plan.md`, the lock |
+| The painted map of Thunvald, mythic wings, callboards, the raids | Not started | |
+
 ## What a zone has before it's called done
 A brief, a map (240 wide or more), a town, about 20 quests with one chain that leaves the zone, three rares, at least one dungeon with four to six bosses and a heroic-only one, a cave, gathering, Storied pieces and backgrounds. Mythic wings, the callboards and the Atlas's extras come in one pass before opening day.
 
 ## Not decided (ask Kyle)
-- Whether the three doors are the right ones (Claude's pick, 27 Dec 2026).
 - The beast's name. Whether it can be let go, and what happens to Erythra if it is.
 - The large raid.

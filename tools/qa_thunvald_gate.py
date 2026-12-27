@@ -1,0 +1,65 @@
+#!/usr/bin/env python3
+"""Thunvald's shut until you've beaten the Fallen Bluff on Unbound (world/zone_gates.ZONE_NEEDS_RAID; Kyle, 27 Dec 2026: "Just so people don't go there").
+
+Checks that every map in one of its zones is behind the gate, that every way in says so and says it in plain words, that nothing mentions it before then, and that all of it opens together.
+
+    PYTHONPATH=. python3 tools/qa_thunvald_gate.py
+"""
+import os
+import sys
+
+os.environ.update(SDL_VIDEODRIVER="dummy", SDL_AUDIODRIVER="dummy")
+sys.path.insert(0, ".")
+from types import SimpleNamespace  # noqa: E402
+
+from world import achievements, atlas, homebrew_zones as H, raid_tiers, storied, zone_gates as G  # noqa: E402
+
+
+def main():
+    bad = []
+    who = SimpleNamespace(level=60, prestige_level=20)
+    home = [n for n, z in H.ZONES.items() if any(o in G.ZONE_NEEDS_RAID for o in z["open"])]
+    maps = {m for n in home for m in list(H.ZONES[n]["open"]) + list(H.deeps(H.ZONES[n]).FLOORS)}
+    bad += [f"{m} isn't behind the gate" for m in sorted(maps - set(G.ZONE_NEEDS_RAID))] + [f"{m} is behind the gate, and it isn't a map" for m in sorted(set(G.ZONE_NEEDS_RAID) - maps)]
+    bad += [f"{m} has nowhere to put somebody who shouldn't be there" for m in maps if not G.fallback_for(m)]
+    beaten, opened = raid_tiers.beaten, {"yes": False}
+    raid_tiers.beaten = lambda rid, tier: opened["yes"] if (rid, tier) == G._THUNVALD else beaten(rid, tier)
+    try:
+        for m in sorted(maps):
+            r = G.refusal(m, who)
+            if not r or "Fallen Bluff on Unbound" not in r:
+                bad.append(f"{m} lets you in, or it doesn't say why not: {r}")
+        for (n, z) in ((n, H.ZONES[n]) for n in home):
+            bad += [f"the way into {d[5]} from {d[0]} has no words of its own" for d in z["doors"] if d[0] not in maps and d[5] not in G._RAID_REFUSALS]
+
+        def said():
+            achievements._LIST = None
+            return ([a for a in achievements.all_achievements() if any(m in str(a) for m in maps)], [d["run"] for d in atlas.visible() if d["run"] in maps], [s for s, d in storied.everything().items() if d["zone"] in maps and storied.yours(s, who)])
+        for what, got in zip(("an achievement", "a page of the Atlas", "a Storied piece"), said()):
+            if got:
+                bad.append(f"{what} mentions it before it's open: {str(got[0])[:120]}")
+        opened["yes"] = True
+        bad += [f"{m} still won't let you in: {G.refusal(m, who)}" for m in sorted(maps) if G.refusal(m, who)]
+        for what, got in zip(("achievement", "page of the Atlas", "Storied piece"), said()):
+            if not got:
+                bad.append(f"it's open, and there's no {what} for it")
+        # and nothing that drops there turns up at the auction house, either way
+        from world.market import catalog
+        import json
+        names = set()
+        for slug in {h.lower().replace(" ", "_") for h in home}:
+            for boss, rows in json.load(open(f"data/loot/{slug}_loot.json", encoding="utf-8")).items():
+                names |= {r["name"] for r in rows if isinstance(r, dict) and r.get("name")} if isinstance(rows, list) else set()
+        sold = {str(getattr(e, "name", "") or getattr(getattr(e, "item", None), "name", "")) for e in catalog.entries().values()}
+        if len(sold) < 1000:
+            bad.append("this check can't read the auction house's names any more")
+        bad += [f"the auction house sells {n}" for n in sorted(names & sold)]
+    finally:
+        raid_tiers.beaten = beaten
+        achievements._LIST = None
+    print("\n".join("  " + b for b in bad) or f"PASS: {len(maps)} maps in {len(home)} zones, shut together and opened together")
+    return bool(bad)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

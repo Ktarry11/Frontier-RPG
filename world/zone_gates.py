@@ -62,6 +62,36 @@ ZONE_MIN_PRESTIGE = {
     "Nadir": 5, "The Well of Embers": 5, "The Deepest Well": 5, "The Kodo Road": 5,          # docs/world_below_brief.md
 }
 
+#: THUNVALD (docs/thunvald_plan.md). It's in the game, and it's shut. Kyle, 27 Dec 2026: "you can wire in the portals and lock it behind clearing Fallen Bluffs on Unbound. Just so people
+#: don't go there." zone -> (the raid, the difficulty that you've to have beaten its last boss on). Every map that belongs to one of its zones is here, so nothing in it can be got at another way round.
+#: Until it's open its places aren't on the world map's tabs, in the Atlas, or among the achievements and the Storied pages either (`sealed`).
+_THUNVALD = ("fallen_bluff", "unbound")
+ZONE_NEEDS_RAID = {z: _THUNVALD for z in (
+    "Skarhavn", "The Upturned Keel", "The Salting Cellar", "The Bell Pool",          # docs/skarhavn_brief.md
+    "Vidmark", "The Hollow Reeve", "Under Her Apron", "The Short One's Quarry",          # docs/vidmark_brief.md
+)}
+#: what each of the ways in looks like until then
+_RAID_REFUSALS = {
+    "Skarhavn": "There's a little skiff tied up here, and a sign that says to help yourself. You take it out past the last of the lamps, and you sit there for an hour with the wind in your ears. Something very big goes by, a long way over your head. It doesn't stop.",
+}
+
+
+def needs_raid(zone_name, player=None):
+    """(the raid's name, the difficulty's name) that you still have to beat to go in, or None."""
+    need = ZONE_NEEDS_RAID.get(zone_name)
+    if not need:
+        return None
+    from world import raid, raid_tiers
+    if raid_tiers.beaten(*need):
+        return None
+    return (raid.get(need[0]) or {}).get("name", need[0]), raid_tiers.name(need[1])
+
+
+def sealed(zone_name):
+    """Is this somewhere that isn't open yet, and that nothing should mention? (Thunvald, until its raid's been beaten.)"""
+    return bool(ZONE_NEEDS_RAID.get(zone_name)) and needs_raid(zone_name) is not None
+
+
 #: what you're told at the door until then: what it looks like, and then what to do about it
 _PRESTIGE_REFUSALS = {
     "Erythra": "There are two old tusks standing up against the cliff, gray and pitted, and there's a gap in the rock behind them. You go in as far as you can, and it stops. There's a warm draft coming from somewhere, and a bit of something red has blown in and melted on your sleeve. It might be different for somebody who's started again as often as you'd need to. (Opens at prestige {n}.)",
@@ -76,6 +106,7 @@ _PRESTIGE_REFUSALS = {
 
 #: Where a player who is in a gated zone without the level for it (prestige) is put: outside its front door.
 ZONE_FALLBACK = {
+    **{z: ("Aurelion", 222, 98) for z in ("Skarhavn", "The Upturned Keel", "The Salting Cellar", "The Bell Pool", "Vidmark", "The Hollow Reeve", "Under Her Apron", "The Short One's Quarry")},
     **{z: ("The Undelivered", 148, 16) for z in ("Erythra", "The Warmworks", "The Long Flue", "The Cold Cellar")},
     **{z: ("Central Barrens", 176, 136) for z in ("Nadir", "The Well of Embers", "The Deepest Well", "The Kodo Road")},
     **{z: ("The Abyssal Sands", 156, 140) for z in ("Ossara", "The Long Bone", "The Ear", "The Knuckle")},
@@ -159,6 +190,10 @@ def refusal(zone_name, player):
             return r
     except Exception:                       # noqa: BLE001
         pass
+    raid_first = needs_raid(zone_name, player)
+    if raid_first:
+        told = _RAID_REFUSALS.get(zone_name)
+        return (told + " " if told else "") + "(It opens once you've beaten {0} on {1}.)".format(*raid_first)
     times = min_prestige(zone_name)
     if times and player is not None and int(getattr(player, "prestige_level", 0) or 0) < times:
         return _PRESTIGE_REFUSALS.get(zone_name, "You can't get into {zone} yet. It opens at prestige {n}.").format(zone=zone_name, n=times)

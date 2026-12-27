@@ -182,7 +182,8 @@ def _drop(party, rng):
     from world import atlas
     from world.market import catalog, goods as G
     lv = party.player.level
-    runs = [d for d in atlas.catalogue() if not d["hidden"] and d.get("kind") != "raid" and d["levels"][0] <= lv + 1 and d["levels"][1] >= lv - 6]
+    from world.zone_gates import sealed
+    runs = [d for d in atlas.catalogue() if not d["hidden"] and not sealed(d["run"]) and d.get("kind") != "raid" and d["levels"][0] <= lv + 1 and d["levels"][1] >= lv - 6]
     rng.shuffle(runs)
     for d in runs[:5]:
         bosses = list(atlas.bosses_for(d, "normal"))

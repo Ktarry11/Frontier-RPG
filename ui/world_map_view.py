@@ -22,7 +22,7 @@ from config import SCREEN_WIDTH, SCREEN_HEIGHT
 
 ROOT = Path(__file__).resolve().parent.parent
 ART = ROOT / "assets/ui/world_map"
-ORDER = ("kalimdor", "eastern_kingdoms", "caelora", "caverns", "far_shores")
+ORDER = ("kalimdor", "eastern_kingdoms", "caelora", "caverns", "far_shores", "thunvald")          # each has a tab once you've set foot on it
 
 GOLD = (236, 200, 110)
 INK = (240, 232, 210)
@@ -424,6 +424,9 @@ class WorldMapView:
 
     def _known(self, cid):
         """Every map has its tab from the start, and what you haven't seen's under the mist (Kyle, 27 Dec 2026: "Far shore also has CoT though bro. We need that map")."""
+        if cid == "thunvald":                       # nobody's heard of it until it opens (world/zone_gates.ZONE_NEEDS_RAID)
+            from world.zone_gates import sealed
+            return cid in self.places and not sealed("Skarhavn")
         return cid in self.places
 
     def _draw_tabs(self, screen, cid):

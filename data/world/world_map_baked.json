@@ -7461,6 +7461,35 @@
        "kind": "dungeon"
       }
      ]
+    },
+    "Vidmark": {
+     "w": 284,
+     "h": 236,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "vidmark.png",
+     "ways": [
+      {
+       "to": "The Hollow Reeve",
+       "x": 52,
+       "y": 86,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Short One's Quarry",
+       "x": 196,
+       "y": 190,
+       "kind": "cave"
+      },
+      {
+       "to": "Under Her Apron",
+       "x": 206,
+       "y": 64,
+       "kind": "cave"
+      }
+     ]
     }
    }
   }
@@ -9337,6 +9366,24 @@
    "x": 213,
    "y": 101,
    "continent": "eastern_kingdoms"
+  },
+  "The Hollow Reeve": {
+   "zone": "Vidmark",
+   "x": 52,
+   "y": 86,
+   "continent": "thunvald"
+  },
+  "The Short One's Quarry": {
+   "zone": "Vidmark",
+   "x": 196,
+   "y": 190,
+   "continent": "thunvald"
+  },
+  "Under Her Apron": {
+   "zone": "Vidmark",
+   "x": 206,
+   "y": 64,
+   "continent": "thunvald"
   },
   "The Eighty-Eighth": {
    "zone": "Wendway",

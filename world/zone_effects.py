@@ -656,6 +656,11 @@ SKARHAVN = {
     "weather": [{"layer": "wx_sea_spray", "strength": 0.12, "floor": 0.04, "tile": 18, "speed": (4, 1)}, {"layer": "shade_cloud_shadows", "strength": 0.14, "floor": 0.06, "tile": 40, "speed": (3, 1)}],
     "glows": {"strength": 0.9},
 }
+#: Vidmark: a long wind over the grass, and the clouds going across it (Thunvald, 27 Dec 2026)
+VIDMARK = {
+    "weather": [{"layer": "atm_golden_motes", "strength": 0.14, "floor": 0.06, "tile": 18, "speed": (5, 1)}, {"layer": "shade_cloud_shadows", "strength": 0.18, "floor": 0.06, "tile": 44, "speed": (4, 1)}],
+    "glows": {"strength": 0.9},
+}
 #: Erythra: red snow, coming down in a slow beat, and now and then it stops (27 Dec 2026)
 ERYTHRA = {
     "particles": {"sprites": ["p_snow_red", "p_snow_red", "p_snow_rose"], "count": 46, "size": 0.44, "fall": 62, "wind": 5, "sway": 9, "spin": 12, "beat": 3.4, "hold": (170, 9)},

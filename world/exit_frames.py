@@ -374,6 +374,9 @@ SEA_PAIRS = {
     ("Lastglow", "The Glow Plains"): "ent_sea_lastglow_gate",
 }
 PAIRS = {
+    # Thunvald: the skiff home off the end of the giants' pier, and the pass out of the grass (27 Dec 2026)
+    ("Skarhavn", "Aurelion"): "ent_dock_pier",
+    ("Vidmark", "Skarhavn"): "ent_gate_kharad",
     # the Aetherian skyship berth on the Undercity's zeppelin tower: a gangway, not Aurelion's ceremonial gate
     ("Undercity Zeppelin Tower", "Aurelion"): "ent_dock_ae_gangway",
     # the Fallen Bluff (tools/handbuilt_fallen_bluff.py): rope bridges off the Landing, tauren totems at the stair

@@ -94,7 +94,10 @@ def why_not(d, diff, sm):
     need = 60 if diff != "normal" else d["levels"][0]
     if hero.level < need:
         return f"You need to be level {need} for this one."
-    from world.zone_gates import min_prestige
+    from world.zone_gates import min_prestige, needs_raid
+    shut = next((r for r in (needs_raid(z) for z in [d["run"], *d["parts"]]) if r), None)
+    if shut:
+        return "This one opens once you've beaten {} on {}.".format(*shut)
     times = max((min_prestige(z) for z in [d["run"], *d["parts"]]), default=0)
     if int(getattr(hero, "prestige_level", 0) or 0) < times:
         return f"This one opens at prestige {times}."

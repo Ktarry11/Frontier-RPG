@@ -22351,6 +22351,123 @@
           }
         }
       }
+    },
+    "Vidmark": {
+      "name": "Vidmark",
+      "open_zone": {
+        "name": "Vidmark",
+        "creatures": {
+          "Vid Wolf": 4,
+          "Long-Grass Ox": 2,
+          "Antler Hare": 4,
+          "Rut Boar": 3,
+          "Shadeless Vulture": 1
+        }
+      },
+      "subzones": {
+        "Langskygge": {
+          "name": "Langskygge",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Bright Side": {
+          "name": "The Bright Side",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Fallen Arm": {
+          "name": "The Fallen Arm",
+          "creatures": {
+            "Antler Hare": 6,
+            "Rut Boar": 3,
+            "The King of the Hares": 0
+          }
+        },
+        "The Counting Stones": {
+          "name": "The Counting Stones",
+          "creatures": {
+            "Vid Wolf": 6,
+            "Antler Hare": 2
+          }
+        },
+        "The Wallow": {
+          "name": "The Wallow",
+          "creatures": {
+            "Long-Grass Ox": 7,
+            "Shadeless Vulture": 2,
+            "Old Halfacre": 0
+          }
+        },
+        "The Listening Well": {
+          "name": "The Listening Well",
+          "creatures": {
+            "Vid Wolf": 4,
+            "Shadeless Vulture": 4
+          }
+        },
+        "The Reeve": {
+          "name": "The Reeve",
+          "creatures": {
+            "Polisher of the Reeve": 6,
+            "Shade-Warden": 4
+          }
+        },
+        "The Mother": {
+          "name": "The Mother",
+          "creatures": {
+            "Long-Grass Ox": 3,
+            "Vid Wolf": 4,
+            "The Weather Itself": 0
+          }
+        },
+        "The Drummer": {
+          "name": "The Drummer",
+          "creatures": {
+            "Shade-Warden": 6,
+            "Rut Boar": 3
+          }
+        },
+        "The Short One": {
+          "name": "The Short One",
+          "creatures": {
+            "Noon-Struck Stone": 6,
+            "Shadeless Vulture": 3
+          }
+        }
+      },
+      "caves": {
+        "The Hollow Reeve": {
+          "name": "The Hollow Reeve",
+          "creatures": {
+            "Boot-Warden": 4,
+            "Carved Deed": 4,
+            "Draft on the Stair": 4,
+            "Polisher on the Ladders": 4,
+            "Grimulf, Who Minds the Boot": 0,
+            "Keeper Aldis of the Polish": 0,
+            "The Draft in His Knee": 0,
+            "The Heart They Gave Him": 0,
+            "What He'd Rather You Didn't Know": 0,
+            "What's Nesting in His Eye": 0
+          }
+        },
+        "Under Her Apron": {
+          "name": "Under Her Apron",
+          "creatures": {
+            "Cub That Isn't a Cub": 4,
+            "Something in the Pockets": 4,
+            "The Bear That She Let In": 0
+          }
+        },
+        "The Short One's Quarry": {
+          "name": "The Short One's Quarry",
+          "creatures": {
+            "Chip Off the Shin": 4,
+            "Echo of a Mallet": 4,
+            "The Stroke He Didn't Strike": 0
+          }
+        }
+      }
     }
   }
 }

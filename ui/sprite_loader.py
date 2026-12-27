@@ -596,7 +596,7 @@ def cache_stats():
 #: the storm giants, who stand 2 to 3 times your height wherever they're met (Kyle, 27 Dec 2026); you're 2.4 tiles
 GIANT_TILES = {**{f"th_{n}": 5.4 for n in ("brewer", "cook", "smith", "shipwright", "skald", "fisherman", "seer", "healer", "shieldmaiden", "herder", "hunter", "farmer", "miner", "carver", "gatherer", "flenser")},
                **{f"th_{n}": 6.4 for n in ("captain", "gate_guard", "berserker", "drummer", "chain_warden", "thunder_striker", "sand_statue")}, **{f"th_{n}": 7.2 for n in ("jarl", "high_keeper")},
-               **{f"th_boss_{n}": 7.4 for n in ("barrow_king", "chain_master", "first_duelist", "forge_mother", "green_huntsman", "high_king", "statue", "storm_queen")}}
+               **{f"th_boss_{n}": 7.4 for n in ("barrow_king", "chain_master", "first_duelist", "forge_mother", "green_huntsman", "high_king", "statue", "storm_queen", "chisel", "heart")}}
 CREATURE_TILES = {"trash": 1.7, "boss": 4.0, "elite": 2.6}   # elite: a raid's elites (raid_elite in creatures.json)
 
 

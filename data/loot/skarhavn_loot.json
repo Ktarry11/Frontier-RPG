@@ -9,10 +9,13 @@
       "required_level": 60,
       "weapon_type": "dagger",
       "primary_stats": {
-        "strength": 53,
-        "agility": 53
+        "strength": 36,
+        "agility": 36
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 65,
+        "haste": 20
+      },
       "weapon_damage_min": 251,
       "weapon_damage_max": 340,
       "attack_speed": 1.7,
@@ -81,9 +84,11 @@
       "item_level": 76,
       "rarity": "rare",
       "required_level": 60,
-      "primary_stats": {},
+      "primary_stats": {
+        "spirit": 14
+      },
       "secondary_stats": {
-        "healing_power": 71,
+        "healing_power": 60,
         "mp5": 6
       },
       "stat_template": "spi_healer",
@@ -227,11 +232,12 @@
       "required_level": 60,
       "weapon_type": "axe_1h",
       "primary_stats": {
-        "strength": 41,
-        "stamina": 52
+        "strength": 32,
+        "stamina": 41
       },
       "secondary_stats": {
-        "defense_rating": 31
+        "defense_rating": 39,
+        "dodge_rating": 24
       },
       "weapon_damage_min": 251,
       "weapon_damage_max": 340,
@@ -246,10 +252,13 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "strength": 43,
-        "agility": 43
+        "strength": 26,
+        "agility": 26
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 48,
+        "crit_chance_physical": 14
+      },
       "armor_type": "leather",
       "armor_value": 346,
       "stat_template": "agi_physical",
@@ -316,11 +325,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "stamina": 38
+        "stamina": 46
       },
       "secondary_stats": {
-        "defense_rating": 30,
-        "dodge_rating": 20
+        "defense_rating": 25,
+        "dodge_rating": 15
       },
       "stat_template": "str_physical",
       "item_id": "skv_knuckle_of_the_hand"
@@ -444,10 +453,13 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 62,
-        "stamina": 62
+        "agility": 38,
+        "stamina": 38
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 68,
+        "crit_chance_physical": 20
+      },
       "armor_type": "leather",
       "armor_value": 500,
       "stat_template": "agi_physical",
@@ -698,12 +710,16 @@
       "required_level": 60,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 69
+        "stamina": 57
       },
       "armor_value": 1554,
       "block_value": 181,
       "stat_template": "str_physical",
-      "item_id": "skv_lid_of_the_great_barrel"
+      "item_id": "skv_lid_of_the_great_barrel",
+      "secondary_stats": {
+        "defense_rating": 31,
+        "parry_rating": 19
+      }
     },
     {
       "name": "Pinch in a Locket",
@@ -730,10 +746,13 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 53,
-        "stamina": 53
+        "agility": 32,
+        "stamina": 32
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 58,
+        "crit_chance_physical": 17
+      },
       "armor_type": "leather",
       "armor_value": 423,
       "stat_template": "agi_physical",

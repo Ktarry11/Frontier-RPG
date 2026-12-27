@@ -72,7 +72,10 @@ def all_achievements():
     counts = _zone_counts()
     zd = zone_data()
     pieces = zd.get("setpieces", {})
+    from world.zone_gates import sealed
     for slug, zname in sorted(zd.get("zones", {}).items(), key=lambda kv: kv[1]):
+        if sealed(zname):
+            continue                       # a country that hasn't opened (world/zone_gates.ZONE_NEEDS_RAID)
         n = counts.get(slug, 0)
         p = pieces.get(slug) or []
         if n < ZONE_MIN and not (p and n):
@@ -110,7 +113,7 @@ def all_achievements():
     # DUNGEONS
     try:
         from world.atlas import catalogue
-        runs = [r for r in catalogue() if not r["hidden"] and r["bosses"]]
+        runs = [r for r in catalogue() if not r["hidden"] and r["bosses"] and not sealed(r["run"])]
     except Exception:          # noqa: BLE001
         runs = []
     from world.atlas import bosses_for

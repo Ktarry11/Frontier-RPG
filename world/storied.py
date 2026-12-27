@@ -69,7 +69,10 @@ def by_zone():
 
 
 def yours(sid, player):
-    """Whether it's anywhere at all yet: some of them only are once you've prestiged so many times (`prestige`)."""
+    """Whether it's anywhere at all yet: some of them only are once you've prestiged so many times (`prestige`), and some are in a country that hasn't opened."""
+    from world.zone_gates import sealed
+    if sealed(everything()[sid]["zone"]):
+        return False
     return int(getattr(player, "prestige_level", 0) or 0) >= int(everything()[sid].get("prestige", 0) or 0)
 
 

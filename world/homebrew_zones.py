@@ -163,11 +163,15 @@ ZONES = {
         open={"Nadir": "handbuilt_home_under"}, deeps="handbuilt_home_under_deeps", dungeon=("The Well of Embers",),
         doors=[("Central Barrens", (176, 132), (176, 136), "cave_entrances/ent_un_well", (6, 6), "Nadir", (120, 17))],
         biome="crystal", backgrounds={"Nadir": "un_plain", "The Khan's Dark": "un_dark", "The Five Windows": "un_window", "The Great Window": "un_window", "The Broken Window": "un_window", "The Well of Embers": "un_embers", "The Deepest Well": "un_well", "The Kodo Road": "un_well"}, effects="UNDER"),
-    # THUNVALD (docs/thunvald_plan.md). Only on its own branch, and no door from the rest of the world leads here yet: F10's teleport is the way in
+    # THUNVALD (docs/thunvald_plan.md). It's shut until you've beaten the Fallen Bluff on Unbound (world/zone_gates.ZONE_NEEDS_RAID)
     # a fjord, and the sea falls off the end of it (docs/skarhavn_brief.md; 60)
     "Skarhavn": dict(
         open={"Skarhavn": "handbuilt_home_skarhavn"}, deeps="handbuilt_home_skarhavn_deeps", dungeon=("The Upturned Keel",),
-        doors=[], biome="nautical", backgrounds={"Skarhavn": "th_fjord", "The Shingle": "th_shingle", "The Pier's End": "th_edge", "The Quiet Fleet": "th_fell", "The High Grass": "th_fell", "The Low Fell": "th_fell", "The Upturned Keel": "th_keel", "The Salting Cellar": "th_salt", "The Bell Pool": "th_pool"}, effects="SKARHAVN"),
+        doors=[("Aurelion", (222, 95), (222, 98), "cave_entrances/ent_dock_ae_skiff_platform", (6, 6), "Skarhavn", (131, 210))], biome="nautical", backgrounds={"Skarhavn": "th_fjord", "The Shingle": "th_shingle", "The Pier's End": "th_edge", "The Quiet Fleet": "th_fell", "The High Grass": "th_fell", "The Low Fell": "th_fell", "The Upturned Keel": "th_keel", "The Salting Cellar": "th_salt", "The Bell Pool": "th_pool"}, effects="SKARHAVN"),
+    # golden steppe under statues a mile high, and a town that keeps itself in the shade of one (docs/vidmark_brief.md; 60)
+    "Vidmark": dict(
+        open={"Vidmark": "handbuilt_home_vidmark"}, deeps="handbuilt_home_vidmark_deeps", dungeon=("The Hollow Reeve",),
+        doors=[("Skarhavn", (40, 19), (40, 23), "cave_entrances/ent_gate_pass_cairns", (8, 7), "Vidmark", (14, 114))], biome="savanna", backgrounds={"Vidmark": "th_steppe", "Langskygge": "th_shade", "The Reeve": "th_boots", "The Mother": "th_boots", "The Drummer": "th_boots", "The Short One": "th_shins", "The Bright Side": "th_shins", "The Hollow Reeve": "th_hollow", "Under Her Apron": "th_apron", "The Short One's Quarry": "th_quarry"}, effects="VIDMARK"),
     # hills made out of evenings, one thin stripe of color for each (docs/arrebol_brief.md; off the Crownlands, 22-24, and open to anybody)
     "Arrebol": dict(
         open={"Arrebol": "handbuilt_home_arrebol"}, deeps="handbuilt_home_arrebol_deeps", dungeon=("The Long Evening",),

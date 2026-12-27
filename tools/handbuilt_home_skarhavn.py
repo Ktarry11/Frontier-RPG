@@ -11,7 +11,7 @@ morning before you walk down to the end of the pier to see how far out the sea g
     The High Grass ... above the cliffs (208,28)                            The Pier's End ..... (130,206)
 
 HARD CONTRACTS (world/homebrew_zones.py)
-  (40, 30) <-> nothing yet: the pass to Vidmark    (232, 112) <-> the Upturned Keel   (24, 156) <-> the Salting Cellar   (170, 26) <-> the Bell Pool
+  (40, 19) <-> Vidmark, by the pass (cut by world/homebrew_zones.install_doors)   (136, 213) <-> Aurelion, by the skiff    (232, 112) <-> the Upturned Keel   (24, 156) <-> the Salting Cellar   (170, 26) <-> the Bell Pool
 """
 import numpy as np
 
@@ -23,7 +23,7 @@ BAKED_DIR = "assets/tiles/thunvald/baked_skarhavn"
 NAME, REGION = "Skarhavn", "Thunvald"
 W, H = 264, 232
 KEEL, CELLAR, BELL = "The Upturned Keel", "The Salting Cellar", "The Bell Pool"
-DOORS = {(232, 112): (KEEL, (226, 120)), (24, 156): (CELLAR, (32, 162)), (170, 26): (BELL, (170, 34))}
+DOORS = {(136, 213): ("Aurelion", (131, 208)), (232, 112): (KEEL, (226, 120)), (24, 156): (CELLAR, (32, 162)), (170, 26): (BELL, (170, 34))}
 CAVES = {(232, 112): ("ent_exit_wreck_hull", 11, 9), (24, 156): ("ent_exit_mine_adit", 8, 8), (170, 26): ("ent_jungle_waterfall_cave", 9, 8)}
 START = (130, 78)
 SHEET = D.fjord()

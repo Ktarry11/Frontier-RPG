@@ -376,8 +376,9 @@ def page_of_boss(boss):
 def visible(rec=None):
     """The list as this account sees it: every visible dungeon, and a hidden one only once discovered."""
     rec = rec or record()
-    return [d for d in book() if not d["hidden"] or d["run"] in rec.discovered
-            or any(p in rec.discovered for p in d["parts"])]
+    from world.zone_gates import sealed
+    return [d for d in book() if not sealed(d["run"]) and (not d["hidden"] or d["run"] in rec.discovered
+            or any(p in rec.discovered for p in d["parts"]))]
 
 
 # ------------------------------------------------------------------ drops
