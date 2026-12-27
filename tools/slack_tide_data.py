@@ -114,7 +114,7 @@ LORE = {
 }
 TOWN = dict(
     map=TW, inn="slk_innkeeper", trainers={"slk_cook": ["cooking"], "slk_net": ["tailoring"], "slk_boats": ["woodworking"], "slk_kite": ["leatherworking"]},
-    box=("mailbox_slk_innkeeper", (90, 78), "assets/tiles/market/props/mailbox_orc.png", "This is the mailbox. It's full of sand. Somebody's stuck a little flag in the top of it."),
+    box=("mailbox_slk_innkeeper", (90, 80), "assets/tiles/market/props/mailbox_orc.png", "This is the mailbox. It's full of sand. Somebody's stuck a little flag in the top of it."),
     vendors={
         "slk_innkeeper": ("Innkeeper Corla Venn", "aetherian", "female", 2, "down", 43, False, ["meal_kodo_ribs", "drink_birch_wine", "hunters_brace_platter", "cook_flour", "cook_cheese", "cook_honey", "cook_water", "salt"],
                           "There's a bed, and I can bind your hearth to it, and there's ale. There isn't any water. I never thought that I'd say that. I've got a sign up that says 'Please Don't Bathe', and I had to climb over nine days' worth of crab to hang it."),

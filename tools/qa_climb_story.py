@@ -37,8 +37,8 @@ def main():
     with contextlib.redirect_stdout(io.StringIO()):
         cm = CreatureManager()
     qm = get_quest_manager()
-    defs = json.loads((ROOT / "data/quests/climb_story.json").read_text())["quests"]
-    npcs = {n["npc_id"]: n for n in json.loads((ROOT / "data/npcs/ambient_npcs.json").read_text())["npcs"]}
+    defs = json.loads((ROOT / "data/quests/climb_story.json").read_text(encoding="utf-8"))["quests"]
+    npcs = {n["npc_id"]: n for n in json.loads((ROOT / "data/npcs/ambient_npcs.json").read_text(encoding="utf-8"))["npcs"]}
     hero = Character("Hero", "Warrior", 60)
     party = Party(hero)
     player_difficulty._PARTY = party

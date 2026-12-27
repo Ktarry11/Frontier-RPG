@@ -28,7 +28,7 @@ class Player:
         env = dict(os.environ, SDL_VIDEODRIVER="dummy", SDL_AUDIODRIVER="dummy", PYTHONPATH=f"{ROOT}:{ROOT / 'tools'}",
                    PYTHONDONTWRITEBYTECODE="1")
         self.name = name
-        self.err = open(tempfile.mkdtemp() + f"/{name}.log", "w+")
+        self.err = open(tempfile.mkdtemp() + f"/{name}.log", "w+", encoding="utf-8")
         self.p = subprocess.Popen([sys.executable, __file__, name, cls, str(level), json.dumps(list(recruits))], cwd=ROOT,
                                   env=env, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=self.err, text=True, bufsize=1)
         self.ready = False

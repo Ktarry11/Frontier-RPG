@@ -22,6 +22,11 @@ DEST = ROOT / "assets/icons/consumables"
 
 #: consumable_id -> (base icon, hue turn in degrees, saturation x, brightness x)
 TINTS = {
+    # four elixirs from the towns' own shelves that had none (26 Dec 2026)
+    "rvt_big_othas_stock": ("assets/icons/consumables/drink_cooked_x16_cider_26.png", -75, 1.2, 0.95),
+    "lgt_olgs_gravy": ("assets/icons/consumables/drink_cooked_x16_cider_19.png", 12, 0.8, 0.8),
+    "kpt_dark_honey": ("assets/icons/consumables/elixir_mana_regen_greater.png", 165, 1.0, 0.7),
+    "fld_the_blue": ("assets/gathering_nodes/reagents/cook_cheese.png", 165, 0.55, 1.0),
     # the Fallen Bluff's four (tools/build_raid_crafting.py, 23 Dec 2026)
     "raid_elixir_bluff_guard": ("assets/icons/consumables/raid_elixir_gate_thane.png", 160, 1.1, 0.75),
     "raid_elixir_black_sun": ("assets/icons/consumables/raid_elixir_lattice_sight.png", 110, 1.2, 0.55),

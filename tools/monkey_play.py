@@ -488,7 +488,7 @@ def main():
     a = ap.parse_args()
     if (ROOT / ".git").exists():
         raise SystemExit("This saves over the save slots. Run it on a copy: bash tools/monkey_copy.sh DIR")
-    open(a.out, "w").close()
+    open(a.out, "w", encoding="utf-8").close()
     mk = Monkey(a.seed, a.out, a.focus)
     sys.stdout = Ear(mk)
     mk.zm = None

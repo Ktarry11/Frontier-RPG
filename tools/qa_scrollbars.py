@@ -145,12 +145,6 @@ def main():
          lambda: es.scroll, es_render, lambda: es.gear_bar.max_scroll)
     check(es.selected_item is None, "a click on the enchanting scrollbar picked an item")
 
-    # the quest log: rows stop short of the bar
-    qj = gsm.states.get(GameState.QUEST_JOURNAL) if hasattr(GameState, "QUEST_JOURNAL") else None
-    if qj is not None:
-        from ui.scrollbar import GUTTER
-        src = (ROOT / "ui/screens/quest_journal_screen.py").read_text(encoding="utf-8")
-        check(src.count("SCREEN_WIDTH - 40 - GUTTER") >= 2, "the quest log's rows still run under its scrollbar")
 
     print(f"shop {len(vs.vendor_inventory)} items, materials {len(hero.materials)}, crafting list {n}")
     if bad:

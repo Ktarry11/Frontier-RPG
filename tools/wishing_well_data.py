@@ -109,7 +109,7 @@ LORE = {
     "The Candle That Won't Go Out": "There were five of them, and he's the one in the middle. He saw the others go, and he ducked. He's been burning in there for a hundred years, and he thinks that he's won, and he can't think why nobody's cheering.",
 }
 TOWN = dict(
-    map=TW, inn="wsh_innkeeper", trainers={"wsh_cook": ["cooking"], "wsh_clerk": ["inscription"], "wsh_sorter": ["mining", "jewelcrafting"]},
+    map=TW, inn="wsh_innkeeper", trainers={"wsh_cook": ["cooking"], "wsh_clerk": ["enchanting"], "wsh_sorter": ["mining", "jewelcrafting"]},
     box=("mailbox_wsh_innkeeper", (109, 98), "assets/tiles/market/props/mailbox_orc.png", "This is the mailbox. There's a sign on it that says 'LETTERS ONLY, NO WISHES'. Somebody's put a wish in it. You can hear it knocking."),
     vendors={
         "wsh_innkeeper": ("Innkeeper Silas Crown", "human", "male", 5, "down", 22, False, ["meal_river_fish", "drink_spring_flask", "spiced_wine", "mushroom_broth", "cook_flour", "cook_cheese", "cook_honey", "cook_water", "salt"],

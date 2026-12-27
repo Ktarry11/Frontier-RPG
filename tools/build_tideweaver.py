@@ -111,8 +111,8 @@ SKILLS = [
         tide="none", requires_talent=False, self_buff=None, first=20,
         description="Restores Mana to you.")),
     ("tidebond", "Tidebond", "priest_power_word_fortitude", dict(
-        tide="none", stat_mods={"hp5": 1}, first=6,
-        description="The party regains health every turn.")),
+        tide="none", stat_mods={"hp5": 1, "mp5": 4}, first=6,
+        description="The party regains health and Mana every turn.")),
     ("brinebreak", "Brinebreak", "warrior_sunder_armor", dict(
         tide="none", resource_type="mana", effect_type="debuff", duration=3, cooldown=4, first=18,
         stat_mods={"spell_damage_taken_pct": 3},

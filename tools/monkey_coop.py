@@ -21,7 +21,7 @@ SETUP = '''
 import sys
 from tools.monkey_play import Monkey, Ear
 mk = Monkey(%d, %r)
-open(mk.out, "w").close()
+open(mk.out, "w", encoding="utf-8").close()
 mk.attach(sm, zm, screen)
 sys.stdout = sys.stderr = Ear(mk)
 mk.fill_bags()

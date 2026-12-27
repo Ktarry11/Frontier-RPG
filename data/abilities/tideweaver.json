@@ -465,9 +465,10 @@
       "effect_type": "buff",
       "duration": 0,
       "stat_mods": {
-        "hp5": 1
+        "hp5": 1,
+        "mp5": 4
       },
-      "description": "The party regains health every turn.",
+      "description": "The party regains health and Mana every turn.",
       "ranks": [
         {
           "rank": 1,
