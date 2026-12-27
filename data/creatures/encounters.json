@@ -21362,6 +21362,128 @@
           }
         }
       }
+    },
+    "The Petrified Sea": {
+      "name": "The Petrified Sea",
+      "open_zone": {
+        "name": "The Petrified Sea",
+        "creatures": {
+          "Fin in the Road": 5,
+          "Malachite Ray": 3,
+          "White Gull, Very Heavy": 2
+        }
+      },
+      "subzones": {
+        "Dead Reckoning": {
+          "name": "Dead Reckoning",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Long Swell": {
+          "name": "The Long Swell",
+          "creatures": {
+            "Fin in the Road": 5,
+            "Malachite Ray": 4,
+            "White Gull, Very Heavy": 2,
+            "Old Topaz": 0
+          }
+        },
+        "The Wreck Field": {
+          "name": "The Wreck Field",
+          "creatures": {
+            "Hermit in a Cannon": 5,
+            "Crewman, Set to the Waist": 5
+          }
+        },
+        "The Flat Calm": {
+          "name": "The Flat Calm",
+          "creatures": {
+            "Fin in the Road": 3,
+            "Malachite Ray": 1,
+            "The One They Don't Fish For": 0
+          }
+        },
+        "The Kelp Stand": {
+          "name": "The Kelp Stand",
+          "creatures": {
+            "Serpentine Eel": 5,
+            "Kelp-Stand Snapper": 4
+          }
+        },
+        "The High Reef": {
+          "name": "The High Reef",
+          "creatures": {
+            "Carnelian Octopus": 4,
+            "Rose-Quartz Polyp": 4,
+            "Spined Gurnard": 4,
+            "The Amethyst Widow": 0
+          }
+        },
+        "The Pod": {
+          "name": "The Pod",
+          "creatures": {
+            "Hammerhead, Living Up to It": 5,
+            "Quartz Jelly": 4
+          }
+        },
+        "The Eye": {
+          "name": "The Eye",
+          "creatures": {
+            "Slab-Cutter": 5,
+            "Company Ganger": 3,
+            "Breaker, Mid-Fall": 3
+          }
+        }
+      },
+      "caves": {
+        "Full Fathom Five": {
+          "name": "Full Fathom Five",
+          "creatures": {
+            "Diver on the Company's Clock": 4,
+            "Jet-Banded Krait": 4,
+            "Lantern With Teeth": 4,
+            "Shaft Hand": 4,
+            "Trench Hag, Still Soft": 4,
+            "Ganger Holt Slade": 0,
+            "Ninety-One Needles": 0,
+            "The Anchor Nobody Weighed": 0,
+            "The Grouper in the Shaft": 0,
+            "The Last Wet Fathom": 0,
+            "The Light at the Bottom": 0
+          }
+        },
+        "The Air Pocket": {
+          "name": "The Air Pocket",
+          "creatures": {
+            "Bumphead, Dripping": 4,
+            "Pocket Crab": 4,
+            "What's Been Breathing In Here": 0
+          }
+        },
+        "The Swim-Through": {
+          "name": "The Swim-Through",
+          "creatures": {
+            "Reef Feeler": 4,
+            "Tunnel Gurnard": 4,
+            "The Moon That Swam In": 0
+          }
+        }
+      }
+    },
+    "Full Fathom Five": {
+      "name": "Full Fathom Five",
+      "caves": {
+        "Full Fathom Five: The Sea-Change": {
+          "name": "Full Fathom Five: The Sea-Change",
+          "creatures": {
+            "Eyes to Pearls": 4,
+            "Sea-Glass, Broken Once": 4,
+            "Rib That's Coral Now": 4,
+            "The Whirl, Let Go": 0,
+            "Something Rich and Strange": 0
+          }
+        }
+      }
     }
   }
 }

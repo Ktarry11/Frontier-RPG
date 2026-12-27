@@ -143,6 +143,11 @@ ZONES = {
         open={"The Colorless Country": "handbuilt_home_colorless"}, deeps="handbuilt_home_colorless_deeps", dungeon=("The Vat House",),
         doors=[("The Twin Colossals", (60, 66), (60, 70), "cave_entrances/ent_cc_arch", (8, 8), "The Colorless Country", (112, 196))],
         biome="mythical_forest", backgrounds={"The Colorless Country": "cc_country", "The Madder Ring": "cc_madder", "The Weld Ring": "cc_weld", "The Woad Ring": "cc_woad", "The Vat House": "cc_vats", "The Hare Warren": "cc_warren", "The Ochre Pit": "cc_ochre"}, effects="COLORLESS"),
+    # a sea that's turned to stone, and the fish still swim in it (docs/petrified_sea_brief.md; prestige 1, world/zone_gates.py)
+    "The Petrified Sea": dict(
+        open={"The Petrified Sea": "handbuilt_home_petrified"}, deeps="handbuilt_home_petrified_deeps", dungeon=("Full Fathom Five",),
+        doors=[("East Azshara", (150, 172), (150, 168), "cave_entrances/ent_pt_hull", (8, 7), "The Petrified Sea", (118, 199))],
+        biome="coast", backgrounds={"The Petrified Sea": "pt_swell", "The High Reef": "pt_reef", "Full Fathom Five": "pt_deep", "The Air Pocket": "pt_deep", "The Swim-Through": "pt_reef"}, effects="PETRIFIED"),
 }
 
 

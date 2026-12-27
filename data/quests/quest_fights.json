@@ -10036,6 +10036,74 @@
       "objective": "cb_de_rupture_fence",
       "where": "the fence at the Rupture",
       "callboard": true
+    },
+    "pts_new_arrival": {
+      "zone": "The Petrified Sea",
+      "at": [
+        96,
+        176
+      ],
+      "radius": 5,
+      "level": 53,
+      "waves": [
+        [
+          "Fin in the Road",
+          "Fin in the Road"
+        ],
+        [
+          "Hammerhead, Living Up to It",
+          "Fin in the Road",
+          "Fin in the Road"
+        ],
+        [
+          "White Gull, Very Heavy",
+          "Hammerhead, Living Up to It",
+          "White Gull, Very Heavy",
+          "Fin in the Road"
+        ]
+      ],
+      "where": "the west side of Dead Reckoning",
+      "intro": "You hear it before you see it. It's a ship, and it's got everything set, and it's coming down the back of the wave with a noise like a saw. Then it stops, and nobody on it does. Perpetua's shouting for the blankets. There are nineteen people lying on the green, groaning, and there's a fin coming up the road, and there's another one behind it.",
+      "between": [
+        "A cabin boy's sitting up. He's looking at the sea, and he's looking at his hand, flat on the top of it. \"You're all right, love,\" says Xochitl. \"It does that.\"",
+        "They've got fourteen of them onto the deck. There's one old man who won't be carried. He's walking, by himself, very slowly, with his arms held out as if it might start moving."
+      ],
+      "won": "That's all nineteen. Fergal's got soup on, and it's gone to the end of the table. The captain's the last. He stands at the rail with a blanket on and he looks out at it.\n\n\"But it's on the *chart*,\" he says.\n\n\"There we are,\" says Xochitl.",
+      "objective": "pts_new_arrival"
+    },
+    "pts_all_through_the_square": {
+      "zone": "The Petrified Sea",
+      "at": [
+        118,
+        174
+      ],
+      "radius": 6,
+      "level": 54,
+      "waves": [
+        [
+          "Slab-Cutter",
+          "Slab-Cutter"
+        ],
+        [
+          "Company Ganger",
+          "Slab-Cutter",
+          "Slab-Cutter"
+        ],
+        [
+          "Company Ganger",
+          "Slab-Cutter",
+          "Company Ganger",
+          "Breaker, Mid-Fall"
+        ]
+      ],
+      "where": "the square in Dead Reckoning, at night",
+      "intro": "It's past midnight, and nobody's gone to bed. They're all along the rails with their lamps shut. Then Tomasz puts his finger up. There's a small sound, like somebody running a thumb down a comb, and there it is. It's a fin, and it's as long as your thumb. It's got another one behind it. \"Don't anybody *move*,\" says Perpetua. And there are boots on the planks.",
+      "between": [
+        "\"That's Company property!\" There's a man with a sack. He gets as far as the bell, and Gharzul's standing next to it. He doesn't do anything. He only looks down, and he says, \"Do you take salt?\"",
+        "There are hundreds of them. They're coming up through the square in lines, and they go round people's feet. Philippa's got her skirt held up in both hands, and she's crying, and she doesn't seem to have noticed."
+      ],
+      "won": "They've gone through. You can hear them going away down the trough, like rain on a long roof. The planks have got a thousand tiny scratches in them, all going the same way.\n\nNobody wants to be the first to talk. Then Fergal says that he'll put the kettle on, and somebody ought to fetch it back from the end of the table.",
+      "objective": "pts_all_through_the_square"
     }
   }
 }

@@ -615,6 +615,8 @@ def stock_rows(late=False):
 
 #: the sea's heroic-only dungeons' last bosses -> (item id, name, slot, kind, type, identity, flavour): epic at 69
 SEA_HEROIC_ONLY = {
+    "The Last Wet Fathom": ("pts_little_ones_shell", "It's in There if You Listen", "trinket", "armor", None, "high_healer",
+                            "It's a small shell, and it's still soft. Hold it up to your ear. You'd think that it was only your own blood going round, but it's a bit too slow for that.", "gear_epic_in_there_if_you_listen"),
     "Admiral Halloway Grey": ("hb_greys_sealed_orders", "Grey's Sealed Orders", "neck", "armor", None,
                               "strength_haste", "A sealed letter in an oilskin pouch on a chain. Nobody's opened it, "
                               "and the wax still looks fresh."),

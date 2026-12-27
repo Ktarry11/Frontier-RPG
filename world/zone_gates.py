@@ -54,11 +54,13 @@ ZONE_MIN_LEVEL = {
 ZONE_MIN_PRESTIGE = {
     "The Round Road": 1, "The Eighty-Eighth": 1, "The Whirl": 1, "The Kitchen on the Pass": 1,          # docs/round_road_brief.md
     "The Colorless Country": 1, "The Vat House": 1, "The Hare Warren": 1, "The Ochre Pit": 1,          # docs/colorless_country_brief.md
+    "The Petrified Sea": 1, "Full Fathom Five": 1, "The Air Pocket": 1, "The Swim-Through": 1,          # docs/petrified_sea_brief.md
 }
 
 #: what you're told at the door until then: what it looks like, and then what to do about it
 _PRESTIGE_REFUSALS = {
     "The Round Road": "It's an old red gate with moss on it, and you can see straight through to the trees on the other side. You walk through it, and you're in Ashenvale. It might be different for somebody who's been round once already. (Opens at prestige {n}.)",
+    "The Petrified Sea": "It's the front half of a ship, and it's run up on something. You walk round the bow, and there's only the beach, and ordinary waves coming in. It might be different for somebody who's started again once already. (Opens at prestige {n}.)",
     "The Colorless Country": "It's an arch of grey stones, and the grass is grey for a yard or so all round it. There's nothing on the other side but more of Feralas. It might be different for somebody who's started again once already. (Opens at prestige {n}.)",
 }
 
@@ -66,6 +68,7 @@ _PRESTIGE_REFUSALS = {
 ZONE_FALLBACK = {
     **{z: ("Ashenvale East", 62, 174) for z in ("The Round Road", "The Eighty-Eighth", "The Whirl", "The Kitchen on the Pass")},
     **{z: ("The Twin Colossals", 60, 70) for z in ("The Colorless Country", "The Vat House", "The Hare Warren", "The Ochre Pit")},
+    **{z: ("East Azshara", 150, 168) for z in ("The Petrified Sea", "Full Fathom Five", "The Air Pocket", "The Swim-Through")},
     "Eclipsed Taurajo": ("Camp Taurajo", 3, 25),
     "The Quillboar Ground": ("Camp Taurajo", 3, 25),
     "Narache": ("Camp Taurajo", 3, 25),

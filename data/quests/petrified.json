@@ -1,0 +1,2209 @@
+{
+  "quests": [
+    {
+      "quest_id": "pts_sea_rough",
+      "title": "Sea, Rough",
+      "giver_npc_id": "pts_mayor",
+      "zone": "petrified_sea",
+      "level_min": 51,
+      "level_max": 53,
+      "description": "Welcome to Dead Reckoning. You're the thirty-second, and you're the first who's ever walked in on purpose. I'll put you in the log, like this. 'One arrival, on foot, dry.' Now I'll have to give you the talk. You can walk on it. It'll hold up a cathedral. What you can't do is to stop looking at it. They go through it the way that they'd go through water, and you'll see the fins come along the road with the gravel shutting up behind them. They've got bold this year. They come right up under the decks. We've always had an understanding with them, we take one in twenty and we leave the road alone, but they're hungry, and I've had two people bitten. The gulls are after the same dinner, and a gull here weighs what I do. I'd like it to be safe to get to the pump.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Fin in the Road",
+          "count": 8,
+          "zone": "petrified_sea"
+        },
+        {
+          "type": "kill",
+          "target": "White Gull, Very Heavy",
+          "count": 3,
+          "zone": "petrified_sea"
+        }
+      ],
+      "accept_text": "If the gravel stops moving, then you'd better stop too.",
+      "turn_in_text": "That's a good bit quieter. I'll put it down. 'The sea's rough, and there are fewer fins.'\n\nI don't like it, I'll be honest with you. A fin that size ought to have small ones with it. I've been looking back through the log. My grandmother used to write them in every spring, she'd put, 'Little ones came through last night.' I can't find when I last wrote that.",
+      "next_quest_id": "pts_one_in_twenty",
+      "reward_exp": 3200,
+      "reward_gold": 12850,
+      "unique_item_defs": [
+        {
+          "name": "Harbormistress's Gloves",
+          "slot": "hands",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 46,
+          "required_level": 51,
+          "sell_price": 6496,
+          "identity": "healer",
+          "icon_id": "gear_inv_gauntlets_10"
+        },
+        {
+          "name": "Harbormistress's Helm",
+          "slot": "head",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 23
+          },
+          "armor_value": 275,
+          "required_level": 51,
+          "sell_price": 7995,
+          "identity": "crusader",
+          "icon_id": "gear_inv_helmet_13"
+        },
+        {
+          "name": "Harbormistress's Greaves",
+          "slot": "feet",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 150,
+          "required_level": 51,
+          "sell_price": 6496,
+          "identity": "crusader",
+          "icon_id": "gear_inv_boots_04"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pts_one_in_twenty",
+      "title": "One in Twenty",
+      "giver_npc_id": "pts_fisher",
+      "zone": "petrified_sea",
+      "level_min": 51,
+      "level_max": 53,
+      "description": "She's right, there's no small ones. I've cut nine holes since the winter, and I've sat a week by each of them. I've had old fish. They come up slow, and they look at the hook, and they look at me. You start to think about what you're doing. My father showed me how to tell. You go to where the line's been, and you put your hand in as far as it'll go, and you feel for the wake. A big fish leaves a big one. A little fish, it's like a thread. I've got three holes out there, and I've lost my nerve for it. You've got younger hands. Would you put them in, and tell me if there's a thread?",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "petrified_sea",
+          "label": "Put your hand down Tomasz's three fishing holes",
+          "spots": [
+            {
+              "x": 70,
+              "y": 164,
+              "text": "It's as wide as a bucket, and the sides are smooth. You put your arm in up to the shoulder. There's a groove down there as thick as your leg, and it's old, and the edges have gone soft.",
+              "r": 3
+            },
+            {
+              "x": 40,
+              "y": 40,
+              "text": "This one's in the black. You put your hand down, and it's very cold. Something goes by underneath, a long way off. It takes nearly a minute. There isn't anything with it.",
+              "r": 3
+            },
+            {
+              "x": 178,
+              "y": 188,
+              "text": "There's a groove, and there's a groove, and you spread your fingers out and go round the sides, twice. There isn't a thread. You can feel a sort of a thump, though, in the stone. It's far down. It goes thump, and it stops, and it goes thump.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "Take your watch off first. I lost my father's.",
+      "turn_in_text": "There wasn't one? You went right round the sides?\n\nI'd hoped that it might only be me.\n\nWhat do you mean, it *thumps*?",
+      "next_quest_id": "pts_property_of",
+      "requires_quests": [
+        "pts_sea_rough"
+      ],
+      "reward_exp": 3200,
+      "reward_gold": 12850,
+      "unique_item_defs": [
+        {
+          "name": "Stone-Fisherman's Boots",
+          "slot": "feet",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 22,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 93,
+          "required_level": 51,
+          "sell_price": 6496,
+          "identity": "mender",
+          "icon_id": "gear_inv_boots_04"
+        },
+        {
+          "name": "Stone-Fisherman's Sabatons",
+          "slot": "feet",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8
+          },
+          "secondary_stats": {
+            "attack_power": 21,
+            "haste": 6
+          },
+          "armor_value": 225,
+          "required_level": 51,
+          "sell_price": 6496,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_boots_04"
+        },
+        {
+          "name": "Stone-Fisherman's Hood",
+          "slot": "head",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "frost_spell_power": 30
+          },
+          "armor_value": 57,
+          "required_level": 51,
+          "sell_price": 7995,
+          "identity": "frost",
+          "icon_id": "gear_inv_helmet_47"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pts_nineteen",
+      "title": "It Does That",
+      "giver_npc_id": "pts_shop",
+      "zone": "petrified_sea",
+      "level_min": 52,
+      "level_max": 53,
+      "description": "There's one due. I can feel it in my teeth. There's a wind out of Azshara and there isn't any moon, and somebody over there's saying, 'We'll make good time tonight.' We've got it down to an art. Perpetua does the shouting, and Fergal does soup, and I do the blankets. What I've never had is somebody to stand at the edge. They come off the front of the ship like peas, and they lie there, and it's the noise that does it, everything with teeth comes up to see. I lost one last time. He was a purser, and he was nearly at the steps. Will you stand there for me? You don't have to be nice to them. I'll be nice to them.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "pts_new_arrival",
+          "count": 1,
+          "label": "Stand at the west side of the town when the next ship comes in"
+        }
+      ],
+      "accept_text": "It'll sound like the end of the world. It's only a ship.",
+      "turn_in_text": "Nineteen in, and nineteen on the deck. That's never happened before, I've got to go and count them again.\n\nThe captain's asked me how he gets off. I gave him the piece of paper. It says, 'You walk.' He's been looking at it for ten minutes. They don't mind so much about the ship, you know. It's that they'd all been in such a *hurry*.",
+      "next_quest_id": null,
+      "reward_exp": 3200,
+      "reward_gold": 12850,
+      "unique_item_defs": [
+        {
+          "name": "Blanket-Carrier's Spear",
+          "slot": "main_hand",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 17
+          },
+          "secondary_stats": {
+            "attack_power": 46,
+            "hit_rating": 17
+          },
+          "armor_value": 0,
+          "required_level": 52,
+          "sell_price": 12493,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_weapon_halberd_02",
+          "weapon_damage_min": 98,
+          "weapon_damage_max": 132,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Blanket-Carrier's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 24,
+            "hit_rating": 6
+          },
+          "armor_value": 114,
+          "required_level": 52,
+          "sell_price": 7995,
+          "identity": "physical",
+          "icon_id": "gear_inv_shoulder_06"
+        },
+        {
+          "name": "Blanket-Carrier's Slippers",
+          "slot": "feet",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 21,
+            "haste": 5
+          },
+          "armor_value": 46,
+          "required_level": 52,
+          "sell_price": 6496,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_boots_02"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pts_soft_knees",
+      "title": "With Your Knees Soft",
+      "giver_npc_id": "pts_troll",
+      "zone": "petrified_sea",
+      "level_min": 51,
+      "level_max": 53,
+      "description": "De rays used to come up when I whistle. I had one, she was called Auntie. She had a big nick in her wing. I get on, an' I say, 'Take me round de reef, Auntie,' an' she take me round de reef. Now dey come up angry. Dey slap de ground. It ain't dem, mon, it's dat t'ing in de Eye, bangin' away all night long, it get in dey heads. I went by yesterday, an' dere was a whole flock of dem goin' round an' round, slappin' at not'in', an' dey near took a man's leg off. You can't talk to a ray when it's like dat. You got to put it down, quick, before it hurt somebody. I'd do it, but one of dem might be Auntie.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Malachite Ray",
+          "count": 8,
+          "zone": "petrified_sea"
+        }
+      ],
+      "accept_text": "If you see one wit' a nick, you whistle. Two notes, up an' den down.",
+      "turn_in_text": "You sure dere wasn't one wit' a nick?\n\nOh, dat's good. I ain't slept. I'm goin' to go out tonight to de quiet side, an' I'm goin' to whistle, an' I ain't goin' to be cross if nobody comes. I jus' want her to know dat I still live here.",
+      "next_quest_id": null,
+      "reward_exp": 3200,
+      "reward_gold": 12850,
+      "unique_item_defs": [
+        {
+          "name": "Ray-Rider's Spaulders",
+          "slot": "shoulder",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 21,
+            "hit_rating": 7
+          },
+          "armor_value": 183,
+          "required_level": 51,
+          "sell_price": 7995,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_shoulder_22"
+        },
+        {
+          "name": "Ray-Rider's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 17,
+            "strength": 11
+          },
+          "secondary_stats": {
+            "parry_rating": 8
+          },
+          "armor_value": 275,
+          "required_level": 51,
+          "sell_price": 7995,
+          "identity": "warden",
+          "icon_id": "gear_inv_shoulder_15"
+        },
+        {
+          "name": "Ray-Rider's Cloak",
+          "slot": "back",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 41,
+          "required_level": 51,
+          "sell_price": 5497,
+          "identity": "strength",
+          "icon_id": "gear_inv_misc_cape_04"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pts_property_of",
+      "title": "Property Of",
+      "giver_npc_id": "pts_smith",
+      "zone": "petrified_sea",
+      "level_min": 52,
+      "level_max": 54,
+      "description": "It thumps, does it? Then I'll tell you what it is, because I've been lying awake listening to it. It's a pump. There's a company set up in the Eye, the Grand Counter and Slab. They cut it up in sheets and they ship it off for kitchens. I didn't mind, there's plenty of sea. But I sold them their first wedges, and they're number sixes, and last week a lad came in and he asked me for a *nine*. Nobody wants a nine. You'd only want a nine for the black. They're cutting the black, they've gone right through all of it, and you don't put a pump in a hole unless it's wet. There's nowhere wet. There hasn't been for a thousand years. Get me some of the wedges off those cutters. I'd like to see how far down they've worn.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ptsq_wedge",
+          "count": 7
+        },
+        {
+          "type": "kill",
+          "target": "Company Ganger",
+          "count": 3,
+          "zone": "petrified_sea"
+        }
+      ],
+      "accept_text": "Mind the gangers. They've got blasting powder, and they aren't careful with it.",
+      "turn_in_text": "Look at that. That's a nine, and it's worn to nothing, and that's *salt* in the crack. That's wet salt!\n\nI made these. I made them good, too. Give me the whole lot, I'm going to melt them down, and then I'm going to go and sit somewhere by myself for a bit.",
+      "next_quest_id": "pts_where_they_come_from",
+      "requires_quests": [
+        "pts_one_in_twenty"
+      ],
+      "reward_exp": 3260,
+      "reward_gold": 13100,
+      "unique_item_defs": [
+        {
+          "name": "Chisel-Wright's Mantle",
+          "slot": "shoulder",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 11
+          },
+          "secondary_stats": {
+            "nature_spell_power": 31
+          },
+          "armor_value": 58,
+          "required_level": 52,
+          "sell_price": 8310,
+          "identity": "nature",
+          "icon_id": "gear_inv_shoulder_05"
+        },
+        {
+          "name": "Chisel-Wright's Girdle",
+          "slot": "waist",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "hit_rating": 6
+          },
+          "armor_value": 152,
+          "required_level": 52,
+          "sell_price": 5713,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_belt_29"
+        },
+        {
+          "name": "Chisel-Wright's Belt",
+          "slot": "waist",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "hit_rating": 6
+          },
+          "armor_value": 95,
+          "required_level": 52,
+          "sell_price": 5713,
+          "identity": "assassin",
+          "icon_id": "gear_inv_belt_01"
+        }
+      ],
+      "gear_reward_gear_level": 55,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pts_where_they_come_from",
+      "title": "Where They Come From",
+      "giver_npc_id": "pts_calm",
+      "zone": "petrified_sea",
+      "level_min": 52,
+      "level_max": 54,
+      "description": "I've got something to show you, and I've not told anybody. I thought that they'd say I'd been on my own too long. You'll have to lie down on your front, and put your hands round your eyes, like that. They go down. I've been here for four years, and that's what I've seen. When they're old, when they're so old that they've gone nearly white, they turn over, and they go straight down. They don't come up. And in the spring, a long way under, there'd be a light. It was a sort of a sparkle, like breath on a cold day, and it'd come *up*. I used to stay awake for it. I thought that it was the most wonderful thing I'd ever been shown. There hasn't been one since the thumping started. Go to the edge of the Eye, and look down past the works, and tell me if you can see it.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "petrified_sea",
+          "label": "Look down into the sea at the Flat Calm, and at the edge of the Eye",
+          "spots": [
+            {
+              "x": 40,
+              "y": 40,
+              "text": "You lie down on your front, and you put your hands round your eyes. It's black, and then it isn't. There's something white, very big and very slow, turning over. It goes down, and it goes on going down, until it's about as big as a star.",
+              "r": 3
+            },
+            {
+              "x": 122,
+              "y": 74,
+              "text": "You can see right down the hole from here, past the lamps and the ladders. It's green, and it's blue, and it's black. At the very bottom of it there's a glint, and it moves. There's a pipe going into it.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "Don't hurry your eyes. I gave mine a month.",
+      "turn_in_text": "It *moved*, did it? Then it's water. There's still some of it that's wet, right at the bottom, and that's where they've all been going.\n\nThey go down there to be born from. I don't know how else to say it. Every one of these great stone creatures started off soft, in the dark, in the last of the sea. And they came up through all of that, and they set on the way.\n\nThey've put a *pump* in it.",
+      "next_quest_id": "pts_free_fish",
+      "requires_quests": [
+        "pts_property_of"
+      ],
+      "reward_exp": 3260,
+      "reward_gold": 13100,
+      "unique_item_defs": [
+        {
+          "name": "Calm-Gazer's Waistguard",
+          "slot": "waist",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 16,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 229,
+          "required_level": 52,
+          "sell_price": 5713,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_belt_29"
+        },
+        {
+          "name": "Calm-Gazer's Staff",
+          "slot": "main_hand",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 23
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 63
+          },
+          "armor_value": 0,
+          "required_level": 52,
+          "sell_price": 12984,
+          "identity": "shadow",
+          "icon_id": "gear_inv_staff_24",
+          "weapon_damage_min": 40,
+          "weapon_damage_max": 55,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Calm-Gazer's Sash",
+          "slot": "waist",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 47,
+          "required_level": 52,
+          "sell_price": 5713,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_belt_18"
+        }
+      ],
+      "gear_reward_gear_level": 55,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pts_free_fish",
+      "title": "No Extra Charge for the Fish",
+      "giver_npc_id": "pts_goblin",
+      "zone": "petrified_sea",
+      "level_min": 53,
+      "level_max": 54,
+      "description": "Okay, so, hi. I'm off the clock. Can I ask you a thing? You know how there's sometimes a fish in the slab? We don't charge for it. It's a feature. I had a customer send one back. She said that it'd *moved*. I laughed at her. I put it out by the back stairs. I went out for a sandwich, and I had a look at it, and its eye was over here. And when I'd finished my sandwich its eye was over *here*. I've sold four hundred of those. They're in *kitchens*. I went and told Slade, and he said, 'Then it's fresh, charge extra.' I've got a quota, I've got a mother, I can't be seen doing anything. But the breakers in the Eye come down on the works every time the powder goes off, and if a few cutters were to stop turning up as well, then nobody'd be cutting any slabs for a while. That'd just be weather.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Slab-Cutter",
+          "count": 7,
+          "zone": "petrified_sea"
+        },
+        {
+          "type": "kill",
+          "target": "Breaker, Mid-Fall",
+          "count": 4,
+          "zone": "petrified_sea"
+        }
+      ],
+      "accept_text": "I never said anything. I said, 'It wipes clean.'",
+      "turn_in_text": "They've stopped the saws! It's all quiet out there.\n\nI took mine back. I carried it, it weighs as much as I do. I put it down in the road, and I sat on the step, and I ate my lunch. It took about an hour. Then there was just a fish-shaped hole in it, and a little line going off down the street.\n\nI'm writing to all four hundred of them. I've got the addresses. I'm really good at letters.",
+      "next_quest_id": "pts_down_the_shaft",
+      "requires_quests": [
+        "pts_where_they_come_from"
+      ],
+      "reward_exp": 3260,
+      "reward_gold": 13100,
+      "unique_item_defs": [
+        {
+          "name": "Saleswoman's Breeches",
+          "slot": "legs",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8,
+            "spirit": 6
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 138,
+          "required_level": 53,
+          "sell_price": 10387,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_pants_10"
+        },
+        {
+          "name": "Saleswoman's Pendant",
+          "slot": "neck",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 0,
+          "required_level": 53,
+          "sell_price": 6232,
+          "identity": "agility",
+          "icon_id": "gear_inv_jewelry_amulet_05"
+        },
+        {
+          "name": "Saleswoman's Legguards",
+          "slot": "legs",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 37
+          },
+          "armor_value": 220,
+          "required_level": 53,
+          "sell_price": 10387,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_pants_wolf"
+        }
+      ],
+      "gear_reward_gear_level": 55,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pts_down_the_shaft",
+      "title": "Five Good Fathoms",
+      "giver_npc_id": "pts_mayor",
+      "zone": "full_fathom_five",
+      "level_min": 53,
+      "level_max": 54,
+      "description": "I've read it all out, at supper. I read them Tomasz's holes, and Brunna's wedges, and what the Brother saw. Nobody said anything. Then Gharzul stood up, and he went and got his drum. I've told him to sit down. There's sixty yards of ladder, and there's a man called Slade at the bottom of it with a cellar full of powder. A lot of people shouting isn't going to help. It wants somebody quiet. They dug straight through a grouper's house on the way, and he's wedged himself in the shaft, and he won't let anybody by, and I can't say that I blame him. But you'll have to get past him. Then there's Slade. I don't want him hurt more than he needs to be. I'd like him to stop.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Grouper in the Shaft",
+          "count": 1,
+          "zone": "full_fathom_five"
+        },
+        {
+          "type": "kill_boss",
+          "target": "Ganger Holt Slade",
+          "count": 1,
+          "zone": "full_fathom_five"
+        }
+      ],
+      "accept_text": "Hold on to the rail. The green's slippery when it's been cut.",
+      "turn_in_text": "He gave you the keys? He just gave you them?\n\nI've got him in the cabin. He's been telling Fergal about the unit price. Fergal gave him a bowl of soup, and it slid off, and it went in his lap.\n\nI've put it in the log that there isn't any Company. But I can still hear it. It's still going, isn't it? He's told us that he can't turn it off from up here.",
+      "next_quest_id": "pts_the_last_of_it",
+      "requires_quests": [
+        "pts_free_fish"
+      ],
+      "reward_exp": 4238,
+      "reward_gold": 17030,
+      "unique_item_defs": [
+        {
+          "name": "Pump-Breaker's Leggings",
+          "slot": "legs",
+          "item_level": 56,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "spell_power": 41,
+            "haste": 12
+          },
+          "armor_value": 91,
+          "required_level": 53,
+          "sell_price": 16181,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_pants_02"
+        },
+        {
+          "name": "Pump-Breaker's Legplates",
+          "slot": "legs",
+          "item_level": 56,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 14,
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "attack_power": 34
+          },
+          "armor_value": 441,
+          "required_level": 53,
+          "sell_price": 16181,
+          "identity": "crusader",
+          "icon_id": "gear_inv_pants_11"
+        },
+        {
+          "name": "Pump-Breaker's Wristguards",
+          "slot": "wrist",
+          "item_level": 56,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "nature_spell_power": 28,
+            "haste": 9
+          },
+          "armor_value": 203,
+          "required_level": 53,
+          "sell_price": 8091,
+          "identity": "storm",
+          "icon_id": "gear_inv_bracer_08"
+        }
+      ],
+      "gear_reward_gear_level": 56,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "pts_the_last_of_it",
+      "title": "One Fathom, Wet",
+      "giver_npc_id": "pts_tauren",
+      "zone": "full_fathom_five",
+      "level_min": 54,
+      "level_max": 54,
+      "description": "Sit with me before you go. It won't take long. Put your hand flat. You can feel the pump, everybody can feel that. Now wait until it stops, in between. There's something frightened under it. I've been listening to that for two years, and I'd thought it was only the stone settling. There's an anchor on its way down through the black, it's been falling since the day of the storm, and it's got their chain caught round it now. There's something with needles that walks round and round in the blue. They're all of them in your road. And at the bottom there's one fathom that never turned. It's got every egg in the sea behind its back. It doesn't know that you're not one of them. You'll have to break the pump, and it'll have to be let wear itself out, like a child that won't be held. I'm sorry, but I don't know another way to do it.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Ninety-One Needles",
+          "count": 1,
+          "zone": "full_fathom_five"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Anchor Nobody Weighed",
+          "count": 1,
+          "zone": "full_fathom_five"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Last Wet Fathom",
+          "count": 1,
+          "zone": "full_fathom_five"
+        }
+      ],
+      "accept_text": "When it's finished, don't come straight up. Sit down there with it a while. It'd be rude to just go.",
+      "turn_in_text": "I felt it stop. I'd got my hand flat on the green, and it went thump, and I waited, and there wasn't another one.\n\nThen there was something else. It was very slow, I had to hold my breath to be sure. In, and out. In, and out.\n\nIt's the tide, friend. It's about as big as a room. It's going in and out all by itself, down there in the dark, just as if somebody was watching.",
+      "next_quest_id": "pts_little_ones",
+      "requires_quests": [
+        "pts_down_the_shaft"
+      ],
+      "reward_exp": 4238,
+      "reward_gold": 17030,
+      "unique_item_defs": [
+        {
+          "name": "Deep Listener's Bracers",
+          "slot": "wrist",
+          "item_level": 56,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 25
+          },
+          "armor_value": 127,
+          "required_level": 54,
+          "sell_price": 8091,
+          "identity": "feral",
+          "icon_id": "gear_inv_bracer_17"
+        },
+        {
+          "name": "Deep Listener's Vambraces",
+          "slot": "wrist",
+          "item_level": 56,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11
+          },
+          "secondary_stats": {
+            "attack_power": 28,
+            "haste": 9
+          },
+          "armor_value": 305,
+          "required_level": 54,
+          "sell_price": 8091,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_bracer_19"
+        },
+        {
+          "name": "Deep Listener's Cuffs",
+          "slot": "wrist",
+          "item_level": 56,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "holy_spell_power": 33
+          },
+          "armor_value": 63,
+          "required_level": 54,
+          "sell_price": 8091,
+          "identity": "holy",
+          "icon_id": "gear_inv_bracer_13"
+        }
+      ],
+      "gear_reward_gear_level": 56,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "pts_little_ones",
+      "title": "Little Ones Came Through",
+      "giver_npc_id": "pts_mayor",
+      "zone": "petrified_sea",
+      "level_min": 54,
+      "level_max": 54,
+      "description": "The Brother came running. He'd come the whole way across from the Calm, in his bare feet, and he couldn't get a word out. He just pointed down. It's coming up, and it's tonight. My grandmother says in the log that they always came through the town, right through the middle, it's the quickest way to the reef. She'd have everybody put their lamps out, and stand still. I've told them all. But some of Slade's men haven't been paid, and there's a fellow in Azshara who'll give you a gold piece for a live one in a jar. They'll be coming with sacks. I want one spring, just the one, where I can write it down. Will you stand in the square?",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "pts_all_through_the_square",
+          "count": 1,
+          "label": "Stand in the square at Dead Reckoning while the little ones come through"
+        }
+      ],
+      "accept_text": "Lamps out at midnight. And no boots, if you don't mind. It's for the noise.",
+      "turn_in_text": "I've done the log. I'll read it to you. 'There's no wind, and the sea's rough.'\n\n'Little ones came through last night.'\n\nI've had to do that page twice. I dripped on the first one.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "pts_the_last_of_it"
+      ],
+      "reward_exp": 3260,
+      "reward_gold": 13100,
+      "unique_item_defs": [
+        {
+          "name": "Night-Log's Hatchet",
+          "slot": "main_hand",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "axe_1h",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 24
+          },
+          "armor_value": 0,
+          "required_level": 54,
+          "sell_price": 9868,
+          "identity": "hunter",
+          "icon_id": "gear_inv_axe_10",
+          "weapon_damage_min": 73,
+          "weapon_damage_max": 100,
+          "attack_speed": 2.4,
+          "block_value": 0
+        },
+        {
+          "name": "Night-Log's Jerkin",
+          "slot": "chest",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 29
+          },
+          "armor_value": 138,
+          "required_level": 54,
+          "sell_price": 10387,
+          "identity": "agility",
+          "icon_id": "gear_inv_chest_leather_03"
+        },
+        {
+          "name": "Night-Log's Robe",
+          "slot": "chest",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8,
+            "spirit": 6
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 69,
+          "required_level": 54,
+          "sell_price": 10387,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_chest_cloth_40"
+        }
+      ],
+      "gear_reward_gear_level": 55,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pts_said_something_else",
+      "title": "Breakers Ahead",
+      "giver_npc_id": "pts_wrecks",
+      "zone": "petrified_sea",
+      "level_min": 51,
+      "level_max": 53,
+      "description": "They're still at their posts, that's what gets me. That's my ship, the red one. She went in up to the gunwales, and there were some of the crew down in the bilge, and it came in and it set round them. It didn't kill them. I don't know what you'd call it. It's got into them. They've come up out of there with a stone leg, or they're stone up to here, and they don't know what year it is. They grab hold of your coat, and they say, 'Is it land?' I tell them that it is. They've started going for people who don't answer. I sang out, you know. I did sing out. It'd be a kindness if somebody could tell them that they're relieved.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Crewman, Set to the Waist",
+          "count": 8,
+          "zone": "petrified_sea"
+        }
+      ],
+      "accept_text": "You say, 'You are relieved.' They'll say, 'I stand relieved.' They've got to be let say it.",
+      "turn_in_text": "Did they say it? All of them? Did a big fellow say it, with a ring in his ear?\n\nThat's Hollis, and he had the wheel.\n\nI've thought what I ought to have said. It came to me when you'd gone. I ought to have said, 'Hold on to somebody.'",
+      "next_quest_id": null,
+      "reward_exp": 3200,
+      "reward_gold": 12850,
+      "unique_item_defs": [
+        {
+          "name": "Lookout's Hauberk",
+          "slot": "chest",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 24,
+            "crit_chance_physical": 9
+          },
+          "armor_value": 216,
+          "required_level": 51,
+          "sell_price": 9994,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_chest_chain_07"
+        },
+        {
+          "name": "Lookout's Breastplate",
+          "slot": "chest",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "block_value": 13,
+            "defense_rating": 7
+          },
+          "armor_value": 325,
+          "required_level": 51,
+          "sell_price": 9994,
+          "identity": "bulwark",
+          "icon_id": "gear_inv_chest_plate13"
+        },
+        {
+          "name": "Lookout's Band",
+          "slot": "ring",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 0,
+          "required_level": 51,
+          "sell_price": 5997,
+          "identity": "agility",
+          "icon_id": "gear_inv_jewelry_ring_32"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pts_whoever_has_the_watch",
+      "title": "Whoever Has the Watch",
+      "giver_npc_id": "pts_wrecks",
+      "zone": "petrified_sea",
+      "level_min": 52,
+      "level_max": 53,
+      "description": "Where'd you get this? It's the captain's hand. It says, 'Whoever Has the Watch.' That was me. 'If you are reading this, then we have struck, and I expect that you think it's your doing. I set the course. I was told at Azshara that there was something wrong with the water, by a fisherman, and I didn't write it down, because I didn't want to look foolish. You've got the best eyes that I ever sailed with. Look after the brass.' He's gone and left me the *brass*. The hermits have got it, they've got a whole ship's worth, they've moved into the cannons and they won't come out. I'd like to get it back. I'm going to polish it. I'm going to do the whole lot.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ptsq_brass",
+          "count": 7
+        },
+        {
+          "type": "kill",
+          "target": "Hermit in a Cannon",
+          "count": 3,
+          "zone": "petrified_sea"
+        }
+      ],
+      "accept_text": "Stand to the side. One of them's still got a ball in.",
+      "turn_in_text": "It comes up lovely, look. You can see your face in it.\n\nI've screwed it all back on. She's got her bell, and she's got her lamp, and the rail round the stern. She isn't going anywhere. I went up to the masthead, when I'd done, and I had a look round. It was a very clear night.\n\nI said, 'All's well.' It carries, out here.",
+      "next_quest_id": null,
+      "reward_exp": 3200,
+      "reward_gold": 12850,
+      "unique_item_defs": [
+        {
+          "name": "Relieved Gloves",
+          "slot": "hands",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "frost_spell_power": 25
+          },
+          "armor_value": 46,
+          "required_level": 52,
+          "sell_price": 6496,
+          "identity": "frost",
+          "icon_id": "gear_inv_gauntlets_04"
+        },
+        {
+          "name": "Relieved Gauntlets",
+          "slot": "hands",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 23,
+            "haste": 7
+          },
+          "armor_value": 150,
+          "required_level": 52,
+          "sell_price": 6496,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_gauntlets_30"
+        },
+        {
+          "name": "Relieved Grips",
+          "slot": "hands",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 11,
+            "agility": 8
+          },
+          "secondary_stats": {
+            "dodge_rating": 6
+          },
+          "armor_value": 93,
+          "required_level": 52,
+          "sell_price": 6496,
+          "identity": "bear",
+          "icon_id": "gear_inv_gauntlets_26"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pts_three_hairs",
+      "title": "Three Hairs",
+      "giver_npc_id": "pts_reef",
+      "zone": "petrified_sea",
+      "level_min": 52,
+      "level_max": 53,
+      "description": "There, do you see it? No, you won't see it, it takes a year. Put your cheek on it, it's *warm*. I've been on this reef since the spring that I got here, and I'm telling you that it's alive, and it's stone, and it's both. I can prove it. I need seven slivers off the growing edge, fresh, and I can't cut them, because if I put a chisel to it I'd be as bad as that Company. But the gurnards scrape it. They back up against it, and it comes off on their spines. Of course, they won't hold still. And the polyps have all come out, they think it's spring, they've been fooled by the noise. Be careful of those. It feels like being slapped by a chandelier.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ptsq_core",
+          "count": 7
+        },
+        {
+          "type": "kill",
+          "target": "Rose-Quartz Polyp",
+          "count": 4,
+          "zone": "petrified_sea"
+        }
+      ],
+      "accept_text": "Don't put them in the same pocket. They'll join up.",
+      "turn_in_text": "They joined up. I put all seven in a dish and I went to find my glasses, and when I came back there was one.\n\nI've written to the Academy again. I haven't argued. I've just sent them the dish, and I put a note in that says, 'Please leave this on a windowsill, and measure it on Tuesdays.' They're the kind of people who won't be able to stop themselves.",
+      "next_quest_id": "pts_the_widow",
+      "reward_exp": 3200,
+      "reward_gold": 12850,
+      "unique_item_defs": [
+        {
+          "name": "Reef Surveyor's Handguards",
+          "slot": "hands",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 225,
+          "required_level": 52,
+          "sell_price": 6496,
+          "identity": "crusader",
+          "icon_id": "gear_inv_gauntlets_32"
+        },
+        {
+          "name": "Reef Surveyor's Shield",
+          "slot": "off_hand",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 9,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "block_value": 8
+          },
+          "armor_value": 421,
+          "required_level": 52,
+          "sell_price": 7995,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_18",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 49
+        },
+        {
+          "name": "Reef Surveyor's Hood",
+          "slot": "head",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 21,
+            "crit_chance_spell": 9
+          },
+          "armor_value": 57,
+          "required_level": 52,
+          "sell_price": 7995,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_helmet_19"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pts_the_widow",
+      "title": "She Won't Be Set in a Ring",
+      "giver_npc_id": "pts_reef",
+      "zone": "petrified_sea",
+      "level_min": 53,
+      "level_max": 53,
+      "description": "I've had a jeweler here. He was a very charming man. He wanted to know if there was any amethyst. I said that there was one, and she's about nine feet across, and she's got claws. I did tell him. They call her the Widow. It's because of the husband. Somebody cut him up in the first year, he's in a crown somewhere, and she's been looking for him ever since, and she takes it out on anything that glitters. She had the jeweler's case, and she had his watch. She'd have had his buttons if he hadn't been quick. I wouldn't ask, but she's started to crush the reef to see if he's under it. She's had a whole year of my hairs in one night. There's an octopus or two gone the same way, they pick up on it.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Amethyst Widow",
+          "count": 1,
+          "zone": "petrified_sea"
+        },
+        {
+          "type": "kill",
+          "target": "Carnelian Octopus",
+          "count": 4,
+          "zone": "petrified_sea"
+        }
+      ],
+      "accept_text": "Take your rings off. I'd take everything off that you wouldn't want to lose.",
+      "turn_in_text": "It's done, then. I'd got to be quite fond of her, from a distance.\n\nI found something where she used to sit. It's a claw, a small one, a male's. It's been polished. It hasn't been cut, it's just been held, over and over, until it was smooth. She'd had a bit of him all the time.\n\nI've put it back, and I've put her next to it. The reef'll grow over the both of them. I give it about nine hundred years.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "pts_three_hairs"
+      ],
+      "reward_exp": 4160,
+      "reward_gold": 16705,
+      "unique_item_defs": [
+        {
+          "name": "Gem-Cutter's Regret, Cap",
+          "slot": "head",
+          "item_level": 55,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 31,
+            "crit_chance_spell": 9
+          },
+          "armor_value": 152,
+          "required_level": 53,
+          "sell_price": 12464,
+          "identity": "mender",
+          "icon_id": "gear_inv_helmet_59"
+        },
+        {
+          "name": "Gem-Cutter's Regret, Cloak",
+          "slot": "back",
+          "item_level": 55,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 55,
+          "required_level": 53,
+          "sell_price": 8569,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_misc_cape_15"
+        },
+        {
+          "name": "Gem-Cutter's Regret, Coif",
+          "slot": "head",
+          "item_level": 55,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 11,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 26,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 244,
+          "required_level": 53,
+          "sell_price": 12464,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_helmet_34"
+        }
+      ],
+      "gear_reward_gear_level": 55,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "pts_it_rings",
+      "title": "Roof Beams",
+      "giver_npc_id": "pts_kelp",
+      "zone": "petrified_sea",
+      "level_min": 52,
+      "level_max": 53,
+      "description": "Can you hear that? That's a B flat. The big ones go lower. When I first came I couldn't sleep for it, and now I can't sleep without. I've had to stop cutting. It's the eels. They used to stay down in the roots, but they've come up into the stems, and they lie along them, and they're the same green. You put your hand round what you think's a bit of kelp. I've got nine fingers, look. I had ten in the spring. And the snappers have sat down on all my stacks. I want some of their shell while you're at it. Fergal's asked me for bowls, deep ones, with a lip on the one side.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Serpentine Eel",
+          "count": 7,
+          "zone": "petrified_sea"
+        },
+        {
+          "type": "fetch",
+          "target": "ptsq_shell",
+          "count": 5
+        }
+      ],
+      "accept_text": "If it's got a bend in it, and it's warm, then leave it be. If it blinks, then don't.",
+      "turn_in_text": "Those'll do very well! I've cut the lip eleven degrees.\n\nI gave the first one to Fergal, and he filled it up, and he put it down on the table. It stayed where it was. He looked at it for the longest time. He called his wife out of the kitchen. He said, 'Moira, come and look at this, it's *level*.'",
+      "next_quest_id": null,
+      "reward_exp": 3200,
+      "reward_gold": 12850,
+      "unique_item_defs": [
+        {
+          "name": "Kelp-Cutter's Slippers",
+          "slot": "feet",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 9
+          },
+          "secondary_stats": {
+            "nature_spell_power": 25
+          },
+          "armor_value": 46,
+          "required_level": 52,
+          "sell_price": 6496,
+          "identity": "nature",
+          "icon_id": "gear_inv_boots_09"
+        },
+        {
+          "name": "Kelp-Cutter's Helm",
+          "slot": "head",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9
+          },
+          "secondary_stats": {
+            "attack_power": 26,
+            "haste": 8
+          },
+          "armor_value": 275,
+          "required_level": 52,
+          "sell_price": 7995,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_helmet_48"
+        },
+        {
+          "name": "Kelp-Cutter's Greaves",
+          "slot": "feet",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 150,
+          "required_level": 52,
+          "sell_price": 6496,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_03"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pts_facing_in",
+      "title": "They All Turned Round",
+      "giver_npc_id": "pts_pod",
+      "zone": "petrified_sea",
+      "level_min": 53,
+      "level_max": 54,
+      "description": "I'll show you how they are. That's the old bull, he's on the outside. That's his sister. Those two are hers, and there's one that I think's only a friend. They could've run. A whale can outrun a storm. They made a ring, and they put their backs to it, and they put her in the middle. I come every day and I brush the grit off her. She's twelve feet long. I know it's silly. There's hammerheads that've been butting at the ring. It's that pump, it's got into their skulls, and they go for the nearest thing. They'd never have dared before. There's a bit out of the bull's side. He's stood there for a thousand years, and I'm not having it. And there's the jellies, they drift in over the top, and they sting her, and she can't so much as flinch.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hammerhead, Living Up to It",
+          "count": 7,
+          "zone": "petrified_sea"
+        },
+        {
+          "type": "kill",
+          "target": "Quartz Jelly",
+          "count": 5,
+          "zone": "petrified_sea"
+        }
+      ],
+      "accept_text": "Walk round the outside. We don't go in the ring unless we're asked.",
+      "turn_in_text": "I sat with her last night. It was very still, the thumping had stopped for a minute. I'd got my hand on her.\n\nYou'll have to take my word for this. She's got a crease, just at the corner of her eye. I've brushed that crease every day for six years, and I know it as well as my own hand.\n\nIt was on the *other side* this morning. She'd looked round to see who it was.",
+      "next_quest_id": null,
+      "reward_exp": 3260,
+      "reward_gold": 13100,
+      "unique_item_defs": [
+        {
+          "name": "Whale-Counter's Boots",
+          "slot": "feet",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6
+          },
+          "secondary_stats": {
+            "attack_power": 16,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 95,
+          "required_level": 53,
+          "sell_price": 6752,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_boots_plate_01"
+        },
+        {
+          "name": "Whale-Counter's Sabatons",
+          "slot": "feet",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 15,
+            "strength": 10
+          },
+          "secondary_stats": {
+            "parry_rating": 6
+          },
+          "armor_value": 229,
+          "required_level": 53,
+          "sell_price": 6752,
+          "identity": "warden",
+          "icon_id": "gear_inv_boots_04"
+        },
+        {
+          "name": "Whale-Counter's Mantle",
+          "slot": "shoulder",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 28
+          },
+          "armor_value": 58,
+          "required_level": 53,
+          "sell_price": 8310,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_25"
+        }
+      ],
+      "gear_reward_gear_level": 55,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pts_golden",
+      "title": "He Goes By Like a Cloud",
+      "giver_npc_id": "pts_troll",
+      "zone": "petrified_sea",
+      "level_min": 52,
+      "level_max": 52,
+      "description": "You ain't seen Topaz? Oh, mon, you're walkin' along, an' everyt'ing go yellow, like somebody open a door. An' you look up, an' he's goin' by over de top of you, right t'rough de wave, an' de sun's comin' t'rough him. I used to t'ink, 'One day I'm goin' to ride dat one.' Everybody t'inks it. He's got a hook in him. I seen it. It's one of de Company's, a big iron one, wit' a chain, dey was tryin' to pull him out whole to put in a bank. He got away wit' it. It's gone bad, an' he's gone mad wit' it, an' he come down on a camp last week an' dere ain't no camp now. I don' want to ride him no more. I jus' want somebody to make it stop hurtin'.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Old Topaz",
+          "count": 1,
+          "zone": "petrified_sea"
+        }
+      ],
+      "accept_text": "You whistle first, mon. Maybe he ain't forgot dat somebody used to.",
+      "turn_in_text": "You got it out? You got de hook out, an' he *stopped*?\n\nI saw him. He come over de town, very slow, very low. It went yellow all down de deck, an' everybody look up. He went round twice.\n\nAn' dere's anot'er one behind him, wit' a big nick in her wing. Dat's my Auntie, de old *devil*! No wonder she don' answer!",
+      "next_quest_id": null,
+      "reward_exp": 4082,
+      "reward_gold": 16380,
+      "unique_item_defs": [
+        {
+          "name": "Topaz-Chaser's Tome",
+          "slot": "off_hand",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 0,
+          "required_level": 52,
+          "sell_price": 8995,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_8",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Topaz-Chaser's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 31
+          },
+          "armor_value": 149,
+          "required_level": 52,
+          "sell_price": 11993,
+          "identity": "agility",
+          "icon_id": "gear_inv_shoulder_20"
+        },
+        {
+          "name": "Topaz-Chaser's Sash",
+          "slot": "waist",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 22,
+            "spell_hit_rating": 9
+          },
+          "armor_value": 61,
+          "required_level": 52,
+          "sell_price": 8245,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_belt_20"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "pts_nine_stories",
+      "title": "Nine Stories",
+      "giver_npc_id": "pts_mayor",
+      "zone": "petrified_sea",
+      "level_min": 52,
+      "level_max": 53,
+      "description": "We've a thing that we do after supper. There are nine of them, and it's one a night, and we go round. They're all about how it happened. Children always ask, and I think that it's better for them to have nine answers than one. People get very fond of their own. Fergal's is about a cook. Gharzul's has got a great deal of fighting in it, and the sea loses. I'll tell you any one of them that you like. I ought to say, before you ask, that nobody here knows. I've got the oldest log there is, and I've read it until the ink's come off on my thumb, and I don't either. I used to mind.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "salt",
+            "quarrel",
+            "true"
+          ]
+        }
+      ],
+      "accept_text": "Pull that chair up. It's the other one that you want, that one rolls.",
+      "turn_in_text": "That makes ten people who've read that page.\n\nI think about him sometimes, the one with the neat hand. He'd have put his pen down, and he'd have gone up on the deck, and there'd have been a wave as high as the topmast hanging over him, and not a sound. I'd give anything to know what he did next.\n\nI think that he'd have knocked on it. I think that anybody would.",
+      "next_quest_id": null,
+      "reward_exp": 3200,
+      "reward_gold": 12850,
+      "unique_item_defs": [
+        {
+          "name": "Storyteller's Spaulders",
+          "slot": "shoulder",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 24
+          },
+          "armor_value": 183,
+          "required_level": 52,
+          "sell_price": 7995,
+          "identity": "hunter",
+          "icon_id": "gear_inv_shoulder_04"
+        },
+        {
+          "name": "Storyteller's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7
+          },
+          "secondary_stats": {
+            "attack_power": 21,
+            "hit_rating": 7
+          },
+          "armor_value": 275,
+          "required_level": 52,
+          "sell_price": 7995,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_shoulder_22"
+        },
+        {
+          "name": "Storyteller's Pendant",
+          "slot": "neck",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 22
+          },
+          "armor_value": 0,
+          "required_level": 52,
+          "sell_price": 5997,
+          "identity": "arcane",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pts_speech",
+      "title": "A Position as a Governess",
+      "giver_npc_id": "pts_undead",
+      "zone": "petrified_sea",
+      "level_min": 52,
+      "level_max": 53,
+      "description": "Would you do something for me? It's a very small thing. I'd like you to stand there, and be somebody on a dock. I've had this speech for two years, and I've only ever said it to a barrel. I was going to be so good at it. I'd got a hat. I bought a ticket and I was too frightened to use it, so I got in the barrel instead, with the ticket in my hand, isn't that stupid? I wanted to land somewhere where nobody'd been to my funeral. And the ship stopped. Everybody else came off it screaming. I just sat there with my hat on. I thought, 'Well, I'm not there *yet*.' I've been not there yet ever since.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "say_it",
+            "governess",
+            "pale"
+          ]
+        }
+      ],
+      "accept_text": "You needn't say anything. You could look as if you were waiting for somebody.",
+      "turn_in_text": "Thank you. You did that very well. You looked quite pleased to see me.\n\nI spoke to Perpetua. She said that there's the sail locker, if I'd like it, it's dry. I said, 'Good morning, my name's Mrs. Philippa Crane, and I'm dead, and I teach fractions.' She said, 'Can you start on Monday?'\n\nI'd left out the hat. I'd forgotten I hadn't got it on.",
+      "next_quest_id": "pts_end_of_the_dock",
+      "reward_exp": 3200,
+      "reward_gold": 12850,
+      "unique_item_defs": [
+        {
+          "name": "Governess's Leggings",
+          "slot": "legs",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "holy_spell_power": 36
+          },
+          "armor_value": 67,
+          "required_level": 52,
+          "sell_price": 9994,
+          "identity": "holy",
+          "icon_id": "gear_inv_pants_10"
+        },
+        {
+          "name": "Governess's Girdle",
+          "slot": "waist",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 24
+          },
+          "armor_value": 150,
+          "required_level": 52,
+          "sell_price": 5497,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_belt_22"
+        },
+        {
+          "name": "Governess's Belt",
+          "slot": "waist",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 24
+          },
+          "armor_value": 93,
+          "required_level": 52,
+          "sell_price": 5497,
+          "identity": "healer",
+          "icon_id": "gear_inv_belt_08"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pts_end_of_the_dock",
+      "title": "The End of the Dock",
+      "giver_npc_id": "pts_undead",
+      "zone": "petrified_sea",
+      "level_min": 52,
+      "level_max": 53,
+      "description": "Since you've been so kind. The ticket was for Booty Bay. It's still good, it hasn't got a date on it. I'm not going. I've got the big ones at nine o'clock and the small ones at eleven. But I did promise somebody that I'd walk down that dock. It was only me that I promised. I've thought about it so often that I could draw it for you: there's the long pier, and there's a man selling fish, and it's morning. Would you go and do it? Walk all the way to the end. You could wear the hat, if you wanted. And then have a look at the sea, and tell me what it's doing.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "booty_bay",
+          "label": "Walk to the end of the long pier in Booty Bay",
+          "spots": [
+            {
+              "x": 95,
+              "y": 36,
+              "text": "It's the end of the long pier. There's a man selling fish. It's morning, or it's near enough. The water's coming in under the boards, and it's going out again, and it's making a noise like somebody turning over in bed. It does that the whole time, and you'd forgotten that it did.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "Hold on to the hat. I'm told that there's a breeze.",
+      "turn_in_text": "And it was *moving*? All of it, all of the time? How on earth does anybody get anything done?\n\nI told the little ones. I said, 'There's a place where the sea goes up and down all day long.' They didn't believe a word of it. The boy of nine put his hand up, and he said, 'What does it do that *for*?'\n\nI said that it was a very good question. I've written it up on the board.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "pts_speech"
+      ],
+      "reward_exp": 3200,
+      "reward_gold": 12850,
+      "unique_item_defs": [
+        {
+          "name": "Late Passenger's Waistguard",
+          "slot": "waist",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 225,
+          "required_level": 52,
+          "sell_price": 5497,
+          "identity": "crusader",
+          "icon_id": "gear_inv_belt_06"
+        },
+        {
+          "name": "Late Passenger's Shield",
+          "slot": "off_hand",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 21,
+            "haste": 5
+          },
+          "armor_value": 252,
+          "required_level": 52,
+          "sell_price": 7995,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_16",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 29
+        },
+        {
+          "name": "Late Passenger's Cuffs",
+          "slot": "wrist",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 24
+          },
+          "armor_value": 46,
+          "required_level": 52,
+          "sell_price": 4997,
+          "identity": "void",
+          "icon_id": "gear_inv_bracer_13"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pts_a_boat_with_my_name",
+      "title": "The Hat on the E",
+      "giver_npc_id": "pts_ines",
+      "zone": "petrified_sea",
+      "level_min": 52,
+      "level_max": 54,
+      "description": "There's a place in the Kelp where the stone's got a bubble in it. It's off by the far corner, and you can hear it, if you put your ear there. My husband's in it. He'd gone out to the boat for a net. He was on the bottom when it turned, he'd been diving for the anchor. No, I'm not a thousand years old. It still turns, a bit, here and there. It was a Tuesday. There was a soft place, and he'd gone down in it, and it shut. They cut in after him, and there was a bubble, and there was another one behind it, and they heard something breathing. They were so *pleased*. They came and got me. And it wasn't him. It's got his air. I've been mending nets for eight years. I'd like you to go in there and stop it, and I'd like you to bring me something of his, and I don't mind what it is.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "What's Been Breathing In Here",
+          "count": 1,
+          "zone": "air_pocket"
+        },
+        {
+          "type": "kill",
+          "target": "Bumphead, Dripping",
+          "count": 4,
+          "zone": "air_pocket"
+        }
+      ],
+      "accept_text": "The bumpheads won't hurt you if you go slowly. He used to say that they were like cows.",
+      "turn_in_text": "It was in the rowboat? That's his cap. That's his *pencil*.\n\nHe'd been doing the name on the little boat, for a surprise. He's got as far as 'I, N,' and he's done the hat. He's got it the right way round.\n\nHe'd been practicing.",
+      "next_quest_id": null,
+      "reward_exp": 4238,
+      "reward_gold": 17030,
+      "unique_item_defs": [
+        {
+          "name": "Net-Mender's Breeches",
+          "slot": "legs",
+          "item_level": 56,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 12,
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "attack_power": 37
+          },
+          "armor_value": 183,
+          "required_level": 52,
+          "sell_price": 16181,
+          "identity": "feral",
+          "icon_id": "gear_inv_pants_12"
+        },
+        {
+          "name": "Net-Mender's Band",
+          "slot": "ring",
+          "item_level": 56,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 30
+          },
+          "armor_value": 0,
+          "required_level": 52,
+          "sell_price": 9709,
+          "identity": "arcane",
+          "icon_id": "gear_inv_jewelry_ring_29"
+        },
+        {
+          "name": "Net-Mender's Legguards",
+          "slot": "legs",
+          "item_level": 56,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "nature_spell_power": 48,
+            "haste": 17
+          },
+          "armor_value": 294,
+          "required_level": 52,
+          "sell_price": 16181,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_wolf"
+        }
+      ],
+      "gear_reward_gear_level": 56,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "pts_dare",
+      "title": "Right Through and Out the Other Side",
+      "giver_npc_id": "pts_orc",
+      "zone": "petrified_sea",
+      "level_min": 52,
+      "level_max": 53,
+      "description": "The children here have got a dare. You go in one end of the reef, and you come out of the other, and you've got to touch the window. I'm a warrior of forty years. I've broken the gate of Theramore. A girl of seven asked me if I was scared. I said that I was busy. I've been busy for a week. I'm too *wide*. I got as far as the red part and I stuck, and I had to be pulled out by the boots, and they were all very nice about it. That's what I can't bear, everybody here's always so nice. But I saw something. There's a light in there that goes up and down. It's big, and it's pale. The gurnards were all running from it. If those children go in there now, then it'll have them. You're thinner than I am. Go and clear it out. And touch the window for me.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Moon That Swam In",
+          "count": 1,
+          "zone": "swim-through"
+        },
+        {
+          "type": "kill",
+          "target": "Tunnel Gurnard",
+          "count": 4,
+          "zone": "swim-through"
+        }
+      ],
+      "accept_text": "You'll want to breathe in at the red part. I didn't think of it.",
+      "turn_in_text": "It was the *moon*? You're telling me that you fought the moon, in a tunnel, for some children's game?\n\nI told the girl. I said that you'd touched the window. She said, 'That's them. What about you?'\n\nI've had an idea. I've been to see the chisel-woman. I'm not going to make it any wider, that'd be cheating. I'm going to stop having seconds.",
+      "next_quest_id": null,
+      "reward_exp": 4160,
+      "reward_gold": 16705,
+      "unique_item_defs": [
+        {
+          "name": "Reef-Runner's Robe",
+          "slot": "chest",
+          "item_level": 55,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 17
+          },
+          "secondary_stats": {
+            "frost_spell_power": 46
+          },
+          "armor_value": 90,
+          "required_level": 52,
+          "sell_price": 15580,
+          "identity": "frost",
+          "icon_id": "gear_inv_shirt_yellow_01"
+        },
+        {
+          "name": "Reef-Runner's Legplates",
+          "slot": "legs",
+          "item_level": 55,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 14,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 37
+          },
+          "armor_value": 433,
+          "required_level": 52,
+          "sell_price": 15580,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_wolf"
+        },
+        {
+          "name": "Reef-Runner's Wristguards",
+          "slot": "wrist",
+          "item_level": 55,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 21
+          },
+          "armor_value": 199,
+          "required_level": 52,
+          "sell_price": 7790,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_05"
+        }
+      ],
+      "gear_reward_gear_level": 55,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "pts_dont_fish",
+      "title": "The One They Don't Fish For",
+      "giver_npc_id": "pts_fisher",
+      "zone": "petrified_sea",
+      "level_min": 54,
+      "level_max": 54,
+      "description": "There's one hole that I didn't tell you about. It's out in the Calm, and it's my father's. I said that he sat for nineteen days, and he let a grouper go. That's what he told my mother. It wasn't a grouper. It's white, and it's as long as this ship. He'd got the line in his hand, and it came up under him, and it looked at him out of the one eye, and he said that it was like being read. He cut the line. He told me, 'There's one that we don't fish for, Tomek, and you leave it alone, and it'll leave us.' And it always has. But it's come in. It's followed the thumping, and it's gone wrong with it, it took a boat off the ice last night with two of the Company in it. I liked it better when I was scared of it and it was *out there*. I'm too old for this one. I've still got his knife.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The One They Don't Fish For",
+          "count": 1,
+          "zone": "petrified_sea"
+        }
+      ],
+      "accept_text": "If it looks at you, then look back. He said that he'd wished he had.",
+      "turn_in_text": "It's gone down? It turned over, and it went straight down?\n\nThen it was only old. It was on its way, and the noise had got it lost. They all go down there at the end, that Brother told me. He says that they're the ones who come up again in the spring, about as long as your thumb.\n\nI've filled in the hole. I put the knife in it first. I don't think he let it go because he was frightened. I think that it *asked* him.",
+      "next_quest_id": null,
+      "reward_exp": 4238,
+      "reward_gold": 17030,
+      "unique_item_defs": [
+        {
+          "name": "Line-Cutter's Bracers",
+          "slot": "wrist",
+          "item_level": 56,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9
+          },
+          "secondary_stats": {
+            "attack_power": 22,
+            "hit_rating": 9
+          },
+          "armor_value": 127,
+          "required_level": 54,
+          "sell_price": 8091,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_bracer_17"
+        },
+        {
+          "name": "Line-Cutter's Vambraces",
+          "slot": "wrist",
+          "item_level": 56,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 18,
+            "strength": 7
+          },
+          "secondary_stats": {
+            "defense_rating": 14
+          },
+          "armor_value": 305,
+          "required_level": 54,
+          "sell_price": 8091,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_10"
+        },
+        {
+          "name": "Line-Cutter's Gloves",
+          "slot": "hands",
+          "item_level": 56,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 21,
+            "crit_chance_spell": 9
+          },
+          "armor_value": 63,
+          "required_level": 54,
+          "sell_price": 10518,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_gauntlets_04"
+        }
+      ],
+      "gear_reward_gear_level": 56,
+      "gear_reward_rarity": "rare"
+    }
+  ]
+}

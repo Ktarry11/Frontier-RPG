@@ -1,0 +1,786 @@
+{
+  "_notes": "The Petrified Sea's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/petrified_data.py.",
+  "Old Topaz": [
+    {
+      "name": "Topaz Wingtip",
+      "slot": "main_hand",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "defense_rating": 14,
+        "dodge_rating": 9
+      },
+      "weapon_damage_min": 96,
+      "weapon_damage_max": 130,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "pts_topaz_wingtip"
+    },
+    {
+      "name": "Gold-Dusted Mantle",
+      "slot": "shoulder",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "intellect": 11,
+        "spirit": 11
+      },
+      "secondary_stats": {
+        "healing_power": 29
+      },
+      "armor_type": "cloth",
+      "armor_value": 76,
+      "stat_template": "spi_healer",
+      "item_id": "pts_gold_dusted_mantle"
+    },
+    {
+      "name": "Ray-Leather Bindings",
+      "slot": "wrist",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "strength": 15,
+        "agility": 15
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 124,
+      "stat_template": "agi_physical",
+      "item_id": "pts_ray_leather_bindings"
+    },
+    {
+      "name": "Whip-Tail Girdle",
+      "slot": "waist",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "intellect": 15,
+        "stamina": 15
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 199,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "pts_whip_tail_girdle"
+    }
+  ],
+  "The Amethyst Widow": [
+    {
+      "name": "Claw, Cut and Polished",
+      "slot": "main_hand",
+      "item_level": 56,
+      "rarity": "rare",
+      "required_level": 53,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "strength": 19,
+        "agility": 19
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 98,
+      "weapon_damage_max": 132,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "pts_claw,_cut_and_polished"
+    },
+    {
+      "name": "Violet Carapace",
+      "slot": "chest",
+      "item_level": 56,
+      "rarity": "rare",
+      "required_level": 53,
+      "primary_stats": {
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "defense_rating": 16,
+        "dodge_rating": 11
+      },
+      "armor_type": "plate",
+      "armor_value": 441,
+      "stat_template": "str_physical",
+      "item_id": "pts_violet_carapace"
+    },
+    {
+      "name": "Ring She Wouldn't Be Set In",
+      "slot": "ring",
+      "item_level": 56,
+      "rarity": "rare",
+      "required_level": 53,
+      "primary_stats": {
+        "intellect": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "spell_power": 12
+      },
+      "stat_template": "int_caster",
+      "item_id": "pts_ring_she_wouldnt_be_set_in"
+    },
+    {
+      "name": "Hood of a Hundred Facets",
+      "slot": "head",
+      "item_level": 56,
+      "rarity": "rare",
+      "required_level": 53,
+      "primary_stats": {
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "spell_power": 28,
+        "crit_chance_spell": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 77,
+      "stat_template": "int_caster",
+      "item_id": "pts_hood_of_a_hundred_facets"
+    }
+  ],
+  "The One They Don't Fish For": [
+    {
+      "name": "White Fin",
+      "slot": "back",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {
+        "agility": 14,
+        "stamina": 14
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 57,
+      "stat_template": "agi_physical",
+      "item_id": "pts_white_fin"
+    },
+    {
+      "name": "Jaw With the Line Still in It",
+      "slot": "two_hand",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 34,
+        "stamina": 44
+      },
+      "secondary_stats": {
+        "defense_rating": 26
+      },
+      "weapon_damage_min": 134,
+      "weapon_damage_max": 182,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "pts_jaw_with_the_line_still_in_it"
+    },
+    {
+      "name": "Tooth Like a Window",
+      "slot": "neck",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 28,
+        "mp5": 2
+      },
+      "stat_template": "spi_healer",
+      "item_id": "pts_tooth_like_a_window"
+    },
+    {
+      "name": "Boots Nobody Heard",
+      "slot": "feet",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {
+        "strength": 16,
+        "agility": 16
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 129,
+      "stat_template": "agi_physical",
+      "item_id": "pts_boots_nobody_heard"
+    }
+  ],
+  "The Grouper in the Shaft": [
+    {
+      "name": "Scale the Size of a Dinner Plate",
+      "slot": "off_hand",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 21
+      },
+      "armor_value": 581,
+      "block_value": 67,
+      "stat_template": "str_physical",
+      "item_id": "pts_scale_the_size_of_a_dinner_plate",
+      "secondary_stats": {
+        "dodge_rating": 9,
+        "parry_rating": 7
+      }
+    },
+    {
+      "name": "Thick-Lipped Helm",
+      "slot": "head",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {
+        "intellect": 19,
+        "stamina": 19
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 379,
+      "stat_template": "str_int_hybrid",
+      "item_id": "pts_thick_lipped_helm"
+    },
+    {
+      "name": "Cord It Bit Through",
+      "slot": "waist",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {
+        "intellect": 9,
+        "spirit": 9
+      },
+      "secondary_stats": {
+        "healing_power": 25
+      },
+      "armor_type": "cloth",
+      "armor_value": 64,
+      "stat_template": "spi_healer",
+      "item_id": "pts_cord_it_bit_through"
+    },
+    {
+      "name": "Wedge-Tail Waders",
+      "slot": "legs",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {
+        "strength": 22,
+        "agility": 22
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 187,
+      "stat_template": "agi_physical",
+      "item_id": "pts_wedge_tail_waders"
+    }
+  ],
+  "Ganger Holt Slade": [
+    {
+      "name": "Slade's Good Coat",
+      "slot": "chest",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {
+        "agility": 22,
+        "stamina": 22
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 187,
+      "stat_template": "agi_physical",
+      "item_id": "pts_slades_good_coat"
+    },
+    {
+      "name": "Slab Hook",
+      "slot": "main_hand",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 16,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "defense_rating": 10
+      },
+      "weapon_damage_min": 99,
+      "weapon_damage_max": 135,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "pts_slab_hook"
+    },
+    {
+      "name": "Paymaster's Spectacles",
+      "slot": "head",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {
+        "intellect": 16,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "spell_power": 17
+      },
+      "armor_type": "cloth",
+      "armor_value": 79,
+      "stat_template": "int_caster",
+      "item_id": "pts_paymasters_spectacles"
+    },
+    {
+      "name": "Powder-Black Gauntlets",
+      "slot": "hands",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {
+        "strength": 10,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "defense_rating": 12,
+        "dodge_rating": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 310,
+      "stat_template": "str_physical",
+      "item_id": "pts_powder_black_gauntlets"
+    }
+  ],
+  "Ninety-One Needles": [
+    {
+      "name": "Needle Thirty-Four",
+      "slot": "main_hand",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 20,
+        "agility": 20
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 99,
+      "weapon_damage_max": 135,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "pts_needle_thirty_four"
+    },
+    {
+      "name": "Lapis Spine Wand",
+      "slot": "ranged",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "spell_power": 21,
+        "crit_chance_spell": 6
+      },
+      "weapon_damage_min": 84,
+      "weapon_damage_max": 114,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "pts_lapis_spine_wand"
+    },
+    {
+      "name": "Pincushion Pauldrons",
+      "slot": "shoulder",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {
+        "intellect": 19,
+        "stamina": 19
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 253,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "pts_pincushion_pauldrons"
+    },
+    {
+      "name": "Ring With One Left in It",
+      "slot": "ring",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {
+        "healing_power": 22
+      },
+      "stat_template": "spi_healer",
+      "item_id": "pts_ring_with_one_left_in_it"
+    }
+  ],
+  "The Anchor Nobody Weighed": [
+    {
+      "name": "Anchor Ring",
+      "slot": "ring",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "defense_rating": 7
+      },
+      "stat_template": "str_physical",
+      "item_id": "pts_anchor_ring"
+    },
+    {
+      "name": "One Fluke of It",
+      "slot": "two_hand",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 34,
+        "stamina": 44
+      },
+      "secondary_stats": {
+        "defense_rating": 26
+      },
+      "weapon_damage_min": 134,
+      "weapon_damage_max": 182,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "pts_one_fluke_of_it"
+    },
+    {
+      "name": "Chain-Link Leggings",
+      "slot": "legs",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {
+        "agility": 22,
+        "stamina": 22
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 299,
+      "stat_template": "agi_physical",
+      "item_id": "pts_chain_link_leggings"
+    },
+    {
+      "name": "Lead That Came Up Wet",
+      "slot": "neck",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "spell_power": 21,
+        "crit_chance_spell": 6
+      },
+      "stat_template": "int_caster",
+      "item_id": "pts_lead_that_came_up_wet"
+    }
+  ],
+  "The Last Wet Fathom": [
+    {
+      "name": "Robe That Won't Dry",
+      "slot": "chest",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {
+        "intellect": 12,
+        "spirit": 12
+      },
+      "secondary_stats": {
+        "healing_power": 33,
+        "crit_chance_spell": 9
+      },
+      "armor_type": "cloth",
+      "armor_value": 93,
+      "stat_template": "spi_healer",
+      "item_id": "pts_robe_that_wont_dry"
+    },
+    {
+      "name": "Bottle of the Last of It",
+      "slot": "off_hand",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 53,
+        "mp5": 5
+      },
+      "stat_template": "spi_healer",
+      "item_id": "pts_bottle_of_the_last_of_it"
+    },
+    {
+      "name": "Soft-Shell Gloves",
+      "slot": "hands",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {
+        "strength": 16,
+        "agility": 16
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 129,
+      "stat_template": "agi_physical",
+      "item_id": "pts_soft_shell_gloves"
+    },
+    {
+      "name": "Tidemark Sabatons",
+      "slot": "feet",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {
+        "intellect": 16,
+        "stamina": 16
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 207,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "pts_tidemark_sabatons"
+    }
+  ],
+  "The Light at the Bottom": [
+    {
+      "name": "Light on a Stalk",
+      "slot": "two_hand",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 38,
+        "stamina": 38
+      },
+      "secondary_stats": {
+        "spell_power": 31
+      },
+      "weapon_damage_min": 54,
+      "weapon_damage_max": 74,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "pts_light_on_a_stalk"
+    },
+    {
+      "name": "Mantle of the Last Thing You See",
+      "slot": "shoulder",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {
+        "agility": 19,
+        "stamina": 19
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 158,
+      "stat_template": "agi_physical",
+      "item_id": "pts_mantle_of_the_last_thing_you_see"
+    },
+    {
+      "name": "Cold Lantern",
+      "slot": "off_hand",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "spell_power": 29,
+        "crit_chance_spell": 8
+      },
+      "stat_template": "int_caster",
+      "item_id": "pts_cold_lantern"
+    },
+    {
+      "name": "Helm Full of Teeth",
+      "slot": "head",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {
+        "strength": 16,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "defense_rating": 10
+      },
+      "armor_type": "plate",
+      "armor_value": 379,
+      "stat_template": "str_physical",
+      "item_id": "pts_helm_full_of_teeth"
+    }
+  ],
+  "What's Been Breathing In Here": [
+    {
+      "name": "Bubble You Can Wear",
+      "slot": "head",
+      "item_level": 56,
+      "rarity": "rare",
+      "required_level": 53,
+      "primary_stats": {
+        "intellect": 11,
+        "spirit": 11
+      },
+      "secondary_stats": {
+        "healing_power": 30
+      },
+      "armor_type": "cloth",
+      "armor_value": 77,
+      "stat_template": "spi_healer",
+      "item_id": "pts_bubble_you_can_wear"
+    },
+    {
+      "name": "Long-Jaw Blade",
+      "slot": "two_hand",
+      "item_level": 56,
+      "rarity": "rare",
+      "required_level": 53,
+      "weapon_type": "sword_2h",
+      "primary_stats": {
+        "strength": 33,
+        "stamina": 43
+      },
+      "secondary_stats": {
+        "defense_rating": 25
+      },
+      "weapon_damage_min": 132,
+      "weapon_damage_max": 179,
+      "attack_speed": 3.4,
+      "stat_template": "str_physical",
+      "item_id": "pts_long_jaw_blade"
+    },
+    {
+      "name": "Wet Leather Wraps",
+      "slot": "wrist",
+      "item_level": 56,
+      "rarity": "rare",
+      "required_level": 53,
+      "primary_stats": {
+        "agility": 15,
+        "stamina": 15
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 127,
+      "stat_template": "agi_physical",
+      "item_id": "pts_wet_leather_wraps"
+    },
+    {
+      "name": "Last of His Air",
+      "slot": "neck",
+      "item_level": 56,
+      "rarity": "rare",
+      "required_level": 53,
+      "primary_stats": {
+        "strength": 14,
+        "agility": 14
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "pts_last_of_his_air"
+    }
+  ],
+  "The Moon That Swam In": [
+    {
+      "name": "Hem of the Moon",
+      "slot": "back",
+      "item_level": 56,
+      "rarity": "rare",
+      "required_level": 53,
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {
+        "healing_power": 22
+      },
+      "armor_type": "cloth",
+      "armor_value": 56,
+      "stat_template": "spi_healer",
+      "item_id": "pts_hem_of_the_moon"
+    },
+    {
+      "name": "Pale Bow",
+      "slot": "ranged",
+      "item_level": 56,
+      "rarity": "rare",
+      "required_level": 53,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 9,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "attack_power": 16
+      },
+      "weapon_damage_min": 83,
+      "weapon_damage_max": 112,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "pts_pale_bow"
+    },
+    {
+      "name": "Tide-Pulled Belt",
+      "slot": "waist",
+      "item_level": 56,
+      "rarity": "rare",
+      "required_level": 53,
+      "primary_stats": {
+        "intellect": 13,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "spell_power": 14
+      },
+      "armor_type": "cloth",
+      "armor_value": 63,
+      "stat_template": "int_caster",
+      "item_id": "pts_tide_pulled_belt"
+    },
+    {
+      "name": "Bell-Shaped Shield",
+      "slot": "off_hand",
+      "item_level": 56,
+      "rarity": "rare",
+      "required_level": 53,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 25
+      },
+      "armor_value": 571,
+      "block_value": 66,
+      "stat_template": "str_physical",
+      "item_id": "pts_bell_shaped_shield"
+    }
+  ]
+}

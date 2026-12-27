@@ -646,6 +646,11 @@ COLORLESS = {
     "weather": [{"layer": "atm_golden_motes", "strength": 0.1, "floor": 0.05, "tile": 18, "speed": (2, 1)}],
     "glows": {"strength": 0.9},
 }
+#: the Petrified Sea: sun on polished stone, and salt in the air (26 Dec 2026)
+PETRIFIED = {
+    "weather": [{"layer": "atm_golden_motes", "strength": 0.12, "floor": 0.06, "tile": 18, "speed": (4, 1)}],
+    "glows": {"strength": 0.9},
+}
 #: the Slack Tide: too bright, and nothing moving (25 Dec 2026)
 SLACK_TIDE = {
     "glows": {"strength": 0.9},

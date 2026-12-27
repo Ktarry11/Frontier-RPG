@@ -59744,6 +59744,382 @@
       "ability_kit": "plain_linen",
       "boss_multiplier": 3.2,
       "mythic_only": true
+    },
+    "Fin in the Road": {
+      "template": "beast_fast",
+      "level_range": [
+        51,
+        52
+      ],
+      "is_boss": false,
+      "ability_kit": "fin_in_the_road"
+    },
+    "Malachite Ray": {
+      "template": "beast_large",
+      "level_range": [
+        51,
+        52
+      ],
+      "is_boss": false,
+      "ability_kit": "malachite_ray"
+    },
+    "White Gull, Very Heavy": {
+      "template": "beast_fast",
+      "level_range": [
+        51,
+        52
+      ],
+      "is_boss": false,
+      "ability_kit": "white_gull,_very_heavy"
+    },
+    "Hermit in a Cannon": {
+      "template": "beast_large",
+      "level_range": [
+        51,
+        52
+      ],
+      "is_boss": false,
+      "ability_kit": "hermit_in_a_cannon"
+    },
+    "Crewman, Set to the Waist": {
+      "template": "undead_warrior",
+      "level_range": [
+        51,
+        52
+      ],
+      "is_boss": false,
+      "ability_kit": "crewman,_set_to_the_waist"
+    },
+    "Hammerhead, Living Up to It": {
+      "template": "beast_large",
+      "level_range": [
+        52,
+        53
+      ],
+      "is_boss": false,
+      "ability_kit": "hammerhead,_living_up_to_it"
+    },
+    "Serpentine Eel": {
+      "template": "beast_fast",
+      "level_range": [
+        52,
+        53
+      ],
+      "is_boss": false,
+      "ability_kit": "serpentine_eel"
+    },
+    "Kelp-Stand Snapper": {
+      "template": "beast_large",
+      "level_range": [
+        52,
+        53
+      ],
+      "is_boss": false,
+      "ability_kit": "kelp_stand_snapper"
+    },
+    "Carnelian Octopus": {
+      "template": "beast_fast",
+      "level_range": [
+        52,
+        53
+      ],
+      "is_boss": false,
+      "ability_kit": "carnelian_octopus"
+    },
+    "Rose-Quartz Polyp": {
+      "template": "elemental_caster",
+      "level_range": [
+        52,
+        53
+      ],
+      "is_boss": false,
+      "ability_kit": "rose_quartz_polyp"
+    },
+    "Spined Gurnard": {
+      "template": "beast_fast",
+      "level_range": [
+        52,
+        53
+      ],
+      "is_boss": false,
+      "ability_kit": "spined_gurnard"
+    },
+    "Quartz Jelly": {
+      "template": "elemental_caster",
+      "level_range": [
+        53,
+        54
+      ],
+      "is_boss": false,
+      "ability_kit": "quartz_jelly"
+    },
+    "Slab-Cutter": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        53,
+        54
+      ],
+      "is_boss": false,
+      "ability_kit": "slab_cutter"
+    },
+    "Company Ganger": {
+      "template": "humanoid_caster",
+      "level_range": [
+        53,
+        54
+      ],
+      "is_boss": false,
+      "ability_kit": "company_ganger"
+    },
+    "Breaker, Mid-Fall": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        53,
+        54
+      ],
+      "is_boss": false,
+      "ability_kit": "breaker,_mid_fall"
+    },
+    "Old Topaz": {
+      "template": "beast_large",
+      "level_range": [
+        52,
+        52
+      ],
+      "is_boss": true,
+      "ability_kit": "old_topaz",
+      "boss_multiplier": 1.7
+    },
+    "The Amethyst Widow": {
+      "template": "beast_large",
+      "level_range": [
+        53,
+        53
+      ],
+      "is_boss": true,
+      "ability_kit": "the_amethyst_widow",
+      "boss_multiplier": 1.7
+    },
+    "The One They Don't Fish For": {
+      "template": "beast_large",
+      "level_range": [
+        54,
+        54
+      ],
+      "is_boss": true,
+      "ability_kit": "the_one_they_dont_fish_for",
+      "boss_multiplier": 1.8
+    },
+    "Shaft Hand": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        53,
+        54
+      ],
+      "is_boss": false,
+      "ability_kit": "shaft_hand"
+    },
+    "Diver on the Company's Clock": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        53,
+        54
+      ],
+      "is_boss": false,
+      "ability_kit": "diver_on_the_companys_clock"
+    },
+    "Jet-Banded Krait": {
+      "template": "beast_fast",
+      "level_range": [
+        53,
+        54
+      ],
+      "is_boss": false,
+      "ability_kit": "jet_banded_krait"
+    },
+    "Lantern With Teeth": {
+      "template": "beast_large",
+      "level_range": [
+        53,
+        54
+      ],
+      "is_boss": false,
+      "ability_kit": "lantern_with_teeth"
+    },
+    "Trench Hag, Still Soft": {
+      "template": "beast_fast",
+      "level_range": [
+        54,
+        54
+      ],
+      "is_boss": false,
+      "ability_kit": "trench_hag,_still_soft"
+    },
+    "The Grouper in the Shaft": {
+      "template": "beast_large",
+      "level_range": [
+        54,
+        54
+      ],
+      "is_boss": true,
+      "ability_kit": "the_grouper_in_the_shaft",
+      "boss_multiplier": 2.5
+    },
+    "Ganger Holt Slade": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        54,
+        54
+      ],
+      "is_boss": true,
+      "ability_kit": "ganger_holt_slade",
+      "boss_multiplier": 2.5
+    },
+    "Ninety-One Needles": {
+      "template": "beast_large",
+      "level_range": [
+        54,
+        54
+      ],
+      "is_boss": true,
+      "ability_kit": "ninety_one_needles",
+      "boss_multiplier": 2.5
+    },
+    "The Anchor Nobody Weighed": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        54,
+        54
+      ],
+      "is_boss": true,
+      "ability_kit": "the_anchor_nobody_weighed",
+      "boss_multiplier": 2.6
+    },
+    "The Last Wet Fathom": {
+      "template": "elemental_caster",
+      "level_range": [
+        54,
+        54
+      ],
+      "is_boss": true,
+      "ability_kit": "the_last_wet_fathom",
+      "boss_multiplier": 2.8
+    },
+    "The Light at the Bottom": {
+      "template": "beast_large",
+      "level_range": [
+        54,
+        54
+      ],
+      "is_boss": true,
+      "ability_kit": "the_light_at_the_bottom",
+      "boss_multiplier": 2.7,
+      "heroic_only": true
+    },
+    "Bumphead, Dripping": {
+      "template": "beast_large",
+      "level_range": [
+        52,
+        53
+      ],
+      "is_boss": false,
+      "ability_kit": "bumphead,_dripping"
+    },
+    "Pocket Crab": {
+      "template": "beast_fast",
+      "level_range": [
+        52,
+        53
+      ],
+      "is_boss": false,
+      "ability_kit": "pocket_crab"
+    },
+    "What's Been Breathing In Here": {
+      "template": "beast_large",
+      "level_range": [
+        53,
+        53
+      ],
+      "is_boss": true,
+      "ability_kit": "whats_been_breathing_in_here",
+      "boss_multiplier": 2.4
+    },
+    "Reef Feeler": {
+      "template": "elemental_caster",
+      "level_range": [
+        52,
+        53
+      ],
+      "is_boss": false,
+      "ability_kit": "reef_feeler"
+    },
+    "Tunnel Gurnard": {
+      "template": "beast_fast",
+      "level_range": [
+        52,
+        53
+      ],
+      "is_boss": false,
+      "ability_kit": "tunnel_gurnard"
+    },
+    "The Moon That Swam In": {
+      "template": "elemental_caster",
+      "level_range": [
+        53,
+        53
+      ],
+      "is_boss": true,
+      "ability_kit": "the_moon_that_swam_in",
+      "boss_multiplier": 2.4
+    },
+    "Eyes to Pearls": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "eyes_to_pearls"
+    },
+    "Rib That's Coral Now": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "rib_thats_coral_now"
+    },
+    "Sea-Glass, Broken Once": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sea_glass,_broken_once"
+    },
+    "The Whirl, Let Go": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_whirl,_let_go",
+      "boss_multiplier": 2.8,
+      "mythic_only": true
+    },
+    "Something Rich and Strange": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "something_rich_and_strange",
+      "boss_multiplier": 3.2,
+      "mythic_only": true
     }
   }
 }

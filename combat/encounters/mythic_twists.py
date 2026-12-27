@@ -480,6 +480,13 @@ TWISTS = {
     "The Moon You Had": _doom("Sets, and You With It", dispel="magic", school="arcane", first=5),
     "Captain Lowell Pruitt": _blow("Puts You in the Crash Position", first=5),
     "The Last Night of It": _slow("Too Late to Be Up", dispel="magic", school="shadow", first=6),
+    # ---------------------------------------------------------------- Full Fathom Five
+    "The Grouper in the Shaft": _blow("Leans on You", first=4),
+    "Ganger Holt Slade": _row("Lets the Whole Box Go", school="fire", first=5),
+    "Ninety-One Needles": _hold("Pinned Where You Stand", first=5),
+    "The Anchor Nobody Weighed": _soak("Hits the Bottom", first=6),
+    "The Last Wet Fathom": _slow("Up to Your Chin", dispel="magic", school="frost", first=4),
+    "The Light at the Bottom": _doom("You Looked at It", first=4),
     # ---------------------------------------------------------------- the Vat House
     "What Settled in the Red Vat": _soak("Boils Over", school="fire", first=5),
     "The Mordant": _spread("Bites Through", dispel="disease", school="nature", first=4),

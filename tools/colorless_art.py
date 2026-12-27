@@ -29,7 +29,7 @@ C = "assets/creatures/"
 CREATURES = {
     "paled_stag": ("stag", None, 0.06, 1.35), "washed_wolf": ("ps_dire_wolf", None, 0.05, 1.2), "grey_owl": ("cs_canopy_owl", None, 0.05, 1.15), "chalk_hare": ("sk_sky_hare", None, 0.1, 1.25), "flint_back": ("golem_stone_2", None, 0.12, 1.45),
     "madder_root": ("treant_1", 355, 1.8, 0.95), "red_picker": ("cs_salvage_bandit", 354, 1.4, 0.9), "weld_bee": ("cs_honeywing_wasp", 50, 1.4, 1.1), "straw_man": ("scarecrow_golem", 47, 1.5, 1.2), "woad_raider": ("cs_rogue_scholar", 215, 1.4, 0.9), "blue_heron": ("ps_reed_heron", 214, 3.6, 0.9),
-    "runoff": ("st_sap_ooze", "rainbow", 1.3, 1.0), "drowned_dyer": ("ps_forsaken_fisherwoman", "rainbow", 0.9, 0.95), "nobody": ("wraith_pale", None, 0.04, 1.7), "blank_page": ("cs_page_golem", None, 0.05, 1.35),
+    "runoff": ("st_sap_ooze", "rainbow", 1.3, 1.0), "drowned_dyer": ("ps_forsaken_fisherwoman", "rainbow", 0.9, 0.95), "nobody": ("wraith_pale", None, 0.04, 1.7),
     "rare_stag": ("cw_rare_emperor_stag", "rainbow", 1.2, 1.05), "rare_moth": ("wt_leafwing_moth", None, 0.03, 1.5), "rare_rook": ("cv_fever_bird", 280, 1.6, 1.0),
     "vat_hand": ("cv_festival_cook", None, 0.12, 1.1), "bleached_guard": ("cv_palace_guard", None, 0.05, 1.3), "lint": ("cs_vapour_wraith", None, 0.05, 1.15), "loom_spider": ("cs_silk_weaver", None, 0.08, 1.3),
     "boss_red_vat": ("st_sap_ooze", 354, 1.4, 0.85), "boss_mordant": ("ooze_acid_1", 50, 1.7, 1.15), "boss_orrin": ("md_boss_stair_keeper", 216, 3.0, 1.1), "boss_vell": ("cv_court_lady", None, 0.05, 1.5), "boss_cloth": ("cw_gilded_peafowl", "rainbow", 1.35, 1.08), "boss_moth": ("cs_wither_moth", None, 0.05, 1.45),
