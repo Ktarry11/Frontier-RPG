@@ -19804,6 +19804,7 @@
           "Detention Flame",
           "Flame Elemental",
           "Fumarole",
+          "Grass Fire, Standing Up",
           "Living Slag",
           "Molten Brute",
           "Molten Elemental",
@@ -40744,6 +40745,7 @@
         "sprite": "assets/creatures/sk_golden_stag.png",
         "worn_by": [
           "Deer in the Clear Part",
+          "Hart With No Shadow",
           "Old Sunantler",
           "Pale Stag",
           "Sunhorn Stag",
@@ -47865,6 +47867,488 @@
       "art": "col_form_um_weeping_orrery",
       "needs_art": false,
       "found_only": true
+    },
+    {
+      "id": "form_un_boss_dark",
+      "name": "Charm of The First Dark",
+      "kind": "form",
+      "price": 5210000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The First Dark, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_un_boss_dark",
+        "form_name": "The First Dark",
+        "sprite": "assets/creatures/un_boss_dark.png",
+        "worn_by": [
+          "The First Dark"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_un_boss_dark",
+      "needs_art": false
+    },
+    {
+      "id": "form_un_boss_eater",
+      "name": "Charm of What Eats the Lamps",
+      "kind": "form",
+      "price": 3830000,
+      "rarity": "epic",
+      "blurb": "Walk the map as What Eats the Lamps, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_un_boss_eater",
+        "form_name": "What Eats the Lamps",
+        "sprite": "assets/creatures/un_boss_eater.png",
+        "worn_by": [
+          "What Eats the Lamps"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_un_boss_eater",
+      "needs_art": false
+    },
+    {
+      "id": "form_un_boss_hand",
+      "name": "Charm of The Hand Over the Fire",
+      "kind": "form",
+      "price": 5350000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Hand Over the Fire, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_un_boss_hand",
+        "form_name": "The Hand Over the Fire",
+        "sprite": "assets/creatures/un_boss_hand.png",
+        "worn_by": [
+          "The Hand Over the Fire"
+        ]
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_un_boss_hand",
+      "needs_art": false
+    },
+    {
+      "id": "form_un_boss_herd",
+      "name": "Charm of The One at the Back",
+      "kind": "form",
+      "price": 5380000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The One at the Back, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_un_boss_herd",
+        "form_name": "The One at the Back",
+        "sprite": "assets/creatures/un_boss_herd.png",
+        "worn_by": [
+          "The One at the Back"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_un_boss_herd",
+      "needs_art": false
+    },
+    {
+      "id": "form_un_boss_khan",
+      "name": "Charm of The Khan Underfoot",
+      "kind": "form",
+      "price": 4140000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Khan Underfoot, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_un_boss_khan",
+        "form_name": "The Khan Underfoot",
+        "sprite": "assets/creatures/un_boss_khan.png",
+        "worn_by": [
+          "The Khan Underfoot"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_un_boss_khan",
+      "needs_art": false
+    },
+    {
+      "id": "form_un_boss_sergeant",
+      "name": "Charm of Sergeant Ruk, Still at His Post",
+      "kind": "form",
+      "price": 4900000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Sergeant Ruk, Still at His Post, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_un_boss_sergeant",
+        "form_name": "Sergeant Ruk, Still at His Post",
+        "sprite": "assets/creatures/un_boss_sergeant.png",
+        "worn_by": [
+          "Sergeant Ruk, Still at His Post"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_un_boss_sergeant",
+      "needs_art": false
+    },
+    {
+      "id": "form_un_boss_twins",
+      "name": "Charm of The Two Who Fell Together",
+      "kind": "form",
+      "price": 3440000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Two Who Fell Together, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_un_boss_twins",
+        "form_name": "The Two Who Fell Together",
+        "sprite": "assets/creatures/un_boss_twins.png",
+        "worn_by": [
+          "The Two Who Fell Together"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_un_boss_twins",
+      "needs_art": false
+    },
+    {
+      "id": "form_un_boss_well",
+      "name": "Charm of Old Slow Water",
+      "kind": "form",
+      "price": 4570000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Old Slow Water, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_un_boss_well",
+        "form_name": "Old Slow Water",
+        "sprite": "assets/creatures/un_boss_well.png",
+        "worn_by": [
+          "Old Slow Water"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_un_boss_well",
+      "needs_art": false
+    },
+    {
+      "id": "form_un_centaur",
+      "name": "Charm of the Fire-Carrier",
+      "kind": "form",
+      "price": 740000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Fire-Carrier.",
+      "effect": {
+        "form_id": "form_un_centaur",
+        "form_name": "Fire-Carrier",
+        "sprite": "assets/creatures/un_centaur.png",
+        "worn_by": [
+          "Fire-Carrier",
+          "Kolkar, Let Go"
+        ]
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_un_centaur",
+      "needs_art": false
+    },
+    {
+      "id": "form_un_crocolisk",
+      "name": "Charm of the Blind Crocolisk",
+      "kind": "form",
+      "price": 820000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Blind Crocolisk.",
+      "effect": {
+        "form_id": "form_un_crocolisk",
+        "form_name": "Blind Crocolisk",
+        "sprite": "assets/creatures/un_crocolisk.png",
+        "worn_by": [
+          "Blind Crocolisk",
+          "Crocolisk at the Window"
+        ]
+      },
+      "icon_id": "col_charm_serpent",
+      "art": "col_form_un_crocolisk",
+      "needs_art": false
+    },
+    {
+      "id": "form_un_geomancer",
+      "name": "Charm of the Thornweaver, Let Go",
+      "kind": "form",
+      "price": 1120000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Thornweaver, Let Go.",
+      "effect": {
+        "form_id": "form_un_geomancer",
+        "form_name": "Thornweaver, Let Go",
+        "sprite": "assets/creatures/un_geomancer.png",
+        "worn_by": [
+          "Thornweaver, Let Go"
+        ]
+      },
+      "icon_id": "col_charm_plant",
+      "art": "col_form_un_geomancer",
+      "needs_art": false
+    },
+    {
+      "id": "form_un_grunt",
+      "name": "Charm of the Soldier, Let Go",
+      "kind": "form",
+      "price": 1200000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Soldier, Let Go.",
+      "effect": {
+        "form_id": "form_un_grunt",
+        "form_name": "Soldier, Let Go",
+        "sprite": "assets/creatures/un_grunt.png",
+        "worn_by": [
+          "Soldier, Let Go"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_un_grunt",
+      "needs_art": false
+    },
+    {
+      "id": "form_un_hyena",
+      "name": "Charm of the Hyena, Other Side",
+      "kind": "form",
+      "price": 1070000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Hyena, Other Side.",
+      "effect": {
+        "form_id": "form_un_hyena",
+        "form_name": "Hyena, Other Side",
+        "sprite": "assets/creatures/un_hyena.png",
+        "worn_by": [
+          "Follower of the Herd",
+          "Hyena at the Embers",
+          "Hyena, Other Side"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_un_hyena",
+      "needs_art": false
+    },
+    {
+      "id": "form_un_kodo",
+      "name": "Charm of the Kodo on the Road",
+      "kind": "form",
+      "price": 630000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Kodo on the Road.",
+      "effect": {
+        "form_id": "form_un_kodo",
+        "form_name": "Kodo on the Road",
+        "sprite": "assets/creatures/un_kodo.png",
+        "worn_by": [
+          "Kodo on the Road",
+          "Kodo, Other Side"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_un_kodo",
+      "needs_art": false
+    },
+    {
+      "id": "form_un_lizard",
+      "name": "Charm of the Thunder Lizard, Other Side",
+      "kind": "form",
+      "price": 930000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Thunder Lizard, Other Side.",
+      "effect": {
+        "form_id": "form_un_lizard",
+        "form_name": "Thunder Lizard, Other Side",
+        "sprite": "assets/creatures/un_lizard.png",
+        "worn_by": [
+          "Thunder Lizard, Other Side"
+        ]
+      },
+      "icon_id": "col_charm_serpent",
+      "art": "col_form_un_lizard",
+      "needs_art": false
+    },
+    {
+      "id": "form_un_quilboar",
+      "name": "Charm of the Bristleback, Let Go",
+      "kind": "form",
+      "price": 770000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Bristleback, Let Go.",
+      "effect": {
+        "form_id": "form_un_quilboar",
+        "form_name": "Bristleback, Let Go",
+        "sprite": "assets/creatures/un_quilboar.png",
+        "worn_by": [
+          "Bristleback, Let Go"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_un_quilboar",
+      "needs_art": false
+    },
+    {
+      "id": "form_un_raptor",
+      "name": "Charm of the Raptor, Other Side",
+      "kind": "form",
+      "price": 1060000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Raptor, Other Side.",
+      "effect": {
+        "form_id": "form_un_raptor",
+        "form_name": "Raptor, Other Side",
+        "sprite": "assets/creatures/un_raptor.png",
+        "worn_by": [
+          "Raptor, Other Side"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_un_raptor",
+      "needs_art": false
+    },
+    {
+      "id": "form_un_rare_kodo",
+      "name": "Charm of The White Kodo",
+      "kind": "form",
+      "price": 3030000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The White Kodo, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_un_rare_kodo",
+        "form_name": "The White Kodo",
+        "sprite": "assets/creatures/un_rare_kodo.png",
+        "worn_by": [
+          "The White Kodo"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_un_rare_kodo",
+      "needs_art": false
+    },
+    {
+      "id": "form_un_rare_raptor",
+      "name": "Charm of Second Shadow",
+      "kind": "form",
+      "price": 3130000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Second Shadow, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_un_rare_raptor",
+        "form_name": "Second Shadow",
+        "sprite": "assets/creatures/un_rare_raptor.png",
+        "worn_by": [
+          "Second Shadow"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_un_rare_raptor",
+      "needs_art": false
+    },
+    {
+      "id": "form_un_rare_roc",
+      "name": "Charm of The Roc That Flies Down",
+      "kind": "form",
+      "price": 3100000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Roc That Flies Down, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_un_rare_roc",
+        "form_name": "The Roc That Flies Down",
+        "sprite": "assets/creatures/un_rare_roc.png",
+        "worn_by": [
+          "The Roc That Flies Down"
+        ]
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_un_rare_roc",
+      "needs_art": false
+    },
+    {
+      "id": "form_un_scorpion",
+      "name": "Charm of the Scorpion on the Steps",
+      "kind": "form",
+      "price": 830000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Scorpion on the Steps.",
+      "effect": {
+        "form_id": "form_un_scorpion",
+        "form_name": "Scorpion on the Steps",
+        "sprite": "assets/creatures/un_scorpion.png",
+        "worn_by": [
+          "Scorpion Under the Stone",
+          "Scorpion on the Steps"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_un_scorpion",
+      "needs_art": false
+    },
+    {
+      "id": "form_un_snuffer",
+      "name": "Charm of the One Who Puts Them Out",
+      "kind": "form",
+      "price": 850000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as an One Who Puts Them Out.",
+      "effect": {
+        "form_id": "form_un_snuffer",
+        "form_name": "One Who Puts Them Out",
+        "sprite": "assets/creatures/un_snuffer.png",
+        "worn_by": [
+          "One Who Puts Them Out"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_un_snuffer",
+      "needs_art": false
+    },
+    {
+      "id": "form_un_vulture",
+      "name": "Charm of the Vulture, Walking",
+      "kind": "form",
+      "price": 1080000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Vulture, Walking.",
+      "effect": {
+        "form_id": "form_un_vulture",
+        "form_name": "Vulture, Walking",
+        "sprite": "assets/creatures/un_vulture.png",
+        "worn_by": [
+          "Vulture, Walking"
+        ]
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_un_vulture",
+      "needs_art": false
+    },
+    {
+      "id": "form_un_wing_feet",
+      "name": "Charm of Your Own Two Feet",
+      "kind": "form",
+      "price": 6960000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Your Own Two Feet, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_un_wing_feet",
+        "form_name": "Your Own Two Feet",
+        "sprite": "assets/creatures/un_wing_feet.png",
+        "worn_by": [
+          "Your Own Two Feet"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_un_wing_feet",
+      "needs_art": false
+    },
+    {
+      "id": "form_un_wing_sun",
+      "name": "Charm of the Heat Off the Ground",
+      "kind": "form",
+      "price": 3030000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Heat Off the Ground.",
+      "effect": {
+        "form_id": "form_un_wing_sun",
+        "form_name": "Heat Off the Ground",
+        "sprite": "assets/creatures/un_wing_sun.png",
+        "worn_by": [
+          "Heat Off the Ground",
+          "The Sun, From Behind"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_un_wing_sun",
+      "needs_art": false
     },
     {
       "id": "form_vh_boss_asvra",

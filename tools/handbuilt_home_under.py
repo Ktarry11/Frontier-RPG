@@ -81,7 +81,7 @@ SUBZONES = [("The Other Crossroads", 94, 96, 52, 36, None), ("The Five Windows",
 NO_TREES = [(120, 115, 28, 20), (54, 74, 24, 40), (78, 92, 10, 9), (120, 17, 9, 8), (24, 206, 12, 6)]
 CHEST_SPOTS = [(228, 60), (226, 210), (50, 218), (150, 20), (40, 122), (214, 140), (92, 210), (168, 104)]
 NPCS = {"windows": (156, 70), "herd": (84, 98), "broken": (74, 160), "thorn": (124, 190), "gulf": (32, 192)}
-SPOTS = {"cluster": [120, 116], "gold_a": [92, 80], "gold_b": [72, 64], "gold_c": [58, 44], "window": [170, 84], "great": [178, 142], "khan": [52, 76], "thorn_a": [140, 194], "thorn_b": [102, 194], "pier": [24, 207], "peak": [202, 42], "west_camp": [203, 108], "ratchet_light": [16, 209], "square": [120, 120]}
+SPOTS = {"cluster": [120, 116], "gold_a": [92, 80], "gold_b": [72, 64], "gold_c": [58, 44], "window": [170, 84], "great": [178, 142], "khan": [50, 72], "thorn_a": [140, 194], "thorn_b": [102, 194], "pier": [24, 207], "peak": [202, 42], "west_camp": [203, 108], "ratchet_light": [16, 209], "square": [120, 120]}
 
 
 def dress(L):

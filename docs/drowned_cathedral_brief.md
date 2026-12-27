@@ -16,7 +16,7 @@ It's a city that was built upward, and the water's come as far as the eaves, and
 | Caves | The Attic, 56-57 (dry, and somebody's still using it); the Font, 57-58 (it's got a bottom, but you have to look for it) |
 | Mythic wing | Evensong: the Stair, on a Mythic +1: the First Step; the Last Step but One |
 | Rares | 3 |
-| Loot | Heroic 72, Mythic +1 76 |
+| Loot | Heroic 74, Mythic +1 76 |
 
 **The trouble.** The prayers have changed. They used to ask for bread. Now it's stone, and rope, and lime. The Bishop's told them all that if the angels won't come down, then they'll go up. He's building a stair, out of the bottom of the city, and it's nearly at the top, and every house that he takes a wall out of falls down with people in it. And somebody else has been answering the letters.
 **The end of it.** The bucket goes down with a letter that tells them the truth. It takes the town a long time to agree what to put in it. The answer comes up in the morning. It says that they'd wondered, and that they'd like to go on writing, if it's all the same to you.

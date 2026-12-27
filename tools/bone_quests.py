@@ -165,7 +165,7 @@ QUESTS = [
       "It's all come out in one piece. Look at the *size* of it!\n\nIt went down in about an hour. It's gone quite white again. Kirsten put some butter on it.\n\nHe hasn't stopped, though. I'd hoped that it was that. He's slowed down a bit, like you do when it's not hurting. But he's still reaching for something.",
       R),
     Q("bnc_eleven_years", "Four Thousand Times", COLETTE, "Sister's", 49, 50,
-      "You'll have seen them, up at the Break. They wear an apron, and they're ever so polite. I've still got mine. I've washed it, and I've ironed it, and I don't know who I think I'm going to give it to. "
+      "You'll have seen them, up at the Break. They wear an apron, and they'll hold the door for you. I've still got mine. I've washed it, and I've ironed it, and I don't know who I think I'm going to give it to. "
       "Everybody here wants to know the same thing, and they won't come and ask me. They cross over the road. They think that I did it. I suppose that I did, I did a four-thousandth part of it. So you ask me. You've got an open sort of a face, and you aren't from here. I'll tell you anything that I know. I only want somebody to have asked, before you all go in there with swords.",
       [ask("mean", "doctor", "left")],
       "Do sit down. That's the chair for visitors. You're the first one.",

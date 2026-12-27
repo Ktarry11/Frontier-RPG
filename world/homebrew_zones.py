@@ -158,6 +158,11 @@ ZONES = {
         open={"The Bone Country": "handbuilt_home_bone"}, deeps="handbuilt_home_bone_deeps", dungeon=("The Long Bone",),
         doors=[("The Abyssal Sands", (156, 136), (156, 140), "cave_entrances/ent_bn_tusks", (9, 8), "The Bone Country", (13, 90))],
         biome="savanna", backgrounds={"The Bone Country": "bn_flats", "The Ribwoods": "bn_ribwood", "The Canal": "bn_canal", "The Basin": "bn_canal", "The Long Bone": "bn_marrow", "The Ear": "bn_hollow", "The Knuckle": "bn_hollow"}, effects="BONE"),
+    # the Barrens, from underneath, at night, and the stars are our campfires (docs/world_below_brief.md; prestige 5, world/zone_gates.py)
+    "The World Below the World": dict(
+        open={"The World Below the World": "handbuilt_home_under"}, deeps="handbuilt_home_under_deeps", dungeon=("The Well of Embers",),
+        doors=[("Central Barrens", (176, 132), (176, 136), "cave_entrances/ent_un_well", (6, 6), "The World Below the World", (120, 17))],
+        biome="crystal", backgrounds={"The World Below the World": "un_plain", "The Khan's Dark": "un_dark", "The Five Windows": "un_window", "The Great Window": "un_window", "The Broken Window": "un_window", "The Well of Embers": "un_embers", "The Deepest Well": "un_well", "The Kodo Road": "un_well"}, effects="UNDER"),
     # a sea that's turned to stone, and the fish still swim in it (docs/petrified_sea_brief.md; prestige 1, world/zone_gates.py)
     "The Petrified Sea": dict(
         open={"The Petrified Sea": "handbuilt_home_petrified"}, deeps="handbuilt_home_petrified_deeps", dungeon=("Full Fathom Five",),

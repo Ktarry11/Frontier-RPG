@@ -47,7 +47,7 @@ def build(ring, grid, each):
         walls={"wall": (MG + "lake_mid", .55)},
         glows=[("sand", (255, 190, 120), 5.0, .2), ("gold", (255, 160, 130), 6.0, .28), ("shallow", (255, 170, 150), 5.0, .26), ("reef", (255, 150, 150), 4.0, .16), ("wet", (120, 90, 140), 3.0, .1)],
         dressing=[*each(8, ("bn_tree_thread", 106, 38), ("bn_tree_thread", 126, 40)), *each(5, ("az_giant_clam", 50, 68), ("sea_barnacle_rock", 66, 52))],
-        chests=[(36, 60), (124, 40), (188, 66)], bosses=[(115, 60, "The Hand That's Still Holding On"), (180, 30, "What He's Dreaming About")], final="What He's Dreaming About", bits=[],
+        chests=[(36, 60), (124, 40), (188, 66)], bosses=[(131, 53, "The Hand That's Still Holding On"), (180, 30, "What He's Dreaming About")], final="What He's Dreaming About", bits=[],
     )}
 
 

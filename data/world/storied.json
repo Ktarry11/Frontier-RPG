@@ -35052,6 +35052,49 @@
    ],
    "how": "prop"
   },
+  "light_from_the_sixth_step": {
+   "name": "Light From the Sixth Step",
+   "slot": "ring",
+   "item_level": 40,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 9
+   },
+   "secondary_stats": {
+    "spell_power": 20
+   },
+   "armor_value": 0,
+   "required_level": 37,
+   "sell_price": 5120,
+   "flavor_text": "It's a very small bright bead, and it's cold, and it's always at the bottom of whatever you put it in.",
+   "identity": "caster",
+   "icon_id": "gear_inv_jewelry_ring_26",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "spell:burn",
+    "It Can't Be One of Ours",
+    "fire"
+   ],
+   "zone": "The Deepest Well",
+   "place": "The Bottom",
+   "x": 75,
+   "y": 16,
+   "scene": "You lie down on your front, and you reach in up to the shoulder, and it lets you have it.",
+   "asked": [
+    "The Bottom",
+    "skeleton~boulder",
+    "rare"
+   ],
+   "how": "prop"
+  },
   "lunch_unopened": {
    "name": "Lunch, Unopened",
    "slot": "trinket",
@@ -36641,7 +36684,7 @@
    "does": [
     "swing:stat",
     "Butter Both Sides",
-    "crit"
+    "haste"
    ],
    "zone": "The Drowned Cathedral",
    "place": "The Bishop's Leads",
@@ -50541,6 +50584,50 @@
    "asked": [
     "The Cup",
     "arch~heap",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "calf_bell_muffled": {
+   "name": "Calf-Bell, Muffled",
+   "slot": "off_hand",
+   "item_level": 41,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 8,
+    "intellect": 6
+   },
+   "secondary_stats": {
+    "healing_power": 35
+   },
+   "armor_value": 0,
+   "required_level": 38,
+   "sell_price": 5379,
+   "flavor_text": "There's a bit of red flannel tied round the clapper. She'd thought that it might be frightened by the noise.",
+   "identity": "healer",
+   "icon_id": "gear_inv_tome_8",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "heal:stat",
+    "So That She Needn't",
+    "haste"
+   ],
+   "zone": "The Kodo Road",
+   "place": "The Calves",
+   "x": 44,
+   "y": 79,
+   "scene": "It's in the long grass, where the little ones go round and round before they'll settle.",
+   "asked": [
+    "The Calves",
+    "grass~skull",
     "rare"
    ],
    "how": "prop"
@@ -74276,6 +74363,186 @@
    ],
    "how": "place"
   },
+  "blanket_six_along": {
+   "name": "Blanket, Six Along",
+   "slot": "back",
+   "item_level": 42,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 6,
+    "intellect": 5
+   },
+   "secondary_stats": {
+    "healing_power": 25
+   },
+   "armor_value": 42,
+   "required_level": 39,
+   "sell_price": 5644,
+   "flavor_text": "Somebody'd turned the corner down, and gone to see to the horses.",
+   "identity": "healer",
+   "icon_id": "gear_inv_misc_cape_11",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
+   },
+   "does": [
+    "heal:ward",
+    "Room for One More",
+    null
+   ],
+   "zone": "The Well of Embers",
+   "place": "The First Fire",
+   "x": 121,
+   "y": 138,
+   "scene": "It's laid out by the fire with the other five. It's the one that's nearest.",
+   "asked": [
+    "The First Fire",
+    "tent~tipi~kettle",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "ruks_orders_folded": {
+   "name": "Ruk's Orders, Folded",
+   "slot": "off_hand",
+   "item_level": 42,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "tome",
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "intellect": 12
+   },
+   "secondary_stats": {
+    "spell_power": 26
+   },
+   "armor_value": 0,
+   "required_level": 39,
+   "sell_price": 5644,
+   "flavor_text": "It's one line long. It's been read so often that it's come apart at the folds.",
+   "identity": "caster",
+   "icon_id": "gear_inv_tome_8",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "spirit": 0.2
+   },
+   "does": [
+    "cast:stat",
+    "Until Relieved",
+    "armor"
+   ],
+   "zone": "The Well of Embers",
+   "place": "The Old Watch",
+   "x": 47,
+   "y": 129,
+   "scene": "It's under a stone on the top step of the tower, and he's saluted it on his way past. You can tell from the scuff.",
+   "asked": [
+    "The Old Watch",
+    "watchtower~wagon",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "straw_hat_no_shadow": {
+   "name": "Straw Hat, No Shadow",
+   "slot": "head",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "agility": 18,
+    "intellect": 15
+   },
+   "secondary_stats": {
+    "attack_power": 54
+   },
+   "armor_value": 215,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "You hold it out at arm's length, and there's nothing on the ground at all.",
+   "identity": "hunter",
+   "icon_id": "gear_epic_head_leather_1",
+   "mix": {
+    "agility": 0.3,
+    "intellect": 0.167,
+    "stamina": 0.15,
+    "attack_power": 0.217,
+    "spell_power": 0.167
+   },
+   "does": [
+    "crit:energy",
+    "Middle of the Day",
+    null
+   ],
+   "zone": "The Well of Embers: The Other Noon",
+   "place": "The Long Grass",
+   "x": 72,
+   "y": 138,
+   "scene": "It's hung on the acacia. There's a clean round place in the grass where somebody'd been lying down.",
+   "asked": [
+    "The Long Grass",
+    "acacia~termite~nest",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "cup_cut_from_a_gourd": {
+   "name": "Cup Cut From a Gourd",
+   "slot": "trinket",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 11,
+    "intellect": 9
+   },
+   "secondary_stats": {
+    "healing_power": 47
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It's the best water that you've ever had. You can't get any more of it.",
+   "identity": "healer",
+   "icon_id": "gear_epic_trinket_3",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "heal:mana",
+    "It's Still Cold",
+    null
+   ],
+   "zone": "The Well of Embers: The Other Noon",
+   "place": "The Waterhole",
+   "x": 33,
+   "y": 45,
+   "scene": "It's upside down on a stone at the edge, the way you'd leave it for the next person.",
+   "asked": [
+    "The Waterhole",
+    "oak~agave",
+    "epic"
+   ],
+   "how": "prop"
+  },
   "motherstones_smallest_daughter": {
    "name": "Motherstone's Smallest Daughter",
    "slot": "trinket",
@@ -75633,6 +75900,553 @@
    "asked": [
     "The Thaw-Mother's Den",
     "circle~hole~skull",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "lantern_with_its_back_to_you": {
+   "name": "Lantern With Its Back to You",
+   "slot": "off_hand",
+   "item_level": 41,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 8,
+    "intellect": 6
+   },
+   "secondary_stats": {
+    "healing_power": 35
+   },
+   "armor_value": 31,
+   "required_level": 38,
+   "sell_price": 5379,
+   "flavor_text": "It throws its light down, and there's nothing that you can do about it.",
+   "identity": "healer",
+   "icon_id": "gear_inv_tome_8",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "heal:linger",
+    "Three Short Ones",
+    null
+   ],
+   "zone": "The World Below the World",
+   "place": "The Other Crossroads",
+   "x": 99,
+   "y": 111,
+   "scene": "It's hanging from the watchtower by its handle, which means that it's standing up.",
+   "asked": [
+    "The Other Crossroads",
+    "watchtower~tipi",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "somebodys_good_watch": {
+   "name": "Somebody's Good Watch",
+   "slot": "trinket",
+   "item_level": 43,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 11,
+    "stamina": 6
+   },
+   "secondary_stats": {
+    "attack_power": 28
+   },
+   "armor_value": 0,
+   "required_level": 40,
+   "sell_price": 10169,
+   "flavor_text": "It fell for the best part of an hour, and it's lost four minutes.",
+   "identity": "agility",
+   "icon_id": "gear_epic_trinket_3",
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "swing:stat",
+    "It's Still Going",
+    "haste"
+   ],
+   "zone": "The World Below the World",
+   "place": "The Other Crossroads",
+   "x": 139,
+   "y": 127,
+   "scene": "It's in the trough, under a foot of water, ticking.",
+   "asked": [
+    "The Other Crossroads",
+    "trough~wagon",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "poker_kept_by_the_door": {
+   "name": "Poker, Kept by the Door",
+   "slot": "main_hand",
+   "item_level": 41,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "mace_1h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 11,
+    "stamina": 6
+   },
+   "secondary_stats": {
+    "attack_power": 28
+   },
+   "armor_value": 0,
+   "required_level": 38,
+   "sell_price": 5379,
+   "flavor_text": "The end's been in the fire so often that it's never gone back to black.",
+   "identity": "strength",
+   "icon_id": "gear_inv_mace_08",
+   "weapon_damage_min": 74,
+   "weapon_damage_max": 100,
+   "attack_speed": 2.5,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.34
+   },
+   "does": [
+    "swing:again",
+    "You'll Have to Ask Me to Move",
+    null
+   ],
+   "zone": "The World Below the World",
+   "place": "The Other Crossroads",
+   "x": 117,
+   "y": 99,
+   "scene": "It's leaning on the signpost. She's got another one, and she'd be glad to know that you'd got this.",
+   "asked": [
+    "The Other Crossroads",
+    "totem~signpost",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "duck_feather_wet": {
+   "name": "Duck Feather, Wet",
+   "slot": "ranged",
+   "item_level": 41,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "wand",
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 9
+   },
+   "secondary_stats": {
+    "spell_power": 21
+   },
+   "armor_value": 0,
+   "required_level": 38,
+   "sell_price": 5379,
+   "flavor_text": "It fell up.",
+   "identity": "caster",
+   "icon_id": "gear_inv_wand_03",
+   "weapon_damage_min": 63,
+   "weapon_damage_max": 85,
+   "attack_speed": 2.1,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "cast:slow",
+    "The Undersides of the Ducks",
+    null
+   ],
+   "zone": "The World Below the World",
+   "place": "The Five Windows",
+   "x": 193,
+   "y": 52,
+   "scene": "It's stuck to the bark at the height of your knee, and it's dripping toward the sky.",
+   "asked": [
+    "The Five Windows",
+    "baobab~oak",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "ribbon_the_girl_let_go_of": {
+   "name": "Ribbon the Girl Let Go Of",
+   "slot": "waist",
+   "item_level": 43,
+   "rarity": "epic",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 9,
+    "intellect": 7
+   },
+   "secondary_stats": {
+    "healing_power": 38
+   },
+   "armor_value": 63,
+   "required_level": 40,
+   "sell_price": 10169,
+   "flavor_text": "It's green, and it came through the water as straight as an arrow, and there's a knot in it for you to undo.",
+   "identity": "healer",
+   "icon_id": "gear_epic_waist_cloth_1",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "heal:share",
+    "She Held Up a Fish",
+    null
+   ],
+   "zone": "The World Below the World",
+   "place": "The Great Window",
+   "x": 206,
+   "y": 151,
+   "scene": "It's tied to a root, right at the edge, where you'd be sure to see it.",
+   "asked": [
+    "The Great Window",
+    "boulder~baobab",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "helm_of_whoever_that_was": {
+   "name": "Helm of Whoever That Was",
+   "slot": "head",
+   "item_level": 41,
+   "rarity": "rare",
+   "armor_type": "plate",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 16,
+    "strength": 6
+   },
+   "secondary_stats": {
+    "defense_rating": 13
+   },
+   "armor_value": 273,
+   "required_level": 38,
+   "sell_price": 5379,
+   "flavor_text": "They'd put that on the list, next to his name, and they'd left a space.",
+   "identity": "tank",
+   "icon_id": "gear_inv_helmet_11",
+   "mix": {
+    "stamina": 0.417,
+    "strength": 0.233,
+    "defense_rating": 0.183,
+    "block_rating": 0.167
+   },
+   "does": [
+    "block:stat",
+    "Missing",
+    "armor"
+   ],
+   "zone": "The World Below the World",
+   "place": "The Broken Window",
+   "x": 48,
+   "y": 177,
+   "scene": "It's on the ground, the right way up, over a small cold mark.",
+   "asked": [
+    "The Broken Window",
+    "baobab~oak",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "bell_of_the_one_in_front": {
+   "name": "Bell of the One in Front",
+   "slot": "neck",
+   "item_level": 41,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_int_hybrid",
+   "primary_stats": {
+    "strength": 8,
+    "stamina": 5
+   },
+   "secondary_stats": {
+    "attack_power": 20
+   },
+   "armor_value": 0,
+   "required_level": 38,
+   "sell_price": 5379,
+   "flavor_text": "It's a very low note. You feel it more than you hear it.",
+   "identity": "strength",
+   "icon_id": "gear_inv_jewelry_necklace_10",
+   "mix": {
+    "strength": 0.36,
+    "intellect": 0.2,
+    "stamina": 0.2,
+    "attack_power": 0.24
+   },
+   "does": [
+    "hit:mend",
+    "Nobody Gets Left",
+    null
+   ],
+   "zone": "The World Below the World",
+   "place": "The Low Herd",
+   "x": 71,
+   "y": 101,
+   "scene": "It's on the ground between two great ribs, and it rocks a little whenever they go by.",
+   "asked": [
+    "The Low Herd",
+    "skeleton~skull",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "glove_with_the_cold_left_in": {
+   "name": "Glove With the Cold Left In",
+   "slot": "hands",
+   "item_level": 41,
+   "rarity": "rare",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 9,
+    "stamina": 5
+   },
+   "secondary_stats": {
+    "attack_power": 23
+   },
+   "armor_value": 93,
+   "required_level": 38,
+   "sell_price": 5379,
+   "flavor_text": "You can put it on, and you can take it off, and you'd better do the one soon after the other.",
+   "identity": "agility",
+   "icon_id": "gear_inv_gauntlets_04",
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "hit:slow",
+    "Palm Down",
+    null
+   ],
+   "zone": "The World Below the World",
+   "place": "The Khan's Dark",
+   "x": 62,
+   "y": 89,
+   "scene": "It's lying flat in the middle of the black, with its fingers spread.",
+   "asked": [
+    "The Khan's Dark",
+    "tent~tusk",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "last_log_on_the_fire": {
+   "name": "Last Log on the Fire",
+   "slot": "main_hand",
+   "item_level": 43,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "mace_2h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 15,
+    "stamina": 9
+   },
+   "secondary_stats": {
+    "attack_power": 38
+   },
+   "armor_value": 0,
+   "required_level": 40,
+   "sell_price": 10169,
+   "flavor_text": "It's been put down very gently on eleven thousand nights.",
+   "identity": "strength",
+   "icon_id": "gear_epic_mace_2h_3",
+   "weapon_damage_min": 135,
+   "weapon_damage_max": 183,
+   "attack_speed": 3.4,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "hit:burn",
+    "They Go Round It",
+    "fire"
+   ],
+   "zone": "The World Below the World",
+   "place": "The Khan's Dark",
+   "x": 39,
+   "y": 77,
+   "scene": "It's next to a small ring of stones, where somebody'd put it down to rest her back.",
+   "asked": [
+    "The Khan's Dark",
+    "skull~spire",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "thorn_with_your_name_on_it": {
+   "name": "Thorn With Your Name On It",
+   "slot": "main_hand",
+   "item_level": 41,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "dagger",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 8,
+    "intellect": 7
+   },
+   "secondary_stats": {
+    "attack_power": 24
+   },
+   "armor_value": 0,
+   "required_level": 38,
+   "sell_price": 5379,
+   "flavor_text": "He's written it small, in case you'd rather not know.",
+   "identity": "hunter",
+   "icon_id": "gear_inv_throwingknife_04",
+   "weapon_damage_min": 74,
+   "weapon_damage_max": 100,
+   "attack_speed": 1.9,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.3,
+    "intellect": 0.167,
+    "stamina": 0.15,
+    "attack_power": 0.217,
+    "crit_chance_physical": 0.167
+   },
+   "does": [
+    "swing:strike",
+    "If You Haven't Said It",
+    "nature"
+   ],
+   "zone": "The World Below the World",
+   "place": "The Thornfall",
+   "x": 98,
+   "y": 201,
+   "scene": "It's growing in the gate with the others. It's the only green one.",
+   "asked": [
+    "The Thornfall",
+    "bramble~hut",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "nest_lining_of_the_downward_roc": {
+   "name": "Nest-Lining of the Downward Roc",
+   "slot": "chest",
+   "item_level": 41,
+   "rarity": "rare",
+   "armor_type": "mail",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 17,
+    "agility": 11
+   },
+   "secondary_stats": {
+    "dodge_rating": 8
+   },
+   "armor_value": 215,
+   "required_level": 38,
+   "sell_price": 5379,
+   "flavor_text": "It's made of sails, mostly, and it's extremely warm.",
+   "identity": "bear",
+   "icon_id": "gear_inv_chest_chain_10",
+   "mix": {
+    "stamina": 0.417,
+    "agility": 0.267,
+    "dodge_rating": 0.15,
+    "crit_chance_physical": 0.167
+   },
+   "does": [
+    "dodge:mend",
+    "It Lets Go of the Rock",
+    null
+   ],
+   "zone": "The World Below the World",
+   "place": "Dreadmist, Hanging",
+   "x": 216,
+   "y": 41,
+   "scene": "It's in the nest, and the nest's on the underneath of a ledge, and nothing's fallen out of it.",
+   "asked": [
+    "Dreadmist, Hanging",
+    "eyrie",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "lantern_pole_off_the_pier": {
+   "name": "Lantern-Pole Off the Pier",
+   "slot": "main_hand",
+   "item_level": 41,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "polearm",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 11,
+    "stamina": 6
+   },
+   "secondary_stats": {
+    "attack_power": 28
+   },
+   "armor_value": 0,
+   "required_level": 38,
+   "sell_price": 5379,
+   "flavor_text": "She's stood here with it for eleven hundred nights, and they've all got home.",
+   "identity": "agility",
+   "icon_id": "gear_inv_spear_01",
+   "weapon_damage_min": 100,
+   "weapon_damage_max": 135,
+   "attack_speed": 3.1,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "haste": 0.2
+   },
+   "does": [
+    "swing:mark",
+    "Mind Your Heads",
+    null
+   ],
+   "zone": "The World Below the World",
+   "place": "The Long Gulf",
+   "x": 25,
+   "y": 218,
+   "scene": "It's lashed to the last post. She's got a longer one now, and she'd like this one to go to somebody who walks about.",
+   "asked": [
+    "The Long Gulf",
+    "tree~acacia~scrub",
     "rare"
    ],
    "how": "prop"

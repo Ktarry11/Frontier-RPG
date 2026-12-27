@@ -16,7 +16,7 @@ Nobody who lives there has ever seen the shape of it. They call it Himself. They
 | Caves | The Ear, 47-48; the Knuckle, 48-49 |
 | Mythic wing | The Long Bone: the Dream, on a Mythic +1: the Hand That's Still Holding On; What He's Dreaming About |
 | Rares | 3 |
-| Loot | Heroic 72, Mythic +1 76 |
+| Loot | Heroic 74, Mythic +1 76 |
 
 **The trouble.** The Order of the Splint has been looking after him for a hundred years, and nobody minded, they wore aprons and they kept the leg tidy. Doctor Achterberg's the first of them who was any good at it. He's healing. If he heals all the way, then he'll get up, and there are nine hundred people living on him.
 **The end of it.** He isn't getting up. He was only trying to close his hand. They find him something to hold, and he holds it, and he stops. The leg stays mended, and the bridge gets taken down, and somebody writes another verse.

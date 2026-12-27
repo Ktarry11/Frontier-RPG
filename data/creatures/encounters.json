@@ -21858,6 +21858,136 @@
           }
         }
       }
+    },
+    "The World Below the World": {
+      "name": "The World Below the World",
+      "open_zone": {
+        "name": "The World Below the World",
+        "creatures": {
+          "Hyena, Other Side": 4,
+          "Raptor, Other Side": 3,
+          "Vulture, Walking": 2,
+          "Scorpion Under the Stone": 2
+        }
+      },
+      "subzones": {
+        "The Other Crossroads": {
+          "name": "The Other Crossroads",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Five Windows": {
+          "name": "The Five Windows",
+          "creatures": {
+            "Crocolisk at the Window": 4,
+            "Thunder Lizard, Other Side": 3,
+            "Scorpion Under the Stone": 2
+          }
+        },
+        "The Great Window": {
+          "name": "The Great Window",
+          "creatures": {
+            "Crocolisk at the Window": 4,
+            "Kodo, Other Side": 3,
+            "Thunder Lizard, Other Side": 2
+          }
+        },
+        "The Broken Window": {
+          "name": "The Broken Window",
+          "creatures": {
+            "Crocolisk at the Window": 3,
+            "Soldier, Let Go": 4,
+            "Vulture, Walking": 2
+          }
+        },
+        "The Low Herd": {
+          "name": "The Low Herd",
+          "creatures": {
+            "Kodo, Other Side": 6,
+            "Hyena, Other Side": 2,
+            "The White Kodo": 0
+          }
+        },
+        "The Khan's Dark": {
+          "name": "The Khan's Dark",
+          "creatures": {
+            "Kolkar, Let Go": 4,
+            "One Who Puts Them Out": 4
+          }
+        },
+        "The Thornfall": {
+          "name": "The Thornfall",
+          "creatures": {
+            "Bristleback, Let Go": 5,
+            "Thornweaver, Let Go": 4
+          }
+        },
+        "Dreadmist, Hanging": {
+          "name": "Dreadmist, Hanging",
+          "creatures": {
+            "One Who Puts Them Out": 3,
+            "Vulture, Walking": 3,
+            "The Roc That Flies Down": 0
+          }
+        },
+        "The Long Gulf": {
+          "name": "The Long Gulf",
+          "creatures": {
+            "Soldier, Let Go": 4,
+            "One Who Puts Them Out": 2,
+            "Second Shadow": 0
+          }
+        }
+      },
+      "caves": {
+        "The Well of Embers": {
+          "name": "The Well of Embers",
+          "creatures": {
+            "Fire-Carrier": 4,
+            "Hyena at the Embers": 4,
+            "Kolkar, Let Go": 4,
+            "One Who Puts Them Out": 4,
+            "Soldier, Let Go": 4,
+            "Sergeant Ruk, Still at His Post": 0,
+            "The First Dark": 0,
+            "The Hand Over the Fire": 0,
+            "The Khan Underfoot": 0,
+            "The Two Who Fell Together": 0,
+            "What Eats the Lamps": 0
+          }
+        },
+        "The Deepest Well": {
+          "name": "The Deepest Well",
+          "creatures": {
+            "Blind Crocolisk": 4,
+            "Scorpion on the Steps": 4,
+            "Old Slow Water": 0
+          }
+        },
+        "The Kodo Road": {
+          "name": "The Kodo Road",
+          "creatures": {
+            "Follower of the Herd": 4,
+            "Kodo on the Road": 4,
+            "The One at the Back": 0
+          }
+        }
+      }
+    },
+    "The Well of Embers": {
+      "name": "The Well of Embers",
+      "caves": {
+        "The Well of Embers: The Other Noon": {
+          "name": "The Well of Embers: The Other Noon",
+          "creatures": {
+            "Heat Off the Ground": 4,
+            "Grass Fire, Standing Up": 4,
+            "Hart With No Shadow": 4,
+            "Your Own Two Feet": 0,
+            "The Sun, From Behind": 0
+          }
+        }
+      }
     }
   }
 }

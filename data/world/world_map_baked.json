@@ -951,6 +951,12 @@
        "continent": "kalimdor"
       },
       {
+       "to": "The World Below the World",
+       "x": 176,
+       "y": 132,
+       "continent": "kalimdor"
+      },
+      {
        "to": "The Underbed",
        "x": 262,
        "y": 46,
@@ -2813,6 +2819,43 @@
        "to": "Fire Plume Ridge",
        "x": 154,
        "y": 130,
+       "continent": "kalimdor"
+      }
+     ]
+    },
+    "The World Below the World": {
+     "w": 240,
+     "h": 232,
+     "levels": [
+      37,
+      40
+     ],
+     "thumb": "the_world_below_the_world.png",
+     "ways": [
+      {
+       "to": "The Kodo Road",
+       "x": 78,
+       "y": 84,
+       "kind": "cave"
+      },
+      {
+       "to": "The Well of Embers",
+       "x": 182,
+       "y": 178,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Deepest Well",
+       "x": 212,
+       "y": 30,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Central Barrens",
+       "x": 120,
+       "y": 8,
        "continent": "kalimdor"
       }
      ]
@@ -8599,6 +8642,24 @@
    "y": 24,
    "continent": "eastern_kingdoms"
   },
+  "The Kodo Road": {
+   "zone": "The World Below the World",
+   "x": 78,
+   "y": 84,
+   "continent": "kalimdor"
+  },
+  "The Well of Embers": {
+   "zone": "The World Below the World",
+   "x": 182,
+   "y": 178,
+   "continent": "kalimdor"
+  },
+  "The Deepest Well": {
+   "zone": "The World Below the World",
+   "x": 212,
+   "y": 30,
+   "continent": "kalimdor"
+  },
   "The Emberden": {
    "zone": "The Wyrmbog",
    "x": 18,
@@ -9773,6 +9834,12 @@
    "zone": "The Bone Country",
    "x": 170,
    "y": 146,
+   "continent": "kalimdor"
+  },
+  "The Well of Embers: The Other Noon": {
+   "zone": "The World Below the World",
+   "x": 182,
+   "y": 178,
    "continent": "kalimdor"
   },
   "The Foundations: The Deep Moorings": {

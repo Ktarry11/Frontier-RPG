@@ -84,10 +84,13 @@
       "required_level": 39,
       "weapon_type": "dagger",
       "primary_stats": {
-        "strength": 15,
-        "agility": 15
+        "strength": 9,
+        "agility": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 15,
+        "crit_chance_physical": 5
+      },
       "weapon_damage_min": 76,
       "weapon_damage_max": 102,
       "attack_speed": 1.7,
@@ -425,11 +428,12 @@
       "required_level": 40,
       "weapon_type": "axe_2h",
       "primary_stats": {
-        "strength": 26,
-        "stamina": 33
+        "strength": 20,
+        "stamina": 26
       },
       "secondary_stats": {
-        "defense_rating": 19
+        "defense_rating": 25,
+        "dodge_rating": 15
       },
       "weapon_damage_min": 104,
       "weapon_damage_max": 141,

@@ -487,6 +487,13 @@ TWISTS = {
     "The Anchor Nobody Weighed": _soak("Hits the Bottom", first=6),
     "The Last Wet Fathom": _slow("Up to Your Chin", dispel="magic", school="frost", first=4),
     "The Light at the Bottom": _doom("You Looked at It", first=4),
+    # ---------------------------------------------------------------- the Well of Embers
+    "The Hand Over the Fire": _vuln("Holds You Up to the Light", school="shadow", first=5),
+    "Sergeant Ruk, Still at His Post": _hold("Halt Where You Are", first=5),
+    "The Two Who Fell Together": _spread("Shared Between You", dispel="poison", school="nature", first=4),
+    "What Eats the Lamps": _doom("You're Glowing", dispel="magic", school="fire", first=5),
+    "The Khan Underfoot": _steal("Puts His Foot Where Yours Was", first=5),
+    "The First Dark": _slow("Can't See Your Hand", dispel="magic", school="shadow", first=4),
     # ---------------------------------------------------------------- the Long Bone
     "Splint Number Nine": _vuln("Out of Line", first=5),
     "The Red, Coming Back": _absorb("Fills Up the Room", school="nature", first=6),

@@ -43,7 +43,7 @@ def build(ring, grid, each):
         walls={"wall": (DN + "flag_dark", .42)},
         glows=[("flag", (120, 220, 220), 4.0, .12), ("flag_dark", (110, 200, 220), 4.0, .14), ("boards", (255, 205, 130), 4.0, .2), ("kitchen", (110, 240, 225), 4.0, .18), ("lead", (170, 190, 230), 4.0, .14), ("dry", (255, 236, 190), 5.0, .28), ("gold", (255, 232, 160), 7.0, .4), ("rug", (255, 210, 150), 4.0, .2)],
         dressing=[*each(5, *(("gothic_gate", x, y) for x, ys in ((68, (134, 158, 168)), (108, (134, 158, 168)), (72, (58, 70, 82)), (104, (58, 70, 82))) for y in ys)), *each(4, ("ip_armchair", 28, 144), ("ip_armchair", 40, 144), ("cs_camp_kettle", 34, 140)), *each(3, *(("ip_bench", x, y) for x in (136, 148) for y in (149, 156))), *each(9, ("na_scaffold_tower", 54, 32), ("na_scaffold_tower", 122, 32)), *each(4, ("cs_salvaged_blocks", 72, 182), ("cs_salvaged_blocks", 104, 182))],
-        chests=[(20, 160), (158, 138), (118, 22)], bosses=[(88, 107, "The Very Bottom Step"), (88, 32, "The Last Step but One")], final="The Last Step but One", bits=[],
+        chests=[(20, 160), (158, 138), (118, 22)], bosses=[(88, 94, "The Very Bottom Step"), (88, 32, "The Last Step but One")], final="The Last Step but One", bits=[],
     )}
 
 

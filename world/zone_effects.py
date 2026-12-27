@@ -651,6 +651,11 @@ PETRIFIED = {
     "weather": [{"layer": "atm_golden_motes", "strength": 0.12, "floor": 0.06, "tile": 18, "speed": (4, 1)}],
     "glows": {"strength": 0.9},
 }
+#: the World Below the World: night, and the light comes from underneath (27 Dec 2026)
+UNDER = {
+    "weather": [{"layer": "atm_golden_motes", "strength": 0.12, "floor": 0.06, "tile": 16, "speed": (0, -3)}],
+    "glows": {"strength": 1.0},
+}
 #: the Bone Country: dry and bright, with a little of him blowing about in it (26 Dec 2026)
 BONE = {
     "weather": [{"layer": "atm_golden_motes", "strength": 0.16, "floor": 0.08, "tile": 14, "speed": (4, -1)}],

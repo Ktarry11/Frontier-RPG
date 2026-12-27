@@ -8,6 +8,21 @@ seems broken again, the guard named beside it is the first place to look.
 Secrets stay counts and names only here too.
 
 
+## 27 Dec 2026 (prestige-only zones: Prestige 1 finished, Prestige 5 begun)
+
+Kyle: "Try to have about 4-5 maps per prestige band." Each has a town, a dungeon with a heroic-only boss, a mythic wing, two caves, three rares, Storied pieces and 21 to 26 quests.
+
+| Zone | Levels | Prestige | Dungeon | Brief |
+|---|---|---|---|---|
+| The Upside-Down Forest | 31-34 | 1 | The Crown | docs/upside_down_brief.md |
+| The Colorless Country | 43-46 | 1 | The Vat House | docs/colorless_country_brief.md |
+| The Petrified Sea | 51-54 | 1 | Full Fathom Five | docs/petrified_sea_brief.md |
+| The World Below the World | 37-40 | 5 | The Well of Embers | docs/world_below_brief.md |
+| The Bone Country | 47-50 | 5 | The Long Bone | docs/bone_country_brief.md |
+| The Drowned Cathedral | 56-59 | 5 | Evensong | docs/drowned_cathedral_brief.md |
+
+Guards: qa_prestige, qa_portals, qa_mythic, qa_storied, qa_quest_overhaul.
+
 ## 26 Dec 2026 (eighteen checks that had been failing)
 
 | What | How |
