@@ -918,6 +918,11 @@ class QuestManager:
         # an active quest still wants it - nothing active references it -> no drop (kills never clog bags with dead weight).
         return False
 
+    def item_wanted(self, item_id):
+        """How many of a quest item you're after, for the quest that asks for the most of them. 0 if nothing's asking."""
+        return max((o.count for q in self.quests.values() if q.status in (QuestStatus.ACTIVE, QuestStatus.READY_TO_TURN_IN) for o in q.objectives
+                    if o.objective_type in (ObjectiveType.GATHER, ObjectiveType.FETCH) and o.target == item_id), default=0)
+
     def quests_started_by_item(self, item_id):
         """Quests whose giver is the starter item `item_id` (giver id 'item:<item_id>')."""
         return [self.quests[q] for q in self.quests_by_giver.get("item:" + item_id, [])]

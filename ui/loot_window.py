@@ -39,6 +39,8 @@ def show_card(sm, screen, item, mouse):
             inv._draw_consumable_tooltip(screen, item, mouse, sm.player)
         else:
             inv._draw_item_tooltip(screen, item, mouse, show_sell_price=True)
+            from ui.gear_fit import under_card
+            return under_card(sm, screen, item, inv.last_tooltip_rect)
     except Exception as exc:                                    # noqa: BLE001 - a card that won't draw doesn't lose the loot
         print(f"WARNING: loot card for {getattr(item, 'name', '?')}: {exc}")
     return inv.last_tooltip_rect

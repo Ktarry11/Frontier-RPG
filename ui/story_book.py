@@ -135,7 +135,7 @@ class StoryBook:
             draw_icon(screen, getattr(self.sm, "icon_ui_helper", None), row["item"], pygame.Rect(x + 5, y + 5, 35, 35), row["item"].rarity)
             r.draw_text(screen, r.truncate(row["name"], LEFT_W - 60, font_size=15), (x + 48, y + 4), font_size=15,
                         color=rarity_colour(row["item"]) if row["have"] else GREY)
-            r.draw_text(screen, f"Chapter {row['chapter']}" + ("" if row["have"] else ", and you let it go"), (x + 48, y + 23), font_size=13, color=GREY)
+            r.draw_text(screen, f"Chapter {row['chapter']}" + ("" if row["have"] or row["away"] else ", and you let it go"), (x + 48, y + 23), font_size=13, color=GREY)
             self.rows.append((rect, row["id"]))
             y += ROW
         if self._most():
@@ -192,6 +192,9 @@ class StoryBook:
         from world import storied as S
         r = self.renderer
         ask = S.chapter_to(self.sm.player, row["item"], self._target(row)) if row["have"] else None
+        if row["away"]:                                         # somebody of yours has it, so there's nothing to buy
+            r.draw_text(screen, r.truncate(row["away"], at.w, font_size=16), (at.x, y + 10), font_size=16, color=kit.CREAM)
+            return
         if not row["have"]:
             self.go = pygame.Rect(at.x, y, 190, 40)
             r.draw_button(screen, self.go, "Buy it back", color=(60, 100, 70))

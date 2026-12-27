@@ -111,6 +111,8 @@ class CollectionScreen(BaseScreen):
         from entities.coins import coins
         from world import storied as S
         r, sm = e["row"], self.state_manager
+        if r["away"]:
+            return f"Chapter {r['chapter']}, from {r['zone']}. {r['away']}", GREY, []
         if not r["have"]:
             return f"Chapter {r['chapter']}, from {r['zone']}. You let it go.", GOLD, [(f"Buy back {coins(r['price'])}", "storied_back")]
         ask = S.next_chapter(sm.player, r["item"])

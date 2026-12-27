@@ -632,13 +632,13 @@ class BondManager:
             self.rel.on_rest([m.recruit_id for m in self._members(party)])
             self.safe_point(party)
 
-    def on_fight_won(self, party, first_down=None, standing=None, saves=None, boss=False):
+    def on_fight_won(self, party, first_down=None, standing=None, saves=None, boss=False, cleared=False):
         """Wave 4 (world/group_dynamics.py): call-outs, rivals' respect, saves turned into fondness."""
         ids = [m.recruit_id for m in self._members(party or self.party)]
         try:
             self.rel.groups.on_fight_won(ids, first_down=first_down, standing=standing, saves=saves, boss=boss)
             from world.conversations import get_conversations
-            get_conversations().on_fight_won(ids, first_down=first_down, boss=boss)
+            get_conversations().on_fight_won(ids, first_down=first_down, cleared=cleared)
         except Exception:
             pass
 
@@ -787,6 +787,21 @@ class BondManager:
         b = self.bonds.get(rid)
         if b is not None:
             b.needs_talk = False
+
+    def outings_left(self, rid):
+        """How many more quests or dungeons they'll do with you before they go home for a while."""
+        b = self.bonds.get(rid)
+        return max(0, b.stint_len - b.outings) if b is not None else None
+
+    def mood_word(self, rid):
+        """(a word for how they feel, 0 to 1)"""
+        b = self.bonds.get(rid)
+        if b is None:
+            return "", 0.0
+        for least, word in ((85, "Happy"), (65, "Content"), (50, "All right"), (WARN, "Tired"), (LEAVE, "Fed up")):
+            if b.mood >= least:
+                return word, b.mood / 100
+        return "Wants to go", b.mood / 100
 
     def mood_line(self, rid):
         """One line for the party screen. Words, no numbers (decision 3)."""

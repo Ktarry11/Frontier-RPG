@@ -8,6 +8,17 @@ seems broken again, the guard named beside it is the first place to look.
 Secrets stay counts and names only here too.
 
 
+## 27 Dec 2026 (Kyle's first evening as a Tideweaver)
+
+| What | What fixed it | What keeps it fixed |
+|---|---|---|
+| "if we still have the item, we can buy it back... now two players have the same storied item" | `world/storied._places` read worn gear as the save's words for it, so a Storied thing you had on counted as lost. It looks at what's worn now, and `put_by()` looks at recruits who've gone home, your cellar and the post as well | `tools/qa_storied.py` one_of_each |
+| "after buying it back the option to buy it back again is gone" | You can buy it back every time that it's really gone | the same |
+| "this reads as me getting 4 quest items not as getting 1 and having 4" | The loot window says how many the fight gave you, and "4 of 8" (or "13 in bags") at the end of the row. Two drops of one cloth are one row | `tools/qa_loot_counts.py` |
+| "it should show who in our party can use it and who it'd be an upgrade for" | `ui/gear_fit.strip`: a face and a line for each, under every quest reward and under the card of any gear in the loot and chest windows. The reward cards have the item's picture on them too. A caster's piece counts as an upgrade for a healer now | the same |
+| "when i killed a rare in the starting zone Diego commented that we completed a full dungeon" | `world/conversations.on_fight_won` took any boss at all for a dungeon. It's a dungeon's last boss now | the same |
+| "we should have how many outtings are left on this page and also their mood" | Mood and Outings are at the top of the Party screen's Relationships tab | `tools/qa_party_screen_tabs.py` |
+
 ## 27 Dec 2026 (a recruit's Gear screen)
 
 | What | What fixed it | What keeps it fixed |

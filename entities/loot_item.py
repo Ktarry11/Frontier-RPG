@@ -259,3 +259,24 @@ def count_quest_items(character, item_id):
 
 def remove_quest_items(character, item_id, amount):
     return remove_loot_items(character, item_id, amount)
+
+
+def stack_key(item):
+    """What a stack is a stack of, or None for something that doesn't stack (a sword)."""
+    if getattr(item, "is_gear", False):
+        return None
+    for kind in ("material_id", "consumable_id", "item_id"):
+        if getattr(item, kind, None):
+            return kind, getattr(item, kind)
+    return None
+
+
+def held_stacks(player):
+    """{stack_key: how many you're carrying}, over the bags, the potions and the materials."""
+    out = {}
+    for bag in ("inventory", "consumables", "materials"):
+        for it in getattr(player, bag, None) or ():
+            k = stack_key(it)
+            if k:
+                out[k] = out.get(k, 0) + int(getattr(it, "quantity", 1) or 1)
+    return out

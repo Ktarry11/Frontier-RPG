@@ -255,9 +255,68 @@ def climbs():
     return bad
 
 
+def one_of_each():
+    """You can buy one back as often as you lose it, and never while you've still got it anywhere (Kyle, 27 Dec 2026)."""
+    from entities.character import Character
+    from entities.party import Party
+    from world import storied as S
+    from world.mail import Letter, Mailbox
+    from world.market.goods import pack
+    from world.recruit_manager import get_recruit_manager
+    from world.town.house import cellar
+    from world.town.state import own_town
+    bad = []
+    p = Character("Hero", "Warrior", 60)
+    party = Party(p)
+    party.copper = 10 ** 9
+    r = get_recruit_manager().recruits["dan_warrior"].build_character(60)
+    party.add_member(r)
+    sid = next(k for k, d in S.everything().items() if d.get("slot") == "back")
+    S.found(p)[sid] = 1
+
+    def back(where, want):
+        got, words = S.buy_back(p, party, sid, party.bank)
+        if (got is not None) != want:
+            bad.append(f"buying one back {where}: {words}")
+        row = next(x for x in S.page(p, party, party.bank) if x["id"] == sid)
+        if not (row["have"] or row["away"]):
+            bad.append(f"the page thinks that it's lost {where}")
+        return got
+
+    item = back("the first time", True)
+    back("with it in your bags", False)
+    p.equip_item(item)
+    if item in p.inventory:
+        bad.append("the cloak wouldn't go on")
+    back("with it on your back", False)
+    p.unequip_item("back")
+    p.inventory.remove(item)
+    r.equipment.slots["back"] = item
+    back("with it on a recruit", False)
+    party.members.remove(r)
+    get_recruit_manager().dismissed_characters["dan_warrior"] = r.to_dict()
+    back("with it on a recruit who's gone home", False)
+    get_recruit_manager().dismissed_characters.clear()
+    party.bank.tabs[0][0] = item
+    back("with it in the bank", False)
+    party.bank.tabs[0][0] = None
+    c = cellar()
+    c.tabs[0][0] = item
+    own_town().cellar = c.to_dict()
+    back("with it in the cellar", False)
+    own_town().cellar = None
+    party.mail = Mailbox()
+    party.mail.deliver(Letter("Dan", "Yours", goods=[pack(item)]))
+    back("with it in a letter", False)
+    party.mail.letters.clear()
+    for n in ("second", "third"):
+        p.inventory.remove(back(f"a {n} time", True))
+    return bad
+
+
 if __name__ == "__main__":
     b, n, mid = findings("--places" in sys.argv)
-    b += climbs()
+    b += climbs() + one_of_each()
     for x in b:
         print("FAIL", x)
     print(f"storied: {n} pieces, worth {mid:.0%} more than an ordinary one in the middle; {len(b)} problems")

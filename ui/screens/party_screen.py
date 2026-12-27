@@ -1140,7 +1140,23 @@ class PartyScreen(BaseScreen):
             stage = STAGE_NAMES[b.stage_key]
             toward = f"  -  trust {int(b.trust)}/{nxt} to {STAGE_NAMES[STAGES[b.stage + 1]]}" if nxt else ""
             self.renderer.draw_text(screen, f"With you: {stage}{toward}", (x, y), font_size=16, color=COLOR_GOLD)
+            y += 28
+            # HOW THEY FEEL, AND HOW MUCH LONGER THEY'LL STAY (Kyle, 27 Dec 2026: "we should have how many outtings are left on this page and also their mood")
+            word, much = bm.mood_word(rid)
+            good = (120, 205, 130) if much >= .65 else (225, 195, 100) if much >= .5 else (230, 130, 90)
+            self.renderer.draw_text(screen, "Mood", (x, y), font_size=15, color=COLOR_MUTED)
+            bar = pygame.Rect(x + 74, y + 5, 170, 10)
+            pygame.draw.rect(screen, (28, 28, 34), bar)
+            pygame.draw.rect(screen, good, (bar.x, bar.y, int(bar.w * much), bar.h))
+            pygame.draw.rect(screen, (70, 70, 80), bar, 1)
+            says = bm.mood_line(rid)
+            self.renderer.draw_text(screen, f"{word}. {says}" if says not in ("Doing fine.", "Will head home soon.") else f"{word}.", (bar.right + 14, y), font_size=15, color=good)
             y += 26
+            left = bm.outings_left(rid)
+            self.renderer.draw_text(screen, "Outings", (x, y), font_size=15, color=COLOR_MUTED)
+            self.renderer.draw_text(screen, f"{left} left before a trip home." if left else "They're ready to go home at the next town.", (x + 74, y), font_size=15, color=COLOR_WHITE if left > 1 else (230, 130, 90))
+            y += 22
+            y = self._draw_wrapped(screen, "A quest handed in is one outing, and so is a dungeon.", x + 74, y, width - 74, color=COLOR_MUTED) + 8
             # WHERE HIS ARC STANDS, as something you'd notice about him, never a meter or a road's name (Kyle, 28 Nov
             # 2026: "I don't want it to be tacky or OMG IM SLIDING"). Nothing shows before the arc's first cracks.
             try:

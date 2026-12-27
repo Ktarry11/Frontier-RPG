@@ -1681,6 +1681,8 @@ class CombatEngine:
         """Award XP, loot and currency once every enemy is down."""
         self.is_active = False
         self.victory = True
+        from entities.loot_item import held_stacks
+        self.held_before = held_stacks(self.player)                # so the loot window can say how many you got, and not only how many you've got
         # CO-OP LEVEL SYNC comes off first, so everyone's paid at their real level (coop/levelsync.py)
         try:
             from coop.levelsync import unsync as _unsync
@@ -1753,11 +1755,12 @@ class CombatEngine:
         banter = get_banter_manager()
         from world.bond_manager import get_bond_manager
         get_bond_manager().on_kills(self.enemies, self.party, zone=self.zone)
+        cleared = False                                             # was that the last boss of a dungeon?
         if any(getattr(e, "is_boss", False) for e in self.enemies):
             banter.fire("boss_down", self.party, zone=self.zone)
             # the LAST boss of a dungeon moves the auction house on six hours (world/market/market.py)
             from world.market.market import on_boss_down
-            on_boss_down(self.party, self.enemies)
+            cleared = on_boss_down(self.party, self.enemies)
         hurt = [m for m in getattr(self.party, "members", [])
                 if getattr(m, "health", 0) and m.current_health / m.health <= 0.15]
         if hurt and not any(getattr(e, "is_boss", False) for e in self.enemies):
@@ -1780,7 +1783,7 @@ class CombatEngine:
                      for h in healers[:1] if h and h != rid]
             get_bond_manager().on_fight_won(self.party, first_down=order[0] if order else None,
                                             standing=[s for s in standing if s], saves=saves,
-                                            boss=any(getattr(e, "is_boss", False) for e in self.enemies))
+                                            boss=any(getattr(e, "is_boss", False) for e in self.enemies), cleared=bool(cleared))
         except Exception:
             pass
         # a stranger from the dungeon finder has a word to say when the last boss goes down

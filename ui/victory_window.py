@@ -9,6 +9,7 @@ Along the bottom, your own rules for what gets picked up (world/loot_rules.py). 
 import pygame
 
 from config import SCREEN_HEIGHT, SCREEN_WIDTH
+from entities.loot_item import held_stacks, stack_key
 from ui import kit
 from ui.coin_format import format_coins
 from ui.loot_window import GREEN, RED, rarity_colour, show_card
@@ -276,10 +277,25 @@ class VictoryWindow:
                for e in sorted(self.left, key=lambda e: (e.why == "rule", -LR.rank(e.item)))]
         seen = set()
         for it in sorted(self._gained(), key=lambda i: -LR.rank(i)):
-            if id(it) not in seen:                              # a stack that grew twice is still the one stack
-                seen.add(id(it))
+            what = stack_key(it) or id(it)
+            if what not in seen:                                # a stack that grew twice is still the one stack
+                seen.add(what)
                 out.append((it, None, "", DIM))
         return out
+
+    def _how_many(self, item):
+        """(how many this fight gave you, what to say about the rest of them). Kyle, 27 Dec 2026, about a quest item that said x4: "this reads as me
+        getting 4 quest items not as getting 1 and having 4"."""
+        key, before = stack_key(item), getattr(self.engine, "held_before", None)
+        if key is None or before is None:
+            return 1, ""
+        held = held_stacks(self.sm.player).get(key, 0)
+        got = max(1, held - before.get(key, 0))
+        if getattr(item, "category", None) == "quest":
+            from world.quest_manager import get_quest_manager
+            want = get_quest_manager().item_wanted(key[1])
+            return got, f"{min(held, want)} of {want}" if want else ""
+        return got, f"{held} in bags" if held > got else ""
 
     def _loot(self, screen, area):
         r, mouse, hovered = self.renderer, pygame.mouse.get_pos(), None
@@ -314,8 +330,15 @@ class VictoryWindow:
             kit.slot(screen, pocket)
             draw_icon(screen, getattr(self.sm, "icon_ui_helper", None), item, pocket.inflate(-7, -7), getattr(item, "rarity", "common"))
             kit.rarity_edge(screen, pocket, rarity_colour(item))
-            qty = int(getattr(item, "quantity", 1) or 1) if not getattr(item, "is_gear", False) else 1
+            note = ""
+            if entry is None:
+                qty, note = self._how_many(item)
+            else:
+                qty = int(getattr(item, "quantity", 1) or 1) if not getattr(item, "is_gear", False) else 1
             name = r.truncate(item.name + (f" x{qty}" if qty > 1 else ""), row.w - 160, font_size=17)
+            if note:
+                wide = r._get_font(font_size=14).size(note)[0]
+                r.draw_text(screen, note, (row.right - 12 - wide, row.centery - 9), font_size=14, color=GREEN if "of" in note.split() and note.split()[0] == note.split()[-1] else (200, 190, 160))
             r.draw_text_shadow(screen, name, (row.x + 58, row.centery - 11), r.bold(16), color=rarity_colour(item) if says != "Left" else DIM)
             if says:
                 tag = pygame.Rect(row.right - 88, row.y + 7, 78, ROW - 18)

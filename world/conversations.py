@@ -446,10 +446,11 @@ class Conversations:
                     break
         self._ripen_seeds("wipe", ids, handled=False)
 
-    def on_fight_won(self, ids, first_down=None, boss=False):
+    def on_fight_won(self, ids, first_down=None, cleared=False):
+        """cleared: that was a dungeon's last boss. It was any boss at all, and a rare in a starting zone counted (Kyle, 27 Dec 2026)."""
         handled = [r for r in ids if r != first_down]
         self._ripen_seeds("first_down", handled, handled=True)
-        if boss:
+        if cleared:
             for rid in ids:
                 if self.want(rid, "aftermath", "first_clear"):
                     break

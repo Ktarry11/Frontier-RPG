@@ -11,7 +11,7 @@ makes one at any chapter, knows what a character has found, and what the next ch
     at(zone, x, y)                the one lying here that this character hasn't picked up, or None
     pick_up(player, sid)          -> (Item or None, words)
     page(player, party, bank)     the character's own Storied pages: every one they've found, and whether they still have it
-    buy_back(...)                 one they sold or threw away, for what it sold for
+    buy_back(...)                 one they sold or threw away, for what it sold for, as often as they like, and never while it's still anywhere of theirs
     next_chapter(player, item)    -> what it asks for, and whether they have it
     write_chapter(...)            the upgrade, paid in Waymarks
 
@@ -263,7 +263,7 @@ def _places(player, party=None, bank=None):
         yield from (m.inventory or [])
         yield from (getattr(m, "consumables", None) or [])
         worn = getattr(m, "equipment", None)
-        yield from (i for i in (worn.to_dict().values() if worn is not None else []) if i is not None)
+        yield from (i for i in (worn.slots.values() if worn is not None else []) if i is not None)     # the things, and not the save's words for them
     for tab in (getattr(bank, "tabs", None) or []):
         yield from (i for i in tab if i is not None)
 
@@ -278,14 +278,48 @@ def still_have(player, party=None, bank=None):
     return out
 
 
+def _saved(d):
+    """The ids of any Storied things in a piece of a save, however deep."""
+    if isinstance(d, dict):
+        for k in ("storied", "storied_use"):
+            if isinstance(d.get(k), dict) and d[k].get("id"):
+                yield d[k]["id"]
+        for v in d.values():
+            yield from _saved(v)
+    elif isinstance(d, (list, tuple)):
+        for v in d:
+            yield from _saved(v)
+
+
+def put_by(player, party=None):
+    """{id: where it is, in words} for each one that's still yours and isn't to hand: with a recruit who's gone home, in your cellar or in the post.
+    Kyle, 27 Dec 2026: "if we still have the item, we can buy it back... now two players have the same storied item"."""
+    out = {}
+    from world.recruit_manager import get_recruit_manager
+    rm = get_recruit_manager()
+    for rid, saved in rm.dismissed_characters.items():
+        for sid in _saved(saved):
+            out[sid] = f"{saved.get('name') or rid} has it, and they've gone home for now."
+    from world.town.state import own_town
+    for sid in _saved(getattr(own_town(), "cellar", None)):
+        out[sid] = "It's in your cellar."
+    box = getattr(party, "mail", None)
+    for letter in list(getattr(box, "letters", None) or []) + list(getattr(box, "outgoing", None) or []):
+        for i in letter.goods:
+            for sid in ([of(i)[0]] if of(i) else _saved(i)):
+                out[sid] = "It's in a letter."
+    return out
+
+
 def page(player, party=None, bank=None):
     """[{id, name, item, chapter, have, price, zone}], what they've found, newest zone names first by level."""
-    here, out = still_have(player, party, bank), []
+    here, away, out = still_have(player, party, bank), put_by(player, party), []
     for sid, ch in found(player).items():
         if sid not in everything():
             continue
         item = here.get(sid) or make(sid, ch)
-        out.append(dict(id=sid, name=item.name, item=item, chapter=ch, have=sid in here, price=int(item.sell_price), zone=everything()[sid]["zone"]))
+        out.append(dict(id=sid, name=item.name, item=item, chapter=ch, have=sid in here, away=None if sid in here else away.get(sid),
+                        price=int(item.sell_price), zone=everything()[sid]["zone"]))
     return sorted(out, key=lambda r: (-r["item"].item_level, r["name"]))
 
 
@@ -295,6 +329,8 @@ def buy_back(player, party, sid, bank=None):
         return None, "You haven't found that one."
     if sid in still_have(player, party, bank):
         return None, "You still have it."
+    if sid in put_by(player, party):
+        return None, put_by(player, party)[sid]
     item = make(sid, ch)
     if party.copper < item.sell_price:
         return None, "You can't afford it."

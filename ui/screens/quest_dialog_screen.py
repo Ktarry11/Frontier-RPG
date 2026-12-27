@@ -29,6 +29,7 @@ from ui.screens.base_screen import BaseScreen
 from world.quest import QuestStatus
 from world.travel_manager import get_travel_manager, services_for_npc
 from ui import kit
+from ui.market_widgets import draw_icon
 from ui import backdrops as _bd
 
 
@@ -1588,6 +1589,9 @@ class QuestDialogScreen(BaseScreen):
             # moved below the item name, smaller and dimmer.
             self.renderer.draw_text(screen, self._kind_line(choice), (rect.x + 10, rect.y + 58),
                                     color=(130, 130, 140), font_size=13)
+            pocket = pygame.Rect(rect.right - 52, rect.y + 54, 44, 44)
+            kit.slot(screen, pocket)
+            draw_icon(screen, getattr(self.state_manager, "icon_ui_helper", None), item, pocket.inflate(-7, -7), getattr(item, "rarity", "common"))
             y = rect.y + 90
             if item.armor_value:
                 self.renderer.draw_text(screen, f"Armor: {item.armor_value}", (rect.x + 10, y), font_size=16)
@@ -1616,6 +1620,11 @@ class QuestDialogScreen(BaseScreen):
                 self._draw_wrapped_text(
                     screen, item.flavor_text, (rect.x + 10, rect.bottom - 60),
                     max_width=rect.width - 20, color=(140, 140, 150), line_height=16)
+            from ui.gear_fit import strip
+            if len(self.gear_choice_rects) <= 4:                       # two rows of them leave no room between
+                strip(self.renderer, screen, item, self.state_manager.get_party(), rect.x + 6, rect.bottom + 10, rect.width - 8)
+            elif rect.collidepoint(pygame.mouse.get_pos()):
+                strip(self.renderer, screen, item, self.state_manager.get_party(), 40, 130, 260)
 
         if self.result_message:
             self.renderer.draw_text(screen, self.result_message, (40, SCREEN_HEIGHT - 120), color=(120, 220, 140))
