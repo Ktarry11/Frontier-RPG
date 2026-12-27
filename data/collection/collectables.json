@@ -3140,26 +3140,26 @@
     },
     {
       "id": "form_archmage_robed",
-      "name": "Charm of Archmage Atiesh",
+      "name": "Charm of The First Draft",
       "kind": "form",
-      "price": 2010000,
-      "rarity": "rare",
-      "blurb": "Walk the map as Archmage Atiesh, which most people only ever see at the end of a dungeon.",
+      "price": 5800000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The First Draft. Nobody sells this one.",
       "effect": {
         "form_id": "form_archmage_robed",
-        "form_name": "Archmage Atiesh",
+        "form_name": "The First Draft",
         "sprite": "assets/creatures/archmage_robed.png",
         "worn_by": [
-          "Archmage Arugal",
-          "Archmage Atiesh",
           "The First Draft",
           "The Keeper of the First Page",
           "The Last Editor"
         ]
       },
-      "icon_id": "col_charm_humanoid",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_archmage_robed",
-      "needs_art": false
+      "needs_art": false,
+      "found_only": true,
+      "secret": true
     },
     {
       "id": "form_as_crater_lord",
@@ -3255,8 +3255,7 @@
         "worn_by": [
           "Amberwood Wanderer",
           "Autumn Treant",
-          "Hyjal Border Sentry",
-          "The Front Tree, Holding On"
+          "Hyjal Border Sentry"
         ]
       },
       "icon_id": "col_charm_plant",
@@ -3342,8 +3341,7 @@
         "sprite": "assets/creatures/az_cliff_hippogryph.png",
         "worn_by": [
           "Cliff Hippogryph",
-          "Queen of the Roost",
-          "The Cuckoo, Who's Been Fed"
+          "Queen of the Roost"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -4725,25 +4723,6 @@
       "needs_art": false
     },
     {
-      "id": "form_bn_boss_better",
-      "name": "Charm of What's Making Him Better",
-      "kind": "form",
-      "price": 3720000,
-      "rarity": "epic",
-      "blurb": "Walk the map as What's Making Him Better, which most people only ever see at the end of a dungeon.",
-      "effect": {
-        "form_id": "form_bn_boss_better",
-        "form_name": "What's Making Him Better",
-        "sprite": "assets/creatures/bn_boss_better.png",
-        "worn_by": [
-          "What's Making Him Better"
-        ]
-      },
-      "icon_id": "col_charm_wolf",
-      "art": "col_form_bn_boss_better",
-      "needs_art": false
-    },
-    {
       "id": "form_bn_boss_ear",
       "name": "Charm of The Earwig, Fully Grown",
       "kind": "form",
@@ -5701,25 +5680,6 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_cc_blue_heron",
-      "needs_art": false
-    },
-    {
-      "id": "form_cc_boss_cloth",
-      "name": "Charm of The Cloth of Every Color",
-      "kind": "form",
-      "price": 3690000,
-      "rarity": "epic",
-      "blurb": "Walk the map as The Cloth of Every Color, which most people only ever see at the end of a dungeon.",
-      "effect": {
-        "form_id": "form_cc_boss_cloth",
-        "form_name": "The Cloth of Every Color",
-        "sprite": "assets/creatures/cc_boss_cloth.png",
-        "worn_by": [
-          "The Cloth of Every Color"
-        ]
-      },
-      "icon_id": "col_charm_wolf",
-      "art": "col_form_cc_boss_cloth",
       "needs_art": false
     },
     {
@@ -6798,7 +6758,6 @@
           "Hollow Crab",
           "Isle Coconut Crab",
           "Mooring Crab",
-          "Old Ironshell",
           "Quiet Coast Crawler",
           "Saltcrust Crab",
           "Saltgrave Crab",
@@ -7685,17 +7644,16 @@
     },
     {
       "id": "form_cs_boss_gilded_commander",
-      "name": "Charm of Rear Admiral Corvina Sallow",
+      "name": "Charm of The Undefeated",
       "kind": "form",
-      "price": 5770000,
+      "price": 6530000,
       "rarity": "epic",
-      "blurb": "Walk the map as Rear Admiral Corvina Sallow, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as The Undefeated, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_cs_boss_gilded_commander",
-        "form_name": "Rear Admiral Corvina Sallow",
+        "form_name": "The Undefeated",
         "sprite": "assets/creatures/cs_boss_gilded_commander.png",
         "worn_by": [
-          "Rear Admiral Corvina Sallow",
           "The Undefeated"
         ]
       },
@@ -10265,7 +10223,6 @@
         "form_name": "Grave Matron",
         "sprite": "assets/creatures/cs_ring_matron.png",
         "worn_by": [
-          "Director Fayre, Who Only Does Fine",
           "Grave Matron",
           "Grieving Foldwife"
         ]
@@ -12023,7 +11980,6 @@
         "form_name": "Wave That Comes Back",
         "sprite": "assets/creatures/cv_boss_last_wave.png",
         "worn_by": [
-          "The Big One, Listening",
           "The Last Wave",
           "The Ninth Wave",
           "Wave That Comes Back"
@@ -15032,7 +14988,6 @@
         "form_name": "The Standing Wave",
         "sprite": "assets/creatures/db_the_standing_wave.png",
         "worn_by": [
-          "The Last Wet Fathom",
           "The Standing Wave"
         ]
       },
@@ -15809,19 +15764,18 @@
     },
     {
       "id": "form_dg_admiral_grey",
-      "name": "Charm of The Harbormaster, Still Signing Them In",
+      "name": "Charm of Admiral Halloway Grey",
       "kind": "form",
-      "price": 6100000,
+      "price": 7220000,
       "rarity": "epic",
-      "blurb": "Walk the map as The Harbormaster, Still Signing Them In, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as Admiral Halloway Grey, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_dg_admiral_grey",
-        "form_name": "The Harbormaster, Still Signing Them In",
+        "form_name": "Admiral Halloway Grey",
         "sprite": "assets/creatures/dg_admiral_grey.png",
         "worn_by": [
           "Admiral Halloway Grey",
-          "Captain Matthias Oram, Nineteen Years",
-          "The Harbormaster, Still Signing Them In"
+          "Captain Matthias Oram, Nineteen Years"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -17041,18 +16995,17 @@
     },
     {
       "id": "form_dm_boss_ilthalas",
-      "name": "Charm of The Astronomer Royal, Still Counting",
+      "name": "Charm of Starwright Ilthalas",
       "kind": "form",
-      "price": 6310000,
+      "price": 6980000,
       "rarity": "epic",
-      "blurb": "Walk the map as The Astronomer Royal, Still Counting, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as Starwright Ilthalas, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_dm_boss_ilthalas",
-        "form_name": "The Astronomer Royal, Still Counting",
+        "form_name": "Starwright Ilthalas",
         "sprite": "assets/creatures/dm_boss_ilthalas.png",
         "worn_by": [
-          "Starwright Ilthalas",
-          "The Astronomer Royal, Still Counting"
+          "Starwright Ilthalas"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -17738,8 +17691,7 @@
         "worn_by": [
           "First Mate Corrigan",
           "Recovered Patient",
-          "The General at Supper",
-          "The Postmaster General"
+          "The General at Supper"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -18040,25 +17992,6 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_dn_bell_boss",
-      "needs_art": false
-    },
-    {
-      "id": "form_dn_bishop_boss",
-      "name": "Charm of The Bishop Who's Building a Stair",
-      "kind": "form",
-      "price": 3890000,
-      "rarity": "epic",
-      "blurb": "Walk the map as The Bishop Who's Building a Stair, which most people only ever see at the end of a dungeon.",
-      "effect": {
-        "form_id": "form_dn_bishop_boss",
-        "form_name": "The Bishop Who's Building a Stair",
-        "sprite": "assets/creatures/dn_bishop_boss.png",
-        "worn_by": [
-          "The Bishop Who's Building a Stair"
-        ]
-      },
-      "icon_id": "col_charm_wolf",
-      "art": "col_form_dn_bishop_boss",
       "needs_art": false
     },
     {
@@ -20381,25 +20314,6 @@
       "needs_art": false
     },
     {
-      "id": "form_ey_boss_pressed",
-      "name": "Charm of What They Pressed",
-      "kind": "form",
-      "price": 3690000,
-      "rarity": "epic",
-      "blurb": "Walk the map as What They Pressed, which most people only ever see at the end of a dungeon.",
-      "effect": {
-        "form_id": "form_ey_boss_pressed",
-        "form_name": "What They Pressed",
-        "sprite": "assets/creatures/ey_boss_pressed.png",
-        "worn_by": [
-          "What They Pressed"
-        ]
-      },
-      "icon_id": "col_charm_wolf",
-      "art": "col_form_ey_boss_pressed",
-      "needs_art": false
-    },
-    {
       "id": "form_ey_boss_shovel",
       "name": "Charm of The Big Shovel",
       "kind": "form",
@@ -22157,7 +22071,6 @@
         "form_name": "Yarrog Baneshadow",
         "sprite": "assets/creatures/fel_cultist.png",
         "worn_by": [
-          "Bazzalan",
           "Cinderwell Pyrecaller",
           "Gazz'uz",
           "Lord Malgan",
@@ -23696,7 +23609,6 @@
           "Pulpwright",
           "Sheetfall",
           "Smolderhide",
-          "Step Nine Thousand and One",
           "The Barrow Warden",
           "The Glass Colossus",
           "The Ring Warden"
@@ -28574,7 +28486,6 @@
         "form_name": "Matriarch Vess'ra",
         "sprite": "assets/creatures/matriarch_brood.png",
         "worn_by": [
-          "Hive-Mother Ahn'thera",
           "Matriarch Vess'ra",
           "The Brood Nurse",
           "The Hollow Queen",
@@ -28860,8 +28771,7 @@
         "worn_by": [
           "Moonlight, Coming Down the Stair",
           "The Dream With Nobody In It",
-          "The Moon's Dream of Itself",
-          "The Wish With No Penny"
+          "The Moon's Dream of Itself"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -29248,7 +29158,6 @@
           "Tank Drip",
           "The Drizzle That Never Got Its Chance",
           "The First Drop",
-          "The Held Breath",
           "The River, That Night",
           "Wet Clay Hand",
           "White Water",
@@ -30382,11 +30291,9 @@
         "form_name": "Tin Soldier, Wound Up",
         "sprite": "assets/creatures/noble_armoured.png",
         "worn_by": [
-          "Baron Aliden Perenolde",
           "Baron Ashbury",
           "Empty Armour",
           "Lord Godfrey's Remnant",
-          "Lord Serpentis",
           "The Man Who Was Late to Dinner",
           "Tin Soldier, Wound Up"
         ]
@@ -37762,7 +37669,6 @@
         "form_name": "Splitstone Fence",
         "sprite": "assets/creatures/sc_splitstone_fence.png",
         "worn_by": [
-          "Crew-Boss Maud Varrow",
           "Splitstone Fence"
         ]
       },
@@ -38394,17 +38300,16 @@
     },
     {
       "id": "form_scholo_boss_noble_lord",
-      "name": "Charm of Founder Casimir Ardenne",
+      "name": "Charm of Lord Alexei Barov",
       "kind": "form",
-      "price": 1610000,
-      "rarity": "rare",
-      "blurb": "Walk the map as Founder Casimir Ardenne, which most people only ever see at the end of a dungeon.",
+      "price": 3820000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Lord Alexei Barov, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_scholo_boss_noble_lord",
-        "form_name": "Founder Casimir Ardenne",
+        "form_name": "Lord Alexei Barov",
         "sprite": "assets/creatures/scholo_boss_noble_lord.png",
         "worn_by": [
-          "Founder Casimir Ardenne",
           "Lord Alexei Barov",
           "Lord Verrin, Who Feels Marvellous",
           "The Twelfth Suitor"
@@ -42209,7 +42114,6 @@
           "Gravel Skitterer",
           "Heartwood Spider",
           "Hunched Stalker",
-          "Matriarch Velaxis",
           "Pale Wood Spinner",
           "Queen Skitterwing",
           "Redscrub Scavenger",
@@ -43854,7 +43758,6 @@
         "form_name": "Venture Co. Shredder",
         "sprite": "assets/creatures/st_venture_shredder.png",
         "worn_by": [
-          "Chief Engineer Grix Fullbore",
           "Driller Mozzik",
           "Saw-Boss Brakka",
           "Venture Co. Crown Shredder",
@@ -43954,18 +43857,17 @@
     },
     {
       "id": "form_strat_boss_baron",
-      "name": "Charm of The Stand-In",
+      "name": "Charm of Baron Rivendare",
       "kind": "form",
-      "price": 1780000,
-      "rarity": "rare",
-      "blurb": "Walk the map as The Stand-In, which most people only ever see at the end of a dungeon.",
+      "price": 5950000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Baron Rivendare, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_strat_boss_baron",
-        "form_name": "The Stand-In",
+        "form_name": "Baron Rivendare",
         "sprite": "assets/creatures/strat_boss_baron.png",
         "worn_by": [
-          "Baron Rivendare",
-          "The Stand-In"
+          "Baron Rivendare"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -44495,8 +44397,7 @@
         "form_name": "Chorus Siren, the Low Voice",
         "sprite": "assets/creatures/sun_siren_low.png",
         "worn_by": [
-          "Chorus Siren, the Low Voice",
-          "The Chorus of Nine"
+          "Chorus Siren, the Low Voice"
         ]
       },
       "icon_id": "col_charm_drowned",
@@ -44794,6 +44695,614 @@
       },
       "icon_id": "col_charm_undead",
       "art": "col_form_syndicate_rogue_3",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_ahnthera",
+      "name": "Charm of Hive-Mother Ahn'thera",
+      "kind": "form",
+      "price": 3920000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Hive-Mother Ahn'thera, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_ahnthera",
+        "form_name": "Hive-Mother Ahn'thera",
+        "sprite": "assets/creatures/t1_ahnthera.png",
+        "worn_by": [
+          "Hive-Mother Ahn'thera"
+        ]
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_t1_ahnthera",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_ardenne",
+      "name": "Charm of Founder Casimir Ardenne",
+      "kind": "form",
+      "price": 1790000,
+      "rarity": "rare",
+      "blurb": "Walk the map as Founder Casimir Ardenne, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_ardenne",
+        "form_name": "Founder Casimir Ardenne",
+        "sprite": "assets/creatures/t1_ardenne.png",
+        "worn_by": [
+          "Founder Casimir Ardenne"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_t1_ardenne",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_arugal",
+      "name": "Charm of Archmage Arugal",
+      "kind": "form",
+      "price": 1970000,
+      "rarity": "rare",
+      "blurb": "Walk the map as Archmage Arugal, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_arugal",
+        "form_name": "Archmage Arugal",
+        "sprite": "assets/creatures/t1_arugal.png",
+        "worn_by": [
+          "Archmage Arugal"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_t1_arugal",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_astronomer",
+      "name": "Charm of The Astronomer Royal, Still Counting",
+      "kind": "form",
+      "price": 4200000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Astronomer Royal, Still Counting, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_astronomer",
+        "form_name": "The Astronomer Royal, Still Counting",
+        "sprite": "assets/creatures/t1_astronomer.png",
+        "worn_by": [
+          "The Astronomer Royal, Still Counting"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_t1_astronomer",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_atiesh",
+      "name": "Charm of Archmage Atiesh",
+      "kind": "form",
+      "price": 1990000,
+      "rarity": "rare",
+      "blurb": "Walk the map as Archmage Atiesh, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_atiesh",
+        "form_name": "Archmage Atiesh",
+        "sprite": "assets/creatures/t1_atiesh.png",
+        "worn_by": [
+          "Archmage Atiesh"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_t1_atiesh",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_bazzalan",
+      "name": "Charm of Bazzalan",
+      "kind": "form",
+      "price": 1820000,
+      "rarity": "rare",
+      "blurb": "Walk the map as Bazzalan, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_bazzalan",
+        "form_name": "Bazzalan",
+        "sprite": "assets/creatures/t1_bazzalan.png",
+        "worn_by": [
+          "Bazzalan"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_t1_bazzalan",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_better",
+      "name": "Charm of What's Making Him Better",
+      "kind": "form",
+      "price": 5680000,
+      "rarity": "epic",
+      "blurb": "Walk the map as What's Making Him Better, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_better",
+        "form_name": "What's Making Him Better",
+        "sprite": "assets/creatures/t1_better.png",
+        "worn_by": [
+          "What's Making Him Better"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_t1_better",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_big_one",
+      "name": "Charm of The Big One, Listening",
+      "kind": "form",
+      "price": 5560000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Big One, Listening, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_big_one",
+        "form_name": "The Big One, Listening",
+        "sprite": "assets/creatures/t1_big_one.png",
+        "worn_by": [
+          "The Big One, Listening"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_t1_big_one",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_bishop",
+      "name": "Charm of The Bishop Who's Building a Stair",
+      "kind": "form",
+      "price": 6050000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Bishop Who's Building a Stair, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_bishop",
+        "form_name": "The Bishop Who's Building a Stair",
+        "sprite": "assets/creatures/t1_bishop.png",
+        "worn_by": [
+          "The Bishop Who's Building a Stair"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_t1_bishop",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_blossom",
+      "name": "Charm of What's Eating the Blossom",
+      "kind": "form",
+      "price": 3310000,
+      "rarity": "epic",
+      "blurb": "Walk the map as What's Eating the Blossom, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_blossom",
+        "form_name": "What's Eating the Blossom",
+        "sprite": "assets/creatures/t1_blossom.png",
+        "worn_by": [
+          "What's Eating the Blossom"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_t1_blossom",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_chorus",
+      "name": "Charm of The Chorus of Nine",
+      "kind": "form",
+      "price": 4960000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Chorus of Nine, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_chorus",
+        "form_name": "The Chorus of Nine",
+        "sprite": "assets/creatures/t1_chorus.png",
+        "worn_by": [
+          "The Chorus of Nine"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_t1_chorus",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_cloth",
+      "name": "Charm of The Cloth of Every Color",
+      "kind": "form",
+      "price": 5270000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Cloth of Every Color, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_cloth",
+        "form_name": "The Cloth of Every Color",
+        "sprite": "assets/creatures/t1_cloth.png",
+        "worn_by": [
+          "The Cloth of Every Color"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_t1_cloth",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_cuckoo",
+      "name": "Charm of The Cuckoo, Who's Been Fed",
+      "kind": "form",
+      "price": 1940000,
+      "rarity": "rare",
+      "blurb": "Walk the map as The Cuckoo, Who's Been Fed, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_cuckoo",
+        "form_name": "The Cuckoo, Who's Been Fed",
+        "sprite": "assets/creatures/t1_cuckoo.png",
+        "worn_by": [
+          "The Cuckoo, Who's Been Fed"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_t1_cuckoo",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_fayre",
+      "name": "Charm of Director Fayre, Who Only Does Fine",
+      "kind": "form",
+      "price": 3140000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Director Fayre, Who Only Does Fine, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_fayre",
+        "form_name": "Director Fayre, Who Only Does Fine",
+        "sprite": "assets/creatures/t1_fayre.png",
+        "worn_by": [
+          "Director Fayre, Who Only Does Fine"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_t1_fayre",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_front_tree",
+      "name": "Charm of The Front Tree, Holding On",
+      "kind": "form",
+      "price": 1810000,
+      "rarity": "rare",
+      "blurb": "Walk the map as The Front Tree, Holding On, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_front_tree",
+        "form_name": "The Front Tree, Holding On",
+        "sprite": "assets/creatures/t1_front_tree.png",
+        "worn_by": [
+          "The Front Tree, Holding On"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_t1_front_tree",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_grix_fullbore",
+      "name": "Charm of Chief Engineer Grix Fullbore",
+      "kind": "form",
+      "price": 1630000,
+      "rarity": "rare",
+      "blurb": "Walk the map as Chief Engineer Grix Fullbore, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_grix_fullbore",
+        "form_name": "Chief Engineer Grix Fullbore",
+        "sprite": "assets/creatures/t1_grix_fullbore.png",
+        "worn_by": [
+          "Chief Engineer Grix Fullbore"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_t1_grix_fullbore",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_harbormaster",
+      "name": "Charm of The Harbormaster, Still Signing Them In",
+      "kind": "form",
+      "price": 4450000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Harbormaster, Still Signing Them In, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_harbormaster",
+        "form_name": "The Harbormaster, Still Signing Them In",
+        "sprite": "assets/creatures/t1_harbormaster.png",
+        "worn_by": [
+          "The Harbormaster, Still Signing Them In"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_t1_harbormaster",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_held_breath",
+      "name": "Charm of The Held Breath",
+      "kind": "form",
+      "price": 1780000,
+      "rarity": "rare",
+      "blurb": "Walk the map as The Held Breath, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_held_breath",
+        "form_name": "The Held Breath",
+        "sprite": "assets/creatures/t1_held_breath.png",
+        "worn_by": [
+          "The Held Breath"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_t1_held_breath",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_khan",
+      "name": "Charm of The Khan Underfoot",
+      "kind": "form",
+      "price": 4030000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Khan Underfoot, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_khan",
+        "form_name": "The Khan Underfoot",
+        "sprite": "assets/creatures/t1_khan.png",
+        "worn_by": [
+          "The Khan Underfoot"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_t1_khan",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_maud_varrow",
+      "name": "Charm of Crew-Boss Maud Varrow",
+      "kind": "form",
+      "price": 1770000,
+      "rarity": "rare",
+      "blurb": "Walk the map as Crew-Boss Maud Varrow, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_maud_varrow",
+        "form_name": "Crew-Boss Maud Varrow",
+        "sprite": "assets/creatures/t1_maud_varrow.png",
+        "worn_by": [
+          "Crew-Boss Maud Varrow"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_t1_maud_varrow",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_mother_tarn",
+      "name": "Charm of Old Mother Tarn, Who Wants It Back",
+      "kind": "form",
+      "price": 1770000,
+      "rarity": "rare",
+      "blurb": "Walk the map as Old Mother Tarn, Who Wants It Back, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_mother_tarn",
+        "form_name": "Old Mother Tarn, Who Wants It Back",
+        "sprite": "assets/creatures/t1_mother_tarn.png",
+        "worn_by": [
+          "Old Mother Tarn, Who Wants It Back"
+        ]
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_t1_mother_tarn",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_no_penny",
+      "name": "Charm of The Wish With No Penny",
+      "kind": "form",
+      "price": 2090000,
+      "rarity": "rare",
+      "blurb": "Walk the map as The Wish With No Penny, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_no_penny",
+        "form_name": "The Wish With No Penny",
+        "sprite": "assets/creatures/t1_no_penny.png",
+        "worn_by": [
+          "The Wish With No Penny"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_t1_no_penny",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_old_ironshell",
+      "name": "Charm of Old Ironshell",
+      "kind": "form",
+      "price": 1550000,
+      "rarity": "rare",
+      "blurb": "Walk the map as Old Ironshell, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_old_ironshell",
+        "form_name": "Old Ironshell",
+        "sprite": "assets/creatures/t1_old_ironshell.png",
+        "worn_by": [
+          "Old Ironshell"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_t1_old_ironshell",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_perenolde",
+      "name": "Charm of Baron Aliden Perenolde",
+      "kind": "form",
+      "price": 4380000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Baron Aliden Perenolde, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_perenolde",
+        "form_name": "Baron Aliden Perenolde",
+        "sprite": "assets/creatures/t1_perenolde.png",
+        "worn_by": [
+          "Baron Aliden Perenolde"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_t1_perenolde",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_postmaster",
+      "name": "Charm of The Postmaster General",
+      "kind": "form",
+      "price": 4360000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Postmaster General, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_postmaster",
+        "form_name": "The Postmaster General",
+        "sprite": "assets/creatures/t1_postmaster.png",
+        "worn_by": [
+          "The Postmaster General"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_t1_postmaster",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_pressed",
+      "name": "Charm of What They Pressed",
+      "kind": "form",
+      "price": 4140000,
+      "rarity": "epic",
+      "blurb": "Walk the map as What They Pressed, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_pressed",
+        "form_name": "What They Pressed",
+        "sprite": "assets/creatures/t1_pressed.png",
+        "worn_by": [
+          "What They Pressed"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_t1_pressed",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_sallow",
+      "name": "Charm of Rear Admiral Corvina Sallow",
+      "kind": "form",
+      "price": 5400000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Rear Admiral Corvina Sallow, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_sallow",
+        "form_name": "Rear Admiral Corvina Sallow",
+        "sprite": "assets/creatures/t1_sallow.png",
+        "worn_by": [
+          "Rear Admiral Corvina Sallow"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_t1_sallow",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_serpentis",
+      "name": "Charm of Lord Serpentis",
+      "kind": "form",
+      "price": 1710000,
+      "rarity": "rare",
+      "blurb": "Walk the map as Lord Serpentis, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_serpentis",
+        "form_name": "Lord Serpentis",
+        "sprite": "assets/creatures/t1_serpentis.png",
+        "worn_by": [
+          "Lord Serpentis"
+        ]
+      },
+      "icon_id": "col_charm_serpent",
+      "art": "col_form_t1_serpentis",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_stand_in",
+      "name": "Charm of The Stand-In",
+      "kind": "form",
+      "price": 1920000,
+      "rarity": "rare",
+      "blurb": "Walk the map as The Stand-In, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_stand_in",
+        "form_name": "The Stand-In",
+        "sprite": "assets/creatures/t1_stand_in.png",
+        "worn_by": [
+          "The Stand-In"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_t1_stand_in",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_step",
+      "name": "Charm of Step Nine Thousand and One",
+      "kind": "form",
+      "price": 3200000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Step Nine Thousand and One, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_step",
+        "form_name": "Step Nine Thousand and One",
+        "sprite": "assets/creatures/t1_step.png",
+        "worn_by": [
+          "Step Nine Thousand and One"
+        ]
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_t1_step",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_velaxis",
+      "name": "Charm of Matriarch Velaxis",
+      "kind": "form",
+      "price": 1520000,
+      "rarity": "rare",
+      "blurb": "Walk the map as Matriarch Velaxis, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_velaxis",
+        "form_name": "Matriarch Velaxis",
+        "sprite": "assets/creatures/t1_velaxis.png",
+        "worn_by": [
+          "Matriarch Velaxis"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_t1_velaxis",
+      "needs_art": false
+    },
+    {
+      "id": "form_t1_wet_fathom",
+      "name": "Charm of The Last Wet Fathom",
+      "kind": "form",
+      "price": 6940000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Last Wet Fathom, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_t1_wet_fathom",
+        "form_name": "The Last Wet Fathom",
+        "sprite": "assets/creatures/t1_wet_fathom.png",
+        "worn_by": [
+          "The Last Wet Fathom"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_t1_wet_fathom",
       "needs_art": false
     },
     {
@@ -46389,25 +46898,6 @@
       },
       "icon_id": "col_charm_insect",
       "art": "col_form_ud_bark_beetle",
-      "needs_art": false
-    },
-    {
-      "id": "form_ud_boss_eater",
-      "name": "Charm of What's Eating the Blossom",
-      "kind": "form",
-      "price": 4290000,
-      "rarity": "epic",
-      "blurb": "Walk the map as What's Eating the Blossom, which most people only ever see at the end of a dungeon.",
-      "effect": {
-        "form_id": "form_ud_boss_eater",
-        "form_name": "What's Eating the Blossom",
-        "sprite": "assets/creatures/ud_boss_eater.png",
-        "worn_by": [
-          "What's Eating the Blossom"
-        ]
-      },
-      "icon_id": "col_charm_wolf",
-      "art": "col_form_ud_boss_eater",
       "needs_art": false
     },
     {
@@ -48280,7 +48770,6 @@
         "sprite": "assets/creatures/um_mother_undertow.png",
         "worn_by": [
           "Mother Undertow",
-          "Old Mother Tarn, Who Wants It Back",
           "The Lake, Coming Back"
         ]
       },
@@ -48556,25 +49045,6 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_un_boss_herd",
-      "needs_art": false
-    },
-    {
-      "id": "form_un_boss_khan",
-      "name": "Charm of The Khan Underfoot",
-      "kind": "form",
-      "price": 4140000,
-      "rarity": "epic",
-      "blurb": "Walk the map as The Khan Underfoot, which most people only ever see at the end of a dungeon.",
-      "effect": {
-        "form_id": "form_un_boss_khan",
-        "form_name": "The Khan Underfoot",
-        "sprite": "assets/creatures/un_boss_khan.png",
-        "worn_by": [
-          "The Khan Underfoot"
-        ]
-      },
-      "icon_id": "col_charm_wolf",
-      "art": "col_form_un_boss_khan",
       "needs_art": false
     },
     {

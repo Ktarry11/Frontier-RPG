@@ -245833,16 +245833,20 @@
       },
       {
         "name": "Every Color at Once",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 328,
         "cooldown": 4,
         "mana_cost": 12,
         "school": "magic",
-        "duration": 3,
-        "stat_mods": {
-          "intellect": -28,
-          "agility": -24
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "intellect": -28,
+            "agility": -24
+          }
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Needs Something to Burn",
@@ -245854,17 +245858,20 @@
       },
       {
         "name": "Won't Go Out",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 328,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3,
-        "stat_mods": {
-          "armor": 90,
-          "magic_resistance": 60
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 90,
+            "magic_resistance": 60
+          }
         },
-        "self_only": true
+        "boss_rework": "turns_pass"
       }
     ],
     "haddo_the_collector": [

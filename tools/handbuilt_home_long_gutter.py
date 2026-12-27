@@ -54,7 +54,7 @@ CHEST_SPOTS = [(148, 24), (172, 184), (46, 118), (150, 212), (90, 50), (184, 142
 def dress(L):
     K.put(L, [("kw_tower", 172, 56, 12), ("kw_stub_fence", 152, 60, 3), ("kw_stub_fence", 158, 75, 3), ("kw_candle_cage", 166, 60, 5), ("kw_candle_crates", 176, 66, 3), ("kw_snuffer_stand", 154, 68, 3), ("kw_candle_lamp", 160, 60, 4)], road_ok=True, nudge=5)
     K.put(L, [("kw_stub_fence", 98, 84, 3), ("kw_stub_fence", 126, 102, 3), ("kw_stub_shelf", 104, 100, 4), ("kw_wax_mound", 122, 86, 4), ("kw_wax_boulder", 100, 94, 4)], nudge=5)
-    K.put(L, [("kw_workshop", 76, 50, 11), ("kw_tallow_vat", 54, 60, 4), ("kw_tallow_vat", 70, 66, 4), ("kw_candle_rack", 80, 60, 4), ("kw_wax_cart", 52, 66, 4), ("kw_candle_mould", 60, 64, 3), ("kw_candle_crates", 74, 58, 3), ("kw_candle_lamp", 56, 52, 4), ("kw_candle_lamp", 70, 52, 4)], road_ok=True, nudge=5)
+    K.put(L, [("kw_workshop", 76, 50, 11), ("kw_tallow_vat", 54, 60, 4), ("kw_tallow_vat", 70, 66, 4), ("kw_candle_rack", 80, 60, 4), ("kw_candle_mould", 60, 64, 3), ("kw_candle_crates", 74, 58, 3), ("kw_candle_lamp", 56, 52, 4), ("kw_candle_lamp", 70, 52, 4)], road_ok=True, nudge=5)
     K.put(L, [("kw_great_candle_dead", 152, 141, 18), ("kw_wax_mound", 140, 146, 4), ("kw_wax_boulder", 166, 146, 4), ("kw_wax_stumps", 144, 134, 3)], nudge=4)
     K.put(L, [("kw_draft_door", 54, 198, 7), ("kw_wax_boulder", 66, 190, 4), ("kw_wax_mound", 34, 206, 4), ("kw_wax_stumps", 58, 212, 3), ("kw_wax_arch", 124, 200, 7), ("kw_wax_falls", 44, 118, 8), ("kw_wax_falls", 146, 196, 8), ("kw_wax_arch", 164, 34, 7), ("kw_wick_reeds", 138, 208, 3)], nudge=6)
 

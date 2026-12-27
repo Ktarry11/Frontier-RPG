@@ -32,10 +32,16 @@ import home_roads                # noqa: E402
 import long_roads                # noqa: E402
 import city_roads                # noqa: E402
 import deep_ends                 # noqa: E402
+import wide_roads               # noqa: E402
+import salt_roads               # noqa: E402
+import wayside                  # noqa: E402
+import upcountry                # noqa: E402
+import second_ends              # noqa: E402
+import round_again              # noqa: E402
 
 
 #: every batch of them. Each has its own prefix, its own quest file and its own block of sprite rules
-BATCHES = (second_name, first_steps_again, second_roads, middle_roads, far_roads, high_roads, sky_roads, deep_roads, odd_roads, under_roads, home_roads, long_roads, city_roads, deep_ends)
+BATCHES = (second_name, first_steps_again, second_roads, middle_roads, far_roads, high_roads, sky_roads, deep_roads, odd_roads, under_roads, home_roads, long_roads, city_roads, deep_ends, wide_roads, salt_roads, wayside, upcountry, second_ends, round_again)
 D = second_name
 
 Q, PRE, FILE, HEAD = ROOT / "data" / "quests", "sn_", "climb_story", "THE CLIMB'S STORY"
@@ -228,7 +234,7 @@ def write():
         fights[PRE + k] = dict(f, radius=4, objective=PRE + k, scales=True, rescale_kits=True, stars=True, tune={"health": TUNE[k][0], "damage": TUNE[k][1]})
     _merge(Q / "quest_fights.json", lambda d: d.update(fights={**{k: v for k, v in d["fights"].items() if not k.startswith(PRE)}, **fights}))
     _merge(Q / "homebrew_topics.json", lambda d: d["topics"].update({q: {t: {"label": a, "response": b} for t, (a, b) in ts.items()} for q, ts in D.TOPICS.items()}))
-    for args in (["vary_clones.py", "--write"], ["curve_pass.py"], ["vary_clones.py", "--write"], ["whole_number_gear.py"]):
+    for args in (["vary_clones.py", "--write"], ["curve_pass.py"], ["vary_clones.py", "--write"], ["whole_number_gear.py"], ["qa_rating_stats.py", "--fix"], ["vary_clones.py", "--write"]):
         subprocess.run([sys.executable, str(ROOT / "tools" / args[0]), *args[1:]], check=True, stdout=subprocess.DEVNULL, cwd=ROOT)
 
 

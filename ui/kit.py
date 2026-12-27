@@ -422,7 +422,7 @@ def card(screen, rect, colour):
         out = pygame.Surface(rect.size, pygame.SRCALPHA)
         for y in range(rect.h):
             k = y / max(1, rect.h)
-            pygame.draw.line(out, (int(20 - 9 * k), int(26 - 12 * k), int(46 - 20 * k), 246), (0, y), (rect.w, y))
+            pygame.draw.line(out, (int(20 - 9 * k), int(26 - 12 * k), int(46 - 20 * k), 255), (0, y), (rect.w, y))
         mask = pygame.Surface(rect.size, pygame.SRCALPHA)
         pygame.draw.rect(mask, (255, 255, 255, 255), mask.get_rect(), border_radius=6)
         out.blit(mask, (0, 0), special_flags=pygame.BLEND_RGBA_MIN)

@@ -230,7 +230,7 @@ def main():
         if nv is None:
             fails.append(f"{v['vendor_id']}: in vendors.json but VendorManager cannot resolve it")
             continue
-        for _ in range(12):                      # several shelves, since stock is cached per instance
+        for _ in range(40):                      # several shelves, since stock is cached per instance
             nv._gear_stock = None
             for it in nv.get_gear_stock(lg):
                 r = getattr(it, "rarity", "common")

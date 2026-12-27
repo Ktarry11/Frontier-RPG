@@ -8,6 +8,22 @@ seems broken again, the guard named beside it is the first place to look.
 Secrets stay counts and names only here too.
 
 
+## 27 Dec 2026 (what a friend sees you as)
+
+Kyle: "a druid in bearform can still be in bear form but rocking a creature sprite skin?"
+
+| What | What fixed it | What keeps it fixed |
+|---|---|---|
+| A creature skin over a shapeshift form | It already worked: the skin's drawn over the form, and the form, its numbers and its abilities stay. It had no check | `qa_coop_worn` |
+| In co-op a friend was always drawn in their own body: no shapeshift form, no creature skin, no mount | They're sent with the rest of the look (`world/collection.py` worn_now, `coop/session.py`, `ui/coop_overlay.py`) | `qa_coop_worn` |
+| The co-op monkeys called the harness's switched-off saving a refused save | They ask first (`tools/monkey_play.py`, `tools/coop_player.py`) | two linked games, 27,000 steps, no crash |
+
+## 27 Dec 2026 (last bosses, old checks, and 220 quests)
+
+- **Thirty-two last bosses have pictures of their own** (`docs/t1_boss_art_prompts.md`, `creature_sprites.LAST_BOSSES`): they'd been wearing somebody else's, or an old one in new colors. Every dungeon's last boss is his own now. Four raid bosses were on the list by mistake and keep the paintings that they had.
+- **`tools/gate_known.txt` is empty.** All 18 checks that were failing on 26 Dec pass. What was really wrong: a new character came out looking like the last one that was made, item cards were a little see-through, eight ore and wood nodes didn't fit their zone, a ring had no tool for its recipe, two crafted things shared an epic's icon, 180 ratings read as a percent, two Erythra shops sold stock from ten levels down, and pillars stood inside each other in the Tallows. The rest were checks that had gone out of date.
+- **220 more quests that open with a prestige**, 497 in all: Wide Roads, Salt Roads, By the Wayside, Up Country, Second Ends and Round Again (`tools/wide_roads.py`, `salt_roads.py`, `wayside.py`, `upcountry.py`, `second_ends.py`, `round_again.py`).
+
 ## 27 Dec 2026 (Erythra, and the world maps painted)
 
 - **Erythra**, 27-30, prestige 5 (`docs/erythra_brief.md`): a town, the Warmworks and its mythic wing, two caves, three rares, 24 quests, 18 Storied pieces. Prestige 5 has four maps. The snow falls in a beat on the screen (`world/zone_effects.py`).

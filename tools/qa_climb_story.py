@@ -108,6 +108,10 @@ def main():
         for d in rows_:
             qid, q = d["quest_id"], qm.quests[d["quest_id"]]
             who = q.giver_npc_id
+            for before in q.requires_quests:                 # it waits for something else that they want done: do that first
+                check(before in qm.quests, f"{qid} waits for {before}, which isn't a quest")
+                if before in qm.quests:
+                    qm.quests[before].status = QuestStatus.COMPLETED
             check(who in npcs or str(who).startswith("item:"), f"{qid}: nobody's called {who}")
             check((q.turn_in_npc_id or who) in npcs, f"{qid}: nobody to hand it in to")
             hero.prestige_level = int(q.prestige) - 1

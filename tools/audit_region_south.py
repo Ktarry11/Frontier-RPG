@@ -149,7 +149,7 @@ def main():
         else:
             parts = dict(table.get("subzones", {}))
             declared = {s["name"] for s in getattr(z, "subzones", []) if s["name"] != name}
-            for s in sorted(declared - set(parts)):
+            for s in sorted(declared - set(parts)) if not getattr(z, "is_cave", False) else ():      # a dungeon's rooms have names and no tables of their own
                 bad.append(f"subzones: '{s}' is on the map with no table and no safe flag")
             for s in sorted(set(parts) - declared):
                 bad.append(f"subzones: the table names '{s}', which the map does not have")

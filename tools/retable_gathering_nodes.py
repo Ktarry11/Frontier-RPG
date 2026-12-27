@@ -93,7 +93,7 @@ def main():
         lv = levels.get(zone_key(zone))
         # the sea's tables are designed by depth at skill 302-325 (tools/build_sea_materials.py; Kyle, 9 Dec 2026: "sea
         # is fine 300-325"), and its hidden maps copy them, so they're left alone like DESIGNED
-        if not lv or pool.get("sea"):
+        if not lv or pool.get("sea") or pool.get("caverns"):
             continue
         s_lo, s_hi = window(*lv)
         mid = (max(s_lo, (lv[0] - 6) * 5) + s_hi) / 2

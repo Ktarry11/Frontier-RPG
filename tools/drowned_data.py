@@ -49,7 +49,7 @@ ROSTER = {
     "The Choir, All Breathing In": _m("undead_basic", 59, 59, "dn_choir_boss", "boss", "holy", ["Four Parts", "Flat, but Only Slightly", "From the Top"], SONG, 2.5),
     "The Organ With the River in It": _m("elemental_bruiser", 59, 59, "dn_organ_boss", "boss", "frost", ["Wrong Note", "Pedal", "Wheezes"], SONG, 2.6),
     "The Sexton Who Dug Up": _m("undead_warrior", 59, 59, "dn_sexton_boss", "boss", "physical", ["Six Feet of Shovel", "Wet Clay", "There's a Place for You"], SONG, 2.6),
-    "The Bishop Who's Building a Stair": _m("humanoid_caster", 59, 59, "dn_bishop_boss", "boss", "holy", ["Crook", "Lays a Hand on You", "They're Waiting for Us"], SONG, 2.8),
+    "The Bishop Who's Building a Stair": _m("humanoid_caster", 59, 59, "t1_bishop", "boss", "holy", ["Crook", "Lays a Hand on You", "They're Waiting for Us"], SONG, 2.8),
     "Whoever's Been Answering": _m("beast_large", 59, 59, "dn_answer_boss", "boss", "arcane", ["Good Handwriting", "Long Soft Arm", "It's Only Me"], SONG, 2.7),
     # ---------------------------------------------------------------- the caves
     "Moth in the Winter Coats": _m("vermin_sneaky", 56, 57, "wt_leafwing_moth", "beast", "nature", ["Eats Your Cuff", "Flutters", "Wool Dust"], ATTIC),

@@ -72,7 +72,7 @@ def dress(L):
     # ---- Seradane: somebody's asleep, and it isn't here that they're doing it
     K.put(L, [("fe_giant_tree", 80, 30, 12), ("fe_giant_tree", 114, 32, 12), ("fe_vine_giant", 96, 22, 11), ("fe_dream_sapling", 86, 44, 5), ("fe_dream_flowers", 106, 42, 3), ("fe_dream_flowers", 90, 28, 3), ("ash_moon_rune_stone", 104, 46, 4)], nudge=5)
     # ---- Skulk Rock, the Overlook, the beaches
-    K.put(L, [("fe_moss_boulder", 128, 94, 4), ("fe_bone_pile", 146, 96, 3), ("fe_granite_outcrop", 154, 52, 6), ("fe_hippogryph_nest", 162, 62, 5), ("sn_cairn", 158, 46, 4), ("stv_boat_wreck", 206, 44, 6), ("stv_turtle_shell", 200, 74, 4), ("stv_bleached_log", 208, 92, 4), ("stv_wreck_hull", 206, 188, 8), ("stv_anchor", 212, 172, 3), ("stv_driftwood", 202, 204, 4), ("fe_sea_stack", 224, 50, 5), ("fe_small_falls", 184, 112, 7)], nudge=5)
+    K.put(L, [("fe_moss_boulder", 128, 94, 4), ("fe_bone_pile", 146, 96, 3), ("fe_granite_outcrop", 154, 52, 6), ("fe_hippogryph_nest", 162, 62, 5), ("sn_cairn", 158, 46, 4), ("stv_boat_wreck", 206, 44, 6), ("stv_turtle_shell", 200, 74, 4), ("stv_bleached_log", 208, 92, 4), ("stv_wreck_hull", 206, 188, 8), ("stv_anchor", 212, 172, 3), ("stv_driftwood", 202, 204, 4)], nudge=5)
 
 
 dress_module(globals(), SPEC, rock_h=3.8, dark=0.0,

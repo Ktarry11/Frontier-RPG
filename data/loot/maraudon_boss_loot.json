@@ -1087,12 +1087,16 @@
       "required_level": 49,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 23
+        "stamina": 19
       },
       "armor_value": 530,
       "block_value": 61,
       "stat_template": "str_physical",
-      "item_id": "mar_gizlocks_hypertech_buckler"
+      "item_id": "mar_gizlocks_hypertech_buckler",
+      "secondary_stats": {
+        "defense_rating": 8,
+        "hit_rating": 5
+      }
     },
     {
       "name": "Overcharged Blaster",

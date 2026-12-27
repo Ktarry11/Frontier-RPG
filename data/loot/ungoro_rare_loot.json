@@ -1042,12 +1042,15 @@
       "required_level": 54,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 26
+        "stamina": 20
       },
       "armor_value": 581,
       "block_value": 67,
       "stat_template": "str_physical",
-      "item_id": "ung_lantern_moss_shield"
+      "item_id": "ung_lantern_moss_shield",
+      "secondary_stats": {
+        "defense_rating": 15
+      }
     },
     {
       "name": "Spore-Lit Cowl",

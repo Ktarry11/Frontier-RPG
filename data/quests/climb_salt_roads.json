@@ -1,0 +1,3426 @@
+{
+  "_notes": "Written by tools/build_climb_story.py from tools/salt_roads.py. A prestige never resets these, and `prestige` is how many of them it takes to see each one.",
+  "quests": [
+    {
+      "quest_id": "sa_bartosz_level",
+      "title": "Three Degrees",
+      "giver_npc_id": "af_tilt_surveyor",
+      "zone": "keelstone",
+      "level_min": 53,
+      "level_max": 57,
+      "prestige": 1,
+      "description": "It was four degrees, and climbing. I measured it every morning. On Wednesday I measured it and I got three and a half, and I threw the instrument across the room, because it's a good instrument and I thought that it'd died. I went and picked it up, and I said that I was sorry, and I measured it again.\n\nIt's down to three. It's *coming back*. I've not told anybody. I've been the man who says that the island's falling over, and I've been doing it for so long that they've stopped asking me to parties. I need to be very sure of this. My pins have been pulled up all along the west side, the machines think that they're litter. Get me my pins, and I'll know by tomorrow whether I'm a fool.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sa_survey_pin",
+          "count": 8
+        },
+        {
+          "type": "kill",
+          "target": "Garden Repair-Drone",
+          "count": 5,
+          "zone": "anchorfields"
+        }
+      ],
+      "accept_text": "If I'm wrong about it, then we never had this talk.",
+      "turn_in_text": "It's two and three quarters. I've checked it with a bowl of soup.\n\nI went into the inn and I stood on a chair and I said, 'I've got news about the tilt,' and they all groaned. Then I told them. A woman who I've never spoken to picked me up off the floor.",
+      "next_quest_id": null,
+      "reward_exp": 12105,
+      "reward_gold": 50880,
+      "unique_item_defs": [
+        {
+          "name": "Bowl of Soup, Level",
+          "slot": "off_hand",
+          "item_level": 60,
+          "rarity": "rare",
+          "required_level": 57,
+          "primary_stats": {
+            "intellect": 12,
+            "spirit": 12
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "stat_template": "spi_healer"
+        },
+        {
+          "name": "Instrument That Got an Apology",
+          "slot": "main_hand",
+          "item_level": 60,
+          "rarity": "rare",
+          "required_level": 57,
+          "weapon_type": "wand",
+          "primary_stats": {
+            "intellect": 16,
+            "stamina": 16
+          },
+          "secondary_stats": {
+            "spell_power": 21
+          },
+          "weapon_damage_min": 88,
+          "weapon_damage_max": 120,
+          "attack_speed": 1.9,
+          "stat_template": "int_caster"
+        },
+        {
+          "name": "Two and Three Quarters",
+          "slot": "ring",
+          "item_level": 60,
+          "rarity": "rare",
+          "required_level": 57,
+          "primary_stats": {
+            "strength": 15,
+            "agility": 15
+          },
+          "secondary_stats": {},
+          "stat_template": "agi_physical"
+        }
+      ],
+      "gear_reward_gear_level": 60,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_ebbe_ending",
+      "title": "A New Ending",
+      "giver_npc_id": "af_old_warden",
+      "zone": "keelstone",
+      "level_min": 54,
+      "level_max": 58,
+      "prestige": 2,
+      "description": "I said that I'd rather not add a new ending. I've had that story word for word from my grandfather, and it always stops at the same place. 'And it fell, and there was dust.' You don't change it. That's the whole point of a story like that.\n\nMy granddaughter's seven. I told it to her last night, and I got to the dust, and she said, 'And then what?' Well, I opened my mouth to tell her that there wasn't any more. And I thought about the First Anchor, and about who went up there. So I'd like to give her a bit of the chain to hold while I tell her the rest. There's splinters of it blowing about in the wind. You'll have to catch the wind first.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sa_warden_link",
+          "count": 7
+        },
+        {
+          "type": "kill",
+          "target": "Shelfrunner Hare",
+          "count": 4,
+          "zone": "anchorfields"
+        }
+      ],
+      "accept_text": "How would you like to be described? I've put you down as tall.",
+      "turn_in_text": "'And it fell, and there was dust. And then somebody came up the road.' That's how it goes on. She made me do it four times.\n\nShe told it to her doll this morning. She'd got every word, only in hers you've got a horse.",
+      "next_quest_id": null,
+      "reward_exp": 12330,
+      "reward_gold": 51840,
+      "unique_item_defs": [
+        {
+          "name": "'And Then What?'",
+          "slot": "neck",
+          "item_level": 61,
+          "rarity": "rare",
+          "required_level": 58,
+          "primary_stats": {
+            "intellect": 13,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "spell_power": 13
+          },
+          "stat_template": "int_caster"
+        },
+        {
+          "name": "Tall in the Story",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "rare",
+          "required_level": 58,
+          "primary_stats": {
+            "strength": 21,
+            "stamina": 26
+          },
+          "secondary_stats": {
+            "defense_rating": 13
+          },
+          "armor_type": "plate",
+          "armor_value": 500,
+          "stat_template": "str_physical"
+        },
+        {
+          "name": "Horse You Haven't Got",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "rare",
+          "required_level": 58,
+          "primary_stats": {
+            "strength": 17,
+            "agility": 17
+          },
+          "secondary_stats": {},
+          "armor_type": "leather",
+          "armor_value": 144,
+          "stat_template": "agi_physical"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_gale_other_knee",
+      "title": "The Other Knee",
+      "giver_npc_id": "slk_gale",
+      "zone": "slack_tide",
+      "level_min": 45,
+      "level_max": 49,
+      "prestige": 2,
+      "description": "It's my *other* knee. I've got the one that does rain, and I've had it for sixty years, and I know it like my own mother. The other one's never said a word. Well, it went off on Sunday night like somebody'd let a cat loose in it.\n\nI don't know what it's for! I've been writing it down. It isn't rain, and it isn't snow. It goes when that big gull comes over, and it goes when somebody's lying. It went off something terrible when I walked down past the pens. The sheep have been shrinking again, and there's soil that's got up and gone for a stroll. I think that it's a knee for things being where they shouldn't. Go and put a few of them right for me, and I'll sit here with my foot up and I'll tell you if it eases.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Walking Topsoil",
+          "count": 6,
+          "zone": "slack_tide"
+        },
+        {
+          "type": "kill",
+          "target": "Tide-Line Scavenger",
+          "count": 5,
+          "zone": "slack_tide"
+        }
+      ],
+      "accept_text": "Shout when you've done one. I'll shout back.",
+      "turn_in_text": "Oh, that's better. That went off one at a time, like buttons.\n\nI've worked it out, you know. It went again when you came in at the gate. You're not from anywhere near here, are you, my love? It's all right. It doesn't hurt. It's more of a tickle.",
+      "next_quest_id": null,
+      "reward_exp": 10305,
+      "reward_gold": 43200,
+      "unique_item_defs": [
+        {
+          "name": "Knee for Everything Else",
+          "slot": "legs",
+          "item_level": 52,
+          "rarity": "rare",
+          "required_level": 49,
+          "primary_stats": {
+            "intellect": 12,
+            "spirit": 12
+          },
+          "secondary_stats": {
+            "healing_power": 33
+          },
+          "armor_type": "cloth",
+          "armor_value": 85,
+          "stat_template": "spi_healer"
+        },
+        {
+          "name": "Gale's Footstool",
+          "slot": "off_hand",
+          "item_level": 52,
+          "rarity": "rare",
+          "required_level": 49,
+          "weapon_type": "shield",
+          "primary_stats": {
+            "stamina": 23
+          },
+          "armor_value": 530,
+          "block_value": 61,
+          "stat_template": "str_physical"
+        },
+        {
+          "name": "More of a Tickle",
+          "slot": "ring",
+          "item_level": 52,
+          "rarity": "rare",
+          "required_level": 49,
+          "primary_stats": {
+            "strength": 13,
+            "agility": 13
+          },
+          "secondary_stats": {},
+          "stat_template": "agi_physical"
+        }
+      ],
+      "gear_reward_gear_level": 52,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_osric_launch",
+      "title": "Launching Her",
+      "giver_npc_id": "slk_reeve",
+      "zone": "slack_tide",
+      "level_min": 45,
+      "level_max": 49,
+      "prestige": 3,
+      "description": "She's got her bell. I hung it on her bow myself, and I stood back, and I thought, that's forty years' work, and there she sits, and she's never been wet. She's got a family of ducks in her.\n\nI've asked everybody. There's nineteen of us who could push, and it's only two hundred yards, and the tide's in on Friday. My father laid that keel. He used to say that a boat that's never been launched is a shed. I've moved the ducks. There's rays lying all along the slip where the water used to be, and they don't care to be stepped over, and old Barnacle-Back's sat himself down right at the bottom of it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Beached Ray",
+          "count": 7,
+          "zone": "slack_tide"
+        },
+        {
+          "type": "kill_boss",
+          "target": "Old Barnacle-Back",
+          "count": 1,
+          "zone": "slack_tide"
+        }
+      ],
+      "accept_text": "I've got a bottle for the bow. It's only elderflower, but it's what there was.",
+      "turn_in_text": "She *floated*, bless her! I don't know why I'm surprised. She went down that slip like she'd been leaning on the door.\n\nI rang it. I rang it when she was in, and I'd got hold of the rope, and I found that I didn't mind letting go of it. The ducks have come back, they're following her round.",
+      "next_quest_id": null,
+      "reward_exp": 10305,
+      "reward_gold": 43200,
+      "unique_item_defs": [
+        {
+          "name": "Bottle of Elderflower",
+          "slot": "main_hand",
+          "item_level": 52,
+          "rarity": "rare",
+          "required_level": 49,
+          "weapon_type": "mace_1h",
+          "primary_stats": {
+            "strength": 14,
+            "stamina": 18
+          },
+          "secondary_stats": {
+            "defense_rating": 9
+          },
+          "weapon_damage_min": 91,
+          "weapon_damage_max": 124,
+          "attack_speed": 2.6,
+          "stat_template": "str_physical"
+        },
+        {
+          "name": "A Boat, Not a Shed",
+          "slot": "neck",
+          "item_level": 52,
+          "rarity": "rare",
+          "required_level": 49,
+          "primary_stats": {
+            "intellect": 8,
+            "spirit": 8
+          },
+          "secondary_stats": {
+            "healing_power": 20
+          },
+          "stat_template": "spi_healer"
+        },
+        {
+          "name": "Duck Feather Cape",
+          "slot": "back",
+          "item_level": 52,
+          "rarity": "rare",
+          "required_level": 49,
+          "primary_stats": {
+            "intellect": 11,
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "armor_type": "cloth",
+          "armor_value": 52,
+          "stat_template": "int_caster"
+        }
+      ],
+      "gear_reward_gear_level": 52,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_skezz_lights",
+      "title": "All Four Barges",
+      "giver_npc_id": "cw_harbourmaster",
+      "zone": "cinderwharf",
+      "level_min": 57,
+      "level_max": 60,
+      "prestige": 1,
+      "description": "I lost four barges the season that I met you. I've not lost one since, and it's making me twitch. Every night I stand on that wharf and I count them in, and they *all come in*, and I go to bed and I lie there. I've bitten my nails down to the elbow.\n\nYou know what it is, I've never had a quiet season. I don't know what one looks like. So I've sent for some paint. I'm going to do the bollards. I thought that I might do them all yellow. But there's still a few of those Hive reavers coming up out of the sand by the landing, the pilots don't mention it, they only sort of hurry. You'd be doing me a kindness.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hive Reaver",
+          "count": 5,
+          "zone": "black_strand"
+        },
+        {
+          "type": "kill",
+          "target": "Hive Swarmer",
+          "count": 6,
+          "zone": "black_strand"
+        }
+      ],
+      "accept_text": "Do you think yellow? Priya says yellow. She says that it's good for claims.",
+      "turn_in_text": "Every pilot I've got walked off his boat tonight. They *walked*, I tell you. There was one of them who'd got his hands in his pockets.\n\nI've done nine bollards. I got some on my hat. I slept right through, and I dreamed about a duck.",
+      "next_quest_id": null,
+      "reward_exp": 13005,
+      "reward_gold": 54720,
+      "unique_item_defs": [
+        {
+          "name": "Hat With Yellow On It",
+          "slot": "head",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 22,
+            "stamina": 22
+          },
+          "secondary_stats": {
+            "spell_power": 19
+          },
+          "armor_type": "cloth",
+          "armor_value": 105,
+          "stat_template": "int_caster"
+        },
+        {
+          "name": "Hands in Your Pockets",
+          "slot": "hands",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "strength": 13,
+            "agility": 13
+          },
+          "secondary_stats": {
+            "attack_power": 24,
+            "crit_chance_physical": 7
+          },
+          "armor_type": "leather",
+          "armor_value": 172,
+          "stat_template": "agi_physical"
+        },
+        {
+          "name": "Tenth Bollard",
+          "slot": "two_hand",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "weapon_type": "mace_2h",
+          "primary_stats": {
+            "strength": 45,
+            "stamina": 58
+          },
+          "secondary_stats": {
+            "defense_rating": 35
+          },
+          "weapon_damage_min": 175,
+          "weapon_damage_max": 236,
+          "attack_speed": 3.6,
+          "stat_template": "str_physical"
+        }
+      ],
+      "gear_reward_gear_level": 64,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_priya_good_luck",
+      "title": "A Form for Good Luck",
+      "giver_npc_id": "cw_claims_clerk",
+      "zone": "cinderwharf",
+      "level_min": 57,
+      "level_max": 60,
+      "prestige": 2,
+      "description": "I assess losses. I've got a form for bad luck, and I've got a form for bad seamanship, and there's a third one that's for acts of dragons. Last month a pilot came to my window, and he said that he'd like to report that his boat *hadn't* sunk. It ought to have. He'd gone straight over the Last Lurker in the dark, and it'd looked up at him, and it had gone back to sleep.\n\nHe wanted it written down somewhere. I hadn't got a form for that, so I made one. I've had sixty of them since. People are queuing. I'd rather not have to see him at the other window, though, so would you take the Lurker off my books? And there's trampling going on in the gloomcaps that's bringing the road down.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Last Lurker",
+          "count": 1,
+          "zone": "black_strand"
+        },
+        {
+          "type": "kill",
+          "target": "Gloomcap Trampler",
+          "count": 5,
+          "zone": "black_strand"
+        }
+      ],
+      "accept_text": "Take a form with you. You'd be surprised at what you'd put.",
+      "turn_in_text": "Did you fill it in? Let me see. 'I went down there, and I came back.' Yes, that's what most of them say.\n\nI do still think about that container ship, you know. I'd filed it under losses. I got it out last night, and I moved it over to the other drawer. I'm here, aren't I?",
+      "next_quest_id": null,
+      "reward_exp": 13005,
+      "reward_gold": 54720,
+      "unique_item_defs": [
+        {
+          "name": "Form for Good Luck",
+          "slot": "off_hand",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 13,
+            "spirit": 13
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "stat_template": "spi_healer"
+        },
+        {
+          "name": "The Other Drawer",
+          "slot": "neck",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 10,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "spell_power": 25,
+            "spell_hit_rating": 7
+          },
+          "stat_template": "int_caster"
+        },
+        {
+          "name": "I Went Down There, and I Came Back",
+          "slot": "ring",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "strength": 16,
+            "stamina": 19
+          },
+          "secondary_stats": {
+            "defense_rating": 8
+          },
+          "stat_template": "str_physical"
+        }
+      ],
+      "gear_reward_gear_level": 64,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_lloyd_barley",
+      "title": "The First Loaf",
+      "giver_npc_id": "sf_rime_farmer",
+      "zone": "stonefallen",
+      "level_min": 34,
+      "level_max": 38,
+      "prestige": 1,
+      "description": "I cut it! It was the barley that froze where it stood, the night that the Breath came. I'd been looking at it out of my window for years, all in its rows. I took a scythe to it on Monday, and it rang like a drawer full of spoons, and I brought it in and I put it by the fire, and it *thawed*. It's good barley. It's four years old, and it's as sweet as you like.\n\nThere's enough for one loaf each, for everybody. We've got an oven, and we've got a miller. We haven't got any coal. The Steward counts it out by the lump, and it's gone missing, sacks and sacks of it, and I'm not going to ask her for more. She'd give it to me, that's the trouble. She'd give me her own.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sa_coal_sack",
+          "count": 7
+        },
+        {
+          "type": "kill",
+          "target": "Furrow Shardling",
+          "count": 5,
+          "zone": "stonefallen"
+        }
+      ],
+      "accept_text": "You can smell it already, can't you? No, neither can I. I keep on thinking that I can.",
+      "turn_in_text": "Well, there it is. It hasn't risen. It's about the weight of a boot.\n\nI gave the Steward the first slice. She put butter on it, and she stood there chewing, and she looked out at the snow. She said, 'That's summer, that is.' She had to go off and see to something.",
+      "next_quest_id": null,
+      "reward_exp": 7830,
+      "reward_gold": 32640,
+      "unique_item_defs": [
+        {
+          "name": "Loaf the Weight of a Boot",
+          "slot": "off_hand",
+          "item_level": 41,
+          "rarity": "rare",
+          "required_level": 38,
+          "weapon_type": "shield",
+          "primary_stats": {
+            "stamina": 14
+          },
+          "armor_value": 418,
+          "block_value": 48,
+          "stat_template": "str_physical",
+          "secondary_stats": {
+            "defense_rating": 11
+          }
+        },
+        {
+          "name": "Scythe That Rang",
+          "slot": "two_hand",
+          "item_level": 41,
+          "rarity": "rare",
+          "required_level": 38,
+          "weapon_type": "staff",
+          "primary_stats": {
+            "intellect": 27,
+            "stamina": 27
+          },
+          "secondary_stats": {
+            "spell_power": 22
+          },
+          "weapon_damage_min": 40,
+          "weapon_damage_max": 55,
+          "attack_speed": 3.2,
+          "stat_template": "int_caster"
+        },
+        {
+          "name": "Slice of Summer",
+          "slot": "neck",
+          "item_level": 41,
+          "rarity": "rare",
+          "required_level": 38,
+          "primary_stats": {
+            "intellect": 4,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 20
+          },
+          "stat_template": "spi_healer"
+        }
+      ],
+      "gear_reward_gear_level": 41,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_ingrid_ration",
+      "title": "Steward Halvorsen's Day Off",
+      "giver_npc_id": "kw_steward",
+      "zone": "kindlewatch",
+      "level_min": 34,
+      "level_max": 38,
+      "prestige": 3,
+      "description": "I'm the one who decides who gets coal. I've done it every morning for four winters. I know who's got a baby, and who's got a cough, and who'll tell me that they're fine when they're not. I've never got it wrong. I've not slept past four, either.\n\nThey had a meeting without me. They've told me that I'm having a day off, and that Gethin's doing the coal. I said no, and they'd hidden my boots. So I'm going skating. There's a frozen tarn up there past the terraces, I've looked at it every day and I've wanted to, and I've never said. There's a lynx that dens beside it, and the wraiths come down at noon. I don't suppose that you'd go up first?",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Snowdrift Lynx",
+          "count": 5,
+          "zone": "stonefallen"
+        },
+        {
+          "type": "kill",
+          "target": "Breath Wraith",
+          "count": 6,
+          "zone": "stonefallen"
+        }
+      ],
+      "accept_text": "I used to be good. I was nine, but I was good.",
+      "turn_in_text": "I fell over eleven times! I've got a bruise here that's the shape of Norway.\n\nGethin gave everybody the same. He couldn't stand to choose. So they all brought some back, and they left it on my step, and there's more there now than there was when I started.",
+      "next_quest_id": null,
+      "reward_exp": 7830,
+      "reward_gold": 32640,
+      "unique_item_defs": [
+        {
+          "name": "Skates, Nearly Sharp",
+          "slot": "feet",
+          "item_level": 41,
+          "rarity": "rare",
+          "required_level": 38,
+          "primary_stats": {
+            "strength": 11,
+            "agility": 11
+          },
+          "secondary_stats": {},
+          "armor_type": "leather",
+          "armor_value": 93,
+          "stat_template": "agi_physical"
+        },
+        {
+          "name": "Bruise the Shape of Norway",
+          "slot": "legs",
+          "item_level": 41,
+          "rarity": "rare",
+          "required_level": 38,
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 17
+          },
+          "secondary_stats": {
+            "defense_rating": 9
+          },
+          "armor_type": "mail",
+          "armor_value": 215,
+          "stat_template": "str_physical"
+        },
+        {
+          "name": "Lump Left on the Step",
+          "slot": "ring",
+          "item_level": 41,
+          "rarity": "rare",
+          "required_level": 38,
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 6
+          },
+          "secondary_stats": {
+            "healing_power": 11,
+            "crit_chance_spell": 5
+          },
+          "stat_template": "spi_healer"
+        }
+      ],
+      "gear_reward_gear_level": 41,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_femi_wednesday",
+      "title": "Sick on Wednesdays",
+      "giver_npc_id": "upd_postie",
+      "zone": "underbough",
+      "level_min": 33,
+      "level_max": 37,
+      "prestige": 1,
+      "description": "I do Hillsbrad on Mondays, I do here on Tuesdays, and I'm sick on Wednesdays. I had a think about it. It isn't the going down, and it isn't the coming back up, it's the *turning over* in the middle. If there was something to hold on to at the halfway, I'd be a new man.\n\nWilhelmina's got an idea, and it's a daft one. She says that you want a tree. You plant one down here with a seed that falls up, and one up there with a seed that falls down, and they'll meet. I could go hand over hand! It'd take thirty years. I've done nineteen of them, what's thirty? The squirrels have got the seeds. They know that they've got them, too, you want to see their faces.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sa_upside_seed",
+          "count": 8
+        },
+        {
+          "type": "kill",
+          "target": "Root That Wants a Hand",
+          "count": 4,
+          "zone": "underbough"
+        }
+      ],
+      "accept_text": "Keep them in a pocket with a flap. I lost four that way, they're probably in Brill.",
+      "turn_in_text": "I put the one in this morning, and I had to hold it down with my foot. I'll do the other on Monday.\n\nI've written it a letter. It's for whoever's doing the round when they meet. I said, 'Hold on here, and shut your eyes, and count to four.'",
+      "next_quest_id": null,
+      "reward_exp": 7605,
+      "reward_gold": 31680,
+      "unique_item_defs": [
+        {
+          "name": "Count to Four",
+          "slot": "ring",
+          "item_level": 40,
+          "rarity": "rare",
+          "required_level": 37,
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 6
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "stat_template": "spi_healer"
+        },
+        {
+          "name": "Pocket With a Flap",
+          "slot": "waist",
+          "item_level": 40,
+          "rarity": "rare",
+          "required_level": 37,
+          "primary_stats": {
+            "strength": 11,
+            "agility": 11
+          },
+          "secondary_stats": {},
+          "armor_type": "leather",
+          "armor_value": 90,
+          "stat_template": "agi_physical"
+        },
+        {
+          "name": "Hand Over Hand",
+          "slot": "hands",
+          "item_level": 40,
+          "rarity": "rare",
+          "required_level": 37,
+          "primary_stats": {
+            "strength": 9,
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "armor_type": "mail",
+          "armor_value": 145,
+          "stat_template": "str_physical"
+        }
+      ],
+      "gear_reward_gear_level": 40,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_wilhelmina_flat",
+      "title": "A Very Flat Field",
+      "giver_npc_id": "upd_gardener",
+      "zone": "underbough",
+      "level_min": 34,
+      "level_max": 38,
+      "prestige": 2,
+      "description": "They're having a do for me. I'm eighty-seven on Saturday, and the committee would like to know what I want. I said that I'd got everything, and I'd like to be left alone. Then I lay awake, and I thought, that isn't true, you old fibber. I want to sit in a flat field.\n\nI was born in one. It hadn't got anything in it. You could see your own mother coming from three miles off. There's hardly a level yard left in this whole wood, and what's left has got moles in it. They come up from underneath, or they come *down*, I never know what you're meant to call it. If you could keep them quiet for an afternoon, and see to that hill that walked off, because it's gone and sat down in the only flat bit that there was.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Sky Mole",
+          "count": 7,
+          "zone": "underbough"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Hill That Walked Off",
+          "count": 1,
+          "zone": "underbough"
+        }
+      ],
+      "accept_text": "I don't want any speeches. You can tell them that I said so.",
+      "turn_in_text": "It was as flat as a plate. I had a chair, and a cup of tea, and I sat there and I looked at nothing for three hours.\n\nThey'd all hidden behind the trees, in case I wanted anything. I could see every one of them. I didn't let on. It was the nicest birthday that I've ever had.",
+      "next_quest_id": null,
+      "reward_exp": 7830,
+      "reward_gold": 32640,
+      "unique_item_defs": [
+        {
+          "name": "Three Hours of Nothing",
+          "slot": "neck",
+          "item_level": 41,
+          "rarity": "rare",
+          "required_level": 38,
+          "primary_stats": {
+            "intellect": 5,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "spell_power": 19
+          },
+          "stat_template": "int_caster"
+        },
+        {
+          "name": "Chair in a Flat Field",
+          "slot": "off_hand",
+          "item_level": 41,
+          "rarity": "rare",
+          "required_level": 38,
+          "weapon_type": "shield",
+          "primary_stats": {
+            "stamina": 16
+          },
+          "armor_value": 418,
+          "block_value": 48,
+          "stat_template": "str_physical",
+          "secondary_stats": {
+            "dodge_rating": 6,
+            "parry_rating": 5
+          }
+        },
+        {
+          "name": "No Speeches",
+          "slot": "head",
+          "item_level": 41,
+          "rarity": "rare",
+          "required_level": 38,
+          "primary_stats": {
+            "intellect": 8,
+            "spirit": 8
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_type": "cloth",
+          "armor_value": 56,
+          "stat_template": "spi_healer"
+        }
+      ],
+      "gear_reward_gear_level": 41,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_elspeth_slow",
+      "title": "Something Slow",
+      "giver_npc_id": "wav_fiddle",
+      "zone": "under_the_wave",
+      "level_min": 37,
+      "level_max": 41,
+      "prestige": 1,
+      "description": "It's so *quiet*. I didn't touch my fiddle for a month. I sat on my step and I listened to the shutters. Then I started to miss it. It wasn't that tune, I'd sooner eat the bow. I thought that I'd like to play something slow.\n\nI don't know anything slow! I've been playing the one jig since I was nineteen. I asked Barnaby and he only looked at me. But there was all sorts of music on those ships, before the sea got hold of it, and it's washed up. The wrecker lads have got it, they're using it to light their pipes. If you could find me the pages with the big round notes on, the ones with nothing in the middle, then those are the slow ones.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sa_sheet_music",
+          "count": 8
+        },
+        {
+          "type": "kill",
+          "target": "Tide-Hound Off the Lead",
+          "count": 4,
+          "zone": "under_the_wave"
+        }
+      ],
+      "accept_text": "I might not be any good at it. It's a different elbow.",
+      "turn_in_text": "Hush for a minute, and listen to this one.\n\nThere, and you can hear all the way down to the bottom of it, can't you? There was a couple stopped on the front, and they weren't dancing. They'd only got hold of each other's sleeves. I'm never going to play anything fast again until Thursday.",
+      "next_quest_id": null,
+      "reward_exp": 8505,
+      "reward_gold": 35520,
+      "unique_item_defs": [
+        {
+          "name": "Big Round Note",
+          "slot": "off_hand",
+          "item_level": 44,
+          "rarity": "rare",
+          "required_level": 41,
+          "primary_stats": {
+            "intellect": 9,
+            "spirit": 9
+          },
+          "secondary_stats": {
+            "healing_power": 24
+          },
+          "stat_template": "spi_healer"
+        },
+        {
+          "name": "The Other Elbow",
+          "slot": "wrist",
+          "item_level": 44,
+          "rarity": "rare",
+          "required_level": 41,
+          "primary_stats": {
+            "strength": 9,
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "haste": 5
+          },
+          "armor_type": "leather",
+          "armor_value": 99,
+          "stat_template": "agi_physical"
+        },
+        {
+          "name": "Got Hold of Your Sleeve",
+          "slot": "chest",
+          "item_level": 44,
+          "rarity": "rare",
+          "required_level": 41,
+          "primary_stats": {
+            "intellect": 11,
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "spell_power": 26,
+            "haste": 7
+          },
+          "armor_type": "cloth",
+          "armor_value": 72,
+          "stat_template": "int_caster"
+        }
+      ],
+      "gear_reward_gear_level": 44,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_barnaby_wrong",
+      "title": "A Wrong Note",
+      "giver_npc_id": "wav_squeeze",
+      "zone": "under_the_wave",
+      "level_min": 37,
+      "level_max": 41,
+      "prestige": 2,
+      "description": "I played a wrong note. It was the first one in my life. I was doing the evening bit, nobody'd asked me to, I do it because I like it now, and my thumb slipped, and out it came. Everybody stopped where they were. I thought that they were going to throw something.\n\nOld Elspeth said, 'Do that again.' So I did it on purpose! It was *horrible*. It was lovely. I've been trying them all out since, and there's hundreds of them, there's one down here at the end that sounds like a goat in a well. I'd never have known. Only it's got the crabs worked up. They'd learned the old one, and they're very set in their ways, and there's a dozen of them out there on the sand clacking at me in three-four.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Crab in Three-Four Time",
+          "count": 7,
+          "zone": "under_the_wave"
+        },
+        {
+          "type": "kill",
+          "target": "Drip Off the Wave",
+          "count": 5,
+          "zone": "under_the_wave"
+        }
+      ],
+      "accept_text": "Come back at eight. I'm going to do the goat one.",
+      "turn_in_text": "They clapped, all of them. They didn't clap in *time*, either. It was all over the place. I've never heard anything like it.\n\nThe sea did it too, did you notice? About a minute after. It came up the beach, and it went 'glonk'.",
+      "next_quest_id": null,
+      "reward_exp": 8505,
+      "reward_gold": 35520,
+      "unique_item_defs": [
+        {
+          "name": "Goat in a Well",
+          "slot": "neck",
+          "item_level": 44,
+          "rarity": "rare",
+          "required_level": 41,
+          "primary_stats": {
+            "intellect": 9,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "spell_power": 10
+          },
+          "stat_template": "int_caster"
+        },
+        {
+          "name": "The Thumb That Slipped",
+          "slot": "hands",
+          "item_level": 44,
+          "rarity": "rare",
+          "required_level": 41,
+          "primary_stats": {
+            "strength": 9,
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "haste": 5
+          },
+          "armor_type": "leather",
+          "armor_value": 99,
+          "stat_template": "agi_physical"
+        },
+        {
+          "name": "Glonk",
+          "slot": "main_hand",
+          "item_level": 44,
+          "rarity": "rare",
+          "required_level": 41,
+          "weapon_type": "mace_1h",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "defense_rating": 13,
+            "parry_rating": 8
+          },
+          "weapon_damage_min": 79,
+          "weapon_damage_max": 107,
+          "attack_speed": 2.6,
+          "stat_template": "str_physical"
+        }
+      ],
+      "gear_reward_gear_level": 44,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_philippa_leftover",
+      "title": "The Wishes Nobody Came Back For",
+      "giver_npc_id": "wsh_warden",
+      "zone": "sunken_queen",
+      "level_min": 23,
+      "level_max": 27,
+      "prestige": 1,
+      "description": "There's a drawer. I don't show people the drawer. It's for the ones that had already come true, before they got down here. You'd be amazed at how many there are! Somebody throws in a penny for it to stop raining, and it stops, and they walk off home, and there's the wish still lying at the bottom with nothing to do.\n\nI can't put them with the others. They only mope. I thought that I'd give them back, so that somebody could have another go with them. I've got a list of the town. There's one little lad who wished to be taller, and he's six foot three now, he's a drayman. The rest of them have got loose, and they're up and down the shaft asking everybody if they'd like anything.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sa_old_wish",
+          "count": 7
+        },
+        {
+          "type": "kill",
+          "target": "Green on the Copper",
+          "count": 5,
+          "zone": "sunken_queen"
+        }
+      ],
+      "accept_text": "Don't put one in your pocket by mistake. You'll be ever so lucky, and you'll hate it.",
+      "turn_in_text": "I took the drayman his. He looked at it, and he laughed, and he said that he didn't need it. Then he stood on his toes, and he got a kitten down out of a gutter for somebody, and he gave the penny to *her*.\n\nWell, now I've got to start another drawer.",
+      "next_quest_id": null,
+      "reward_exp": 5355,
+      "reward_gold": 22080,
+      "unique_item_defs": [
+        {
+          "name": "Wish That Had Already Come True",
+          "slot": "ring",
+          "item_level": 30,
+          "rarity": "rare",
+          "required_level": 27,
+          "primary_stats": {
+            "intellect": 6,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "spell_power": 6
+          },
+          "stat_template": "int_caster"
+        },
+        {
+          "name": "Six Foot Three",
+          "slot": "legs",
+          "item_level": 30,
+          "rarity": "rare",
+          "required_level": 27,
+          "primary_stats": {
+            "strength": 10,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "armor_type": "mail",
+          "armor_value": 157,
+          "stat_template": "str_physical"
+        },
+        {
+          "name": "Kitten Scratch",
+          "slot": "wrist",
+          "item_level": 30,
+          "rarity": "rare",
+          "required_level": 27,
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 13
+          },
+          "armor_type": "cloth",
+          "armor_value": 34,
+          "stat_template": "spi_healer"
+        }
+      ],
+      "gear_reward_gear_level": 30,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_jem_rung",
+      "title": "The Four Hundredth Rung",
+      "giver_npc_id": "wsh_rope",
+      "zone": "sunken_queen",
+      "level_min": 23,
+      "level_max": 27,
+      "prestige": 2,
+      "description": "The ladder's been a great success. We get thirty a day. They come down, they have a cup of tea with Philippa, and they go up again and they tell everybody that it's not a bit like falling. There's only the one thing the matter with it. I've never been up it.\n\nPeople ask me. They say, 'What's it like at the top, Jem?' I say, 'It's lovely.' I've been on this rope for eleven years, and I went on it straight from a wish, I'd wished for a job with a view. Well, I'm going up on Sunday. I've told everybody, so I've got to. There's ponies on the landings, or they're nearly ponies. They're no trouble on the flat. You don't want to meet one on a ladder.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Nearly a Pony",
+          "count": 6,
+          "zone": "sunken_queen"
+        },
+        {
+          "type": "kill",
+          "target": "Wish That It'd Stop Raining",
+          "count": 5,
+          "zone": "sunken_queen"
+        }
+      ],
+      "accept_text": "If I'm not back by supper, it's because I've stopped to look at something.",
+      "turn_in_text": "There's a *market*. There's a man up there who sells nothing but buttons. I bought a bun. I leaned over the edge of the well, and I looked down, and it went all dark at the bottom, and I thought, that's me doing that.\n\nI came back. It's my job, isn't it? I've a view of the whole thing now, though.",
+      "next_quest_id": null,
+      "reward_exp": 5355,
+      "reward_gold": 22080,
+      "unique_item_defs": [
+        {
+          "name": "Four Hundredth Rung",
+          "slot": "two_hand",
+          "item_level": 30,
+          "rarity": "rare",
+          "required_level": 27,
+          "weapon_type": "staff",
+          "primary_stats": {
+            "intellect": 20,
+            "stamina": 20
+          },
+          "secondary_stats": {
+            "spell_power": 16
+          },
+          "weapon_damage_min": 31,
+          "weapon_damage_max": 42,
+          "attack_speed": 3.2,
+          "stat_template": "int_caster"
+        },
+        {
+          "name": "Nothing but Buttons",
+          "slot": "chest",
+          "item_level": 30,
+          "rarity": "rare",
+          "required_level": 27,
+          "primary_stats": {
+            "strength": 12,
+            "agility": 12
+          },
+          "secondary_stats": {},
+          "armor_type": "leather",
+          "armor_value": 98,
+          "stat_template": "agi_physical"
+        },
+        {
+          "name": "The Dark at the Bottom",
+          "slot": "neck",
+          "item_level": 30,
+          "rarity": "rare",
+          "required_level": 27,
+          "primary_stats": {
+            "intellect": 4,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "stat_template": "spi_healer"
+        }
+      ],
+      "gear_reward_gear_level": 30,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_ishaan_four",
+      "title": "The Empty Ring on the Chart",
+      "giver_npc_id": "wbw_mayor",
+      "zone": "nadir",
+      "level_min": 39,
+      "level_max": 43,
+      "prestige": 1,
+      "description": "You'll remember that there's one short. It's four hundred and five fires in the west, and there ought to be one more. I said that nobody's ever lit it, because it's the khan's own. I've had it on the wall here, a little empty ring in pencil.\n\nThere was a boy who came up to me with his hat off. He's one of the ones who got let go. He was a soldier, over there. He said, 'I know where it goes, sir. I carried the wood for it.' He'd like to put it back. He can't do it by himself, because he'd need a light from all the rest of them, that's how it's done, you take a bit from everybody's. There's some that would sooner have it dark. They go round with wet sacks.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sa_small_fire",
+          "count": 9
+        },
+        {
+          "type": "kill",
+          "target": "Kolkar, Let Go",
+          "count": 4,
+          "zone": "nadir"
+        }
+      ],
+      "accept_text": "Carry them low, and out of the wind. The boy says to talk to them.",
+      "turn_in_text": "I'd got the pencil in my hand. There it was! It's not a very big one. It's about what you'd cook an egg on.\n\nI've filled in the ring. I went to count them, out of habit, and I found that I didn't need to. You can *tell*, when they're all in.",
+      "next_quest_id": null,
+      "reward_exp": 8955,
+      "reward_gold": 37440,
+      "unique_item_defs": [
+        {
+          "name": "A Light From Everybody's",
+          "slot": "off_hand",
+          "item_level": 46,
+          "rarity": "rare",
+          "required_level": 43,
+          "primary_stats": {
+            "intellect": 9,
+            "spirit": 9
+          },
+          "secondary_stats": {
+            "healing_power": 25
+          },
+          "stat_template": "spi_healer"
+        },
+        {
+          "name": "Boy's Old Greaves",
+          "slot": "legs",
+          "item_level": 46,
+          "rarity": "rare",
+          "required_level": 43,
+          "primary_stats": {
+            "strength": 15,
+            "stamina": 18
+          },
+          "secondary_stats": {
+            "defense_rating": 10
+          },
+          "armor_type": "mail",
+          "armor_value": 241,
+          "stat_template": "str_physical"
+        },
+        {
+          "name": "What You'd Cook an Egg On",
+          "slot": "main_hand",
+          "item_level": 46,
+          "rarity": "rare",
+          "required_level": 43,
+          "weapon_type": "wand",
+          "primary_stats": {
+            "intellect": 13,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "spell_power": 16
+          },
+          "weapon_damage_min": 70,
+          "weapon_damage_max": 94,
+          "attack_speed": 1.9,
+          "stat_template": "int_caster"
+        }
+      ],
+      "gear_reward_gear_level": 46,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_reed_walk",
+      "title": "Tamsin Reed Walks It",
+      "giver_npc_id": "wbw_runner",
+      "zone": "nadir",
+      "level_min": 40,
+      "level_max": 44,
+      "prestige": 2,
+      "description": "I can do the whole of the gold road in a night. I've done it four hundred times, and I've only ever seen it from above and going fast. Watcher Mehra asked me what color the doors are, at the Crossroads. I didn't know! I've run over that place every night for three years.\n\nI'm going to walk it. I'm going to stop at every one, and look down through the floor, and see what they've got on the table. I've bought a notebook. It's going to take me a week. There's things out past the second bend that'll go for you if you're slow, though. I've never had to know about that, because I've never been slow.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hyena, Other Side",
+          "count": 6,
+          "zone": "nadir"
+        },
+        {
+          "type": "kill",
+          "target": "Raptor, Other Side",
+          "count": 6,
+          "zone": "nadir"
+        }
+      ],
+      "accept_text": "What's a good thing to look at first? I don't know how you do it.",
+      "turn_in_text": "They're blue, nearly all of them! There's one that's green, that's the smith's, and he's got a cat. There's a woman who sits up sewing with her feet in a bucket. I lay down on my front and I waved to her, and I know that she can't see me.\n\nShe looked up at the ceiling, though. She said something. I think that it was, 'Slow down.'",
+      "next_quest_id": null,
+      "reward_exp": 9180,
+      "reward_gold": 38400,
+      "unique_item_defs": [
+        {
+          "name": "Notebook of Doors",
+          "slot": "off_hand",
+          "item_level": 47,
+          "rarity": "rare",
+          "required_level": 44,
+          "primary_stats": {
+            "intellect": 7,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "spell_power": 16,
+            "crit_chance_spell": 5
+          },
+          "stat_template": "int_caster"
+        },
+        {
+          "name": "Boots for Going Slowly",
+          "slot": "feet",
+          "item_level": 47,
+          "rarity": "rare",
+          "required_level": 44,
+          "primary_stats": {
+            "strength": 13,
+            "agility": 13
+          },
+          "secondary_stats": {},
+          "armor_type": "leather",
+          "armor_value": 106,
+          "stat_template": "agi_physical"
+        },
+        {
+          "name": "The Green One",
+          "slot": "neck",
+          "item_level": 47,
+          "rarity": "rare",
+          "required_level": 44,
+          "primary_stats": {
+            "intellect": 9,
+            "spirit": 9
+          },
+          "secondary_stats": {
+            "healing_power": 15,
+            "haste": 6
+          },
+          "stat_template": "spi_healer"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_torvald_hand",
+      "title": "He Squeezed",
+      "giver_npc_id": "bnc_hand",
+      "zone": "ossara",
+      "level_min": 50,
+      "level_max": 54,
+      "prestige": 1,
+      "description": "It was Nibs who was on. He'd done the lamp, and he'd got the fire going, and he was sitting there with his back against the thumb, eating a pie. He says that it moved. I said, 'Moved how?' He said, 'It gave me a squeeze.'\n\nWell, we've all been down there since. Nobody's had anything. I put it to the wife, and she said that you don't squeeze somebody's hand because they've got a lamp, you do it because they're *there*. So we've stopped looking at it, and we're only going to sit. I'd like it kept peaceful. There's a tooth-puller going about in a kerchief, and there's beetles, and I'd not want anything to be hurting him while he's making up his mind.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Tooth-Puller in a Kerchief",
+          "count": 5,
+          "zone": "ossara"
+        },
+        {
+          "type": "kill",
+          "target": "Bone-Boring Beetle",
+          "count": 7,
+          "zone": "ossara"
+        }
+      ],
+      "accept_text": "Bring a pie, if you're coming. It's that sort of evening.",
+      "turn_in_text": "I'd dropped off. I woke up at about three, and it was cold, only I wasn't, because he'd put his finger round me. It was like being behind a wall.\n\nI haven't told the others. I said that it was very nice and quiet. They'll each get their turn.",
+      "next_quest_id": null,
+      "reward_exp": 11430,
+      "reward_gold": 48000,
+      "unique_item_defs": [
+        {
+          "name": "Behind a Wall, Sort Of",
+          "slot": "off_hand",
+          "item_level": 57,
+          "rarity": "rare",
+          "required_level": 54,
+          "weapon_type": "shield",
+          "primary_stats": {
+            "stamina": 26
+          },
+          "armor_value": 581,
+          "block_value": 67,
+          "stat_template": "str_physical"
+        },
+        {
+          "name": "Nibs's Lamp",
+          "slot": "main_hand",
+          "item_level": 57,
+          "rarity": "rare",
+          "required_level": 54,
+          "weapon_type": "wand",
+          "primary_stats": {
+            "intellect": 16,
+            "stamina": 16
+          },
+          "secondary_stats": {
+            "spell_power": 19
+          },
+          "weapon_damage_min": 84,
+          "weapon_damage_max": 114,
+          "attack_speed": 1.9,
+          "stat_template": "int_caster"
+        },
+        {
+          "name": "Thumb to Lean On",
+          "slot": "back",
+          "item_level": 57,
+          "rarity": "rare",
+          "required_level": 54,
+          "primary_stats": {
+            "intellect": 8,
+            "spirit": 8
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_type": "cloth",
+          "armor_value": 57,
+          "stat_template": "spi_healer"
+        }
+      ],
+      "gear_reward_gear_level": 57,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_ignacio_ladder",
+      "title": "The One at the Back",
+      "giver_npc_id": "bnc_teeth",
+      "zone": "ossara",
+      "level_min": 50,
+      "level_max": 54,
+      "prestige": 2,
+      "description": "I got the ladder. I borrowed it from the smith, and I went right in, past the tongue, and I did the one at the back. It took me nine days. It hadn't been touched for three thousand years. It came up like a *plate*.\n\nThen I was sat there, admiring it, and I saw that somebody'd been before me. It's chipped, and it's been mended, very neat, with a pin. There was a dentist! He was up here on a ladder, same as me. I've got to know who he was. They all had their names on their splints, those orderlies, they were proud of their work. They're still going round, bless them. If you can get me a few of those, there might be one that's signed.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sa_splint",
+          "count": 7
+        },
+        {
+          "type": "kill",
+          "target": "Rust-Coat Hyena",
+          "count": 4,
+          "zone": "ossara"
+        }
+      ],
+      "accept_text": "Mind the gums. There aren't any, but it's how I was brought up.",
+      "turn_in_text": "Here he is. 'Upper left, back. He was very brave. I gave him a stone to hold.' There's no name on it. It's only got a little drawing of a ladder.\n\nI've hung it up in the porch. My wife says that it's us. She says that it's always been us.",
+      "next_quest_id": null,
+      "reward_exp": 11430,
+      "reward_gold": 48000,
+      "unique_item_defs": [
+        {
+          "name": "The Smith's Ladder",
+          "slot": "two_hand",
+          "item_level": 57,
+          "rarity": "rare",
+          "required_level": 54,
+          "weapon_type": "mace_2h",
+          "primary_stats": {
+            "strength": 27,
+            "stamina": 34
+          },
+          "secondary_stats": {
+            "defense_rating": 33,
+            "dodge_rating": 20
+          },
+          "weapon_damage_min": 134,
+          "weapon_damage_max": 182,
+          "attack_speed": 3.6,
+          "stat_template": "str_physical"
+        },
+        {
+          "name": "A Stone to Hold",
+          "slot": "neck",
+          "item_level": 57,
+          "rarity": "rare",
+          "required_level": 54,
+          "primary_stats": {
+            "intellect": 8,
+            "spirit": 8
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "stat_template": "spi_healer"
+        },
+        {
+          "name": "Neat Pin",
+          "slot": "main_hand",
+          "item_level": 57,
+          "rarity": "rare",
+          "required_level": 54,
+          "weapon_type": "dagger",
+          "primary_stats": {
+            "strength": 20,
+            "agility": 20
+          },
+          "secondary_stats": {},
+          "weapon_damage_min": 99,
+          "weapon_damage_max": 135,
+          "attack_speed": 1.7,
+          "stat_template": "agi_physical"
+        }
+      ],
+      "gear_reward_gear_level": 57,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_agatha_reply",
+      "title": "What the Weather's Like",
+      "giver_npc_id": "dnc_bucket",
+      "zone": "vespermere",
+      "level_min": 59,
+      "level_max": 60,
+      "prestige": 1,
+      "description": "They write to me now. It isn't asking for anything, they only want to know how we are. I had one last night, and it said, 'Is it windy up there? It sounds as though it might be.' I've been minding that bucket for thirty years, and nobody's ever asked.\n\nI wrote back and I told them about the slates. We've lost forty this winter. They come off in the night, and they go straight down past somebody's bedroom window, and there's folk who pick them up and sell them. I got a parcel back! It's putty, and they'd put a note in it about how you do it. So I'm going to mend that roof myself. I'd need the slates, though. They're very quick on their feet, for slates.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sa_good_slate",
+          "count": 8
+        },
+        {
+          "type": "kill",
+          "target": "Gull Off the Weathervane",
+          "count": 5,
+          "zone": "vespermere"
+        }
+      ],
+      "accept_text": "Knock on them first. If it goes 'tonk', then it's no use to anybody.",
+      "turn_in_text": "I did it. I was up there with my skirt tucked in, and it was *raining*, and there isn't one drip.\n\nI've told them. I put, 'It's a bit windy, but we're quite snug.' I had one straight back. It only said, 'So are we.'",
+      "next_quest_id": null,
+      "reward_exp": 13455,
+      "reward_gold": 56640,
+      "unique_item_defs": [
+        {
+          "name": "Slate That Rings",
+          "slot": "off_hand",
+          "item_level": 66,
+          "rarity": "rare",
+          "required_level": 60,
+          "weapon_type": "shield",
+          "primary_stats": {
+            "stamina": 32
+          },
+          "armor_value": 868,
+          "block_value": 101,
+          "stat_template": "str_physical",
+          "secondary_stats": {
+            "dodge_rating": 13,
+            "parry_rating": 10
+          }
+        },
+        {
+          "name": "Agatha's Tucked-In Skirt",
+          "slot": "legs",
+          "item_level": 66,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 25,
+            "spirit": 25
+          },
+          "secondary_stats": {
+            "healing_power": 42
+          },
+          "armor_type": "cloth",
+          "armor_value": 139,
+          "stat_template": "spi_healer"
+        },
+        {
+          "name": "Parcel From Downstairs",
+          "slot": "ring",
+          "item_level": 66,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "strength": 21,
+            "agility": 21
+          },
+          "secondary_stats": {},
+          "stat_template": "agi_physical"
+        }
+      ],
+      "gear_reward_gear_level": 66,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_okafor_point",
+      "title": "You Only Wave",
+      "giver_npc_id": "dnc_mayor",
+      "zone": "vespermere",
+      "level_min": 59,
+      "level_max": 60,
+      "prestige": 3,
+      "description": "You wave, and you don't point. I tell everybody, it's the first rule we've got. My own daughter came home yesterday, and she said, 'Papa, I pointed.' There's a girl down there, she's about the same age, she's got a yellow coat. They've been waving since the spring. And yesterday this girl had held up a drawing, and my daughter couldn't make out what it was, so she pointed at it.\n\nThe girl didn't mind it at all. She turned it round the right way up. It was a picture of *her*. It'd got her plaits. I sat down on the stairs. I've been thinking, and I'd like to change the rule. I want to put in a proper rail along the edge, low enough to lean on. There's climbers coming up on that side, and there's something in the gutter with eight arms that's been pinching the hats.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Climber From Below",
+          "count": 6,
+          "zone": "vespermere"
+        },
+        {
+          "type": "kill_boss",
+          "target": "Eight Arms and an Umbrella",
+          "count": 1,
+          "zone": "vespermere"
+        }
+      ],
+      "accept_text": "You may point at *those*, if you like.",
+      "turn_in_text": "It's up, and it's holding. There were forty of them on it by teatime, with their elbows on the rail, and there were forty of them down there looking back.\n\nI've had the sign changed. It says, 'You can point if they point first.' I'm rather proud of that. I did think of leaving it to the council.",
+      "next_quest_id": null,
+      "reward_exp": 13455,
+      "reward_gold": 56640,
+      "unique_item_defs": [
+        {
+          "name": "Yellow Coat",
+          "slot": "chest",
+          "item_level": 66,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 18,
+            "stamina": 18
+          },
+          "secondary_stats": {
+            "spell_power": 46,
+            "crit_chance_spell": 13
+          },
+          "armor_type": "cloth",
+          "armor_value": 139,
+          "stat_template": "int_caster"
+        },
+        {
+          "name": "Elbows on the Rail",
+          "slot": "wrist",
+          "item_level": 66,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "strength": 24,
+            "agility": 24
+          },
+          "secondary_stats": {},
+          "armor_type": "leather",
+          "armor_value": 193,
+          "stat_template": "agi_physical"
+        },
+        {
+          "name": "Eighth Arm",
+          "slot": "main_hand",
+          "item_level": 66,
+          "rarity": "rare",
+          "required_level": 60,
+          "weapon_type": "mace_1h",
+          "primary_stats": {
+            "strength": 25,
+            "stamina": 30
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "weapon_damage_min": 144,
+          "weapon_damage_max": 195,
+          "attack_speed": 2.6,
+          "stat_template": "str_physical"
+        }
+      ],
+      "gear_reward_gear_level": 66,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_drift_shake",
+      "title": "Mayor Drift Keeps Calm",
+      "giver_npc_id": "sgl_mayor",
+      "zone": "glass_vale",
+      "level_min": 8,
+      "level_max": 12,
+      "prestige": 1,
+      "description": "I've got a plan. I'm a great one for a plan. The next time that we get shaken, nobody's going to run about. I've put it in writing. 'One, hold your hat. Two, hold somebody's hand. Three, say *whee*.' I had some trouble getting the third one past the council.\n\nI want to do a practice on Saturday. But there's a snowman who's got ideas, he's been telling people that it's every man for himself. And there's flakes that have come loose, they won't settle. They're the original ones! They've got the street on them, very small, you can see your own window. I'd like them back on the roofs, where they belong.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sa_warm_flake",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Snowman With Ideas",
+          "count": 5,
+          "zone": "glass_vale"
+        }
+      ],
+      "accept_text": "Say it with me, now. Hold your hat, hold somebody's hand, and what's the last one?",
+      "turn_in_text": "We did it! Somebody gave the glass a knock, and four hundred people held hands and said 'whee'. The vicar did it twice.\n\nIt was over in about a minute. Do you know, there was a sort of a pause? And then I heard them all asking if we could go again.",
+      "next_quest_id": null,
+      "reward_exp": 1980,
+      "reward_gold": 7680,
+      "unique_item_defs": [
+        {
+          "name": "Hold Your Hat",
+          "slot": "head",
+          "item_level": 15,
+          "rarity": "rare",
+          "required_level": 12,
+          "primary_stats": {
+            "intellect": 4,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "spell_power": 5
+          },
+          "armor_type": "cloth",
+          "armor_value": 20,
+          "stat_template": "int_caster"
+        },
+        {
+          "name": "Somebody's Hand",
+          "slot": "hands",
+          "item_level": 15,
+          "rarity": "rare",
+          "required_level": 12,
+          "primary_stats": {
+            "intellect": 2,
+            "spirit": 2
+          },
+          "secondary_stats": {
+            "healing_power": 7
+          },
+          "armor_type": "cloth",
+          "armor_value": 17,
+          "stat_template": "spi_healer"
+        },
+        {
+          "name": "Your Own Window, Very Small",
+          "slot": "neck",
+          "item_level": 15,
+          "rarity": "rare",
+          "required_level": 12,
+          "primary_stats": {
+            "strength": 4,
+            "agility": 4
+          },
+          "secondary_stats": {},
+          "stat_template": "agi_physical"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_yulia_draft",
+      "title": "The Draft",
+      "giver_npc_id": "sgl_gate",
+      "zone": "glass_vale",
+      "level_min": 8,
+      "level_max": 12,
+      "prestige": 2,
+      "description": "There's a draft coming in through that crack, and I've had a blanket over it since you went. I took it down last night to give it a shake. It smelled of *grass*. I've not smelled grass since I was four. I stood there with the blanket over my arm until my feet went numb.\n\nI'm supposed to keep this door. I'd always thought that that meant keeping it shut. I'm going to leave it open for an hour, on Sundays, for anybody who'd like a smell. The robins won't have it, they've been on the same card since anybody can remember and they don't hold with fresh air, and that squirrel's worse. If you'd have a word with them for me, I'll put out some chairs.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Robin Off a Card",
+          "count": 6,
+          "zone": "glass_vale"
+        },
+        {
+          "type": "kill",
+          "target": "Squirrel With a Grudge",
+          "count": 5,
+          "zone": "glass_vale"
+        }
+      ],
+      "accept_text": "Go out by the left side. It's thinner on the right, and I don't want you falling through.",
+      "turn_in_text": "There were eleven of them, all in a row in their coats, with their eyes shut. The Mayor said that it was perfectly normal, and he blew his nose.\n\nSomething blew in. It's a dandelion clock. I've put it under a cup. I'm going to let the children do it, one puff each.",
+      "next_quest_id": null,
+      "reward_exp": 1980,
+      "reward_gold": 7680,
+      "unique_item_defs": [
+        {
+          "name": "Blanket Off the Door",
+          "slot": "back",
+          "item_level": 15,
+          "rarity": "rare",
+          "required_level": 12,
+          "primary_stats": {
+            "intellect": 2,
+            "spirit": 2
+          },
+          "secondary_stats": {
+            "healing_power": 6
+          },
+          "armor_type": "cloth",
+          "armor_value": 15,
+          "stat_template": "spi_healer"
+        },
+        {
+          "name": "Smell of Grass",
+          "slot": "ring",
+          "item_level": 15,
+          "rarity": "rare",
+          "required_level": 12,
+          "primary_stats": {
+            "intellect": 3,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "spell_power": 3
+          },
+          "stat_template": "int_caster"
+        },
+        {
+          "name": "Yulia's Folding Chair",
+          "slot": "off_hand",
+          "item_level": 15,
+          "rarity": "rare",
+          "required_level": 12,
+          "weapon_type": "shield",
+          "primary_stats": {
+            "stamina": 7
+          },
+          "armor_value": 153,
+          "block_value": 17,
+          "stat_template": "str_physical"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_halberd_leave",
+      "title": "Leave",
+      "giver_npc_id": "sgl_tin",
+      "zone": "giants_hall",
+      "level_min": 10,
+      "level_max": 14,
+      "prestige": 1,
+      "description": "I've had a letter. It's from Command. It says that I'm to stand down, and that I've been relieved. It's dated thirty years ago. It'd got stuck behind the clock.\n\nI don't know what I'm, tick, what I'm to do with it. I've been on this post for thirty years, and I needn't have been! The men are saying that we ought to go home. We've only ever had the box. So I've had a think, and I'm giving everybody leave. We're going to march as far as the rug, and we're going to have a look at it. There's some of the wound-up ones who haven't had the news, and they'll want to stop us. Give them a, tick, a gentle one on the key. And I'm short of a few springs.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sa_clock_spring",
+          "count": 7
+        },
+        {
+          "type": "kill",
+          "target": "Dust Bunny",
+          "count": 5,
+          "zone": "giants_hall"
+        }
+      ],
+      "accept_text": "I've polished my buttons. I don't know if you do that, for a rug.",
+      "turn_in_text": "It's *red*, all of it. It's got a pattern on it, it goes all the way to the edge. We lay down on it. All of us did, in a row.\n\nWe're back on post now. I asked them, and there wasn't one of them who wanted to stop. We've only got to do it because we, tick, because we like it. It's a different thing altogether.",
+      "next_quest_id": null,
+      "reward_exp": 2430,
+      "reward_gold": 9600,
+      "unique_item_defs": [
+        {
+          "name": "Polished Button",
+          "slot": "ring",
+          "item_level": 17,
+          "rarity": "rare",
+          "required_level": 14,
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "stat_template": "str_physical"
+        },
+        {
+          "name": "Thread Off a Red Rug",
+          "slot": "waist",
+          "item_level": 17,
+          "rarity": "rare",
+          "required_level": 14,
+          "primary_stats": {
+            "strength": 5,
+            "agility": 5
+          },
+          "secondary_stats": {},
+          "armor_type": "leather",
+          "armor_value": 38,
+          "stat_template": "agi_physical"
+        },
+        {
+          "name": "Thirty Years Late",
+          "slot": "neck",
+          "item_level": 17,
+          "rarity": "rare",
+          "required_level": 14,
+          "primary_stats": {
+            "intellect": 2,
+            "spirit": 2
+          },
+          "secondary_stats": {
+            "healing_power": 7
+          },
+          "stat_template": "spi_healer"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_tock_forty_one",
+      "title": "Forty-One Turns",
+      "giver_npc_id": "sgl_clock",
+      "zone": "giants_hall",
+      "level_min": 10,
+      "level_max": 14,
+      "prestige": 3,
+      "description": "It's forty turns on the big one. My mother told me that, and hers told her. Well, I lost count. I'd been thinking about that ring, with the 'T and E' on it, and I gave it forty-one.\n\nIt *sang* to me. It isn't supposed to do that! It played a whole tune, very slowly, and the little doors came open at the top, and there were two people who came out, and they danced. They're about as big as my thumb. They've been in there all this time, waiting for somebody to go one over. I'm going to do it every night. That cuckoo's furious, she says that she was next. And the moths come for the candle, and they knock the lady's hat off.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Moth at the Candle",
+          "count": 6,
+          "zone": "giants_hall"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Cuckoo Who's Never Been Let Out",
+          "count": 1,
+          "zone": "giants_hall"
+        }
+      ],
+      "accept_text": "Be nice about it, with the cuckoo. She's had a very long wait.",
+      "turn_in_text": "I let her have a turn. I opened the door and I said, 'Go on, then, my lad,' and she came out and she did it, just the one 'cuckoo'. She'd got ever such a small voice.\n\nThen she looked at the two of them dancing, and she shuffled up, and she made room. They all come out together now.",
+      "next_quest_id": null,
+      "reward_exp": 2430,
+      "reward_gold": 9600,
+      "unique_item_defs": [
+        {
+          "name": "One Turn Over",
+          "slot": "ring",
+          "item_level": 17,
+          "rarity": "rare",
+          "required_level": 14,
+          "primary_stats": {
+            "intellect": 4,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "spell_power": 4
+          },
+          "stat_template": "int_caster"
+        },
+        {
+          "name": "Lady's Very Small Hat",
+          "slot": "head",
+          "item_level": 17,
+          "rarity": "rare",
+          "required_level": 14,
+          "primary_stats": {
+            "intellect": 3,
+            "spirit": 3
+          },
+          "secondary_stats": {
+            "healing_power": 9
+          },
+          "armor_type": "cloth",
+          "armor_value": 23,
+          "stat_template": "spi_healer"
+        },
+        {
+          "name": "Cuckoo's Perch",
+          "slot": "main_hand",
+          "item_level": 17,
+          "rarity": "rare",
+          "required_level": 14,
+          "weapon_type": "dagger",
+          "primary_stats": {
+            "strength": 6,
+            "agility": 6
+          },
+          "secondary_stats": {},
+          "weapon_damage_min": 36,
+          "weapon_damage_max": 49,
+          "attack_speed": 1.7,
+          "stat_template": "agi_physical"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_ryosen_nearly",
+      "title": "All of Them Left Ones",
+      "giver_npc_id": "rnd_gate",
+      "zone": "wendway",
+      "level_min": 25,
+      "level_max": 29,
+      "prestige": 1,
+      "description": "I say, 'Nearly there.' They say, 'Nearly there!' and off they go down the road to the last one, and that's the end of them. I never get to hear how it was. I've sent off eight thousand people since the road was mended, and I've never seen a single one of them arrive.\n\nSo I've asked the ones who come back past to tell me. Do you know what they say? They all tell me about something that happened at number twelve, or in a ditch. They've forgotten the last one altogether! There was a man who lost a sandal, and somebody gave him one of theirs, and they both went on hopping. I'd like to find those sandals. I want them for the altar. The monkeys have got a good many of them, and the rest go about by themselves.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sa_wet_sandal",
+          "count": 7
+        },
+        {
+          "type": "kill",
+          "target": "Raccoon Dog in a Hat",
+          "count": 5,
+          "zone": "wendway"
+        }
+      ],
+      "accept_text": "Take the long way. You're nearly there either way.",
+      "turn_in_text": "They're all left ones. I've stood them in a row, from the smallest to the biggest, and I've put some rice in front of them.\n\nI've changed what I say. I tell them, 'You're nearly there, so go slowly.' Mrs. Kondo hit me with her hat. She said that I might have told her that at number *six*.",
+      "next_quest_id": null,
+      "reward_exp": 5805,
+      "reward_gold": 24000,
+      "unique_item_defs": [
+        {
+          "name": "Somebody Else's Sandal",
+          "slot": "feet",
+          "item_level": 32,
+          "rarity": "rare",
+          "required_level": 29,
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "armor_type": "cloth",
+          "armor_value": 36,
+          "stat_template": "spi_healer"
+        },
+        {
+          "name": "Mrs. Kondo's Hat",
+          "slot": "head",
+          "item_level": 32,
+          "rarity": "rare",
+          "required_level": 29,
+          "primary_stats": {
+            "strength": 11,
+            "agility": 11
+          },
+          "secondary_stats": {},
+          "armor_type": "leather",
+          "armor_value": 88,
+          "stat_template": "agi_physical"
+        },
+        {
+          "name": "What Happened at Twelve",
+          "slot": "neck",
+          "item_level": 32,
+          "rarity": "rare",
+          "required_level": 29,
+          "primary_stats": {
+            "intellect": 7,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "spell_power": 7
+          },
+          "stat_template": "int_caster"
+        }
+      ],
+      "gear_reward_gear_level": 32,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_shigeru_blank",
+      "title": "The Page With Nothing on It",
+      "giver_npc_id": "rnd_stamps",
+      "zone": "wendway",
+      "level_min": 25,
+      "level_max": 29,
+      "prestige": 2,
+      "description": "There's eighty-eight stamps, and there's ninety pages in the book. People always think that it's a mistake. They bring it up to the desk and they say, 'You've left some blank.' I've told them for forty years that it's how the paper folds.\n\nThat isn't true. My teacher told me what it's for, and he said that I shouldn't say until somebody came round a second time. You've come round a second time. It's for the walk *home*. Nobody stamps it. You've got to do that one yourself. I should like to see yours, when it's done. Go down the gorge and back, by yourself, and see to that three-legged crow and the serow with the bad temper on the way, they've been knocking the little statues over.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Three-Legged Crow",
+          "count": 6,
+          "zone": "wendway"
+        },
+        {
+          "type": "kill",
+          "target": "Cliff Serow",
+          "count": 5,
+          "zone": "wendway"
+        }
+      ],
+      "accept_text": "You don't need any ink for it, and you'll soon see why.",
+      "turn_in_text": "Let me look. That's mud, and that's a thumb, and somebody's put a cup down on it. That's a very good one.\n\nI've got mine here. I've never shown anybody. It's blank, look. I've been sitting in this chair for forty years. I think I'll go for a walk.",
+      "next_quest_id": null,
+      "reward_exp": 5805,
+      "reward_gold": 24000,
+      "unique_item_defs": [
+        {
+          "name": "Mud, a Thumb and a Cup",
+          "slot": "off_hand",
+          "item_level": 32,
+          "rarity": "rare",
+          "required_level": 29,
+          "primary_stats": {
+            "intellect": 7,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "spell_power": 10
+          },
+          "stat_template": "int_caster"
+        },
+        {
+          "name": "Shigeru's Walking Stick",
+          "slot": "two_hand",
+          "item_level": 32,
+          "rarity": "rare",
+          "required_level": 29,
+          "weapon_type": "mace_2h",
+          "primary_stats": {
+            "strength": 14,
+            "stamina": 20
+          },
+          "secondary_stats": {
+            "defense_rating": 19,
+            "dodge_rating": 11
+          },
+          "weapon_damage_min": 81,
+          "weapon_damage_max": 109,
+          "attack_speed": 3.6,
+          "stat_template": "str_physical"
+        },
+        {
+          "name": "Ninetieth Page",
+          "slot": "back",
+          "item_level": 32,
+          "rarity": "rare",
+          "required_level": 29,
+          "primary_stats": {
+            "intellect": 4,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_type": "cloth",
+          "armor_value": 32,
+          "stat_template": "spi_healer"
+        }
+      ],
+      "gear_reward_gear_level": 32,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_rudd_word",
+      "title": "A Word for the Miners",
+      "giver_npc_id": "rq_agnes_rudd",
+      "zone": "north_shardcut",
+      "level_min": 11,
+      "level_max": 15,
+      "prestige": 1,
+      "description": "I say a word for every stone that I cut. I've done it for thirty years. The crew used to laugh, and now they do it as well, only they do it when they think that I can't hear. Well, the young one asked me yesterday what the word *is*. I had to stop and think. I'd said it so often that I'd worn the edges off it.\n\nIt's 'thank you'. It was only ever that. It used to be longer. The old crew chalked it up over the face, the whole of it, in blue, and then the robbers came and they rubbed it out, and they pinched the chalk. I'd like to put it back up. I can remember about half of it, and I reckon that the rest'll come once I've got the chalk in my hand.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sa_toni_chalk",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Woken Cutting",
+          "count": 6,
+          "zone": "north_shardcut"
+        }
+      ],
+      "accept_text": "It's a blue one. It isn't sky blue, it's more like a bruise.",
+      "turn_in_text": "'Thank you for the stone, and for the light to cut it by, and for whoever's holding the other end of the rope.' That's how it goes!\n\nI did it as high up as I could reach. The young one got on somebody's shoulders, and he's put in a bit of his own. It says, 'And for lunch.' I've left it.",
+      "next_quest_id": null,
+      "reward_exp": 2655,
+      "reward_gold": 10560,
+      "unique_item_defs": [
+        {
+          "name": "Blue Fingers",
+          "slot": "hands",
+          "item_level": 18,
+          "rarity": "rare",
+          "required_level": 15,
+          "primary_stats": {
+            "intellect": 4,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "spell_power": 4
+          },
+          "armor_type": "cloth",
+          "armor_value": 20,
+          "stat_template": "int_caster"
+        },
+        {
+          "name": "The Other End of the Rope",
+          "slot": "waist",
+          "item_level": 18,
+          "rarity": "rare",
+          "required_level": 15,
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_type": "mail",
+          "armor_value": 65,
+          "stat_template": "str_physical"
+        },
+        {
+          "name": "And for Lunch",
+          "slot": "neck",
+          "item_level": 18,
+          "rarity": "rare",
+          "required_level": 15,
+          "primary_stats": {
+            "intellect": 3,
+            "spirit": 3
+          },
+          "secondary_stats": {
+            "healing_power": 7
+          },
+          "stat_template": "spi_healer"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_varley_faces",
+      "title": "The Faces She Knew",
+      "giver_npc_id": "sn_post_foreman",
+      "zone": "north_shardcut",
+      "level_min": 12,
+      "level_max": 16,
+      "prestige": 2,
+      "description": "There was a man at the winch this morning, and he'd got his hat in his hands. It was Corrie. I trained him. He went off with the Splitstone two winters back, when the pay stopped, and he's been throwing rocks at my carts ever since. He asked me if there was any work.\n\nI'd got a whole speech for it. I've been practicing it for two years. I said, 'You'll want gloves.' He says that there's a dozen more who'd come in tomorrow, if it wasn't for Marrow. He's told them that I'd have them hanged. I'd never do that! I'd make them do the inventory. Get rid of him for me, and any of the bruisers who're holding the door shut, and I'll put the big kettle on.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Splitstone Bruiser",
+          "count": 6,
+          "zone": "north_shardcut"
+        },
+        {
+          "type": "kill_boss",
+          "target": "Haulbreaker Sefton Marrow",
+          "count": 1,
+          "zone": "north_shardcut"
+        }
+      ],
+      "accept_text": "If anybody drops his club and asks for Hilde, that's me.",
+      "turn_in_text": "There were fourteen of them! They came up the haul road in a line, looking at their boots. There were some who'd brought back a shovel.\n\nI did say it, in the end. I'd got to the first word and I couldn't remember what the second one was, so I counted out the gloves.",
+      "next_quest_id": null,
+      "reward_exp": 2880,
+      "reward_gold": 11520,
+      "unique_item_defs": [
+        {
+          "name": "Fourteenth Pair of Gloves",
+          "slot": "hands",
+          "item_level": 19,
+          "rarity": "rare",
+          "required_level": 16,
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_type": "mail",
+          "armor_value": 69,
+          "stat_template": "str_physical"
+        },
+        {
+          "name": "Corrie's Hat",
+          "slot": "head",
+          "item_level": 19,
+          "rarity": "rare",
+          "required_level": 16,
+          "primary_stats": {
+            "strength": 6,
+            "agility": 6
+          },
+          "secondary_stats": {},
+          "armor_type": "leather",
+          "armor_value": 52,
+          "stat_template": "agi_physical"
+        },
+        {
+          "name": "Speech She Didn't Give",
+          "slot": "off_hand",
+          "item_level": 19,
+          "rarity": "rare",
+          "required_level": 16,
+          "primary_stats": {
+            "intellect": 4,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "spell_power": 6
+          },
+          "stat_template": "int_caster"
+        }
+      ],
+      "gear_reward_gear_level": 19,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_odda_lamps",
+      "title": "Four Hundred and Seven",
+      "giver_npc_id": "ugu_lamp_keeper",
+      "zone": "understory",
+      "level_min": 54,
+      "level_max": 58,
+      "prestige": 1,
+      "description": "I've counted four hundred and six lamps. I've counted them that many times that I could tell you which one flickers. This morning I went round with my chalk, and there were four hundred and *seven*. I went round again. There's a new one. It's about so big, and it's growing out of the end of the row, like a mushroom.\n\nPilar's lying on the floor beside it with her chin on her hands. She says that she told me so. I'm not going to argue about whether it's a lamp or an egg, I only know that it hasn't got a chimney on it, and there's a draft. The drones have been putting all the glass away in a neat pile somewhere. Bring me some that'll fit. And keep the wasps' lot off it, they've started looking through the hole in the wall.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sa_lamp_glass",
+          "count": 7
+        },
+        {
+          "type": "kill",
+          "target": "Gorishi Wallbreaker",
+          "count": 5,
+          "zone": "understory"
+        }
+      ],
+      "accept_text": "Walk softly past it. I don't know why. It's only that everybody is.",
+      "turn_in_text": "It's a good fit. That steadied it straight away, did you see?\n\nI've put the chalk mark on. I had to get down on my knees to do it. It leaned over. I'm a lampwright, and I've been one for ninety years, and I've never had one lean over before.",
+      "next_quest_id": null,
+      "reward_exp": 12330,
+      "reward_gold": 51840,
+      "unique_item_defs": [
+        {
+          "name": "Lamp That Leaned Over",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "rare",
+          "required_level": 58,
+          "primary_stats": {
+            "intellect": 9,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "spell_power": 21,
+            "crit_chance_spell": 6
+          },
+          "stat_template": "int_caster"
+        },
+        {
+          "name": "Kettlestone's Knee Pads",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "rare",
+          "required_level": 58,
+          "primary_stats": {
+            "strength": 21,
+            "stamina": 26
+          },
+          "secondary_stats": {
+            "defense_rating": 13
+          },
+          "armor_type": "mail",
+          "armor_value": 333,
+          "stat_template": "str_physical"
+        },
+        {
+          "name": "Four Hundred and Seventh Mark",
+          "slot": "ring",
+          "item_level": 61,
+          "rarity": "rare",
+          "required_level": 58,
+          "primary_stats": {
+            "intellect": 9,
+            "spirit": 9
+          },
+          "secondary_stats": {
+            "healing_power": 24
+          },
+          "stat_template": "spi_healer"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_pilar_students",
+      "title": "To My Students",
+      "giver_npc_id": "ugu_cradle_reader",
+      "zone": "understory",
+      "level_min": 55,
+      "level_max": 59,
+      "prestige": 2,
+      "description": "I'm writing it up. I've got nobody to send it to. The journal's gone, and the university's gone, and I had eleven doctoral students, and I don't know where a single one of them is. I'm going to write it as though they were all going to read it by Friday, and be *insufferable* about the footnotes.\n\nI've got one last thing to measure, and it's in the attendant's rooms. There's a machine who's been looking after that nursery since before there were people, and it won't let me near the big one. I've asked it, and I've said please in four languages. It isn't wicked. It thinks that I've come to break something. I need it to stop for long enough for me to get my tape round the thing.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Nursery Attendant",
+          "count": 6,
+          "zone": "understory"
+        },
+        {
+          "type": "kill_boss",
+          "target": "Attendant Zero",
+          "count": 1,
+          "zone": "understory"
+        }
+      ],
+      "accept_text": "Put its arm back after, if it comes off. It'll be up again by morning, and I'd like it to know that we're friends.",
+      "turn_in_text": "It's nineteen feet round. It's as *warm* as toast. I had my ear on it when the attendant sat up, and we looked at each other, and then it tucked my scarf in.\n\nI've put its name on the paper. It's down as second author. Ricardo would've had a fit.",
+      "next_quest_id": null,
+      "reward_exp": 12555,
+      "reward_gold": 52800,
+      "unique_item_defs": [
+        {
+          "name": "Second Author",
+          "slot": "ring",
+          "item_level": 62,
+          "rarity": "rare",
+          "required_level": 59,
+          "primary_stats": {
+            "strength": 14,
+            "stamina": 17
+          },
+          "secondary_stats": {
+            "defense_rating": 8
+          },
+          "stat_template": "str_physical"
+        },
+        {
+          "name": "Tape, Nineteen Feet",
+          "slot": "waist",
+          "item_level": 62,
+          "rarity": "rare",
+          "required_level": 59,
+          "primary_stats": {
+            "strength": 19,
+            "agility": 19
+          },
+          "secondary_stats": {},
+          "armor_type": "leather",
+          "armor_value": 153,
+          "stat_template": "agi_physical"
+        },
+        {
+          "name": "Insufferable Footnote",
+          "slot": "off_hand",
+          "item_level": 62,
+          "rarity": "rare",
+          "required_level": 59,
+          "primary_stats": {
+            "intellect": 14,
+            "stamina": 14
+          },
+          "secondary_stats": {
+            "spell_power": 19
+          },
+          "stat_template": "int_caster"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_merrin_basket",
+      "title": "Another Basket",
+      "giver_npc_id": "ugf_ash_scout",
+      "zone": "fire_plume_ridge",
+      "level_min": 54,
+      "level_max": 58,
+      "prestige": 1,
+      "description": "It's running in the old bed, and it's stayed there. I've been sitting here looking at a river of fire that's doing just what it's told, and I've started to feel sorry for it. I don't get out much.\n\nI was up at the edge last night, and there's pebbles rolling down off the plume, and they *stop*. They stop when you look at them. I picked one up and it was as warm as a bun, and I could swear that it turned over. I'm not saying that they're eggs. I'm saying that I've put four of them in the basket, now that I've eaten what was in it, and I've put my scarf over them. Get me the rest, would you, before that big devilsaur treads on them?",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sa_rhyme_egg",
+          "count": 8
+        },
+        {
+          "type": "kill",
+          "target": "Ridge Devilsaur",
+          "count": 4,
+          "zone": "fire_plume_ridge"
+        }
+      ],
+      "accept_text": "Don't put them in your pack with anything that you're fond of.",
+      "turn_in_text": "One of them's hatched. It's a sort of a spark, with feet. It fell over, and it set fire to my sleeve, and it looked so *sorry*.\n\nIt's gone off up the hill to its mother, I should think. I'm going to need another scarf. I've not had such a nice week since I came here.",
+      "next_quest_id": null,
+      "reward_exp": 12330,
+      "reward_gold": 51840,
+      "unique_item_defs": [
+        {
+          "name": "Scorched Sleeve",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "rare",
+          "required_level": 58,
+          "primary_stats": {
+            "intellect": 15,
+            "stamina": 15
+          },
+          "secondary_stats": {
+            "spell_power": 15
+          },
+          "armor_type": "cloth",
+          "armor_value": 72,
+          "stat_template": "int_caster"
+        },
+        {
+          "name": "Spark With Feet",
+          "slot": "neck",
+          "item_level": 61,
+          "rarity": "rare",
+          "required_level": 58,
+          "primary_stats": {
+            "strength": 10,
+            "agility": 10
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "crit_chance_physical": 5
+          },
+          "stat_template": "agi_physical"
+        },
+        {
+          "name": "Basket With a Scarf Over It",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "rare",
+          "required_level": 58,
+          "primary_stats": {
+            "intellect": 9,
+            "spirit": 9
+          },
+          "secondary_stats": {
+            "healing_power": 27,
+            "haste": 7
+          },
+          "stat_template": "spi_healer"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_akli_hurry",
+      "title": "In No Hurry",
+      "giver_npc_id": "sis_salt_trader",
+      "zone": "drowned_dunes",
+      "level_min": 58,
+      "level_max": 60,
+      "prestige": 1,
+      "description": "The secret's that you're never in a hurry. I told you that. I've been telling people for sixty years, and yesterday my grandson asked me when I was going to retire, and I said, 'What's the hurry?' and he laughed so much that he fell off his camel.\n\nI've had an order. It's from home. It isn't from *there*, that's gone, but there's a village of our people, up past the crater, forty families, and they've heard that old Akli's still trading. They want forty cones of the good white salt, for the bread. I've got none. It's under the sand, where the town was, and the borrowed ones have been licking it, they think that it's what people do. I'll sit here. You go and get it, and take as long as you like.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sa_salt_block",
+          "count": 9
+        },
+        {
+          "type": "kill",
+          "target": "Borrowed Watchman",
+          "count": 4,
+          "zone": "drowned_dunes"
+        }
+      ],
+      "accept_text": "If it takes you two days, it'll be better salt.",
+      "turn_in_text": "This is it. Put a bit on your tongue, go on. Do you see? You don't taste that it's salty, you taste that the *bread's* bread.\n\nI'm going to take it up there myself. It'll be six weeks, on the old camel. My grandson says that there's a wind rider. I've told him to get down off the wall and hold the bridle.",
+      "next_quest_id": null,
+      "reward_exp": 13230,
+      "reward_gold": 55680,
+      "unique_item_defs": [
+        {
+          "name": "Better Salt",
+          "slot": "neck",
+          "item_level": 65,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 10,
+            "spirit": 10
+          },
+          "secondary_stats": {
+            "healing_power": 29,
+            "crit_chance_spell": 8
+          },
+          "stat_template": "spi_healer"
+        },
+        {
+          "name": "Old Camel's Bridle",
+          "slot": "waist",
+          "item_level": 65,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "strength": 16,
+            "agility": 16
+          },
+          "secondary_stats": {
+            "attack_power": 28,
+            "haste": 9
+          },
+          "armor_type": "leather",
+          "armor_value": 182,
+          "stat_template": "agi_physical"
+        },
+        {
+          "name": "What's the Hurry",
+          "slot": "feet",
+          "item_level": 65,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "strength": 16,
+            "stamina": 20
+          },
+          "secondary_stats": {
+            "defense_rating": 19,
+            "parry_rating": 12
+          },
+          "armor_type": "plate",
+          "armor_value": 437,
+          "stat_template": "str_physical"
+        }
+      ],
+      "gear_reward_gear_level": 65,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_zeinabou_count",
+      "title": "Ninety, and One",
+      "giver_npc_id": "sis_caravan_leader",
+      "zone": "drowned_dunes",
+      "level_min": 59,
+      "level_max": 60,
+      "prestige": 2,
+      "description": "I left Agadez with ninety people, and I haven't lost one. I count them every night. I've done it for so long that I do it with my lips shut. Last night I got to ninety, and I heard somebody crying, and it was a very *small* somebody.\n\nIt's a boy. Tinhinan had him at about four in the morning, behind the water skins, and she never said a word because she didn't want to stop the march. That makes ninety-one! I've had to sit down. We'll have to give him a proper naming, it's a week from today, with a goat, and everybody dancing, and I want it to be loud. I won't have anything coming up out of the sand and *borrowing* it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Borrowed Neighbour",
+          "count": 6,
+          "zone": "drowned_dunes"
+        },
+        {
+          "type": "kill",
+          "target": "Haboob",
+          "count": 5,
+          "zone": "drowned_dunes"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Lodger",
+          "count": 1,
+          "zone": "drowned_dunes"
+        }
+      ],
+      "accept_text": "They come to the sound of people being happy. So we'll be happy, and you'll be behind the dune.",
+      "turn_in_text": "He slept through the drums. He woke up when they stopped.\n\nWe've called him Amastan, that's 'the one who protects', and he's as big as a loaf. Tonight I'll count them, and I'll do it out loud, and I'm going to start with him.",
+      "next_quest_id": null,
+      "reward_exp": 17940,
+      "reward_gold": 75520,
+      "unique_item_defs": [
+        {
+          "name": "Drum That He Slept Through",
+          "slot": "off_hand",
+          "item_level": 66,
+          "rarity": "rare",
+          "required_level": 60,
+          "weapon_type": "shield",
+          "primary_stats": {
+            "stamina": 38
+          },
+          "armor_value": 868,
+          "block_value": 101,
+          "stat_template": "str_physical"
+        },
+        {
+          "name": "Count Out Loud",
+          "slot": "ring",
+          "item_level": 66,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 15,
+            "spirit": 15
+          },
+          "secondary_stats": {
+            "healing_power": 26
+          },
+          "stat_template": "spi_healer"
+        },
+        {
+          "name": "Behind the Water Skins",
+          "slot": "back",
+          "item_level": 66,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "strength": 21,
+            "agility": 21
+          },
+          "secondary_stats": {},
+          "armor_type": "cloth",
+          "armor_value": 85,
+          "stat_template": "agi_physical"
+        }
+      ],
+      "gear_reward_gear_level": 66,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_broken_left_words",
+      "title": "Words Somebody Left Lying About",
+      "giver_npc_id": "siw_unjoined_guard",
+      "zone": "hivelands",
+      "level_min": 60,
+      "level_max": 60,
+      "prestige": 1,
+      "description": "I have 'no'. It is a good word. I have had it a long time, and I have been thinking that I would like another one to go with it. I have asked the camp. The scholar gave me 'crystal'. It is not very useful.\n\nThe hive picks up words. It hears them, and it puts them into shells, and it does not know what they are for. I heard one yesterday. Two of the street ones went by each other, and one of them said, 'Hello.' They say it because people did. But the other one *stopped*. I would like that word. I would like to say it to somebody, and mean it, and see what happens.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sa_word_shell",
+          "count": 8
+        },
+        {
+          "type": "kill",
+          "target": "Hive Shieldhead",
+          "count": 5,
+          "zone": "hivelands"
+        }
+      ],
+      "accept_text": "Bring it wrapped up. I do not want to hear it until I am ready.",
+      "turn_in_text": "Give it to me. I will turn round first, so that you are somebody who has just come.\n\nHello, whoever you are.\n\nOh, that is very good. That is as good as the other one. I am going to stand here, and I am going to say it to everybody who comes, and then I will find out if I need the other one at all.",
+      "next_quest_id": null,
+      "reward_exp": 0,
+      "reward_gold": 57600,
+      "unique_item_defs": [
+        {
+          "name": "The Second Word",
+          "slot": "neck",
+          "item_level": 67,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 10,
+            "spirit": 10
+          },
+          "secondary_stats": {
+            "healing_power": 42
+          },
+          "stat_template": "spi_healer"
+        },
+        {
+          "name": "Somebody Who Has Just Come",
+          "slot": "chest",
+          "item_level": 67,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "strength": 22,
+            "stamina": 29
+          },
+          "secondary_stats": {
+            "defense_rating": 28,
+            "dodge_rating": 16
+          },
+          "armor_type": "plate",
+          "armor_value": 710,
+          "stat_template": "str_physical"
+        },
+        {
+          "name": "A Word, Wrapped Up",
+          "slot": "off_hand",
+          "item_level": 67,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 16,
+            "stamina": 16
+          },
+          "secondary_stats": {
+            "spell_power": 20
+          },
+          "stat_template": "int_caster"
+        }
+      ],
+      "gear_reward_gear_level": 67,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_jorunn_deliveries",
+      "title": "The Same Round, With Different Tins",
+      "giver_npc_id": "ery_runner",
+      "zone": "erythra",
+      "level_min": 30,
+      "level_max": 34,
+      "prestige": 1,
+      "description": "I did the company's deliveries. I've got the sledge still, and I've got nine dogs who don't understand why we've stopped. They stand there in the harness every morning, all lined up, looking at me.\n\nSo I went to see Leocadia, and she's given me soup. There's forty tins of it. We've soldered the company's name off them. I'm going to do the same round, down through the hill and out at Postmark, and I'm going to knock at every door that I ever knocked at, and I'll say, 'This one's only soup.' I don't know that they'll open it. I wouldn't if I were them. The wolves have come down on to the road since the works went quiet, and the dogs are brave, but they aren't *clever*.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Madder Wolf",
+          "count": 6,
+          "zone": "erythra"
+        },
+        {
+          "type": "kill",
+          "target": "White-Edge Wolf",
+          "count": 5,
+          "zone": "erythra"
+        }
+      ],
+      "accept_text": "If you meet anybody on the road, tell them that it's leek.",
+      "turn_in_text": "The first door shut in my face, and so did the second. I left it on the step. At the third one there was an old boy, and he looked at the tin, and he looked at me, and he went and got two spoons.\n\nThere were thirty-one empties out on the steps this morning. They'd all been washed up.",
+      "next_quest_id": null,
+      "reward_exp": 6930,
+      "reward_gold": 28800,
+      "unique_item_defs": [
+        {
+          "name": "Only Leek",
+          "slot": "neck",
+          "item_level": 37,
+          "rarity": "rare",
+          "required_level": 34,
+          "primary_stats": {
+            "intellect": 7,
+            "spirit": 7
+          },
+          "secondary_stats": {
+            "healing_power": 11,
+            "haste": 5
+          },
+          "stat_template": "spi_healer"
+        },
+        {
+          "name": "Ninth Dog's Harness",
+          "slot": "waist",
+          "item_level": 37,
+          "rarity": "rare",
+          "required_level": 34,
+          "primary_stats": {
+            "strength": 10,
+            "agility": 10
+          },
+          "secondary_stats": {},
+          "armor_type": "leather",
+          "armor_value": 84,
+          "stat_template": "agi_physical"
+        },
+        {
+          "name": "Washed-Up Tin",
+          "slot": "head",
+          "item_level": 37,
+          "rarity": "rare",
+          "required_level": 34,
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "defense_rating": 7
+          },
+          "armor_type": "mail",
+          "armor_value": 164,
+          "stat_template": "str_physical"
+        }
+      ],
+      "gear_reward_gear_level": 37,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_stroud_book",
+      "title": "The Page at the Back",
+      "giver_npc_id": "ery_mayor",
+      "zone": "erythra",
+      "level_min": 30,
+      "level_max": 34,
+      "prestige": 2,
+      "description": "You'll remember that tally book. The lad who kept it left it on my desk, and there was a page at the back with nothing on it. I've been looking at that page for a good while now. Every other one's got a weight on it.\n\nI've asked him in, and I gave him a pen. I said, 'You write down whatever you like, and I'll read it out at the meeting.' He sat there all afternoon. He's put, 'I'd like to learn to bake.' That's all there is. Well, there's a bakehouse, it's up past the sunk wood, and it's not had a fire in it since my mother's day. There's a stag that's taken it over, and there's drifts that get up when you go near. I'd like that boy to have his bakehouse.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Sunk Wood Stag",
+          "count": 5,
+          "zone": "erythra"
+        },
+        {
+          "type": "kill",
+          "target": "Drift That Got Up",
+          "count": 6,
+          "zone": "erythra"
+        }
+      ],
+      "accept_text": "There's a cat in there as well, I'm told. She can stay.",
+      "turn_in_text": "I've had one of his rolls. It broke a tooth. I told him that it was the best thing I'd eaten all year, and I'd have said so under oath.\n\nI read out the page. Nobody said a word, and then old Mrs. Frayne put her hand up, and she asked whether he'd be wanting any eggs.",
+      "next_quest_id": null,
+      "reward_exp": 6930,
+      "reward_gold": 28800,
+      "unique_item_defs": [
+        {
+          "name": "Roll That Broke a Tooth",
+          "slot": "main_hand",
+          "item_level": 37,
+          "rarity": "rare",
+          "required_level": 34,
+          "weapon_type": "mace_1h",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "defense_rating": 7
+          },
+          "weapon_damage_min": 68,
+          "weapon_damage_max": 92,
+          "attack_speed": 2.6,
+          "stat_template": "str_physical"
+        },
+        {
+          "name": "Baker's First Apron",
+          "slot": "chest",
+          "item_level": 37,
+          "rarity": "rare",
+          "required_level": 34,
+          "primary_stats": {
+            "intellect": 9,
+            "spirit": 9
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_type": "cloth",
+          "armor_value": 60,
+          "stat_template": "spi_healer"
+        },
+        {
+          "name": "The Cat Can Stay",
+          "slot": "ring",
+          "item_level": 37,
+          "rarity": "rare",
+          "required_level": 34,
+          "primary_stats": {
+            "strength": 5,
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "stat_template": "agi_physical"
+        }
+      ],
+      "gear_reward_gear_level": 37,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_mosese_song",
+      "title": "The Work Song",
+      "giver_npc_id": "pw_tide_captain",
+      "zone": "pearlwatch",
+      "level_min": 60,
+      "level_max": 60,
+      "prestige": 1,
+      "description": "When I was a boy in Vava'u, we never pulled a net without singing. My uncle would start it, and you'd come in on the pull. I've been handing out work here for a good few years, and I noticed this week that nobody sings. They work *hard*. They only don't make a sound.\n\nSo I started one. I felt like a fool. Then Nokko came in on the pull, and he's never sung a note in his life, and he's got a voice like a bucket. Now I've got the whole Ring at it! It carries, though, under water. You wouldn't believe how far. The naga scouts have been coming in to listen, and there's a serpent that turns up for the chorus. I'd like to get through it once without anybody being bitten.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Brine Court Scout",
+          "count": 6,
+          "zone": "outer_reef"
+        },
+        {
+          "type": "kill",
+          "target": "Spur Serpent",
+          "count": 5,
+          "zone": "outer_reef"
+        }
+      ],
+      "accept_text": "You come in on 'pull'. You'll know it when you hear it.",
+      "turn_in_text": "We did it all the way to the end, all nine verses. My uncle only ever knew the six. I made up the rest, there's one in there about you.\n\nThe net came up as light as a hat. It was full. I can't explain that to you. He used to say that the song does half of it, and I'd thought it was only a thing that he said.",
+      "next_quest_id": null,
+      "reward_exp": 0,
+      "reward_gold": 57600,
+      "unique_item_defs": [
+        {
+          "name": "Come In on the Pull",
+          "slot": "hands",
+          "item_level": 67,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "strength": 20,
+            "stamina": 25
+          },
+          "secondary_stats": {
+            "defense_rating": 15
+          },
+          "armor_type": "plate",
+          "armor_value": 491,
+          "stat_template": "str_physical"
+        },
+        {
+          "name": "Ninth Verse",
+          "slot": "off_hand",
+          "item_level": 67,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 10,
+            "spirit": 10
+          },
+          "secondary_stats": {
+            "healing_power": 29,
+            "crit_chance_spell": 8
+          },
+          "stat_template": "spi_healer"
+        },
+        {
+          "name": "Net as Light as a Hat",
+          "slot": "back",
+          "item_level": 67,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "strength": 23,
+            "agility": 23
+          },
+          "secondary_stats": {},
+          "armor_type": "cloth",
+          "armor_value": 91,
+          "stat_template": "agi_physical"
+        }
+      ],
+      "gear_reward_gear_level": 67,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_ottilie_yellow",
+      "title": "The Leeward Star's Dinghy",
+      "giver_npc_id": "pw_castaway_captain",
+      "zone": "pearlwatch",
+      "level_min": 60,
+      "level_max": 60,
+      "prestige": 2,
+      "description": "The Leeward Star had a dinghy. She was a rotten little thing, she was painted yellow so you could find her, and she was called *Trevor*, because the second mate lost a bet. I'd counted her with the lost. Well, one of the divers has been wearing a bit of yellow wood round his neck, and he let me have a look at it, and it's got an 'R' on it.\n\nI know what you're thinking. I've got a hull holding up an inn. What do I want with a dinghy? It's that the big ship was the company's. I signed for her. But I rowed that dinghy myself on a Sunday, round and round the harbor in Cairns with my niece in the front, eating chips. I'd like as much of it as there is.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sa_driftwood",
+          "count": 9
+        },
+        {
+          "type": "kill",
+          "target": "Wreck Lurker",
+          "count": 5,
+          "zone": "outer_reef"
+        }
+      ],
+      "accept_text": "If it's yellow, it's him.",
+      "turn_in_text": "That's the 'T', and that's most of the 'V'. That's all of him that matters. Give me a week, some pitch, and a bit of quiet.\n\nI've promised the first ride to one of the little Oaren. She wants to sit in the front. She asked me what chips are, and I've been thinking about how to put it ever since.",
+      "next_quest_id": null,
+      "reward_exp": 0,
+      "reward_gold": 57600,
+      "unique_item_defs": [
+        {
+          "name": "Most of the 'V'",
+          "slot": "off_hand",
+          "item_level": 67,
+          "rarity": "rare",
+          "required_level": 60,
+          "weapon_type": "shield",
+          "primary_stats": {
+            "stamina": 31
+          },
+          "armor_value": 920,
+          "block_value": 107,
+          "stat_template": "str_physical",
+          "secondary_stats": {
+            "defense_rating": 24
+          }
+        },
+        {
+          "name": "Second Mate's Lost Bet",
+          "slot": "ring",
+          "item_level": 67,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "strength": 16,
+            "agility": 16
+          },
+          "secondary_stats": {
+            "attack_power": 28,
+            "haste": 9
+          },
+          "stat_template": "agi_physical"
+        },
+        {
+          "name": "Pitch, and a Bit of Quiet",
+          "slot": "hands",
+          "item_level": 67,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 20,
+            "stamina": 20
+          },
+          "secondary_stats": {
+            "spell_power": 25
+          },
+          "armor_type": "cloth",
+          "armor_value": 102,
+          "stat_template": "int_caster"
+        }
+      ],
+      "gear_reward_gear_level": 67,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_pocket_quiet",
+      "title": "A Rivet for the Next One",
+      "giver_npc_id": "bm_tf_goblin_riveter",
+      "zone": "bellmoor",
+      "level_min": 60,
+      "level_max": 60,
+      "prestige": 1,
+      "description": "I'm building another bell. It's not because we need one! It's because I had some brass left over, and I lay there looking at it, and I thought, Pocket, you've only ever built things in a hurry with water coming in. What would you do if you had all the time in the world?\n\nIt's going to have a *window seat*. It's going to have a shelf. The Oaren keep swimming by, and they glow at it. I'm doing every rivet twice. I've lost a couple of dozen, though, they go off down the holdfast in the night, there's crawlers that chew on them. I don't know why. I had a go at chewing one myself, and I couldn't see it.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sa_bell_rivet",
+          "count": 9
+        },
+        {
+          "type": "kill",
+          "target": "Brine Court Myrmidon",
+          "count": 5,
+          "zone": "holdfasts"
+        }
+      ],
+      "accept_text": "Take your time! I've never said that to anybody before. Isn't it nice?",
+      "turn_in_text": "That's the last of them in. Come and sit in it. You go there, and I'll go here, and there's a cushion.\n\nYou see that? That's the whole of the kelp, with the light coming down through it. I've been here for all these years, and I'd only ever seen the inside of a leak.",
+      "next_quest_id": null,
+      "reward_exp": 0,
+      "reward_gold": 57600,
+      "unique_item_defs": [
+        {
+          "name": "Riveted Twice",
+          "slot": "chest",
+          "item_level": 67,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "strength": 28,
+            "stamina": 37
+          },
+          "secondary_stats": {
+            "defense_rating": 22
+          },
+          "armor_type": "plate",
+          "armor_value": 710,
+          "stat_template": "str_physical"
+        },
+        {
+          "name": "Cushion With a View",
+          "slot": "back",
+          "item_level": 67,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 10,
+            "spirit": 10
+          },
+          "secondary_stats": {
+            "healing_power": 42
+          },
+          "armor_type": "cloth",
+          "armor_value": 91,
+          "stat_template": "spi_healer"
+        },
+        {
+          "name": "All the Time in the World",
+          "slot": "neck",
+          "item_level": 67,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 18,
+            "stamina": 18
+          },
+          "secondary_stats": {
+            "spell_power": 23
+          },
+          "stat_template": "int_caster"
+        }
+      ],
+      "gear_reward_gear_level": 67,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_mourner_first",
+      "title": "Somebody Who Came Back",
+      "giver_npc_id": "lg_mourner",
+      "zone": "lastglow",
+      "level_min": 60,
+      "level_max": 60,
+      "prestige": 3,
+      "description": "We come to the Steps to grieve the ones that the deep took. I've dimmed my light for four hundred. Last night I was dimming it for a boy called Ossu, who went down the ledges in the spring, and somebody sat down next to me and dimmed theirs as well. I didn't look round, because you don't. After a while they said, 'Who's it for?' and I told them.\n\nHe said, 'That's me.' He'd been in a hole for nine months, eating snails. We haven't got any rite for that. In all the time that there's been a Chief Mourner, nobody's ever come back. I looked it up. He says that there's others, farther along, and that they're keeping their lights down because of what's out there. I'd like to go and tell them that they can put them up.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Trench Horror",
+          "count": 6,
+          "zone": "lantern_trench"
+        },
+        {
+          "type": "fetch",
+          "target": "sa_sea_glass",
+          "count": 6
+        }
+      ],
+      "accept_text": "You may talk, on this one. I think that you're allowed to talk.",
+      "turn_in_text": "There were three. We sat on the Steps, and I'd no idea what to do, so I turned my light all the way up. You've never seen it like that. Neither had I. Everybody on the Steps turned round.\n\nThen they all did it. You'll have seen it from the surface, I should think. I'm going to write it down as a rite. I don't know what I'm going to call it.",
+      "next_quest_id": null,
+      "reward_exp": 0,
+      "reward_gold": 57600,
+      "unique_item_defs": [
+        {
+          "name": "All the Way Up",
+          "slot": "off_hand",
+          "item_level": 67,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 13,
+            "spirit": 13
+          },
+          "secondary_stats": {
+            "healing_power": 36
+          },
+          "stat_template": "spi_healer"
+        },
+        {
+          "name": "Nine Months of Snails",
+          "slot": "waist",
+          "item_level": 67,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "strength": 25,
+            "agility": 25
+          },
+          "secondary_stats": {},
+          "armor_type": "leather",
+          "armor_value": 204,
+          "stat_template": "agi_physical"
+        },
+        {
+          "name": "Rite With No Name",
+          "slot": "neck",
+          "item_level": 67,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 12,
+            "stamina": 12
+          },
+          "secondary_stats": {
+            "spell_power": 30,
+            "crit_chance_spell": 8
+          },
+          "stat_template": "int_caster"
+        }
+      ],
+      "gear_reward_gear_level": 67,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_bakar_fish",
+      "title": "The Fish That He Owes Money",
+      "giver_npc_id": "pw_net_mender",
+      "zone": "pearlwatch",
+      "level_min": 60,
+      "level_max": 60,
+      "prestige": 2,
+      "description": "It came back. It was that fish, the one with a light on a stalk, that looked at me like I owed it money. I had it up in the net again on Monday, and it was the same one, it'd got the same nick in its lip. We looked at each other. I'm eighty-one years old. I've met a great many people who I liked less.\n\nI put it back. On Tuesday, it was there again. So I've been thinking, and I believe that it *wants* to come up. It likes the look of us. I've made it a little basket, with a stone in it, and it sits there in the shallow end and it watches me do the nets. It'll only stay for an hour, because the murlocs go for the light. They think that it's a pearl.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Pearlthief Murloc",
+          "count": 7,
+          "zone": "pearl_lagoon"
+        },
+        {
+          "type": "kill",
+          "target": "Lagoon Jelly",
+          "count": 5,
+          "zone": "pearl_lagoon"
+        }
+      ],
+      "accept_text": "Her name's Imelda. I don't know that she's a she.",
+      "turn_in_text": "She stayed all afternoon. I told her about my wife, and about the typhoon, and about the time that I met the bishop. She'd put her light down low, like you do when you're listening.\n\nWhen I'd finished, she turned it up, once, like that, and she went home. I think that we're square.",
+      "next_quest_id": null,
+      "reward_exp": 0,
+      "reward_gold": 57600,
+      "unique_item_defs": [
+        {
+          "name": "The Nick in Her Lip",
+          "slot": "ring",
+          "item_level": 67,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "strength": 14,
+            "agility": 14
+          },
+          "secondary_stats": {
+            "attack_power": 25,
+            "crit_chance_physical": 7
+          },
+          "stat_template": "agi_physical"
+        },
+        {
+          "name": "Light, Turned Down Low",
+          "slot": "off_hand",
+          "item_level": 67,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 10,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "spell_power": 24,
+            "crit_chance_spell": 7
+          },
+          "stat_template": "int_caster"
+        },
+        {
+          "name": "Bakar's Patched Net",
+          "slot": "legs",
+          "item_level": 67,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "strength": 28,
+            "stamina": 37
+          },
+          "secondary_stats": {
+            "defense_rating": 22
+          },
+          "armor_type": "mail",
+          "armor_value": 473,
+          "stat_template": "str_physical"
+        }
+      ],
+      "gear_reward_gear_level": 67,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sa_rangi_star",
+      "title": "Swell From the North",
+      "giver_npc_id": "kb_diver_rangi",
+      "zone": "bellmoor",
+      "level_min": 60,
+      "level_max": 60,
+      "prestige": 3,
+      "description": "You steer by the swell. You lie down in the bottom of the waka, and you feel it come through the hull, and there's one from the south and there's one from the east, and where they cross tells you where you are. My koro taught me that when I was six. I've lain down in this kelp every night for years, and I've felt nothing I knew.\n\nLast night there was one. It's long, and it's slow, and it comes in under everything. I know that swell, bro. That's the one from home. I don't mean that it's *there*, I'm not daft. I mean that there's somewhere out past all of this where the water's got the same shape. I want to lie still for one whole night, and get a line on it. I'd need the jellies out of the way, and that Queen's been drifting right over my spot.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bladder Jelly",
+          "count": 6,
+          "zone": "sunlit_canopy"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Drifting Queen",
+          "count": 1,
+          "zone": "sunlit_canopy"
+        }
+      ],
+      "accept_text": "I'll be lying on my back with my eyes shut. I'll be working. Tell anybody who asks.",
+      "turn_in_text": "I've got it. It's a bit north of where the sun comes up, and it's *far*. It's months away. I carved it into the paddle, so that I can't lose it.\n\nI'm not off yet. There's this lot to look after. But you ought to know which way it is, eh? You sleep different, once you know which way it is.",
+      "next_quest_id": null,
+      "reward_exp": 0,
+      "reward_gold": 57600,
+      "unique_item_defs": [
+        {
+          "name": "Paddle With a Line on It",
+          "slot": "two_hand",
+          "item_level": 67,
+          "rarity": "rare",
+          "required_level": 60,
+          "weapon_type": "staff",
+          "primary_stats": {
+            "intellect": 55,
+            "stamina": 55
+          },
+          "secondary_stats": {
+            "spell_power": 71
+          },
+          "weapon_damage_min": 83,
+          "weapon_damage_max": 113,
+          "attack_speed": 3.2,
+          "stat_template": "int_caster"
+        },
+        {
+          "name": "Which Way It Is",
+          "slot": "neck",
+          "item_level": 67,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 13,
+            "spirit": 13
+          },
+          "secondary_stats": {
+            "healing_power": 36,
+            "haste": 9
+          },
+          "stat_template": "spi_healer"
+        },
+        {
+          "name": "Where They Cross",
+          "slot": "waist",
+          "item_level": 67,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "strength": 16,
+            "agility": 16
+          },
+          "secondary_stats": {
+            "attack_power": 28,
+            "crit_chance_physical": 8
+          },
+          "armor_type": "leather",
+          "armor_value": 204,
+          "stat_template": "agi_physical"
+        }
+      ],
+      "gear_reward_gear_level": 67,
+      "gear_reward_rarity": "rare"
+    }
+  ]
+}

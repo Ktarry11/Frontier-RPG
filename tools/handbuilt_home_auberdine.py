@@ -44,7 +44,7 @@ def dress(L):
     # ---- Lampside
     K.put(L, [("mg_elf_inn", 62, 14, 12), ("mg_elf_house", 80, 24, 10), ("mg_elf_cottage", 108, 38, 8), ("mg_elf_cottage", 56, 30, 8), ("ash_moon_well", 70, 36, 5), ("ash_elf_forge", 90, 34, 4), ("ps_elven_lamp_post", 74, 42, 5), ("ps_elven_lamp_post", 64, 24, 5), ("ash_herb_rack", 70, 24, 3)], road_ok=True, nudge=5)
     # ---- the square and the pier
-    K.put(L, [("ash_elune_statue", 84, 56, 6), ("ps_elven_lamp_post", 76, 54, 5), ("ps_elven_lamp_post", 94, 54, 5), ("ash_market_stall", 97, 65, 5), ("ip_bench", 78, 66, 3), ("ash_signal_horn", 36, 57, 5), ("fm_small_boat", 50, 68, 4), ("fm_crossing_boat", 28, 50, 8), ("stv_barrel_stack", 58, 57, 3), ("sn_rope_coil", 48, 63, 2), ("dh_street_lamp", 44, 57, 4), ("dh_street_lamp", 62, 64, 4)], nudge=4)
+    K.put(L, [("ash_elune_statue", 84, 56, 6), ("ps_elven_lamp_post", 76, 54, 5), ("ps_elven_lamp_post", 94, 54, 5), ("ash_market_stall", 97, 65, 5), ("ip_bench", 78, 66, 3), ("ash_signal_horn", 36, 57, 5), ("fm_small_boat", 50, 68, 4), ("stv_barrel_stack", 58, 57, 3), ("sn_rope_coil", 48, 63, 2), ("dh_street_lamp", 44, 57, 4), ("dh_street_lamp", 62, 64, 4)], nudge=4)
     # ---- Little Mercy
     K.put(L, [("bd_dock_house", 74, 80, 10), ("bd_boat_shed", 46, 78, 7), ("ek_fishery_shed", 38, 90, 7), ("bd_boat_shed", 58, 92, 7), ("cs_patched_cottage", 84, 86, 8), ("cs_patched_cottage", 76, 100, 8), ("pw_drying_net", 66, 100, 4), ("pw_lobster_pots", 50, 96, 3), ("stv_fish_net", 44, 86, 3), ("stv_rowboat", 34, 84, 4), ("ip_barrel_stack", 70, 88, 3), ("dh_street_lamp", 78, 90, 4), ("ek_signpost", 82, 72, 3)], road_ok=True, nudge=5)
 

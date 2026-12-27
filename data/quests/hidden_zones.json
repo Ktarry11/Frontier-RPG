@@ -9680,13 +9680,17 @@
           "required_level": 58,
           "weapon_type": "dagger",
           "primary_stats": {
-            "strength": 23,
-            "agility": 23
+            "strength": 16,
+            "agility": 16
           },
           "weapon_damage_min": 116,
           "weapon_damage_max": 157,
           "attack_speed": 1.9,
-          "label": "Dagger (Agi/Crit)"
+          "label": "Dagger (Agi/Crit)",
+          "secondary_stats": {
+            "crit_chance_physical": 10,
+            "hit_rating": 9
+          }
         },
         {
           "name": "Pride Hauberk",
@@ -10233,13 +10237,17 @@
           "required_level": 60,
           "weapon_type": "dagger",
           "primary_stats": {
-            "strength": 26,
-            "agility": 26
+            "strength": 16,
+            "agility": 16
           },
           "weapon_damage_min": 129,
           "weapon_damage_max": 175,
           "attack_speed": 1.7,
-          "label": "Dagger (Agi/Crit)"
+          "label": "Dagger (Agi/Crit)",
+          "secondary_stats": {
+            "attack_power": 28,
+            "crit_chance_physical": 9
+          }
         },
         {
           "name": "Still Wood Leggings",
@@ -11084,11 +11092,12 @@
           "rarity": "rare",
           "required_level": 48,
           "primary_stats": {
-            "spirit": 8,
-            "intellect": 8
+            "spirit": 7,
+            "intellect": 7
           },
           "secondary_stats": {
-            "healing_power": 20
+            "healing_power": 19,
+            "crit_chance_spell": 5
           },
           "label": "Necklace (HP/Spi/Int)",
           "armor_value": 0,
@@ -12416,11 +12425,12 @@
           "rarity": "rare",
           "required_level": 60,
           "primary_stats": {
-            "strength": 18,
-            "stamina": 22
+            "strength": 14,
+            "stamina": 17
           },
           "secondary_stats": {
-            "defense_rating": 9
+            "defense_rating": 16,
+            "dodge_rating": 10
           },
           "armor_type": "plate",
           "armor_value": 413,
@@ -14165,7 +14175,7 @@
             "stamina": 8
           },
           "secondary_stats": {
-            "defense_rating": 4
+            "defense_rating": 5
           },
           "armor_type": "plate",
           "armor_value": 157,
@@ -14393,7 +14403,7 @@
             "stamina": 7
           },
           "secondary_stats": {
-            "defense_rating": 3
+            "defense_rating": 5
           },
           "armor_type": "plate",
           "armor_value": 125,
@@ -14530,7 +14540,7 @@
             "stamina": 9
           },
           "secondary_stats": {
-            "defense_rating": 4
+            "defense_rating": 5
           },
           "weapon_damage_min": 48,
           "weapon_damage_max": 66,
@@ -14772,7 +14782,7 @@
           },
           "secondary_stats": {
             "defense_rating": 6,
-            "dodge_rating": 4
+            "dodge_rating": 5
           },
           "armor_type": "plate",
           "armor_value": 152,
@@ -16151,11 +16161,12 @@
           "rarity": "rare",
           "required_level": 47,
           "primary_stats": {
-            "intellect": 7,
-            "spirit": 7
+            "intellect": 9,
+            "spirit": 9
           },
           "secondary_stats": {
-            "healing_power": 20
+            "healing_power": 16,
+            "haste": 7
           },
           "label": "Necklace (Int/Spi)"
         }
@@ -16681,10 +16692,10 @@
           "weapon_type": "mace_1h",
           "primary_stats": {
             "strength": 4,
-            "stamina": 5
+            "stamina": 4
           },
           "secondary_stats": {
-            "defense_rating": 3
+            "defense_rating": 5
           },
           "weapon_damage_min": 33,
           "weapon_damage_max": 44,
@@ -16774,11 +16785,11 @@
           "rarity": "rare",
           "required_level": 13,
           "primary_stats": {
-            "stamina": 8
+            "stamina": 7
           },
           "secondary_stats": {
             "defense_rating": 5,
-            "dodge_rating": 3
+            "dodge_rating": 5
           },
           "armor_type": "mail",
           "armor_value": 89,
@@ -16975,7 +16986,7 @@
             "stamina": 5
           },
           "secondary_stats": {
-            "defense_rating": 3
+            "defense_rating": 5
           },
           "label": "Necklace (Str/Sta)"
         },
@@ -17207,11 +17218,11 @@
           "rarity": "rare",
           "required_level": 20,
           "primary_stats": {
-            "stamina": 8
+            "stamina": 7
           },
           "secondary_stats": {
             "defense_rating": 5,
-            "dodge_rating": 3
+            "dodge_rating": 5
           },
           "armor_type": "mail",
           "armor_value": 87,
@@ -17300,10 +17311,10 @@
           "required_level": 20,
           "primary_stats": {
             "strength": 5,
-            "stamina": 6
+            "stamina": 5
           },
           "secondary_stats": {
-            "defense_rating": 3
+            "defense_rating": 5
           },
           "label": "Ring (Str/Sta)"
         }
@@ -17422,7 +17433,7 @@
           },
           "secondary_stats": {
             "spell_power": 14,
-            "crit_chance_spell": 4
+            "crit_chance_spell": 5
           },
           "label": "Off-Hand (Int/SP)"
         },
@@ -17454,7 +17465,7 @@
             "stamina": 8
           },
           "secondary_stats": {
-            "defense_rating": 4
+            "defense_rating": 5
           },
           "label": "Necklace (Str/Sta)"
         }
@@ -17602,7 +17613,7 @@
           },
           "secondary_stats": {
             "defense_rating": 6,
-            "dodge_rating": 4
+            "dodge_rating": 5
           },
           "armor_type": "mail",
           "armor_value": 116,
@@ -17955,11 +17966,12 @@
           "rarity": "rare",
           "required_level": 48,
           "primary_stats": {
-            "intellect": 15,
-            "stamina": 15
+            "intellect": 9,
+            "stamina": 9
           },
           "secondary_stats": {
-            "spell_power": 16
+            "spell_power": 24,
+            "crit_chance_spell": 7
           },
           "armor_type": "cloth",
           "armor_value": 72,

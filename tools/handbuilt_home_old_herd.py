@@ -80,7 +80,7 @@ def dress(L):
     # ---- the canyons
     K.put(L, [("sn_rock_arch", 196, 30, 8), ("sn_layered_stack", 180, 42, 6), ("ds_gelkis_totem", 172, 60, 6), ("ds_burial_marker", 206, 48, 5), ("sn_rib_bones", 160, 60, 4), ("ds_kodo_ribcage", 48, 40, 6), ("sn_split_stone", 30, 52, 6), ("ds_spirit_cairn", 72, 60, 4), ("ds_watch_post", 22, 34, 7), ("sn_rock_spire", 62, 44, 6)], nudge=5)
     # ---- the box canyons
-    K.put(L, [("ds_magram_stakes", 176, 100, 4), ("ds_magram_stakes", 190, 106, 4), ("tau_hitching_post", 184, 102, 3), ("sn_cook_fire", 192, 96, 3), ("ds_unclaimed_tent", 196, 90, 6), ("ds_unclaimed_tent", 178, 88, 6), ("sn_toppled_column", 58, 104, 5), ("sn_boulder_red", 36, 104, 5), ("ds_kodo_spine", 68, 74, 4)], nudge=5)
+    K.put(L, [("ds_magram_stakes", 176, 100, 4), ("ds_magram_stakes", 190, 106, 4), ("tau_hitching_post", 184, 102, 3), ("sn_cook_fire", 192, 96, 3), ("ds_unclaimed_tent", 196, 90, 6), ("ds_unclaimed_tent", 178, 88, 6), ("sn_boulder_red", 36, 104, 5), ("ds_kodo_spine", 68, 74, 4)], nudge=5)
     # ---- the Draw
     K.put(L, [("ds_gelkis_stones", 128, 78, 5), ("sn_boulder_red", 100, 78, 4), ("sn_kodo_skull", 122, 104, 3), ("ds_dead_mesquite", 134, 92, 5), ("sn_layered_stack", 96, 108, 6)], nudge=5)
 

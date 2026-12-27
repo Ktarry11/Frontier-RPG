@@ -26,7 +26,7 @@ def main():
     qm = QuestManager()
     npcs = get_ambient_npc_manager().npcs
     town = {nid for nid, n in npcs.items() if n.zone == "crossroads"}
-    givers = {nid: len(qm.quests_by_giver.get(nid, [])) for nid in town if qm.quests_by_giver.get(nid)}
+    givers = {nid: sum(1 for q in qm.quests_by_giver.get(nid, []) if not getattr(qm.quests.get(q, q) if isinstance(q, str) else q, "prestige", 0)) for nid in town if qm.quests_by_giver.get(nid)}
     total = sum(givers.values())
     if len(givers) < 8:
         bad.append(f"only {len(givers)} Crossroads NPCs give a quest")

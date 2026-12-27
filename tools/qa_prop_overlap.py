@@ -66,8 +66,8 @@ def main():
                 bad.append(f"{name}: {PC._name(a)} and {PC._name(b)} share ground ({f:.0%})")
     removed = getattr(zm, "props_cleared_off_props", None)
 
-    # 4
-    if removed is None or not 1 <= removed <= 120:
+    # 4: one map in two, near enough. There were 200 maps when this was a flat 120, and there are over 750 now
+    if removed is None or not 1 <= removed <= len(zm.zones) * 0.6:
         bad.append(f"the pass removed {removed} props across the world")
 
     # 2, 3 - on a made-up map

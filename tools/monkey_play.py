@@ -346,7 +346,7 @@ class Monkey:
             self.frame()
 
     def a_save(self):
-        if self.sm.current_state != self.GS.OVERWORLD:
+        if self.sm.current_state != self.GS.OVERWORLD or getattr(self.sm, 'saving_is_off', False):
             return
         before = self.facts()
         self.trail.append("save and load")

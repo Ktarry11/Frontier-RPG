@@ -47,10 +47,13 @@
       "rarity": "rare",
       "required_level": 52,
       "primary_stats": {
-        "strength": 15,
-        "agility": 15
+        "strength": 10,
+        "agility": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 17,
+        "crit_chance_physical": 5
+      },
       "armor_type": "leather",
       "armor_value": 124,
       "stat_template": "agi_physical",
@@ -368,10 +371,13 @@
       "required_level": 54,
       "weapon_type": "dagger",
       "primary_stats": {
-        "strength": 20,
-        "agility": 20
+        "strength": 12,
+        "agility": 12
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 22,
+        "crit_chance_physical": 6
+      },
       "weapon_damage_min": 99,
       "weapon_damage_max": 135,
       "attack_speed": 1.7,

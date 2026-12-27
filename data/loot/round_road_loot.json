@@ -12,7 +12,7 @@
       },
       "secondary_stats": {
         "defense_rating": 5,
-        "dodge_rating": 3
+        "dodge_rating": 5
       },
       "armor_type": "cloth",
       "armor_value": 26,
@@ -240,11 +240,10 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "stamina": 10
+        "stamina": 13
       },
       "secondary_stats": {
-        "defense_rating": 7,
-        "dodge_rating": 4
+        "defense_rating": 7
       },
       "armor_type": "plate",
       "armor_value": 179,
@@ -298,7 +297,7 @@
       },
       "secondary_stats": {
         "defense_rating": 5,
-        "dodge_rating": 4
+        "dodge_rating": 5
       },
       "armor_type": "plate",
       "armor_value": 147,
@@ -369,7 +368,7 @@
         "stamina": 8
       },
       "secondary_stats": {
-        "defense_rating": 4
+        "defense_rating": 5
       },
       "armor_type": "plate",
       "armor_value": 152,
@@ -468,11 +467,11 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "intellect": 5
+        "intellect": 4
       },
       "secondary_stats": {
-        "spell_power": 12,
-        "crit_chance_spell": 3
+        "spell_power": 11,
+        "crit_chance_spell": 5
       },
       "armor_type": "cloth",
       "armor_value": 31,
@@ -615,11 +614,10 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "stamina": 8
+        "stamina": 9
       },
       "secondary_stats": {
-        "defense_rating": 5,
-        "dodge_rating": 4
+        "defense_rating": 7
       },
       "armor_type": "cloth",
       "armor_value": 29,
@@ -689,10 +687,12 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "strength": 7,
-        "agility": 7
+        "strength": 4,
+        "agility": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 13
+      },
       "armor_type": "leather",
       "armor_value": 61,
       "stat_template": "agi_physical",
@@ -741,11 +741,12 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "strength": 9,
-        "stamina": 11
+        "strength": 7,
+        "stamina": 9
       },
       "secondary_stats": {
-        "defense_rating": 6
+        "defense_rating": 7,
+        "hit_rating": 5
       },
       "armor_type": "mail",
       "armor_value": 147,
@@ -759,11 +760,10 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "intellect": 4
+        "intellect": 6
       },
       "secondary_stats": {
-        "spell_power": 10,
-        "crit_chance_spell": 3
+        "spell_power": 12
       },
       "stat_template": "int_caster",
       "item_id": "rnd_white_hair_cord"

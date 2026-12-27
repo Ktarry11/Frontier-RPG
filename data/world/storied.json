@@ -9136,27 +9136,28 @@
    "weapon_type": null,
    "stat_template": "spi_healer",
    "primary_stats": {
-    "intellect": 10
+    "spirit": 6,
+    "intellect": 5
    },
    "secondary_stats": {
-    "spell_power": 21
+    "healing_power": 26
    },
-   "armor_value": 24,
+   "armor_value": 0,
    "required_level": 28,
    "sell_price": 3075,
    "flavor_text": "It's got nine thousand notches in it, and then there's a gap, and then it starts again from one.",
-   "identity": "caster",
+   "identity": "healer",
    "icon_id": "gear_inv_tome_8",
    "mix": {
-    "intellect": 0.3,
-    "stamina": 0.2,
-    "spell_power": 0.3,
-    "spirit": 0.2
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
    },
    "does": [
-    "cast:stat",
+    "heal:stat",
     "She Lost Count Once",
-    "armor"
+    "spirit"
    ],
    "zone": "Erythra",
    "place": "Emberley",

@@ -177,6 +177,7 @@ def main():
     _places = _json.loads(Path(ROOT, "data/world/world_maps.json").read_text(encoding="utf-8"))["continents"]
     _baked = _json.loads(Path(ROOT, "data/world/world_map_baked.json").read_text(encoding="utf-8"))["continents"]
     bad += [f"world map: {_z} is open country, and it isn't on any continent (place it in data/world/world_maps.json)" for _z in _json.loads(Path(ROOT, "data/world/world_map_baked.json").read_text(encoding="utf-8")).get("not_placed", ["(re-run tools/bake_world_maps.py)"])]
+    _painted = _json.loads(Path(ROOT, "data/world/world_map_painted.json").read_text(encoding="utf-8"))["continents"]
     for _cid, _c in _places.items():
         for _z in list(_c.get("zones", {})) + list(_c.get("below") or {}):
             if _z not in _baked.get(_cid, {}).get("zones", {}):
@@ -187,6 +188,8 @@ def main():
         for _i, (_n1, _x1, _y1, _w1, _h1) in enumerate(_r):
             if _x1 < 0 or _y1 < 0 or _x1 + _w1 > _c["size"][0] or _y1 + _h1 > _c["size"][1]:
                 bad.append(f"world map: {_n1} runs off the edge of {_cid}")
+            if _cid in _painted:                        # a painted continent's one picture (27 Dec 2026): two countries share a border on it, and nothing covers anything
+                continue
             bad += [f"world map: {_n1} and {_n2} are drawn over each other on {_cid}" for (_n2, _x2, _y2, _w2, _h2) in _r[_i + 1:]
                     if min(_x1 + _w1, _x2 + _w2) - max(_x1, _x2) > 4 and min(_y1 + _h1, _y2 + _h2) - max(_y1, _y2) > 4]
     # Every zone's picture on the map screen is of the zone as it is now (tools/bake_zone_maps.py repaints what's changed)

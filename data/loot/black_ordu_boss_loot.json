@@ -482,11 +482,12 @@
       "rarity": "rare",
       "required_level": 57,
       "primary_stats": {
-        "intellect": 9,
-        "spirit": 9
+        "intellect": 7,
+        "spirit": 7
       },
       "secondary_stats": {
-        "healing_power": 23
+        "healing_power": 22,
+        "crit_chance_spell": 6
       },
       "stat_template": "spi_healer",
       "item_id": "bo_signet_of_the_tenth_banner"
@@ -681,10 +682,13 @@
       "rarity": "rare",
       "required_level": 58,
       "primary_stats": {
-        "strength": 17,
-        "agility": 17
+        "strength": 12,
+        "agility": 12
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 23,
+        "haste": 7
+      },
       "armor_type": "leather",
       "armor_value": 144,
       "stat_template": "agi_physical",

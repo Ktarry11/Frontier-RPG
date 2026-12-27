@@ -65,7 +65,7 @@ def dress(L):
     # ---- the Grove
     K.put(L, [("ash_giant_ash_tree", 128, 146, 12), ("ash_sentinel_tent", 108, 146, 6), ("ash_druid_altar", 120, 146, 5), ("ash_herb_rack", 110, 156, 3), ("tau_cook_fire", 116, 154, 4), ("ash_moon_lantern", 126, 157, 4), ("ash_travel_trunks", 104, 152, 3), ("ash_moon_well", 132, 156, 5)], road_ok=True, nudge=5)
     # ---- the river, the spit and the shore
-    K.put(L, [("ash_moon_lantern", 120, 108, 4), ("ek_signpost", 104, 134, 3), ("pl_giant_ribs_c", 36, 158, 8), ("sn_driftwood_salt", 50, 150, 3), ("stv_anchor", 28, 164, 4), ("ab_ship_ribs", 62, 188, 7), ("stv_barrel_stack", 68, 200, 3), ("stv_boat_wreck", 30, 100, 4)], nudge=5)
+    K.put(L, [("ash_moon_lantern", 120, 108, 4), ("ek_signpost", 104, 134, 3), ("pl_giant_ribs_c", 36, 158, 8), ("sn_driftwood_salt", 50, 150, 3), ("stv_anchor", 28, 164, 4), ("stv_barrel_stack", 68, 200, 3)], nudge=5)
     # ---- Blackwood Hollow
     K.put(L, [("ash_furbolg_lodge", 144, 183, 8), ("ash_furbolg_lodge", 160, 198, 8), ("ash_furbolg_bonfire", 153, 190, 5), ("ash_log_pile", 146, 194, 3), ("skull_tusk_cluster", 160, 186, 3)], road_ok=True, nudge=5)
 

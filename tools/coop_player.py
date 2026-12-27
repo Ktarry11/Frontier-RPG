@@ -107,6 +107,7 @@ def _game(name, cls, level, recruits):
     sm.player = Character(name=name, char_class=cls, level=level)
     zm = sm._live_zone_manager()
     sm.save_game = lambda *a, **k: None
+    sm.saving_is_off = True  # the monkeys ask, so they don't call this a refused save
     for n, c in recruits:
         sm.get_party().add_member(Character(name=n, char_class=c, level=level))
     sm.current_state = GameState.OVERWORLD

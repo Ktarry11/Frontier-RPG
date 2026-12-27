@@ -370,6 +370,13 @@ class CharacterCreationScreen(BaseScreen):
         i = looks.index(self.selected_variant) if self.selected_variant in looks else 0
         self.selected_variant = looks[(i + d) % len(looks)]
 
+    def start_fresh(self):
+        """A clean sheet, so that the next character doesn't come out looking like the last one that was made (or half made)."""
+        self.selected_class = self.selected_race_index = self.selected_gender_index = 0
+        self.character_name = ""
+        self._start_touched = False
+        self._sync_gender_buttons()
+
     def _sync_gender_buttons(self):
         """Rebuild gender button rects for whichever race is currently
         selected - race count of gender options isn't fixed (a future
