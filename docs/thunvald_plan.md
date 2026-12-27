@@ -90,7 +90,7 @@ Kept up to date in the same commit as the work. "Built" means that its checks pa
 | Kvernfoss, Haugland, Stenhald | An idea: only what's in the tables above | |
 | The other twelve zones | An idea: only what's in the tables above | |
 | The three doors from the outside | All in, and locked (27 Dec) | the lock, above |
-| A cutscene for each door (Kyle: "I want cutscenes for each") | Wired in. Each one's switched off until its four paintings are there | `docs/thunvald_cutscene_prompts.md` |
+| A cutscene for each door (Kyle: "I want cutscenes for each") | Built (27 Dec), with Kyle's twelve paintings, and a keepsake for each that plays it again | `docs/thunvald_cutscene_prompts.md` |
 | The painted map of Thunvald, mythic wings, callboards, the raids | Not started | |
 
 ## What a zone has before it's called done

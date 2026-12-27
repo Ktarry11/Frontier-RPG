@@ -20,7 +20,7 @@ REGION = {f: ABOVE for f in FLOORS}
 SIZE = {HALL: (196, 178), INSIDE: (124, 130), DEN: (120, 116)}
 DOOR = {HALL: (28, 177), INSIDE: (62, 129), DEN: (60, 115)}
 START = {HALL: (28, 169), INSIDE: (62, 121), DEN: (60, 107)}
-OUTSIDE = {HALL: (238, 36), INSIDE: (124, 88), DEN: (24, 136)}
+OUTSIDE = {HALL: (238, 36), INSIDE: (124, 101), DEN: (24, 136)}
 DESC = {
     HALL: "You go through the gate, and you ought to come out on the other side of it. You don't. It's the same wood, and it's the same snow, but there are tracks in it. There are hundreds, and they've all been going round and round. There's a glow ahead, and somebody's laughing. You can smell bread. It's the first time all day that you've been warm.",
     INSIDE: "It smells of the inside of a cupboard. There's a floor of rings, and they go off in front of you like the ripples when you've dropped a stone in a pond. You walk over somebody's wedding. You walk over a dry summer. A long way off, in the middle, there's something turning the pages.",

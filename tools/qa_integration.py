@@ -146,7 +146,8 @@ def raids(bad):
     ids = {e["id"] for r in raid_runs() for b in r["bosses"] for e in dropped.get(b, ())}
     if ids != set(A.RAID_MOUNT_IDS):
         bad.append(f"5. the raid mount achievements count {sorted(set(A.RAID_MOUNT_IDS) ^ ids)} wrongly")
-    runs = [r for r in catalogue() if not r["hidden"] and r["bosses"]]
+    from world.zone_gates import sealed            # a country that hasn't opened keeps quiet about itself (tools/qa_thunvald_gate.py looks at those)
+    runs = [r for r in catalogue() if not r["hidden"] and r["bosses"] and not sealed(r["run"])]
     for r in runs:
         if "dungeon_" + A._slug(r["run"]) not in ach:
             bad.append(f"6. {r['run']} has no achievement")

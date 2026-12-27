@@ -13,7 +13,7 @@ PARENT, DEEPS = LAND, "handbuilt_home_barskog_deeps"
 OPEN = {LAND: "handbuilt_home_barskog"}
 ZONE_LEVELS = {LAND: [60, 60], HALL: [60, 60], INSIDE: [60, 60], DEN: [60, 60]}
 QUEST_MAPS = {}
-REWARD_START = 53
+REWARD_START = 29
 LIFT, QUEST_LIFT = 16, 13            # rares and bosses 76, quests 74 and 75
 
 
@@ -83,14 +83,14 @@ POOLS = {
     "The Stag They've Never Caught": [("Crown of Fourteen Lamps", "head", "of the Restorer", _a("cloth"), H), ("Maul Like a Hoof Coming Down", "two_hand", "of the Champion", _w("mace_2h"), S), ("Leggings of the Near Miss", "legs", "of the Monkey", _a("leather"), A), ("Snow-White Tassets", "waist", "of the Eagle", _a("mail"), Y)],
     "The Green Huntsman": [("Bow With a Light on the Tip", "ranged", "of the Hunt", _w("bow"), A), ("Coat of Everybody's Coats", "chest", "of the Tiger", _a("leather"), A), ("Shield Hung by the Door", "off_hand", "of the Defender", _w("shield"), S), ("Holly-Berry Seal", "ring", "of the Invoker", None, I)],
     "What Puts the Lamps Out": [("Candle-Snuffer", "main_hand", "of the Invoker", _w("mace_1h"), I), ("Shoulders Nobody Saw", "shoulder", "of the Tiger", _a("leather"), A), ("Bracers of No Sound at All", "wrist", "of the Defender", _a("plate"), S), ("Last Inch of Wick", "neck", "of the Eagle", None, X)],
-    "The Worm Who's Read Every Ring": [("Ring Number Nine Hundred", "ring", "of the Monkey", None, A), ("Heartwood Hafted Axe", "two_hand", "of the Champion", _w("axe_2h"), S), ("Page Made of Bark", "off_hand", "of the Restorer", None, H), ("Bore-Hole Bracers", "wrist", "of the Hunt", _a("mail"), Y)],
+    "The Worm Who's Read Every Ring": [("Ring Number Nine Hundred", "ring", "of the Monkey", None, A), ("Heartwood Hafted Axe", "two_hand", "of the Champion", _w("axe_2h"), S), ("Page Made of Bark", "off_hand", "of the Eagle", None, H), ("Bore-Hole Bracers", "wrist", "of the Hunt", _a("mail"), Y)],
     "The She-Bear Who Was Nearly Asleep": [("Blanket She Was Using", "back", "of the Defender", _a("leather"), S), ("Claw, Trimmed for Winter", "main_hand", "of the Tiger", _w("fist_weapon"), A), ("Mittens the Wrong Way Round", "hands", "of the Prophet", _a("cloth"), H), ("Den-Dark Legplates", "legs", "of the Champion", _a("plate"), S)],
 }
 LORE = {
     HALL: "You'll not find it in the daytime. There's a gate there, between two trees, and you can walk round it. But if you're out after the lamps are lit, and it's gone quiet, then there's a light on the other side, and somebody's laughing. It's a long hall with a fire down the middle. There's a place laid at the table, and it's got your name on it. They've spelled it wrong.",
     INSIDE: "She came down in the autumn, all in one night, and nobody'd touched her. She was nine hundred years old. You can walk up the middle of her now. The rings go by on both sides like the pages in a book, there's a fat year and a thin year, and there's one that's gone black. Something's in there ahead of you, and it's reading.",
     DEN: "It's warm in there. That's the first thing. There's breath hanging on the roof of it, and it freezes, and it drops on you. Everything that sleeps through the winter has got in here together, and there's been an agreement about it for longer than anybody can remember. Nobody eats anybody until the spring. You weren't there when they agreed it.",
-    "The First Hound": "She was only a farm dog. She went out one night to look for a boy, and she found him, and by then she didn't know the way back either. So she kept hold of his sleeve, and she waited. Somebody came along with a horn. She's found four hundred and eleven of them since then. She's never once bitten anybody. It's only that she won't let go.",
+    "The First Hound": "She was only a farm dog. She went out one night to look for a boy, and she found him, and by then she didn't know the way back either. So she kept hold of his sleeve, and she waited. Somebody came along with a horn. She's found four hundred and eleven of them since then. She's never bitten anybody. It's only that she won't let go.",
     "The Man Who Blows the Horn": "You blow it so that they'll know which way to walk. That's all that it's for. He's stood at the edge of every village in this wood, and he's blown it as loud as he could, and every time he's heard the bolts go across. He's thought about changing the tune.",
     "Three Who Came In Together": "There were three of them, and one lantern. They'd each thought that one of the other two knew the way. They've been arguing about it for a hundred and sixty years, and they've never let go of each other's hands. They'll all tell you about it. You'd better sit down.",
     "The Stag They've Never Caught": "They don't want to catch him. He's got a light on every point, and he's always just a bit ahead, and if you follow him then you get somewhere. It's just that he goes so fast. They've been trying to ask him to slow down.",
