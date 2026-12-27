@@ -65,6 +65,8 @@ def main():
     hero = Character("Hero", "Mage", 60)
     hero.party_role = "dps"
     hero.prestige_level = 25                             # some of the doors want somebody who's been round before
+    from world import raid_tiers
+    raid_tiers.beaten = lambda *_a: True                 # and Thunvald's want the Fallen Bluff beaten on Unbound (tools/qa_thunvald_gate.py checks that)
     party = Party(hero)
     with contextlib.redirect_stdout(io.StringIO()):
         zm = ZoneManager()

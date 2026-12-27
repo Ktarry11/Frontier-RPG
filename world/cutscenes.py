@@ -23,6 +23,7 @@ after): the Cloudbreak's mural, whole and then broken open (ui/tilemap_renderer.
 CS = "assets/ui/cutscenes/crown/"
 ML = "assets/ui/cutscenes/mulgore_lookout/"
 MA = "assets/ui/cutscenes/mulgore_across/"
+TV = "assets/ui/cutscenes/thunvald/"
 CUTSCENES = {
     "crown": dict(
         shots=[
@@ -59,7 +60,37 @@ CUTSCENES = {
         ],
         then=None,
     ),
+    # THUNVALD'S THREE WAYS IN (docs/thunvald_cutscene_prompts.md; Kyle, 27 Dec 2026: "I want cutscenes for each"). Each plays the first time that you go that way, and it leaves you where the door does.
+    "thunvald_hook": dict(
+        shots=[
+            (TV + "th1_the_skiff.webp", 5.0, (0.0, 0.05, 0.85, 0.85), (0.15, 0.10, 0.85, 0.85), {}),
+            (TV + "th2_the_hook.webp", 6.0, (0.05, 0.30, 0.7, 0.7), (0.0, 0.0, 1.0, 1.0), {}),
+            (TV + "th3_hauled.webp", 4.0, (0.05, 0.12, 0.88, 0.88), (0.05, 0.0, 0.88, 0.88), {"shake": True}),
+            (TV + "th4_the_rail.webp", 7.0, (0.15, 0.25, 0.7, 0.7), (0.0, 0.0, 1.0, 1.0), {}),
+        ],
+        then=None,
+    ),
+    "thunvald_zeppelin": dict(
+        shots=[
+            (TV + "tz1_casting_off.webp", 5.0, (0.0, 0.1, 0.85, 0.85), (0.15, 0.05, 0.85, 0.85), {}),
+            (TV + "tz2_the_storm.webp", 5.0, (0.1, 0.1, 0.8, 0.8), (0.0, 0.0, 1.0, 1.0), {"shake": True}),
+            (TV + "tz3_going_down.webp", 4.0, (0.0, 0.0, 0.9, 0.9), (0.15, 0.15, 0.8, 0.8), {"shake": True}),
+            (TV + "tz4_the_field.webp", 8.0, (0.1, 0.3, 0.7, 0.7), (0.0, 0.0, 1.0, 1.0), {}),
+        ],
+        then=None,
+    ),
+    "thunvald_stair": dict(
+        shots=[
+            (TV + "ts1_the_first_step.webp", 5.0, (0.1, 0.2, 0.8, 0.8), (0.0, 0.0, 1.0, 1.0), {}),
+            (TV + "ts2_above_the_cloud.webp", 6.0, (0.0, 0.15, 0.8, 0.8), (0.2, 0.0, 0.8, 0.8), {}),
+            (TV + "ts3_the_pines.webp", 6.0, (0.1, 0.25, 0.75, 0.75), (0.1, 0.0, 0.8, 0.8), {}),
+            (TV + "ts4_the_gate.webp", 7.0, (0.0, 0.0, 1.0, 1.0), (0.2, 0.2, 0.65, 0.65), {}),
+        ],
+        then=None,
+    ),
 }
+#: a cutscene for going through a door, the first time: (from, to) -> its id. on_arrive() plays it.
+WAYS_IN = {("Aurelion", "Skarhavn"): "thunvald_hook", ("Durotar", "Sunnavang"): "thunvald_zeppelin", ("Hinterlands West", "Barskog"): "thunvald_stair"}
 
 #: cutscene id -> the Collection keepsake that plays it again (docs/crown_cutscene.md, "Watching it again"): the account
 #: learns it the first time any character sees the cutscene
@@ -127,6 +158,15 @@ class CutsceneManager:
                 _learn_keepsake(cid)
                 return cid
         return None
+
+    def on_arrive(self, came_from, zone_name):
+        """You've just gone through a door. Returns a cutscene id the first time that it's one of WAYS_IN, once its paintings are there."""
+        cid = WAYS_IN.get((came_from, zone_name))
+        if not cid or cid in self.seen or not _ready(cid):
+            return None
+        self.seen.add(cid)
+        _learn_keepsake(cid)
+        return cid
 
     def shown(self, lm):
         hide = lm.get("cutscene_hide")

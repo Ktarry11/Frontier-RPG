@@ -673,6 +673,8 @@ class OverworldScreen(BaseScreen):
                         self.heroic_door = dest
                     else:
                         self.zone_manager.try_use_portal()
+                        if self._play_pending_cutscene():       # a way in with a cutscene of its own (world/cutscenes.WAYS_IN)
+                            return
         
         if event.type == pygame.KEYUP:
             # Release keys for continuous movement
@@ -801,6 +803,18 @@ class OverworldScreen(BaseScreen):
                 self.renderer.draw_text(screen, blurb, (r.x + 14, r.y + 26), font_size=14, color=(160, 165, 180))
                 self.mount_picker_rects.append((r, m["id"]))
             y += row_h
+
+    def _play_pending_cutscene(self):
+        """Hand the screen over to a cutscene that's just been set off (world/cutscenes.py). True if there was one."""
+        cs = getattr(self.zone_manager, "pending_cutscene", None)
+        if not cs:
+            return False
+        self.zone_manager.pending_cutscene = None
+        for k in self.keys_pressed:
+            self.keys_pressed[k] = False
+        self.state_manager.zone_manager = self.zone_manager
+        self.state_manager.transition_to(GameState.CUTSCENE, current_cutscene=cs)
+        return True
 
     def _use_hearth(self):
         """Teleport to the innkeeper bind. Works anywhere off cooldown, caves and dungeons too."""
@@ -2297,13 +2311,7 @@ class OverworldScreen(BaseScreen):
                     self.zone_manager.last_secret_found = None
                     self._notify(found, (230, 200, 120))
                 # a cutscene's trigger (world/cutscenes.py): hand the screen over to it
-                cs = getattr(self.zone_manager, "pending_cutscene", None)
-                if cs:
-                    self.zone_manager.pending_cutscene = None
-                    for k in self.keys_pressed:
-                        self.keys_pressed[k] = False
-                    self.state_manager.zone_manager = self.zone_manager
-                    self.state_manager.transition_to(GameState.CUTSCENE, current_cutscene=cs)
+                if self._play_pending_cutscene():
                     return
                 self.seconds_since_last_move = 0.0
 

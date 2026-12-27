@@ -42,3 +42,16 @@ def steppe(**over):
 
 STEPPE_TREES = {"big": [_T("th_wind_pine", 9)], "mid": [_T("th_wind_pine", 6), _T("asp_grass_tussock", 3)], "small": [_T("asp_grass_tussock", 3), _T("sn_dead_shrub", 3)], "woods": [_T("th_wind_pine", 10), _T("th_wind_pine", 8)]}
 STEPPE_CLUTTER = [(0.020, 18, "asp_grass_tussock", 2, K.where("asp_grass_tussock")), (0.002, 27, "sn_dead_shrub", 2, K.where("sn_dead_shrub"))]
+
+
+def farm(**over):
+    """Sunnavang: stubble and clover, plowed earth, and hedges that are cliffs."""
+    s = dict(forest_floor=g("stubble", 1.02, .95), forest_grass=g("clover", 1.06), fern_floor=g("stubble", 1.08, .9), root_earth=g("plowed", 1.0), needle_mulch=g("stubble", .94), bluebell=g("flower_turf", 1.02), road_centre=g("rutted_path", 1.05), road_edge=g("plowed", .95),
+             lake_shallow=g("reeds", 1.02), lake_deep=("feralas/ground/fe_sea_mid.png", .92, .8, (.96, 1.02, .98)), stream_bed=g("river_stones", .95), lake_mud=g("peat_bog", .95), beach=g("clover", .9), wet_sand=g("peat_bog", 1.0),
+             rocky_ground=g("stubble", .98), canopy=g("gold_grass", .74, 1.0, (1.06, .98, .72)), cliff_a=g("root_moss", .92, .95), cliff_b=g("root_moss", .74))
+    s.update(over)
+    return K.sheet(**s)
+
+
+FARM_TREES = {"big": [_T("cs_sky_wheat", 11), _T("cs_sky_wheat", 12)], "mid": [_T("cs_sky_wheat", 8), _T("asp_grass_tussock", 3)], "small": [_T("asp_grass_tussock", 3), _T("th_barley_sheaf", 5)], "woods": [_T("cs_sky_wheat", 12), _T("cs_sky_wheat", 13), _T("cs_sky_wheat", 10)]}
+FARM_CLUTTER = [(0.012, 18, "asp_grass_tussock", 2, K.where("asp_grass_tussock"))]

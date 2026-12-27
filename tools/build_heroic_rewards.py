@@ -644,7 +644,7 @@ ICON_PINS = {"hb_hand_of_the_queen": "gear_inv_gauntlets_15", "hb_admirals_long_
 SEA_ICON = {"The Heart Below": "gear_epic_hx_hide_of_the_oldest_herd"}
 
 HEROIC_ONLY = {
-    "What He'd Rather You Didn't Know": ("vdm_looked_after", "Shade Enough for Two", "back", "armor", None, "bulwark",
+    "What He'd Rather You Didn't Know": ("vdm_looked_after", "Shade Enough for Two", "back", "armor", None, "tank_block",
                                          "It's cut a good deal too wide for one person. That was on purpose.", "gear_epic_hx_reserve_cloak_1"),
     "Hraudung, Who Wouldn't Turn Back": ("skv_way_enough", "Way Enough", "back", "armor", None, "haste_caster",
                                          "Ninety men have had a corner of it. You put it round somebody when they've come far enough, and they're too tired to say so.", "gear_epic_hx_reserve_cloak_2"),

@@ -1247,7 +1247,12 @@ class ZoneManager:
             return False
 
         dest_zone, spawn_x, spawn_y = destination
-        return self.transition_to_zone(dest_zone, spawn_x, spawn_y)
+        came_from = self.current_zone.name
+        went = self.transition_to_zone(dest_zone, spawn_x, spawn_y)
+        if went:
+            from world.cutscenes import get_cutscenes
+            self.pending_cutscene = get_cutscenes().on_arrive(came_from, dest_zone) or getattr(self, "pending_cutscene", None)
+        return went
 
     def get_vendor_at_location(self):
         """Check if there's a vendor NPC at the player's current location."""
