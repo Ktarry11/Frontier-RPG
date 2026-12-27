@@ -50,6 +50,8 @@ def findings(shot=None):
     gen = LootGenerator()
     it = gen.generate_armor_piece(slot="chest", armor_type="leather", stat_template="agi_physical", item_level=66,
                                   rarity="rare")
+    while "spirit" in it.primary_stats:              # a suffix with spirit on it ("of the Wolf") makes it a healer's piece too, and fairly so
+        it = gen.generate_armor_piece(slot="chest", armor_type="leather", stat_template="agi_physical", item_level=66, rarity="rare")
     other = gen.generate_armor_piece(slot="legs", armor_type="leather", stat_template="agi_physical", item_level=66,
                                      rarity="rare")
     player.known_professions = ["leatherworking"]
