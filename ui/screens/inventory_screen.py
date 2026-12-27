@@ -1560,33 +1560,6 @@ class InventoryScreen(BaseScreen):
                 return bag.inventory[shown[i]]
         return None
 
-    def _armor_reduction_note(self, item):
-        """
-        " (+1.8% phys reduction)" for an armor piece - how much this specific
-        item is actually worth, computed as the DIFFERENCE the piece makes at
-        the player's current armor rather than the piece's value in isolation.
-        Armor has diminishing returns, so a flat "12 armor = X%" would be a
-        lie that gets worse the more armor you already have.
-        """
-        if not item.armor_value:
-            return ""
-        # The "wearer" is the subject, not necessarily the player - otherwise
-        # a companion's armor tooltip quotes the player's mitigation curve.
-        player = self._get_subject()
-        if not player:
-            return ""
-        from entities.character import Character
-
-        current = player.armor
-        equipped = player.equipment.get_equipped(item.slot)
-        # Compare like for like: swapping, not stacking.
-        base = current - (equipped.armor_value if equipped else 0)
-        # Against something the character's own level - the same question the stat sheet's
-        # reduction figure answers - on the player armour curve.
-        gain = (Character.armor_mitigation_from(base + item.armor_value, player.level)
-                - Character.armor_mitigation_from(base, player.level)) * 100.0
-        return f"  ({gain:+.1f}% phys reduction)"
-
     def _draw_recipe_scroll_tooltip(self, screen, item, mouse_pos):
         """WoW-style recipe scroll tooltip. Kyle, 10 Nov: "patterns should show what they
         craft, what is needed to learn them... what level they are."
@@ -1766,7 +1739,7 @@ class InventoryScreen(BaseScreen):
         if getattr(item, "bag_capacity", 0):
             lines.append(f"{item.bag_capacity} Slot Bag")
         if item.armor_value:
-            lines.append(f"Armor: {item.armor_value}{self._armor_reduction_note(item)}")
+            lines.append(f"Armor: {item.armor_value}")
         if item.weapon_damage_max > 0:
             # A fitted attachment's bonus is already baked into these numbers
             # (attachment_manager.attach adds it at fit time), so it is named
@@ -1786,7 +1759,7 @@ class InventoryScreen(BaseScreen):
             lines.append(f"+{value} {stat.replace('_', ' ').title()}")
         from entities.power_scale import item_stat_line
         for stat, value in item.secondary_stats.items():
-            lines.append(item_stat_line(stat, value, item))
+            lines.append(item_stat_line(stat, value))
         # SOCKETS (world/jewelcrafting.py): each socket in its colour, the gem in it, and the
         # bonus, lit when every gem fits.
         # A gem's line is drawn in the gem's own colour (Kyle, 14 Nov: "a +9 str would be red").

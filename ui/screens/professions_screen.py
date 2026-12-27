@@ -1056,9 +1056,6 @@ class ProfessionsScreen(BaseScreen):
             def _get_subject(_s):
                 return self._get_subject()
 
-            def _armor_reduction_note(_s, it):
-                return InventoryScreen._armor_reduction_note(_s, it)
-
         try:
             InventoryScreen._draw_item_tooltip(_Card(), screen, item, mouse)
         except Exception:

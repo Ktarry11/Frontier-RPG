@@ -101,6 +101,53 @@ def _school_lines(member):
     return lines
 
 
+#: WHERE EACH NUMBER COMES FROM. Kyle, 26 Dec 2026: "if we go to dodge % it will say something like (n agility gives x% dodge. N dodge rating gives x% dodge) - same with crit, haste, regen, etc. Don't make it
+#: confusing or convoluted." One short line for each thing that gives some of it, measured as everything here is, and one for the rest. {the number: the stats that can give it, by the name the pool has for them}
+COMES_FROM = {
+    "dodge": ("agility", "spirit", "strength", "dodge_rating", "dodge", "defense_rating"), "parry": ("strength", "agility", "spirit", "parry_rating", "defense_rating"),
+    "block_chance": ("strength", "block_rating", "defense_rating"), "block_value": ("strength", "block_value"),
+    "crit_chance_physical": ("agility", "strength", "crit_chance_physical"), "crit_chance_spell": ("intellect", "spirit", "crit_chance_spell"), "haste": ("agility", "intellect", "haste"),
+    "attack_power": ("strength", "agility", "attack_power"), "ranged_attack_power": ("agility", "strength", "ranged_attack_power", "attack_power"),
+    "spell_power": ("intellect", "spirit", "spell_power", "healing_power"), "healing_power": ("intellect", "spirit", "healing_power", "spell_power"),
+    "health": ("stamina",), "mana": ("intellect", "spirit"), "mana_per_turn": ("spirit", "intellect", "mp5"), "hp5": ("spirit", "stamina", "hp5"), "armor": ("agility", "stamina"),
+}
+_PRIMARY = ("strength", "agility", "stamina", "intellect", "spirit")
+_KEPT = {}
+
+
+def comes_from(member, key):
+    """["480 Agility gives 9.2%", "210 Dodge Rating gives 6.4%", "Everything else gives 5%"] for one number on the sheet."""
+    eq = getattr(member, "equipment", None)
+    if eq is None:
+        return []
+    pool = eq.get_total_stat_bonuses()
+    sig = (id(member), key, round(_snapshot(member).get(key, 0), 3), tuple(int(getattr(member, f"effective_{s}", 0) or 0) for s in _PRIMARY), tuple(pool.get(s, 0) for s in COMES_FROM.get(key, ())))
+    if _KEPT.get("sig") == sig:                         # it's asked for on every frame the mouse is there
+        return _KEPT["lines"]
+    from entities.power_scale import item_stat_label
+    pct = {k: p for k, _l, p in DERIVED}.get(key, False)
+    total = _snapshot(member).get(key, 0.0)
+    say = (lambda v: f"{round(v, 1):g}%") if pct else (lambda v: f"{int(round(v)):,}")
+    least = max(0.05 if pct else 0.5, total * 0.01)     # nothing that's only a hundredth of it
+    found = []
+    for stat in COMES_FROM.get(key, ()):
+        have = float(getattr(member, f"effective_{stat}", 0) or 0) if stat in _PRIMARY else float(pool.get(stat, 0) or 0)
+        got = gives(member, stat, have).get(key, 0.0) if have > 0 else 0.0
+        if got >= least:
+            found.append((stat, have, got))
+    told = sum(g for _s, _h, g in found)
+    fit = min(1.0, total / told) if told else 1.0       # a stat that a talent multiplies measures a hair over what it gave
+    lines = [f"{int(round(h)):,} {item_stat_label(st)} gives {say(g * fit)}" for st, h, g in found]
+    if total - told * fit >= least:
+        lines.append(f"{'Base, talents and buffs' if lines else 'Your class, talents and buffs'} give {say(total - told)}")
+    _KEPT.update(sig=sig, lines=lines)
+    return lines
+
+
+def _from_lines(member, key):
+    return [("  " + t, "good") for t in comes_from(member, key)]
+
+
 def _pct(member, key):
     return float(getattr(member, key, 0) or 0)
 
@@ -112,43 +159,30 @@ def stat_tooltip(member, stat_id):
         lines = _gives_lines(member, stat_id, label)
         return lines
     if stat_id == "spell_power":
-        return _school_lines(member)
+        return _school_lines(member) + _from_lines(member, "spell_power")
     if stat_id == "healing_power":
         return [(f"Healing Power {int(round(_pct(member, 'healing_power')))}", "title"),
-                ("Adds to every heal and heal over time you cast.", "body")]
+                ("Adds to every heal and heal over time you cast.", "body"), *_from_lines(member, "healing_power")]
     if stat_id in ("attack_power", "ranged_attack_power"):
         name = "Attack Power" if stat_id == "attack_power" else "Ranged Attack Power"
         total = _pct(member, stat_id)
         lines = [(f"{name} {int(round(total))}", "title"),
                  ("Adds to the damage of your weapon attacks and the abilities that use them." if stat_id ==
                   "attack_power" else "Adds to the damage of your bows, guns, crossbows and thrown weapons.", "body")]
-        parts = []
-        for st in ("strength", "agility"):
-            amt = gives(member, st).get(stat_id, 0)
-            if amt > 0:
-                parts.append((f"  {int(round(amt)):,} from {st.title()}", "body"))
-        if parts:
-            lines += parts
-            rest = total - sum(gives(member, st).get(stat_id, 0) for st in ("strength", "agility"))
-            if rest > 0.5:
-                lines.append((f"  {int(round(rest)):,} from gear, talents and buffs", "body"))
+        lines += _from_lines(member, stat_id)
         return lines
     if stat_id in ("crit_chance_physical", "crit_chance_spell"):
         kind = "physical" if stat_id.endswith("physical") else "spell"
         total = _pct(member, stat_id)
-        src = "agility" if kind == "physical" else "intellect"
-        from_stat = gives(member, src).get(stat_id, 0)
         lines = [(f"{'Physical' if kind == 'physical' else 'Spell'} crit {round(total * 100) / 100:g}%", "title"),
                  ("The chance your weapon attacks land a critical strike for extra damage." if kind == "physical"
                   else "The chance your spells land a critical strike: extra damage, and extra healing on a heal.",
                   "body")]
-        if from_stat > 0:
-            lines.append((f"  {round(from_stat * 100) / 100:g}% from {src.title()}", "body"))
-            lines.append((f"  {round((total - from_stat) * 100) / 100:g}% base, gear, talents and buffs", "body"))
+        lines += _from_lines(member, stat_id)
         return lines
     if stat_id == "haste":
         return [(f"Haste {round(_pct(member, 'haste') * 100) / 100:g}%", "title"),
-                ("Your turns come around sooner: the higher it is, the more often you act.", "body")]
+                ("Your turns come around sooner: the higher it is, the more often you act.", "body"), *_from_lines(member, "haste")]
     if stat_id == "armor":
         lines = [(f"Armor {int(round(_pct(member, 'armor'))):,}", "title")]
         with contextlib.suppress(Exception):
@@ -165,13 +199,11 @@ def stat_tooltip(member, stat_id):
                 "block_chance": "The chance to catch a physical attack on your shield, taking your block value "
                                 "less."}[stat_id]
         lines = [(f"{name} {round(_pct(member, stat_id) * 100) / 100:g}%", "title"), (what, "body")]
-        from_agi = gives(member, "agility").get(stat_id, 0)
-        if from_agi > 0:
-            lines.append((f"  {round(from_agi * 100) / 100:g}% from Agility", "body"))
+        lines += _from_lines(member, stat_id)
         return lines
     if stat_id == "block_value":
         return [(f"Block value {int(round(_pct(member, 'block_value')))}", "title"),
-                ("How much damage a blocked attack loses.", "body")]
+                ("How much damage a blocked attack loses.", "body"), *_from_lines(member, "block_value")]
     if stat_id in ("mana_per_turn", "mana_per_turn_casting"):
         lines = [("MP5 (mana per 5)", "title"),
                  ("Mana that comes back every turn. Mana per 5 from gear always counts in full. Spirit's share is smaller "
@@ -180,15 +212,11 @@ def stat_tooltip(member, stat_id):
         with contextlib.suppress(Exception):
             lines.append((f"  {int(round(member.mana_per_turn()))} a turn when you're not casting", "body"))
             lines.append((f"  {int(round(member.mana_per_turn(casting=True)))} a turn while casting", "body"))
-        sp = gives(member, "spirit").get("mana_per_turn", 0)
-        with contextlib.suppress(Exception):
-            sp = min(sp, member.mana_per_turn())
-        if sp > 0:
-            lines.append((f"  {int(round(sp))} of it from Spirit", "good"))
+        lines += _from_lines(member, "mana_per_turn")
         return lines
     if stat_id == "hp5":
         return [("HP5 (health per 5)", "title"), ("Health that comes back every turn, in a fight or out of one.",
-                                               "body")]
+                                               "body"), *_from_lines(member, "hp5")]
     if stat_id == "spell_penetration":
         cap = getattr(member, "SPELL_PEN_USEFUL_MAX", 30)
         per = getattr(member, "SPELL_PEN_PER_RESIST", 2)

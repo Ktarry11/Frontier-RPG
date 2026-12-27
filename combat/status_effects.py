@@ -2118,7 +2118,7 @@ class StatusEffectMixin:
                     try:
                         from entities.character import Character as _C
                         _arm = getattr(self, "armor", 0) or 0
-                        _mit = (_C.armor_mitigation_from(_arm, _lvl) if hasattr(self, "talent_trees")
+                        _mit = (_C.armor_mitigation_from(_arm, _lvl, getattr(self, "_armor_bend", 1.0)) if hasattr(self, "talent_trees")
                                 else _C.mitigation_from(_arm, _lvl))
                         _amount = max(1, int(_amount * (1.0 - _mit)))
                     except Exception:                          # noqa: BLE001
