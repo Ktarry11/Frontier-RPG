@@ -284,11 +284,16 @@ class OverworldScreen(BaseScreen):
             if event.type == pygame.MOUSEBUTTONDOWN:
                 for rect, pick in self.heroic_door_rects:
                     if rect.collidepoint(event.pos):
-                        self._enter_dungeon(pick)
+                        if isinstance(pick, tuple):                 # ("key", -1 or 1): a harder or an easier mythic
+                            self._turn_key(pick[1])
+                        else:
+                            self._enter_dungeon(pick)
                         break
             elif event.type == pygame.KEYDOWN:
                 if event.key == pygame.K_ESCAPE:
                     self.heroic_door = None
+                elif event.key in (pygame.K_LEFT, pygame.K_RIGHT) and any(isinstance(p, tuple) for _r, p in self.heroic_door_rects):
+                    self._turn_key(-1 if event.key == pygame.K_LEFT else 1)
                 elif event.key in (pygame.K_n, pygame.K_1):
                     self._enter_dungeon("normal")
                 elif event.key in (pygame.K_h, pygame.K_2):
@@ -2838,9 +2843,11 @@ class OverworldScreen(BaseScreen):
                 self._notify(msg, (240, 140, 140))
                 return True
             timewalking.leave(party, tm)
-        elif mode == "mythic":
+        elif mode.startswith("mythic"):
             from world import mythic
-            ok, msg = mythic.start(run, heroic.market_clock(party), tm)
+            key = mode.partition("+")[2]
+            mode = "mythic"
+            ok, msg = mythic.start(run, heroic.market_clock(party), tm, key=int(key) if key.isdigit() else None, joining=True)
             if not ok:
                 self._notify(msg, (240, 140, 140))
                 return True
@@ -3263,7 +3270,7 @@ class OverworldScreen(BaseScreen):
             timewalking.leave(party, tm)
         elif pick == "mythic":
             from world import mythic
-            ok, msg = mythic.start(dest[0], heroic.market_clock(party), tm)
+            ok, msg = mythic.start(dest[0], heroic.market_clock(party), tm, key=self._key_picked(dest[0], tm))
             self._notify(msg, (120, 230, 120) if ok else (240, 140, 140), duration=6.0)
             if not ok:
                 return
@@ -3281,6 +3288,19 @@ class OverworldScreen(BaseScreen):
             heroic.leave(tm)
             timewalking.leave(party, tm)
         self.zone_manager.transition_to_zone(dest[0], dest[1], dest[2])
+
+    def _key_picked(self, run, tm):
+        """The key level that the door's set to: the highest that's open, until somebody turns it down (world/mythic.open_keys)."""
+        from world import mythic
+        keys = mythic.open_keys(run, tm)
+        was = self.__dict__.get("_door_key") or (None, None)
+        return was[1] if was[0] == run and was[1] in keys else keys[-1]
+
+    def _turn_key(self, by):
+        from world import mythic
+        run, tm = self.heroic_door[0], self._travel_manager()
+        keys = mythic.open_keys(run, tm)
+        self._door_key = (run, max(keys[0], min(keys[-1], self._key_picked(run, tm) + by)))
 
     def _timewalk_offered(self):
         """True when the dungeon at this door is on today's timewalking (world/timewalking.py)."""
@@ -3310,8 +3330,10 @@ class OverworldScreen(BaseScreen):
         if mythic.has_mythic(zone):
             no = mythic.why_not(zone, clock, tm)
             affixes = mythic.todays(clock)
-            rows.append(("mythic", f"{mythic.label(zone)} (M)", no or f"Stronger than heroic, with a wing and two bosses that aren't there otherwise. Bosses drop "
-                         f"item level {mythic.item_level_for(zone)} and {mythic.CROWNS_PER_BOSS} Frontier Crowns. Once a day.", not no))
+            keys, key = mythic.open_keys(zone, tm), self._key_picked(zone, tm)
+            nxt = f" Beat its wing to open {mythic.label(zone, key + 1)}." if key == keys[-1] and key < mythic.MAX_KEY else ""
+            rows.append(("mythic", f"{mythic.label(zone, key)} (M)", no or f"Stronger than heroic, with a wing and two bosses that aren't there otherwise. Bosses drop "
+                         f"item level {mythic.item_level_for(zone, key)} and {mythic.crowns_for(key)} Frontier Crowns. Once a day.{nxt}", not no))
         if self._timewalk_offered():
             tshut = timewalking.locked_today(zone, clock, tm)
             rows.append(("timewalk", "Timewalking (T)", "You've run it today. It opens again at the next market day." if tshut else
@@ -3333,6 +3355,14 @@ class OverworldScreen(BaseScreen):
         y = box.y + 72
         for (pick, label, _t, on), ls, h in zip(rows, lines, heights):
             r = pygame.Rect(box.x + 24, y + (h - 44) // 2, 176, 44)
+            if pick == "mythic" and on and len(keys) > 1:           # two small ones either side: an easier key, a harder key
+                for by, bx, sign in ((-1, r.x, "-"), (1, r.right - 26, "+")):
+                    b = pygame.Rect(bx, r.y, 26, 44)
+                    can = keys[0] <= key + by <= keys[-1]
+                    self.renderer.draw_button(screen, b, sign, color=colors[pick] if can else (46, 46, 54))
+                    if can:
+                        self.heroic_door_rects.append((b, ("key", by)))
+                r = pygame.Rect(r.x + 28, r.y, 120, 44)
             self.renderer.draw_button(screen, r, label, color=colors[pick] if on else (46, 46, 54))
             if on:
                 self.heroic_door_rects.append((r, pick))

@@ -211,11 +211,21 @@ def raise_item(item, tier):
     was = getattr(item, "raid_tier", None) or "normal"
     if was == tier or tier not in TIERS:
         return False
+    old = item.item_level
+    grow(item, level(old - STEP * index(was), tier))
+    item.raid_tier = None if tier == "normal" else tier
+    from world.jewelcrafting import one_more
+    one_more(item)
+    grow_effects(item)
+    return True
+
+
+def grow(item, to):
+    """Every number on a piece moved to another item level."""
     from entities.item import whole
     from entities.item_budget import gear_level
-    old = item.item_level
-    item.item_level = level(old - STEP * index(was), tier)
-    k = gear_level(item.item_level, item.rarity) / gear_level(old, item.rarity)
+    old, item.item_level = item.item_level, to
+    k = gear_level(to, item.rarity) / gear_level(old, item.rarity)
     for group in ("primary_stats", "secondary_stats"):
         stats = getattr(item, group, None) or {}
         for stat, v in stats.items():
@@ -225,11 +235,6 @@ def raise_item(item, tier):
         v = getattr(item, key, None)
         if v:
             setattr(item, key, max(1, int(round(v * k))))
-    item.raid_tier = None if tier == "normal" else tier
-    from world.jewelcrafting import one_more
-    one_more(item)
-    grow_effects(item)
-    return True
 
 
 def grow_effects(item):

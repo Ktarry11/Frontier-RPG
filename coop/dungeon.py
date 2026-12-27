@@ -229,7 +229,7 @@ class Runs:
                 from world.raid_tiers import of_zone
                 return of_zone(zone, tm=_travel())
             if mythic.active(zone):
-                return "mythic"
+                return f"mythic+{mythic.key_level(zone)}"          # and the key that it's being run at
             if heroic.active(zone):
                 return "heroic"
             if timewalking.active(zone):

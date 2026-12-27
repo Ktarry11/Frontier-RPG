@@ -17,7 +17,10 @@ ITEM_LEVEL, TRASH_ITEM_LEVEL = 73, 70
 #: MYTHIC +1. Kyle, 26 Dec 2026: "Lets make mythic +1 as ilvl 76 and the P1 to P5 have M+1 as base". A dungeon that waits for a prestige has no
 #: plain mythic: its mythic is a +1. {key level: item level}; how much stronger a key level is, is monster_difficulty.json's "mythic_plus", and
 #: the same row is what any other dungeon's +1 will use when keys come
-PLUS_ITEM_LEVEL = {1: 76}
+#: KEYS PAST +1. Kyle, 26 Dec 2026: "So maybe +2 is ilvl 78 and +3 is ilvl 80, and +4 is ilvl82. So then mythics will fall just short of end game raids", and "maybe push mythics to +4".
+#: Beat the last boss of a dungeon's wing at one level and the next one opens there. The rest of the system (past +4) waits for Tier 1.5
+PLUS_ITEM_LEVEL = {1: 76, 2: 78, 3: 80, 4: 82}
+MAX_KEY = max(PLUS_ITEM_LEVEL)
 LEVELS = (ITEM_LEVEL, *PLUS_ITEM_LEVEL.values())
 CROWNS_PER_BOSS = 5
 CROWN = "frontier_crown"
@@ -397,20 +400,75 @@ def run_of_wing(zone_name):
     return _RUNS.get(zone_name)
 
 
-def key_level(zone_name):
+def base_key(zone_name):
     """The lowest key level that this dungeon's mythic runs at: 0, or 1 behind a prestige."""
     from world.heroic import prestige_of
     return 1 if prestige_of(zone_name) else 0
 
 
-def label(zone_name):
+def key_level(zone_name):
+    """The key level here: the one that the run you're on was started at, or else the lowest that this dungeon has."""
+    base = base_key(zone_name)
+    if zone_name and active(zone_name):
+        return max(base, min(MAX_KEY, int(getattr(_tm(), "mythic_key", 0) or 0)))
+    return base
+
+
+def cleared(run, tm=None):
+    """The highest key level that this dungeon's wing has been beaten at, or -1. A clear from before there were keys counts as its lowest."""
+    best = (getattr(_tm(tm), "mythic_keys", None) or {}).get(run)
+    if best is not None:
+        return int(best)
+    from world import atlas
+    d = next((r for r in atlas.catalogue() if r["run"] == run), None)
+    last = (d or {}).get("mythic") or []
+    return base_key(run) if last and atlas.record().has_killed(last[-1], "mythic") else -1
+
+
+def open_keys(run, tm=None):
+    """The key levels that the door offers: the lowest, and then one past the best that's been beaten here."""
+    base = base_key(run)
+    return list(range(base, max(base, min(MAX_KEY, cleared(run, tm) + 1)) + 1))
+
+
+def highest_key(tm=None):
+    """The highest key level beaten anywhere, or 0: what Crowns can raise mythic gear to (world/mythic_raise.py)."""
+    return max([0, *((getattr(_tm(tm), "mythic_keys", None) or {}).values())])
+
+
+def beaten(boss, zone_name, tm=None):
+    """A boss went down on a mythic run. If it's the last one of the wing then the run counts, and the next key opens. -> what to say, or None."""
+    from world import atlas
+    tm = _tm(tm)
+    run = getattr(tm, "mythic_run", None)
+    d = next((r for r in atlas.catalogue() if r["run"] == run), None) if run else None
+    if not d or not d.get("mythic") or d["mythic"][-1] != boss:
+        return None
     k = key_level(zone_name)
+    keys = getattr(tm, "mythic_keys", None)
+    if keys is None:
+        keys = tm.mythic_keys = {}
+    before = highest_key(tm)
+    keys[run] = max(k, int(keys.get(run, -1)))
+    if k >= MAX_KEY:
+        return f"You've beaten {run} on Mythic +{k}. That's as high as the keys go."
+    more = f" Crowns can raise your mythic gear to item level {PLUS_ITEM_LEVEL[k]} now." if k > before else ""
+    return f"Mythic +{k + 1} is open in {run}.{more}"
+
+
+def label(zone_name, key=None):
+    k = key_level(zone_name) if key is None else key
     return f"Mythic +{k}" if k else "Mythic"
 
 
-def item_level_for(zone_name):
+def item_level_for(zone_name, key=None):
     """What a mythic boss drops here: 73, or its key level's."""
-    return PLUS_ITEM_LEVEL.get(key_level(zone_name), ITEM_LEVEL)
+    return PLUS_ITEM_LEVEL.get(key_level(zone_name) if key is None else key, ITEM_LEVEL)
+
+
+def crowns_for(key):
+    """Frontier Crowns a boss: five, and one more for each key level."""
+    return CROWNS_PER_BOSS + int(key or 0)
 
 
 def trash_item_level_for(zone_name):
@@ -453,19 +511,24 @@ def why_not(run, clock, tm=None):
     return None
 
 
-def start(run, clock, tm=None):
-    """Begin a mythic run. -> (ok, message)."""
+def start(run, clock, tm=None, key=None, joining=False):
+    """Begin a mythic run at a key level (the lowest, if it isn't said). joining: at a friend's side, whose key it is. -> (ok, message)."""
     from world.heroic import day_of
     tm = _tm(tm)
     no = why_not(run, clock, tm)
     if no:
         return False, no
+    keys = open_keys(run, tm)
+    key = keys[0] if key is None else int(key)
+    if key not in keys and not (joining and base_key(run) <= key <= MAX_KEY):
+        return False, f"Beat {run} on {label(run, key - 1)} to open {label(run, key)}."
+    tm.mythic_key = key
     if getattr(tm, "mythic_locks", None) is None:
         tm.mythic_locks = {}
     tm.mythic_locks[run] = day_of(clock)
     tm.heroic_run = tm.mythic_run = run
     tm.mythic_affixes = affixes_of(day_of(clock))
-    return True, f"{label(run)} {run}: {names_of(tm.mythic_affixes)}. {WINGS[run]['opened']}"
+    return True, f"{label(run, key)} {run}: {names_of(tm.mythic_affixes)}. {WINGS[run]['opened']}"
 
 
 def active(zone_name=None):
@@ -594,7 +657,9 @@ def door_refusal(zone_name, x, y):
 
 
 # ------------------------------------------------------------------------------------------- what it pays
-def crowns(count=CROWNS_PER_BOSS):
+def crowns(count=None):
+    if count is None:
+        count = crowns_for(key_level(getattr(_tm(), "mythic_run", None)))
     from world.gathering_manager import get_gathering_node_manager
     mat = get_gathering_node_manager().make_material_instance(CROWN)
     if mat is not None:

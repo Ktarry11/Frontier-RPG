@@ -76,6 +76,8 @@ class TravelManager:
         self.mythic_run = None          # the same run, when it's a mythic one (world/mythic.py)
         self.mythic_affixes = []
         self.mythic_locks = {}
+        self.mythic_key = 0             # the key level that this run was started at
+        self.mythic_keys = {}           # {dungeon: the highest key level that its wing's been beaten at}
         self.heroic_outer = None        # a dungeon's heroic run waiting outside a hidden place's (world/heroic.py)
         self.heroic_locks = {}
         # raids (world/raid.py): which raids this character has unlocked, this week's kills in each, and the final
@@ -482,6 +484,8 @@ class TravelManager:
             "mythic_run": getattr(self, "mythic_run", None),
             "mythic_affixes": list(getattr(self, "mythic_affixes", None) or []),
             "mythic_locks": dict(getattr(self, "mythic_locks", None) or {}),
+            "mythic_key": int(getattr(self, "mythic_key", 0) or 0),
+            "mythic_keys": dict(getattr(self, "mythic_keys", None) or {}),
             "heroic_locks": dict(self.heroic_locks),
             "heroic_outer": getattr(self, "heroic_outer", None),
             "raid_unlocks": sorted(getattr(self, "raid_unlocks", set()) or ()),
@@ -546,6 +550,8 @@ class TravelManager:
         self.mythic_run = data.get("mythic_run") if isinstance(data.get("mythic_run"), str) else None
         self.mythic_affixes = [a for a in data.get("mythic_affixes") or [] if isinstance(a, str)]
         self.mythic_locks = {k: int(v) for k, v in (data.get("mythic_locks") or {}).items() if isinstance(v, (int, float))}
+        self.mythic_key = int(data.get("mythic_key") or 0) if isinstance(data.get("mythic_key"), (int, float)) else 0
+        self.mythic_keys = {k: int(v) for k, v in (data.get("mythic_keys") or {}).items() if isinstance(v, (int, float))}
         self.heroic_locks = {k: int(v) for k, v in (data.get("heroic_locks") or {}).items()
                              if isinstance(v, (int, float))}
         self.heroic_outer = data.get("heroic_outer") if isinstance(data.get("heroic_outer"), str) else None

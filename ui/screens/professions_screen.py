@@ -147,6 +147,7 @@ class ProfessionsScreen(BaseScreen):
         self.rework_item_rects = []
         self.rework_action_rects = []
         self.rework_scroll = 0
+        self.upgrade_scroll = 0
         self.upgrade_item_rects = []  # eligible crafted items in the bag
         self.upgrade_kit_button_rects = []  # one rect per kit the player holds that fits the selected item
         #: One rect per weapon ATTACHMENT that fits the selected item (scopes,
@@ -233,6 +234,9 @@ class ProfessionsScreen(BaseScreen):
                 return
         if event.type == pygame.MOUSEWHEEL and self.active_tab == "rework":
             self.rework_scroll = max(0, self.rework_scroll - event.y)
+            return
+        if event.type == pygame.MOUSEWHEEL and self.active_tab == "upgrade":
+            self.upgrade_scroll = max(0, self.upgrade_scroll - event.y)
             return
         if event.type == pygame.MOUSEWHEEL and self.active_tab in CRAFT_TABS:
             self.craft_scroll = max(0, self.craft_scroll - event.y * 2)
@@ -1098,10 +1102,11 @@ class ProfessionsScreen(BaseScreen):
         #   - a ranged weapon that can still take an attachment (which does
         #     NOT require is_crafted - a scope goes on a dropped rifle too).
         from world import raid_craft as RC
-        worn = [i for i in player.equipment.get_all_equipped() if RC.can_be_raised(i)]
+        from world import mythic_raise as MR
+        worn = [i for i in player.equipment.get_all_equipped() if RC.can_be_raised(i) or MR.can_be_raised(i)]
         eligible = worn + [item for item in player.inventory
                     if (getattr(item, "is_crafted", False) and get_kit_for_item(item) is not None)
-                    or (is_attachable(item) and attachments_for_item(item)) or RC.can_be_raised(item)]
+                    or (is_attachable(item) and attachments_for_item(item)) or RC.can_be_raised(item) or MR.can_be_raised(item)]
         self.raise_button = None
 
         if not eligible:
@@ -1111,7 +1116,7 @@ class ProfessionsScreen(BaseScreen):
                 (PANEL_X, PANEL_Y), color=(150, 150, 150))
             self.renderer.draw_text(
                 screen,
-                "Crafted gear takes upgrade kits. Guns, bows and crossbows take scopes and limbs. Raid embers raise crafted epics.",
+                "Crafted gear takes upgrade kits. Guns, bows and crossbows take scopes and limbs. Raid embers raise crafted epics, and Frontier Crowns raise mythic gear.",
                 (PANEL_X, PANEL_Y + 28), size="small", color=(120, 120, 120))
             self._draw_upgrade_message(screen)
             return
@@ -1120,7 +1125,12 @@ class ProfessionsScreen(BaseScreen):
         self.renderer.draw_text(screen, "ELIGIBLE ITEMS", (PANEL_X, PANEL_Y), color=COLOR_GOLD)
         y = PANEL_Y + 32
         row_h = 48
-        for item in eligible:
+        fit = max(1, (SCREEN_HEIGHT - y - 56) // row_h)
+        self.upgrade_scroll = max(0, min(self.upgrade_scroll, len(eligible) - fit))
+        if len(eligible) > fit:
+            self.renderer.draw_text(screen, f"{self.upgrade_scroll + 1} to {min(len(eligible), self.upgrade_scroll + fit)} of {len(eligible)}, scroll for more",
+                                    (PANEL_X + 190, PANEL_Y + 6), size="small", color=(150, 150, 150))
+        for item in eligible[self.upgrade_scroll:self.upgrade_scroll + fit]:
             rect = pygame.Rect(PANEL_X, y, list_width, row_h - 8)
             selected = item is self.selected_upgrade_item
             border_color = COLOR_GOLD if selected else (100, 100, 100)
@@ -1129,6 +1139,8 @@ class ProfessionsScreen(BaseScreen):
             status = f"{item.rarity.title()}"
             if getattr(item, "is_crafted", False):
                 status += f"   ({item.upgrade_count}/{MAX_UPGRADE_COUNT} upgrades used)"
+            if MR.can_be_raised(item):
+                status = f"{'Worn, i' if item in worn else 'I'}tem level {item.item_level}, mythic"
             if RC.can_be_raised(item):
                 status = f"{'Worn, i' if item in worn else 'I'}tem level {item.item_level}" + (f", {RC.NAMES[RC.tier_of(item)]}" if RC.tier_of(item) != "normal" else "") + f"   ({item.upgrade_count}/{MAX_UPGRADE_COUNT} kits)"
             if is_attachable(item):
@@ -1142,7 +1154,7 @@ class ProfessionsScreen(BaseScreen):
         # currently-selected item, or a prompt to pick one ----
         panel_x = PANEL_X + list_width + 40
         chosen = self.selected_upgrade_item
-        only_raise = chosen is not None and RC.can_be_raised(chosen) and not attachments_for_item(chosen) and get_kit_for_item(chosen) is None
+        only_raise = chosen is not None and (RC.can_be_raised(chosen) or MR.can_be_raised(chosen)) and not attachments_for_item(chosen) and get_kit_for_item(chosen) is None
         if not only_raise:
             self.renderer.draw_text(screen, "APPLY KIT", (panel_x, PANEL_Y), color=COLOR_GOLD)
 
@@ -1156,7 +1168,7 @@ class ProfessionsScreen(BaseScreen):
         kit_id = get_kit_for_item(item) if getattr(item, "is_crafted", False) else None
         fits = attachments_for_item(item)
         next_y = PANEL_Y + 32
-        if RC.can_be_raised(item):
+        if RC.can_be_raised(item) or MR.can_be_raised(item):
             next_y = self._draw_raise(screen, player, item, panel_x, PANEL_Y if only_raise else SCREEN_HEIGHT - 250)
             if kit_id is None and not fits:
                 self._draw_upgrade_message(screen)
@@ -1226,7 +1238,9 @@ class ProfessionsScreen(BaseScreen):
     def _draw_raise(self, screen, player, item, x, y):
         """A crafted epic's next raid difficulty: what it'd be, what it takes, and the button (world/raid_craft.py)."""
         from ui import tier_card
-        from world import raid_craft as RC
+        from world import mythic_raise as MR, raid_craft as RC
+        if MR.can_be_raised(item):
+            return self._draw_crowns(screen, player, item, x, y)
         to = RC.next_tier(item)
         mat, n = RC.cost(item)
         no = RC.why_not(player, item)
@@ -1245,8 +1259,27 @@ class ProfessionsScreen(BaseScreen):
         self.raise_button = b
         return rect.bottom + 12
 
+    def _draw_crowns(self, screen, player, item, x, y):
+        """A mythic piece's next key level, bought with Frontier Crowns (world/mythic_raise.py)."""
+        from world import mythic_raise as MR
+        to, (mat, n), no = MR.next_level(item), MR.cost(item), MR.why_not(player, item)
+        rect = pygame.Rect(x, y + 26, min(430, SCREEN_WIDTH - x - 40), 118)
+        self.renderer.draw_text(screen, "RAISE IT", (x, y), color=COLOR_GOLD)
+        kit.plate(screen, rect, (22, 40, 30), (110, 210, 130))
+        screen.blit(self.renderer.bold(20).render(f"Mythic +{MR.key_for(to)}", True, (150, 240, 165)), (rect.x + 18, rect.y + 12))
+        self.renderer.draw_text(screen, f"Item level {item.item_level} to {item.item_level + to - MR.level_of(item)}. Gems and enchantments stay on it.", (rect.x + 18, rect.y + 44), size="small", color=COLOR_WHITE)
+        self.renderer.draw_text(screen, f"{n} Frontier Crowns (you have {player.get_material_quantity(mat)})", (rect.x + 18, rect.y + 64), size="small", color=COLOR_WHITE)
+        b = pygame.Rect(rect.x + 18, rect.y + 84, 130, 26)
+        self.renderer.draw_button(screen, b, "Raise it", color=None if no is None else (44, 44, 50))
+        if no:
+            self.renderer.draw_text(screen, no, (b.right + 12, b.y + 5), size="small", color=(255, 170, 160))
+        self.raise_button = b
+        return rect.bottom + 12
+
     def _attempt_raise(self):
-        from world import raid_craft as RC
+        from world import mythic_raise as MR, raid_craft as RC
+        if MR.can_be_raised(self.selected_upgrade_item):
+            RC = MR
         ok, msg = RC.raise_piece(self.state_manager.player, self.selected_upgrade_item)
         self.upgrade_message, self.upgrade_message_color, self.upgrade_message_timer = msg, (140, 220, 160) if ok else (240, 140, 140), 4.0
         if ok and not RC.can_be_raised(self.selected_upgrade_item):

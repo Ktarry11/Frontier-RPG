@@ -1981,7 +1981,10 @@ class CombatEngine:
                         self.loot_gained.append(mark)
                         self.combat_log.append(f"{enemy.name} dropped: {mark.name} x{mark.quantity}.")
                     if getattr(self, "mythic", False):              # Frontier Crowns, the mythic shelf's money (world/mythic.py)
-                        from world.mythic import crowns
+                        from world.mythic import beaten, crowns
+                        said = beaten(enemy.name, getattr(self.zone, "name", self.zone))
+                        if said:
+                            self.combat_log.append(said)
                         crown = crowns()
                         if crown is not None:
                             self.player.add_material(crown)
