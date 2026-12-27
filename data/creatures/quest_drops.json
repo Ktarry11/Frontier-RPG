@@ -240,6 +240,13 @@
         "category": "quest",
         "description": "A thick, sand-coloured pelt, still warm. Grosk says it's the best blanket money can't buy.",
         "chance": 0.75
+      },
+      {
+        "item_id": "ct_haunch",
+        "name": "Lean Haunch",
+        "category": "quest",
+        "description": "It's mostly gristle. That's the good part, if you're a wolf.",
+        "chance": 0.75
       }
     ],
     "Mesa Stonebiter": [
@@ -870,6 +877,13 @@
         "name": "Shackle Key",
         "category": "quest",
         "description": "A heavy iron key, cold as a grave. It fits the locks on the farmers' shackles.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "ct_coat_name",
+        "name": "Name Off a Coat",
+        "category": "quest",
+        "description": "Somebody's mother stitched it into the collar, so that it'd come home.",
         "chance": 0.75
       }
     ],
@@ -17062,6 +17076,33 @@
         "description": "A long red tooth that rings like a wine glass if you tap it. It goes on ringing for a bit too long.",
         "chance": 0.75,
         "callboard": true
+      }
+    ],
+    "Rustfang Hyena": [
+      {
+        "item_id": "ct_haunch",
+        "name": "Lean Haunch",
+        "category": "quest",
+        "description": "It's mostly gristle. That's the good part, if you're a wolf.",
+        "chance": 0.75
+      }
+    ],
+    "Agamand Family Ghoul": [
+      {
+        "item_id": "ct_coat_name",
+        "name": "Name Off a Coat",
+        "category": "quest",
+        "description": "Somebody's mother stitched it into the collar, so that it'd come home.",
+        "chance": 0.75
+      }
+    ],
+    "Southfury Crocolisk": [
+      {
+        "item_id": "ct_slate",
+        "name": "Doorstep Slate",
+        "category": "quest",
+        "description": "There's a dip worn in it, just where you'd put your foot.",
+        "chance": 0.75
       }
     ]
   }
