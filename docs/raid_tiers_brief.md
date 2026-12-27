@@ -29,3 +29,4 @@ Kyle, 26 Dec 2026: "I'm not sure if we are going to hit 100% dodge rate if we ke
 - **Still to do before it ships**: heroics, mythics and raids hit tanks who had 75% armor. They're to be fitted again.
 - **Cards say only the number**, "+72 Dodge Rating". "All the math is on the character sheet": hovering over a number there says where it comes from, one line a source (`ui/stat_tooltips.py` comes_from).
 - Tiers overlap: Tier 2 starts at 81, not 84, so that somebody who only did the easier raids can step into it, and the numbers stay readable by Tier 5.
+- **Sockets** ("we should improve them for higher ilvl"): every 3 item levels past 75, gems in the item give 10% more and the socket bonus 35% more, rounded up. 78 is 10% and 35%, 81 is 20% and 70%, 84 is 30% and 105%, 87 is 40% and 140%. It goes by the item's own level (`better()` in `world/jewelcrafting.py`), so raised crafted epics and mythic gear get it too.

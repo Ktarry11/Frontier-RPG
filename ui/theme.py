@@ -99,3 +99,6 @@ CORNER_STUD = 3         # radius of the corner dots
 
 #: a muted steel blue for secondary frames (the side menu's buttons), so gold is kept for what matters
 STEEL = (74, 98, 140)
+
+#: "Item Level 75" wherever a card or a list says it (Kyle, 26 Dec 2026: "We should recolor ilvl on things and also socket bonuses? Across the game perhaps")
+ITEM_LEVEL = (150, 226, 228)

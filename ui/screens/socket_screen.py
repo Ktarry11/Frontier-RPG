@@ -212,6 +212,7 @@ class SocketScreen(BaseScreen):
                 pygame.draw.circle(screen, colour, (rect.x + 20, rect.centery), 11)
                 name, stats, fits = J.describe_socket(s)
                 if stats:
+                    stats = J.stat_text(J.gem_stats(item, J.cut(s["gem"])))
                     label = f"{name}: {stats}" + ("" if fits else "  (doesn't match)")
                     if self.mode == "remove":
                         from ui.coin_format import format_coins
@@ -223,12 +224,12 @@ class SocketScreen(BaseScreen):
                                         color=COLOR_WHITE if stats else (160, 160, 170))
                 self.socket_rects.append((i, rect))
                 py += 46
-            bonus = getattr(item, "socket_bonus", None) or {}
+            bonus = J.bonus_stats(item)
             if bonus:
                 text = J.stat_text(bonus)
                 on = J.bonus_active(item)
                 self.renderer.draw_text(screen, f"Socket Bonus: {text}" + ("" if on else "  (fill every socket with a matching gem)"),
-                                        (PANEL_X, py + 4), color=(30, 255, 0) if on else (130, 130, 130))
+                                        (PANEL_X, py + 4), color=J.TOOLTIP_PALETTE["bonus_on" if on else "bonus_off"])
                 py += 34
 
         self.gem_rects = []

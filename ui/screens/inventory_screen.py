@@ -15,6 +15,7 @@ party (Party.copper) - that split is deliberate, see entities/party.py.
 """
 import pygame
 from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_DARK_GRAY, COLOR_GOLD, COLOR_LIGHT_GRAY
+from ui.theme import ITEM_LEVEL
 from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
 from ui.sprite_loader import get_tile_sprite
@@ -1269,7 +1270,7 @@ class InventoryScreen(BaseScreen):
         """A Storied flask, horn or toy: the same card a Storied piece of gear has, with its charges."""
         r, white, grey = self.renderer, COLOR_WHITE, (168, 172, 190)
         lines = [(item.name, item.get_rarity_color(), True)] + [(t, (30, 255, 0), True) for t in card_tags(item)]
-        lines.append((f"Item Level {item.item_level}  |  {item.rarity.capitalize()}", grey, False))
+        lines.append((f"Item Level {item.item_level}  |  {item.rarity.capitalize()}", ITEM_LEVEL, False))
         lines += [(t, (30, 255, 0), False) for t in r.wrap_text(item.says(), 290)]
         if not item.toy:
             lines.append((f"{item.charges} of {item.most} charges", white if item.charges else (220, 70, 70), False))
@@ -1806,6 +1807,8 @@ class InventoryScreen(BaseScreen):
             from world.gear_sets import tooltip_lines
             palette = {"title": (255, 209, 0), "have": (255, 255, 160), "missing": (128, 128, 128),
                        "active": (30, 255, 0), "inactive": (128, 128, 128)}
+            if getattr(item, "raid_tier", None):          # a coloured card swallows a dim grey (Kyle, 26 Dec 2026)
+                palette["missing"] = palette["inactive"] = (186, 188, 202)
             block = tooltip_lines(item, self._get_subject())
             if block:
                 lines.append("")
@@ -1897,6 +1900,9 @@ class InventoryScreen(BaseScreen):
         if tier:                                         # from a harder raid: its own finish (ui/tier_card.py)
             from ui import tier_card
             tier_card.frame(screen, rect, tier)
+            if flavour_lines:                            # its own line gets a clean place to be read
+                n = min(flavour_lines) + (1 if heading else 0)
+                tier_card.quiet(screen, pygame.Rect(rect.x + inset + 3, y + 6 + inset + 20 * n, rect.w - 2 * inset - 6, 20 * len(flavour_lines) + 2))
         else:
             kit.card(screen, rect, item.get_rarity_color())
 
@@ -1924,7 +1930,7 @@ class InventoryScreen(BaseScreen):
                 kind = warning_lines[i - first_warning][0]
                 color = (220, 70, 70) if kind == "blocked" else (220, 180, 70)
             else:
-                color = (168, 172, 190) if line == header else COLOR_WHITE
+                color = ITEM_LEVEL if line == header else COLOR_WHITE
             if tier and i == 0:
                 tier_card.title(screen, self.renderer.bold(16), line, (x + 10, ty - 4), tier)
             elif tier and i == 1:
@@ -1934,6 +1940,8 @@ class InventoryScreen(BaseScreen):
             elif i == 0:
                 self.renderer.draw_text_shadow(screen, line, (x + 10, ty - 1), self.renderer.bold(15), color=color)
             else:
+                if tier:
+                    self.renderer.draw_text(screen, line, (x + 11, ty + 1), color=(6, 5, 12))
                 self.renderer.draw_text(screen, line, (x + 10, ty), color=color)
             ty += 20
         if sell_line:

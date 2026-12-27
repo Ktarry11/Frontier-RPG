@@ -149,7 +149,7 @@ def _trim(out, r, tier):
                         pygame.draw.polygon(s, (*col[:3], int(col[3] * dim)), ((c, c), tip, side))
             for rad in (0.5, 0.54, 0.8):
                 pygame.draw.circle(s, (130, 210, 236, 52), (c, c), int(c * rad), k)
-        out.blit(_drawn((118, 118), rose), (r.right - 126, r.bottom - 126))
+        out.blit(_drawn((118, 118), rose), (r.right - 128, r.top + 50))      # up beside the short lines, clear of what's written at the foot
 
         def gem(s, k):
             n = s.get_width()
@@ -230,6 +230,16 @@ def frame(screen, rect, tier, now=None):
             k = (now * 0.35 + i * 0.29) % 1.0
             n = int(now * 0.35 + i * 0.29) * 7 + i
             _add(screen, _spark(23 + 6 * (i % 3), (240, 214, 255)), (rect.x + 14 + (n * 97 + i * 53) % max(1, rect.w - 28), rect.y + 10 + (n * 61 + i * 131) % max(1, rect.h - 20)), math.sin(math.pi * k) ** 2 * 0.75)
+
+
+def quiet(screen, rect):
+    """A dark, soft-edged place on the card, so that what's written there has nothing behind it."""
+    def make():
+        w, h = rect.size
+        y, x = np.mgrid[0:h, 0:w].astype(float)
+        k = np.clip(np.minimum(x, w - 1 - x) / 14, 0, 1) * np.clip((np.minimum(y, h - 1 - y) + 1) / 4, 0, 1)
+        return _surface(np.zeros((h, w, 3)) + np.array((8, 7, 15)), k * 205)
+    screen.blit(_keep(("quiet", rect.size), make), rect.topleft)
 
 
 def title(screen, font, text, pos, tier, now=None):

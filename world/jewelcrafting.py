@@ -25,6 +25,7 @@ reward for matching.
 
 Data: data/jewelcrafting/gems.json, written by tools/build_jewelcrafting.py.
 """
+import math
 import json
 import random
 from functools import lru_cache
@@ -150,16 +151,40 @@ def bonus_active(item):
     return True
 
 
+#: SOCKETS GET BETTER WITH THE ITEM (Kyle, 26 Dec 2026: "for sockets... we should improve them for higher ilvl"). A gem's worth stops at level 60 (gem_budget's cap), so a
+#: socket was the same thing on a 60 as on an 84. Every 3 item levels past 75, a gem in the item gives this much more, and so does the bonus for matching them all.
+BETTER_FROM, BETTER_EVERY, GEM_BETTER, BONUS_BETTER = 75, 3, 0.10, 0.35
+
+
+def better(item):
+    """How many steps past 75 an item's sockets are: 78 is 1, 81 is 2, 84 is 3."""
+    return max(0, int(getattr(item, "item_level", 0) or 0) - BETTER_FROM) // BETTER_EVERY
+
+
+def _more(stats, k):
+    return {s: math.ceil(v * k - 1e-6) for s, v in stats.items()} if k > 1 else dict(stats)
+
+
+def gem_stats(item, gem):
+    """What a cut gem gives in this item."""
+    return _more(gem["stats"], 1 + GEM_BETTER * better(item))
+
+
+def bonus_stats(item):
+    """What this item's socket bonus gives when every gem fits."""
+    return _more(getattr(item, "socket_bonus", None) or {}, 1 + BONUS_BETTER * better(item))
+
+
 def socket_stats(item):
     """Stats the item gains from its gems and, when every socket matches, its bonus."""
     out = {}
     for s in sockets(item):
         g = cut(s.get("gem")) if s.get("gem") else None
         if g:
-            for k, v in g["stats"].items():
+            for k, v in gem_stats(item, g).items():
                 out[k] = out.get(k, 0) + v
     if bonus_active(item):
-        for k, v in item.socket_bonus.items():
+        for k, v in bonus_stats(item).items():
             out[k] = out.get(k, 0) + v
     return out
 
@@ -388,9 +413,9 @@ def describe_socket(s):
 
 
 #: tooltip colours by kind, shared by every screen that draws an item card
-SOCKET_COLOURS = {"red": (230, 90, 90), "yellow": (235, 210, 90), "blue": (110, 150, 240)}
+SOCKET_COLOURS = {"red": (242, 116, 110), "yellow": (240, 218, 110), "blue": (136, 174, 255)}
 TOOLTIP_PALETTE = {"empty": (150, 150, 150), "gem": (255, 255, 255), "bonus_on": (30, 255, 0),
-                   "bonus_off": (128, 128, 128)}
+                   "bonus_off": (214, 196, 246), "better": (214, 196, 246)}
 #: a gem's line on an item card is drawn in the gem's own colour (Kyle, 14 Nov 2026: "Colour the
 #: names ... based on colour of gems. So a +9 str would be red")
 GEM_TEXT_COLOURS = {"red": (235, 85, 85), "yellow": (240, 215, 90), "blue": (105, 150, 245),
@@ -420,16 +445,18 @@ def tooltip_lines(item):
         name, stats, _fits = describe_socket(s)
         if stats:
             g = cut(s.get("gem")) or {}
-            if f != 1.0:
-                stats = stat_text({k: max(1, int(round(v * f))) for k, v in (g.get("stats") or {}).items()}) or stats
+            if g.get("stats"):
+                stats = stat_text({k: max(1, int(round(v * f))) if f != 1.0 else v for k, v in gem_stats(item, g).items()}) or stats
             out.append((f"{name}: {stats}", f"gem:{g.get('color', '')}"))
         else:
             out.append((name, "empty"))
-    bonus = getattr(item, "socket_bonus", None) or {}
+    bonus = bonus_stats(item)
     if bonus and f != 1.0:
         bonus = {k: max(1, int(round(v * f))) for k, v in bonus.items()}
     if bonus:
         out.append((f"Socket Bonus: {stat_text(bonus)}", "bonus_on" if bonus_active(item) else "bonus_off"))
+    if better(item):
+        out.append((f"Gems in this item are {round(100 * GEM_BETTER * better(item))}% stronger", "better"))
     return out
 
 
