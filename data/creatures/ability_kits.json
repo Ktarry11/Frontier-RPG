@@ -250803,6 +250803,1183 @@
         "duration": 3,
         "dispel_type": "bleed"
       }
+    ],
+    "sky_mole": [
+      {
+        "name": "Digs Up",
+        "kind": "damage",
+        "amount": 142,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Big Pink Hands",
+        "kind": "damage",
+        "amount": 122,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Falls Out of the Roots",
+        "kind": "dot",
+        "amount": 38,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "red_squirrel_with_opinions": [
+      {
+        "name": "Throws an Acorn",
+        "kind": "damage",
+        "amount": 142,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Up Your Trouser Leg",
+        "kind": "damage",
+        "amount": 122,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Tells You Off",
+        "kind": "dot",
+        "amount": 38,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "beetle,_wrong_way_up": [
+      {
+        "name": "Pinch",
+        "kind": "damage",
+        "amount": 142,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Rolls Over",
+        "kind": "damage",
+        "amount": 122,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Waves Its Legs",
+        "kind": "dot",
+        "amount": 38,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "hart_with_leaves_on": [
+      {
+        "name": "Lowers Its Branches",
+        "kind": "damage",
+        "amount": 142,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Green Hoof",
+        "kind": "damage",
+        "amount": 122,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Rustles Off",
+        "kind": "dot",
+        "amount": 38,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "tree_thats_had_enough": [
+      {
+        "name": "Swings a Root",
+        "kind": "damage",
+        "amount": 152,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Creaks",
+        "kind": "damage",
+        "amount": 122,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Lets Go of the Cloud",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -16
+        }
+      }
+    ],
+    "root_that_wants_a_hand": [
+      {
+        "name": "Round Your Boot",
+        "kind": "damage",
+        "amount": 152,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Pulls Itself Up on You",
+        "kind": "damage",
+        "amount": 122,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Won't Be a Bridge",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -16
+        }
+      }
+    ],
+    "boar,_mostly_moss": [
+      {
+        "name": "Tusk",
+        "kind": "damage",
+        "amount": 146,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Soft Landing",
+        "kind": "damage",
+        "amount": 125,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Goes Straight Through",
+        "kind": "dot",
+        "amount": 39,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "spider_gone_down_for_the_winter": [
+      {
+        "name": "Drops Up",
+        "kind": "damage",
+        "amount": 146,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Green Thread",
+        "kind": "damage",
+        "amount": 125,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Bites Your Hat",
+        "kind": "dot",
+        "amount": 39,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "owl_in_a_burrow": [
+      {
+        "name": "Out of the Ground",
+        "kind": "damage",
+        "amount": 146,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Both Feet",
+        "kind": "damage",
+        "amount": 125,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Looks Offended",
+        "kind": "dot",
+        "amount": 39,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "bat_that_stands_up_straight": [
+      {
+        "name": "Flaps at You",
+        "kind": "damage",
+        "amount": 146,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Small Teeth",
+        "kind": "damage",
+        "amount": 125,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Gets Dizzy",
+        "kind": "dot",
+        "amount": 39,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "cross_little_sprite": [
+      {
+        "name": "Spark",
+        "kind": "damage",
+        "amount": 146,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Pulls Your Hair",
+        "kind": "damage",
+        "amount": 122,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "Fetches Her Sisters",
+        "kind": "dot",
+        "amount": 39,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "cloud_netter": [
+      {
+        "name": "Boat Hook",
+        "kind": "damage",
+        "amount": 150,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Net Over Your Head",
+        "kind": "damage",
+        "amount": 129,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Paid by the Barrel",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "cloud_on_a_rope": [
+      {
+        "name": "Rains on You",
+        "kind": "damage",
+        "amount": 150,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Tugs",
+        "kind": "damage",
+        "amount": 126,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Small Thunder",
+        "kind": "dot",
+        "amount": 40,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "the_fox_who_fell_up": [
+      {
+        "name": "Lands on Its Feet, Overhead",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Red Streak",
+        "kind": "damage",
+        "amount": 203,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "Laughs at You From Up There",
+        "kind": "damage",
+        "amount": 215,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Lands on Its Feet, Overhead, Again",
+        "kind": "damage",
+        "amount": 431,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Down Again",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 4,
+        "self_only": true,
+        "stat_mods": {},
+        "absorb": 304,
+        "authored_mechanic": "shield"
+      }
+    ],
+    "the_sunday_moth": [
+      {
+        "name": "Best Wings On",
+        "kind": "damage",
+        "amount": 261,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Gold Powder",
+        "kind": "damage",
+        "amount": 208,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Round the Lamp",
+        "kind": "damage",
+        "amount": 221,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Best Wings On, Again",
+        "kind": "damage",
+        "amount": 443,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Won't Be Brushed Off",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 39
+        }
+      }
+    ],
+    "the_hill_that_walked_off": [
+      {
+        "name": "Sits Down",
+        "kind": "damage",
+        "amount": 261,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Whole Copse on Its Back",
+        "kind": "damage",
+        "amount": 208,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Slow and Then Not",
+        "kind": "damage",
+        "amount": 221,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Sits Down, Again",
+        "kind": "damage",
+        "amount": 443,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Beak Like a Gate",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 39
+        }
+      }
+    ],
+    "drury,_who_sells_it_by_the_barrel": [
+      {
+        "name": "Cold Snap",
+        "kind": "damage",
+        "amount": 268,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Ties It Off",
+        "kind": "damage",
+        "amount": 214,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Has a Permit",
+        "kind": "damage",
+        "amount": 227,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Cold Snap, Again",
+        "kind": "damage",
+        "amount": 455,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Lets the Winch Go",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 4,
+        "self_only": true,
+        "stat_mods": {},
+        "absorb": 321,
+        "authored_mechanic": "shield"
+      }
+    ],
+    "borer_in_the_bole": [
+      {
+        "name": "Drills",
+        "kind": "damage",
+        "amount": 150,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Sawdust in Your Eyes",
+        "kind": "damage",
+        "amount": 129,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "In One Side",
+        "kind": "dot",
+        "amount": 40,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "leaf_mite,_well_fed": [
+      {
+        "name": "Nibbles",
+        "kind": "damage",
+        "amount": 150,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Too Fat to Fly",
+        "kind": "damage",
+        "amount": 129,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Sits on You",
+        "kind": "dot",
+        "amount": 40,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "sprite_whos_allergic": [
+      {
+        "name": "Sneezes",
+        "kind": "damage",
+        "amount": 150,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Blows Its Nose on You",
+        "kind": "damage",
+        "amount": 126,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "Pollen Everywhere",
+        "kind": "dot",
+        "amount": 40,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "loose_petal": [
+      {
+        "name": "Soft Slap",
+        "kind": "damage",
+        "amount": 150,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Drifts Over Your Face",
+        "kind": "damage",
+        "amount": 126,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Smells Lovely",
+        "kind": "dot",
+        "amount": 40,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "bough_with_a_grudge": [
+      {
+        "name": "Whips Back",
+        "kind": "damage",
+        "amount": 156,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Knots Up",
+        "kind": "damage",
+        "amount": 126,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Remembers Being Climbed",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -16
+        }
+      }
+    ],
+    "old_hollow": [
+      {
+        "name": "Root Like a Leg",
+        "kind": "damage",
+        "amount": 335,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Falls Over On You",
+        "kind": "damage",
+        "amount": 428,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Groans",
+        "kind": "dot",
+        "amount": 67,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      },
+      {
+        "name": "Nobody's Been In for Years",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 53
+        }
+      }
+    ],
+    "the_owl_who_sleeps_standing_up": [
+      {
+        "name": "Wing Across the Ear",
+        "kind": "damage",
+        "amount": 335,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Wide Awake",
+        "kind": "damage",
+        "amount": 428,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Talons",
+        "kind": "dot",
+        "amount": 67,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "You Woke It",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 53
+        }
+      }
+    ],
+    "puddle_that_fell_in": [
+      {
+        "name": "Slaps You",
+        "kind": "damage",
+        "amount": 335,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Splash",
+        "kind": "damage",
+        "amount": 428,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Cold All Down Your Back",
+        "kind": "dot",
+        "amount": 67,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Wants to Go Home",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 53
+        }
+      }
+    ],
+    "the_star_moss": [
+      {
+        "name": "Glowing Fist",
+        "kind": "damage",
+        "amount": 335,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Falls Out of the Sky",
+        "kind": "damage",
+        "amount": 428,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Spores Like Sparks",
+        "kind": "dot",
+        "amount": 67,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Thinks It's the Sky",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 53
+        }
+      }
+    ],
+    "whats_eating_the_blossom": [
+      {
+        "name": "Mouth All the Way Round",
+        "kind": "damage",
+        "amount": 335,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Swallows",
+        "kind": "damage",
+        "amount": 428,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Sticky",
+        "kind": "dot",
+        "amount": 67,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      },
+      {
+        "name": "Room for One More",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 53
+        }
+      }
+    ],
+    "the_squirrel_who_remembers_where": [
+      {
+        "name": "Tail Like a Broom",
+        "kind": "damage",
+        "amount": 335,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Cheekful",
+        "kind": "damage",
+        "amount": 428,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Front Teeth",
+        "kind": "dot",
+        "amount": 67,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "It Was HERE",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 53
+        }
+      }
+    ],
+    "squirrel_on_guard": [
+      {
+        "name": "Halt",
+        "kind": "damage",
+        "amount": 142,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hazelnut",
+        "kind": "damage",
+        "amount": 122,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Chatters for Help",
+        "kind": "dot",
+        "amount": 38,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "weevil_in_the_stores": [
+      {
+        "name": "Snout",
+        "kind": "damage",
+        "amount": 142,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Out of the Nut",
+        "kind": "damage",
+        "amount": 122,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Eats the Label",
+        "kind": "dot",
+        "amount": 38,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "the_one_whos_been_counting": [
+      {
+        "name": "Taps You on the Head",
+        "kind": "damage",
+        "amount": 317,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Whole Sack of Them",
+        "kind": "damage",
+        "amount": 406,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Claw",
+        "kind": "dot",
+        "amount": 63,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Now I'll Have to Start Again",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 50
+        }
+      }
+    ],
+    "diving_beetle": [
+      {
+        "name": "Oars",
+        "kind": "damage",
+        "amount": 146,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Bubble",
+        "kind": "damage",
+        "amount": 125,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Nips Your Ankle",
+        "kind": "dot",
+        "amount": 39,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "water_spiders_aunt": [
+      {
+        "name": "Bell of Air",
+        "kind": "damage",
+        "amount": 146,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Bite",
+        "kind": "damage",
+        "amount": 125,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Doesn't Approve",
+        "kind": "dot",
+        "amount": 39,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "the_newt_on_the_ceiling": [
+      {
+        "name": "Wet Slap",
+        "kind": "damage",
+        "amount": 326,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Lets Go of the Ceiling",
+        "kind": "damage",
+        "amount": 417,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Tail",
+        "kind": "dot",
+        "amount": 65,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Upside Down to You",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 52
+        }
+      }
     ]
   }
 }

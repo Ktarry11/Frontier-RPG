@@ -487,6 +487,13 @@ TWISTS = {
     "The Anchor Nobody Weighed": _soak("Hits the Bottom", first=6),
     "The Last Wet Fathom": _slow("Up to Your Chin", dispel="magic", school="frost", first=4),
     "The Light at the Bottom": _doom("You Looked at It", first=4),
+    # ---------------------------------------------------------------- the Crown
+    "Old Hollow": _spread("Woodworm", dispel="disease", first=4),
+    "The Owl Who Sleeps Standing Up": _doom("It'll Remember Your Face", first=5),
+    "Puddle That Fell In": _hold("Up to Your Knees and Freezing", school="frost", first=5),
+    "The Star-Moss": _reflect("Same Stars, Other Way Round", first=5),
+    "What's Eating the Blossom": _absorb("Wraps Itself Up", school="nature", first=6),
+    "The Squirrel Who Remembers Where": _steal("Looks in Your Pockets", first=5),
     # ---------------------------------------------------------------- the Vat House
     "What Settled in the Red Vat": _soak("Boils Over", school="fire", first=5),
     "The Mordant": _spread("Bites Through", dispel="disease", school="nature", first=4),

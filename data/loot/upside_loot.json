@@ -1,0 +1,863 @@
+{
+  "_notes": "The Upside-Down Forest's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/upside_data.py.",
+  "The Fox Who Fell Up": [
+    {
+      "name": "Brush That Points Up",
+      "slot": "back",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "defense_rating": 6,
+        "dodge_rating": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 35,
+      "stat_template": "str_physical",
+      "item_id": "upd_brush_that_points_up",
+      "identity": "tank_any",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Fox-Fast Gloves",
+      "slot": "hands",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "strength": 10,
+        "agility": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 79,
+      "stat_template": "agi_physical",
+      "item_id": "upd_fox_fast_gloves"
+    },
+    {
+      "name": "Laughing Fang",
+      "slot": "main_hand",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 9,
+        "agility": 9
+      },
+      "secondary_stats": {
+        "attack_power": 15,
+        "haste": 5
+      },
+      "weapon_damage_min": 64,
+      "weapon_damage_max": 87,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "upd_laughing_fang"
+    },
+    {
+      "name": "Hoop It Jumped Through",
+      "slot": "ring",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "spell_power": 8
+      },
+      "stat_template": "int_caster",
+      "item_id": "upd_hoop_it_jumped_through"
+    }
+  ],
+  "The Sunday Moth": [
+    {
+      "name": "Best Wings, Folded",
+      "slot": "shoulder",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {
+        "healing_power": 19
+      },
+      "armor_type": "cloth",
+      "armor_value": 49,
+      "stat_template": "spi_healer",
+      "item_id": "upd_best_wings,_folded"
+    },
+    {
+      "name": "Powder-Gold Sash",
+      "slot": "waist",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "spell_power": 15,
+        "crit_chance_spell": 4
+      },
+      "armor_type": "cloth",
+      "armor_value": 40,
+      "stat_template": "int_caster",
+      "item_id": "upd_powder_gold_sash"
+    },
+    {
+      "name": "Lamp It Couldn't Leave",
+      "slot": "off_hand",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 34,
+        "mp5": 3
+      },
+      "stat_template": "spi_healer",
+      "item_id": "upd_lamp_it_couldnt_leave"
+    },
+    {
+      "name": "Dusted Links",
+      "slot": "chest",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "agility": 8,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "attack_power": 23
+      },
+      "armor_type": "mail",
+      "armor_value": 189,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "upd_dusted_links",
+      "identity": "hunter",
+      "spread_role": "phys"
+    }
+  ],
+  "The Hill That Walked Off": [
+    {
+      "name": "Piece of the Hill",
+      "slot": "off_hand",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 12
+      },
+      "armor_value": 367,
+      "block_value": 42,
+      "stat_template": "str_physical",
+      "item_id": "upd_piece_of_the_hill",
+      "secondary_stats": {
+        "defense_rating": 10
+      }
+    },
+    {
+      "name": "Copse-Crowned Helm",
+      "slot": "head",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "healing_power": 19,
+        "mp5": 1
+      },
+      "armor_type": "plate",
+      "armor_value": 239,
+      "stat_template": "spi_healer",
+      "item_id": "upd_copse_crowned_helm",
+      "identity": "plate_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Slow Boots",
+      "slot": "feet",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 7,
+        "dodge_rating": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 196,
+      "stat_template": "str_physical",
+      "item_id": "upd_slow_boots"
+    },
+    {
+      "name": "Beak Pendant",
+      "slot": "neck",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "strength": 9,
+        "agility": 9
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "upd_beak_pendant"
+    }
+  ],
+  "Drury, Who Sells It by the Barrel": [
+    {
+      "name": "Drury's Permit",
+      "slot": "off_hand",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "intellect": 9,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "spell_power": 11
+      },
+      "stat_template": "int_caster",
+      "item_id": "upd_drurys_permit"
+    },
+    {
+      "name": "Winch Handle",
+      "slot": "main_hand",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 8,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "defense_rating": 9,
+        "dodge_rating": 6
+      },
+      "weapon_damage_min": 68,
+      "weapon_damage_max": 92,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "upd_winch_handle"
+    },
+    {
+      "name": "Oilskin With Deep Pockets",
+      "slot": "chest",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "strength": 15,
+        "agility": 15
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 121,
+      "stat_template": "agi_physical",
+      "item_id": "upd_oilskin_with_deep_pockets"
+    },
+    {
+      "name": "Cloud-Wet Gauntlets",
+      "slot": "hands",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "intellect": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 134,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "upd_cloud_wet_gauntlets"
+    }
+  ],
+  "Old Hollow": [
+    {
+      "name": "Bark Breastplate",
+      "slot": "chest",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "defense_rating": 11,
+        "dodge_rating": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 291,
+      "stat_template": "str_physical",
+      "item_id": "upd_bark_breastplate"
+    },
+    {
+      "name": "Knot From the Inside",
+      "slot": "ring",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 14
+      },
+      "stat_template": "spi_healer",
+      "item_id": "upd_knot_from_the_inside"
+    },
+    {
+      "name": "Heartwood Wand",
+      "slot": "ranged",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "spell_power": 13,
+        "crit_chance_spell": 4
+      },
+      "weapon_damage_min": 57,
+      "weapon_damage_max": 78,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "upd_heartwood_wand"
+    },
+    {
+      "name": "Root-Laced Boots",
+      "slot": "feet",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "agility": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 84,
+      "stat_template": "agi_physical",
+      "item_id": "upd_root_laced_boots"
+    }
+  ],
+  "The Owl Who Sleeps Standing Up": [
+    {
+      "name": "Feathered Nightcap",
+      "slot": "head",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "intellect": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "spell_power": 11
+      },
+      "armor_type": "cloth",
+      "armor_value": 51,
+      "stat_template": "int_caster",
+      "item_id": "upd_feathered_nightcap"
+    },
+    {
+      "name": "Talon on a Stick",
+      "slot": "two_hand",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 23,
+        "stamina": 28
+      },
+      "secondary_stats": {
+        "defense_rating": 17
+      },
+      "weapon_damage_min": 91,
+      "weapon_damage_max": 124,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "upd_talon_on_a_stick"
+    },
+    {
+      "name": "Owl-Down Mantle",
+      "slot": "shoulder",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "strength": 9,
+        "agility": 9
+      },
+      "secondary_stats": {
+        "attack_power": 16,
+        "haste": 5
+      },
+      "armor_type": "leather",
+      "armor_value": 102,
+      "stat_template": "agi_physical",
+      "item_id": "upd_owl_down_mantle"
+    },
+    {
+      "name": "Lid of One Eye",
+      "slot": "neck",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 14
+      },
+      "stat_template": "spi_healer",
+      "item_id": "upd_lid_of_one_eye"
+    }
+  ],
+  "Puddle That Fell In": [
+    {
+      "name": "Wellingtons",
+      "slot": "feet",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "intellect": 6,
+        "spirit": 6
+      },
+      "secondary_stats": {
+        "healing_power": 16
+      },
+      "armor_type": "cloth",
+      "armor_value": 42,
+      "stat_template": "spi_healer",
+      "item_id": "upd_wellingtons"
+    },
+    {
+      "name": "Rain-Barrel Lid",
+      "slot": "off_hand",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 17
+      },
+      "armor_value": 377,
+      "block_value": 44,
+      "stat_template": "str_physical",
+      "item_id": "upd_rain_barrel_lid"
+    },
+    {
+      "name": "Drip on a String",
+      "slot": "neck",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "spell_power": 13,
+        "crit_chance_spell": 4
+      },
+      "stat_template": "int_caster",
+      "item_id": "upd_drip_on_a_string"
+    },
+    {
+      "name": "Damp Bracers",
+      "slot": "wrist",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "intellect": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 134,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "upd_damp_bracers"
+    }
+  ],
+  "The Star-Moss": [
+    {
+      "name": "Glowing Handwraps",
+      "slot": "hands",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "intellect": 6,
+        "spirit": 6
+      },
+      "secondary_stats": {
+        "healing_power": 16
+      },
+      "armor_type": "cloth",
+      "armor_value": 42,
+      "stat_template": "spi_healer",
+      "item_id": "upd_glowing_handwraps"
+    },
+    {
+      "name": "Moss-Grown Blade",
+      "slot": "main_hand",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 11,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "defense_rating": 7
+      },
+      "weapon_damage_min": 68,
+      "weapon_damage_max": 92,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "upd_moss_grown_blade"
+    },
+    {
+      "name": "Girdle That Lights the Way",
+      "slot": "waist",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "intellect": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 201,
+      "stat_template": "str_int_hybrid",
+      "item_id": "upd_girdle_that_lights_the_way"
+    },
+    {
+      "name": "Star You Can Reach",
+      "slot": "ring",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "strength": 9,
+        "agility": 9
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "upd_star_you_can_reach"
+    }
+  ],
+  "What's Eating the Blossom": [
+    {
+      "name": "Silk It Meant to Use",
+      "slot": "back",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 14
+      },
+      "armor_type": "cloth",
+      "armor_value": 37,
+      "stat_template": "spi_healer",
+      "item_id": "upd_silk_it_meant_to_use"
+    },
+    {
+      "name": "Chewed Bough",
+      "slot": "two_hand",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 25,
+        "stamina": 25
+      },
+      "secondary_stats": {
+        "spell_power": 20
+      },
+      "weapon_damage_min": 37,
+      "weapon_damage_max": 50,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "upd_chewed_bough"
+    },
+    {
+      "name": "Petal-Lined Leggings",
+      "slot": "legs",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "strength": 15,
+        "agility": 15
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 121,
+      "stat_template": "agi_physical",
+      "item_id": "upd_petal_lined_leggings"
+    },
+    {
+      "name": "Greaves, Green Forever",
+      "slot": "legs",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "defense_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 291,
+      "stat_template": "str_physical",
+      "item_id": "upd_greaves,_green_forever"
+    }
+  ],
+  "The Squirrel Who Remembers Where": [
+    {
+      "name": "The One It Was Looking For",
+      "slot": "ring",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "strength": 8,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "defense_rating": 5
+      },
+      "stat_template": "str_physical",
+      "item_id": "upd_the_one_it_was_looking_for"
+    },
+    {
+      "name": "Nut-Brown Hood",
+      "slot": "head",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "agility": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 102,
+      "stat_template": "agi_physical",
+      "item_id": "upd_nut_brown_hood"
+    },
+    {
+      "name": "Bow of Bent Hazel",
+      "slot": "ranged",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 6,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "attack_power": 11
+      },
+      "weapon_damage_min": 57,
+      "weapon_damage_max": 78,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "upd_bow_of_bent_hazel"
+    },
+    {
+      "name": "Robe Full of Pockets",
+      "slot": "chest",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "intellect": 9,
+        "spirit": 9
+      },
+      "secondary_stats": {
+        "healing_power": 23
+      },
+      "armor_type": "cloth",
+      "armor_value": 60,
+      "stat_template": "spi_healer",
+      "item_id": "upd_robe_full_of_pockets"
+    }
+  ],
+  "The One Who's Been Counting": [
+    {
+      "name": "Tally Stick",
+      "slot": "main_hand",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "weapon_type": "mace_1h",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 22,
+        "mp5": 2
+      },
+      "weapon_damage_min": 64,
+      "weapon_damage_max": 87,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "upd_tally_stick"
+    },
+    {
+      "name": "Spectacles on a Cord",
+      "slot": "neck",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "spell_power": 8
+      },
+      "stat_template": "int_caster",
+      "item_id": "upd_spectacles_on_a_cord"
+    },
+    {
+      "name": "Digger's Pauldrons",
+      "slot": "shoulder",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "strength": 10,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "defense_rating": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 233,
+      "stat_template": "str_physical",
+      "item_id": "upd_diggers_pauldrons"
+    },
+    {
+      "name": "Velvet Waistcoat",
+      "slot": "chest",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "agility": 14,
+        "stamina": 14
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 114,
+      "stat_template": "agi_physical",
+      "item_id": "upd_velvet_waistcoat"
+    }
+  ],
+  "The Newt on the Ceiling": [
+    {
+      "name": "Newt-Skin Girdle",
+      "slot": "waist",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "strength": 10,
+        "agility": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 81,
+      "stat_template": "agi_physical",
+      "item_id": "upd_newt_skin_girdle"
+    },
+    {
+      "name": "Ripple, Set in Silver",
+      "slot": "ring",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "spell_power": 13,
+        "crit_chance_spell": 4
+      },
+      "stat_template": "int_caster",
+      "item_id": "upd_ripple,_set_in_silver"
+    },
+    {
+      "name": "Hood of the Other Way Up",
+      "slot": "head",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "intellect": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 159,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "upd_hood_of_the_other_way_up"
+    },
+    {
+      "name": "Lily-Stem Wand",
+      "slot": "ranged",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 14
+      },
+      "weapon_damage_min": 56,
+      "weapon_damage_max": 76,
+      "attack_speed": 1.9,
+      "stat_template": "spi_healer",
+      "item_id": "upd_lily_stem_wand"
+    }
+  ]
+}

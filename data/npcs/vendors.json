@@ -99460,6 +99460,80 @@
         "flux_weak",
         "coal"
       ]
+    },
+    {
+      "vendor_id": "upd_innkeeper",
+      "name": "Innkeeper Rosamund Teague",
+      "zone": "upside-down_forest",
+      "x": 100,
+      "y": 166,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 32,
+      "sells_gear": false,
+      "race": "human",
+      "gender": "female",
+      "appearance_variant": 34,
+      "facing": "down",
+      "greeting": "Bedrooms are down the stairs, and the cellar's up. You'll get it wrong for the first week, and I've put a cushion on the beam. If you hear a creak in the night, then that's only the tree. If you hear a creak, and then your tea slides, you come and wake me. I can bind your hearth here.",
+      "sells": [
+        "meal_spiced_haunch",
+        "drink_honeyed_mead",
+        "spiced_wine",
+        "cook_flour",
+        "cook_honey",
+        "cook_water",
+        "salt"
+      ]
+    },
+    {
+      "vendor_id": "upd_shop",
+      "name": "Kwabena Asante, Rope and Hooks",
+      "zone": "upside-down_forest",
+      "x": 124,
+      "y": 164,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 32,
+      "sells_gear": false,
+      "race": "human",
+      "gender": "male",
+      "appearance_variant": 36,
+      "facing": "left",
+      "greeting": "What have you got on your belt? Is that all? You want a hook on it, friend. I sell four sizes of hook. People come out of Hillsbrad with a good stout pair of boots on, and they say, 'I've been in a wood before.' I say, 'You've been in one of the *old-fashioned* ones.'",
+      "sells": [
+        "healing_potion_greater",
+        "mana_potion_greater",
+        "parchment",
+        "vial_empty",
+        "broadhead_arrows",
+        "quarrel_bolts",
+        "beast_lure"
+      ]
+    },
+    {
+      "vendor_id": "upd_smith",
+      "name": "Hilde Barkbiter, Smith",
+      "zone": "upside-down_forest",
+      "x": 130,
+      "y": 172,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 32,
+      "sells_gear": true,
+      "race": "dwarf",
+      "gender": "female",
+      "appearance_variant": 21,
+      "facing": "left",
+      "greeting": "I've got the only chimney in the wood that goes down. It draws beautifully. There's an owl at the bottom who isn't speaking to me. I came for the iron, it gets pulled up in the roots, you can just go along and pick it like apples. I'd recommend a helmet. It's good for business, and it's also the apples.",
+      "sells": [
+        "whetstone",
+        "flux_weak",
+        "coal"
+      ]
     }
   ]
 }

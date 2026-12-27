@@ -9370,6 +9370,318 @@
       "won": "It goes past you. It goes up the hill, red in front and yellow after it, and the blue comes last, and it's taking its time. A woman in an apron stands and looks at her two hands. They're brown, and they've got freckles on. She laughs, and there's nobody there.\n\nFrom somewhere behind you a small voice says, \"What's *that* one called?\"",
       "objective": "clr_first_back"
     },
+    "hr_the_borrowed_one": {
+      "zone": "The Salt Road",
+      "level": 59,
+      "waves": [
+        [
+          "Post Spitter",
+          "Post Digger",
+          "Post Wasp"
+        ],
+        [
+          "The One That Learned Your Name",
+          "Post Wasp"
+        ]
+      ],
+      "where": "the road at the foot of the Hold",
+      "intro": "It's standing in the road with its back to you, and it's got your cloak on, or the shape of one. It turns round. It's got nearly everything right. \"I was born in a hut,\" it says, in your voice. \"I was born in a crypt. I was born on a boat.\"",
+      "between": [
+        "\"Which one was it?\" says the thing with your face. It's really asking. Then the face comes open down the middle, and there are far too many legs in there."
+      ],
+      "won": "It's folded up on the sand, and it's gone back to being something small with a shell. \"I'll start again,\" it says, very quietly, and it's nobody's voice in particular.",
+      "at": [
+        101,
+        19
+      ],
+      "radius": 4,
+      "objective": "hr_the_borrowed_one",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 1.0,
+        "damage": 0.9
+      }
+    },
+    "hr_the_soft_voice": {
+      "zone": "Western Plaguelands South",
+      "level": 54,
+      "waves": [
+        [
+          "Scarlet Outrider",
+          "Scarlet Field Chaplain",
+          "Scarlet Outrider"
+        ],
+        [
+          "Inquisitor Marguerite Sole",
+          "Scarlet Field Chaplain"
+        ]
+      ],
+      "where": "the road outside the Bulwark",
+      "intro": "She's got a kind face, and she's holding a lantern, and she's soaked through. \"You've come a long way round to get here, haven't you?\" says Marguerite Sole. \"You must be so tired. Come home with me.\"",
+      "between": [
+        "\"I'd hoped that you'd be sensible,\" she says, and she sets the lantern down on the wet road, and she takes her gloves off a finger at a time."
+      ],
+      "won": "The lantern's gone out. She's still talking, but there isn't anybody listening to it, and after a while she seems to notice.",
+      "at": [
+        13,
+        88
+      ],
+      "radius": 4,
+      "objective": "hr_the_soft_voice",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 1.1,
+        "damage": 1.0
+      }
+    },
+    "kr_the_drumhead": {
+      "zone": "The Ascendant Bastions",
+      "level": 57,
+      "waves": [
+        [
+          "Bastion Legionary",
+          "Ascendancy Storm Caller",
+          "Causeway Construct Hound"
+        ],
+        [
+          "Provost Isaura Venn",
+          "Bastion Shield Drone"
+        ]
+      ],
+      "where": "the causeway, outside the road to Aurelion",
+      "intro": "There are two drums, and a very young man standing between them with no gloves on. The Provost's got a paper in her hand, and she's smoothing it flat. \"We've an audience,\" says Isaura Venn. \"I'd hoped for one.\"",
+      "between": [
+        "\"You'll do as well as he would,\" she says, and she hands the paper to a drummer, and she draws. Behind her the young man looks at the open road, and then he runs."
+      ],
+      "won": "One of the drums has rolled off the edge. It booms every time that it hits something, all the way down, for a very long time.",
+      "at": [
+        18,
+        206
+      ],
+      "radius": 4,
+      "objective": "kr_the_drumhead",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 1.0,
+        "damage": 1.0
+      }
+    },
+    "xr_the_hat": {
+      "zone": "The Unfinished Hills",
+      "level": 61,
+      "waves": [
+        [
+          "Rough Cut",
+          "Chisel-Hand",
+          "Rough Cut"
+        ],
+        [
+          "The One With Tam's Hat On",
+          "Fevered Clay"
+        ]
+      ],
+      "where": "the path in from the Shore, in the Unfinished Hills",
+      "intro": "It's got a very small hat on, right on the top. It bends down, and down, until its face is level with yours, and it's got a thumbprint where the nose should be. \"EVENING,\" it says. \"I'M TAM, IS THERE ANY PEPPER?\"",
+      "between": [
+        "\"TAM DOES THIS,\" it tells you, and it cracks its knuckles, and bits come off. Somebody shouts, from inside its coat pocket, that he's never done that in his life."
+      ],
+      "won": "It sits down with a thump, and it takes the hat off, and it holds it out to you in two fingers. A cross man with no hat climbs out of its pocket, and he pats it on the knee, and he says that it was the voice that needed work.",
+      "at": [
+        18,
+        150
+      ],
+      "radius": 4,
+      "objective": "xr_the_hat",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 1.0,
+        "damage": 1.5
+      }
+    },
+    "cb_wa_point_raid": {
+      "zone": "West Azshara",
+      "at": [
+        31,
+        154
+      ],
+      "radius": 3,
+      "level": 58,
+      "scales": false,
+      "waves": [
+        [
+          "Haldarr Rogue",
+          "Haldarr Trickster",
+          "Haldarr Rogue"
+        ],
+        [
+          "Haldarr Felsworn",
+          "Haldarr Felsworn",
+          "Haldarr Trickster"
+        ],
+        [
+          "Forlorn Doomguard",
+          "Haldarr Felsworn",
+          "Haldarr Rogue"
+        ]
+      ],
+      "intro": "The lumber stacks at Talrendis Point loom in the dark, and the first satyrs come over them laughing. More are coming up the beach behind them.",
+      "between": [
+        "The rogues fall back and the felsworn come forward, brands glowing, chanting to something on the Forlorn Ridge.",
+        "A doomguard steps out of a burst of green fire, bought and paid for, and the last of the felsworn rally to it."
+      ],
+      "won": "The beach is quiet, the lumber is still stacked and the satyrs that ran are running a long way. Talrendis Point holds.",
+      "objective": "cb_wa_point_raid",
+      "where": "the lumber stacks at Talrendis Point",
+      "callboard": true
+    },
+    "cb_dw_ravine_raid": {
+      "zone": "Deadwind West",
+      "at": [
+        56,
+        37
+      ],
+      "radius": 3,
+      "level": 58,
+      "scales": false,
+      "waves": [
+        [
+          "Grosh'gok Brute",
+          "Grosh'gok Two-Face",
+          "Grosh'gok Brute"
+        ],
+        [
+          "Grosh'gok Sore-Shaman",
+          "Chained Mauler",
+          "Grosh'gok Two-Face"
+        ],
+        [
+          "Chained Mauler",
+          "Grosh'gok Brute",
+          "Grosh'gok Sore-Shaman"
+        ]
+      ],
+      "intro": "The ravine narrows to a gap you could hold with a handful of people, and the first Grosh'gok come round the bend roaring.",
+      "between": [
+        "The brutes fall back, and the shamans come up behind the chained maulers, dragging them on their chains.",
+        "One last push comes round the bend, maulers off their chains and the shamans howling behind them."
+      ],
+      "won": "The ravine's full of quiet, and what's left of the raid is running back to the compound. The Crossing's safe for another night.",
+      "objective": "cb_dw_ravine_raid",
+      "where": "the mouth of Deadwind Ravine",
+      "callboard": true
+    },
+    "cb_de_rupture_fence": {
+      "zone": "Deadwind East",
+      "at": [
+        151,
+        95
+      ],
+      "radius": 3,
+      "level": 59,
+      "scales": false,
+      "waves": [
+        [
+          "Bloated Walker",
+          "Bloated Walker",
+          "Gorge Slagcrawler"
+        ],
+        [
+          "Fused Mass",
+          "Bloated Walker",
+          "Gorge Slagcrawler"
+        ],
+        [
+          "Many-Armed Thing",
+          "Fused Mass",
+          "Bloated Walker"
+        ]
+      ],
+      "intro": "The sample team kneels at the fence with their jars, and the first bloated walkers lurch out of the glow toward them.",
+      "between": [
+        "The walkers go down, and the fused masses roll out of the glow after them, slow and heavy.",
+        "The ground shakes, and a many-armed thing hauls itself up out of the glow, the last of them at its back."
+      ],
+      "won": "The team seals its last jar and stands up. Nothing else comes out of the glow. They walk back to the Watch with every sample and every hand.",
+      "objective": "cb_de_rupture_fence",
+      "where": "the fence at the Rupture",
+      "callboard": true
+    },
+    "pts_new_arrival": {
+      "zone": "The Petrified Sea",
+      "at": [
+        96,
+        176
+      ],
+      "radius": 5,
+      "level": 53,
+      "waves": [
+        [
+          "Fin in the Road",
+          "Fin in the Road"
+        ],
+        [
+          "Hammerhead, Living Up to It",
+          "Fin in the Road",
+          "Fin in the Road"
+        ],
+        [
+          "White Gull, Very Heavy",
+          "Hammerhead, Living Up to It",
+          "White Gull, Very Heavy",
+          "Fin in the Road"
+        ]
+      ],
+      "where": "the west side of Dead Reckoning",
+      "intro": "You hear it before you see it. It's a ship, and it's got everything set, and it's coming down the back of the wave with a noise like a saw. Then it stops, and nobody on it does. Perpetua's shouting for the blankets. There are nineteen people lying on the green, groaning, and there's a fin coming up the road, and there's another one behind it.",
+      "between": [
+        "A cabin boy's sitting up. He's looking at the sea, and he's looking at his hand, flat on the top of it. \"You're all right, love,\" says Xochitl. \"It does that.\"",
+        "They've got fourteen of them onto the deck. There's one old man who won't be carried. He's walking, by himself, very slowly, with his arms held out as if it might start moving."
+      ],
+      "won": "That's all nineteen. Fergal's got soup on, and it's gone to the end of the table. The captain's the last. He stands at the rail with a blanket on and he looks out at it.\n\n\"But it's on the *chart*,\" he says.\n\n\"There we are,\" says Xochitl.",
+      "objective": "pts_new_arrival"
+    },
+    "pts_all_through_the_square": {
+      "zone": "The Petrified Sea",
+      "at": [
+        118,
+        174
+      ],
+      "radius": 6,
+      "level": 54,
+      "waves": [
+        [
+          "Slab-Cutter",
+          "Slab-Cutter"
+        ],
+        [
+          "Company Ganger",
+          "Slab-Cutter",
+          "Slab-Cutter"
+        ],
+        [
+          "Company Ganger",
+          "Slab-Cutter",
+          "Company Ganger",
+          "Breaker, Mid-Fall"
+        ]
+      ],
+      "where": "the square in Dead Reckoning, at night",
+      "intro": "It's past midnight, and nobody's gone to bed. They're all along the rails with their lamps shut. Then Tomasz puts his finger up. There's a small sound, like somebody running a thumb down a comb, and there it is. It's a fin, and it's as long as your thumb. It's got another one behind it. \"Don't anybody *move*,\" says Perpetua. And there are boots on the planks.",
+      "between": [
+        "\"That's Company property!\" There's a man with a sack. He gets as far as the bell, and Gharzul's standing next to it. He doesn't do anything. He only looks down, and he says, \"Do you take salt?\"",
+        "There are hundreds of them. They're coming up through the square in lines, and they go round people's feet. Philippa's got her skirt held up in both hands, and she's crying, and she doesn't seem to have noticed."
+      ],
+      "won": "They've gone through. You can hear them going away down the trough, like rain on a long roof. The planks have got a thousand tiny scratches in them, all going the same way.\n\nNobody wants to be the first to talk. Then Fergal says that he'll put the kettle on, and somebody ought to fetch it back from the end of the table.",
+      "objective": "pts_all_through_the_square"
+    },
     "sn_the_debt": {
       "zone": "Central Barrens",
       "level": 14,
@@ -9793,317 +10105,73 @@
         "damage": 1.25
       }
     },
-    "hr_the_borrowed_one": {
-      "zone": "The Salt Road",
-      "level": 59,
-      "waves": [
-        [
-          "Post Spitter",
-          "Post Digger",
-          "Post Wasp"
-        ],
-        [
-          "The One That Learned Your Name",
-          "Post Wasp"
-        ]
-      ],
-      "where": "the road at the foot of the Hold",
-      "intro": "It's standing in the road with its back to you, and it's got your cloak on, or the shape of one. It turns round. It's got nearly everything right. \"I was born in a hut,\" it says, in your voice. \"I was born in a crypt. I was born on a boat.\"",
-      "between": [
-        "\"Which one was it?\" says the thing with your face. It's really asking. Then the face comes open down the middle, and there are far too many legs in there."
-      ],
-      "won": "It's folded up on the sand, and it's gone back to being something small with a shell. \"I'll start again,\" it says, very quietly, and it's nobody's voice in particular.",
-      "at": [
-        101,
-        19
-      ],
-      "radius": 4,
-      "objective": "hr_the_borrowed_one",
-      "scales": true,
-      "rescale_kits": true,
-      "stars": true,
-      "tune": {
-        "health": 1.0,
-        "damage": 0.9
-      }
-    },
-    "hr_the_soft_voice": {
-      "zone": "Western Plaguelands South",
-      "level": 54,
-      "waves": [
-        [
-          "Scarlet Outrider",
-          "Scarlet Field Chaplain",
-          "Scarlet Outrider"
-        ],
-        [
-          "Inquisitor Marguerite Sole",
-          "Scarlet Field Chaplain"
-        ]
-      ],
-      "where": "the road outside the Bulwark",
-      "intro": "She's got a kind face, and she's holding a lantern, and she's soaked through. \"You've come a long way round to get here, haven't you?\" says Marguerite Sole. \"You must be so tired. Come home with me.\"",
-      "between": [
-        "\"I'd hoped that you'd be sensible,\" she says, and she sets the lantern down on the wet road, and she takes her gloves off a finger at a time."
-      ],
-      "won": "The lantern's gone out. She's still talking, but there isn't anybody listening to it, and after a while she seems to notice.",
-      "at": [
-        13,
-        88
-      ],
-      "radius": 4,
-      "objective": "hr_the_soft_voice",
-      "scales": true,
-      "rescale_kits": true,
-      "stars": true,
-      "tune": {
-        "health": 1.1,
-        "damage": 1.0
-      }
-    },
-    "kr_the_drumhead": {
-      "zone": "The Ascendant Bastions",
-      "level": 57,
-      "waves": [
-        [
-          "Bastion Legionary",
-          "Ascendancy Storm Caller",
-          "Causeway Construct Hound"
-        ],
-        [
-          "Provost Isaura Venn",
-          "Bastion Shield Drone"
-        ]
-      ],
-      "where": "the causeway, outside the road to Aurelion",
-      "intro": "There are two drums, and a very young man standing between them with no gloves on. The Provost's got a paper in her hand, and she's smoothing it flat. \"We've an audience,\" says Isaura Venn. \"I'd hoped for one.\"",
-      "between": [
-        "\"You'll do as well as he would,\" she says, and she hands the paper to a drummer, and she draws. Behind her the young man looks at the open road, and then he runs."
-      ],
-      "won": "One of the drums has rolled off the edge. It booms every time that it hits something, all the way down, for a very long time.",
-      "at": [
-        18,
-        206
-      ],
-      "radius": 4,
-      "objective": "kr_the_drumhead",
-      "scales": true,
-      "rescale_kits": true,
-      "stars": true,
-      "tune": {
-        "health": 1.0,
-        "damage": 1.0
-      }
-    },
-    "xr_the_hat": {
-      "zone": "The Unfinished Hills",
-      "level": 61,
-      "waves": [
-        [
-          "Rough Cut",
-          "Chisel-Hand",
-          "Rough Cut"
-        ],
-        [
-          "The One With Tam's Hat On",
-          "Fevered Clay"
-        ]
-      ],
-      "where": "the path in from the Shore, in the Unfinished Hills",
-      "intro": "It's got a very small hat on, right on the top. It bends down, and down, until its face is level with yours, and it's got a thumbprint where the nose should be. \"EVENING,\" it says. \"I'M TAM, IS THERE ANY PEPPER?\"",
-      "between": [
-        "\"TAM DOES THIS,\" it tells you, and it cracks its knuckles, and bits come off. Somebody shouts, from inside its coat pocket, that he's never done that in his life."
-      ],
-      "won": "It sits down with a thump, and it takes the hat off, and it holds it out to you in two fingers. A cross man with no hat climbs out of its pocket, and he pats it on the knee, and he says that it was the voice that needed work.",
-      "at": [
-        18,
-        150
-      ],
-      "radius": 4,
-      "objective": "xr_the_hat",
-      "scales": true,
-      "rescale_kits": true,
-      "stars": true,
-      "tune": {
-        "health": 1.0,
-        "damage": 1.5
-      }
-    },
-    "cb_wa_point_raid": {
-      "zone": "West Azshara",
-      "at": [
-        31,
-        154
-      ],
-      "radius": 3,
-      "level": 58,
-      "scales": false,
-      "waves": [
-        [
-          "Haldarr Rogue",
-          "Haldarr Trickster",
-          "Haldarr Rogue"
-        ],
-        [
-          "Haldarr Felsworn",
-          "Haldarr Felsworn",
-          "Haldarr Trickster"
-        ],
-        [
-          "Forlorn Doomguard",
-          "Haldarr Felsworn",
-          "Haldarr Rogue"
-        ]
-      ],
-      "intro": "The lumber stacks at Talrendis Point loom in the dark, and the first satyrs come over them laughing. More are coming up the beach behind them.",
-      "between": [
-        "The rogues fall back and the felsworn come forward, brands glowing, chanting to something on the Forlorn Ridge.",
-        "A doomguard steps out of a burst of green fire, bought and paid for, and the last of the felsworn rally to it."
-      ],
-      "won": "The beach is quiet, the lumber is still stacked and the satyrs that ran are running a long way. Talrendis Point holds.",
-      "objective": "cb_wa_point_raid",
-      "where": "the lumber stacks at Talrendis Point",
-      "callboard": true
-    },
-    "cb_dw_ravine_raid": {
-      "zone": "Deadwind West",
-      "at": [
-        56,
-        37
-      ],
-      "radius": 3,
-      "level": 58,
-      "scales": false,
-      "waves": [
-        [
-          "Grosh'gok Brute",
-          "Grosh'gok Two-Face",
-          "Grosh'gok Brute"
-        ],
-        [
-          "Grosh'gok Sore-Shaman",
-          "Chained Mauler",
-          "Grosh'gok Two-Face"
-        ],
-        [
-          "Chained Mauler",
-          "Grosh'gok Brute",
-          "Grosh'gok Sore-Shaman"
-        ]
-      ],
-      "intro": "The ravine narrows to a gap you could hold with a handful of people, and the first Grosh'gok come round the bend roaring.",
-      "between": [
-        "The brutes fall back, and the shamans come up behind the chained maulers, dragging them on their chains.",
-        "One last push comes round the bend, maulers off their chains and the shamans howling behind them."
-      ],
-      "won": "The ravine's full of quiet, and what's left of the raid is running back to the compound. The Crossing's safe for another night.",
-      "objective": "cb_dw_ravine_raid",
-      "where": "the mouth of Deadwind Ravine",
-      "callboard": true
-    },
-    "cb_de_rupture_fence": {
-      "zone": "Deadwind East",
-      "at": [
-        151,
-        95
-      ],
-      "radius": 3,
-      "level": 59,
-      "scales": false,
-      "waves": [
-        [
-          "Bloated Walker",
-          "Bloated Walker",
-          "Gorge Slagcrawler"
-        ],
-        [
-          "Fused Mass",
-          "Bloated Walker",
-          "Gorge Slagcrawler"
-        ],
-        [
-          "Many-Armed Thing",
-          "Fused Mass",
-          "Bloated Walker"
-        ]
-      ],
-      "intro": "The sample team kneels at the fence with their jars, and the first bloated walkers lurch out of the glow toward them.",
-      "between": [
-        "The walkers go down, and the fused masses roll out of the glow after them, slow and heavy.",
-        "The ground shakes, and a many-armed thing hauls itself up out of the glow, the last of them at its back."
-      ],
-      "won": "The team seals its last jar and stands up. Nothing else comes out of the glow. They walk back to the Watch with every sample and every hand.",
-      "objective": "cb_de_rupture_fence",
-      "where": "the fence at the Rupture",
-      "callboard": true
-    },
-    "pts_new_arrival": {
-      "zone": "The Petrified Sea",
-      "at": [
-        96,
-        176
-      ],
-      "radius": 5,
-      "level": 53,
-      "waves": [
-        [
-          "Fin in the Road",
-          "Fin in the Road"
-        ],
-        [
-          "Hammerhead, Living Up to It",
-          "Fin in the Road",
-          "Fin in the Road"
-        ],
-        [
-          "White Gull, Very Heavy",
-          "Hammerhead, Living Up to It",
-          "White Gull, Very Heavy",
-          "Fin in the Road"
-        ]
-      ],
-      "where": "the west side of Dead Reckoning",
-      "intro": "You hear it before you see it. It's a ship, and it's got everything set, and it's coming down the back of the wave with a noise like a saw. Then it stops, and nobody on it does. Perpetua's shouting for the blankets. There are nineteen people lying on the green, groaning, and there's a fin coming up the road, and there's another one behind it.",
-      "between": [
-        "A cabin boy's sitting up. He's looking at the sea, and he's looking at his hand, flat on the top of it. \"You're all right, love,\" says Xochitl. \"It does that.\"",
-        "They've got fourteen of them onto the deck. There's one old man who won't be carried. He's walking, by himself, very slowly, with his arms held out as if it might start moving."
-      ],
-      "won": "That's all nineteen. Fergal's got soup on, and it's gone to the end of the table. The captain's the last. He stands at the rail with a blanket on and he looks out at it.\n\n\"But it's on the *chart*,\" he says.\n\n\"There we are,\" says Xochitl.",
-      "objective": "pts_new_arrival"
-    },
-    "pts_all_through_the_square": {
-      "zone": "The Petrified Sea",
+    "upd_hold_the_winch": {
+      "zone": "The Upside-Down Forest",
       "at": [
         118,
-        174
+        36
       ],
-      "radius": 6,
-      "level": 54,
+      "radius": 5,
+      "level": 34,
       "waves": [
         [
-          "Slab-Cutter",
-          "Slab-Cutter"
+          "Cloud-Netter",
+          "Cloud-Netter"
         ],
         [
-          "Company Ganger",
-          "Slab-Cutter",
-          "Slab-Cutter"
+          "Cloud on a Rope",
+          "Cloud-Netter",
+          "Cloud-Netter"
         ],
         [
-          "Company Ganger",
-          "Slab-Cutter",
-          "Company Ganger",
-          "Breaker, Mid-Fall"
+          "Cloud-Netter",
+          "Cloud on a Rope",
+          "Cloud-Netter",
+          "Cloud-Netter"
         ]
       ],
-      "where": "the square in Dead Reckoning, at night",
-      "intro": "It's past midnight, and nobody's gone to bed. They're all along the rails with their lamps shut. Then Tomasz puts his finger up. There's a small sound, like somebody running a thumb down a comb, and there it is. It's a fin, and it's as long as your thumb. It's got another one behind it. \"Don't anybody *move*,\" says Perpetua. And there are boots on the planks.",
+      "where": "the big winch in the Nettery",
+      "intro": "Kwabena's got his shoulder against the brake. \"It's got to go up *slowly*,\" he says. \"If we just let go, then it'll take the roof off somebody.\" There's a cloud on the end of the rope, as big as a church, and it's leaning. Behind you somebody says, \"Oi! That's paid for!\"",
       "between": [
-        "\"That's Company property!\" There's a man with a sack. He gets as far as the bell, and Gharzul's standing next to it. He doesn't do anything. He only looks down, and he says, \"Do you take salt?\"",
-        "There are hundreds of them. They're coming up through the square in lines, and they go round people's feet. Philippa's got her skirt held up in both hands, and she's crying, and she doesn't seem to have noticed."
+        "The rope goes out a yard at a time. The cloud's stopped straining. It's looking at the hole that it came from. \"Easy,\" says Kwabena. \"Easy, my darling.\"",
+        "It's up among the roots now. One of them's moved. It's put out one long finger, and it's touched the edge of it. \"Did you *see* that?\" says Kwabena, and he nearly lets go."
       ],
-      "won": "They've gone through. You can hear them going away down the trough, like rain on a long roof. The planks have got a thousand tiny scratches in them, all going the same way.\n\nNobody wants to be the first to talk. Then Fergal says that he'll put the kettle on, and somebody ought to fetch it back from the end of the table.",
-      "objective": "pts_all_through_the_square"
+      "won": "The end of the rope goes by your ear, and up, and it's gone.\n\nAll of the roots close on it, very gently, one after another, the way that you'd take a baby from somebody. And the whole wood creaks. It isn't slipping. It's going *up*, about an inch.\n\n\"That's one,\" says Kwabena. He's got something in his eye. \"How many have they got?\"",
+      "objective": "upd_hold_the_winch"
+    },
+    "upd_which_way_up": {
+      "zone": "The Upside-Down Forest",
+      "at": [
+        112,
+        124
+      ],
+      "radius": 6,
+      "level": 34,
+      "waves": [
+        [
+          "Tree That's Had Enough",
+          "Bat That Stands Up Straight"
+        ],
+        [
+          "Bat That Stands Up Straight",
+          "Bat That Stands Up Straight",
+          "Tree That's Had Enough"
+        ],
+        [
+          "Cloud-Netter",
+          "Tree That's Had Enough",
+          "Cloud-Netter",
+          "Cloud-Netter"
+        ]
+      ],
+      "where": "the edge of the Old Well",
+      "intro": "It comes up the middle of the Well, all by itself, turning over. It's a seed, and it's gold, and it's about as big as a loaf. You can't hear anybody breathing. Then every tree within a hundred yards leans in to look, and there's something flapping, and from the back there's a man's voice. \"What'd you say that a thing like that was worth?\"",
+      "between": [
+        "Wilhelmina's walked right out along the root in her slippers. She's got her hands up, like you would for a bird. \"Come on, then,\" she says. \"I'm not going to run.\"",
+        "It's going round her, quite slowly. It goes round three times. The big trees have stopped where they are, and they're all looking somewhere else, as if they'd been told that it was rude."
+      ],
+      "won": "It comes down in her two hands, and she sits down with a bump.\n\n\"It's warm,\" she says. \"I'd forgotten that. The other one was warm as well.\"\n\n\"What other one, Mrs. Oakes?\" says the Alderman, and she goes bright pink.",
+      "objective": "upd_which_way_up"
     }
   }
 }

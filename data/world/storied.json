@@ -9940,6 +9940,189 @@
    ],
    "how": "prop"
   },
+  "foremans_lunch_whistle": {
+   "name": "Foreman's Lunch Whistle",
+   "slot": "trinket",
+   "item_level": 56,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 11,
+    "stamina": 6
+   },
+   "secondary_stats": {
+    "attack_power": 28
+   },
+   "armor_value": 0,
+   "required_level": 53,
+   "sell_price": 10035,
+   "flavor_text": "It's got a brass chain, and it's got somebody else's teeth marks in it.",
+   "identity": "strength",
+   "icon_id": "gear_inv_jewelry_talisman_07",
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "haste": 0.2
+   },
+   "does": [
+    "swing:stat",
+    "Twenty Minutes",
+    "haste"
+   ],
+   "zone": "Full Fathom Five",
+   "place": "The Shaft Head",
+   "x": 37,
+   "y": 171,
+   "scene": "It's hanging on the hoist. You blow it, and a long way down, everything stops, and somebody says, 'Is it noon?'",
+   "asked": [
+    "The Shaft Head",
+    "pulley~brass~barrel",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "number_nine": {
+   "name": "Number Nine",
+   "slot": "main_hand",
+   "item_level": 57,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "axe_2h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 20,
+    "stamina": 11
+   },
+   "secondary_stats": {
+    "attack_power": 51
+   },
+   "armor_value": 0,
+   "required_level": 54,
+   "sell_price": 17869,
+   "flavor_text": "It's got her mark on the back of it. She'd made it well, and she wishes that she hadn't.",
+   "identity": "strength",
+   "icon_id": "gear_epic_axe_2h_3",
+   "weapon_damage_min": 174,
+   "weapon_damage_max": 236,
+   "attack_speed": 3.5,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "crit:sunder",
+    "For the Black",
+    null
+   ],
+   "zone": "Full Fathom Five",
+   "place": "The Cutting Floor",
+   "x": 158,
+   "y": 164,
+   "scene": "It's stuck in the last block, right up to the poll, and it's still ticking a bit, the way hot iron does.",
+   "asked": [
+    "The Cutting Floor",
+    "block~cart~rack",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "lamp_of_somebody_walking_home": {
+   "name": "Lamp of Somebody Walking Home",
+   "slot": "off_hand",
+   "item_level": 57,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 23
+   },
+   "secondary_stats": {
+    "spell_power": 51
+   },
+   "armor_value": 0,
+   "required_level": 54,
+   "sell_price": 17869,
+   "flavor_text": "It's a real one. Someone had carried it all the way down, and they'd kept it lit.",
+   "identity": "caster",
+   "icon_id": "gear_inv_tome_3",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "cast:burn",
+    "There's Somebody Here",
+    "shadow"
+   ],
+   "zone": "Full Fathom Five",
+   "place": "The Black Fathom",
+   "x": 90,
+   "y": 102,
+   "scene": "It's on the ground, in front of a pair of lead boots. The boots are pointing at the other light.",
+   "asked": [
+    "The Black Fathom",
+    "tree~ship",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "hourly_bell": {
+   "name": "Hourly Bell",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "mace_1h",
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 15,
+    "intellect": 12
+   },
+   "secondary_stats": {
+    "healing_power": 65
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It's as big as a plum, and it's got a voice like a cathedral.",
+   "identity": "healer",
+   "icon_id": "gear_epic_mace_1h_2",
+   "weapon_damage_min": 135,
+   "weapon_damage_max": 183,
+   "attack_speed": 2.6,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
+   },
+   "does": [
+    "heal:share",
+    "For Nobody in Particular",
+    null
+   ],
+   "zone": "Full Fathom Five: The Sea-Change",
+   "place": "The Drowned Chapel",
+   "x": 146,
+   "y": 109,
+   "scene": "It's on the altar step, and it's ringing, and there's nobody ringing it. It stops when you pick it up. It seems relieved.",
+   "asked": [
+    "The Drowned Chapel",
+    "statue~obelisk",
+    "epic"
+   ],
+   "how": "prop"
+  },
   "mosaics_missing_face": {
    "name": "Mosaic's Missing Face",
    "slot": "ring",
@@ -25093,6 +25276,54 @@
    "asked": [
     "The Mould Loft",
     "lectern~bench~table",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "pencil_chewed": {
+   "name": "Pencil, Chewed",
+   "slot": "ranged",
+   "item_level": 55,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "wand",
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 8,
+    "intellect": 6
+   },
+   "secondary_stats": {
+    "healing_power": 34
+   },
+   "armor_value": 0,
+   "required_level": 52,
+   "sell_price": 9680,
+   "flavor_text": "It's a carpenter's one, flat, so that it doesn't roll.",
+   "identity": "healer",
+   "icon_id": "gear_inv_wand_03",
+   "weapon_damage_min": 82,
+   "weapon_damage_max": 111,
+   "attack_speed": 2.0,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "cast:mark",
+    "I, N, and the Hat",
+    null
+   ],
+   "zone": "The Air Pocket",
+   "place": "The Big Bubble",
+   "x": 99,
+   "y": 35,
+   "scene": "It's under the seat of the rowboat. He'd put it behind his ear, and it'd fallen off when he looked up.",
+   "asked": [
+    "The Big Bubble",
+    "boat~clam",
     "rare"
    ],
    "how": "prop"
@@ -56526,6 +56757,553 @@
     "rare"
    ],
    "how": "place"
+  },
+  "mrs_cranes_very_big_hat": {
+   "name": "Mrs. Crane's Very Big Hat",
+   "slot": "head",
+   "item_level": 55,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 17
+   },
+   "secondary_stats": {
+    "spell_power": 38
+   },
+   "armor_value": 76,
+   "required_level": 52,
+   "sell_price": 9680,
+   "flavor_text": "It's got a veil, and it's got a bird on it, and it was chosen to be looked at.",
+   "identity": "caster",
+   "icon_id": "gear_inv_helmet_02",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "cast:stat",
+    "Quite Well, Thank You",
+    "intellect"
+   ],
+   "zone": "The Petrified Sea",
+   "place": "Dead Reckoning",
+   "x": 123,
+   "y": 163,
+   "scene": "It's in the third barrel from the left. There's a ticket tucked into the band.",
+   "asked": [
+    "Dead Reckoning",
+    "crate~barrel~chart",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "mug_with_one_short_leg": {
+   "name": "Mug With One Short Leg",
+   "slot": "off_hand",
+   "item_level": 55,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 11,
+    "intellect": 8
+   },
+   "secondary_stats": {
+    "healing_power": 46
+   },
+   "armor_value": 0,
+   "required_level": 52,
+   "sell_price": 9680,
+   "flavor_text": "Somebody'd got tired of chasing it, and they'd got a file.",
+   "identity": "healer",
+   "icon_id": "gear_inv_tome_8",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "heal:mana",
+    "It Stays Where You Put It",
+    null
+   ],
+   "zone": "The Petrified Sea",
+   "place": "Dead Reckoning",
+   "x": 116,
+   "y": 179,
+   "scene": "It's standing on the end of a table that slopes, and it's perfectly upright, and nobody's told it off.",
+   "asked": [
+    "Dead Reckoning",
+    "table~bell~posts",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "relieved": {
+   "name": "Relieved",
+   "slot": "neck",
+   "item_level": 57,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 21,
+    "strength": 8
+   },
+   "secondary_stats": {
+    "defense_rating": 16
+   },
+   "armor_value": 0,
+   "required_level": 54,
+   "sell_price": 17869,
+   "flavor_text": "It's a bosun's whistle. It only does the one call now, the one that you do at the end.",
+   "identity": "tank",
+   "icon_id": "gear_epic_neck_4",
+   "mix": {
+    "stamina": 0.417,
+    "strength": 0.233,
+    "defense_rating": 0.183,
+    "block_rating": 0.167
+   },
+   "does": [
+    "block:mend",
+    "I Stand Relieved",
+    null
+   ],
+   "zone": "The Petrified Sea",
+   "place": "The Wreck Field",
+   "x": 40,
+   "y": 106,
+   "scene": "It's hanging on the wheel of the red ship, where a big man's hand would have been.",
+   "asked": [
+    "The Wreck Field",
+    "galleon~raider~ship",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "ball_that_was_still_in": {
+   "name": "Ball That Was Still In",
+   "slot": "main_hand",
+   "item_level": 55,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "mace_1h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 15,
+    "stamina": 8
+   },
+   "secondary_stats": {
+    "attack_power": 38
+   },
+   "armor_value": 0,
+   "required_level": 52,
+   "sell_price": 9680,
+   "flavor_text": "It's been in there so long that it's grown a handle.",
+   "identity": "strength",
+   "icon_id": "gear_inv_mace_08",
+   "weapon_damage_min": 96,
+   "weapon_damage_max": 130,
+   "attack_speed": 2.6,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "hit_rating": 0.2
+   },
+   "does": [
+    "hit:sunder",
+    "Stand to the Side",
+    null
+   ],
+   "zone": "The Petrified Sea",
+   "place": "The Wreck Field",
+   "x": 52,
+   "y": 112,
+   "scene": "It's rolled out of a gun, and it's come to rest against a lady's wooden foot.",
+   "asked": [
+    "The Wreck Field",
+    "prow~figurehead~cannon",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "what_he_ought_to_have_said": {
+   "name": "What He Ought to Have Said",
+   "slot": "off_hand",
+   "item_level": 57,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "tome",
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "intellect": 21
+   },
+   "secondary_stats": {
+    "spell_power": 46
+   },
+   "armor_value": 0,
+   "required_level": 54,
+   "sell_price": 17869,
+   "flavor_text": "It's four pages, both sides, to an abbot. The last line stops in the middle.",
+   "identity": "caster",
+   "icon_id": "gear_epic_tome_2",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "spirit": 0.2
+   },
+   "does": [
+    "cast:strike",
+    "It Doesn't Matter Now",
+    "arcane"
+   ],
+   "zone": "The Petrified Sea",
+   "place": "The Flat Calm",
+   "x": 39,
+   "y": 35,
+   "scene": "It's under a stone by the edge of the black. There's an ink bottle next to it, and it's still got the cork out.",
+   "asked": [
+    "The Flat Calm",
+    "statue~obelisk~rowboat",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "sinker_from_the_nineteenth_day": {
+   "name": "Sinker From the Nineteenth Day",
+   "slot": "ring",
+   "item_level": 55,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 11,
+    "stamina": 6
+   },
+   "secondary_stats": {
+    "attack_power": 28
+   },
+   "armor_value": 0,
+   "required_level": 52,
+   "sell_price": 9680,
+   "flavor_text": "It's lead, and there's a loop of cut line on it, and it's been cut very clean.",
+   "identity": "agility",
+   "icon_id": "gear_inv_jewelry_ring_26",
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "crit:stat",
+    "It Looked Back",
+    "agility"
+   ],
+   "zone": "The Petrified Sea",
+   "place": "The Flat Calm",
+   "x": 57,
+   "y": 35,
+   "scene": "It's on the seat of the little boat. Whoever put it there had been meaning to come back for it.",
+   "asked": [
+    "The Flat Calm",
+    "splash~coral~rowboat",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "slab_sample_not_for_sale": {
+   "name": "Slab Sample, Not for Sale",
+   "slot": "off_hand",
+   "item_level": 57,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "shield",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 26,
+    "strength": 9
+   },
+   "secondary_stats": {
+    "block_value": 23
+   },
+   "armor_value": 752,
+   "required_level": 54,
+   "sell_price": 17869,
+   "flavor_text": "It's malachite, and it wipes clean, and there's a small fish in it.",
+   "identity": "shield_tank",
+   "icon_id": "gear_epic_shield_off_the_drowned_bell",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 87,
+   "mix": {
+    "stamina": 0.417,
+    "strength": 0.233,
+    "defense_rating": 0.183,
+    "block_rating": 0.167
+   },
+   "does": [
+    "block:strike",
+    "It Moved",
+    "nature"
+   ],
+   "zone": "The Petrified Sea",
+   "place": "The Eye",
+   "x": 103,
+   "y": 67,
+   "scene": "It's behind the crates. You put it down, and you look away, and the fish is on the other side.",
+   "asked": [
+    "The Eye",
+    "spire~brass~crate",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "pin_from_the_first_day": {
+   "name": "Pin From the First Day",
+   "slot": "main_hand",
+   "item_level": 55,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "dagger",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 13,
+    "stamina": 7
+   },
+   "secondary_stats": {
+    "attack_power": 32
+   },
+   "armor_value": 0,
+   "required_level": 52,
+   "sell_price": 9680,
+   "flavor_text": "It's brass, and it's bent by exactly as much as she said it was.",
+   "identity": "agility",
+   "icon_id": "gear_inv_throwingknife_01",
+   "weapon_damage_min": 96,
+   "weapon_damage_max": 130,
+   "attack_speed": 1.8,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "haste": 0.2
+   },
+   "does": [
+    "swing:again",
+    "Three Hairs",
+    null
+   ],
+   "zone": "The Petrified Sea",
+   "place": "The High Reef",
+   "x": 175,
+   "y": 127,
+   "scene": "It's in the reef, up to the head. It comes out as soon as you touch it, as if it'd only been waiting for a second opinion.",
+   "asked": [
+    "The High Reef",
+    "sponge~barrel~arch",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "dare_won": {
+   "name": "Dare, Won",
+   "slot": "back",
+   "item_level": 55,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 14,
+    "agility": 9
+   },
+   "secondary_stats": {
+    "dodge_rating": 7
+   },
+   "armor_value": 55,
+   "required_level": 52,
+   "sell_price": 9680,
+   "flavor_text": "It's a cape cut down from a signal flag, for somebody of about seven. It fits you anyway.",
+   "identity": "bear",
+   "icon_id": "gear_inv_misc_cape_11",
+   "mix": {
+    "stamina": 0.417,
+    "agility": 0.267,
+    "dodge_rating": 0.15,
+    "defense_rating": 0.167
+   },
+   "does": [
+    "dodge:energy",
+    "Right Through and Out the Other Side",
+    null
+   ],
+   "zone": "The Petrified Sea",
+   "place": "The High Reef",
+   "x": 172,
+   "y": 99,
+   "scene": "It's flying from the very top of the coral. There are a great many small handprints on the way up.",
+   "asked": [
+    "The High Reef",
+    "fan~cluster~rock",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "b_flat": {
+   "name": "B Flat",
+   "slot": "ranged",
+   "item_level": 55,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "bow",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 9,
+    "intellect": 8
+   },
+   "secondary_stats": {
+    "attack_power": 28
+   },
+   "armor_value": 0,
+   "required_level": 52,
+   "sell_price": 9680,
+   "flavor_text": "It's one long stem of it, green, with a bend that's just right.",
+   "identity": "hunter",
+   "icon_id": "gear_inv_weapon_bow_07",
+   "weapon_damage_min": 82,
+   "weapon_damage_max": 111,
+   "attack_speed": 2.9,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.3,
+    "intellect": 0.167,
+    "stamina": 0.15,
+    "attack_power": 0.217,
+    "crit_chance_physical": 0.167
+   },
+   "does": [
+    "shot:mark",
+    "It Rings When You Let Go",
+    null
+   ],
+   "zone": "The Petrified Sea",
+   "place": "The Kelp Stand",
+   "x": 198,
+   "y": 64,
+   "scene": "It's leaning on a holdfast, strung. The wind gets in it, and it hums, and the whole wood hums back.",
+   "asked": [
+    "The Kelp Stand",
+    "kelp~holdfast~hut",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "brush_for_the_little_one": {
+   "name": "Brush for the Little One",
+   "slot": "wrist",
+   "item_level": 55,
+   "rarity": "rare",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 9,
+    "intellect": 7
+   },
+   "secondary_stats": {
+    "healing_power": 37
+   },
+   "armor_value": 124,
+   "required_level": 52,
+   "sell_price": 9680,
+   "flavor_text": "The bristles are worn down on the one side, from always going the same way.",
+   "identity": "healer",
+   "icon_id": "gear_inv_bracer_04",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.5
+   },
+   "does": [
+    "heal:linger",
+    "Just There, by the Eye",
+    null
+   ],
+   "zone": "The Petrified Sea",
+   "place": "The Pod",
+   "x": 210,
+   "y": 177,
+   "scene": "It's on a rock on the outside of the ring. She wouldn't have taken it in.",
+   "asked": [
+    "The Pod",
+    "skull~ribs~spine",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "boots_with_a_fins_width_in_them": {
+   "name": "Boots With a Fin's Width in Them",
+   "slot": "feet",
+   "item_level": 55,
+   "rarity": "rare",
+   "armor_type": "mail",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 10,
+    "intellect": 9
+   },
+   "secondary_stats": {
+    "attack_power": 31
+   },
+   "armor_value": 199,
+   "required_level": 52,
+   "sell_price": 9680,
+   "flavor_text": "There's a groove worn across both the soles, just in the middle.",
+   "identity": "hunter",
+   "icon_id": "gear_inv_boots_plate_01",
+   "mix": {
+    "agility": 0.3,
+    "intellect": 0.167,
+    "stamina": 0.15,
+    "attack_power": 0.217,
+    "crit_chance_physical": 0.167
+   },
+   "does": [
+    "hit:stat",
+    "Knees Soft",
+    "attack_power"
+   ],
+   "zone": "The Petrified Sea",
+   "place": "The Long Swell",
+   "x": 65,
+   "y": 151,
+   "scene": "They're standing side by side at the end of a furrow, as if somebody'd stepped off.",
+   "asked": [
+    "The Long Swell",
+    "stack~statue~buoy",
+    "rare"
+   ],
+   "how": "prop"
   },
   "harpys_hot_rollers": {
    "name": "Harpy's Hot Rollers",

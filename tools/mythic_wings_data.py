@@ -41,6 +41,7 @@ from tools import mythic_wings_data_14 as DD14  # noqa: E402  (and the Old Light
 from tools import mythic_wings_data_15 as DD15  # noqa: E402  (and the Round Road's)
 from tools import mythic_wings_data_16 as DD16  # noqa: E402  (and the Vat House's)
 from tools import mythic_wings_data_17 as DD17  # noqa: E402  (and Full Fathom Five's)
+from tools import mythic_wings_data_18 as DD18  # noqa: E402  (and the Crown's)
 BOSSES.update(DD2.BOSSES)
 BOSSES.update(DD3.BOSSES)
 BOSSES.update(DD4.BOSSES)
@@ -57,6 +58,7 @@ BOSSES.update(DD14.BOSSES)
 BOSSES.update(DD15.BOSSES)
 BOSSES.update(DD16.BOSSES)
 BOSSES.update(DD17.BOSSES)
+BOSSES.update(DD18.BOSSES)
 TRASH_ROWS = {
     "Crust-Walker": (B, "sg_slag_crawler", (L,), "Hot Claw", "fire", "Cracks Open", "dot"),
     "Bathwater Cinder": (B, "elemental_fire_3", (L,), "Lukewarm Slap", "fire", "Flares Up", "debuff"),
@@ -106,6 +108,7 @@ TRASH_ROWS.update(DD14.TRASH_ROWS)
 TRASH_ROWS.update(DD15.TRASH_ROWS)
 TRASH_ROWS.update(DD16.TRASH_ROWS)
 TRASH_ROWS.update(DD17.TRASH_ROWS)
+TRASH_ROWS.update(DD18.TRASH_ROWS)
 TRASH = {f: {n: (r[0], r[1]) for n, r in TRASH_ROWS.items() if f in r[2]} for f in D.FLOORS}
 TRASH_KITS = {n: (r[3], r[4], r[5], r[6]) for n, r in TRASH_ROWS.items()}
 TRASH_ART, SUMMONS = {}, {}
@@ -209,5 +212,6 @@ for _mine, _theirs in ((LOOT, DD2.LOOT), (TRINKETS, DD2.TRINKETS), (LORE, DD2.LO
                       (LOOT, DD14.LOOT), (TRINKETS, DD14.TRINKETS), (LORE, DD14.LORE), (BOSS_LORE, DD14.BOSS_LORE),
                       (LOOT, DD15.LOOT), (TRINKETS, DD15.TRINKETS), (LORE, DD15.LORE), (BOSS_LORE, DD15.BOSS_LORE),
                       (LOOT, DD16.LOOT), (TRINKETS, DD16.TRINKETS), (LORE, DD16.LORE), (BOSS_LORE, DD16.BOSS_LORE),
-                      (LOOT, DD17.LOOT), (TRINKETS, DD17.TRINKETS), (LORE, DD17.LORE), (BOSS_LORE, DD17.BOSS_LORE)):
+                      (LOOT, DD17.LOOT), (TRINKETS, DD17.TRINKETS), (LORE, DD17.LORE), (BOSS_LORE, DD17.BOSS_LORE),
+                      (LOOT, DD18.LOOT), (TRINKETS, DD18.TRINKETS), (LORE, DD18.LORE), (BOSS_LORE, DD18.BOSS_LORE)):
     _mine.update(_theirs)

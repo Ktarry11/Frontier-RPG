@@ -651,6 +651,12 @@ PETRIFIED = {
     "weather": [{"layer": "atm_golden_motes", "strength": 0.12, "floor": 0.06, "tile": 18, "speed": (4, 1)}],
     "glows": {"strength": 0.9},
 }
+#: the Upside-Down Forest: light coming up out of the ground, and leaves going the wrong way (26 Dec 2026)
+UPSIDE = {
+    "shade": {"layer": "shade_canopy_dapple", "strength": 0.10, "tile": 12, "drift": (-0.6, -0.5)},
+    "weather": [{"layer": "atm_golden_motes", "strength": 0.24, "floor": 0.12, "tile": 14, "speed": (1, -5)}],
+    "glows": {"strength": 1.0},
+}
 #: the Slack Tide: too bright, and nothing moving (25 Dec 2026)
 SLACK_TIDE = {
     "glows": {"strength": 0.9},

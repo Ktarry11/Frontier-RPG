@@ -143,6 +143,11 @@ ZONES = {
         open={"The Colorless Country": "handbuilt_home_colorless"}, deeps="handbuilt_home_colorless_deeps", dungeon=("The Vat House",),
         doors=[("The Twin Colossals", (60, 66), (60, 70), "cave_entrances/ent_cc_arch", (8, 8), "The Colorless Country", (112, 196))],
         biome="mythical_forest", backgrounds={"The Colorless Country": "cc_country", "The Madder Ring": "cc_madder", "The Weld Ring": "cc_weld", "The Woad Ring": "cc_woad", "The Vat House": "cc_vats", "The Hare Warren": "cc_warren", "The Ochre Pit": "cc_ochre"}, effects="COLORLESS"),
+    # a wood that's the wrong way up, and the old lady who planted it (docs/upside_down_brief.md; prestige 1, world/zone_gates.py)
+    "The Upside-Down Forest": dict(
+        open={"The Upside-Down Forest": "handbuilt_home_upside"}, deeps="handbuilt_home_upside_deeps", dungeon=("The Crown",),
+        doors=[("Eastern Hillsbrad", (26, 132), (26, 136), "cave_entrances/ent_ud_arch", (8, 7), "The Upside-Down Forest", (112, 195))],
+        biome="mythical_forest", backgrounds={"The Upside-Down Forest": "cb_rootward", "The Hanging Water": "cb_glimmerpools", "The Low Wood": "fe_giant_forest", "The Crown": "ud_crown", "The Larder": "cb_rootmothers_hollow", "Under the Pond": "cb_glimmerpools"}, effects="UPSIDE"),
     # a sea that's turned to stone, and the fish still swim in it (docs/petrified_sea_brief.md; prestige 1, world/zone_gates.py)
     "The Petrified Sea": dict(
         open={"The Petrified Sea": "handbuilt_home_petrified"}, deeps="handbuilt_home_petrified_deeps", dungeon=("Full Fathom Five",),
