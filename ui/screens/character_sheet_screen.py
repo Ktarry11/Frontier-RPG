@@ -161,6 +161,8 @@ class CharacterSheetScreen(BaseScreen, _book.Leaves):
         if fill:
             pygame.draw.rect(screen, ink, (r.x, r.y, fill, r.height), border_radius=4)
         pygame.draw.rect(screen, (110, 74, 40), r, 1, border_radius=4)
+        if name in ("Health", "Mana"):
+            self.core_stat_rects.append((name.lower(), pygame.Rect(x, y, wide, 32)))
         return y + 36
 
     def render(self, screen):
@@ -229,15 +231,16 @@ class CharacterSheetScreen(BaseScreen, _book.Leaves):
         # --- what you're made of, and what keeps you standing. Hovering a stat says what it feeds.
         a = self._title(screen, L.x + 2, y, half, "Core stats")
         for name, value in stats["core_stats"].items():
-            more = value - stats["base_stats"][name]
-            a = self._row(screen, L.x + 2, a, half, name.capitalize(), f"{int(value)}" + (f"  (+{int(more)} gear)" if more > 0 else ""),
+            more = round(value) - round(stats["base_stats"][name])
+            why = " gear" if player.equipment.get_total_stat_bonuses().get(name, 0) > 0 else ""       # a race or a talent can add to it as well
+            a = self._row(screen, L.x + 2, a, half, name.capitalize(), f"{round(value)}" + (f"  (+{more}{why})" if more > 0 else ""),
                           INK_GREEN if more > 0 else INK, tip=name)
-        b = self._title(screen, x2, y, half, "Defence")
+        b = self._title(screen, x2, y, half, "Defense")
         derived = stats["derived_stats"]
-        for name, value in (("Armor", f"{d['armor']}"), ("  takes off weapon blows", f"{player.get_physical_reduction_percent():.1f}%"),
-                            ("Magic Resistance", f"{d['magic_resistance']}"), ("  takes off spells", f"{player.get_magic_reduction_percent():.1f}%"),
-                            ("Dodge", derived["dodge"]), ("Block", derived["block"]), ("Parry", derived["parry"])):
-            b = self._row(screen, x2, b, half, name, value)
+        for name, value, tip in (("Armor", f"{d['armor']}", "armor"), ("  takes off weapon blows", f"{player.get_physical_reduction_percent():.1f}%", "armor"),
+                                 ("Magic Resistance", f"{d['magic_resistance']}", "magic_resistance"), ("  takes off spells", f"{player.get_magic_reduction_percent():.1f}%", "magic_resistance"),
+                                 ("Dodge", derived["dodge"], "dodge"), ("Block", derived["block"], "block"), ("Parry", derived["parry"], "parry")):
+            b = self._row(screen, x2, b, half, name, value, tip=tip)
         # MP5 AND HP5, by the names people look for (a friend of Kyle's, 22 Dec 2026: "I tried to find a stat for mp5 and hp5
         # but couldn't locate them")
         a = self._title(screen, L.x + 2, a + 12, half, "Regeneration")
@@ -272,25 +275,25 @@ class CharacterSheetScreen(BaseScreen, _book.Leaves):
         a = self._title(screen, x, y, half, "Power")
         for name, key in (("Attack Power", "attack_power"), ("Spell Power", "spell_power"), ("Ranged Power", "ranged_attack_power"),
                           ("Healing Power", "healing_power"), ("Crit (Phys)", "crit_physical"), ("Crit (Spell)", "crit_spell"), ("Haste", "haste")):
-            a = self._row(screen, x, a, half, name, derived[key])
+            a = self._row(screen, x, a, half, name, derived[key], tip={"crit_physical": "crit_chance_physical", "crit_spell": "crit_chance_spell"}.get(key, key))
         b = self._title(screen, x2, y, half, "Resistances")
         for school, name in ((DamageSchool.FIRE, "Fire"), (DamageSchool.FROST, "Frost"), (DamageSchool.NATURE, "Nature"),
                              (DamageSchool.SHADOW, "Shadow"), (DamageSchool.ARCANE, "Arcane"), (DamageSchool.HOLY, "Holy")):
             value, pct = player.get_resistance(school), player.get_resistance_percent(school)
             # below nothing it's a vulnerability, and it has to read as one (Kyle, 6 Nov)
             b = self._row(screen, x2, b, half, name, f"{value}  (takes {-pct:.0f}% more)" if pct < 0 else f"{value}  ({pct:.1f}%)",
-                          INK_RED if pct < 0 else INK)
+                          INK_RED if pct < 0 else INK, tip=f"resist_{name.lower()}")
         # HIT: Hit and Spell Hit against their caps, then every chance at your level and against a boss three levels up (Kyle,
         # 15 Nov 2026). The off hand's is the white swing's, the only attack that pays for the second weapon.
         y = self._title(screen, x, max(a, b) + 12, R.width - 4, "Landing a blow")
-        rows = (("Hit", derived["hit_rating"]), ("Spell Hit", derived["spell_hit_rating"]), ("Main Hand", derived["hit_main_hand"]),
-                ("Off Hand", derived["hit_off_hand"]), ("Abilities", derived["hit_ability"]), ("Spells", derived["hit_spell"]),
-                ("Ranged", derived["hit_ranged"]), ("Spell Penetration", derived["spell_penetration"]),
-                ("Armor Penetration", derived["armor_penetration"]),
+        rows = (("Hit", derived["hit_rating"], "hit_rating"), ("Spell Hit", derived["spell_hit_rating"], "spell_hit_rating"), ("Main Hand", derived["hit_main_hand"], "hit_main_hand"),
+                ("Off Hand", derived["hit_off_hand"], "hit_off_hand"), ("Abilities", derived["hit_ability"], "hit_ability"), ("Spells", derived["hit_spell"], "hit_spell"),
+                ("Ranged", derived["hit_ranged"], "hit_ranged"), ("Spell Penetration", derived["spell_penetration"], "spell_penetration"),
+                ("Armor Penetration", derived["armor_penetration"], "armor_penetration"),
                 # EXPERTISE (Kyle, 1 Dec 2026): each point takes a percent off what a monster dodges and parries, the sum combat uses
-                ("Expertise", f"{expertise_of(player):g} (-{expertise_of(player):g}% enemy dodge and parry)"))
-        for name, value in rows:
-            y = self._row(screen, x, y, R.width - 4, name, value)
+                ("Expertise", f"{expertise_of(player):g} (-{expertise_of(player):g}% enemy dodge and parry)", "expertise"))
+        for name, value, tip in rows:
+            y = self._row(screen, x, y, R.width - 4, name, value, tip=tip)
 
     def _render_can_equip(self, screen, player, x, y, wide, bottom):
         """What this class can wear and hold, and what it can't (23 Dec 2026, a player: "a listing somewhere in the character sheet that
@@ -350,14 +353,12 @@ class CharacterSheetScreen(BaseScreen, _book.Leaves):
         if not hovered:
             return
 
-        if hovered in ("mana_per_turn", "hp5"):
-            from ui.stat_tooltips import stat_tooltip
-            self._draw_tooltip_lines(screen, [t for t, _kind in stat_tooltip(player, hovered)], mouse_pos)
-            return
-        lines = player.get_stat_contributions(hovered)
-        if not lines:
-            return
-        self._draw_tooltip_lines(screen, [hovered.capitalize()] + lines, mouse_pos)
+        # EVERY ROW HAS ONE (Kyle, 27 Dec 2026: "why do only some of these have hover over effects to show what each stat gives? like i have 15 sp, how?").
+        # What it does, and then what gives it, measured (ui/stat_tooltips.py), the same as the Party screen says.
+        from ui.stat_tooltips import stat_tooltip
+        lines = [t for t, _kind in stat_tooltip(player, hovered)]
+        if lines:
+            self._draw_tooltip_lines(screen, lines, mouse_pos)
 
     def _draw_tooltip_lines(self, screen, lines, mouse_pos):
         """A title and what's under it, in a box by the mouse."""

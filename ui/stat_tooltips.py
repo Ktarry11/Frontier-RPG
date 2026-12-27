@@ -90,8 +90,10 @@ def _gives_lines(member, stat, label):
 def _school_lines(member):
     base = float(getattr(member, "spell_power", 0) or 0)
     heal = float(getattr(member, "healing_power", 0) or 0)
-    lines = [(f"Spell Power {int(round(base))}", "title"),
-             ("Adds to the damage of your spells. Some gear adds more to one school:", "body")]
+    lines = [(f"Spell Power {int(round(base))}", "title"), ("Adds to the damage of your spells.", "body"), *_from_lines(member, "spell_power")]
+    if not any(float(getattr(member, f"{key}_spell_power", 0) or 0) for _n, key in SCHOOLS):
+        return lines + [("It's the same for every school: Arcane, Fire, Frost, Nature, Shadow and Holy.", "dim")]
+    lines.append(("Some of your gear adds more to one school:", "body"))
     for name, key in SCHOOLS:
         extra = float(getattr(member, f"{key}_spell_power", 0) or 0)
         total = base + extra
@@ -158,8 +160,23 @@ def stat_tooltip(member, stat_id):
         label = stat_id.title()
         lines = _gives_lines(member, stat_id, label)
         return lines
+    if stat_id in ("health", "mana"):
+        return [(f"{stat_id.title()} {int(round(_pct(member, stat_id))):,}", "title"),
+                ("How much you can take before you go down." if stat_id == "health" else "What your spells are paid for with.", "body"), *_from_lines(member, stat_id)]
+    if stat_id == "magic_resistance":
+        lines = [(f"Magic Resistance {int(round(_pct(member, 'magic_resistance'))):,}", "title")]
+        with contextlib.suppress(Exception):
+            lines.append((f"Takes {member.get_magic_reduction_percent():.1f}% off the damage of every spell, whatever school it is. It comes from gear, talents and buffs.", "body"))
+        return lines
+    if stat_id == "block":
+        both = stat_tooltip(member, "block_chance") + stat_tooltip(member, "block_value")
+        return both if getattr(member, "block_chance", 0) else both[:2] + [("You need a shield to block.", "dim")]
+    if stat_id == "expertise":
+        from entities.monster import expertise_of
+        n = expertise_of(member)
+        return [(f"Expertise {n:g}", "title"), (f"Each point takes 1% off the chance that a creature dodges or parries your blows. It comes from gear and talents.", "body")]
     if stat_id == "spell_power":
-        return _school_lines(member) + _from_lines(member, "spell_power")
+        return _school_lines(member)
     if stat_id == "healing_power":
         return [(f"Healing Power {int(round(_pct(member, 'healing_power')))}", "title"),
                 ("Adds to every heal and heal over time you cast.", "body"), *_from_lines(member, "healing_power")]
@@ -188,9 +205,7 @@ def stat_tooltip(member, stat_id):
         with contextlib.suppress(Exception):
             lines.append((f"Reduces physical damage taken by {member.get_physical_reduction_percent():.1f}% from an "
                           f"attacker of your level.", "body"))
-        from_agi = gives(member, "agility").get("armor", 0)
-        if from_agi > 0:
-            lines.append((f"  {int(round(from_agi)):,} from Agility", "body"))
+        lines += _from_lines(member, "armor")
         return lines
     if stat_id in ("dodge", "parry", "block_chance"):
         name = {"dodge": "Dodge", "parry": "Parry", "block_chance": "Block chance"}[stat_id]
@@ -277,5 +292,6 @@ def stat_tooltip(member, stat_id):
         with contextlib.suppress(Exception):
             lines.append((f"Reduces {school} damage taken by {member.get_resistance_percent(school):.1f}% from an "
                           f"attacker of your level.", "body"))
+        lines.append(("It comes from gear, buffs, and some races.", "dim"))
         return lines
     return []

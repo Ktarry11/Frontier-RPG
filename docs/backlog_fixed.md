@@ -18,6 +18,7 @@ Secrets stay counts and names only here too.
 | "it should show who in our party can use it and who it'd be an upgrade for" | `ui/gear_fit.strip`: a face and a line for each, under every quest reward and under the card of any gear in the loot and chest windows. The reward cards have the item's picture on them too. A caster's piece counts as an upgrade for a healer now | the same |
 | "when i killed a rare in the starting zone Diego commented that we completed a full dungeon" | `world/conversations.on_fight_won` took any boss at all for a dungeon. It's a dungeon's last boss now | the same |
 | "i cant see my level" | A title took the level's place on the hero's frame. It has a line of its own now (`ui/unit_frame.py`) | |
+| "why do only some of these have hover over effects to show what each stat gives? like i have 15 sp, how?" | Every row of the character sheet has one: what it does, then what gives it, measured (`ui/stat_tooltips.py`). They'd only been joined up on the Party screen | `tools/qa_sheet_tooltips.py` |
 | "we should have how many outtings are left on this page and also their mood" | Mood and Outings are at the top of the Party screen's Relationships tab | `tools/qa_party_screen_tabs.py` |
 
 ## 27 Dec 2026 (a recruit's Gear screen)
