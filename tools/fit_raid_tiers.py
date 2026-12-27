@@ -36,6 +36,12 @@ OUT = ROOT / "data/raids/tiers.json"
 PARTY = {"normal": (69, 0), "uncharted": (75, 25), "untamed": (78, 44), "unbound": (81, 66)}
 
 
+def gear(name, tier):
+    """The gear they've got by the time they stand in front of this one: a raid's last bosses are met in some of what the raid drops, as Normal's are."""
+    cap = PARTY[tier][0]
+    return cap + 3 if F.GOALS.get(name, (69,))[0] >= 75 else cap
+
+
 class Rig(F.Rig):
     def __init__(self):
         super().__init__()
@@ -115,7 +121,7 @@ def goal_of(raid, bosses, i, names, tier):
 
 
 def fit(rig, zone, names, want, goal, tier, fights, guess):
-    cap, rig.stars = PARTY[tier]
+    cap, rig.stars = gear(names[0], tier), PARTY[tier][1]
     row = table().setdefault(tier, {}).setdefault("bosses", {})[names[0]] = dict(guess)
     keep = row["hits"]
     row["hits"] = row["kit"] = max(0.6, keep * 0.6)
@@ -163,6 +169,25 @@ def fit_trash(rig, raid, zone, tier, per):
     return row
 
 
+def settle():
+    """Each difficulty has at least a tenth more health and hits at least a tenth harder than the one before it, whatever the dice said."""
+    data, n = json.loads(OUT.read_text(encoding="utf-8")), 0
+    for kind in ("bosses", "trash"):
+        names = {x for t in PARTY for x in (data.get(t) or {}).get(kind, {})}
+        for name in names:
+            was = {}
+            for t in ("uncharted", "untamed", "unbound"):
+                row = (data.get(t) or {}).get(kind, {}).get(name)
+                for k, v in (row or {}).items():
+                    least = round(was.get(k, 1.0) * 1.1, 3)
+                    if v < least:
+                        row[k], n = least, n + 1
+                was = row or was
+    OUT.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"{n} numbers raised to stay above the difficulty before")
+    return 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--tier", default="uncharted,untamed,unbound")
@@ -172,29 +197,37 @@ def main():
     ap.add_argument("--trash", action="store_true")
     ap.add_argument("--bosses", action="store_true")
     ap.add_argument("--report", action="store_true")
+    ap.add_argument("--new", action="store_true", help="only what has no numbers yet (a fit that was stopped)")
+    ap.add_argument("--settle", action="store_true", help="no fights: see that every difficulty is harder than the one before it")
     a = ap.parse_args()
+    if a.settle:
+        return settle()
     rig = Rig()
     for raid in a.raid.split(","):
         zone, bosses = F.RAIDS[raid]
         guess = {}
         for tier in a.tier.split(","):
-            if zone and not (a.only or a.bosses or a.report):
+            done = (json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}).get(tier, {})
+            if zone and not (a.only or a.bosses or a.report) and not (a.new and raid in done.get("trash", {})):
                 row = fit_trash(rig, raid, zone, tier, 2)
                 save(tier, "trash", raid, row)
                 print(f"{tier} {raid} trash: {row}", flush=True)
             if a.trash:
                 continue
             for i, names in enumerate(bosses):
-                if a.only and a.only.lower() not in names[0].lower():
+                if a.only and not any(o.lower() in names[0].lower() for o in a.only.split(",")):
                     continue
                 if a.report:
                     cells = []
-                    cap, stars = PARTY[tier]
+                    cap, stars = gear(names[0], tier), PARTY[tier][1]
                     for policy, c, s in (("careless", cap, stars), ("smart", cap, stars), ("smart", cap + 3, stars), ("smart", cap, 0)):
                         rig.stars = s
                         w, d, t = rig.many(zone, names, c, a.fights, policy, 50, tier)
                         cells.append(f"{policy} {c}, {s} points: {w:4.0%} {d:.1f} dead {t:3.0f}")
                     print(f"{tier:10s}{names[0][:28]:29s}" + "  |  ".join(cells), flush=True)
+                    continue
+                if a.new and names[0] in done.get("bosses", {}):
+                    guess[names[0]] = done["bosses"][names[0]]
                     continue
                 want, goal = goal_of(raid, bosses, i, names, tier)
                 was = guess.get(names[0])

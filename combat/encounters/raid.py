@@ -135,7 +135,7 @@ class RaidBoss(Patterned):
             self.swing()
         # what it's learned on a harder difficulty, on top of its turn (combat/encounters/raid_tiers.py)
         more = getattr(self, "learned", None)
-        if more is not None and not resting and self.short is None and self.boss.is_alive():
+        if monster is self.boss and more is not None and not resting and self.short is None and self.boss.is_alive():
             more.go()
         return used
 
