@@ -8,6 +8,13 @@ seems broken again, the guard named beside it is the first place to look.
 Secrets stay counts and names only here too.
 
 
+## 27 Dec 2026 (a recruit's Gear screen)
+
+| What | What fixed it | What keeps it fixed |
+|---|---|---|
+| "recruit inventory should be their overworld sprite": Diego was a stock blacksmith | `ui/figure.py` looked recruits up with a function that doesn't exist, and a catch-all hid it, so everybody got a stock body for their race. It draws the recruit's own picture now | `tools/qa_recruit_figure.py` |
+| His name was cut off on the little plate ("Diego Salaza") | A first name goes on the plate when the whole of it won't fit. It's all there at the top of the screen | |
+
 ## 27 Dec 2026 (one hit kills everything at level 1)
 
 | What | What fixed it | What keeps it fixed |

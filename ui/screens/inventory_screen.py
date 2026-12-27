@@ -1009,6 +1009,8 @@ class InventoryScreen(BaseScreen):
         figure.stand(screen, subject, (STAND_PANEL.centerx, STAND_PANEL.y + 436), 330)
         plaque = self.renderer.bold(13)
         name = str(subject.name)
+        if plaque.size(name)[0] > 84:                          # the whole of it's across the top of the screen, so a first name does for the plate
+            name = name.split()[0]
         while plaque.size(name)[0] > 84 and len(name) > 3:
             name = name[:-1].rstrip()
         self.renderer.draw_text(screen, name, (STAND_PANEL.centerx, STAND_PANEL.y + 9), font_size=13, color=(66, 40, 10), center=True)

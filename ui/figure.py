@@ -14,11 +14,16 @@ def figure(subject, height):
     who = subject
     rid = getattr(subject, "recruit_id", None)
     if rid:
-        try:
-            from world.recruit_manager import get_recruit_manager
-            who = get_recruit_manager().get_recruit_by_id(rid) or subject
-        except Exception:                                   # noqa: BLE001
-            who = subject
+        from world.recruit_manager import get_recruit_manager
+        who = get_recruit_manager().recruits.get(rid) or subject
+    if rid:                                                 # a recruit has a painting of their own, and that's the one who walks the map (Kyle, 27 Dec: "recruit inventory should be their overworld sprite")
+        own = f"assets/npcs/recruits/{rid}"
+        if rid == "asher":                                  # he's got more than one look
+            from world.asher import picture
+            own = picture(own)
+        pic = get_npc_sprite(own, "down", tile_height=height)
+        if pic is not None:
+            return pic
     for one in (who, subject):
         base = sprite_base_path(getattr(one, "race", None), getattr(one, "gender", None) or "male", getattr(one, "appearance_variant", 0) or 0)
         pic = get_npc_sprite(base, "down", tile_height=height) if base else None
