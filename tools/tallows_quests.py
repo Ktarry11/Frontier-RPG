@@ -192,7 +192,7 @@ QUESTS = [
       "There's a cave on the south side called the Cold Stubs. It's a graveyard. When you've gone out, properly gone, when you were old and it was time, they take what's left of your candle there, and they put it in a saucer, and it's got a little shelf. I've got my mother there, and I've got both of my gran's. There are thousands. You can go in and say good morning. "
       "You can't now, though. There's something in there that's come up off the oldest ones. It's smoke, and it stayed. It's lying on the shelves like a cat, and it's breathing all of them in. Some of the stubs have got up, and they're walking about, and they're bumping into the walls. That's somebody's gran! I can't take the children in there to see that. Would you put the stubs back to sleep, and clear the air?",
       [kill("Cold Stub", 5, zone=C), boss("The Smoke That Stayed", C)],
-      "Say good morning when you go in. It's only polite, and it can't do any harm.",
+      "Say good morning when you go in. It's only manners, and it can't do any harm.",
       "I took them this afternoon, two by two. They'd all brought a cloth. We did the first four shelves.\n\nThe little one, the one with the star, she found one with no name on it. She asked me whose it was, and I didn't know. So she's put her own name on it. She says that they can share.\n\nI don't know what I'm supposed to be teaching these children. I've only got long division.",
       T),
     Q("tal_burning_question", "It Burns Better Down Here", BRANNOCK, "Bellows-Man's", 38, 40,

@@ -1,7 +1,7 @@
 """The Vat House's mythic wing: who's in it, what they do, what they drop and what the Atlas says (docs/mythic_design.md). Read by tools/mythic_wings_data.py, which says how the rows read. The
 map's tools/handbuilt_mythic_wings_16.py and the bosses' scripts are combat/encounters/mythic_wings_16.py."""
 from tools import handbuilt_mythic_wings_16 as W
-from tools.build_underforge_loot import pct
+from tools.build_underforge_loot import hot, pct
 
 B, C, HM = "elemental_bruiser", "elemental_caster", "humanoid_warrior"
 (FULLING,) = W.FLOORS
@@ -21,7 +21,7 @@ LOOT = {
 }
 TRINKETS = {
     "Plain Linen": ("One White Corner", "w_crit", "It's the last bit, the bit that she never got to. You could put anything on it.",
-        pct("on_heal_cast", 14, 5, "my16_corner", "Anything You Like", 4, {"spell_power": 118}, "Your heals have a 14% chance to grant 118 Spell Power for 4 turns. Can't happen again for 5 turns.")),
+        hot("on_heal_cast", 16, 5, "my16_corner", "Anything You Like", 5, 1.9, "Your heals have a 16% chance to mend the ally again over 5 turns. Can't happen again for 5 turns.")),
 }
 LORE = {FULLING: "Before you can put a color in, you've got to get everything else out. You soak the cloth, and you beat it for a day, and you stretch it on hooks, and then you lay it on the grass and leave it for a month to look at the sky. There were six people who worked in here, and they used to say that theirs was the real job. Anybody could do red."}
 BOSS_LORE = {

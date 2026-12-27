@@ -652,7 +652,7 @@ HEROIC_ONLY = {
                                  "It's tied on with a bit of red wool. It was the only thing that they had to send.", "gear_epic_button_off_his_good_coat"),
     "What's Eating the Blossom": ("upd_which_ways_up", "Which Way's Up?", "off_hand", "armor", None, "arcane_crit",
                                   "It's a small cushion, and she embroidered it herself. You can read it from either end.", "gear_epic_which_ways_up"),
-    "The Last Wet Fathom": ("pts_little_ones_shell", "It's in There if You Listen", "trinket", "armor", None, "high_healer",
+    "The Last Wet Fathom": ("pts_little_ones_shell", "It's in There if You Listen", "neck", "armor", None, "high_healer",
                             "It's a small shell, and it's still soft. Hold it up to your ear. You'd think that it was only your own blood going round, but it's a bit too slow for that.", "gear_epic_in_there_if_you_listen"),
     "The Cloth of Every Color": ("clr_dress_for_the_dance", "Something to Wear to the Dance", "chest", "armor", "cloth", "haste_caster",
                                  "She cut it out of the last clean yard, on the kitchen table, in an evening. It's only got the one row of stitching, and it fits.", "gear_epic_dress_for_the_dance"),

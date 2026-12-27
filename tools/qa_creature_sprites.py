@@ -227,7 +227,7 @@ def race_mismatches():
         for tribe, want in tribes.items():
             if tribe in n.lower() and e["template"].startswith(("humanoid", "vermin")):
                 a = cs.sprite_file(n, e["template"])
-                if not a.startswith(want) and "pack runner" not in n.lower():
+                if want not in a and "pack runner" not in n.lower():
                     found[n] = f"{n} is a {tribe.title()} ({want}) and is drawn as {a}"
     return sorted(found.values())
 
