@@ -1864,6 +1864,8 @@ class CombatEngine:
         set_active_zone(self.zone)
         from world.raid_tiers import of_zone as _raid_tier_of
         _raid_tier = _raid_tier_of(getattr(self.zone, "name", self.zone))       # "normal" anywhere but in a harder raid
+        if _raid_tier == "normal":                                             # or on a hunt, out in the open
+            _raid_tier = next((e._raid_tier for e in self.enemies if getattr(e, "is_boss", False) and getattr(e, "_raid_tier", "normal") != "normal"), "normal")
         for enemy in self.enemies:
             # A SUMMONED ADD DROPS NOTHING. A boss that calls for help every
             # six turns would otherwise be an infinite loot faucet for anyone

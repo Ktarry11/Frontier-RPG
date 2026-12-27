@@ -12,6 +12,7 @@ So this dresses a character from what's really in the game: every hand-made piec
 best one it can wear in each slot for its role. Two caps matter:
     69   the day a group walks in: heroic epics and nothing from a raid
     75   everything the four tier 1 raids drop
+    78, 81, 84   the same from Uncharted, Untamed and Unbound
 """
 import functools
 import glob
@@ -91,7 +92,10 @@ def dress(char, role, cap):
     kind = next(k for k, v in V.WEIGHTS.items() if v is base_w)
     w = dict(WORTH[kind], weapon_dps=2.0 if kind in ("tank", "physical") else 0.0)
     weapons = (profile(getattr(char, "_matrix_spec", None)) or {}).get("weapons") or {}
-    rows = [r for r in pool() if r["item_level"] <= cap]
+    rows = [r for r in pool() if r["item_level"] <= min(cap, 75)]
+    if cap > 75:                                         # out of a harder raid (world/raid_tiers.py): 78, 81 and 84 are everything at 75, raised
+        from world.raid_tiers import STEP, TIERS, tier_def
+        rows = [tier_def(r, TIERS[min(3, (cap - 75) // STEP)]) if r["item_level"] >= 75 else r for r in rows]
     worn, used = {}, set()
     for slot in SLOTS:
         base = slot.rsplit("_", 1)[0] if slot[-1].isdigit() else slot

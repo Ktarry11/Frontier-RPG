@@ -99,6 +99,7 @@ class OverworldScreen(BaseScreen):
         # (zone, x, y) of the dungeon being walked into while the choice is up; its buttons are built each frame.
         self.heroic_door = None
         self.raid_door = None             # a raid's way in, while you pick its difficulty
+        self._hunt_left = None            # a hunt that you stepped back from
         self.raid_door_rects = []
         self.heroic_door_rects = []       # [(rect, "normal" | "heroic" | None for stay)]
         # A CAPITAL'S WAYSTONE WITH FRIENDS IN THE GAME (co-op, world/town/visit.py): your town or one of theirs.
@@ -273,7 +274,7 @@ class OverworldScreen(BaseScreen):
                         break
             elif event.type == pygame.KEYDOWN:
                 if event.key == pygame.K_ESCAPE:
-                    self.raid_door = None
+                    self._enter_raid(None)
                 elif pygame.K_1 <= event.key <= pygame.K_4 and any(p == TIERS[event.key - pygame.K_1] for _r, p in self.raid_door_rects):
                     self._enter_raid(TIERS[event.key - pygame.K_1])
             return
@@ -2322,6 +2323,15 @@ class OverworldScreen(BaseScreen):
                 from world.quest_fights import runner as _fights
                 _px, _py = self.zone_manager.get_player_pos()
                 _fid = _fights().check(zone.name, _px, _py) if not self.zone_manager.is_in_cave() else None
+                if _fid is None:
+                    self._hunt_left = None
+                else:
+                    from world.raid_tiers import hunt_of as _hunt
+                    if _hunt(_fid):                  # a leviathan, or one of the Unwound Hours' seven: which difficulty first
+                        if self._hunt_left != _fid:
+                            self.raid_door = ("hunt", _fid)
+                            return
+                        _fid = None
                 if _fid:
                     foes = _fights().start(_fid, self.zone_manager.creature_manager, self.state_manager.get_party())
                     if foes:
@@ -3167,6 +3177,11 @@ class OverworldScreen(BaseScreen):
         from world.raid import raid_of_zone
         from world.raid_tiers import pick as choose
         dest, self.raid_door = self.raid_door, None
+        if dest and dest[0] == "hunt":
+            self._hunt_left = dest[1]                # stepping back from it doesn't ask again until you've walked away
+            if pick is not None:
+                self._start_hunt(dest[1], pick)
+            return
         if not dest or pick is None:
             return
         ok, msg = choose(raid_of_zone(dest[0]), pick, self._travel_manager())
@@ -3174,12 +3189,30 @@ class OverworldScreen(BaseScreen):
         if ok:
             self.zone_manager.transition_to_zone(dest[0], dest[1], dest[2])
 
+    def _start_hunt(self, fid, tier):
+        from world.quest_fights import runner
+        from world.raid_tiers import hunt_of, why_not
+        no = why_not(hunt_of(fid), tier)
+        if no:
+            self._notify(no, (240, 140, 140), duration=4.0)
+            return
+        foes = runner().start(fid, self.zone_manager.creature_manager, self.state_manager.get_party(), tier=tier)
+        if not foes:
+            runner().lost()
+            return
+        self._hunt_left = None
+        if runner().line():
+            self._notify(runner().line(), (240, 190, 120), duration=5.0)
+        self.state_manager.current_enemy, self.state_manager.current_enemies = foes[0], foes
+        self.state_manager.transition_to(GameState.COMBAT)
+
     def _render_raid_door(self, screen):
         """The four difficulties, one to a row, each on a strip in its own colors: what it is, what it pays, and what you've killed there this week."""
         from ui import kit, tier_card
-        from world.raid import get, raid_of_zone
-        from world.raid_tiers import door_rows
-        rid = raid_of_zone(self.raid_door[0])
+        from world.raid import raid_of_zone
+        from world.raid_tiers import door_rows, hunt_of, title_of
+        hunt = self.raid_door[0] == "hunt"
+        rid = hunt_of(self.raid_door[1]) if hunt else raid_of_zone(self.raid_door[0])
         rows = door_rows(rid)
         w, tx, h = 860, 236, 74
         overlay = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.SRCALPHA)
@@ -3188,7 +3221,7 @@ class OverworldScreen(BaseScreen):
         box = pygame.Rect(0, 0, w, 84 + (h + 14) * len(rows) + 64)
         box.center = (SCREEN_WIDTH // 2, SCREEN_HEIGHT // 2)
         kit.panel(screen, box, "case", .42, clasp=False)
-        self.renderer.draw_text(screen, (get(rid) or {}).get("name", self.raid_door[0]), (box.x + 28, box.y + 20), color=(240, 210, 150), size="large")
+        self.renderer.draw_text(screen, title_of(rid) or self.raid_door[0], (box.x + 28, box.y + 20), color=(240, 210, 150), size="large")
         self.raid_door_rects = []
         y = box.y + 76
         for i, (tier, label, words, on) in enumerate(rows):
@@ -3210,7 +3243,7 @@ class OverworldScreen(BaseScreen):
             y += h + 14
         stay = pygame.Rect(0, 0, 150, 38)
         stay.midbottom = (box.centerx, box.bottom - 16)
-        self.renderer.draw_button(screen, stay, "Stay out (Esc)")
+        self.renderer.draw_button(screen, stay, "Step back (Esc)" if hunt else "Stay out (Esc)")
         self.raid_door_rects.append((stay, None))
 
     def _enter_dungeon(self, pick):

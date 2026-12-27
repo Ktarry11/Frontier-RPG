@@ -52,6 +52,31 @@ def _tm(tm=None):
     return get_travel_manager()
 
 
+# ------------------------------------------------------------------------------- the ones who aren't in a raid
+#: THE HUNTS: the sea's seven leviathans by the Far Shores, and the Unwound Hours' seven. Each is a raid of one boss, fought out in the open for a quest a week (world/quest_fights.py), so
+#: the difficulty's picked where it's fought. Kyle, 26 Dec 2026: "Same with farshore raids", "Don't forget about farshore raids getting stronger".
+HUNT_FIGHTS = ("lev_", "cvf_")
+
+
+def hunt_of(fight_id):
+    """The raid id of a quest fight that has the four difficulties ("hunt:Grandmother Coil"), or None."""
+    if not str(fight_id or "").startswith(HUNT_FIGHTS):
+        return None
+    from world.quest_fights import fights
+    waves = (fights().get(fight_id) or {}).get("waves") or []
+    return f"hunt:{waves[-1][0]}" if waves and waves[-1] else None
+
+
+def title_of(raid_id):
+    from world.raid import get
+    return raid_id[5:] if str(raid_id).startswith("hunt:") else (get(raid_id) or {}).get("name", "")
+
+
+def last_boss(raid_id):
+    from world.raid import final_boss
+    return raid_id[5:] if str(raid_id).startswith("hunt:") else final_boss(raid_id)
+
+
 def current(raid_id, tm=None):
     """The difficulty that this raid is being run at: what was picked at its door, or the group leader's."""
     if raid_id is None:
@@ -86,10 +111,9 @@ def save_key(raid_id, tm=None):
 def beaten(raid_id, tier):
     """Has the account beaten this raid's last boss on this difficulty? Opening one opens it for every character, as a raid's key does."""
     from world import atlas
-    from world.raid import final_boss
     rec = atlas.record()
     if tier == "normal":
-        boss = final_boss(raid_id)
+        boss = last_boss(raid_id)
         return bool(boss) and rec.has_killed(boss)
     return rec.count(f"raid_tier:{raid_id}:{tier}") > 0
 
@@ -105,8 +129,7 @@ def why_not(raid_id, tier):
     i = index(tier)
     if not i or beaten(raid_id, TIERS[i - 1]):
         return None
-    from world.raid import final_boss
-    return f"It opens once you've beaten {final_boss(raid_id)} on {name(TIERS[i - 1])}."
+    return f"It opens once you've beaten {last_boss(raid_id)} on {name(TIERS[i - 1])}."
 
 
 def pick(raid_id, tier, tm=None):
@@ -118,10 +141,12 @@ def pick(raid_id, tier, tm=None):
     if getattr(tm, "raid_tier_now", None) is None:
         tm.raid_tier_now = {}
     tm.raid_tier_now[raid_id] = tier
-    from world.raid import get
-    return True, f"{(get(raid_id) or {}).get('name', '')}: {name(tier)}."
+    return True, f"{title_of(raid_id)}: {name(tier)}."
 
 
+#: a hunt has only the one boss, so its words are about that
+HUNT_WORDS = {"normal": "As it's always been.", "uncharted": "It has more health and hits harder.", "untamed": "Harder again, and it's learned something new.",
+              "unbound": "As hard as it gets. It's learned something new, and it doesn't stop when it should."}
 #: what each one says at the door
 WORDS = {"normal": "The raid as it's always been.",
          "uncharted": "Everything in there has more health and hits harder.",
@@ -136,7 +161,9 @@ def door_rows(raid_id):
     for t in TIERS:
         no = why_not(raid_id, t)
         down = _down(raid_id, t)
-        out.append((t, name(t), no or f"{WORDS[t]} Bosses drop item level {level(ITEM_LEVEL, t)}." + (f" {down}" if down else ""), not no))
+        hunt = str(raid_id).startswith("hunt:")
+        says = f"{HUNT_WORDS[t]} It drops item level {level(ITEM_LEVEL, t)}." if hunt else f"{WORDS[t]} Bosses drop item level {level(ITEM_LEVEL, t)}."
+        out.append((t, name(t), no or says + (f" {down}" if down else ""), not no))
     return out
 
 
