@@ -113,7 +113,7 @@ PROPS = {
 GROUND = {"slate": (SLATE, 16, 11, True), "clay": (CLAY, 14, 12, True), "copper": (COPPER, 10, 13, False), "lead": (LEAD, 8, 14, False), "thatch": (THATCH, 20, 15, False), "mossy": (MOSS, 14, 16, True)}
 #: creature: (from, stone or None, how much of it's left, how bright)
 CREATURES = {
-    "gargoyle": ("pl_gargoyle", LEAD, .2, 1.05), "crow": ("cv_fever_bird", SLATE, .2, 1.0), "gull": ("cs_stormcrest_gull", LEAD, .35, 1.05), "eel": ("abyss_gulper_eel", DEEP, .25, 1.1), "pike": ("coral_old_hammerhead", DEEP, .25, 1.0), "jelly": ("sea_lagoon_jelly", DEEP, .35, 1.2),
+    "dummy": ("tf_bolted_scarecrow", ((44, 36, 28), (170, 146, 116), (250, 236, 212)), .1, 1.0), "hat_boss": ("cv_court_lady", ((34, 10, 40), (134, 66, 140), (255, 222, 240)), .15, 1.05), "gargoyle": ("pl_gargoyle", LEAD, .2, 1.05), "crow": ("cv_fever_bird", SLATE, .2, 1.0), "gull": ("cs_stormcrest_gull", LEAD, .35, 1.05), "eel": ("abyss_gulper_eel", DEEP, .25, 1.1), "pike": ("coral_old_hammerhead", DEEP, .25, 1.0), "jelly": ("sea_lagoon_jelly", DEEP, .35, 1.2),
     "parishioner": ("ps_fen_drowned", DEEP, .35, 1.1), "chorister": ("md_drowned_novice", DEEP, .35, 1.1), "warden": ("cv_drowned_keeper", DEEP, .35, 1.05), "lamp": ("kw_lamp_miner", DEEP, .4, 1.1), "mason": ("cs_moss_golem", LEAD, .3, 1.0), "slate_golem": ("golem_stone_2", SLATE, .15, 1.05),
     "copper_golem": ("golem_stone_4", COPPER, .15, 1.05), "gutter_rat": ("rat_plague_1", SLATE, .25, 1.1), "bell_boss": ("cs_boss_anchor_warden", COPPER, .25, 1.05), "organ_boss": ("md_boss_tide_engine", COPPER, .3, 1.05), "sexton_boss": ("rl_stitched_captain", DEEP, .35, 1.05), "bishop_boss": ("pl_boss_lich_magistrate", ((14, 40, 46), (120, 168, 160), (255, 250, 226)), .3, 1.05),
     "stone_boss": ("golem_stone_4", LEAD, .15, 1.0), "stair_boss": ("cs_boss_anchor_warden", ((30, 24, 14), (168, 140, 92), (255, 240, 200)), .2, 1.05), "answer_boss": ("sea_rare_the_long_lantern", DEEP, .4, 1.15), "choir_boss": ("vh_boss_tomb_choir", DEEP, .35, 1.15), "rare_cock": ("cw_gilded_peafowl", COPPER, .25, 1.1), "rare_heron": ("sb_drowned_harpy", LEAD, .3, 1.1), "rare_kraken": ("coral_garden_octopus", DEEP, .25, 1.05),
@@ -136,6 +136,11 @@ def main():
         if stone:
             turn(Image.open(f).convert("RGBA"), stone, keep, gain).save(C / f"dn_{n}.png")
             made += 1
+    #: the floor of the cathedral, and the colors that fall on it through the windows
+    flag = Image.open(T / "caelora/ground/cs_cellar_flags.png").convert("RGBA").resize((256, 256))
+    for n, st in {"flag": ((8, 26, 30), (62, 112, 116), (190, 226, 218)), "flag_dark": ((4, 14, 18), (34, 66, 74), (130, 176, 174)), "light_red": ((70, 6, 14), (214, 54, 58), (255, 190, 170)), "light_gold": ((86, 48, 4), (240, 178, 56), (255, 246, 190)),
+                  "light_blue": ((8, 20, 90), (62, 108, 236), (200, 222, 255)), "light_green": ((4, 60, 30), (56, 190, 110), (206, 255, 214)), "dry": ((44, 32, 20), (150, 126, 96), (236, 220, 190))}.items():
+        turn(flag, st, .12).convert("RGB").save(OUT / "ground" / f"dn_{n}.png")
     E = T / "cave_entrances"
     top("sc_bell_tower", 1.0).save(E / "ent_dn_tower.png")
     Image.open(find("rowboat_wreck")).convert("RGBA").save(E / "ent_dn_boat.png")

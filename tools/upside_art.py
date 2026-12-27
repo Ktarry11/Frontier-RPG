@@ -103,11 +103,11 @@ PROPS = {
 }
 #: creature: (from, hue or None to leave it, how much color, how bright)
 CREATURES = {
-    "bark_beetle": ("st_bark_beetle", 70, 1.1, 1.0), "root_crawler": ("cs_root_crawler", 28, 1.1, 1.0), "sky_mole": ("kw_pale_mole", 26, 1.6, .8), "badger": ("kw_crust_badger", None, .5, 1.05), "squirrel": ("cs_canopy_squirrel", 18, 1.3, 1.0), "burrow_owl": ("cs_canopy_owl", 30, 1.0, 1.0), "ground_bat": ("cs_shardlight_bat", 40, .8, .9),
+    "bark_beetle": ("st_bark_beetle", 70, 1.1, 1.0), "root_crawler": ("cs_root_crawler", 28, 1.1, 1.0), "sky_mole": ("kw_pale_mole", 26, 1.6, .8), "squirrel": ("cs_canopy_squirrel", 18, 1.3, 1.0), "burrow_owl": ("cs_canopy_owl", 30, 1.0, 1.0), "ground_bat": ("cs_shardlight_bat", 40, .8, .9),
     "root_stag": ("fw_jadefire_stag", 95, .9, 1.0), "moss_boar": ("rr_moss_boar", 90, 1.0, 1.0), "spider": ("wt_canopy_spider", 80, 1.1, 1.0), "sprite": ("cs_goldleaf_sprite", 60, 1.2, 1.05), "treant": ("treant_1", 30, .9, 1.0), "strangler": ("cs_root_strangler", 24, 1.0, .9), "netter": ("cs_salvage_bandit", 200, .7, 1.0),
-    "cloud_ray": ("cs_cloud_ray_gold", 205, .5, 1.15), "caterpillar": ("si_boss_dune_worm", 88, 1.3, 1.1), "leaf_mite": ("cs_heartwood_beetle", 95, 1.2, 1.0),
+    "cloud_ray": ("cs_cloud_ray_gold", 205, .5, 1.15), "leaf_mite": ("cs_heartwood_beetle", 95, 1.2, 1.0),
     "rare_fox": ("rr_white_fox", 24, 2.6, .95), "rare_moth": ("wt_leafwing_moth", 45, 1.3, 1.1), "rare_tortoise": ("sk_moss_tortoise", 90, 1.1, 1.0),
-    "boss_squirrel": ("cs_canopy_squirrel", 8, 1.5, .85), "boss_owl": ("st_canopy_owl", 35, .9, 1.0), "boss_netter": ("cs_rogue_scholar", 205, .8, 1.0), "boss_hollow": ("st_redwood_ancient", 34, 1.0, 1.0), "boss_eater": ("si_boss_dune_worm", 100, 1.5, 1.15), "boss_blossom": ("cs_boss_rootmother", 330, 1.1, 1.15), "boss_mole": ("kw_pale_mole", 20, 1.3, .7), "boss_puddle": ("elemental_water", 170, .9, 1.1),
+    "boss_squirrel": ("cs_canopy_squirrel", 8, 1.5, .85), "boss_owl": ("st_canopy_owl", 35, .9, 1.0), "boss_netter": ("cs_rogue_scholar", 205, .8, 1.0), "boss_hollow": ("st_redwood_ancient", 34, 1.0, 1.0), "boss_eater": ("si_boss_dune_worm", 100, 1.5, 1.15), "boss_mole": ("kw_pale_mole", 20, 1.3, .7), "boss_puddle": ("elemental_water", 170, .9, 1.1),
     "newt": ("rr_salamander", 200, .9, 1.1), "cabbage": ("hb_root_lasher", 100, 1.1, 1.1), "boss_seed": ("md_dreamt_treant", 90, 1.1, 1.05), "boss_star": ("cs_moss_golem", 48, 1.3, 1.1), "crown_guard": ("cs_grove_treant", 330, .8, 1.1), "petal": ("cs_goldleaf_sprite", 335, .9, 1.15),
 }
 

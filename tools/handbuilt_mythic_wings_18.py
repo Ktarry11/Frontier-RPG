@@ -34,7 +34,7 @@ def build(ring, grid, each):
         walls={"wall": (WT + "bark_moss", .4)},
         glows=[("mossy", (200, 255, 150), 4.0, .14), ("soft", (190, 255, 160), 5.0, .18), ("leaf", (160, 255, 140), 4.0, .16), ("gold", (255, 220, 110), 4.0, .2), ("red", (255, 140, 100), 4.0, .16), ("pink", (255, 170, 215), 4.0, .14), ("dappled", (255, 230, 150), 6.0, .3)],
         dressing=[*each(4, ("fe_garden_bed", 88, 140), ("fe_garden_bed", 100, 152)), *each(5, ("cs_camp_kettle", 94, 146)), *each(4, *((("cs_sky_cabbage", x, 91 + i * 7)) for i in range(5) for x in (136 + (i % 2) * 5, 150, 164 - (i % 2) * 4))), *each(9, ("ud_tree_old", 66, 92)), *each(5, ("ud_pool_small", 162, 84), ("cs_field_wellstone", 131, 104))],
-        chests=[(66, 104), (106, 136), (124, 26)], bosses=[(151, 108, "The Gardener's Shadow"), (84, 42, "The Seed, Which Has Its Own Ideas")], final="The Seed, Which Has Its Own Ideas", bits=[],
+        chests=[(66, 104), (106, 136), (124, 26)], bosses=[(141, 93, "The Gardener's Shadow"), (84, 42, "The Seed, Which Has Its Own Ideas")], final="The Seed, Which Has Its Own Ideas", bits=[],
     )}
 
 

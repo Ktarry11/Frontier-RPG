@@ -93105,9 +93105,9 @@
       "facing": "down",
       "greeting": "Come in, and mind the doorstep, it's wet. It's orange today. You pay with money, or else you can pay with something that's got a color in it, and I'd sooner have the second. There's a man upstairs who's had a week's board for a pair of green socks. I can bind your hearth here.",
       "sells": [
-        "meal_spiced_haunch",
-        "drink_honeyed_mead",
-        "spiced_wine",
+        "meal_kodo_ribs",
+        "drink_birch_wine",
+        "hunters_brace_platter",
         "cook_flour",
         "cook_honey",
         "cook_water",
@@ -93131,8 +93131,8 @@
       "facing": "left",
       "greeting": "Everything on this side's grey, and it's half price. Everything on that side's got a bit of something in it. That's a red button, look. There's only the one. I've been offered a horse for it, and I said that I'd think about it, and I haven't thought about anything else since.",
       "sells": [
-        "healing_potion_major",
-        "mana_potion_major",
+        "healing_potion_mega",
+        "mana_potion_mega",
         "parchment",
         "vial_empty",
         "broadhead_arrows",
@@ -93179,9 +93179,9 @@
       "facing": "down",
       "greeting": "Mind your drink, it'll go to the end of the table. She was heeled over eleven degrees when she set, and she's never come up. We've nailed down everything that we could. You get used to it. I went ashore last spring, for my sister's wedding, and I fell flat on my face in the aisle. I can bind your hearth here.",
       "sells": [
-        "meal_spiced_haunch",
-        "drink_honeyed_mead",
-        "spiced_wine",
+        "meal_saltback_roast",
+        "drink_deepwell_cordial",
+        "hunters_brace_platter",
         "cook_flour",
         "cook_honey",
         "cook_water",
@@ -93205,8 +93205,8 @@
       "facing": "left",
       "greeting": "It's all salvage. There's a new ship every month or two, they come out of Azshara in the dark with everything set, doing nine knots, and then they're doing none. We go out with blankets. Everybody always says the same thing. They say, 'But it's on the *chart*.'",
       "sells": [
-        "healing_potion_major",
-        "mana_potion_major",
+        "healing_potion_masterwork",
+        "mana_potion_masterwork",
         "parchment",
         "vial_empty",
         "broadhead_arrows",
@@ -93255,7 +93255,7 @@
       "sells": [
         "meal_spiced_haunch",
         "drink_honeyed_mead",
-        "spiced_wine",
+        "spiced_stew",
         "cook_flour",
         "cook_honey",
         "cook_water",
@@ -93279,8 +93279,8 @@
       "facing": "left",
       "greeting": "What have you got on your belt? Is that all? You want a hook on it, friend. I sell four sizes of hook. People come out of Hillsbrad with a good stout pair of boots on, and they say, 'I've been in a wood before.' I say, 'You've been in one of the *old-fashioned* ones.'",
       "sells": [
-        "healing_potion_greater",
-        "mana_potion_greater",
+        "healing_potion_superior",
+        "mana_potion_superior",
         "parchment",
         "vial_empty",
         "broadhead_arrows",
@@ -99831,6 +99831,80 @@
           "craftsman_codex_waymark": 500
         }
       }
+    },
+    {
+      "vendor_id": "dnc_innkeeper",
+      "name": "Innkeeper Bernadette Quill",
+      "zone": "drowned_cathedral",
+      "x": 92,
+      "y": 170,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 57,
+      "sells_gear": false,
+      "race": "human",
+      "gender": "female",
+      "appearance_variant": 34,
+      "facing": "down",
+      "greeting": "You'll be on the top floor, dear, we're all on the top floor. If you hear somebody moving about underneath you in the night, then that's only the Hendersons. They go to bed at ten. I bang on the boards with a broom, and she bangs back. We've never met. I can bind your hearth here.",
+      "sells": [
+        "meal_saltback_roast",
+        "drink_deepwell_cordial",
+        "hunters_brace_platter",
+        "cook_flour",
+        "cook_honey",
+        "cook_water",
+        "salt"
+      ]
+    },
+    {
+      "vendor_id": "dnc_shop",
+      "name": "Tobias Ferreira, Planks and Lamps",
+      "zone": "drowned_cathedral",
+      "x": 128,
+      "y": 166,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 57,
+      "sells_gear": false,
+      "race": "human",
+      "gender": "male",
+      "appearance_variant": 36,
+      "facing": "left",
+      "greeting": "The rule about planks is, you look after it, and it'll look after you. That one's forty years old. That one's from Tuesday, and I wouldn't. I sell a very good felt slipper, too. It's only good manners, they can hear our boots, down there, and they've got a hymn about it.",
+      "sells": [
+        "healing_potion_masterwork",
+        "mana_potion_masterwork",
+        "parchment",
+        "vial_empty",
+        "broadhead_arrows",
+        "quarrel_bolts",
+        "beast_lure"
+      ]
+    },
+    {
+      "vendor_id": "dnc_smith",
+      "name": "Ingrid Halfhammer, Leadworker",
+      "zone": "drowned_cathedral",
+      "x": 144,
+      "y": 168,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 57,
+      "sells_gear": true,
+      "race": "dwarf",
+      "gender": "female",
+      "appearance_variant": 21,
+      "facing": "left",
+      "greeting": "I'm a roofer, really. I came up here to fix a drip. I took a slate off, and there was a ceiling, and I took a bit of that off, and there was a man looking up at me, with his spoon in his soup. He took his hat off. I put the slate back. I've been very careful ever since where I drop a nail.",
+      "sells": [
+        "whetstone",
+        "flux_weak",
+        "coal"
+      ]
     }
   ]
 }

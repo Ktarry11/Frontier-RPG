@@ -1,0 +1,799 @@
+{
+  "_notes": "The Drowned Cathedral's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/drowned_data.py.",
+  "The Cock Off the Steeple": [
+    {
+      "name": "Copper Spur",
+      "slot": "main_hand",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 21,
+        "agility": 21
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 104,
+      "weapon_damage_max": 141,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "dnc_copper_spur"
+    },
+    {
+      "name": "Greened Breastplate",
+      "slot": "chest",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "stamina": 26
+      },
+      "secondary_stats": {
+        "defense_rating": 17,
+        "dodge_rating": 12
+      },
+      "armor_type": "plate",
+      "armor_value": 472,
+      "stat_template": "str_physical",
+      "item_id": "dnc_greened_breastplate"
+    },
+    {
+      "name": "Tail-Feather Cloak",
+      "slot": "back",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "intellect": 9,
+        "spirit": 9
+      },
+      "secondary_stats": {
+        "healing_power": 23
+      },
+      "armor_type": "cloth",
+      "armor_value": 60,
+      "stat_template": "spi_healer",
+      "item_id": "dnc_tail_feather_cloak"
+    },
+    {
+      "name": "Which Way the Wind Is",
+      "slot": "neck",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "spell_power": 20,
+        "spell_hit_rating": 5
+      },
+      "stat_template": "int_caster",
+      "item_id": "dnc_which_way_the_wind_is"
+    }
+  ],
+  "The Heron on the High Gutter": [
+    {
+      "name": "Railing-Long Spear",
+      "slot": "two_hand",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 38,
+        "stamina": 49
+      },
+      "secondary_stats": {
+        "defense_rating": 29
+      },
+      "weapon_damage_min": 143,
+      "weapon_damage_max": 193,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "dnc_railing_long_spear"
+    },
+    {
+      "name": "Grey-Feather Leggings",
+      "slot": "legs",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "strength": 24,
+        "agility": 24
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 208,
+      "stat_template": "agi_physical",
+      "item_id": "dnc_grey_feather_leggings"
+    },
+    {
+      "name": "Boots for Standing Still",
+      "slot": "feet",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "intellect": 10,
+        "spirit": 10
+      },
+      "secondary_stats": {
+        "healing_power": 27
+      },
+      "armor_type": "cloth",
+      "armor_value": 72,
+      "stat_template": "spi_healer",
+      "item_id": "dnc_boots_for_standing_still"
+    },
+    {
+      "name": "Patient Ring",
+      "slot": "ring",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "strength": 13,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "defense_rating": 8
+      },
+      "stat_template": "str_physical",
+      "item_id": "dnc_patient_ring"
+    }
+  ],
+  "Eight Arms and an Umbrella": [
+    {
+      "name": "Good Black Umbrella",
+      "slot": "two_hand",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "spirit": 23,
+        "intellect": 18
+      },
+      "secondary_stats": {
+        "healing_power": 100
+      },
+      "weapon_damage_min": 59,
+      "weapon_damage_max": 80,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "dnc_good_black_umbrella",
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Gloves, One of Eight",
+      "slot": "hands",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "agility": 19,
+        "stamina": 19
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 153,
+      "stat_template": "agi_physical",
+      "item_id": "dnc_gloves,_one_of_eight"
+    },
+    {
+      "name": "Ink-Dipped Hood",
+      "slot": "head",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "intellect": 18
+      },
+      "secondary_stats": {
+        "spell_power": 31,
+        "crit_chance_spell": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 93,
+      "stat_template": "int_caster",
+      "item_id": "dnc_ink_dipped_hood"
+    },
+    {
+      "name": "Coil-Link Belt",
+      "slot": "waist",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "intellect": 19,
+        "stamina": 19
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 245,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "dnc_coil_link_belt"
+    }
+  ],
+  "The Ringer Who Can't Let Go": [
+    {
+      "name": "Two Turns of Bell-Rope",
+      "slot": "waist",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "strength": 14,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "defense_rating": 16,
+        "parry_rating": 10
+      },
+      "armor_type": "plate",
+      "armor_value": 367,
+      "stat_template": "str_physical",
+      "item_id": "dnc_two_turns_of_bell_rope"
+    },
+    {
+      "name": "Little Bell's Clapper",
+      "slot": "main_hand",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "mace_1h",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 43,
+        "mp5": 4
+      },
+      "weapon_damage_min": 107,
+      "weapon_damage_max": 145,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "dnc_little_bells_clapper"
+    },
+    {
+      "name": "Ear-Stopped Helm",
+      "slot": "head",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "strength": 19,
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "defense_rating": 11
+      },
+      "armor_type": "plate",
+      "armor_value": 449,
+      "stat_template": "str_physical",
+      "item_id": "dnc_ear_stopped_helm"
+    },
+    {
+      "name": "Hand-Worn Wraps",
+      "slot": "wrist",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "strength": 19,
+        "agility": 19
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 153,
+      "stat_template": "agi_physical",
+      "item_id": "dnc_hand_worn_wraps"
+    }
+  ],
+  "The Choir, All Breathing In": [
+    {
+      "name": "Surplice, Still White",
+      "slot": "chest",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "intellect": 17,
+        "spirit": 17
+      },
+      "secondary_stats": {
+        "healing_power": 28,
+        "crit_chance_spell": 13
+      },
+      "armor_type": "cloth",
+      "armor_value": 110,
+      "stat_template": "spi_healer",
+      "item_id": "dnc_surplice,_still_white"
+    },
+    {
+      "name": "Tuning Fork",
+      "slot": "off_hand",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 58,
+        "mp5": 5
+      },
+      "stat_template": "spi_healer",
+      "item_id": "dnc_tuning_fork"
+    },
+    {
+      "name": "Descant Hoop",
+      "slot": "ring",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "defense_rating": 11,
+        "dodge_rating": 7
+      },
+      "stat_template": "str_physical",
+      "item_id": "dnc_descant_hoop",
+      "identity": "tank_any",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Processional Sandals",
+      "slot": "feet",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "intellect": 19,
+        "stamina": 19
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 245,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "dnc_processional_sandals"
+    }
+  ],
+  "The Organ With the River in It": [
+    {
+      "name": "Low Pipe",
+      "slot": "ranged",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "gun",
+      "primary_stats": {
+        "agility": 11,
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "attack_power": 18
+      },
+      "weapon_damage_min": 91,
+      "weapon_damage_max": 123,
+      "attack_speed": 2.6,
+      "stat_template": "agi_physical",
+      "item_id": "dnc_low_pipe"
+    },
+    {
+      "name": "Stop Marked 'Tempest'",
+      "slot": "neck",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "intellect": 9,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "spell_power": 23,
+        "crit_chance_spell": 6
+      },
+      "stat_template": "int_caster",
+      "item_id": "dnc_stop_marked_tempest"
+    },
+    {
+      "name": "Pedal-Plate Greaves",
+      "slot": "feet",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "stamina": 22
+      },
+      "secondary_stats": {
+        "defense_rating": 12,
+        "dodge_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 367,
+      "stat_template": "str_physical",
+      "item_id": "dnc_pedal_plate_greaves"
+    },
+    {
+      "name": "Bellows-Leather Jerkin",
+      "slot": "chest",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "strength": 27,
+        "agility": 27
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 221,
+      "stat_template": "agi_physical",
+      "item_id": "dnc_bellows_leather_jerkin"
+    }
+  ],
+  "The Sexton Who Dug Up": [
+    {
+      "name": "Spade That Throws Upward",
+      "slot": "two_hand",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 39,
+        "stamina": 53
+      },
+      "secondary_stats": {
+        "defense_rating": 31
+      },
+      "weapon_damage_min": 145,
+      "weapon_damage_max": 196,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "dnc_spade_that_throws_upward"
+    },
+    {
+      "name": "Clay-Heavy Pauldrons",
+      "slot": "shoulder",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "strength": 19,
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "defense_rating": 11
+      },
+      "armor_type": "plate",
+      "armor_value": 449,
+      "stat_template": "str_physical",
+      "item_id": "dnc_clay_heavy_pauldrons"
+    },
+    {
+      "name": "Key to the Lych Gate",
+      "slot": "neck",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "strength": 17,
+        "agility": 17
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "dnc_key_to_the_lych_gate"
+    },
+    {
+      "name": "Measuring Cord",
+      "slot": "waist",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "spell_power": 25,
+        "crit_chance_spell": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 76,
+      "stat_template": "int_caster",
+      "item_id": "dnc_measuring_cord"
+    }
+  ],
+  "The Bishop Who's Building a Stair": [
+    {
+      "name": "Crook of the Rising Way",
+      "slot": "two_hand",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 38,
+        "spirit": 38
+      },
+      "secondary_stats": {
+        "healing_power": 60
+      },
+      "weapon_damage_min": 59,
+      "weapon_damage_max": 80,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "dnc_crook_of_the_rising_way"
+    },
+    {
+      "name": "Cornerstone",
+      "slot": "off_hand",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 30
+      },
+      "armor_value": 687,
+      "block_value": 80,
+      "stat_template": "str_physical",
+      "item_id": "dnc_cornerstone"
+    },
+    {
+      "name": "Mitre, Water-Marked",
+      "slot": "head",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "intellect": 19,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "spell_power": 19
+      },
+      "armor_type": "cloth",
+      "armor_value": 93,
+      "stat_template": "int_caster",
+      "item_id": "dnc_mitre,_water_marked"
+    },
+    {
+      "name": "Gauntlets White With Lime",
+      "slot": "hands",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "intellect": 19,
+        "stamina": 19
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 367,
+      "stat_template": "str_int_hybrid",
+      "item_id": "dnc_gauntlets_white_with_lime"
+    }
+  ],
+  "Whoever's Been Answering": [
+    {
+      "name": "Quill That Knew Your Name",
+      "slot": "ranged",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "spell_power": 23,
+        "crit_chance_spell": 6
+      },
+      "weapon_damage_min": 91,
+      "weapon_damage_max": 123,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "dnc_quill_that_knew_your_name"
+    },
+    {
+      "name": "Mantle of Unsent Letters",
+      "slot": "shoulder",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "intellect": 15,
+        "spirit": 15
+      },
+      "secondary_stats": {
+        "healing_power": 33
+      },
+      "armor_type": "cloth",
+      "armor_value": 93,
+      "stat_template": "spi_healer",
+      "item_id": "dnc_mantle_of_unsent_letters"
+    },
+    {
+      "name": "Long Soft Gloves",
+      "slot": "hands",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "strength": 19,
+        "agility": 19
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 153,
+      "stat_template": "agi_physical",
+      "item_id": "dnc_long_soft_gloves"
+    },
+    {
+      "name": "Seal Nobody Recognized",
+      "slot": "ring",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "strength": 10,
+        "agility": 10
+      },
+      "secondary_stats": {
+        "attack_power": 19,
+        "crit_chance_physical": 6
+      },
+      "stat_template": "agi_physical",
+      "item_id": "dnc_seal_nobody_recognized"
+    }
+  ],
+  "Somebody's Best Hat": [
+    {
+      "name": "The Hat Itself",
+      "slot": "head",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "intellect": 12,
+        "spirit": 12
+      },
+      "secondary_stats": {
+        "healing_power": 33,
+        "haste": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 83,
+      "stat_template": "spi_healer",
+      "item_id": "dnc_the_hat_itself"
+    },
+    {
+      "name": "Hatpin, Nine Inches",
+      "slot": "main_hand",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 13,
+        "agility": 13
+      },
+      "secondary_stats": {
+        "attack_power": 23,
+        "hit_rating": 7
+      },
+      "weapon_damage_min": 104,
+      "weapon_damage_max": 141,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "dnc_hatpin,_nine_inches"
+    },
+    {
+      "name": "Ribbon-Tied Bracers",
+      "slot": "wrist",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "intellect": 16,
+        "stamina": 16
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 218,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "dnc_ribbon_tied_bracers"
+    },
+    {
+      "name": "Sunday Brooch",
+      "slot": "neck",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "spell_power": 18,
+        "crit_chance_spell": 5
+      },
+      "stat_template": "int_caster",
+      "item_id": "dnc_sunday_brooch"
+    }
+  ],
+  "The Pike Who's Had Every Wish": [
+    {
+      "name": "Coin on a Cord",
+      "slot": "neck",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "strength": 13,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "defense_rating": 8
+      },
+      "stat_template": "str_physical",
+      "item_id": "dnc_coin_on_a_cord"
+    },
+    {
+      "name": "Pike-Jaw Crossbow",
+      "slot": "ranged",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "weapon_type": "crossbow",
+      "primary_stats": {
+        "agility": 10,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "attack_power": 18
+      },
+      "weapon_damage_min": 90,
+      "weapon_damage_max": 122,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "dnc_pike_jaw_crossbow"
+    },
+    {
+      "name": "Wish-Bright Handguards",
+      "slot": "hands",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "defense_rating": 13,
+        "parry_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 346,
+      "stat_template": "str_physical",
+      "item_id": "dnc_wish_bright_handguards"
+    },
+    {
+      "name": "Scale-Sewn Leggings",
+      "slot": "legs",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "intellect": 24,
+        "stamina": 24
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 333,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "dnc_scale_sewn_leggings"
+    }
+  ]
+}

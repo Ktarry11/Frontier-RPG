@@ -46,7 +46,7 @@ def build(ring, grid, each):
         glows=[("rose", (255, 150, 190), 5.0, .22), ("red", (255, 120, 80), 4.0, .2), ("amber", (255, 210, 110), 5.0, .26), ("violet", (170, 140, 255), 5.0, .24), ("green", (110, 255, 210), 4.0, .2), ("foam", (230, 242, 255), 4.0, .18), ("blue", (90, 150, 255), 4.0, .2), ("crest", (110, 170, 255), 4.0, .18)],
         dressing=[*each(4, ("bs_chart_table", 105, 142), ("bs_treasure_open", 98, 150), ("bs_treasure_open", 112, 152), ("bs_sea_chest", 105, 158)), *each(6, ("pt_figurehead", 128, 100), ("pt_clam", 134, 112)), *each(8, ("pt_ribs", 36, 64), ("pt_ribs", 50, 62), ("pt_spine", 44, 80)),
                   *each(9, ("pt_ship_elf", 34, 100)), *each(8, ("pt_coral_arch", 117, 20)), *each(5, ("pt_clam", 104, 24), ("pt_clam", 130, 24)), *ring(("pt_glass_blue", "pt_tubes_carnelian"), 5, 117, 38, 40, 22, (20, 65, 115, 160))],
-        chests=[(144, 100), (88, 160), (158, 30)], bosses=[(40, 118, "The Whirl, Let Go"), (117, 40, "Something Rich and Strange")], final="Something Rich and Strange", bits=[],
+        chests=[(144, 100), (88, 160), (158, 30)], bosses=[(42, 104, "The Whirl, Let Go"), (117, 40, "Something Rich and Strange")], final="Something Rich and Strange", bits=[],
     )}
 
 

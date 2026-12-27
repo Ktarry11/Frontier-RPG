@@ -112,9 +112,9 @@ TOWN = dict(
     map=TW, inn="upd_innkeeper", trainers={"upd_tauren": ["herbalism"], "upd_orc": ["leatherworking", "skinning"], "upd_nurse": ["alchemy", "cooking"]},
     box=("mailbox_upd_innkeeper", (108, 170), "assets/tiles/market/props/mailbox_orc.png", "This is the mailbox. The slot's in the bottom of it. Somebody's written 'POST UPWARD, PLEASE' in very patient capitals."),
     vendors={
-        "upd_innkeeper": ("Innkeeper Rosamund Teague", "human", "female", 34, "down", 32, False, ["meal_spiced_haunch", "drink_honeyed_mead", "spiced_wine", "cook_flour", "cook_honey", "cook_water", "salt"],
+        "upd_innkeeper": ("Innkeeper Rosamund Teague", "human", "female", 34, "down", 32, False, ["meal_spiced_haunch", "drink_honeyed_mead", "spiced_stew", "cook_flour", "cook_honey", "cook_water", "salt"],
                           "Bedrooms are down the stairs, and the cellar's up. You'll get it wrong for the first week, and I've put a cushion on the beam. If you hear a creak in the night, then that's only the tree. If you hear a creak, and then your tea slides, you come and wake me. I can bind your hearth here."),
-        "upd_shop": ("Kwabena Asante, Rope and Hooks", "human", "male", 36, "left", 32, False, ["healing_potion_greater", "mana_potion_greater", "parchment", "vial_empty", "broadhead_arrows", "quarrel_bolts", "beast_lure"],
+        "upd_shop": ("Kwabena Asante, Rope and Hooks", "human", "male", 36, "left", 32, False, ["healing_potion_superior", "mana_potion_superior", "parchment", "vial_empty", "broadhead_arrows", "quarrel_bolts", "beast_lure"],
                      "What have you got on your belt? Is that all? You want a hook on it, friend. I sell four sizes of hook. People come out of Hillsbrad with a good stout pair of boots on, and they say, 'I've been in a wood before.' I say, 'You've been in one of the *old-fashioned* ones.'"),
         "upd_smith": ("Hilde Barkbiter, Smith", "dwarf", "female", 21, "left", 32, True, ["whetstone", "flux_weak", "coal"],
                       "I've got the only chimney in the wood that goes down. It draws beautifully. There's an owl at the bottom who isn't speaking to me. I came for the iron, it gets pulled up in the roots, you can just go along and pick it like apples. I'd recommend a helmet. It's good for business, and it's also the apples."),

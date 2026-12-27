@@ -651,6 +651,12 @@ PETRIFIED = {
     "weather": [{"layer": "atm_golden_motes", "strength": 0.12, "floor": 0.06, "tile": 18, "speed": (4, 1)}],
     "glows": {"strength": 0.9},
 }
+#: the Drowned Cathedral: always evening, with a mist coming up off the water, and the lamps lit underneath (26 Dec 2026)
+DROWNED = {
+    "shade": {"layer": "shade_haunted", "strength": 0.10},
+    "weather": [_fog("atm_mist", 0.10)],
+    "glows": {"strength": 1.0},
+}
 #: the Upside-Down Forest: light coming up out of the ground, and leaves going the wrong way (26 Dec 2026)
 UPSIDE = {
     "shade": {"layer": "shade_canopy_dapple", "strength": 0.10, "tile": 12, "drift": (-0.6, -0.5)},

@@ -13447,13 +13447,17 @@
           "required_level": 56,
           "weapon_type": "dagger",
           "primary_stats": {
-            "strength": 21,
-            "agility": 21
+            "strength": 14,
+            "agility": 14
           },
           "weapon_damage_min": 104,
           "weapon_damage_max": 141,
           "attack_speed": 1.7,
-          "label": "Dagger (Agi/Crit)"
+          "label": "Dagger (Agi/Crit)",
+          "secondary_stats": {
+            "crit_chance_physical": 9,
+            "hit_rating": 8
+          }
         },
         {
           "name": "Coat-Hook Cudgel",

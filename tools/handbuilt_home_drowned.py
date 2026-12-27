@@ -94,7 +94,7 @@ SUBZONES = [("Eaves", 78, 156, 82, 58, None), ("The Long Nave", 78, 56, 80, 92, 
 NO_TREES = [(116, 180, 44, 34), (118, 104, 40, 40), (190, 44, 40, 34), (112, 30, 46, 26), (34, 112, 36, 34), (40, 44, 36, 28), (194, 184, 36, 26), (198, 120, 34, 34)]
 CHEST_SPOTS = [(22, 26), (152, 18), (208, 32), (212, 148), (50, 200), (34, 180), (72, 72), (158, 208)]
 NPCS = {"chimneys": (180, 98), "copper": (172, 44), "monks": (40, 94), "gutters": (170, 168), "nave": (116, 136)}
-SPOTS = {"bucket": [118, 196], "nave_west": [90, 98], "nave_east": [146, 98], "leads": [112, 30], "font_roof": [28, 118], "chimney_a": [184, 94], "chimney_b": [208, 128], "chimney_c": [186, 142], "steeple_tip": [26, 56], "square": [106, 176], "gutter_end": [212, 198], "copper_top": [204, 34], "house_a": [92, 188], "house_b": [146, 172], "house_c": [142, 192]}
+SPOTS = {"bucket": [118, 196], "nave_west": [90, 98], "nave_east": [146, 98], "leads": [112, 30], "font_roof": [28, 118], "chimney_a": [184, 94], "chimney_b": [208, 128], "chimney_c": [186, 142], "steeple_tip": [26, 56], "square": [106, 176], "gutter_end": [212, 198], "copper_top": [204, 34], "house_a": [98, 190], "house_b": [146, 172], "house_c": [142, 192]}
 
 
 def _wide(n):
@@ -113,7 +113,7 @@ def dress(L):
     K.put(L, [("dn_chimney_brick", x, y, 6) for x, y in ((176, 92), (188, 92), (200, 100), (212, 98), (174, 114), (186, 114), (200, 122), (212, 122), (178, 136), (194, 136), (210, 142), (214, 110))] + [("dn_chimney_stone", 206, 108, 6), ("dn_chimney_stone", 184, 122, 6), ("dn_chimney_cold", 192, 144, 5)], nudge=3)
     # ---- the Copper Quarter, the Leads
     K.put(L, [("vy_weathervane", 176, 38, 8), ("vy_weathervane", 204, 30, 8), ("vy_weathervane", 198, 56, 8), ("cs_lens_telescope", 172, 66, 6), ("cs_bird_nest", 184, 46, 4), ("cs_bird_nest", 206, 40, 4)], nudge=3)
-    K.put(L, [("dn_angel", 86, 22, 6), ("dn_angel", 138, 22, 6), ("cs_cut_block_stack", 100, 26, 4), ("cs_cut_block_stack", 124, 28, 4), ("cs_cutters_rack", 106, 34, 4), ("cs_lift_tower", 118, 22, 8), ("cs_log_sledge", 130, 34, 5), ("dn_chimney_cold", 92, 46, 5), ("dn_chimney_cold", 142, 44, 5)], nudge=4)
+    K.put(L, [("dn_angel", 86, 22, 6), ("dn_angel", 138, 22, 6), ("cs_salvaged_blocks", 100, 26, 4), ("cs_salvaged_blocks", 124, 28, 4), ("cs_cutters_rack", 106, 34, 4), ("cs_lift_tower", 118, 22, 8), ("cs_log_sledge", 130, 34, 5), ("dn_chimney_cold", 92, 46, 5), ("dn_chimney_cold", 142, 44, 5)], nudge=4)
     # ---- the Monasteries: gardens, hives and three bells
     K.put(L, [("cs_shrine_hive", 28, 90, 5), ("fe_garden_bed", 36, 92, 4), ("mg_sapling", 42, 88, 6), ("sk_temple_bell", 24, 122, 7), ("fe_garden_bed", 30, 128, 4), ("mg_blossom_tree", 34, 122, 6), ("cs_open_shrine", 56, 112, 6), ("cs_sky_wheat", 54, 118, 3), ("cs_sky_wheat", 58, 119, 3), ("cs_offering_bowl", 62, 114, 3)], nudge=4)
     # ---- the Gutters, the Steeples, the odd ones

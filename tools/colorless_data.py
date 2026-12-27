@@ -112,9 +112,9 @@ TOWN = dict(
     map=TW, inn="clr_innkeeper", trainers={"clr_tailor": ["tailoring"], "clr_troll": ["herbalism", "alchemy"], "clr_bees": ["cooking"]},
     box=("mailbox_clr_innkeeper", (102, 170), "assets/tiles/market/props/mailbox_orc.png", "This is the mailbox. It's been painted eleven times, in eleven colors, and you can see every one of them where it's chipped."),
     vendors={
-        "clr_innkeeper": ("Innkeeper Benoit Carlier", "human", "male", 34, "down", 44, False, ["meal_spiced_haunch", "drink_honeyed_mead", "spiced_wine", "cook_flour", "cook_honey", "cook_water", "salt"],
+        "clr_innkeeper": ("Innkeeper Benoit Carlier", "human", "male", 34, "down", 44, False, ["meal_kodo_ribs", "drink_birch_wine", "hunters_brace_platter", "cook_flour", "cook_honey", "cook_water", "salt"],
                           "Come in, and mind the doorstep, it's wet. It's orange today. You pay with money, or else you can pay with something that's got a color in it, and I'd sooner have the second. There's a man upstairs who's had a week's board for a pair of green socks. I can bind your hearth here."),
-        "clr_shop": ("Pilar Santacruz, Odds and Buttons", "human", "female", 36, "left", 44, False, ["healing_potion_major", "mana_potion_major", "parchment", "vial_empty", "broadhead_arrows", "quarrel_bolts", "beast_lure"],
+        "clr_shop": ("Pilar Santacruz, Odds and Buttons", "human", "female", 36, "left", 44, False, ["healing_potion_mega", "mana_potion_mega", "parchment", "vial_empty", "broadhead_arrows", "quarrel_bolts", "beast_lure"],
                      "Everything on this side's grey, and it's half price. Everything on that side's got a bit of something in it. That's a red button, look. There's only the one. I've been offered a horse for it, and I said that I'd think about it, and I haven't thought about anything else since."),
         "clr_smith": ("Hrolf Coldiron, Smith", "dwarf", "male", 21, "left", 44, True, ["whetstone", "flux_weak", "coal"],
                       "I don't know what the fuss is about. Iron's always been grey, and it's a grand honest color. I'll tell you the one that I miss, though, and it's the fire. I've to guess if it's hot enough. I hold my hand over it, like an apprentice."),

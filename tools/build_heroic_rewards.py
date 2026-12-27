@@ -615,6 +615,8 @@ def stock_rows(late=False):
 
 #: the sea's heroic-only dungeons' last bosses -> (item id, name, slot, kind, type, identity, flavour): epic at 69
 SEA_HEROIC_ONLY = {
+    "Whoever's Been Answering": ("dnc_button_off_his_good_coat", "Button Off His Good Coat", "neck", "armor", None, "strength_crit",
+                                 "It's tied on with a bit of red wool. It was the only thing that they had to send.", "gear_epic_button_off_his_good_coat"),
     "What's Eating the Blossom": ("upd_which_ways_up", "Which Way's Up?", "off_hand", "weapon", "held", "arcane_crit",
                                   "It's a small cushion, and she embroidered it herself. You can read it from either end.", "gear_epic_which_ways_up"),
     "The Last Wet Fathom": ("pts_little_ones_shell", "It's in There if You Listen", "trinket", "armor", None, "high_healer",

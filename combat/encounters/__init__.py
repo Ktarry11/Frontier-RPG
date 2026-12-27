@@ -89,6 +89,7 @@ def _load():
     from combat.encounters import colorless  # noqa: F401  (the Vat House, the Hare Warren and the Ochre Pit)
     from combat.encounters import petrified  # noqa: F401  (Full Fathom Five, the Air Pocket and the Swim-Through)
     from combat.encounters import upside  # noqa: F401  (the Crown, the Larder and Under the Pond)
+    from combat.encounters import drowned  # noqa: F401  (Evensong, the Attic and the Font)
     from combat.encounters import long_shadow  # noqa: F401  (the Drover's Boot, the Dropped Crook and the Cowbell)
     from combat.encounters import wandering_wood  # noqa: F401  (the House That Stayed, the Hollow Log and the Nest)
     from combat.encounters import standing_sea  # noqa: F401  (the Big One, the Big Drum and the Squeezebox)
@@ -119,6 +120,7 @@ def _load():
     from combat.encounters import mythic_wings_16  # noqa: F401  (and the Vat House's)
     from combat.encounters import mythic_wings_17  # noqa: F401  (and Full Fathom Five's)
     from combat.encounters import mythic_wings_18  # noqa: F401  (and the Crown's)
+    from combat.encounters import mythic_wings_19  # noqa: F401  (and Evensong's)
 
 
 def scripted(name):

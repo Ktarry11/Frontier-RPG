@@ -1,0 +1,2134 @@
+{
+  "quests": [
+    {
+      "quest_id": "dnc_felt_slippers",
+      "title": "Mind Your Boots",
+      "giver_npc_id": "dnc_mayor",
+      "zone": "drowned_cathedral",
+      "level_min": 56,
+      "level_max": 58,
+      "description": "A very good evening to you. It's always evening, here, we keep their hours. You've come in heavy boots, I see. No, no, nobody ever knows. It's only that there's a family of five underneath you, and they've just this minute put the baby down. I'll be brief, then. We live on the roofs, and they live in the houses, and there's sixty feet of water in between, and neither of us makes a fuss. But it's got noisy up here. There are rats in the gutters as big as terriers, they gallop, there's no other word for it. And the gulls have taken to dropping things on the slates to crack them. I had a letter up on Tuesday. It said, 'We were sorry to hear that there's a war in Heaven.' I'd like to be able to tell them that it's over.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gutter Rat, Bigger Than You'd Think",
+          "count": 8,
+          "zone": "drowned_cathedral"
+        },
+        {
+          "type": "kill",
+          "target": "Gull Off the Weathervane",
+          "count": 4,
+          "zone": "drowned_cathedral"
+        }
+      ],
+      "accept_text": "Tobias does a felt slipper. I'd take it as a kindness.",
+      "turn_in_text": "Listen to that. You can hear the clock in number fourteen.\n\nThere's been an answer already. It says, 'We're so glad that you've won.' There's a drawing with it. It's you, I think. You've got wings, and you're hitting a rat with a shovel.",
+      "next_quest_id": "dnc_the_bucket",
+      "reward_exp": 3500,
+      "reward_gold": 14100,
+      "unique_item_defs": [
+        {
+          "name": "Provost's Hauberk",
+          "slot": "chest",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 236,
+          "required_level": 56,
+          "sell_price": 12037,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_06"
+        },
+        {
+          "name": "Provost's Breastplate",
+          "slot": "chest",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 10,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 29
+          },
+          "armor_value": 355,
+          "required_level": 56,
+          "sell_price": 12037,
+          "identity": "crusader",
+          "icon_id": "gear_inv_chest_plate16"
+        },
+        {
+          "name": "Provost's Pendant",
+          "slot": "neck",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 0,
+          "required_level": 56,
+          "sell_price": 7222,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_jewelry_necklace_10"
+        }
+      ],
+      "gear_reward_gear_level": 59,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dnc_the_bucket",
+      "title": "The Bucket Comes Up at Six",
+      "giver_npc_id": "dnc_bucket",
+      "zone": "drowned_cathedral",
+      "level_min": 56,
+      "level_max": 58,
+      "description": "You'll be the one with the shovel. Come and sit here, by the winch, and keep your voice down, this is the best bit. There, that's them ringing the little bell. There's nine tonight. Now, that's a loaf, that's easy, that's the Millers. This one wants to know if his leg'll get better. This one's from a little girl, and she'd like it to be her birthday again. I do what I can. You can't do legs. But I've got a candle here, and I've got a clean blanket, and there's a honey cake from the brothers with an 'E' on it. They've each got to go down their own chimney, or there's talk. I've done my knees in on that ladder. Would you take them round? You put it on the hook, and you let it down slowly, and you knock three times.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "drowned_cathedral",
+          "label": "Let the candle, the blanket and the honey cake down three chimneys in Eaves",
+          "spots": [
+            {
+              "x": 98,
+              "y": 190,
+              "text": "You let the candle down. You can feel it go, all the way, and then it stops. You knock three times. There's a long wait, and somebody knocks twice, and then somebody else says, 'Say *thank* you, Arthur,' and there's one more.",
+              "r": 3
+            },
+            {
+              "x": 146,
+              "y": 172,
+              "text": "The blanket goes down. The line shakes, and it goes slack. When you pull it up there's a button on the hook, tied on with a bit of red wool. It's the only thing that they had.",
+              "r": 3
+            },
+            {
+              "x": 142,
+              "y": 192,
+              "text": "You let the honey cake down on its string. Nothing happens for a bit. And then there's a noise, very faint, and it takes you a minute to know what it is. It's eleven people under sixty feet of water, singing 'Happy Birthday.'",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "Don't look down the flue. They get shy.",
+      "turn_in_text": "They tied a *button* on? Let me see it. It's off a coat. That's off his good coat.\n\nI've got a drawer, look. Buttons, and there's a tooth, and there's a marble. There's a wedding ring. They always want to pay. I've never known what to do about it. I can't send it back, it'd hurt them. So I keep it all, and I dust it.",
+      "next_quest_id": "dnc_stone_and_lime",
+      "requires_quests": [
+        "dnc_felt_slippers"
+      ],
+      "reward_exp": 3500,
+      "reward_gold": 14100,
+      "unique_item_defs": [
+        {
+          "name": "Answerer's Cuffs",
+          "slot": "wrist",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "holy_spell_power": 27
+          },
+          "armor_value": 51,
+          "required_level": 56,
+          "sell_price": 6018,
+          "identity": "holy",
+          "icon_id": "gear_inv_bracer_19"
+        },
+        {
+          "name": "Answerer's Gauntlets",
+          "slot": "hands",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 18,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 164,
+          "required_level": 56,
+          "sell_price": 7824,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_gauntlets_12"
+        },
+        {
+          "name": "Answerer's Grips",
+          "slot": "hands",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 18,
+            "hit_rating": 7
+          },
+          "armor_value": 102,
+          "required_level": 56,
+          "sell_price": 7824,
+          "identity": "assassin",
+          "icon_id": "gear_inv_gauntlets_06"
+        }
+      ],
+      "gear_reward_gear_level": 59,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dnc_stone_and_lime",
+      "title": "Stone, and Rope, and Lime",
+      "giver_npc_id": "dnc_bucket",
+      "zone": "drowned_cathedral",
+      "level_min": 58,
+      "level_max": 59,
+      "description": "I want you to look at these. I haven't shown the Provost. That's last month's. It's bread, and a dry Sunday, and could we look after Mother. And that's this week's. 'Please send stone.' That's all that it says. That one's the same, and so's that one. 'Please send rope.' 'Please send lime.' It's all in different hands, but they're the same words, as if somebody'd stood at the front and told them what to put. There isn't a please-and-thank-you among them that they've thought of for themselves. And there's been folk seen on the Bishop's Leads after dark, prying up the parapet, and every one of them's in a wet coat. They aren't from up here. Find out what they've got in those bags.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "dncq_lime",
+          "count": 7
+        },
+        {
+          "type": "kill",
+          "target": "Climber From Below",
+          "count": 4,
+          "zone": "drowned_cathedral"
+        }
+      ],
+      "accept_text": "If they're ones who can climb, then they've been told that they may. I'd like to know who by.",
+      "turn_in_text": "It's got a mitre on it. That's the *Bishop's*. That's out of the cathedral store.\n\nOh, I don't like this at all. You don't send for lime to say your prayers with. You send for lime when you're building.",
+      "next_quest_id": "dnc_a_different_lesson",
+      "requires_quests": [
+        "dnc_the_bucket"
+      ],
+      "reward_exp": 3560,
+      "reward_gold": 14350,
+      "unique_item_defs": [
+        {
+          "name": "Prayer-Reader's Handguards",
+          "slot": "hands",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9
+          },
+          "secondary_stats": {
+            "attack_power": 23,
+            "haste": 7
+          },
+          "armor_value": 250,
+          "required_level": 58,
+          "sell_price": 8105,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_gauntlets_31"
+        },
+        {
+          "name": "Prayer-Reader's Greatsword",
+          "slot": "main_hand",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 31,
+            "stamina": 18
+          },
+          "secondary_stats": {
+            "attack_power": 45,
+            "haste": 14
+          },
+          "armor_value": 0,
+          "required_level": 58,
+          "sell_price": 15587,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_12",
+          "weapon_damage_min": 108,
+          "weapon_damage_max": 146,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Prayer-Reader's Robe",
+          "slot": "chest",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 11,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "healing_power": 31
+          },
+          "armor_value": 75,
+          "required_level": 58,
+          "sell_price": 12469,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_shirt_11"
+        }
+      ],
+      "gear_reward_gear_level": 60,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dnc_dinner_time",
+      "title": "What's for Dinner at the Aldertons'",
+      "giver_npc_id": "dnc_chimneys",
+      "zone": "drowned_cathedral",
+      "level_min": 56,
+      "level_max": 58,
+      "description": "You can tell a lot from a chimney. I've never met any of them, and I know who's burning the toast. I know when somebody's sitting up. I've got three that I'm worried about, and I've got a cough, and if I put my head down there and cough then they think it's thunder. You needn't do anything. Just put your ear down, and tell me how they sound. There's the Aldertons, that's the one with the two pots. There's old Mr. Finch by himself. And there's the school. I haven't smelled the school in a week. I don't know what I'll do if you tell me that it's cold.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "drowned_cathedral",
+          "label": "Listen at the Aldertons' chimney, Mr. Finch's and the school's",
+          "spots": [
+            {
+              "x": 184,
+              "y": 94,
+              "text": "It's warm, and it smells of rosemary. There's a clatter of plates. A man's voice says, 'Is there any more gravy?' and four other people say 'No!' all at once, and there's a great deal of laughing.",
+              "r": 3
+            },
+            {
+              "x": 208,
+              "y": 128,
+              "text": "There's only a small fire in this one. Somebody's reading out loud, slowly, to nobody. He gets to the end of the page, and he stops, and he says, 'You'd have liked that bit, Margaret.'",
+              "r": 3
+            },
+            {
+              "x": 186,
+              "y": 142,
+              "text": "This one's as cold as a stone. You put your head right in. It doesn't smell of chalk, it smells of new mortar, and there isn't any echo. There ought to be a room under there. There's only water.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "Take your hat off, or it'll go down. I've lost four.",
+      "turn_in_text": "The Aldertons are all right, then. They've been out of gravy for thirty years, he always asks.\n\nAnd there isn't any school? What do you mean, there isn't a *room*? They can't have taken the *school*. There's forty children.\n\nWhere've they put the children?",
+      "next_quest_id": "dnc_still_on_his_rounds",
+      "reward_exp": 3500,
+      "reward_gold": 14100,
+      "unique_item_defs": [
+        {
+          "name": "Chimney-Listener's Cap",
+          "slot": "head",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 30
+          },
+          "armor_value": 125,
+          "required_level": 56,
+          "sell_price": 9630,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_42"
+        },
+        {
+          "name": "Chimney-Listener's Band",
+          "slot": "ring",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 0,
+          "required_level": 56,
+          "sell_price": 7222,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_27"
+        },
+        {
+          "name": "Chimney-Listener's Coif",
+          "slot": "head",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 31
+          },
+          "armor_value": 200,
+          "required_level": 56,
+          "sell_price": 9630,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_33"
+        }
+      ],
+      "gear_reward_gear_level": 59,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dnc_still_on_his_rounds",
+      "title": "Still on His Rounds",
+      "giver_npc_id": "dnc_chimneys",
+      "zone": "drowned_cathedral",
+      "level_min": 57,
+      "level_max": 58,
+      "description": "I'll tell you who'd know. There's a lamplighter. He does the whole of Tallow Street, and he goes in and out of everywhere, and he's come up here lately because he's run out of lamps. They've taken the posts, you see, for scaffolding. He's still got his pole, and he's still got to light *something*, it's all he's ever done. There's a dozen of them wandering about on my roofs with a naked flame, and they've been trying to light the pigeons. I had my eyebrows off. You'll have to put them out, I'm sorry to say. And mind the slates as you go by, they've started to come up by themselves and walk about. It's the nails. Somebody's been pulling the nails out from underneath.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Lamplighter, Still on His Rounds",
+          "count": 7,
+          "zone": "drowned_cathedral"
+        },
+        {
+          "type": "kill",
+          "target": "Slate That Slid",
+          "count": 4,
+          "zone": "drowned_cathedral"
+        }
+      ],
+      "accept_text": "Say 'Good evening' to him. He'll say it back. Whatever else he's forgotten, he's kept hold of that.",
+      "turn_in_text": "He told you? What did he say?\n\n'The little ones are carrying for the Bishop, sir, and very good they are at it.' They've got them on the *hods*.\n\nI've never been angry with one of them before. I didn't know you could be. I'm going to go and hit something with a brush.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "dnc_dinner_time"
+      ],
+      "reward_exp": 3500,
+      "reward_gold": 14100,
+      "unique_item_defs": [
+        {
+          "name": "Lamp-Trimmer's Gloves",
+          "slot": "hands",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "frost_spell_power": 27
+          },
+          "armor_value": 51,
+          "required_level": 57,
+          "sell_price": 7824,
+          "identity": "frost",
+          "icon_id": "gear_inv_gauntlets_19"
+        },
+        {
+          "name": "Lamp-Trimmer's Helm",
+          "slot": "head",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 19,
+            "strength": 12
+          },
+          "secondary_stats": {
+            "parry_rating": 8
+          },
+          "armor_value": 300,
+          "required_level": 57,
+          "sell_price": 9630,
+          "identity": "warden",
+          "icon_id": "gear_inv_helmet_19"
+        },
+        {
+          "name": "Lamp-Trimmer's Greaves",
+          "slot": "feet",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "nature_spell_power": 23,
+            "haste": 7
+          },
+          "armor_value": 164,
+          "required_level": 57,
+          "sell_price": 7824,
+          "identity": "storm",
+          "icon_id": "gear_inv_boots_plate_07"
+        }
+      ],
+      "gear_reward_gear_level": 59,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dnc_tick_and_tock",
+      "title": "Tick, and Tock",
+      "giver_npc_id": "dnc_tiler",
+      "zone": "drowned_cathedral",
+      "level_min": 57,
+      "level_max": 58,
+      "description": "Walk across there for me, that's the way. Do you hear that? Tick, tick, tick, and there, that was a *tunk*. That's a gargoyle that's come off. They used to sit on the nave, all along the edge, and they'd spit when it rained. The nave's shaking. It's so slight that you'd have to be a tiler. It's that chipping noise, underneath, and it's shaken them loose, and they've got down and they're walking about, and they've been sitting so long that they're in a vile temper. They're heavy, too! There's one gone clean through a skylight. The people were at breakfast. I had to put a tarpaulin over it, and they thought that it was the end of the world, and they all got under the table.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gargoyle Come Loose",
+          "count": 8,
+          "zone": "drowned_cathedral"
+        }
+      ],
+      "accept_text": "Hit them on the seam. Everybody's got a seam somewhere, and with a gargoyle it's behind the ear.",
+      "turn_in_text": "Tick, tick, tick, tick. That's a lovely thing, I could listen to it all day.\n\nIt hasn't stopped, though, the other one. I put my ear flat on the lead this morning, at the top end, over the altar. It's not chipping now, it's *tapping*. It's what you do with the handle of the trowel, to bed the stone in.\n\nThey're about nine feet down.",
+      "next_quest_id": null,
+      "reward_exp": 3500,
+      "reward_gold": 14100,
+      "unique_item_defs": [
+        {
+          "name": "Tiler's Boots",
+          "slot": "feet",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 102,
+          "required_level": 57,
+          "sell_price": 7824,
+          "identity": "feral",
+          "icon_id": "gear_inv_boots_plate_04"
+        },
+        {
+          "name": "Tiler's Sabatons",
+          "slot": "feet",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9
+          },
+          "secondary_stats": {
+            "attack_power": 22,
+            "haste": 7
+          },
+          "armor_value": 246,
+          "required_level": 57,
+          "sell_price": 7824,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_boots_04"
+        },
+        {
+          "name": "Tiler's Hood",
+          "slot": "head",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 23,
+            "crit_chance_spell": 9
+          },
+          "armor_value": 62,
+          "required_level": 57,
+          "sell_price": 9630,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_helmet_02"
+        }
+      ],
+      "gear_reward_gear_level": 59,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dnc_a_bit_heavy",
+      "title": "The Bread's a Bit Heavy",
+      "giver_npc_id": "dnc_baker",
+      "zone": "drowned_cathedral",
+      "level_min": 57,
+      "level_max": 58,
+      "description": "I want to do them something special. It's the baker underneath, at number three. He's dead, I know that they're all dead, but he's a *baker*. I can smell his oven, he gets up at four, the same as me. We've been working back to back for eleven years, with a floor in the middle. He sent me a recipe! It came up in a tin, with a stone in it. It says, 'For whoever does the bread. Try it with eel.' It's for a pie. It wants a yard and a half of it, fresh, and I'm frightened of them, they come up the downpipes in the Gutters and they look at you. I'll do the pastry. If I get it right I'm going to send him down the first one, and I'm going to put the note in, 'From next door.'",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "dncq_eel",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Gutter Rat, Bigger Than You'd Think",
+          "count": 4,
+          "zone": "drowned_cathedral"
+        }
+      ],
+      "accept_text": "Don't let them get in the flour. I mean the rats, but I suppose that I mean both.",
+      "turn_in_text": "It came back! The dish came back, and it was *washed*. There's a note. I've got it off by heart.\n\n'Dear Next Door. A very good crust. I'd have gone a touch longer. You want to mind that back left corner of your oven, it runs hot, mine always did.'\n\nIt *does* run hot! It's the same oven. It's the same *chimney*. I've got a, I don't know what you'd call it. I've got a friend.",
+      "next_quest_id": null,
+      "reward_exp": 3500,
+      "reward_gold": 14100,
+      "unique_item_defs": [
+        {
+          "name": "Pie-Maker's Staff",
+          "slot": "main_hand",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 16,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "healing_power": 68
+          },
+          "armor_value": 0,
+          "required_level": 57,
+          "sell_price": 15046,
+          "identity": "healer",
+          "icon_id": "gear_inv_staff_10",
+          "weapon_damage_min": 43,
+          "weapon_damage_max": 58,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Pie-Maker's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8
+          },
+          "secondary_stats": {
+            "attack_power": 21,
+            "crit_chance_physical": 8
+          },
+          "armor_value": 125,
+          "required_level": 57,
+          "sell_price": 9630,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_shoulder_31"
+        },
+        {
+          "name": "Pie-Maker's Slippers",
+          "slot": "feet",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 10
+          },
+          "secondary_stats": {
+            "nature_spell_power": 27
+          },
+          "armor_value": 51,
+          "required_level": 57,
+          "sell_price": 7824,
+          "identity": "nature",
+          "icon_id": "gear_inv_boots_plate_02"
+        }
+      ],
+      "gear_reward_gear_level": 59,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dnc_stars_and_lamps",
+      "title": "She's Called Vesper",
+      "giver_npc_id": "dnc_copper",
+      "zone": "drowned_cathedral",
+      "level_min": 57,
+      "level_max": 58,
+      "description": "I'll show you. Put your eye there. That's Tallow Street, and that's the river stairs. Go left a bit. Now, do you see that one, all by itself, a bit yellower than the rest? She's up at three every night. I've got eleven hundred observations of her. I call her Vesper. Nine have gone out this month. I thought that it was my lens. They don't fade, they're there at midnight, and at one o'clock there's a gap, and it's always a whole house. It's walking up Tallow Street. She's the next but four. I need to get the big telescope pointed the right way, and I can't, because the domes have got up. They've come off their walls, and they roll about, and they ring. I want some sheets of copper off them as well, to make a longer tube. I've got to know if she's all right.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Copper Dome, Walking",
+          "count": 5,
+          "zone": "drowned_cathedral"
+        },
+        {
+          "type": "fetch",
+          "target": "dncq_copper",
+          "count": 5
+        }
+      ],
+      "accept_text": "I know how it sounds. She's a lamp in a window. I've never thought that she was a *star*.",
+      "turn_in_text": "I've got her! I've got her, she's there, she's at the table with her darning.\n\nShe's got a bag packed. It's by the door. They've told her that she's got to move out, they're coming for the wall on Thursday.\n\nI've written her a letter. It took me all night. I've never sent one down before. I wrote, 'You don't know me, but I've been up at three as well.'",
+      "next_quest_id": null,
+      "reward_exp": 3500,
+      "reward_gold": 14100,
+      "unique_item_defs": [
+        {
+          "name": "Star-Charter's Spaulders",
+          "slot": "shoulder",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 200,
+          "required_level": 57,
+          "sell_price": 9630,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_shoulder_13"
+        },
+        {
+          "name": "Star-Charter's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 9,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 22,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 300,
+          "required_level": 57,
+          "sell_price": 9630,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_shoulder_26"
+        },
+        {
+          "name": "Star-Charter's Cloak",
+          "slot": "back",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "hit_rating": 6
+          },
+          "armor_value": 45,
+          "required_level": 57,
+          "sell_price": 6620,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_misc_cape_18"
+        }
+      ],
+      "gear_reward_gear_level": 59,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dnc_midnight",
+      "title": "It Crows at Midnight",
+      "giver_npc_id": "dnc_orc",
+      "zone": "drowned_cathedral",
+      "level_min": 57,
+      "level_max": 57,
+      "description": "There's a chicken. It's green, it's eleven feet high, and it's off the top of the steeple. I've been told that it used to turn round very nicely. I don't mind that it walks about. I'm an orc, I've shared a tent with worse. It's that it crows, and it does it at *midnight*. It goes off like a siege horn, and every soul under the water thinks that it's morning, and they all get up. I can hear them. They get dressed, and they put the porridge on, and the children cry. And they look out of the window, and it's still dark, and it's always still dark, and they go back to bed. That's the only cruel thing that I've ever seen happen in this place. I want it stopped. I'd like it if you brought me a drumstick.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Cock Off the Steeple",
+          "count": 1,
+          "zone": "drowned_cathedral"
+        }
+      ],
+      "accept_text": "It points at you before it comes. It's a weathercock. It can't help pointing.",
+      "turn_in_text": "I lay awake until one. I was waiting for it.\n\nThere was nothing. There was just somebody snoring. There was a whole city of them, all snoring, right down as far as I could hear.\n\nI've put it back up on its spike. It's bent, but it turns. I told it, 'You can point as much as you like.'",
+      "next_quest_id": null,
+      "reward_exp": 4472,
+      "reward_gold": 18005,
+      "unique_item_defs": [
+        {
+          "name": "Thatcher's Mantle",
+          "slot": "shoulder",
+          "item_level": 59,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 9,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 39
+          },
+          "armor_value": 81,
+          "required_level": 57,
+          "sell_price": 14444,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_07"
+        },
+        {
+          "name": "Thatcher's Girdle",
+          "slot": "waist",
+          "item_level": 59,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8
+          },
+          "secondary_stats": {
+            "attack_power": 23,
+            "hit_rating": 9
+          },
+          "armor_value": 214,
+          "required_level": 57,
+          "sell_price": 9930,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_belt_04"
+        },
+        {
+          "name": "Thatcher's Belt",
+          "slot": "waist",
+          "item_level": 59,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 29,
+            "hit_rating": 6
+          },
+          "armor_value": 134,
+          "required_level": 57,
+          "sell_price": 9930,
+          "identity": "physical",
+          "icon_id": "gear_inv_belt_27"
+        }
+      ],
+      "gear_reward_gear_level": 59,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dnc_quarter_of_an_hour",
+      "title": "A Quarter of an Hour After Supper",
+      "giver_npc_id": "dnc_monks",
+      "zone": "drowned_cathedral",
+      "level_min": 57,
+      "level_max": 58,
+      "description": "It's the crows. I'd never thought that I'd say an unkind word about a bird. They've learned to read. The brothers write the answers out for Agatha, on Sundays, we've got the best hand. And the crows come and look over our shoulders. They don't take them all. They take the *good* ones. There was a letter from a widow, and Brother Osric had written her pages and pages, and one of them had it off the desk before the ink was dry. They sit up on the nave, and they read them out to each other. I've heard them laugh. I'd like the prayers back, and I'd like the crows to be sorry. Then there's a kind of a jelly that comes over the wall at night, it shines, and it's been getting in the beehives.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "dncq_prayer",
+          "count": 7
+        },
+        {
+          "type": "kill",
+          "target": "Jelly Like a Street Lamp",
+          "count": 4,
+          "zone": "drowned_cathedral"
+        }
+      ],
+      "accept_text": "You mustn't read them yourself. Well, you may read the one on the top.",
+      "turn_in_text": "That's all but one. That's the widow's. We'll send it down with a honeycomb.\n\nI ought to tell you, there's one in here that we didn't write. I don't know this hand at all. It's very beautiful. It's signed, 'An Angel.' It says, 'Come down to the river stairs after dark, my dear, and don't tell anybody.'\n\nThere's somebody else answering.",
+      "next_quest_id": "dnc_a_very_long_way_down",
+      "reward_exp": 3500,
+      "reward_gold": 14100,
+      "unique_item_defs": [
+        {
+          "name": "Silent Brother's Waistguard",
+          "slot": "waist",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 246,
+          "required_level": 57,
+          "sell_price": 6620,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_belt_05"
+        },
+        {
+          "name": "Silent Brother's Hatchet",
+          "slot": "main_hand",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "axe_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8
+          },
+          "secondary_stats": {
+            "attack_power": 22,
+            "hit_rating": 8
+          },
+          "armor_value": 0,
+          "required_level": 57,
+          "sell_price": 11435,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_axe_14",
+          "weapon_damage_min": 78,
+          "weapon_damage_max": 106,
+          "attack_speed": 2.5,
+          "block_value": 0
+        },
+        {
+          "name": "Silent Brother's Sash",
+          "slot": "waist",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 23,
+            "haste": 7
+          },
+          "armor_value": 51,
+          "required_level": 57,
+          "sell_price": 6620,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_belt_30"
+        }
+      ],
+      "gear_reward_gear_level": 59,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dnc_a_very_long_way_down",
+      "title": "A Very, Very Long Way Down",
+      "giver_npc_id": "dnc_monks",
+      "zone": "drowned_cathedral",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "It wasn't ours, the font. They built it up through the roof, so that it'd be nearer. They throw a penny in from underneath, and it falls *up*, and it lands in our basin, and we send them down a blessing. It's worked very well. They've stopped landing. I've had nothing for a month. Brother Osric leaned in to have a look, and there's a pike in there, as long as a pew. It's been catching them. It must've had thousands. And it spoke to him! It said, 'She only wanted him to look up from his paper.' He's not been right since. I don't know whose that was. I don't know if I ought to. They aren't meant to be heard by just *anybody*. You'd better go down the ladder, and let it out of there, and bring back what it's got.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Pike Who's Had Every Wish",
+          "count": 1,
+          "zone": "font"
+        },
+        {
+          "type": "kill",
+          "target": "Font Eel",
+          "count": 4,
+          "zone": "font"
+        }
+      ],
+      "accept_text": "If it starts to tell you something, then you'd better sing. We do a good loud evening hymn. It hates that, and so do the eels.",
+      "turn_in_text": "There were eleven *thousand*. We've got all of the brothers washing them.\n\nDid it say anything to you?\n\nYou needn't tell me. I'll tell you what we're going to do. We're going to put them back. We'll go along the roofs, all nine of us, and drop one down every chimney, and we'll knock three times. I don't expect that it'll make them come true. I'd like them to know that somebody's been carrying it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "dnc_quarter_of_an_hour"
+      ],
+      "reward_exp": 4550,
+      "reward_gold": 18330,
+      "unique_item_defs": [
+        {
+          "name": "Wish-Keeper's Breeches",
+          "slot": "legs",
+          "item_level": 60,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 21,
+            "agility": 13
+          },
+          "secondary_stats": {
+            "defense_rating": 18,
+            "dodge_rating": 11
+          },
+          "armor_value": 196,
+          "required_level": 58,
+          "sell_price": 18704,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_02"
+        },
+        {
+          "name": "Wish-Keeper's Pendant",
+          "slot": "neck",
+          "item_level": 60,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 10,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 24
+          },
+          "armor_value": 0,
+          "required_level": 58,
+          "sell_price": 11222,
+          "identity": "agility",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        },
+        {
+          "name": "Wish-Keeper's Legguards",
+          "slot": "legs",
+          "item_level": 60,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "spell_power": 41,
+            "crit_chance_spell": 7
+          },
+          "armor_value": 315,
+          "required_level": 58,
+          "sell_price": 18704,
+          "identity": "mail_caster",
+          "icon_id": "gear_inv_pants_03"
+        }
+      ],
+      "gear_reward_gear_level": 60,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dnc_the_christmas_things",
+      "title": "Something in the Box Room",
+      "giver_npc_id": "dnc_innkeeper",
+      "zone": "drowned_cathedral",
+      "level_min": 56,
+      "level_max": 57,
+      "description": "It's Mrs. Henderson. She's knocking, but it isn't the usual. It's usually two, for 'your lodger snores.' It's been four all night, and I've looked it up in Agatha's book, and four's 'help.' It'll be the attic. It's the one dry room that they've got, and they never go up there, on account of it gives them the creeps. You can get in by the hatch, it's over on the clay roofs. They've got a trunk with a hat in it. It was for a wedding, two hundred years ago, and it never got worn. I'd be cross. I'd be *very* cross. She says that it's been trying itself on people. And there's a dressmaker's dummy up there as well that's started turning round. Would you see to it, dear? She's got the grandchildren staying.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Somebody's Best Hat",
+          "count": 1,
+          "zone": "attic"
+        },
+        {
+          "type": "kill",
+          "target": "Dressmaker's Dummy",
+          "count": 4,
+          "zone": "attic"
+        }
+      ],
+      "accept_text": "Don't put it on. I don't care how nice it looks. It *will* look nice.",
+      "turn_in_text": "It's only two knocks! She's gone back to complaining about the snoring.\n\nI had an idea about that hat. I've sent it down. I put a note on it, 'For Sunday.' And I had a look over the edge, when they were all going in to church, and there she was, in the middle of the road. She'd stopped, so that everybody could walk round her.\n\nShe looked *wonderful*. She looked up. I waved, and I waved like mad.",
+      "next_quest_id": null,
+      "reward_exp": 4472,
+      "reward_gold": 18005,
+      "unique_item_defs": [
+        {
+          "name": "Lodger's Leggings",
+          "slot": "legs",
+          "item_level": 59,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 18
+          },
+          "secondary_stats": {
+            "holy_spell_power": 50
+          },
+          "armor_value": 96,
+          "required_level": 56,
+          "sell_price": 18055,
+          "identity": "holy",
+          "icon_id": "gear_inv_pants_02"
+        },
+        {
+          "name": "Lodger's Legplates",
+          "slot": "legs",
+          "item_level": 59,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 26
+          },
+          "secondary_stats": {
+            "defense_rating": 19,
+            "dodge_rating": 13
+          },
+          "armor_value": 464,
+          "required_level": 56,
+          "sell_price": 18055,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_pants_05"
+        },
+        {
+          "name": "Lodger's Wristguards",
+          "slot": "wrist",
+          "item_level": 59,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 9,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 24
+          },
+          "armor_value": 214,
+          "required_level": 56,
+          "sell_price": 9028,
+          "identity": "crusader",
+          "icon_id": "gear_inv_bracer_09"
+        }
+      ],
+      "gear_reward_gear_level": 59,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dnc_number_nine",
+      "title": "The Third Window Along",
+      "giver_npc_id": "dnc_undead",
+      "zone": "drowned_cathedral",
+      "level_min": 57,
+      "level_max": 58,
+      "description": "Everybody up here's very nice about it. They lower their voices when I come in. I was a hundred and ninety years dead before I noticed, and I find that people don't know quite what to say. They want me to tell them how I did it. Agatha does, and the Provost. They think that if I could only explain it, then they could put it in a letter, and everybody'd just look up from their dinner and go, 'Oh.' I don't think that it's like that. I've not talked about it. I'd like to try it on somebody who isn't going to write it down. It's ten to seven. If you stand here, you can see right in.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "noticed",
+            "edwin",
+            "back"
+          ]
+        }
+      ],
+      "accept_text": "He'll have the paper. He always has the paper.",
+      "turn_in_text": "He looked up.\n\nDid you see that? He put the paper down, and he looked up at the ceiling, and he frowned. He looked straight at us.\n\nIt was probably only a noise.\n\nI'm going to come and stand here again tomorrow. I've got nothing on.",
+      "next_quest_id": null,
+      "reward_exp": 3500,
+      "reward_gold": 14100,
+      "unique_item_defs": [
+        {
+          "name": "Tallow Street Bracers",
+          "slot": "wrist",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 23,
+            "crit_chance_spell": 6
+          },
+          "armor_value": 102,
+          "required_level": 57,
+          "sell_price": 6018,
+          "identity": "mender",
+          "icon_id": "gear_inv_bracer_17"
+        },
+        {
+          "name": "Tallow Street Vambraces",
+          "slot": "wrist",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 25
+          },
+          "armor_value": 246,
+          "required_level": 57,
+          "sell_price": 6018,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_bracer_01"
+        },
+        {
+          "name": "Tallow Street Cuffs",
+          "slot": "wrist",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 26
+          },
+          "armor_value": 51,
+          "required_level": 57,
+          "sell_price": 6018,
+          "identity": "void",
+          "icon_id": "gear_inv_bracer_01"
+        }
+      ],
+      "gear_reward_gear_level": 59,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dnc_shallow_end",
+      "title": "Under the Plank",
+      "giver_npc_id": "dnc_troll",
+      "zone": "drowned_cathedral",
+      "level_min": 58,
+      "level_max": 59,
+      "description": "You go off de end of dat steeple, you put your face in, an' it's a whole street, mon. It's better dan de t'eater. I go every day. I know all de windows. Only I can't go now, 'cause of de pike, an' dere's a jelly or two dat follow dem up. It used to be dey stay down deep. But de Bishop, he been knockin' down houses, an' all de mud come up, an' de pike come up wit' it. Dey lie right under de plank. You can't see dem. You jus' see a shadow, an' you t'ink, 'Dat's my shadow,' an' it ain't. One of dem had de paddle right out of my hand! An' I got to go back down. Dat little girl wit' de paper hat, she put a sign up in de window for me. I couldn't read it all. It say, 'WHEN ARE YOU.'",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Pike in the Shallow End",
+          "count": 7,
+          "zone": "drowned_cathedral"
+        },
+        {
+          "type": "kill",
+          "target": "Jelly Like a Street Lamp",
+          "count": 4,
+          "zone": "drowned_cathedral"
+        }
+      ],
+      "accept_text": "Don' dangle not'in'. Not even a little bit.",
+      "turn_in_text": "I been, mon! I go right down, I t'ink my ears goin' to bust. De sign say, 'WHEN ARE YOU COMING IN?'\n\nShe t'ink I'm shy, mon. She been savin' me a slice. Two hundred years, it's still dere on de plate, wit' my name. It say 'ANGEL.'\n\nI can't go in. I'd have to breathe. But I press my hand on de glass, an' she put her hand up on de other side.",
+      "next_quest_id": "dnc_eight_umbrellas",
+      "reward_exp": 3560,
+      "reward_gold": 14350,
+      "unique_item_defs": [
+        {
+          "name": "Diver's Maul",
+          "slot": "main_hand",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 20
+          },
+          "secondary_stats": {
+            "attack_power": 47,
+            "hit_rating": 20
+          },
+          "armor_value": 0,
+          "required_level": 58,
+          "sell_price": 15587,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_hammer_14",
+          "weapon_damage_min": 108,
+          "weapon_damage_max": 146,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Diver's Jerkin",
+          "slot": "chest",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 31
+          },
+          "armor_value": 150,
+          "required_level": 58,
+          "sell_price": 12469,
+          "identity": "agility",
+          "icon_id": "gear_inv_chest_leather_09"
+        },
+        {
+          "name": "Diver's Robe",
+          "slot": "chest",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "frost_spell_power": 39
+          },
+          "armor_value": 75,
+          "required_level": 58,
+          "sell_price": 12469,
+          "identity": "frost",
+          "icon_id": "gear_inv_shirt_17"
+        }
+      ],
+      "gear_reward_gear_level": 60,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dnc_eight_umbrellas",
+      "title": "It's Got My Umbrella",
+      "giver_npc_id": "dnc_troll",
+      "zone": "drowned_cathedral",
+      "level_min": 59,
+      "level_max": 59,
+      "description": "Now, *dis* one, I ain't goin' near. It live under de bridges at de Steeples. You walk along, it's rainin', you got your umbrella up. An' somebody take hold of de handle. It ain't rude about it. It jus' take it. It got one arm for de umbrella, an' it got seven left over, an' it put dem all round de plank, an' it *squeeze*. We lost three bridges dis week. It got a man off dere last night, an' it held him up out of de wet de whole time wit' de umbrella over him, an' den it drop him. I t'ink it's gone a bit strange. It been listenin' to dem sayin' dere prayers. It ought to be de deep water for a t'ing like dat. You go an' tell it.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Eight Arms and an Umbrella",
+          "count": 1,
+          "zone": "drowned_cathedral"
+        }
+      ],
+      "accept_text": "Take an old umbrella. I'm jus' sayin'.",
+      "turn_in_text": "You got it back! Dat's my good one, dat's got de duck on.\n\nYou know, I went to look. It's gone right down, past de river stairs, out to where it's black. It took one wit' it. I could see it goin', openin' an' shuttin', openin' an' shuttin'. Like a jellyfish.\n\nIt had a spare, mon. It left dat on de step for you.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "dnc_shallow_end"
+      ],
+      "reward_exp": 4628,
+      "reward_gold": 18655,
+      "unique_item_defs": [
+        {
+          "name": "Plank-Runner's Hauberk",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 14,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "attack_power": 43
+          },
+          "armor_value": 333,
+          "required_level": 59,
+          "sell_price": 19365,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_07"
+        },
+        {
+          "name": "Plank-Runner's Breastplate",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 17
+          },
+          "secondary_stats": {
+            "attack_power": 48,
+            "haste": 14
+          },
+          "armor_value": 500,
+          "required_level": 59,
+          "sell_price": 19365,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_chest_plate03"
+        },
+        {
+          "name": "Plank-Runner's Band",
+          "slot": "ring",
+          "item_level": 61,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 10,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 0,
+          "required_level": 59,
+          "sell_price": 11619,
+          "identity": "agility",
+          "icon_id": "gear_inv_jewelry_ring_16"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dnc_very_patient",
+      "title": "It Doesn't Move",
+      "giver_npc_id": "dnc_gutters",
+      "zone": "drowned_cathedral",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "See that railing? The long gray one, at the far corner, next to the drainpipe? Well, that's not a railing. It's been there since Monday. I hung my coat on it. It's a heron, dear, it's about twelve feet tall, and it's the most patient creature that ever drew breath. It let me hang my coat on it! I went off for my tea, and I came back, and my dog was gone. It's still got the coat on. It's just stood there, waiting for me to come and fetch it, and I'm blowed if I will. I've got a grandson who comes along here of an evening to see the lights. There's an eel up every pipe along there as well, so mind your ankles. I'd do it myself, but I've only got the one good eye, and I keep on losing which of them's the drainpipe.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Heron on the High Gutter",
+          "count": 1,
+          "zone": "drowned_cathedral"
+        },
+        {
+          "type": "kill",
+          "target": "Eel Up the Downpipe",
+          "count": 4,
+          "zone": "drowned_cathedral"
+        }
+      ],
+      "accept_text": "Look at the feet. Drainpipes don't have knees.",
+      "turn_in_text": "He was in the *coat*! He was asleep in the pocket! He'd got in after a biscuit.\n\nWell, I feel dreadful now. It hadn't touched him. It'd been standing there for three days with a terrier in its pocket, and I expect that it didn't like to wake him.\n\nOh, don't look like that, dear. It had a man's boot in its nest. I've seen the boot.",
+      "next_quest_id": null,
+      "reward_exp": 4550,
+      "reward_gold": 18330,
+      "unique_item_defs": [
+        {
+          "name": "Rat-Catcher's Gloves",
+          "slot": "hands",
+          "item_level": 60,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "spell_power": 28,
+            "haste": 8
+          },
+          "armor_value": 68,
+          "required_level": 58,
+          "sell_price": 12158,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_gauntlets_17"
+        },
+        {
+          "name": "Rat-Catcher's Gauntlets",
+          "slot": "hands",
+          "item_level": 60,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 35
+          },
+          "armor_value": 218,
+          "required_level": 58,
+          "sell_price": 12158,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_gauntlets_15"
+        },
+        {
+          "name": "Rat-Catcher's Grips",
+          "slot": "hands",
+          "item_level": 60,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 136,
+          "required_level": 58,
+          "sell_price": 12158,
+          "identity": "healer",
+          "icon_id": "gear_inv_gauntlets_22"
+        }
+      ],
+      "gear_reward_gear_level": 60,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dnc_captain_at_ratchet",
+      "title": "To Captain Amos Bell, at Ratchet",
+      "giver_npc_id": "dnc_shop",
+      "zone": "drowned_cathedral",
+      "level_min": 58,
+      "level_max": 59,
+      "description": "Now where'd you come by that? That's not a prayer. That's got a *stamp* on it. It's two hundred years old! It was in a climber's coat? He'll have been on his way to the post when the water came. He's had it in his pocket all that time. 'To Captain Amos Bell, the Harbor Office, Ratchet.' I don't open other people's letters. It came open. It says, 'Dear Amos, it's raining again, but the Provost says that there's no cause for alarm. The baby's got your ears. Come home when you can.' He'll be long gone, of course. But there's a harbor office at Ratchet, I've had rope off them. There's a board on the wall with all of the captains' names on. I don't know, I'd just like it to have *got* there.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "ratchet",
+          "label": "Take the letter to the harbor boards at Ratchet",
+          "spots": [
+            {
+              "x": 50,
+              "y": 29,
+              "text": "It's a wall of names, and it goes back a long way. You find him near the bottom, in faded gold. 'Amos Bell, lost while he was looking for the way home.' There's a nail under it, and nothing on the nail. You put the letter there. The clerk looks over the top of his glasses. 'That's my name,' he says. 'I'm Amos Bell. I'm the eighth.' He puts his hand up to one of his ears.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "Keep it dry. It's done very well so far.",
+      "turn_in_text": "He's the *eighth*? Then the baby got out. Somebody carried the baby out!\n\nI've got to tell them. I've got to tell her, she's at number twenty, she's been setting two places.\n\nHe's sent one back? Give it here. It says, 'Dear Great-Great-Whatever-You-Are, we've all still got the ears.'",
+      "next_quest_id": null,
+      "reward_exp": 3560,
+      "reward_gold": 14350,
+      "unique_item_defs": [
+        {
+          "name": "Sideways Post Handguards",
+          "slot": "hands",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 16,
+            "strength": 10
+          },
+          "secondary_stats": {
+            "parry_rating": 7
+          },
+          "armor_value": 250,
+          "required_level": 58,
+          "sell_price": 8105,
+          "identity": "warden",
+          "icon_id": "gear_inv_gauntlets_10"
+        },
+        {
+          "name": "Sideways Post Knife",
+          "slot": "main_hand",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 22,
+            "crit_chance_spell": 9
+          },
+          "armor_value": 0,
+          "required_level": 58,
+          "sell_price": 11846,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_weapon_shortblade_07",
+          "weapon_damage_min": 80,
+          "weapon_damage_max": 108,
+          "attack_speed": 1.8,
+          "block_value": 0
+        },
+        {
+          "name": "Sideways Post Hood",
+          "slot": "head",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 12
+          },
+          "secondary_stats": {
+            "nature_spell_power": 34
+          },
+          "armor_value": 63,
+          "required_level": 58,
+          "sell_price": 9976,
+          "identity": "nature",
+          "icon_id": "gear_inv_helmet_64"
+        }
+      ],
+      "gear_reward_gear_level": 60,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dnc_a_different_lesson",
+      "title": "He Was Saying a Different One",
+      "giver_npc_id": "dnc_nave",
+      "zone": "drowned_cathedral",
+      "level_min": 58,
+      "level_max": 59,
+      "description": "I'll tell you what he was saying. I had to lie down on the slates to hear it. It ought to have been, 'Wait, and I say again, wait.' And it was, 'And they said, Go to, let us build.' It's the one about the tower. He knows how that ends, he's a doctor of divinity! They're coming up on the Leads tonight, the ones who've finished their shift. He's told them that the first course is laid, and that they may go and look. They'll think they're in Heaven. They'll be standing there in the wind with water running out of their ears, and there'll be nobody to meet them but Drogath. I'd like to be there. I'd like you there as well, because some of them have been told to bring back stone, and they've got crowbars.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "dnc_top_of_the_ladder",
+          "count": 1,
+          "label": "Stand on the Bishop's Leads when the first of them come up"
+        }
+      ],
+      "accept_text": "Don't tell them. I beg of you. It isn't ours to tell them, not like that, not on a roof in the dark.",
+      "turn_in_text": "Did you hear him? 'It wants a bit of flashing round that chimney.' He was a roofer. He stood on the edge of eternity, and he looked at the *flashing*.\n\nI've been ashamed of us, you know. All of these years. I've thought that it was a lie, and that we were cowards.\n\nI think he knew. I think that he had a jolly good look round, and he knew exactly, and he was too polite to mention it.",
+      "next_quest_id": "dnc_until_somebody_comes",
+      "requires_quests": [
+        "dnc_stone_and_lime"
+      ],
+      "reward_exp": 3560,
+      "reward_gold": 14350,
+      "unique_item_defs": [
+        {
+          "name": "Canon's Cap",
+          "slot": "head",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 127,
+          "required_level": 58,
+          "sell_price": 9976,
+          "identity": "feral",
+          "icon_id": "gear_inv_helmet_04"
+        },
+        {
+          "name": "Canon's Cloak",
+          "slot": "back",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 46,
+          "required_level": 58,
+          "sell_price": 6858,
+          "identity": "agility",
+          "icon_id": "gear_inv_misc_cape_16"
+        },
+        {
+          "name": "Canon's Coif",
+          "slot": "head",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "nature_spell_power": 28,
+            "haste": 9
+          },
+          "armor_value": 203,
+          "required_level": 58,
+          "sell_price": 9976,
+          "identity": "storm",
+          "icon_id": "gear_inv_helmet_14"
+        }
+      ],
+      "gear_reward_gear_level": 60,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dnc_until_somebody_comes",
+      "title": "Until Somebody Comes",
+      "giver_npc_id": "dnc_nave",
+      "zone": "evensong",
+      "level_min": 58,
+      "level_max": 59,
+      "description": "You'll have to go down. I can't, I've tried it, I get as far as the third rung. It's the tower, and there's a ladder on the inside. You'll find that you can breathe. I'd say that it was a miracle, only I think it's just that they've all been doing it for so long. The ringer's first. He was told to ring until somebody came, on the night, and nobody did. He's still ringing. I've heard that bell every evening of my life, and I'd never thought what it was *for*. Then there's the choir, they'll be in the stalls, and they're about to start the last verse. They won't let you by in the middle of a hymn. Get them to finish it. And then come back up and tell me what it's like in there. I've got a drawing. I'd so like to know if I've got the windows right.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Ringer Who Can't Let Go",
+          "count": 1,
+          "zone": "evensong"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Choir, All Breathing In",
+          "count": 1,
+          "zone": "evensong"
+        }
+      ],
+      "accept_text": "When you get to him, say, 'I've come.' I think that you ought to say that before you do anything else.",
+      "turn_in_text": "He let go?\n\nI heard it stop. I was standing here with the book, and it stopped, and I thought that I'd gone deaf. I sat down on the ridge. Then there was that verse. They sang it right to the end, and I'd never heard the end, none of us have, there's an *amen* on it that goes on for about a week.\n\nAnd the windows are red, and gold, and blue? And they're *lit*? I'd got them all gray.",
+      "next_quest_id": "dnc_only_which_way",
+      "requires_quests": [
+        "dnc_a_different_lesson"
+      ],
+      "reward_exp": 4628,
+      "reward_gold": 18655,
+      "unique_item_defs": [
+        {
+          "name": "Bell-Answerer's Slippers",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8,
+            "spirit": 6
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 72,
+          "required_level": 58,
+          "sell_price": 12587,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_boots_plate_04"
+        },
+        {
+          "name": "Bell-Answerer's Helm",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 12
+          },
+          "secondary_stats": {
+            "attack_power": 29,
+            "hit_rating": 12
+          },
+          "armor_value": 423,
+          "required_level": 58,
+          "sell_price": 15492,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_helmet_52"
+        },
+        {
+          "name": "Bell-Answerer's Greaves",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 12,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 24
+          },
+          "armor_value": 231,
+          "required_level": 58,
+          "sell_price": 12587,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_boots_04"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dnc_only_which_way",
+      "title": "Go to, Let Us Build",
+      "giver_npc_id": "dnc_mayor",
+      "zone": "evensong",
+      "level_min": 59,
+      "level_max": 59,
+      "description": "Miriam's just come running, and it's *through*. There's a stone come up through the lead, over the altar, as neat as you like, with the mortar still wet on it. He's got as far as the roof. He's used Tallow Street. He's used the school. There's ninety families sitting in the road with their furniture, and they aren't complaining, because he's told them that it's nearly done. And it's going to *hold*, that's what frightens me. He'll come up out of there with four thousand people behind him, singing, and they'll look round, and there'll be me. There's an organ in your way, and it's got half the river in it. There's a sexton, and he's cutting the stone. And then there's the Bishop. Don't be rough with him, if it can be helped. He's the best man that they've got. He got tired of waiting, and I don't know that I'd have lasted as long.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Organ With the River in It",
+          "count": 1,
+          "zone": "evensong"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Sexton Who Dug Up",
+          "count": 1,
+          "zone": "evensong"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Bishop Who's Building a Stair",
+          "count": 1,
+          "zone": "evensong"
+        }
+      ],
+      "accept_text": "Tell him that we've been getting his letters. Tell him we're sorry about the bread.",
+      "turn_in_text": "I took his hand, when you'd brought him up as far as the hatch. It was like holding a fish. He looked at me for a long time. He looked at my waistcoat.\n\n'Are you in charge?' he said, and I said that I did the drains.\n\nHe laughed until he'd got to hold on to the ladder. He said, 'Then you'd better write to them, my son. I don't believe that I've got the nerve.'\n\nAnd he went back down.",
+      "next_quest_id": "dnc_what_to_say",
+      "requires_quests": [
+        "dnc_until_somebody_comes"
+      ],
+      "reward_exp": 4628,
+      "reward_gold": 18655,
+      "unique_item_defs": [
+        {
+          "name": "Stair-Breaker's Boots",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 29
+          },
+          "armor_value": 144,
+          "required_level": 59,
+          "sell_price": 12587,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_plate_03"
+        },
+        {
+          "name": "Stair-Breaker's Sabatons",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 10,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 24,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 346,
+          "required_level": 59,
+          "sell_price": 12587,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_boots_plate_03"
+        },
+        {
+          "name": "Stair-Breaker's Mantle",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 31,
+            "spell_hit_rating": 13
+          },
+          "armor_value": 88,
+          "required_level": 59,
+          "sell_price": 15492,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_shoulder_06"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dnc_what_to_say",
+      "title": "Not Today",
+      "giver_npc_id": "dnc_bucket",
+      "zone": "drowned_cathedral",
+      "level_min": 59,
+      "level_max": 59,
+      "description": "We've been at it since eleven. There's forty of us in there, and there's a pot of ink gone. The Provost wants to put, 'It has come to our attention.' Luca wants to put in a pie. Octavia hasn't said anything, she's just sitting there with her gloves on. It's got to go in the bucket at six. We've told ourselves 'Not today' for two hundred years. My mother said it, and she died saying it, and I've got the pen in my hand and I don't know how it *starts*. You've been down there. You've seen them. I'm not asking you to write it, that wouldn't be right. I'm only asking you what you'd want somebody to say.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "truth",
+            "kind",
+            "ask"
+          ]
+        }
+      ],
+      "accept_text": "I've put you a chair. Mind the cat.",
+      "turn_in_text": "I've got it. It isn't very long.\n\nI read it to them, and nobody said a word. And then Octavia put her hand out, and she took the pen. She's got lovely writing.\n\nThere's one more line at the bottom now. It says, 'And, Edwin, will you please look at the forks?'",
+      "next_quest_id": "dnc_six_o_clock",
+      "requires_quests": [
+        "dnc_only_which_way"
+      ],
+      "reward_exp": 3560,
+      "reward_gold": 14350,
+      "unique_item_defs": [
+        {
+          "name": "Letter-Writer's Mace",
+          "slot": "main_hand",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 10,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 0,
+          "required_level": 59,
+          "sell_price": 11846,
+          "identity": "strength",
+          "icon_id": "gear_inv_mace_07",
+          "weapon_damage_min": 80,
+          "weapon_damage_max": 108,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Letter-Writer's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 21,
+            "hit_rating": 9
+          },
+          "armor_value": 127,
+          "required_level": 59,
+          "sell_price": 9976,
+          "identity": "assassin",
+          "icon_id": "gear_inv_shoulder_28"
+        },
+        {
+          "name": "Letter-Writer's Sash",
+          "slot": "waist",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "holy_spell_power": 27
+          },
+          "armor_value": 52,
+          "required_level": 59,
+          "sell_price": 6858,
+          "identity": "holy",
+          "icon_id": "gear_inv_belt_12"
+        }
+      ],
+      "gear_reward_gear_level": 60,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dnc_six_o_clock",
+      "title": "Six O'Clock",
+      "giver_npc_id": "dnc_bucket",
+      "zone": "drowned_cathedral",
+      "level_min": 59,
+      "level_max": 59,
+      "description": "It's in the bucket, and it's on the hook. I've tied it, and I've untied it, and I've tied it again. The crows know. Look at them, along that ridge, they've been coming in since noon. They've read every letter that ever went up or down this rope, and they know what this one is. There's things in the water that know, too. They've had a nice quiet city down there with nobody in it who'd ever ask what the shadows were. I'm going to let it go now. I want you here until the answer comes. It might be a minute. It might be another two hundred years. I've brought a flask.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "dnc_six_o_clock",
+          "count": 1,
+          "label": "Stand by the bucket until the answer comes up"
+        }
+      ],
+      "accept_text": "I'd like you to hold my hand, if you don't mind. It's only until it touches the bottom.",
+      "turn_in_text": "I'll read it to you. I've got my voice back.\n\n'Dear Upstairs, thank you for your letter. We had wondered. There was a good deal of talk about it, and Mrs. Alderton had to sit down. We've decided that we'd like to stay as we are, if it's all the same to you, as we've only just got the curtains right.'\n\n'We'd be obliged if you'd go on writing. There's no need to send the bread. But we'd like to hear about the weather.'\n\nAnd it's signed. They've *all* signed it, and it goes on and on.\n\nAnd there's one here for Octavia. It's got a fork in it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "dnc_what_to_say"
+      ],
+      "reward_exp": 3560,
+      "reward_gold": 14350,
+      "unique_item_defs": [
+        {
+          "name": "Bucket-Winder's Spaulders",
+          "slot": "shoulder",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 20,
+            "crit_chance_physical": 9
+          },
+          "armor_value": 203,
+          "required_level": 59,
+          "sell_price": 9976,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_shoulder_15"
+        },
+        {
+          "name": "Bucket-Winder's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 10,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 305,
+          "required_level": 59,
+          "sell_price": 9976,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_29"
+        },
+        {
+          "name": "Bucket-Winder's Pendant",
+          "slot": "neck",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 25
+          },
+          "armor_value": 0,
+          "required_level": 59,
+          "sell_price": 7482,
+          "identity": "arcane",
+          "icon_id": "gear_inv_jewelry_necklace_10"
+        }
+      ],
+      "gear_reward_gear_level": 60,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}

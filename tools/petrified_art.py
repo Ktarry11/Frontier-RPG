@@ -71,7 +71,7 @@ C = "assets/creatures/"
 CREATURES = {
     "fin": ("coral_reef_shark", MALACHITE, .15), "hammer": ("coral_old_hammerhead", LAPIS, .15), "gurnard": ("coral_ledge_lionfish", CARNELIAN, .3), "ray": ("sea_seagrass_ray", MALACHITE, .15), "crab": ("sea_spur_crab", HULL, .25), "eel": ("sea_reef_moray", SERPENTINE, .2), "jelly": ("sea_lagoon_jelly", QUARTZ, .2),
     "polyp": ("coral_pallid_polyp", ROSE, .2), "octopus": ("coral_garden_octopus", CARNELIAN, .25), "turtle": ("turtle_snapping", MALACHITE, .15), "gull": ("cs_stormcrest_gull", QUARTZ, .3), "breaker": ("cv_boss_last_wave", MALACHITE, .15), "sailor": ("drowned_sailor_1", HULL, .15),
-    "krait": ("coral_banded_sea_krait", JET, .2), "lantern": ("abyss_abyssal_lanternfish", JET, .4), "gulper": ("abyss_gulper_eel", JET, .3), "hagfish": ("abyss_trench_hagfish", HULL, .3), "diver": ("abyss_the_hollow_diver", MALACHITE, .35),
+    "krait": ("coral_banded_sea_krait", JET, .2), "lantern": ("abyss_abyssal_lanternfish", JET, .4), "diver": ("abyss_the_hollow_diver", MALACHITE, .35),
     "rare_ray": ("sea_rare_old_goldenwing", AMBER, .3), "rare_crab": ("sea_rare_the_brass_widow", AMETHYST, .3), "rare_shark": ("lev_ghost_shark", QUARTZ, .2),
     "boss_grouper": ("coral_wall_grouper", MALACHITE, .2), "boss_urchin": ("sea_rare_the_duchess_of_spines", LAPIS, .25), "boss_anchor": ("cs_anchor_golem", HULL, .25), "boss_lamp": ("sea_rare_the_long_lantern", JET, .45),
     "boss_whirl": ("cv_boss_last_wave", LAPIS, .15), "boss_tide": ("elemental_water", MALACHITE, .1), "boss_moon": ("sk_cloud_jelly", QUARTZ, .15),

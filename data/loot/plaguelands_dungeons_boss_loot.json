@@ -1357,12 +1357,16 @@
       "required_level": 59,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 30
+        "stamina": 28
       },
       "armor_value": 687,
       "block_value": 80,
       "stat_template": "str_physical",
-      "item_id": "pld_crypt_lords_carapace_shield"
+      "item_id": "pld_crypt_lords_carapace_shield",
+      "secondary_stats": {
+        "defense_rating": 10,
+        "parry_rating": 6
+      }
     },
     {
       "name": "Scarab-Shell Leggings",

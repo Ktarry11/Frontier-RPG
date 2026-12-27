@@ -21611,6 +21611,110 @@
           }
         }
       }
+    },
+    "The Drowned Cathedral": {
+      "name": "The Drowned Cathedral",
+      "open_zone": {
+        "name": "The Drowned Cathedral",
+        "creatures": {
+          "Gutter Rat, Bigger Than You'd Think": 4,
+          "Gull Off the Weathervane": 3,
+          "Slate That Slid": 2
+        }
+      },
+      "subzones": {
+        "Eaves": {
+          "name": "Eaves",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Long Nave": {
+          "name": "The Long Nave",
+          "creatures": {
+            "Gargoyle Come Loose": 5,
+            "Crow That Reads Over Your Shoulder": 4
+          }
+        },
+        "The Chimneys": {
+          "name": "The Chimneys",
+          "creatures": {
+            "Lamplighter, Still on His Rounds": 5,
+            "Slate That Slid": 4
+          }
+        },
+        "The Copper Quarter": {
+          "name": "The Copper Quarter",
+          "creatures": {
+            "Copper Dome, Walking": 5,
+            "Gull Off the Weathervane": 3,
+            "The Cock Off the Steeple": 0
+          }
+        },
+        "The Bishop's Leads": {
+          "name": "The Bishop's Leads",
+          "creatures": {
+            "Stone-Thief in a Wet Coat": 5,
+            "Climber From Below": 4
+          }
+        },
+        "The Monasteries": {
+          "name": "The Monasteries",
+          "creatures": {
+            "Crow That Reads Over Your Shoulder": 4,
+            "Jelly Like a Street Lamp": 4
+          }
+        },
+        "The Gutters": {
+          "name": "The Gutters",
+          "creatures": {
+            "Gutter Rat, Bigger Than You'd Think": 4,
+            "Eel Up the Downpipe": 4,
+            "The Heron on the High Gutter": 0
+          }
+        },
+        "The Steeples": {
+          "name": "The Steeples",
+          "creatures": {
+            "Pike in the Shallow End": 4,
+            "Jelly Like a Street Lamp": 3,
+            "Eight Arms and an Umbrella": 0
+          }
+        }
+      },
+      "caves": {
+        "Evensong": {
+          "name": "Evensong",
+          "creatures": {
+            "Chorister, Holding the Note": 4,
+            "Jelly in the Rafters": 4,
+            "Mason on the Bishop's Stair": 4,
+            "Parishioner, Mid-Hymn": 4,
+            "Verger With the Plate": 4,
+            "The Bishop Who's Building a Stair": 0,
+            "The Choir, All Breathing In": 0,
+            "The Organ With the River in It": 0,
+            "The Ringer Who Can't Let Go": 0,
+            "The Sexton Who Dug Up": 0,
+            "Whoever's Been Answering": 0
+          }
+        },
+        "The Attic": {
+          "name": "The Attic",
+          "creatures": {
+            "Dressmaker's Dummy": 4,
+            "Moth in the Winter Coats": 4,
+            "Somebody's Best Hat": 0
+          }
+        },
+        "The Font": {
+          "name": "The Font",
+          "creatures": {
+            "Font Eel": 4,
+            "Wishing Carp": 4,
+            "The Pike Who's Had Every Wish": 0
+          }
+        }
+      }
     }
   }
 }

@@ -487,6 +487,13 @@ TWISTS = {
     "The Anchor Nobody Weighed": _soak("Hits the Bottom", first=6),
     "The Last Wet Fathom": _slow("Up to Your Chin", dispel="magic", school="frost", first=4),
     "The Light at the Bottom": _doom("You Looked at It", first=4),
+    # ---------------------------------------------------------------- Evensong
+    "The Ringer Who Can't Let Go": _doom("Ringing in Your Skull", dispel="magic", school="holy", first=5),
+    "The Choir, All Breathing In": _wall("Closes Up the Ranks", first=6),
+    "The Organ With the River in It": _hold("Sucked In at the Bellows", school="frost", first=5),
+    "The Sexton Who Dug Up": _spread("Grave Clay", dispel="disease", first=4),
+    "The Bishop Who's Building a Stair": _absorb("Leans on His People", school="holy", first=6),
+    "Whoever's Been Answering": _slow("Goes On for Pages", dispel="curse", school="shadow", first=5),
     # ---------------------------------------------------------------- the Crown
     "Old Hollow": _spread("Woodworm", dispel="disease", first=4),
     "The Owl Who Sleeps Standing Up": _doom("It'll Remember Your Face", first=5),

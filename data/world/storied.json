@@ -9083,6 +9083,236 @@
    ],
    "how": "prop"
   },
+  "bell_glass_buckler": {
+   "name": "Bell-Glass Buckler",
+   "slot": "off_hand",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "shield",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 27,
+    "strength": 10
+   },
+   "secondary_stats": {
+    "block_value": 24
+   },
+   "armor_value": 792,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "You can hear what time it was.",
+   "identity": "shield_tank",
+   "icon_id": "gear_epic_shield_1",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 92,
+   "mix": {
+    "stamina": 0.417,
+    "strength": 0.233,
+    "defense_rating": 0.183,
+    "block_rating": 0.167
+   },
+   "does": [
+    "block:strike",
+    "Struck, and Struck Again",
+    "holy"
+   ],
+   "zone": "Evensong",
+   "place": "The Belfry",
+   "x": 19,
+   "y": 184,
+   "scene": "It's inside the smallest bell, wedged across, to keep it from waking the baby.",
+   "asked": [
+    "The Belfry",
+    "bell~pulley",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "hymn_number_four_hundred_and_four": {
+   "name": "Hymn Number Four Hundred and Four",
+   "slot": "off_hand",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "tome",
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 14,
+    "intellect": 11
+   },
+   "secondary_stats": {
+    "healing_power": 58
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It isn't in the other books. It goes from four hundred and three to four hundred and five.",
+   "identity": "healer",
+   "icon_id": "gear_epic_tome_1",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "heal:share",
+    "Please Stand",
+    null
+   ],
+   "zone": "Evensong",
+   "place": "The Nave",
+   "x": 166,
+   "y": 112,
+   "scene": "It's in the fourth pew, on the seat that she's saving.",
+   "asked": [
+    "The Nave",
+    "bench~column",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "shoes_for_the_pedals": {
+   "name": "Shoes for the Pedals",
+   "slot": "feet",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "plate",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 13,
+    "stamina": 8
+   },
+   "secondary_stats": {
+    "attack_power": 34
+   },
+   "armor_value": 327,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "He'd never have dreamed of wearing them in the street.",
+   "identity": "strength",
+   "icon_id": "gear_inv_boots_plate_01",
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.38,
+    "attack_power": 0.2
+   },
+   "does": [
+    "hit:slow",
+    "Left Foot, Bottom C",
+    null
+   ],
+   "zone": "Evensong",
+   "place": "The Organ Loft",
+   "x": 24,
+   "y": 26,
+   "scene": "They're under the bench in the loft, with the laces tucked in.",
+   "asked": [
+    "The Organ Loft",
+    "column",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "good_chairs_antimacassar": {
+   "name": "Good Chair's Antimacassar",
+   "slot": "back",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 11,
+    "intellect": 9
+   },
+   "secondary_stats": {
+    "healing_power": 47
+   },
+   "armor_value": 78,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It's for Sundays. They'd had it for forty years, and nobody'd ever leaned on it.",
+   "identity": "healer",
+   "icon_id": "gear_epic_back_cloth_1",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
+   },
+   "does": [
+    "hit:ward",
+    "Don't Lean on That",
+    null
+   ],
+   "zone": "Evensong: The Stair",
+   "place": "Number Fourteen",
+   "x": 30,
+   "y": 164,
+   "scene": "It's over the back of the red chair by the fire. You look round before you take it, in case they're only in the kitchen.",
+   "asked": [
+    "Number Fourteen",
+    "armchair~dresser",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "pointer_slightly_chewed": {
+   "name": "Pointer, Slightly Chewed",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "staff",
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 43
+   },
+   "secondary_stats": {
+    "spell_power": 96
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "There are forty sets of initials down it, and hers.",
+   "identity": "caster",
+   "icon_id": "gear_epic_staff_2",
+   "weapon_damage_min": 74,
+   "weapon_damage_max": 100,
+   "attack_speed": 3.0,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "crit:burn",
+    "Eyes to the Front",
+    "arcane"
+   ],
+   "zone": "Evensong: The Stair",
+   "place": "The Schoolroom",
+   "x": 155,
+   "y": 164,
+   "scene": "It's on the ledge under the blackboard. It says 'WEDNESDAY' up there, and somebody's drawn a duck.",
+   "asked": [
+    "The Schoolroom",
+    "bench~bookcase",
+    "epic"
+   ],
+   "how": "prop"
+  },
   "goblin_snowmans_real_gold_nose": {
    "name": "Goblin Snowman's Real Gold Nose",
    "slot": "ring",
@@ -26345,6 +26575,92 @@
    ],
    "how": "place"
   },
+  "waistcoat_for_a_dummy": {
+   "name": "Waistcoat for a Dummy",
+   "slot": "chest",
+   "item_level": 58,
+   "rarity": "rare",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 18,
+    "stamina": 11
+   },
+   "secondary_stats": {
+    "attack_power": 47
+   },
+   "armor_value": 190,
+   "required_level": 55,
+   "sell_price": 10764,
+   "flavor_text": "It's been let out four times, and she's never put on an ounce.",
+   "identity": "agility",
+   "icon_id": "gear_inv_chest_leather_02",
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.38
+   },
+   "does": [
+    "swing:energy",
+    "Fits Like Nobody",
+    null
+   ],
+   "zone": "The Attic",
+   "place": "Under the Ridge",
+   "x": 99,
+   "y": 24,
+   "scene": "The dummy in the corner's got it on. You undo the buttons with your eyes shut. It seems only right.",
+   "asked": [
+    "Under the Ridge",
+    "dummy~trunk",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "sheep_number_one": {
+   "name": "Sheep Number One",
+   "slot": "trinket",
+   "item_level": 58,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 8,
+    "intellect": 6
+   },
+   "secondary_stats": {
+    "healing_power": 36
+   },
+   "armor_value": 0,
+   "required_level": 55,
+   "sell_price": 10764,
+   "flavor_text": "It's a small wooden sheep, and it's been counted more often than any other sheep in the world.",
+   "identity": "healer",
+   "icon_id": "gear_inv_jewelry_talisman_01",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.5
+   },
+   "does": [
+    "heal:linger",
+    "And the Next One Goes Over",
+    null
+   ],
+   "zone": "The Attic",
+   "place": "The Nursery",
+   "x": 97,
+   "y": 65,
+   "scene": "It's on the rocking chair. The chair stops when you pick it up.",
+   "asked": [
+    "The Nursery",
+    "rocking~box",
+    "rare"
+   ],
+   "how": "prop"
+  },
   "millers_other_thumb": {
    "name": "Miller's Other Thumb",
    "slot": "main_hand",
@@ -35064,6 +35380,640 @@
    "asked": [
     "The Long Stair",
     "ranger~stone~lantern",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "washing_line_whip": {
+   "name": "Washing-Line Whip",
+   "slot": "main_hand",
+   "item_level": 58,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "fist_weapon",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 13,
+    "stamina": 8
+   },
+   "secondary_stats": {
+    "attack_power": 34
+   },
+   "armor_value": 0,
+   "required_level": 55,
+   "sell_price": 10764,
+   "flavor_text": "It's got eleven pegs on it, and it's never lost a sock.",
+   "identity": "agility",
+   "icon_id": "gear_inv_weapon_shortblade_21",
+   "weapon_damage_min": 101,
+   "weapon_damage_max": 137,
+   "attack_speed": 1.8,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "swing:again",
+    "Out by Nine, Dry by Noon",
+    null
+   ],
+   "zone": "The Drowned Cathedral",
+   "place": "Eaves",
+   "x": 132,
+   "y": 177,
+   "scene": "It's coiled up at the foot of the washing line, with a note that says 'SPARE.'",
+   "asked": [
+    "Eaves",
+    "washing",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "oven_glove_left": {
+   "name": "Oven Glove, Left",
+   "slot": "hands",
+   "item_level": 58,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 9,
+    "intellect": 7
+   },
+   "secondary_stats": {
+    "healing_power": 40
+   },
+   "armor_value": 65,
+   "required_level": 55,
+   "sell_price": 10764,
+   "flavor_text": "It's been singed in the one place four thousand times.",
+   "identity": "healer",
+   "icon_id": "gear_inv_gauntlets_09",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.5
+   },
+   "does": [
+    "heal:linger",
+    "Mind, It's Hot",
+    null
+   ],
+   "zone": "The Drowned Cathedral",
+   "place": "Eaves",
+   "x": 109,
+   "y": 191,
+   "scene": "It's on the back of the bakery cart. He's got the right one on.",
+   "asked": [
+    "Eaves",
+    "bakery~stall",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "bucket_with_a_false_bottom": {
+   "name": "Bucket With a False Bottom",
+   "slot": "off_hand",
+   "item_level": 58,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "shield",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 20,
+    "strength": 7
+   },
+   "secondary_stats": {
+    "block_value": 18
+   },
+   "armor_value": 591,
+   "required_level": 55,
+   "sell_price": 10764,
+   "flavor_text": "There was a letter in it. It's been answered since.",
+   "identity": "shield_tank",
+   "icon_id": "gear_inv_shield_02",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 69,
+   "mix": {
+    "stamina": 0.5,
+    "strength": 0.28,
+    "defense_rating": 0.22
+   },
+   "does": [
+    "block:stat",
+    "They Never Sent That Back",
+    "armor"
+   ],
+   "zone": "The Drowned Cathedral",
+   "place": "Eaves",
+   "x": 125,
+   "y": 189,
+   "scene": "It's being used to grow leeks. The leeks come out in one piece.",
+   "asked": [
+    "Eaves",
+    "garden",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "feather_carved": {
+   "name": "Feather, Carved",
+   "slot": "ranged",
+   "item_level": 58,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "wand",
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 17
+   },
+   "secondary_stats": {
+    "spell_power": 37
+   },
+   "armor_value": 0,
+   "required_level": 55,
+   "sell_price": 18502,
+   "flavor_text": "It took him a year. It's got every barb on it, and it was forty feet up, on the side that nobody would ever see.",
+   "identity": "caster",
+   "icon_id": "gear_epic_wand_2",
+   "weapon_damage_min": 111,
+   "weapon_damage_max": 150,
+   "attack_speed": 1.6,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "spell:strike",
+    "It Was Only the One Wing",
+    "holy"
+   ],
+   "zone": "The Drowned Cathedral",
+   "place": "The Long Nave",
+   "x": 131,
+   "y": 86,
+   "scene": "It's at the foot of the third angel, leaning on her toe, as if she'd put it down for a minute.",
+   "asked": [
+    "The Long Nave",
+    "angel",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "bell_ringers_sixpence": {
+   "name": "Bell-Ringer's Sixpence",
+   "slot": "trinket",
+   "item_level": 58,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 15,
+    "stamina": 8
+   },
+   "secondary_stats": {
+    "attack_power": 38
+   },
+   "armor_value": 0,
+   "required_level": 55,
+   "sell_price": 18502,
+   "flavor_text": "They always left him a sixpence on the sill. He never spent the first one.",
+   "identity": "strength",
+   "icon_id": "gear_epic_trinket_2",
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "crit:stat",
+    "One for the Ringer",
+    "haste"
+   ],
+   "zone": "The Drowned Cathedral",
+   "place": "The Long Nave",
+   "x": 141,
+   "y": 105,
+   "scene": "It's on the lip of the cracked bell. It hums, very slightly, if you hold it near your teeth.",
+   "asked": [
+    "The Long Nave",
+    "bell~ladder",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "brush_that_came_back_up": {
+   "name": "Brush That Came Back Up",
+   "slot": "main_hand",
+   "item_level": 58,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "polearm",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 17,
+    "intellect": 14
+   },
+   "secondary_stats": {
+    "attack_power": 53
+   },
+   "armor_value": 0,
+   "required_level": 55,
+   "sell_price": 18502,
+   "flavor_text": "There's a sixpence on the end of it, and a sprig of holly, and it isn't Christmas.",
+   "identity": "hunter",
+   "icon_id": "gear_epic_polearm_3",
+   "weapon_damage_min": 177,
+   "weapon_damage_max": 239,
+   "attack_speed": 3.3,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.3,
+    "intellect": 0.167,
+    "stamina": 0.15,
+    "attack_power": 0.217,
+    "crit_chance_physical": 0.167
+   },
+   "does": [
+    "hit:burn",
+    "Somebody's Tied Something to It",
+    "fire"
+   ],
+   "zone": "The Drowned Cathedral",
+   "place": "The Chimneys",
+   "x": 213,
+   "y": 95,
+   "scene": "It's standing up in a chimney that doesn't smoke. You pull, and something pulls back, and then it lets go.",
+   "asked": [
+    "The Chimneys",
+    "chimney",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "nightcap_smoked": {
+   "name": "Nightcap, Smoked",
+   "slot": "head",
+   "item_level": 58,
+   "rarity": "rare",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 16,
+    "stamina": 9
+   },
+   "secondary_stats": {
+    "attack_power": 39
+   },
+   "armor_value": 161,
+   "required_level": 55,
+   "sell_price": 10764,
+   "flavor_text": "It smells of somebody else's supper.",
+   "identity": "agility",
+   "icon_id": "gear_inv_helmet_13",
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "haste": 0.2
+   },
+   "does": [
+    "dodge:energy",
+    "Sleeps Warm",
+    null
+   ],
+   "zone": "The Drowned Cathedral",
+   "place": "The Chimneys",
+   "x": 214,
+   "y": 111,
+   "scene": "It's drying on a chimney pot, with a peg in it.",
+   "asked": [
+    "The Chimneys",
+    "chimney",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "lens_pointed_the_wrong_way": {
+   "name": "Lens, Pointed the Wrong Way",
+   "slot": "neck",
+   "item_level": 58,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "intellect": 17
+   },
+   "secondary_stats": {
+    "spell_power": 38
+   },
+   "armor_value": 0,
+   "required_level": 55,
+   "sell_price": 18502,
+   "flavor_text": "If you hold it up to the sky then it doesn't show you anything at all.",
+   "identity": "caster",
+   "icon_id": "gear_epic_neck_1",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "spirit": 0.2
+   },
+   "does": [
+    "cast:mark",
+    "She's Up as Well",
+    null
+   ],
+   "zone": "The Drowned Cathedral",
+   "place": "The Copper Quarter",
+   "x": 172,
+   "y": 67,
+   "scene": "It's in the grass by the telescope's foot, in a velvet bag, and the bag's still warm.",
+   "asked": [
+    "The Copper Quarter",
+    "telescope",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "rivet_the_size_of_an_apple": {
+   "name": "Rivet the Size of an Apple",
+   "slot": "main_hand",
+   "item_level": 58,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "mace_1h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 16,
+    "stamina": 9
+   },
+   "secondary_stats": {
+    "attack_power": 39
+   },
+   "armor_value": 0,
+   "required_level": 55,
+   "sell_price": 10764,
+   "flavor_text": "It's gone green on the one side, where the rain comes from.",
+   "identity": "strength",
+   "icon_id": "gear_inv_mace_08",
+   "weapon_damage_min": 101,
+   "weapon_damage_max": 137,
+   "attack_speed": 2.4,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.34
+   },
+   "does": [
+    "swing:sunder",
+    "Rings True",
+    null
+   ],
+   "zone": "The Drowned Cathedral",
+   "place": "The Copper Quarter",
+   "x": 205,
+   "y": 41,
+   "scene": "A bird's been sitting on it. She doesn't look as if she'll be any trouble, and then she does.",
+   "asked": [
+    "The Copper Quarter",
+    "nest~vane",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "veil_that_the_bees_know": {
+   "name": "Veil That the Bees Know",
+   "slot": "shoulder",
+   "item_level": 58,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 11,
+    "intellect": 9
+   },
+   "secondary_stats": {
+    "healing_power": 49
+   },
+   "armor_value": 80,
+   "required_level": 55,
+   "sell_price": 10764,
+   "flavor_text": "You've got to tell them who's died, and who's got married. They like to be told.",
+   "identity": "healer",
+   "icon_id": "gear_inv_shoulder_28",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "heal:ward",
+    "They Won't Sting a Brother",
+    null
+   ],
+   "zone": "The Drowned Cathedral",
+   "place": "The Monasteries",
+   "x": 28,
+   "y": 91,
+   "scene": "It's hung over the back of the hive. They all stop humming while you take it, and then they start up again.",
+   "asked": [
+    "The Monasteries",
+    "hive",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "vow_broken_once": {
+   "name": "Vow, Broken Once",
+   "slot": "ring",
+   "item_level": 58,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 8,
+    "intellect": 6
+   },
+   "secondary_stats": {
+    "healing_power": 36
+   },
+   "armor_value": 0,
+   "required_level": 55,
+   "sell_price": 10764,
+   "flavor_text": "He'd held out for thirty years. He said, 'Oh!' It was a very big fish.",
+   "identity": "healer",
+   "icon_id": "gear_inv_jewelry_ring_26",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
+   },
+   "does": [
+    "heal:mana",
+    "It Was Only One Word",
+    null
+   ],
+   "zone": "The Drowned Cathedral",
+   "place": "The Monasteries",
+   "x": 55,
+   "y": 113,
+   "scene": "It's in the offering bowl, underneath the pennies.",
+   "asked": [
+    "The Monasteries",
+    "shrine~bowl",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "granny_whitlows_good_boots": {
+   "name": "Granny Whitlow's Good Boots",
+   "slot": "feet",
+   "item_level": 58,
+   "rarity": "rare",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 17,
+    "agility": 11
+   },
+   "secondary_stats": {
+    "dodge_rating": 8
+   },
+   "armor_value": 131,
+   "required_level": 55,
+   "sell_price": 10764,
+   "flavor_text": "They're worn down the exact middle.",
+   "identity": "bear",
+   "icon_id": "gear_inv_boots_08",
+   "mix": {
+    "stamina": 0.5,
+    "agility": 0.32,
+    "dodge_rating": 0.18
+   },
+   "does": [
+    "dodge:mend",
+    "One Foot in Front of the Other",
+    null
+   ],
+   "zone": "The Drowned Cathedral",
+   "place": "The Gutters",
+   "x": 214,
+   "y": 194,
+   "scene": "They're side by side at the end of the gutter, pointing out. She'd gone home in her socks, to see what it was like.",
+   "asked": [
+    "The Gutters",
+    "nest~angel~chimney",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "trowel_thats_seen_heaven": {
+   "name": "Trowel That's Seen Heaven",
+   "slot": "main_hand",
+   "item_level": 58,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "dagger",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 13,
+    "stamina": 8
+   },
+   "secondary_stats": {
+    "attack_power": 34
+   },
+   "armor_value": 0,
+   "required_level": 55,
+   "sell_price": 10764,
+   "flavor_text": "He put it down so as to have both hands free to look.",
+   "identity": "agility",
+   "icon_id": "gear_inv_throwingknife_01",
+   "weapon_damage_min": 101,
+   "weapon_damage_max": 137,
+   "attack_speed": 1.6,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "haste": 0.2
+   },
+   "does": [
+    "swing:stat",
+    "Butter Both Sides",
+    "crit"
+   ],
+   "zone": "The Drowned Cathedral",
+   "place": "The Bishop's Leads",
+   "x": 118,
+   "y": 23,
+   "scene": "It's on the top of the stack, with the mortar still soft on it, and there's a thumbprint in the mortar.",
+   "asked": [
+    "The Bishop's Leads",
+    "block~rack~tower",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "umbrella_handle_duck": {
+   "name": "Umbrella Handle, Duck",
+   "slot": "off_hand",
+   "item_level": 58,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 18
+   },
+   "secondary_stats": {
+    "spell_power": 40
+   },
+   "armor_value": 0,
+   "required_level": 55,
+   "sell_price": 10764,
+   "flavor_text": "It hasn't got the umbrella any more. It's kept its dignity.",
+   "identity": "caster",
+   "icon_id": "gear_inv_tome_8",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "cast:stat",
+    "Somebody's Good One",
+    "haste"
+   ],
+   "zone": "The Drowned Cathedral",
+   "place": "The Steeples",
+   "x": 27,
+   "y": 53,
+   "scene": "It's sticking up out of the nest. The birds have been very careful with it.",
+   "asked": [
+    "The Steeples",
+    "nest~chimney",
     "rare"
    ],
    "how": "prop"
@@ -57428,7 +58378,7 @@
     "crit_chance_physical": 0.167
    },
    "does": [
-    "shot:mark",
+    "hit:mark",
     "It Rings When You Let Go",
     null
    ],
@@ -70621,7 +71571,7 @@
     "haste": 0.2
    },
    "does": [
-    "shot:energy",
+    "crit:energy",
     "He's the One With the Bent One",
     null
    ],

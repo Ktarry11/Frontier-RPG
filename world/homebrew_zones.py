@@ -148,6 +148,11 @@ ZONES = {
         open={"The Upside-Down Forest": "handbuilt_home_upside"}, deeps="handbuilt_home_upside_deeps", dungeon=("The Crown",),
         doors=[("Eastern Hillsbrad", (26, 132), (26, 136), "cave_entrances/ent_ud_arch", (8, 7), "The Upside-Down Forest", (112, 195))],
         biome="mythical_forest", backgrounds={"The Upside-Down Forest": "cb_rootward", "The Hanging Water": "cb_glimmerpools", "The Low Wood": "fe_giant_forest", "The Crown": "ud_crown", "The Larder": "cb_rootmothers_hollow", "Under the Pond": "cb_glimmerpools"}, effects="UPSIDE"),
+    # a city under sixty feet of water, with the lamps still lit, and the people who live on its roofs (docs/drowned_cathedral_brief.md; prestige 5, world/zone_gates.py)
+    "The Drowned Cathedral": dict(
+        open={"The Drowned Cathedral": "handbuilt_home_drowned"}, deeps="handbuilt_home_drowned_deeps", dungeon=("Evensong",),
+        doors=[("Eastern Plaguelands East", (80, 55), (80, 59), "cave_entrances/ent_dn_boat", (8, 7), "The Drowned Cathedral", (116, 212))],
+        biome="gothic", backgrounds={"The Drowned Cathedral": "dn_roofs", "The Copper Quarter": "dn_copper", "The Steeples": "dn_water", "Evensong": "dn_nave", "The Attic": "dn_attic", "The Font": "dn_font"}, effects="DROWNED"),
     # a sea that's turned to stone, and the fish still swim in it (docs/petrified_sea_brief.md; prestige 1, world/zone_gates.py)
     "The Petrified Sea": dict(
         open={"The Petrified Sea": "handbuilt_home_petrified"}, deeps="handbuilt_home_petrified_deeps", dungeon=("Full Fathom Five",),
