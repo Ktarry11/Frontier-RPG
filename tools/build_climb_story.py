@@ -228,7 +228,7 @@ def write():
         fights[PRE + k] = dict(f, radius=4, objective=PRE + k, scales=True, rescale_kits=True, stars=True, tune={"health": TUNE[k][0], "damage": TUNE[k][1]})
     _merge(Q / "quest_fights.json", lambda d: d.update(fights={**{k: v for k, v in d["fights"].items() if not k.startswith(PRE)}, **fights}))
     _merge(Q / "homebrew_topics.json", lambda d: d["topics"].update({q: {t: {"label": a, "response": b} for t, (a, b) in ts.items()} for q, ts in D.TOPICS.items()}))
-    for args in (["vary_clones.py", "--write"], ["curve_pass.py"]):
+    for args in (["vary_clones.py", "--write"], ["curve_pass.py"], ["vary_clones.py", "--write"], ["whole_number_gear.py"]):
         subprocess.run([sys.executable, str(ROOT / "tools" / args[0]), *args[1:]], check=True, stdout=subprocess.DEVNULL, cwd=ROOT)
 
 

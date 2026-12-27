@@ -164,11 +164,9 @@ The levels are `PRESTIGE_PAYS` in `world/heroic.py` and `PLUS_ITEM_LEVEL` in `wo
 Keys +2, +3 and +4 work in every dungeon now (`docs/mythic_keys.md`). The rest of Mythic+ comes later: "M+n won't fully come out until T1.5". What keeps it in step:
 1. Every boss is fitted to the same win rate WITHOUT the "mythic_plus" row (`mythic_bosses.json`, `mythic_wings.json`). That's the shared starting line. Never fit a key level into a boss's own number.
 2. A key level's strength is one row for every dungeon, so a +1 is a +1 everywhere.
-3. What +2 and up pay waits for T1.5. The T1 raids go up to 78 on normal, and to 87 on Unbound (`docs/raid_tiers_brief.md`).
+3. The keys pay 76, 78, 80 and 82. The T1 raids go up to 78 on normal, and to 87 on Unbound (`docs/raid_tiers_brief.md`).
 4. The point of the keys, in Kyle's words: "I like the M+n to keep Dungeons updated with raids and crafting." So with every new tier, what the keys pay goes up beside the raids and the crafting, and no dungeon gets left behind.
-5. Raising a piece instead of farming it (T1.5, not built). Kyle: "eventually introduce a system where you can spend mythic coins to upgrade mythic gear to your highest earned keystone. So if you cleared mythic +3 and want to
-upgrade equipment instead of farming. If you have the coins you can just do that". The coin is the Frontier Crown, and the cap is the highest key you've cleared. Still to set: the price of a step (it ought to be less than a
-fresh piece at that level, and to climb with each step). The Storied items' upgrades (the Storykeeper) are the model.
+5. Raising a piece instead of farming it is built (`world/mythic_raise.py`). Kyle: "spend mythic coins to upgrade mythic gear to your highest earned keystone". A step costs about four tenths of what the piece costs on the shelf, 12 to 26 Crowns.
 
 ## Adding a dungeon
 The first boss stands in the only way through (`tools/qa_mythic.py` checks that you can't walk round it). A boss whose ordinary blows aren't physical goes through every tank's armour, so give the last one of a wing

@@ -159,7 +159,7 @@ SPOTS = {
 TOPICS = {
     "ct_seat_by_fire": {
         "ask": ("I'd ask her. She might've been waiting for you to.", "Old Tusk Barga looks across at the bar. She's drying a cup, and she's been drying it for some time. \"What if it wasn't her?\" he asks you. A good while after that, he asks, \"What if it was?\""),
-        "leave": ("I'd leave it. She'd have said, if she wanted it said.", "\"That's what I've always thought,\" says Barga. He nods, and he goes on nodding for longer than he needs to. \"She has never once charged me for the second cup. I'd put it down to bad arithmetic.\""),
+        "leave": ("I'd leave it. She'd have said, if she wanted it said.", "\"That's what I've always thought,\" says Barga. He nods, and he goes on nodding for longer than he needs to. \"She has never charged me for the second cup. I'd put it down to bad arithmetic.\""),
         "sit": ("You're already saying it. You sit there every night.", "He opens his mouth, and then he shuts it. He looks down at the chair, and at the arms of it, where his hands have worn the varnish off. \"Eleven years,\" says the old orc. \"I'm not a subtle man. She must've thought that I'd *never* get to the point.\""),
     },
     "ct_same_sky": {

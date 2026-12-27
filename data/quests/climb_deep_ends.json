@@ -41,7 +41,7 @@
       "stamina": 4
      },
      "secondary_stats": {
-      "spell_power": 4.8
+      "spell_power": 5
      },
      "stat_template": "int_caster"
     },
@@ -118,7 +118,7 @@
       "spirit": 7
      },
      "secondary_stats": {
-      "healing_power": 18.7
+      "healing_power": 19
      },
      "armor_type": "cloth",
      "armor_value": 48,
@@ -136,7 +136,7 @@
       "stamina": 12
      },
      "secondary_stats": {
-      "defense_rating": 6.2
+      "defense_rating": 6
      },
      "weapon_damage_min": 64,
      "weapon_damage_max": 87,
@@ -154,7 +154,7 @@
       "stamina": 8
      },
      "secondary_stats": {
-      "spell_power": 10.5
+      "spell_power": 11
      },
      "stat_template": "int_caster"
     }
@@ -219,7 +219,7 @@
       "spirit": 8
      },
      "secondary_stats": {
-      "healing_power": 20.3
+      "healing_power": 20
      },
      "stat_template": "spi_healer"
     },
@@ -234,7 +234,7 @@
       "stamina": 11
      },
      "secondary_stats": {
-      "defense_rating": 5.5
+      "defense_rating": 6
      },
      "armor_type": "mail",
      "armor_value": 138,
@@ -252,7 +252,7 @@
    "level_min": 46,
    "level_max": 50,
    "prestige": 3,
-   "description": "He'd had such a nice time being wrong. He came down here every night for a month and told me what it was going to do tomorrow, and it never once did it, and we laughed until we had to hold on to the table.\n\nThen she sent for him. Director Fayre, who only does Fine. She said that the public had complained. They want to know where they are, she said, and he's soft, he can't bear to let people down. So he's gone back up to that Chart Room and he's picked up the pointer, and it's been bright and dry with a light breeze for *nineteen days*. The barley's dying. He's up there knowing it, and he can't put the thing down.",
+   "description": "He'd had such a nice time being wrong. He came down here every night for a month and told me what it was going to do tomorrow, and it never did, and we laughed until we had to hold on to the table.\n\nThen she sent for him. Director Fayre, who only does Fine. She said that the public had complained. They want to know where they are, she said, and he's soft, he can't bear to let people down. So he's gone back up to that Chart Room and he's picked up the pointer, and it's been bright and dry with a light breeze for *nineteen days*. The barley's dying. He's up there knowing it, and he can't put the thing down.",
    "objectives": [
     {
      "type": "kill_boss",
@@ -285,7 +285,7 @@
       "stamina": 35
      },
      "secondary_stats": {
-      "spell_power": 28.6
+      "spell_power": 29
      },
      "weapon_damage_min": 51,
      "weapon_damage_max": 69,
@@ -318,7 +318,7 @@
       "spirit": 8
      },
      "secondary_stats": {
-      "healing_power": 20.6
+      "healing_power": 21
      },
      "stat_template": "spi_healer"
     }
@@ -366,7 +366,7 @@
       "stamina": 13
      },
      "secondary_stats": {
-      "spell_power": 16.8
+      "spell_power": 17
      },
      "stat_template": "int_caster"
     },
@@ -381,7 +381,7 @@
       "spirit": 9
      },
      "secondary_stats": {
-      "healing_power": 24.4
+      "healing_power": 24
      },
      "armor_type": "cloth",
      "armor_value": 63,
@@ -398,7 +398,7 @@
       "stamina": 14
      },
      "secondary_stats": {
-      "defense_rating": 7.2
+      "defense_rating": 7
      },
      "stat_template": "str_physical"
     }
@@ -442,11 +442,12 @@
      "rarity": "rare",
      "required_level": 60,
      "primary_stats": {
-      "intellect": 12,
-      "spirit": 12
+      "intellect": 9,
+      "spirit": 9
      },
      "secondary_stats": {
-      "healing_power": 24.4
+      "healing_power": 25,
+      "crit_chance_spell": 7
      },
      "stat_template": "spi_healer"
     },
@@ -472,11 +473,12 @@
      "rarity": "rare",
      "required_level": 60,
      "primary_stats": {
-      "strength": 17,
-      "stamina": 20
+      "strength": 15,
+      "stamina": 17
      },
      "secondary_stats": {
-      "defense_rating": 9.2
+      "defense_rating": 17,
+      "parry_rating": 10
      },
      "armor_type": "plate",
      "armor_value": 389,
@@ -526,7 +528,7 @@
       "stamina": 24
      },
      "secondary_stats": {
-      "spell_power": 19.5
+      "spell_power": 20
      },
      "armor_type": "cloth",
      "armor_value": 111,
@@ -544,7 +546,7 @@
       "stamina": 27
      },
      "secondary_stats": {
-      "defense_rating": 11.6
+      "defense_rating": 12
      },
      "weapon_damage_min": 136,
      "weapon_damage_max": 185,
@@ -610,7 +612,7 @@
       "spirit": 18
      },
      "secondary_stats": {
-      "healing_power": 26.4
+      "healing_power": 26
      },
      "stat_template": "spi_healer"
     },

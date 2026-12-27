@@ -37,7 +37,7 @@ QUESTS = [
       "Once it's sat down, hold still for a bit. It likes to know that somebody's there.",
       "It's lying down. I told it about the calf, and it put its hand over its face, just as it did before, and I said, I know, I know.\n\nI've moved my chair in there. It isn't so dark, once you've got your eye in. If it's going to keep on getting up, then it ought to be able to see me from where it's lying.", None, POOL="calf"),
     q("eighty_percent", "Eighty Percent Chance of Finch", "slk_porter", "thunderhead", 46, 3,
-      "He'd had such a nice time being wrong. He came down here every night for a month and told me what it was going to do tomorrow, and it never once did it, and we laughed until we had to hold on to the table.\n\n"
+      "He'd had such a nice time being wrong. He came down here every night for a month and told me what it was going to do tomorrow, and it never did, and we laughed until we had to hold on to the table.\n\n"
       "Then she sent for him. Director Fayre, who only does Fine. She said that the public had complained. They want to know where they are, she said, and he's soft, he can't bear to let people down. So he's gone back up to that Chart Room and he's picked up the pointer, and it's been bright and dry with a light breeze for *nineteen days*. The barley's dying. He's up there knowing it, and he can't put the thing down.",
       bosses("weather_house", "Director Fayre, Who Only Does Fine", "The Forecaster, Who's Never Wrong"),
       "Leave the window open behind you. That's what did it, the last time.",

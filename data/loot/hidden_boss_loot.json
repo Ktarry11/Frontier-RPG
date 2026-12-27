@@ -8190,11 +8190,12 @@
       "required_level": 58,
       "flavor_text": "It's always the dark of the moon under this hood.",
       "primary_stats": {
-        "intellect": 24,
-        "stamina": 24
+        "intellect": 15,
+        "stamina": 15
       },
       "secondary_stats": {
-        "spell_power": 20
+        "spell_power": 37,
+        "crit_chance_spell": 10
       },
       "armor_type": "cloth",
       "armor_value": 111
@@ -9661,12 +9662,16 @@
       "flavor_text": "It's been a long way, and it's still got an edge.",
       "weapon_type": "dagger",
       "primary_stats": {
-        "strength": 13,
-        "agility": 13
+        "strength": 9,
+        "agility": 9
       },
       "weapon_damage_min": 69,
       "weapon_damage_max": 94,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "secondary_stats": {
+        "attack_power": 17,
+        "haste": 5
+      }
     },
     {
       "name": "Gauntlets Full of Silt",
