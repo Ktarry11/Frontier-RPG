@@ -32435,6 +32435,189 @@
    ],
    "how": "prop"
   },
+  "other_peoples_marbles": {
+   "name": "Other People's Marbles",
+   "slot": "ring",
+   "item_level": 36,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 5,
+    "intellect": 4
+   },
+   "secondary_stats": {
+    "healing_power": 22
+   },
+   "armor_value": 0,
+   "required_level": 33,
+   "sell_price": 4147,
+   "flavor_text": "There's a cat's-eye, and there's a steelie, and there's one with a chip out of it that somebody must have cried about.",
+   "identity": "healer",
+   "icon_id": "gear_inv_jewelry_ring_26",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "crit:mend",
+    "He'd Been Looking After Them",
+    null
+   ],
+   "zone": "The Crown",
+   "place": "The Bole",
+   "x": 103,
+   "y": 177,
+   "scene": "They're in a hollow in the bark, in a neat row, biggest to smallest. They've been dusted.",
+   "asked": [
+    "The Bole",
+    "arch~lantern",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "umbrella_for_the_other_direction": {
+   "name": "Umbrella for the Other Direction",
+   "slot": "main_hand",
+   "item_level": 36,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "staff",
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "intellect": 20
+   },
+   "secondary_stats": {
+    "spell_power": 45
+   },
+   "armor_value": 0,
+   "required_level": 33,
+   "sell_price": 4147,
+   "flavor_text": "The handle's at the top. No, the other top.",
+   "identity": "caster",
+   "icon_id": "gear_inv_staff_32",
+   "weapon_damage_min": 36,
+   "weapon_damage_max": 49,
+   "attack_speed": 3.1,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "spirit": 0.2
+   },
+   "does": [
+    "spell:slow",
+    "It Goes Under You",
+    null
+   ],
+   "zone": "The Crown",
+   "place": "The Rain Trap",
+   "x": 134,
+   "y": 127,
+   "scene": "It's open, and it's floating, and there's a very small frog in it who's having a lovely time.",
+   "asked": [
+    "The Rain Trap",
+    "pool~crown",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "petal_pressed": {
+   "name": "Petal, Pressed",
+   "slot": "wrist",
+   "item_level": 37,
+   "rarity": "epic",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 8,
+    "intellect": 6
+   },
+   "secondary_stats": {
+    "healing_power": 33
+   },
+   "armor_value": 54,
+   "required_level": 34,
+   "sell_price": 7529,
+   "flavor_text": "It's as long as your arm, and it's gone the softest pink that you ever saw.",
+   "identity": "healer",
+   "icon_id": "gear_epic_wrist_cloth_1",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "heal:linger",
+    "Like a Hat",
+    null
+   ],
+   "zone": "The Crown",
+   "place": "The Blossom",
+   "x": 130,
+   "y": 55,
+   "scene": "It's fallen on the grass, and it hasn't got a mark on it. You fold it up very small. It lets you.",
+   "asked": [
+    "The Blossom",
+    "blossom~flowers",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "her_other_trowel": {
+   "name": "Her Other Trowel",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "sword_1h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 21,
+    "stamina": 12
+   },
+   "secondary_stats": {
+    "attack_power": 54
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "The handle's worn to a very small hand.",
+   "identity": "strength",
+   "icon_id": "gear_epic_sword_1h_1",
+   "weapon_damage_min": 135,
+   "weapon_damage_max": 183,
+   "attack_speed": 2.5,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "hit:burn",
+    "Only Going to the Shops",
+    "nature"
+   ],
+   "zone": "The Crown: The Next One Along",
+   "place": "The Potting Shed",
+   "x": 79,
+   "y": 160,
+   "scene": "It's on a hook with her name over it. There's a second hook, and there's no name over that one, and the wall behind it's a bit darker than it ought to be.",
+   "asked": [
+    "The Potting Shed",
+    "bed~kettle~rack",
+    "epic"
+   ],
+   "how": "prop"
+  },
   "gardener_lusks_dread_secateurs": {
    "name": "Gardener Lusk's Dread Secateurs",
    "slot": "main_hand",
@@ -49543,6 +49726,50 @@
    ],
    "how": "prop"
   },
+  "one_that_he_couldnt_place": {
+   "name": "One That He Couldn't Place",
+   "slot": "trinket",
+   "item_level": 34,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_int_hybrid",
+   "primary_stats": {
+    "agility": 6,
+    "intellect": 5
+   },
+   "secondary_stats": {
+    "attack_power": 16
+   },
+   "armor_value": 0,
+   "required_level": 31,
+   "sell_price": 3699,
+   "flavor_text": "He's filed it six times. It's a button.",
+   "identity": "hunter",
+   "icon_id": "gear_inv_jewelry_talisman_09",
+   "mix": {
+    "agility": 0.36,
+    "intellect": 0.2,
+    "stamina": 0.18,
+    "attack_power": 0.26
+   },
+   "does": [
+    "hit:burn",
+    "It Isn't a Hazel",
+    "arcane"
+   ],
+   "zone": "The Larder",
+   "place": "Not Sure",
+   "x": 91,
+   "y": 38,
+   "scene": "It's on a shelf by itself, under a sign with nothing written on it.",
+   "asked": [
+    "Not Sure",
+    "signpost~trunk~pod",
+    "rare"
+   ],
+   "how": "prop"
+  },
   "prize_courts_fair_share": {
    "name": "Prize Court's Fair Share",
    "slot": "trinket",
@@ -66035,6 +66262,50 @@
    ],
    "how": "place"
   },
+  "seven_year_olds_good_luck": {
+   "name": "Seven-Year-Old's Good Luck",
+   "slot": "ring",
+   "item_level": 55,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 14,
+    "agility": 9
+   },
+   "secondary_stats": {
+    "dodge_rating": 7
+   },
+   "armor_value": 0,
+   "required_level": 52,
+   "sell_price": 9680,
+   "flavor_text": "It's a bit of amber, with a hole in it, on a string.",
+   "identity": "bear",
+   "icon_id": "gear_inv_jewelry_ring_26",
+   "mix": {
+    "stamina": 0.417,
+    "agility": 0.267,
+    "dodge_rating": 0.15,
+    "defense_rating": 0.167
+   },
+   "does": [
+    "dodge:mend",
+    "I Wasn't Scared",
+    null
+   ],
+   "zone": "The Swim-Through",
+   "place": "The Gold Room",
+   "x": 93,
+   "y": 66,
+   "scene": "It's on a ledge that's low enough for anybody to reach. There are eleven others, and they've each been left as a thank you.",
+   "asked": [
+    "The Gold Room",
+    "sponge~ring",
+    "rare"
+   ],
+   "how": "prop"
+  },
   "crooked_candle_taller_than_you": {
    "name": "Crooked Candle, Taller Than You",
    "slot": "main_hand",
@@ -70042,6 +70313,559 @@
     "rare"
    ],
    "how": "place"
+  },
+  "aldermans_nail": {
+   "name": "Alderman's Nail",
+   "slot": "main_hand",
+   "item_level": 35,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "dagger",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 11,
+    "strength": 5
+   },
+   "secondary_stats": {
+    "defense_rating": 9
+   },
+   "armor_value": 0,
+   "required_level": 32,
+   "sell_price": 3920,
+   "flavor_text": "It's an ordinary nail. It's been measured from so often that it's got a very small dent in it, just the width of a worried man's thumb.",
+   "identity": "tank",
+   "icon_id": "gear_inv_throwingknife_01",
+   "weapon_damage_min": 64,
+   "weapon_damage_max": 87,
+   "attack_speed": 1.7,
+   "block_value": 0,
+   "mix": {
+    "stamina": 0.5,
+    "strength": 0.28,
+    "defense_rating": 0.22
+   },
+   "does": [
+    "parry:stat",
+    "It's Only Settling",
+    "armor"
+   ],
+   "zone": "The Upside-Down Forest",
+   "place": "Taproot",
+   "x": 89,
+   "y": 180,
+   "scene": "It's in the wall, by the sill. There are pencil marks above it, and there are pencil marks below it, and there's a gap in between where he hadn't liked to look.",
+   "asked": [
+    "Taproot",
+    "trunk~tree",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "teacup_that_doesnt_slide": {
+   "name": "Teacup That Doesn't Slide",
+   "slot": "off_hand",
+   "item_level": 35,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 7,
+    "intellect": 5
+   },
+   "secondary_stats": {
+    "healing_power": 30
+   },
+   "armor_value": 0,
+   "required_level": 32,
+   "sell_price": 3920,
+   "flavor_text": "She's glued the saucer on.",
+   "identity": "healer",
+   "icon_id": "gear_inv_tome_8",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "heal:mana",
+    "There's a Knack",
+    null
+   ],
+   "zone": "The Upside-Down Forest",
+   "place": "Taproot",
+   "x": 126,
+   "y": 169,
+   "scene": "It's on the rim of the little pool in the square, and it's full, and it's perfectly level, and nothing else is.",
+   "asked": [
+    "Taproot",
+    "pool~stall~lantern",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "water_boatmans_oar": {
+   "name": "Water Boatman's Oar",
+   "slot": "ranged",
+   "item_level": 35,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "wand",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 7,
+    "stamina": 4
+   },
+   "secondary_stats": {
+    "attack_power": 18
+   },
+   "armor_value": 0,
+   "required_level": 32,
+   "sell_price": 3920,
+   "flavor_text": "You'd have to be very small to row with it. You'd have to be very small, and very determined.",
+   "identity": "agility",
+   "icon_id": "gear_inv_wand_03",
+   "weapon_damage_min": 55,
+   "weapon_damage_max": 74,
+   "attack_speed": 2.0,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "cast:strike",
+    "The Shy One's",
+    "frost"
+   ],
+   "zone": "The Upside-Down Forest",
+   "place": "The Hanging Water",
+   "x": 52,
+   "y": 27,
+   "scene": "It's floating on the underneath of a pool. You've got to hold your breath, and reach up.",
+   "asked": [
+    "The Hanging Water",
+    "pool",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "pool_jumpers_sash": {
+   "name": "Pool-Jumper's Sash",
+   "slot": "waist",
+   "item_level": 35,
+   "rarity": "rare",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 7,
+    "intellect": 5
+   },
+   "secondary_stats": {
+    "attack_power": 20
+   },
+   "armor_value": 79,
+   "required_level": 32,
+   "sell_price": 3920,
+   "flavor_text": "It's still damp. It's always still damp.",
+   "identity": "hunter",
+   "icon_id": "gear_inv_belt_35",
+   "mix": {
+    "agility": 0.3,
+    "intellect": 0.167,
+    "stamina": 0.15,
+    "attack_power": 0.217,
+    "crit_chance_physical": 0.167
+   },
+   "does": [
+    "swing:stat",
+    "Run, and Then Jump",
+    "haste"
+   ],
+   "zone": "The Upside-Down Forest",
+   "place": "The Hanging Water",
+   "x": 35,
+   "y": 19,
+   "scene": "It's tied to the top of a root, to show where to jump from.",
+   "asked": [
+    "The Hanging Water",
+    "arch~curtain~pool",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "small_cloud_rescued": {
+   "name": "Small Cloud, Rescued",
+   "slot": "back",
+   "item_level": 37,
+   "rarity": "epic",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "intellect": 11
+   },
+   "secondary_stats": {
+    "spell_power": 24
+   },
+   "armor_value": 48,
+   "required_level": 34,
+   "sell_price": 7529,
+   "flavor_text": "It weighs nothing, and it's always cold, and it follows you about anyway, so you might as well wear it.",
+   "identity": "caster",
+   "icon_id": "gear_epic_back_cloth_1",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "spirit": 0.2
+   },
+   "does": [
+    "hit:ward",
+    "It'd Got a Hook in It",
+    null
+   ],
+   "zone": "The Upside-Down Forest",
+   "place": "The Nettery",
+   "x": 121,
+   "y": 25,
+   "scene": "It's in a barrel with the lid nailed down. You take the lid off, and it stays where it is, and then it puts out a corner, and it feels your face.",
+   "asked": [
+    "The Nettery",
+    "tower~pulley~barrel",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "hook_number_three_bent_back": {
+   "name": "Hook, Number Three, Bent Back",
+   "slot": "main_hand",
+   "item_level": 35,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "fist_weapon",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 8,
+    "stamina": 5
+   },
+   "secondary_stats": {
+    "attack_power": 20
+   },
+   "armor_value": 0,
+   "required_level": 32,
+   "sell_price": 3920,
+   "flavor_text": "He's hammered the point flat, and he's hammered it again to be sure.",
+   "identity": "strength",
+   "icon_id": "gear_inv_weapon_shortblade_03",
+   "weapon_damage_min": 64,
+   "weapon_damage_max": 87,
+   "attack_speed": 1.9,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "hit_rating": 0.2
+   },
+   "does": [
+    "hit:sunder",
+    "No Refunds",
+    null
+   ],
+   "zone": "The Upside-Down Forest",
+   "place": "The Nettery",
+   "x": 132,
+   "y": 27,
+   "scene": "It's hanging on a rope's end, all by itself. There's a note on it that says 'SORRY,' and it isn't addressed to a person.",
+   "asked": [
+    "The Nettery",
+    "net~kettle~tent",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "bent_feather": {
+   "name": "Bent Feather",
+   "slot": "ranged",
+   "item_level": 35,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "bow",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 7,
+    "stamina": 4
+   },
+   "secondary_stats": {
+    "attack_power": 18
+   },
+   "armor_value": 0,
+   "required_level": 32,
+   "sell_price": 3920,
+   "flavor_text": "You'd only see it from above.",
+   "identity": "agility",
+   "icon_id": "gear_inv_weapon_bow_07",
+   "weapon_damage_min": 55,
+   "weapon_damage_max": 74,
+   "attack_speed": 2.7,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "haste": 0.2
+   },
+   "does": [
+    "shot:energy",
+    "He's the One With the Bent One",
+    null
+   ],
+   "zone": "The Upside-Down Forest",
+   "place": "The Green Well",
+   "x": 30,
+   "y": 123,
+   "scene": "It's come up out of the Well on the draft, and it's caught in the bark, about as high as your eyes.",
+   "asked": [
+    "The Green Well",
+    "tree~vine",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "net_thats_never_been_used": {
+   "name": "Net That's Never Been Used",
+   "slot": "main_hand",
+   "item_level": 35,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "polearm",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 9,
+    "stamina": 5
+   },
+   "secondary_stats": {
+    "attack_power": 26
+   },
+   "armor_value": 0,
+   "required_level": 32,
+   "sell_price": 3920,
+   "flavor_text": "It's a good one. The handle's been oiled every autumn.",
+   "identity": "agility",
+   "icon_id": "gear_inv_spear_01",
+   "weapon_damage_min": 87,
+   "weapon_damage_max": 118,
+   "attack_speed": 3.5,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "swing:slow",
+    "I'm Choosing",
+    null
+   ],
+   "zone": "The Upside-Down Forest",
+   "place": "The Gold Well",
+   "x": 165,
+   "y": 31,
+   "scene": "It's leaning on a tree by the edge, exactly where you'd want it to be if you were ever going to.",
+   "asked": [
+    "The Gold Well",
+    "tree",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "braces_that_held": {
+   "name": "Braces That Held",
+   "slot": "shoulder",
+   "item_level": 35,
+   "rarity": "rare",
+   "armor_type": "mail",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 9,
+    "stamina": 5
+   },
+   "secondary_stats": {
+    "attack_power": 26
+   },
+   "armor_value": 155,
+   "required_level": 32,
+   "sell_price": 3920,
+   "flavor_text": "They're red, and they've stretched to about nine feet, and they've gone back.",
+   "identity": "strength",
+   "icon_id": "gear_inv_shoulder_31",
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.38,
+    "attack_power": 0.2
+   },
+   "does": [
+    "hit:mend",
+    "We Got Him by the Braces",
+    null
+   ],
+   "zone": "The Upside-Down Forest",
+   "place": "The Red Well",
+   "x": 188,
+   "y": 95,
+   "scene": "They're looped around the end of a root, out over the drop. You lie down flat to reach them.",
+   "asked": [
+    "The Red Well",
+    "tree~root~heart",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "tuesdays_shopping": {
+   "name": "Tuesday's Shopping",
+   "slot": "trinket",
+   "item_level": 37,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 7,
+    "intellect": 5
+   },
+   "secondary_stats": {
+    "healing_power": 29
+   },
+   "armor_value": 0,
+   "required_level": 34,
+   "sell_price": 7529,
+   "flavor_text": "It's a list. It says eggs, and thread, and something nice for the dog.",
+   "identity": "healer",
+   "icon_id": "gear_epic_trinket_1",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
+   },
+   "does": [
+    "heal:linger",
+    "They Were All at Market",
+    null
+   ],
+   "zone": "The Upside-Down Forest",
+   "place": "The Slip",
+   "x": 23,
+   "y": 155,
+   "scene": "It's under a stone at the edge, with the string bag folded up next to it. There's been a fresh flower put on it, and not long ago.",
+   "asked": [
+    "The Slip",
+    "rootplate~wall~knuckle",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "book_about_an_orchard": {
+   "name": "Book About an Orchard",
+   "slot": "off_hand",
+   "item_level": 35,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "tome",
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 6,
+    "intellect": 5
+   },
+   "secondary_stats": {
+    "healing_power": 27
+   },
+   "armor_value": 0,
+   "required_level": 32,
+   "sell_price": 3920,
+   "flavor_text": "It's got a bookmark in it, and the bookmark's a leaf, and it isn't one that anybody picked. It was handed over.",
+   "identity": "healer",
+   "icon_id": "gear_inv_tome_8",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.5
+   },
+   "does": [
+    "heal:share",
+    "And Then What Happened?",
+    null
+   ],
+   "zone": "The Upside-Down Forest",
+   "place": "The Low Wood",
+   "x": 177,
+   "y": 159,
+   "scene": "It's open on the grass, face up. You turn the page for them, before you take it. You wait a bit, and then you turn it again.",
+   "asked": [
+    "The Low Wood",
+    "sapling~birch~post",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "two_hundred_and_eleventh_step": {
+   "name": "Two Hundred and Eleventh Step",
+   "slot": "off_hand",
+   "item_level": 37,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "shield",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 17,
+    "strength": 6
+   },
+   "secondary_stats": {
+    "block_value": 15
+   },
+   "armor_value": 488,
+   "required_level": 34,
+   "sell_price": 7529,
+   "flavor_text": "It's worn in the middle on both sides.",
+   "identity": "shield_tank",
+   "icon_id": "gear_epic_shield_2",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 56,
+   "mix": {
+    "stamina": 0.417,
+    "strength": 0.233,
+    "defense_rating": 0.183,
+    "block_rating": 0.167
+   },
+   "does": [
+    "block:mend",
+    "Which of Them's Up",
+    null
+   ],
+   "zone": "The Upside-Down Forest",
+   "place": "The Old Well",
+   "x": 143,
+   "y": 93,
+   "scene": "It's come loose from the top of the stair. It might be the bottom.",
+   "asked": [
+    "The Old Well",
+    "tree~heart",
+    "epic"
+   ],
+   "how": "prop"
   },
   "peg": {
    "name": "Peg",
@@ -74982,6 +75806,49 @@
     "rare"
    ],
    "how": "place"
+  },
+  "ripple_that_kept_going": {
+   "name": "Ripple That Kept Going",
+   "slot": "neck",
+   "item_level": 35,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 8
+   },
+   "secondary_stats": {
+    "spell_power": 18
+   },
+   "armor_value": 0,
+   "required_level": 32,
+   "sell_price": 3920,
+   "flavor_text": "Somebody dropped a stone in it, a long time ago, and this is still arriving.",
+   "identity": "caster",
+   "icon_id": "gear_inv_jewelry_necklace_10",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "cast:stat",
+    "Round, and Round Again",
+    "haste"
+   ],
+   "zone": "Under the Pond",
+   "place": "The Lid",
+   "x": 64,
+   "y": 44,
+   "scene": "It's going around the edge of the light, over and over. You put your hand in the way, and it stops, and it settles.",
+   "asked": [
+    "The Lid",
+    "lily~reed",
+    "rare"
+   ],
+   "how": "prop"
   },
   "toll_keepers_penny": {
    "name": "Toll-Keeper's Penny",

@@ -6066,7 +6066,8 @@
         "form_name": "Bumphead Brute",
         "sprite": "assets/creatures/coral_bumphead_brute.png",
         "worn_by": [
-          "Bumphead Brute"
+          "Bumphead Brute",
+          "Bumphead, Dripping"
         ]
       },
       "icon_id": "col_charm_giant",
@@ -8243,6 +8244,7 @@
         "sprite": "assets/creatures/cs_glasswater_crab.png",
         "worn_by": [
           "Ghost Shrimp of the Reef",
+          "Pocket Crab",
           "Septum Crab"
         ]
       },
@@ -14545,6 +14547,7 @@
         "form_name": "The Standing Wave",
         "sprite": "assets/creatures/db_the_standing_wave.png",
         "worn_by": [
+          "The Last Wet Fathom",
           "The Standing Wave"
         ]
       },
@@ -29643,6 +29646,7 @@
           "Bosun Grell Tarpot",
           "Bosun Harl Greave",
           "Bosun Harlow",
+          "Company Ganger",
           "Cooper Hask, Who Drinks With His Work",
           "Drownbell Bosun",
           "Gaffer Thorne",
@@ -29709,6 +29713,7 @@
           "Bloodsail Swab",
           "Drownbell Cutthroat",
           "Hush-Boy Diver",
+          "Slab-Cutter",
           "Southsea Netcaster",
           "Southsea Rigger"
         ]
@@ -29731,6 +29736,7 @@
         "worn_by": [
           "Bloodsail Cannoneer",
           "Salvage Cutthroat",
+          "Shaft Hand",
           "Southsea Brigand",
           "Southsea Cannoneer",
           "Southsea Powdermonkey",
@@ -31110,6 +31116,524 @@
       "needs_art": false,
       "found_only": true,
       "secret": true
+    },
+    {
+      "id": "form_pt_boss_anchor",
+      "name": "Charm of The Anchor Nobody Weighed",
+      "kind": "form",
+      "price": 5730000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Anchor Nobody Weighed, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_pt_boss_anchor",
+        "form_name": "The Anchor Nobody Weighed",
+        "sprite": "assets/creatures/pt_boss_anchor.png",
+        "worn_by": [
+          "The Anchor Nobody Weighed"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_pt_boss_anchor",
+      "needs_art": false
+    },
+    {
+      "id": "form_pt_boss_grouper",
+      "name": "Charm of The Grouper in the Shaft",
+      "kind": "form",
+      "price": 3970000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Grouper in the Shaft, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_pt_boss_grouper",
+        "form_name": "The Grouper in the Shaft",
+        "sprite": "assets/creatures/pt_boss_grouper.png",
+        "worn_by": [
+          "The Grouper in the Shaft"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_pt_boss_grouper",
+      "needs_art": false
+    },
+    {
+      "id": "form_pt_boss_lamp",
+      "name": "Charm of The Light at the Bottom",
+      "kind": "form",
+      "price": 3730000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Light at the Bottom, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_pt_boss_lamp",
+        "form_name": "The Light at the Bottom",
+        "sprite": "assets/creatures/pt_boss_lamp.png",
+        "worn_by": [
+          "The Light at the Bottom"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_pt_boss_lamp",
+      "needs_art": false
+    },
+    {
+      "id": "form_pt_boss_moon",
+      "name": "Charm of The Moon That Swam In",
+      "kind": "form",
+      "price": 5630000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Moon That Swam In, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_pt_boss_moon",
+        "form_name": "The Moon That Swam In",
+        "sprite": "assets/creatures/pt_boss_moon.png",
+        "worn_by": [
+          "The Moon That Swam In"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_pt_boss_moon",
+      "needs_art": false
+    },
+    {
+      "id": "form_pt_boss_tide",
+      "name": "Charm of Something Rich and Strange",
+      "kind": "form",
+      "price": 6070000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Something Rich and Strange, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_pt_boss_tide",
+        "form_name": "Something Rich and Strange",
+        "sprite": "assets/creatures/pt_boss_tide.png",
+        "worn_by": [
+          "Something Rich and Strange"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_pt_boss_tide",
+      "needs_art": false
+    },
+    {
+      "id": "form_pt_boss_urchin",
+      "name": "Charm of Ninety-One Needles",
+      "kind": "form",
+      "price": 5580000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Ninety-One Needles, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_pt_boss_urchin",
+        "form_name": "Ninety-One Needles",
+        "sprite": "assets/creatures/pt_boss_urchin.png",
+        "worn_by": [
+          "Ninety-One Needles"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_pt_boss_urchin",
+      "needs_art": false
+    },
+    {
+      "id": "form_pt_boss_whirl",
+      "name": "Charm of The Whirl, Let Go",
+      "kind": "form",
+      "price": 6110000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Whirl, Let Go, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_pt_boss_whirl",
+        "form_name": "The Whirl, Let Go",
+        "sprite": "assets/creatures/pt_boss_whirl.png",
+        "worn_by": [
+          "The Whirl, Let Go"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_pt_boss_whirl",
+      "needs_art": false
+    },
+    {
+      "id": "form_pt_breaker",
+      "name": "Charm of the Breaker, Mid-Fall",
+      "kind": "form",
+      "price": 2800000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Breaker, Mid-Fall.",
+      "effect": {
+        "form_id": "form_pt_breaker",
+        "form_name": "Breaker, Mid-Fall",
+        "sprite": "assets/creatures/pt_breaker.png",
+        "worn_by": [
+          "Breaker, Mid-Fall"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_pt_breaker",
+      "needs_art": false
+    },
+    {
+      "id": "form_pt_crab",
+      "name": "Charm of the Hermit in a Cannon",
+      "kind": "form",
+      "price": 2600000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Hermit in a Cannon.",
+      "effect": {
+        "form_id": "form_pt_crab",
+        "form_name": "Hermit in a Cannon",
+        "sprite": "assets/creatures/pt_crab.png",
+        "worn_by": [
+          "Hermit in a Cannon",
+          "Rib That's Coral Now"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_pt_crab",
+      "needs_art": false
+    },
+    {
+      "id": "form_pt_diver",
+      "name": "Charm of the Diver on the Company's Clock",
+      "kind": "form",
+      "price": 2900000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Diver on the Company's Clock.",
+      "effect": {
+        "form_id": "form_pt_diver",
+        "form_name": "Diver on the Company's Clock",
+        "sprite": "assets/creatures/pt_diver.png",
+        "worn_by": [
+          "Diver on the Company's Clock"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_pt_diver",
+      "needs_art": false
+    },
+    {
+      "id": "form_pt_eel",
+      "name": "Charm of the Serpentine Eel",
+      "kind": "form",
+      "price": 3310000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Serpentine Eel.",
+      "effect": {
+        "form_id": "form_pt_eel",
+        "form_name": "Serpentine Eel",
+        "sprite": "assets/creatures/pt_eel.png",
+        "worn_by": [
+          "Serpentine Eel"
+        ]
+      },
+      "icon_id": "col_charm_serpent",
+      "art": "col_form_pt_eel",
+      "needs_art": false
+    },
+    {
+      "id": "form_pt_fin",
+      "name": "Charm of the Fin in the Road",
+      "kind": "form",
+      "price": 3070000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Fin in the Road.",
+      "effect": {
+        "form_id": "form_pt_fin",
+        "form_name": "Fin in the Road",
+        "sprite": "assets/creatures/pt_fin.png",
+        "worn_by": [
+          "Fin in the Road"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_pt_fin",
+      "needs_art": false
+    },
+    {
+      "id": "form_pt_gull",
+      "name": "Charm of the White Gull, Very Heavy",
+      "kind": "form",
+      "price": 3170000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a White Gull, Very Heavy.",
+      "effect": {
+        "form_id": "form_pt_gull",
+        "form_name": "White Gull, Very Heavy",
+        "sprite": "assets/creatures/pt_gull.png",
+        "worn_by": [
+          "White Gull, Very Heavy"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_pt_gull",
+      "needs_art": false
+    },
+    {
+      "id": "form_pt_gurnard",
+      "name": "Charm of the Spined Gurnard",
+      "kind": "form",
+      "price": 2670000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Spined Gurnard.",
+      "effect": {
+        "form_id": "form_pt_gurnard",
+        "form_name": "Spined Gurnard",
+        "sprite": "assets/creatures/pt_gurnard.png",
+        "worn_by": [
+          "Spined Gurnard",
+          "Tunnel Gurnard"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_pt_gurnard",
+      "needs_art": false
+    },
+    {
+      "id": "form_pt_hagfish",
+      "name": "Charm of the Trench Hag, Still Soft",
+      "kind": "form",
+      "price": 3250000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Trench Hag, Still Soft.",
+      "effect": {
+        "form_id": "form_pt_hagfish",
+        "form_name": "Trench Hag, Still Soft",
+        "sprite": "assets/creatures/pt_hagfish.png",
+        "worn_by": [
+          "Trench Hag, Still Soft"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_pt_hagfish",
+      "needs_art": false
+    },
+    {
+      "id": "form_pt_hammer",
+      "name": "Charm of the Hammerhead, Living Up to It",
+      "kind": "form",
+      "price": 3070000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Hammerhead, Living Up to It.",
+      "effect": {
+        "form_id": "form_pt_hammer",
+        "form_name": "Hammerhead, Living Up to It",
+        "sprite": "assets/creatures/pt_hammer.png",
+        "worn_by": [
+          "Hammerhead, Living Up to It"
+        ]
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_pt_hammer",
+      "needs_art": false
+    },
+    {
+      "id": "form_pt_jelly",
+      "name": "Charm of the Quartz Jelly",
+      "kind": "form",
+      "price": 2580000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Quartz Jelly.",
+      "effect": {
+        "form_id": "form_pt_jelly",
+        "form_name": "Quartz Jelly",
+        "sprite": "assets/creatures/pt_jelly.png",
+        "worn_by": [
+          "Eyes to Pearls",
+          "Quartz Jelly"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_pt_jelly",
+      "needs_art": false
+    },
+    {
+      "id": "form_pt_krait",
+      "name": "Charm of the Jet-Banded Krait",
+      "kind": "form",
+      "price": 3500000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Jet-Banded Krait.",
+      "effect": {
+        "form_id": "form_pt_krait",
+        "form_name": "Jet-Banded Krait",
+        "sprite": "assets/creatures/pt_krait.png",
+        "worn_by": [
+          "Jet-Banded Krait"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_pt_krait",
+      "needs_art": false
+    },
+    {
+      "id": "form_pt_lantern",
+      "name": "Charm of the Lantern With Teeth",
+      "kind": "form",
+      "price": 2270000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Lantern With Teeth.",
+      "effect": {
+        "form_id": "form_pt_lantern",
+        "form_name": "Lantern With Teeth",
+        "sprite": "assets/creatures/pt_lantern.png",
+        "worn_by": [
+          "Lantern With Teeth"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_pt_lantern",
+      "needs_art": false
+    },
+    {
+      "id": "form_pt_octopus",
+      "name": "Charm of the Carnelian Octopus",
+      "kind": "form",
+      "price": 3270000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Carnelian Octopus.",
+      "effect": {
+        "form_id": "form_pt_octopus",
+        "form_name": "Carnelian Octopus",
+        "sprite": "assets/creatures/pt_octopus.png",
+        "worn_by": [
+          "Carnelian Octopus"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_pt_octopus",
+      "needs_art": false
+    },
+    {
+      "id": "form_pt_polyp",
+      "name": "Charm of the Reef Feeler",
+      "kind": "form",
+      "price": 3380000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Reef Feeler.",
+      "effect": {
+        "form_id": "form_pt_polyp",
+        "form_name": "Reef Feeler",
+        "sprite": "assets/creatures/pt_polyp.png",
+        "worn_by": [
+          "Reef Feeler",
+          "Rose-Quartz Polyp",
+          "Sea-Glass, Broken Once"
+        ]
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_pt_polyp",
+      "needs_art": false
+    },
+    {
+      "id": "form_pt_rare_crab",
+      "name": "Charm of The Amethyst Widow",
+      "kind": "form",
+      "price": 5040000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Amethyst Widow, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_pt_rare_crab",
+        "form_name": "The Amethyst Widow",
+        "sprite": "assets/creatures/pt_rare_crab.png",
+        "worn_by": [
+          "The Amethyst Widow"
+        ]
+      },
+      "icon_id": "col_charm_insect",
+      "art": "col_form_pt_rare_crab",
+      "needs_art": false
+    },
+    {
+      "id": "form_pt_rare_ray",
+      "name": "Charm of Old Topaz",
+      "kind": "form",
+      "price": 4800000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Old Topaz, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_pt_rare_ray",
+        "form_name": "Old Topaz",
+        "sprite": "assets/creatures/pt_rare_ray.png",
+        "worn_by": [
+          "Old Topaz"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_pt_rare_ray",
+      "needs_art": false
+    },
+    {
+      "id": "form_pt_rare_shark",
+      "name": "Charm of The One They Don't Fish For",
+      "kind": "form",
+      "price": 3450000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The One They Don't Fish For, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_pt_rare_shark",
+        "form_name": "The One They Don't Fish For",
+        "sprite": "assets/creatures/pt_rare_shark.png",
+        "worn_by": [
+          "The One They Don't Fish For"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_pt_rare_shark",
+      "needs_art": false
+    },
+    {
+      "id": "form_pt_ray",
+      "name": "Charm of the Malachite Ray",
+      "kind": "form",
+      "price": 3300000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Malachite Ray.",
+      "effect": {
+        "form_id": "form_pt_ray",
+        "form_name": "Malachite Ray",
+        "sprite": "assets/creatures/pt_ray.png",
+        "worn_by": [
+          "Malachite Ray"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_pt_ray",
+      "needs_art": false
+    },
+    {
+      "id": "form_pt_sailor",
+      "name": "Charm of the Crewman, Set to the Waist",
+      "kind": "form",
+      "price": 2230000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Crewman, Set to the Waist.",
+      "effect": {
+        "form_id": "form_pt_sailor",
+        "form_name": "Crewman, Set to the Waist",
+        "sprite": "assets/creatures/pt_sailor.png",
+        "worn_by": [
+          "Crewman, Set to the Waist"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_pt_sailor",
+      "needs_art": false
+    },
+    {
+      "id": "form_pt_turtle",
+      "name": "Charm of the Kelp-Stand Snapper",
+      "kind": "form",
+      "price": 3240000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Kelp-Stand Snapper.",
+      "effect": {
+        "form_id": "form_pt_turtle",
+        "form_name": "Kelp-Stand Snapper",
+        "sprite": "assets/creatures/pt_turtle.png",
+        "worn_by": [
+          "Kelp-Stand Snapper"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_pt_turtle",
+      "needs_art": false
     },
     {
       "id": "form_qg_boneknit_kodo",
@@ -35977,6 +36501,7 @@
           "Old Marris",
           "Orchard Scarecrow",
           "Salted Scarecrow",
+          "Scarecrow Who Took It Up",
           "Steam Automaton",
           "The Chaff-King",
           "The Harvestman"
@@ -36916,7 +37441,8 @@
         "sprite": "assets/creatures/sea_ironjaw.png",
         "worn_by": [
           "Ironjaw",
-          "The Eel With a Tune in Him"
+          "The Eel With a Tune in Him",
+          "What's Been Breathing In Here"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -41610,6 +42136,7 @@
         "form_name": "Venture Co. Shift Boss",
         "sprite": "assets/creatures/st_venture_foreman.png",
         "worn_by": [
+          "Ganger Holt Slade",
           "Gazzik Sparkvein",
           "Madam Bickersnatch",
           "Overseer Tinny Vox",
@@ -44216,6 +44743,620 @@
       },
       "icon_id": "col_charm_humanoid",
       "art": "col_form_twilight_cultist",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_bark_beetle",
+      "name": "Charm of the Beetle, Wrong Way Up",
+      "kind": "form",
+      "price": 820000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Beetle, Wrong Way Up.",
+      "effect": {
+        "form_id": "form_ud_bark_beetle",
+        "form_name": "Beetle, Wrong Way Up",
+        "sprite": "assets/creatures/ud_bark_beetle.png",
+        "worn_by": [
+          "Beetle, Wrong Way Up",
+          "Diving Beetle"
+        ]
+      },
+      "icon_id": "col_charm_insect",
+      "art": "col_form_ud_bark_beetle",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_boss_eater",
+      "name": "Charm of What's Eating the Blossom",
+      "kind": "form",
+      "price": 4290000,
+      "rarity": "epic",
+      "blurb": "Walk the map as What's Eating the Blossom, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_ud_boss_eater",
+        "form_name": "What's Eating the Blossom",
+        "sprite": "assets/creatures/ud_boss_eater.png",
+        "worn_by": [
+          "What's Eating the Blossom"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ud_boss_eater",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_boss_hollow",
+      "name": "Charm of Old Hollow",
+      "kind": "form",
+      "price": 3370000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Old Hollow, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_ud_boss_hollow",
+        "form_name": "Old Hollow",
+        "sprite": "assets/creatures/ud_boss_hollow.png",
+        "worn_by": [
+          "Old Hollow"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ud_boss_hollow",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_boss_mole",
+      "name": "Charm of The One Who's Been Counting",
+      "kind": "form",
+      "price": 3490000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The One Who's Been Counting, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_ud_boss_mole",
+        "form_name": "The One Who's Been Counting",
+        "sprite": "assets/creatures/ud_boss_mole.png",
+        "worn_by": [
+          "The One Who's Been Counting"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ud_boss_mole",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_boss_netter",
+      "name": "Charm of Drury, Who Sells It by the Barrel",
+      "kind": "form",
+      "price": 5250000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Drury, Who Sells It by the Barrel, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_ud_boss_netter",
+        "form_name": "Drury, Who Sells It by the Barrel",
+        "sprite": "assets/creatures/ud_boss_netter.png",
+        "worn_by": [
+          "Drury, Who Sells It by the Barrel"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ud_boss_netter",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_boss_owl",
+      "name": "Charm of The Owl Who Sleeps Standing Up",
+      "kind": "form",
+      "price": 4700000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Owl Who Sleeps Standing Up, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_ud_boss_owl",
+        "form_name": "The Owl Who Sleeps Standing Up",
+        "sprite": "assets/creatures/ud_boss_owl.png",
+        "worn_by": [
+          "The Owl Who Sleeps Standing Up"
+        ]
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_ud_boss_owl",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_boss_puddle",
+      "name": "Charm of Puddle That Fell In",
+      "kind": "form",
+      "price": 5330000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Puddle That Fell In, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_ud_boss_puddle",
+        "form_name": "Puddle That Fell In",
+        "sprite": "assets/creatures/ud_boss_puddle.png",
+        "worn_by": [
+          "Puddle That Fell In"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ud_boss_puddle",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_boss_seed",
+      "name": "Charm of The Seed, Which Has Its Own Ideas",
+      "kind": "form",
+      "price": 4330000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Seed, Which Has Its Own Ideas, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_ud_boss_seed",
+        "form_name": "The Seed, Which Has Its Own Ideas",
+        "sprite": "assets/creatures/ud_boss_seed.png",
+        "worn_by": [
+          "The Seed, Which Has Its Own Ideas"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ud_boss_seed",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_boss_squirrel",
+      "name": "Charm of The Squirrel Who Remembers Where",
+      "kind": "form",
+      "price": 5090000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Squirrel Who Remembers Where, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_ud_boss_squirrel",
+        "form_name": "The Squirrel Who Remembers Where",
+        "sprite": "assets/creatures/ud_boss_squirrel.png",
+        "worn_by": [
+          "The Squirrel Who Remembers Where"
+        ]
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_ud_boss_squirrel",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_boss_star",
+      "name": "Charm of The Star-Moss",
+      "kind": "form",
+      "price": 5030000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Star-Moss, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_ud_boss_star",
+        "form_name": "The Star-Moss",
+        "sprite": "assets/creatures/ud_boss_star.png",
+        "worn_by": [
+          "The Star-Moss"
+        ]
+      },
+      "icon_id": "col_charm_plant",
+      "art": "col_form_ud_boss_star",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_burrow_owl",
+      "name": "Charm of the Owl in a Burrow",
+      "kind": "form",
+      "price": 760000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as an Owl in a Burrow.",
+      "effect": {
+        "form_id": "form_ud_burrow_owl",
+        "form_name": "Owl in a Burrow",
+        "sprite": "assets/creatures/ud_burrow_owl.png",
+        "worn_by": [
+          "Owl in a Burrow"
+        ]
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_ud_burrow_owl",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_cabbage",
+      "name": "Charm of the Cabbage, Unattended",
+      "kind": "form",
+      "price": 2590000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Cabbage, Unattended.",
+      "effect": {
+        "form_id": "form_ud_cabbage",
+        "form_name": "Cabbage, Unattended",
+        "sprite": "assets/creatures/ud_cabbage.png",
+        "worn_by": [
+          "Cabbage, Unattended"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ud_cabbage",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_cloud_ray",
+      "name": "Charm of the Cloud on a Rope",
+      "kind": "form",
+      "price": 1120000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Cloud on a Rope.",
+      "effect": {
+        "form_id": "form_ud_cloud_ray",
+        "form_name": "Cloud on a Rope",
+        "sprite": "assets/creatures/ud_cloud_ray.png",
+        "worn_by": [
+          "Cloud on a Rope"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ud_cloud_ray",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_crown_guard",
+      "name": "Charm of the Bough With a Grudge",
+      "kind": "form",
+      "price": 650000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Bough With a Grudge.",
+      "effect": {
+        "form_id": "form_ud_crown_guard",
+        "form_name": "Bough With a Grudge",
+        "sprite": "assets/creatures/ud_crown_guard.png",
+        "worn_by": [
+          "Bough With a Grudge"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ud_crown_guard",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_ground_bat",
+      "name": "Charm of the Bat That Stands Up Straight",
+      "kind": "form",
+      "price": 760000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Bat That Stands Up Straight.",
+      "effect": {
+        "form_id": "form_ud_ground_bat",
+        "form_name": "Bat That Stands Up Straight",
+        "sprite": "assets/creatures/ud_ground_bat.png",
+        "worn_by": [
+          "Bat That Stands Up Straight"
+        ]
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_ud_ground_bat",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_leaf_mite",
+      "name": "Charm of the Weevil in the Stores",
+      "kind": "form",
+      "price": 1050000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Weevil in the Stores.",
+      "effect": {
+        "form_id": "form_ud_leaf_mite",
+        "form_name": "Weevil in the Stores",
+        "sprite": "assets/creatures/ud_leaf_mite.png",
+        "worn_by": [
+          "Leaf Mite, Well Fed",
+          "Weevil in the Stores"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ud_leaf_mite",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_moss_boar",
+      "name": "Charm of the Boar, Mostly Moss",
+      "kind": "form",
+      "price": 770000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Boar, Mostly Moss.",
+      "effect": {
+        "form_id": "form_ud_moss_boar",
+        "form_name": "Boar, Mostly Moss",
+        "sprite": "assets/creatures/ud_moss_boar.png",
+        "worn_by": [
+          "Boar, Mostly Moss"
+        ]
+      },
+      "icon_id": "col_charm_plant",
+      "art": "col_form_ud_moss_boar",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_netter",
+      "name": "Charm of the Cloud-Netter",
+      "kind": "form",
+      "price": 1180000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Cloud-Netter.",
+      "effect": {
+        "form_id": "form_ud_netter",
+        "form_name": "Cloud-Netter",
+        "sprite": "assets/creatures/ud_netter.png",
+        "worn_by": [
+          "Cloud-Netter"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ud_netter",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_newt",
+      "name": "Charm of The Newt on the Ceiling",
+      "kind": "form",
+      "price": 3320000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Newt on the Ceiling, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_ud_newt",
+        "form_name": "The Newt on the Ceiling",
+        "sprite": "assets/creatures/ud_newt.png",
+        "worn_by": [
+          "The Newt on the Ceiling"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ud_newt",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_petal",
+      "name": "Charm of the Sprite Who's Allergic",
+      "kind": "form",
+      "price": 1180000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Sprite Who's Allergic.",
+      "effect": {
+        "form_id": "form_ud_petal",
+        "form_name": "Sprite Who's Allergic",
+        "sprite": "assets/creatures/ud_petal.png",
+        "worn_by": [
+          "Loose Petal",
+          "Sprite Who's Allergic"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ud_petal",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_rare_fox",
+      "name": "Charm of The Fox Who Fell Up",
+      "kind": "form",
+      "price": 5100000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Fox Who Fell Up, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_ud_rare_fox",
+        "form_name": "The Fox Who Fell Up",
+        "sprite": "assets/creatures/ud_rare_fox.png",
+        "worn_by": [
+          "The Fox Who Fell Up"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ud_rare_fox",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_rare_moth",
+      "name": "Charm of The Sunday Moth",
+      "kind": "form",
+      "price": 4450000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Sunday Moth, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_ud_rare_moth",
+        "form_name": "The Sunday Moth",
+        "sprite": "assets/creatures/ud_rare_moth.png",
+        "worn_by": [
+          "The Sunday Moth"
+        ]
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_ud_rare_moth",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_rare_tortoise",
+      "name": "Charm of The Hill That Walked Off",
+      "kind": "form",
+      "price": 5470000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Hill That Walked Off, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_ud_rare_tortoise",
+        "form_name": "The Hill That Walked Off",
+        "sprite": "assets/creatures/ud_rare_tortoise.png",
+        "worn_by": [
+          "The Hill That Walked Off"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ud_rare_tortoise",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_root_crawler",
+      "name": "Charm of the Borer in the Bole",
+      "kind": "form",
+      "price": 660000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Borer in the Bole.",
+      "effect": {
+        "form_id": "form_ud_root_crawler",
+        "form_name": "Borer in the Bole",
+        "sprite": "assets/creatures/ud_root_crawler.png",
+        "worn_by": [
+          "Borer in the Bole"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ud_root_crawler",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_root_stag",
+      "name": "Charm of the Hart With Leaves On",
+      "kind": "form",
+      "price": 620000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Hart With Leaves On.",
+      "effect": {
+        "form_id": "form_ud_root_stag",
+        "form_name": "Hart With Leaves On",
+        "sprite": "assets/creatures/ud_root_stag.png",
+        "worn_by": [
+          "Hart With Leaves On"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ud_root_stag",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_shadow",
+      "name": "Charm of The Gardener's Shadow",
+      "kind": "form",
+      "price": 6990000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Gardener's Shadow, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_ud_shadow",
+        "form_name": "The Gardener's Shadow",
+        "sprite": "assets/creatures/ud_shadow.png",
+        "worn_by": [
+          "The Gardener's Shadow"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ud_shadow",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_sky_mole",
+      "name": "Charm of the Sky Mole",
+      "kind": "form",
+      "price": 930000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Sky Mole.",
+      "effect": {
+        "form_id": "form_ud_sky_mole",
+        "form_name": "Sky Mole",
+        "sprite": "assets/creatures/ud_sky_mole.png",
+        "worn_by": [
+          "Sky Mole"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ud_sky_mole",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_spider",
+      "name": "Charm of the Water-Spider's Aunt",
+      "kind": "form",
+      "price": 710000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Water-Spider's Aunt.",
+      "effect": {
+        "form_id": "form_ud_spider",
+        "form_name": "Water-Spider's Aunt",
+        "sprite": "assets/creatures/ud_spider.png",
+        "worn_by": [
+          "Spider Gone Down for the Winter",
+          "Water-Spider's Aunt"
+        ]
+      },
+      "icon_id": "col_charm_insect",
+      "art": "col_form_ud_spider",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_sprite",
+      "name": "Charm of the Cross Little Sprite",
+      "kind": "form",
+      "price": 1090000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Cross Little Sprite.",
+      "effect": {
+        "form_id": "form_ud_sprite",
+        "form_name": "Cross Little Sprite",
+        "sprite": "assets/creatures/ud_sprite.png",
+        "worn_by": [
+          "Cross Little Sprite"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ud_sprite",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_squirrel",
+      "name": "Charm of the Squirrel on Guard",
+      "kind": "form",
+      "price": 1070000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Squirrel on Guard.",
+      "effect": {
+        "form_id": "form_ud_squirrel",
+        "form_name": "Squirrel on Guard",
+        "sprite": "assets/creatures/ud_squirrel.png",
+        "worn_by": [
+          "Red Squirrel With Opinions",
+          "Squirrel on Guard"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_ud_squirrel",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_strangler",
+      "name": "Charm of the Root That Wants a Hand",
+      "kind": "form",
+      "price": 790000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Root That Wants a Hand.",
+      "effect": {
+        "form_id": "form_ud_strangler",
+        "form_name": "Root That Wants a Hand",
+        "sprite": "assets/creatures/ud_strangler.png",
+        "worn_by": [
+          "Root That Wants a Hand",
+          "Weed With a Lawyer"
+        ]
+      },
+      "icon_id": "col_charm_plant",
+      "art": "col_form_ud_strangler",
+      "needs_art": false
+    },
+    {
+      "id": "form_ud_treant",
+      "name": "Charm of the Tree That's Had Enough",
+      "kind": "form",
+      "price": 840000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Tree That's Had Enough.",
+      "effect": {
+        "form_id": "form_ud_treant",
+        "form_name": "Tree That's Had Enough",
+        "sprite": "assets/creatures/ud_treant.png",
+        "worn_by": [
+          "Tree That's Had Enough"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ud_treant",
       "needs_art": false
     },
     {

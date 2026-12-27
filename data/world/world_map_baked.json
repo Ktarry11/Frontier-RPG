@@ -185,6 +185,43 @@
       }
      ]
     },
+    "The Petrified Sea": {
+     "w": 236,
+     "h": 212,
+     "levels": [
+      51,
+      54
+     ],
+     "thumb": "the_petrified_sea.png",
+     "ways": [
+      {
+       "to": "Full Fathom Five",
+       "x": 122,
+       "y": 50,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Air Pocket",
+       "x": 220,
+       "y": 22,
+       "kind": "cave"
+      },
+      {
+       "to": "The Swim-Through",
+       "x": 222,
+       "y": 118,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "East Azshara",
+       "x": 118,
+       "y": 207,
+       "continent": "kalimdor"
+      }
+     ]
+    },
     "The Round Road": {
      "w": 232,
      "h": 212,
@@ -411,6 +448,12 @@
        "to": "Central Azshara",
        "x": 4,
        "y": 130,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "The Petrified Sea",
+       "x": 150,
+       "y": 172,
        "continent": "kalimdor"
       }
      ]
@@ -3295,6 +3338,43 @@
       }
      ]
     },
+    "The Upside-Down Forest": {
+     "w": 228,
+     "h": 208,
+     "levels": [
+      31,
+      34
+     ],
+     "thumb": "the_upside_down_forest.png",
+     "ways": [
+      {
+       "to": "Under the Pond",
+       "x": 14,
+       "y": 62,
+       "kind": "cave"
+      },
+      {
+       "to": "The Crown",
+       "x": 112,
+       "y": 94,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Larder",
+       "x": 212,
+       "y": 78,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Eastern Hillsbrad",
+       "x": 112,
+       "y": 203,
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
     "Eastern Hillsbrad": {
      "w": 160,
      "h": 160,
@@ -3334,6 +3414,12 @@
        "to": "Western Hillsbrad",
        "x": 5,
        "y": 86,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "The Upside-Down Forest",
+       "x": 26,
+       "y": 132,
        "continent": "eastern_kingdoms"
       },
       {
@@ -7941,6 +8027,24 @@
    "y": 68,
    "continent": "caelora"
   },
+  "Full Fathom Five": {
+   "zone": "The Petrified Sea",
+   "x": 122,
+   "y": 50,
+   "continent": "kalimdor"
+  },
+  "The Air Pocket": {
+   "zone": "The Petrified Sea",
+   "x": 220,
+   "y": 22,
+   "continent": "kalimdor"
+  },
+  "The Swim-Through": {
+   "zone": "The Petrified Sea",
+   "x": 222,
+   "y": 118,
+   "continent": "kalimdor"
+  },
   "The Paupers' Vault": {
    "zone": "The Quiet Kingdom",
    "x": 28,
@@ -8263,6 +8367,24 @@
    "zone": "The Upper Boughs",
    "x": 90,
    "y": 105,
+   "continent": "eastern_kingdoms"
+  },
+  "Under the Pond": {
+   "zone": "The Upside-Down Forest",
+   "x": 14,
+   "y": 62,
+   "continent": "eastern_kingdoms"
+  },
+  "The Crown": {
+   "zone": "The Upside-Down Forest",
+   "x": 112,
+   "y": 94,
+   "continent": "eastern_kingdoms"
+  },
+  "The Larder": {
+   "zone": "The Upside-Down Forest",
+   "x": 212,
+   "y": 78,
    "continent": "eastern_kingdoms"
   },
   "The Hollow Nest": {
@@ -9506,6 +9628,18 @@
    "x": 112,
    "y": 78,
    "continent": "kalimdor"
+  },
+  "Full Fathom Five: The Sea-Change": {
+   "zone": "The Petrified Sea",
+   "x": 122,
+   "y": 50,
+   "continent": "kalimdor"
+  },
+  "The Crown: The Next One Along": {
+   "zone": "The Upside-Down Forest",
+   "x": 112,
+   "y": 94,
+   "continent": "eastern_kingdoms"
   },
   "The Foundations: The Deep Moorings": {
    "zone": "Where Theramore Was",
