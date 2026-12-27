@@ -16,6 +16,10 @@ FOLDER = "fishing_pools"
 DEFAULT = ("pool_fresh", "pool_bubbling")
 
 ZONE_POOLS = {
+    "backwater": ("pool_swamp", "pool_reeds"), "batad_terraces": ("pool_fresh", "pool_reeds"), "crater_floor": ("pool_jungle", "pool_bubbling"),
+    "drowned_road": ("pool_coast", "pool_brine"), "headwaters": ("pool_river", "pool_fresh"), "low_sky": ("pool_moonlit", "pool_storm"), "old_bed": ("pool_oasis", "pool_brine"),
+    "open_cage": ("pool_fresh", "pool_river"), "quiet_kingdom": ("pool_cave", "pool_glowing"), "shady_rest": ("pool_oasis", "pool_fresh"), "sixteen_lakes": ("pool_fresh", "pool_glowing"),
+    "under_the_wave": ("pool_coast", "pool_storm"), "underbed": ("pool_cave", "pool_glowing"), "where_theramore_was": ("pool_coast", "pool_swamp"),
     "valley_of_trials": ("pool_oasis", "pool_fresh"),
     "durotar": ("pool_coast", "pool_oasis"),
     "echo_isles": ("pool_coast", "pool_jungle"),

@@ -91,7 +91,7 @@ def check_rule_and_validity(trinkets):
         d = {**(table.get(d["name"]) or {}), **{k: v for k, v in d.items() if v}}
         proc = d.get("proc")
         # an on-use counts as doing something (Item.use: the Warhorn, the Phial)
-        if (d.get("required_level") or 0) >= 50 and not proc and not d.get("use"):
+        if (d.get("required_level") or 0) >= 50 and not proc and not d.get("use") and not d.get("does"):      # "does": a Storied thing's own (world/storied.py)
             fail(f"{d['name']} ({f}) is required level {d.get('required_level')} and a bare "
                  f"stat stick - trinkets at 50+ must do something")
         if not proc:

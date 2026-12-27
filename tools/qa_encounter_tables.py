@@ -85,6 +85,9 @@ def main():
         if not table and cm.is_safe_subzone(region, z.name):
             checked += 1
             continue
+        if not table and z.name == "The Long Thaw":     # Atlas's cave: nobody fights in there
+            checked += 1
+            continue
         if not table:
             bad.append(f"{z.name!r} resolves NO table at zones[{region!r}]['caves'][{z.name!r}] - "
                        f"its pinned bosses will not spawn and the player will meet {region}'s "

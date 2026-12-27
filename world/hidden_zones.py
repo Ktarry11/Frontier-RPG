@@ -92,7 +92,11 @@ def fast_exits():
         fe = info.get("fast_exit")
         if fe:
             out.append((name, *fe))
-    return out
+    try:                                                 # and past the last boss of every mythic wing (the same tool)
+        wings = json.loads((_ROOT / "data" / "world" / "wing_exits.json").read_text(encoding="utf-8"))["exits"]
+    except (OSError, ValueError, KeyError):
+        wings = {}
+    return out + [(name, *fe) for name, fe in wings.items()]
 
 
 def apply_fast_exits(zones):

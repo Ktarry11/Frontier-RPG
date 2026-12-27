@@ -39,8 +39,8 @@ def key(s):
 
 
 def main():
-    from world.zone_generator import create_all_zones
-    Z = create_all_zones()
+    from world.zone_manager import ZoneManager
+    Z = {n: e["tilemap"] for n, e in ZoneManager().zones.items()}       # the world as it's played: props moved off people, and all
     creatures = json.loads((ROOT / "data/creatures/creatures.json").read_text(encoding="utf-8"))["creatures"]
     enc = json.loads((ROOT / "data/creatures/encounters.json").read_text(encoding="utf-8"))["zones"]
 
@@ -75,7 +75,7 @@ def main():
                 r = creatures.get(n, {}).get("level_range")
                 if r:
                     lv += list(r)
-        if lv:
+        if lv and not (min(lv) >= 60 and getattr(Z.get(zone_name), "boss_positions", None)):     # a dungeon's own row is its heroic's
             return min(lv), max(lv)
         # A dungeon or mine cave keeps hand-placed packs rather than an encounter table, so its own
         # bosses are the only level signal there is.

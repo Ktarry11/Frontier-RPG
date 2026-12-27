@@ -105,7 +105,7 @@ LORE = {
     "The Joke That Nobody Got": "It's been folded up in the dark for eleven years, waiting for somebody to say 'Go on, then, what does it say?' It's quite a good one. It's only that it's forgotten how to stop.",
 }
 TOWN = dict(
-    map=TW, inn="sgl_innkeeper", trainers={"sgl_baker": ["cooking"], "sgl_toys": ["woodcutting", "woodworking"], "sgl_post": ["first_aid"]},
+    map=TW, inn="sgl_innkeeper", trainers={"sgl_baker": ["cooking"], "sgl_toys": ["woodcutting", "woodworking"], "sgl_post": ["tailoring"]},
     box=("mailbox_sgl_innkeeper", (101, 91), "assets/tiles/market/props/mailbox_orc.png", "This is the mailbox. It's been nailed down. All of the letters in it have gone round so many times that they've come out as confetti."),
     vendors={
         "sgl_innkeeper": ("Innkeeper Merry Tindle", "human", "female", 7, "down", 8, False, ["meal_tough_jerky", "drink_waterskin", "meal_trailbread", "drink_barley_beer", "cook_flour", "cook_cheese", "cook_honey", "cook_water", "salt"],

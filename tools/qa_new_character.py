@@ -63,7 +63,7 @@ def main():
         slot = f"qa_{name}.json"
         assert sm.save_game(slot), "it wouldn't save"
         sm.pending_new_character = False
-        return json.loads((ss.save_dir / slot).read_text())
+        return json.loads((ss.save_dir / slot).read_text(encoding="utf-8"))
 
     a = make("First", "Druid")
     # somebody else's evening
@@ -97,7 +97,7 @@ def main():
     mk.run(float(os.environ.get("MINUTES", "1")))
     sm.player = sm.player or p
     sm.save_game("qa_other.json")
-    other = json.loads((ss.save_dir / "qa_other.json").read_text())
+    other = json.loads((ss.save_dir / "qa_other.json").read_text(encoding="utf-8"))
     b = make("Second", "Druid")
     x, y, o = flat(a), flat(b), flat(other)
     bad = []

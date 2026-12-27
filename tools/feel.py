@@ -284,7 +284,7 @@ def hits(top, shard="1/1", fights=2):
                     left += hp.get(c.name, 0) / fights
                     dead += not won
             rows.append(dict(name=name, zone=zone, level=lv, spec=spec, bite=bite, turns=turns, left=left, dead=dead / fights, boss=bool(getattr(foe, "is_boss", False))))
-    Path(f"/tmp/hits_{a}.json").write_text(json.dumps(rows))
+    Path(f"/tmp/hits_{a}.json").write_text(json.dumps(rows), encoding="utf-8")
     hits_say(rows, top)
 
 

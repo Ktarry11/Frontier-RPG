@@ -223,7 +223,6 @@ TOPICS = {
     "ub_the_big_slow_one": {
         "look": ("Look up.", "It's dark, and it's long, and it's flat at both ends. It's going very slowly, and it's going dead straight. There's weed on its belly. There's one yellow light at the back of it, and somebody's put a kettle next to the light."),
         "a_croc": ("\"It's the crocolisk with one eye.\"", "I did wonder. But he wriggles, that one, he never goes straight. And he's not flat at the front, he's all teeth at the front. And what would he want with a kettle?"),
-        "a_shoal": ("\"It's the silver shoal.\"", "It's not silver, dear. And did it turn left? They always turn left."),
         "the_shadow": ("\"It's the barge.\"", "It can't be, it's only Thursday... Is there a kettle? There is! Oh, then it's the barge. He's got the kettle on. Well, that's two days late, that is, or it's five days early.\n\nNow I've got to ring, and I ring once for a fish, twice for a croc, three times for the barge, and four if it's stopped."),
         "ring_one": ("\"Ring it once.\"", "That's for a fish! They'd all come out with frying pans."),
         "ring_four": ("\"Ring it four times.\"", "It hasn't stopped, has it? No, there it goes. If I rang four then the captain would have her boots on."),

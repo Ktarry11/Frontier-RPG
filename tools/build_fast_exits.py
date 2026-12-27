@@ -16,7 +16,7 @@ For each hidden layer and deep frontier:
     standing on;
   * the DESTINATION is the open-world tile in front of the door the whole dungeon is entered by (walking up the
     parents until a map that the open world leads into).
-Written into data/world/hidden_zones.json as "fast_exit". It prints counts only: Kyle wants to find these places
+Written into data/world/hidden_zones.json as "fast_exit". MYTHIC WINGS get one too (26 Dec 2026), in data/world/wing_exits.json. It prints counts only: Kyle wants to find these places
 himself, so nothing here says where they are.
 """
 import argparse
@@ -31,6 +31,7 @@ os.environ.setdefault("SDL_AUDIODRIVER", "dummy")
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 PATH = ROOT / "data/world/hidden_zones.json"
+WINGS = ROOT / "data/world/wing_exits.json"
 
 
 def load_world():
@@ -110,7 +111,9 @@ def main():
         return None
 
     made = skipped = 0
-    for name, info in sorted(reg.items()):
+    from world.mythic import WINGS as RUNS
+    wings = {w["zone"]: {"kind": "layer", "parent": run} for run, w in RUNS.items() if w["zone"] not in reg}
+    for name, info in sorted({**reg, **wings}.items()):
         deep = info.get("kind") == "layer" or (info.get("kind") == "frontier"
                                               and info.get("frontier_type", "deep") == "deep")
         if not deep or name not in tiles:
@@ -121,6 +124,7 @@ def main():
         entry = next(iter(links.get(name, {})), None)      # the way back up, inside this map
         if boss is None or door is None:
             skipped += 1
+            print("   no boss or no front door:", len(name)) if name in reg else print("   no boss or no front door:", name)
             continue
         start = next(((boss[0] + dx, boss[1] + dy) for r in range(4) for dx in range(-r, r + 1)
                       for dy in range(-r, r + 1) if 0 <= boss[0] + dx < t.width and 0 <= boss[1] + dy < t.height
@@ -148,7 +152,9 @@ def main():
                 print("  ", n, i.get("kind"), i.get("parent"), "->", i["fast_exit"])
     if a.apply and made:
         PATH.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-        print(f"wrote {PATH.relative_to(ROOT)}")
+        WINGS.write_text(json.dumps({"_about": "The way out past each mythic wing's last boss: [x, y, zone, x, y]. Written by tools/build_fast_exits.py.",
+                                     "exits": {n: i["fast_exit"] for n, i in sorted(wings.items()) if i.get("fast_exit")}}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+        print(f"wrote {PATH.relative_to(ROOT)} and {WINGS.relative_to(ROOT)}")
     return 0 if not skipped else 1
 
 

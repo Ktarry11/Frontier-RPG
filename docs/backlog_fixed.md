@@ -8,6 +8,22 @@ seems broken again, the guard named beside it is the first place to look.
 Secrets stay counts and names only here too.
 
 
+## 26 Dec 2026 (eighteen checks that had been failing)
+
+| What | How |
+|---|---|
+| Barnaby Coldbyre, the clerk in Booty Bay who starts The Hush off, was placed off the edge of the map, so nobody could hand the quest in to him | On the wharf at (63, 33) |
+| No quick way out past the last boss of 58 dungeons with a mythic wing | `tools/build_fast_exits.py` does the wings too (`data/world/wing_exits.json`). Guard: `qa_dungeon_fast_exits` |
+| Tideweaver healers gave their party no Mana | Tidebond gives health and Mana. Guard: `qa_long_party_buffs` |
+| Two trainers taught trades that don't exist | Post Office in the snow globe teaches Tailoring, and the wishing well's clerk teaches Enchanting. Guard: `qa_profession_trainers` |
+| 15 smiths had no piece of their own to sell | `tools/build_shop_uniques.py --write`. Guard: `qa_shops` |
+| Four elixirs had no picture, and three gems and a herb had a square behind them | `tools/tint_missing_consumable_icons.py`. Guards: `qa_item_icons_present`, `qa_gems_from_ore`, `qa_gather_icons_clean` |
+| Six people stood under a building's roof | Moved. Guard: `qa_npcs_clear_of_props` |
+| Three quest items dropped too seldom for how many were wanted | 75%. Guard: `qa_hunting_and_quest_drops` |
+| Fourteen zones' fishing pools were the default ones | Chosen. Guard: `qa_fishing_pools` |
+| The Big Slow One's questions ran into the Close button | One question fewer. Guard: `qa_dialogue_layout` |
+| Six checks that were wrong about the game | Put right: recruits in dungeons, Atlas's cave, Storied trinkets, the old quest log's layout |
+
 ## 26 Dec 2026 (The Round Road, and mythics that go past 73)
 
 - **The Round Road** (Prestige 1, levels 22 to 25): the zone, its town Number One, 23 quests, The Eighty-Eighth with its heroic, two caves, 20 Storied things, and a mythic wing (The Other Way Round) with two bosses. Everything in it came from art that we already had, and four sheets of its own.
