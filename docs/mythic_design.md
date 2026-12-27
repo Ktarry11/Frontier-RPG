@@ -11,7 +11,7 @@ A mythic run is a heroic run with more on top, so everything that asks `world/he
 | Where | every dungeon | all one hundred and two that have a heroic, bar the hidden places, which never get a wing |
 | Opens | level 60 | once the account's beaten that dungeon's last boss on heroic (the one with its heroic-only item) |
 | How often | once a market day | once a market day, counted apart from the heroic |
-| Bosses drop | item level 66 to 69, blue | item level 73, all epic, and the card says **Mythic** in bold green |
+| Bosses drop | item level 66 to 69, blue | item level 73 (76 to 82 on a key), all epic, and the card says **Mythic** in bold green |
 | Trash and side chests | 63 | 70 |
 | Money | 5 Frontier Marks a boss | 5 Frontier Crowns a boss, and the Marks |
 | Bosses | their heroic fight | the same with one new ability each, and two more in the wing |
@@ -127,6 +127,12 @@ Each opens off the old map by a door that's there on every run and shut on all b
 | The Tide-Spire | The Harbor Book | Scribe Vezhari, Who Can Read Some of It; The Harbormaster |
 | The Cut | The Slow Room | The Runner, Nearly There; What the Salt Has Kept |
 | The Eighty-Eighth (+1) | The Other Way Round | The Man Who Turned Round; The Road, Coming the Other Way |
+| The Crown (+1) | The Next One Along | The Gardener's Shadow; The Seed, Which Has Its Own Ideas |
+| The Well of Embers (+1) | The Other Noon | Your Own Two Feet; The Sun, From Behind |
+| The Vat House (+1) | The Fulling Room | The Fuller, Who Gets Everything Clean; Plain Linen |
+| The Long Bone (+1) | The Dream | The Hand That's Still Holding On; What He's Dreaming About |
+| Full Fathom Five (+1) | The Sea-Change | The Whirl, Let Go; Something Rich and Strange |
+| Evensong (+1) | The Stair | The Very Bottom Step; The Last Step but One |
 
 ## Affixes
 One from each of three lists, picked by the market day's number (`affixes_of`), so everybody's are the same. They're the Unmapped's own (`world/unmapped/affixes.py`) and run on its rule. The
@@ -155,7 +161,7 @@ have M+1 as base". So a dungeon that waits for a prestige (`world/zone_gates.ZON
 
 The levels are `PRESTIGE_PAYS` in `world/heroic.py` and `PLUS_ITEM_LEVEL` in `world/mythic.py`. The strength is in `data/balance/monster_difficulty.json`: "prestige" for the heroics, "mythic_plus" by key level.
 
-The rest of Mythic+ comes later: "M+n won't fully come out until T1.5". What keeps it in step:
+Keys +2, +3 and +4 work in every dungeon now (`docs/mythic_keys.md`). The rest of Mythic+ comes later: "M+n won't fully come out until T1.5". What keeps it in step:
 1. Every boss is fitted to the same win rate WITHOUT the "mythic_plus" row (`mythic_bosses.json`, `mythic_wings.json`). That's the shared starting line. Never fit a key level into a boss's own number.
 2. A key level's strength is one row for every dungeon, so a +1 is a +1 everywhere.
 3. What +2 and up pay waits for T1.5. The T1 raids go up to 78 on normal, and to 87 on Unbound (`docs/raid_tiers_brief.md`).
