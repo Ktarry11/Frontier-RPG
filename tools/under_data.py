@@ -105,7 +105,7 @@ LORE = {
     "The One at the Back": "There's always one who goes last, so that nobody gets left. It counts them. It's counted them all the way down, and it's found that there are a good many more than there ought to be.",
 }
 TOWN = dict(
-    map=TW, inn="wbw_innkeeper", trainers={"wbw_runner": ["skinning", "leatherworking"], "wbw_stars": ["inscription"], "wbw_tauren": ["herbalism"], "wbw_orc": ["mining"]},
+    map=TW, inn="wbw_innkeeper", trainers={"wbw_runner": ["skinning", "leatherworking"], "wbw_stars": ["enchanting"], "wbw_tauren": ["herbalism"], "wbw_orc": ["mining"]},
     box=("mailbox_wbw_innkeeper", (112, 110), "assets/tiles/market/props/mailbox_orc.png", "It's a mailbox, and it's bolted to the ground at the wrong end. You drop your letter in, and you can hear it falling for a good while."),
     vendors={
         "wbw_innkeeper": ("Innkeeper Zainab Yusuf", "human", "female", 32, "down", 38, False, ["meal_kodo_ribs", "drink_birch_wine", "spiced_stew", "cook_flour", "cook_honey", "cook_water", "salt"],

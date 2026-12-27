@@ -146,7 +146,7 @@ def main():
             random.seed(3)
             normal = get_fixed_boss_loot_all("Lord Pythas")
             random.seed(3)
-            hero = get_fixed_boss_loot_all("Lord Pythas", heroic_ilvl=H.ITEM_LEVEL)
+            hero = get_fixed_boss_loot_all("Lord Pythas", heroic_ilvl=H.ITEM_LEVEL, raid_tier="normal")        # the way a fight asks
             for a, b in zip(normal, hero):
                 check(a.name == b.name, f"the heroic drop changed its name: {a.name} -> {b.name}")
                 check(b.item_level == H.ITEM_LEVEL and b.required_level <= H.WORN_AT,

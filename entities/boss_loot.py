@@ -296,7 +296,7 @@ def get_fixed_boss_loot_all(boss_name, heroic_ilvl=None, raid_tier=None):
 
 def _heroic(item_def, heroic_ilvl, raid_tier=None):
     """In a heroic (world/heroic.py) a boss drops the same item, rebuilt at the heroic level."""
-    if raid_tier:                                   # one of a raid's four difficulties (world/raid_tiers.py)
+    if raid_tier and raid_tier != "normal":         # one of a raid's four difficulties (world/raid_tiers.py)
         from world.raid_tiers import tier_def
         return tier_def(item_def, raid_tier)
     if not heroic_ilvl:

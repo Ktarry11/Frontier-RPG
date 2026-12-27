@@ -49,6 +49,9 @@ def main():
     # ...and a dungeon's own material, off its creatures' drop rows (Dire Maul's Unfaded Gilt)
     rows = json.loads((ROOT / "data/creatures/quest_drops.json").read_text(encoding="utf-8"))["drops"]
     sea |= {d["item_id"] for v in rows.values() for d in v if d.get("category") == "material" and d["item_id"] in mob}
+    # ...and the harder raids' embers, which their own code gives out (world/raid_craft.py)
+    from world.raid_craft import EMBER
+    raid_mats |= set(EMBER.values())
     elsewhere = {k for k in mob if k in sea or (k in raid_mats and mob[k].get("source") == "raid")}
     if len(drops) < 48 or set(mob) - elsewhere != set(drops):
         bad.append(f"{len(mob)} mob_reagent materials ({len(elsewhere)} from the sea's table or a raid) and "

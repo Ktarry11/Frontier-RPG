@@ -110,7 +110,7 @@ LORE = {
     "What Cracks the Knuckles": "You'll hear it at night from Brow, five of them, one after another. People say, 'There goes Himself,' and they turn over. It's a small hand that lives inside of a very big one, and it's never been able to leave them alone.",
 }
 TOWN = dict(
-    map=TW, inn="bnc_innkeeper", trainers={"bnc_carver": ["jewelcrafting"], "bnc_orc": ["mining"], "bnc_undead": ["first_aid"], "bnc_tauren": ["skinning", "leatherworking"]},
+    map=TW, inn="bnc_innkeeper", trainers={"bnc_carver": ["jewelcrafting"], "bnc_orc": ["mining"], "bnc_undead": ["alchemy"], "bnc_tauren": ["skinning", "leatherworking"]},
     box=("mailbox_bnc_innkeeper", (58, 45), "assets/tiles/market/props/mailbox_orc.png", "It's a mailbox made out of a small bone. You put your letter in at the end. The postman says good morning to the wall when he empties it, and so does everybody."),
     vendors={
         "bnc_innkeeper": ("Innkeeper Yolanda Brightwater", "human", "female", 35, "down", 48, False, ["meal_saltback_roast", "drink_deepwell_cordial", "hunters_brace_platter", "cook_flour", "cook_honey", "cook_water", "salt"],
