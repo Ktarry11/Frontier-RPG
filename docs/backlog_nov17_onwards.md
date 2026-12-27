@@ -73,8 +73,6 @@ Five things, his words in short. Auto-Battle, the dungeon finder, the mail, Pres
 
 ## 6. Found by the full QA sweep (24 Dec 2026: all 361 checks, one at a time)
 325 passed and 36 failed. What was fixed is on `docs/backlog_fixed.md`. Still open:
-- **Silverpine: 69% of quests come from town**, one point under the floor (`qa_quest_hubs`).
-- **The "????" faction has no cloth piece for a spirit tank** (`qa_unnamed_faction`). Its seller isn't in the game yet.
 - **The Tideweaver healer gives its party no mana**, unlike every other healing class (`qa_long_party_buffs`). Kyle's
   call: Tidebond gives health per turn, on purpose.
 - **About 390 sets of low-level items still share stats under different names**, nearly all under item level 23, where
