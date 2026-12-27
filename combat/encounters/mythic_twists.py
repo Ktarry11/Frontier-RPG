@@ -487,6 +487,13 @@ TWISTS = {
     "The Anchor Nobody Weighed": _soak("Hits the Bottom", first=6),
     "The Last Wet Fathom": _slow("Up to Your Chin", dispel="magic", school="frost", first=4),
     "The Light at the Bottom": _doom("You Looked at It", first=4),
+    # ---------------------------------------------------------------- the Warmworks
+    "Foreman Nix Brisk, Paid by the Ton": _vuln("Stood You in the Wrong Place", first=5),
+    "The Big Shovel": _slow("Up to Your Knees in It", dispel="magic", school="fire", first=5),
+    "The White That Got In": _doom("Going Numb", dispel="magic", school="frost", first=5),
+    "Madam Merrick, Who Owns the Warm": _steal("Has It Off You", first=5),
+    "What They Pressed": _spread("Won't Wash Off", dispel="magic", school="fire", first=4),
+    "The Knock": _hold("Shaken Off Your Feet", school="nature", first=5),
     # ---------------------------------------------------------------- the Well of Embers
     "The Hand Over the Fire": _vuln("Holds You Up to the Light", school="shadow", first=5),
     "Sergeant Ruk, Still at His Post": _hold("Halt Where You Are", first=5),

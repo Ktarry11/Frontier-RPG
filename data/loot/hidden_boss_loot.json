@@ -11962,12 +11962,16 @@
       "flavor_text": "It's been polished by the wind every day for a hundred years.",
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "strength": 11,
-        "agility": 11
+        "strength": 9,
+        "agility": 9
       },
       "weapon_damage_min": 60,
       "weapon_damage_max": 81,
-      "attack_speed": 2.4
+      "attack_speed": 2.4,
+      "secondary_stats": {
+        "crit_chance_physical": 5,
+        "haste": 5
+      }
     },
     {
       "name": "Oilskin of the Middle Watch",

@@ -58,11 +58,13 @@ ZONE_MIN_PRESTIGE = {
     "Malachar": 1, "Full Fathom Five": 1, "The Air Pocket": 1, "The Swim-Through": 1,          # docs/petrified_sea_brief.md
     "Vespermere": 5, "Evensong": 5, "The Attic": 5, "The Font": 5,          # docs/drowned_cathedral_brief.md
     "Ossara": 5, "The Long Bone": 5, "The Ear": 5, "The Knuckle": 5,          # docs/bone_country_brief.md
+    "Erythra": 5, "The Warmworks": 5, "The Long Flue": 5, "The Cold Cellar": 5,          # docs/erythra_brief.md
     "Nadir": 5, "The Well of Embers": 5, "The Deepest Well": 5, "The Kodo Road": 5,          # docs/world_below_brief.md
 }
 
 #: what you're told at the door until then: what it looks like, and then what to do about it
 _PRESTIGE_REFUSALS = {
+    "Erythra": "There are two old tusks standing up against the cliff, gray and pitted, and there's a gap in the rock behind them. You go in as far as you can, and it stops. There's a warm draft coming from somewhere, and a bit of something red has blown in and melted on your sleeve. It might be different for somebody who's started again as often as you'd need to. (Opens at prestige {n}.)",
     "Nadir": "It's an old well with a good rope. You climb down for a while, and your boots touch the bottom, and it's dry. You put your hand on the ground. You could swear that somebody'd just put theirs up against it. It might be different for somebody who's started again as often as you'd need to. (Opens at prestige {n}.)",
     "Ossara": "There are two white tusks coming up out of the sand, and they meet at the top. You go in under them, and there's some more sand. You've got a feeling, though, as if you'd just walked past somebody asleep. It might be different for somebody who's started again as often as you'd need to. (Opens at prestige {n}.)",
     "Vespermere": "It's a rowing boat, tied up on the mud, with a lantern in the bow. You get in, and you row right out to the middle, and you look over the side. It's black, and there's nothing down there, and after a while you row back. It might be different for somebody who's started again as often as you'd need to. (Opens at prestige {n}.)",
@@ -74,6 +76,7 @@ _PRESTIGE_REFUSALS = {
 
 #: Where a player who is in a gated zone without the level for it (prestige) is put: outside its front door.
 ZONE_FALLBACK = {
+    **{z: ("The Undelivered", 148, 16) for z in ("Erythra", "The Warmworks", "The Long Flue", "The Cold Cellar")},
     **{z: ("Central Barrens", 176, 136) for z in ("Nadir", "The Well of Embers", "The Deepest Well", "The Kodo Road")},
     **{z: ("The Abyssal Sands", 156, 140) for z in ("Ossara", "The Long Bone", "The Ear", "The Knuckle")},
     **{z: ("Eastern Plaguelands East", 80, 59) for z in ("Vespermere", "Evensong", "The Attic", "The Font")},

@@ -30,6 +30,7 @@ CREATURES = {
     "white_wolf": ("ps_dire_wolf", WHITE, .2), "white_walker": ("cs_shard_elemental_dim", WHITE, .3), "white_stag": ("pl_blighted_stag", WHITE, .15), "shoveller": ("cs_worker_golem", SOOT, .4),
     "rare_fox": ("ud_rare_fox", WHITE, .35), "rare_bear": ("ps_cave_bear", DEEP, .25), "rare_engine": ("cs_hauling_golem", RUST, .35),
     "boss_shovel": ("st_venture_shredder", SOOT, .4), "boss_white": ("sf_hoarfrost_stalker", WHITE, .5), "boss_pressed": ("bn_boss_red", RED, .3), "boss_knock": ("sk_lightning_elemental", ((10, 14, 40), (70, 120, 236), (236, 246, 255)), .45), "boss_soot": ("cs_mist_prowler", SOOT, .15), "boss_january": ("ps_boss_mammoth_matriarch", WHITE, .3),
+    "boss_foreman": ("st_venture_foreman", ((40, 12, 12), (150, 62, 50), (250, 206, 170)), .55), "boss_madam": ("scholo_boss_noble_lady", ((40, 6, 14), (176, 40, 48), (255, 214, 198)), .35), "presser": ("kw_oil_miner", ((36, 14, 14), (136, 74, 62), (244, 210, 186)), .4), "soot_moth": ("cs_lantern_moth", SOOT, .15), "soot_mole": ("ud_sky_mole", SOOT, .15),
     "wing_flake": ("cs_rare_squallmother", ROSE, .2), "wing_quiet": ("cv_boss_last_wave", WHITE, .2), "wing_still": ("wt_gust_elemental", ROSE, .25),
 }
 DOORS = {"way": ("ent_gate_kodo_tusks", IRON, .1), "works": ("ent_wailing_maw", DEEP, .35), "flue": ("ent_exit_wishing_well", SOOT, .3), "cellar": ("ent_sinkhole_stairs", WHITE, .3)}

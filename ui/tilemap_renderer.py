@@ -2115,7 +2115,8 @@ class TilemapRenderer:
     def _draw_particles(self, screen, viewport_rect, tilemap):
         """tilemap.particles = {"sprites": ["p_leaf_maple", ...], "count": 16, "size": 0.6, "fall": 40, "wind": 18,
         "sway": 26, "spin": 90}: things drifting down the screen (leaves, petals, snow, motes). Sizes in tiles, speeds
-        in pixels a second. Screen-space, so they read as weather in the air above you."""
+        in pixels a second. Screen-space, so they read as weather in the air above you. "beat": 3.2 makes it fall in pulses that many
+        seconds apart, and "hold": (150, 8) hangs it all still in the air for eight seconds in every hundred and fifty."""
         import math
         import random
         import time
@@ -2145,6 +2146,12 @@ class TilemapRenderer:
         st["t"] = now
         fall, wind, sway = cfg.get("fall", 40.0), cfg.get("wind", 18.0), cfg.get("sway", 26.0)
         spin = cfg.get("spin", 90.0)
+        if cfg.get("beat"):                                 # it comes down in beats, and "hold": (every, for how long) it stops where it is
+            every, lasts = cfg.get("hold", (0, 0))
+            if every and now % every < lasts:
+                dt = 0.0
+                now -= now % every
+            fall *= 0.12 + 1.76 * math.sin(math.pi * now / cfg["beat"]) ** 4
         for p in st["parts"]:
             p[2] += dt * 1.3 * p[3]
             p[0] += (wind + math.sin(p[2]) * sway) * dt * p[3]

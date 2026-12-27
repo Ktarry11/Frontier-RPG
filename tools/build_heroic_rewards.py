@@ -644,6 +644,8 @@ ICON_PINS = {"hb_hand_of_the_queen": "gear_inv_gauntlets_15", "hb_admirals_long_
 SEA_ICON = {"The Heart Below": "gear_epic_hx_hide_of_the_oldest_herd"}
 
 HEROIC_ONLY = {
+    "What They Pressed": ("ery_warm_side_of_the_bed", "Warm Side of the Bed", "back", "armor", None, "bulwark",
+                          "It was never quite big enough for the two of them. Neither of them ever said so.", "gear_epic_warm_side_of_the_bed"),
     "The Khan Underfoot": ("wbw_candle_from_below", "Candle, From Below", "off_hand", "armor", None, "high_healer",
                           "It burns blue on this side. On the other side somebody's reading by it, and they've got to a good bit.", "gear_epic_candle_from_below"),
     "What's Making Him Better": ("bnc_ring_that_tells_the_weather", "Ring That Tells the Weather", "ring", "armor", None, "rogue_crit",

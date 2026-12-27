@@ -121,3 +121,32 @@ NOTES ON THE REGIONS
 - Under the Drag: a long lamplit cavern street seen as if the roof were off.
 - The Red Court: black stone with crimson petals of ground turning round a red heart, like a rose.
 ```
+
+## The Far Shores, the sea (attach `far_shores_base.png`, then `far_shores_named.png`)
+
+Kyle, 27 Dec 2026: "What about the farshore". The other half of the Far Shores is the Unwound Hours.
+
+```
+Repaint the FIRST attached image as a finished hand-painted fantasy world map, seen from straight above, in the style of a classic painted MMO world map. This one is the bottom of the SEA. It's a rough layout that I made by laying game maps side by side, and I want it turned into one beautiful, seamless underwater painting.
+
+KEEP THE LAYOUT EXACTLY. Same picture shape (2048 x 1991, nearly square), and every region in the same place at the same size, because the game puts markers on top of it. Don't move, resize, add or leave out any region. The SECOND attached image is the same layout with each region's name written on it. It's only there so that you can follow the notes below. Don't paint any of that lettering.
+
+THE IDEA: it's one enormous undersea mountainside that starts in sunshine at the top left and goes down, step by step, into total darkness at the bottom right. You should be able to feel the depth. The top left is bright turquoise with sunbeams coming down through it. The middle is rich blue. The bottom right is nearly black, and the only light there comes from things that glow.
+
+WHAT TO CHANGE
+- The regions look like separate rectangles. Lose every rectangle and every straight edge. Join them with natural sea floor: sand slopes, coral shelves, kelp thinning out, cliffs, ledges and landslides, always going downhill toward the bottom right.
+- The gray-blue patches inside the regions are open water over a drop. Paint them as deep blue water with the next ledge showing faintly below.
+- The big empty corners are open ocean. In the top right, paint clear blue water with long shafts of sunlight, faint shoals of fish and a pair of very distant whales. In the bottom left, paint a dark abyssal plain with low seamounts and ridges fading out of sight. Nothing man-made in either.
+- The big shapes inside the regions (the ring island, the fingers of reef, the fan, the ledges) are real places. Keep each one recognizable.
+
+STYLE: rich painterly underwater terrain, relief shading so that ledges, cliffs and trenches read clearly, soft drifting light, deep color. It has to look good when it's shrunk to a third of its size.
+
+NO text, letters, labels, numbers, icons, markers, compass, legend, frame, border or parchment edge anywhere.
+
+NOTES ON THE REGIONS, from the top down
+- PEARLWATCH is the only dry land on the map: a small sandy ring-shaped island with a harbor and wooden piers in the middle of it, palms, and white surf all round.
+- THE SHALLOWS: the Pearl Lagoon is pale sand in bright water, with green seagrass and coral heads. The Outer Reef is five long fingers of living coral reaching out to the right, with deep water between them.
+- THE KELP FOREST: the Sunlit Canopy is round golden-green mats of kelp seen from above. Bellmoor is a small town of clearings in the kelp. The Kelp Halls is a dense green forest with walls of tall golden kelp winding through it like a maze. The Holdfasts is the dark forest floor, with giant golden root-knots.
+- THE DEEP CORAL: the Reef Wall is a cliff of living blue coral, falling away in four long ledges, one under another. The Coral Gardens is a wide pale blue terrace with pink and violet coral growing in planted rows. Tidelight is a shining underwater city laid out like an open scallop shell, with bright white ribs. The Brine Marches is a dark blue plain cut across by two trenches, with brine pools and a gold-pillared avenue.
+- THE ABYSS: the Glow Plains is a black plain covered in glowing blue and cyan life, with smoking vents. Lastglow is a tiny outpost with one bright cyan lamp, and huge pale ribs standing round it. The Lantern Trench, at the very bottom, is a black canyon with narrow ledges zigzagging down into it, lit by a few small lonely lights.
+```

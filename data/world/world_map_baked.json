@@ -997,6 +997,13 @@
        "via": "Ratchet"
       },
       {
+       "to": "Pearlwatch",
+       "x": 285,
+       "y": 270,
+       "continent": "far_shores",
+       "via": "Ratchet"
+      },
+      {
        "to": "Southern Stranglethorn",
        "x": 285,
        "y": 270,
@@ -2216,6 +2223,13 @@
        "x": 14,
        "y": 60,
        "continent": "kalimdor",
+       "via": "Ratchet"
+      },
+      {
+       "to": "Pearlwatch",
+       "x": 14,
+       "y": 60,
+       "continent": "far_shores",
        "via": "Ratchet"
       },
       {
@@ -3916,6 +3930,13 @@
        "x": 100,
        "y": 3,
        "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Pearlwatch",
+       "x": 36,
+       "y": 150,
+       "continent": "far_shores",
+       "via": "Booty Bay"
       }
      ]
     },
@@ -4207,6 +4228,13 @@
        "x": 24,
        "y": 50,
        "continent": "kalimdor",
+       "via": "Ratchet"
+      },
+      {
+       "to": "Pearlwatch",
+       "x": 24,
+       "y": 50,
+       "continent": "far_shores",
        "via": "Ratchet"
       },
       {
@@ -4788,6 +4816,12 @@
        "x": 112,
        "y": 144,
        "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Erythra",
+       "x": 148,
+       "y": 12,
+       "continent": "eastern_kingdoms"
       }
      ]
     },
@@ -5033,6 +5067,43 @@
        "to": "Eastern Plaguelands East",
        "x": 116,
        "y": 213,
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "Erythra": {
+     "w": 214,
+     "h": 180,
+     "levels": [
+      27,
+      30
+     ],
+     "thumb": "erythra.png",
+     "ways": [
+      {
+       "to": "The Cold Cellar",
+       "x": 26,
+       "y": 30,
+       "kind": "cave"
+      },
+      {
+       "to": "The Warmworks",
+       "x": 176,
+       "y": 112,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Long Flue",
+       "x": 186,
+       "y": 38,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Undelivered",
+       "x": 106,
+       "y": 176,
        "continent": "eastern_kingdoms"
       }
      ]
@@ -6911,6 +6982,411 @@
      ]
     }
    }
+  },
+  "far_shores": {
+   "zones": {
+    "Pearlwatch": {
+     "w": 128,
+     "h": 100,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "pearlwatch.png",
+     "ways": [
+      {
+       "to": "Booty Bay",
+       "x": 2,
+       "y": 52,
+       "kind": "crossing",
+       "continent": "eastern_kingdoms"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Pearl Lagoon",
+       "x": 70,
+       "y": 52,
+       "continent": "far_shores"
+      },
+      {
+       "to": "Southern Stranglethorn",
+       "x": 2,
+       "y": 52,
+       "continent": "eastern_kingdoms",
+       "via": "Booty Bay"
+      }
+     ]
+    },
+    "The Pearl Lagoon": {
+     "w": 140,
+     "h": 110,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "the_pearl_lagoon.png",
+     "ways": [
+      {
+       "to": "The Humming Hole",
+       "x": 104,
+       "y": 33,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Pearlwatch",
+       "x": 70,
+       "y": 52,
+       "continent": "far_shores"
+      },
+      {
+       "to": "The Outer Reef",
+       "x": 138,
+       "y": 56,
+       "continent": "far_shores"
+      }
+     ]
+    },
+    "The Outer Reef": {
+     "w": 160,
+     "h": 120,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "the_outer_reef.png",
+     "ways": [
+      {
+       "to": "The Drowned Fleet",
+       "x": 24,
+       "y": 100,
+       "kind": "dungeon"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Pearl Lagoon",
+       "x": 1,
+       "y": 60,
+       "continent": "far_shores"
+      },
+      {
+       "to": "The Sunlit Canopy",
+       "x": 130,
+       "y": 62,
+       "continent": "far_shores"
+      }
+     ]
+    },
+    "The Sunlit Canopy": {
+     "w": 150,
+     "h": 120,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "the_sunlit_canopy.png",
+     "ways": [
+      {
+       "to": "The Bladder Grotto",
+       "x": 69,
+       "y": 29,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Outer Reef",
+       "x": 1,
+       "y": 60,
+       "continent": "far_shores"
+      },
+      {
+       "to": "Bellmoor",
+       "x": 12,
+       "y": 44,
+       "continent": "far_shores"
+      },
+      {
+       "to": "The Kelp Halls",
+       "x": 118,
+       "y": 116,
+       "continent": "far_shores"
+      }
+     ]
+    },
+    "Bellmoor": {
+     "w": 110,
+     "h": 84,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "bellmoor.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "The Sunlit Canopy",
+       "x": 55,
+       "y": 82,
+       "continent": "far_shores"
+      }
+     ]
+    },
+    "The Kelp Halls": {
+     "w": 160,
+     "h": 120,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "the_kelp_halls.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "The Sunlit Canopy",
+       "x": 24,
+       "y": 1,
+       "continent": "far_shores"
+      },
+      {
+       "to": "The Holdfasts",
+       "x": 70,
+       "y": 118,
+       "continent": "far_shores"
+      }
+     ]
+    },
+    "The Holdfasts": {
+     "w": 150,
+     "h": 120,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "the_holdfasts.png",
+     "ways": [
+      {
+       "to": "The Tide-Spire",
+       "x": 126,
+       "y": 34,
+       "kind": "dungeon"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Kelp Halls",
+       "x": 40,
+       "y": 1,
+       "continent": "far_shores"
+      },
+      {
+       "to": "The Reef Wall",
+       "x": 100,
+       "y": 110,
+       "continent": "far_shores"
+      }
+     ]
+    },
+    "The Reef Wall": {
+     "w": 160,
+     "h": 130,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "the_reef_wall.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "The Brine Marches",
+       "x": 60,
+       "y": 128,
+       "continent": "far_shores"
+      },
+      {
+       "to": "The Holdfasts",
+       "x": 80,
+       "y": 1,
+       "continent": "far_shores"
+      },
+      {
+       "to": "The Coral Gardens",
+       "x": 158,
+       "y": 108,
+       "continent": "far_shores"
+      }
+     ]
+    },
+    "The Coral Gardens": {
+     "w": 150,
+     "h": 120,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "the_coral_gardens.png",
+     "ways": [
+      {
+       "to": "The Pale Meander",
+       "x": 127,
+       "y": 97,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Reef Wall",
+       "x": 1,
+       "y": 60,
+       "continent": "far_shores"
+      },
+      {
+       "to": "Tidelight",
+       "x": 84,
+       "y": 46,
+       "continent": "far_shores"
+      },
+      {
+       "to": "The Glow Plains",
+       "x": 146,
+       "y": 88,
+       "continent": "far_shores"
+      }
+     ]
+    },
+    "Tidelight": {
+     "w": 120,
+     "h": 90,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "tidelight.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "The Coral Gardens",
+       "x": 60,
+       "y": 88,
+       "continent": "far_shores"
+      }
+     ]
+    },
+    "The Brine Marches": {
+     "w": 160,
+     "h": 120,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "the_brine_marches.png",
+     "ways": [
+      {
+       "to": "The Coral Throne",
+       "x": 80,
+       "y": 116,
+       "kind": "dungeon"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Reef Wall",
+       "x": 60,
+       "y": 1,
+       "continent": "far_shores"
+      }
+     ]
+    },
+    "The Glow Plains": {
+     "w": 170,
+     "h": 130,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "the_glow_plains.png",
+     "ways": [
+      {
+       "to": "The Black Chimneys",
+       "x": 158,
+       "y": 22,
+       "kind": "dungeon"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Coral Gardens",
+       "x": 60,
+       "y": 1,
+       "continent": "far_shores"
+      },
+      {
+       "to": "Lastglow",
+       "x": 90,
+       "y": 12,
+       "continent": "far_shores"
+      },
+      {
+       "to": "The Lantern Trench",
+       "x": 110,
+       "y": 128,
+       "continent": "far_shores"
+      }
+     ]
+    },
+    "Lastglow": {
+     "w": 100,
+     "h": 80,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "lastglow.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "The Glow Plains",
+       "x": 50,
+       "y": 1,
+       "continent": "far_shores"
+      }
+     ]
+    },
+    "The Lantern Trench": {
+     "w": 140,
+     "h": 150,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "the_lantern_trench.png",
+     "ways": [
+      {
+       "to": "The Drowned Lantern",
+       "x": 70,
+       "y": 148,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Whale Fall",
+       "x": 87,
+       "y": 105,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Glow Plains",
+       "x": 70,
+       "y": 1,
+       "continent": "far_shores"
+      }
+     ]
+    }
+   }
   }
  },
  "opens_off": {
@@ -7346,6 +7822,24 @@
    "y": 117,
    "continent": "kalimdor"
   },
+  "The Cold Cellar": {
+   "zone": "Erythra",
+   "x": 26,
+   "y": 30,
+   "continent": "eastern_kingdoms"
+  },
+  "The Warmworks": {
+   "zone": "Erythra",
+   "x": 176,
+   "y": 112,
+   "continent": "eastern_kingdoms"
+  },
+  "The Long Flue": {
+   "zone": "Erythra",
+   "x": 186,
+   "y": 38,
+   "continent": "eastern_kingdoms"
+  },
   "Shadowpine Altar": {
    "zone": "Fenris Isle",
    "x": 30,
@@ -7406,6 +7900,42 @@
    "y": 146,
    "continent": "eastern_kingdoms"
   },
+  "The Ochre Pit": {
+   "zone": "Madderfell",
+   "x": 12,
+   "y": 90,
+   "continent": "kalimdor"
+  },
+  "The Vat House": {
+   "zone": "Madderfell",
+   "x": 112,
+   "y": 78,
+   "continent": "kalimdor"
+  },
+  "The Hare Warren": {
+   "zone": "Madderfell",
+   "x": 204,
+   "y": 190,
+   "continent": "kalimdor"
+  },
+  "Full Fathom Five": {
+   "zone": "Malachar",
+   "x": 122,
+   "y": 50,
+   "continent": "kalimdor"
+  },
+  "The Air Pocket": {
+   "zone": "Malachar",
+   "x": 220,
+   "y": 22,
+   "continent": "kalimdor"
+  },
+  "The Swim-Through": {
+   "zone": "Malachar",
+   "x": 222,
+   "y": 118,
+   "continent": "kalimdor"
+  },
   "The Barrow Dens": {
    "zone": "Moonglade",
    "x": 30,
@@ -7428,6 +7958,24 @@
    "zone": "Moonglade",
    "x": 156,
    "y": 169,
+   "continent": "kalimdor"
+  },
+  "The Kodo Road": {
+   "zone": "Nadir",
+   "x": 78,
+   "y": 84,
+   "continent": "kalimdor"
+  },
+  "The Well of Embers": {
+   "zone": "Nadir",
+   "x": 182,
+   "y": 178,
+   "continent": "kalimdor"
+  },
+  "The Deepest Well": {
+   "zone": "Nadir",
+   "x": 212,
+   "y": 30,
    "continent": "kalimdor"
   },
   "The Survivors' Cave": {
@@ -7483,6 +8031,30 @@
    "x": 34,
    "y": 184,
    "continent": "kalimdor"
+  },
+  "The Ear": {
+   "zone": "Ossara",
+   "x": 80,
+   "y": 44,
+   "continent": "kalimdor"
+  },
+  "The Knuckle": {
+   "zone": "Ossara",
+   "x": 134,
+   "y": 154,
+   "continent": "kalimdor"
+  },
+  "The Long Bone": {
+   "zone": "Ossara",
+   "x": 170,
+   "y": 146,
+   "continent": "kalimdor"
+  },
+  "Booty Bay": {
+   "zone": "Pearlwatch",
+   "x": 2,
+   "y": 52,
+   "continent": "far_shores"
   },
   "Scarlet Monastery: Graveyard": {
    "zone": "Scarlet Monastery Grounds",
@@ -7549,12 +8121,6 @@
    "x": 225,
    "y": 220,
    "continent": "kalimdor"
-  },
-  "Booty Bay": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
   },
   "The Drowned Shrine": {
    "zone": "Southern Stranglethorn",
@@ -7706,23 +8272,11 @@
    "y": 30,
    "continent": "eastern_kingdoms"
   },
-  "The Ear": {
-   "zone": "Ossara",
+  "The Coral Throne": {
+   "zone": "The Brine Marches",
    "x": 80,
-   "y": 44,
-   "continent": "kalimdor"
-  },
-  "The Knuckle": {
-   "zone": "Ossara",
-   "x": 134,
-   "y": 154,
-   "continent": "kalimdor"
-  },
-  "The Long Bone": {
-   "zone": "Ossara",
-   "x": 170,
-   "y": 146,
-   "continent": "kalimdor"
+   "y": 116,
+   "continent": "far_shores"
   },
   "Thorium Point": {
    "zone": "The Cauldron",
@@ -7760,23 +8314,11 @@
    "y": 160,
    "continent": "caelora"
   },
-  "The Ochre Pit": {
-   "zone": "Madderfell",
-   "x": 12,
-   "y": 90,
-   "continent": "kalimdor"
-  },
-  "The Vat House": {
-   "zone": "Madderfell",
-   "x": 112,
-   "y": 78,
-   "continent": "kalimdor"
-  },
-  "The Hare Warren": {
-   "zone": "Madderfell",
-   "x": 204,
-   "y": 190,
-   "continent": "kalimdor"
+  "The Pale Meander": {
+   "zone": "The Coral Gardens",
+   "x": 127,
+   "y": 97,
+   "continent": "far_shores"
   },
   "The Bloodsail Raider": {
    "zone": "The Crossing",
@@ -7836,24 +8378,6 @@
    "zone": "The Dark Quarter",
    "x": 180,
    "y": 40,
-   "continent": "eastern_kingdoms"
-  },
-  "The Font": {
-   "zone": "Vespermere",
-   "x": 18,
-   "y": 134,
-   "continent": "eastern_kingdoms"
-  },
-  "Evensong": {
-   "zone": "Vespermere",
-   "x": 118,
-   "y": 72,
-   "continent": "eastern_kingdoms"
-  },
-  "The Attic": {
-   "zone": "Vespermere",
-   "x": 213,
-   "y": 101,
    "continent": "eastern_kingdoms"
   },
   "Tin Tamat": {
@@ -8000,6 +8524,12 @@
    "y": 48,
    "continent": "kalimdor"
   },
+  "The Black Chimneys": {
+   "zone": "The Glow Plains",
+   "x": 158,
+   "y": 22,
+   "continent": "far_shores"
+  },
   "The Slave Tunnels": {
    "zone": "The Gorge Rim",
    "x": 172,
@@ -8042,6 +8572,12 @@
    "y": 66,
    "continent": "kalimdor"
   },
+  "The Tide-Spire": {
+   "zone": "The Holdfasts",
+   "x": 126,
+   "y": 34,
+   "continent": "far_shores"
+  },
   "Marshal's Refuge": {
    "zone": "The Lakkari Basin",
    "x": 96,
@@ -8059,6 +8595,18 @@
    "x": 13,
    "y": 40,
    "continent": "caverns"
+  },
+  "The Drowned Lantern": {
+   "zone": "The Lantern Trench",
+   "x": 70,
+   "y": 148,
+   "continent": "far_shores"
+  },
+  "The Whale Fall": {
+   "zone": "The Lantern Trench",
+   "x": 87,
+   "y": 105,
+   "continent": "far_shores"
   },
   "The Specimen Vaults": {
    "zone": "The Lenswold",
@@ -8192,23 +8740,17 @@
    "y": 68,
    "continent": "caelora"
   },
-  "Full Fathom Five": {
-   "zone": "Malachar",
-   "x": 122,
-   "y": 50,
-   "continent": "kalimdor"
+  "The Drowned Fleet": {
+   "zone": "The Outer Reef",
+   "x": 24,
+   "y": 100,
+   "continent": "far_shores"
   },
-  "The Air Pocket": {
-   "zone": "Malachar",
-   "x": 220,
-   "y": 22,
-   "continent": "kalimdor"
-  },
-  "The Swim-Through": {
-   "zone": "Malachar",
-   "x": 222,
-   "y": 118,
-   "continent": "kalimdor"
+  "The Humming Hole": {
+   "zone": "The Pearl Lagoon",
+   "x": 104,
+   "y": 33,
+   "continent": "far_shores"
   },
   "The Paupers' Vault": {
    "zone": "The Quiet Kingdom",
@@ -8257,24 +8799,6 @@
    "x": 228,
    "y": 120,
    "continent": "caelora"
-  },
-  "The Eighty-Eighth": {
-   "zone": "Wendway",
-   "x": 120,
-   "y": 86,
-   "continent": "kalimdor"
-  },
-  "The Kitchen on the Pass": {
-   "zone": "Wendway",
-   "x": 150,
-   "y": 18,
-   "continent": "kalimdor"
-  },
-  "The Whirl": {
-   "zone": "Wendway",
-   "x": 212,
-   "y": 92,
-   "continent": "kalimdor"
   },
   "The Cut": {
    "zone": "The Salt Mirror",
@@ -8432,6 +8956,12 @@
    "y": 66,
    "continent": "kalimdor"
   },
+  "The Bladder Grotto": {
+   "zone": "The Sunlit Canopy",
+   "x": 69,
+   "y": 29,
+   "continent": "far_shores"
+  },
   "Spearhold": {
    "zone": "The Sunward Crown",
    "x": 36,
@@ -8534,24 +9064,6 @@
    "y": 105,
    "continent": "eastern_kingdoms"
   },
-  "Under the Pond": {
-   "zone": "Underbough",
-   "x": 14,
-   "y": 62,
-   "continent": "eastern_kingdoms"
-  },
-  "The Crown": {
-   "zone": "Underbough",
-   "x": 112,
-   "y": 94,
-   "continent": "eastern_kingdoms"
-  },
-  "The Larder": {
-   "zone": "Underbough",
-   "x": 212,
-   "y": 78,
-   "continent": "eastern_kingdoms"
-  },
   "The Hollow Nest": {
    "zone": "The Veyrward March",
    "x": 24,
@@ -8642,24 +9154,6 @@
    "y": 24,
    "continent": "eastern_kingdoms"
   },
-  "The Kodo Road": {
-   "zone": "Nadir",
-   "x": 78,
-   "y": 84,
-   "continent": "kalimdor"
-  },
-  "The Well of Embers": {
-   "zone": "Nadir",
-   "x": 182,
-   "y": 178,
-   "continent": "kalimdor"
-  },
-  "The Deepest Well": {
-   "zone": "Nadir",
-   "x": 212,
-   "y": 30,
-   "continent": "kalimdor"
-  },
   "The Emberden": {
    "zone": "The Wyrmbog",
    "x": 18,
@@ -8678,6 +9172,24 @@
    "y": 146,
    "continent": "eastern_kingdoms"
   },
+  "Under the Pond": {
+   "zone": "Underbough",
+   "x": 14,
+   "y": 62,
+   "continent": "eastern_kingdoms"
+  },
+  "The Crown": {
+   "zone": "Underbough",
+   "x": 112,
+   "y": 94,
+   "continent": "eastern_kingdoms"
+  },
+  "The Larder": {
+   "zone": "Underbough",
+   "x": 212,
+   "y": 78,
+   "continent": "eastern_kingdoms"
+  },
   "Plague Depths": {
    "zone": "Undercity",
    "x": 100,
@@ -8694,6 +9206,42 @@
    "zone": "Valley of Trials",
    "x": 95,
    "y": 22,
+   "continent": "kalimdor"
+  },
+  "The Font": {
+   "zone": "Vespermere",
+   "x": 18,
+   "y": 134,
+   "continent": "eastern_kingdoms"
+  },
+  "Evensong": {
+   "zone": "Vespermere",
+   "x": 118,
+   "y": 72,
+   "continent": "eastern_kingdoms"
+  },
+  "The Attic": {
+   "zone": "Vespermere",
+   "x": 213,
+   "y": 101,
+   "continent": "eastern_kingdoms"
+  },
+  "The Eighty-Eighth": {
+   "zone": "Wendway",
+   "x": 120,
+   "y": 86,
+   "continent": "kalimdor"
+  },
+  "The Kitchen on the Pass": {
+   "zone": "Wendway",
+   "x": 150,
+   "y": 18,
+   "continent": "kalimdor"
+  },
+  "The Whirl": {
+   "zone": "Wendway",
+   "x": 212,
+   "y": 92,
    "continent": "kalimdor"
   },
   "Talrendis Landing": {
@@ -8882,173 +9430,35 @@
    "y": 100,
    "continent": "eastern_kingdoms"
   },
-  "Pearlwatch": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
-  },
-  "The Pearl Lagoon": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
-  },
-  "The Humming Hole": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
-  },
-  "The Outer Reef": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
-  },
-  "The Sunlit Canopy": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
-  },
-  "The Drowned Fleet": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
-  },
-  "The Bladder Grotto": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
-  },
-  "Bellmoor": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
-  },
-  "The Kelp Halls": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
-  },
-  "The Holdfasts": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
-  },
-  "The Reef Wall": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
-  },
-  "The Tide-Spire": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
-  },
-  "The Coral Gardens": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
-  },
-  "The Brine Marches": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
-  },
-  "The Coral Throne": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
-  },
-  "The Pale Meander": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
-  },
-  "Tidelight": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
-  },
-  "The Glow Plains": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
-  },
-  "Lastglow": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
-  },
-  "The Lantern Trench": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
-  },
-  "The Black Chimneys": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
-  },
-  "The Whale Fall": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
-  },
   "The Drowned Fleet: The Grand Saloon": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
+   "zone": "The Outer Reef",
+   "x": 24,
+   "y": 100,
+   "continent": "far_shores"
   },
   "The Tide-Spire: The Harbor Book": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
+   "zone": "The Holdfasts",
+   "x": 126,
+   "y": 34,
+   "continent": "far_shores"
   },
   "The Coral Throne: The Oldest Street": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
+   "zone": "The Brine Marches",
+   "x": 80,
+   "y": 116,
+   "continent": "far_shores"
   },
   "The Black Chimneys: Survey Camp Nine": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
-  },
-  "The Drowned Lantern": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
+   "zone": "The Glow Plains",
+   "x": 158,
+   "y": 22,
+   "continent": "far_shores"
   },
   "The Drowned Lantern: The House of the Nine": {
-   "zone": "Southern Stranglethorn",
-   "x": 36,
-   "y": 150,
-   "continent": "eastern_kingdoms"
+   "zone": "The Lantern Trench",
+   "x": 70,
+   "y": 148,
+   "continent": "far_shores"
   },
   "The Lashings: The Tenth Hull": {
    "zone": "Northern Tanaris",
@@ -9841,6 +10251,12 @@
    "x": 182,
    "y": 178,
    "continent": "kalimdor"
+  },
+  "The Warmworks: The Hold": {
+   "zone": "Erythra",
+   "x": 176,
+   "y": 112,
+   "continent": "eastern_kingdoms"
   },
   "The Foundations: The Deep Moorings": {
    "zone": "Where Theramore Was",

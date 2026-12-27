@@ -78,11 +78,12 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 12,
-        "intellect": 10
+        "spirit": 26,
+        "intellect": 22
       },
       "secondary_stats": {
-        "healing_power": 84
+        "healing_power": 41,
+        "mp5": 6
       },
       "armor_value": 167,
       "required_level": 60,
@@ -261,11 +262,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 28,
-        "stamina": 16
+        "agility": 38,
+        "stamina": 22
       },
       "secondary_stats": {
-        "attack_power": 73
+        "crit_chance_physical": 18,
+        "hit_rating": 18
       },
       "armor_value": 376,
       "required_level": 60,
@@ -377,11 +379,11 @@
       "weapon_type": "dagger",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 52
+        "intellect": 57
       },
       "secondary_stats": {
-        "spell_power": 66,
-        "crit_chance_spell": 18
+        "spell_power": 73,
+        "haste": 19
       },
       "armor_value": 0,
       "required_level": 60,
@@ -403,11 +405,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 48
+        "stamina": 43
       },
       "secondary_stats": {
-        "defense_rating": 26,
-        "dodge_rating": 16
+        "defense_rating": 29,
+        "dodge_rating": 20
       },
       "armor_value": 0,
       "required_level": 60,
@@ -559,8 +561,8 @@
         "strength": 19
       },
       "secondary_stats": {
-        "dodge_rating": 27,
-        "parry_rating": 23
+        "defense_rating": 37,
+        "parry_rating": 22
       },
       "armor_value": 1689,
       "required_level": 60,
@@ -606,21 +608,20 @@
       "rarity": "epic",
       "armor_type": "leather",
       "weapon_type": null,
-      "stat_template": "spi_healer",
+      "stat_template": "agi_physical",
       "primary_stats": {
-        "spirit": 24,
-        "intellect": 19
+        "agility": 28
       },
       "secondary_stats": {
-        "healing_power": 104
+        "attack_power": 76,
+        "hit_rating": 28
       },
       "armor_value": 459,
       "required_level": 60,
       "sell_price": 39153,
-      "identity": "healer",
+      "identity": "assassin",
       "icon_id": "gear_epic_shoulder_leather_1",
-      "item_id": "sdg_pelt_of_the_uninvited",
-      "spread_role": "heal"
+      "item_id": "sdg_pelt_of_the_uninvited"
     },
     {
       "name": "Napkin Ring, Bitten",
@@ -716,21 +717,21 @@
       "rarity": "epic",
       "armor_type": "plate",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "str_int_hybrid",
       "primary_stats": {
-        "stamina": 48,
-        "strength": 19
+        "strength": 31,
+        "intellect": 31
       },
       "secondary_stats": {
-        "defense_rating": 39
+        "attack_power": 55,
+        "haste": 18
       },
       "armor_value": 903,
       "required_level": 60,
       "sell_price": 31812,
-      "identity": "tank",
+      "identity": "crusader",
       "icon_id": "gear_epic_feet_plate_1",
-      "item_id": "sdg_brine_heavy_treads",
-      "spread_role": "tank"
+      "item_id": "sdg_brine_heavy_treads"
     },
     {
       "name": "A Good Handful of Sea",
@@ -791,11 +792,11 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 58
+        "intellect": 61
       },
       "secondary_stats": {
         "healing_power": 85,
-        "crit_chance_spell": 22
+        "mp5": 6
       },
       "armor_value": 869,
       "required_level": 60,
@@ -924,11 +925,11 @@
       "weapon_type": "mace_1h",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 21
+        "intellect": 57
       },
       "secondary_stats": {
-        "spell_power": 81,
-        "crit_chance_spell": 32
+        "spell_power": 73,
+        "haste": 19
       },
       "armor_value": 0,
       "required_level": 60,
@@ -948,21 +949,20 @@
       "rarity": "epic",
       "armor_type": "accessory",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "stamina": 57
+        "intellect": 42
       },
       "secondary_stats": {
-        "dodge_rating": 16,
-        "parry_rating": 13
+        "spell_power": 32,
+        "spell_hit_rating": 18
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 29365,
-      "identity": "tank_any",
+      "identity": "caster_crit",
       "icon_id": "gear_epic_neck_1",
-      "item_id": "sdg_spectacles_on_a_chain",
-      "spread_role": "tank"
+      "item_id": "sdg_spectacles_on_a_chain"
     },
     {
       "name": "Cardigan of the Late Desk",
@@ -1064,22 +1064,21 @@
       "rarity": "epic",
       "armor_type": "plate",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "str_int_hybrid",
       "primary_stats": {
-        "stamina": 59,
-        "strength": 24
+        "strength": 31,
+        "intellect": 16
       },
       "secondary_stats": {
-        "dodge_rating": 34,
-        "parry_rating": 27
+        "attack_power": 74,
+        "crit_chance_physical": 21
       },
       "armor_value": 1103,
       "required_level": 60,
       "sell_price": 39153,
-      "identity": "tank",
+      "identity": "crusader_crit",
       "icon_id": "gear_epic_shoulder_plate_1",
-      "item_id": "sdg_straps_for_forty_volumes",
-      "spread_role": "tank"
+      "item_id": "sdg_straps_for_forty_volumes"
     },
     {
       "name": "Bookend With a Blade In It",
@@ -1157,12 +1156,12 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 54,
-        "strength": 20
+        "stamina": 50,
+        "strength": 19
       },
       "secondary_stats": {
-        "defense_rating": 28,
-        "parry_rating": 17
+        "defense_rating": 26,
+        "dodge_rating": 15
       },
       "armor_value": 1689,
       "required_level": 60,
@@ -1321,12 +1320,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 33,
-        "stamina": 28
+        "agility": 30,
+        "stamina": 25
       },
       "secondary_stats": {
-        "attack_power": 56,
-        "haste": 18
+        "attack_power": 49,
+        "hit_rating": 16
       },
       "armor_value": 376,
       "required_level": 60,
@@ -1385,18 +1384,18 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 48
+        "strength": 47
       },
       "secondary_stats": {
-        "dodge_rating": 28
+        "crit_chance_physical": 14,
+        "hit_rating": 14
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 29365,
-      "identity": "tank_any",
+      "identity": "strength_hit",
       "icon_id": "gear_epic_ring_that_tells_the_weather",
-      "item_id": "sdg_wardens_ring_of_no_keys",
-      "spread_role": "tank"
+      "item_id": "sdg_wardens_ring_of_no_keys"
     },
     {
       "name": "Halberd of the Night Watch",
@@ -1483,22 +1482,20 @@
       "rarity": "epic",
       "armor_type": "cloth",
       "weapon_type": null,
-      "stat_template": "spi_healer",
+      "stat_template": "str_physical",
       "primary_stats": {
-        "spirit": 26,
-        "intellect": 22
+        "stamina": 53
       },
       "secondary_stats": {
-        "healing_power": 41,
-        "mp5": 6
+        "dodge_rating": 21,
+        "parry_rating": 17
       },
       "armor_value": 167,
       "required_level": 60,
       "sell_price": 26918,
-      "identity": "healer",
+      "identity": "tank_any",
       "icon_id": "gear_epic_back_cloth_1",
-      "item_id": "sdg_the_blanket_itself",
-      "spread_role": "heal"
+      "item_id": "sdg_the_blanket_itself"
     },
     {
       "name": "Mittens the Size of Shields",
@@ -1899,11 +1896,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 53
+        "stamina": 43
       },
       "secondary_stats": {
-        "dodge_rating": 21,
-        "parry_rating": 17
+        "defense_rating": 29,
+        "dodge_rating": 20
       },
       "armor_value": 0,
       "required_level": 60,
@@ -2146,11 +2143,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 57
+        "stamina": 53
       },
       "secondary_stats": {
-        "defense_rating": 21,
-        "parry_rating": 13
+        "defense_rating": 28,
+        "parry_rating": 17
       },
       "armor_value": 0,
       "required_level": 60,
@@ -2194,22 +2191,21 @@
       "rarity": "epic",
       "armor_type": "plate",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "str_int_hybrid",
       "primary_stats": {
-        "stamina": 43,
-        "strength": 17
+        "strength": 26,
+        "intellect": 13
       },
       "secondary_stats": {
-        "defense_rating": 33,
-        "dodge_rating": 20
+        "attack_power": 60,
+        "crit_chance_physical": 17
       },
       "armor_value": 903,
       "required_level": 60,
       "sell_price": 31812,
-      "identity": "tank",
+      "identity": "crusader_crit",
       "icon_id": "gear_epic_feet_plate_1",
-      "item_id": "sdg_champions_sanded_sabatons",
-      "spread_role": "tank"
+      "item_id": "sdg_champions_sanded_sabatons"
     },
     {
       "name": "Laurels of the Ninetieth Win",
@@ -2303,20 +2299,21 @@
       "rarity": "epic",
       "armor_type": "cloth",
       "weapon_type": null,
-      "stat_template": "int_caster",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 49
+        "intellect": 37,
+        "spirit": 30
       },
       "secondary_stats": {
-        "spell_power": 111
+        "healing_power": 92,
+        "mp5": 7
       },
       "armor_value": 271,
       "required_level": 60,
       "sell_price": 48942,
-      "identity": "caster",
+      "identity": "high_healer",
       "icon_id": "gear_epic_chest_cloth_1",
-      "item_id": "sdg_stormwrights_rubber_apron",
-      "spread_role": "cast"
+      "item_id": "sdg_stormwrights_rubber_apron"
     },
     {
       "name": "Grounding Rod",
@@ -2327,12 +2324,11 @@
       "weapon_type": "mace_1h",
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 31,
-        "intellect": 25
+        "spirit": 24,
+        "intellect": 19
       },
       "secondary_stats": {
-        "healing_power": 78,
-        "mp5": 6
+        "healing_power": 105
       },
       "armor_value": 0,
       "required_level": 60,
@@ -2374,21 +2370,20 @@
       "rarity": "epic",
       "armor_type": "accessory",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "stamina": 44
+        "spirit": 24,
+        "intellect": 24
       },
       "secondary_stats": {
-        "defense_rating": 29,
-        "dodge_rating": 20
+        "healing_power": 62
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 29365,
-      "identity": "tank_any",
+      "identity": "spirit_healer",
       "icon_id": "gear_epic_ring_1",
-      "item_id": "sdg_keys_to_the_cages",
-      "spread_role": "tank"
+      "item_id": "sdg_keys_to_the_cages"
     }
   ],
   "The Storm That Wouldn't Break": [
@@ -2424,20 +2419,20 @@
       "rarity": "epic",
       "armor_type": "cloth",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "stamina": 48
+        "intellect": 38
       },
       "secondary_stats": {
-        "defense_rating": 38
+        "spell_power": 48,
+        "crit_chance_spell": 13
       },
       "armor_value": 167,
       "required_level": 60,
       "sell_price": 26918,
-      "identity": "tank_any",
+      "identity": "haste_caster",
       "icon_id": "gear_epic_back_cloth_1",
-      "item_id": "sdg_hood_of_the_six_year_storm",
-      "spread_role": "tank"
+      "item_id": "sdg_hood_of_the_six_year_storm"
     },
     {
       "name": "Thunder-Beaten Vest",
@@ -2493,11 +2488,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 53,
-        "stamina": 13
+        "intellect": 62,
+        "stamina": 15
       },
       "secondary_stats": {
-        "crit_chance_spell": 13
+        "crit_chance_spell": 15
       },
       "armor_value": 0,
       "required_level": 60,
@@ -2647,12 +2642,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 42,
-        "agility": 28
+        "stamina": 37,
+        "agility": 25
       },
       "secondary_stats": {
-        "dodge_rating": 28,
-        "parry_rating": 23
+        "defense_rating": 34,
+        "dodge_rating": 20
       },
       "armor_value": 376,
       "required_level": 60,
@@ -2690,21 +2685,20 @@
       "rarity": "epic",
       "armor_type": "mail",
       "weapon_type": null,
-      "stat_template": "spi_healer",
+      "stat_template": "agi_physical",
       "primary_stats": {
-        "intellect": 41
+        "agility": 48
       },
       "secondary_stats": {
-        "healing_power": 59,
-        "crit_chance_spell": 15
+        "attack_power": 44,
+        "crit_chance_physical": 13
       },
       "armor_value": 602,
       "required_level": 60,
       "sell_price": 26918,
-      "identity": "tide_healer",
+      "identity": "hunter_precise",
       "icon_id": "gear_epic_waist_mail_1",
-      "item_id": "sdg_splitting_edge_quiver_strap",
-      "spread_role": "heal"
+      "item_id": "sdg_splitting_edge_quiver_strap"
     },
     {
       "name": "Whetstone Worn to a Pebble",
@@ -2802,21 +2796,19 @@
       "rarity": "epic",
       "armor_type": "accessory",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "stamina": 48
+        "intellect": 30
       },
       "secondary_stats": {
-        "defense_rating": 26,
-        "dodge_rating": 16
+        "spell_power": 68
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 29365,
-      "identity": "tank_any",
+      "identity": "caster",
       "icon_id": "gear_epic_neck_2",
-      "item_id": "sdg_bell_for_the_end_of_time_allowed",
-      "spread_role": "tank"
+      "item_id": "sdg_bell_for_the_end_of_time_allowed"
     },
     {
       "name": "Shoes of the Long Aisle",
@@ -2876,12 +2868,12 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 38,
-        "strength": 15
+        "stamina": 35,
+        "strength": 13
       },
       "secondary_stats": {
-        "defense_rating": 33,
-        "hit_rating": 22
+        "defense_rating": 41,
+        "dodge_rating": 25
       },
       "armor_value": 1689,
       "required_level": 60,
@@ -3084,21 +3076,19 @@
       "rarity": "epic",
       "armor_type": "accessory",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "stamina": 43
+        "intellect": 30
       },
       "secondary_stats": {
-        "defense_rating": 29,
-        "dodge_rating": 20
+        "arcane_spell_power": 82
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 29365,
-      "identity": "tank_any",
+      "identity": "arcane",
       "icon_id": "gear_epic_ring_of_the_bent_nail",
-      "item_id": "sdg_keystone_of_the_ninth",
-      "spread_role": "tank"
+      "item_id": "sdg_keystone_of_the_ninth"
     },
     {
       "name": "Legplates to Scale",
@@ -3291,11 +3281,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 53
+        "stamina": 48
       },
       "secondary_stats": {
-        "dodge_rating": 21,
-        "parry_rating": 17
+        "defense_rating": 26,
+        "dodge_rating": 16
       },
       "armor_value": 167,
       "required_level": 60,
@@ -3388,12 +3378,11 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 21,
-        "intellect": 18
+        "spirit": 17,
+        "intellect": 14
       },
       "secondary_stats": {
-        "healing_power": 57,
-        "crit_chance_spell": 15
+        "healing_power": 77
       },
       "armor_value": 0,
       "required_level": 60,
@@ -3476,21 +3465,20 @@
       "rarity": "epic",
       "armor_type": "plate",
       "weapon_type": null,
-      "stat_template": "spi_healer",
+      "stat_template": "str_physical",
       "primary_stats": {
-        "intellect": 22
+        "strength": 23
       },
       "secondary_stats": {
-        "healing_power": 81,
-        "mp5": 4
+        "attack_power": 62,
+        "hit_rating": 23
       },
       "armor_value": 903,
       "required_level": 60,
       "sell_price": 31812,
-      "identity": "plate_healer",
+      "identity": "strength_hit",
       "icon_id": "gear_epic_feet_plate_1",
-      "item_id": "sdg_dive_boots_full_of_tank",
-      "spread_role": "heal"
+      "item_id": "sdg_dive_boots_full_of_tank"
     },
     {
       "name": "Rope With Nobody On the End",
@@ -3502,11 +3490,11 @@
       "stat_template": "agi_physical",
       "primary_stats": {
         "agility": 34,
-        "stamina": 19
+        "stamina": 20
       },
       "secondary_stats": {
         "attack_power": 49,
-        "crit_chance_physical": 15
+        "hit_rating": 16
       },
       "armor_value": 376,
       "required_level": 60,
@@ -3621,11 +3609,11 @@
       "weapon_type": "staff",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 129
+        "intellect": 116
       },
       "secondary_stats": {
-        "spell_power": 162,
-        "haste": 42
+        "spell_power": 147,
+        "spell_hit_rating": 40
       },
       "armor_value": 0,
       "required_level": 60,
@@ -3734,21 +3722,21 @@
       "rarity": "epic",
       "armor_type": "cloth",
       "weapon_type": null,
-      "stat_template": "spi_healer",
+      "stat_template": "agi_physical",
       "primary_stats": {
-        "spirit": 17,
-        "intellect": 14
+        "agility": 39,
+        "stamina": 22
       },
       "secondary_stats": {
-        "healing_power": 76
+        "crit_chance_physical": 19,
+        "haste": 17
       },
       "armor_value": 167,
       "required_level": 60,
       "sell_price": 26918,
-      "identity": "healer",
+      "identity": "agility",
       "icon_id": "gear_epic_back_cloth_1",
-      "item_id": "sdg_watchmans_night_cloak",
-      "spread_role": "heal"
+      "item_id": "sdg_watchmans_night_cloak"
     },
     {
       "name": "Chain of the Unrelieved",
@@ -3759,12 +3747,12 @@
       "weapon_type": null,
       "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "agility": 29,
-        "intellect": 25
+        "agility": 33,
+        "intellect": 28
       },
       "secondary_stats": {
-        "attack_power": 49,
-        "crit_chance_physical": 15
+        "attack_power": 56,
+        "haste": 18
       },
       "armor_value": 602,
       "required_level": 60,
@@ -3945,11 +3933,11 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 77
+        "agility": 70
       },
       "secondary_stats": {
-        "attack_power": 70,
-        "haste": 22
+        "attack_power": 63,
+        "hit_rating": 21
       },
       "armor_value": 543,
       "required_level": 60,
@@ -3965,21 +3953,20 @@
       "rarity": "epic",
       "armor_type": "accessory",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "stamina": 43
+        "intellect": 15
       },
       "secondary_stats": {
-        "defense_rating": 29,
-        "dodge_rating": 19
+        "spell_power": 57,
+        "spell_hit_rating": 23
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 29365,
-      "identity": "tank_any",
+      "identity": "precise_caster",
       "icon_id": "gear_epic_ring_of_the_wall_bell",
-      "item_id": "sdg_the_ring_in_his_pocket",
-      "spread_role": "tank"
+      "item_id": "sdg_the_ring_in_his_pocket"
     },
     {
       "name": "Suitor's Sword Cane",
@@ -4066,19 +4053,18 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 46,
-        "agility": 31
+        "agility": 48
       },
       "secondary_stats": {
-        "dodge_rating": 23
+        "attack_power": 44,
+        "crit_chance_physical": 13
       },
       "armor_value": 376,
       "required_level": 60,
       "sell_price": 26918,
-      "identity": "bear",
+      "identity": "rogue_crit",
       "icon_id": "gear_epic_waist_leather_1",
-      "item_id": "sdg_leggings_of_bridal_silk",
-      "spread_role": "tank"
+      "item_id": "sdg_leggings_of_bridal_silk"
     },
     {
       "name": "Shoulders of the One Who Ran",
@@ -4222,11 +4208,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 52
+        "intellect": 41
       },
       "secondary_stats": {
-        "crit_chance_spell": 19,
-        "haste": 18
+        "spell_power": 32,
+        "crit_chance_spell": 20
       },
       "armor_value": 0,
       "required_level": 60,
@@ -4315,12 +4301,11 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 39,
-        "agility": 26
+        "stamina": 37,
+        "agility": 25
       },
       "secondary_stats": {
-        "defense_rating": 27,
-        "hit_rating": 18
+        "defense_rating": 48
       },
       "armor_value": 376,
       "required_level": 60,
@@ -4338,11 +4323,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 53,
-        "stamina": 13
+        "intellect": 62,
+        "stamina": 15
       },
       "secondary_stats": {
-        "crit_chance_spell": 13
+        "crit_chance_spell": 15
       },
       "armor_value": 0,
       "required_level": 60,
@@ -4373,20 +4358,18 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 37,
-        "agility": 25
+        "agility": 28,
+        "stamina": 16
       },
       "secondary_stats": {
-        "defense_rating": 34,
-        "dodge_rating": 20
+        "attack_power": 73
       },
       "armor_value": 376,
       "required_level": 60,
       "sell_price": 24471,
-      "identity": "bear",
+      "identity": "agility",
       "icon_id": "gear_epic_wrist_leather_1",
-      "item_id": "sdg_bridle_leather_bracers",
-      "spread_role": "tank"
+      "item_id": "sdg_bridle_leather_bracers"
     },
     {
       "name": "Shield Made From a Stable Door",
@@ -4397,10 +4380,11 @@
       "weapon_type": "shield",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 36
+        "intellect": 48
       },
       "secondary_stats": {
-        "spell_power": 75
+        "spell_power": 35,
+        "spell_hit_rating": 20
       },
       "armor_value": 1013,
       "required_level": 60,
@@ -4494,11 +4478,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 23
+        "strength": 48
       },
       "secondary_stats": {
-        "attack_power": 60,
-        "crit_chance_physical": 23
+        "attack_power": 44,
+        "crit_chance_physical": 13
       },
       "armor_value": 903,
       "required_level": 60,
@@ -4623,11 +4607,11 @@
       "weapon_type": "dagger",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 52
+        "intellect": 71
       },
       "secondary_stats": {
-        "spell_power": 65,
-        "spell_hit_rating": 18
+        "crit_chance_spell": 26,
+        "haste": 25
       },
       "armor_value": 0,
       "required_level": 60,
@@ -4670,20 +4654,19 @@
       "rarity": "epic",
       "armor_type": "accessory",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "stamina": 53
+        "intellect": 63
       },
       "secondary_stats": {
-        "defense_rating": 30
+        "haste": 26
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 29365,
-      "identity": "tank_any",
+      "identity": "holy",
       "icon_id": "gear_epic_neck_3",
-      "item_id": "sdg_ticket_that_says_tuesday",
-      "spread_role": "tank"
+      "item_id": "sdg_ticket_that_says_tuesday"
     }
   ],
   "The Toymaker's Masterpiece": [
@@ -4744,19 +4727,19 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 46,
-        "agility": 30
+        "agility": 36,
+        "stamina": 18
       },
       "secondary_stats": {
-        "dodge_rating": 23
+        "attack_power": 48,
+        "crit_chance_physical": 15
       },
       "armor_value": 376,
       "required_level": 60,
       "sell_price": 31812,
-      "identity": "bear",
+      "identity": "skirmisher",
       "icon_id": "gear_epic_hands_leather_1",
-      "item_id": "sdg_gloves_with_the_joints_sewn_in",
-      "spread_role": "tank"
+      "item_id": "sdg_gloves_with_the_joints_sewn_in"
     },
     {
       "name": "Leggings of Watch-Spring Steel",
@@ -4828,20 +4811,21 @@
       "rarity": "epic",
       "armor_type": "accessory",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 48
+        "agility": 31,
+        "stamina": 17
       },
       "secondary_stats": {
-        "dodge_rating": 28
+        "attack_power": 43,
+        "crit_chance_physical": 13
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 29365,
-      "identity": "tank_any",
+      "identity": "agility",
       "icon_id": "gear_epic_neck_4",
-      "item_id": "sdg_collar_with_the_archmages_seal",
-      "spread_role": "tank"
+      "item_id": "sdg_collar_with_the_archmages_seal"
     },
     {
       "name": "Sleeve It Slept In",
@@ -5084,11 +5068,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 50
+        "stamina": 53
       },
       "secondary_stats": {
-        "defense_rating": 20,
-        "hit_rating": 14
+        "defense_rating": 28,
+        "parry_rating": 17
       },
       "armor_value": 167,
       "required_level": 60,
@@ -5106,12 +5090,12 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 39,
-        "stamina": 26
+        "strength": 53,
+        "stamina": 35
       },
       "secondary_stats": {
-        "attack_power": 90,
-        "hit_rating": 20
+        "attack_power": 80,
+        "haste": 25
       },
       "armor_value": 1304,
       "required_level": 60,
@@ -5200,12 +5184,11 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 45,
-        "agility": 31
+        "stamina": 55,
+        "agility": 37
       },
       "secondary_stats": {
-        "defense_rating": 41,
-        "dodge_rating": 24
+        "dodge_rating": 28
       },
       "armor_value": 459,
       "required_level": 60,
@@ -5310,22 +5293,21 @@
       "rarity": "epic",
       "armor_type": "plate",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "str_int_hybrid",
       "primary_stats": {
-        "stamina": 49,
-        "strength": 19
+        "strength": 36,
+        "intellect": 18
       },
       "secondary_stats": {
-        "defense_rating": 37,
-        "parry_rating": 22
+        "attack_power": 48,
+        "crit_chance_physical": 15
       },
       "armor_value": 903,
       "required_level": 60,
       "sell_price": 31812,
-      "identity": "tank",
+      "identity": "crusader_crit",
       "icon_id": "gear_epic_feet_plate_1",
-      "item_id": "sdg_petal_plate_sabatons",
-      "spread_role": "tank"
+      "item_id": "sdg_petal_plate_sabatons"
     },
     {
       "name": "Wreath That Won't Wilt",
@@ -5406,21 +5388,20 @@
       "rarity": "epic",
       "armor_type": "accessory",
       "weapon_type": null,
-      "stat_template": "int_caster",
+      "stat_template": "str_physical",
       "primary_stats": {
-        "intellect": 50
+        "stamina": 23
       },
       "secondary_stats": {
-        "spell_power": 38,
-        "haste": 23
+        "block_value": 30,
+        "defense_rating": 17
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 29365,
-      "identity": "caster",
+      "identity": "bulwark",
       "icon_id": "gear_epic_neck_1",
-      "item_id": "sdg_gravel_tear_pendant",
-      "spread_role": "cast"
+      "item_id": "sdg_gravel_tear_pendant"
     },
     {
       "name": "Gloves She Held On With",
@@ -5565,19 +5546,18 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 49,
-        "strength": 19
+        "strength": 59
       },
       "secondary_stats": {
-        "defense_rating": 39
+        "crit_chance_physical": 18,
+        "haste": 17
       },
       "armor_value": 903,
       "required_level": 60,
       "sell_price": 31812,
-      "identity": "tank",
+      "identity": "strength_crit",
       "icon_id": "gear_epic_hands_plate_1",
-      "item_id": "sdg_masters_gauntlets,_never_worn",
-      "spread_role": "tank"
+      "item_id": "sdg_masters_gauntlets,_never_worn"
     },
     {
       "name": "Ring With the Stone Out",
@@ -5617,7 +5597,7 @@
         "strength": 20
       },
       "secondary_stats": {
-        "dodge_rating": 21,
+        "defense_rating": 28,
         "parry_rating": 17
       },
       "armor_value": 1689,
@@ -5640,11 +5620,11 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 59
+        "agility": 65
       },
       "secondary_stats": {
-        "attack_power": 53,
-        "crit_chance_physical": 16
+        "attack_power": 59,
+        "haste": 19
       },
       "armor_value": 459,
       "required_level": 60,
@@ -5821,11 +5801,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 21
+        "strength": 48
       },
       "secondary_stats": {
-        "attack_power": 55,
-        "hit_rating": 21
+        "attack_power": 43,
+        "haste": 14
       },
       "armor_value": 0,
       "required_level": 60,
@@ -5914,11 +5894,11 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 45
+        "intellect": 43
       },
       "secondary_stats": {
-        "healing_power": 65,
-        "haste": 15
+        "healing_power": 59,
+        "mp5": 4
       },
       "armor_value": 602,
       "required_level": 60,
@@ -5936,11 +5916,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 53,
-        "stamina": 13
+        "intellect": 62,
+        "stamina": 15
       },
       "secondary_stats": {
-        "crit_chance_spell": 13
+        "crit_chance_spell": 15
       },
       "armor_value": 0,
       "required_level": 60,
@@ -5969,20 +5949,21 @@
       "rarity": "epic",
       "armor_type": "cloth",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 48
+        "agility": 31,
+        "stamina": 17
       },
       "secondary_stats": {
-        "dodge_rating": 28
+        "attack_power": 44,
+        "hit_rating": 14
       },
       "armor_value": 167,
       "required_level": 60,
       "sell_price": 26918,
-      "identity": "tank_any",
+      "identity": "agility",
       "icon_id": "gear_epic_back_cloth_1",
-      "item_id": "sdg_ruff_of_grey_down",
-      "spread_role": "tank"
+      "item_id": "sdg_ruff_of_grey_down"
     },
     {
       "name": "Belt of Small Bones",
@@ -5991,22 +5972,21 @@
       "rarity": "epic",
       "armor_type": "leather",
       "weapon_type": null,
-      "stat_template": "spi_healer",
+      "stat_template": "agi_physical",
       "primary_stats": {
-        "spirit": 26,
-        "intellect": 20
+        "agility": 26,
+        "stamina": 13
       },
       "secondary_stats": {
-        "healing_power": 64,
-        "mp5": 5
+        "attack_power": 68,
+        "hit_rating": 13
       },
       "armor_value": 376,
       "required_level": 60,
       "sell_price": 26918,
-      "identity": "healer",
+      "identity": "skirmisher",
       "icon_id": "gear_epic_waist_leather_1",
-      "item_id": "sdg_belt_of_small_bones",
-      "spread_role": "heal"
+      "item_id": "sdg_belt_of_small_bones"
     },
     {
       "name": "Owl-Foot Claws",
@@ -6138,12 +6118,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 42,
-        "agility": 28
+        "stamina": 37,
+        "agility": 25
       },
       "secondary_stats": {
-        "defense_rating": 37,
-        "parry_rating": 23
+        "defense_rating": 34,
+        "dodge_rating": 20
       },
       "armor_value": 376,
       "required_level": 60,
@@ -6348,19 +6328,18 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 55,
-        "agility": 37
+        "agility": 27
       },
       "secondary_stats": {
-        "dodge_rating": 28
+        "attack_power": 74,
+        "crit_chance_physical": 27
       },
       "armor_value": 459,
       "required_level": 60,
       "sell_price": 39153,
-      "identity": "bear",
+      "identity": "rogue_crit",
       "icon_id": "gear_epic_shoulder_leather_1",
-      "item_id": "sdg_deep_hide_mantle",
-      "spread_role": "tank"
+      "item_id": "sdg_deep_hide_mantle"
     },
     {
       "name": "Barbel-Hung Leggings",
@@ -6460,11 +6439,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 82
+        "intellect": 76
       },
       "secondary_stats": {
-        "spell_power": 64,
-        "haste": 17
+        "spell_power": 60,
+        "spell_hit_rating": 16
       },
       "armor_value": 271,
       "required_level": 60,
@@ -6560,11 +6539,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 15
+        "intellect": 38
       },
       "secondary_stats": {
-        "spell_power": 58,
-        "crit_chance_spell": 24
+        "spell_power": 48,
+        "crit_chance_spell": 13
       },
       "armor_value": 0,
       "required_level": 60,
@@ -6582,20 +6561,18 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 42,
-        "agility": 28
+        "agility": 28,
+        "stamina": 16
       },
       "secondary_stats": {
-        "dodge_rating": 28,
-        "parry_rating": 23
+        "attack_power": 73
       },
       "armor_value": 376,
       "required_level": 60,
       "sell_price": 31812,
-      "identity": "bear",
+      "identity": "agility",
       "icon_id": "gear_epic_hands_leather_1",
-      "item_id": "sdg_leather_bound_gloves",
-      "spread_role": "tank"
+      "item_id": "sdg_leather_bound_gloves"
     },
     {
       "name": "Gilt-Edged Pauldrons",
@@ -6606,11 +6583,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 59
+        "strength": 65
       },
       "secondary_stats": {
-        "attack_power": 53,
-        "crit_chance_physical": 16
+        "attack_power": 59,
+        "haste": 19
       },
       "armor_value": 1103,
       "required_level": 60,
@@ -6945,11 +6922,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 37,
-        "agility": 25
+        "stamina": 42,
+        "agility": 28
       },
       "secondary_stats": {
-        "defense_rating": 48
+        "defense_rating": 37,
+        "parry_rating": 23
       },
       "armor_value": 376,
       "required_level": 60,
@@ -7061,11 +7039,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 48
+        "stamina": 43
       },
       "secondary_stats": {
-        "defense_rating": 26,
-        "dodge_rating": 16
+        "defense_rating": 29,
+        "dodge_rating": 20
       },
       "armor_value": 167,
       "required_level": 60,
@@ -7151,12 +7129,12 @@
       "weapon_type": null,
       "stat_template": "str_int_hybrid",
       "primary_stats": {
-        "strength": 27,
-        "intellect": 27
+        "strength": 35,
+        "intellect": 35
       },
       "secondary_stats": {
-        "attack_power": 50,
-        "hit_rating": 16
+        "crit_chance_physical": 21,
+        "haste": 20
       },
       "armor_value": 903,
       "required_level": 60,
@@ -7195,11 +7173,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 50
+        "stamina": 48
       },
       "secondary_stats": {
-        "defense_rating": 20,
-        "hit_rating": 14
+        "defense_rating": 26,
+        "dodge_rating": 16
       },
       "armor_value": 0,
       "required_level": 60,
@@ -7245,11 +7223,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 38
+        "intellect": 42
       },
       "secondary_stats": {
-        "spell_power": 48,
-        "crit_chance_spell": 13
+        "spell_power": 53,
+        "haste": 14
       },
       "armor_value": 167,
       "required_level": 60,
@@ -7676,12 +7654,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 63,
-        "strength": 25
+        "stamina": 70,
+        "strength": 28
       },
       "secondary_stats": {
-        "defense_rating": 47,
-        "dodge_rating": 28
+        "defense_rating": 56
       },
       "armor_value": 1304,
       "required_level": 60,
@@ -7860,20 +7837,18 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 56,
-        "agility": 38
+        "agility": 41,
+        "stamina": 23
       },
       "secondary_stats": {
-        "defense_rating": 38,
-        "hit_rating": 26
+        "attack_power": 105
       },
       "armor_value": 543,
       "required_level": 60,
       "sell_price": 48942,
-      "identity": "bear",
+      "identity": "agility",
       "icon_id": "gear_epic_legs_leather_1",
-      "item_id": "sdg_leggings_stiff_with_pitch",
-      "spread_role": "tank"
+      "item_id": "sdg_leggings_stiff_with_pitch"
     },
     {
       "name": "Order to Strike Her Off",
@@ -7884,12 +7859,12 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 24,
-        "intellect": 20
+        "spirit": 23,
+        "intellect": 19
       },
       "secondary_stats": {
-        "healing_power": 65,
-        "haste": 15
+        "healing_power": 57,
+        "mp5": 4
       },
       "armor_value": 0,
       "required_level": 60,
@@ -7909,12 +7884,12 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 50,
-        "strength": 19
+        "stamina": 46,
+        "strength": 18
       },
       "secondary_stats": {
         "defense_rating": 26,
-        "dodge_rating": 15
+        "hit_rating": 17
       },
       "armor_value": 1689,
       "required_level": 60,
@@ -7985,11 +7960,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 48
+        "strength": 53
       },
       "secondary_stats": {
-        "attack_power": 44,
-        "crit_chance_physical": 13
+        "attack_power": 49,
+        "haste": 15
       },
       "armor_value": 903,
       "required_level": 60,
@@ -8212,10 +8187,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 30
+        "intellect": 52
       },
       "secondary_stats": {
-        "spell_power": 68
+        "spell_hit_rating": 18,
+        "haste": 18
       },
       "armor_value": 0,
       "required_level": 60,
@@ -8272,26 +8248,24 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "shield",
-      "stat_template": "str_physical",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "stamina": 44,
-        "strength": 17
+        "intellect": 47
       },
       "secondary_stats": {
-        "defense_rating": 33,
-        "dodge_rating": 19
+        "spell_power": 60,
+        "haste": 15
       },
-      "armor_value": 1689,
+      "armor_value": 1013,
       "required_level": 60,
       "sell_price": 39153,
-      "identity": "shield_tank",
+      "identity": "mail_caster",
       "icon_id": "gear_epic_shield_2",
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
       "attack_speed": 0.0,
-      "block_value": 197,
-      "item_id": "sdg_case_number_four_hundred_and_eleven",
-      "spread_role": "tank"
+      "block_value": 118,
+      "item_id": "sdg_case_number_four_hundred_and_eleven"
     },
     {
       "name": "Slippers of the Dark Room",
@@ -8398,21 +8372,20 @@
       "rarity": "epic",
       "armor_type": "cloth",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 43
+        "agility": 25,
+        "stamina": 14
       },
       "secondary_stats": {
-        "defense_rating": 29,
-        "dodge_rating": 20
+        "attack_power": 65
       },
       "armor_value": 167,
       "required_level": 60,
       "sell_price": 26918,
-      "identity": "tank_any",
+      "identity": "agility",
       "icon_id": "gear_epic_back_cloth_1",
-      "item_id": "sdg_cloak_from_round_the_back",
-      "spread_role": "tank"
+      "item_id": "sdg_cloak_from_round_the_back"
     },
     {
       "name": "Gauntlets of the Unlit Half",
@@ -8423,11 +8396,10 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 59
+        "strength": 58
       },
       "secondary_stats": {
-        "crit_chance_physical": 18,
-        "haste": 17
+        "crit_chance_physical": 20
       },
       "armor_value": 903,
       "required_level": 60,
@@ -8627,21 +8599,21 @@
       "rarity": "epic",
       "armor_type": "plate",
       "weapon_type": null,
-      "stat_template": "spi_healer",
+      "stat_template": "str_physical",
       "primary_stats": {
-        "intellect": 52
+        "strength": 45,
+        "stamina": 30
       },
       "secondary_stats": {
-        "healing_power": 72,
-        "mp5": 5
+        "attack_power": 67,
+        "haste": 21
       },
       "armor_value": 1103,
       "required_level": 60,
       "sell_price": 39153,
-      "identity": "plate_healer",
+      "identity": "vanguard",
       "icon_id": "gear_epic_head_plate_1",
-      "item_id": "sdg_helmet_with_a_lamp_that_points_backward",
-      "spread_role": "heal"
+      "item_id": "sdg_helmet_with_a_lamp_that_points_backward"
     },
     {
       "name": "Spoil-Heap Vest",
@@ -8652,12 +8624,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 67,
-        "agility": 44
+        "stamina": 61,
+        "agility": 41
       },
       "secondary_stats": {
-        "dodge_rating": 31,
-        "parry_rating": 25
+        "defense_rating": 38,
+        "dodge_rating": 23
       },
       "armor_value": 543,
       "required_level": 60,
@@ -8740,21 +8712,20 @@
       "rarity": "epic",
       "armor_type": "accessory",
       "weapon_type": null,
-      "stat_template": "spi_healer",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "spirit": 17,
-        "intellect": 14
+        "intellect": 15
       },
       "secondary_stats": {
-        "healing_power": 77
+        "spell_power": 58,
+        "crit_chance_spell": 24
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 29365,
-      "identity": "healer",
+      "identity": "caster_crit",
       "icon_id": "gear_epic_neck_2",
-      "item_id": "sdg_badge_thats_gone_black",
-      "spread_role": "heal"
+      "item_id": "sdg_badge_thats_gone_black"
     },
     {
       "name": "Lead Apron",
@@ -8863,11 +8834,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 52
+        "intellect": 57
       },
       "secondary_stats": {
-        "spell_power": 66,
-        "crit_chance_spell": 18
+        "spell_power": 73,
+        "haste": 19
       },
       "armor_value": 735,
       "required_level": 60,
@@ -8929,11 +8900,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 53,
-        "stamina": 13
+        "intellect": 62,
+        "stamina": 15
       },
       "secondary_stats": {
-        "crit_chance_spell": 13
+        "crit_chance_spell": 15
       },
       "armor_value": 0,
       "required_level": 60,
@@ -9105,11 +9076,12 @@
       "weapon_type": null,
       "stat_template": "str_int_hybrid",
       "primary_stats": {
-        "strength": 31,
-        "intellect": 31
+        "strength": 33,
+        "intellect": 33
       },
       "secondary_stats": {
-        "attack_power": 83
+        "attack_power": 61,
+        "crit_chance_physical": 18
       },
       "armor_value": 1103,
       "required_level": 60,
@@ -9286,12 +9258,12 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 49,
-        "strength": 19
+        "stamina": 44,
+        "strength": 17
       },
       "secondary_stats": {
-        "defense_rating": 37,
-        "parry_rating": 22
+        "defense_rating": 33,
+        "dodge_rating": 19
       },
       "armor_value": 1689,
       "required_level": 60,
@@ -9335,12 +9307,12 @@
       "weapon_type": "staff",
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 81,
+        "intellect": 80,
         "spirit": 65
       },
       "secondary_stats": {
-        "healing_power": 126,
-        "crit_chance_spell": 58
+        "healing_power": 125,
+        "mp5": 19
       },
       "armor_value": 0,
       "required_level": 60,
@@ -9362,11 +9334,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 41,
-        "stamina": 23
+        "agility": 50,
+        "stamina": 28
       },
       "secondary_stats": {
-        "attack_power": 105
+        "attack_power": 70,
+        "crit_chance_physical": 21
       },
       "armor_value": 543,
       "required_level": 60,
@@ -9474,19 +9447,18 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 59,
-        "strength": 23
+        "strength": 59
       },
       "secondary_stats": {
-        "defense_rating": 47
+        "attack_power": 53,
+        "crit_chance_physical": 16
       },
       "armor_value": 1103,
       "required_level": 60,
       "sell_price": 39153,
-      "identity": "tank",
+      "identity": "strength_hit",
       "icon_id": "gear_epic_shoulder_plate_1",
-      "item_id": "sdg_epaulets_of_the_nine_years_watch",
-      "spread_role": "tank"
+      "item_id": "sdg_epaulets_of_the_nine_years_watch"
     },
     {
       "name": "Letter Saying Everything's Fine",
@@ -9497,11 +9469,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 38
+        "intellect": 42
       },
       "secondary_stats": {
-        "spell_power": 48,
-        "crit_chance_spell": 13
+        "spell_power": 53,
+        "haste": 14
       },
       "armor_value": 0,
       "required_level": 60,
@@ -9618,11 +9590,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 53,
-        "stamina": 13
+        "intellect": 62,
+        "stamina": 15
       },
       "secondary_stats": {
-        "crit_chance_spell": 13
+        "crit_chance_spell": 15
       },
       "armor_value": 0,
       "required_level": 60,
@@ -9653,12 +9625,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 61,
-        "agility": 41
+        "stamina": 56,
+        "agility": 38
       },
       "secondary_stats": {
         "defense_rating": 38,
-        "dodge_rating": 23
+        "hit_rating": 26
       },
       "armor_value": 543,
       "required_level": 60,
@@ -9774,12 +9746,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 35,
-        "stamina": 19
+        "agility": 40,
+        "stamina": 23
       },
       "secondary_stats": {
-        "attack_power": 49,
-        "haste": 15
+        "haste": 20,
+        "hit_rating": 19
       },
       "armor_value": 167,
       "required_level": 60,
@@ -10029,11 +10001,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 38
+        "intellect": 42
       },
       "secondary_stats": {
-        "spell_power": 48,
-        "crit_chance_spell": 13
+        "spell_power": 53,
+        "haste": 14
       },
       "armor_value": 0,
       "required_level": 60,
@@ -10114,12 +10086,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 42,
-        "agility": 28
+        "stamina": 37,
+        "agility": 25
       },
       "secondary_stats": {
-        "defense_rating": 37,
-        "parry_rating": 23
+        "defense_rating": 34,
+        "dodge_rating": 20
       },
       "armor_value": 376,
       "required_level": 60,
@@ -10161,21 +10133,20 @@
       "rarity": "epic",
       "armor_type": "mail",
       "weapon_type": null,
-      "stat_template": "spi_healer",
+      "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "intellect": 22
+        "agility": 24,
+        "intellect": 20
       },
       "secondary_stats": {
-        "healing_power": 81,
-        "mp5": 4
+        "attack_power": 73
       },
       "armor_value": 602,
       "required_level": 60,
       "sell_price": 24471,
-      "identity": "tide_healer",
+      "identity": "hunter",
       "icon_id": "gear_epic_wrist_mail_1",
-      "item_id": "sdg_bracers_of_chewed_hide",
-      "spread_role": "heal"
+      "item_id": "sdg_bracers_of_chewed_hide"
     },
     {
       "name": "Tooth It Left in There",
@@ -10190,7 +10161,7 @@
       },
       "secondary_stats": {
         "attack_power": 39,
-        "crit_chance_physical": 12
+        "hit_rating": 13
       },
       "armor_value": 0,
       "required_level": 60,
@@ -10369,19 +10340,18 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 55,
-        "agility": 37
+        "agility": 59
       },
       "secondary_stats": {
-        "dodge_rating": 28
+        "attack_power": 53,
+        "crit_chance_physical": 16
       },
       "armor_value": 459,
       "required_level": 60,
       "sell_price": 39153,
-      "identity": "bear",
+      "identity": "rogue_crit",
       "icon_id": "gear_epic_head_leather_1",
-      "item_id": "sdg_carters_hat",
-      "spread_role": "tank"
+      "item_id": "sdg_carters_hat"
     },
     {
       "name": "Scarf From the Eleventh Peg",
@@ -10516,12 +10486,12 @@
       "weapon_type": null,
       "stat_template": "str_int_hybrid",
       "primary_stats": {
-        "strength": 31,
-        "intellect": 31
+        "strength": 30,
+        "intellect": 30
       },
       "secondary_stats": {
-        "attack_power": 55,
-        "haste": 18
+        "crit_chance_physical": 19,
+        "hit_rating": 18
       },
       "armor_value": 903,
       "required_level": 60,
@@ -10578,21 +10548,21 @@
       "rarity": "epic",
       "armor_type": "mail",
       "weapon_type": null,
-      "stat_template": "spi_healer",
+      "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "intellect": 43
+        "agility": 33,
+        "intellect": 27
       },
       "secondary_stats": {
-        "healing_power": 59,
-        "mp5": 4
+        "crit_chance_physical": 19,
+        "hit_rating": 18
       },
       "armor_value": 602,
       "required_level": 60,
       "sell_price": 26918,
-      "identity": "tide_healer",
+      "identity": "hunter",
       "icon_id": "gear_epic_waist_mail_1",
-      "item_id": "sdg_pilgrims_iron_belt",
-      "spread_role": "heal"
+      "item_id": "sdg_pilgrims_iron_belt"
     },
     {
       "name": "Wraps of Red Dust",
@@ -10603,20 +10573,19 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 39,
-        "agility": 26
+        "agility": 33,
+        "stamina": 27
       },
       "secondary_stats": {
-        "defense_rating": 27,
+        "crit_chance_physical": 19,
         "hit_rating": 18
       },
       "armor_value": 376,
       "required_level": 60,
       "sell_price": 31812,
-      "identity": "bear",
+      "identity": "feral",
       "icon_id": "gear_epic_hands_leather_1",
-      "item_id": "sdg_wraps_of_red_dust",
-      "spread_role": "tank"
+      "item_id": "sdg_wraps_of_red_dust"
     },
     {
       "name": "Axe He Dropped at Warsong",
@@ -10702,22 +10671,21 @@
       "rarity": "epic",
       "armor_type": "plate",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "str_int_hybrid",
       "primary_stats": {
-        "stamina": 71,
-        "strength": 29
+        "strength": 39,
+        "intellect": 39
       },
       "secondary_stats": {
-        "defense_rating": 37,
-        "dodge_rating": 22
+        "attack_power": 71,
+        "hit_rating": 24
       },
       "armor_value": 1304,
       "required_level": 60,
       "sell_price": 48942,
-      "identity": "tank",
+      "identity": "crusader",
       "icon_id": "gear_epic_legs_plate_1",
-      "item_id": "sdg_warpath_legplates",
-      "spread_role": "tank"
+      "item_id": "sdg_warpath_legplates"
     },
     {
       "name": "Red Dust in a Locket",
@@ -10728,11 +10696,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 25,
-        "stamina": 14
+        "agility": 35,
+        "stamina": 19
       },
       "secondary_stats": {
-        "attack_power": 65
+        "attack_power": 49,
+        "haste": 15
       },
       "armor_value": 0,
       "required_level": 60,
@@ -10750,11 +10719,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 52
+        "intellect": 71
       },
       "secondary_stats": {
-        "spell_power": 65,
-        "spell_hit_rating": 18
+        "crit_chance_spell": 26,
+        "haste": 25
       },
       "armor_value": 735,
       "required_level": 60,
@@ -10858,22 +10827,21 @@
       "rarity": "epic",
       "armor_type": "leather",
       "weapon_type": null,
-      "stat_template": "agi_physical",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "stamina": 64,
-        "agility": 42
+        "spirit": 36,
+        "intellect": 28
       },
       "secondary_stats": {
-        "defense_rating": 30,
-        "hit_rating": 20
+        "healing_power": 92,
+        "crit_chance_spell": 24
       },
       "armor_value": 543,
       "required_level": 60,
       "sell_price": 48942,
-      "identity": "bear",
+      "identity": "healer",
       "icon_id": "gear_epic_chest_leather_1",
-      "item_id": "sdg_vestment_of_the_last_priest",
-      "spread_role": "tank"
+      "item_id": "sdg_vestment_of_the_last_priest"
     },
     {
       "name": "Beads of the Lower Stair",
@@ -10951,11 +10919,11 @@
       "weapon_type": "staff",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 116
+        "intellect": 129
       },
       "secondary_stats": {
-        "spell_power": 147,
-        "crit_chance_spell": 41
+        "spell_power": 162,
+        "haste": 42
       },
       "armor_value": 0,
       "required_level": 60,
@@ -11040,20 +11008,19 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 37,
-        "agility": 25
+        "agility": 33,
+        "stamina": 28
       },
       "secondary_stats": {
-        "defense_rating": 34,
-        "dodge_rating": 20
+        "attack_power": 56,
+        "haste": 18
       },
       "armor_value": 376,
       "required_level": 60,
       "sell_price": 31812,
-      "identity": "bear",
+      "identity": "feral",
       "icon_id": "gear_epic_hands_leather_1",
-      "item_id": "sdg_gloves_of_wildcat_skin",
-      "spread_role": "tank"
+      "item_id": "sdg_gloves_of_wildcat_skin"
     },
     {
       "name": "Cloak of the Long Joist",
@@ -11064,11 +11031,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 25,
-        "stamina": 14
+        "agility": 31,
+        "stamina": 17
       },
       "secondary_stats": {
-        "attack_power": 65
+        "attack_power": 43,
+        "crit_chance_physical": 13
       },
       "armor_value": 167,
       "required_level": 60,
@@ -11086,10 +11054,11 @@
       "weapon_type": "dagger",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 87
+        "agility": 69
       },
       "secondary_stats": {
-        "haste": 32
+        "attack_power": 41,
+        "crit_chance_physical": 12
       },
       "armor_value": 0,
       "required_level": 60,
@@ -11111,11 +11080,11 @@
       "weapon_type": "shield",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 47
+        "intellect": 42
       },
       "secondary_stats": {
-        "spell_power": 60,
-        "haste": 15
+        "spell_power": 54,
+        "spell_hit_rating": 15
       },
       "armor_value": 1013,
       "required_level": 60,
@@ -11188,11 +11157,12 @@
       "weapon_type": null,
       "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "agility": 24,
-        "intellect": 20
+        "agility": 29,
+        "intellect": 25
       },
       "secondary_stats": {
-        "attack_power": 73
+        "attack_power": 49,
+        "crit_chance_physical": 15
       },
       "armor_value": 602,
       "required_level": 60,
@@ -11210,19 +11180,18 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 69,
-        "strength": 28
+        "strength": 70
       },
       "secondary_stats": {
-        "defense_rating": 55
+        "attack_power": 63,
+        "crit_chance_physical": 19
       },
       "armor_value": 1304,
       "required_level": 60,
       "sell_price": 48942,
-      "identity": "tank",
+      "identity": "strength_haste",
       "icon_id": "gear_epic_legs_plate_1",
-      "item_id": "sdg_greaves_chewed_at_the_hem",
-      "spread_role": "tank"
+      "item_id": "sdg_greaves_chewed_at_the_hem"
     },
     {
       "name": "Knot of Old Tails",
@@ -11297,12 +11266,12 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 19,
-        "strength": 49
+        "stamina": 17,
+        "strength": 44
       },
       "secondary_stats": {
-        "dodge_rating": 27,
-        "parry_rating": 23
+        "defense_rating": 33,
+        "dodge_rating": 19
       },
       "armor_value": 1689,
       "required_level": 60,
@@ -11393,22 +11362,21 @@
       "rarity": "epic",
       "armor_type": "plate",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "str_int_hybrid",
       "primary_stats": {
-        "stamina": 49,
-        "strength": 19
+        "strength": 27,
+        "intellect": 27
       },
       "secondary_stats": {
-        "dodge_rating": 27,
-        "parry_rating": 23
+        "attack_power": 50,
+        "hit_rating": 16
       },
       "armor_value": 903,
       "required_level": 60,
       "sell_price": 31812,
-      "identity": "tank",
+      "identity": "crusader",
       "icon_id": "gear_epic_feet_plate_1",
-      "item_id": "sdg_shoe_left_on_the_stair",
-      "spread_role": "tank"
+      "item_id": "sdg_shoe_left_on_the_stair"
     },
     {
       "name": "Hook for a High Lamp",
@@ -11419,11 +11387,12 @@
       "weapon_type": "staff",
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 53,
-        "spirit": 43
+        "intellect": 67,
+        "spirit": 54
       },
       "secondary_stats": {
-        "healing_power": 235
+        "healing_power": 175,
+        "crit_chance_spell": 45
       },
       "armor_value": 0,
       "required_level": 60,
@@ -11445,12 +11414,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 56,
-        "stamina": 31
+        "agility": 50,
+        "stamina": 28
       },
       "secondary_stats": {
-        "attack_power": 80,
-        "haste": 25
+        "attack_power": 70,
+        "hit_rating": 23
       },
       "armor_value": 543,
       "required_level": 60,
@@ -11508,11 +11477,11 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 65
+        "intellect": 58
       },
       "secondary_stats": {
-        "healing_power": 94,
-        "haste": 22
+        "healing_power": 85,
+        "crit_chance_spell": 22
       },
       "armor_value": 869,
       "required_level": 60,
@@ -11579,11 +11548,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 42
+        "intellect": 38
       },
       "secondary_stats": {
-        "spell_power": 53,
-        "haste": 14
+        "spell_power": 47,
+        "spell_hit_rating": 13
       },
       "armor_value": 167,
       "required_level": 60,
@@ -11603,8 +11572,8 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 15,
-        "strength": 38
+        "stamina": 38,
+        "strength": 15
       },
       "secondary_stats": {
         "defense_rating": 33,
@@ -11630,11 +11599,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 65
+        "strength": 59
       },
       "secondary_stats": {
-        "attack_power": 59,
-        "haste": 19
+        "attack_power": 53,
+        "hit_rating": 18
       },
       "armor_value": 1103,
       "required_level": 60,
@@ -11877,21 +11846,20 @@
       "rarity": "epic",
       "armor_type": "leather",
       "weapon_type": null,
-      "stat_template": "spi_healer",
+      "stat_template": "agi_physical",
       "primary_stats": {
-        "spirit": 20,
-        "intellect": 16
+        "agility": 23
       },
       "secondary_stats": {
-        "healing_power": 87
+        "attack_power": 60,
+        "crit_chance_physical": 23
       },
       "armor_value": 376,
       "required_level": 60,
       "sell_price": 24471,
-      "identity": "healer",
+      "identity": "rogue_crit",
       "icon_id": "gear_epic_wrist_leather_1",
-      "item_id": "sdg_hand_wraps,_never_washed",
-      "spread_role": "heal"
+      "item_id": "sdg_hand_wraps,_never_washed"
     },
     {
       "name": "Axe He Was Going to Retire With",
@@ -12038,12 +12006,12 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 31,
-        "intellect": 26
+        "spirit": 21,
+        "intellect": 18
       },
       "secondary_stats": {
-        "healing_power": 49,
-        "haste": 21
+        "healing_power": 57,
+        "crit_chance_spell": 15
       },
       "armor_value": 0,
       "required_level": 60,
@@ -12387,11 +12355,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 59,
-        "spirit": 14
+        "intellect": 70,
+        "spirit": 17
       },
       "secondary_stats": {
-        "haste": 14
+        "haste": 17
       },
       "armor_value": 0,
       "required_level": 60,
@@ -12422,19 +12390,19 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 46,
-        "agility": 30
+        "agility": 36,
+        "stamina": 18
       },
       "secondary_stats": {
-        "dodge_rating": 23
+        "attack_power": 48,
+        "crit_chance_physical": 15
       },
       "armor_value": 376,
       "required_level": 60,
       "sell_price": 26918,
-      "identity": "bear",
+      "identity": "skirmisher",
       "icon_id": "gear_epic_waist_leather_1",
-      "item_id": "sdg_belt_of_the_sealwright",
-      "spread_role": "tank"
+      "item_id": "sdg_belt_of_the_sealwright"
     },
     {
       "name": "Sealwright's Chisel",
@@ -12445,11 +12413,10 @@
       "weapon_type": "dagger",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 69
+        "intellect": 68
       },
       "secondary_stats": {
-        "spell_power": 53,
-        "haste": 31
+        "crit_chance_spell": 31
       },
       "armor_value": 0,
       "required_level": 60,
@@ -12591,19 +12558,18 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 58,
-        "strength": 23
+        "strength": 59
       },
       "secondary_stats": {
-        "defense_rating": 47
+        "attack_power": 53,
+        "hit_rating": 18
       },
       "armor_value": 1103,
       "required_level": 60,
       "sell_price": 39153,
-      "identity": "tank",
+      "identity": "strength_crit",
       "icon_id": "gear_epic_head_plate_1",
-      "item_id": "sdg_lidded_helm",
-      "spread_role": "tank"
+      "item_id": "sdg_lidded_helm"
     },
     {
       "name": "Blink",
@@ -12699,12 +12665,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 61,
-        "agility": 41
+        "stamina": 56,
+        "agility": 38
       },
       "secondary_stats": {
         "defense_rating": 38,
-        "dodge_rating": 23
+        "hit_rating": 26
       },
       "armor_value": 543,
       "required_level": 60,
@@ -12750,12 +12716,11 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 35,
-        "strength": 13
+        "stamina": 61,
+        "strength": 23
       },
       "secondary_stats": {
-        "defense_rating": 41,
-        "dodge_rating": 25
+        "parry_rating": 36
       },
       "armor_value": 1689,
       "required_level": 60,
@@ -12886,21 +12851,21 @@
       "rarity": "epic",
       "armor_type": "cloth",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 53
+        "agility": 35,
+        "stamina": 19
       },
       "secondary_stats": {
-        "defense_rating": 28,
-        "parry_rating": 17
+        "attack_power": 49,
+        "haste": 15
       },
       "armor_value": 167,
       "required_level": 60,
       "sell_price": 26918,
-      "identity": "tank_any",
+      "identity": "agility",
       "icon_id": "gear_epic_back_cloth_1",
-      "item_id": "sdg_cloak_of_the_thin_air",
-      "spread_role": "tank"
+      "item_id": "sdg_cloak_of_the_thin_air"
     },
     {
       "name": "Prayer Said at the Top",
@@ -12936,12 +12901,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 40,
-        "stamina": 20
+        "agility": 36,
+        "stamina": 18
       },
       "secondary_stats": {
-        "attack_power": 55,
-        "haste": 17
+        "attack_power": 48,
+        "hit_rating": 16
       },
       "armor_value": 376,
       "required_level": 60,
@@ -12984,25 +12949,24 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "staff",
-      "stat_template": "spi_healer",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "spirit": 53,
-        "intellect": 43
+        "intellect": 116
       },
       "secondary_stats": {
-        "healing_power": 234
+        "spell_power": 147,
+        "crit_chance_spell": 41
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 61177,
-      "identity": "healer",
+      "identity": "caster_crit",
       "icon_id": "gear_epic_staff_of_the_kept_light",
       "weapon_damage_min": 151,
       "weapon_damage_max": 204,
       "attack_speed": 3.1,
       "block_value": 0,
-      "item_id": "sdg_staff_left_at_the_summit",
-      "spread_role": "heal"
+      "item_id": "sdg_staff_left_at_the_summit"
     },
     {
       "name": "Shoulders of a Stiff Breeze",
@@ -13143,11 +13107,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 38
+        "intellect": 52
       },
       "secondary_stats": {
-        "spell_power": 47,
-        "spell_hit_rating": 13
+        "crit_chance_spell": 19,
+        "haste": 18
       },
       "armor_value": 0,
       "required_level": 60,
@@ -13165,12 +13129,12 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 40,
-        "strength": 22
+        "stamina": 45,
+        "strength": 25
       },
       "secondary_stats": {
-        "defense_rating": 33,
-        "dodge_rating": 20
+        "defense_rating": 37,
+        "parry_rating": 23
       },
       "armor_value": 903,
       "required_level": 60,
@@ -13423,12 +13387,12 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 41,
-        "strength": 16
+        "stamina": 51,
+        "strength": 20
       },
       "secondary_stats": {
-        "defense_rating": 49,
-        "parry_rating": 30
+        "defense_rating": 20,
+        "hit_rating": 14
       },
       "armor_value": 1689,
       "required_level": 60,
@@ -13499,19 +13463,18 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 45,
-        "agility": 30
+        "agility": 28,
+        "stamina": 16
       },
       "secondary_stats": {
-        "dodge_rating": 23
+        "attack_power": 73
       },
       "armor_value": 376,
       "required_level": 60,
       "sell_price": 31812,
-      "identity": "bear",
+      "identity": "agility",
       "icon_id": "gear_epic_feet_leather_1",
-      "item_id": "sdg_boots_that_leave_no_smoke",
-      "spread_role": "tank"
+      "item_id": "sdg_boots_that_leave_no_smoke"
     },
     {
       "name": "Breastplate of the Kept Vigil",
@@ -13545,11 +13508,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 53,
-        "stamina": 13
+        "intellect": 62,
+        "stamina": 15
       },
       "secondary_stats": {
-        "crit_chance_spell": 13
+        "crit_chance_spell": 15
       },
       "armor_value": 0,
       "required_level": 60,
@@ -13624,11 +13587,11 @@
       "weapon_type": "shield",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 42
+        "intellect": 58
       },
       "secondary_stats": {
-        "spell_power": 54,
-        "spell_hit_rating": 15
+        "crit_chance_spell": 22,
+        "haste": 20
       },
       "armor_value": 1013,
       "required_level": 60,
@@ -13696,11 +13659,11 @@
       "weapon_type": "dagger",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 56
+        "intellect": 69
       },
       "secondary_stats": {
-        "spell_power": 43,
-        "crit_chance_spell": 28
+        "spell_power": 53,
+        "haste": 31
       },
       "armor_value": 0,
       "required_level": 60,
@@ -13875,21 +13838,21 @@
       "rarity": "epic",
       "armor_type": "accessory",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 53
+        "agility": 39,
+        "stamina": 22
       },
       "secondary_stats": {
-        "dodge_rating": 21,
-        "parry_rating": 17
+        "crit_chance_physical": 19,
+        "haste": 17
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 29365,
-      "identity": "tank_any",
+      "identity": "agility",
       "icon_id": "gear_epic_ring_of_the_bent_nail",
-      "item_id": "sdg_ring_of_the_struck_name",
-      "spread_role": "tank"
+      "item_id": "sdg_ring_of_the_struck_name"
     }
   ],
   "The Word That Was Never Put Down": [
@@ -13951,20 +13914,19 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 63,
-        "strength": 25
+        "strength": 53,
+        "stamina": 35
       },
       "secondary_stats": {
-        "defense_rating": 47,
-        "dodge_rating": 28
+        "attack_power": 80,
+        "haste": 25
       },
       "armor_value": 1304,
       "required_level": 60,
       "sell_price": 48942,
-      "identity": "tank",
+      "identity": "vanguard",
       "icon_id": "gear_epic_legs_plate_1",
-      "item_id": "sdg_ink_black_legplates",
-      "spread_role": "tank"
+      "item_id": "sdg_ink_black_legplates"
     },
     {
       "name": "Blotting Jerkin",
@@ -14314,12 +14276,12 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 25,
+        "spirit": 26,
         "intellect": 20
       },
       "secondary_stats": {
         "healing_power": 64,
-        "crit_chance_spell": 16
+        "mp5": 5
       },
       "armor_value": 376,
       "required_level": 60,
@@ -14337,11 +14299,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 49
+        "strength": 59
       },
       "secondary_stats": {
-        "attack_power": 44,
-        "hit_rating": 14
+        "crit_chance_physical": 18,
+        "haste": 17
       },
       "armor_value": 903,
       "required_level": 60,
@@ -14524,12 +14486,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 67,
-        "agility": 44
+        "stamina": 61,
+        "agility": 41
       },
       "secondary_stats": {
-        "defense_rating": 41,
-        "parry_rating": 25
+        "defense_rating": 38,
+        "dodge_rating": 23
       },
       "armor_value": 543,
       "required_level": 60,
@@ -14595,21 +14557,20 @@
       "rarity": "epic",
       "armor_type": "mail",
       "weapon_type": null,
-      "stat_template": "spi_healer",
+      "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "intellect": 61
+        "agility": 35,
+        "intellect": 30
       },
       "secondary_stats": {
-        "healing_power": 85,
-        "mp5": 6
+        "attack_power": 105
       },
       "armor_value": 869,
       "required_level": 60,
       "sell_price": 48942,
-      "identity": "tide_healer",
+      "identity": "hunter",
       "icon_id": "gear_epic_legs_mail_1",
-      "item_id": "sdg_leggings_the_color_of_the_road",
-      "spread_role": "heal"
+      "item_id": "sdg_leggings_the_color_of_the_road"
     },
     {
       "name": "Bead That Was Under It",
@@ -14620,19 +14581,18 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 43
+        "strength": 21
       },
       "secondary_stats": {
-        "defense_rating": 29,
-        "dodge_rating": 20
+        "attack_power": 55,
+        "hit_rating": 21
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 29365,
-      "identity": "tank_any",
+      "identity": "strength_hit",
       "icon_id": "gear_epic_neck_1",
-      "item_id": "sdg_bead_that_was_under_it",
-      "spread_role": "tank"
+      "item_id": "sdg_bead_that_was_under_it"
     },
     {
       "name": "Roof Beam of the Inn",
@@ -14801,25 +14761,24 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "dagger",
-      "stat_template": "agi_physical",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "agility": 35,
-        "stamina": 20
+        "intellect": 52
       },
       "secondary_stats": {
-        "attack_power": 89
+        "spell_power": 66,
+        "crit_chance_spell": 18
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 46495,
-      "identity": "agility",
+      "identity": "caster_crit",
       "icon_id": "gear_epic_dagger_2",
       "weapon_damage_min": 275,
       "weapon_damage_max": 372,
       "attack_speed": 1.7,
       "block_value": 0,
-      "item_id": "sdg_hook_for_the_lowest_ring",
-      "spread_role": "phys"
+      "item_id": "sdg_hook_for_the_lowest_ring"
     }
   ],
   "What the Shrine Was Facing": [
@@ -14964,18 +14923,18 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 48
+        "strength": 43
       },
       "secondary_stats": {
-        "defense_rating": 38
+        "attack_power": 39,
+        "crit_chance_physical": 12
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 29365,
-      "identity": "tank_any",
+      "identity": "strength_hit",
       "icon_id": "gear_epic_neck_4",
-      "item_id": "sdg_chain_of_the_alderman_of_veyl",
-      "spread_role": "tank"
+      "item_id": "sdg_chain_of_the_alderman_of_veyl"
     },
     {
       "name": "Coat With Nine Buttons Done Up",
@@ -15036,12 +14995,12 @@
       "weapon_type": "mace_1h",
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 30,
-        "intellect": 24
+        "spirit": 31,
+        "intellect": 25
       },
       "secondary_stats": {
-        "healing_power": 79,
-        "crit_chance_spell": 20
+        "healing_power": 78,
+        "mp5": 6
       },
       "armor_value": 0,
       "required_level": 60,
@@ -15269,11 +15228,11 @@
       "weapon_type": "shield",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 58
+        "intellect": 46
       },
       "secondary_stats": {
-        "crit_chance_spell": 22,
-        "haste": 20
+        "spell_power": 35,
+        "crit_chance_spell": 23
       },
       "armor_value": 1013,
       "required_level": 60,
@@ -15318,11 +15277,10 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 41
+        "intellect": 22
       },
       "secondary_stats": {
-        "spell_power": 32,
-        "crit_chance_spell": 20
+        "spell_power": 77
       },
       "armor_value": 0,
       "required_level": 60,
@@ -15427,21 +15385,21 @@
       "rarity": "epic",
       "armor_type": "plate",
       "weapon_type": null,
-      "stat_template": "spi_healer",
+      "stat_template": "str_physical",
       "primary_stats": {
-        "intellect": 27
+        "strength": 40,
+        "stamina": 26
       },
       "secondary_stats": {
-        "healing_power": 100,
-        "mp5": 5
+        "attack_power": 60,
+        "crit_chance_physical": 18
       },
       "armor_value": 1103,
       "required_level": 60,
       "sell_price": 39153,
-      "identity": "plate_healer",
+      "identity": "vanguard",
       "icon_id": "gear_epic_shoulder_plate_1",
-      "item_id": "sdg_mandible_plate_of_the_last_turn",
-      "spread_role": "heal"
+      "item_id": "sdg_mandible_plate_of_the_last_turn"
     },
     {
       "name": "Spoil-Caked Boots",
@@ -15456,7 +15414,7 @@
         "agility": 28
       },
       "secondary_stats": {
-        "dodge_rating": 28,
+        "defense_rating": 37,
         "parry_rating": 23
       },
       "armor_value": 376,
@@ -15569,11 +15527,11 @@
       "weapon_type": "dagger",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 71
+        "intellect": 58
       },
       "secondary_stats": {
-        "crit_chance_spell": 26,
-        "haste": 25
+        "spell_power": 43,
+        "spell_hit_rating": 25
       },
       "armor_value": 0,
       "required_level": 60,
@@ -15595,19 +15553,19 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 65,
-        "agility": 44
+        "agility": 37,
+        "stamina": 19
       },
       "secondary_stats": {
-        "dodge_rating": 33
+        "attack_power": 97,
+        "hit_rating": 19
       },
       "armor_value": 543,
       "required_level": 60,
       "sell_price": 48942,
-      "identity": "bear",
+      "identity": "skirmisher",
       "icon_id": "gear_epic_legs_leather_1",
-      "item_id": "sdg_legguards_of_the_long_listening",
-      "spread_role": "tank"
+      "item_id": "sdg_legguards_of_the_long_listening"
     },
     {
       "name": "Chip Off the Black Door",
@@ -15755,19 +15713,18 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 56,
-        "agility": 37
+        "agility": 34,
+        "stamina": 19
       },
       "secondary_stats": {
-        "dodge_rating": 28
+        "attack_power": 90
       },
       "armor_value": 459,
       "required_level": 60,
       "sell_price": 39153,
-      "identity": "bear",
+      "identity": "agility",
       "icon_id": "gear_epic_shoulder_leather_1",
-      "item_id": "sdg_white_ruff_of_the_first_answer",
-      "spread_role": "tank"
+      "item_id": "sdg_white_ruff_of_the_first_answer"
     },
     {
       "name": "Fang Off the Bargain",
@@ -15912,10 +15869,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 22
+        "intellect": 47
       },
       "secondary_stats": {
-        "spell_power": 77
+        "spell_power": 37,
+        "crit_chance_spell": 10
       },
       "armor_value": 0,
       "required_level": 60,
@@ -16119,21 +16077,21 @@
       "rarity": "epic",
       "armor_type": "plate",
       "weapon_type": null,
-      "stat_template": "spi_healer",
+      "stat_template": "str_physical",
       "primary_stats": {
-        "intellect": 22
+        "stamina": 40,
+        "strength": 22
       },
       "secondary_stats": {
-        "healing_power": 82,
-        "mp5": 4
+        "defense_rating": 33,
+        "dodge_rating": 20
       },
       "armor_value": 903,
       "required_level": 60,
       "sell_price": 24471,
-      "identity": "plate_healer",
+      "identity": "warden",
       "icon_id": "gear_epic_wrist_plate_1",
-      "item_id": "sdg_ingriths_vambraces",
-      "spread_role": "heal"
+      "item_id": "sdg_ingriths_vambraces"
     },
     {
       "name": "Oathbound Mantle of the Row",
@@ -16192,11 +16150,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 37,
-        "agility": 25
+        "stamina": 42,
+        "agility": 28
       },
       "secondary_stats": {
-        "defense_rating": 48
+        "dodge_rating": 28,
+        "parry_rating": 23
       },
       "armor_value": 376,
       "required_level": 60,
@@ -16214,21 +16173,20 @@
       "rarity": "epic",
       "armor_type": "plate",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "str_int_hybrid",
       "primary_stats": {
-        "stamina": 59,
-        "strength": 24
+        "strength": 31,
+        "intellect": 31
       },
       "secondary_stats": {
-        "defense_rating": 47
+        "attack_power": 83
       },
       "armor_value": 1103,
       "required_level": 60,
       "sell_price": 39153,
-      "identity": "tank",
+      "identity": "crusader",
       "icon_id": "gear_epic_head_plate_1",
-      "item_id": "sdg_crown_hed_taken_off",
-      "spread_role": "tank"
+      "item_id": "sdg_crown_hed_taken_off"
     },
     {
       "name": "Robe of the Quiet Winter",
@@ -16369,21 +16327,19 @@
       "rarity": "epic",
       "armor_type": "accessory",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "stamina": 54
+        "intellect": 49
       },
       "secondary_stats": {
-        "defense_rating": 20,
-        "dodge_rating": 12
+        "crit_chance_spell": 23
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 29365,
-      "identity": "tank_any",
+      "identity": "haste_caster",
       "icon_id": "gear_epic_neck_2",
-      "item_id": "sdg_name_badge,_nearly_right",
-      "spread_role": "tank"
+      "item_id": "sdg_name_badge,_nearly_right"
     },
     {
       "name": "Date Stamp Grown From Wood",
@@ -16629,12 +16585,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 31,
-        "stamina": 17
+        "agility": 34,
+        "stamina": 19
       },
       "secondary_stats": {
-        "attack_power": 43,
-        "crit_chance_physical": 13
+        "crit_chance_physical": 16,
+        "hit_rating": 16
       },
       "armor_value": 167,
       "required_level": 60,
@@ -16698,11 +16654,11 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 59
+        "agility": 64
       },
       "secondary_stats": {
-        "attack_power": 53,
-        "hit_rating": 18
+        "crit_chance_physical": 20,
+        "hit_rating": 19
       },
       "armor_value": 459,
       "required_level": 60,
@@ -16720,11 +16676,11 @@
       "weapon_type": "dagger",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 57
+        "intellect": 52
       },
       "secondary_stats": {
-        "spell_power": 73,
-        "haste": 19
+        "spell_power": 65,
+        "spell_hit_rating": 18
       },
       "armor_value": 0,
       "required_level": 60,
@@ -16809,12 +16765,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 56,
-        "agility": 38
+        "stamina": 54,
+        "agility": 36
       },
       "secondary_stats": {
-        "defense_rating": 38,
-        "hit_rating": 26
+        "defense_rating": 48,
+        "dodge_rating": 29
       },
       "armor_value": 543,
       "required_level": 60,
@@ -16924,21 +16880,20 @@
       "rarity": "epic",
       "armor_type": "accessory",
       "weapon_type": null,
-      "stat_template": "spi_healer",
+      "stat_template": "str_physical",
       "primary_stats": {
-        "spirit": 17,
-        "intellect": 14
+        "strength": 20
       },
       "secondary_stats": {
-        "healing_power": 76
+        "attack_power": 53,
+        "crit_chance_physical": 20
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 29365,
-      "identity": "healer",
+      "identity": "strength_crit",
       "icon_id": "gear_epic_neck_1",
-      "item_id": "sdg_keystone_chip",
-      "spread_role": "heal"
+      "item_id": "sdg_keystone_chip"
     },
     {
       "name": "Boots Sunk to the Ankle",
@@ -17087,12 +17042,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 26,
-        "stamina": 13
+        "agility": 40,
+        "stamina": 20
       },
       "secondary_stats": {
-        "attack_power": 68,
-        "hit_rating": 13
+        "attack_power": 55,
+        "haste": 17
       },
       "armor_value": 376,
       "required_level": 60,
@@ -17110,11 +17065,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 23
+        "strength": 53
       },
       "secondary_stats": {
-        "attack_power": 62,
-        "hit_rating": 23
+        "crit_chance_physical": 16,
+        "hit_rating": 16
       },
       "armor_value": 903,
       "required_level": 60,
@@ -17161,20 +17116,18 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 54,
-        "agility": 36
+        "agility": 70
       },
       "secondary_stats": {
-        "defense_rating": 48,
-        "dodge_rating": 29
+        "attack_power": 63,
+        "crit_chance_physical": 19
       },
       "armor_value": 543,
       "required_level": 60,
       "sell_price": 48942,
-      "identity": "bear",
+      "identity": "rogue_crit",
       "icon_id": "gear_epic_chest_leather_1",
-      "item_id": "sdg_coat_he_was_married_in",
-      "spread_role": "tank"
+      "item_id": "sdg_coat_he_was_married_in"
     },
     {
       "name": "Collar of the First Winter",
@@ -17183,22 +17136,20 @@
       "rarity": "epic",
       "armor_type": "accessory",
       "weapon_type": null,
-      "stat_template": "spi_healer",
+      "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "spirit": 23,
-        "intellect": 19
+        "agility": 22,
+        "intellect": 18
       },
       "secondary_stats": {
-        "healing_power": 57,
-        "mp5": 4
+        "attack_power": 65
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 29365,
-      "identity": "healer",
+      "identity": "hunter",
       "icon_id": "gear_epic_neck_3",
-      "item_id": "sdg_collar_of_the_first_winter",
-      "spread_role": "heal"
+      "item_id": "sdg_collar_of_the_first_winter"
     },
     {
       "name": "Helm of a Ship That Isn't Counted",
@@ -17418,7 +17369,7 @@
         "strength": 19
       },
       "secondary_stats": {
-        "dodge_rating": 29
+        "defense_rating": 38
       },
       "armor_value": 1689,
       "required_level": 60,
@@ -17501,21 +17452,21 @@
       "rarity": "epic",
       "armor_type": "mail",
       "weapon_type": null,
-      "stat_template": "spi_healer",
+      "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "intellect": 27
+        "agility": 36,
+        "intellect": 30
       },
       "secondary_stats": {
-        "healing_power": 100,
-        "mp5": 5
+        "attack_power": 60,
+        "crit_chance_physical": 18
       },
       "armor_value": 735,
       "required_level": 60,
       "sell_price": 39153,
-      "identity": "tide_healer",
+      "identity": "hunter",
       "icon_id": "gear_epic_shoulder_mail_1",
-      "item_id": "sdg_khurs_shoulder_yoke",
-      "spread_role": "heal"
+      "item_id": "sdg_khurs_shoulder_yoke"
     },
     {
       "name": "Slitting Knife",
@@ -17526,10 +17477,10 @@
       "weapon_type": "dagger",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 70
+        "agility": 71
       },
       "secondary_stats": {
-        "crit_chance_physical": 25
+        "hit_rating": 27
       },
       "armor_value": 0,
       "required_level": 60,
@@ -17551,20 +17502,19 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 42,
-        "agility": 28
+        "agility": 29,
+        "stamina": 25
       },
       "secondary_stats": {
-        "dodge_rating": 28,
-        "parry_rating": 23
+        "attack_power": 49,
+        "crit_chance_physical": 15
       },
       "armor_value": 376,
       "required_level": 60,
       "sell_price": 26918,
-      "identity": "bear",
+      "identity": "feral",
       "icon_id": "gear_epic_waist_leather_1",
-      "item_id": "sdg_dry_water_skin",
-      "spread_role": "tank"
+      "item_id": "sdg_dry_water_skin"
     },
     {
       "name": "Hoof-Guards of the Five Clans",
@@ -17597,21 +17547,20 @@
       "rarity": "epic",
       "armor_type": "cloth",
       "weapon_type": null,
-      "stat_template": "spi_healer",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 28,
-        "spirit": 23
+        "intellect": 82
       },
       "secondary_stats": {
-        "healing_power": 124
+        "spell_power": 64,
+        "haste": 17
       },
       "armor_value": 271,
       "required_level": 60,
       "sell_price": 48942,
-      "identity": "high_healer",
+      "identity": "shadow",
       "icon_id": "gear_epic_chest_cloth_1",
-      "item_id": "sdg_vest_of_things_that_dont_grow",
-      "spread_role": "heal"
+      "item_id": "sdg_vest_of_things_that_dont_grow"
     },
     {
       "name": "Star-Burnt Helm",
@@ -17622,11 +17571,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 57
+        "intellect": 52
       },
       "secondary_stats": {
-        "spell_power": 73,
-        "haste": 19
+        "spell_power": 65,
+        "spell_hit_rating": 18
       },
       "armor_value": 735,
       "required_level": 60,
@@ -17695,11 +17644,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 53,
-        "stamina": 13
+        "intellect": 62,
+        "stamina": 15
       },
       "secondary_stats": {
-        "crit_chance_spell": 13
+        "crit_chance_spell": 15
       },
       "armor_value": 0,
       "required_level": 60,
@@ -17756,20 +17705,19 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 67,
-        "agility": 44
+        "agility": 56,
+        "stamina": 31
       },
       "secondary_stats": {
-        "defense_rating": 41,
-        "parry_rating": 25
+        "attack_power": 80,
+        "haste": 25
       },
       "armor_value": 543,
       "required_level": 60,
       "sell_price": 48942,
-      "identity": "bear",
+      "identity": "agility",
       "icon_id": "gear_epic_chest_leather_1",
-      "item_id": "sdg_oilcloth_apron",
-      "spread_role": "tank"
+      "item_id": "sdg_oilcloth_apron"
     },
     {
       "name": "Vial of Clean Sand",
@@ -18006,19 +17954,19 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 46,
-        "agility": 30
+        "agility": 40,
+        "stamina": 20
       },
       "secondary_stats": {
-        "dodge_rating": 23
+        "attack_power": 55,
+        "haste": 17
       },
       "armor_value": 376,
       "required_level": 60,
       "sell_price": 31812,
-      "identity": "bear",
+      "identity": "skirmisher",
       "icon_id": "gear_epic_feet_leather_1",
-      "item_id": "sdg_boots_of_the_black_slip",
-      "spread_role": "tank"
+      "item_id": "sdg_boots_of_the_black_slip"
     },
     {
       "name": "Hood Scorched on One Side",
@@ -18053,20 +18001,19 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 66,
-        "strength": 26
+        "strength": 47,
+        "stamina": 31
       },
       "secondary_stats": {
-        "defense_rating": 38,
-        "hit_rating": 25
+        "attack_power": 71,
+        "crit_chance_physical": 21
       },
       "armor_value": 1304,
       "required_level": 60,
       "sell_price": 48942,
-      "identity": "tank",
+      "identity": "vanguard",
       "icon_id": "gear_epic_chest_plate_1",
-      "item_id": "sdg_breastplate_of_the_far_landing",
-      "spread_role": "tank"
+      "item_id": "sdg_breastplate_of_the_far_landing"
     },
     {
       "name": "Obsidian Knuckles",
@@ -18077,11 +18024,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 53
+        "strength": 61
       },
       "secondary_stats": {
-        "crit_chance_physical": 16,
-        "hit_rating": 16
+        "haste": 20,
+        "hit_rating": 18
       },
       "armor_value": 903,
       "required_level": 60,
@@ -18186,24 +18133,24 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "staff",
-      "stat_template": "int_caster",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 93
+        "spirit": 53,
+        "intellect": 43
       },
       "secondary_stats": {
-        "spell_power": 209
+        "healing_power": 235
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 61177,
-      "identity": "caster",
+      "identity": "healer",
       "icon_id": "gear_epic_staff_of_the_noise_that_isnt_there",
       "weapon_damage_min": 151,
       "weapon_damage_max": 204,
       "attack_speed": 3.3,
       "block_value": 0,
-      "item_id": "sdg_urshas_straw_broom",
-      "spread_role": "cast"
+      "item_id": "sdg_urshas_straw_broom"
     },
     {
       "name": "Paw-Mitts of the Warm Den",
@@ -18214,11 +18161,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 37,
-        "agility": 25
+        "stamina": 42,
+        "agility": 28
       },
       "secondary_stats": {
-        "defense_rating": 48
+        "defense_rating": 37,
+        "parry_rating": 23
       },
       "armor_value": 376,
       "required_level": 60,
@@ -18287,12 +18235,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 29,
-        "stamina": 25
+        "agility": 33,
+        "stamina": 28
       },
       "secondary_stats": {
-        "attack_power": 49,
-        "crit_chance_physical": 15
+        "attack_power": 56,
+        "haste": 18
       },
       "armor_value": 376,
       "required_level": 60,
@@ -18332,11 +18280,12 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 49,
-        "strength": 19
+        "stamina": 54,
+        "strength": 20
       },
       "secondary_stats": {
-        "defense_rating": 38
+        "dodge_rating": 21,
+        "parry_rating": 17
       },
       "armor_value": 1689,
       "required_level": 60,
@@ -18420,11 +18369,12 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 17,
-        "strength": 43
+        "stamina": 19,
+        "strength": 49
       },
       "secondary_stats": {
-        "defense_rating": 48
+        "defense_rating": 37,
+        "parry_rating": 22
       },
       "armor_value": 1689,
       "required_level": 60,
@@ -18468,11 +18418,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 42
+        "intellect": 50
       },
       "secondary_stats": {
-        "spell_power": 32,
-        "spell_hit_rating": 18
+        "spell_power": 38,
+        "haste": 23
       },
       "armor_value": 0,
       "required_level": 60,
@@ -18589,12 +18539,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 51,
-        "agility": 34
+        "stamina": 45,
+        "agility": 31
       },
       "secondary_stats": {
-        "defense_rating": 46,
-        "parry_rating": 28
+        "defense_rating": 41,
+        "dodge_rating": 24
       },
       "armor_value": 459,
       "required_level": 60,
@@ -18908,11 +18858,11 @@
       "weapon_type": "staff",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 159
+        "intellect": 130
       },
       "secondary_stats": {
-        "crit_chance_spell": 59,
-        "haste": 55
+        "spell_power": 96,
+        "spell_hit_rating": 56
       },
       "armor_value": 0,
       "required_level": 60,
@@ -19112,21 +19062,20 @@
       "rarity": "epic",
       "armor_type": "accessory",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 53
+        "agility": 25,
+        "stamina": 14
       },
       "secondary_stats": {
-        "defense_rating": 28,
-        "parry_rating": 17
+        "attack_power": 65
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 29365,
-      "identity": "tank_any",
+      "identity": "agility",
       "icon_id": "gear_epic_neck_2",
-      "item_id": "sdg_brambles_good_collar",
-      "spread_role": "tank"
+      "item_id": "sdg_brambles_good_collar"
     },
     {
       "name": "Stick He Brought Back",
@@ -19232,25 +19181,23 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "shield",
-      "stat_template": "str_physical",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "stamina": 61,
-        "strength": 23
+        "intellect": 36
       },
       "secondary_stats": {
-        "parry_rating": 36
+        "spell_power": 75
       },
-      "armor_value": 1689,
+      "armor_value": 1013,
       "required_level": 60,
       "sell_price": 39153,
-      "identity": "shield_tank",
+      "identity": "mail_caster",
       "icon_id": "gear_epic_shield_3",
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
       "attack_speed": 0.0,
-      "block_value": 197,
-      "item_id": "sdg_lamp_glass_buckler",
-      "spread_role": "tank"
+      "block_value": 118,
+      "item_id": "sdg_lamp_glass_buckler"
     },
     {
       "name": "Gloves for Waving In",
@@ -19439,25 +19386,24 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "mace_1h",
-      "stat_template": "spi_healer",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "spirit": 24,
-        "intellect": 19
+        "intellect": 21
       },
       "secondary_stats": {
-        "healing_power": 105
+        "spell_power": 81,
+        "crit_chance_spell": 32
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 46495,
-      "identity": "healer",
+      "identity": "caster_crit",
       "icon_id": "gear_epic_mace_1h_3",
       "weapon_damage_min": 275,
       "weapon_damage_max": 372,
       "attack_speed": 2.8,
       "block_value": 0,
-      "item_id": "sdg_azendas_shoe",
-      "spread_role": "heal"
+      "item_id": "sdg_azendas_shoe"
     },
     {
       "name": "Gown on the Fortieth Stand",
@@ -19488,22 +19434,20 @@
       "rarity": "epic",
       "armor_type": "mail",
       "weapon_type": null,
-      "stat_template": "agi_int_hybrid",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "agility": 41,
-        "intellect": 34
+        "intellect": 57
       },
       "secondary_stats": {
-        "attack_power": 68,
-        "haste": 21
+        "spell_power": 73,
+        "haste": 19
       },
       "armor_value": 735,
       "required_level": 60,
       "sell_price": 39153,
-      "identity": "hunter",
+      "identity": "mail_caster",
       "icon_id": "gear_epic_head_mail_1",
-      "item_id": "sdg_pearl_net_for_the_hair",
-      "spread_role": "phys"
+      "item_id": "sdg_pearl_net_for_the_hair"
     },
     {
       "name": "Comb of a Thousand Mornings",
@@ -19606,20 +19550,18 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 51,
-        "agility": 34
+        "agility": 73
       },
       "secondary_stats": {
-        "defense_rating": 46,
-        "parry_rating": 28
+        "crit_chance_physical": 22,
+        "haste": 21
       },
       "armor_value": 459,
       "required_level": 60,
       "sell_price": 39153,
-      "identity": "bear",
+      "identity": "rogue_crit",
       "icon_id": "gear_epic_head_leather_1",
-      "item_id": "sdg_lamp_black_cap",
-      "spread_role": "tank"
+      "item_id": "sdg_lamp_black_cap"
     },
     {
       "name": "Ladder-Worn Boots",
@@ -19729,19 +19671,17 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 48,
-        "strength": 19
+        "strength": 41
       },
       "secondary_stats": {
-        "defense_rating": 38
+        "attack_power": 67
       },
       "armor_value": 903,
       "required_level": 60,
       "sell_price": 31812,
-      "identity": "tank",
+      "identity": "strength_hit",
       "icon_id": "gear_epic_hands_plate_1",
-      "item_id": "sdg_gauntlets_warm_from_the_sun",
-      "spread_role": "tank"
+      "item_id": "sdg_gauntlets_warm_from_the_sun"
     },
     {
       "name": "Leggings of the Long Shadow",
@@ -19752,12 +19692,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 50,
-        "stamina": 28
+        "agility": 56,
+        "stamina": 31
       },
       "secondary_stats": {
-        "attack_power": 70,
-        "crit_chance_physical": 21
+        "attack_power": 80,
+        "haste": 25
       },
       "armor_value": 543,
       "required_level": 60,
@@ -19816,11 +19756,11 @@
       "weapon_type": "dagger",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 58
+        "intellect": 56
       },
       "secondary_stats": {
         "spell_power": 43,
-        "spell_hit_rating": 25
+        "crit_chance_spell": 28
       },
       "armor_value": 0,
       "required_level": 60,
@@ -19933,21 +19873,20 @@
       "rarity": "epic",
       "armor_type": "plate",
       "weapon_type": null,
-      "stat_template": "spi_healer",
+      "stat_template": "str_int_hybrid",
       "primary_stats": {
-        "intellect": 22
+        "strength": 25,
+        "intellect": 25
       },
       "secondary_stats": {
-        "healing_power": 81,
-        "mp5": 4
+        "attack_power": 68
       },
       "armor_value": 903,
       "required_level": 60,
       "sell_price": 31812,
-      "identity": "plate_healer",
+      "identity": "crusader",
       "icon_id": "gear_epic_hands_plate_1",
-      "item_id": "sdg_parade_gauntlets,_never_worn",
-      "spread_role": "heal"
+      "item_id": "sdg_parade_gauntlets,_never_worn"
     },
     {
       "name": "Blue Edge of the General",
@@ -20048,12 +19987,12 @@
       "weapon_type": "mace_1h",
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 44,
-        "intellect": 34
+        "spirit": 34,
+        "intellect": 27
       },
       "secondary_stats": {
-        "healing_power": 67,
-        "haste": 29
+        "healing_power": 88,
+        "haste": 21
       },
       "armor_value": 0,
       "required_level": 60,
@@ -20148,20 +20087,19 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 66,
-        "strength": 26
+        "strength": 47,
+        "stamina": 31
       },
       "secondary_stats": {
-        "defense_rating": 38,
-        "hit_rating": 25
+        "attack_power": 71,
+        "hit_rating": 23
       },
       "armor_value": 1304,
       "required_level": 60,
       "sell_price": 48942,
-      "identity": "tank",
+      "identity": "vanguard",
       "icon_id": "gear_epic_legs_plate_1",
-      "item_id": "sdg_legplates_of_black_glass",
-      "spread_role": "tank"
+      "item_id": "sdg_legplates_of_black_glass"
     },
     {
       "name": "Receiver, Off the Hook",
@@ -20334,11 +20272,11 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 49
+        "agility": 53
       },
       "secondary_stats": {
-        "attack_power": 44,
-        "hit_rating": 14
+        "crit_chance_physical": 16,
+        "hit_rating": 16
       },
       "armor_value": 376,
       "required_level": 60,
@@ -20384,11 +20322,12 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 43,
-        "strength": 17
+        "stamina": 49,
+        "strength": 19
       },
       "secondary_stats": {
-        "defense_rating": 48
+        "dodge_rating": 27,
+        "parry_rating": 23
       },
       "armor_value": 1689,
       "required_level": 60,
@@ -20436,12 +20375,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 53,
-        "strength": 21
+        "stamina": 59,
+        "strength": 23
       },
       "secondary_stats": {
-        "defense_rating": 40,
-        "dodge_rating": 24
+        "defense_rating": 47
       },
       "armor_value": 1103,
       "required_level": 60,
@@ -20520,21 +20458,20 @@
       "rarity": "epic",
       "armor_type": "accessory",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 53
+        "agility": 20
       },
       "secondary_stats": {
-        "defense_rating": 28,
-        "parry_rating": 17
+        "attack_power": 53,
+        "crit_chance_physical": 20
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 29365,
-      "identity": "tank_any",
+      "identity": "rogue_crit",
       "icon_id": "gear_epic_ring_that_tells_the_weather",
-      "item_id": "sdg_ring_of_the_lower_gate",
-      "spread_role": "tank"
+      "item_id": "sdg_ring_of_the_lower_gate"
     },
     {
       "name": "Purser's White Gloves",
@@ -20684,19 +20621,19 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 70,
-        "strength": 28
+        "strength": 39,
+        "stamina": 26
       },
       "secondary_stats": {
-        "defense_rating": 56
+        "attack_power": 90,
+        "hit_rating": 20
       },
       "armor_value": 1304,
       "required_level": 60,
       "sell_price": 48942,
-      "identity": "tank",
+      "identity": "vanguard",
       "icon_id": "gear_epic_chest_plate_1",
-      "item_id": "sdg_boiler_plate_cuirass",
-      "spread_role": "tank"
+      "item_id": "sdg_boiler_plate_cuirass"
     },
     {
       "name": "Ticket, Third Class",
@@ -20914,12 +20851,11 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 51,
-        "strength": 20
+        "stamina": 49,
+        "strength": 19
       },
       "secondary_stats": {
-        "defense_rating": 20,
-        "hit_rating": 14
+        "dodge_rating": 29
       },
       "armor_value": 1689,
       "required_level": 60,
@@ -21125,12 +21061,11 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 37,
-        "agility": 25
+        "stamina": 45,
+        "agility": 30
       },
       "secondary_stats": {
-        "defense_rating": 34,
-        "dodge_rating": 20
+        "dodge_rating": 23
       },
       "armor_value": 376,
       "required_level": 60,
@@ -21374,11 +21309,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 42
+        "intellect": 38
       },
       "secondary_stats": {
-        "spell_power": 53,
-        "haste": 14
+        "spell_power": 47,
+        "spell_hit_rating": 13
       },
       "armor_value": 0,
       "required_level": 60,
@@ -21485,12 +21420,11 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 45,
-        "agility": 31
+        "stamina": 55,
+        "agility": 37
       },
       "secondary_stats": {
-        "defense_rating": 41,
-        "dodge_rating": 24
+        "dodge_rating": 28
       },
       "armor_value": 459,
       "required_level": 60,
@@ -21558,19 +21492,19 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 59,
-        "strength": 24
+        "strength": 40,
+        "stamina": 26
       },
       "secondary_stats": {
-        "defense_rating": 47
+        "attack_power": 60,
+        "hit_rating": 20
       },
       "armor_value": 1103,
       "required_level": 60,
       "sell_price": 39153,
-      "identity": "tank",
+      "identity": "vanguard",
       "icon_id": "gear_epic_shoulder_plate_1",
-      "item_id": "sdg_shoulderguards_of_the_first_sound",
-      "spread_role": "tank"
+      "item_id": "sdg_shoulderguards_of_the_first_sound"
     },
     {
       "name": "Treads of the Loud Desert",
@@ -21581,11 +21515,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 53
+        "strength": 49
       },
       "secondary_stats": {
-        "attack_power": 49,
-        "haste": 15
+        "attack_power": 44,
+        "hit_rating": 14
       },
       "armor_value": 903,
       "required_level": 60,
@@ -21691,20 +21625,19 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 42,
-        "agility": 28
+        "agility": 29,
+        "stamina": 25
       },
       "secondary_stats": {
-        "defense_rating": 37,
-        "parry_rating": 23
+        "attack_power": 49,
+        "crit_chance_physical": 15
       },
       "armor_value": 376,
       "required_level": 60,
       "sell_price": 24471,
-      "identity": "bear",
+      "identity": "feral",
       "icon_id": "gear_epic_wrist_leather_1",
-      "item_id": "sdg_catch_rope_bracers",
-      "spread_role": "tank"
+      "item_id": "sdg_catch_rope_bracers"
     },
     {
       "name": "Saddle-Leather Leggings",
@@ -21715,11 +21648,12 @@
       "weapon_type": null,
       "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "agility": 35,
-        "intellect": 30
+        "agility": 42,
+        "intellect": 36
       },
       "secondary_stats": {
-        "attack_power": 105
+        "attack_power": 72,
+        "crit_chance_physical": 21
       },
       "armor_value": 869,
       "required_level": 60,
@@ -21811,11 +21745,12 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 42,
+        "stamina": 43,
         "strength": 18
       },
       "secondary_stats": {
-        "defense_rating": 48
+        "defense_rating": 33,
+        "dodge_rating": 20
       },
       "armor_value": 903,
       "required_level": 60,
@@ -22167,21 +22102,20 @@
       "rarity": "epic",
       "armor_type": "mail",
       "weapon_type": null,
-      "stat_template": "spi_healer",
+      "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "intellect": 22
+        "agility": 24,
+        "intellect": 20
       },
       "secondary_stats": {
-        "healing_power": 81,
-        "mp5": 4
+        "attack_power": 73
       },
       "armor_value": 602,
       "required_level": 60,
       "sell_price": 26918,
-      "identity": "tide_healer",
+      "identity": "hunter",
       "icon_id": "gear_epic_waist_mail_1",
-      "item_id": "sdg_barrow_strap",
-      "spread_role": "heal"
+      "item_id": "sdg_barrow_strap"
     },
     {
       "name": "Yoke of the Long Shift",
@@ -22192,12 +22126,12 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 60,
-        "strength": 23
+        "stamina": 53,
+        "strength": 21
       },
       "secondary_stats": {
-        "defense_rating": 45,
-        "parry_rating": 27
+        "defense_rating": 40,
+        "dodge_rating": 24
       },
       "armor_value": 1103,
       "required_level": 60,
@@ -22215,20 +22149,20 @@
       "rarity": "epic",
       "armor_type": "accessory",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "stamina": 48
+        "intellect": 38
       },
       "secondary_stats": {
-        "defense_rating": 38
+        "spell_power": 48,
+        "crit_chance_spell": 13
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 29365,
-      "identity": "tank_any",
+      "identity": "caster_crit",
       "icon_id": "gear_epic_ring_that_tells_the_weather",
-      "item_id": "sdg_thumbprint_signet",
-      "spread_role": "tank"
+      "item_id": "sdg_thumbprint_signet"
     },
     {
       "name": "Unfired Mask",
@@ -22393,12 +22327,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 39,
+        "agility": 38,
         "stamina": 22
       },
       "secondary_stats": {
-        "attack_power": 55,
-        "haste": 17
+        "crit_chance_physical": 18,
+        "hit_rating": 18
       },
       "armor_value": 376,
       "required_level": 60,
@@ -22466,12 +22400,12 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 19,
-        "strength": 49
+        "stamina": 15,
+        "strength": 38
       },
       "secondary_stats": {
-        "defense_rating": 37,
-        "parry_rating": 22
+        "defense_rating": 33,
+        "hit_rating": 22
       },
       "armor_value": 1689,
       "required_level": 60,
@@ -22491,21 +22425,21 @@
       "rarity": "epic",
       "armor_type": "plate",
       "weapon_type": null,
-      "stat_template": "spi_healer",
+      "stat_template": "str_physical",
       "primary_stats": {
-        "intellect": 27
+        "strength": 40,
+        "stamina": 26
       },
       "secondary_stats": {
-        "healing_power": 100,
-        "mp5": 5
+        "attack_power": 60,
+        "crit_chance_physical": 18
       },
       "armor_value": 1103,
       "required_level": 60,
       "sell_price": 39153,
-      "identity": "plate_healer",
+      "identity": "vanguard",
       "icon_id": "gear_epic_head_plate_1",
-      "item_id": "sdg_helm,_labeled_common",
-      "spread_role": "heal"
+      "item_id": "sdg_helm,_labeled_common"
     },
     {
       "name": "Boots That Didn't Step Back",
@@ -22804,19 +22738,18 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 46,
-        "agility": 31
+        "agility": 53
       },
       "secondary_stats": {
-        "dodge_rating": 23
+        "attack_power": 49,
+        "haste": 15
       },
       "armor_value": 376,
       "required_level": 60,
       "sell_price": 31812,
-      "identity": "bear",
+      "identity": "rogue_crit",
       "icon_id": "gear_epic_hands_leather_1",
-      "item_id": "sdg_kelts_counting_gloves",
-      "spread_role": "tank"
+      "item_id": "sdg_kelts_counting_gloves"
     },
     {
       "name": "Coat Lined With Spoons",
@@ -22900,12 +22833,12 @@
       "weapon_type": "mace_1h",
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 34,
-        "intellect": 27
+        "spirit": 30,
+        "intellect": 24
       },
       "secondary_stats": {
-        "healing_power": 88,
-        "haste": 21
+        "healing_power": 79,
+        "crit_chance_spell": 20
       },
       "armor_value": 0,
       "required_level": 60,
@@ -22927,12 +22860,12 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 40,
-        "stamina": 26
+        "strength": 45,
+        "stamina": 30
       },
       "secondary_stats": {
-        "attack_power": 60,
-        "crit_chance_physical": 18
+        "attack_power": 67,
+        "haste": 21
       },
       "armor_value": 1103,
       "required_level": 60,
@@ -23107,21 +23040,20 @@
       "rarity": "epic",
       "armor_type": "mail",
       "weapon_type": null,
-      "stat_template": "agi_int_hybrid",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "agility": 24,
-        "intellect": 20
+        "intellect": 27
       },
       "secondary_stats": {
-        "attack_power": 73
+        "spell_power": 74,
+        "crit_chance_spell": 14
       },
       "armor_value": 602,
       "required_level": 60,
       "sell_price": 24471,
-      "identity": "hunter",
+      "identity": "mail_caster",
       "icon_id": "gear_epic_wrist_mail_1",
-      "item_id": "sdg_coral_set_bracers",
-      "spread_role": "phys"
+      "item_id": "sdg_coral_set_bracers"
     }
   ],
   "The Harbormaster": [
@@ -23203,12 +23135,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 56,
-        "stamina": 31
+        "agility": 50,
+        "stamina": 28
       },
       "secondary_stats": {
-        "attack_power": 80,
-        "haste": 25
+        "attack_power": 70,
+        "hit_rating": 23
       },
       "armor_value": 543,
       "required_level": 60,
@@ -23266,19 +23198,18 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 46,
-        "agility": 31
+        "agility": 53
       },
       "secondary_stats": {
-        "dodge_rating": 23
+        "attack_power": 49,
+        "haste": 15
       },
       "armor_value": 376,
       "required_level": 60,
       "sell_price": 31812,
-      "identity": "bear",
+      "identity": "rogue_crit",
       "icon_id": "gear_epic_feet_leather_1",
-      "item_id": "sdg_sandals_of_the_royal_road",
-      "spread_role": "tank"
+      "item_id": "sdg_sandals_of_the_royal_road"
     },
     {
       "name": "Conch Shell for the Next Post",
@@ -23338,11 +23269,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 28,
-        "stamina": 16
+        "agility": 34,
+        "stamina": 19
       },
       "secondary_stats": {
-        "attack_power": 73
+        "attack_power": 49,
+        "crit_chance_physical": 15
       },
       "armor_value": 376,
       "required_level": 60,
@@ -23515,11 +23447,11 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 23
+        "agility": 48
       },
       "secondary_stats": {
-        "attack_power": 60,
-        "crit_chance_physical": 23
+        "attack_power": 44,
+        "crit_chance_physical": 13
       },
       "armor_value": 376,
       "required_level": 60,
@@ -23584,11 +23516,11 @@
       "weapon_type": "staff",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 116
+        "intellect": 159
       },
       "secondary_stats": {
-        "spell_power": 147,
-        "spell_hit_rating": 40
+        "crit_chance_spell": 59,
+        "haste": 55
       },
       "armor_value": 0,
       "required_level": 60,
@@ -23763,11 +23695,11 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 48
+        "agility": 53
       },
       "secondary_stats": {
-        "attack_power": 44,
-        "crit_chance_physical": 13
+        "attack_power": 49,
+        "haste": 15
       },
       "armor_value": 376,
       "required_level": 60,
@@ -23830,12 +23762,12 @@
       "weapon_type": "staff",
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 67,
-        "spirit": 54
+        "intellect": 75,
+        "spirit": 61
       },
       "secondary_stats": {
-        "healing_power": 175,
-        "crit_chance_spell": 45
+        "healing_power": 197,
+        "haste": 47
       },
       "armor_value": 0,
       "required_level": 60,
@@ -23943,11 +23875,11 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 65
+        "agility": 59
       },
       "secondary_stats": {
-        "attack_power": 59,
-        "haste": 19
+        "attack_power": 53,
+        "hit_rating": 18
       },
       "armor_value": 459,
       "required_level": 60,
@@ -24058,22 +23990,20 @@
       "rarity": "epic",
       "armor_type": "mail",
       "weapon_type": null,
-      "stat_template": "agi_int_hybrid",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "agility": 36,
-        "intellect": 30
+        "intellect": 33
       },
       "secondary_stats": {
-        "attack_power": 60,
-        "crit_chance_physical": 18
+        "spell_power": 91,
+        "crit_chance_spell": 16
       },
       "armor_value": 735,
       "required_level": 60,
       "sell_price": 39153,
-      "identity": "hunter",
+      "identity": "mail_caster",
       "icon_id": "gear_epic_shoulder_mail_1",
-      "item_id": "sdg_coral_spaulders",
-      "spread_role": "phys"
+      "item_id": "sdg_coral_spaulders"
     },
     {
       "name": "Vestment That Was a Sail",
@@ -24084,12 +24014,12 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 37,
-        "spirit": 30
+        "intellect": 36,
+        "spirit": 28
       },
       "secondary_stats": {
         "healing_power": 92,
-        "mp5": 7
+        "crit_chance_spell": 24
       },
       "armor_value": 271,
       "required_level": 60,
@@ -24237,12 +24167,12 @@
       "weapon_type": null,
       "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "agility": 30,
-        "intellect": 25
+        "agility": 38,
+        "intellect": 32
       },
       "secondary_stats": {
-        "attack_power": 49,
-        "hit_rating": 16
+        "crit_chance_physical": 21,
+        "haste": 20
       },
       "armor_value": 602,
       "required_level": 60,
@@ -24262,12 +24192,12 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 18,
-        "strength": 46
+        "stamina": 19,
+        "strength": 49
       },
       "secondary_stats": {
-        "defense_rating": 26,
-        "hit_rating": 17
+        "dodge_rating": 27,
+        "parry_rating": 23
       },
       "armor_value": 1689,
       "required_level": 60,
@@ -24289,11 +24219,11 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 70
+        "agility": 77
       },
       "secondary_stats": {
-        "attack_power": 63,
-        "crit_chance_physical": 19
+        "attack_power": 70,
+        "haste": 22
       },
       "armor_value": 543,
       "required_level": 60,
@@ -24337,11 +24267,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 33
+        "intellect": 52
       },
       "secondary_stats": {
-        "spell_power": 91,
-        "crit_chance_spell": 16
+        "spell_power": 66,
+        "crit_chance_spell": 18
       },
       "armor_value": 735,
       "required_level": 60,
@@ -24424,11 +24354,11 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 27
+        "agility": 59
       },
       "secondary_stats": {
-        "attack_power": 74,
-        "crit_chance_physical": 27
+        "attack_power": 53,
+        "crit_chance_physical": 16
       },
       "armor_value": 459,
       "required_level": 60,
@@ -24492,12 +24422,11 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 46,
-        "strength": 18
+        "stamina": 43,
+        "strength": 17
       },
       "secondary_stats": {
-        "defense_rating": 26,
-        "hit_rating": 17
+        "defense_rating": 48
       },
       "armor_value": 1689,
       "required_level": 60,
@@ -24631,11 +24560,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 49
+        "strength": 53
       },
       "secondary_stats": {
-        "attack_power": 44,
-        "hit_rating": 14
+        "crit_chance_physical": 16,
+        "hit_rating": 16
       },
       "armor_value": 903,
       "required_level": 60,
@@ -24725,12 +24654,12 @@
       "weapon_type": "staff",
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 75,
-        "spirit": 61
+        "intellect": 81,
+        "spirit": 65
       },
       "secondary_stats": {
-        "healing_power": 197,
-        "haste": 47
+        "healing_power": 126,
+        "crit_chance_spell": 58
       },
       "armor_value": 0,
       "required_level": 60,
@@ -24752,11 +24681,11 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 53
+        "agility": 49
       },
       "secondary_stats": {
-        "attack_power": 49,
-        "haste": 15
+        "attack_power": 44,
+        "hit_rating": 14
       },
       "armor_value": 376,
       "required_level": 60,
@@ -24774,8 +24703,8 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 16,
-        "strength": 41
+        "stamina": 41,
+        "strength": 16
       },
       "secondary_stats": {
         "defense_rating": 49,
@@ -24864,19 +24793,18 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 49,
-        "strength": 19
+        "strength": 23
       },
       "secondary_stats": {
-        "defense_rating": 39
+        "attack_power": 60,
+        "crit_chance_physical": 23
       },
       "armor_value": 903,
       "required_level": 60,
       "sell_price": 31812,
-      "identity": "tank",
+      "identity": "strength_crit",
       "icon_id": "gear_epic_feet_plate_1",
-      "item_id": "sdg_boots_on_the_other_foot",
-      "spread_role": "tank"
+      "item_id": "sdg_boots_on_the_other_foot"
     },
     {
       "name": "Step You Were About to Take",
@@ -24887,10 +24815,10 @@
       "weapon_type": "dagger",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 71
+        "agility": 87
       },
       "secondary_stats": {
-        "hit_rating": 27
+        "haste": 32
       },
       "armor_value": 0,
       "required_level": 60,
@@ -24935,12 +24863,12 @@
       "weapon_type": null,
       "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "agility": 33,
-        "intellect": 28
+        "agility": 30,
+        "intellect": 25
       },
       "secondary_stats": {
-        "attack_power": 56,
-        "haste": 18
+        "attack_power": 49,
+        "hit_rating": 16
       },
       "armor_value": 602,
       "required_level": 60,
@@ -25008,12 +24936,12 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 17,
-        "strength": 44
+        "stamina": 16,
+        "strength": 41
       },
       "secondary_stats": {
-        "defense_rating": 33,
-        "dodge_rating": 19
+        "defense_rating": 49,
+        "parry_rating": 30
       },
       "armor_value": 1689,
       "required_level": 60,
@@ -25035,11 +24963,11 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 70
+        "agility": 76
       },
       "secondary_stats": {
-        "attack_power": 63,
-        "hit_rating": 21
+        "crit_chance_physical": 23,
+        "hit_rating": 23
       },
       "armor_value": 543,
       "required_level": 60,
@@ -25086,6 +25014,237 @@
         "describe": "When you're struck you have a 12% chance to step into the shade: 14% more armor for 4 turns. Can't happen again for 5 turns."
       },
       "icon_id": "gear_epic_small_patch_of_shade"
+    }
+  ],
+  "The Flake That Didn't Land": [
+    {
+      "name": "One of Its Six Points",
+      "slot": "main_hand",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "dagger",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 70
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 25
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 46495,
+      "identity": "rogue_crit",
+      "icon_id": "gear_epic_dagger_2",
+      "weapon_damage_min": 275,
+      "weapon_damage_max": 372,
+      "attack_speed": 1.9,
+      "block_value": 0,
+      "item_id": "sdg_one_of_its_six_points"
+    },
+    {
+      "name": "Collar of Standing Snow",
+      "slot": "neck",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 17,
+        "spirit": 14
+      },
+      "secondary_stats": {
+        "healing_power": 77
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 29365,
+      "identity": "high_healer",
+      "icon_id": "gear_epic_neck_3",
+      "item_id": "sdg_collar_of_standing_snow"
+    },
+    {
+      "name": "Leggings, Only Just Settled",
+      "slot": "legs",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 115,
+        "crit_chance_spell": 38
+      },
+      "armor_value": 271,
+      "required_level": 60,
+      "sell_price": 48942,
+      "identity": "arcane_crit",
+      "icon_id": "gear_epic_legs_cloth_1",
+      "item_id": "sdg_leggings,_only_just_settled"
+    },
+    {
+      "name": "Bracers of the Unfallen",
+      "slot": "wrist",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 23
+      },
+      "secondary_stats": {
+        "attack_power": 60,
+        "crit_chance_physical": 23
+      },
+      "armor_value": 903,
+      "required_level": 60,
+      "sell_price": 24471,
+      "identity": "strength_crit",
+      "icon_id": "gear_epic_wrist_plate_1",
+      "item_id": "sdg_bracers_of_the_unfallen"
+    }
+  ],
+  "The Quiet Before the Knock": [
+    {
+      "name": "Gap Between Two Numbers",
+      "slot": "main_hand",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 53,
+        "spirit": 43
+      },
+      "secondary_stats": {
+        "healing_power": 235
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 61177,
+      "identity": "high_healer",
+      "icon_id": "gear_epic_staff_of_the_kept_light",
+      "weapon_damage_min": 151,
+      "weapon_damage_max": 204,
+      "attack_speed": 3.0,
+      "block_value": 0,
+      "item_id": "sdg_gap_between_two_numbers"
+    },
+    {
+      "name": "Nobody Said a Word",
+      "slot": "head",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 41,
+        "intellect": 34
+      },
+      "secondary_stats": {
+        "attack_power": 68,
+        "haste": 21
+      },
+      "armor_value": 735,
+      "required_level": 60,
+      "sell_price": 39153,
+      "identity": "hunter",
+      "icon_id": "gear_epic_head_mail_1",
+      "item_id": "sdg_nobody_said_a_word"
+    },
+    {
+      "name": "Wall of Held Breath",
+      "slot": "off_hand",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 17,
+        "strength": 43
+      },
+      "secondary_stats": {
+        "defense_rating": 48
+      },
+      "armor_value": 1689,
+      "required_level": 60,
+      "sell_price": 39153,
+      "identity": "shield_tank",
+      "icon_id": "gear_epic_shield_1",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 197,
+      "item_id": "sdg_wall_of_held_breath"
+    },
+    {
+      "name": "Gauntlets of the Four Hundredth",
+      "slot": "hands",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 49
+      },
+      "secondary_stats": {
+        "attack_power": 44,
+        "hit_rating": 14
+      },
+      "armor_value": 903,
+      "required_level": 60,
+      "sell_price": 31812,
+      "identity": "strength_crit",
+      "icon_id": "gear_epic_hands_plate_1",
+      "item_id": "sdg_gauntlets_of_the_four_hundredth"
+    },
+    {
+      "name": "The Next One You Say",
+      "slot": "trinket",
+      "item_level": 73,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 55,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "haste": 37
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 37230,
+      "flavor_text": "It's a small red bead on a string. There's a great many of them on the string, and you've only got the one.",
+      "identity": "s_haste",
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 12,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "my22_count",
+          "name": "Count With Me",
+          "effect_type": "buff",
+          "duration": 4,
+          "stat_mods": {
+            "attack_power": 156,
+            "haste": 47
+          },
+          "on_target": false
+        },
+        "describe": "Your attacks have a 12% chance to grant 156 Attack Power and 4% more haste for 4 turns. Can't happen again for 5 turns."
+      },
+      "icon_id": "gear_epic_the_next_one_you_say"
     }
   ]
 }

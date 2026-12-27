@@ -54,6 +54,7 @@ class FlightMap:
         self.view = _View(renderer, self.area)
         self.pins = []           # [(node_id, (x, y), state)] state: here / known / unknown
         self.hover = None
+        self._flown = {}
         self._drag_from = None
         self._dragged = False
 
@@ -82,6 +83,21 @@ class FlightMap:
                 if dest[0] == display:
                     return (None, zone, x, y)
         return None
+
+    def _below_flown(self, travel, cid):
+        """The underground places on this continent with a flight point in them."""
+        key = (cid, len(travel.nodes()))
+        if self._flown.get("key") != key:
+            from world.travel_manager import find_flight_master
+            names, below, got = self._display_names(cid), (self.view.places.get(cid) or {}).get("below") or {}, set()
+            for node in travel.nodes().values():
+                master = find_flight_master(node)
+                display = names.get(getattr(master, "zone", "")) or node.get("zone")
+                spot = self.view.where_is(display, 0, 0) if display else None
+                if spot and spot[1] in below:
+                    got.add(spot[1])
+            self._flown = {"key": key, "got": got}
+        return self._flown["got"]
 
     def _pins(self, travel, here, cid):
         from world.travel_manager import find_flight_master
@@ -167,6 +183,7 @@ class FlightMap:
         if getattr(self, "_opened_on", None) != here:
             self._opened_on = here
             self._focus = True
+        self.view.only_below = self._below_flown(travel, cid)
         self.view.render(screen, None)
         self.pins = self._pins(travel, here, cid)
         mouse = pygame.mouse.get_pos()

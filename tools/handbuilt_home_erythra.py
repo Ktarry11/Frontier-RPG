@@ -7,7 +7,7 @@ in there's a hollow, and you can go down, and it's still a wood down there, with
     Emberley ........... the town, in the biggest hollow (106,138)      The Treetops ...... only the tops are showing (62,92)
     The Thickfall ...... the middle of the rings (112,64)               Old Harrow ........ a village, up to its chimneys (178,54)
     The Sunk Wood ...... a hollow with nobody in it (38,54)             The White Edge .... where it stops, and it's cold (110,16)
-    The Link ........... an iron ring, as big as a street (42,142)      The Cut ........... where they've dug it out, down to the white (176,128)
+    The Link ........... an iron ring, as big as a street (42,142)      The Takings ........... where they've dug it out, down to the white (176,128)
 
 HARD CONTRACTS (world/homebrew_zones.py)
   (106, 176) <-> The Undelivered   (176, 112) <-> the Warmworks   (186, 38) <-> the Long Flue   (26, 30) <-> the Cold Cellar
@@ -68,11 +68,11 @@ BLUEBELL_PATCHES = [(140, 104, 7, 5), (88, 72, 6, 5)]
 TRODDEN = []
 LIFT, TINT = (1.0, 1.0), (1.0, 1.0, 1.0)
 NPC_POSITIONS = {"ery_innkeeper": (92, 134), "ery_shop": (120, 132), "ery_smith": (124, 142), "ery_mayor": (108, 134), "ery_bell": (100, 128), "ery_troll": (90, 146), "ery_orc": (114, 148), "ery_undead": (100, 146), "ery_tauren": (86, 138), "ery_runner": (112, 140), "ery_widow": (96, 140)}
-SUBZONES = [("Emberley", 78, 120, 58, 38, None), ("The Thickfall", 92, 48, 40, 32, None), ("The Sunk Wood", 14, 34, 48, 42, None), ("The Link", 18, 124, 52, 36, None), ("The Treetops", 44, 78, 44, 32, None), ("Old Harrow", 156, 36, 42, 36, None), ("The White Edge", 36, 6, 150, 20, None), ("The Cut", 152, 104, 50, 48, None)]
+SUBZONES = [("Emberley", 78, 120, 58, 38, None), ("The Thickfall", 92, 48, 40, 32, None), ("The Sunk Wood", 14, 34, 48, 42, None), ("The Link", 18, 124, 52, 36, None), ("The Treetops", 44, 78, 44, 32, None), ("Old Harrow", 156, 36, 42, 36, None), ("The White Edge", 36, 6, 150, 20, None), ("The Takings", 152, 104, 50, 48, None)]
 NO_TREES = [(106, 138, 30, 20), (112, 64, 17, 13), (177, 128, 27, 25), (42, 142, 22, 14), (106, 168, 8, 9), (178, 54, 18, 15)]
 CHEST_SPOTS = [(14, 112), (200, 26), (148, 160), (72, 160), (74, 56), (142, 40), (22, 160), (204, 76)]
 NPCS = {"fall": (120, 72), "wood": (48, 60), "link": (30, 124), "harrow": (170, 60), "edge": (112, 28)}
-SPOTS = {"square": [106, 140], "eye": [112, 64], "sunk": [36, 52], "sunk_b": [28, 62], "link": [42, 142], "link_b": [27, 138], "harrow_a": [172, 48], "harrow_b": [190, 56], "harrow_c": [176, 66], "edge_a": [80, 21], "edge_b": [146, 24], "cut": [176, 130], "tops": [62, 92], "bare": [20, 94]}
+SPOTS = {"square": [106, 140], "eye": [112, 64], "sunk": [36, 52], "sunk_b": [28, 62], "link": [42, 142], "link_b": [32, 139], "harrow_a": [172, 48], "harrow_b": [190, 56], "harrow_c": [176, 66], "edge_a": [80, 21], "edge_b": [146, 24], "cut": [176, 130], "tops": [62, 92], "bare": [20, 94]}
 
 
 def dress(L):
@@ -85,7 +85,7 @@ def dress(L):
     K.put(L, [("ey_small_cabin", 166, 48, 8), ("ey_small_cabin", 184, 64, 8), ("ey_small_cabin", 192, 52, 8), ("ey_chimney", 172, 42, 6), ("ey_chimney_stone", 162, 58, 6), ("ey_chimney", 194, 64, 6), ("ey_chimney_stone", 182, 44, 6), ("cs_washing_line", 176, 56, 5), ("ey_pine_tall", 162, 48, 10), ("ey_pine_tall", 178, 40, 10), ("ey_pine_trio", 194, 46, 9), ("ey_pine_tall", 172, 68, 10), ("ey_pine_tall", 192, 68, 10), ("ey_pine_trio", 160, 64, 9), ("ey_dead", 170, 58, 7)], nudge=5)
     # ---- the Link and what's come with it
     K.put(L, [("ey_chain", 62, 142, 6), ("ey_chain", 56, 156, 5), ("ey_boulder", 24, 156, 5), ("ey_pine_bent", 66, 154, 8)], nudge=5)
-    # ---- the Cut
+    # ---- the Takings
     K.put(L, [("na_scaffold_tower", 160, 116, 9), ("na_scaffold_tower", 194, 142, 8), ("ud_dig_scaffold", 192, 116, 8), ("cs_lift_pulley", 164, 142, 6), ("cs_salvaged_blocks", 186, 126, 5), ("cs_salvaged_blocks", 166, 132, 5), ("cs_cutters_rack", 180, 140, 4)], nudge=5)
     # ---- the Treetops, the edge, and the ground between
     K.put(L, [("ey_tips", 54, 86, 7), ("ey_tips", 70, 96, 7), ("ey_tip", 60, 100, 5), ("ey_tips", 78, 86, 7), ("ey_tip", 50, 98, 5), ("ps_snow_pines", 66, 14, 8), ("ps_snow_pines", 96, 13, 8), ("ps_snow_pines", 134, 13, 8), ("ps_snow_boulder", 122, 18, 4), ("ps_snow_boulder", 162, 16, 4), ("ps_snow_pines", 176, 14, 8), ("ey_pine_bent", 146, 84, 8), ("ey_dead", 200, 90, 8), ("ey_dead", 16, 92, 8), ("ey_boulder", 88, 66, 5), ("ey_boulder", 136, 58, 5)], nudge=6)

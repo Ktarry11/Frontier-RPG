@@ -22,7 +22,7 @@ from config import SCREEN_WIDTH, SCREEN_HEIGHT
 
 ROOT = Path(__file__).resolve().parent.parent
 ART = ROOT / "assets/ui/world_map"
-ORDER = ("kalimdor", "eastern_kingdoms", "caelora", "caverns")
+ORDER = ("kalimdor", "eastern_kingdoms", "caelora", "caverns", "far_shores")
 
 GOLD = (236, 200, 110)
 INK = (240, 232, 210)
@@ -42,6 +42,9 @@ class WorldMapView:
     def __init__(self, renderer):
         self.renderer = renderer
         self.places = _load("world_maps.json").get("continents", {})
+        paint = _load("world_map_painted.json")
+        self.regions = paint.get("regions", {})
+        self.painted = paint.get("continents", {})      # where the painter put each zone
         baked = _load("world_map_baked.json")
         self.baked = baked.get("continents", {})
         self.opens_off = baked.get("opens_off", {})
@@ -50,6 +53,8 @@ class WorldMapView:
         self._thumbs = {}
         self._art = {}
         self._land = {}
+        self._mist = {}
+        self._round = {}
         self._hover = None
         self.zoom = {}
         self.pan = {}
@@ -133,9 +138,13 @@ class WorldMapView:
         c = self.places[cid]
         baked = (self.baked.get(cid) or {}).get("zones", {})
         out = []
+        painted = self.painted.get(cid, {}) if self._art_for(cid) is not None else {}
         for name, (x, y) in (c.get("zones") or {}).items():
             b = baked.get(name)
-            if b:
+            if b and name in painted:
+                x, y, w, h = painted[name]
+                out.append((name, pygame.Rect(canvas.x + int(x * s), canvas.y + int(y * s), max(3, int(w * s)), max(3, int(h * s))), b, None))
+            elif b:
                 out.append((name, pygame.Rect(canvas.x + int(x * s), canvas.y + int(y * s),
                                               max(3, int(b["w"] * s)), max(3, int(b["h"] * s))), b, None))
         for name, info in (c.get("planned") or {}).items():       # not built yet: always fogged
@@ -143,12 +152,34 @@ class WorldMapView:
             out.append((name, pygame.Rect(canvas.x + int(x * s), canvas.y + int(y * s), max(3, int(w * s)),
                                           max(3, int(h * s))), {"w": w, "h": h, "levels": info.get("levels", [60, 60]),
                                                                 "ways": []}, None))
+        if painted:                                               # with a painting, what's underground gets a panel of its own at the side, and the land's left alone
+            return out + self._below_slots(c, baked, self.only_below is None and self.zoom.get(cid, 0) > 0)
         for name, info in (c.get("below") or {}).items():
             b = baked.get(name)
             if b:
                 x, y = info["at"]
                 out.append((name, pygame.Rect(canvas.x + int(x * s), canvas.y + int(y * s),
                                               max(3, int(b["w"] * s)), max(3, int(b["h"] * s))), b, info["under"]))
+        return out
+
+    SLOT = (112, 82)
+    _under_now = None                      # the underground place that the player's in
+    only_below = None                       # the flight map only wants the ones that somebody flies to
+
+    def _below_slots(self, c, baked, close=False):
+        """[(name, rect, baked, what it's under)] for the panel of underground places, down the left side: two across if there are more than five.
+        Up close it's out of the way, but for the one that you're standing in."""
+        rows = [(n, i, baked[n]) for n, i in (c.get("below") or {}).items() if n in baked and (self.only_below is None or n in self.only_below) and (not close or n == self._under_now)]
+        area, (sw, sh) = self._area(), self.SLOT
+        across = 2 if len(rows) > 5 else 1
+        out = []
+        tall = min(sh + 30, (area.h - 44) // max(1, -(-len(rows) // across)))       # a small window gets smaller pictures, so that they all fit
+        sh = tall - 30
+        for k, (name, info, b) in enumerate(rows):
+            f = min(sw / b["w"], sh / b["h"])
+            w, h = max(3, int(b["w"] * f)), max(3, int(b["h"] * f))
+            x, y = area.x + 34 + (k % across) * (sw + 58), area.y + 32 + (k // across) * tall
+            out.append((name, pygame.Rect(x + (sw - w) // 2, y + (sh - h) // 2, w, h), b, info["under"]))
         return out
 
     # ------------------------------------------------------------------ pictures
@@ -186,7 +217,7 @@ class WorldMapView:
                                                                                        max(1, small.get_height() // 3))),
                                                 canvas.size)
             land = pygame.Surface(canvas.size, pygame.SRCALPHA)
-            colour = {"caelora": (226, 232, 240), "caverns": (120, 92, 48)}.get(cid, (74, 66, 50))
+            colour = {"caelora": (226, 232, 240), "caverns": (120, 92, 48), "far_shores": (30, 92, 110)}.get(cid, (74, 66, 50))
             land.fill(colour + (0,))
             alpha = pygame.surfarray.pixels_alpha(land)
             alpha[:] = pygame.surfarray.pixels_alpha(soft)
@@ -194,24 +225,91 @@ class WorldMapView:
             self._land[key] = land
         return self._land[key]
 
+    def _round_it(self, screen, cid, art, canvas, area):
+        """The sea (or the cloud, or the dark) goes on past the edges of the painting, in the colors that it had there, so that it isn't a picture in a box."""
+        if cid not in self._round:
+            w, h = art.get_size()
+            edge = max(2, w // 50)
+            sides = [pygame.transform.smoothscale(art.subsurface((x, 0, edge, h)), (1, 9)) for x in (0, w - edge)]
+            self._round[cid] = [pygame.transform.smoothscale(q, (2, 90)) for q in sides] + [pygame.transform.average_color(sides[0])[:3]]
+        left, right, plain = self._round[cid]
+        pygame.draw.rect(screen, plain, area)
+        if canvas.x > area.x:
+            screen.blit(pygame.transform.smoothscale(left, (canvas.x - area.x + 1, canvas.h)), (area.x, canvas.y))
+        if canvas.right < area.right:
+            screen.blit(pygame.transform.smoothscale(right, (area.right - canvas.right + 1, canvas.h)), (canvas.right - 1, canvas.y))
+
+    def _draw_below(self, screen, rects, visited):
+        """The panel of underground places: each one's own map, its name, and what it's under."""
+        if not rects:
+            return
+        box = rects[0][1].unionall([r for _n, r, _b, _u in rects])
+        panel = pygame.Rect(self._area().x + 8, self._area().y + 8, max(150, self.SLOT[0] * 2 + 86 if len(rects) > 5 else self.SLOT[0] + 52), box.bottom - self._area().y + 22)
+        shade = pygame.Surface(panel.size, pygame.SRCALPHA)
+        shade.fill((12, 12, 20, 170))
+        screen.blit(shade, panel.topleft)
+        pygame.draw.rect(screen, (120, 104, 70), panel, 1)
+        font = self.renderer.font_small
+        screen.blit(font.render("Under the ground", True, GOLD), (panel.x + 8, panel.y + 4))
+        for name, r, b, _under in rects:
+            t = self._thumb(b.get("thumb", "")) if name in visited else None
+            if t is not None:
+                screen.blit(pygame.transform.smoothscale(t, r.size), r.topleft)
+            else:
+                pygame.draw.rect(screen, (24, 24, 34), r)
+                q = font.render("?", True, (110, 110, 130))
+                screen.blit(q, q.get_rect(center=r.center))
+            pygame.draw.rect(screen, (160, 142, 110), r, 1)
+
+    def _mist_for(self, cid, rects, canvas, visited):
+        """Over a painting, where you haven't been is under one soft bank of mist, and not a lot of dark boxes."""
+        there = frozenset(n for n, _r, _b, under in rects if not under and n in visited)
+        key = (cid, canvas.size, there)
+        if key not in self._mist:
+            k = max(1.0, canvas.w / 150)
+            w, h = max(1, int(canvas.w / k)), max(1, int(canvas.h / k))
+            m = pygame.Surface((w, h))
+            for seen in (False, True):
+                for n, r, _b, under in rects:
+                    if under or (n in there) != seen:
+                        continue
+                    g = 1.5 if not seen else 1.0                # the mist's a bit bigger than the zone, so that it closes up between two of them
+                    q = pygame.Rect(int((r.x - canvas.x) / k - g), int((r.y - canvas.y) / k - g), int(r.w / k + 2 * g + 1), int(r.h / k + 2 * g + 1))
+                    pygame.draw.rect(m, (0, 0, 0) if seen else (255, 255, 255), q, border_radius=3)
+            small = pygame.transform.smoothscale(m, (max(1, w // 5), max(1, h // 5)))
+            soft = pygame.transform.smoothscale(pygame.transform.smoothscale(small, (w, h)), canvas.size)
+            mist = pygame.Surface(canvas.size, pygame.SRCALPHA)
+            mist.fill({"caelora": (196, 200, 214, 0), "caverns": (16, 12, 30, 0), "far_shores": (8, 26, 46, 0)}.get(cid, (22, 28, 40, 0)))
+            alpha = pygame.surfarray.pixels_alpha(mist)
+            alpha[:] = (pygame.surfarray.array_red(soft) * .90).astype("uint8")
+            del alpha
+            if len(self._mist) > 6:
+                self._mist.clear()
+            self._mist[key] = mist
+        return self._mist[key]
+
     # ------------------------------------------------------------------ drawing
     def render(self, screen, zm):
         if not self.places:
             self.renderer.draw_text(screen, "No world maps yet.", (40, 120), color=DIM)
             return
         cid = self.continent or ORDER[0]
+        cur = getattr(zm, "current_zone", None) if zm else None
+        here = self.where_is(cur.name) if cur is not None else None
+        self._under_now = here[1] if here else None
         self._draw_tabs(screen, cid)
         canvas, s = self._canvas(cid)
         rects = self._zone_rects(cid)
         visited = self.visited()
         art = self._art_for(cid)
 
-        sea = {"caelora": (96, 128, 168), "caverns": (26, 20, 34)}.get(cid, (24, 40, 62))
+        sea = {"caelora": (96, 128, 168), "caverns": (26, 20, 34), "far_shores": (10, 34, 58)}.get(cid, (24, 40, 62))
         area = self._area()
         screen.set_clip(area)
         pygame.draw.rect(screen, sea, area)
         pygame.draw.rect(screen, sea, canvas)
         if art is not None:
+            self._round_it(screen, cid, art, canvas, area)
             screen.blit(pygame.transform.smoothscale(art, canvas.size), canvas.topleft)
         else:
             screen.blit(self._land_for(cid, rects, canvas), canvas.topleft)
@@ -226,22 +324,28 @@ class WorldMapView:
                 pygame.draw.rect(screen, (40, 34, 26), r, 1)
             if under and not seen:
                 pygame.draw.rect(screen, (40, 36, 52), r)
-            if not seen:
+            if not seen and (art is None or under):
                 pygame.draw.rect(fog, (14, 16, 24, 215), r)
                 fog.set_clip(r)                         # a hatch, so fog reads as fog and not as dark ground
                 for k in range(-r.h, r.w, 9):
                     pygame.draw.line(fog, (60, 64, 80, 120), (r.x + k, r.y), (r.x + k + r.h, r.bottom), 1)
                 fog.set_clip(None)
-            if under:
+            if under and art is None:
                 pygame.draw.rect(screen, (200, 180, 230), r, 1)
-        screen.blit(fog, (0, 0))
-        self._draw_threads(screen, rects, visited)
+        if art is None:
+            screen.blit(fog, (0, 0))
+            self._draw_threads(screen, rects, visited)
+        else:
+            screen.blit(self._mist_for(cid, rects, canvas, visited), canvas.topleft)
+            self._draw_below(screen, [q for q in rects if q[3]], visited)
 
         icons = []
         for name, r, b, under in rects:
             if name not in visited:
                 continue
             for w in b.get("ways", []):
+                if art is not None and self.zoom.get(cid, 0) < 1 and w["kind"] not in ("town", "crossing"):
+                    continue                              # from a long way off it's only the towns, and the rest of it comes in as you get closer
                 px = r.x + int(w["x"] / b["w"] * r.w)
                 py = r.y + int(w["y"] / b["h"] * r.h)
                 col = WAY_COLOURS.get(w["kind"], DIM)
@@ -252,8 +356,11 @@ class WorldMapView:
         # names never print over each other: the biggest zones speak first, one that hasn't room moves up or down a line, and
         # one that still hasn't waits until you zoom in or point at it
         self._named = []
+        far = art is not None and self.zoom.get(cid, 0) < 2
+        if far:
+            self._draw_regions(screen, cid, rects, visited)
         for name, r, b, under in sorted(rects, key=lambda q: -q[1].w * q[1].h):
-            if name in visited:
+            if name in visited and (under or not far):
                 self._label(screen, name, r, under)
         if self.zoom.get(cid, 0) >= 2:                # zoomed in, every town says its name, once, wherever there's room for it (Kyle, 25 Dec 2026: "why do we have some towns and miss others")
             said, font = set(), self.renderer.font_small
@@ -282,9 +389,42 @@ class WorldMapView:
         if area.collidepoint(pygame.mouse.get_pos()):
             self._draw_hover(screen, rects, icons, visited)
 
+    def _draw_regions(self, screen, cid, rects, visited):
+        """The big names, once each, over the middle of whatever you've seen of that country."""
+        of = {z: n for n, zs in (self.regions.get(cid) or {}).items() for z in zs}
+        seen = {}
+        for name, r, _b, under in rects:
+            if not under and name in visited:
+                seen.setdefault(of.get(name, name), []).append(r)
+        font = self.renderer.font_normal if self.zoom.get(cid, 0) else self.renderer.font_small
+        for name, rs in sorted(seen.items(), key=lambda q: -sum(r.w * r.h for r in q[1])):
+            size = sum(r.w * r.h for r in rs)
+            cx, cy = (sum(getattr(r, k) * r.w * r.h for r in rs) / size for k in ("centerx", "centery"))
+            words, lines = name.split(), [name]
+            if len(words) > 1 and font.size(name)[0] > rs[0].unionall(rs).w * 1.15:      # a long name over a small country goes on two lines
+                k = min(range(1, len(words)), key=lambda i: abs(len(" ".join(words[:i])) - len(" ".join(words[i:]))))
+                lines = [" ".join(words[:k]), " ".join(words[k:])]
+            lh = font.get_height() - 3
+            box = pygame.Rect(0, 0, max(font.size(ln)[0] for ln in lines) + 6, lh * len(lines))
+            for shift in (0, -12, 12, -22, 22):
+                box.center = (int(cx), int(cy) + shift)
+                if box.collidelist(self._named) < 0:
+                    break
+            else:
+                continue
+            self._named.append(box.copy())
+            for i, ln in enumerate(lines):
+                t, dark = font.render(ln, True, (255, 244, 214)), font.render(ln, True, (18, 12, 6))
+                x, y = box.centerx - t.get_width() // 2, box.y + i * lh
+                for ox in (-2, -1, 0, 1, 2):
+                    for oy in (-1, 0, 1, 2):
+                        if ox or oy:
+                            screen.blit(dark, (x + ox, y + oy))
+                screen.blit(t, (x, y))
+
     def _known(self, cid):
-        """Nobody's told that the Caverns are there until they've been down."""
-        return cid != "caverns" or bool(self.visited() & set(self.places[cid].get("zones") or {}))
+        """Every map has its tab from the start, and what you haven't seen's under the mist (Kyle, 27 Dec 2026: "Far shore also has CoT though bro. We need that map")."""
+        return cid in self.places
 
     def _draw_tabs(self, screen, cid):
         self.tabs = {}
@@ -324,11 +464,12 @@ class WorldMapView:
 
     def _label(self, screen, name, r, under):
         font = self.renderer.font_small
-        lines = [name] + ([f"Below {under}"] if under else [])
+        slot = under and self._art_for(self.continent or ORDER[0]) is not None        # in the panel at the side: its name goes underneath
+        lines = [name] + ([f"Below {under}"] if under and not slot else [])
         wide = max(font.size(ln)[0] for ln in lines)
         box = pygame.Rect(0, 0, wide + 4, 16 * len(lines))
         for shift in (0, -14, 14, -26, 26):
-            box.center = (r.centerx, r.centery + shift)
+            box.center = (r.centerx, r.bottom + 9 if slot else r.centery + shift)
             if box.collidelist(self._named) < 0:
                 break
         else:

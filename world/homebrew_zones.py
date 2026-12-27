@@ -163,6 +163,11 @@ ZONES = {
         open={"Nadir": "handbuilt_home_under"}, deeps="handbuilt_home_under_deeps", dungeon=("The Well of Embers",),
         doors=[("Central Barrens", (176, 132), (176, 136), "cave_entrances/ent_un_well", (6, 6), "Nadir", (120, 17))],
         biome="crystal", backgrounds={"Nadir": "un_plain", "The Khan's Dark": "un_dark", "The Five Windows": "un_window", "The Great Window": "un_window", "The Broken Window": "un_window", "The Well of Embers": "un_embers", "The Deepest Well": "un_well", "The Kodo Road": "un_well"}, effects="UNDER"),
+    # a valley under forty years of warm red snow (docs/erythra_brief.md; prestige 5, world/zone_gates.py)
+    "Erythra": dict(
+        open={"Erythra": "handbuilt_home_erythra"}, deeps="handbuilt_home_erythra_deeps", dungeon=("The Warmworks",),
+        doors=[("The Undelivered", (148, 12), (148, 16), "cave_entrances/ent_ey_way", (8, 8), "Erythra", (106, 167))],
+        biome="mythical_forest", backgrounds={"Erythra": "ey_snow", "The Sunk Wood": "ey_wood", "Old Harrow": "ey_wood", "The White Edge": "ey_white", "The Takings": "ey_white", "The Warmworks": "ey_works", "The Long Flue": "ey_flue", "The Cold Cellar": "ey_cellar"}, effects="ERYTHRA"),
     # a sea that's turned to stone, and the fish still swim in it (docs/petrified_sea_brief.md; prestige 1, world/zone_gates.py)
     "Malachar": dict(
         open={"Malachar": "handbuilt_home_petrified"}, deeps="handbuilt_home_petrified_deeps", dungeon=("Full Fathom Five",),

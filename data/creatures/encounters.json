@@ -21988,6 +21988,129 @@
           }
         }
       }
+    },
+    "Erythra": {
+      "name": "Erythra",
+      "open_zone": {
+        "name": "Erythra",
+        "creatures": {
+          "Madder Wolf": 3,
+          "Emberley Fox": 4,
+          "Driftfoot Hare": 3,
+          "Rustback Beetle": 2,
+          "Undersnow Mole": 2
+        }
+      },
+      "subzones": {
+        "Emberley": {
+          "name": "Emberley",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Thickfall": {
+          "name": "The Thickfall",
+          "creatures": {
+            "Drift That Got Up": 5,
+            "Slow Melt": 4
+          }
+        },
+        "The Sunk Wood": {
+          "name": "The Sunk Wood",
+          "creatures": {
+            "Sunk Wood Stag": 4,
+            "Sunk Wood Owl": 4,
+            "Snow-Light Moth": 3,
+            "Grandmother Russet": 0
+          }
+        },
+        "The Link": {
+          "name": "The Link",
+          "creatures": {
+            "Rustback Beetle": 6,
+            "Undersnow Mole": 3
+          }
+        },
+        "The Treetops": {
+          "name": "The Treetops",
+          "creatures": {
+            "Rose Bear": 4,
+            "Undersnow Mole": 2,
+            "Driftfoot Hare": 2
+          }
+        },
+        "Old Harrow": {
+          "name": "Old Harrow",
+          "creatures": {
+            "Snow-Light Moth": 5,
+            "Sunk Wood Owl": 2,
+            "Rose Bear": 2
+          }
+        },
+        "The White Edge": {
+          "name": "The White Edge",
+          "creatures": {
+            "White-Edge Wolf": 5,
+            "Stag Gone White": 3,
+            "The Fox That Went Over": 0
+          }
+        },
+        "The Takings": {
+          "name": "The Takings",
+          "creatures": {
+            "What Comes Up White": 6,
+            "Stag Gone White": 2,
+            "The First Shovel": 0
+          }
+        }
+      },
+      "caves": {
+        "The Warmworks": {
+          "name": "The Warmworks",
+          "creatures": {
+            "Company Shoveler": 4,
+            "Press-Hand": 4,
+            "Steam Off the Press": 4,
+            "White in the Works": 4,
+            "Foreman Nix Brisk, Paid by the Ton": 0,
+            "Madam Merrick, Who Owns the Warm": 0,
+            "The Big Shovel": 0,
+            "The Knock": 0,
+            "The White That Got In": 0,
+            "What They Pressed": 0
+          }
+        },
+        "The Long Flue": {
+          "name": "The Long Flue",
+          "creatures": {
+            "Chimney Mole": 4,
+            "Moth in the Flue": 4,
+            "Soot That Won't Settle": 0
+          }
+        },
+        "The Cold Cellar": {
+          "name": "The Cold Cellar",
+          "creatures": {
+            "Frost on the Shelf": 4,
+            "Wolf in the Larder": 4,
+            "Old January": 0
+          }
+        }
+      }
+    },
+    "The Warmworks": {
+      "name": "The Warmworks",
+      "caves": {
+        "The Warmworks: The Hold": {
+          "name": "The Warmworks: The Hold",
+          "creatures": {
+            "White, Coming Over the Roof": 4,
+            "Breath Somebody Held": 4,
+            "Number Nobody Said": 4,
+            "The Flake That Didn't Land": 0,
+            "The Quiet Before the Knock": 0
+          }
+        }
+      }
     }
   }
 }

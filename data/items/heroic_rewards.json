@@ -3,6 +3,7 @@
   "mark": "frontier_mark",
   "heroic_only_chance": 0.2,
   "heroic_only": {
+    "What They Pressed": "ery_warm_side_of_the_bed",
     "The Khan Underfoot": "wbw_candle_from_below",
     "What's Making Him Better": "bnc_ring_that_tells_the_weather",
     "The Bishop Who's Building a Stair": "dnc_button_off_his_good_coat",
@@ -6929,6 +6930,30 @@
       "bound": true,
       "never_drops": true,
       "set_id": "fq_binders_covenant"
+    },
+    "ery_warm_side_of_the_bed": {
+      "name": "Warm Side of the Bed",
+      "slot": "back",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "block_value": 16,
+        "defense_rating": 9
+      },
+      "armor_value": 85,
+      "required_level": 60,
+      "sell_price": 12567,
+      "flavor_text": "It was never quite big enough for the two of them. Neither of them ever said so.",
+      "identity": "bulwark",
+      "icon_id": "gear_epic_warm_side_of_the_bed",
+      "heroic_only": "What They Pressed",
+      "bound": true
     },
     "wbw_candle_from_below": {
       "name": "Candle, From Below",

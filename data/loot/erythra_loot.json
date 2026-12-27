@@ -1,0 +1,797 @@
+{
+  "_notes": "Erythra's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/erythra_data.py.",
+  "The Fox That Went Over": [
+    {
+      "name": "Fur Collar, Half and Half",
+      "slot": "neck",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {
+        "strength": 8,
+        "agility": 8
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "ery_fur_collar,_half_and_half"
+    },
+    {
+      "name": "Hood That Went White",
+      "slot": "head",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {
+        "intellect": 6,
+        "spirit": 6
+      },
+      "secondary_stats": {
+        "healing_power": 17
+      },
+      "armor_type": "cloth",
+      "armor_value": 43,
+      "stat_template": "spi_healer",
+      "item_id": "ery_hood_that_went_white"
+    },
+    {
+      "name": "Foxfoot Boots",
+      "slot": "feet",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {
+        "agility": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 70,
+      "stat_template": "agi_physical",
+      "item_id": "ery_foxfoot_boots"
+    },
+    {
+      "name": "Snow-Blind Links",
+      "slot": "chest",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {
+        "intellect": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 162,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "ery_snow_blind_links"
+    }
+  ],
+  "Grandmother Russet": [
+    {
+      "name": "Russet Hide Mantle",
+      "slot": "shoulder",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "primary_stats": {
+        "strength": 11,
+        "agility": 11
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 88,
+      "stat_template": "agi_physical",
+      "item_id": "ery_russet_hide_mantle"
+    },
+    {
+      "name": "Den-Mother's Maul",
+      "slot": "two_hand",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 18,
+        "stamina": 26
+      },
+      "secondary_stats": {
+        "defense_rating": 15
+      },
+      "weapon_damage_min": 81,
+      "weapon_damage_max": 109,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "ery_den_mothers_maul"
+    },
+    {
+      "name": "Bearskin, Well Slept In",
+      "slot": "back",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "primary_stats": {
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "defense_rating": 6,
+        "dodge_rating": 4
+      },
+      "armor_type": "cloth",
+      "armor_value": 32,
+      "stat_template": "str_physical",
+      "item_id": "ery_bearskin,_well_slept_in"
+    },
+    {
+      "name": "Honey-Stained Cuffs",
+      "slot": "wrist",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 14
+      },
+      "armor_type": "cloth",
+      "armor_value": 36,
+      "stat_template": "spi_healer",
+      "item_id": "ery_honey_stained_cuffs"
+    }
+  ],
+  "The First Shovel": [
+    {
+      "name": "Scoop Off the First Shovel",
+      "slot": "off_hand",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 13
+      },
+      "armor_value": 336,
+      "block_value": 39,
+      "stat_template": "str_physical",
+      "item_id": "ery_scoop_off_the_first_shovel",
+      "secondary_stats": {
+        "defense_rating": 7
+      }
+    },
+    {
+      "name": "Rivet-Backed Gloves",
+      "slot": "hands",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "intellect": 9,
+        "stamina": 9
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 119,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "ery_rivet_backed_gloves"
+    },
+    {
+      "name": "Axle With a Bend in It",
+      "slot": "main_hand",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "spirit": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "healing_power": 20
+      },
+      "weapon_damage_min": 61,
+      "weapon_damage_max": 83,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "ery_axle_with_a_bend_in_it",
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Pressure Gauge Ring",
+      "slot": "ring",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "intellect": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "spell_power": 15
+      },
+      "stat_template": "int_caster",
+      "item_id": "ery_pressure_gauge_ring"
+    }
+  ],
+  "Foreman Nix Brisk, Paid by the Ton": [
+    {
+      "name": "Brisk's Pistol",
+      "slot": "ranged",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "weapon_type": "gun",
+      "primary_stats": {
+        "agility": 6,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "attack_power": 10
+      },
+      "weapon_damage_min": 52,
+      "weapon_damage_max": 70,
+      "attack_speed": 2.6,
+      "stat_template": "agi_physical",
+      "item_id": "ery_brisks_pistol"
+    },
+    {
+      "name": "Hard Hat With the Horns On",
+      "slot": "head",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "strength": 9,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 219,
+      "stat_template": "str_physical",
+      "item_id": "ery_hard_hat_with_the_horns_on"
+    },
+    {
+      "name": "Tally-Man's Belt",
+      "slot": "waist",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "intellect": 9,
+        "stamina": 9
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 119,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "ery_tally_mans_belt"
+    },
+    {
+      "name": "Stub of Red Pencil",
+      "slot": "ranged",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "spell_power": 12,
+        "crit_chance_spell": 3
+      },
+      "weapon_damage_min": 52,
+      "weapon_damage_max": 70,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "ery_stub_of_red_pencil"
+    }
+  ],
+  "The Big Shovel": [
+    {
+      "name": "Half a Saw Blade",
+      "slot": "two_hand",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 20,
+        "stamina": 25
+      },
+      "secondary_stats": {
+        "defense_rating": 15
+      },
+      "weapon_damage_min": 83,
+      "weapon_damage_max": 112,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "ery_half_a_saw_blade"
+    },
+    {
+      "name": "Boilerplate Leggings",
+      "slot": "legs",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "defense_rating": 9,
+        "dodge_rating": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 259,
+      "stat_template": "str_physical",
+      "item_id": "ery_boilerplate_leggings"
+    },
+    {
+      "name": "Driver's Oily Vest",
+      "slot": "chest",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "strength": 13,
+        "agility": 13
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 108,
+      "stat_template": "agi_physical",
+      "item_id": "ery_drivers_oily_vest"
+    },
+    {
+      "name": "Whistle Chain",
+      "slot": "neck",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "intellect": 2,
+        "spirit": 2
+      },
+      "secondary_stats": {
+        "healing_power": 18
+      },
+      "stat_template": "spi_healer",
+      "item_id": "ery_whistle_chain"
+    }
+  ],
+  "The White That Got In": [
+    {
+      "name": "Splinter Off Its Back",
+      "slot": "main_hand",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 12,
+        "agility": 12
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 61,
+      "weapon_damage_max": 83,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "ery_splinter_off_its_back"
+    },
+    {
+      "name": "Rimed Handwraps",
+      "slot": "hands",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "spell_power": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 37,
+      "stat_template": "int_caster",
+      "item_id": "ery_rimed_handwraps"
+    },
+    {
+      "name": "Cold-Cracked Girdle",
+      "slot": "waist",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "strength": 8,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "defense_rating": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 179,
+      "stat_template": "str_physical",
+      "item_id": "ery_cold_cracked_girdle"
+    },
+    {
+      "name": "Draft Under the Door",
+      "slot": "back",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "spell_power": 12,
+        "crit_chance_spell": 3
+      },
+      "armor_type": "cloth",
+      "armor_value": 33,
+      "stat_template": "int_caster",
+      "item_id": "ery_draft_under_the_door"
+    }
+  ],
+  "Madam Merrick, Who Owns the Warm": [
+    {
+      "name": "Merrick's Red Furs",
+      "slot": "shoulder",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 21,
+        "mp5": 2
+      },
+      "armor_type": "cloth",
+      "armor_value": 45,
+      "stat_template": "spi_healer",
+      "item_id": "ery_merricks_red_furs"
+    },
+    {
+      "name": "Walking Cane of the Company",
+      "slot": "two_hand",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 24
+      },
+      "secondary_stats": {
+        "spell_power": 30,
+        "crit_chance_spell": 8
+      },
+      "weapon_damage_min": 33,
+      "weapon_damage_max": 45,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "ery_walking_cane_of_the_company"
+    },
+    {
+      "name": "Gloves She Kept On",
+      "slot": "hands",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "strength": 9,
+        "agility": 9
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 74,
+      "stat_template": "agi_physical",
+      "item_id": "ery_gloves_she_kept_on"
+    },
+    {
+      "name": "Ring for Each Good Winter",
+      "slot": "ring",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "stat_template": "str_int_hybrid",
+      "item_id": "ery_ring_for_each_good_winter"
+    }
+  ],
+  "What They Pressed": [
+    {
+      "name": "Lid of the Press",
+      "slot": "off_hand",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 15
+      },
+      "armor_value": 336,
+      "block_value": 39,
+      "stat_template": "str_physical",
+      "item_id": "ery_lid_of_the_press"
+    },
+    {
+      "name": "Robe With the Warm Left In",
+      "slot": "chest",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {
+        "healing_power": 21
+      },
+      "armor_type": "cloth",
+      "armor_value": 54,
+      "stat_template": "spi_healer",
+      "item_id": "ery_robe_with_the_warm_left_in"
+    },
+    {
+      "name": "Red-Hot Tongs",
+      "slot": "main_hand",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 9,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 6
+      },
+      "weapon_damage_min": 61,
+      "weapon_damage_max": 83,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "ery_red_hot_tongs"
+    },
+    {
+      "name": "Mail From the Bottom of the Vat",
+      "slot": "legs",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "intellect": 13,
+        "stamina": 13
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 173,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "ery_mail_from_the_bottom_of_the_vat"
+    }
+  ],
+  "The Knock": [
+    {
+      "name": "Bow of the Clear Sky",
+      "slot": "ranged",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 6,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "attack_power": 10
+      },
+      "weapon_damage_min": 52,
+      "weapon_damage_max": 70,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "ery_bow_of_the_clear_sky"
+    },
+    {
+      "name": "Helm That Rings",
+      "slot": "head",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "strength": 7,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "defense_rating": 9,
+        "dodge_rating": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 219,
+      "stat_template": "str_physical",
+      "item_id": "ery_helm_that_rings"
+    },
+    {
+      "name": "Hem of Dry Thunder",
+      "slot": "legs",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "intellect": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "spell_power": 12
+      },
+      "armor_type": "cloth",
+      "armor_value": 54,
+      "stat_template": "int_caster",
+      "item_id": "ery_hem_of_dry_thunder"
+    },
+    {
+      "name": "Nine-Count Band",
+      "slot": "ring",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 13
+      },
+      "stat_template": "spi_healer",
+      "item_id": "ery_nine_count_band"
+    }
+  ],
+  "Soot That Won't Settle": [
+    {
+      "name": "Sweep's Long Brush",
+      "slot": "two_hand",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 23
+      },
+      "secondary_stats": {
+        "spell_power": 28,
+        "crit_chance_spell": 7
+      },
+      "weapon_damage_min": 32,
+      "weapon_damage_max": 43,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "ery_sweeps_long_brush"
+    },
+    {
+      "name": "Hood, Black Both Sides",
+      "slot": "head",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {
+        "strength": 10,
+        "agility": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 86,
+      "stat_template": "agi_physical",
+      "item_id": "ery_hood,_black_both_sides"
+    },
+    {
+      "name": "Cinder-Holed Cloak",
+      "slot": "back",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 12
+      },
+      "armor_type": "cloth",
+      "armor_value": 31,
+      "stat_template": "spi_healer",
+      "item_id": "ery_cinder_holed_cloak"
+    },
+    {
+      "name": "Andiron",
+      "slot": "main_hand",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 9,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 6
+      },
+      "weapon_damage_min": 58,
+      "weapon_damage_max": 79,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "ery_andiron"
+    }
+  ],
+  "Old January": [
+    {
+      "name": "January's Short Tusk",
+      "slot": "main_hand",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 11,
+        "agility": 11
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 60,
+      "weapon_damage_max": 81,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "ery_januarys_short_tusk"
+    },
+    {
+      "name": "Winter-Store Greaves",
+      "slot": "feet",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "primary_stats": {
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "defense_rating": 6,
+        "dodge_rating": 4
+      },
+      "armor_type": "plate",
+      "armor_value": 174,
+      "stat_template": "str_physical",
+      "item_id": "ery_winter_store_greaves"
+    },
+    {
+      "name": "Mail Hung Up With the Hams",
+      "slot": "shoulder",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "primary_stats": {
+        "intellect": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 142,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "ery_mail_hung_up_with_the_hams"
+    },
+    {
+      "name": "Candle for the Eleven Steps",
+      "slot": "off_hand",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 30,
+        "mp5": 3
+      },
+      "stat_template": "spi_healer",
+      "item_id": "ery_candle_for_the_eleven_steps"
+    }
+  ]
+}

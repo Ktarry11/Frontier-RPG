@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The underpaintings for the continent paintings: every zone's own map laid in its place, joined up into one land with a coast, so that a painter can go over the top of it and everything stays where it is.
 
-    PYTHONPATH=. python3 tools/world_map_base.py [kalimdor|eastern_kingdoms|caelora|caverns]
+    PYTHONPATH=. python3 tools/world_map_base.py [kalimdor|eastern_kingdoms|caelora|caverns|far_shores]
 
 Kyle, 27 Dec 2026: "Now that the maps are all in....I think we should get the real continental maps. As art". The old guides (tools/world_map_guides.py) laid the zones down as blocks with their cliff frames on, and a painter copies the blocks. Here:
   - the frame round each map's cut off and what's inside is spread to its edges, and neighbors run into one another
@@ -29,7 +29,9 @@ WHOLE = {"Malachar", "The Standing Sea", "Vespermere", "The Winter Ground", "The
 #: country that nobody's built yet, so that a continent's one piece: (x, y) on the map's own canvas
 UNBUILT = {"eastern_kingdoms": [[(1010, 1350), (1140, 1470), (1350, 1500), (1350, 2270), (1190, 2340), (1050, 2270), (950, 2040), (815, 1870), (720, 1680), (750, 1560), (900, 1470)]]}
 JOIN = {"kalimdor": 62, "eastern_kingdoms": 64}
-SEA = {"kalimdor": ((24, 58, 92), (52, 116, 142)), "eastern_kingdoms": ((24, 54, 88), (50, 108, 136)), "caelora": ((206, 214, 228), (238, 232, 218)), "caverns": ((14, 14, 34), (50, 44, 92))}
+#: the sea floor: Pearlwatch is the only dry land there is, and it goes down from there. (x, y, how dark) on the map's own canvas
+DEPTHS = ((90, 70, 1.12), (240, 200, 1.04), (430, 210, .92), (540, 340, .80), (560, 480, .70), (590, 620, .62), (750, 610, .60), (580, 760, .50), (850, 800, .34), (874, 960, .22), (1080, 1050, .16), (0, 1050, .34), (1080, 0, .62), (0, 400, .74))
+SEA = {"kalimdor": ((24, 58, 92), (52, 116, 142)), "eastern_kingdoms": ((24, 54, 88), (50, 108, 136)), "caelora": ((206, 214, 228), (238, 232, 218)), "caverns": ((14, 14, 34), (50, 44, 92)), "far_shores": ((16, 78, 104), (44, 140, 152))}
 
 
 def wobble(h, w, seed, size, power):
@@ -56,7 +58,45 @@ def spread(img, wt):
     return cur
 
 
+def seabed(c, baked):
+    """The Farshore's sea: one floor under water, every map run into the next, and it gets darker the further down that you go."""
+    W, H = c["size"]
+    s = LONG / max(W, H)
+    w, h = round(W * s), round(H * s)
+    img, wt, names = np.zeros((h, w, 3), np.float32), np.zeros((h, w), np.float32), []
+    for name, (x, y) in c["zones"].items():
+        b = baked["zones"][name]
+        t = np.asarray(Image.open(ROOT / "assets/ui/zone_maps" / (Path(b["thumb"]).stem + ".webp")).convert("RGB")).astype(np.float32)
+        m = round(min(t.shape[:2]) * .05)
+        x0, y0, x1, y1 = (round(v * s) for v in (x, y, x + b["w"], y + b["h"]))
+        ww, hh = x1 - x0, y1 - y0
+        t = cv2.resize(t[m:-m, m:-m], (ww, hh), interpolation=cv2.INTER_AREA)
+        yy, xx = np.mgrid[0:hh, 0:ww].astype(np.float32)
+        near = np.minimum(np.minimum(xx, ww - 1 - xx), np.minimum(yy, hh - 1 - yy)) + wobble(hh, ww, len(names), 40, 7.0)
+        k = np.clip(near / (min(ww, hh) * .14), .02, 1)
+        k = k * k * (3 - 2 * k)
+        img[y0:y1, x0:x1] += (t * 1.1 + 8) * k[..., None]
+        wt[y0:y1, x0:x1] += k
+        names.append((name, (x0 + x1) // 2, (y0 + y1) // 2))
+    col = spread(img / np.maximum(wt, 1e-5)[..., None], np.clip(wt, 0, 1))
+    far = cv2.distanceTransform((wt < .5).astype(np.uint8), cv2.DIST_L2, 5) + wobble(h, w, 9, 90, 14)
+    q = np.clip((far - 8) / 78, 0, 1)[..., None]
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    num, den = 0, 0
+    for x, y, v in DEPTHS:
+        k = 1 / (((xx - x * s) ** 2 + (yy - y * s) ** 2) + 900) ** 1.3
+        num, den = num + k * v, den + k
+    dark = (num / den)[..., None]
+    d, sh = (np.array(v, np.float32) for v in SEA["far_shores"])
+    water = (sh * dark + d * (1 - dark)) * np.clip(dark * 1.25, .16, 1.2)
+    pic = np.where(wt[..., None] > .5, col, col * (1 - q) + water * q)
+    pic = pic * np.clip(.52 + .62 * dark, .5, 1.05) + water * .08
+    return Image.fromarray(np.clip(pic, 0, 255).astype(np.uint8)), names
+
+
 def paint(cid, c, baked):
+    if cid == "far_shores":
+        return seabed(c, baked)
     W, H = c["size"]
     s = LONG / max(W, H)
     w, h = round(W * s), round(H * s)
