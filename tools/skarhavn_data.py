@@ -105,9 +105,9 @@ TOWN = dict(
     map=TW, inn="skv_innkeeper", trainers={"skv_seer": ["alchemy", "herbalism"], "skv_human": ["fishing", "cooking"], "skv_dagna": ["mining"], "skv_troll": ["leatherworking", "skinning"]},
     box=("mailbox_skv_innkeeper", (112, 62), "assets/tiles/market/props/mailbox_orc.png", "It's a mailbox. It's an ordinary one. Somebody's nailed it to the leg of theirs, about a third of the way up."),
     vendors={
-        "skv_innkeeper": ("Gudny Fullcup", "kharad", "female", 1, "down", 60, False, ["meal_river_fish", "drink_spring_flask", "spiced_stew", "cook_flour", "cook_honey", "cook_water", "salt"],
+        "skv_innkeeper": ("Gudny Fullcup", "kharad", "female", 1, "down", 60, False, ["meal_ember_glazed_ribs", "drink_starfall_wine", "high_table_feast", "cook_flour", "cook_honey", "cook_water", "salt"],
                           "SIT YOURSELF DOWN! I'm sorry, I've been told that I've got to do it quietly, for you people. There's a bench there, and there's a smaller bench on top of the bench, and there's a cushion. You'll have a thimble of the dark. It's what we wash the thimbles in. I can bind your hearth here, if you'd like to fall into the same bed twice."),
-        "skv_shop": ("Ormar Keelhand", "kharad", "male", 4, "left", 60, False, ["healing_potion_superior", "mana_potion_superior", "parchment", "vial_empty", "broadhead_arrows", "quarrel_bolts", "beast_lure"],
+        "skv_shop": ("Ormar Keelhand", "kharad", "male", 4, "left", 60, False, ["healing_potion_sovereign", "mana_potion_sovereign", "parchment", "vial_empty", "starleaf_arrows", "starleaf_bolts", "beast_lure"],
                      "I build ships. That's my trade. But the wife said that you'd be wanting little things, in little bottles, and she's got better eyes than I have. They're all on the one shelf. You'll have to tell me what you're holding up, I can't make it out."),
         "skv_smith": ("Torgrim Linkwright", "kharad", "male", 3, "left", 60, True, ["whetstone", "flux_weak", "coal"],
                       "Hold it still, and hold it closer. Is that a *sword*? I thought that you'd got a splinter. I'll do it, I like fine work. I'm on links the rest of the time. It's the one link, over and over, as big as a barn, and it goes north on the sledge, and they send down for another."),

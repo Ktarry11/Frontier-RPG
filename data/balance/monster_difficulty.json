@@ -223,6 +223,20 @@
     "The Lantern Trench": {
       "damage": 1.48,
       "health": 1.8
+    },
+    "Skarhavn": {
+      "damage": 1.25,
+      "health": 1.35,
+      "includes": [
+        "The Salting Cellar",
+        "The Bell Pool"
+      ],
+      "_why": "Thunvald, band 1 (27 Dec 2026): everybody's 60 there, and the first quests give item level 74 (docs/thunvald_plan.md), so what's there is built for somebody who walks in wearing about 69 and leaves wearing 74."
+    },
+    "The Upturned Keel": {
+      "damage": 0.95,
+      "health": 1.0,
+      "_why": "Fitted with tools/sim_dungeon_bosses.py (27 Dec 2026) so that a party in ordinary level 60 gear can just about do it, and one in this zone's item level 74 finds it a fair fight."
     }
   },
   "level_band": {

@@ -8,6 +8,15 @@ def g(name, bright=1.0, color=1.0, tint=(1.0, 1.0, 1.0)):
     return (TH + name + ".png", bright, color, tint)
 
 
+def on_top(L, name, x, foot, height):
+    """Something standing where nobody walks: on a plinth, or a cliff. It goes exactly where it's put, and it stops nobody."""
+    from PIL import Image
+    path = K.where(name) + name + ".png"
+    w, h = Image.open(path).size
+    wide = max(1, round(height * w / h))
+    L.z.add_landmark(path, x - wide // 2, foot - height + 1, wide, height, solid=False)
+
+
 def fjord(**over):
     """Skarhavn: turf, black pebbles and cold clear water."""
     s = dict(forest_floor=g("flower_turf", .92, .82), forest_grass=g("silver_grass", 1.04), fern_floor=g("clover", .98, .8), root_earth=g("river_stones", 1.0, .9), needle_mulch=g("pine_needles", .92, .7), bluebell=g("flower_turf", .98), road_centre=g("rutted_path", .96, .8), road_edge=g("scree", .9),
@@ -20,3 +29,16 @@ def fjord(**over):
 _T = lambda n, h: (K.where(n) + n + ".png", h)      # noqa: E731
 FJORD_TREES = {"big": [_T("mg_pine", 11), _T("fe_sitka_spruce", 12), _T("th_wind_pine", 11)], "mid": [_T("mg_pine", 8), _T("th_wind_pine", 8), _T("fe_sitka_spruce", 8)], "small": [_T("mg_pine", 5), _T("asp_ferns", 2), _T("th_wind_pine", 5)], "woods": [_T("mg_pine", 12), _T("fe_sitka_spruce", 13), _T("fe_sitka_spruce", 10)]}
 FJORD_CLUTTER = [(0.012, 18, "asp_ferns", 2, K.where("asp_ferns")), (0.004, 27, "asp_grass_tussock", 2, K.where("asp_grass_tussock"))]
+
+
+def steppe(**over):
+    """Vidmark: gold, to the horizon, and green wherever a shadow lies."""
+    s = dict(forest_floor=g("gold_grass", 1.02), forest_grass=g("gold_grass", 1.12), fern_floor=g("stubble", .98, .9), root_earth=g("stubble", 1.02), needle_mulch=g("gold_grass", .92), bluebell=g("flower_turf", .98), road_centre=g("rutted_path", 1.08), road_edge=g("cracked_clay", .86),
+             lake_shallow=g("reeds", 1.0), lake_deep=("feralas/ground/fe_sea_mid.png", .86, .8, (1.0, 1.0, .96)), stream_bed=g("river_stones", .9), lake_mud=g("peat_bog", .9), beach=g("cracked_clay", 1.0), wet_sand=g("peat_bog", .9),
+             rocky_ground=g("gold_grass", .96), canopy=g("stubble", .7), cliff_a=g("block_wall", 1.22), cliff_b=g("scree", .96))
+    s.update(over)
+    return K.sheet(**s)
+
+
+STEPPE_TREES = {"big": [_T("th_wind_pine", 9)], "mid": [_T("th_wind_pine", 6), _T("asp_grass_tussock", 3)], "small": [_T("asp_grass_tussock", 3), _T("sn_dead_shrub", 3)], "woods": [_T("th_wind_pine", 10), _T("th_wind_pine", 8)]}
+STEPPE_CLUTTER = [(0.020, 18, "asp_grass_tussock", 2, K.where("asp_grass_tussock")), (0.002, 27, "sn_dead_shrub", 2, K.where("sn_dead_shrub"))]

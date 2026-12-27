@@ -123,6 +123,8 @@ def _load():
     from combat.encounters import world_below  # noqa: F401  (the Well of Embers, the Deepest Well and the Kodo Road)
     from combat.encounters import erythra  # noqa: F401  (the Warmworks, the Long Flue and the Cold Cellar)
     from combat.encounters import skarhavn  # noqa: F401  (Thunvald: the Upturned Keel, the Salting Cellar and the Bell Pool)
+    from combat.encounters import arrebol  # noqa: F401  (the Long Evening, the Wedding Cut and the Dark Shift)
+    from combat.encounters import mythic_wings_23  # noqa: F401  (and the Long Evening's)
     from combat.encounters import mythic_wings_22  # noqa: F401  (and the Warmworks')
     from combat.encounters import mythic_wings_21  # noqa: F401  (and the Well of Embers')
     from combat.encounters import bone_country  # noqa: F401  (the Long Bone, the Ear and the Knuckle)

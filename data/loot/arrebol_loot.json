@@ -1,0 +1,812 @@
+{
+  "_notes": "Arrebol's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/arrebol_data.py.",
+  "Hundred-Stripe": [
+    {
+      "name": "Rack of a Hundred Rings",
+      "slot": "head",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "defense_rating": 6,
+        "dodge_rating": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 173,
+      "stat_template": "str_physical",
+      "item_id": "arr_rack_of_a_hundred_rings"
+    },
+    {
+      "name": "Ram's-Horn Knocker",
+      "slot": "two_hand",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 13,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "dodge_rating": 13,
+        "parry_rating": 10
+      },
+      "weapon_damage_min": 68,
+      "weapon_damage_max": 92,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "arr_rams_horn_knocker"
+    },
+    {
+      "name": "Fleece in Nine Colors",
+      "slot": "back",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "intellect": 3,
+        "stamina": 3
+      },
+      "secondary_stats": {
+        "healing_power": 12
+      },
+      "armor_type": "cloth",
+      "armor_value": 26,
+      "stat_template": "spi_healer",
+      "item_id": "arr_fleece_in_nine_colors"
+    },
+    {
+      "name": "Hill-Path Hoofboots",
+      "slot": "feet",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "agility": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "haste": 5,
+        "hit_rating": 5
+      },
+      "armor_type": "leather",
+      "armor_value": 59,
+      "stat_template": "agi_physical",
+      "item_id": "arr_hill_path_hoofboots"
+    }
+  ],
+  "Last to Land": [
+    {
+      "name": "Quill Out of the Sunset",
+      "slot": "ranged",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "spell_power": 13
+      },
+      "weapon_damage_min": 42,
+      "weapon_damage_max": 58,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "arr_quill_out_of_the_sunset"
+    },
+    {
+      "name": "Condor-Shadow Spaulders",
+      "slot": "shoulder",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "stamina": 9,
+        "agility": 6
+      },
+      "secondary_stats": {
+        "dodge_rating": 5
+      },
+      "armor_type": "leather",
+      "armor_value": 72,
+      "stat_template": "agi_physical",
+      "item_id": "arr_condor_shadow_spaulders",
+      "identity": "bear",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Bracers of the Long Glide",
+      "slot": "wrist",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 94,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "arr_bracers_of_the_long_glide"
+    },
+    {
+      "name": "Ring Off Its Leg",
+      "slot": "ring",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "agility": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "attack_power": 8
+      },
+      "stat_template": "agi_physical",
+      "item_id": "arr_ring_off_its_leg"
+    }
+  ],
+  "Somebody's Tuesday": [
+    {
+      "name": "Tuesday's Apron",
+      "slot": "chest",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 21,
+        "mp5": 2
+      },
+      "armor_type": "cloth",
+      "armor_value": 44,
+      "stat_template": "spi_healer",
+      "item_id": "arr_tuesdays_apron"
+    },
+    {
+      "name": "Good Plain Ladle",
+      "slot": "main_hand",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 8,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "defense_rating": 5
+      },
+      "weapon_damage_min": 52,
+      "weapon_damage_max": 70,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "arr_good_plain_ladle"
+    },
+    {
+      "name": "Lid of a Stewpot",
+      "slot": "off_hand",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 9
+      },
+      "armor_value": 275,
+      "block_value": 32,
+      "stat_template": "str_physical",
+      "item_id": "arr_lid_of_a_stewpot",
+      "secondary_stats": {
+        "defense_rating": 7,
+        "parry_rating": 5
+      }
+    },
+    {
+      "name": "Peg-Bag Belt",
+      "slot": "waist",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "spell_power": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 30,
+      "stat_template": "int_caster",
+      "item_id": "arr_peg_bag_belt"
+    }
+  ],
+  "Gangmaster Ulick Sorrell": [
+    {
+      "name": "Sorrell's Second-Best Pick",
+      "slot": "two_hand",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 16,
+        "stamina": 21
+      },
+      "secondary_stats": {
+        "defense_rating": 13
+      },
+      "weapon_damage_min": 70,
+      "weapon_damage_max": 95,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "arr_sorrells_second_best_pick"
+    },
+    {
+      "name": "Chalk-Line Girdle",
+      "slot": "waist",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 98,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "arr_chalk_line_girdle"
+    },
+    {
+      "name": "Gangmaster's Kneecaps",
+      "slot": "legs",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "strength": 11,
+        "agility": 11
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 88,
+      "stat_template": "agi_physical",
+      "item_id": "arr_gangmasters_kneecaps"
+    },
+    {
+      "name": "Whistle for the Bottom Gang",
+      "slot": "neck",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "defense_rating": 7
+      },
+      "stat_template": "str_physical",
+      "item_id": "arr_whistle_for_the_bottom_gang"
+    }
+  ],
+  "The Afternoon, Let Out": [
+    {
+      "name": "Hours Between Two and Five",
+      "slot": "two_hand",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "spell_power": 24,
+        "crit_chance_spell": 7
+      },
+      "weapon_damage_min": 28,
+      "weapon_damage_max": 38,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "arr_hours_between_two_and_five"
+    },
+    {
+      "name": "Straw Hat, Sun-Rotted",
+      "slot": "head",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 4,
+        "spirit": 4
+      },
+      "secondary_stats": {
+        "healing_power": 12,
+        "crit_chance_spell": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 37,
+      "stat_template": "spi_healer",
+      "item_id": "arr_straw_hat,_sun_rotted"
+    },
+    {
+      "name": "Hot-Stone Gauntlets",
+      "slot": "hands",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "strength": 6,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "defense_rating": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 147,
+      "stat_template": "str_physical",
+      "item_id": "arr_hot_stone_gauntlets"
+    },
+    {
+      "name": "Bee in Amber Light",
+      "slot": "ring",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {},
+      "stat_template": "str_int_hybrid",
+      "item_id": "arr_bee_in_amber_light"
+    }
+  ],
+  "The Riddling Engine": [
+    {
+      "name": "Bottom of the Finest Sieve",
+      "slot": "off_hand",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 12
+      },
+      "armor_value": 275,
+      "block_value": 32,
+      "stat_template": "str_physical",
+      "item_id": "arr_bottom_of_the_finest_sieve"
+    },
+    {
+      "name": "Rattle-Pan Hauberk",
+      "slot": "chest",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 141,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "arr_rattle_pan_hauberk"
+    },
+    {
+      "name": "Shaker's Crank",
+      "slot": "main_hand",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "spirit": 6,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "healing_power": 15
+      },
+      "weapon_damage_min": 52,
+      "weapon_damage_max": 70,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "arr_shakers_crank",
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "What Didn't Go Through",
+      "slot": "neck",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 3,
+        "stamina": 3
+      },
+      "secondary_stats": {
+        "spell_power": 12
+      },
+      "stat_template": "int_caster",
+      "item_id": "arr_what_didnt_go_through"
+    }
+  ],
+  "Lady Honoria Ashlar": [
+    {
+      "name": "Silver Hammer for Tapping Lids",
+      "slot": "main_hand",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 14
+      },
+      "weapon_damage_min": 52,
+      "weapon_damage_max": 70,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "arr_silver_hammer_for_tapping_lids"
+    },
+    {
+      "name": "Ashlar's Viewing Gloves",
+      "slot": "hands",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "spell_power": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 30,
+      "stat_template": "int_caster",
+      "item_id": "arr_ashlars_viewing_gloves"
+    },
+    {
+      "name": "Train of the Violet Hour",
+      "slot": "legs",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 21,
+        "mp5": 2
+      },
+      "armor_type": "cloth",
+      "armor_value": 44,
+      "stat_template": "spi_healer",
+      "item_id": "arr_train_of_the_violet_hour"
+    },
+    {
+      "name": "Paperknife, Lot Nineteen",
+      "slot": "main_hand",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 7,
+        "agility": 7
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 5
+      },
+      "weapon_damage_min": 52,
+      "weapon_damage_max": 70,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "arr_paperknife,_lot_nineteen"
+    }
+  ],
+  "The Night Underneath": [
+    {
+      "name": "Edge of the Black Seam",
+      "slot": "main_hand",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 9,
+        "agility": 9
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 52,
+      "weapon_damage_max": 70,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "arr_edge_of_the_black_seam"
+    },
+    {
+      "name": "Cloak With No Stripe in It",
+      "slot": "back",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "agility": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 27,
+      "stat_template": "agi_physical",
+      "item_id": "arr_cloak_with_no_stripe_in_it"
+    },
+    {
+      "name": "Breastplate From Below the Bottom",
+      "slot": "chest",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "defense_rating": 8,
+        "dodge_rating": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 212,
+      "stat_template": "str_physical",
+      "item_id": "arr_breastplate_from_below_the_bottom"
+    },
+    {
+      "name": "Hood for Walking Home Late",
+      "slot": "head",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "spell_power": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 37,
+      "stat_template": "int_caster",
+      "item_id": "arr_hood_for_walking_home_late"
+    }
+  ],
+  "The Very First Evening": [
+    {
+      "name": "Bow Bent Like the Sky",
+      "slot": "ranged",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "attack_power": 8
+      },
+      "weapon_damage_min": 44,
+      "weapon_damage_max": 59,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "arr_bow_bent_like_the_sky"
+    },
+    {
+      "name": "Slippers of the Low Sun",
+      "slot": "feet",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 4,
+        "spirit": 4
+      },
+      "secondary_stats": {
+        "healing_power": 12
+      },
+      "armor_type": "cloth",
+      "armor_value": 30,
+      "stat_template": "spi_healer",
+      "item_id": "arr_slippers_of_the_low_sun"
+    },
+    {
+      "name": "Pauldrons, First Gold",
+      "slot": "shoulder",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "strength": 8,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "defense_rating": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 179,
+      "stat_template": "str_physical",
+      "item_id": "arr_pauldrons,_first_gold"
+    },
+    {
+      "name": "Band Nobody'd Seen Before",
+      "slot": "ring",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "spell_power": 9,
+        "crit_chance_spell": 5
+      },
+      "stat_template": "int_caster",
+      "item_id": "arr_band_nobodyd_seen_before"
+    }
+  ],
+  "The Guest Who Stayed On": [
+    {
+      "name": "Dancing Shoes, Forty Years In",
+      "slot": "feet",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "agility": 2,
+        "stamina": 2
+      },
+      "secondary_stats": {
+        "attack_power": 15
+      },
+      "armor_type": "leather",
+      "armor_value": 59,
+      "stat_template": "agi_physical",
+      "item_id": "arr_dancing_shoes,_forty_years_in"
+    },
+    {
+      "name": "Orange-Blossom Circlet",
+      "slot": "head",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 17,
+        "mp5": 1
+      },
+      "armor_type": "cloth",
+      "armor_value": 36,
+      "stat_template": "spi_healer",
+      "item_id": "arr_orange_blossom_circlet"
+    },
+    {
+      "name": "Cake Knife",
+      "slot": "main_hand",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 9,
+        "agility": 9
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 50,
+      "weapon_damage_max": 68,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "arr_cake_knife"
+    },
+    {
+      "name": "Sash From the Top Table",
+      "slot": "waist",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "strength": 6,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "defense_rating": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 141,
+      "stat_template": "str_physical",
+      "item_id": "arr_sash_from_the_top_table"
+    }
+  ],
+  "Old Wednesday": [
+    {
+      "name": "Fang That Bit a Lamp Out",
+      "slot": "main_hand",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 8,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "defense_rating": 5
+      },
+      "weapon_damage_min": 52,
+      "weapon_damage_max": 70,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "arr_fang_that_bit_a_lamp_out"
+    },
+    {
+      "name": "Clock-Off Cape",
+      "slot": "back",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "spell_power": 9,
+        "crit_chance_spell": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 27,
+      "stat_template": "int_caster",
+      "item_id": "arr_clock_off_cape"
+    },
+    {
+      "name": "Pelt of the Dark Shift",
+      "slot": "chest",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "strength": 11,
+        "agility": 11
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 88,
+      "stat_template": "agi_physical",
+      "item_id": "arr_pelt_of_the_dark_shift"
+    },
+    {
+      "name": "Lamp-Peg Rod",
+      "slot": "two_hand",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 15,
+        "spirit": 15
+      },
+      "secondary_stats": {
+        "healing_power": 26
+      },
+      "weapon_damage_min": 28,
+      "weapon_damage_max": 38,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "arr_lamp_peg_rod"
+    }
+  ]
+}

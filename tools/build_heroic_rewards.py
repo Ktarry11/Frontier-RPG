@@ -644,6 +644,10 @@ ICON_PINS = {"hb_hand_of_the_queen": "gear_inv_gauntlets_15", "hb_admirals_long_
 SEA_ICON = {"The Heart Below": "gear_epic_hx_hide_of_the_oldest_herd"}
 
 HEROIC_ONLY = {
+    "Hraudung, Who Wouldn't Turn Back": ("skv_way_enough", "Way Enough", "back", "armor", None, "haste_caster",
+                                         "Ninety men have had a corner of it. You put it round somebody when they've come far enough, and they're too tired to say so.", "gear_epic_hx_reserve_cloak_2"),
+    "The Night Underneath": ("arr_one_nights_worth", "One Night's Worth", "ring", "armor", None, "haste_caster",
+                             "It's gold most of the way round, and there's a black edge to it. The black's what holds the rest of it on.", "gear_epic_one_nights_worth"),
     "What They Pressed": ("ery_warm_side_of_the_bed", "Warm Side of the Bed", "back", "armor", None, "bulwark",
                           "It was never quite big enough for the two of them. Neither of them ever said so.", "gear_epic_warm_side_of_the_bed"),
     "The Khan Underfoot": ("wbw_candle_from_below", "Candle, From Below", "off_hand", "armor", None, "high_healer",

@@ -58,7 +58,10 @@ SHEETS = {
     'round_road_tints': ['rr_bundle', 'rr_daughter', 'rr_deep_salamander', 'rr_heading_home', 'rr_nearly_there', 'rr_night_crow', 'rr_night_lantern', 'rr_rain_child', 'rr_sold_you_that', 'rr_temple_lantern', 'rr_the_road', 'rr_turned_round', 'rr_whirl_imp'],  # thirteen of them in other colors (tools/slice_round_road.py)
     'colorless_tints': ['cc_paled_stag', 'cc_washed_wolf', 'cc_grey_owl', 'cc_chalk_hare', 'cc_flint_back', 'cc_madder_root', 'cc_red_picker', 'cc_weld_bee', 'cc_straw_man', 'cc_woad_raider', 'cc_blue_heron', 'cc_runoff', 'cc_drowned_dyer', 'cc_nobody', 'cc_rare_stag', 'cc_rare_moth', 'cc_rare_rook', 'cc_vat_hand', 'cc_bleached_guard', 'cc_lint', 'cc_loom_spider', 'cc_boss_red_vat', 'cc_boss_mordant', 'cc_boss_orrin', 'cc_boss_vell', 'cc_boss_moth', 'cc_boss_hare', 'cc_boss_ochre', 'cc_ochre_digger', 'cc_warren_hare', 'cc_boss_fuller', 'cc_boss_linen', 'cc_fuller_hand'],  # tools/colorless_art.py
     'petrified_tints': ['pt_fin', 'pt_hammer', 'pt_gurnard', 'pt_ray', 'pt_crab', 'pt_eel', 'pt_jelly', 'pt_polyp', 'pt_octopus', 'pt_turtle', 'pt_gull', 'pt_breaker', 'pt_sailor', 'pt_krait', 'pt_lantern', 'pt_hagfish', 'pt_diver', 'pt_rare_ray', 'pt_rare_crab', 'pt_rare_shark', 'pt_boss_grouper', 'pt_boss_urchin', 'pt_boss_anchor', 'pt_boss_lamp', 'pt_boss_whirl', 'pt_boss_tide', 'pt_boss_moon'],  # tools/petrified_art.py
-    'thunvald': ['th_antler_hare', 'th_beast_chained', 'th_beast_crying', 'th_beast_free', 'th_beast_heart', 'th_berserker', 'th_birch_elk', 'th_blue_bat', 'th_bog_boar', 'th_boss_barrow_king', 'th_boss_chain_master', 'th_boss_first_duelist', 'th_boss_forge_mother', 'th_boss_gorge_serpent', 'th_boss_green_huntsman', 'th_boss_high_king', 'th_boss_north_light', 'th_boss_ram', 'th_boss_statue', 'th_boss_storm_queen', 'th_boss_underneath', 'th_brewer', 'th_captain', 'th_carver', 'th_chain_warden', 'th_cook', 'th_drummer', 'th_dust_vulture', 'th_ember_hound', 'th_farmer', 'th_fern_croc', 'th_fisherman', 'th_flenser', 'th_gate_guard', 'th_gatherer', 'th_grass_ox', 'th_healer', 'th_herder', 'th_high_keeper', 'th_hunter', 'th_jarl', 'th_miner', 'th_moss_cat', 'th_pale_stag', 'th_potsherd_lizard', 'th_puff_frog', 'th_ragged_raven', 'th_rare_eagle', 'th_rare_otter', 'th_rare_ram', 'th_rare_ray', 'th_root_bear', 'th_sand_statue', 'th_sea_eagle', 'th_seer', 'th_serpent_bird', 'th_shieldmaiden', 'th_shipwright', 'th_silver_otter', 'th_skald', 'th_sky_ray', 'th_smith', 'th_snow_ape', 'th_spare_counterpart', 'th_spare_drowning_hand', 'th_spare_elders', 'th_spare_tethys', 'th_steppe_wolf', 'th_stone_boar', 'th_storm_eagle', 'th_thunder_ram', 'th_thunder_striker'],  # docs/thunvald_art_prompts.md
+    'thunvald_people': ['th_berserker', 'th_brewer', 'th_captain', 'th_carver', 'th_chain_warden', 'th_cook', 'th_drummer', 'th_farmer', 'th_fisherman', 'th_flenser', 'th_gate_guard', 'th_gatherer', 'th_healer', 'th_herder', 'th_high_keeper', 'th_hunter', 'th_jarl', 'th_miner', 'th_seer', 'th_shieldmaiden', 'th_shipwright', 'th_skald', 'th_smith', 'th_thunder_striker'],  # docs/thunvald_art_prompts.md
+    'thunvald_animals': ['th_antler_hare', 'th_birch_elk', 'th_blue_bat', 'th_bog_boar', 'th_dust_vulture', 'th_ember_hound', 'th_fern_croc', 'th_grass_ox', 'th_moss_cat', 'th_pale_stag', 'th_potsherd_lizard', 'th_puff_frog', 'th_ragged_raven', 'th_root_bear', 'th_sand_statue', 'th_sea_eagle', 'th_serpent_bird', 'th_silver_otter', 'th_sky_ray', 'th_snow_ape', 'th_steppe_wolf', 'th_stone_boar', 'th_storm_eagle', 'th_thunder_ram'],
+    'thunvald_bosses': ['th_beast_chained', 'th_beast_crying', 'th_beast_free', 'th_beast_heart', 'th_boss_barrow_king', 'th_boss_chain_master', 'th_boss_first_duelist', 'th_boss_forge_mother', 'th_boss_gorge_serpent', 'th_boss_green_huntsman', 'th_boss_high_king', 'th_boss_north_light', 'th_boss_ram', 'th_boss_statue', 'th_boss_storm_queen', 'th_boss_underneath', 'th_rare_eagle', 'th_rare_otter', 'th_rare_ram', 'th_rare_ray', 'th_spare_counterpart', 'th_spare_drowning_hand', 'th_spare_elders', 'th_spare_tethys'],
+    'arrebol_tints': ['ar_boss_first', 'ar_boss_gang', 'ar_boss_guest', 'ar_boss_lady', 'ar_boss_night', 'ar_boss_noon', 'ar_boss_sieve', 'ar_boss_wolf', 'ar_cutter', 'ar_dark', 'ar_dust', 'ar_fox', 'ar_goat', 'ar_hare', 'ar_hound', 'ar_lizard', 'ar_loose', 'ar_owl', 'ar_rare_dust', 'ar_rare_ram', 'ar_rare_vulture', 'ar_sifter', 'ar_viper', 'ar_vulture', 'ar_wing_all', 'ar_wing_keeper', 'ar_wing_week'],  # tools/arrebol_art.py
     'erythra_tints': ['ey_bear', 'ey_beetle', 'ey_boss_foreman', 'ey_boss_january', 'ey_boss_knock', 'ey_boss_madam', 'ey_boss_shovel', 'ey_boss_soot', 'ey_boss_white', 'ey_drift', 'ey_fox', 'ey_hare', 'ey_melt', 'ey_mole', 'ey_moth', 'ey_owl', 'ey_presser', 'ey_rare_bear', 'ey_rare_engine', 'ey_rare_fox', 'ey_shoveller', 'ey_soot_mole', 'ey_soot_moth', 'ey_stag', 'ey_white_stag', 'ey_white_walker', 'ey_white_wolf', 'ey_wing_flake', 'ey_wing_quiet', 'ey_wing_still', 'ey_wolf'],  # tools/erythra_art.py
     'under_tints': ['un_boss_dark', 'un_boss_eater', 'un_boss_hand', 'un_boss_herd', 'un_boss_sergeant', 'un_boss_twins', 'un_boss_well', 'un_centaur', 'un_crocolisk', 'un_geomancer', 'un_grunt', 'un_hyena', 'un_kodo', 'un_lizard', 'un_quilboar', 'un_raptor', 'un_rare_kodo', 'un_rare_raptor', 'un_rare_roc', 'un_scorpion', 'un_snuffer', 'un_vulture', 'un_wing_feet', 'un_wing_sun'],
     'bone_tints': ['bn_bat', 'bn_beetle', 'bn_boss_ache', 'bn_boss_ear', 'bn_boss_knuckle', 'bn_boss_red', 'bn_boss_splint', 'bn_crab', 'bn_eel', 'bn_goat', 'bn_golem', 'bn_grub', 'bn_hyena', 'bn_knitter', 'bn_marrow_ooze', 'bn_rare_hyena', 'bn_rare_splinter', 'bn_rare_vulture', 'bn_rattler', 'bn_spider', 'bn_stag', 'bn_vulture', 'bn_wing_dream', 'bn_wing_hand'],
@@ -455,6 +458,39 @@ _RULES = [
     (r"^Ringing\ in\ the\ Water$", "abyss_whisper_wisp"),
     (r"^Mother\ of\ the\ Holt$", "th_rare_otter"),
     # end of skarhavn
+    # ARREBOL (generated by tools/levelling_zone.py; do not edit by hand)
+    (r"^Sundown\ Hare$", "ar_hare"),
+    (r"^Ochre\ Fox$", "ar_fox"),
+    (r"^Highband\ Goat$", "ar_goat"),
+    (r"^Stripeback\ Lizard$", "ar_lizard"),
+    (r"^Band\ Viper$", "ar_viper"),
+    (r"^Evening\ Condor$", "ar_vulture"),
+    (r"^Loose\ Afternoon$", "ar_loose"),
+    (r"^Last\ Week's\ Dust$", "ar_dust"),
+    (r"^Early\ Owl$", "ar_owl"),
+    (r"^Dark\ That\ Came\ Early$", "ar_dark"),
+    (r"^Ashlar\ Carter$", "ar_cutter"),
+    (r"^Hundred\-Stripe$", "ar_rare_ram"),
+    (r"^Last\ to\ Land$", "ar_rare_vulture"),
+    (r"^Somebody's\ Tuesday$", "ar_rare_dust"),
+    (r"^Ashlar\ Cutter$", "ar_cutter"),
+    (r"^Ashlar\ Sifter$", "ar_sifter"),
+    (r"^Quarry\ Hound$", "ar_hound"),
+    (r"^Bit\ of\ an\ Afternoon$", "ar_loose"),
+    (r"^Dark\ Off\ the\ Seam$", "ar_dark"),
+    (r"^Gangmaster\ Ulick\ Sorrell$", "ar_boss_gang"),
+    (r"^The\ Afternoon,\ Let\ Out$", "ar_boss_noon"),
+    (r"^The\ Riddling\ Engine$", "ar_boss_sieve"),
+    (r"^Lady\ Honoria\ Ashlar$", "ar_boss_lady"),
+    (r"^The\ Night\ Underneath$", "ar_boss_night"),
+    (r"^The\ Very\ First\ Evening$", "ar_boss_first"),
+    (r"^Bit\ of\ a\ Reel$", "ar_loose"),
+    (r"^Bride's\ Side\ Goat$", "ar_goat"),
+    (r"^The\ Guest\ Who\ Stayed\ On$", "ar_boss_guest"),
+    (r"^Past\ the\ Third\ Prop$", "ar_dark"),
+    (r"^Owl\ Down\ the\ Hole$", "ar_owl"),
+    (r"^Old\ Wednesday$", "ar_boss_wolf"),
+    # end of arrebol
     # ERYTHRA (generated by tools/levelling_zone.py; do not edit by hand)
     (r"^Driftfoot\ Hare$", "ey_hare"),
     (r"^Madder\ Wolf$", "ey_wolf"),
@@ -2041,6 +2077,11 @@ _RULES = [
     (r"^White,\ Coming\ Over\ the\ Roof$", "ey_white_wolf"),
     (r"^The\ Flake\ That\ Didn't\ Land$", "ey_wing_flake"),
     (r"^The\ Quiet\ Before\ the\ Knock$", "ey_wing_quiet"),
+    (r"^Evening\ With\ the\ Lid\ Off$", "ar_loose"),
+    (r"^Unsold\ Lot$", "ar_rare_dust"),
+    (r"^What\ Keeps\ the\ Shelves$", "ar_wing_keeper"),
+    (r"^The\ Week\ Nobody\ Went\ Out$", "ar_wing_week"),
+    (r"^The\ Two\ Hundred\ and\ Six$", "ar_wing_all"),
     # end of the mythic wings
     # THE CAVERNS OF TIME'S DUNGEONS (generated by tools/build_caverns_deeps.py; do not edit by hand)
     (r"^Pinch\-Pot\ Beast$", "golem_stone_2"),
@@ -5662,6 +5703,9 @@ SPARE = {
     "dc_unclaimed_water_keeper": "the Unclaimed stand at Freewater as people (assets/npcs/leaders/dm_unclaimed_*, tools/build_desolace_people.py); kept for an Unclaimed creature if one is ever needed.",
     "dc_unclaimed_guard": "the Unclaimed stand at Freewater as people (assets/npcs/leaders/dm_unclaimed_*, tools/build_desolace_people.py); kept for an Unclaimed creature if one is ever needed.",
 }
+# Thunvald's (docs/thunvald_plan.md): painted all at once, for zones that are built one at a time. Each comes off by itself, the day that a creature's given it.
+_GIVEN = set(re.findall(r'"(th_\w+)"\)', Path(__file__).read_text(encoding="utf-8")))
+SPARE.update({k: "Thunvald: waiting for its own zone (docs/thunvald_plan.md)" for row in ("thunvald_people", "thunvald_animals", "thunvald_bosses") for k in SHEETS[row] if k not in _GIVEN})
 
 
 # THE PLAGUELANDS' PEOPLE AND DUNGEON BOSSES (Kyle's sheets 7 and 8, 16 Nov 2026), parked until their creatures

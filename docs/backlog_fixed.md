@@ -8,6 +8,13 @@ seems broken again, the guard named beside it is the first place to look.
 Secrets stay counts and names only here too.
 
 
+## 27 Dec 2026 (Arrebol)
+
+| What | What fixed it | What keeps it fixed |
+|---|---|---|
+| Caelora was thin between 22 and 24 | **Arrebol**, off the Crownlands: every sunset comes down as dust and leaves a stripe on the hills. A town, a dungeon of five bosses and a heroic one, two caves, a mythic wing, 28 quests, 3 rares, 20 Storied pieces (`docs/arrebol_brief.md`) | the zone checks, `qa_mythic`, `qa_storied`, `qa_quest_overhaul` |
+| A cave's floor could only change color along its tiles, so rings came out as steps | `floor_shapes` in `tools/cave_kit.py`, with contours, petals and heaps | the painting |
+
 ## 27 Dec 2026 (what a friend sees you as)
 
 Kyle: "a druid in bearform can still be in bear form but rocking a creature sprite skin?"
