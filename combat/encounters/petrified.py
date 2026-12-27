@@ -24,7 +24,7 @@ class TheGrouper(Patterned):
 
 @boss("Ganger Holt Slade")
 class GangerSlade(Patterned):
-    KIT = (0.82, 0.92)
+    KIT = (0.64, 0.92)
     PHASES = (0.5,)
     PHASE_LINES = ("\"That's coming out of somebody's wages,\" says Holt Slade, and he takes his coat off and hangs it on a hook. \"You lot! Never mind the pump!\"",)
     MECHS = [M("cast", "Lights the Fuse", every=(6, 5), first=2, window=2, power=(0.34, 0.9), school="fire", punish=(3, 9)), M("blow", "Slab on a Hook", at="tank", every=(6, 5), first=4, turns=2, power=(0.85, 1.9), spill=(0.2, 0.4)),
@@ -33,7 +33,7 @@ class GangerSlade(Patterned):
 
 @boss("Ninety-One Needles")
 class NinetyOneNeedles(Patterned):
-    KIT = (0.8, 0.92)
+    KIT = (0.64, 0.92)
     MECHS = [M("soak", "Lets Them All Go", every=(6, 6), first=4, turns=2, power=(0.65, 1.65), school="nature"), M("stack", "One in Each of You", at="back", every=(4, 3), first=2, cap=(3, 4), lasts=(8, 8), power=(0.07, 0.16), dispel="poison", school="nature"),
              M("wall", "Curls Up", heroic=True, every=(0, 6), first=5, power=(0, -0.6), turns=2, thorns=(0, 0.28))]
 

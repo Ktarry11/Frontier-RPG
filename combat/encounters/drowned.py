@@ -33,7 +33,7 @@ class TheChoir(Patterned):
 
 @boss("The Organ With the River in It")
 class TheOrgan(Patterned):
-    KIT = (0.85, 0.95)
+    KIT = (0.66, 0.95)
     MECHS = [M("row", "All the Stops Out", every=(5, 4), first=3, turns=2, power=(0.42, 1.1), school="frost"), M("stack", "Low Pipe", at="tank", every=(4, 3), first=2, cap=(4, 4), lasts=(8, 8), power=(0.08, 0.16), dispel="magic", school="frost"),
              M("absorb", "Fills Up", heroic=True, every=(0, 7), first=5, fill=(0, 0.26), turns=(4, 4), burst=(0, 0.42), school="frost")]
 
@@ -47,7 +47,7 @@ class TheSexton(Patterned):
 
 @boss("The Bishop Who's Building a Stair")
 class TheBishop(Patterned):
-    KIT = (0.88, 1.05)
+    KIT = (0.8, 1.05)
     PHASES = (0.65, 0.3)
     PHASE_LINES = ("\"One more course,\" says the Bishop. He says it very gently, the way that you would to a horse. Behind him they've all put their hymn books down, and they've picked up their trowels.",
                    "He's got one foot on the top step. The light's on his face. It's only the evening, coming down through sixty feet of water, but he's looking up at it, and he's crying, and he isn't going to let you spoil it.")

@@ -45,7 +45,7 @@ class TheStarMoss(Patterned):
 
 @boss("What's Eating the Blossom")
 class WhatsEatingTheBlossom(Patterned):
-    KIT = (0.88, 1.05)
+    KIT = (0.62, 1.05)
     PHASES = (0.65, 0.3)
     PHASE_LINES = ("It stops chewing. It looks round at you with every one of its eyes, and there's a rustle, all through the leaves, and it's the little ones coming to see what there is.",
                    "It's got a petal hanging out of its mouth, and it's as long as a sail. There are four left. It looks at them, and it looks at you.")
