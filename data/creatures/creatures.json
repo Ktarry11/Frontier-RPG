@@ -59695,6 +59695,55 @@
       "is_boss": true,
       "ability_kit": "what_they_dug_past",
       "boss_multiplier": 2.4
+    },
+    "Fuller's Hand": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "fullers_hand"
+    },
+    "Batten, Coming Down": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "batten,_coming_down"
+    },
+    "Soap That Got Up": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "soap_that_got_up"
+    },
+    "The Fuller, Who Gets Everything Clean": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_fuller,_who_gets_everything_clean",
+      "boss_multiplier": 2.8,
+      "mythic_only": true
+    },
+    "Plain Linen": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "plain_linen",
+      "boss_multiplier": 3.2,
+      "mythic_only": true
     }
   }
 }

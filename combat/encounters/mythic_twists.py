@@ -480,6 +480,13 @@ TWISTS = {
     "The Moon You Had": _doom("Sets, and You With It", dispel="magic", school="arcane", first=5),
     "Captain Lowell Pruitt": _blow("Puts You in the Crash Position", first=5),
     "The Last Night of It": _slow("Too Late to Be Up", dispel="magic", school="shadow", first=6),
+    # ---------------------------------------------------------------- the Vat House
+    "What Settled in the Red Vat": _soak("Boils Over", school="fire", first=5),
+    "The Mordant": _spread("Bites Through", dispel="disease", school="nature", first=4),
+    "Blue-Handed Orrin": _vuln("Cold Right Through", school="frost", first=4),
+    "Isaure Vell, Master Dyer": _hold("Wound On With the Rest", school="physical", first=5),
+    "The Cloth of Every Color": _row("Rolls Itself Out Over You", school="arcane", first=5),
+    "The Moth That Found It": _slow("Fluff in Your Mouth", dispel="disease", school="nature", first=4),
     # ---------------------------------------------------------------- the Eighty-Eighth
     "The One Who Says Ah": _hold("Foot on Your Chest", first=5),
     "The One Who Says Um": _steal("Nods at Somebody Behind You", first=5),
