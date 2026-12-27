@@ -17,6 +17,7 @@ Secrets stay counts and names only here too.
 | "this reads as me getting 4 quest items not as getting 1 and having 4" | The loot window says how many the fight gave you, and "4 of 8" (or "13 in bags") at the end of the row. Two drops of one cloth are one row | `tools/qa_loot_counts.py` |
 | "it should show who in our party can use it and who it'd be an upgrade for" | `ui/gear_fit.strip`: a face and a line for each, under every quest reward and under the card of any gear in the loot and chest windows. The reward cards have the item's picture on them too. A caster's piece counts as an upgrade for a healer now | the same |
 | "when i killed a rare in the starting zone Diego commented that we completed a full dungeon" | `world/conversations.on_fight_won` took any boss at all for a dungeon. It's a dungeon's last boss now | the same |
+| "i cant see my level" | A title took the level's place on the hero's frame. It has a line of its own now (`ui/unit_frame.py`) | |
 | "we should have how many outtings are left on this page and also their mood" | Mood and Outings are at the top of the Party screen's Relationships tab | `tools/qa_party_screen_tabs.py` |
 
 ## 27 Dec 2026 (a recruit's Gear screen)

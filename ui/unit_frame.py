@@ -57,14 +57,15 @@ def draw_unit_frame(renderer, screen, char, x, y, width, big=False, highlight=Fa
     """Draw one frame with its top-left at (x, y). Returns the frame's rect.
 
     big is the hero's: a larger portrait and name, and numbers on both bars. A party member's is compact.
-    subtitle replaces the "Lv N Class" line (a title, say)."""
+    subtitle is a line of its own between the name and the level (a title). It used to go where the level goes (Kyle, 27 Dec 2026: "i cant see my level")."""
+    title = subtitle
     pad = 8
     pic = 54 if big else 44
     hp_h = 16 if big else 14
     res_h = 12 if big else 7
     name_font = renderer.bold(19 if big else 15)
     sub_font = renderer._get_font(None, 12 if big else 11)
-    height = pad * 2 + max(pic, name_font.get_height() + sub_font.get_height() + hp_h + res_h + 8)
+    height = pad * 2 + max(pic, name_font.get_height() + sub_font.get_height() + hp_h + res_h + 8 + (sub_font.get_height() + 1 if title else 0))
     rect = pygame.Rect(x, y, width, height)
 
     # body: the theme's inset gradient, with a keyline; the hero's frame and a selected one are gold-edged
@@ -103,10 +104,13 @@ def draw_unit_frame(renderer, screen, char, x, y, width, big=False, highlight=Fa
     renderer.draw_text_shadow(screen, name, (tx, y + pad - 2), name_font,
                               color=theme.TEXT if alive else theme.TEXT_DISABLED)
     ty = y + pad - 2 + name_font.get_height() - 2
-    if subtitle is None:
-        subtitle = f"Lv {getattr(char, 'level', 1)} {getattr(char, 'char_class', '')}"
-        if big and getattr(char, "prestige_level", 0):
-            subtitle += f"  -  Prestige {char.prestige_level}"
+    if title:
+        renderer.draw_text(screen, renderer.truncate(title, tw, font_size=12), (tx, ty), font_size=12, color=(214, 180, 110))
+        ty += sub_font.get_height() + 1
+    subtitle = f"Lv {getattr(char, 'level', 1)} {getattr(char, 'char_class', '')}"
+    if big and getattr(char, "prestige_level", 0):
+        long = f"{subtitle}  -  Prestige {char.prestige_level}"
+        subtitle = long if sub_font.size(long)[0] <= tw else f"{subtitle}  -  P{char.prestige_level}"
     # IN A FORM OR STANCE: say which, beside the level, and pin its icon to the portrait (Kyle, 27 Nov 2026: "an
     # indicator beside party members' names when they are shapeshifted in the open world")
     postures = []
