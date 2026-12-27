@@ -469,15 +469,16 @@ class TalentTreeScreen:
 
         # Draw available points counter
         points_text = self.font_medium.render(
-            f"Points Available: {self.character.talent_points_available} / {self.character.level - 4}",
+            f"Points to spend: {self.character.talent_points_available} of {self.character.level - 4}",
             True, self.color_text_cost
         )
         surface.blit(points_text, (24, 45))
         
         # Draw tier requirements
-        tier_text = "Tier Requirements: " + " | ".join(
-            f"T{t}:{r}" for t, r in sorted(tree.tier_requirements.items())
-        )
+        steps = sorted(tree.tier_requirements.values())
+        gaps = {b - a for a, b in zip(steps, steps[1:])}
+        # in words (it said "Tier Requirements: T0:0 | T1:5 | T2:10": 26 Dec 2026)
+        tier_text = f"Each row down opens with {gaps.pop()} more points in this tree." if len(gaps) == 1 else "Rows open as you put points in this tree."
         tier_surface = self.font_small.render(tier_text, True, (180, 180, 180))
         surface.blit(tier_surface, (points_text.get_width() + 50, 47))
 
@@ -585,8 +586,7 @@ class TalentTreeScreen:
             self._draw_tooltip(surface, tooltip_node, tree)
         
         # Draw footer
-        footer = ("Left-Click: Spend Point | Right-Click: Refund | "
-                  "Click a spec tab to switch trees | ESC or Back: Close")
+        footer = "Left-click a talent to put a point in it. Right-click takes one back."
         footer_text = self.font_small.render(footer, True, (150, 150, 150))
         surface.blit(footer_text, (self.screen_width - 24 - footer_text.get_width(), 88))
     

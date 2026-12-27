@@ -11,6 +11,7 @@ from tools.shattered_reaches_quests import boss
 
 R, E88, W, P = "round_road", "eighty-eighth", "whirl", "kitchen_on_the_pass"
 (HARUKO, KANAE, SHIGERU, MORI, URZOK, EDMUND, LINNEA, ITO, AKECHETA, AMA) = ("rnd_innkeeper", "rnd_smith", "rnd_stamps", "rnd_bus", "rnd_orc", "rnd_edmund", "rnd_linnea", "rnd_cook", "rnd_herd", "rnd_weaver")
+KONDO = "rnd_kondo"
 NOZOMI, YOSHIO, RYOSEN, FUMIKO = "rnd_tea", "rnd_bridge", "rnd_gate", "rnd_lamp"
 AT = TW.SPOTS
 
@@ -112,7 +113,7 @@ QUESTS = [
       "I'd like to leave something at each of the temples. The living leave a coin. I haven't got a coin. I've been leaving a leaf, a red one, out of the Valley, it's the best color that there is, it's like being shouted at. But there are some gentlemen up there with very long noses and a great opinion of themselves, and they've been *collecting*. They've got the good ones pressed between boards. One of them told me that I wasn't fit to pick up a leaf, because I hadn't suffered. I showed him my ribs. He said that it wasn't the same thing.",
       [fetch("rndq_leaf", 6), kill("Mountain Goblin, Very Proud", 3, zone=R)],
       "They can't stand to be laughed at. I'd start with the nose.",
-      "Oh, look at them. That one's still got the green in the middle.\n\nI left the first of them at the little shrine by the bridge. I stood there for a bit. I've been round four times, and I'd always thought that I was doing it for a joke. I'd got my head bowed, you know, and my hands like this. I thought, 'Who are you being polite to, you old fool?' And I'd really like to know.",
+      "Oh, look at them. That one's still got the green in the middle.\n\nI left the first of them at the little shrine by the bridge. I stood there for a bit. I've been round four times, and I'd always thought that I was doing it for a joke. I'd got my head bowed, you know, and my hands like this. I thought, 'Who are you doing this for, you old fool?' And I'd really like to know.",
       R),
     Q("rnd_so_the_bears_know", "So the Bears Know", AKECHETA, "Herd-Walker's", 23, 24,
       "They all tie a bell on. It's a small one, it's brass, it goes on the bag. I asked what it was for, and a woman said that it was so the bears would know to be somewhere else. I thought that that was very courteous. "
@@ -127,6 +128,13 @@ QUESTS = [
       [ask("put_down", "bus", "tell_them")],
       "I won't be long. We leave at eight.",
       "Well, that wasn't at all what I'd practiced.\n\nIt's ten to eight. They're all out there, look, in their hats. Mrs. Kondo's got my lunch.\n\nLadies and gentlemen! On your *right*...",
+      R),
+    Q("rnd_something_to_hold", "Something to Hold It By", KANAE, "Knife-Grinder's", 23, 24,
+      "Everybody wants the blade. They pick it up, and they hold it to the light, and they say, 'Ooh.' Nobody ever looks at the handle. The handle's the bit that you'll be holding for forty years. "
+      "I make mine out of cedar. It's got to be a stump that's been standing in the wet for a good long time. It goes hard, and it stops minding things. I used to go up the Mile with a saw, and pick one out, and say sorry to it. Now they've got up, and they won't hold still. And there's a serow on the Cape that's been at my horn pile, and I do the collars out of horn. So I've got nine blades on the bench, and they're the best that I've ever done, and you can't pick one of them up. Would you see to that for me? I'd go, but I'm not allowed to run any more.",
+      [kill("Cedar Stump, Out for a Walk", 5, zone=R), kill("Cliff Serow", 6, zone=R)],
+      "Say sorry to the stumps. I always do.",
+      "Feel that. Go on, shut your hand on it. It isn't cold, is it? A bad one's always cold.\n\nI've done nine, and I've kept the tenth back. My hands aren't what they were. I thought that I'd make one to fit them how they are now, and not how they used to be. It's a bit of an odd shape. It's the only one that I've ever made for me.",
       R),
     Q("rnd_hundredth_try", "The Last Ten Feet", LINNEA, "Undecided Walker's", 24, 25,
       "There's a fish. I know, but listen. There's a cave behind the falling water, down at the Cape, and there's a waterfall in it, and there's a *carp*, and it's as big as a bus, and it's trying to get up it. If it gets to the top it turns into a dragon. Fumiko told me. It's always the last ten feet. "
@@ -186,7 +194,7 @@ QUESTS = [
       "Say good morning to them first. It might not help. I'd like them to have heard it.",
       "I heard it! They all heard it! They'll have heard it at Number One!\n\nMrs. Kondo sat down on the step, and she said, 'That's the one. That's the one that's on the postcard.' She's had that postcard in her bag since she was a girl.\n\nThere's somebody still in there, isn't there? I can hear them. They're knocking on the floor. It's very slow. It's like somebody who's waiting to be asked to come out.",
       R, nxt="rnd_leaning_on_the_wall"),
-    Q("rnd_leaning_on_the_wall", "Leaning on the Wall", RYOSEN, "Staff-Bearer's", 26, 26,
+    Q("rnd_leaning_on_the_wall", "Leaning on the Wall", KONDO, "Staff-Bearer's", 26, 26,
       "It's where you leave your staff. You've leaned on him for seven hundred miles, and you get to the last one, and you don't need him any more. You put him on the wall with the rest of them, and you say thank you, and you walk down the hill with nothing in your hand. I did it when I was twenty. I cried like a baby. "
       "There were four thousand of them in that hall, on the night that it all came apart. They've been on that wall in the dark ever since, and there's been nobody. I don't know if you've ever been left somewhere. You'd start to wonder what you'd done. I think that they've got up. I think he's put himself together out of all of them, and he's standing in the door, and he won't let anybody finish, because he knows what they do when they've finished.",
       [boss("Everybody's Staff", E88)],

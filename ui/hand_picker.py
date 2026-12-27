@@ -65,7 +65,7 @@ class HandPicker:
         pygame.draw.rect(screen, (200, 170, 90), self.box, 2, border_radius=6)
         renderer.draw_text(screen, f"{self.ability.name}: which weapon?", (self.box.x + 20, self.box.y + 18),
                            font_size=18, color=(255, 215, 120))
-        renderer.draw_text(screen, "ESC or click outside to cancel.", (self.box.x + 20, self.box.y + 44),
+        renderer.draw_text(screen, "Esc or a click outside cancels it.", (self.box.x + 20, self.box.y + 44),
                            font_size=12, color=(160, 160, 170))
         try:
             mh = self.actor.equipment.get_main_hand_weapon()

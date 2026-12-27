@@ -24,6 +24,29 @@ RR4 = ("rr_cedar_road", "rr_red_gorge", "rr_staff_hall")
 U.PURPLE = ("mist_pilgrim", "boss_shut_mouth", "white_fox", "long_neck", "boss_bell", "mountain_goblin")
 
 
+TINTS = {"sold_you_that": ("raccoon_dog", 22, 1.35, 1.12), "rain_child": ("umbrella", 165, 1.2, 0.95), "nearly_there": ("mist_pilgrim", 175, 1.5, 0.95), "temple_lantern": ("walking_lantern", -28, 0.9, 0.75),
+         "bundle": ("sandal_beast", -30, 1.1, 0.72), "whirl_imp": ("river_imp", 75, 1.1, 0.9), "deep_salamander": ("salamander", 170, 0.3, 1.55), "daughter": ("mist_pilgrim", 110, 1.4, 0.88),
+         # the mythic wing's
+         "turned_round": ("mist_pilgrim", 150, 1.9, 1.02), "heading_home": ("mist_pilgrim", 285, 1.5, 0.72), "night_lantern": ("walking_lantern", 165, 1.1, 0.78), "night_crow": ("three_crow", 0, 0.5, 2.3), "the_road": ("sandal_beast", 175, 0.55, 0.92)}
+
+
+def tint(im, hue, sat, val):
+    a = np.asarray(im.convert("RGBA"))
+    h = np.asarray(Image.fromarray(a[..., :3]).convert("HSV")).astype(np.int32)
+    h[..., 0] = (h[..., 0] + round(hue * 256 / 360)) % 256
+    h[..., 1], h[..., 2] = np.clip(h[..., 1] * sat, 0, 255), np.clip(h[..., 2] * val, 0, 255)
+    return Image.fromarray(np.dstack([np.asarray(Image.fromarray(h.astype(np.uint8), "HSV").convert("RGB")), a[..., 3]]), "RGBA")
+
+
+def tints():
+    for name, (of, hue, sat, val) in TINTS.items():
+        tint(Image.open(ROOT / "assets/creatures" / f"rr_{of}.png"), hue, sat, val).save(ROOT / "assets/creatures" / f"rr_{name}.png")
+    # the staff that only drops on heroic: an old one, in vermilion and lamp-gold
+    tint(Image.open(ROOT / "assets/icons/gear/gear_epic_crafted_dreamwillow_greatstaff.png"), 88, 1.2, 1.05).save(ROOT / "assets/icons/gear/gear_epic_walked_here_twice.png")
+    for name in ("red_gate", "gatehouse", "farmhouse"):               # the ways in
+        Image.open(ROOT / "assets/tiles/round_road/props" / f"rr_{name}.png").save(ROOT / "assets/tiles/cave_entrances" / f"ent_rr_{name}.png")
+
+
 def main(props, creatures, ground, backs):
     T = ROOT / "assets/tiles/round_road"
     for d in (T / "props", T / "ground"):
@@ -53,4 +76,6 @@ def main(props, creatures, ground, backs):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:5])
+    if len(sys.argv) >= 5:
+        main(*sys.argv[1:5])
+    tints()

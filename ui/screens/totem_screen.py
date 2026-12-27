@@ -129,7 +129,7 @@ class TotemScreen(BaseScreen):
                     self._row_rects.append((rect, lambda t=totem_id: self._pick(t)))
                 else:
                     lvl = ability.ranks[0]["level_req"] if ability.ranks else "?"
-                    self.renderer.draw_text(screen, f"Req. level {lvl}", (tx, rect.y + 26),
+                    self.renderer.draw_text(screen, "Needs a talent" if ability.requires_talent and isinstance(lvl, int) and lvl <= getattr(char, "level", 1) else f"Level {lvl}", (tx, rect.y + 26),
                                             color=COLOR_RED, font_size=12)
 
                 y += 74

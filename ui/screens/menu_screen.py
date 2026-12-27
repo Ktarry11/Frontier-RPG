@@ -6,6 +6,7 @@ from config import SCREEN_WIDTH, SCREEN_HEIGHT, BUTTON_WIDTH, BUTTON_HEIGHT, BUT
 from config import (COLOR_WHITE, COLOR_DARK_GRAY, SAVE_SLOT_COUNT, SAVE_SLOT_COLUMNS,
                     save_slot_filename)
 from core.game_states import GameState
+from ui import kit
 from ui.screens.base_screen import BaseScreen
 
 
@@ -145,6 +146,7 @@ class MenuScreen(BaseScreen):
         """The in-game menu: called by the world's Menu button and Esc before it switches here."""
         self.in_game = True
         self.slot_mode = None
+        self.message, self.message_timer = None, 0          # whatever the title last said
         try:
             surf = pygame.display.get_surface()
             self.world_shot = surf.copy() if surf is not None else None
@@ -201,8 +203,7 @@ class MenuScreen(BaseScreen):
         b = self.pause_buttons
         panel = b["resume"].union(b["title"]).inflate(60, 110)
         panel.y -= 25
-        pygame.draw.rect(screen, (16, 18, 30), panel, border_radius=8)
-        pygame.draw.rect(screen, (150, 125, 70), panel, 2, border_radius=8)
+        kit.panel(screen, panel.inflate(24, 20), "case", 0.5, clasp=False)
         self.renderer.draw_text(screen, "Menu", (SCREEN_WIDTH // 2, panel.y + 30), color=(240, 220, 160),
                                 size="large", center=True)
         try:
@@ -553,17 +554,14 @@ class MenuScreen(BaseScreen):
         veil = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.SRCALPHA)
         veil.fill((6, 6, 12, 175))
         screen.blit(veil, (0, 0))
-        title = "Load Game" if self.slot_mode == "load" else "Save Game"
+        title = "Load Game" if self.slot_mode == "load" else "Pick a slot for your new character" if self.slot_required else "Save Game"
         self.renderer.draw_text(screen, title, (SCREEN_WIDTH // 2, 58), color=(240, 222, 170), size="large",
                                 center=True)
 
         # No way out while a new character still needs a home - backing out
         # would leave them alive with nowhere to save.
         if not self.slot_required:
-            pygame.draw.rect(screen, (70, 60, 40), self.slot_close_button)
-            pygame.draw.rect(screen, (200, 180, 120), self.slot_close_button, 2)
-            close_text = self.renderer.font_normal.render("Close", True, (255, 240, 200))
-            screen.blit(close_text, close_text.get_rect(center=self.slot_close_button.center))
+            self.renderer.draw_button(screen, self.slot_close_button, "Close")
 
         # Rebuilt every frame from what is actually on disk. Keeping the old
         # map would leave a clickable X floating over a slot that has just
@@ -578,13 +576,9 @@ class MenuScreen(BaseScreen):
             occupied = card is not None
             hover = rect.collidepoint(pygame.mouse.get_pos())
 
-            shade = pygame.Surface(rect.size, pygame.SRCALPHA)
-            shade.fill((22, 22, 34, 235) if occupied else (16, 16, 22, 200))
-            screen.blit(shade, rect.topleft)
-            pygame.draw.rect(screen,
-                             (215, 185, 110) if (occupied and hover) else
-                             (150, 125, 72) if occupied else (70, 70, 78),
-                             rect, 2, border_radius=4)
+            # the same navy plates and gold edges as every other menu (26 Dec 2026)
+            kit.plate(screen, rect, (24, 32, 58) if occupied else (15, 20, 38),
+                      (240, 206, 120) if hover else (160, 132, 74) if occupied else (84, 88, 108), 2 if hover or occupied else 1)
 
             # DELETE, on occupied slots only. Top-right of the slot, well
             # clear of the row's centre so a click meant for "load this" does
@@ -679,15 +673,14 @@ class MenuScreen(BaseScreen):
         scrim = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.SRCALPHA)
         scrim.fill((4, 3, 6, 215))
         screen.blit(scrim, (0, 0))
-        pygame.draw.rect(screen, (26, 22, 28), panel)
-        pygame.draw.rect(screen, (210, 150, 90), panel, 3)
+        kit.panel(screen, pygame.Rect(panel.x - 20, panel.y - 18, panel.w + 40, panel.h + 58), "case", 0.5, clasp=False)
 
         self.renderer.draw_text(
             screen, heading,
             (SCREEN_WIDTH // 2, panel.y + 26),
             color=(255, 210, 150), center=True, size="large")
         self.renderer.draw_text(
-            screen, f"{lead}  {summary}",
+            screen, f"{lead} {summary}.",
             (SCREEN_WIDTH // 2, panel.y + 78),
             color=(235, 225, 230), center=True, font_size=16)
         self.renderer.draw_text(
@@ -695,13 +688,8 @@ class MenuScreen(BaseScreen):
             (SCREEN_WIDTH // 2, panel.y + 104),
             color=(220, 130, 130), center=True, font_size=14)
 
-        for rect, label, fill, edge in (
-                (self.confirm_yes_button, verb, (90, 40, 40), (220, 120, 110)),
-                (self.confirm_no_button, "Cancel", (40, 44, 52), (170, 180, 200))):
-            pygame.draw.rect(screen, fill, rect)
-            pygame.draw.rect(screen, edge, rect, 2)
-            text = self.renderer.font_normal.render(label, True, (248, 240, 240))
-            screen.blit(text, text.get_rect(center=rect.center))
+        for rect, label in ((self.confirm_yes_button, verb), (self.confirm_no_button, "Cancel")):
+            self.renderer.draw_button(screen, rect, label)
 
         if self.message:
             self.renderer.draw_text(

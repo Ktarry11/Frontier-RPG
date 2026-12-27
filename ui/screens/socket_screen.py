@@ -20,7 +20,7 @@ from ui.screens.base_screen import BaseScreen
 from ui import kit
 from ui import backdrops as _bd
 
-LIST_X, LIST_Y, LIST_W, ROW_H = 20, 90, 430, 50
+LIST_X, LIST_Y, LIST_W, ROW_H = 34, 96, 430, 50
 PANEL_X = LIST_X + LIST_W + 30
 
 
@@ -166,11 +166,11 @@ class SocketScreen(BaseScreen):
         from world import jewelcrafting as J
         _bd.fill(screen, "craft_arcane", (12, 12, 18))
         kit.panel(screen, pygame.Rect(2, 2, SCREEN_WIDTH - 4, SCREEN_HEIGHT - 4), "case", 0.36, shadow=False, clasp=False, sheer=64)
-        title = "SOCKET GEMS" if self.mode == "socket" else "REMOVE GEMS"
+        title = "Socket Gems" if self.mode == "socket" else "Remove Gems"
         kit.heading(self.renderer, screen, title, (34, 18))
         hint = ("Pick an item, pick a gem, then click a socket." if self.mode == "socket" else
                 "Pick an item, then click a gem to have it taken out. The jeweller charges for each one.")
-        self.renderer.draw_text(screen, hint, (20, 58), color=(170, 170, 180))
+        self.renderer.draw_text(screen, hint, (34, 60), color=(170, 170, 180))
         self.renderer.draw_button(screen, self.close_button, "Close")
 
         gear = self._gear()

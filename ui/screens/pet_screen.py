@@ -171,6 +171,8 @@ class PetScreen(BaseScreen):
         row_h = 60
         all_for_class = [(tid, t) for tid, t in PET_TEMPLATES.items() if t["pet_type"] == pet_type]
         all_for_class.sort(key=lambda pair: pair[1].get("level_req", 1))
+        seen = set()                                    # a spell that calls three of the same thing is one line here (26 Dec 2026)
+        all_for_class = [p for p in all_for_class if (p[1]["display_name"], p[1].get("level_req", 1)) not in seen and not seen.add((p[1]["display_name"], p[1].get("level_req", 1)))]
 
         for tid, template in all_for_class:
             unlocked = tid in available_ids
