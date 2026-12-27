@@ -167,6 +167,9 @@ def card_tags(item):
     """["Heroic"], ["Storied, Chapter 2"] or nothing: the green words under a card's name, on every screen that draws a card."""
     from world import storied
     mark, _next = storied.card_lines(item)
+    if getattr(item, "raid_tier", None):
+        from world.raid_tiers import name
+        return [name(item.raid_tier)]
     return [t for t, _k in mark] or ([{"mythic": "Mythic"}.get(item.heroic, "Heroic")] if getattr(item, "heroic", False) else [])
 
 
@@ -1898,8 +1901,10 @@ class InventoryScreen(BaseScreen):
         # The card grows to its widest line (up to a limit) instead of letting a long line run out
         # through the border. Kyle, 14 Nov: "Ensure text is in the box."
         widest = max([self.renderer.font_normal.size(t)[0] for t in lines + [sell_line, heading] if t] + [self.renderer.bold(15).size(item.name)[0]])
-        box_w = min(460, max(300, widest + 22))
-        box_h = 20 * (len(lines) + (1 if sell_line else 0) + (1 if heading else 0)) + 16
+        tier = getattr(item, "raid_tier", None)
+        inset = 8 if tier else 0                         # a harder raid's frame is thicker, so what's written stands further in
+        box_w = min(460, max(300, widest + 22) + 2 * inset)
+        box_h = 20 * (len(lines) + (1 if sell_line else 0) + (1 if heading else 0)) + 16 + 2 * inset
         if below is not None:
             # a second ring or trinket: under the first compared card
             x = below.left
@@ -1916,9 +1921,13 @@ class InventoryScreen(BaseScreen):
             y = min(mouse_pos[1] + 16, SCREEN_HEIGHT - box_h - 10)
         rect = pygame.Rect(x, y, box_w, box_h)
 
-        kit.card(screen, rect, item.get_rarity_color())
+        if tier:                                         # from a harder raid: its own finish (ui/tier_card.py)
+            from ui import tier_card
+            tier_card.frame(screen, rect, tier)
+        else:
+            kit.card(screen, rect, item.get_rarity_color())
 
-        ty = y + 8
+        x, ty = x + inset, y + 8 + inset
         if heading:
             self.renderer.draw_text(screen, heading, (x + 10, ty), color=(150, 150, 160))
             ty += 20
@@ -1943,7 +1952,11 @@ class InventoryScreen(BaseScreen):
                 color = (220, 70, 70) if kind == "blocked" else (220, 180, 70)
             else:
                 color = (168, 172, 190) if line == header else COLOR_WHITE
-            if 0 < i <= len(tag_lines):
+            if tier and i == 0:
+                tier_card.title(screen, self.renderer.bold(16), line, (x + 10, ty - 4), tier)
+            elif tier and i == 1:
+                tier_card.ribbon(screen, self.renderer.bold(13), rect, ty - 1, tier)
+            elif 0 < i <= len(tag_lines):
                 self.renderer.draw_text_shadow(screen, line, (x + 10, ty - 1), self.renderer.bold(15), color=(30, 255, 0))
             elif i == 0:
                 self.renderer.draw_text_shadow(screen, line, (x + 10, ty - 1), self.renderer.bold(15), color=color)
