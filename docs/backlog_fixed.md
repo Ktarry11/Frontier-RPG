@@ -8,6 +8,12 @@ seems broken again, the guard named beside it is the first place to look.
 Secrets stay counts and names only here too.
 
 
+## 27 Dec 2026 (keys to +4, and what the gate caught)
+
+- **Mythic +2, +3 and +4** in all 109 dungeons with a wing: item level 78, 80 and 82, opened one at a time by beating the wing, picked at the door. Crowns raise mythic gear up to the highest key you've beaten (`docs/mythic_keys.md`). Guard: `qa_mythic_keys`.
+- **Heroic and mythic bosses were about to drop their ordinary items**: the raid difficulties' "normal" was read as a difficulty in dungeons too. Caught by `qa_mythic` before it went out; `qa_heroic` asks the way a fight does now.
+- Four new zones grew herbs that don't exist, two of their trainers taught trades that don't exist, one wing's way out was painted over by a door, and the Tideweaver's damage trinket left out the spell that Tempest casts most.
+
 ## 27 Dec 2026 (prestige-only zones: Prestige 1 finished, Prestige 5 begun)
 
 Kyle: "Try to have about 4-5 maps per prestige band." Each has a town, a dungeon with a heroic-only boss, a mythic wing, two caves, three rares, Storied pieces and 21 to 26 quests.

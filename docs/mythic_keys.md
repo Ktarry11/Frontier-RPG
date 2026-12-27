@@ -7,5 +7,5 @@ Kyle, 26 Dec 2026: +2 is item level 78, +3 is 80 and +4 is 82, so the best mythi
 - **What it pays.** Item level 73, 76, 78, 80, 82, and 5 Frontier Crowns a boss plus one for each key level.
 - **Raising gear.** Crowns raise a mythic piece one step at a time on the Upgrade tab (Professions), as high as the highest key you've beaten anywhere (`world/mythic_raise.py`). Gems, enchantments and reworks stay on it.
 - **Co-op.** The leader's key goes with the run, so a friend can join a key that they haven't opened, and beating it counts for them too.
-- **Numbers.** `data/balance/monster_difficulty.json`, "mythic_plus", fitted by `tools/fit_mythic_keys.py`: each key is fought in the gear of the key below it, with 25, 35 and 44 points in stars.
+- **Numbers.** `data/balance/monster_difficulty.json`, "mythic_plus", fitted by `tools/fit_mythic_keys.py` to about seven wins in ten (measured: 79%, 75%, 70%): each key is fought in the gear of the key below it, with 25, 35 and 44 points in stars.
 - **Checked by** `tools/qa_mythic_keys.py`.

@@ -11,59 +11,61 @@ party in the gear of the key below it, with this many points in stars spent:
 A careful party's to win about seven in ten, in as many actions as it takes at +1.
 """
 import argparse
-import contextlib
-import io
 import json
 import random
 import statistics as st
 import sys
-import zlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(ROOT), str(ROOT / "tools")]
-import fit_raid_tiers as FT  # noqa: E402
 
 FILE = ROOT / "data/balance/monster_difficulty.json"
 PARTY = {1: (73, 0), 2: (76, 25), 3: (78, 35), 4: (80, 44)}
 WIN = 0.7
 
 
-class Rig(FT.Rig):
+class Rig:
+    """The same party and the same fights as tools/sim_mythic.py, which fitted every boss: rolled epics, enchantments from +2 on, and the stars that "Spend for Me" lights."""
+
     def __init__(self):
-        super().__init__()
+        import sim_dungeon_bosses as SDB
+        import sim_endgame as SE
+        import sim_mythic as SM
+        import sim_prestige
         from world import atlas, mythic as MY
-        self.MY, self.key = MY, 1
+        self.SE, self.MY, self.SM, self.key = SE, MY, SM, 1
+        with SE.quiet():
+            from entities.loot_generator import LootGenerator
+            from world.creature_manager import CreatureManager
+            self.cm, self.gen = CreatureManager(), LootGenerator()
+            self.C = sim_prestige.open_sky()
         self.runs = [r for r in atlas.catalogue() if r["run"] in MY.WINGS]
-        self.today = MY.affixes_of(0)
-        MY.key_level = lambda _z: self.key
-        MY.active = lambda _z=None: True
-        MY.running = lambda: list(self.today)
+        self.C.points = lambda _c: PARTY[self.key][1]
+        SM.as_mythic()
+        MY.key_level = lambda _z=None: self.key
+        for k, (level, _stars) in PARTY.items():
+            SE.M.GEAR[f"k{k}"] = ("epic", level - 60)
+            SE.CONFIGS[f"k{k}"] = (f"k{k}", True, True, k > 1)
+        self.party, self.tanks = list(SE.PARTY), SDB.tank_specs("all")
+        make = SE.V.make
+
+        def starred(*a, **k):
+            c = make(*a, **k)
+            if PARTY[self.key][1]:
+                c.prestige_level = 1
+                self.C.suggest(c)
+                c.current_health, c.current_mana = c.health, c.mana
+            return c
+        SE.V.make = starred
 
     def fight(self, zone, boss, rep):
-        from world.difficulty import apply_health
-        SE, V, F = self.SE, self.V, FT.F
-        random.seed(zlib.crc32(f"{boss}|{rep}".encode()))
-        V.BUFFS, V.CONSUMABLES, V.POLICY = True, True, "smart"
-        self.today = self.MY.affixes_of(rep)
-        cap = PARTY[self.key][0]
-        with F.quiet():
-            chars = [self.RG.make(s, r, cap, self.gen) for r, s in SE.PARTY]
-            for c, (r, _s) in zip(chars, SE.PARTY):
-                SE.enchant_all(c, r)
-                if self.stars:
-                    c.prestige_level = 1
-                    self.C.suggest(c)
-                c.current_health, c.current_mana = c.health, c.mana
-            roles = {id(c): r for c, (r, _s) in zip(chars, SE.PARTY)}
-            m = SE.spawn(self.cm, boss, 60, True)
-            m.spawn_zone, m._mythic = zone, tuple(self.today)
-            apply_health(m)
-        for i, c in enumerate(chars):
-            c.name = f"{c.name}#{i}"
-        with contextlib.redirect_stdout(io.StringIO()):
-            won, deaths, turns, _hp = V.fight(chars, roles, [m])
-        return bool(won), deaths, turns / len(chars)
+        SE = self.SE
+        SE.V.POLICY = "smart"
+        SE.PARTY = [("tank", self.tanks[rep % len(self.tanks)])] + self.party[1:]
+        self.SM.AFFIXES[0] = self.MY.affixes_of(rep)
+        won, deaths, turns = SE.one(self.cm, self.gen, boss, 60, True, f"k{self.key}", rep=rep, zone=zone)
+        return bool(won), deaths, turns / 5
 
 
 def main():
@@ -82,7 +84,7 @@ def main():
     live = DF.table()["mythic_plus"]
 
     def go(k):
-        rig.key, rig.stars = k, PARTY[k][1]
+        rig.key = k
         out = [rig.fight(z, b, i) for i, (z, b) in enumerate(rows)]
         return sum(w for w, _d, _t in out) / len(out), st.mean(d for _w, d, _t in out), st.median(t for _w, _d, t in out)
 
@@ -95,7 +97,7 @@ def main():
             continue
         under = live[str(k - 1)]
         row = live[str(k)] = json.loads(json.dumps(under))
-        health, lo, hi, seen = under["boss"]["health"] * 1.3, 1.0, 1.7, []
+        health, lo, hi, seen = under["boss"]["health"] * 1.4, 1.0, 1.7, []
         for _ in range(6):
             x = (lo * hi) ** .5
             row["boss"] = {"health": round(health, 2), "damage": round(under["boss"]["damage"] * x, 2)}
