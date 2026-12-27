@@ -9234,114 +9234,6 @@
         "damage": 1.6
       }
     },
-    "cb_wa_point_raid": {
-      "zone": "West Azshara",
-      "at": [
-        31,
-        154
-      ],
-      "radius": 3,
-      "level": 58,
-      "scales": false,
-      "waves": [
-        [
-          "Haldarr Rogue",
-          "Haldarr Trickster",
-          "Haldarr Rogue"
-        ],
-        [
-          "Haldarr Felsworn",
-          "Haldarr Felsworn",
-          "Haldarr Trickster"
-        ],
-        [
-          "Forlorn Doomguard",
-          "Haldarr Felsworn",
-          "Haldarr Rogue"
-        ]
-      ],
-      "intro": "The lumber stacks at Talrendis Point loom in the dark, and the first satyrs come over them laughing. More are coming up the beach behind them.",
-      "between": [
-        "The rogues fall back and the felsworn come forward, brands glowing, chanting to something on the Forlorn Ridge.",
-        "A doomguard steps out of a burst of green fire, bought and paid for, and the last of the felsworn rally to it."
-      ],
-      "won": "The beach is quiet, the lumber is still stacked and the satyrs that ran are running a long way. Talrendis Point holds.",
-      "objective": "cb_wa_point_raid",
-      "where": "the lumber stacks at Talrendis Point",
-      "callboard": true
-    },
-    "cb_dw_ravine_raid": {
-      "zone": "Deadwind West",
-      "at": [
-        56,
-        37
-      ],
-      "radius": 3,
-      "level": 58,
-      "scales": false,
-      "waves": [
-        [
-          "Grosh'gok Brute",
-          "Grosh'gok Two-Face",
-          "Grosh'gok Brute"
-        ],
-        [
-          "Grosh'gok Sore-Shaman",
-          "Chained Mauler",
-          "Grosh'gok Two-Face"
-        ],
-        [
-          "Chained Mauler",
-          "Grosh'gok Brute",
-          "Grosh'gok Sore-Shaman"
-        ]
-      ],
-      "intro": "The ravine narrows to a gap you could hold with a handful of people, and the first Grosh'gok come round the bend roaring.",
-      "between": [
-        "The brutes fall back, and the shamans come up behind the chained maulers, dragging them on their chains.",
-        "One last push comes round the bend, maulers off their chains and the shamans howling behind them."
-      ],
-      "won": "The ravine's full of quiet, and what's left of the raid is running back to the compound. The Crossing's safe for another night.",
-      "objective": "cb_dw_ravine_raid",
-      "where": "the mouth of Deadwind Ravine",
-      "callboard": true
-    },
-    "cb_de_rupture_fence": {
-      "zone": "Deadwind East",
-      "at": [
-        151,
-        95
-      ],
-      "radius": 3,
-      "level": 59,
-      "scales": false,
-      "waves": [
-        [
-          "Bloated Walker",
-          "Bloated Walker",
-          "Gorge Slagcrawler"
-        ],
-        [
-          "Fused Mass",
-          "Bloated Walker",
-          "Gorge Slagcrawler"
-        ],
-        [
-          "Many-Armed Thing",
-          "Fused Mass",
-          "Bloated Walker"
-        ]
-      ],
-      "intro": "The sample team kneels at the fence with their jars, and the first bloated walkers lurch out of the glow toward them.",
-      "between": [
-        "The walkers go down, and the fused masses roll out of the glow after them, slow and heavy.",
-        "The ground shakes, and a many-armed thing hauls itself up out of the glow, the last of them at its back."
-      ],
-      "won": "The team seals its last jar and stands up. Nothing else comes out of the glow. They walk back to the Watch with every sample and every hand.",
-      "objective": "cb_de_rupture_fence",
-      "where": "the fence at the Rupture",
-      "callboard": true
-    },
     "rnd_other_half": {
       "zone": "The Round Road",
       "at": [
@@ -9409,6 +9301,74 @@
       ],
       "won": "It takes the whole of the afternoon. They go past you in twos, up into the cloud, and every one of them bobs their head to you as they go by. You can hear the bells for a long time after you can't see them.\n\nLinnea's the last one. She stops with one foot on the bottom step. \"I haven't decided yet,\" she says, and she goes up.",
       "objective": "rnd_all_of_them"
+    },
+    "clr_hold_the_gap": {
+      "zone": "The Colorless Country",
+      "at": [
+        172,
+        124
+      ],
+      "radius": 5,
+      "level": 46,
+      "waves": [
+        [
+          "Woad-Painted Raider",
+          "Woad-Painted Raider"
+        ],
+        [
+          "Heron, Bluer Than It Was",
+          "Woad-Painted Raider",
+          "Woad-Painted Raider"
+        ],
+        [
+          "Woad-Painted Raider",
+          "Runoff, Unmixed",
+          "Woad-Painted Raider",
+          "Runoff, Unmixed"
+        ]
+      ],
+      "where": "the gap in the Woad Ring",
+      "intro": "There's a gap between two of the stones, on the downhill side, and the blue's going out through it like water under a door. Ishbel's got a cartload of rocks and a bucket of clay. \"Give me as long as it takes to sing a psalm,\" she says. \"A long one.\" Somebody's come up out of the reeds, and he's blue to the eyes.",
+      "between": [
+        "\"You're keeping it all for yourself!\" one of them shouts. Ishbel doesn't look up. \"I'm keeping it for *you*, Domnhall, you daft lump,\" she says, and she slaps on another handful.",
+        "It's got thinner. It was as wide as a road, and it's as wide as a rope. Something down the hill has noticed. The stream's stopped running away from you, and it's started to come back up."
+      ],
+      "won": "She puts the last stone in, and she leans on it with her whole back. The blue comes up against it, and it stops, and it starts to go round.\n\n\"It won't hold forever,\" says Ishbel. \"It'll hold until the spring.\"",
+      "objective": "clr_hold_the_gap"
+    },
+    "clr_first_back": {
+      "zone": "The Colorless Country",
+      "at": [
+        124,
+        108
+      ],
+      "radius": 6,
+      "level": 46,
+      "waves": [
+        [
+          "Picker With Red Hands",
+          "Picker With Red Hands"
+        ],
+        [
+          "Runoff, Unmixed",
+          "Picker With Red Hands",
+          "Runoff, Unmixed"
+        ],
+        [
+          "Drowned Dyer",
+          "Runoff, Unmixed",
+          "Drowned Dyer",
+          "Picker With Red Hands"
+        ]
+      ],
+      "where": "the pool at the bottom of the Run",
+      "intro": "The pool's moving. It's started to turn, very slowly, the other way about, and there's a thread of red coming up out of the middle of it. The whole town's walked down to look. Nobody's said anything. Then somebody at the back says, \"There's hundreds of pounds' worth there,\" and there's the sound of a sack being shaken out.",
+      "between": [
+        "The red's got as far as the bank. It goes up through the grass one blade at a time. It's so quiet that you can hear the grass. A mother's got her little boy up on her shoulders so that he can see it come.",
+        "They've come up out of the water, the ones in the aprons. They don't want to hurt anybody. They only want to know if it's time to start work."
+      ],
+      "won": "It goes past you. It goes up the hill, red in front and yellow after it, and the blue comes last, and it's taking its time. A woman in an apron stands and looks at her two hands. They're brown, and they've got freckles on. She laughs, and there's nobody there.\n\nFrom somewhere behind you a small voice says, \"What's *that* one called?\"",
+      "objective": "clr_first_back"
     },
     "sn_the_debt": {
       "zone": "Central Barrens",
@@ -9698,6 +9658,74 @@
         "damage": 0.8
       }
     },
+    "mr_the_deed": {
+      "zone": "Eastern Hillsbrad",
+      "level": 27,
+      "waves": [
+        [
+          "Syndicate Bandit",
+          "Syndicate Bandit",
+          "Syndicate Spellbinder"
+        ],
+        [
+          "Durnholde Watchman",
+          "Syndicate Spellbinder",
+          "Edric Vaun, Who Had the Papers"
+        ]
+      ],
+      "where": "the road outside Tarren Mill",
+      "intro": "He's brought a folding desk. He's set it up in the middle of the road, and he's got the deed on it with a stone at each corner. \"I'd like it noted,\" he says, \"that I asked nicely.\"",
+      "between": [
+        "\"You'll be hearing from me about the wages,\" says Edric Vaun, looking at the men on the ground. He takes his spectacles off, and he folds them up, and he turns out to have a mace."
+      ],
+      "won": "The desk's gone over. The deed blows across the road and fetches up against the wheel of a hay cart, and nobody goes after it.",
+      "at": [
+        64,
+        40
+      ],
+      "radius": 4,
+      "objective": "mr_the_deed",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 1.0,
+        "damage": 1.15
+      }
+    },
+    "mr_the_warden": {
+      "zone": "Arathi Central",
+      "level": 35,
+      "waves": [
+        [
+          "Bound Sentinel",
+          "Ring Wisp",
+          "Bound Sentinel"
+        ],
+        [
+          "Dunmog, Who Was Given the Ring"
+        ]
+      ],
+      "where": "the stones on the road outside Hammerfall",
+      "intro": "He's very big, and he's holding a stone in each hand as if they were buckets. There's light coming out between his teeth. \"Dunmog sorry,\" he says. \"It make Dunmog stand up straight.\"",
+      "between": [
+        "The little lights all go into him, one after another, and he makes a small noise each time. \"Is a lot,\" says Dunmog. \"Please hit Dunmog now.\""
+      ],
+      "won": "It goes out of him all at once, straight up, like a flock of birds. He sits down in the road with a bump. \"Oh,\" says Dunmog. \"Is quiet in there now.\"",
+      "at": [
+        151,
+        63
+      ],
+      "radius": 4,
+      "objective": "mr_the_warden",
+      "scales": true,
+      "rescale_kits": true,
+      "stars": true,
+      "tune": {
+        "health": 1.0,
+        "damage": 1.4
+      }
+    },
     "fr_the_rent": {
       "zone": "Badlands South",
       "level": 46,
@@ -9901,141 +9929,113 @@
         "damage": 1.5
       }
     },
-    "mr_the_deed": {
-      "zone": "Eastern Hillsbrad",
-      "level": 27,
-      "waves": [
-        [
-          "Syndicate Bandit",
-          "Syndicate Bandit",
-          "Syndicate Spellbinder"
-        ],
-        [
-          "Durnholde Watchman",
-          "Syndicate Spellbinder",
-          "Edric Vaun, Who Had the Papers"
-        ]
-      ],
-      "where": "the road outside Tarren Mill",
-      "intro": "He's brought a folding desk. He's set it up in the middle of the road, and he's got the deed on it with a stone at each corner. \"I'd like it noted,\" he says, \"that I asked nicely.\"",
-      "between": [
-        "\"You'll be hearing from me about the wages,\" says Edric Vaun, looking at the men on the ground. He takes his spectacles off, and he folds them up, and he turns out to have a mace."
-      ],
-      "won": "The desk's gone over. The deed blows across the road and fetches up against the wheel of a hay cart, and nobody goes after it.",
+    "cb_wa_point_raid": {
+      "zone": "West Azshara",
       "at": [
-        64,
-        40
+        31,
+        154
       ],
-      "radius": 4,
-      "objective": "mr_the_deed",
-      "scales": true,
-      "rescale_kits": true,
-      "stars": true,
-      "tune": {
-        "health": 1.0,
-        "damage": 1.15
-      }
-    },
-    "mr_the_warden": {
-      "zone": "Arathi Central",
-      "level": 35,
+      "radius": 3,
+      "level": 58,
+      "scales": false,
       "waves": [
         [
-          "Bound Sentinel",
-          "Ring Wisp",
-          "Bound Sentinel"
+          "Haldarr Rogue",
+          "Haldarr Trickster",
+          "Haldarr Rogue"
         ],
         [
-          "Dunmog, Who Was Given the Ring"
+          "Haldarr Felsworn",
+          "Haldarr Felsworn",
+          "Haldarr Trickster"
+        ],
+        [
+          "Forlorn Doomguard",
+          "Haldarr Felsworn",
+          "Haldarr Rogue"
         ]
       ],
-      "where": "the stones on the road outside Hammerfall",
-      "intro": "He's very big, and he's holding a stone in each hand as if they were buckets. There's light coming out between his teeth. \"Dunmog sorry,\" he says. \"It make Dunmog stand up straight.\"",
+      "intro": "The lumber stacks at Talrendis Point loom in the dark, and the first satyrs come over them laughing. More are coming up the beach behind them.",
       "between": [
-        "The little lights all go into him, one after another, and he makes a small noise each time. \"Is a lot,\" says Dunmog. \"Please hit Dunmog now.\""
+        "The rogues fall back and the felsworn come forward, brands glowing, chanting to something on the Forlorn Ridge.",
+        "A doomguard steps out of a burst of green fire, bought and paid for, and the last of the felsworn rally to it."
       ],
-      "won": "It goes out of him all at once, straight up, like a flock of birds. He sits down in the road with a bump. \"Oh,\" says Dunmog. \"Is quiet in there now.\"",
+      "won": "The beach is quiet, the lumber is still stacked and the satyrs that ran are running a long way. Talrendis Point holds.",
+      "objective": "cb_wa_point_raid",
+      "where": "the lumber stacks at Talrendis Point",
+      "callboard": true
+    },
+    "cb_dw_ravine_raid": {
+      "zone": "Deadwind West",
+      "at": [
+        56,
+        37
+      ],
+      "radius": 3,
+      "level": 58,
+      "scales": false,
+      "waves": [
+        [
+          "Grosh'gok Brute",
+          "Grosh'gok Two-Face",
+          "Grosh'gok Brute"
+        ],
+        [
+          "Grosh'gok Sore-Shaman",
+          "Chained Mauler",
+          "Grosh'gok Two-Face"
+        ],
+        [
+          "Chained Mauler",
+          "Grosh'gok Brute",
+          "Grosh'gok Sore-Shaman"
+        ]
+      ],
+      "intro": "The ravine narrows to a gap you could hold with a handful of people, and the first Grosh'gok come round the bend roaring.",
+      "between": [
+        "The brutes fall back, and the shamans come up behind the chained maulers, dragging them on their chains.",
+        "One last push comes round the bend, maulers off their chains and the shamans howling behind them."
+      ],
+      "won": "The ravine's full of quiet, and what's left of the raid is running back to the compound. The Crossing's safe for another night.",
+      "objective": "cb_dw_ravine_raid",
+      "where": "the mouth of Deadwind Ravine",
+      "callboard": true
+    },
+    "cb_de_rupture_fence": {
+      "zone": "Deadwind East",
       "at": [
         151,
-        63
+        95
       ],
-      "radius": 4,
-      "objective": "mr_the_warden",
-      "scales": true,
-      "rescale_kits": true,
-      "stars": true,
-      "tune": {
-        "health": 1.0,
-        "damage": 1.4
-      }
-    },
-    "clr_hold_the_gap": {
-      "zone": "The Colorless Country",
-      "at": [
-        172,
-        124
-      ],
-      "radius": 5,
-      "level": 46,
+      "radius": 3,
+      "level": 59,
+      "scales": false,
       "waves": [
         [
-          "Woad-Painted Raider",
-          "Woad-Painted Raider"
+          "Bloated Walker",
+          "Bloated Walker",
+          "Gorge Slagcrawler"
         ],
         [
-          "Heron, Bluer Than It Was",
-          "Woad-Painted Raider",
-          "Woad-Painted Raider"
+          "Fused Mass",
+          "Bloated Walker",
+          "Gorge Slagcrawler"
         ],
         [
-          "Woad-Painted Raider",
-          "Runoff, Unmixed",
-          "Woad-Painted Raider",
-          "Runoff, Unmixed"
+          "Many-Armed Thing",
+          "Fused Mass",
+          "Bloated Walker"
         ]
       ],
-      "where": "the gap in the Woad Ring",
-      "intro": "There's a gap between two of the stones, on the downhill side, and the blue's going out through it like water under a door. Ishbel's got a cartload of rocks and a bucket of clay. \"Give me as long as it takes to sing a psalm,\" she says. \"A long one.\" Somebody's come up out of the reeds, and he's blue to the eyes.",
+      "intro": "The sample team kneels at the fence with their jars, and the first bloated walkers lurch out of the glow toward them.",
       "between": [
-        "\"You're keeping it all for yourself!\" one of them shouts. Ishbel doesn't look up. \"I'm keeping it for *you*, Domnhall, you daft lump,\" she says, and she slaps on another handful.",
-        "It's got thinner. It was as wide as a road, and it's as wide as a rope. Something down the hill has noticed. The stream's stopped running away from you, and it's started to come back up."
+        "The walkers go down, and the fused masses roll out of the glow after them, slow and heavy.",
+        "The ground shakes, and a many-armed thing hauls itself up out of the glow, the last of them at its back."
       ],
-      "won": "She puts the last stone in, and she leans on it with her whole back. The blue comes up against it, and it stops, and it starts to go round.\n\n\"It won't hold forever,\" says Ishbel. \"It'll hold until the spring.\"",
-      "objective": "clr_hold_the_gap"
-    },
-    "clr_first_back": {
-      "zone": "The Colorless Country",
-      "at": [
-        124,
-        108
-      ],
-      "radius": 6,
-      "level": 46,
-      "waves": [
-        [
-          "Picker With Red Hands",
-          "Picker With Red Hands"
-        ],
-        [
-          "Runoff, Unmixed",
-          "Picker With Red Hands",
-          "Runoff, Unmixed"
-        ],
-        [
-          "Drowned Dyer",
-          "Runoff, Unmixed",
-          "Drowned Dyer",
-          "Picker With Red Hands"
-        ]
-      ],
-      "where": "the pool at the bottom of the Run",
-      "intro": "The pool's moving. It's started to turn, very slowly, the other way about, and there's a thread of red coming up out of the middle of it. The whole town's walked down to look. Nobody's said anything. Then somebody at the back says, \"There's hundreds of pounds' worth there,\" and there's the sound of a sack being shaken out.",
-      "between": [
-        "The red's got as far as the bank. It goes up through the grass one blade at a time. It's so quiet that you can hear the grass. A mother's got her little boy up on her shoulders so that he can see it come.",
-        "They've come up out of the water, the ones in the aprons. They don't want to hurt anybody. They only want to know if it's time to start work."
-      ],
-      "won": "It goes past you. It goes up the hill, red in front and yellow after it, and the blue comes last, and it's taking its time. A woman in an apron stands and looks at her two hands. They're brown, and they've got freckles on. She laughs, and there's nobody there.\n\nFrom somewhere behind you a small voice says, \"What's *that* one called?\"",
-      "objective": "clr_first_back"
+      "won": "The team seals its last jar and stands up. Nothing else comes out of the glow. They walk back to the Watch with every sample and every hand.",
+      "objective": "cb_de_rupture_fence",
+      "where": "the fence at the Rupture",
+      "callboard": true
     }
   }
 }

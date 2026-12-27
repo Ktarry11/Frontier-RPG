@@ -3,6 +3,7 @@
   "mark": "frontier_mark",
   "heroic_only_chance": 0.2,
   "heroic_only": {
+    "The Cloth of Every Color": "clr_dress_for_the_dance",
     "Everybody's Staff": "rnd_walked_here_twice",
     "Captain Lowell Pruitt": "ol_four_seconds",
     "The Mouth": "hu_second_to_last_light",
@@ -6923,6 +6924,30 @@
       "bound": true,
       "never_drops": true,
       "set_id": "fq_binders_covenant"
+    },
+    "clr_dress_for_the_dance": {
+      "name": "Something to Wear to the Dance",
+      "slot": "chest",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 19
+      },
+      "secondary_stats": {
+        "spell_power": 58,
+        "haste": 16
+      },
+      "armor_value": 139,
+      "required_level": 60,
+      "sell_price": 22849,
+      "flavor_text": "She cut it out of the last clean yard, on the kitchen table, in an evening. It's only got the one row of stitching, and it fits.",
+      "identity": "haste_caster",
+      "icon_id": "gear_epic_dress_for_the_dance",
+      "heroic_only": "The Cloth of Every Color",
+      "bound": true
     },
     "rnd_walked_here_twice": {
       "name": "Walked Here, Twice",

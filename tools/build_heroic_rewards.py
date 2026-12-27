@@ -644,6 +644,8 @@ ICON_PINS = {"hb_hand_of_the_queen": "gear_inv_gauntlets_15", "hb_admirals_long_
 SEA_ICON = {"The Heart Below": "gear_epic_hx_hide_of_the_oldest_herd"}
 
 HEROIC_ONLY = {
+    "The Cloth of Every Color": ("clr_dress_for_the_dance", "Something to Wear to the Dance", "chest", "armor", "cloth", "haste_caster",
+                                 "She cut it out of the last clean yard, on the kitchen table, in an evening. It's only got the one row of stitching, and it fits.", "gear_epic_dress_for_the_dance"),
     "Everybody's Staff": ("rnd_walked_here_twice", "Walked Here, Twice", "main_hand", "weapon", "staff", "high_healer",
                           "It's got your name on it, and it's got somebody else's name under that, and they're both worn down to about the same.", "gear_epic_walked_here_twice"),
     "Captain Lowell Pruitt": ("ol_four_seconds", "Four Seconds", "ring", "armor", None, "precise_caster",

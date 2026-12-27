@@ -675,11 +675,10 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 4
+            "intellect": 8
           },
           "secondary_stats": {
-            "spell_power": 14,
-            "spell_hit_rating": 6
+            "spell_power": 18
           },
           "armor_value": 39,
           "required_level": 44,
@@ -1386,11 +1385,12 @@
           "weapon_type": "mace_1h",
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 7,
-            "intellect": 7
+            "spirit": 6,
+            "intellect": 6
           },
           "secondary_stats": {
-            "healing_power": 21
+            "healing_power": 18,
+            "crit_chance_spell": 5
           },
           "armor_value": 0,
           "required_level": 44,
@@ -1624,11 +1624,11 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 7
+            "agility": 16
           },
           "secondary_stats": {
-            "attack_power": 19,
-            "hit_rating": 7
+            "attack_power": 15,
+            "haste": 5
           },
           "armor_value": 109,
           "required_level": 45,
@@ -1871,11 +1871,12 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 6,
-            "intellect": 6
+            "spirit": 7,
+            "intellect": 7
           },
           "secondary_stats": {
-            "healing_power": 29
+            "healing_power": 22,
+            "crit_chance_spell": 6
           },
           "armor_value": 58,
           "required_level": 45,
@@ -1892,11 +1893,11 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 8
+            "strength": 18
           },
           "secondary_stats": {
-            "attack_power": 20,
-            "crit_chance_physical": 8
+            "attack_power": 17,
+            "haste": 5
           },
           "armor_value": 283,
           "required_level": 45,
@@ -1913,11 +1914,11 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 6,
-            "intellect": 6
+            "strength": 5,
+            "intellect": 5
           },
           "secondary_stats": {
-            "attack_power": 15
+            "attack_power": 18
           },
           "armor_value": 130,
           "required_level": 45,

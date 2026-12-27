@@ -148,6 +148,43 @@
       }
      ]
     },
+    "The Colorless Country": {
+     "w": 224,
+     "h": 208,
+     "levels": [
+      43,
+      46
+     ],
+     "thumb": "the_colorless_country.png",
+     "ways": [
+      {
+       "to": "The Ochre Pit",
+       "x": 12,
+       "y": 90,
+       "kind": "cave"
+      },
+      {
+       "to": "The Vat House",
+       "x": 112,
+       "y": 78,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Hare Warren",
+       "x": 204,
+       "y": 190,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Twin Colossals",
+       "x": 112,
+       "y": 203,
+       "continent": "kalimdor"
+      }
+     ]
+    },
     "The Round Road": {
      "w": 232,
      "h": 212,
@@ -1160,6 +1197,12 @@
        "to": "Desolace South",
        "x": 60,
        "y": 2,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "The Colorless Country",
+       "x": 60,
+       "y": 66,
        "continent": "kalimdor"
       },
       {
@@ -7484,6 +7527,24 @@
    "y": 160,
    "continent": "caelora"
   },
+  "The Ochre Pit": {
+   "zone": "The Colorless Country",
+   "x": 12,
+   "y": 90,
+   "continent": "kalimdor"
+  },
+  "The Vat House": {
+   "zone": "The Colorless Country",
+   "x": 112,
+   "y": 78,
+   "continent": "kalimdor"
+  },
+  "The Hare Warren": {
+   "zone": "The Colorless Country",
+   "x": 204,
+   "y": 190,
+   "continent": "kalimdor"
+  },
   "The Bloodsail Raider": {
    "zone": "The Crossing",
    "x": 58,
@@ -9438,6 +9499,12 @@
    "zone": "The Round Road",
    "x": 120,
    "y": 86,
+   "continent": "kalimdor"
+  },
+  "The Vat House: The Fulling Room": {
+   "zone": "The Colorless Country",
+   "x": 112,
+   "y": 78,
    "continent": "kalimdor"
   },
   "The Foundations: The Deep Moorings": {

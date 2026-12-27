@@ -33,7 +33,7 @@
   },
   {
    "id": "p_uf_ilvane_anvil",
-   "name": "Mason's Anvil",
+   "name": "Mason's Anvil 2",
    "sprite": "assets/tiles/underforge/props/uf_ilvane_anvil.png",
    "height": 1.2,
    "solid": 0.6,
@@ -43,7 +43,7 @@
   },
   {
    "id": "p_ash_archery_butts",
-   "name": "Row of Archery Butts",
+   "name": "Row of Archery Butts 2",
    "sprite": "assets/tiles/ashenvale/props/ash_archery_butts.png",
    "height": 3.5,
    "solid": 0.2,
@@ -143,7 +143,7 @@
   },
   {
    "id": "p_fw_highborne_arch",
-   "name": "Violet Arch",
+   "name": "Violet Arch 2",
    "sprite": "assets/tiles/felwood/props/fw_highborne_arch.png",
    "height": 3.5,
    "solid": 0.2,
@@ -153,7 +153,7 @@
   },
   {
    "id": "p_fe_highborne_arch",
-   "name": "White Arch",
+   "name": "White Arch 2",
    "sprite": "assets/tiles/feralas/props/fe_highborne_arch.png",
    "height": 3.5,
    "solid": 0.2,
@@ -172,6 +172,26 @@
    "mirror": true
   },
   {
+   "id": "p_pt_claw_arch",
+   "name": "Claw Arch",
+   "sprite": "assets/tiles/petrified/props/pt_claw_arch.png",
+   "height": 3.5,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_pt_coral_arch",
+   "name": "Coral Arch 2",
+   "sprite": "assets/tiles/petrified/props/pt_coral_arch.png",
+   "height": 3.5,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
    "id": "p_pl_ruin_arch",
    "name": "Ruin Arch",
    "sprite": "assets/tiles/plaguelands/props/pl_ruin_arch.png",
@@ -183,7 +203,7 @@
   },
   {
    "id": "p_ps_elven_arch",
-   "name": "Pale Arch",
+   "name": "Pale Arch 2",
    "sprite": "assets/tiles/plaguelands_secrets/props/ps_elven_arch.png",
    "height": 3.5,
    "solid": 0.2,
@@ -342,6 +362,16 @@
    "mirror": true
   },
   {
+   "id": "p_pt_barrel_amber",
+   "name": "Barrel Amber",
+   "sprite": "assets/tiles/petrified/props/pt_barrel_amber.png",
+   "height": 1.3,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
    "id": "p_dc_barrel_sponge",
    "name": "Barrel Sponge",
    "sprite": "assets/tiles/sea/props/dc_barrel_sponge.png",
@@ -413,7 +443,7 @@
   },
   {
    "id": "p_ds_jars_baskets",
-   "name": "Clay Jars",
+   "name": "Clay Jars 2",
    "sprite": "assets/tiles/desolace/props/ds_jars_baskets.png",
    "height": 1,
    "solid": 0.4,
@@ -423,7 +453,7 @@
   },
   {
    "id": "p_murloc_hut_basket",
-   "name": "Fisher's Hut",
+   "name": "Fisher's Hut 2",
    "sprite": "assets/tiles/scuttle_coast/props/murloc_hut_basket.png",
    "height": 1,
    "solid": 0.4,
@@ -483,7 +513,7 @@
   },
   {
    "id": "p_stv_ships_bell",
-   "name": "Ship's Bell",
+   "name": "Ship's Bell 2",
    "sprite": "assets/tiles/stranglethorn/props/stv_ships_bell.png",
    "height": 2.2,
    "solid": 0.4,
@@ -563,7 +593,7 @@
   },
   {
    "id": "p_dm_bench_r",
-   "name": "Cracked Bench",
+   "name": "Cracked Bench 2",
    "sprite": "assets/tiles/dire_maul/props/dm_bench_r.png",
    "height": 1.2,
    "solid": 0.6,
@@ -573,7 +603,7 @@
   },
   {
    "id": "p_dm_bench_w",
-   "name": "Draped Bench",
+   "name": "Draped Bench 2",
    "sprite": "assets/tiles/dire_maul/props/dm_bench_w.png",
    "height": 1.2,
    "solid": 0.6,
@@ -635,6 +665,16 @@
    "id": "p_dh_rowboat",
    "name": "Rowboat 2",
    "sprite": "assets/tiles/dawnhaven/props/dh_rowboat.png",
+   "height": 2.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_pt_rowboat",
+   "name": "Rowboat 5",
+   "sprite": "assets/tiles/petrified/props/pt_rowboat.png",
    "height": 2.2,
    "solid": 0.6,
    "tab": "street",
@@ -755,6 +795,16 @@
    "id": "p_cv_spare_boulders",
    "name": "Spare Boulders",
    "sprite": "assets/tiles/caverns/props/cv_spare_boulders.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cc_shore_boulders",
+   "name": "Shore Boulders 2",
+   "sprite": "assets/tiles/colorless/props/cc_shore_boulders.png",
    "height": 2,
    "solid": 0.5,
    "tab": "nature",
@@ -1372,6 +1422,16 @@
    "mirror": true
   },
   {
+   "id": "p_cc_hay_cart",
+   "name": "Hay Cart 2",
+   "sprite": "assets/tiles/colorless/props/cc_hay_cart.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
    "id": "p_dh_handcart",
    "name": "Handcart",
    "sprite": "assets/tiles/dawnhaven/props/dh_handcart.png",
@@ -1513,7 +1573,7 @@
   },
   {
    "id": "p_cs_mismatched_chairs",
-   "name": "Chairs Round a Fire",
+   "name": "Chairs Round a Fire 2",
    "sprite": "assets/tiles/caelora/props/cs_mismatched_chairs.png",
    "height": 1.3,
    "solid": 0.4,
@@ -1523,7 +1583,7 @@
   },
   {
    "id": "p_cv_antler_chair",
-   "name": "Antler Chair",
+   "name": "Antler Chair 2",
    "sprite": "assets/tiles/caverns/props/cv_antler_chair.png",
    "height": 1.3,
    "solid": 0.4,
@@ -1533,7 +1593,7 @@
   },
   {
    "id": "p_dm_chair",
-   "name": "Tall Chair",
+   "name": "Tall Chair 2",
    "sprite": "assets/tiles/dire_maul/props/dm_chair.png",
    "height": 1.3,
    "solid": 0.4,
@@ -1543,7 +1603,7 @@
   },
   {
    "id": "p_ab_officer_chair",
-   "name": "Officer's Chair",
+   "name": "Officer's Chair 2",
    "sprite": "assets/tiles/sky/props/ab_officer_chair.png",
    "height": 1.3,
    "solid": 0.4,
@@ -1883,7 +1943,7 @@
   },
   {
    "id": "p_gz_crystal_crewman",
-   "name": "Crystal Crewman",
+   "name": "Crystal Crewman 2",
    "sprite": "assets/tiles/gallery_zero/props/gz_crystal_crewman.png",
    "height": 2.5,
    "solid": 0.4,
@@ -2173,7 +2233,7 @@
   },
   {
    "id": "p_kw_stub_fence",
-   "name": "Candle Fence",
+   "name": "Candle Fence 2",
    "sprite": "assets/tiles/tallows/props/kw_stub_fence.png",
    "height": 1.5,
    "solid": 0.5,
@@ -2225,6 +2285,26 @@
    "id": "p_cv_giant_fern",
    "name": "Giant Fern",
    "sprite": "assets/tiles/caverns/props/cv_giant_fern.png",
+   "height": 1.5,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cc_fern",
+   "name": "Fern 2",
+   "sprite": "assets/tiles/colorless/props/cc_fern.png",
+   "height": 1.5,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cr_fern",
+   "name": "Fern 3",
+   "sprite": "assets/tiles/colorless/props/cr_fern.png",
    "height": 1.5,
    "solid": 0.0,
    "tab": "nature",
@@ -2345,6 +2425,46 @@
    "id": "p_cv_giant_flower",
    "name": "Giant Flower",
    "sprite": "assets/tiles/caverns/props/cv_giant_flower.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cc_flower_arch",
+   "name": "Flower Arch 2",
+   "sprite": "assets/tiles/colorless/props/cc_flower_arch.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cc_flower_hedge",
+   "name": "Flower Hedge 2",
+   "sprite": "assets/tiles/colorless/props/cc_flower_hedge.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cc_gold_flowers",
+   "name": "Gold Flowers 2",
+   "sprite": "assets/tiles/colorless/props/cc_gold_flowers.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cy_flowers",
+   "name": "Flowers",
+   "sprite": "assets/tiles/colorless/props/cy_flowers.png",
    "height": 1,
    "solid": 0.0,
    "tab": "nature",
@@ -2512,6 +2632,16 @@
    "mirror": true
   },
   {
+   "id": "p_cc_tiered_fountain",
+   "name": "Tiered Fountain 2",
+   "sprite": "assets/tiles/colorless/props/cc_tiered_fountain.png",
+   "height": 3,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
    "id": "p_dh_fountain",
    "name": "Fountain",
    "sprite": "assets/tiles/dawnhaven/props/dh_fountain.png",
@@ -2523,7 +2653,7 @@
   },
   {
    "id": "p_dm_fountain_r",
-   "name": "Dry Garden Fountain",
+   "name": "Dry Garden Fountain 2",
    "sprite": "assets/tiles/dire_maul/props/dm_fountain_r.png",
    "height": 3,
    "solid": 0.5,
@@ -2533,7 +2663,7 @@
   },
   {
    "id": "p_dm_fountain_w",
-   "name": "Garden Fountain",
+   "name": "Garden Fountain 2",
    "sprite": "assets/tiles/dire_maul/props/dm_fountain_w.png",
    "height": 3,
    "solid": 0.5,
@@ -2672,6 +2802,16 @@
    "mirror": true
   },
   {
+   "id": "p_cc_haystack",
+   "name": "Haystack 3",
+   "sprite": "assets/tiles/colorless/props/cc_haystack.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
    "id": "p_ek_haystack",
    "name": "Haystack 2",
    "sprite": "assets/tiles/eastern_kingdoms/props/ek_haystack.png",
@@ -2695,6 +2835,26 @@
    "id": "p_cs_hedge_maze",
    "name": "Hedge Maze",
    "sprite": "assets/tiles/caelora/props/cs_hedge_maze.png",
+   "height": 1.5,
+   "solid": 0.6,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cb_hedge",
+   "name": "Hedge 2",
+   "sprite": "assets/tiles/colorless/props/cb_hedge.png",
+   "height": 1.5,
+   "solid": 0.6,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cr_hedge",
+   "name": "Hedge 3",
+   "sprite": "assets/tiles/colorless/props/cr_hedge.png",
    "height": 1.5,
    "solid": 0.6,
    "tab": "nature",
@@ -2763,7 +2923,7 @@
   },
   {
    "id": "p_dm_lamp_r",
-   "name": "Broken Moon Lamp",
+   "name": "Broken Moon Lamp 2",
    "sprite": "assets/tiles/dire_maul/props/dm_lamp_r.png",
    "height": 2.5,
    "solid": 0.2,
@@ -2773,7 +2933,7 @@
   },
   {
    "id": "p_dm_lamp_w",
-   "name": "Moon Lamp",
+   "name": "Moon Lamp 2",
    "sprite": "assets/tiles/dire_maul/props/dm_lamp_w.png",
    "height": 2.5,
    "solid": 0.2,
@@ -3182,6 +3342,16 @@
    "mirror": true
   },
   {
+   "id": "p_cc_mossy_log",
+   "name": "Mossy Log 2",
+   "sprite": "assets/tiles/colorless/props/cc_mossy_log.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
    "id": "p_dh_red_log",
    "name": "Red Log",
    "sprite": "assets/tiles/dawnhaven/props/dh_red_log.png",
@@ -3403,7 +3573,7 @@
   },
   {
    "id": "p_murloc_hut_net",
-   "name": "Net-Mender's Hut",
+   "name": "Net-Mender's Hut 2",
    "sprite": "assets/tiles/scuttle_coast/props/murloc_hut_net.png",
    "height": 1.6,
    "solid": 0.4,
@@ -3453,7 +3623,7 @@
   },
   {
    "id": "p_palm_cluster",
-   "name": "Palm Clump",
+   "name": "Palm Clump 2",
    "sprite": "assets/tiles/echo_isles/props/palm_cluster.png",
    "height": 5,
    "solid": 0.15,
@@ -3463,7 +3633,7 @@
   },
   {
    "id": "p_palm_lean_a",
-   "name": "Leaning Palm",
+   "name": "Leaning Palm 2",
    "sprite": "assets/tiles/echo_isles/props/palm_lean_a.png",
    "height": 5,
    "solid": 0.15,
@@ -3473,7 +3643,7 @@
   },
   {
    "id": "p_palm_lean_b",
-   "name": "Leaning Palm, the Other Way",
+   "name": "Leaning Palm, the Other Way 2",
    "sprite": "assets/tiles/echo_isles/props/palm_lean_b.png",
    "height": 5,
    "solid": 0.15,
@@ -3513,7 +3683,7 @@
   },
   {
    "id": "p_stv_palm_young",
-   "name": "Young Palms",
+   "name": "Young Palms 2",
    "sprite": "assets/tiles/stranglethorn/props/stv_palm_young.png",
    "height": 5,
    "solid": 0.15,
@@ -3565,6 +3735,16 @@
    "id": "p_ds_watch_post",
    "name": "Watch Post",
    "sprite": "assets/tiles/desolace/props/ds_watch_post.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_pt_posts",
+   "name": "Posts",
+   "sprite": "assets/tiles/petrified/props/pt_posts.png",
    "height": 2,
    "solid": 0.2,
    "tab": "street",
@@ -3692,6 +3872,26 @@
    "mirror": true
   },
   {
+   "id": "p_cb_reeds",
+   "name": "Reeds 2",
+   "sprite": "assets/tiles/colorless/props/cb_reeds.png",
+   "height": 2,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cc_reed_bed",
+   "name": "Reed Bed 2",
+   "sprite": "assets/tiles/colorless/props/cc_reed_bed.png",
+   "height": 2,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
    "id": "p_fe_reeds",
    "name": "Reeds",
    "sprite": "assets/tiles/feralas/props/fe_reeds.png",
@@ -3792,6 +3992,16 @@
    "mirror": true
   },
   {
+   "id": "p_cc_rock_outcrop",
+   "name": "Rock Outcrop 2",
+   "sprite": "assets/tiles/colorless/props/cc_rock_outcrop.png",
+   "height": 2.2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
    "id": "p_fe_fern_rocks",
    "name": "Fern Rocks",
    "sprite": "assets/tiles/feralas/props/fe_fern_rocks.png",
@@ -3825,6 +4035,16 @@
    "id": "p_na_nurse_rock",
    "name": "Nurse Rock",
    "sprite": "assets/tiles/mulgore/props/na_nurse_rock.png",
+   "height": 2.2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_pt_reef_rock",
+   "name": "Reef Rock",
+   "sprite": "assets/tiles/petrified/props/pt_reef_rock.png",
    "height": 2.2,
    "solid": 0.5,
    "tab": "nature",
@@ -3913,7 +4133,7 @@
   },
   {
    "id": "p_kw_stub_shelf",
-   "name": "Candle Shelf",
+   "name": "Candle Shelf 2",
    "sprite": "assets/tiles/tallows/props/kw_stub_shelf.png",
    "height": 2.2,
    "solid": 0.6,
@@ -4452,6 +4672,16 @@
    "mirror": true
   },
   {
+   "id": "p_pt_statue",
+   "name": "Statue",
+   "sprite": "assets/tiles/petrified/props/pt_statue.png",
+   "height": 3.5,
+   "solid": 0.3,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
    "id": "p_pl_knight_statue",
    "name": "Knight Statue 2",
    "sprite": "assets/tiles/plaguelands/props/pl_knight_statue.png",
@@ -4683,7 +4913,7 @@
   },
   {
    "id": "p_sea_table_coral",
-   "name": "Table Coral",
+   "name": "Table Coral 2",
    "sprite": "assets/tiles/sea/props/sea_table_coral.png",
    "height": 1.5,
    "solid": 0.6,
@@ -4805,6 +5035,16 @@
    "id": "p_dh_autumn_tree",
    "name": "Autumn Tree",
    "sprite": "assets/tiles/dawnhaven/props/dh_autumn_tree.png",
+   "height": 7,
+   "solid": 0.15,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_pt_tree_jet",
+   "name": "Tree Jet",
+   "sprite": "assets/tiles/petrified/props/pt_tree_jet.png",
    "height": 7,
    "solid": 0.15,
    "tab": "nature",
@@ -5033,7 +5273,7 @@
   },
   {
    "id": "p_cv_boat_on_swell",
-   "name": "Boat on a Swell",
+   "name": "Boat on a Swell 2",
    "sprite": "assets/tiles/caverns/props/cv_boat_on_swell.png",
    "height": 3,
    "solid": 0.4,
@@ -5043,7 +5283,7 @@
   },
   {
    "id": "p_dh_lightwell_dark",
-   "name": "Quiet Lightwell",
+   "name": "Quiet Lightwell 2",
    "sprite": "assets/tiles/dawnhaven/props/dh_lightwell_dark.png",
    "height": 3,
    "solid": 0.4,
