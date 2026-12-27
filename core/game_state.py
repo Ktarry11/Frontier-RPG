@@ -809,7 +809,9 @@ class GameStateManager:
             at_title = self.current_state == GameState.MENU and not getattr(self.states.get(GameState.MENU),
                                                                              "in_game", False)
             if player is not None and zone and not at_title and self.current_state != GameState.CHARACTER_CREATION:
+                from world.collection import worn_now
                 from world.town.visit import presence_zone
+                from world.travel_manager import get_travel_manager
                 x, y = zm.get_player_pos()
                 busy = None if self.current_state == GameState.OVERWORLD else \
                     self._COOP_BUSY.get(self.current_state, "in a menu")
@@ -818,6 +820,8 @@ class GameStateManager:
                 me = {"name": player.name, "level": player.level, "cls": getattr(player, "char_class", ""),
                       "race": getattr(player, "race", "human"), "gender": getattr(player, "gender", "male"),
                       "variant": getattr(player, "appearance_variant", 0), "x": x, "y": y,
+                      # the mount, the shapeshift form and the creature skin they're walking about in
+                      "worn": worn_now(player, get_travel_manager()),
                       # a town's zones carry whose town it is (world/town/visit.presence_zone)
                       "zone": presence_zone(zone, player.name),
                       "f": getattr(zm, "player_facing", "down"), "busy": busy,

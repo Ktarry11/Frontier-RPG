@@ -281,6 +281,53 @@ def form_facing_path(form_id, facing):
     return None
 
 
+def worn_now(player, tm):
+    """What this player's walking about as, for a friend's screen in co-op (coop/session.py sends it): their mount,
+    their class form with the look on it, and the creature skin over the top. Only what's on, as plain ids."""
+    form = getattr(player, "current_form", None)
+    mount = tm.current_mount() if tm.mounted else None
+    out = {"mount": mount["id"] if mount else None, "form": form, "look": tm.form_looks.get(look_slot(form)) if form else None,
+           "skin": tm.active_form}
+    return {k: v for k, v in out.items() if v}
+
+
+def clean_worn(worn):
+    """A friend's worn_now as it came over the wire: only ids this game knows, so a bad message draws nothing odd."""
+    if not isinstance(worn, dict):
+        return {}
+    out = {}
+    form = worn.get("form")
+    if isinstance(form, str) and form.isidentifier() and (CLASS_FORM_DIR / f"{form}_down.png").exists():
+        out["form"] = form
+        look = worn.get("look")
+        if isinstance(look, str) and look_of(look) == look_slot(form) and art_ready(look):
+            out["look"] = look
+    skin = worn.get("skin")
+    if isinstance(skin, str) and (get_entry(skin) or {}).get("kind") == "form" and not look_of(skin) and art_ready(skin):
+        out["skin"] = skin
+    mount = worn.get("mount")
+    if isinstance(mount, str) and len(mount) < 80 and "/" not in mount and "\\" not in mount and "." not in mount:
+        out["mount"] = mount
+    return out
+
+
+def worn_picture(worn, facing):
+    """(picture, the way get_form_sprite should face it) for a friend in a skin or a class form, or None for their own
+    body. The same order as on your own map: a mount hides both, and a skin goes over a form."""
+    if not worn or worn.get("mount"):
+        return None
+    skin = worn.get("skin")
+    if skin:
+        turned = form_facing_path(skin, facing)
+        return (turned, "down") if turned else (form_sprite_path(skin), facing)
+    form = worn.get("form")
+    if not form:
+        return None
+    if worn.get("look"):
+        return f"{get_entry(worn['look'])['effect']['facings']}_{facing}.png", "down"
+    return f"assets/forms/{form}_{facing}.png", "down"
+
+
 # ------------------------------------------------------------------ titles
 def exalted_title(faction_id):
     """The title a faction gives at Exalted (tools/build_collection.py EXALTED_TITLES)."""

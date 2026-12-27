@@ -24,13 +24,33 @@ LINES = 7
 LINK_HITS = []
 
 
+def _riding(rider, mount, ts, moving):
+    """A friend on their mount, as one picture: the rider sits at the saddle with the legs hidden, as on your own map
+    (ui/tilemap_renderer)."""
+    import math
+    art, seat, across = mount
+    show = max(1, int(rider.get_height() * 0.74))
+    saddle = art.get_height() - int(art.get_height() * seat)          # down from the top of the mount
+    left = int(art.get_width() * across) - rider.get_width() // 2
+    x0, y0 = min(0, left), min(0, saddle - show)
+    bob = int(round(abs(math.sin(time.monotonic() * 9)) * ts * 0.08)) if moving else 0
+    # as wide on both sides of the middle, so the tile's middle stays the mount's middle
+    half = max(art.get_width() / 2, art.get_width() / 2 - x0, left + rider.get_width() - art.get_width() / 2)
+    out = pygame.Surface((int(2 * half) + 2, art.get_height() - y0 + bob), pygame.SRCALPHA)
+    ox = out.get_width() // 2 - art.get_width() // 2
+    out.blit(art, (ox, -y0))
+    out.blit(rider, (ox + left, saddle - show - y0), pygame.Rect(0, 0, rider.get_width(), show))
+    return out
+
+
 def draw_peers(screen, renderer, tile_renderer, camera, viewport_rect, zone_name):
     from coop.session import get_session
     co = get_session()
     CLICKABLE.clear()
     if not co.peers:
         return
-    from ui.sprite_loader import get_npc_sprite, get_walk_sprite, walk_frame_count
+    from ui.sprite_loader import get_form_sprite, get_mount_sprite, get_npc_sprite, get_walk_sprite, walk_frame_count
+    from world.collection import worn_picture
     from world.race_registry import sprite_base_path
     ts = tile_renderer.tile_size
     th = int(ts * tile_renderer.npc_sprite_scale)
@@ -48,14 +68,21 @@ def draw_peers(screen, renderer, tile_renderer, camera, viewport_rect, zone_name
                 continue
             base = sprite_base_path(p.race, p.gender, p.variant)
             sprite = None
-            if base:
-                if p.moving:
+            # Kyle, 27 Dec 2026: a druid in Bear Form can wear a creature skin, and a friend ought to see it too
+            mount = get_mount_sprite(p.worn["mount"], p.facing, ts) if p.worn.get("mount") else None
+            worn = worn_picture(p.worn, p.facing)
+            if worn:
+                sprite = get_form_sprite(*worn, th)
+            if base and sprite is None:
+                if p.moving and mount is None:
                     frames = walk_frame_count(base)
                     if frames:
                         frame = 1 + int(time.monotonic() * 8) % frames
                         sprite = get_walk_sprite(base, p.facing, frame, th)
                 if sprite is None:
                     sprite = get_npc_sprite(base, p.facing, tile_height=th)
+            if sprite is not None and mount is not None:
+                sprite = _riding(sprite, mount, ts, p.moving)
             top = sy
             if sprite is not None:
                 # a soft blue ring at their feet, so a friend never reads as one more townsperson

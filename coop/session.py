@@ -17,7 +17,7 @@ THE WIRE is one JSON object per line over TCP. Every message carries "t" (its ki
 sender's player id) on anything it passes on. Kinds:
   hello  {v, id, name}            first thing each side sends; a different protocol version is turned away
   welcome {id, players}           host -> a new joiner: their id is accepted, and who's already here
-  look   {name, level, cls, race, gender, variant}
+  look   {name, level, cls, race, gender, variant, worn}
   pos    {zone, x, y, f, busy}    where they stand; busy = in a battle, a shop, a menu
   chat   {text}
   leave  {}                       a player left (host -> everyone), or a joiner saying goodbye
@@ -189,6 +189,7 @@ class Peer:
         self.race = "human"
         self.gender = "male"
         self.variant = 0
+        self.worn = {}                   # their mount, class form and creature skin (world/collection.worn_now)
         self.zone = None
         self.x = self.y = 0
         self.draw_x = self.draw_y = None     # eased towards x, y so a step glides rather than jumps
@@ -344,7 +345,7 @@ class Session:
             self._broadcast({"t": "ping"})
         if me:
             self._name = me.get("name") or self._name
-            look = {k: me.get(k) for k in ("name", "level", "cls", "race", "gender", "variant", "hp", "mhp", "crew")}
+            look = {k: me.get(k) for k in ("name", "level", "cls", "race", "gender", "variant", "hp", "mhp", "crew", "worn")}
             if look != self._look:
                 self._look = look
                 self._broadcast(dict(look, t="look"))
@@ -536,7 +537,7 @@ class Session:
                 if q.id != pid:
                     players.append(self._card(q.id, {"name": q.name, "level": q.level, "cls": q.cls, "race": q.race,
                                                      "gender": q.gender, "variant": q.variant, "hp": q.hp,
-                                                     "mhp": q.mhp},
+                                                     "mhp": q.mhp, "worn": q.worn},
                                               (q.zone, q.x, q.y, q.facing, q.busy)))
             c.send({"t": "welcome", "id": pid, "players": players, "build": self._build()})
             self._system(f"{p.name} joined.")
@@ -641,6 +642,10 @@ class Session:
                 p.mhp = max(0, int(msg.get("mhp") or 0))
             except (TypeError, ValueError):
                 pass
+            from world.collection import clean_worn
+            if msg.get("worn") != getattr(p, "_worn_raw", None):
+                p._worn_raw = msg.get("worn")
+                p.worn = clean_worn(p._worn_raw)
             p.cls = str(msg.get("cls") or p.cls)[:30]
             p.race = str(msg.get("race") or p.race)[:30]
             p.gender = str(msg.get("gender") or p.gender)[:10]
