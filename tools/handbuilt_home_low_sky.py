@@ -53,7 +53,7 @@ def dress(L):
     # ---- Lampblack: one street and a jetty, and everybody's lamp has got a lid on it
     K.put(L, [("bd_boat_shed", 90, 90, 7), ("ek_boathouse", 134, 86, 8), ("gob_houseboat", 104, 82, 8), ("ek_granary", 138, 112, 7), ("bd_boat_shed", 90, 114, 7), ("uc_lantern_post", 102, 88, 5), ("uc_lantern_post", 122, 86, 5), ("ps_bog_lantern_post", 96, 110, 5), ("ps_bog_lantern_post", 126, 112, 5)], road_ok=True, nudge=5)
     K.put(L, [("cs_silk_stall", 126, 89, 5), ("na_drafting_table", 114, 86, 4), ("cs_lens_telescope", 106, 84, 5), ("campfire_ring", 110, 101, 3), ("ip_bench", 104, 102, 3), ("ip_bench", 116, 102, 3), ("ip_crates", 88, 102, 3), ("ip_barrel_stack", 134, 106, 3), ("wt_rope_hooks", 86, 108, 4), ("goods_table", 98, 91, 3), ("stv_dock_winch", 138, 100, 4), ("ip_bookcase", 118, 86, 4)], nudge=4)
-    K.put(L, [("stv_rowboat", 78, 112, 4), ("stv_rowboat", 146, 108, 4), ("stv_raft", 96, 122, 4), ("ash_canoe_jetty", 74, 92, 7)], solid=False, nudge=4)
+    K.put(L, [("stv_rowboat", 78, 112, 4), ("stv_rowboat", 146, 108, 4), ("stv_raft", 96, 122, 4)], solid=False, nudge=4)
     # ---- the Landing: what they came down with
     K.put(L, [("ip_crates", 26, 112, 3), ("campfire_ring", 30, 126, 3), ("ek_signpost", 18, 113, 4), ("sn_rope_coil", 14, 127, 3), ("ps_bog_lantern_post", 34, 116, 5)], nudge=4)
     # ---- the wingtips and the feet

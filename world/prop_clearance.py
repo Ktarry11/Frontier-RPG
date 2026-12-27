@@ -39,7 +39,7 @@ SOFT = re.compile(
     r"streamers|banner|rope_railing|fence|wall_section|palisade|bridge|plank|deck|stair|ramp|"
     # the World Tree's canopy and Felwood's dead ironwood are trees by another name (14 Dec 2026: 157 of the 160
     # props the pass took were their crowns and branches, eaten as if they were crates)
-    r"leaf|branch|ironwood|blossom|bromeliad|curtain|spruce", re.I)
+    r"leaf|branch|ironwood|blossom|bromeliad|curtain|spruce|wax_pillar", re.I)
 #: Rock on rock is a rock pile. Only compared against something made.
 ROCK = re.compile(r"rock|boulder|spire|stone|stack|stalag|crystal|rubble|slag|cairn|bramble|spikes|"
                   r"obelisk|bones|skull|rib", re.I)

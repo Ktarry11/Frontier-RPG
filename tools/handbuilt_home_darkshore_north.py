@@ -56,7 +56,7 @@ CHEST_SPOTS = [(48, 34), (120, 30), (70, 70), (30, 112), (150, 90), (140, 188), 
 
 def dress(L):
     # ---- the Long Strand: they've always come here
-    K.put(L, [("pl_giant_ribs_a", 56, 58, 8), ("pl_giant_ribs_b", 66, 70, 7), ("pl_giant_skull", 48, 66, 6), ("cv_whale", 60, 50, 6), ("stv_fish_bones", 70, 62, 3), ("sn_driftwood_salt", 54, 74, 3)], nudge=5)
+    K.put(L, [("pl_giant_ribs_a", 56, 58, 8), ("pl_giant_ribs_b", 66, 70, 7), ("cv_whale", 60, 50, 6), ("stv_fish_bones", 70, 62, 3)], nudge=5)
     # ---- Keeper's Point
     K.put(L, [("gob_lighthouse" if "harbor_tower" not in K._WHERE else "harbor_tower", 32, 104, 11), ("mg_elf_cottage", 44, 103, 7), ("ip_barrel_stack", 40, 111, 3), ("ash_moon_lantern", 48, 110, 4), ("ek_signpost", 58, 111, 3)], road_ok=True, nudge=5)
     # ---- Bashal'Aran

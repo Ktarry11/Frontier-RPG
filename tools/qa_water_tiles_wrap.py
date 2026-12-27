@@ -19,10 +19,16 @@ import importlib.util
 import json
 import re
 import sys
+
+import numpy as np
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LIMIT = 2.5
+
+
+#: how many levels of brightness out of 255 the two edges have to differ by before an eye can find it
+SEEN = 6
 
 
 def main():
@@ -46,7 +52,9 @@ def main():
         if not water.search(p.stem.lower()) or "floor" in p.stem or "seam_" in p.stem:
             continue
         rows, cols = fix.seam_ratio(p)
-        if rows > LIMIT or cols > LIMIT:
+        a = np.asarray(Image.open(p).convert("RGB")).astype(float).mean(axis=2)
+        step = max(abs(a[0] - a[-1]).mean(), abs(a[:, 0] - a[:, -1]).mean())      # a ratio of nearly nothing isn't a line: deep water's almost black
+        if (rows > LIMIT or cols > LIMIT) and step > SEEN:
             bad.append(f"{p.relative_to(ROOT)}: edges disagree x{rows:.1f} top/bottom, "
                        f"x{cols:.1f} left/right - it will draw a line when tiled")
 

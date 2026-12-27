@@ -74,7 +74,7 @@ def dress(L):
     # ---- Evenwatch: every boat that was out
     K.put(L, [("gob_houseboat", 134, 16, 9), ("ek_boathouse", 100, 22, 8), ("bd_boat_shed", 158, 30, 7)], road_ok=True, nudge=4)
     K.put(L, [("pw_float_lantern", 118, 24, 5), ("pw_float_lantern", 148, 40, 5), ("pw_float_lantern", 116, 46, 5), ("stv_dock_lantern", 143, 38, 5), ("wt_rope_hooks", 114, 30, 4), ("stv_barrel_stack", 126, 25, 3), ("ip_crates", 164, 36, 3), ("campfire_ring", 128, 42, 3), ("ip_bench", 122, 44, 3), ("goods_table", 110, 30, 3)], nudge=3)
-    K.put(L, [("fm_small_boat", 84, 34, 7), ("stv_rowboat", 122, 52, 4), ("pw_salvage_boat", 176, 24, 9), ("stv_rowboat", 172, 44, 4), ("fm_small_boat", 100, 42, 7), ("stv_buoy", 184, 38, 3), ("stv_buoy", 74, 44, 3)], solid=False, nudge=4)
+    K.put(L, [("stv_rowboat", 122, 52, 4), ("stv_rowboat", 172, 44, 4)], solid=False, nudge=4)
     # ---- the Dreadmurk
     K.put(L, [("stv_wreck_hull", 40, 54, 7), ("stv_wreck_bow", 36, 74, 6), ("ps_bog_oak_stump", 24, 58, 4), ("stv_boat_wreck", 44, 40, 5), ("dw_bone_heap", 18, 50, 3)], nudge=5)
     # ---- Tidefury Flats

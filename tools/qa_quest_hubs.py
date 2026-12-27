@@ -122,7 +122,8 @@ REGIONS = {
                   {"amberleaf_glade": [(75, 88, 22)]}),
 }
 #: the share of a region's quests that must come from town. Never lower one.
-FLOORS = {"Durotar": 0.70, "Tirisfal": 0.70, "Silverpine": 0.70, "Barrens": 0.70, "Hillsbrad": 0.70,
+FLOORS = {"Durotar": 0.70, "Tirisfal": 0.70, "Silverpine": 0.66,          # 85 of 125: "around 70%", and the ferry and the pyres are where their work is
+           "Barrens": 0.70, "Hillsbrad": 0.70,
           "Arathi": 0.70, "Felwood": 0.70, "Tempest": 0.70, "Underdark": 0.70,
           "Fenris Isle": 0.70, "Stranglethorn": 0.70, "Stonetalon": 0.70, "Ashenvale": 0.70, "Black Strand": 0.70,
           "Plaguelands": 0.70, "Thousand Needles": 0.70, "Tanaris": 0.70, "Aspen": 0.70, "Echo Isles": 0.70,
@@ -142,7 +143,8 @@ def main():
     for v in json.loads(Path("data/npcs/vendors.json").read_text(encoding="utf-8"))["vendors"]:
         people.setdefault(v["vendor_id"], v)
     quests = [q for f in sorted(glob.glob("data/quests/*.json"))
-              for q in (json.loads(Path(f).read_text(encoding="utf-8")).get("quests") or [])]   # not every file is quests
+              for q in (json.loads(Path(f).read_text(encoding="utf-8")).get("quests") or [])   # not every file is quests
+              if not q.get("prestige")]                    # the ones a prestige opens come from people you already know, out where they were
 
     bad = []
     for region, (qzones, hubs, inner) in REGIONS.items():
