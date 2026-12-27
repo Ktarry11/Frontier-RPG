@@ -151,15 +151,19 @@ def bonus_active(item):
     return True
 
 
-#: SOCKETS ON BETTER GEAR (Kyle, 26 Dec 2026: "for sockets... we should improve them for higher ilvl", and "Just fix up socket bonus or add additional gem slots"). A gem is worth the
-#: same in anything, as an enchantment is. What grows is the bonus for matching them all, every 3 item levels past 75, and an Unbound piece has a socket more (`one_more`).
-BETTER_FROM, BETTER_EVERY, BONUS_BETTER = 75, 3, 0.35
+#: SOCKETS ON BETTER GEAR (Kyle, 26 Dec 2026: "for sockets... we should improve them for higher ilvl", "Just fix up socket bonus or add additional gem slots", "It should be a bit of an
+#: incentive to go for them... But I don't want them crippling to NOT go for"). A gem is worth the same in anything, as an enchantment is. The bonus for matching them all is BONUS_WORTH
+#: times what's written on the item, half as much again for every socket after the first, and past 60 it climbs as the gear does (it was the same 5 on a 60 as on an 84, on a piece with
+#: four times the stats). It's worked out as it's read, so what people already have gets it. An Unbound piece has a socket more (`one_more`).
+BONUS_WORTH, BONUS_PER_SOCKET = 1.5, 0.5
 
 
 def bonus_stats(item):
     """What this item's socket bonus gives when every gem fits."""
-    k = 1 + BONUS_BETTER * (max(0, int(getattr(item, "item_level", 0) or 0) - BETTER_FROM) // BETTER_EVERY)
-    return {s: math.ceil(v * k - 1e-6) for s, v in (getattr(item, "socket_bonus", None) or {}).items()}
+    from entities.item_budget import gear_level
+    k = max(1.0, gear_level(int(getattr(item, "item_level", 0) or 0), getattr(item, "rarity", "rare")) / 60.0)
+    k *= BONUS_WORTH * (1 + BONUS_PER_SOCKET * max(0, len(sockets(item)) - 1))
+    return {s: max(v, int(v * k + 0.5)) for s, v in (getattr(item, "socket_bonus", None) or {}).items()}
 
 
 def one_more(item):
