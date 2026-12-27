@@ -112,7 +112,7 @@ TOWN = dict(
     map=TW, inn="ery_innkeeper", trainers={"ery_orc": ["skinning", "leatherworking"], "ery_undead": ["alchemy"], "ery_tauren": ["herbalism"], "ery_runner": ["tailoring"]},
     box=("mailbox_ery_innkeeper", (96, 131), "assets/tiles/market/props/mailbox_orc.png", "It's a mailbox. Somebody's knitted it a hat, and there's a small heap of red snow on the hat."),
     vendors={
-        "ery_innkeeper": ("Innkeeper Leocadia Thorn", "human", "female", 34, "down", 28, False, ["meal_kodo_ribs", "drink_birch_wine", "spiced_stew", "cook_flour", "cook_honey", "cook_water", "salt"],
+        "ery_innkeeper": ("Innkeeper Leocadia Thorn", "human", "female", 34, "down", 28, False, ["meal_river_fish", "drink_spring_flask", "spiced_wine", "mushroom_broth", "cook_flour", "cook_honey", "cook_water", "salt"],
                           "Come in, and shake it off on the mat. You needn't bother with a fire, we've only got the one, and it's for looking at. Put your bed up against the north wall, it's got nine feet of snow on the other side of it, and you'll sleep like a baby. I can bind your hearth here, if you want."),
         "ery_shop": ("Casimir Dole, Dry Goods", "human", "male", 28, "left", 28, False, ["healing_potion_greater", "mana_potion_greater", "parchment", "vial_empty", "broadhead_arrows", "quarrel_bolts", "beast_lure"],
                      "It's all dry. That's the joke, and I've been making it for eleven years. I've got gloves that nobody's bought since my father's time. I'd sold four pairs by last Friday. I ought to be pleased about that, and I'm not."),
