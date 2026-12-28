@@ -66,7 +66,7 @@ The names are made up, and they're checked against everything in the game. No tw
 | 13 | **Nordglim** | 3 | Tundra under the northern lights | The lights are under you. |
 | 14 | **Isbrodd** | 3 | The mountain spine | You get to the top, and there's another continent, a long way off. |
 | 15 | **Dypnatt** | 3 | The underside: forests that hang, and people who do | You never forget it here, and that's the point. |
-| 16 | **Sotviken** | 4 | The harbor where what they cut off the beast is landed | It's snowing, and it's red, and you know where it goes. |
+| 16 | **Sotviken** | 4 | The harbor where the harvest is landed | Kept for whoever gets there (it's in the Project's private notes). |
 | 17 | **Hjarteslag** | 4 | The chain, the beast, and the drum | The ground's moving, and it isn't the ground. |
 | 18 | **Kongsfall** | 4 | The broken crown of the old kings, above everything | There's nothing over you at all. |
 
@@ -90,7 +90,8 @@ Kept up to date in the same commit as the work. "Built" means that its checks pa
 | Kvernfoss, with the Ninth Mill, Behind the Last Fall and the Old Race | Built (27 Dec) | `docs/kvernfoss_brief.md` |
 | Haugland, with the Long Barrow, the Hanging Graves and the Crowned Sett | Built (27 Dec) | `docs/haugland_brief.md` |
 | Stenhald, the capital, with the Long Feast, the Chimney Stair and Under the Boards. All three roads come in to it | Built (27 Dec) | `docs/stenhald_brief.md` |
-| The other twelve zones | An idea: only what's in the tables above | |
+| Battle backgrounds for step 1 (32 of Kyle's paintings, and 25 that borrow one in another light) | Built (27 Dec) | `docs/thunvald_background_prompts.md`, `tools/thunvald_paintings.py` |
+| The other twelve zones | An idea: only what's in the tables above. The five of step 2 have painting prompts ready | `docs/thunvald_step2_background_prompts.md` |
 | The three doors from the outside | All in, and locked (27 Dec) | the lock, above |
 | A cutscene for each door (Kyle: "I want cutscenes for each") | Built (27 Dec), with Kyle's twelve paintings, and a keepsake for each that plays it again | `docs/thunvald_cutscene_prompts.md` |
 | The painted map of Thunvald, mythic wings, callboards, the raids | Not started | |
@@ -99,5 +100,5 @@ Kept up to date in the same commit as the work. "Built" means that its checks pa
 A brief, a map (240 wide or more), a town, about 20 quests with one chain that leaves the zone, three rares, at least one dungeon with four to six bosses and a heroic-only one, a cave, gathering, Storied pieces and backgrounds. Mythic wings, the callboards and the Atlas's extras come in one pass before opening day.
 
 ## Not decided (ask Kyle)
-- The beast's name. Whether it can be let go, and what happens to Erythra if it is.
+- The beast's name, and what can happen to it.
 - The large raid.
