@@ -495,7 +495,7 @@
     {
       "talent_id": "sun_cleric_valkyrie_vindicator",
       "name": "Vindicator",
-      "description": "Increases the damage of Glorious Execution by 14%.",
+      "description": "Glorious Execution deals 14% more damage, and killing an enemy resets its cooldown.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -508,7 +508,15 @@
       "connected_to": [
         "sun_cleric_valkyrie_light_of_the_sun"
       ],
-      "_source": "CoA handoff doc: 'Glorious Execution ignores target's armor while Vow of the Valkyr active.'"
+      "_source": "CoA handoff doc: 'Glorious Execution ignores target's armor while Vow of the Valkyr active.'",
+      "proc": {
+        "trigger": "on_kill",
+        "chance": 100,
+        "icd": 0,
+        "reset_cooldown": [
+          "sun_cleric_glorious_execution"
+        ]
+      }
     },
     {
       "talent_id": "sun_cleric_valkyrie_impartial",

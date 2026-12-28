@@ -10,6 +10,10 @@ Secrets stay counts and names only here too.
 
 ## 27 Dec 2026 (Kyle's first evening as a Tideweaver)
 
+- **Last-row talents do something now** (a last-row talent worth 8 Mana a turn, another worth 2% crit). The Tideweaver had eight like that and they're all rewritten: less damage taken at the crest, a big heal the first time a hit nearly kills you, High Water setting off your currents, Mana for holding the crest, crits that lay Pressure, more damage at 5 Pressure, row spells that grow with the number of enemies, and Rogue Wave always striking critically out of a full Groundswell. Also Marked for Death (Beast Mastery), Gate of the Sun and Vindicator (Sun Cleric) and Power Engraving (Runemaster). Damage stays inside 3% of the middle of the pack (`tools/sim_dps_parity.py`). `tools/qa_capstones.py` tries each one with and without.
+- **A talent says which spells it works on.** "Your blood spells" and "your finishers" are followed by a line with their names (`combat/talent_text.affects`), on 174 talents.
+- **Current is Cleansing Current**, since Mending Current is a different spell, and every heal that counts as a current says so. "Heal once at once" is gone.
+
 | What | What fixed it | What keeps it fixed |
 |---|---|---|
 | "if we still have the item, we can buy it back... now two players have the same storied item" | `world/storied._places` read worn gear as the save's words for it, so a Storied thing you had on counted as lost. It looks at what's worn now, and `put_by()` looks at recruits who've gone home, your cellar and the post as well | `tools/qa_storied.py` one_of_each |

@@ -66,7 +66,7 @@ T1_BONUSES = {
     },
     "wellspring": {
         "2": HEALER_TWO,
-        "4": {"text": "Current heals 15% more.", "effects": {"ability_tideweaver_current_healing": 0.15}},
+        "4": {"text": "Cleansing Current heals 15% more.", "effects": {"ability_tideweaver_current_healing": 0.15}},
         "6": {"text": "The shields Spring Tide leaves are 25% larger. The cap stays.",
               "effects": {"tideweaver_spring_shield": 0.25}},
     },

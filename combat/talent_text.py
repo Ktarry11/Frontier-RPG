@@ -112,3 +112,28 @@ def lines(node, character):
     if not keep:
         return said if not own or "% chance" in own else [own] + said
     return [" ".join(k[:1].upper() + k[1:] for k in keep)] + said
+
+
+def affects(node, character):
+    """Which spells a talent works on, when its own line only names a family of them ("your blood spells"). Kyle, 27 Dec 2026: "when referencing a
+    skill, we should say what unless its general". '' when every one of them is already named, or there's nothing to say."""
+    from combat.abilities import get_class_abilities
+    book = getattr(get_class_abilities(character.char_class), "abilities", {})
+    ids = []
+    proc = getattr(node, "proc", None)
+    keys = list(node.effects or {})
+    for key in keys:
+        if key.startswith("ability_"):
+            hit = [a for a in book if key[8:].startswith(a + "_")]
+            if hit:
+                ids.append(max(hit, key=len))
+    if isinstance(proc, dict):
+        ids += [a for a in (proc.get("ability_filter") or []) if a in book]
+    names = list(dict.fromkeys(book[a].name for a in ids))
+
+    def said(name, text=" ".join((node.description or "").lower().replace("the ", "").split())):
+        short = name.split(": ")[-1].lower().replace("the ", "").rstrip("!")
+        return short in text
+    if not names or all(said(n) for n in names):
+        return ""
+    return "Works on " + (names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]) + "."

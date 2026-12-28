@@ -2351,6 +2351,11 @@ class Ability:
         if (getattr(self, "_empower_active", None) or {}).get("crit"):
             crit_chance += 100.0
 
+        weaver = getattr(caster, "char_class", None) == "Tideweaver" and school != "healing"
+        if weaver:
+            from combat import tide as _tide
+            crit_chance += _tide.crit_bonus(caster, self)
+
         crit_taken_reduction = 0.0
         if hasattr(target, "get_talent_effect"):
             crit_taken_reduction = target.get_talent_effect("crit_taken_reduction", 0.0) or 0.0
@@ -2365,6 +2370,8 @@ class Ability:
         is_crit = getattr(self, "always_crits", False) or _primed or random.uniform(0, 100) < crit_chance
         if not is_crit:
             return False, 1.0
+        if weaver:
+            _tide.note_crit(caster, target)
         if school == "healing":
             # A HEAL CRITS FOR 1.5x, as Classic's do (the healing formula, combat/heal_formula.py). Damage keeps 2.0x and
             # its crit-damage talents; on a heal those stacked outside the +25% spec cap (a Restoration Shaman's

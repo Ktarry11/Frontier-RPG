@@ -91,6 +91,7 @@ def change(char, delta, reason, engine=None):
     if moved:
         char.set_resource(TIDE, after)
         _remember(char, moved, reason)
+        _mountain(char)
         sign = "+" if moved > 0 else ""
         _log(engine, char, f"{sign}{moved} Tide ({reason})")
         if after == TIDE_MAX and before < TIDE_MAX:
@@ -99,6 +100,20 @@ def change(char, delta, reason, engine=None):
         _remember(char, 0, f"{reason}, spilled at the crest")
         _log(engine, char, f"Tide spilled at the crest ({reason})")
     return moved
+
+
+def _mountain(char):
+    """Mountain Under the Sea: less damage for as long as a Leviathan holds the crest, from the moment it gets there."""
+    cut = _t(char, "tideweaver_crest_dr")
+    if not cut:
+        return
+    from combat.status_effects import StatusEffect, EffectType
+    for e in list(getattr(char, "active_effects", None) or []):
+        if getattr(e, "effect_id", None) == "tideweaver_mountain_under_the_sea":
+            char._discard_effect(e)
+    if at_crest(char) and spec_of(char) == LEVIATHAN:
+        char.apply_status_effect(StatusEffect("tideweaver_mountain_under_the_sea", "Mountain Under the Sea", EffectType.BUFF, 2,
+                                              source_name=char.name, stat_mods={"damage_taken_pct": -cut}, real_time_seconds=None))
 
 
 def rise(char, amount, reason, engine=None):
@@ -127,7 +142,7 @@ def reset(char):
             pass
         char.tide_history = []
         for attr in ("tide_crest_turns", "tide_barnacles", "tide_flooding", "tide_swell", "tide_turns",
-                     "tide_top_pending", "tide_bottom_pending", "tide_crush_held", "tide_half"):
+                     "tide_top_pending", "tide_bottom_pending", "tide_crush_held", "tide_half", "tide_ocean_used"):
             if hasattr(char, attr):
                 setattr(char, attr, 0 if attr != "tide_flooding" else True)
 
@@ -158,6 +173,8 @@ SPRING_TIDE_CAP = 0.15
 RETURN_PER_CURRENT = 0.03
 #: ABYSS. Pressure stacks, and the push each push gives, on the 0-100 turn meter (100 is a whole turn).
 PRESSURE_MAX = 5
+#: Old as the Ocean (Leviathan's bottom row) wakes when a blow leaves the tank under this share of its health
+OCEAN_BELOW = 0.35
 PUSH = 25.0
 #: never more than one turn behind where it would act
 PUSH_LIMIT = 100.0
@@ -241,8 +258,6 @@ def _push(engine, enemy, amount, char=None):
     """Push an enemy back in the turn order, inside the limits (design v6). Returns how far it went."""
     if amount <= 0 or not hasattr(enemy, "turn_meter"):
         return 0.0
-    if char is not None:
-        amount *= 1.0 + _t(char, "tideweaver_push_pct")
     boss = bool(getattr(enemy, "is_boss", False))
     if boss and getattr(enemy, "_tide_shrug", 0) > 0:
         return 0.0
@@ -354,6 +369,12 @@ def after_enemy_action(engine, enemy, snap):
         lost = max(0, hp - int(m.current_health)) + max(0, shield - now_shield)
         if lost <= 0:
             continue
+        old = _t(m, "tideweaver_old_as_the_ocean")
+        if old and not getattr(m, "tide_ocean_used", 0) and m.current_health < OCEAN_BELOW * max(1, m.health):
+            m.tide_ocean_used = 1
+            before = int(m.current_health)
+            m.heal(int(old * max(1, m.health)))
+            _log(engine, m, f"Old as the Ocean heals {int(m.current_health) - before}")
         m.tide_struck = True
         hb = list(getattr(m, "_tide_hit_by", None) or [])
         if enemy is not None and enemy not in hb:
@@ -393,6 +414,7 @@ def after_cast(engine, char, ability, target, enemies_before=None):
     keep = 0
     aid = str(getattr(ability, "ability_id", ""))
     lvl = level(char)
+    crits = char.__dict__.pop("_tide_crits", [])
     hit = []
     if enemies_before:
         for e, hp in enemies_before.values():
@@ -514,6 +536,10 @@ def after_cast(engine, char, ability, target, enemies_before=None):
             if dealt:
                 char._tide_pressure_hit = sum(dealt) / len(dealt)
         _abyss_pressure(engine, char, ability, hit)
+        if _t(char, "tideweaver_glass_heart"):
+            for e in hit:
+                if any(e is c for c in crits) and pressure_on(e) < PRESSURE_MAX:
+                    _set_pressure(e, pressure_on(e) + 1, char.name)
         if aid == "tideweaver_the_ghost_moves":
             rise(char, 2, "the ghost returns", engine)
         return
@@ -523,6 +549,10 @@ def after_cast(engine, char, ability, target, enemies_before=None):
         if getattr(ability, "tide_current", False) and at_crest(char) and (getattr(char, "tide_crest_turns", 0) or 0):
             fall(char, 1, "a new current while holding the spring", engine)
             char.tide_crest_turns = 0
+        if aid == "tideweaver_high_water" and _t(char, "tideweaver_golden_pulse"):
+            for ally in (target if isinstance(target, list) else [target]):
+                if ally is not None and hasattr(ally, "heal"):
+                    _pulse(char, ally)
         if aid == "tideweaver_the_bell_mothers_toll":
             _toll(engine, char)
             rise(char, 2, "the bell tolls", engine)
@@ -676,12 +706,30 @@ def _springs_return(engine, char):
         _log(engine, char, f"{ended} currents run back as {mana} Mana")
 
 
+def _pulse(char, ally):
+    """Every current this Tideweaver has on one ally heals right away, and keeps the turns it had left."""
+    for e in _currents_from(char, ally):
+        amt = int(getattr(e, "potency", 0) or 0)
+        if amt > 0:
+            ally.heal(amt)
+
+
 def _toll(engine, char):
     for ally in _party(engine, char):
-        for e in _currents_from(char, ally):
-            amt = int(getattr(e, "potency", 0) or 0)
-            if amt > 0:
-                ally.heal(amt)
+        _pulse(char, ally)
+
+
+def crit_bonus(char, ability):
+    """Percent points on a cast's chance to strike critically. Sea Serpent's Hunger: Rogue Wave out of a full Groundswell can't miss it."""
+    if (getattr(ability, "ability_id", None) == "tideweaver_rogue_wave" and _t(char, "tideweaver_rogue_crits")
+            and int(getattr(char, "tide_swell", 0) or 0) >= SWELL_MAX):
+        return 100.0
+    return 0.0
+
+
+def note_crit(char, target):
+    """A Tideweaver's spell struck critically (Glass Heart reads it once the cast is done)."""
+    char.__dict__.setdefault("_tide_crits", []).append(target)
 
 
 def _hadal_collapse(engine, char, hit):
@@ -699,6 +747,15 @@ def _hadal_collapse(engine, char, hit):
 
 # ---------------------------------------------------------------- the cast's power
 
+def _in_reach(char, ability, recipient):
+    """How many living enemies this row spell is hitting: the ones standing in the same row, or all of them for one that takes everybody."""
+    foes = [e for e in (getattr(char, "_tide_engine_enemies", None) or []) if e.is_alive()]
+    if getattr(ability, "target_type", None) == "all_enemies" or recipient is None:
+        return len(foes)
+    from combat.rows import row_of
+    return sum(1 for e in foes if row_of(e) == row_of(recipient)) or 1
+
+
 def power(char, ability, school, recipient):
     """Multiplier the tide puts on a Tideweaver's hit or heal (Ability._damage_multiplier)."""
     spec = spec_of(char)
@@ -712,6 +769,9 @@ def power(char, ability, school, recipient):
         hunger = _t(char, "tideweaver_abyssal_hunger")
         if hunger and recipient is not None and getattr(ability, "damage_school", None) == "shadow":
             m *= 1.0 + hunger * pressure_on(recipient)
+        lamps = _t(char, "tideweaver_lamps")
+        if lamps and recipient is not None and pressure_on(recipient) >= PRESSURE_MAX:
+            m *= 1.0 + lamps
         if aid == "tideweaver_blackwater_lance" and recipient is not None:
             m *= 1.0 + LANCE_PER_STACK * pressure_on(recipient)
         if aid == "tideweaver_hadal_collapse":
@@ -739,6 +799,9 @@ def power(char, ability, school, recipient):
             m *= 1.0 + slack
         coil = _has_effect(char, "tideweaver_grandmothers_coil")
         aoe = getattr(ability, "target_type", None) in ("enemy_aoe", "all_enemies")
+        halls = _t(char, "tideweaver_kelp_halls") if aoe else 0.0
+        if halls:
+            m *= 1.0 + min(_t(char, "tideweaver_kelp_halls_most"), halls * max(1, _in_reach(char, ability, recipient)))
         flooding = getattr(char, "tide_flooding", True)
         if coil or (flooding and not aoe) or (not flooding and aoe):
             m *= 1.0 + FLOW_BONUS
@@ -764,6 +827,7 @@ def on_turn_start(engine, char):
     else:
         char.tide_crest_turns = 0
     char.tide_turns = (getattr(char, "tide_turns", 0) or 0) + 1
+    _mountain(char)
     if spec == LEVIATHAN:
         # restless only after a real turn of its own went by unhit, not on the fight's first turn
         if char.tide_turns > 1 and not getattr(char, "tide_struck", False) and not crest:
@@ -774,6 +838,10 @@ def on_turn_start(engine, char):
         _sea_swollen(char)
         _leviathan_talents(char)
     elif spec == WELLSPRING:
+        if crest and _t(char, "tideweaver_patience_mana"):
+            mana = int(_t(char, "tideweaver_patience_mana") * max(1, getattr(char, "mana", 0) or 0))
+            char.gain_resource("mana", mana)
+            _log(engine, char, f"Mother's Patience gives back {mana} Mana")
         if crest:
             for ally in _party(engine, char):
                 for e in _currents_from(char, ally):
