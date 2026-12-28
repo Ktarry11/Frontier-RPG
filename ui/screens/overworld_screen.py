@@ -3182,7 +3182,8 @@ class OverworldScreen(BaseScreen):
         self._render_talk_faces(screen, info_x, info_y)
         if self.talk_rects:
             info_y += 82
-        self._render_quest_tracker(screen, pygame.Rect(info_x, info_y, panel_w, 656 - info_y))
+        from world.town import get_town                         # the Home button's in that corner once you've a town
+        self._render_quest_tracker(screen, pygame.Rect(info_x, info_y, panel_w, (624 if get_town().founded else 656) - info_y))
 
         # NO TILE-COLOUR LEGEND HERE ANY MORE. Grass/Water/Stone/NPC/Portal/Boss swatches were a
         # key to the placeholder colours from before the world had art. Kyle, 10 Nov: "I think
