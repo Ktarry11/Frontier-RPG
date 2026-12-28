@@ -153,6 +153,8 @@ def main():
             merged = dict(old.get(args.kind) or {})
             merged.update(table)
             table = merged
+        # the Legionnaire's are measured by tools/sim_legionnaire.py --auras, which knows how he's played (spend, draw, and what's on the ground)
+        table.update({k: v for k, v in (old.get(args.kind) or {}).items() if k.startswith("legionnaire_")})
         old[args.kind] = table
         OUT.write_text(json.dumps(old, indent=1), encoding="utf-8")
         print(f"\nwrote {OUT.relative_to(ROOT)}")

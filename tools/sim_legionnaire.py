@@ -127,6 +127,31 @@ def run(spec, play, level, turns, gen, cm, seed, targets):
     return total / max(t, 1e-9), answered / max(1, total), used
 
 
+def auras(a, gen, cm):
+    """One enemy, a short fight and a long one. Ravager and Cataclysm (drawing once or twice, whichever's better) against the damage dealers, Requital (all four tempers together) against the tanks."""
+    import json
+    out = ROOT / "data/balance/spec_auras.json"
+    doc = json.loads(out.read_text(encoding="utf-8"))
+    table = doc["damage"]
+    got = {s: dict((lv, x) for lv, x in table.get(s, [])) for s in WAYS}
+    for lv in map(int, a.levels.split(",")):
+        ratio = {s: [] for s in WAYS}
+        for turns in (10, 24):
+            mid = {kind: statistics.median(statistics.mean(D.damage_per_turn(s, lv, turns, gen, cm, fight_seed=i, gear_seed=i, targets=1) for i in range(a.passes)) for s in specs)
+                   for kind, specs in (("dps", DPS), ("tank", TANKS))}
+            for spec, ways in WAYS.items():
+                per = [statistics.mean(run(spec, play, lv, turns, gen, cm, i, 1)[0] for i in range(a.passes)) for play in ways.values()]
+                mine = statistics.mean(per) if spec.endswith("requital") else max(per)
+                ratio[spec].append(mine / mid["tank" if spec.endswith("requital") else "dps"])
+        for spec, r in ratio.items():
+            r = statistics.mean(r)
+            was = got[spec].get(lv, 1.0)
+            got[spec][lv] = round(max(0.6, min(1.5, was / r ** 0.85)), 3)
+            print(f"L{lv:<3} {spec[12:]:10} {r:.2f} of the middle with {was}, now {got[spec][lv]}", flush=True)
+    table.update({s: [[lv, x] for lv, x in sorted(v.items())] for s, v in got.items()})
+    out.write_text(json.dumps(doc, indent=1), encoding="utf-8")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--levels", default="20,40,60")
@@ -134,11 +159,14 @@ def main():
     ap.add_argument("--passes", type=int, default=6)
     ap.add_argument("--targets", default="1,3")
     ap.add_argument("--no-others", action="store_true")
+    ap.add_argument("--auras", action="store_true", help="measure him with the hidden evening-out he has now, move it toward the middle, and write it (data/balance/spec_auras.json)")
     a = ap.parse_args()
     from entities.loot_generator import LootGenerator
     from world.creature_manager import CreatureManager
     with D.quiet():
         gen, cm = LootGenerator(), CreatureManager()
+    if a.auras:
+        return auras(a, gen, cm)
     for lv in map(int, a.levels.split(",")):
         for n in map(int, a.targets.split(",")):
             mid = {}

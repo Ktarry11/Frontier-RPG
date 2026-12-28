@@ -90,7 +90,7 @@ def spec_of(char):
         spec = active_spec(char)
     except Exception:                                           # noqa: BLE001
         return None
-    return spec if spec in SPECS else None
+    return spec if spec in SPECS and (getattr(char, "level", 1) or 1) >= 10 else None      # nobody has a spec before their first talent point
 
 
 def level(char):
