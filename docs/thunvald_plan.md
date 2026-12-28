@@ -8,6 +8,9 @@ On the branch **`thunvald`** until its zones have passed their checks, and then 
 ## The size of it
 15 to 20 zones, a capital, about 30 dungeons, and the T2 raids: two medium, one small, a few one-offs and a large one (Kyle, 28 Dec). Every zone is level 60.
 
+## It's an expansion
+Kyle, 28 Dec 2026: "The T2 should be a "DLC" style". So it arrives as one thing, all at once, and it's finished when it does: nothing of it shows until then (the lock, below).
+
 ## The people
 The Kharad are storm giants, and they've got a Viking feel. "They are a warrior race. proud, honorable....they dont see you as anything lesser when you prove yourself to them. But part of proving can be dangerous or fatal." Some help you and some fight you.
 **The beast** is a cloud leviathan. They chained it in the sky a very long time ago. They harvest it, and they start its heart again whenever it stops. **All of them know, and they're proud of it.** They'll take you to see it. Nobody thinks to apologize, and it takes you a while to find the one who's stopped sleeping.
@@ -121,8 +124,9 @@ Kept up to date in the same commit as the work. "Built" means that its checks pa
 | The painted map of Thunvald, the raids | Not started | |
 
 ## What a zone has before it's called done
-A brief, a map (240 wide or more), a town, about 20 quests with one chain that leaves the zone, three rares, at least one dungeon with four to six bosses and a heroic-only one, a cave, gathering, Storied pieces and backgrounds. For step 4, its mythic wings and callboards go in with it.
+A brief, a map (240 wide or more), a town, about 35 quests with one chain that leaves the zone, three rares, at least one dungeon with four to six bosses and a heroic-only one, a cave, gathering, Storied pieces and backgrounds. For step 4, its mythic wings and callboards go in with it.
 **Every dungeon and cave has a shape of its own** (Kyle, 28 Dec: "Have dungeon and map variety bro..you're getting boring again", "Dungeons can be multiple levels and larger as they're end game. Same with larger caves", "if you can't tell what dungeon you're in, or remember a cave then it's a chore"). A dungeon has two floors or more, and the second one's a different place. The shapes are in `tools/deep_layouts.py`, and `python3 tools/deep_layouts.py plans OUT.png` draws all of them side by side: look at that before you add another. The test is one screenshot: if you couldn't say which one it is, it gets redrawn.
+**About 35 quests a zone, and most of them in chains** (Kyle, 28 Dec: "Each zone should push to about 35 quests. A good number of chains so you don't walk to town and see 35 golden !"). As of 28 Dec the eighteen zones have 19 to 23 each, and 8 to 15 of those can be taken the moment you arrive. More quests should go in behind the ones that are there, not beside them.
 **When new zones are in, run `bash tools/finish_zones.sh`, and don't push until it says ALL CLEAN.**
 
 ## Crafting, 325 to 350 (after the maps and raids are drawn and done)
