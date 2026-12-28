@@ -9,6 +9,7 @@ Secrets stay counts and names only here too.
 
 
 ## 28 Dec 2026 (morning)
+- **More than four hundred two-handers couldn't be put on.** Staves, polearms and big weapons from quests, rares and bosses (most of them level 20 and up) said "two_hand" for their slot, and a character has no such place, so clicking them did nothing. They go in the main hand now, the ones already in somebody's bags too (`entities/item.py`). `tools/qa_every_slot_fits.py` checks all 31,830 pieces, and `tools/finish_zones.sh` runs it.
 - **Thunvald has its callboards:** one in each of the fifteen countries' towns and one in the capital, and 225 notices, fifteen a country (`tools/callboard_zones_n.py` to `_q.py`), with a heroic daily for each of its sixteen dungeons. No board anywhere has any of them until Thunvald opens (`world/callboard._shut`, checked a whole year of days by `tools/qa_thunvald_gate.py`).
 - **A callboard puts the notices about where you're standing first.** They'd been mixed in with every other zone's.
 - **The Constellation's paths are easy to see now.** A friend of Kyle's: "they can be difficult to see. Some of the paths vanish due to the coloring". Every path and small star has a dark edge under it, the colors are a good deal brighter (what you could take next is the brightest, after what's lit), and the names are drawn over the paths. `ui/screens/constellation_screen.py`, PATHS.
