@@ -423,7 +423,8 @@ class Quest:
 
         from world.xp_rate import current as player_xp_rate     # the player's own 0.5x-3x (Kyle, 18 Nov 2026)
         reward = self.reward_exp * quest_xp_multiplier(self.quest_level, player_level)
-        return max(1, int(reward * QUEST_EXP_MULTIPLIER * player_xp_rate()))
+        from world.world_buff import times as this_week         # (Kyle, 27 Dec 2026)
+        return max(1, int(reward * QUEST_EXP_MULTIPLIER * player_xp_rate() * this_week("quest")))
 
     @property
     def quest_level(self):

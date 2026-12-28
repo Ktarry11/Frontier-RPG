@@ -82,6 +82,11 @@ def _phys(a):
     return a is not None and str(getattr(a, "damage_school", None) or "physical") == "physical" and getattr(a, "effect_type", "") in ("damage", "ranged_damage", "dot")
 
 
+def _row(c):
+    from combat.rows import row_of
+    return row_of(c)
+
+
 def _boss(t):
     return bool(getattr(t, "is_boss", False))
 
@@ -133,6 +138,19 @@ IF = {
     "plain": ("with abilities that have no cooldown", "dh", lambda c, a, t, s: (a.cooldown or 0) <= 0),
     "spell_after_blade": ("with a spell right after a physical ability", "dh", lambda c, a, t, s: s.get("phys") is True and not _phys(a)),
     "blade_after_spell": ("with a physical ability right after a spell", "d", lambda c, a, t, s: s.get("phys") is False and _phys(a)),
+    # twelve more (27 Dec 2026, Kyle: "add in an additional 3000+ outwards AND inwards")
+    "clean": ("until the first time you're hit in a fight", "dht", lambda c, a, t, s: s.get("scars", 0) == 0),
+    "weary": ("after the tenth turn of a fight", "dht", lambda c, a, t, s: s.get("turns", 0) >= 10),
+    "lone": ("while nobody's fighting beside you", "dht", lambda c, a, t, s: not any(x is not c and x.is_alive() for x in _side(c))),
+    "whole": ("while everybody in your party is above 80% health", "dht", lambda c, a, t, s: all(_share(x) > .8 for x in _side(c))),
+    "front": ("while you stand in the front row", "dht", lambda c, a, t, s: _row(c) == "front"),
+    "back": ("while you stand in the back row", "dht", lambda c, a, t, s: _row(c) == "back"),
+    "blessed": ("while 4 or more helpful effects are on you", "dht", lambda c, a, t, s: PER["gifts"][2](c, s) >= 4),
+    "winded": ("to enemies below 50% health", "d", lambda c, a, t, s: t is not None and _share(t) < .5),
+    "low_friend": ("on allies below 50% health", "h", lambda c, a, t, s: t is not None and _share(t) < .5),
+    "debut": ("the first time you use each ability in a fight", "dh", lambda c, a, t, s: a.ability_id not in s.get("used", ())),
+    "wide": ("with abilities that hit more than one target", "dh", lambda c, a, t, s: getattr(a, "target_type", "") in AREA + ("party", "all_allies", "ally_aoe")),
+    "narrow": ("with abilities that have one target", "dh", lambda c, a, t, s: getattr(a, "target_type", "") not in AREA + ("party", "all_allies", "ally_aoe")),
     "prism": ("with a different kind of damage from the last kind you dealt", "d", lambda c, a, t, s: s.get("school") not in (None, str(getattr(a, "damage_school", None) or "physical"))),
 }
 #: count: (how it's said, the most that count, the count (who, state))
@@ -150,6 +168,11 @@ PER = {
     "borrowed": ("for each ability that you've borrowed", 3, lambda c, s: s.get("borrows", 0)),
     "classes": ("for each other class whose stars you've lit", 5, lambda c, s: s.get("classes", 0)),
     "gifts": ("for each helpful effect on you", 8, lambda c, s: sum(1 for e in c.active_effects if _kind(e) in ("buff", "hot") and not str(e.effect_id).startswith(("star_proc_", "talent_proc")))),
+    "curses": ("for each of your debuffs on your enemies", 6, lambda c, s: sum(1 for x in _foes(c) for e in getattr(x, "active_effects", None) or () if _kind(e) == "debuff" and _mine(e, c))),
+    "worries": ("for each ally below 60% health", 4, lambda c, s: sum(1 for x in _side(c) if x is not c and x.is_alive() and _share(x) < .6)),
+    "fallen_foes": ("for each enemy that's died in the fight", 5, lambda c, s: _dead(c)),
+    "empty": ("for each tenth of your main resource that you've spent", 9, lambda c, s: int((1 - _pool(c)) * 10)),
+    "wounds": ("for each tenth of your health that you've lost", 9, lambda c, s: int((1 - _share(c)) * 10)),
     "schools": ("for each kind of damage you've dealt in the fight", 5, lambda c, s: len(s.get("schools", ()))),
 }
 WHAT = {"dmg": ("You deal {n}% more damage", ""), "heal": ("You heal for {n}% more", ""), "taken": ("You take {n}% less damage", "")}
@@ -193,7 +216,7 @@ def words_together(fam, key, got):
     rows = [f"{'deal' if w == 'dmg' else 'heal for' if w == 'heal' else 'take'} {n}% {'more damage' if w == 'dmg' else 'more' if w == 'heal' else 'less damage'}" for w, n in got.items()]
     said = rows[0] if len(rows) == 1 else ", ".join(rows[:-1]) + " and " + rows[-1]
     if fam == "if":
-        return f"You {said} {IF[key][0]}." if not IF[key][0].startswith(("while", "in the", "after")) else f"{IF[key][0][0].upper()}{IF[key][0][1:]}, you {said}."
+        return f"You {said} {IF[key][0]}." if not IF[key][0].startswith(("while", "in the", "after", "until")) else f"{IF[key][0][0].upper()}{IF[key][0][1:]}, you {said}."
     n = PER[key][1]
     most = " and ".join(dict.fromkeys(f"{v * n}%" for v in got.values())) if len(set(got.values())) < 3 else None
     return f"{PER[key][0][0].upper()}{PER[key][0][1:]}, you {said}. This stacks up to {n} times."

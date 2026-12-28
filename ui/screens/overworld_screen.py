@@ -1267,6 +1267,7 @@ class OverworldScreen(BaseScreen):
         elif tab == "xp":
             self._diff_slider(screen, body, body.y + 100, "Experience from quests and kills", "experience",
                               RATES, current(), lambda v: ("xp", v), xp_label)
+            self._diff_extras(screen, body)
         else:
             self._diff_slider(screen, body, body.y + 56, "Monster health", "health", pd.STEPS, pd.get(tab, "health"),
                               lambda v, c=tab: ("diff", c, "health", v), pd.label)
@@ -1283,6 +1284,26 @@ class OverworldScreen(BaseScreen):
         self._diff_button(screen, done, "Done")
         self.difficulty_rects.append((reset, ("reset",)))
         self.difficulty_rects.append((done, ("close",)))
+
+    def _diff_extras(self, screen, body):
+        """Under the slider: what prestiges add, with its switch, and what this week adds (Kyle, 27 Dec 2026)."""
+        from ui import theme
+        from world import prestige as P, world_buff as WB
+        party = self.state_manager.get_party()
+        y, n = body.y + 200, int(getattr(party.player, "prestige_level", 0) or 0)
+        if n:
+            on = P.quicker(party)
+            box = pygame.Rect(body.x + 30, y, 18, 18)
+            pygame.draw.rect(screen, (20, 19, 23), box)
+            pygame.draw.rect(screen, theme.ACCENT if on else theme.FRAME_INNER, box, 1)
+            if on:
+                pygame.draw.rect(screen, theme.ACCENT, box.inflate(-8, -8))
+            gives = min(P.XP_MOST, P.XP_A_PRESTIGE * n)
+            self._diff_blit(screen, f"{gives}% more experience from everything, for prestige {n}", 16, theme.TEXT if on else (112, 106, 98), "bold", midleft=(box.right + 12, box.centery))
+            self.difficulty_rects.append((pygame.Rect(box.x - 4, box.y - 6, body.width - 60, 30), ("prestige_xp",)))
+        if WB.on(party):
+            w = WB.now()
+            self._diff_blit(screen, f"{w['name']}: {w['text']}", 15, (214, 180, 96), "italic", topleft=(body.x + 30, y + 40))
 
     def _diff_challenges(self, screen, body):
         """The challenges (world/challenges.py): two columns to switch on at level 1 and off whenever you like, and what the one under the mouse
@@ -1369,6 +1390,9 @@ class OverworldScreen(BaseScreen):
             self.difficulty_tab = action[1]
         elif kind in ("xp", "diff", "reset") and is_locked():
             self._notify("Your challenge sets the difficulty.", (230, 200, 120))
+        elif kind == "prestige_xp":
+            party.prestige_xp = not party.prestige_xp
+            self._notify("You learn faster for each time you've prestiged." if party.prestige_xp else "Prestiges don't give you more experience until you switch it back on.", (230, 200, 120))
         elif kind == "xp":
             from world.xp_rate import set_rate, label
             if set_rate(party, action[1]):
@@ -1588,7 +1612,7 @@ class OverworldScreen(BaseScreen):
 
     #: where the running food, drink and elixir buffs show: the badge strip, right of the encounter switch
     BUFF_CHIPS_X = 416
-    BUFF_CHIP_W = 128
+    BUFF_CHIP_W, WEEK_CHIP_W = 98, 108
     BUFF_SLOTS = (("food_buff", "Well fed"), ("drink_buff", "Refreshed"), ("guardian_buff", "Guardian"),
                   ("battle_buff", "Battle"), ("oil_buff", "Oil"), ("gadget_buff", "Gadget"))
 
@@ -1602,7 +1626,10 @@ class OverworldScreen(BaseScreen):
         if player is None:
             return
         x = self.BUFF_CHIPS_X
-        limit = 818                               # the right edge of the Drink button above
+        limit = 836                               # up to the Difficulty button
+        from world import world_buff as WB
+        week = self._render_week_chip(screen, x) if WB.on(self.state_manager.get_party()) else None
+        x += self.WEEK_CHIP_W + 6 if week else 0
         helper = getattr(self.state_manager, "icon_ui_helper", None)
         mouse = pygame.mouse.get_pos()
         for slot, word in self.BUFF_SLOTS:
@@ -1627,10 +1654,13 @@ class OverworldScreen(BaseScreen):
                     pass
             secs = max(0, int(left or 0))
             when = f"{secs // 60}m" if secs >= 60 else f"{secs}s"
-            self.renderer.draw_text(screen, word, (r.x + 38, r.y + 3), font_size=14, color=(220, 230, 210))
-            self.renderer.draw_text(screen, when, (r.x + 38, r.y + 19), font_size=14, color=(170, 180, 170))
+            self.renderer.draw_text(screen, word, (r.x + 36, r.y + 3), font_size=14, color=(220, 230, 210))
+            self.renderer.draw_text(screen, when, (r.x + 36, r.y + 19), font_size=14, color=(170, 180, 170))
             self.buff_chip_rects.append((r, slot, cons, secs))
             x += self.BUFF_CHIP_W + 6
+        if week and week.collidepoint(mouse):
+            w, d = WB.now(), WB.days_left()
+            self._chip_tip(screen, week, [w["name"], w["text"], f"{d} day{'s' if d != 1 else ''} left, and then {WB.after()['name'][0].lower() + WB.after()['name'][1:]}."])
         for r, slot, cons, secs in self.buff_chip_rects:
             if not r.collidepoint(mouse):
                 continue
@@ -1640,15 +1670,38 @@ class OverworldScreen(BaseScreen):
                      f"{secs // 60}m {secs % 60:02d}s left"]
             if len(party) > 1:
                 lines.append(f"Also on: {', '.join(others)}" if others else "Only on you")
-            lines = [l for l in lines if l]
-            font = self.renderer._get_font(font_size=15)
-            tw = max(font.size(l)[0] for l in lines) + 20
-            tip = pygame.Rect(min(r.x, SCREEN_WIDTH - tw - 8), r.y - 22 * len(lines) - 14, tw, 22 * len(lines) + 10)
-            pygame.draw.rect(screen, (20, 22, 30), tip, border_radius=6)
-            pygame.draw.rect(screen, (150, 150, 170), tip, 1, border_radius=6)
-            for i, l in enumerate(lines):
-                self.renderer.draw_text(screen, l, (tip.x + 10, tip.y + 6 + 22 * i), font_size=15,
-                                        color=(235, 225, 170) if i == 0 else (200, 205, 215))
+            self._chip_tip(screen, r, [l for l in lines if l])
+
+    def _chip_tip(self, screen, r, lines):
+        """What a chip says when the mouse is on it, above it."""
+        font = self.renderer._get_font(font_size=15)
+        tw = max(font.size(l)[0] for l in lines) + 20
+        tip = pygame.Rect(min(r.x, SCREEN_WIDTH - tw - 8), r.y - 22 * len(lines) - 14, tw, 22 * len(lines) + 10)
+        pygame.draw.rect(screen, (20, 22, 30), tip, border_radius=6)
+        pygame.draw.rect(screen, (150, 150, 170), tip, 1, border_radius=6)
+        for i, l in enumerate(lines):
+            self.renderer.draw_text(screen, l, (tip.x + 10, tip.y + 6 + 22 * i), font_size=15,
+                                    color=(235, 225, 170) if i == 0 else (200, 205, 215))
+
+    def _render_week_chip(self, screen, x):
+        """This week's world buff (world/world_buff.py), always first in the row."""
+        from pathlib import Path
+        from world import world_buff as WB
+        w = WB.now()
+        r = pygame.Rect(x, self.BADGE_Y, self.WEEK_CHIP_W, 38)
+        pygame.draw.rect(screen, (46, 38, 22), r, border_radius=8)
+        pygame.draw.rect(screen, (196, 160, 84), r, 1, border_radius=8)
+        art = self.__dict__.setdefault("_week_art", {})
+        if w["id"] not in art:
+            try:
+                art[w["id"]] = pygame.transform.smoothscale(pygame.image.load(str(Path(__file__).resolve().parents[2] / "assets" / "icons" / (w["icon"] + ".png"))).convert_alpha(), (28, 28))
+            except (pygame.error, OSError):
+                art[w["id"]] = None
+        if art[w["id"]] is not None:
+            screen.blit(art[w["id"]], (r.x + 5, r.y + 5))
+        self.renderer.draw_text(screen, w["word"], (r.x + 38, r.y + 3), font_size=14, color=(240, 220, 160))
+        self.renderer.draw_text(screen, f"+{w['pct']}% exp", (r.x + 38, r.y + 19), font_size=13, color=(206, 188, 140))
+        return r
 
     def _handle_tab_click(self, mouse_pos):
         """Dispatch a click against the right-edge tab column built in
@@ -3130,7 +3183,8 @@ class OverworldScreen(BaseScreen):
         self._render_talk_faces(screen, info_x, info_y)
         if self.talk_rects:
             info_y += 82
-        self._render_quest_tracker(screen, pygame.Rect(info_x, info_y, panel_w, 656 - info_y))
+        from world.town import get_town                         # the Home button's in that corner once you've a town
+        self._render_quest_tracker(screen, pygame.Rect(info_x, info_y, panel_w, (624 if get_town().founded else 656) - info_y))
 
         # NO TILE-COLOUR LEGEND HERE ANY MORE. Grass/Water/Stone/NPC/Portal/Boss swatches were a
         # key to the placeholder colours from before the world had art. Kyle, 10 Nov: "I think
@@ -3654,6 +3708,10 @@ class OverworldScreen(BaseScreen):
         from world import challenges
         party = self.state_manager.get_party()
         said = challenges.tick(party)
+        from world import world_buff
+        week = world_buff.fresh(party) if party is not None else None
+        if week:
+            self._notify(week, color=(240, 215, 160), duration=7.0)
         if said:
             self._notify(" ".join(said[:2]), color=(240, 200, 150), duration=6.0)
         if party is not None and party.player.level == 1 and self.__dict__.pop("offer_challenges", False):

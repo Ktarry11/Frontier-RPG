@@ -20,7 +20,7 @@ from functools import lru_cache
 from pathlib import Path
 
 PATH = Path(__file__).resolve().parent.parent / "data" / "prestige" / "constellation.json"
-POINTS_A_PRESTIGE = 5
+POINTS_A_PRESTIGE = 10            # 5 until 27 Dec 2026 (Kyle: "to make it better for people, lets do 10 prestige points as baseline")
 PROC_PREFIX = "star_proc_"
 REFUND_COPPER = 10000
 #: gate -> (what opens it, the short name)
@@ -43,7 +43,7 @@ def sky():
         near.setdefault(b, []).append(a)
     for a in d["landings"]:                              # any landing to any other, in a step
         near[a] += [b for b in d["landings"] if b != a]
-    return {"landings": d["landings"], "stars": {s["id"]: s for s in d["stars"]}, "near": near, "lines": d["lines"], "ring": d["ring"], "corridors": d["corridors"], "districts": d["districts"]}
+    return {"landings": d["landings"], "laws": d.get("laws") or {}, "stars": {s["id"]: s for s in d["stars"]}, "near": near, "lines": d["lines"], "ring": d["ring"], "corridors": d["corridors"], "districts": d["districts"]}
 
 
 def star(sid):
@@ -753,13 +753,3 @@ def refresh(character):
             hp = pet.current_health / max(1, pet.max_health)
             pet._apply_template_stats()
             pet.current_health = int(round(pet.max_health * hp))
-
-
-def totals(character):
-    """[(what, how much)] for the side of the screen: everything numeric that the stars add up to, in words."""
-    out = []
-    for k, v in sorted(effects(character).items()):
-        if k.startswith(("law_", "ability_")):
-            continue
-        out.append((k, v))
-    return out

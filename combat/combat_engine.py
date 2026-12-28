@@ -2610,7 +2610,8 @@ class CombatEngine:
         # multipliers claw part of the reduction back.
         from config import KILL_EXP_MULTIPLIER
         from world.xp_rate import current as player_xp_rate     # the player's own 0.5x-3x (Kyle, 18 Nov 2026)
-        return max(1, int(reward * KILL_EXP_MULTIPLIER * player_xp_rate()))
+        from world import world_buff                            # this week's (Kyle, 27 Dec 2026)
+        return max(1, int(reward * KILL_EXP_MULTIPLIER * player_xp_rate() * world_buff.times(world_buff.where(enemy))))
     
     def get_recent_log(self, count=5):
         """Get last N log entries."""

@@ -665,17 +665,44 @@ class SkillsScreen(BaseScreen):
         pic.set_alpha(120 if alone else 26)
         screen.blit(pic, pic.get_rect(center=(R.centerx, R.y + (300 if alone else 220))))
 
+    @staticmethod
+    def _without_a_spec(player):
+        from entities.proficiency import active_spec
+        return player.level >= 5 and bool(getattr(player, "talent_trees", None)) and active_spec(player) is None
+
+    def _spec_note(self, screen, R, player):
+        """Where the rest of their skills are, for somebody who hasn't got a spec yet (Kyle, 27 Dec 2026: "i dont have any actual spells like leviathan form or anything" ...
+        "oh i need to put points into a talent tree to get the skills?"). A few of each spec's, by name, so there's something to choose between."""
+        trees = player.talent_trees
+        from core.class_names import strip_class_prefix
+        firsts = []
+        for tid, tree in trees.items():
+            mine = sorted((a for a in player.ability_book.get_all_abilities() if a.ranks and tid in (getattr(a, "specs", None) or ()) and not getattr(a, "requires_talent", False)),
+                          key=lambda a: (a.ranks[0].get("level_req", 1), a.name))
+            if mine:
+                firsts.append(f"{strip_class_prefix(tree.spec_label, player.char_class)}: {', '.join(a.name for a in mine[:3])}")
+        y = R.y + 140
+        self._words(screen, "You haven't picked a spec yet.", (R.centerx, y), 16, INK_RED, bold=True, center=True)
+        self._words(screen, "Put talent points in a tree, and you'll learn its skills.", (R.centerx, y + 26), 14, INK, center=True)
+        if firsts:
+            self._words(screen, "The first of them come at level 10:", (R.centerx, y + 47), 14, INK, center=True)
+        for i, t in enumerate(firsts):
+            self._words(screen, t, (R.centerx, y + 78 + 24 * i), 14, INK_SOFT, center=True)
+
     def _right_leaf(self, screen, book, player):
         R = book.right
         self._rank_rects = []
         what = self.selected_ability
-        self._emblem(screen, R, player, what is None)
+        no_spec = self._without_a_spec(player)
+        self._emblem(screen, R, player, what is None and not no_spec)
         if what is None:
             self._words(screen, "Pick a spell to read about it.", (R.centerx, R.y + 4), 17, INK, center=True)
             for i, t in enumerate(("Drag one onto a bar, or click it and then a slot.", "Right-click a slot to empty it.",
                                    "The wheel turns the page.")):
                 self._words(screen, t, (R.centerx, R.y + 48 + i * 22), 14, INK_SOFT, center=True)
             _book.rule(screen, R.x + 90, R.right - 90, R.y + 36)
+            if no_spec:
+                self._spec_note(screen, R, player)
             return
         big = pygame.Rect(R.x + 4, R.y + 4, 60, 60)
         self._framed_icon(screen, what, big, self._is_later(player, what))

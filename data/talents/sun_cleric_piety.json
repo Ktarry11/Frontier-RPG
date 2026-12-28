@@ -562,7 +562,7 @@
     {
       "talent_id": "sun_cleric_piety_scalding_light",
       "name": "Scalding Light",
-      "description": "Increases the critical strike damage of your spells by 5% per point.",
+      "description": "Increases the critical strike damage of your spells by 15% per rank.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 2,
@@ -570,7 +570,7 @@
       "hex_x": 3,
       "hex_y": 6,
       "effects": {
-        "crit_damage_spell": 0.05
+        "crit_damage_spell": 0.15
       },
       "connected_to": [
         "sun_cleric_piety_horusath_blast"

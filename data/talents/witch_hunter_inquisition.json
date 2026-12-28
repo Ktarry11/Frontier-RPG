@@ -454,7 +454,7 @@
     {
       "talent_id": "witch_hunter_inquisition_duskwood_renegade",
       "name": "Duskwood Renegade",
-      "description": "Shadowblast deals 6% more damage.",
+      "description": "Increases Shadowblast damage by 5% per rank.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -462,7 +462,7 @@
       "hex_x": -2,
       "hex_y": 0,
       "effects": {
-        "ability_witch_hunter_shadowblast_damage": 0.02
+        "ability_witch_hunter_shadowblast_damage": 0.05
       },
       "connected_to": [
         "witch_hunter_inquisition_interrogator"

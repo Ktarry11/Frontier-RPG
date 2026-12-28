@@ -1025,7 +1025,8 @@ class Run:
             name = next(iter(self.clip["trash"]))
             m = _CM().spawn_creature(name, self.level)
             kill = m.get_exp_reward() * KILL_EXP_MULTIPLIER * xp_rate() if m is not None else 0
-            n = depth_exp(self.level, kill)
+            from world.world_buff import times as this_week
+            n = int(depth_exp(self.level, kill) * this_week("unmapped"))
             if n <= 0:
                 return []
             party.award_experience(n)

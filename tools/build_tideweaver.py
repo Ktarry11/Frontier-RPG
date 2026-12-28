@@ -74,7 +74,7 @@ def _shift(ranks, first_level):
 # Barnacle Skin and Hadal Collapse 16, Spring Tide 18 (after Spring Rain at 14, which gets the tide there).
 SKILLS = [
     ("attack", "Attack", "mage_attack", dict(tide="none", icon_id="ability_attack",
-                                             description="Strike the target with your weapon, dealing physical damage.")),
+                                             description="Swings your weapon at an enemy.")),
     # ---------------------------------------------------------------- shared, every spec
     ("saltlash", "Saltlash", "mage_frostbolt", dict(
         damage_school="frost", tide="rises", wave=True,
@@ -418,8 +418,14 @@ def build():
     tabs_path = ROOT / "data" / "spellbook_tabs_coa.json"
     tabs = json.loads(tabs_path.read_text(encoding="utf-8"))
     tabs["Tideweaver"] = {a["ability_id"]: ("core" if a["ability_id"] == "tideweaver_attack" else
-                                            (a["specs"][0] if a.get("specs") else "class")) for a in out}
+                                            (a["specs"][0] if a.get("specs") else SHARED_TABS.get(a["ability_id"][11:], "class"))) for a in out}
     tabs_path.write_text(json.dumps(tabs, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+#: which ribbon a shared skill goes under, by the spec it's nearest to (Kyle, 27 Dec 2026: "my sweet tideweaver doesnt split spells up? :(")
+SHARED_TABS = {k: "tideweaver_" + v for k, v in {
+    "saltlash": "tempest", "undertow": "tempest", "salt_in_the_wound": "abyss", "still_water": "abyss", "brinebreak": "abyss", "mending_current": "wellspring",
+    "ward_of_brine": "wellspring", "cleanse_the_blood": "wellspring", "drag_of_the_deep": "leviathan", "tidewater_shroud": "leviathan"}.items()}
 
 
 if __name__ == "__main__":

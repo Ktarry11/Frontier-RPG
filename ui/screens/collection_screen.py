@@ -526,7 +526,9 @@ class CollectionScreen(BaseScreen):
             text = f"{label} {n}/{total}"
             if font.size(text)[0] > tab_w - 20:
                 text = f"{label} {n}"       # "Achievements 274/1248" ran past its tab; the header has the score
-            self.renderer.draw_text_shadow(screen, text, (rect.centerx, rect.y + 27), font,
+            f = next((q for q in (font, self.renderer.bold(12), self.renderer.bold(11)) if q.size(text)[0] <= tab_w - 26), self.renderer.bold(10))
+            # below the arch and between the stitches, not across them (Kyle, 27 Dec 2026: "these should be dropped a bit")
+            self.renderer.draw_text_shadow(screen, text, (rect.centerx, rect.y + 34), f,
                                            color=(255, 244, 214) if on or rect.collidepoint(mouse) else kit.CREAM_DIM, center=True)
             self.tab_rects.append((rect, tab))
             x += tab_w + 4

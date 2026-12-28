@@ -7,7 +7,7 @@ import pygame
 
 SKY = Path(__file__).resolve().parent.parent / "assets/ui/sky"
 CELL = 400 / 15                 # how many of a class picture's units wide each figure's cell was drawn (docs/t1_finish_art_prompts.md)
-_raw, _kept, _where = {}, {}, None
+_raw, _kept, _where, _cross = {}, {}, None, {}
 
 
 def picture(name):
@@ -56,6 +56,30 @@ def figure(name, wide, angle, light):
         s.fill((v, v, v), special_flags=pygame.BLEND_RGB_MULT)
         _kept[key] = s
     return _kept[key]
+
+
+def crossing(what, long, turn, lit):
+    """A snake or a ladder or whatever it is, `long` pixels from its foot to its top. The art has 200 of its 3,200 units to spare at each end."""
+    long = max(8, int(long / 6) * 6)
+    key = (what, long, round(turn), lit)
+    if key not in _cross:
+        if len(_cross) > 24:                                       # they're big when you're close
+            _cross.clear()
+        raw = _raw.get("crossing " + what)
+        if raw is None:
+            p = SKY.parent / "crossings" / f"{what}.png"
+            if not p.exists():
+                return None
+            raw = _raw["crossing " + what] = pygame.image.load(str(p)).convert_alpha()
+        size = key[1] * 3200 / 2800 / raw.get_width()
+        s = pygame.transform.smoothscale(raw, (max(1, int(raw.get_width() * size)), max(1, int(raw.get_height() * size))))
+        over = s.copy()                                            # thin light gets lost when it's small, so it's laid down more than once
+        for _ in range(3 if long < 160 else 2 if long < 420 else 1 if long < 900 else 0):
+            s.blit(over, (0, 0))
+        if not lit:
+            s.fill((232, 235, 245, 205), special_flags=pygame.BLEND_RGBA_MULT)
+        _cross[key] = pygame.transform.rotozoom(s, key[2], 1.0)
+    return _cross[key]
 
 
 def medal(star_id, state, px):

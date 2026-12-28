@@ -172,7 +172,8 @@ def craft_xp(character, amount):
     p = party()
     if p is None or character is not p.player:
         return amount
-    n = xp(p, amount, "craft")
+    from world.world_buff import times as this_week
+    n = xp(p, int(round(amount * this_week("craft"))), "craft")
     if on("craft", p):                                              # or your companions would never get past level 1
         for m in _companions(p):
             m.gain_experience(n)

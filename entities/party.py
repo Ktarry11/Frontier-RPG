@@ -155,6 +155,8 @@ class Party:
         # Shared overflow storage, for the same reason the purse is shared - see entities/bank.py.
         # the player's own experience rate, 0.5x to 3x (world/xp_rate.py)
         self.xp_rate = 1.0
+        self.prestige_xp = True          # the experience prestiges give, which can be switched off (world/prestige.quicker)
+        self.buff_week = None            # the last week they were told about (world/world_buff.py)
         # the player's own monster health and damage per kind of place (world/player_difficulty.py)
         from world.player_difficulty import fresh as _fresh_difficulty
         self.difficulty = _fresh_difficulty()
@@ -461,6 +463,8 @@ class Party:
                      for m in [self.player] + self.all_recruits()},
             "copper": self.copper,
             "xp_rate": self.xp_rate,
+            "prestige_xp": self.prestige_xp,
+            "buff_week": self.buff_week,
             "difficulty": self.difficulty,
             "challenges": getattr(self, "challenges", None) or {},
             "bank": self.bank.to_dict(),
@@ -481,6 +485,7 @@ class Party:
         party = cls(player)
         from world.xp_rate import RATES, DEFAULT
         party.xp_rate = data.get("xp_rate", DEFAULT) if data.get("xp_rate", DEFAULT) in RATES else DEFAULT
+        party.prestige_xp, party.buff_week = bool(data.get("prestige_xp", True)), data.get("buff_week")
         from world.player_difficulty import clean as _clean_difficulty
         party.difficulty = _clean_difficulty(data.get("difficulty"))
         party.challenges = dict(data.get("challenges") or {})

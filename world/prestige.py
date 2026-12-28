@@ -19,7 +19,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-XP_A_PRESTIGE, XP_MOST = 10, 100
+XP_A_PRESTIGE, XP_MOST = 25, 150            # 10 and 100 until 27 Dec 2026 (Kyle: "25% more experience per prestige, up to 150% (can be toggled off if wished)")
 LEVEL, KILL_CAP, BEHIND = 60, 0.4, 3
 QUEST = "pr_look_down"
 #: quest files that a prestige leaves alone, besides Mulgore's story: friendships, dailies, trades, the town, and what teaches this
@@ -38,7 +38,16 @@ def taught():
     return q is not None and q.ever_done
 
 
+def quicker(party=None):
+    """Whether they want the experience that prestiges give (the Difficulty window's switch, Party.prestige_xp)."""
+    if party is None:
+        from world.player_difficulty import _PARTY as party
+    return bool(getattr(party, "prestige_xp", True))
+
+
 def xp_pct(character):
+    if not quicker():
+        return 0
     return min(XP_MOST, XP_A_PRESTIGE * int(getattr(character, "prestige_level", 0) or 0))
 
 
