@@ -10,7 +10,7 @@
 ## What's in the game
 | Part | Where |
 |---|---|
-| The sky: 17,774 stars, in a galaxy of six arms (27 Dec), with eight ways from one arm to the next. 31 classes, 100 specs, the lanes between classes, 62 shelves of abilities to borrow, 31 landings, 219 disciplines in the outer sky, 6 corridors, 6 comets, 24 keystones, the heart | Written in `tools/stars/`, built by `tools/build_constellation.py --write` into `data/prestige/constellation.json` |
+| The sky: 17,912 stars, in a galaxy of six arms (27 Dec), with eight ways from one arm to the next. 32 classes, 103 specs, the lanes between classes, 64 shelves of abilities to borrow, 32 landings, 219 disciplines in the outer sky, 6 corridors, 6 comets, 24 keystones, the heart | Written in `tools/stars/`, built by `tools/build_constellation.py --write` into `data/prestige/constellation.json` |
 | Buying, giving back, starting over, points, gates, borrowed abilities, second options, planning | `world/constellation.py` |
 | "Spend for Me" | `world/star_advice.py` |
 | The stars that change how a fight goes: 24 written by hand, and the families `if_` (35 conditions), `per_` (14 counts) and 15 more | `combat/laws.py` |

@@ -30,6 +30,8 @@ BUILDING = 5
 STONE_WORTH = 1.95
 #: up to this much harder at a full bar
 HELD_ANSWER = 0.30
+#: the talent Spills Over: how hard, next to an answer, and what it uses
+SPILL, SPILL_USES = 2.0, 60
 #: Force for a blow, and for one that takes more than 15% of his health
 STRUCK, STRUCK_HARD, HARD_BLOW = 8, 14, 0.15
 #: over this much Force he takes this much more
@@ -299,7 +301,15 @@ def after_enemy_action(engine, enemy, snap):
             if _has(m, "legionnaire_take_it_all"):
                 m._force_kept = min(KEPT_CAP * m.health, (getattr(m, "_force_kept", 0) or 0) + lost * KEPT)
             if in_payback(m) and enemy is not None and enemy.is_alive():
-                answer(engine, m, enemy)
+                fresh = _t(m, "legionnaire_fresh_temper") if getattr(m, "_force_fresh", False) else 0.0
+                m._force_fresh = False
+                answer(engine, m, enemy, 1.0 + fresh)
+                if random.random() < _t(m, "legionnaire_answer_twice"):
+                    answer(engine, m, enemy, what="a second blow coming back")
+                if level(m) >= 100 and _t(m, "legionnaire_spills_over"):
+                    for e in _foes(engine):
+                        answer(engine, m, e, SPILL, "all of it, spilling over")
+                    gain(m, -SPILL_USES, "spilled over", engine)
         elif spec == RAVAGER:
             if _drop(m, "legionnaire_waiting") is not None and enemy is not None and enemy.is_alive():
                 _land(engine, m, enemy, _rap(m) * 1.6 * (1.0 + _t(m, "legionnaire_counter_pct")), "physical", "Counterstroke")
@@ -450,6 +460,7 @@ def after_cast(engine, char, ability, target, before=None):
         for other in TEMPERS:
             if other != aid:
                 _drop(char, other)
+        char._force_fresh = True
         return
     if aid == "legionnaire_drum_the_shield":
         gain(char, 20 * (2 if getattr(char, "_force_restless", False) else 1) + _t(char, "legionnaire_drum_force"), "drumming", engine)
@@ -467,7 +478,7 @@ def after_cast(engine, char, ability, target, before=None):
                 if e.is_alive():
                     _mark(engine, char, e, t, d)
         char._force_kept = 0
-        gain(char, -level(char) + _t(char, "legionnaire_keeps_back"), "all of it", engine)
+        gain(char, -level(char), "all of it", engine)
     elif aid == "legionnaire_settle_up" and first[0] is not None:
         _settle(engine, char, first[0], first[1])
 
@@ -488,7 +499,10 @@ def after_cast(engine, char, ability, target, before=None):
             elif first[0].is_alive():
                 _land(engine, char, first[0], first[1] * (0.25 + _t(char, "legionnaire_carry_pct") * .5), "physical", "the follow-through")
         if aid in FINISHERS:
-            gain(char, -level(char) + _t(char, "legionnaire_finisher_keeps"), "", engine)
+            had = level(char)
+            gain(char, -had + _t(char, "legionnaire_finisher_keeps"), "", engine)
+            if _t(char, "legionnaire_kill_refund") and first[0] is not None and not first[0].is_alive():
+                gain(char, had - level(char), "and the next one", engine)
             turns = FOLLOW_TURNS + (1 if swing_force(char) == SWING_DW and char._offhand_weapon() is not None else 0) + int(_t(char, "legionnaire_longer_follow"))
             _put(char, "legionnaire_follow_through", "Follow-Through", turns + 1, char, {"all_ability_cost_pct": 1.0}, icon="legionnaire_swing_through")
 
@@ -504,6 +518,9 @@ def after_cast(engine, char, ability, target, before=None):
         _put(char, "legionnaire_draw", "Drawn Back", 4, char, {"damage_taken_pct": -0.10}, stacks=2, most=2, icon=aid)
     elif aid in THROWS and first[0] is not None:
         _throw(engine, char, aid, first[0], first[1])
+        if getattr(ability, "_last_crit", False) and _t(char, "legionnaire_rolls_on"):
+            _put(char, "legionnaire_draw", "Drawn Back", 4, char, {"damage_taken_pct": -0.10}, stacks=1, most=2, icon="legionnaire_draw_back")
+            gain(char, 20, "it keeps rolling", engine)
     elif aid == "legionnaire_the_long_throw":
         _drop(char, "legionnaire_draw")
     elif aid == "legionnaire_drop_the_sky":

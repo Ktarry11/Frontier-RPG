@@ -401,9 +401,9 @@
       "icon_id": "legionnaire_requital_arms_length"
     },
     {
-      "talent_id": "legionnaire_requital_never_moved_much",
-      "name": "Never Moved Much",
-      "description": "Unmoved's cooldown is 1 turn shorter per rank.",
+      "talent_id": "legionnaire_requital_fresh_temper",
+      "name": "Fresh Temper",
+      "description": "The first blow you give back after you change temper hits 25% harder per rank.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 2,
@@ -411,12 +411,12 @@
       "hex_x": 0.4,
       "hex_y": 4,
       "effects": {
-        "ability_legionnaire_unmoved_cooldown": 1
+        "legionnaire_fresh_temper": 0.25
       },
       "connected_to": [
         "legionnaire_requital_settled_scores"
       ],
-      "icon_id": "legionnaire_requital_never_moved_much"
+      "icon_id": "legionnaire_requital_fresh_temper"
     },
     {
       "talent_id": "legionnaire_requital_magic_or_not",
@@ -486,14 +486,14 @@
         "legionnaire_held_answer": 0.2
       },
       "connected_to": [
-        "legionnaire_requital_never_moved_much"
+        "legionnaire_requital_fresh_temper"
       ],
       "icon_id": "legionnaire_requital_holding_a_grudge"
     },
     {
-      "talent_id": "legionnaire_requital_something_kept_back",
-      "name": "Something Kept Back",
-      "description": "Everything You Gave Me leaves you 25 Force.",
+      "talent_id": "legionnaire_requital_spills_over",
+      "name": "Spills Over",
+      "description": "At 100 Force, the next blow you take spills over by itself: every enemy is hit twice as hard as you'd usually give back. It uses 60 Force.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -501,12 +501,12 @@
       "hex_x": 0.8,
       "hex_y": 6,
       "effects": {
-        "legionnaire_keeps_back": 25
+        "legionnaire_spills_over": 1
       },
       "connected_to": [
         "legionnaire_requital_magic_or_not"
       ],
-      "icon_id": "legionnaire_requital_something_kept_back"
+      "icon_id": "legionnaire_requital_spills_over"
     }
   ],
   "_source_note": "Built by tools/build_legionnaire_talents.py from claude/legionnaire_design.md. Values are for one rank."

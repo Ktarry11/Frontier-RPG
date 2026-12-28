@@ -473,9 +473,9 @@
       "icon_id": "legionnaire_ravager_keeps_on_going"
     },
     {
-      "talent_id": "legionnaire_ravager_end_of_the_argument",
-      "name": "End of the Argument",
-      "description": "Your finishers deal 10% more damage.",
+      "talent_id": "legionnaire_ravager_and_the_next_one",
+      "name": "And the Next One",
+      "description": "When a finisher kills its target, you get the Force you spent on it back.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -483,12 +483,12 @@
       "hex_x": 0.4,
       "hex_y": 6,
       "effects": {
-        "legionnaire_finisher_pct": 0.1
+        "legionnaire_kill_refund": 1
       },
       "connected_to": [
         "legionnaire_ravager_out_of_the_way"
       ],
-      "icon_id": "legionnaire_ravager_end_of_the_argument"
+      "icon_id": "legionnaire_ravager_and_the_next_one"
     },
     {
       "talent_id": "legionnaire_ravager_plate_and_all",

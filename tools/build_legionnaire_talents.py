@@ -48,12 +48,12 @@ REQUITAL = [
     ("settled_scores", "Settled Scores", 4, 3, 3, {P + "settle_pct": .08}, "What Settle Up sets off is 8% stronger per rank."),
     ("plenty_of_room", "Plenty of Room", 5, 0, 1, {P + "deep_breath": 1}, "You no longer take more damage above 75 Force."),
     ("arms_length", "Arm's Length", 5, 1, 3, {"damage_taken_pct": -.01}, "Reduces all damage you take by 1% per rank."),
-    ("never_moved_much", "Never Moved Much", 5, 2, 2, S("unmoved", "cooldown", 1), "Unmoved's cooldown is 1 turn shorter per rank."),
+    ("fresh_temper", "Fresh Temper", 5, 2, 2, {P + "fresh_temper": .25}, "The first blow you give back after you change temper hits 25% harder per rank."),
     ("magic_or_not", "Magic or Not", 5, 3, 3, {"magic_damage_taken_pct": -0.02}, "You take 2% less magic damage per rank."),
     ("the_last_word", "The Last Word", 6, 0, 1, A("last_word"), "Teaches The Last Word, which raises your maximum health by 30% for 3 turns."),
     ("room_for_everybody", "Room for Everybody", 6, 1, 1, {P + "less_thin": .10}, "What you give back is spread less thin over a crowd: about 10% more for each of four enemies."),
     ("holding_a_grudge", "Holding a Grudge", 6, 2, 1, {P + "held_answer": .20}, "At 100 Force, what you give back hits 20% harder still."),
-    ("something_kept_back", "Something Kept Back", 6, 3, 1, {P + "keeps_back": 25}, "Everything You Gave Me leaves you 25 Force."),
+    ("spills_over", "Spills Over", 6, 3, 1, {P + "spills_over": 1}, "At 100 Force, the next blow you take spills over by itself: every enemy is hit twice as hard as you'd usually give back. It uses 60 Force."),
 ]
 RAVAGER = [
     ("heavy_hands", "Heavy Handed", 0, 0, 3, {"physical_damage": .02}, "Increases your Physical damage by 2% per rank."),
@@ -82,7 +82,7 @@ RAVAGER = [
     ("nothing_new", "Nothing New", 5, 3, 3, {"damage_taken_pct": -.01}, "Reduces all damage you take by 1% per rank."),
     ("red_mist", "Red Mist", 6, 0, 1, A("red_mist"), "Teaches Red Mist, which raises your chance to strike critically by 20% for 3 turns."),
     ("keeps_on_going", "Keeps On Going", 6, 1, 1, {P + "longer_follow": 1}, "Your follow-through lasts 1 turn longer."),
-    ("end_of_the_argument", "End of the Argument", 6, 2, 1, {P + "finisher_pct": .10}, "Your finishers deal 10% more damage."),
+    ("and_the_next_one", "And the Next One", 6, 2, 1, {P + "kill_refund": 1}, "When a finisher kills its target, you get the Force you spent on it back."),
     ("plate_and_all", "Plate and All", 6, 3, 1, {P + "armor_ap": .02}, "You gain Attack Power equal to another 2% of the armor on your gear."),
 ]
 CATACLYSM = [
@@ -113,7 +113,7 @@ CATACLYSM = [
     ("the_eye_of_it", "The Eye of It", 6, 0, 1, A("eye_of_it"), "Teaches The Eye of It. For 3 turns your turns come sooner and you deal 5% more damage."),
     ("no_time_to_draw", "No Time to Draw", 6, 1, 1, {P + "quick_ground": 1}, "Your throws change the ground even when you haven't drawn back."),
     ("still_smoking", "Still Smoking", 6, 2, 1, {P + "ground_stays": 1}, "Drop the Sky no longer uses up the ground."),
-    ("the_whole_weight", "The Whole Weight", 6, 3, 1, {P + "armor_ap": .02}, "You gain Attack Power equal to another 2% of the armor on your gear."),
+    ("keeps_rolling", "It Keeps Rolling", 6, 3, 1, {P + "rolls_on": 1}, "When a throw strikes critically, you're drawn back once for the next one and get 20 Force."),
 ]
 TREES = [("legionnaire_requital", "Requital", REQUITAL, "The tank. Everything you do to him, you get back. He picks what it comes back as: fire, frost, storm or stone."),
          ("legionnaire_ravager", "Ravager", RAVAGER, "Melee. He makes his own force and puts all of it into one blow, and then the follow-through takes the next one along."),

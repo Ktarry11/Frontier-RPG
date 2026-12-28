@@ -491,9 +491,9 @@
       "icon_id": "legionnaire_cataclysm_still_smoking"
     },
     {
-      "talent_id": "legionnaire_cataclysm_the_whole_weight",
-      "name": "The Whole Weight",
-      "description": "You gain Attack Power equal to another 2% of the armor on your gear.",
+      "talent_id": "legionnaire_cataclysm_keeps_rolling",
+      "name": "It Keeps Rolling",
+      "description": "When a throw strikes critically, you're drawn back once for the next one and get 20 Force.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -501,12 +501,12 @@
       "hex_x": 0.8,
       "hex_y": 6,
       "effects": {
-        "legionnaire_armor_ap": 0.02
+        "legionnaire_rolls_on": 1
       },
       "connected_to": [
         "legionnaire_cataclysm_plate_at_the_back"
       ],
-      "icon_id": "legionnaire_cataclysm_the_whole_weight"
+      "icon_id": "legionnaire_cataclysm_keeps_rolling"
     }
   ],
   "_source_note": "Built by tools/build_legionnaire_talents.py from claude/legionnaire_design.md. Values are for one rank."

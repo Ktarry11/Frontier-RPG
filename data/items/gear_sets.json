@@ -20237,7 +20237,7 @@
    },
    "variants": {
     "melee": {
-     "label": "Ravager / Cataclysm",
+     "label": "Ravager",
      "profile": "melee_str",
      "pieces": {
       "head": {
@@ -20447,6 +20447,112 @@
        }
       }
      }
+    },
+    "ranged": {
+     "label": "Cataclysm",
+     "profile": "melee_str",
+     "pieces": {
+      "head": {
+       "name": "Long Road Casque",
+       "primary_stats": {
+        "strength": 20,
+        "stamina": 14
+       },
+       "secondary_stats": {
+        "attack_power": 8,
+        "hit_rating": 10
+       }
+      },
+      "shoulder": {
+       "name": "Long Road Spaulders",
+       "primary_stats": {
+        "strength": 15,
+        "stamina": 12
+       },
+       "secondary_stats": {
+        "attack_power": 7,
+        "hit_rating": 10
+       }
+      },
+      "chest": {
+       "name": "Long Road Cuirass",
+       "primary_stats": {
+        "strength": 24,
+        "stamina": 18
+       },
+       "secondary_stats": {
+        "attack_power": 11,
+        "hit_rating": 11
+       }
+      },
+      "wrist": {
+       "name": "Long Road Wristplates",
+       "primary_stats": {
+        "strength": 11,
+        "stamina": 8
+       },
+       "secondary_stats": {
+        "attack_power": 5,
+        "hit_rating": 10
+       }
+      },
+      "hands": {
+       "name": "Long Road Grips",
+       "primary_stats": {
+        "strength": 14,
+        "stamina": 11
+       },
+       "secondary_stats": {
+        "attack_power": 6,
+        "hit_rating": 10
+       }
+      },
+      "waist": {
+       "name": "Long Road Warbelt",
+       "primary_stats": {
+        "strength": 11,
+        "stamina": 8
+       },
+       "secondary_stats": {
+        "attack_power": 5,
+        "hit_rating": 10
+       }
+      },
+      "legs": {
+       "name": "Long Road Cuisses",
+       "primary_stats": {
+        "strength": 18,
+        "stamina": 13
+       },
+       "secondary_stats": {
+        "attack_power": 8,
+        "hit_rating": 10
+       }
+      },
+      "feet": {
+       "name": "Long Road Treads",
+       "primary_stats": {
+        "strength": 14,
+        "stamina": 11
+       },
+       "secondary_stats": {
+        "attack_power": 6,
+        "hit_rating": 10
+       }
+      }
+     },
+     "bonuses": {
+      "2": {
+       "stats": {
+        "strength": 30
+       }
+      },
+      "4": {
+       "stats": {
+        "attack_power": 40
+       }
+      }
+     }
     }
    }
   },
@@ -20607,18 +20713,9 @@
        }
       },
       "6": {
-       "text": "Each block has a 25% chance to make your next Borrowed Blow deal 40% more.",
-       "proc": {
-        "trigger": "on_block",
-        "chance": 25,
-        "icd": 1,
-        "empower": {
-         "abilities": [
-          "legionnaire_borrowed_blow"
-         ],
-         "label": "Borrowed Blow",
-         "damage_pct": 0.4
-        }
+       "text": "You have a 15% chance to hit back twice.",
+       "effects": {
+        "legionnaire_answer_twice": 0.15
        }
       }
      }
@@ -20696,13 +20793,16 @@
      },
      "bonuses": {
       "2": {
-       "text": "Your critical strikes have a 25% chance to refund 15% of that ability's cost.",
+       "text": "Your critical strikes have a 25% chance to give 10 Force.",
        "proc": {
         "trigger": "on_damage_cast",
         "chance": 25,
         "icd": 0,
         "crit_only": true,
-        "refund_cost_pct": 0.15
+        "grant_resource": {
+         "resource": "force",
+         "amount": 10
+        }
        }
       },
       "4": {

@@ -64990,6 +64990,23 @@
       "needs_art": false
     },
     {
+      "id": "heirloom_mace_1h_str",
+      "name": "Bloodied Warbringer's Mace",
+      "kind": "heirloom",
+      "price": 1500000,
+      "rarity": "uncommon",
+      "blurb": "An heirloom with strength. It levels with whoever wields it and gives the whole party +10% experience while the leader wields it.",
+      "effect": {
+        "heirloom_slot": "one_hand",
+        "weapon_type": "mace_1h",
+        "family": "str",
+        "xp_pct": 10
+      },
+      "icon_id": "col_heirloom_two_hand",
+      "art": "col_heirloom_mace_1h_str",
+      "needs_art": false
+    },
+    {
       "id": "heirloom_mace_1h_tank",
       "name": "Battle-Worn Bulwark's Mace",
       "kind": "heirloom",
@@ -65089,6 +65106,23 @@
       },
       "icon_id": "col_heirloom_shield",
       "art": "col_heirloom_shield_agi",
+      "needs_art": false
+    },
+    {
+      "id": "heirloom_shield_str",
+      "name": "Bloodied Warbringer's Shield",
+      "kind": "heirloom",
+      "price": 1500000,
+      "rarity": "uncommon",
+      "blurb": "An heirloom with strength. It levels with whoever wields it and gives the whole party +10% experience while the leader wields it.",
+      "effect": {
+        "heirloom_slot": "off_hand",
+        "weapon_type": "shield",
+        "family": "str",
+        "xp_pct": 10
+      },
+      "icon_id": "col_heirloom_shield",
+      "art": "col_heirloom_shield_str",
       "needs_art": false
     },
     {
