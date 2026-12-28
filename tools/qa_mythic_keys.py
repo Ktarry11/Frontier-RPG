@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Mythic +1 to +4 (world/mythic.py) and raising mythic gear with Frontier Crowns (world/mythic_raise.py): what opens what, what it pays, what a save keeps, and that the door and the Upgrade tab draw it.
+"""Mythic +1 to +10 (world/mythic.py) and raising mythic gear with Frontier Crowns (world/mythic_raise.py): what opens what, what it pays, what a save keeps, and that the door and the Upgrade tab draw it.
 
     PYTHONPATH=. python3 tools/qa_mythic_keys.py
 """
@@ -32,7 +32,21 @@ def main():
     runs = [d for d in atlas.catalogue() if d.get("mythic")]
     plain = next(d for d in runs if not prestige_of(d["run"]))
     late = next(d for d in runs if prestige_of(d["run"]))
-    check([M.PLUS_ITEM_LEVEL[k] for k in (1, 2, 3, 4)] == [76, 78, 80, 82], "the keys' item levels aren't 76, 78, 80 and 82")
+    check([M.PLUS_ITEM_LEVEL[k] for k in range(1, 11)] == list(range(76, 95, 2)), "the keys' item levels aren't 76 to 94, two at a time")
+    # past +4 waits for the Fallen Bluff on Unbound (Kyle, 28 Dec 2026)
+    from world import raid_tiers as T
+    from world.zone_gates import _THUNVALD
+    check(M.max_key(plain["run"]) == M.max_key(late["run"]) == 4 and "Unbound" in M.what_opens_more(), "the keys past +4 are open before the raid's been beaten")
+    tm.mythic_keys = {plain["run"]: 4}
+    check(M.open_keys(plain["run"])[-1] == 4, "a +5's on offer before the raid's been beaten")
+    tm.mythic_locks, tm.heroic_run, tm.mythic_run = {}, None, None
+    atlas.record().note_killed(M.final_boss(plain["run"]), heroic=True)
+    ok, _m = M.start(plain["run"], 0, key=4)
+    said = M.beaten(plain["mythic"][-1], M.WINGS[plain["run"]]["zone"])
+    check(ok and said and "Unbound" in said, f"beating the last early key doesn't say what opens more: {said}")
+    T.note_beaten(*_THUNVALD)
+    check(M.open_keys(plain["run"])[-1] == 5 and M.max_key(late["run"]) == 10, "beating the raid didn't open +5")
+    tm.heroic_run = tm.mythic_run = None
     row, last = table().get("mythic_plus") or {}, (1.0, 1.0)
     for k in range(1, M.MAX_KEY + 1):
         b = (row.get(str(k)) or {}).get("boss") or {}
@@ -63,6 +77,9 @@ def main():
         check(M.beaten(d["mythic"][-1], run) and M.cleared(run) == M.MAX_KEY, f"{run}: an easier key took the best one away")
         tm.heroic_run = tm.mythic_run = None
         check(M.key_level(run) == base, f"{run}: the key outlived the run")
+    # the player picks: a key that's been beaten anywhere is on offer everywhere, and nothing past it
+    tm.mythic_keys = {plain["run"]: 3}
+    check(M.open_keys(late["run"]) == [1, 2, 3] and M.open_keys(plain["run"]) == [0, 1, 2, 3, 4], f"after a +3 the doors offer {M.open_keys(late['run'])} and {M.open_keys(plain['run'])}")
     # a friend's key
     tm.mythic_keys, tm.mythic_locks = {}, {}
     check(M.start(plain["run"], 0, key=3, joining=True)[0], "you can't join a friend's +3")
@@ -82,11 +99,11 @@ def main():
     fresh = get_fixed_boss_loot_all(boss, heroic_ilvl=82)
     tm.mythic_keys = {}
     check(MR.can_be_raised(item) and "Mythic +1" in (MR.why_not(c, item) or ""), "a 73 could be raised with no key beaten")
-    tm.mythic_keys = {plain["run"]: 4}
+    tm.mythic_keys = {plain["run"]: M.MAX_KEY}
     check("Frontier Crowns" in (MR.why_not(c, item) or ""), "it could be raised with no Crowns")
     from world.gathering_manager import get_gathering_node_manager
     pay = get_gathering_node_manager().make_material_instance(M.CROWN)
-    pay.quantity = 400
+    pay.quantity = 900
     c.add_material(pay)
     before, levels = dict(item.primary_stats), []
     while MR.can_be_raised(item):
@@ -94,13 +111,13 @@ def main():
         if not check(ok, f"raising it failed: {msg}"):
             break
         levels.append(item.item_level)
-    check(levels == [76, 78, 80, 82], f"it went {levels}")
+    check(levels == list(range(76, 95, 2)), f"it went {levels}")
     check(all(item.primary_stats[k] >= v for k, v in before.items()) and (not before or sum(item.primary_stats.values()) > sum(before.values())), "its numbers didn't grow")
     twin = next((i for i in fresh if i.name == item.name), None)
     if twin is not None:
         for k, v in twin.primary_stats.items():
-            check(abs(item.primary_stats.get(k, 0) - v) <= max(2, v * .06), f"{item.name} raised to 82 has {item.primary_stats.get(k)} {k}, and one that drops at 82 has {v}")
-    check(c.get_material_quantity(M.CROWN) < 400, "it was free")
+            check(abs(item.primary_stats.get(k, 0) - v) <= max(2, v * .06), f"{item.name} raised to the top has {item.primary_stats.get(k)} {k}, and one that drops there has {v}")
+    check(c.get_material_quantity(M.CROWN) < 900, "it was free")
 
     screens(tm, plain, item, c)
 
@@ -124,10 +141,11 @@ def screens(tm, d, item, c):
     ow = OverworldScreen(sm)
     ow._travel_manager = lambda: tm
     ow.heroic_door = (run, 5, 5)
+    tm.mythic_key = 1
     ow._render_heroic_door(screen)
     picks = [p for _r, p in ow.heroic_door_rects]
-    check(("key", -1) in picks and ("key", 1) not in picks and ow._key_picked(run, tm) == 3, f"the door doesn't offer the highest key first: {picks}")
-    ow._turn_key(-1)
+    check(("key", -1) in picks and ("key", 1) in picks and ow._key_picked(run, tm) == 1, f"the door doesn't start at the key that you last ran: {picks}, {ow._key_picked(run, tm)}")
+    ow._turn_key(1)
     check(ow._key_picked(run, tm) == 2, "the door's key doesn't turn")
     ow._turn_key(-9)
     check(ow._key_picked(run, tm) == M.base_key(run), "the door's key goes below the lowest")

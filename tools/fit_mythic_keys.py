@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Fit Mythic +2, +3 and +4 (world/mythic.PLUS_ITEM_LEVEL) -> the "mythic_plus" rows of data/balance/monster_difficulty.json.
+"""Fit Mythic +2 to +10 (world/mythic.PLUS_ITEM_LEVEL) -> the "mythic_plus" rows of data/balance/monster_difficulty.json.
 
     PYTHONPATH=.:tools python3 tools/fit_mythic_keys.py [--keys 2,3,4] [--sample 36] [--report]
 
 Every boss has already been fitted to the same win rate at one level (tools/sim_mythic.py), so a key's one row for everybody. Kyle, 26 Dec 2026: "balance higher raid with the assumption of prestige", and keys sit between the raids' difficulties, so each is fought by a
 party in the gear of the key below it, with this many points in stars spent:
 
-    +2  76s, 25 points      +3  78s, 35 points      +4  80s, 44 points
+    +2  76s, 25 points      +3  78s, 35 points      +4  80s, 44 points      and from +5 (82s, 52 points) on, two levels and eight points a key (28 Dec 2026)
 
 A careful party's to win about seven in ten, in as many actions as it takes at +1.
 """
@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(ROOT), str(ROOT / "tools")]
 
 FILE = ROOT / "data/balance/monster_difficulty.json"
-PARTY = {1: (73, 0), 2: (76, 25), 3: (78, 35), 4: (80, 44)}
+PARTY = {1: (73, 0), 2: (76, 25), 3: (78, 35), 4: (80, 44), 5: (82, 52), 6: (84, 60), 7: (86, 68), 8: (88, 76), 9: (90, 84), 10: (92, 92)}
 WIN = 0.7
 
 

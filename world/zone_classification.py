@@ -168,6 +168,8 @@ DUNGEONS = [
 ]
 from world.homebrew_zones import dungeons as _homebrew  # noqa: E402  (the homebrew levelling zones' dungeons, 24 Dec 2026)
 DUNGEONS += _homebrew()
+from world.mythic import WING_ZONES as _WINGS  # noqa: E402  (every mythic wing is a floor of its dungeon, so none can be left off by hand)
+DUNGEONS += [z for z in _WINGS if z not in DUNGEONS]
 # Drywhisker Deeps has fixed packs too, but it's the kobolds' MINE with its own ore pool, so like Azurelode
 # Mine it stays off this list and keeps its ore.
 

@@ -18,9 +18,11 @@ ITEM_LEVEL, TRASH_ITEM_LEVEL = 73, 70
 #: plain mythic: its mythic is a +1. {key level: item level}; how much stronger a key level is, is monster_difficulty.json's "mythic_plus", and
 #: the same row is what any other dungeon's +1 will use when keys come
 #: KEYS PAST +1. Kyle, 26 Dec 2026: "So maybe +2 is ilvl 78 and +3 is ilvl 80, and +4 is ilvl82. So then mythics will fall just short of end game raids", and "maybe push mythics to +4".
-#: Beat the last boss of a dungeon's wing at one level and the next one opens there. The rest of the system (past +4) waits for Tier 1.5
-PLUS_ITEM_LEVEL = {1: 76, 2: 78, 3: 80, 4: 82}
-MAX_KEY = max(PLUS_ITEM_LEVEL)
+#: Beat the last boss of a dungeon's wing at one level and the next one opens there, and that key can be picked in every dungeon. 
+#: ONE LADDER FOR THE WHOLE GAME (Kyle, 28 Dec 2026): a key number means the same item level everywhere. Thunvald's dungeons start at +6, as the prestige ones start at
+#: +1, and "open older Dungeons and allow them to stay up to date with T2 Dungeons after Unbound cairne is killed": they stop at EARLY_KEY until then (max_key)
+PLUS_ITEM_LEVEL = {1: 76, 2: 78, 3: 80, 4: 82, 5: 84, 6: 86, 7: 88, 8: 90, 9: 92, 10: 94}
+MAX_KEY, EARLY_KEY, THUNVALD_KEY = max(PLUS_ITEM_LEVEL), 4, 6
 LEVELS = (ITEM_LEVEL, *PLUS_ITEM_LEVEL.values())
 CROWNS_PER_BOSS = 5
 CROWN = "frontier_crown"
@@ -373,6 +375,19 @@ WINGS = {
     "The Tide-Spire": dict(zone="The Tide-Spire: The Harbor Book", art=("dungeon_props/gothic_gate", "cave_entrances/ent_exit_tower_door"), how="door",
         shut="There's a seam in the pale stone here, as straight as a rule, and the spirals run right across it. They're lit. If you put your ear to it, there's somebody reading out loud.",
         opened="The stone's swung in. There's blue light going round, and round, and the kelp's all leaning the same way."),
+    # ---------------------------------------------------------------- Thunvald's (28 Dec 2026)
+    "The Upturned Keel": dict(zone="The Upturned Keel: The Crow's Nest", art=("undercity/props/uc_floor_grate", "cave_entrances/ent_door_engine_hatch"), how="hole",
+        shut="It's a hatch, at the foot of the mast, and there's rope wound round the handle. You can hear somebody on the other side of it. He's a long way down, and he's shouting.",
+        opened="The rope's come off the hatch. There's a cold wind blowing up out of it, and it's daylight down there."),
+    "The Hollow Reeve": dict(zone="The Hollow Reeve: The Right-Hand Pocket", art=("dungeon_props/bbc_rubble", "cave_entrances/ent_door_stairs_down"), how="rockslide",
+        shut="There's a long slit in the stone here, just under his belt, with a row of neat little stitches down each side of it. It's been filled in, and in some hurry.",
+        opened="The filling's fallen out of it. It's only a pocket, and it's dark, and it goes down farther than you can see."),
+    "The Tithe Barn": dict(zone="The Tithe Barn: The Tenth Part", art=("dungeon_props/gothic_gate", "cave_entrances/ent_exit_tower_door"), how="door",
+        shut="It's a good plain door, with ten locks on it. There's a slot at the bottom for you to put things in. It says 'ONE IN TEN' over the top, in white paint.",
+        opened="Nine of the locks are undone, and the tenth's gone. Somebody inside is saying numbers under his breath."),
+    "The Ninth Mill": dict(zone="The Ninth Mill: The Old Pair", art=("dungeon_props/bbc_rubble", "cave_entrances/ent_exit_stone_stairs"), how="rockslide",
+        shut="There's a heap of old broken millstones piled against the wall. They're all shaking, very slightly, and all in time.",
+        opened="The heap's come down, and there's a stair. It's dusty, and the dust's moving, a bit at a time, round to the left."),
 }
 WING_ZONES = {w["zone"]: run for run, w in WINGS.items()}
 
@@ -407,9 +422,31 @@ def run_of_wing(zone_name):
 
 
 def base_key(zone_name):
-    """The lowest key level that this dungeon's mythic runs at: 0, or 1 behind a prestige."""
+    """The lowest key level that this dungeon's mythic runs at: 0, 1 behind a prestige, or 6 in Thunvald."""
     from world.heroic import prestige_of
+    from world.zone_gates import ZONE_NEEDS_RAID
+    if zone_name in ZONE_NEEDS_RAID or run_of_wing(zone_name) in ZONE_NEEDS_RAID:
+        return THUNVALD_KEY
     return 1 if prestige_of(zone_name) else 0
+
+
+def past_early():
+    """Has the raid that opens the keys past +4 been beaten? (The Fallen Bluff on Unbound, the same one that opens Thunvald.)"""
+    from world import raid_tiers
+    from world.zone_gates import _THUNVALD
+    return raid_tiers.beaten(*_THUNVALD)
+
+
+def max_key(run):
+    """The highest key that this dungeon can have today."""
+    return MAX_KEY if base_key(run) >= THUNVALD_KEY or past_early() else EARLY_KEY
+
+
+def what_opens_more():
+    """What stands between you and the keys past +4, in a few words."""
+    from world import raid, raid_tiers
+    from world.zone_gates import _THUNVALD
+    return f"Beat {(raid.get(_THUNVALD[0]) or {}).get('name', 'the raid')} on {raid_tiers.name(_THUNVALD[1])} to open Mythic +{EARLY_KEY + 1} to +{MAX_KEY}."
 
 
 def key_level(zone_name):
@@ -432,9 +469,10 @@ def cleared(run, tm=None):
 
 
 def open_keys(run, tm=None):
-    """The key levels that the door offers: the lowest, and then one past the best that's been beaten here."""
+    """The key levels that the door offers, and the player picks: every one from the lowest up to one past the best that's been beaten here, or up to the best that's been beaten
+    anywhere, so that nobody has to climb the whole ladder again in every dungeon."""
     base = base_key(run)
-    return list(range(base, max(base, min(MAX_KEY, cleared(run, tm) + 1)) + 1))
+    return list(range(base, max(base, min(max_key(run), max(cleared(run, tm) + 1, highest_key(tm)))) + 1))
 
 
 def highest_key(tm=None):
@@ -456,9 +494,11 @@ def beaten(boss, zone_name, tm=None):
         keys = tm.mythic_keys = {}
     before = highest_key(tm)
     keys[run] = max(k, int(keys.get(run, -1)))
+    more = f" Crowns can raise your mythic gear to item level {PLUS_ITEM_LEVEL[k]} now." if k > before else ""
     if k >= MAX_KEY:
         return f"You've beaten {run} on Mythic +{k}. That's as high as the keys go."
-    more = f" Crowns can raise your mythic gear to item level {PLUS_ITEM_LEVEL[k]} now." if k > before else ""
+    if k >= max_key(run):
+        return f"You've beaten {run} on Mythic +{k}.{more} {what_opens_more()}"
     return f"Mythic +{k + 1} is open in {run}.{more}"
 
 
@@ -527,7 +567,7 @@ def start(run, clock, tm=None, key=None, joining=False):
     keys = open_keys(run, tm)
     key = keys[0] if key is None else int(key)
     if key not in keys and not (joining and base_key(run) <= key <= MAX_KEY):
-        return False, f"Beat {run} on {label(run, key - 1)} to open {label(run, key)}."
+        return False, f"Beat {run} on {label(run, max(base_key(run), key - 1))} to open {label(run, key)}."
     tm.mythic_key = key
     if getattr(tm, "mythic_locks", None) is None:
         tm.mythic_locks = {}

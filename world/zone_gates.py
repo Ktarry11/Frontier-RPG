@@ -83,6 +83,8 @@ ZONE_NEEDS_RAID = {z: _THUNVALD for z in (
     "Nordglim", "The Unlit", "Under the Drum", "Old Hibbe's Sleep",          # docs/nordglim_brief.md
     "Isbrodd", "The Last Hut", "The Ice Chimney", "The Nest Under the Ledge",          # docs/isbrodd_brief.md
     "Dypnatt", "Under the Dropped Stitch", "The King's Side of the Loft", "Inside the Hollow Root",          # docs/dypnatt_brief.md
+    # the mythic wings (docs/mythic_design.md)
+    "The Upturned Keel: The Crow's Nest", "The Hollow Reeve: The Right-Hand Pocket", "The Tithe Barn: The Tenth Part", "The Ninth Mill: The Old Pair",
 )}
 #: what each of the ways in looks like until then
 _RAID_REFUSALS = {

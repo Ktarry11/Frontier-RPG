@@ -3432,11 +3432,11 @@ class OverworldScreen(BaseScreen):
         self.zone_manager.transition_to_zone(dest[0], dest[1], dest[2])
 
     def _key_picked(self, run, tm):
-        """The key level that the door's set to: the highest that's open, until somebody turns it down (world/mythic.open_keys)."""
+        """The key level that the door's set to: whatever you last ran, until you turn it up or down (Kyle, 28 Dec 2026: "Let plays pick their m+. Don't keep forcing them higher and higher")."""
         from world import mythic
         keys = mythic.open_keys(run, tm)
         was = self.__dict__.get("_door_key") or (None, None)
-        return was[1] if was[0] == run and was[1] in keys else keys[-1]
+        return was[1] if was[0] == run and was[1] in keys else max(keys[0], min(keys[-1], int(getattr(tm, "mythic_key", 0) or 0)))
 
     def _turn_key(self, by):
         from world import mythic
@@ -3473,7 +3473,9 @@ class OverworldScreen(BaseScreen):
             no = mythic.why_not(zone, clock, tm)
             affixes = mythic.todays(clock)
             keys, key = mythic.open_keys(zone, tm), self._key_picked(zone, tm)
-            nxt = f" Beat its wing to open {mythic.label(zone, key + 1)}." if key == keys[-1] and key < mythic.MAX_KEY else ""
+            nxt = f" Beat its wing to open {mythic.label(zone, key + 1)}." if key == keys[-1] and key < mythic.max_key(zone) else ""
+            if not nxt and key == mythic.EARLY_KEY and mythic.max_key(zone) == key and mythic.cleared(zone, tm) >= key:
+                nxt = " " + mythic.what_opens_more()
             rows.append(("mythic", f"{mythic.label(zone, key)} (M)", no or f"Stronger than heroic, with a wing and two bosses that aren't there otherwise. Bosses drop "
                          f"item level {mythic.item_level_for(zone, key)} and {mythic.crowns_for(key)} Frontier Crowns. Once a day.{nxt}", not no))
         if self._timewalk_offered():
