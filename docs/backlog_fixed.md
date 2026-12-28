@@ -8,6 +8,9 @@ seems broken again, the guard named beside it is the first place to look.
 Secrets stay counts and names only here too.
 
 
+## 28 Dec 2026 (morning)
+- **The Constellation's paths are easy to see now.** A friend of Kyle's: "they can be difficult to see. Some of the paths vanish due to the coloring". Every path and small star has a dark edge under it, the colors are a good deal brighter (what you could take next is the brightest, after what's lit), and the names are drawn over the paths. `ui/screens/constellation_screen.py`, PATHS.
+
 ## 28 Dec 2026 (overnight: the four far countries)
 
 - **The marks quartermasters had Thunvald's heroic drops for sale while it was locked.** Anybody could've bought them. A shelf leaves out what's from somewhere that you can't go yet now, and that goes for the dungeons behind a prestige too (`world/vendor_stock.not_yet`). `tools/qa_thunvald_gate.py` checks every shop.

@@ -29,6 +29,10 @@ VIEW = pygame.Rect(268, 0, SCREEN_WIDTH - 268, SCREEN_HEIGHT)
 NEAR, FAR = 1.15, 0.0248
 REACH = 13500                       # how far out the sky goes
 WHOLE = 0.0262
+#: a path's color: what isn't open yet, what is, what you could take next, what you've planned and what's lit. PATH_EDGE is the dark that goes under all of them
+PATHS = {"shut": (146, 152, 196), "open": (150, 176, 240), "next": (226, 236, 255), "plan": (90, 176, 255), "lit": (255, 224, 146)}
+PATH_ORDER = tuple(PATHS)
+PATH_EDGE = (5, 8, 24)
 #: the color of the glow down each arm of the spiral
 ARM_GLOW = [(26, 40, 84), (62, 30, 74), (18, 60, 66), (78, 44, 30), (44, 34, 90), (24, 66, 48)]
 GOLD, WHITE, GREY, GREEN, RED, BLUE = (240, 208, 130), (232, 236, 246), (150, 164, 196), (130, 226, 150), (238, 140, 126), (140, 184, 255)
@@ -718,7 +722,7 @@ class ConstellationScreen(BaseScreen):
             S = 3
             s = pygame.Surface((R * 2 * S, R * 2 * S), pygame.SRCALPHA)
             c, m, t = R * S, px * S, TINT[kind]
-            dim = {"lit": 1.0, "near": 0.82, "dark": 0.66, "shut": 0.36}[state]
+            dim = {"lit": 1.0, "near": 0.92, "dark": 0.80, "shut": 0.58}[state]
             col = tuple(int(v * dim) for v in t)
             if state in ("lit", "near"):
                 top = 0.5 if state == "lit" else 0.18
@@ -727,6 +731,7 @@ class ConstellationScreen(BaseScreen):
                     a = int(255 * top * (1 - f) ** 2)
                     pygame.draw.circle(s, (*t, a), (c, c), int(m + (R * S - m) * f))
             if kind in SMALL:
+                pygame.draw.circle(s, (*PATH_EDGE, 235), (c, c), int(m * 1.0))              # the same dark edge as the paths have
                 pygame.draw.circle(s, col, (c, c), int(m * (0.62 if state != "lit" else 0.74)))
                 if state == "lit":
                     pygame.draw.circle(s, (255, 252, 236), (c, c), int(m * 0.46))
@@ -789,6 +794,81 @@ class ConstellationScreen(BaseScreen):
         im = sky_art.figure("heart", 760 * z, 0, 0.5 if deep >= 6 else 0.3)
         if im is not None:
             pic.blit(im, (ox - im.get_width() / 2, oy - im.get_height() / 2), special_flags=pygame.BLEND_RGB_ADD)
+        wide = z > 0.32
+        plan = set(C.plan(self.who)["stars"])
+        lands = [i for i in sky["landings"] if i in have or i in plan]
+        for a in lands:                                       # where they've stepped across the sky
+            for b in lands:
+                if a < b:
+                    pa, pb = ((at[q][0] * z + ox, at[q][1] * z + oy) for q in (a, b))
+                    n = max(8, min(400, int(math.dist(pa, pb) / 9)))
+                    for i in range(0, n, 2):
+                        q0, q1 = ((pa[0] + (pb[0] - pa[0]) * t / n, pa[1] + (pb[1] - pa[1]) * t / n) for t in (i, i + 1))
+                        pygame.draw.line(pic, (190, 200, 150) if a in have and b in have else (96, 140, 220), q0, q1, 2)
+        # EVERY PATH HAS A DARK EDGE UNDER IT, so that it shows on whatever's behind (28 Dec 2026, a friend of Kyle's: "they can be difficult to see. Some of the paths
+        # vanish due to the coloring"). The edges all go down first, or one path would cut through the next
+        runs, edge = [], 0 if z < 0.09 else 3 if z < 0.24 else 5
+        for a, b in sky["lines"]:
+            if a not in pos and b not in pos:
+                continue
+            pa = pos.get(a) or (at[a][0] * z + ox, at[a][1] * z + oy)
+            pb = pos.get(b) or (at[b][0] * z + ox, at[b][1] * z + oy)
+            bridge = st[a].get("bridge") if st[a].get("to") == b else None
+            if bridge:
+                self._bridge(pic, bridge, *((pa, pb) if st[a]["gate"] <= st[b]["gate"] else (pb, pa)), a in have and b in have)
+                continue
+            if a in have and b in have:
+                kind = "lit"
+            elif plan and (a in plan or b in plan) and (a in plan or a in have) and (b in plan or b in have):
+                kind = "plan"
+            elif max(st[a]["gate"], st[b]["gate"]) > deep:
+                kind = "shut"
+            else:
+                kind = "next" if a in have or b in have else "open"
+            dashed = kind not in ("lit", "plan") and st[a].get("comet") and st[b].get("comet")
+            runs.append((PATH_ORDER.index(kind), kind, dashed, pa, pb))
+        runs.sort(key=lambda r: r[0])
+        if edge:
+            for _o, kind, _d, pa, pb in runs:
+                pygame.draw.line(pic, (120, 92, 40) if kind == "lit" and wide else PATH_EDGE, pa, pb, edge + (2 if kind in ("lit", "plan") else 0))
+        for _o, kind, dashed, pa, pb in runs:
+            col, thick = PATHS[kind] if edge or kind in ("lit", "plan") else tuple(int(v * 0.72) for v in PATHS[kind]), 1 if z < 0.24 and kind in ("shut", "open") else 3 if kind == "plan" else 2
+            if dashed:
+                n = 26
+                for i in range(0, n, 2):
+                    t0, t1 = i / n, (i + 1) / n
+                    pygame.draw.line(pic, col, (pa[0] + (pb[0] - pa[0]) * t0, pa[1] + (pb[1] - pa[1]) * t0), (pa[0] + (pb[0] - pa[0]) * t1, pa[1] + (pb[1] - pa[1]) * t1), thick)
+            elif thick == 1:
+                pygame.draw.aaline(pic, col, pa, pb)
+            else:
+                pygame.draw.line(pic, col, pa, pb, thick)
+        for i, (sx, sy) in pos.items():
+            s = st[i]
+            state = "lit" if i in have else "shut" if s["gate"] > deep else "near" if any(b in have for b in near.get(i, ())) else "dark"
+            if i in plan:
+                pygame.draw.circle(pic, (130, 184, 255), (sx, sy), max(3, int(SIZE[s["kind"]] * z ** 0.8) + 4), 2)
+            px = max(2, int(round(SIZE[s["kind"]] * (z ** 0.8) * 0.98)))
+            if z < 0.05:                                       # the whole sky at once: only specks, and the big ones a bit bigger
+                k = {"lit": 1, "near": 1, "dark": 0.8, "shut": 0.55}[state]
+                big = s["kind"] not in SMALL
+                col = (255, 236, 180) if state == "lit" else tuple(int(c * k) for c in TINT[s["kind"]])
+                if big or state == "lit":
+                    pygame.draw.circle(pic, col, (sx, sy), 2)
+                elif 0 <= sx < W and 0 <= sy < H:
+                    pic.set_at((int(sx), int(sy)), col)
+                continue
+            if z < 0.16 and s["kind"] in SMALL:
+                v = TINT[s["kind"]]
+                k = {"lit": 1, "near": 1, "dark": 0.85, "shut": 0.65}[state]
+                pygame.draw.circle(pic, (255, 236, 180) if state == "lit" else tuple(int(c * k) for c in v), (sx, sy), 2 if state == "lit" else 1)
+                continue
+            medal = sky_art.medal(i, state, round(px * 1.3)) if px > 5 else None
+            if medal is None or state in ("lit", "near"):
+                im = self._art(s["kind"], state, px)
+                pic.blit(im, (sx - im.get_width() / 2, sy - im.get_height() / 2))
+            if medal is not None:
+                pic.blit(medal, (sx - medal.get_width() / 2, sy - medal.get_height() / 2))
+        # the names go on last, over the paths
         if z > 0.2:
             for i in pos:
                 if st[i]["kind"] in ("discipline", "beyond"):
@@ -805,68 +885,6 @@ class ConstellationScreen(BaseScreen):
             for d in sky["districts"]:
                 x, y = at[d["id"] + ".legend"]
                 self._label(pic, d["name"], x * z + ox, (y + 92) * z + oy, f)
-        wide = z > 0.32
-        plan = set(C.plan(self.who)["stars"])
-        lands = [i for i in sky["landings"] if i in have or i in plan]
-        for a in lands:                                       # where they've stepped across the sky
-            for b in lands:
-                if a < b:
-                    pa, pb = ((at[q][0] * z + ox, at[q][1] * z + oy) for q in (a, b))
-                    n = max(8, min(400, int(math.dist(pa, pb) / 9)))
-                    for i in range(0, n, 2):
-                        q0, q1 = ((pa[0] + (pb[0] - pa[0]) * t / n, pa[1] + (pb[1] - pa[1]) * t / n) for t in (i, i + 1))
-                        pygame.draw.line(pic, (190, 200, 150) if a in have and b in have else (96, 140, 220), q0, q1, 2)
-        for a, b in sky["lines"]:
-            if a not in pos and b not in pos:
-                continue
-            pa = pos.get(a) or (at[a][0] * z + ox, at[a][1] * z + oy)
-            pb = pos.get(b) or (at[b][0] * z + ox, at[b][1] * z + oy)
-            bridge = st[a].get("bridge") if st[a].get("to") == b else None
-            if bridge:
-                self._bridge(pic, bridge, *((pa, pb) if st[a]["gate"] <= st[b]["gate"] else (pb, pa)), a in have and b in have)
-                continue
-            comet = st[a].get("comet") and st[b].get("comet")
-            if a in have and b in have:
-                if wide:
-                    pygame.draw.line(pic, (120, 92, 40), pa, pb, 6)
-                pygame.draw.line(pic, (255, 224, 146), pa, pb, 2)
-            elif plan and (a in plan or b in plan) and (a in plan or a in have) and (b in plan or b in have):
-                pygame.draw.line(pic, (110, 170, 255), pa, pb, 3)
-            elif comet:
-                n = 26
-                for i in range(0, n, 2):
-                    t0, t1 = i / n, (i + 1) / n
-                    pygame.draw.line(pic, (58, 74, 116), (pa[0] + (pb[0] - pa[0]) * t0, pa[1] + (pb[1] - pa[1]) * t0), (pa[0] + (pb[0] - pa[0]) * t1, pa[1] + (pb[1] - pa[1]) * t1))
-            else:
-                shut = max(st[a]["gate"], st[b]["gate"]) > deep
-                col = (92, 116, 178) if a in have or b in have else (38, 46, 80) if shut else (74, 92, 150)
-                pygame.draw.aaline(pic, col, pa, pb)
-        for i, (sx, sy) in pos.items():
-            s = st[i]
-            state = "lit" if i in have else "shut" if s["gate"] > deep else "near" if any(b in have for b in near.get(i, ())) else "dark"
-            if i in plan:
-                pygame.draw.circle(pic, (130, 184, 255), (sx, sy), max(3, int(SIZE[s["kind"]] * z ** 0.8) + 4), 2)
-            px = max(2, int(round(SIZE[s["kind"]] * (z ** 0.8) * 0.98)))
-            if z < 0.05:                                       # the whole sky at once: only specks, and the big ones a bit bigger
-                k = {"lit": 1, "near": 0.9, "dark": 0.6, "shut": 0.32}[state]
-                big = s["kind"] not in SMALL
-                col = (255, 236, 180) if state == "lit" else tuple(int(c * k) for c in TINT[s["kind"]])
-                if big or state == "lit":
-                    pygame.draw.circle(pic, col, (sx, sy), 2)
-                elif 0 <= sx < W and 0 <= sy < H:
-                    pic.set_at((int(sx), int(sy)), col)
-                continue
-            if z < 0.16 and s["kind"] in SMALL:
-                v = TINT[s["kind"]]
-                k = {"lit": 1, "near": 0.9, "dark": 0.55, "shut": 0.3}[state]
-                pygame.draw.circle(pic, (255, 236, 180) if state == "lit" else tuple(int(c * k) for c in v), (sx, sy), 2 if state == "lit" else 1)
-                continue
-            medal = sky_art.medal(i, state, round(px * 1.3)) if px > 5 else None
-            if medal is None or state in ("lit", "near"):
-                im = self._art(s["kind"], state, px)
-                pic.blit(im, (sx - im.get_width() / 2, sy - im.get_height() / 2))
-            if medal is not None:
-                pic.blit(medal, (sx - medal.get_width() / 2, sy - medal.get_height() / 2))
 
     def _bridge(self, pic, what, foot, top, lit):
         """What goes from one arm of the spiral to the next: a picture made of starlight (tools/build_crossings_art.py), turned and stretched to fit. Kyle, 27 Dec 2026:
@@ -952,7 +970,9 @@ class ConstellationScreen(BaseScreen):
 
     def _label(self, pic, text, x, y, size):
         if -120 < x < VIEW.w + 120 and -30 < y < VIEW.h + 30:
-            self.renderer.draw_text(pic, text, (int(x), int(y)), size=size, color=(128, 146, 196), center=True)
+            for dx, dy in ((-1, 0), (1, 0), (0, -1), (0, 1)):
+                self.renderer.draw_text(pic, text, (int(x) + dx, int(y) + dy), size=size, color=PATH_EDGE, center=True)
+            self.renderer.draw_text(pic, text, (int(x), int(y)), size=size, color=(176, 192, 236), center=True)
 
     def render(self, screen):
         if self.who is None or self.who not in self._people():
