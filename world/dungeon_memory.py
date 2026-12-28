@@ -20,6 +20,10 @@ def on_enter(zm):
     if not zm.is_in_cave():
         zm.run_memory = None
         return False
+    from world.unmapped import UNMAPPED_ZONE
+    if zm.current_zone.name == UNMAPPED_ZONE:            # every depth of the Unmapped is the same map laid out again, and it's a new place each time
+        zm.run_memory = None
+        return False
     name, sig = zm.current_zone.name, _signature()
     mem = getattr(zm, "run_memory", None)
     if not mem or mem["sig"] != sig:
