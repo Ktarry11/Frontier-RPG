@@ -2025,6 +2025,10 @@ class CombatScreen(BaseScreen):
         y = 8          # was 20 - "shift the enemy stuff up" (Kyle, 2026-10-31)
         max_bottom = y  # tracks the lowest pixel any card actually reaches
         big = self._big_foes()
+        if big and len(enemies) == 1:
+            # ONE BIG ONE, AND ITS NAME'S OVER ITS HEAD (Kyle, 27 Dec 2026: "its weird that a large rare pushes itself to the right when its not under its hp tab").
+            # It stands to the right of the log, so its bar does too.
+            start_x = min(edge - card_w, (self.BOSS_ART_X + edge + 20) // 2 - card_w // 2)
 
         for i, foe in enumerate(enemies):
             x = start_x + i * (card_w + card_gap) + (e_gap if foe in e_back else 0)
@@ -2305,12 +2309,17 @@ class CombatScreen(BaseScreen):
             pygame.draw.rect(screen, COLOR_GOLD if is_acting else (90, 120, 95), rect,
                              3 if is_acting else 1)
             label = f"{pet.name}  Lv {pet.level}"
-            self.renderer.draw_text(screen, label, (rect.x + 7, rect.y + 2),
+            from ui.pet_face import pet_face
+            face = pet_face(pet, rect.height - 4)
+            inset = rect.height + 1 if face is not None else 7
+            if face is not None:
+                screen.blit(face, (rect.x + 2, rect.y + 2))
+            self.renderer.draw_text(screen, label, (rect.x + inset, rect.y + 2),
                                     font_size=13,
                                     color=COLOR_GREEN if is_acting else (170, 200, 175))
-            self.renderer.draw_health_bar(screen, (rect.x + 7, rect.y + 17),
+            self.renderer.draw_health_bar(screen, (rect.x + inset, rect.y + 17),
                                           pet.current_health, pet.health,
-                                          width=rect.width - 14, height=10,
+                                          width=rect.width - inset - 7, height=10,
                                           bar_color=COLOR_GREEN)
 
     def _draw_threat_hover(self, screen):
@@ -3327,6 +3336,9 @@ class CombatScreen(BaseScreen):
         """A small round picture: a recruit's face, an enemy's art, or the class icon."""
         from ui.recruit_portrait import get_recruit_face
         img = None
+        if getattr(who, "is_pet", False):
+            from ui.pet_face import pet_face
+            return pet_face(who, size)
         if getattr(who, "is_monster", False) or not hasattr(who, "ability_book"):
             img = get_creature_sprite(getattr(who, "_looks_like", None) or who.name, getattr(who, "monster_type", None), size,
                                       bool(getattr(who, "is_boss", False)))

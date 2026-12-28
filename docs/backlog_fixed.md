@@ -21,6 +21,8 @@ Secrets stay counts and names only here too.
 | "why do only some of these have hover over effects to show what each stat gives? like i have 15 sp, how?" | Every row of the character sheet has one: what it does, then what gives it, measured (`ui/stat_tooltips.py`). They'd only been joined up on the Party screen | `tools/qa_sheet_tooltips.py` |
 | "anyway we can click the blue thing and it shows where the subzone is? im lazy" | Any line in the journal that says where something is opens the map on it, with the place lit up, and shutting the map goes back to the journal. A boss on a dungeon's lower floor shows the way in from outside (`world/quest_spots.py`) | `tools/qa_quest_map_links.py` |
 | "Why is each class not uniform?" | They are, but for the Tideweaver's Spirit, which was Kyle's own choice (20 Dec). The stat cards say where a class's spell power comes from | `tools/qa_stat_tooltips.py` |
+| "pets should get an icon too" | `ui/pet_face.py`: the picture of the spell that makes it, or the beast that a Hunter tamed, in the turn order, on the targeting list and on the pet's own bar | |
+| "its weird that a large rare pushes itself to the right when its not under its hp tab" | One big foe has its name and bar over its head now | `tools/qa_enemy_strip_fits.py` |
 | "we should have how many outtings are left on this page and also their mood" | Mood and Outings are at the top of the Party screen's Relationships tab | `tools/qa_party_screen_tabs.py` |
 
 ## 27 Dec 2026 (a recruit's Gear screen)
