@@ -39,7 +39,15 @@ CHAPTERS = [
     (66, "heroic", "Clear a heroic dungeon", 40),
     (69, "far", "Clear a heroic on the Far Shores, in the sea or in time", 40),
     (75, "raid", "Clear a raid", 40),
+    # Kyle, 27 Dec 2026: "storied upgrades past chapter 5... after clearing Uncharted, Untamed, and Unbound". What those raids drop is these item levels
+    (78, "uncharted", "Clear a raid on Uncharted", 40),
+    (81, "untamed", "Clear a raid on Untamed", 40),
+    (84, "unbound", "Clear a raid on Unbound", 40),
 ]
+#: Kyle, the same day: "just "Chapter 1" and have every 5 chapters be slightly different colour to show increased rarity". The first five keep their rarity's own
+#: color, and each five after that has one of these
+HUES = ((222, 96, 214), (255, 96, 138), (96, 226, 226))
+FIVE = 5
 #: Kyle: "minimum ilvl 66 is blue, min ilvl 69 is purple"
 LEAST = ((69, "epic"), (66, "rare"))
 RANK = ["common", "uncommon", "rare", "epic", "legendary"]
@@ -199,7 +207,7 @@ def card_lines(item):
     if got is None:
         return [], []
     sid, ch = got
-    head = [(f"{WORD}, Chapter {ch} of {1 + len(CHAPTERS)}", "storied")]
+    head = [(f"{WORD}, Chapter {ch}", "storied")]
     return head, []          # the way on is in the Story Book (ui/story_book.py), and a Storykeeper's work, not small print on a card
 
 
@@ -342,6 +350,24 @@ def buy_back(player, party, sid, bank=None):
 
 
 # ------------------------------------------------------------------------------------------------ the chapters
+def hue(chapter):
+    """The color of the five that this chapter's in, or None for the first five, which are the color of their rarity."""
+    k = (int(chapter) - 1) // FIVE
+    return HUES[min(k, len(HUES)) - 1] if k > 0 else None
+
+
+def has_done(player, deed):
+    """Whether the clear that opens a chapter's done. A harder raid's kept for the whole account, with the raid's own record (world/raid_tiers.py), and beating one counts for the ones under it."""
+    from world.raid_tiers import TIERS, index
+    if deed in deeds(player):
+        return True
+    if deed not in TIERS:
+        return False
+    from world import atlas
+    done = atlas.record().tally
+    return any(k.startswith("raid_tier:") and v and index(k.rsplit(":", 1)[1]) >= index(deed) for k, v in list(done.items()))
+
+
 def deeds(player):
     if getattr(player, "storied_deeds", None) is None:
         player.storied_deeds = []
@@ -382,7 +408,7 @@ def chapter_to(player, item, to):
         return None
     sid, ch = got
     steps = CHAPTERS[ch - 1:to - 1]
-    short = next((words for _il, deed, words, _c in steps if player.level < 60 or (deed is not None and deed not in deeds(player))), None)
+    short = next((words for _il, deed, words, _c in steps if player.level < 60 or (deed is not None and not has_done(player, deed))), None)
     return dict(chapter=to, item_level=steps[-1][0], rarity=rarity_of(sid, to), needs=short or steps[-1][2], met=short is None,
                 cost=sum(c for *_x, c in steps), have=player.get_material_quantity(WAYMARK))
 

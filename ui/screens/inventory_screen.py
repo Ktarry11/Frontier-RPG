@@ -1938,7 +1938,7 @@ class InventoryScreen(BaseScreen):
             elif tier and i == 1:
                 tier_card.ribbon(screen, self.renderer.bold(13), rect, ty - 1, tier)
             elif 0 < i <= len(tag_lines):
-                self.renderer.draw_text_shadow(screen, line, (x + 10, ty - 1), self.renderer.bold(15), color=(30, 255, 0))
+                self.renderer.draw_text_shadow(screen, line, (x + 10, ty - 1), self.renderer.bold(15), color=_storied.hue((item.storied or {}).get("chapter", 1)) or (30, 255, 0) if getattr(item, "storied", None) else (30, 255, 0))
             elif i == 0:
                 self.renderer.draw_text_shadow(screen, line, (x + 10, ty - 1), self.renderer.bold(15), color=color)
             else:
