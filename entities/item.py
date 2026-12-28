@@ -126,7 +126,8 @@ class Item:
         self.item_id = item_id
         self.name = name
         # a ring's a ring, whichever finger it was made for: companions' own rings were made for "ring1", so they'd never go in the second place, and they had no picture (Kyle, 27 Dec 2026)
-        self.slot = {"ring1": "ring", "ring2": "ring", "trinket1": "trinket", "trinket2": "trinket"}.get(slot, slot)
+        # and a two-hander goes in the main hand. Four hundred of them were written down as "two_hand", there's no such place on a character, and a click did nothing (28 Dec 2026; tools/qa_every_slot_fits.py)
+        self.slot = {"ring1": "ring", "ring2": "ring", "trinket1": "trinket", "trinket2": "trinket", "two_hand": "main_hand", "one_hand": "main_hand"}.get(slot, slot)
         self.item_level = item_level
         self.rarity = rarity  # "common", "uncommon", "rare", "epic", (poor/legendary reserved)
 

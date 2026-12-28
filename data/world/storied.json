@@ -16536,50 +16536,49 @@
    ],
    "how": "prop"
   },
-  "hut_pencil_both_ends": {
-   "name": "Hut Pencil, Both Ends",
-   "slot": "main_hand",
+  "pencil_on_a_bit_of_string": {
+   "name": "Pencil on a Bit of String",
+   "slot": "ranged",
    "item_level": 60,
    "rarity": "rare",
    "armor_type": null,
-   "weapon_type": "dagger",
-   "stat_template": "agi_physical",
+   "weapon_type": "wand",
+   "stat_template": "int_caster",
    "primary_stats": {
-    "agility": 14,
-    "stamina": 8
+    "intellect": 13
    },
    "secondary_stats": {
-    "attack_power": 35
+    "spell_power": 30
    },
    "armor_value": 0,
    "required_level": 57,
    "sell_price": 11520,
-   "flavor_text": "The string's been cut. It was meant to go with the book.",
-   "identity": "agility",
-   "icon_id": "gear_inv_weapon_shortblade_21",
-   "weapon_damage_min": 104,
-   "weapon_damage_max": 141,
+   "flavor_text": "You could just do the bump.",
+   "identity": "caster",
+   "icon_id": "gear_inv_wand_02",
+   "weapon_damage_min": 88,
+   "weapon_damage_max": 120,
    "attack_speed": 1.8,
    "block_value": 0,
    "mix": {
-    "agility": 0.42,
+    "intellect": 0.3,
     "stamina": 0.2,
-    "attack_power": 0.18,
-    "haste": 0.2
+    "spell_power": 0.3,
+    "crit_chance_spell": 0.2
    },
    "does": [
-    "swing:again",
-    "Please Return",
-    null
+    "spell:burn",
+    "It Doesn't Have to Be Any Good",
+    "arcane"
    ],
-   "zone": "The Last Hut: The Wardens' Room",
-   "place": "",
-   "x": 152,
-   "y": 42,
-   "scene": "It's behind a crate, and it's been sharpened at both ends.",
+   "zone": "Isbrodd",
+   "place": "The Top",
+   "x": 119,
+   "y": 17,
+   "scene": "It's under the bench, where it rolled when somebody waved.",
    "asked": [
-    "",
-    "barrel~crate~torch",
+    "The Top",
+    "cairn~bench~banner",
     "rare"
    ],
    "how": "prop"
@@ -40757,8 +40756,8 @@
    ],
    "zone": "The Coal Forest",
    "place": "The Griffinfly Reach",
-   "x": 83,
-   "y": 59,
+   "x": 85,
+   "y": 57,
    "scene": "It's as long as you are, and the light goes through it in every colour, including two you haven't met.",
    "asked": [
     "The Griffinfly Reach",
@@ -59810,6 +59809,54 @@
    ],
    "how": "prop"
   },
+  "hut_pencil_both_ends": {
+   "name": "Hut Pencil, Both Ends",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "dagger",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 14,
+    "stamina": 8
+   },
+   "secondary_stats": {
+    "attack_power": 35
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "The string's been cut. It was meant to go with the book.",
+   "identity": "agility",
+   "icon_id": "gear_inv_weapon_shortblade_21",
+   "weapon_damage_min": 104,
+   "weapon_damage_max": 141,
+   "attack_speed": 1.8,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "haste": 0.2
+   },
+   "does": [
+    "swing:again",
+    "Please Return",
+    null
+   ],
+   "zone": "The Last Hut: The Wardens' Room",
+   "place": "",
+   "x": 152,
+   "y": 42,
+   "scene": "It's behind a crate, and it's been sharpened at both ends.",
+   "asked": [
+    "",
+    "barrel~crate~torch",
+    "rare"
+   ],
+   "how": "prop"
+  },
   "drawing_done_in_jam": {
    "name": "Drawing Done in Jam",
    "slot": "off_hand",
@@ -64414,8 +64461,8 @@
    ],
    "zone": "The Moonless Glade",
    "place": "The Twisted Hollow",
-   "x": 90,
-   "y": 33,
+   "x": 88,
+   "y": 34,
    "scene": "They're worn right through on one side, and they start off without you.",
    "asked": [
     "The Twisted Hollow",
@@ -71533,7 +71580,7 @@
    "zone": "The Saltgrave",
    "place": "The Landing Bar",
    "x": 38,
-   "y": 73,
+   "y": 72,
    "scene": "It's got nine teeth, and only seven of them are the rake's.",
    "asked": [
     "The Landing Bar",
@@ -77135,8 +77182,8 @@
    ],
    "zone": "The Taniwha's Deep",
    "place": "The Kaitiaki's Stone",
-   "x": 20,
-   "y": 74,
+   "x": 36,
+   "y": 65,
    "scene": "Whaea Moana says a few words to the water, and something with a very large eye holds still so that you can get it over his ear.",
    "asked": [
     "The Kaitiaki's Stone",
