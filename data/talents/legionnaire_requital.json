@@ -185,22 +185,22 @@
       "icon_id": "legionnaire_requital_one_more_spark"
     },
     {
-      "talent_id": "legionnaire_requital_drumbeat",
-      "name": "Drumbeat",
-      "description": "Drum the Shield builds 5 more Force per rank.",
+      "talent_id": "legionnaire_requital_both_ways",
+      "name": "Both Ways",
+      "description": "Edge of the Shield and Wide of the Shield carry 10% per rank of what you'd give back, in your temper.",
       "node_type": "passive",
       "tier": 2,
-      "max_points": 2,
+      "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 0.0,
       "hex_y": -2,
       "effects": {
-        "legionnaire_drum_force": 5
+        "legionnaire_both_ways": 0.1
       },
       "connected_to": [
         "legionnaire_requital_bite_of_the_cold"
       ],
-      "icon_id": "legionnaire_requital_drumbeat"
+      "icon_id": "legionnaire_requital_both_ways"
     },
     {
       "talent_id": "legionnaire_requital_bruises",
@@ -383,22 +383,22 @@
       "icon_id": "legionnaire_requital_plenty_of_room"
     },
     {
-      "talent_id": "legionnaire_requital_arms_length",
-      "name": "Arm's Length",
-      "description": "Reduces all damage you take by 1% per rank.",
+      "talent_id": "legionnaire_requital_still_here",
+      "name": "Still on His Feet",
+      "description": "When a blow leaves you under 35% health, you heal 12% of your maximum health per rank and gain 50 Force. This happens once every 8 turns.",
       "node_type": "passive",
       "tier": 5,
-      "max_points": 3,
+      "max_points": 2,
       "cost_per_point": 1,
       "hex_x": 0.0,
       "hex_y": 4,
       "effects": {
-        "damage_taken_pct": -0.01
+        "legionnaire_still_here": 0.12
       },
       "connected_to": [
         "legionnaire_requital_nobody_home"
       ],
-      "icon_id": "legionnaire_requital_arms_length"
+      "icon_id": "legionnaire_requital_still_here"
     },
     {
       "talent_id": "legionnaire_requital_fresh_temper",

@@ -32,6 +32,8 @@ STONE_WORTH = 1.95
 HELD_ANSWER = 0.30
 #: the talent Spills Over: from how much Force, how hard next to an answer, what it uses, and how many of his turns apart
 SPILL_AT, SPILL, SPILL_USES, SPILL_EVERY = 75, 1.25, 60, 4
+#: the talent Still on His Feet: under how much health, and how many of his turns apart
+STILL_BELOW, STILL_EVERY = 0.35, 8
 #: Force for a blow, and for one that takes more than 15% of his health
 STRUCK, STRUCK_HARD, HARD_BLOW = 8, 14, 0.15
 #: over this much Force he takes this much more
@@ -165,7 +167,7 @@ def reset(char):
     char._force_last_blow = 0
     char._force_struck = True
     char._force_spent = 0
-    char._force_spill_wait = 0
+    char._force_spill_wait = char._force_still_wait = 0
     for eid in ("legionnaire_overfull", "legionnaire_draw", "legionnaire_follow_through", "legionnaire_waiting", *GROUND):
         _drop(char, eid)
 
@@ -301,6 +303,11 @@ def after_enemy_action(engine, enemy, snap):
                 gain(m, (STRUCK_HARD if hard else STRUCK) + _t(m, "legionnaire_struck_force"), "a heavy blow" if hard else "struck", engine)
             if _has(m, "legionnaire_take_it_all"):
                 m._force_kept = min(KEPT_CAP * m.health, (getattr(m, "_force_kept", 0) or 0) + lost * KEPT)
+            if _t(m, "legionnaire_still_here") and m.is_alive() and m.current_health < STILL_BELOW * m.health and not getattr(m, "_force_still_wait", 0):
+                m._force_still_wait = STILL_EVERY
+                back = m.heal(int(m.health * _t(m, "legionnaire_still_here")))
+                _log(engine, m, f"is still here, and heals {int(back or 0)}")
+                gain(m, 50, "still here", engine)
             if in_payback(m) and enemy is not None and enemy.is_alive():
                 fresh = _t(m, "legionnaire_fresh_temper") if getattr(m, "_force_fresh", False) else 0.0
                 m._force_fresh = False
@@ -332,6 +339,7 @@ def on_turn_start(engine, char):
             gain(char, _t(char, "legionnaire_restless_force"), "nobody's hitting him", engine)
         char._force_struck = False
         char._force_answers = 0
+        char._force_still_wait = max(0, int(getattr(char, "_force_still_wait", 0) or 0) - 1)
         char._force_spill_wait = max(0, int(getattr(char, "_force_spill_wait", 0) or 0) - 1)
         _overfull(char)
     elif spec == RAVAGER:
@@ -466,8 +474,12 @@ def after_cast(engine, char, ability, target, before=None):
                 _drop(char, other)
         char._force_fresh = True
         return
+    if aid in ("legionnaire_edge_of_the_shield", "legionnaire_wide_of_the_shield") and _t(char, "legionnaire_both_ways") and in_payback(char):
+        for e, _d in hit:
+            if e.is_alive():
+                answer(engine, char, e, _t(char, "legionnaire_both_ways"), "what's behind the shield")
     if aid == "legionnaire_drum_the_shield":
-        gain(char, 20 * (2 if getattr(char, "_force_restless", False) else 1) + _t(char, "legionnaire_drum_force"), "drumming", engine)
+        gain(char, 20 * (2 if getattr(char, "_force_restless", False) else 1), "drumming", engine)
         char._force_restless = False
     elif aid == "legionnaire_come_and_try_it":
         _put(char, "legionnaire_trying_it", "Come and Try It", 3, char, icon=aid)

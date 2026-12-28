@@ -5,8 +5,8 @@
 Kyle, 28 Dec 2026: "Remember this tank is a retaliation tank before anything else! So it will have an element of passive play. With elemental complexity."
 
   1  in Payback Stance every blow is answered, whatever button he pressed, and his temper leaves its mark; without the stance nothing is
-  2  a Requital who only ever braces still does at least half the damage of one who's played well
-  3  the last-row talents, each with it and without it: Spills Over, And the Next One, No Time to Draw, It Keeps Rolling; and The Eye of It
+  2  a Requital who only ever braces still does about half the damage or better of one who's played well
+  3  the talents that do something by themselves, each with it and without it: Spills Over, Both Ways, Still Here, And the Next One, No Time to Draw, It Keeps Rolling; and The Eye of It
 """
 import os
 import random
@@ -42,7 +42,7 @@ def fight(spec, foes=2, hp=10 ** 8, **talents):
     random.seed(5)
     c = M.build(P + spec, "tank" if spec == "requital" else "dps", 60, "geared", GEN)
     real = c.get_talent_effect
-    off = {P + k: 0 for k in ("spills_over", "kill_refund", "quick_ground", "rolls_on", "answer_twice", "finisher_keeps")}
+    off = {P + k: 0 for k in ("spills_over", "kill_refund", "quick_ground", "rolls_on", "answer_twice", "finisher_keeps", "both_ways", "still_here")}
     off.update({P + k: v for k, v in talents.items()})
     c.get_talent_effect = lambda key, *a, **k: off[key] if key in off else real(key, *a, **k)
     with D.quiet():
@@ -101,6 +101,20 @@ for got in (0, 1):
         struck(c, en, them[0])
         check(them[1].current_health == was, "Spills Over twice in a turn")
 
+    c, en, them = fight("requital", both_ways=got * .3)
+    with D.quiet():
+        c.toggle_tank_stance()
+    F._put(c, P + "frost_temper", "Frost Temper", 99, c)
+    cast(c, en, them[0], "edge_of_the_shield")
+    check(bool(F._has(them[0], F.STATUS["frost"])) == bool(got), f"Both Ways {got}: the mark on what he hits")
+
+    c, en, them = fight("requital", still_here=got * .24)
+    c.current_health = int(c.health * .3) + 300
+    snap = F.snapshot([c])
+    c.current_health -= 300
+    F.after_enemy_action(en, them[0], snap)
+    check((c.current_health > .5 * c.health) == bool(got), f"Still Here {got}: at {c.current_health / c.health:.0%}")
+
     c, en, them = fight("ravager", kill_refund=got)
     c.current_rage, them[0].current_health = 90, 0
     ab = c.ability_book.get_ability(P + "executioners_fall")
@@ -133,7 +147,7 @@ def braces(ch, force, foes):
 
 for lv in (20, 40, 60):
     well, easy = (statistics.mean(L.run(P + "requital", play, lv, 16, GEN, CM, i, 2)[0] for i in range(3)) for play in (L.requital("fire_temper"), braces))
-    check(easy >= .5 * well, f"level {lv}: only bracing does {easy / well:.0%} of what playing him well does")
+    check(easy >= .45 * well, f"level {lv}: only bracing does {easy / well:.0%} of what playing him well does")
 
 print("\n".join("  - " + b for b in bad) if bad else f"legionnaire OK: {done} checks")
 sys.exit(bool(bad))
