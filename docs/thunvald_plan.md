@@ -109,6 +109,7 @@ Kept up to date in the same commit as the work. "Built" means that its checks pa
 
 ## What a zone has before it's called done
 A brief, a map (240 wide or more), a town, about 20 quests with one chain that leaves the zone, three rares, at least one dungeon with four to six bosses and a heroic-only one, a cave, gathering, Storied pieces and backgrounds. Mythic wings, the callboards and the Atlas's extras come in one pass before opening day.
+**When new zones are in, run `bash tools/finish_zones.sh`, and don't push until it says ALL CLEAN.**
 
 ## Not decided (ask Kyle)
 - The beast's name, and what can happen to it.
