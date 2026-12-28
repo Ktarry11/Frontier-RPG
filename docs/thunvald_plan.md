@@ -62,10 +62,10 @@ The names are made up, and they're checked against everything in the game. No tw
 | 9 | **Stenmel** | 2 | A white desert, and all of the sand used to be statues. **Built.** | A sand fall, like a waterfall, with no floor under it |
 | 10 | **Tordenvik** | 2 | A storm coast where they farm the lightning. **Built.** | The lightning's coming up. |
 | 11 | **Myrvann** | 2 | Fen, bog iron and lights on the water. **Built.** | You put your foot in the wrong pool. |
-| 12 | **Glodmark** | 3 | Volcanoes and forges | They pour the slag off the edge, and it's how people on the ground get shooting stars. |
-| 13 | **Nordglim** | 3 | Tundra under the northern lights | The lights are under you. |
-| 14 | **Isbrodd** | 3 | The mountain spine | You get to the top, and there's another continent, a long way off. |
-| 15 | **Dypnatt** | 3 | The underside: forests that hang, and people who do | You never forget it here, and that's the point. |
+| 12 | **Glodmark** | 3 | Volcanoes and forges. **Built.** | They pour the slag off the edge, and it's how people on the ground get shooting stars. |
+| 13 | **Nordglim** | 3 | Tundra under the northern lights. **Built.** | The lights are under you. |
+| 14 | **Isbrodd** | 3 | The mountain spine. **Built.** | You get to the top, and there's another continent, a long way off. |
+| 15 | **Dypnatt** | 3 | The underside: forests that hang, and people who do. **Built.** | You never forget it here, and that's the point. |
 | 16 | **Sotviken** | 4 | The harbor where the harvest is landed | Kept for whoever gets there (it's in the Project's private notes). |
 | 17 | **Hjarteslag** | 4 | The chain, the beast, and the drum | The ground's moving, and it isn't the ground. |
 | 18 | **Kongsfall** | 4 | The broken crown of the old kings, above everything | There's nothing over you at all. |
@@ -96,8 +96,13 @@ Kept up to date in the same commit as the work. "Built" means that its checks pa
 | Tordenvik, with the Jar House, Where It Went In and Where the Thunder Goes. It's west of Holmgang | Built (27 Dec) | `docs/tordenvik_brief.md` |
 | Myrvann, with the Sunk Muster, Where It Grows Back and the Hollow Bank. It's south of Holmgang | Built (27 Dec) | `docs/myrvann_brief.md` |
 | Battle backgrounds for step 2 (12 of Kyle's paintings). Tordenvik's and Myrvann's borrow until sheets TC4 and TC5 are painted | Part built (27 Dec) | `docs/thunvald_step2_background_prompts.md`, `tools/thunvald_paintings.py` |
+| Glodmark, with the Linkworks, Inside the Chimney and the Cider Vault. It's east of Stenmel | Built (28 Dec) | `docs/glodmark_brief.md` |
+| Nordglim, with the Unlit, Under the Drum and Old Hibbe's Sleep. It's north of Tordenvik | Built (28 Dec) | `docs/nordglim_brief.md` |
+| Isbrodd, with the Last Hut, the Ice Chimney and the Nest Under the Ledge. It's north of Regndal | Built (28 Dec) | `docs/isbrodd_brief.md` |
+| Dypnatt, with Under the Dropped Stitch, the King's Side of the Loft and Inside the Hollow Root. It's under Myrvann | Built (28 Dec) | `docs/dypnatt_brief.md` |
+| Battle backgrounds for step 3 | They borrow. The prompts are ready (28 Dec) | `docs/thunvald_step3_background_prompts.md` |
 | Battle backgrounds for step 1 (32 of Kyle's paintings, and 25 that borrow one in another light) | Built (27 Dec) | `docs/thunvald_background_prompts.md`, `tools/thunvald_paintings.py` |
-| The other seven zones: steps 3 and 4 | An idea: only what's in the tables above | |
+| Step 4: Sotviken, Hjarteslag and Kongsfall | Not started. They need Kyle first: the beast's name, and what can happen to it | |
 | The three doors from the outside | All in, and locked (27 Dec) | the lock, above |
 | A cutscene for each door (Kyle: "I want cutscenes for each") | Built (27 Dec), with Kyle's twelve paintings, and a keepsake for each that plays it again | `docs/thunvald_cutscene_prompts.md` |
 | The painted map of Thunvald, mythic wings, callboards, the raids | Not started | |

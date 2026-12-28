@@ -23644,6 +23644,470 @@
           }
         }
       }
+    },
+    "Glodmark": {
+      "name": "Glodmark",
+      "open_zone": {
+        "name": "Glodmark",
+        "creatures": {
+          "Coal Goat": 3,
+          "Hearth Salamander": 3,
+          "Slag That Got Away": 3,
+          "Black-Glass Beetle": 2
+        }
+      },
+      "subzones": {
+        "Smidjeby": {
+          "name": "Smidjeby",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Clinker Road": {
+          "name": "The Clinker Road",
+          "creatures": {
+            "Coal Goat": 5,
+            "Hearth Salamander": 3
+          }
+        },
+        "The Two Chimneys": {
+          "name": "The Two Chimneys",
+          "creatures": {
+            "Coal Goat": 5,
+            "Hearth Salamander": 4,
+            "The Goat Who Ate the Coals": 0
+          }
+        },
+        "The Warm Steps": {
+          "name": "The Warm Steps",
+          "creatures": {
+            "Hearth Salamander": 6,
+            "Coal Goat": 2
+          }
+        },
+        "The Ash Orchard": {
+          "name": "The Ash Orchard",
+          "creatures": {
+            "Cider Wasp": 5,
+            "Apple Fox": 5,
+            "The Fox With the Gold One": 0
+          }
+        },
+        "The Linkyard": {
+          "name": "The Linkyard",
+          "creatures": {
+            "Works-Gate Guard": 6,
+            "Slag That Got Away": 2
+          }
+        },
+        "The Black Glass": {
+          "name": "The Black Glass",
+          "creatures": {
+            "Black-Glass Beetle": 7,
+            "Coal Goat": 1
+          }
+        },
+        "The Long Pour": {
+          "name": "The Long Pour",
+          "creatures": {
+            "Works-Gate Guard": 5,
+            "Slag That Got Away": 4
+          }
+        },
+        "The Tip": {
+          "name": "The Tip",
+          "creatures": {
+            "Slag That Got Away": 7,
+            "Hearth Salamander": 2,
+            "The Star That Didn't Go Out": 0
+          }
+        },
+        "The Red River": {
+          "name": "The Red River",
+          "creatures": {
+            "Slag That Got Away": 5,
+            "Hearth Salamander": 4
+          }
+        }
+      },
+      "caves": {
+        "The Linkworks": {
+          "name": "The Linkworks",
+          "creatures": {
+            "Chain-Walker": 4,
+            "Rivet, Still Hot": 4,
+            "Third-Shift Hauler": 4,
+            "Third-Shift Smith": 4,
+            "Brynjulf, Master of the Works": 0,
+            "Groa, on Her Third Shift": 0,
+            "The Bellows That Never Breathed Out": 0,
+            "The Fire They Took From the Mountain": 0,
+            "The Hammer, With Nobody on the End of It": 0,
+            "What's in the Crack": 0
+          }
+        },
+        "Inside the Chimney": {
+          "name": "Inside the Chimney",
+          "creatures": {
+            "Flue Soot": 4,
+            "The Smoke That Won't Go Up": 0
+          }
+        },
+        "The Cider Vault": {
+          "name": "The Cider Vault",
+          "creatures": {
+            "Cider Grub": 4,
+            "The Barrel From the Good Year": 0
+          }
+        }
+      }
+    },
+    "Nordglim": {
+      "name": "Nordglim",
+      "open_zone": {
+        "name": "Nordglim",
+        "creatures": {
+          "Glim Elk": 4,
+          "White Mammoth": 2,
+          "Line Wolf": 3,
+          "Glim Moth": 2,
+          "Wind With Somewhere to Be": 1
+        }
+      },
+      "subzones": {
+        "Farandby": {
+          "name": "Farandby",
+          "safe": true,
+          "creatures": {}
+        },
+        "The South Marker": {
+          "name": "The South Marker",
+          "creatures": {
+            "Line Wolf": 5,
+            "Glim Elk": 3
+          }
+        },
+        "The Great Window": {
+          "name": "The Great Window",
+          "creatures": {
+            "Ice-Window Newt": 5,
+            "Glim Moth": 5,
+            "The Owl That's Only There When It's Light": 0
+          }
+        },
+        "The Dark Patch": {
+          "name": "The Dark Patch",
+          "creatures": {
+            "Dark That Got Out": 7,
+            "Line Wolf": 1
+          }
+        },
+        "The Standing Herd": {
+          "name": "The Standing Herd",
+          "creatures": {
+            "Glim Elk": 4,
+            "Line Wolf": 3,
+            "The Elk at the Very Front": 0
+          }
+        },
+        "The Shed Wood": {
+          "name": "The Shed Wood",
+          "creatures": {
+            "Glim Elk": 5,
+            "Glim Moth": 3
+          }
+        },
+        "The Breathing Holes": {
+          "name": "The Breathing Holes",
+          "creatures": {
+            "Ice-Window Newt": 7,
+            "Wind With Somewhere to Be": 1
+          }
+        },
+        "The Drum Hills": {
+          "name": "The Drum Hills",
+          "creatures": {
+            "White Mammoth": 5,
+            "Wind With Somewhere to Be": 4,
+            "The Mammoth Who Forgot One Thing": 0
+          }
+        },
+        "The Last Fire": {
+          "name": "The Last Fire",
+          "creatures": {
+            "Wind With Somewhere to Be": 5,
+            "Line Wolf": 3
+          }
+        },
+        "The Long Track": {
+          "name": "The Long Track",
+          "creatures": {
+            "Glim Elk": 4,
+            "Line Wolf": 4,
+            "Wind With Somewhere to Be": 2
+          }
+        }
+      },
+      "caves": {
+        "The Unlit": {
+          "name": "The Unlit",
+          "creatures": {
+            "Draft in the Tunnel": 4,
+            "Hound Without a Light": 4,
+            "Lamp That's Out": 4,
+            "Lump of the Long Night": 4,
+            "The Footprints With Nobody in Them": 0,
+            "The Long Night, Who's Only Sat Down": 0,
+            "The Moth That Ate the Lamps": 0,
+            "The Wolf at the Back of the Line": 0,
+            "What Comes In Under the Door": 0,
+            "What the Dark's Afraid Of": 0
+          }
+        },
+        "Under the Drum": {
+          "name": "Under the Drum",
+          "creatures": {
+            "Lacing Mole": 4,
+            "The Beat That Lost Its Place": 0
+          }
+        },
+        "Old Hibbe's Sleep": {
+          "name": "Old Hibbe's Sleep",
+          "creatures": {
+            "Cub Who Can't Settle": 4,
+            "Old Hibbe, Who's Been Woken Up": 0
+          }
+        }
+      }
+    },
+    "Isbrodd": {
+      "name": "Isbrodd",
+      "open_zone": {
+        "name": "Isbrodd",
+        "creatures": {
+          "Ledge Goat": 4,
+          "Cornice Cat": 2,
+          "Alp Badger": 2,
+          "Rope-Cutter Crow": 2
+        }
+      },
+      "subzones": {
+        "Taubo": {
+          "name": "Taubo",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Flower Alp": {
+          "name": "The Flower Alp",
+          "creatures": {
+            "Alp Bee": 5,
+            "Alp Badger": 4,
+            "Ledge Goat": 2,
+            "The Goat on the Ledge That Isn't There": 0
+          }
+        },
+        "The Switchbacks": {
+          "name": "The Switchbacks",
+          "creatures": {
+            "Ledge Goat": 4,
+            "Rope-Cutter Crow": 5,
+            "Small Avalanche": 1
+          }
+        },
+        "The Halfway Stone": {
+          "name": "The Halfway Stone",
+          "creatures": {
+            "Rope-Cutter Crow": 4,
+            "Cornice Cat": 3
+          }
+        },
+        "The Pin": {
+          "name": "The Pin",
+          "creatures": {
+            "Rope-Cutter Crow": 5,
+            "Ledge Goat": 3,
+            "The Eagle Who Lives Underneath You": 0
+          }
+        },
+        "The Blue Fall": {
+          "name": "The Blue Fall",
+          "creatures": {
+            "Small Avalanche": 6,
+            "Cornice Cat": 3
+          }
+        },
+        "The Cold Shoulder": {
+          "name": "The Cold Shoulder",
+          "creatures": {
+            "Cornice Cat": 5,
+            "Small Avalanche": 4,
+            "The Snowman Nobody Built": 0
+          }
+        },
+        "The Last Hut": {
+          "name": "The Last Hut",
+          "creatures": {
+            "View-Keeper": 7,
+            "Small Avalanche": 1
+          }
+        },
+        "The Knife": {
+          "name": "The Knife",
+          "creatures": {
+            "View-Keeper": 4,
+            "Small Avalanche": 3
+          }
+        },
+        "The Top": {
+          "name": "The Top",
+          "safe": true,
+          "creatures": {}
+        }
+      },
+      "caves": {
+        "The Last Hut": {
+          "name": "The Last Hut",
+          "creatures": {
+            "Guest Who Signed In Twice": 4,
+            "Rope That's Been Let Go": 4,
+            "Smoke From No Fire": 4,
+            "View-Keeper in Slippers": 4,
+            "The Avalanche, Held Up for Now": 0,
+            "The Guest Who Never Checked Out": 0,
+            "The Rope With Something on the Other End": 0,
+            "The Stove That Won't Be Lit": 0,
+            "The View": 0,
+            "Warden Ulfar, Who Says There's Nothing to See": 0
+          }
+        },
+        "The Ice Chimney": {
+          "name": "The Ice Chimney",
+          "creatures": {
+            "Icicle With Ideas": 4,
+            "The Echo That Said It First": 0
+          }
+        },
+        "The Nest Under the Ledge": {
+          "name": "The Nest Under the Ledge",
+          "creatures": {
+            "Nestling, Still Hungry": 4,
+            "The Hen Who Sat on a Hill": 0
+          }
+        }
+      }
+    },
+    "Dypnatt": {
+      "name": "Dypnatt",
+      "open_zone": {
+        "name": "Dypnatt",
+        "creatures": {
+          "Ceiling Bat": 4,
+          "Root Spider": 3,
+          "Wind From Underneath": 2,
+          "Goat on the Ceiling": 2
+        }
+      },
+      "subzones": {
+        "Fangnett": {
+          "name": "Fangnett",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Bottom of the Pool": {
+          "name": "The Bottom of the Pool",
+          "creatures": {
+            "Ceiling Bat": 4,
+            "Net Moth": 4
+          }
+        },
+        "The Found Shelf": {
+          "name": "The Found Shelf",
+          "creatures": {
+            "Net Moth": 5,
+            "Root Spider": 2,
+            "The Stone That You Dropped": 0
+          }
+        },
+        "The Coffin Loft": {
+          "name": "The Coffin Loft",
+          "creatures": {
+            "Ceiling Bat": 6,
+            "Net Moth": 2
+          }
+        },
+        "The Umbrella Yard": {
+          "name": "The Umbrella Yard",
+          "creatures": {
+            "Slag on Its Way Down": 8
+          }
+        },
+        "The White Curtain": {
+          "name": "The White Curtain",
+          "creatures": {
+            "Sand That Missed": 8
+          }
+        },
+        "The Down-Growing Wood": {
+          "name": "The Down-Growing Wood",
+          "creatures": {
+            "Root Spider": 5,
+            "Goat on the Ceiling": 5,
+            "The Moth They Took for the Moon": 0
+          }
+        },
+        "Where the Rain Starts": {
+          "name": "Where the Rain Starts",
+          "creatures": {
+            "Wind From Underneath": 6,
+            "Goat on the Ceiling": 2,
+            "The Ornament That Nobody Owned Up To": 0
+          }
+        },
+        "The Dropped Stitch": {
+          "name": "The Dropped Stitch",
+          "creatures": {
+            "Net Moth": 5,
+            "Root Spider": 5
+          }
+        },
+        "The Hollow Root": {
+          "name": "The Hollow Root",
+          "creatures": {
+            "Root Spider": 5,
+            "Ceiling Bat": 3
+          }
+        }
+      },
+      "caves": {
+        "Under the Dropped Stitch": {
+          "name": "Under the Dropped Stitch",
+          "creatures": {
+            "Draft From Below": 4,
+            "One of the Unpicker's": 4,
+            "Thing That's Been Unclaimed": 4,
+            "Thread With an End to It": 4,
+            "How Far Down It Goes": 0,
+            "The Anchor That Let Go": 0,
+            "The Bell That Hasn't Landed Yet": 0,
+            "The Cloud They Caught by Mistake": 0,
+            "The Cow Who Rather Liked It": 0,
+            "The Unpicker": 0
+          }
+        },
+        "The King's Side of the Loft": {
+          "name": "The King's Side of the Loft",
+          "creatures": {
+            "Pallbearer Who Lost Count": 4,
+            "The King Who Fell Out of Bed": 0
+          }
+        },
+        "Inside the Hollow Root": {
+          "name": "Inside the Hollow Root",
+          "creatures": {
+            "Root Grub": 4,
+            "The Bat Who Says That You're Upside Down": 0
+          }
+        }
+      }
     }
   }
 }

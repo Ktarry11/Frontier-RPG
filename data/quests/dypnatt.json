@@ -1,0 +1,1944 @@
+{
+  "quests": [
+    {
+      "quest_id": "dyp_there_we_go",
+      "title": "There We Go",
+      "giver_npc_id": "dyp_innkeeper",
+      "zone": "dypnatt",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Both hands round that. Don't gulp it. You're looking at your feet, aren't you? Everybody does it. Look at me. You're quite safe. It's been here for a thousand years, and it's only rope, and it's never let anybody down. I came through that ceiling with a basket of washing. I'd only gone out to see if it was dry! That's twenty-six years back. I'll tell you what you can do, if you've got your legs. It's better if you've got something to do. It's the moths. They're pretty things, and they'll eat rope like you'd eat noodles, and they've been at the lines over by the pool. And there's the bats that go after the moths, they're no better, they hang off the knots by the dozen and they *swing*. You go and see to them. And bring me whatever they've chewed. I can't use it, but Runolf likes to know. You'll find that you've stopped looking down before you're halfway there.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Net Moth",
+          "count": 6,
+          "zone": "dypnatt"
+        },
+        {
+          "type": "kill",
+          "target": "Ceiling Bat",
+          "count": 4,
+          "zone": "dypnatt"
+        },
+        {
+          "type": "fetch",
+          "target": "dypq_rope",
+          "count": 5
+        }
+      ],
+      "accept_text": "It gives a bit when you walk. You'll want to give a bit as well.",
+      "turn_in_text": "There, you came all the way back along that root with your hands in your pockets. I was watching.\n\n(She's laying out the bits of rope, end to end. She's stopped smiling.)\n\nThat's not moths. That one is, and that is. But this one's been *undone*.\n\nDon't say anything to Tora about it, will you? Or perhaps you'd better say something to Tora. Only say it when she's put the cup down.",
+      "next_quest_id": "dyp_nobody_asks",
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Soup-Pot's Wand",
+          "slot": "ranged",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "wand",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "fire_spell_power": 32
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 18252,
+          "identity": "fire",
+          "icon_id": "gear_inv_wand_05",
+          "weapon_damage_min": 88,
+          "weapon_damage_max": 119,
+          "attack_speed": 1.9,
+          "block_value": 0
+        },
+        {
+          "name": "Soup-Pot's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "healing_power": 37,
+            "crit_chance_spell": 10
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 18252,
+          "identity": "mender",
+          "icon_id": "gear_inv_shoulder_23"
+        },
+        {
+          "name": "Soup-Pot's Gloves",
+          "slot": "hands",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "frost_spell_power": 37
+          },
+          "armor_value": 69,
+          "required_level": 60,
+          "sell_price": 14830,
+          "identity": "frost",
+          "icon_id": "gear_inv_gauntlets_15"
+        }
+      ],
+      "gear_reward_gear_level": 80,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dyp_nobody_asks",
+      "title": "Nobody Asks",
+      "giver_npc_id": "dyp_tora",
+      "zone": "dypnatt",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Somebody's unpicking it? (The cup goes over. She's got it before it's left the table, and she looks at it as if it'd bitten her.) That's all I needed. Sit down here, where I can see you and I can see up. I'm on till dark. I'm on till dark, and then I'm on again. No, there isn't anybody else. There's the girl, but she's got no idea. She thinks that it's a *game*. I've got to be able to see all of it, all of the time, there's four miles of ceiling. I used to like this job. I used to sit here and I'd sing. You'd hear a bit of a whistle, and you'd put your hand out, and there'd be somebody in it. You're new, so you'll want to know things. They always do, and I don't mind it. It stops me from counting. Only don't you ask me to look at you while I'm talking. And if I put my hand up, then lie down flat.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "falls",
+            "home",
+            "cup"
+          ]
+        }
+      ],
+      "accept_text": "You can talk, I'm listening to you. I'm just not looking.",
+      "turn_in_text": "I've never told anybody that. They all think that it's my age.\n\nI see it every night. I'm lying there, and it goes by, and I put out my hand, and I've always got something else in it.\n\nIt might've been a person. That's what it *is*. It was only a cup, and it might have been anybody.\n\nGo and see Gjurd for me. He writes it all down, everything that comes in. He sent me a note this morning, and I've not opened it. He doesn't send notes.",
+      "next_quest_id": "dyp_is_this_yours",
+      "requires_quests": [
+        "dyp_there_we_go"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Both-Handed Spaulders",
+          "slot": "shoulder",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 12,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "attack_power": 33
+          },
+          "armor_value": 271,
+          "required_level": 60,
+          "sell_price": 18252,
+          "identity": "earthen",
+          "icon_id": "gear_inv_shoulder_11"
+        },
+        {
+          "name": "Both-Handed Pauldrons",
+          "slot": "shoulder",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 36
+          },
+          "armor_value": 407,
+          "required_level": 60,
+          "sell_price": 18252,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_13"
+        },
+        {
+          "name": "Both-Handed Band",
+          "slot": "ring",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 30
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 13689,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_16"
+        }
+      ],
+      "gear_reward_gear_level": 80,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dyp_is_this_yours",
+      "title": "I Don't Suppose That You've Seen a...",
+      "giver_npc_id": "dyp_shelf",
+      "zone": "dypnatt",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's on the third shelf! No, I've gone too soon. You've not said it yet. You go on, you say it. 'I don't suppose that you've seen a stone.' It came in on the Thursday. It's about so big, it's gray, it's got a bit of moss on the one side. It came down from the fen. Somebody'd *dropped* it. They'd held it out over a pool, and they'd let go, to see what would happen. (He's looking at you over his spectacles.) I thought that it might be yours. Now, that isn't what I sent the note about. I've been doing the book, and I've been adding up, and there's something not right. You have a look for me. You go along the shelves. It's all there, it's in the order that it came. You start at the far end, with last year, and you walk along to this week. You'll see it. You don't need to be able to read. I only want somebody else to tell me it before I go frightening people.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "dypnatt",
+          "label": "Go along the Found Shelf, from last year to this week",
+          "spots": [
+            {
+              "x": 86,
+              "y": 92,
+              "text": "It's spoons, and it's a hat. It's a hat, and it's a glove, and it's a very small shoe. There's a ladder. There's a saucepan with the lid on. You pick up the lid. It's still got the potatoes in.\n\nThat's last year.\n\nYou walk along. It's spoons, and it's a turnip. It's a turnip, and it's a stone with some earth on it. It's a clod. It's a clod with barley in it. It's a clod as big as a dog. It's a *gatepost*.\n\nYou've got to this week. There aren't any spoons. There isn't any shelf, he's had to put it on the floor. It's all brown. There's a furrow in it, as straight as a ruler.\n\nThere's a boot at the end. It's got a ticket on it. It says, 'HOGNI. HE'S STILL WEARING THE OTHER ONE.'",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "You can touch things. You've just got to put them back where they weren't.",
+      "turn_in_text": "It's a field, isn't it? It's coming down a bit at a time, and the bits are getting bigger.\n\nThat's all off the one farm. That's Sunnavang, it's the good brown stuff. Somebody's plowed right through, and it's been crumbling round the edge of it since the spring.\n\nThere's a man sitting on that. I got his boot. It'd got a note in the toe, and it says, 'I'm not getting up.'\n\nIf that all goes at once... It's an *acre*. She can't catch an acre. We've got nothing that'd hold it, there's a hole in the big net that you could put a church through.\n\nSomebody's got to go up there and talk to him.",
+      "next_quest_id": "dyp_not_getting_up",
+      "requires_quests": [
+        "dyp_nobody_asks"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Third-Shelf Hood",
+          "slot": "head",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 17
+          },
+          "secondary_stats": {
+            "spell_power": 35,
+            "haste": 10
+          },
+          "armor_value": 84,
+          "required_level": 60,
+          "sell_price": 18252,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_helmet_10"
+        },
+        {
+          "name": "Third-Shelf Girdle",
+          "slot": "waist",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 10
+          },
+          "secondary_stats": {
+            "attack_power": 23,
+            "hit_rating": 10
+          },
+          "armor_value": 222,
+          "required_level": 60,
+          "sell_price": 12548,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_belt_27"
+        },
+        {
+          "name": "Third-Shelf Belt",
+          "slot": "waist",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 23,
+            "crit_chance_physical": 9
+          },
+          "armor_value": 138,
+          "required_level": 60,
+          "sell_price": 12548,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_belt_14"
+        }
+      ],
+      "gear_reward_gear_level": 80,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dyp_not_getting_up",
+      "title": "I'm Not Getting Up",
+      "giver_npc_id": "dyp_shelf",
+      "zone": "dypnatt",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Take him his boot. It's a good boot. You can't have a serious talk with somebody who's got one foot cold. His name's Hogni, he does the plowing up in Sunnavang, out in the middle of the big field. He looked round, one day, and he'd got sky in his furrow. And he sat down. I'd have sat down as well. They've all been out to him, they've been out with a ladder, and they've been out with a pie. He's said that it's quite all right just so long as he doesn't move. I can see what he means by it. But it's going without him. It's going all *round* him. You tell him to get up very slowly, and to walk to the hedge. And if he won't, and I don't think that he will, then you tell him about us. You can tell him that there's somebody underneath. I don't suppose that he knows. They none of them know it, up there. I should think it'd make a difference.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "sunnavang",
+          "label": "Take Hogni his boot, at the end of the furrow in Sunnavang",
+          "spots": [
+            {
+              "x": 126,
+              "y": 206,
+              "text": "He's sitting where he was, with his arms folded. The grass has grown up round him. There's a raven on his shoulder.\n\nThere's a crack in the earth. It starts by the hedge, and it comes all the way round, and it nearly meets. There's a bit of blue in it. It goes 'tick.'\n\nYou give him his boot. You tell him to get up very slowly.\n\n\"No,\" says Hogni. \"I've thought about it. It's when you *move*.\"\n\nYou tell him about the net. You tell him that there's a woman under here, right underneath where he's sitting, and she's looking up.\n\nHe doesn't say anything for a long time. The raven looks at him.\n\n\"What, is she there *now*?\" he says to you.\n\nHe unfolds one of his arms. He pats the ground, very gently, twice, as if there was somebody asleep downstairs.\n\n\"Well, that's nice of her,\" he says. \"I'll try to come down flat.\"",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "Walk round the outside. Don't you go near the tick.",
+      "turn_in_text": "He's going to try to come down *flat*?\n\n(He takes his spectacles off, and he wipes them, and he puts them on again.)\n\nHow long is there? Is it a day? It might be two.\n\nWell, I'd better go and tell her. I'll tell her with you standing there. I don't want to do it by myself.\n\nHe patted it? He really did that?\n\nThat's the first time that anybody's ever knocked.",
+      "next_quest_id": "dyp_the_unpicker",
+      "requires_quests": [
+        "dyp_is_this_yours"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Lost-Boot Waistguard",
+          "slot": "waist",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 19,
+            "strength": 8
+          },
+          "secondary_stats": {
+            "defense_rating": 15
+          },
+          "armor_value": 333,
+          "required_level": 60,
+          "sell_price": 12548,
+          "identity": "tank",
+          "icon_id": "gear_inv_belt_32"
+        },
+        {
+          "name": "Lost-Boot Longbow",
+          "slot": "ranged",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 10,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 18252,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_bow_04",
+          "weapon_damage_min": 88,
+          "weapon_damage_max": 119,
+          "attack_speed": 2.7,
+          "block_value": 0
+        },
+        {
+          "name": "Lost-Boot Slippers",
+          "slot": "feet",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 13
+          },
+          "secondary_stats": {
+            "nature_spell_power": 37
+          },
+          "armor_value": 69,
+          "required_level": 60,
+          "sell_price": 14830,
+          "identity": "nature",
+          "icon_id": "gear_inv_boots_plate_02"
+        }
+      ],
+      "gear_reward_gear_level": 80,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dyp_the_unpicker",
+      "title": "Knit One, Drop One",
+      "giver_npc_id": "dyp_tora",
+      "zone": "dypnatt",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's a field. It's a field, and it's got a man on it, and it's got an *ox*. (She's laughing, and it isn't a very good laugh.) I missed a cup! I can't do it. I don't mean that I won't, I'm just telling you. There isn't anybody who could. If I'd got the big net whole, and it was twice as thick, and there were ten of me, then I'd say that it was *stupid*. But there's a hole in it, and that's the only bit that I can do anything about. So you're going to go down there and get me my rope back. Runolf's been down as far as he dares. He says there's another net, underneath, it's all white, and it's the best knotting that he's ever seen in his life, and there's somebody humming. It's a spider that's been doing the unpicking. She's as big as a barn. I don't hold it against her, she'll have had her reasons. But I want that string, and I want it by tonight. And you'll have to get by whatever else she's got wrapped up in there, there's an anchor that went through on Sunday.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Anchor That Let Go",
+          "count": 1,
+          "zone": "under_the_dropped_stitch"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Unpicker",
+          "count": 1,
+          "zone": "under_the_dropped_stitch"
+        }
+      ],
+      "accept_text": "Don't get wound up. I mean it. Keep your arms in.",
+      "turn_in_text": "She'd *made* something? What was it?\n\n(You've got it over your shoulder. You put it down on the boards, and you undo the end, and you give it a shake. It goes all the way across the square. It goes over the edge. It's got a pattern in it, it's got all of the things that she'd ever seen go by. There's a cart, and there's a bell. There's a cow, with its legs out. There's a white cup, with a blue line round it.)\n\nThat's a net.\n\nThat's the best net that I ever saw. It's got no knots in, look, it's all the one *thread*.\n\nShe wasn't undoing it. She was making it bigger.\n\n(She's got her hand flat on the cup. She's been standing there for a while.)\n\nShe *saw* it.",
+      "next_quest_id": "dyp_wants_a_go",
+      "requires_quests": [
+        "dyp_not_getting_up"
+      ],
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Dropped-Stitch Breeches",
+          "slot": "legs",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 53,
+            "stamina": 30
+          },
+          "secondary_stats": {
+            "attack_power": 134
+          },
+          "armor_value": 669,
+          "required_level": 60,
+          "sell_price": 35127,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_05"
+        },
+        {
+          "name": "Dropped-Stitch Cloak",
+          "slot": "back",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 22,
+            "intellect": 18
+          },
+          "secondary_stats": {
+            "healing_power": 98
+          },
+          "armor_value": 205,
+          "required_level": 60,
+          "sell_price": 19320,
+          "identity": "healer",
+          "icon_id": "gear_inv_misc_cape_17"
+        },
+        {
+          "name": "Dropped-Stitch Legguards",
+          "slot": "legs",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 45,
+            "intellect": 37
+          },
+          "secondary_stats": {
+            "attack_power": 136
+          },
+          "armor_value": 1071,
+          "required_level": 60,
+          "sell_price": 35127,
+          "identity": "hunter",
+          "icon_id": "gear_inv_pants_05"
+        }
+      ],
+      "gear_reward_gear_level": 81,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dyp_wants_a_go",
+      "title": "Let Me Have a Go",
+      "giver_npc_id": "dyp_pip",
+      "zone": "dypnatt",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "She's going to try to do it by herself. I know her. She'll have sent you off to get some sleep. I've looked at that new net. It's beautiful, but it isn't tied on to anything! It wants a line at every corner, and it wants another one in between, and they've got to be as strong as what it's made of or they'll go off like a banjo. I've worked it out on the back of a plate. It's thirty-two lines. That's ninety people, with three to a rope. I know that she says you can only do it with one pair of hands, so that you can *feel* it. But I've watched her, and she's only got the two! We could all feel it. We could just do what she does. I've got it all planned, and I've been round everybody, and they've said yes, even the orc. I just haven't told Tora. I need silk for the lines. It's the root spiders that have got it, over in the wood. You get me the silk, and I'll do the plaiting. And would you *please* not tell her that it was my idea?",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Root Spider",
+          "count": 7,
+          "zone": "dypnatt"
+        },
+        {
+          "type": "fetch",
+          "target": "dypq_silk",
+          "count": 7
+        }
+      ],
+      "accept_text": "If they drop on you then drop as well. It's no good standing there.",
+      "turn_in_text": "That's enough for thirty-two! I can do that. I can do that by tonight, if Kettil does the hooks.\n\nI caught four eggs this morning, *and* the kettle. I didn't look at my hands. I looked at the eggs.\n\n(There's a creak. You both look up. There's a small brown trickle coming out of the ceiling, a long way off, and it's got the light on it.)\n\nThat isn't two days. That's not even one.\n\nGo and get her. No, I'll go. No, you go and get *everybody*, and I'll go and stand behind her, and she can shout at me when we've done it.",
+      "next_quest_id": "dyp_here_it_comes",
+      "requires_quests": [
+        "dyp_the_unpicker"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Egg-Catcher's Mantle",
+          "slot": "shoulder",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 10,
+            "spirit": 7
+          },
+          "secondary_stats": {
+            "healing_power": 42
+          },
+          "armor_value": 84,
+          "required_level": 60,
+          "sell_price": 18252,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_shoulder_29"
+        },
+        {
+          "name": "Egg-Catcher's Legplates",
+          "slot": "legs",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "healing_power": 53
+          },
+          "armor_value": 481,
+          "required_level": 60,
+          "sell_price": 22815,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Egg-Catcher's Wristguards",
+          "slot": "wrist",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 37
+          },
+          "armor_value": 222,
+          "required_level": 60,
+          "sell_price": 11407,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_bracer_17"
+        }
+      ],
+      "gear_reward_gear_level": 80,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dyp_here_it_comes",
+      "title": "Here It Comes",
+      "giver_npc_id": "dyp_tora",
+      "zone": "dypnatt",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Who's tied that? Who put all of these lines on? There's thirty-two of them. (She looks round. There's nobody looking at her. Ulrikke's very interested in a knot.) I see. It won't work. You can't have ninety people on a net, you'd be all over the place. It's got to be one pair of hands. It's got to be somebody who, well, it's got to be *me*. (There's a crack like a cannon, up in the roof.) There isn't time. There isn't time for me to be right about it! All of you, get on! Three to a line, and get your heels in, and you don't pull till I say, and you don't look at it, you look at *me*. But you're no good to me on a rope, you're too light, you'd be in the soup. There'll be all sorts coming down ahead of it. There's sand, and there's that hot stuff, and if it gets on the lines then we've had it. You stand out there on the net, and you keep it *clean*.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "dyp_here_it_comes",
+          "count": 1,
+          "label": "Keep the big net clear, while everybody in Fangnett holds it up"
+        }
+      ],
+      "accept_text": "If I say 'give,' then that's not for you. You just stay put.",
+      "turn_in_text": "We've got a field.\n\nI've never had a *field*.\n\n(She's sitting on the edge of it with her boots in the barley. Her hands are lying in her lap, palms up, and they're quite still. They're bleeding a bit. She's looking at them as if they were somebody else's.)\n\nI couldn't feel which one was me. I had the line, and it came on, and I thought, 'That's it, that's more than I've got.' And it wasn't. There was *more*. It just went on back, and back.\n\nI've been doing it on my own for thirty-eight years. Nobody ever told me that I had to.\n\nWhere's that girl? I'm going to have a word with her.",
+      "next_quest_id": "dyp_which_way_up",
+      "requires_quests": [
+        "dyp_wants_a_go"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Everybody's Bracers",
+          "slot": "wrist",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 8,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 33
+          },
+          "armor_value": 138,
+          "required_level": 60,
+          "sell_price": 11407,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_10"
+        },
+        {
+          "name": "Everybody's Vambraces",
+          "slot": "wrist",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9
+          },
+          "secondary_stats": {
+            "attack_power": 23,
+            "crit_chance_physical": 9
+          },
+          "armor_value": 333,
+          "required_level": 60,
+          "sell_price": 11407,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_bracer_09"
+        },
+        {
+          "name": "Everybody's Sash",
+          "slot": "waist",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 25,
+            "spell_hit_rating": 11
+          },
+          "armor_value": 69,
+          "required_level": 60,
+          "sell_price": 12548,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_belt_07"
+        }
+      ],
+      "gear_reward_gear_level": 80,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dyp_which_way_up",
+      "title": "The Other Hand",
+      "giver_npc_id": "dyp_pip",
+      "zone": "dypnatt",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "She had a word with me. She said, 'You were late on the second give.' And then she said, 'Tuesdays, Thursdays, and every other Sunday.' I've got *Tuesdays*! Hogni's staying for his supper. They sent the hoist down for him, and he said that he'd get the next one. He's never seen it from this side. He's out on the end of the boards with Tora, they've got their legs over. She's sitting *down*. She's got her back to the net! I'm on now, that's why I'm not looking at you, I'm sorry if it's rude. She says that you're to go out there and have some soup with them, and I'm to send you over with the cups. It's those four on the tray. They don't match. They never do, they've all come from different kitchens. Go carefully, there's a bit of a swell on, it's the ox. He won't settle. And if you should happen to drop one, then don't you worry about it. I've got it.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "dypnatt",
+          "label": "Take the cups out to the edge, and sit down",
+          "spots": [
+            {
+              "x": 176,
+              "y": 136,
+              "text": "They've left you a space. You sit down, and you put your legs over.\n\nHogni's got both his boots on. He's looking between his knees, at all of those little lights.\n\n\"So that's what was under it,\" he says.\n\nNobody says anything for a bit. Tora takes a cup, and she passes one along. You pass one along. It's wet, and there's a bit of a swell, and it goes.\n\nIt's a white one. It turns over. It's still got the soup in it.\n\nTora puts her hand out. She isn't looking. She's saying something to Hogni about turnips. The cup goes into her hand with a small 'tock,' the right way up, and there isn't a drop gone.\n\nShe looks at it.\n\nShe drinks it.\n\n\"That's a good soup,\" says Tora.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "I'm not looking at you. I'm smiling, though.",
+      "turn_in_text": "I *saw* that! I was only half looking, but I saw it! She never even turned her head!\n\nShe's told me that when you're really good at it, you don't catch things. You're just where they're going to be. I said, 'How do you know where they're going to be?' and she said, 'You stop thinking about the last one.'\n\nThat spider's been up. She put one leg over the edge of the boards, and she looked at how we'd done the corners. I think she was a bit *sniffy* about it. She's doing them again.\n\nThere's a whistle. Hold on a moment.\n\n(She puts out her left hand. There's a hat in it.)\n\nThere we go.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "dyp_here_it_comes"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "White-Cup Staff",
+          "slot": "main_hand",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 34
+          },
+          "secondary_stats": {
+            "spell_power": 76
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 28519,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_24",
+          "weapon_damage_min": 57,
+          "weapon_damage_max": 77,
+          "attack_speed": 2.9,
+          "block_value": 0
+        },
+        {
+          "name": "White-Cup Jerkin",
+          "slot": "chest",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 16,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 42
+          },
+          "armor_value": 200,
+          "required_level": 60,
+          "sell_price": 22815,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_03"
+        },
+        {
+          "name": "White-Cup Leggings",
+          "slot": "legs",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 19
+          },
+          "secondary_stats": {
+            "holy_spell_power": 53
+          },
+          "armor_value": 100,
+          "required_level": 60,
+          "sell_price": 22815,
+          "identity": "holy",
+          "icon_id": "gear_inv_pants_14"
+        }
+      ],
+      "gear_reward_gear_level": 80,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dyp_any_minute",
+      "title": "Any Minute Now",
+      "giver_npc_id": "dyp_smith",
+      "zone": "dypnatt",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Give me your ear. No, put it on the *hook*. You can hear it all come through the iron, if there's anything on the end. Do you hear that? It's going 'bong.' It's a bell. It went by us a fortnight ago. It came off some tower, it was going like the clappers, and it went clean through the hole. I thought, 'Well, that's gone.' And it's *still going*. It's down there in that spider's web, all done up, and it hasn't stopped. It's making the whole net buzz. I've had shackles working loose that I'd have bet my life on. And I've put a line on it, and I've had a listen, and do you know what I think it is? I think that it doesn't know it's been caught. It's still waiting to land! It's got itself all tensed up. You can't sleep like that, I know I couldn't. You go down there and give it a good bang, and get it over with. And then it can stop thinking about it.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Bell That Hasn't Landed Yet",
+          "count": 1,
+          "zone": "under_the_dropped_stitch"
+        }
+      ],
+      "accept_text": "Plug your ears up, and then you'd better plug up the hook.",
+      "turn_in_text": "It's gone quiet. Listen to that.\n\nWhat did it do? It went 'oh'?\n\n(He's got his hand on the line. He's grinning.)\n\nI can feel it. It's just rocking. It's like when you've put a baby down.\n\nI've asked Tora if we can hang it up in the square. We've never had a bell. We could ring it when there's one coming. I said that we'd ask it first, mind. It might've had enough of that sort of thing.",
+      "next_quest_id": null,
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Shackle-Tester's Hauberk",
+          "slot": "chest",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 57,
+            "intellect": 48
+          },
+          "secondary_stats": {
+            "attack_power": 113
+          },
+          "armor_value": 1071,
+          "required_level": 60,
+          "sell_price": 35127,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_chain_04"
+        },
+        {
+          "name": "Shackle-Tester's Breastplate",
+          "slot": "chest",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 98,
+            "strength": 60
+          },
+          "secondary_stats": {
+            "parry_rating": 44
+          },
+          "armor_value": 1606,
+          "required_level": 60,
+          "sell_price": 35127,
+          "identity": "warden",
+          "icon_id": "gear_inv_chest_plate05"
+        },
+        {
+          "name": "Shackle-Tester's Pendant",
+          "slot": "neck",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 38,
+            "stamina": 23
+          },
+          "secondary_stats": {
+            "attack_power": 56,
+            "crit_chance_physical": 17
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 21076,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_09"
+        }
+      ],
+      "gear_reward_gear_level": 81,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dyp_no_milk",
+      "title": "She's Going to Do It Again",
+      "giver_npc_id": "dyp_innkeeper",
+      "zone": "dypnatt",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Would you like to know why there's no milk in that? I'll tell you why there's no milk. It's because the cow *won't stop jumping off*. She came down in February. She was the calmest cow that I ever saw, she got up out of the net and she had a look round, and you could see her thinking, 'Well! What was *that*?' And we sent her home. And she was back in the morning. She takes a run at it! She's gone off the pier at Skarhavn, and she's gone down the big furrow. And now she's found that hole in the net, and there's a bit more of it if you go through there. So she's down in the web, and she's going up and down like a bucket in a well, and nobody can get near her with a bucket. And there's a cloud that's got itself caught up in the same bit. I'd let it go, the poor thing, it was only on its way somewhere. But it's in a temper. It rained in my *soup*.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Cow Who Rather Liked It",
+          "count": 1,
+          "zone": "under_the_dropped_stitch"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Cloud They Caught by Mistake",
+          "count": 1,
+          "zone": "under_the_dropped_stitch"
+        }
+      ],
+      "accept_text": "Stand to one side of her. She doesn't steer.",
+      "turn_in_text": "I heard the cloud go. It went by the window at a run. It rattled the shutters, and then it came back, and it did a *very* small rainbow, and it went off again.\n\nAnd she's stopped? She let you milk her?\n\n(You give her the bucket. She looks in it. She puts a finger in, and she lifts it up, and it all comes up after the finger.)\n\nThat's not milk any longer. It's gone to *butter*.\n\nWell, that's what comes of it. I'm not going to say anything to her. If it's going to come out like that, then she can jump off whenever she likes.",
+      "next_quest_id": null,
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Flying-Cow Cuffs",
+          "slot": "wrist",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 38,
+            "stamina": 26
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 116
+          },
+          "armor_value": 231,
+          "required_level": 60,
+          "sell_price": 17563,
+          "identity": "void",
+          "icon_id": "gear_inv_bracer_01"
+        },
+        {
+          "name": "Flying-Cow Gauntlets",
+          "slot": "hands",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 29
+          },
+          "secondary_stats": {
+            "attack_power": 78,
+            "crit_chance_physical": 29
+          },
+          "armor_value": 741,
+          "required_level": 60,
+          "sell_price": 22832,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_gauntlets_22"
+        },
+        {
+          "name": "Flying-Cow Grips",
+          "slot": "hands",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 29
+          },
+          "secondary_stats": {
+            "attack_power": 81,
+            "hit_rating": 29
+          },
+          "armor_value": 463,
+          "required_level": 60,
+          "sell_price": 22832,
+          "identity": "assassin",
+          "icon_id": "gear_inv_gauntlets_20"
+        }
+      ],
+      "gear_reward_gear_level": 81,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dyp_nine_seconds",
+      "title": "Nine Seconds, and Then You Can't See It",
+      "giver_npc_id": "dyp_gnome",
+      "zone": "dypnatt",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You're a fresh pair of eyes! Mine keep watering. I need somebody to look at things getting smaller. It's for science. I've dropped a hundred and twelve apples. You hold it out, and you let go, and you count, and I've got a graph. Everybody else thinks that I'm wasting apples! And there's something funny about it. They all go down at the same speed, and that's fine, that's just how it ought to be. But I've done it off the boards, and I've done it off the big net, and I've done it from right over by where the rain is. And it isn't the same. I think that it's something to do with the *draft*. I'd like you to do three for me. I'll give you a potato, and I'll give you a feather, and I'll give you this. It's a note. I've been putting one in with every tenth apple. It just says who I am, and that I'm quite all right, and would they write back. Nobody's written back yet. Do that one last.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "dypnatt",
+          "label": "Drop the potato, and the feather, and then the note",
+          "spots": [
+            {
+              "x": 146,
+              "y": 156,
+              "text": "You hold out the potato, and you let go.\n\nIt goes away from you without any fuss. You count it down. At nine, you can't see it.\n\nYou find that you're standing on one leg.",
+              "r": 3
+            },
+            {
+              "x": 146,
+              "y": 114,
+              "text": "You hold out the feather, and you let go.\n\nIt stays where it is.\n\nIt thinks about it. It goes up a bit, past your nose, and it goes round, and it settles down on the top of your head.",
+              "r": 3
+            },
+            {
+              "x": 148,
+              "y": 222,
+              "text": "The rain's going up, all round you, without a sound. You hold out the note.\n\nYou can see one of those little towns, right down between your boots. There's a line of smoke. You wait until you think that you're over the middle of it.\n\nYou let go. It opens out, like a wing, and it goes down in big slow circles. You count nine, and you count ninety, and it's still going.\n\nYou don't count any more. You just watch it.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "Don't throw it! You've got to only let go. It's very hard to only let go.",
+      "turn_in_text": "Nine, and *up*? It went up? And the note's still going?\n\nI'll have to do the whole graph again! This is wonderful!\n\n(She's got a pencil in each hand. She stops.)\n\nI did fall for a very long time, you know. I was timing it. I got to four hundred and eleven. And I remember that I thought, 'I do hope that somebody's written this down.'\n\nI don't really mind if they don't write back. I just like to think of somebody picking it up. They'd be out in a field. They'd look *up*.",
+      "next_quest_id": null,
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Stopwatch Handguards",
+          "slot": "hands",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 10
+          },
+          "secondary_stats": {
+            "attack_power": 23,
+            "hit_rating": 10
+          },
+          "armor_value": 333,
+          "required_level": 60,
+          "sell_price": 14830,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_gauntlets_12"
+        },
+        {
+          "name": "Stopwatch Blade",
+          "slot": "main_hand",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 36
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 21674,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_34",
+          "weapon_damage_min": 104,
+          "weapon_damage_max": 141,
+          "attack_speed": 2.4,
+          "block_value": 0
+        },
+        {
+          "name": "Stopwatch Robe",
+          "slot": "chest",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 19
+          },
+          "secondary_stats": {
+            "frost_spell_power": 53
+          },
+          "armor_value": 100,
+          "required_level": 60,
+          "sell_price": 22815,
+          "identity": "frost",
+          "icon_id": "gear_inv_shirt_white_01"
+        }
+      ],
+      "gear_reward_gear_level": 80,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dyp_ate_my_hat",
+      "title": "From Above",
+      "giver_npc_id": "dyp_orc",
+      "zone": "dypnatt",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I had a hat. I had it from my father. I was walking under the trees with my basket, and I felt a small breath on the top of my head. It is goats. They walk on the ceiling. I said this to the big woman, and she nodded, as if I had said that it was Tuesday. They were born there, and nobody has told them, and they look down at you with such *pity*. And they eat hats. They reach down, and there's a crunch, and you have a brim. I've lost my father's hat, and I've lost two that I was given. They've started to drop on people. I would like it to stop. I've not had very much, since I came here. I had a hat. I'd like you to bring back whatever's left of them. You will say that it's only hats. I had a great many things that I should have held on to harder, and I would like to begin with something small.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Goat on the Ceiling",
+          "count": 7,
+          "zone": "dypnatt"
+        },
+        {
+          "type": "fetch",
+          "target": "dypq_hat",
+          "count": 6
+        }
+      ],
+      "accept_text": "You must look up. I know that it's a strange thing to be told, but they're always above you.",
+      "turn_in_text": "This is his. This one, with the red thread.\n\n(There's a ring of felt, and nothing in the middle. She puts it on. It sits on her ears like a crown.)\n\nIt's better. You can feel the wind.\n\nI told them. It was last night, at supper. I said, 'I left my brother on that airship. We'd had words, and I went out on the rail to be angry, and I leaned on it.' I said it to the soup. And nobody spoke. And the old one with the spectacles got up, and he went away, and he came back. He'd got a boot. It had a ticket on it, from the same day. He said, 'Is this your brother's? He's been up on the hoist nine times to *ask*.'",
+      "next_quest_id": null,
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Brim-Keeper's Cap",
+          "slot": "head",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 21,
+            "agility": 14
+          },
+          "secondary_stats": {
+            "dodge_rating": 11
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 18252,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_07"
+        },
+        {
+          "name": "Brim-Keeper's Band",
+          "slot": "ring",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 10,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 13689,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_15"
+        },
+        {
+          "name": "Brim-Keeper's Coif",
+          "slot": "head",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "spell_power": 39,
+            "crit_chance_spell": 7
+          },
+          "armor_value": 271,
+          "required_level": 60,
+          "sell_price": 18252,
+          "identity": "mail_caster",
+          "icon_id": "gear_inv_helmet_45"
+        }
+      ],
+      "gear_reward_gear_level": 80,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dyp_come_back_to_you",
+      "title": "It's Come Back to You",
+      "giver_npc_id": "dyp_shelf",
+      "zone": "dypnatt",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "About that stone. I'm afraid that there's been a development. It's got off the shelf. I said that I thought it was yours, and I think that it heard me. It's been very quiet, up till now. It was sitting there with its ticket on. And I said, 'They'll be along for you,' just to be nice, and it sort of *hunched*. It's been putting things on. It's had two gateposts and most of a wall. It's eleven feet tall, and it's walking up and down out there, and it's muttering. You know what it is, don't you? It's got feelings. It was perfectly all right where it was, there was a bit of moss. And somebody picked it up, and they looked it in the eye, and they held it out over nothing. I'm not saying that you did wrong! You weren't to know. But I think that you ought to go and see it. And there's a wind got up with it, that's come to see what the shouting's about.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Stone That You Dropped",
+          "count": 1,
+          "zone": "dypnatt"
+        },
+        {
+          "type": "kill",
+          "target": "Wind From Underneath",
+          "count": 4,
+          "zone": "dypnatt"
+        }
+      ],
+      "accept_text": "I'd say sorry first, if I were you. And then I'd duck.",
+      "turn_in_text": "It let you pick it up?\n\n(It's sitting in your hand. It's gray, and it's about so big, and it's got a bit of moss on the one side. It's quite warm.)\n\nIt only wanted to see if you'd do it *again*.\n\nThat's most of what's on these shelves, if you ask me. It isn't lost. It just wants somebody to have noticed.\n\nI'm going to cross it off. I don't often get to do that. (He licks his pencil, and he does it very slowly, and he looks extremely happy.) *Claimed*.",
+      "next_quest_id": null,
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Ticket-Writer's Gloves",
+          "slot": "hands",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 32
+          },
+          "secondary_stats": {
+            "spell_power": 96,
+            "haste": 27
+          },
+          "armor_value": 231,
+          "required_level": 60,
+          "sell_price": 22832,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_gauntlets_31"
+        },
+        {
+          "name": "Ticket-Writer's Helm",
+          "slot": "head",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 40,
+            "intellect": 20
+          },
+          "secondary_stats": {
+            "attack_power": 95,
+            "crit_chance_physical": 27
+          },
+          "armor_value": 1359,
+          "required_level": 60,
+          "sell_price": 28101,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_helmet_61"
+        },
+        {
+          "name": "Ticket-Writer's Greaves",
+          "slot": "feet",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 32,
+            "intellect": 32
+          },
+          "secondary_stats": {
+            "attack_power": 88
+          },
+          "armor_value": 741,
+          "required_level": 60,
+          "sell_price": 22832,
+          "identity": "earthen",
+          "icon_id": "gear_inv_boots_wolf"
+        }
+      ],
+      "gear_reward_gear_level": 81,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dyp_it_was_green",
+      "title": "It's Gone Green",
+      "giver_npc_id": "dyp_yard",
+      "zone": "dypnatt",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Put the lid up! (There's a clang.) That's it, you're learning. You can come out in a minute. I like it here. You get your supper cooked. It's only what they pour off the top, up in Glodmark, and it's come down through here every night since there was an up. We put up the lids, and it runs off the side, and off it goes. There's never been any harm in it. But I'll tell you, there's something the matter with somebody up there. It's gone *pretty*. It used to be a sort of a brown. And it comes slower, and it's all colors, and I can't get the lads to stay under! They stick their heads out to look. I've got four of them with no hair. And the drops have got ideas, they think that they're somebody. You've got slag getting up and strutting about. Go and knock a few of them on the head for me. And bring us a bit of the green, if you can find any. It's for my wife. She doesn't get out here.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Slag on Its Way Down",
+          "count": 7,
+          "zone": "dypnatt"
+        },
+        {
+          "type": "fetch",
+          "target": "dypq_drop",
+          "count": 5
+        }
+      ],
+      "accept_text": "You look at the *lid*, you don't look at the sky. That's what I tell them.",
+      "turn_in_text": "Oh, that's a good one. Look, it's got a bit of gold in the middle.\n\n(You tell him about Liv, and about the lever. You tell him about a boy on a beach. He's stopped with his hand halfway to his head.)\n\nIt's for *somebody*? It's going to a little lad?\n\nAnd I've been putting a lid over it.\n\n(It's getting dark. There's a whistle, a long way up. He looks at his umbrella. He folds it up, and he steps out from under, and he takes off his hat.)\n\nThey grow back. Eyebrows, I mean.",
+      "next_quest_id": null,
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Umbrella-Man's Boots",
+          "slot": "feet",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 30,
+            "crit_chance_spell": 8
+          },
+          "armor_value": 138,
+          "required_level": 60,
+          "sell_price": 14830,
+          "identity": "mender",
+          "icon_id": "gear_inv_boots_02"
+        },
+        {
+          "name": "Umbrella-Man's Sabatons",
+          "slot": "feet",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 29
+          },
+          "armor_value": 333,
+          "required_level": 60,
+          "sell_price": 14830,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_fabric_01"
+        },
+        {
+          "name": "Umbrella-Man's Hood",
+          "slot": "head",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 17
+          },
+          "secondary_stats": {
+            "nature_spell_power": 45
+          },
+          "armor_value": 84,
+          "required_level": 60,
+          "sell_price": 18252,
+          "identity": "nature",
+          "icon_id": "gear_inv_helmet_10"
+        }
+      ],
+      "gear_reward_gear_level": 80,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dyp_jar_for_the_noses",
+      "title": "A Jar for the Noses",
+      "giver_npc_id": "dyp_curtain",
+      "zone": "dypnatt",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Hold your breath a minute. That was a chin, I think. No, it's an elbow. It's all come from the statues. They were there for hundreds of years, and the wind had them, and it's gone down to this. Most of it's just sand. But you'll get a bit that's still got something in it. It'll have a corner. I can tell you who carved it, now, I've got my eye in. There's a fellow who did all of his noses with a tiny little bump, and I've got nine of those. I think it was his mother. I put them in the jar, and when I've got enough of them I'm going to take them back up. I only want the ones with somebody in. But there's a whole lot of it that's missed. It's supposed to go *past*, and it's got blown in here, and it's whirling about and it's taking the paint off my hut. It'll have some good ones in it. You go and give it a shake.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Sand That Missed",
+          "count": 7,
+          "zone": "dypnatt"
+        },
+        {
+          "type": "fetch",
+          "target": "dypq_nose",
+          "count": 6
+        }
+      ],
+      "accept_text": "You'll want to squint. And if you feel something small go in your ear, then don't lose it.",
+      "turn_in_text": "That's him, that's the bump! I've got *ten* of him!\n\n(He's laying them out on his palm. They're so small that he's got to do it with a wet finger. There's a row of ten noses, and they've all got the same bump.)\n\nThey start off a bit rough, that's when he was a lad. And they get better. And then they get smaller, and there's something about them. I think that he was doing it from memory, by the end.\n\nI never knew her. She'll have been gone for five hundred years. If she walked in here, then I'd know her *anywhere*.",
+      "next_quest_id": null,
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Sand-Sifter's Knife",
+          "slot": "main_hand",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 14,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 36
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 21674,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_20",
+          "weapon_damage_min": 104,
+          "weapon_damage_max": 141,
+          "attack_speed": 1.8,
+          "block_value": 0
+        },
+        {
+          "name": "Sand-Sifter's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11
+          },
+          "secondary_stats": {
+            "attack_power": 29,
+            "crit_chance_physical": 11
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 18252,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_shoulder_26"
+        },
+        {
+          "name": "Sand-Sifter's Slippers",
+          "slot": "feet",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8,
+            "spirit": 7
+          },
+          "secondary_stats": {
+            "healing_power": 33
+          },
+          "armor_value": 69,
+          "required_level": 60,
+          "sell_price": 14830,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_boots_02"
+        }
+      ],
+      "gear_reward_gear_level": 80,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dyp_her_side",
+      "title": "She's Got All the Blankets",
+      "giver_npc_id": "dyp_loft",
+      "zone": "dypnatt",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Hush a moment. There, that was a toe. He's walked into the end of it again. That's every night this week, and I can't sit here and listen to it. It's a king, and it's a queen, and I couldn't tell you their names. They had a bed made. It's oak, it's all carved, it's got a pillow at each end, since he liked the window. And he's fallen out of it. He'll only have rolled over! He's been going round and round in there, in the dark, in one slipper, trying to find which side he got out of. It's no good my calling to him, he's shy. And all of his bearers have got up to help, the ones who carried him in, and they've got themselves in a muddle. There's supposed to be eight. They count, and they get seven, and they look under things. They're putting everybody in the wrong boxes. If you'd be kind enough to sort them out, and then you take him by the arm, and you walk him round to *his* side. He'll fight you. They always do, when they're overtired.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The King Who Fell Out of Bed",
+          "count": 1,
+          "zone": "kings_side_of_the_loft"
+        },
+        {
+          "type": "kill",
+          "target": "Pallbearer Who Lost Count",
+          "count": 6,
+          "zone": "kings_side_of_the_loft"
+        }
+      ],
+      "accept_text": "You'll have to whisper, she's a light sleeper. She's got six hundred years to go yet, if she's lucky.",
+      "turn_in_text": "Is he in? He's really in? Did he say anything?\n\n(You tell her. He'd got the one knee up on the edge, and he'd stopped, and he'd said, very quietly, 'Is there room?' And there'd been a noise like somebody sighing. And there was a hand, just the bones of one, and it'd lifted up the corner of the blanket.)\n\n(She's got her handkerchief out.)\n\nMy Arne snored. I used to put my cold feet on him. I'd give anything.\n\nI've put some oil on the hinge. They'll be all right, now.",
+      "next_quest_id": null,
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Chain-Oiler's Spaulders",
+          "slot": "shoulder",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 37
+          },
+          "secondary_stats": {
+            "attack_power": 97,
+            "hit_rating": 37
+          },
+          "armor_value": 906,
+          "required_level": 60,
+          "sell_price": 28101,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_shoulder_20"
+        },
+        {
+          "name": "Chain-Oiler's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 78,
+            "strength": 31
+          },
+          "secondary_stats": {
+            "defense_rating": 63
+          },
+          "armor_value": 1359,
+          "required_level": 60,
+          "sell_price": 28101,
+          "identity": "tank",
+          "icon_id": "gear_inv_shoulder_07"
+        },
+        {
+          "name": "Chain-Oiler's Cloak",
+          "slot": "back",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 32,
+            "stamina": 19
+          },
+          "secondary_stats": {
+            "attack_power": 83
+          },
+          "armor_value": 205,
+          "required_level": 60,
+          "sell_price": 19320,
+          "identity": "strength",
+          "icon_id": "gear_inv_misc_cape_13"
+        }
+      ],
+      "gear_reward_gear_level": 81,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dyp_do_their_boots",
+      "title": "It's a Bit Drafty Today",
+      "giver_npc_id": "dyp_loft",
+      "zone": "dypnatt",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's Sunday, isn't it? It might be. I do them on a Sunday, and I did them yesterday, and I think that I'd like to do them again. It's the ones who didn't get a box. They were only soldiers. They dug them in standing up, so that they'd be ready, and they dug it all too deep, and there's their feet. They're sticking right down through the roof, forty pairs of them. The first time that I came up here I screamed the place down. And then I thought, 'Those are good boots. Somebody ought to look after those.' So I do. I've got my brush, and I've got a tin of the brown. But I can't reach the back row since I had my hip. They're all dusty, I can see it from here. They'll be thinking that I've forgotten them. It wouldn't take you long. And would you say something, while you do it? I just tell them what the weather's like. They're facing the other way. They don't get to see it.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "dypnatt",
+          "label": "Polish the boots on the back row of the Coffin Loft, and tell them about the weather",
+          "spots": [
+            {
+              "x": 142,
+              "y": 46,
+              "text": "They come down out of the earth at about the height of your chin. They're giants' boots, and each of them's as big as a barrel, and they've all got nails in. Somebody's mended that one. Somebody's put a new lace in this.\n\nYou spit on the brush. You start at the heel.\n\nYou tell them that it's fine. You tell them there's a bit of a breeze, and there's a bank of cloud going by, over to the west, and it's pink all along the top. You tell them that there's barley in, up in Sunnavang. You tell them that nobody's come over the pass.\n\nYou do forty pairs. It takes you until dark.\n\nWhen you get to the last one, you see that the toe's moved. It was pointing straight ahead, and now it's turned out a bit, to the side. It's how you'd stand if somebody had told you, 'At ease.'",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "It's small circles, and don't be mean with the brown.",
+      "turn_in_text": "Oh, they do look smart! You've got a lovely shine on that.\n\nDid you tell them? I'm glad of that. I always say that nobody's come over the pass. It's what I'd want to know.\n\nThey're only lads, most of them. You can tell by the way that they've walked their heels down.\n\nI don't suppose that it does them any good. But I'll tell you who it does good to. I was that lonely when I first dropped in here. I'd got nobody. And I looked up, and there were forty pairs of boots that needed doing.",
+      "next_quest_id": null,
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Boot-Polisher's Mantle",
+          "slot": "shoulder",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 32,
+            "spell_hit_rating": 12
+          },
+          "armor_value": 84,
+          "required_level": 60,
+          "sell_price": 18252,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_shoulder_25"
+        },
+        {
+          "name": "Boot-Polisher's Girdle",
+          "slot": "waist",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 10,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 28
+          },
+          "armor_value": 222,
+          "required_level": 60,
+          "sell_price": 12548,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_28"
+        },
+        {
+          "name": "Boot-Polisher's Belt",
+          "slot": "waist",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 29
+          },
+          "armor_value": 138,
+          "required_level": 60,
+          "sell_price": 12548,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_16"
+        }
+      ],
+      "gear_reward_gear_level": 80,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dyp_think_youll_find",
+      "title": "I Think You'll Find",
+      "giver_npc_id": "dyp_wood",
+      "zone": "dypnatt",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Can I ask you something, and you'll tell me the truth? Which way's up? Are you sure about that? Are you *quite* sure? I was sure. I've been climbing down these trees since I was so high. And I was having my sandwich, outside of the big root there, and there was this voice said, 'You've got that on the wrong way round.' It was a bat. He was hanging there, he'd got his arms folded. And he started to explain it to me. He's very calm. He says that the rock's the ground, since it's *hard*, and things grow out of it. He said, 'Which way do trees grow, madam?' I didn't have an answer to it! I've not been right since. I've got to hold on to things. I put my hat on my foot. And he's got a lot of grubs in there with him, he's been giving them lessons, and now they walk about on their backs. I want you to go and win the argument. I don't mind how you do it. I can't stop *thinking* about it.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Bat Who Says That You're Upside Down",
+          "count": 1,
+          "zone": "inside_the_hollow_root"
+        },
+        {
+          "type": "kill",
+          "target": "Root Grub",
+          "count": 6,
+          "zone": "inside_the_hollow_root"
+        }
+      ],
+      "accept_text": "Whatever you do, don't let him draw you a diagram.",
+      "turn_in_text": "What did you say to him?\n\nYou dropped a *sandwich*?\n\n(She thinks about it. You can see it working its way through.)\n\nAnd he watched it go, and he said, 'Ah.'\n\nSo I'm the right way up!\n\nHe came by, afterward. He was very decent about it. He says that he's going to have to start again from the beginning. And then he looked at the trees, and he looked at the ceiling. He said, 'I suppose that it depends on where you're standing.' I said that I supposed it did.\n\nI'm still going to sit down for a bit.",
+      "next_quest_id": null,
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Which-Way-Up Waistguard",
+          "slot": "waist",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 28
+          },
+          "secondary_stats": {
+            "healing_power": 104,
+            "mp5": 6
+          },
+          "armor_value": 1112,
+          "required_level": 60,
+          "sell_price": 19320,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_06"
+        },
+        {
+          "name": "Which-Way-Up Mace",
+          "slot": "main_hand",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 31,
+            "intellect": 24
+          },
+          "secondary_stats": {
+            "healing_power": 135
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 33370,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_11",
+          "weapon_damage_min": 333,
+          "weapon_damage_max": 451,
+          "attack_speed": 2.4,
+          "block_value": 0
+        },
+        {
+          "name": "Which-Way-Up Sash",
+          "slot": "waist",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 43
+          },
+          "secondary_stats": {
+            "holy_spell_power": 119
+          },
+          "armor_value": 231,
+          "required_level": 60,
+          "sell_price": 19320,
+          "identity": "holy",
+          "icon_id": "gear_inv_belt_16"
+        }
+      ],
+      "gear_reward_gear_level": 81,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dyp_wasnt_the_moon",
+      "title": "That Wasn't the Moon",
+      "giver_npc_id": "dyp_wood",
+      "zone": "dypnatt",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You see that? It's just coming up behind the big root. It's lovely, isn't it, it's all white. That's the moon. Now look over *there*. That's the moon as well. I was up for three nights with it. I thought that it was me, after that business with the bat! One of them comes up when it's meant to. The other one comes up at teatime. It goes behind a cloud, and it comes out on the wrong side. And last night it landed on a branch. It's a *moth*. She's as big as a house, she's got a face on her like a dinner plate. She's not doing it on purpose. But she's got everybody at sixes and sevens, there's flowers opening at noon, there's the wrong tide in Vetle's pools. And all of the spiders have come out to look at her, with their mouths open, and you can't put a foot down in that wood. You move them on for me. And then you'll have to go up there and explain it to her.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Moth They Took for the Moon",
+          "count": 1,
+          "zone": "dypnatt"
+        },
+        {
+          "type": "kill",
+          "target": "Root Spider",
+          "count": 5,
+          "zone": "dypnatt"
+        }
+      ],
+      "accept_text": "It'll be the one with legs. I ought to have said that first.",
+      "turn_in_text": "And what did she say?\n\nShe thought that the *moon* was a moth? She'd been trying to get it to notice her?\n\n(She sits down on a branch. She looks up at it, or down at it. There's the one, now, and it's going along very slowly, by itself.)\n\nWell, that's the saddest thing that I ever heard.\n\nI'm going to put a lamp out. I've got a big round one. I'll hang it in the top of the tree, or in the bottom, and I'll put a sheet over it.\n\nIt won't fool her. But it might be nice to be waved at.",
+      "next_quest_id": null,
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Moonrise Breeches",
+          "slot": "legs",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 36,
+            "intellect": 29
+          },
+          "secondary_stats": {
+            "healing_power": 159
+          },
+          "armor_value": 669,
+          "required_level": 60,
+          "sell_price": 35127,
+          "identity": "healer",
+          "icon_id": "gear_inv_pants_11"
+        },
+        {
+          "name": "Moonrise Pendant",
+          "slot": "neck",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 38,
+            "stamina": 23
+          },
+          "secondary_stats": {
+            "attack_power": 56,
+            "crit_chance_physical": 17
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 21076,
+          "identity": "agility",
+          "icon_id": "gear_inv_jewelry_necklace_09"
+        },
+        {
+          "name": "Moonrise Legguards",
+          "slot": "legs",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 41
+          },
+          "secondary_stats": {
+            "healing_power": 152,
+            "mp5": 8
+          },
+          "armor_value": 1071,
+          "required_level": 60,
+          "sell_price": 35127,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_pants_12"
+        }
+      ],
+      "gear_reward_gear_level": 81,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dyp_owned_up",
+      "title": "Nobody's Owned Up",
+      "giver_npc_id": "dyp_rain",
+      "zone": "dypnatt",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Careful of that one, it's just about to go. Look, it's got its toes together. And it's *up*, there it goes, there's a good lad. I ought to be happy. It's all that I've ever wanted, is a bowl and a bit of quiet. But there's somebody been smashing about in my pools. It's an ornament. It's china, it's an old fellow with a stick, it'd be off somebody's mantelpiece. It's as tall as you are, or a bit over. It came down here in a *cloth*. Somebody'd broken it. They'd broken its arm off, and they'd panicked, and they'd glued it back on the wrong way round. And they'd looked at it, and they'd thought, 'She'll never notice.' And then I think that they lost their nerve. They wrapped it up, and they took it out to the edge in the dark. So it's in a state, as you'd expect. It's stamping about, and it's frightened all the rain. It's just *going round* now, there's a wind in it. Somebody's got to tell it that it wasn't its fault.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Ornament That Nobody Owned Up To",
+          "count": 1,
+          "zone": "dypnatt"
+        },
+        {
+          "type": "kill",
+          "target": "Wind From Underneath",
+          "count": 4,
+          "zone": "dypnatt"
+        }
+      ],
+      "accept_text": "Mind the elbow. It's got a chip on it like a razor.",
+      "turn_in_text": "It's calmed down? Well, that's something.\n\nYou *mended* it? What did you use? Was it a bit of that spider's thread, and some soup?\n\n(It's standing by the pool. It's got its arm on the right way. You can see the join, if you look, and there's a thin white line all the way round, like a bracelet. It keeps on lifting it up to have a look.)\n\nIt's nicer. I think that it's nicer. You'd know it from all of the other ones.\n\nWe found out whose it was. Gjurd had it in the book. There's a note gone up on the hoist, and it says, 'It's all right, she knew. She'd broken it *herself*, the year before, and she'd turned it to the wall.'",
+      "next_quest_id": null,
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Bowl-Holder's Leggings",
+          "slot": "legs",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 55,
+            "stamina": 37
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 168
+          },
+          "armor_value": 334,
+          "required_level": 60,
+          "sell_price": 35127,
+          "identity": "void",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Bowl-Holder's Legplates",
+          "slot": "legs",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 41
+          },
+          "secondary_stats": {
+            "attack_power": 113,
+            "crit_chance_physical": 41
+          },
+          "armor_value": 1606,
+          "required_level": 60,
+          "sell_price": 35127,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_pants_01"
+        },
+        {
+          "name": "Bowl-Holder's Wristguards",
+          "slot": "wrist",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 48
+          },
+          "secondary_stats": {
+            "nature_spell_power": 105,
+            "haste": 32
+          },
+          "armor_value": 741,
+          "required_level": 60,
+          "sell_price": 17563,
+          "identity": "storm",
+          "icon_id": "gear_inv_bracer_05"
+        }
+      ],
+      "gear_reward_gear_level": 81,
+      "gear_reward_rarity": "rare"
+    }
+  ]
+}

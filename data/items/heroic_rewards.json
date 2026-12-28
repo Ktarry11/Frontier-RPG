@@ -3,6 +3,10 @@
   "mark": "frontier_mark",
   "heroic_only_chance": 0.2,
   "heroic_only": {
+    "The Unpicker": "dyp_first_stitch",
+    "Warden Ulfar, Who Says There's Nothing to See": "isb_page_with_a_coffee_ring",
+    "The Long Night, Who's Only Sat Down": "nor_the_first_green",
+    "Brynjulf, Master of the Works": "glo_plate_kept_warm",
     "The Recruiter, Very Well Preserved": "myr_crust_from_her_kitchen",
     "The Storm Queen, Come for Her Children": "trd_audgeirs_spoon",
     "The First of Her": "stm_first_veil",
@@ -6944,6 +6948,101 @@
       "never_drops": true,
       "set_id": "fq_binders_covenant"
     },
+    "dyp_first_stitch": {
+      "name": "The First Stitch",
+      "slot": "ring",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 14,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "attack_power": 35
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 13709,
+      "flavor_text": "It's one loop of white thread. It's holding up everything that came after it.",
+      "identity": "strength",
+      "icon_id": "gear_inv_jewelry_ring_26",
+      "heroic_only": "The Unpicker",
+      "bound": true
+    },
+    "isb_page_with_a_coffee_ring": {
+      "name": "Page With a Coffee Ring on It",
+      "slot": "trinket",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 11,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "attack_power": 35
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15994,
+      "flavor_text": "It's a line, right across, and there's a mountain on it. She'd shaded it.",
+      "identity": "hunter",
+      "icon_id": "gear_inv_jewelry_talisman_03",
+      "heroic_only": "Warden Ulfar, Who Says There's Nothing to See",
+      "bound": true
+    },
+    "nor_the_first_green": {
+      "name": "The First Bit of Green",
+      "slot": "neck",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 11,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "attack_power": 35
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 13709,
+      "flavor_text": "It's only small. You could put your hand right round it, and it'd come out between your fingers.",
+      "identity": "hunter",
+      "icon_id": "gear_inv_jewelry_necklace_10",
+      "heroic_only": "The Long Night, Who's Only Sat Down",
+      "bound": true
+    },
+    "glo_plate_kept_warm": {
+      "name": "Plate She Kept Warm",
+      "slot": "trinket",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "spell_power": 36
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15994,
+      "flavor_text": "It's been in the oven for nine years. You can still tell that it was stew.",
+      "identity": "caster",
+      "icon_id": "gear_inv_jewelry_talisman_03",
+      "heroic_only": "Brynjulf, Master of the Works",
+      "bound": true
+    },
     "myr_crust_from_her_kitchen": {
       "name": "Crust From Her Kitchen",
       "slot": "trinket",
@@ -6987,7 +7086,7 @@
       "sell_price": 13709,
       "flavor_text": "It's very small, and it's been polished until you can see your face in it. There are forty-four marks on the handle.",
       "identity": "caster",
-      "icon_id": "gear_inv_jewelry_necklace_10",
+      "icon_id": "gear_inv_jewelry_amulet_02",
       "heroic_only": "The Storm Queen, Come for Her Children",
       "bound": true
     },

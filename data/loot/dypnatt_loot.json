@@ -1,0 +1,826 @@
+{
+  "_notes": "Dypnatt's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/dypnatt_data.py.",
+  "The Ornament That Nobody Owned Up To": [
+    {
+      "name": "China Shepherd's Crook",
+      "slot": "two_hand",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 127
+      },
+      "secondary_stats": {
+        "spell_power": 286
+      },
+      "weapon_damage_min": 194,
+      "weapon_damage_max": 262,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "dyp_china_shepherds_crook",
+      "identity": "caster",
+      "spread_role": "cast"
+    },
+    {
+      "name": "Glazed Pauldrons",
+      "slot": "shoulder",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 57,
+        "stamina": 75
+      },
+      "secondary_stats": {
+        "defense_rating": 44
+      },
+      "armor_type": "plate",
+      "armor_value": 1440,
+      "stat_template": "str_physical",
+      "item_id": "dyp_glazed_pauldrons"
+    },
+    {
+      "name": "Chip From the Good Vase",
+      "slot": "ring",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 30,
+        "spirit": 30
+      },
+      "secondary_stats": {
+        "healing_power": 88,
+        "haste": 21
+      },
+      "stat_template": "spi_healer",
+      "item_id": "dyp_chip_from_the_good_vase"
+    },
+    {
+      "name": "Dust-Sheet Wrap",
+      "slot": "back",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 101,
+        "mp5": 9
+      },
+      "armor_type": "cloth",
+      "armor_value": 218,
+      "stat_template": "spi_healer",
+      "item_id": "dyp_dust_sheet_wrap"
+    }
+  ],
+  "The Stone That You Dropped": [
+    {
+      "name": "It's Come Back to You",
+      "slot": "main_hand",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "spirit": 33,
+        "intellect": 26
+      },
+      "secondary_stats": {
+        "healing_power": 144
+      },
+      "weapon_damage_min": 352,
+      "weapon_damage_max": 477,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "dyp_its_come_back_to_you",
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Skipping-Stone Bracers",
+      "slot": "wrist",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 43,
+        "intellect": 43
+      },
+      "secondary_stats": {
+        "attack_power": 73
+      },
+      "armor_type": "mail",
+      "armor_value": 785,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "dyp_skipping_stone_bracers"
+    },
+    {
+      "name": "Worry-Stone of a Long Fall",
+      "slot": "neck",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 42,
+        "stamina": 54
+      },
+      "secondary_stats": {
+        "defense_rating": 32
+      },
+      "stat_template": "str_physical",
+      "item_id": "dyp_worry_stone_of_a_long_fall"
+    },
+    {
+      "name": "Pebble-Lined Boots",
+      "slot": "feet",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 62
+      },
+      "secondary_stats": {
+        "defense_rating": 47,
+        "dodge_rating": 32
+      },
+      "armor_type": "plate",
+      "armor_value": 1178,
+      "stat_template": "str_physical",
+      "item_id": "dyp_pebble_lined_boots"
+    }
+  ],
+  "The Moth They Took for the Moon": [
+    {
+      "name": "Mask of the Other Moon",
+      "slot": "head",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 71
+      },
+      "secondary_stats": {
+        "spell_power": 89,
+        "crit_chance_spell": 25
+      },
+      "armor_type": "cloth",
+      "armor_value": 300,
+      "stat_template": "int_caster",
+      "item_id": "dyp_mask_of_the_other_moon"
+    },
+    {
+      "name": "Moon-Dust Wand",
+      "slot": "ranged",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 43,
+        "stamina": 43
+      },
+      "secondary_stats": {
+        "spell_power": 55
+      },
+      "weapon_damage_min": 299,
+      "weapon_damage_max": 405,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "dyp_moon_dust_wand"
+    },
+    {
+      "name": "Wing-Silk Trousers",
+      "slot": "legs",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 165,
+        "mp5": 14
+      },
+      "armor_type": "cloth",
+      "armor_value": 354,
+      "stat_template": "spi_healer",
+      "item_id": "dyp_wing_silk_trousers"
+    },
+    {
+      "name": "Tide-Pull Dirk",
+      "slot": "main_hand",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 47,
+        "stamina": 27
+      },
+      "secondary_stats": {
+        "attack_power": 121
+      },
+      "weapon_damage_min": 352,
+      "weapon_damage_max": 477,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "dyp_tide_pull_dirk",
+      "identity": "agility",
+      "spread_role": "phys"
+    }
+  ],
+  "The Anchor That Let Go": [
+    {
+      "name": "Fluke of the Lost Anchor",
+      "slot": "two_hand",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 127,
+        "stamina": 167
+      },
+      "secondary_stats": {
+        "defense_rating": 98
+      },
+      "weapon_damage_min": 476,
+      "weapon_damage_max": 644,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "dyp_fluke_of_the_lost_anchor"
+    },
+    {
+      "name": "Girdle With Barnacles On",
+      "slot": "waist",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 30
+      },
+      "secondary_stats": {
+        "healing_power": 110,
+        "mp5": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 1178,
+      "stat_template": "spi_healer",
+      "item_id": "dyp_girdle_with_barnacles_on",
+      "identity": "plate_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Last Link Before It Went",
+      "slot": "ring",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 42,
+        "stamina": 54
+      },
+      "secondary_stats": {
+        "defense_rating": 32
+      },
+      "stat_template": "str_physical",
+      "item_id": "dyp_last_link_before_it_went"
+    },
+    {
+      "name": "Bilge-Black Gloves",
+      "slot": "hands",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 61,
+        "agility": 61
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 491,
+      "stat_template": "agi_physical",
+      "item_id": "dyp_bilge_black_gloves"
+    }
+  ],
+  "The Cow Who Rather Liked It": [
+    {
+      "name": "Bell From a Flying Cow",
+      "slot": "neck",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 32,
+        "spirit": 32
+      },
+      "secondary_stats": {
+        "healing_power": 84
+      },
+      "stat_template": "spi_healer",
+      "item_id": "dyp_bell_from_a_flying_cow"
+    },
+    {
+      "name": "Cowhide That's Been Places",
+      "slot": "chest",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 89,
+        "agility": 89
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 709,
+      "stat_template": "agi_physical",
+      "item_id": "dyp_cowhide_thats_been_places"
+    },
+    {
+      "name": "Milking Gauntlets",
+      "slot": "hands",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 114,
+        "mp5": 10
+      },
+      "armor_type": "cloth",
+      "armor_value": 245,
+      "stat_template": "spi_healer",
+      "item_id": "dyp_milking_gauntlets"
+    },
+    {
+      "name": "Kicked Bucket",
+      "slot": "off_hand",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 87
+      },
+      "armor_value": 2205,
+      "block_value": 257,
+      "stat_template": "str_physical",
+      "item_id": "dyp_kicked_bucket",
+      "secondary_stats": {
+        "defense_rating": 32,
+        "parry_rating": 20
+      }
+    }
+  ],
+  "The Bell That Hasn't Landed Yet": [
+    {
+      "name": "Clapper of the Falling Bell",
+      "slot": "main_hand",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "stamina": 75
+      },
+      "secondary_stats": {
+        "defense_rating": 59,
+        "dodge_rating": 40
+      },
+      "weapon_damage_min": 352,
+      "weapon_damage_max": 477,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "dyp_clapper_of_the_falling_bell"
+    },
+    {
+      "name": "Helm That Won't Stop Ringing",
+      "slot": "head",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 75
+      },
+      "secondary_stats": {
+        "defense_rating": 59,
+        "dodge_rating": 40
+      },
+      "armor_type": "plate",
+      "armor_value": 1440,
+      "stat_template": "str_physical",
+      "item_id": "dyp_helm_that_wont_stop_ringing"
+    },
+    {
+      "name": "Bell-Ringer's Hauberk",
+      "slot": "chest",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 62,
+        "intellect": 62
+      },
+      "secondary_stats": {
+        "attack_power": 105
+      },
+      "armor_type": "mail",
+      "armor_value": 1135,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "dyp_bell_ringers_hauberk"
+    },
+    {
+      "name": "Rope Off the Belfry",
+      "slot": "waist",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 35,
+        "spirit": 35
+      },
+      "secondary_stats": {
+        "healing_power": 97
+      },
+      "armor_type": "cloth",
+      "armor_value": 245,
+      "stat_template": "spi_healer",
+      "item_id": "dyp_rope_off_the_belfry"
+    }
+  ],
+  "The Cloud They Caught by Mistake": [
+    {
+      "name": "Damp Mantle",
+      "slot": "shoulder",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 43,
+        "spirit": 43
+      },
+      "secondary_stats": {
+        "healing_power": 118
+      },
+      "armor_type": "cloth",
+      "armor_value": 300,
+      "stat_template": "spi_healer",
+      "item_id": "dyp_damp_mantle"
+    },
+    {
+      "name": "Sky in a String Bag",
+      "slot": "off_hand",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "spell_power": 41,
+        "crit_chance_spell": 11
+      },
+      "stat_template": "int_caster",
+      "item_id": "dyp_sky_in_a_string_bag"
+    },
+    {
+      "name": "Drizzle-Proof Boots",
+      "slot": "feet",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 43,
+        "intellect": 43
+      },
+      "secondary_stats": {
+        "attack_power": 73
+      },
+      "armor_type": "mail",
+      "armor_value": 785,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "dyp_drizzle_proof_boots"
+    },
+    {
+      "name": "Short Sharp Shower",
+      "slot": "ranged",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "strength": 37,
+        "agility": 37
+      },
+      "secondary_stats": {
+        "attack_power": 67,
+        "haste": 21
+      },
+      "weapon_damage_min": 299,
+      "weapon_damage_max": 405,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "dyp_short_sharp_shower"
+    }
+  ],
+  "The Unpicker": [
+    {
+      "name": "One of a Pair of Needles",
+      "slot": "main_hand",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 45,
+        "agility": 45
+      },
+      "secondary_stats": {
+        "attack_power": 82,
+        "crit_chance_physical": 25
+      },
+      "weapon_damage_min": 352,
+      "weapon_damage_max": 477,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "dyp_one_of_a_pair_of_needles"
+    },
+    {
+      "name": "Unfinished Cardigan",
+      "slot": "chest",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 70,
+        "stamina": 70
+      },
+      "secondary_stats": {
+        "spell_power": 88
+      },
+      "armor_type": "cloth",
+      "armor_value": 354,
+      "stat_template": "int_caster",
+      "item_id": "dyp_unfinished_cardigan"
+    },
+    {
+      "name": "Grips That Never Drop a Stitch",
+      "slot": "hands",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 43,
+        "intellect": 43
+      },
+      "secondary_stats": {
+        "attack_power": 73
+      },
+      "armor_type": "mail",
+      "armor_value": 785,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "dyp_grips_that_never_drop_a_stitch"
+    },
+    {
+      "name": "Eight-Legged Leggings",
+      "slot": "legs",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 90,
+        "agility": 60
+      },
+      "secondary_stats": {
+        "dodge_rating": 45
+      },
+      "armor_type": "leather",
+      "armor_value": 709,
+      "stat_template": "agi_physical",
+      "item_id": "dyp_eight_legged_leggings",
+      "identity": "bear",
+      "spread_role": "tank"
+    }
+  ],
+  "How Far Down It Goes": [
+    {
+      "name": "Drop, on a Chain",
+      "slot": "neck",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 33,
+        "agility": 33
+      },
+      "secondary_stats": {
+        "attack_power": 59,
+        "crit_chance_physical": 18
+      },
+      "stat_template": "agi_physical",
+      "item_id": "dyp_drop,_on_a_chain"
+    },
+    {
+      "name": "Cape You Can Hear the Wind In",
+      "slot": "back",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 38,
+        "intellect": 38
+      },
+      "secondary_stats": {
+        "attack_power": 65
+      },
+      "armor_type": "cloth",
+      "armor_value": 218,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "dyp_cape_you_can_hear_the_wind_in"
+    },
+    {
+      "name": "Greatblade of the Longest Fall",
+      "slot": "two_hand",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_2h",
+      "primary_stats": {
+        "strength": 127,
+        "stamina": 167
+      },
+      "secondary_stats": {
+        "defense_rating": 98
+      },
+      "weapon_damage_min": 476,
+      "weapon_damage_max": 644,
+      "attack_speed": 3.4,
+      "stat_template": "str_physical",
+      "item_id": "dyp_greatblade_of_the_longest_fall"
+    },
+    {
+      "name": "Circlet That Doesn't Look",
+      "slot": "head",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 43,
+        "spirit": 43
+      },
+      "secondary_stats": {
+        "healing_power": 118
+      },
+      "armor_type": "cloth",
+      "armor_value": 300,
+      "stat_template": "spi_healer",
+      "item_id": "dyp_circlet_that_doesnt_look"
+    }
+  ],
+  "The King Who Fell Out of Bed": [
+    {
+      "name": "Nightcap With a Crown On",
+      "slot": "head",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 139,
+        "mp5": 12
+      },
+      "armor_type": "leather",
+      "armor_value": 600,
+      "stat_template": "spi_healer",
+      "item_id": "dyp_nightcap_with_a_crown_on"
+    },
+    {
+      "name": "Royal Bed-Warmer",
+      "slot": "off_hand",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 87
+      },
+      "armor_value": 2205,
+      "block_value": 257,
+      "stat_template": "str_physical",
+      "item_id": "dyp_royal_bed_warmer",
+      "secondary_stats": {
+        "dodge_rating": 24,
+        "parry_rating": 20
+      }
+    },
+    {
+      "name": "His Left Slipper",
+      "slot": "feet",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 48,
+        "stamina": 48
+      },
+      "secondary_stats": {
+        "spell_power": 61
+      },
+      "armor_type": "cloth",
+      "armor_value": 245,
+      "stat_template": "int_caster",
+      "item_id": "dyp_his_left_slipper"
+    },
+    {
+      "name": "Sceptre Used for Scratching",
+      "slot": "main_hand",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 139,
+        "mp5": 12
+      },
+      "weapon_damage_min": 352,
+      "weapon_damage_max": 477,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "dyp_sceptre_used_for_scratching"
+    }
+  ],
+  "The Bat Who Says That You're Upside Down": [
+    {
+      "name": "Boots for the Ceiling",
+      "slot": "feet",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 61,
+        "agility": 61
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 491,
+      "stat_template": "agi_physical",
+      "item_id": "dyp_boots_for_the_ceiling"
+    },
+    {
+      "name": "Belt That Holds Your Trousers Up, or Down",
+      "slot": "waist",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 38,
+        "stamina": 47
+      },
+      "secondary_stats": {
+        "defense_rating": 46,
+        "dodge_rating": 27
+      },
+      "armor_type": "plate",
+      "armor_value": 1178,
+      "stat_template": "str_physical",
+      "item_id": "dyp_belt_that_holds_your_trousers_up,_or_down"
+    },
+    {
+      "name": "Pendant That Hangs the Other Way",
+      "slot": "neck",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 43,
+        "stamina": 43
+      },
+      "secondary_stats": {
+        "spell_power": 55
+      },
+      "stat_template": "int_caster",
+      "item_id": "dyp_pendant_that_hangs_the_other_way"
+    },
+    {
+      "name": "Contrary Dagger",
+      "slot": "main_hand",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 45,
+        "agility": 45
+      },
+      "secondary_stats": {
+        "attack_power": 82,
+        "hit_rating": 27
+      },
+      "weapon_damage_min": 352,
+      "weapon_damage_max": 477,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "dyp_contrary_dagger"
+    }
+  ]
+}

@@ -1,0 +1,827 @@
+{
+  "_notes": "Isbrodd's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/isbrodd_data.py.",
+  "The Goat on the Ledge That Isn't There": [
+    {
+      "name": "Hoof-Grip Boots",
+      "slot": "feet",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 62,
+        "agility": 41
+      },
+      "secondary_stats": {
+        "dodge_rating": 31
+      },
+      "armor_type": "leather",
+      "armor_value": 491,
+      "stat_template": "agi_physical",
+      "item_id": "isb_hoof_grip_boots",
+      "identity": "bear",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Curl of the Impossible Goat",
+      "slot": "off_hand",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 19,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "spell_power": 25
+      },
+      "stat_template": "int_caster",
+      "item_id": "isb_curl_of_the_impossible_goat"
+    },
+    {
+      "name": "Sidestep Cinch",
+      "slot": "waist",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 37,
+        "agility": 37
+      },
+      "secondary_stats": {
+        "attack_power": 67,
+        "crit_chance_physical": 20
+      },
+      "armor_type": "leather",
+      "armor_value": 491,
+      "stat_template": "agi_physical",
+      "item_id": "isb_sidestep_cinch"
+    },
+    {
+      "name": "Mantle From Halfway Up Nothing",
+      "slot": "shoulder",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 52,
+        "intellect": 52
+      },
+      "secondary_stats": {
+        "attack_power": 90
+      },
+      "armor_type": "mail",
+      "armor_value": 960,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "isb_mantle_from_halfway_up_nothing"
+    }
+  ],
+  "The Snowman Nobody Built": [
+    {
+      "name": "Hat That Turned Up on Its Own",
+      "slot": "head",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 39,
+        "spirit": 39
+      },
+      "secondary_stats": {
+        "healing_power": 106,
+        "mp5": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 300,
+      "stat_template": "spi_healer",
+      "item_id": "isb_hat_that_turned_up_on_its_own"
+    },
+    {
+      "name": "Snowman's Left Arm",
+      "slot": "two_hand",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 131,
+        "stamina": 131
+      },
+      "secondary_stats": {
+        "spell_power": 171
+      },
+      "weapon_damage_min": 194,
+      "weapon_damage_max": 262,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "isb_snowmans_left_arm"
+    },
+    {
+      "name": "Coal-Button Breastplate",
+      "slot": "chest",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 89
+      },
+      "secondary_stats": {
+        "defense_rating": 69,
+        "dodge_rating": 47
+      },
+      "armor_type": "plate",
+      "armor_value": 1702,
+      "stat_template": "str_physical",
+      "item_id": "isb_coal_button_breastplate"
+    },
+    {
+      "name": "Carrot, Frozen Solid",
+      "slot": "main_hand",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 75,
+        "agility": 75
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 352,
+      "weapon_damage_max": 477,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "isb_carrot,_frozen_solid"
+    }
+  ],
+  "The Eagle Who Lives Underneath You": [
+    {
+      "name": "Updraft Cloak",
+      "slot": "back",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 24,
+        "intellect": 19
+      },
+      "secondary_stats": {
+        "healing_power": 104
+      },
+      "armor_type": "cloth",
+      "armor_value": 218,
+      "stat_template": "spi_healer",
+      "item_id": "isb_updraft_cloak",
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Pinion Bow of the Under-Eagle",
+      "slot": "ranged",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "strength": 33,
+        "agility": 33
+      },
+      "secondary_stats": {
+        "attack_power": 59,
+        "crit_chance_physical": 18
+      },
+      "weapon_damage_min": 299,
+      "weapon_damage_max": 405,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "isb_pinion_bow_of_the_under_eagle"
+    },
+    {
+      "name": "Talon-Marked Bracers",
+      "slot": "wrist",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 38,
+        "stamina": 47
+      },
+      "secondary_stats": {
+        "defense_rating": 46,
+        "dodge_rating": 27
+      },
+      "armor_type": "plate",
+      "armor_value": 1178,
+      "stat_template": "str_physical",
+      "item_id": "isb_talon_marked_bracers"
+    },
+    {
+      "name": "Signet of Looking Down",
+      "slot": "ring",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 38,
+        "intellect": 38
+      },
+      "secondary_stats": {
+        "attack_power": 65
+      },
+      "stat_template": "agi_int_hybrid",
+      "item_id": "isb_signet_of_looking_down"
+    }
+  ],
+  "The Rope With Something on the Other End": [
+    {
+      "name": "Ninety Feet of Good Rope",
+      "slot": "waist",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 30
+      },
+      "secondary_stats": {
+        "healing_power": 111,
+        "mp5": 6
+      },
+      "armor_type": "mail",
+      "armor_value": 785,
+      "stat_template": "spi_healer",
+      "item_id": "isb_ninety_feet_of_good_rope",
+      "identity": "tide_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Belay Gloves",
+      "slot": "hands",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 62
+      },
+      "secondary_stats": {
+        "defense_rating": 47,
+        "dodge_rating": 32
+      },
+      "armor_type": "plate",
+      "armor_value": 1178,
+      "stat_template": "str_physical",
+      "item_id": "isb_belay_gloves"
+    },
+    {
+      "name": "Knot That's Never Slipped",
+      "slot": "neck",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 41
+      },
+      "secondary_stats": {
+        "spell_power": 92
+      },
+      "stat_template": "int_caster",
+      "item_id": "isb_knot_thats_never_slipped",
+      "identity": "caster",
+      "spread_role": "cast"
+    },
+    {
+      "name": "Grapnel of the Porch",
+      "slot": "main_hand",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 57,
+        "stamina": 75
+      },
+      "secondary_stats": {
+        "defense_rating": 44
+      },
+      "weapon_damage_min": 352,
+      "weapon_damage_max": 477,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "isb_grapnel_of_the_porch"
+    }
+  ],
+  "The Stove That Won't Be Lit": [
+    {
+      "name": "Stove-Door Shield",
+      "slot": "off_hand",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 82
+      },
+      "armor_value": 2205,
+      "block_value": 257,
+      "stat_template": "str_physical",
+      "item_id": "isb_stove_door_shield",
+      "secondary_stats": {
+        "defense_rating": 30,
+        "dodge_rating": 18
+      }
+    },
+    {
+      "name": "Damp Kindling",
+      "slot": "ranged",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 32,
+        "spirit": 32
+      },
+      "secondary_stats": {
+        "healing_power": 84
+      },
+      "weapon_damage_min": 299,
+      "weapon_damage_max": 405,
+      "attack_speed": 1.9,
+      "stat_template": "spi_healer",
+      "item_id": "isb_damp_kindling"
+    },
+    {
+      "name": "Poker That Finally Did It",
+      "slot": "main_hand",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 57,
+        "stamina": 75
+      },
+      "secondary_stats": {
+        "defense_rating": 44
+      },
+      "weapon_damage_min": 352,
+      "weapon_damage_max": 477,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "isb_poker_that_finally_did_it"
+    },
+    {
+      "name": "Oven-Cloth Wraps",
+      "slot": "wrist",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 48,
+        "stamina": 48
+      },
+      "secondary_stats": {
+        "spell_power": 61
+      },
+      "armor_type": "cloth",
+      "armor_value": 245,
+      "stat_template": "int_caster",
+      "item_id": "isb_oven_cloth_wraps"
+    }
+  ],
+  "The Guest Who Never Checked Out": [
+    {
+      "name": "Club He'd Hung on the Peg",
+      "slot": "two_hand",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 127,
+        "stamina": 167
+      },
+      "secondary_stats": {
+        "defense_rating": 98
+      },
+      "weapon_damage_min": 476,
+      "weapon_damage_max": 644,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "isb_club_hed_hung_on_the_peg"
+    },
+    {
+      "name": "Room Key, Number Nine",
+      "slot": "ring",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 52
+      },
+      "secondary_stats": {
+        "spell_power": 65,
+        "crit_chance_spell": 18
+      },
+      "stat_template": "int_caster",
+      "item_id": "isb_room_key,_number_nine",
+      "identity": "caster",
+      "spread_role": "cast"
+    },
+    {
+      "name": "Blanket Worn as a Vest",
+      "slot": "chest",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 165,
+        "mp5": 14
+      },
+      "armor_type": "leather",
+      "armor_value": 709,
+      "stat_template": "spi_healer",
+      "item_id": "isb_blanket_worn_as_a_vest"
+    },
+    {
+      "name": "Slippers That Belonged to the Hut",
+      "slot": "feet",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 35,
+        "spirit": 35
+      },
+      "secondary_stats": {
+        "healing_power": 97
+      },
+      "armor_type": "cloth",
+      "armor_value": 245,
+      "stat_template": "spi_healer",
+      "item_id": "isb_slippers_that_belonged_to_the_hut"
+    }
+  ],
+  "The Avalanche, Held Up for Now": [
+    {
+      "name": "Shoulder That Was Holding It Up",
+      "slot": "shoulder",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 75
+      },
+      "secondary_stats": {
+        "defense_rating": 59,
+        "dodge_rating": 40
+      },
+      "armor_type": "plate",
+      "armor_value": 1440,
+      "stat_template": "str_physical",
+      "item_id": "isb_shoulder_that_was_holding_it_up"
+    },
+    {
+      "name": "Snow-Shovel Glaive",
+      "slot": "two_hand",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 168,
+        "agility": 168
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 476,
+      "weapon_damage_max": 644,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "isb_snow_shovel_glaive"
+    },
+    {
+      "name": "Leggings Full of Snow",
+      "slot": "legs",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 70,
+        "stamina": 70
+      },
+      "secondary_stats": {
+        "spell_power": 88
+      },
+      "armor_type": "cloth",
+      "armor_value": 354,
+      "stat_template": "int_caster",
+      "item_id": "isb_leggings_full_of_snow"
+    },
+    {
+      "name": "Charm Against Shouting",
+      "slot": "neck",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 54,
+        "stamina": 54
+      },
+      "secondary_stats": {},
+      "stat_template": "str_int_hybrid",
+      "item_id": "isb_charm_against_shouting"
+    }
+  ],
+  "Warden Ulfar, Who Says There's Nothing to See": [
+    {
+      "name": "Crown of the Shut Shutters",
+      "slot": "head",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 57,
+        "stamina": 75
+      },
+      "secondary_stats": {
+        "defense_rating": 44
+      },
+      "armor_type": "plate",
+      "armor_value": 1440,
+      "stat_template": "str_physical",
+      "item_id": "isb_crown_of_the_shut_shutters"
+    },
+    {
+      "name": "Ulfar's Page-Knife",
+      "slot": "main_hand",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 51,
+        "agility": 51
+      },
+      "secondary_stats": {
+        "attack_power": 92,
+        "haste": 29
+      },
+      "weapon_damage_min": 352,
+      "weapon_damage_max": 477,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "isb_ulfars_page_knife"
+    },
+    {
+      "name": "Eleven Years of Torn-Out Pages",
+      "slot": "off_hand",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 16,
+        "spirit": 16
+      },
+      "secondary_stats": {
+        "healing_power": 44
+      },
+      "stat_template": "spi_healer",
+      "item_id": "isb_eleven_years_of_torn_out_pages"
+    },
+    {
+      "name": "Curtain-Cord Leggings",
+      "slot": "legs",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 62,
+        "intellect": 62
+      },
+      "secondary_stats": {
+        "attack_power": 105
+      },
+      "armor_type": "mail",
+      "armor_value": 1135,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "isb_curtain_cord_leggings"
+    }
+  ],
+  "The View": [
+    {
+      "name": "Helm With No Visor",
+      "slot": "head",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 90
+      },
+      "secondary_stats": {
+        "defense_rating": 48,
+        "dodge_rating": 29
+      },
+      "armor_type": "plate",
+      "armor_value": 1440,
+      "stat_template": "str_physical",
+      "item_id": "isb_helm_with_no_visor"
+    },
+    {
+      "name": "Spyglass, Pointed the Other Way",
+      "slot": "ranged",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "gun",
+      "primary_stats": {
+        "strength": 54,
+        "agility": 54
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 299,
+      "weapon_damage_max": 405,
+      "attack_speed": 2.6,
+      "stat_template": "agi_physical",
+      "item_id": "isb_spyglass,_pointed_the_other_way"
+    },
+    {
+      "name": "Vestment of the Whole Horizon",
+      "slot": "chest",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 70,
+        "stamina": 70
+      },
+      "secondary_stats": {
+        "spell_power": 88
+      },
+      "armor_type": "cloth",
+      "armor_value": 354,
+      "stat_template": "int_caster",
+      "item_id": "isb_vestment_of_the_whole_horizon"
+    },
+    {
+      "name": "Band You Can See Through",
+      "slot": "ring",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 28,
+        "spirit": 28
+      },
+      "secondary_stats": {
+        "healing_power": 77,
+        "mp5": 6
+      },
+      "stat_template": "spi_healer",
+      "item_id": "isb_band_you_can_see_through"
+    }
+  ],
+  "The Echo That Said It First": [
+    {
+      "name": "Gorget of the Last Word",
+      "slot": "neck",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 33
+      },
+      "secondary_stats": {
+        "spell_power": 82,
+        "crit_chance_spell": 22
+      },
+      "stat_template": "int_caster",
+      "item_id": "isb_gorget_of_the_last_word"
+    },
+    {
+      "name": "Hood That Finishes Your Sentences",
+      "slot": "head",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 139,
+        "mp5": 12
+      },
+      "armor_type": "leather",
+      "armor_value": 600,
+      "stat_template": "spi_healer",
+      "item_id": "isb_hood_that_finishes_your_sentences"
+    },
+    {
+      "name": "Same Sword, Slightly Later",
+      "slot": "main_hand",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "agility": 75,
+        "stamina": 75
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 352,
+      "weapon_damage_max": 477,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "isb_same_sword,_slightly_later"
+    },
+    {
+      "name": "Blue-Ice Greaves",
+      "slot": "legs",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 69,
+        "stamina": 87
+      },
+      "secondary_stats": {
+        "defense_rating": 51
+      },
+      "armor_type": "plate",
+      "armor_value": 1702,
+      "stat_template": "str_physical",
+      "item_id": "isb_blue_ice_greaves"
+    }
+  ],
+  "The Hen Who Sat on a Hill": [
+    {
+      "name": "Down-Stuffed Jerkin",
+      "slot": "chest",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 70,
+        "intellect": 70
+      },
+      "secondary_stats": {
+        "attack_power": 84,
+        "haste": 26
+      },
+      "armor_type": "mail",
+      "armor_value": 1135,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "isb_down_stuffed_jerkin"
+    },
+    {
+      "name": "Half an Eggshell",
+      "slot": "off_hand",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 81
+      },
+      "armor_value": 2205,
+      "block_value": 257,
+      "stat_template": "str_physical",
+      "item_id": "isb_half_an_eggshell",
+      "secondary_stats": {
+        "dodge_rating": 32,
+        "parry_rating": 27
+      }
+    },
+    {
+      "name": "Broody Mantle",
+      "slot": "shoulder",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 139,
+        "mp5": 12
+      },
+      "armor_type": "cloth",
+      "armor_value": 300,
+      "stat_template": "spi_healer",
+      "item_id": "isb_broody_mantle"
+    },
+    {
+      "name": "Whole Pine, Sharpened",
+      "slot": "two_hand",
+      "item_level": 82,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 127,
+        "stamina": 167
+      },
+      "secondary_stats": {
+        "defense_rating": 98
+      },
+      "weapon_damage_min": 476,
+      "weapon_damage_max": 644,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "isb_whole_pine,_sharpened"
+    }
+  ]
+}

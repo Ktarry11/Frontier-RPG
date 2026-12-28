@@ -644,6 +644,14 @@ ICON_PINS = {"hb_hand_of_the_queen": "gear_inv_gauntlets_15", "hb_admirals_long_
 SEA_ICON = {"The Heart Below": "gear_epic_hx_hide_of_the_oldest_herd"}
 
 HEROIC_ONLY = {
+    "The Unpicker": ("dyp_first_stitch", "The First Stitch", "ring", "accessory", None, "str_physical",
+                     "It's one loop of white thread. It's holding up everything that came after it.", None),
+    "Warden Ulfar, Who Says There's Nothing to See": ("isb_page_with_a_coffee_ring", "Page With a Coffee Ring on It", "trinket", "accessory", None, "agi_int_hybrid",
+                                                       "It's a line, right across, and there's a mountain on it. She'd shaded it.", None),
+    "The Long Night, Who's Only Sat Down": ("nor_the_first_green", "The First Bit of Green", "neck", "accessory", None, "agi_int_hybrid",
+                                  "It's only small. You could put your hand right round it, and it'd come out between your fingers.", None),
+    "Brynjulf, Master of the Works": ("glo_plate_kept_warm", "Plate She Kept Warm", "trinket", "accessory", None, "int_caster",
+                                      "It's been in the oven for nine years. You can still tell that it was stew.", None),
     "The Recruiter, Very Well Preserved": ("myr_crust_from_her_kitchen", "Crust From Her Kitchen", "trinket", "accessory", None, "str_int_hybrid",
                                            "He'd kept it in his pocket for three hundred years. It's gone brown, and it still smells of bread.", None),
     "The Storm Queen, Come for Her Children": ("trd_audgeirs_spoon", "Audgeir's Spoon", "neck", "accessory", None, "int_caster",

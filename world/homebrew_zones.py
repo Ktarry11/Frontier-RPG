@@ -222,6 +222,26 @@ ZONES = {
         open={"Myrvann": "handbuilt_home_myrvann"}, deeps="handbuilt_home_myrvann_deeps", dungeon=("The Sunk Muster",),
         doors=[("Holmgang", (96, 246), (96, 240), "cave_entrances/ent_gate_standing_stones", (9, 8), "Myrvann", (134, 22))], biome="mythical_forest",
         backgrounds={"Myrvann": "th_fenroad", "Vakaby": "th_vakaby", "The Night Water": "th_vakaby", "The Iron Beds": "th_ironbeds", "The Cuttings": "th_cuttings", "The Brown Row": "th_cuttings", "The Wrong Pool": "th_skypool", "The Sunk Muster": "th_sunkhall", "Where It Grows Back": "th_rustcave", "The Hollow Bank": "th_eelbank"}, effects="MYRVANN"),
+    # two mountains with fire in them, and a town on an anvil, and what's left over goes off the edge at night (docs/glodmark_brief.md; 60)
+    "Glodmark": dict(
+        open={"Glodmark": "handbuilt_home_glodmark"}, deeps="handbuilt_home_glodmark_deeps", dungeon=("The Linkworks",),
+        doors=[("Stenmel", (266, 200), (260, 200), "cave_entrances/ent_gate_standing_stones", (9, 8), "Glodmark", (18, 138))], biome="mythical_forest",
+        backgrounds={"Glodmark": "th_clinker", "Smidjeby": "th_linkworks", "The Two Chimneys": "th_chimneys", "The Red River": "th_chimneys", "The Warm Steps": "th_warmsteps", "The Ash Orchard": "th_ashorchard", "The Black Glass": "th_blackglass", "The Long Pour": "th_longpour", "The Linkworks": "th_linkworks", "Inside the Chimney": "th_flue", "The Cider Vault": "th_cidervault"}, effects="GLODMARK"),
+    # tundra, and it's night, and the northern lights are under you (docs/nordglim_brief.md; 60)
+    "Nordglim": dict(
+        open={"Nordglim": "handbuilt_home_nordglim"}, deeps="handbuilt_home_nordglim_deeps", dungeon=("The Unlit",),
+        doors=[("Tordenvik", (154, 6), (154, 12), "cave_entrances/ent_gate_standing_stones", (9, 8), "Nordglim", (70, 239))], biome="mythical_forest",
+        backgrounds={"Nordglim": "th_tundra", "Farandby": "th_sledgetown", "The Great Window": "th_greatwindow", "The Breathing Holes": "th_greatwindow", "The Dark Patch": "th_unlit", "The Unlit": "th_unlit", "Under the Drum": "th_underdrum", "Old Hibbe's Sleep": "th_bearden"}, effects="NORDGLIM"),
+    # a mountain, and everybody's tied to somebody, and there's a hut at the top where they say that there's nothing to see (docs/isbrodd_brief.md; 60)
+    "Isbrodd": dict(
+        open={"Isbrodd": "handbuilt_home_isbrodd"}, deeps="handbuilt_home_isbrodd_deeps", dungeon=("The Last Hut",),
+        doors=[("Regndal", (146, 7), (146, 12), "cave_entrances/ent_gate_standing_stones", (9, 8), "Isbrodd", (126, 287))], biome="mythical_forest",
+        backgrounds={"Isbrodd": "th_highpath", "The Flower Alp": "th_alp", "Taubo": "th_alp", "The Blue Fall": "th_snowline", "The Cold Shoulder": "th_snowline", "The Last Hut": "th_lasthut", "The Knife": "th_snowline", "The Top": "th_snowline", "The Ice Chimney": "th_icechimney", "The Nest Under the Ledge": "th_ledgenest"}, effects="ISBRODD"),
+    # it's the underneath, and everything that anybody's ever dropped comes by here, and they've got a net out (docs/dypnatt_brief.md; 60)
+    "Dypnatt": dict(
+        open={"Dypnatt": "handbuilt_home_dypnatt"}, deeps="handbuilt_home_dypnatt_deeps", dungeon=("Under the Dropped Stitch",),
+        doors=[("Myrvann", (62, 180), (62, 185), "cave_entrances/ent_exit_wishing_well", (6, 5), "Dypnatt", (40, 45))], biome="mythical_forest",
+        backgrounds={"Dypnatt": "th_underside", "The Bottom of the Pool": "th_rootroad", "The Found Shelf": "th_rootroad", "The Hollow Root": "th_rootroad", "The Coffin Loft": "th_coffinloft", "The Umbrella Yard": "th_underside", "The Dropped Stitch": "th_underside", "Under the Dropped Stitch": "th_dropped", "The King's Side of the Loft": "th_kingsloft", "Inside the Hollow Root": "th_hollowroot"}, effects="DYPNATT"),
     # hills made out of evenings, one thin stripe of color for each (docs/arrebol_brief.md; off the Crownlands, 22-24, and open to anybody)
     "Arrebol": dict(
         open={"Arrebol": "handbuilt_home_arrebol"}, deeps="handbuilt_home_arrebol_deeps", dungeon=("The Long Evening",),

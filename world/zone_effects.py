@@ -707,6 +707,28 @@ MYRVANN = {
     "weather": [_fog("atm_waterfall_mist", 0.09, 0.40)],
     "glows": {"strength": 1.0, "kinds": [(("street_lamp",), (255, 196, 104), 4.4, 0.62), (("stilt_house", "stump_house", "box_houses", "th_smithy", "soup_cauldron"), (255, 176, 92), 3.4, 0.46)]},
 }
+#: Glodmark: sparks going up, and it's warm (Thunvald, 27 Dec 2026)
+GLODMARK = {
+    "particles": {"sprites": ["p_ember"], "count": 30, "size": 0.40, "fall": -26, "wind": 10, "sway": 12, "spin": 10},
+    "glows": {"strength": 1.0, "kinds": [(("th_smithy", "ip_forge", "ip_smelter", "ab_crucible", "ab_slag_heap", "sc_brazier"), (255, 150, 60), 4.0, 0.52), (("street_lamp", "stump_house", "stilt_house", "box_houses"), (255, 184, 96), 3.4, 0.40), (("obsidian_spires",), (150, 110, 255), 3.0, 0.26)]},
+}
+#: Nordglim: a bit of fine snow going by, and it's night, and the green's coming from underneath (Thunvald, 27 Dec 2026)
+NORDGLIM = {
+    "shade": [{"layer": "shade_night", "strength": 0.22}],
+    "particles": {"sprites": ["p_snow_soft", "p_snowflake"], "count": 26, "size": 0.32, "fall": 22, "wind": 26, "sway": 8, "spin": 8},
+    "glows": {"strength": 1.0, "kinds": [(("street_lamp", "box_houses", "sledge_tent"), (255, 190, 104), 4.0, 0.56), (("fire_pit", "sc_pyre", "soup_cauldron"), (255, 160, 70), 5.0, 0.62)]},
+}
+#: Isbrodd: it's bright, and there's a bit of snow blowing off the top (Thunvald, 27 Dec 2026)
+ISBRODD = {
+    "particles": {"sprites": ["p_snow_soft"], "count": 16, "size": 0.30, "fall": 16, "wind": 40, "sway": 6, "spin": 4},
+    "glows": {"strength": 0.8, "kinds": [(("street_lamp", "box_houses", "stump_house", "th_smithy"), (255, 196, 112), 3.0, 0.32)]},
+}
+#: Dypnatt: it's blue, and it's quiet, and there's a bit of something always coming down (Thunvald, 27 Dec 2026)
+DYPNATT = {
+    "shade": [{"layer": "shade_night", "strength": 0.14}],
+    "particles": {"sprites": ["p_dust_puff", "p_leaf_dry"], "count": 16, "size": 0.34, "fall": 44, "wind": 4, "sway": 14, "spin": 20},
+    "glows": {"strength": 1.0, "kinds": [(("street_lamp", "box_houses", "stump_house", "th_smithy"), (255, 192, 104), 4.0, 0.52), (("slag_heap",), (255, 130, 50), 3.0, 0.40)]},
+}
 #: Barskog: three in the afternoon, and the snow coming straight down, and the windows (Thunvald, 27 Dec 2026)
 BARSKOG = {
     "shade": [{"layer": "shade_night", "strength": 0.34}, {"layer": "shade_cave_vignette", "strength": 0.12}],

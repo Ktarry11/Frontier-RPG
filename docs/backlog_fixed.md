@@ -8,6 +8,11 @@ seems broken again, the guard named beside it is the first place to look.
 Secrets stay counts and names only here too.
 
 
+## 28 Dec 2026 (overnight: the four far countries)
+
+- **Glodmark, Nordglim, Isbrodd and Dypnatt**, and that's all of Thunvald's step 3 (item level 80 to 83), still behind the lock. A town on an anvil, a town on runners, a town on one rope, and a town that's a net. Each has a dungeon with a heroic-only boss, two caves, 20 or 21 quests with one chain that leaves the country, three rares and ten Storied pieces (`docs/thunvald_plan.md` has the list).
+- **One of Stenhald's cellar paintings had a pale edge** left over from being cut out. It's gone.
+
 ## 27 Dec 2026 (overnight: the North Door's open)
 
 - **Regndal**, the first country of Thunvald's step 2, still behind the lock (`docs/regndal_brief.md`): a rainforest with a town on ropes, a dungeon, two caves, 22 quests, 19 townsfolk, three rares, ten Storied pieces. Stenhald's North Door goes to it.

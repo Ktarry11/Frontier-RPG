@@ -7806,6 +7806,12 @@
        "continent": "thunvald"
       },
       {
+       "to": "Isbrodd",
+       "x": 146,
+       "y": 7,
+       "continent": "thunvald"
+      },
+      {
        "to": "Stenmel",
        "x": 256,
        "y": 148,
@@ -7896,6 +7902,12 @@
        "x": 8,
        "y": 150,
        "continent": "thunvald"
+      },
+      {
+       "to": "Glodmark",
+       "x": 266,
+       "y": 200,
+       "continent": "thunvald"
       }
      ]
     },
@@ -7928,6 +7940,12 @@
       }
      ],
      "next": [
+      {
+       "to": "Nordglim",
+       "x": 154,
+       "y": 6,
+       "continent": "thunvald"
+      },
       {
        "to": "Holmgang",
        "x": 266,
@@ -7966,9 +7984,163 @@
      ],
      "next": [
       {
+       "to": "Dypnatt",
+       "x": 62,
+       "y": 180,
+       "continent": "thunvald"
+      },
+      {
        "to": "Holmgang",
        "x": 134,
        "y": 14,
+       "continent": "thunvald"
+      }
+     ]
+    },
+    "Dypnatt": {
+     "w": 292,
+     "h": 260,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "dypnatt.png",
+     "ways": [
+      {
+       "to": "Inside the Hollow Root",
+       "x": 20,
+       "y": 118,
+       "kind": "cave"
+      },
+      {
+       "to": "The King's Side of the Loft",
+       "x": 150,
+       "y": 28,
+       "kind": "cave"
+      },
+      {
+       "to": "Under the Dropped Stitch",
+       "x": 236,
+       "y": 190,
+       "kind": "dungeon"
+      }
+     ],
+     "next": [
+      {
+       "to": "Myrvann",
+       "x": 40,
+       "y": 34,
+       "continent": "thunvald"
+      }
+     ]
+    },
+    "Isbrodd": {
+     "w": 252,
+     "h": 308,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "isbrodd.png",
+     "ways": [
+      {
+       "to": "The Ice Chimney",
+       "x": 56,
+       "y": 110,
+       "kind": "cave"
+      },
+      {
+       "to": "The Last Hut",
+       "x": 126,
+       "y": 80,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Nest Under the Ledge",
+       "x": 190,
+       "y": 104,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Regndal",
+       "x": 126,
+       "y": 296,
+       "continent": "thunvald"
+      }
+     ]
+    },
+    "Nordglim": {
+     "w": 292,
+     "h": 260,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "nordglim.png",
+     "ways": [
+      {
+       "to": "Old Hibbe's Sleep",
+       "x": 24,
+       "y": 104,
+       "kind": "cave"
+      },
+      {
+       "to": "The Unlit",
+       "x": 152,
+       "y": 28,
+       "kind": "dungeon"
+      },
+      {
+       "to": "Under the Drum",
+       "x": 262,
+       "y": 60,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Tordenvik",
+       "x": 70,
+       "y": 248,
+       "continent": "thunvald"
+      }
+     ]
+    },
+    "Glodmark": {
+     "w": 280,
+     "h": 264,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "glodmark.png",
+     "ways": [
+      {
+       "to": "The Cider Vault",
+       "x": 20,
+       "y": 238,
+       "kind": "cave"
+      },
+      {
+       "to": "Inside the Chimney",
+       "x": 120,
+       "y": 70,
+       "kind": "cave"
+      },
+      {
+       "to": "The Linkworks",
+       "x": 238,
+       "y": 24,
+       "kind": "dungeon"
+      }
+     ],
+     "next": [
+      {
+       "to": "Stenmel",
+       "x": 8,
+       "y": 138,
        "continent": "thunvald"
       }
      ]
@@ -8355,6 +8527,24 @@
    "y": 44,
    "continent": "kalimdor"
   },
+  "Inside the Hollow Root": {
+   "zone": "Dypnatt",
+   "x": 20,
+   "y": 118,
+   "continent": "thunvald"
+  },
+  "The King's Side of the Loft": {
+   "zone": "Dypnatt",
+   "x": 150,
+   "y": 28,
+   "continent": "thunvald"
+  },
+  "Under the Dropped Stitch": {
+   "zone": "Dypnatt",
+   "x": 236,
+   "y": 190,
+   "continent": "thunvald"
+  },
   "The Drowned Palace": {
    "zone": "East Azshara",
    "x": 178,
@@ -8493,6 +8683,24 @@
    "y": 100,
    "continent": "kalimdor"
   },
+  "The Cider Vault": {
+   "zone": "Glodmark",
+   "x": 20,
+   "y": 238,
+   "continent": "thunvald"
+  },
+  "Inside the Chimney": {
+   "zone": "Glodmark",
+   "x": 120,
+   "y": 70,
+   "continent": "thunvald"
+  },
+  "The Linkworks": {
+   "zone": "Glodmark",
+   "x": 238,
+   "y": 24,
+   "continent": "thunvald"
+  },
   "Grom'gol": {
    "zone": "Grom'gol Zeppelin Tower",
    "x": 32,
@@ -8557,6 +8765,24 @@
    "zone": "Holmgang",
    "x": 244,
    "y": 26,
+   "continent": "thunvald"
+  },
+  "The Ice Chimney": {
+   "zone": "Isbrodd",
+   "x": 56,
+   "y": 110,
+   "continent": "thunvald"
+  },
+  "The Last Hut": {
+   "zone": "Isbrodd",
+   "x": 126,
+   "y": 80,
+   "continent": "thunvald"
+  },
+  "The Nest Under the Ledge": {
+   "zone": "Isbrodd",
+   "x": 190,
+   "y": 104,
    "continent": "thunvald"
   },
   "The Old Race": {
@@ -8678,6 +8904,24 @@
    "x": 66,
    "y": 166,
    "continent": "kalimdor"
+  },
+  "Old Hibbe's Sleep": {
+   "zone": "Nordglim",
+   "x": 24,
+   "y": 104,
+   "continent": "thunvald"
+  },
+  "The Unlit": {
+   "zone": "Nordglim",
+   "x": 152,
+   "y": 28,
+   "continent": "thunvald"
+  },
+  "Under the Drum": {
+   "zone": "Nordglim",
+   "x": 262,
+   "y": 60,
+   "continent": "thunvald"
   },
   "Jaedenar": {
    "zone": "North Felwood",

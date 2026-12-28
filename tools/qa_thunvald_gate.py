@@ -34,7 +34,8 @@ def main():
 
         def said():
             achievements._LIST = None
-            return ([a for a in achievements.all_achievements() if any(m in str(a) for m in maps)], [d["run"] for d in atlas.visible() if d["run"] in maps], [s for s, d in storied.everything().items() if d["zone"] in maps and storied.yours(s, who)])
+            return ([a for a in achievements.all_achievements() if any(m in str(a).replace("The Unlit Priestess", "") for m in maps)]        # she's somebody else, and she was here first
+                    , [d["run"] for d in atlas.visible() if d["run"] in maps], [s for s, d in storied.everything().items() if d["zone"] in maps and storied.yours(s, who)])
         for what, got in zip(("an achievement", "a page of the Atlas", "a Storied piece"), said()):
             if got:
                 bad.append(f"{what} mentions it before it's open: {str(got[0])[:120]}")
