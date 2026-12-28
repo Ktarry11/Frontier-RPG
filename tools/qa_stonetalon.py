@@ -139,7 +139,7 @@ def main():
              if isinstance(v, dict) and "class" in v}
     with quiet():
         chars = {sp["class"]: Character("QA", sp["class"], 30) for sp in specs.values()}
-    check(len(chars) == 31, f"{len(chars)} classes in spec_gear.json, not 31")
+    check(len(chars) == 32, f"{len(chars)} classes in spec_gear.json, not 32")
     fewest = 99
     for sid, sp in specs.items():
         n = sum(1 for it in items if it.stat_template in TAKES[sp["stat_template"]]

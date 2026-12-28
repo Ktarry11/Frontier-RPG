@@ -20186,6 +20186,649 @@
      }
     }
    }
+  },
+  "t0_legionnaire": {
+   "name": "Plate of the Long Road",
+   "class": "Legionnaire",
+   "tier": "T0",
+   "rarity": "rare",
+   "armor_type": "plate",
+   "slots": {
+    "head": {
+     "item_level": 61,
+     "required_level": 58,
+     "armor": 423
+    },
+    "shoulder": {
+     "item_level": 59,
+     "required_level": 56,
+     "armor": 393
+    },
+    "chest": {
+     "item_level": 62,
+     "required_level": 59,
+     "armor": 531
+    },
+    "wrist": {
+     "item_level": 56,
+     "required_level": 53,
+     "armor": 310
+    },
+    "hands": {
+     "item_level": 58,
+     "required_level": 55,
+     "armor": 328
+    },
+    "waist": {
+     "item_level": 57,
+     "required_level": 54,
+     "armor": 310
+    },
+    "legs": {
+     "item_level": 60,
+     "required_level": 57,
+     "armor": 472
+    },
+    "feet": {
+     "item_level": 58,
+     "required_level": 55,
+     "armor": 328
+    }
+   },
+   "variants": {
+    "melee": {
+     "label": "Ravager / Cataclysm",
+     "profile": "melee_str",
+     "pieces": {
+      "head": {
+       "name": "Long Road Helm",
+       "primary_stats": {
+        "strength": 20,
+        "stamina": 14
+       },
+       "secondary_stats": {
+        "attack_power": 8,
+        "hit_rating": 10
+       }
+      },
+      "shoulder": {
+       "name": "Long Road Pauldrons",
+       "primary_stats": {
+        "strength": 15,
+        "stamina": 12
+       },
+       "secondary_stats": {
+        "attack_power": 7,
+        "hit_rating": 10
+       }
+      },
+      "chest": {
+       "name": "Long Road Hauberk",
+       "primary_stats": {
+        "strength": 24,
+        "stamina": 18
+       },
+       "secondary_stats": {
+        "attack_power": 11,
+        "hit_rating": 11
+       }
+      },
+      "wrist": {
+       "name": "Long Road Bracers",
+       "primary_stats": {
+        "strength": 11,
+        "stamina": 8
+       },
+       "secondary_stats": {
+        "attack_power": 5,
+        "hit_rating": 10
+       }
+      },
+      "hands": {
+       "name": "Long Road Gauntlets",
+       "primary_stats": {
+        "strength": 14,
+        "stamina": 11
+       },
+       "secondary_stats": {
+        "attack_power": 6,
+        "hit_rating": 10
+       }
+      },
+      "waist": {
+       "name": "Long Road Girdle",
+       "primary_stats": {
+        "strength": 11,
+        "stamina": 8
+       },
+       "secondary_stats": {
+        "attack_power": 5,
+        "hit_rating": 10
+       }
+      },
+      "legs": {
+       "name": "Long Road Legguards",
+       "primary_stats": {
+        "strength": 18,
+        "stamina": 13
+       },
+       "secondary_stats": {
+        "attack_power": 8,
+        "hit_rating": 10
+       }
+      },
+      "feet": {
+       "name": "Long Road Greaves",
+       "primary_stats": {
+        "strength": 14,
+        "stamina": 11
+       },
+       "secondary_stats": {
+        "attack_power": 6,
+        "hit_rating": 10
+       }
+      }
+     },
+     "bonuses": {
+      "2": {
+       "stats": {
+        "strength": 30
+       }
+      },
+      "4": {
+       "stats": {
+        "attack_power": 40
+       }
+      }
+     }
+    },
+    "tank": {
+     "label": "Requital",
+     "profile": "tank_str",
+     "pieces": {
+      "head": {
+       "name": "Long Road Greathelm",
+       "primary_stats": {
+        "stamina": 21,
+        "strength": 13
+       },
+       "secondary_stats": {
+        "defense_rating": 31,
+        "dodge_rating": 21
+       }
+      },
+      "shoulder": {
+       "name": "Long Road Shoulderguards",
+       "primary_stats": {
+        "stamina": 17,
+        "strength": 10
+       },
+       "secondary_stats": {
+        "defense_rating": 20,
+        "dodge_rating": 10
+       }
+      },
+      "chest": {
+       "name": "Long Road Chestguard",
+       "primary_stats": {
+        "stamina": 26,
+        "strength": 16
+       },
+       "secondary_stats": {
+        "defense_rating": 32,
+        "dodge_rating": 21
+       }
+      },
+      "wrist": {
+       "name": "Long Road Vambraces",
+       "primary_stats": {
+        "stamina": 12,
+        "strength": 7
+       },
+       "secondary_stats": {
+        "defense_rating": 10,
+        "dodge_rating": 10
+       }
+      },
+      "hands": {
+       "name": "Long Road Handguards",
+       "primary_stats": {
+        "stamina": 15,
+        "strength": 10
+       },
+       "secondary_stats": {
+        "defense_rating": 20,
+        "dodge_rating": 10
+       }
+      },
+      "waist": {
+       "name": "Long Road Waistguard",
+       "primary_stats": {
+        "stamina": 12,
+        "strength": 7
+       },
+       "secondary_stats": {
+        "defense_rating": 10,
+        "dodge_rating": 10
+       }
+      },
+      "legs": {
+       "name": "Long Road Legplates",
+       "primary_stats": {
+        "stamina": 19,
+        "strength": 12
+       },
+       "secondary_stats": {
+        "defense_rating": 20,
+        "dodge_rating": 20
+       }
+      },
+      "feet": {
+       "name": "Long Road Sabatons",
+       "primary_stats": {
+        "stamina": 15,
+        "strength": 10
+       },
+       "secondary_stats": {
+        "defense_rating": 20,
+        "dodge_rating": 10
+       }
+      }
+     },
+     "bonuses": {
+      "2": {
+       "stats": {
+        "stamina": 30
+       }
+      },
+      "4": {
+       "stats": {
+        "attack_power": 40
+       }
+      }
+     }
+    }
+   }
+  },
+  "t1_legionnaire": {
+   "name": "Grudgebearer's Warplate",
+   "class": "Legionnaire",
+   "tier": "T1",
+   "rarity": "epic",
+   "armor_type": "plate",
+   "slots": {
+    "head": {
+     "item_level": 75,
+     "required_level": 60,
+     "armor": 1240
+    },
+    "shoulder": {
+     "item_level": 75,
+     "required_level": 60,
+     "armor": 1240
+    },
+    "chest": {
+     "item_level": 75,
+     "required_level": 60,
+     "armor": 1465
+    },
+    "hands": {
+     "item_level": 75,
+     "required_level": 60,
+     "armor": 1014
+    },
+    "legs": {
+     "item_level": 75,
+     "required_level": 60,
+     "armor": 1465
+    },
+    "feet": {
+     "item_level": 75,
+     "required_level": 60,
+     "armor": 1014
+    }
+   },
+   "variants": {
+    "requital": {
+     "label": "Requital",
+     "profile": "tank_str",
+     "pieces": {
+      "head": {
+       "name": "Grudgebearer's Greathelm",
+       "primary_stats": {
+        "stamina": 51,
+        "strength": 33
+       },
+       "secondary_stats": {
+        "defense_rating": 35,
+        "dodge_rating": 23
+       }
+      },
+      "shoulder": {
+       "name": "Grudgebearer's Shoulderguards",
+       "primary_stats": {
+        "stamina": 54,
+        "strength": 35
+       },
+       "secondary_stats": {
+        "defense_rating": 37,
+        "dodge_rating": 24
+       }
+      },
+      "chest": {
+       "name": "Grudgebearer's Chestguard",
+       "primary_stats": {
+        "stamina": 62,
+        "strength": 40
+       },
+       "secondary_stats": {
+        "defense_rating": 42,
+        "dodge_rating": 28
+       }
+      },
+      "hands": {
+       "name": "Grudgebearer's Handguards",
+       "primary_stats": {
+        "stamina": 43,
+        "strength": 28
+       },
+       "secondary_stats": {
+        "defense_rating": 29,
+        "dodge_rating": 19
+       }
+      },
+      "legs": {
+       "name": "Grudgebearer's Legguards",
+       "primary_stats": {
+        "stamina": 62,
+        "strength": 40
+       },
+       "secondary_stats": {
+        "defense_rating": 42,
+        "dodge_rating": 28
+       }
+      },
+      "feet": {
+       "name": "Grudgebearer's Warboots",
+       "primary_stats": {
+        "stamina": 43,
+        "strength": 28
+       },
+       "secondary_stats": {
+        "defense_rating": 29,
+        "dodge_rating": 19
+       }
+      }
+     },
+     "bonuses": {
+      "2": {
+       "text": "Each time you block, dodge or parry, you take 2% less damage for 2 turns, stacking to 6%.",
+       "procs": [
+        {
+         "trigger": "on_block",
+         "chance": 100,
+         "icd": 0,
+         "apply_effect": {
+          "effect_id": "t1_tank_steady",
+          "name": "Steadfast",
+          "effect_type": "buff",
+          "duration": 2,
+          "stat_mods": {
+           "physical_damage_taken_pct": -2,
+           "magic_damage_taken_pct": -2
+          },
+          "on_target": false,
+          "max_stacks": 3
+         }
+        },
+        {
+         "trigger": "on_avoid",
+         "chance": 100,
+         "icd": 0,
+         "apply_effect": {
+          "effect_id": "t1_tank_steady",
+          "name": "Steadfast",
+          "effect_type": "buff",
+          "duration": 2,
+          "stat_mods": {
+           "physical_damage_taken_pct": -2,
+           "magic_damage_taken_pct": -2
+          },
+          "on_target": false,
+          "max_stacks": 3
+         }
+        }
+       ]
+      },
+      "4": {
+       "text": "You hit back 10% harder.",
+       "effects": {
+        "legionnaire_answer_pct": 0.1
+       }
+      },
+      "6": {
+       "text": "Each block has a 25% chance to make your next Borrowed Blow deal 40% more.",
+       "proc": {
+        "trigger": "on_block",
+        "chance": 25,
+        "icd": 1,
+        "empower": {
+         "abilities": [
+          "legionnaire_borrowed_blow"
+         ],
+         "label": "Borrowed Blow",
+         "damage_pct": 0.4
+        }
+       }
+      }
+     }
+    },
+    "ravager": {
+     "label": "Ravager",
+     "profile": "melee_str",
+     "pieces": {
+      "head": {
+       "name": "Grudgebearer's Helm",
+       "primary_stats": {
+        "strength": 47,
+        "stamina": 37
+       },
+       "secondary_stats": {
+        "attack_power": 12,
+        "hit_rating": 12
+       }
+      },
+      "shoulder": {
+       "name": "Grudgebearer's Pauldrons",
+       "primary_stats": {
+        "strength": 49,
+        "stamina": 40
+       },
+       "secondary_stats": {
+        "attack_power": 12,
+        "hit_rating": 12
+       }
+      },
+      "chest": {
+       "name": "Grudgebearer's Breastplate",
+       "primary_stats": {
+        "strength": 57,
+        "stamina": 45
+       },
+       "secondary_stats": {
+        "attack_power": 14,
+        "hit_rating": 14
+       }
+      },
+      "hands": {
+       "name": "Grudgebearer's Gauntlets",
+       "primary_stats": {
+        "strength": 40,
+        "stamina": 31
+       },
+       "secondary_stats": {
+        "attack_power": 10,
+        "hit_rating": 10
+       }
+      },
+      "legs": {
+       "name": "Grudgebearer's Legplates",
+       "primary_stats": {
+        "strength": 57,
+        "stamina": 45
+       },
+       "secondary_stats": {
+        "attack_power": 14,
+        "hit_rating": 14
+       }
+      },
+      "feet": {
+       "name": "Grudgebearer's Sabatons",
+       "primary_stats": {
+        "strength": 40,
+        "stamina": 31
+       },
+       "secondary_stats": {
+        "attack_power": 10,
+        "hit_rating": 10
+       }
+      }
+     },
+     "bonuses": {
+      "2": {
+       "text": "Your critical strikes have a 25% chance to refund 15% of that ability's cost.",
+       "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 25,
+        "icd": 0,
+        "crit_only": true,
+        "refund_cost_pct": 0.15
+       }
+      },
+      "4": {
+       "text": "Stave In and Swing Through deal 15% more.",
+       "effects": {
+        "ability_legionnaire_stave_in_damage": 0.15,
+        "ability_legionnaire_swing_through_damage": 0.15
+       }
+      },
+      "6": {
+       "text": "Critical strikes with Executioner's Fall and Bring It Down give 15 Force.",
+       "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 100,
+        "icd": 0,
+        "crit_only": true,
+        "ability_filter": [
+         "legionnaire_executioners_fall",
+         "legionnaire_bring_it_down"
+        ],
+        "grant_resource": {
+         "resource": "force",
+         "amount": 15
+        }
+       }
+      }
+     }
+    },
+    "cataclysm": {
+     "label": "Cataclysm",
+     "profile": "melee_str",
+     "pieces": {
+      "head": {
+       "name": "Grudgebearer's Casque",
+       "primary_stats": {
+        "strength": 47,
+        "stamina": 37
+       },
+       "secondary_stats": {
+        "attack_power": 12,
+        "hit_rating": 12
+       }
+      },
+      "shoulder": {
+       "name": "Grudgebearer's Spaulders",
+       "primary_stats": {
+        "strength": 49,
+        "stamina": 40
+       },
+       "secondary_stats": {
+        "attack_power": 12,
+        "hit_rating": 12
+       }
+      },
+      "chest": {
+       "name": "Grudgebearer's Cuirass",
+       "primary_stats": {
+        "strength": 57,
+        "stamina": 45
+       },
+       "secondary_stats": {
+        "attack_power": 14,
+        "hit_rating": 14
+       }
+      },
+      "hands": {
+       "name": "Grudgebearer's Grips",
+       "primary_stats": {
+        "strength": 40,
+        "stamina": 31
+       },
+       "secondary_stats": {
+        "attack_power": 10,
+        "hit_rating": 10
+       }
+      },
+      "legs": {
+       "name": "Grudgebearer's Greaves",
+       "primary_stats": {
+        "strength": 57,
+        "stamina": 45
+       },
+       "secondary_stats": {
+        "attack_power": 14,
+        "hit_rating": 14
+       }
+      },
+      "feet": {
+       "name": "Grudgebearer's Treads",
+       "primary_stats": {
+        "strength": 40,
+        "stamina": 31
+       },
+       "secondary_stats": {
+        "attack_power": 10,
+        "hit_rating": 10
+       }
+      }
+     },
+     "bonuses": {
+      "2": {
+       "text": "Your critical strikes have a 25% chance to refund 15% of that ability's cost.",
+       "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 25,
+        "icd": 0,
+        "crit_only": true,
+        "refund_cost_pct": 0.15
+       }
+      },
+      "4": {
+       "text": "Force Bolt and Faultline deal 15% more.",
+       "effects": {
+        "ability_legionnaire_force_bolt_damage": 0.15,
+        "ability_legionnaire_faultline_damage": 0.15
+       }
+      },
+      "6": {
+       "text": "Drop the Sky deals 25% more.",
+       "effects": {
+        "ability_legionnaire_drop_the_sky_damage": 0.25
+       }
+      }
+     }
+    }
+   }
   }
  }
 }

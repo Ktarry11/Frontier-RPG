@@ -38,7 +38,7 @@ KIND = {("ranged_dps", "int_caster"): "caster", ("melee_dps", "int_caster"): "in
         ("melee_dps", "str_int_hybrid"): "str_int_melee",
         # the Tideweaver (20 Dec 2026) is spirit-led in every spec: its casters wear what casters wear, and its
         # Leviathan, a spell-power tank on stamina and intellect, what the strength and intellect tanks wear
-        ("ranged_dps", "spi_healer"): "caster", ("tank", "spi_healer"): "str_int_tank"}
+        ("ranged_dps", "str_physical"): "str_melee", ("ranged_dps", "spi_healer"): "caster", ("tank", "spi_healer"): "str_int_tank"}
 #: the broad role a kind of spec plays, for "never four of one type"
 ROLE = {"caster": "caster", "int_melee": "caster", "str_int_ranged": "caster", "healer": "healer",
         "agi_melee": "physical", "agi_ranged": "physical", "str_melee": "physical", "agi_int_melee": "hybrid",

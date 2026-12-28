@@ -82,6 +82,8 @@ SETS = {
     # tuned cloth sets already there (the file has been tuned by hand since this generator last ran); it is listed
     # here so the class roster stays whole and a future rebuild knows how it gears.
     "Tideweaver": ("Brineward Vestments", "Brineward"),
+    # class 32, 28 Dec 2026, written the same way by tools/build_legionnaire_sets.py from the Guardian's
+    "Legionnaire": ("Plate of the Long Road", "Long Road"),
 }
 
 #: A VERSION is a way of gearing. For each: how a piece's primary total is split, what its

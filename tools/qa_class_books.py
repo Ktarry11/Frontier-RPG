@@ -26,8 +26,8 @@ def findings():
         from world import class_books as B, gordok_tribute as G
         from world.vendor_stock import make_unique
     bad, d = [], B.data()
-    if len(d["books"]) != 31:
-        bad.append(f"{len(d['books'])} class books, wanted one for each of the 31 classes")
+    if len(d["books"]) != 32:
+        bad.append(f"{len(d['books'])} class books, wanted one for each of the 32 classes")
     for iid, i in {**d["items"], **G.data()["items"]}.items():
         item = make_unique(iid)
         if item is None or not icon_exists(getattr(item, "icon_id", None)):
@@ -91,5 +91,5 @@ def findings():
 
 if __name__ == "__main__":
     out = findings()
-    print("\n".join("  - " + b for b in out) if out else "class books OK: 31 books, every trade made, and the tribute pays")
+    print("\n".join("  - " + b for b in out) if out else "class books OK: 32 books, every trade made, and the tribute pays")
     sys.exit(1 if out else 0)

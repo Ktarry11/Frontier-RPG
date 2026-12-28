@@ -47,6 +47,8 @@ SHEETS = {
     # no sheet: the Tideweaver's icons are the Chronomancer's art recoloured (tools/build_tideweaver_sets.py; Kyle,
     # 19 Dec 2026: "colour-tinting or reusing existing icons is fine"), so this number never names a real file
     9: ["Tideweaver"],
+    # nor for the Legionnaire yet (tools/build_legionnaire_sets.py)
+    10: ["Legionnaire"],
 }
 #: degrees of hue turn for a set's 2nd, 3rd, 4th ... version
 HUE_TURNS = [38, -38, 76, -76, 150]

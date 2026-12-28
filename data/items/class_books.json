@@ -55,6 +55,12 @@
    "icon_id": "cb_book_knight_of_xoroth",
    "description": "Chapter one is about gloves. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Knight of Xoroth who helps him rebind it."
   },
+  "class_book_legionnaire": {
+   "class": "Legionnaire",
+   "name": "Left, Right, and Other Instructions",
+   "icon_id": "cb_book_legionnaire",
+   "description": "It's a marching manual. The last forty pages are about what to do when somebody won't move. It belongs in the Highborne library in the Capital Gardens, and Lorekeeper Lydros has something for a Legionnaire who helps him rebind it."
+  },
   "class_book_mage": {
    "class": "Mage",
    "name": "The Arcanist's Cookbook",
@@ -1085,6 +1091,95 @@
    "class_book": "Knight of Xoroth",
    "job": "tanking",
    "suits": "Defiance"
+  },
+  "classbook_legionnaire_damage": {
+   "name": "Axe-Head That Kept Going",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 16
+   },
+   "secondary_stats": {
+    "attack_power": 49,
+    "hit_rating": 13
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "The handle's still where he let go of it.",
+   "identity": "cb_classbook_legionnaire_damage",
+   "icon_id": "gear_epic_cb_axe_head_that_kept_going",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 3,
+    "ability_filter": [
+     "legionnaire_stave_in",
+     "legionnaire_swing_through",
+     "legionnaire_one_after_the_other",
+     "legionnaire_headfirst"
+    ],
+    "damage_flat": 175,
+    "describe": "Stave In, Swing Through, One After the Other and Headfirst have a chance to deal 175 extra damage."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Legionnaire",
+   "job": "damage",
+   "suits": "Ravager"
+  },
+  "classbook_legionnaire_tanking": {
+   "name": "Arrowhead, Returned to Sender",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 24
+   },
+   "secondary_stats": {
+    "defense_rating": 19,
+    "block_value": 19
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "Somebody scratched a name on it, and somebody else has scratched a different one on the back.",
+   "identity": "cb_classbook_legionnaire_tanking",
+   "icon_id": "gear_epic_cb_arrowhead__returned_to_sender",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "legionnaire_borrowed_blow",
+     "legionnaire_edge_of_the_shield",
+     "legionnaire_wide_of_the_shield",
+     "legionnaire_settle_up"
+    ],
+    "apply_effect": {
+     "effect_id": "item_return_address",
+     "name": "Return Address",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "armor": 635
+     },
+     "on_target": false
+    },
+    "describe": "Borrowed Blow, Edge of the Shield, Wide of the Shield and Settle Up have a chance to grant 635 armor for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Legionnaire",
+   "job": "tanking",
+   "suits": "Requital"
   },
   "classbook_mage_damage": {
    "name": "Cook's Tasting Spoon",
@@ -3228,6 +3323,55 @@
    "job": "damage2",
    "suits": "Slayer"
   },
+  "classbook_legionnaire_damage2": {
+   "name": "Cobble from a Cracked Road",
+   "slot": "trinket",
+   "item_level": 69,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 10
+   },
+   "secondary_stats": {
+    "attack_power": 49,
+    "crit_chance_physical": 15
+   },
+   "armor_value": 0,
+   "required_level": 60,
+   "sell_price": 30436,
+   "flavor_text": "Hold it to your ear, and you can hear carts.",
+   "identity": "cb_classbook_legionnaire_damage2",
+   "icon_id": "gear_epic_cb_cobble_from_a_cracked_road",
+   "proc": {
+    "trigger": "on_cast",
+    "chance": 25,
+    "icd": 4,
+    "ability_filter": [
+     "legionnaire_force_bolt",
+     "legionnaire_faultline",
+     "legionnaire_cinderfall",
+     "legionnaire_chain_discharge"
+    ],
+    "apply_effect": {
+     "effect_id": "item_the_road_remembers",
+     "name": "The Road Remembers",
+     "effect_type": "buff",
+     "duration": 3,
+     "stat_mods": {
+      "attack_power": 56
+     },
+     "on_target": false
+    },
+    "describe": "Force Bolt, Faultline, Cinderfall and Chain Discharge have a chance to grant 56 attack power for 3 turns."
+   },
+   "bound": true,
+   "never_drops": true,
+   "class_book": "Legionnaire",
+   "job": "damage2",
+   "suits": "Cataclysm"
+  },
   "classbook_primalist_damage2": {
    "name": "Lynx's Favourite Stick",
    "slot": "trinket",
@@ -3728,6 +3872,8 @@
   "Captain Thalendir",
   "Chamberlain Ilveran",
   "Glasskeeper Naevrin",
+  "Gordok, the First One",
+  "Grub, Who Counts the Kings",
   "Guard Fengus",
   "Guard Mol'dar",
   "Guard Slip'kik",
@@ -3739,6 +3885,7 @@
   "Lethtendris",
   "Magister Kalendris",
   "Majordomo Saelhir",
+  "Old Corvaren, Putting Out the Lamps",
   "Prince Tortheldrin",
   "Prince Tortheldrin, the Evening Before",
   "Pusillin",
@@ -3746,33 +3893,50 @@
   "Starwright Ilthalas",
   "Stomper Kreeg",
   "Tendris Warpwood",
+  "The Gardener, Who Kept Clipping",
   "The Host at Supper",
+  "The Morning That Came",
+  "The Rose She Named After Herself",
   "The Unspent Hour",
+  "Under-Gardener Pellas, Ten Thousand Springs",
+  "What the Garden Wanted to Be",
   "Zevrim Thornhoof"
  ],
  "creatures": [
   "Arcane Aberration",
+  "Bee as Big as a Cat",
   "Cho'Rush the Observer",
+  "Climbing Rose",
+  "Dog in the Road, Barking East",
+  "Drummer for the New One",
   "Evening Magister",
   "Eventide Guard",
   "Eye of Immol'thar",
   "Ferra",
+  "First Light Down the Street",
+  "Gardener's Construct",
   "Gordok Brute",
   "Gordok Mage-Lord",
   "Gordok Mastiff",
   "Gordok Reaver",
+  "King for a Week",
   "Lamplighter",
   "Mana Remnant",
+  "Mastiff That Remembers Him",
+  "Neighbor in a Dressing Gown",
   "Pimgib",
   "Pusillin's Cousin",
   "Shen'dralar Ancient",
   "Shen'dralar Wraith",
   "The General at Supper",
   "The Lady at Supper",
+  "Unclipped Topiary",
   "Warpwood Crusher",
   "Warpwood Tangler",
   "Whip Lasher",
+  "Whipping Briar",
   "Wildspawn Betrayer",
-  "Wildspawn Hellcaller"
+  "Wildspawn Hellcaller",
+  "Yew Clipped Like a Guardsman"
  ]
 }
