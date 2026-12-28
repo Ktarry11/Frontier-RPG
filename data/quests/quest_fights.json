@@ -11622,6 +11622,42 @@
       "objective": "rq_itzel_cutters_row",
       "where": "the gate on Cutter's Row",
       "recruit": "itzel_legionnaire"
+    },
+    "sot_the_dark_night": {
+      "zone": "Sotviken",
+      "at": [
+        117,
+        128
+      ],
+      "radius": 7,
+      "level": 60,
+      "waves": [
+        [
+          "Quay Reaver",
+          "Quay Reaver",
+          "Harvest Gull"
+        ],
+        [
+          "Hunting Hook",
+          "Hunting Hook",
+          "Hunting Hook",
+          "Bloodrose Walker"
+        ],
+        [
+          "Quay Reaver",
+          "Quay Reaver",
+          "Renderer's Hound",
+          "Renderer's Hound"
+        ]
+      ],
+      "where": "the great lamp in the square",
+      "intro": "It goes from the top of the hill down. One street, and then the next street. You can hear people calling out to each other, and then you can hear them stop.\n\nThe great crystal over the square's the last. It's red, and then it's only a thread of red, and it's gone.\n\nNobody in this town has ever seen the dark, and nobody screams. There are nine thousand doors, and there's somebody standing in every one, and they can't find their own hands.\n\nDown on the quay, something heavy pulls itself up over the edge, out of the cloud. It's been waiting a very long time for this.\n\n\"Stay behind me,\" says Ebba. Her voice is shaking. She's holding up one candle. \"It's all right, everybody. I can see you. *I can see you.*\"",
+      "between": [
+        "The candle's gone out, and she's lit it again. There are more of them on the stairs. The hooks have come down off the walls by themselves, and they're dragging their chains along behind them over the stones, and they're looking for something to go into.",
+        "There's a second light. It's on the third street, in a window. It's yellow, and it's no bigger than a thumb. Then the hounds come round the corner from the Try-Works with fire running out of their mouths, and there isn't time to look at it."
+      ],
+      "won": "The last of them goes backward off the quay, and you never hear it land.\n\nIt's very quiet. You're standing in a ring of light about ten feet across, and it's all coming off one lump of hare fat with a bit of string in it.\n\nEbba's got her hand cupped round it. There's an old man on the steps behind her, and he's got hold of the end of her sleeve. There's a child, and she's got hold of his. They go back up the street like that, one after another, all holding on, and you can't see the end of them.\n\n\"Is that all it is?\" says the child. She means the dark. She's looking straight up. \"It's got *stars* in it.\"",
+      "objective": "sot_the_dark_night"
     }
   }
 }

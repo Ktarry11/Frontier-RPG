@@ -24348,6 +24348,122 @@
           }
         }
       }
+    },
+    "Sotviken": {
+      "name": "Sotviken",
+      "open_zone": {
+        "name": "Sotviken",
+        "creatures": {
+          "Harvest Gull": 3,
+          "Rosehorn Hare": 3,
+          "Hunting Hook": 2,
+          "Renderer's Hound": 2
+        }
+      },
+      "subzones": {
+        "Lysby": {
+          "name": "Lysby",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Lamp Road": {
+          "name": "The Lamp Road",
+          "creatures": {
+            "Rosehorn Hare": 5,
+            "Harvest Gull": 3
+          }
+        },
+        "The White Basin": {
+          "name": "The White Basin",
+          "creatures": {
+            "Quay Reaver": 5,
+            "Harvest Gull": 5,
+            "The Ghost Skimmer": 0
+          }
+        },
+        "The Ropewalk": {
+          "name": "The Ropewalk",
+          "creatures": {
+            "Lamplight Watchman": 5,
+            "Hunting Hook": 3
+          }
+        },
+        "The Try-Works": {
+          "name": "The Try-Works",
+          "creatures": {
+            "Renderer's Hound": 6,
+            "Lamplight Watchman": 3
+          }
+        },
+        "The Tenter Fields": {
+          "name": "The Tenter Fields",
+          "creatures": {
+            "Quay Reaver": 5,
+            "Harvest Gull": 4,
+            "Old Fatwing": 0
+          }
+        },
+        "The Red Gardens": {
+          "name": "The Red Gardens",
+          "creatures": {
+            "Bloodrose Walker": 7,
+            "Rosehorn Hare": 3,
+            "The First Rose": 0
+          }
+        },
+        "The Throwers' Rock": {
+          "name": "The Throwers' Rock",
+          "creatures": {
+            "Hunting Hook": 8
+          }
+        },
+        "The Old Slip": {
+          "name": "The Old Slip",
+          "creatures": {
+            "Quay Reaver": 5,
+            "Harvest Gull": 3
+          }
+        },
+        "The Sweepings": {
+          "name": "The Sweepings",
+          "creatures": {
+            "Renderer's Hound": 5,
+            "Bloodrose Walker": 3
+          }
+        }
+      },
+      "caves": {
+        "The Long Store": {
+          "name": "The Long Store",
+          "creatures": {
+            "Barrel-Roller": 4,
+            "Night Watchman": 4,
+            "Racked Hook": 4,
+            "Red Drop": 4,
+            "Store Porter": 4,
+            "Hakonar, Keeper of the Red Book": 0,
+            "Harborlord Edvard": 0,
+            "Himmelhval, As She Was Painted": 0,
+            "Old Hoister, the Crane That Walks": 0,
+            "The Milewyrm": 0,
+            "Thrumglass, the Jar That Still Beats": 0
+          }
+        },
+        "Down the Runs": {
+          "name": "Down the Runs",
+          "creatures": {
+            "Runs Eel": 4,
+            "The Crimson Undertow": 0
+          }
+        },
+        "The Lamp Cellar": {
+          "name": "The Lamp Cellar",
+          "creatures": {
+            "Wick Moth": 4,
+            "Everbright, the Wick That Won't Go Down": 0
+          }
+        }
+      }
     }
   }
 }

@@ -52,6 +52,9 @@ BORROW = {
     "th_flue": ("st_ashvent", 1, .0, (1.06, 1.0, .98), 1.0), "th_cidervault": ("th_cellar", 1, .0, (1.0, 1.02, .92), 1.05),
     "th_fenroad": ("wl_marsh", 1, .15, (.86, .96, 1.16), .84), "th_vakaby": ("wl_marsh", 0, .30, (.92, .92, 1.20), .64), "th_ironbeds": ("wl_marsh", 0, .30, (1.26, .92, .74), .84), "th_cuttings": ("wl_marsh", 1, .40, (1.10, .96, .84), .70),
     "th_sunkhall": ("th_hall", 1, .60, (1.08, .98, .80), .72), "th_skypool": ("hb_low_sky", 1, .0, (.96, 1.0, 1.08), 1.0), "th_rustcave": ("mossy_dungeon", 0, .60, (1.46, .86, .62), .90), "th_eelbank": ("mossy_dungeon", 1, .20, (.88, 1.0, 1.02), .80),
+    # Sotviken borrows until its own are painted
+    "th_lamptown": ("ev_streets", 1, .10, (1.14, .86, .84), .96), "th_skyquay": ("th_edge", 1, .10, (1.16, .88, .86), 1.0), "th_longstore": ("cb_bonded_vaults", 1, .20, (1.16, .80, .72), .74), "th_renderyard": ("ey_works", 1, .0, (1.06, .94, .90), .96),
+    "th_rosegarden": ("dm_capital_gardens", 1, .30, (1.18, .82, .84), .94), "th_redrun": ("ey_works", 0, .10, (1.0, .84, .84), .70), "th_lampcellar": ("cc_vats", 1, .0, (1.20, .90, .58), .96), "th_sailfield": ("ey_white", 1, .40, (1.06, .94, 1.0), .96),
 }
 PAINTED = {n for ns in SHEETS.values() for n in ns}
 

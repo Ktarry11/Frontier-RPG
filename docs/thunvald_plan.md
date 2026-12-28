@@ -6,7 +6,7 @@
 On the branch **`thunvald`** until its zones have passed their checks, and then it goes to `main` behind the lock (below). Fixes on `main` get merged in as they come. To look round it: the Testing menu's teleport (F10).
 
 ## The size of it
-15 to 20 zones, a capital, about 30 dungeons, one-off raid bosses, and four raids: three medium and one large. Every zone is level 60.
+15 to 20 zones, a capital, about 30 dungeons, and the T2 raids: two medium, one small, a few one-offs and a large one (Kyle, 28 Dec). Every zone is level 60.
 
 ## The people
 The Kharad are storm giants, and they've got a Viking feel. "They are a warrior race. proud, honorable....they dont see you as anything lesser when you prove yourself to them. But part of proving can be dangerous or fatal." Some help you and some fight you.
@@ -71,10 +71,17 @@ The names are made up, and they're checked against everything in the game. No tw
 | 18 | **Kongsfall** | 4 | The broken crown of the old kings, above everything | There's nothing over you at all. |
 
 ## The raids (T2, item level 86 and up)
-1. **The beast**, off Hjarteslag. Medium.
-2. **One under the sea**, off the Far Shores. Medium.
-3. **One in another time**, in the Unwound Hours. Medium.
-4. **The large one.** Kyle: "Last one or two we can decide later." Kongsfall is drawn with room for it.
+Kyle, 28 Dec 2026: "Leviathan won't be the big raid though. It's a medium size one." "I want 2 medium, 1 small, a few one-offs and then a large one." "So the entire T2 will be the island. So keep making varied zones." So every T2 raid, and every one-off, is on Thunvald. Nor does everything have to be Norse: "Not every raid is Norse. Some variation even in towns and dungeon", and "Still fantasy. Don't lose the wow / FF style."
+The large one's built up across the whole continent: every country has a stone in it with its own king's name and his piece of the oath, and you've met them all before you climb to Kongsfall. Sotviken's is King Aurvald, at the end of the Old Slip.
+Himmelhval's raid can be run again and again, like any other. How it ends is only story. Her heart's one of its bosses.
+
+| Raid | Size | Where |
+|---|---|---|
+| **Himmelhval**, the beast | Medium | Off Hjarteslag |
+| One under the sea | Medium | Under one of the island's own waters (not picked yet) |
+| One in another time | Small (Claude's pick of the three to be the small one, and he's been told) | A door somewhere on the island (not picked yet) |
+| A few one-offs, with one boss each | One boss | Not picked yet |
+| **The dead kings' court** | Large | Kongsfall |
 
 ## Where it's at
 Kept up to date in the same commit as the work. "Built" means that its checks pass on the branch.
@@ -102,7 +109,7 @@ Kept up to date in the same commit as the work. "Built" means that its checks pa
 | Dypnatt, with Under the Dropped Stitch, the King's Side of the Loft and Inside the Hollow Root. It's under Myrvann | Built (28 Dec) | `docs/dypnatt_brief.md` |
 | Battle backgrounds for step 3 | They borrow. The prompts are ready (28 Dec) | `docs/thunvald_step3_background_prompts.md` |
 | Battle backgrounds for step 1 (32 of Kyle's paintings, and 25 that borrow one in another light) | Built (27 Dec) | `docs/thunvald_background_prompts.md`, `tools/thunvald_paintings.py` |
-| Step 4: Sotviken, Hjarteslag and Kongsfall | Not started. They need Kyle first: the beast's name, and what can happen to it | |
+| Step 4: Sotviken, Hjarteslag and Kongsfall | Sotviken's being built (28 Dec) | |
 | The three doors from the outside | All in, and locked (27 Dec) | the lock, above |
 | A cutscene for each door (Kyle: "I want cutscenes for each") | Built (27 Dec), with Kyle's twelve paintings, and a keepsake for each that plays it again | `docs/thunvald_cutscene_prompts.md` |
 | Callboards: one in every town, 225 notices, sixteen heroic dailies | Built (28 Dec) | `tools/callboard_zones_n.py` to `_q.py` |
@@ -114,5 +121,6 @@ A brief, a map (240 wide or more), a town, about 20 quests with one chain that l
 **When new zones are in, run `bash tools/finish_zones.sh`, and don't push until it says ALL CLEAN.**
 
 ## Not decided (ask Kyle)
-- The beast's name, and what can happen to it.
-- The large raid.
+- Which one-offs there are, and where.
+
+Decided on 28 Dec: the beast's name, what can happen to it, and the large raid. What happens is in the Project's private notes.

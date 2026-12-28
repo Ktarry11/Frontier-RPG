@@ -242,6 +242,11 @@ ZONES = {
         open={"Dypnatt": "handbuilt_home_dypnatt"}, deeps="handbuilt_home_dypnatt_deeps", dungeon=("Under the Dropped Stitch",),
         doors=[("Myrvann", (62, 180), (62, 185), "cave_entrances/ent_exit_wishing_well", (6, 5), "Dypnatt", (40, 45))], biome="mythical_forest",
         backgrounds={"Dypnatt": "th_underside", "The Bottom of the Pool": "th_rootroad", "The Found Shelf": "th_rootroad", "The Hollow Root": "th_rootroad", "The Coffin Loft": "th_coffinloft", "The Umbrella Yard": "th_underside", "The Dropped Stitch": "th_underside", "Under the Dropped Stitch": "th_dropped", "The King's Side of the Loft": "th_kingsloft", "Inside the Hollow Root": "th_hollowroot"}, effects="DYPNATT"),
+    # a harbor with no water in it, and the brightest city in the sky (docs/sotviken_brief.md; 60)
+    "Sotviken": dict(
+        open={"Sotviken": "handbuilt_home_sotviken"}, deeps="handbuilt_home_sotviken_deeps", dungeon=("The Long Store",),
+        doors=[("Nordglim", (218, 6), (218, 12), "cave_entrances/ent_gate_standing_stones", (9, 8), "Sotviken", (124, 239))], biome="mythical_forest",
+        backgrounds={"Sotviken": "th_lamptown", "Lysby": "th_lamptown", "The White Basin": "th_skyquay", "The Old Slip": "th_skyquay", "The Try-Works": "th_renderyard", "The Sweepings": "th_renderyard", "The Red Gardens": "th_rosegarden", "The Tenter Fields": "th_sailfield", "The Throwers' Rock": "th_sailfield", "The Long Store": "th_longstore", "Down the Runs": "th_redrun", "The Lamp Cellar": "th_lampcellar"}, effects="SOTVIKEN"),
     # hills made out of evenings, one thin stripe of color for each (docs/arrebol_brief.md; off the Crownlands, 22-24, and open to anybody)
     "Arrebol": dict(
         open={"Arrebol": "handbuilt_home_arrebol"}, deeps="handbuilt_home_arrebol_deeps", dungeon=("The Long Evening",),

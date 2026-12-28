@@ -1,0 +1,823 @@
+{
+  "_notes": "Sotviken's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/sotviken_data.py.",
+  "Old Fatwing": [
+    {
+      "name": "Cape of the Grounded Gull",
+      "slot": "back",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 28,
+        "intellect": 23
+      },
+      "secondary_stats": {
+        "healing_power": 124
+      },
+      "armor_type": "cloth",
+      "armor_value": 260,
+      "stat_template": "spi_healer",
+      "item_id": "sot_cape_of_the_grounded_gull",
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Hooked Red Beak",
+      "slot": "main_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 89,
+        "stamina": 89
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 418,
+      "weapon_damage_max": 566,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "sot_hooked_red_beak"
+    },
+    {
+      "name": "Pie-Crust Pauldrons",
+      "slot": "shoulder",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 70,
+        "stamina": 87
+      },
+      "secondary_stats": {
+        "defense_rating": 53
+      },
+      "armor_type": "plate",
+      "armor_value": 1716,
+      "stat_template": "str_physical",
+      "item_id": "sot_pie_crust_pauldrons"
+    },
+    {
+      "name": "Bell-Tower Weathervane",
+      "slot": "two_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 156,
+        "stamina": 195
+      },
+      "secondary_stats": {
+        "defense_rating": 118
+      },
+      "weapon_damage_min": 565,
+      "weapon_damage_max": 764,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "sot_bell_tower_weathervane"
+    }
+  ],
+  "The First Rose": [
+    {
+      "name": "Crown of the First Rose",
+      "slot": "head",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 166,
+        "mp5": 14
+      },
+      "armor_type": "cloth",
+      "armor_value": 357,
+      "stat_template": "spi_healer",
+      "item_id": "sot_crown_of_the_first_rose"
+    },
+    {
+      "name": "Thorn as Long as a Spear",
+      "slot": "main_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 89,
+        "agility": 89
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 418,
+      "weapon_damage_max": 566,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "sot_thorn_as_long_as_a_spear"
+    },
+    {
+      "name": "Petal-Lined Gloves",
+      "slot": "hands",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 74,
+        "agility": 49
+      },
+      "secondary_stats": {
+        "dodge_rating": 37
+      },
+      "armor_type": "leather",
+      "armor_value": 585,
+      "stat_template": "agi_physical",
+      "item_id": "sot_petal_lined_gloves",
+      "identity": "bear",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Rosewood Wand of Eight Hundred Summers",
+      "slot": "ranged",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 37,
+        "spirit": 37
+      },
+      "secondary_stats": {
+        "healing_power": 102
+      },
+      "weapon_damage_min": 355,
+      "weapon_damage_max": 481,
+      "attack_speed": 1.9,
+      "stat_template": "spi_healer",
+      "item_id": "sot_rosewood_wand_of_eight_hundred_summers"
+    }
+  ],
+  "The Ghost Skimmer": [
+    {
+      "name": "Bell That Rings Itself",
+      "slot": "neck",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 50,
+        "stamina": 50
+      },
+      "secondary_stats": {
+        "spell_power": 67
+      },
+      "stat_template": "int_caster",
+      "item_id": "sot_bell_that_rings_itself"
+    },
+    {
+      "name": "Mooring-Chain Leggings",
+      "slot": "legs",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 73,
+        "intellect": 73
+      },
+      "secondary_stats": {
+        "attack_power": 128
+      },
+      "armor_type": "mail",
+      "armor_value": 1352,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "sot_mooring_chain_leggings"
+    },
+    {
+      "name": "Nobody's Tiller",
+      "slot": "two_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 122
+      },
+      "secondary_stats": {
+        "spell_power": 302,
+        "crit_chance_spell": 80
+      },
+      "weapon_damage_min": 230,
+      "weapon_damage_max": 311,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "sot_nobodys_tiller"
+    },
+    {
+      "name": "Hull-Frost Boots",
+      "slot": "feet",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 72
+      },
+      "secondary_stats": {
+        "defense_rating": 58,
+        "dodge_rating": 39
+      },
+      "armor_type": "plate",
+      "armor_value": 1404,
+      "stat_template": "str_physical",
+      "item_id": "sot_hull_frost_boots"
+    }
+  ],
+  "Thrumglass, the Jar That Still Beats": [
+    {
+      "name": "Shard of the Beating Jar",
+      "slot": "main_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "intellect": 53
+      },
+      "secondary_stats": {
+        "spell_power": 136,
+        "crit_chance_spell": 36
+      },
+      "weapon_damage_min": 418,
+      "weapon_damage_max": 566,
+      "attack_speed": 1.7,
+      "stat_template": "int_caster",
+      "item_id": "sot_shard_of_the_beating_jar"
+    },
+    {
+      "name": "Heartglass Signet",
+      "slot": "ring",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 48,
+        "stamina": 65
+      },
+      "secondary_stats": {
+        "defense_rating": 38
+      },
+      "stat_template": "str_physical",
+      "item_id": "sot_heartglass_signet"
+    },
+    {
+      "name": "Robe Dyed in Leviathan Light",
+      "slot": "chest",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 46,
+        "spirit": 37
+      },
+      "secondary_stats": {
+        "healing_power": 202
+      },
+      "armor_type": "cloth",
+      "armor_value": 422,
+      "stat_template": "spi_healer",
+      "item_id": "sot_robe_dyed_in_leviathan_light",
+      "identity": "high_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Greaves of the Second Beat",
+      "slot": "legs",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 80,
+        "stamina": 104
+      },
+      "secondary_stats": {
+        "defense_rating": 62
+      },
+      "armor_type": "plate",
+      "armor_value": 2028,
+      "stat_template": "str_physical",
+      "item_id": "sot_greaves_of_the_second_beat"
+    }
+  ],
+  "Old Hoister, the Crane That Walks": [
+    {
+      "name": "Old Hoister's Iron Claw",
+      "slot": "main_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "strength": 68,
+        "stamina": 89
+      },
+      "secondary_stats": {
+        "defense_rating": 52
+      },
+      "weapon_damage_min": 418,
+      "weapon_damage_max": 566,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "sot_old_hoisters_iron_claw"
+    },
+    {
+      "name": "Thousand-Barrel Girdle",
+      "slot": "waist",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 36
+      },
+      "secondary_stats": {
+        "healing_power": 132,
+        "mp5": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 1404,
+      "stat_template": "spi_healer",
+      "item_id": "sot_thousand_barrel_girdle",
+      "identity": "plate_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Rust-Shower Hauberk",
+      "slot": "chest",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 73,
+        "intellect": 73
+      },
+      "secondary_stats": {
+        "attack_power": 128
+      },
+      "armor_type": "mail",
+      "armor_value": 1352,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "sot_rust_shower_hauberk"
+    },
+    {
+      "name": "Counterweight of Old Hoister",
+      "slot": "two_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 156,
+        "stamina": 195
+      },
+      "secondary_stats": {
+        "defense_rating": 118
+      },
+      "weapon_damage_min": 565,
+      "weapon_damage_max": 764,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "sot_counterweight_of_old_hoister"
+    }
+  ],
+  "Hakonar, Keeper of the Red Book": [
+    {
+      "name": "Hakonar's Red Book",
+      "slot": "off_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 20,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "spell_power": 26
+      },
+      "stat_template": "int_caster",
+      "item_id": "sot_hakonars_red_book"
+    },
+    {
+      "name": "Mantle of the Final Reckoning",
+      "slot": "shoulder",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 54
+      },
+      "secondary_stats": {
+        "spell_power": 135,
+        "crit_chance_spell": 36
+      },
+      "armor_type": "cloth",
+      "armor_value": 357,
+      "stat_template": "int_caster",
+      "item_id": "sot_mantle_of_the_final_reckoning"
+    },
+    {
+      "name": "Ink-Stained Cuffs",
+      "slot": "wrist",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 136,
+        "mp5": 12
+      },
+      "armor_type": "cloth",
+      "armor_value": 292,
+      "stat_template": "spi_healer",
+      "item_id": "sot_ink_stained_cuffs"
+    },
+    {
+      "name": "Letter Opener of the Counting Room",
+      "slot": "main_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 65,
+        "stamina": 65
+      },
+      "secondary_stats": {
+        "attack_power": 78,
+        "crit_chance_physical": 23
+      },
+      "weapon_damage_min": 418,
+      "weapon_damage_max": 566,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "sot_letter_opener_of_the_counting_room"
+    }
+  ],
+  "The Milewyrm": [
+    {
+      "name": "Longbow Strung With Milewyrm",
+      "slot": "ranged",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "strength": 65,
+        "agility": 65
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 355,
+      "weapon_damage_max": 481,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "sot_longbow_strung_with_milewyrm"
+    },
+    {
+      "name": "Hood of Tarred Hemp",
+      "slot": "head",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 90,
+        "agility": 60
+      },
+      "secondary_stats": {
+        "dodge_rating": 45
+      },
+      "armor_type": "leather",
+      "armor_value": 715,
+      "stat_template": "agi_physical",
+      "item_id": "sot_hood_of_tarred_hemp",
+      "identity": "bear",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Belt of the Whole Mile",
+      "slot": "waist",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 51,
+        "intellect": 51
+      },
+      "secondary_stats": {
+        "attack_power": 88
+      },
+      "armor_type": "mail",
+      "armor_value": 936,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "sot_belt_of_the_whole_mile"
+    },
+    {
+      "name": "Knot of the Milewyrm",
+      "slot": "neck",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 65,
+        "stamina": 65
+      },
+      "secondary_stats": {},
+      "stat_template": "str_int_hybrid",
+      "item_id": "sot_knot_of_the_milewyrm"
+    }
+  ],
+  "Harborlord Edvard": [
+    {
+      "name": "Staff of the Harborlord",
+      "slot": "two_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 261
+      },
+      "secondary_stats": {
+        "spell_power": 127,
+        "crit_chance_spell": 36
+      },
+      "weapon_damage_min": 230,
+      "weapon_damage_max": 311,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "sot_staff_of_the_harborlord"
+    },
+    {
+      "name": "Breastplate of Eight Hundred Bright Winters",
+      "slot": "chest",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 106
+      },
+      "secondary_stats": {
+        "defense_rating": 82,
+        "dodge_rating": 56
+      },
+      "armor_type": "plate",
+      "armor_value": 2028,
+      "stat_template": "str_physical",
+      "item_id": "sot_breastplate_of_eight_hundred_bright_winters"
+    },
+    {
+      "name": "Seal of Lysby",
+      "slot": "ring",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 121,
+        "mp5": 10
+      },
+      "stat_template": "spi_healer",
+      "item_id": "sot_seal_of_lysby"
+    },
+    {
+      "name": "Harborlord's Evening Cloak",
+      "slot": "back",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 45,
+        "intellect": 45
+      },
+      "secondary_stats": {
+        "attack_power": 79
+      },
+      "armor_type": "cloth",
+      "armor_value": 260,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "sot_harborlords_evening_cloak"
+    }
+  ],
+  "Himmelhval, As She Was Painted": [
+    {
+      "name": "Shield With the Sky Painted on It",
+      "slot": "off_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 116
+      },
+      "armor_value": 2626,
+      "block_value": 306,
+      "stat_template": "str_physical",
+      "item_id": "sot_shield_with_the_sky_painted_on_it"
+    },
+    {
+      "name": "Vestment of the Upper Sky",
+      "slot": "chest",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 61,
+        "spirit": 61
+      },
+      "secondary_stats": {
+        "healing_power": 164
+      },
+      "armor_type": "cloth",
+      "armor_value": 422,
+      "stat_template": "spi_healer",
+      "item_id": "sot_vestment_of_the_upper_sky"
+    },
+    {
+      "name": "Brush That Remembered Her",
+      "slot": "ranged",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 50,
+        "stamina": 50
+      },
+      "secondary_stats": {
+        "spell_power": 67
+      },
+      "weapon_damage_min": 355,
+      "weapon_damage_max": 481,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "sot_brush_that_remembered_her"
+    },
+    {
+      "name": "Greatsword Before the Chain",
+      "slot": "two_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_2h",
+      "primary_stats": {
+        "strength": 156,
+        "stamina": 195
+      },
+      "secondary_stats": {
+        "defense_rating": 118
+      },
+      "weapon_damage_min": 565,
+      "weapon_damage_max": 764,
+      "attack_speed": 3.4,
+      "stat_template": "str_physical",
+      "item_id": "sot_greatsword_before_the_chain"
+    }
+  ],
+  "The Crimson Undertow": [
+    {
+      "name": "Crimson Undertow Slippers",
+      "slot": "feet",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 43,
+        "spirit": 43
+      },
+      "secondary_stats": {
+        "healing_power": 113
+      },
+      "armor_type": "cloth",
+      "armor_value": 292,
+      "stat_template": "spi_healer",
+      "item_id": "sot_crimson_undertow_slippers"
+    },
+    {
+      "name": "Grating-Bar Longsword",
+      "slot": "main_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 70,
+        "stamina": 87
+      },
+      "secondary_stats": {
+        "defense_rating": 53
+      },
+      "weapon_damage_min": 418,
+      "weapon_damage_max": 566,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "sot_grating_bar_longsword"
+    },
+    {
+      "name": "Fever-Warm Vest",
+      "slot": "chest",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 105,
+        "agility": 105
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 845,
+      "stat_template": "agi_physical",
+      "item_id": "sot_fever_warm_vest"
+    },
+    {
+      "name": "Ring That Went Down the Runs",
+      "slot": "ring",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 50,
+        "stamina": 50
+      },
+      "secondary_stats": {
+        "spell_power": 67
+      },
+      "stat_template": "int_caster",
+      "item_id": "sot_ring_that_went_down_the_runs"
+    }
+  ],
+  "Everbright, the Wick That Won't Go Down": [
+    {
+      "name": "Everbright Wick",
+      "slot": "off_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 79,
+        "mp5": 7
+      },
+      "stat_template": "spi_healer",
+      "item_id": "sot_everbright_wick"
+    },
+    {
+      "name": "Moth-Wing Epaulets",
+      "slot": "shoulder",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 89,
+        "agility": 60
+      },
+      "secondary_stats": {
+        "dodge_rating": 45
+      },
+      "armor_type": "leather",
+      "armor_value": 715,
+      "stat_template": "agi_physical",
+      "item_id": "sot_moth_wing_epaulets",
+      "identity": "bear",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Lamp-Trimmer's Hand Axe",
+      "slot": "main_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "agility": 63,
+        "intellect": 63
+      },
+      "secondary_stats": {
+        "attack_power": 107
+      },
+      "weapon_damage_min": 418,
+      "weapon_damage_max": 566,
+      "attack_speed": 2.6,
+      "stat_template": "agi_physical",
+      "item_id": "sot_lamp_trimmers_hand_axe"
+    },
+    {
+      "name": "Candle-End Bracers",
+      "slot": "wrist",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 73,
+        "agility": 73
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 585,
+      "stat_template": "agi_physical",
+      "item_id": "sot_candle_end_bracers"
+    }
+  ]
+}

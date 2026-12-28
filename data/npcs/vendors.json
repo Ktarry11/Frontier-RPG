@@ -112797,6 +112797,80 @@
           "craftsman_codex_waymark": 500
         }
       }
+    },
+    {
+      "vendor_id": "sot_innkeeper",
+      "name": "Magda Warm-Windows",
+      "zone": "sotviken",
+      "x": 109,
+      "y": 116,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": false,
+      "race": "kharad",
+      "gender": "female",
+      "appearance_variant": 1,
+      "facing": "down",
+      "greeting": "Welcome to the Lantern! Come in, come in, there's a fire, and there's a lamp in every room, and you needn't turn it down. We've had captains in that chair who've fought storms with their bare hands, and they'll still ask me to leave the landing light on. Nobody here's ever been ashamed of that.",
+      "sells": [
+        "meal_ember_glazed_ribs",
+        "drink_starfall_wine",
+        "high_table_feast",
+        "cook_flour",
+        "cook_honey",
+        "cook_water",
+        "salt"
+      ]
+    },
+    {
+      "vendor_id": "sot_shop",
+      "name": "Leopold Best-Quality",
+      "zone": "sotviken",
+      "x": 126,
+      "y": 117,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": false,
+      "race": "kharad",
+      "gender": "male",
+      "appearance_variant": 36,
+      "facing": "left",
+      "greeting": "Everything that a hunter needs before he goes aloft! (There's a shelf of tins behind him, with a whale on every label, and it's leaping. They all say 'HIMMELHVAL, BEST QUALITY, LYSBY.') That's lamp light, that is, the finest there is. You'll want to keep the lid on.",
+      "sells": [
+        "healing_potion_sovereign",
+        "mana_potion_sovereign",
+        "parchment",
+        "vial_empty",
+        "starleaf_arrows",
+        "starleaf_bolts",
+        "beast_lure"
+      ]
+    },
+    {
+      "vendor_id": "sot_smith",
+      "name": "Brita Barb-Setter",
+      "zone": "sotviken",
+      "x": 126,
+      "y": 129,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": true,
+      "race": "kharad",
+      "gender": "female",
+      "appearance_variant": 3,
+      "facing": "down",
+      "greeting": "I make the barbs. It's a hook as long as a house, and it's thrown from a moving ship, in a storm, at a thing the size of a mountain, so it wants to be right. (She runs her thumb down the edge of one, and there's a line of blue light after it.) I'll put that same edge on yours.",
+      "sells": [
+        "whetstone",
+        "flux_weak",
+        "coal"
+      ]
     }
   ]
 }

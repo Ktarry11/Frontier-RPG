@@ -136,6 +136,7 @@ def _load():
     from combat.encounters import nordglim  # noqa: F401  (Thunvald, step 3: The Unlit, Under the Drum and Old Hibbe's Sleep)
     from combat.encounters import isbrodd  # noqa: F401  (Thunvald, step 3: The Last Hut, The Ice Chimney and The Nest Under the Ledge)
     from combat.encounters import dypnatt  # noqa: F401  (Thunvald, step 3: Under the Dropped Stitch, The King's Side of the Loft and Inside the Hollow Root)
+    from combat.encounters import sotviken  # noqa: F401  (Thunvald, step 4: The Long Store, Down the Runs and The Lamp Cellar)
     from combat.encounters import barskog  # noqa: F401  (Thunvald: the Night Hall, Inside the Grandmother and the Winter Den)
     from combat.encounters import vidmark  # noqa: F401  (Thunvald: the Hollow Reeve, Under Her Apron and the Short One's Quarry)
     from combat.encounters import arrebol  # noqa: F401  (the Long Evening, the Wedding Cut and the Dark Shift)

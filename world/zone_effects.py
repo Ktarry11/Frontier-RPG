@@ -723,6 +723,12 @@ ISBRODD = {
     "particles": {"sprites": ["p_snow_soft"], "count": 16, "size": 0.30, "fall": 16, "wind": 40, "sway": 6, "spin": 4},
     "glows": {"strength": 0.8, "kinds": [(("street_lamp", "box_houses", "stump_house", "th_smithy"), (255, 196, 112), 3.0, 0.32)]},
 }
+#: Sotviken: it's always evening, and there's a warm flake or two coming down, and every window's lit (Thunvald, 28 Dec 2026)
+SOTVIKEN = {
+    "shade": [{"layer": "shade_night", "strength": 0.20}],
+    "particles": {"sprites": ["p_snow_rose", "p_snow_soft"], "count": 24, "size": 0.38, "fall": 20, "wind": 6, "sway": 10, "spin": 8},
+    "glows": {"strength": 1.0, "kinds": [(("sot_great_lamp",), (255, 120, 70), 9.0, 0.70), (("street_lamp", "sot_beacon", "sot_float_light", "whalerib"), (255, 156, 90), 4.4, 0.60), (("sot_row", "sot_townhouse", "sot_tall", "sot_inn", "sot_counting", "di_shop", "di_inn", "crane_warehouse", "sot_ship"), (255, 172, 96), 4.0, 0.44), (("sc_fire_tower", "ip_smelter", "red_jars", "red_heap"), (255, 90, 60), 4.0, 0.46), (("kh_lantern",), (120, 180, 255), 3.4, 0.40)]},
+}
 #: Dypnatt: it's blue, and it's quiet, and there's a bit of something always coming down (Thunvald, 27 Dec 2026)
 DYPNATT = {
     "shade": [{"layer": "shade_night", "strength": 0.14}],

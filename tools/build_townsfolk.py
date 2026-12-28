@@ -48,6 +48,7 @@ TOWNS = {
     "nordglim": "Nordglim",
     "isbrodd": "Isbrodd",
     "dypnatt": "Dypnatt",
+    "sotviken": "Sotviken",
     "skarhavn": "Skarhavn",
     "vidmark": "Vidmark",
     "sunnavang": "Sunnavang",
