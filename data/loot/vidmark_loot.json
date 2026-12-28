@@ -101,10 +101,13 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "strength": 38,
-        "agility": 38
+        "strength": 23,
+        "agility": 23
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 42,
+        "crit_chance_physical": 13
+      },
       "stat_template": "agi_physical",
       "item_id": "vdm_lucky_back_foot"
     },
@@ -192,11 +195,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 44,
-        "intellect": 44
+        "agility": 38,
+        "intellect": 38
       },
       "secondary_stats": {
-        "attack_power": 75
+        "attack_power": 68,
+        "crit_chance_physical": 20
       },
       "armor_type": "mail",
       "armor_value": 800,
@@ -210,10 +214,13 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 38,
-        "stamina": 38
+        "intellect": 20,
+        "stamina": 20
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 50,
+        "spell_hit_rating": 14
+      },
       "stat_template": "str_int_hybrid",
       "item_id": "vdm_clear_spell_after"
     }
@@ -280,11 +287,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "strength": 34,
-        "stamina": 43
+        "strength": 26,
+        "stamina": 34
       },
       "secondary_stats": {
-        "defense_rating": 25
+        "defense_rating": 32,
+        "dodge_rating": 19
       },
       "armor_type": "plate",
       "armor_value": 831,
@@ -335,8 +343,8 @@
       "required_level": 60,
       "primary_stats": {},
       "secondary_stats": {
-        "healing_power": 71,
-        "mp5": 6
+        "healing_power": 60,
+        "mp5": 9
       },
       "stat_template": "spi_healer",
       "item_id": "vdm_knee_joint_oil"
@@ -482,10 +490,13 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 62,
-        "stamina": 62
+        "agility": 38,
+        "stamina": 38
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 68,
+        "hit_rating": 22
+      },
       "armor_type": "leather",
       "armor_value": 500,
       "stat_template": "agi_physical",

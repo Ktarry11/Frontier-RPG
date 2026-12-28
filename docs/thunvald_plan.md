@@ -88,7 +88,8 @@ Kept up to date in the same commit as the work. "Built" means that its checks pa
 | Sunnavang, with the Tithe Barn, the Mole Run and the Turnip Cellar | Built (27 Dec) | `docs/sunnavang_brief.md` |
 | Barskog, with the Night Hall, Inside the Grandmother and the Winter Den | Built (27 Dec) | `docs/barskog_brief.md` |
 | Kvernfoss, with the Ninth Mill, Behind the Last Fall and the Old Race | Built (27 Dec) | `docs/kvernfoss_brief.md` |
-| Haugland, Stenhald | An idea: only what's in the tables above | |
+| Haugland, with the Long Barrow, the Hanging Graves and the Crowned Sett | Built (27 Dec) | `docs/haugland_brief.md` |
+| Stenhald, the capital, with the Long Feast, the Chimney Stair and Under the Boards. All three roads come in to it | Built (27 Dec) | `docs/stenhald_brief.md` |
 | The other twelve zones | An idea: only what's in the tables above | |
 | The three doors from the outside | All in, and locked (27 Dec) | the lock, above |
 | A cutscene for each door (Kyle: "I want cutscenes for each") | Built (27 Dec), with Kyle's twelve paintings, and a keepsake for each that plays it again | `docs/thunvald_cutscene_prompts.md` |

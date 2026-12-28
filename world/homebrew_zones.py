@@ -187,6 +187,16 @@ ZONES = {
         open={"Barskog": "handbuilt_home_barskog"}, deeps="handbuilt_home_barskog_deeps", dungeon=("The Night Hall",),
         doors=[("Hinterlands West", (194, 22), (194, 26), "cave_entrances/ent_exit_kharad_stair", (9, 8), "Barskog", (26, 216))], biome="mythical_forest",
         backgrounds={"Barskog": "th_wood", "Kveldsro": "th_village", "Lamp Lane": "th_lane", "The Birch Rooms": "th_birches", "The Elk Ford": "th_ford", "The Stillness": "th_still", "The Night Hall": "th_hall", "Inside the Grandmother": "th_rings", "The Winter Den": "th_den"}, effects="BARSKOG"),
+    # green downs full of barrows, and the dead have still got the vote (docs/haugland_brief.md; 60)
+    "Haugland": dict(
+        open={"Haugland": "handbuilt_home_haugland"}, deeps="handbuilt_home_haugland_deeps", dungeon=("The Long Barrow",),
+        doors=[("Barskog", (80, 34), (80, 38), "cave_entrances/ent_gate_standing_stones", (9, 8), "Haugland", (134, 228))], biome="savanna",
+        backgrounds={"Haugland": "th_mounds", "Tingstad": "th_tingstad", "The Speaking Ground": "th_speaking", "The Deep Graves": "th_deepgraves", "The Turned Stones": "th_turned", "The Long Barrow": "th_longbarrow", "The Hanging Graves": "th_hanging", "The Crowned Sett": "th_sett"}, effects="HAUGLAND"),
+    # one roof, and a whole city under it, and a fire that's never been out (docs/stenhald_brief.md; 60)
+    "Stenhald": dict(
+        open={"Stenhald": "handbuilt_home_stenhald"}, deeps="handbuilt_home_stenhald_deeps", dungeon=("The Long Feast",),
+        doors=[("Haugland", (146, 16), (146, 20), "cave_entrances/ent_gate_standing_stones", (9, 8), "Stenhald", (132, 264)), ("Vidmark", (227, 110), (227, 114), "cave_entrances/ent_gate_standing_stones", (9, 8), "Stenhald", (16, 152)), ("Kvernfoss", (44, 12), (44, 16), "cave_entrances/ent_gate_standing_stones", (9, 8), "Stenhald", (247, 152))], biome="mythical_forest",
+        backgrounds={"Stenhald": "th_longfire", "The High Seat": "th_highseat", "The Sledge Yard": "th_sledgeyard", "The Woodpile": "th_woodpile", "The Roof-Slide": "th_roofslide", "The Midden": "th_midden", "The Ash Heap": "th_ashheap", "The Long Feast": "th_feast", "The Chimney Stair": "th_chimney", "Under the Boards": "th_boards"}, effects="STENHALD"),
     # hills made out of evenings, one thin stripe of color for each (docs/arrebol_brief.md; off the Crownlands, 22-24, and open to anybody)
     "Arrebol": dict(
         open={"Arrebol": "handbuilt_home_arrebol"}, deeps="handbuilt_home_arrebol_deeps", dungeon=("The Long Evening",),

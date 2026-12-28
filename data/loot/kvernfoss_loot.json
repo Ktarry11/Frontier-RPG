@@ -25,8 +25,8 @@
       "required_level": 60,
       "primary_stats": {},
       "secondary_stats": {
-        "healing_power": 71,
-        "mp5": 6
+        "healing_power": 77,
+        "mp5": 5
       },
       "stat_template": "spi_healer",
       "item_id": "kvf_gray_primary,_kept_dry"
@@ -98,10 +98,13 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 62,
-        "stamina": 62
+        "agility": 38,
+        "stamina": 38
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 68,
+        "crit_chance_physical": 20
+      },
       "armor_type": "leather",
       "armor_value": 500,
       "stat_template": "agi_physical",
@@ -114,11 +117,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 31,
-        "intellect": 31
+        "agility": 26,
+        "intellect": 26
       },
       "secondary_stats": {
-        "attack_power": 51
+        "attack_power": 48,
+        "crit_chance_physical": 14
       },
       "armor_type": "mail",
       "armor_value": 554,
@@ -205,11 +209,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 15,
-        "spirit": 15
+        "intellect": 12,
+        "spirit": 12
       },
       "secondary_stats": {
-        "healing_power": 41
+        "healing_power": 33,
+        "haste": 8
       },
       "stat_template": "spi_healer",
       "item_id": "kvf_oilcan_that_he_kept_full"
@@ -434,11 +439,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 34
+        "intellect": 39
       },
       "secondary_stats": {
-        "healing_power": 58,
-        "mp5": 5
+        "healing_power": 56,
+        "crit_chance_spell": 15
       },
       "armor_type": "cloth",
       "armor_value": 173,
@@ -793,11 +798,12 @@
       "required_level": 60,
       "weapon_type": "fist_weapon",
       "primary_stats": {
-        "agility": 37,
-        "intellect": 37
+        "agility": 32,
+        "intellect": 32
       },
       "secondary_stats": {
-        "attack_power": 64
+        "attack_power": 58,
+        "crit_chance_physical": 17
       },
       "weapon_damage_min": 251,
       "weapon_damage_max": 340,

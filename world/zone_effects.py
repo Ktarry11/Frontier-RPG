@@ -671,6 +671,16 @@ KVERNFOSS = {
     "weather": [{"layer": "atm_mist_wisps", "strength": 0.16, "floor": 0.08, "tile": 26, "speed": (3, -1)}, {"layer": "atm_golden_motes", "strength": 0.10, "floor": 0.04, "tile": 16, "speed": (1, 1)}],
     "glows": {"strength": 0.9},
 }
+#: Haugland: a long evening, and the light coming in low over the mounds (Thunvald, 27 Dec 2026)
+HAUGLAND = {
+    "weather": [{"layer": "atm_golden_motes", "strength": 0.20, "floor": 0.10, "tile": 16, "speed": (2, 1)}, {"layer": "shade_cloud_shadows", "strength": 0.16, "floor": 0.06, "tile": 44, "speed": (3, 1)}],
+    "glows": {"strength": 0.9, "kinds": [(("lantern_post",), (255, 178, 88), 4.0, 0.44), (("th_cottage", "th_longhouse", "fire_pit", "th_smithy"), (255, 170, 84), 3.2, 0.36)]},
+}
+#: Stenhald: sparks off the Long Fire, going up a very long way (Thunvald, 27 Dec 2026)
+STENHALD = {
+    "weather": [{"layer": "atm_golden_motes", "strength": 0.22, "floor": 0.10, "tile": 14, "speed": (0, -2)}],
+    "glows": {"strength": 0.9, "kinds": [(("lantern_post",), (255, 178, 88), 4.0, 0.44), (("th_cottage", "th_longhouse", "th_stump_house", "fire_pit", "th_smithy"), (255, 170, 84), 3.2, 0.36)]},
+}
 #: Barskog: three in the afternoon, and the snow coming straight down, and the windows (Thunvald, 27 Dec 2026)
 BARSKOG = {
     "shade": [{"layer": "shade_night", "strength": 0.34}, {"layer": "shade_cave_vignette", "strength": 0.12}],

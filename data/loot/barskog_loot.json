@@ -41,10 +41,13 @@
       "required_level": 60,
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 53,
-        "stamina": 53
+        "agility": 32,
+        "stamina": 32
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 58,
+        "crit_chance_physical": 17
+      },
       "weapon_damage_min": 251,
       "weapon_damage_max": 340,
       "attack_speed": 1.7,
@@ -261,11 +264,11 @@
       "required_level": 60,
       "weapon_type": "wand",
       "primary_stats": {
-        "intellect": 30,
-        "stamina": 30
+        "intellect": 17,
+        "stamina": 17
       },
       "secondary_stats": {
-        "spell_power": 39
+        "spell_power": 69
       },
       "weapon_damage_min": 213,
       "weapon_damage_max": 289,
@@ -320,11 +323,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "strength": 41,
-        "stamina": 52
+        "strength": 36,
+        "stamina": 46
       },
       "secondary_stats": {
-        "defense_rating": 31
+        "dodge_rating": 33,
+        "parry_rating": 27
       },
       "armor_type": "plate",
       "armor_value": 1015,
@@ -338,11 +342,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 31
+        "intellect": 35
       },
       "secondary_stats": {
-        "healing_power": 52,
-        "mp5": 4
+        "healing_power": 50,
+        "crit_chance_spell": 13
       },
       "stat_template": "spi_healer",
       "item_id": "bsk_mouthpiece,_still_warm"

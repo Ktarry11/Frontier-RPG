@@ -1,0 +1,817 @@
+{
+  "_notes": "Haugland's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/haugland_data.py.",
+  "The Horse He Was Buried With": [
+    {
+      "name": "Captain's Stirrup-Boots",
+      "slot": "feet",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 34,
+        "stamina": 43
+      },
+      "secondary_stats": {
+        "defense_rating": 25
+      },
+      "armor_type": "plate",
+      "armor_value": 831,
+      "stat_template": "str_physical",
+      "item_id": "hgl_captains_stirrup_boots"
+    },
+    {
+      "name": "Harness Buckle, Worn Thin",
+      "slot": "ring",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 38,
+        "agility": 38
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "hgl_harness_buckle,_worn_thin"
+    },
+    {
+      "name": "Horsehair-Crested Helm",
+      "slot": "head",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 37,
+        "intellect": 37
+      },
+      "secondary_stats": {
+        "attack_power": 63
+      },
+      "armor_type": "mail",
+      "armor_value": 677,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "hgl_horsehair_crested_helm"
+    },
+    {
+      "name": "Sugar Lump in Silver Paper",
+      "slot": "neck",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 38
+      },
+      "secondary_stats": {
+        "healing_power": 56,
+        "haste": 13
+      },
+      "stat_template": "spi_healer",
+      "item_id": "hgl_sugar_lump_in_silver_paper"
+    }
+  ],
+  "The Ram That Nobody's Shorn": [
+    {
+      "name": "Grandmother's Other Shears",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 41,
+        "agility": 41
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 25,
+        "haste": 23
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "hgl_grandmothers_other_shears"
+    },
+    {
+      "name": "Fleece With a Gate in It",
+      "slot": "back",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 38
+      },
+      "secondary_stats": {
+        "defense_rating": 30,
+        "dodge_rating": 20
+      },
+      "armor_type": "cloth",
+      "armor_value": 153,
+      "stat_template": "str_physical",
+      "item_id": "hgl_fleece_with_a_gate_in_it"
+    },
+    {
+      "name": "Forty-Fathom Mittens",
+      "slot": "hands",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "spell_power": 66,
+        "crit_chance_spell": 18
+      },
+      "armor_type": "cloth",
+      "armor_value": 173,
+      "stat_template": "int_caster",
+      "item_id": "hgl_forty_fathom_mittens"
+    },
+    {
+      "name": "Great Curled Horn",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 15,
+        "spirit": 15
+      },
+      "secondary_stats": {
+        "healing_power": 41
+      },
+      "stat_template": "spi_healer",
+      "item_id": "hgl_great_curled_horn"
+    }
+  ],
+  "The Twelfth Bearer": [
+    {
+      "name": "Bearer's Good Shoulder",
+      "slot": "shoulder",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 41,
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 31
+      },
+      "armor_type": "plate",
+      "armor_value": 1015,
+      "stat_template": "str_physical",
+      "item_id": "hgl_bearers_good_shoulder"
+    },
+    {
+      "name": "Gloves With the Rope's Lay in Them",
+      "slot": "hands",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 43,
+        "stamina": 43
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 346,
+      "stat_template": "agi_physical",
+      "item_id": "hgl_gloves_with_the_ropes_lay_in_them"
+    },
+    {
+      "name": "The End That He Carried",
+      "slot": "two_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 71,
+        "stamina": 91
+      },
+      "secondary_stats": {
+        "dodge_rating": 95
+      },
+      "weapon_damage_min": 339,
+      "weapon_damage_max": 459,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "hgl_the_end_that_he_carried"
+    },
+    {
+      "name": "Band Worn on the March",
+      "slot": "ring",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 38,
+        "stamina": 38
+      },
+      "secondary_stats": {},
+      "stat_template": "str_int_hybrid",
+      "item_id": "hgl_band_worn_on_the_march"
+    }
+  ],
+  "The Doorkeeper, Who Wants Your Name": [
+    {
+      "name": "Lintel Shield",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 62
+      },
+      "armor_value": 1554,
+      "block_value": 181,
+      "stat_template": "str_physical",
+      "item_id": "hgl_lintel_shield",
+      "secondary_stats": {
+        "dodge_rating": 17,
+        "parry_rating": 14
+      }
+    },
+    {
+      "name": "Visitor's Cloak, Never Collected",
+      "slot": "back",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 20,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "spell_power": 51,
+        "crit_chance_spell": 14
+      },
+      "armor_type": "cloth",
+      "armor_value": 153,
+      "stat_template": "int_caster",
+      "item_id": "hgl_visitors_cloak,_never_collected"
+    },
+    {
+      "name": "Latch-Iron Bracers",
+      "slot": "wrist",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 34,
+        "stamina": 43
+      },
+      "secondary_stats": {
+        "defense_rating": 25
+      },
+      "armor_type": "plate",
+      "armor_value": 831,
+      "stat_template": "str_physical",
+      "item_id": "hgl_latch_iron_bracers"
+    },
+    {
+      "name": "Key to Somebody Else's Door",
+      "slot": "neck",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 38,
+        "agility": 38
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "hgl_key_to_somebody_elses_door"
+    }
+  ],
+  "Two Kings in the One Bed": [
+    {
+      "name": "The Elder's Half of the Blanket",
+      "slot": "legs",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 50
+      },
+      "secondary_stats": {
+        "healing_power": 84,
+        "mp5": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 250,
+      "stat_template": "spi_healer",
+      "item_id": "hgl_the_elders_half_of_the_blanket"
+    },
+    {
+      "name": "The Younger's Half of the Ring",
+      "slot": "ring",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 40
+      },
+      "secondary_stats": {
+        "spell_power": 51,
+        "haste": 13
+      },
+      "stat_template": "int_caster",
+      "item_id": "hgl_the_youngers_half_of_the_ring"
+    },
+    {
+      "name": "Bed-Knife From Under the Pillow",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 53,
+        "stamina": 53
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "hgl_bed_knife_from_under_the_pillow"
+    },
+    {
+      "name": "Nightcap of State",
+      "slot": "head",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 27,
+        "spirit": 27
+      },
+      "secondary_stats": {
+        "healing_power": 74,
+        "mp5": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 211,
+      "stat_template": "spi_healer",
+      "item_id": "hgl_nightcap_of_state"
+    }
+  ],
+  "The Show of Hands": [
+    {
+      "name": "Somebody's Best Gloves",
+      "slot": "hands",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 26,
+        "intellect": 26
+      },
+      "secondary_stats": {
+        "attack_power": 48,
+        "crit_chance_physical": 14
+      },
+      "armor_type": "mail",
+      "armor_value": 554,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "hgl_somebodys_best_gloves"
+    },
+    {
+      "name": "Gauntlets in Favor",
+      "slot": "hands",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 34,
+        "stamina": 43
+      },
+      "secondary_stats": {
+        "defense_rating": 25
+      },
+      "armor_type": "plate",
+      "armor_value": 831,
+      "stat_template": "str_physical",
+      "item_id": "hgl_gauntlets_in_favor"
+    },
+    {
+      "name": "Finger-Bone Wand",
+      "slot": "ranged",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 30,
+        "stamina": 30
+      },
+      "secondary_stats": {
+        "spell_power": 39
+      },
+      "weapon_damage_min": 213,
+      "weapon_damage_max": 289,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "hgl_finger_bone_wand"
+    },
+    {
+      "name": "Wristguards of the Motion Carried",
+      "slot": "wrist",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 29,
+        "intellect": 29
+      },
+      "secondary_stats": {
+        "attack_power": 54,
+        "haste": 17
+      },
+      "armor_type": "mail",
+      "armor_value": 554,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "hgl_wristguards_of_the_motion_carried"
+    }
+  ],
+  "The Worm on the Grave Goods": [
+    {
+      "name": "Coin-Scaled Hauberk",
+      "slot": "chest",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 44,
+        "intellect": 44
+      },
+      "secondary_stats": {
+        "attack_power": 75
+      },
+      "armor_type": "mail",
+      "armor_value": 800,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "hgl_coin_scaled_hauberk"
+    },
+    {
+      "name": "Gold-Warmed Sabatons",
+      "slot": "feet",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 43
+      },
+      "secondary_stats": {
+        "defense_rating": 34,
+        "dodge_rating": 23
+      },
+      "armor_type": "plate",
+      "armor_value": 831,
+      "stat_template": "str_physical",
+      "item_id": "hgl_gold_warmed_sabatons"
+    },
+    {
+      "name": "Worm-Tooth Pike",
+      "slot": "two_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 71,
+        "intellect": 71
+      },
+      "secondary_stats": {
+        "attack_power": 129,
+        "crit_chance_physical": 39
+      },
+      "weapon_damage_min": 339,
+      "weapon_damage_max": 459,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "hgl_worm_tooth_pike"
+    },
+    {
+      "name": "Cup That Was in With Him",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 71,
+        "mp5": 6
+      },
+      "stat_template": "spi_healer",
+      "item_id": "hgl_cup_that_was_in_with_him"
+    }
+  ],
+  "King Skuli, Who's Got the Votes": [
+    {
+      "name": "Skuli's Handshake",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 36,
+        "stamina": 46
+      },
+      "secondary_stats": {
+        "dodge_rating": 33,
+        "parry_rating": 27
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "hgl_skulis_handshake"
+    },
+    {
+      "name": "Crown He Taxed Eggs For",
+      "slot": "head",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 41,
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 31
+      },
+      "armor_type": "plate",
+      "armor_value": 1015,
+      "stat_template": "str_physical",
+      "item_id": "hgl_crown_he_taxed_eggs_for"
+    },
+    {
+      "name": "Mantle With the Good Manners",
+      "slot": "shoulder",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 32
+      },
+      "secondary_stats": {
+        "spell_power": 80,
+        "crit_chance_spell": 21
+      },
+      "armor_type": "cloth",
+      "armor_value": 211,
+      "stat_template": "int_caster",
+      "item_id": "hgl_mantle_with_the_good_manners"
+    },
+    {
+      "name": "Lamp He Was Left",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 12,
+        "spirit": 12
+      },
+      "secondary_stats": {
+        "healing_power": 33,
+        "crit_chance_spell": 9
+      },
+      "stat_template": "spi_healer",
+      "item_id": "hgl_lamp_he_was_left"
+    }
+  ],
+  "The Teller, Who's Still Counting": [
+    {
+      "name": "Four Hundred and Seven Beads",
+      "slot": "neck",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 29,
+        "stamina": 29
+      },
+      "secondary_stats": {
+        "crit_chance_spell": 22,
+        "haste": 20
+      },
+      "stat_template": "int_caster",
+      "item_id": "hgl_four_hundred_and_seven_beads"
+    },
+    {
+      "name": "Tally-Stick Staff",
+      "slot": "two_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 61,
+        "spirit": 61
+      },
+      "secondary_stats": {
+        "healing_power": 168,
+        "mp5": 13
+      },
+      "weapon_damage_min": 138,
+      "weapon_damage_max": 187,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "hgl_tally_stick_staff"
+    },
+    {
+      "name": "Robe With Ink to the Elbow",
+      "slot": "chest",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 38
+      },
+      "secondary_stats": {
+        "spell_power": 94,
+        "crit_chance_spell": 25
+      },
+      "armor_type": "cloth",
+      "armor_value": 250,
+      "stat_template": "int_caster",
+      "item_id": "hgl_robe_with_ink_to_the_elbow"
+    },
+    {
+      "name": "Belt Notched on Both Sides",
+      "slot": "waist",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 43,
+        "stamina": 43
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 346,
+      "stat_template": "agi_physical",
+      "item_id": "hgl_belt_notched_on_both_sides"
+    }
+  ],
+  "What's Been at the Ropes": [
+    {
+      "name": "Chewed-Through Bowline",
+      "slot": "waist",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 19,
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "healing_power": 82
+      },
+      "armor_type": "leather",
+      "armor_value": 346,
+      "stat_template": "spi_healer",
+      "item_id": "hgl_chewed_through_bowline",
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Drop-Forged Grapple",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "agility": 37,
+        "intellect": 37
+      },
+      "secondary_stats": {
+        "attack_power": 64
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "hgl_drop_forged_grapple"
+    },
+    {
+      "name": "Longbow Strung With the Old Rope",
+      "slot": "ranged",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 30,
+        "intellect": 30
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 18,
+        "haste": 17
+      },
+      "weapon_damage_min": 213,
+      "weapon_damage_max": 289,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "hgl_longbow_strung_with_the_old_rope"
+    },
+    {
+      "name": "Leggings for a Head for Heights",
+      "slot": "legs",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 38,
+        "stamina": 49
+      },
+      "secondary_stats": {
+        "defense_rating": 46,
+        "dodge_rating": 28
+      },
+      "armor_type": "plate",
+      "armor_value": 1200,
+      "stat_template": "str_physical",
+      "item_id": "hgl_leggings_for_a_head_for_heights"
+    }
+  ],
+  "The Badger With the Crown On": [
+    {
+      "name": "Gudrod's Second-Best Axe",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 36,
+        "stamina": 46
+      },
+      "secondary_stats": {
+        "dodge_rating": 33,
+        "parry_rating": 27
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "hgl_gudrods_second_best_axe"
+    },
+    {
+      "name": "Badger-Gray Jerkin",
+      "slot": "chest",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 62,
+        "stamina": 62
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 500,
+      "stat_template": "agi_physical",
+      "item_id": "hgl_badger_gray_jerkin"
+    },
+    {
+      "name": "Bracken-Lined Slippers",
+      "slot": "feet",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 34
+      },
+      "secondary_stats": {
+        "healing_power": 58,
+        "mp5": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 173,
+      "stat_template": "spi_healer",
+      "item_id": "hgl_bracken_lined_slippers"
+    },
+    {
+      "name": "Sapphire as Big as an Egg",
+      "slot": "ring",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 17,
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "spell_power": 69
+      },
+      "stat_template": "str_int_hybrid",
+      "item_id": "hgl_sapphire_as_big_as_an_egg"
+    }
+  ]
+}

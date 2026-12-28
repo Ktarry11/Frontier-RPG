@@ -1825,11 +1825,12 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 11,
-            "intellect": 11
+            "strength": 14,
+            "intellect": 14
           },
           "secondary_stats": {
-            "attack_power": 30
+            "attack_power": 25,
+            "haste": 8
           },
           "armor_value": 377,
           "required_level": 60,
@@ -1846,11 +1847,12 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 10,
-            "intellect": 10
+            "strength": 11,
+            "intellect": 11
           },
           "secondary_stats": {
-            "attack_power": 24
+            "attack_power": 21,
+            "haste": 6
           },
           "armor_value": 205,
           "required_level": 60,
@@ -1987,11 +1989,12 @@
           "weapon_type": "polearm",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 71,
-            "stamina": 40
+            "strength": 85,
+            "stamina": 48
           },
           "secondary_stats": {
-            "attack_power": 179
+            "attack_power": 120,
+            "hit_rating": 40
           },
           "armor_value": 0,
           "required_level": 60,
@@ -2012,11 +2015,11 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 25
+            "agility": 53
           },
           "secondary_stats": {
-            "attack_power": 67,
-            "crit_chance_physical": 25
+            "attack_power": 49,
+            "hit_rating": 16
           },
           "armor_value": 399,
           "required_level": 60,
@@ -2033,11 +2036,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 23
+            "intellect": 39
           },
           "secondary_stats": {
-            "spell_power": 67,
-            "haste": 19
+            "spell_power": 49,
+            "spell_hit_rating": 13
           },
           "armor_value": 163,
           "required_level": 60,

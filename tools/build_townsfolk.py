@@ -38,6 +38,13 @@ from world.zone_keys import zone_key                 # noqa: E402
 #: town module (tools/townsfolk/<stem>.py) -> the map's display name
 TOWNS = {
     "aurelion": "Aurelion",
+    "stenhald": "Stenhald",
+    "skarhavn": "Skarhavn",
+    "vidmark": "Vidmark",
+    "sunnavang": "Sunnavang",
+    "kvernfoss": "Kvernfoss",
+    "barskog": "Barskog",
+    "haugland": "Haugland",
     "timbermaw_hold": "Timbermaw Hold",
     "great_settlement": "The Great Settlement",
     "brill": "Brill",
@@ -317,7 +324,7 @@ def main():
                     amb["npcs"].append(rec)
                     by_id[nid] = rec
                 rec.update(name=pname, zone=key, x=x, y=y, race=race, gender=gender,
-                           appearance_variant=_look(race, gender, nid, stem),
+                           appearance_variant=getattr(sys.modules.get(f"townsfolk.{stem}"), "LOOKS", {}).get(nid, _look(race, gender, nid, stem)),
                            facing=("down", "left", "right")[int(hashlib.md5(nid.encode()).hexdigest(), 16) % 3],
                            greeting=greet, townsfolk=True, district=district)
     if write:

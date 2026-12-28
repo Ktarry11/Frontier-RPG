@@ -95,3 +95,15 @@ def downs(**over):
 
 DOWNS_TREES = {"big": [_T("th_wind_pine", 9)], "mid": [_T("th_wind_pine", 7), _T("asp_grass_tussock", 3)], "small": [_T("asp_grass_tussock", 3), _T("asp_grass_tussock", 2)], "woods": [_T("th_wind_pine", 10), _T("mg_ancient_oak", 11)]}
 DOWNS_CLUTTER = [(0.012, 18, "asp_grass_tussock", 2, K.where("asp_grass_tussock"))]
+
+
+def hearth(**over):
+    """Stenhald: snow on the doorstep, and boards, slabs and firelight inside. Everything that stands up out of the ground's a wall of whole trees."""
+    s = dict(forest_floor=g("packed_snow", .98, .5, (1.0, .99, 1.01)), forest_grass=("frontier_town/ground/ft_snow_powder.png", .98, .5, (1.0, .99, 1.01)), fern_floor=g("packed_snow", .90, .55), root_earth=g("frost_soil", 1.02), needle_mulch=g("packed_snow", .86, .6), bluebell=g("frost_soil", 1.0), road_centre=g("rutted_path", 1.04, .7), road_edge=g("frost_soil", .92),
+             lake_shallow=g("glacier_ice", .96), lake_deep=g("glacier_ice", .72), stream_bed=g("river_stones", .9), lake_mud=g("frost_soil", .85), beach=g("packed_snow", 1.0), wet_sand=g("frost_soil", .9),
+             rocky_ground=g("packed_snow", .84, .6), canopy=g("pine_needles", .50, .9, (.86, .98, 1.10)), cliff_a=g("log_wall", 1.02), cliff_b=g("log_wall", .70))
+    s.update(over)
+    return K.sheet(**s)
+
+
+HEARTH_TREES = {"big": [_T("ps_snow_pines", 12)], "mid": [_T("ps_snow_pines", 9)], "small": [_T("ps_snow_pines", 6)], "woods": [_T("ps_snow_pines", 14), _T("ps_snow_pines", 12)]}

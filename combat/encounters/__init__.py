@@ -125,6 +125,8 @@ def _load():
     from combat.encounters import skarhavn  # noqa: F401  (Thunvald: the Upturned Keel, the Salting Cellar and the Bell Pool)
     from combat.encounters import sunnavang  # noqa: F401  (Thunvald: the Tithe Barn, the Mole Run and the Turnip Cellar)
     from combat.encounters import kvernfoss  # noqa: F401  (Thunvald: the Ninth Mill, Behind the Last Fall and the Old Race)
+    from combat.encounters import haugland  # noqa: F401  (Thunvald: the Long Barrow, the Hanging Graves and the Crowned Sett)
+    from combat.encounters import stenhald  # noqa: F401  (Thunvald: the Long Feast, the Chimney Stair and Under the Boards)
     from combat.encounters import barskog  # noqa: F401  (Thunvald: the Night Hall, Inside the Grandmother and the Winter Den)
     from combat.encounters import vidmark  # noqa: F401  (Thunvald: the Hollow Reeve, Under Her Apron and the Short One's Quarry)
     from combat.encounters import arrebol  # noqa: F401  (the Long Evening, the Wedding Cut and the Dark Shift)

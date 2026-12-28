@@ -22814,6 +22814,249 @@
           }
         }
       }
+    },
+    "Haugland": {
+      "name": "Haugland",
+      "open_zone": {
+        "name": "Haugland",
+        "creatures": {
+          "Down Ram": 3,
+          "Barrow Badger": 2,
+          "Mound Owl": 3,
+          "Grass Adder": 1,
+          "Kerbstone That Moved": 1
+        }
+      },
+      "subzones": {
+        "Tingstad": {
+          "name": "Tingstad",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Chalk Road": {
+          "name": "The Chalk Road",
+          "creatures": {
+            "Barrow Badger": 4,
+            "Mound Owl": 4,
+            "Down Ram": 2
+          }
+        },
+        "Kings' Row": {
+          "name": "Kings' Row",
+          "creatures": {
+            "Barrow Badger": 4,
+            "Mound Owl": 3,
+            "Thane Out of Bed": 3,
+            "Kerbstone That Moved": 2,
+            "The Horse He Was Buried With": 0
+          }
+        },
+        "The Speaking Ground": {
+          "name": "The Speaking Ground",
+          "creatures": {
+            "Kerbstone That Moved": 4,
+            "Mound Owl": 3,
+            "Thane Out of Bed": 2,
+            "The Ram That Nobody's Shorn": 0
+          }
+        },
+        "The Long Barrow": {
+          "name": "The Long Barrow",
+          "creatures": {
+            "Thane Out of Bed": 6,
+            "Kerbstone That Moved": 3
+          }
+        },
+        "The Chalk Man": {
+          "name": "The Chalk Man",
+          "creatures": {
+            "Barrow Badger": 4,
+            "Down Ram": 4,
+            "Mound Owl": 2
+          }
+        },
+        "The Dogs' Mounds": {
+          "name": "The Dogs' Mounds",
+          "creatures": {
+            "Grave-Candle": 5,
+            "Barrow Badger": 2
+          }
+        },
+        "The Rope Sheds": {
+          "name": "The Rope Sheds",
+          "creatures": {
+            "Down Ram": 4,
+            "Barrow Badger": 2
+          }
+        },
+        "The Deep Graves": {
+          "name": "The Deep Graves",
+          "creatures": {
+            "Grave-Candle": 5,
+            "Kerbstone That Moved": 3
+          }
+        },
+        "The Turned Stones": {
+          "name": "The Turned Stones",
+          "creatures": {
+            "Thane Out of Bed": 4,
+            "Mound Owl": 3,
+            "The Twelfth Bearer": 0
+          }
+        },
+        "The Dew Pond": {
+          "name": "The Dew Pond",
+          "creatures": {
+            "Grass Adder": 7,
+            "Mound Owl": 2
+          }
+        }
+      },
+      "caves": {
+        "The Long Barrow": {
+          "name": "The Long Barrow",
+          "creatures": {
+            "Guard Who Wasn't Relieved": 4,
+            "Harper Who Went In With Him": 4,
+            "Hired Vote": 4,
+            "Loose Hand": 4,
+            "King Skuli, Who's Got the Votes": 0,
+            "The Doorkeeper, Who Wants Your Name": 0,
+            "The Show of Hands": 0,
+            "The Teller, Who's Still Counting": 0,
+            "The Worm on the Grave Goods": 0,
+            "Two Kings in the One Bed": 0
+          }
+        },
+        "The Hanging Graves": {
+          "name": "The Hanging Graves",
+          "creatures": {
+            "Coffin Bat": 4,
+            "What's Been at the Ropes": 0
+          }
+        },
+        "The Crowned Sett": {
+          "name": "The Crowned Sett",
+          "creatures": {
+            "The Badger With the Crown On": 0
+          }
+        }
+      }
+    },
+    "Stenhald": {
+      "name": "Stenhald",
+      "open_zone": {
+        "name": "Stenhald",
+        "creatures": {
+          "Stack-Spider": 2,
+          "Snow Moth": 3,
+          "Icicle That Let Go": 2
+        }
+      },
+      "subzones": {
+        "The Long Fire": {
+          "name": "The Long Fire",
+          "safe": true,
+          "creatures": {}
+        },
+        "The High Seat": {
+          "name": "The High Seat",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Seaward Bench": {
+          "name": "The Seaward Bench",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Barley Bench": {
+          "name": "The Barley Bench",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Elder Bench": {
+          "name": "The Elder Bench",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Weapon Wall": {
+          "name": "The Weapon Wall",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Small Table": {
+          "name": "The Small Table",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Sledge Yard": {
+          "name": "The Sledge Yard",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Woodpile": {
+          "name": "The Woodpile",
+          "creatures": {
+            "Stack-Spider": 5,
+            "Log That Got Up": 5,
+            "The Log That Wouldn't Burn": 0
+          }
+        },
+        "The Roof-Slide": {
+          "name": "The Roof-Slide",
+          "creatures": {
+            "Icicle That Let Go": 5,
+            "Snow Moth": 4,
+            "Grandfather Icicle": 0
+          }
+        },
+        "The Midden": {
+          "name": "The Midden",
+          "creatures": {
+            "Midden Gull": 5,
+            "Knot of Midden Rats": 5,
+            "The Gull With the Queen's Spoon": 0
+          }
+        },
+        "The Ash Heap": {
+          "name": "The Ash Heap",
+          "creatures": {
+            "Walking Cinder": 5,
+            "Clinker Boar": 5
+          }
+        }
+      },
+      "caves": {
+        "The Long Feast": {
+          "name": "The Long Feast",
+          "creatures": {
+            "Candle at the Table": 4,
+            "Cup-Bearer": 4,
+            "Feast-Hound": 4,
+            "Guest Who's Had Enough": 4,
+            "Ketil and Kol, Who Haven't Let Go": 0,
+            "King Eystein, Who Said He'd Carve": 0,
+            "The Boar, Third Helping": 0,
+            "The Boar, the Next Morning": 0,
+            "The Skald With One More Verse": 0,
+            "Thora, Who Turns the Spit": 0
+          }
+        },
+        "The Chimney Stair": {
+          "name": "The Chimney Stair",
+          "creatures": {
+            "Soot Swift": 4,
+            "What Lives on the Smoke": 0
+          }
+        },
+        "Under the Boards": {
+          "name": "Under the Boards",
+          "creatures": {
+            "Under-Board Rat": 4,
+            "What Takes the Spoons": 0
+          }
+        }
+      }
     }
   }
 }

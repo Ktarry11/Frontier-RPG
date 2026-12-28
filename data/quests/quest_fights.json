@@ -10863,6 +10863,109 @@
       ],
       "won": "You blow out the lamp. It's all come down, and it's settling, and it's very quiet to look at.\n\nThere's somebody at the window of the mill across the way. He's holding up a lamp of his own. He moves it up, and down, and then he stops, as if he'd lost his nerve.\n\n\"That's only Finn,\" says Siv, quite close to your ear. \"I expect that he's saying it's late.\" She stands and looks at it for a bit longer than she'd need to.",
       "objective": "kvf_white_out"
+    },
+    "hgl_read_it_out": {
+      "zone": "Haugland",
+      "at": [
+        148,
+        84
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Thane Out of Bed",
+          "Kerbstone That Moved"
+        ],
+        [
+          "Thane Out of Bed",
+          "Thane Out of Bed",
+          "Grave-Candle"
+        ],
+        [
+          "Thane Out of Bed",
+          "Thane Out of Bed",
+          "Kerbstone That Moved",
+          "Grave-Candle"
+        ]
+      ],
+      "where": "the Speaking Ground, at dusk",
+      "intro": "Yrsa's standing on the stone in the middle, with the book open. The living are all down the one side, on the steps, with their hats in their hands. There's nobody on the other side. There's a lantern on every step.\n\n\"The motion,\" she says, \"is that it goes in the book.\"\n\nThe ground bumps, over by the road. There's a door open that wasn't. Somebody very tall's coming down the steps on the empty side, and he isn't coming to sit.",
+      "between": [
+        "\"I'll read it again,\" says Yrsa, and she does. She's got a big voice, and it only shakes the once. There are more of them on the top step. They don't look angry. They look as if they'd give anything not to have heard it.",
+        "Kettil's got a spade, and he's come to stand next to you. \"That's my great-uncle, and I shut his door for him. I'm ever so sorry, Uncle Bjarni,\" he says, and he hits him with it."
+      ],
+      "won": "They've stopped, all of them. The ones who can are sitting down. They've got their hands on their knees, and they're all on the one side, like a row of people at the dentist's.\n\n\"Three hundred and one,\" Yrsa reads, \"and three hundred and one.\"\n\nIt's so quiet that you can hear her put the stone down on the page, to keep the place.",
+      "objective": "hgl_read_it_out"
+    },
+    "hgl_sunday": {
+      "zone": "Haugland",
+      "at": [
+        58,
+        134
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Barrow Badger",
+          "Barrow Badger",
+          "Mound Owl"
+        ],
+        [
+          "Barrow Badger",
+          "Barrow Badger",
+          "Barrow Badger",
+          "Mound Owl"
+        ],
+        [
+          "Thane Out of Bed",
+          "Barrow Badger",
+          "Barrow Badger"
+        ]
+      ],
+      "where": "the third door on Kings' Row, on Sunday night",
+      "intro": "You put the plate down on the chair, and you sit down next to it. It's a cold night. There's a moon. There are plates outside all of the doors tonight, right along the hill, with a bit of steam coming off every one.\n\nThere's a rustling. There are about thirty noses.",
+      "between": [
+        "Solveig's coming up the road with a ladle. \"You leave that,\" she's saying. \"You leave that, that's *hers*.\"",
+        "The door's come open, only by about an inch. There's nobody there. The badgers have all sat down."
+      ],
+      "won": "They've gone off home. The steam's stopped.\n\nYou look at the plate, and it's empty. It's been wiped round with a bit of bread. The fork's been put straight.\n\nYou didn't see anybody. You were looking right at it.\n\nThe door's shut again. By the side of it there's a stone, and it's black on the one side, and it's white on the other. You'd have sworn that it had been the other way up.",
+      "objective": "hgl_sunday"
+    },
+    "stn_the_asking": {
+      "zone": "Stenhald",
+      "at": [
+        132,
+        74
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Guest Who's Had Enough",
+          "Guest Who's Had Enough"
+        ],
+        [
+          "Guest Who's Had Enough",
+          "Cup-Bearer",
+          "Feast-Hound"
+        ],
+        [
+          "Guest Who's Had Enough",
+          "Guest Who's Had Enough",
+          "Cup-Bearer",
+          "Cup-Bearer"
+        ]
+      ],
+      "where": "the High Seat, in front of the rug",
+      "intro": "It's very quiet. They've all come. They're standing on the benches, right down both sides, as far as you can see, and nobody's eating. You put the cup down on the bottom step, the way that Groa showed you.\n\n\"I've got a question for the Seat,\" you say.\n\nThe Queen opens her mouth. There's a bang behind you. It's the little door in the corner. Somebody's coming out of it with a napkin tucked into his beard, and he's looking for his cup.",
+      "between": [
+        "\"You'll sit *down*,\" says the Queen, and it isn't to you. She hasn't raised her voice. Two of the ones at the back sit down, on the floor, before they've thought about it.",
+        "Torfinn the steward's got hold of a candlestick. He's holding it by the wrong end. He's standing on the edge of the rug, and he's put himself in front of her."
+      ],
+      "won": "They've gone back in, and somebody's shut the door on them, and somebody else has leaned a table on it.\n\nThe cup's fallen over. It's rolled across the step, and it's stopped at the edge of the rug. There's a bit of blue light on it, from underneath.\n\nThe Queen looks at it for a while. Then she gets up out of the chair.\n\n\"Torfinn,\" she says, \"take the other end of this.\"",
+      "objective": "stn_the_asking"
     }
   }
 }

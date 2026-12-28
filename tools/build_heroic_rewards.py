@@ -644,6 +644,10 @@ ICON_PINS = {"hb_hand_of_the_queen": "gear_inv_gauntlets_15", "hb_admirals_long_
 SEA_ICON = {"The Heart Below": "gear_epic_hx_hide_of_the_oldest_herd"}
 
 HEROIC_ONLY = {
+    "King Eystein, Who Said He'd Carve": ("stn_never_sat_down", "Legplates That Never Sat Down", "legs", "armor", "plate", "str_physical",
+                                          "There isn't a mark on the back of them. He was always just about to.", "gear_epic_hx_reserve_plate_legs"),
+    "King Skuli, Who's Got the Votes": ("hgl_visiting_boots", "Skuli's Visiting Boots", "feet", "armor", "leather", "rogue_crit",
+                                        "He had them resoled every spring. You can't go and sit with somebody in boots that squeak.", "gear_epic_hx_reserve_leather_boots"),
     "The Runner": ("kvf_when", "The Word for Stop", "hands", "armor", "mail", "hunter_precise",
                          "It's a pair of big mail mittens, held up with the palms out. Anybody would know what you meant.", "gear_epic_hx_reserve_mail_hands"),
     "The Green Huntsman": ("bsk_the_fortieth_button", "The Fortieth Button", "ring", "armor", None, "hunter_haste",

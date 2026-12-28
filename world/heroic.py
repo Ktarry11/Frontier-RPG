@@ -43,7 +43,7 @@ HEROIC_ONLY = {"The Drowned Fleet": 69, "The Tide-Spire": 69, "The Coral Throne"
                "The Hollow Below: The Ancient Burial Grounds": 69, "The Hollow Below: The Hidden Depths": 69, "The Hollow Below: The Forgotten Sanctuary": 69}
 #: ordinary dungeons (a Normal and a Heroic) whose heroic pays more than ITEM_LEVEL. Kyle, 22 Dec 2026, on Silithus:
 #: "Heroic Ilvl 69 to match water zone"
-HEROIC_PAYS = {"The Upturned Keel": 79, "The Hollow Reeve": 79, "The Tithe Barn": 79, "The Night Hall": 79, "The Ninth Mill": 79, "The Barrow Dens": 69, "The Empty Glade": 69, "The Drowned Moon": 69, "The Drowned Moon: The Full": 69,       # Moonglade's three
+HEROIC_PAYS = {"The Upturned Keel": 79, "The Hollow Reeve": 79, "The Tithe Barn": 79, "The Night Hall": 79, "The Ninth Mill": 79, "The Long Barrow": 79, "The Long Feast": 79, "The Barrow Dens": 69, "The Empty Glade": 69, "The Drowned Moon": 69, "The Drowned Moon: The Full": 69,       # Moonglade's three
                "Tin Tamat": 69, "The Hive's Throat": 69, "The Hive's Throat: The Hundred Mouths": 69}
 #: A DUNGEON BEHIND A PRESTIGE (world/zone_gates.ZONE_MIN_PRESTIGE) has a heroic a step above the Far Shores', and it pays for it. Kyle, 26 Dec 2026:
 #: "for heroics and mythics in P1 and P5 zones these will be tuned to a higher level than the farshore. No reason to have these as regular heroics".

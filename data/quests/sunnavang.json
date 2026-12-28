@@ -1801,7 +1801,8 @@
             "intellect": 10
           },
           "secondary_stats": {
-            "attack_power": 24
+            "attack_power": 18,
+            "crit_chance_physical": 6
           },
           "armor_value": 308,
           "required_level": 60,
@@ -1844,11 +1845,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 15
+            "intellect": 19
           },
           "secondary_stats": {
-            "spell_power": 33,
-            "haste": 9
+            "spell_power": 24,
+            "spell_hit_rating": 7
           },
           "armor_value": 78,
           "required_level": 60,
@@ -1994,10 +1995,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "spirit": 31
+            "spirit": 43
           },
           "secondary_stats": {
-            "nature_spell_power": 84
+            "spell_power": 54,
+            "haste": 14
           },
           "armor_value": 163,
           "required_level": 60,
@@ -2035,11 +2037,11 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 21
+            "agility": 48
           },
           "secondary_stats": {
-            "attack_power": 56,
-            "hit_rating": 21
+            "attack_power": 44,
+            "haste": 14
           },
           "armor_value": 522,
           "required_level": 60,
@@ -2082,11 +2084,11 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 20
+            "agility": 44
           },
           "secondary_stats": {
-            "attack_power": 54,
-            "crit_chance_physical": 20
+            "attack_power": 39,
+            "crit_chance_physical": 12
           },
           "armor_value": 326,
           "required_level": 60,
@@ -2103,11 +2105,12 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 48,
-            "strength": 31
+            "stamina": 34,
+            "strength": 22
           },
           "secondary_stats": {
-            "parry_rating": 22
+            "defense_rating": 31,
+            "dodge_rating": 18
           },
           "armor_value": 784,
           "required_level": 60,
@@ -2124,11 +2127,12 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 22,
-            "spirit": 17
+            "intellect": 29,
+            "spirit": 23
           },
           "secondary_stats": {
-            "healing_power": 95
+            "healing_power": 71,
+            "mp5": 5
           },
           "armor_value": 199,
           "required_level": 60,

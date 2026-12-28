@@ -3,6 +3,8 @@
   "mark": "frontier_mark",
   "heroic_only_chance": 0.2,
   "heroic_only": {
+    "King Eystein, Who Said He'd Carve": "stn_never_sat_down",
+    "King Skuli, Who's Got the Votes": "hgl_visiting_boots",
     "The Runner": "kvf_when",
     "The Green Huntsman": "bsk_the_fortieth_button",
     "The Old Woman of the Last Sheaf": "snv_handful_from_before",
@@ -6936,6 +6938,54 @@
       "bound": true,
       "never_drops": true,
       "set_id": "fq_binders_covenant"
+    },
+    "stn_never_sat_down": {
+      "name": "Legplates That Never Sat Down",
+      "slot": "legs",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 22,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "attack_power": 57
+      },
+      "armor_value": 670,
+      "required_level": 60,
+      "sell_price": 22849,
+      "flavor_text": "There isn't a mark on the back of them. He was always just about to.",
+      "identity": "strength",
+      "icon_id": "gear_epic_hx_reserve_plate_legs",
+      "heroic_only": "King Eystein, Who Said He'd Carve",
+      "bound": true
+    },
+    "hgl_visiting_boots": {
+      "name": "Skuli's Visiting Boots",
+      "slot": "feet",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 12
+      },
+      "secondary_stats": {
+        "attack_power": 32,
+        "crit_chance_physical": 12
+      },
+      "armor_value": 193,
+      "required_level": 60,
+      "sell_price": 14852,
+      "flavor_text": "He had them resoled every spring. You can't go and sit with somebody in boots that squeak.",
+      "identity": "rogue_crit",
+      "icon_id": "gear_epic_hx_reserve_leather_boots",
+      "heroic_only": "King Skuli, Who's Got the Votes",
+      "bound": true
     },
     "kvf_when": {
       "name": "The Word for Stop",

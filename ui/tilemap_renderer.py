@@ -71,7 +71,8 @@ _ROCK = {"cliff", "wall", "rock"}
 BIG_FOLK = {"ogre": 1.35, "kharad": 2.4}
 #: the storm giants aren't all the one height. Kyle, 27 Dec 2026: "These guys should be bigger than us. 2-3x". By look, in world/race_registry.py's order: jarl brewer cook smith
 #: shipwright skald captain fisherman seer healer gate_guard shieldmaiden berserker herder hunter farmer miner carver drummer gatherer flenser chain_warden high_keeper thunder_striker
-KHARAD_TALL = (3.0, 2.3, 2.2, 2.6, 2.4, 2.3, 2.6, 2.3, 2.1, 2.1, 2.8, 2.6, 2.9, 2.2, 2.3, 2.3, 2.5, 2.2, 2.7, 2.1, 2.3, 2.9, 3.0, 2.9)
+KHARAD_TALL = (3.0, 2.3, 2.2, 2.6, 2.4, 2.3, 2.6, 2.3, 2.1, 2.1, 2.8, 2.6, 2.9, 2.2, 2.3, 2.3, 2.5, 2.2, 2.7, 2.1, 2.3, 2.9, 3.0, 2.9,
+               2.0, 2.4, 2.2, 2.4, 2.2, 2.8, 2.2, 2.6, 2.2, 2.2, 2.3, 2.5, 2.4, 2.2, 2.3, 2.6, 2.2, 2.5, 2.6, 2.2, 2.6, 2.1, 2.4, 2.4)      # and SC4's, the ordinary ones
 
 
 def tall_as(npc):

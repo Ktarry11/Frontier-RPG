@@ -12884,6 +12884,324 @@
    ],
    "how": "prop"
   },
+  "plate_with_roses_round_it": {
+   "name": "Plate With Roses Round It",
+   "slot": "off_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "shield",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 20,
+    "strength": 8
+   },
+   "secondary_stats": {
+    "block_value": 19
+   },
+   "armor_value": 612,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "There's a tooth mark right through the roses. She says that he always did like a bit of character.",
+   "identity": "shield_tank",
+   "icon_id": "gear_inv_shield_02",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 71,
+   "mix": {
+    "stamina": 0.417,
+    "strength": 0.233,
+    "defense_rating": 0.183,
+    "block_rating": 0.167
+   },
+   "does": [
+    "block:mend",
+    "It's Only to Hold",
+    null
+   ],
+   "zone": "Haugland",
+   "place": "Tingstad",
+   "x": 127,
+   "y": 159,
+   "scene": "It's leaning up against the leg of the table, and somebody's washed it.",
+   "asked": [
+    "Tingstad",
+    "table~pit~barrel~gong",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "chair_nobodys_moved": {
+   "name": "Chair Nobody's Moved",
+   "slot": "trinket",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 8,
+    "intellect": 7
+   },
+   "secondary_stats": {
+    "healing_power": 37
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It's a very small chair, carved out of bone, for somebody to take in with them.",
+   "identity": "healer",
+   "icon_id": "gear_inv_jewelry_talisman_08",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
+   },
+   "does": [
+    "heal:mana",
+    "An Hour on a Sunday",
+    null
+   ],
+   "zone": "Haugland",
+   "place": "Kings' Row",
+   "x": 66,
+   "y": 206,
+   "scene": "It's in the grass behind one of the mounds, at a door that you'd have to know about.",
+   "asked": [
+    "Kings' Row",
+    "tussock~pine~stone",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "ninety_sixth_stone": {
+   "name": "Ninety-Sixth Stone",
+   "slot": "ring",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 13
+   },
+   "secondary_stats": {
+    "spell_power": 30
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It's black on one side and it's white on the other, and somebody's worn a hole in it to put a finger through.",
+   "identity": "caster",
+   "icon_id": "gear_inv_jewelry_ring_22",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "spell_hit_rating": 0.2
+   },
+   "does": [
+    "spell:slow",
+    "Nobody's Vote",
+    null
+   ],
+   "zone": "Haugland",
+   "place": "The Speaking Ground",
+   "x": 125,
+   "y": 71,
+   "scene": "It's under the edge of the bottom step, where you'd drop something if your hand was shaking.",
+   "asked": [
+    "The Speaking Ground",
+    "banner~gong~runestone~ancestor",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "eleven_thousand_miles_backward": {
+   "name": "Eleven Thousand Miles, Backward",
+   "slot": "waist",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 13,
+    "stamina": 8
+   },
+   "secondary_stats": {
+    "attack_power": 34
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "She walked every inch of it, and she never saw where she was going.",
+   "identity": "agility",
+   "icon_id": "gear_inv_belt_06",
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "haste": 0.2
+   },
+   "does": [
+    "swing:again",
+    "Mind the Post",
+    null
+   ],
+   "zone": "Haugland",
+   "place": "The Rope Sheds",
+   "x": 197,
+   "y": 221,
+   "scene": "It's coiled up behind the shed with the rest, but it's softer.",
+   "asked": [
+    "The Rope Sheds",
+    "rope~coffin~logs",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "grips_good_stick": {
+   "name": "Grip's Good Stick",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "mace_1h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 16,
+    "stamina": 9
+   },
+   "secondary_stats": {
+    "attack_power": 41
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It's been thrown about nine thousand times. You go and look for it after, and it's always been moved.",
+   "identity": "strength",
+   "icon_id": "gear_inv_mace_08",
+   "weapon_damage_min": 104,
+   "weapon_damage_max": 141,
+   "attack_speed": 2.6,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "haste": 0.2
+   },
+   "does": [
+    "hit:weaken",
+    "She Doesn't Give It Back",
+    null
+   ],
+   "zone": "Haugland",
+   "place": "The Dogs' Mounds",
+   "x": 81,
+   "y": 208,
+   "scene": "It's lying in the clover, and it's wet at one end.",
+   "asked": [
+    "The Dogs' Mounds",
+    "runestone~pine",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "name_scratched_off": {
+   "name": "Name, Scratched Off",
+   "slot": "neck",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 22,
+    "strength": 9
+   },
+   "secondary_stats": {
+    "defense_rating": 17
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It's a grave tag. You can feel with your thumb that there was something there.",
+   "identity": "tank",
+   "icon_id": "gear_epic_neck_4",
+   "mix": {
+    "stamina": 0.417,
+    "strength": 0.233,
+    "defense_rating": 0.183,
+    "dodge_rating": 0.167
+   },
+   "does": [
+    "block:ward",
+    "With Her Back to It",
+    null
+   ],
+   "zone": "Haugland",
+   "place": "The Turned Stones",
+   "x": 230,
+   "y": 17,
+   "scene": "It's in the ground at the foot of the tallest stone, on the side that it's looking at.",
+   "asked": [
+    "The Turned Stones",
+    "stone",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "four_fathoms_short": {
+   "name": "Four Fathoms Short",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "staff",
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 43
+   },
+   "secondary_stats": {
+    "spell_power": 96
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It's the bar off the oldest of the winches. They had to stop when they ran out of country.",
+   "identity": "caster",
+   "icon_id": "gear_epic_staff_2",
+   "weapon_damage_min": 74,
+   "weapon_damage_max": 100,
+   "attack_speed": 3.3,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "cast:mana",
+    "It Whistles",
+    null
+   ],
+   "zone": "Haugland",
+   "place": "The Deep Graves",
+   "x": 219,
+   "y": 203,
+   "scene": "It's hanging over the edge by a loop, and it's going round very slowly.",
+   "asked": [
+    "The Deep Graves",
+    "rope~coffin~bollard",
+    "epic"
+   ],
+   "how": "prop"
+  },
   "town_criers_alls_well_mostly": {
    "name": "Town Crier's All's Well, Mostly",
    "slot": "neck",
@@ -27802,6 +28120,374 @@
    ],
    "how": "place"
   },
+  "tongs_for_yesterdays_fire": {
+   "name": "Tongs for Yesterday's Fire",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "mace_1h",
+   "stat_template": "str_int_hybrid",
+   "primary_stats": {
+    "strength": 16,
+    "stamina": 9
+   },
+   "secondary_stats": {
+    "attack_power": 41
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "You don't light a fire with a match. You go and get last night's, and you say good morning to it.",
+   "identity": "strength",
+   "icon_id": "gear_inv_mace_08",
+   "weapon_damage_min": 104,
+   "weapon_damage_max": 141,
+   "attack_speed": 2.7,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.3,
+    "intellect": 0.167,
+    "stamina": 0.167,
+    "attack_power": 0.2,
+    "crit_chance_physical": 0.167
+   },
+   "does": [
+    "hit:strike",
+    "There You Are",
+    "fire"
+   ],
+   "zone": "Stenhald",
+   "place": "The Long Fire",
+   "x": 148,
+   "y": 203,
+   "scene": "They're by the kerb, about halfway down, and the handles are still warm.",
+   "asked": [
+    "The Long Fire",
+    "table~pit~barrel~gong",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "slipper_from_the_third_step": {
+   "name": "Slipper From the Third Step",
+   "slot": "trinket",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "intellect": 17
+   },
+   "secondary_stats": {
+    "spell_power": 39
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It's a gray one, with a rabbit on it. The other one's still on.",
+   "identity": "caster",
+   "icon_id": "gear_epic_trinket_3",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "spirit": 0.2
+   },
+   "does": [
+    "cast:mana",
+    "That Was as Far as I Got",
+    null
+   ],
+   "zone": "Stenhald",
+   "place": "The High Seat",
+   "x": 160,
+   "y": 67,
+   "scene": "It's round at the back of the steps, on its side, where nobody's liked to mention it.",
+   "asked": [
+    "The High Seat",
+    "banner~gong~statue~torch",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "shawl_off_the_seaward_bench": {
+   "name": "Shawl Off the Seaward Bench",
+   "slot": "back",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 8,
+    "intellect": 7
+   },
+   "secondary_stats": {
+    "healing_power": 37
+   },
+   "armor_value": 60,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It's got every one of the harbors knitted into it, in order, so that you can find your way home in the dark.",
+   "identity": "healer",
+   "icon_id": "gear_inv_misc_cape_16",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "heal:linger",
+    "It Used to Be an Hour",
+    null
+   ],
+   "zone": "Stenhald",
+   "place": "The Seaward Bench",
+   "x": 59,
+   "y": 205,
+   "scene": "It's over the side of a little boat, drying.",
+   "asked": [
+    "The Seaward Bench",
+    "boat~anchor~barrel~line",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "mind_your_fingers": {
+   "name": "Mind Your Fingers",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "axe_1h",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 16,
+    "stamina": 9
+   },
+   "secondary_stats": {
+    "attack_power": 41
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "That's what it's called. It's on a label, in very big letters, and there's a smaller label underneath that says 'I meant it.'",
+   "identity": "agility",
+   "icon_id": "gear_inv_axe_02",
+   "weapon_damage_min": 104,
+   "weapon_damage_max": 141,
+   "attack_speed": 2.9,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "swing:again",
+    "It's Got a Name",
+    null
+   ],
+   "zone": "Stenhald",
+   "place": "The Weapon Wall",
+   "x": 60,
+   "y": 107,
+   "scene": "It's on the bottom rung of the rack, down where the children's ones go.",
+   "asked": [
+    "The Weapon Wall",
+    "rack~shield~statue",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "tablecloth_gone_for_a_cape": {
+   "name": "Tablecloth, Gone for a Cape",
+   "slot": "back",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 19,
+    "agility": 13
+   },
+   "secondary_stats": {
+    "dodge_rating": 10
+   },
+   "armor_value": 78,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "Sixty people live under the rest of it. They won't miss a corner.",
+   "identity": "bear",
+   "icon_id": "gear_epic_back_cloth_1",
+   "mix": {
+    "stamina": 0.417,
+    "agility": 0.267,
+    "dodge_rating": 0.15,
+    "strength": 0.167
+   },
+   "does": [
+    "dodge:stat",
+    "Mind the Hem",
+    "agility"
+   ],
+   "zone": "Stenhald",
+   "place": "The Small Table",
+   "x": 180,
+   "y": 105,
+   "scene": "It's hanging on a nail behind the last of the little stalls, with a price on it, and the price has been crossed out.",
+   "asked": [
+    "The Small Table",
+    "cloth~stall~table~lantern~barrel",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "theres_nothing_wrong_with_it": {
+   "name": "There's Nothing Wrong With It",
+   "slot": "off_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "shield",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 20,
+    "strength": 8
+   },
+   "secondary_stats": {
+    "block_value": 19
+   },
+   "armor_value": 612,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It's half of a table. It's a perfectly good half.",
+   "identity": "shield_tank",
+   "icon_id": "gear_inv_shield_02",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 71,
+   "mix": {
+    "stamina": 0.417,
+    "strength": 0.233,
+    "defense_rating": 0.183,
+    "block_rating": 0.167
+   },
+   "does": [
+    "block:mend",
+    "It Only Wants a Leg",
+    null
+   ],
+   "zone": "Stenhald",
+   "place": "The Midden",
+   "x": 232,
+   "y": 221,
+   "scene": "It's leaned up at the back of the heap, with a rag over it, so that nobody else will see.",
+   "asked": [
+    "The Midden",
+    "cart~barrel~table~shield",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "stigs_good_wedge_hands_off": {
+   "name": "Stig's Good Wedge, Hands Off",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "fist_weapon",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 14,
+    "stamina": 8
+   },
+   "secondary_stats": {
+    "attack_power": 35
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It says so on the top. It says so on the side as well.",
+   "identity": "strength",
+   "icon_id": "gear_inv_weapon_shortblade_03",
+   "weapon_damage_min": 104,
+   "weapon_damage_max": 141,
+   "attack_speed": 2.0,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "hit_rating": 0.2
+   },
+   "does": [
+    "hit:sunder",
+    "Go With the Grain",
+    null
+   ],
+   "zone": "Stenhald",
+   "place": "The Woodpile",
+   "x": 37,
+   "y": 34,
+   "scene": "It's stuck in the end of a log, just about where you'd put your hand if you were climbing.",
+   "asked": [
+    "The Woodpile",
+    "log~wood~snow~pine",
+    "rare"
+   ],
+   "how": "place"
+  },
+  "ear_trumpet_bent": {
+   "name": "Ear Trumpet, Bent",
+   "slot": "head",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 21,
+    "stamina": 12
+   },
+   "secondary_stats": {
+    "attack_power": 54
+   },
+   "armor_value": 215,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "You put the wide end on the snow, and the other end in your ear, and you hold your breath.",
+   "identity": "agility",
+   "icon_id": "gear_epic_head_leather_1",
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "haste": 0.2
+   },
+   "does": [
+    "swing:mark",
+    "That's Only Settling",
+    null
+   ],
+   "zone": "Stenhald",
+   "place": "The Roof-Slide",
+   "x": 35,
+   "y": 225,
+   "scene": "It's standing up in the drift under the northwest corner, and there's a good deal of roof on top of it.",
+   "asked": [
+    "The Roof-Slide",
+    "ice~crystal~pine~rock",
+    "epic"
+   ],
+   "how": "prop"
+  },
   "venture_co_safety_award": {
    "name": "Venture Co. Safety Award",
    "slot": "trinket",
@@ -36051,6 +36737,53 @@
     "rare"
    ],
    "how": "prop"
+  },
+  "brush_that_got_to_the_second_landing": {
+   "name": "Brush That Got to the Second Landing",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "staff",
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 33
+   },
+   "secondary_stats": {
+    "spell_power": 74
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "He'd put it down so as to run faster.",
+   "identity": "caster",
+   "icon_id": "gear_inv_staff_19",
+   "weapon_damage_min": 57,
+   "weapon_damage_max": 77,
+   "attack_speed": 3.1,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "cast:strike",
+    "Hello?",
+    "fire"
+   ],
+   "zone": "The Chimney Stair",
+   "place": "The Chimney Stair",
+   "x": 32,
+   "y": 14,
+   "scene": "It's on the landing, and it's got one clean stripe where his hand was.",
+   "asked": [
+    "The Chimney Stair",
+    "rock~coal~brick~lantern~torch",
+    "rare"
+   ],
+   "how": "place"
   },
   "collection_plate_still_hot": {
    "name": "Collection Plate, Still Hot",
@@ -50384,6 +51117,54 @@
     "The Great Bin",
     "sack",
     "epic"
+   ],
+   "how": "prop"
+  },
+  "lid_lifter": {
+   "name": "Lid-Lifter",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "dagger",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 14,
+    "stamina": 8
+   },
+   "secondary_stats": {
+    "attack_power": 35
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It's for getting nails out. There's one still in it.",
+   "identity": "agility",
+   "icon_id": "gear_inv_throwingknife_01",
+   "weapon_damage_min": 104,
+   "weapon_damage_max": 141,
+   "attack_speed": 1.7,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "swing:mark",
+    "I Only Went to Put It Back",
+    null
+   ],
+   "zone": "The Hanging Graves",
+   "place": "The Hanging Graves",
+   "x": 103,
+   "y": 54,
+   "scene": "It's on the ledge, by a coil of new rope, where he left it when he ran up to tell somebody.",
+   "asked": [
+    "The Hanging Graves",
+    "coffin~rope~bollard",
+    "rare"
    ],
    "how": "prop"
   },
@@ -80970,6 +81751,50 @@
     "The Low Hooks",
     "barrel~hive~crate",
     "rare"
+   ],
+   "how": "prop"
+  },
+  "sixty_first_spoon": {
+   "name": "Sixty-First Spoon",
+   "slot": "off_hand",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 15,
+    "intellect": 12
+   },
+   "secondary_stats": {
+    "healing_power": 65
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It's for a baby. It's as long as your arm.",
+   "identity": "healer",
+   "icon_id": "gear_inv_tome_3",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
+   },
+   "does": [
+    "heal:share",
+    "There's a Gap in the Second Row",
+    null
+   ],
+   "zone": "Under the Boards",
+   "place": "Under the Boards",
+   "x": 15,
+   "y": 88,
+   "scene": "It's at the end of a row, all by itself, and somebody's polished it.",
+   "asked": [
+    "Under the Boards",
+    "barrel~shield~rope~crate",
+    "epic"
    ],
    "how": "prop"
   },

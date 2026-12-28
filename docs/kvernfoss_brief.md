@@ -11,7 +11,7 @@ It's a deep green gorge with ferns taller than you are, and a fall round every b
 | Map | Kvernfoss, 244x298 (`tools/handbuilt_home_kvernfoss.py`) |
 | Subzones | The Headrace, the Millpond, the Drying Green, Kvernfoss (the town), the White Bank, Courting Rock, the Trout Stair, the Water Meadows, the Ninth Mill's Yard, the Last Fall |
 | Way in | The road north out of Sunnavang |
-| Way on | To Stenhald (not built) |
+| Way on | To Stenhald |
 | Dungeon | The Ninth Mill: down in the wheel-pit, up through the works, and out on the stones |
 | Bosses | The Eel in the Wheel-Pit; the Great Spur Wheel, Off Its Shaft; the Damsel, Who Never Stops Talking; the Dust, Waiting for a Candle; the Runner; on heroic, Nobody Said When |
 | Caves | Behind the Last Fall (Everything That Nobody Heard); the Old Race (the Old Dog Otter) |

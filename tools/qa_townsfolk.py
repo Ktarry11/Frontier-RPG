@@ -24,7 +24,7 @@ sys.path.insert(0, ".")
 from world.zone_keys import zone_key  # noqa: E402
 
 FLOOR = {"small": 15, "mid": 25, "capital": 50}
-CAPITALS = {"Orgrimmar", "Undercity", "Aurelion", "Timbermaw Hold", "The Great Settlement"}
+CAPITALS = {"Orgrimmar", "Undercity", "Aurelion", "Timbermaw Hold", "The Great Settlement", "Stenhald"}
 MID = {"Brill", "Crossroads", "Ratchet", "Tarren Mill", "Booty Bay", "Freewind Post", "Steamwheedle Port",
        "Onyxhollow", "Firstlight Spire", "Hammerfall", "Light's Hope Chapel", "The Bulwark", "Cinderwharf"}
 # Spearhold is a war camp on the Sunward Crown's approach, not a town anyone lives in: a handful by the fires.

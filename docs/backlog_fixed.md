@@ -66,7 +66,9 @@ Kyle: "you can wire in the portals and lock it behind clearing Fallen Bluffs on 
 
 | What | What fixed it | What keeps it fixed |
 |---|---|---|
-| There wasn't a second continent | The first five of Thunvald's countries, level 60 and item level 74 to 76, each with a dungeon and two caves: **Skarhavn, Vidmark, Sunnavang, Barskog and Kvernfoss** (a brief for each in docs) | the usual checks |
+| There wasn't a second continent | The first step of Thunvald, level 60 and item level 74 to 76: six countries and the capital, each with a dungeon and two caves: **Skarhavn, Vidmark, Sunnavang, Kvernfoss, Barskog, Haugland and Stenhald** (a brief for each in docs). All three roads meet at the capital now | the usual checks |
+| Thunvald's battle backgrounds were props stood on a floor, and they looked like cartoons | Kyle painted 32 ("bro these are too cartoony"), and the other 25 borrow a painting in another light (`tools/thunvald_paintings.py`) | `qa_combat_backgrounds` |
+| The capital was made of village cottages | Kyle's four sheets: landmarks, city buildings, street things, and 24 ordinary giants. 141 more people live on the continent, and every giant's got a picture that suits who they are (a good many of the women had beards) | `qa_townsfolk`, `qa_npc_appearance` |
 | Three ways in, one from each continent | A skiff at Aurelion, a zeppelin in Durotar and a giants' stair in the Hinterlands (`world/homebrew_zones.py`) | `tools/qa_portals.py` |
 | Nobody should get in yet, or hear about it | `world/zone_gates.ZONE_NEEDS_RAID`: shut until you've beaten the Fallen Bluff on Unbound, and until then it's not in the dungeon finder, the Atlas, the achievements, the Storied count, a friend's letters or on the world map | `tools/qa_thunvald_gate.py` |
 | A cutscene for each way in (Kyle's twelve paintings) | `world/cutscenes.py` WAYS_IN: a scene can belong to a door now, and there's a keepsake for each that plays it again | |

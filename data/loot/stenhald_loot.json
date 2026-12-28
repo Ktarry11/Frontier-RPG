@@ -1,0 +1,838 @@
+{
+  "_notes": "Stenhald's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/stenhald_data.py.",
+  "The Log That Wouldn't Burn": [
+    {
+      "name": "Yule-Bark Breastplate",
+      "slot": "chest",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 39,
+        "stamina": 51
+      },
+      "secondary_stats": {
+        "defense_rating": 37,
+        "hit_rating": 25
+      },
+      "armor_type": "plate",
+      "armor_value": 1200,
+      "stat_template": "str_physical",
+      "item_id": "stn_yule_bark_breastplate"
+    },
+    {
+      "name": "Ring of the Gold Seam",
+      "slot": "ring",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 37
+      },
+      "secondary_stats": {
+        "spell_power": 46,
+        "spell_hit_rating": 12
+      },
+      "stat_template": "int_caster",
+      "item_id": "stn_ring_of_the_gold_seam"
+    },
+    {
+      "name": "Splitting Maul, Warm to the Touch",
+      "slot": "two_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 75,
+        "stamina": 96
+      },
+      "secondary_stats": {
+        "defense_rating": 70,
+        "hit_rating": 47
+      },
+      "weapon_damage_min": 339,
+      "weapon_damage_max": 459,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "stn_splitting_maul,_warm_to_the_touch"
+    },
+    {
+      "name": "Cloak That Smells of Birch Smoke",
+      "slot": "back",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 31
+      },
+      "secondary_stats": {
+        "healing_power": 52,
+        "mp5": 4
+      },
+      "armor_type": "cloth",
+      "armor_value": 153,
+      "stat_template": "spi_healer",
+      "item_id": "stn_cloak_that_smells_of_birch_smoke"
+    }
+  ],
+  "Grandfather Icicle": [
+    {
+      "name": "Northwest Corner Greaves",
+      "slot": "feet",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 57
+      },
+      "secondary_stats": {
+        "dodge_rating": 23,
+        "parry_rating": 19
+      },
+      "armor_type": "plate",
+      "armor_value": 831,
+      "stat_template": "str_physical",
+      "item_id": "stn_northwest_corner_greaves"
+    },
+    {
+      "name": "Meltwater Pendant",
+      "slot": "neck",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 19,
+        "spirit": 19
+      },
+      "secondary_stats": {
+        "healing_power": 55,
+        "crit_chance_spell": 14
+      },
+      "stat_template": "spi_healer",
+      "item_id": "stn_meltwater_pendant"
+    },
+    {
+      "name": "Eaves-Shadow Hood",
+      "slot": "head",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 36,
+        "stamina": 36
+      },
+      "secondary_stats": {
+        "attack_power": 65,
+        "haste": 20
+      },
+      "armor_type": "leather",
+      "armor_value": 423,
+      "stat_template": "agi_physical",
+      "item_id": "stn_eaves_shadow_hood"
+    },
+    {
+      "name": "Long Cold Point",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 26,
+        "agility": 26
+      },
+      "secondary_stats": {
+        "attack_power": 86
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "stn_long_cold_point"
+    }
+  ],
+  "The Gull With the Queen's Spoon": [
+    {
+      "name": "Mainsail Feather Mantle",
+      "slot": "shoulder",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 36,
+        "intellect": 36
+      },
+      "secondary_stats": {
+        "attack_power": 65,
+        "haste": 20
+      },
+      "armor_type": "mail",
+      "armor_value": 677,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "stn_mainsail_feather_mantle"
+    },
+    {
+      "name": "Gull-Grip Crossbow",
+      "slot": "ranged",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "crossbow",
+      "primary_stats": {
+        "strength": 38,
+        "agility": 38
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 213,
+      "weapon_damage_max": 289,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "stn_gull_grip_crossbow"
+    },
+    {
+      "name": "Eggshell Bracers",
+      "slot": "wrist",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 34
+      },
+      "secondary_stats": {
+        "healing_power": 58,
+        "mp5": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 173,
+      "stat_template": "spi_healer",
+      "item_id": "stn_eggshell_bracers"
+    },
+    {
+      "name": "Band for a Very Small Finger",
+      "slot": "ring",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 29,
+        "stamina": 29
+      },
+      "secondary_stats": {
+        "crit_chance_spell": 22,
+        "haste": 20
+      },
+      "stat_template": "str_int_hybrid",
+      "item_id": "stn_band_for_a_very_small_finger"
+    }
+  ],
+  "Thora, Who Turns the Spit": [
+    {
+      "name": "Thora's Second-Best Ladle",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 34,
+        "stamina": 43
+      },
+      "secondary_stats": {
+        "defense_rating": 31,
+        "hit_rating": 21
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "stn_thoras_second_best_ladle"
+    },
+    {
+      "name": "Fire-Side Apron",
+      "slot": "chest",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 43,
+        "intellect": 43
+      },
+      "secondary_stats": {
+        "attack_power": 77,
+        "haste": 24
+      },
+      "armor_type": "mail",
+      "armor_value": 800,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "stn_fire_side_apron"
+    },
+    {
+      "name": "Basting-Stained Sleeves",
+      "slot": "wrist",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 34,
+        "stamina": 34
+      },
+      "secondary_stats": {
+        "spell_power": 42
+      },
+      "armor_type": "cloth",
+      "armor_value": 173,
+      "stat_template": "int_caster",
+      "item_id": "stn_basting_stained_sleeves"
+    },
+    {
+      "name": "Handle Worn to Her Hand",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 12,
+        "spirit": 12
+      },
+      "secondary_stats": {
+        "healing_power": 50
+      },
+      "stat_template": "spi_healer",
+      "item_id": "stn_handle_worn_to_her_hand"
+    }
+  ],
+  "The Boar, Third Helping": [
+    {
+      "name": "Crackling Shoulderguards",
+      "slot": "shoulder",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 34,
+        "stamina": 43
+      },
+      "secondary_stats": {
+        "defense_rating": 31,
+        "hit_rating": 21
+      },
+      "armor_type": "plate",
+      "armor_value": 1015,
+      "stat_template": "str_physical",
+      "item_id": "stn_crackling_shoulderguards"
+    },
+    {
+      "name": "Tusk on a String",
+      "slot": "neck",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 23,
+        "agility": 23
+      },
+      "secondary_stats": {
+        "attack_power": 42,
+        "crit_chance_physical": 13
+      },
+      "stat_template": "agi_physical",
+      "item_id": "stn_tusk_on_a_string"
+    },
+    {
+      "name": "Boar-Bristle Leggings",
+      "slot": "legs",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 62,
+        "stamina": 62
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 500,
+      "stat_template": "agi_physical",
+      "item_id": "stn_boar_bristle_leggings"
+    },
+    {
+      "name": "Apple From Its Mouth",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 71,
+        "mp5": 6
+      },
+      "stat_template": "spi_healer",
+      "item_id": "stn_apple_from_its_mouth"
+    }
+  ],
+  "Ketil and Kol, Who Haven't Let Go": [
+    {
+      "name": "Ketil's Good Arm",
+      "slot": "hands",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 30,
+        "stamina": 38
+      },
+      "secondary_stats": {
+        "dodge_rating": 27,
+        "parry_rating": 22
+      },
+      "armor_type": "plate",
+      "armor_value": 831,
+      "stat_template": "str_physical",
+      "item_id": "stn_ketils_good_arm"
+    },
+    {
+      "name": "Kol's Good Arm",
+      "slot": "hands",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "healing_power": 79,
+        "mp5": 4
+      },
+      "armor_type": "mail",
+      "armor_value": 554,
+      "stat_template": "spi_healer",
+      "item_id": "stn_kols_good_arm",
+      "identity": "tide_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Elbow-Worn Table Leg",
+      "slot": "two_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "agility": 83,
+        "intellect": 83
+      },
+      "secondary_stats": {
+        "attack_power": 142
+      },
+      "weapon_damage_min": 138,
+      "weapon_damage_max": 187,
+      "attack_speed": 3.2,
+      "stat_template": "agi_physical",
+      "item_id": "stn_elbow_worn_table_leg"
+    },
+    {
+      "name": "Ring That Neither of Them Won",
+      "slot": "ring",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 26,
+        "agility": 26
+      },
+      "secondary_stats": {
+        "attack_power": 48,
+        "haste": 15
+      },
+      "stat_template": "agi_physical",
+      "item_id": "stn_ring_that_neither_of_them_won"
+    }
+  ],
+  "The Skald With One More Verse": [
+    {
+      "name": "Harp-Gut Longbow",
+      "slot": "ranged",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 19,
+        "intellect": 19
+      },
+      "secondary_stats": {
+        "attack_power": 63
+      },
+      "weapon_damage_min": 213,
+      "weapon_damage_max": 289,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "stn_harp_gut_longbow"
+    },
+    {
+      "name": "Robe of the Unfinished Line",
+      "slot": "chest",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 59
+      },
+      "secondary_stats": {
+        "spell_power": 74,
+        "crit_chance_spell": 21
+      },
+      "armor_type": "cloth",
+      "armor_value": 250,
+      "stat_template": "int_caster",
+      "item_id": "stn_robe_of_the_unfinished_line"
+    },
+    {
+      "name": "Slippers for a Long Evening",
+      "slot": "feet",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 25,
+        "spirit": 25
+      },
+      "secondary_stats": {
+        "healing_power": 68
+      },
+      "armor_type": "cloth",
+      "armor_value": 173,
+      "stat_template": "spi_healer",
+      "item_id": "stn_slippers_for_a_long_evening"
+    },
+    {
+      "name": "Wand That's Lost Its Place",
+      "slot": "ranged",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 29,
+        "stamina": 29
+      },
+      "secondary_stats": {
+        "crit_chance_spell": 22,
+        "haste": 20
+      },
+      "weapon_damage_min": 213,
+      "weapon_damage_max": 289,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "stn_wand_thats_lost_its_place"
+    }
+  ],
+  "King Eystein, Who Said He'd Carve": [
+    {
+      "name": "Eystein's Carving Knife",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 41,
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 31
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "stn_eysteins_carving_knife"
+    },
+    {
+      "name": "Crown That He Wouldn't Take Off for Dinner",
+      "slot": "head",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 26
+      },
+      "secondary_stats": {
+        "healing_power": 96,
+        "mp5": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 1015,
+      "stat_template": "spi_healer",
+      "item_id": "stn_crown_that_he_wouldnt_take_off_for_dinner",
+      "identity": "plate_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Napkin of State",
+      "slot": "waist",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "spell_power": 66,
+        "crit_chance_spell": 18
+      },
+      "armor_type": "cloth",
+      "armor_value": 173,
+      "stat_template": "int_caster",
+      "item_id": "stn_napkin_of_state"
+    },
+    {
+      "name": "Shield From the Back of His Chair",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 57
+      },
+      "armor_value": 1554,
+      "block_value": 181,
+      "stat_template": "str_physical",
+      "item_id": "stn_shield_from_the_back_of_his_chair",
+      "secondary_stats": {
+        "defense_rating": 32
+      }
+    }
+  ],
+  "The Boar, the Next Morning": [
+    {
+      "name": "Hide That's Healed Four Hundred Times",
+      "slot": "back",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 46
+      },
+      "secondary_stats": {
+        "defense_rating": 25,
+        "dodge_rating": 15
+      },
+      "armor_type": "cloth",
+      "armor_value": 153,
+      "stat_template": "str_physical",
+      "item_id": "stn_hide_thats_healed_four_hundred_times"
+    },
+    {
+      "name": "Second-Morning Treads",
+      "slot": "feet",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 26,
+        "stamina": 26
+      },
+      "secondary_stats": {
+        "attack_power": 48,
+        "crit_chance_physical": 14
+      },
+      "armor_type": "leather",
+      "armor_value": 346,
+      "stat_template": "agi_physical",
+      "item_id": "stn_second_morning_treads"
+    },
+    {
+      "name": "Staff Cut From the Spit",
+      "slot": "two_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 58,
+        "spirit": 58
+      },
+      "secondary_stats": {
+        "healing_power": 169,
+        "crit_chance_spell": 43
+      },
+      "weapon_damage_min": 138,
+      "weapon_damage_max": 187,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "stn_staff_cut_from_the_spit"
+    },
+    {
+      "name": "Wishbone Pendant",
+      "slot": "neck",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 23,
+        "stamina": 23
+      },
+      "secondary_stats": {
+        "spell_power": 34,
+        "spell_hit_rating": 19
+      },
+      "stat_template": "int_caster",
+      "item_id": "stn_wishbone_pendant"
+    }
+  ],
+  "What Lives on the Smoke": [
+    {
+      "name": "Flue-Black Cowl",
+      "slot": "head",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 42,
+        "stamina": 42
+      },
+      "secondary_stats": {
+        "spell_power": 53
+      },
+      "armor_type": "cloth",
+      "armor_value": 211,
+      "stat_template": "int_caster",
+      "item_id": "stn_flue_black_cowl"
+    },
+    {
+      "name": "Long Brush From the Second Landing",
+      "slot": "two_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 80,
+        "intellect": 80
+      },
+      "secondary_stats": {
+        "attack_power": 146,
+        "haste": 46
+      },
+      "weapon_damage_min": 339,
+      "weapon_damage_max": 459,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "stn_long_brush_from_the_second_landing"
+    },
+    {
+      "name": "Belt With Soot in the Holes",
+      "slot": "waist",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 31,
+        "intellect": 31
+      },
+      "secondary_stats": {
+        "attack_power": 51
+      },
+      "armor_type": "mail",
+      "armor_value": 554,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "stn_belt_with_soot_in_the_holes"
+    },
+    {
+      "name": "Breath, Kept in a Ring",
+      "slot": "ring",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 31
+      },
+      "secondary_stats": {
+        "healing_power": 52,
+        "mp5": 4
+      },
+      "stat_template": "spi_healer",
+      "item_id": "stn_breath,_kept_in_a_ring"
+    }
+  ],
+  "What Takes the Spoons": [
+    {
+      "name": "Gauntlets of Mixed Cutlery",
+      "slot": "hands",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 30,
+        "stamina": 38
+      },
+      "secondary_stats": {
+        "defense_rating": 36,
+        "parry_rating": 22
+      },
+      "armor_type": "plate",
+      "armor_value": 831,
+      "stat_template": "str_physical",
+      "item_id": "stn_gauntlets_of_mixed_cutlery"
+    },
+    {
+      "name": "Fork, the Large One",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "strength": 36,
+        "agility": 36
+      },
+      "secondary_stats": {
+        "attack_power": 65,
+        "haste": 20
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "stn_fork,_the_large_one"
+    },
+    {
+      "name": "Button-Sewn Jerkin",
+      "slot": "chest",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 42,
+        "agility": 42
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 26,
+        "hit_rating": 25
+      },
+      "armor_type": "leather",
+      "armor_value": 500,
+      "stat_template": "agi_physical",
+      "item_id": "stn_button_sewn_jerkin"
+    },
+    {
+      "name": "Somebody's Wedding Ring, Unclaimed",
+      "slot": "ring",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 19,
+        "spirit": 19
+      },
+      "secondary_stats": {
+        "healing_power": 55,
+        "crit_chance_spell": 14
+      },
+      "stat_template": "spi_healer",
+      "item_id": "stn_somebodys_wedding_ring,_unclaimed"
+    }
+  ]
+}

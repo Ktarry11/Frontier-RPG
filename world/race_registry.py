@@ -127,7 +127,9 @@ _OAREN_VARIANTS = [f"oaren_{i}" for i in range(1, 25)] + [f"oaren_w{i}" for i in
 _KOBOLD_VARIANTS = [f"kobold_{i}" for i in range(1, 25)]      # sheet KW1, 25 Dec 2026: every one of them's got a candle on
 #: the storm giants (sheet TV1, 27 Dec 2026), in this order: jarl brewer cook smith shipwright skald captain fisherman seer healer gate_guard shieldmaiden berserker herder hunter
 #: farmer miner carver drummer gatherer flenser chain_warden high_keeper thunder_striker
-_KHARAD_VARIANTS = [f"kharad_{i}" for i in range(1, 25)]
+#: and the ordinary ones (sheet SC4, 27 Dec 2026), 25 to 48: grandmother bucket_lad bread_wife piper firewood cat_man hay_wife shepherd beekeeper net_mender fishwife ferryman
+#: merchant clerk weaver innkeeper lamplighter noble traveler messenger shoveler mourner flute carpenter
+_KHARAD_VARIANTS = [f"kharad_{i}" for i in range(1, 49)]
 _OGRE_VARIANTS = [f"ogre_b{i}" for i in range(1, 25)] + ["ogre_1"]
 _ECHO_VARIANTS = ["echo_1"]
 

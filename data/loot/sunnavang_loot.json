@@ -135,11 +135,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "strength": 34,
-        "stamina": 43
+        "strength": 26,
+        "stamina": 34
       },
       "secondary_stats": {
-        "defense_rating": 25
+        "defense_rating": 32,
+        "dodge_rating": 19
       },
       "armor_type": "plate",
       "armor_value": 831,
@@ -233,10 +234,13 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 43,
-        "stamina": 43
+        "agility": 26,
+        "stamina": 26
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 48,
+        "crit_chance_physical": 14
+      },
       "armor_type": "leather",
       "armor_value": 346,
       "stat_template": "agi_physical",

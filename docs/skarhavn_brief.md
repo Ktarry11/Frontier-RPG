@@ -25,6 +25,6 @@ It's a cold working harbor in a fjord, with black beaches and longships. You've 
 **The chain that leaves the zone:** a bell, back to Booty Bay.
 **When you remember that you're in the sky:** the end of the pier.
 **Tone:** loud, kind and frightening. They'd die for you, or they'd throw you off, and it's the same people.
-**Art:** the giants' own (`docs/thunvald_art_prompts.md`), at twice your height; `tools/thunvald_backgrounds.py` for the battles.
+**Art:** the giants' own (`docs/thunvald_art_prompts.md`), at twice your height; `tools/thunvald_paintings.py` for the battles.
 
 **Still to do before opening day:** a mythic wing, the callboards, its place on a painted map of Thunvald.

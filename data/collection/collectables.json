@@ -34498,7 +34498,8 @@
           "Storm Petrel Swarm",
           "The Pick-Mother",
           "The Rat She Never Caught",
-          "Trench Rat"
+          "Trench Rat",
+          "Under-Board Rat"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -46892,6 +46893,25 @@
       "needs_art": false
     },
     {
+      "id": "form_th_barrow_badger",
+      "name": "Charm of the Barrow Badger",
+      "kind": "form",
+      "price": 2310000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Barrow Badger.",
+      "effect": {
+        "form_id": "form_th_barrow_badger",
+        "form_name": "Barrow Badger",
+        "sprite": "assets/creatures/th_barrow_badger.png",
+        "worn_by": [
+          "Barrow Badger"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_th_barrow_badger",
+      "needs_art": false
+    },
+    {
       "id": "form_th_berserker",
       "name": "Charm of the Hookman of Skarde's",
       "kind": "form",
@@ -46987,6 +47007,25 @@
       "needs_art": false
     },
     {
+      "id": "form_th_boss_armwrestle",
+      "name": "Charm of Ketil and Kol, Who Haven't Let Go",
+      "kind": "form",
+      "price": 3660000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Ketil and Kol, Who Haven't Let Go, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_boss_armwrestle",
+        "form_name": "Ketil and Kol, Who Haven't Let Go",
+        "sprite": "assets/creatures/th_boss_armwrestle.png",
+        "worn_by": [
+          "Ketil and Kol, Who Haven't Let Go"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_boss_armwrestle",
+      "needs_art": false
+    },
+    {
       "id": "form_th_boss_barncat",
       "name": "Charm of Mistress Soot, Who Sleeps on the Sacks",
       "kind": "form",
@@ -47006,6 +47045,63 @@
       "needs_art": false
     },
     {
+      "id": "form_th_boss_barrow_king",
+      "name": "Charm of King Skuli, Who's Got the Votes",
+      "kind": "form",
+      "price": 3260000,
+      "rarity": "epic",
+      "blurb": "Walk the map as King Skuli, Who's Got the Votes, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_boss_barrow_king",
+        "form_name": "King Skuli, Who's Got the Votes",
+        "sprite": "assets/creatures/th_boss_barrow_king.png",
+        "worn_by": [
+          "King Skuli, Who's Got the Votes"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_boss_barrow_king",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_boss_boar",
+      "name": "Charm of The Boar, Third Helping",
+      "kind": "form",
+      "price": 4950000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Boar, Third Helping, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_boss_boar",
+        "form_name": "The Boar, Third Helping",
+        "sprite": "assets/creatures/th_boss_boar.png",
+        "worn_by": [
+          "The Boar, Third Helping"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_th_boss_boar",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_boss_boar_morning",
+      "name": "Charm of The Boar, the Next Morning",
+      "kind": "form",
+      "price": 3900000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Boar, the Next Morning, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_boss_boar_morning",
+        "form_name": "The Boar, the Next Morning",
+        "sprite": "assets/creatures/th_boss_boar_morning.png",
+        "worn_by": [
+          "The Boar, the Next Morning"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_th_boss_boar_morning",
+      "needs_art": false
+    },
+    {
       "id": "form_th_boss_chisel",
       "name": "Charm of The Stroke He Didn't Strike",
       "kind": "form",
@@ -47022,6 +47118,25 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_th_boss_chisel",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_boss_crownbadger",
+      "name": "Charm of The Badger With the Crown On",
+      "kind": "form",
+      "price": 3360000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Badger With the Crown On, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_boss_crownbadger",
+        "form_name": "The Badger With the Crown On",
+        "sprite": "assets/creatures/th_boss_crownbadger.png",
+        "worn_by": [
+          "The Badger With the Crown On"
+        ]
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_th_boss_crownbadger",
       "needs_art": false
     },
     {
@@ -47082,6 +47197,25 @@
       "needs_art": false
     },
     {
+      "id": "form_th_boss_doorkeeper",
+      "name": "Charm of The Doorkeeper, Who Wants Your Name",
+      "kind": "form",
+      "price": 6000000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Doorkeeper, Who Wants Your Name, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_boss_doorkeeper",
+        "form_name": "The Doorkeeper, Who Wants Your Name",
+        "sprite": "assets/creatures/th_boss_doorkeeper.png",
+        "worn_by": [
+          "The Doorkeeper, Who Wants Your Name"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_boss_doorkeeper",
+      "needs_art": false
+    },
+    {
       "id": "form_th_boss_draft",
       "name": "Charm of The Draft in His Knee",
       "kind": "form",
@@ -47117,6 +47251,25 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_th_boss_eagle",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_boss_eystein",
+      "name": "Charm of King Eystein, Who Said He'd Carve",
+      "kind": "form",
+      "price": 4220000,
+      "rarity": "epic",
+      "blurb": "Walk the map as King Eystein, Who Said He'd Carve, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_boss_eystein",
+        "form_name": "King Eystein, Who Said He'd Carve",
+        "sprite": "assets/creatures/th_boss_eystein.png",
+        "worn_by": [
+          "King Eystein, Who Said He'd Carve"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_boss_eystein",
       "needs_art": false
     },
     {
@@ -47177,6 +47330,25 @@
       "needs_art": false
     },
     {
+      "id": "form_th_boss_goldworm",
+      "name": "Charm of The Worm on the Grave Goods",
+      "kind": "form",
+      "price": 3710000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Worm on the Grave Goods, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_boss_goldworm",
+        "form_name": "The Worm on the Grave Goods",
+        "sprite": "assets/creatures/th_boss_goldworm.png",
+        "worn_by": [
+          "The Worm on the Grave Goods"
+        ]
+      },
+      "icon_id": "col_charm_serpent",
+      "art": "col_form_th_boss_goldworm",
+      "needs_art": false
+    },
+    {
       "id": "form_th_boss_green_huntsman",
       "name": "Charm of The Green Huntsman",
       "kind": "form",
@@ -47193,6 +47365,25 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_th_boss_green_huntsman",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_boss_hands",
+      "name": "Charm of The Show of Hands",
+      "kind": "form",
+      "price": 5120000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Show of Hands, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_boss_hands",
+        "form_name": "The Show of Hands",
+        "sprite": "assets/creatures/th_boss_hands.png",
+        "worn_by": [
+          "The Show of Hands"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_boss_hands",
       "needs_art": false
     },
     {
@@ -47386,6 +47577,25 @@
       "needs_art": false
     },
     {
+      "id": "form_th_boss_ropes",
+      "name": "Charm of What's Been at the Ropes",
+      "kind": "form",
+      "price": 6410000,
+      "rarity": "epic",
+      "blurb": "Walk the map as What's Been at the Ropes, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_boss_ropes",
+        "form_name": "What's Been at the Ropes",
+        "sprite": "assets/creatures/th_boss_ropes.png",
+        "worn_by": [
+          "What's Been at the Ropes"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_boss_ropes",
+      "needs_art": false
+    },
+    {
       "id": "form_th_boss_runner",
       "name": "Charm of The Runner",
       "kind": "form",
@@ -47402,6 +47612,63 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_th_boss_runner",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_boss_smoke",
+      "name": "Charm of What Lives on the Smoke",
+      "kind": "form",
+      "price": 6550000,
+      "rarity": "epic",
+      "blurb": "Walk the map as What Lives on the Smoke, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_boss_smoke",
+        "form_name": "What Lives on the Smoke",
+        "sprite": "assets/creatures/th_boss_smoke.png",
+        "worn_by": [
+          "What Lives on the Smoke"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_boss_smoke",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_boss_spitboy",
+      "name": "Charm of Thora, Who Turns the Spit",
+      "kind": "form",
+      "price": 3710000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Thora, Who Turns the Spit, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_boss_spitboy",
+        "form_name": "Thora, Who Turns the Spit",
+        "sprite": "assets/creatures/th_boss_spitboy.png",
+        "worn_by": [
+          "Thora, Who Turns the Spit"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_boss_spitboy",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_boss_spoons",
+      "name": "Charm of What Takes the Spoons",
+      "kind": "form",
+      "price": 6430000,
+      "rarity": "epic",
+      "blurb": "Walk the map as What Takes the Spoons, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_boss_spoons",
+        "form_name": "What Takes the Spoons",
+        "sprite": "assets/creatures/th_boss_spoons.png",
+        "worn_by": [
+          "What Takes the Spoons"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_boss_spoons",
       "needs_art": false
     },
     {
@@ -47443,6 +47710,44 @@
       "needs_art": false
     },
     {
+      "id": "form_th_boss_teller",
+      "name": "Charm of The Teller, Who's Still Counting",
+      "kind": "form",
+      "price": 3110000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Teller, Who's Still Counting, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_boss_teller",
+        "form_name": "The Teller, Who's Still Counting",
+        "sprite": "assets/creatures/th_boss_teller.png",
+        "worn_by": [
+          "The Teller, Who's Still Counting"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_boss_teller",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_boss_toast",
+      "name": "Charm of The Skald With One More Verse",
+      "kind": "form",
+      "price": 6990000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Skald With One More Verse, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_boss_toast",
+        "form_name": "The Skald With One More Verse",
+        "sprite": "assets/creatures/th_boss_toast.png",
+        "worn_by": [
+          "The Skald With One More Verse"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_boss_toast",
+      "needs_art": false
+    },
+    {
       "id": "form_th_boss_turnip",
       "name": "Charm of The Turnip That Got Up",
       "kind": "form",
@@ -47459,6 +47764,25 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_th_boss_turnip",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_boss_twokings",
+      "name": "Charm of Two Kings in the One Bed",
+      "kind": "form",
+      "price": 7280000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Two Kings in the One Bed, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_boss_twokings",
+        "form_name": "Two Kings in the One Bed",
+        "sprite": "assets/creatures/th_boss_twokings.png",
+        "worn_by": [
+          "Two Kings in the One Bed"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_boss_twokings",
       "needs_art": false
     },
     {
@@ -47653,6 +47977,44 @@
       "needs_art": false
     },
     {
+      "id": "form_th_clinker_boar",
+      "name": "Charm of the Clinker Boar",
+      "kind": "form",
+      "price": 3270000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Clinker Boar.",
+      "effect": {
+        "form_id": "form_th_clinker_boar",
+        "form_name": "Clinker Boar",
+        "sprite": "assets/creatures/th_clinker_boar.png",
+        "worn_by": [
+          "Clinker Boar"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_th_clinker_boar",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_coffin_bat",
+      "name": "Charm of the Coffin Bat",
+      "kind": "form",
+      "price": 2250000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Coffin Bat.",
+      "effect": {
+        "form_id": "form_th_coffin_bat",
+        "form_name": "Coffin Bat",
+        "sprite": "assets/creatures/th_coffin_bat.png",
+        "worn_by": [
+          "Coffin Bat"
+        ]
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_th_coffin_bat",
+      "needs_art": false
+    },
+    {
       "id": "form_th_cook",
       "name": "Charm of The Cook Who Went for a Barrel",
       "kind": "form",
@@ -47669,6 +48031,63 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_th_cook",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_cup_bearer",
+      "name": "Charm of the Cup-Bearer",
+      "kind": "form",
+      "price": 3370000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Cup-Bearer.",
+      "effect": {
+        "form_id": "form_th_cup_bearer",
+        "form_name": "Cup-Bearer",
+        "sprite": "assets/creatures/th_cup_bearer.png",
+        "worn_by": [
+          "Cup-Bearer"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_th_cup_bearer",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_dead_harper",
+      "name": "Charm of the Harper Who Went In With Him",
+      "kind": "form",
+      "price": 3430000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Harper Who Went In With Him.",
+      "effect": {
+        "form_id": "form_th_dead_harper",
+        "form_name": "Harper Who Went In With Him",
+        "sprite": "assets/creatures/th_dead_harper.png",
+        "worn_by": [
+          "Harper Who Went In With Him"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_dead_harper",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_down_ram",
+      "name": "Charm of the Down Ram",
+      "kind": "form",
+      "price": 3270000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Down Ram.",
+      "effect": {
+        "form_id": "form_th_down_ram",
+        "form_name": "Down Ram",
+        "sprite": "assets/creatures/th_down_ram.png",
+        "worn_by": [
+          "Down Ram"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_th_down_ram",
       "needs_art": false
     },
     {
@@ -47709,6 +48128,63 @@
       },
       "icon_id": "col_charm_bird",
       "art": "col_form_th_dust_vulture",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_eaves_drip",
+      "name": "Charm of the Icicle That Let Go",
+      "kind": "form",
+      "price": 3250000,
+      "rarity": "rare",
+      "blurb": "Walk the map as an Icicle That Let Go.",
+      "effect": {
+        "form_id": "form_th_eaves_drip",
+        "form_name": "Icicle That Let Go",
+        "sprite": "assets/creatures/th_eaves_drip.png",
+        "worn_by": [
+          "Icicle That Let Go"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_eaves_drip",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_feast_guest",
+      "name": "Charm of the Guest Who's Had Enough",
+      "kind": "form",
+      "price": 2910000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Guest Who's Had Enough.",
+      "effect": {
+        "form_id": "form_th_feast_guest",
+        "form_name": "Guest Who's Had Enough",
+        "sprite": "assets/creatures/th_feast_guest.png",
+        "worn_by": [
+          "Guest Who's Had Enough"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_feast_guest",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_feast_hound",
+      "name": "Charm of the Feast-Hound",
+      "kind": "form",
+      "price": 2510000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Feast-Hound.",
+      "effect": {
+        "form_id": "form_th_feast_hound",
+        "form_name": "Feast-Hound",
+        "sprite": "assets/creatures/th_feast_hound.png",
+        "worn_by": [
+          "Feast-Hound"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_feast_hound",
       "needs_art": false
     },
     {
@@ -47789,6 +48265,25 @@
       "needs_art": false
     },
     {
+      "id": "form_th_grass_adder",
+      "name": "Charm of the Grass Adder",
+      "kind": "form",
+      "price": 3390000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Grass Adder.",
+      "effect": {
+        "form_id": "form_th_grass_adder",
+        "form_name": "Grass Adder",
+        "sprite": "assets/creatures/th_grass_adder.png",
+        "worn_by": [
+          "Grass Adder"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_grass_adder",
+      "needs_art": false
+    },
+    {
       "id": "form_th_grass_ox",
       "name": "Charm of the Long-Grass Ox",
       "kind": "form",
@@ -47805,6 +48300,25 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_th_grass_ox",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_grave_candle",
+      "name": "Charm of the Grave-Candle",
+      "kind": "form",
+      "price": 3070000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Grave-Candle.",
+      "effect": {
+        "form_id": "form_th_grave_candle",
+        "form_name": "Grave-Candle",
+        "sprite": "assets/creatures/th_grave_candle.png",
+        "worn_by": [
+          "Grave-Candle"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_grave_candle",
       "needs_art": false
     },
     {
@@ -47843,6 +48357,25 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_th_high_keeper",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_hired_vote",
+      "name": "Charm of the Hired Vote",
+      "kind": "form",
+      "price": 3120000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Hired Vote.",
+      "effect": {
+        "form_id": "form_th_hired_vote",
+        "form_name": "Hired Vote",
+        "sprite": "assets/creatures/th_hired_vote.png",
+        "worn_by": [
+          "Hired Vote"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_hired_vote",
       "needs_art": false
     },
     {
@@ -47905,6 +48438,63 @@
       "needs_art": false
     },
     {
+      "id": "form_th_kerbstone",
+      "name": "Charm of the Kerbstone That Moved",
+      "kind": "form",
+      "price": 2870000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Kerbstone That Moved.",
+      "effect": {
+        "form_id": "form_th_kerbstone",
+        "form_name": "Kerbstone That Moved",
+        "sprite": "assets/creatures/th_kerbstone.png",
+        "worn_by": [
+          "Kerbstone That Moved"
+        ]
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_th_kerbstone",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_log_loose",
+      "name": "Charm of the Log That Got Up",
+      "kind": "form",
+      "price": 2740000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Log That Got Up.",
+      "effect": {
+        "form_id": "form_th_log_loose",
+        "form_name": "Log That Got Up",
+        "sprite": "assets/creatures/th_log_loose.png",
+        "worn_by": [
+          "Log That Got Up"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_log_loose",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_loose_hand",
+      "name": "Charm of the Loose Hand",
+      "kind": "form",
+      "price": 3230000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Loose Hand.",
+      "effect": {
+        "form_id": "form_th_loose_hand",
+        "form_name": "Loose Hand",
+        "sprite": "assets/creatures/th_loose_hand.png",
+        "worn_by": [
+          "Loose Hand"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_loose_hand",
+      "needs_art": false
+    },
+    {
       "id": "form_th_loose_water",
       "name": "Charm of the Loose Water",
       "kind": "form",
@@ -47943,6 +48533,44 @@
       "needs_art": false
     },
     {
+      "id": "form_th_midden_gull",
+      "name": "Charm of the Midden Gull",
+      "kind": "form",
+      "price": 3110000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Midden Gull.",
+      "effect": {
+        "form_id": "form_th_midden_gull",
+        "form_name": "Midden Gull",
+        "sprite": "assets/creatures/th_midden_gull.png",
+        "worn_by": [
+          "Midden Gull"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_midden_gull",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_midden_rat",
+      "name": "Charm of the Knot of Midden Rats",
+      "kind": "form",
+      "price": 2440000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Knot of Midden Rats.",
+      "effect": {
+        "form_id": "form_th_midden_rat",
+        "form_name": "Knot of Midden Rats",
+        "sprite": "assets/creatures/th_midden_rat.png",
+        "worn_by": [
+          "Knot of Midden Rats"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_th_midden_rat",
+      "needs_art": false
+    },
+    {
       "id": "form_th_moles_cousin",
       "name": "Charm of the Mole's Cousin",
       "kind": "form",
@@ -47959,6 +48587,25 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_th_moles_cousin",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_mound_owl",
+      "name": "Charm of the Mound Owl",
+      "kind": "form",
+      "price": 2310000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Mound Owl.",
+      "effect": {
+        "form_id": "form_th_mound_owl",
+        "form_name": "Mound Owl",
+        "sprite": "assets/creatures/th_mound_owl.png",
+        "worn_by": [
+          "Mound Owl"
+        ]
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_th_mound_owl",
       "needs_art": false
     },
     {
@@ -47979,6 +48626,25 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_th_night_wolf",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_old_guard",
+      "name": "Charm of the Guard Who Wasn't Relieved",
+      "kind": "form",
+      "price": 3350000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Guard Who Wasn't Relieved.",
+      "effect": {
+        "form_id": "form_th_old_guard",
+        "form_name": "Guard Who Wasn't Relieved",
+        "sprite": "assets/creatures/th_old_guard.png",
+        "worn_by": [
+          "Guard Who Wasn't Relieved"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_th_old_guard",
       "needs_art": false
     },
     {
@@ -48079,6 +48745,25 @@
       "needs_art": false
     },
     {
+      "id": "form_th_rare_bearer",
+      "name": "Charm of The Twelfth Bearer",
+      "kind": "form",
+      "price": 3500000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Twelfth Bearer, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_rare_bearer",
+        "form_name": "The Twelfth Bearer",
+        "sprite": "assets/creatures/th_rare_bearer.png",
+        "worn_by": [
+          "The Twelfth Bearer"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_th_rare_bearer",
+      "needs_art": false
+    },
+    {
       "id": "form_th_rare_eagle",
       "name": "Charm of Grandfather Herring-Thief",
       "kind": "form",
@@ -48152,6 +48837,25 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_th_rare_heron",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_rare_icicle",
+      "name": "Charm of Grandfather Icicle",
+      "kind": "form",
+      "price": 4050000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Grandfather Icicle, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_rare_icicle",
+        "form_name": "Grandfather Icicle",
+        "sprite": "assets/creatures/th_rare_icicle.png",
+        "worn_by": [
+          "Grandfather Icicle"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_rare_icicle",
       "needs_art": false
     },
     {
@@ -48326,6 +49030,25 @@
       "needs_art": false
     },
     {
+      "id": "form_th_rare_spoon_gull",
+      "name": "Charm of The Gull With the Queen's Spoon",
+      "kind": "form",
+      "price": 5410000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Gull With the Queen's Spoon, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_rare_spoon_gull",
+        "form_name": "The Gull With the Queen's Spoon",
+        "sprite": "assets/creatures/th_rare_spoon_gull.png",
+        "worn_by": [
+          "The Gull With the Queen's Spoon"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_rare_spoon_gull",
+      "needs_art": false
+    },
+    {
       "id": "form_th_rare_tenthmill",
       "name": "Charm of The Tenth Mill",
       "kind": "form",
@@ -48345,6 +49068,44 @@
       "needs_art": false
     },
     {
+      "id": "form_th_rare_unshorn",
+      "name": "Charm of The Ram That Nobody's Shorn",
+      "kind": "form",
+      "price": 6710000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Ram That Nobody's Shorn, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_rare_unshorn",
+        "form_name": "The Ram That Nobody's Shorn",
+        "sprite": "assets/creatures/th_rare_unshorn.png",
+        "worn_by": [
+          "The Ram That Nobody's Shorn"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_th_rare_unshorn",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_rare_warhorse",
+      "name": "Charm of The Horse He Was Buried With",
+      "kind": "form",
+      "price": 3080000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Horse He Was Buried With, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_rare_warhorse",
+        "form_name": "The Horse He Was Buried With",
+        "sprite": "assets/creatures/th_rare_warhorse.png",
+        "worn_by": [
+          "The Horse He Was Buried With"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_rare_warhorse",
+      "needs_art": false
+    },
+    {
       "id": "form_th_rare_whiskers",
       "name": "Charm of Old Long-Whiskers",
       "kind": "form",
@@ -48361,6 +49122,25 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_th_rare_whiskers",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_rare_yule_log",
+      "name": "Charm of The Log That Wouldn't Burn",
+      "kind": "form",
+      "price": 6340000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Log That Wouldn't Burn, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_th_rare_yule_log",
+        "form_name": "The Log That Wouldn't Burn",
+        "sprite": "assets/creatures/th_rare_yule_log.png",
+        "worn_by": [
+          "The Log That Wouldn't Burn"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_rare_yule_log",
       "needs_art": false
     },
     {
@@ -48540,6 +49320,44 @@
       "needs_art": false
     },
     {
+      "id": "form_th_snow_moth",
+      "name": "Charm of the Snow Moth",
+      "kind": "form",
+      "price": 2840000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Snow Moth.",
+      "effect": {
+        "form_id": "form_th_snow_moth",
+        "form_name": "Snow Moth",
+        "sprite": "assets/creatures/th_snow_moth.png",
+        "worn_by": [
+          "Snow Moth"
+        ]
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_th_snow_moth",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_soot_swift",
+      "name": "Charm of the Soot Swift",
+      "kind": "form",
+      "price": 2830000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Soot Swift.",
+      "effect": {
+        "form_id": "form_th_soot_swift",
+        "form_name": "Soot Swift",
+        "sprite": "assets/creatures/th_soot_swift.png",
+        "worn_by": [
+          "Soot Swift"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_soot_swift",
+      "needs_art": false
+    },
+    {
       "id": "form_th_spare_drowning_hand",
       "name": "Charm of The Hand on the Rope",
       "kind": "form",
@@ -48617,6 +49435,25 @@
       "needs_art": false
     },
     {
+      "id": "form_th_stack_spider",
+      "name": "Charm of the Stack-Spider",
+      "kind": "form",
+      "price": 3380000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Stack-Spider.",
+      "effect": {
+        "form_id": "form_th_stack_spider",
+        "form_name": "Stack-Spider",
+        "sprite": "assets/creatures/th_stack_spider.png",
+        "worn_by": [
+          "Stack-Spider"
+        ]
+      },
+      "icon_id": "col_charm_insect",
+      "art": "col_form_th_stack_spider",
+      "needs_art": false
+    },
+    {
       "id": "form_th_steppe_wolf",
       "name": "Charm of the Vid Wolf",
       "kind": "form",
@@ -48674,6 +49511,44 @@
       "needs_art": false
     },
     {
+      "id": "form_th_table_candle",
+      "name": "Charm of the Candle at the Table",
+      "kind": "form",
+      "price": 3130000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Candle at the Table.",
+      "effect": {
+        "form_id": "form_th_table_candle",
+        "form_name": "Candle at the Table",
+        "sprite": "assets/creatures/th_table_candle.png",
+        "worn_by": [
+          "Candle at the Table"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_table_candle",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_thane",
+      "name": "Charm of the Thane Out of Bed",
+      "kind": "form",
+      "price": 2950000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Thane Out of Bed.",
+      "effect": {
+        "form_id": "form_th_thane",
+        "form_name": "Thane Out of Bed",
+        "sprite": "assets/creatures/th_thane.png",
+        "worn_by": [
+          "Thane Out of Bed"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_th_thane",
+      "needs_art": false
+    },
+    {
       "id": "form_th_thunder_ram",
       "name": "Charm of the Fell Ram",
       "kind": "form",
@@ -48710,6 +49585,25 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_th_walking_birch",
+      "needs_art": false
+    },
+    {
+      "id": "form_th_walking_cinder",
+      "name": "Charm of the Walking Cinder",
+      "kind": "form",
+      "price": 3360000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Walking Cinder.",
+      "effect": {
+        "form_id": "form_th_walking_cinder",
+        "form_name": "Walking Cinder",
+        "sprite": "assets/creatures/th_walking_cinder.png",
+        "worn_by": [
+          "Walking Cinder"
+        ]
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_th_walking_cinder",
       "needs_art": false
     },
     {
