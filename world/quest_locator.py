@@ -91,6 +91,14 @@ def build_index(zones=None):
 _ZONE_INDEX = (None, None)     # (id(zones), index)
 
 
+def everywhere():
+    """The index with nothing but the encounter tables in it, made once."""
+    global _INDEX
+    if _INDEX is None:
+        _INDEX = build_index()
+    return _INDEX
+
+
 def locate(creature, zones=None):
     """Human-readable 'where to find' strings for a creature (best first, deduped)."""
     global _INDEX, _ZONE_INDEX

@@ -154,13 +154,20 @@ def _pct(member, key):
     return float(getattr(member, key, 0) or 0)
 
 
+def _uses_mana(member):
+    from combat.abilities import ResourceType, get_class_resource
+    return get_class_resource(getattr(member, "char_class", None)) == ResourceType.MANA
+
+
 def stat_tooltip(member, stat_id):
     """[(text, kind)] for one row of the sheet; kind is title / body / good / dim."""
     if stat_id in ("strength", "agility", "stamina", "intellect", "spirit"):
         label = stat_id.title()
         lines = _gives_lines(member, stat_id, label)
-        if getattr(member, "char_class", None) == "Tideweaver" and stat_id in ("intellect", "spirit"):      # the one class that's different (Kyle, 27 Dec 2026: "Why is each class not uniform?")
-            lines.append(("A Tideweaver's spell power and spell crit come from Spirit. Every other class gets them from Intellect.", "dim"))
+        # a caster's other stat says where the power comes from, every class the same way (Kyle, 27 Dec 2026: "so we dont need to say "every other class"")
+        cls = str(getattr(member, "char_class", ""))
+        if stat_id == ("intellect" if cls == "Tideweaver" else "spirit") and _uses_mana(member):
+            lines.append((f"{'An' if cls[:1] in 'AEIOU' else 'A'} {cls}'s spell power and spell crit come from {'Spirit' if cls == 'Tideweaver' else 'Intellect'}.", "dim"))
         return lines
     if stat_id in ("health", "mana"):
         return [(f"{stat_id.title()} {int(round(_pct(member, stat_id))):,}", "title"),

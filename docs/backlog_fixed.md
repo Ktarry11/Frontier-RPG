@@ -19,6 +19,8 @@ Secrets stay counts and names only here too.
 | "when i killed a rare in the starting zone Diego commented that we completed a full dungeon" | `world/conversations.on_fight_won` took any boss at all for a dungeon. It's a dungeon's last boss now | the same |
 | "i cant see my level" | A title took the level's place on the hero's frame. It has a line of its own now (`ui/unit_frame.py`) | |
 | "why do only some of these have hover over effects to show what each stat gives? like i have 15 sp, how?" | Every row of the character sheet has one: what it does, then what gives it, measured (`ui/stat_tooltips.py`). They'd only been joined up on the Party screen | `tools/qa_sheet_tooltips.py` |
+| "anyway we can click the blue thing and it shows where the subzone is? im lazy" | Any line in the journal that says where something is opens the map on it, with the place lit up, and shutting the map goes back to the journal. A boss on a dungeon's lower floor shows the way in from outside (`world/quest_spots.py`) | `tools/qa_quest_map_links.py` |
+| "Why is each class not uniform?" | They are, but for the Tideweaver's Spirit, which was Kyle's own choice (20 Dec). The stat cards say where a class's spell power comes from | `tools/qa_stat_tooltips.py` |
 | "we should have how many outtings are left on this page and also their mood" | Mood and Outings are at the top of the Party screen's Relationships tab | `tools/qa_party_screen_tabs.py` |
 
 ## 27 Dec 2026 (a recruit's Gear screen)

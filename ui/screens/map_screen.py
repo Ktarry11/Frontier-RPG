@@ -7,6 +7,8 @@ portals, subzone regions and points of interest marked. Zones are up to
 renders, so without this there was no way to see the shape of a zone or
 where its exits were.
 """
+import math
+
 import pygame
 from ui import kit
 from config import SCREEN_WIDTH, SCREEN_HEIGHT
@@ -111,6 +113,7 @@ class MapScreen(BaseScreen):
         self.world_mode = False
         self.browse = None              # a neighbour's map being looked at instead of the current zone's
         self._next_rects = []           # (rect, zone) for this frame's arrows
+        self.looking = None             # what the journal asked to be shown (world/quest_spots.look_at)
 
         # Cached render of the terrain. Rebuilding a 200x160 map every frame
         # is wasteful when it only changes on zone transition, so the surface
@@ -234,6 +237,43 @@ class MapScreen(BaseScreen):
                 rect.y + int(ty / tilemap.height * rect.height))
 
     # ------------------------------------------------------------------
+    # SHOWN FROM THE JOURNAL (Kyle, 27 Dec 2026: "anyway we can click the blue thing and it shows where the subzone is? im lazy")
+    def look_for(self, spots):
+        """Open on spots["zone"] with the named places lit up. Shutting the map goes back to the journal."""
+        self.looking, self.world_mode, self.browse = spots, False, spots["zone"]
+        self.state_manager.transition_to(GameState.MAP)
+
+    def _shut(self):
+        self.world_mode, self.browse = False, None
+        was, self.looking = self.looking, None
+        self.state_manager.transition_to(GameState.QUEST_JOURNAL if was else GameState.OVERWORLD)
+
+    def _draw_looking(self, screen, zone, rect):
+        look = self.looking
+        if not look or look["zone"] != zone:
+            return
+        tilemap = self._zone_manager().zones[zone]["tilemap"]
+        beat = .5 + .5 * math.sin(pygame.time.get_ticks() / 260)
+        glow = pygame.Surface(screen.get_size(), pygame.SRCALPHA)
+        for sz in tilemap.subzones:
+            if sz["name"] in look["names"]:
+                a, b = self._tile_to_screen(tilemap, rect, sz["x"], sz["y"]), self._tile_to_screen(tilemap, rect, sz["x"] + sz["w"], sz["y"] + sz["h"])
+                r = pygame.Rect(a, (max(6, b[0] - a[0]), max(6, b[1] - a[1])))
+                pygame.draw.rect(glow, (255, 214, 90, int(46 + 60 * beat)), r, border_radius=6)
+                pygame.draw.rect(glow, (255, 232, 150, 235), r, 3, border_radius=6)
+        for x, y in look["doors"]:
+            c = self._tile_to_screen(tilemap, rect, x + .5, y + .5)
+            pygame.draw.circle(glow, (255, 214, 90, int(60 + 60 * beat)), c, int(16 + 8 * beat))
+            pygame.draw.circle(glow, (255, 236, 160, 240), c, int(16 + 8 * beat), 3)
+        screen.blit(glow, (0, 0))
+        words = look["words"] if look["names"] or look["doors"] else look["words"] + ". They're anywhere in the open."
+        font = self.renderer.bold(16)
+        w = font.size(words)[0]
+        band = pygame.Rect(rect.centerx - w // 2 - 16, rect.y + 8, w + 32, 32)
+        band.clamp_ip(screen.get_rect())
+        pygame.draw.rect(screen, (24, 20, 14), band, border_radius=6)
+        pygame.draw.rect(screen, (222, 184, 96), band, 2, border_radius=6)
+        self.renderer.draw_text_shadow(screen, words, (band.x + 16, band.y + 6), font, color=(255, 236, 190))
 
     # THE WORLD MAPS (Kyle, 2 Dec 2026): one per continent, behind the World button or Tab (ui/world_map_view.py)
     def _world(self):
@@ -254,9 +294,7 @@ class MapScreen(BaseScreen):
             if event.key == pygame.K_BACKSPACE and self.browse and not world:
                 self.browse = None
             elif event.key in (pygame.K_ESCAPE, pygame.K_m):
-                self.world_mode = False
-                self.browse = None
-                self.state_manager.transition_to(GameState.OVERWORLD)
+                self._shut()
             elif event.key == pygame.K_TAB:
                 self._toggle_world()
             elif world and event.key in (pygame.K_LEFT, pygame.K_RIGHT):
@@ -269,9 +307,7 @@ class MapScreen(BaseScreen):
                     and self._back_button.collidepoint(event.pos):
                 self.browse = None
             elif self.close_button.collidepoint(event.pos):
-                self.world_mode = False
-                self.browse = None
-                self.state_manager.transition_to(GameState.OVERWORLD)
+                self._shut()
             elif self.world_button.collidepoint(event.pos):
                 self._toggle_world()
             elif world:
@@ -344,6 +380,7 @@ class MapScreen(BaseScreen):
             self._render_zone(screen)
             if zm and zm.current_zone:
                 self._draw_next(screen, here, self._map_rect(zm.current_zone))
+                self._draw_looking(screen, here, self._map_rect(zm.current_zone))
         self._draw_world_button(screen)
 
     # ------------------------------------------------------------------
@@ -452,6 +489,7 @@ class MapScreen(BaseScreen):
         screen.blit(pygame.transform.smoothscale(cache[key], rect.size), rect.topleft)
         kit.gilt(screen, rect)
         self._draw_next(screen, name, rect)
+        self._draw_looking(screen, name, rect)
 
         self.renderer.draw_button(screen, self.close_button, "Close")
         self._back_button = pygame.Rect(SCREEN_WIDTH - 260, 70, 240, 34)

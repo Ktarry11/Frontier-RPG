@@ -142,6 +142,11 @@ class QuestJournalScreen(BaseScreen, _book.Leaves):
                 self._turn_to(tab)
                 return
         quest = self.quest_mgr.quests.get(self.selected_quest_id) if self.active_tab != "reputation" else None
+        if quest is not None:
+            hit = next(((o,) for r, o in getattr(self, "_map_links", ()) if r.collidepoint(pos)), None)
+            if hit:
+                self._open_map(quest, hit[0])
+                return
         if quest is not None and quest.status in (QuestStatus.ACTIVE, QuestStatus.READY_TO_TURN_IN):
             if self.abandon_confirm_pending:
                 if self.abandon_yes_button.collidepoint(pos):
@@ -396,6 +401,32 @@ class QuestJournalScreen(BaseScreen, _book.Leaves):
             parts.append(f"{o.progress}/{o.count} {label}")
         return "  |  ".join(parts) if parts else "In progress"
 
+    def _shows_on_map(self, screen, view, objective, words, x, y, wide, **ink):
+        """A line that says where: click it, and the map opens with the place lit up (Kyle, 27 Dec 2026: "anyway we can click the blue thing and it shows where the
+        subzone is? im lazy"). It has a line under it, so that you can tell."""
+        size, step = ink.get("size", 14), ink.get("step") or ink.get("size", 14) + 5
+        end = self._para(screen, words, x, y, wide, **ink)
+        r = pygame.Rect(x - 4, y - 2, wide + 8, end - y + 2).clip(view)
+        kind = objective.objective_type if objective is not None else None
+        if r.h > 6 and kind not in (ObjectiveType.CRAFT, ObjectiveType.STEPS) and "callboard" not in words:
+            font = self.renderer.bold(size) if ink.get("bold") else self.renderer._get_font(font_size=size)
+            for n, line in enumerate(self.renderer.wrap_text(words, wide, font_size=size)):
+                yy = y + step * n + size + 4
+                if view.top < yy < view.bottom:
+                    pygame.draw.line(screen, ink["colour"], (x, yy), (x + font.size(line)[0], yy))
+            if r.collidepoint(pygame.mouse.get_pos()):
+                self._wash(screen, r, 34)
+            self._map_links.append((r, objective))
+        return end
+
+    def _open_map(self, quest, objective):
+        from world.quest_spots import look_at
+        spots = look_at(self.state_manager.zone_manager, quest, objective)
+        if spots is None:
+            self.notice = "It isn't on any map that you've got."
+            return
+        self.state_manager.states[GameState.MAP].look_for(spots)
+
     def _where_to_find(self, objective):
         """Quest helper: 'where do I find this' line for a kill/explore objective, or ''."""
         from world.quest_locator import locate
@@ -480,11 +511,12 @@ class QuestJournalScreen(BaseScreen, _book.Leaves):
         _book.rule(screen, R.x, R.right, R.y + 32)
         foot = 50 if live else 0
         view = pygame.Rect(R.x, R.y + 42, R.width - 12, R.height - 42 - foot)
+        self._map_links = []
 
         def body(y):
             y = self._para(screen, quest.description, R.x + 4, y, view.width - 10, colour=INK_SOFT) + 8
             if quest.status == QuestStatus.READY_TO_TURN_IN:
-                y = self._para(screen, self._hand_in(quest), R.x + 4, y, view.width - 10, colour=INK_RED, bold=True) + 8
+                y = self._shows_on_map(screen, view, None, self._hand_in(quest), R.x + 4, y, view.width - 10, colour=INK_RED, bold=True) + 8
             todo = [o for o in quest.objectives if o.objective_type != ObjectiveType.STORY]
             if todo:
                 self._pen(screen, "What to do", (R.x + 4, y), size=16, bold=True)
@@ -505,7 +537,7 @@ class QuestJournalScreen(BaseScreen, _book.Leaves):
                 if not ticked:
                     where = self._where_to_find(o)
                     if where:
-                        y = self._para(screen, where, R.x + 30, y, view.width - 40, size=13, colour=INK_BLUE, step=17) + 3
+                        y = self._shows_on_map(screen, view, o, where, R.x + 30, y, view.width - 40, size=13, colour=INK_BLUE, step=17) + 3
                 y += 3
             return self._render_rewards(screen, quest, y + 8, view.width)
         self._leaf_scroll(screen, "right", view, body)
