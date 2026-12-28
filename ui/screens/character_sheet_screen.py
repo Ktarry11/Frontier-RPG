@@ -54,6 +54,28 @@ class CharacterSheetScreen(BaseScreen, _book.Leaves):
         #: can change anything: Skills, Talents, Prestige and the loadouts aren't offered.
         self.view_only = False
         self.member_rects = []         # (rect, character) for the look-only party buttons
+        #: WHOSE BOOK IT IS: None for the hero, or one of the party (Kyle, 27 Dec 2026: "just give every recruit their own stat book please")
+        self.subject, self.back_to = None, GameState.OVERWORLD
+
+    def set_subject(self, character, back_to=GameState.OVERWORLD):
+        self.subject = None if character is self.state_manager.player else character
+        self.back_to = back_to
+
+    def _who(self):
+        """Whoever the book's open at. Somebody who's gone home isn't in it any more."""
+        sm = self.state_manager
+        if self.view_only or self.subject is None or self.subject not in self._crew():
+            return sm.player
+        return self.subject
+
+    def _crew(self):
+        party = self.state_manager.get_party()
+        return [m for m in list(getattr(party, "members", []) or []) + list(getattr(party, "bench", []) or []) if not getattr(m, "_coop_owner", None)]
+
+    def _turn_to(self, way):
+        crew = self._crew()
+        if len(crew) > 1 and self._who() in crew:
+            self.subject = crew[(crew.index(self._who()) + way) % len(crew)]
 
     def _view_event(self, event):
         sm = self.state_manager
@@ -82,18 +104,26 @@ class CharacterSheetScreen(BaseScreen, _book.Leaves):
             return
         if event.type == pygame.KEYDOWN:
             if event.key == pygame.K_ESCAPE:
-                self.state_manager.transition_to(GameState.OVERWORLD)
+                self.state_manager.transition_to(self.back_to)
+                return
+            if event.key in (pygame.K_LEFT, pygame.K_UP, pygame.K_RIGHT, pygame.K_DOWN, pygame.K_TAB):
+                self._turn_to(-1 if event.key in (pygame.K_LEFT, pygame.K_UP) else 1)
                 return
 
         if event.type == pygame.MOUSEBUTTONDOWN:
             mouse_pos = event.pos
-            player = self.state_manager.player
+            player = self._who()
+            for rect, member in self.member_rects:
+                if rect.collidepoint(mouse_pos):
+                    self.subject = member
+                    return
 
             if self.close_button.collidepoint(mouse_pos):
-                self.state_manager.transition_to(GameState.OVERWORLD)
+                self.state_manager.transition_to(self.back_to)
                 return
 
             if self.skills_button.collidepoint(mouse_pos):
+                self.state_manager.states[GameState.SKILLS].set_subject(player, return_state=GameState.CHARACTER_SHEET)
                 self.state_manager.transition_to(GameState.SKILLS)
                 return
 
@@ -103,8 +133,10 @@ class CharacterSheetScreen(BaseScreen, _book.Leaves):
                 talent_screen.character = player
                 # Default to first tree if available
                 if player.talent_trees:
-                    first_tree_id = list(player.talent_trees.keys())[0]
+                    locked = getattr(player, "locked_spec", None)
+                    first_tree_id = locked if locked in player.talent_trees else list(player.talent_trees.keys())[0]
                     talent_screen.set_current_tree(first_tree_id)
+                talent_screen.return_state = GameState.CHARACTER_SHEET
                 self.state_manager.transition_to(GameState.TALENTS)
                 return
 
@@ -168,7 +200,7 @@ class CharacterSheetScreen(BaseScreen, _book.Leaves):
     def render(self, screen):
         """Draw character sheet."""
         from ui.screens.skills_screen import LEATHER
-        player = self.state_manager.player
+        player = self._who()
         stats = player.get_stat_sheet()
         desk = _bd.picture("menu_armoury")
         if desk is not None:
@@ -194,11 +226,40 @@ class CharacterSheetScreen(BaseScreen, _book.Leaves):
         self._how_leaf(screen, book.right, player, stats)
         if not kit.seal(screen, self.close_button):
             self.renderer.draw_button(screen, self.close_button, "X")
+        if not self.view_only:
+            self._faces(screen, player, mouse)
         self._draw_stat_tooltip(screen, player, mouse)
+
+    def _faces(self, screen, player, mouse):
+        """Everybody who's with you, down the side under the ribbons: a click turns the book to them."""
+        from ui.class_portrait import get_class_icon
+        from ui.recruit_portrait import get_recruit_face
+        crew, self.member_rects = self._crew(), []
+        if len(crew) < 2:
+            return
+        x, y, size = RIBBONS.x + 22, RIBBONS.y + 212, 50
+        for k, m in enumerate(crew[:12]):
+            r = pygame.Rect(x + (k % 2) * (size + 8), y + (k // 2) * (size + 8), size, size)
+            on, hot = m is player, r.collidepoint(mouse)
+            pygame.draw.rect(screen, (22, 18, 18), r.inflate(4, 4), border_radius=6)
+            face = get_recruit_face(getattr(m, "recruit_id", None), size) or get_class_icon(m.char_class, size)
+            if face is not None:
+                face = pygame.transform.smoothscale(face, (size, size))
+                face.set_alpha(255 if on or hot else 150)
+                screen.blit(face, r)
+            pygame.draw.rect(screen, (232, 196, 112) if on else (190, 160, 110) if hot else (92, 72, 52), r.inflate(4, 4), 2, border_radius=6)
+            self.member_rects.append((r, m))
+        name = next((m.name for r, m in self.member_rects if r.collidepoint(mouse)), None)
+        if name:
+            w = self.renderer.bold(14).size(name)[0] + 16
+            at = pygame.Rect(max(4, min(mouse[0] - w, SCREEN_WIDTH - w - 6)), mouse[1] - 30, w, 24)
+            pygame.draw.rect(screen, (24, 20, 22), at, border_radius=5)
+            pygame.draw.rect(screen, (150, 120, 76), at, 1, border_radius=5)
+            self.renderer.draw_text_shadow(screen, name, (at.x + 8, at.y + 4), self.renderer.bold(14), color=(244, 230, 196))
 
     def _who_leaf(self, screen, L, player, stats):
         shown = stats["name"]
-        if not self.view_only:
+        if not self.view_only and player is self.state_manager.player:
             try:                                                # a Collection title is the leader's alone
                 from world.travel_manager import get_travel_manager
                 from world.collection import titled_name

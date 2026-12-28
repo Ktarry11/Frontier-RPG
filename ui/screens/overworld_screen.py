@@ -368,6 +368,7 @@ class OverworldScreen(BaseScreen):
                 self._open_inventory()
                 return
             if event.key == pygame.K_c:
+                self.state_manager.states[GameState.CHARACTER_SHEET].set_subject(None)          # yours, whoever's was open last
                 self.state_manager.transition_to(GameState.CHARACTER_SHEET)
                 return
 
@@ -1736,6 +1737,7 @@ class OverworldScreen(BaseScreen):
             if not rect.collidepoint(mouse_pos):
                 continue
             if action == "character":
+                self.state_manager.states[GameState.CHARACTER_SHEET].set_subject(None)          # yours, whoever's was open last
                 self.state_manager.transition_to(GameState.CHARACTER_SHEET)
             elif action == "inventory":
                 self._open_inventory()
