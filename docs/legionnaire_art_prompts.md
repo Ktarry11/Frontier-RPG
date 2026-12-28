@@ -1,11 +1,12 @@
 # Legionnaire art prompts (asked for on 28 Dec 2026)
 
-**All seven are painted and in the game (28 Dec 2026).** `tools/slice_legionnaire_art.py` cuts them by the ids under each prompt. The first take on the class icon, the helmet, is the one in use.
+**LG1 to LG7 are painted and in the game (28 Dec 2026).** `tools/slice_legionnaire_art.py` cuts them by the ids under each prompt. The first take on the class icon, the helmet, is the one in use.
 
 - **LG1 to LG4:** 144 icons, 36 a sheet. All 54 skills, all 78 talents that don't teach a skill, two takes on the class icon, the class book and its three trinkets, and six status pictures.
 - **LG5:** the two armor sets, fourteen pieces.
 - **LG6:** the stamp in the spellbook.
 - **LG7:** the helmet in the Constellation.
+- **LG8:** the background behind his talents (not painted yet).
 
 **Pictures to attach:** LG1 to LG4 take "Reference icons", LG5 takes "Reference armor", and LG6 and LG7 say theirs under the prompt. 
 
@@ -114,3 +115,17 @@ Generate ONE image, 1024x1024. A pure flat black background (#000000) and one fi
 ```
 
 Attach: "Reference constellation shape" and "Reference constellation style". Goes in as `assets/ui/sky/fig_legionnaire.png`.
+
+---
+
+## SHEET LG8: the talent background (paste this whole block)
+
+```
+Generate ONE image, 1536x864, a wide 16:9 painted game background of a place, with nobody in it. Match the attached reference backgrounds exactly in style: detailed painterly pixel-art fantasy scenery, warm firelight against a dark sky, the same level of detail, the same eye-level view and the same open floor in the foreground.
+
+The place: an old paved military road crossing a high, windswept moor at dusk, where a small legion has made its camp. Nine tall battered iron shields are planted upright in the ground in a wide half circle round a big low campfire, and every shield is full of old dents that glow with warm amber light from inside. The paving stones in the middle are cracked outward in rings, as if something enormous once hit the road there, and faint amber light shows deep in the cracks. On the far left, a rack of spears, a two-handed axe leaning on a stone milestone with no writing on it, and a dark red banner with no emblem, torn and moving in the wind. On the far right, a patched canvas tent with a lantern, a stack of plate armour, and a dented helmet with a red crest resting on a barrel. Behind it all the road runs on to the horizon under heavy storm clouds, with one long break of orange sunset light.
+
+Keep the middle of the picture calm and fairly dark, because a panel sits over it, and put the most interesting things along the top and at the two sides. No people, no animals, no text, no letters or numbers, no logos, no UI and no border.
+```
+
+Attach: "Reference talent backgrounds". Goes in as `assets/ui/backgrounds/class_legion.jpg` (1280x720).

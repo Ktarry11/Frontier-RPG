@@ -45,6 +45,7 @@ FALLBACK = {
     "class_shadow": "menu_armoury", "class_holy": "menu_armoury", "class_elements": "wilds",
     "class_fel": "class_shadow", "class_blood": "class_shadow", "class_stars": "class_arcane",
     "class_fire": "class_arcane", "class_lodge": "class_martial", "class_hex": "class_nature",
+    "class_legion": "class_martial",
 }
 #: which trade's station each profession stands at
 TRADE_STATION = {
@@ -105,6 +106,8 @@ CLASS_FAMILY = {
     "class_hex": ("witch_doctor", "venomancer"),
     # the Leviathan's Grotto (Kyle's painting, 21 Dec 2026)
     "class_tide": ("tideweaver",),
+    # the Nine Shields (the prompt's LG8 in docs/legionnaire_art_prompts.md); the training yard until it's painted
+    "class_legion": ("legionnaire",),
 }
 _CLASS_BG = {c: k for k, cs in CLASS_FAMILY.items() for c in cs}
 #: recruit talks move about, so a heart-to-heart isn't always at the same table
