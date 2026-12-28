@@ -845,7 +845,7 @@ _T = {
     "brew": ["ip_apothecary", "ip_potion_shelf", "ip_cauldron"],
     "rune": ["ip_rune_altar", "ip_rune_stones", "ip_bookcase"],
 }
-CLASS_TOUCH = {"Warrior": "arms", "Guardian": "arms", "Barbarian": "hunt", "Knight of Xoroth": "dark",
+CLASS_TOUCH = {"Warrior": "arms", "Guardian": "arms", "Legionnaire": "arms", "Barbarian": "hunt", "Knight of Xoroth": "dark",
                "Paladin": "holy", "Templar": "holy", "Priest": "holy", "Sun Cleric": "holy",
                "Mage": "arcane", "Chronomancer": "arcane", "Pyromancer": "arcane", "Starcaller": "arcane",
                "Stormbringer": "arcane", "Druid": "wild", "Shaman": "wild", "Primalist": "wild",

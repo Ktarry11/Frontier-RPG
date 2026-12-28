@@ -351,11 +351,13 @@ def class_passives_for(character):
 def _filled(text, character):
     """The numbers in a passive's words come from the code that uses them, so the two can't drift apart (Kyle, 23 Dec: "Also values. Like what %
     increase?"). {blood} is what this character is healed for each turn right now."""
-    from combat import tide as T
+    from combat import force as F, tide as T
     whole = {"blood": getattr(character, "leviathans_blood_health", 0), "armor": T.SWOLLEN_ARMOR_PCT, "armor_max": T.SWOLLEN_ARMOR_PCT * T.SWOLLEN_MAX_TURNS,
              "regen": T.SWOLLEN_REGEN_CUT * 100, "regen_max": T.SWOLLEN_REGEN_CUT * T.SWOLLEN_MAX_TURNS * 100, "shell": T.BARNACLE_SHELL_PER * 100,
              "barnacles": T.BARNACLES_MAX, "spring": T.FULL_SPRING_GROWTH, "currents": T.CURRENTS_TO_RISE, "push": T.PUSH,
              "stacks": T.PRESSURE_MAX, "crush": T.CRUSH_SHARE * 100, "crush_max": T.CRUSH_SHARE * T.PRESSURE_MAX * 100, "sink": T.SINK,
+             "answer_held": F.HELD_ANSWER * 100, "two_up": 100 / (1 + F.THINNER), "four_up": 100 / (1 + 3 * F.THINNER), "turned": F.TURNED * 100, "over": F.OVERFULL, "over_takes": F.OVERFULL_TAKES * 100, "armor_ap": F.ARMOR_TO_AP * 100,
+             "two": F.SWING_2H, "one": F.SWING_1H, "drain": F.DRAIN, "follow": F.FOLLOW_TURNS, "draw": F.DRAW_POWER * 100, "reach": F.REACH_SHARE * 100, "knocked": F.KNOCKED, "ground": F.GROUND_TURNS,
              "swell": T.SWELL_STEP * 100, "swell_max": T.SWELL_STEP * T.SWELL_MAX * 100, "waves": T.SWELL_MAX}
     return text.format(**{k: f"{round(v):d}" for k, v in whole.items()})
 

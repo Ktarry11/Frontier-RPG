@@ -39,7 +39,7 @@ YIELD = dict(RAW, **{k: {out: n} for k, (_in, out, n) in PROCESS.items()})
 WORKED = 1.5
 #: which kinds of work each class leans towards, best first (anything else takes whatever's left)
 FITS = {
-    "Warrior": ["smithy", "quarry", "mine"], "Paladin": ["smithy"], "Guardian": ["smithy", "quarry", "mine"],
+    "Warrior": ["smithy", "quarry", "mine"], "Paladin": ["smithy"], "Guardian": ["smithy", "quarry", "mine"], "Legionnaire": ["smithy", "quarry", "mine"],
     "Templar": ["smithy"], "Knight of Xoroth": ["smithy"], "Barbarian": ["quarry", "sawmill", "woodcutter"],
     "Primalist": ["quarry", "farm", "mine"], "Shaman": ["farm", "dock"], "Druid": ["farm"], "Hunter": ["sawmill", "farm", "woodcutter"],
     "Ranger": ["sawmill", "woodcutter"], "Rogue": ["dock"], "Tinker": ["smithy", "sawmill"], "Stormbringer": ["dock"],

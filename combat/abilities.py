@@ -124,6 +124,7 @@ class ResourceType(Enum):
     ARCHERY_POINTS = "archery_points"  # Ranger: banks toward a payoff
     SOLAR_POWER = "solar_power"     # Sun Cleric: builds from spells, unleashed at threshold
     VITALITY = "vitality"           # Bloodmage: HP spent as a resource alongside Rage
+    FORCE = "force"                 # Legionnaire: 0-100, filled a different way by each spec (combat/force.py)
     TIDE = "tide"                   # Tideweaver: 0-5, rises a different way for each spec, back to 0 after a fight
     SCRAP = "scrap"                 # Tinker: salvage banked by Makeshift Dynamite and
                                      # friends, spent to enter and sustain Mechsuit
@@ -182,6 +183,8 @@ def combo_points(value):
 CLASS_RESOURCE_MAP = {
     # Original 9
     "Warrior": (ResourceType.RAGE, None),
+    # Class 32 (Kyle and a friend, 28 Dec 2026): one bar, Force, for all three specs (combat/force.py)
+    "Legionnaire": (ResourceType.FORCE, None),
     # Combo points added 5 Nov 2026 on Kyle's call. They were missing
     # entirely - the Rogue was Energy-only - and 13 of the 83 real WotLK
     # Rogue talents are written in terms of them (Relentless Strikes, Seal
@@ -2352,6 +2355,10 @@ class Ability:
         if (getattr(self, "_empower_active", None) or {}).get("crit"):
             crit_chance += 100.0
 
+        if getattr(caster, "char_class", None) == "Legionnaire" and school != "healing":
+            from combat import force as _force
+            crit_chance += _force.crit_bonus(caster, self, target)
+
         weaver = getattr(caster, "char_class", None) == "Tideweaver" and school != "healing"
         if weaver:
             from combat import tide as _tide
@@ -3191,6 +3198,13 @@ class Ability:
         if in_combat and getattr(self, "tide", None) and getattr(caster, "char_class", None) == "Tideweaver":
             from combat.tide import gate as _tide_gate
             _ok, _why = _tide_gate(caster, self)
+            if not _ok:
+                return False, _why
+
+        # FORCE (Legionnaire): what spends all of it needs some of it (combat/force.py)
+        if in_combat and getattr(caster, "char_class", None) == "Legionnaire":
+            from combat.force import gate as _force_gate
+            _ok, _why = _force_gate(caster, self)
             if not _ok:
                 return False, _why
 
@@ -6832,6 +6846,12 @@ def cast_speed_value(v):
 def _tide_power(ability, caster, school, recipient):
     """The Tideweaver's tide on this cast (combat/tide.power): a break's barnacles, Pressure or swell, High Water's
     height, Tempest's flood and ebb. 1.0 for everyone else."""
+    if getattr(caster, "char_class", None) == "Legionnaire":
+        try:
+            from combat.force import power as _force_power
+            return _force_power(caster, ability, school, recipient)
+        except Exception:                                       # noqa: BLE001
+            return 1.0
     if getattr(caster, "char_class", None) != "Tideweaver":
         return 1.0
     try:

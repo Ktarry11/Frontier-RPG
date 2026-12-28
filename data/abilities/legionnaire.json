@@ -1,0 +1,2242 @@
+{
+  "class": "Legionnaire",
+  "_source_note": "Class 32 (28 Dec 2026). Built by tools/build_legionnaire.py from claude/legionnaire_design.md; combat/force.py is what Force does.",
+  "abilities": [
+    {
+      "ability_id": "legionnaire_attack",
+      "name": "Attack",
+      "resource_type": "force",
+      "cooldown": 0,
+      "effect_type": "damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Swings your weapon at an enemy. Builds 8 Force.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 1,
+          "cost": 0,
+          "effect_value": 0
+        }
+      ],
+      "icon_id": "ability_attack",
+      "target_type": "enemy",
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_attack (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_shield_rap",
+      "name": "Shield Rap",
+      "resource_type": "force",
+      "cooldown": 0,
+      "effect_type": "damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Deals Physical damage and builds 14 Force. A Ravager builds more, by what's in his hands.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 1,
+          "cost": 0,
+          "effect_value": 40
+        },
+        {
+          "rank": 2,
+          "level_req": 6,
+          "cost": 0,
+          "effect_value": 51
+        },
+        {
+          "rank": 3,
+          "level_req": 12,
+          "cost": 0,
+          "effect_value": 62
+        },
+        {
+          "rank": 4,
+          "level_req": 18,
+          "cost": 0,
+          "effect_value": 73
+        },
+        {
+          "rank": 5,
+          "level_req": 24,
+          "cost": 0,
+          "effect_value": 84
+        },
+        {
+          "rank": 6,
+          "level_req": 32,
+          "cost": 0,
+          "effect_value": 95
+        },
+        {
+          "rank": 7,
+          "level_req": 40,
+          "cost": 0,
+          "effect_value": 106
+        },
+        {
+          "rank": 8,
+          "level_req": 48,
+          "cost": 0,
+          "effect_value": 117
+        },
+        {
+          "rank": 9,
+          "level_req": 56,
+          "cost": 0,
+          "effect_value": 128
+        }
+      ],
+      "target_type": "enemy",
+      "cast_speed": "medium",
+      "threat_mult": 1.3,
+      "icon_id": "legionnaire_shield_rap",
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from guardian_heavy_blow (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_grit_your_teeth",
+      "name": "Grit Your Teeth",
+      "resource_type": "force",
+      "cooldown": 6,
+      "effect_type": "buff",
+      "duration": 2,
+      "stat_mods": {
+        "damage_taken_pct": -0.2
+      },
+      "description": "You take 20% less damage for 2 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 2,
+          "cost": 0,
+          "effect_value": 0
+        }
+      ],
+      "target_type": "self",
+      "buff_scope": "combat",
+      "cast_speed": "medium",
+      "icon_id": "legionnaire_grit_your_teeth",
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from guardian_raise_shield (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_borrowed_blow",
+      "name": "Borrowed Blow",
+      "resource_type": "force",
+      "cooldown": 3,
+      "effect_type": "damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Deals Physical damage, up to 50% more the harder you were last hit in this fight.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 4,
+          "cost": 5,
+          "effect_value": 56
+        },
+        {
+          "rank": 2,
+          "level_req": 18,
+          "cost": 5,
+          "effect_value": 70
+        },
+        {
+          "rank": 3,
+          "level_req": 27,
+          "cost": 5,
+          "effect_value": 89
+        },
+        {
+          "rank": 4,
+          "level_req": 37,
+          "cost": 5,
+          "effect_value": 107
+        },
+        {
+          "rank": 5,
+          "level_req": 47,
+          "cost": 5,
+          "effect_value": 123
+        },
+        {
+          "rank": 6,
+          "level_req": 58,
+          "cost": 5,
+          "effect_value": 140
+        }
+      ],
+      "cast_speed": "medium",
+      "icon_id": "legionnaire_borrowed_blow",
+      "target_type": "enemy",
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_overpower (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_share_the_weight",
+      "name": "Share the Weight",
+      "resource_type": "force",
+      "cooldown": 0,
+      "effect_type": "buff",
+      "duration": 0,
+      "stat_mods": {
+        "damage_taken_pct": -0.03
+      },
+      "description": "The whole party takes 3% less damage.",
+      "target_type": "party",
+      "buff_scope": "raid",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 6,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "medium",
+      "icon_id": "legionnaire_share_the_weight",
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_commanding_shout (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_stop_that",
+      "name": "Stop That",
+      "resource_type": "force",
+      "cooldown": 4,
+      "effect_type": "debuff",
+      "duration": 1,
+      "stat_mods": {
+        "hit_chance_spell": -70
+      },
+      "description": "Interrupts an enemy caster and stops them casting for 1 turn.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 8,
+          "cost": 10,
+          "effect_value": 100
+        }
+      ],
+      "is_instant": true,
+      "is_stun": true,
+      "buff_scope": "combat",
+      "icon_id": "legionnaire_stop_that",
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_pummel (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_knock_the_wind_out",
+      "name": "Knock the Wind Out",
+      "resource_type": "force",
+      "cooldown": 5,
+      "effect_type": "debuff",
+      "duration": 1,
+      "stat_mods": {},
+      "description": "Stuns an enemy for 1 turn.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 12,
+          "cost": 20,
+          "effect_value": 50
+        },
+        {
+          "rank": 2,
+          "level_req": 26,
+          "cost": 20,
+          "effect_value": 74
+        },
+        {
+          "rank": 3,
+          "level_req": 44,
+          "cost": 20,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "is_stun": true,
+      "cast_speed": "medium",
+      "icon_id": "legionnaire_knock_the_wind_out",
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from paladin_hammer_of_justice (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_walk_it_off",
+      "name": "Walk It Off",
+      "resource_type": "force",
+      "cooldown": 7,
+      "effect_type": "heal",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Heals you.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 14,
+          "cost": 30,
+          "effect_value": 224
+        },
+        {
+          "rank": 2,
+          "level_req": 26,
+          "cost": 30,
+          "effect_value": 258
+        },
+        {
+          "rank": 3,
+          "level_req": 34,
+          "cost": 30,
+          "effect_value": 297
+        },
+        {
+          "rank": 4,
+          "level_req": 42,
+          "cost": 30,
+          "effect_value": 337
+        },
+        {
+          "rank": 5,
+          "level_req": 50,
+          "cost": 30,
+          "effect_value": 376
+        },
+        {
+          "rank": 6,
+          "level_req": 58,
+          "cost": 30,
+          "effect_value": 416
+        }
+      ],
+      "target_type": "self",
+      "cast_speed": "medium",
+      "icon_id": "legionnaire_walk_it_off",
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from guardian_lionheart (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_let_it_settle",
+      "name": "Let It Settle",
+      "resource_type": "force",
+      "cooldown": 4,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {},
+      "description": "Uses all your Force, at least 20. Shields you, absorbing damage, more for each point you used.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 16,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "self",
+      "absorb_pct_max_health": 0.16,
+      "buff_scope": "combat",
+      "cast_speed": "medium",
+      "icon_id": "legionnaire_let_it_settle",
+      "is_instant": true,
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from knight_of_xoroth_black_shield (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_bad_footing",
+      "name": "Bad Footing",
+      "resource_type": "force",
+      "cooldown": 0,
+      "effect_type": "debuff",
+      "duration": 4,
+      "stat_mods": {
+        "damage_dealt_pct": -4
+      },
+      "description": "The enemy deals 4% less damage for 4 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 18,
+          "cost": 10,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "cast_speed": "medium",
+      "icon_id": "legionnaire_bad_footing",
+      "target_type": "enemy",
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_demoralizing_shout (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_up_you_come",
+      "name": "Up You Come",
+      "resource_type": "force",
+      "cooldown": 6,
+      "effect_type": "buff",
+      "duration": 1,
+      "stat_mods": {
+        "cc_immune": 1
+      },
+      "description": "Frees an ally from a stun, and they can't be stunned again for 1 turn.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 20,
+          "cost": 10,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "ally",
+      "is_instant": true,
+      "buff_scope": "combat",
+      "icon_id": "legionnaire_up_you_come",
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from druid_barkskin (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_get_behind_me",
+      "name": "Get Behind Me",
+      "resource_type": "force",
+      "cooldown": 6,
+      "effect_type": "buff",
+      "duration": 2,
+      "stat_mods": {},
+      "description": "You take the next hit that's meant for one ally, within 2 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 24,
+          "cost": 10,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "ally",
+      "is_instant": true,
+      "buff_scope": "combat",
+      "icon_id": "legionnaire_get_behind_me",
+      "damage_share": {
+        "pct": 100,
+        "uses": 1
+      },
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from druid_barkskin (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_payback_stance",
+      "name": "Payback Stance",
+      "resource_type": "force",
+      "cooldown": 0,
+      "effect_type": "tank_stance",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Every enemy that hits you takes damage at once, up to 30% more the more Force you have. It's spread thinner over a crowd. You take 10% less damage, with 15% more armor and 10% more chance to block. Threat x3, damage dealt -15%. Stays on until you cast it again.",
+      "target_type": "self",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 10,
+          "cost": 0,
+          "effect_value": 0
+        }
+      ],
+      "cast_speed": "medium",
+      "icon_id": "legionnaire_payback_stance",
+      "specs": [
+        "legionnaire_requital"
+      ],
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from guardian_bulwark_stance (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_over_here",
+      "name": "Over Here",
+      "resource_type": "force",
+      "cooldown": 4,
+      "effect_type": "debuff",
+      "duration": 1,
+      "stat_mods": {
+        "taunt": 1
+      },
+      "description": "Taunt. Forces an enemy to attack you.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 10,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "enemy",
+      "buff_scope": "combat",
+      "cast_speed": "fast",
+      "is_instant": true,
+      "icon_id": "legionnaire_over_here",
+      "specs": [
+        "legionnaire_requital"
+      ],
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_taunt (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_drum_the_shield",
+      "name": "Drum the Shield",
+      "resource_type": "force",
+      "cooldown": 1,
+      "effect_type": "damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Deals Physical damage to every enemy in a row, with twice the usual threat, and builds 20 Force. If nobody's hit you since your last turn, it hits 50% harder and builds 40.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 10,
+          "cost": 0,
+          "effect_value": 30
+        },
+        {
+          "rank": 2,
+          "level_req": 18,
+          "cost": 0,
+          "effect_value": 40
+        },
+        {
+          "rank": 3,
+          "level_req": 26,
+          "cost": 0,
+          "effect_value": 49
+        },
+        {
+          "rank": 4,
+          "level_req": 36,
+          "cost": 0,
+          "effect_value": 59
+        },
+        {
+          "rank": 5,
+          "level_req": 46,
+          "cost": 0,
+          "effect_value": 70
+        },
+        {
+          "rank": 6,
+          "level_req": 56,
+          "cost": 0,
+          "effect_value": 85
+        }
+      ],
+      "target_type": "enemy_aoe",
+      "is_instant": true,
+      "cast_speed": "short",
+      "icon_id": "legionnaire_drum_the_shield",
+      "specs": [
+        "legionnaire_requital"
+      ],
+      "threat_mult": 2.0,
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from druid_swipe_bear (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_edge_of_the_shield",
+      "name": "Edge of the Shield",
+      "resource_type": "force",
+      "cooldown": 0,
+      "effect_type": "damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Deals Physical damage and causes twice the usual threat.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 10,
+          "cost": 20,
+          "effect_value": 42
+        },
+        {
+          "rank": 2,
+          "level_req": 16,
+          "cost": 20,
+          "effect_value": 50
+        },
+        {
+          "rank": 3,
+          "level_req": 22,
+          "cost": 20,
+          "effect_value": 57
+        },
+        {
+          "rank": 4,
+          "level_req": 28,
+          "cost": 20,
+          "effect_value": 65
+        },
+        {
+          "rank": 5,
+          "level_req": 34,
+          "cost": 20,
+          "effect_value": 73
+        },
+        {
+          "rank": 6,
+          "level_req": 42,
+          "cost": 20,
+          "effect_value": 83
+        },
+        {
+          "rank": 7,
+          "level_req": 50,
+          "cost": 20,
+          "effect_value": 93
+        },
+        {
+          "rank": 8,
+          "level_req": 58,
+          "cost": 20,
+          "effect_value": 103
+        }
+      ],
+      "is_instant": true,
+      "cast_speed": "medium",
+      "threat_mult": 2.0,
+      "icon_id": "legionnaire_edge_of_the_shield",
+      "specs": [
+        "legionnaire_requital"
+      ],
+      "target_type": "enemy",
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from druid_maul (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_fire_temper",
+      "name": "Fire Temper",
+      "resource_type": "force",
+      "cooldown": 2,
+      "effect_type": "buff",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Half of what you give back becomes Fire damage and leaves the enemy Scorched, burning for 3 turns. Best against a crowd.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 10,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "self",
+      "is_instant": true,
+      "buff_scope": "raid",
+      "cast_speed": "medium",
+      "icon_id": "legionnaire_fire_temper",
+      "specs": [
+        "legionnaire_requital"
+      ],
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from paladin_seal_of_righteousness (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_stone_temper",
+      "name": "Stone Temper",
+      "resource_type": "force",
+      "cooldown": 2,
+      "effect_type": "buff",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "What you give back leaves the enemy Crushed: 10% less armor for 4 turns, whoever's hitting it. Best in a long fight.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 11,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "self",
+      "is_instant": true,
+      "buff_scope": "raid",
+      "cast_speed": "medium",
+      "icon_id": "legionnaire_stone_temper",
+      "specs": [
+        "legionnaire_requital"
+      ],
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from paladin_seal_of_righteousness (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_wide_of_the_shield",
+      "name": "Wide of the Shield",
+      "resource_type": "force",
+      "cooldown": 1,
+      "effect_type": "damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Deals Physical damage to every enemy in a row, with extra threat.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 13,
+          "cost": 15,
+          "effect_value": 43
+        },
+        {
+          "rank": 2,
+          "level_req": 20,
+          "cost": 15,
+          "effect_value": 50
+        },
+        {
+          "rank": 3,
+          "level_req": 27,
+          "cost": 15,
+          "effect_value": 56
+        },
+        {
+          "rank": 4,
+          "level_req": 35,
+          "cost": 15,
+          "effect_value": 64
+        },
+        {
+          "rank": 5,
+          "level_req": 44,
+          "cost": 15,
+          "effect_value": 74
+        },
+        {
+          "rank": 6,
+          "level_req": 54,
+          "cost": 15,
+          "effect_value": 87
+        }
+      ],
+      "target_type": "enemy_aoe",
+      "cast_speed": "short",
+      "icon_id": "legionnaire_wide_of_the_shield",
+      "specs": [
+        "legionnaire_requital"
+      ],
+      "threat_mult": 1.6,
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_thunder_clap (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_frost_temper",
+      "name": "Frost Temper",
+      "resource_type": "force",
+      "cooldown": 2,
+      "effect_type": "buff",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Half of what you give back becomes Frost damage and leaves the enemy Frostbitten: it deals 8% less damage for 2 turns, and its next turn comes later. Best against one that hits hard.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 15,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "self",
+      "is_instant": true,
+      "buff_scope": "raid",
+      "cast_speed": "medium",
+      "icon_id": "legionnaire_frost_temper",
+      "specs": [
+        "legionnaire_requital"
+      ],
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from paladin_seal_of_righteousness (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_everything_you_gave_me",
+      "name": "Everything You Gave Me",
+      "resource_type": "force",
+      "cooldown": 2,
+      "effect_type": "damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Uses all your Force, at least 40. Deals Physical damage to every enemy, more for each point you used, and leaves them all with whatever your temper does.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 16,
+          "cost": 0,
+          "effect_value": 69
+        },
+        {
+          "rank": 2,
+          "level_req": 26,
+          "cost": 0,
+          "effect_value": 74
+        },
+        {
+          "rank": 3,
+          "level_req": 37,
+          "cost": 0,
+          "effect_value": 90
+        },
+        {
+          "rank": 4,
+          "level_req": 48,
+          "cost": 0,
+          "effect_value": 106
+        },
+        {
+          "rank": 5,
+          "level_req": 58,
+          "cost": 0,
+          "effect_value": 120
+        }
+      ],
+      "target_type": "all_enemies",
+      "cast_speed": "medium",
+      "icon_id": "legionnaire_everything_you_gave_me",
+      "specs": [
+        "legionnaire_requital"
+      ],
+      "threat_mult": 1.5,
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from knight_of_xoroth_warbringer (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_storm_temper",
+      "name": "Storm Temper",
+      "resource_type": "force",
+      "cooldown": 2,
+      "effect_type": "buff",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Half of what you give back becomes Nature damage and leaves the enemy Conductive, taking 5% more Nature damage. A spark jumps to 2 more enemies. Best when they're spread out.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 18,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "self",
+      "is_instant": true,
+      "buff_scope": "raid",
+      "cast_speed": "medium",
+      "icon_id": "legionnaire_storm_temper",
+      "specs": [
+        "legionnaire_requital"
+      ],
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from paladin_seal_of_righteousness (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_lean_into_it",
+      "name": "Lean Into It",
+      "resource_type": "force",
+      "cooldown": 5,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {},
+      "description": "Shields you, absorbing damage, for 3 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 20,
+          "cost": 40,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "self",
+      "absorb_pct_max_health": 0.13,
+      "buff_scope": "combat",
+      "cast_speed": "medium",
+      "icon_id": "legionnaire_lean_into_it",
+      "specs": [
+        "legionnaire_requital"
+      ],
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from knight_of_xoroth_black_shield (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_settle_up",
+      "name": "Settle Up",
+      "resource_type": "force",
+      "cooldown": 3,
+      "effect_type": "damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Deals Physical damage and uses up what your temper left. Scorched bursts, Conductive arcs to 4 more enemies, Frostbitten costs it time, and Crushed stuns it for 1 turn. A boss can't be stunned and loses less time.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 22,
+          "cost": 20,
+          "effect_value": 82
+        },
+        {
+          "rank": 2,
+          "level_req": 31,
+          "cost": 20,
+          "effect_value": 90
+        },
+        {
+          "rank": 3,
+          "level_req": 40,
+          "cost": 20,
+          "effect_value": 104
+        },
+        {
+          "rank": 4,
+          "level_req": 49,
+          "cost": 20,
+          "effect_value": 118
+        },
+        {
+          "rank": 5,
+          "level_req": 58,
+          "cost": 20,
+          "effect_value": 132
+        }
+      ],
+      "target_type": "enemy",
+      "cast_speed": "medium",
+      "icon_id": "legionnaire_settle_up",
+      "specs": [
+        "legionnaire_requital"
+      ],
+      "threat_mult": 1.5,
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from knight_of_xoroth_searing_blade (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_come_and_try_it",
+      "name": "Come and Try It",
+      "resource_type": "force",
+      "cooldown": 5,
+      "effect_type": "debuff",
+      "duration": 2,
+      "stat_mods": {
+        "taunt": 1
+      },
+      "description": "Taunt. Forces every enemy in a row to attack you. You give back 25% more for 2 turns.",
+      "target_type": "enemy_aoe",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 24,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "cast_speed": "medium",
+      "icon_id": "legionnaire_come_and_try_it",
+      "specs": [
+        "legionnaire_requital"
+      ],
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from starcaller_chosen_of_the_moon (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_take_it_all",
+      "name": "Take It All",
+      "resource_type": "force",
+      "cooldown": 8,
+      "effect_type": "buff",
+      "duration": 2,
+      "stat_mods": {
+        "damage_taken_pct": -0.1
+      },
+      "description": "For 2 turns you take 10% less damage and keep half of what does land. Your next Everything You Gave Me deals it back.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 28,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "self",
+      "is_instant": true,
+      "buff_scope": "combat",
+      "icon_id": "legionnaire_take_it_all",
+      "specs": [
+        "legionnaire_requital"
+      ],
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_shield_wall (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_unmoved",
+      "name": "Unmoved",
+      "resource_type": "force",
+      "cooldown": 12,
+      "effect_type": "buff",
+      "duration": 2,
+      "stat_mods": {
+        "damage_taken_pct": -0.5
+      },
+      "description": "You take 50% less damage for 2 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 32,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "self",
+      "is_instant": true,
+      "buff_scope": "combat",
+      "icon_id": "legionnaire_unmoved",
+      "specs": [
+        "legionnaire_requital"
+      ],
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_shield_wall (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_four_tempers",
+      "name": "Four Tempers",
+      "resource_type": "force",
+      "cooldown": 12,
+      "effect_type": "buff",
+      "duration": 3,
+      "target_type": "self",
+      "buff_scope": "combat",
+      "stat_mods": {
+        "armor_pct": 10
+      },
+      "description": "For 3 turns you're in all four tempers at once, and your armor's 10% higher.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 40,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "is_instant": true,
+      "icon_id": "legionnaire_four_tempers",
+      "specs": [
+        "legionnaire_requital"
+      ],
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_death_wish (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_stave_in",
+      "name": "Stave In",
+      "resource_type": "force",
+      "cooldown": 0,
+      "effect_type": "damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Deals Physical damage and builds Force: 26 with a two-hander, 20 with anything else.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 10,
+          "cost": 0,
+          "effect_value": 62
+        },
+        {
+          "rank": 2,
+          "level_req": 14,
+          "cost": 0,
+          "effect_value": 70
+        },
+        {
+          "rank": 3,
+          "level_req": 19,
+          "cost": 0,
+          "effect_value": 79
+        },
+        {
+          "rank": 4,
+          "level_req": 24,
+          "cost": 0,
+          "effect_value": 88
+        },
+        {
+          "rank": 5,
+          "level_req": 29,
+          "cost": 0,
+          "effect_value": 95
+        },
+        {
+          "rank": 6,
+          "level_req": 36,
+          "cost": 0,
+          "effect_value": 104
+        },
+        {
+          "rank": 7,
+          "level_req": 43,
+          "cost": 0,
+          "effect_value": 114
+        },
+        {
+          "rank": 8,
+          "level_req": 49,
+          "cost": 0,
+          "effect_value": 122
+        },
+        {
+          "rank": 9,
+          "level_req": 56,
+          "cost": 0,
+          "effect_value": 132
+        }
+      ],
+      "cast_speed": "medium",
+      "icon_id": "legionnaire_stave_in",
+      "specs": [
+        "legionnaire_ravager"
+      ],
+      "target_type": "enemy",
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_heroic_strike (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_swing_through",
+      "name": "Swing Through",
+      "resource_type": "force",
+      "cooldown": 0,
+      "effect_type": "damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Deals Physical damage to every enemy in a row.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 12,
+          "cost": 25,
+          "effect_value": 42
+        },
+        {
+          "rank": 2,
+          "level_req": 19,
+          "cost": 25,
+          "effect_value": 49
+        },
+        {
+          "rank": 3,
+          "level_req": 26,
+          "cost": 25,
+          "effect_value": 57
+        },
+        {
+          "rank": 4,
+          "level_req": 33,
+          "cost": 25,
+          "effect_value": 65
+        },
+        {
+          "rank": 5,
+          "level_req": 40,
+          "cost": 25,
+          "effect_value": 72
+        },
+        {
+          "rank": 6,
+          "level_req": 47,
+          "cost": 25,
+          "effect_value": 80
+        },
+        {
+          "rank": 7,
+          "level_req": 54,
+          "cost": 25,
+          "effect_value": 87
+        }
+      ],
+      "target_type": "enemy_aoe",
+      "is_instant": true,
+      "cast_speed": "medium",
+      "icon_id": "legionnaire_swing_through",
+      "specs": [
+        "legionnaire_ravager"
+      ],
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from barbarian_brutal_swing (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_headfirst",
+      "name": "Headfirst",
+      "resource_type": "force",
+      "cooldown": 6,
+      "effect_type": "damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Deals Physical damage and builds 40 Force.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 11,
+          "cost": 0,
+          "effect_value": 59
+        },
+        {
+          "rank": 2,
+          "level_req": 15,
+          "cost": 0,
+          "effect_value": 66
+        },
+        {
+          "rank": 3,
+          "level_req": 20,
+          "cost": 0,
+          "effect_value": 75
+        },
+        {
+          "rank": 4,
+          "level_req": 25,
+          "cost": 0,
+          "effect_value": 84
+        },
+        {
+          "rank": 5,
+          "level_req": 30,
+          "cost": 0,
+          "effect_value": 92
+        },
+        {
+          "rank": 6,
+          "level_req": 36,
+          "cost": 0,
+          "effect_value": 103
+        },
+        {
+          "rank": 7,
+          "level_req": 43,
+          "cost": 0,
+          "effect_value": 115
+        },
+        {
+          "rank": 8,
+          "level_req": 49,
+          "cost": 0,
+          "effect_value": 126
+        },
+        {
+          "rank": 9,
+          "level_req": 56,
+          "cost": 0,
+          "effect_value": 138
+        }
+      ],
+      "is_instant": true,
+      "icon_id": "legionnaire_headfirst",
+      "specs": [
+        "legionnaire_ravager"
+      ],
+      "target_type": "enemy",
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_charge (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_break_their_guard",
+      "name": "Break Their Guard",
+      "resource_type": "force",
+      "cooldown": 3,
+      "effect_type": "damage",
+      "duration": 4,
+      "stat_mods": {
+        "armor": -60
+      },
+      "description": "Deals Physical damage, lowers the enemy's armor for 4 turns, and builds Force like Stave In.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 14,
+          "cost": 0,
+          "effect_value": 29
+        },
+        {
+          "rank": 2,
+          "level_req": 30,
+          "cost": 0,
+          "effect_value": 29
+        },
+        {
+          "rank": 3,
+          "level_req": 49,
+          "cost": 0,
+          "effect_value": 40
+        },
+        {
+          "rank": 4,
+          "level_req": 58,
+          "cost": 0,
+          "effect_value": 45
+        }
+      ],
+      "is_instant": true,
+      "cast_speed": "short",
+      "hit_debuff": true,
+      "icon_id": "legionnaire_break_their_guard",
+      "specs": [
+        "legionnaire_ravager"
+      ],
+      "target_type": "enemy",
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_devastate (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_executioners_fall",
+      "name": "Executioner's Fall",
+      "resource_type": "force",
+      "cooldown": 0,
+      "effect_type": "damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Finisher. Uses all your Force, at least 40. Deals Physical damage, more for each point you used, and 30% more to an enemy below 20% health. Leaves a follow-through: for 2 turns your swings carry into a second enemy and your skills cost nothing.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 16,
+          "cost": 0,
+          "effect_value": 130
+        },
+        {
+          "rank": 2,
+          "level_req": 23,
+          "cost": 0,
+          "effect_value": 130
+        },
+        {
+          "rank": 3,
+          "level_req": 38,
+          "cost": 0,
+          "effect_value": 188
+        },
+        {
+          "rank": 4,
+          "level_req": 48,
+          "cost": 0,
+          "effect_value": 233
+        },
+        {
+          "rank": 5,
+          "level_req": 58,
+          "cost": 0,
+          "effect_value": 273
+        }
+      ],
+      "cast_speed": "long",
+      "icon_id": "legionnaire_executioners_fall",
+      "specs": [
+        "legionnaire_ravager"
+      ],
+      "target_type": "enemy",
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_mortal_strike (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_counterstroke",
+      "name": "Counterstroke",
+      "resource_type": "force",
+      "cooldown": 4,
+      "effect_type": "buff",
+      "duration": 1,
+      "stat_mods": {
+        "damage_taken_pct": -0.5
+      },
+      "description": "Until your next turn you take 50% less damage. If an enemy hits you, you hit it back hard and gain 25 Force. If nobody does, you gain 20.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 18,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "self",
+      "is_instant": true,
+      "buff_scope": "combat",
+      "icon_id": "legionnaire_counterstroke",
+      "specs": [
+        "legionnaire_ravager"
+      ],
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_shield_wall (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_bring_it_down",
+      "name": "Bring It Down",
+      "resource_type": "force",
+      "cooldown": 0,
+      "effect_type": "damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Finisher. Uses all your Force, at least 40. Deals Physical damage to every enemy in a row, more for each point you used, and leaves a follow-through.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 20,
+          "cost": 0,
+          "effect_value": 69
+        },
+        {
+          "rank": 2,
+          "level_req": 30,
+          "cost": 0,
+          "effect_value": 80
+        },
+        {
+          "rank": 3,
+          "level_req": 39,
+          "cost": 0,
+          "effect_value": 93
+        },
+        {
+          "rank": 4,
+          "level_req": 48,
+          "cost": 0,
+          "effect_value": 106
+        },
+        {
+          "rank": 5,
+          "level_req": 58,
+          "cost": 0,
+          "effect_value": 120
+        }
+      ],
+      "target_type": "enemy_aoe",
+      "cast_speed": "medium",
+      "icon_id": "legionnaire_bring_it_down",
+      "specs": [
+        "legionnaire_ravager"
+      ],
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from knight_of_xoroth_warbringer (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_one_after_the_other",
+      "name": "One After the Other",
+      "resource_type": "force",
+      "cooldown": 4,
+      "effect_type": "damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Three swings with no room between them. Deals Physical damage and builds Force like Stave In.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 22,
+          "cost": 0,
+          "effect_value": 114
+        },
+        {
+          "rank": 2,
+          "level_req": 30,
+          "cost": 0,
+          "effect_value": 128
+        },
+        {
+          "rank": 3,
+          "level_req": 39,
+          "cost": 0,
+          "effect_value": 148
+        },
+        {
+          "rank": 4,
+          "level_req": 52,
+          "cost": 0,
+          "effect_value": 178
+        },
+        {
+          "rank": 5,
+          "level_req": 58,
+          "cost": 0,
+          "effect_value": 191
+        }
+      ],
+      "is_instant": true,
+      "icon_id": "legionnaire_one_after_the_other",
+      "specs": [
+        "legionnaire_ravager"
+      ],
+      "target_type": "enemy",
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_bloodthirst (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_overrun",
+      "name": "Overrun",
+      "resource_type": "force",
+      "cooldown": 5,
+      "effect_type": "damage",
+      "duration": 2,
+      "stat_mods": {
+        "forced_back": 1
+      },
+      "description": "Deals Physical damage and shoves the enemy into the back row for 2 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 24,
+          "cost": 15,
+          "effect_value": 66
+        },
+        {
+          "rank": 2,
+          "level_req": 36,
+          "cost": 15,
+          "effect_value": 73
+        },
+        {
+          "rank": 3,
+          "level_req": 51,
+          "cost": 15,
+          "effect_value": 92
+        },
+        {
+          "rank": 4,
+          "level_req": 58,
+          "cost": 15,
+          "effect_value": 100
+        }
+      ],
+      "is_instant": true,
+      "icon_id": "legionnaire_overrun",
+      "specs": [
+        "legionnaire_ravager"
+      ],
+      "target_type": "enemy",
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_intercept (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_still_swinging",
+      "name": "Still Swinging",
+      "resource_type": "force",
+      "cooldown": 8,
+      "effect_type": "buff",
+      "duration": 3,
+      "target_type": "self",
+      "buff_scope": "combat",
+      "stat_mods": {
+        "damage_taken_pct": -0.05
+      },
+      "description": "For 3 turns you take 5% less damage, and what you deal heals you for 15% of it.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 28,
+          "cost": 10,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "is_instant": true,
+      "icon_id": "legionnaire_still_swinging",
+      "specs": [
+        "legionnaire_ravager"
+      ],
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 100,
+        "icd": 0,
+        "leech_pct": 0.15
+      },
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_death_wish (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_nothing_held_back",
+      "name": "Nothing Held Back",
+      "resource_type": "force",
+      "cooldown": 12,
+      "effect_type": "buff",
+      "duration": 3,
+      "target_type": "self",
+      "buff_scope": "combat",
+      "stat_mods": {
+        "damage_dealt_pct": 10
+      },
+      "description": "For 3 turns you deal 10% more damage, and every swing's a follow-through.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 40,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "is_instant": true,
+      "icon_id": "legionnaire_nothing_held_back",
+      "specs": [
+        "legionnaire_ravager"
+      ],
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_death_wish (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_force_bolt",
+      "name": "Force Bolt",
+      "resource_type": "force",
+      "cooldown": 0,
+      "effect_type": "damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Hits your shield and sends it at an enemy. Deals Physical damage and builds 12 Force.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 10,
+          "cost": 0,
+          "effect_value": 62
+        },
+        {
+          "rank": 2,
+          "level_req": 14,
+          "cost": 0,
+          "effect_value": 70
+        },
+        {
+          "rank": 3,
+          "level_req": 19,
+          "cost": 0,
+          "effect_value": 79
+        },
+        {
+          "rank": 4,
+          "level_req": 24,
+          "cost": 0,
+          "effect_value": 88
+        },
+        {
+          "rank": 5,
+          "level_req": 29,
+          "cost": 0,
+          "effect_value": 95
+        },
+        {
+          "rank": 6,
+          "level_req": 36,
+          "cost": 0,
+          "effect_value": 104
+        },
+        {
+          "rank": 7,
+          "level_req": 43,
+          "cost": 0,
+          "effect_value": 114
+        },
+        {
+          "rank": 8,
+          "level_req": 49,
+          "cost": 0,
+          "effect_value": 122
+        },
+        {
+          "rank": 9,
+          "level_req": 56,
+          "cost": 0,
+          "effect_value": 132
+        }
+      ],
+      "cast_speed": "medium",
+      "icon_id": "legionnaire_force_bolt",
+      "specs": [
+        "legionnaire_cataclysm"
+      ],
+      "reach": "ranged",
+      "target_type": "enemy",
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_heroic_strike (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_draw_back",
+      "name": "Draw Back",
+      "resource_type": "force",
+      "cooldown": 0,
+      "effect_type": "buff",
+      "duration": 1,
+      "stat_mods": {},
+      "description": "Builds 35 Force and makes your next throw 50% stronger. You can draw back twice. One draw throws at a whole row, and two at everybody. You take 10% less damage for each draw while you hold it. A hit that lands on you knocks 10 Force off.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 10,
+          "cost": 0,
+          "effect_value": 0
+        }
+      ],
+      "target_type": "self",
+      "buff_scope": "combat",
+      "cast_speed": "medium",
+      "icon_id": "legionnaire_draw_back",
+      "specs": [
+        "legionnaire_cataclysm"
+      ],
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from guardian_raise_shield (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_faultline",
+      "name": "Faultline",
+      "resource_type": "force",
+      "cooldown": 0,
+      "effect_type": "damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "A throw. Deals Physical damage. Drawn back, it leaves Broken Ground: your next Cinderfall spreads along it.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 11,
+          "cost": 30,
+          "effect_value": 104
+        },
+        {
+          "rank": 2,
+          "level_req": 19,
+          "cost": 30,
+          "effect_value": 104
+        },
+        {
+          "rank": 3,
+          "level_req": 36,
+          "cost": 30,
+          "effect_value": 142
+        },
+        {
+          "rank": 4,
+          "level_req": 47,
+          "cost": 30,
+          "effect_value": 183
+        },
+        {
+          "rank": 5,
+          "level_req": 58,
+          "cost": 30,
+          "effect_value": 218
+        }
+      ],
+      "cast_speed": "medium",
+      "icon_id": "legionnaire_faultline",
+      "specs": [
+        "legionnaire_cataclysm"
+      ],
+      "reach": "ranged",
+      "target_type": "enemy",
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_mortal_strike (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_cinderfall",
+      "name": "Cinderfall",
+      "resource_type": "force",
+      "cooldown": 0,
+      "effect_type": "damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "A throw. Deals Fire damage. Drawn back, it leaves Scorched Ground: your next Chain Discharge always strikes critically.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 14,
+          "cost": 30,
+          "effect_value": 104
+        },
+        {
+          "rank": 2,
+          "level_req": 22,
+          "cost": 30,
+          "effect_value": 104
+        },
+        {
+          "rank": 3,
+          "level_req": 37,
+          "cost": 30,
+          "effect_value": 146
+        },
+        {
+          "rank": 4,
+          "level_req": 48,
+          "cost": 30,
+          "effect_value": 186
+        },
+        {
+          "rank": 5,
+          "level_req": 58,
+          "cost": 30,
+          "effect_value": 218
+        }
+      ],
+      "cast_speed": "medium",
+      "icon_id": "legionnaire_cinderfall",
+      "specs": [
+        "legionnaire_cataclysm"
+      ],
+      "reach": "ranged",
+      "damage_school": "fire",
+      "target_type": "enemy",
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_mortal_strike (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_hurl_the_shield",
+      "name": "Hurl the Shield",
+      "resource_type": "force",
+      "cooldown": 4,
+      "effect_type": "damage",
+      "duration": 1,
+      "is_stun": true,
+      "reach": "ranged",
+      "description": "Deals Physical damage and stops the enemy casting for 1 turn. You can't draw back until your shield's back in your hand, after your next turn.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 16,
+          "cost": 10,
+          "effect_value": 19
+        },
+        {
+          "rank": 2,
+          "level_req": 40,
+          "cost": 10,
+          "effect_value": 21
+        },
+        {
+          "rank": 3,
+          "level_req": 58,
+          "cost": 10,
+          "effect_value": 28
+        }
+      ],
+      "cast_speed": "instant",
+      "stat_mods": {},
+      "is_instant": true,
+      "icon_id": "legionnaire_hurl_the_shield",
+      "specs": [
+        "legionnaire_cataclysm"
+      ],
+      "target_type": "enemy",
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from hunter_silencing_shot (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_chain_discharge",
+      "name": "Chain Discharge",
+      "resource_type": "force",
+      "cooldown": 0,
+      "effect_type": "damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "A throw. Deals Nature damage. Drawn back, it leaves Live Air: your next Faultline hits a second time.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 18,
+          "cost": 30,
+          "effect_value": 104
+        },
+        {
+          "rank": 2,
+          "level_req": 25,
+          "cost": 30,
+          "effect_value": 106
+        },
+        {
+          "rank": 3,
+          "level_req": 39,
+          "cost": 30,
+          "effect_value": 155
+        },
+        {
+          "rank": 4,
+          "level_req": 49,
+          "cost": 30,
+          "effect_value": 190
+        },
+        {
+          "rank": 5,
+          "level_req": 58,
+          "cost": 30,
+          "effect_value": 218
+        }
+      ],
+      "cast_speed": "medium",
+      "icon_id": "legionnaire_chain_discharge",
+      "specs": [
+        "legionnaire_cataclysm"
+      ],
+      "reach": "ranged",
+      "damage_school": "nature",
+      "target_type": "enemy",
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_mortal_strike (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_behind_the_rim",
+      "name": "Behind the Rim",
+      "resource_type": "force",
+      "cooldown": 7,
+      "effect_type": "buff",
+      "duration": 2,
+      "stat_mods": {},
+      "description": "Shields you, absorbing damage, for 2 turns. Nothing can knock your Force away while it's up.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 20,
+          "cost": 10,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "self",
+      "absorb_pct_max_health": 0.14,
+      "buff_scope": "combat",
+      "cast_speed": "medium",
+      "icon_id": "legionnaire_behind_the_rim",
+      "specs": [
+        "legionnaire_cataclysm"
+      ],
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from knight_of_xoroth_black_shield (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_the_long_throw",
+      "reach": "ranged",
+      "name": "The Long Throw",
+      "resource_type": "force",
+      "cooldown": 3,
+      "effect_type": "damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Deals Physical damage to one enemy in any row. Drawing back makes it stronger, but it never spreads.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 22,
+          "cost": 25,
+          "effect_value": 108
+        },
+        {
+          "rank": 2,
+          "level_req": 31,
+          "cost": 25,
+          "effect_value": 128
+        },
+        {
+          "rank": 3,
+          "level_req": 41,
+          "cost": 25,
+          "effect_value": 151
+        },
+        {
+          "rank": 4,
+          "level_req": 49,
+          "cost": 25,
+          "effect_value": 168
+        },
+        {
+          "rank": 5,
+          "level_req": 58,
+          "cost": 25,
+          "effect_value": 188
+        }
+      ],
+      "cast_speed": "long",
+      "icon_id": "legionnaire_the_long_throw",
+      "specs": [
+        "legionnaire_cataclysm"
+      ],
+      "target_type": "enemy",
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from hunter_aimed_shot (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_second_draw",
+      "name": "Second Draw",
+      "resource_type": "force",
+      "cooldown": 8,
+      "effect_type": "restore_resource",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Builds 35 Force and draws you all the way back at once.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 26,
+          "cost": 0,
+          "effect_value": 100,
+          "mana_restore_pct": 25
+        }
+      ],
+      "target_type": "self",
+      "is_instant": true,
+      "restore_resource_type": "rage",
+      "icon_id": "legionnaire_second_draw",
+      "specs": [
+        "legionnaire_cataclysm"
+      ],
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_bloodrage (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_drop_the_sky",
+      "name": "Drop the Sky",
+      "resource_type": "force",
+      "cooldown": 8,
+      "effect_type": "damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Uses all your Force, at least 40. Deals Physical damage to every enemy, more for each point you used, and 20% more for each kind of ground you've left. Uses up the ground.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 40,
+          "cost": 0,
+          "effect_value": 210
+        },
+        {
+          "rank": 2,
+          "level_req": 46,
+          "cost": 0,
+          "effect_value": 235
+        },
+        {
+          "rank": 3,
+          "level_req": 52,
+          "cost": 0,
+          "effect_value": 262
+        },
+        {
+          "rank": 4,
+          "level_req": 58,
+          "cost": 0,
+          "effect_value": 290
+        }
+      ],
+      "target_type": "all_enemies",
+      "cast_speed": "medium",
+      "icon_id": "legionnaire_drop_the_sky",
+      "specs": [
+        "legionnaire_cataclysm"
+      ],
+      "reach": "ranged",
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from knight_of_xoroth_warbringer (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_send_it_round",
+      "name": "Send It Round",
+      "resource_type": "force",
+      "cooldown": 4,
+      "effect_type": "damage",
+      "duration": 2,
+      "stat_mods": {
+        "damage_dealt_pct": -5
+      },
+      "description": "Deals Physical damage to every enemy, with extra threat. They deal 5% less damage for 2 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 30,
+          "cost": 20,
+          "effect_value": 59
+        },
+        {
+          "rank": 2,
+          "level_req": 34,
+          "cost": 20,
+          "effect_value": 63
+        },
+        {
+          "rank": 3,
+          "level_req": 38,
+          "cost": 20,
+          "effect_value": 67
+        },
+        {
+          "rank": 4,
+          "level_req": 43,
+          "cost": 20,
+          "effect_value": 72
+        },
+        {
+          "rank": 5,
+          "level_req": 48,
+          "cost": 20,
+          "effect_value": 79
+        },
+        {
+          "rank": 6,
+          "level_req": 54,
+          "cost": 20,
+          "effect_value": 87
+        }
+      ],
+      "target_type": "all_enemies",
+      "cast_speed": "short",
+      "icon_id": "legionnaire_send_it_round",
+      "specs": [
+        "legionnaire_requital"
+      ],
+      "threat_mult": 1.6,
+      "requires_talent": true,
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_thunder_clap (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_last_word",
+      "name": "The Last Word",
+      "resource_type": "force",
+      "cooldown": 12,
+      "effect_type": "buff",
+      "duration": 3,
+      "target_type": "self",
+      "buff_scope": "combat",
+      "stat_mods": {
+        "max_health_pct": 0.3
+      },
+      "description": "Your maximum health's 30% higher for 3 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 50,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "is_instant": true,
+      "icon_id": "legionnaire_last_word",
+      "specs": [
+        "legionnaire_requital"
+      ],
+      "requires_talent": true,
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_last_stand (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_both_boots",
+      "name": "Both Boots",
+      "resource_type": "force",
+      "cooldown": 5,
+      "effect_type": "damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Deals Physical damage and stuns the enemy for 1 turn.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 30,
+          "cost": 15,
+          "effect_value": 59
+        },
+        {
+          "rank": 2,
+          "level_req": 35,
+          "cost": 15,
+          "effect_value": 64
+        },
+        {
+          "rank": 3,
+          "level_req": 40,
+          "cost": 15,
+          "effect_value": 70
+        },
+        {
+          "rank": 4,
+          "level_req": 47,
+          "cost": 15,
+          "effect_value": 78
+        },
+        {
+          "rank": 5,
+          "level_req": 54,
+          "cost": 15,
+          "effect_value": 85
+        },
+        {
+          "rank": 6,
+          "level_req": 58,
+          "cost": 15,
+          "effect_value": 89
+        }
+      ],
+      "is_instant": true,
+      "is_stun": true,
+      "icon_id": "legionnaire_both_boots",
+      "specs": [
+        "legionnaire_ravager"
+      ],
+      "requires_talent": true,
+      "target_type": "enemy",
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_concussion_blow (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_red_mist",
+      "name": "Red Mist",
+      "resource_type": "force",
+      "cooldown": 10,
+      "effect_type": "buff",
+      "duration": 3,
+      "target_type": "self",
+      "buff_scope": "combat",
+      "stat_mods": {
+        "crit_chance_physical": 20
+      },
+      "description": "Your chance to strike critically is 20% higher for 3 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 50,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "is_instant": true,
+      "icon_id": "legionnaire_red_mist",
+      "specs": [
+        "legionnaire_ravager"
+      ],
+      "requires_talent": true,
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_death_wish (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_glass_the_field",
+      "name": "Glass the Field",
+      "resource_type": "force",
+      "cooldown": 4,
+      "effect_type": "damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Deals Fire damage to every enemy in a row and leaves Scorched Ground.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 30,
+          "cost": 20,
+          "effect_value": 59
+        },
+        {
+          "rank": 2,
+          "level_req": 34,
+          "cost": 20,
+          "effect_value": 63
+        },
+        {
+          "rank": 3,
+          "level_req": 38,
+          "cost": 20,
+          "effect_value": 67
+        },
+        {
+          "rank": 4,
+          "level_req": 43,
+          "cost": 20,
+          "effect_value": 72
+        },
+        {
+          "rank": 5,
+          "level_req": 48,
+          "cost": 20,
+          "effect_value": 79
+        },
+        {
+          "rank": 6,
+          "level_req": 54,
+          "cost": 20,
+          "effect_value": 87
+        }
+      ],
+      "target_type": "enemy_aoe",
+      "cast_speed": "short",
+      "icon_id": "legionnaire_glass_the_field",
+      "specs": [
+        "legionnaire_cataclysm"
+      ],
+      "reach": "ranged",
+      "damage_school": "fire",
+      "requires_talent": true,
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_thunder_clap (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    },
+    {
+      "ability_id": "legionnaire_eye_of_it",
+      "name": "The Eye of It",
+      "resource_type": "force",
+      "cooldown": 10,
+      "effect_type": "buff",
+      "duration": 3,
+      "target_type": "self",
+      "buff_scope": "combat",
+      "stat_mods": {
+        "haste": 15,
+        "damage_dealt_pct": 5
+      },
+      "description": "For 3 turns your turns come sooner and you deal 5% more damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 50,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "is_instant": true,
+      "icon_id": "legionnaire_eye_of_it",
+      "specs": [
+        "legionnaire_cataclysm"
+      ],
+      "requires_talent": true,
+      "_source": "The Legionnaire (claude/legionnaire_design.md), cloned from warrior_death_wish (tools/build_legionnaire.py). What Force does to it is in combat/force.py"
+    }
+  ]
+}

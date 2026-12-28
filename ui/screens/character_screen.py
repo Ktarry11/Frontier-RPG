@@ -46,6 +46,7 @@ class CharacterCreationScreen(BaseScreen):
             "Bloodmage",
             "Barbarian",
             "Tideweaver",
+            "Legionnaire",
         ]
         self.selected_class = 0
         # EVERY CHARACTER USED TO BE CALLED "Hero". The field existed and was

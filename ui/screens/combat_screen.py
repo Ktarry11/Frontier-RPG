@@ -1669,6 +1669,7 @@ class CombatScreen(BaseScreen):
         "archery_points": (200, 180, 120),
         "vitality": (200, 60, 60),
         "tide": (90, 200, 190),
+        "force": (222, 150, 64),
     }
 
     #: Human-readable resource names for ability-cost display (Kyle: "cost
@@ -1692,6 +1693,7 @@ class CombatScreen(BaseScreen):
         "archery_points": "Archery Points",
         "vitality": "Vitality",
         "tide": "Tide",
+        "force": "Force",
     }
 
     #: Text keeps this far inside a button's border on each side.
@@ -2551,6 +2553,7 @@ class CombatScreen(BaseScreen):
                 ResourceType.MANA: (member.current_mana, member.mana, COLOR_BLUE, "Mana"),
                 ResourceType.RAGE: (member.current_rage, member.max_rage, COLOR_RED, "Rage"),
                 ResourceType.ENERGY: (member.current_energy, member.max_energy, COLOR_YELLOW, "Energy"),
+                ResourceType.FORCE: (round(member.current_rage), member.max_rage, (222, 150, 64), "Force"),
             }
 
             def draw_resource_bar(rtype):

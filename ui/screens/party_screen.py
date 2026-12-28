@@ -817,7 +817,8 @@ class PartyScreen(BaseScreen):
                 (ResourceType.MANA, "Mana", member.current_mana, member.mana, (70, 130, 230), (35, 70, 160)),
                 (ResourceType.RAGE, "Rage", member.current_rage, member.max_rage, (210, 70, 60), (130, 35, 30)),
                 (ResourceType.ENERGY, "Energy", member.current_energy, member.max_energy, (230, 200, 70),
-                 (160, 130, 30))):
+                 (160, 130, 30)),
+                (ResourceType.FORCE, "Force", member.current_rage, member.max_rage, (222, 150, 64), (142, 84, 28))):
             if res == rtype and mx:
                 _bar(self.renderer, screen, pygame.Rect(x, y, width, 22), label, cur, mx, top_c, bot_c,
                      icon="icon_mana" if label == "Mana" else None)
@@ -1183,6 +1184,7 @@ class PartyScreen(BaseScreen):
             (ResourceType.RAGE, "Rage", member.current_rage, member.max_rage, COLOR_RED),
             (ResourceType.ENERGY, "Energy", member.current_energy,
              member.max_energy, COLOR_YELLOW),
+            (ResourceType.FORCE, "Force", member.current_rage, member.max_rage, (222, 150, 64)),
         ]
         for res_type, label, current, maximum, color in options:
             if resource == res_type and maximum:

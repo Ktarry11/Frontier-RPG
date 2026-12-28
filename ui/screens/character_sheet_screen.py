@@ -286,6 +286,8 @@ class CharacterSheetScreen(BaseScreen, _book.Leaves):
             self._bar(screen, x2, y, half, "Mana", d["mana"], d["mana_max"], (40, 84, 160))
         elif kind == ResourceType.RAGE:
             self._bar(screen, x2, y, half, "Rage", player.display_rage, round(player.max_rage), (164, 36, 30))
+        elif kind == ResourceType.FORCE:
+            self._bar(screen, x2, y, half, "Force", player.display_rage, round(player.max_rage), (176, 108, 36))
         elif kind == ResourceType.ENERGY:
             self._bar(screen, x2, y, half, "Energy", player.display_energy, round(player.max_energy), (176, 134, 20))
         y += 48

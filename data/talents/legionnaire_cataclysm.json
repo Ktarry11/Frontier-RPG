@@ -1,0 +1,513 @@
+{
+  "spec_name": "Cataclysm",
+  "tree_id": "legionnaire_cataclysm",
+  "description": "Ranged. He draws back, hits his shield, and what comes off it takes a wall down. What it leaves on the ground sets up the next one.",
+  "tier_requirements": {
+    "0": 0,
+    "1": 5,
+    "2": 10,
+    "3": 15,
+    "4": 20,
+    "5": 25,
+    "6": 30
+  },
+  "nodes": [
+    {
+      "talent_id": "legionnaire_cataclysm_good_arm",
+      "name": "Good Arm",
+      "description": "Increases the damage of your strikes and throws by 2% per rank, whatever they turn into.",
+      "node_type": "passive",
+      "tier": 0,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -0.4,
+      "hex_y": -6,
+      "effects": {
+        "physical_damage": 0.02
+      },
+      "connected_to": [],
+      "icon_id": "legionnaire_cataclysm_good_arm"
+    },
+    {
+      "talent_id": "legionnaire_cataclysm_rung_like_a_bell",
+      "name": "Rung Like a Bell",
+      "description": "Force Bolt deals 5% more damage per rank.",
+      "node_type": "passive",
+      "tier": 0,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.0,
+      "hex_y": -6,
+      "effects": {
+        "ability_legionnaire_force_bolt_damage": 0.05
+      },
+      "connected_to": [],
+      "icon_id": "legionnaire_cataclysm_rung_like_a_bell"
+    },
+    {
+      "talent_id": "legionnaire_cataclysm_fair_wind",
+      "name": "Fair Wind",
+      "description": "Increases your chance to strike critically by 1% per rank.",
+      "node_type": "passive",
+      "tier": 0,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.4,
+      "hex_y": -6,
+      "effects": {
+        "crit_chance_physical": 1
+      },
+      "connected_to": [],
+      "icon_id": "legionnaire_cataclysm_fair_wind"
+    },
+    {
+      "talent_id": "legionnaire_cataclysm_knows_the_range",
+      "name": "Knows the Range",
+      "description": "Increases your chance to hit by 1% per rank.",
+      "node_type": "passive",
+      "tier": 0,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.8,
+      "hex_y": -6,
+      "effects": {
+        "hit_rating": 1
+      },
+      "connected_to": [],
+      "icon_id": "legionnaire_cataclysm_knows_the_range"
+    },
+    {
+      "talent_id": "legionnaire_cataclysm_breaks_deeper",
+      "name": "Breaks Deeper",
+      "description": "Faultline deals 5% more damage per rank.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -0.8,
+      "hex_y": -4,
+      "effects": {
+        "ability_legionnaire_faultline_damage": 0.05
+      },
+      "connected_to": [
+        "legionnaire_cataclysm_good_arm"
+      ],
+      "icon_id": "legionnaire_cataclysm_breaks_deeper"
+    },
+    {
+      "talent_id": "legionnaire_cataclysm_burns_brighter",
+      "name": "Burns Brighter",
+      "description": "Cinderfall deals 5% more damage per rank.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.0,
+      "hex_y": -4,
+      "effects": {
+        "ability_legionnaire_cinderfall_damage": 0.05
+      },
+      "connected_to": [
+        "legionnaire_cataclysm_rung_like_a_bell"
+      ],
+      "icon_id": "legionnaire_cataclysm_burns_brighter"
+    },
+    {
+      "talent_id": "legionnaire_cataclysm_cracks_louder",
+      "name": "Cracks Louder",
+      "description": "Chain Discharge deals 5% more damage per rank.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.4,
+      "hex_y": -4,
+      "effects": {
+        "ability_legionnaire_chain_discharge_damage": 0.05
+      },
+      "connected_to": [
+        "legionnaire_cataclysm_fair_wind"
+      ],
+      "icon_id": "legionnaire_cataclysm_cracks_louder"
+    },
+    {
+      "talent_id": "legionnaire_cataclysm_full_stretch",
+      "name": "Full Stretch",
+      "description": "Draw Back builds 5 more Force per rank.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 0.8,
+      "hex_y": -4,
+      "effects": {
+        "legionnaire_draw_force": 5
+      },
+      "connected_to": [
+        "legionnaire_cataclysm_knows_the_range"
+      ],
+      "icon_id": "legionnaire_cataclysm_full_stretch"
+    },
+    {
+      "talent_id": "legionnaire_cataclysm_quick_wrist",
+      "name": "Quick Wrist",
+      "description": "Force Bolt builds 4 more Force per rank.",
+      "node_type": "passive",
+      "tier": 2,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": -0.8,
+      "hex_y": -2,
+      "effects": {
+        "legionnaire_bolt_force": 4
+      },
+      "connected_to": [
+        "legionnaire_cataclysm_breaks_deeper"
+      ],
+      "icon_id": "legionnaire_cataclysm_quick_wrist"
+    },
+    {
+      "talent_id": "legionnaire_cataclysm_set_his_feet",
+      "name": "Set His Feet",
+      "description": "A hit no longer knocks your Force away, and a stun no longer costs you a draw.",
+      "node_type": "passive",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -0.4,
+      "hex_y": -2,
+      "effects": {
+        "legionnaire_steady": 10
+      },
+      "connected_to": [
+        "legionnaire_cataclysm_burns_brighter"
+      ],
+      "icon_id": "legionnaire_cataclysm_set_his_feet"
+    },
+    {
+      "talent_id": "legionnaire_cataclysm_fills_the_room",
+      "name": "Fills the Room",
+      "description": "A drawn throw hits the others for 4% more per rank.",
+      "node_type": "passive",
+      "tier": 2,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.4,
+      "hex_y": -2,
+      "effects": {
+        "legionnaire_reach_pct": 0.04
+      },
+      "connected_to": [
+        "legionnaire_cataclysm_cracks_louder"
+      ],
+      "icon_id": "legionnaire_cataclysm_fills_the_room"
+    },
+    {
+      "talent_id": "legionnaire_cataclysm_shoulder_to_the_rim",
+      "name": "Shoulder to the Rim",
+      "description": "Behind the Rim's cooldown is 1 turn shorter per rank.",
+      "node_type": "passive",
+      "tier": 2,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 0.8,
+      "hex_y": -2,
+      "effects": {
+        "ability_legionnaire_behind_the_rim_cooldown": 1
+      },
+      "connected_to": [
+        "legionnaire_cataclysm_full_stretch"
+      ],
+      "icon_id": "legionnaire_cataclysm_shoulder_to_the_rim"
+    },
+    {
+      "talent_id": "legionnaire_cataclysm_drawn_to_the_ear",
+      "name": "Drawn to the Ear",
+      "description": "Each draw makes your next throw 5% stronger per rank.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -0.8,
+      "hex_y": 0,
+      "effects": {
+        "legionnaire_draw_power": 0.05
+      },
+      "connected_to": [
+        "legionnaire_cataclysm_quick_wrist"
+      ],
+      "icon_id": "legionnaire_cataclysm_drawn_to_the_ear"
+    },
+    {
+      "talent_id": "legionnaire_cataclysm_splits_the_sky",
+      "name": "Splits the Sky",
+      "description": "Your critical strikes deal 10% more damage per rank.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 5,
+      "cost_per_point": 1,
+      "hex_x": -0.4,
+      "hex_y": 0,
+      "effects": {
+        "crit_damage_physical": 0.1
+      },
+      "connected_to": [
+        "legionnaire_cataclysm_set_his_feet"
+      ],
+      "icon_id": "legionnaire_cataclysm_splits_the_sky"
+    },
+    {
+      "talent_id": "legionnaire_cataclysm_comes_down_twice",
+      "name": "Comes Down Twice",
+      "description": "Over Live Air, Faultline's second hit is 10% stronger per rank.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 0.0,
+      "hex_y": 0,
+      "effects": {
+        "legionnaire_second_stone": 0.1
+      },
+      "connected_to": [
+        "legionnaire_cataclysm_fills_the_room"
+      ],
+      "icon_id": "legionnaire_cataclysm_comes_down_twice"
+    },
+    {
+      "talent_id": "legionnaire_cataclysm_long_way_off",
+      "name": "Long Way Off",
+      "description": "The Long Throw deals 5% more damage per rank.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.8,
+      "hex_y": 0,
+      "effects": {
+        "ability_legionnaire_the_long_throw_damage": 0.05
+      },
+      "connected_to": [
+        "legionnaire_cataclysm_shoulder_to_the_rim"
+      ],
+      "icon_id": "legionnaire_cataclysm_long_way_off"
+    },
+    {
+      "talent_id": "legionnaire_cataclysm_glass_the_field",
+      "name": "Glass the Field",
+      "description": "Teaches Glass the Field, which deals Fire damage to a whole row and leaves Scorched Ground.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -0.8,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "legionnaire_glass_the_field"
+      },
+      "connected_to": [
+        "legionnaire_cataclysm_drawn_to_the_ear"
+      ],
+      "icon_id": "legionnaire_glass_the_field"
+    },
+    {
+      "talent_id": "legionnaire_cataclysm_always_comes_back",
+      "name": "Always Comes Back",
+      "description": "After Hurl the Shield, your shield's back at once and you can draw right away.",
+      "node_type": "passive",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -0.4,
+      "hex_y": 2,
+      "effects": {
+        "legionnaire_comes_back": 1
+      },
+      "connected_to": [
+        "legionnaire_cataclysm_splits_the_sky"
+      ],
+      "icon_id": "legionnaire_cataclysm_always_comes_back"
+    },
+    {
+      "talent_id": "legionnaire_cataclysm_mean_arm",
+      "name": "Mean Arm",
+      "description": "Increases your Attack Power by 2% per rank.",
+      "node_type": "passive",
+      "tier": 4,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.4,
+      "hex_y": 2,
+      "effects": {
+        "attack_power_pct": 2
+      },
+      "connected_to": [
+        "legionnaire_cataclysm_comes_down_twice"
+      ],
+      "icon_id": "legionnaire_cataclysm_mean_arm"
+    },
+    {
+      "talent_id": "legionnaire_cataclysm_in_good_time",
+      "name": "In Good Time",
+      "description": "Increases your haste by 1% per rank.",
+      "node_type": "passive",
+      "tier": 4,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.8,
+      "hex_y": 2,
+      "effects": {
+        "haste": 1
+      },
+      "connected_to": [
+        "legionnaire_cataclysm_long_way_off"
+      ],
+      "icon_id": "legionnaire_cataclysm_in_good_time"
+    },
+    {
+      "talent_id": "legionnaire_cataclysm_second_wind_up",
+      "name": "Second Go at It",
+      "description": "Second Draw's cooldown is 1 turn shorter per rank.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": -0.8,
+      "hex_y": 4,
+      "effects": {
+        "ability_legionnaire_second_draw_cooldown": 1
+      },
+      "connected_to": [
+        "legionnaire_cataclysm_glass_the_field"
+      ],
+      "icon_id": "legionnaire_cataclysm_second_wind_up"
+    },
+    {
+      "talent_id": "legionnaire_cataclysm_through_the_plate",
+      "name": "Through the Plate",
+      "description": "Your attacks ignore 3% of an enemy's armor per rank.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.0,
+      "hex_y": 4,
+      "effects": {
+        "armor_penetration_pct": 3
+      },
+      "connected_to": [
+        "legionnaire_cataclysm_always_comes_back"
+      ],
+      "icon_id": "legionnaire_cataclysm_through_the_plate"
+    },
+    {
+      "talent_id": "legionnaire_cataclysm_more_sky",
+      "name": "More Sky",
+      "description": "Drop the Sky deals 5% more per rank for each kind of ground you've left.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 0.4,
+      "hex_y": 4,
+      "effects": {
+        "legionnaire_sky_per_ground": 0.05
+      },
+      "connected_to": [
+        "legionnaire_cataclysm_mean_arm"
+      ],
+      "icon_id": "legionnaire_cataclysm_more_sky"
+    },
+    {
+      "talent_id": "legionnaire_cataclysm_plate_at_the_back",
+      "name": "Plate at the Back",
+      "description": "Reduces all damage you take by 1% per rank.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.8,
+      "hex_y": 4,
+      "effects": {
+        "damage_taken_pct": -0.01
+      },
+      "connected_to": [
+        "legionnaire_cataclysm_in_good_time"
+      ],
+      "icon_id": "legionnaire_cataclysm_plate_at_the_back"
+    },
+    {
+      "talent_id": "legionnaire_cataclysm_the_eye_of_it",
+      "name": "The Eye of It",
+      "description": "Teaches The Eye of It. For 3 turns your turns come sooner and you deal 5% more damage.",
+      "node_type": "active",
+      "tier": 6,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -0.4,
+      "hex_y": 6,
+      "effects": {
+        "unlock_ability": "legionnaire_eye_of_it"
+      },
+      "connected_to": [
+        "legionnaire_cataclysm_second_wind_up"
+      ],
+      "icon_id": "legionnaire_eye_of_it"
+    },
+    {
+      "talent_id": "legionnaire_cataclysm_no_time_to_draw",
+      "name": "No Time to Draw",
+      "description": "Your throws change the ground even when you haven't drawn back.",
+      "node_type": "passive",
+      "tier": 6,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 0.0,
+      "hex_y": 6,
+      "effects": {
+        "legionnaire_quick_ground": 1
+      },
+      "connected_to": [
+        "legionnaire_cataclysm_through_the_plate"
+      ],
+      "icon_id": "legionnaire_cataclysm_no_time_to_draw"
+    },
+    {
+      "talent_id": "legionnaire_cataclysm_still_smoking",
+      "name": "Still Smoking",
+      "description": "Drop the Sky no longer uses up the ground.",
+      "node_type": "passive",
+      "tier": 6,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 0.4,
+      "hex_y": 6,
+      "effects": {
+        "legionnaire_ground_stays": 1
+      },
+      "connected_to": [
+        "legionnaire_cataclysm_more_sky"
+      ],
+      "icon_id": "legionnaire_cataclysm_still_smoking"
+    },
+    {
+      "talent_id": "legionnaire_cataclysm_the_whole_weight",
+      "name": "The Whole Weight",
+      "description": "You gain Attack Power equal to another 2% of the armor on your gear.",
+      "node_type": "passive",
+      "tier": 6,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 0.8,
+      "hex_y": 6,
+      "effects": {
+        "legionnaire_armor_ap": 0.02
+      },
+      "connected_to": [
+        "legionnaire_cataclysm_plate_at_the_back"
+      ],
+      "icon_id": "legionnaire_cataclysm_the_whole_weight"
+    }
+  ],
+  "_source_note": "Built by tools/build_legionnaire_talents.py from claude/legionnaire_design.md. Values are for one rank."
+}

@@ -801,3 +801,26 @@ def blurb(class_name):
     """(roles, summary), for anything that only wants the short version."""
     i = info(class_name)
     return i["roles"], i["summary"]
+
+# ---------------------------------------------------------------------------------------------- class 32 (28 Dec 2026)
+BLURBS.update({
+    "Legionnaire": {
+        "roles": "Tank, melee or ranged damage", "schools": ["Physical", "Fire", "Frost", "Nature"],
+        "summary": "Legionnaires wear plate and fight with Force, one bar that every specialization fills its own way: by being hit, by hitting, or by winding up. They run on Strength, Attack Power "
+                   "and the weapon in their hand, whatever the blow turns into.",
+        "lore": "When the two worlds met, the shock of it went through everybody. It knocked most of them down. In a few of them it never came out again. The first ones met by accident, on the one road, "
+                "in the same bad week, and they stood in it together because nobody else could. They called themselves a legion as a joke, since there were nine of them. There are a good many more now. "
+                "They'll tell you that you don't learn it. You get hit very hard, once, and you find out if you've kept it.",
+        "specs": [
+            ("Requital", "Tank", ["Physical", "Fire", "Frost", "Nature"],
+             "Everything you do to him, you get back. In Payback Stance every enemy that hits you takes damage at once, and your temper decides what it turns into: Fire burns a crowd, Frost weakens "
+             "a big hitter, Storm jumps to the others and Stone breaks armor. Everything You Gave Me lets it all go."),
+            ("Ravager", "Melee damage", ["Physical"],
+             "Ravagers build Force with every swing and put all of it into one blow. A finisher leaves a follow-through: for the next two turns your swings carry into a second enemy and cost nothing. "
+             "Use a two-hander for the heavy hits, or a weapon in each hand to keep it going longer."),
+            ("Cataclysm", "Ranged damage", ["Physical", "Fire", "Nature"],
+             "Cataclysms stand behind a shield and throw what comes off it. Draw back once to hit a whole row, and twice to hit everybody. Each throw changes the ground, and the ground changes the next "
+             "one: stone, then fire, then storm."),
+        ],
+    },
+})

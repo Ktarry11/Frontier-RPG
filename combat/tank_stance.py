@@ -57,6 +57,12 @@ TANK_STANCES = {
         "description": "Take up the mantle of a fel tyrant, and dare them to come at you. Threat generated x3, "
                        "damage dealt -15%. Stays on until you cast it again.",
     },
+    "Legionnaire": {
+        "id": "payback_stance", "name": "Payback Stance", "level_req": 10,
+        # what the Warrior has in Defensive Stance, and some block to go with a shield that he means to be hit on
+        "own_mods": {"damage_taken_pct": -0.10, "armor_pct": 15, "block": 10},
+        "description": "Every enemy that hits you takes damage at once, more the more Force you have. You take 10% less damage, with 15% more armor and 10% more chance to block. Threat generated x3, damage dealt -15%. Stays on until you cast it again.",
+    },
     "Guardian": {
         "id": "bulwark_stance", "name": "Bulwark Stance", "level_req": 10,
         "description": "Plant your feet behind the shield and hold the line. Threat generated x3, damage dealt "
@@ -94,7 +100,7 @@ TANK_STANCES = {
     },
 }
 for _s in TANK_STANCES.values():
-    _s["stat_mods"] = {"all_damage": TANK_DAMAGE}
+    _s["stat_mods"] = {"all_damage": TANK_DAMAGE, **_s.pop("own_mods", {})}
 
 
 def stance_for_class(char_class):

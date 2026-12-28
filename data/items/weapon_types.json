@@ -640,6 +640,18 @@
       "tome",
       "wand",
       "thrown"
+    ],
+    "Legionnaire": [
+      "sword_1h",
+      "sword_2h",
+      "axe_1h",
+      "axe_2h",
+      "mace_1h",
+      "mace_2h",
+      "fist_weapon",
+      "polearm",
+      "shield",
+      "thrown"
     ]
   },
   "damage_tiers": {
@@ -726,6 +738,12 @@
       "specs": [
         "witch_hunter_inquisition",
         "witch_hunter_boltslinger"
+      ],
+      "min_level": 20
+    },
+    "Legionnaire": {
+      "specs": [
+        "legionnaire_ravager"
       ],
       "min_level": 20
     }

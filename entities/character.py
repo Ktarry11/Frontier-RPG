@@ -609,6 +609,9 @@ class Character(StatusEffectMixin):
             "Bloodmage": {  # Leather, Agility, Rage+Vitality
                 "strength": 10, "stamina": 12, "intellect": 11, "spirit": 9, "agility": 16
             },
+            "Legionnaire": {  # Plate, Strength, Force (class 32, 28 Dec 2026)
+                "strength": 16, "stamina": 14, "intellect": 7, "spirit": 8, "agility": 11
+            },
             "Guardian": {  # Plate, Strength, Energy
                 "strength": 16, "stamina": 15, "intellect": 8, "spirit": 8, "agility": 9
             },
@@ -1734,6 +1737,9 @@ class Character(StatusEffectMixin):
         # so gear keeps its share of your damage and a monster's hit keeps its share of your health.
         from combat.world_curve import world_scale as _world_scale
         _ws = _world_scale(self.level)
+        if self.char_class == "Legionnaire":         # Weight of Two Worlds: what he wears goes into what he hits with (combat/force.py)
+            from combat.force import ARMOR_TO_AP
+            bonuses["attack_power"] = bonuses.get("attack_power", 0) + self.equipment.get_total_armor() * (ARMOR_TO_AP + bonuses.get("legionnaire_armor_ap", 0))
         self.attack_power = int((int(eff_strength * 2 + eff_agility * self.AGI_MELEE_AP) + int(bonuses.get("attack_power", 0)))
                                  * (1.0 + bonuses.get("attack_power_pct", 0) / 100.0) * _ws)
         # RANGED attack power takes +Attack Power from gear too, as in WoW, plus anything that
@@ -3137,6 +3143,8 @@ class Character(StatusEffectMixin):
     #: Everything else lives in self.secondary_resources.
     _RESOURCE_ATTRS = {
         "rage": ("current_rage", "max_rage"),
+        # the Legionnaire's Force sits on the same pool under its own name (combat/force.py)
+        "force": ("current_rage", "max_rage"),
         "energy": ("current_energy", "max_energy"),
         "mana": ("current_mana", "mana"),
         "health": ("current_health", "health"),

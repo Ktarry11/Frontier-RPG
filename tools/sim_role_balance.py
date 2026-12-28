@@ -160,6 +160,7 @@ SPEC_ROLES = {
     # ---- class 31, the Tideweaver (Kyle, 20 Dec 2026; claude/tideweaver_design.md)
     "tideweaver_leviathan": "tank", "tideweaver_wellspring": "healer",
     "tideweaver_abyss": "ranged_dps", "tideweaver_tempest": "ranged_dps",
+    "legionnaire_requital": "tank", "legionnaire_ravager": "melee_dps", "legionnaire_cataclysm": "ranged_dps",
 }
 
 #: THE FORM IS PART OF THE SPEC. A feral druid measured out of Bear Form has the armour of a

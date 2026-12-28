@@ -107,6 +107,8 @@ DEFAULT_ROW_BY_CLASS = {
     # describes as "literally standing in melee with a shield and a
     # block-rating stat".
     "Guardian": FRONT_ROW,
+    # two of the Legionnaire's three specs fight in front. A Cataclysm's a throw away from anybody, in either row
+    "Legionnaire": FRONT_ROW,
 }
 
 
@@ -371,6 +373,8 @@ class Party:
             # LOW TIDE BETWEEN FIGHTS (Kyle, 20 Dec 2026: "Upon exiting battle we revert to low tide (0/5)")
             from combat.tide import reset as _reset_tide
             _reset_tide(member)
+            from combat.force import reset as _reset_force
+            _reset_force(member)
 
     # ------------------------------------------------------------------
     # Progression

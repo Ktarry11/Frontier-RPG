@@ -35,7 +35,7 @@ LEATHER = {"Mage": (44, 58, 104), "Warlock": (66, 40, 92), "Priest": (118, 104, 
            "Tinker": (92, 68, 40), "Runemaster": (54, 52, 98), "Stormbringer": (34, 66, 104), "Bloodmage": (104, 20, 26),
            "Tideweaver": (20, 78, 92), "Venomancer": (48, 84, 34), "Reaper": (42, 40, 52), "Chronomancer": (98, 84, 48),
            "Primalist": (74, 62, 34), "Barbarian": (100, 54, 32), "Witch Doctor": (78, 48, 84), "Felsworn": (58, 88, 28),
-           "Knight of Xoroth": (108, 30, 18), "Templar": (112, 92, 58), "Witch Hunter": (58, 34, 34), "Ranger": (52, 74, 44), "Guardian": (72, 76, 88)}
+           "Knight of Xoroth": (108, 30, 18), "Templar": (112, 92, 58), "Witch Hunter": (58, 34, 34), "Ranger": (52, 74, 44), "Guardian": (72, 76, 88), "Legionnaire": (96, 66, 36)}
 
 
 def draw_rank_badge(screen, font, rank, rect):

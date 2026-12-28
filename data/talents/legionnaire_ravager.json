@@ -1,0 +1,513 @@
+{
+  "spec_name": "Ravager",
+  "tree_id": "legionnaire_ravager",
+  "description": "Melee. He makes his own force and puts all of it into one blow, and then the follow-through takes the next one along.",
+  "tier_requirements": {
+    "0": 0,
+    "1": 5,
+    "2": 10,
+    "3": 15,
+    "4": 20,
+    "5": 25,
+    "6": 30
+  },
+  "nodes": [
+    {
+      "talent_id": "legionnaire_ravager_heavy_hands",
+      "name": "Heavy Handed",
+      "description": "Increases your Physical damage by 2% per rank.",
+      "node_type": "passive",
+      "tier": 0,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -0.8,
+      "hex_y": -6,
+      "effects": {
+        "physical_damage": 0.02
+      },
+      "connected_to": [],
+      "icon_id": "legionnaire_ravager_heavy_hands"
+    },
+    {
+      "talent_id": "legionnaire_ravager_strong_back",
+      "name": "Strong Back",
+      "description": "Increases your Strength by 2% per rank.",
+      "node_type": "passive",
+      "tier": 0,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -0.4,
+      "hex_y": -6,
+      "effects": {
+        "strength_pct": 2
+      },
+      "connected_to": [],
+      "icon_id": "legionnaire_ravager_strong_back"
+    },
+    {
+      "talent_id": "legionnaire_ravager_eye_for_a_gap",
+      "name": "Eye for a Gap",
+      "description": "Increases your chance to strike critically by 1% per rank.",
+      "node_type": "passive",
+      "tier": 0,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.0,
+      "hex_y": -6,
+      "effects": {
+        "crit_chance_physical": 1
+      },
+      "connected_to": [],
+      "icon_id": "legionnaire_ravager_eye_for_a_gap"
+    },
+    {
+      "talent_id": "legionnaire_ravager_sure_footed_swing",
+      "name": "Sure of His Feet",
+      "description": "Increases your chance to hit by 1% per rank.",
+      "node_type": "passive",
+      "tier": 0,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.4,
+      "hex_y": -6,
+      "effects": {
+        "hit_rating": 1
+      },
+      "connected_to": [],
+      "icon_id": "legionnaire_ravager_sure_footed_swing"
+    },
+    {
+      "talent_id": "legionnaire_ravager_staved_right_in",
+      "name": "Staved Right In",
+      "description": "Stave In deals 5% more damage per rank.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -0.8,
+      "hex_y": -4,
+      "effects": {
+        "ability_legionnaire_stave_in_damage": 0.05
+      },
+      "connected_to": [
+        "legionnaire_ravager_heavy_hands"
+      ],
+      "icon_id": "legionnaire_ravager_staved_right_in"
+    },
+    {
+      "talent_id": "legionnaire_ravager_no_gap_between",
+      "name": "No Gap Between",
+      "description": "One After the Other deals 7% more damage per rank.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": -0.4,
+      "hex_y": -4,
+      "effects": {
+        "ability_legionnaire_one_after_the_other_damage": 0.07
+      },
+      "connected_to": [
+        "legionnaire_ravager_strong_back"
+      ],
+      "icon_id": "legionnaire_ravager_no_gap_between"
+    },
+    {
+      "talent_id": "legionnaire_ravager_found_the_seam",
+      "name": "Found the Seam",
+      "description": "Your attacks ignore 3% of an enemy's armor per rank.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.0,
+      "hex_y": -4,
+      "effects": {
+        "armor_penetration_pct": 3
+      },
+      "connected_to": [
+        "legionnaire_ravager_eye_for_a_gap"
+      ],
+      "icon_id": "legionnaire_ravager_found_the_seam"
+    },
+    {
+      "talent_id": "legionnaire_ravager_came_in_running",
+      "name": "Came In Running",
+      "description": "Headfirst's cooldown is 1 turn shorter per rank.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 0.8,
+      "hex_y": -4,
+      "effects": {
+        "ability_legionnaire_headfirst_cooldown": 1
+      },
+      "connected_to": [
+        "legionnaire_ravager_sure_footed_swing"
+      ],
+      "icon_id": "legionnaire_ravager_came_in_running"
+    },
+    {
+      "talent_id": "legionnaire_ravager_all_the_way_through",
+      "name": "All the Way Through",
+      "description": "Your follow-through carries 8% more of the swing per rank.",
+      "node_type": "passive",
+      "tier": 2,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": -0.8,
+      "hex_y": -2,
+      "effects": {
+        "legionnaire_carry_pct": 0.08
+      },
+      "connected_to": [
+        "legionnaire_ravager_staved_right_in"
+      ],
+      "icon_id": "legionnaire_ravager_all_the_way_through"
+    },
+    {
+      "talent_id": "legionnaire_ravager_something_left",
+      "name": "Something Left",
+      "description": "Your finishers leave you 8 Force per rank.",
+      "node_type": "passive",
+      "tier": 2,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": -0.4,
+      "hex_y": -2,
+      "effects": {
+        "legionnaire_finisher_keeps": 8
+      },
+      "connected_to": [
+        "legionnaire_ravager_no_gap_between"
+      ],
+      "icon_id": "legionnaire_ravager_something_left"
+    },
+    {
+      "talent_id": "legionnaire_ravager_thought_so",
+      "name": "Thought So",
+      "description": "What Counterstroke hits back with is 10% stronger per rank.",
+      "node_type": "passive",
+      "tier": 2,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.0,
+      "hex_y": -2,
+      "effects": {
+        "legionnaire_counter_pct": 0.1
+      },
+      "connected_to": [
+        "legionnaire_ravager_found_the_seam"
+      ],
+      "icon_id": "legionnaire_ravager_thought_so"
+    },
+    {
+      "talent_id": "legionnaire_ravager_wide_enough",
+      "name": "Wide Enough",
+      "description": "Swing Through deals 5% more damage per rank.",
+      "node_type": "passive",
+      "tier": 2,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.8,
+      "hex_y": -2,
+      "effects": {
+        "ability_legionnaire_swing_through_damage": 0.05
+      },
+      "connected_to": [
+        "legionnaire_ravager_came_in_running"
+      ],
+      "icon_id": "legionnaire_ravager_wide_enough"
+    },
+    {
+      "talent_id": "legionnaire_ravager_cruel_edge",
+      "name": "Cruel Edge",
+      "description": "Your critical strikes deal 10% more damage per rank.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 5,
+      "cost_per_point": 1,
+      "hex_x": -0.8,
+      "hex_y": 0,
+      "effects": {
+        "crit_damage_physical": 0.1
+      },
+      "connected_to": [
+        "legionnaire_ravager_all_the_way_through"
+      ],
+      "icon_id": "legionnaire_ravager_cruel_edge"
+    },
+    {
+      "talent_id": "legionnaire_ravager_cant_be_cooled",
+      "name": "Can't Be Cooled",
+      "description": "You no longer lose Force above 75.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -0.4,
+      "hex_y": 0,
+      "effects": {
+        "legionnaire_never_cools": 1
+      },
+      "connected_to": [
+        "legionnaire_ravager_something_left"
+      ],
+      "icon_id": "legionnaire_ravager_cant_be_cooled"
+    },
+    {
+      "talent_id": "legionnaire_ravager_knows_when",
+      "name": "Knows When",
+      "description": "Executioner's Fall hits harder on enemies 5% healthier per rank, up to 30% health.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 0.4,
+      "hex_y": 0,
+      "effects": {
+        "legionnaire_finish_below": 0.05
+      },
+      "connected_to": [
+        "legionnaire_ravager_thought_so"
+      ],
+      "icon_id": "legionnaire_ravager_knows_when"
+    },
+    {
+      "talent_id": "legionnaire_ravager_mean_streak",
+      "name": "Mean Streak",
+      "description": "Increases your Attack Power by 2% per rank.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.8,
+      "hex_y": 0,
+      "effects": {
+        "attack_power_pct": 2
+      },
+      "connected_to": [
+        "legionnaire_ravager_wide_enough"
+      ],
+      "icon_id": "legionnaire_ravager_mean_streak"
+    },
+    {
+      "talent_id": "legionnaire_ravager_both_boots",
+      "name": "Both Boots",
+      "description": "Teaches Both Boots, which deals Physical damage and stuns the enemy for 1 turn.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -0.8,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "legionnaire_both_boots"
+      },
+      "connected_to": [
+        "legionnaire_ravager_cruel_edge"
+      ],
+      "icon_id": "legionnaire_both_boots"
+    },
+    {
+      "talent_id": "legionnaire_ravager_down_it_comes",
+      "name": "Down It Comes",
+      "description": "Bring It Down deals 5% more damage per rank.",
+      "node_type": "passive",
+      "tier": 4,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.0,
+      "hex_y": 2,
+      "effects": {
+        "ability_legionnaire_bring_it_down_damage": 0.05
+      },
+      "connected_to": [
+        "legionnaire_ravager_cant_be_cooled"
+      ],
+      "icon_id": "legionnaire_ravager_down_it_comes"
+    },
+    {
+      "talent_id": "legionnaire_ravager_falls_harder",
+      "name": "Falls Harder",
+      "description": "Executioner's Fall deals 5% more damage per rank.",
+      "node_type": "passive",
+      "tier": 4,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.4,
+      "hex_y": 2,
+      "effects": {
+        "ability_legionnaire_executioners_fall_damage": 0.05
+      },
+      "connected_to": [
+        "legionnaire_ravager_knows_when"
+      ],
+      "icon_id": "legionnaire_ravager_falls_harder"
+    },
+    {
+      "talent_id": "legionnaire_ravager_in_a_hurry",
+      "name": "In a Hurry",
+      "description": "Increases your haste by 1% per rank.",
+      "node_type": "passive",
+      "tier": 4,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.8,
+      "hex_y": 2,
+      "effects": {
+        "haste": 1
+      },
+      "connected_to": [
+        "legionnaire_ravager_mean_streak"
+      ],
+      "icon_id": "legionnaire_ravager_in_a_hurry"
+    },
+    {
+      "talent_id": "legionnaire_ravager_bloody_minded",
+      "name": "Bloody-Minded",
+      "description": "Still Swinging's cooldown is 1 turn shorter per rank.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": -0.8,
+      "hex_y": 4,
+      "effects": {
+        "ability_legionnaire_still_swinging_cooldown": 1
+      },
+      "connected_to": [
+        "legionnaire_ravager_both_boots"
+      ],
+      "icon_id": "legionnaire_ravager_bloody_minded"
+    },
+    {
+      "talent_id": "legionnaire_ravager_worse_for_wear",
+      "name": "Worse for Wear",
+      "description": "You deal 3% more damage per rank to enemies below 35% health.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.0,
+      "hex_y": 4,
+      "effects": {
+        "low_health_damage_pct": 0.03
+      },
+      "connected_to": [
+        "legionnaire_ravager_down_it_comes"
+      ],
+      "icon_id": "legionnaire_ravager_worse_for_wear"
+    },
+    {
+      "talent_id": "legionnaire_ravager_out_of_the_way",
+      "name": "Out of the Way",
+      "description": "Overrun's cooldown is 1 turn shorter per rank.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 0.4,
+      "hex_y": 4,
+      "effects": {
+        "ability_legionnaire_overrun_cooldown": 1
+      },
+      "connected_to": [
+        "legionnaire_ravager_falls_harder"
+      ],
+      "icon_id": "legionnaire_ravager_out_of_the_way"
+    },
+    {
+      "talent_id": "legionnaire_ravager_nothing_new",
+      "name": "Nothing New",
+      "description": "Reduces all damage you take by 1% per rank.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.8,
+      "hex_y": 4,
+      "effects": {
+        "damage_taken_pct": -0.01
+      },
+      "connected_to": [
+        "legionnaire_ravager_in_a_hurry"
+      ],
+      "icon_id": "legionnaire_ravager_nothing_new"
+    },
+    {
+      "talent_id": "legionnaire_ravager_red_mist",
+      "name": "Red Mist",
+      "description": "Teaches Red Mist, which raises your chance to strike critically by 20% for 3 turns.",
+      "node_type": "active",
+      "tier": 6,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -0.4,
+      "hex_y": 6,
+      "effects": {
+        "unlock_ability": "legionnaire_red_mist"
+      },
+      "connected_to": [
+        "legionnaire_ravager_bloody_minded"
+      ],
+      "icon_id": "legionnaire_red_mist"
+    },
+    {
+      "talent_id": "legionnaire_ravager_keeps_on_going",
+      "name": "Keeps On Going",
+      "description": "Your follow-through lasts 1 turn longer.",
+      "node_type": "passive",
+      "tier": 6,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 0.0,
+      "hex_y": 6,
+      "effects": {
+        "legionnaire_longer_follow": 1
+      },
+      "connected_to": [
+        "legionnaire_ravager_worse_for_wear"
+      ],
+      "icon_id": "legionnaire_ravager_keeps_on_going"
+    },
+    {
+      "talent_id": "legionnaire_ravager_end_of_the_argument",
+      "name": "End of the Argument",
+      "description": "Your finishers deal 10% more damage.",
+      "node_type": "passive",
+      "tier": 6,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 0.4,
+      "hex_y": 6,
+      "effects": {
+        "legionnaire_finisher_pct": 0.1
+      },
+      "connected_to": [
+        "legionnaire_ravager_out_of_the_way"
+      ],
+      "icon_id": "legionnaire_ravager_end_of_the_argument"
+    },
+    {
+      "talent_id": "legionnaire_ravager_plate_and_all",
+      "name": "Plate and All",
+      "description": "You gain Attack Power equal to another 2% of the armor on your gear.",
+      "node_type": "passive",
+      "tier": 6,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 0.8,
+      "hex_y": 6,
+      "effects": {
+        "legionnaire_armor_ap": 0.02
+      },
+      "connected_to": [
+        "legionnaire_ravager_nothing_new"
+      ],
+      "icon_id": "legionnaire_ravager_plate_and_all"
+    }
+  ],
+  "_source_note": "Built by tools/build_legionnaire_talents.py from claude/legionnaire_design.md. Values are for one rank."
+}

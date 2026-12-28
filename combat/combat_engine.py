@@ -686,6 +686,9 @@ class CombatEngine:
                                 _tide.on_forced_skip(self, actor)
                             else:
                                 _tide.on_turn_start(self, actor)
+                        from combat import force as _force
+                        if _force.is_legionnaire(actor):
+                            (_force.on_forced_skip if getattr(actor, "is_stunned", False) else _force.on_turn_start)(self, actor)
                     except Exception as _e:                        # noqa: BLE001
                         self.combat_log.append(f"(tide error: {type(_e).__name__}: {_e})")
                 if getattr(actor, "is_stunned", False):
@@ -733,7 +736,8 @@ class CombatEngine:
             if _ab is not None and getattr(_ab, "target_type", None) != "enemy_aoe":
                 return False, f"{target.name} is phased out. Single-target attacks can't hit it until its next turn."
         from combat import tide as _tide
-        _tide_before = _tide.snapshot_enemies(self) if _tide.is_tideweaver(actor) else None
+        from combat import force as _force
+        _tide_before = _tide.snapshot_enemies(self) if _tide.is_tideweaver(actor) or _force.is_legionnaire(actor) else None
         self._eye = actor if self.__dict__.get("_places") else None
         try:
             result = self._execute_ability_core(actor, ability_id, target)
@@ -746,6 +750,12 @@ class CombatEngine:
                                  _tide_before)
             except Exception as _e:                                # noqa: BLE001
                 self.combat_log.append(f"(tide error: {type(_e).__name__}: {_e})")
+        if result and result[0] and _force.is_legionnaire(actor):
+            try:
+                book = getattr(actor, "ability_book", None)
+                _force.after_cast(self, actor, book.get_ability(ability_id) if book is not None else None, target, _tide_before)
+            except Exception as _e:                                # noqa: BLE001
+                self.combat_log.append(f"(force error: {type(_e).__name__}: {_e})")
         if self.is_ally(actor):
             try:
                 from combat import encounters as _enc
@@ -1209,7 +1219,9 @@ class CombatEngine:
         Tide once for the whole turn, however many times it was hit (combat/tide.py, design v6)."""
         enemy = self.current_actor
         from combat import tide as _tide
+        from combat import force as _force
         snap = _tide.snapshot(self.party.members if self.party else [])
+        struck = _force.snapshot(self.party.members if self.party else [])
         self._eye = enemy if self.__dict__.get("_places") else None
         try:
             self._execute_monster_action_core()
@@ -1219,6 +1231,11 @@ class CombatEngine:
                 _tide.after_enemy_action(self, enemy, snap)
             except Exception as _e:                                # noqa: BLE001
                 self.combat_log.append(f"(tide error: {type(_e).__name__}: {_e})")
+            if struck:
+                try:
+                    _force.after_enemy_action(self, enemy, struck)
+                except Exception as _e:                            # noqa: BLE001
+                    self.combat_log.append(f"(force error: {type(_e).__name__}: {_e})")
 
     def _execute_monster_action_core(self):
         """Execute the current enemy's turn using Monster's own AI/abilities."""

@@ -269,6 +269,7 @@ class CastPanel:
             ResourceType.MANA: actor.current_mana,
             ResourceType.RAGE: actor.current_rage,
             ResourceType.ENERGY: actor.current_energy,
+            ResourceType.FORCE: actor.current_rage,
         }
         return pools.get(resource, 9999) >= cost
 
@@ -308,6 +309,7 @@ class CastPanel:
             ResourceType.MANA: "Mana",
             ResourceType.RAGE: "Rage",
             ResourceType.ENERGY: "Energy",
+            ResourceType.FORCE: "Force",
         }.get(resource, "")
 
     # ------------------------------------------------------------------
@@ -391,6 +393,7 @@ class CastPanel:
             ResourceType.MANA: actor.current_mana,
             ResourceType.RAGE: actor.current_rage,
             ResourceType.ENERGY: actor.current_energy,
+            ResourceType.FORCE: actor.current_rage,
         }
         current_resource = pools.get(resource)
         resource_label = self._resource_abbrev(actor)

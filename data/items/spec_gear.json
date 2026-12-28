@@ -1413,5 +1413,47 @@
       "off_hand": "sword_1h",
       "ranged": "crossbow"
     }
+  },
+  "legionnaire_requital": {
+    "class": "Legionnaire",
+    "role": "tank",
+    "role_source": "Kyle and a friend, 28 Dec 2026",
+    "stat_template": "str_physical",
+    "armor_type": "plate",
+    "school": null,
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "sword_1h",
+      "off_hand": "shield",
+      "ranged": null
+    }
+  },
+  "legionnaire_ravager": {
+    "class": "Legionnaire",
+    "role": "melee_dps",
+    "role_source": "Kyle and a friend, 28 Dec 2026",
+    "stat_template": "str_physical",
+    "armor_type": "plate",
+    "school": null,
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "axe_2h",
+      "off_hand": null,
+      "ranged": null
+    }
+  },
+  "legionnaire_cataclysm": {
+    "class": "Legionnaire",
+    "role": "ranged_dps",
+    "role_source": "Kyle and a friend, 28 Dec 2026",
+    "stat_template": "str_physical",
+    "armor_type": "plate",
+    "school": null,
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "mace_1h",
+      "off_hand": "shield",
+      "ranged": null
+    }
   }
 }

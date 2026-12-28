@@ -1,0 +1,513 @@
+{
+  "spec_name": "Requital",
+  "tree_id": "legionnaire_requital",
+  "description": "The tank. Everything you do to him, you get back. He picks what it comes back as: fire, frost, storm or stone.",
+  "tier_requirements": {
+    "0": 0,
+    "1": 5,
+    "2": 10,
+    "3": 15,
+    "4": 20,
+    "5": 25,
+    "6": 30
+  },
+  "nodes": [
+    {
+      "talent_id": "legionnaire_requital_thick_plate",
+      "name": "Thick Plate",
+      "description": "Increases your Armor by 3% per rank.",
+      "node_type": "passive",
+      "tier": 0,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -0.8,
+      "hex_y": -6,
+      "effects": {
+        "armor_pct": 3
+      },
+      "connected_to": [],
+      "icon_id": "legionnaire_requital_thick_plate"
+    },
+    {
+      "talent_id": "legionnaire_requital_quick_to_answer",
+      "name": "Quick to Answer",
+      "description": "What you give back hits 4% harder per rank.",
+      "node_type": "passive",
+      "tier": 0,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -0.4,
+      "hex_y": -6,
+      "effects": {
+        "legionnaire_answer_pct": 0.04
+      },
+      "connected_to": [],
+      "icon_id": "legionnaire_requital_quick_to_answer"
+    },
+    {
+      "talent_id": "legionnaire_requital_good_boots",
+      "name": "Good Boots",
+      "description": "Increases your Stamina by 3% per rank.",
+      "node_type": "passive",
+      "tier": 0,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.4,
+      "hex_y": -6,
+      "effects": {
+        "stamina_pct": 3
+      },
+      "connected_to": [],
+      "icon_id": "legionnaire_requital_good_boots"
+    },
+    {
+      "talent_id": "legionnaire_requital_behind_the_boss",
+      "name": "Behind the Boss",
+      "description": "Increases your chance to block by 1% per rank.",
+      "node_type": "passive",
+      "tier": 0,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.8,
+      "hex_y": -6,
+      "effects": {
+        "block": 1
+      },
+      "connected_to": [],
+      "icon_id": "legionnaire_requital_behind_the_boss"
+    },
+    {
+      "talent_id": "legionnaire_requital_slow_burner",
+      "name": "Slow Burner",
+      "description": "Scorched burns 10% hotter per rank.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -0.4,
+      "hex_y": -4,
+      "effects": {
+        "legionnaire_scorch_pct": 0.1
+      },
+      "connected_to": [
+        "legionnaire_requital_quick_to_answer"
+      ],
+      "icon_id": "legionnaire_requital_slow_burner"
+    },
+    {
+      "talent_id": "legionnaire_requital_bite_of_the_cold",
+      "name": "Bite of the Cold",
+      "description": "A Frostbitten enemy deals 1% less damage per rank.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 0.0,
+      "hex_y": -4,
+      "effects": {
+        "legionnaire_frost_weaken": 1
+      },
+      "connected_to": [
+        "legionnaire_requital_quick_to_answer"
+      ],
+      "icon_id": "legionnaire_requital_bite_of_the_cold"
+    },
+    {
+      "talent_id": "legionnaire_requital_loud_as_anything",
+      "name": "Loud as Anything",
+      "description": "Increases the threat you cause by 5% per rank.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.4,
+      "hex_y": -4,
+      "effects": {
+        "threat_generation_pct": 0.05
+      },
+      "connected_to": [
+        "legionnaire_requital_good_boots"
+      ],
+      "icon_id": "legionnaire_requital_loud_as_anything"
+    },
+    {
+      "talent_id": "legionnaire_requital_cracks_in_it",
+      "name": "Cracks in It",
+      "description": "Crushed takes 2% more armor per rank.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 0.8,
+      "hex_y": -4,
+      "effects": {
+        "legionnaire_crush_armor": 2
+      },
+      "connected_to": [
+        "legionnaire_requital_behind_the_boss"
+      ],
+      "icon_id": "legionnaire_requital_cracks_in_it"
+    },
+    {
+      "talent_id": "legionnaire_requital_runs_hot",
+      "name": "Runs Hot",
+      "description": "Scorched burns 1 turn longer.",
+      "node_type": "passive",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -0.8,
+      "hex_y": -2,
+      "effects": {
+        "legionnaire_scorch_turns": 1
+      },
+      "connected_to": [
+        "legionnaire_requital_slow_burner"
+      ],
+      "icon_id": "legionnaire_requital_runs_hot"
+    },
+    {
+      "talent_id": "legionnaire_requital_one_more_spark",
+      "name": "One More Spark",
+      "description": "In Storm Temper, the spark jumps to 1 more enemy.",
+      "node_type": "passive",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -0.4,
+      "hex_y": -2,
+      "effects": {
+        "legionnaire_more_jumps": 1
+      },
+      "connected_to": [
+        "legionnaire_requital_slow_burner"
+      ],
+      "icon_id": "legionnaire_requital_one_more_spark"
+    },
+    {
+      "talent_id": "legionnaire_requital_drumbeat",
+      "name": "Drumbeat",
+      "description": "Drum the Shield builds 5 more Force per rank.",
+      "node_type": "passive",
+      "tier": 2,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 0.0,
+      "hex_y": -2,
+      "effects": {
+        "legionnaire_drum_force": 5
+      },
+      "connected_to": [
+        "legionnaire_requital_bite_of_the_cold"
+      ],
+      "icon_id": "legionnaire_requital_drumbeat"
+    },
+    {
+      "talent_id": "legionnaire_requital_bruises",
+      "name": "Bruises",
+      "description": "Every hit you take builds 1 more Force per rank.",
+      "node_type": "passive",
+      "tier": 2,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.4,
+      "hex_y": -2,
+      "effects": {
+        "legionnaire_struck_force": 1
+      },
+      "connected_to": [
+        "legionnaire_requital_loud_as_anything"
+      ],
+      "icon_id": "legionnaire_requital_bruises"
+    },
+    {
+      "talent_id": "legionnaire_requital_fire_in_the_belly",
+      "name": "Fire in the Belly",
+      "description": "The Fire part of what you give back hits 5% harder per rank.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -0.8,
+      "hex_y": 0,
+      "effects": {
+        "legionnaire_fire_pct": 0.05
+      },
+      "connected_to": [
+        "legionnaire_requital_runs_hot"
+      ],
+      "icon_id": "legionnaire_requital_fire_in_the_belly"
+    },
+    {
+      "talent_id": "legionnaire_requital_cold_blooded_answer",
+      "name": "Cold Answer",
+      "description": "The Frost part of what you give back hits 5% harder per rank.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -0.4,
+      "hex_y": 0,
+      "effects": {
+        "legionnaire_frost_pct": 0.05
+      },
+      "connected_to": [
+        "legionnaire_requital_one_more_spark"
+      ],
+      "icon_id": "legionnaire_requital_cold_blooded_answer"
+    },
+    {
+      "talent_id": "legionnaire_requital_live_wire_answer",
+      "name": "Bare Wire",
+      "description": "The Nature part of what you give back hits 5% harder per rank.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.4,
+      "hex_y": 0,
+      "effects": {
+        "legionnaire_storm_pct": 0.05
+      },
+      "connected_to": [
+        "legionnaire_requital_bruises"
+      ],
+      "icon_id": "legionnaire_requital_live_wire_answer"
+    },
+    {
+      "talent_id": "legionnaire_requital_weight_behind_it",
+      "name": "Weight Behind It",
+      "description": "In Stone Temper, the Physical part of what you give back hits 5% harder per rank.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.8,
+      "hex_y": 0,
+      "effects": {
+        "legionnaire_stone_pct": 0.05
+      },
+      "connected_to": [
+        "legionnaire_requital_bruises"
+      ],
+      "icon_id": "legionnaire_requital_weight_behind_it"
+    },
+    {
+      "talent_id": "legionnaire_requital_send_it_round",
+      "name": "Send It Round",
+      "description": "Teaches Send It Round, which hits every enemy with extra threat. They deal 5% less damage for 2 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -0.8,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "legionnaire_send_it_round"
+      },
+      "connected_to": [
+        "legionnaire_requital_fire_in_the_belly"
+      ],
+      "icon_id": "legionnaire_send_it_round"
+    },
+    {
+      "talent_id": "legionnaire_requital_through_and_through",
+      "name": "Through and Through",
+      "description": "Your temper turns 10% more of what you give back per rank. At five ranks it turns all of it.",
+      "node_type": "passive",
+      "tier": 4,
+      "max_points": 5,
+      "cost_per_point": 1,
+      "hex_x": -0.4,
+      "hex_y": 2,
+      "effects": {
+        "legionnaire_turned": 0.1
+      },
+      "connected_to": [
+        "legionnaire_requital_cold_blooded_answer"
+      ],
+      "icon_id": "legionnaire_requital_through_and_through"
+    },
+    {
+      "talent_id": "legionnaire_requital_nobody_home",
+      "name": "Nobody Home",
+      "description": "If nobody hit you since your last turn, you gain 8 Force per rank.",
+      "node_type": "passive",
+      "tier": 4,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 0.0,
+      "hex_y": 2,
+      "effects": {
+        "legionnaire_restless_force": 8
+      },
+      "connected_to": [
+        "legionnaire_requital_live_wire_answer"
+      ],
+      "icon_id": "legionnaire_requital_nobody_home"
+    },
+    {
+      "talent_id": "legionnaire_requital_settled_scores",
+      "name": "Settled Scores",
+      "description": "What Settle Up sets off is 8% stronger per rank.",
+      "node_type": "passive",
+      "tier": 4,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.4,
+      "hex_y": 2,
+      "effects": {
+        "legionnaire_settle_pct": 0.08
+      },
+      "connected_to": [
+        "legionnaire_requital_live_wire_answer"
+      ],
+      "icon_id": "legionnaire_requital_settled_scores"
+    },
+    {
+      "talent_id": "legionnaire_requital_plenty_of_room",
+      "name": "Plenty of Room",
+      "description": "You no longer take more damage above 75 Force.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -0.4,
+      "hex_y": 4,
+      "effects": {
+        "legionnaire_deep_breath": 1
+      },
+      "connected_to": [
+        "legionnaire_requital_through_and_through"
+      ],
+      "icon_id": "legionnaire_requital_plenty_of_room"
+    },
+    {
+      "talent_id": "legionnaire_requital_arms_length",
+      "name": "Arm's Length",
+      "description": "Reduces all damage you take by 1% per rank.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.0,
+      "hex_y": 4,
+      "effects": {
+        "damage_taken_pct": -0.01
+      },
+      "connected_to": [
+        "legionnaire_requital_nobody_home"
+      ],
+      "icon_id": "legionnaire_requital_arms_length"
+    },
+    {
+      "talent_id": "legionnaire_requital_never_moved_much",
+      "name": "Never Moved Much",
+      "description": "Unmoved's cooldown is 1 turn shorter per rank.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 0.4,
+      "hex_y": 4,
+      "effects": {
+        "ability_legionnaire_unmoved_cooldown": 1
+      },
+      "connected_to": [
+        "legionnaire_requital_settled_scores"
+      ],
+      "icon_id": "legionnaire_requital_never_moved_much"
+    },
+    {
+      "talent_id": "legionnaire_requital_magic_or_not",
+      "name": "Magic or Not",
+      "description": "You take 2% less magic damage per rank.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 0.8,
+      "hex_y": 4,
+      "effects": {
+        "magic_damage_taken_pct": -0.02
+      },
+      "connected_to": [
+        "legionnaire_requital_settled_scores"
+      ],
+      "icon_id": "legionnaire_requital_magic_or_not"
+    },
+    {
+      "talent_id": "legionnaire_requital_the_last_word",
+      "name": "The Last Word",
+      "description": "Teaches The Last Word, which raises your maximum health by 30% for 3 turns.",
+      "node_type": "active",
+      "tier": 6,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -0.8,
+      "hex_y": 6,
+      "effects": {
+        "unlock_ability": "legionnaire_last_word"
+      },
+      "connected_to": [
+        "legionnaire_requital_plenty_of_room"
+      ],
+      "icon_id": "legionnaire_last_word"
+    },
+    {
+      "talent_id": "legionnaire_requital_room_for_everybody",
+      "name": "Room for Everybody",
+      "description": "What you give back is spread less thin over a crowd: about 10% more for each of four enemies.",
+      "node_type": "passive",
+      "tier": 6,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -0.4,
+      "hex_y": 6,
+      "effects": {
+        "legionnaire_less_thin": 0.1
+      },
+      "connected_to": [
+        "legionnaire_requital_plenty_of_room"
+      ],
+      "icon_id": "legionnaire_requital_room_for_everybody"
+    },
+    {
+      "talent_id": "legionnaire_requital_holding_a_grudge",
+      "name": "Holding a Grudge",
+      "description": "At 100 Force, what you give back hits 20% harder still.",
+      "node_type": "passive",
+      "tier": 6,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 0.4,
+      "hex_y": 6,
+      "effects": {
+        "legionnaire_held_answer": 0.2
+      },
+      "connected_to": [
+        "legionnaire_requital_never_moved_much"
+      ],
+      "icon_id": "legionnaire_requital_holding_a_grudge"
+    },
+    {
+      "talent_id": "legionnaire_requital_something_kept_back",
+      "name": "Something Kept Back",
+      "description": "Everything You Gave Me leaves you 25 Force.",
+      "node_type": "passive",
+      "tier": 6,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 0.8,
+      "hex_y": 6,
+      "effects": {
+        "legionnaire_keeps_back": 25
+      },
+      "connected_to": [
+        "legionnaire_requital_magic_or_not"
+      ],
+      "icon_id": "legionnaire_requital_something_kept_back"
+    }
+  ],
+  "_source_note": "Built by tools/build_legionnaire_talents.py from claude/legionnaire_design.md. Values are for one rank."
+}

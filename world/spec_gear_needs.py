@@ -246,6 +246,13 @@ SPEC_GEAR = {
         "Kyle 20 Dec: every Tideweaver spec is spirit heavy; 'Abyss is shadow and frost'"),
     "tideweaver_tempest": ("cloth", "spi_healer", "ranged_dps",
         "Kyle 20 Dec: every Tideweaver spec is spirit heavy; 'Tempest is nature and frost'"),
+    # Class 32, the Legionnaire (Kyle and a friend, 28 Dec 2026): "All plate yes. They'll still be 'physical' in the core"
+    "legionnaire_requital": ("plate", "str_physical", "tank",
+        "Kyle 28 Dec: 'Likely a plate, definitely a shield build'"),
+    "legionnaire_ravager": ("plate", "str_physical", "melee_dps",
+        "Kyle 28 Dec: all plate, physical in the core; a two-hander or a weapon in each hand"),
+    "legionnaire_cataclysm": ("plate", "str_physical", "ranged_dps",
+        "Kyle 28 Dec: a one-hander and shield; its throws run on Attack Power and the weapon, never the ranged slot"),
 }
 
 

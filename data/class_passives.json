@@ -35,5 +35,46 @@
    "spec": "tideweaver_tempest",
    "text": "Each wave you cast in a row makes the next one hit {swell}% harder, up to {swell_max}% at {waves} waves. Passing a turn resets it."
   }
+ ],
+ "Legionnaire": [
+  {
+   "name": "Weight of Two Worlds",
+   "text": "You gain Attack Power equal to {armor_ap}% of the armor on your gear."
+  },
+  {
+   "name": "Payback",
+   "spec": "legionnaire_requital",
+   "text": "In Payback Stance, every enemy that hits you takes damage at once, up to {answer_held}% more at 100 Force. It's spread thinner over a crowd: {two_up}% each for two enemies, and {four_up}% each for four."
+  },
+  {
+   "name": "Tempers",
+   "spec": "legionnaire_requital",
+   "text": "Your temper turns {turned}% of what you give back into its own kind of damage, and leaves its mark on whoever it lands on."
+  },
+  {
+   "name": "Full to the Brim",
+   "spec": "legionnaire_requital",
+   "text": "Above {over} Force you take {over_takes}% more damage."
+  },
+  {
+   "name": "Follow-Through",
+   "spec": "legionnaire_ravager",
+   "text": "After a finisher, for {follow} turns, your swings carry into a second enemy and your skills cost nothing. It lasts a turn longer with a weapon in each hand."
+  },
+  {
+   "name": "In Your Hands",
+   "spec": "legionnaire_ravager",
+   "text": "A swing builds {two} Force with a two-hander and {one} with anything else. Above {over} Force you lose {drain} at the start of your turn."
+  },
+  {
+   "name": "The Draw",
+   "spec": "legionnaire_cataclysm",
+   "text": "Each time you draw back, your next throw's {draw}% stronger. One draw hits a whole row and two hit everybody, the others for {reach}% as much. A hit that lands on you knocks {knocked} Force off."
+  },
+  {
+   "name": "What It Leaves",
+   "spec": "legionnaire_cataclysm",
+   "text": "A drawn throw changes the ground for {ground} turns. Broken Ground spreads your next Cinderfall, Scorched Ground makes your next Chain Discharge strike critically, and Live Air brings your next Faultline down twice."
+  }
  ]
 }

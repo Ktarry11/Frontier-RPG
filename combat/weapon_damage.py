@@ -95,6 +95,8 @@ def average_roll(caster, mode):
 
 def mode_for(ability, caster):
     """Which hand(s) this physical ability uses: "ranged", "both" or "main"."""
+    if getattr(caster, "char_class", None) == "Legionnaire":
+        return "both" if ability.is_basic_attack(caster) or getattr(ability, "strikes_both_weapons", False) else "main"    # he throws it off his weapon and shield, not out of the ranged slot
     if ability.effect_type == "ranged_damage" or getattr(ability, "reach", None) == "ranged" \
             or getattr(ability, "requires_ranged_weapon", None):
         return "ranged"

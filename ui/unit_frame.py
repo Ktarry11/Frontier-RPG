@@ -10,7 +10,7 @@ import pygame
 
 from ui import theme
 
-RESOURCE_COLOURS = {"mana": (70, 120, 230), "rage": (200, 60, 55), "energy": (225, 200, 60)}
+RESOURCE_COLOURS = {"mana": (70, 120, 230), "rage": (200, 60, 55), "energy": (225, 200, 60), "force": (222, 150, 64)}
 
 
 def _resource(char):
@@ -24,6 +24,7 @@ def _resource(char):
         "mana": (getattr(char, "current_mana", 0), getattr(char, "mana", 0)),
         "rage": (getattr(char, "current_rage", 0), getattr(char, "max_rage", 0)),
         "energy": (getattr(char, "current_energy", 0), getattr(char, "max_energy", 0)),
+        "force": (getattr(char, "current_rage", 0), getattr(char, "max_rage", 0)),
     }
     key = getattr(rtype, "value", rtype)
     if key in pools:

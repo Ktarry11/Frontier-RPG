@@ -82,6 +82,8 @@ CLASS_WEAPON_TYPE = {
     "Knight of Xoroth": "sword_1h", "Templar": "sword_1h", "Ranger": "bow",
     # Class 31
     "Tideweaver": "staff",
+    # Class 32
+    "Legionnaire": "mace_1h",
 }
 
 #: weapon_types that occupy the Ranged equipment slot rather than
