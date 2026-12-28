@@ -341,10 +341,13 @@
       "item_level": 76,
       "rarity": "rare",
       "required_level": 60,
-      "primary_stats": {},
+      "primary_stats": {
+        "intellect": 16,
+        "stamina": 16
+      },
       "secondary_stats": {
-        "healing_power": 60,
-        "mp5": 9
+        "healing_power": 43,
+        "mp5": 3
       },
       "stat_template": "spi_healer",
       "item_id": "vdm_knee_joint_oil"
@@ -415,11 +418,12 @@
       "required_level": 60,
       "weapon_type": "staff",
       "primary_stats": {
-        "spirit": 34
+        "intellect": 61,
+        "stamina": 61
       },
       "secondary_stats": {
-        "healing_power": 186,
-        "mp5": 19
+        "healing_power": 168,
+        "mp5": 13
       },
       "weapon_damage_min": 138,
       "weapon_damage_max": 187,

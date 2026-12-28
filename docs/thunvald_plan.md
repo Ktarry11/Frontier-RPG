@@ -71,16 +71,16 @@ The names are made up, and they're checked against everything in the game. No tw
 | 18 | **Kongsfall** | 4 | The broken crown of the old kings, above everything | There's nothing over you at all. |
 
 ## The raids (T2, item level 86 and up)
-Kyle, 28 Dec 2026: "Leviathan won't be the big raid though. It's a medium size one." "I want 2 medium, 1 small, a few one-offs and then a large one." "So the entire T2 will be the island. So keep making varied zones." So every T2 raid, and every one-off, is on Thunvald. Nor does everything have to be Norse: "Not every raid is Norse. Some variation even in towns and dungeon", and "Still fantasy. Don't lose the wow / FF style."
+Kyle, 28 Dec 2026: "Leviathan won't be the big raid though. It's a medium size one." "I want 2 medium, 1 small, a few one-offs and then a large one." "So the entire T2 will be the island. So keep making varied zones." So T2 is Thunvald, and the Unwound Hours besides. Nor does everything have to be Norse: "Not every raid is Norse. Some variation even in towns and dungeon", and "Still fantasy. Don't lose the wow / FF style."
 The large one's built up across the whole continent: every country has a stone in it with its own king's name and his piece of the oath, and you've met them all before you climb to Kongsfall. Sotviken's is King Aurvald, at the end of the Old Slip.
 Himmelhval's raid can be run again and again, like any other. How it ends is only story. Her heart's one of its bosses.
 
 | Raid | Size | Where |
 |---|---|---|
 | **Himmelhval**, the beast | Medium | Off Hjarteslag |
-| One under the sea | Medium | Under one of the island's own waters (not picked yet) |
-| One in another time | Small (Claude's pick of the three to be the small one, and he's been told) | A door somewhere on the island (not picked yet) |
-| A few one-offs, with one boss each | One boss | Not picked yet |
+| One in another time | Medium, and the Unwound Hours get bigger round it (Kyle, 28 Dec: "that extra unwound is good", "Let's expand it out") | The Unwound Hours |
+| One under the sea | Small (Claude's pick, and he's been told) | Under one of the island's own waters (not picked yet) |
+| A few one-offs, with one boss each | One boss | On the island (not picked yet) |
 | **The dead kings' court** | Large | Kongsfall |
 
 ## Where it's at
@@ -118,7 +118,12 @@ Kept up to date in the same commit as the work. "Built" means that its checks pa
 
 ## What a zone has before it's called done
 A brief, a map (240 wide or more), a town, about 20 quests with one chain that leaves the zone, three rares, at least one dungeon with four to six bosses and a heroic-only one, a cave, gathering, Storied pieces and backgrounds. For step 4, its mythic wings and callboards go in with it.
+**Every dungeon and cave has a shape of its own** (Kyle, 28 Dec: "Have dungeon and map variety bro..you're getting boring again", "Dungeons can be multiple levels and larger as they're end game. Same with larger caves", "if you can't tell what dungeon you're in, or remember a cave then it's a chore"). A dungeon has two floors or more, and the second one's a different place. The shapes are in `tools/deep_layouts.py`, and `python3 tools/deep_layouts.py plans OUT.png` draws all of them side by side: look at that before you add another. The test is one screenshot: if you couldn't say which one it is, it gets redrawn.
 **When new zones are in, run `bash tools/finish_zones.sh`, and don't push until it says ALL CLEAN.**
+
+## Crafting, 325 to 350 (after the maps and raids are drawn and done)
+Kyle, 28 Dec 2026: "with T2 after everything is drawn and done we need to expand crafting from 325 to 350 for T2. So new gatherables, crafting, every profession. Raid crafting etc".
+New ore, herbs, leather, cloth, fish and gems on the island; recipes up to 350 for every profession; the T2 raids' own materials and patterns; and the crafted epics' next steps up.
 
 ## Not decided (ask Kyle)
 - Which one-offs there are, and where.

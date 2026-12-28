@@ -1,0 +1,818 @@
+{
+  "_notes": "Hjarteslag's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/hjarteslag_data.py.",
+  "Old Barnacleback": [
+    {
+      "name": "Reefback Bulwark",
+      "slot": "off_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 116
+      },
+      "armor_value": 2626,
+      "block_value": 306,
+      "stat_template": "str_physical",
+      "item_id": "hja_reefback_bulwark"
+    },
+    {
+      "name": "Barnacle-Crusted Gauntlets",
+      "slot": "hands",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 46,
+        "stamina": 26
+      },
+      "secondary_stats": {
+        "attack_power": 118
+      },
+      "armor_type": "plate",
+      "armor_value": 1404,
+      "stat_template": "str_physical",
+      "item_id": "hja_barnacle_crusted_gauntlets",
+      "identity": "strength",
+      "spread_role": "phys"
+    },
+    {
+      "name": "Coral-Splitter",
+      "slot": "main_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 70,
+        "stamina": 87
+      },
+      "secondary_stats": {
+        "defense_rating": 53
+      },
+      "weapon_damage_min": 418,
+      "weapon_damage_max": 566,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "hja_coral_splitter"
+    },
+    {
+      "name": "Lurker's Pearl",
+      "slot": "neck",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 121,
+        "mp5": 10
+      },
+      "stat_template": "spi_healer",
+      "item_id": "hja_lurkers_pearl"
+    }
+  ],
+  "Aurelisk, the Golden Ray": [
+    {
+      "name": "Cloak of the Golden Wake",
+      "slot": "back",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 37,
+        "spirit": 37
+      },
+      "secondary_stats": {
+        "healing_power": 102
+      },
+      "armor_type": "cloth",
+      "armor_value": 260,
+      "stat_template": "spi_healer",
+      "item_id": "hja_cloak_of_the_golden_wake"
+    },
+    {
+      "name": "Aurelisk's Barb",
+      "slot": "main_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 89,
+        "agility": 89
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 418,
+      "weapon_damage_max": 566,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "hja_aurelisks_barb"
+    },
+    {
+      "name": "Sunlit Wing Circlet",
+      "slot": "head",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 65,
+        "intellect": 65
+      },
+      "secondary_stats": {
+        "attack_power": 78,
+        "crit_chance_physical": 23
+      },
+      "armor_type": "mail",
+      "armor_value": 1144,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "hja_sunlit_wing_circlet"
+    },
+    {
+      "name": "Ring of Turned Light",
+      "slot": "ring",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 34,
+        "stamina": 34
+      },
+      "secondary_stats": {
+        "spell_power": 85,
+        "crit_chance_spell": 24
+      },
+      "stat_template": "int_caster",
+      "item_id": "hja_ring_of_turned_light"
+    }
+  ],
+  "Skarvind": [
+    {
+      "name": "Galewing Longbow",
+      "slot": "ranged",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "strength": 65,
+        "agility": 65
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 355,
+      "weapon_damage_max": 481,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "hja_galewing_longbow"
+    },
+    {
+      "name": "Skarvind's Crest",
+      "slot": "head",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 87,
+        "agility": 58
+      },
+      "secondary_stats": {
+        "defense_rating": 41,
+        "hit_rating": 27
+      },
+      "armor_type": "leather",
+      "armor_value": 715,
+      "stat_template": "agi_physical",
+      "item_id": "hja_skarvinds_crest",
+      "identity": "bear",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Bolt-Rider's Boots",
+      "slot": "feet",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 51,
+        "intellect": 51
+      },
+      "secondary_stats": {
+        "attack_power": 88
+      },
+      "armor_type": "mail",
+      "armor_value": 936,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "hja_bolt_riders_boots"
+    },
+    {
+      "name": "Pinion of the High Wind",
+      "slot": "off_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 17,
+        "spirit": 17
+      },
+      "secondary_stats": {
+        "healing_power": 45
+      },
+      "stat_template": "spi_healer",
+      "item_id": "hja_pinion_of_the_high_wind"
+    }
+  ],
+  "Voltgrim, Warden of the Coils": [
+    {
+      "name": "Voltgrim's Coil",
+      "slot": "ring",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 38
+      },
+      "secondary_stats": {
+        "spell_power": 99,
+        "crit_chance_spell": 26
+      },
+      "stat_template": "int_caster",
+      "item_id": "hja_voltgrims_coil"
+    },
+    {
+      "name": "Grounded Sabatons",
+      "slot": "feet",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 72
+      },
+      "secondary_stats": {
+        "defense_rating": 58,
+        "dodge_rating": 39
+      },
+      "armor_type": "plate",
+      "armor_value": 1404,
+      "stat_template": "str_physical",
+      "item_id": "hja_grounded_sabatons"
+    },
+    {
+      "name": "Stormwarden's Vest",
+      "slot": "chest",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 77,
+        "agility": 77
+      },
+      "secondary_stats": {
+        "attack_power": 92,
+        "crit_chance_physical": 27
+      },
+      "armor_type": "leather",
+      "armor_value": 845,
+      "stat_template": "agi_physical",
+      "item_id": "hja_stormwardens_vest"
+    },
+    {
+      "name": "Rod of the Forked Current",
+      "slot": "ranged",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 38
+      },
+      "secondary_stats": {
+        "spell_power": 99,
+        "crit_chance_spell": 26
+      },
+      "weapon_damage_min": 355,
+      "weapon_damage_max": 481,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "hja_rod_of_the_forked_current"
+    }
+  ],
+  "The Twin Strokes": [
+    {
+      "name": "Left Stroke",
+      "slot": "main_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 70,
+        "stamina": 87
+      },
+      "secondary_stats": {
+        "defense_rating": 53
+      },
+      "weapon_damage_min": 418,
+      "weapon_damage_max": 566,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "hja_left_stroke"
+    },
+    {
+      "name": "Right Stroke",
+      "slot": "main_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 166,
+        "mp5": 14
+      },
+      "weapon_damage_min": 418,
+      "weapon_damage_max": 566,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "hja_right_stroke"
+    },
+    {
+      "name": "Anvil-Spark Legguards",
+      "slot": "legs",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 80,
+        "stamina": 104
+      },
+      "secondary_stats": {
+        "defense_rating": 62
+      },
+      "armor_type": "plate",
+      "armor_value": 2028,
+      "stat_template": "str_physical",
+      "item_id": "hja_anvil_spark_legguards"
+    },
+    {
+      "name": "Bracers Worn Half a Beat Apart",
+      "slot": "wrist",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 51,
+        "intellect": 51
+      },
+      "secondary_stats": {
+        "attack_power": 88
+      },
+      "armor_type": "mail",
+      "armor_value": 936,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "hja_bracers_worn_half_a_beat_apart"
+    }
+  ],
+  "The Tempest in Irons": [
+    {
+      "name": "Robe of the Shackled Gale",
+      "slot": "chest",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 64
+      },
+      "secondary_stats": {
+        "spell_power": 160,
+        "crit_chance_spell": 43
+      },
+      "armor_type": "cloth",
+      "armor_value": 422,
+      "stat_template": "int_caster",
+      "item_id": "hja_robe_of_the_shackled_gale"
+    },
+    {
+      "name": "Bar From the Storm Cage",
+      "slot": "two_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 140,
+        "intellect": 140
+      },
+      "secondary_stats": {
+        "attack_power": 239
+      },
+      "weapon_damage_min": 565,
+      "weapon_damage_max": 764,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "hja_bar_from_the_storm_cage"
+    },
+    {
+      "name": "Sash of the Open Sky",
+      "slot": "waist",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 43,
+        "spirit": 43
+      },
+      "secondary_stats": {
+        "healing_power": 113
+      },
+      "armor_type": "cloth",
+      "armor_value": 292,
+      "stat_template": "spi_healer",
+      "item_id": "hja_sash_of_the_open_sky"
+    },
+    {
+      "name": "Manacle of the Tempest",
+      "slot": "wrist",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 55,
+        "stamina": 73
+      },
+      "secondary_stats": {
+        "defense_rating": 43
+      },
+      "armor_type": "plate",
+      "armor_value": 1404,
+      "stat_template": "str_physical",
+      "item_id": "hja_manacle_of_the_tempest"
+    }
+  ],
+  "Isgerd Red-Hand": [
+    {
+      "name": "Isgerd's Flensing Blade",
+      "slot": "main_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 89,
+        "agility": 89
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 418,
+      "weapon_damage_max": 566,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "hja_isgerds_flensing_blade"
+    },
+    {
+      "name": "Red-Hand Grips",
+      "slot": "hands",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 32,
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "healing_power": 139
+      },
+      "armor_type": "leather",
+      "armor_value": 585,
+      "stat_template": "spi_healer",
+      "item_id": "hja_red_hand_grips",
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Shoulderguards of the Red Work",
+      "slot": "shoulder",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 65,
+        "stamina": 80
+      },
+      "secondary_stats": {
+        "defense_rating": 41,
+        "hit_rating": 28
+      },
+      "armor_type": "plate",
+      "armor_value": 1716,
+      "stat_template": "str_physical",
+      "item_id": "hja_shoulderguards_of_the_red_work"
+    },
+    {
+      "name": "Whetstone She Wore Down",
+      "slot": "neck",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 65,
+        "agility": 65
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "hja_whetstone_she_wore_down"
+    }
+  ],
+  "Toralf, Master of the Drum": [
+    {
+      "name": "Hammer of the Drum",
+      "slot": "two_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 156,
+        "stamina": 195
+      },
+      "secondary_stats": {
+        "defense_rating": 118
+      },
+      "weapon_damage_min": 565,
+      "weapon_damage_max": 764,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "hja_hammer_of_the_drum"
+    },
+    {
+      "name": "Drummaster's Chestguard",
+      "slot": "chest",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 73,
+        "intellect": 73
+      },
+      "secondary_stats": {
+        "attack_power": 128
+      },
+      "armor_type": "mail",
+      "armor_value": 1352,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "hja_drummasters_chestguard"
+    },
+    {
+      "name": "Hood of the Long Count",
+      "slot": "head",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 52,
+        "spirit": 52
+      },
+      "secondary_stats": {
+        "healing_power": 139
+      },
+      "armor_type": "cloth",
+      "armor_value": 357,
+      "stat_template": "spi_healer",
+      "item_id": "hja_hood_of_the_long_count"
+    },
+    {
+      "name": "Toralf's Counting-Beads",
+      "slot": "off_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "spell_power": 32,
+        "crit_chance_spell": 9
+      },
+      "stat_template": "int_caster",
+      "item_id": "hja_toralfs_counting_beads"
+    }
+  ],
+  "The Silence Between Beats": [
+    {
+      "name": "Staff of the Unstruck Hour",
+      "slot": "two_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 157,
+        "stamina": 157
+      },
+      "secondary_stats": {
+        "spell_power": 200
+      },
+      "weapon_damage_min": 230,
+      "weapon_damage_max": 311,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "hja_staff_of_the_unstruck_hour"
+    },
+    {
+      "name": "Mantle of the Hush",
+      "slot": "shoulder",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 166,
+        "mp5": 14
+      },
+      "armor_type": "leather",
+      "armor_value": 715,
+      "stat_template": "spi_healer",
+      "item_id": "hja_mantle_of_the_hush"
+    },
+    {
+      "name": "Band of the Gap Between",
+      "slot": "ring",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 65,
+        "stamina": 65
+      },
+      "secondary_stats": {},
+      "stat_template": "str_int_hybrid",
+      "item_id": "hja_band_of_the_gap_between"
+    },
+    {
+      "name": "Soundless Blade",
+      "slot": "main_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 71,
+        "stamina": 71
+      },
+      "secondary_stats": {
+        "attack_power": 84,
+        "haste": 27
+      },
+      "weapon_damage_min": 418,
+      "weapon_damage_max": 566,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "hja_soundless_blade"
+    }
+  ],
+  "Gnawmother": [
+    {
+      "name": "Gnawmother's Ruby Mandible",
+      "slot": "main_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "agility": 89,
+        "stamina": 89
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 418,
+      "weapon_damage_max": 566,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "hja_gnawmothers_ruby_mandible"
+    },
+    {
+      "name": "Belt of the Swollen Glow",
+      "slot": "waist",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 136,
+        "mp5": 12
+      },
+      "armor_type": "leather",
+      "armor_value": 585,
+      "stat_template": "spi_healer",
+      "item_id": "hja_belt_of_the_swollen_glow"
+    },
+    {
+      "name": "Gillsilk Trousers",
+      "slot": "legs",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 197,
+        "mp5": 17
+      },
+      "armor_type": "cloth",
+      "armor_value": 422,
+      "stat_template": "spi_healer",
+      "item_id": "hja_gillsilk_trousers"
+    },
+    {
+      "name": "Fold-Walker's Slippers",
+      "slot": "feet",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 57,
+        "stamina": 57
+      },
+      "secondary_stats": {
+        "spell_power": 74
+      },
+      "armor_type": "cloth",
+      "armor_value": 292,
+      "stat_template": "int_caster",
+      "item_id": "hja_fold_walkers_slippers"
+    }
+  ],
+  "Thrymgar, the First Hook": [
+    {
+      "name": "Thrymgar's Barb",
+      "slot": "two_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 156,
+        "stamina": 195
+      },
+      "secondary_stats": {
+        "defense_rating": 118
+      },
+      "weapon_damage_min": 565,
+      "weapon_damage_max": 764,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "hja_thrymgars_barb"
+    },
+    {
+      "name": "Rust-Eaten Chain Coif",
+      "slot": "head",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 63,
+        "intellect": 63
+      },
+      "secondary_stats": {
+        "attack_power": 107
+      },
+      "armor_type": "mail",
+      "armor_value": 1144,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "hja_rust_eaten_chain_coif"
+    },
+    {
+      "name": "Eight-Hundred-Year Link",
+      "slot": "waist",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 36
+      },
+      "secondary_stats": {
+        "healing_power": 132,
+        "mp5": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 1404,
+      "stat_template": "spi_healer",
+      "item_id": "hja_eight_hundred_year_link",
+      "identity": "plate_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Thumbprint in Iron",
+      "slot": "ring",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 38,
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 48,
+        "dodge_rating": 29
+      },
+      "stat_template": "str_physical",
+      "item_id": "hja_thumbprint_in_iron"
+    }
+  ]
+}

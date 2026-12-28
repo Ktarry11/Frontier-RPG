@@ -13,6 +13,7 @@ HARD CONTRACTS (world/homebrew_zones.py): DOOR, START and OUTSIDE.
 import numpy as np
 
 from tools.cave_kit import CaveKit, contours, heaps, lobes, poly, rect, room
+from tools.deep_layouts import relay
 
 HALL, SWORN, CELLAR = "The Losers' Hall", "What Was Sworn", "The Shield Cellar"
 FLOORS = (HALL, SWORN, CELLAR)
@@ -105,6 +106,7 @@ def packs(name):
 
 _AIR = {HALL: dict(shade={"layer": "shade_cave_vignette", "strength": .08}, weather=[{"layer": "atm_golden_motes", "strength": .12, "floor": .06, "tile": 15, "speed": (0, 2)}]), SWORN: dict(shade={"layer": "shade_cave_vignette", "strength": .18}), CELLAR: dict(shade={"layer": "shade_cave_vignette", "strength": .16}, weather=[{"layer": "atm_golden_motes", "strength": .16, "floor": .08, "tile": 14, "speed": (1, 1)}])}
 _SLUG = {HALL: "losers", SWORN: "sworn", CELLAR: "shields"}
+relay(globals())
 for _f_, _p in PLANS.items():
     _s = _SLUG[_f_]
     _p.update(size=SIZE[_f_], door=DOOR[_f_], start=START[_f_], desc=DESC[_f_], region=REGION[_f_], slug="holmgang_" + _s, baked=f"assets/tiles/thunvald/baked_{_s}", packs=packs(_f_), effects=_AIR[_f_])

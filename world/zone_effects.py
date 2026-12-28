@@ -729,6 +729,12 @@ SOTVIKEN = {
     "particles": {"sprites": ["p_snow_rose", "p_snow_soft"], "count": 24, "size": 0.38, "fall": 20, "wind": 6, "sway": 10, "spin": 8},
     "glows": {"strength": 1.0, "kinds": [(("sot_great_lamp",), (255, 120, 70), 9.0, 0.70), (("street_lamp", "sot_beacon", "sot_float_light", "whalerib"), (255, 156, 90), 4.4, 0.60), (("sot_row", "sot_townhouse", "sot_tall", "sot_inn", "sot_counting", "di_shop", "di_inn", "crane_warehouse", "sot_ship"), (255, 172, 96), 4.0, 0.44), (("sc_fire_tower", "ip_smelter", "red_jars", "red_heap"), (255, 90, 60), 4.0, 0.46), (("kh_lantern",), (120, 180, 255), 3.4, 0.40)]},
 }
+#: Hjarteslag: a clear cold dusk, with a bit of light coming up off the reef (Thunvald, 28 Dec 2026)
+HJARTESLAG = {
+    "shade": [{"layer": "shade_night", "strength": 0.12}],
+    "particles": {"sprites": ["p_mote_arcane"], "count": 18, "size": 0.30, "fall": -8, "wind": 8, "sway": 12, "spin": 0},
+    "glows": {"strength": 1.0, "kinds": [(("glow_fan", "glow_coral", "pillar_coral", "glass_sponge", "glow_tree", "table_coral", "glow_clam", "glow_spring"), (90, 220, 255), 4.6, 0.46), (("anemones",), (220, 130, 255), 3.6, 0.40), (("lightning_core", "storm_rod", "lightning_battery", "engine_pylon", "kh_lantern", "stormstone"), (120, 180, 255), 5.0, 0.50), (("crystal_lantern", "sledge_tent", "cauldron"), (255, 190, 110), 3.6, 0.44), (("red_jars", "sc_brazier"), (255, 90, 60), 3.6, 0.40)]},
+}
 #: Dypnatt: it's blue, and it's quiet, and there's a bit of something always coming down (Thunvald, 27 Dec 2026)
 DYPNATT = {
     "shade": [{"layer": "shade_night", "strength": 0.14}],

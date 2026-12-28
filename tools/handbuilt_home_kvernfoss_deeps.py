@@ -13,6 +13,7 @@ HARD CONTRACTS (world/homebrew_zones.py): DOOR, START and OUTSIDE.
 import numpy as np
 
 from tools.cave_kit import CaveKit, contours, heaps, lobes, petals, poly, rect, room
+from tools.deep_layouts import relay
 
 MILL, BEHIND, RACE = "The Ninth Mill", "Behind the Last Fall", "The Old Race"
 FLOORS = (MILL, BEHIND, RACE)
@@ -115,6 +116,7 @@ def packs(name):
 
 _AIR = {MILL: dict(shade={"layer": "shade_cave_vignette", "strength": .12}, weather=[{"layer": "atm_golden_motes", "strength": .30, "floor": .14, "tile": 13, "speed": (2, 1)}]), BEHIND: dict(shade={"layer": "shade_cave_vignette", "strength": .16}), RACE: dict(shade={"layer": "shade_cave_vignette", "strength": .16})}
 _SLUG = {MILL: "ninth", BEHIND: "lastfall", RACE: "oldrace"}
+relay(globals())
 for _f_, _p in PLANS.items():
     _s = _SLUG[_f_]
     _p.update(size=SIZE[_f_], door=DOOR[_f_], start=START[_f_], desc=DESC[_f_], region=REGION[_f_], slug="kvernfoss_" + _s, baked=f"assets/tiles/thunvald/baked_{_s}", packs=packs(_f_), effects=_AIR[_f_])

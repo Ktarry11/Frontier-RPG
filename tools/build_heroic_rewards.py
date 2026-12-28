@@ -644,6 +644,10 @@ ICON_PINS = {"hb_hand_of_the_queen": "gear_inv_gauntlets_15", "hb_admirals_long_
 SEA_ICON = {"The Heart Below": "gear_epic_hx_hide_of_the_oldest_herd"}
 
 HEROIC_ONLY = {
+    "Harborlord Edvard": ("sot_good_evening_bell", "Bell He Rang at Every Door", "trinket", "accessory", None, "spi_healer",
+                          "It's a small silver bell. You can't hear it without wanting to say good night to somebody.", None),
+    "Toralf, Master of the Drum": ("hja_four_hundred_and_eleven", "Four Hundred and Eleven", "trinket", "accessory", None, "str_physical",
+                                   "It's a string of counting-beads. There's one more on it than he thought, and he hadn't needed to move that one.", None),
     "The Unpicker": ("dyp_first_stitch", "The First Stitch", "ring", "accessory", None, "str_physical",
                      "It's one loop of white thread. It's holding up everything that came after it.", None),
     "Warden Ulfar, Who Says There's Nothing to See": ("isb_page_with_a_coffee_ring", "Page With a Coffee Ring on It", "trinket", "accessory", None, "agi_int_hybrid",

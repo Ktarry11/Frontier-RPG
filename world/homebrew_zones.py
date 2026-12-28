@@ -199,54 +199,59 @@ ZONES = {
         backgrounds={"Stenhald": "th_longfire", "The High Seat": "th_highseat", "The Sledge Yard": "th_sledgeyard", "The Woodpile": "th_woodpile", "The Roof-Slide": "th_roofslide", "The Midden": "th_midden", "The Ash Heap": "th_ashheap", "The Long Feast": "th_feast", "The Chimney Stair": "th_chimney", "Under the Boards": "th_boards"}, effects="STENHALD"),
     # a rainforest with a town hung up in it on ropes, and at the deep end the rain's coming up (docs/regndal_brief.md; 60)
     "Regndal": dict(
-        open={"Regndal": "handbuilt_home_regndal"}, deeps="handbuilt_home_regndal_deeps", dungeon=("The Rain-Wives' Hall",),
+        open={"Regndal": "handbuilt_home_regndal"}, deeps="handbuilt_home_regndal_deeps", dungeon=("The Rain-Wives' Hall", "The Rain-Wives' Hall: The Low Water"),
         doors=[("Stenhald", (158, 36), (158, 43), "cave_entrances/ent_th_north_door", (14, 13), "Regndal", (132, 238))], biome="mythical_forest",
-        backgrounds={"Regndal": "th_canopyfloor", "Hengeby": "th_ropetown", "The Rising": "th_deepgorge", "The Catching Nets": "th_deepgorge", "The Rain-Wives' Hall": "th_drownedtemple", "Where It Turns Round": "th_turnsround", "Inside Old Drip": "th_insidedrip", "The Croc Shallows": "th_shallows", "The Orchid Walk": "th_orchidwalk", "The Dry": "th_thedry"}, effects="REGNDAL"),
+        backgrounds={"Regndal": "th_canopyfloor", "Hengeby": "th_ropetown", "The Rising": "th_deepgorge", "The Catching Nets": "th_deepgorge", "The Rain-Wives' Hall": "th_drownedtemple", "The Rain-Wives' Hall: The Low Water": "th_drownedtemple", "Where It Turns Round": "th_turnsround", "Inside Old Drip": "th_insidedrip", "The Croc Shallows": "th_shallows", "The Orchid Walk": "th_orchidwalk", "The Dry": "th_thedry"}, effects="REGNDAL"),
     # sixty islands with a ring on every one, and whoever wins was right (docs/holmgang_brief.md; 60)
     "Holmgang": dict(
-        open={"Holmgang": "handbuilt_home_holmgang"}, deeps="handbuilt_home_holmgang_deeps", dungeon=("The Losers' Hall",),
+        open={"Holmgang": "handbuilt_home_holmgang"}, deeps="handbuilt_home_holmgang_deeps", dungeon=("The Losers' Hall", "The Losers' Hall: Under the Lake"),
         doors=[("Regndal", (10, 110), (15, 111), "cave_entrances/ent_gate_standing_stones", (9, 8), "Holmgang", (256, 150))], biome="mythical_forest",
-        backgrounds={"Holmgang": "th_duelisle", "Skjoldby": "th_shieldcamp", "The Seconds' Camp": "th_shieldcamp", "The Clear Water": "th_glasslake", "The Losers' Hall": "th_glasslake", "The Oath Stone": "th_oathstone", "What Was Sworn": "th_sworn", "The Shield Cellar": "th_shieldcellar", "The Reed Isles": "th_reedisles", "The Near Shore": "th_nearshore"}, effects="HOLMGANG"),
+        backgrounds={"Holmgang": "th_duelisle", "Skjoldby": "th_shieldcamp", "The Seconds' Camp": "th_shieldcamp", "The Clear Water": "th_glasslake", "The Losers' Hall": "th_glasslake", "The Losers' Hall: Under the Lake": "th_glasslake", "The Oath Stone": "th_oathstone", "What Was Sworn": "th_sworn", "The Shield Cellar": "th_shieldcellar", "The Reed Isles": "th_reedisles", "The Near Shore": "th_nearshore"}, effects="HOLMGANG"),
     # white sand, and every grain of it was a statue of somebody (docs/stenmel_brief.md; 60)
     "Stenmel": dict(
-        open={"Stenmel": "handbuilt_home_stenmel"}, deeps="handbuilt_home_stenmel_deeps", dungeon=("Behind the Face",),
+        open={"Stenmel": "handbuilt_home_stenmel"}, deeps="handbuilt_home_stenmel_deeps", dungeon=("Behind the Face", "Behind the Face: The Gallery"),
         doors=[("Regndal", (256, 148), (252, 150), "cave_entrances/ent_gate_stone_pillars", (9, 8), "Stenmel", (16, 150))], biome="desert",
-        backgrounds={"Stenmel": "th_whitedunes", "Meitilby": "th_carversquarter", "The Quarry Steps": "th_carversquarter", "The Sand Fall": "th_sandfall", "Behind the Face": "th_insideface", "The Avenue of Names": "th_avenue", "The Blank Field": "th_blankfield", "Under the Dune": "th_underdune", "The Reject Pile": "th_rejectpile"}, effects="STENMEL"),
+        backgrounds={"Stenmel": "th_whitedunes", "Meitilby": "th_carversquarter", "The Quarry Steps": "th_carversquarter", "The Sand Fall": "th_sandfall", "Behind the Face": "th_insideface", "Behind the Face: The Gallery": "th_insideface", "The Avenue of Names": "th_avenue", "The Blank Field": "th_blankfield", "Under the Dune": "th_underdune", "The Reject Pile": "th_rejectpile"}, effects="STENMEL"),
     # they farm lightning, and they put it up in jars, and this year it's coming up (docs/tordenvik_brief.md; 60)
     "Tordenvik": dict(
-        open={"Tordenvik": "handbuilt_home_tordenvik"}, deeps="handbuilt_home_tordenvik_deeps", dungeon=("The Jar House",),
+        open={"Tordenvik": "handbuilt_home_tordenvik"}, deeps="handbuilt_home_tordenvik_deeps", dungeon=("The Jar House", "The Jar House: The Roof"),
         doors=[("Holmgang", (8, 108), (12, 110), "cave_entrances/ent_gate_standing_stones", (9, 8), "Tordenvik", (258, 150))], biome="mythical_forest",
-        backgrounds={"Tordenvik": "th_stormcoast", "Gnistby": "th_sparktown", "The Long Rods": "th_longrods", "The Struck Field": "th_longrods", "The Jar House": "th_jarhouse", "The Kettle Stacks": "th_kettlestacks", "The Cloud Stairs": "th_kettlestacks", "The Glass Wood": "th_glasswood", "Where It Went In": "th_glassroots", "Where the Thunder Goes": "th_muttercave"}, effects="TORDENVIK"),
+        backgrounds={"Tordenvik": "th_stormcoast", "Gnistby": "th_sparktown", "The Long Rods": "th_longrods", "The Struck Field": "th_longrods", "The Jar House": "th_jarhouse", "The Jar House: The Roof": "th_jarhouse", "The Kettle Stacks": "th_kettlestacks", "The Cloud Stairs": "th_kettlestacks", "The Glass Wood": "th_glasswood", "Where It Went In": "th_glassroots", "Where the Thunder Goes": "th_muttercave"}, effects="TORDENVIK"),
     # a fen with a thousand and one pools, and everybody gives you the wrong directions, and they're sorry about it (docs/myrvann_brief.md; 60)
     "Myrvann": dict(
-        open={"Myrvann": "handbuilt_home_myrvann"}, deeps="handbuilt_home_myrvann_deeps", dungeon=("The Sunk Muster",),
+        open={"Myrvann": "handbuilt_home_myrvann"}, deeps="handbuilt_home_myrvann_deeps", dungeon=("The Sunk Muster", "The Sunk Muster: The Officers' End"),
         doors=[("Holmgang", (96, 246), (96, 240), "cave_entrances/ent_gate_standing_stones", (9, 8), "Myrvann", (134, 22))], biome="mythical_forest",
-        backgrounds={"Myrvann": "th_fenroad", "Vakaby": "th_vakaby", "The Night Water": "th_vakaby", "The Iron Beds": "th_ironbeds", "The Cuttings": "th_cuttings", "The Brown Row": "th_cuttings", "The Wrong Pool": "th_skypool", "The Sunk Muster": "th_sunkhall", "Where It Grows Back": "th_rustcave", "The Hollow Bank": "th_eelbank"}, effects="MYRVANN"),
+        backgrounds={"Myrvann": "th_fenroad", "Vakaby": "th_vakaby", "The Night Water": "th_vakaby", "The Iron Beds": "th_ironbeds", "The Cuttings": "th_cuttings", "The Brown Row": "th_cuttings", "The Wrong Pool": "th_skypool", "The Sunk Muster": "th_sunkhall", "The Sunk Muster: The Officers' End": "th_sunkhall", "Where It Grows Back": "th_rustcave", "The Hollow Bank": "th_eelbank"}, effects="MYRVANN"),
     # two mountains with fire in them, and a town on an anvil, and what's left over goes off the edge at night (docs/glodmark_brief.md; 60)
     "Glodmark": dict(
-        open={"Glodmark": "handbuilt_home_glodmark"}, deeps="handbuilt_home_glodmark_deeps", dungeon=("The Linkworks",),
+        open={"Glodmark": "handbuilt_home_glodmark"}, deeps="handbuilt_home_glodmark_deeps", dungeon=("The Linkworks", "The Linkworks: The Casting Floor"),
         doors=[("Stenmel", (266, 200), (260, 200), "cave_entrances/ent_gate_standing_stones", (9, 8), "Glodmark", (18, 138))], biome="mythical_forest",
-        backgrounds={"Glodmark": "th_clinker", "Smidjeby": "th_linkworks", "The Two Chimneys": "th_chimneys", "The Red River": "th_chimneys", "The Warm Steps": "th_warmsteps", "The Ash Orchard": "th_ashorchard", "The Black Glass": "th_blackglass", "The Long Pour": "th_longpour", "The Linkworks": "th_linkworks", "Inside the Chimney": "th_flue", "The Cider Vault": "th_cidervault"}, effects="GLODMARK"),
+        backgrounds={"Glodmark": "th_clinker", "Smidjeby": "th_linkworks", "The Two Chimneys": "th_chimneys", "The Red River": "th_chimneys", "The Warm Steps": "th_warmsteps", "The Ash Orchard": "th_ashorchard", "The Black Glass": "th_blackglass", "The Long Pour": "th_longpour", "The Linkworks": "th_linkworks", "The Linkworks: The Casting Floor": "th_linkworks", "Inside the Chimney": "th_flue", "The Cider Vault": "th_cidervault"}, effects="GLODMARK"),
     # tundra, and it's night, and the northern lights are under you (docs/nordglim_brief.md; 60)
     "Nordglim": dict(
-        open={"Nordglim": "handbuilt_home_nordglim"}, deeps="handbuilt_home_nordglim_deeps", dungeon=("The Unlit",),
+        open={"Nordglim": "handbuilt_home_nordglim"}, deeps="handbuilt_home_nordglim_deeps", dungeon=("The Unlit", "The Unlit: Where It Sat Down"),
         doors=[("Tordenvik", (154, 6), (154, 12), "cave_entrances/ent_gate_standing_stones", (9, 8), "Nordglim", (70, 239))], biome="mythical_forest",
-        backgrounds={"Nordglim": "th_tundra", "Farandby": "th_sledgetown", "The Great Window": "th_greatwindow", "The Breathing Holes": "th_greatwindow", "The Dark Patch": "th_unlit", "The Unlit": "th_unlit", "Under the Drum": "th_underdrum", "Old Hibbe's Sleep": "th_bearden"}, effects="NORDGLIM"),
+        backgrounds={"Nordglim": "th_tundra", "Farandby": "th_sledgetown", "The Great Window": "th_greatwindow", "The Breathing Holes": "th_greatwindow", "The Dark Patch": "th_unlit", "The Unlit": "th_unlit", "The Unlit: Where It Sat Down": "th_unlit", "Under the Drum": "th_underdrum", "Old Hibbe's Sleep": "th_bearden"}, effects="NORDGLIM"),
     # a mountain, and everybody's tied to somebody, and there's a hut at the top where they say that there's nothing to see (docs/isbrodd_brief.md; 60)
     "Isbrodd": dict(
-        open={"Isbrodd": "handbuilt_home_isbrodd"}, deeps="handbuilt_home_isbrodd_deeps", dungeon=("The Last Hut",),
+        open={"Isbrodd": "handbuilt_home_isbrodd"}, deeps="handbuilt_home_isbrodd_deeps", dungeon=("The Last Hut", "The Last Hut: The Path Outside"),
         doors=[("Regndal", (146, 7), (146, 12), "cave_entrances/ent_gate_standing_stones", (9, 8), "Isbrodd", (126, 287))], biome="mythical_forest",
-        backgrounds={"Isbrodd": "th_highpath", "The Flower Alp": "th_alp", "Taubo": "th_alp", "The Blue Fall": "th_snowline", "The Cold Shoulder": "th_snowline", "The Last Hut": "th_lasthut", "The Knife": "th_snowline", "The Top": "th_snowline", "The Ice Chimney": "th_icechimney", "The Nest Under the Ledge": "th_ledgenest"}, effects="ISBRODD"),
+        backgrounds={"Isbrodd": "th_highpath", "The Flower Alp": "th_alp", "Taubo": "th_alp", "The Blue Fall": "th_snowline", "The Cold Shoulder": "th_snowline", "The Last Hut": "th_lasthut", "The Last Hut: The Path Outside": "th_lasthut", "The Knife": "th_snowline", "The Top": "th_snowline", "The Ice Chimney": "th_icechimney", "The Nest Under the Ledge": "th_ledgenest"}, effects="ISBRODD"),
     # it's the underneath, and everything that anybody's ever dropped comes by here, and they've got a net out (docs/dypnatt_brief.md; 60)
     "Dypnatt": dict(
-        open={"Dypnatt": "handbuilt_home_dypnatt"}, deeps="handbuilt_home_dypnatt_deeps", dungeon=("Under the Dropped Stitch",),
+        open={"Dypnatt": "handbuilt_home_dypnatt"}, deeps="handbuilt_home_dypnatt_deeps", dungeon=("Under the Dropped Stitch", "Under the Dropped Stitch: The Eye of the Needle"),
         doors=[("Myrvann", (62, 180), (62, 185), "cave_entrances/ent_exit_wishing_well", (6, 5), "Dypnatt", (40, 45))], biome="mythical_forest",
-        backgrounds={"Dypnatt": "th_underside", "The Bottom of the Pool": "th_rootroad", "The Found Shelf": "th_rootroad", "The Hollow Root": "th_rootroad", "The Coffin Loft": "th_coffinloft", "The Umbrella Yard": "th_underside", "The Dropped Stitch": "th_underside", "Under the Dropped Stitch": "th_dropped", "The King's Side of the Loft": "th_kingsloft", "Inside the Hollow Root": "th_hollowroot"}, effects="DYPNATT"),
+        backgrounds={"Dypnatt": "th_underside", "The Bottom of the Pool": "th_rootroad", "The Found Shelf": "th_rootroad", "The Hollow Root": "th_rootroad", "The Coffin Loft": "th_coffinloft", "The Umbrella Yard": "th_underside", "The Dropped Stitch": "th_underside", "Under the Dropped Stitch": "th_dropped", "Under the Dropped Stitch: The Eye of the Needle": "th_dropped", "The King's Side of the Loft": "th_kingsloft", "Inside the Hollow Root": "th_hollowroot"}, effects="DYPNATT"),
     # a harbor with no water in it, and the brightest city in the sky (docs/sotviken_brief.md; 60)
     "Sotviken": dict(
-        open={"Sotviken": "handbuilt_home_sotviken"}, deeps="handbuilt_home_sotviken_deeps", dungeon=("The Long Store",),
+        open={"Sotviken": "handbuilt_home_sotviken"}, deeps="handbuilt_home_sotviken_deeps", dungeon=("The Long Store", "The Long Store: The Offices"),
         doors=[("Nordglim", (218, 6), (218, 12), "cave_entrances/ent_gate_standing_stones", (9, 8), "Sotviken", (124, 239))], biome="mythical_forest",
-        backgrounds={"Sotviken": "th_lamptown", "Lysby": "th_lamptown", "The White Basin": "th_skyquay", "The Old Slip": "th_skyquay", "The Try-Works": "th_renderyard", "The Sweepings": "th_renderyard", "The Red Gardens": "th_rosegarden", "The Tenter Fields": "th_sailfield", "The Throwers' Rock": "th_sailfield", "The Long Store": "th_longstore", "Down the Runs": "th_redrun", "The Lamp Cellar": "th_lampcellar"}, effects="SOTVIKEN"),
+        backgrounds={"Sotviken": "th_lamptown", "Lysby": "th_lamptown", "The White Basin": "th_skyquay", "The Old Slip": "th_skyquay", "The Try-Works": "th_renderyard", "The Sweepings": "th_renderyard", "The Red Gardens": "th_rosegarden", "The Tenter Fields": "th_sailfield", "The Throwers' Rock": "th_sailfield", "The Long Store": "th_longstore", "The Long Store: The Offices": "th_longstore", "Down the Runs": "th_redrun", "Down the Runs: The Cistern": "th_redrun", "The Lamp Cellar": "th_lampcellar"}, effects="SOTVIKEN"),
+    # a fortress on a rock, and a white country at the other end of the chains (docs/hjarteslag_brief.md; 60)
+    "Hjarteslag": dict(
+        open={"Hjarteslag": "handbuilt_home_hjarteslag"}, deeps="handbuilt_home_hjarteslag_deeps", dungeon=("The Drumhold", "The Drumhold: The Drumskin"),
+        doors=[("Sotviken", (240, 10), (240, 17), "cave_entrances/ent_gate_standing_stones", (9, 8), "Hjarteslag", (154, 249))], biome="mythical_forest",
+        backgrounds={"Hjarteslag": "th_paledowns", "Ankerfast": "th_chainfort", "The Great Links": "th_chainfort", "The Drumfield": "th_drumfield", "The Lantern Reef": "th_lanternreef", "The Gold Meres": "th_goldmeres", "The Red Cut": "th_redcut", "The Drumhold": "th_drumhold", "The Drumhold: The Drumskin": "th_drumskin", "Behind the Gills": "th_gills", "The First Hook": "th_firsthook", "The First Hook: The Barb": "th_firsthook"}, effects="HJARTESLAG"),
     # hills made out of evenings, one thin stripe of color for each (docs/arrebol_brief.md; off the Crownlands, 22-24, and open to anybody)
     "Arrebol": dict(
         open={"Arrebol": "handbuilt_home_arrebol"}, deeps="handbuilt_home_arrebol_deeps", dungeon=("The Long Evening",),

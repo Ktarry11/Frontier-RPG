@@ -13,6 +13,7 @@ HARD CONTRACTS (world/homebrew_zones.py): DOOR, START and OUTSIDE.
 import numpy as np
 
 from tools.cave_kit import CaveKit, contours, heaps, lobes, poly, room
+from tools.deep_layouts import relay
 
 UNLIT, DRUM, SLEEP = "The Unlit", "Under the Drum", "Old Hibbe's Sleep"
 FLOORS = (UNLIT, DRUM, SLEEP)
@@ -101,6 +102,7 @@ def packs(name):
 
 _AIR = {UNLIT: dict(shade={"layer": "shade_cave_vignette", "strength": .24}, weather=[{"layer": "atm_waterfall_mist", "strength": .06, "floor": .03, "tile": 16, "speed": (-3, 1)}]), DRUM: dict(shade={"layer": "shade_cave_vignette", "strength": .14}), SLEEP: dict(shade={"layer": "shade_cave_vignette", "strength": .18})}
 _SLUG = {UNLIT: "unlit", DRUM: "underdrum", SLEEP: "longsleep"}
+relay(globals())
 for _f_, _p in PLANS.items():
     _s = _SLUG[_f_]
     _p.update(size=SIZE[_f_], door=DOOR[_f_], start=START[_f_], desc=DESC[_f_], region=REGION[_f_], slug="nordglim_" + _s, baked=f"assets/tiles/thunvald/baked_{_s}", packs=packs(_f_), effects=_AIR[_f_])

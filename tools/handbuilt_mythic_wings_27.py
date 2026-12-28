@@ -19,10 +19,10 @@ LINK, DREAM = "The Linkworks: The Pattern Floor", "The Unlit: What It's Dreaming
 WALL, WOOL = "The Last Hut: The Wardens' Room", "Under the Dropped Stitch: The Wool Basket"
 FLOORS = (LINK, DREAM, WALL, WOOL)
 OUTSIDE = {
-    "The Linkworks": ("The Linkworks", (36, 63), (36, 68)),
-    "The Unlit": ("The Unlit", (174, 70), (174, 75)),
-    "The Last Hut": ("The Last Hut", (37, 65), (37, 70)),
-    "Under the Dropped Stitch": ("Under the Dropped Stitch", (38, 67), (38, 72)),
+    "The Linkworks": ("The Linkworks", (27, 91), (27, 96)),
+    "The Unlit": ("The Unlit", (35, 36), (35, 41)),
+    "The Last Hut": ("The Last Hut", (34, 21), (34, 26)),
+    "Under the Dropped Stitch": ("Under the Dropped Stitch", (29, 40), (29, 45)),
 }
 SLUG = {LINK: "patternfloor", DREAM: "itsdream", WALL: "wardensroom", WOOL: "woolbasket"}
 SIZE = {LINK: (196, 160), DREAM: (190, 176), WALL: (184, 164), WOOL: (176, 176)}

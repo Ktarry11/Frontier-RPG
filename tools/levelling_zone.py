@@ -361,6 +361,8 @@ STEPS = dict(content=content, people=people, quests=quests, secrets=secrets)
 
 def main():
     D = importlib.import_module(f"tools.{sys.argv[1]}_data")
+    from tools.deep_layouts import settle
+    settle(D)
     only = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else None
     for name, step in STEPS.items():
         if only and name != only:

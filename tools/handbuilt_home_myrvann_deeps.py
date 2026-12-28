@@ -13,6 +13,7 @@ HARD CONTRACTS (world/homebrew_zones.py): DOOR, START and OUTSIDE.
 import numpy as np
 
 from tools.cave_kit import CaveKit, contours, heaps, lobes, poly, rect, room
+from tools.deep_layouts import relay
 
 MUSTER, GROWS, BANK = "The Sunk Muster", "Where It Grows Back", "The Hollow Bank"
 FLOORS = (MUSTER, GROWS, BANK)
@@ -98,6 +99,7 @@ def packs(name):
 
 _AIR = {MUSTER: dict(shade={"layer": "shade_cave_vignette", "strength": .18}, weather=[{"layer": "atm_golden_motes", "strength": .14, "floor": .06, "tile": 15, "speed": (1, -1)}]), GROWS: dict(shade={"layer": "shade_cave_vignette", "strength": .16}), BANK: dict(shade={"layer": "shade_cave_vignette", "strength": .20})}
 _SLUG = {MUSTER: "muster", GROWS: "growsback", BANK: "hollowbank"}
+relay(globals())
 for _f_, _p in PLANS.items():
     _s = _SLUG[_f_]
     _p.update(size=SIZE[_f_], door=DOOR[_f_], start=START[_f_], desc=DESC[_f_], region=REGION[_f_], slug="myrvann_" + _s, baked=f"assets/tiles/thunvald/baked_{_s}", packs=packs(_f_), effects=_AIR[_f_])

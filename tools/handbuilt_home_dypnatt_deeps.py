@@ -13,6 +13,7 @@ HARD CONTRACTS (world/homebrew_zones.py): DOOR, START and OUTSIDE.
 import numpy as np
 
 from tools.cave_kit import CaveKit, contours, heaps, lobes, poly, rect, room
+from tools.deep_layouts import relay
 
 STITCH, LOFT, ROOT = "Under the Dropped Stitch", "The King's Side of the Loft", "Inside the Hollow Root"
 FLOORS = (STITCH, LOFT, ROOT)
@@ -93,6 +94,7 @@ def packs(name):
 
 _AIR = {STITCH: dict(shade={"layer": "shade_cave_vignette", "strength": .18}, weather=[{"layer": "atm_golden_motes", "strength": .08, "floor": .03, "tile": 15, "speed": (1, -4)}]), LOFT: dict(shade={"layer": "shade_cave_vignette", "strength": .18}), ROOT: dict(shade={"layer": "shade_cave_vignette", "strength": .16})}
 _SLUG = {STITCH: "stitch", LOFT: "kingsloft", ROOT: "hollowroot"}
+relay(globals())
 for _f_, _p in PLANS.items():
     _s = _SLUG[_f_]
     _p.update(size=SIZE[_f_], door=DOOR[_f_], start=START[_f_], desc=DESC[_f_], region=REGION[_f_], slug="dypnatt_" + _s, baked=f"assets/tiles/thunvald/baked_{_s}", packs=packs(_f_), effects=_AIR[_f_])

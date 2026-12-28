@@ -1894,11 +1894,11 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 17
+            "intellect": 7
           },
           "secondary_stats": {
-            "healing_power": 24,
-            "haste": 6
+            "healing_power": 28,
+            "crit_chance_spell": 7
           },
           "armor_value": 128,
           "required_level": 60,
@@ -1936,11 +1936,10 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 21
+            "intellect": 15
           },
           "secondary_stats": {
-            "spell_power": 27,
-            "haste": 7
+            "frost_spell_power": 42
           },
           "armor_value": 78,
           "required_level": 60,
@@ -2015,11 +2014,11 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 53
+            "agility": 59
           },
           "secondary_stats": {
-            "attack_power": 49,
-            "hit_rating": 16
+            "attack_power": 53,
+            "haste": 17
           },
           "armor_value": 399,
           "required_level": 60,

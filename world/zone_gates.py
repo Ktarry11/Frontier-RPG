@@ -74,16 +74,17 @@ ZONE_NEEDS_RAID = {z: _THUNVALD for z in (
     "Kvernfoss", "The Ninth Mill", "Behind the Last Fall", "The Old Race",          # docs/kvernfoss_brief.md
     "Haugland", "The Long Barrow", "The Hanging Graves", "The Crowned Sett",          # docs/haugland_brief.md
     "Stenhald", "The Long Feast", "The Chimney Stair", "Under the Boards",          # docs/stenhald_brief.md
-    "Regndal", "The Rain-Wives' Hall", "Where It Turns Round", "Inside Old Drip",          # docs/regndal_brief.md
-    "Holmgang", "The Losers' Hall", "What Was Sworn", "The Shield Cellar",          # docs/holmgang_brief.md
-    "Stenmel", "Behind the Face", "Under the Dune", "The Reject Pile",          # docs/stenmel_brief.md
-    "Tordenvik", "The Jar House", "Where It Went In", "Where the Thunder Goes",          # docs/tordenvik_brief.md
-    "Myrvann", "The Sunk Muster", "Where It Grows Back", "The Hollow Bank",          # docs/myrvann_brief.md
-    "Glodmark", "The Linkworks", "Inside the Chimney", "The Cider Vault",          # docs/glodmark_brief.md
-    "Nordglim", "The Unlit", "Under the Drum", "Old Hibbe's Sleep",          # docs/nordglim_brief.md
-    "Isbrodd", "The Last Hut", "The Ice Chimney", "The Nest Under the Ledge",          # docs/isbrodd_brief.md
-    "Dypnatt", "Under the Dropped Stitch", "The King's Side of the Loft", "Inside the Hollow Root",          # docs/dypnatt_brief.md
-    "Sotviken", "The Long Store", "Down the Runs", "The Lamp Cellar",          # docs/sotviken_brief.md
+    "Regndal", "The Rain-Wives' Hall", "The Rain-Wives' Hall: The Low Water", "Where It Turns Round", "Inside Old Drip",          # docs/regndal_brief.md
+    "Holmgang", "The Losers' Hall", "The Losers' Hall: Under the Lake", "What Was Sworn", "The Shield Cellar",          # docs/holmgang_brief.md
+    "Stenmel", "Behind the Face", "Behind the Face: The Gallery", "Under the Dune", "The Reject Pile",          # docs/stenmel_brief.md
+    "Tordenvik", "The Jar House", "The Jar House: The Roof", "Where It Went In", "Where the Thunder Goes",          # docs/tordenvik_brief.md
+    "Myrvann", "The Sunk Muster", "The Sunk Muster: The Officers' End", "Where It Grows Back", "The Hollow Bank",          # docs/myrvann_brief.md
+    "Glodmark", "The Linkworks", "The Linkworks: The Casting Floor", "Inside the Chimney", "The Cider Vault",          # docs/glodmark_brief.md
+    "Nordglim", "The Unlit", "The Unlit: Where It Sat Down", "Under the Drum", "Old Hibbe's Sleep",          # docs/nordglim_brief.md
+    "Isbrodd", "The Last Hut", "The Last Hut: The Path Outside", "The Ice Chimney", "The Nest Under the Ledge",          # docs/isbrodd_brief.md
+    "Dypnatt", "Under the Dropped Stitch", "Under the Dropped Stitch: The Eye of the Needle", "The King's Side of the Loft", "Inside the Hollow Root",          # docs/dypnatt_brief.md
+    "Sotviken", "The Long Store", "The Long Store: The Offices", "Down the Runs", "Down the Runs: The Cistern", "The Lamp Cellar",          # docs/sotviken_brief.md
+    "Hjarteslag", "The Drumhold", "The Drumhold: The Drumskin", "Behind the Gills", "The First Hook", "The First Hook: The Barb",          # docs/hjarteslag_brief.md
     # the mythic wings (docs/mythic_design.md)
     "The Upturned Keel: The Crow's Nest", "The Hollow Reeve: The Right-Hand Pocket", "The Tithe Barn: The Tenth Part", "The Ninth Mill: The Old Pair",
     "The Night Hall: The Outside of the Door", "The Long Barrow: The First Grave", "The Long Feast: Under the Table", "The Rain-Wives' Hall: The Bowls",
@@ -128,7 +129,7 @@ _PRESTIGE_REFUSALS = {
 
 #: Where a player who is in a gated zone without the level for it (prestige) is put: outside its front door.
 ZONE_FALLBACK = {
-    **{z: ("Hinterlands West", 194, 26) for z in ("Barskog", "The Night Hall", "Inside the Grandmother", "The Winter Den", "Haugland", "The Long Barrow", "The Hanging Graves", "The Crowned Sett", "Stenhald", "The Long Feast", "The Chimney Stair", "Under the Boards", "Regndal", "The Rain-Wives' Hall", "Where It Turns Round", "Inside Old Drip", "Holmgang", "The Losers' Hall", "What Was Sworn", "The Shield Cellar", "Stenmel", "Behind the Face", "Under the Dune", "The Reject Pile", "Tordenvik", "The Jar House", "Where It Went In", "Where the Thunder Goes", "Myrvann", "The Sunk Muster", "Where It Grows Back", "The Hollow Bank", "Glodmark", "The Linkworks", "Inside the Chimney", "The Cider Vault", "Nordglim", "The Unlit", "Under the Drum", "Old Hibbe's Sleep", "Isbrodd", "The Last Hut", "The Ice Chimney", "The Nest Under the Ledge", "Sotviken", "The Long Store", "Down the Runs", "The Lamp Cellar", "Dypnatt", "Under the Dropped Stitch", "The King's Side of the Loft", "Inside the Hollow Root")},
+    **{z: ("Hinterlands West", 194, 26) for z in ("Barskog", "The Night Hall", "Inside the Grandmother", "The Winter Den", "Haugland", "The Long Barrow", "The Hanging Graves", "The Crowned Sett", "Stenhald", "The Long Feast", "The Chimney Stair", "Under the Boards", "Regndal", "The Rain-Wives' Hall", "The Rain-Wives' Hall: The Low Water", "Where It Turns Round", "Inside Old Drip", "Holmgang", "The Losers' Hall", "The Losers' Hall: Under the Lake", "What Was Sworn", "The Shield Cellar", "Stenmel", "Behind the Face", "Behind the Face: The Gallery", "Under the Dune", "The Reject Pile", "Tordenvik", "The Jar House", "The Jar House: The Roof", "Where It Went In", "Where the Thunder Goes", "Myrvann", "The Sunk Muster", "The Sunk Muster: The Officers' End", "Where It Grows Back", "The Hollow Bank", "Glodmark", "The Linkworks", "The Linkworks: The Casting Floor", "Inside the Chimney", "The Cider Vault", "Nordglim", "The Unlit", "The Unlit: Where It Sat Down", "Under the Drum", "Old Hibbe's Sleep", "Isbrodd", "The Last Hut", "The Last Hut: The Path Outside", "The Ice Chimney", "The Nest Under the Ledge", "Hjarteslag", "The Drumhold", "The Drumhold: The Drumskin", "Behind the Gills", "The First Hook", "The First Hook: The Barb", "Sotviken", "The Long Store", "The Long Store: The Offices", "Down the Runs", "Down the Runs: The Cistern", "The Lamp Cellar", "Dypnatt", "Under the Dropped Stitch", "Under the Dropped Stitch: The Eye of the Needle", "The King's Side of the Loft", "Inside the Hollow Root")},
     **{z: ("Durotar", 103, 42) for z in ("Sunnavang", "The Tithe Barn", "The Mole Run", "The Turnip Cellar", "Kvernfoss", "The Ninth Mill", "Behind the Last Fall", "The Old Race")},
     **{z: ("Aurelion", 222, 98) for z in ("Skarhavn", "The Upturned Keel", "The Salting Cellar", "The Bell Pool", "Vidmark", "The Hollow Reeve", "Under Her Apron", "The Short One's Quarry")},
     **{z: ("The Undelivered", 148, 16) for z in ("Erythra", "The Warmworks", "The Long Flue", "The Cold Cellar")},

@@ -15,6 +15,7 @@ import math
 import numpy as np
 
 from tools.cave_kit import CaveKit, contours, lobes, poly, rect, room
+from tools.deep_layouts import relay
 
 JARS, WENTIN, THUNDER = "The Jar House", "Where It Went In", "Where the Thunder Goes"
 FLOORS = (JARS, WENTIN, THUNDER)
@@ -134,6 +135,7 @@ def packs(name):
 
 _AIR = {JARS: dict(shade={"layer": "shade_cave_vignette", "strength": .14}, weather=[{"layer": "atm_golden_motes", "strength": .18, "floor": .08, "tile": 14, "speed": (0, -4)}]), WENTIN: dict(shade={"layer": "shade_cave_vignette", "strength": .16}), THUNDER: dict(shade={"layer": "shade_cave_vignette", "strength": .18}, weather=[{"layer": "atm_waterfall_mist", "strength": .12, "floor": .05, "tile": 16, "speed": (3, 0)}])}
 _SLUG = {JARS: "jarhouse", WENTIN: "wentin", THUNDER: "thundergoes"}
+relay(globals())
 for _f_, _p in PLANS.items():
     _s = _SLUG[_f_]
     _p.update(size=SIZE[_f_], door=DOOR[_f_], start=START[_f_], desc=DESC[_f_], region=REGION[_f_], slug="tordenvik_" + _s, baked=f"assets/tiles/thunvald/baked_{_s}", packs=packs(_f_), effects=_AIR[_f_])

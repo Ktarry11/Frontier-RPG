@@ -112871,6 +112871,80 @@
         "flux_weak",
         "coal"
       ]
+    },
+    {
+      "vendor_id": "hja_innkeeper",
+      "name": "Gyda Thunder-in-the-Cellar",
+      "zone": "hjarteslag",
+      "x": 134,
+      "y": 226,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": false,
+      "race": "kharad",
+      "gender": "female",
+      "appearance_variant": 1,
+      "facing": "down",
+      "greeting": "Sit anywhere that isn't sparking! We keep the ale next to the storm cellar, it gives it a bit of a kick. You'll have come to see her. Everybody ought to, once. There've been kings who've stood on that wall and wept. Have you eaten? You'll want something inside you, for when the Drum goes.",
+      "sells": [
+        "meal_ember_glazed_ribs",
+        "drink_starfall_wine",
+        "high_table_feast",
+        "cook_flour",
+        "cook_honey",
+        "cook_water",
+        "salt"
+      ]
+    },
+    {
+      "vendor_id": "hja_shop",
+      "name": "Kolbein Grease-and-Rope",
+      "zone": "hjarteslag",
+      "x": 176,
+      "y": 226,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": false,
+      "race": "kharad",
+      "gender": "male",
+      "appearance_variant": 36,
+      "facing": "left",
+      "greeting": "There are two hundred and forty links to a chain, and it takes a barrel of grease to every one, and they've got to be done before the frost. That's my whole living. I do ropes, potions and arrows as well. Don't go out on the Links without a rope. It isn't that you'd fall. It's that you'd be such a long time about it.",
+      "sells": [
+        "healing_potion_sovereign",
+        "mana_potion_sovereign",
+        "parchment",
+        "vial_empty",
+        "starleaf_arrows",
+        "starleaf_bolts",
+        "beast_lure"
+      ]
+    },
+    {
+      "vendor_id": "hja_smith",
+      "name": "Hervor Never-Broke",
+      "zone": "hjarteslag",
+      "x": 178,
+      "y": 238,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": true,
+      "race": "kharad",
+      "gender": "female",
+      "appearance_variant": 3,
+      "facing": "down",
+      "greeting": "Put it on the anvil, and stand well back. I use the lightning. (She pulls a lever, and there's a crack, and your sword's glowing from one end to the other.) That's how we close a link, you can't do it with a fire. There's never been one of mine that's opened. There've been two, lately, that've *stretched*.",
+      "sells": [
+        "whetstone",
+        "flux_weak",
+        "coal"
+      ]
     }
   ]
 }

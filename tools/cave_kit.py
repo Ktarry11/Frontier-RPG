@@ -312,7 +312,8 @@ class CaveKit:
         reach = self.E._reach(zone, self.plans[name]["start"])
         out = []
         for (x, y, who, *own) in spots:
-            _d, sx, sy = min((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-7, 8) for dx in range(-7, 8) if (x + dx, y + dy) in reach)
+            _d, sx, sy = min(((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-7, 8) for dx in range(-7, 8) if (x + dx, y + dy) in reach),
+                             default=None) or min(((a - x) ** 2 + (b - y) ** 2, a, b) for (a, b) in reach)
             out.append((sx, sy, who, own[0] if own else lvl))
         return out
 

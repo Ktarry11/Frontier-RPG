@@ -55,6 +55,9 @@ BORROW = {
     # Sotviken borrows until its own are painted
     "th_lamptown": ("ev_streets", 1, .10, (1.14, .86, .84), .96), "th_skyquay": ("th_edge", 1, .10, (1.16, .88, .86), 1.0), "th_longstore": ("cb_bonded_vaults", 1, .20, (1.16, .80, .72), .74), "th_renderyard": ("ey_works", 1, .0, (1.06, .94, .90), .96),
     "th_rosegarden": ("dm_capital_gardens", 1, .30, (1.18, .82, .84), .94), "th_redrun": ("ey_works", 0, .10, (1.0, .84, .84), .70), "th_lampcellar": ("cc_vats", 1, .0, (1.20, .90, .58), .96), "th_sailfield": ("ey_white", 1, .40, (1.06, .94, 1.0), .96),
+    # and so does Hjarteslag
+    "th_paledowns": ("hb_salt_mirror", 1, .10, (.94, 1.0, 1.06), .94), "th_chainfort": ("th_edge", 0, .30, (.82, .94, 1.20), .94), "th_drumfield": ("st_ashvent", 1, .30, (.72, .90, 1.34), .90), "th_lanternreef": ("bn_canal", 1, .0, (.86, 1.0, 1.24), .90), "th_goldmeres": ("hb_salt_mirror", 0, .10, (1.24, 1.02, .66), .92),
+    "th_redcut": ("ey_works", 1, .10, (1.12, .86, .84), .84), "th_drumhold": ("th_hall", 0, .30, (.72, .92, 1.32), .84), "th_drumskin": ("cv_red_court", 1, .80, (.86, .98, 1.26), 1.10), "th_gills": ("bn_canal", 0, .30, (1.06, .98, 1.10), .96), "th_firsthook": ("ey_works", 0, .10, (1.10, .72, .62), .70),
 }
 PAINTED = {n for ns in SHEETS.values() for n in ns}
 

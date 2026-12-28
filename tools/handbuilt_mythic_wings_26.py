@@ -21,11 +21,11 @@ BOWLS, CUPS = "The Rain-Wives' Hall: The Bowls", "The Losers' Hall: The Winners'
 MIND, JAR, KITS = "Behind the Face: The Back of His Mind", "The Jar House: Inside the Big One", "The Sunk Muster: The Kit Store"
 FLOORS = (BOWLS, CUPS, MIND, JAR, KITS)
 OUTSIDE = {
-    "The Rain-Wives' Hall": ("The Rain-Wives' Hall", (22, 131), (22, 136)),
-    "The Losers' Hall": ("The Losers' Hall", (139, 95), (139, 100)),
-    "Behind the Face": ("Behind the Face", (128, 28), (128, 33)),
-    "The Jar House": ("The Jar House", (154, 137), (154, 142)),
-    "The Sunk Muster": ("The Sunk Muster", (36, 76), (36, 81)),
+    "The Rain-Wives' Hall": ("The Rain-Wives' Hall", (31, 44), (31, 49)),
+    "The Losers' Hall": ("The Losers' Hall", (34, 13), (34, 18)),
+    "Behind the Face": ("Behind the Face", (102, 21), (102, 26)),
+    "The Jar House": ("The Jar House", (39, 30), (39, 35)),
+    "The Sunk Muster": ("The Sunk Muster", (184, 17), (184, 22)),
 }
 SLUG = {BOWLS: "rainbowls", CUPS: "winnersroom", MIND: "backofmind", JAR: "bigjar", KITS: "kitstore"}
 SIZE = {BOWLS: (188, 176), CUPS: (180, 168), MIND: (184, 172), JAR: (172, 186), KITS: (196, 170)}
