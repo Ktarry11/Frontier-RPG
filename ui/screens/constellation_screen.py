@@ -869,148 +869,16 @@ class ConstellationScreen(BaseScreen):
                 pic.blit(medal, (sx - medal.get_width() / 2, sy - medal.get_height() / 2))
 
     def _bridge(self, pic, what, foot, top, lit):
-        """What goes from one arm of the spiral to the next (Kyle, 27 Dec 2026: "like snakes and ladders", "have different shapes and looks of snakes and colours").
-        Everything's in the sky's own size, so it's drawn the same however close you are."""
-        z, (x0, y0), (x1, y1) = self.zoom, foot, top
-        long = math.hypot(x1 - x0, y1 - y0) or 1
-        ux, uy = (x1 - x0) / long, (y1 - y0) / long
-        nx, ny = -uy, ux
-        dim = (lambda c: c) if lit else (lambda c: tuple(int(v * 0.6 + w * 0.12) for v, w in zip(c, (30, 40, 80))))
-
-        def at(t, off=0.0):
-            return x0 + (x1 - x0) * t + nx * off * z, y0 + (y1 - y0) * t + ny * off * z
-
-        def line(c, a, b, w):
-            pygame.draw.line(pic, dim(c), a, b, max(1, round(w * z)))
-
-        def dot(c, p, r, least=1):
-            if r * z >= least * 0.5:
-                pygame.draw.circle(pic, dim(c), p, max(1, r * z))
-        steps = max(6, int(long / max(7, 78 * z)))
-        if what.endswith("snake") or what == "sea serpent":
-            self._snake(pic, what, at, (ux, uy), (nx, ny), dim)
-        elif what == "ladder":
-            for side in (-44, 44):
-                line((236, 194, 118), at(0, side), at(1, side), 10)
-            for i in range(1, steps):
-                line((206, 160, 92), at(i / steps, -44), at(i / steps, 44), 7)
-        elif what == "rope ladder":                                # it hangs, and it's been hanging in a wind
-            def hang(t, side):
-                return at(t, side + math.sin(t * math.pi) * 170 + math.sin(t * math.tau * 2.5) * 26)
-            for side in (-34, 34):
-                pygame.draw.lines(pic, dim((214, 206, 178)), False, [hang(i / 60, side) for i in range(61)], max(1, round(6 * z)))
-            for i in range(1, steps):
-                line((170, 122, 78), hang(i / steps, -42), hang(i / steps, 42), 12)
-        elif what == "railway":
-            def rail(t, side):
-                return at(t, side + math.sin(t * math.tau) * 150)
-            for i in range(steps + 1):
-                line((132, 96, 70), rail(i / steps, -58), rail(i / steps, 58), 13)
-            for side in (-32, 32):
-                pygame.draw.lines(pic, dim((196, 206, 226)), False, [rail(i / 70, side) for i in range(71)], max(1, round(7 * z)))
-            for k, c in enumerate(((236, 196, 98), (176, 66, 62), (176, 66, 62), (70, 104, 160))):       # the engine, and what it pulls
-                t = 0.62 - k * 125 * z / long
-                p, q = rail(t - 46 * z / long, 0), rail(t + 46 * z / long, 0)
-                line((24, 26, 40), p, q, 74)
-                line(c, p, q, 58)
-                dot((255, 240, 180), q if k == 0 else rail(t, 0), 12)
-        elif what == "bridge":
-            def deck(t, off=0):
-                return at(t, off - math.sin(t * math.pi) * 150)
-            piers = max(5, int(long / (300 * z)))
-            for i in range(1, piers):                              # legs down to nothing, with arches between them
-                a, b = deck(i / piers), deck(i / piers, 210)
-                line((112, 118, 146), a, b, 26)
-            for i in range(piers):
-                pts = [deck((i + 0.06 + 0.88 * k / 14) / piers, 120 - 92 * math.sin(k / 14 * math.pi)) for k in range(15)]
-                pygame.draw.lines(pic, dim((112, 118, 146)), False, pts, max(1, round(9 * z)))
-            for off, w, c in ((0, 24, (166, 172, 200)), (-34, 7, (204, 208, 228))):
-                pygame.draw.lines(pic, dim(c), False, [deck(i / 60, off) for i in range(61)], max(1, round(w * z)))
-            for i in range(piers + 1):
-                line((150, 156, 184), deck(i / piers, 0), deck(i / piers, -84), 8)
-                if i != piers // 2 + 1:                            # and one that's out
-                    dot((255, 206, 120), deck(i / piers, -92), 17)
-                    dot((255, 246, 214), deck(i / piers, -92), 8)
-        elif what == "kite":
-            def string(t):
-                return at(t, math.sin(t * math.pi * 1.5) * 210 * (1 - t * 0.4))
-            end = 0.9
-            pygame.draw.lines(pic, dim((226, 226, 236)), False, [string(end * i / 70) for i in range(71)], max(1, round(4 * z)))
-            hx, hy = string(end)
-            tip, tail = (hx + ux * 250 * z, hy + uy * 250 * z), (hx - ux * 90 * z, hy - uy * 90 * z)
-            left, right = (hx + ux * 110 * z + nx * 120 * z, hy + uy * 110 * z + ny * 120 * z), (hx + ux * 110 * z - nx * 120 * z, hy + uy * 110 * z - ny * 120 * z)
-            mid = (hx + ux * 110 * z, hy + uy * 110 * z)
-            for c, a, b in (((222, 74, 84), tip, left), ((250, 196, 84), tip, right), ((72, 150, 214), tail, left), ((104, 196, 142), tail, right)):
-                pygame.draw.polygon(pic, dim(c), (mid, a, b))
-            pygame.draw.polygon(pic, dim((250, 244, 224)), (tip, left, tail, right), max(1, round(6 * z)))
-            for i, c in enumerate(((222, 74, 84), (250, 196, 84), (72, 150, 214), (104, 196, 142), (222, 74, 84))):
-                bx, by = string(end - 0.05 * (i + 1.4))
-                for side in (-1, 1):
-                    pygame.draw.polygon(pic, dim(c), ((bx, by), (bx + (nx * 40 + ux * 18) * side * z, by + (ny * 40 + uy * 18) * side * z), (bx + (nx * 40 - ux * 18) * side * z, by + (ny * 40 - uy * 18) * side * z)))
-
-    def _snake(self, pic, what, at, along, across, dim):
-        """Three that are nothing like each other: a grass snake drawn thin in starlight, a fat banded coral snake with a loop in it, and a finned old serpent of the sea."""
-        z, (ux, uy), (nx, ny) = self.zoom, along, across
-        edge, inside, mark, wide, waves, sway = {
-            "grass snake": ((132, 232, 158), (18, 58, 44), (240, 250, 190), 30, 3.5, 190),
-            "coral snake": ((255, 214, 120), (196, 52, 50), (30, 22, 30), 50, 1.5, 230),
-            "sea serpent": ((120, 206, 246), (22, 58, 118), (196, 236, 255), 74, 2.0, 300)}[what]
-        n, pts = 340 if z > 0.1 else 170, []
-        for i in range(n + 1):
-            t = i / n
-            calm = min(1, t * 5) * min(1, (1 - t) * 6)
-            if what == "coral snake":                              # round once in the middle of the way, over itself
-                q = min(1, max(0, (t - 0.32) / 0.36))
-                turn, on = q * math.tau, t / 0.32 * 0.45 if t < 0.32 else 0.45 + 0.1 * q if q < 1 else 0.55 + (t - 0.68) / 0.32 * 0.45
-                bend = math.sin(on / 0.45 * math.tau) * 120 if on < 0.45 else -math.sin((on - 0.55) / 0.45 * math.tau) * 120 if on > 0.55 else 0
-                x, y = at(on + 0.105 * math.sin(turn), bend + (1 - math.cos(turn)) * 250)
-            else:
-                x, y = at(t, math.sin(t * math.tau * waves) * sway * calm)
-            pts.append((x, y))
-        fat = [max(1.0, wide * (0.22 + 0.78 * min(1, i / n * (1.6 if what != "sea serpent" else 2.4))) * (1 if i / n < 0.93 else 0.82) * z) for i in range(n + 1)]
-        thin, r = max(1, round(3.5 * z)), max(2, wide * 1.36 * z)
-        head = pts[-4 * n // 170]
-        if what == "sea serpent" and z > 0.04:                     # its fins first, behind it
-            k = n // 170
-            for i in range(24 * k, n - 10 * k, 11 * k):
-                (x, y), (a, b) = pts[i], pts[i + 5 * k]
-                dx, dy = a - x, b - y
-                d = math.hypot(dx, dy) or 1
-                pygame.draw.polygon(pic, dim((86, 158, 220)), ((x, y), (a, b), (x - dy / d * fat[i] * 2.1 - dx * 0.5, y + dx / d * fat[i] * 2.1 - dy * 0.5)))
-        for i, ((x, y), q) in enumerate(zip(pts, fat)):
-            pygame.draw.circle(pic, dim(edge), (x, y), q + thin)
-            if what == "coral snake" and i > 6:                    # each bit's filled as it's laid, so the loop goes over the top
-                band = i % (12 * n // 170) * 170 // n
-                x, y = pts[i - 5]
-                pygame.draw.circle(pic, dim(mark if band in (0, 1, 2) else edge if band in (3, 11) else inside), (x, y), fat[i - 5])
-        pygame.draw.circle(pic, dim(edge), head, r + thin)
-        if what != "coral snake":
-            for (x, y), q in zip(pts, fat):
-                pygame.draw.circle(pic, dim(inside), (x, y), q)
-            for i in range(6, n - 8 * n // 170, (6 if what == "grass snake" else 5) * n // 170):
-                if fat[i] > 2:
-                    pygame.draw.circle(pic, dim(mark), pts[i], max(1, fat[i] * (0.18 if what == "grass snake" else 0.3)), 0 if what == "grass snake" else max(1, round(5 * z)))
-        else:
-            for i in range(n - 8 * n // 170, n - 2):
-                pygame.draw.circle(pic, dim(mark), pts[i], fat[i])
-        pygame.draw.circle(pic, dim(inside if what != "coral snake" else mark), head, r)
-        if r < 6:
+        """What goes from one arm of the spiral to the next: a picture made of starlight (tools/build_crossings_art.py), turned and stretched to fit. Kyle, 27 Dec 2026:
+        "like snakes and ladders", "have different shapes and looks of snakes and colours", "dont make the animals or links too cartoony"."""
+        long, turn = math.hypot(top[0] - foot[0], top[1] - foot[1]), -math.degrees(math.atan2(top[1] - foot[1], top[0] - foot[0]))
+        mid = ((foot[0] + top[0]) / 2, (foot[1] + top[1]) / 2)
+        reach = long * 0.62
+        if not pygame.Rect(mid[0] - reach, mid[1] - reach, reach * 2, reach * 2).colliderect(pic.get_rect()):
             return
-        hx, hy = head
-        if what == "sea serpent":                                  # whiskers, and two horns that go back
-            for side in (-1, 1):
-                pygame.draw.polygon(pic, dim((230, 240, 250)), ((hx + nx * r * 0.7 * side, hy + ny * r * 0.7 * side), (hx + nx * r * 0.35 * side - ux * r * 0.5, hy + ny * r * 0.35 * side - uy * r * 0.5),
-                                                               (hx + nx * r * 1.5 * side - ux * r * 1.7, hy + ny * r * 1.5 * side - uy * r * 1.7)))
-                pygame.draw.lines(pic, dim(mark), False, [(hx + (ux * (0.8 + k * 0.28) + nx * side * (0.5 + 0.35 * math.sin(k * 1.1))) * r, hy + (uy * (0.8 + k * 0.28) + ny * side * (0.5 + 0.35 * math.sin(k * 1.1))) * r) for k in range(6)], max(1, round(r / 14)))
-        else:
-            fork = (hx + ux * r * 1.7, hy + uy * r * 1.7)
-            pygame.draw.line(pic, dim((236, 96, 106)), (hx + ux * r, hy + uy * r), fork, max(1, round(r / 9)))
-            for side in (-1, 1):
-                pygame.draw.line(pic, dim((236, 96, 106)), fork, (fork[0] + (ux + nx * 0.7 * side) * r * 0.4, fork[1] + (uy + ny * 0.7 * side) * r * 0.4), max(1, round(r / 9)))
-        for side in (-1, 1):
-            e = (hx + nx * r * 0.45 * side + ux * r * 0.25, hy + ny * r * 0.45 * side + uy * r * 0.25)
-            pygame.draw.circle(pic, dim((255, 236, 150)), e, max(1, r / 4.5))
-            pygame.draw.circle(pic, (16, 20, 24), e, max(1, r / 9))
+        im = sky_art.crossing(what, long, turn, lit)
+        if im is not None:
+            pic.blit(im, im.get_rect(center=mid))
 
     def _clouds(self):
         """[(where, how wide, color)]: a cloud behind every class's part of the sky, in the color of its icon, and one behind each corridor and the heart."""
