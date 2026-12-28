@@ -24,10 +24,10 @@ def figures(stars, ring):
     """{class slug: (x, y, how wide, how far round)}: where each figure lies, worked out from the stars that were built from the same picture."""
     global _where
     if _where is None:
-        from tools.stars.classes import RING
+        from tools.stars.classes import LATE, RING
         _where = {}
         pt = lambda t: complex(float(t.split(",")[0]), -float(t.split(",")[1]))      # noqa: E731
-        for c in RING:
+        for c in RING + LATE:
             k = c["cls"].lower().replace(" ", "_")
             a, b = pt(c["start"]), pt(c["key"])
             A, B = (complex(stars[f"{k}.{w}"]["x"], stars[f"{k}.{w}"]["y"]) for w in ("start", "great"))

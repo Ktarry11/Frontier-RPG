@@ -653,9 +653,10 @@ def _points(line):
     return [tuple(float(v) for v in p.split(",")) for p in line.split()]
 
 
-def build_class(k, c, specs):
+def build_class(k, c, specs, a=None, beside=None):
+    """`a`: which way it lies, and `beside`: which way the spec that grows upward does, when it isn't the k-th of the ring (classes.LATE)."""
     n = len(classes.RING)
-    a, cls, pre = 2 * math.pi * k / n, c["cls"], slug(c["cls"])
+    a, cls, pre = 2 * math.pi * k / n if a is None else a, c["cls"], slug(c["cls"])
     mine = [s for s in specs if s.startswith(pre + "_") and s[len(pre) + 1:].count("_") <= 1 and _owner(s) == pre]
     pool = Pool([x for s in mine for x in spec_pool(s).atoms[:7]])
     place = {}
@@ -725,7 +726,7 @@ def build_class(k, c, specs):
         up_ = i == above
         v = 0 if up_ else (below.index(i) - (m - 2) / 2) * wide + wander(pre + str(i) + "v", 14)
         side = 88
-        a = 2 * math.pi * (k - 0.5) / n if up_ else a_
+        a = (2 * math.pi * (k - 0.5) / n if beside is None else beside) if up_ else a_
         up, down = wander(f"{pre}{i}", 44), wander(f"{pre}{i}b", 40)        # no two of them at the same depth
         n1, n2, oa, ob = SPECS[s]
         sp, tag = spec_pool(s, job), f"{pre}.{s[len(pre) + 1:]}{more}"
@@ -833,7 +834,7 @@ def _on(p, q, r):
 
 def _owner(spec):
     best = ""
-    for c in classes.RING:
+    for c in classes.RING + classes.LATE:
         s = slug(c["cls"])
         if spec.startswith(s + "_") and len(s) > len(best):
             best = s
@@ -976,6 +977,7 @@ def build():
     lanes()
     outer_sky(ang)
     bend_all()
+    late(order)
 
 
 #: what the corridors' small stars have besides their percents
@@ -1037,6 +1039,43 @@ def lanes():
         landings.append(sid)
     del lx
     return landings
+
+
+def late(order):
+    """The classes that came after the sky was drawn (classes.LATE), last of all and after everything's been bent, so that not one of the older stars moves."""
+    global RC, RJ
+    spines = [i for i in NODES if re.fullmatch(r"arm\.\d+\.\d+", i)]
+    for c in classes.LATE:
+        pre, cls = slug(c["cls"]), c["cls"]
+        a, was, ups = math.radians(c["at"][0]), (RC, RJ), len(UP)
+        RC, RJ = c["at"][1], c["at"][1] - 1010.0
+        build_class(0, c, [s for s in order if s in SPECS], a, a - 560.0 / RC)
+        # the landing, and what it lends, beside where it begins
+        u0 = math.hypot(NODES[f"{pre}.start"]["x"], NODES[f"{pre}.start"]["y"]) - RC
+        land = star(f"{pre}.landing", clear([frame(a, v, u0 + u) for u in (-62, -80, -50, -95, 60) for v in (0, -26, 26, -60, 60, -90, 90)], 50), "landing", 1, cls)
+        NODES[land].update(name=f"The {cls}'s Landing", text="This connects straight to every other class's landing, so you can jump across the sky.")
+        link(f"{pre}.start", land)
+        for j, turn in enumerate((-1, 1)):
+            name, ids = shelves.S[cls][j]
+            at = clear([frame(a, turn * v, u0 + u) for v in (170, 200, 140, 230) for u in (0, 30, -30, 60)], 62)
+            sid = star(f"{pre}.lend{j}", at, "borrow", 1, cls)
+            NODES[sid].update(name=name, lender=cls, text="Pick one to borrow.", options=[lent(f"{pre}_{i}", cls) for i in ids.split()])
+            link(f"{pre}.start", sid)
+        # and the way to the nearest arm of the spiral from the far end of it, with a star halfway
+        gate = NODES[f"{pre}.gate"]
+        for (tag, b, _c, sp), end in [*((u, "o") for u in UP[ups:]), ((f"{pre}.arm", f"{pre}.gate", cls, Pool(["g:max_health_pct:1", "g:stamina_pct:1", "g:haste:1", "g:all_stats_pct:1", "g:healing_taken_pct:1"])), "")]:
+            x = near((NODES[b]["x"], NODES[b]["y"]), spines)
+            deep_ = NODES[x]["gate"]
+            if end:
+                road(f"{tag}.o", b, x, deep_, "The Six Arms", sp, kind="deep", step=84)
+                continue
+            mid = star(f"road.{pre}", ((gate["x"] + NODES[x]["x"]) / 2, (gate["y"] + NODES[x]["y"]) / 2), "road", 2, cls)
+            options(mid, wider(c["road"], "road" + cls), pre, "road", name=c["road"][0])
+            road(f"road.{pre}.a", b, mid, 2, cls, sp)
+            road(f"road.{pre}.b", mid, x, deep_, "The Six Arms", sp, kind="deep", step=84)
+        RC, RJ = was
+        for i in [i for i in NODES if i.startswith((pre + ".", f"road.{pre}"))]:
+            NODES[i]["x"], NODES[i]["y"] = round(NODES[i]["x"]), round(NODES[i]["y"])
 
 
 def lent(i, cls):
@@ -1562,7 +1601,7 @@ def main():
         OUT.parent.mkdir(parents=True, exist_ok=True)
         out = {"_notes": "Written by tools/build_constellation.py from tools/stars/. Read by world/constellation.py.",
                "corridors": [{k: c[k] for k in ("id", "name", "about", "members")} for c in deep.CORRIDORS], "districts": [{k: d[k] for k in ("id", "name", "about")} for d in deep.HEART],
-               "ring": [c["cls"] for c in classes.RING], "laws": LAWS, "stars": list(NODES.values()), "lines": sorted(LINKS), "landings": [f"{slug(c['cls'])}.landing" for c in classes.RING]}
+               "ring": [c["cls"] for c in classes.RING + classes.LATE], "laws": LAWS, "stars": list(NODES.values()), "lines": sorted(LINKS), "landings": [f"{slug(c['cls'])}.landing" for c in classes.RING + classes.LATE]}
         OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print("written", OUT.stat().st_size // 1024, "KB")
     return 0

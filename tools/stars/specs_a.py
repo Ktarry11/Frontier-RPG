@@ -241,4 +241,19 @@ S = {
  ("Dry Grass", "d:scalding_brand:15; d:flare_bolt:10"),
  ("One Big Bang", "d:pyroclasm:25; x:pyroclasm:25"),
  ("Several Small Ones", "d:firebomb:16; d:firefall:16; @hit 15 1 > turn explode+firebomb 1")],
+"legionnaire_requital": [
+ ("Shield Hand", "d:borrowed_blow:14; d:edge_of_the_shield:12"),
+ ("Plant Your Feet", "g:block:2; g:armor_pct:4"),
+ ("Every Last Copper", "d:settle_up:20; k:everything_you_gave_me:1"),
+ ("The Slow Payment", "p:lean_into_it:15; k:take_it_all:2")],
+"legionnaire_ravager": [
+ ("Through the Door", "d:stave_in:12; d:swing_through:12"),
+ ("It Was Falling Anyway", "d:bring_it_down:14; d:one_after_the_other:12"),
+ ("The Last Swing", "d:executioners_fall:20; x:executioners_fall:20"),
+ ("The Next Swing", "k:headfirst:2; @kill 100 0 > buff dmg 12 2")],
+"legionnaire_cataclysm": [
+ ("Crack in the Paving", "d:faultline:14; d:cinderfall:12"),
+ ("Hold It Till It Hums", "d:force_bolt:14; c:the_long_throw:6"),
+ ("All the Weather at Once", "d:chain_discharge:18; k:drop_the_sky:2"),
+ ("One Good Throw", "x:the_long_throw:25; d:hurl_the_shield:16")],
 }

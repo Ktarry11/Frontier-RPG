@@ -33,4 +33,5 @@ S = {
 "Chronomancer": (("The Cracked Dial", "gravity_bomb shatter_echo melt_reality timerend crystal_cannon"), ("The Hour Before", "hasten correct_the_mistake timeguard infinite_horizon gift_of_the_timeways")),
 "Runemaster": (("The Chiselled Slab", "runic_brand spellblades hoarfrost fist_of_the_ancients prismatic_blade"), ("The Ley Tap", "runic_power granite_resolve etching_of_the_leylines augurs_shield guarding_rune")),
 "Tinker": (("The Test Range", "rocket_launcher sticky_bomb air_strike hyperblast_barrage bomb_toss"), ("The Parts Bin", "my_greatest_invention kinetic_shield nanobot_swarm build_mechano_bear healing_radiator")),
+"Legionnaire": (("The Arms Locker", "borrowed_blow the_long_throw headfirst break_their_guard drop_the_sky"), ("The Watch Fire", "grit_your_teeth walk_it_off get_behind_me up_you_come still_swinging")),
 }

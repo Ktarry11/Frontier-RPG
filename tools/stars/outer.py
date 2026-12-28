@@ -142,6 +142,7 @@ GREAT = {
  "Chronomancer": [("Yesterday's Bruise", "law:second_wind:35; law:recall:4"), ("Tomorrow's Fire", "law:per_turns_dmg:2")],
  "Runemaster": [("Carve It Deeper", "law:if_again_dmg:13"), ("Carve It Wider", "g:aoe_damage:16; law:per_schools_dmg:2")],
  "Tinker": [("Hit It With the Spanner", "law:if_plain_dmg:13"), ("Read the Manual", "law:if_rare_dmg:16; law:if_rare_heal:16")],
+ "Legionnaire": [("Nobody Behind You", "law:hardening:3; law:party_taken:2"), ("The Ground Gives Way", "g:aoe_damage:16; law:if_crowd_dmg:6")],
 }
 CROSS = {
  "warpath": [("Louder", "law:party_dmg:4"), ("Older", "law:per_scars_dmg:1; law:per_scars_taken:1")],

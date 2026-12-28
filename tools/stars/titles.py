@@ -11,7 +11,7 @@ GREAT = {
  "Rogue": "The Knife Nobody Dropped", "Witch Hunter": "The Silver Lantern", "Ranger": "The Farthest Arrow", "Hunter": "Two Sets of Footprints",
  "Primalist": "The Bones of the Hill", "Druid": "The Tree With Four Shadows", "Shaman": "The Meeting of the Winds", "Stormbringer": "The Thunder's Own Hand",
  "Tideweaver": "The Turning of the Tide", "Pyromancer": "The First Fire", "Mage": "The Unwritten Spell", "Starcaller": "The Moon's Other Face",
- "Chronomancer": "The Hour Out of Order", "Runemaster": "The Rune With No Name", "Tinker": "The Impossible Engine",
+ "Chronomancer": "The Hour Out of Order", "Runemaster": "The Rune With No Name", "Tinker": "The Impossible Engine", "Legionnaire": "The Blow That Came Home",
 }
 CROSSING = ("The Field Where Armies Meet", "The Chapel at the Crossroads", "The Table With Six Signatures", "The Watering Hole", "The Ring of Standing Stones", "The Library With No Doors")
 LEGEND = ("The Giant Who Never Knelt", "The Saint of Small Mercies", "The Woman Who Read the Sky", "The Voice Before the Storm", "The Shadow That Hunted First", "The One Who Climbed Twice")
@@ -97,6 +97,9 @@ SPEC = {k: [x.strip() for x in v.split("/")] for k, v in {
  "stormbringer.lightning": "Every Tall Thing / The Forked Road / Straight Down / The Hair Stands Up / Copper Wire",
  "stormbringer.maelstrom": "The Eye Moves / Round and Round and Down / Weather With a Grudge / Inside the Quiet Part / Storm Glass",
  "stormbringer.wind": "The Slap of the Gale / Lean Into It / It Took the Roof Off / Carried Clear / Kite String",
+ "legionnaire.requital": "One Back for Every One / Boots in the Mud / Settled Accounts / A Dent in Everything / Marching Rations",
+ "legionnaire.ravager": "The Follow-Through / Shoulder First / No Second Swing Needed / Too Close to Hit / Quarry Arms",
+ "legionnaire.cataclysm": "The Paving Stones / Draw It Back Slowly / Bad Weather Overhead / Behind the Rim / A Steady Wrist",
  "tideweaver.leviathan": "The Weight of Water / The Thing Beneath the Boat / It Surfaces / Whale's Hide / Big Lungs",
  "tideweaver.wellspring": "Cool Water / The Spring Never Dries / Every Cup Filled / Washed Clean / Snowmelt",
  "tideweaver.abyss": "Where the Light Stops / The Pressure Down Here / Teeth With a Lantern / The Cold Keeps You / Black Pearls",
