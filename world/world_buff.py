@@ -4,6 +4,7 @@ more exp from crafting' or '50% more exp from quests' ... so something like a wo
 The week is the callboard's (world/callboard.week), so it turns with the raids and the commendations, and they come round in this order.
 
     now() -> the row that's on           pct(source) -> how much more that source pays, in percent
+Only for somebody who's prestiged (Kyle, the same evening: "these ONLY appear after the first prestige"): `on`.
 SOURCES  craft (world/challenges.craft_xp)   quest (Quest.get_exp_reward)   open, dungeon, unmapped (`where`, asked by CombatEngine._calculate_exp_reward; a cleared depth too)
 """
 WEEKS = (
@@ -25,6 +26,13 @@ def now(week=None):
     return WEEKS[int(week) % len(WEEKS)]
 
 
+def on(party=None):
+    """Whether they get it at all: once the player's prestiged."""
+    if party is None:
+        from world.player_difficulty import _PARTY as party
+    return int(getattr(getattr(party, "player", None), "prestige_level", 0) or 0) > 0
+
+
 def after():
     """Next week's."""
     return WEEKS[(WEEKS.index(now()) + 1) % len(WEEKS)]
@@ -37,6 +45,8 @@ def days_left():
 
 def pct(source):
     w = now()
+    if not on():
+        return 0
     return w["pct"] if source is not None and w["source"] == source else 0
 
 
@@ -63,6 +73,8 @@ def _in_the_unmapped():
 def fresh(party):
     """The week's line, once, when it turns: a name and what it does. None when they've been told."""
     w, had = now(), getattr(party, "buff_week", None)
+    if not on(party):
+        return None
     if had == w["id"]:
         return None
     party.buff_week = w["id"]

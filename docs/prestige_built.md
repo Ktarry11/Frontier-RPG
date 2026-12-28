@@ -38,7 +38,7 @@
 - **Builds**: six whole skies can be put by and changed between for nothing.
 - **The Claim**: the recall stone has no wait once you've prestiged.
 - **Quicker**: 25% more experience a prestige, up to 150%, with a switch on the Difficulty window's Experience tab (27 Dec).
-- **The world buff** (`world/world_buff.py`): each week something pays more experience: quests 50%, open world 50%, crafting 200%, dungeons 25%, the Unmapped 50%. The chip's beside Encounters.
+- **The world buff** (`world/world_buff.py`): each week something pays more experience: quests 50%, open world 50%, crafting 200%, dungeons 25%, the Unmapped 50%. It starts at your first prestige, and the chip's beside Encounters.
 - **Everything My Stars Give Me** (`world/star_totals.py`): what somebody's stars add up to, for everybody in the party.
 - **Changing your mind**: the first "Start Over" after each prestige is free. After that it's 1 gold a point. The two halves of a choice can be swapped for nothing.
 

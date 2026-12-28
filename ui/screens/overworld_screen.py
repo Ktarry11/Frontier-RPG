@@ -1301,8 +1301,9 @@ class OverworldScreen(BaseScreen):
             gives = min(P.XP_MOST, P.XP_A_PRESTIGE * n)
             self._diff_blit(screen, f"{gives}% more experience from everything, for prestige {n}", 16, theme.TEXT if on else (112, 106, 98), "bold", midleft=(box.right + 12, box.centery))
             self.difficulty_rects.append((pygame.Rect(box.x - 4, box.y - 6, body.width - 60, 30), ("prestige_xp",)))
-        w = WB.now()
-        self._diff_blit(screen, f"{w['name']}: {w['text']}", 15, (214, 180, 96), "italic", topleft=(body.x + 30, y + 40))
+        if WB.on(party):
+            w = WB.now()
+            self._diff_blit(screen, f"{w['name']}: {w['text']}", 15, (214, 180, 96), "italic", topleft=(body.x + 30, y + 40))
 
     def _diff_challenges(self, screen, body):
         """The challenges (world/challenges.py): two columns to switch on at level 1 and off whenever you like, and what the one under the mouse
@@ -1626,8 +1627,9 @@ class OverworldScreen(BaseScreen):
             return
         x = self.BUFF_CHIPS_X
         limit = 836                               # up to the Difficulty button
-        week = self._render_week_chip(screen, x)
-        x += self.WEEK_CHIP_W + 6
+        from world import world_buff as WB
+        week = self._render_week_chip(screen, x) if WB.on(self.state_manager.get_party()) else None
+        x += self.WEEK_CHIP_W + 6 if week else 0
         helper = getattr(self.state_manager, "icon_ui_helper", None)
         mouse = pygame.mouse.get_pos()
         for slot, word in self.BUFF_SLOTS:
@@ -1656,8 +1658,7 @@ class OverworldScreen(BaseScreen):
             self.renderer.draw_text(screen, when, (r.x + 36, r.y + 19), font_size=14, color=(170, 180, 170))
             self.buff_chip_rects.append((r, slot, cons, secs))
             x += self.BUFF_CHIP_W + 6
-        if week.collidepoint(mouse):
-            from world import world_buff as WB
+        if week and week.collidepoint(mouse):
             w, d = WB.now(), WB.days_left()
             self._chip_tip(screen, week, [w["name"], w["text"], f"{d} day{'s' if d != 1 else ''} left, and then {WB.after()['name'][0].lower() + WB.after()['name'][1:]}."])
         for r, slot, cons, secs in self.buff_chip_rects:
