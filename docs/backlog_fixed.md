@@ -8,6 +8,13 @@ seems broken again, the guard named beside it is the first place to look.
 Secrets stay counts and names only here too.
 
 
+## 28 Dec 2026 (a new class)
+
+- **The Legionnaire, class 32,** from an idea by a friend of Kyle's. Plate, and physical underneath, and he runs on Force: one bar that every spec fills its own way. **Requital** is a tank who hits back at whatever hits him, always, in fire, frost, storm or stone, and it's about 60% of his damage. **Ravager** builds Force by swinging and spends all of it on one blow, and the next swings carry on into a second enemy. **Cataclysm** draws back and throws, and what a throw leaves on the ground changes the next one. 55 skills, 84 talents, a T0 and a T1 set, a class book with three trinkets, and a place of his own in the Constellation. The rules are all in `combat/force.py`; `tools/build_legionnaire.py`, `_talents.py`, `_sets.py`; `tools/sim_legionnaire.py` plays him. The pictures are recolored ones until there's art (`docs/legionnaire_art_prompts.md`).
+- **He sits where he should with the others:** all three specs within 4% of the middle at every tenth level (`data/balance/spec_auras.json`), and as hard to kill as a Warrior or a Guardian (`tools/sim_tank_survival.py`).
+- **A class can join the Constellation without moving anybody's stars** (`LATE` in `tools/stars/classes.py`). The Legionnaire's part is out between two arms of the spiral, and his landing is one step from everybody else's. All 17,773 older stars are exactly where they were.
+- **Twelve talent pictures were cut badly,** with black bars down the side or half of the picture gone. They're whole again.
+
 ## 28 Dec 2026 (morning)
 - **Party Buffs on the Party screen crashed the game,** since last night's change to the stat book. It opens again. `tools/qa_effect_tooltips.py` opens it.
 - **Every dungeon in Thunvald has its mythic wing:** sixteen maps, 32 bosses with fights of their own, 48 new creatures, 144 drops and trinkets, 32 Storied pieces, and one new trick for each of the 96 ordinary bosses (`tools/handbuilt_mythic_wings_24.py` to `_27.py`, `docs/mythic_design.md`). Locked with the rest of Thunvald.
