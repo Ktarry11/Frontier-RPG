@@ -93,7 +93,7 @@ SKILLS = [
         description="Deals Frost damage. Always a critical strike on an enemy with Salt in the Wound.")),
     ("mending_current", "Mending Current", "priest_renew", dict(
         tide="rises", current=True, first=4,
-        description="Heals an ally each turn.")),
+        description="Heals an ally each turn. Counts as one of your currents.")),
     ("ward_of_brine", "Ward of Brine", "priest_power_word_shield", dict(
         tide="rises", stat_mods={}, first=6,
         description="Shields an ally, absorbing damage.")),
@@ -173,12 +173,12 @@ SKILLS = [
     # 4 turns, not Rejuvenation's 3 (21 Dec 2026 smoke test): the tide rises with three allies under currents, and
     # before Spring Rain (40) a 3-turn Current on a 1-turn cooldown kept only about two covered, so a party
     # Wellspring took nine turns to rise once. effect_value is the TOTAL, so a cast heals the same, spread wider.
-    ("current", "Current", "druid_rejuvenation", dict(
+    ("current", "Cleansing Current", "druid_rejuvenation", dict(
         specs=[WELL], tide="none", current=True, cleanses_each_tick=True, first=10, duration=4,
-        description="Heals an ally each turn, and removes a poison or a disease each time it heals.")),
+        description="Heals an ally each turn, and removes a poison or a disease each time it heals. Counts as one of your currents.")),
     ("spring_rain", "Spring Rain", "druid_wild_growth", dict(
         specs=[WELL], tide="none", current=True, requires_talent=False, first=14,
-        description="Heals the whole party each turn.")),
+        description="Heals the whole party each turn. Counts as one of your currents.")),
     ("high_water", "High Water", "shaman_healing_wave", dict(
         specs=[WELL], tide="none", tide_power=0.08, first=10,
         description="Heals an ally, 8% more for each point of tide you have.")),
@@ -343,10 +343,10 @@ SKILLS = [
         description="Removes one magic effect from every member of the party.")),
     ("tidal_bloom", "Tidal Bloom", "druid_wild_growth", dict(
         specs=[WELL], tide="none", current=True, requires_talent=True, cooldown=4, first=30,
-        description="Puts a healing current on everyone in the party.")),
+        description="Puts a current on everyone in the party, healing them each turn.")),
     ("the_bell_mothers_toll", "The Bell Mother's Toll", "priest_circle_of_healing", dict(
         specs=[WELL], tide="none", requires_talent=True, cooldown=8, first=50,
-        description="Heals the whole party, makes every current you have running heal once at once, and raises "
+        description="Heals the whole party, makes every current you have running heal right away, and raises "
                     "the tide by 2.")),
     ("the_ghost_moves", "The Ghost Moves", "priest_fade", dict(
         specs=[ABY], tide="none", requires_talent=True, cooldown=10, stat_mods={"damage_taken_pct": -0.8},

@@ -505,7 +505,7 @@
     {
       "talent_id": "sun_cleric_piety_sun_gate",
       "name": "Gate of the Sun",
-      "description": "Rapture deals 12% more damage.",
+      "description": "Rapture deals 12% more damage, and its target takes 5% more damage for 2 turns.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -519,7 +519,26 @@
         "sun_cleric_piety_horusath_blast"
       ],
       "_source": "CoA handoff doc confirmed as Piety's real mobility/escape tool: 'Forward blink, removes root; leaves a gate allies can use once.'",
-      "_refined": "14 Nov 2026 spellbook refine (tools/refine_class_kits.py)"
+      "_refined": "14 Nov 2026 spellbook refine (tools/refine_class_kits.py)",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 100,
+        "icd": 0,
+        "ability_filter": [
+          "sun_cleric_rapture"
+        ],
+        "apply_effect": {
+          "effect_id": "sun_cleric_gate_of_the_sun",
+          "name": "Gate of the Sun",
+          "effect_type": "debuff",
+          "duration": 2,
+          "max_stacks": 1,
+          "stat_mods": {
+            "damage_taken_pct": 0.05
+          },
+          "on_target": true
+        }
+      }
     },
     {
       "talent_id": "sun_cleric_piety_cleric_flash_unlock",

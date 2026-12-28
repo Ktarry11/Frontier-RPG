@@ -477,7 +477,7 @@
     {
       "talent_id": "tideweaver_leviathan_mountain_under_the_sea",
       "name": "Mountain Under the Sea",
-      "description": "Increases your Armor by 5%.",
+      "description": "You take 10% less damage while your tide is at its crest.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -485,7 +485,7 @@
       "hex_x": 0.4,
       "hex_y": 6,
       "effects": {
-        "armor_pct": 5
+        "tideweaver_crest_dr": 0.1
       },
       "connected_to": [
         "tideweaver_leviathan_deep_reservoir"
@@ -495,7 +495,7 @@
     {
       "talent_id": "tideweaver_leviathan_old_as_the_ocean",
       "name": "Old as the Ocean",
-      "description": "Leviathan's Blood, the health your Spirit gives you each turn, heals you 5% more.",
+      "description": "Once a fight, when a hit leaves you below 35% health, you heal for 30% of your maximum health.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -503,7 +503,7 @@
       "hex_x": 0.8,
       "hex_y": 6,
       "effects": {
-        "tideweaver_blood_pct": 0.05
+        "tideweaver_old_as_the_ocean": 0.3
       },
       "connected_to": [
         "tideweaver_leviathan_deep_reservoir"

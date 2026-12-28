@@ -514,7 +514,7 @@
     {
       "talent_id": "runemaster_engravement_power_engraving",
       "name": "Power Engraving",
-      "description": "Your Arcane, Fire, Frost and Nature damage is increased by 4%.",
+      "description": "Your Arcane, Fire, Frost and Nature damage is increased by 4%. Your critical strikes have a 50% chance to take 1 turn off Zenith's cooldown, once a turn at most.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -528,7 +528,18 @@
         "runemaster_engravement_guarding_rune"
       ],
       "_source": "CoA handoff doc, called out as a group DPS cooldown to save for the kill in Engravement's dungeon writeup: 'Ground zone: allies get Magic damage + crit chance boost.'",
-      "_refined": "14 Nov 2026 spellbook refine (tools/refine_class_kits.py)"
+      "_refined": "14 Nov 2026 spellbook refine (tools/refine_class_kits.py)",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 50,
+        "icd": 1,
+        "reset_cooldown": {
+          "abilities": [
+            "runemaster_zenith"
+          ],
+          "turns": 1
+        }
+      }
     },
     {
       "talent_id": "runemaster_engravement_rune_of_the_kirin_tor",

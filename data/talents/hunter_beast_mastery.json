@@ -410,7 +410,7 @@
     {
       "talent_id": "hunter_beast_mastery_marked_for_death",
       "name": "Marked for Death",
-      "description": "Increases the damage of your shots by 5% and your pet's damage by 5%.",
+      "description": "Your shots and your pet deal 5% more damage. Your critical strikes mark the target, which takes 5% more damage for 3 turns.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -427,7 +427,23 @@
       "_source": "Real 3.3.5a's Beast Mastery capstone is Beast Mastery itself - 'teaches you to tame Exotic pets and increases your pet's total damage' - and taming exotic pets has no mechanism here at all, so that half is unbuildable. Marked for Death is a real MARKSMANSHIP talent (row 9) whose wording fits what is left ('increases your damage done by your shots and the damage done by your pet's special abilities by 5%'), so it takes the capstone slot. Recorded as a deliberate cross-tree borrow rather than an invention. The outgoing tree had Marked for Death here too, as a proc.",
       "connected_to": [
         "hunter_beast_mastery_kindred_spirits"
-      ]
+      ],
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 100,
+        "icd": 0,
+        "apply_effect": {
+          "effect_id": "hunter_marked_for_death",
+          "name": "Marked for Death",
+          "effect_type": "debuff",
+          "duration": 3,
+          "max_stacks": 1,
+          "stat_mods": {
+            "damage_taken_pct": 0.05
+          },
+          "on_target": true
+        }
+      }
     },
     {
       "talent_id": "hunter_beast_mastery_bestial_wrath",

@@ -90,16 +90,17 @@ LEVIATHAN = [
     ("unsinkable", "Unsinkable", 6, 1, 1, A("unsinkable"),
      "Teaches Unsinkable. For 3 turns, the next hit that would kill you leaves you at 1 health and fills your "
      "tide."),
-    ("mountain_under_the_sea", "Mountain Under the Sea", 6, 2, 1, {"armor_pct": 5}, "Increases your Armor by 5%."),
-    ("old_as_the_ocean", "Old as the Ocean", 6, 3, 1, {"tideweaver_blood_pct": 0.05},
-     "Leviathan's Blood, the health your Spirit gives you each turn, heals you 5% more."),
+    ("mountain_under_the_sea", "Mountain Under the Sea", 6, 2, 1, {"tideweaver_crest_dr": 0.10},
+     "You take 10% less damage while your tide is at its crest."),
+    ("old_as_the_ocean", "Old as the Ocean", 6, 3, 1, {"tideweaver_old_as_the_ocean": 0.30},
+     "Once a fight, when a hit leaves you below 35% health, you heal for 30% of your maximum health."),
 ]
 
 WELLSPRING = [
     ("clear_water", "Clear Water", 0, 0, 3, {"healing_done": 0.02}, "Increases your healing by 2% per rank."),
     ("spring_fed", "Spring-Fed", 0, 1, 3, {"spirit_pct": 3}, "Increases your Spirit by 3% per rank."),
     ("long_current", "Long Current", 0, 2, 2, {"ability_tideweaver_current_duration": 1},
-     "Current lasts 1 turn longer per rank."),
+     "Cleansing Current lasts 1 turn longer per rank."),
     ("gentle_flow", "Gentle Flow", 0, 3, 3, {"heal_threat_reduction_pct": 0.10},
      "Your heals cause 10% less threat per rank."),
     ("bell_song", "Bell-Song", 1, 0, 3, {"ability_tideweaver_spring_rain_healing": 0.05},
@@ -120,13 +121,13 @@ WELLSPRING = [
     ("spring_shield", "Spring Shield", 3, 0, 2, {"tideweaver_spring_shield": 0.5},
      "The shield from Spring Tide is 50% larger per rank, still up to 15% of an ally's maximum health."),
     ("undercurrent", "Undercurrent", 3, 1, 3, {"ability_tideweaver_current_healing": 0.03},
-     "Current heals 3% more per rank."),
+     "Cleansing Current heals 3% more per rank."),
     ("pooling", "Pooling", 3, 2, 2, {"ability_tideweaver_wellspring_duration": 1},
      "Wellspring lasts 1 turn longer per rank."),
     ("mercy_of_the_bell", "Mercy of the Bell", 3, 3, 2, {"ability_tideweaver_upwelling_cooldown": 1},
      "Upwelling's cooldown is 1 turn shorter per rank."),
     ("tidal_bloom", "Tidal Bloom", 4, 0, 1, A("tidal_bloom"),
-     "Teaches Tidal Bloom, which puts a healing current on everyone in the party."),
+     "Teaches Tidal Bloom, which puts a current on everyone in the party, healing them each turn."),
     ("brimming_spring", "Brimming Spring", 4, 1, 3, {"tideweaver_full_spring_growth": 3},
      "Holding Full Spring, your currents grow 3% more each turn per rank."),
     ("bells_gleam", "Bell's Gleam", 4, 2, 3, {"crit_chance_spell_from_spirit_pct": 0.05},
@@ -143,11 +144,13 @@ WELLSPRING = [
      "You gain healing equal to 5% of your Spirit per rank."),
     ("the_bell_mothers_toll", "The Bell Mother's Toll", 6, 0, 1, A("the_bell_mothers_toll"),
      "Teaches The Bell Mother's Toll, which heals the whole party, makes every current you have running heal "
-     "once at once, and raises the tide by 2."),
+     "right away, and raises the tide by 2."),
     ("endless_spring", "Endless Spring", 6, 1, 1, {"tideweaver_endless_spring": 1},
      "Currents ended by Spring Tide come back, healing for half as much."),
-    ("golden_pulse", "Golden Pulse", 6, 2, 1, {"ability_tideweaver_current_healing": 0.05}, "Current heals 5% more."),
-    ("mothers_patience", "Mother's Patience", 6, 3, 1, {"mp5": 8}, "You regain 8 more Mana each turn."),
+    ("golden_pulse", "Golden Pulse", 6, 2, 1, {"tideweaver_golden_pulse": 1},
+     "High Water also makes every current you have on that ally heal right away. The currents keep the turns they had left."),
+    ("mothers_patience", "Mother's Patience", 6, 3, 1, {"tideweaver_patience_mana": 0.03},
+     "Each turn that starts with your tide at its crest gives you back 3% of your maximum Mana."),
 ]
 
 ABYSS = [
@@ -203,10 +206,10 @@ ABYSS = [
      "the tide rises by 1."),
     ("pressure_without_end", "Pressure Without End", 6, 1, 1, {"tideweaver_collapse_leaves": 1},
      "Hadal Collapse leaves a stack of Pressure on every enemy."),
-    ("glass_heart", "Glass Heart", 6, 2, 1, {"crit_chance_spell": 2},
-     "Increases your chance to strike critically with spells by 2%."),
-    ("lamps_of_the_trench", "Lamps of the Trench", 6, 3, 1, {"tideweaver_push_pct": 0.10},
-     "Pressure pushes enemies back 10% further."),
+    ("glass_heart", "Glass Heart", 6, 2, 1, {"tideweaver_glass_heart": 1},
+     "Your critical strikes lay an extra stack of Pressure on their target."),
+    ("lamps_of_the_trench", "Lamps of the Trench", 6, 3, 1, {"tideweaver_lamps": 0.10},
+     "Your spells deal 10% more damage to enemies with 5 stacks of Pressure."),
 ]
 
 TEMPEST = [
@@ -261,9 +264,10 @@ TEMPEST = [
      "Groundswell can't reset."),
     ("endless_wave", "Endless Wave", 6, 1, 1, {"tideweaver_endless_wave": 1},
      "Rogue Wave can also be cast at the bottom of the ebb, dealing half damage."),
-    ("kelp_halls", "Kelp Halls", 6, 2, 1, {"aoe_damage": 0.05}, "Your row spells deal 5% more damage."),
-    ("sea_serpents_hunger", "Sea Serpent's Hunger", 6, 3, 1, {"crit_chance_spell": 2},
-     "Increases your chance to strike critically with spells by 2%."),
+    ("kelp_halls", "Kelp Halls", 6, 2, 1, {"tideweaver_kelp_halls": 0.05, "tideweaver_kelp_halls_most": 0.20},
+     "Your row spells deal 5% more damage for each enemy they hit, up to 20%."),
+    ("sea_serpents_hunger", "Sea Serpent's Hunger", 6, 3, 1, {"tideweaver_rogue_crits": 1},
+     "Rogue Wave always strikes critically when it spends 5 stacks of Groundswell."),
 ]
 
 TREES = [

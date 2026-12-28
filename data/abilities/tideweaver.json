@@ -229,7 +229,7 @@
       "effect_type": "hot",
       "duration": 4,
       "stat_mods": {},
-      "description": "Heals an ally each turn.",
+      "description": "Heals an ally each turn. Counts as one of your currents.",
       "ranks": [
         {
           "rank": 1,
@@ -1234,13 +1234,13 @@
     },
     {
       "ability_id": "tideweaver_current",
-      "name": "Current",
+      "name": "Cleansing Current",
       "resource_type": "mana",
       "cooldown": 1,
       "effect_type": "hot",
       "duration": 4,
       "stat_mods": {},
-      "description": "Heals an ally each turn, and removes a poison or a disease each time it heals.",
+      "description": "Heals an ally each turn, and removes a poison or a disease each time it heals. Counts as one of your currents.",
       "ranks": [
         {
           "rank": 1,
@@ -1316,7 +1316,7 @@
       "effect_type": "hot",
       "duration": 2,
       "stat_mods": {},
-      "description": "Heals the whole party each turn.",
+      "description": "Heals the whole party each turn. Counts as one of your currents.",
       "ranks": [
         {
           "rank": 1,
@@ -3430,7 +3430,7 @@
       "effect_type": "hot",
       "duration": 2,
       "stat_mods": {},
-      "description": "Puts a healing current on everyone in the party.",
+      "description": "Puts a current on everyone in the party, healing them each turn.",
       "ranks": [
         {
           "rank": 1,
@@ -3482,7 +3482,7 @@
       "effect_type": "heal",
       "duration": 0,
       "stat_mods": {},
-      "description": "Heals the whole party, makes every current you have running heal once at once, and raises the tide by 2.",
+      "description": "Heals the whole party, makes every current you have running heal right away, and raises the tide by 2.",
       "ranks": [
         {
           "rank": 1,

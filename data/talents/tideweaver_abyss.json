@@ -475,7 +475,7 @@
     {
       "talent_id": "tideweaver_abyss_glass_heart",
       "name": "Glass Heart",
-      "description": "Increases your chance to strike critically with spells by 2%.",
+      "description": "Your critical strikes lay an extra stack of Pressure on their target.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -483,7 +483,7 @@
       "hex_x": 0.4,
       "hex_y": 6,
       "effects": {
-        "crit_chance_spell": 2
+        "tideweaver_glass_heart": 1
       },
       "connected_to": [
         "tideweaver_abyss_long_breath"
@@ -493,7 +493,7 @@
     {
       "talent_id": "tideweaver_abyss_lamps_of_the_trench",
       "name": "Lamps of the Trench",
-      "description": "Pressure pushes enemies back 10% further.",
+      "description": "Your spells deal 10% more damage to enemies with 5 stacks of Pressure.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -501,7 +501,7 @@
       "hex_x": 0.8,
       "hex_y": 6,
       "effects": {
-        "tideweaver_push_pct": 0.1
+        "tideweaver_lamps": 0.1
       },
       "connected_to": [
         "tideweaver_abyss_rime_of_the_trench"

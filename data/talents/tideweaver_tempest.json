@@ -475,7 +475,7 @@
     {
       "talent_id": "tideweaver_tempest_kelp_halls",
       "name": "Kelp Halls",
-      "description": "Your row spells deal 5% more damage.",
+      "description": "Your row spells deal 5% more damage for each enemy they hit, up to 20%.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -483,7 +483,8 @@
       "hex_x": 0.4,
       "hex_y": 6,
       "effects": {
-        "aoe_damage": 0.05
+        "tideweaver_kelp_halls": 0.05,
+        "tideweaver_kelp_halls_most": 0.2
       },
       "connected_to": [
         "tideweaver_tempest_swell_unbroken"
@@ -493,7 +494,7 @@
     {
       "talent_id": "tideweaver_tempest_sea_serpents_hunger",
       "name": "Sea Serpent's Hunger",
-      "description": "Increases your chance to strike critically with spells by 2%.",
+      "description": "Rogue Wave always strikes critically when it spends 5 stacks of Groundswell.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -501,7 +502,7 @@
       "hex_x": 0.8,
       "hex_y": 6,
       "effects": {
-        "crit_chance_spell": 2
+        "tideweaver_rogue_crits": 1
       },
       "connected_to": [
         "tideweaver_tempest_storm_front_rising"

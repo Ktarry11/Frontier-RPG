@@ -47,7 +47,7 @@
     {
       "talent_id": "tideweaver_wellspring_long_current",
       "name": "Long Current",
-      "description": "Current lasts 1 turn longer per rank.",
+      "description": "Cleansing Current lasts 1 turn longer per rank.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 2,
@@ -241,7 +241,7 @@
     {
       "talent_id": "tideweaver_wellspring_undercurrent",
       "name": "Undercurrent",
-      "description": "Current heals 3% more per rank.",
+      "description": "Cleansing Current heals 3% more per rank.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -295,7 +295,7 @@
     {
       "talent_id": "tideweaver_wellspring_tidal_bloom",
       "name": "Tidal Bloom",
-      "description": "Teaches Tidal Bloom, which puts a healing current on everyone in the party.",
+      "description": "Teaches Tidal Bloom, which puts a current on everyone in the party, healing them each turn.",
       "node_type": "active",
       "tier": 4,
       "max_points": 1,
@@ -439,7 +439,7 @@
     {
       "talent_id": "tideweaver_wellspring_the_bell_mothers_toll",
       "name": "The Bell Mother's Toll",
-      "description": "Teaches The Bell Mother's Toll, which heals the whole party, makes every current you have running heal once at once, and raises the tide by 2.",
+      "description": "Teaches The Bell Mother's Toll, which heals the whole party, makes every current you have running heal right away, and raises the tide by 2.",
       "node_type": "active",
       "tier": 6,
       "max_points": 1,
@@ -475,7 +475,7 @@
     {
       "talent_id": "tideweaver_wellspring_golden_pulse",
       "name": "Golden Pulse",
-      "description": "Current heals 5% more.",
+      "description": "High Water also makes every current you have on that ally heal right away. The currents keep the turns they had left.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -483,7 +483,7 @@
       "hex_x": 0.4,
       "hex_y": 6,
       "effects": {
-        "ability_tideweaver_current_healing": 0.05
+        "tideweaver_golden_pulse": 1
       },
       "connected_to": [
         "tideweaver_wellspring_gift_of_the_bell_mother"
@@ -493,7 +493,7 @@
     {
       "talent_id": "tideweaver_wellspring_mothers_patience",
       "name": "Mother's Patience",
-      "description": "You regain 8 more Mana each turn.",
+      "description": "Each turn that starts with your tide at its crest gives you back 3% of your maximum Mana.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -501,7 +501,7 @@
       "hex_x": 0.8,
       "hex_y": 6,
       "effects": {
-        "mp5": 8
+        "tideweaver_patience_mana": 0.03
       },
       "connected_to": [
         "tideweaver_wellspring_gift_of_the_bell_mother"
