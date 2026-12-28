@@ -194,3 +194,37 @@ def fill(screen, key, colour=(10, 10, 15)):
         return False
     screen.blit(surf, (0, 0))
     return True
+
+
+#: how strongly a class's painting comes through the blue of its talent panel (0 hidden, 255 no blue left)
+THROUGH = 128
+_THROUGH = _Shelf(6)
+
+
+def through_panel(screen, rect, key, border=16):
+    """`key`'s painting seen through a panel that's already drawn at `rect`, inside its gold frame (Kyle, 28 Dec 2026:
+    "show through the blue and gold... that's why we have the background. For all 32"). The whole scene is fitted to the
+    panel, and it fades out toward the frame."""
+    seen = set()
+    while key and key not in seen and picture(key) is None:
+        seen.add(key)
+        key = FALLBACK.get(key)
+    art = picture(key) if key else None
+    if art is None:
+        return False
+    inner = pygame.Rect(rect).inflate(-2 * border, -2 * border)
+    spot = (key, inner.size)
+    if spot not in _THROUGH:
+        k = max(inner.w / art.get_width(), inner.h / art.get_height())
+        big = pygame.transform.smoothscale(art, (round(art.get_width() * k), round(art.get_height() * k)))
+        view = pygame.Surface(inner.size, pygame.SRCALPHA)
+        view.blit(big, ((inner.w - big.get_width()) // 2, (inner.h - big.get_height()) // 2))
+        mask = pygame.Surface(inner.size, pygame.SRCALPHA)
+        mask.fill((255, 255, 255, 0))
+        soft = 26
+        for i in range(soft + 1):
+            pygame.draw.rect(mask, (255, 255, 255, THROUGH * i // soft), mask.get_rect().inflate(-2 * i, -2 * i))
+        view.blit(mask, (0, 0), special_flags=pygame.BLEND_RGBA_MULT)
+        _THROUGH[spot] = view
+    screen.blit(_THROUGH[spot], inner)
+    return True

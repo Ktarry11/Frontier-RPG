@@ -461,6 +461,7 @@ class TalentTreeScreen:
             title_text = f"{self.character.name} - {title_text}"
         PANEL = pygame.Rect(8, 110, self.screen_width - 16, self.screen_height - 118)
         kit.panel(surface, PANEL, "stone", 0.5)
+        _bd.through_panel(surface, PANEL, _bd.class_bg(getattr(self.character, "char_class", "")))
         kit.heading(self.renderer, surface, title_text, (22, 8), 25, wide=self.screen_width - 330)
 
         draw = self.renderer
