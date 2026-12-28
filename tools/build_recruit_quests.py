@@ -259,7 +259,7 @@ def build():
     placed = []
     for (rid, npc_id, name, zone, x, y, race, gender, variant, greeting) in people:
         bad += _text_problems(f"{npc_id} greeting", greeting)
-        if taken[name.split()[-1]]:
+        if taken[name.split()[-1]] and npc_id not in have:     # somebody who moved in later may share it (28 Dec 2026)
             bad.append(f"{npc_id}: somebody else in the world is already called {name.split()[-1]}")
         t = _tilemap(zm, zone)
         if t is None:

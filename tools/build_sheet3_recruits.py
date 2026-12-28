@@ -82,6 +82,9 @@ def arrival_points():
     for m in re.finditer(
             r'\(\s*\d+\s*,\s*\d+\s*\)\s*:\s*\(\s*"([^"]+)"\s*,\s*(\d+)\s*,\s*(\d+)\s*\)', src):
         out[m.group(1)].append((int(m.group(2)), int(m.group(3))))
+    from world.homebrew_zones import links          # the newer zones keep their doors there (28 Dec 2026)
+    for _zone, _x, _y, to, x, y in links():
+        out[to].append((x, y))
     return out
 
 

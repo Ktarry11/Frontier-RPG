@@ -2,6 +2,55 @@
  "_doc": [
   "SWORN SKILLS - built by tools/build_sworn_skills.py from tools/wave4/sworn_skills.json. Do not edit here; edit the source and rebuild."
  ],
+ "adnan_legionnaire": {
+  "from": "Wave 2: 'he tins it again on the inside, and it's good for another ten years'",
+  "ability": {
+   "ability_id": "personal_sworn_adnan_every_hammer_on_the_street",
+   "name": "Every Hammer on the Street",
+   "engine": "live: physical damage to every enemy (as Jogvan's Every Hook Comes Up, physical)",
+   "effect_type": "damage",
+   "target_type": "all_enemies",
+   "cooldown": 14,
+   "duration": 0,
+   "is_instant": false,
+   "damage_school": "physical",
+   "description": "Adnan lifts his hammer, and the whole of Bascarsija comes down with it. Strikes every enemy at once for heavy physical damage.",
+   "resource_type": "force",
+   "stat_mods": {},
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 0,
+     "effect_value": 130
+    },
+    {
+     "rank": 2,
+     "level_req": 15,
+     "cost": 0,
+     "effect_value": 220
+    },
+    {
+     "rank": 3,
+     "level_req": 30,
+     "cost": 0,
+     "effect_value": 310
+    },
+    {
+     "rank": 4,
+     "level_req": 45,
+     "cost": 0,
+     "effect_value": 400
+    },
+    {
+     "rank": 5,
+     "level_req": 60,
+     "cost": 0,
+     "effect_value": 490
+    }
+   ]
+  }
+ },
  "adrian_templar": {
   "from": "Wave 4: 'he stops holding the line and spreads it, so the whole party shares the damage he'd have taken. It's about letting other people carry some of it.'",
   "ability": {
@@ -93,6 +142,34 @@
    "_text": "Ama's heals land 40% harder on an ally below half health, and 20% softer on one above 80%.",
    "heal_wounded_target_pct": 40,
    "heal_healthy_target_pct": -20
+  }
+ },
+ "amadou_legionnaire": {
+  "from": "Wave 2: 'His whole quarter walks in behind him, singing his name.'",
+  "ability": {
+   "ability_id": "personal_sworn_amadou_the_whole_arena_stands",
+   "name": "The Whole Arena Stands",
+   "engine": "live: party crit chance and damage dealt (stat_mods on a party buff)",
+   "effect_type": "buff",
+   "target_type": "party",
+   "cooldown": 14,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {
+    "damage_dealt_pct": 12,
+    "crit_chance_physical": 8,
+    "crit_chance_spell": 8
+   },
+   "description": "Amadou beats the time, and forty thousand people get to their feet. For 3 turns every ally deals 12% more damage and has 8% more chance to land a critical hit or spell.",
+   "resource_type": "force",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 0,
+     "effect_value": 100
+    }
+   ]
   }
  },
  "amber_druid": {
@@ -388,6 +465,33 @@
    ]
   }
  },
+ "brody_legionnaire": {
+  "from": "Wave 2: 'You just know who's coming over the boards for you.'",
+  "ability": {
+   "ability_id": "personal_sworn_brody_empty_the_bench",
+   "name": "Empty the Bench",
+   "engine": "live: party damage dealt and haste (stat_mods on a party buff, as Djeni's Sodade)",
+   "effect_type": "buff",
+   "target_type": "party",
+   "cooldown": 14,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {
+    "damage_dealt_pct": 15,
+    "haste": 10
+   },
+   "description": "Brody yells, and everybody comes over the boards at once. For 3 turns every ally deals 15% more damage and gains 10% haste.",
+   "resource_type": "force",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 0,
+     "effect_value": 100
+    }
+   ]
+  }
+ },
  "bruno_templar": {
   "from": "Wave 4: 'what he resolves is the night of the camp. ... a flurry of holy punches that strikes one enemy several times and heals the party with each hit.'",
   "ability": {
@@ -656,25 +760,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 56,
-     "effect_value": 183
+     "effect_value": 182
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 72,
-     "effect_value": 270
+     "effect_value": 269
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 88,
-     "effect_value": 358
+     "effect_value": 356
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 104,
-     "effect_value": 446
+     "effect_value": 443
     }
    ],
    "damage_school": "nature",
@@ -763,25 +867,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 49,
-     "effect_value": 221
+     "effect_value": 220
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 63,
-     "effect_value": 312
+     "effect_value": 310
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 77,
-     "effect_value": 402
+     "effect_value": 400
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 91,
-     "effect_value": 493
+     "effect_value": 490
     }
    ],
    "heals_party_pct_of_damage": 10
@@ -814,6 +918,34 @@
      "rank": 1,
      "level_req": 1,
      "cost": 20,
+     "effect_value": 100
+    }
+   ]
+  }
+ },
+ "davit_legionnaire": {
+  "from": "Record: 'at the end of a year there was a field, and somebody planted wheat in it' / Wave 2: 'I'll walk in front of you'",
+  "ability": {
+   "ability_id": "personal_sworn_davit_the_whole_valley_walks_home",
+   "name": "The Whole Valley Walks Home",
+   "engine": "live: party cc_immune and damage taken reductions (as Kit's Bring Her Up Slow)",
+   "effect_type": "buff",
+   "target_type": "party",
+   "cooldown": 14,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {
+    "cc_immune": 1,
+    "physical_damage_taken_pct": -20,
+    "magic_damage_taken_pct": -20
+   },
+   "description": "Davit links arms with the whole party and walks them out over ground that he's already cleared. For 3 turns nobody can be stunned, feared or charmed, and every ally takes 20% less damage.",
+   "resource_type": "force",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 0,
      "effect_value": 100
     }
    ]
@@ -1264,25 +1396,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 248
+     "effect_value": 254
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 346
+     "effect_value": 358
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 445
+     "effect_value": 463
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 543
+     "effect_value": 567
     }
    ],
    "damage_school": "fire",
@@ -1373,25 +1505,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 30,
-     "effect_value": 368
+     "effect_value": 382
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 30,
-     "effect_value": 667
+     "effect_value": 694
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 30,
-     "effect_value": 966
+     "effect_value": 1007
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 30,
-     "effect_value": 1264
+     "effect_value": 1319
     }
    ]
   }
@@ -1421,25 +1553,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 207
+     "effect_value": 212
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 289
+     "effect_value": 298
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 371
+     "effect_value": 385
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 453
+     "effect_value": 472
     }
    ],
    "damage_school": "frost",
@@ -1651,25 +1783,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 56,
-     "effect_value": 206
+     "effect_value": 205
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 72,
-     "effect_value": 302
+     "effect_value": 300
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 88,
-     "effect_value": 397
+     "effect_value": 395
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 104,
-     "effect_value": 493
+     "effect_value": 490
     }
    ],
    "cannot_miss": true,
@@ -1783,25 +1915,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 232
+     "effect_value": 237
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 324
+     "effect_value": 334
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 415
+     "effect_value": 432
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 507
+     "effect_value": 529
     }
    ],
    "damage_school": "holy",
@@ -1964,25 +2096,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 421
+     "effect_value": 437
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 762
+     "effect_value": 794
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 1103
+     "effect_value": 1150
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 1444
+     "effect_value": 1507
     }
    ]
   }
@@ -2062,25 +2194,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 232
+     "effect_value": 237
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 324
+     "effect_value": 334
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 415
+     "effect_value": 432
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 507
+     "effect_value": 529
     }
    ],
    "damage_school": "shadow",
@@ -2322,25 +2454,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 199
+     "effect_value": 204
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 278
+     "effect_value": 287
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 356
+     "effect_value": 370
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 435
+     "effect_value": 454
     }
    ],
    "damage_school": "arcane",
@@ -2398,6 +2530,55 @@
    ],
    "cannot_miss": true,
    "armor_ignore_pct": 50
+  }
+ },
+ "itzel_legionnaire": {
+  "from": "Record: 'the one next door explodes' / Wave 2: 'a light that wasn't Fuego'",
+  "ability": {
+   "ability_id": "personal_sworn_itzel_when_fuego_wakes",
+   "name": "When Fuego Wakes",
+   "engine": "live: fire damage to every enemy (as Jogvan's Every Hook Comes Up, fire)",
+   "effect_type": "spell_damage",
+   "target_type": "all_enemies",
+   "cooldown": 14,
+   "duration": 0,
+   "is_instant": false,
+   "damage_school": "fire",
+   "description": "Itzel counts her people, tells them to look, and wakes the volcano up next door. Hits every enemy for heavy fire damage.",
+   "resource_type": "force",
+   "stat_mods": {},
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 0,
+     "effect_value": 130
+    },
+    {
+     "rank": 2,
+     "level_req": 15,
+     "cost": 0,
+     "effect_value": 220
+    },
+    {
+     "rank": 3,
+     "level_req": 30,
+     "cost": 0,
+     "effect_value": 310
+    },
+    {
+     "rank": 4,
+     "level_req": 45,
+     "cost": 0,
+     "effect_value": 401
+    },
+    {
+     "rank": 5,
+     "level_req": 60,
+     "cost": 0,
+     "effect_value": 491
+    }
+   ]
   }
  },
  "ivan_warrior": {
@@ -2475,25 +2656,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 30,
-     "effect_value": 173
+     "effect_value": 172
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 30,
-     "effect_value": 256
+     "effect_value": 255
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 30,
-     "effect_value": 340
+     "effect_value": 338
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 30,
-     "effect_value": 423
+     "effect_value": 420
     }
    ],
    "cannot_miss": true
@@ -2553,25 +2734,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 199
+     "effect_value": 204
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 278
+     "effect_value": 287
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 356
+     "effect_value": 370
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 435
+     "effect_value": 454
     }
    ]
   }
@@ -2928,25 +3109,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 49,
-     "effect_value": 173
+     "effect_value": 172
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 63,
-     "effect_value": 256
+     "effect_value": 255
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 77,
-     "effect_value": 340
+     "effect_value": 338
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 91,
-     "effect_value": 423
+     "effect_value": 420
     }
    ],
    "cannot_miss": true,
@@ -3053,25 +3234,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 248
+     "effect_value": 254
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 346
+     "effect_value": 358
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 445
+     "effect_value": 463
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 543
+     "effect_value": 567
     }
    ],
    "damage_school": "nature",
@@ -3193,25 +3374,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 30,
-     "effect_value": 206
+     "effect_value": 205
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 30,
-     "effect_value": 302
+     "effect_value": 300
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 30,
-     "effect_value": 397
+     "effect_value": 395
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 30,
-     "effect_value": 493
+     "effect_value": 490
     }
    ],
    "party_rider": {
@@ -3394,25 +3575,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 248
+     "effect_value": 254
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 346
+     "effect_value": 358
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 445
+     "effect_value": 463
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 543
+     "effect_value": 567
     }
    ]
   }
@@ -3496,25 +3677,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 232
+     "effect_value": 237
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 324
+     "effect_value": 334
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 415
+     "effect_value": 432
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 507
+     "effect_value": 529
     }
    ],
    "damage_school": "arcane",
@@ -3654,25 +3835,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 215
+     "effect_value": 220
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 300
+     "effect_value": 310
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 386
+     "effect_value": 401
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 471
+     "effect_value": 491
     }
    ],
    "damage_school": "shadow",
@@ -3820,25 +4001,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 30,
-     "effect_value": 232
+     "effect_value": 237
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 30,
-     "effect_value": 324
+     "effect_value": 334
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 30,
-     "effect_value": 415
+     "effect_value": 432
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 30,
-     "effect_value": 507
+     "effect_value": 529
     }
    ],
    "damage_school": "fire",
@@ -4273,25 +4454,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 173
+     "effect_value": 172
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 256
+     "effect_value": 255
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 340
+     "effect_value": 338
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 423
+     "effect_value": 420
     }
    ],
    "cannot_miss": true
@@ -4457,25 +4638,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 40,
-     "effect_value": 215
+     "effect_value": 220
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 40,
-     "effect_value": 300
+     "effect_value": 310
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 40,
-     "effect_value": 386
+     "effect_value": 401
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 40,
-     "effect_value": 471
+     "effect_value": 491
     }
    ],
    "damage_school": "shadow",
@@ -4905,25 +5086,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 248
+     "effect_value": 254
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 346
+     "effect_value": 358
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 445
+     "effect_value": 463
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 543
+     "effect_value": 567
     }
    ],
    "damage_school": "arcane",
@@ -5098,25 +5279,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 248
+     "effect_value": 254
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 346
+     "effect_value": 358
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 445
+     "effect_value": 463
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 543
+     "effect_value": 567
     }
    ],
    "damage_school": "fire",
@@ -5150,25 +5331,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 248
+     "effect_value": 254
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 346
+     "effect_value": 358
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 445
+     "effect_value": 463
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 543
+     "effect_value": 567
     }
    ]
   }
@@ -5643,25 +5824,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 232
+     "effect_value": 237
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 324
+     "effect_value": 334
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 415
+     "effect_value": 432
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 507
+     "effect_value": 529
     }
    ],
    "damage_school": "arcane",
@@ -5696,6 +5877,55 @@
     }
    ],
    "reveals_intent": "all"
+  }
+ },
+ "vikram_legionnaire": {
+  "from": "Wave 2: 'Everybody watches the spear. Nobody watches that foot.'",
+  "ability": {
+   "ability_id": "personal_sworn_vikram_the_one_that_keeps_going",
+   "name": "The One That Keeps Going",
+   "engine": "live: physical damage to every enemy (as Jogvan's Every Hook Comes Up, physical)",
+   "effect_type": "damage",
+   "target_type": "all_enemies",
+   "cooldown": 14,
+   "duration": 0,
+   "is_instant": false,
+   "damage_school": "physical",
+   "description": "Vikram takes the full run-up and lets go, and it doesn't come down. It goes through every enemy in turn for heavy physical damage.",
+   "resource_type": "force",
+   "stat_mods": {},
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 0,
+     "effect_value": 130
+    },
+    {
+     "rank": 2,
+     "level_req": 15,
+     "cost": 0,
+     "effect_value": 220
+    },
+    {
+     "rank": 3,
+     "level_req": 30,
+     "cost": 0,
+     "effect_value": 310
+    },
+    {
+     "rank": 4,
+     "level_req": 45,
+     "cost": 0,
+     "effect_value": 400
+    },
+    {
+     "rank": 5,
+     "level_req": 60,
+     "cost": 0,
+     "effect_value": 490
+    }
+   ]
   }
  },
  "vuk_knight": {

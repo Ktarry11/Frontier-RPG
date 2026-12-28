@@ -18129,3 +18129,571 @@ RECRUITS["mizan_tideweaver"] = dict(
     ],
 )
 
+
+
+# =====================================================================================================================
+# THE LEGIONNAIRES (28 Dec 2026). Six chains in six zones that had no recruit (docs/recruits/README.md 156 to 161).
+# DAVIT SARGSYAN (Requital, 11, the Underbed). Goal: his sister Anahit, who was behind the tape with his lunch. Happy.
+# =====================================================================================================================
+RECRUITS["davit_legionnaire"] = dict(
+    level=11,
+    ask=("Somebody's been marking the charges in the Oxbow before I get there. They're using white stones in twos, and a rag on "
+         "a stick. I made that up, my friend. I taught it to one person in my life, and she only learned it to annoy me. Will "
+         "you come and talk to Sprock with me?"),
+    after=("She's got a garden under the leak, where the light comes through, and she's grown beans on the bottom of a river. I "
+           "walked straight across the mud to her, and I didn't look down until I was halfway. She said that my lunch was "
+           "three years late, and that it was cold."),
+    people=[],
+    fights={
+        "rq_davit_the_oxbow": dict(
+            zone="The Underbed", sub="The Oxbow", level=11, scales=True,
+            waves=[["Bedminer", "Bedminer"],
+                   ["Bedminer", "Runaway Puddle", "Bedminer"],
+                   ["Works Guard", "Bedminer", "Works Guard"]],
+            intro=("There's a lane of white stones across the mud of the Oxbow, two and two and two, and it goes right up to the "
+                   "last row of charges and stops. A gang from the Pumps is standing on the far side with a plunger box. They "
+                   "want the row blown before supper. Davit looks at the stones, and he looks at the box, and he puts his shield "
+                   "on his arm without hurrying."),
+            between=["The first of them drop their picks and run, and they run down the lane, between the stones, and Davit shouts "
+                     "at them to keep to the left. They keep to the left, and nobody goes up.",
+                     "The guards have come down from the Pumps to see what the noise is. One of them's got the plunger box under "
+                     "his arm. Davit walks toward him along the stones, taking everything that's thrown at him, and he doesn't "
+                     "look down once."],
+            won=("Davit takes the plunger box out of the mud, unscrews two wires, and puts it in his pack. Then he kneels down by "
+                 "the last pair of white stones. There's a bean planted between them, with a stick beside it for when it's "
+                 "taller. He stays there for quite a while with his hand flat on the ground."),
+            where="the last row of charges in the Oxbow"),
+    },
+    quests=[
+        dict(id="rq_davit_white_stones", title="Two White Stones", giver="ub_deserter", turn_in="ub_deserter",
+             zone="The Underbed",
+             desc=("Half of those charges are mine, all right? It was a job, and I was hungry, and I've said that I'm sorry. "
+                   "So your quiet friend with the flags asks me who's been marking them, and I said that it wasn't me, I'm not "
+                   "brave. Then he went a funny color. He's never gone a funny color, and he digs up bombs. I've seen who does it, "
+                   "though. I saw her twice. He's asked me to tell it slowly, and he can't seem to ask me the first question, so "
+                   "you'd better do it."),
+             objectives=[{"type": "dialogue", "topics": ["the_stones", "the_woman", "the_foreman"]}],
+             accept="Sprock's by the rail in Keel-Up. He's put his sandwich down, and he doesn't do that for many people.",
+             done=("There, that's all of it. He made me say the bit about the foreman's hat again. And then he laughed! I didn't "
+                   "know that he'd got one of those in him. He's gone to stand behind that boat, so we'll all look at the ferry."),
+             line=("White stones, in twos. Please ask him for me, I'd like to hear it with my back against something."),
+             topics={
+                 "the_stones": T("How are the charges being marked?",
+                                 "It's two white stones for every one, and a bit of rag on a stick where the row ends. It's neat, too. "
+                                 "The gang got a fright the first time, they thought that it was a curse. Then somebody worked out "
+                                 "that if you walked between the stones you didn't blow up, and now they all do it."),
+                 "the_woman": T("Who have you seen doing it?",
+                                "She's a human, and she's small, and she's got mud up to here. She had a spoon, an actual spoon! She was "
+                                "lying on her belly with her tongue sticking out, poking the ground with it, and she was "
+                                "swearing at it the whole time. I don't know what language it was, but it sounded like a cartload of gravel."),
+                 "the_foreman": T("Did nobody try to stop her?",
+                                  "The foreman went out there to shout at her. She got up, and she shouted back, and she kept on "
+                                  "until he took his hat off. She told him that somebody would be growing food there one day. "
+                                  "Then she went off up toward the Drip with a bucket, and he put his hat back on, and he cried a bit."),
+             }),
+        dict(id="rq_davit_last_row", title="The Last Row", giver="ub_deserter", turn_in="ub_deserter", zone="The Underbed",
+             desc=("They're going to blow the last row tonight. There's one row left in the Oxbow that she hasn't "
+                   "marked, and they've lost patience, so they're bringing the plunger box down. If that goes, then the whole lane "
+                   "goes, and all her stones go with it, and probably the roof. Your friend heard me say it, and he didn't say "
+                   "anything. He only went and got his shield. Somebody ought to go with him. It'd be me, only I'm not brave, "
+                   "as I've mentioned."),
+             objectives=[{"type": "fight", "target": "rq_davit_the_oxbow", "count": 1,
+                          "label": "Stop the gang at the last row in the Oxbow with Davit"}],
+             accept="Follow the white stones out across the Oxbow, and for pity's sake keep between them.",
+             done=("He walked it! I watched it from up here, through my fingers. He walked straight at a man with a plunger, and he "
+                   "never looked at his feet. And there's a bean? She planted a bean in it? Well, you'd better go and see Ahote, "
+                   "up by the Drip. If there's anybody growing things down here, then he'll have counted them."),
+             line="They'd have to blow up her stones. I find that I don't want to be careful about that.",
+             topics={}),
+        dict(id="rq_davit_lunch", title="Lunch", giver="ub_listener", turn_in="ub_listener", zone="The Underbed",
+             desc=("There's a woman who comes to the Drip with a bucket. The light falls through there, a little of it, for two hours in "
+                   "the day, and she asked me if she could have it. I told her that it wasn't mine. So she made a garden the "
+                   "size of a blanket, and she argues with it. She leaves one place empty at the end of every row, and I asked "
+                   "her what goes there. She said that it was for somebody who was going to be ten minutes. Bring him here. "
+                   "Stand with him by the rain, and I'll go and tell her that he's finished."),
+             objectives=[{"type": "explore", "target": "The Underbed", "near_npc": "ub_listener", "radius": 6, "count": 1,
+                          "label": "Stand with Davit by the Drip"}],
+             accept="Come to the place where the river still falls through. She'll be there when the light is.",
+             done=("I was counting the rain, and I lost my place. He was standing just there, and she came round the reeds with "
+                   "her bucket, and she put it down. He walked right across the garden to her. He walked on the beans! She hit "
+                   "him with the spoon, and then she held on to his coat, and she's still got hold of it. There were eleven "
+                   "drops while they stood there, or there were a hundred. I won't put it in the count."),
+             line=("I held my hand up at her, with my back turned. Stay here with me, please, until I've put it down."),
+             topics={}),
+    ],
+)
+
+
+# =====================================================================================================================
+# BRODY KOWALCHUK (Requital, 16, Auberdine). Goal: Dougie Pelletier, his goalie. Ending: happy, and he leads the way there.
+# =====================================================================================================================
+RECRUITS["brody_legionnaire"] = dict(
+    level=16,
+    ask=("So Ambrose Tobin was telling this story, and I'm only half listening, bud, and he goes, there's a fella up the shore "
+         "who talks to two sticks. He's got names for them! And I spilled my soup. Dougie talks to his posts. Will you come and "
+         "ask him with me? I'm scared that I'll do it wrong."),
+    after=("He looks up and he goes, you're late, you big idiot, I've been standing on my head out here! And there's eleven people "
+           "behind me, bud, and they'd all followed me there. We've got a net up on the pier now, and they made me captain, "
+           "bud, me! I've still got the puck, he won't take it back."),
+    people=[],
+    fights={
+        "rq_brody_long_strand": dict(
+            zone="Darkshore North", sub="The Long Strand", level=16, scales=True,
+            waves=[["Shingle Crawler", "Shingle Crawler"],
+                   ["Shingle Crawler", "Moonstalker Prowler", "Shingle Crawler"],
+                   ["Moonstalker Prowler", "Shingle Crawler", "Moonstalker Prowler"]],
+            intro=("The fog's down on the Long Strand, and the one light that you can see is a driftwood fire a long way off with a small dark "
+                   "shape beside it. Between you and it, the shingle's moving. Eleven Newfoundlanders with oars and gaffs have "
+                   "walked out here behind Brody, and they've all stopped where he's stopped, and they're looking at him. Brody "
+                   "looks behind him to see who they're looking at. Then he puts his helmet straight, and he points."),
+            between=["'Okay, you two on the left, stay on the left!' Brody shouts, and he sounds very surprised when they do it. "
+                     "From up the beach a voice comes back out of the fog. 'Shift, you donkeys! Watch the back door!'",
+                     "Two cats come down off the bank with their ears flat. Brody doesn't go to them. He stands where he is, right in "
+                     "the middle, with his shield across the people behind him, and he lets them come to him."],
+            won=("It's quiet, and the fog's lifted as high as your knees. There are two sticks stood up in the sand by the fire, six "
+                 "feet apart, and there's a very short man between them with a plank in his hands and a lobster pot on his arm. "
+                 "There's a ring of dead crabs all round him. Not one of them's got past the line. 'Nice of you to show up,' he says, "
+                 "and then his face goes, and so does Brody's."),
+            where="a driftwood fire on the Long Strand"),
+    },
+    quests=[
+        dict(id="rq_brody_two_sticks", title="Gaston and Celine", giver="dsh_oldman", turn_in="dsh_oldman", zone="Auberdine",
+             desc=("Now I'm telling it as it was told to me, my love, so don't be blaming me for the holes. There's a fella up the "
+                   "shore, past the river, with a bit of a fire going. He's been there since the fog came. The boats see his "
+                   "light, and they give him a wave, and he shouts at them. I was only telling it for a laugh. And your big lad there "
+                   "got up so fast that he took the table with him. He's a good boy, he's mended my roof. So go on and ask me, and "
+                   "I'll see what I can remember for him."),
+             objectives=[{"type": "dialogue", "topics": ["the_fella", "the_sticks", "why_stay"]}],
+             accept="Uncle Ambrose is on his step at the south end, with his pipe going. Mind the cat.",
+             done=("Well, look at that, he's got half the street out. All he did was stand up and say that he was going, and then he said "
+                   "please, and every last one of them went in for an oar. I've been telling those people what to do for sixty "
+                   "years, and they've never listened to me at all."),
+             line="It's gonna be some other guy, bud. There's lots of short guys. Just ask him about the sticks, okay?",
+             topics={
+                 "the_fella": T("What does he look like?",
+                                "He's small, my love. He's no bigger than my mother, God rest her, and she had to stand on a box to scold us. He's got "
+                                "a sort of padded trousers on him, and he moves sideways, like a crab, and he's quick. A gull went for "
+                                "his dinner, and he put up his hand and took it out of the air. Then he let it go again."),
+                 "the_sticks": T("Tell us about the sticks.",
+                                 "There's the two of them, stood up in the sand, and he stands in between. He bids them goodnight. Joe Snook "
+                                 "heard him, as clear as day. The one's Gaston, and he's got no time for him. The other one's "
+                                 "Celine, and he thinks the world of her. He taps them, one and then the other, before he lies down."),
+                 "why_stay": T("Why hasn't he walked down to the town?",
+                               "Joe asked him that. He put in close, and he shouted across, would he not come aboard? And your man "
+                               "shouted back that he couldn't leave his net. He said that his buddy would be coming for him, and his "
+                               "buddy wasn't too bright, and if he moved he'd never be found."),
+             }),
+        dict(id="rq_brody_long_change", title="Everybody Over the Boards", giver="dsh_oldman", turn_in="dsh_oldman",
+             zone="Darkshore North",
+             desc=("The crawlers have come up on the Strand with the tide, and there's cats about, so nobody's been able to walk "
+                   "up there this week. He's still got his fire. We saw it last night, but it was low, my love, it was very low. There's "
+                   "eleven of ours going, and there's not a fighter among them, but there's not one who'd stay at home. And they're "
+                   "all looking at your big lad to tell them where to stand. He came to me and he asked me who was in charge. I told "
+                   "him to go and look in a bucket of water. Go with him now, and keep him steady."),
+             objectives=[{"type": "fight", "target": "rq_brody_long_strand", "count": 1,
+                          "label": "Get to the fire on the Long Strand with Brody"}],
+             accept="Go out by the north gate, and keep the sea on your left hand till you see the fire.",
+             done=("Bless us and save us, there's thirteen of them coming back! I've counted it twice! And the small one's giving out to the "
+                   "big one the whole length of the road, and the big one's crying like a child, and he's got him under his arm like a "
+                   "parcel. I'll put the kettle on. No, I'll put the pot on. I'll put everything on."),
+             line="I've never had a plan before, bud! I've got one! It's go left! Don't let me forget it's left!",
+             topics={}),
+        dict(id="rq_brody_first_game", title="Home Ice", giver="dsh_grocer", turn_in="dsh_grocer", zone="Auberdine",
+             desc=("There's a game tonight, my duckies, and I've been asked to play the anthem, and nobody can tell me what it is. They've "
+                   "hung a herring net between two crab pots, and it's us on the one side and the elves on the other. The elves have "
+                   "been reading the rules since noon. The wee fella's in the net already, and he won't come out of it. And they've "
+                   "gone and voted your Brody captain, every hand up, elves and all. He's gone and hidden behind my shop. Would you "
+                   "ever go and stand with him, till he's fit to come out?"),
+             objectives=[{"type": "explore", "target": "Auberdine", "near_npc": "dsh_grocer", "radius": 6, "count": 1,
+                          "label": "Stand with Brody before the first game"}],
+             accept="He's just round here by the barrels. You can see most of him.",
+             done=("I gave them 'The Ryans and the Pittmans' for the anthem, and everybody took off their hats! We lost it nineteen to "
+                   "four. A sentinel who's three thousand years old put one in off a barrel, and she ran the whole length of "
+                   "the pier with her arms up. And your lad never hit a soul all night. He stood in the middle, and he told them all "
+                   "where to go, and he had a grin on him like the sun coming up."),
+             line="What do I say to them? Is there a speech? Okay, okay, I'm just gonna say, have fun and don't leave Dougie alone.",
+             topics={}),
+    ],
+)
+
+
+# =====================================================================================================================
+# AMADOU SARR (Ravager, 13, the Wandering Wood). Goal: his uncle and trainer Pape Diouf. Ending: sad. He beat the time so that
+# the town would keep walking, and he died on the road with his drum beside him.
+# =====================================================================================================================
+RECRUITS["amadou_legionnaire"] = dict(
+    level=13,
+    ask=("Rosalind picks up whatever the town drops on the road, my friend. This morning she'd got a drum on her cart. It's got "
+         "my name burned into the bottom of it, because I did it when I was fifteen, and I was hit for it. I'd like you to come "
+         "with me when I ask her. I find that my legs are being foolish."),
+    after=("I beat it for them, the walking one. It isn't a champion's rhythm, it's for children who are learning to march. And every "
+           "tree in that wood picked up its foot. I've had forty thousand people on their feet for me, my friend, and I'd "
+           "give them all back to have had him hear it."),
+    people=[],
+    fights={
+        "rq_amadou_high_groves": dict(
+            zone="The Wandering Wood", sub="The High Groves", level=13, scales=True,
+            waves=[["Hallow Tree-Marker", "Hallow Tree-Marker"],
+                   ["Hallow Tree-Marker", "Owl, Up Too Early", "Hallow Tree-Marker"],
+                   ["Hallow Tree-Marker", "Hallow Tree-Marker", "Hallow Tree-Marker"]],
+            intro=("It's an old beech, wide and gray, and it's standing with one root lifted a little, the way that they all are. There's "
+                   "a mound between the roots with a bucket turned upside down on the top of it, and somebody's put fresh leaves "
+                   "round it. There's also a white cross on the trunk, and the paint's still wet. The timber men look round. "
+                   "Amadou hasn't announced himself. He takes the hammer down off his shoulder, and he doesn't say anything at all."),
+            between=["One of them lifts his ax to the trunk. Amadou picks him up by the belt, carries him ten paces, and puts him down "
+                     "sitting. It's very gentle. The rest of them would've been happier if he'd shouted.",
+                     "The last gang comes up through the trees with a saw as long as a cart. Amadou goes and stands in front of the "
+                     "mound with his back to it and his arms out. Behind him, very quietly, the beech puts down its foot."],
+            won=("They leave the saw. Amadou scrubs the white cross off the bark with his sleeve, and it takes a long time, because he "
+                 "wants all of it. Then he takes off the charm band, opens the third pouch, and pours a little sand out on the mound. "
+                 "'You're standing on it now, Uncle,' he says. 'And you're warm.'"),
+            where="an old beech in the High Groves"),
+    },
+    quests=[
+        dict(id="rq_amadou_drum_on_the_cart", title="What the Town Dropped", giver="wwd_wheel", turn_in="wwd_wheel",
+             zone="The Wandering Wood",
+             desc=("My job's to walk behind and pick up what's dropped, and mostly it's hats. That drum had been on the cart for a good while. I "
+                   "didn't like to hang it up with the rest. Then this morning your big lad comes by to lift my wheel, and "
+                   "he's singing away, and he sees it, and he stops in the middle of a word. He turned it over, and he put his thumb "
+                   "on the bottom, and he's not said a thing since. It belonged to a friend of ours. We never knew what he was called, "
+                   "and that's been a shame to us. Ask me, and I'll tell him all I've got."),
+             objectives=[{"type": "dialogue", "topics": ["the_drum", "the_old_man", "the_bad_night"]}],
+             accept="Rosalind's got the cart pulled up by the wheelwright's. She's wiped the drum down with her apron.",
+             done=("So he was called Pape Diouf. I'll write that down. We only ever called him the old man with the bucket, and he only ever called us "
+                   "donkeys, and I can't tell you how fond of him we all were. We put him by the gray beech, up in the High Groves. "
+                   "It's the one that he liked. He said that it had good shoulders."),
+             line="Please ask her for me. It's his drum. That's where he used to hit it when I dropped my left arm.",
+             topics={
+                 "the_drum": T("Where did the drum come from?",
+                               "It came down the road under an old man's arm, two winters back. He'd walked out of the lake with it. He asked "
+                               "everybody that he met if they'd seen a very large boy who thought a lot of himself, and we hadn't. So he "
+                               "said that he'd come along with us for a bit, since we were going somewhere, and somebody ought to."),
+                 "the_old_man": T("What was he like?",
+                                  "He was rude! He told the smith that he hit things like a girl picking flowers. He'd a bad knee, and he sat "
+                                  "on the back of my cart with his feet in a bucket of hot water, and he drummed. The children marched "
+                                  "behind. He'd never tell them that they were good. He'd say, 'You're warm,' and they'd be pleased for a week."),
+                 "the_bad_night": T("What happened to him?",
+                                    "It was a wet night, on the bad bit of the road, and something had frightened the trees, and they'd stopped. If "
+                                    "the wood stops there it goes in the bog, and we go with it. So he got down off the cart, with that knee, "
+                                    "and he walked out in front, and he beat them a time to walk to. He did it till the morning. We all "
+                                    "got over. And he sat down by the beech for a rest, and he'd still got his hand on the drum."),
+             }),
+        dict(id="rq_amadou_gray_beech", title="Good Shoulders", giver="wwd_wheel", turn_in="wwd_wheel", zone="The Wandering Wood",
+             desc=("Here's some bad news from the leaf-counter. There's timber men up in the High Groves with a pot of white paint, and "
+                   "they've put a cross on the gray beech. They don't know what's under it, and they wouldn't care. "
+                   "Your lad was stood right there when she told me, and he put the drum down on my cart, ever so careful, "
+                   "and he asked me to mind it. Then he asked me which way it was. He didn't make a speech. I've never known him not "
+                   "make a speech. You'll want to be quick."),
+             objectives=[{"type": "fight", "target": "rq_amadou_high_groves", "count": 1,
+                          "label": "Stand by the gray beech in the High Groves with Amadou"}],
+             accept="It's up the hill, the widest one, with a bucket at the foot of it. You'll know it by the shoulders.",
+             done=("There's paint all over his sleeve, and he won't let me wash it. He says that the tree put its foot down behind him. They "
+                   "don't do that for people, you know. They'll put up with us, and that's about all. It must've known who he was."),
+             line="Nobody cuts that tree. I haven't got a song about it. Just walk behind me.",
+             topics={}),
+        dict(id="rq_amadou_walking_time", title="The Walking Time", giver="wwd_wheel", turn_in="wwd_walker",
+             zone="The Wandering Wood",
+             desc=("The wood's been restless ever since those men came. Half of it wants to be off, and the other half's afraid to go, and "
+                   "Ansel's shouted himself hoarse. He says that there's only been the one thing that ever settled them, and it's "
+                   "sat on my cart. I told your lad. He said that it isn't his sort of rhythm. He said it's for children, and there "
+                   "isn't any glory in it. And then he went very quiet, and he picked it up. He's gone to find Ansel in the "
+                   "middle of the town. I think that he'd like it if somebody stood by him."),
+             objectives=[{"type": "explore", "target": "The Wandering Wood", "near_npc": "wwd_walker", "radius": 6, "count": 1,
+                          "label": "Stand with Amadou while he beats the time"}],
+             accept="He'll be by Ansel, where they shout from. Take hold of something before he starts.",
+             done=("I've stood here for thirty years shouting 'Hold on!' at the top of my voice. He never raised his at all. He sat down "
+                   "on a box with that drum in his lap, and he hit it, soft, like you'd knock on a door. And they all lifted up. It was "
+                   "every one of them, at the same time, and they set down again on the beat, and not a cup fell over. He'd his "
+                   "eyes shut. When it was done nobody clapped, and I don't think that he noticed."),
+             line="It's left, right, left, right, and you don't stop. That's all it is. Any child could do it. Stay near me.",
+             topics={}),
+    ],
+)
+
+
+# =====================================================================================================================
+# ADNAN BEGIC (Ravager, 20, the Backwater). Goal: Emir Hadzic, his partner of eleven years. Ending: sad. He held the rope and sang
+# them over the ford on the night that it moved, and he was the last one on it.
+# =====================================================================================================================
+RECRUITS["adnan_legionnaire"] = dict(
+    level=20,
+    ask=("Martha Ferriby was telling me about the night that the ford moved, my dear. She said there was a foreign man on the bank "
+         "who sang to them, so that they'd know where to put their feet. And she hummed me a bit of it. She got it wrong in the same "
+         "place that seven-year-olds do. I've poured my coffee on my boot. Would you come and sit with me while I ask her?"),
+    after=("I said it at the ford, out loud, with all of them standing there. I said that he was my husband, near enough, and that he "
+           "was late for everything in his life except that. Then somebody took hold of my arm. I didn't make anybody a coffee. I "
+           "just let them hold on."),
+    people=[],
+    fights={
+        "rq_adnan_dry_strand": dict(
+            zone="The Backwater", sub="The Dry Strand", level=20, scales=True,
+            waves=[["Mudflat Murloc", "Homesick Crab"],
+                   ["Mudflat Murloc", "Mudflat Murloc", "Homesick Crab"],
+                   ["Mudflat Murloc", "Mudflat Murloc", "Mudflat Murloc"]],
+            intro=("The river leaves things here when it's done with them. The murlocs have built a sort of a shop out of it, with "
+                   "spoons hung up on strings, and hats, and half a cradle. In the middle, on a barrel of its own, there's a small copper "
+                   "pot with a long handle, and it's been polished. The biggest one's sitting beside it with a stick. He dips the "
+                   "stick in the pot, taps the rim three times, and it rings, and he listens to it. Adnan puts out a hand to stop you. 'Wait,' he "
+                   "says. 'Let him finish.'"),
+            between=["They won't be bought. Adnan's offered them his belt, a very good knife and a lesson in tinning. The big one hugs the "
+                     "pot to his chest and shouts for his brothers.",
+                     "Adnan's stopped hitting them. He's got hold of the pot by the handle, and so has the big one, and the two of them are "
+                     "going round and round in the mud like a pair of old men with one umbrella."],
+            won=("The big one lets go, and he sits down, and he looks so miserable that Adnan takes a tin cup off his own belt, taps it on a "
+                 "stone until it's found its note, and gives it to him. Then he turns the little pot over. There's his own "
+                 "mark on the bottom. Next to it, scratched in with a nail by somebody who couldn't do it properly, there's another "
+                 "one. It's a tulip, and it looks like an onion."),
+            where="the murlocs' heap on the Dry Strand"),
+    },
+    quests=[
+        dict(id="rq_adnan_the_song", title="Wrong in the Same Place", giver="bkw_bank", turn_in="bkw_bank", zone="The Backwater",
+             desc=("I only hummed it. It comes out when I'm feeding the hens, and I couldn't have told you where I'd got it from. And your "
+                   "coppersmith was sat there on my wall with his coffee, telling me about somebody's drains, and he just stopped. "
+                   "He asked me to do it again. Then he asked me who'd taught it to me, and he'd gone such a dreadful color. We do "
+                   "know who it was. There's eleven of us in Millward who'd know. We don't talk about it a great deal, because we "
+                   "never found out what to call him. You ask me, dear, and I'll go slowly."),
+             objectives=[{"type": "dialogue", "topics": ["the_singer", "the_ford", "the_rope"]}],
+             accept="Martha's by the old ford, on the bank side. She's sent the hens in.",
+             done=("He was called Emir. It's a nice soft name, isn't it? So that's who we've been putting flowers in the river for. I told your "
+                   "friend that I was sorry, and he said, no, no, and he asked me if I'd eaten. I think that he does that. I think "
+                   "that he does it when he can't manage. So I sat him down and I gave him a bun."),
+             line="Ask her what he looked like, my dear. No, don't ask that. Ask her if he was late.",
+             topics={
+                 "the_singer": T("Who taught you that song?",
+                                 "He was a schoolteacher, I think. He'd been living down at Low Harbor since the year that everything came "
+                                 "through, and he taught the harbor children to sing. They did it in a round. It was awful, dear, and you'd "
+                                 "stop on the road to listen. He used to ask the carters if they'd met a man who hit things. "
+                                 "They thought that he owed somebody money."),
+                 "the_ford": T("What happened on the night the ford moved?",
+                               "The river turned round. That's when it did it, that night, all in one go. There were a dozen of us coming "
+                               "home from the harbor fair, and he'd walked up with us to see to the little ones. The water came up from "
+                               "behind. You couldn't see your hand, and the ford wasn't where we'd left it, and he went ahead and found it with "
+                               "his feet."),
+                 "the_rope": T("How did he get you all across?",
+                               "He'd a rope off somebody's cart. He stood in the middle with it round him, up to here, and he sang. He told us "
+                               "to walk to where it was loudest. So we did, one after the other, and he made the children do the second "
+                               "part, so that they'd be too busy to be frightened. I was the last over. I turned round to pull him in, dear, "
+                               "and he'd only got as far as the chorus."),
+             }),
+        dict(id="rq_adnan_the_pot", title="The Second Pot", giver="bkw_bank", turn_in="bkw_bank", zone="The Backwater",
+             desc=("He'd a satchel with him. He'd never put it down, he used to say that he was looking after it for somebody. There "
+                   "was a little copper pot in it, with a handle about as long as your arm. We looked for it afterward, for "
+                   "something to bury, and we never found it. Well, my nephew's just come up from the Dry Strand. He says that the "
+                   "murlocs have got one just the same, and they're ringing it like a bell. I hadn't got to the end of the "
+                   "sentence, and your friend had picked up his ax. He's put his cup down on my wall, and it's still full."),
+             objectives=[{"type": "fight", "target": "rq_adnan_dry_strand", "count": 1,
+                          "label": "Get the copper pot back from the Dry Strand with Adnan"}],
+             accept="It's down where the river used to go out. You'll hear it before you see it.",
+             done=("Is that it? It's ever so small. And he'd been practicing the pattern on it, had he? That's meant to be a tulip? Oh, bless "
+                   "him, he can't draw at all. Your friend's laughing. He's got his hand over his eyes, and he's laughing, and I "
+                   "don't think I'd better say anything for a minute."),
+             line="I beat that out of one sheet, and he put the sugar in first. Come on, before they learn to play it.",
+             topics={}),
+        dict(id="rq_adnan_hot_cup", title="While It's Hot", giver="bkw_bank", turn_in="bkw_bank", zone="The Backwater",
+             desc=("We're going to do it properly this time, now that we've got a name for him. It's tonight, at the ford, all the ones "
+                   "who came over, and the children are coming up from the harbor. They're going to sing it, both the parts. Your "
+                   "friend's been down there since noon with that little pot and a fire. He's making coffee for the whole lot of us. "
+                   "I said, you sit down, dear, and somebody else can do it. He said that he would when it had risen. I think that "
+                   "somebody he knows ought to be standing there when it does."),
+             objectives=[{"type": "explore", "target": "The Backwater", "near_npc": "bkw_bank", "radius": 6, "count": 1,
+                          "label": "Be at the ford with Adnan"}],
+             accept="Come down to the bank by me, dear, where it's flat. Bring a cup.",
+             done=("He'd got something to say, and he kept on pouring so that he wouldn't have to. Then the children started, and they got to "
+                   "the hard bit, and they got it right. He stopped pouring. He told us who he was. He told us all of it, about "
+                   "the trays and everything, and how he'd been going about asking after a friend. And he drank his coffee while "
+                   "it was still hot. He said that one of them ought to. There wasn't a dry eye on that bank, and two of us "
+                   "are Methodists."),
+             line="I've poured for everybody, so there's nothing left to do with my hands. Stay on this side of me, my dear.",
+             topics={}),
+    ],
+)
+
+
+# =====================================================================================================================
+# VIKRAM DAHIYA (Cataclysm, 25, the Undelivered). Goal: the letter that his father promised him at the gate. Ending: sad. Rajbir
+# died in the week that he wrote it, on the other side; it's six receipts long, and he'd been at every competition.
+# =====================================================================================================================
+RECRUITS["vikram_legionnaire"] = dict(
+    level=25,
+    ask=("You know Esme, who reads letters with her fingers? She stopped me in the street, yaar, and she held my hand. She said that "
+         "somebody's pressed very hard on a page about me. She's never met me before. I told her I was in a hurry. I ran round the "
+         "whole town, and I've come back here. Will you go with me? I'll be good. I just don't want to be in front."),
+    after=("He was at every single one. He used to take the bus, and he'd stand at the back by the tea stall, and he'd go home before I "
+           "came off the field. He knew all my distances. He'd got one of them wrong, and it was in my favor. I read it out loud, "
+           "bhai, all six pages, and my voice went, and I carried on anyway."),
+    people=[],
+    fights={
+        "rq_vikram_small_print": dict(
+            zone="The Undelivered", sub="The Small Print", level=25, scales=True,
+            waves=[["Small-Print Imp", "Loose Leaf"],
+                   ["Small-Print Imp", "Small-Print Imp", "Loose Leaf"],
+                   ["Small-Print Imp", "Small-Print Imp", "Small-Print Imp"]],
+            intro=("The terraces are covered with paper, drift on drift of it, and the imps are sorting it. They've got a pile for "
+                   "contracts and a pile for wills. There's a very small pile that's being kept apart, and they're "
+                   "passing something from it hand to hand and laughing. It's six seed receipts, pinned together at the corner. One of "
+                   "them holds the last page up and reads it out in a silly deep voice. Vikram's gone completely still. Then he picks "
+                   "up a stone, and he weighs it, and for once he doesn't tell you how far it is."),
+            between=["The imp drops the pages and the wind has them. Vikram's running before they've left the ground. He doesn't throw "
+                     "anything. He jumps, and he takes two of them out of the air, and he tucks them inside his breastplate.",
+                     "He's got five, and he's counting them again. The last one's stuck to the top of the terrace, and there's a row of "
+                     "imps sitting along the edge of it, swinging their feet. 'Not that one,' Vikram says. 'You can keep the rest "
+                     "of the valley. Not that one.'"],
+            won=("He's got all six. He squares them up, and he pins them at the corner where they were pinned before, and he looks at the top "
+                 "one for about as long as it takes to read a word. It's his own name, spelled the way that only one person spells it. He "
+                 "folds it away. 'It's a bit dark for reading,' he says. It's the middle of the afternoon."),
+            where="the imps' pile in the Small Print"),
+    },
+    quests=[
+        dict(id="rq_vikram_pressed_hard", title="Pressed Very Hard", giver="un_reader", turn_in="un_reader", zone="The Undelivered",
+             desc=("Your young man with the tape on his wrist has been past my door three times. He's got a very quick step, and it slows down "
+                   "just outside. People bring me their letters, and I read them with these. I can't see the ink, but everybody presses, and you'd be "
+                   "surprised what they press on. There was one through my hands a while ago that won't leave me alone, and "
+                   "when he shook my hand in the market, it was the same word. It's the word on his wrist. He's told me that he's in a "
+                   "great hurry. He'd be less frightened of it if you asked me."),
+             objectives=[{"type": "dialogue", "topics": ["the_letter", "the_hand", "the_end"]}],
+             accept="Esme's on the seal, on her chair, with her sleeves rolled. She's heard you both coming.",
+             done=("That's all my fingers know. I didn't keep it, dear, I'm so sorry. I set it on the sill to dry, and there was a gust, and it "
+                   "was off toward the Small Print. The imps will have it. They like a thing that's been written with trouble. Your young man "
+                   "hasn't said a word. He's holding on to my table, though. I can feel it through the wood."),
+             line="Just ask her. If it's about socks, then it's about socks, and we'll all have a good laugh.",
+             topics={
+                 "the_letter": T("What did you feel on the page?",
+                                 "It isn't proper paper. It's receipts, for seed, and there are six of them, written on the back. He'd ruled his own lines "
+                                 "with a nail. It's in a script that hangs down from the top, like washing. I had to have a trader tell me the words, "
+                                 "and he had to stop halfway and go outside."),
+                 "the_hand": T("What sort of man wrote it?",
+                               "He's a farmer, I'd say. He's got a split in his thumb that catches on the page. He isn't used to writing more "
+                               "than a line. He starts, and he stops, and he goes and does something else, and he comes back, and he presses "
+                               "harder. It took him four days, that letter. He's put down the weather at the top of each."),
+                 "the_end": T("How does it finish?",
+                              "He got short of breath toward the end. You can feel it, the lines go uphill. And the last page he's pressed so hard "
+                              "that he's gone right through. I don't know what it says, dear. The trader wouldn't tell me. He folded it up "
+                              "very small, and he said that it was somebody's."),
+             }),
+        dict(id="rq_vikram_six_receipts", title="Six Receipts", giver="un_reader", turn_in="un_reader", zone="The Undelivered",
+             desc=("They read them out, you know, those imps. They do the voices. I can hear them from here on a still evening, and I've heard "
+                   "them do a farmer. I didn't like to tell your young man that, but he's got good ears, and he was standing under the "
+                   "terrace last night for an hour. He came back with no color in his voice at all. He's asked me how you get to "
+                   "the Small Print. He knows how you get there, dear. He's got it written on the wall of the inn. Would you go along with "
+                   "him, and see that he brings back all of the pages?"),
+             objectives=[{"type": "fight", "target": "rq_vikram_small_print", "count": 1,
+                          "label": "Get the six receipts back from the Small Print with Vikram"}],
+             accept="Up on the little terraces, where the writing's too small to read. Hold on to anything that's loose.",
+             done=("You've got them, I can smell the seed on them. No, don't give them to me, they're his. He's just told me that it's too "
+                   "dark to read, and I've said that it's always too dark, dear, and it never stopped me. There's an old gentleman "
+                   "on the bench who's been waiting for a letter for a very long time. He'd be good company, for a thing like that."),
+             line="That's his voice that they're doing. They've got it wrong. He never sounded like that. Come on, let's go.",
+             topics={}),
+        dict(id="rq_vikram_out_loud", title="Out Loud", giver="un_reader", turn_in="un_waiting", zone="The Undelivered",
+             desc=("He's had it inside his armor for a day and a night. He's thrown at that hill until his arm shook, and he's raced "
+                   "everybody in the town, and he's not opened it. This morning he came and asked me what happens if you "
+                   "don't read them. I told him that they come here, dear. This is what happens. So he's going to do it. "
+                   "He says that he's going to do it out loud, because nobody in his house ever did. He's going over to Arthur's bench. "
+                   "He asked if you'd be busy. I said that I shouldn't think so."),
+             objectives=[{"type": "explore", "target": "The Undelivered", "near_npc": "un_waiting", "radius": 6, "count": 1,
+                          "label": "Sit with Vikram while he reads"}],
+             accept="It's the bench on the seal, where Arthur waits for the post. There's room for three.",
+             done=("I've sat on this bench a good many years to hear a letter, and I'd always thought that it would be mine. It's all "
+                   "weather and wheat, the first five pages. And then he says that he'd been to see the doctor, and it wouldn't "
+                   "be long, and he hadn't said so at the gate because the boy had a thing to throw. And then he's put down every "
+                   "distance that the lad ever threw. He was there for all of them. He stood by the tea. Your friend read it right "
+                   "to the end, with his voice all to pieces. The last line's only two words, and it isn't 'eat properly.' I "
+                   "won't tell you, I think that he will."),
+             line="Sit on that side. If I stop, don't help me. I want to do the whole distance.",
+             topics={}),
+    ],
+)
+
+
+# =====================================================================================================================
+# ITZEL SOLARES (Cataclysm, 23, Arrebol). Goal: the nine people, the cousin and the dog that she had on the mountain. Ending: happy.
+# They got one another down, and they've been digging off a debt on Cutter's Row in the same nine yellow jackets.
+# =====================================================================================================================
+RECRUITS["itzel_legionnaire"] = dict(
+    level=23,
+    ask=("Wilf Tanner's walked off the company's crew, and I was giving him soup, my love, and he said that there are strangers up on "
+         "Cutter's Row, and they've all got the same awful yellow jacket. I rent out those jackets. I've been sewing up the same "
+         "nine jackets for six years. I need you to ask him how many, because I've tried, and I can't get to the end of it."),
+    after=("I stood at the bottom of the Row, and they came down in a line with their lamps on, and I counted. I got to nine, and I got "
+           "to Nico, and then something yellow hit me in the stomach, and it was barking. I'd got to the end. I sat down in the "
+           "road, my love. I didn't know what you do after that. It turns out that you have supper."),
+    people=[],
+    fights={
+        "rq_itzel_cutters_row": dict(
+            zone="Arrebol", sub="Cutter's Row", level=23, scales=True,
+            waves=[["Ashlar Carter", "Ashlar Carter"],
+                   ["Ashlar Carter", "Last Week's Dust", "Ashlar Carter"],
+                   ["Ashlar Carter", "Ashlar Carter", "Ashlar Carter"]],
+            intro=("It's still dark on Cutter's Row, and somebody's calling a roll. It's a young man's voice, up in the top cut, and it's "
+                   "answered one at a time by tired people. The carters at the gate have a ledger as thick as a doorstep, and "
+                   "they'd like to know what your business is. Itzel's smiling at them. It isn't the nice one. She's got her hand out "
+                   "to the side, palm up, and there's a piece of rock turning over above it, and it's beginning to glow."),
+            between=["The rock comes down on the ledger, and it goes up like a haystack. 'Oh, no,' Itzel says to the carter. 'Was that the "
+                     "only copy?' Up in the cut, the roll call's stopped in the middle of a name.",
+                     "The rest of them have come up from the sheds with their hammers. Itzel moves back until she's standing right across the "
+                     "path to the top cut. She's put herself at the back of the line, before there's even a line there."],
+            won=("The last of them goes off down the road without his cart. It's getting light. A lamp comes round the corner of the top cut, "
+                 "and then another one behind it, and Itzel's put her hand over her mouth. Her lips are moving. You can see "
+                 "it when she gets to nine. There's a tenth lamp, and he's carrying somebody's bag. And then there's something low and "
+                 "yellow and very fat, coming down the hill faster than it can manage."),
+            where="the gate on Cutter's Row"),
+    },
+    quests=[
+        dict(id="rq_itzel_yellow_jackets", title="The Same Awful Jacket", giver="arr_row", turn_in="arr_row", zone="Arrebol",
+             desc=("My pick's handed in, and I'm glad of it, and it should have been sooner. We were only talking. She gave me "
+                   "soup, and she asked me about my wife, and I got on to the Row, and the lot up in the top cut. And "
+                   "yellow jackets came into it. She dropped the spoon. She's been laughing and joking with me "
+                   "for an hour, that one, and it went off her face like somebody'd shut a door. You can ask me anything that you want "
+                   "to know. I'd have to look at you when I say it, though, and not at her."),
+             objectives=[{"type": "dialogue", "topics": ["how_many", "the_debt", "half_past_three"]}],
+             accept="Wilf's at the end of the Row road, with his bowl. She's standing where she can hear, and pretending that she can't.",
+             done=("She made me say the number again. And then she asked me if there was a dog. I said, aye, a fat one, it picks out whoever's "
+                   "poorly and it lies on them. And she went off up that hill and stood with her back to us, and I could "
+                   "see her finger going, one, two, three. I'm not a man who cries. There's a lot of dust about."),
+             line="Ask him how many. Don't look at me while you do it, my love, I'm making a face.",
+             topics={
+                 "how_many": T("How many of them are there?",
+                               "There's nine in the yellow, and a young chap with them who's got a red one. They came down on the Row three years "
+                               "back, all in a heap, in the dark. They'd got hold of each other's hands. They wouldn't let go, either, the "
+                               "gangmaster had to take them all in through the one door sideways."),
+                 "the_debt": T("Why are they still up there?",
+                               "He charged them for the soup. That's how it's done. You're cold and you're lost, and there's a blanket, and there's a "
+                               "bit of soup, and it all goes in the ledger. Then it's the pick, and it's the bed. They've been digging it off since, "
+                               "and it's more now than when they started. It's all in the one book. They're very careful of that book."),
+                 "half_past_three": T("Tell me about the young man.",
+                                      "He's called Nico. He gets them all up at half past three in the morning, before the shift, and he makes them "
+                                      "say their names, one after another. I asked him what it was for. He said that his cousin always "
+                                      "did it. He said she'd gone on ahead to look at the path, and they were to stay together and keep "
+                                      "their lamps lit, and she'd come back and count."),
+             }),
+        dict(id="rq_itzel_the_ledger", title="The Only Copy", giver="arr_row", turn_in="arr_row", zone="Arrebol",
+             desc=("If you go up there and ask nicely, then they'll open that ledger, and they'll show you what's owed. It's all "
+                   "legal. That's the devil of it. But it's only the one book, and he'd never let anybody make another, because he "
+                   "doesn't trust a clerk. I was telling your lass that, just by the way. She went ever so quiet. Then she "
+                   "asked me what it was made of. I said, well, it's paper, miss. And she gave me a kiss on the forehead, and she went and "
+                   "got her mace. They change the watch before it's light. I'd go now."),
+             objectives=[{"type": "fight", "target": "rq_itzel_cutters_row", "count": 1,
+                          "label": "Get to the top cut on Cutter's Row with Itzel"}],
+             accept="It's up past the sheds, at the top of the Row. You'll hear him calling the names.",
+             done=("I saw the smoke from here. That'll have been the book, then. Three years of soup! And they're down, all of them? I "
+                   "never saw folk walk like that. They'd got hold of each other's jackets, and there she was at the back, "
+                   "with that dog over her shoulder like a sack of meal, telling them all to watch their feet."),
+             line="It's paper, my love. The whole debt's made of paper. Isn't that nice? I've got a warm hand.",
+             topics={}),
+        dict(id="rq_itzel_third_day", title="The Third Day", giver="arr_reader", turn_in="arr_reader", zone="Arrebol",
+             desc=("My sister-in-law's had eleven more for supper three nights running, and she's never been so happy. But that isn't "
+                   "what you're here for. The girl's come to me, and she's asked me what people do on the third day. I said, "
+                   "the third day of what? She said that she's always been gone by then. There'd be a bus. She's sitting up on my "
+                   "bench now, with her bag packed, and she doesn't know what for. There's something on the hill that she ought to see. I'd "
+                   "like it if you were next to her when I do."),
+             objectives=[{"type": "explore", "target": "Arrebol", "near_npc": "arr_reader", "radius": 6, "count": 1,
+                          "label": "Sit with Itzel on Leopoldo's bench"}],
+             accept="Come round to this side, out of my light. She's saved you a place, and the dog's in it.",
+             done=("I put her thumb on the stripe for the day that she came down here. It's about as thick as a coat of paint. And I moved it up, "
+                   "to the top, and I told her that all of that's hers as well, those are days that she stayed. It's a fair "
+                   "width by now. She said that it was a very pushy sort of a hill. Then she went indoors, and I heard her ask Fermina "
+                   "what the house by the arch costs, and that's the third time. This time she asked about the roof."),
+             line="They're all asleep in there, and I've nothing to do. How do people stand it? Budge up, dog.",
+             topics={}),
+    ],
+)

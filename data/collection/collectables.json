@@ -64837,6 +64837,40 @@
       "needs_art": false
     },
     {
+      "id": "heirloom_gun_str",
+      "name": "Bloodied Warbringer's Rifle",
+      "kind": "heirloom",
+      "price": 1200000,
+      "rarity": "uncommon",
+      "blurb": "An heirloom with strength. It levels with whoever wields it and gives no experience bonus (it's a ranged-slot piece).",
+      "effect": {
+        "heirloom_slot": "ranged",
+        "weapon_type": "gun",
+        "family": "str",
+        "xp_pct": 0
+      },
+      "icon_id": "col_heirloom_two_hand",
+      "art": "col_heirloom_gun_str",
+      "needs_art": false
+    },
+    {
+      "id": "heirloom_gun_tank",
+      "name": "Battle-Worn Bulwark's Rifle",
+      "kind": "heirloom",
+      "price": 1200000,
+      "rarity": "uncommon",
+      "blurb": "An heirloom with stamina, strength and defense. It levels with whoever wields it and gives no experience bonus (it's a ranged-slot piece).",
+      "effect": {
+        "heirloom_slot": "ranged",
+        "weapon_type": "gun",
+        "family": "tank",
+        "xp_pct": 0
+      },
+      "icon_id": "col_heirloom_two_hand",
+      "art": "col_heirloom_gun_tank",
+      "needs_art": false
+    },
+    {
       "id": "heirloom_idol_caster",
       "name": "Dusty Archmage's Idol",
       "kind": "heirloom",
@@ -72064,6 +72098,108 @@
       "needs_art": false,
       "found_only": true,
       "source": "sworn:mizan_tideweaver"
+    },
+    {
+      "id": "keepsake_davit_legionnaire",
+      "name": "Davit's Lucky Cap",
+      "kind": "keepsake",
+      "price": 0,
+      "rarity": "epic",
+      "blurb": "A faded green cap with a tiny red flag pinned to the front. Old Vazgen wore it for thirty-one years of clearing mines, and he gave it to Davit with all ten of his own fingers and the advice that there's no such thing as luck.",
+      "effect": {
+        "recruit_id": "davit_legionnaire",
+        "from": "Davit Sargsyan"
+      },
+      "icon_id": "col_keepsake_davit",
+      "art": "col_keepsake_davit",
+      "needs_art": false,
+      "found_only": true,
+      "source": "sworn:davit_legionnaire"
+    },
+    {
+      "id": "keepsake_brody_legionnaire",
+      "name": "Dougie's Shutout Puck",
+      "kind": "keepsake",
+      "price": 0,
+      "rarity": "epic",
+      "blurb": "A scuffed black puck with a strip of cloth tape round the edge. It's from Dougie Pelletier's first shutout, and he gave it to Brody, who hadn't stopped a single shot. Nobody had got near Dougie all night, and he knew why.",
+      "effect": {
+        "recruit_id": "brody_legionnaire",
+        "from": "Brody Kowalchuk"
+      },
+      "icon_id": "col_keepsake_brody",
+      "art": "col_keepsake_brody",
+      "needs_art": false,
+      "found_only": true,
+      "source": "sworn:brody_legionnaire"
+    },
+    {
+      "id": "keepsake_amadou_legionnaire",
+      "name": "Amadou's Gris-Gris",
+      "kind": "keepsake",
+      "price": 0,
+      "rarity": "epic",
+      "blurb": "A leather charm band with three small pouches and a cowrie shell. There's a verse in the first pouch, a grandmother's words in the second, and sand from the beach at Pikine in the third, so that he'd always be standing on it.",
+      "effect": {
+        "recruit_id": "amadou_legionnaire",
+        "from": "Amadou Sarr"
+      },
+      "icon_id": "col_keepsake_amadou",
+      "art": "col_keepsake_amadou",
+      "needs_art": false,
+      "found_only": true,
+      "source": "sworn:amadou_legionnaire"
+    },
+    {
+      "id": "keepsake_adnan_legionnaire",
+      "name": "The Second Pot",
+      "kind": "keepsake",
+      "price": 0,
+      "rarity": "epic",
+      "blurb": "A small dented copper coffee pot with a long handle. Adnan beat it out of one sheet for Emir, who put the sugar in first and never drank a hot cup in eleven years. The dent's from a river that ran the wrong way.",
+      "effect": {
+        "recruit_id": "adnan_legionnaire",
+        "from": "Adnan Begic"
+      },
+      "icon_id": "col_keepsake_adnan",
+      "art": "col_keepsake_adnan",
+      "needs_art": false,
+      "found_only": true,
+      "source": "sworn:adnan_legionnaire"
+    },
+    {
+      "id": "keepsake_vikram_legionnaire",
+      "name": "Ninety Meters",
+      "kind": "keepsake",
+      "price": 0,
+      "rarity": "epic",
+      "blurb": "The broken tip of a competition javelin, with a strip of white tape round it. Somebody's written 'eat properly' on the inside of the tape, very small, in pencil. Nobody measured the throw that broke it.",
+      "effect": {
+        "recruit_id": "vikram_legionnaire",
+        "from": "Vikram Dahiya"
+      },
+      "icon_id": "col_keepsake_vikram",
+      "art": "col_keepsake_vikram",
+      "needs_art": false,
+      "found_only": true,
+      "source": "sworn:vikram_legionnaire"
+    },
+    {
+      "id": "keepsake_itzel_legionnaire",
+      "name": "The One That Missed",
+      "kind": "keepsake",
+      "price": 0,
+      "rarity": "epic",
+      "blurb": "A lump of black volcanic rock tied up in a woven ribbon. It came down red-hot next to Itzel's foot in her first week as a guide. Her grandmother dressed it, since it had followed her home, and one of the volcanoes on the ribbon is upside down.",
+      "effect": {
+        "recruit_id": "itzel_legionnaire",
+        "from": "Itzel Solares"
+      },
+      "icon_id": "col_keepsake_itzel",
+      "art": "col_keepsake_itzel",
+      "needs_art": false,
+      "found_only": true,
+      "source": "sworn:itzel_legionnaire"
     },
     {
       "id": "keepsake_mural_shard",

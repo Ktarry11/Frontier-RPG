@@ -1,0 +1,127 @@
+{
+ "bond": {
+  "home": "The Backwater",
+  "dials": {
+   "warmth": 1.1,
+   "nerve": 1.2,
+   "pride": 1.1,
+   "restless": 0.7
+  },
+  "likes": [
+   "full_party",
+   "quest"
+  ],
+  "dislikes": [
+   "grinding",
+   "quest_abandoned"
+  ],
+  "stages": {
+   "stranger": "Sit, sit, I don't know who you are, and it doesn't matter, the coffee's already on. They call me Adnan.",
+   "acquaintance": "My family beats copper. My father did, and his father, five of us in a row, in the same little shop in Bascarsija. You take a flat sheet, and you hit it nine thousand times, and if you've done it right, somebody drinks coffee out of it for a hundred years and never thinks about you.",
+   "companion": "I'd just put the pot on the coals. Emir was late, because he's always late, and I'd said to the pigeons that if he wasn't there by the time it rose I'd drink his. So it rose, and everything went white, up through the coffee, and I remember thinking, well, now it'll taste burned.",
+   "friend": "Emir teaches music to seven-year-olds, my dear, so he's either a saint or he's deaf. We've had eleven years. He puts the sugar in first, which is wrong, and I've let it go, which is love. I keep two cups out. People here think that I'm expecting somebody, and I tell them yes.",
+   "sworn": "At home, when a pot gets old, you don't throw it away. You take it to the man, and he tins it again on the inside, and it's good for another ten years. You did that to me. I don't know when. I only noticed that things had stopped tasting of metal."
+  },
+  "moments": [
+   {
+    "id": "two_cups",
+    "stage": "friend",
+    "when": "talk",
+    "prompt": "He's got two tiny cups set out on an upturned barrel. He fills one of them, looks at the other, and moves it a finger's width to the left.",
+    "options": [
+     {
+      "text": "Is that one for Emir?",
+      "reply": "It is, I pour it, and it goes cold, and then I drink it, because I'm sentimental and not wasteful. Eleven years, and I never saw him finish a hot one.",
+      "trust": 12
+     },
+     {
+      "text": "May I have it?",
+      "reply": "You may have the next one. That seat's taken by a man who's late.",
+      "trust": 4
+     }
+    ]
+   },
+   {
+    "id": "first_wipe",
+    "stage": "any",
+    "when": "wipe",
+    "prompt": "He sits up after the wipe, finds that his little copper pot has a new dent in it, and holds it up to the light with real interest.",
+    "line": "Look at that. It's gone in, and it hasn't split. So we'll beat it out from the inside, people, and that goes for you as well.",
+    "options": [
+     {
+      "text": "You're very calm about this.",
+      "reply": "I'm from Sarajevo, my dear. This was a Tuesday.",
+      "trust": 8,
+      "mood": 4
+     },
+     {
+      "text": "Is the pot all right?",
+      "reply": "You asked after the pot first. I think that I'm going to like you.",
+      "trust": 6,
+      "mood": 3
+     }
+    ]
+   }
+  ],
+  "lines": {
+   "bored_warning": "You can hit the same spot too many times, people. The copper goes hard, and then it cracks.",
+   "leaving_good": "It's good work, that, and it's got a shine on it. I'm off to Millward. Greta has eleven more hinges, and she's stopped pretending that they're urgent.",
+   "leaving_bored": "I've polished this day as far as it'll go. If anybody wants me, I'll be in Millward, sitting down.",
+   "after_wipe": "Polako, everybody, there's nobody chasing us now, they've already won.",
+   "wipe_warning": "The second dent's in the same place as the first one. When that happens, my dear, you look at who's holding the hammer.",
+   "wipe_leave": "No, that's a hole now, and I can't tin a hole. I'm going to take myself home and be mended.",
+   "zone_warning": "I lived in a city with hills all round it, and I know when something's looking down at me. We're too small for this place.",
+   "zone_leave": "Forgive me, but I've had my whole life's share of being brave in the wrong street. Come away, and I'll make coffee.",
+   "gear_refuse": "It's kind of you, but whoever made that hated the person who'd wear it. Look at the edges.",
+   "gear_taken": "Take it, please. It'll have a more interesting life with you.",
+   "gear_short": "There's a draft in my left side where a plate should be. It's whistling, I think it's an old Bosnian song.",
+   "gear_upgrade": "Oh, somebody loved this. You see here, where you'd never look? They finished the inside.",
+   "back": "Good, you're here. No, don't tell me yet. Sit first, then sugar, and then you can tell me.",
+   "send_word": "Adnan has sent word from Millward. The hinges are done, the fire's banked, and there's a cup out with your name on it.",
+   "walkout_talk": "I went without saying goodbye, and in my house that's worse than swearing. I was angry, and I thought that I'd be ugly about it. Take a chair, and I'll be ugly about it now, quietly, with cake.",
+   "neglect": "You know how the green comes on copper? Nobody does anything wrong. It's only that nobody picks it up for a while.",
+   "asked_to_stay": "For a cup's length, then, and I drink very slowly. After that Greta will come and get me.",
+   "on_break": "Adnan is in Millward, scrubbing the salt off every hinge in the town. He'll be ready again in a few days, and you can't rush him.",
+   "mail_yes": "I read your letter twice, once for the words and once for the handwriting. I'll be in {town} soon, slowly. Don't make the coffee before I come.",
+   "mail_later": "I can't leave this week. I've got a bell on the bench, and it's in two halves. Write to me again when it rings.",
+   "mail_see_me": "This needs two cups and a table, my dear. Come to Millward.",
+   "quest_abandoned": "So we've left it on the bench with the handle off. I won't say anything. You'll notice me not saying it."
+  }
+ },
+ "banter": {
+  "town_arrive": [
+   {
+    "text": "We'll find a table, and we'll sit at it, and nobody will say the word schedule.",
+    "kind": "open"
+   },
+   {
+    "text": "If there's a coppersmith here, I'm going to go and stand in his doorway and sigh at him.",
+    "kind": "reply"
+   }
+  ],
+  "dungeon_clear": [
+   {
+    "text": "It's finished, and it's quiet. Listen to that. You only get that sort of quiet when somebody's stopped hammering.",
+    "kind": "open"
+   }
+  ],
+  "boss_down": [
+   {
+    "text": "He was very big, and very loud, and hollow all the way through. I know the type, I used to sell them trays.",
+    "kind": "reply"
+   }
+  ],
+  "close_call": [
+   {
+    "text": "Down, behind the wall, all of you, now!",
+    "kind": "open"
+   }
+  ],
+  "zone_arrive": [
+   {
+    "text": "It's pretty, isn't it? Let's go slowly, people. The pretty ones always want something.",
+    "kind": "open"
+   }
+  ]
+ }
+}

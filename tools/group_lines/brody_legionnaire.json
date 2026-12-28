@@ -1,0 +1,612 @@
+{
+ "voice": "brody_legionnaire.voice.md",
+ "arc": {
+  "shape": "rise",
+  "alt": "fray"
+ },
+ "lines": {
+  "g_roast": [
+   "You guys, I've been on teams that went oh and nineteen, and we'd have beat us today.",
+   "That looked like a yard sale. There was gear everywhere, and somebody's boot was on fire."
+  ],
+  "g_fire_back": [
+   "Oh yeah, is that it? Buddy, a guy in Fargo called my mom to insult me, and they talked for an hour. They're friends now. You're not even close.",
+   "Keep going, this is great. I'm gonna get this on a T-shirt."
+  ],
+  "g_pile_on": [
+   "Tell them about the bucket! No, wait, I'll do it, I do the voice!",
+   "Oh, that's nothing, you should've seen it from my angle, you could see right up the kilt."
+  ],
+  "g_peacemake": [
+   "Hey, hey, hey, break it up. I'm the only one here who gets paid to fight, and I'm on my break."
+  ],
+  "g_take_side": [
+   "I'm with {name} on this. No hard feelings, bud, you just got outskated."
+  ],
+  "g_left_out": [
+   "I'll just go see if the horses need anything. Oh, so we don't have horses. Okay, well, I'll look."
+  ],
+  "g_include": [
+   "{name}, bench, there's room! We'll make room, everybody suck it in!"
+  ],
+  "g_bad_plan": [
+   "I love the energy, bud, I do. But I think that's the one where we all die."
+  ],
+  "g_plan_yes": [
+   "Ooh, I like that play. That's going in off the post, that one."
+  ],
+  "g_plan_no": [
+   "I've been hit in the head eleven times, and I can see what's wrong with it."
+  ],
+  "g_hype": [
+   "Let's GO, you guys! Did you SEE that? Did everybody see that? I'm gonna throw up, I'm so happy!"
+  ],
+  "g_toast": [
+   "Okay, uh, to whoever drove you to practice. Everybody had somebody. They got up in the dark and warmed the car up, and they didn't even mention it. So here's to them."
+  ],
+  "g_cheers": [
+   "Cheers, you beauties! Get them up in the air!"
+  ],
+  "g_quiet_line": [
+   "After a road game nobody talks, and then somebody at the back starts singing, really quietly, like some old country song. And one more guy joins in. And you're all looking out the window at nothing, and it's thirty below, and you're so happy that it kind of hurts. This feels like that."
+  ],
+  "g_after_wipe": [
+   "Is everybody good? Is anybody seeing two of me? Okay, sorry about that, there's just the one."
+  ],
+  "g_crew": [
+   "I've had about two hundred teammates, eh? And there's guys I'd recognize by the back of their head. You're all in there now. I could pick you out anywhere."
+  ],
+  "g_exasperated": [
+   "Oh for the love of Pete. I'm gonna go put my head in a snowbank."
+  ],
+  "g_love_sharp": [
+   "{name} reads the ice, man. They're already there, and I'm still falling over the boards."
+  ],
+  "g_love_kind": [
+   "{name} gave their dinner to a dog. I love {name}. I love the dog too."
+  ],
+  "g_love_funny": [
+   "{name} said something under their breath in the middle of that fight, and I almost died. I mean medically."
+  ],
+  "g_love_brave": [
+   "You see {name} block that? With their face? That's the most beautiful thing I've ever seen."
+  ],
+  "g_love_steady": [
+   "You could put {name} in net tomorrow. Nothing gets in there."
+  ],
+  "g_love_clever": [
+   "{name} explained it to me with three cups and a bean, and I got it! First time ever!"
+  ],
+  "g_love_honest": [
+   "{name} told me I snore like a snowblower. Everybody else just moved their tent."
+  ],
+  "g_love_quiet": [
+   "{name} sat with me the other night when my head was bad. Didn't say anything. Just moved the lamp."
+  ],
+  "g_love_fierce": [
+   "{name}'s about half my size, and I'd skate the other way."
+  ],
+  "g_love_warm": [
+   "{name}'s like walking in from outside and somebody's got soup on. That's what they're like."
+  ],
+  "g_loved": [
+   "Aw, you guys, quit it. No, don't quit it. Say the one about my hair again.",
+   "Okay, I'm gonna cry, and it's gonna be gross, so just, everybody look at the fire."
+  ],
+  "g_hate_sharp": [
+   "{name} chirps to hurt people. There's a line, bud, and everybody in the room knows where it is."
+  ],
+  "g_hate_kind": [
+   "{name} gave away the bandages, you guys. The bandages, I use those!"
+  ],
+  "g_hate_funny": [
+   "{name} did six minutes about my tooth. My mom likes that tooth."
+  ],
+  "g_hate_brave": [
+   "{name} plays like nobody's got to go and scrape them up. I'm the guy, eh? I'm the scraper."
+  ],
+  "g_hate_steady": [
+   "{name} wants to think about it. We've been standing here since the anthem."
+  ],
+  "g_hate_clever": [
+   "{name} talks to me slow and loud, like I'm a dog in a sweater."
+  ],
+  "g_hate_honest": [
+   "{name} said I'm not the brightest. I know that, bud. You didn't have to wait till everybody was sitting down."
+  ],
+  "g_hate_quiet": [
+   "{name} saw that guy coming at my blind side and didn't yell. You've gotta yell, that's the one rule!"
+  ],
+  "g_hate_fierce": [
+   "{name} kept swinging after he was down. We don't do that. I mean it, we don't do that."
+  ],
+  "g_hate_warm": [
+   "{name} keeps patting me. I'm not a couch."
+  ],
+  "g_respect": [
+   "I'm probably not your favorite guy, {name}. You still showed up, every shift, and I saw it."
+  ],
+  "g_call_out": [
+   "You left them back there, {name}. You looked right at them, and you left. Don't tell me you didn't see it."
+  ],
+  "g_stung": [
+   "Oof, yeah, okay, {name}, that one got through the pads."
+  ],
+  "g_concede": [
+   "So {name} was right, and I was super loud about it. Does everybody remember how loud I was? I'm sorry, bud."
+  ],
+  "g_nod": [
+   "Nice shift, {name}."
+  ],
+  "g_callback_save": [
+   "{name} dragged me out of there by the back of my collar like a kitten. I'm two hundred and thirty pounds!"
+  ],
+  "g_callback_clutch": [
+   "We're all lying there, and {name}'s the last one standing, and I'm yelling at the ref, and there's no ref. What a game!"
+  ],
+  "g_callback_callout": [
+   "{name} told me I'm not a punching bag. I laughed about it, and then I went for a really long walk."
+  ],
+  "g_former_rivals": [
+   "{name} and me hated each other's guts. Then we got stuck behind that door for four hours, and it turns out they know all the words to everything."
+  ],
+  "g_changed": [
+   "I called the play today. Me, I called it! I said go left, and everybody went left! I keep thinking somebody's gonna come and tell me to sit down."
+  ],
+  "g_unguarded": [
+   "My first fight as a pro, I won it, and everybody's banging their sticks. I went in the back and I threw up. I didn't even know the guy. He had a picture of a baby in his helmet.",
+   "There's days when there's a bit of a hum in my head. It goes away. I used to call my mom when it did that, and she'd just tell me what was growing."
+  ],
+  "g_clipped": [
+   "Not tonight, bud. Got a bit of a headache."
+  ],
+  "g_noticed_open": [
+   "You guys catch that? Brody told a story today where he's the good guy. He didn't even make a joke at the end."
+  ],
+  "arg_ask": [
+   "It's two on one here, {player}, and I'm the one. Which way are we going?",
+   "It's your call, {player}. I'm just the guy holding the door."
+  ],
+  "arg_backed_me": [
+   "See, see, {player} gets it! I'm gonna be so cool about this."
+  ],
+  "arg_backed_them": [
+   "Yep, okay, {player}. I'll be right in front of you. That's where I go."
+  ],
+  "arg_stayed_out": [
+   "That's a coach's answer, {player}. I've had it from some of the best."
+  ],
+  "arg_always_their_side": [
+   "I'm not mad, {player}, but if {name} said we should eat the bus, you'd go get ketchup."
+  ],
+  "arg_wallflower": [
+   "If nobody's got it, then I'll take it! Nobody wants it? Okay, we're going left. It just felt good."
+  ],
+  "arg_reject": [
+   "Can't do it, {player}. I'd go through a wall for you, and that's not a wall, that's just wrong."
+  ],
+  "arg_grumble": [
+   "Fine, fine, I'm lacing them up. I'm just gonna sigh a lot."
+  ],
+  "arg_settled": [
+   "Alright, good talk, bring it in. Hands in the middle. Come on, it's not weird."
+  ],
+  "seen_listens": [
+   "{player} asked me what I thought today. Then they waited! Like there was gonna be something!"
+  ],
+  "seen_truth": [
+   "{player} tells you if you played like garbage. Then they help you carry your stuff. That's a real coach."
+  ],
+  "seen_jokes": [
+   "You ever notice {player} cracks one right before it gets bad? I'm onto you, {player}. I love it."
+  ],
+  "seen_stays_out": [
+   "When two guys go at it, {player} just watches. Sometimes you gotta get in there, eh? Somebody could lose an eye."
+  ],
+  "seen_biased": [
+   "There's a first line and a fourth line on this team, {player}. I've been on a lot of fourth lines. I know the seats."
+  ],
+  "seen_harsh": [
+   "{player}'s bag-skating us, you guys. I've done it till I puked. You don't get better, you just get puke."
+  ],
+  "seed_right": [
+   "Hey, {player}, you nailed it at the ford. I've been wanting to say so since the river."
+  ],
+  "seed_remember": [
+   "You know that thing you said this morning, {player}? I told it to three people. I said that I made it up."
+  ],
+  "seed_wrong": [
+   "I went where you sent me, {player}, and I'd go again. It wasn't great, though, bud. It wasn't great."
+  ],
+  "talk_aftermath_near_death": [
+   "So I kind of went somewhere there for a second, {player}. It was really quiet. I didn't love it."
+  ],
+  "talk_aftermath_wipe": [
+   "Wanna sit in the dark and feel sorry for ourselves for ten minutes, {player}? It's a tradition. I brought chips."
+  ],
+  "talk_aftermath_blame_self": [
+   "{name} got lit up, and I was out of position, {player}. I've got one job, bud. I do one thing."
+  ],
+  "talk_aftermath_first_clear": [
+   "{player}, we won! Who do I phone? Can I hug you? I'm gonna hug you."
+  ],
+  "talk_development": [
+   "You got a sec, {player}? It's a serious one. I know, I know, I'm scared too."
+  ],
+  "talk_relationship_hard_on": [
+   "You've been riding {name} pretty hard, {player}. I've watched that wreck a rookie."
+  ],
+  "talk_relationship_likes_me": [
+   "Either {name}'s sweet on me, or else I've got something on my face, {player}. Tell me if I've got something on my face."
+  ],
+  "talk_relationship_respect_hate": [
+   "{name} makes me nuts, {player}, like chew-through-my-stick nuts. And if they got traded tomorrow I'd be a wreck."
+  ],
+  "talk_relationship_acting_off": [
+   "{name} didn't eat, {player}. I got their potatoes. I don't want their potatoes, I want to know what's up."
+  ],
+  "talk_confrontation_favour": [
+   "You keep giving {name} the good ice, {player}. It's getting noticed down at our end of the bench."
+  ],
+  "talk_confrontation_dislike": [
+   "You've kind of got a face you make at {name}, {player}. I don't think you know you're doing it."
+  ],
+  "talk_confrontation_risks": [
+   "You pulled the goalie in the first period, {player}! Who does that? We had time!"
+  ],
+  "talk_confrontation_wrong": [
+   "I think you got {name} wrong, bud. I roomed with a guy like that. You gotta wait for them."
+  ],
+  "talk_confrontation_trust": [
+   "If I tell you I'm good, and I'm not good, would you call it, {player}? Would you sit me? I need somebody who'd sit me."
+  ],
+  "talk_confrontation_decided": [
+   "You already cut {name}, didn't you, {player}? You just haven't told them to clean out their locker."
+  ],
+  "talk_lands_aftermath": [
+   "Thanks, bud, my mom'd like you. She'd make you take leftovers."
+  ],
+  "talk_lands_development": [
+   "Huh, nobody ever put it like that. I'm gonna write it on my hand."
+  ],
+  "talk_lands_relationship": [
+   "Yeah, okay, I'll go hang out with {name}. I'll bring a snack. You always bring a snack."
+  ],
+  "talk_lands_confrontation": [
+   "That's fair, I asked, and you told me, and we're good. We're so good."
+  ],
+  "talk_shrug_aftermath": [
+   "Search me, {player}. I just hit the thing that's in front of me."
+  ],
+  "talk_shrug_development": [
+   "That's kind of over my head, bud, and I'm really tall."
+  ],
+  "talk_shrug_relationship": [
+   "No clue what {name}'s deal is. I'm just gonna keep waving at them."
+  ],
+  "talk_shrug_confrontation": [
+   "Okay, we don't have to fix it tonight. Nobody ever fixed anything after midnight."
+  ],
+  "talk_stings_aftermath": [
+   "I know I blew it, {player}. You don't have to run the tape twice."
+  ],
+  "talk_stings_development": [
+   "Yeah, that's what the last coach said too. Word for word, almost."
+  ],
+  "talk_stings_relationship": [
+   "Don't talk about {name} like that, eh? They're not here. That's not cool."
+  ],
+  "talk_stings_confrontation": [
+   "I'm gonna go outside. I'm not mad, I just need to be somewhere cold."
+  ],
+  "talk_door_closed": [
+   "Can we not, bud? Tomorrow, I'll be good tomorrow."
+  ],
+  "talk_re_aftermath_comfort": [
+   "You're a sweetheart, {player}. Don't tell the other team."
+  ],
+  "talk_re_aftermath_honest": [
+   "Yep, I left my feet. You leave your feet, you get burned."
+  ],
+  "talk_re_aftermath_joke": [
+   "Oh my gosh, stop, it hurts when I laugh! No, keep going!"
+  ],
+  "talk_re_aftermath_listen": [
+   "I just wanted somebody on the bench with me. That's all it was."
+  ],
+  "talk_re_aftermath_tough": [
+   "Yes, coach, I'm up, I'm up!"
+  ],
+  "talk_re_clear_comfort": [
+   "Aw, you did good too, {player}! You did so good!"
+  ],
+  "talk_re_clear_honest": [
+   "We got lucky off the post a couple times. A win's a win. I'm still gonna sing."
+  ],
+  "talk_re_clear_joke": [
+   "Put that on the bus wall, bud. That's an all-timer."
+  ],
+  "talk_re_clear_listen": [
+   "And then I hit the big guy, and then, are you still listening? You're the best."
+  ],
+  "talk_re_clear_tough": [
+   "I know, I know, act like I've been here before. I haven't, though!"
+  ],
+  "talk_re_confrontation_comfort": [
+   "Okay, good, I hate when it's weird. My stomach was in knots."
+  ],
+  "talk_re_confrontation_honest": [
+   "I'd rather get it in the teeth than behind my back. I've still got most of them."
+  ],
+  "talk_re_confrontation_joke": [
+   "You're the worst. That's not fair, I was being mature."
+  ],
+  "talk_re_confrontation_listen": [
+   "You let me finish. I kind of lost the thread in the middle there, but you let me finish."
+  ],
+  "talk_re_confrontation_tough": [
+   "Got it, it's off the ice, and it's over, and who's hungry?"
+  ],
+  "talk_re_development_comfort": [
+   "I'm gonna hang on to that one, {player}. I don't get a lot of those."
+  ],
+  "talk_re_development_honest": [
+   "I kinda knew. You ever know a thing, and you just keep skating around it?"
+  ],
+  "talk_re_development_joke": [
+   "You're such a dork! I was opening up here!"
+  ],
+  "talk_re_development_listen": [
+   "Man, that's never come out of my mouth before. It's shorter than I thought it was gonna be."
+  ],
+  "talk_re_development_tough": [
+   "Okay, I've got my big-boy pants on, and I'm on it."
+  ],
+  "talk_re_relationship_comfort": [
+   "I'll be patient with {name}. I'm a big golden retriever, I've got nothing but time."
+  ],
+  "talk_re_relationship_honest": [
+   "Ha, yeah, that's {name}. You nailed it. That's so mean, and you nailed it."
+  ],
+  "talk_re_relationship_joke": [
+   "I'm telling {name} you said that! I'm not telling them. I might tell them."
+  ],
+  "talk_re_relationship_listen": [
+   "It's good to get that out. {name}'s a lot, eh? I'm a lot too."
+  ],
+  "talk_re_relationship_tough": [
+   "I'm going, I'm going. Hey, {name}, have you got a minute, bud?"
+  ],
+  "arc_cracks": [
+   "Ambrose Tobin was telling me there's a guy up the shore with a fire going, {player}. He's been there since the fog came. And he talks to two sticks he's got stuck in the sand. He talks to his posts, {player}."
+  ],
+  "arc_turn": [
+   "They want me to go first. Me, in front, with a plan! I don't do plans, bud, I've only ever had a guy who told me who to hit. But I know that shore now, and it's Dougie, so I've got a plan."
+  ],
+  "arc_become": [
+   "So he looks up, and he goes, you're late, you big idiot, I've been standing on my head out here. And there's eleven people behind me, and they'd all followed me. They want me to be captain, {player}. I said captain of what? And they said, well, everything."
+  ],
+  "arc_failed": [
+   "Let's not do the Dougie thing today, okay? Let's talk about literally anything."
+  ],
+  "alt_turn": [
+   "I'm good, it's just the light, it gets kind of loud. Light can't be loud, eh? You follow me, right?"
+  ],
+  "alt_become": [
+   "I'm gonna sit a few out, bud. My head's not right, and I kept saying it was. That's a dumb thing to do to a friend."
+  ],
+  "g_roast_after": [
+   "That was the ugliest win I've ever been captain of. I've been captain of three. Get in here!"
+  ],
+  "g_after_wipe_after": [
+   "Okay, listen up, I've got this. Water first, then you two on the left, and nobody goes into the corner by themselves."
+  ],
+  "g_toast_after": [
+   "To Dougie Pelletier, who talks to sticks, and who waited. And to everybody who followed a guy who'd never led anything."
+  ],
+  "g_crew_after": [
+   "I used to get hit so you guys wouldn't. I still will! But now I kinda tell you where to stand first, and it's way better."
+  ],
+  "g_quiet_line_after": [
+   "We've got a net up on the pier. It's two crab pots and a fishing net, and Dougie's in it, and there's an elf who's four thousand years old who can't stop trying to skate. I just sat and watched them till it got dark."
+  ],
+  "g_loved_after": [
+   "Thanks, you guys. No joke, I've got nothing, just thanks."
+  ],
+  "g_roast_alt_after": [
+   "We stunk, bud. I don't really remember the middle part."
+  ],
+  "g_after_wipe_alt_after": [
+   "Give me a minute. No, a longer one than that."
+  ],
+  "g_toast_alt_after": [
+   "To, uh, to the thing. To the guys, you know the guys."
+  ],
+  "g_crew_alt_after": [
+   "You guys are great. I'm just gonna sit over here where it's dark."
+  ],
+  "g_quiet_line_alt_after": [
+   "I couldn't get the name of my own street today. I got it back. It took a while, though."
+  ],
+  "g_loved_alt_after": [
+   "That's nice, bud. Could you say it a bit quieter?"
+  ],
+  "lately_lean": "Has started standing in the middle when people are making a plan, instead of at the back.",
+  "lately_lean_alt": "Squints when the lamps are lit, and says it's nothing.",
+  "lately_set": "Calls out where everybody should stand, and then looks round to see who said it.",
+  "lately_set_alt": "Asked for the same story twice in one evening, and laughed both times.",
+  "lately_done": "Runs a game on the pier every evening, with elves on one side and Newfoundlanders on the other.",
+  "lately_done_alt": "Keeps his blanket over the window, and hasn't been to the fire in days.",
+  "lately_failed": "Changes the subject when anyone mentions the bus.",
+  "t_raise": [
+   "Okay, bus question, and everybody's gotta answer, it's the law: {topic}",
+   "I've got one, I've got one! You can't say pass: {topic}"
+  ],
+  "t_react_warm": [
+   "Aw, {name}, that's really nice. I'm gonna be thinking about that all night."
+  ],
+  "t_react_laugh": [
+   "{name}, no, no! Oh, I can't breathe!"
+  ],
+  "t_react_tease": [
+   "That's what you tell people, {name}? With your whole face?"
+  ],
+  "t_react_same": [
+   "Get out of here, {name}! We're the same guy!"
+  ],
+  "t_ask_player": [
+   "{player}, you're up, bud! No pressure, everybody's staring at you!"
+  ],
+  "t_guess_player": [
+   "Ten bucks says {player} has a weird one. It's gonna be so good."
+  ],
+  "topic_miss_most": [
+   "Six in the morning, in my mom's truck, with the heater on my feet. She'd have the farm report going, and we wouldn't say a thing."
+  ],
+  "topic_first_night": [
+   "On Nan Tobin's kitchen floor. I didn't fit on anything else. The cat slept on my head, and it's the best my head's felt in years."
+  ],
+  "topic_worst_shift": [
+   "I fought the same guy three times in one game in Wichita. By the third one we were pretty much just holding each other up. We had wings after."
+  ],
+  "topic_last_meal": [
+   "Half a bag of ketchup chips. I was gonna let Dougie have the last one, too, I'd already decided."
+  ],
+  "topic_useless_skill": [
+   "I can tape a stick in eleven seconds with my eyes shut. I taped an axe the other day. It's a really well-taped axe."
+  ],
+  "topic_here_better": [
+   "I don't have to find out if I got cut by looking for my name on a sheet of paper. Nobody's cutting me. I'm just here."
+  ],
+  "topic_kid_trouble": [
+   "I flooded our basement to make a rink. I did it on purpose. In my defense, it was a really good rink."
+  ],
+  "topic_settle_down": [
+   "Somewhere there's a pond out back that freezes. I'd have a dog, and there'd be a light on a pole so you can keep playing after supper."
+  ]
+ },
+ "history": [
+  {
+   "id": "the_job",
+   "stage": 0,
+   "open": "So people always go, you're so nice, how come you fought? And I never have a good answer, {player}. It's kinda like being a big dog. Mostly you just stand there.",
+   "options": [
+    {
+     "text": "Did you like it?",
+     "reply": "I liked after. I liked when some nineteen-year-old kid on our team would score, and he'd come right to me, because he knew nobody was gonna hurt him for it.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "Fourteen goals, though.",
+     "reply": "Fourteen, in eleven years! One of them went in off my butt, and I've got the video!",
+     "trust": 2,
+     "impression": "jokes"
+    },
+    {
+     "text": "It must have cost you.",
+     "reply": "Yeah, you don't really see the bill till later, eh? They sort of slide it under the door.",
+     "trust": 2,
+     "impression": "truth"
+    }
+   ]
+  },
+  {
+   "id": "dougie",
+   "stage": 1,
+   "open": "You'd like Dougie, {player}. He's this tiny little guy from Chicoutimi, and he says goodnight to the posts. Both of them, by name. It's Gaston and Celine.",
+   "options": [
+    {
+     "text": "Which one's better?",
+     "reply": "Oh, Celine, it's not even close. Gaston let one in off the inside in the playoffs, and Dougie didn't speak to him till March.",
+     "trust": 2,
+     "impression": "jokes"
+    },
+    {
+     "text": "How did you two meet?",
+     "reply": "He was getting yelled at for being short, and I went and stood behind him. I didn't do a thing, I just stood there. The guy stopped yelling. We've been buddies ever since.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "You really love him.",
+     "reply": "Yeah, I do. It's not like that, he's got a wife. But yeah, if you made me a list, he's right at the top of it.",
+     "trust": 2,
+     "impression": "truth"
+    }
+   ]
+  },
+  {
+   "id": "the_hum",
+   "stage": 2,
+   "open": "Can I tell you about the hum, {player}? Nobody knows about it. Well, my mom knows, moms know.",
+   "options": [
+    {
+     "text": "Tell me.",
+     "reply": "It's like a fridge in another room. It'll quit for a week and then start up again. I had a doctor say I should stop, and I said, after this season. I said that for four seasons.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "You should have stopped.",
+     "reply": "I know, but then who's Brody, eh? He's just a big guy in a truck. I couldn't figure out the next part.",
+     "trust": 2,
+     "impression": "truth"
+    },
+    {
+     "text": "You don't have to be hit for us.",
+     "reply": "Well, now you've made me cry in front of a goat.",
+     "trust": 2,
+     "impression": "jokes"
+    }
+   ]
+  }
+ ],
+ "milestones": {
+  "friend": {
+   "open": "Hey, {player}, quick thing. I was telling Bartley about you, and I said, my buddy. And I thought, oh, is that okay? Should've probably asked you first.",
+   "options": [
+    {
+     "text": "It's more than okay.",
+     "reply": "Beauty, okay, cool! I'm gonna go tell everybody! I'll be right back!",
+     "trust": 3
+    },
+    {
+     "text": "Only if I get a nickname.",
+     "reply": "Oh, you've had a nickname for weeks, bud. I'm not telling you what it is.",
+     "trust": 3
+    }
+   ]
+  },
+  "sworn": {
+   "open": "I don't have a ring or a sword or whatever, {player}. But I've got this roll of tape, and it's my last one from home. Gimme your wrist.",
+   "options": [
+    {
+     "text": "Don't waste it on me.",
+     "reply": "It's not a waste, you goof. It's what it's for. There, now you're on the team, and you can't get it off without scissors.",
+     "trust": 3
+    },
+    {
+     "text": "Do I get to tape yours?",
+     "reply": "Aw, man, yeah, go ahead. Nobody's ever done mine.",
+     "trust": 3
+    }
+   ]
+  },
+  "reconciled": {
+   "open": "I've been lying there every night, {player}, winning the argument. I'm really good at it. I've got all these great lines. And I still feel like garbage.",
+   "options": [
+    {
+     "text": "Me too, Brody.",
+     "reply": "Okay, then we both lost. Handshake line, that's how you do it. That was a good game, bud.",
+     "trust": 3
+    },
+    {
+     "text": "What was your best line?",
+     "reply": "It was about your boots. It was so mean. I love your boots!",
+     "trust": 3
+    }
+   ]
+  }
+ }
+}

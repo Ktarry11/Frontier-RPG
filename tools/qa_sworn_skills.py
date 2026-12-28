@@ -164,8 +164,11 @@ def c_adrian(rm, bm, rid):
     cast(ch, ab, ch, eng)
     start = {id(o): o.current_health for o in others}
     before = ch.current_health
-    ch.take_damage(hit, "physical", attacker=mobs[0], attacker_level=60)
-    took = before - ch.current_health
+    for _ in range(12):                                 # he can dodge or parry it, so swing until one lands
+        ch.take_damage(hit, "physical", attacker=mobs[0], attacker_level=60)
+        took = before - ch.current_health
+        if took:
+            break
     spread = sum(start[id(o)] - o.current_health for o in others)
     check(plain > 0 and 0.3 < took / plain < 0.5,
           f"{ab.name}: Adrián took {took} of a hit he'd take {plain} of, wants about 40%")

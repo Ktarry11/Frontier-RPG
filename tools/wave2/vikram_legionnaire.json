@@ -1,0 +1,127 @@
+{
+ "bond": {
+  "home": "The Undelivered",
+  "dials": {
+   "warmth": 1.0,
+   "nerve": 1.1,
+   "pride": 1.5,
+   "restless": 1.4
+  },
+  "likes": [
+   "boss",
+   "new_ground"
+  ],
+  "dislikes": [
+   "grinding",
+   "quest_abandoned"
+  ],
+  "stages": {
+   "stranger": "Duck, duck, duck! No, you're fine, it was going over you. That was seventy-one meters, and I'm Vikram.",
+   "acquaintance": "I throw the javelin. Threw it for my state, then for the army, then for India. I'd qualified for the worlds, yaar. Eighty-five meters and thirty-two centimeters. I can tell you what the wind was doing.",
+   "companion": "I was at the airport in Delhi at five in the morning, in my team jacket, and the official was arguing with the airline because they'd put my javelins down as fishing rods. I was laughing. And the light came in through all of the glass at the same time.",
+   "friend": "My father didn't come to see me off. He farms, and he gets up at four, and he'd never been to an airport. He was a bit unwell as well, with his chest. He shook my hand at the gate of the house. He shook my hand, bhai, like I was from the bank. Then he said that there'd be a letter.",
+   "sworn": "You know what they never tell you? You throw it, and you're off balance, and you've got one foot to stop yourself going over the line. Everybody watches the spear. Nobody watches that foot. You've been that foot for me."
+  },
+  "moments": [
+   {
+    "id": "the_tape",
+    "stage": "friend",
+    "when": "talk",
+    "prompt": "He's sitting on the wall, winding a strip of white tape off his wrist, and there's something written very small on the inside of it.",
+    "options": [
+     {
+      "text": "What does it say?",
+      "reply": "It says 'eat properly.' It's his writing. He'd put notes everywhere, in my shoes, in the javelin bag. Never said one of them aloud. I'd ring home, and he'd say, 'Here's your mother.'",
+      "trust": 12
+     },
+     {
+      "text": "How far would you throw me?",
+      "reply": "Four meters, you've got no aerodynamics.",
+      "trust": 2
+     }
+    ]
+   },
+   {
+    "id": "first_wipe",
+    "stage": "any",
+    "when": "wipe",
+    "prompt": "He's up on one knee before anybody else after the wipe, spitting out dirt, and already looking back at the line where it went wrong.",
+    "line": "Foul throw, that's all. We get three attempts. Who's hurt, and who's only angry?",
+    "options": [
+     {
+      "text": "Only angry.",
+      "reply": "Good, me too. Angry's worth about two meters if you do it right.",
+      "trust": 8,
+      "mood": 4
+     },
+     {
+      "text": "I need a minute.",
+      "reply": "Take a minute, I'll time it. I'm joking, yaar, sit down.",
+      "trust": 5,
+      "mood": 2
+     }
+    ]
+   }
+  ],
+  "lines": {
+   "bored_warning": "We've beaten these ones by about thirty meters, guys. Can we go and find somebody who throws back?",
+   "leaving_good": "That's a personal best, that is. I'll go and sit with the posties, and they'll all tell me that they could've run it faster.",
+   "leaving_bored": "My arm's going to forget what it's for. I'll be in Postmark, there's a hill there that I haven't hit yet.",
+   "after_wipe": "Shake out your arms. We go again, and this time nobody looks at the crowd.",
+   "wipe_warning": "That's two fouls. You know how many you get? You get three, and then you're sitting in the stands with a towel on your head.",
+   "wipe_leave": "That's my three, guys. Coach would've pulled me after the second. I'm going to go and throw rocks until I like myself.",
+   "zone_warning": "I'm confident, yaar, ask anybody. And I'm telling you that these things are out of our weight class.",
+   "zone_leave": "There's a difference between a long throw and throwing away your arm. Come on, back over the line, all of us.",
+   "gear_refuse": "I can't raise my elbow in that. It's a lovely thing, for a statue.",
+   "gear_taken": "Take it, I made the national team in my cousin's shoes.",
+   "gear_short": "I've done the numbers, and there's eleven percent of me with nothing on it. The wrong eleven.",
+   "gear_upgrade": "Arre, look at this! That's worth three meters by itself!",
+   "back": "You took your time. I've hit that post six hundred and four times. Ask me how many I missed. No, don't ask me.",
+   "send_word": "Vikram has sent word from Postmark. The hill's losing, his arm's fresh, and he'd like something that moves.",
+   "walkout_talk": "I went, and I didn't look back, because I knew that I'd stop if I did. I hate losing, bhai, it isn't a secret. But I hated that you thought I'd quit. So, let's hear it.",
+   "neglect": "Fourteen days, I'm not counting, there's just a mark on the wall for every one of them.",
+   "asked_to_stay": "You want me for another round? Then say please. No, I'm staying, I only wanted to hear it.",
+   "on_break": "Vikram is in Postmark, racing the posties and arguing about the tape. He'll be back in a few days.",
+   "mail_yes": "I got a letter! In this town, that's like getting a gold brick, they all came to look at it. I'll be in {town} before the week's out. I'll run the last part.",
+   "mail_later": "I can't, not this week. I've promised to clear a chimney from two hundred feet, and there's money on it. Will you write again?",
+   "mail_see_me": "I don't do this sort of thing on paper. It's a family problem. I'll be on the wall in Postmark, so come there.",
+   "quest_abandoned": "We ran the whole run-up, and we stopped at the line, and we put the javelin down. Who does that?"
+  }
+ },
+ "banter": {
+  "town_arrive": [
+   {
+    "text": "First one to the inn doesn't pay! Go, go, go! Why's nobody running?",
+    "kind": "open"
+   },
+   {
+    "text": "I'd run, but I'd win, and you'd all be sad while you ate.",
+    "kind": "reply"
+   }
+  ],
+  "dungeon_clear": [
+   {
+    "text": "Mark it, somebody put a flag in where he landed! That's a championship record!",
+    "kind": "open"
+   }
+  ],
+  "boss_down": [
+   {
+    "text": "He's down, and look at the angle on that! Thirty-four degrees, textbook!",
+    "kind": "reply"
+   }
+  ],
+  "close_call": [
+   {
+    "text": "Left, go left, I've got a line on him!",
+    "kind": "open"
+   }
+  ],
+  "zone_arrive": [
+   {
+    "text": "Look at the room in this place. You could throw for a kilometer and not hit anybody that you like.",
+    "kind": "open"
+   }
+  ]
+ }
+}

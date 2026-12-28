@@ -936,4 +936,40 @@ LINES = {
         "wipe": "Caught by the storm, that's all. Stay still while I count everybody twice, then we go down again.",
         "remember": "We went down to depth {depth}, and I tied a red thread on a pipe at the bottom, so whoever comes next knows they were warned.",
     },
+    "davit_legionnaire": {
+        "first": "The floor's moving about on its own, and I take that personally. Put your feet where mine have been, please, everybody.",
+        "deep": "We're under anything that I'd have a word for now. If I hold up my hand, stop breathing until I put it down.",
+        "wipe": "It got us, and it was well hidden, and I'm a little impressed. Fingers first, and then we'll go down again.",
+        "remember": "We reached depth {depth}, and I left a white stone at the bottom. It means that this bit's clear, and I was very happy to put it there.",
+    },
+    "brody_legionnaire": {
+        "first": "Okay, so the walls move! That's cool, that's super cool, and I hate it! Everybody grab onto somebody!",
+        "deep": "I think we're under the basement of the basement, you guys. Stay behind me. I'm the widest.",
+        "wipe": "Annnd we're back! I had a whole dream! Everybody shake it out, we've still got two periods.",
+        "remember": "We got all the way down to depth {depth}, and I taped my name to a pipe. It's just the word Brody. I spelled it right and everything.",
+    },
+    "amadou_legionnaire": {
+        "first": "The walls dance, my friends, and they dance badly! Stay close to me, and nobody will be carried off by the furniture!",
+        "deep": "It's very far down here, and I can't hear any singing. So I'll hum. Join in, if you know it, and if you don't, then learn.",
+        "wipe": "The arena threw us out! All of us, on our backs! Good, now it's personal! On your feet, champions!",
+        "remember": "Depth {depth}, my friends! I beat a rhythm on a pipe at the bottom, and something down there beat it back. We left soon after.",
+    },
+    "adnan_legionnaire": {
+        "first": "The corridor's changed its mind since I sat down. Stay together, people, and if a door offers you anything, say no thank you.",
+        "deep": "It's a long way to be from a chair. I'll go on, my dears, but I want it noted that I've been brave.",
+        "wipe": "We've been hammered flat. Good, flat's how everything starts. Up you get, and we'll make something of it.",
+        "remember": "We got to depth {depth}, and I left a cup down there on a ledge, right way up. If somebody's lost, they'll know that people came, and that they had standards.",
+    },
+    "vikram_legionnaire": {
+        "first": "The corridor's not the same length as it was. I paced it. I don't like a place that lies about distance.",
+        "deep": "I've lost count of the stairs, and I never lose count. Stay where I can see you, all of you.",
+        "wipe": "Foul, we go again! Everybody back to the start of the run-up, and shake out your legs!",
+        "remember": "Depth {depth}, and I scratched it on the wall down there, with the date, like a proper record. It's ours until somebody beats it.",
+    },
+    "itzel_legionnaire": {
+        "first": "Nobody goes in front of me, nobody goes behind me, and if the wall winks at you, my love, you keep walking.",
+        "deep": "We're a very long way down, mucha. It's just a mountain that's been put in the wrong way up. Drink some water.",
+        "wipe": "Give me heads! One, two, that's an elbow, four! We're all here, so we turn round, and we do it properly.",
+        "remember": "We got down to depth {depth}, and I tied a bit of ribbon to a pipe, so that whoever finds it knows it belongs to somebody.",
+    },
 }

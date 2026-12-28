@@ -1,0 +1,389 @@
+[voice]
+# Amadou Sarr: voice sheet
+
+From his record (tools/writing/legionnaire_recruits.py) and the lines in tools/legionnaire_recruits/. The Wandering Wood, in
+Tanglefoot by Walkmaster Ansel Thorne, holding things up. Profile: docs/recruits/amadou_sarr.md.
+
+- **Rhythm:** big, musical and proud. He announces things. English is his fourth language and he speaks it well, with a slightly
+  formal shape and hardly any slang. When he's sad he gets shorter and slower. Not Hector (a masked luchador, all stage) or Bruno
+  (a gentle Brazilian heavyweight): Amadou is a champion in waiting who enjoys himself enormously and prays before every fight.
+- **Words, across his whole life:**
+  - The arena: laamb, the sand, the drums, the entrance dance, the gris-gris, milk poured over the shoulders, the throw, two
+    fights from the big one. About a third.
+  - Pikine: the beach at dawn, running in deep sand, his mother's thieboudienne, attaya tea in three glasses, the car rapide,
+    football in the street, the call to prayer.
+  - His people: Uncle Pape Diouf, who trained him; his mother, Mame Fatou; four sisters, who think he's vain.
+  - "My friend", "waaw" for yes now and then, "teranga", which means nobody eats alone. ASCII only.
+- **Humor:** a showman's, warm and boastful, and he can be laughed at.
+- **To a group:** "my friends", "champions".
+- **Never:** hits below the belt; eats before a guest; admits that he's cold.
+- **Instead of talking:** drums on whatever's nearest.
+- **Arc: humbled** (he learns to wrestle for other people when there's no crowd). **Alt: homesick** (the sand, the drums and
+  the sea, and he stops dancing).
+- **With the five:** an ordinary recruit, nothing special.
+
+[traits]
+{"talk": "talker", "humour": "joker", "manner": "formal", "pace": "bold", "is": ["sporty", "showoff", "young", "fighter"],
+ "likes": ["funny", "sporty", "honest"], "dislikes": ["cynic", "quiet"], "tags": ["ring", "sport", "music", "faith"],
+ "warm_to": ["hector_witchdoctor", "sione_tideweaver", "bruno_templar"], "wary_of": ["stelios_necromancer"], "spar": ["tariq_bloodmage"]}
+
+[bond]
+{"home": "The Wandering Wood", "dials": {"warmth": 1.3, "nerve": 1.3, "pride": 1.5, "restless": 1.1},
+ "likes": ["boss", "full_party"], "dislikes": ["grinding", "quest_abandoned"]}
+
+[arc]
+{"shape": "humbled", "alt": "homesick"}
+
+[stages]
+stranger | Welcome, welcome, you may look, everybody looks. I'm Amadou Sarr, the Lion of Pikine, and I'm not cold.
+acquaintance | At home I'm a wrestler. It's not the kind on the television with the chairs. It's laamb, on the sand, with the drums, and the whole country watches. Twenty-six fights, and only two men ever put me on my back, and I'm still in contact with both of them.
+companion | I was in the sea when it came. Every morning we ran in the deep sand and we finished in the waves, and Uncle Pape stood on the beach with his drum and beat the time. The light was in the water. I heard the drum for a long while after I couldn't see him.
+friend | Uncle Pape is my mother's brother. He found me when I was fourteen, throwing boys twice my size into the fish baskets. He said, you've got the body, now I'll give you the head. He's sixty-eight years old, he's got a bad knee and a worse temper, and somewhere in this world there's a man beating a drum. I listen for it.
+sworn | When a wrestler comes into the arena he isn't alone. His whole quarter walks in behind him, singing his name. I used to think that they were there for me. Now I think that I was there for them. So, my friend, I'll walk in behind you.
+
+[moment the_charm friend talk]
+prompt | He's sitting with a leather charm band across his knee, rubbing oil into it with his thumb. One of the little pouches has been sewn shut twice.
+opt | What's in the pouches? => A verse of the Quran, some words from my grandmother, and in the third one, sand from the beach at Pikine. Uncle Pape filled it himself. He said, when you're far away, you'll still be standing on it. ; 12
+opt | Does it work? => I'm alive, I'm handsome, and I've got all of my toes in this terrible climate. You tell me. ; 2
+[moment first_wipe any wipe]
+prompt | He lies on his back after the wipe with his arms spread wide, looking up, as if he's waiting for somebody to count.
+line | That's a fall. I admit it. Now get up slowly, my friends, and leave them something to be afraid of.
+opt | Get up, champion. => Ha, yes, say it again, and louder, and beat on something while you say it! ; 8 ; 4
+opt | I think I broke something. => Let me see it. No, that's only the pride, and it heals crooked, but it heals. ; 4 ; 2
+
+[w2lines]
+bored_warning | These ones fall down before I've touched them, my friends. At home we'd call that housework.
+leaving_good | That was worthy of drums. I'm going back to Tanglefoot, to stand near the soup and tell them about it.
+leaving_bored | I'm becoming soft here, look at my arm. Don't look at my arm. I'll be in Tanglefoot.
+after_wipe | We were thrown. It happens to champions. Shake off the sand.
+wipe_warning | I've lost twice in my whole career, and I've matched it this afternoon. Change something, my friend, please.
+wipe_leave | No, Uncle Pape would have thrown in the towel, and then he'd have thrown the bucket. I'm going to go and rest.
+zone_warning | These are heavyweights, my friend. You don't put a boy in with heavyweights because he's brave.
+zone_leave | I'm proud, but I'm not foolish, and my uncle beat the difference into me with a sandal. We should leave this arena.
+gear_refuse | You're generous, but look at it, and then look at me. One of us would be embarrassed.
+gear_taken | It's yours, please. I used to fight in a cloth and some milk.
+gear_short | My armor has gaps in it. The cold has found every one of them, and it's introducing its family.
+gear_upgrade | Oh, now that's an entrance! Walk behind me, somebody, and sing!
+back | You've come back for me, naturally! Let me finish the soup.
+send_word | Amadou has sent word from Tanglefoot. He's rested, he's oiled his charms, and he says that he's still not cold.
+walkout_talk | I left you, and a man should explain himself. I was losing, and nobody was singing, and I didn't know who I was. That isn't your fault. I'd like to try again.
+neglect | A champion without a fight is a large man standing in a field. I've been standing in a field, my friend, and there were pigs.
+asked_to_stay | You ask well. For you, one more round, and after that Ansel needs somebody to hold the clock tower.
+on_break | Amadou is in Tanglefoot, holding up the end of somebody's house while they put the wheels back on. A few more days.
+mail_yes | I've had your letter, and I read it standing on a barrel, so that everybody could hear. I'm coming to {town}, so look for me before the week's end. Prepare the drums, or a bucket.
+mail_later | This week I'm needed, my friend. An old lady is gluing down her cups, and I'm the only one tall enough for the shelf. Ask me again soon.
+mail_see_me | There are matters that want a face. Come to Tanglefoot, and we'll drink tea three times and settle it.
+quest_abandoned | We gave our word, and now we're walking away from it? In Pikine they'd sing about that, and it wouldn't be a nice song.
+
+[banter]
+town_arrive open | Good people of this town, you may relax, I've arrived! Where does one eat?
+town_arrive reply | He means that he's hungry. I mean that I'm hungry. We'll all go together, because nobody eats alone.
+dungeon_clear open | Beat something, somebody, a pot, a shield, I don't mind! A win without drums is only exercise!
+boss_down reply | On his back! Both shoulders, you all saw it, and I'll be telling it for a year!
+close_call open | Hold on to me, I don't fall down!
+zone_arrive open | So this is the next arena. The seats are poor, and there's a draft, but I've seen worse crowds.
+
+[w3lines]
+meet | Amadou Sarr, wrestler, from Pikine, by Dakar, in Senegal. You may have seen my picture on a bus.
+meet_neighbour | You're my neighbor, so you're my guest. Come at sunset, bring a cup, and bring your troubles.
+ask_home | Describe your home to me. Begin with the food, please, and then the people.
+ask_work | So what were you famous for, before this? Everyone was a champion of something.
+answer_home | Pikine, it's loud, and it's full of sand and children and radios, and the sea's at the end of it. You can't be lonely there, I've tried.
+answer_work | I threw very large men on to the ground, and people sang while I did it. It's an excellent profession.
+chat_food | Thieboudienne, my friend. It's fish and rice, red, out of one big bowl, and my mother pushes the best piece over to your side. If you ask whose piece it is, you've insulted her.
+chat_sleep | I sleep the way that a king would if he'd been hit with a door. My sisters used to paint my toenails, and I found out at training.
+chat_missing | The beach before it's light, forty of us running, and not one word, only feet and the drum.
+chat_here | I came up out of the sea with my eyes shut, and I opened them, and it was a wood. The trees were wet, I was wet, and an old man was shouting at me to hold on to something. So I held on to a tree, and it walked.
+tease_quiet | {name} says nothing, like a great wrestler before a fight, or like a goat. We'll see which.
+tease_talker | {name} talks even more than I do. I didn't know that it could be done.
+tease_careful | {name} tested the water, and then tested the towel.
+tease_bold | {name} has the heart of a lion, and today, sadly, also the map-reading.
+tease_any | {name}, I've seen your fighting stance, and I'd like to offer it a chair.
+tease_back | Good, {name}, good! You'll need two more like that before I sit down!
+take_it_kindly | My sisters have said worse to me at breakfast, {name}, and they were passing me the bread.
+bristle | Laugh at my hat, {name}, and at my dancing. You won't laugh at the man who taught me.
+needle_quiet | Speak, please, a silent man in my corner is only furniture.
+needle_talker | You've said it three times now, and it hasn't grown.
+needle_careful | By the time you're ready, my friend, I'll be a grandfather.
+needle_bold | That wasn't courage. That was a man running to be looked at, and I should know.
+needle_any | You're scratching at me today like a wool shirt.
+bite_back | Two men have put me on my back, and you aren't either of them.
+hurt | So that's what you see when you look at me. I'll go and stand with the trees.
+laugh_off | Ha, they've sung worse about me, in rhyme, with drums!
+apologise | I puffed myself up at you, and there was nothing in it but air. I ask your pardon, properly, with my hand here.
+double_down | I won't bow my head for that. It needed saying, and I've got the chest for it.
+confide | {name}, come closer. I'm cold, I've been cold since I came here. You mustn't tell anybody, I've made it a whole part of my character.
+listen | Sit, {name}, sit. There'll be three glasses of tea. The first is bitter, the second's sweeter, and by the third you'll have told me.
+look_out | {name}, get down, it's behind you!
+accept | {name}, you've got a healer's hand, and I've got a mountain of a shoulder. Take your time going round it.
+deflect | Do you mean this, {name}? It's a mosquito bite. It's a mosquito with an axe.
+check_in | {name}, your face is sitting down, and the rest of you's still standing. What is it?
+blame | Somebody turned their back in the ring. I won't say who. They're looking at their feet.
+thank | You caught me before my shoulders touched! I'll put you in my song, my friend, and you'll get your own verse!
+brush_off | Pay it no mind, I lifted you with the small arm.
+worry | Breathe with my drum, {name}. In, and out. I'll beat it slower, and you'll come down with it. You're doing well.
+handed_down | It should go to you. On me it'd be a necklace.
+hand_fine | Wear it well! I look good in everything, so I can wait.
+hand_sulk | I see, the Lion will continue in his rags.
+turn_friendly | I've been watching you, {name}, and you eat like a decent person. We'll be friends.
+turn_friends | You've got a place at my mother's bowl, {name}. I've no greater thing to give.
+turn_grating | We're two drums, my friend, playing two different songs.
+turn_rivals | We'll settle this one day on the sand, with music. Until then, my shield's in front of you, and it annoys me too.
+make_up | We've both been roosters about it. Come and drink tea, and we'll be hens.
+defend | Stand away from {name}! If you've got something to throw, throw it at me, I'm a better target.
+friend_left | There's no {name} at the fire tonight, and the bowl's too big.
+friend_back | {name} has returned! Clear the road! I'm going to pick you up, and there's nothing you can do!
+common_ring | You tape your wrists like somebody who's been paid to. Where did you fight?
+common_sport | I saw you jump that wall. You used to train, my friend. What was it?
+common_music | You're tapping your foot, and you're tapping it right. Who taught you?
+common_faith | You closed your eyes before you ate. So did I. It's good to have company in it.
+
+[group]
+g_roast | My friends, my grandmother has thrown better than that, and she was throwing out dishwater.
+g_roast | If there'd been a crowd they'd have asked for their money, and then for ours.
+g_fire_back | A man once wrote a whole song about my ears. It was on the radio! What have you got?
+g_fire_back | I'm insulted by champions, my friend, and there's a waiting list.
+g_pile_on | Tell it properly, with the arms! I'll do the falling down!
+g_pile_on | Yes, and he squeaked! I'm a witness, he squeaked!
+g_peacemake | Enough, if you want to fight, there's sand, there are rules, and first you'll shake hands. If you don't, then pick up a spoon.
+g_take_side | I stand with {name}, and I take up a lot of space, so consider that.
+g_left_out | I see that there's a song, and I'm not in it. I'll go and be magnificent over there.
+g_include | {name}, why are you eating alone? It's against the law in Pikine! Bring the bowl!
+g_bad_plan | It's a beautiful plan, very brave, and in the last verse everybody dies.
+g_plan_yes | Oh, I like that. I can hear the drums in it already.
+g_plan_no | My uncle had a word for that plan, and then he had a sandal.
+g_hype | Did you hear that? That was the ground! That was him meeting the ground! Dance with me, somebody!
+g_toast | To the ones who walk behind you and sing your name. You think that you carried them, and then you look down, and your feet weren't touching.
+g_cheers | Lift them up! Higher, I'm not bending down for it!
+g_quiet_line | On the night of a big fight, the whole street puts its television outside. All the doors are open. For nine minutes there isn't a car or a dog, and then somebody falls, and you can hear it from one end of the city to the other, like a wave coming in.
+g_after_wipe | On your feet, champions. A fall's only a fall when you stay to admire it.
+g_crew | I walked into the arena with three hundred people once, and I've walked into a cave with you. I'd choose the cave. The singing was worse, but I'd choose the cave.
+g_exasperated | God is great, and He's patient, and today He's showing off.
+g_love_sharp | {name} saw it coming before it had decided to come!
+g_love_kind | {name} pushed the good piece of fish to my side of the bowl, and looked away. My mother will want to keep them.
+g_love_funny | I laughed so hard at {name} that I pulled something, and I've been wrestling for fifteen years.
+g_love_brave | {name} is small, and nobody's told them. Please, nobody tell them.
+g_love_steady | If I had to be a rock, I'd want to be {name}.
+g_love_clever | {name} threw a giant today with a rope and some thinking. It's cheating, and I want to learn it.
+g_love_honest | {name} said that my dance was too long. My uncle's the only other person who ever dared.
+g_love_quiet | {name} doesn't clap for me. They nod, once. I live for that nod.
+g_love_fierce | Did you see {name}? I'd buy a ticket! I'd buy two, and take my mother!
+g_love_warm | {name} gave me a blanket and said it was for the dog. We haven't got a dog. I love this person.
+g_loved | More slowly, please, and someone should write it down.
+g_loved | You're making the Lion cry, and it freezes here, and my eyes stick.
+g_hate_sharp | {name}'s jokes are full of fish bones. You smile, and then you choke.
+g_hate_kind | {name} fed the whole road, and now we're hungry together, which is beautiful, and we're hungry.
+g_hate_funny | {name} laughed in the middle of my prayer. There's a time, and that wasn't it.
+g_hate_brave | {name} runs out before the drums have even started. It isn't brave, it's bad manners.
+g_hate_steady | {name} is so calm that I checked for breathing.
+g_hate_clever | {name} explained wrestling to me! He explained it to me, with a diagram!
+g_hate_honest | {name} said that I'm loud. I know that I'm loud. It took years.
+g_hate_quiet | {name} watched me walk toward the hole, and said nothing, and watched me fall in it.
+g_hate_fierce | {name} kept hitting after both his shoulders were down. There's a word for that, and it isn't winner.
+g_hate_warm | {name} told everybody that I'm cold. I said it in confidence! I'm not cold!
+g_respect | I don't enjoy you, {name}. I'll say it to your face, and I'll say the rest as well: you've never turned your back on the ring.
+g_call_out | You stepped over a man who was down, {name}. We don't do that, not in Pikine and not here. Look at me.
+g_stung | That landed, {name}. You've got my shoulders on the sand.
+g_concede | I roared about it for an hour, and {name} was right the entire time. I'll now be silent. For a bit.
+g_nod | That was well thrown, {name}.
+g_callback_save | {name} held on to me with one arm, over that drop, and I'm not a small man. I've added a verse.
+g_callback_clutch | {name} was the last one on their feet, with no drum and nobody singing. I sang from the floor. I don't know if they heard me.
+g_callback_callout | {name} asked me who I'm being when nobody's watching. I was angry for two days. I hadn't got an answer.
+g_former_rivals | {name} and I used to go round and round like two cats. Now we share a pot, and I still get the smaller spoon.
+g_changed | Nobody saw what I did today, and I kept it to myself. Well, I've told you now, but I held it in till supper.
+g_unguarded | The first man I beat had a wife and three children, and it was his last fight. He held my arm up for me. Then he went home on the bus. I bought him a boat when I'd got the money, and he named it after somebody else.
+g_unguarded | I talk about two fights from the big one. I say it to everybody. Nobody's ever asked me what I'd have done on the day after.
+g_clipped | No songs tonight, my friend. The Lion's tired.
+g_noticed_open | He sat at the back tonight, did you see? Amadou, at the back, and he clapped for somebody else.
+arg_ask | We need a judge, {player}! You've got an honest face, so begin!
+arg_ask | He says one thing and I say the right thing, {player}. What do you say?
+arg_backed_me | {player} raises my arm! The whole stadium's up! That's me, I'm being the crowd.
+arg_backed_them | I accept it, {player}. Observe how well I accept it. I'm accepting it with my whole back turned.
+arg_stayed_out | You stand in the middle with your hands behind you, {player}. In my sport that's the referee, and they boo him.
+arg_always_their_side | {name} again, every time, {player}! Should I grow a different face?
+arg_wallflower | Then I'll choose, and I choose loudly, so that it sounds like a good idea!
+arg_reject | You can ask me for my arm, {player}, and you can ask me for my shield. You can't ask me for that.
+arg_grumble | I'll come, I'll come in silence. This is me being silent. I hope that everybody can hear it.
+arg_settled | It's finished, both shoulders. Now, who's got food?
+seen_listens | When you speak to {player}, they turn their whole body to you. My mother does that. You feel three meters tall.
+seen_truth | {player} told me that I'd fought badly, and then held the water for me. That's a trainer.
+seen_jokes | {player} makes you laugh and passes you the bandage at the same moment. It's a wonderful trick.
+seen_stays_out | Two of us shouted for an hour, and {player} mended a boot. I'd have liked a word. The boot's very good.
+seen_biased | {player} sings for some of us louder than for the others. I've got ears, I know a chorus.
+seen_harsh | {player} trains us like my uncle did, but my uncle cooked for us afterward.
+seed_right | The road that you chose for us, {player}: I've walked round it twice, and I'd have chosen it too, but slower.
+seed_remember | I've been carrying your words about all day, {player}. They're heavier than they looked, in a good way.
+seed_wrong | That road was a mistake, {player}, and I followed you with a smile. The smile's gone now, but I'd still follow you.
+talk_aftermath_near_death | I couldn't hear the drum, {player}. I always hear it when it's bad, and this time there wasn't anything.
+talk_aftermath_wipe | Sit with a loser for a minute, {player}. It's very peaceful down here, nobody wants an autograph.
+talk_aftermath_blame_self | I was looking for the crowd, {player}. {name} was on the ground beside me, and I was looking for the crowd.
+talk_aftermath_first_clear | We've won, {player}, and I've got nobody to send the photograph to. Stand here, I'll describe it to you instead.
+talk_development | {player}, may I be small for a moment? It'll be quick, I don't do it often.
+talk_relationship_hard_on | You've had {name} on the ropes all week, {player}. The bell's gone. Let them sit.
+talk_relationship_likes_me | {name} asked me to teach them the dance, {player}. Not as a joke! What do I do with somebody like that?
+talk_relationship_respect_hate | I'd like to throw {name} into the sea, {player}, and then I'd have to swim out and get them, because they'd be cold.
+talk_relationship_acting_off | {name} left food in the bowl, {player}. Nobody leaves food in the bowl unless something's sitting on their heart.
+talk_confrontation_favour | {name} eats first now, {player}, and gets the dry place by the wall. I've noticed, and I notice food very closely.
+talk_confrontation_dislike | When {name} speaks, you look at the door, {player}. I've got four sisters, I know that look.
+talk_confrontation_risks | You bet all of us on one throw, {player}! It was a fine throw! You bet all of us!
+talk_confrontation_wrong | You've judged {name} by the entrance, {player}. Wait for the fight.
+talk_confrontation_trust | Do you want me here, {player}, or do you want the arms? I've been wanted for the arms before.
+talk_confrontation_decided | You've already counted {name} out, {player}, and they're still standing there.
+talk_lands_aftermath | You've lifted that off me, {player}, and you didn't even bend your knees.
+talk_lands_development | That's a new move. Show me again, and slower.
+talk_lands_relationship | I'll make tea for {name}, then. All three glasses. If they're still sitting there at the third, we'll see.
+talk_lands_confrontation | You looked me in the eye, and you said it. Good, I can wrestle with that.
+talk_shrug_aftermath | It may be so. God may tell me in the morning.
+talk_shrug_development | I hear you, {player}, but it slides off, like a man with too much oil on.
+talk_shrug_relationship | {name} is a closed door, and I'm too wide to go through the window.
+talk_shrug_confrontation | You hold your end, and I'll hold mine. We'll call it a draw and go to eat.
+talk_stings_aftermath | You hit a man who's already down, {player}. There's no song for that.
+talk_stings_development | Ah, you've found the place under the armor. Even my uncle used to knock.
+talk_stings_relationship | {name} isn't here to answer you. Where I'm from, we stop talking then.
+talk_stings_confrontation | I'll go and pray, {player}, and I'll put you in it, and I'll be annoyed while I'm doing it.
+talk_door_closed | The arena's shut. Come back in the morning, with bread.
+talk_re_aftermath_comfort | You speak like my mother, and it's hard to stay on the floor when she speaks.
+talk_re_aftermath_honest | Yes, I dropped my left arm. He used to shout it from the beach.
+talk_re_aftermath_joke | Ha, I'll have you thrown out of my funeral, {player}!
+talk_re_aftermath_listen | You sat through three glasses, and you didn't look at the sun once.
+talk_re_aftermath_tough | There's the sandal! I missed the sandal! I'm getting up!
+talk_re_clear_comfort | It was all of us. I'll say it was all of us, and I'll say it at the front.
+talk_re_clear_honest | It was ugly in the middle, yes. In the song we'll go round that part.
+talk_re_clear_joke | They'll be singing about that one, {player}, and I'll be the one who started it.
+talk_re_clear_listen | And then he fell! And you've let me tell it twice, so now it's a legend!
+talk_re_clear_tough | One dance first, and then I'll be serious. It's a very short dance.
+talk_re_confrontation_comfort | Good, then I can eat again. I'd hardly touched my second dinner.
+talk_re_confrontation_honest | You didn't put any sugar in it. I respect that, and now I need a long sit in the dark.
+talk_re_confrontation_joke | You've slipped my hold with a joke! There's a rule against that, or there will be.
+talk_re_confrontation_listen | I shouted, and you didn't. So you've won, and I've learned something, and I don't like either.
+talk_re_confrontation_tough | It's said, and we'll shake hands on it, and yours will hurt for a while.
+talk_re_development_comfort | I'll sew that into the third pouch, next to the sand.
+talk_re_development_honest | Two years I've walked round that. You just picked it up and handed it to me.
+talk_re_development_joke | I was weeping, {player}! And now I'm weeping and laughing, and I look dreadful!
+talk_re_development_listen | I've never heard my own voice at that size before.
+talk_re_development_tough | Yes, yes, stand up straight. You've been speaking to my sisters.
+talk_re_relationship_comfort | I'll shrink a bit round {name}. It takes effort, but it can be done.
+talk_re_relationship_honest | You've drawn {name} exactly, even the eyebrows.
+talk_re_relationship_joke | If {name} hears that one, I'm hiding behind you, and it won't work.
+talk_re_relationship_listen | I needed to say it. It was that, or I'd have sung it at {name} over breakfast.
+talk_re_relationship_tough | I'm going to {name} now. Walk behind me and hum something brave.
+arc_cracks | Rosalind picks up whatever the town drops on the road, {player}, and this morning she'd got a drum on the cart. It's a sabar. It's got a goat's skin, and seven pegs, and my name's burned into the bottom, because I did it when I was fifteen and he hit me for it.
+arc_turn | He beat time for the trees, {player}. When the town got frightened on the road, he sat on the last cart and he beat them a rhythm to walk to. Nobody paid him. They didn't even know his name. They called him the old man with the bucket.
+arc_become | I beat it for them this evening, the walking one. It's not a champion's rhythm, {player}. It's for children learning to march. And every tree in that wood picked up its foot. There's never been a crowd like it, and not one of them was looking at me.
+arc_failed | Don't ask me about the drum, {player}. Ask me about my arms, I'm always happy to talk about my arms.
+alt_turn | I went out where nobody could see, and I took my shoes off in the leaves and shut my eyes. I wanted it to be sand. It was only leaves.
+alt_become | I won't dance tonight, my friends. There's no sea in this place. I hadn't known that I could hear the sea until it stopped.
+g_roast_after | That was dreadful, and I was dreadful at the front of it! Come here, all of you, I'm so proud that it's embarrassing!
+g_after_wipe_after | Is anybody hurt? No, not you, I can see you. Who's gone quiet? That's who I'm asking.
+g_toast_after | To Pape Diouf, who beat the time so that other people could walk. He was the champion. I was only the one with the arms.
+g_crew_after | I used to count how many came in behind me. Now I walk at the back, and I count you all in.
+g_quiet_line_after | There's a girl of six in Tanglefoot who has got the sabar now, in the afternoons. She's terrible, she hits it as though it owes her money. He'd have liked her so much, and he'd have made her cry by Thursday.
+g_loved_after | Thank you, my friends. Now say something nice about the cook, he's been standing there an hour.
+g_roast_alt_after | We were bad. In Dakar it'll be warm by now.
+g_after_wipe_alt_after | Get up, or don't. The ground's cold either way.
+g_toast_alt_after | To the beach at five in the morning. You wouldn't know it.
+g_crew_alt_after | You're kind to me, all of you. I'm not good company just now.
+g_quiet_line_alt_after | I tried to remember the song that they sang for me, and I've lost the third verse. It was the one with my mother in it.
+g_loved_alt_after | You're too kind. Is there another blanket?
+lately_lean | Has started asking other people how their fight went, and waits for the answer.
+lately_lean_alt | Rubs his charm band a good deal, and faces the way that he thinks the sea is.
+lately_set | Beats a slow marching time on his shield when the road's long, and stops if anyone mentions it.
+lately_set_alt | Hasn't danced since the last town, and says that his knee's sore.
+lately_done | Walks at the back now, and knows without looking who's limping.
+lately_done_alt | Keeps to his tent in the evenings with every blanket that he owns.
+lately_failed | Boasts louder than ever, and leaves the moment there's drumming.
+t_raise | Silence for the Lion! Here's a question, and it goes all the way round the circle: {topic}
+t_raise | Second glass of tea, so it's time for the good questions, my friends: {topic}
+t_react_warm | Oh, {name}, put your hand here. Feel that, you've made it jump.
+t_react_laugh | {name}, I've spilled the tea! That was the good glass!
+t_react_tease | And the crowd believes you, {name}? What does your mother say?
+t_react_same | {name}, my twin! My smaller, colder twin!
+t_ask_player | Now we'll have {player}! Everybody beat something!
+t_guess_player | {player} is going to be modest. I can't bear it, it's such a waste.
+topic_miss_most | The walk home after training, with your legs gone to string, and every woman on the street telling you that you're too thin.
+topic_first_night | In a tree. It was walking. I was sick over the side, twice, with great dignity.
+topic_worst_shift | A fight in the rainy season, in mud up to here. We couldn't find each other. We shook hands with the referee and went home.
+topic_last_meal | A piece of bread with bean paste, from the lady at the corner. She put in extra, because she'd bet on me.
+topic_useless_skill | I can balance a bucket of milk on my shoulders and dance under it. I've asked, and they don't need it here.
+topic_here_better | The people don't know who I am. I hated that for a month. Now I go and buy an onion, and it's only an onion.
+topic_kid_trouble | I wrestled my cousin's donkey for a bet. We went three rounds. The donkey took it on points.
+topic_settle_down | It should be by the sea, with a big yard, and sand in the yard, and other people's sons falling over in it from morning till night.
+
+[history laamb 0]
+open | You've never seen laamb, {player}, so I'll build it for you. There are forty thousand people. There are six drummers. And here's me, covered in milk, with a pigeon.
+opt | Why the pigeon? => To let it go! It takes your bad luck up with it. Once it came back and sat on my head, and I won that one too, but I was worried the whole time. ; 2 ; listens
+opt | I've lost track of the milk. => Good, keep hold of the pigeon. The milk will explain itself. ; 2 ; jokes
+opt | How long does the fight take? => Sometimes it's four seconds. You train for a year, you dance for three hours, and somebody blinks. ; 2 ; truth
+[history the_uncle 1]
+open | My uncle never told me that I was good, {player}, not one time. After my tenth win I asked him. I said, Uncle, am I good? And he said, you're warm. Now put on your shirt.
+opt | He must have been proud. => My aunt told me that he had all of my pictures in the wardrobe, on the inside of the door, where I wouldn't find them. ; 2 ; listens
+opt | That's cold. => It was exact! I was sweating, and there was a wind! He was the most annoying man in Senegal. ; 2 ; jokes
+opt | You wanted him to say it. => I still do. I'm the size of a house, and I still do. ; 2 ; truth
+[history the_day_after 2]
+open | Can I ask you something? Say that I win. I'm champion, there's the belt, there's the money, I buy my mother a house. And then it's the next morning, {player}, and I open my eyes. What do I do?
+opt | You'd have found something. => I hope so. I'd planned the car, and I'd planned the suit. I never got as far as breakfast. ; 2 ; truth
+opt | Train somebody else. => That's what he did. He was a champion too, when I was in my cradle, and he only told me that once. ; 2 ; listens
+opt | Sleep in, for once. => With four sisters? There's no belt big enough for that. ; 2 ; jokes
+
+[milestone friend]
+open | Come here, {player}, I've made the tea, and this is the third glass. We don't give the third glass to everybody. By the third one you're family, and you can't get out of it.
+opt | I wouldn't want to. => Good, then you should know that my family argues, and that we all sing. ; 3
+opt | It's very sweet. => It's meant to be. It's to make up for me. ; 3
+[milestone sworn]
+open | When a man swears to a wrestler, {player}, he walks in front of him with a drum. We haven't got a drum. I'm going to hit this pot, and you're going to walk, and we'll both look like fools together.
+opt | Hit it, then. => Ha, listen to that! Walk like you own the place! There, my friend, now nobody can say that you came in alone. ; 3
+opt | I'll hit the pot. You walk. => You'd beat it for me? Wait there, wait one minute, there's something in my eye, and it's big. ; 3
+[milestone reconciled]
+open | I've been making up a song about our quarrel, {player}. It's got nine verses, and in all of them I'm right, and nobody'll sing it with me.
+opt | Then let's drop it. => Gladly, it didn't even rhyme. ; 3
+opt | Give me a verse where I'm right. => You can have the ending. It's a good one, everybody eats. ; 3
+
+[settler]
+ask_subject | An announcement
+ask_body | My friend,\n\nThe Lion of Pikine has heard about your town, and he has questions. Is there sand? Is there somebody who sings? Does anybody eat alone there? If anybody does, then I'm needed, and I'll come at once.\n\nI don't ask for a palace. A room with a tall door would do, and a yard behind it, for the children to fall over in.\n\nI'm not writing because it's cold here. It's only that somebody told me it might be warmer where you are.\n\nAmadou
+yes | Then it's settled! Tell them that I'm coming, and tell them to duck!
+no_room | There's no house? Then I'll wait for one, and I'll be very noble about it. Build it with a tall door, my friend.
+move_in | They'd told everybody that a champion was coming, so there was a crowd at the gate. I'd got my dance ready. And then I saw an old man trying to carry a stove by himself, so I went and carried it, and I forgot about the dance. I did it in the evening, though, for the old man.
+home | Sit, eat, there's plenty! No, you can't refuse, it's a very old law, I've just remembered it.
+home | I've put sand in the yard. The neighbors have asked me why, and now their children are in it.
+home | It's warm in here, isn't it? I've got four stoves. Don't tell them.
+sworn_home | The drum lives by the window. Any child who can reach it is allowed to hit it, and that's why I look so tired.
+errand_any | It's done, and I carried it on one shoulder, and three people waved!
+errand_clearing | That ground's as flat as a prayer mat now. I threw the last rock very far, for the pleasure of it.
+errand_venture | A whole week on the road! I taught a village to dance, and they gave me a pig, and I gave it back.
+c_rival | {name} is on one side of the wall, and I'm on the other side, and we're both singing louder. Please, move one of us.
+c_inn | Where do people gather in this town? I've been telling my stories to a fence. We need an inn!
+c_home | I've got to go through the door sideways, my friend, and then there's the ceiling. Is there a bigger house?
+c_market | There isn't an onion in this town. I can't cook for guests without an onion. Build a market, I beg you.
+c_well | Every morning I carry water up from the river on my shoulders. It's excellent training, and I hate it. Dig a well.
+c_work | A big man with nothing to do is only a wall. Give me {building}, and I'll be useful.
+c_small | You can hear one person clap here. It's one person! I need a crowd. Bring more people.
+party_year | It's been one year! I was going to dance, and I'll dance later, there's no escaping it. But first, there's a word that we've got at home, teranga. They print it on the airplanes, and they tell the tourists that it means hospitality. It doesn't, it means that you make the bowl too big on purpose. Look at this table, my friends. Look at how much too big it is. Now move up, somebody else is coming.
+party_sworn | I used to say that I was two fights from the big one. I said it to every person here, and some of you I told twice. Then a friend helped me to bring an old man's drum home. So I'll tell you what the big one was. It was a wet evening on a bad road, and nobody was watching, and everybody walked. I'll beat it for you now. Pick up your feet.
+
+[sworn]
+{"from": "Wave 2: 'His whole quarter walks in behind him, singing his name.'",
+ "ability": {"name": "The Whole Arena Stands", "engine": "live: party crit chance and damage dealt (stat_mods on a party buff)", "effect_type": "buff", "target_type": "party", "cooldown": 14, "duration": 3, "is_instant": true, "stat_mods": {"damage_dealt_pct": 12, "crit_chance_physical": 8, "crit_chance_spell": 8},
+ "description": "Amadou beats the time, and forty thousand people get to their feet. For 3 turns every ally deals 12% more damage and has 8% more chance to land a critical hit or spell.", "cost": 40, "effect_value": 100}}
+
+[keepsake]
+{"name": "Amadou's Gris-Gris", "blurb": "A leather charm band with three small pouches and a cowrie shell. There's a verse in the first pouch, a grandmother's words in the second, and sand from the beach at Pikine in the third, so that he'd always be standing on it."}
+
+[letters]
+A gift from the Lion | My friend, I entered {dungeon}, and {dungeon} regrets it. I came out with {item}, and it's too small for my glory, so it's for you. Wear it near a window, where people can see.
+A delicate matter | Champions don't discuss money. However, this is {item}, from {dungeon}, and the soup here isn't free. I ask for half of what a stranger would pay. If your purse is sleeping, send it back, and we'll speak of the weather, which is terrible.
+A commission! | I require {item}! I say require, and I mean that I'm asking very nicely. I'll pay {pay}. My own hands are for throwing, and I've already thrown the first three that I made.
+I wept | It's here at last! I opened it in front of the whole town, and an old lady held my arm. It's beautiful work, and you should sign it larger. Take {pay}, and take a bow, wherever you're standing. I'll clap from here.
+Everybody begins on the ground | You're learning {trade}! That's very good! For my first six months my uncle only let me fall down. He said that anybody can throw, but the one who knows how to fall will still be here on Friday. I've sent {item}, and I want you to fall well.
+A new song | I've heard about {boss}! I've made up a song about it, and it's got your name in it eleven times. The children here are singing it. They've changed some of the words, and I'm sorry about the part with the goat.
+There's an empty place | I cooked for ten tonight, and we were seven. At home you'd go out into the street and find three more. I went out into the street, and there were only trees. Come, my friend. The bowl's too big without you.
+
+[quiet]
+open | There's no drum. I walked all along that beach, and they were running, all forty of them, and nobody was beating the time for them. They run very well. They don't know what's missing.
+reply | In this one I had the big fight. I saw the poster, and it was yellow, and they'd got my good side. He'd have been standing next to me, saying that I'm warm. I'm not warm here. I'm not warm at all.
+
+[unmapped]
+first | The walls dance, my friends, and they dance badly! Stay close to me, and nobody will be carried off by the furniture!
+deep | It's very far down here, and I can't hear any singing. So I'll hum. Join in, if you know it, and if you don't, then learn.
+wipe | The arena threw us out! All of us, on our backs! Good, now it's personal! On your feet, champions!
+remember | Depth {depth}, my friends! I beat a rhythm on a pipe at the bottom, and something down there beat it back. We left soon after.

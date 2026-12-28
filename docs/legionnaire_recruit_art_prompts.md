@@ -1,4 +1,6 @@
-# The Legionnaire recruits: three art sheets (28 Dec 2026, not painted yet)
+# The Legionnaire recruits: three art sheets (28 Dec 2026)
+
+**All three are painted and in the game**, cut by `tools/asset_pipeline/slice_legionnaire_recruits.py`.
 
 Six people, two for each spec. Order on every sheet: Davit, Brody, Amadou, Adnan, Vikram, Itzel.
 Kyle: "Give 6 recruits, 2 for each, make them good looking", five men and one woman, the woman "gorgeous and a cataclysm".

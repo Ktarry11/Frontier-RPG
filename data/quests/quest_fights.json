@@ -11412,6 +11412,216 @@
       "objective": "cb_de_rupture_fence",
       "where": "the fence at the Rupture",
       "callboard": true
+    },
+    "rq_davit_the_oxbow": {
+      "zone": "The Underbed",
+      "at": [
+        69,
+        37
+      ],
+      "radius": 3,
+      "level": 11,
+      "scales": true,
+      "waves": [
+        [
+          "Bedminer",
+          "Bedminer"
+        ],
+        [
+          "Bedminer",
+          "Runaway Puddle",
+          "Bedminer"
+        ],
+        [
+          "Works Guard",
+          "Bedminer",
+          "Works Guard"
+        ]
+      ],
+      "intro": "There's a lane of white stones across the mud of the Oxbow, two and two and two, and it goes right up to the last row of charges and stops. A gang from the Pumps is standing on the far side with a plunger box. They want the row blown before supper. Davit looks at the stones, and he looks at the box, and he puts his shield on his arm without hurrying.",
+      "between": [
+        "The first of them drop their picks and run, and they run down the lane, between the stones, and Davit shouts at them to keep to the left. They keep to the left, and nobody goes up.",
+        "The guards have come down from the Pumps to see what the noise is. One of them's got the plunger box under his arm. Davit walks toward him along the stones, taking everything that's thrown at him, and he doesn't look down once."
+      ],
+      "won": "Davit takes the plunger box out of the mud, unscrews two wires, and puts it in his pack. Then he kneels down by the last pair of white stones. There's a bean planted between them, with a stick beside it for when it's taller. He stays there for quite a while with his hand flat on the ground.",
+      "objective": "rq_davit_the_oxbow",
+      "where": "the last row of charges in the Oxbow",
+      "recruit": "davit_legionnaire"
+    },
+    "rq_brody_long_strand": {
+      "zone": "Darkshore North",
+      "at": [
+        64,
+        59
+      ],
+      "radius": 3,
+      "level": 16,
+      "scales": true,
+      "waves": [
+        [
+          "Shingle Crawler",
+          "Shingle Crawler"
+        ],
+        [
+          "Shingle Crawler",
+          "Moonstalker Prowler",
+          "Shingle Crawler"
+        ],
+        [
+          "Moonstalker Prowler",
+          "Shingle Crawler",
+          "Moonstalker Prowler"
+        ]
+      ],
+      "intro": "The fog's down on the Long Strand, and the one light that you can see is a driftwood fire a long way off with a small dark shape beside it. Between you and it, the shingle's moving. Eleven Newfoundlanders with oars and gaffs have walked out here behind Brody, and they've all stopped where he's stopped, and they're looking at him. Brody looks behind him to see who they're looking at. Then he puts his helmet straight, and he points.",
+      "between": [
+        "'Okay, you two on the left, stay on the left!' Brody shouts, and he sounds very surprised when they do it. From up the beach a voice comes back out of the fog. 'Shift, you donkeys! Watch the back door!'",
+        "Two cats come down off the bank with their ears flat. Brody doesn't go to them. He stands where he is, right in the middle, with his shield across the people behind him, and he lets them come to him."
+      ],
+      "won": "It's quiet, and the fog's lifted as high as your knees. There are two sticks stood up in the sand by the fire, six feet apart, and there's a very short man between them with a plank in his hands and a lobster pot on his arm. There's a ring of dead crabs all round him. Not one of them's got past the line. 'Nice of you to show up,' he says, and then his face goes, and so does Brody's.",
+      "objective": "rq_brody_long_strand",
+      "where": "a driftwood fire on the Long Strand",
+      "recruit": "brody_legionnaire"
+    },
+    "rq_amadou_high_groves": {
+      "zone": "The Wandering Wood",
+      "at": [
+        107,
+        58
+      ],
+      "radius": 3,
+      "level": 13,
+      "scales": true,
+      "waves": [
+        [
+          "Hallow Tree-Marker",
+          "Hallow Tree-Marker"
+        ],
+        [
+          "Hallow Tree-Marker",
+          "Owl, Up Too Early",
+          "Hallow Tree-Marker"
+        ],
+        [
+          "Hallow Tree-Marker",
+          "Hallow Tree-Marker",
+          "Hallow Tree-Marker"
+        ]
+      ],
+      "intro": "It's an old beech, wide and gray, and it's standing with one root lifted a little, the way that they all are. There's a mound between the roots with a bucket turned upside down on the top of it, and somebody's put fresh leaves round it. There's also a white cross on the trunk, and the paint's still wet. The timber men look round. Amadou hasn't announced himself. He takes the hammer down off his shoulder, and he doesn't say anything at all.",
+      "between": [
+        "One of them lifts his ax to the trunk. Amadou picks him up by the belt, carries him ten paces, and puts him down sitting. It's very gentle. The rest of them would've been happier if he'd shouted.",
+        "The last gang comes up through the trees with a saw as long as a cart. Amadou goes and stands in front of the mound with his back to it and his arms out. Behind him, very quietly, the beech puts down its foot."
+      ],
+      "won": "They leave the saw. Amadou scrubs the white cross off the bark with his sleeve, and it takes a long time, because he wants all of it. Then he takes off the charm band, opens the third pouch, and pours a little sand out on the mound. 'You're standing on it now, Uncle,' he says. 'And you're warm.'",
+      "objective": "rq_amadou_high_groves",
+      "where": "an old beech in the High Groves",
+      "recruit": "amadou_legionnaire"
+    },
+    "rq_adnan_dry_strand": {
+      "zone": "The Backwater",
+      "at": [
+        44,
+        200
+      ],
+      "radius": 3,
+      "level": 20,
+      "scales": true,
+      "waves": [
+        [
+          "Mudflat Murloc",
+          "Homesick Crab"
+        ],
+        [
+          "Mudflat Murloc",
+          "Mudflat Murloc",
+          "Homesick Crab"
+        ],
+        [
+          "Mudflat Murloc",
+          "Mudflat Murloc",
+          "Mudflat Murloc"
+        ]
+      ],
+      "intro": "The river leaves things here when it's done with them. The murlocs have built a sort of a shop out of it, with spoons hung up on strings, and hats, and half a cradle. In the middle, on a barrel of its own, there's a small copper pot with a long handle, and it's been polished. The biggest one's sitting beside it with a stick. He dips the stick in the pot, taps the rim three times, and it rings, and he listens to it. Adnan puts out a hand to stop you. 'Wait,' he says. 'Let him finish.'",
+      "between": [
+        "They won't be bought. Adnan's offered them his belt, a very good knife and a lesson in tinning. The big one hugs the pot to his chest and shouts for his brothers.",
+        "Adnan's stopped hitting them. He's got hold of the pot by the handle, and so has the big one, and the two of them are going round and round in the mud like a pair of old men with one umbrella."
+      ],
+      "won": "The big one lets go, and he sits down, and he looks so miserable that Adnan takes a tin cup off his own belt, taps it on a stone until it's found its note, and gives it to him. Then he turns the little pot over. There's his own mark on the bottom. Next to it, scratched in with a nail by somebody who couldn't do it properly, there's another one. It's a tulip, and it looks like an onion.",
+      "objective": "rq_adnan_dry_strand",
+      "where": "the murlocs' heap on the Dry Strand",
+      "recruit": "adnan_legionnaire"
+    },
+    "rq_vikram_small_print": {
+      "zone": "The Undelivered",
+      "at": [
+        42,
+        80
+      ],
+      "radius": 3,
+      "level": 25,
+      "scales": true,
+      "waves": [
+        [
+          "Small-Print Imp",
+          "Loose Leaf"
+        ],
+        [
+          "Small-Print Imp",
+          "Small-Print Imp",
+          "Loose Leaf"
+        ],
+        [
+          "Small-Print Imp",
+          "Small-Print Imp",
+          "Small-Print Imp"
+        ]
+      ],
+      "intro": "The terraces are covered with paper, drift on drift of it, and the imps are sorting it. They've got a pile for contracts and a pile for wills. There's a very small pile that's being kept apart, and they're passing something from it hand to hand and laughing. It's six seed receipts, pinned together at the corner. One of them holds the last page up and reads it out in a silly deep voice. Vikram's gone completely still. Then he picks up a stone, and he weighs it, and for once he doesn't tell you how far it is.",
+      "between": [
+        "The imp drops the pages and the wind has them. Vikram's running before they've left the ground. He doesn't throw anything. He jumps, and he takes two of them out of the air, and he tucks them inside his breastplate.",
+        "He's got five, and he's counting them again. The last one's stuck to the top of the terrace, and there's a row of imps sitting along the edge of it, swinging their feet. 'Not that one,' Vikram says. 'You can keep the rest of the valley. Not that one.'"
+      ],
+      "won": "He's got all six. He squares them up, and he pins them at the corner where they were pinned before, and he looks at the top one for about as long as it takes to read a word. It's his own name, spelled the way that only one person spells it. He folds it away. 'It's a bit dark for reading,' he says. It's the middle of the afternoon.",
+      "objective": "rq_vikram_small_print",
+      "where": "the imps' pile in the Small Print",
+      "recruit": "vikram_legionnaire"
+    },
+    "rq_itzel_cutters_row": {
+      "zone": "Arrebol",
+      "at": [
+        152,
+        84
+      ],
+      "radius": 3,
+      "level": 23,
+      "scales": true,
+      "waves": [
+        [
+          "Ashlar Carter",
+          "Ashlar Carter"
+        ],
+        [
+          "Ashlar Carter",
+          "Last Week's Dust",
+          "Ashlar Carter"
+        ],
+        [
+          "Ashlar Carter",
+          "Ashlar Carter",
+          "Ashlar Carter"
+        ]
+      ],
+      "intro": "It's still dark on Cutter's Row, and somebody's calling a roll. It's a young man's voice, up in the top cut, and it's answered one at a time by tired people. The carters at the gate have a ledger as thick as a doorstep, and they'd like to know what your business is. Itzel's smiling at them. It isn't the nice one. She's got her hand out to the side, palm up, and there's a piece of rock turning over above it, and it's beginning to glow.",
+      "between": [
+        "The rock comes down on the ledger, and it goes up like a haystack. 'Oh, no,' Itzel says to the carter. 'Was that the only copy?' Up in the cut, the roll call's stopped in the middle of a name.",
+        "The rest of them have come up from the sheds with their hammers. Itzel moves back until she's standing right across the path to the top cut. She's put herself at the back of the line, before there's even a line there."
+      ],
+      "won": "The last of them goes off down the road without his cart. It's getting light. A lamp comes round the corner of the top cut, and then another one behind it, and Itzel's put her hand over her mouth. Her lips are moving. You can see it when she gets to nine. There's a tenth lamp, and he's carrying somebody's bag. And then there's something low and yellow and very fat, coming down the hill faster than it can manage.",
+      "objective": "rq_itzel_cutters_row",
+      "where": "the gate on Cutter's Row",
+      "recruit": "itzel_legionnaire"
     }
   }
 }

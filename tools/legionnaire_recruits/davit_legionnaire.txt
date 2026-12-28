@@ -1,0 +1,390 @@
+[voice]
+# Davit Sargsyan: voice sheet
+
+From his record (tools/writing/legionnaire_recruits.py) and the lines in tools/legionnaire_recruits/. The Underbed, on the
+west side of Keel-Up by Rigger Sprock, clearing the Venture Company's blasting charges. Profile:
+docs/recruits/davit_sargsyan.md.
+
+- **Rhythm:** unhurried and exact, like a man who's explaining where to put your feet. He finishes his sentences. The jokes are
+  very dry and arrive with no warning, and he doesn't smile until you do. Not Tarek (a tired, gentle engineer) or Bashir (a
+  stonemason, spare and grave): Davit is precise, calm and quietly mischievous.
+- **Words, across his whole life:**
+  - The field: the lane, the red stakes, the detector's tone, the prodder at thirty degrees, the visor, lying on his belly,
+    a square meter an hour. About a third.
+  - Goris: the stone houses, the caves over the town, apricots drying on the roof, lavash out of the tonir, fog in the gorge,
+    mulberry vodka, the road to Tatev.
+  - His people: Anahit, his little sister, who farms and argues; their mother, Hasmik; Old Vazgen, who trained him and gave
+    him the cap.
+  - "Jan" after a name when he's fond of somebody. ASCII only. Never phonetic dialect.
+- **Humor:** dry, dark, very quiet.
+- **To a group:** "my friends", "everybody".
+- **Never:** runs; steps where he hasn't looked; tells a war story to impress anybody.
+- **Instead of talking:** walks the ground round the camp, slowly, putting in little flags.
+- **Arc: let_go** (he learns that not every step has to be checked, and Anahit's found). **Alt: burnout** (he clears the river
+  alone, a square at a time, and doesn't sleep).
+- **With the five:** an ordinary recruit, nothing special.
+
+[traits]
+{"talk": "quiet", "humour": "dry", "manner": "gentle", "pace": "careful", "is": ["patient", "outdoors", "worker"],
+ "likes": ["patient", "careful", "honest"], "dislikes": ["reckless", "loud"], "tags": ["stone", "mountains", "growing"],
+ "warm_to": ["bashir_witchhunter", "tarek_templar", "giorgi_primalist"], "wary_of": ["renata_rogue"], "spar": ["osvaldo_warlock"]}
+
+[bond]
+{"home": "The Underbed", "dials": {"warmth": 1.0, "nerve": 1.6, "pride": 0.9, "restless": 0.8},
+ "likes": ["quest", "full_party"], "dislikes": ["quest_abandoned", "grinding"]}
+
+[arc]
+{"shape": "let_go", "alt": "burnout"}
+
+[stages]
+stranger | Please stop there, and put your foot back exactly where it was. That's much better. I'm Davit, and now that you're not going to explode, it's a pleasure.
+acquaintance | At home I cleared landmines. You lie on your belly with a steel rod, and you ask the ground a question every two centimeters. On a good day I did one square meter an hour, and at the end of a year there was a field, and somebody planted wheat in it.
+companion | My stake was in my hand when it happened. I had one square left in the lane, the light came up out of the grass, and I thought that I'd finally made a mistake. I remember being embarrassed. Then I was lying on the bottom of a river with the fish going by overhead.
+friend | My sister was at the edge of that field, behind the tape, with my lunch. Anahit is thirty, she farms, and she's never waited behind a tape in her life without complaining. I tell myself that she was standing on ground I'd already cleared.
+sworn | We have a rule. The man who clears a path walks it first, in front of everybody, so that they know he believes in his own work. From now on I'll walk in front of you.
+
+[moment the_cap friend talk]
+prompt | He's got a faded green cap in his lap with a tiny red flag pinned to it, and he's straightening the flag with one fingertip.
+opt | Whose cap was it? => It was Old Vazgen's. He trained me, and he did thirty-one years with all of his fingers. When he retired he put it on my head and said that it was lucky. Then he told me there's no such thing as luck, and to keep my chin down. ; 12
+opt | It's a good color on you. => It's a terrible color. It's the color of a field that you shouldn't walk in. Thank you, though, I'll tell Vazgen. ; 2
+[moment first_wipe any wipe]
+prompt | He sits up slowly after the wipe and looks at the ground all round him before he lets anybody else move.
+line | Nobody stand up yet. Move your fingers first, then your toes, and tell me the number.
+opt | Ten and ten, Davit. => Then we're richer than some of my teachers. Up, slowly, and we'll look at where we put our feet. ; 8 ; 4
+opt | Can we just go? => We can go when I've counted, and I count at the speed that I count. ; 2 ; 2
+
+[w2lines]
+bored_warning | This ground is clean, my friends. I've checked it twice, and now I'm only admiring it.
+leaving_good | The work's done, and everybody has their feet. I'm going back to Keel-Up, because the riverbed won't clear itself.
+leaving_bored | There's nothing left to find here, and a man like me gets careless when there's nothing to find. I'll be at Keel-Up.
+after_wipe | Count your fingers, everybody. Then we'll find the step that did it.
+wipe_warning | Twice now we've gone down in the same lane. In my trade you stop after the second one, and you look at the map.
+wipe_leave | Three times is enough. I've been to that funeral, and I won't walk anybody to another one. I'm going home for a while.
+zone_warning | I don't know this ground, and neither do you. Everything here is bigger than what we brought.
+zone_leave | No, my friends. A brave man can walk into a field like this one, and that's the whole trouble with it. Come back with me.
+gear_refuse | Thank you, but I can't lie down flat in that, and one day I'll need to.
+gear_taken | Take it, please. The best kit that I ever had was a plastic visor and a stubborn teacher.
+gear_short | I've got a hole here, just over the heart, and it's making me thoughtful.
+gear_upgrade | This is honest steel. Whoever made it expected somebody to be hit in it.
+back | You came back by the same path, and that's sensible. I'm ready when you are.
+send_word | Davit has sent word from Keel-Up. He's finished the row that he was on, and he's got his boots laced.
+walkout_talk | I left, and I shouldn't leave without telling you why. When a team stops listening to the man at the front, somebody gets hurt. I was afraid it would be you.
+neglect | It's been long enough for me to clear forty meters by myself. I'd have liked some company for the other forty.
+asked_to_stay | One more lane together, then, and after that Sprock will need me for his charges.
+on_break | Davit is clearing the riverbed outside Keel-Up, one square at a time. He'll be free again in a few days.
+mail_yes | The post came down through the hole in the river, and it was dry, which impressed me. I'll be in {town} before the new moon, and I'll walk on the path.
+mail_later | I'm needed here, my friend. I've got four charges marked and one that ticks. Ask me again when it doesn't.
+mail_see_me | I'd rather say this to your face. Come to Keel-Up, and please use the steps.
+quest_abandoned | Did we leave it half cleared? A field that's half cleared is worse than one that nobody's touched, because people trust it.
+
+[banter]
+town_arrive open | Cobblestones at last. Do you know how relaxing it's going to be to walk on something that somebody has already walked on?
+town_arrive reply | Give me ten minutes with my boots off, and I'll be nearly pleasant.
+dungeon_clear open | That's the last of it. If I had a stake left, I'd paint it white and put it in the door.
+boss_down reply | He's down, and he went off all at once, the way that the big ones do.
+close_call open | Flat on the ground, everybody, now!
+zone_arrive open | This is new ground, my friends. Walk where I walk, and look at the pretty hills later.
+
+[w3lines]
+meet | Davit Sargsyan, from Goris, in the south of Armenia. I cleared mines, so if I stare at your feet, it's a kindness.
+meet_neighbour | We're neighbors, then. I've walked all round your tent already. You're quite safe.
+ask_home | What was your street made of? Was it stone, or wood, or one of those places with a lot of glass?
+ask_work | What did they pay you for, before? I'd guess that you were careful at it.
+answer_home | A town in a gorge, with stone houses and older caves above them. In October every roof is orange with apricots, and you can't hear yourself think for wasps.
+answer_work | I found things that somebody had buried and forgotten, and I took them out before a child did. It's gardening, more or less.
+chat_food | Lavash out of the oven in the ground, with cheese and tarragon and a whole tomato. My mother would slap it on the wall with her bare arm and never burn a hair.
+chat_sleep | I sleep on my stomach. My wife left me over it, or so she said. There was a longer list.
+chat_missing | Fog coming up the gorge in the morning, so that only the church is left. You'd think that the town had been cleared.
+chat_here | There I was, lying in river mud with my arms out in front of me, exactly the way I'd been lying in the grass. For a minute I just carried on working.
+tease_quiet | {name} hasn't spoken since breakfast. In a minefield I'd have been calling out a name by now.
+tease_talker | {name} could talk a fuse into going off early, just to have some peace.
+tease_careful | {name} looks before every step, and I'm nearly in tears over here.
+tease_bold | If {name} had worked for me, I'd have had a very short time to enjoy it.
+tease_any | {name} walks like a man carrying a wardrobe downstairs. I say it with love.
+tease_back | You're not wrong, {name}. My sister says it with more swearing.
+take_it_kindly | It's a fair hit, {name}, and I've been hit by experts.
+bristle | Don't make a joke about the field, {name}. Choose something else, and I'll laugh at it.
+needle_quiet | Say it out loud, please. I've spent my life near things that gave no warning.
+needle_talker | If you'd stop for one breath, I could hear whether anything's coming.
+needle_careful | I'm a careful man, and even I'm waiting for you.
+needle_bold | You ran, and I've buried two men who ran, so forgive me if I don't clap.
+needle_any | You're standing on my last nerve, and I'd like you to step off it slowly.
+bite_back | I'm slow, yes. Show me the people you got killed by being quick, and then tell me again.
+hurt | I'll walk round the camp for a while. I don't need anybody with me.
+laugh_off | Worse things have been thrown at me, and some of them had pins in.
+apologise | My voice went up, and it shouldn't have. That's how people get frightened, and frightened people move. Forgive me for it.
+double_down | You'd get it from me twice, and just as loudly. Your foot was already coming down.
+confide | {name}, can I tell you something? Anahit asked me to eat with her first, before I did the last square. I said that I'd be ten minutes.
+listen | Come and lie down, {name}. I'm very good at lying still and saying nothing. It's practically my degree.
+look_out | {name}, don't move your left foot!
+accept | I'm grateful, {name}. My hands are steady, it's only the rest of me.
+deflect | That's nothing, {name} jan. I've still got the full set of everything.
+check_in | You've been staring at one spot on the floor, {name}, and I know what that usually means. What did you find?
+blame | Somebody stepped off the path, and we all paid for it. I'm not angry, I'm counting.
+thank | My collar's torn, and that's your doing. I've had that done once before, and I still send him apricots.
+brush_off | You were in the way of something, so I moved you. It's only habit.
+worry | Look at my hand, {name}, and not at the blood. Breathe in while it opens, and out while it closes. That's it exactly.
+handed_down | It's too fine for a man who works lying down. You have it.
+hand_fine | Take it, and I'll wait for the next one. I'm known for waiting.
+hand_sulk | Of course, give it away. I'll sew another patch on the patch.
+turn_friendly | You put your cup down softly, {name}. I noticed that. We'll get on.
+turn_friends | You can walk behind me, {name}, and you can walk in front, and there are about four people like that.
+turn_grating | We're each other's bad weather, you and I. I'll still tell you where to step.
+turn_rivals | I'll never shake your hand, and I'll never let you die either. You can be annoyed about both.
+make_up | I've been carrying this about for days, and it's a stupid thing to carry. There's mulberry vodka, so sit down.
+defend | You can stop there. I saw {name}, and I saw where they were standing when it went wrong, and it was in front of you.
+friend_left | {name}'s place on the path is empty. I keep leaving the gap.
+friend_back | So it's you, {name}. Did you wipe your feet? Then come here.
+common_stone | You touched that wall before you leaned on it. What did you build, or what did you break?
+common_mountains | You don't look down, and you don't look up either, so you were born on a slope. Whose mountains were they?
+common_growing | There's soil under your nails, and it isn't from here. What did you grow?
+
+[group]
+g_roast | If that had been a real field, my friends, I'd be writing eleven letters tonight.
+g_roast | A goat did better than that once. She got through the whole lane, and then she ate my map.
+g_fire_back | Vazgen once told me I had the hands of a surgeon and the brain of the patient. You'll need to try harder.
+g_fire_back | Take your time and find a better one. I don't leave, it's my whole character.
+g_pile_on | Yes, and they've forgotten the part with the bucket.
+g_pile_on | Go on, I'll hold the lantern so that everybody can see their face.
+g_peacemake | Both of you take one step backward, slowly, in your own footprints. There, nobody's lost a leg.
+g_take_side | {name} looked first and spoke afterward. I'm standing over there.
+g_left_out | I'll take the end of the log, then, where it's quiet. Somebody save me some bread.
+g_include | {name}, there's a flat stone next to mine, and I've checked it. Come and sit.
+g_bad_plan | There's a hole in the middle of that, and it's where our feet go.
+g_plan_yes | It's slow, it's dull, and everybody comes home. I love it.
+g_plan_no | You can't cross that in a hurry, and you've planned it in a hurry. I'll sit here until it's better.
+g_hype | Did you see that? I nearly raised my voice!
+g_toast | At home a toast has to be long, so forgive me. To the ones who walked in front, and to the ones who came along behind and planted something.
+g_cheers | Kenatsd to all of you! It means your life, and I'm drinking to all of them.
+g_quiet_line | When a field's finished, the whole team walks across it in a line, arm in arm, up and down. The village watches. Then some grandmother comes out with a tray, and that's the end of the war, in that one field.
+g_after_wipe | Lie still and listen to me. We'll do hands, then feet, and the mistake can wait its turn.
+g_crew | I've worked with teams for twelve years, and I trusted them because I'd trained them. I didn't train any of you, so this is a bit of a miracle.
+g_exasperated | My mother had a word for this. She had several, and she used them all on the goat.
+g_love_sharp | {name} sees the wire before I do. It's insulting, and I'm so glad.
+g_love_kind | {name} carried somebody's pack today and thought I wasn't looking. I'm always looking.
+g_love_funny | I was face down in the mud, and {name} had me giggling. It's a dangerous gift.
+g_love_brave | {name} goes first and shakes afterward. That's the right order.
+g_love_steady | Put {name} beside a ticking box and they'd ask it the time.
+g_love_clever | {name} worked out the lock while I was still being suspicious of the door.
+g_love_honest | {name} told me I was wrong, and exactly where, and exactly how much. It was like a good map.
+g_love_quiet | {name} and I shared an hour today and spent four words. I'd call that a feast.
+g_love_fierce | {name} hits things as though they'd insulted the bread.
+g_love_warm | When {name} comes to the fire, people move closer to it. I've been timing it.
+g_loved | You've left me nowhere to look, and looking is the only thing I'm good at.
+g_loved | Enough, my friends. I'll have to say something back, and it'll take me until Thursday.
+g_hate_sharp | {name} says a thing to see where it'll go off. I spent my life picking those up.
+g_hate_kind | {name} gives and gives, and then there's nothing in the bag when the road turns bad.
+g_hate_funny | {name} jokes while I'm listening for the click. One day I'll miss it.
+g_hate_brave | {name} thinks the ground respects courage. The ground has no opinion.
+g_hate_steady | {name} has been considering the matter since noon. The matter has moved on.
+g_hate_clever | {name} knows everything about everything, except where that wire goes.
+g_hate_honest | {name} throws the truth like a stone at a window, and then admires the hole.
+g_hate_quiet | {name} saw the danger and kept it to themselves. In my work that's how we lose people.
+g_hate_fierce | {name} fights as if nobody's standing next to them, and it's usually me.
+g_hate_warm | {name} hugged me from behind while I had a blade in my hand. I'd like a small bell put on them.
+g_respect | You and I aren't friends, {name}, and it doesn't matter. I'd follow your footprints.
+g_call_out | You left the path, {name}, and somebody went after you. Look at their arm, and then look at me.
+g_stung | That one went in under the plate, {name}.
+g_concede | The lane was clear, {name} said so, and I made everybody wait an hour. I was wrong, and your supper paid for it.
+g_nod | That was clean work, {name}.
+g_callback_save | {name} caught my belt when the floor went. I say goodnight to that belt.
+g_callback_clutch | {name} stood there alone, with all of us on the ground, and didn't step back. I'd put up a stone for that.
+g_callback_callout | {name} told me I hide behind being careful. I didn't sleep, and in the morning it was still true.
+g_former_rivals | {name} and I used to walk on opposite sides of the road. Now we argue about which side is better.
+g_changed | I sat down today without checking the grass. Nobody noticed, and I nearly told you all myself.
+g_unguarded | The first mine I ever lifted was behind a school. I was twenty-two. I went home, and I ate an entire cake, and I didn't tell anybody why.
+g_unguarded | People ask how many I found. They don't ask about the ones who came before me and found them the other way. I know those names, and there are nine.
+g_clipped | Watch your step, please. I'm short of words today.
+g_noticed_open | Davit walked across the grass to the fire tonight. He didn't go round by the path, he just walked.
+arg_ask | There are two roads here, {player}, and I've got feelings about both. Which one is it?
+arg_ask | You decide, {player}. I'll only say which of them has a hole in it.
+arg_backed_me | Thank you, {player}. It'll take longer, and you'll be bored, and you'll be alive.
+arg_backed_them | It's their way, then. Let me go in front of them, {player}, that's all I ask.
+arg_stayed_out | You stepped round that very neatly, {player}. I know good footwork when I see it.
+arg_always_their_side | That's four times you've chosen {name}, {player}. I count things, it's a sickness.
+arg_wallflower | If it's left to me, we'll take the slow one, and you can all be cross with me together.
+arg_reject | No, {player}, I'll walk into nearly anything beside you, and I won't walk into that.
+arg_grumble | We'll do it the quick way, and I'll be in front with my teeth together.
+arg_settled | It's decided, so let's put it down and pick up our packs.
+seen_listens | {player} asks the quietest person last, and then waits. Vazgen used to do that.
+seen_truth | {player} tells you how deep the water's got before you step in it.
+seen_jokes | {player} made a frightened boy laugh today. I've seen medicine that did less.
+seen_stays_out | {player} lets a quarrel burn down by itself. Sometimes there's a house next to it.
+seen_biased | {player} has a favorite. We've all been too well raised to say so, and now I've said so.
+seen_harsh | {player} is hard on tired people. A tired man puts his foot anywhere.
+seed_right | You chose well back there, {player}. I walked it again in my head, and I couldn't fault it.
+seed_remember | Something you said this morning has been sitting with me, {player}, like a stone in a boot, only pleasant.
+seed_wrong | That was the wrong choice, {player}. Nobody died of it, so we can talk about it kindly.
+talk_aftermath_near_death | I had the thought again, {player}, the embarrassed one. I looked up and thought that I'd left a mess for somebody.
+talk_aftermath_wipe | Help me draw it in the dirt, {player}. This is us, and that's the thing, and this is where I should have shouted.
+talk_aftermath_blame_self | I was in front, {player}, and I said that it was clear. {name} believed me.
+talk_aftermath_first_clear | It's finished, {player}. Would you walk across it with me? It's silly, but it's how we end things.
+talk_development | Have you got a quiet minute, {player}? It isn't about the ground, for once.
+talk_relationship_hard_on | You've been putting a lot of weight on {name}, {player}. I'd let up before something gives.
+talk_relationship_likes_me | {name} has started walking in my footprints, {player}. They think I haven't seen. What do I do about that?
+talk_relationship_respect_hate | {name} is a stone in both my boots, {player}, and I checked their tent for snakes last night. Don't tell them.
+talk_relationship_acting_off | {name} laughed at the wrong place today, {player}. It's small, but small things are my whole living.
+talk_confrontation_favour | The good boots went to {name}, and so did the good blanket, {player}. Everybody can count to two.
+talk_confrontation_dislike | You stiffen when {name} comes in, {player}. If I can see it, they can feel it.
+talk_confrontation_risks | You ran in there, {player}. You ran, and I had to run after you, and I hate running.
+talk_confrontation_wrong | You're reading {name} off an old map, {player}. I've watched where they put their feet.
+talk_confrontation_trust | When I say stop, will you stop, {player}? Don't ask me why first, just stop. I need to know that.
+talk_confrontation_decided | You've drawn your line round {name} already, {player}. I'd have used a pencil.
+talk_lands_aftermath | That helps, {player}. I'd dug myself quite a deep hole, and you've handed me a ladder.
+talk_lands_development | I hadn't looked at it from there. Give me a day to walk round it.
+talk_lands_relationship | You're right about {name}, I think. I'll bring them some bread and see.
+talk_lands_confrontation | You've said it straight, so I'll take it straight.
+talk_shrug_aftermath | Perhaps, {player}, it'll look smaller in the morning, or it won't.
+talk_shrug_development | I haven't got a place for that yet. I'll put a flag by it.
+talk_shrug_relationship | {name} is a big field, and I've only done one corner.
+talk_shrug_confrontation | We see it differently, and we've both got eyes. That'll do for tonight.
+talk_stings_aftermath | That was a heavy thing to put on a man who's sitting down, {player}.
+talk_stings_development | You've found the sore place. Well done, now take your thumb off it.
+talk_stings_relationship | You're not being fair to {name}, and I'd sooner be quiet than hear more of it.
+talk_stings_confrontation | The camp needs walking round, {player}. Don't come with me this time.
+talk_door_closed | The lane's closed tonight. Try me tomorrow.
+talk_re_aftermath_comfort | You're kind, {player}. I'll be all right when I've counted my toes again.
+talk_re_aftermath_honest | Yes, that was the mistake, right there. I'd rather know its address.
+talk_re_aftermath_joke | That's a dreadful joke, and it's exactly the kind that we told in the truck.
+talk_re_aftermath_listen | You let me go all the way round it and come back. That was good of you.
+talk_re_aftermath_tough | Up, then, the ground doesn't get any clearer from down here.
+talk_re_clear_comfort | It was a fine day's work, and nobody will ever trip on it.
+talk_re_clear_honest | We were careful for most of it. The rest I'll be dreaming about.
+talk_re_clear_joke | I'll put it on my gravestone. Not soon, please.
+talk_re_clear_listen | I've used up a week of words just then. It must be the air down here.
+talk_re_clear_tough | Yes, yes, boots on. I was enjoying it for one minute.
+talk_re_confrontation_comfort | Then we're all right, you and I, and I can put my shoulders down.
+talk_re_confrontation_honest | Good, that's a clean answer. I can work with one of those.
+talk_re_confrontation_joke | You joked your way out of that one like a cat. You get one of those a year.
+talk_re_confrontation_listen | You didn't interrupt, and I know what that cost you.
+talk_re_confrontation_tough | It's said, and it's finished, and there's still soup.
+talk_re_development_comfort | I'll keep that, {player}, in the cap, behind the flag.
+talk_re_development_honest | My sister would have told me the same, with a wooden spoon.
+talk_re_development_joke | You're a terrible priest, {player}, and I feel better.
+talk_re_development_listen | That came up out of the ground by itself. I wasn't even digging.
+talk_re_development_tough | Fine, I'll take the step. You can stop pushing me.
+talk_re_relationship_comfort | I'll be gentler with {name}. All week I've prodded them at thirty degrees.
+talk_re_relationship_honest | That's {name} exactly, down to the boots.
+talk_re_relationship_joke | If you tell {name} that I laughed, I'll deny it with a straight face, and I've got a very straight face.
+talk_re_relationship_listen | Thank you for hearing it. It's better said to you than carried round {name} all week.
+talk_re_relationship_tough | I'm off to find {name} now, before I find a reason to check the fence.
+arc_cracks | Somebody's marked the charges in the Oxbow before me, {player}. It's done with white stones in twos, and a rag on a stick. I only ever taught one person to do it like that, and she only learned it to annoy me.
+arc_turn | Sprock's seen her, {player}. She's small, she's got mud to the elbow, and she shouted at the foreman until he took his hat off. I went and looked at a boat for a while.
+arc_become | She's got a garden, {player}. It's under the leak, where the light comes through, and there are beans in it. I walked straight across to her. I didn't look down until I was halfway there.
+arc_failed | I'd rather not speak about my sister, {player}. Ask me about something underground.
+alt_turn | I did fourteen hours in the mud today. If I lie down I can hear the detector, so I don't lie down.
+alt_become | You'll have to go on without me for a while. There's a river to do, and it's one square at a time, and there's nobody else.
+g_roast_after | That was a catastrophe, and I ran for some of it, and I'd do it again tomorrow.
+g_after_wipe_after | Is everybody breathing? Good, then the rest of it is only bruises, and Anahit has a cream for those.
+g_toast_after | To the man in front and the sister behind him, who was right about lunch.
+g_crew_after | You're my line across the field now, all of you, arm in arm. I don't know when that happened.
+g_quiet_line_after | Anahit planted wheat in the place where I found the last charge. She says that it's a terrible spot and it'll never take. She goes and looks at it four times a day.
+g_loved_after | Thank you for that. There, I said it straight away. My sister's been making me practice.
+g_roast_alt_after | It was sloppy. We'd have been dead at home.
+g_after_wipe_alt_after | Get up, I've got work to do in the morning.
+g_toast_alt_after | To the next square, I suppose.
+g_crew_alt_after | You're good people. Don't wait for me at supper.
+g_quiet_line_alt_after | I counted what's left of the riverbed last night. At one square an hour it's nineteen years.
+g_loved_alt_after | Yes, thank you. Would you move your foot? There's one just there.
+lately_lean | Walks on the grass now and then, and doesn't always look first.
+lately_lean_alt | Comes in after dark with mud up to his chest, and goes out again before anyone's awake.
+lately_set | Goes to eat with his sister on Sundays, and is told off for being late.
+lately_set_alt | Has stopped putting flags in. He says that he remembers where they are.
+lately_done | Ran the last ten steps to supper, and looked very surprised about it.
+lately_done_alt | Sleeps sitting up out on the riverbed, with the rod across his knees.
+lately_failed | Won't talk about his family, and checks the same ground three times.
+t_raise | Here's something for everybody, and there aren't any wrong answers, only long ones: {topic}
+t_raise | Put your spoons down for a minute, my friends, because this one's worth it: {topic}
+t_react_warm | That one's worth having, {name}. Keep it somewhere dry.
+t_react_laugh | {name}, I've breathed soup. I hope that you're proud.
+t_react_tease | I don't believe a word of it, {name}, and I want to hear it twice more.
+t_react_same | That's mine, {name}! I was about to say that, and now I look like a thief.
+t_ask_player | We'll have yours now, {player}, and slowly. I'm famous for slowly.
+t_guess_player | {player}'s about to be very brief, and tell it to the fire. Now watch them.
+topic_miss_most | The apricots on the roof, and my mother with a long stick, fighting off the entire bird population of Armenia.
+topic_first_night | In the wheelhouse of an upside-down ferry, in a bunk that was bolted to the ceiling. I got up to check under it, and there wasn't any under.
+topic_worst_shift | Nine hours on one square, in February, because the thing had another thing beneath it. When I'd finished I couldn't feel my face, and Vazgen fed me soup like a baby.
+topic_last_meal | A tomato, at six in the morning, standing up. The good lunch was behind the tape, with my sister.
+topic_useless_skill | I can tell eleven kinds of rusty metal apart by the sound they make on a stick. You'd think that somebody here would need it.
+topic_here_better | Nobody's buried anything in most of this. You can walk for a whole day, and it's only grass. I still can't get over it.
+topic_kid_trouble | Anahit and I sold tickets to the caves over our town. They weren't our caves. We'd made eleven thousand dram before the priest bought one.
+topic_settle_down | A stone house with a flat roof, and a field that I haven't checked, with somebody else's children running about in it.
+
+[history the_last_square 0]
+open | People think that the job's about explosions, {player}. In twelve years I heard three. Mostly it's about grass, and your own breathing, and being bored in exactly the right way.
+opt | How do you stay calm? => You make the world very small. It's one meter by one meter, and it's got you in it, and there's nothing outside. The trick is getting back out of it at suppertime. ; 2 ; listens
+opt | I'd have been terrible at it. => You would, yes. You tap your foot. You'd have been in charge of the van. ; 2 ; jokes
+opt | You could have died any day. => So could the farmer, and nobody gave him a visor. ; 2 ; truth
+[history old_vazgen 1]
+open | Vazgen used to test us, {player}. He'd hide a teaspoon in a football field, and you didn't get your tea until you'd found it.
+opt | Did you ever find it? => Every time but one. That time he'd kept it in his pocket, and he let us look for six hours. He said that some days there's nothing there, and you still have to look. ; 2 ; listens
+opt | He sounds awful. => He was awful. I cried when he retired, and he told me that my chin was up. ; 2 ; jokes
+opt | You talk about him as if he's gone. => He'd be seventy-one. He wasn't standing anywhere near me. I don't know, so I leave him in the present, where he can shout at me. ; 2 ; truth
+[history the_tape 2]
+open | I told you that my sister was behind the tape, {player}. There's a bit that I leave out. She'd called me, and I'd held up one hand without turning round. It means wait.
+opt | She'd have understood. => She'd have made a gesture of her own, believe me. I just wish I'd seen it. ; 2 ; jokes
+opt | You were working. => I was finishing. There's a difference, and I've measured it since. ; 2 ; truth
+opt | What would you do now? => Stand up, leave the stake where it was, and eat lunch. The square would still have been there. ; 2 ; listens
+
+[milestone friend]
+open | I've noticed something, {player}. For a week now I've been walking behind you and not looking down. I can't tell whether it's friendship or carelessness.
+opt | It can be both. => Then I'll be careful about it. That's my idea of a joke, by the way. ; 3
+opt | It's friendship, Davit. => Yes, I was afraid of that. Well, it's done now. Have some bread. ; 3
+[milestone sworn]
+open | Give me your hand, {player}. Vazgen did this with me, so I'm doing it with you. I'm counting your fingers, and I expect to find the same number every time we meet.
+opt | I'll look after them. => All ten, please. I'm not a greedy man, but I'm strict. ; 3
+opt | And who counts yours? => You do, from today. It's a serious job, and it's got no pension. ; 3
+[milestone reconciled]
+open | I've gone over our quarrel a square at a time, {player}, and I found the thing that set it off. It was very small, and I think that I was the one who buried it.
+opt | Then let's dig it up. => It's up, and it's harmless. Look at it, it's hardly the size of a coin. ; 3
+opt | I buried one too. => Then we've each found the other's, and I can stop walking round you. ; 3
+
+[settler]
+ask_subject | About the ground
+ask_body | Dear friend,\n\nI'm told that you've started a town past the edge of the maps, and that nobody's checked underneath it. I can't sleep for thinking about that.\n\nGive me a corner with some sun, and I'll walk every meter of the place before anybody's children do. My sister would like to know what your soil's like. She says that it'll be bad, and she's looking forward to it.\n\nCome and tell me yes or no, and please stay on the path.\n\nDavit
+yes | Good, I'll start at the gate and work inward, and I'll try not to put a flag in anybody's kitchen.
+no_room | I understand, a house has to stand somewhere. Build one, and ask me again, and I'll wait, since it's what I'm best at.
+move_in | It took me nine days to walk the whole town with a rod, and I found a boot, a spoon and a very old cat. The cat's mine now. Then I took down my flags, and I went and sat in the grass in the middle of it all.
+home | Come in across the grass, you don't need the path. I put the path there out of habit.
+home | Anahit's sent beans. There are always beans. Take some home, I'm begging you.
+home | I'm drying apricots on the roof, and I've declared war on the birds, and they're winning.
+sworn_home | Vazgen's cap hangs on a nail by the door now. I only take it down to dust it, and I tell it how the garden's doing.
+errand_any | I'm back, and so is everything I went out with, including the toes.
+errand_clearing | It's clear, and I walked across it myself, twice, with my arms out.
+errand_venture | That was a long way round, and I liked it. I brought you a stone. It's only a stone, I checked.
+c_rival | {name} lives too near me, and it makes me hold my breath. Could one of us have a house on the other side?
+c_inn | There's nowhere to sit with a glass and complain. In Goris that's four hours of every day. Build an inn.
+c_home | It's a good cabin, but I've got apricots, a cat and a sister who visits. I need a bigger one.
+c_market | I've eaten beans for eleven days. Build a market stall, please, and let there be a tomato on it.
+c_well | We're carrying water up a hill in this town, and I've had enough of rivers. Dig a well.
+c_work | The ground's clear, the fence is straight, and I've started checking the ceiling. Build {building}, and give me a job.
+c_small | It's a fine town, but I know everybody's footsteps by now. Bring me somebody new to listen to.
+party_year | A year ago I walked round this place with a stick, looking for whatever was going to hurt us. I found a spoon. I've thought about that all year. I spent half of my life asking the ground what it was hiding, and here it was only hiding a spoon. So this is to dull ground, my friends. May it stay very, very dull.
+party_sworn | When you finish a field, you all walk over it in a line, arm in arm, so that everybody can see it's safe. I'd like to do that now. It'll look ridiculous, and we've all been drinking. Come on, stand up, hold on to each other. We'll go from the well to the gate, and nobody's allowed to look down.
+
+[sworn]
+{"from": "Record: 'at the end of a year there was a field, and somebody planted wheat in it' / Wave 2: 'I'll walk in front of you'",
+ "ability": {"name": "The Whole Valley Walks Home", "engine": "live: party cc_immune and damage taken reductions (as Kit's Bring Her Up Slow)", "effect_type": "buff", "target_type": "party", "cooldown": 14, "duration": 3, "is_instant": true, "stat_mods": {"cc_immune": 1, "physical_damage_taken_pct": -20, "magic_damage_taken_pct": -20},
+ "description": "Davit links arms with the whole party and walks them out over ground that he's already cleared. For 3 turns nobody can be stunned, feared or charmed, and every ally takes 20% less damage.", "cost": 40, "effect_value": 100}}
+
+[keepsake]
+{"name": "Davit's Lucky Cap", "blurb": "A faded green cap with a tiny red flag pinned to the front. Old Vazgen wore it for thirty-one years of clearing mines, and he gave it to Davit with all ten of his own fingers and the advice that there's no such thing as luck."}
+
+[letters]
+With clean hands | I found {item} in {dungeon}, under a floor that somebody had put back very badly. I've checked it all over, and it doesn't tick. It's yours, my friend. Enjoy the sensation of a parcel that you can simply open.
+It isn't charity | This is {item}, out of {dungeon}, and I'm asking money for it because Keel-Up needs rope. It's about half of what it's worth. If the month's been thin, send it back to me. I'd be a poor sort of man if I counted that.
+Steadier hands than mine | I need {item}, and you'd think that a man in my trade could make one. I made one. We don't talk about it. I can pay {pay}, and you can take as long as you want, because I always do.
+I turned it over twice | Your work came this morning. I turned it over twice, looking for the place where you'd hurried, and I couldn't find it. I've put in {pay}. I've shown it to Sprock, and he took off his hat.
+One square at a time | So you're learning {trade}. It'll look very large from where you're standing. Mark off one square, and do that one, and don't look at the rest until it's done. I've sent {item} for the first square.
+They're telling it wrong | A goblin here tells the story of {boss}, and in his version you ran in shouting. I told him that you'd never. Then I thought about it, and I said that you might have. I'm glad you came out again. Count your fingers for me.
+The river's low | The river's been thin overhead all day, and you can see the bottoms of the boats. I made too much soup and nobody's criticized it. If you're passing the hole in the ground, come down it, and mind the third step.
+
+[quiet]
+open | I walked the whole field, and there wasn't anything in it. No wire, no tin, not a nail. You'd think that I'd be happy. I kept thinking that somebody ought to have dropped something.
+reply | In this one she's eating my lunch, behind the tape, and there isn't any tape. There's just the grass, and it's only grass. Give me a minute with it.
+
+[unmapped]
+first | The floor's moving about on its own, and I take that personally. Put your feet where mine have been, please, everybody.
+deep | We're under anything that I'd have a word for now. If I hold up my hand, stop breathing until I put it down.
+wipe | It got us, and it was well hidden, and I'm a little impressed. Fingers first, and then we'll go down again.
+remember | We reached depth {depth}, and I left a white stone at the bottom. It means that this bit's clear, and I was very happy to put it there.

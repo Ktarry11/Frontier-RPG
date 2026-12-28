@@ -1,0 +1,58 @@
+"""Letters from friends, batch 9, the Legionnaires, out of tools/legionnaire_recruits/ by tools/build_legionnaire_recruits.py --waves:
+the order is drop, cod, order, paid, trade, big, miss."""
+L = {
+"davit_legionnaire": [
+ ("With clean hands", "I found {item} in {dungeon}, under a floor that somebody had put back very badly. I've checked it all over, and it doesn't tick. It's yours, my friend. Enjoy the sensation of a parcel that you can simply open."),
+ ("It isn't charity", "This is {item}, out of {dungeon}, and I'm asking money for it because Keel-Up needs rope. It's about half of what it's worth. If the month's been thin, send it back to me. I'd be a poor sort of man if I counted that."),
+ ("Steadier hands than mine", "I need {item}, and you'd think that a man in my trade could make one. I made one. We don't talk about it. I can pay {pay}, and you can take as long as you want, because I always do."),
+ ("I turned it over twice", "Your work came this morning. I turned it over twice, looking for the place where you'd hurried, and I couldn't find it. I've put in {pay}. I've shown it to Sprock, and he took off his hat."),
+ ("One square at a time", "So you're learning {trade}. It'll look very large from where you're standing. Mark off one square, and do that one, and don't look at the rest until it's done. I've sent {item} for the first square."),
+ ("They're telling it wrong", "A goblin here tells the story of {boss}, and in his version you ran in shouting. I told him that you'd never. Then I thought about it, and I said that you might have. I'm glad you came out again. Count your fingers for me."),
+ ("The river's low", "The river's been thin overhead all day, and you can see the bottoms of the boats. I made too much soup and nobody's criticized it. If you're passing the hole in the ground, come down it, and mind the third step."),
+],
+"brody_legionnaire": [
+ ("Happy birthday???", "Hey bud, I don't know when your birthday is, so I'm doing it now! I got {item} out of {dungeon}, and there was a guy sitting on it, and he's not sitting on it now. It's yours, act surprised!"),
+ ("Ugh, money", "So I've got {item} from {dungeon}, and it's a really good one, and I owe Nan Tobin for a window. And a different window. So it's half price for you, and if you're broke, just ship it back, bud, for real. I'm broke all the time, it's no big deal."),
+ ("I'm all thumbs", "Any chance that you'd make me {item}? I tried to do it, and now there's a hole in the wall. I'll give you {pay}, and I'll carry something heavy for you. Pick anything, I'd do a piano."),
+ ("It's PERFECT", "It came, it came, it came! I put it on, and I ran down the dock, and I showed the elves, and one of them nodded! That's like a standing ovation from those guys! Here's {pay}, and you should've charged more, you're a goof!"),
+ ("You're gonna be so good", "I heard you're doing {trade} now! That's awesome, bud! When I started skating I fell down for a whole winter, and my mom would just go, well, you fell better that time. So go fall better, bud. I put {item} in there for you."),
+ ("BUD", "YOU GOT {boss}! I yelled so loud that Fizzek missed the dock! I've told everybody you're my friend, and some of them didn't believe me, so can you come here and stand next to me for a minute?"),
+ ("It's a slow night", "Nothing going on here. The fog's in and the horn's going, and Bartley's doing the sad songs. I had a good day, and I looked round for you to tell you about it. It wasn't even a big thing. I saw a seal. Come by, okay?"),
+],
+"amadou_legionnaire": [
+ ("A gift from the Lion", "My friend, I entered {dungeon}, and {dungeon} regrets it. I came out with {item}, and it's too small for my glory, so it's for you. Wear it near a window, where people can see."),
+ ("A delicate matter", "Champions don't discuss money. However, this is {item}, from {dungeon}, and the soup here isn't free. I ask for half of what a stranger would pay. If your purse is sleeping, send it back, and we'll speak of the weather, which is terrible."),
+ ("A commission!", "I require {item}! I say require, and I mean that I'm asking very nicely. I'll pay {pay}. My own hands are for throwing, and I've already thrown the first three that I made."),
+ ("I wept", "It's here at last! I opened it in front of the whole town, and an old lady held my arm. It's beautiful work, and you should sign it larger. Take {pay}, and take a bow, wherever you're standing. I'll clap from here."),
+ ("Everybody begins on the ground", "You're learning {trade}! That's very good! For my first six months my uncle only let me fall down. He said that anybody can throw, but the one who knows how to fall will still be here on Friday. I've sent {item}, and I want you to fall well."),
+ ("A new song", "I've heard about {boss}! I've made up a song about it, and it's got your name in it eleven times. The children here are singing it. They've changed some of the words, and I'm sorry about the part with the goat."),
+ ("There's an empty place", "I cooked for ten tonight, and we were seven. At home you'd go out into the street and find three more. I went out into the street, and there were only trees. Come, my friend. The bowl's too big without you."),
+],
+"adnan_legionnaire": [
+ ("With a biscuit", "My dear, I found {item} in {dungeon}, under a heap of very bad tableware. I've cleaned it up a little, only where it hurt me not to. It's for you. There's a biscuit in the parcel as well, or there was."),
+ ("About the price", "You'll find {item} here, from {dungeon}, and you'll find a price on it, and I'm blushing. It's half, or a bit under. Greta's roof has gone. If it's not a good month, then send it home again, and there'll be nothing said, and there'll be coffee."),
+ ("Between one bench and another", "I need {item}, and it's not my metal. A man should know what isn't his metal. I can give you {pay}. Do it at your own speed, and if anybody hurries you, tell him that he can answer to me, slowly."),
+ ("I looked at the bottom", "It came, and I turned it upside down before I even looked at the front, and you'd finished it underneath, where nobody'd see. So I sat down. I've put in {pay}. Sign the next one, my dear."),
+ ("The first two hundred", "You've started on {trade}, I hear. The first two hundred will be ugly, so do them quickly and get them out of the house. I've sent {item}, to help with a few of the ugly ones. Don't throw them out. In twenty years they'll be your favorites."),
+ ("I spilled it", "They told me about {boss} when I was pouring, and I went on pouring, and now there's coffee in my boot. I'm not going to ask if you're all right. I'm going to ask when you last sat down."),
+ ("It's raining", "It's raining, and the river's going up the hill as usual, and I've made the coffee for two out of habit. I've been looking at the other cup, and I thought, well, that's silly, I know somebody. Come when you can. It'll be hot, and I'll complain that you're late."),
+],
+"vikram_legionnaire": [
+ ("Put it on and run", "Got {item} in {dungeon}. I tried it on, I did four sprints in it, and it's half a second too slow for me, so it'll be perfect for you. That's a joke, yaar. It's just good, and I wanted you to have it."),
+ ("The entry fee", "So here's {item}, out of {dungeon}, and here's a price, which is about half of the real one. I need boots. If you can't this month, send it back, there's no penalty. I'd only have spent it on milk."),
+ ("You've got the hands", "I can throw a thing eighty-five meters, and I can't sew on a button. So I'm asking you for {item}. I'll pay {pay}. Take your time over it. I'll be here, not looking at the post."),
+ ("Gold medal", "It's here, and I've checked it over with a tape, and there isn't a millimeter out. How do you do that? I've put in {pay}. I'd stand on the second step for you, and I've never said that to anybody."),
+ ("On learning", "You've started {trade}. My first throw went nineteen meters, and it went sideways. Coach wrote it down. He said, one day you'll want to know where you began. So write it down. I've put in {item}. What was your nineteen?"),
+ ("I ran round the town", "The news about {boss} got here at breakfast, and I ran all the way round the town, and then I did it again so that the posties could join in. How far back did it throw you? Did anybody measure? Somebody should've measured!"),
+ ("No reason", "I'm writing to you, and there's no reason for it. I've checked, nothing's happened, and I don't need anything. The wheat's looking good. I used to get letters like this, and I didn't know what they were for."),
+],
+"itzel_legionnaire": [
+ ("You'll look gorgeous", "My love, there I was in {dungeon}, up to my knees in something, and I saw {item}, and I thought, oh, that's their color. I had to push a skeleton off it. Put it on, and then turn round, slowly, for everybody."),
+ ("I feel terrible", "I hate this bit. Here's {item}, from {dungeon}, and here's a price on it, and it's half, I promise, I asked three people. The dog ate somebody's saddle. If you can't, you can't, so send it home to me, and I'll adore you just the same."),
+ ("Help me, clever person", "I need {item}, and I've tried flirting with the smith, and it turns out that he's married to his work. So I'm coming to you. I'll pay {pay}. There's no hurry. I say that to everybody on a mountain, and this time it's true."),
+ ("I'm wearing it now", "It came, my love! I've been up and down the street in it, and I've been up and down again, and Amparo's asked me to sit down. You're so clever that it's annoying. Here's {pay}, and there's a kiss in the corner of the page, if it hasn't rubbed off."),
+ ("The first hour", "So you're learning {trade}! The first hour's the worst, everybody hates me in the first hour. Then your legs stop arguing. I've sent {item}. Eat something sweet, don't look up at the top, and don't you dare turn round."),
+ ("I SCREAMED", "You beat {boss}! I was in the bath when they shouted it up to me, and now the whole of Ocaso knows that I sing! Is everybody all right? How many went in, and how many came out? I'm asking because I'm me. Tell me the number, my love. I just like to see it written down."),
+ ("The good light", "It's the best ten minutes of the day, and it's going to waste. The hills have gone the color of a peach, and there's a place next to me on the bench, and the dog's looking at it. I'm not saying that you should come. I'm only saying that he's looking."),
+],
+}

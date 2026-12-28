@@ -1,0 +1,127 @@
+{
+ "bond": {
+  "home": "Arrebol",
+  "dials": {
+   "warmth": 1.4,
+   "nerve": 1.3,
+   "pride": 1.0,
+   "restless": 1.2
+  },
+  "likes": [
+   "new_ground",
+   "full_party"
+  ],
+  "dislikes": [
+   "grinding",
+   "quest_abandoned"
+  ],
+  "stages": {
+   "stranger": "Hello there, you! Are you lost, or do you always stand like that? I'm Itzel, and you'll see better from over here.",
+   "acquaintance": "I took people up a volcano for a living. You walk for six hours, you hate me, and then it gets dark, and the one next door explodes. And everybody screams, and somebody always proposes. I've seen thirty-one proposals. Two of them were to me.",
+   "companion": "I'd brought them up the night before, nine of them, and it was a beautiful night, Fuego was showing off. At four in the morning I went ahead on the last bit, to check the path. I turned round to count the headlamps. I'd got to nine. And then there was a light that wasn't Fuego.",
+   "friend": "I don't lose people. It's the one thing I'm vain about, and you know that I'm vain about several. Nine tourists, one cousin and one dog. I counted them, my love, and I'd finished counting, and I looked up, and I was on a pink hill by myself. I still do it at night. I get to nine, and then Nico, and then Canche.",
+   "sworn": "On the mountain, I walk in the front going up and I walk in the back coming down. That way there's always somebody between you and the bad thing. With you, I don't know which end I'm meant to be at any more. So I'll walk next to you."
+  },
+  "moments": [
+   {
+    "id": "the_rock",
+    "stage": "friend",
+    "when": "talk",
+    "prompt": "She's got a lump of black rock in her lap, tied up in a woven ribbon, and she's holding it in both hands as if it's still warm.",
+    "options": [
+     {
+      "text": "Where's that from?",
+      "reply": "It's from Fuego. It landed next to my foot when I was nineteen, my first week, red all the way through. My grandmother tied the ribbon on it. She said that if it wants to follow me home, it can dress properly.",
+      "trust": 12
+     },
+     {
+      "text": "You kept the thing that nearly hit you?",
+      "reply": "Of course, it missed! You keep the ones that miss!",
+      "trust": 6
+     }
+    ]
+   },
+   {
+    "id": "first_wipe",
+    "stage": "any",
+    "when": "wipe",
+    "prompt": "She's on her knees before the dust has settled, one hand out in front of her, pointing at each of them in turn, with her lips moving.",
+    "line": "Nobody move, I'm counting. Yes, I mean you too, you count as one. All right, everybody's here, so everything else is only laundry.",
+    "options": [
+     {
+      "text": "All here, Itzel.",
+      "reply": "I know, I just like hearing it from somebody else.",
+      "trust": 8,
+      "mood": 4
+     },
+     {
+      "text": "You've got ash on your nose.",
+      "reply": "I've always got ash on my nose. It's how you know that I'm working.",
+      "trust": 6,
+      "mood": 3
+     }
+    ]
+   }
+  ],
+  "lines": {
+   "bored_warning": "We've been round this hill four times, mucha. Even my tourists would've noticed by now.",
+   "leaving_good": "What a lovely climb, and I brought everybody down. I'm going back to Ocaso to put my feet in a bucket.",
+   "leaving_bored": "I'm falling asleep standing up, and I do it very prettily, but still. I'll be in Ocaso, with the good view.",
+   "after_wipe": "Drink something, small sips. You can cry if you want to, half of my groups do.",
+   "wipe_warning": "That's twice that the mountain's said no. I listen when it says it twice.",
+   "wipe_leave": "No, my loves. I've turned round a hundred meters from the top before, with people shouting at me. They all went home. I'm going down.",
+   "zone_warning": "You see that smoke? It's the wrong color. There's something here that's a lot bigger than us, and it's awake.",
+   "zone_leave": "This is where the guide says no, and you all hate her, and you all live. Come on, down, I'll carry somebody's bag.",
+   "gear_refuse": "You're sweet, and it's horrible. You're very sweet, though.",
+   "gear_taken": "Have it, have it. Everything I own's been borrowed by a tourist at three in the morning.",
+   "gear_short": "It's very fashionable, this hole. The wind loves it.",
+   "gear_upgrade": "Everybody look at me! No, really, look at me, I'm magnificent. Thank you!",
+   "back": "Oh, it's you! I'd nearly started worrying, and it gives me lines.",
+   "send_word": "Itzel has sent word from Ocaso. Her feet are dry, the hills are quiet, and she's saved you a place on the bench.",
+   "walkout_talk": "I went, and I didn't look back to count, and that's how you know I was angry. You didn't listen to me up there. If I'm only decoration, my love, then get a vase.",
+   "neglect": "I had a boyfriend who'd go quiet for two weeks and come back with a mango. Where's my mango?",
+   "asked_to_stay": "One more hill, then. It's always one more hill with you.",
+   "on_break": "Itzel is in Ocaso with Leopoldo, telling him that he's reading it wrong. She'll be ready to walk again in a few days.",
+   "mail_yes": "I got your letter, and I read it on the bench, and everybody asked who'd made me smile. I'm coming to {town}, my love, any day now. Have something hot ready.",
+   "mail_later": "I'm stuck here for now, my love. There's a widow here who wants to see the top, and I've told her that I'll walk at her speed. It's a very slow speed. Ask me next week.",
+   "mail_see_me": "I'm not going to argue with you on paper, I'm much better in person. Come to Ocaso.",
+   "quest_abandoned": "We told them that we'd come back. I don't know about you, but I've got to look at people on the way down."
+  }
+ },
+ "banter": {
+  "town_arrive": [
+   {
+    "text": "Vaya, everybody pick a bed, drink some water, and meet me at whatever smells like that.",
+    "kind": "open"
+   },
+   {
+    "text": "I'll have the window, I'll have the hot water first, and I'll have your bread, if you're only going to look at it.",
+    "kind": "reply"
+   }
+  ],
+  "dungeon_clear": [
+   {
+    "text": "Everybody turn round and look at where we started. No, look at it. You did that with your own legs.",
+    "kind": "open"
+   }
+  ],
+  "boss_down": [
+   {
+    "text": "And down he comes, with the hat and everything. Goodnight to you, handsome.",
+    "kind": "reply"
+   }
+  ],
+  "close_call": [
+   {
+    "text": "To me, everybody to me, now, don't look at it!",
+    "kind": "open"
+   }
+  ],
+  "zone_arrive": [
+   {
+    "text": "New hill, mucha. Drink before you're thirsty, and nobody walks behind me without telling me who they are.",
+    "kind": "open"
+   }
+  ]
+ }
+}

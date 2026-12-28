@@ -283,6 +283,95 @@
         "on_break": "Tarek is out checking his wells. Come back after you've been busy for a while."
       }
     },
+    "adnan_legionnaire": {
+      "home": "The Backwater",
+      "dials": {
+        "warmth": 1.1,
+        "nerve": 1.2,
+        "pride": 1.1,
+        "restless": 0.7
+      },
+      "likes": [
+        "full_party",
+        "quest"
+      ],
+      "dislikes": [
+        "grinding",
+        "quest_abandoned"
+      ],
+      "stages": {
+        "stranger": "Sit, sit, I don't know who you are, and it doesn't matter, the coffee's already on. They call me Adnan.",
+        "acquaintance": "My family beats copper. My father did, and his father, five of us in a row, in the same little shop in Bascarsija. You take a flat sheet, and you hit it nine thousand times, and if you've done it right, somebody drinks coffee out of it for a hundred years and never thinks about you.",
+        "companion": "I'd just put the pot on the coals. Emir was late, because he's always late, and I'd said to the pigeons that if he wasn't there by the time it rose I'd drink his. So it rose, and everything went white, up through the coffee, and I remember thinking, well, now it'll taste burned.",
+        "friend": "Emir teaches music to seven-year-olds, my dear, so he's either a saint or he's deaf. We've had eleven years. He puts the sugar in first, which is wrong, and I've let it go, which is love. I keep two cups out. People here think that I'm expecting somebody, and I tell them yes.",
+        "sworn": "At home, when a pot gets old, you don't throw it away. You take it to the man, and he tins it again on the inside, and it's good for another ten years. You did that to me. I don't know when. I only noticed that things had stopped tasting of metal."
+      },
+      "moments": [
+        {
+          "id": "two_cups",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's got two tiny cups set out on an upturned barrel. He fills one of them, looks at the other, and moves it a finger's width to the left.",
+          "options": [
+            {
+              "text": "Is that one for Emir?",
+              "reply": "It is, I pour it, and it goes cold, and then I drink it, because I'm sentimental and not wasteful. Eleven years, and I never saw him finish a hot one.",
+              "trust": 12
+            },
+            {
+              "text": "May I have it?",
+              "reply": "You may have the next one. That seat's taken by a man who's late.",
+              "trust": 4
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "He sits up after the wipe, finds that his little copper pot has a new dent in it, and holds it up to the light with real interest.",
+          "line": "Look at that. It's gone in, and it hasn't split. So we'll beat it out from the inside, people, and that goes for you as well.",
+          "options": [
+            {
+              "text": "You're very calm about this.",
+              "reply": "I'm from Sarajevo, my dear. This was a Tuesday.",
+              "trust": 8,
+              "mood": 4
+            },
+            {
+              "text": "Is the pot all right?",
+              "reply": "You asked after the pot first. I think that I'm going to like you.",
+              "trust": 6,
+              "mood": 3
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "You can hit the same spot too many times, people. The copper goes hard, and then it cracks.",
+        "leaving_good": "It's good work, that, and it's got a shine on it. I'm off to Millward. Greta has eleven more hinges, and she's stopped pretending that they're urgent.",
+        "leaving_bored": "I've polished this day as far as it'll go. If anybody wants me, I'll be in Millward, sitting down.",
+        "after_wipe": "Polako, everybody, there's nobody chasing us now, they've already won.",
+        "wipe_warning": "The second dent's in the same place as the first one. When that happens, my dear, you look at who's holding the hammer.",
+        "wipe_leave": "No, that's a hole now, and I can't tin a hole. I'm going to take myself home and be mended.",
+        "zone_warning": "I lived in a city with hills all round it, and I know when something's looking down at me. We're too small for this place.",
+        "zone_leave": "Forgive me, but I've had my whole life's share of being brave in the wrong street. Come away, and I'll make coffee.",
+        "gear_refuse": "It's kind of you, but whoever made that hated the person who'd wear it. Look at the edges.",
+        "gear_taken": "Take it, please. It'll have a more interesting life with you.",
+        "gear_short": "There's a draft in my left side where a plate should be. It's whistling, I think it's an old Bosnian song.",
+        "gear_upgrade": "Oh, somebody loved this. You see here, where you'd never look? They finished the inside.",
+        "back": "Good, you're here. No, don't tell me yet. Sit first, then sugar, and then you can tell me.",
+        "send_word": "Adnan has sent word from Millward. The hinges are done, the fire's banked, and there's a cup out with your name on it.",
+        "walkout_talk": "I went without saying goodbye, and in my house that's worse than swearing. I was angry, and I thought that I'd be ugly about it. Take a chair, and I'll be ugly about it now, quietly, with cake.",
+        "neglect": "You know how the green comes on copper? Nobody does anything wrong. It's only that nobody picks it up for a while.",
+        "asked_to_stay": "For a cup's length, then, and I drink very slowly. After that Greta will come and get me.",
+        "on_break": "Adnan is in Millward, scrubbing the salt off every hinge in the town. He'll be ready again in a few days, and you can't rush him.",
+        "mail_yes": "I read your letter twice, once for the words and once for the handwriting. I'll be in {town} soon, slowly. Don't make the coffee before I come.",
+        "mail_later": "I can't leave this week. I've got a bell on the bench, and it's in two halves. Write to me again when it rings.",
+        "mail_see_me": "This needs two cups and a table, my dear. Come to Millward.",
+        "quest_abandoned": "So we've left it on the bench with the handle off. I won't say anything. You'll notice me not saying it."
+      }
+    },
     "alonso_pyromancer": {
       "home": "Central Stranglethorn",
       "dials": {
@@ -547,6 +636,95 @@
         "mail_yes": "Your letter found me between patients, love. I've left Shenra in charge, heaven help her, and I'll meet you at the inn at {town}.",
         "mail_later": "Not just yet, love. I've a full infirmary and nobody to hand it to. Another couple of trips without me and I'll be free.",
         "mail_see_me": "I'll not have this out in a letter, love. Come to Razor Hill and sit down with me, and we'll sort it."
+      }
+    },
+    "amadou_legionnaire": {
+      "home": "The Wandering Wood",
+      "dials": {
+        "warmth": 1.3,
+        "nerve": 1.3,
+        "pride": 1.5,
+        "restless": 1.1
+      },
+      "likes": [
+        "boss",
+        "full_party"
+      ],
+      "dislikes": [
+        "grinding",
+        "quest_abandoned"
+      ],
+      "stages": {
+        "stranger": "Welcome, welcome, you may look, everybody looks. I'm Amadou Sarr, the Lion of Pikine, and I'm not cold.",
+        "acquaintance": "At home I'm a wrestler. It's not the kind on the television with the chairs. It's laamb, on the sand, with the drums, and the whole country watches. Twenty-six fights, and only two men ever put me on my back, and I'm still in contact with both of them.",
+        "companion": "I was in the sea when it came. Every morning we ran in the deep sand and we finished in the waves, and Uncle Pape stood on the beach with his drum and beat the time. The light was in the water. I heard the drum for a long while after I couldn't see him.",
+        "friend": "Uncle Pape is my mother's brother. He found me when I was fourteen, throwing boys twice my size into the fish baskets. He said, you've got the body, now I'll give you the head. He's sixty-eight years old, he's got a bad knee and a worse temper, and somewhere in this world there's a man beating a drum. I listen for it.",
+        "sworn": "When a wrestler comes into the arena he isn't alone. His whole quarter walks in behind him, singing his name. I used to think that they were there for me. Now I think that I was there for them. So, my friend, I'll walk in behind you."
+      },
+      "moments": [
+        {
+          "id": "the_charm",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's sitting with a leather charm band across his knee, rubbing oil into it with his thumb. One of the little pouches has been sewn shut twice.",
+          "options": [
+            {
+              "text": "What's in the pouches?",
+              "reply": "A verse of the Quran, some words from my grandmother, and in the third one, sand from the beach at Pikine. Uncle Pape filled it himself. He said, when you're far away, you'll still be standing on it.",
+              "trust": 12
+            },
+            {
+              "text": "Does it work?",
+              "reply": "I'm alive, I'm handsome, and I've got all of my toes in this terrible climate. You tell me.",
+              "trust": 2
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "He lies on his back after the wipe with his arms spread wide, looking up, as if he's waiting for somebody to count.",
+          "line": "That's a fall. I admit it. Now get up slowly, my friends, and leave them something to be afraid of.",
+          "options": [
+            {
+              "text": "Get up, champion.",
+              "reply": "Ha, yes, say it again, and louder, and beat on something while you say it!",
+              "trust": 8,
+              "mood": 4
+            },
+            {
+              "text": "I think I broke something.",
+              "reply": "Let me see it. No, that's only the pride, and it heals crooked, but it heals.",
+              "trust": 4,
+              "mood": 2
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "These ones fall down before I've touched them, my friends. At home we'd call that housework.",
+        "leaving_good": "That was worthy of drums. I'm going back to Tanglefoot, to stand near the soup and tell them about it.",
+        "leaving_bored": "I'm becoming soft here, look at my arm. Don't look at my arm. I'll be in Tanglefoot.",
+        "after_wipe": "We were thrown. It happens to champions. Shake off the sand.",
+        "wipe_warning": "I've lost twice in my whole career, and I've matched it this afternoon. Change something, my friend, please.",
+        "wipe_leave": "No, Uncle Pape would have thrown in the towel, and then he'd have thrown the bucket. I'm going to go and rest.",
+        "zone_warning": "These are heavyweights, my friend. You don't put a boy in with heavyweights because he's brave.",
+        "zone_leave": "I'm proud, but I'm not foolish, and my uncle beat the difference into me with a sandal. We should leave this arena.",
+        "gear_refuse": "You're generous, but look at it, and then look at me. One of us would be embarrassed.",
+        "gear_taken": "It's yours, please. I used to fight in a cloth and some milk.",
+        "gear_short": "My armor has gaps in it. The cold has found every one of them, and it's introducing its family.",
+        "gear_upgrade": "Oh, now that's an entrance! Walk behind me, somebody, and sing!",
+        "back": "You've come back for me, naturally! Let me finish the soup.",
+        "send_word": "Amadou has sent word from Tanglefoot. He's rested, he's oiled his charms, and he says that he's still not cold.",
+        "walkout_talk": "I left you, and a man should explain himself. I was losing, and nobody was singing, and I didn't know who I was. That isn't your fault. I'd like to try again.",
+        "neglect": "A champion without a fight is a large man standing in a field. I've been standing in a field, my friend, and there were pigs.",
+        "asked_to_stay": "You ask well. For you, one more round, and after that Ansel needs somebody to hold the clock tower.",
+        "on_break": "Amadou is in Tanglefoot, holding up the end of somebody's house while they put the wheels back on. A few more days.",
+        "mail_yes": "I've had your letter, and I read it standing on a barrel, so that everybody could hear. I'm coming to {town}, so look for me before the week's end. Prepare the drums, or a bucket.",
+        "mail_later": "This week I'm needed, my friend. An old lady is gluing down her cups, and I'm the only one tall enough for the shelf. Ask me again soon.",
+        "mail_see_me": "There are matters that want a face. Come to Tanglefoot, and we'll drink tea three times and settle it.",
+        "quest_abandoned": "We gave our word, and now we're walking away from it? In Pikine they'd sing about that, and it wouldn't be a nice song."
       }
     },
     "amber_druid": {
@@ -1396,6 +1574,95 @@
         "mail_yes": "Abi, I read your letter out loud to the whole tavern! I'm off to {town} right now. Wait for me at the inn, I've got three new jokes.",
         "mail_later": "Abi, I'd love to, but there's a job here I promised to finish and Berat keeps his promises. A few more of yours and I'm there.",
         "mail_see_me": "Abi, a letter can't do this one. Come to Brill and sit with me, and I'll tell you properly, no jokes at all."
+      }
+    },
+    "brody_legionnaire": {
+      "home": "Auberdine",
+      "dials": {
+        "warmth": 1.4,
+        "nerve": 1.4,
+        "pride": 0.7,
+        "restless": 1.2
+      },
+      "likes": [
+        "full_party",
+        "boss"
+      ],
+      "dislikes": [
+        "quest_abandoned",
+        "grinding"
+      ],
+      "stages": {
+        "stranger": "Hey, how's it going, bud? I'm Brody, and sorry about the tooth, it was like that when I got here.",
+        "acquaintance": "So I played hockey for a living, sort of. Nine teams in eleven years, and none of them in a city you've heard of. I had fourteen goals, total. I wasn't there for the goals. I was there so that if you ran our goalie, you had to come and talk to me about it.",
+        "companion": "We were on the bus. We were always on the bus. It was two in the morning, somewhere in Montana, and everybody was asleep except me and Dougie, and we were splitting a bag of ketchup chips. Then it got really bright, and I put my arm across him, like my mom does when she brakes. That's the last thing.",
+        "friend": "Dougie Pelletier's my goalie. He's five foot nine, and he's got a glove like you wouldn't believe, and he talks to his posts. I looked after that guy for six seasons. Nobody ever touched him, not on my shift. And I had my arm right across him, bud, and I woke up here, and there was nobody under it.",
+        "sworn": "There's this thing, when you've been on a team long enough, that you quit saying it. You just know who's coming over the boards for you. So I'm not going to say it either. But you know, right? I know that you know."
+      },
+      "moments": [
+        {
+          "id": "the_puck",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's sitting on a crate, winding a strip of cloth round and round a scuffed black puck, and then unwinding it and starting again.",
+          "options": [
+            {
+              "text": "Is that the famous puck?",
+              "reply": "It's from Dougie's first shutout. He gave it to me, and I said, buddy, I didn't stop a single one of those, and he goes, nobody got near me all night, Brody, who do you think did that? I had something in my eye for about a week.",
+              "trust": 12
+            },
+            {
+              "text": "You're going to run out of tape.",
+              "reply": "Never say that to me. That's the scariest thing anybody's ever said to me.",
+              "trust": 2
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "He's flat on his back after the wipe, feeling along his teeth with his tongue, and then he starts to laugh.",
+          "line": "Okay, okay, who's got the number of that truck? Is everybody good? Somebody say something funny so I know you're good.",
+          "options": [
+            {
+              "text": "You should see the other guy.",
+              "reply": "Ha, there he is! We did see the other guy, though, and he looked great.",
+              "trust": 8,
+              "mood": 4
+            },
+            {
+              "text": "That hurt, Brody.",
+              "reply": "Yeah, buddy, I know it did. Get some ice on it, and I'll go in first next time, okay?",
+              "trust": 4,
+              "mood": 2
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "Not complaining, gang, but we've played this team four times this week, and they're not getting any better.",
+        "leaving_good": "What a beauty, you guys, that was so good. I'm gonna head back to Auberdine and lie on a floor.",
+        "leaving_bored": "I'm turning into a pylon out here, bud. I'll be in Auberdine, there's boats to unload, and Bartley's got the accordion out.",
+        "after_wipe": "Shake it off, shake it off. Ice, water, and then we'll look at the tape.",
+        "wipe_warning": "That's two in a row, and we got beat the same way both times. I'll eat a punch for you all day, but let's change the lines up, eh?",
+        "wipe_leave": "Nope, that's it, that's the trainer coming out with the towel. I've seen guys go out for one more shift after that, and I don't want to see it be you.",
+        "zone_warning": "Oh jeez, okay, so these guys are about four leagues up from us, just so everybody knows.",
+        "zone_leave": "I'll fight anybody, and that's not a fight, buddy, that's a train. Come on, let's get back on the bus.",
+        "gear_refuse": "Aw, thanks, bud, but I'd split that right up the back the first time I bent over.",
+        "gear_taken": "Yeah, for sure, take it. I once played a whole season in another guy's pants.",
+        "gear_short": "I'm not gonna whine, but there's a draft coming in where my ribs are.",
+        "gear_upgrade": "Whoa, get a load of that! That's big-league gear, that is. I'm gonna call my mom.",
+        "back": "Heyyy, there you guys are! I've been driving everybody here nuts.",
+        "send_word": "Brody has sent word from Auberdine. The boats are unloaded, he's bored, and he's challenged an elf to arm wrestle.",
+        "walkout_talk": "So I walked, and that's not me, I don't walk. I've had coaches who'd send you out hurt and call it heart. It started to feel like that, bud. Tell me I'm wrong.",
+        "neglect": "No, it's fine, I've been a healthy scratch before. You just sit up there in your suit and eat popcorn and feel dumb.",
+        "asked_to_stay": "Aw, you guys. Yeah, okay, one more period. Then I promised Bartley I'd lift his piano.",
+        "on_break": "Brody is in Auberdine, unloading the Ratchet boat with one hand and eating with the other. Give him a few days.",
+        "mail_yes": "Your letter's here! I read it out loud to the whole dock, hope that's okay! I'll be in {town} by the weekend, save me a seat by the window.",
+        "mail_later": "Oh man, I want to, but I told Nan Tobin I'd fix her roof, and you don't break a promise to a lady with a rolling pin. Try me next week?",
+        "mail_see_me": "I think you and me should talk about this one in person, bud. No gloves, come on over to Auberdine.",
+        "quest_abandoned": "Wait, we're just leaving? There's still time on the clock, you guys. You play it out even if you're down six."
       }
     },
     "bruno_templar": {
@@ -2266,6 +2533,95 @@
         "mail_yes": "Right, I'm on my way. I'll be in {town} before long, so get the kettle on.",
         "mail_later": "Can't just yet, I've got a few shifts left that I said I'd cover. Once they're done I'm all yours.",
         "mail_see_me": "I'm not doing this by letter, it's not right. Come to Orgrimmar, sit yourself down, and we'll sort it out."
+      }
+    },
+    "davit_legionnaire": {
+      "home": "The Underbed",
+      "dials": {
+        "warmth": 1.0,
+        "nerve": 1.6,
+        "pride": 0.9,
+        "restless": 0.8
+      },
+      "likes": [
+        "quest",
+        "full_party"
+      ],
+      "dislikes": [
+        "quest_abandoned",
+        "grinding"
+      ],
+      "stages": {
+        "stranger": "Please stop there, and put your foot back exactly where it was. That's much better. I'm Davit, and now that you're not going to explode, it's a pleasure.",
+        "acquaintance": "At home I cleared landmines. You lie on your belly with a steel rod, and you ask the ground a question every two centimeters. On a good day I did one square meter an hour, and at the end of a year there was a field, and somebody planted wheat in it.",
+        "companion": "My stake was in my hand when it happened. I had one square left in the lane, the light came up out of the grass, and I thought that I'd finally made a mistake. I remember being embarrassed. Then I was lying on the bottom of a river with the fish going by overhead.",
+        "friend": "My sister was at the edge of that field, behind the tape, with my lunch. Anahit is thirty, she farms, and she's never waited behind a tape in her life without complaining. I tell myself that she was standing on ground I'd already cleared.",
+        "sworn": "We have a rule. The man who clears a path walks it first, in front of everybody, so that they know he believes in his own work. From now on I'll walk in front of you."
+      },
+      "moments": [
+        {
+          "id": "the_cap",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's got a faded green cap in his lap with a tiny red flag pinned to it, and he's straightening the flag with one fingertip.",
+          "options": [
+            {
+              "text": "Whose cap was it?",
+              "reply": "It was Old Vazgen's. He trained me, and he did thirty-one years with all of his fingers. When he retired he put it on my head and said that it was lucky. Then he told me there's no such thing as luck, and to keep my chin down.",
+              "trust": 12
+            },
+            {
+              "text": "It's a good color on you.",
+              "reply": "It's a terrible color. It's the color of a field that you shouldn't walk in. Thank you, though, I'll tell Vazgen.",
+              "trust": 2
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "He sits up slowly after the wipe and looks at the ground all round him before he lets anybody else move.",
+          "line": "Nobody stand up yet. Move your fingers first, then your toes, and tell me the number.",
+          "options": [
+            {
+              "text": "Ten and ten, Davit.",
+              "reply": "Then we're richer than some of my teachers. Up, slowly, and we'll look at where we put our feet.",
+              "trust": 8,
+              "mood": 4
+            },
+            {
+              "text": "Can we just go?",
+              "reply": "We can go when I've counted, and I count at the speed that I count.",
+              "trust": 2,
+              "mood": 2
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "This ground is clean, my friends. I've checked it twice, and now I'm only admiring it.",
+        "leaving_good": "The work's done, and everybody has their feet. I'm going back to Keel-Up, because the riverbed won't clear itself.",
+        "leaving_bored": "There's nothing left to find here, and a man like me gets careless when there's nothing to find. I'll be at Keel-Up.",
+        "after_wipe": "Count your fingers, everybody. Then we'll find the step that did it.",
+        "wipe_warning": "Twice now we've gone down in the same lane. In my trade you stop after the second one, and you look at the map.",
+        "wipe_leave": "Three times is enough. I've been to that funeral, and I won't walk anybody to another one. I'm going home for a while.",
+        "zone_warning": "I don't know this ground, and neither do you. Everything here is bigger than what we brought.",
+        "zone_leave": "No, my friends. A brave man can walk into a field like this one, and that's the whole trouble with it. Come back with me.",
+        "gear_refuse": "Thank you, but I can't lie down flat in that, and one day I'll need to.",
+        "gear_taken": "Take it, please. The best kit that I ever had was a plastic visor and a stubborn teacher.",
+        "gear_short": "I've got a hole here, just over the heart, and it's making me thoughtful.",
+        "gear_upgrade": "This is honest steel. Whoever made it expected somebody to be hit in it.",
+        "back": "You came back by the same path, and that's sensible. I'm ready when you are.",
+        "send_word": "Davit has sent word from Keel-Up. He's finished the row that he was on, and he's got his boots laced.",
+        "walkout_talk": "I left, and I shouldn't leave without telling you why. When a team stops listening to the man at the front, somebody gets hurt. I was afraid it would be you.",
+        "neglect": "It's been long enough for me to clear forty meters by myself. I'd have liked some company for the other forty.",
+        "asked_to_stay": "One more lane together, then, and after that Sprock will need me for his charges.",
+        "on_break": "Davit is clearing the riverbed outside Keel-Up, one square at a time. He'll be free again in a few days.",
+        "mail_yes": "The post came down through the hole in the river, and it was dry, which impressed me. I'll be in {town} before the new moon, and I'll walk on the path.",
+        "mail_later": "I'm needed here, my friend. I've got four charges marked and one that ticks. Ask me again when it doesn't.",
+        "mail_see_me": "I'd rather say this to your face. Come to Keel-Up, and please use the steps.",
+        "quest_abandoned": "Did we leave it half cleared? A field that's half cleared is worse than one that nobody's touched, because people trust it."
       }
     },
     "delroy_witchdoctor": {
@@ -5488,6 +5844,95 @@
         "mail_yes": "Aye, I'll come. Look for me in {town}. I'll be by the window, watching the road.",
         "mail_later": "Not yet, I'm still needed on the wall. Ask me again in a wee while, aye?",
         "mail_see_me": "Och, I'm not writing this down. Come to Light's Hope and you'll hear why."
+      }
+    },
+    "itzel_legionnaire": {
+      "home": "Arrebol",
+      "dials": {
+        "warmth": 1.4,
+        "nerve": 1.3,
+        "pride": 1.0,
+        "restless": 1.2
+      },
+      "likes": [
+        "new_ground",
+        "full_party"
+      ],
+      "dislikes": [
+        "grinding",
+        "quest_abandoned"
+      ],
+      "stages": {
+        "stranger": "Hello there, you! Are you lost, or do you always stand like that? I'm Itzel, and you'll see better from over here.",
+        "acquaintance": "I took people up a volcano for a living. You walk for six hours, you hate me, and then it gets dark, and the one next door explodes. And everybody screams, and somebody always proposes. I've seen thirty-one proposals. Two of them were to me.",
+        "companion": "I'd brought them up the night before, nine of them, and it was a beautiful night, Fuego was showing off. At four in the morning I went ahead on the last bit, to check the path. I turned round to count the headlamps. I'd got to nine. And then there was a light that wasn't Fuego.",
+        "friend": "I don't lose people. It's the one thing I'm vain about, and you know that I'm vain about several. Nine tourists, one cousin and one dog. I counted them, my love, and I'd finished counting, and I looked up, and I was on a pink hill by myself. I still do it at night. I get to nine, and then Nico, and then Canche.",
+        "sworn": "On the mountain, I walk in the front going up and I walk in the back coming down. That way there's always somebody between you and the bad thing. With you, I don't know which end I'm meant to be at any more. So I'll walk next to you."
+      },
+      "moments": [
+        {
+          "id": "the_rock",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "She's got a lump of black rock in her lap, tied up in a woven ribbon, and she's holding it in both hands as if it's still warm.",
+          "options": [
+            {
+              "text": "Where's that from?",
+              "reply": "It's from Fuego. It landed next to my foot when I was nineteen, my first week, red all the way through. My grandmother tied the ribbon on it. She said that if it wants to follow me home, it can dress properly.",
+              "trust": 12
+            },
+            {
+              "text": "You kept the thing that nearly hit you?",
+              "reply": "Of course, it missed! You keep the ones that miss!",
+              "trust": 6
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "She's on her knees before the dust has settled, one hand out in front of her, pointing at each of them in turn, with her lips moving.",
+          "line": "Nobody move, I'm counting. Yes, I mean you too, you count as one. All right, everybody's here, so everything else is only laundry.",
+          "options": [
+            {
+              "text": "All here, Itzel.",
+              "reply": "I know, I just like hearing it from somebody else.",
+              "trust": 8,
+              "mood": 4
+            },
+            {
+              "text": "You've got ash on your nose.",
+              "reply": "I've always got ash on my nose. It's how you know that I'm working.",
+              "trust": 6,
+              "mood": 3
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "We've been round this hill four times, mucha. Even my tourists would've noticed by now.",
+        "leaving_good": "What a lovely climb, and I brought everybody down. I'm going back to Ocaso to put my feet in a bucket.",
+        "leaving_bored": "I'm falling asleep standing up, and I do it very prettily, but still. I'll be in Ocaso, with the good view.",
+        "after_wipe": "Drink something, small sips. You can cry if you want to, half of my groups do.",
+        "wipe_warning": "That's twice that the mountain's said no. I listen when it says it twice.",
+        "wipe_leave": "No, my loves. I've turned round a hundred meters from the top before, with people shouting at me. They all went home. I'm going down.",
+        "zone_warning": "You see that smoke? It's the wrong color. There's something here that's a lot bigger than us, and it's awake.",
+        "zone_leave": "This is where the guide says no, and you all hate her, and you all live. Come on, down, I'll carry somebody's bag.",
+        "gear_refuse": "You're sweet, and it's horrible. You're very sweet, though.",
+        "gear_taken": "Have it, have it. Everything I own's been borrowed by a tourist at three in the morning.",
+        "gear_short": "It's very fashionable, this hole. The wind loves it.",
+        "gear_upgrade": "Everybody look at me! No, really, look at me, I'm magnificent. Thank you!",
+        "back": "Oh, it's you! I'd nearly started worrying, and it gives me lines.",
+        "send_word": "Itzel has sent word from Ocaso. Her feet are dry, the hills are quiet, and she's saved you a place on the bench.",
+        "walkout_talk": "I went, and I didn't look back to count, and that's how you know I was angry. You didn't listen to me up there. If I'm only decoration, my love, then get a vase.",
+        "neglect": "I had a boyfriend who'd go quiet for two weeks and come back with a mango. Where's my mango?",
+        "asked_to_stay": "One more hill, then. It's always one more hill with you.",
+        "on_break": "Itzel is in Ocaso with Leopoldo, telling him that he's reading it wrong. She'll be ready to walk again in a few days.",
+        "mail_yes": "I got your letter, and I read it on the bench, and everybody asked who'd made me smile. I'm coming to {town}, my love, any day now. Have something hot ready.",
+        "mail_later": "I'm stuck here for now, my love. There's a widow here who wants to see the top, and I've told her that I'll walk at her speed. It's a very slow speed. Ask me next week.",
+        "mail_see_me": "I'm not going to argue with you on paper, I'm much better in person. Come to Ocaso.",
+        "quest_abandoned": "We told them that we'd come back. I don't know about you, but I've got to look at people on the way down."
       }
     },
     "ivan_warrior": {
@@ -12586,6 +13031,95 @@
         "mail_yes": "Venga, I'll be there. Look for me in {town}, and bring something strange to tell me.",
         "mail_later": "I can't tonight. The whispers are loud, and I'm writing down everything they say. Soon, I promise.",
         "mail_see_me": "That would take a whole show to answer. Come to the Crownlands and tell me in person."
+      }
+    },
+    "vikram_legionnaire": {
+      "home": "The Undelivered",
+      "dials": {
+        "warmth": 1.0,
+        "nerve": 1.1,
+        "pride": 1.5,
+        "restless": 1.4
+      },
+      "likes": [
+        "boss",
+        "new_ground"
+      ],
+      "dislikes": [
+        "grinding",
+        "quest_abandoned"
+      ],
+      "stages": {
+        "stranger": "Duck, duck, duck! No, you're fine, it was going over you. That was seventy-one meters, and I'm Vikram.",
+        "acquaintance": "I throw the javelin. Threw it for my state, then for the army, then for India. I'd qualified for the worlds, yaar. Eighty-five meters and thirty-two centimeters. I can tell you what the wind was doing.",
+        "companion": "I was at the airport in Delhi at five in the morning, in my team jacket, and the official was arguing with the airline because they'd put my javelins down as fishing rods. I was laughing. And the light came in through all of the glass at the same time.",
+        "friend": "My father didn't come to see me off. He farms, and he gets up at four, and he'd never been to an airport. He was a bit unwell as well, with his chest. He shook my hand at the gate of the house. He shook my hand, bhai, like I was from the bank. Then he said that there'd be a letter.",
+        "sworn": "You know what they never tell you? You throw it, and you're off balance, and you've got one foot to stop yourself going over the line. Everybody watches the spear. Nobody watches that foot. You've been that foot for me."
+      },
+      "moments": [
+        {
+          "id": "the_tape",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's sitting on the wall, winding a strip of white tape off his wrist, and there's something written very small on the inside of it.",
+          "options": [
+            {
+              "text": "What does it say?",
+              "reply": "It says 'eat properly.' It's his writing. He'd put notes everywhere, in my shoes, in the javelin bag. Never said one of them aloud. I'd ring home, and he'd say, 'Here's your mother.'",
+              "trust": 12
+            },
+            {
+              "text": "How far would you throw me?",
+              "reply": "Four meters, you've got no aerodynamics.",
+              "trust": 2
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "He's up on one knee before anybody else after the wipe, spitting out dirt, and already looking back at the line where it went wrong.",
+          "line": "Foul throw, that's all. We get three attempts. Who's hurt, and who's only angry?",
+          "options": [
+            {
+              "text": "Only angry.",
+              "reply": "Good, me too. Angry's worth about two meters if you do it right.",
+              "trust": 8,
+              "mood": 4
+            },
+            {
+              "text": "I need a minute.",
+              "reply": "Take a minute, I'll time it. I'm joking, yaar, sit down.",
+              "trust": 5,
+              "mood": 2
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "We've beaten these ones by about thirty meters, guys. Can we go and find somebody who throws back?",
+        "leaving_good": "That's a personal best, that is. I'll go and sit with the posties, and they'll all tell me that they could've run it faster.",
+        "leaving_bored": "My arm's going to forget what it's for. I'll be in Postmark, there's a hill there that I haven't hit yet.",
+        "after_wipe": "Shake out your arms. We go again, and this time nobody looks at the crowd.",
+        "wipe_warning": "That's two fouls. You know how many you get? You get three, and then you're sitting in the stands with a towel on your head.",
+        "wipe_leave": "That's my three, guys. Coach would've pulled me after the second. I'm going to go and throw rocks until I like myself.",
+        "zone_warning": "I'm confident, yaar, ask anybody. And I'm telling you that these things are out of our weight class.",
+        "zone_leave": "There's a difference between a long throw and throwing away your arm. Come on, back over the line, all of us.",
+        "gear_refuse": "I can't raise my elbow in that. It's a lovely thing, for a statue.",
+        "gear_taken": "Take it, I made the national team in my cousin's shoes.",
+        "gear_short": "I've done the numbers, and there's eleven percent of me with nothing on it. The wrong eleven.",
+        "gear_upgrade": "Arre, look at this! That's worth three meters by itself!",
+        "back": "You took your time. I've hit that post six hundred and four times. Ask me how many I missed. No, don't ask me.",
+        "send_word": "Vikram has sent word from Postmark. The hill's losing, his arm's fresh, and he'd like something that moves.",
+        "walkout_talk": "I went, and I didn't look back, because I knew that I'd stop if I did. I hate losing, bhai, it isn't a secret. But I hated that you thought I'd quit. So, let's hear it.",
+        "neglect": "Fourteen days, I'm not counting, there's just a mark on the wall for every one of them.",
+        "asked_to_stay": "You want me for another round? Then say please. No, I'm staying, I only wanted to hear it.",
+        "on_break": "Vikram is in Postmark, racing the posties and arguing about the tape. He'll be back in a few days.",
+        "mail_yes": "I got a letter! In this town, that's like getting a gold brick, they all came to look at it. I'll be in {town} before the week's out. I'll run the last part.",
+        "mail_later": "I can't, not this week. I've promised to clear a chimney from two hundred feet, and there's money on it. Will you write again?",
+        "mail_see_me": "I don't do this sort of thing on paper. It's a family problem. I'll be on the wall in Postmark, so come there.",
+        "quest_abandoned": "We ran the whole run-up, and we stopped at the line, and we put the javelin down. Who does that?"
       }
     },
     "vuk_knight": {

@@ -1,0 +1,391 @@
+[voice]
+# Itzel Solares: voice sheet
+
+From her record (tools/writing/legionnaire_recruits.py) and the lines in tools/legionnaire_recruits/. Arrebol, in Ocaso by Leopoldo
+Varga, reading the smoke off the hills. Profile: docs/recruits/itzel_solares.md.
+
+- **Rhythm:** playful, sure of herself, and always slightly in charge. She teases first and is tender about a second later. She
+  knows that she's beautiful and she thinks it's funny. When it matters she drops the jokes and gives instructions, short and
+  warm. Not Ximena (a serious Andean summiteer) or Valentina (a dreamy night-sky guide): Itzel's a volcano guide, nosy, funny
+  and very good with frightened people.
+- **Words, across her whole life:**
+  - The mountain: Acatenango, base camp, Fuego going off next door every twenty minutes, ash in your teeth, headlamps, the
+    last hour in the dark, the smoke and what it means. About a third.
+  - Antigua: cobbles, a yellow arch, her grandmother's loom in San Antonio Aguas Calientes, tortillas, hot chocolate, chicken
+    buses, jacaranda.
+  - Her people: Nico Batz, her cousin and assistant guide; her grandmother, Abuela Tona; Canche, a yellow dog who climbed the
+    volcano more often than anybody.
+  - "Vaya", "mucha" for a group of friends, "puchica" when it goes wrong. ASCII only.
+- **Humor:** a tease, warm and quick.
+- **To a group:** "mucha", "my loves".
+- **Never:** leaves the back of the line; says "nearly there" unless they are; lets anybody eat their chocolate early.
+- **Instead of talking:** counts heads.
+- **Arc: settle** (she's always been the one who takes people up and brings them down, and she finds a place to stay).
+  **Alt: fray** (she counts all night and can't stop).
+- **With the five:** an ordinary recruit, nothing special.
+
+[traits]
+{"talk": "talker", "humour": "joker", "manner": "blunt", "pace": "steady", "is": ["outdoors", "young", "host", "bossy"],
+ "likes": ["funny", "outdoors", "honest"], "dislikes": ["showoff", "reckless"], "tags": ["spanish", "mountains", "hosts", "rescue"],
+ "warm_to": ["ximena_primalist", "pasang_primalist", "alonso_pyromancer"], "wary_of": ["mauricio_reaper"], "spar": ["emiliano_pyromancer"]}
+
+[bond]
+{"home": "Arrebol", "dials": {"warmth": 1.4, "nerve": 1.3, "pride": 1.0, "restless": 1.2},
+ "likes": ["new_ground", "full_party"], "dislikes": ["grinding", "quest_abandoned"]}
+
+[arc]
+{"shape": "settle", "alt": "fray"}
+
+[stages]
+stranger | Hello there, you! Are you lost, or do you always stand like that? I'm Itzel, and you'll see better from over here.
+acquaintance | I took people up a volcano for a living. You walk for six hours, you hate me, and then it gets dark, and the one next door explodes. And everybody screams, and somebody always proposes. I've seen thirty-one proposals. Two of them were to me.
+companion | I'd brought them up the night before, nine of them, and it was a beautiful night, Fuego was showing off. At four in the morning I went ahead on the last bit, to check the path. I turned round to count the headlamps. I'd got to nine. And then there was a light that wasn't Fuego.
+friend | I don't lose people. It's the one thing I'm vain about, and you know that I'm vain about several. Nine tourists, one cousin and one dog. I counted them, my love, and I'd finished counting, and I looked up, and I was on a pink hill by myself. I still do it at night. I get to nine, and then Nico, and then Canche.
+sworn | On the mountain, I walk in the front going up and I walk in the back coming down. That way there's always somebody between you and the bad thing. With you, I don't know which end I'm meant to be at any more. So I'll walk next to you.
+
+[moment the_rock friend talk]
+prompt | She's got a lump of black rock in her lap, tied up in a woven ribbon, and she's holding it in both hands as if it's still warm.
+opt | Where's that from? => It's from Fuego. It landed next to my foot when I was nineteen, my first week, red all the way through. My grandmother tied the ribbon on it. She said that if it wants to follow me home, it can dress properly. ; 12
+opt | You kept the thing that nearly hit you? => Of course, it missed! You keep the ones that miss! ; 6
+[moment first_wipe any wipe]
+prompt | She's on her knees before the dust has settled, one hand out in front of her, pointing at each of them in turn, with her lips moving.
+line | Nobody move, I'm counting. Yes, I mean you too, you count as one. All right, everybody's here, so everything else is only laundry.
+opt | All here, Itzel. => I know, I just like hearing it from somebody else. ; 8 ; 4
+opt | You've got ash on your nose. => I've always got ash on my nose. It's how you know that I'm working. ; 6 ; 3
+
+[w2lines]
+bored_warning | We've been round this hill four times, mucha. Even my tourists would've noticed by now.
+leaving_good | What a lovely climb, and I brought everybody down. I'm going back to Ocaso to put my feet in a bucket.
+leaving_bored | I'm falling asleep standing up, and I do it very prettily, but still. I'll be in Ocaso, with the good view.
+after_wipe | Drink something, small sips. You can cry if you want to, half of my groups do.
+wipe_warning | That's twice that the mountain's said no. I listen when it says it twice.
+wipe_leave | No, my loves. I've turned round a hundred meters from the top before, with people shouting at me. They all went home. I'm going down.
+zone_warning | You see that smoke? It's the wrong color. There's something here that's a lot bigger than us, and it's awake.
+zone_leave | This is where the guide says no, and you all hate her, and you all live. Come on, down, I'll carry somebody's bag.
+gear_refuse | You're sweet, and it's horrible. You're very sweet, though.
+gear_taken | Have it, have it. Everything I own's been borrowed by a tourist at three in the morning.
+gear_short | It's very fashionable, this hole. The wind loves it.
+gear_upgrade | Everybody look at me! No, really, look at me, I'm magnificent. Thank you!
+back | Oh, it's you! I'd nearly started worrying, and it gives me lines.
+send_word | Itzel has sent word from Ocaso. Her feet are dry, the hills are quiet, and she's saved you a place on the bench.
+walkout_talk | I went, and I didn't look back to count, and that's how you know I was angry. You didn't listen to me up there. If I'm only decoration, my love, then get a vase.
+neglect | I had a boyfriend who'd go quiet for two weeks and come back with a mango. Where's my mango?
+asked_to_stay | One more hill, then. It's always one more hill with you.
+on_break | Itzel is in Ocaso with Leopoldo, telling him that he's reading it wrong. She'll be ready to walk again in a few days.
+mail_yes | I got your letter, and I read it on the bench, and everybody asked who'd made me smile. I'm coming to {town}, my love, any day now. Have something hot ready.
+mail_later | I'm stuck here for now, my love. There's a widow here who wants to see the top, and I've told her that I'll walk at her speed. It's a very slow speed. Ask me next week.
+mail_see_me | I'm not going to argue with you on paper, I'm much better in person. Come to Ocaso.
+quest_abandoned | We told them that we'd come back. I don't know about you, but I've got to look at people on the way down.
+
+[banter]
+town_arrive open | Vaya, everybody pick a bed, drink some water, and meet me at whatever smells like that.
+town_arrive reply | I'll have the window, I'll have the hot water first, and I'll have your bread, if you're only going to look at it.
+dungeon_clear open | Everybody turn round and look at where we started. No, look at it. You did that with your own legs.
+boss_down reply | And down he comes, with the hat and everything. Goodnight to you, handsome.
+close_call open | To me, everybody to me, now, don't look at it!
+zone_arrive open | New hill, mucha. Drink before you're thirsty, and nobody walks behind me without telling me who they are.
+
+[w3lines]
+meet | Itzel Solares, from Antigua, in Guatemala. I'm your guide. You haven't hired me, but you will.
+meet_neighbour | So we're neighbors! I'll be in your kitchen by Thursday, so you may as well give me a key.
+ask_home | Tell me what you could see from your window. Don't tell me the country, everybody's got a country.
+ask_work | So, before this, you were... No, wait, let me guess, I'm very good. It's something with a chair in it.
+answer_home | Three volcanoes and a yellow arch. You can hang your washing out, and there's one smoking behind it, and nobody even looks.
+answer_work | I walked up a mountain twice a week with people who'd said that they were fit. I've carried a lawyer.
+chat_food | Hot chocolate, the real kind, with water and cinnamon and a bit of chili. You drink it at the top, in the dark, and you forgive everybody.
+chat_sleep | I wake up at half past three, wherever I am. It's when you get them up for the summit. I lie there, and there's nobody to get up.
+chat_missing | It's the noise. It isn't a bang, it's lower, it comes up through your boots. The windows rattle, and my grandmother says, 'Yes, yes, we heard you.'
+chat_here | I came down on a hill with stripes on it like a skirt, and an old man looked at me, and he said that I was standing on a Wednesday.
+tease_quiet | {name} is thinking about something, and it's probably me. It's all right, it happens to everybody.
+tease_talker | Breathe, {name}, you're at altitude!
+tease_careful | {name} packed four hats. I've counted, and I've met them all.
+tease_bold | {name} passed the guide. Do you know who passes the guide? The guide does, on the way back down, carrying them.
+tease_any | {name}, you walk like my uncle coming home at Easter.
+tease_back | Oh, {name}'s awake! Good morning, do another one!
+take_it_kindly | I've been called worse by a German with a blister, {name}. Come here, you've got something in your hair.
+bristle | You can say anything about me, {name}, and I'll probably agree. Don't joke about the ones I was carrying.
+needle_quiet | I can't look after you if you won't tell me where it hurts, you stubborn thing.
+needle_talker | Mucha, there's less air up here, and you're using all of it.
+needle_careful | It's a path. People have walked on it. Some of them were wearing sandals.
+needle_bold | Do that again, and I'm putting you on a rope, with a little bell.
+needle_any | You're like ash. You get in everything, and I'll be finding you for weeks.
+bite_back | I've talked a grown man off a ledge while the ledge was moving. You think that I can't manage you?
+hurt | All right, I'm going to go up there for a bit and look at the hills. Nobody needs to come.
+laugh_off | Is that all? My grandmother says that to me at weddings, and she says it into the microphone.
+apologise | I used my mountain voice on you, and we weren't on a mountain. I'm sorry, vos. Come over here.
+double_down | No, when I say down, you go down, and you can hate me at the bottom.
+confide | {name}, you know what I do, in the evening, when I go off by myself? I'm not looking at the view, I'm counting.
+listen | Sit there, {name}. Drink that, it's hot, so you've got to go slowly, and then you'll have to talk. It's a trick, I do it to everybody.
+look_out | {name}, get down on your belly!
+accept | Oh, {name}, you've got cold fingers, and you've been very brave about my language.
+deflect | It's only a scratch, {name}, and it's in a very good place for a scar.
+check_in | You're walking at the back, {name}. That's my spot. So what's happened?
+blame | Somebody let go of the person behind them. It's only one rule, mucha. I've only got the one.
+thank | You counted me. I saw you do it, you looked back, and your lips moved. Nobody ever counts the guide.
+brush_off | Oh, please, I've carried a whole lawyer. You were nothing.
+worry | Look at me, {name}, not at that. I've got nice eyes, everybody says so. Breathe in, now tell me what color they are.
+handed_down | It's yours, on me it'd be a crime.
+hand_fine | Go on and wear it, I've already got everybody's attention.
+hand_sulk | No, it's fine. I'll just stand here, being lovely, with nothing on my shoulder.
+turn_friendly | You laughed at the bad one, {name}, so you can stay near me.
+turn_friends | I've stopped counting you, {name}. I just know where you are. It's a very big compliment, and I'm not going to explain it twice.
+turn_grating | We shouldn't share a tent, or a road, or possibly a sky.
+turn_rivals | I don't like you, and I'll get you down off any mountain in this world. I'll complain the whole way.
+make_up | I've brought chocolate, and it's the good one, and I'm not above bribing you. Are we all right?
+defend | Hey, that's one of mine. You want {name}, you come through the guide.
+friend_left | I counted tonight, and I was one short, and then I remembered that {name} had gone.
+friend_back | {name}, you're thin! You're dirty, you smell like a goat! Come over here!
+common_spanish | Did you just swear in Spanish? Do it again, but slower, because I'm homesick.
+common_mountains | You looked at the clouds before you looked at the path. Which mountain taught you that?
+common_hosts | You filled my cup before I'd put it down. So whose house were you brought up in?
+common_rescue | You checked who was missing before you checked yourself. How many times have you had to do that?
+
+[group]
+g_roast | I've taken a hen party up in heels, and they finished in better shape than you lot.
+g_roast | My loves, that was so bad that I felt sorry for the monster.
+g_fire_back | Oh, he's trying! It's like watching a donkey do the stairs! Go on, you've got one more leg to move!
+g_fire_back | A man at base camp once told me that I'd ruined his life. I'd run out of marshmallows. So try again.
+g_pile_on | Tell them what he said when he thought that nobody was there! No, do the voice!
+g_pile_on | He took his hat off to it, mucha! He took off his hat, and it ate the hat!
+g_peacemake | You two, hold hands. I'm not joking. I do it with couples on the scree. You can't shout at somebody when you're holding hands, you feel ridiculous. You see that?
+g_take_side | Go with {name}. You know it, too, look at your ears.
+g_left_out | I'll go and be mysterious by that tree. Somebody bring me a drink in ten minutes.
+g_include | {name}, stop hovering, you're making a draft. Come and sit here. Move up, everybody, they're cold, or I'm cold, or somebody's cold.
+g_bad_plan | I love it. It's so confident. We'd be dead by lunch.
+g_plan_yes | Yes, good, that's a path. I can see the top of it from here.
+g_plan_no | No, my love, and I'm saying it with a smile, but it's a no all the way down.
+g_hype | Woooo, look at that! Do it again! No, don't do it again, I'd die, but wooo!
+g_toast | To anybody who's ever been carried down. You weren't heavy. And to the ones who did the carrying, you liars.
+g_cheers | Salud to you, mucha! Look at me when you do it, or it's bad luck, and I like being looked at.
+g_quiet_line | There's a minute at the top before the sun's up. You've got a string of little lamps behind you, all the way down in the dark, and it's too cold to talk. And then the one next door goes off, and for a second you can see everybody's face. They're all doing the same face. I used to turn round for that. I never watched the volcano.
+g_after_wipe | Heads, give me heads. One, two, three, you with the eyebrow, five. That's all of you. I love you all, now get up.
+g_crew | I always got people for two days. I'd know their blisters and their divorces, and then they'd get on a bus. I've had you for months. I keep waiting for the bus.
+g_exasperated | Puchica, I'll be up on that rock, and when I come back you'll all be different people.
+g_love_sharp | {name} saw the crack in the snow before I did, and I do that for a living, and I'm not even cross.
+g_love_kind | {name} gave away their gloves, and told me that they'd lost them. The child told me. I'm keeping {name}.
+g_love_funny | {name} did an impression of me. It was very good. I've stopped doing that thing with my hair.
+g_love_brave | {name} was more frightened than anybody, and went first, and was sick at the top. That's my favorite kind of brave.
+g_love_steady | If my knee had gone and it was dark, I'd want {name} in front of me.
+g_love_clever | {name} worked out the way with a stick and a shadow, and I'd been bluffing for an hour.
+g_love_honest | {name} told me that I talk when I'm scared. So now somebody knows.
+g_love_quiet | {name} always keeps inside my lamplight. They've never said why. I noticed, though.
+g_love_fierce | {name} went off like Fuego, and I got my chocolate out to watch.
+g_love_warm | {name}'s the bit of the tent that everybody ends up in.
+g_loved | Go on, no, really, go on, I've got all night, and I've got a list if you run out.
+g_loved | Stop, or I'll cry, and I cry beautifully, and nobody'll be able to concentrate.
+g_hate_sharp | {name} says the clever thing and then checks who's bleeding. I check too, but I bring bandages.
+g_hate_kind | {name} gave our water away with four hours still to climb.
+g_hate_funny | {name} told a joke while I was counting. I had to start again. Do you know how I feel about starting again?
+g_hate_brave | {name} unclipped, I looked round, and they'd unclipped, because the view was better.
+g_hate_steady | {name} is so relaxed that I poked them with a stick.
+g_hate_clever | {name} read about volcanoes once. In a book. With a cat on it.
+g_hate_honest | {name} told a frightened girl exactly how far down it was! They told her in meters!
+g_hate_quiet | {name} had a broken toe for two days, and didn't mention it. I'm the guide! That's my toe!
+g_hate_fierce | {name} went back to kick him. I had to send somebody to fetch them, like a dog from a picnic.
+g_hate_warm | {name} calls me sweetheart. I call people sweetheart. There's only room for one of us.
+g_respect | We'll never go dancing, {name}. But I've seen you at four in the morning with somebody else's pack on, and I don't forget that.
+g_call_out | You told me that you'd got the back, {name}. I didn't look, because you'd told me. Don't you ever tell me that again unless you have.
+g_stung | That's a hot one, {name}. It's gone right down my collar.
+g_concede | {name} said left, and I said, who's the guide here? It was left. I'd like everybody to be nice to me.
+g_nod | You can lead the next one, {name}.
+g_callback_save | {name} grabbed my braid. I mean by the hair! I was over the edge, and I was thinking, thank God I didn't cut it.
+g_callback_clutch | It was just {name} standing there, with all of us in a heap behind them. I got to the end of my count, and I started crying.
+g_callback_callout | {name} asked me who I talk to when I'm frightened. I made a joke. They waited for me, and I hate it when people wait.
+g_former_rivals | {name} and I were like two cats in a sack. It's a much bigger sack now, and one of the cats does my hair.
+g_changed | I unpacked today. I put things on a shelf, and I stood there looking at them. I've lived out of a rucksack since I was nineteen.
+g_unguarded | Everybody thinks that the climb's hard. It's coming down that hurts people. They've seen it, and they're tired, and they stop looking at their feet. I say it at the top, every time, and nobody's ever listened to me at the top.
+g_unguarded | My grandmother wove me a belt with all the volcanoes on it, and there's one that's upside down. I said, Abuela, you've made a mistake. She said, no, that's the one that you haven't met yet.
+g_clipped | It's nothing, my love. I'm only tired. Go and eat.
+g_noticed_open | Itzel fell asleep before everybody else tonight, right there by the fire. I don't think she'd counted us.
+arg_ask | Up or down, {player}? It's always one or the other, whatever people tell you.
+arg_ask | Come here and be useful, {player}. Look at that, and look at me, and tell him that I'm right.
+arg_backed_me | {player}, I could kiss you! I won't, you'd never recover!
+arg_backed_them | Are you serious, {player}? You're saying no to this face? Then I'll come, and I'll walk at the back, and I'll sigh.
+arg_stayed_out | Look at you, {player}, sitting there like a cat on a wall. We'll come back to you.
+arg_always_their_side | That's {name}'s way again, {player}. What have they got on you?
+arg_wallflower | Then the guide decides. We go up, we have a snack, and we see who's still complaining.
+arg_reject | No, {player}, there's one line that I don't walk over, and I'm looking at it, and so are you.
+arg_grumble | I'm going, I'm going. Put it in the book that I was gorgeous about it.
+arg_settled | Good, that's done. Water, everybody, and then boots.
+seen_listens | You tell {player} a thing on a Monday, and on the Friday they ask how it went. I've had husbands proposed to me who couldn't do that.
+seen_truth | {player} says it's six hours when it's six hours. There's hardly a guide alive who'll do that.
+seen_jokes | {player} had us laughing at the worst bit of the ridge, and nobody looked down. I know that trick. I didn't think that anybody else did.
+seen_stays_out | You can't always let them sort it out themselves, {player}. Sometimes one of them's standing near an edge.
+seen_biased | {player} keeps looking back for the same one or two faces. There's a whole line of us, my love.
+seen_harsh | {player} goes at the speed of the fastest. You go at the speed of the slowest, or you're not leading, you're just in front.
+seed_right | I chewed on it all the way up here, {player}, and you had it right. I'm only going to say it once, and there's an echo.
+seed_remember | That thing that you said to me this morning, {player}? I've had it in my pocket all day. It's still warm.
+seed_wrong | That was a bad turn that we took, {player}. Everybody's down safe, so I can say it nicely.
+talk_aftermath_near_death | It went very quiet, {player}, and it was sort of pink. And I thought, who's going to bring them down?
+talk_aftermath_wipe | Get your boots off, {player}. We're going to sit here, we're going to share this, and we're not going to talk about it till the mug's empty.
+talk_aftermath_blame_self | I got to four, {player}, and I thought that {name} was five. I didn't check. I thought it. I'm not paid to think, I'm paid to count.
+talk_aftermath_first_clear | They always cry at the top, {player}, the big ones especially. I used to pat them on the back. So pat me on the back.
+talk_development | Walk up to that rock with me, {player}. I can only say things when I'm slightly out of breath.
+talk_relationship_hard_on | You're walking {name} into the ground, {player}. I've seen that gray look. Stop, and give them something sweet.
+talk_relationship_likes_me | {name} carried my pack today, {player}, and wouldn't look at me. It's adorable, what do I do? I've never had one that I had to see again.
+talk_relationship_respect_hate | I want to push {name} into a lake, {player}. A shallow one. With a towel ready.
+talk_relationship_acting_off | {name} said that they weren't hungry, {player}. Everybody's hungry at this height. Go and see.
+talk_confrontation_favour | It's always {name} who gets the seat by the fire, {player}. I've got a very good view of it, from the cold bit.
+talk_confrontation_dislike | You've got a voice that you use for {name}, {player}. It's the one that people use for the bill.
+talk_confrontation_risks | You went on past the turnaround, {player}. I'd called the time, and you looked at me, and you went on.
+talk_confrontation_wrong | You've got {name} all wrong, my love. They aren't slow. They're looking after the one behind them.
+talk_confrontation_trust | If I say down, {player}, and you can see the top, will you go down? I need a real answer. People have died of a nice answer.
+talk_confrontation_decided | You've already put {name} on the bus, {player}, haven't you? You're only waiting for them to notice.
+talk_lands_aftermath | You're good at this. You didn't tell me that I'd be fine. I can't bear it when they tell me that I'll be fine.
+talk_lands_development | Oh, yes, I'm going to need to sit on a different rock for that.
+talk_lands_relationship | Do you think so, about {name}? All right, I'll be nice, and I'll watch them panic.
+talk_lands_confrontation | There, that's better than sulking, and I'm a wonderful sulker.
+talk_shrug_aftermath | Perhaps, my love. It all looks steeper in the dark.
+talk_shrug_development | I can't see that far tonight. There's cloud on it.
+talk_shrug_relationship | {name}'s a mystery. I've tried smiling, and I've tried soup.
+talk_shrug_confrontation | You stay on your side, and I'll stay on mine, and we'll wave.
+talk_stings_aftermath | I know how many there were, {player}. You didn't have to say the number.
+talk_stings_development | I make jokes so that people won't say that to me. You were meant to laugh.
+talk_stings_relationship | {name} is asleep over there, and you're saying that. Say it to them, or swallow it.
+talk_stings_confrontation | I need that hill for an hour. Don't follow me, I'm faster than you, and I'll only have to bring you down.
+talk_door_closed | Not tonight, handsome. The mountain's shut. Come back when the smoke's white.
+talk_re_aftermath_comfort | You've got a good voice for the dark. You should've been a guide.
+talk_re_aftermath_honest | Yes, that was where it went. Thank you for pointing at it, and not at me.
+talk_re_aftermath_joke | You're dreadful, I had tears on their way, and now they've got nowhere to go!
+talk_re_aftermath_listen | You just let me count them all out loud. Nobody's ever sat through the whole count.
+talk_re_aftermath_tough | Yes, sir, boots on. You sound like me, it's horrible.
+talk_re_clear_comfort | Look at their faces, though. That's what I came for.
+talk_re_clear_honest | We cut it close by the ledge, I know. I'll have the nightmare on Thursday.
+talk_re_clear_joke | I'm telling that one at base camp for the rest of my life, and in mine you've got better legs.
+talk_re_clear_listen | And you let me tell the whole thing with my hands. I hit you twice. You didn't even mention it.
+talk_re_clear_tough | One more minute. The view's free. All right, down, before somebody proposes.
+talk_re_confrontation_comfort | That's good, so hug me. I only fight with people so that I can have the end part.
+talk_re_confrontation_honest | That's a cold wash, but I'm awake now.
+talk_re_confrontation_joke | You can't do that! I was being furious, and I looked wonderful!
+talk_re_confrontation_listen | You didn't try to win. I kept leaving you gaps, and you didn't take one of them.
+talk_re_confrontation_tough | Right, we've said it, it's over the edge, and I heard it hit the bottom.
+talk_re_development_comfort | I'm going to tie a ribbon on that and keep it.
+talk_re_development_honest | You could've told me that nicely. No, you're right, I'd have flirted my way out of it.
+talk_re_development_joke | I'm trying to be deep! I do it once a year, and you've ruined it!
+talk_re_development_listen | I've brought a thousand people up here to have that sort of talk, and I never got a turn.
+talk_re_development_tough | All right, I'll stop looking for the bus. You're so bossy.
+talk_re_relationship_comfort | I'll slow down for {name}. I'm always telling people to do that.
+talk_re_relationship_honest | That's {name}, with the socks and everything.
+talk_re_relationship_joke | Oh, you're wicked! {name}'s right there! Say it again!
+talk_re_relationship_listen | It's nice to moan about {name} to somebody who doesn't run and tell them.
+talk_re_relationship_tough | I'm going over to {name} now. If I come back with my hair wet, it went badly.
+arc_cracks | Wilf Tanner's walked off the company's crew, {player}, and I was giving him soup, and he said that there are strangers up on Cutter's Row. Nine of them. All in the same awful yellow jacket. I hired out those jackets, my love. I've been sewing up the same nine jackets for six years.
+arc_turn | They're in debt to the company, and they've been digging it off, three years of it. And he says that there's a young man with them who gets them all up at half past three in the morning, and makes them say their names. That's Nico, I taught him that. He used to say that it was silly.
+arc_become | I stood at the bottom of the Row, and they came down in a line with their lamps on. I counted them. I got to nine, and I got to Nico, and then something yellow hit me in the stomach, barking. I'd finished, {player}. I'd got to the end. I just sat down in the road. Nobody ever tells you what comes next.
+arc_failed | I've counted enough for today. Tell me something stupid, my love, please.
+alt_turn | I'm all right. I got to nine, and then I couldn't remember if I'd done you, so I started again. It's only the middle of the night.
+alt_become | I can't do it any more, going up there with all of you behind me. I keep hearing one of you stop. Nobody's ever stopped. I turn round, and you're all there, and I can't make it go in.
+g_roast_after | You're the worst group in the history of the mountain, and I'm never putting you on the bus.
+g_after_wipe_after | Is everybody all right? No, I haven't counted. I looked, I just looked at you.
+g_toast_after | To nine idiots in yellow jackets, and Nico Batz, and a dog. They got themselves down. I'm so proud that I could spit.
+g_crew_after | I've got a shelf, mucha. It's got my rock on it, and a cup, and a very ugly picture that one of you drew. I've stopped looking at the road.
+g_quiet_line_after | Leopoldo showed me my stripe on the hill, the day that I came down. It's about as thick as a coat of paint. And he put his thumb on the bit above it, and he said, 'These are all days that you stayed.' It's getting to be quite a wide piece.
+g_loved_after | I love you too. No joke, I had one, and it's gone. I just love you too.
+g_roast_alt_after | It was messy. Did everybody come back? Are you sure?
+g_after_wipe_alt_after | One, two, three, four. No, that's wrong. One, two, three.
+g_toast_alt_after | To getting down, that's all.
+g_crew_alt_after | You're lovely, don't go far. Tell me if you go anywhere.
+g_quiet_line_alt_after | It's half past three. I'm not waking anybody, I'm only looking in.
+g_loved_alt_after | Thank you, my love. Who's that on the end? Has he always been there?
+lately_lean | Has started leaving her things in one place, and going back for them.
+lately_lean_alt | Is up at half past three, walking round the tents with a lamp.
+lately_set | Sits down with everybody else at supper now, and doesn't watch the edge of the light.
+lately_set_alt | Counts under her breath when she's talking to you, and loses the end of her sentences.
+lately_done | Has got a shelf, a garden pot and a very fat yellow dog.
+lately_done_alt | Won't walk in front any more, and doesn't like to walk behind.
+lately_failed | Is very funny all day long, and doesn't come to the fire.
+t_raise | Base camp rules, my loves: hot drink, silly question, and everybody plays: {topic}
+t_raise | I ask this one when they're too tired to lie to me, so, now: {topic}
+t_react_warm | Oh, {name}, come here, you lovely thing.
+t_react_laugh | {name}, I snorted! I don't snort! You didn't see that!
+t_react_tease | And did that work, {name}? On anybody, with the lights on?
+t_react_same | {name}, that's mine, get out of my head, it's very untidy in there!
+t_ask_player | {player}, stop looking at your boots. They don't know the answer.
+t_guess_player | {player} is going to go pink. There, it's starting, it's at the neck.
+topic_miss_most | My grandmother's loom going, in the next room, when I was meant to be asleep.
+topic_first_night | On Leopoldo's roof. I wouldn't come in, I was sure that they'd walk past in the dark and miss me. He brought me up a blanket and didn't say anything, and then he said that it was going to rain.
+topic_worst_shift | It rained upward. I'm not joking, the wind came up the side. I had eleven people, one of them was a magician, and he'd brought the rabbit.
+topic_last_meal | Black beans, cold, out of the lid, with a biscuit for a spoon. I'd given my bread to a man called Kevin.
+topic_useless_skill | I can tell you what a volcano had for breakfast. White smoke, gray smoke, it's all in the smoke. There isn't one for miles.
+topic_here_better | You see the same person two weeks running! They remember what you said! I had no idea that people did that!
+topic_kid_trouble | I sold my grandmother's best shawl to a tourist, for a hat. She made me weave the new one. It took a year, and it's awful, and she wore it to church.
+topic_settle_down | I used to say, nowhere. Now I think there'd be a wall round it, with something flowering on it, and a big table, and a hill behind, for when I'm in a mood.
+
+[history the_mountain 0]
+open | You want to know the secret of getting people up a volcano, {player}? It isn't fitness. I ask them one question at the bottom, and then I don't let them answer till the top.
+opt | What's the question? => 'Who are you doing this for?' They all say 'me.' By the third hour they've changed their minds. By the top they're usually crying about their dad. ; 2 ; listens
+opt | I'd turn round at the first bend. => No, you wouldn't! I'd walk behind you, and I'd be very disappointed, and I'd look like this. See, you're climbing already. ; 2 ; jokes
+opt | Who were you doing it for? => Oh, no, no, no, my love. The guide doesn't get asked. That's why you become the guide. ; 2 ; truth
+[history canche 1]
+open | I had a dog, {player}, sort of. Canche belonged to nobody. He'd be waiting at the bottom, and he'd choose somebody, the weakest one, he always knew. And he'd walk next to them all the way up.
+opt | What was in it for him? => There was cheese in it. But he'd have done it for nothing, and don't tell him that I said so. ; 2 ; listens
+opt | So he was the better guide. => He got better tips! He had a girl from Sweden send him a birthday card! ; 2 ; jokes
+opt | Who did he choose, the last night? => He walked with me. All the way up. I thought that it was because of the cheese. ; 2 ; truth
+[history the_bus 2]
+open | Here's a funny thing, {player}. I never said goodbye properly to any of them. The bus comes, and it's all hugging and everybody swears that they'll write. And I'd be thinking about the next lot. I'd got it down to four minutes.
+opt | It's easier that way. => It's so easy! It's wonderful, I did it to three boyfriends! ; 2 ; jokes
+opt | Did any of them write? => A few of them did. I kept them in a biscuit tin. I never answered. What do you even say on the third day? ; 2 ; listens
+opt | You didn't get to do it this time. => No, this time the bus went without the hugging. And They'd have got more than four minutes, my love. ; 2 ; truth
+
+[milestone friend]
+open | I've got to tell you something embarrassing, {player}. I went to say goodnight to you last night, and I'd nothing to say. No joke, no reason. I'd just come over. And then I stood there.
+opt | I saw you. You could have sat down. => I know, it's so simple! I walked round a bush twice! ; 3
+opt | That's what friends do, Itzel. => They just come over? They do it for nothing, every day? How does anybody get anything done? ; 3
+[milestone sworn]
+open | My grandmother says that you don't tie a ribbon on something to stop it leaving. You tie it on so that anybody who finds it will know that it's somebody's. Hold still, {player}.
+opt | It's got a volcano on it. => It's upside down. That's the one that I hadn't met yet. Don't say anything, I'll cry on your sleeve. ; 3
+opt | So whose am I? => Don't be clever. You're mine, and I'm yours, and we're both very lucky. Vaya, it's done. ; 3
+[milestone reconciled]
+open | I've been walking behind you for three days, {player}, being angry with the back of your head. It's a nice head. It's been very difficult.
+opt | Come and walk up here. => Finally, I've got so much to tell you, and there's only been the mule! ; 3
+opt | I could feel you glaring. => Good, I was doing it on purpose! Now say sorry, and I'll say it at the same time, on three. ; 3
+
+[settler]
+ask_subject | About that bench
+ask_body | My love,\n\nI hear that you've got a town, and that people go there and don't leave. I've never tried that. I'm told it's all the rage.\n\nI'd like a house with a hill behind it. It needn't be a big hill. I'd want a table that's too large, and something growing up the wall, and I'll make the chocolate, and I'll know everybody's business by the end of the month. There might also be a dog.\n\nPlease say yes, because I've already told Leopoldo that you did.\n\nItzel
+yes | I knew it! I'd already packed! Well, I'd stopped unpacking, it's the same thing.
+no_room | What do you mean, there's no house? I've got a pot plant, I can't live in a field. Build me one, my love, and I'll be so grateful that it'll frighten you.
+move_in | I'd told myself that I'd leave the rucksack by the door, just for the first week. And the dog got into it, and he slept in it, and he won't come out. So now it's his. I had to buy a drawer. I put my socks in it, and I sat on the floor and I laughed until the neighbors came.
+home | In, in, you're letting the warm out! Sit down, sit! Who are you in love with? You've got a look.
+home | I'm teaching the whole street to climb that hill. They hate me. It's going very well.
+home | Watch out for the dog. He won't bite, he'll only choose you.
+sworn_home | You'll see that my rock's on the windowsill, next to the door key. I used to carry it everywhere. It's so much easier to dance without it.
+errand_any | Everything's delivered, everybody's alive, and somebody proposed to the mule.
+errand_clearing | It's lovely and flat now, and there's a nice view if you stand on the stump. I left you the stump.
+errand_venture | Oh, it was gorgeous out there! I talked to everybody, and I ate something with eyes!
+c_rival | {name} waters their plants when I'm hanging out my washing. On purpose, my love, I've seen their little face. Move one of us.
+c_inn | How's anybody meant to fall in love in this town? There's nowhere to do it! Build an inn!
+c_home | I've got a dog, a loom and eleven people for supper, and one room. I'm a miracle, but I'm not that sort. A bigger house?
+c_market | I've made chocolate out of things that weren't chocolate. I'm not proud of it. Build a market.
+c_well | I've got nice arms, and I'd like to keep them that way, not like a donkey's. We need a well.
+c_work | I've organized everybody's cupboards, and now they're hiding from me. Get me {building}, quickly, before I start on their marriages.
+c_small | I know everybody's secrets already. All of them! It took a week! I need new people.
+party_year | It was four minutes. That's how long I used to give a goodbye. I'd got it perfect, my loves: hug, hug, photograph, wave, and I'd be drinking coffee before the bus had turned the corner. I've been in this town for a year. I've had nobody to wave at. I see your faces every single morning, some of you before you've washed. It's awful, I wouldn't swap it for a volcano. Salud, and look at me when you drink.
+party_sworn | I did a thing last week that I've never done. I went to bed, and I didn't count. I was half asleep, and I thought, puchica, you haven't counted, get up. And then I thought, no. They're all in their houses, they've got doors, somebody would shout. So I turned over. That's all it was. It doesn't sound like very much. I just wanted to tell you all, because it was you that did it.
+
+[sworn]
+{"from": "Record: 'the one next door explodes' / Wave 2: 'a light that wasn't Fuego'",
+ "ability": {"name": "When Fuego Wakes", "engine": "live: fire damage to every enemy (as Jogvan's Every Hook Comes Up, fire)", "effect_type": "spell_damage", "target_type": "all_enemies", "cooldown": 14, "duration": 0, "is_instant": false, "damage_school": "fire",
+ "description": "Itzel counts her people, tells them to look, and wakes the volcano up next door. Hits every enemy for heavy fire damage.", "cost": 40, "effect_value": 130}}
+
+[keepsake]
+{"name": "The One That Missed", "blurb": "A lump of black volcanic rock tied up in a woven ribbon. It came down red-hot next to Itzel's foot in her first week as a guide. Her grandmother dressed it, since it had followed her home, and one of the volcanoes on the ribbon is upside down."}
+
+[letters]
+You'll look gorgeous | My love, there I was in {dungeon}, up to my knees in something, and I saw {item}, and I thought, oh, that's their color. I had to push a skeleton off it. Put it on, and then turn round, slowly, for everybody.
+I feel terrible | I hate this bit. Here's {item}, from {dungeon}, and here's a price on it, and it's half, I promise, I asked three people. The dog ate somebody's saddle. If you can't, you can't, so send it home to me, and I'll adore you just the same.
+Help me, clever person | I need {item}, and I've tried flirting with the smith, and it turns out that he's married to his work. So I'm coming to you. I'll pay {pay}. There's no hurry. I say that to everybody on a mountain, and this time it's true.
+I'm wearing it now | It came, my love! I've been up and down the street in it, and I've been up and down again, and Amparo's asked me to sit down. You're so clever that it's annoying. Here's {pay}, and there's a kiss in the corner of the page, if it hasn't rubbed off.
+The first hour | So you're learning {trade}! The first hour's the worst, everybody hates me in the first hour. Then your legs stop arguing. I've sent {item}. Eat something sweet, don't look up at the top, and don't you dare turn round.
+I SCREAMED | You beat {boss}! I was in the bath when they shouted it up to me, and now the whole of Ocaso knows that I sing! Is everybody all right? How many went in, and how many came out? I'm asking because I'm me. Tell me the number, my love. I just like to see it written down.
+The good light | It's the best ten minutes of the day, and it's going to waste. The hills have gone the color of a peach, and there's a place next to me on the bench, and the dog's looking at it. I'm not saying that you should come. I'm only saying that he's looking.
+
+[quiet]
+open | Fuego isn't smoking. I looked, and it's just a hill, with grass on it. I shouted up at it. I called it something, my love, I won't tell you what. It said nothing. It's like shouting at somebody's photograph.
+reply | They got the bus, in this one. All nine of them did. There was the hugging, and I waved, and I went for coffee. I don't even remember their names here. I can see it on my own face, my love. I don't even remember.
+
+[unmapped]
+first | Nobody goes in front of me, nobody goes behind me, and if the wall winks at you, my love, you keep walking.
+deep | We're a very long way down, mucha. It's just a mountain that's been put in the wrong way up. Drink some water.
+wipe | Give me heads! One, two, that's an elbow, four! We're all here, so we turn round, and we do it properly.
+remember | We got down to depth {depth}, and I tied a bit of ribbon to a pipe, so that whoever finds it knows it belongs to somebody.

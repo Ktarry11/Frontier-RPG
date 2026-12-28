@@ -1,0 +1,127 @@
+{
+ "bond": {
+  "home": "The Underbed",
+  "dials": {
+   "warmth": 1.0,
+   "nerve": 1.6,
+   "pride": 0.9,
+   "restless": 0.8
+  },
+  "likes": [
+   "quest",
+   "full_party"
+  ],
+  "dislikes": [
+   "quest_abandoned",
+   "grinding"
+  ],
+  "stages": {
+   "stranger": "Please stop there, and put your foot back exactly where it was. That's much better. I'm Davit, and now that you're not going to explode, it's a pleasure.",
+   "acquaintance": "At home I cleared landmines. You lie on your belly with a steel rod, and you ask the ground a question every two centimeters. On a good day I did one square meter an hour, and at the end of a year there was a field, and somebody planted wheat in it.",
+   "companion": "My stake was in my hand when it happened. I had one square left in the lane, the light came up out of the grass, and I thought that I'd finally made a mistake. I remember being embarrassed. Then I was lying on the bottom of a river with the fish going by overhead.",
+   "friend": "My sister was at the edge of that field, behind the tape, with my lunch. Anahit is thirty, she farms, and she's never waited behind a tape in her life without complaining. I tell myself that she was standing on ground I'd already cleared.",
+   "sworn": "We have a rule. The man who clears a path walks it first, in front of everybody, so that they know he believes in his own work. From now on I'll walk in front of you."
+  },
+  "moments": [
+   {
+    "id": "the_cap",
+    "stage": "friend",
+    "when": "talk",
+    "prompt": "He's got a faded green cap in his lap with a tiny red flag pinned to it, and he's straightening the flag with one fingertip.",
+    "options": [
+     {
+      "text": "Whose cap was it?",
+      "reply": "It was Old Vazgen's. He trained me, and he did thirty-one years with all of his fingers. When he retired he put it on my head and said that it was lucky. Then he told me there's no such thing as luck, and to keep my chin down.",
+      "trust": 12
+     },
+     {
+      "text": "It's a good color on you.",
+      "reply": "It's a terrible color. It's the color of a field that you shouldn't walk in. Thank you, though, I'll tell Vazgen.",
+      "trust": 2
+     }
+    ]
+   },
+   {
+    "id": "first_wipe",
+    "stage": "any",
+    "when": "wipe",
+    "prompt": "He sits up slowly after the wipe and looks at the ground all round him before he lets anybody else move.",
+    "line": "Nobody stand up yet. Move your fingers first, then your toes, and tell me the number.",
+    "options": [
+     {
+      "text": "Ten and ten, Davit.",
+      "reply": "Then we're richer than some of my teachers. Up, slowly, and we'll look at where we put our feet.",
+      "trust": 8,
+      "mood": 4
+     },
+     {
+      "text": "Can we just go?",
+      "reply": "We can go when I've counted, and I count at the speed that I count.",
+      "trust": 2,
+      "mood": 2
+     }
+    ]
+   }
+  ],
+  "lines": {
+   "bored_warning": "This ground is clean, my friends. I've checked it twice, and now I'm only admiring it.",
+   "leaving_good": "The work's done, and everybody has their feet. I'm going back to Keel-Up, because the riverbed won't clear itself.",
+   "leaving_bored": "There's nothing left to find here, and a man like me gets careless when there's nothing to find. I'll be at Keel-Up.",
+   "after_wipe": "Count your fingers, everybody. Then we'll find the step that did it.",
+   "wipe_warning": "Twice now we've gone down in the same lane. In my trade you stop after the second one, and you look at the map.",
+   "wipe_leave": "Three times is enough. I've been to that funeral, and I won't walk anybody to another one. I'm going home for a while.",
+   "zone_warning": "I don't know this ground, and neither do you. Everything here is bigger than what we brought.",
+   "zone_leave": "No, my friends. A brave man can walk into a field like this one, and that's the whole trouble with it. Come back with me.",
+   "gear_refuse": "Thank you, but I can't lie down flat in that, and one day I'll need to.",
+   "gear_taken": "Take it, please. The best kit that I ever had was a plastic visor and a stubborn teacher.",
+   "gear_short": "I've got a hole here, just over the heart, and it's making me thoughtful.",
+   "gear_upgrade": "This is honest steel. Whoever made it expected somebody to be hit in it.",
+   "back": "You came back by the same path, and that's sensible. I'm ready when you are.",
+   "send_word": "Davit has sent word from Keel-Up. He's finished the row that he was on, and he's got his boots laced.",
+   "walkout_talk": "I left, and I shouldn't leave without telling you why. When a team stops listening to the man at the front, somebody gets hurt. I was afraid it would be you.",
+   "neglect": "It's been long enough for me to clear forty meters by myself. I'd have liked some company for the other forty.",
+   "asked_to_stay": "One more lane together, then, and after that Sprock will need me for his charges.",
+   "on_break": "Davit is clearing the riverbed outside Keel-Up, one square at a time. He'll be free again in a few days.",
+   "mail_yes": "The post came down through the hole in the river, and it was dry, which impressed me. I'll be in {town} before the new moon, and I'll walk on the path.",
+   "mail_later": "I'm needed here, my friend. I've got four charges marked and one that ticks. Ask me again when it doesn't.",
+   "mail_see_me": "I'd rather say this to your face. Come to Keel-Up, and please use the steps.",
+   "quest_abandoned": "Did we leave it half cleared? A field that's half cleared is worse than one that nobody's touched, because people trust it."
+  }
+ },
+ "banter": {
+  "town_arrive": [
+   {
+    "text": "Cobblestones at last. Do you know how relaxing it's going to be to walk on something that somebody has already walked on?",
+    "kind": "open"
+   },
+   {
+    "text": "Give me ten minutes with my boots off, and I'll be nearly pleasant.",
+    "kind": "reply"
+   }
+  ],
+  "dungeon_clear": [
+   {
+    "text": "That's the last of it. If I had a stake left, I'd paint it white and put it in the door.",
+    "kind": "open"
+   }
+  ],
+  "boss_down": [
+   {
+    "text": "He's down, and he went off all at once, the way that the big ones do.",
+    "kind": "reply"
+   }
+  ],
+  "close_call": [
+   {
+    "text": "Flat on the ground, everybody, now!",
+    "kind": "open"
+   }
+  ],
+  "zone_arrive": [
+   {
+    "text": "This is new ground, my friends. Walk where I walk, and look at the pretty hills later.",
+    "kind": "open"
+   }
+  ]
+ }
+}

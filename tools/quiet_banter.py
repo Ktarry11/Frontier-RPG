@@ -316,6 +316,18 @@ QUIET = {
                        "It's four in the morning, and there's bread, in this one. He brings it up two decks, and he burns his fingers every time. I'll be all right in a minute. I can smell it."),
     "mizan_tideweaver": ("Twenty years I cycled from house to house to shout that it's coming. And here it never came. I should ride round and tell them. 'It's all right, everybody! You can go back to sleep!'",
                          "In the shelter, when it's worst, we'd make everyone say their name out loud, one after the other, in the dark. I'll start us off. I'm Mizan, and I'm here."),
+    "davit_legionnaire": ("I walked the whole field, and there wasn't anything in it. No wire, no tin, not a nail. You'd think that I'd be happy. I kept thinking that somebody ought to have dropped something.",
+        "In this one she's eating my lunch, behind the tape, and there isn't any tape. There's just the grass, and it's only grass. Give me a minute with it."),
+    "brody_legionnaire": ("The bus gets there, in this one. It just gets there. It's a Tuesday, and we lose four to one, and I go home. I don't know why that's what's getting me, bud. It's the four to one.",
+        "It's so quiet. You ever been in a rink after everybody's gone home, and they've shut the lights off, and you can hear the ice? I'm gonna yell. Is that okay? I just want to see if it echoes."),
+    "amadou_legionnaire": ("There's no drum. I walked all along that beach, and they were running, all forty of them, and nobody was beating the time for them. They run very well. They don't know what's missing.",
+        "In this one I had the big fight. I saw the poster, and it was yellow, and they'd got my good side. He'd have been standing next to me, saying that I'm warm. I'm not warm here. I'm not warm at all."),
+    "adnan_legionnaire": ("He came on time, in this one. I looked at the clock over the baker's, and there he was, ten exactly, with his collar done up. I didn't know him for a second. I thought, who's that poor man, hurrying like that?",
+        "All the shops are open and nobody's hammering. Do you hear it? No, that's what I mean. I'd give anything for one of them to hit his thumb."),
+    "vikram_legionnaire": ("He came to the airport. That's all that's different. He's got his good shoes on, and he's holding my bag, and he doesn't know where to stand. I'd have shown him where to stand.",
+        "I threw it, and there's nobody to go and get it. It's still out there somewhere. You'd think that'd be a nice feeling."),
+    "itzel_legionnaire": ("Fuego isn't smoking. I looked, and it's just a hill, with grass on it. I shouted up at it. I called it something, my love, I won't tell you what. It said nothing. It's like shouting at somebody's photograph.",
+        "They got the bus, in this one. All nine of them did. There was the hugging, and I waved, and I went for coffee. I don't even remember their names here. I can see it on my own face, my love. I don't even remember."),
 }
 
 

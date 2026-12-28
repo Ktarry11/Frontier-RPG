@@ -1,0 +1,127 @@
+{
+ "bond": {
+  "home": "The Wandering Wood",
+  "dials": {
+   "warmth": 1.3,
+   "nerve": 1.3,
+   "pride": 1.5,
+   "restless": 1.1
+  },
+  "likes": [
+   "boss",
+   "full_party"
+  ],
+  "dislikes": [
+   "grinding",
+   "quest_abandoned"
+  ],
+  "stages": {
+   "stranger": "Welcome, welcome, you may look, everybody looks. I'm Amadou Sarr, the Lion of Pikine, and I'm not cold.",
+   "acquaintance": "At home I'm a wrestler. It's not the kind on the television with the chairs. It's laamb, on the sand, with the drums, and the whole country watches. Twenty-six fights, and only two men ever put me on my back, and I'm still in contact with both of them.",
+   "companion": "I was in the sea when it came. Every morning we ran in the deep sand and we finished in the waves, and Uncle Pape stood on the beach with his drum and beat the time. The light was in the water. I heard the drum for a long while after I couldn't see him.",
+   "friend": "Uncle Pape is my mother's brother. He found me when I was fourteen, throwing boys twice my size into the fish baskets. He said, you've got the body, now I'll give you the head. He's sixty-eight years old, he's got a bad knee and a worse temper, and somewhere in this world there's a man beating a drum. I listen for it.",
+   "sworn": "When a wrestler comes into the arena he isn't alone. His whole quarter walks in behind him, singing his name. I used to think that they were there for me. Now I think that I was there for them. So, my friend, I'll walk in behind you."
+  },
+  "moments": [
+   {
+    "id": "the_charm",
+    "stage": "friend",
+    "when": "talk",
+    "prompt": "He's sitting with a leather charm band across his knee, rubbing oil into it with his thumb. One of the little pouches has been sewn shut twice.",
+    "options": [
+     {
+      "text": "What's in the pouches?",
+      "reply": "A verse of the Quran, some words from my grandmother, and in the third one, sand from the beach at Pikine. Uncle Pape filled it himself. He said, when you're far away, you'll still be standing on it.",
+      "trust": 12
+     },
+     {
+      "text": "Does it work?",
+      "reply": "I'm alive, I'm handsome, and I've got all of my toes in this terrible climate. You tell me.",
+      "trust": 2
+     }
+    ]
+   },
+   {
+    "id": "first_wipe",
+    "stage": "any",
+    "when": "wipe",
+    "prompt": "He lies on his back after the wipe with his arms spread wide, looking up, as if he's waiting for somebody to count.",
+    "line": "That's a fall. I admit it. Now get up slowly, my friends, and leave them something to be afraid of.",
+    "options": [
+     {
+      "text": "Get up, champion.",
+      "reply": "Ha, yes, say it again, and louder, and beat on something while you say it!",
+      "trust": 8,
+      "mood": 4
+     },
+     {
+      "text": "I think I broke something.",
+      "reply": "Let me see it. No, that's only the pride, and it heals crooked, but it heals.",
+      "trust": 4,
+      "mood": 2
+     }
+    ]
+   }
+  ],
+  "lines": {
+   "bored_warning": "These ones fall down before I've touched them, my friends. At home we'd call that housework.",
+   "leaving_good": "That was worthy of drums. I'm going back to Tanglefoot, to stand near the soup and tell them about it.",
+   "leaving_bored": "I'm becoming soft here, look at my arm. Don't look at my arm. I'll be in Tanglefoot.",
+   "after_wipe": "We were thrown. It happens to champions. Shake off the sand.",
+   "wipe_warning": "I've lost twice in my whole career, and I've matched it this afternoon. Change something, my friend, please.",
+   "wipe_leave": "No, Uncle Pape would have thrown in the towel, and then he'd have thrown the bucket. I'm going to go and rest.",
+   "zone_warning": "These are heavyweights, my friend. You don't put a boy in with heavyweights because he's brave.",
+   "zone_leave": "I'm proud, but I'm not foolish, and my uncle beat the difference into me with a sandal. We should leave this arena.",
+   "gear_refuse": "You're generous, but look at it, and then look at me. One of us would be embarrassed.",
+   "gear_taken": "It's yours, please. I used to fight in a cloth and some milk.",
+   "gear_short": "My armor has gaps in it. The cold has found every one of them, and it's introducing its family.",
+   "gear_upgrade": "Oh, now that's an entrance! Walk behind me, somebody, and sing!",
+   "back": "You've come back for me, naturally! Let me finish the soup.",
+   "send_word": "Amadou has sent word from Tanglefoot. He's rested, he's oiled his charms, and he says that he's still not cold.",
+   "walkout_talk": "I left you, and a man should explain himself. I was losing, and nobody was singing, and I didn't know who I was. That isn't your fault. I'd like to try again.",
+   "neglect": "A champion without a fight is a large man standing in a field. I've been standing in a field, my friend, and there were pigs.",
+   "asked_to_stay": "You ask well. For you, one more round, and after that Ansel needs somebody to hold the clock tower.",
+   "on_break": "Amadou is in Tanglefoot, holding up the end of somebody's house while they put the wheels back on. A few more days.",
+   "mail_yes": "I've had your letter, and I read it standing on a barrel, so that everybody could hear. I'm coming to {town}, so look for me before the week's end. Prepare the drums, or a bucket.",
+   "mail_later": "This week I'm needed, my friend. An old lady is gluing down her cups, and I'm the only one tall enough for the shelf. Ask me again soon.",
+   "mail_see_me": "There are matters that want a face. Come to Tanglefoot, and we'll drink tea three times and settle it.",
+   "quest_abandoned": "We gave our word, and now we're walking away from it? In Pikine they'd sing about that, and it wouldn't be a nice song."
+  }
+ },
+ "banter": {
+  "town_arrive": [
+   {
+    "text": "Good people of this town, you may relax, I've arrived! Where does one eat?",
+    "kind": "open"
+   },
+   {
+    "text": "He means that he's hungry. I mean that I'm hungry. We'll all go together, because nobody eats alone.",
+    "kind": "reply"
+   }
+  ],
+  "dungeon_clear": [
+   {
+    "text": "Beat something, somebody, a pot, a shield, I don't mind! A win without drums is only exercise!",
+    "kind": "open"
+   }
+  ],
+  "boss_down": [
+   {
+    "text": "On his back! Both shoulders, you all saw it, and I'll be telling it for a year!",
+    "kind": "reply"
+   }
+  ],
+  "close_call": [
+   {
+    "text": "Hold on to me, I don't fall down!",
+    "kind": "open"
+   }
+  ],
+  "zone_arrive": [
+   {
+    "text": "So this is the next arena. The seats are poor, and there's a draft, but I've seen worse crowds.",
+    "kind": "open"
+   }
+  ]
+ }
+}

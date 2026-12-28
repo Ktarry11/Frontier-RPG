@@ -1,6 +1,42 @@
 {
  "_about": "Wave 3, how the recruits get on. Written by tools/build_relationships.py from tools/wave3/; read by world/relationship_manager.py.",
  "traits": {
+  "adnan_legionnaire": {
+   "talk": "middle",
+   "humour": "dry",
+   "manner": "gentle",
+   "pace": "steady",
+   "is": [
+    "maker",
+    "host",
+    "patient"
+   ],
+   "likes": [
+    "maker",
+    "patient",
+    "funny"
+   ],
+   "dislikes": [
+    "loud",
+    "showoff"
+   ],
+   "tags": [
+    "craft",
+    "kitchen",
+    "music"
+   ],
+   "warm_to": [
+    "tobias_paladin",
+    "facundo_chronomancer",
+    "karmenu_runemaster"
+   ],
+   "wary_of": [
+    "ryan_warlock"
+   ],
+   "spar": [
+    "arben_rogue"
+   ]
+  },
   "adrian_templar": {
    "talk": "middle",
    "humour": "earnest",
@@ -128,6 +164,44 @@
    ],
    "wary_of": [],
    "spar": []
+  },
+  "amadou_legionnaire": {
+   "talk": "talker",
+   "humour": "joker",
+   "manner": "formal",
+   "pace": "bold",
+   "is": [
+    "sporty",
+    "showoff",
+    "young",
+    "fighter"
+   ],
+   "likes": [
+    "funny",
+    "sporty",
+    "honest"
+   ],
+   "dislikes": [
+    "cynic",
+    "quiet"
+   ],
+   "tags": [
+    "ring",
+    "sport",
+    "music",
+    "faith"
+   ],
+   "warm_to": [
+    "hector_witchdoctor",
+    "sione_tideweaver",
+    "bruno_templar"
+   ],
+   "wary_of": [
+    "stelios_necromancer"
+   ],
+   "spar": [
+    "tariq_bloodmage"
+   ]
   },
   "amber_druid": {
    "talk": "quiet",
@@ -455,6 +529,42 @@
     "emre_rogue"
    ]
   },
+  "brody_legionnaire": {
+   "talk": "talker",
+   "humour": "joker",
+   "manner": "gentle",
+   "pace": "bold",
+   "is": [
+    "sporty",
+    "fighter",
+    "easygoing"
+   ],
+   "likes": [
+    "funny",
+    "worker",
+    "sporty"
+   ],
+   "dislikes": [
+    "posh",
+    "cynic"
+   ],
+   "tags": [
+    "sport",
+    "snow",
+    "road"
+   ],
+   "warm_to": [
+    "etienne_mage",
+    "hugo_guardian",
+    "rhodri_knight"
+   ],
+   "wary_of": [
+    "fiona_witchhunter"
+   ],
+   "spar": [
+    "ivan_warrior"
+   ]
+  },
   "bruno_templar": {
    "talk": "talker",
    "humour": "joker",
@@ -756,6 +866,42 @@
    ],
    "wary_of": [],
    "spar": []
+  },
+  "davit_legionnaire": {
+   "talk": "quiet",
+   "humour": "dry",
+   "manner": "gentle",
+   "pace": "careful",
+   "is": [
+    "patient",
+    "outdoors",
+    "worker"
+   ],
+   "likes": [
+    "patient",
+    "careful",
+    "honest"
+   ],
+   "dislikes": [
+    "reckless",
+    "loud"
+   ],
+   "tags": [
+    "stone",
+    "mountains",
+    "growing"
+   ],
+   "warm_to": [
+    "bashir_witchhunter",
+    "tarek_templar",
+    "giorgi_primalist"
+   ],
+   "wary_of": [
+    "renata_rogue"
+   ],
+   "spar": [
+    "osvaldo_warlock"
+   ]
   },
   "delroy_witchdoctor": {
    "talk": "middle",
@@ -1878,6 +2024,44 @@
    ],
    "wary_of": [],
    "spar": []
+  },
+  "itzel_legionnaire": {
+   "talk": "talker",
+   "humour": "joker",
+   "manner": "blunt",
+   "pace": "steady",
+   "is": [
+    "outdoors",
+    "young",
+    "host",
+    "bossy"
+   ],
+   "likes": [
+    "funny",
+    "outdoors",
+    "honest"
+   ],
+   "dislikes": [
+    "showoff",
+    "reckless"
+   ],
+   "tags": [
+    "spanish",
+    "mountains",
+    "hosts",
+    "rescue"
+   ],
+   "warm_to": [
+    "ximena_primalist",
+    "pasang_primalist",
+    "alonso_pyromancer"
+   ],
+   "wary_of": [
+    "mauricio_reaper"
+   ],
+   "spar": [
+    "emiliano_pyromancer"
+   ]
   },
   "ivan_warrior": {
    "talk": "quiet",
@@ -4455,6 +4639,43 @@
    "wary_of": [],
    "spar": []
   },
+  "vikram_legionnaire": {
+   "talk": "middle",
+   "humour": "joker",
+   "manner": "blunt",
+   "pace": "bold",
+   "is": [
+    "sporty",
+    "young",
+    "competitive",
+    "outdoors"
+   ],
+   "likes": [
+    "honest",
+    "sporty",
+    "worker"
+   ],
+   "dislikes": [
+    "posh",
+    "careful"
+   ],
+   "tags": [
+    "sport",
+    "growing",
+    "numbers"
+   ],
+   "warm_to": [
+    "bakyt_hunter",
+    "saoirse_starcaller",
+    "anjali_druid"
+   ],
+   "wary_of": [
+    "graham_warlock"
+   ],
+   "spar": [
+    "enzo_cultist"
+   ]
+  },
   "vuk_knight": {
    "talk": "middle",
    "humour": "joker",
@@ -4722,6 +4943,60 @@
   }
  },
  "lines": {
+  "adnan_legionnaire": {
+   "meet": "Adnan Begic, coppersmith, from Sarajevo. If you've ever bought a small pot on holiday, I'm sorry about the price.",
+   "meet_neighbour": "We share a wall now, so you'll hear a hammer. If I stop, come and check on me.",
+   "ask_home": "What did your street sound like? Everybody tells me how a place looks, and I never know what to do with that.",
+   "ask_work": "Those hands used to be busy, I can tell. What were they making? You keep looking for something to put in them.",
+   "answer_home": "A valley full of roofs, with snow on the hills, and one street where everybody's hitting something. You learn to talk between the blows.",
+   "answer_work": "I turned flat things into round things. My father said that there's no more to it than that, and he said it for fifty years.",
+   "chat_food": "Cevapi, ten of them, in the warm bread, with raw onion, from the place by the fountain. You eat them with your fingers, and you don't breathe on anybody until Thursday.",
+   "chat_sleep": "I sleep well when there's noise. It's the quiet that gets me up. I go round and check that everybody's only asleep.",
+   "chat_missing": "The tram going round the corner before it was light, screaming like a pig. I cursed it every day of my life.",
+   "chat_here": "I was looking down into a coffee pot, and I looked up, and there was a river going the wrong way. I thought, right, that's me, I've finally gone like my uncle.",
+   "tease_quiet": "{name}'s had one sentence today, and it was to the horse. The horse was very moved.",
+   "tease_talker": "{name} is on the third story now, and I'm still waiting for the man in the first one to get off the bus.",
+   "tease_careful": "{name} measured it four times, and cut it once, and it's still short. It happens to the best families.",
+   "tease_bold": "{name} came through that door like the police.",
+   "tease_any": "{name}, my dear, who sold you that hat? I only want to talk to him.",
+   "tease_back": "Good, {name}, that one's got an edge on it. Did you make it yourself?",
+   "take_it_kindly": "You've hit me, {name}, and I've rung a little. It's what I'm for.",
+   "bristle": "You can laugh at my coffee, {name}, and you can laugh at my beard. Not the second cup.",
+   "needle_quiet": "You've been sitting on that remark for an hour. Hatch it, please.",
+   "needle_talker": "Your spoon's still going round, my dear. The sugar dissolved some time ago.",
+   "needle_careful": "It's good that you check. It's wonderful that you check, and it's going to be dark soon.",
+   "needle_bold": "You've put a hole in it. You hit it hard so that people would look, and they looked, and there's a hole.",
+   "needle_any": "You're like a tap in the next room. It's not loud, and it's all night.",
+   "bite_back": "I was making things that last a hundred years, and you were doing what, exactly? No, take your time.",
+   "hurt": "Excuse me, I'll just see to the fire. There's nothing wrong with the fire.",
+   "laugh_off": "My mother-in-law said worse, and she was giving a speech at the time.",
+   "apologise": "I said a cruel thing in a nice voice, and that's the worst way to do it. I'm sorry for it. Will you sit?",
+   "double_down": "You got it slowly so that you'd hear all of it. I'm not taking it back, but I'll pour you a coffee.",
+   "confide": "{name}, I'll tell you something that I don't tell people. I've started to forget what he hums when he does the dishes. I know that he hums.",
+   "listen": "Come here, {name}. I'll be doing something with my hands, so you needn't look at me. It's easier that way.",
+   "look_out": "{name}, the window, get away from the window!",
+   "accept": "You've got careful hands, {name}. My thanks to them. If you ever want a trade, there's a stool.",
+   "deflect": "It's a dent, {name}, only a dent. I've sold worse to Austrians.",
+   "check_in": "You've drunk that without tasting it, {name}. Something's the matter.",
+   "blame": "Somebody left the door open, and the whole winter came in. We'll talk about it when it's warm.",
+   "thank": "You stood in front of me. My dear, I'm thirty-eight, and I've got a bad back, and I wasn't worth it. Thank you.",
+   "brush_off": "No thanks needed, I was only leaning in that direction.",
+   "worry": "Hold this cup, {name}. It's warm, just hold it, and tell me what the pattern is. It's tulips, yes, and how many are there?",
+   "handed_down": "It's got your shape already. I'd only be borrowing it.",
+   "hand_fine": "Wear it in good health, as we say, and may it outlive the pair of us.",
+   "hand_sulk": "No, no, I'm admiring it from here. My eyes are still good.",
+   "turn_friendly": "You drank the whole cup, {name}, even the mud at the bottom. I'll keep you.",
+   "turn_friends": "You know where the sugar is, {name}, so don't ask me. That's how you can tell that you live here.",
+   "turn_grating": "We rub, you and I. Some things get a shine that way, and some things get a hole.",
+   "turn_rivals": "I'd sooner share a trench with you than a table. I mean both halves of that.",
+   "make_up": "I've made too much coffee, and I'm too old to be angry on an empty stomach. Come and sit.",
+   "defend": "Say it to me, my dear. {name} has had a long day, and I've got all evening.",
+   "friend_left": "I put {name}'s cup out this morning without thinking. Now there are two of them.",
+   "friend_back": "Look at you, {name}. You've lost weight. Sit, before I say something soft.",
+   "common_craft": "You turned it over to look at the bottom. Nobody does that but us. What do you make?",
+   "common_kitchen": "You salted that without measuring. So whose kitchen was it?",
+   "common_music": "You're humming, and it's the harmony, and not the tune. Who left you with that?"
+  },
   "adrian_templar": {
    "meet": "My name's Adrián, and I'll tell you the plan once, properly. I'd like you to tell me if I've got it wrong.",
    "meet_neighbour": "I've seen you in Astranaar, I think, but we've never been introduced. I'm Adrián, and it's good to meet you properly.",
@@ -4938,6 +5213,61 @@
    "friend_back": "There you are, {name}. You've lost weight, and I'll be keeping an eye on that.",
    "common_medic": "Fourteen years nursing on a children's ward, me. You learn to count heads and beds without even thinking about it.",
    "common_night_work": "I did nights for fourteen years. I still feel most awake at four in the morning, and I don't think that'll ever change."
+  },
+  "amadou_legionnaire": {
+   "meet": "Amadou Sarr, wrestler, from Pikine, by Dakar, in Senegal. You may have seen my picture on a bus.",
+   "meet_neighbour": "You're my neighbor, so you're my guest. Come at sunset, bring a cup, and bring your troubles.",
+   "ask_home": "Describe your home to me. Begin with the food, please, and then the people.",
+   "ask_work": "So what were you famous for, before this? Everyone was a champion of something.",
+   "answer_home": "Pikine, it's loud, and it's full of sand and children and radios, and the sea's at the end of it. You can't be lonely there, I've tried.",
+   "answer_work": "I threw very large men on to the ground, and people sang while I did it. It's an excellent profession.",
+   "chat_food": "Thieboudienne, my friend. It's fish and rice, red, out of one big bowl, and my mother pushes the best piece over to your side. If you ask whose piece it is, you've insulted her.",
+   "chat_sleep": "I sleep the way that a king would if he'd been hit with a door. My sisters used to paint my toenails, and I found out at training.",
+   "chat_missing": "The beach before it's light, forty of us running, and not one word, only feet and the drum.",
+   "chat_here": "I came up out of the sea with my eyes shut, and I opened them, and it was a wood. The trees were wet, I was wet, and an old man was shouting at me to hold on to something. So I held on to a tree, and it walked.",
+   "tease_quiet": "{name} says nothing, like a great wrestler before a fight, or like a goat. We'll see which.",
+   "tease_talker": "{name} talks even more than I do. I didn't know that it could be done.",
+   "tease_careful": "{name} tested the water, and then tested the towel.",
+   "tease_bold": "{name} has the heart of a lion, and today, sadly, also the map-reading.",
+   "tease_any": "{name}, I've seen your fighting stance, and I'd like to offer it a chair.",
+   "tease_back": "Good, {name}, good! You'll need two more like that before I sit down!",
+   "take_it_kindly": "My sisters have said worse to me at breakfast, {name}, and they were passing me the bread.",
+   "bristle": "Laugh at my hat, {name}, and at my dancing. You won't laugh at the man who taught me.",
+   "needle_quiet": "Speak, please, a silent man in my corner is only furniture.",
+   "needle_talker": "You've said it three times now, and it hasn't grown.",
+   "needle_careful": "By the time you're ready, my friend, I'll be a grandfather.",
+   "needle_bold": "That wasn't courage. That was a man running to be looked at, and I should know.",
+   "needle_any": "You're scratching at me today like a wool shirt.",
+   "bite_back": "Two men have put me on my back, and you aren't either of them.",
+   "hurt": "So that's what you see when you look at me. I'll go and stand with the trees.",
+   "laugh_off": "Ha, they've sung worse about me, in rhyme, with drums!",
+   "apologise": "I puffed myself up at you, and there was nothing in it but air. I ask your pardon, properly, with my hand here.",
+   "double_down": "I won't bow my head for that. It needed saying, and I've got the chest for it.",
+   "confide": "{name}, come closer. I'm cold, I've been cold since I came here. You mustn't tell anybody, I've made it a whole part of my character.",
+   "listen": "Sit, {name}, sit. There'll be three glasses of tea. The first is bitter, the second's sweeter, and by the third you'll have told me.",
+   "look_out": "{name}, get down, it's behind you!",
+   "accept": "{name}, you've got a healer's hand, and I've got a mountain of a shoulder. Take your time going round it.",
+   "deflect": "Do you mean this, {name}? It's a mosquito bite. It's a mosquito with an axe.",
+   "check_in": "{name}, your face is sitting down, and the rest of you's still standing. What is it?",
+   "blame": "Somebody turned their back in the ring. I won't say who. They're looking at their feet.",
+   "thank": "You caught me before my shoulders touched! I'll put you in my song, my friend, and you'll get your own verse!",
+   "brush_off": "Pay it no mind, I lifted you with the small arm.",
+   "worry": "Breathe with my drum, {name}. In, and out. I'll beat it slower, and you'll come down with it. You're doing well.",
+   "handed_down": "It should go to you. On me it'd be a necklace.",
+   "hand_fine": "Wear it well! I look good in everything, so I can wait.",
+   "hand_sulk": "I see, the Lion will continue in his rags.",
+   "turn_friendly": "I've been watching you, {name}, and you eat like a decent person. We'll be friends.",
+   "turn_friends": "You've got a place at my mother's bowl, {name}. I've no greater thing to give.",
+   "turn_grating": "We're two drums, my friend, playing two different songs.",
+   "turn_rivals": "We'll settle this one day on the sand, with music. Until then, my shield's in front of you, and it annoys me too.",
+   "make_up": "We've both been roosters about it. Come and drink tea, and we'll be hens.",
+   "defend": "Stand away from {name}! If you've got something to throw, throw it at me, I'm a better target.",
+   "friend_left": "There's no {name} at the fire tonight, and the bowl's too big.",
+   "friend_back": "{name} has returned! Clear the road! I'm going to pick you up, and there's nothing you can do!",
+   "common_ring": "You tape your wrists like somebody who's been paid to. Where did you fight?",
+   "common_sport": "I saw you jump that wall. You used to train, my friend. What was it?",
+   "common_music": "You're tapping your foot, and you're tapping it right. Who taught you?",
+   "common_faith": "You closed your eyes before you ate. So did I. It's good to have company in it."
   },
   "amber_druid": {
    "meet": "I'm Amber, a druid, and I work slow. Don't expect me to hurry.",
@@ -5480,6 +5810,60 @@
    "common_medic": "I keep a list of every medic from Earth I've ever met. You're going on it, {abi|abla}, if you're not already.",
    "common_turkish": "You speak Turkish! {Abi|Abla}, I haven't spoken my own language properly in months, let me talk."
   },
+  "brody_legionnaire": {
+   "meet": "Brody Kowalchuk, Moose Jaw, Saskatchewan. Yeah, that's a real place, and yeah, there's a giant moose.",
+   "meet_neighbour": "Howdy, neighbor, if you hear a thump in the night, that's just me rolling out of bed. It's fine, the floor's used to me.",
+   "ask_home": "So where're you from? Is it cold? Tell me it's cold.",
+   "ask_work": "You've got real-job hands, bud, like a guy with a desk. Was there a chair, and did it spin?",
+   "answer_home": "It's flat, bud. It's so flat that you can watch your dog run away for three days. But the sky, man, there's just so much of it.",
+   "answer_work": "I got paid four hundred and fifty bucks a week to get punched on skates. I'd have done it for the bus pass.",
+   "chat_food": "My baba's perogies, with the onions and too much sour cream. She'd do four hundred before Christmas, and she'd count them, because she knew about me.",
+   "chat_sleep": "I can sleep on anything that moves. Bus, boat, back of a pickup. It's beds I've got trouble with. They just sit there.",
+   "chat_missing": "That first step on fresh ice, when it creaks at you. I used to go in early and just stand there like a goof.",
+   "chat_here": "So I come to on a dock, and there's fog, and there's a guy playing accordion, and he goes, whaddya at, b'y? And I thought, okay, I died, and heaven's Newfoundland.",
+   "tease_quiet": "{name}, buddy, blink twice if you're having a nice time.",
+   "tease_talker": "{name}'s got a real motor on them, eh? I'm just gonna draft in behind and save my energy.",
+   "tease_careful": "{name} read the instructions on a sandwich today. I watched it happen.",
+   "tease_bold": "{name} goes into the corners like there's money in there. I love it, I'm terrified.",
+   "tease_any": "{name} fell asleep in the soup, you guys. I just want everybody to have that picture in their heads.",
+   "tease_back": "Ohhh, {name}'s got jokes! Get this guy a radio show!",
+   "take_it_kindly": "Ha, that's a good one, {name}. I've been chirped by twelve thousand people in Boise, and that was better.",
+   "bristle": "Hey, {name}, not the head stuff, okay? You can have everything else.",
+   "needle_quiet": "You gotta talk out there, bud. I can't cover for you if I don't know where you are.",
+   "needle_talker": "Oh my gosh, breathe. There's other people on the bench.",
+   "needle_careful": "We're gonna get called for delay of game here, eh?",
+   "needle_bold": "You skated right past your own guy to go be a hero. I saw you.",
+   "needle_any": "You're really working at it today, aren't you? I'm being so nice right now, you've got no idea.",
+   "bite_back": "Yeah, I'm a dumb guy who gets hit. You wanna know why you didn't get hit? Do the math.",
+   "hurt": "Nah, I'm good. I'm gonna go tape something.",
+   "laugh_off": "Buddy, my own mom's got a sign with my penalty minutes on it. You can't hurt me.",
+   "apologise": "I hit you way too hard with that, and you didn't have it coming. I'm sorry, bud. You want to hit me? You can hit me.",
+   "double_down": "Nope, that one I meant. You don't leave a guy alone in the corner, not ever.",
+   "confide": "{name}, can I tell you a thing? I forget words sometimes. Just little ones, like fork. I was gonna get it looked at after the season.",
+   "listen": "C'mere, {name}, sit down. I've heard a lot of guys cry on a bus, I'm really good at it.",
+   "look_out": "{name}, heads up, heads up!",
+   "accept": "Aw jeez, thanks, {name}. You've got gentle hands. Our trainer had hands like a garage door.",
+   "deflect": "It's just blood, {name}, I've got tons. Go see about the little guy.",
+   "check_in": "You're sitting at the end of the bench, {name}. That's the sad end, so scooch over.",
+   "blame": "We got caught watching, you guys. All of us, but some of us were watching real hard.",
+   "thank": "You came over the boards for me. Nobody does that. That's, like, my whole job, and you just did it.",
+   "brush_off": "Pfft, I was in the neighborhood.",
+   "worry": "Hey, hey, look at my dumb face, {name}. How many teeth am I missing? That's right, you stay right here with me.",
+   "handed_down": "Take it, buddy. You're gonna look so good, I'm mad about it.",
+   "hand_fine": "All yours, I'd just bend it.",
+   "hand_sulk": "No, no, it's cool. I'll just get hit with nothing on, like a caveman.",
+   "turn_friendly": "I've decided that I like you, {name}. There's no paperwork, it's just done.",
+   "turn_friends": "You're my guy, {name}. That's it, that's the speech.",
+   "turn_grating": "I like pretty much everybody, and you're really making me earn it.",
+   "turn_rivals": "We're not gonna be buddies, and that's okay. Somebody comes at you, though, they're still coming through me.",
+   "make_up": "Bud, this is dumb. I'm dumb, you're dumb, let's go split a pie and be dumb together.",
+   "defend": "Whoa, whoa, whoa! You got a problem with {name}, you've got a problem with me, and I'm bigger.",
+   "friend_left": "It's weird without {name}. I saved them the window seat and everything.",
+   "friend_back": "{name}, get in here! No, I'm hugging you, it's happening, just let it happen!",
+   "common_sport": "You're standing like you just heard an anthem. What'd you play, bud?",
+   "common_snow": "Okay, coldest you've ever been, go. I'm warning you, I've got a really good one.",
+   "common_road": "You packed that bag in about nine seconds. How many years were you on the road?"
+  },
   "bruno_templar": {
    "meet": "Bruno, {meu irmão|minha irmã}, nice to meet you! I'm a templar, I box, and I smile more than a templar should.",
    "meet_neighbour": "You're at the Bulwark too, no? I've seen you round the quarter. I'm Bruno, and I train the recruits by the wall.",
@@ -6020,6 +6404,60 @@
    "common_north_england": "You're from up north, aren't you? I can hear it. Sheffield, me, and you're the first proper accent I've heard in months.",
    "common_parent": "I've a grown-up girl of my own, tougher than me. That's all you're getting for now, love.",
    "common_factory": "Twenty-two years on a steel floor, me, on a four-man crew. You stand like somebody who's waited for a hooter, so I reckon you've done it too."
+  },
+  "davit_legionnaire": {
+   "meet": "Davit Sargsyan, from Goris, in the south of Armenia. I cleared mines, so if I stare at your feet, it's a kindness.",
+   "meet_neighbour": "We're neighbors, then. I've walked all round your tent already. You're quite safe.",
+   "ask_home": "What was your street made of? Was it stone, or wood, or one of those places with a lot of glass?",
+   "ask_work": "What did they pay you for, before? I'd guess that you were careful at it.",
+   "answer_home": "A town in a gorge, with stone houses and older caves above them. In October every roof is orange with apricots, and you can't hear yourself think for wasps.",
+   "answer_work": "I found things that somebody had buried and forgotten, and I took them out before a child did. It's gardening, more or less.",
+   "chat_food": "Lavash out of the oven in the ground, with cheese and tarragon and a whole tomato. My mother would slap it on the wall with her bare arm and never burn a hair.",
+   "chat_sleep": "I sleep on my stomach. My wife left me over it, or so she said. There was a longer list.",
+   "chat_missing": "Fog coming up the gorge in the morning, so that only the church is left. You'd think that the town had been cleared.",
+   "chat_here": "There I was, lying in river mud with my arms out in front of me, exactly the way I'd been lying in the grass. For a minute I just carried on working.",
+   "tease_quiet": "{name} hasn't spoken since breakfast. In a minefield I'd have been calling out a name by now.",
+   "tease_talker": "{name} could talk a fuse into going off early, just to have some peace.",
+   "tease_careful": "{name} looks before every step, and I'm nearly in tears over here.",
+   "tease_bold": "If {name} had worked for me, I'd have had a very short time to enjoy it.",
+   "tease_any": "{name} walks like a man carrying a wardrobe downstairs. I say it with love.",
+   "tease_back": "You're not wrong, {name}. My sister says it with more swearing.",
+   "take_it_kindly": "It's a fair hit, {name}, and I've been hit by experts.",
+   "bristle": "Don't make a joke about the field, {name}. Choose something else, and I'll laugh at it.",
+   "needle_quiet": "Say it out loud, please. I've spent my life near things that gave no warning.",
+   "needle_talker": "If you'd stop for one breath, I could hear whether anything's coming.",
+   "needle_careful": "I'm a careful man, and even I'm waiting for you.",
+   "needle_bold": "You ran, and I've buried two men who ran, so forgive me if I don't clap.",
+   "needle_any": "You're standing on my last nerve, and I'd like you to step off it slowly.",
+   "bite_back": "I'm slow, yes. Show me the people you got killed by being quick, and then tell me again.",
+   "hurt": "I'll walk round the camp for a while. I don't need anybody with me.",
+   "laugh_off": "Worse things have been thrown at me, and some of them had pins in.",
+   "apologise": "My voice went up, and it shouldn't have. That's how people get frightened, and frightened people move. Forgive me for it.",
+   "double_down": "You'd get it from me twice, and just as loudly. Your foot was already coming down.",
+   "confide": "{name}, can I tell you something? Anahit asked me to eat with her first, before I did the last square. I said that I'd be ten minutes.",
+   "listen": "Come and lie down, {name}. I'm very good at lying still and saying nothing. It's practically my degree.",
+   "look_out": "{name}, don't move your left foot!",
+   "accept": "I'm grateful, {name}. My hands are steady, it's only the rest of me.",
+   "deflect": "That's nothing, {name} jan. I've still got the full set of everything.",
+   "check_in": "You've been staring at one spot on the floor, {name}, and I know what that usually means. What did you find?",
+   "blame": "Somebody stepped off the path, and we all paid for it. I'm not angry, I'm counting.",
+   "thank": "My collar's torn, and that's your doing. I've had that done once before, and I still send him apricots.",
+   "brush_off": "You were in the way of something, so I moved you. It's only habit.",
+   "worry": "Look at my hand, {name}, and not at the blood. Breathe in while it opens, and out while it closes. That's it exactly.",
+   "handed_down": "It's too fine for a man who works lying down. You have it.",
+   "hand_fine": "Take it, and I'll wait for the next one. I'm known for waiting.",
+   "hand_sulk": "Of course, give it away. I'll sew another patch on the patch.",
+   "turn_friendly": "You put your cup down softly, {name}. I noticed that. We'll get on.",
+   "turn_friends": "You can walk behind me, {name}, and you can walk in front, and there are about four people like that.",
+   "turn_grating": "We're each other's bad weather, you and I. I'll still tell you where to step.",
+   "turn_rivals": "I'll never shake your hand, and I'll never let you die either. You can be annoyed about both.",
+   "make_up": "I've been carrying this about for days, and it's a stupid thing to carry. There's mulberry vodka, so sit down.",
+   "defend": "You can stop there. I saw {name}, and I saw where they were standing when it went wrong, and it was in front of you.",
+   "friend_left": "{name}'s place on the path is empty. I keep leaving the gap.",
+   "friend_back": "So it's you, {name}. Did you wipe your feet? Then come here.",
+   "common_stone": "You touched that wall before you leaned on it. What did you build, or what did you break?",
+   "common_mountains": "You don't look down, and you don't look up either, so you were born on a slope. Whose mountains were they?",
+   "common_growing": "There's soil under your nails, and it isn't from here. What did you grow?"
   },
   "delroy_witchdoctor": {
    "meet": "I'm Delroy, and I brew. Drink this, and don't ask what's in it, yuh wouldn't thank me.",
@@ -8010,6 +8448,61 @@
    "common_scots": "Scottish, are you? Och, thank God for a proper voice. Whereabouts are you from?",
    "common_wild": "I've spent more of my life on the hill than off it, stalking and waiting. People who've lived outdoors learn to listen before they look.",
    "common_sport": "I shot biathlon for Scotland, skiing and shooting. Anybody who's competed seriously knows how much of it's just breathing."
+  },
+  "itzel_legionnaire": {
+   "meet": "Itzel Solares, from Antigua, in Guatemala. I'm your guide. You haven't hired me, but you will.",
+   "meet_neighbour": "So we're neighbors! I'll be in your kitchen by Thursday, so you may as well give me a key.",
+   "ask_home": "Tell me what you could see from your window. Don't tell me the country, everybody's got a country.",
+   "ask_work": "So, before this, you were... No, wait, let me guess, I'm very good. It's something with a chair in it.",
+   "answer_home": "Three volcanoes and a yellow arch. You can hang your washing out, and there's one smoking behind it, and nobody even looks.",
+   "answer_work": "I walked up a mountain twice a week with people who'd said that they were fit. I've carried a lawyer.",
+   "chat_food": "Hot chocolate, the real kind, with water and cinnamon and a bit of chili. You drink it at the top, in the dark, and you forgive everybody.",
+   "chat_sleep": "I wake up at half past three, wherever I am. It's when you get them up for the summit. I lie there, and there's nobody to get up.",
+   "chat_missing": "It's the noise. It isn't a bang, it's lower, it comes up through your boots. The windows rattle, and my grandmother says, 'Yes, yes, we heard you.'",
+   "chat_here": "I came down on a hill with stripes on it like a skirt, and an old man looked at me, and he said that I was standing on a Wednesday.",
+   "tease_quiet": "{name} is thinking about something, and it's probably me. It's all right, it happens to everybody.",
+   "tease_talker": "Breathe, {name}, you're at altitude!",
+   "tease_careful": "{name} packed four hats. I've counted, and I've met them all.",
+   "tease_bold": "{name} passed the guide. Do you know who passes the guide? The guide does, on the way back down, carrying them.",
+   "tease_any": "{name}, you walk like my uncle coming home at Easter.",
+   "tease_back": "Oh, {name}'s awake! Good morning, do another one!",
+   "take_it_kindly": "I've been called worse by a German with a blister, {name}. Come here, you've got something in your hair.",
+   "bristle": "You can say anything about me, {name}, and I'll probably agree. Don't joke about the ones I was carrying.",
+   "needle_quiet": "I can't look after you if you won't tell me where it hurts, you stubborn thing.",
+   "needle_talker": "Mucha, there's less air up here, and you're using all of it.",
+   "needle_careful": "It's a path. People have walked on it. Some of them were wearing sandals.",
+   "needle_bold": "Do that again, and I'm putting you on a rope, with a little bell.",
+   "needle_any": "You're like ash. You get in everything, and I'll be finding you for weeks.",
+   "bite_back": "I've talked a grown man off a ledge while the ledge was moving. You think that I can't manage you?",
+   "hurt": "All right, I'm going to go up there for a bit and look at the hills. Nobody needs to come.",
+   "laugh_off": "Is that all? My grandmother says that to me at weddings, and she says it into the microphone.",
+   "apologise": "I used my mountain voice on you, and we weren't on a mountain. I'm sorry, vos. Come over here.",
+   "double_down": "No, when I say down, you go down, and you can hate me at the bottom.",
+   "confide": "{name}, you know what I do, in the evening, when I go off by myself? I'm not looking at the view, I'm counting.",
+   "listen": "Sit there, {name}. Drink that, it's hot, so you've got to go slowly, and then you'll have to talk. It's a trick, I do it to everybody.",
+   "look_out": "{name}, get down on your belly!",
+   "accept": "Oh, {name}, you've got cold fingers, and you've been very brave about my language.",
+   "deflect": "It's only a scratch, {name}, and it's in a very good place for a scar.",
+   "check_in": "You're walking at the back, {name}. That's my spot. So what's happened?",
+   "blame": "Somebody let go of the person behind them. It's only one rule, mucha. I've only got the one.",
+   "thank": "You counted me. I saw you do it, you looked back, and your lips moved. Nobody ever counts the guide.",
+   "brush_off": "Oh, please, I've carried a whole lawyer. You were nothing.",
+   "worry": "Look at me, {name}, not at that. I've got nice eyes, everybody says so. Breathe in, now tell me what color they are.",
+   "handed_down": "It's yours, on me it'd be a crime.",
+   "hand_fine": "Go on and wear it, I've already got everybody's attention.",
+   "hand_sulk": "No, it's fine. I'll just stand here, being lovely, with nothing on my shoulder.",
+   "turn_friendly": "You laughed at the bad one, {name}, so you can stay near me.",
+   "turn_friends": "I've stopped counting you, {name}. I just know where you are. It's a very big compliment, and I'm not going to explain it twice.",
+   "turn_grating": "We shouldn't share a tent, or a road, or possibly a sky.",
+   "turn_rivals": "I don't like you, and I'll get you down off any mountain in this world. I'll complain the whole way.",
+   "make_up": "I've brought chocolate, and it's the good one, and I'm not above bribing you. Are we all right?",
+   "defend": "Hey, that's one of mine. You want {name}, you come through the guide.",
+   "friend_left": "I counted tonight, and I was one short, and then I remembered that {name} had gone.",
+   "friend_back": "{name}, you're thin! You're dirty, you smell like a goat! Come over here!",
+   "common_spanish": "Did you just swear in Spanish? Do it again, but slower, because I'm homesick.",
+   "common_mountains": "You looked at the clouds before you looked at the path. Which mountain taught you that?",
+   "common_hosts": "You filled my cup before I'd put it down. So whose house were you brought up in?",
+   "common_rescue": "You checked who was missing before you checked yourself. How many times have you had to do that?"
   },
   "ivan_warrior": {
    "meet": "I'm Ivan, and I'm a warrior. Stand where I can see you, go when I say go, and we'll be fine.",
@@ -12541,6 +13034,60 @@
    "friend_back": "Welcome back to the show, {name}! I've got so much to tell you.",
    "common_spanish": "That accent, you're a Spanish speaker, aren't you? Tell me where from, and tell me something about home.",
    "common_night_work": "You worked nights, didn't you? You look at the dawn like it's an interruption."
+  },
+  "vikram_legionnaire": {
+   "meet": "Vikram Dahiya, javelin, India. Personal best's eighty-five thirty-two, and you'll be hearing that number again.",
+   "meet_neighbour": "You're next door? Good, I get up at five and I'm not quiet about it. You'll be so fit by spring.",
+   "ask_home": "What's your village like? Everybody's from a village if you go back far enough.",
+   "ask_work": "What were you good at, before? Not your job, I mean what you were good at.",
+   "answer_home": "It's flat and green, and everybody's either a wrestler or a soldier or their mother. There's one road, and there's generally a buffalo asleep on it.",
+   "answer_work": "I ran thirty meters and let go of a spear. It takes about five seconds. The other nineteen hours were all rice and stretching.",
+   "chat_food": "Milk, from our own buffalo, a liter in the morning and a liter at night. My mother thinks that a man who drinks tea's already half dead.",
+   "chat_sleep": "On the roof, in summer, with my cot next to my father's. We'd both be awake. We'd both pretend that we weren't.",
+   "chat_missing": "You let go, and for a second it wobbles, and then it stops, and it just goes. You know before anybody. You've already turned round.",
+   "chat_here": "I fell out of an airport into a field of envelopes. There was paper up to my knees. I thought that somebody had finally answered my visa.",
+   "tease_quiet": "{name} spoke today. I've got the exact time written down.",
+   "tease_talker": "{name}'s been going for eleven minutes without a breath. They could dive for pearls.",
+   "tease_careful": "{name} has checked that rope so often that it's asked for its own room.",
+   "tease_bold": "{name} ran in with no plan and one shoe. I've got nothing but respect, and the other shoe.",
+   "tease_any": "{name} throws like somebody getting rid of a wasp.",
+   "tease_back": "Oh, that's good, {name}! Seventy meters, easily. A bit of wind behind it.",
+   "take_it_kindly": "Bhai, there are wrestlers in my village who do that to babies. You'll have to come in harder, {name}.",
+   "bristle": "Don't do my father's voice, {name}. You weren't to know, but don't.",
+   "needle_quiet": "If you've got something, let go of it. You're just standing there with your arm back.",
+   "needle_talker": "You're still on the run-up, yaar. Throw it or sit down.",
+   "needle_careful": "You've measured, and you've measured again. It's the same number! It'll always be the same number!",
+   "needle_bold": "You were over the line before anybody'd raised the flag. It doesn't count if you're over the line.",
+   "needle_any": "You're like a stone in the shoe on a run-up. It's tiny, and it's all I can think about.",
+   "bite_back": "I've been told that I'm arrogant by better athletes than you, and I beat them.",
+   "hurt": "Fine, I'm going to go and throw something that isn't at you.",
+   "laugh_off": "Ha, Coach D'Souza used to say that, but he'd say it through a megaphone.",
+   "apologise": "I went for the distance and not for the target. That's a stupid throw, and I'm sorry, yaar.",
+   "double_down": "No, I'd measured it first. It's staying where it landed.",
+   "confide": "{name}, you won't tell anybody? I've never opened the last note he put in my bag. It's still folded. It's probably about socks.",
+   "listen": "I've got both ears on you, {name}. I'm going to throw stones at that post while you talk, but I'm listening to every word.",
+   "look_out": "{name}, drop, drop now!",
+   "accept": "Thanks, {name}, go easy on that shoulder, it's insured. Well, it was.",
+   "deflect": "It's a scrape, {name}. The buffalo's done worse, and she likes me.",
+   "check_in": "You've come last to supper three nights in a row, {name}. You're never last. What's the matter?",
+   "blame": "We all heard the call, and one of us had already gone. I'm not saying a name. I'm just looking in a direction.",
+   "thank": "I'd overbalanced, and you were there. A hand in the back, exactly in the middle. Perfect timing, I'd give it a ten.",
+   "brush_off": "It was four steps, and I had the angle, so forget it.",
+   "worry": "{name}, look here. Count my run-up with me. One, two, three, breathe on four. Do it again. You're doing it, that's it.",
+   "handed_down": "It'll go further on you.",
+   "hand_fine": "Yours, no question. I'll get the next one, and I'll be unbearable.",
+   "hand_sulk": "Sure, I'll just be brave in my shirt.",
+   "turn_friendly": "You raced me to the gate, {name}, and you lost, and you laughed. You can stay.",
+   "turn_friends": "I'd put you on my relay, {name}, and I don't let just anybody hold the stick.",
+   "turn_grating": "If you and I were on the same team, one of us would ask for a transfer.",
+   "turn_rivals": "I want to beat you at everything there is. And I want nobody else to lay a finger on you, or who would I beat?",
+   "make_up": "This is stupid, we're both losing. I've got jalebi. Well, it's fried dough, and I'm calling it jalebi. Have half of it.",
+   "defend": "You weren't even on the field, so be quiet. {name} was, and I was next to them.",
+   "friend_left": "I turned round to tell {name} the distance, and there's nobody there.",
+   "friend_back": "{name}, what took you? I could've thrown you here faster!",
+   "common_sport": "You warm up before you walk upstairs. So what did you do, and what was your best?",
+   "common_growing": "You looked at that sky and you frowned. Farmer, or a farmer's kid?",
+   "common_numbers": "You just added that up without moving your lips. What did you count for a living?"
   },
   "vuk_knight": {
    "meet": "I'm Vuk, and I fight badly and cook very well. Sit down, eat, and then we'll go and hit something.",
@@ -21771,6 +22318,546 @@
       [
        "beau_druid",
        "That's a deal, my friend, and you can tell me if the sky changes while my hands are busy."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "a": "davit_legionnaire",
+   "b": "giorgi_primalist",
+   "steps": [
+    {
+     "when": "met",
+     "affinity": 4,
+     "lines": [
+      [
+       "giorgi_primalist",
+       "You're Armenian, I can hear it. We've lived next door for three thousand years, and you've been wrong about the wine for all of it."
+      ],
+      [
+       "davit_legionnaire",
+       "The oldest winery in the world is in a cave an hour from my mother's house. I've been in it. I checked the floor."
+      ],
+      [
+       "giorgi_primalist",
+       "Ours is older. You haven't found it, because it's a secret, and it's in Georgia."
+      ],
+      [
+       "davit_legionnaire",
+       "Sit down, neighbor. I haven't had this argument in months, and I've missed it badly."
+      ]
+     ]
+    },
+    {
+     "when": "gap:6",
+     "affinity": 3,
+     "lines": [
+      [
+       "giorgi_primalist",
+       "You walk in front of my flock and look at the grass. The dog's noticed. He walks behind you now."
+      ],
+      [
+       "davit_legionnaire",
+       "I've cleared pasture before. You find the sheep that somebody lost, and you try not to tell him how."
+      ],
+      [
+       "giorgi_primalist",
+       "In my valley there's a field that we don't use. My father never said why. Now I know why."
+      ],
+      [
+       "davit_legionnaire",
+       "When we get home, I'll come up and do it for you. It'll take me a summer. You'll have to feed me."
+      ]
+     ]
+    },
+    {
+     "when": "friendly",
+     "affinity": 3,
+     "lines": [
+      [
+       "davit_legionnaire",
+       "Everybody should know that Giorgi has admitted something. He's admitted that our bread's better."
+      ],
+      [
+       "giorgi_primalist",
+       "I said that it's flatter. That's all that I said."
+      ],
+      [
+       "davit_legionnaire",
+       "He said it with his mouth full, and he was reaching for more of it."
+      ]
+     ]
+    },
+    {
+     "when": "close",
+     "affinity": 5,
+     "lines": [
+      [
+       "giorgi_primalist",
+       "At the table, the third toast's for the ones who aren't there. I'd like you to say it tonight, Davit."
+      ],
+      [
+       "davit_legionnaire",
+       "I'm not good at it. I'd only count them."
+      ],
+      [
+       "giorgi_primalist",
+       "Then count them. We'll drink one for each, and nobody will be in a hurry."
+      ],
+      [
+       "davit_legionnaire",
+       "There are nine. Thank you, my friend. We'll need the big jug."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "a": "brody_legionnaire",
+   "b": "etienne_mage",
+   "steps": [
+    {
+     "when": "met",
+     "affinity": 4,
+     "lines": [
+      [
+       "etienne_mage",
+       "Wait, look at those gloves! You played somewhere, eh? What league was it?"
+      ],
+      [
+       "brody_legionnaire",
+       "All of them, bud, all the bad ones! You ever watch a game where a guy fell through the penalty box door? That was me!"
+      ],
+      [
+       "etienne_mage",
+       "I think I've driven the Zamboni over some of your teeth, mon ami."
+      ],
+      [
+       "brody_legionnaire",
+       "If you find a front one, I'd love that back!"
+      ]
+     ]
+    },
+    {
+     "when": "gap:6",
+     "affinity": 3,
+     "lines": [
+      [
+       "brody_legionnaire",
+       "So how do you get it so smooth, eh? I've been on every kind of ice there is, and yours is like glass."
+      ],
+      [
+       "etienne_mage",
+       "You go slow, and you use hot water. Everybody thinks that it's cold water. The hot water melts the scratches first."
+      ],
+      [
+       "brody_legionnaire",
+       "Huh, so you've gotta warm it up before it'll heal over?"
+      ],
+      [
+       "etienne_mage",
+       "I never thought about it like that. I'm going to be thinking about it all night now, thank you."
+      ]
+     ]
+    },
+    {
+     "when": "friendly",
+     "affinity": 3,
+     "lines": [
+      [
+       "etienne_mage",
+       "La gang, there's a pond behind the camp, and I've flooded it twice, and Brody's made sticks. Nobody's going to bed."
+      ],
+      [
+       "brody_legionnaire",
+       "I'm in net! I've never been in net! I'm so scared!"
+      ],
+      [
+       "etienne_mage",
+       "He let in nineteen. He said sorry to the puck."
+      ]
+     ]
+    },
+    {
+     "when": "close",
+     "affinity": 5,
+     "lines": [
+      [
+       "brody_legionnaire",
+       "Can I say a thing, Etienne? I haven't been on the ice for fun since I was maybe eleven."
+      ],
+      [
+       "etienne_mage",
+       "I could tell. You looked behind you every time that somebody laughed."
+      ],
+      [
+       "brody_legionnaire",
+       "I kept waiting for some guy to come and tell me who to hit."
+      ],
+      [
+       "etienne_mage",
+       "There's no guy. There's only me, and I've got the hot chocolate. Go and do another lap, my friend."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "a": "amadou_legionnaire",
+   "b": "hector_witchdoctor",
+   "steps": [
+    {
+     "when": "met",
+     "affinity": 4,
+     "lines": [
+      [
+       "hector_witchdoctor",
+       "STOP right there! Look at those shoulders! Look at that walk! Carnales, there's another professional among us!"
+      ],
+      [
+       "amadou_legionnaire",
+       "You also make an entrance, my friend, I see that! But where's your drum? Who walks behind you?"
+      ],
+      [
+       "hector_witchdoctor",
+       "I've got a mask! And a cape! And a man with a trumpet, when he remembers to come!"
+      ],
+      [
+       "amadou_legionnaire",
+       "Why a mask? Why would you hide this face? Look at this face! We'll have to talk for a very long time."
+      ]
+     ]
+    },
+    {
+     "when": "gap:6",
+     "affinity": 3,
+     "lines": [
+      [
+       "amadou_legionnaire",
+       "In your sport you know who's going to win before you begin. I've thought about that, and I don't understand it."
+      ],
+      [
+       "hector_witchdoctor",
+       "We know how it ends, hermano. Nobody knows how it's going to feel. That part you've got to do for real, every night, with a bad knee."
+      ],
+      [
+       "amadou_legionnaire",
+       "In mine you don't know, and you pray, and then it's four seconds, and you'll carry them for a year."
+      ],
+      [
+       "hector_witchdoctor",
+       "So we've both been carrying it. Give me your bag. No, give it to me, it's an honor."
+      ]
+     ]
+    },
+    {
+     "when": "friendly",
+     "affinity": 3,
+     "lines": [
+      [
+       "hector_witchdoctor",
+       "Tonight, and for one night only! The Silver Lightning! Against the Lion of Pikine! In a field!"
+      ],
+      [
+       "amadou_legionnaire",
+       "I threw him eleven meters, and he turned over twice in the air, and he landed on one foot! It was beautiful, and I clapped!"
+      ],
+      [
+       "hector_witchdoctor",
+       "He CLAPPED, my public! You're not supposed to clap, you're supposed to be furious!"
+      ]
+     ]
+    },
+    {
+     "when": "close",
+     "affinity": 5,
+     "lines": [
+      [
+       "amadou_legionnaire",
+       "Hector, what did you do on the morning after the big one?"
+      ],
+      [
+       "hector_witchdoctor",
+       "Ah, the big one. I made eggs. I took the mask off, and I made eggs, and nobody on the whole street knew that it was me."
+      ],
+      [
+       "amadou_legionnaire",
+       "Was it terrible?"
+      ],
+      [
+       "hector_witchdoctor",
+       "It was the best eggs of my life, hermano. Come with me, I'll show you how I do them."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "a": "adnan_legionnaire",
+   "b": "tobias_paladin",
+   "steps": [
+    {
+     "when": "met",
+     "affinity": 4,
+     "lines": [
+      [
+       "tobias_paladin",
+       "You turned the bowl over first. I do the same with a stone."
+      ],
+      [
+       "adnan_legionnaire",
+       "The front's for the customer, my dear. The bottom's where a man tells you the truth."
+      ],
+      [
+       "tobias_paladin",
+       "On the cathedral there are faces carved where nobody can see them. Seven hundred years, and only the pigeons know."
+      ],
+      [
+       "adnan_legionnaire",
+       "Then we're the same trade, you and I. We just disagree about how much noise it should make."
+      ]
+     ]
+    },
+    {
+     "when": "gap:6",
+     "affinity": 3,
+     "lines": [
+      [
+       "adnan_legionnaire",
+       "How do you bear it, never seeing it finished? I'd go mad. I like to put the lid on."
+      ],
+      [
+       "tobias_paladin",
+       "If it were finished, we would all have to go home."
+      ],
+      [
+       "adnan_legionnaire",
+       "That's the most frightening thing that anybody's ever said to me. And I'm going to steal it."
+      ],
+      [
+       "tobias_paladin",
+       "Then take it. There's enough cathedral for everybody."
+      ]
+     ]
+    },
+    {
+     "when": "friendly",
+     "affinity": 3,
+     "lines": [
+      [
+       "adnan_legionnaire",
+       "Tobias has made me a hearthstone. He measured it for three days. I said, it's for a coffee pot. He said, then the coffee should be level."
+      ],
+      [
+       "tobias_paladin",
+       "It is level."
+      ],
+      [
+       "adnan_legionnaire",
+       "It's so level that I'm afraid to put anything on it."
+      ]
+     ]
+    },
+    {
+     "when": "close",
+     "affinity": 5,
+     "lines": [
+      [
+       "tobias_paladin",
+       "There is a stone on the south side with a crack in it. My teacher showed it to me. It came in the war, and they left it."
+      ],
+      [
+       "adnan_legionnaire",
+       "We did that in our streets. We filled the holes with red, so that you'd see where they'd been. They look like roses."
+      ],
+      [
+       "tobias_paladin",
+       "I would like to see that."
+      ],
+      [
+       "adnan_legionnaire",
+       "I'd like to see your crack. When we're old, my dear, we'll take the train both ways, and we'll complain about the seats."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "a": "vikram_legionnaire",
+   "b": "anjali_druid",
+   "steps": [
+    {
+     "when": "met",
+     "affinity": 4,
+     "lines": [
+      [
+       "anjali_druid",
+       "You're from Haryana, I think. I've taught a great many boys from Haryana. They sat at the back, and they ate."
+      ],
+      [
+       "vikram_legionnaire",
+       "Yes, ma'am, hello, ma'am! I'm not eating, I was only holding it!"
+      ],
+      [
+       "anjali_druid",
+       "Finish your food, please. And then tell me what you notice about this leaf."
+      ],
+      [
+       "vikram_legionnaire",
+       "It's wheat, ma'am. Well, it's wheat's cousin. It needs water, and somebody should've sown it three weeks ago."
+      ]
+     ]
+    },
+    {
+     "when": "gap:6",
+     "affinity": 3,
+     "lines": [
+      [
+       "anjali_druid",
+       "You never told me that you knew grain, Vikram. You told me your personal best four times."
+      ],
+      [
+       "vikram_legionnaire",
+       "It's not very interesting, ma'am. It's only farming. My father does that."
+      ],
+      [
+       "anjali_druid",
+       "I've spent thirty-one years trying to learn what your father knows. Sit down, please, and be interesting."
+      ],
+      [
+       "vikram_legionnaire",
+       "All right, so first you bite it. You bite the seed. He'd do it with his eyes shut."
+      ]
+     ]
+    },
+    {
+     "when": "friendly",
+     "affinity": 3,
+     "lines": [
+      [
+       "vikram_legionnaire",
+       "Guys, Professor Nair threw a javelin today. It went six meters. Her form's better than mine."
+      ],
+      [
+       "anjali_druid",
+       "I simply observed what you did, and I left out the shouting."
+      ],
+      [
+       "vikram_legionnaire",
+       "She's going to be unbearable, and I'm so proud."
+      ]
+     ]
+    },
+    {
+     "when": "close",
+     "affinity": 5,
+     "lines": [
+      [
+       "vikram_legionnaire",
+       "Ma'am, did your students ever write to you? Afterward, I mean, when they'd left?"
+      ],
+      [
+       "anjali_druid",
+       "Some of them. One wrote every year, and he never said that he was fond of me. He sent me seeds."
+      ],
+      [
+       "vikram_legionnaire",
+       "That's how you'd know, though."
+      ],
+      [
+       "anjali_druid",
+       "That is precisely how I knew. I grew every one of them, Vikram. I expect that your father kept yours too."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "a": "itzel_legionnaire",
+   "b": "ximena_primalist",
+   "steps": [
+    {
+     "when": "met",
+     "affinity": 4,
+     "lines": [
+      [
+       "ximena_primalist",
+       "Show me your knot. No, the other one. Who taught you that?"
+      ],
+      [
+       "itzel_legionnaire",
+       "Nobody taught me, I'm naturally gifted. All right, it was my cousin. Is it wrong?"
+      ],
+      [
+       "ximena_primalist",
+       "It's ugly, but it's good. How many have you lost?"
+      ],
+      [
+       "itzel_legionnaire",
+       "I haven't lost any. You asked me that like my grandmother asks if I've eaten. I think that I love you."
+      ]
+     ]
+    },
+    {
+     "when": "gap:6",
+     "affinity": 3,
+     "lines": [
+      [
+       "itzel_legionnaire",
+       "You shout at them the whole way up, Ximena. I flirt with them. We get there at the same time, I've checked."
+      ],
+      [
+       "ximena_primalist",
+       "Mine are quicker on the ice."
+      ],
+      [
+       "itzel_legionnaire",
+       "Mine come back the next year."
+      ],
+      [
+       "ximena_primalist",
+       "Ay, that's true. Mine send me letters, and they're all apologies."
+      ]
+     ]
+    },
+    {
+     "when": "friendly",
+     "affinity": 3,
+     "lines": [
+      [
+       "ximena_primalist",
+       "Itzel says that a volcano is harder than a mountain. I've told her that a volcano is a mountain with bad manners."
+      ],
+      [
+       "itzel_legionnaire",
+       "It throws things at you! Does Huascaran throw things at you?"
+      ],
+      [
+       "ximena_primalist",
+       "It throws the whole mountain, mamita. It only does it once."
+      ]
+     ]
+    },
+    {
+     "when": "close",
+     "affinity": 5,
+     "lines": [
+      [
+       "itzel_legionnaire",
+       "Do you still count, at night? You don't have to tell me."
+      ],
+      [
+       "ximena_primalist",
+       "I do it every night, by the boots. I listen for who's taken them off."
+      ],
+      [
+       "itzel_legionnaire",
+       "I do it by the lamps. I thought that it was only me who did it."
+      ],
+      [
+       "ximena_primalist",
+       "It isn't only you. You do the front half tonight, and I'll do the back, and then we'll both go to sleep."
       ]
      ]
     }

@@ -8740,5 +8740,545 @@
     ]
    }
   ]
+ },
+ {
+  "a": "davit_legionnaire",
+  "b": "giorgi_primalist",
+  "steps": [
+   {
+    "when": "met",
+    "affinity": 4,
+    "lines": [
+     [
+      "giorgi_primalist",
+      "You're Armenian, I can hear it. We've lived next door for three thousand years, and you've been wrong about the wine for all of it."
+     ],
+     [
+      "davit_legionnaire",
+      "The oldest winery in the world is in a cave an hour from my mother's house. I've been in it. I checked the floor."
+     ],
+     [
+      "giorgi_primalist",
+      "Ours is older. You haven't found it, because it's a secret, and it's in Georgia."
+     ],
+     [
+      "davit_legionnaire",
+      "Sit down, neighbor. I haven't had this argument in months, and I've missed it badly."
+     ]
+    ]
+   },
+   {
+    "when": "gap:6",
+    "affinity": 3,
+    "lines": [
+     [
+      "giorgi_primalist",
+      "You walk in front of my flock and look at the grass. The dog's noticed. He walks behind you now."
+     ],
+     [
+      "davit_legionnaire",
+      "I've cleared pasture before. You find the sheep that somebody lost, and you try not to tell him how."
+     ],
+     [
+      "giorgi_primalist",
+      "In my valley there's a field that we don't use. My father never said why. Now I know why."
+     ],
+     [
+      "davit_legionnaire",
+      "When we get home, I'll come up and do it for you. It'll take me a summer. You'll have to feed me."
+     ]
+    ]
+   },
+   {
+    "when": "friendly",
+    "affinity": 3,
+    "lines": [
+     [
+      "davit_legionnaire",
+      "Everybody should know that Giorgi has admitted something. He's admitted that our bread's better."
+     ],
+     [
+      "giorgi_primalist",
+      "I said that it's flatter. That's all that I said."
+     ],
+     [
+      "davit_legionnaire",
+      "He said it with his mouth full, and he was reaching for more of it."
+     ]
+    ]
+   },
+   {
+    "when": "close",
+    "affinity": 5,
+    "lines": [
+     [
+      "giorgi_primalist",
+      "At the table, the third toast's for the ones who aren't there. I'd like you to say it tonight, Davit."
+     ],
+     [
+      "davit_legionnaire",
+      "I'm not good at it. I'd only count them."
+     ],
+     [
+      "giorgi_primalist",
+      "Then count them. We'll drink one for each, and nobody will be in a hurry."
+     ],
+     [
+      "davit_legionnaire",
+      "There are nine. Thank you, my friend. We'll need the big jug."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "a": "brody_legionnaire",
+  "b": "etienne_mage",
+  "steps": [
+   {
+    "when": "met",
+    "affinity": 4,
+    "lines": [
+     [
+      "etienne_mage",
+      "Wait, look at those gloves! You played somewhere, eh? What league was it?"
+     ],
+     [
+      "brody_legionnaire",
+      "All of them, bud, all the bad ones! You ever watch a game where a guy fell through the penalty box door? That was me!"
+     ],
+     [
+      "etienne_mage",
+      "I think I've driven the Zamboni over some of your teeth, mon ami."
+     ],
+     [
+      "brody_legionnaire",
+      "If you find a front one, I'd love that back!"
+     ]
+    ]
+   },
+   {
+    "when": "gap:6",
+    "affinity": 3,
+    "lines": [
+     [
+      "brody_legionnaire",
+      "So how do you get it so smooth, eh? I've been on every kind of ice there is, and yours is like glass."
+     ],
+     [
+      "etienne_mage",
+      "You go slow, and you use hot water. Everybody thinks that it's cold water. The hot water melts the scratches first."
+     ],
+     [
+      "brody_legionnaire",
+      "Huh, so you've gotta warm it up before it'll heal over?"
+     ],
+     [
+      "etienne_mage",
+      "I never thought about it like that. I'm going to be thinking about it all night now, thank you."
+     ]
+    ]
+   },
+   {
+    "when": "friendly",
+    "affinity": 3,
+    "lines": [
+     [
+      "etienne_mage",
+      "La gang, there's a pond behind the camp, and I've flooded it twice, and Brody's made sticks. Nobody's going to bed."
+     ],
+     [
+      "brody_legionnaire",
+      "I'm in net! I've never been in net! I'm so scared!"
+     ],
+     [
+      "etienne_mage",
+      "He let in nineteen. He said sorry to the puck."
+     ]
+    ]
+   },
+   {
+    "when": "close",
+    "affinity": 5,
+    "lines": [
+     [
+      "brody_legionnaire",
+      "Can I say a thing, Etienne? I haven't been on the ice for fun since I was maybe eleven."
+     ],
+     [
+      "etienne_mage",
+      "I could tell. You looked behind you every time that somebody laughed."
+     ],
+     [
+      "brody_legionnaire",
+      "I kept waiting for some guy to come and tell me who to hit."
+     ],
+     [
+      "etienne_mage",
+      "There's no guy. There's only me, and I've got the hot chocolate. Go and do another lap, my friend."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "a": "amadou_legionnaire",
+  "b": "hector_witchdoctor",
+  "steps": [
+   {
+    "when": "met",
+    "affinity": 4,
+    "lines": [
+     [
+      "hector_witchdoctor",
+      "STOP right there! Look at those shoulders! Look at that walk! Carnales, there's another professional among us!"
+     ],
+     [
+      "amadou_legionnaire",
+      "You also make an entrance, my friend, I see that! But where's your drum? Who walks behind you?"
+     ],
+     [
+      "hector_witchdoctor",
+      "I've got a mask! And a cape! And a man with a trumpet, when he remembers to come!"
+     ],
+     [
+      "amadou_legionnaire",
+      "Why a mask? Why would you hide this face? Look at this face! We'll have to talk for a very long time."
+     ]
+    ]
+   },
+   {
+    "when": "gap:6",
+    "affinity": 3,
+    "lines": [
+     [
+      "amadou_legionnaire",
+      "In your sport you know who's going to win before you begin. I've thought about that, and I don't understand it."
+     ],
+     [
+      "hector_witchdoctor",
+      "We know how it ends, hermano. Nobody knows how it's going to feel. That part you've got to do for real, every night, with a bad knee."
+     ],
+     [
+      "amadou_legionnaire",
+      "In mine you don't know, and you pray, and then it's four seconds, and you'll carry them for a year."
+     ],
+     [
+      "hector_witchdoctor",
+      "So we've both been carrying it. Give me your bag. No, give it to me, it's an honor."
+     ]
+    ]
+   },
+   {
+    "when": "friendly",
+    "affinity": 3,
+    "lines": [
+     [
+      "hector_witchdoctor",
+      "Tonight, and for one night only! The Silver Lightning! Against the Lion of Pikine! In a field!"
+     ],
+     [
+      "amadou_legionnaire",
+      "I threw him eleven meters, and he turned over twice in the air, and he landed on one foot! It was beautiful, and I clapped!"
+     ],
+     [
+      "hector_witchdoctor",
+      "He CLAPPED, my public! You're not supposed to clap, you're supposed to be furious!"
+     ]
+    ]
+   },
+   {
+    "when": "close",
+    "affinity": 5,
+    "lines": [
+     [
+      "amadou_legionnaire",
+      "Hector, what did you do on the morning after the big one?"
+     ],
+     [
+      "hector_witchdoctor",
+      "Ah, the big one. I made eggs. I took the mask off, and I made eggs, and nobody on the whole street knew that it was me."
+     ],
+     [
+      "amadou_legionnaire",
+      "Was it terrible?"
+     ],
+     [
+      "hector_witchdoctor",
+      "It was the best eggs of my life, hermano. Come with me, I'll show you how I do them."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "a": "adnan_legionnaire",
+  "b": "tobias_paladin",
+  "steps": [
+   {
+    "when": "met",
+    "affinity": 4,
+    "lines": [
+     [
+      "tobias_paladin",
+      "You turned the bowl over first. I do the same with a stone."
+     ],
+     [
+      "adnan_legionnaire",
+      "The front's for the customer, my dear. The bottom's where a man tells you the truth."
+     ],
+     [
+      "tobias_paladin",
+      "On the cathedral there are faces carved where nobody can see them. Seven hundred years, and only the pigeons know."
+     ],
+     [
+      "adnan_legionnaire",
+      "Then we're the same trade, you and I. We just disagree about how much noise it should make."
+     ]
+    ]
+   },
+   {
+    "when": "gap:6",
+    "affinity": 3,
+    "lines": [
+     [
+      "adnan_legionnaire",
+      "How do you bear it, never seeing it finished? I'd go mad. I like to put the lid on."
+     ],
+     [
+      "tobias_paladin",
+      "If it were finished, we would all have to go home."
+     ],
+     [
+      "adnan_legionnaire",
+      "That's the most frightening thing that anybody's ever said to me. And I'm going to steal it."
+     ],
+     [
+      "tobias_paladin",
+      "Then take it. There's enough cathedral for everybody."
+     ]
+    ]
+   },
+   {
+    "when": "friendly",
+    "affinity": 3,
+    "lines": [
+     [
+      "adnan_legionnaire",
+      "Tobias has made me a hearthstone. He measured it for three days. I said, it's for a coffee pot. He said, then the coffee should be level."
+     ],
+     [
+      "tobias_paladin",
+      "It is level."
+     ],
+     [
+      "adnan_legionnaire",
+      "It's so level that I'm afraid to put anything on it."
+     ]
+    ]
+   },
+   {
+    "when": "close",
+    "affinity": 5,
+    "lines": [
+     [
+      "tobias_paladin",
+      "There is a stone on the south side with a crack in it. My teacher showed it to me. It came in the war, and they left it."
+     ],
+     [
+      "adnan_legionnaire",
+      "We did that in our streets. We filled the holes with red, so that you'd see where they'd been. They look like roses."
+     ],
+     [
+      "tobias_paladin",
+      "I would like to see that."
+     ],
+     [
+      "adnan_legionnaire",
+      "I'd like to see your crack. When we're old, my dear, we'll take the train both ways, and we'll complain about the seats."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "a": "vikram_legionnaire",
+  "b": "anjali_druid",
+  "steps": [
+   {
+    "when": "met",
+    "affinity": 4,
+    "lines": [
+     [
+      "anjali_druid",
+      "You're from Haryana, I think. I've taught a great many boys from Haryana. They sat at the back, and they ate."
+     ],
+     [
+      "vikram_legionnaire",
+      "Yes, ma'am, hello, ma'am! I'm not eating, I was only holding it!"
+     ],
+     [
+      "anjali_druid",
+      "Finish your food, please. And then tell me what you notice about this leaf."
+     ],
+     [
+      "vikram_legionnaire",
+      "It's wheat, ma'am. Well, it's wheat's cousin. It needs water, and somebody should've sown it three weeks ago."
+     ]
+    ]
+   },
+   {
+    "when": "gap:6",
+    "affinity": 3,
+    "lines": [
+     [
+      "anjali_druid",
+      "You never told me that you knew grain, Vikram. You told me your personal best four times."
+     ],
+     [
+      "vikram_legionnaire",
+      "It's not very interesting, ma'am. It's only farming. My father does that."
+     ],
+     [
+      "anjali_druid",
+      "I've spent thirty-one years trying to learn what your father knows. Sit down, please, and be interesting."
+     ],
+     [
+      "vikram_legionnaire",
+      "All right, so first you bite it. You bite the seed. He'd do it with his eyes shut."
+     ]
+    ]
+   },
+   {
+    "when": "friendly",
+    "affinity": 3,
+    "lines": [
+     [
+      "vikram_legionnaire",
+      "Guys, Professor Nair threw a javelin today. It went six meters. Her form's better than mine."
+     ],
+     [
+      "anjali_druid",
+      "I simply observed what you did, and I left out the shouting."
+     ],
+     [
+      "vikram_legionnaire",
+      "She's going to be unbearable, and I'm so proud."
+     ]
+    ]
+   },
+   {
+    "when": "close",
+    "affinity": 5,
+    "lines": [
+     [
+      "vikram_legionnaire",
+      "Ma'am, did your students ever write to you? Afterward, I mean, when they'd left?"
+     ],
+     [
+      "anjali_druid",
+      "Some of them. One wrote every year, and he never said that he was fond of me. He sent me seeds."
+     ],
+     [
+      "vikram_legionnaire",
+      "That's how you'd know, though."
+     ],
+     [
+      "anjali_druid",
+      "That is precisely how I knew. I grew every one of them, Vikram. I expect that your father kept yours too."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "a": "itzel_legionnaire",
+  "b": "ximena_primalist",
+  "steps": [
+   {
+    "when": "met",
+    "affinity": 4,
+    "lines": [
+     [
+      "ximena_primalist",
+      "Show me your knot. No, the other one. Who taught you that?"
+     ],
+     [
+      "itzel_legionnaire",
+      "Nobody taught me, I'm naturally gifted. All right, it was my cousin. Is it wrong?"
+     ],
+     [
+      "ximena_primalist",
+      "It's ugly, but it's good. How many have you lost?"
+     ],
+     [
+      "itzel_legionnaire",
+      "I haven't lost any. You asked me that like my grandmother asks if I've eaten. I think that I love you."
+     ]
+    ]
+   },
+   {
+    "when": "gap:6",
+    "affinity": 3,
+    "lines": [
+     [
+      "itzel_legionnaire",
+      "You shout at them the whole way up, Ximena. I flirt with them. We get there at the same time, I've checked."
+     ],
+     [
+      "ximena_primalist",
+      "Mine are quicker on the ice."
+     ],
+     [
+      "itzel_legionnaire",
+      "Mine come back the next year."
+     ],
+     [
+      "ximena_primalist",
+      "Ay, that's true. Mine send me letters, and they're all apologies."
+     ]
+    ]
+   },
+   {
+    "when": "friendly",
+    "affinity": 3,
+    "lines": [
+     [
+      "ximena_primalist",
+      "Itzel says that a volcano is harder than a mountain. I've told her that a volcano is a mountain with bad manners."
+     ],
+     [
+      "itzel_legionnaire",
+      "It throws things at you! Does Huascaran throw things at you?"
+     ],
+     [
+      "ximena_primalist",
+      "It throws the whole mountain, mamita. It only does it once."
+     ]
+    ]
+   },
+   {
+    "when": "close",
+    "affinity": 5,
+    "lines": [
+     [
+      "itzel_legionnaire",
+      "Do you still count, at night? You don't have to tell me."
+     ],
+     [
+      "ximena_primalist",
+      "I do it every night, by the boots. I listen for who's taken them off."
+     ],
+     [
+      "itzel_legionnaire",
+      "I do it by the lamps. I thought that it was only me who did it."
+     ],
+     [
+      "ximena_primalist",
+      "It isn't only you. You do the front half tonight, and I'll do the back, and then we'll both go to sleep."
+     ]
+    ]
+   }
+  ]
  }
 ]

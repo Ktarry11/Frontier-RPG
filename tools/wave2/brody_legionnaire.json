@@ -1,0 +1,127 @@
+{
+ "bond": {
+  "home": "Auberdine",
+  "dials": {
+   "warmth": 1.4,
+   "nerve": 1.4,
+   "pride": 0.7,
+   "restless": 1.2
+  },
+  "likes": [
+   "full_party",
+   "boss"
+  ],
+  "dislikes": [
+   "quest_abandoned",
+   "grinding"
+  ],
+  "stages": {
+   "stranger": "Hey, how's it going, bud? I'm Brody, and sorry about the tooth, it was like that when I got here.",
+   "acquaintance": "So I played hockey for a living, sort of. Nine teams in eleven years, and none of them in a city you've heard of. I had fourteen goals, total. I wasn't there for the goals. I was there so that if you ran our goalie, you had to come and talk to me about it.",
+   "companion": "We were on the bus. We were always on the bus. It was two in the morning, somewhere in Montana, and everybody was asleep except me and Dougie, and we were splitting a bag of ketchup chips. Then it got really bright, and I put my arm across him, like my mom does when she brakes. That's the last thing.",
+   "friend": "Dougie Pelletier's my goalie. He's five foot nine, and he's got a glove like you wouldn't believe, and he talks to his posts. I looked after that guy for six seasons. Nobody ever touched him, not on my shift. And I had my arm right across him, bud, and I woke up here, and there was nobody under it.",
+   "sworn": "There's this thing, when you've been on a team long enough, that you quit saying it. You just know who's coming over the boards for you. So I'm not going to say it either. But you know, right? I know that you know."
+  },
+  "moments": [
+   {
+    "id": "the_puck",
+    "stage": "friend",
+    "when": "talk",
+    "prompt": "He's sitting on a crate, winding a strip of cloth round and round a scuffed black puck, and then unwinding it and starting again.",
+    "options": [
+     {
+      "text": "Is that the famous puck?",
+      "reply": "It's from Dougie's first shutout. He gave it to me, and I said, buddy, I didn't stop a single one of those, and he goes, nobody got near me all night, Brody, who do you think did that? I had something in my eye for about a week.",
+      "trust": 12
+     },
+     {
+      "text": "You're going to run out of tape.",
+      "reply": "Never say that to me. That's the scariest thing anybody's ever said to me.",
+      "trust": 2
+     }
+    ]
+   },
+   {
+    "id": "first_wipe",
+    "stage": "any",
+    "when": "wipe",
+    "prompt": "He's flat on his back after the wipe, feeling along his teeth with his tongue, and then he starts to laugh.",
+    "line": "Okay, okay, who's got the number of that truck? Is everybody good? Somebody say something funny so I know you're good.",
+    "options": [
+     {
+      "text": "You should see the other guy.",
+      "reply": "Ha, there he is! We did see the other guy, though, and he looked great.",
+      "trust": 8,
+      "mood": 4
+     },
+     {
+      "text": "That hurt, Brody.",
+      "reply": "Yeah, buddy, I know it did. Get some ice on it, and I'll go in first next time, okay?",
+      "trust": 4,
+      "mood": 2
+     }
+    ]
+   }
+  ],
+  "lines": {
+   "bored_warning": "Not complaining, gang, but we've played this team four times this week, and they're not getting any better.",
+   "leaving_good": "What a beauty, you guys, that was so good. I'm gonna head back to Auberdine and lie on a floor.",
+   "leaving_bored": "I'm turning into a pylon out here, bud. I'll be in Auberdine, there's boats to unload, and Bartley's got the accordion out.",
+   "after_wipe": "Shake it off, shake it off. Ice, water, and then we'll look at the tape.",
+   "wipe_warning": "That's two in a row, and we got beat the same way both times. I'll eat a punch for you all day, but let's change the lines up, eh?",
+   "wipe_leave": "Nope, that's it, that's the trainer coming out with the towel. I've seen guys go out for one more shift after that, and I don't want to see it be you.",
+   "zone_warning": "Oh jeez, okay, so these guys are about four leagues up from us, just so everybody knows.",
+   "zone_leave": "I'll fight anybody, and that's not a fight, buddy, that's a train. Come on, let's get back on the bus.",
+   "gear_refuse": "Aw, thanks, bud, but I'd split that right up the back the first time I bent over.",
+   "gear_taken": "Yeah, for sure, take it. I once played a whole season in another guy's pants.",
+   "gear_short": "I'm not gonna whine, but there's a draft coming in where my ribs are.",
+   "gear_upgrade": "Whoa, get a load of that! That's big-league gear, that is. I'm gonna call my mom.",
+   "back": "Heyyy, there you guys are! I've been driving everybody here nuts.",
+   "send_word": "Brody has sent word from Auberdine. The boats are unloaded, he's bored, and he's challenged an elf to arm wrestle.",
+   "walkout_talk": "So I walked, and that's not me, I don't walk. I've had coaches who'd send you out hurt and call it heart. It started to feel like that, bud. Tell me I'm wrong.",
+   "neglect": "No, it's fine, I've been a healthy scratch before. You just sit up there in your suit and eat popcorn and feel dumb.",
+   "asked_to_stay": "Aw, you guys. Yeah, okay, one more period. Then I promised Bartley I'd lift his piano.",
+   "on_break": "Brody is in Auberdine, unloading the Ratchet boat with one hand and eating with the other. Give him a few days.",
+   "mail_yes": "Your letter's here! I read it out loud to the whole dock, hope that's okay! I'll be in {town} by the weekend, save me a seat by the window.",
+   "mail_later": "Oh man, I want to, but I told Nan Tobin I'd fix her roof, and you don't break a promise to a lady with a rolling pin. Try me next week?",
+   "mail_see_me": "I think you and me should talk about this one in person, bud. No gloves, come on over to Auberdine.",
+   "quest_abandoned": "Wait, we're just leaving? There's still time on the clock, you guys. You play it out even if you're down six."
+  }
+ },
+ "banter": {
+  "town_arrive": [
+   {
+    "text": "Okay, who wants food? I want food. I want whatever that smell is, and then I want another one.",
+    "kind": "open"
+   },
+   {
+    "text": "I'm buying the first round, and then I'm gonna find out I don't have any money.",
+    "kind": "reply"
+   }
+  ],
+  "dungeon_clear": [
+   {
+    "text": "That's the horn, baby! That's a road win! Somebody put some music on!",
+    "kind": "open"
+   }
+  ],
+  "boss_down": [
+   {
+    "text": "And he's down, he's down, he's looking for his helmet! Goodnight, big buddy!",
+    "kind": "reply"
+   }
+  ],
+  "close_call": [
+   {
+    "text": "Get behind me, get behind me, I got him!",
+    "kind": "open"
+   }
+  ],
+  "zone_arrive": [
+   {
+    "text": "New barn, everybody. Somebody find the bathroom and don't touch the other team's logo.",
+    "kind": "open"
+   }
+  ]
+ }
+}

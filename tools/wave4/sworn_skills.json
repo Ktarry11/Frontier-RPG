@@ -4224,5 +4224,163 @@
     }
    ]
   }
+ },
+ "davit_legionnaire": {
+  "from": "Record: 'at the end of a year there was a field, and somebody planted wheat in it' / Wave 2: 'I'll walk in front of you'",
+  "ability": {
+   "ability_id": "personal_sworn_davit_the_whole_valley_walks_home",
+   "name": "The Whole Valley Walks Home",
+   "engine": "live: party cc_immune and damage taken reductions (as Kit's Bring Her Up Slow)",
+   "effect_type": "buff",
+   "target_type": "party",
+   "cooldown": 14,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {
+    "cc_immune": 1,
+    "physical_damage_taken_pct": -20,
+    "magic_damage_taken_pct": -20
+   },
+   "description": "Davit links arms with the whole party and walks them out over ground that he's already cleared. For 3 turns nobody can be stunned, feared or charmed, and every ally takes 20% less damage.",
+   "resource_type": "force",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 0,
+     "effect_value": 100
+    }
+   ]
+  }
+ },
+ "brody_legionnaire": {
+  "from": "Wave 2: 'You just know who's coming over the boards for you.'",
+  "ability": {
+   "ability_id": "personal_sworn_brody_empty_the_bench",
+   "name": "Empty the Bench",
+   "engine": "live: party damage dealt and haste (stat_mods on a party buff, as Djeni's Sodade)",
+   "effect_type": "buff",
+   "target_type": "party",
+   "cooldown": 14,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {
+    "damage_dealt_pct": 15,
+    "haste": 10
+   },
+   "description": "Brody yells, and everybody comes over the boards at once. For 3 turns every ally deals 15% more damage and gains 10% haste.",
+   "resource_type": "force",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 0,
+     "effect_value": 100
+    }
+   ]
+  }
+ },
+ "amadou_legionnaire": {
+  "from": "Wave 2: 'His whole quarter walks in behind him, singing his name.'",
+  "ability": {
+   "ability_id": "personal_sworn_amadou_the_whole_arena_stands",
+   "name": "The Whole Arena Stands",
+   "engine": "live: party crit chance and damage dealt (stat_mods on a party buff)",
+   "effect_type": "buff",
+   "target_type": "party",
+   "cooldown": 14,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {
+    "damage_dealt_pct": 12,
+    "crit_chance_physical": 8,
+    "crit_chance_spell": 8
+   },
+   "description": "Amadou beats the time, and forty thousand people get to their feet. For 3 turns every ally deals 12% more damage and has 8% more chance to land a critical hit or spell.",
+   "resource_type": "force",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 0,
+     "effect_value": 100
+    }
+   ]
+  }
+ },
+ "adnan_legionnaire": {
+  "from": "Wave 2: 'he tins it again on the inside, and it's good for another ten years'",
+  "ability": {
+   "ability_id": "personal_sworn_adnan_every_hammer_on_the_street",
+   "name": "Every Hammer on the Street",
+   "engine": "live: physical damage to every enemy (as Jogvan's Every Hook Comes Up, physical)",
+   "effect_type": "damage",
+   "target_type": "all_enemies",
+   "cooldown": 14,
+   "duration": 0,
+   "is_instant": false,
+   "damage_school": "physical",
+   "description": "Adnan lifts his hammer, and the whole of Bascarsija comes down with it. Strikes every enemy at once for heavy physical damage.",
+   "resource_type": "force",
+   "stat_mods": {},
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 0,
+     "effect_value": 130
+    }
+   ]
+  }
+ },
+ "vikram_legionnaire": {
+  "from": "Wave 2: 'Everybody watches the spear. Nobody watches that foot.'",
+  "ability": {
+   "ability_id": "personal_sworn_vikram_the_one_that_keeps_going",
+   "name": "The One That Keeps Going",
+   "engine": "live: physical damage to every enemy (as Jogvan's Every Hook Comes Up, physical)",
+   "effect_type": "damage",
+   "target_type": "all_enemies",
+   "cooldown": 14,
+   "duration": 0,
+   "is_instant": false,
+   "damage_school": "physical",
+   "description": "Vikram takes the full run-up and lets go, and it doesn't come down. It goes through every enemy in turn for heavy physical damage.",
+   "resource_type": "force",
+   "stat_mods": {},
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 0,
+     "effect_value": 130
+    }
+   ]
+  }
+ },
+ "itzel_legionnaire": {
+  "from": "Record: 'the one next door explodes' / Wave 2: 'a light that wasn't Fuego'",
+  "ability": {
+   "ability_id": "personal_sworn_itzel_when_fuego_wakes",
+   "name": "When Fuego Wakes",
+   "engine": "live: fire damage to every enemy (as Jogvan's Every Hook Comes Up, fire)",
+   "effect_type": "spell_damage",
+   "target_type": "all_enemies",
+   "cooldown": 14,
+   "duration": 0,
+   "is_instant": false,
+   "damage_school": "fire",
+   "description": "Itzel counts her people, tells them to look, and wakes the volcano up next door. Hits every enemy for heavy fire damage.",
+   "resource_type": "force",
+   "stat_mods": {},
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 0,
+     "effect_value": 130
+    }
+   ]
+  }
  }
 }

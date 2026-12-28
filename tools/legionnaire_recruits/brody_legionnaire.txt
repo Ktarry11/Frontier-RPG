@@ -1,0 +1,389 @@
+[voice]
+# Brody Kowalchuk: voice sheet
+
+From his record (tools/writing/legionnaire_recruits.py) and the lines in tools/legionnaire_recruits/. Auberdine, by Bartley
+Snook's shop, unloading boats and settling arguments. Profile: docs/recruits/brody_kowalchuk.md.
+
+- **Rhythm:** big, loose and friendly, one long run-on breath and then a joke at his own expense. Gets quiet and very plain when
+  something matters. Not Rhodri (a Welsh prop, all songs and choir) or Wade (a slow Yukon hunting guide): Brody is a prairie
+  boy who got paid to be punched and turned out to be the nicest man on the bus.
+- **Words, across his whole life:**
+  - The rink: the bench, the box, the bus, a shift, a chirp, tape, the goalie, dropping the gloves, ice bags, the anthem.
+    About a third.
+  - Moose Jaw: grid roads, minus forty, a block heater, his mom's perogies, his baba, canola in July, a curling rink with
+    bad coffee, northern lights over the elevator.
+  - His people: his mom Darlene, who drove him to six a.m. practice for eleven years; Baba; Dougie Pelletier, the goalie, his
+    best friend; an ex-boyfriend in Regina and an ex-girlfriend in Tulsa, both of whom still text.
+  - "Bud", "buddy", "beauty", "oh jeez". "Eh" very rarely. ASCII only.
+- **Humor:** a joker, and he's always the target.
+- **To a group:** "boys and girls", "you guys", "gang".
+- **Never:** starts a fight; hits somebody who's down; talks about the concussions unless he's asked.
+- **Instead of talking:** retapes something.
+- **Arc: rise** (he's only ever been the guy who gets hit, and he learns that he can lead). **Alt: fray** (the headaches and the
+  hits catch up, and he keeps saying that he's good).
+- **With the five:** an ordinary recruit, nothing special. Bisexual, and easy about it.
+
+[traits]
+{"talk": "talker", "humour": "joker", "manner": "gentle", "pace": "bold", "is": ["sporty", "fighter", "easygoing"],
+ "likes": ["funny", "worker", "sporty"], "dislikes": ["posh", "cynic"], "tags": ["sport", "snow", "road"],
+ "warm_to": ["etienne_mage", "hugo_guardian", "rhodri_knight"], "wary_of": ["fiona_witchhunter"], "spar": ["ivan_warrior"]}
+
+[bond]
+{"home": "Auberdine", "dials": {"warmth": 1.4, "nerve": 1.4, "pride": 0.7, "restless": 1.2},
+ "likes": ["full_party", "boss"], "dislikes": ["quest_abandoned", "grinding"]}
+
+[arc]
+{"shape": "rise", "alt": "fray"}
+
+[stages]
+stranger | Hey, how's it going, bud? I'm Brody, and sorry about the tooth, it was like that when I got here.
+acquaintance | So I played hockey for a living, sort of. Nine teams in eleven years, and none of them in a city you've heard of. I had fourteen goals, total. I wasn't there for the goals. I was there so that if you ran our goalie, you had to come and talk to me about it.
+companion | We were on the bus. We were always on the bus. It was two in the morning, somewhere in Montana, and everybody was asleep except me and Dougie, and we were splitting a bag of ketchup chips. Then it got really bright, and I put my arm across him, like my mom does when she brakes. That's the last thing.
+friend | Dougie Pelletier's my goalie. He's five foot nine, and he's got a glove like you wouldn't believe, and he talks to his posts. I looked after that guy for six seasons. Nobody ever touched him, not on my shift. And I had my arm right across him, bud, and I woke up here, and there was nobody under it.
+sworn | There's this thing, when you've been on a team long enough, that you quit saying it. You just know who's coming over the boards for you. So I'm not going to say it either. But you know, right? I know that you know.
+
+[moment the_puck friend talk]
+prompt | He's sitting on a crate, winding a strip of cloth round and round a scuffed black puck, and then unwinding it and starting again.
+opt | Is that the famous puck? => It's from Dougie's first shutout. He gave it to me, and I said, buddy, I didn't stop a single one of those, and he goes, nobody got near me all night, Brody, who do you think did that? I had something in my eye for about a week. ; 12
+opt | You're going to run out of tape. => Never say that to me. That's the scariest thing anybody's ever said to me. ; 2
+[moment first_wipe any wipe]
+prompt | He's flat on his back after the wipe, feeling along his teeth with his tongue, and then he starts to laugh.
+line | Okay, okay, who's got the number of that truck? Is everybody good? Somebody say something funny so I know you're good.
+opt | You should see the other guy. => Ha, there he is! We did see the other guy, though, and he looked great. ; 8 ; 4
+opt | That hurt, Brody. => Yeah, buddy, I know it did. Get some ice on it, and I'll go in first next time, okay? ; 4 ; 2
+
+[w2lines]
+bored_warning | Not complaining, gang, but we've played this team four times this week, and they're not getting any better.
+leaving_good | What a beauty, you guys, that was so good. I'm gonna head back to Auberdine and lie on a floor.
+leaving_bored | I'm turning into a pylon out here, bud. I'll be in Auberdine, there's boats to unload, and Bartley's got the accordion out.
+after_wipe | Shake it off, shake it off. Ice, water, and then we'll look at the tape.
+wipe_warning | That's two in a row, and we got beat the same way both times. I'll eat a punch for you all day, but let's change the lines up, eh?
+wipe_leave | Nope, that's it, that's the trainer coming out with the towel. I've seen guys go out for one more shift after that, and I don't want to see it be you.
+zone_warning | Oh jeez, okay, so these guys are about four leagues up from us, just so everybody knows.
+zone_leave | I'll fight anybody, and that's not a fight, buddy, that's a train. Come on, let's get back on the bus.
+gear_refuse | Aw, thanks, bud, but I'd split that right up the back the first time I bent over.
+gear_taken | Yeah, for sure, take it. I once played a whole season in another guy's pants.
+gear_short | I'm not gonna whine, but there's a draft coming in where my ribs are.
+gear_upgrade | Whoa, get a load of that! That's big-league gear, that is. I'm gonna call my mom.
+back | Heyyy, there you guys are! I've been driving everybody here nuts.
+send_word | Brody has sent word from Auberdine. The boats are unloaded, he's bored, and he's challenged an elf to arm wrestle.
+walkout_talk | So I walked, and that's not me, I don't walk. I've had coaches who'd send you out hurt and call it heart. It started to feel like that, bud. Tell me I'm wrong.
+neglect | No, it's fine, I've been a healthy scratch before. You just sit up there in your suit and eat popcorn and feel dumb.
+asked_to_stay | Aw, you guys. Yeah, okay, one more period. Then I promised Bartley I'd lift his piano.
+on_break | Brody is in Auberdine, unloading the Ratchet boat with one hand and eating with the other. Give him a few days.
+mail_yes | Your letter's here! I read it out loud to the whole dock, hope that's okay! I'll be in {town} by the weekend, save me a seat by the window.
+mail_later | Oh man, I want to, but I told Nan Tobin I'd fix her roof, and you don't break a promise to a lady with a rolling pin. Try me next week?
+mail_see_me | I think you and me should talk about this one in person, bud. No gloves, come on over to Auberdine.
+quest_abandoned | Wait, we're just leaving? There's still time on the clock, you guys. You play it out even if you're down six.
+
+[banter]
+town_arrive open | Okay, who wants food? I want food. I want whatever that smell is, and then I want another one.
+town_arrive reply | I'm buying the first round, and then I'm gonna find out I don't have any money.
+dungeon_clear open | That's the horn, baby! That's a road win! Somebody put some music on!
+boss_down reply | And he's down, he's down, he's looking for his helmet! Goodnight, big buddy!
+close_call open | Get behind me, get behind me, I got him!
+zone_arrive open | New barn, everybody. Somebody find the bathroom and don't touch the other team's logo.
+
+[w3lines]
+meet | Brody Kowalchuk, Moose Jaw, Saskatchewan. Yeah, that's a real place, and yeah, there's a giant moose.
+meet_neighbour | Howdy, neighbor, if you hear a thump in the night, that's just me rolling out of bed. It's fine, the floor's used to me.
+ask_home | So where're you from? Is it cold? Tell me it's cold.
+ask_work | You've got real-job hands, bud, like a guy with a desk. Was there a chair, and did it spin?
+answer_home | It's flat, bud. It's so flat that you can watch your dog run away for three days. But the sky, man, there's just so much of it.
+answer_work | I got paid four hundred and fifty bucks a week to get punched on skates. I'd have done it for the bus pass.
+chat_food | My baba's perogies, with the onions and too much sour cream. She'd do four hundred before Christmas, and she'd count them, because she knew about me.
+chat_sleep | I can sleep on anything that moves. Bus, boat, back of a pickup. It's beds I've got trouble with. They just sit there.
+chat_missing | That first step on fresh ice, when it creaks at you. I used to go in early and just stand there like a goof.
+chat_here | So I come to on a dock, and there's fog, and there's a guy playing accordion, and he goes, whaddya at, b'y? And I thought, okay, I died, and heaven's Newfoundland.
+tease_quiet | {name}, buddy, blink twice if you're having a nice time.
+tease_talker | {name}'s got a real motor on them, eh? I'm just gonna draft in behind and save my energy.
+tease_careful | {name} read the instructions on a sandwich today. I watched it happen.
+tease_bold | {name} goes into the corners like there's money in there. I love it, I'm terrified.
+tease_any | {name} fell asleep in the soup, you guys. I just want everybody to have that picture in their heads.
+tease_back | Ohhh, {name}'s got jokes! Get this guy a radio show!
+take_it_kindly | Ha, that's a good one, {name}. I've been chirped by twelve thousand people in Boise, and that was better.
+bristle | Hey, {name}, not the head stuff, okay? You can have everything else.
+needle_quiet | You gotta talk out there, bud. I can't cover for you if I don't know where you are.
+needle_talker | Oh my gosh, breathe. There's other people on the bench.
+needle_careful | We're gonna get called for delay of game here, eh?
+needle_bold | You skated right past your own guy to go be a hero. I saw you.
+needle_any | You're really working at it today, aren't you? I'm being so nice right now, you've got no idea.
+bite_back | Yeah, I'm a dumb guy who gets hit. You wanna know why you didn't get hit? Do the math.
+hurt | Nah, I'm good. I'm gonna go tape something.
+laugh_off | Buddy, my own mom's got a sign with my penalty minutes on it. You can't hurt me.
+apologise | I hit you way too hard with that, and you didn't have it coming. I'm sorry, bud. You want to hit me? You can hit me.
+double_down | Nope, that one I meant. You don't leave a guy alone in the corner, not ever.
+confide | {name}, can I tell you a thing? I forget words sometimes. Just little ones, like fork. I was gonna get it looked at after the season.
+listen | C'mere, {name}, sit down. I've heard a lot of guys cry on a bus, I'm really good at it.
+look_out | {name}, heads up, heads up!
+accept | Aw jeez, thanks, {name}. You've got gentle hands. Our trainer had hands like a garage door.
+deflect | It's just blood, {name}, I've got tons. Go see about the little guy.
+check_in | You're sitting at the end of the bench, {name}. That's the sad end, so scooch over.
+blame | We got caught watching, you guys. All of us, but some of us were watching real hard.
+thank | You came over the boards for me. Nobody does that. That's, like, my whole job, and you just did it.
+brush_off | Pfft, I was in the neighborhood.
+worry | Hey, hey, look at my dumb face, {name}. How many teeth am I missing? That's right, you stay right here with me.
+handed_down | Take it, buddy. You're gonna look so good, I'm mad about it.
+hand_fine | All yours, I'd just bend it.
+hand_sulk | No, no, it's cool. I'll just get hit with nothing on, like a caveman.
+turn_friendly | I've decided that I like you, {name}. There's no paperwork, it's just done.
+turn_friends | You're my guy, {name}. That's it, that's the speech.
+turn_grating | I like pretty much everybody, and you're really making me earn it.
+turn_rivals | We're not gonna be buddies, and that's okay. Somebody comes at you, though, they're still coming through me.
+make_up | Bud, this is dumb. I'm dumb, you're dumb, let's go split a pie and be dumb together.
+defend | Whoa, whoa, whoa! You got a problem with {name}, you've got a problem with me, and I'm bigger.
+friend_left | It's weird without {name}. I saved them the window seat and everything.
+friend_back | {name}, get in here! No, I'm hugging you, it's happening, just let it happen!
+common_sport | You're standing like you just heard an anthem. What'd you play, bud?
+common_snow | Okay, coldest you've ever been, go. I'm warning you, I've got a really good one.
+common_road | You packed that bag in about nine seconds. How many years were you on the road?
+
+[group]
+g_roast | You guys, I've been on teams that went oh and nineteen, and we'd have beat us today.
+g_roast | That looked like a yard sale. There was gear everywhere, and somebody's boot was on fire.
+g_fire_back | Oh yeah, is that it? Buddy, a guy in Fargo called my mom to insult me, and they talked for an hour. They're friends now. You're not even close.
+g_fire_back | Keep going, this is great. I'm gonna get this on a T-shirt.
+g_pile_on | Tell them about the bucket! No, wait, I'll do it, I do the voice!
+g_pile_on | Oh, that's nothing, you should've seen it from my angle, you could see right up the kilt.
+g_peacemake | Hey, hey, hey, break it up. I'm the only one here who gets paid to fight, and I'm on my break.
+g_take_side | I'm with {name} on this. No hard feelings, bud, you just got outskated.
+g_left_out | I'll just go see if the horses need anything. Oh, so we don't have horses. Okay, well, I'll look.
+g_include | {name}, bench, there's room! We'll make room, everybody suck it in!
+g_bad_plan | I love the energy, bud, I do. But I think that's the one where we all die.
+g_plan_yes | Ooh, I like that play. That's going in off the post, that one.
+g_plan_no | I've been hit in the head eleven times, and I can see what's wrong with it.
+g_hype | Let's GO, you guys! Did you SEE that? Did everybody see that? I'm gonna throw up, I'm so happy!
+g_toast | Okay, uh, to whoever drove you to practice. Everybody had somebody. They got up in the dark and warmed the car up, and they didn't even mention it. So here's to them.
+g_cheers | Cheers, you beauties! Get them up in the air!
+g_quiet_line | After a road game nobody talks, and then somebody at the back starts singing, really quietly, like some old country song. And one more guy joins in. And you're all looking out the window at nothing, and it's thirty below, and you're so happy that it kind of hurts. This feels like that.
+g_after_wipe | Is everybody good? Is anybody seeing two of me? Okay, sorry about that, there's just the one.
+g_crew | I've had about two hundred teammates, eh? And there's guys I'd recognize by the back of their head. You're all in there now. I could pick you out anywhere.
+g_exasperated | Oh for the love of Pete. I'm gonna go put my head in a snowbank.
+g_love_sharp | {name} reads the ice, man. They're already there, and I'm still falling over the boards.
+g_love_kind | {name} gave their dinner to a dog. I love {name}. I love the dog too.
+g_love_funny | {name} said something under their breath in the middle of that fight, and I almost died. I mean medically.
+g_love_brave | You see {name} block that? With their face? That's the most beautiful thing I've ever seen.
+g_love_steady | You could put {name} in net tomorrow. Nothing gets in there.
+g_love_clever | {name} explained it to me with three cups and a bean, and I got it! First time ever!
+g_love_honest | {name} told me I snore like a snowblower. Everybody else just moved their tent.
+g_love_quiet | {name} sat with me the other night when my head was bad. Didn't say anything. Just moved the lamp.
+g_love_fierce | {name}'s about half my size, and I'd skate the other way.
+g_love_warm | {name}'s like walking in from outside and somebody's got soup on. That's what they're like.
+g_loved | Aw, you guys, quit it. No, don't quit it. Say the one about my hair again.
+g_loved | Okay, I'm gonna cry, and it's gonna be gross, so just, everybody look at the fire.
+g_hate_sharp | {name} chirps to hurt people. There's a line, bud, and everybody in the room knows where it is.
+g_hate_kind | {name} gave away the bandages, you guys. The bandages, I use those!
+g_hate_funny | {name} did six minutes about my tooth. My mom likes that tooth.
+g_hate_brave | {name} plays like nobody's got to go and scrape them up. I'm the guy, eh? I'm the scraper.
+g_hate_steady | {name} wants to think about it. We've been standing here since the anthem.
+g_hate_clever | {name} talks to me slow and loud, like I'm a dog in a sweater.
+g_hate_honest | {name} said I'm not the brightest. I know that, bud. You didn't have to wait till everybody was sitting down.
+g_hate_quiet | {name} saw that guy coming at my blind side and didn't yell. You've gotta yell, that's the one rule!
+g_hate_fierce | {name} kept swinging after he was down. We don't do that. I mean it, we don't do that.
+g_hate_warm | {name} keeps patting me. I'm not a couch.
+g_respect | I'm probably not your favorite guy, {name}. You still showed up, every shift, and I saw it.
+g_call_out | You left them back there, {name}. You looked right at them, and you left. Don't tell me you didn't see it.
+g_stung | Oof, yeah, okay, {name}, that one got through the pads.
+g_concede | So {name} was right, and I was super loud about it. Does everybody remember how loud I was? I'm sorry, bud.
+g_nod | Nice shift, {name}.
+g_callback_save | {name} dragged me out of there by the back of my collar like a kitten. I'm two hundred and thirty pounds!
+g_callback_clutch | We're all lying there, and {name}'s the last one standing, and I'm yelling at the ref, and there's no ref. What a game!
+g_callback_callout | {name} told me I'm not a punching bag. I laughed about it, and then I went for a really long walk.
+g_former_rivals | {name} and me hated each other's guts. Then we got stuck behind that door for four hours, and it turns out they know all the words to everything.
+g_changed | I called the play today. Me, I called it! I said go left, and everybody went left! I keep thinking somebody's gonna come and tell me to sit down.
+g_unguarded | My first fight as a pro, I won it, and everybody's banging their sticks. I went in the back and I threw up. I didn't even know the guy. He had a picture of a baby in his helmet.
+g_unguarded | There's days when there's a bit of a hum in my head. It goes away. I used to call my mom when it did that, and she'd just tell me what was growing.
+g_clipped | Not tonight, bud. Got a bit of a headache.
+g_noticed_open | You guys catch that? Brody told a story today where he's the good guy. He didn't even make a joke at the end.
+arg_ask | It's two on one here, {player}, and I'm the one. Which way are we going?
+arg_ask | It's your call, {player}. I'm just the guy holding the door.
+arg_backed_me | See, see, {player} gets it! I'm gonna be so cool about this.
+arg_backed_them | Yep, okay, {player}. I'll be right in front of you. That's where I go.
+arg_stayed_out | That's a coach's answer, {player}. I've had it from some of the best.
+arg_always_their_side | I'm not mad, {player}, but if {name} said we should eat the bus, you'd go get ketchup.
+arg_wallflower | If nobody's got it, then I'll take it! Nobody wants it? Okay, we're going left. It just felt good.
+arg_reject | Can't do it, {player}. I'd go through a wall for you, and that's not a wall, that's just wrong.
+arg_grumble | Fine, fine, I'm lacing them up. I'm just gonna sigh a lot.
+arg_settled | Alright, good talk, bring it in. Hands in the middle. Come on, it's not weird.
+seen_listens | {player} asked me what I thought today. Then they waited! Like there was gonna be something!
+seen_truth | {player} tells you if you played like garbage. Then they help you carry your stuff. That's a real coach.
+seen_jokes | You ever notice {player} cracks one right before it gets bad? I'm onto you, {player}. I love it.
+seen_stays_out | When two guys go at it, {player} just watches. Sometimes you gotta get in there, eh? Somebody could lose an eye.
+seen_biased | There's a first line and a fourth line on this team, {player}. I've been on a lot of fourth lines. I know the seats.
+seen_harsh | {player}'s bag-skating us, you guys. I've done it till I puked. You don't get better, you just get puke.
+seed_right | Hey, {player}, you nailed it at the ford. I've been wanting to say so since the river.
+seed_remember | You know that thing you said this morning, {player}? I told it to three people. I said that I made it up.
+seed_wrong | I went where you sent me, {player}, and I'd go again. It wasn't great, though, bud. It wasn't great.
+talk_aftermath_near_death | So I kind of went somewhere there for a second, {player}. It was really quiet. I didn't love it.
+talk_aftermath_wipe | Wanna sit in the dark and feel sorry for ourselves for ten minutes, {player}? It's a tradition. I brought chips.
+talk_aftermath_blame_self | {name} got lit up, and I was out of position, {player}. I've got one job, bud. I do one thing.
+talk_aftermath_first_clear | {player}, we won! Who do I phone? Can I hug you? I'm gonna hug you.
+talk_development | You got a sec, {player}? It's a serious one. I know, I know, I'm scared too.
+talk_relationship_hard_on | You've been riding {name} pretty hard, {player}. I've watched that wreck a rookie.
+talk_relationship_likes_me | Either {name}'s sweet on me, or else I've got something on my face, {player}. Tell me if I've got something on my face.
+talk_relationship_respect_hate | {name} makes me nuts, {player}, like chew-through-my-stick nuts. And if they got traded tomorrow I'd be a wreck.
+talk_relationship_acting_off | {name} didn't eat, {player}. I got their potatoes. I don't want their potatoes, I want to know what's up.
+talk_confrontation_favour | You keep giving {name} the good ice, {player}. It's getting noticed down at our end of the bench.
+talk_confrontation_dislike | You've kind of got a face you make at {name}, {player}. I don't think you know you're doing it.
+talk_confrontation_risks | You pulled the goalie in the first period, {player}! Who does that? We had time!
+talk_confrontation_wrong | I think you got {name} wrong, bud. I roomed with a guy like that. You gotta wait for them.
+talk_confrontation_trust | If I tell you I'm good, and I'm not good, would you call it, {player}? Would you sit me? I need somebody who'd sit me.
+talk_confrontation_decided | You already cut {name}, didn't you, {player}? You just haven't told them to clean out their locker.
+talk_lands_aftermath | Thanks, bud, my mom'd like you. She'd make you take leftovers.
+talk_lands_development | Huh, nobody ever put it like that. I'm gonna write it on my hand.
+talk_lands_relationship | Yeah, okay, I'll go hang out with {name}. I'll bring a snack. You always bring a snack.
+talk_lands_confrontation | That's fair, I asked, and you told me, and we're good. We're so good.
+talk_shrug_aftermath | Search me, {player}. I just hit the thing that's in front of me.
+talk_shrug_development | That's kind of over my head, bud, and I'm really tall.
+talk_shrug_relationship | No clue what {name}'s deal is. I'm just gonna keep waving at them.
+talk_shrug_confrontation | Okay, we don't have to fix it tonight. Nobody ever fixed anything after midnight.
+talk_stings_aftermath | I know I blew it, {player}. You don't have to run the tape twice.
+talk_stings_development | Yeah, that's what the last coach said too. Word for word, almost.
+talk_stings_relationship | Don't talk about {name} like that, eh? They're not here. That's not cool.
+talk_stings_confrontation | I'm gonna go outside. I'm not mad, I just need to be somewhere cold.
+talk_door_closed | Can we not, bud? Tomorrow, I'll be good tomorrow.
+talk_re_aftermath_comfort | You're a sweetheart, {player}. Don't tell the other team.
+talk_re_aftermath_honest | Yep, I left my feet. You leave your feet, you get burned.
+talk_re_aftermath_joke | Oh my gosh, stop, it hurts when I laugh! No, keep going!
+talk_re_aftermath_listen | I just wanted somebody on the bench with me. That's all it was.
+talk_re_aftermath_tough | Yes, coach, I'm up, I'm up!
+talk_re_clear_comfort | Aw, you did good too, {player}! You did so good!
+talk_re_clear_honest | We got lucky off the post a couple times. A win's a win. I'm still gonna sing.
+talk_re_clear_joke | Put that on the bus wall, bud. That's an all-timer.
+talk_re_clear_listen | And then I hit the big guy, and then, are you still listening? You're the best.
+talk_re_clear_tough | I know, I know, act like I've been here before. I haven't, though!
+talk_re_confrontation_comfort | Okay, good, I hate when it's weird. My stomach was in knots.
+talk_re_confrontation_honest | I'd rather get it in the teeth than behind my back. I've still got most of them.
+talk_re_confrontation_joke | You're the worst. That's not fair, I was being mature.
+talk_re_confrontation_listen | You let me finish. I kind of lost the thread in the middle there, but you let me finish.
+talk_re_confrontation_tough | Got it, it's off the ice, and it's over, and who's hungry?
+talk_re_development_comfort | I'm gonna hang on to that one, {player}. I don't get a lot of those.
+talk_re_development_honest | I kinda knew. You ever know a thing, and you just keep skating around it?
+talk_re_development_joke | You're such a dork! I was opening up here!
+talk_re_development_listen | Man, that's never come out of my mouth before. It's shorter than I thought it was gonna be.
+talk_re_development_tough | Okay, I've got my big-boy pants on, and I'm on it.
+talk_re_relationship_comfort | I'll be patient with {name}. I'm a big golden retriever, I've got nothing but time.
+talk_re_relationship_honest | Ha, yeah, that's {name}. You nailed it. That's so mean, and you nailed it.
+talk_re_relationship_joke | I'm telling {name} you said that! I'm not telling them. I might tell them.
+talk_re_relationship_listen | It's good to get that out. {name}'s a lot, eh? I'm a lot too.
+talk_re_relationship_tough | I'm going, I'm going. Hey, {name}, have you got a minute, bud?
+arc_cracks | Ambrose Tobin was telling me there's a guy up the shore with a fire going, {player}. He's been there since the fog came. And he talks to two sticks he's got stuck in the sand. He talks to his posts, {player}.
+arc_turn | They want me to go first. Me, in front, with a plan! I don't do plans, bud, I've only ever had a guy who told me who to hit. But I know that shore now, and it's Dougie, so I've got a plan.
+arc_become | So he looks up, and he goes, you're late, you big idiot, I've been standing on my head out here. And there's eleven people behind me, and they'd all followed me. They want me to be captain, {player}. I said captain of what? And they said, well, everything.
+arc_failed | Let's not do the Dougie thing today, okay? Let's talk about literally anything.
+alt_turn | I'm good, it's just the light, it gets kind of loud. Light can't be loud, eh? You follow me, right?
+alt_become | I'm gonna sit a few out, bud. My head's not right, and I kept saying it was. That's a dumb thing to do to a friend.
+g_roast_after | That was the ugliest win I've ever been captain of. I've been captain of three. Get in here!
+g_after_wipe_after | Okay, listen up, I've got this. Water first, then you two on the left, and nobody goes into the corner by themselves.
+g_toast_after | To Dougie Pelletier, who talks to sticks, and who waited. And to everybody who followed a guy who'd never led anything.
+g_crew_after | I used to get hit so you guys wouldn't. I still will! But now I kinda tell you where to stand first, and it's way better.
+g_quiet_line_after | We've got a net up on the pier. It's two crab pots and a fishing net, and Dougie's in it, and there's an elf who's four thousand years old who can't stop trying to skate. I just sat and watched them till it got dark.
+g_loved_after | Thanks, you guys. No joke, I've got nothing, just thanks.
+g_roast_alt_after | We stunk, bud. I don't really remember the middle part.
+g_after_wipe_alt_after | Give me a minute. No, a longer one than that.
+g_toast_alt_after | To, uh, to the thing. To the guys, you know the guys.
+g_crew_alt_after | You guys are great. I'm just gonna sit over here where it's dark.
+g_quiet_line_alt_after | I couldn't get the name of my own street today. I got it back. It took a while, though.
+g_loved_alt_after | That's nice, bud. Could you say it a bit quieter?
+lately_lean | Has started standing in the middle when people are making a plan, instead of at the back.
+lately_lean_alt | Squints when the lamps are lit, and says it's nothing.
+lately_set | Calls out where everybody should stand, and then looks round to see who said it.
+lately_set_alt | Asked for the same story twice in one evening, and laughed both times.
+lately_done | Runs a game on the pier every evening, with elves on one side and Newfoundlanders on the other.
+lately_done_alt | Keeps his blanket over the window, and hasn't been to the fire in days.
+lately_failed | Changes the subject when anyone mentions the bus.
+t_raise | Okay, bus question, and everybody's gotta answer, it's the law: {topic}
+t_raise | I've got one, I've got one! You can't say pass: {topic}
+t_react_warm | Aw, {name}, that's really nice. I'm gonna be thinking about that all night.
+t_react_laugh | {name}, no, no! Oh, I can't breathe!
+t_react_tease | That's what you tell people, {name}? With your whole face?
+t_react_same | Get out of here, {name}! We're the same guy!
+t_ask_player | {player}, you're up, bud! No pressure, everybody's staring at you!
+t_guess_player | Ten bucks says {player} has a weird one. It's gonna be so good.
+topic_miss_most | Six in the morning, in my mom's truck, with the heater on my feet. She'd have the farm report going, and we wouldn't say a thing.
+topic_first_night | On Nan Tobin's kitchen floor. I didn't fit on anything else. The cat slept on my head, and it's the best my head's felt in years.
+topic_worst_shift | I fought the same guy three times in one game in Wichita. By the third one we were pretty much just holding each other up. We had wings after.
+topic_last_meal | Half a bag of ketchup chips. I was gonna let Dougie have the last one, too, I'd already decided.
+topic_useless_skill | I can tape a stick in eleven seconds with my eyes shut. I taped an axe the other day. It's a really well-taped axe.
+topic_here_better | I don't have to find out if I got cut by looking for my name on a sheet of paper. Nobody's cutting me. I'm just here.
+topic_kid_trouble | I flooded our basement to make a rink. I did it on purpose. In my defense, it was a really good rink.
+topic_settle_down | Somewhere there's a pond out back that freezes. I'd have a dog, and there'd be a light on a pole so you can keep playing after supper.
+
+[history the_job 0]
+open | So people always go, you're so nice, how come you fought? And I never have a good answer, {player}. It's kinda like being a big dog. Mostly you just stand there.
+opt | Did you like it? => I liked after. I liked when some nineteen-year-old kid on our team would score, and he'd come right to me, because he knew nobody was gonna hurt him for it. ; 2 ; listens
+opt | Fourteen goals, though. => Fourteen, in eleven years! One of them went in off my butt, and I've got the video! ; 2 ; jokes
+opt | It must have cost you. => Yeah, you don't really see the bill till later, eh? They sort of slide it under the door. ; 2 ; truth
+[history dougie 1]
+open | You'd like Dougie, {player}. He's this tiny little guy from Chicoutimi, and he says goodnight to the posts. Both of them, by name. It's Gaston and Celine.
+opt | Which one's better? => Oh, Celine, it's not even close. Gaston let one in off the inside in the playoffs, and Dougie didn't speak to him till March. ; 2 ; jokes
+opt | How did you two meet? => He was getting yelled at for being short, and I went and stood behind him. I didn't do a thing, I just stood there. The guy stopped yelling. We've been buddies ever since. ; 2 ; listens
+opt | You really love him. => Yeah, I do. It's not like that, he's got a wife. But yeah, if you made me a list, he's right at the top of it. ; 2 ; truth
+[history the_hum 2]
+open | Can I tell you about the hum, {player}? Nobody knows about it. Well, my mom knows, moms know.
+opt | Tell me. => It's like a fridge in another room. It'll quit for a week and then start up again. I had a doctor say I should stop, and I said, after this season. I said that for four seasons. ; 2 ; listens
+opt | You should have stopped. => I know, but then who's Brody, eh? He's just a big guy in a truck. I couldn't figure out the next part. ; 2 ; truth
+opt | You don't have to be hit for us. => Well, now you've made me cry in front of a goat. ; 2 ; jokes
+
+[milestone friend]
+open | Hey, {player}, quick thing. I was telling Bartley about you, and I said, my buddy. And I thought, oh, is that okay? Should've probably asked you first.
+opt | It's more than okay. => Beauty, okay, cool! I'm gonna go tell everybody! I'll be right back! ; 3
+opt | Only if I get a nickname. => Oh, you've had a nickname for weeks, bud. I'm not telling you what it is. ; 3
+[milestone sworn]
+open | I don't have a ring or a sword or whatever, {player}. But I've got this roll of tape, and it's my last one from home. Gimme your wrist.
+opt | Don't waste it on me. => It's not a waste, you goof. It's what it's for. There, now you're on the team, and you can't get it off without scissors. ; 3
+opt | Do I get to tape yours? => Aw, man, yeah, go ahead. Nobody's ever done mine. ; 3
+[milestone reconciled]
+open | I've been lying there every night, {player}, winning the argument. I'm really good at it. I've got all these great lines. And I still feel like garbage.
+opt | Me too, Brody. => Okay, then we both lost. Handshake line, that's how you do it. That was a good game, bud. ; 3
+opt | What was your best line? => It was about your boots. It was so mean. I love your boots! ; 3
+
+[settler]
+ask_subject | Hey bud, it's Brody!
+ask_body | Hey bud!\n\nSo I heard you've got your own town. That's so nuts, that's so cool! I told Bartley, and he played a song about it, and then he told me I should just write to you and ask, so I'm asking.\n\nCould I come live there? I can lift stuff. I don't need much, just a floor. And if there's anything flat that gets cold in the winter, I've got an idea about it.\n\nNo pressure, though! If you say no I'll be totally normal about it!\n\nBrody
+yes | YES, YES, YES! Okay, so I'm bringing the net! Don't ask what net!
+no_room | Oh, for sure, for sure. No, I get it. You gotta have a house before you can have a guy in it. Holler when you've built one!
+move_in | I carried everybody else's furniture in first, and then it turned out that I don't own any. So the whole street gave me a chair each. I've got nine chairs now, and none of them match. It's the best room I've ever had.
+home | Come on in! Pick a chair! Not that one, that one's a trap.
+home | Dougie says hi. He says it to the doorposts too, so don't feel special.
+home | There's a game tonight! You're on my team! You don't have to be good, nobody's good!
+sworn_home | I gave Dougie's puck its own shelf, bud. There's nothing else on it. I dust it, and I don't dust anything.
+errand_any | Delivered, I only got lost twice, and the second time there was a pie.
+errand_clearing | All clear, I moved a tree. I don't think you asked me to, but it was right there.
+errand_venture | Man, what a road trip! I met a guy with a raccoon! I brought you stuff!
+c_rival | Can me and {name} not live so close? I keep running into them, and I'm big, so it's a real collision.
+c_inn | You can't have a town with no bar, bud! Where do people go to say sorry? Build an inn!
+c_home | I hit my head on the door again, and I'm not supposed to do that. Is there any chance of a bigger place?
+c_market | I'd kill for a snack. Like, any snack. Build a market, please, I'm chewing on a chair.
+c_well | I don't mind hauling water, but I drink about half of it on the way back. We need a well.
+c_work | I've lifted everything there is. I lifted Bartley's cow. Build {building}, okay? I need a job.
+c_small | It's so quiet, eh? You could hear a puck drop. Can we get some more people?
+party_year | Okay, okay, hang on, I wrote it on my hand. It says, it's been a year. And then it's smudged. So I'm just gonna wing it. I've been on nine teams, you guys, and every one of them, I had a bag packed. I never put my stuff in the drawers. And last week I went to pack for a trip, and I couldn't find my bag. It's under the bed. There's stuff in the drawers. So, uh, cheers. Yeah, who's got the tunes?
+party_sworn | I'm gonna be quick, because I'll cry. The night it happened, I had my arm across my buddy, and I woke up and my arm was empty. And I kinda walked around for a long time with my arm still out like that. And you guys just kept walking into it, one after another. So, I'm not gonna put it down now. Get over here, all of you. I've got really long arms.
+
+[sworn]
+{"from": "Wave 2: 'You just know who's coming over the boards for you.'",
+ "ability": {"name": "Empty the Bench", "engine": "live: party damage dealt and haste (stat_mods on a party buff, as Djeni's Sodade)", "effect_type": "buff", "target_type": "party", "cooldown": 14, "duration": 3, "is_instant": true, "stat_mods": {"damage_dealt_pct": 15, "haste": 10},
+ "description": "Brody yells, and everybody comes over the boards at once. For 3 turns every ally deals 15% more damage and gains 10% haste.", "cost": 40, "effect_value": 100}}
+
+[keepsake]
+{"name": "Dougie's Shutout Puck", "blurb": "A scuffed black puck with a strip of cloth tape round the edge. It's from Dougie Pelletier's first shutout, and he gave it to Brody, who hadn't stopped a single shot. Nobody had got near Dougie all night, and he knew why."}
+
+[letters]
+Happy birthday??? | Hey bud, I don't know when your birthday is, so I'm doing it now! I got {item} out of {dungeon}, and there was a guy sitting on it, and he's not sitting on it now. It's yours, act surprised!
+Ugh, money | So I've got {item} from {dungeon}, and it's a really good one, and I owe Nan Tobin for a window. And a different window. So it's half price for you, and if you're broke, just ship it back, bud, for real. I'm broke all the time, it's no big deal.
+I'm all thumbs | Any chance that you'd make me {item}? I tried to do it, and now there's a hole in the wall. I'll give you {pay}, and I'll carry something heavy for you. Pick anything, I'd do a piano.
+It's PERFECT | It came, it came, it came! I put it on, and I ran down the dock, and I showed the elves, and one of them nodded! That's like a standing ovation from those guys! Here's {pay}, and you should've charged more, you're a goof!
+You're gonna be so good | I heard you're doing {trade} now! That's awesome, bud! When I started skating I fell down for a whole winter, and my mom would just go, well, you fell better that time. So go fall better, bud. I put {item} in there for you.
+BUD | YOU GOT {boss}! I yelled so loud that Fizzek missed the dock! I've told everybody you're my friend, and some of them didn't believe me, so can you come here and stand next to me for a minute?
+It's a slow night | Nothing going on here. The fog's in and the horn's going, and Bartley's doing the sad songs. I had a good day, and I looked round for you to tell you about it. It wasn't even a big thing. I saw a seal. Come by, okay?
+
+[quiet]
+open | The bus gets there, in this one. It just gets there. It's a Tuesday, and we lose four to one, and I go home. I don't know why that's what's getting me, bud. It's the four to one.
+reply | It's so quiet. You ever been in a rink after everybody's gone home, and they've shut the lights off, and you can hear the ice? I'm gonna yell. Is that okay? I just want to see if it echoes.
+
+[unmapped]
+first | Okay, so the walls move! That's cool, that's super cool, and I hate it! Everybody grab onto somebody!
+deep | I think we're under the basement of the basement, you guys. Stay behind me. I'm the widest.
+wipe | Annnd we're back! I had a whole dream! Everybody shake it out, we've still got two periods.
+remember | We got all the way down to depth {depth}, and I taped my name to a pipe. It's just the word Brody. I spelled it right and everything.

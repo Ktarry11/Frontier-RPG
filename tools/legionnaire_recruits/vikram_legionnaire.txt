@@ -1,0 +1,389 @@
+[voice]
+# Vikram Dahiya: voice sheet
+
+From his record (tools/writing/legionnaire_recruits.py) and the lines in tools/legionnaire_recruits/. The Undelivered, in Postmark
+by Runner Kit Swift, throwing things at a marked hill. Profile: docs/recruits/vikram_dahiya.md.
+
+- **Rhythm:** quick, bright and competitive. Everything gets a number: how far, how long, how many. He's proud without being
+  unkind, and he goes boyish when he talks about his father. Not Amadou (a showman who wants a crowd) or Renata (a stuntwoman
+  who jokes about falling): Vikram's an athlete who's measured himself in centimeters since he was sixteen.
+- **Words, across his whole life:**
+  - The field: the run-up, the block, the release, a personal best, the tape, the coach's stopwatch, ninety meters. About a
+    third.
+  - The village by Sonipat: buffaloes, wheat, the wrestling pit, his mother's ghee, a cot on the roof in summer, tractors, the
+    army recruiting posters.
+  - His people: his father, Rajbir, who farmed wheat, couldn't say things, and wrote them down; his mother, Kamla; Babli, a
+    buffalo with opinions; Coach D'Souza.
+  - "Yaar" and "bhai" with friends. "Arre" when he's surprised. ASCII only.
+- **Humor:** cheeky, quick, a bit of a tease.
+- **To a group:** "guys", "all of you".
+- **Never:** lets a bet go; admits he hasn't measured something; opens a letter in front of people.
+- **Instead of talking:** throws stones at a post, and counts.
+- **Arc: voice** (his father couldn't say it, and Vikram learns to). **Alt: slide** (only the distance matters, and he gets
+  hard on everybody who's slower).
+- **With the five:** an ordinary recruit, nothing special.
+
+[traits]
+{"talk": "middle", "humour": "joker", "manner": "blunt", "pace": "bold", "is": ["sporty", "young", "competitive", "outdoors"],
+ "likes": ["honest", "sporty", "worker"], "dislikes": ["posh", "careful"], "tags": ["sport", "growing", "numbers"],
+ "warm_to": ["bakyt_hunter", "saoirse_starcaller", "anjali_druid"], "wary_of": ["graham_warlock"], "spar": ["enzo_cultist"]}
+
+[bond]
+{"home": "The Undelivered", "dials": {"warmth": 1.0, "nerve": 1.1, "pride": 1.5, "restless": 1.4},
+ "likes": ["boss", "new_ground"], "dislikes": ["grinding", "quest_abandoned"]}
+
+[arc]
+{"shape": "voice", "alt": "slide"}
+
+[stages]
+stranger | Duck, duck, duck! No, you're fine, it was going over you. That was seventy-one meters, and I'm Vikram.
+acquaintance | I throw the javelin. Threw it for my state, then for the army, then for India. I'd qualified for the worlds, yaar. Eighty-five meters and thirty-two centimeters. I can tell you what the wind was doing.
+companion | I was at the airport in Delhi at five in the morning, in my team jacket, and the official was arguing with the airline because they'd put my javelins down as fishing rods. I was laughing. And the light came in through all of the glass at the same time.
+friend | My father didn't come to see me off. He farms, and he gets up at four, and he'd never been to an airport. He was a bit unwell as well, with his chest. He shook my hand at the gate of the house. He shook my hand, bhai, like I was from the bank. Then he said that there'd be a letter.
+sworn | You know what they never tell you? You throw it, and you're off balance, and you've got one foot to stop yourself going over the line. Everybody watches the spear. Nobody watches that foot. You've been that foot for me.
+
+[moment the_tape friend talk]
+prompt | He's sitting on the wall, winding a strip of white tape off his wrist, and there's something written very small on the inside of it.
+opt | What does it say? => It says 'eat properly.' It's his writing. He'd put notes everywhere, in my shoes, in the javelin bag. Never said one of them aloud. I'd ring home, and he'd say, 'Here's your mother.' ; 12
+opt | How far would you throw me? => Four meters, you've got no aerodynamics. ; 2
+[moment first_wipe any wipe]
+prompt | He's up on one knee before anybody else after the wipe, spitting out dirt, and already looking back at the line where it went wrong.
+line | Foul throw, that's all. We get three attempts. Who's hurt, and who's only angry?
+opt | Only angry. => Good, me too. Angry's worth about two meters if you do it right. ; 8 ; 4
+opt | I need a minute. => Take a minute, I'll time it. I'm joking, yaar, sit down. ; 5 ; 2
+
+[w2lines]
+bored_warning | We've beaten these ones by about thirty meters, guys. Can we go and find somebody who throws back?
+leaving_good | That's a personal best, that is. I'll go and sit with the posties, and they'll all tell me that they could've run it faster.
+leaving_bored | My arm's going to forget what it's for. I'll be in Postmark, there's a hill there that I haven't hit yet.
+after_wipe | Shake out your arms. We go again, and this time nobody looks at the crowd.
+wipe_warning | That's two fouls. You know how many you get? You get three, and then you're sitting in the stands with a towel on your head.
+wipe_leave | That's my three, guys. Coach would've pulled me after the second. I'm going to go and throw rocks until I like myself.
+zone_warning | I'm confident, yaar, ask anybody. And I'm telling you that these things are out of our weight class.
+zone_leave | There's a difference between a long throw and throwing away your arm. Come on, back over the line, all of us.
+gear_refuse | I can't raise my elbow in that. It's a lovely thing, for a statue.
+gear_taken | Take it, I made the national team in my cousin's shoes.
+gear_short | I've done the numbers, and there's eleven percent of me with nothing on it. The wrong eleven.
+gear_upgrade | Arre, look at this! That's worth three meters by itself!
+back | You took your time. I've hit that post six hundred and four times. Ask me how many I missed. No, don't ask me.
+send_word | Vikram has sent word from Postmark. The hill's losing, his arm's fresh, and he'd like something that moves.
+walkout_talk | I went, and I didn't look back, because I knew that I'd stop if I did. I hate losing, bhai, it isn't a secret. But I hated that you thought I'd quit. So, let's hear it.
+neglect | Fourteen days, I'm not counting, there's just a mark on the wall for every one of them.
+asked_to_stay | You want me for another round? Then say please. No, I'm staying, I only wanted to hear it.
+on_break | Vikram is in Postmark, racing the posties and arguing about the tape. He'll be back in a few days.
+mail_yes | I got a letter! In this town, that's like getting a gold brick, they all came to look at it. I'll be in {town} before the week's out. I'll run the last part.
+mail_later | I can't, not this week. I've promised to clear a chimney from two hundred feet, and there's money on it. Will you write again?
+mail_see_me | I don't do this sort of thing on paper. It's a family problem. I'll be on the wall in Postmark, so come there.
+quest_abandoned | We ran the whole run-up, and we stopped at the line, and we put the javelin down. Who does that?
+
+[banter]
+town_arrive open | First one to the inn doesn't pay! Go, go, go! Why's nobody running?
+town_arrive reply | I'd run, but I'd win, and you'd all be sad while you ate.
+dungeon_clear open | Mark it, somebody put a flag in where he landed! That's a championship record!
+boss_down reply | He's down, and look at the angle on that! Thirty-four degrees, textbook!
+close_call open | Left, go left, I've got a line on him!
+zone_arrive open | Look at the room in this place. You could throw for a kilometer and not hit anybody that you like.
+
+[w3lines]
+meet | Vikram Dahiya, javelin, India. Personal best's eighty-five thirty-two, and you'll be hearing that number again.
+meet_neighbour | You're next door? Good, I get up at five and I'm not quiet about it. You'll be so fit by spring.
+ask_home | What's your village like? Everybody's from a village if you go back far enough.
+ask_work | What were you good at, before? Not your job, I mean what you were good at.
+answer_home | It's flat and green, and everybody's either a wrestler or a soldier or their mother. There's one road, and there's generally a buffalo asleep on it.
+answer_work | I ran thirty meters and let go of a spear. It takes about five seconds. The other nineteen hours were all rice and stretching.
+chat_food | Milk, from our own buffalo, a liter in the morning and a liter at night. My mother thinks that a man who drinks tea's already half dead.
+chat_sleep | On the roof, in summer, with my cot next to my father's. We'd both be awake. We'd both pretend that we weren't.
+chat_missing | You let go, and for a second it wobbles, and then it stops, and it just goes. You know before anybody. You've already turned round.
+chat_here | I fell out of an airport into a field of envelopes. There was paper up to my knees. I thought that somebody had finally answered my visa.
+tease_quiet | {name} spoke today. I've got the exact time written down.
+tease_talker | {name}'s been going for eleven minutes without a breath. They could dive for pearls.
+tease_careful | {name} has checked that rope so often that it's asked for its own room.
+tease_bold | {name} ran in with no plan and one shoe. I've got nothing but respect, and the other shoe.
+tease_any | {name} throws like somebody getting rid of a wasp.
+tease_back | Oh, that's good, {name}! Seventy meters, easily. A bit of wind behind it.
+take_it_kindly | Bhai, there are wrestlers in my village who do that to babies. You'll have to come in harder, {name}.
+bristle | Don't do my father's voice, {name}. You weren't to know, but don't.
+needle_quiet | If you've got something, let go of it. You're just standing there with your arm back.
+needle_talker | You're still on the run-up, yaar. Throw it or sit down.
+needle_careful | You've measured, and you've measured again. It's the same number! It'll always be the same number!
+needle_bold | You were over the line before anybody'd raised the flag. It doesn't count if you're over the line.
+needle_any | You're like a stone in the shoe on a run-up. It's tiny, and it's all I can think about.
+bite_back | I've been told that I'm arrogant by better athletes than you, and I beat them.
+hurt | Fine, I'm going to go and throw something that isn't at you.
+laugh_off | Ha, Coach D'Souza used to say that, but he'd say it through a megaphone.
+apologise | I went for the distance and not for the target. That's a stupid throw, and I'm sorry, yaar.
+double_down | No, I'd measured it first. It's staying where it landed.
+confide | {name}, you won't tell anybody? I've never opened the last note he put in my bag. It's still folded. It's probably about socks.
+listen | I've got both ears on you, {name}. I'm going to throw stones at that post while you talk, but I'm listening to every word.
+look_out | {name}, drop, drop now!
+accept | Thanks, {name}, go easy on that shoulder, it's insured. Well, it was.
+deflect | It's a scrape, {name}. The buffalo's done worse, and she likes me.
+check_in | You've come last to supper three nights in a row, {name}. You're never last. What's the matter?
+blame | We all heard the call, and one of us had already gone. I'm not saying a name. I'm just looking in a direction.
+thank | I'd overbalanced, and you were there. A hand in the back, exactly in the middle. Perfect timing, I'd give it a ten.
+brush_off | It was four steps, and I had the angle, so forget it.
+worry | {name}, look here. Count my run-up with me. One, two, three, breathe on four. Do it again. You're doing it, that's it.
+handed_down | It'll go further on you.
+hand_fine | Yours, no question. I'll get the next one, and I'll be unbearable.
+hand_sulk | Sure, I'll just be brave in my shirt.
+turn_friendly | You raced me to the gate, {name}, and you lost, and you laughed. You can stay.
+turn_friends | I'd put you on my relay, {name}, and I don't let just anybody hold the stick.
+turn_grating | If you and I were on the same team, one of us would ask for a transfer.
+turn_rivals | I want to beat you at everything there is. And I want nobody else to lay a finger on you, or who would I beat?
+make_up | This is stupid, we're both losing. I've got jalebi. Well, it's fried dough, and I'm calling it jalebi. Have half of it.
+defend | You weren't even on the field, so be quiet. {name} was, and I was next to them.
+friend_left | I turned round to tell {name} the distance, and there's nobody there.
+friend_back | {name}, what took you? I could've thrown you here faster!
+common_sport | You warm up before you walk upstairs. So what did you do, and what was your best?
+common_growing | You looked at that sky and you frowned. Farmer, or a farmer's kid?
+common_numbers | You just added that up without moving your lips. What did you count for a living?
+
+[group]
+g_roast | That was four meters, guys, and it was backward. We threw ourselves four meters backward.
+g_roast | I've seen a buffalo reverse a cart with more style, and she was angry at the time.
+g_fire_back | My own mother rang the national coach to say that I was lazy. So, what else have you got?
+g_fire_back | Short, that landed short! Go and pick it up, and have another go!
+g_pile_on | And he waved! He was falling off the thing, and he waved!
+g_pile_on | Wait, wait, tell them how long he was down there. I timed it.
+g_peacemake | You two, stop. Race to that tree and back, and the loser's wrong. It's how we did it at school, and we've got four judges out of that school.
+g_take_side | {name} has it. I ran it in my head, twice, and it comes out the same.
+g_left_out | I'll be at the post, then. It's a good listener, and I never miss it.
+g_include | Hey, {name}, we're one short for this. It's a stupid game, you'll love it, get over here.
+g_bad_plan | It's got a great run-up, that plan. There's just nothing at the end of it.
+g_plan_yes | Yes, it's clean and it's quick, and I'm in it! What's not to like?
+g_plan_no | That's a foul from here, yaar. I can see your foot from here.
+g_hype | Come on, COME ON! Did you see that? I want that on a stamp!
+g_toast | My father didn't make toasts, so nobody showed me how. To anybody who ever stood at a gate and couldn't say it.
+g_cheers | Bottoms up, mine's milk! Not one word from any of you!
+g_quiet_line | Harvest's all done at night, because of the heat. You've got the tractors going up and down with their lamps on, and from the roof it looks like somebody's looking for something. My father used to wave his torch when he got to the end of our row. I'd wave back, and he couldn't possibly have seen me.
+g_after_wipe | Everybody count off, one to however many we are. Come on, loud. Good, we've still got a team.
+g_crew | I was in an individual sport, right? There's you, and there's the line. I thought that I liked it like that. Now I come off the field, and I look for all of you before I look at the distance.
+g_exasperated | Arre, baba, somebody hold my shield, I've got to go and scream into it.
+g_love_sharp | {name} called it before it was halfway through the air. I hate it, it's my favorite thing to do.
+g_love_kind | {name} carried the kid's bag up that hill, and pretended that they needed the exercise.
+g_love_funny | I had to stop my run-up because of {name}. I was laughing so hard that I'd have speared a tent.
+g_love_brave | {name} didn't ask how many there were. They asked where.
+g_love_steady | {name} has a pulse like a buffalo in the shade.
+g_love_clever | {name} did it with a bit of string and the sun! I've got a tape measure, and I got it wrong!
+g_love_honest | {name} said my elbow drops. It does, nobody's had the guts to tell me since Coach!
+g_love_quiet | {name} always walks on the windy side of me. I only worked it out yesterday.
+g_love_fierce | {name}, in the pit, in my village, on a Sunday. I'd sell tickets. I'd buy a second field.
+g_love_warm | {name} asks how my arm is. Every night, not how far it went, just how it is.
+g_loved | All right, all right, sit down, you're embarrassing me. What was the bit about my shoulders?
+g_loved | I don't have a face for this. I've got a winning face, and I've got one for the bank.
+g_hate_sharp | {name} waits till you've stopped running, and then says it. It's lovely technique, I'd like to break it over my knee.
+g_hate_kind | {name} gave our lunch to a man with a bigger lunch.
+g_hate_funny | {name} can't lose without making a bit out of it. Just lose, yaar. It's allowed to hurt.
+g_hate_brave | {name} goes out there to be seen, and then the rest of us go out there to fetch them.
+g_hate_steady | {name} walked, we were all running, and it was on fire, and {name} walked.
+g_hate_clever | {name} explained wind to me. He explained the wind!
+g_hate_honest | {name} told me that nobody here cares how far I threw. I know that. I'm the one who keeps saying it.
+g_hate_quiet | {name} knew that I'd fouled, and let me celebrate.
+g_hate_fierce | {name} threw that after he'd dropped his sword. I saw his hands. They were empty.
+g_hate_warm | {name} calls me champ. I'm not a horse.
+g_respect | You annoy me before breakfast, {name}, and you're first up and last down every single day. I notice, because I'm second.
+g_call_out | You let go of the rope, {name}. You had both hands on it, and you let go, and you'd better have a reason.
+g_stung | That's a good throw, {name}. It's right in the middle.
+g_concede | Get the tape out, because {name} was right, and I want it measured. I was off by a mile.
+g_nod | That's distance, {name}.
+g_callback_save | {name} grabbed my wrist at the edge of that drop. It's the bad wrist. I kept quiet about it, I just loved them.
+g_callback_clutch | It was {name} on their own, last attempt, with everybody watching from the ground. I've been in stadiums, guys. I've never held my breath like that.
+g_callback_callout | {name} asked me what I'm like when I'm not winning. I said that I don't know, it hasn't come up. Then I didn't sleep.
+g_former_rivals | {name} and I used to race for the last biscuit. Now we split it, and we fight about who got the bigger half.
+g_changed | I told somebody today that I was glad they were here. I used my actual mouth. My ears went red. My father's did too.
+g_unguarded | I came fourth once, by two centimeters. That's this much. I went home on the overnight bus, and he was at the stop at four in the morning with the tractor. He didn't ask. He said that the wheat was looking good.
+g_unguarded | He sold a field so that I could have proper shoes and a coach. He told my mother it was a bad field. I've grown up next to that field, yaar. It was the best one.
+g_clipped | Long day, the arm's fine, everything's fine.
+g_noticed_open | Vikram said thank you to the cook tonight, and he looked her in the eye, and he used a whole sentence.
+arg_ask | You be the judge, {player}. Red flag or white flag?
+arg_ask | We're tied, {player}, and I can't stand a tie, so break it.
+arg_backed_me | White flag, {player} gives it the white flag! And the crowd's on its feet!
+arg_backed_them | All right, {player}. I don't lose well, so I'll be up ahead for a bit.
+arg_stayed_out | You're allowed an opinion, {player}. There's no extra charge.
+arg_always_their_side | I've been keeping score, {player}. It's {name} six, everybody else nil.
+arg_wallflower | If it's nobody, then I'm throwing, and wherever it lands, that's where we're going.
+arg_reject | You're the captain, {player}, and I'll run till I drop for you. I won't do that. Get somebody else, and I hope that you can't.
+arg_grumble | Yes, fine, I'll do it your way, and I'll do it well, and that'll be very annoying for me.
+arg_settled | It's in the book. On to the next event.
+seen_listens | {player} puts everything down when you talk. My father would've liked that. He'd have liked it in writing.
+seen_truth | {player} gives you the real number. You go away and sulk, and then you get better.
+seen_jokes | We were shaking, all of us, and {player} said that thing about the goose. That's worth ten meters.
+seen_stays_out | {player} doesn't like to blow the whistle. Somebody's got to, yaar, it was getting ugly.
+seen_biased | There's a first team here, and {player} picks it. I'd just like to know when the trials are.
+seen_harsh | {player} trains you till you can't lift your arm, and then asks you to wave.
+seed_right | You read that fight perfectly, {player}. I've measured it from every side.
+seed_remember | You said a thing this morning, {player}, and I wrote it on my tape. Don't make a face.
+seed_wrong | We should have gone when I said, {player}. I'm not rubbing it in. I'm rubbing it in a little bit.
+talk_aftermath_near_death | I was thinking about the wheat, {player}. I'm twenty-seven, I was dying, and I was thinking that somebody should check the wheat.
+talk_aftermath_wipe | Come and throw stones with me, {player}. You don't need to be good at it. It's better if you're bad.
+talk_aftermath_blame_self | I went for the big throw, {player}, and there was a small one right there that would've saved {name}. I saw it. I went for the big one.
+talk_aftermath_first_clear | We did it, {player}! I want to ring home! There's a phone in my head, and it keeps ringing!
+talk_development | {player}, if I ask you a thing, will you give me an honest number?
+talk_relationship_hard_on | {name}'s been on extra laps since Monday, {player}. What did they do? They look ready to drop.
+talk_relationship_likes_me | {name} asked me to teach them to throw, {player}. I said that they'd need ten years. They said all right.
+talk_relationship_respect_hate | I'd give my left arm to beat {name} just once, {player}, and I'd give my right one if anybody hurt them. That's the good arm!
+talk_relationship_acting_off | {name} let me win, {player}. At cards, and on purpose. Something's really wrong.
+talk_confrontation_favour | {name} gets the dry bed, and the thick soup, and the first go, {player}. I'm only reading you the results.
+talk_confrontation_dislike | You never look at {name} when you pick teams, {player}. They've seen it. They've stopped putting a hand up.
+talk_confrontation_risks | You went for a personal best with somebody else's arm today, {player}. It was mine.
+talk_confrontation_wrong | You've only seen {name} on a bad day, {player}. Everybody's got a throw in them that you haven't seen.
+talk_confrontation_trust | When it's the last attempt, {player}, who are you giving it to? I'm not asking you to say me. I'd like you to say me.
+talk_confrontation_decided | You've already flagged {name}, {player}, and they're still in the air.
+talk_lands_aftermath | Huh, that's cleared it. It was like something stuck in the runners.
+talk_lands_development | Say that again, but slower, I'm going to want it later.
+talk_lands_relationship | So I should just go and tell {name}? With my mouth? You people are so advanced.
+talk_lands_confrontation | Good, you didn't move the line. I can live with where it is.
+talk_shrug_aftermath | Could be, ask me when my ears stop ringing.
+talk_shrug_development | That one's gone out of bounds, {player}. I never saw it land.
+talk_shrug_relationship | I can't read {name}. It's like throwing in fog.
+talk_shrug_confrontation | We've both had our three goes, so let's just shake hands.
+talk_stings_aftermath | You think that I don't know the distance, {player}? I was there. I was the one who missed.
+talk_stings_development | That's my father's trick, that. He'd go quiet, and then he'd be right.
+talk_stings_relationship | You can throw that at me. Don't throw it at {name} when they aren't in the room.
+talk_stings_confrontation | I'm going for a run. It's going to be a long one.
+talk_door_closed | No visitors, yaar. I'm in a mood, and it's winning.
+talk_re_aftermath_comfort | Thanks, bhai, my shoulders had got up round my ears.
+talk_re_aftermath_honest | Yes, I rushed it. I've known since it left my hand.
+talk_re_aftermath_joke | That's awful, yaar! I'm putting it on my tape, right under 'eat properly'!
+talk_re_aftermath_listen | You didn't time me. I looked, and you weren't even counting.
+talk_re_aftermath_tough | Right, up, one more. You'd get on with Coach, he's also got no heart.
+talk_re_clear_comfort | It's the team's, that one. I'll share it, I'm growing.
+talk_re_clear_honest | The wind helped, and I'll take it. Wind's part of the sport.
+talk_re_clear_joke | Get it engraved! In Hindi as well, so that my mother can see it!
+talk_re_clear_listen | And you've heard it twice already, and you're still smiling. You're a very good friend, or you're asleep.
+talk_re_clear_tough | One lap of honor. A small one. All right, no lap.
+talk_re_confrontation_comfort | Good, I've been carrying that one with my bad arm.
+talk_re_confrontation_honest | It hurts, and it's accurate. Those are the ones that count.
+talk_re_confrontation_joke | You're impossible, I'd worked out a whole speech, and it had a second half!
+talk_re_confrontation_listen | You let me foul three times, and you still gave me another go.
+talk_re_confrontation_tough | It's done, I'm not going to replay it. I'm going to replay it once.
+talk_re_development_comfort | I'd have liked that in a note, in my shoe.
+talk_re_development_honest | You're right, I hate it. Tell me when I stop hating it.
+talk_re_development_joke | Stop it, I'm having a feeling! I only get about four a year!
+talk_re_development_listen | So that's what it sounds like when somebody says it. It's not so bad. It's over quite quickly.
+talk_re_development_tough | Fine, I'll say it to them. If I faint, tell people that it was the heat.
+talk_re_relationship_comfort | I'll ease off {name}. Not everybody wants to be raced to the well.
+talk_re_relationship_honest | Ha, that's {name} to the centimeter.
+talk_re_relationship_joke | If you tell {name}, I'll deny it, and then I'll hide, and I'm fast.
+talk_re_relationship_listen | I needed to throw that somewhere, and {name} was standing in the way.
+talk_re_relationship_tough | I'm off to find {name}. Watch my run-up, it's very nervous.
+arc_cracks | Esme reads letters with her fingers, {player}. She stopped me in the street, and she held my hand, and she said, somebody's pressed very hard on a page about you. She's never met me. She said that he'd gone right through the paper at the end.
+arc_turn | It's written on the backs of seed receipts, {player}. He always did that. Six of them, and they've got numbers on. He never wrote more than one line to me in his life, and it's six.
+arc_become | I read it to the old man on the bench, out loud, all six. I'd thought that my voice would go, and it did, and I carried on anyway. It says that he was at every one, {player}. He used to stand at the back by the tea stall. He knew all my distances. He'd got one of them wrong, and it was in my favor.
+arc_failed | It's only a letter, yaar. It'll keep a while. Do you want to race?
+alt_turn | Eighty-eight today, it's still not enough. Get out of the way, I'm going again, and don't tell me about my shoulder.
+alt_become | You're slowing me down, guys. I don't mean it badly. It's just a fact, and somebody should've told you before.
+g_roast_after | That was a new world record for bad, and I love you all, and I'm saying both of them out loud now, so get used to it.
+g_after_wipe_after | Is anybody hurt? Tell me properly. I don't want 'fine,' I grew up on 'fine.'
+g_toast_after | To Rajbir Dahiya, by the tea stall, at the back. He saw all of it. I'd have liked him to come down to the front.
+g_crew_after | This is a big throw, so nobody's to make a noise. You're my family. That's all, that's the whole throw.
+g_quiet_line_after | I've got a new habit. I say one of his notes to somebody every morning, a different one. Today it was 'the wheat looks good.' I said it to a girl who was crying over a cart. She's got no wheat. She stopped, though.
+g_loved_after | Thank you for that. I love you as well. See, it's easy, it's like taking off a tight shoe.
+g_roast_alt_after | Bad numbers, all of you.
+g_after_wipe_alt_after | Up, we're losing the light.
+g_toast_alt_after | To ninety meters.
+g_crew_alt_after | You try hard. I'll give you that.
+g_quiet_line_alt_after | There's nothing past that hill to measure against. I threw it out there today, and I didn't go and look.
+g_loved_alt_after | Is that going to take long?
+lately_lean | Starts to say something kind, stops, and then says it after all.
+lately_lean_alt | Measures everything twice, and keeps the numbers to himself.
+lately_set | Has been reading aloud to anybody who'll sit still, and his ears go red.
+lately_set_alt | Throws until his shoulder's shaking, and won't let anybody look at it.
+lately_done | Tells people that he's glad to see them, in front of everyone.
+lately_done_alt | Eats alone, and walks ten paces ahead on the road.
+lately_failed | Goes quiet when the post comes, and suggests a race.
+t_raise | Quick round, everybody answers, and I'm scoring it out of ten: {topic}
+t_raise | I bet that none of you can answer this one straight, and I've got a silver on it: {topic}
+t_react_warm | That's lovely, {name}. No, I mean it, I'm practicing.
+t_react_laugh | {name}, disqualified, you can't make me laugh with my mouth full!
+t_react_tease | Is that with the wind behind it, {name}?
+t_react_same | {name}, you've taken mine! We'll have to run for it!
+t_ask_player | {player}, last attempt, no pressure, the whole country's watching.
+t_guess_player | I'd put a silver on {player} thinking about it for nine seconds, I'm counting.
+topic_miss_most | Two torches at the end of the field, when he turned the tractor round.
+topic_first_night | In a drift of birthday cards. They're very warm. I woke up with 'many happy returns' printed on my face.
+topic_worst_shift | A qualifier in the monsoon, with the runway under water. I slid over the line sitting down, and the javelin went into the long jump.
+topic_last_meal | A paratha out of a tin, at the airport, that my mother had wrapped in three layers. She'd put in six. There was a team of eleven, and I'd told them all about it.
+topic_useless_skill | I can tell you the angle of anything. Try me, that roof's forty-one degrees.
+topic_here_better | I've thrown further here than anybody's ever thrown anything. There's no tape, there's no book, and there's nobody to ring. But I know.
+topic_kid_trouble | I speared the headmaster's bicycle from the roof. He made me pay for it, and then he entered me for the district.
+topic_settle_down | There'd be wheat on three sides, and a buffalo with a nice temper, and a long bit of grass with a line at one end.
+
+[history ninety 0]
+open | There's this number, {player}, and it's ninety. Hardly anybody's ever thrown it. You think about it in the shower. My mother used to put ninety candles on my birthday cake. I was twenty-three!
+opt | How close did you get? => It was four meters and sixty-eight centimeters away. Say it quickly, and it sounds like nothing. ; 2 ; listens
+opt | And the cake? => We had to call the neighbors. The neighbors brought buckets. ; 2 ; jokes
+opt | What happens if you never get it? => You ask that like somebody with a job. I don't know, yaar. I'd never got to the end of the sentence. ; 2 ; truth
+[history the_field 1]
+open | People at home think that a scout found me, {player}. It was my father. I'd thrown a stick at a crow, and he put down his spade, and he went and paced it out. He didn't say anything. The next day there was a proper spear leaning on the wall.
+opt | Did you ask him about it? => I said, whose is that? And he said, it's for the crows. He'd gone to Sonipat for it, on the bus. It didn't fit on the bus. ; 2 ; listens
+opt | Did you hit the crow? => No, he came every day for a year! We called him Coach! ; 2 ; jokes
+opt | He believed in you first. => Yes, and I heard it from my mother, eleven years later, by accident, while she was angry about something else. ; 2 ; truth
+[history the_handshake 2]
+open | You know about the gate, {player}, and how he shook my hand. I didn't tell you what I did. I laughed at him. I said, what's this, are we signing something?
+opt | He'd have known you were joking. => He smiled, he had this very small one. He went in to look at the buffalo, and I got in the car. ; 2 ; truth
+opt | What would you have liked to do? => I'd have hugged him! He'd have died of it! He'd have stood there like a plank! I'd have made him stand there till he laughed. ; 2 ; listens
+opt | It's a good line, though. => It is a good line. That's what makes me so angry. ; 2 ; jokes
+
+[milestone friend]
+open | I've been working on this sentence since Tuesday, {player}, so don't interrupt. You're a good friend. There, I've said it. How was it? Did I drop my elbow?
+opt | Perfect technique. => I need to lie down now. That took more out of me than nationals. ; 3
+opt | A bit rushed at the end. => I know, I felt it go! Give me a week, and I'll do it again! ; 3
+[milestone sworn]
+open | This is my tape, {player}. It's got his writing on the inside, and it's nearly worn off. I'm going to tear it. Half's for you. Don't argue, I've already started.
+opt | What does my half say? => It says 'properly.' I've kept 'eat.' So we'll have to stay together, or neither of us makes any sense. ; 3
+opt | Are you sure, Vikram? => No, put it on quickly, before I think about it! ; 3
+[milestone reconciled]
+open | I wrote you a note about it, {player}. I put it in your boot. You've been walking on it for two days, you absolute donkey.
+opt | I thought that was a stone! => It says sorry! It says it quite well! Well, it did, you've got big feet. ; 3
+opt | Tell me what it said. => It said that I was wrong. And it said, eat something. I think that it runs in the family. ; 3
+
+[settler]
+ask_subject | For your attention
+ask_body | To whoever's in charge, which is you, yaar,\n\nThis is a formal application. I've read eleven other people's letters to learn how it's done. I'd like to live in your town. I'm twenty-seven, I'm very fit, I get up at five, and I can bring you a hundred meters of grass if somebody will lend me a scythe.\n\nI'm not good at asking for things. My father used to write it down and leave it in your shoe. So this is me, leaving it in your shoe.\n\nVikram
+yes | Is that a yes, just like that? Then I'm running there. Time me from the gate.
+no_room | No house yet. Fine, that's not a no, that's a distance. Tell me when it's shorter.
+move_in | I moved in at five in the morning, and by six I'd got the whole street up. They weren't pleased. By seven they were all racing each other to the well in their nightshirts, and there's an old lady at number four who's got a terrific finish.
+home | Come in, shoes off! You'll find a note in one of them when you leave. Don't read it here.
+home | I've planted wheat at the end of the run-up. It's looking good. I never thought that I'd say that and mean it.
+home | You're very late! Oh, you aren't? Then I'm early. Do you want milk?
+sworn_home | All six of his receipts are up on the wall, in a row. People come in and read them, and I let them. He'd be mortified.
+errand_any | Done, and in under the time. I didn't have a time. I made one up, and I beat it.
+errand_clearing | It's clear for ninety meters in a straight line. I don't know why I picked ninety.
+errand_venture | I went a week that way, and I saw a river that I couldn't throw across. I'm going back.
+c_rival | {name} is up at half past four now, just to beat me. Can one of us move, before we stop sleeping altogether?
+c_inn | There's nowhere to celebrate! I won three things yesterday, and I had to tell a wall. Build an inn!
+c_home | I hit the ceiling when I warm up. Look at it, there's an elbow in it. I need somewhere bigger.
+c_market | I need four meals a day, and I've been living on turnip. Build a market, or I'll start on the hedge.
+c_well | It's three hundred and eleven steps to the river. I've carried water up it at a run. I'm bored of it. Dig a well.
+c_work | I've trained, I've run, I've trained again, and it's not even noon. Get me {building}, please, or I'll start on the neighbors.
+c_small | I've raced everybody in this town. There are no surprises left. More people, please, and make some of them fast.
+party_year | I've got six lines, and I've written them on my wrist, so bear with me. One, it's been a year. Two, it's a good town. Three, the wheat came up. Four, I've been shouting at all of you at five in the morning for three hundred and sixty-five days, and nobody's hit me. Five, I can't read five. And then there's six. Six says, tell them. So I'm telling you. I'm glad that I'm here. Now, who wants to race me to the cake?
+party_sworn | My father was at every competition that I ever threw in. I found that out here, from a piece of paper. He'd taken the bus, and he'd stood at the back by the tea stall, and he'd gone home before I came off the field, and he never told me. So I look at the back of the room now. I do it everywhere. If you're standing at the back tonight, I can see you. Come down to the front, please. There's plenty of room.
+
+[sworn]
+{"from": "Wave 2: 'Everybody watches the spear. Nobody watches that foot.'",
+ "ability": {"name": "The One That Keeps Going", "engine": "live: physical damage to every enemy (as Jogvan's Every Hook Comes Up, physical)", "effect_type": "damage", "target_type": "all_enemies", "cooldown": 14, "duration": 0, "is_instant": false, "damage_school": "physical",
+ "description": "Vikram takes the full run-up and lets go, and it doesn't come down. It goes through every enemy in turn for heavy physical damage.", "cost": 40, "effect_value": 130}}
+
+[keepsake]
+{"name": "Ninety Meters", "blurb": "The broken tip of a competition javelin, with a strip of white tape round it. Somebody's written 'eat properly' on the inside of the tape, very small, in pencil. Nobody measured the throw that broke it."}
+
+[letters]
+Put it on and run | Got {item} in {dungeon}. I tried it on, I did four sprints in it, and it's half a second too slow for me, so it'll be perfect for you. That's a joke, yaar. It's just good, and I wanted you to have it.
+The entry fee | So here's {item}, out of {dungeon}, and here's a price, which is about half of the real one. I need boots. If you can't this month, send it back, there's no penalty. I'd only have spent it on milk.
+You've got the hands | I can throw a thing eighty-five meters, and I can't sew on a button. So I'm asking you for {item}. I'll pay {pay}. Take your time over it. I'll be here, not looking at the post.
+Gold medal | It's here, and I've checked it over with a tape, and there isn't a millimeter out. How do you do that? I've put in {pay}. I'd stand on the second step for you, and I've never said that to anybody.
+On learning | You've started {trade}. My first throw went nineteen meters, and it went sideways. Coach wrote it down. He said, one day you'll want to know where you began. So write it down. I've put in {item}. What was your nineteen?
+I ran round the town | The news about {boss} got here at breakfast, and I ran all the way round the town, and then I did it again so that the posties could join in. How far back did it throw you? Did anybody measure? Somebody should've measured!
+No reason | I'm writing to you, and there's no reason for it. I've checked, nothing's happened, and I don't need anything. The wheat's looking good. I used to get letters like this, and I didn't know what they were for.
+
+[quiet]
+open | He came to the airport. That's all that's different. He's got his good shoes on, and he's holding my bag, and he doesn't know where to stand. I'd have shown him where to stand.
+reply | I threw it, and there's nobody to go and get it. It's still out there somewhere. You'd think that'd be a nice feeling.
+
+[unmapped]
+first | The corridor's not the same length as it was. I paced it. I don't like a place that lies about distance.
+deep | I've lost count of the stairs, and I never lose count. Stay where I can see you, all of you.
+wipe | Foul, we go again! Everybody back to the start of the run-up, and shake out your legs!
+remember | Depth {depth}, and I scratched it on the wall down there, with the date, like a proper record. It's ours until somebody beats it.

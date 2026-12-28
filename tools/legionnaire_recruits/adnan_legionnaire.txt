@@ -1,0 +1,389 @@
+[voice]
+# Adnan Begic: voice sheet
+
+From his record (tools/writing/legionnaire_recruits.py) and the lines in tools/legionnaire_recruits/. The Backwater, in Millward
+beside Greta Anvilhand's forge, scrubbing the green off hinges. Profile: docs/recruits/adnan_begic.md.
+
+- **Rhythm:** slow, warm and sideways. He tells you a story about a neighbor, and at the end of it you've been told off. Sarajevo
+  humor, which is black and affectionate. He never hurries a sentence or a coffee. Not Gianluca or Arben (who also love coffee, one
+  sociable and one brooding): Adnan is a craftsman, fifth generation, who thinks that most things can be beaten flat with patience.
+- **Words, across his whole life:**
+  - The bench: copper, the small hammer and the smaller one, tinning, a pattern of tulips, the noise of the street, green
+    fingers. About a third.
+  - Sarajevo: Bascarsija, pigeons, the tram, cevapi, plum brandy, snow on the hills all round, four calls to prayer and two
+    sets of bells.
+  - His people: Emir, eleven years together, who taught music to seven-year-olds; his father, Mustafa; the coffee-seller next
+    door, who's been about to retire since 1996.
+  - "Polako", which means slowly. "Cejf", which means the exact way that you like a thing. ASCII only.
+- **Humor:** dry, dark, tender.
+- **To a group:** "people", "my dears".
+- **Never:** drinks coffee standing up; talks about the siege except in one sentence; throws a bent thing away.
+- **Instead of talking:** makes coffee.
+- **Arc: thaw** (he's been keeping everybody at arm's length with hospitality). **Alt: burnout** (he mends for everybody, and
+  won't sit down).
+- **With the five:** an ordinary recruit, nothing special. Gay, and always has been in the same voice as everything else.
+
+[traits]
+{"talk": "middle", "humour": "dry", "manner": "gentle", "pace": "steady", "is": ["maker", "host", "patient"],
+ "likes": ["maker", "patient", "funny"], "dislikes": ["loud", "showoff"], "tags": ["craft", "kitchen", "music"],
+ "warm_to": ["tobias_paladin", "facundo_chronomancer", "karmenu_runemaster"], "wary_of": ["ryan_warlock"], "spar": ["arben_rogue"]}
+
+[bond]
+{"home": "The Backwater", "dials": {"warmth": 1.1, "nerve": 1.2, "pride": 1.1, "restless": 0.7},
+ "likes": ["full_party", "quest"], "dislikes": ["grinding", "quest_abandoned"]}
+
+[arc]
+{"shape": "thaw", "alt": "burnout"}
+
+[stages]
+stranger | Sit, sit, I don't know who you are, and it doesn't matter, the coffee's already on. They call me Adnan.
+acquaintance | My family beats copper. My father did, and his father, five of us in a row, in the same little shop in Bascarsija. You take a flat sheet, and you hit it nine thousand times, and if you've done it right, somebody drinks coffee out of it for a hundred years and never thinks about you.
+companion | I'd just put the pot on the coals. Emir was late, because he's always late, and I'd said to the pigeons that if he wasn't there by the time it rose I'd drink his. So it rose, and everything went white, up through the coffee, and I remember thinking, well, now it'll taste burned.
+friend | Emir teaches music to seven-year-olds, my dear, so he's either a saint or he's deaf. We've had eleven years. He puts the sugar in first, which is wrong, and I've let it go, which is love. I keep two cups out. People here think that I'm expecting somebody, and I tell them yes.
+sworn | At home, when a pot gets old, you don't throw it away. You take it to the man, and he tins it again on the inside, and it's good for another ten years. You did that to me. I don't know when. I only noticed that things had stopped tasting of metal.
+
+[moment two_cups friend talk]
+prompt | He's got two tiny cups set out on an upturned barrel. He fills one of them, looks at the other, and moves it a finger's width to the left.
+opt | Is that one for Emir? => It is, I pour it, and it goes cold, and then I drink it, because I'm sentimental and not wasteful. Eleven years, and I never saw him finish a hot one. ; 12
+opt | May I have it? => You may have the next one. That seat's taken by a man who's late. ; 4
+[moment first_wipe any wipe]
+prompt | He sits up after the wipe, finds that his little copper pot has a new dent in it, and holds it up to the light with real interest.
+line | Look at that. It's gone in, and it hasn't split. So we'll beat it out from the inside, people, and that goes for you as well.
+opt | You're very calm about this. => I'm from Sarajevo, my dear. This was a Tuesday. ; 8 ; 4
+opt | Is the pot all right? => You asked after the pot first. I think that I'm going to like you. ; 6 ; 3
+
+[w2lines]
+bored_warning | You can hit the same spot too many times, people. The copper goes hard, and then it cracks.
+leaving_good | It's good work, that, and it's got a shine on it. I'm off to Millward. Greta has eleven more hinges, and she's stopped pretending that they're urgent.
+leaving_bored | I've polished this day as far as it'll go. If anybody wants me, I'll be in Millward, sitting down.
+after_wipe | Polako, everybody, there's nobody chasing us now, they've already won.
+wipe_warning | The second dent's in the same place as the first one. When that happens, my dear, you look at who's holding the hammer.
+wipe_leave | No, that's a hole now, and I can't tin a hole. I'm going to take myself home and be mended.
+zone_warning | I lived in a city with hills all round it, and I know when something's looking down at me. We're too small for this place.
+zone_leave | Forgive me, but I've had my whole life's share of being brave in the wrong street. Come away, and I'll make coffee.
+gear_refuse | It's kind of you, but whoever made that hated the person who'd wear it. Look at the edges.
+gear_taken | Take it, please. It'll have a more interesting life with you.
+gear_short | There's a draft in my left side where a plate should be. It's whistling, I think it's an old Bosnian song.
+gear_upgrade | Oh, somebody loved this. You see here, where you'd never look? They finished the inside.
+back | Good, you're here. No, don't tell me yet. Sit first, then sugar, and then you can tell me.
+send_word | Adnan has sent word from Millward. The hinges are done, the fire's banked, and there's a cup out with your name on it.
+walkout_talk | I went without saying goodbye, and in my house that's worse than swearing. I was angry, and I thought that I'd be ugly about it. Take a chair, and I'll be ugly about it now, quietly, with cake.
+neglect | You know how the green comes on copper? Nobody does anything wrong. It's only that nobody picks it up for a while.
+asked_to_stay | For a cup's length, then, and I drink very slowly. After that Greta will come and get me.
+on_break | Adnan is in Millward, scrubbing the salt off every hinge in the town. He'll be ready again in a few days, and you can't rush him.
+mail_yes | I read your letter twice, once for the words and once for the handwriting. I'll be in {town} soon, slowly. Don't make the coffee before I come.
+mail_later | I can't leave this week. I've got a bell on the bench, and it's in two halves. Write to me again when it rings.
+mail_see_me | This needs two cups and a table, my dear. Come to Millward.
+quest_abandoned | So we've left it on the bench with the handle off. I won't say anything. You'll notice me not saying it.
+
+[banter]
+town_arrive open | We'll find a table, and we'll sit at it, and nobody will say the word schedule.
+town_arrive reply | If there's a coppersmith here, I'm going to go and stand in his doorway and sigh at him.
+dungeon_clear open | It's finished, and it's quiet. Listen to that. You only get that sort of quiet when somebody's stopped hammering.
+boss_down reply | He was very big, and very loud, and hollow all the way through. I know the type, I used to sell them trays.
+close_call open | Down, behind the wall, all of you, now!
+zone_arrive open | It's pretty, isn't it? Let's go slowly, people. The pretty ones always want something.
+
+[w3lines]
+meet | Adnan Begic, coppersmith, from Sarajevo. If you've ever bought a small pot on holiday, I'm sorry about the price.
+meet_neighbour | We share a wall now, so you'll hear a hammer. If I stop, come and check on me.
+ask_home | What did your street sound like? Everybody tells me how a place looks, and I never know what to do with that.
+ask_work | Those hands used to be busy, I can tell. What were they making? You keep looking for something to put in them.
+answer_home | A valley full of roofs, with snow on the hills, and one street where everybody's hitting something. You learn to talk between the blows.
+answer_work | I turned flat things into round things. My father said that there's no more to it than that, and he said it for fifty years.
+chat_food | Cevapi, ten of them, in the warm bread, with raw onion, from the place by the fountain. You eat them with your fingers, and you don't breathe on anybody until Thursday.
+chat_sleep | I sleep well when there's noise. It's the quiet that gets me up. I go round and check that everybody's only asleep.
+chat_missing | The tram going round the corner before it was light, screaming like a pig. I cursed it every day of my life.
+chat_here | I was looking down into a coffee pot, and I looked up, and there was a river going the wrong way. I thought, right, that's me, I've finally gone like my uncle.
+tease_quiet | {name}'s had one sentence today, and it was to the horse. The horse was very moved.
+tease_talker | {name} is on the third story now, and I'm still waiting for the man in the first one to get off the bus.
+tease_careful | {name} measured it four times, and cut it once, and it's still short. It happens to the best families.
+tease_bold | {name} came through that door like the police.
+tease_any | {name}, my dear, who sold you that hat? I only want to talk to him.
+tease_back | Good, {name}, that one's got an edge on it. Did you make it yourself?
+take_it_kindly | You've hit me, {name}, and I've rung a little. It's what I'm for.
+bristle | You can laugh at my coffee, {name}, and you can laugh at my beard. Not the second cup.
+needle_quiet | You've been sitting on that remark for an hour. Hatch it, please.
+needle_talker | Your spoon's still going round, my dear. The sugar dissolved some time ago.
+needle_careful | It's good that you check. It's wonderful that you check, and it's going to be dark soon.
+needle_bold | You've put a hole in it. You hit it hard so that people would look, and they looked, and there's a hole.
+needle_any | You're like a tap in the next room. It's not loud, and it's all night.
+bite_back | I was making things that last a hundred years, and you were doing what, exactly? No, take your time.
+hurt | Excuse me, I'll just see to the fire. There's nothing wrong with the fire.
+laugh_off | My mother-in-law said worse, and she was giving a speech at the time.
+apologise | I said a cruel thing in a nice voice, and that's the worst way to do it. I'm sorry for it. Will you sit?
+double_down | You got it slowly so that you'd hear all of it. I'm not taking it back, but I'll pour you a coffee.
+confide | {name}, I'll tell you something that I don't tell people. I've started to forget what he hums when he does the dishes. I know that he hums.
+listen | Come here, {name}. I'll be doing something with my hands, so you needn't look at me. It's easier that way.
+look_out | {name}, the window, get away from the window!
+accept | You've got careful hands, {name}. My thanks to them. If you ever want a trade, there's a stool.
+deflect | It's a dent, {name}, only a dent. I've sold worse to Austrians.
+check_in | You've drunk that without tasting it, {name}. Something's the matter.
+blame | Somebody left the door open, and the whole winter came in. We'll talk about it when it's warm.
+thank | You stood in front of me. My dear, I'm thirty-eight, and I've got a bad back, and I wasn't worth it. Thank you.
+brush_off | No thanks needed, I was only leaning in that direction.
+worry | Hold this cup, {name}. It's warm, just hold it, and tell me what the pattern is. It's tulips, yes, and how many are there?
+handed_down | It's got your shape already. I'd only be borrowing it.
+hand_fine | Wear it in good health, as we say, and may it outlive the pair of us.
+hand_sulk | No, no, I'm admiring it from here. My eyes are still good.
+turn_friendly | You drank the whole cup, {name}, even the mud at the bottom. I'll keep you.
+turn_friends | You know where the sugar is, {name}, so don't ask me. That's how you can tell that you live here.
+turn_grating | We rub, you and I. Some things get a shine that way, and some things get a hole.
+turn_rivals | I'd sooner share a trench with you than a table. I mean both halves of that.
+make_up | I've made too much coffee, and I'm too old to be angry on an empty stomach. Come and sit.
+defend | Say it to me, my dear. {name} has had a long day, and I've got all evening.
+friend_left | I put {name}'s cup out this morning without thinking. Now there are two of them.
+friend_back | Look at you, {name}. You've lost weight. Sit, before I say something soft.
+common_craft | You turned it over to look at the bottom. Nobody does that but us. What do you make?
+common_kitchen | You salted that without measuring. So whose kitchen was it?
+common_music | You're humming, and it's the harmony, and not the tune. Who left you with that?
+
+[group]
+g_roast | My dears, I've seen drunk pigeons organize better than that.
+g_roast | I want to thank everybody for that. I'd forgotten what the nineties were like.
+g_fire_back | A tourist once told me that my life's work would make a nice ashtray. So come closer, and try again.
+g_fire_back | It's a good insult, but it's thin. You could've got more out of the metal.
+g_pile_on | Polako, don't rush it. Tell them what he was wearing.
+g_pile_on | And he thanked the horse! He got up, he bowed, and he thanked the horse!
+g_peacemake | Two men had a quarrel over a wall in my street, and it lasted forty years. They're buried side by side now, and the wall's gone. Drink your coffee.
+g_take_side | I'm with {name}. I came the slow way round to it, but I'm there now, and I've sat down.
+g_left_out | You go on, I'll wash the cups. Somebody ought to.
+g_include | {name}, there's a cup here that's getting lonely. Do it a kindness.
+g_bad_plan | I've heard that plan before, from a man on television, and he was wearing a uniform.
+g_plan_yes | It's got a lid that fits. I've no complaints.
+g_plan_no | It's handsome, but it won't hold water. Turn it over, and I'll show you where.
+g_hype | Ha, that rang! Did you hear how that rang? Only a sound piece does that!
+g_toast | To the people who are late. May the coffee stay hot, and may the door be open, and may we have the sense not to mention the time.
+g_cheers | Zivjeli, people, and look each other in the eyes, or it's seven years of bad coffee.
+g_quiet_line | There's an hour in the evening when they all stop. You don't notice the hammers till then. And the whole street breathes out, and somebody comes round with a tray, and for about as long as one cup lasts, nobody owes anybody anything.
+g_after_wipe | Stay on the floor a moment. The floor's done nothing wrong. I'll be round with a hand in a moment.
+g_crew | I make sets, my dears. Six cups, one pot, one tray, and they're never quite the same, and you can always tell when one's missing. I look round this fire and I think, yes, that's a set.
+g_exasperated | My father used to close his eyes and count to ten in Turkish. Give me a moment. I only know up to six.
+g_love_sharp | {name} missed nothing today, and mentioned only half of it. I call that breeding.
+g_love_kind | {name} sat with the boy who'd been sick, and told him that everybody gets sick. Nobody asked them to. I was so proud, and it's nothing to do with me.
+g_love_funny | {name} said one word at that funeral, and I had to take a walk round the church.
+g_love_brave | {name} opened the door. We'd all heard what was behind it, and {name} opened the door.
+g_love_steady | I've had an anvil for twenty years, and {name} is more reassuring.
+g_love_clever | {name} saw how it was put together, and took it apart, and had a screw left over, and wasn't worried.
+g_love_honest | {name} told me that the coffee was burned. It was, I've been waiting two years for somebody to say so.
+g_love_quiet | {name} comes and sits by the bench while I work. We've had some wonderful conversations, and nobody spoke.
+g_love_fierce | {name} went over that wall like a cat out of a bath.
+g_love_warm | You could put {name} in the middle of an empty square, and by evening there'd be chairs.
+g_loved | I've run out of expressions for this. Somebody give me something to polish.
+g_loved | Yes, well, you've all been drinking. Tell me tomorrow, sober, and I'll believe one of you.
+g_hate_sharp | {name} files their tongue. I can hear it at night.
+g_hate_kind | {name} gives things away with such a big smile, and they're generally mine.
+g_hate_funny | {name} can't leave a silence alone. It's like a boy with a scab.
+g_hate_brave | {name} is very brave with other people's afternoons.
+g_hate_steady | {name} doesn't get upset. I dropped an anvil beside them, and they said, oh, an anvil.
+g_hate_clever | {name} corrected my grandmother's recipe. She's dead, and I still heard her take her shoe off.
+g_hate_honest | {name} hands you the truth like a wet fish, and waits to be thanked for it.
+g_hate_quiet | {name} knew, they sat there, stirring, and they knew.
+g_hate_fierce | {name} looks at people the way that some men used to look at my city. I don't care for it.
+g_hate_warm | {name} asked me how I was feeling, in front of the grocer.
+g_respect | I can't stand the way that you do anything, {name}, and it always gets done, and it always holds. There, I've said it, and I need a drink.
+g_call_out | You heard them calling, {name}, and you shut the door. I know why people do that. I also know who was on the other side of it.
+g_stung | That's gone right through, {name}. I felt it come out of the back.
+g_concede | {name} told me that it wouldn't hold, and I said I'd been doing this for twenty years. It didn't hold. I've been doing this for twenty years.
+g_nod | That's got a good ring to it, {name}.
+g_callback_save | {name} lifted that beam off me. I'd made my peace, I'd even thought of something witty, and they went and spoiled it.
+g_callback_clutch | {name} kept the fire in all night by themselves, with the rest of us out cold. I've had whole governments that did less.
+g_callback_callout | {name} told me that I feed people so that they won't ask me anything. I gave them a biscuit. Then I saw what I'd done.
+g_former_rivals | {name} and I didn't speak for a month, and we passed the salt with great violence. I miss it a little.
+g_changed | Somebody asked me how I was this morning, and I'd told them before I could get to the pot.
+g_unguarded | I was seven when it started and eleven when it stopped. My father kept the shop open. He beat shell cases into vases, because it was all the brass there was. People bought them. We had flowers all through it, and I've never understood where from.
+g_unguarded | The first time that Emir came into the shop he bought a tray, and he can't have needed it. He came back for another one on the Monday. He's got nineteen trays, my dears. He was waiting for me to say something, and I kept giving him a discount.
+g_clipped | There's coffee in the pot. Help yourself, I'm all right.
+g_noticed_open | Did anybody else see that? Adnan let somebody else make the coffee. He drank it, too, and it was awful, and he said thank you.
+arg_ask | We've gone round this pot twice, {player}. Tell us where to put the handle.
+arg_ask | You've got a fresh pair of ears, {player}, and I've worn out everybody else's.
+arg_backed_me | {player} has taste. I've always said so, usually when they could hear.
+arg_backed_them | Then that's what we'll do, {player}, and I'll bring a hammer for afterward.
+arg_stayed_out | Very diplomatic, {player}. We had some people like that in blue helmets.
+arg_always_their_side | You've bought from {name}'s stall again, {player}. I'm not offended. I'm only putting my shutters down very loudly.
+arg_wallflower | If it's left to me, then we'll sit down first. If you won't sit, then we'll go right, and we'll complain about it.
+arg_reject | There are a few things I've promised myself that I'd never help with, {player}, and I was a boy when I promised it. That's one of them.
+arg_grumble | I'm coming, this is my coming face.
+arg_settled | It's settled, then, so let it cool. Is anybody hungry?
+seen_listens | {player} lets you finish, even when you're only going round and round the cup. It's rarer than gold, is that.
+seen_truth | If your work's bad, {player} will say so, and then hold the lamp while you do it over.
+seen_jokes | {player} knows when to be a fool. My city was kept alive by people like that.
+seen_stays_out | {player} watched the two of us shout and went on eating. I was rather hoping to be told off.
+seen_biased | Some cups get washed first in this house, {player}. Everybody knows which ones they are.
+seen_harsh | {player} hits every sheet as hard as the next. Some of us are thinner than that.
+seed_right | You called it well at that bridge, {player}. It's been a week, and it still hasn't got a crack in it.
+seed_remember | I was scrubbing a pot, {player}, and I heard you say that thing again, as clear as you like. I stopped scrubbing.
+seed_wrong | I've been turning over what we did, {player}, and it's bent. We'll know for next time.
+talk_aftermath_near_death | It's a funny thing, {player}. I wasn't frightened. I was only annoyed, because I'd left the pot on.
+talk_aftermath_wipe | Everybody else is talking about what we did wrong, {player}, so come here and don't.
+talk_aftermath_blame_self | I had hold of {name}'s sleeve, {player}, and I let go to pick up a hammer. I've been looking at my hand.
+talk_aftermath_first_clear | We should have something to put up on a shelf, {player}. When you finish a big piece, you're allowed to look at it for one evening.
+talk_development | Have you got time for a long coffee, {player}? The short one won't cover it.
+talk_relationship_hard_on | You've been working {name} cold, {player}. Put them back by the fire a while, or they'll split.
+talk_relationship_likes_me | {name} brought me a cup this morning, {player}, and it was made my way. They'd been watching how I do it. I had to go outside.
+talk_relationship_respect_hate | {name} sets my teeth on edge, {player}. I've mended their buckle, their boot and their good spoon, and I'd do it again, crossly.
+talk_relationship_acting_off | {name} is laughing half a beat late, {player}. I lived with a musician, and I hear these things.
+talk_confrontation_favour | {name} gets the thick end of the bread, {player}, and it's every night. I only mention it because I cut the bread.
+talk_confrontation_dislike | You answer {name} before they've finished, {player}. You don't do it to the rest of us.
+talk_confrontation_risks | You spent us like small change today, {player}. I've been small change before. I didn't enjoy it.
+talk_confrontation_wrong | You've only looked at the outside of {name}, {player}. Turn them over, that's where the maker signs.
+talk_confrontation_trust | I'll ask you once, and I'll ask it nicely, {player}. If it was bad, would you tell me? Would you sit me down and tell me?
+talk_confrontation_decided | You've stamped {name} already, {player}, and the metal wasn't even warm.
+talk_lands_aftermath | That's done me good. I'd been holding on to the hot end.
+talk_lands_development | You've got a nice light hammer, my dear. I hardly felt it, and I'm a different shape.
+talk_lands_relationship | You may have {name} right. I'll put another cup out tonight, and we'll see who sits.
+talk_lands_confrontation | That's fair, and you said it sitting down. I appreciate the sitting down.
+talk_shrug_aftermath | It might look better polished. Let me sleep first.
+talk_shrug_development | I'll put that on the shelf, {player}, with the other things that I'm going to get round to.
+talk_shrug_relationship | {name}'s a locked drawer. I've got a drawer like that. There's nothing in it but string.
+talk_shrug_confrontation | You think one thing, and I think the other, and the coffee doesn't mind.
+talk_stings_aftermath | You could have let me finish the cup, {player}.
+talk_stings_development | Yes, that's the thin spot. Everybody's got one, and you leaned on it.
+talk_stings_relationship | {name} mended my strap when I was asleep. You didn't know that, so I'll forgive you for it.
+talk_stings_confrontation | I'm going to be very well-mannered for the rest of the day, {player}. You'll wish that I'd shouted.
+talk_door_closed | We're shut, there's a sign. I'm just about to paint it.
+talk_re_aftermath_comfort | You've got a kind way with a dented man, {player}.
+talk_re_aftermath_honest | Yes, that's the bad joint, and thank you for not wrapping it.
+talk_re_aftermath_joke | That's a horrible thing to say! We'd have put it on a T-shirt, at home!
+talk_re_aftermath_listen | I went on, didn't I? You've let your coffee go cold. He does that too.
+talk_re_aftermath_tough | I'm up, I'm up. My father's ghost can put his slipper back on.
+talk_re_clear_comfort | It was a lovely piece of work, and there's some of everybody in it.
+talk_re_clear_honest | There's a rough bit by the handle, I saw it too. We'll file that off next time.
+talk_re_clear_joke | We'll sell it to the Austrians, and tell them that it's antique.
+talk_re_clear_listen | And you nodded all the way through. You must've been very bored, and I'm very grateful.
+talk_re_clear_tough | One cup, and then I'll be sensible. It's a big cup.
+talk_re_confrontation_comfort | Then we can both breathe out. I'd been holding mine since Tuesday.
+talk_re_confrontation_honest | I asked for it straight, and I got it straight. I can't complain, though I'd like to.
+talk_re_confrontation_joke | You've bent the whole quarrel into a spoon! What am I meant to be angry at now?
+talk_re_confrontation_listen | You heard me out, and you didn't pick up your hat. That's half of it, with people.
+talk_re_confrontation_tough | Then that's that. I'll see to the coffee, since one of us has to be the grown-up.
+talk_re_development_comfort | I'll set that down next to the good tray, in the light.
+talk_re_development_honest | It's true, and I knew that it was true, and I was hoping you'd be too well brought up to say it.
+talk_re_development_joke | You're no help at all, {player}, and I feel much lighter.
+talk_re_development_listen | I hadn't planned on saying that. It's this chair, everybody confesses in this chair.
+talk_re_development_tough | Fine, I'll do it. You sound like the whole street.
+talk_re_relationship_comfort | I'll go softly with {name}. You can always hit harder later, but you can't unhit.
+talk_re_relationship_honest | That's {name}, handle and spout. You could pour from it.
+talk_re_relationship_joke | Don't make me laugh about {name}, I'm trying to hold a grudge, and it's slippery.
+talk_re_relationship_listen | That's better out than in. Now {name} can have their cup, and I needn't spit in it.
+talk_re_relationship_tough | I'll go now, then. If I'm not back in an hour, {name} has offered me tea, and it's over between us.
+arc_cracks | Martha was telling me about the night that the ford moved, {player}. She said there was a foreign man on the bank who sang at them. He sang, so that they'd know where to walk in the dark. She hummed me a bit of it. She'd got it wrong in the same place that seven-year-olds do.
+arc_turn | He was here two years, my dear. He was down the valley, teaching the harbor children to sing in a round. I was in the next river over for one of those years, asking everybody if they'd seen a coppersmith's friend. I said friend. I thought it would be simpler.
+arc_become | I said it at the ford, {player}, out loud, with all of them standing there. I said, he was my husband, near enough, and he was late for everything in his life except that. And then somebody took my arm. I'd have made them a coffee, once, so that I needn't feel it. I just let them hold on.
+arc_failed | Let's leave the second cup alone, if it's all the same to you. How's yours, is it sweet enough?
+alt_turn | Everybody's hinges are done, so I've started on the ones that weren't squeaking. It's restful, I'm not tired.
+alt_become | You go along without me for a bit, people. There's a whole town here, and things keep breaking, and somebody's got to be up.
+g_roast_after | That was a disgrace, and I'm fonder of you all than I can stand. Emir would've set it to music.
+g_after_wipe_after | Come here, all of you, sit close. No, there's no coffee. I just want to look at you.
+g_toast_after | To Emir Hadzic, who was late, and who got everybody else across in time. Drink it while it's hot. He never did.
+g_crew_after | I used to give people a cup so that they'd have something between us. Now half of you don't even knock.
+g_quiet_line_after | I've put his cup into the set. It isn't out by itself now. Whoever sits there uses it. Last night it was a carter with a terrible cold, and he told me about his sister for two hours, and I thought, well, there you are.
+g_loved_after | Thank you, all of you. I love you too, you dreadful people. There, it's quite easy, I can't think what all the fuss was about.
+g_roast_alt_after | It was poor work. Leave it there, I'll fix it.
+g_after_wipe_alt_after | Give me your straps, all of you. I'll do them tonight.
+g_toast_alt_after | You drink, I'll just finish this.
+g_crew_alt_after | You're good to have about. Is anything broken?
+g_quiet_line_alt_after | I dropped the small hammer today. It was only the once. My father's rule was that when you start dropping it, you should go home.
+g_loved_alt_after | That's nice of you. Pass me that rag.
+lately_lean | Has begun to finish his own coffee while it's hot, and to stay sitting after it.
+lately_lean_alt | Mends things that aren't broken, and doesn't look up when he's spoken to.
+lately_set | Talks about Emir when somebody asks, and sometimes when nobody has.
+lately_set_alt | Was still at the bench at sunrise, and said that he'd only just sat down.
+lately_done | Lets other people make the coffee, and only winces a little.
+lately_done_alt | Has a cough from the forge, and burns on both hands, and says that they're nothing.
+lately_failed | Pours the second cup and tips it out again before anybody can ask.
+t_raise | While it's brewing, people, let's have a proper question, and no short answers: {topic}
+t_raise | My neighbor used to ask this at every wedding, and there was generally a fight: {topic}
+t_react_warm | {name}, my dear. Come and sit on this side.
+t_react_laugh | Oh, {name}, that's terrible, that's a sin, tell it again!
+t_react_tease | And the horse believed you, did it, {name}?
+t_react_same | {name}, my dear, somebody's been reading my post!
+t_ask_player | {player} is hiding behind that cup. We can all see your ears.
+t_guess_player | I say that {player} answers with a question. It's what I'd do.
+topic_miss_most | Emir coming down the street, forty minutes late, waving, as if I might not have noticed him.
+topic_first_night | In a boat, in a tree. I'd asked for somewhere dry. The farmer was very proud of it.
+topic_worst_shift | Two hundred little ashtrays for a hotel in Vienna, all alike. By the end I'd begun to put rude words in the pattern. Nobody's ever written to complain.
+topic_last_meal | Half a pastry. I'd saved him the other half, and the pigeons were looking at it.
+topic_useless_skill | Give me any teaspoon, and I'll find the fault in it.
+topic_here_better | Nobody here's ever heard of my city. So I get to tell them, and I can start with the trams.
+topic_kid_trouble | I tinned my grandfather's false teeth. They looked wonderful. He wore them to a funeral.
+topic_settle_down | It'd be a shop on a corner, two chairs outside it, and a bad piano in the back room, with somebody playing it.
+
+[history copper 0]
+open | Have you ever hit a sheet of copper, {player}? It goes hard. The more you hit it, the harder it gets, until it's ready to crack. And then you put it in the fire, and it forgets. It comes out as soft as butter, and you begin again.
+opt | How do you know when to stop? => It tells you. The note goes up. My father could hear it from the next street, and he'd shout. ; 2 ; listens
+opt | I could do with a fire like that. => So could we all, my dear. Here, have coffee, it's the nearest thing. ; 2 ; jokes
+opt | You're not talking about copper. => I'm always talking about copper. It isn't my fault if you listen. ; 2 ; truth
+[history the_trays 1]
+open | You'll hear Emir's side of this one day, {player}, so here's mine first. He came in every Monday, for nineteen weeks, and bought a tray. And I thought, what a lot of guests that man must have.
+opt | When did you work it out? => I never did! The coffee-seller next door came in and said, Adnan, for the love of God, he lives in one room. ; 2 ; listens
+opt | Nineteen! => And I gave him ten percent off after the sixth. He still brings it up at parties. ; 2 ; jokes
+opt | Were you afraid to see it? => A bit, it wasn't the sort of street where you'd put a sign up. So we drank a lot of coffee, in the front, where everyone could see how innocent it was. ; 2 ; truth
+[history late 2]
+open | It was me who asked him to come early that day. He'd a class till ten, and I said, leave them, let them bang on things, come and sit in the sun. I don't know if he did, {player}. I never learned which street he was on.
+opt | You couldn't have known. => No, I tell myself that, and it's true, and it goes in one ear and sits down. ; 2 ; truth
+opt | Perhaps he was on his way to you. => Then it'd be the first time in his life that he hurried. I go back and forth over whether I want that. ; 2 ; listens
+opt | He'd be late for the end of the world. => Ha, yes, I'll tell him that you said so. I'm keeping a list. ; 2 ; jokes
+
+[milestone friend]
+open | I've noticed that you don't ask for sugar any more, {player}. You just take it. I want you to know that I've seen it, and that I'm extremely moved, and that you've taken too much.
+opt | It's how I like it. => Then that's your cejf, and nobody can say a word against it. It's the only law we've got. ; 3
+opt | I'll put some back. => You'll do no such thing. That's how a house gets haunted. ; 3
+[milestone sworn]
+open | I made you something, {player}. It's small, it's a cup. You'll see that it doesn't match the others, and that's on purpose, because then nobody can take it by mistake.
+opt | It's beautiful, Adnan. => It's crooked on the left. I did that so you'd know your own hand in the dark. ; 3
+opt | What's on the bottom? => My mark, and my father's. He'd have liked you. He'd have charged you double. ; 3
+[milestone reconciled]
+open | I've had your cup out since we quarreled, {player}, and I've washed it each morning, and been furious with it.
+opt | Is there anything in it? => There is now. Take your chair, and we'll both say sorry at the same time, so that nobody wins. ; 3
+opt | I've missed the coffee. => Only the coffee? No, don't answer, I'll take it. ; 3
+
+[settler]
+ask_subject | A question about a corner
+ask_body | My dear,\n\nI'm told that you have a town, and that there are streets in it, or that there'll be some soon. A street needs a noise. It tells people that somebody's in. I can make a very good noise with a hammer, from eight in the morning, with a long break in the middle.\n\nI'd want a corner, and two chairs outside. I'll mend whatever's bent, and nobody will ever drink a coffee standing up in your town again.\n\nThink about it slowly.\n\nAdnan
+yes | Then I'll pack the small hammers. The big ones can come later, they sulk on journeys.
+no_room | Of course, of course. You can't put a chair outside a house that isn't there. Tell me when there's a wall, and I'll lean on it.
+move_in | I'd hardly put the chairs out when a man sat down on one of them and told me that his wife had left him. I hadn't got the stove lit. I thought, good, it's a proper street. By the evening somebody had complained about the hammering, and I nearly kissed him.
+home | Two sugars, isn't it? Don't tell me, I'm showing off.
+home | I'm teaching the neighbor's girl to do tulips. Hers look like onions. Mine did too, for a year.
+home | The door's open because it's stuck. I could mend it, but people have started coming in.
+sworn_home | Your cup's on the hook by the window, the crooked one. Somebody tried to use it yesterday, and I've never seen a room go so quiet.
+errand_any | I've done it, and I sat down three times on the way, and that's why it went well.
+errand_clearing | It's clear, and I kept the bent nails. Don't look at me like that, there's nothing wrong with them.
+errand_venture | A good long road. I met a tinker who'd never been taught properly, so I'm two days late, and he isn't any more.
+c_rival | {name} and I nod to each other every morning like two generals. Could we have a street between us?
+c_inn | People are bringing their sorrows to my shop, and I've only got the two chairs. Build an inn, for pity's sake.
+c_home | I've got a forge in the kitchen, and a bed in the forge. A slightly larger house would save my eyebrows.
+c_market | There isn't a coffee bean for sale in this town. I say it calmly. Build a market, and do it quickly.
+c_well | You can't make coffee out of a river, my dear, I've tasted it. We want a well.
+c_work | I've straightened every spoon in the town, and I've started on the weathercock. Build {building}, and save it.
+c_small | Yesterday I hammered for an hour, and nobody told me to stop. It's a terrible thing. Bring us more people.
+party_year | We've got a saying about a house. The first year, it belongs to your enemy; the second year, to your friend; and only in the third year do you live in it yourself. It's about damp plaster. Well, my dears, you didn't listen, and we've all been here a year, and the plaster's still damp, and I've never been so happy in anybody's enemy's house. Zivjeli, look at each other. In the eyes, I said.
+party_sworn | I spent a long time putting out a cup for a man who was late. Some of you saw me do it, and nobody said a word, and I was grateful for that, and I also wished that somebody would. Then somebody did. They sat down on the wrong chair and said, tell me about him. So I'd like to do that now. He was called Emir. He had nineteen trays. Sit down, all of you, this is going to take a while.
+
+[sworn]
+{"from": "Wave 2: 'he tins it again on the inside, and it's good for another ten years'",
+ "ability": {"name": "Every Hammer on the Street", "engine": "live: physical damage to every enemy (as Jogvan's Every Hook Comes Up, physical)", "effect_type": "damage", "target_type": "all_enemies", "cooldown": 14, "duration": 0, "is_instant": false, "damage_school": "physical",
+ "description": "Adnan lifts his hammer, and the whole of Bascarsija comes down with it. Strikes every enemy at once for heavy physical damage.", "cost": 40, "effect_value": 130}}
+
+[keepsake]
+{"name": "The Second Pot", "blurb": "A small dented copper coffee pot with a long handle. Adnan beat it out of one sheet for Emir, who put the sugar in first and never drank a hot cup in eleven years. The dent's from a river that ran the wrong way."}
+
+[letters]
+With a biscuit | My dear, I found {item} in {dungeon}, under a heap of very bad tableware. I've cleaned it up a little, only where it hurt me not to. It's for you. There's a biscuit in the parcel as well, or there was.
+About the price | You'll find {item} here, from {dungeon}, and you'll find a price on it, and I'm blushing. It's half, or a bit under. Greta's roof has gone. If it's not a good month, then send it home again, and there'll be nothing said, and there'll be coffee.
+Between one bench and another | I need {item}, and it's not my metal. A man should know what isn't his metal. I can give you {pay}. Do it at your own speed, and if anybody hurries you, tell him that he can answer to me, slowly.
+I looked at the bottom | It came, and I turned it upside down before I even looked at the front, and you'd finished it underneath, where nobody'd see. So I sat down. I've put in {pay}. Sign the next one, my dear.
+The first two hundred | You've started on {trade}, I hear. The first two hundred will be ugly, so do them quickly and get them out of the house. I've sent {item}, to help with a few of the ugly ones. Don't throw them out. In twenty years they'll be your favorites.
+I spilled it | They told me about {boss} when I was pouring, and I went on pouring, and now there's coffee in my boot. I'm not going to ask if you're all right. I'm going to ask when you last sat down.
+It's raining | It's raining, and the river's going up the hill as usual, and I've made the coffee for two out of habit. I've been looking at the other cup, and I thought, well, that's silly, I know somebody. Come when you can. It'll be hot, and I'll complain that you're late.
+
+[quiet]
+open | He came on time, in this one. I looked at the clock over the baker's, and there he was, ten exactly, with his collar done up. I didn't know him for a second. I thought, who's that poor man, hurrying like that?
+reply | All the shops are open and nobody's hammering. Do you hear it? No, that's what I mean. I'd give anything for one of them to hit his thumb.
+
+[unmapped]
+first | The corridor's changed its mind since I sat down. Stay together, people, and if a door offers you anything, say no thank you.
+deep | It's a long way to be from a chair. I'll go on, my dears, but I want it noted that I've been brave.
+wipe | We've been hammered flat. Good, flat's how everything starts. Up you get, and we'll make something of it.
+remember | We got to depth {depth}, and I left a cup down there on a ledge, right way up. If somebody's lost, they'll know that people came, and that they had standards.

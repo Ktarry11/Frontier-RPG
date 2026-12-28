@@ -342,3 +342,9 @@ fourth).
 | 153 | Sione Taufa | Tideweaver 22 | Southshore (the quay, by Netmender Rose Abernathy) | `sione_taufa.md` | Happy | Tideweaver recruits: every wave, group lines and his quest (21 Dec 2026) |
 | 154 | Kit Ashby | Tideweaver 25 | Zoram Strand (the Boatwrights' Beach, by Boatwright Illyen) | `kit_ashby.md` | Happy | Tideweaver recruits: every wave, group lines and her quest (21 Dec 2026) |
 | 155 | Mizan Rahman | Tideweaver 30 | Menethil Harbor (the Drowned Row, by Angler Celeste Boudreaux) | `mizan_rahman.md` | Sad | Tideweaver recruits: every wave, group lines and his quest (21 Dec 2026) |
+| 156 | Davit Sargsyan | Legionnaire 11 | The Underbed (Keel-Up, on the west side by Rigger Sprock Two-Lunches) | `davit_sargsyan.md` | Happy | Legionnaire recruits: every wave, group lines and his quest (28 Dec 2026) |
+| 157 | Brody Kowalchuk | Legionnaire 16 | Auberdine (Auberdine, on the south side by Bartley Snook) | `brody_kowalchuk.md` | Happy | Legionnaire recruits: every wave, group lines and his quest (28 Dec 2026) |
+| 158 | Amadou Sarr | Legionnaire 13 | The Wandering Wood (Tanglefoot, in the middle by Walkmaster Ansel Thorne) | `amadou_sarr.md` | Sad | Legionnaire recruits: every wave, group lines and his quest (28 Dec 2026) |
+| 159 | Adnan Begic | Legionnaire 20 | The Backwater (Millward, by Greta Anvilhand's forge) | `adnan_begic.md` | Sad | Legionnaire recruits: every wave, group lines and his quest (28 Dec 2026) |
+| 160 | Vikram Dahiya | Legionnaire 25 | The Undelivered (Postmark, by Runner Kit Swift) | `vikram_dahiya.md` | Sad | Legionnaire recruits: every wave, group lines and his quest (28 Dec 2026) |
+| 161 | Itzel Solares | Legionnaire 23 | Arrebol (Ocaso, by Leopoldo Varga) | `itzel_solares.md` | Happy | Legionnaire recruits: every wave, group lines and her quest (28 Dec 2026) |
