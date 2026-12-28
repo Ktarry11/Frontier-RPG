@@ -991,8 +991,11 @@ def build_items():
         audit.append((name, slot, kind, typ, C.IDENTITIES[ident][1]))
     for row in stock_rows():
         frontier_piece(*row)
+    from world.atlas import run_of_boss
+    from world.heroic import item_level_for
     for boss, (iid, name, slot, kind, typ, mix, flav, icon) in HEROIC_ONLY.items():
-        d, b = author_unique(iid, name, slot, kind, typ, IDENT.get(mix, mix), HEROIC_ILVL, "rare", flav, 0)
+        # at the level that the dungeon's own heroic pays, never under what its other bosses drop (28 Dec 2026)
+        d, b = author_unique(iid, name, slot, kind, typ, IDENT.get(mix, mix), item_level_for(run_of_boss(boss)), "rare", flav, 0)
         d.pop("price", None)
         d.update(heroic_only=boss, bound=True)
         if icon:
@@ -1263,6 +1266,8 @@ def main():
     lines = Counter(d.get("frontier_line") or "heroic_only" for d in items.values())
     subprocess.run([sys.executable, str(ROOT / "tools/build_mythic.py"), "--shelf"], check=True, cwd=ROOT,
                    env={**__import__("os").environ, "PYTHONPATH": str(ROOT)}, stdout=subprocess.DEVNULL)      # the Mythic line rides on these records
+    subprocess.run([sys.executable, str(ROOT / "tools/build_late_gem_patterns.py")], check=True, cwd=ROOT,
+                   env={**__import__("os").environ, "PYTHONPATH": str(ROOT)}, stdout=subprocess.DEVNULL)      # and so do the late gem cuts, which a rebuild took off the shelf (28 Dec 2026)
     print(f"{len(items)} items: {lines['frontier']} Frontier epics ({FRONTIER_ILVL}), "
           f"{lines['heroic_only']} heroic-only; {len(QUARTERMASTERS)} quartermasters")
     return 0

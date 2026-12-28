@@ -39,14 +39,26 @@ def main():
         for what, got in zip(("an achievement", "a page of the Atlas", "a Storied piece"), said()):
             if got:
                 bad.append(f"{what} mentions it before it's open: {str(got[0])[:120]}")
+        # nor does any shop have it, for marks, crowns or anything else (28 Dec 2026)
+        import json
+        from world.vendor_stock import not_yet
+        ours = {b for slug in {h.lower().replace(" ", "_") for h in home} for b in json.load(open(f"data/loot/{slug}_loot.json", encoding="utf-8"))}
+        hr = json.load(open("data/items/heroic_rewards.json", encoding="utf-8"))["heroic_only"]
+        ours |= {b for b in hr if (atlas.run_of_boss(b) or "") in maps}
+        only = {f"unique:{hr[b]}" for b in ours if b in hr}
+        shelf = {i for v in json.load(open("data/npcs/vendors.json", encoding="utf-8"))["vendors"] for i in v.get("sells") or []
+                 if isinstance(i, str) and (i in only or i.partition(":")[2].partition("|")[0] in ours)}
+        if len(shelf) < 50:
+            bad.append("this check can't read the shops' shelves any more")
+        bad += [f"a shop has {i}" for i in sorted(shelf) if not not_yet(i, who)][:10]
         opened["yes"] = True
+        bad += [f"it's open, and the shop still won't show you {i}" for i in sorted(shelf) if not_yet(i, who)][:10]
         bad += [f"{m} still won't let you in: {G.refusal(m, who)}" for m in sorted(maps) if G.refusal(m, who)]
         for what, got in zip(("achievement", "page of the Atlas", "Storied piece"), said()):
             if not got:
                 bad.append(f"it's open, and there's no {what} for it")
         # and nothing that drops there turns up at the auction house, either way
         from world.market import catalog
-        import json
         names = set()
         for slug in {h.lower().replace(" ", "_") for h in home}:
             for boss, rows in json.load(open(f"data/loot/{slug}_loot.json", encoding="utf-8")).items():

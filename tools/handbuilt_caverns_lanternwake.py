@@ -45,7 +45,7 @@ LIFT, TINT = (1.02, 1.10), (0.94, 0.97, 1.10)
 NPC_POSITIONS = {"cln_innkeeper": (66, 62), "cln_paper": (14, 56), "cln_cakes": (98, 34), "cln_silk": (34, 34), "cln_boat": (52, 106), "cln_wick": (66, 40), "cln_fiddler": (70, 56), "cln_mayor": (62, 14), "cln_bride": (88, 80), "cln_groom": (40, 80),
                  "cln_old": (108, 74), "cln_hunter": (118, 56), "cln_guard": (112, 64)}
 CAVES = {(128, 60): ("ent_moonlit_arch", 9, 8)}
-SUBZONES = [("The Festival Gate", 108, 46, 24, 28, None), ("The Candle", 52, 48, 28, 24, None), ("The Ribs", 26, 26, 80, 68, None), ("The Cap", 40, 2, 52, 26, None), ("The Tassel", 40, 92, 52, 24, None), ("The Paper Street", 2, 44, 26, 34, None)]
+SUBZONES = [("The Ribs", 26, 26, 80, 68, None), ("The Festival Gate", 108, 46, 24, 28, None), ("The Candle", 52, 48, 28, 24, None), ("The Cap", 40, 2, 52, 26, None), ("The Tassel", 40, 92, 52, 24, None), ("The Paper Street", 2, 44, 26, 34, None)]
 NO_TREES = [(66, 60, 50, 46), (120, 60, 11, 8), (66, 10, 24, 10)]
 CHEST_SPOTS = []
 

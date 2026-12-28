@@ -37,6 +37,9 @@ from entities.item_effects import *  # noqa: E402,F401,F403
 
 # name -> (kind, buff name, arg). Item level, rarity and slot come from the item itself.
 TABLE = {
+    "Page With a Coffee Ring on It": ("ap_crit", "Shaded In", None),
+    "Plate She Kept Warm": ("sp_proc", "Still Warm", None),
+    "Crust From Her Kitchen": ("str_use", "Smells of Home", None),
     "What Thirty People Walked Toward": ("sp_proc", "Pretty Light", None),
     # ---- 30s
     "Ancient's Heartwood Charm": ("mana_use", "Heartwood Calm", None),

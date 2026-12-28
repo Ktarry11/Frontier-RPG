@@ -13,7 +13,7 @@ capital cities only. Org, UC, and Auerlion", "we should have an icon for them on
   3. the Frontier line (4 Dec 2026) is all item level 69 epics worn at 60, priced by slot (a two-hander costs a
      one-hander plus an off-hand), each with its own epic picture; every trinket does something, and every proc
      has a chance and an internal cooldown; none of them is in a loot table, a chest or another seller's stock
-  4. every dungeon's last boss (the last floor of every dungeon chain) has a heroic-only item at 66, and the roll
+  4. every dungeon's last boss (the last floor of every dungeon chain) has a heroic-only item at the level its heroic pays, and the roll
      gives it at its chance and never to a boss that isn't a last boss
   5. nothing the quartermasters sell and no heroic-only item can go on the auction house or in the mail
   6. combat drops the mark and rolls the heroic-only item on a heroic boss; the map shows the quartermasters
@@ -127,8 +127,9 @@ def main():
         with contextlib.redirect_stdout(io.StringIO()) as out:
             scr = VendorScreen(SM(), vend)
         check("WARNING" not in out.getvalue(), f"{v['name']}'s shelf has an id nothing answers to")
-        check(len(scr.vendor_inventory) == len(v["sells"]), f"{v['name']}: {len(scr.vendor_inventory)} of "
-                                                            f"{len(v['sells'])} items resolved")
+        from world.vendor_stock import not_yet
+        due = [i for i in v["sells"] if not not_yet(i, scr.state_manager.player)]          # what's from somewhere shut isn't on it yet
+        check(len(scr.vendor_inventory) == len(due) > 5000, f"{v['name']}: {len(scr.vendor_inventory)} of {len(due)} items resolved")
         keys = [k for k, _l in scr.BUY_FILTERS]
         counts = {k: 0 for k in keys}
         for it in scr.vendor_inventory:
@@ -202,7 +203,8 @@ def main():
     for boss, iid in only.items():
         d = items.get(iid) or {}
         # the sea's five heroic-only dungeons give an epic at their own level, 69 (build_heroic_rewards.SEA_HEROIC_ONLY)
-        lvl = 69 if boss in SEA_ONLY else 66
+        from world.atlas import run_of_boss
+        lvl = 69 if boss in SEA_ONLY else HR.item_level_for(run_of_boss(boss))          # what the dungeon's own heroic pays
         check(d.get("item_level") == lvl and d.get("heroic_only") == boss, f"{iid} isn't a {lvl} heroic-only for {boss}")
     rng = random.Random(4)
     boss = next(iter(only))

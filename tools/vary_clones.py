@@ -101,8 +101,11 @@ def solve(item, mix, lean):
     from entities.item_budget import STAT_MOD
     new = copy.deepcopy(item)
     prim = {k: v for k, v in (item.get("primary_stats") or {}).items() if v}
-    if not prim:
-        return None
+    if not prim:                                                    # a healer's piece that's all healing and mana: give it some body too
+        prim = ({"intellect": 1, "stamina": 1}, {"intellect": 1, "spirit": 1}, {"stamina": 1, "spirit": 1})[lean]
+        if _role(item) not in ("heal", "cast"):
+            return None
+        lean = 0
     if lean == 2:                                                   # still nothing: spirit for stamina, or the other way about
         swap = {"spirit": "stamina", "stamina": "spirit"}
         if len({swap.get(k, k) for k in prim}) < len(prim) or not set(prim) & set(swap) or "intellect" not in prim:
@@ -172,7 +175,7 @@ def fix(files):
         for n, name in enumerate(names[1:]):
             same = [i for i in items if i["name"] == name]
             mixes = MIXES[_role(same[0])]
-            mixes = mixes + [{k: round(w * f, 3) for k, w in m.items()} for f in (.8, 1.25) for m in mixes]
+            mixes = mixes + [{k: round(w * f, 3) for k, w in m.items()} for f in (.8, 1.25, .6, .45) for m in mixes]
             done = None
             for lean in (0, 1, 2):
                 for j in range(len(mixes)):

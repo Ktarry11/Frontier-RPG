@@ -176,7 +176,11 @@ class VendorScreen(BaseScreen):
             stock = list(stock) + list(locks)
         except Exception:                                            # noqa: BLE001
             locks = {}
+        from world.vendor_stock import not_yet
+        me = getattr(self.state_manager, "player", None)
         for item_id in stock:
+            if not_yet(item_id, me):           # it's from somewhere they can't go yet
+                continue
             # ONE resolver, shared with every tool that needs the same
             # answer - see world/vendor_stock.py for why that matters. The
             # order (consumable, material/reagent, recipe scroll, bag) and

@@ -54,6 +54,27 @@ def make_unique(unique_id):
     return item
 
 
+def not_yet(item_id, player=None):
+    """Is this a drop from somewhere that this player can't go yet? A shelf leaves it out (28 Dec 2026: the marks shelf had every drop of a country that wasn't open on it).
+    A country behind a raid (world/zone_gates.sealed), and one behind more prestiges than they've got."""
+    if not isinstance(item_id, str):
+        return False
+    kind, _, rest = item_id.partition(":")
+    if kind in ("heroicdrop", "mythicdrop"):
+        boss = rest.partition("|")[0]
+    elif kind == "unique":
+        from world.heroic import rewards
+        boss = ((rewards().get("items") or {}).get(rest) or {}).get("heroic_only")
+    else:
+        return False
+    if not boss:
+        return False
+    from world.atlas import page_of_boss
+    from world.zone_gates import min_prestige, sealed
+    run = page_of_boss(boss)
+    return bool(run) and (sealed(run) or min_prestige(run) > int(getattr(player, "prestige_level", 0) or 0))
+
+
 def resolve_vendor_item(item_id, consumable_manager=None, gathering_manager=None,
                         loot_generator=None):
     """Turn one `sells` id into a real item, or None if nothing answers to it.

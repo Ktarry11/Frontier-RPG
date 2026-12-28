@@ -45,7 +45,7 @@ BLUEBELL_PATCHES = []
 TRODDEN = []
 LIFT, TINT = (1.02, 1.06), (1.0, 1.0, 1.0)
 NPC_POSITIONS = {}
-SUBZONES = [("Quarter To", 92, 42, 40, 24, None), ("The Clock", 88, 0, 50, 42, None), ("The West Aisle", 8, 66, 62, 76, None), ("The East Aisle", 154, 66, 62, 76, None), ("The Hearth", 4, 142, 216, 28, None), ("The Furs", 46, 170, 132, 26, None), ("The Long Shelf", 0, 0, 224, 74, None)]
+SUBZONES = [("The Long Shelf", 0, 0, 224, 74, None), ("Quarter To", 92, 42, 40, 24, None), ("The Clock", 88, 0, 50, 42, None), ("The West Aisle", 8, 66, 62, 76, None), ("The East Aisle", 154, 66, 62, 76, None), ("The Hearth", 4, 142, 216, 28, None), ("The Furs", 46, 170, 132, 26, None)]
 NO_TREES = [(112, 98, 224, 196)]
 CHEST_SPOTS = [(26, 24), (198, 24), (112, 14), (20, 140), (204, 96), (20, 160), (204, 162), (160, 184)]
 

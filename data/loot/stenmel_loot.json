@@ -435,10 +435,13 @@
       "item_level": 79,
       "rarity": "rare",
       "required_level": 60,
-      "primary_stats": {},
+      "primary_stats": {
+        "intellect": 16,
+        "stamina": 16
+      },
       "secondary_stats": {
-        "healing_power": 74,
-        "mp5": 6
+        "healing_power": 46,
+        "mp5": 3
       },
       "stat_template": "spi_healer",
       "item_id": "stm_foremans_last_instructions"
@@ -489,10 +492,13 @@
       "item_level": 79,
       "rarity": "rare",
       "required_level": 60,
-      "primary_stats": {},
+      "primary_stats": {
+        "intellect": 32,
+        "stamina": 32
+      },
       "secondary_stats": {
-        "healing_power": 117,
-        "mp5": 10
+        "healing_power": 89,
+        "mp5": 7
       },
       "armor_type": "cloth",
       "armor_value": 252,
@@ -636,7 +642,7 @@
       "item_id": "stm_anchor_he_never_lifted"
     },
     {
-      "name": "Heroic Jaw-Guard",
+      "name": "Jaw-Guard of a Braver Man",
       "slot": "head",
       "item_level": 79,
       "rarity": "rare",
@@ -771,7 +777,7 @@
       "item_id": "stm_eleventh_chisel,_bent"
     },
     {
-      "name": "Plain Square Pauldrons",
+      "name": "Square Pauldrons, No Pattern",
       "slot": "shoulder",
       "item_level": 79,
       "rarity": "rare",

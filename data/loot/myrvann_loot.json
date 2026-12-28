@@ -382,10 +382,13 @@
       "item_level": 79,
       "rarity": "rare",
       "required_level": 60,
-      "primary_stats": {},
+      "primary_stats": {
+        "intellect": 15,
+        "stamina": 15
+      },
       "secondary_stats": {
-        "healing_power": 74,
-        "mp5": 6
+        "healing_power": 45,
+        "crit_chance_spell": 12
       },
       "stat_template": "spi_healer",
       "item_id": "myr_hauks_roll,_nobody_absent"

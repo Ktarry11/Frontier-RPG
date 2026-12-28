@@ -42,7 +42,7 @@ LIFT, TINT = (1.08, 1.32), (1.02, 1.03, 0.96)
 NPC_POSITIONS = {"cft_innkeeper": (40, 74), "cft_shop": (80, 74), "cft_smith": (88, 44), "cft_firekeeper": (57, 50), "cft_potter": (36, 36), "cft_gardener": (52, 22), "cft_boat": (20, 62), "cft_teller": (70, 80),
                  "cft_painter": (100, 60), "cft_dog": (50, 80), "cft_hunter": (108, 50)}
 CAVES = {(120, 54): ("ent_gate_kodo_tusks", 9, 8)}
-SUBZONES = [("The Way In", 96, 40, 28, 28, None), ("The Fire", 40, 36, 40, 32, None), ("The First Doors", 24, 24, 74, 62, None), ("The Shell Beach", 0, 34, 24, 66, None), ("The Fern Beds", 30, 2, 62, 24, None)]
+SUBZONES = [("The First Doors", 24, 24, 74, 62, None), ("The Way In", 96, 40, 28, 28, None), ("The Fire", 40, 36, 40, 32, None), ("The Shell Beach", 0, 34, 24, 66, None), ("The Fern Beds", 30, 2, 62, 24, None)]
 NO_TREES = [(60, 52, 40, 34), (112, 54, 11, 8)]
 CHEST_SPOTS = []
 

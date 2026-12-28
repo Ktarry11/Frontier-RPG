@@ -41,6 +41,12 @@ def main():
         later = (zm.creature_manager.encounters.get(d["zone"], {}).get("subzones", {}).get(home[1]) or {}).get("safe_after_quest")
         if met and not later:                         # Bloodhoof's streets are the demons' until Act 5 clears them
             bad.append(f"{d['label']} ({d['zone']}, {home}): {', '.join(sorted(met))[:200]}")
+    # and no named place is lying under a bigger one: the later of two wins, so the small one would never be anywhere (28 Dec 2026: Nordglim's Long Track went over all of it)
+    from world.homebrew_zones import ZONES
+    for n in sorted({o for z in ZONES.values() for o in z["open"]}):
+        subs = zm.get_zone_by_name(n).subzones
+        bad += [f"{n}: {a['name']} is under {b['name']}" for i, a in enumerate(subs) for b in subs[i + 1:] if a["name"] != b["name"] and not b.get("base_tiles")
+                and b["x"] <= a["x"] and b["y"] <= a["y"] and b["x"] + b["w"] >= a["x"] + a["w"] and b["y"] + b["h"] >= a["y"] + a["h"]]
     for b in bad:
         print("  - " + b)
     ok = not bad and towns > 80

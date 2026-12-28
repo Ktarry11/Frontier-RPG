@@ -44,7 +44,7 @@ BLUEBELL_PATCHES = [(60, 144, 5, 4), (100, 128, 4, 3)]
 TRODDEN = [(76, 144, 11, 7)]
 LIFT, TINT = (1.02, 1.06), (1.0, 1.0, 1.0)
 NPC_POSITIONS = {}
-SUBZONES = [("Last Resort", 60, 132, 32, 24, None), ("The Near Point", 20, 164, 50, 44, None), ("The Far End", 184, 12, 40, 50, None), ("The High Tail", 84, 20, 100, 76, None), ("The Low Tail", 118, 98, 106, 40, None), ("The Middle Tail", 112, 60, 72, 40, None), ("The Star", 14, 76, 104, 130, None)]
+SUBZONES = [("The Star", 14, 76, 104, 130, None), ("Last Resort", 60, 132, 32, 24, None), ("The Near Point", 20, 164, 50, 44, None), ("The Far End", 184, 12, 40, 50, None), ("The High Tail", 84, 20, 100, 76, None), ("The Low Tail", 118, 98, 106, 40, None), ("The Middle Tail", 112, 60, 72, 40, None)]
 NO_TREES = [(43, 180, 10, 10), (203, 28, 14, 12), (72, 102, 11, 11), (202, 110, 11, 10), (76, 144, 18, 12)]
 CHEST_SPOTS = [(24, 122), (124, 122), (106, 184), (140, 46), (176, 66), (150, 124), (204, 44), (44, 172)]
 

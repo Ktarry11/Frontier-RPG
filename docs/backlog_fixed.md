@@ -10,6 +10,11 @@ Secrets stay counts and names only here too.
 
 ## 28 Dec 2026 (overnight: the four far countries)
 
+- **The marks quartermasters had Thunvald's heroic drops for sale while it was locked.** Anybody could've bought them. A shelf leaves out what's from somewhere that you can't go yet now, and that goes for the dungeons behind a prestige too (`world/vendor_stock.not_yet`). `tools/qa_thunvald_gate.py` checks every shop.
+- **A dungeon's heroic-only piece is at the level that its heroic pays.** Twenty-nine of them were item level 66, whatever the dungeon was: Thunvald's, the prestige dungeons', and Moonglade's and Silithus's. Three trinkets among them did nothing, and now they do.
+- **A few named places lay under bigger ones, so nothing in them was ever theirs:** all of Nordglim's, and one or two in each of seven others. The big one goes first in the list now, and `tools/qa_town_safe.py` checks.
+- **The long check, run after the four were in, found four things, and they're fixed:** two gem patterns had lost their vendors (`tools/build_heroic_rewards.py` took them off, and it puts them back itself now), eleven rare pieces of Thunvald's shared their exact stats with another, two pieces had names that read like loot prefixes, and Isbrodd was drawn a little over Regndal on the continent's map. `tools/vary_clones.py` can now vary a healer's piece that's all healing and mana. **Run `tools/qa_quest_overhaul.py` after every batch of zones: the shorter list doesn't cover it.**
+
 - **Glodmark, Nordglim, Isbrodd and Dypnatt**, and that's all of Thunvald's step 3 (item level 80 to 83), still behind the lock. A town on an anvil, a town on runners, a town on one rope, and a town that's a net. Each has a dungeon with a heroic-only boss, two caves, 20 or 21 quests with one chain that leaves the country, three rares and ten Storied pieces (`docs/thunvald_plan.md` has the list).
 - **One of Stenhald's cellar paintings had a pale edge** left over from being cut out. It's gone.
 
