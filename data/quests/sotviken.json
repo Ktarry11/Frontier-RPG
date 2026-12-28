@@ -811,6 +811,9 @@
       "accept_text": "Listen for the gap. It'll hit you when it catches up.",
       "turn_in_text": "Has it stopped? Did it break?\n\n(It hadn't broken. The lid had come off by itself, very gently. It'd all gone up, in one long red breath, right through the roof. It had gone north.)\n\nIt went *home*.\n\nI've had six fires under six pots for my whole life. My mother told me that you've got to want to do it, or it goes cloudy. I'd have told you that I did.\n\nI've put one of them out. It was only to see what it felt like. I keep looking over at it.",
       "next_quest_id": null,
+      "requires_quests": [
+        "sot_less_chalk"
+      ],
       "reward_exp": 4706,
       "reward_gold": 18980,
       "unique_item_defs": [
@@ -900,6 +903,9 @@
       "accept_text": "Against the twist! If you go with it then it'll only get tighter.",
       "turn_in_text": "Against the twist, that's right. That's how I'd have done it.\n\n(He's still walking, and you're still walking with him.)\n\nThere's a good quarter of a mile that's clean, is there? Bring it here. I'll pick it apart. It'll make rigging.\n\nDo you know, I've been doing this for forty years, and I've been so proud that it never broke. I didn't ever ask what was pulling on the other end.\n\n(You've never seen him stop before, and he's stopped. He turns round, very carefully, and he has a look at where he's been going.)\n\nOh. There's a window.",
       "next_quest_id": null,
+      "requires_quests": [
+        "sot_less_chalk"
+      ],
       "reward_exp": 4706,
       "reward_gold": 18980,
       "unique_item_defs": [
@@ -1291,6 +1297,9 @@
       "accept_text": "Shut your eyes. You'll not hear it if you're looking at them.",
       "turn_in_text": "They're *breathing* with her.\n\n(She doesn't say anything for a while. She takes her gloves off.)\n\nI've been selling these. They go in vases. They go on people's *hats*.\n\nI'll have to tell them all. I'll have to put a sign up. What would you put? I can't put, 'Please don't pick them, they're holding on.'\n\nI don't see why I can't, though. That's exactly what they're doing.",
       "next_quest_id": null,
+      "requires_quests": [
+        "sot_the_first_rose"
+      ],
       "reward_exp": 3620,
       "reward_gold": 14600,
       "unique_item_defs": [
@@ -1385,6 +1394,9 @@
       "accept_text": "Ring the bell back at it. Twice for 'I see you.'",
       "turn_in_text": "There were twelve names. They were cut in the bow, under the ice. I've read them all out. I did it on the quay, with my hat off, and I marked every one of them up in chalk.\n\n(She shows you the post. There are twelve white lines on it, very straight. Next to them there's an 'IN.')\n\nI've been doing this for thirty years, and that's the first thing I've ever landed that I was glad to see.\n\nYou can go, now. No, not you. I was talking to the boat.",
       "next_quest_id": null,
+      "requires_quests": [
+        "sot_less_chalk"
+      ],
       "reward_exp": 4706,
       "reward_gold": 18980,
       "unique_item_defs": [
@@ -1694,6 +1706,9 @@
       "accept_text": "I'm not going anywhere. I've a hundred and ninety-one years of practice.",
       "turn_in_text": "So you've read it. Both of them.\n\nHe came back, you see. It'd be sixty years after. He came down off Kongsfall by himself, in the middle of the night, and he stood there looking at the bones. My great-grandmother saw him. She said that he'd no face left to speak of, there was only the crown. He asked her if it was bright enough.\n\nShe was four. She said, 'Yes, thank you.'\n\nAnd he cut that, and he went back up.\n\nHe can't put it down, do you see? None of them can. They all swore, every king from every country, and it's them that's holding the other end of that chain. If you're going about the place, dear, then you keep your ears open. I'd think that there'll be a stone in every country, somewhere, with a king's name on it. And I'd write them down.",
       "next_quest_id": null,
+      "requires_quests": [
+        "sot_nine_thousand"
+      ],
       "reward_exp": 3620,
       "reward_gold": 14600,
       "unique_item_defs": [
@@ -1794,6 +1809,9 @@
       "accept_text": "Watch out for their mouths, it's all dripping.",
       "turn_in_text": "Aren't they nice? They shut, if you bring a light. I did it once by mistake. I felt awful.\n\nI think that they've been waiting under there. I think there's all sorts, waiting. It's just been too bright for them.\n\nI told Ebba about it. She didn't say a word, and then she asked me if she could have one for her window. I said that it'd shut. She said, 'It won't. I've turned it off.'\n\nThat's the first person I've met who's up at the same time as me.",
       "next_quest_id": null,
+      "requires_quests": [
+        "sot_nine_thousand"
+      ],
       "reward_exp": 3620,
       "reward_gold": 14600,
       "unique_item_defs": [
@@ -2056,6 +2074,1419 @@
       ],
       "gear_reward_gear_level": 84,
       "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sot_facing_forward",
+      "title": "Facing Forward",
+      "giver_npc_id": "sot_rope",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Look at this! I'm going *forward*! I've walked into the wheel twice, and I've fallen over the cat, and I've never enjoyed myself so much. I've got a use for that rope. Ebba told me what you saw off the end of the pier, with all the little windows. And I thought, 'Well, how far down is it?' So I've picked the clean quarter mile apart, and I'm laying it up again, thin, and it's not had a drop of her light in it this time. It's going to be the longest line that anybody's ever let down. I'm short, though. Everybody's been bringing me what they've got. I've had washing lines, and bell ropes, and a lady gave me the cord off her dressing gown. It's still not enough, and all of my good hemp's gone. It's the gulls, they've had it for their nests. You can see it hanging out of their beaks. Would you go and get it back for me? They're not going to like it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Harvest Gull",
+          "count": 6,
+          "zone": "sotviken"
+        },
+        {
+          "type": "fetch",
+          "target": "sotq_hemp",
+          "count": 6
+        }
+      ],
+      "accept_text": "It's the yellow stuff that you want. If it's gone gray then they've already sat on it.",
+      "turn_in_text": "That's lovely, that is. There's hardly any gull on it.\n\n(He doesn't go to the wheel. He ties the end of it to a post, and he turns round, and he sets off with his face to the light. He's got one hand out in front of him, in case.)\n\nI've been at this for forty years, and I'd never seen the far door. Did you know that it's *green*? Somebody's painted a little bird on it.\n\nI'll have this done by supper time.",
+      "next_quest_id": "sot_a_basket",
+      "requires_quests": [
+        "sot_a_mile_and_a_quarter",
+        "sot_in_the_window"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Line-Walker's Hood",
+          "slot": "head",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 17
+          },
+          "secondary_stats": {
+            "holy_spell_power": 47
+          },
+          "armor_value": 88,
+          "required_level": 60,
+          "sell_price": 19719,
+          "identity": "holy",
+          "icon_id": "gear_inv_helmet_01"
+        },
+        {
+          "name": "Line-Walker's Legplates",
+          "slot": "legs",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 15,
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "attack_power": 40
+          },
+          "armor_value": 499,
+          "required_level": 60,
+          "sell_price": 24649,
+          "identity": "crusader",
+          "icon_id": "gear_inv_pants_11"
+        },
+        {
+          "name": "Line-Walker's Wristguards",
+          "slot": "wrist",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 25,
+            "crit_chance_physical": 9
+          },
+          "armor_value": 230,
+          "required_level": 60,
+          "sell_price": 12324,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_bracer_13"
+        }
+      ],
+      "gear_reward_gear_level": 83,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sot_a_basket",
+      "title": "How Far Down Is It?",
+      "giver_npc_id": "sot_rope",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's done, and I can't lift it. I had to have it carried out to the north pier on a cart, and there were people walking alongside it with their hands on it, as if it was a wedding. We had a talk about what to put in the basket. There was a good deal of shouting. Leopold wanted to send them a tin. Then somebody said, 'What if they're frightened?' and it went quiet, and we thought about what we'd want to have come down out of the sky at us, if it was dark, and we didn't know who it was from. So it's a candle, and it's a loaf. There's a note. Augusta wrote that, she's got the best hand of anybody who's left. I'd like you to be the one who lets it go. You weigh about the same as the loaf does, there's no danger of you pulling the pier down. Pay it out slowly, and keep a hand on it, and tell me if you feel the bottom.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "sotviken",
+          "label": "Let the basket down from the north pier, and keep a hand on the rope",
+          "spots": [
+            {
+              "x": 190,
+              "y": 108,
+              "text": "It goes over the edge, and it swings, and it's gone into the cloud. You can see the candle for a little while, and then you can only see where it was.\n\nThe rope goes through your hands. It goes on, and on. Somebody brings you a stool. Somebody brings you some soup, and holds the spoon. The coil behind you is as high as a house, and then it's as high as a table.\n\nIt's nearly morning when it stops.\n\nIt isn't the end of the rope. There's a good way to go yet. It's just gone slack, very gently, as if it'd been put down on some grass.\n\nThere must be four hundred people on the pier, and you can't hear any of them breathing.\n\nThen there's a tug.\n\nIt's only a small one. It comes up all that way, and it's hardly there by the time that it gets to you, and it does it again. It's somebody who isn't very big, and they've got hold of it with both hands.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "Go slowly, now. You don't want to hit anybody on the head with a loaf.",
+      "turn_in_text": "They *pulled* it? There was somebody there?\n\n(He's got hold of the rope himself, and he's got his eyes shut. He's felt every kind of pull that a line's got in it. He knows what a hunter's hook feels like when it goes in.)\n\nI've not had that before. I've had it try to get away from me. I've had it try to take me with it.\n\nThat's somebody saying hello.\n\nLeave it down there. We'll leave it till tomorrow night. You've got to give people a chance to write back.",
+      "next_quest_id": "sot_somebody_wrote_back",
+      "requires_quests": [
+        "sot_facing_forward"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Basket-Lowerer's Bracers",
+          "slot": "wrist",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 10
+          },
+          "secondary_stats": {
+            "attack_power": 25,
+            "hit_rating": 10
+          },
+          "armor_value": 144,
+          "required_level": 60,
+          "sell_price": 12324,
+          "identity": "assassin",
+          "icon_id": "gear_inv_bracer_19"
+        },
+        {
+          "name": "Basket-Lowerer's Vambraces",
+          "slot": "wrist",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 12
+          },
+          "secondary_stats": {
+            "attack_power": 32,
+            "haste": 10
+          },
+          "armor_value": 346,
+          "required_level": 60,
+          "sell_price": 12324,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_bracer_12"
+        },
+        {
+          "name": "Basket-Lowerer's Slippers",
+          "slot": "feet",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 36
+          },
+          "armor_value": 72,
+          "required_level": 60,
+          "sell_price": 16022,
+          "identity": "void",
+          "icon_id": "gear_inv_boots_plate_05"
+        }
+      ],
+      "gear_reward_gear_level": 83,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sot_somebody_wrote_back",
+      "title": "Somebody Wrote Back",
+      "giver_npc_id": "sot_rope",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Oh, thank goodness. There's trouble with the line. It's been going like a fiddle string since noon, and I thought, 'That's them, they want us to pull it up.' It isn't them. It's the reavers. They live on the underside, they hang there on the bottom of the quay like bats, and nobody ever goes to look. And now they've found a nice thick rope that goes straight down to where there's people. One of them's got a claw round it already. I can't cut it! I won't cut it, I'd sooner go down there myself with a frying pan. We told those people that we were *friends*. You'll have to clear them off the quay, as many of them as you can find, until the rest have got the idea. And then you go to the north pier, and you haul that basket up, hand over hand, and don't you stop for anything. There's something in it. I can feel the weight.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Quay Reaver",
+          "count": 7,
+          "zone": "sotviken"
+        },
+        {
+          "type": "steps",
+          "zone": "sotviken",
+          "label": "Haul the basket up at the north pier, and see what's in it",
+          "spots": [
+            {
+              "x": 190,
+              "y": 108,
+              "text": "It takes you most of the night. There's a whole crowd on the rope behind you by the end, and somebody's calling out the time for it. You've never heard them sing that one for pulling something *gently*.\n\nThe basket comes up over the edge with dew on it. It's got a bit of grass caught in the bottom.\n\nThe loaf's gone. The candle's gone too, and there's another one there, and it's been burned halfway down. There are four turnips. There's a pot of jam with a cloth on it, and there's a wooden horse with three legs.\n\nThe note's come back. Somebody's turned it over and written on the other side. They've pressed so hard that it's gone through.\n\nIT WAS VERY GOOD BREAD, it says. MY BROTHER IS AFRAID OF THE DARK SO I SHOWED HIM YOUR LIGHT AND HE WENT TO SLEEP. ARE YOU A STAR?",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "Hand over hand! If you stop then you'll never get it started again.",
+      "turn_in_text": "\"Are you a star?\"\n\n(He's read it out loud. Then he's had to give it to somebody else, since he can't see it any more.)\n\nWe had nine thousand lamps. You'd have thought that somebody down there would've noticed *those*.\n\nI expect that the cloud was shut. I expect that we'd never have thought to open it.\n\nThere's a line of people out there now, all the way back up to the square, and they've all got something for the basket. We're going to have to take it in turns. There's a lady who's knitting the horse a leg.\n\nWhat do I put? I can't say that we are. I don't like to say that we aren't.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "sot_a_basket"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Letter-Carrier's Mace",
+          "slot": "main_hand",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 14,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 36
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 23416,
+          "identity": "strength",
+          "icon_id": "gear_inv_mace_16",
+          "weapon_damage_min": 107,
+          "weapon_damage_max": 146,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Letter-Carrier's Jerkin",
+          "slot": "chest",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "healing_power": 47,
+            "crit_chance_spell": 11
+          },
+          "armor_value": 208,
+          "required_level": 60,
+          "sell_price": 24649,
+          "identity": "mender",
+          "icon_id": "gear_inv_chest_leather_03"
+        },
+        {
+          "name": "Letter-Carrier's Mantle",
+          "slot": "shoulder",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 32,
+            "crit_chance_spell": 13
+          },
+          "armor_value": 88,
+          "required_level": 60,
+          "sell_price": 19719,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_shoulder_05"
+        }
+      ],
+      "gear_reward_gear_level": 83,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sot_please_dont_pick_them",
+      "title": "Please Don't Pick Them",
+      "giver_npc_id": "sot_rose",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I put the sign up. I wrote it out four times. In the end I just put, 'PLEASE DON'T. THEY'RE HELPING SOMEBODY BREATHE.' And people have been so good about it! They've been coming to the gate all day with vases. There was a lady who'd got one on her hat, and she took the whole hat off and gave it to me. If you put them back in the bed, then they take. They want to. There's just the one lot that I can't get back. There isn't a watchman in this town who doesn't wear one, in the buttonhole, it's part of the uniform, he used to pin them on himself. They've still got their orders, and nobody's told them any different, and I went up to one and I asked him for his flower, and he closed the street on me. I'm not having that. That's a live thing that he's got pinned to his coat. You'll have to be firm with them. Bring me the roses, and mind how you carry them. Keep them facing north.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Lamplight Watchman",
+          "count": 6,
+          "zone": "sotviken"
+        },
+        {
+          "type": "fetch",
+          "target": "sotq_buttonhole",
+          "count": 6
+        }
+      ],
+      "accept_text": "They'll be the ones that are straining at the pin.",
+      "turn_in_text": "There they are. Oh, look at you, you poor things, you're all bent.\n\n(She's got a row of little holes ready. She puts them in one at a time and firms the soil round them with two fingers. For a moment they all hang their heads. There's a rustle that goes round the garden. It gets to the new ones, and it stops, and they lift up.)\n\nThat's got them back in time.\n\nYou can hear it, can't you? It's gone *steadier*. It's only a very little bit. I don't suppose that she'd notice a few buttonholes.\n\nI think she might, though.",
+      "next_quest_id": "sot_no_horses",
+      "requires_quests": [
+        "sot_turned_north",
+        "sot_the_long_store"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Vase-Emptier's Hauberk",
+          "slot": "chest",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 15,
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "attack_power": 40
+          },
+          "armor_value": 333,
+          "required_level": 60,
+          "sell_price": 24649,
+          "identity": "earthen",
+          "icon_id": "gear_inv_chest_chain_08"
+        },
+        {
+          "name": "Vase-Emptier's Breastplate",
+          "slot": "chest",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 17,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 43
+          },
+          "armor_value": 499,
+          "required_level": 60,
+          "sell_price": 24649,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_plate09"
+        },
+        {
+          "name": "Vase-Emptier's Pendant",
+          "slot": "neck",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 28
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 14789,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_09"
+        }
+      ],
+      "gear_reward_gear_level": 83,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sot_no_horses",
+      "title": "There Aren't Any Horses",
+      "giver_npc_id": "sot_rose",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've had a setback. I told you that I'd feed that new bud on horse manure. My gran swore by it. And I went to get some, and it turns out that there aren't any horses. I've asked everybody! There's never been a horse up here. She must've had it from *her* gran. So I've been sitting here with an old gardening book, and there's a page at the back, from before, and it says that a rose'll do very well on ash. It's got to be cold, it says, and it's got to have been something that was finished with. Well, I know where there's some of that. It's those poor hounds from the Try-Works. They've been eating the red snow out on the Sweepings, and it's burning them up from the inside, and there's nothing that anybody can do for them now except be quick. When they go out, there's a cinder left. It's quite clean. I'd sooner that it went to a rose than into the wind.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Renderer's Hound",
+          "count": 6,
+          "zone": "sotviken"
+        },
+        {
+          "type": "fetch",
+          "target": "sotq_cinder",
+          "count": 5
+        }
+      ],
+      "accept_text": "Wait until they've gone cold. It won't be long.",
+      "turn_in_text": "They're so light. You wouldn't think that there'd been a dog in that.\n\n(She crumbles them up between her palms and works them in round the little green stem. She does it for a long time. She's talking to it under her breath, and you catch a few of the names. They're dogs' names.)\n\nCornelia told me what they were all called. I thought that somebody should tell her.\n\nThere we are. She hasn't sulked at all.\n\nThe others all want to know what's going on. Do you see? They've been facing north since the spring, and there's one at the back there that's having a look over its shoulder.",
+      "next_quest_id": "sot_a_fortnight_in_july",
+      "requires_quests": [
+        "sot_the_first_rose",
+        "sot_please_dont_pick_them"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Bed-Digger's Sash",
+          "slot": "waist",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "spell_power": 31
+          },
+          "armor_value": 72,
+          "required_level": 60,
+          "sell_price": 13557,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_16"
+        },
+        {
+          "name": "Bed-Digger's Gauntlets",
+          "slot": "hands",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 10
+          },
+          "secondary_stats": {
+            "attack_power": 25,
+            "hit_rating": 10
+          },
+          "armor_value": 230,
+          "required_level": 60,
+          "sell_price": 16022,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_gauntlets_04"
+        },
+        {
+          "name": "Bed-Digger's Grips",
+          "slot": "hands",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 25,
+            "crit_chance_physical": 9
+          },
+          "armor_value": 144,
+          "required_level": 60,
+          "sell_price": 16022,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_gauntlets_01"
+        }
+      ],
+      "gear_reward_gear_level": 83,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sot_a_fortnight_in_july",
+      "title": "A Fortnight in July",
+      "giver_npc_id": "sot_rose",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Come in, come in, shut the gate, don't let the draft in. It's going to be today. I've been up since four. I've got a chair for you. It's that bud. It's gone a color that I haven't got a name for, and it's splitting down the one side. I know that it isn't July. She doesn't know that, she's never had one. I've been growing roses for sixty years, and they've every one of them opened in a night with a noise like a door being kicked in. I've never seen one take her time over it. I don't want to be standing over her, breathing on her. It'd put her off. And I don't think that I can bear to look, in case there's teeth. So I'm going to stay here, and I'm going to clean my shears, and you're going to go and sit by the stone bowl and be with her. You don't need to do a thing. You just tell me when it's happened.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "sotviken",
+          "label": "Sit by the new rose in the Red Gardens until it opens",
+          "spots": [
+            {
+              "x": 38,
+              "y": 131,
+              "text": "You sit down. It's a very small bush. The big ones have all leaned back a bit to give it some room.\n\nNothing happens for a long time. You count the stones round the edge of the bowl. A petal's come loose at the top, and you'd swear that it wasn't like that before, but you didn't see it go.\n\nYou look away, and you look back, and there's another.\n\nIt's just pink, like the inside of a shell, and it goes nearly white at the edge. It isn't as big as your hand. There's a greenfly on it. There aren't any teeth.\n\nIt doesn't glow. You have to lean right down to smell it, and it's so faint that you're not sure. It's a bit like tea.\n\nThere's a small brown bee that's come from goodness knows where. It walks all the way round the rim, like somebody who's been told about a place and can't believe that they've found it. Then it goes in.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "Don't rush her. Has it happened yet? No, don't tell me.",
+      "turn_in_text": "It's gone *pink*?\n\n(She goes and looks. She's gone for quite a while. When she comes back there's a greenfly on the end of her nose, and she hasn't noticed.)\n\nThat's what a rose is. I've had it wrong my whole life. I thought that my gran was only being gloomy.\n\nIt'll be over in two weeks. I won't be able to keep it. I can't put it in a jar, and I can't sell it, and I'll have to wait an entire year to see if she'll do it again.\n\nI've never looked forward to anything so much.\n\nI moved the sign. I've put it by the gate, so that you see it on the way in. I've crossed out what I had, and it just says, 'COME AND LOOK.'",
+      "next_quest_id": null,
+      "requires_quests": [
+        "sot_no_horses"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Summer-Keeper's Handguards",
+          "slot": "hands",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 18,
+            "strength": 7
+          },
+          "secondary_stats": {
+            "defense_rating": 14,
+            "dodge_rating": 8
+          },
+          "armor_value": 346,
+          "required_level": 60,
+          "sell_price": 16022,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_09"
+        },
+        {
+          "name": "Summer-Keeper's Blade",
+          "slot": "main_hand",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_1h",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 12
+          },
+          "secondary_stats": {
+            "attack_power": 29,
+            "crit_chance_physical": 12
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 23416,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_sword_42",
+          "weapon_damage_min": 107,
+          "weapon_damage_max": 146,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Summer-Keeper's Leggings",
+          "slot": "legs",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 11,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 52
+          },
+          "armor_value": 104,
+          "required_level": 60,
+          "sell_price": 24649,
+          "identity": "healer",
+          "icon_id": "gear_inv_pants_09"
+        }
+      ],
+      "gear_reward_gear_level": 83,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sot_not_in_the_book",
+      "title": "It Isn't in the Book",
+      "giver_npc_id": "sot_sweep",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've got a question for you, and it's only a small one. It's about my flowers. I don't like not knowing what they're called. I say, 'Good morning, all of you,' and it feels rude. So I thought that if they've been under there for eight hundred years then there might be some more, in some other place that's dark. And I've lived here all my life, and I sat down and I tried to think of one. Do you know how hard that is? I went up and down every street in my head. There's a lamp in the coal hole! But there's nobody ever been down the Old Slip to hang one, not right in under the bones. They say that it'd be disrespectful. Would you go and have a look? I'm no good down there, the ribs make me sad. And if you find any, then ask Oline. She's about the only person I can think of who's old enough to have been told.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "sotviken",
+          "label": "Look under the ribs at the Old Slip, where nobody's ever hung a lamp",
+          "spots": [
+            {
+              "x": 244,
+              "y": 48,
+              "text": "You have to get down on your hands and knees. It's as black as a boot in there, under the ribs, and it smells of salt.\n\nYou can't see anything. You wait for your eyes, and you still can't.\n\nAnd then there's one. It's right by your thumb, you'd nearly knelt on it, and it's white. There's another behind it. They go back and back, in under the bones, in two long rows. You think that it's odd that they should grow so straight.\n\nThen you see that it isn't a row. It goes in where the ribs go in, and it goes out where they go out. It's growing in the shape of somebody. It's about where you'd be if you were very small, and you were on the inside of the line.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "I'd not take a light in with you, they'll only shut.",
+      "turn_in_text": "They're white ones? With five points, and shut if you bring a lamp?\n\n(You'd brought her one. It had come loose by itself. She doesn't look at it. She holds it under her nose, and she closes her eyes, and she's about four years old.)\n\nThey're stay-a-whiles.\n\nMy great-grandmother had a rhyme about them. You'd put one on the sill when somebody was going to be out late. It'd open when it got dark, and that was how you knew that the dark had come *properly*, and it was nice, and you could go to bed.\n\nI thought that she'd made them up, dear. I thought it was only to get me to go to sleep.\n\nWho sent you? That nice boy with the broom? You tell him what they're called. No, I'll tell him. I'll walk up there. I've not been up the hill since I was a hundred and fifty.",
+      "next_quest_id": "sot_who_stopped",
+      "turn_in_npc_id": "sot_slip",
+      "requires_quests": [
+        "sot_up_before_everybody",
+        "sot_before_the_lamps"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Flower-Finder's Cap",
+          "slot": "head",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 14,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 36
+          },
+          "armor_value": 176,
+          "required_level": 60,
+          "sell_price": 19719,
+          "identity": "agility",
+          "icon_id": "gear_inv_helmet_10"
+        },
+        {
+          "name": "Flower-Finder's Band",
+          "slot": "ring",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 28
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 14789,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_ring_33"
+        },
+        {
+          "name": "Flower-Finder's Coif",
+          "slot": "head",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 12,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 37
+          },
+          "armor_value": 282,
+          "required_level": 60,
+          "sell_price": 19719,
+          "identity": "hunter",
+          "icon_id": "gear_inv_helmet_25"
+        }
+      ],
+      "gear_reward_gear_level": 83,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sot_who_stopped",
+      "title": "You Listened for Who'd Stopped",
+      "giver_npc_id": "sot_slip",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "They've asked me to teach a class! Augusta came down here herself. She'd got mud up to her knees. She said, 'Oline, how do you *do* it?' and I said, 'How do you do what?' and she said, 'The dark.' They've done two weeks of it, with their candles, and nobody's come to any harm. But they've been going to bed at sundown and lying there with their eyes shut tight, holding on till morning. That isn't living in it. That's only waiting for it to go away. You've got to be able to walk about! And there were things that everybody knew, once, there was a way that you did it, and I've got it all in my head and I've never had to say it in order. I'm so afraid that I'll leave something out. You're from a place where they've got it every day. You ask me about it. If it doesn't make sense to you then it isn't going to make any to a class of eight-year-olds.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "song",
+            "stopped",
+            "hands"
+          ]
+        }
+      ],
+      "accept_text": "I've got it written on my cuff, but I can't read it in here.",
+      "turn_in_text": "That's all of it. That's the lot. Isn't it funny? It took a hundred and ninety-one years to get to me, and it only took me the one afternoon.\n\nYou look a bit thoughtful, dear.\n\nThat's how it was, though. Nobody ever told them that there wasn't anything out there. That'd have been a lie, and children can tell. They told them, 'There might be. So here's my hand.'\n\nThey came down here with their notebooks. One of the little girls asked me if I'd been lonely, being the only one who knew.\n\nI said that I'd had the bones for company. And do you know what she did? She went over there and she said good night to them.",
+      "next_quest_id": "sot_no_lamp",
+      "requires_quests": [
+        "sot_in_the_window",
+        "sot_not_in_the_book"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Song-Teacher's Cuffs",
+          "slot": "wrist",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "fire_spell_power": 38
+          },
+          "armor_value": 72,
+          "required_level": 60,
+          "sell_price": 12324,
+          "identity": "fire",
+          "icon_id": "gear_inv_bracer_08"
+        },
+        {
+          "name": "Song-Teacher's Helm",
+          "slot": "head",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "healing_power": 47
+          },
+          "armor_value": 423,
+          "required_level": 60,
+          "sell_price": 19719,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_helmet_48"
+        },
+        {
+          "name": "Song-Teacher's Greaves",
+          "slot": "feet",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 17
+          },
+          "secondary_stats": {
+            "healing_power": 24,
+            "crit_chance_spell": 6
+          },
+          "armor_value": 230,
+          "required_level": 60,
+          "sell_price": 16022,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_boots_plate_09"
+        }
+      ],
+      "gear_reward_gear_level": 83,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sot_no_lamp",
+      "title": "Down the Hill Without a Lamp",
+      "giver_npc_id": "sot_slip",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's going to be tonight. They're really going to do it. There's thirty of them, and they're going to walk from the top of the hill to the bottom, by themselves, with no light at all, and they're going to sing. Their mothers and fathers are all sitting on their hands. I've told them that they're not to help, and they're not to call out, and if I see one candle then I'll come and blow it out myself. It's got to be the children who do it. If they can do it, then they'll never be frightened of it, and *their* children won't. But I'm not a fool. I'd like somebody to be out there. I don't want them to see you, and I don't want you to say a word. You just stand on the stairs, up at the top, and halfway, and then at the bottom, and you listen, the way that I told you. You've got the best ears for it. You were born to it. And if there's one that stops, then you'll know what to do.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "sotviken",
+          "label": "Listen on the three stairs of Lysby as the children come down the hill",
+          "spots": [
+            {
+              "x": 104,
+              "y": 194,
+              "text": "It's very dark on the top stair. They're all in a line with their hands on each other's shoulders, and there's a lot of whispering. Then somebody small says, 'Now,' and they start.\n\nIt's thin and high, and some of them are holding on to the tune by the skin of their teeth.\n\nThey go past you so close that you could touch them. There's a hand running along the wall. You count the voices the way that she taught you, and you count them again, and there are thirty.",
+              "r": 3
+            },
+            {
+              "x": 98,
+              "y": 122,
+              "text": "You get to the middle stair ahead of them. There's one who only knows the chorus, and there's one who's got a cold.\n\nThere are twenty-nine.\n\nYou count again. You've gone cold all the way down. It was a boy, and he was right at the front, and he was always a bit too fast. You can hear the place where he ought to be.\n\nThe singing falters. They're *eight*, and every one of them's heard it, and they've all stopped where they are. There's a small voice in the dark that says, \"Pelle?\"",
+              "r": 3
+            },
+            {
+              "x": 151,
+              "y": 81,
+              "text": "He's sitting at the bottom of the hill with his chin on his knees. He'd let go, and he'd gone on ahead. He isn't hurt. He isn't even frightened.\n\n\"I'm down here!\" he shouts, up the stairs. \"I'm all right! I only stopped to look!\"\n\nHe shuffles up to make some room for you. He doesn't seem surprised that you're there.\n\n\"They told us about the stars,\" he says. \"But they didn't say that they went all the way *down to the edges*.\"\n\nThere are feet on the stairs. Then, one after another, there are twenty-nine children sitting down on the cold stones with their heads back. Nobody's singing at all. You listen to it for a while. It's a different sort of quiet from the other sort.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "Listen for the gap, dear. It's always the gap.",
+      "turn_in_text": "He stopped to *look*?\n\n(She laughs until she has to hold on to a rib.)\n\nWell, that's not one that we ever had a rule for.\n\nTheir mothers and fathers all came out in the end. I didn't blow anybody's candle out. There wasn't one. They'd come up the stairs with their hands on the wall, singing that dreadful old thing under their breath, and half of them had the words wrong.\n\nI was the last one who'd ever been told. I've been so careful with it. I've been carrying it about like an egg.\n\nThere's thirty of them now. I think that I can put it down.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "sot_who_stopped"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Night-Walker's Boots",
+          "slot": "feet",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 8,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 35
+          },
+          "armor_value": 144,
+          "required_level": 60,
+          "sell_price": 16022,
+          "identity": "healer",
+          "icon_id": "gear_inv_boots_05"
+        },
+        {
+          "name": "Night-Walker's Sabatons",
+          "slot": "feet",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9
+          },
+          "secondary_stats": {
+            "attack_power": 25,
+            "crit_chance_physical": 9
+          },
+          "armor_value": 346,
+          "required_level": 60,
+          "sell_price": 16022,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_boots_wolf"
+        },
+        {
+          "name": "Night-Walker's Robe",
+          "slot": "chest",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "spell_power": 39,
+            "spell_hit_rating": 15
+          },
+          "armor_value": 104,
+          "required_level": 60,
+          "sell_price": 24649,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_chest_cloth_30"
+        }
+      ],
+      "gear_reward_gear_level": 83,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sot_nobody_told_the_watch",
+      "title": "Nobody Told the Watch",
+      "giver_npc_id": "sot_mayor",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've had a dreadful thought, and it's kept me up. I've got the whole town in bed with a candle on the sill, and it all looks so pretty. And there's still a light moving out there on the Ropewalk. It's the watchmen. We never told them! They were given an order, and it was sealed, and it said that they weren't to talk to anybody or to take another order from anybody but him. So they haven't. They're out there now, guarding an empty building from people who all know that it's empty. They've not slept in days, and there isn't one watchman of the lot who could tell a friend from a thief any more, they go for anybody who comes near. Edvard went out there and he shouted to them, and they said that he sounded like the Harborlord, but that the Harborlord would never let the lamps go down. I don't want any of them hurt more than they've got to be. Knock them off their feet, and take their whistles away. They can't go on being on duty if they haven't got a whistle.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Lamplight Watchman",
+          "count": 7,
+          "zone": "sotviken"
+        },
+        {
+          "type": "fetch",
+          "target": "sotq_whistle",
+          "count": 6
+        }
+      ],
+      "accept_text": "They're good boys. Do try to get them somewhere soft.",
+      "turn_in_text": "They're all in Magda's back room. She's put them in a row with blankets on. One of them woke up and he asked me who was minding the light, and I told him that everybody was. He went straight off again.\n\n(She's got the whistles in a bowl on her desk. She keeps turning one over.)\n\nThey only wanted somebody to say that they could stop.\n\nThat's what I've been thinking about, up at the top of the hill. We've given all of those boys a blanket and some soup. And there's one more of them, who's been on watch since he was seven years old, and he's sitting in his house with the door shut. There's nobody been to tell *him*.",
+      "next_quest_id": "sot_ten_paces",
+      "requires_quests": [
+        "sot_in_the_window"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Watch-Reliever's Spear",
+          "slot": "main_hand",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 38,
+            "stamina": 23
+          },
+          "secondary_stats": {
+            "attack_power": 55,
+            "crit_chance_physical": 16
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 30811,
+          "identity": "strength",
+          "icon_id": "gear_inv_spear_06",
+          "weapon_damage_min": 145,
+          "weapon_damage_max": 197,
+          "attack_speed": 3.5,
+          "block_value": 0
+        },
+        {
+          "name": "Watch-Reliever's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 12,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "attack_power": 37
+          },
+          "armor_value": 176,
+          "required_level": 60,
+          "sell_price": 19719,
+          "identity": "feral",
+          "icon_id": "gear_inv_shoulder_02"
+        },
+        {
+          "name": "Watch-Reliever's Gloves",
+          "slot": "hands",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "holy_spell_power": 38
+          },
+          "armor_value": 72,
+          "required_level": 60,
+          "sell_price": 16022,
+          "identity": "holy",
+          "icon_id": "gear_inv_gauntlets_26"
+        }
+      ],
+      "gear_reward_gear_level": 83,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sot_ten_paces",
+      "title": "Ten Paces",
+      "giver_npc_id": "sot_mayor",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I went and knocked. It took him an hour to come to the door. I said, 'Edvard, what do you want?' and I don't believe that anybody's ever asked him that. He had to think about it. He said that he'd like to go and stand where the lamp was. It's on the middle stair, on Weavers' Street. He's walked the entire town every evening for sixty years, and he goes down the one side of that stair, and he comes back up the other, and there's a bit in the middle that he's never set foot on. He got as far as the corner today. He's sent me back with this. It's a candle, he made it himself, it's a very odd shape. He says that he can't, and he says would you do it for him. He doesn't want it put where the old one was. He wants it ten paces on. That's how far she'd got. And then come and tell him what's there. He's never known. He's always thought that it must be something terrible.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "sotviken",
+          "label": "Leave Edvard's candle ten paces past the lamp on the middle stair",
+          "spots": [
+            {
+              "x": 98,
+              "y": 122,
+              "text": "You can see where the old lamp used to hang. There's a newer one there now, with a good strong bracket, and it's been polished so often that the street number's worn off.\n\nYou start to count. A child's paces aren't very long, not even a giant's.\n\nYou get to ten, and you stop.\n\nThere's no hole. There isn't a mark on the stones, or a scratch on the wall. It's a step like the one above it. There's a doorway, and there's a boot scraper, and somebody's cat's looking at you.\n\nYou put the candle down, and it leans, and it catches.\n\nThere's a low wall on the one side, and you can see right over it from here. You can't from the step before, and you can't from the next one down. There's the whole of the bay, and there's the cloud, and it goes out and out. With the lamp behind you out, a person who was nine years old would've been able to see every star that there is.\n\nIt doesn't tell you what happened to her. There's nobody who'll ever be able to tell him that.\n\nIt does tell you what she'd stopped to look at.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "He's round the corner. He'll not come out, but he's there.",
+      "turn_in_text": "She'd have been *looking*?\n\n(It isn't Augusta who says that. He's come round the corner. He's a very big man, and he's got his hat in both hands.)\n\nI thought that she'd been afraid. I've lain there every night, and I've thought about how afraid she must have been.\n\n(He goes down the stair. He goes down the middle of it. He counts them under his breath, and he stops at ten, and he bends right down, until his head's at about the height that a child's would be. He stays there for a long time.)\n\nOh, Gunnel. Look at that.\n\n(Augusta's crying, and she's holding on to your sleeve. It's quite dark. Up and down the hill they're all in their doorways. There's somebody who starts it, and then it's the whole street, one house after another, all the way down to the quay.)\n\n\"Good night, Edvard.\"",
+      "next_quest_id": null,
+      "requires_quests": [
+        "sot_nobody_told_the_watch"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Ten-Pace Spaulders",
+          "slot": "shoulder",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 20
+          },
+          "secondary_stats": {
+            "nature_spell_power": 40,
+            "haste": 12
+          },
+          "armor_value": 282,
+          "required_level": 60,
+          "sell_price": 19719,
+          "identity": "storm",
+          "icon_id": "gear_inv_shoulder_21"
+        },
+        {
+          "name": "Ten-Pace Pauldrons",
+          "slot": "shoulder",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 27
+          },
+          "secondary_stats": {
+            "defense_rating": 15,
+            "dodge_rating": 9
+          },
+          "armor_value": 423,
+          "required_level": 60,
+          "sell_price": 19719,
+          "identity": "bulwark",
+          "icon_id": "gear_inv_shoulder_24"
+        },
+        {
+          "name": "Ten-Pace Cloak",
+          "slot": "back",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 28
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 13557,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_15"
+        }
+      ],
+      "gear_reward_gear_level": 83,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sot_worth_throwing",
+      "title": "Something Worth Throwing",
+      "giver_npc_id": "sot_thrower",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've taken the sling off. There wasn't ever anything wrong with it, I told you that. I just didn't want anybody to hand me something. I've got a dozen young ones turning up here every morning, the same as ever. They've been throwing at that ring since they could walk, and they're *good*, and now there's nobody who wants them to hit anything. They stand about. They don't know what their arms are *for*, any more. And I had an idea in the night. We lost the Kestrel, two winters back. She came in with her sails gone, and she went by the end of the pier as close as you are to me. There were nine aboard, with their hands out, and there wasn't one of us who thought to throw them a *line*. We'd got forty people on that quay who could've put a rope through a keyhole. I'll want some eyes, to splice the rope to. There's one in the shank of every hook. They're still loose out here on the Rock. Get them down for me, and bring me the eyes, and leave the points.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hunting Hook",
+          "count": 6,
+          "zone": "sotviken"
+        },
+        {
+          "type": "fetch",
+          "target": "sotq_eye",
+          "count": 5
+        }
+      ],
+      "accept_text": "It's the ring at the blunt end. You don't need the other one.",
+      "turn_in_text": "Give it here. Stand over there, by the ring. No, stand *in* it.\n\n(He splices it without looking. He gets up, and he rolls his shoulder, and it cracks like a branch. He looks at you for a moment along his arm. You've stood here before, and you know what's supposed to happen next.\n\nThe line comes over in a long, slow curve, and the loop of it drops down over your head and your elbows as softly as a shawl.)\n\nThat's got you.\n\n(There's a dozen young giants behind him, and they've all got their mouths open. Then every one of them wants a go.)\n\nI never missed, you know. I always said that as if it was the best thing about me.\n\nIt might be. It might turn out that it is.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "sot_threw_the_ninth",
+        "sot_in_the_window"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Line-Thrower's Hood",
+          "slot": "head",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 15,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 43
+          },
+          "armor_value": 88,
+          "required_level": 60,
+          "sell_price": 19719,
+          "identity": "void",
+          "icon_id": "gear_inv_helmet_21"
+        },
+        {
+          "name": "Line-Thrower's Girdle",
+          "slot": "waist",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 13,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "attack_power": 25
+          },
+          "armor_value": 230,
+          "required_level": 60,
+          "sell_price": 13557,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_belt_29"
+        },
+        {
+          "name": "Line-Thrower's Belt",
+          "slot": "waist",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 12,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 30
+          },
+          "armor_value": 144,
+          "required_level": 60,
+          "sell_price": 13557,
+          "identity": "strength",
+          "icon_id": "gear_inv_belt_21"
+        }
+      ],
+      "gear_reward_gear_level": 83,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sot_the_gold_sheet",
+      "title": "The Gold One's Gone",
+      "giver_npc_id": "sot_tent",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You remember that I'd a little one put by, and it was gold? Well, it's gone. I had it folded up in the bottom of the basket, and I went to have a look at it, the way you do, and there's just the shape of it left. I know who's had it. It's those gulls, there's a feather. They've been in here all week after the pegs, and they'd never have touched it if it was silver, they don't like how it hums. But they liked that one. I followed them a bit, and there's a great crowd of them on the far side of the Fields, all screaming their heads off, and they wouldn't let me by. They've got something in there. I don't want it for a sail. You couldn't have made a hat out of it. It was only that it was the one good dream that she'd had all year, and I was keeping it for her. Would you go and see? Clear a way through that flock, and have a look over by the old frames. If it's all been torn up, then I'd rather that you told me it wasn't there.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Harvest Gull",
+          "count": 7,
+          "zone": "sotviken"
+        },
+        {
+          "type": "steps",
+          "zone": "sotviken",
+          "label": "Look behind the old frames on the Tenter Fields",
+          "spots": [
+            {
+              "x": 30,
+              "y": 203,
+              "text": "It's behind the last of the drying frames, out of the wind. It isn't torn. It's been tucked in, very carefully, all the way round.\n\nThere are three chicks. They're ordinary ones. They're gray, and they're the size of a fist, and they're as ugly as three old socks. They haven't got a speck of red on them anywhere. The big one that's sitting with them has a beak that glows like a coal, and she could take your arm off. She looks at you, and she doesn't move.\n\nYou put your hand down on the edge of it. It's still warm. It's going in, and it's going out, and it's as slow and as easy as somebody who's fast asleep on a Sunday.\n\nAll three of the chicks are breathing along with it.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "It'll be warm. That's how you'll know it.",
+      "turn_in_text": "It's in a *nest*?\n\n(You tell her about the socks.)\n\nAnd they were gray? All three of them were gray? They haven't had a gray one hatch out in this town since before I was born! They come out red. They come out *hungry*.\n\nWell, I'm not having that back. You can't go round taking the blankets off people.\n\nI've been thinking that I was looking after it. I had it in the bottom of a basket, with the lid on, and I was so careful. And they've gone and used it for what it's for.\n\nShe'd like that. I think that's what it was about, you know, the dream. It was somebody little, who was keeping warm.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "sot_sailcloth",
+        "sot_old_fatwing"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Gold-Sheet Waistguard",
+          "slot": "waist",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 10,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 28
+          },
+          "armor_value": 346,
+          "required_level": 60,
+          "sell_price": 13557,
+          "identity": "crusader",
+          "icon_id": "gear_inv_belt_27"
+        },
+        {
+          "name": "Gold-Sheet Staff",
+          "slot": "main_hand",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 35
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 96
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 30811,
+          "identity": "shadow",
+          "icon_id": "gear_inv_staff_18",
+          "weapon_damage_min": 59,
+          "weapon_damage_max": 80,
+          "attack_speed": 3.0,
+          "block_value": 0
+        },
+        {
+          "name": "Gold-Sheet Slippers",
+          "slot": "feet",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 27,
+            "crit_chance_spell": 11
+          },
+          "armor_value": 72,
+          "required_level": 60,
+          "sell_price": 16022,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_boots_wolf"
+        }
+      ],
+      "gear_reward_gear_level": 83,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sot_a_fair_trade",
+      "title": "What's It Going For?",
+      "giver_npc_id": "sot_goblin",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I'm gonna level with you. I been in this business for thirty years, and I never saw a market like it. I got four hundred pounds of tallow in a crate. I brought it up as *ballast*! I was gonna throw it off the side! And last night there's nine thousand customers with their hands out. You know what that's worth? I sat up and I did the numbers. I could buy Ratchet. I could buy it, and I could knock it down, and I could build a bigger one! And then that kid with the lamp pole comes by. She says, 'Rizzek, does it hurt anybody, where yours comes from?' And I'm standing there with a pencil. Nobody ever asked me that about a product before. I said that it's only what's left over from the butcher's, kid. And she *hugged* me. I got soot on my good vest. So the crate's down there on the quay, and I ain't put a price on it. I can't look. You go down and open it up, and you see what happens, and then tell that sweeper that he's got a supplier.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "sotviken",
+          "label": "Open Rizzek's crate on the quay at Lysby",
+          "spots": [
+            {
+              "x": 164,
+              "y": 152,
+              "text": "You get the lid off with a boat hook, and it smells like a kitchen on a Monday.\n\nThey don't rush it. You'd thought that they'd rush it. They come down the stairs and they make a line, and every one of them takes a lump about as big as a thumb. There's a giant who has to use the tips of two fingers. They all say thank you to the crate.\n\nThere's a tin on the ground next to it that wasn't there before. Somebody's scratched the whale off the label. A child puts a button in it. The woman behind her puts in a silver spoon, and there's a man who thinks for a while, and he takes the pin off his collar.\n\nIt's nearly full by the time the crate's empty. There isn't one thing in there that you could sell.\n\nThere's a goblin behind the third bollard. He's blowing his nose.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "If anybody asks, then it's fallen off a boat.",
+      "turn_in_text": "That's the real stuff! That's *beef*, that is! You could read a book by that!\n\nAnd there's more? He says that he can bring it up every month? What does he want for it?\n\n(You give him the tin. There's a bit of paper that's been stuck down the side, and it's in very small handwriting, with a lot of crossings out. There'd been a number, and it'd been a big one. There'd been a smaller one under that. What's left says, 'THE TIN'S FINE. SAME AGAIN NEXT MONTH. DON'T TELL ANYBODY IN RATCHET.')\n\nI'll put him down for a chair. We've got them all out on the steps now, in the evenings. There's one next to mine.\n\nHe'll need a cushion, won't he? He's only little.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "sot_sweep",
+      "requires_quests": [
+        "sot_nine_thousand_wicks"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Tallow-Trader's Breeches",
+          "slot": "legs",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 14
+          },
+          "secondary_stats": {
+            "attack_power": 37,
+            "hit_rating": 14
+          },
+          "armor_value": 208,
+          "required_level": 60,
+          "sell_price": 24649,
+          "identity": "assassin",
+          "icon_id": "gear_inv_pants_07"
+        },
+        {
+          "name": "Tallow-Trader's Pendant",
+          "slot": "neck",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 27,
+            "hit_rating": 7
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 14789,
+          "identity": "physical",
+          "icon_id": "gear_inv_jewelry_necklace_10"
+        },
+        {
+          "name": "Tallow-Trader's Legguards",
+          "slot": "legs",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 13
+          },
+          "secondary_stats": {
+            "attack_power": 36,
+            "crit_chance_physical": 13
+          },
+          "armor_value": 333,
+          "required_level": 60,
+          "sell_price": 24649,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_pants_14"
+        }
+      ],
+      "gear_reward_gear_level": 83,
+      "gear_reward_rarity": "uncommon"
     }
   ]
 }

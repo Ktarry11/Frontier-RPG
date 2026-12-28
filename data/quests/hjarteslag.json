@@ -620,11 +620,12 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 15,
+            "intellect": 14,
             "stamina": 10
           },
           "secondary_stats": {
-            "shadow_spell_power": 43
+            "spell_power": 30,
+            "crit_chance_spell": 8
           },
           "armor_value": 88,
           "required_level": 60,

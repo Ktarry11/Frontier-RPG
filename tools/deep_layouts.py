@@ -667,7 +667,7 @@ def _all():
     import importlib
     from world.homebrew_zones import ZONES
     for z in ZONES.values():
-        if z["deeps"] and "thunvald" in str(z["backgrounds"]) + "".join(open(ROOT / f"tools/{m}.py").read(3000) for m in z["open"].values()):
+        if z["deeps"] and "thunvald" in str(z["backgrounds"]) + "".join((ROOT / f"tools/{m}.py").read_text(encoding="utf-8")[:3000] for m in z["open"].values()):
             yield importlib.import_module("tools." + z["deeps"])
 
 
