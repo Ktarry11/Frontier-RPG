@@ -1,12 +1,12 @@
 # Legionnaire art prompts (asked for on 28 Dec 2026)
 
-**LG1 to LG7 are painted and in the game (28 Dec 2026).** `tools/slice_legionnaire_art.py` cuts them by the ids under each prompt. The first take on the class icon, the helmet, is the one in use.
+**LG1 to LG8 are painted and in the game (28 Dec 2026).** `tools/slice_legionnaire_art.py` cuts them by the ids under each prompt. The first take on the class icon, the helmet, is the one in use.
 
 - **LG1 to LG4:** 144 icons, 36 a sheet. All 54 skills, all 78 talents that don't teach a skill, two takes on the class icon, the class book and its three trinkets, and six status pictures.
 - **LG5:** the two armor sets, fourteen pieces.
 - **LG6:** the stamp in the spellbook.
 - **LG7:** the helmet in the Constellation.
-- **LG8:** the background behind his talents (not painted yet).
+- **LG8:** the background behind his talents (painted; `assets/ui/backgrounds/class_legion.jpg`).
 
 **Pictures to attach:** LG1 to LG4 take "Reference icons", LG5 takes "Reference armor", and LG6 and LG7 say theirs under the prompt. 
 
