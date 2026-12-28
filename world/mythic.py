@@ -424,6 +424,12 @@ WINGS = {
     'Under the Dropped Stitch': dict(zone='Under the Dropped Stitch: The Wool Basket', art=('undercity/props/uc_floor_grate', 'cave_entrances/ent_door_engine_hatch'), how='hole',
         shut="There's a hole in the floor that's been darned. It's very neat. There's a thread as thick as your arm going in at the one side, and it's pulled tight.",
         opened="The darning's come undone, all in one go, and there's a loop of gray wool lying out across the floor. It moves a bit when you look at it."),
+    'The Long Store': dict(zone='The Long Store: The Tin Room', art=('dungeon_props/gothic_gate', 'cave_entrances/ent_exit_tower_door'), how='door',
+        shut="There's a door here, between the racks, and it's been painted red all over. It smells of paste. There's a whale on it. She's got her eyes shut, and she's got a lovely smile.",
+        opened="The red door's open, and there's a drift of labels come out across the floor. They're all smiling. You can hear a brush going."),
+    'The Drumhold': dict(zone='The Drumhold: The Pipe Loft', art=('dungeon_props/gothic_gate', 'cave_entrances/ent_exit_tower_door'), how='door',
+        shut="There's a little low door behind the altar, and it's been nailed up, with a great many more nails than you'd need. If you put your ear on it, there's a very quiet tune.",
+        opened="All of the nails are lying on the floor, in a row. The door's open a crack, and there's a draft coming out of it, and the draft's in tune."),
 }
 WING_ZONES = {w["zone"]: run for run, w in WINGS.items()}
 

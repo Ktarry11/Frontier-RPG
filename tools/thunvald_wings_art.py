@@ -34,6 +34,9 @@ ROWS = {
     "tw_dream_bee": ("th_alp_bee", PINK, .20, 1.05, True), "tw_haycock": ("th_stook", SUN, .15, 1.05, True), "tw_field_bull": ("th_boss_skycow", GINGER, .10, 1.0, True), "tw_counted_sheep": ("sk_cloud_sheep", NIGHT, .15, 1.10, True), "tw_summer": ("th_boss_haydevil", SUN, .10, 1.0, True),
     "tw_break_warden": ("th_hut_warden", NIGHT, .30, 1.10, True), "tw_smudge": ("th_flue_soot", INK, .15, 1.10, True), "tw_drawn_goat": ("th_ledge_goat", CHALK, .0, .92, True), "tw_kept_one": ("th_boss_warden", OLIVE, .20, 1.12, True), "tw_finished_drawing": ("th_boss_view", PAINT, .15, 1.12, True),
     "tw_loose_end": ("th_loose_thread", RED, .10, 1.08, True), "tw_needle": ("th_loose_sword", SILVER, .05, 1.15, True), "tw_wool_moth": ("th_snow_moth", PINK, .15, 1.08, True), "tw_wool_cat": ("th_boss_barncat", GINGER, .10, 1.20, True), "tw_wool_ball": ("th_boss_wheel", WOOL, .10, 1.12, True),
+    # and the far north's
+    "tw_open_tin": ("th_loose_buckler", RED, .10, 1.25, True), "tw_labels": ("cs_bookswarm", RED, .10, 1.10, True), "tw_packer": ("th_store_hand", LINEN, .20, 1.10, True), "tw_label_painter": ("th_carver", PINK, .60, 1.05, True), "tw_label_whale": ("sk_last_whale_rare", PINK, .15, 1.15, True),
+    "tw_low_note": ("th_mutter", INDIGO, .10, 1.05, True), "tw_high_note": ("th_lost_word", SUN, .10, 1.15, True), "tw_bellows_man": ("th_shift_hauler", OAK, .20, 1.05, True), "tw_organist": ("th_skald", VIOLET, .60, 1.05, True), "tw_lullaby": ("dn_choir_boss", LILAC, .10, 1.15, True),
 }
 
 

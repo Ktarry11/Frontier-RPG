@@ -90,6 +90,7 @@ ZONE_NEEDS_RAID = {z: _THUNVALD for z in (
     "The Night Hall: The Outside of the Door", "The Long Barrow: The First Grave", "The Long Feast: Under the Table", "The Rain-Wives' Hall: The Bowls",
     "The Losers' Hall: The Winners' Room", "Behind the Face: The Back of His Mind", "The Jar House: Inside the Big One", "The Sunk Muster: The Kit Store",
     "The Linkworks: The Pattern Floor", "The Unlit: What It's Dreaming About", "The Last Hut: The Wardens' Room", "Under the Dropped Stitch: The Wool Basket",
+    "The Long Store: The Tin Room", "The Drumhold: The Pipe Loft",
 )}
 #: what each of the ways in looks like until then
 _RAID_REFUSALS = {

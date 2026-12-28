@@ -51,6 +51,7 @@ from tools import mythic_wings_data_24 as DD24  # noqa: E402  (and Thunvald's, t
 from tools import mythic_wings_data_25 as DD25  # noqa: E402  (and the old road and the capital's)
 from tools import mythic_wings_data_26 as DD26  # noqa: E402  (and the five behind the North Door)
 from tools import mythic_wings_data_27 as DD27  # noqa: E402  (and the four far countries')
+from tools import mythic_wings_data_28 as DD28  # noqa: E402  (and the far north's)
 BOSSES.update(DD2.BOSSES)
 BOSSES.update(DD3.BOSSES)
 BOSSES.update(DD4.BOSSES)
@@ -74,7 +75,7 @@ BOSSES.update(DD21.BOSSES)
 BOSSES.update(DD22.BOSSES)
 BOSSES.update(DD23.BOSSES)
 BOSSES.update(DD24.BOSSES)
-for _dd in (DD25, DD26, DD27):
+for _dd in (DD25, DD26, DD27, DD28):
     BOSSES.update(_dd.BOSSES)
 TRASH_ROWS = {
     "Crust-Walker": (B, "sg_slag_crawler", (L,), "Hot Claw", "fire", "Cracks Open", "dot"),
@@ -132,7 +133,7 @@ TRASH_ROWS.update(DD21.TRASH_ROWS)
 TRASH_ROWS.update(DD22.TRASH_ROWS)
 TRASH_ROWS.update(DD23.TRASH_ROWS)
 TRASH_ROWS.update(DD24.TRASH_ROWS)
-for _dd in (DD25, DD26, DD27):
+for _dd in (DD25, DD26, DD27, DD28):
     TRASH_ROWS.update(_dd.TRASH_ROWS)
 TRASH = {f: {n: (r[0], r[1]) for n, r in TRASH_ROWS.items() if f in r[2]} for f in D.FLOORS}
 TRASH_KITS = {n: (r[3], r[4], r[5], r[6]) for n, r in TRASH_ROWS.items()}
@@ -247,5 +248,6 @@ for _mine, _theirs in ((LOOT, DD2.LOOT), (TRINKETS, DD2.TRINKETS), (LORE, DD2.LO
                       (LOOT, DD24.LOOT), (TRINKETS, DD24.TRINKETS), (LORE, DD24.LORE), (BOSS_LORE, DD24.BOSS_LORE),
                       (LOOT, DD25.LOOT), (TRINKETS, DD25.TRINKETS), (LORE, DD25.LORE), (BOSS_LORE, DD25.BOSS_LORE),
                       (LOOT, DD26.LOOT), (TRINKETS, DD26.TRINKETS), (LORE, DD26.LORE), (BOSS_LORE, DD26.BOSS_LORE),
-                      (LOOT, DD27.LOOT), (TRINKETS, DD27.TRINKETS), (LORE, DD27.LORE), (BOSS_LORE, DD27.BOSS_LORE)):
+                      (LOOT, DD27.LOOT), (TRINKETS, DD27.TRINKETS), (LORE, DD27.LORE), (BOSS_LORE, DD27.BOSS_LORE),
+                      (LOOT, DD28.LOOT), (TRINKETS, DD28.TRINKETS), (LORE, DD28.LORE), (BOSS_LORE, DD28.BOSS_LORE)):
     _mine.update(_theirs)

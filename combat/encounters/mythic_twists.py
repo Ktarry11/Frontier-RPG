@@ -955,6 +955,19 @@ TWISTS = {
     "The Cloud They Caught by Mistake": _slow("Lost in the Middle of It", dispel="magic", school="frost", first=4),
     "The Cow Who Rather Liked It": _hold("Sat On", school="physical", first=4),
     "The Unpicker": _doom("Found Your Loose Thread", dispel="curse", school="shadow", first=4),
+    # ---------------------------------------------------------------- and the far north (28 Dec 2026)
+    "Thrumglass, the Jar That Still Beats": _spread("Splinters in Everybody", dispel="bleed", first=5),
+    "Old Hoister, the Crane That Walks": _row("Swings Round With the Load On", first=5),
+    "Hakonar, Keeper of the Red Book": _steal("Puts It in the Red Column", first=4),
+    "The Milewyrm": _slow("Tar Up to the Knees", dispel="magic", school="nature", first=4),
+    "Harborlord Edvard": _spread("Lamp Oil on Your Sleeves", dispel="magic", school="fire", first=4),
+    "Himmelhval, As She Was Painted": _reflect("Wet Varnish", first=4),
+    "Voltgrim, Warden of the Coils": _spread("Static in Your Buckles", dispel="magic", school="nature", first=4),
+    "The Twin Strokes": _hold("Between the Hammer and the Other Hammer", school="physical", first=5),
+    "The Tempest in Irons": _stack("Hair Standing On End", school="nature", dispel="magic", first=4),
+    "Isgerd Red-Hand": _steal("Has the Knife Off You", first=4),
+    "Toralf, Master of the Drum": _slow("Counting Under Your Breath", dispel="magic", school="nature", first=4),
+    "The Silence Between Beats": _hold("Afraid to Breathe", school="shadow", first=4),
 }
 
 

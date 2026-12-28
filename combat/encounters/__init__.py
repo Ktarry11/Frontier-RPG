@@ -143,7 +143,7 @@ def _load():
     from combat.encounters import arrebol  # noqa: F401  (the Long Evening, the Wedding Cut and the Dark Shift)
     from combat.encounters import mythic_wings_23  # noqa: F401  (and the Long Evening's)
     from combat.encounters import mythic_wings_24  # noqa: F401  (and Thunvald's, the sea road and the farm road)
-    from combat.encounters import mythic_wings_25, mythic_wings_26, mythic_wings_27  # noqa: F401  (and the rest of Thunvald's)
+    from combat.encounters import mythic_wings_25, mythic_wings_26, mythic_wings_27, mythic_wings_28  # noqa: F401  (and the rest of Thunvald's)
     from combat.encounters import mythic_wings_22  # noqa: F401  (and the Warmworks')
     from combat.encounters import mythic_wings_21  # noqa: F401  (and the Well of Embers')
     from combat.encounters import bone_country  # noqa: F401  (the Long Bone, the Ear and the Knuckle)
