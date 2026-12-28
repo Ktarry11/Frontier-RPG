@@ -11,7 +11,7 @@ You come in by a door that a ship could use, and it takes a minute before you un
 | Map | Stenhald, 264x284 (`tools/handbuilt_home_stenhald.py`) |
 | Subzones | The Long Fire, the High Seat, the Seaward Bench, the Barley Bench, the Elder Bench, the Weapon Wall, the Small Table, and outside: the Sledge Yard, the Woodpile, the Roof-Slide, the Midden, the Ash Heap |
 | Ways in | Vidmark by the west door, Kvernfoss by the east door, Haugland by the south door |
-| Way on | The North Door. It hasn't been opened since the Queen's father's time, and they're oiling the hinges (step 2) |
+| Way on | The North Door, behind the High Seat and to the right. It hadn't been opened since the Queen's father's time. It goes to Regndal, and that's the way to the rest of step 2 |
 | Dungeon | The Long Feast: a dinner that never finished, and nobody can get up until the king's carved |
 | Bosses | Thora, Who Turns the Spit; the Boar, Third Helping; Ketil and Kol, Who Haven't Let Go; the Skald With One More Verse; King Eystein, Who Said He'd Carve; on heroic, the Boar, the Next Morning |
 | Caves | The Chimney Stair (What Lives on the Smoke); Under the Boards (What Takes the Spoons) |

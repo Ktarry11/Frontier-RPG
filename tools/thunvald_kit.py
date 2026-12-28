@@ -107,3 +107,42 @@ def hearth(**over):
 
 
 HEARTH_TREES = {"big": [_T("ps_snow_pines", 12)], "mid": [_T("ps_snow_pines", 9)], "small": [_T("ps_snow_pines", 6)], "woods": [_T("ps_snow_pines", 14), _T("ps_snow_pines", 12)]}
+
+
+def jungle(**over):
+    """Regndal: leaves, moss, black mud, and green water, and it's raining on all of it."""
+    s = dict(forest_floor=g("root_moss", 1.20, .95, (.88, 1.06, .90)), forest_grass=g("jungle_floor", 1.42, .85), fern_floor=("feralas/ground/fe_swordfern.png", .92, .85), root_earth=("feralas/ground/fe_loam_roots.png", 1.10, .75), needle_mulch=g("jungle_floor", 1.24, .8), bluebell=("feralas/ground/fe_moss_stones.png", 1.08, .9), road_centre=g("rutted_path", .98, .78), road_edge=("feralas/ground/fe_loam_roots.png", .80, .7),
+             lake_shallow=("feralas/ground/fe_reed_water.png", 1.18, .85), lake_deep=("feralas/ground/fe_river_deep.png", .96, .85), stream_bed=g("river_stones", .8), lake_mud=g("peat_bog", .92), beach=g("river_stones", .92), wet_sand=g("peat_bog", .84),
+             rocky_ground=g("root_moss", .84), canopy=g("jungle_floor", .60), cliff_a=("feralas/ground/fe_moss_stones.png", .98, .85), cliff_b=g("scree", .84, .8, (.90, 1.0, .92)))
+    s.update(over)
+    return K.sheet(**s)
+
+
+JUNGLE_TREES = {"big": [_T("fe_vine_giant", 14), _T("stv_tree_buttress", 11), _T("stv_tree_vined", 12), _T("fe_moss_curtain_tree", 12)], "mid": [_T("stv_tree_cluster", 9), _T("stv_tree_fern", 7), _T("fe_tree_fern", 7)], "small": [_T("stv_elephant_ear", 4), _T("stv_fern_clump", 3), _T("stv_ginger_flower", 3), _T("stv_bromeliad", 2)], "woods": [_T("fe_vine_giant", 15), _T("stv_tree_vined", 13), _T("stv_tree_buttress", 13), _T("stv_tree_cluster", 11)]}
+JUNGLE_CLUTTER = [(0.020, 18, "stv_fern_clump", 2, K.where("stv_fern_clump")), (0.008, 27, "stv_elephant_ear", 3, K.where("stv_elephant_ear")), (0.003, 30, "stv_ginger_flower", 2, K.where("stv_ginger_flower"))]
+
+
+def lake(**over):
+    """Holmgang: short grass, clean sand, and water that you can see right down through."""
+    s = dict(forest_floor=g("silver_grass", 1.16, .95, (.96, 1.06, .92)), forest_grass=g("flower_turf", 1.18, .95), fern_floor=g("clover", 1.06, .9), root_earth=g("pine_needles", 1.10, .8), needle_mulch=g("pine_needles", 1.02, .8), bluebell=g("flower_turf", 1.24), road_centre=g("rutted_path", 1.14, .7), road_edge=g("pebble_beach", 1.10, .7),
+             lake_shallow=("feralas/ground/fe_sea_shallow.png", 1.14, .80, (.92, 1.02, 1.06)), lake_deep=("feralas/ground/fe_sea_mid.png", 1.26, .85, (.84, 1.0, 1.10)), stream_bed=g("pebble_beach", 1.1), lake_mud=g("pebble_beach", 1.0), beach=g("pebble_beach", 1.24, .7), wet_sand=g("pebble_beach", .98, .7),
+             rocky_ground=g("river_stones", 1.10, .8), canopy=g("pine_needles", .56, .9, (.90, 1.0, 1.04)), cliff_a=g("basalt", 1.70, .8, (1.0, 1.02, 1.06)), cliff_b=g("scree", 1.06, .8))
+    s.update(over)
+    return K.sheet(**s)
+
+
+LAKE_TREES = {"big": [_T("mg_silver_birch", 12), _T("fe_sitka_spruce", 13), _T("mg_pine", 11)], "mid": [_T("mg_silver_birch", 9), _T("mg_pine", 8)], "small": [_T("ps_reed_clump", 3), _T("asp_ferns", 2), _T("mg_pine", 5)], "woods": [_T("fe_sitka_spruce", 14), _T("mg_pine", 12), _T("mg_silver_birch", 13)]}
+LAKE_CLUTTER = [(0.010, 18, "asp_grass_tussock", 2, K.where("asp_grass_tussock")), (0.004, 27, "ps_reed_clump", 2, K.where("ps_reed_clump"))]
+
+
+def dunes(**over):
+    """Stenmel: white sand, and every grain of it was somebody."""
+    s = dict(forest_floor=g("marble_sand", 1.52, .5, (1.02, 1.0, .97)), forest_grass=g("carved_sand", 1.62, .4, (1.02, 1.0, .97)), fern_floor=g("marble_sand", 1.44, .5), root_earth=g("marble_sand", 1.38, .55), needle_mulch=g("marble_sand", 1.46, .45), bluebell=g("marble_sand", 1.56, .5), road_centre=g("block_wall", 1.70, .40, (1.03, 1.0, .95)), road_edge=g("marble_sand", 1.34, .55),
+             lake_shallow=("feralas/ground/fe_sea_shallow.png", 1.20, .85), lake_deep=("feralas/ground/fe_sea_mid.png", 1.24, .85), stream_bed=g("marble_sand", 1.0, .5), lake_mud=g("carved_sand", .92, .6), beach=g("marble_sand", 1.5, .5), wet_sand=g("marble_sand", 1.1, .6),
+             rocky_ground=g("scree", 1.56, .4), canopy=g("marble_sand", .82, .5), cliff_a=g("block_wall", 1.80, .4, (1.03, 1.0, .94)), cliff_b=g("scree", 1.60, .4, (1.03, 1.0, .95)))
+    s.update(over)
+    return K.sheet(**s)
+
+
+DUNE_TREES = {"big": [_T("th_worn_statue", 9)], "mid": [_T("th_worn_statue", 6), _T("ent_side_standing_stones_a", 5)], "small": [_T("asp_grass_tussock", 2)], "woods": [_T("stv_palm_young", 7), _T("stv_screw_pine", 8)]}
+DUNE_CLUTTER = [(0.002, 18, "asp_grass_tussock", 2, K.where("asp_grass_tussock"))]

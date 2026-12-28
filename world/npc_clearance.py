@@ -87,7 +87,7 @@ def remove_landmarks(tilemap, doomed):
             for x in range(lm["anchor_x"], lm["anchor_x"] + lm["width_tiles"]):
                 if not (0 <= x < tilemap.width and 0 <= y < tilemap.height):
                     continue
-                if tilemap.collision_layer[y][x] == "landmark" and not any(over(k, x, y) for k in keep):
+                if tilemap.collision_layer[y][x] == "landmark" and not any(over(k, x, y) for k in keep if not k.get("exit_frame")):     # a frame is drawn, and never solid
                     tilemap.collision_layer[y][x] = None
     landmarks[:] = keep
     return len(doomed)

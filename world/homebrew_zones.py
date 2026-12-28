@@ -197,6 +197,11 @@ ZONES = {
         open={"Stenhald": "handbuilt_home_stenhald"}, deeps="handbuilt_home_stenhald_deeps", dungeon=("The Long Feast",),
         doors=[("Haugland", (146, 16), (146, 20), "cave_entrances/ent_gate_standing_stones", (9, 8), "Stenhald", (132, 264)), ("Vidmark", (227, 110), (227, 114), "cave_entrances/ent_gate_standing_stones", (9, 8), "Stenhald", (16, 152)), ("Kvernfoss", (44, 12), (44, 16), "cave_entrances/ent_gate_standing_stones", (9, 8), "Stenhald", (247, 152))], biome="mythical_forest",
         backgrounds={"Stenhald": "th_longfire", "The High Seat": "th_highseat", "The Sledge Yard": "th_sledgeyard", "The Woodpile": "th_woodpile", "The Roof-Slide": "th_roofslide", "The Midden": "th_midden", "The Ash Heap": "th_ashheap", "The Long Feast": "th_feast", "The Chimney Stair": "th_chimney", "Under the Boards": "th_boards"}, effects="STENHALD"),
+    # a rainforest with a town hung up in it on ropes, and at the deep end the rain's coming up (docs/regndal_brief.md; 60)
+    "Regndal": dict(
+        open={"Regndal": "handbuilt_home_regndal"}, deeps="handbuilt_home_regndal_deeps", dungeon=("The Rain-Wives' Hall",),
+        doors=[("Stenhald", (158, 36), (158, 43), "cave_entrances/ent_th_north_door", (14, 13), "Regndal", (132, 238))], biome="mythical_forest",
+        backgrounds={"Regndal": "th_canopyfloor", "Hengeby": "th_ropetown", "The Rising": "th_deepgorge", "The Catching Nets": "th_deepgorge", "The Rain-Wives' Hall": "th_drownedtemple", "Where It Turns Round": "th_turnsround", "Inside Old Drip": "th_insidedrip", "The Croc Shallows": "th_shallows", "The Orchid Walk": "th_orchidwalk", "The Dry": "th_thedry"}, effects="REGNDAL"),
     # hills made out of evenings, one thin stripe of color for each (docs/arrebol_brief.md; off the Crownlands, 22-24, and open to anybody)
     "Arrebol": dict(
         open={"Arrebol": "handbuilt_home_arrebol"}, deeps="handbuilt_home_arrebol_deeps", dungeon=("The Long Evening",),

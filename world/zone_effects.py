@@ -681,6 +681,11 @@ STENHALD = {
     "weather": [{"layer": "atm_golden_motes", "strength": 0.22, "floor": 0.10, "tile": 14, "speed": (0, -2)}],
     "glows": {"strength": 0.9, "kinds": [(("lantern_post",), (255, 178, 88), 4.0, 0.44), (("th_cottage", "th_longhouse", "th_stump_house", "fire_pit", "th_smithy"), (255, 170, 84), 3.2, 0.36)]},
 }
+#: Regndal: it's always raining, and it's coming down through leaves (Thunvald, 27 Dec 2026)
+REGNDAL = {
+    "weather": [{"layer": "wx_rain_light", "strength": 0.20, "floor": 0.10, "tile": 14, "speed": (-14, 210)}, _fog("atm_waterfall_mist", 0.07, 0.30)],
+    "glows": {"strength": 0.9, "kinds": [(("street_lamp", "lantern_post"), (255, 184, 96), 4.4, 0.46), (("brazier", "sc_hearth"), (255, 160, 80), 4.0, 0.42), (("small_houses", "box_houses", "stilt_house", "th_cottage"), (255, 176, 90), 3.0, 0.30)]},
+}
 #: Barskog: three in the afternoon, and the snow coming straight down, and the windows (Thunvald, 27 Dec 2026)
 BARSKOG = {
     "shade": [{"layer": "shade_night", "strength": 0.34}, {"layer": "shade_cave_vignette", "strength": 0.12}],

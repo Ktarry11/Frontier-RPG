@@ -39,6 +39,7 @@ from world.zone_keys import zone_key                 # noqa: E402
 TOWNS = {
     "aurelion": "Aurelion",
     "stenhald": "Stenhald",
+    "regndal": "Regndal",
     "skarhavn": "Skarhavn",
     "vidmark": "Vidmark",
     "sunnavang": "Sunnavang",

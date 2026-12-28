@@ -3,6 +3,7 @@
   "mark": "frontier_mark",
   "heroic_only_chance": 0.2,
   "heroic_only": {
+    "Ragnfrid, Who's Still Waiting": "rgn_ring_out_of_the_gutter",
     "King Eystein, Who Said He'd Carve": "stn_never_sat_down",
     "King Skuli, Who's Got the Votes": "hgl_visiting_boots",
     "The Runner": "kvf_when",
@@ -6939,6 +6940,29 @@
       "never_drops": true,
       "set_id": "fq_binders_covenant"
     },
+    "rgn_ring_out_of_the_gutter": {
+      "name": "Cloak With a Gutter Round the Hood",
+      "slot": "back",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "spell_power": 36
+      },
+      "armor_value": 85,
+      "required_level": 60,
+      "sell_price": 12567,
+      "flavor_text": "It lets it out at the back, down a little tail. There's something stuck in it, and you can feel it with your thumb.",
+      "identity": "caster",
+      "icon_id": "gear_inv_misc_cape_20",
+      "heroic_only": "Ragnfrid, Who's Still Waiting",
+      "bound": true
+    },
     "stn_never_sat_down": {
       "name": "Legplates That Never Sat Down",
       "slot": "legs",
@@ -7079,7 +7103,7 @@
       "sell_price": 12567,
       "flavor_text": "It's cut a good deal too wide for one person. That was on purpose.",
       "identity": "tank_block",
-      "icon_id": "gear_inv_misc_cape_20",
+      "icon_id": "gear_inv_misc_cape_21",
       "heroic_only": "What He'd Rather You Didn't Know",
       "bound": true
     },
@@ -9376,7 +9400,7 @@
       "sell_price": 12567,
       "flavor_text": "The alpha's own pelt. The pack still follows whoever wears it, a little way.",
       "identity": "agility",
-      "icon_id": "gear_inv_misc_cape_21",
+      "icon_id": "gear_inv_misc_cape_22",
       "heroic_only": "Alpha Fenris",
       "bound": true
     },

@@ -23057,6 +23057,133 @@
           }
         }
       }
+    },
+    "Regndal": {
+      "name": "Regndal",
+      "open_zone": {
+        "name": "Regndal",
+        "creatures": {
+          "Moss-Coat Cat": 3,
+          "Puff-Throat Frog": 3,
+          "Strangler Vine": 2,
+          "Snake-Eating Bird": 2
+        }
+      },
+      "subzones": {
+        "Hengeby": {
+          "name": "Hengeby",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Wet Road": {
+          "name": "The Wet Road",
+          "creatures": {
+            "Moss-Coat Cat": 4,
+            "Puff-Throat Frog": 4,
+            "Strangler Vine": 2
+          }
+        },
+        "The Rising": {
+          "name": "The Rising",
+          "creatures": {
+            "Rain Going the Wrong Way": 6,
+            "Snake-Eating Bird": 2
+          }
+        },
+        "The Catching Nets": {
+          "name": "The Catching Nets",
+          "creatures": {
+            "Rain Going the Wrong Way": 5,
+            "Rain-Caller": 3
+          }
+        },
+        "The Rain-Wives' Hall": {
+          "name": "The Rain-Wives' Hall",
+          "creatures": {
+            "Rain-Caller": 6,
+            "Fern-Backed Croc": 2,
+            "Rain Going the Wrong Way": 2
+          }
+        },
+        "The Fern Stair": {
+          "name": "The Fern Stair",
+          "creatures": {
+            "Moss-Coat Cat": 4,
+            "Rain-Caller": 3,
+            "Strangler Vine": 2,
+            "The Cat That's Gone to Seed": 0
+          }
+        },
+        "The Dry": {
+          "name": "The Dry",
+          "safe": true,
+          "creatures": {}
+        },
+        "Old Drip": {
+          "name": "Old Drip",
+          "creatures": {
+            "Bough Ape": 5,
+            "Strangler Vine": 3,
+            "The Fig That Ate Its Tree": 0
+          }
+        },
+        "The Croc Shallows": {
+          "name": "The Croc Shallows",
+          "creatures": {
+            "Fern-Backed Croc": 5,
+            "Snake-Eating Bird": 3,
+            "Puff-Throat Frog": 2,
+            "The Hill That Went for a Drink": 0
+          }
+        },
+        "The Gutter": {
+          "name": "The Gutter",
+          "creatures": {
+            "Puff-Throat Frog": 5,
+            "Snake-Eating Bird": 2,
+            "Bough Ape": 2
+          }
+        },
+        "The Orchid Walk": {
+          "name": "The Orchid Walk",
+          "creatures": {
+            "Strangler Vine": 5,
+            "Snake-Eating Bird": 3,
+            "Moss-Coat Cat": 2
+          }
+        }
+      },
+      "caves": {
+        "The Rain-Wives' Hall": {
+          "name": "The Rain-Wives' Hall",
+          "creatures": {
+            "Choir Frog": 4,
+            "Drip That Got In": 4,
+            "Hall-Sister": 4,
+            "Root Through the Wall": 4,
+            "Everything Anybody Threw Away": 0,
+            "Ragnfrid, Who's Still Waiting": 0,
+            "The Croc Who Lies Across the Door": 0,
+            "The Frog Who Sings Bass": 0,
+            "The Orchid in the Font": 0,
+            "The Serpent on the Rain Stair": 0
+          }
+        },
+        "Where It Turns Round": {
+          "name": "Where It Turns Round",
+          "creatures": {
+            "Rain That's Stopped": 4,
+            "The Drop That Can't Decide": 0
+          }
+        },
+        "Inside Old Drip": {
+          "name": "Inside Old Drip",
+          "creatures": {
+            "Ladder Frog": 4,
+            "The Ape Who Throws It Back": 0
+          }
+        }
+      }
     }
   }
 }

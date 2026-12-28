@@ -57,7 +57,7 @@ The names are made up, and they're checked against everything in the game. No tw
 | 5 | **Barskog** | 1, old | Old boreal forest, birch and pine, dark by three in the afternoon | A tree's come down, and where the roots were there's daylight. |
 | 6 | **Haugland** | 1, old | Barrow country, green mounds with kings in them | The oldest graves are dug down so far that the coffins hang. |
 | | **Stenhald** | all | The capital, the Stone Hall, where the three roads meet | A window in the throne room floor |
-| 7 | **Regndal** | 2 | Rainforest and river gorges, always raining, always loud | It's raining upward out of the deepest gorge. |
+| 7 | **Regndal** | 2 | Rainforest and river gorges, always raining, always loud. The town's hung over the gorge on ropes. **Built.** | It's raining upward out of the deepest gorge. |
 | 8 | **Holmgang** | 2 | A lake of small islands, each one for a duel. Where you prove yourself. | The lake's bottom is a window. |
 | 9 | **Stenmel** | 2 | A white desert, and all of the sand used to be statues | A sand fall, like a waterfall, with no floor under it |
 | 10 | **Tordenvik** | 2 | A storm coast where they farm the lightning | The lightning's coming up. |
@@ -90,8 +90,9 @@ Kept up to date in the same commit as the work. "Built" means that its checks pa
 | Kvernfoss, with the Ninth Mill, Behind the Last Fall and the Old Race | Built (27 Dec) | `docs/kvernfoss_brief.md` |
 | Haugland, with the Long Barrow, the Hanging Graves and the Crowned Sett | Built (27 Dec) | `docs/haugland_brief.md` |
 | Stenhald, the capital, with the Long Feast, the Chimney Stair and Under the Boards. All three roads come in to it | Built (27 Dec) | `docs/stenhald_brief.md` |
+| Regndal, with the Rain-Wives' Hall, Where It Turns Round and Inside Old Drip. It's out of Stenhald's North Door | Built (27 Dec) | `docs/regndal_brief.md` |
 | Battle backgrounds for step 1 (32 of Kyle's paintings, and 25 that borrow one in another light) | Built (27 Dec) | `docs/thunvald_background_prompts.md`, `tools/thunvald_paintings.py` |
-| The other twelve zones | An idea: only what's in the tables above. The five of step 2 have painting prompts ready | `docs/thunvald_step2_background_prompts.md` |
+| The other eleven zones | An idea: only what's in the tables above. The five of step 2 have painting prompts ready | `docs/thunvald_step2_background_prompts.md` |
 | The three doors from the outside | All in, and locked (27 Dec) | the lock, above |
 | A cutscene for each door (Kyle: "I want cutscenes for each") | Built (27 Dec), with Kyle's twelve paintings, and a keepsake for each that plays it again | `docs/thunvald_cutscene_prompts.md` |
 | The painted map of Thunvald, mythic wings, callboards, the raids | Not started | |

@@ -14685,6 +14685,50 @@
    ],
    "how": "prop"
   },
+  "four_hundred_and_first_ring": {
+   "name": "Four Hundred and First Ring",
+   "slot": "ring",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 15,
+    "stamina": 9
+   },
+   "secondary_stats": {
+    "attack_power": 39
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It's a sliver of pale new wood, bent round and tied. It's still growing.",
+   "identity": "strength",
+   "icon_id": "gear_epic_ring_4",
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "hit:mend",
+    "This Year's",
+    null
+   ],
+   "zone": "Inside Old Drip",
+   "place": "Inside Old Drip",
+   "x": 59,
+   "y": 12,
+   "scene": "It's on the floor behind the crates, right up against the bark, where the newest wood is.",
+   "asked": [
+    "Inside Old Drip",
+    "mushroom~crate~barrel~rack",
+    "epic"
+   ],
+   "how": "prop"
+  },
   "ear_trumpet_slightly_melted": {
    "name": "Ear-Trumpet, Slightly Melted",
    "slot": "head",
@@ -23193,6 +23237,372 @@
     "The Hollow",
     "thorn~totem",
     "epic"
+   ],
+   "how": "prop"
+  },
+  "umbrella_that_nobody_bought": {
+   "name": "Umbrella That Nobody Bought",
+   "slot": "off_hand",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "shield",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 27,
+    "strength": 10
+   },
+   "secondary_stats": {
+    "block_value": 24
+   },
+   "armor_value": 792,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It's got a duck's head for a handle. He'd carved every one of them himself.",
+   "identity": "shield_tank",
+   "icon_id": "gear_epic_shield_2",
+   "weapon_damage_min": 0,
+   "weapon_damage_max": 0,
+   "attack_speed": 0.0,
+   "block_value": 92,
+   "mix": {
+    "stamina": 0.417,
+    "strength": 0.233,
+    "defense_rating": 0.183,
+    "dodge_rating": 0.167
+   },
+   "does": [
+    "block:mend",
+    "One of Two Hundred",
+    null
+   ],
+   "zone": "Regndal",
+   "place": "Hengeby",
+   "x": 77,
+   "y": 128,
+   "scene": "It's stood in the corner by the washing, open, with a frog under it.",
+   "asked": [
+    "Hengeby",
+    "table~barrel~loom~lamp",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "road_menders_other_boot": {
+   "name": "Road-Mender's Other Boot",
+   "slot": "feet",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "plate",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "stamina": 17,
+    "agility": 11
+   },
+   "secondary_stats": {
+    "dodge_rating": 9
+   },
+   "armor_value": 327,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "He'd known that he'd stepped in *something*. That was in the winter of the year before last.",
+   "identity": "bear",
+   "icon_id": "gear_inv_boots_plate_01",
+   "mix": {
+    "stamina": 0.417,
+    "agility": 0.267,
+    "dodge_rating": 0.15,
+    "strength": 0.167
+   },
+   "does": [
+    "hit:ward",
+    "It Was Down There",
+    null
+   ],
+   "zone": "Regndal",
+   "place": "The Wet Road",
+   "x": 138,
+   "y": 196,
+   "scene": "It's in the middle of the road, standing up, and there's about an inch of it showing.",
+   "asked": [
+    "The Wet Road",
+    "tree~fern~log~stone",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "net_with_everybodys_name_in_it": {
+   "name": "Net With Everybody's Name In It",
+   "slot": "back",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "intellect": 13
+   },
+   "secondary_stats": {
+    "spell_power": 30
+   },
+   "armor_value": 60,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "They've each put in a knot, and they've each said who it's for, under their breath.",
+   "identity": "caster",
+   "icon_id": "gear_inv_misc_cape_11",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "spirit": 0.2
+   },
+   "does": [
+    "cast:mana",
+    "There's a Hole in It, Just There",
+    null
+   ],
+   "zone": "Regndal",
+   "place": "The Catching Nets",
+   "x": 190,
+   "y": 44,
+   "scene": "It's hung up on the end of a drying rack, and the wind's got it standing straight out.",
+   "asked": [
+    "The Catching Nets",
+    "rack~net~crate~lift",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "pencil_that_drew_a_hundred_and_ninety": {
+   "name": "Pencil That Drew a Hundred and Ninety",
+   "slot": "ranged",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "wand",
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 17
+   },
+   "secondary_stats": {
+    "spell_power": 39
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It's got teeth marks up the one end. She only does it on the difficult ones.",
+   "identity": "caster",
+   "icon_id": "gear_epic_wand_3",
+   "weapon_damage_min": 115,
+   "weapon_damage_max": 155,
+   "attack_speed": 1.9,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "cast:strike",
+    "Hold Still",
+    "nature"
+   ],
+   "zone": "Regndal",
+   "place": "The Orchid Walk",
+   "x": 59,
+   "y": 31,
+   "scene": "It's behind a big mossy stone, stuck in the ground by the point, next to a flower that's only just opened.",
+   "asked": [
+    "The Orchid Walk",
+    "orchid~arch~fern",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "leash_for_a_very_old_cat": {
+   "name": "Leash for a Very Old Cat",
+   "slot": "waist",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "leather",
+   "weapon_type": null,
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 13,
+    "stamina": 8
+   },
+   "secondary_stats": {
+    "attack_power": 34
+   },
+   "armor_value": 136,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It's all plaited red wool, and it's got a bell on it. The bell's full of moss.",
+   "identity": "agility",
+   "icon_id": "gear_inv_belt_35",
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "hit_rating": 0.2
+   },
+   "does": [
+    "dodge:energy",
+    "He'll Come When He's Ready",
+    null
+   ],
+   "zone": "Regndal",
+   "place": "The Fern Stair",
+   "x": 203,
+   "y": 123,
+   "scene": "It's round the neck of the statue on the left. Somebody must have given up, and left it there so that he'd find it.",
+   "asked": [
+    "The Fern Stair",
+    "statue~fern",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "towel_dry": {
+   "name": "Towel, Dry",
+   "slot": "trinket",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 8,
+    "intellect": 7
+   },
+   "secondary_stats": {
+    "healing_power": 37
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It's fluffy. It's warm. You'd forgotten what they were for.",
+   "identity": "healer",
+   "icon_id": "gear_inv_jewelry_talisman_08",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
+   },
+   "does": [
+    "heal:linger",
+    "You Can Borrow It",
+    null
+   ],
+   "zone": "Regndal",
+   "place": "The Dry",
+   "x": 235,
+   "y": 118,
+   "scene": "It's folded up on its own at the end of the washing line, and nobody's liked to touch it.",
+   "asked": [
+    "The Dry",
+    "hearth~table~line~barrel",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "hammock_hook_from_the_second_fork": {
+   "name": "Hammock-Hook From the Second Fork",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "fist_weapon",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 18,
+    "stamina": 10
+   },
+   "secondary_stats": {
+    "attack_power": 46
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It fell for a day and a half. He heard it go past on the way down.",
+   "identity": "strength",
+   "icon_id": "gear_epic_fist_weapon_3",
+   "weapon_damage_min": 135,
+   "weapon_damage_max": 183,
+   "attack_speed": 1.9,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "haste": 0.2
+   },
+   "does": [
+    "swing:again",
+    "Mind Your Head",
+    null
+   ],
+   "zone": "Regndal",
+   "place": "Old Drip",
+   "x": 173,
+   "y": 185,
+   "scene": "It's gone in up to the handle, at the bottom of one of the big roots, and there's a small tree growing out of the hole.",
+   "asked": [
+    "Old Drip",
+    "tree~mushroom~stone",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "pole_from_the_third_boat": {
+   "name": "Pole From the Third Boat",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "polearm",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 16,
+    "stamina": 9
+   },
+   "secondary_stats": {
+    "attack_power": 41
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "There are teeth in it. There are four teeth, and they're all from the same mouth, and it's still attached to a bit of the mouth.",
+   "identity": "agility",
+   "icon_id": "gear_inv_spear_01",
+   "weapon_damage_min": 141,
+   "weapon_damage_max": 191,
+   "attack_speed": 3.6,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "hit:sunder",
+    "It's Never a Log",
+    null
+   ],
+   "zone": "Regndal",
+   "place": "The Croc Shallows",
+   "x": 25,
+   "y": 197,
+   "scene": "It's sticking up at the end of the mangroves, just where you'd tie something up if you weren't looking.",
+   "asked": [
+    "The Croc Shallows",
+    "mangrove~house~lily~reed",
+    "rare"
    ],
    "how": "prop"
   },
@@ -86823,6 +87233,49 @@
    ],
    "how": "prop",
    "prestige": 1
+  },
+  "drop_thats_staying_put": {
+   "name": "Drop That's Staying Put",
+   "slot": "neck",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 13
+   },
+   "secondary_stats": {
+    "spell_power": 30
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It hangs at your throat, and it isn't on a chain.",
+   "identity": "caster",
+   "icon_id": "gear_inv_jewelry_necklace_10",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "spell:mark",
+    "It's Not Going Anywhere",
+    null
+   ],
+   "zone": "Where It Turns Round",
+   "place": "Where It Turns Round",
+   "x": 53,
+   "y": 106,
+   "scene": "It's in the air, behind the cargo net, about as high up as your chin.",
+   "asked": [
+    "Where It Turns Round",
+    "rock~lamp~net",
+    "rare"
+   ],
+   "how": "prop"
   },
   "hat_that_floated_back": {
    "name": "Hat That Floated Back",

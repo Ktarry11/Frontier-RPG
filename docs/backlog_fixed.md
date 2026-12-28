@@ -8,6 +8,12 @@ seems broken again, the guard named beside it is the first place to look.
 Secrets stay counts and names only here too.
 
 
+## 27 Dec 2026 (overnight: the North Door's open)
+
+- **Regndal**, the first country of Thunvald's step 2, still behind the lock (`docs/regndal_brief.md`): a rainforest with a town on ropes, a dungeon, two caves, 22 quests, 19 townsfolk, three rares, ten Storied pieces. Stenhald's North Door goes to it.
+- **The Unmapped came up empty from its second depth on.** Yesterday's rule that what's dead stays dead was remembering the last depth's. Each depth starts fresh again (`world/dungeon_memory.py`, `tools/qa_unmapped.py`).
+- **A plank at the end of Skarhavn's pier couldn't be walked on.** A door's frame is only drawn, and it doesn't hold a tile shut any longer (`world/npc_clearance.py`).
+
 ## 27 Dec 2026 (Kyle's first evening as a Tideweaver)
 
 - **Messages over the map went before you could read them.** They stay up for as long as they take to read (`notice_time`), the next one waits its turn, and you can click one away or hold it with the mouse. What companions say stays longer too.

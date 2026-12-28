@@ -10966,6 +10966,76 @@
       ],
       "won": "They've gone back in, and somebody's shut the door on them, and somebody else has leaned a table on it.\n\nThe cup's fallen over. It's rolled across the step, and it's stopped at the edge of the rug. There's a bit of blue light on it, from underneath.\n\nThe Queen looks at it for a while. Then she gets up out of the chair.\n\n\"Torfinn,\" she says, \"take the other end of this.\"",
       "objective": "stn_the_asking"
+    },
+    "rgn_third_step": {
+      "zone": "Regndal",
+      "at": [
+        226,
+        50
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Rain-Caller",
+          "Fern-Backed Croc"
+        ],
+        [
+          "Rain-Caller",
+          "Rain-Caller",
+          "Rain Going the Wrong Way"
+        ],
+        [
+          "Rain-Caller",
+          "Rain-Caller",
+          "Rain-Caller",
+          "Rain Going the Wrong Way"
+        ]
+      ],
+      "where": "the steps of the Rain-Wives' Hall, at suppertime",
+      "intro": "Bergljot's carrying a covered dish, and she's walking very carefully, since the steps are slippery and she's eighty-one. She's got a clean cloth over her arm.\n\nThere's somebody on the third step. There are several of them. They've got their bowls out, and there's water running up their sleeves.\n\n\"She's not to be disturbed,\" says the nearest one. \"She's nearly got him.\"",
+      "between": [
+        "\"It's *fish*,\" says Bergljot. \"I'm not disturbing her, I'm bringing her some fish.\" She's put the dish behind her, on the wall, where nobody'll tread in it.",
+        "\"I knew your mother, Hild,\" Bergljot's saying, over the top of the noise. \"She'd be ashamed of you. You're standing in the rain without a hat on!\""
+      ],
+      "won": "They've picked up their bowls, and they've gone in. One of them held the door.\n\nBergljot takes the cloth off the dish, and she has a look, and she puts it down on the third step. She turns it round, so that the handle's to the left.\n\n\"She's left-handed,\" she says.\n\nThere's a plate there already, from last night. It's been washed, and it's been dried.",
+      "objective": "rgn_third_step"
+    },
+    "rgn_all_of_it": {
+      "zone": "Regndal",
+      "at": [
+        188,
+        66
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Rain Going the Wrong Way",
+          "Rain Going the Wrong Way",
+          "Snake-Eating Bird"
+        ],
+        [
+          "Rain Going the Wrong Way",
+          "Rain Going the Wrong Way",
+          "Rain Going the Wrong Way",
+          "Rain-Caller"
+        ],
+        [
+          "Rain Going the Wrong Way",
+          "Rain Going the Wrong Way",
+          "Rain Going the Wrong Way",
+          "Rain Going the Wrong Way"
+        ]
+      ],
+      "where": "the Catching Nets, on the night that it all came up",
+      "intro": "The whole town's here. They've all come up from the town, with lamps, and they've got their hands out of their pockets. There's a wind coming out of the gorge that you could lean on.\n\n\"Here it *comes*,\" says Orm.\n\nIt starts with paper. There are thousands of them, all white, going up past the lamps like a flock of something. And then it's everything else.",
+      "between": [
+        "There's a chest of drawers, and a fiddle, and half of a boat. Everybody's stopped pretending. \"That one's *mine*,\" somebody's shouting, \"oh, it's mine, I've been so sorry about that!\" The rain's got hold of a cradle, and it won't let go.",
+        "\"Hold on to that one!\" says Orm, and he's lying on his stomach, with his arm down over the edge. \"It isn't heavy. It's only a hat. I don't know why it's putting up such a fight.\""
+      ],
+      "won": "It's stopped, all of it, all at once. There's a bit of blue down there, a very long way down, and there's a star in it.\n\nYou've never heard it so quiet in Regndal. Somebody's laughing, and somebody's crying, and there's an old man sitting on the ground with a letter, and he's put his spectacles on.\n\nIt starts to rain again, after a minute. It's coming down.\n\nOrm's holding a hat. It's a big one, with a gutter round the brim, the sort that they've not made for fifty years. There's a name in it.\n\nHe's gone quite white. \"You'd better take this,\" he says. \"I don't think that I ought to be the one.\"",
+      "objective": "rgn_all_of_it"
     }
   }
 }

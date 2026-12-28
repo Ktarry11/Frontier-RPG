@@ -7751,9 +7751,52 @@
        "continent": "thunvald"
       },
       {
+       "to": "Regndal",
+       "x": 158,
+       "y": 36,
+       "continent": "thunvald"
+      },
+      {
        "to": "Kvernfoss",
        "x": 255,
        "y": 152,
+       "continent": "thunvald"
+      }
+     ]
+    },
+    "Regndal": {
+     "w": 264,
+     "h": 256,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "regndal.png",
+     "ways": [
+      {
+       "to": "Where It Turns Round",
+       "x": 152,
+       "y": 16,
+       "kind": "cave"
+      },
+      {
+       "to": "Inside Old Drip",
+       "x": 206,
+       "y": 190,
+       "kind": "cave"
+      },
+      {
+       "to": "The Rain-Wives' Hall",
+       "x": 226,
+       "y": 32,
+       "kind": "dungeon"
+      }
+     ],
+     "next": [
+      {
+       "to": "Stenhald",
+       "x": 132,
+       "y": 246,
        "continent": "thunvald"
       }
      ]
@@ -8499,6 +8542,24 @@
    "x": 2,
    "y": 52,
    "continent": "far_shores"
+  },
+  "Where It Turns Round": {
+   "zone": "Regndal",
+   "x": 152,
+   "y": 16,
+   "continent": "thunvald"
+  },
+  "Inside Old Drip": {
+   "zone": "Regndal",
+   "x": 206,
+   "y": 190,
+   "continent": "thunvald"
+  },
+  "The Rain-Wives' Hall": {
+   "zone": "Regndal",
+   "x": 226,
+   "y": 32,
+   "continent": "thunvald"
   },
   "Scarlet Monastery: Graveyard": {
    "zone": "Scarlet Monastery Grounds",

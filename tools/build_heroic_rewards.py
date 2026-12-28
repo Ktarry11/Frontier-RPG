@@ -644,6 +644,8 @@ ICON_PINS = {"hb_hand_of_the_queen": "gear_inv_gauntlets_15", "hb_admirals_long_
 SEA_ICON = {"The Heart Below": "gear_epic_hx_hide_of_the_oldest_herd"}
 
 HEROIC_ONLY = {
+    "Ragnfrid, Who's Still Waiting": ("rgn_ring_out_of_the_gutter", "Cloak With a Gutter Round the Hood", "back", "armor", "cloth", "int_caster",
+                                      "It lets it out at the back, down a little tail. There's something stuck in it, and you can feel it with your thumb.", None),
     "King Eystein, Who Said He'd Carve": ("stn_never_sat_down", "Legplates That Never Sat Down", "legs", "armor", "plate", "str_physical",
                                           "There isn't a mark on the back of them. He was always just about to.", "gear_epic_hx_reserve_plate_legs"),
     "King Skuli, Who's Got the Votes": ("hgl_visiting_boots", "Skuli's Visiting Boots", "feet", "armor", "leather", "rogue_crit",

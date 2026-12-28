@@ -34,6 +34,9 @@ BORROW = {
     "th_apron": ("th_shade", 1, .1, (.82, .88, 1.05), .8), "th_shins": ("th_boots", 1, .0, (1.06, 1.0, .92), 1.05), "th_cabbage": ("th_farm", 1, .0, (.95, 1.03, .98), 1.0), "th_furrows": ("th_farm", 0, .3, (1.0, .94, .92), .8),
     "th_gorge": ("th_milltown", 1, .0, (.96, 1.0, 1.02), .95), "th_washing": ("th_milltown", 0, .0, (1.03, 1.02, .96), 1.08), "th_wood": ("th_lane", 1, .2, (.86, .94, 1.08), .82), "th_ford": ("th_birches", 1, .1, (.80, .92, 1.15), .85), "th_still": ("th_birches", 0, .6, (.90, .96, 1.08), .75),
     "th_tingstad": ("th_mounds", 1, .0, (1.03, 1.0, .95), 1.0), "th_turned": ("th_speaking", 1, .2, (.92, .96, 1.06), .9), "th_deepgraves": ("th_mounds", 0, .15, (.94, .96, 1.04), .85),
+    # Regndal
+    "th_turnsround": ("ds_earth_song_falls", 1, .15, (.90, .98, 1.02), .92), "th_insidedrip": ("cb_rootmothers_hollow", 1, .30, (.98, .94, .92), .85), "th_thedry": ("cb_underhang", 1, .55, (1.10, 1.0, .88), .95),
+    "th_shallows": ("th_canopyfloor", 1, .0, (.92, 1.06, .92), 1.02), "th_orchidwalk": ("th_canopyfloor", 0, .0, (1.06, 1.06, .96), 1.18),
 }
 PAINTED = {n for ns in SHEETS.values() for n in ns}
 

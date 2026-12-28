@@ -136,15 +136,17 @@ def main():
         bad.append(f"the pass says it placed {zm.exit_frames['placed']} and {frames} are on the maps")
 
     # ---- 4. no new walls
-    sealed = 0
+    sealed, where = 0, []
     for name, entry in zm.zones.items():
         a, b = plain.zones[name]["tilemap"], entry["tilemap"]
         for y in range(a.height):
             ra, rb = a.collision_layer[y], b.collision_layer[y]
             if ra != rb:
-                sealed += sum(1 for u, v in zip(ra, rb) if v is not None and u is None)
+                new = [(name, x, y) for x, (u, v) in enumerate(zip(ra, rb)) if v is not None and u is None]
+                sealed += len(new)
+                where += new
     if sealed:
-        bad.append(f"framing the exits made {sealed} walkable tile(s) solid")
+        bad.append(f"framing the exits made {sealed} walkable tile(s) solid: {where[:6]}")
 
     # ---- 5. the tables name real art
     missing = sorted({look for table in (EF.OUT_OF, EF.INTO, EF.TOWN, EF.REGION, EF.DOCK)

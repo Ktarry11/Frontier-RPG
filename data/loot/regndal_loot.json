@@ -1,0 +1,807 @@
+{
+  "_notes": "Regndal's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/regndal_data.py.",
+  "The Hill That Went for a Drink": [
+    {
+      "name": "Shell With a Path Up It",
+      "slot": "off_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 82
+      },
+      "armor_value": 1851,
+      "block_value": 216,
+      "stat_template": "str_physical",
+      "item_id": "rgn_shell_with_a_path_up_it"
+    },
+    {
+      "name": "Greaves Under Forty Years of Moss",
+      "slot": "legs",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 57,
+        "stamina": 73
+      },
+      "secondary_stats": {
+        "defense_rating": 43
+      },
+      "armor_type": "plate",
+      "armor_value": 1429,
+      "stat_template": "str_physical",
+      "item_id": "rgn_greaves_under_forty_years_of_moss"
+    },
+    {
+      "name": "Pond in a Locket",
+      "slot": "neck",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 34
+      },
+      "secondary_stats": {
+        "spell_power": 77
+      },
+      "stat_template": "int_caster",
+      "item_id": "rgn_pond_in_a_locket",
+      "identity": "caster",
+      "spread_role": "cast"
+    },
+    {
+      "name": "Sapling That Came Off in Your Hand",
+      "slot": "two_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 81,
+        "spirit": 81
+      },
+      "secondary_stats": {
+        "healing_power": 220
+      },
+      "weapon_damage_min": 163,
+      "weapon_damage_max": 221,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "rgn_sapling_that_came_off_in_your_hand"
+    }
+  ],
+  "The Cat That's Gone to Seed": [
+    {
+      "name": "Greenfoot Slippers",
+      "slot": "feet",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 51,
+        "agility": 34
+      },
+      "secondary_stats": {
+        "dodge_rating": 26
+      },
+      "armor_type": "leather",
+      "armor_value": 412,
+      "stat_template": "agi_physical",
+      "item_id": "rgn_greenfoot_slippers",
+      "identity": "bear",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Claw With a Fern on It",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "agility": 63,
+        "stamina": 63
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "rgn_claw_with_a_fern_on_it"
+    },
+    {
+      "name": "Whisker-Wire Band",
+      "slot": "ring",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 20,
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "healing_power": 88
+      },
+      "stat_template": "spi_healer",
+      "item_id": "rgn_whisker_wire_band",
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Shoulders Gone Over to Fern",
+      "slot": "shoulder",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 44,
+        "intellect": 44
+      },
+      "secondary_stats": {
+        "attack_power": 77
+      },
+      "armor_type": "mail",
+      "armor_value": 806,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "rgn_shoulders_gone_over_to_fern"
+    }
+  ],
+  "The Fig That Ate Its Tree": [
+    {
+      "name": "Strangler's Embrace",
+      "slot": "chest",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 75
+      },
+      "secondary_stats": {
+        "defense_rating": 58,
+        "dodge_rating": 39
+      },
+      "armor_type": "plate",
+      "armor_value": 1429,
+      "stat_template": "str_physical",
+      "item_id": "rgn_stranglers_embrace"
+    },
+    {
+      "name": "Hollow-Heart Longbow",
+      "slot": "ranged",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 32,
+        "intellect": 32
+      },
+      "secondary_stats": {
+        "attack_power": 56
+      },
+      "weapon_damage_min": 253,
+      "weapon_damage_max": 342,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "rgn_hollow_heart_longbow"
+    },
+    {
+      "name": "Belt That Took a Hundred Years",
+      "slot": "waist",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 40,
+        "stamina": 50
+      },
+      "secondary_stats": {
+        "defense_rating": 30
+      },
+      "armor_type": "plate",
+      "armor_value": 989,
+      "stat_template": "str_physical",
+      "item_id": "rgn_belt_that_took_a_hundred_years"
+    },
+    {
+      "name": "Fig Leaf, Life Size",
+      "slot": "back",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 27
+      },
+      "secondary_stats": {
+        "spell_power": 70,
+        "crit_chance_spell": 19
+      },
+      "armor_type": "cloth",
+      "armor_value": 183,
+      "stat_template": "int_caster",
+      "item_id": "rgn_fig_leaf,_life_size"
+    }
+  ],
+  "The Croc Who Lies Across the Door": [
+    {
+      "name": "Doorstop-Hide Hauberk",
+      "slot": "chest",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 37
+      },
+      "secondary_stats": {
+        "healing_power": 134,
+        "mp5": 7
+      },
+      "armor_type": "mail",
+      "armor_value": 953,
+      "stat_template": "spi_healer",
+      "item_id": "rgn_doorstop_hide_hauberk",
+      "identity": "tide_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Hinge-Jaw Cleaver",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 47,
+        "stamina": 63
+      },
+      "secondary_stats": {
+        "defense_rating": 37
+      },
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "rgn_hinge_jaw_cleaver"
+    },
+    {
+      "name": "Boots That Got Past It",
+      "slot": "feet",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 51,
+        "stamina": 51
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 412,
+      "stat_template": "agi_physical",
+      "item_id": "rgn_boots_that_got_past_it"
+    },
+    {
+      "name": "Tooth for a Doorknob",
+      "slot": "neck",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 46,
+        "agility": 46
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "rgn_tooth_for_a_doorknob"
+    }
+  ],
+  "The Orchid in the Font": [
+    {
+      "name": "Petal-Lined Cowl",
+      "slot": "head",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 38
+      },
+      "secondary_stats": {
+        "spell_power": 95,
+        "crit_chance_spell": 25
+      },
+      "armor_type": "cloth",
+      "armor_value": 252,
+      "stat_template": "int_caster",
+      "item_id": "rgn_petal_lined_cowl"
+    },
+    {
+      "name": "Nectar-Stained Gloves",
+      "slot": "hands",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 40,
+        "stamina": 40
+      },
+      "secondary_stats": {
+        "spell_power": 52
+      },
+      "armor_type": "cloth",
+      "armor_value": 206,
+      "stat_template": "int_caster",
+      "item_id": "rgn_nectar_stained_gloves"
+    },
+    {
+      "name": "Font-Rim Ring",
+      "slot": "ring",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 50
+      },
+      "secondary_stats": {
+        "defense_rating": 33,
+        "dodge_rating": 23
+      },
+      "stat_template": "str_physical",
+      "item_id": "rgn_font_rim_ring",
+      "identity": "tank_any",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Pistil, Sharpened",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 63,
+        "agility": 63
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "rgn_pistil,_sharpened"
+    }
+  ],
+  "The Frog Who Sings Bass": [
+    {
+      "name": "Low-Note Drum Mallet",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 47,
+        "stamina": 63
+      },
+      "secondary_stats": {
+        "defense_rating": 37
+      },
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "rgn_low_note_drum_mallet"
+    },
+    {
+      "name": "Choirmaster's Collar",
+      "slot": "neck",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 26,
+        "spirit": 26
+      },
+      "secondary_stats": {
+        "healing_power": 72
+      },
+      "stat_template": "spi_healer",
+      "item_id": "rgn_choirmasters_collar"
+    },
+    {
+      "name": "Frogskin Waders",
+      "slot": "legs",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 74,
+        "agility": 74
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 595,
+      "stat_template": "agi_physical",
+      "item_id": "rgn_frogskin_waders"
+    },
+    {
+      "name": "Hymn Sheet, Wet Through",
+      "slot": "off_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 74,
+        "mp5": 6
+      },
+      "stat_template": "spi_healer",
+      "item_id": "rgn_hymn_sheet,_wet_through"
+    }
+  ],
+  "The Serpent on the Rain Stair": [
+    {
+      "name": "Stair-Worn Scale Leggings",
+      "slot": "legs",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 52,
+        "intellect": 52
+      },
+      "secondary_stats": {
+        "attack_power": 89
+      },
+      "armor_type": "mail",
+      "armor_value": 953,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "rgn_stair_worn_scale_leggings"
+    },
+    {
+      "name": "Banister of the Rain Stair",
+      "slot": "two_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 98,
+        "intellect": 98
+      },
+      "secondary_stats": {
+        "attack_power": 171
+      },
+      "weapon_damage_min": 402,
+      "weapon_damage_max": 543,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "rgn_banister_of_the_rain_stair"
+    },
+    {
+      "name": "Wristguards of the Third Landing",
+      "slot": "wrist",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 40,
+        "dodge_rating": 27
+      },
+      "armor_type": "plate",
+      "armor_value": 989,
+      "stat_template": "str_physical",
+      "item_id": "rgn_wristguards_of_the_third_landing"
+    },
+    {
+      "name": "Fang That Points Up",
+      "slot": "ranged",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 36,
+        "stamina": 36
+      },
+      "secondary_stats": {
+        "spell_power": 47
+      },
+      "weapon_damage_min": 253,
+      "weapon_damage_max": 342,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "rgn_fang_that_points_up"
+    }
+  ],
+  "Ragnfrid, Who's Still Waiting": [
+    {
+      "name": "Bowl She Never Put Down",
+      "slot": "off_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 18,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "spell_power": 24
+      },
+      "stat_template": "int_caster",
+      "item_id": "rgn_bowl_she_never_put_down"
+    },
+    {
+      "name": "Robe of Sixty Years' Rain",
+      "slot": "chest",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 138,
+        "mp5": 12
+      },
+      "armor_type": "cloth",
+      "armor_value": 297,
+      "stat_template": "spi_healer",
+      "item_id": "rgn_robe_of_sixty_years_rain"
+    },
+    {
+      "name": "Listening-Room Greatsword",
+      "slot": "two_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_2h",
+      "primary_stats": {
+        "strength": 106,
+        "stamina": 141
+      },
+      "secondary_stats": {
+        "defense_rating": 82
+      },
+      "weapon_damage_min": 402,
+      "weapon_damage_max": 543,
+      "attack_speed": 3.4,
+      "stat_template": "str_physical",
+      "item_id": "rgn_listening_room_greatsword"
+    },
+    {
+      "name": "Hood With the Water Running Off It",
+      "slot": "head",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 63,
+        "stamina": 63
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 504,
+      "stat_template": "agi_physical",
+      "item_id": "rgn_hood_with_the_water_running_off_it"
+    }
+  ],
+  "Everything Anybody Threw Away": [
+    {
+      "name": "Somebody's Good Breastplate",
+      "slot": "chest",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 57,
+        "stamina": 73
+      },
+      "secondary_stats": {
+        "defense_rating": 43
+      },
+      "armor_type": "plate",
+      "armor_value": 1429,
+      "stat_template": "str_physical",
+      "item_id": "rgn_somebodys_good_breastplate"
+    },
+    {
+      "name": "Bundle of Letters, Unopened",
+      "slot": "off_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "spell_power": 40,
+        "crit_chance_spell": 11
+      },
+      "stat_template": "int_caster",
+      "item_id": "rgn_bundle_of_letters,_unopened"
+    },
+    {
+      "name": "The Odd Glove",
+      "slot": "hands",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 51,
+        "agility": 51
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 412,
+      "stat_template": "agi_physical",
+      "item_id": "rgn_the_odd_glove"
+    },
+    {
+      "name": "Wedding Knife, Hardly Used",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 44,
+        "intellect": 44
+      },
+      "secondary_stats": {
+        "attack_power": 75
+      },
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "rgn_wedding_knife,_hardly_used"
+    }
+  ],
+  "The Drop That Can't Decide": [
+    {
+      "name": "Band Worn Either Way Up",
+      "slot": "ring",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 27
+      },
+      "secondary_stats": {
+        "spell_power": 70,
+        "crit_chance_spell": 19
+      },
+      "stat_template": "int_caster",
+      "item_id": "rgn_band_worn_either_way_up"
+    },
+    {
+      "name": "Halfway Cloak",
+      "slot": "back",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 32,
+        "intellect": 32
+      },
+      "secondary_stats": {
+        "attack_power": 56
+      },
+      "armor_type": "cloth",
+      "armor_value": 183,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "rgn_halfway_cloak"
+    },
+    {
+      "name": "Gauntlets That Float a Bit",
+      "slot": "hands",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 40,
+        "dodge_rating": 27
+      },
+      "armor_type": "plate",
+      "armor_value": 989,
+      "stat_template": "str_physical",
+      "item_id": "rgn_gauntlets_that_float_a_bit"
+    },
+    {
+      "name": "Stopped-Rain Slippers",
+      "slot": "feet",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 30,
+        "spirit": 30
+      },
+      "secondary_stats": {
+        "healing_power": 80
+      },
+      "armor_type": "cloth",
+      "armor_value": 206,
+      "stat_template": "spi_healer",
+      "item_id": "rgn_stopped_rain_slippers"
+    }
+  ],
+  "The Ape Who Throws It Back": [
+    {
+      "name": "Anvil on a Stick",
+      "slot": "two_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 106,
+        "stamina": 141
+      },
+      "secondary_stats": {
+        "defense_rating": 82
+      },
+      "weapon_damage_min": 402,
+      "weapon_damage_max": 543,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "rgn_anvil_on_a_stick"
+    },
+    {
+      "name": "Catcher's Mitts",
+      "slot": "hands",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 36,
+        "intellect": 36
+      },
+      "secondary_stats": {
+        "attack_power": 62
+      },
+      "armor_type": "mail",
+      "armor_value": 659,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "rgn_catchers_mitts"
+    },
+    {
+      "name": "Pauldrons With a Dent Each",
+      "slot": "shoulder",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 63
+      },
+      "secondary_stats": {
+        "defense_rating": 50,
+        "dodge_rating": 34
+      },
+      "armor_type": "plate",
+      "armor_value": 1209,
+      "stat_template": "str_physical",
+      "item_id": "rgn_pauldrons_with_a_dent_each"
+    },
+    {
+      "name": "Heartwood Bead",
+      "slot": "neck",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 36,
+        "stamina": 36
+      },
+      "secondary_stats": {
+        "spell_power": 47
+      },
+      "stat_template": "int_caster",
+      "item_id": "rgn_heartwood_bead"
+    }
+  ]
+}
