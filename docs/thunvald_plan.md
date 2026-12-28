@@ -109,7 +109,11 @@ Kept up to date in the same commit as the work. "Built" means that its checks pa
 | Dypnatt, with Under the Dropped Stitch, the King's Side of the Loft and Inside the Hollow Root. It's under Myrvann | Built (28 Dec) | `docs/dypnatt_brief.md` |
 | Battle backgrounds for step 3 | They borrow. The prompts are ready (28 Dec) | `docs/thunvald_step3_background_prompts.md` |
 | Battle backgrounds for step 1 (32 of Kyle's paintings, and 25 that borrow one in another light) | Built (27 Dec) | `docs/thunvald_background_prompts.md`, `tools/thunvald_paintings.py` |
-| Step 4: Sotviken, Hjarteslag and Kongsfall | Sotviken's being built (28 Dec) | |
+| New shapes for the dungeons and caves from Regndal on, and second floors | Drawn and in on the branch (28 Dec). `bash tools/finish_zones.sh` hasn't been run on it yet | `tools/deep_layouts.py` |
+| Sotviken, with the Long Store, Down the Runs and the Lamp Cellar | Playable on the branch (28 Dec). Still to do: its callboard, its mythic wing, the full checks | `docs/sotviken_brief.md` |
+| Hjarteslag, with the Drumhold, Behind the Gills and the First Hook | Playable on the branch (28 Dec). Still to do: the same, and its heroic bosses need fitting to item level 83 gear | `docs/hjarteslag_brief.md` |
+| Kongsfall | Not started | |
+| A king's stone in every other country (two are in: Sotviken's and Hjarteslag's) | Not started | |
 | The three doors from the outside | All in, and locked (27 Dec) | the lock, above |
 | A cutscene for each door (Kyle: "I want cutscenes for each") | Built (27 Dec), with Kyle's twelve paintings, and a keepsake for each that plays it again | `docs/thunvald_cutscene_prompts.md` |
 | Callboards: one in every town, 225 notices, sixteen heroic dailies | Built (28 Dec) | `tools/callboard_zones_n.py` to `_q.py` |
