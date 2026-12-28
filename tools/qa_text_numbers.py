@@ -19,7 +19,11 @@ WORDS = dict(zip("one two three four five six seven eight nine ten".split(), ran
 #: ability id -> why the number's right
 STANCE = "combat/tank_stance.py TANK_DAMAGE"
 TIDE = "combat/tide.py's own constants, read there"
+FORCE = "combat/force.py's own constants, read there one by one on 28 Dec 2026"
 ALLOW = {
+    **{f"legionnaire_{i}": FORCE for i in (
+        "borrowed_blow", "payback_stance", "drum_the_shield", "fire_temper", "stone_temper", "frost_temper", "storm_temper", "come_and_try_it", "executioners_fall", "draw_back",
+        "drop_the_sky", "ravager_knows_when", "requital_spills_over")},
     **{i: STANCE for i in (
         "cultist_twilight_domain", "felsworn_tyrants_mantle", "guardian_bulwark_stance", "knight_of_xoroth_aura_of_dread", "paladin_righteous_fury",
         "primalist_stoneheart", "reaper_dominion", "starcaller_lunar_authority", "sun_cleric_seraphs_vigil", "templar_oath_of_the_wall",
