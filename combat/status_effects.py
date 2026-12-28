@@ -3009,6 +3009,31 @@ class StatusEffectMixin:
         # combat/rune_elements.py, Kyle 3 Dec 2026 "Replace it with runes")
         return messages
 
+    def tick_hots_seconds(self, dt):
+        """A heal over time keeps healing when there's no fight on. It was counted in turns and nothing out here takes one, so it cost its mana and then sat there
+        until the next fight (Kyle, 27 Dec 2026: "also hots dont work out of combat", "when i get INTO combat its there though"). A turn out here is the few seconds
+        that an ability's cooldown counts it as. -> how much it healed."""
+        hots = [e for e in self._effects() if e.effect_type == EffectType.HOT]
+        if not hots or getattr(self, "current_health", 1) <= 0:
+            self._hot_clock = 0.0
+            return 0
+        from combat.abilities import Ability
+        self._hot_clock = getattr(self, "_hot_clock", 0.0) + dt
+        was = self.current_health
+        while self._hot_clock >= Ability.OVERWORLD_SECONDS_PER_TURN:
+            self._hot_clock -= Ability.OVERWORLD_SECONDS_PER_TURN
+            for effect in [e for e in hots if e in self._effects()]:
+                healed = effect.tick_potency()
+                if effect.duration <= 1 and getattr(effect, "final_burst_mult", 0):
+                    healed = int(healed * (1.0 + effect.final_burst_mult))
+                self.heal(healed)
+                if getattr(effect, "tick_growth_pct", 0):
+                    effect.potency = max(1, int(round(effect.potency * (1.0 + effect.tick_growth_pct / 100.0))))
+                effect.duration -= 1
+                if effect.is_expired():
+                    self._discard_effect(effect)
+        return self.current_health - was
+
     #: Real out-of-combat regen rates, per point of effective Spirit, per
     #: REAL SECOND (not per tile moved, and not per turn - see
     #: tick_out_of_combat_regen below). Kyle's real numbers, replacing the

@@ -81,7 +81,7 @@ def says(item, party):
     users, ups = who_wants(any_level, list(getattr(party, "members", None) or ()))
     out = []
     for m, gain, worn in ups:
-        words = "nothing there now" if worn is None else f"+{gain} item level{'s' if gain != 1 else ''}"
+        words = "fills an empty slot" if worn is None else f"+{gain} item level{'s' if gain != 1 else ''}"
         out.append((m, words, BETTER) if m.level >= need else (m, f"upgrade at level {need}", SOON))
     out.sort(key=lambda t: t[2] is SOON)
     better = {id(m) for m, _g, _w in ups}

@@ -23,6 +23,8 @@ Secrets stay counts and names only here too.
 | "Why is each class not uniform?" | They are, but for the Tideweaver's Spirit, which was Kyle's own choice (20 Dec). The stat cards say where a class's spell power comes from | `tools/qa_stat_tooltips.py` |
 | "pets should get an icon too" | `ui/pet_face.py`: the picture of the spell that makes it, or the beast that a Hunter tamed, in the turn order, on the targeting list and on the pet's own bar | |
 | "its weird that a large rare pushes itself to the right when its not under its hp tab" | One big foe has its name and bar over its head now | `tools/qa_enemy_strip_fits.py` |
+| "can we make the quest accept screen a bit less.... "meh" like....its boring" | `ui/quest_page.py`: whoever you're talking to stands on the left, in the place where they live, and every reward has its picture. The navy cloth and the candlelit desk stay, and nothing's cartoony (Kyle: "i dont want to lose the elegant blue background", "i do like the improved reward screen though") | `tools/qa_dialogue_layout.py`, `tools/qa_reward_cards.py` |
+| "also hots dont work out of combat" | A heal over time was counted in combat turns, so out here it took its mana and waited for the next fight. It ticks every three seconds on the road and on the Cast screen, and it shows beside the buffs | `tools/qa_hots_outside.py` |
 | "we should have how many outtings are left on this page and also their mood" | Mood and Outings are at the top of the Party screen's Relationships tab | `tools/qa_party_screen_tabs.py` |
 
 ## 27 Dec 2026 (a recruit's Gear screen)

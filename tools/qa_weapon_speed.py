@@ -220,7 +220,7 @@ def findings():
     lines = W.speed_lines({"weapon_type": "axe_2h", "weapon_damage_min": 85, "weapon_damage_max": 115})
     if len(lines) != 2 or "Speed 3.60" not in lines[0] or "damage per second" not in lines[1]:
         bad.append(f"a weapon card's speed lines read {lines}")
-    for f in ("ui/screens/inventory_screen.py", "ui/screens/quest_dialog_screen.py", "ui/screens/vendor_screen.py",
+    for f in ("ui/screens/inventory_screen.py", "ui/quest_page.py", "ui/screens/vendor_screen.py",
               "ui/recipe_tooltip.py"):
         if "speed_lines" not in (ROOT / f).read_text(encoding="utf-8"):
             bad.append(f"{f} doesn't show a weapon's speed")

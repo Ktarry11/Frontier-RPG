@@ -68,7 +68,7 @@ def main():
         choices = choices[:6]
         drawn.clear()
         surf.fill((0, 0, 0))
-        scr._render_reward_preview_row(surf, choices, y=300)
+        scr._reward_row(surf, choices, 300, 122)
         text = [t for t, _ in drawn]
         for ch in choices:
             cards += 1
@@ -86,10 +86,14 @@ def main():
         n_stats = len([v for g in (choices[0].item.primary_stats, choices[0].item.secondary_stats) for v in g.values() if v])
         check(len(full) == n_stats, f"{qid}: {choices[0].item.name} has {n_stats} stats, the card lists {len(full)}")
 
-    # the turn-in card, driven through the screen's own drawing for a sample
-    src = (ROOT / "ui/screens/quest_dialog_screen.py").read_text(encoding="utf-8")
-    check(src.count("choice.armor_type_label, (rect") == 0, "a card still draws the raw label, which repeats the name")
-    check(src.count("self._stat_lines(item") >= 2, "one of the two cards does not list every stat")
+    # the big card that you pick from, every one of them: all of its stats on it, however many are in a row
+    for qid, choices in sets:
+        for ch, r in zip(choices[:6], scr._lay_gear(len(choices[:6]))):
+            drawn.clear()
+            scr._reward_card(surf, ch, r, big=True)
+            said = [t for t, _ in drawn]
+            for line in scr._stat_lines(ch.item):
+                check(line in said, f"{qid}: {ch.item.name}'s big card leaves out {line}")
 
     print(f"{cards} reward cards across {len(sets)} quests")
     if fails:

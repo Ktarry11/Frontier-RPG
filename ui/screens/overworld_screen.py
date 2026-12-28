@@ -2251,6 +2251,7 @@ class OverworldScreen(BaseScreen):
                 member.update_buff_timers(dt)
                 if hasattr(member, "tick_seconds"):
                     member.tick_seconds(dt)
+                    member.tick_hots_seconds(dt)
                 # Ability cooldowns drain out here too, which is what makes
                 # it safe for an out-of-combat cast to SET one - see
                 # Ability.tick_cooldown_seconds. Without this, cooldowns only

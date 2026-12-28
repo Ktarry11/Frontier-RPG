@@ -366,6 +366,7 @@ class CastScreen(BaseScreen):
             book = getattr(member, "ability_book", None)
             if book is not None and hasattr(book, "tick_all_cooldowns_seconds"):
                 book.tick_all_cooldowns_seconds(dt)
+            member.tick_hots_seconds(dt)                     # and a heal over time goes on healing while you watch
         if self.message_timer > 0:
             self.message_timer -= dt
             if self.message_timer <= 0:
@@ -382,11 +383,6 @@ class CastScreen(BaseScreen):
         actor = getattr(self, "selected_caster", None)
         _bd.fill(screen, _bd.class_bg(getattr(actor, "char_class", "")) if actor is not None else "menu_camp",
                  (22, 22, 30))
-
-        title = "Cast"
-        self.renderer.draw_text(
-            screen, title, self._centered(title, SCREEN_WIDTH // 2, 30, size="large"),
-            color=kit.GILT, size="large")
 
         self._render_roster(screen)
         self._render_abilities(screen)
@@ -549,7 +545,7 @@ class CastScreen(BaseScreen):
             # without a real icon_id yet, so this never shows a blank gap.
             from combat.status_effects import EffectType, is_displayable_buff
             from combat.form_buff import shown_effects
-            buffs = shown_effects(member)
+            buffs = shown_effects(member, include_over_time=True)
             buff_y = res_y + 2
             BUFF_ICON_SIZE = 20
             if buffs:

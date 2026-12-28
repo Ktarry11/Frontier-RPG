@@ -41,8 +41,7 @@ def main():
         scr.mode, scr.active_quest, scr.selected_topic = "dialogue", q, None
         surf = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT))
         scr.render(surf)
-        end = scr._draw_wrapped_text(pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT)), q.accept_text, (40, 130),
-                                     max_width=SCREEN_WIDTH - 80, line_height=22)
+        end = scr.said_end
         rects = [r for _t, r in scr.topic_button_rects]
         n += 1
         if rects and rects[0].y < end:

@@ -29,6 +29,7 @@ from ui.screens.base_screen import BaseScreen
 from world.quest import QuestStatus
 from world.travel_manager import get_travel_manager, services_for_npc
 from ui import kit
+from ui.quest_page import FOOT, PAGE, WIDE, X, QuestPage
 from ui.market_widgets import draw_icon
 from ui import backdrops as _bd
 
@@ -101,7 +102,7 @@ _IMPERATIVE = {"Look", "Stand", "Walk", "Find", "Take", "Read", "Search", "Climb
                "Count", "Cut", "Wade", "Tie", "Lay", "Touch", "Light", "Kneel", "Wait", "Enter", "Reach", "Check",
                "Hold", "Show", "Leave", "Climb", "Swim", "Speak", "Ask", "Bring", "Pour", "Burn", "Place", "Ring"}
 
-class QuestDialogScreen(BaseScreen):
+class QuestDialogScreen(QuestPage, BaseScreen):
     def __init__(self, state_manager, npc):
         super().__init__(state_manager)
         self.npc = npc
@@ -148,7 +149,7 @@ class QuestDialogScreen(BaseScreen):
         self.offer_max_scroll = 0
         self.menu_max_scroll = 0
         self.came_from_menu = False
-        self.back_button = pygame.Rect(40, SCREEN_HEIGHT - 70, 150, 44)
+        self.back_button = pygame.Rect(X, FOOT, 110, 46)
         self.gear_choice_stage = False  # True = showing the 4-way gear picker instead of the summary
         self.selected_gear_index = None
         self.result_message = None  # transient confirmation text ("You received...")
@@ -161,12 +162,13 @@ class QuestDialogScreen(BaseScreen):
         self.selected_topic = None
         self.topic_button_rects = []
 
-        self.close_button = pygame.Rect(SCREEN_WIDTH - 140, SCREEN_HEIGHT - 70, 110, 40)
-        self.accept_button = pygame.Rect(SCREEN_WIDTH // 2 - 220, SCREEN_HEIGHT - 90, 200, 50)
-        self.decline_button = pygame.Rect(SCREEN_WIDTH // 2 + 20, SCREEN_HEIGHT - 90, 200, 50)
-        self.turn_in_button = pygame.Rect(SCREEN_WIDTH // 2 - 100, SCREEN_HEIGHT - 90, 200, 50)
+        self.close_button = pygame.Rect(PAGE.right - 128, FOOT, 110, 46)
+        mid = PAGE.centerx
+        self.accept_button = pygame.Rect(mid - 212, FOOT, 200, 46)
+        self.decline_button = pygame.Rect(mid + 12, FOOT, 200, 46)
+        self.turn_in_button = pygame.Rect(mid - 115, FOOT, 230, 46)
         self.gear_choice_rects = []  # built in _build_gear_choice_rects, 4 slots
-        self.dialogue_back_button = pygame.Rect(40, SCREEN_HEIGHT - 90, 160, 44)
+        self.dialogue_back_button = pygame.Rect(X, FOOT, 160, 46)
         # Same size/position as accept/decline - greeting mode never shows
         # both the quest pair and the shop pair at once (a vendor with
         # quest business shows "offer"/"turn_in" mode instead, same as
@@ -533,20 +535,7 @@ class QuestDialogScreen(BaseScreen):
         6-option set (Kyle: "It can be 2, 3, 4, upwards of 6") never
         overflows the 1280px screen width (4*220+3*20=940 fits fine;
         6*220+5*20=1420 would not)."""
-        self.gear_choice_rects = []
-        card_w, card_h = 220, 260
-        gap = 20
-        max_per_row = 4
-        row_count = (count + max_per_row - 1) // max_per_row
-        for i in range(count):
-            row = i // max_per_row
-            col = i % max_per_row
-            items_in_this_row = min(max_per_row, count - row * max_per_row)
-            total_w = items_in_this_row * card_w + (items_in_this_row - 1) * gap
-            start_x = (SCREEN_WIDTH - total_w) // 2
-            y = 180 + row * (card_h + 20)
-            self.gear_choice_rects.append(
-                pygame.Rect(start_x + col * (card_w + gap), y, card_w, card_h))
+        self.gear_choice_rects = self._lay_gear(count)
 
     def handle_event(self, event):
         if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
@@ -572,10 +561,9 @@ class QuestDialogScreen(BaseScreen):
 
         # Same for the offer panel's prose, which scrolls independently of
         # the pinned reward block below it.
-        if self.mode == "offer" and event.type == pygame.MOUSEWHEEL:
-            self.offer_scroll = max(
-                0, min(self.offer_max_scroll,
-                       self.offer_scroll + (-40 if event.y > 0 else 40)))
+        if event.type == pygame.MOUSEWHEEL:
+            self.leaf_at = getattr(self, "leaf_at", {})
+            self.leaf_at["said"] = max(0, min(getattr(self, "leaf_room", {}).get("said", 0), self.leaf_at.get("said", 0) - event.y * 48))
             return
 
         if event.type != pygame.MOUSEBUTTONDOWN:
@@ -817,16 +805,10 @@ class QuestDialogScreen(BaseScreen):
         # reward cards are drawn - Kyle's screenshot of Quartermaster Horg had Shop sitting on
         # "Rewards". (Before that they sat on dialogue mode's Back button.) The header band is
         # the one strip of this screen no quest text is ever laid out in.
-        w, h, gap = 150, 36, 8
-        x = SCREEN_WIDTH - 40 - len(entries) * w - (len(entries) - 1) * gap
-        y = self.SERVICE_ROW_Y
-        out = []
-        for label, action in entries:
-            out.append((label, action, pygame.Rect(x, y, w, h)))
-            x += w + gap
-        return out
-
-    SERVICE_ROW_Y = 28
+        # AND NOW they're a column over the picture of whoever it is, on the left (27 Dec 2026), where there's never a word of the quest.
+        from ui.quest_page import STAGE
+        w, h, gap = 190, 36, 6
+        return [(label, action, pygame.Rect(STAGE.x + 14, STAGE.y + 14 + i * (h + gap), w, h)) for i, (label, action) in enumerate(entries)]
 
     def _greeting_buttons(self):
         """[(label, action, rect)] - service buttons, then Shop for vendors, then Leave; centred in one row."""
@@ -836,14 +818,13 @@ class QuestDialogScreen(BaseScreen):
         if self.is_banker:
             entries.append(("Bank", "bank"))
         entries.append(("Leave", "leave"))
-        w, h, gap = 200, 50, 16
-        total = len(entries) * w + (len(entries) - 1) * gap
-        x = SCREEN_WIDTH // 2 - total // 2
-        y = SCREEN_HEIGHT - 90
+        w, h, gap = 230, 46, 14
+        rows = [entries[i:i + 3] for i in range(0, len(entries), 3)]
         out = []
-        for label, action in entries:
-            out.append((label, action, pygame.Rect(x, y, w, h)))
-            x += w + gap
+        for n, row in enumerate(rows):
+            x = X + (WIDE - len(row) * w - (len(row) - 1) * gap) // 2
+            y = FOOT - (len(rows) - 1 - n) * (h + gap)
+            out += [(label, action, pygame.Rect(x + i * (w + gap), y, w, h)) for i, (label, action) in enumerate(row)]
         return out
 
     def _do_greeting_action(self, action):
@@ -933,55 +914,37 @@ class QuestDialogScreen(BaseScreen):
 
     def render(self, screen):
         _bd.fill(screen, self._backdrop_key(), (10, 10, 15))
-        # the same navy cloth as every other menu, thin enough to see the desk through (26 Dec 2026: the words ran over the painting)
-        kit.panel(screen, pygame.Rect(2, 2, SCREEN_WIDTH - 4, SCREEN_HEIGHT - 4), "case", 0.36, shadow=False, clasp=False, sheer=110)
-
-        # NPC name banner, kept clear of the service buttons that share the header row (an innkeeper who sells and banks
-        # has four: a long name like "Quartermaster Horg of the Long Supply Line" ran under Shop)
-        name_w = SCREEN_WIDTH - 80
-        side = self._side_service_buttons()
-        if side:
-            name_w = side[0][2].x - 40 - 16
-        self.renderer.draw_text(screen, self.renderer.truncate(self.npc.name, name_w, size="large"), (40, 30),
-                                size="large", color=COLOR_GOLD)
-        face = self._portrait()
-        if face is not None:
-            screen.blit(face, (SCREEN_WIDTH - face.get_width() - 86, SCREEN_HEIGHT - face.get_height()))
-        if getattr(self.npc, "shared_by", None):
-            # a co-op friend's shared quest (coop/quests.py): the giver's words, and who passed it on
-            self.renderer.draw_text(screen, f"Shared by {self.npc.shared_by}", (40, 66), font_size=16,
-                                    color=(150, 210, 255))
-
-        if self.mode == "menu" and self.is_board:
+        if self.is_board and self.mode == "menu":                   # a callboard has notices pinned on it, and it keeps its own look
+            kit.panel(screen, pygame.Rect(2, 2, SCREEN_WIDTH - 4, SCREEN_HEIGHT - 4), "case", 0.36, shadow=False, clasp=False, sheer=110)
+            self.renderer.draw_text(screen, self.renderer.truncate(self.npc.name, SCREEN_WIDTH - 80, size="large"), (40, 30), size="large", color=COLOR_GOLD)
             self._render_board(screen)
-        elif self.mode == "menu":
-            self._render_menu(screen)
+            self.renderer.draw_button(screen, self.close_button, "Close")
+            return
+        kit.panel(screen, pygame.Rect(2, 2, SCREEN_WIDTH - 4, SCREEN_HEIGHT - 4), "case", 0.36, shadow=False, clasp=False, sheer=110)
+        self._stage(screen)
+        now = (self.mode, getattr(self.active_quest, "quest_id", None), self.selected_topic, self.gear_choice_stage)
+        if now != getattr(self, "_page_now", None):                 # a new page starts at the top of what's said
+            self._page_now = now
+            if hasattr(self, "leaf_at"):
+                self.leaf_at.clear()
+        if self.mode == "menu":
+            self._page_menu(screen)
         elif self.mode == "turn_in" and self.gear_choice_stage:
-            self._render_gear_choice(screen)
+            self._page_gear(screen)
         elif self.mode == "turn_in":
-            self._render_turn_in(screen)
+            self._page_turn_in(screen)
         elif self.mode == "offer":
-            self._render_offer(screen)
+            self._page_offer(screen)
         elif self.mode == "dialogue":
-            self._render_dialogue(screen)
+            self._page_talk(screen)
         else:
-            self._render_greeting(screen)
-
-        # Vendor greeting mode shows Shop/Leave instead of the generic
-        # Close button - Leave already covers "back to overworld", so
-        # drawing Close too would be a redundant third exit option.
+            self._page_greeting(screen)
+        # Leave already covers "back to the road" on a greeting with buttons
         if not (self.mode == "greeting" and self._has_action_row()):
             self.renderer.draw_button(screen, self.close_button, "Close")
-
-        # Back to the pick list, drawn only when there is a list to go back
-        # to. Without it the only way out of a quest opened from the list
-        # is Close, which drops the player to the overworld and makes them
-        # walk back into the NPC to see the other quests.
-        if self.came_from_menu and self.mode in ("offer", "turn_in", "dialogue"):
-            self.renderer.draw_button(screen, self.back_button, "< Back")
-
-        # Shop / Bank / services alongside the quest, in every non-greeting
-        # mode. Drawn last so nothing a mode renderer draws can cover them.
+        # back to the list, when there's a list to go back to
+        if self.came_from_menu and self.mode in ("offer", "turn_in", "dialogue") and not self.gear_choice_stage and not (self.mode == "dialogue" and self.selected_topic is not None):
+            self.renderer.draw_button(screen, self.back_button, "Back")
         for label, _action, rect in self._side_service_buttons():
             self.renderer.draw_button(screen, rect, label)
 
@@ -999,239 +962,9 @@ class QuestDialogScreen(BaseScreen):
         self.came_from_menu = False
         self._refresh()
 
-    def _render_menu(self, screen):
-        """The pick list for an NPC with several quests.
-
-        Modelled on WoW's gossip window: a line of greeting, then one row
-        per quest, each marked with its state. A quest ready to hand in
-        gets a gold "?" and a quest on offer a yellow "!", which is the
-        marker players already read above an NPC's head, so the list needs
-        no legend.
-        """
-        y = 84
-        greeting = (getattr(self.npc, "greeting", "") or "").strip()
-        if self.is_board:
-            y = self._render_board_tabs(screen, y - 10)
-            greeting = ""
-            if not self.menu_entries:
-                self.renderer.draw_text(screen, "Nothing more on this tab today.", (40, y + 8), color=(170, 170, 180))
-        if greeting:
-            y = self._draw_wrapped_text(screen, greeting, (40, y),
-                                        max_width=SCREEN_WIDTH - 80 - self._portrait_room(),
-                                        color=(190, 186, 172))
-            y += 14
-
-        ready = sum(1 for kind, _ in self.menu_entries if kind == "turn_in")
-        n = sum(1 for kind, _ in self.menu_entries if kind not in ("header", "service"))
-        header = (f"{n} thing{'s' if n != 1 else ''} to discuss"
-                  if not ready else
-                  f"{n} thing{'s' if n != 1 else ''} to discuss "
-                  f"({ready} ready to hand in)")
-        if self.is_board:
-            header = f"{n} on this tab" + (f" ({ready} ready to hand in)" if ready else "")
-        self.renderer.draw_text(screen, header, (40, y), color=COLOR_GOLD,
-                                font_size=18)
-        y += 30
-
-        # SCROLLED, because the longest list in the game is twelve entries
-        # and twelve rows at 46px run off the bottom of a 720px screen -
-        # the last two were drawn under the Close button and past the edge.
-        ROW_H = 46
-        bottom = SCREEN_HEIGHT - 90          # clear of Close / Back
-        visible = max(1, (bottom - y) // ROW_H)
-        total = len(self.menu_entries)
-        self.menu_max_scroll = max(0, total - visible)
-        self.menu_scroll = max(0, min(self.menu_scroll, self.menu_max_scroll))
-        shown = self.menu_entries[self.menu_scroll:self.menu_scroll + visible]
-
-        self.menu_rects = []
-        self.menu_visible = shown
-        player = getattr(self.state_manager, "player", None)
-        for kind, quest in shown:
-            if kind == "header":
-                rect = pygame.Rect(40, y, SCREEN_WIDTH - 420, 40)
-                self.renderer.draw_text(screen, quest, (rect.x + 4, rect.y + 14), color=(140, 190, 255), font_size=18)
-                self.menu_rects.append(rect)
-                y += ROW_H
-                continue
-            rect = pygame.Rect(40, y, SCREEN_WIDTH - 420, 40)
-            hovered = rect.collidepoint(pygame.mouse.get_pos())
-            kit.plate(screen, rect, (30, 30, 38) if hovered else (20, 20, 26), (90, 82, 60), 1)
-
-            if kind == "service":
-                kit.plate(screen, rect, (64, 52, 26) if hovered else (44, 36, 20), COLOR_GOLD, 1)
-                self.renderer.draw_text(screen, quest[0], (rect.x + 36, rect.y + 8), color=COLOR_GOLD)
-                self.menu_rects.append(rect)
-                y += ROW_H
-                continue
-
-            mark, mark_col = ("?", (255, 214, 92)) if kind == "turn_in" else ("!", (240, 196, 48))
-            if self.is_board:
-                mark_col = (90, 170, 255)           # dailies wear blue
-            self.renderer.draw_text(screen, mark, (rect.x + 12, rect.y + 8), color=mark_col)
-
-            # Grey the title when the player cannot take it yet, so the
-            # list never offers something that will be refused on click.
-            too_low = (player is not None
-                       and kind == "offer"
-                       and getattr(player, "level", 1) < getattr(quest, "level_min", 1))
-            title_col = (150, 150, 150) if too_low else COLOR_WHITE
-            self.renderer.draw_text(screen, quest.title, (rect.x + 36, rect.y + 8),
-                                    color=title_col)
-
-            right = f"Level {quest.level_min}" if kind == "offer" else "Complete" if kind == "turn_in" else "Talk"
-            right_col = (200, 90, 90) if too_low else (
-                (120, 220, 120) if kind == "turn_in" else (160, 160, 160))
-            self.renderer.draw_text(screen, right,
-                                    (rect.right - 90, rect.y + 7),
-                                    color=right_col, font_size=16)
-
-            self.menu_rects.append(rect)
-            y += ROW_H
-
-        if self.result_message and not self.is_board:
-            for i, line in enumerate(str(self.result_message).split("\n")[:3]):
-                self.renderer.draw_text(screen, line, (40, SCREEN_HEIGHT - 66 + i * 20), color=(120, 220, 140), font_size=16)
-
-        if self.menu_max_scroll:
-            self.renderer.draw_text(
-                screen,
-                f"{self.menu_scroll + 1}-{self.menu_scroll + len(shown)} of {total}"
-                "   (scroll)",
-                (40, y + 4), color=(140, 140, 140), font_size=16)
-
-    def _render_greeting(self, screen):
-        greeting = getattr(self.npc, "greeting", "") or f"{self.npc.name} has nothing more to say right now."
-        self._draw_wrapped_text(screen, greeting, (40, 100), max_width=SCREEN_WIDTH - 80 - self._portrait_room())
-
-        if self._has_action_row():
-            for label, _action, rect in self._greeting_buttons():
-                self.renderer.draw_button(screen, rect, label)
-            if self.result_message:
-                # SPLIT ON THE NEWLINE. This message is assembled with "\n" between its
-                # sentences and draw_text draws a single line, so the newline came out as a
-                # missing-glyph box: "Quest complete!<box>+165 reputation with Orgrimmar."
-                for i, line in enumerate(str(self.result_message).split("\n")):
-                    self.renderer.draw_text(screen, line,
-                                            (40, SCREEN_HEIGHT - 130 + i * 22),
-                                            color=(120, 220, 140))
-
-    def _render_offer(self, screen):
-        quest = self.active_quest
-        player_level = self.state_manager.player.level
-        available = self.quest_mgr.is_quest_available_to_player(quest, player_level)
-
-        # LAID OUT BY FLOW, NOT BY FIXED Y. Every section used to be nailed
-        # to a constant - accept_text at 130, description at 260, the level
-        # line at 380 - so a quest whose prose ran long wrote straight
-        # THROUGH the next section. Our best-written quest (Durotar's The
-        # Stranded Garrison, 797 characters) already collided with "Requires
-        # level 6" before this change, which is what a screenshot showed
-        # when Kyle asked for the quests to read like real WoW quests.
-        # Sections now stack from the previous one's measured bottom.
-        #
-        # ONE BODY, NOT TWO. The offer used to print accept_text AND
-        # description, which is the same NPC saying the same thing twice in
-        # two different voices. WoW's offer window shows a single body, then
-        # Quest Objectives, then Rewards - which is the shape of every
-        # screenshot Kyle sent. description is the body here because it is
-        # the longer, authored prose; accept_text still has its own job on
-        # the accept-confirmation path below.
-        BODY_W = SCREEN_WIDTH - 80 - self._portrait_room()
-
-        # REWARDS ARE PINNED TO THE BOTTOM AND THE PROSE SCROLLS ABOVE
-        # THEM. Flowing everything top-down meant a long quest pushed the
-        # gear cards off the panel, and the previous attempt at handling
-        # that - print the item NAMES on one line instead - threw away the
-        # whole reason the preview exists (Kyle: "let's have the rewards
-        # previewed when the quest is given... so we can see if we even
-        # care about the quest", and then "it doesn't show items? We need
-        # to have items shown"). The cards, with their stats, are the
-        # point. So the reward block gets its space reserved first and the
-        # text region above takes whatever is left, scrolling when the
-        # prose is longer than that.
-        gear_choices = None
-        if quest.gear_reward_gear_level is not None:
-            from entities.loot_generator import LootGenerator
-            gear_choices = quest.get_gear_choices(
-                LootGenerator(), self.state_manager.player.char_class)
-        CARD_H = 130
-        TEXT_TOP = 84
-
-        # WHAT TO DO AND WHAT YOU GET ARE BOTH PINNED. Only the flavour
-        # scrolls. Putting Quest Objectives in the scrolling region meant
-        # a long quest hid the one block that tells the player what the
-        # quest actually wants, which is the opposite of why that block
-        # was added.
-        #
-        # Both the pinned block and the prose are MEASURED by running
-        # their own drawing code against an empty clip, so a measurement
-        # can never disagree with the render.
-        prev_clip = screen.get_clip()
-        screen.set_clip(pygame.Rect(0, 0, 0, 0))
-        pinned_h = self._draw_offer_pinned(screen, quest, available, 0,
-                                           BODY_W, gear_choices, CARD_H)
-        screen.set_clip(prev_clip)
-        reward_top = max(TEXT_TOP + 120, self.accept_button.y - 24 - pinned_h)
-
-        screen.set_clip(pygame.Rect(0, 0, 0, 0))
-        content_h = self._draw_offer_text(screen, quest, TEXT_TOP, BODY_W) - TEXT_TOP
-        screen.set_clip(prev_clip)
-
-        view_h = max(80, reward_top - TEXT_TOP - 8)
-        self.offer_max_scroll = max(0, content_h - view_h)
-        self.offer_scroll = max(0, min(self.offer_scroll, self.offer_max_scroll))
-
-        screen.set_clip(pygame.Rect(0, TEXT_TOP - 4, SCREEN_WIDTH, view_h + 8))
-        self._draw_offer_text(screen, quest, TEXT_TOP - self.offer_scroll, BODY_W)
-        screen.set_clip(prev_clip)
-
-        if self.offer_max_scroll:
-            self.renderer.draw_text(
-                screen, "scroll for more" if self.offer_scroll < self.offer_max_scroll
-                else "scroll up", (SCREEN_WIDTH - 200, reward_top - 22),
-                color=(130, 126, 114), font_size=14)
-
-        self._offer_flow_y = reward_top
-        self._draw_offer_pinned(screen, quest, available, reward_top,
-                                BODY_W, gear_choices, CARD_H)
-
-    def _draw_offer_pinned(self, screen, quest, available, y, BODY_W,
-                           gear_choices, CARD_H):
-        """Quest Objectives, the level line and the whole reward block -
-        the parts a player is deciding on, pinned to the bottom of the
-        panel so prose length can never push them off it. Returns its own
-        height when called from y=0, which is how the pin point is found."""
-        top = y
-        obj_lines = self._objective_lines(quest)
-        if obj_lines:
-            self.renderer.draw_text(screen, "Quest Objectives", (40, y),
-                                    color=COLOR_GOLD, font_size=18)
-            y += 26
-            for line in obj_lines:
-                y = self._draw_wrapped_text(screen, line, (56, y),
-                                            max_width=BODY_W - 16,
-                                            color=(190, 190, 190),
-                                            line_height=22)
-            y += 8
-
-        level_text = f"Requires level {quest.level_min}"
-        if quest.level_max:
-            level_text += f", and best before level {quest.level_max + 1}"
-        level_color = COLOR_WHITE if available else (200, 90, 90)
-        self.renderer.draw_text(screen, level_text, (40, y), color=level_color)
-        y += 28
-
-        y = self._render_offer_rewards(screen, quest, gear_choices, y,
-                                       CARD_H, available)
-        return y - top
-
-    def _draw_offer_text(self, screen, quest, y, BODY_W):
-        """Title and prose - the only part that scrolls. Split out of
-        _render_offer so the exact same code both measures and draws."""
-        self.renderer.draw_text(screen, quest.title, (40, y), color=COLOR_GOLD)
-        y += 34
-
+    @staticmethod
+    def _offer_words(quest):
+        """(a line to set the scene, or "", and what they say)."""
         # WHICH FIELD IS THE BODY DEPENDS ON THE ZONE, and getting this
         # wrong silently guts about a third of the game's quests.
         #
@@ -1284,90 +1017,7 @@ class QuestDialogScreen(BaseScreen):
             lead, body = desc, speech
         else:
             lead, body = "", desc
-        if lead and lead != body:
-            y = self._draw_wrapped_text(screen, lead, (40, y), max_width=BODY_W,
-                                        color=(150, 146, 132), line_height=24)
-            y += 8
-        y = self._draw_wrapped_text(screen, body, (40, y), max_width=BODY_W,
-                                    color=(214, 206, 184))
-        y += 10
-        return y
-
-    def _render_offer_rewards(self, screen, quest, gear_choices, reward_y,
-                              CARD_H, available):
-        """The bottom-pinned reward block: XP/gold/rep, then the real gear
-        cards. Never clipped and never scrolled - this is the part the
-        player is deciding on."""
-        # what the turn-in will really pay (the party's average level), as the journal and the turn-in show it: the
-        # offer showed the base figure, so a level 12 saw 200 XP offered and 10 paid
-        from combat.difficulty import party_average_level
-        _lvl = party_average_level(self.state_manager.get_party(), fallback=self.state_manager.player.level)
-        _xp = quest.get_scaled_exp_reward(_lvl) if quest.reward_exp else 0
-        reward_lines = [f"Reward: {_xp} XP"] if _xp else []
-        if quest.reward_gold:
-            reward_lines.append(coins(quest.reward_gold) if reward_lines else f"Reward: {coins(quest.reward_gold)}")
-        # REPUTATION IS A REWARD AND BELONGS HERE. It was only ever mentioned after the fact, in
-        # the green confirmation line, so you could not see it while deciding whether the quest
-        # was worth doing - Kyle: "It should fall under the 'reward' section if we can. So we can
-        # see like 'x exp, x money, x rep'". faction_manager.quest_reward reads it off the
-        # quest's zone, so it is known here, before turn-in, without the quest carrying a field.
-        try:
-            from world.faction_manager import get_faction_manager
-            fm = get_faction_manager()
-            fid, amt = fm.quest_reward(quest)
-            if fid and amt > 0:
-                reward_lines.append(f"+{amt} {fm.get(fid).name}")
-        except Exception:
-            pass        # a reward preview must never be what stops a quest being readable
-        marks = (getattr(quest, "callboard", None) or {}).get("marks")
-        if marks:
-            reward_lines.append(f"{marks} Waymarks")
-        self.renderer.draw_text(screen, "Rewards", (40, reward_y),
-                                color=COLOR_GOLD, font_size=18)
-        reward_y += 24
-        self.renderer.draw_text(screen, "   ".join(reward_lines), (56, reward_y),
-                                color=COLOR_GOLD)
-        reward_y += 28
-
-        # Real reward preview instead of a vague "+ choice of gear" line
-        # (Kyle: "let's have the rewards previewed when the quest is
-        # given, rather than 'choice of reward' as this will let us see
-        # if we even care about the quest lol"). Built once and cached
-        # on the Quest itself via get_gear_choices, so viewing the
-        # preview doesn't roll anything different from what turn-in
-        # will actually offer - same fixed set, just shown earlier.
-        # The cards always draw, because space for them was reserved
-        # before any prose was laid out.
-        if gear_choices:
-            self._render_reward_preview_row(screen, gear_choices, y=reward_y)
-            reward_y += CARD_H
-
-        # What this quest hands you / where it is handed in (deliver and "report to" quests).
-        info_y = reward_y
-        grants = (quest.grant_items or {}).get("on_accept") or []
-        if grants:
-            names = ", ".join(g["name"] for g in grants)
-            self.renderer.draw_text(screen, f"You will receive: {names}", (40, info_y),
-                                    color=(120, 170, 230), font_size=16)
-            info_y += 22
-        if quest.turn_in_npc_id:
-            from world.quest_locator import npc_place
-            where = npc_place(quest.turn_in_npc_id)
-            if where:
-                self.renderer.draw_text(screen, f"Hand in to: {where}", (40, info_y),
-                                        color=(120, 170, 230), font_size=16)
-                info_y += 22
-        if self.result_message:
-            self.renderer.draw_text(screen, self.result_message, (40, SCREEN_HEIGHT - 130), color=(220, 120, 110))
-
-        if available:
-            self.renderer.draw_button(screen, self.accept_button, "Accept")
-        else:
-            self.renderer.draw_button(screen, self.accept_button, "Accept", color=(50, 50, 50))
-            self.renderer.draw_text(screen, f"Opens at level {quest.level_min}", (self.accept_button.x, self.accept_button.y - 24),
-                                    color=(200, 90, 90), font_size=16)
-        self.renderer.draw_button(screen, self.decline_button, "Not Now")
-        return info_y
+        return (lead if lead != body else ""), body
 
     @staticmethod
     def _kind_line(choice):
@@ -1411,223 +1061,6 @@ class QuestDialogScreen(BaseScreen):
                     name = name[:3]
                 out.append(f"+{value} {name}")
         return out
-
-    def _render_reward_preview_row(self, screen, choices, y):
-        """Compact single-row preview of a quest's gear reward options -
-        smaller and less detailed than the real turn-in gear-choice cards
-        (see _render_gear_choice), just enough to see what's on offer
-        before committing to the quest. Card width shrinks as count
-        grows so 2-6 options always fit one row without wrapping, unlike
-        the full turn-in screen which wraps to a second row instead."""
-        count = len(choices)
-        if count == 0:
-            return
-        available_w = SCREEN_WIDTH - 80 - self._portrait_room()
-        gap = 12
-        card_w = min(180, (available_w - (count - 1) * gap) // count)
-        card_h = 130
-        total_w = count * card_w + (count - 1) * gap
-        start_x = (SCREEN_WIDTH - total_w) // 2
-
-        for i, choice in enumerate(choices):
-            item = choice.item
-            rect = pygame.Rect(start_x + i * (card_w + gap), y, card_w, card_h)
-            kit.plate(screen, rect, (26, 26, 32), item.get_rarity_color(), 2)
-            self._draw_wrapped_text(screen, item.name, (rect.x + 6, rect.y + 8),
-                                    max_width=card_w - 12, color=item.get_rarity_color(),
-                                    line_height=16)
-            # armor_type_label ("Dagger (Agi)") reads as a mechanical tag,
-            # not a title - it used to sit ABOVE the item name in its own
-            # slightly-brighter line, which made two things look like
-            # they were both trying to be the card's title (Kyle: "this
-            # is the Dagger (Agi) box i was talking about that looks
-            # weird"). Demoted below the name, smaller and dimmer, same
-            # subtitle treatment a tooltip gives an item's type line.
-            self.renderer.draw_text(screen, self._kind_line(choice), (rect.x + 6, rect.y + 46),
-                                    color=(120, 120, 130), font_size=12)
-            stat_y = rect.y + 70
-            if item.armor_value:
-                self.renderer.draw_text(screen, f"Armor {item.armor_value}", (rect.x + 6, stat_y), font_size=14)
-                stat_y += 18
-            if getattr(item, "weapon_damage_max", None):
-                self.renderer.draw_text(
-                    screen, f"Dmg {item.weapon_damage_min}-{item.weapon_damage_max}",
-                    (rect.x + 6, stat_y), font_size=14)
-                stat_y += 18
-            # Every stat, packed two to a line where they fit, down to the foot of the card.
-            font = self.renderer._get_font(font_size=13)
-            line = ""
-            packed = []
-            for text in self._stat_lines(item, short=True):
-                cand = f"{line}  {text}" if line else text
-                if line and font.size(cand)[0] > card_w - 12:
-                    packed.append(line)
-                    line = text
-                else:
-                    line = cand
-            if line:
-                packed.append(line)
-            for text in packed:
-                if stat_y + 15 > rect.bottom - 2:
-                    break
-                self.renderer.draw_text(screen, text, (rect.x + 6, stat_y), font_size=13)
-                stat_y += 16
-
-    def _render_dialogue(self, screen):
-        """DIALOGUE-quest topic picker + response view (Kyle, 2026-09-10:
-        turn "A Real Town" into "ask about Durotar, then Razor Hill, then
-        Orgrimmar, then it completes"). Two states within this one mode:
-        - self.selected_topic is None: show the list of topic buttons,
-          each marked whether it's already been asked.
-        - self.selected_topic is set: show that topic's response text and
-          a Back button to return to the list.
-        Completion (objective.is_complete() -> True -> quest auto-
-        transitions to READY_TO_TURN_IN) is checked in handle_event right
-        after ask_topic() records a new topic, not here - render methods
-        in this screen are pure display, they never mutate quest state.
-        """
-        from world.quest_dialogue import get_topic, get_all_topics
-
-        quest = self.active_quest
-        self.renderer.draw_text(screen, quest.title, (40, 90), color=COLOR_WHITE)
-
-        objective = next(
-            (o for o in quest.objectives if o.objective_type.value == "dialogue"),
-            None)
-        if objective is None:
-            # Shouldn't happen - get_in_progress_dialogue_quests only
-            # returns quests that have one - but fails soft to the plain
-            # accept_text rather than a blank screen if data ever drifts.
-            self._draw_wrapped_text(screen, quest.accept_text, (40, 130), max_width=SCREEN_WIDTH - 80 - self._portrait_room())
-            return
-
-        if self.selected_topic is not None:
-            topic_data = get_topic(quest.quest_id, self.selected_topic)
-            response = topic_data["response"] if topic_data else "..."
-            self._draw_wrapped_text(screen, response, (40, 140), max_width=SCREEN_WIDTH - 80 - self._portrait_room())
-            self.renderer.draw_button(screen, self.dialogue_back_button, "Back")
-            return
-
-        end = self._draw_wrapped_text(screen, quest.accept_text, (40, 130), max_width=SCREEN_WIDTH - 80 - self._portrait_room(),
-                                      line_height=22)
-
-        self.topic_button_rects = []
-        topics = get_all_topics(quest.quest_id)
-        # the questions start under what was said, however long it ran (Kyle, 16 Nov 2026: a four-paragraph
-        # opening ran under the buttons, which sat at a fixed y of 230)
-        y = max(230, int(end or 130) + 18)
-        for topic_id, label in topics:
-            already_asked = topic_id in objective.topics_asked
-            rect = pygame.Rect(40, y, 420, 44)
-            self.topic_button_rects.append((topic_id, rect))
-            color = (40, 60, 40) if already_asked else (40, 40, 55)
-            button_label = f"\u2713 {label}" if already_asked else label
-            self.renderer.draw_button(screen, rect, button_label, color=color)
-            y += 54
-
-        remaining = [t for t, _ in topics if t not in objective.topics_asked]
-        if remaining:
-            hint = f"{len(remaining)} more to ask before you're done here."
-        else:
-            hint = "That's everything. Come back and talk to finish up."
-        self.renderer.draw_text(screen, hint, (40, y + 10), font_size=16, color=(160, 160, 170))
-
-    def _render_turn_in(self, screen):
-        from combat.difficulty import party_average_level
-        quest = self.active_quest
-        # Party average, matching what turn_in will actually pay. Reading
-        # player.level here would show one number and award another.
-        player_level = party_average_level(
-            self.state_manager.get_party(),
-            fallback=self.state_manager.player.level)
-
-        self.renderer.draw_text(screen, quest.title, (40, 90), color=COLOR_WHITE)
-        end = self._draw_wrapped_text(screen, quest.turn_in_text, (40, 130), max_width=SCREEN_WIDTH - 80 - self._portrait_room())
-
-        scaled_exp = quest.get_scaled_exp_reward(player_level)
-        reward_lines = [f"Reward: {scaled_exp} XP"] if scaled_exp else []
-        if scaled_exp and scaled_exp != quest.reward_exp:
-            # Real, visible confirmation that level scaling happened -
-            # Kyle's spec that a big level gap should NOT read as "same
-            # reward regardless of level" needs to be legible in the UI,
-            # not just correct under the hood.
-            reward_lines.append(f"(base {quest.reward_exp}, scaled for your level)")
-        if quest.reward_gold:
-            reward_lines.append(f"+ {coins(quest.reward_gold)}" if reward_lines else f"Reward: {coins(quest.reward_gold)}")
-        if quest.gear_reward_gear_level is not None:
-            reward_lines.append("+ choice of gear")
-        marks = (getattr(quest, "callboard", None) or {}).get("marks")
-        if marks:
-            reward_lines.append(f"+ {marks} Waymarks")
-        # The rewards start under what was said, however long it ran. They sat at a fixed y of 260, and a turn-in
-        # speech of three paragraphs ran straight through them (Kyle, 23 Nov 2026: "weird ass overlap").
-        ry = max(260, int(end or 130) + 16)
-        for i, line in enumerate(reward_lines):
-            self.renderer.draw_text(screen, line, (40, ry + i * 26), color=COLOR_GOLD)
-
-        if self.result_message:
-            self.renderer.draw_text(screen, self.result_message, (40, max(380, ry + len(reward_lines) * 26 + 16)),
-                                    color=(120, 220, 140))
-
-        self.renderer.draw_button(screen, self.turn_in_button, "Turn In")
-
-    def _render_gear_choice(self, screen):
-        quest = self.active_quest
-        self.renderer.draw_text(screen, "Choose your reward:", (40, 90), color=COLOR_WHITE)
-
-        for i, rect in enumerate(self.gear_choice_rects):
-            if i >= len(quest.gear_choices):
-                continue
-            choice = quest.gear_choices[i]
-            item = choice.item
-            kit.plate(screen, rect, (30, 30, 38), item.get_rarity_color(), 2)
-            self._draw_wrapped_text(screen, item.name, (rect.x + 10, rect.y + 10),
-                                    max_width=rect.width - 20, color=item.get_rarity_color())
-            # armor_type_label ("Dagger (Agi)") is a mechanical tag, not a
-            # title - see the identical fix + rationale in
-            # _render_reward_preview_row just above. Same demotion here:
-            # moved below the item name, smaller and dimmer.
-            self.renderer.draw_text(screen, self._kind_line(choice), (rect.x + 10, rect.y + 58),
-                                    color=(130, 130, 140), font_size=13)
-            pocket = pygame.Rect(rect.right - 52, rect.y + 54, 44, 44)
-            kit.slot(screen, pocket)
-            draw_icon(screen, getattr(self.state_manager, "icon_ui_helper", None), item, pocket.inflate(-7, -7), getattr(item, "rarity", "common"))
-            y = rect.y + 90
-            if item.armor_value:
-                self.renderer.draw_text(screen, f"Armor: {item.armor_value}", (rect.x + 10, y), font_size=16)
-                y += 22
-            if getattr(item, "weapon_damage_max", None):
-                self.renderer.draw_text(
-                    screen, "Damage: {}-{}".format(*__import__("combat.weapon_damage", fromlist=["card_damage"])
-                                                   .card_damage(item)),
-                    (rect.x + 10, y), font_size=16)
-                y += 22
-                from combat.weapon_damage import speed_lines
-                for text in speed_lines(item):
-                    self.renderer.draw_text(screen, text, (rect.x + 10, y), font_size=14, color=(190, 190, 200))
-                    y += 20
-            for text in self._stat_lines(item):
-                self.renderer.draw_text(screen, text, (rect.x + 10, y), font_size=16)
-                y += 22
-
-            # Real flavor text (Kyle's weapon one-liners + any
-            # hand-authored unique item flavor - see
-            # data/items/weapon_flavor_text.json / build_unique_reward_set)
-            # shown at the bottom of the card, muted so it reads as
-            # flavor rather than another stat line. Was written but never
-            # actually displayed anywhere until this pass.
-            if getattr(item, "flavor_text", ""):
-                self._draw_wrapped_text(
-                    screen, item.flavor_text, (rect.x + 10, rect.bottom - 60),
-                    max_width=rect.width - 20, color=(140, 140, 150), line_height=16)
-            from ui.gear_fit import strip
-            if len(self.gear_choice_rects) <= 4:                       # two rows of them leave no room between
-                strip(self.renderer, screen, item, self.state_manager.get_party(), rect.x + 6, rect.bottom + 10, rect.width - 8)
-            elif rect.collidepoint(pygame.mouse.get_pos()):
-                strip(self.renderer, screen, item, self.state_manager.get_party(), 40, 130, 260)
-
-        if self.result_message:
-            self.renderer.draw_text(screen, self.result_message, (40, SCREEN_HEIGHT - 120), color=(120, 220, 140))
 
     def _objective_lines(self, quest):
         """The "Quest Objectives" block, in the player's words.
