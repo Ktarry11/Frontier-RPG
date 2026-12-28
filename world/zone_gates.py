@@ -325,5 +325,6 @@ def door_refusal(zone_name, x, y):
 
 
 def fallback_for(zone_name):
-    """(zone, x, y) just outside a gated zone, or None if the zone isn't gated."""
-    return ZONE_FALLBACK.get(zone_name)
+    """(zone, x, y) just outside a gated zone, or None if the zone isn't gated. A mythic wing's is its dungeon's."""
+    from world.mythic import run_of_wing
+    return ZONE_FALLBACK.get(zone_name) or ZONE_FALLBACK.get(run_of_wing(zone_name))

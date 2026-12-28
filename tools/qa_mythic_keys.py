@@ -96,7 +96,7 @@ def main():
     boss = next(b for d in runs for b in d["bosses"] if get_fixed_boss_loot_all(b, heroic_ilvl=73))
     item = next(i for i in get_fixed_boss_loot_all(boss, heroic_ilvl=73) if getattr(i, "is_gear", False))
     item.heroic = "mythic"
-    fresh = get_fixed_boss_loot_all(boss, heroic_ilvl=82)
+    fresh = get_fixed_boss_loot_all(boss, heroic_ilvl=M.PLUS_ITEM_LEVEL[M.MAX_KEY])
     tm.mythic_keys = {}
     check(MR.can_be_raised(item) and "Mythic +1" in (MR.why_not(c, item) or ""), "a 73 could be raised with no key beaten")
     tm.mythic_keys = {plain["run"]: M.MAX_KEY}

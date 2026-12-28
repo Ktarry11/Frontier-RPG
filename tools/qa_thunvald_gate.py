@@ -12,6 +12,7 @@ os.environ.update(SDL_VIDEODRIVER="dummy", SDL_AUDIODRIVER="dummy")
 sys.path.insert(0, ".")
 from types import SimpleNamespace  # noqa: E402
 
+from world.mythic import WINGS  # noqa: E402
 from world import achievements, atlas, homebrew_zones as H, raid_tiers, storied, zone_gates as G  # noqa: E402
 
 
@@ -20,6 +21,7 @@ def main():
     who = SimpleNamespace(level=60, prestige_level=20)
     home = [n for n, z in H.ZONES.items() if any(o in G.ZONE_NEEDS_RAID for o in z["open"])]
     maps = {m for n in home for m in list(H.ZONES[n]["open"]) + list(H.deeps(H.ZONES[n]).FLOORS)}
+    maps |= {w["zone"] for run, w in WINGS.items() if run in maps}
     bad += [f"{m} isn't behind the gate" for m in sorted(maps - set(G.ZONE_NEEDS_RAID))] + [f"{m} is behind the gate, and it isn't a map" for m in sorted(set(G.ZONE_NEEDS_RAID) - maps)]
     bad += [f"{m} has nowhere to put somebody who shouldn't be there" for m in maps if not G.fallback_for(m)]
     beaten, opened = raid_tiers.beaten, {"yes": False}
