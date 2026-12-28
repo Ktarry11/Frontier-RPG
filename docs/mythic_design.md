@@ -8,10 +8,10 @@ A mythic run is a heroic run with more on top, so everything that asks `world/he
 
 | | Heroic | Mythic 1 |
 |---|---|---|
-| Where | every dungeon | all one hundred and two that have a heroic, bar the hidden places, which never get a wing |
+| Where | every dungeon | all one hundred and twenty-seven that have a heroic, bar the hidden places, which never get a wing |
 | Opens | level 60 | once the account's beaten that dungeon's last boss on heroic (the one with its heroic-only item) |
 | How often | once a market day | once a market day, counted apart from the heroic |
-| Bosses drop | item level 66 to 69, blue | item level 73 (76 to 82 on a key), all epic, and the card says **Mythic** in bold green |
+| Bosses drop | item level 66 to 69, blue | item level 73 (76 to 94 on a key), all epic, and the card says **Mythic** in bold green |
 | Trash and side chests | 63 | 70 |
 | Money | 5 Frontier Marks a boss | 5 Frontier Crowns a boss, and the Marks |
 | Bosses | their heroic fight | the same with one new ability each, and two more in the wing |
@@ -124,22 +124,40 @@ Each opens off the old map by a door that's there on every run and shut on all b
 | The Ninth Generation | The Museum | Curator Yazreth, Do Not Touch; The Last Soldier, Under Glass |
 | The Old Drag | The River Gate | Warden Grekka, Both Hands on the Wheel; The River, Leaning on the Door |
 | The Spire's Root | The Founders' Table | Paymaster Orsine Kelt; Old Bramwold, Who Laid the Table |
-| The Tide-Spire | The Harbor Book | Scribe Vezhari, Who Can Read Some of It; The Harbormaster |
-| The Cut | The Slow Room | The Runner, Nearly There; What the Salt Has Kept |
 | The Eighty-Eighth (+1) | The Other Way Round | The Man Who Turned Round; The Road, Coming the Other Way |
-| The Crown (+1) | The Next One Along | The Gardener's Shadow; The Seed, Which Has Its Own Ideas |
-| The Well of Embers (+1) | The Other Noon | Your Own Two Feet; The Sun, From Behind |
 | The Vat House (+1) | The Fulling Room | The Fuller, Who Gets Everything Clean; Plain Linen |
-| The Long Bone (+1) | The Dream | The Hand That's Still Holding On; What He's Dreaming About |
 | Full Fathom Five (+1) | The Sea-Change | The Whirl, Let Go; Something Rich and Strange |
+| The Warmworks (+1) | The Hold | The Flake That Didn't Land; The Quiet Before the Knock |
+| The Long Evening | The Cold Shelves | The Week Nobody Went Out; The Two Hundred and Six |
+| The Well of Embers (+1) | The Other Noon | Your Own Two Feet; The Sun, From Behind |
+| The Long Bone (+1) | The Dream | The Hand That's Still Holding On; What He's Dreaming About |
 | Evensong (+1) | The Stair | The Very Bottom Step; The Last Step but One |
+| The Crown (+1) | The Next One Along | The Gardener's Shadow; The Seed, Which Has Its Own Ideas |
+| The Cut | The Slow Room | The Runner, Nearly There; What the Salt Has Kept |
+| The Tide-Spire | The Harbor Book | Scribe Vezhari, Who Can Read Some of It; The Harbormaster |
+| The Upturned Keel (+6) | The Crow's Nest | The Lookout, Who's Still Shouting; What He Was Shouting About |
+| The Hollow Reeve (+6) | The Right-Hand Pocket | The Lint, Three Hundred Years of It; The Letter He Was Meant to Carry |
+| The Tithe Barn (+6) | The Tenth Part | The Tithe-Man, One in Ten; Everybody's Tenth |
+| The Ninth Mill (+6) | The Old Pair | The Dresser, Who Can't Get It Flat; The Old Pair, Still Grinding |
+| The Night Hall (+6) | The Outside of the Door | The One Who Knocks; The Door That's Never Been Opened |
+| The Long Barrow (+6) | The First Grave | The Dog Who Dug It; The First One They Ever Put In |
+| The Long Feast (+6) | Under the Table | The Hound Who's Had All of Them; What's Been Holding On to Their Ankles |
+| The Rain-Wives' Hall (+6) | The Bowls | The Bowl That Was Never Emptied; The Rain She Asked For |
+| The Losers' Hall (+6) | The Winners' Room | The Man Who Does the Cups; Everybody Who Was Ever Right |
+| Behind the Face (+6) | The Back of His Mind | The Name That He Nearly Had; What He Came In Here For |
+| The Jar House (+6) | Inside the Big One | The Cork; The Bolt That Was Too Good to Use |
+| The Sunk Muster (+6) | The Kit Store | The Quartermaster, Who's Got Your Size; The Army That Never Turned Up |
+| The Linkworks (+6) | The Pattern Floor | The Pattern-Maker, Who Only Did Small Ones; The Link That Cracked |
+| The Unlit (+6) | What It's Dreaming About | The Sheep It's Been Counting; The Summer It Dreams About |
+| The Last Hut (+6) | The Wardens' Room | The Warden Who Kept One; The Drawing That Finished Itself |
+| Under the Dropped Stitch (+6) | The Wool Basket | The Cat Who Got At It; The Ball of Wool, All of It |
 
 ## Affixes
 One from each of three lists, picked by the market day's number (`affixes_of`), so everybody's are the same. They're the Unmapped's own (`world/unmapped/affixes.py`) and run on its rule. The
 dungeon door, the Atlas and the top of the map all say which ones are on.
 
 ## New abilities
-`combat/encounters/mythic_twists.py`: one a boss, 284 of them, each asking for something that the boss's own fight doesn't. It runs beside the old script.
+`combat/encounters/mythic_twists.py`: one a boss, 827 of them, each asking for something that the boss's own fight doesn't. It runs beside the old script.
 
 ## The shelf
 The Frontier Quartermasters have a third line, Mythic, that takes Frontier Crowns: every drop of every mythic boss, as it drops. A chest's 50 Crowns, a ring's 30, a trinket's 60, a two-hander's 100. A full
@@ -161,10 +179,14 @@ have M+1 as base". So a dungeon that waits for a prestige (`world/zone_gates.ZON
 
 The levels are `PRESTIGE_PAYS` in `world/heroic.py` and `PLUS_ITEM_LEVEL` in `world/mythic.py`. The strength is in `data/balance/monster_difficulty.json`: "prestige" for the heroics, "mythic_plus" by key level.
 
-Keys +2, +3 and +4 work in every dungeon now (`docs/mythic_keys.md`). The rest of Mythic+ comes later: "M+n won't fully come out until T1.5". What keeps it in step:
+**One ladder for the whole game (28 Dec 2026).** A key number always means the same item level: +1 is 76, +2 is 78, +3 is 80, +4 is 82, +5 is 84, +6 is 86, +7 is 88, +8 is 90, +9 is 92 and +10 is 94. Plain dungeons start at the plain mythic, the prestige ones at +1 and Thunvald's at +6.
+- **Older dungeons go past +4 once the Fallen Bluff's been beaten on Unbound.** Kyle: "open older Dungeons and allow them to stay up to date with T2 Dungeons after Unbound cairne is killed".
+- **The player picks.** Kyle: "Let plays pick their m+. Don't keep forcing them higher and higher". The door offers every key from the lowest up to one past the best beaten there, or up to the best beaten anywhere, and it starts on the one you ran last.
+
+What keeps it in step (`docs/mythic_keys.md`):
 1. Every boss is fitted to the same win rate WITHOUT the "mythic_plus" row (`mythic_bosses.json`, `mythic_wings.json`). That's the shared starting line. Never fit a key level into a boss's own number.
 2. A key level's strength is one row for every dungeon, so a +1 is a +1 everywhere.
-3. The keys pay 76, 78, 80 and 82. The T1 raids go up to 78 on normal, and to 87 on Unbound (`docs/raid_tiers_brief.md`).
+3. The keys up to +4 pay 76 to 82. The T1 raids go up to 78 on normal, and to 87 on Unbound (`docs/raid_tiers_brief.md`).
 4. The point of the keys, in Kyle's words: "I like the M+n to keep Dungeons updated with raids and crafting." So with every new tier, what the keys pay goes up beside the raids and the crafting, and no dungeon gets left behind.
 5. Raising a piece instead of farming it is built (`world/mythic_raise.py`). Kyle: "spend mythic coins to upgrade mythic gear to your highest earned keystone". A step costs about four tenths of what the piece costs on the shelf, 12 to 26 Crowns.
 
@@ -172,6 +194,6 @@ Keys +2, +3 and +4 work in every dungeon now (`docs/mythic_keys.md`). The rest o
 The first boss stands in the only way through (`tools/qa_mythic.py` checks that you can't walk round it). A boss whose ordinary blows aren't physical goes through every tank's armour, so give the last one of a wing
 physical blows and keep the magic for its mechanics.
 1. A wing in `tools/handbuilt_mythic_wings.py` (the door in `OUTSIDE` needs three tiles of wall above it), and its people in `tools/mythic_wings_data.py`.
-2. A row in `world/mythic.WINGS` and the map's name in `world/zone_classification.DUNGEONS`.
+2. A row in `world/mythic.WINGS`. That puts it on the list of dungeons by itself. A wing in a locked country goes in `world/zone_gates.ZONE_NEEDS_RAID` too.
 3. Scripts for the two bosses, and a twist for every old one.
 4. `tools/build_mythic.py`, then `tools/spread_boss_loot.py --write` and `tools/vary_clones.py --write`, bake, `tools/sim_mythic.py --wings` and `--old`, `tools/build_atlas_abilities.py`, three Storied rows, `tools/bake_zone_maps.py`, `tools/qa_mythic.py`.
