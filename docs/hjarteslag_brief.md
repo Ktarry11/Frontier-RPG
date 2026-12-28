@@ -15,7 +15,7 @@ There's a fortress on a rock, and you walk across on the links of its chains to 
 | Bosses | Voltgrim, Warden of the Coils; the Twin Strokes; the Tempest in Irons; Isgerd Red-Hand; Toralf, Master of the Drum; on heroic, the Silence Between Beats |
 | Caves | Behind the Gills (Gnawmother); the First Hook, on two floors (Thrymgar) |
 | Rares | 3, item level 85 |
-| Quests | 22, item level 83 and 84, and about half have something to kill or gather in them |
+| Quests | 35 (4 to take when you arrive, and the rest come up behind them), item level 83 and 84, and about half have something to kill or gather in them |
 
 **The towns.** Ankerfast's the giants', and they're proud. The Quiet Camp's nineteen healers from every people, who all had the one dream.
 **This country's king:** Vardulf, on the stone at the south end of the Rib Road (the dead kings' court, in the plan).
