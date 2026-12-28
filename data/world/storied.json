@@ -2963,6 +2963,50 @@
    ],
    "how": "prop"
   },
+  "oh_there_you_are": {
+   "name": "\"Oh, There You Are\"",
+   "slot": "ring",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 11,
+    "intellect": 9
+   },
+   "secondary_stats": {
+    "healing_power": 47
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "You put it up to your ear, and she says it. She's so pleased to see you.",
+   "identity": "healer",
+   "icon_id": "gear_epic_ring_2",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
+   },
+   "does": [
+    "heal:linger",
+    "Somebody's Voice",
+    null
+   ],
+   "zone": "Behind the Last Fall",
+   "place": "Behind the Last Fall",
+   "x": 75,
+   "y": 89,
+   "scene": "It's lying in the wet moss at the back of the cave, a long way from the noise.",
+   "asked": [
+    "Behind the Last Fall",
+    "rock~crystal~boulder~moss",
+    "epic"
+   ],
+   "how": "prop"
+  },
   "bellwright_fizziks_try_that_again": {
    "name": "Bellwright Fizzik's Try That Again",
    "slot": "head",
@@ -15517,6 +15561,324 @@
    "asked": [
     "",
     "house~shack~fire",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "peg_bag_of_three_hundred_years": {
+   "name": "Peg Bag of Three Hundred Years",
+   "slot": "off_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 11,
+    "intellect": 9
+   },
+   "secondary_stats": {
+    "healing_power": 51
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "There are two hundred pegs in it, and there's a thing that each of them means.",
+   "identity": "healer",
+   "icon_id": "gear_inv_tome_8",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
+   },
+   "does": [
+    "heal:mana",
+    "Have You Got Any Yeast?",
+    null
+   ],
+   "zone": "Kvernfoss",
+   "place": "The Drying Green",
+   "x": 219,
+   "y": 25,
+   "scene": "It's hanging off the end of somebody's washing line, and it's been rained on.",
+   "asked": [
+    "The Drying Green",
+    "washing~line~clothes",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "two_scarves_one_peg": {
+   "name": "Two Scarves, One Peg",
+   "slot": "back",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 11,
+    "intellect": 9
+   },
+   "secondary_stats": {
+    "healing_power": 47
+   },
+   "armor_value": 78,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "One's red and one's blue. They've been knotted together so many times that they've stopped being two things.",
+   "identity": "healer",
+   "icon_id": "gear_epic_back_cloth_1",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "heal:ward",
+    "That's a Question",
+    null
+   ],
+   "zone": "Kvernfoss",
+   "place": "Courting Rock",
+   "x": 166,
+   "y": 156,
+   "scene": "They're tied round the back of the big stone, where you'd only see them if you'd gone there to be quiet.",
+   "asked": [
+    "Courting Rock",
+    "runestone~stone~bench",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "bakers_peel": {
+   "name": "Baker's Peel",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "polearm",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 16,
+    "stamina": 9
+   },
+   "secondary_stats": {
+    "attack_power": 41
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It's for getting the bread out. It's as good at getting other things out, or in.",
+   "identity": "strength",
+   "icon_id": "gear_inv_spear_01",
+   "weapon_damage_min": 141,
+   "weapon_damage_max": 191,
+   "attack_speed": 3.2,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "haste": 0.2
+   },
+   "does": [
+    "swing:again",
+    "Four Hundred Years Deep",
+    null
+   ],
+   "zone": "Kvernfoss",
+   "place": "The White Bank",
+   "x": 225,
+   "y": 137,
+   "scene": "It's standing up in a drift next to a cart, and there's only the handle showing.",
+   "asked": [
+    "The White Bank",
+    "cart~sack~barrel",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "hook_that_took_his_thumb": {
+   "name": "Hook That Took His Thumb",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "fist_weapon",
+   "stat_template": "agi_physical",
+   "primary_stats": {
+    "agility": 14,
+    "stamina": 8
+   },
+   "secondary_stats": {
+    "attack_power": 35
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "He's still got the thumb. He's got it in a jar, and he's shown it to everybody.",
+   "identity": "agility",
+   "icon_id": "gear_inv_weapon_shortblade_03",
+   "weapon_damage_min": 104,
+   "weapon_damage_max": 141,
+   "attack_speed": 1.7,
+   "block_value": 0,
+   "mix": {
+    "agility": 0.42,
+    "stamina": 0.2,
+    "attack_power": 0.18,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "swing:sunder",
+    "That Was a Rock",
+    null
+   ],
+   "zone": "Kvernfoss",
+   "place": "The Trout Stair",
+   "x": 92,
+   "y": 159,
+   "scene": "It's hung up in the ferns by the side of the water, on about a foot of old line.",
+   "asked": [
+    "The Trout Stair",
+    "rock~boulder~reed~fern",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "cog_cutters_good_pick": {
+   "name": "Cog Cutter's Good Pick",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": null,
+   "weapon_type": "mace_1h",
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 21,
+    "stamina": 12
+   },
+   "secondary_stats": {
+    "attack_power": 54
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "She cuts the grooves in the stones with it. She lies down on them to do it, and she hums.",
+   "identity": "strength",
+   "icon_id": "gear_epic_mace_1h_3",
+   "weapon_damage_min": 135,
+   "weapon_damage_max": 183,
+   "attack_speed": 2.7,
+   "block_value": 0,
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.24,
+    "attack_power": 0.14,
+    "crit_chance_physical": 0.2
+   },
+   "does": [
+    "hit:sunder",
+    "I Know His Face",
+    null
+   ],
+   "zone": "Kvernfoss",
+   "place": "The Ninth Mill's Yard",
+   "x": 216,
+   "y": 223,
+   "scene": "It's been left on the ground by one of the big wheels, with a rag round the handle.",
+   "asked": [
+    "The Ninth Mill's Yard",
+    "gear~wheel~cog~mill",
+    "epic"
+   ],
+   "how": "prop"
+  },
+  "anchor_that_went_round_for_two_days": {
+   "name": "Anchor That Went Round for Two Days",
+   "slot": "trinket",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "strength": 12,
+    "stamina": 7
+   },
+   "secondary_stats": {
+    "attack_power": 29
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It's a very small brass one, off the front of the band's drum. It's got tooth marks.",
+   "identity": "strength",
+   "icon_id": "gear_inv_jewelry_talisman_13",
+   "mix": {
+    "strength": 0.42,
+    "stamina": 0.38,
+    "attack_power": 0.2
+   },
+   "does": [
+    "hit:again",
+    "Fair, Some Music",
+    null
+   ],
+   "zone": "Kvernfoss",
+   "place": "The Millpond",
+   "x": 69,
+   "y": 22,
+   "scene": "It's in the reeds along the edge of the pond, where it washed up after the fair.",
+   "asked": [
+    "The Millpond",
+    "reed~rock~boat~barrel",
+    "rare"
+   ],
+   "how": "place"
+  },
+  "gate_oil_one_drop_left": {
+   "name": "Gate Oil, One Drop Left",
+   "slot": "neck",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "intellect": 13
+   },
+   "secondary_stats": {
+    "spell_power": 30
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "They've been saving it for three hundred years, in case anybody ever wanted to shut the gates.",
+   "identity": "caster",
+   "icon_id": "gear_inv_jewelry_necklace_10",
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "spirit": 0.2
+   },
+   "does": [
+    "cast:mana",
+    "Take It Steady",
+    null
+   ],
+   "zone": "Kvernfoss",
+   "place": "The Headrace",
+   "x": 45,
+   "y": 21,
+   "scene": "It's a tiny bottle on a chain, and it's up beside the gates at the top of the river.",
+   "asked": [
+    "The Headrace",
+    "winch~wheel~rock~crystal",
     "rare"
    ],
    "how": "prop"

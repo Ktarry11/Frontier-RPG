@@ -644,6 +644,8 @@ ICON_PINS = {"hb_hand_of_the_queen": "gear_inv_gauntlets_15", "hb_admirals_long_
 SEA_ICON = {"The Heart Below": "gear_epic_hx_hide_of_the_oldest_herd"}
 
 HEROIC_ONLY = {
+    "The Runner": ("kvf_when", "The Word for Stop", "hands", "armor", "mail", "hunter_precise",
+                         "It's a pair of big mail mittens, held up with the palms out. Anybody would know what you meant.", "gear_epic_hx_reserve_mail_hands"),
     "The Green Huntsman": ("bsk_the_fortieth_button", "The Fortieth Button", "ring", "armor", None, "hunter_haste",
                             "It's off a green coat. He'd always thought that he must have lost it looking for you.", "gear_epic_hx_reserve_ring_2"),
     "The Old Woman of the Last Sheaf": ("snv_handful_from_before", "The Handful in the Middle", "neck", "armor", None, "healer_crit",

@@ -33,6 +33,7 @@ def floor(px, name, top, repeat=5, light=1.0, far=.55, soft=26):
     dst = np.float32([[W * .02, y0], [W * .98, y0], [W * 2.1, H * 1.25], [-W * 1.1, H * 1.25]])
     m = cv2.getPerspectiveTransform(src, dst)
     lay = cv2.warpPerspective(big, m, (W, H), flags=cv2.INTER_AREA, borderMode=cv2.BORDER_REFLECT)
+    lay = np.nan_to_num(lay)                              # the one row that's exactly on the horizon hasn't got a place
     y = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]
     shade = far + (light - far) * np.clip((y - top) / (1 - top), 0, 1) ** .7
     a = np.clip((np.arange(H, dtype=np.float32)[:, None, None] - y0) / soft, 0, 1)
@@ -333,7 +334,189 @@ def den():
     return _lamps(stand(np.clip(px, 0, 1), [("vot_fallen_log", .16, .78, .24, .06), ("vot_fallen_log", .84, .76, .22, .1, 1), ("cs_haystack", .50, .72, .24, .2)]), [(.5, .66, .30, .20)])
 
 
-ALL = dict(wood=wood, village=village, lane=lane, birches=birches, ford=ford, still=still, hall=hall, rings=rings, den=den, farm=farm, barley=barley, red=red, cabbage=cabbage, furrows=furrows, barn=barn, mole=mole, cellar=cellar, steppe=steppe, shade=shade, boots=boots, shins=shins, hollow=hollow, apron=apron, quarry=quarry, fjord=fjord, shingle=shingle, edge=edge, fell=fell, keel=keel, salt=salt, pool=pool)
+def _falls(px, rows, top=.0, foot=.62):
+    """Water coming down a long way. [(where across, half its width, how bright)] with spray at the bottom of each."""
+    t = cv2.resize(np.tile(tex("falling_water"), (2, 7, 1)), (W, H), interpolation=cv2.INTER_AREA)
+    t = cv2.GaussianBlur(t, (0, 0), sigmaX=1.2, sigmaY=9) * .55 + np.array((.80, .90, .94), np.float32) * .45
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+    for (cx, half, light) in rows:
+        w = half * (1 + .30 * np.clip(y / H / foot, 0, 1)) * W
+        a = np.clip((w - np.abs(x - W * cx + 7 * np.sin(y / 34 + cx * 9))) / 9, 0, 1) * np.clip((y / H - top) * 40, 0, 1) * np.clip((foot - y / H) * 30, 0, 1)
+        px = px * (1 - a[..., None]) + np.clip(t * light, 0, 1) * a[..., None]
+        spray = np.exp(-(((x - W * cx) / (w * 1.9)) ** 2 + ((y / H - foot) / .10) ** 2)) * .75
+        px = px * (1 - spray[..., None]) + np.array((.90, .96, .98), np.float32) * spray[..., None]
+    return np.clip(px, 0, 1)
+
+
+def _gorge(cliff="root_moss", back=.16):
+    """Wet green cliffs on both sides, and one across the end of it for the river to come down, with a strip of sky over the top."""
+    px = sky((.42, .64, .84), (.88, .94, .96), .4)
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+    rock = cv2.resize(np.tile(tex(cliff), (4, 7, 1)), (W, H), interpolation=cv2.INTER_AREA)
+    lip = H * (back + .016 * np.sin(x / 95) + .012 * np.sin(x / 37 + 1) + .05 * np.abs(x / W - .5))
+    a = np.clip((y - lip) / 3, 0, 1)[..., None]
+    end = cv2.resize(np.tile(tex(cliff), (7, 12, 1)), (W, H), interpolation=cv2.INTER_AREA)
+    px = px * (1 - a) + (end * .55 + np.array((.62, .76, .80), np.float32) * .48) * (.80 + .26 * np.clip((y - lip) / H, 0, 1))[..., None] * a
+    for (reach, haze, seed) in ((.40, .55, 1.0), (.30, .30, 2.3), (.19, .08, 4.1)):
+        rough = 16 * np.sin(y / 41 + seed) + 9 * np.sin(y / 17 + seed * 3) + 5 * np.sin(y / 7)
+        for side in (0, 1):
+            d = (x if side == 0 else W - x) - (W * reach * (.62 + .5 * y / H) + rough)
+            a = np.clip(-d / 4, 0, 1)[..., None]
+            lit = (.60 + .5 * np.clip(-d / (W * .30), 0, 1))[..., None]
+            px = px * (1 - a) + (rock * lit * 1.25 * (1 - haze) + np.array((.66, .80, .84), np.float32) * haze) * a
+    return np.clip(px, 0, 1)
+
+
+def gorge():
+    px = floor(_falls(_gorge(), [(.50, .055, 1.08), (.36, .018, 1.0)], .165, .60), "clover", .60, 4, 1.05, .7, 30)
+    return stand(px, [("th_watermill", .24, .68, .40, .22), ("th_watermill_b", .78, .70, .52, .08), ("asp_ferns", .06, .80, .20, .0), ("asp_ferns", .94, .84, .22, .0, 1)])
+
+
+def milltown():
+    px = floor(_falls(_gorge(back=.08), [(.36, .11, 1.08), (.66, .02, 1.0)], .085, .58), "studded_slabs", .59, 4, 1.05, .7, 30)
+    return stand(px, [("th_longhouse", .14, .68, .34, .14), ("th_watermill", .62, .68, .50, .12), ("th_cottage", .90, .70, .34, .06), ("cs_washing_line", .40, .74, .20, .0)])
+
+
+def washing():
+    px = floor(_falls(_gorge(), [(.56, .03, 1.05), (.44, .012, 1.0)], .165, .57), "flower_turf", .58, 4, 1.05, .75, 30)
+    return stand(px, [("cs_washing_line", .20, .66, .22, .12), ("cs_washing_line", .50, .64, .18, .22), ("cs_washing_line", .82, .68, .28, .04), ("cs_washing_line", .36, .78, .32, .0)])
+
+
+def flour():
+    px = _gorge("scree") * .6 + .36
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+    for (base, amp, wave, k) in ((.54, .030, 230, .93), (.60, .034, 160, .97), (.68, .030, 260, 1.0)):
+        lip = H * (base + amp * np.sin(x / wave + base * 70))
+        a = np.clip((y - lip) / 3, 0, 1)[..., None]
+        lit = np.clip(1.0 - (y - lip) / (H * .55), .72, 1)[..., None]
+        px = px * (1 - a) + np.array((.98, .95, .89), np.float32) * k * lit * a
+    return stand(np.clip(px, 0, 1), [("th_watermill", .80, .60, .40, .30), ("th_giant_cart", .20, .74, .22, .10)])
+
+
+def lastfall():
+    px = _falls(_gorge(back=.06), [(.5, .24, 1.08)], .065, .66)
+    return stand(floor(px, "river_stones", .70, 5, .95, .7, 60), [("th_runestone", .08, .84, .34, .0), ("asp_ferns", .92, .84, .24, .0)])
+
+
+def millroom():
+    px = _walled("block_wall", "tarred_planks", (1.12, 1.0, .88), .62, .60)
+    px = stand(px, [("sk_giant_gear", .30, .60, .62, .14), ("sk_giant_gear", .52, .52, .36, .30), ("sk_giant_gear", .84, .68, .56, .08), ("th_barrel_and_mug", .08, .80, .28, .0)])
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+    t = x / W - .62 - (y / H) * .14
+    grey = px.mean(2, keepdims=True)
+    px = px * .25 + grey * np.array((1.16, .92, .66), np.float32) * .75                # it's oak, and it's been handled
+    return np.clip(px + (np.exp(-(t / .06) ** 2) * np.clip(1 - y / H * .9, 0, 1) * .30)[..., None] * np.array((1.0, .92, .76), np.float32), 0, 1)
+
+
+def behind():
+    px = _walled("root_moss", "river_stones", (.62, .84, .92), .66, .44)
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+    turn = np.arctan2(y / H - .34, x / W - .5)
+    ragged = 1 + .07 * np.sin(turn * 3 + 1) + .035 * np.sin(turn * 7) + .010 * np.sin(turn * 23 + 2)
+    mouth = (np.clip((ragged - np.hypot((x / W - .5) / .26, (y / H - .34) / .44)) * 26, 0, 1) * np.clip((.665 - y / H) * 60, 0, 1))[..., None]
+    lit = _falls(np.full((H, W, 3), (.78, .90, .94), np.float32), [(.5, .34, 1.0)], .0, .72)
+    return _lamps(px * (1 - mouth) + lit * mouth, [(.5, .34, .42, .26)], (.6, .86, 1.0))
+
+
+def dryrace():
+    px = _walled("scree", "pebble_beach", (.86, .80, .74), .62, .46)
+    return _lamps(stand(np.clip(px, 0, 1), [("cs_salvaged_blocks", .14, .76, .16, .1), ("sk_giant_gear", .84, .74, .40, .16), ("th_crystal_torch", .36, .70, .28, .04)]), [(.36, .48, .22, .3)], (.5, .74, 1.0))
+
+
+def _downs(top=(.34, .50, .74), low=(1.0, .86, .62)):
+    """Evening over the downs: a low warm sky, and round hills one behind another that are too round."""
+    px = sky(top, low, .5)
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+    grass = cv2.resize(np.tile(tex("silver_grass"), (9, 16, 1)), (W, H), interpolation=cv2.INTER_AREA) * np.array((1.12, 1.08, .74), np.float32)
+    for (base, haze, hills) in ((.52, .55, ((.12, .10, .10), (.34, .07, .07), (.58, .11, .11), (.86, .09, .09))), (.57, .28, ((.24, .13, .15), (.74, .12, .13)))):
+        lip = np.full((H, W), H * base, np.float32)
+        for (cx, half, tall) in hills:
+            t = (x / W - cx) / half
+            lip = np.minimum(lip, H * (base - tall * np.sqrt(np.clip(1 - t * t, 0, 1))))
+        a = np.clip((y - lip) / 2.5, 0, 1)[..., None]
+        lit = np.clip(1.25 - (y - lip) / (H * .20), .62, 1.25)[..., None]
+        px = px * (1 - a) + (grass * lit * (1 - haze) + np.array((.80, .74, .62), np.float32) * haze) * a
+    return np.clip(px, 0, 1)
+
+
+def _turf(px, top=.58):
+    px = floor(px, "silver_grass", top, 4, 1.25, .85, 30)
+    y = np.arange(H, dtype=np.float32)[:, None, None]
+    a = np.clip((y - H * top) / 30, 0, 1)
+    return np.clip(px * (1 - a) + px * np.array((1.10, 1.04, .74), np.float32) * a, 0, 1)
+
+
+def mounds():
+    return stand(_turf(_downs()), [("th_mound_door", .24, .72, .36, .06), ("th_mound_door", .78, .66, .22, .22, 1), ("ent_side_standing_stones_a", .50, .70, .30, .08), ("th_ancestor", .94, .82, .44, .0)])
+
+
+def tingstad():
+    return stand(floor(_downs(), "rutted_path", .59, 4, 1.05, .7, 30), [("th_mound_door", .10, .68, .24, .16), ("th_longhouse", .38, .69, .36, .10), ("th_cottage", .68, .69, .32, .10), ("th_gong", .90, .78, .28, .0), ("uc_coffin_stack", .20, .80, .20, .0)])
+
+
+def speaking():
+    px = _turf(_downs((.22, .28, .50), (.96, .66, .50)))
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+    r = np.hypot((x / W - .5) / .62, (y / H - .84) / .24)
+    for k in (1.0, .82, .64):                                  # the steps, cut down to the chalk
+        w = np.exp(-(((r - k) / .022) ** 2)) * (y > H * .59)
+        px = px * (1 - w[..., None] * .8) + np.array((.94, .92, .86), np.float32) * w[..., None] * .8
+    return stand(px, [("th_war_banner", .14, .70, .36, .10), ("th_war_banner", .86, .70, .36, .10, 1), ("th_runestone", .50, .68, .30, .08)])
+
+
+def deepgraves():
+    px = _turf(_downs())
+    sk = cv2.resize(np.tile(tex("open_sky"), (2, 3, 1)), (W, H), interpolation=cv2.INTER_AREA) * 1.05
+    for cx, cy, a, b in ((.26, .74, .11, .050), (.70, .70, .09, .036), (.52, .88, .15, .060)):
+        q = np.float32([[W * (cx - a * .82), H * (cy - b)], [W * (cx + a * .82), H * (cy - b)], [W * (cx + a), H * (cy + b)], [W * (cx - a), H * (cy + b)]])
+        rim, m = np.zeros((H, W), np.float32), np.zeros((H, W), np.float32)
+        cv2.fillConvexPoly(m, q.astype(np.int32), 1.0, cv2.LINE_AA)
+        rim = cv2.dilate(m, np.ones((25, 25), np.uint8))
+        px = px * (1 - rim[..., None]) + np.array((.27, .19, .14), np.float32) * rim[..., None]
+        px = px * (1 - m[..., None]) + sk * m[..., None]
+    return stand(np.clip(px, 0, 1), [("th_chain_bollard", .40, .72, .20, .04), ("th_chain_bollard", .84, .72, .20, .04), ("uc_coffin_stack", .10, .80, .30, .0), ("sn_rope_coil", .92, .88, .14, .0)])
+
+
+def turned():
+    px = _turf(_downs((.26, .34, .52), (.78, .74, .72))) * np.array((.84, .88, .98), np.float32)
+    return stand(px, [("ent_side_standing_stones_a", x, f, h, z) for x, f, h, z in ((.22, .62, .28, .3), (.40, .61, .24, .35), (.58, .61, .26, .35), (.76, .63, .30, .25), (.08, .76, .48, .06), (.92, .78, .54, .0))])
+
+
+def longbarrow():
+    px = _walled("block_wall", "studded_slabs", (1.02, .98, .90), .60, .58)
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+    t = np.abs(x / W - .5) / (.045 + .20 * np.clip((y / H - .60) / .40, 0, 1))
+    a = (np.clip((1 - t) * 30, 0, 1) * (y > H * .60))[..., None]
+    px = px * (1 - a) + (px.mean(2, keepdims=True) * np.array((1.25, .36, .30), np.float32)) * a
+    px = stand(np.clip(px, 0, 1), [("th_ancestor", .16, .72, .54, .14), ("th_ancestor", .84, .72, .54, .14), ("th_war_banner", .33, .64, .40, .20), ("th_war_banner", .67, .64, .40, .20), ("sarcophagus", .08, .84, .24, .0)])
+    return _lamps(px, [(.26, .46, .16, .34), (.74, .46, .16, .34), (.50, .56, .10, .4)])
+
+
+def hanging():
+    px = sky((.24, .50, .86), (.84, .92, .98), .8)
+    roof = cv2.resize(np.tile(tex("scree"), (3, 7, 1)), (W, H), interpolation=cv2.INTER_AREA) * .42
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+    a = np.clip((H * (.20 + .03 * np.sin(x / 90) + .02 * np.sin(x / 33)) - y) / 5, 0, 1)[..., None]
+    px = px * (1 - a) + roof * a
+    for (cx, long, h) in ((.14, .34, .20), (.30, .26, .16), (.44, .38, .13), (.60, .28, .17), (.74, .42, .15), (.88, .30, .22)):          # the boxes, on their ropes
+        x0 = W * cx
+        down = np.clip((y / H - long) / h, 0, 1)
+        wide = H * h * (.26 + .22 * np.minimum(down / .28, 1 - .55 * np.clip((down - .28) / .72, 0, 1)))                # shoulders, and it goes in to the feet
+        rope = (np.abs(x - x0) < 2.4) & (y < H * long)
+        px = np.where(rope[..., None], np.array((.70, .54, .32), np.float32), px)
+        box = np.clip((wide / 2 - np.abs(x - x0)) / 1.5, 0, 1) * np.clip((y - H * long) / 1.5, 0, 1) * np.clip((H * (long + h) - y) / 1.5, 0, 1)
+        edge = (np.abs(np.abs(x - x0) - wide / 2) < 4) | (np.abs(y - H * long) < 4) | (np.abs(y - H * (long + h)) < 4)
+        plank = cv2.resize(np.tile(tex("tarred_planks").transpose(1, 0, 2), (3, 6, 1)), (W, H), interpolation=cv2.INTER_AREA) * 1.7 * np.where(edge, .4, 1.0)[..., None]
+        px = px * (1 - box[..., None]) + np.clip(plank, 0, 1) * box[..., None]
+    return stand(floor(np.clip(px, 0, 1), "studded_slabs", .70, 4, 1.05, .6, 6), [("th_chain_bollard", .10, .82, .20, .0), ("sn_rope_coil", .90, .86, .16, .0)])
+
+
+def sett():
+    px = _walled("plowed", "rutted_path", (1.04, .90, .80), .62, .50)
+    return _lamps(stand(np.clip(px, 0, 1), [("ashx_frost_sarcophagus", .80, .72, .26, .12), ("cs_haystack", .24, .74, .26, .1), ("asp_ferns", .06, .82, .16, .0)]), [(.5, .62, .24, .24)])
+
+
+ALL = dict(mounds=mounds, tingstad=tingstad, speaking=speaking, deepgraves=deepgraves, turned=turned, longbarrow=longbarrow, hanging=hanging, sett=sett, gorge=gorge, milltown=milltown, washing=washing, flour=flour, lastfall=lastfall, millroom=millroom, behind=behind, dryrace=dryrace, wood=wood, village=village, lane=lane, birches=birches, ford=ford, still=still, hall=hall, rings=rings, den=den, farm=farm, barley=barley, red=red, cabbage=cabbage, furrows=furrows, barn=barn, mole=mole, cellar=cellar, steppe=steppe, shade=shade, boots=boots, shins=shins, hollow=hollow, apron=apron, quarry=quarry, fjord=fjord, shingle=shingle, edge=edge, fell=fell, keel=keel, salt=salt, pool=pool)
 if __name__ == "__main__":
     for n in sys.argv[1:] or ALL:
         save("th_" + n, ALL[n]())

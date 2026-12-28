@@ -666,6 +666,11 @@ SUNNAVANG = {
     "weather": [{"layer": "atm_golden_motes", "strength": 0.26, "floor": 0.12, "tile": 15, "speed": (2, 1)}, {"layer": "shade_cloud_shadows", "strength": 0.10, "floor": 0.04, "tile": 44, "speed": (2, 1)}],
     "glows": {"strength": 0.9},
 }
+#: Kvernfoss: spray off the falls, and the sun in it (Thunvald, 27 Dec 2026)
+KVERNFOSS = {
+    "weather": [{"layer": "atm_mist_wisps", "strength": 0.16, "floor": 0.08, "tile": 26, "speed": (3, -1)}, {"layer": "atm_golden_motes", "strength": 0.10, "floor": 0.04, "tile": 16, "speed": (1, 1)}],
+    "glows": {"strength": 0.9},
+}
 #: Barskog: three in the afternoon, and the snow coming straight down, and the windows (Thunvald, 27 Dec 2026)
 BARSKOG = {
     "shade": [{"layer": "shade_night", "strength": 0.34}, {"layer": "shade_cave_vignette", "strength": 0.12}],

@@ -42,11 +42,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "strength": 29,
-        "stamina": 38
+        "strength": 23,
+        "stamina": 30
       },
       "secondary_stats": {
-        "defense_rating": 22
+        "defense_rating": 29,
+        "dodge_rating": 17
       },
       "stat_template": "str_physical",
       "item_id": "snv_spring_from_the_big_trap"
@@ -58,11 +59,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 34
+        "intellect": 41
       },
       "secondary_stats": {
-        "healing_power": 58,
-        "mp5": 5
+        "healing_power": 56,
+        "mp5": 4
       },
       "armor_type": "cloth",
       "armor_value": 173,
@@ -96,10 +97,13 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 38,
-        "stamina": 38
+        "intellect": 20,
+        "stamina": 20
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 50,
+        "spell_hit_rating": 14
+      },
       "stat_template": "str_int_hybrid",
       "item_id": "snv_everything_shiny"
     },
@@ -774,11 +778,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 37,
-        "intellect": 37
+        "agility": 32,
+        "intellect": 32
       },
       "secondary_stats": {
-        "attack_power": 63
+        "attack_power": 58,
+        "crit_chance_physical": 17
       },
       "armor_type": "mail",
       "armor_value": 677,

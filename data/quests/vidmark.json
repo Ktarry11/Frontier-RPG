@@ -1892,11 +1892,11 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 7
+            "intellect": 17
           },
           "secondary_stats": {
-            "healing_power": 28,
-            "crit_chance_spell": 7
+            "healing_power": 24,
+            "haste": 6
           },
           "armor_value": 128,
           "required_level": 60,
@@ -1913,11 +1913,11 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 11
+            "strength": 20
           },
           "secondary_stats": {
-            "attack_power": 28,
-            "haste": 9
+            "attack_power": 18,
+            "haste": 6
           },
           "armor_value": 308,
           "required_level": 60,
@@ -1934,10 +1934,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 15
+            "intellect": 21
           },
           "secondary_stats": {
-            "frost_spell_power": 42
+            "spell_power": 27,
+            "haste": 7
           },
           "armor_value": 78,
           "required_level": 60,

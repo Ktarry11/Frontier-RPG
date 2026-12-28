@@ -46,7 +46,7 @@ Kyle: "you can wire in the portals and lock it behind clearing Fallen Bluffs on 
 
 | What | What fixed it | What keeps it fixed |
 |---|---|---|
-| There wasn't a second continent | The first four of Thunvald's countries, level 60 and item level 74 to 76, each with a dungeon and two caves: **Skarhavn, Vidmark, Sunnavang and Barskog** (a brief for each in docs) | the usual checks |
+| There wasn't a second continent | The first five of Thunvald's countries, level 60 and item level 74 to 76, each with a dungeon and two caves: **Skarhavn, Vidmark, Sunnavang, Barskog and Kvernfoss** (a brief for each in docs) | the usual checks |
 | Three ways in, one from each continent | A skiff at Aurelion, a zeppelin in Durotar and a giants' stair in the Hinterlands (`world/homebrew_zones.py`) | `tools/qa_portals.py` |
 | Nobody should get in yet, or hear about it | `world/zone_gates.ZONE_NEEDS_RAID`: shut until you've beaten the Fallen Bluff on Unbound, and until then it's not in the dungeon finder, the Atlas, the achievements, the Storied count, a friend's letters or on the world map | `tools/qa_thunvald_gate.py` |
 | A cutscene for each way in (Kyle's twelve paintings) | `world/cutscenes.py` WAYS_IN: a scene can belong to a door now, and there's a keepsake for each that plays it again | |

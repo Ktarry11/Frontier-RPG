@@ -3,6 +3,7 @@
   "mark": "frontier_mark",
   "heroic_only_chance": 0.2,
   "heroic_only": {
+    "The Runner": "kvf_when",
     "The Green Huntsman": "bsk_the_fortieth_button",
     "The Old Woman of the Last Sheaf": "snv_handful_from_before",
     "What He'd Rather You Didn't Know": "vdm_looked_after",
@@ -6935,6 +6936,30 @@
       "bound": true,
       "never_drops": true,
       "set_id": "fq_binders_covenant"
+    },
+    "kvf_when": {
+      "name": "The Word for Stop",
+      "slot": "hands",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 12
+      },
+      "secondary_stats": {
+        "attack_power": 33,
+        "hit_rating": 12
+      },
+      "armor_value": 309,
+      "required_level": 60,
+      "sell_price": 14852,
+      "flavor_text": "It's a pair of big mail mittens, held up with the palms out. Anybody would know what you meant.",
+      "identity": "hunter_precise",
+      "icon_id": "gear_epic_hx_reserve_mail_hands",
+      "heroic_only": "The Runner",
+      "bound": true
     },
     "bsk_the_fortieth_button": {
       "name": "The Fortieth Button",

@@ -1,0 +1,825 @@
+{
+  "_notes": "Kvernfoss's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/kvernfoss_data.py.",
+  "The One-Legged Heron": [
+    {
+      "name": "Waders for One",
+      "slot": "legs",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 62,
+        "agility": 62
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 500,
+      "stat_template": "agi_physical",
+      "item_id": "kvf_waders_for_one"
+    },
+    {
+      "name": "Gray Primary, Kept Dry",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 71,
+        "mp5": 6
+      },
+      "stat_template": "spi_healer",
+      "item_id": "kvf_gray_primary,_kept_dry"
+    },
+    {
+      "name": "Boathook Beak",
+      "slot": "two_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 81,
+        "stamina": 104
+      },
+      "secondary_stats": {
+        "dodge_rating": 74,
+        "parry_rating": 61
+      },
+      "weapon_damage_min": 339,
+      "weapon_damage_max": 459,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "kvf_boathook_beak"
+    },
+    {
+      "name": "Collar of Standing Still",
+      "slot": "neck",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 38,
+        "stamina": 38
+      },
+      "secondary_stats": {},
+      "stat_template": "str_int_hybrid",
+      "item_id": "kvf_collar_of_standing_still"
+    }
+  ],
+  "The Pike That Nobody Mentions": [
+    {
+      "name": "Somebody's Anchor, Swallowed",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "spirit": 30,
+        "intellect": 24
+      },
+      "secondary_stats": {
+        "healing_power": 74,
+        "mp5": 6
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "kvf_somebodys_anchor,_swallowed",
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Pikeskin Vest",
+      "slot": "chest",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 62,
+        "stamina": 62
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 500,
+      "stat_template": "agi_physical",
+      "item_id": "kvf_pikeskin_vest"
+    },
+    {
+      "name": "Tow Rope, With a Tune in It",
+      "slot": "waist",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 31,
+        "intellect": 31
+      },
+      "secondary_stats": {
+        "attack_power": 51
+      },
+      "armor_type": "mail",
+      "armor_value": 554,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "kvf_tow_rope,_with_a_tune_in_it"
+    },
+    {
+      "name": "Scale as Big as a Tray",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 62
+      },
+      "armor_value": 1554,
+      "block_value": 181,
+      "stat_template": "str_physical",
+      "item_id": "kvf_scale_as_big_as_a_tray",
+      "secondary_stats": {
+        "defense_rating": 23,
+        "parry_rating": 14
+      }
+    }
+  ],
+  "The Tenth Mill": [
+    {
+      "name": "Front Doorknob",
+      "slot": "ring",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 29,
+        "stamina": 38
+      },
+      "secondary_stats": {
+        "defense_rating": 22
+      },
+      "stat_template": "str_physical",
+      "item_id": "kvf_front_doorknob"
+    },
+    {
+      "name": "Shingles Off the North Side",
+      "slot": "shoulder",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 42,
+        "dodge_rating": 28
+      },
+      "armor_type": "plate",
+      "armor_value": 1015,
+      "stat_template": "str_physical",
+      "item_id": "kvf_shingles_off_the_north_side"
+    },
+    {
+      "name": "Sill-Warmed Slippers",
+      "slot": "feet",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "spell_power": 66,
+        "crit_chance_spell": 18
+      },
+      "armor_type": "cloth",
+      "armor_value": 173,
+      "stat_template": "int_caster",
+      "item_id": "kvf_sill_warmed_slippers"
+    },
+    {
+      "name": "Oilcan That He Kept Full",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 15,
+        "spirit": 15
+      },
+      "secondary_stats": {
+        "healing_power": 41
+      },
+      "stat_template": "spi_healer",
+      "item_id": "kvf_oilcan_that_he_kept_full"
+    }
+  ],
+  "The Eel in the Wheel-Pit": [
+    {
+      "name": "Grating Cover",
+      "slot": "chest",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 38,
+        "stamina": 49
+      },
+      "secondary_stats": {
+        "defense_rating": 46,
+        "dodge_rating": 28
+      },
+      "armor_type": "plate",
+      "armor_value": 1200,
+      "stat_template": "str_physical",
+      "item_id": "kvf_grating_cover"
+    },
+    {
+      "name": "Belt That Won't Stay Dry",
+      "slot": "waist",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 41
+      },
+      "secondary_stats": {
+        "healing_power": 56,
+        "mp5": 4
+      },
+      "armor_type": "cloth",
+      "armor_value": 173,
+      "stat_template": "spi_healer",
+      "item_id": "kvf_belt_that_wont_stay_dry"
+    },
+    {
+      "name": "Eel-Rake",
+      "slot": "two_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 83,
+        "intellect": 83
+      },
+      "secondary_stats": {
+        "attack_power": 141
+      },
+      "weapon_damage_min": 339,
+      "weapon_damage_max": 459,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "kvf_eel_rake"
+    },
+    {
+      "name": "Warm Pink Band",
+      "slot": "ring",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 30,
+        "stamina": 30
+      },
+      "secondary_stats": {
+        "spell_power": 39
+      },
+      "stat_template": "int_caster",
+      "item_id": "kvf_warm_pink_band"
+    }
+  ],
+  "The Great Spur Wheel, Off Its Shaft": [
+    {
+      "name": "One Oak Tooth, Shod in Iron",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 36,
+        "stamina": 46
+      },
+      "secondary_stats": {
+        "defense_rating": 45,
+        "parry_rating": 27
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "kvf_one_oak_tooth,_shod_in_iron"
+    },
+    {
+      "name": "Sleeve That Got Caught",
+      "slot": "wrist",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 26,
+        "stamina": 26
+      },
+      "secondary_stats": {
+        "attack_power": 48,
+        "crit_chance_physical": 14
+      },
+      "armor_type": "leather",
+      "armor_value": 346,
+      "stat_template": "agi_physical",
+      "item_id": "kvf_sleeve_that_got_caught"
+    },
+    {
+      "name": "Hub Plate Helm",
+      "slot": "head",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 70
+      },
+      "secondary_stats": {
+        "defense_rating": 38,
+        "parry_rating": 23
+      },
+      "armor_type": "plate",
+      "armor_value": 1015,
+      "stat_template": "str_physical",
+      "item_id": "kvf_hub_plate_helm"
+    },
+    {
+      "name": "Lost Shaft, Pared Down",
+      "slot": "two_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 68,
+        "spirit": 68
+      },
+      "secondary_stats": {
+        "healing_power": 185
+      },
+      "weapon_damage_min": 138,
+      "weapon_damage_max": 187,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "kvf_lost_shaft,_pared_down"
+    }
+  ],
+  "The Damsel, Who Never Stops Talking": [
+    {
+      "name": "Her Last Word",
+      "slot": "neck",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 23
+      },
+      "secondary_stats": {
+        "spell_power": 58,
+        "crit_chance_spell": 16
+      },
+      "stat_template": "int_caster",
+      "item_id": "kvf_her_last_word"
+    },
+    {
+      "name": "Rattle-Iron Dirk",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 35,
+        "agility": 35
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 22,
+        "hit_rating": 21
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "kvf_rattle_iron_dirk"
+    },
+    {
+      "name": "Shaken-Loose Leggings",
+      "slot": "legs",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 43,
+        "intellect": 43
+      },
+      "secondary_stats": {
+        "attack_power": 77,
+        "haste": 24
+      },
+      "armor_type": "mail",
+      "armor_value": 800,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "kvf_shaken_loose_leggings"
+    },
+    {
+      "name": "Shoes With a Good Deal to Say",
+      "slot": "feet",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 34
+      },
+      "secondary_stats": {
+        "healing_power": 58,
+        "mp5": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 173,
+      "stat_template": "spi_healer",
+      "item_id": "kvf_shoes_with_a_good_deal_to_say"
+    }
+  ],
+  "The Dust, Waiting for a Candle": [
+    {
+      "name": "Lantern With a Good Tight Glass",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 18,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "spell_power": 23
+      },
+      "stat_template": "int_caster",
+      "item_id": "kvf_lantern_with_a_good_tight_glass"
+    },
+    {
+      "name": "Bolting-Cloth Veil",
+      "slot": "head",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 42
+      },
+      "secondary_stats": {
+        "healing_power": 71,
+        "mp5": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 211,
+      "stat_template": "spi_healer",
+      "item_id": "kvf_bolting_cloth_veil"
+    },
+    {
+      "name": "Gloves That Don't Spark",
+      "slot": "hands",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 29,
+        "agility": 29
+      },
+      "secondary_stats": {
+        "attack_power": 54,
+        "haste": 17
+      },
+      "armor_type": "leather",
+      "armor_value": 346,
+      "stat_template": "agi_physical",
+      "item_id": "kvf_gloves_that_dont_spark"
+    },
+    {
+      "name": "Loft Window Bow",
+      "slot": "ranged",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 26,
+        "intellect": 26
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 16,
+        "hit_rating": 15
+      },
+      "weapon_damage_min": 213,
+      "weapon_damage_max": 289,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "kvf_loft_window_bow"
+    }
+  ],
+  "The Runner": [
+    {
+      "name": "Cracked Harp of the Runner Stone",
+      "slot": "two_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 91,
+        "stamina": 117
+      },
+      "secondary_stats": {
+        "defense_rating": 69
+      },
+      "weapon_damage_min": 339,
+      "weapon_damage_max": 459,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "kvf_cracked_harp_of_the_runner_stone"
+    },
+    {
+      "name": "Rynd-Iron Girdle",
+      "slot": "waist",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 28,
+        "dodge_rating": 17
+      },
+      "armor_type": "plate",
+      "armor_value": 831,
+      "stat_template": "str_physical",
+      "item_id": "kvf_rynd_iron_girdle"
+    },
+    {
+      "name": "Miller's Dusted Mantle",
+      "slot": "shoulder",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 27,
+        "spirit": 27
+      },
+      "secondary_stats": {
+        "healing_power": 74,
+        "mp5": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 211,
+      "stat_template": "spi_healer",
+      "item_id": "kvf_millers_dusted_mantle"
+    },
+    {
+      "name": "Eye of the Stone",
+      "slot": "ring",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 23,
+        "stamina": 23
+      },
+      "secondary_stats": {
+        "spell_power": 57,
+        "haste": 15
+      },
+      "stat_template": "str_int_hybrid",
+      "item_id": "kvf_eye_of_the_stone"
+    }
+  ],
+  "Nobody Said When": [
+    {
+      "name": "Quern Handle, Still Turning",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "intellect": 32
+      },
+      "secondary_stats": {
+        "spell_power": 80,
+        "crit_chance_spell": 21
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 2.4,
+      "stat_template": "int_caster",
+      "item_id": "kvf_quern_handle,_still_turning"
+    },
+    {
+      "name": "Salt-Stiff Cloak",
+      "slot": "back",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 23,
+        "stamina": 30
+      },
+      "secondary_stats": {
+        "defense_rating": 29,
+        "dodge_rating": 17
+      },
+      "armor_type": "cloth",
+      "armor_value": 153,
+      "stat_template": "str_physical",
+      "item_id": "kvf_salt_stiff_cloak"
+    },
+    {
+      "name": "Attic Boots, Full to the Top",
+      "slot": "feet",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 31,
+        "intellect": 31
+      },
+      "secondary_stats": {
+        "attack_power": 51
+      },
+      "armor_type": "mail",
+      "armor_value": 554,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "kvf_attic_boots,_full_to_the_top"
+    },
+    {
+      "name": "Two Words on a String",
+      "slot": "neck",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 38,
+        "stamina": 38
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "kvf_two_words_on_a_string"
+    }
+  ],
+  "Everything That Nobody Heard": [
+    {
+      "name": "Speaking Tube",
+      "slot": "ranged",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 20,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "spell_power": 50,
+        "spell_hit_rating": 14
+      },
+      "weapon_damage_min": 213,
+      "weapon_damage_max": 289,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "kvf_speaking_tube"
+    },
+    {
+      "name": "Hood With the Ears Left Out",
+      "slot": "head",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 31,
+        "spirit": 31
+      },
+      "secondary_stats": {
+        "healing_power": 83
+      },
+      "armor_type": "cloth",
+      "armor_value": 211,
+      "stat_template": "spi_healer",
+      "item_id": "kvf_hood_with_the_ears_left_out"
+    },
+    {
+      "name": "Answer, Three Hundred Years Late",
+      "slot": "ring",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 23
+      },
+      "secondary_stats": {
+        "spell_power": 58,
+        "crit_chance_spell": 16
+      },
+      "stat_template": "int_caster",
+      "item_id": "kvf_answer,_three_hundred_years_late"
+    },
+    {
+      "name": "Echoing Pauldrons",
+      "slot": "shoulder",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 37,
+        "intellect": 37
+      },
+      "secondary_stats": {
+        "attack_power": 63
+      },
+      "armor_type": "mail",
+      "armor_value": 677,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "kvf_echoing_pauldrons"
+    }
+  ],
+  "The Old Dog Otter": [
+    {
+      "name": "Drawer Front",
+      "slot": "off_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 58
+      },
+      "armor_value": 1554,
+      "block_value": 181,
+      "stat_template": "str_physical",
+      "item_id": "kvf_drawer_front",
+      "secondary_stats": {
+        "defense_rating": 21,
+        "dodge_rating": 13
+      }
+    },
+    {
+      "name": "Holt-Warm Jerkin",
+      "slot": "chest",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 38,
+        "agility": 38
+      },
+      "secondary_stats": {
+        "attack_power": 68,
+        "hit_rating": 22
+      },
+      "armor_type": "leather",
+      "armor_value": 500,
+      "stat_template": "agi_physical",
+      "item_id": "kvf_holt_warm_jerkin"
+    },
+    {
+      "name": "Eel-Cracking Stone",
+      "slot": "main_hand",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "agility": 37,
+        "intellect": 37
+      },
+      "secondary_stats": {
+        "attack_power": 64
+      },
+      "weapon_damage_min": 251,
+      "weapon_damage_max": 340,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "kvf_eel_cracking_stone"
+    },
+    {
+      "name": "Whistle That Brings Sixty",
+      "slot": "neck",
+      "item_level": 76,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 17,
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "spell_power": 69
+      },
+      "stat_template": "str_int_hybrid",
+      "item_id": "kvf_whistle_that_brings_sixty"
+    }
+  ]
+}

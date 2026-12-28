@@ -177,6 +177,11 @@ ZONES = {
         open={"Sunnavang": "handbuilt_home_sunnavang"}, deeps="handbuilt_home_sunnavang_deeps", dungeon=("The Tithe Barn",),
         doors=[("Durotar", (103, 38), (103, 42), "coastal_props/zeppelin_orc", (12, 8), "Sunnavang", (34, 130))], biome="savanna",
         backgrounds={"Sunnavang": "th_farm", "The Standing Barley": "th_barley", "The Lying-Down": "th_barley", "The Red Acre": "th_red", "The Cabbage Rows": "th_cabbage", "The Furrows": "th_furrows", "The Tithe Barn": "th_barn", "The Mole Run": "th_mole", "The Turnip Cellar": "th_cellar"}, effects="SUNNAVANG"),
+    # nine mills on one river, and it's so loud that they talk with their hands (docs/kvernfoss_brief.md; 60)
+    "Kvernfoss": dict(
+        open={"Kvernfoss": "handbuilt_home_kvernfoss"}, deeps="handbuilt_home_kvernfoss_deeps", dungeon=("The Ninth Mill",),
+        doors=[("Sunnavang", (128, 10), (128, 14), "cave_entrances/ent_gate_kharad", (8, 7), "Kvernfoss", (24, 246))], biome="mythical_forest",
+        backgrounds={"Kvernfoss": "th_gorge", "The Headrace": "th_lastfall", "The Millpond": "th_milltown", "The Drying Green": "th_washing", "The White Bank": "th_flour", "The Last Fall": "th_lastfall", "The Ninth Mill": "th_millroom", "Behind the Last Fall": "th_behind", "The Old Race": "th_dryrace"}, effects="KVERNFOSS"),
     # a winter forest that's dark by three, and there's a lamp in every window (docs/barskog_brief.md; 60)
     "Barskog": dict(
         open={"Barskog": "handbuilt_home_barskog"}, deeps="handbuilt_home_barskog_deeps", dungeon=("The Night Hall",),

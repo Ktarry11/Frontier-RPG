@@ -205,11 +205,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 31,
-        "intellect": 31
+        "agility": 26,
+        "intellect": 26
       },
       "secondary_stats": {
-        "attack_power": 51
+        "attack_power": 48,
+        "crit_chance_physical": 14
       },
       "armor_type": "mail",
       "armor_value": 554,
@@ -389,11 +390,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 15,
-        "spirit": 15
+        "intellect": 12,
+        "spirit": 12
       },
       "secondary_stats": {
-        "healing_power": 41
+        "healing_power": 34,
+        "mp5": 3
       },
       "stat_template": "spi_healer",
       "item_id": "bsk_the_one_lantern_between_them"
@@ -443,11 +445,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 42
+        "intellect": 47
       },
       "secondary_stats": {
-        "healing_power": 71,
-        "mp5": 6
+        "healing_power": 69,
+        "crit_chance_spell": 18
       },
       "armor_type": "cloth",
       "armor_value": 211,
@@ -578,11 +580,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 23
+        "intellect": 36
       },
       "secondary_stats": {
-        "spell_power": 58,
-        "crit_chance_spell": 16
+        "spell_power": 46,
+        "crit_chance_spell": 13
       },
       "stat_template": "int_caster",
       "item_id": "bsk_holly_berry_seal"

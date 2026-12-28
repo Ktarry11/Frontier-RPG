@@ -71,6 +71,7 @@ ZONE_NEEDS_RAID = {z: _THUNVALD for z in (
     "Vidmark", "The Hollow Reeve", "Under Her Apron", "The Short One's Quarry",          # docs/vidmark_brief.md
     "Sunnavang", "The Tithe Barn", "The Mole Run", "The Turnip Cellar",          # docs/sunnavang_brief.md
     "Barskog", "The Night Hall", "Inside the Grandmother", "The Winter Den",          # docs/barskog_brief.md
+    "Kvernfoss", "The Ninth Mill", "Behind the Last Fall", "The Old Race",          # docs/kvernfoss_brief.md
 )}
 #: what each of the ways in looks like until then
 _RAID_REFUSALS = {
@@ -111,7 +112,7 @@ _PRESTIGE_REFUSALS = {
 #: Where a player who is in a gated zone without the level for it (prestige) is put: outside its front door.
 ZONE_FALLBACK = {
     **{z: ("Hinterlands West", 194, 26) for z in ("Barskog", "The Night Hall", "Inside the Grandmother", "The Winter Den")},
-    **{z: ("Durotar", 103, 42) for z in ("Sunnavang", "The Tithe Barn", "The Mole Run", "The Turnip Cellar")},
+    **{z: ("Durotar", 103, 42) for z in ("Sunnavang", "The Tithe Barn", "The Mole Run", "The Turnip Cellar", "Kvernfoss", "The Ninth Mill", "Behind the Last Fall", "The Old Race")},
     **{z: ("Aurelion", 222, 98) for z in ("Skarhavn", "The Upturned Keel", "The Salting Cellar", "The Bell Pool", "Vidmark", "The Hollow Reeve", "Under Her Apron", "The Short One's Quarry")},
     **{z: ("The Undelivered", 148, 16) for z in ("Erythra", "The Warmworks", "The Long Flue", "The Cold Cellar")},
     **{z: ("Central Barrens", 176, 136) for z in ("Nadir", "The Well of Embers", "The Deepest Well", "The Kodo Road")},

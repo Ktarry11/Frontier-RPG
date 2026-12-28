@@ -22696,6 +22696,124 @@
           }
         }
       }
+    },
+    "Kvernfoss": {
+      "name": "Kvernfoss",
+      "open_zone": {
+        "name": "Kvernfoss",
+        "creatures": {
+          "Weir Heron": 3,
+          "Spray Toad": 3,
+          "Race Otter": 3,
+          "Loose Water": 2
+        }
+      },
+      "subzones": {
+        "Kvernfoss": {
+          "name": "Kvernfoss",
+          "safe": true,
+          "creatures": {}
+        },
+        "Courting Rock": {
+          "name": "Courting Rock",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Headrace": {
+          "name": "The Headrace",
+          "creatures": {
+            "Race Otter": 5,
+            "Loose Water": 3,
+            "Wheel-Pit Crab": 3
+          }
+        },
+        "The Millpond": {
+          "name": "The Millpond",
+          "creatures": {
+            "Weir Heron": 4,
+            "Wheel-Pit Crab": 4,
+            "Race Otter": 2,
+            "The Pike That Nobody Mentions": 0
+          }
+        },
+        "The Drying Green": {
+          "name": "The Drying Green",
+          "creatures": {
+            "Flour Moth": 4,
+            "Spray Toad": 3
+          }
+        },
+        "The White Bank": {
+          "name": "The White Bank",
+          "creatures": {
+            "Heap of Flour": 6,
+            "Flour Moth": 4
+          }
+        },
+        "The Trout Stair": {
+          "name": "The Trout Stair",
+          "creatures": {
+            "Weir Heron": 6,
+            "Spray Toad": 3,
+            "Loose Water": 2,
+            "The One-Legged Heron": 0
+          }
+        },
+        "The Water Meadows": {
+          "name": "The Water Meadows",
+          "creatures": {
+            "Spray Toad": 6,
+            "Weir Heron": 3,
+            "The Tenth Mill": 0
+          }
+        },
+        "The Ninth Mill's Yard": {
+          "name": "The Ninth Mill's Yard",
+          "creatures": {
+            "Slipped Cog": 7,
+            "Wheel-Pit Crab": 2
+          }
+        },
+        "The Last Fall": {
+          "name": "The Last Fall",
+          "creatures": {
+            "Warm Eel": 6,
+            "Loose Water": 4
+          }
+        }
+      },
+      "caves": {
+        "The Ninth Mill": {
+          "name": "The Ninth Mill",
+          "creatures": {
+            "Flour Moth": 4,
+            "Heap of Flour": 4,
+            "Loose Water": 4,
+            "Slipped Cog": 4,
+            "Wheel-Pit Crab": 4,
+            "Nobody Said When": 0,
+            "The Damsel, Who Never Stops Talking": 0,
+            "The Dust, Waiting for a Candle": 0,
+            "The Eel in the Wheel-Pit": 0,
+            "The Great Spur Wheel, Off Its Shaft": 0,
+            "The Runner": 0
+          }
+        },
+        "Behind the Last Fall": {
+          "name": "Behind the Last Fall",
+          "creatures": {
+            "Word That Got Away": 4,
+            "Everything That Nobody Heard": 0
+          }
+        },
+        "The Old Race": {
+          "name": "The Old Race",
+          "creatures": {
+            "Blind Crayfish": 4,
+            "The Old Dog Otter": 0
+          }
+        }
+      }
     }
   }
 }

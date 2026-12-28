@@ -7565,6 +7565,12 @@
        "x": 26,
        "y": 128,
        "continent": "kalimdor"
+      },
+      {
+       "to": "Kvernfoss",
+       "x": 128,
+       "y": 10,
+       "continent": "thunvald"
       }
      ]
     },
@@ -7602,6 +7608,43 @@
        "x": 26,
        "y": 222,
        "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "Kvernfoss": {
+     "w": 244,
+     "h": 298,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "kvernfoss.png",
+     "ways": [
+      {
+       "to": "The Old Race",
+       "x": 14,
+       "y": 118,
+       "kind": "cave"
+      },
+      {
+       "to": "Behind the Last Fall",
+       "x": 160,
+       "y": 250,
+       "kind": "cave"
+      },
+      {
+       "to": "The Ninth Mill",
+       "x": 218,
+       "y": 222,
+       "kind": "dungeon"
+      }
+     ],
+     "next": [
+      {
+       "to": "Sunnavang",
+       "x": 14,
+       "y": 244,
+       "continent": "thunvald"
       }
      ]
     }
@@ -8154,6 +8197,24 @@
    "x": 138,
    "y": 146,
    "continent": "eastern_kingdoms"
+  },
+  "The Old Race": {
+   "zone": "Kvernfoss",
+   "x": 14,
+   "y": 118,
+   "continent": "thunvald"
+  },
+  "Behind the Last Fall": {
+   "zone": "Kvernfoss",
+   "x": 160,
+   "y": 250,
+   "continent": "thunvald"
+  },
+  "The Ninth Mill": {
+   "zone": "Kvernfoss",
+   "x": 218,
+   "y": 222,
+   "continent": "thunvald"
   },
   "The Ochre Pit": {
    "zone": "Madderfell",
