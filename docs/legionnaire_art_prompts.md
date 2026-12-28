@@ -1,12 +1,13 @@
-# Legionnaire art prompts (for whenever Kyle has unpacked)
+# Legionnaire art prompts (asked for on 28 Dec 2026)
 
 Kyle, 28 Dec 2026: "Don't worry about art right away... Just build it and keep prompts for later." Nothing here is needed to play him: every skill, talent, set piece and the class icon has a recolored stand-in in the game now. When a sheet comes in it's cut with `tools/asset_pipeline/slice_ability_icons.py` and the ids under its block.
 
 - **LG1 to LG4:** 144 icons, 36 a sheet. All 54 skills, all 78 talents that don't teach a skill, two takes on the class icon, the class book and its three trinkets, and six status pictures.
 - **LG5:** the two armor sets, fourteen pieces.
-- **LG6:** the crest in the spellbook and the helmet in the Constellation.
+- **LG6:** the stamp in the spellbook.
+- **LG7:** the helmet in the Constellation.
 
-**Pictures to attach, if you want the style matched exactly:** any three Warrior icons (Shield Wall, Revenge, Mortal Strike). The prompts stand on their own without them.
+**Pictures to attach:** LG1 to LG4 take "Reference icons", LG5 takes "Reference armor", and LG6 and LG7 say theirs under the prompt. LG1 to LG5 stand on their own without them.
 
 ---
 
@@ -96,16 +97,20 @@ Cut with the ids: `t0_legionnaire_` head, shoulder, chest, wrist, hands, waist, 
 
 ---
 
-## SHEET LG6: the crest and the constellation (paste this whole block)
+## SHEET LG6: the spellbook stamp (paste this whole block)
 
 ```
-Generate ONE image, 1024x512, split into two halves with nothing crossing the middle.
-
-LEFT HALF: a flat pale parchment background (#E8D9B8) and, centred on it, one emblem drawn as an old brown-ink woodcut engraving in a single dark brown (#4B2C19) with fine hatching: an open-faced legion helmet with a wide crest, set on a tall dented shield, with two broken arrows crossed behind it. No other colours.
-
-RIGHT HALF: a pure black background and, centred on it, the same open-faced legion helmet with a wide crest, seen from the front, made of light: thin glowing pale-gold edges, dark blue engraved metal inside them, and a very soft blue glow round the outside. The helmet's lowest point is its two cheek guards, and there's a clear gap between them.
-
-No text, no letters or numbers, no frames, no people.
+Generate ONE image, 1024x1536, portrait. A flat, plain, pale parchment background (#E8D9B8) with nothing else on it, and one emblem centred on it with a clear margin on every side. The emblem is drawn as an old woodcut engraving in a single dark brown ink (#4B2C19), with crisp outlines and fine hatching for the shading, exactly like the attached reference emblems. It shows an open-faced legion helmet with a wide crest, set on a tall dented shield, with two broken arrows crossed behind the shield. The helmet is the clear subject and reads at a small size. No other colours, no grey, no shadow on the parchment, no text, no letters or numbers, no frame and no people.
 ```
 
-Goes in as `assets/ui/spellbook/class_legionnaire.png` and `assets/ui/sky/fig_legionnaire.png`.
+Attach: "Reference spellbook stamps". Goes in as `assets/ui/spellbook/class_legionnaire.png`.
+
+---
+
+## SHEET LG7: the constellation (paste this whole block)
+
+```
+Generate ONE image, 1024x1024. A pure flat black background (#000000) and one figure centred on it: an open-faced legion helmet with a wide crest, seen straight from the front and perfectly symmetrical. Keep the exact outline, size and position of the helmet in the attached shape reference, because stars are laid along its edges: the wide crest at the top, the domed brow under it, the open face, and the two long cheek guards with a clear gap between them, which are the lowest points. Paint it in the style of the attached style references: thin glowing pale-gold edges, dark blue engraved metal with fine scrollwork inside them, and a very soft wispy blue glow round the outside that fades to pure black well before the border. No stars, no text, no letters or numbers, no frame and no people.
+```
+
+Attach: "Reference constellation shape" and "Reference constellation style". Goes in as `assets/ui/sky/fig_legionnaire.png`.
