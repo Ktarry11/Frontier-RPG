@@ -163,7 +163,7 @@ def paint(tid, nodes):
     want = {"fire": FIRE, "burn": FIRE, "scorch": FIRE, "cold": ICE, "frost": ICE, "spark": STORM, "wire": STORM, "crack": STORM, "stone": STONE, "weight": STONE, "breaks": STONE}
     step, k = max(1, len(pool) // 28), 0
     for i, n in enumerate(nodes):
-        if n["icon_id"] != n["talent_id"]:
+        if n["icon_id"] != n["talent_id"] or (d / f"{n['talent_id']}.png").exists():          # Kyle's own are in (tools/slice_legionnaire_art.py)
             continue
         tint = next((c for w, c in want.items() if w in n["talent_id"]), pals[i % len(pals)])
         src_ = {"eye_for_a_gap": "rogue_expose_armor", "came_in_running": "rogue_sprint"}.get(n["talent_id"][len(tid) + 1:])     # these two fell on pictures that were cut badly

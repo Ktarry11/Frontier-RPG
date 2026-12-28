@@ -187,7 +187,8 @@ def icons():
             p = d / f"{model}.png"
             missing.append(src)
         im = turn(Image.open(p).convert("RGBA"), TINT[tint], .22, 1.05)
-        (im if isinstance(im, Image.Image) else Image.fromarray(im)).save(d / f"legionnaire_{sid}.png")
+        if not (d / f"legionnaire_{sid}.png").exists():          # Kyle's own are in (tools/slice_legionnaire_art.py)
+            (im if isinstance(im, Image.Image) else Image.fromarray(im)).save(d / f"legionnaire_{sid}.png")
     print("icons; no picture for", missing)
 
 

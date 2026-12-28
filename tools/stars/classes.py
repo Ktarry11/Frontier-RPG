@@ -137,7 +137,8 @@ RING = [
 #: classes that joined after the sky was drawn. The ring's thirty-one stay exactly where they are, so nobody's lit stars move: a late class gets a place of its own in the dark
 #: between two arms of the spiral. `at`: which way (degrees clockwise from the top) and how far out its picture's centre is. (The gap across from this one, 138 degrees, is still empty.)
 LATE = [
- dict(cls="Legionnaire", at=(318.0, 10560.0), shape=["0,-10 0,1", "-2,-6 -5,-8 -7,-2 -6,4 0,7 6,4 7,-2 5,-8 2,-6", "-2,-6 -1.6,0 -5,1.5 0,1 5,1.5 1.6,0 2,-6", "-6,4 -5,1.5", "6,4 5,1.5", "0,7 -5.5,7.4 -3.5,9.6 0,10.5 3.5,9.6 5.5,7.4 0,7"], start="0,-10", star="0,1", key="0,10.5",
+ dict(cls="Legionnaire", at=(318.0, 10560.0), shape=["0,-10.5 0,-4.6 0,-0.8 0,5.2 0,10.5", "0,5.2 -7.2,5.5 -4,8.9 0,10.5 4,8.9 7.2,5.5 0,5.2", "0,5.2 -3.9,3.7 -6,0.4 -5.7,-1.1 0,-0.8 5.7,-1.1 6,0.4 3.9,3.7 0,5.2",
+      "-5.7,-1.1 -5.6,-5.6 -1.65,-10 -2.2,-3.4 -5.7,-1.1", "5.7,-1.1 5.6,-5.6 1.65,-10 2.2,-3.4 5.7,-1.1"], start="0,-10.5", star="0,-0.8", key="0,10.5",
       notable=("The Helmet", "g:strength_pct:3; g:armor_pct:4"),
       great=[("Returned With Interest", "law:thorns:30; law:per_scars_dmg:1"), ("Paid in Advance", "law:first_strike:60; g:haste:3")],
       road=("A Long Way From the Ring", "g:max_health_pct:3; g:all_damage:3")),

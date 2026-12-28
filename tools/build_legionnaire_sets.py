@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Add the Legionnaire's T0 and T1 sets to data/items/gear_sets.json (idempotent), with their icons.
+"""Add the Legionnaire's T0 and T1 sets to data/items/gear_sets.json (idempotent).
 
-    PYTHONPATH=. python3 tools/build_legionnaire_sets.py [--icons]
+    PYTHONPATH=. python3 tools/build_legionnaire_sets.py
 
 Kyle, 28 Dec 2026: "All plate yes. They'll still be 'physical' in the core". So every piece is worth exactly what the Guardian's is (the file has been tuned by hand since the first
 builders ran, see tools/build_tideweaver_sets.py), and only the names and the T1 bonuses are the Legionnaire's own.
@@ -9,7 +9,7 @@ builders ran, see tools/build_tideweaver_sets.py), and only the names and the T1
     T0  one for each spec (Kyle, the same day: "Also needs T0 and T1 sets for specs")
     T1  one for each spec too; the 2-piece bonuses are the ones every tank and every damage dealer has
 
-ICONS: a recolor of the Warrior's set art until there's a sheet (claude/legionnaire_art_prompts.md); one picture a slot for every version.
+ICONS: Kyle's sheet LG5 (tools/slice_legionnaire_art.py), one picture a slot for every version.
 """
 import copy
 import json
@@ -18,7 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(ROOT), str(ROOT / "tools")]
-from build_tideweaver_sets import ICONS, PATH, T0_SLOTS, T1_SLOTS, _tint  # noqa: E402
+from build_tideweaver_sets import PATH  # noqa: E402
 
 T0_NAME, T0_WORD = "Plate of the Long Road", "Long Road"
 T1_NAME, T1_WORD = "Grudgebearer's Warplate", "Grudgebearer's"
@@ -70,10 +70,6 @@ def main():
     t0, t1 = build(doc["sets"])
     doc["sets"]["t0_legionnaire"], doc["sets"]["t1_legionnaire"] = t0, t1
     PATH.write_text(json.dumps(doc, indent=1) + "\n", encoding="utf-8")
-    if "--icons" in sys.argv:
-        for tier, slots, hue, sat, val in (("t0", T0_SLOTS, 24, 0.55, 0.95), ("t1", T1_SLOTS, 32, 1.05, 1.08)):
-            for slot in slots:
-                _tint(ICONS / f"{tier}_warrior_{slot}.png", ICONS / f"{tier}_legionnaire_{slot}.png", hue, sat, val)
     print(f"t0_legionnaire: {len(t0['variants'])} versions; t1_legionnaire: {len(t1['variants'])} versions")
 
 

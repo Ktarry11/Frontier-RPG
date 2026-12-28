@@ -1,6 +1,6 @@
 # Legionnaire art prompts (asked for on 28 Dec 2026)
 
-Kyle, 28 Dec 2026: "Don't worry about art right away... Just build it and keep prompts for later." Nothing here is needed to play him: every skill, talent, set piece and the class icon has a recolored stand-in in the game now. When a sheet comes in it's cut with `tools/asset_pipeline/slice_ability_icons.py` and the ids under its block.
+**All seven are painted and in the game (28 Dec 2026).** `tools/slice_legionnaire_art.py` cuts them by the ids under each prompt. The first take on the class icon, the helmet, is the one in use.
 
 - **LG1 to LG4:** 144 icons, 36 a sheet. All 54 skills, all 78 talents that don't teach a skill, two takes on the class icon, the class book and its three trinkets, and six status pictures.
 - **LG5:** the two armor sets, fourteen pieces.

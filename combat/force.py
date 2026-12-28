@@ -152,7 +152,7 @@ def _overfull(char):
     on = _has(char, "legionnaire_overfull")
     over = level(char) > OVERFULL and not _t(char, "legionnaire_deep_breath")
     if over and on is None:
-        _put(char, "legionnaire_overfull", "Full to the Brim", 99, char, {"damage_taken_pct": OVERFULL_TAKES}, icon="legionnaire_everything_you_gave_me")
+        _put(char, "legionnaire_overfull", "Full to the Brim", 99, char, {"damage_taken_pct": OVERFULL_TAKES}, icon="legionnaire_status_full_to_the_brim")
     elif not over and on is not None:
         char._discard_effect(on)
 
@@ -234,16 +234,16 @@ def _mark(engine, char, foe, temper, hit):
             foe._discard_effect(old)
         turns = SCORCH_TURNS + int(_t(char, "legionnaire_scorch_turns"))
         e = StatusEffect(STATUS["fire"], "Scorched", EffectType.DOT, turns, potency=per, source_name=char.name, stat_mods={}, real_time_seconds=None)
-        e.damage_school, e.icon_id = "fire", "legionnaire_fire_temper"
+        e.damage_school, e.icon_id = "fire", "legionnaire_status_scorched"
         foe.apply_status_effect(e)
     elif temper == "frost":
-        _put(foe, STATUS["frost"], "Frostbitten", 2, char, {"damage_dealt_pct": -(8.0 + _t(char, "legionnaire_frost_weaken"))}, debuff=True, icon="legionnaire_frost_temper")
+        _put(foe, STATUS["frost"], "Frostbitten", 2, char, {"damage_dealt_pct": -(8.0 + _t(char, "legionnaire_frost_weaken"))}, debuff=True, icon="legionnaire_status_frostbitten")
         from combat.tide import _push
         _push(engine, foe, FROST_PUSH, char)
     elif temper == "nature":
-        _put(foe, STATUS["nature"], "Conductive", 3, char, {"nature_damage_taken_pct": 5.0}, debuff=True, icon="legionnaire_storm_temper")
+        _put(foe, STATUS["nature"], "Conductive", 3, char, {"nature_damage_taken_pct": 5.0}, debuff=True, icon="legionnaire_status_conductive")
     elif temper == "stone":
-        _put(foe, STATUS["stone"], "Crushed", 4, char, {"armor_pct": -(10.0 + _t(char, "legionnaire_crush_armor"))}, debuff=True, icon="legionnaire_stone_temper")
+        _put(foe, STATUS["stone"], "Crushed", 4, char, {"armor_pct": -(10.0 + _t(char, "legionnaire_crush_armor"))}, debuff=True, icon="legionnaire_status_crushed")
 
 
 def answer(engine, char, foe, share=1.0, what="the blow coming back"):
@@ -520,7 +520,7 @@ def after_cast(engine, char, ability, target, before=None):
             if _t(char, "legionnaire_kill_refund") and first[0] is not None and not first[0].is_alive():
                 gain(char, had - level(char), "and the next one", engine)
             turns = FOLLOW_TURNS + (1 if swing_force(char) == SWING_DW and char._offhand_weapon() is not None else 0) + int(_t(char, "legionnaire_longer_follow"))
-            _put(char, "legionnaire_follow_through", "Follow-Through", turns + 1, char, {"all_ability_cost_pct": 1.0}, icon="legionnaire_swing_through")
+            _put(char, "legionnaire_follow_through", "Follow-Through", turns + 1, char, {"all_ability_cost_pct": 1.0}, icon="legionnaire_status_follow_through")
 
     # ---- Cataclysm
     if aid == "legionnaire_hurl_the_shield":
