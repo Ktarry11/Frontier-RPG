@@ -364,6 +364,10 @@ class Item:
 
     def get_rarity_color(self):
         """Return the RGB color tuple for this item's rarity (for UI)."""
+        if getattr(self, "storied", None):
+            from world.storied import hue
+            if hue(self.storied.get("chapter", 1)):
+                return hue(self.storied["chapter"])
         from pathlib import Path
         import json
         rarity_file = Path(__file__).parent.parent / "data" / "items" / "rarity.json"

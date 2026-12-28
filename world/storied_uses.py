@@ -15,9 +15,9 @@ import random
 from entities.consumable import Consumable
 
 #: how much stronger each chapter is than the first
-STRONGER = (1.0, 1.1, 1.2, 1.3, 1.4)
+STRONGER = (1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7)
 #: a bag on each later chapter. Kyle: bags cap at 20 slots
-SLOTS = (None, 14, 16, 18, 20)
+SLOTS = (None, 14, 16, 18, 20, 20, 20, 20)
 STAT_WORDS = {"attack_power": "attack power", "spell_power": "spell power", "healing_power": "healing power", "haste": "Haste Rating", "armor": "armour",
               "crit_chance_physical": "Critical Strike Rating", "crit_chance_spell": "Spell Critical Strike Rating", "dodge_rating": "Dodge Rating"}
 #: a stat for each item level, for a short burst (turns) and for half an hour
@@ -99,6 +99,9 @@ class StoriedUse(Consumable):
         return int(round(self.item_level * 5.0 * self.strength()))
 
     def get_rarity_color(self):
+        from world.storied import hue
+        if hue(self.storied["chapter"]):
+            return hue(self.storied["chapter"])
         import json
         from pathlib import Path
         tiers = json.loads((Path(__file__).parent.parent / "data/items/rarity.json").read_text(encoding="utf-8"))["rarity_tiers"]

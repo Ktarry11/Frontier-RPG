@@ -770,6 +770,7 @@ class RecruitManager:
             return None
         self.recruited_ids.discard(recruit_id)
         self.dismissed_characters[recruit_id] = character.to_dict()
+        self.dismissed_characters[recruit_id]["left_on"] = _today()          # they get on with things (world/pockets.py)
         return self.recruits[recruit_id]
 
     @staticmethod
@@ -909,8 +910,14 @@ class RecruitManager:
                 keep_up(char)
                 # Asher's loadout is fixed and hand-authored and the player can
                 # never alter it, so he catches up in level but not in kit.
-                return self._catch_up(char, self.join_level(recruit, player_level),
+                char = self._catch_up(char, self.join_level(recruit, player_level),
                                       regear=recruit.recruit_id != "asher")
+                try:
+                    from world import pockets
+                    pockets.meanwhile(char, _today() - int(snapshot.get("left_on", _today())))
+                except Exception as exc:                    # noqa: BLE001 - what's in their bags never stops them joining
+                    print(f"WARNING: {recruit.name}'s pockets: {exc}")
+                return char
             except Exception as exc:
                 # Never let a bad snapshot block re-hiring; fall back to a
                 # fresh build rather than making the NPC permanently dead.
@@ -922,6 +929,11 @@ class RecruitManager:
         char = recruit.build_character(player_level)
         from world.prestige import keep_up
         keep_up(char)
+        try:
+            from world import pockets
+            pockets.first(char)
+        except Exception as exc:                            # noqa: BLE001
+            print(f"WARNING: {recruit.name}'s pockets: {exc}")
         return char
 
     def is_recruited(self, recruit_id):
@@ -948,6 +960,14 @@ class RecruitManager:
         self.dismissed_characters = dict(data.get("dismissed_characters", {}))
         from world.bond_manager import get_bond_manager
         get_bond_manager().load_state(data.get("bonds"))
+
+
+def _today():
+    try:
+        from world.callboard import day
+        return int(day())
+    except Exception:                                       # noqa: BLE001 - nobody's playing yet
+        return 0
 
 
 _BACKGROUND_LAYERS = None

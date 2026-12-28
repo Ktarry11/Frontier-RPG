@@ -27,10 +27,11 @@ class StoryBook:
     def __init__(self, renderer, sm, pick=None, keeper=None):
         self.renderer, self.sm, self.keeper = renderer, sm, keeper
         self.scroll, self.said, self.message, self.message_ok = 0, "", "", True
-        self.rows, self.steps, self._made = [], [], {}
+        self.rows, self.steps, self.turns, self._made = [], [], {}, {}
         self.go = pygame.Rect(0, 0, 0, 0)
         self._seal = pygame.Rect(BOX.right - 50, BOX.y + 4, 46, 46)
         self._read()
+        self.part = None                # which five chapters are open; None is the five that the next one's in
         self.to = None                  # the chapter picked to wake up to; None is the next one
         self.pick = pick or (self.list[0]["id"] if self.list else None)
 
@@ -84,7 +85,9 @@ class StoryBook:
     def handle_event(self, event):
         if event.type == pygame.KEYDOWN and event.key in (pygame.K_ESCAPE, pygame.K_SPACE):
             return "close"
-        if event.type == pygame.MOUSEWHEEL:
+        if event.type == pygame.MOUSEWHEEL and pygame.mouse.get_pos()[0] > BOX.x + 36 + LEFT_W + 14:
+            self._turn(-event.y)
+        elif event.type == pygame.MOUSEWHEEL:
             self.scroll = max(0, min(self._most(), self.scroll - event.y))
         if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
             if self._seal.collidepoint(event.pos):
@@ -94,11 +97,26 @@ class StoryBook:
                 return None
             for rect, sid in self.rows:
                 if rect.collidepoint(event.pos):
-                    self.pick, self.message, self.to = sid, "", None
-            for n, (rect, _item) in enumerate(self.steps, 1):       # click a chapter further on to wake everything up to it
+                    self.pick, self.message, self.to, self.part = sid, "", None, None
+            for way, rect in self.turns.items():
+                if rect.collidepoint(event.pos):
+                    self._turn(way)
+                    return None
+            for n, (rect, _item) in enumerate(self.steps, 1 + 5 * self._part()):       # click a chapter further on to wake everything up to it
                 if rect.collidepoint(event.pos):
                     self.to, self.message = n, ""
         return None
+
+    def _part(self):
+        """Which five chapters are open, counting from nothing."""
+        from world import storied as S
+        last, row = len(S.CHAPTERS) // S.FIVE, self._row()
+        k = self.part if self.part is not None else (min(row["chapter"] + 1, 1 + len(S.CHAPTERS)) - 1) // S.FIVE if row else 0
+        return max(0, min(last, k))
+
+    def _turn(self, way):
+        from world import storied as S
+        self.part = max(0, min(len(S.CHAPTERS) // S.FIVE, self._part() + (1 if way > 0 else -1)))
 
     # ------------------------------------------------------------ drawing
     def render(self, screen):
@@ -160,21 +178,23 @@ class StoryBook:
         y = at.y + 98
         marks = player.get_material_quantity(S.WAYMARK)
         steps = [(None, None, "Found lying in the world", 0)] + list(S.CHAPTERS)
-        for n, (_il, deed, words, cost) in enumerate(steps, 1):
+        first = 1 + S.FIVE * self._part()
+        self.turns = {}
+        for n, (_il, deed, words, cost) in list(enumerate(steps, 1))[first - 1:first - 1 + S.FIVE]:
             rect = pygame.Rect(at.x - 4, y, at.w + 4, CH - 8)
             made = item if n == here and row["have"] else self._at(sid, n)
             done, following = n <= here, n == (self._target(row) if self.keeper is not None else here + 1)
             if n > here and row["have"]:
                 cost = S.chapter_to(player, item, n)["cost"]       # from where it is now, so it adds up as you look down the page
             kit.row(screen, rect, on=n == here or (following and self.keeper is not None), hot=rect.collidepoint(pygame.mouse.get_pos()))
-            ink = RARITY.get(S.rarity_of(sid, n), RARITY["common"])
-            r.draw_text_shadow(screen, f"Chapter {n}", (rect.x + 16, y + 11), r.bold(17), color=kit.GILT if done or following else GREY)
+            ink = S.hue(n) or RARITY.get(S.rarity_of(sid, n), RARITY["common"])
+            r.draw_text_shadow(screen, f"Chapter {n}", (rect.x + 16, y + 11), r.bold(17), color=(S.hue(n) or kit.GILT) if done or following else GREY)
             r.draw_text(screen, f"Item level {S.level_of(sid, n)}", (rect.x + 16, y + 38), font_size=15, color=ink)
             tx = rect.x + 160
             if n == 1:
                 r.draw_text(screen, words, (tx, y + 25), font_size=15, color=GREEN)
             else:
-                met = player.level >= 60 and (deed is None or deed in S.deeds(player))
+                met = player.level >= 60 and (deed is None or S.has_done(player, deed))
                 kit.tick(screen, pygame.Rect(tx, y + 12, 18, 18), met or done)
                 r.draw_text(screen, r.truncate(words, rect.right - tx - 130, font_size=15), (tx + 28, y + 12), font_size=15, color=GREEN if met or done else kit.CREAM)
                 kit.tick(screen, pygame.Rect(tx, y + 38, 18, 18), done)
@@ -186,6 +206,15 @@ class StoryBook:
                 r.draw_text(screen, tag, (rect.right - 16 - r._get_font(font_size=14).size(tag)[0], y + 26), font_size=14, color=kit.GILT if n == here else GREY)
             self.steps.append((rect, made))
             y += CH
+        y = at.y + 98 + CH * S.FIVE                                 # the foot stays where it is, however many are on the page
+        if len(steps) > S.FIVE:                                     # the other fives
+            for way, x, on in ((-1, at.right - 74, first > 1), (1, at.right - 34, first + S.FIVE <= len(steps))):
+                c = pygame.Rect(x, at.y + 60, 32, 30)
+                kit.plate(screen, c, (34, 44, 82) if on else (16, 20, 40), (150, 126, 70) if on else (60, 66, 90))
+                cx, cy = c.center
+                pygame.draw.polygon(screen, kit.CREAM if on else (80, 88, 112), [(cx - 5 * way, cy - 7), (cx - 5 * way, cy + 7), (cx + 6 * way, cy)])
+                if on:
+                    self.turns[way] = c
         self._foot(screen, at, row, y + 4)
 
     def _foot(self, screen, at, row, y):

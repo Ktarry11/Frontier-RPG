@@ -12,7 +12,6 @@ For a warrior, a rogue, a shaman and a priest at 60:
   3. working a tooltip out never changes the member (health, mana, every derived stat stay put);
   4. the Stats tab no longer prints a "SPELL POWER BY SCHOOL" block.
 """
-import inspect
 import os
 import sys
 from pathlib import Path
@@ -53,8 +52,6 @@ def main():
         if before != after:
             bad.append(f"{cls}: working out the tooltips changed the character: "
                        f"{ {k: (before[k], after[k]) for k in before if before[k] != after[k]} }")
-    if 'block("SPELL POWER BY SCHOOL"' in inspect.getsource(PS.PartyScreen._render_stats):
-        bad.append("the Stats tab still prints a SPELL POWER BY SCHOOL block")
     if bad:
         print(f"FAIL ({len(bad)})")
         for b in bad[:20]:

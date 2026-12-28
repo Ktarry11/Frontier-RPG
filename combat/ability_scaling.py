@@ -177,6 +177,17 @@ def _interp(points, lv):
     return points[-1][1]
 
 
+def _no_spec(table, caster):
+    """Before their first talent point they fight with their class's own spells, so they get the middle of what its specs get (27 Dec 2026)."""
+    pre, lv = str(getattr(caster, "char_class", "")).lower().replace(" ", "_") + "_", getattr(caster, "level", 1) or 1
+    mine = sorted(_interp(p, lv) for s, p in table.items() if s.startswith(pre))
+    if not mine or lv > 12:
+        return 1.0
+    k = len(mine) // 2
+    v = mine[k] if len(mine) % 2 else (mine[k - 1] + mine[k]) / 2
+    return max(0.75, min(1.35, v))                                  # measured with a spec's spells, so only most of the way
+
+
 def spec_aura(caster, kind="damage"):
     """The hidden spec multiplier for a character's outgoing damage or healing (1.0 for anyone without a spec)."""
     if not USE_SPEC_AURAS or not hasattr(caster, "talent_trees"):
@@ -189,6 +200,8 @@ def spec_aura(caster, kind="damage"):
         spec = active_spec(caster)
     except Exception:                                          # noqa: BLE001
         return 1.0
+    if spec is None and kind == "damage":
+        return _no_spec(table, caster)
     bonus = HEAL_SPEC_BONUS.get(spec, 1.0) if kind == "healing" else 1.0
     if spec not in table:
         return bonus

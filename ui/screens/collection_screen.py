@@ -116,7 +116,7 @@ class CollectionScreen(BaseScreen):
         if not r["have"]:
             return f"Chapter {r['chapter']}, from {r['zone']}. You let it go.", GOLD, [(f"Buy back {coins(r['price'])}", "storied_back")]
         ask = S.next_chapter(sm.player, r["item"])
-        here = f"Chapter {r['chapter']} of {1 + len(S.CHAPTERS)}, item level {r['item'].item_level}."
+        here = f"Chapter {r['chapter']}, item level {r['item'].item_level}."
         if ask is None:
             return f"{here} That's all of its story so far.", GREEN, []
         if ask["met"] and ask["have"] >= ask["cost"]:

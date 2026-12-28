@@ -263,6 +263,8 @@ class RecruitDialogScreen(BaseScreen):
         self.result_message = (
             f"{self.recruit.name} ({self.recruit.char_class}) "
             f"{verb} {where}!").replace("  ", " ")
+        from world.pockets import said
+        self.result_pockets = said(character)
         self.joined = True
 
     def render(self, screen):
@@ -430,6 +432,7 @@ class RecruitDialogScreen(BaseScreen):
     def _render_joined(self, screen):
         self._draw_wrapped_text(screen, self.result_message or "", (40, 100),
                                  max_width=SCREEN_WIDTH - 80, color=(120, 240, 140))
+        self._draw_wrapped_text(screen, getattr(self, "result_pockets", "") or "", (40, 160), max_width=SCREEN_WIDTH - 80, color=(232, 214, 160))
 
     def _draw_wrapped_text(self, screen, text, pos, max_width, color=COLOR_WHITE, line_height=26):
         """Simple word-wrap for dialog text - copied from

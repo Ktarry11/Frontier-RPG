@@ -23,3 +23,5 @@ Kyle: "they can be on use items. Like a storied potion that restores mana and HP
 Write rows in `tools/storied_rows/*.txt` (the format is at the top of `tools/build_storied.py`), then run `PYTHONPATH=.:tools python3 tools/build_storied.py` and `tools/qa_storied.py`. Pieces already placed stay where they are. After a map is redrawn, run `tools/build_storied.py` again: anything that can't be reached any more is moved.
 
 What it does is a when and a what, `swing:weaken`, `heal:ward`, `crit:stat=agility` (`entities/item_effects.py`).
+
+**Past Chapter 5** (Kyle, 27 Dec 2026): 6, 7 and 8 are item level 78, 81 and 84, and each asks for a raid cleared on Uncharted, Untamed or Unbound. A card never says how many there are. Every five chapters have a color of their own.

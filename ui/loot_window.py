@@ -20,6 +20,10 @@ GREEN, RED = (120, 230, 130), (236, 130, 120)
 
 
 def rarity_colour(item):
+    if getattr(item, "storied", None):
+        from world.storied import hue
+        if hue(item.storied.get("chapter", 1)):
+            return hue(item.storied["chapter"])
     fn = getattr(item, "get_rarity_color", None)
     if fn:
         return fn()

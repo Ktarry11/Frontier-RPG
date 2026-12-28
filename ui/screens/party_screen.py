@@ -271,6 +271,12 @@ class PartyScreen(BaseScreen):
         inventory.set_subject(character, return_state=GameState.PARTY)
         self.state_manager.transition_to(GameState.INVENTORY)
 
+    def _open_book(self):
+        """The same book that you've got, open at whoever's picked."""
+        sheet = self.state_manager.states[GameState.CHARACTER_SHEET]
+        sheet.set_subject(self.selected or self.state_manager.player, back_to=GameState.PARTY)
+        self.state_manager.transition_to(GameState.CHARACTER_SHEET)
+
     def _open_talents(self, character):
         talent_screen = self.state_manager.states.get(GameState.TALENTS)
         if talent_screen is None:
@@ -370,12 +376,17 @@ class PartyScreen(BaseScreen):
             self.buffs_scroll = max(0, min(int(getattr(self, "_buffs_max_scroll", 0) or 0),
                                            int(getattr(self, "buffs_scroll", 0) or 0) - 40 * event.y))
             return
+        if event.type == pygame.MOUSEWHEEL and getattr(self, "story_rect", None) and self.story_rect.collidepoint(pygame.mouse.get_pos()):
+            self.story_at = max(0, min(self.story_most, self.story_at - event.y))
+            return
         if event.type == pygame.KEYDOWN:
             if event.key in (pygame.K_ESCAPE, pygame.K_p):
                 self.state_manager.transition_to(GameState.OVERWORLD)
             elif event.key == pygame.K_TAB:
                 order = [t for t, _label in self.TABS]
                 self.tab = order[(order.index(self.tab) + 1) % len(order)]
+                if self.tab == "stats":
+                    self.tab = order[(order.index("stats") + 1) % len(order)]
                 self.confirm_dismiss = False
             return
 
@@ -389,6 +400,9 @@ class PartyScreen(BaseScreen):
             return
 
         for name, rect in self.tab_rects:
+            if rect.collidepoint(mouse_pos) and name == "stats":        # everybody's got a book of their own (ui/screens/character_sheet_screen.py)
+                self._open_book()
+                return
             if rect.collidepoint(mouse_pos):
                 self.tab = name
                 self.confirm_dismiss = False
@@ -737,9 +751,6 @@ class PartyScreen(BaseScreen):
         if self.tab == "buffs":
             self._render_party_buffs(screen, party, panel, top)
             return
-        if self.tab == "stats":
-            self._render_stats(screen, member, panel, top)
-            return
         if self.tab == "relations":
             self._render_relations(screen, member, party, panel, top)
             return
@@ -756,7 +767,7 @@ class PartyScreen(BaseScreen):
         # --- header card
         head = pygame.Rect(x, y, width, 146)
         _card(screen, head, (24, 28, 44), (120, 100, 60) if is_hero else (70, 74, 96))
-        portrait = get_recruit_portrait(getattr(member, "recruit_id", None), 124)
+        portrait = get_recruit_face(getattr(member, "recruit_id", None), 124)          # the square of it, and never squashed to fit: most busts are taller than they're wide
         if portrait is None:
             from ui.class_portrait import get_class_icon
             portrait = get_class_icon(getattr(member, "char_class", None), 124)
@@ -764,11 +775,7 @@ class PartyScreen(BaseScreen):
         pygame.draw.rect(screen, (14, 14, 20), pf, border_radius=6)
         if portrait is not None:
             screen.blit(pygame.transform.smoothscale(portrait, pf.size), pf)
-        frame_img = _orn("portrait_frame", pf.width + 26, pf.height + 26)
-        if frame_img is not None:
-            screen.blit(frame_img, (pf.x - 13, pf.y - 13))
-        else:
-            pygame.draw.rect(screen, COLOR_GOLD if is_hero else (150, 130, 90), pf.inflate(4, 4), 2, border_radius=7)
+        pygame.draw.rect(screen, (92, 84, 72), pf.inflate(2, 2), 1, border_radius=6)        # no gold frame (Kyle, 27 Dec 2026: "lets just remove the gold frame")
 
         tx = pf.right + 18
         ty = head.y + 10
@@ -854,204 +861,33 @@ class PartyScreen(BaseScreen):
         y += 34
 
         # --- background, in its own card, as much as fits above the buttons
-        backstory = getattr(member, "backstory", "")
-        if backstory and btn_top - y > 60:
+        backstory, self.story_rect = getattr(member, "backstory", ""), None
+        if backstory and btn_top - y > 44:
             card = pygame.Rect(x, y, width, btn_top - y - 12)
             _card(screen, card, (22, 24, 36), (60, 62, 80))
-            font = self.renderer._get_font(font_size=14)
-            lines = self.renderer.wrap_text(backstory, width - 28, font_size=14)
-            fit = max(1, (card.height - 16) // 19)
-            if len(lines) > fit:
-                lines = lines[:fit]
-                lines[-1] = self.renderer.truncate(lines[-1] + " ...", width - 28, font_size=14)
-            for i, line in enumerate(lines):
-                self.renderer.draw_text(screen, line, (card.x + 14, card.y + 9 + i * 19), font_size=14,
-                                        color=(185, 185, 200))
-            del font
+            lines = self.renderer.wrap_text(backstory, width - 44, font_size=14)
+            fit = max(1, (card.height - 12) // 19)
+            if getattr(self, "_story_of", None) is not member:
+                self._story_of, self.story_at = member, 0
+            self.story_rect, self.story_most = card, max(0, len(lines) - fit)          # the wheel reads on (Kyle, 27 Dec 2026: "we should be able to scroll this down a bit")
+            self.story_at = max(0, min(self.story_most, self.story_at))
+            for i, line in enumerate(lines[self.story_at:self.story_at + fit]):
+                self.renderer.draw_text(screen, line, (card.x + 14, card.y + 9 + i * 19), font_size=14, color=(185, 185, 200))
+            if self.story_most:
+                bar = pygame.Rect(card.right - 13, card.y + 8, 5, card.height - 16)
+                pygame.draw.rect(screen, (40, 42, 58), bar, border_radius=3)
+                h = max(14, bar.height * fit // len(lines))
+                pygame.draw.rect(screen, (190, 160, 96), (bar.x, bar.y + (bar.height - h) * self.story_at // self.story_most, 5, h), border_radius=3)
 
         # NOTE: _render_actions is deliberately NOT called here any more. It
         # now runs once in _render_detail before the tab branches, so every
         # tab gets the buttons. Calling it again here would append a second
         # copy of every rect to action_rects and draw the row twice.
 
-    def _render_stats(self, screen, member, panel, top):
-        """The full stat sheet for one member, gear included.
-
-        Two columns so the whole thing fits without scrolling. Only the spell
-        schools the member actually has are listed - printing six zeroes under
-        every warrior would bury the two lines that matter for a caster.
-        """
-        x, y = panel.x + 16, top
-        # THREE COLUMNS (Kyle, 28 Nov 2026: "for recruits they don't have a detailed stat sheet... we can't even
-        # see hit rating for them or their well fed buffs either"). The third holds hit and what they ate or drank.
-        col2 = panel.x + panel.width // 3 + 4
-        col3 = panel.x + (2 * panel.width) // 3
-
-        self.renderer.draw_text(screen, f"{member.name}: full stats", (x, y),
-                                font_size=15, color=COLOR_GOLD)
-        y += 26
-        self.renderer.draw_text(screen, "Gear included.", (x, y),
-                                font_size=13, color=COLOR_MUTED)
-        y += 24
-        start = y
-
-        # EVERY ROW CAN BE HOVERED (Kyle, 16 Nov 2026: "we should be able to hover over ALL stats and see what
-        # they offer"). Each row remembers its stat; ui/stat_tooltips.py says what it does for this member.
-        self.stat_hover_rects = []
-
-        def block(title, rows, cx, cy):
-            self.renderer.draw_text(screen, title, (cx, cy), font_size=14,
-                                    color=COLOR_HEADER)
-            cy += 22
-            for row in rows:
-                label, value = row[0], row[1]
-                stat_id = row[2] if len(row) > 2 else None
-                hot = stat_id and pygame.Rect(cx - 4, cy - 2, 210, 20).collidepoint(pygame.mouse.get_pos())
-                self.renderer.draw_text(screen, label, (cx, cy), font_size=14,
-                                        color=COLOR_GOLD if hot else COLOR_MUTED)
-                vw = self.renderer._get_font(font_size=14).size(value)[0]
-                self.renderer.draw_text(screen, value,
-                                        (cx + 200 - vw, cy), font_size=14)
-                if stat_id:
-                    self.stat_hover_rects.append((pygame.Rect(cx - 4, cy - 2, 210, 20), stat_id))
-                cy += 20
-            return cy + 10
-
-        y = block("ATTRIBUTES", [
-            ("Strength", self._num(self._eff(member, "strength")), "strength"),
-            ("Agility", self._num(self._eff(member, "agility")), "agility"),
-            ("Stamina", self._num(self._eff(member, "stamina")), "stamina"),
-            ("Intellect", self._num(self._eff(member, "intellect")), "intellect"),
-            ("Spirit", self._num(self._eff(member, "spirit")), "spirit"),
-            # Armor is the one attribute whose raw number tells you nothing:
-            # 723 is excellent at 26 and thin at 60, because the mitigation
-            # curve's denominator scales with the attacker's level. Kyle,
-            # 7 Nov: "Looks like we need armor % and also resistances."
-            # Shown against a same-level attacker, which is what the %
-            # actually means and why it moves when you level without the
-            # armour number changing.
-            ("Armor", self._armor_line(member), "armor"),
-        ], x, y)
-
-        y = block("OFFENSE", [
-            ("Attack power", self._num(getattr(member, "attack_power", 0)), "attack_power"),
-            ("Ranged AP", self._num(getattr(member, "ranged_attack_power", 0)), "ranged_attack_power"),
-            ("Spell power", self._num(getattr(member, "spell_power", 0)), "spell_power"),
-            ("Healing power", self._num(getattr(member, "healing_power", 0)), "healing_power"),
-            ("Crit (phys)", self._num(getattr(member, "crit_chance_physical", 0), pct=True), "crit_chance_physical"),
-            ("Crit (spell)", self._num(getattr(member, "crit_chance_spell", 0), pct=True), "crit_chance_spell"),
-            ("Haste", self._num(getattr(member, "haste", 0), pct=True), "haste"),
-        ], x, y)
-
-        y2 = block("DEFENSE", [
-            ("Dodge", self._num(getattr(member, "dodge", 0), pct=True), "dodge"),
-            ("Parry", self._num(getattr(member, "parry", 0), pct=True), "parry"),
-            ("Block chance", self._num(getattr(member, "block_chance", 0), pct=True), "block_chance"),
-            ("Block value", self._num(getattr(member, "block_value", 0)), "block_value"),
-            ("Spell pen.", f"{self._num(getattr(member, 'spell_penetration', 0))} / "
-                           f"{getattr(member, 'SPELL_PEN_USEFUL_MAX', 30)}", "spell_penetration"),
-        ], col2, start)
-
-        # RESISTANCES. Always shown, including the zeroes - a resistance of 0
-        # is the answer to "why did that Fire elemental hurt so much", and a
-        # block that appears only when you already have some can never give
-        # it. Rating and the mitigation it buys side by side, same reasoning
-        # as Armor above: the rating alone does not tell you what it does,
-        # and the curve moves with level.
-        y2 = block("RESISTANCES",
-                   [(name, self._resist_line(member, school), f"resist_{school}")
-                    for name, school in self.RESIST_SCHOOLS], col2, y2)
-
-        # SPELL POWER BY SCHOOL lives in Spell power's hover now, WoW style (Kyle, 16 Nov 2026: "spellpower by
-        # school is weird.... lets do it wow style where you HOVER OVER the spell power and it breaks it down").
-        # No "hover any stat" line under it (Kyle, 18 Dec 2026: "bro....")
-
-        y3 = block("HIT  (your level / boss)", self._hit_rows(member), col3, start)
-        # what actually comes back each turn, Spirit's share as well, by the names people look for
-        regen = []
-        if member.mana_per_turn() > 0:
-            regen = [("MP5", self._num(member.mana_per_turn()), "mana_per_turn"),
-                     ("  while casting", self._num(member.mana_per_turn(casting=True)), "mana_per_turn_casting")]
-        y3 = block("REGENERATION", regen + [("HP5", self._num(member.hp5_total()), "hp5")], col3, y3)
-        y3 = block("FOOD & ELIXIRS", self._consumable_rows(member) or [("none", "")], col3, y3)
-        self._draw_stat_tooltip(screen, member)
-
-    #: The consumable slots a member can have filled, in the order they're listed.
-    CONSUMABLE_SLOTS = (("food_buff", "Well fed"), ("drink_buff", "Drink"), ("battle_buff", "Battle elixir"),
-                        ("guardian_buff", "Guardian elixir"), ("oil_buff", "Weapon oil"),
-                        ("ammo_buff", "Ammo"), ("gadget_buff", "Gadget"))
-
     @staticmethod
     def _left(secs):
         secs = max(0, int(secs or 0))
         return f"{secs // 60}m" if secs >= 60 else f"{secs}s"
-
-    def _consumable_rows(self, member):
-        """('Well fed', 'Spiced Wolf Ribs  14m', 'buff_food_buff') for each filled slot."""
-        rows = []
-        for attr, label in self.CONSUMABLE_SLOTS:
-            buff = getattr(member, attr, None)
-            if not buff:
-                continue
-            item, secs = buff
-            rows.append((label, self._left(secs), f"buff_{attr}"))
-        return rows
-
-    def _hit_rows(self, member):
-        """The player's sheet's hit block, short enough for a column: chance at your level / against a boss."""
-        def pair(kind):
-            try:
-                return (f"{member.hit_chance_vs(kind, gap=0):.1f} / "
-                        f"{member.hit_chance_vs(kind, gap=member.BOSS_LEVEL_GAP):.1f}%")
-            except Exception:
-                return "-"
-
-        def cap(have, top):
-            out = f"{have:.1f}% / {top:.0f}%"
-            return out + (f" +{have - top:.1f}" if have > top + 1e-9 else "")
-
-        dual = bool(getattr(member, "is_dual_wielding", False))
-        ranged = getattr(getattr(member, "equipment", None), "get_ranged_weapon", lambda: None)()
-        rows = []
-        try:
-            rows.append(("Hit rating", cap(member.hit_rating_total,
-                                           member.HIT_RATING_CAP if dual else member.ABILITY_HIT_CAP), "hit_rating"))
-            rows.append(("Spell hit", cap(member.spell_hit_rating_total, member.SPELL_HIT_CAP), "spell_hit_rating"))
-        except Exception:
-            pass
-        rows += [("Main hand", pair("white"), "hit_main_hand"),
-                 ("Off hand", pair("white") if dual else "-", "hit_off_hand"),
-                 ("Abilities", pair("ability"), "hit_ability"),
-                 ("Spells", pair("spell"), "hit_spell"),
-                 ("Ranged", pair("ranged") if ranged else "-", "hit_ranged"),
-                 ("Armor pen.", f"{(getattr(member, 'armor_penetration_pct', 0.0) or 0.0) * 100:.0f}%",
-                  "armor_penetration")]
-        return rows
-
-    def _draw_stat_tooltip(self, screen, member):
-        """The hovered stat's card (ui/stat_tooltips.py), kept on the screen."""
-        pos = pygame.mouse.get_pos()
-        hit = next((sid for r, sid in getattr(self, "stat_hover_rects", []) if r.collidepoint(pos)), None)
-        if not hit:
-            return
-        from ui.stat_tooltips import stat_tooltip
-        lines = stat_tooltip(member, hit)
-        if not lines:
-            return
-        colours = {"title": COLOR_GOLD, "body": (215, 215, 220), "good": (120, 210, 130), "dim": COLOR_MUTED}
-        w = 340
-        wrapped = []
-        for text, kind in lines:
-            for t in self.renderer.wrap_text(text, w - 20, size="small") or [""]:
-                wrapped.append((t, kind))
-        h = 14 + 19 * len(wrapped)
-        x = min(pos[0] + 18, SCREEN_WIDTH - w - 8)
-        y = min(pos[1] + 14, SCREEN_HEIGHT - h - 8)
-        box = pygame.Rect(x, y, w, h)
-        pygame.draw.rect(screen, (14, 14, 22), box, border_radius=6)                # solid: the numbers behind it were showing through
-        pygame.draw.rect(screen, (196, 158, 74), box, 1, border_radius=6)
-        for i, (t, kind) in enumerate(wrapped):
-            self.renderer.draw_text(screen, t, (x + 10, y + 7 + i * 19), size="small", color=colours.get(kind))
 
     def _armor_line(self, member):
         """'723  (31.4%)' - the rating and what it currently mitigates."""
@@ -1061,15 +897,6 @@ class PartyScreen(BaseScreen):
         except Exception:
             return self._num(armor)
         return f"{self._num(armor)}  ({pct:.1f}%)"
-
-    def _resist_line(self, member, school):
-        """Same shape as _armor_line, per school. '0  (0.0%)' is useful."""
-        try:
-            rating = member.get_resistance(school)
-            pct = member.get_resistance_percent(school)
-        except Exception:
-            return "-"
-        return f"{self._num(rating)}  ({pct:.1f}%)"
 
     def _render_relations(self, screen, member, party, panel, top):
         """How this recruit gets on with you and with the other recruits (Kyle, 27 Nov 2026: "a new tab in party menu
