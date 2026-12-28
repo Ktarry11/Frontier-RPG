@@ -10,6 +10,12 @@ Secrets stay counts and names only here too.
 
 ## 27 Dec 2026 (Kyle's first evening as a Tideweaver)
 
+- **The constellation is a galaxy**: 17,774 stars (12,768 before), on six arms and in the dark between the rings, 17 new kinds of rule, and eight ways between the arms: three snakes that look nothing like each other, two ladders, a railway, a bridge and a kite. `tools/build_constellation.py`, `tools/stars/more.py`; `tools/qa_prestige.py`.
+- **Every big star has a name of its own** (558 of them, `tools/stars/titles.py`), where they'd been "Arms Warrior: Stats" or four options with "or" between them. What it's for is on the line underneath. Long titles wrap.
+- **"we should have an option to see a total count of what stats we got from our prestige"**: Everything My Stars Give Me, on the constellation, for each character. `world/star_totals.py`; `tools/qa_star_totals.py` checks that everything a star can give has words.
+- **"hitting begin again after doing Atlas's quest does nothing"**: it began whoever's sky you were looking at, the question whether you're sure was hidden under the buttons, one of the places to wake up covered the top of the button, and when it had worked nothing said so. It's you unless you pick somebody else, the question's in the open, and a card says what happened.
+- **10 points a prestige, and 25% more experience each up to 150%**, with a switch. **A world buff every week** (`world/world_buff.py`).
+- **The Tideweaver's shared spells are on her specs' ribbons**, and the spellbook says where a spec's skills come from when you haven't got one.
 - **A plain Attack is the same thing for everybody.** Cultist, Primalist, Runemaster, Starcaller, Stormbringer, Sun Cleric and Venomancer had 42 damage of their own left in it, so a Stormbringer's staff out-hit a Tinker's polearm. Its card says one thing once too.
 - **`tools/qa_odd_one_out.py`** compares a class with all of the others: the plain Attack, what a talent point's worth, and whether a spec's own skills beat a plain swing. It found Hammer of Wrath, Exorcism and Sentinel Glaive hitting too softly (raised; Sentinel Glaive's card also claimed two things that it never did), and four talents worth far less than the same kind elsewhere (Scalding Light, Lightbreaker, Dark Ranger and Duskwood Renegade, raised).
 

@@ -138,6 +138,11 @@ def main():
     check(hero.equipment.slots.get("main_hand") is not None, "nothing to fight with at level 1")
     check(all(n.points_spent == 0 for t in hero.talent_trees.values() for n in t.nodes.values()), "talents are still spent")
     check(P.xp_pct(hero) == P.XP_A_PRESTIGE, "it isn't any quicker")
+    party.prestige_xp = False
+    from world import player_difficulty as _pd
+    _pd.bind(party)
+    check(P.xp_pct(hero) == 0, "the switch does nothing")
+    party.prestige_xp = True
     hero = Character.from_dict(json.loads(json.dumps(hero.to_dict())))
     check(len(hero.prestige_chest) == len(worn), "the chest's lost on a reload")
     while hero.level < 60:

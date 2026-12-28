@@ -4,13 +4,13 @@
 - "You keep everything but levels. The story quests in mulgore don't reset."
 - Gated: Atlas writes after the first heroic, and teaches it in his cave in Winterspring. How deep you can go depends on what's been cleared: heroic, mythic, T1, T1.5, T2 and on. "A bit slower, but that's the idea."
 - "Very PoE like..so absolutely monstrous in size. For you and recruits. Everyone will start different zones." 2,000 stars or more.
-- 5 points a prestige, and a few more from big clears. Recruits prestige one at a time, at 60. A bit faster every time.
+- 10 points a prestige (5 until 27 Dec), and a few more from big clears. Recruits prestige one at a time, at 60. A bit faster every time.
 - 26 Dec: "an entire path and be massively complex and make entirely new builds"; three abilities borrowed from other classes; about 5 prestiges to get into another class; raw stats as well as percentages; every big star is a choice, all of the options are good and all of them suit the same job ("Druid tank vs druid tank"); a second option for a high price; "Expand it out to 10000 stars and variety!"; "This will eventually expand to T5+"; nothing has to be symmetrical; the start goes up, down and sideways.
 
 ## What's in the game
 | Part | Where |
 |---|---|
-| The sky: 12,768 stars. 31 classes, 100 specs, the lanes between classes, 62 shelves of abilities to borrow, 31 landings, 219 disciplines in the outer sky, 6 corridors, 6 comets, 24 keystones, the heart | Written in `tools/stars/`, built by `tools/build_constellation.py --write` into `data/prestige/constellation.json` |
+| The sky: 17,774 stars, in a galaxy of six arms (27 Dec), with eight ways from one arm to the next. 31 classes, 100 specs, the lanes between classes, 62 shelves of abilities to borrow, 31 landings, 219 disciplines in the outer sky, 6 corridors, 6 comets, 24 keystones, the heart | Written in `tools/stars/`, built by `tools/build_constellation.py --write` into `data/prestige/constellation.json` |
 | Buying, giving back, starting over, points, gates, borrowed abilities, second options, planning | `world/constellation.py` |
 | "Spend for Me" | `world/star_advice.py` |
 | The stars that change how a fight goes: 24 written by hand, and the families `if_` (35 conditions), `per_` (14 counts) and 15 more | `combat/laws.py` |
@@ -37,7 +37,9 @@
 - **Challenges** (`world/challenges.py`): seventeen, picked at level 1 in the Difficulty window, dropped at any time, never picked up again on the same climb. What's still on at 60 pays 1 to 5 points each to everybody there, with a title and an achievement. While one's on, nobody's own difficulty or experience settings count.
 - **Builds**: six whole skies can be put by and changed between for nothing.
 - **The Claim**: the recall stone has no wait once you've prestiged.
-- **Quicker**: 10% more experience a prestige, up to 100%.
+- **Quicker**: 25% more experience a prestige, up to 150%, with a switch on the Difficulty window's Experience tab (27 Dec).
+- **The world buff** (`world/world_buff.py`): each week something pays more experience: quests 50%, open world 50%, crafting 200%, dungeons 25%, the Unmapped 50%. The chip's beside Encounters.
+- **Everything My Stars Give Me** (`world/star_totals.py`): what somebody's stars add up to, for everybody in the party.
 - **Changing your mind**: the first "Start Over" after each prestige is free. After that it's 1 gold a point. The two halves of a choice can be swapped for nothing.
 
 ## How strong it is (`tools/sim_prestige.py`, level 60, damage specs, points spent by "Spend for Me")

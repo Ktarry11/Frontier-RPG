@@ -26,9 +26,11 @@ from world import constellation as C
 
 SIDE = pygame.Rect(0, 0, 268, SCREEN_HEIGHT)
 VIEW = pygame.Rect(268, 0, SCREEN_WIDTH - 268, SCREEN_HEIGHT)
-NEAR, FAR = 1.15, 0.029
-REACH = 11400                       # how far out the sky goes
-WHOLE = 0.0305
+NEAR, FAR = 1.15, 0.0248
+REACH = 13500                       # how far out the sky goes
+WHOLE = 0.0262
+#: the color of the glow down each arm of the spiral
+ARM_GLOW = [(26, 40, 84), (62, 30, 74), (18, 60, 66), (78, 44, 30), (44, 34, 90), (24, 66, 48)]
 GOLD, WHITE, GREY, GREEN, RED, BLUE = (240, 208, 130), (232, 236, 246), (150, 164, 196), (130, 226, 150), (238, 140, 126), (140, 184, 255)
 SMALL = ("small", "belt", "deep")
 SIZE = {"small": 9, "belt": 9, "deep": 10, "notable": 19, "road": 17, "choice": 22, "great": 27, "corridor": 21, "crossing": 24, "comet": 19, "keystone": 27, "herald": 24,
@@ -59,7 +61,8 @@ class ConstellationScreen(BaseScreen):
         self.find = TextBox((14, SCREEN_HEIGHT - 104, 240, 28), max_len=24, placeholder="Find a star...")
         self._found, self._found_for = set(), None
         self._kept, self._stars_art, self._back = (None, None), {}, None
-        self._mist, self._puffs = None, {}
+        self._mist, self._puffs, self._specks = None, {}, None
+        self.sums = None                        # what everything adds up to, while it's open
         self._faces, self._buttons, self._at = [], [], {}
         self.back_to = GameState.OVERWORLD
 
@@ -107,6 +110,8 @@ class ConstellationScreen(BaseScreen):
             return self._pick_event(event)
         if self.wardrobe is not None:
             return self._builds_event(event)
+        if self.sums is not None:
+            return self._totals_event(event)
         if self.find.handle(event):
             return None
         if event.type == pygame.KEYDOWN:
@@ -240,6 +245,8 @@ class ConstellationScreen(BaseScreen):
             elif what == "whole":
                 self.cx = self.cy = 0.0
                 self.zoom = WHOLE
+            elif what == "totals":
+                self.sums = {"rects": [], "at": 0, "most": 0}
             elif what == "builds":
                 self.wardrobe, self.build_name.text = {"rects": [], "sure": None}, ""
             elif what == "plan":
@@ -393,6 +400,87 @@ class ConstellationScreen(BaseScreen):
             screen.blit(self._icons[aid], rect)
         pygame.draw.rect(screen, (150, 126, 70), rect, 1)
 
+    # ------------------------------------------------------------ what it all adds up to
+    def _totals_event(self, event):
+        w = self.sums
+        if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
+            self.sums = None
+        elif event.type == pygame.KEYDOWN and event.key in (pygame.K_UP, pygame.K_DOWN):
+            w["at"] = max(0, min(w["most"], w["at"] + (54 if event.key == pygame.K_DOWN else -54)))
+        elif event.type == pygame.MOUSEWHEEL:
+            w["at"] = max(0, min(w["most"], w["at"] - event.y * 54))
+        elif event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
+            what = next((q for r, q in w["rects"] if r.collidepoint(event.pos)), None)
+            if what == "close":
+                self.sums = None
+            elif what is not None:
+                self._look_at(what)
+                w["at"] = 0
+
+    def _render_totals(self, screen):
+        """Everything this character's stars give them, added up (Kyle, 27 Dec 2026). A face at the top looks at somebody else's."""
+        from ui.class_portrait import get_class_icon as class_icon
+        from world.star_totals import totals
+        r, w, who = self.renderer, self.sums, self.who
+        self._scrim(screen)
+        box = pygame.Rect(0, 0, 900, 640)
+        box.center = VIEW.center
+        kit.panel(screen, box, "case", 0.36, shadow=True, clasp=False, sheer=64)
+        r.draw_text(screen, f"{who.name}'s Stars", (box.centerx, box.y + 28), size="large", color=GOLD, center=True)
+        n = len(C.owned(who))
+        r.draw_text(screen, f"{n} star{'s' if n != 1 else ''} lit, {C.spent(who)} point{'s' if C.spent(who) != 1 else ''} spent", (box.centerx, box.y + 63), color=GREY, center=True)
+        w["rects"] = []
+        people = self._people()[:14]
+        x = box.centerx - len(people) * 21
+        for m in people if len(people) > 1 else ():
+            c = pygame.Rect(x, box.y + 78, 36, 36)
+            kit.plate(screen, c, (40, 52, 96) if m is who else (16, 20, 40), GOLD if m is who else (70, 84, 130))
+            ic = class_icon(m.char_class, 28)
+            if ic is not None:
+                screen.blit(ic, ic.get_rect(center=c.center))
+            w["rects"].append((c, m))
+            x += 42
+        view = pygame.Rect(box.x + 28, box.y + (126 if len(people) > 1 else 88), box.w - 56, 0)
+        view.h = box.bottom - 64 - view.y
+        clip, y = screen.get_clip(), view.y - w["at"]
+        screen.set_clip(view)
+        groups = totals(who)
+        if not groups:
+            r.draw_text(screen, "No stars lit yet. Each one you light is added up here.", (view.centerx, view.y + 40), color=GREY, center=True)
+        for heading, rows in groups:
+            r.draw_text(screen, heading, (view.x, y), color=GOLD)
+            pygame.draw.line(screen, (70, 84, 130), (view.x, y + 23), (view.right - 14, y + 23))
+            y += 32
+            if rows[0][1] is None:
+                for text, _none in rows:
+                    for k, line in enumerate(r.wrap_text(text, view.w - 40, size="small")):
+                        if not k:
+                            pygame.draw.circle(screen, BLUE, (view.x + 6, y + 8), 2)
+                        r.draw_text(screen, line, (view.x + 18, y), size="small", color=WHITE)
+                        y += 18
+                    y += 4
+            else:
+                wide, down = (view.w - 40) // 2, -(-len(rows) // 2)
+                for k, (what, much) in enumerate(rows):
+                    cx, cy = view.x + (k // down) * (wide + 26), y + (k % down) * 20
+                    r.draw_text(screen, r.truncate(what, wide - 74, size="small"), (cx + 2, cy), size="small", color=WHITE)
+                    good = much[0] == "+" or any(q in what for q in ("aken", "ost", "cooldown", "stuns"))
+                    im = r._get_font("small").size(much)[0]
+                    r.draw_text(screen, much, (cx + wide - 6 - im, cy), size="small", color=GREEN if good else RED)
+                y += down * 20
+            y += 14
+        screen.set_clip(clip)
+        w["most"] = max(0, y + w["at"] - view.bottom)
+        w["at"] = min(w["at"], w["most"])
+        if w["most"]:
+            track = pygame.Rect(view.right - 6, view.y, 6, view.h)
+            pygame.draw.rect(screen, (24, 30, 58), track, border_radius=3)
+            h = max(30, int(view.h * view.h / (view.h + w["most"])))
+            pygame.draw.rect(screen, (150, 126, 70), (track.x, track.y + int((view.h - h) * w["at"] / w["most"]), 6, h), border_radius=3)
+        t = pygame.Rect(box.centerx - 60, box.bottom - 50, 120, 34)
+        r.draw_button(screen, t, "Close")
+        w["rects"].append((t, "close"))
+
     # ------------------------------------------------------------ saved builds
     def _builds_event(self, event):
         w = self.wardrobe
@@ -467,41 +555,49 @@ class ConstellationScreen(BaseScreen):
         starts = get_available_starts()
         tm_id = getattr(self.state_manager._live_zone_manager(), "start_id", None)
         now = next((k for k, s in enumerate(starts) if s.start_id == tm_id), 0)
-        self.rite = {"who": self.who, "start": now, "starts": starts, "rects": [], "sure": False}
+        # it's you unless you pick somebody else, whoever's sky was being looked at: it used to begin a companion again and leave you as you were
+        self.rite = {"who": self.state_manager.get_party().player, "start": now, "starts": starts, "rects": [], "sure": False, "done": None}
 
     def _rite_event(self, event):
         from world import prestige as P
         q = self.rite
+        what = next((w for r, w in reversed(q["rects"]) if r.collidepoint(event.pos)), None) if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1 else None
         if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
+            what = "stars" if q["done"] else "no"
+        if what == "no":
             self.rite = None
-        elif event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
-            what = next((w for r, w in q["rects"] if r.collidepoint(event.pos)), None)
-            if what == "no":
-                self.rite = None
-            elif isinstance(what, tuple) and what[0] == "who":
-                q["who"], q["sure"] = what[1], False
-            elif isinstance(what, tuple) and what[0] == "start":
-                q["start"], q["sure"] = what[1], False
-            elif what == "go":
-                if not q["sure"]:
-                    q["sure"] = True
-                    return
-                who, me = q["who"], q["who"] is self.state_manager.get_party().player
-                ok, line = P.prestige(self.state_manager, who, q["starts"][q["start"]].start_id if me else None)
-                self.rite = None
-                self._say(line, ok)
-                if ok:
-                    self._look_at(who)
-                    if me:
-                        self.teacher = False
-                        self.back_to = GameState.OVERWORLD
-                        self.state_manager.states[GameState.OVERWORLD].offer_challenges = True
+        elif what == "stars":                                     # it's done, and they'd like to light something first
+            self.rite = None
+            self._look_at(q["who"])
+        elif what == "wake":
+            self.rite = None
+            self._leave()
+        elif isinstance(what, tuple) and what[0] == "who":
+            q["who"], q["sure"] = what[1], False
+        elif isinstance(what, tuple) and what[0] == "start":
+            q["start"], q["sure"] = what[1], False
+        elif what == "go" and not q["sure"]:
+            q["sure"] = True
+        elif what == "go":
+            who, me = q["who"], q["who"] is self.state_manager.get_party().player
+            ok, line = P.prestige(self.state_manager, who, q["starts"][q["start"]].start_id if me else None)
+            self._say(line, ok)
+            if not ok:
+                q["sure"] = False
+                return
+            q["done"] = {"line": line, "me": me, "where": q["starts"][q["start"]].label}
+            if me:
+                self.teacher = False
+                self.back_to = GameState.OVERWORLD
+                self.state_manager.states[GameState.OVERWORLD].offer_challenges = True
 
     def _render_rite(self, screen):
         from world import prestige as P
         q, r = self.rite, self.renderer
         self._scrim(screen)
-        box = pygame.Rect(0, 0, 760, 540)
+        if q["done"]:
+            return self._render_begun(screen)
+        box = pygame.Rect(0, 0, 780, 640)
         box.center = (SCREEN_WIDTH // 2, SCREEN_HEIGHT // 2)
         kit.panel(screen, box, "case", 0.36, shadow=True, clasp=False, sheer=64)
         r.draw_text(screen, "Begin Again", (box.centerx, box.y + 28), size="large", color=GOLD, center=True)
@@ -524,7 +620,7 @@ class ConstellationScreen(BaseScreen):
         r.draw_text(screen, f"{who.name}, prestige {who.prestige_level + 1}", (x, y), color=GOLD)
         y += 30
         pts = f"{C.POINTS_A_PRESTIGE} points"
-        text = [(f"Back to level 1. {pts} to spend in the sky, and {min(P.XP_MOST, P.XP_A_PRESTIGE * (who.prestige_level + 1))}% more experience from then on.", WHITE),
+        text = [(f"Back to level 1. {pts} to spend in the sky, and {min(P.XP_MOST, P.XP_A_PRESTIGE * (who.prestige_level + 1))}% more experience from then on, which you can switch off in the Difficulty window.", WHITE),
                 ("Gold, bags, mounts, trades, reputation, skills you've paid for and stars are all kept. What's being worn goes in Atlas's Chest, comes back on as you reach its level, and is in the bank until then.", WHITE)]
         if me:
             text += [("The world's quests can be done again. Mulgore's story and your companions' own quests stay done.", WHITE),
@@ -547,13 +643,38 @@ class ConstellationScreen(BaseScreen):
         if no:
             r.draw_text(screen, no, (box.centerx, box.bottom - 78), color=RED, center=True)
         elif q["sure"]:
-            r.draw_text(screen, "There's no undoing this one. Click again if you're sure.", (box.centerx, box.bottom - 78), color=GOLD, center=True)
+            r.draw_text(screen, f"{who.name} goes back to level 1, and there's no undoing it. Are you sure?", (box.centerx, box.bottom - 78), color=GOLD, center=True)
         go, back = pygame.Rect(box.centerx - 178, box.bottom - 58, 170, 42), pygame.Rect(box.centerx + 8, box.bottom - 58, 170, 42)
         if not no:
-            r.draw_button(screen, go, "I'm sure" if q["sure"] else "Begin again", color=(58, 92, 66))
+            r.draw_button(screen, go, "Yes, I'm sure" if q["sure"] else "Begin Again", color=(120, 84, 40) if q["sure"] else (58, 92, 66))
             q["rects"].append((go, "go"))
         r.draw_button(screen, back, "Not today")
         q["rects"].append((back, "no"))
+
+    def _render_begun(self, screen):
+        """It's done: what they are now, where they'll wake up, and the two things to do about it (Kyle, 27 Dec 2026: "hitting begin again does nothing")."""
+        q, r = self.rite, self.renderer
+        who, done = q["who"], q["done"]
+        box = pygame.Rect(0, 0, 620, 300)
+        box.center = (SCREEN_WIDTH // 2, SCREEN_HEIGHT // 2)
+        kit.panel(screen, box, "case", 0.36, shadow=True, clasp=False, sheer=64)
+        r.draw_text(screen, f"Prestige {who.prestige_level}", (box.centerx, box.y + 50), size="large", color=GOLD, center=True)
+        n = C.left(who)
+        lines = [f"{who.name} is level {who.level}, and has {n} point{'s' if n != 1 else ''} to spend in the sky."]
+        if done["me"]:
+            lines += [f"You'll wake up in {done['where']}.", "What you were wearing is in Atlas's Chest, at the bank, and comes back on as you reach its level."]
+        else:
+            lines += [f"{who.name} climbs it again at your side."]
+        y = box.y + 96
+        for t in lines:
+            for line in r.wrap_text(t, box.w - 90):
+                r.draw_text(screen, line, (box.centerx, y), color=WHITE, center=True)
+                y += 23
+            y += 5
+        light, wake = pygame.Rect(box.centerx - 208, box.bottom - 68, 200, 42), pygame.Rect(box.centerx + 8, box.bottom - 68, 200, 42)
+        r.draw_button(screen, light, "Light Some Stars", color=(58, 92, 66))
+        r.draw_button(screen, wake, "Wake Up" if done["me"] else "Leave the Sky")
+        q["rects"] = [(light, "stars"), (wake, "wake")]
 
     # ------------------------------------------------------------ drawing
     def _scrim(self, screen):
@@ -650,6 +771,13 @@ class ConstellationScreen(BaseScreen):
             if r > 5 and -r < sx < W + r and -r < sy < H + r:
                 im = self._cloud(col, r)
                 pic.blit(im, (sx - r, sy - r), special_flags=pygame.BLEND_RGB_ADD)
+        for gx, gy, col in self._dust():
+            x, y = self._spin(gx, gy)
+            sx, sy = int(x * z + ox), int(y * z + oy)
+            if 0 <= sx < W - 1 and 0 <= sy < H - 1:
+                pic.set_at((sx, sy), col)
+                if z > 0.3:
+                    pic.set_at((sx + 1, sy), col)
         mine = C.home(self.who).split(".")[0]
         for k, (gx, gy, wide, round_) in sky_art.figures(st, sky["ring"]).items():
             x, y = self._spin(gx, gy)
@@ -693,6 +821,10 @@ class ConstellationScreen(BaseScreen):
                 continue
             pa = pos.get(a) or (at[a][0] * z + ox, at[a][1] * z + oy)
             pb = pos.get(b) or (at[b][0] * z + ox, at[b][1] * z + oy)
+            bridge = st[a].get("bridge") if st[a].get("to") == b else None
+            if bridge:
+                self._bridge(pic, bridge, *((pa, pb) if st[a]["gate"] <= st[b]["gate"] else (pb, pa)), a in have and b in have)
+                continue
             comet = st[a].get("comet") and st[b].get("comet")
             if a in have and b in have:
                 if wide:
@@ -736,6 +868,150 @@ class ConstellationScreen(BaseScreen):
             if medal is not None:
                 pic.blit(medal, (sx - medal.get_width() / 2, sy - medal.get_height() / 2))
 
+    def _bridge(self, pic, what, foot, top, lit):
+        """What goes from one arm of the spiral to the next (Kyle, 27 Dec 2026: "like snakes and ladders", "have different shapes and looks of snakes and colours").
+        Everything's in the sky's own size, so it's drawn the same however close you are."""
+        z, (x0, y0), (x1, y1) = self.zoom, foot, top
+        long = math.hypot(x1 - x0, y1 - y0) or 1
+        ux, uy = (x1 - x0) / long, (y1 - y0) / long
+        nx, ny = -uy, ux
+        dim = (lambda c: c) if lit else (lambda c: tuple(int(v * 0.6 + w * 0.12) for v, w in zip(c, (30, 40, 80))))
+
+        def at(t, off=0.0):
+            return x0 + (x1 - x0) * t + nx * off * z, y0 + (y1 - y0) * t + ny * off * z
+
+        def line(c, a, b, w):
+            pygame.draw.line(pic, dim(c), a, b, max(1, round(w * z)))
+
+        def dot(c, p, r, least=1):
+            if r * z >= least * 0.5:
+                pygame.draw.circle(pic, dim(c), p, max(1, r * z))
+        steps = max(6, int(long / max(7, 78 * z)))
+        if what.endswith("snake") or what == "sea serpent":
+            self._snake(pic, what, at, (ux, uy), (nx, ny), dim)
+        elif what == "ladder":
+            for side in (-44, 44):
+                line((236, 194, 118), at(0, side), at(1, side), 10)
+            for i in range(1, steps):
+                line((206, 160, 92), at(i / steps, -44), at(i / steps, 44), 7)
+        elif what == "rope ladder":                                # it hangs, and it's been hanging in a wind
+            def hang(t, side):
+                return at(t, side + math.sin(t * math.pi) * 170 + math.sin(t * math.tau * 2.5) * 26)
+            for side in (-34, 34):
+                pygame.draw.lines(pic, dim((214, 206, 178)), False, [hang(i / 60, side) for i in range(61)], max(1, round(6 * z)))
+            for i in range(1, steps):
+                line((170, 122, 78), hang(i / steps, -42), hang(i / steps, 42), 12)
+        elif what == "railway":
+            def rail(t, side):
+                return at(t, side + math.sin(t * math.tau) * 150)
+            for i in range(steps + 1):
+                line((132, 96, 70), rail(i / steps, -58), rail(i / steps, 58), 13)
+            for side in (-32, 32):
+                pygame.draw.lines(pic, dim((196, 206, 226)), False, [rail(i / 70, side) for i in range(71)], max(1, round(7 * z)))
+            for k, c in enumerate(((236, 196, 98), (176, 66, 62), (176, 66, 62), (70, 104, 160))):       # the engine, and what it pulls
+                t = 0.62 - k * 125 * z / long
+                p, q = rail(t - 46 * z / long, 0), rail(t + 46 * z / long, 0)
+                line((24, 26, 40), p, q, 74)
+                line(c, p, q, 58)
+                dot((255, 240, 180), q if k == 0 else rail(t, 0), 12)
+        elif what == "bridge":
+            def deck(t, off=0):
+                return at(t, off - math.sin(t * math.pi) * 150)
+            piers = max(5, int(long / (300 * z)))
+            for i in range(1, piers):                              # legs down to nothing, with arches between them
+                a, b = deck(i / piers), deck(i / piers, 210)
+                line((112, 118, 146), a, b, 26)
+            for i in range(piers):
+                pts = [deck((i + 0.06 + 0.88 * k / 14) / piers, 120 - 92 * math.sin(k / 14 * math.pi)) for k in range(15)]
+                pygame.draw.lines(pic, dim((112, 118, 146)), False, pts, max(1, round(9 * z)))
+            for off, w, c in ((0, 24, (166, 172, 200)), (-34, 7, (204, 208, 228))):
+                pygame.draw.lines(pic, dim(c), False, [deck(i / 60, off) for i in range(61)], max(1, round(w * z)))
+            for i in range(piers + 1):
+                line((150, 156, 184), deck(i / piers, 0), deck(i / piers, -84), 8)
+                if i != piers // 2 + 1:                            # and one that's out
+                    dot((255, 206, 120), deck(i / piers, -92), 17)
+                    dot((255, 246, 214), deck(i / piers, -92), 8)
+        elif what == "kite":
+            def string(t):
+                return at(t, math.sin(t * math.pi * 1.5) * 210 * (1 - t * 0.4))
+            end = 0.9
+            pygame.draw.lines(pic, dim((226, 226, 236)), False, [string(end * i / 70) for i in range(71)], max(1, round(4 * z)))
+            hx, hy = string(end)
+            tip, tail = (hx + ux * 250 * z, hy + uy * 250 * z), (hx - ux * 90 * z, hy - uy * 90 * z)
+            left, right = (hx + ux * 110 * z + nx * 120 * z, hy + uy * 110 * z + ny * 120 * z), (hx + ux * 110 * z - nx * 120 * z, hy + uy * 110 * z - ny * 120 * z)
+            mid = (hx + ux * 110 * z, hy + uy * 110 * z)
+            for c, a, b in (((222, 74, 84), tip, left), ((250, 196, 84), tip, right), ((72, 150, 214), tail, left), ((104, 196, 142), tail, right)):
+                pygame.draw.polygon(pic, dim(c), (mid, a, b))
+            pygame.draw.polygon(pic, dim((250, 244, 224)), (tip, left, tail, right), max(1, round(6 * z)))
+            for i, c in enumerate(((222, 74, 84), (250, 196, 84), (72, 150, 214), (104, 196, 142), (222, 74, 84))):
+                bx, by = string(end - 0.05 * (i + 1.4))
+                for side in (-1, 1):
+                    pygame.draw.polygon(pic, dim(c), ((bx, by), (bx + (nx * 40 + ux * 18) * side * z, by + (ny * 40 + uy * 18) * side * z), (bx + (nx * 40 - ux * 18) * side * z, by + (ny * 40 - uy * 18) * side * z)))
+
+    def _snake(self, pic, what, at, along, across, dim):
+        """Three that are nothing like each other: a grass snake drawn thin in starlight, a fat banded coral snake with a loop in it, and a finned old serpent of the sea."""
+        z, (ux, uy), (nx, ny) = self.zoom, along, across
+        edge, inside, mark, wide, waves, sway = {
+            "grass snake": ((132, 232, 158), (18, 58, 44), (240, 250, 190), 30, 3.5, 190),
+            "coral snake": ((255, 214, 120), (196, 52, 50), (30, 22, 30), 50, 1.5, 230),
+            "sea serpent": ((120, 206, 246), (22, 58, 118), (196, 236, 255), 74, 2.0, 300)}[what]
+        n, pts = 340 if z > 0.1 else 170, []
+        for i in range(n + 1):
+            t = i / n
+            calm = min(1, t * 5) * min(1, (1 - t) * 6)
+            if what == "coral snake":                              # round once in the middle of the way, over itself
+                q = min(1, max(0, (t - 0.32) / 0.36))
+                turn, on = q * math.tau, t / 0.32 * 0.45 if t < 0.32 else 0.45 + 0.1 * q if q < 1 else 0.55 + (t - 0.68) / 0.32 * 0.45
+                bend = math.sin(on / 0.45 * math.tau) * 120 if on < 0.45 else -math.sin((on - 0.55) / 0.45 * math.tau) * 120 if on > 0.55 else 0
+                x, y = at(on + 0.105 * math.sin(turn), bend + (1 - math.cos(turn)) * 250)
+            else:
+                x, y = at(t, math.sin(t * math.tau * waves) * sway * calm)
+            pts.append((x, y))
+        fat = [max(1.0, wide * (0.22 + 0.78 * min(1, i / n * (1.6 if what != "sea serpent" else 2.4))) * (1 if i / n < 0.93 else 0.82) * z) for i in range(n + 1)]
+        thin, r = max(1, round(3.5 * z)), max(2, wide * 1.36 * z)
+        head = pts[-4 * n // 170]
+        if what == "sea serpent" and z > 0.04:                     # its fins first, behind it
+            k = n // 170
+            for i in range(24 * k, n - 10 * k, 11 * k):
+                (x, y), (a, b) = pts[i], pts[i + 5 * k]
+                dx, dy = a - x, b - y
+                d = math.hypot(dx, dy) or 1
+                pygame.draw.polygon(pic, dim((86, 158, 220)), ((x, y), (a, b), (x - dy / d * fat[i] * 2.1 - dx * 0.5, y + dx / d * fat[i] * 2.1 - dy * 0.5)))
+        for i, ((x, y), q) in enumerate(zip(pts, fat)):
+            pygame.draw.circle(pic, dim(edge), (x, y), q + thin)
+            if what == "coral snake" and i > 6:                    # each bit's filled as it's laid, so the loop goes over the top
+                band = i % (12 * n // 170) * 170 // n
+                x, y = pts[i - 5]
+                pygame.draw.circle(pic, dim(mark if band in (0, 1, 2) else edge if band in (3, 11) else inside), (x, y), fat[i - 5])
+        pygame.draw.circle(pic, dim(edge), head, r + thin)
+        if what != "coral snake":
+            for (x, y), q in zip(pts, fat):
+                pygame.draw.circle(pic, dim(inside), (x, y), q)
+            for i in range(6, n - 8 * n // 170, (6 if what == "grass snake" else 5) * n // 170):
+                if fat[i] > 2:
+                    pygame.draw.circle(pic, dim(mark), pts[i], max(1, fat[i] * (0.18 if what == "grass snake" else 0.3)), 0 if what == "grass snake" else max(1, round(5 * z)))
+        else:
+            for i in range(n - 8 * n // 170, n - 2):
+                pygame.draw.circle(pic, dim(mark), pts[i], fat[i])
+        pygame.draw.circle(pic, dim(inside if what != "coral snake" else mark), head, r)
+        if r < 6:
+            return
+        hx, hy = head
+        if what == "sea serpent":                                  # whiskers, and two horns that go back
+            for side in (-1, 1):
+                pygame.draw.polygon(pic, dim((230, 240, 250)), ((hx + nx * r * 0.7 * side, hy + ny * r * 0.7 * side), (hx + nx * r * 0.35 * side - ux * r * 0.5, hy + ny * r * 0.35 * side - uy * r * 0.5),
+                                                               (hx + nx * r * 1.5 * side - ux * r * 1.7, hy + ny * r * 1.5 * side - uy * r * 1.7)))
+                pygame.draw.lines(pic, dim(mark), False, [(hx + (ux * (0.8 + k * 0.28) + nx * side * (0.5 + 0.35 * math.sin(k * 1.1))) * r, hy + (uy * (0.8 + k * 0.28) + ny * side * (0.5 + 0.35 * math.sin(k * 1.1))) * r) for k in range(6)], max(1, round(r / 14)))
+        else:
+            fork = (hx + ux * r * 1.7, hy + uy * r * 1.7)
+            pygame.draw.line(pic, dim((236, 96, 106)), (hx + ux * r, hy + uy * r), fork, max(1, round(r / 9)))
+            for side in (-1, 1):
+                pygame.draw.line(pic, dim((236, 96, 106)), fork, (fork[0] + (ux + nx * 0.7 * side) * r * 0.4, fork[1] + (uy + ny * 0.7 * side) * r * 0.4), max(1, round(r / 9)))
+        for side in (-1, 1):
+            e = (hx + nx * r * 0.45 * side + ux * r * 0.25, hy + ny * r * 0.45 * side + uy * r * 0.25)
+            pygame.draw.circle(pic, dim((255, 236, 150)), e, max(1, r / 4.5))
+            pygame.draw.circle(pic, (16, 20, 24), e, max(1, r / 9))
+
     def _clouds(self):
         """[(where, how wide, color)]: a cloud behind every class's part of the sky, in the color of its icon, and one behind each corridor and the heart."""
         if self._mist is None:
@@ -753,7 +1029,32 @@ class ConstellationScreen(BaseScreen):
             for d in sky["districts"]:
                 s = st[d["id"] + ".legend"]
                 self._mist.append(((s["x"], s["y"]), 620, (44, 18, 34)))
+            for j, _t, x, y in self._along(8):                     # the glow down each arm of the spiral, widest where it leaves the middle
+                self._mist.append(((x, y), 1080 - 560 * _t, tuple(int(v * (1 - 0.35 * _t)) for v in ARM_GLOW[j % len(ARM_GLOW)])))
         return self._mist
+
+    @staticmethod
+    def _along(every):
+        """(arm, how far along it 0 to 1, x, y) for every so many stars of the lines that run down the arms."""
+        st, out = C.sky()["stars"], []
+        for j in range(12):
+            n = 0
+            while f"arm.{j}.{n}" in st:
+                n += 1
+            out += [(j, k / max(1, n - 1), st[f"arm.{j}.{k}"]["x"], st[f"arm.{j}.{k}"]["y"]) for k in range(0, n, every)]
+        return out
+
+    def _dust(self):
+        """Specks that nobody can light, so that the arms look like there's a great deal more in them than you'll ever get to. [(x, y, color)]"""
+        if self._specks is None:
+            rnd, self._specks = random.Random(27), []
+            for j, t, x, y in self._along(2):
+                r, g, b = ARM_GLOW[j % len(ARM_GLOW)]
+                for _ in range(9):
+                    v = rnd.uniform(1.0, 2.7)
+                    wide = 430 - 190 * t
+                    self._specks.append((x + rnd.gauss(0, wide), y + rnd.gauss(0, wide), (min(255, int(34 + r * v)), min(255, int(38 + g * v)), min(255, int(52 + b * v)))))
+        return self._specks
 
     @staticmethod
     def _color_of(cls):
@@ -798,6 +1099,8 @@ class ConstellationScreen(BaseScreen):
             self._render_pick(screen)
         elif self.wardrobe is not None:
             self._render_builds(screen)
+        elif self.sums is not None:
+            self._render_totals(screen)
         elif self.hover:
             self._card(screen, self.hover)
 
@@ -843,10 +1146,10 @@ class ConstellationScreen(BaseScreen):
 
     def _card(self, screen, sid):
         s, r, have = C.star(sid), self.renderer, sid in C.owned(self.who)
-        lines = [(s["name"], GOLD, "normal")]
-        cost = C.price(self.who, sid) if not have else s["cost"]
-        lines.append((f"{WHAT[s['kind']]}, {s['region']}" + ("" if s.get("start") else f"   {cost} point{'s' if cost != 1 else ''}"), GREY, "small"))
         w = 330 if not s.get("options") else 400
+        lines = [(x, GOLD, "normal") for x in r.wrap_text(s["name"], w - 24, size="normal")]
+        cost = C.price(self.who, sid) if not have else s["cost"]
+        lines.append(((f"{s['bridge'].capitalize() if s.get('bridge') else WHAT[s['kind']]}, {s['region']}" if not s.get("use") or s["use"] == "Great Star" else s["use"]) + ("" if s.get("start") else f"   {cost} point{'s' if cost != 1 else ''}"), GREY, "small"))
         if s.get("options"):
             on = C.picks(self.who).get(sid, 0) if have else C.plan(self.who)["picks"].get(sid, 0) if sid in C.plan(self.who)["stars"] else None
             two = C.seconds(self.who).get(sid) if have else None
@@ -917,7 +1220,7 @@ class ConstellationScreen(BaseScreen):
         y += 46
         total, used = C.points(who), C.spent(who)
         r.draw_text(screen, f"{total - used}", (18, y), size="large", color=GREEN if total > used else GREY)
-        r.draw_text(screen, f"to spend, of {total}", (62, y + 7), color=GREY)
+        r.draw_text(screen, f"to spend, of {total}", (max(62, 28 + r._get_font("large").size(f"{total - used}")[0]), y + 7), color=GREY)
         y += 40
         if not C.is_open(who):
             for line in r.wrap_text("Clear a dungeon on heroic, and watch your mail." if not getattr(who, "recruit_id", None) else f"{who.name} has to prestige once before any of it lights.", 232, size="small"):
@@ -928,6 +1231,8 @@ class ConstellationScreen(BaseScreen):
         y += 24
         deep = C.depth()
         for g, (what, short) in C.GATES.items():
+            if self.teacher and y > SCREEN_HEIGHT - 264 + 160 - 206 - 22:         # two rows of faces, and Begin Again's in the way
+                break
             on = g <= deep
             pygame.draw.circle(screen, GREEN if on else (70, 84, 130), (25, y + 8), 5, 0 if on else 1)
             r.draw_text(screen, short, (38, y), size="small", color=WHITE if on else GREY)
@@ -953,21 +1258,21 @@ class ConstellationScreen(BaseScreen):
         elif got and C.is_open(who):
             r.draw_text(screen, "From what you've cleared", (18, y), color=GOLD)
             y += 23
-            for what, n in got[:max(0, (SCREEN_HEIGHT - 232 - (46 if self.teacher else 0) - y) // 17)]:
+            for what, n in got[:max(0, (SCREEN_HEIGHT - 272 - (46 if self.teacher else 0) - y) // 17)]:
                 r.draw_text(screen, r.truncate(what, 190, size="small"), (18, y), size="small", color=GREY)
                 r.draw_text(screen, f"+{n}", (222, y), size="small", color=GREEN)
                 y += 17
-        by = SCREEN_HEIGHT - 224
+        by = SCREEN_HEIGHT - 264
         rows = [[("home", "My Stars"), ("whole", "Whole Sky")], [("plan", "Planning" if self.planning else "Plan a Build"), ("spend", "Spend for Me"), ("builds", "Builds"), ("reset", "Start Over")]]
-        rows = [rows[0], rows[1][:2], rows[1][2:]]
+        rows = [rows[0], [("totals", "Everything My Stars Give Me")], rows[1][:2], rows[1][2:]]
         for row in rows:
             for k, (what, label) in enumerate(row):
-                c = pygame.Rect(14 + k * 122, by, 118, 34)
+                c = pygame.Rect(14 + k * 122, by, 118 if len(row) > 1 else 240, 34)
                 r.draw_button(screen, c, label)
                 self._buttons.append((c, what))
             by += 40
         if self.teacher:
-            c = pygame.Rect(14, by - 126, 240, 40)
+            c = pygame.Rect(14, by - 206, 240, 40)
             r.draw_button(screen, c, "Begin Again", color=(58, 92, 66))
             self._buttons.append((c, "rite"))
         self.find.rect.y = by - 2 + 4

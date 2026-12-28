@@ -175,8 +175,9 @@ BESIDE = {
 }
 #: how much a rule of the two families is worth at the first ring: damage for `if`, a step for `per`
 IF_WORTH = {"hurt": 16, "hale": 10, "early": 16, "late": 12, "duel": 11, "crowd": 9, "shielded": 12, "mending": 10, "dry": 15, "brim": 12, "form": 7, "pet": 8, "dual": 7, "great": 7, "board": 7,
-            "ailing": 12, "change": 9, "again": 10, "after_heal": 16, "after_hit": 16, "borrowed": 15, "swift": 12, "slow": 13, "rare": 13, "plain": 11, "spell_after_blade": 15, "blade_after_spell": 15, "prism": 12}
-PER_WORTH = {"hots": 2, "dots": 2, "foes": 3, "friends": 2, "pets": 3, "turns": 1, "kinds": 2, "crits": 2, "scars": 1, "mended": 2, "borrowed": 4, "classes": 3, "gifts": 2, "schools": 3}
+            "ailing": 12, "change": 9, "again": 10, "after_heal": 16, "after_hit": 16, "borrowed": 15, "swift": 12, "slow": 13, "rare": 13, "plain": 11, "spell_after_blade": 15, "blade_after_spell": 15, "prism": 12,
+            "clean": 12, "weary": 19, "lone": 11, "whole": 11, "front": 9, "back": 9, "blessed": 10, "debut": 12, "wide": 9, "narrow": 8}
+PER_WORTH = {"hots": 2, "dots": 2, "foes": 3, "friends": 2, "pets": 3, "turns": 1, "kinds": 2, "crits": 2, "scars": 1, "mended": 2, "borrowed": 4, "classes": 3, "gifts": 2, "schools": 3, "curses": 2, "worries": 4, "fallen_foes": 3, "empty": 1, "wounds": 1}
 #: what the options of those are called
 HITS = ("Hit Harder", "Bigger Swings", "Make It Hurt", "Lean In")
 HEALS = ("Mend Better", "Kinder Hands", "Pour It On", "Patch It Up")

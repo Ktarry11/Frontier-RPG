@@ -34,7 +34,7 @@ sys.path[:0] = [str(ROOT), str(ROOT / "tools")]
 OUT = ROOT / "data" / "prestige" / "constellation.json"
 
 from combat import laws as RULES          # noqa: E402
-from stars import choices, classes, deep, outer, shelves, specs_a, specs_b          # noqa: E402
+from stars import choices, classes, deep, more, outer, shelves, specs_a, specs_b, titles          # noqa: E402
 
 F, P = 0.01, 1           # a fraction in the pool, or percent and points as they are
 GLOBAL = {
@@ -677,7 +677,8 @@ def build_class(k, c, specs):
             options(sid, wider(c["notable"], pre), pre, cls, name=c["notable"][0])
         elif what == "great":
             sid = star(f"{pre}.great", at(p), "great", 3, cls)
-            options(sid, c["great"] + tuned(outer.GREAT[cls], f=0.8), pre, cls)
+            options(sid, c["great"] + tuned(outer.GREAT[cls], f=0.8), pre, cls, name=titles.GREAT[cls])
+            NODES[sid]["use"] = "Great Star"
         else:
             count[0] += 1
             sid = small(f"{pre}.p{count[0]}", at(p), 1, cls, pool)
@@ -745,7 +746,8 @@ def build_class(k, c, specs):
 
         def big(part, at, kind, gate):
             sid = star(f"{tag}.{part}", at, kind, gate, cls, spec=s, job=job)
-            options(sid, got[part], pre, s, name=words[part].format(_spec_name(s, job, more)))
+            options(sid, got[part], pre, s, name=titles.SPEC[tag][list(PARTS).index(part)])
+            NODES[sid]["use"] = words[part].format(_spec_name(s, job, more))
             return sid
         ua, ub = (62 + up * 0.4, 352 + down * 0.6) if up_ else (-500 + up, -800 + down)
         out_ = 1 if up_ else -1                                     # which way it grows
@@ -916,7 +918,7 @@ def build():
             road(tag + "up", b, near((NODES[b]["x"], NODES[b]["y"]), ring), 3, cor["name"], pool, kind="belt")
             wheels.append((aa, ring))
         cross = star(f"{cor['id']}.cross", polar(RCROSS, centre), "crossing", 3, cor["name"])
-        options(cross, cor["choice"] + tuned(outer.CROSS[cor["id"]], f=0.8), "", cor["name"], name="The " + cor["name"].replace("The ", "") + " Crossing")
+        options(cross, cor["choice"] + tuned(outer.CROSS[cor["id"]], f=0.8), "", cor["name"], name=titles.CROSSING[deep.CORRIDORS.index(cor)])
         for j, (aa, ring) in enumerate(wheels):
             here = near(polar(RCROSS, aa), ring)
             road(f"{cor['id']}.in{j}_", here, cross, 3, cor["name"], pool, kind="belt")
@@ -952,7 +954,7 @@ def build():
             road(tag + "in", k, near((NODES[k]["x"], NODES[k]["y"]), ring), 5, d["name"], pool, kind="deep")
             rings.append(ring)
         L = star(f"{d['id']}.legend", polar(900, aa), "legend", 5, d["name"])
-        options(L, d["legends"] + outer.LEGENDS[d["id"]], "", d["name"], name=d["name"] + "'s Legend")
+        options(L, d["legends"] + outer.LEGENDS[d["id"]], "", d["name"], name=titles.LEGEND[deep.HEART.index(d)])
         for j, ring in enumerate(rings):
             road(f"{d['id']}.to{j}_", near((NODES[L]["x"], NODES[L]["y"]), ring), L, 5, d["name"], pool, kind="deep")
         legends.append((aa, L, pool, d))
@@ -1214,10 +1216,9 @@ def outer_sky(ang):
     for tag, b, cls, sp in UP:                                  # the spec that grew upward comes out here
         x, y = NODES[b]["x"], NODES[b]["y"]
         road(tag + ".o", b, near((x * 1.1, y * 1.1), on[2]), 2, cls, sp)
-    # past what's in the game: sixteen for each tier, joined two and two, and to the ones before and after
-    old = on[4]
+    # past what's in the game: sixteen for each tier. Where they go is the spiral's business (`arms`)
     for gate, names in outer.FAR.items():
-        f, here = {5: 1.25, 6: 1.6, 7: 2.0, 8: 2.5}[gate], []
+        f = {5: 1.25, 6: 1.6, 7: 2.0, 8: 2.5}[gate]
         for i, nm in enumerate(names):
             ops = []
             for j in range(4):
@@ -1227,29 +1228,278 @@ def outer_sky(ang):
                     j2 += 1
                     x = third[(i * 5 + j * 7 + gate * 3 + j2) % 31][1][(i + j) % 4]
                 ops.append((x[0], scale(together(x[1], scale(y[1], 0.6)), f)))
-            a = 2 * math.pi * (i + (0.25 if gate % 2 else 0.75) + wander(f"f{gate}{i}", 0.2)) / 16
-            here_r = RAD[gate] + wander(f"fr{gate}{i}", 210)
-            pool = themed(nm, ops, 1.6)
-            ids = discipline(f"far{gate}.{i}", nm, ops, polar(here_r, a), a + wander(nm, 1.5), gate, i + gate * 5, 150 + wander(nm + "s", 34), pool, "beyond", "deep")
-            here.append((a, ids, pool))
-            road(f"farin{gate}.{i}_", near(polar(RAD[gate] - 300, a), old), near(polar(here_r - 150, a), ids), gate, "Past the Edge", pool, kind="deep", step=96)
-        arcs = []
-        for i in range(gate % 2, 16, 2):
-            (a0, ids, p), (a1, jds, _q) = here[i], here[(i + 1) % 16]
-            a1 += 2 * math.pi if a1 < a0 else 0
-            x, y = near(polar(RAD[gate], (a0 + a1) / 2), ids), near(polar(RAD[gate], (a0 + a1) / 2), jds)
-            b0, b1 = (math.atan2(NODES[q]["x"], -NODES[q]["y"]) % (2 * math.pi) for q in (x, y))
-            b1 += 2 * math.pi if b1 < b0 else 0
-            r0, r1 = (math.hypot(NODES[q]["x"], NODES[q]["y"]) for q in (x, y))
-            arcs += road(f"fararc{gate}.{i}_", x, y, gate, "Past the Edge", p, kind="deep", step=112,
-                         via=lambda t, r0=r0, r1=r1, b0=b0, b1=b1: polar(r0 + (r1 - r0) * t + 90 * math.sin(math.pi * t * 3), b0 + (b1 - b0) * t))
-        old = arcs + [i for _a, ids, _p in here for i in ids]
+            FAR_OPS.setdefault(gate, []).append((f"far{gate}.{i}", nm, ops, i + gate * 5))
+    arms(on[4])
+    the_dark()
+
+
+# ------------------------------------------------------------------------------------------------ the spiral, and the dark
+# Kyle, 27 Dec 2026: "just say fuck it and add in an additional 3000+ outwards AND inwards. just go ham", and "Make it a slightly gorgeous spiral shape if you can".
+# Six arms run out from the middle of the sky. Past the rings they're all there is: a line of small stars down each one and constellations to either side.
+# Nearer in, what's new is put where there was nothing, and as near to where the arms would run as it can be.
+FAR_OPS, SPINES = {}, []
+ARMS, TWIST = 6, 0.30                                             # how many, and how tightly they're wound (r grows by e^TWIST in a radian)
+ARM_FROM, ARM_ITEMS, ARM_GAP = 8010.0, (7, 8, 7, 7, 7), 415.0     # where they start, how many constellations of each tier (4 to 8), and how far apart
+#: how much stronger than the first ring's, by gate
+AS_STRONG = {2: 1.0, 3: 1.4, 4: 2.0, 5: 3.0, 6: 3.8, 7: 4.8, 8: 6.0}
+
+
+def arm_angle(j, r):
+    """Which way arm j lies at this distance from the middle."""
+    return 2 * math.pi * j / ARMS + math.log(max(r, 120.0) / ARM_FROM) / TWIST
+
+
+def _petal_shape(r):
+    n = 10
+    p = [(r * (1.0 if i % 2 == 0 else 0.5) * math.sin(2 * math.pi * i / n), -r * (1.0 if i % 2 == 0 else 0.5) * math.cos(2 * math.pi * i / n)) for i in range(n)]
+    return p, [(i, (i + 1) % n) for i in range(n)], [1, 5]
+
+
+def _glass_shape(r):
+    p = [(-r * .8, -r), (0, -r), (r * .8, -r), (r * .42, -r * .5), (r * .42, r * .5), (r * .8, r), (0, r), (-r * .8, r), (-r * .42, r * .5), (-r * .42, -r * .5)]
+    return p, [(i, (i + 1) % 10) for i in range(10)], [3, 8]
+
+
+def _arrow_shape(r):
+    p = [(0, -r), (r * .55, -r * .45), (r, 0), (r * .42, 0), (r * .42, r * .55), (r * .42, r), (-r * .42, r), (-r * .42, r * .55), (-r * .42, 0), (-r, 0), (-r * .55, -r * .45)]
+    return p, [(i, (i + 1) % 11) for i in range(11)], [3, 8]
+
+
+def _wing_shape(r):
+    p = [(r * .38, -r * .2), (r * .9, -r * .85), (r * 1.15, -r * .2), (r * .8, r * .3), (r * .38, r * .25), (r * .55, r * .9)]
+    p += [(-x, y) for x, y in p]
+    return p, [(0, 1), (1, 2), (2, 3), (3, 4), (4, 0), (4, 5), (6, 7), (7, 8), (8, 9), (9, 10), (10, 6), (10, 11), (5, 11), (0, 6)], [0, 10]
+
+
+def _crown_shape(r):
+    p = [(-r, r * .6), (-r, -r * .1), (-r * .95, -r * .8), (-r * .5, -r * .2), (0, -r), (r * .5, -r * .2), (r * .95, -r * .8), (r, -r * .1), (r, r * .6), (r * .35, r * .75), (-r * .35, r * .75)]
+    return p, [(i, (i + 1) % 11) for i in range(11)], [3, 9]
+
+
+def _wheel_shape(r):
+    p = [(r * math.sin(2 * math.pi * i / 9), -r * math.cos(2 * math.pi * i / 9)) for i in range(9)] + [(r * .48 * math.sin(2 * math.pi * i / 3), -r * .48 * math.cos(2 * math.pi * i / 3)) for i in range(3)]
+    return p, [(i, (i + 1) % 9) for i in range(9)] + [(9, 0), (10, 3), (11, 6)], [9, 10]
+
+
+#: (kept apart from SHAPES, since which of those a constellation gets goes by how many there are)
+MORE_SHAPES = [_petal_shape, _glass_shape, _arrow_shape, _wing_shape, _crown_shape, _wheel_shape]
+
+
+def draw_shape(k, r):
+    every = MORE_SHAPES + SHAPES
+    return every[k % len(every)](r)
+
+
+def a_place(tag, name, ops, at, a, gate, shape, r, kind, small_kind):
+    """A discipline of any of the shapes, old or new. -> its small stars, and what they're made of."""
+    pool = themed(name, ops, 1.6 if gate > 4 else 1.2)
+    pts, lines, doors = draw_shape(shape, r)
+    c, s = math.cos(a), math.sin(a)
+    ids = [small(f"{tag}.{i}", (at[0] + x * c - y * s, at[1] + x * s + y * c), gate, name, pool, small_kind) for i, (x, y) in enumerate(pts)]
+    for i, j in lines:
+        link(ids[i], ids[j])
+    mid = star(tag, at, kind, gate, name)
+    options(mid, ops, "", name, name=name)
+    for d in doors:
+        link(mid, ids[d])
+    return ids, pool
+
+
+def stronger(ops, gate):
+    return [(n, scale(p, AS_STRONG[gate] * TUNE)) for n, p in ops]
+
+
+def arms(rim):
+    """The six arms. `rim`: the outermost stars there are already."""
+    queue = {4: [], 5: [], 6: [], 7: [], 8: []}
+    mine = more.rows(more.OUTWARD)[more.AMONG:]
+    for i, (nm, ops) in enumerate(mine):
+        g = 4 if i < ARMS * ARM_ITEMS[0] else 5
+        queue[g].append((f"arm{g}.{i}", nm, stronger(ops, g), i))
+    for g, them in FAR_OPS.items():
+        queue[g] += them
+    left = more.rows(more.FARTHER)
+    for i, (nm, ops) in enumerate(left):
+        g = min((g for g in (5, 6, 7, 8) if len(queue[g]) < ARMS * ARM_ITEMS[g - 4]), key=lambda g: len(queue[g]) / ARM_ITEMS[g - 4], default=8)
+        queue[g].append((f"wide.{i}", nm, stronger(ops, g), i * 5 + 2))
+    for g, n in zip((4, 5, 6, 7, 8), ARM_ITEMS):
+        if len(queue[g]) != ARMS * n:
+            bad(f"the arms have places for {ARMS * n} constellations of tier {g}, and there are {len(queue[g])}")
+    tips = more.rows(more.TIPS)
+    along = math.sqrt(1 + 1 / TWIST ** 2)                         # how far you go along an arm for each step outward
+
+    def at(j, d, off=0.0):
+        r = ARM_FROM + d / along
+        a = arm_angle(j, r)
+        x, y = polar(r, a)
+        return x + off * math.sin(a - math.atan(TWIST)), y - off * math.cos(a - math.atan(TWIST))
+    for j in range(ARMS):
+        items = [(g, queue[g][j::ARMS][k]) for g, n in zip((4, 5, 6, 7, 8), ARM_ITEMS) for k in range(min(n, len(queue[g][j::ARMS])))]
+        whole = ARM_GAP * (len(items) + 0.8)
+        placed = []
+        for i, (g, (tag, nm, ops, sh)) in enumerate(items):
+            d, side = ARM_GAP * (i + 0.7), 1 if i % 2 else -1
+            r = 118 + 34 * i / len(items) + wander(nm + "s", 18)
+            off = side * (r + 104 + wander(nm + "o", 26) + 46 * math.sin(math.pi * i / len(items)))
+            ids, pool = a_place(tag, nm, ops, at(j, d + wander(nm + "d", 40), off), arm_angle(j, ARM_FROM + d / along) + wander(nm, 0.9), g, sh, r, "discipline" if g == 4 else "beyond", "belt" if g == 4 else "deep")
+            placed.append((d, g, ids, pool))
+        # the line down the middle of it, that sways a little
+        spine, n = [], round(whole / 88)
+        for k in range(n + 1):
+            d = whole * k / n
+            _d, g, _ids, pool = min(placed, key=lambda q: abs(q[0] - d))
+            spine.append(small(f"arm.{j}.{k}", at(j, d, 26 * math.sin(d / 390 + j)), g, "The Six Arms", pool, "belt" if g == 4 else "deep"))
+            if k:
+                link(spine[-2], spine[-1])
+        for i, (d, g, ids, pool) in enumerate(placed):
+            for lean in (-120, 120):                              # two ways in, so that it isn't a dead end
+                x = near(at(j, d + lean), spine)
+                road(f"arm.{j}.in{i}{'a' if lean < 0 else 'b'}", x, near((NODES[x]["x"], NODES[x]["y"]), ids), max(g, NODES[x]["gate"]), "The Six Arms", pool, kind="belt" if g == 4 else "deep", step=84)
+            if i + 2 < len(placed) and i % 3 != 2:                # and along the outside from one to the next but one
+                _e, g2, jds, _p = placed[i + 2]
+                far = at(j, d + ARM_GAP, (1 if i % 2 else -1) * 330)
+                x, y = near(far, ids), near(far, jds)
+                road(f"arm.{j}.by{i}", x, y, g2, "The Six Arms", pool, kind="belt" if g2 == 4 else "deep", step=92)
+        first = spine[0]
+        road(f"arm.{j}.root", near((NODES[first]["x"], NODES[first]["y"]), rim), first, 4, "The Six Arms", placed[0][3], kind="belt", step=84)
+        nm, ops = tips[j]
+        tip = star(f"arm.{j}.tip", at(j, whole + 190), "legend", 8, nm)
+        options(tip, ops, "", nm, name=nm)
+        ring = wheel(f"arm.{j}.tip.", at(j, whole + 190), 8, nm, themed(nm, [(n_, scale(p, 0.4)) for n_, p in ops], 1.6), n=9, r=112, turn=j, kind="deep")
+        link(tip, ring[0]), link(tip, ring[3]), link(tip, ring[6])
+        link(spine[-1], near((NODES[spine[-1]]["x"], NODES[spine[-1]]["y"]), ring))
+        SPINES.append(spine)
+    # the snakes and the ladders: from where there's a gap on the outside of one arm, to a gap on the inside of the one that comes round past it
+    for j, (what, nm, low, high) in enumerate(more.CROSSINGS):
+        arm, far = (j, 0) if j < ARMS else ((j - ARMS) * 2 + 1, 5)                 # one to an arm, and then two farther out
+        k, up = (arm - 1) % ARMS, (32 if j % 2 == 0 else 26) + far
+        ends = []
+        for end, of, d, off, pay, away in (("low", arm, ARM_GAP * (6.7 + far * 1.4), 330, low, "top"), ("high", k, ARM_GAP * (up + 1.7), -330, high, "bottom")):
+            xy = at(of, d, off)
+            root = near(xy, SPINES[of])
+            sid = star(f"cross.{j}.{end}", xy, "comet", NODES[root]["gate"], "The Snakes and Ladders", bridge=what)
+            give(sid, nm, pay, "", "crossings")
+            NODES[sid]["text"] += f" It's one step from here to the {away} of the {what}."
+            road(f"cross.{j}.{end}_", root, sid, NODES[root]["gate"], "The Six Arms", themed(nm, [(nm, pay)], 1.0), kind="belt" if NODES[root]["gate"] == 4 else "deep", step=92)
+            ends.append(sid)
+        link(*ends)
+        NODES[ends[0]]["to"], NODES[ends[1]]["to"] = ends[1], ends[0]
+
+
+class Ink:
+    """What's already drawn: every star, and every line between two of them."""
+
+    def __init__(self):
+        self.g = {}
+        for s in NODES.values():
+            self.add(s["x"], s["y"], 1)
+        for a, b in LINKS:
+            self.line(a, b)
+
+    def add(self, x, y, star_=0):
+        self.g.setdefault((int(x // 120), int(y // 120)), []).append((x, y, star_))
+
+    def line(self, a, b):
+        p, q = NODES[a], NODES[b]
+        n = int(math.hypot(p["x"] - q["x"], p["y"] - q["y"]) // 30)
+        for i in range(1, n):
+            self.add(p["x"] + (q["x"] - p["x"]) * i / n, p["y"] + (q["y"] - p["y"]) * i / n)
+
+    def room(self, x, y, need, skip=()):
+        """Is there nothing within `need` of here? (`skip`: the ends of the line that's being drawn.)"""
+        k = int(need // 120) + 1
+        cx, cy = int(x // 120), int(y // 120)
+        for i in range(cx - k, cx + k + 1):
+            for j in range(cy - k, cy + k + 1):
+                for px, py, _s in self.g.get((i, j), ()):
+                    if (px - x) ** 2 + (py - y) ** 2 < need * need and not any((px - u) ** 2 + (py - v) ** 2 < 62 * 62 for u, v in skip):
+                        return False
+        return True
+
+
+def the_dark():
+    """Everything else that's new, wherever there was nothing: the middle of the sky, and the gaps among the rings."""
+    import random
+    rng, ink, n = random.Random(271226), Ink(), len(classes.RING)
+    ruled = [(nm, rule_options(ab, i, 1.0)) for i, (nm, ab) in enumerate(more.RULED)]
+    inside = [("meet", i, nm, ops) for i, (nm, ops) in enumerate(more.rows(more.MEETINGS))] + [("in", i, nm, ops) for i, (nm, ops) in enumerate(more.rows(more.INWARD))]
+    among = [("among", i, nm, ops) for i, (nm, ops) in enumerate(more.rows(more.OUTWARD)[:more.AMONG] + ruled)]
+    solid = [s for s in NODES.values() if s["kind"] in ("small", "belt", "deep") and not s.get("start")]
+
+    def gate_at(r, outside):
+        if outside:
+            return 2 if r < 6450 else 3 if r < 7150 else 4
+        return 6 if r < 520 else 5 if r < 1980 else 4 if r < 2660 else 3
+
+    def reach(ids, at, gate, tag, pool, kind):
+        """One or two ways in, that don't go over anything."""
+        near_ = sorted((s for s in solid if s["gate"] <= gate and 0 < math.hypot(s["x"] - at[0], s["y"] - at[1]) < 640), key=lambda s: math.hypot(s["x"] - at[0], s["y"] - at[1]))[:60]
+        ways = []
+        for s in near_:
+            y = near((s["x"], s["y"]), ids)
+            p, q = (s["x"], s["y"]), (NODES[y]["x"], NODES[y]["y"])
+            d, turn = math.dist(p, q), math.atan2(p[1] - at[1], p[0] - at[0])
+            if any(abs((turn - t + math.pi) % (2 * math.pi) - math.pi) < 1.5 for _s, _y, t in ways):
+                continue
+            m = max(2, int(d // 26))
+            if all(ink.room(p[0] + (q[0] - p[0]) * i / m, p[1] + (q[1] - p[1]) * i / m, 33, (p, q)) for i in range(1, m)):
+                ways.append((s["id"], y, turn))
+                if len(ways) == 2:
+                    break
+        for i, (x, y, _t) in enumerate(ways):
+            for sid in [x, *road(f"{tag}.w{i}_", x, y, gate, NODES[y]["region"], pool, kind=kind, step=80), y][:-1]:
+                if NODES[sid] not in solid:
+                    solid.append(NODES[sid])
+                    ink.add(NODES[sid]["x"], NODES[sid]["y"], 1)
+            m = max(2, int(math.dist((NODES[x]["x"], NODES[x]["y"]), (NODES[y]["x"], NODES[y]["y"])) // 30))
+            for k in range(m):
+                ink.add(NODES[x]["x"] + (NODES[y]["x"] - NODES[x]["x"]) * k / m, NODES[x]["y"] + (NODES[y]["y"] - NODES[x]["y"]) * k / m)
+        return bool(ways)
+    lost = []
+    for what, i, nm, ops in inside + among:
+        outside = what == "among"
+        tag, done = f"{what}.{i}", False
+        for tries in range(2600):
+            size = (112 if outside else 100) * (1.0 - 0.30 * tries / 2600) + wander(nm + "s", 10)
+            j, wide = rng.randrange(ARMS), 0.05 + 0.5 * tries / 2600
+            if what == "meet":                                    # on the way from one of the two to the other, past the middle
+                a = 2 * math.pi * i / n + math.pi * (tries % 2) + rng.uniform(-1, 1) * (0.10 + 0.9 * tries / 2600)
+                r = rng.uniform(1450, 3560)
+            elif outside:
+                r = rng.uniform(5950, 7950)
+                a = arm_angle(j, r) + rng.uniform(-1, 1) * wide
+            else:
+                r = math.sqrt(rng.uniform(430 ** 2, 3580 ** 2))
+                a = arm_angle(j, r) + rng.uniform(-1, 1) * wide
+            at = polar(r, a)
+            if not ink.room(*at, size + 48):
+                continue
+            g = gate_at(r, outside)
+            before = set(NODES), set(LINKS)
+            ids, pool = a_place(tag, nm, stronger(ops, g), at, rng.uniform(0, 6.28), g, rng.randrange(97), size, "discipline" if g < 5 else "beyond", "small" if g == 2 else "belt" if g < 5 else "deep")
+            if reach(ids, at, g, tag, pool, "small" if g == 2 else "belt" if g < 5 else "deep"):
+                for sid in ids + [tag]:
+                    ink.add(NODES[sid]["x"], NODES[sid]["y"], 1)
+                    if sid != tag:
+                        solid.append(NODES[sid])
+                for a_, b_ in LINKS - before[1]:
+                    ink.line(a_, b_)
+                done = True
+                break
+            for sid in set(NODES) - before[0]:
+                del NODES[sid]
+            LINKS.clear()
+            LINKS.update(before[1])
+        if not done:
+            lost.append(nm)
+    if lost:
+        bad(f"no room in the dark for {len(lost)}: {lost}")
 
 
 def check():
     names = {}
     for s in NODES.values():
-        for nm in [s["name"]] if s["kind"] not in ("small", "belt", "deep") and not s.get("comet") and not s["id"].startswith("lane.") else []:
+        for nm in [s["name"]] if s["kind"] not in ("small", "belt", "deep") and not s.get("comet") and not s.get("bridge") and not s["id"].startswith("lane.") else []:
             names.setdefault(nm.lower(), []).append(s["id"])
         o_ = [o["name"] for o in s.get("options", [])]
         if len(set(o_)) != len(o_) or (o_ and s["kind"] != "borrow" and len({o["text"] for o in s["options"]}) != len(o_)):
@@ -1312,7 +1562,7 @@ def main():
         OUT.parent.mkdir(parents=True, exist_ok=True)
         out = {"_notes": "Written by tools/build_constellation.py from tools/stars/. Read by world/constellation.py.",
                "corridors": [{k: c[k] for k in ("id", "name", "about", "members")} for c in deep.CORRIDORS], "districts": [{k: d[k] for k in ("id", "name", "about")} for d in deep.HEART],
-               "ring": [c["cls"] for c in classes.RING], "stars": list(NODES.values()), "lines": sorted(LINKS), "landings": [f"{slug(c['cls'])}.landing" for c in classes.RING]}
+               "ring": [c["cls"] for c in classes.RING], "laws": LAWS, "stars": list(NODES.values()), "lines": sorted(LINKS), "landings": [f"{slug(c['cls'])}.landing" for c in classes.RING]}
         OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print("written", OUT.stat().st_size // 1024, "KB")
     return 0
