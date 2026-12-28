@@ -105,7 +105,9 @@ Kept up to date in the same commit as the work. "Built" means that its checks pa
 | Step 4: Sotviken, Hjarteslag and Kongsfall | Not started. They need Kyle first: the beast's name, and what can happen to it | |
 | The three doors from the outside | All in, and locked (27 Dec) | the lock, above |
 | A cutscene for each door (Kyle: "I want cutscenes for each") | Built (27 Dec), with Kyle's twelve paintings, and a keepsake for each that plays it again | `docs/thunvald_cutscene_prompts.md` |
-| The painted map of Thunvald, mythic wings, callboards, the raids | Not started | |
+| Callboards: one in every town, 225 notices, sixteen heroic dailies | Built (28 Dec) | `tools/callboard_zones_n.py` to `_q.py` |
+| Mythic wings for the sixteen dungeons | Not started. The ladder's agreed (28 Dec): **one ladder for the whole game, so a key number always means the same item level.** +5 is 84, +6 is 86, +7 is 88, +8 is 90, +9 is 92 and +10 is 94, and Thunvald's dungeons start at +6, as the prestige ones start at +1 | |
+| The painted map of Thunvald, the raids | Not started | |
 
 ## What a zone has before it's called done
 A brief, a map (240 wide or more), a town, about 20 quests with one chain that leaves the zone, three rares, at least one dungeon with four to six bosses and a heroic-only one, a cave, gathering, Storied pieces and backgrounds. Mythic wings, the callboards and the Atlas's extras come in one pass before opening day.
@@ -114,3 +116,4 @@ A brief, a map (240 wide or more), a town, about 20 quests with one chain that l
 ## Not decided (ask Kyle)
 - The beast's name, and what can happen to it.
 - The large raid.
+- Which dungeons have a +5 (item level 84): the older ones stop at +4 and Thunvald's start at +6.

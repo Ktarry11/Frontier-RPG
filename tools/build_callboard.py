@@ -78,6 +78,11 @@ BOARD_TOWNS = {
     # the Unwound Hours (24 Dec 2026): the Long Lodge and the three towns on the way down
     "The Long Lodge": "cvl_innkeeper", "First Fire": "cft_innkeeper", "Lanternwake": "cln_innkeeper",
     "The Last Open Shop": "cos_innkeeper",
+    # Thunvald (28 Dec 2026): the capital, and a town in each of its fifteen countries
+    "Stenhald": "stn_innkeeper", "Skarhavn": "skv_innkeeper", "Vidmark": "vdm_innkeeper", "Sunnavang": "snv_innkeeper", "Kvernfoss": "kvf_innkeeper",
+    "Barskog": "bsk_innkeeper", "Haugland": "hgl_innkeeper", "Regndal": "rgn_innkeeper", "Holmgang": "hlm_innkeeper", "Stenmel": "stm_innkeeper",
+    "Tordenvik": "trd_innkeeper", "Myrvann": "myr_innkeeper", "Glodmark": "glo_innkeeper", "Nordglim": "nor_innkeeper", "Isbrodd": "isb_innkeeper",
+    "Dypnatt": "dyp_innkeeper",
 }
 #: each board's own look, by its people (the prompts: claude/callboard_art_prompts.md in the project). Until a board's picture
 #: is in assets/buildings/, it stands as the Talrendis notice board.
@@ -91,6 +96,9 @@ BOARD_ART = {
     "Marshal's Refuge": "frontier",
     "Cenarion Hold": "druid",
     "The Long Lodge": "warden", "First Fire": "furbolg", "Lanternwake": "druid", "The Last Open Shop": "orc",
+    "Stenhald": "dwarf", "Skarhavn": "wreck", "Vidmark": "frontier", "Sunnavang": "frontier", "Kvernfoss": "wreck", "Barskog": "lastlight", "Haugland": "field",
+    "Regndal": "druid", "Holmgang": "warden", "Stenmel": "argent", "Tordenvik": "liquidator", "Myrvann": "furbolg", "Glodmark": "dwarf", "Nordglim": "furbolg",
+    "Isbrodd": "frontier", "Dypnatt": "wreck",
 }
 BOARD_PROP = "assets/buildings/tl_notice_board.png"
 #: each board's own last line, so no two boards read the same
@@ -124,6 +132,24 @@ BOARD_LOCAL = {
     "The Last Open Shop": "It used to be the sign over a barracks, and beans have been trained up both of its legs.",
     "Lastglow": "It stands by the Watchfire, and the notices are weighted with small pale stones.",
 }
+BOARD_LOCAL.update({
+    "Stenhald": "It's bolted to the bottom of a much bigger board, and that one's got a much bigger notice on it, about hats.",
+    "Skarhavn": "It's a cod crate, and it's been scrubbed, and it's still a cod crate.",
+    "Vidmark": "It's on a pair of wheels, with a wedge under each, and there's a line on the ground for where it goes at six.",
+    "Sunnavang": "A mouse has eaten the bottom row, and somebody's left her a biscuit so that she'll stop.",
+    "Kvernfoss": "There's a slate on a string for anybody who'd like to argue with it.",
+    "Barskog": "There's a candle on the top, and it's the first thing that they light.",
+    "Haugland": "About half of the names at the bottom have got a little cross next to them, and the ink's quite fresh.",
+    "Regndal": "There's a roof on it, and a gutter on the roof, and a bucket under the gutter.",
+    "Holmgang": "Somebody's drawn a line down the middle, with 'mine' on both sides of it.",
+    "Stenmel": "It's one slab of marble, and the notices are held on with somebody's old fingers.",
+    "Tordenvik": "It's all wooden pegs, and there's a mat in front of it that you're meant to stand on.",
+    "Myrvann": "It says 'NO NOTICES' across the top, and it's covered in them.",
+    "Glodmark": "The corners are all brown, and somebody's hung a wet cloth beside it, in case.",
+    "Nordglim": "It's lashed to a sledge, and nobody's undone the knots.",
+    "Isbrodd": "It's got a rope round it, and the other end's tied to the innkeeper.",
+    "Dypnatt": "It's hung by the one nail, and it turns round, so you've got to wait for the notice that you want.",
+})
 BOARD_GREETING = ("The callboard: notices pinned three deep, from every town that's still standing. Today's work is "
                   "on the front, and every board in the world shows the same.")
 QUARTERMASTERS = {
@@ -148,8 +174,10 @@ CRAFT_TRADES = ("blacksmithing", "leatherworking", "tailoring", "alchemy", "engi
 def _pay():
     gold = collections.defaultdict(list)
     exp = collections.defaultdict(list)
+    from world.zone_gates import ZONE_NEEDS_RAID
+    shut = {zone_key(z) for z in ZONE_NEEDS_RAID}              # a country that isn't open yet doesn't set the pay for everybody else
     for path in sorted((ROOT / "data/quests").glob("*.json")):
-        if path.name in (OUT.name, "quest_fights.json"):
+        if path.name in (OUT.name, "quest_fights.json") or path.stem in shut:
             continue
         try:
             qs = json.loads(path.read_text(encoding="utf-8")).get("quests", [])
@@ -236,6 +264,8 @@ ITEM_ICONS = {
     "cb_rc_glass_thorn": "jadefire_horn", "cb_rc_dance_card": "order_slips", "cb_rc_glass_tooth": "scale_red",
     "cb_lt_cold_light": "wisp_jar", "cb_lt_slime_jar": "lead_jar_grey", "cb_lt_old_buckle": "gear",
 }
+ITEM_ICONS.update({      # Thunvald (28 Dec 2026)
+    "cb_skv_ram_wool_it": "silk_spool", "cb_skv_ray_skin_it": "scale_pale", "cb_skv_sorted_metal_it": "brass_fitting", "cb_vdm_vulture_quills_it": "finger_bone", "cb_vdm_shed_antler_it": "jadefire_horn", "cb_vdm_wolf_fur_it": "hide_russet", "cb_snv_beetle_wings_it": "scale", "cb_snv_mead_sacs_it": "vial_dust", "cb_snv_stook_twine_it": "silk_spool", "cb_kvf_moth_silk_it": "phantom_lace", "cb_kvf_eel_fat_it": "sealed_jar", "cb_kvf_heron_plumes_it": "phantom_lace", "cb_bsk_lynx_fur_it": "hide_grey", "cb_bsk_wolf_tallow_it": "pearl", "cb_bsk_bark_paper_it": "order_slips", "cb_hgl_candle_ends_it": "ember_tin_dim", "cb_hgl_owl_down_it": "phantom_lace", "cb_hgl_adder_skins_it": "hide_green", "cb_rgn_croc_ferns_it": "living_seed", "cb_rgn_frog_oil_it": "vial_green", "cb_rgn_ape_figs_it": "resin_sac", "cb_hlm_crab_plate_it": "scale_red", "cb_hlm_shield_rims_it": "gear", "cb_hlm_eagle_quills_it": "finger_bone", "cb_stm_scorpion_sting_it": "bone_shard", "cb_stm_jackal_powder_it": "hide_grey", "cb_stm_borrowed_face_it": "songstone", "cb_trd_ram_fleece_it": "storm_cell", "cb_trd_lizard_scales_it": "scale_red", "cb_trd_cat_whisker_it": "vent_glass", "cb_myr_owl_lamp_it": "wisp_jar", "cb_myr_midge_jars_it": "lead_jar", "cb_myr_hog_bristle_it": "hide_dark", "cb_glo_glass_shell_it": "vent_glass", "cb_glo_wasp_cider_it": "sealed_jar", "cb_glo_warm_embers_it": "ember_tin", "cb_nor_shed_antler_it": "jadefire_horn", "cb_nor_moth_dust_it": "vial_dust", "cb_nor_mammoth_wool_it": "hide", "cb_isb_cut_rope_it": "silk_spool", "cb_isb_badger_honey_it": "resin_sac", "cb_isb_goat_bells_it": "brass_fitting", "cb_dyp_bat_wool_it": "hide_grey", "cb_dyp_spider_line_it": "silk_spool", "cb_dyp_ceiling_cheese_it": "sealed_jar_pale"})
 
 
 def zone_dailies(bad, gold, exp, fights):

@@ -216,7 +216,7 @@ def today(on_day=None):
 def _today_frozen(on_day=None):
     d = day() if on_day is None else on_day
     _by("zone")                                         # makes sure the index (and its key) is current
-    key = (d, _envoy_on(d), _BY_TAB["key"])
+    key = (d, _envoy_on(d), _BY_TAB["key"], _doors())
     hit = _TODAY.get(key)
     if hit is None:
         if len(_TODAY) > 8:
@@ -225,10 +225,26 @@ def _today_frozen(on_day=None):
     return hit
 
 
+def _doors():
+    """Which of the raids that keep a country shut have been beaten: today's draw is made again when that changes."""
+    from world import raid_tiers
+    from world.zone_gates import ZONE_NEEDS_RAID
+    return tuple(raid_tiers.beaten(*n) for n in sorted(set(map(tuple, ZONE_NEEDS_RAID.values()))))
+
+
+def _shut(q):
+    """Is this notice about somewhere that isn't open yet (world/zone_gates.sealed)? Then no board has it, and the day's draw goes on as if it weren't there."""
+    from world.zone_gates import sealed
+    cb = q["callboard"]
+    return sealed(cb.get("dungeon") or zone_name(cb.get("zone")) or "")
+
+
 def _work_out_today(d):
     out = set()
     zone_sets = {}
     for q in _by("zone"):
+        if _shut(q):
+            continue
         cb = q["callboard"]
         zone_sets.setdefault(cb["zone"], set()).add(cb["set"])
     pick = {}
@@ -261,7 +277,7 @@ def _work_out_today(d):
     bounties = [q["quest_id"] for q in _by("bounty")]
     out.update(random.Random(zlib.crc32(f"bounty:{d}".encode("utf-8"))).sample(bounties,
                                                                                 min(BOUNTY_SHOWN, len(bounties))))
-    dungeon = [q["quest_id"] for q in _by("dungeon")]
+    dungeon = [q["quest_id"] for q in _by("dungeon") if not _shut(q)]
     out.update(rng.sample(dungeon, min(DUNGEON_SHOWN, len(dungeon))))
     # YOUR TOWN'S BOARD: the envoy's requests, only while an envoy's in town
     try:

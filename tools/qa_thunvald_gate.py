@@ -51,7 +51,16 @@ def main():
         if len(shelf) < 50:
             bad.append("this check can't read the shops' shelves any more")
         bad += [f"a shop has {i}" for i in sorted(shelf) if not not_yet(i, who)][:10]
+        # and no callboard's got a notice about it, any day of the year
+        from world import callboard as CB
+        ours_cb = {q["quest_id"] for q in CB.data()["quests"] if (q["callboard"].get("dungeon") or CB.zone_name(q["callboard"].get("zone"))) in maps}
+        if len(ours_cb) < 200:
+            bad.append(f"only {len(ours_cb)} callboard notices are Thunvald's")
+        seen = set().union(*(CB.today(d) for d in range(365)))
+        bad += [f"a callboard has {i}" for i in sorted(seen & ours_cb)][:10]
         opened["yes"] = True
+        late = set().union(*(CB.today(d) for d in range(365)))
+        bad += [f"it's open, and no callboard ever has {i}" for i in sorted(ours_cb - late) if not i.startswith("cbd_")][:10]
         bad += [f"it's open, and the shop still won't show you {i}" for i in sorted(shelf) if not_yet(i, who)][:10]
         bad += [f"{m} still won't let you in: {G.refusal(m, who)}" for m in sorted(maps) if G.refusal(m, who)]
         for what, got in zip(("achievement", "page of the Atlas", "Storied piece"), said()):

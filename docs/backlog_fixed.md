@@ -9,6 +9,8 @@ Secrets stay counts and names only here too.
 
 
 ## 28 Dec 2026 (morning)
+- **Thunvald has its callboards:** one in each of the fifteen countries' towns and one in the capital, and 225 notices, fifteen a country (`tools/callboard_zones_n.py` to `_q.py`), with a heroic daily for each of its sixteen dungeons. No board anywhere has any of them until Thunvald opens (`world/callboard._shut`, checked a whole year of days by `tools/qa_thunvald_gate.py`).
+- **A callboard puts the notices about where you're standing first.** They'd been mixed in with every other zone's.
 - **The Constellation's paths are easy to see now.** A friend of Kyle's: "they can be difficult to see. Some of the paths vanish due to the coloring". Every path and small star has a dark edge under it, the colors are a good deal brighter (what you could take next is the brightest, after what's lit), and the names are drawn over the paths. `ui/screens/constellation_screen.py`, PATHS.
 
 ## 28 Dec 2026 (overnight: the four far countries)

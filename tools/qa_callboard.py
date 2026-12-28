@@ -138,7 +138,7 @@ def _play():
     # the Crafters' Guild's contracts are on today's board too, but only a guild desk posts them
     # (tools/qa_crafters_guild.py)
     today = {i for i in CB.today() if qm.quests[i].callboard.get("tab") != "guild"}
-    zones = {q["callboard"]["zone"] for q in data["quests"] if q["callboard"]["tab"] == "zone"}
+    zones = {q["callboard"]["zone"] for q in data["quests"] if q["callboard"]["tab"] == "zone" and not CB._shut(q)}          # tools/qa_thunvald_gate.py does the ones that are shut
     for z in zones:
         mine = [i for i in today if (qm.quests[i].callboard or {}).get("zone") == z]
         if len(mine) != 5 or sum(1 for i in mine if qm.quests[i].callboard.get("group")) != 1:

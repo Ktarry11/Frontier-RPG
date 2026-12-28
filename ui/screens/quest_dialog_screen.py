@@ -484,10 +484,11 @@ class QuestDialogScreen(QuestPage, BaseScreen):
             if _cb.info(q).get("tab") == self.board_tab and q not in mine:
                 mine.append(q)
         order = {"ready": 0, "offer": 1, "held": 2, "closed": 3}
+        here = getattr(self.npc, "zone", None) or "-"           # what's about the country that this board stands in goes first: there are a lot of notices
 
         def key(q):
             cb = _cb.info(q)
-            return (not cb.get("bundle"), order[self._board_state(q)], not cb.get("group"),
+            return (not cb.get("bundle"), order[self._board_state(q)], here not in (cb.get("zone"), q.zone), not cb.get("group"),
                     _cb.zone_name(cb.get("zone", "")), cb.get("trade", ""), q.title)
         return sorted(mine, key=key)
 
