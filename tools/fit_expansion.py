@@ -69,6 +69,9 @@ def main():
                 tot.append((sum(bool(q[0]) for q in res) / n, sum(q[1] for q in res) / n, sum(q[2] for q in res) / n))
                 print(f"   x{x:.2f} {pol:8s} {boss[:42]:43s} {tot[-1][0]:4.0%} {tot[-1][1]:.1f} dead {tot[-1][2]:3.0f} turns", flush=True)
         k = len(tot)
+        for q, pol in enumerate(a.policies.split(",")):
+            mine = tot[q::len(a.policies.split(","))]
+            print(f"   {pol}: wins {sum(t[0] for t in mine) / len(mine):.0%}, {sum(t[1] for t in mine) / len(mine):.1f} dead")
         print(f"{a.mode} {a.pays} in item level {worn}: damage x{x:.2f} health x{a.health:.2f}: wins {sum(t[0] for t in tot) / k:.0%}, {sum(t[1] for t in tot) / k:.1f} dead, {sum(t[2] for t in tot) / k:.0f} turns", flush=True)
     return 0
 

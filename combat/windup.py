@@ -53,7 +53,16 @@ def set_damage(monster, power):
     (combat/heal_formula.tank). SET damage, not a share of the victim's health (Kyle, 29 Nov 2026: "heavy hits are better
     as set damage, not percentages....otherwise gear is pointless"): more stamina, armour and resistance all help."""
     from combat.heal_formula import tank
-    return max(1, int(float(power) * tank(getattr(monster, "level", 1) or 1)))
+    return max(1, int(float(power) * tank(getattr(monster, "level", 1) or 1) * _worn(monster)))
+
+
+def _worn(monster):
+    """Everybody in Thunvald's level 60, and T(L) only knows the level. A tank has 2.5 times the health in item level 83 that it has in 66, so a hit that's
+    meant to be answered has to grow with what the dungeon pays ("hits" in data/balance/monster_difficulty.json's "expansion"; tools/fit_expansion.py)."""
+    if getattr(monster, "_mythic", None) is not None:
+        return 1.0
+    from world.difficulty import expansion
+    return expansion(getattr(monster, "spawn_zone", None), getattr(monster, "_heroic", False), getattr(monster, "is_boss", False), "hits")
 
 
 def winding(monster):

@@ -71,6 +71,8 @@ Five things, his words in short. Auto-Battle, the dungeon finder, the mail, Pres
   to at least 0.4 everywhere once a map has a sealed tile (checked 21 Dec). The fix is one line, but it re-lights
   every zone baked with sealed tiles, so it needs a before-and-after look at each.
 
+- **The mechanics on high Mythic keys** (found 28 Dec 2026): a boss's warned hits are a fixed size, set for level 60 gear, so on the high keys, in item level 80 and up, they hardly hurt and only the plain hits do. Thunvald's normals and heroics are fixed ("hits" in `data/balance/monster_difficulty.json`'s "expansion"; `tools/fit_expansion.py`). The keys need the same, and then fitting again (`tools/fit_mythic_keys.py`).
+
 ## 6. Found by the full QA sweep (24 Dec 2026: all 361 checks, one at a time)
 325 passed and 36 failed. What was fixed is on `docs/backlog_fixed.md`. Still open:
 - **The Tideweaver healer gives its party no mana**, unlike every other healing class (`qa_long_party_buffs`). Kyle's
@@ -94,3 +96,4 @@ Five things, his words in short. Auto-Battle, the dungeon finder, the mail, Pres
 
 ## 8. Parked by Kyle (not anytime soon)
 - **An hp5 tank.**
+- **A Trade channel** (Kyle, 28 Dec 2026: "Imagine if we could have an entire chat system with NPCs buying and selling shit", then "Add it as a potential later date. Not now. We have a lot of shit and the AH is robust"). The auction house's own traders talk: real listings that you can click, haggling, rivals who undercut each other out loud, and people who react to what's happened. It doesn't need AI. AI chatter could be an optional extra (a small model on the player's own computer, or an online service with the player's own key), and the game would still decide every price and sale.

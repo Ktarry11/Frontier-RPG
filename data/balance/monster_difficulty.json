@@ -808,26 +808,30 @@
     }
   },
   "expansion": {
-    "_why": "Thunvald's dungeons (28 Dec 2026), by what the heroic pays, on top of the normal or the heroic row; its mythics are on the key ladder instead. They'd all been measured with a party in item level 66, and somebody who's got that far is wearing 71 to 83, so nothing in there could touch them. Fitted with tools/fit_expansion.py. Kyle, the same day: 'T2 dungeons are harder even on normal as it's a \"DLC\" right?' A careful party wins about nine in ten on normal and eight in ten on heroic, and the last boss is worse than that.",
+    "_why": "Thunvald's dungeons (28 Dec 2026), by what the heroic pays, on top of the normal or the heroic row; its mythics are on the key ladder instead. They'd all been measured with a party in item level 66, and somebody who's got that far is wearing 71 to 83, so nothing in there could touch them. Fitted with tools/fit_expansion.py. Kyle, the same day: 'T2 dungeons are harder even on normal as it's a \"DLC\" right?' And: \"I remember in TBC when you ignored shit in ramparts you'd eat dirt so fucking fast\". 'hits' is the warned blows and the rest of a boss's mechanics, which are a set size for level 60 gear (combat/windup._worn). A careful party wins about nine in ten on normal and eight in ten on heroic; one that ignores what it's told wins six in ten and five in ten.",
     "79": {
       "normal": {
         "boss": {
           "health": 1.25,
-          "damage": 2.0
+          "damage": 1.6,
+          "hits": 2.4
         },
         "trash": {
           "health": 1.23,
-          "damage": 1.7
+          "damage": 1.4,
+          "hits": 1.68
         }
       },
       "heroic": {
         "boss": {
           "health": 1.25,
-          "damage": 1.5
+          "damage": 1.05,
+          "hits": 2.2
         },
         "trash": {
           "health": 1.23,
-          "damage": 1.35
+          "damage": 1.34,
+          "hits": 1.54
         }
       }
     },
@@ -835,21 +839,25 @@
       "normal": {
         "boss": {
           "health": 1.37,
-          "damage": 2.5
+          "damage": 2.1,
+          "hits": 3.0
         },
         "trash": {
           "health": 1.33,
-          "damage": 2.05
+          "damage": 1.8,
+          "hits": 2.1
         }
       },
       "heroic": {
         "boss": {
           "health": 1.37,
-          "damage": 1.6
+          "damage": 1.1,
+          "hits": 2.6
         },
         "trash": {
           "health": 1.33,
-          "damage": 1.42
+          "damage": 1.38,
+          "hits": 1.82
         }
       }
     },
@@ -857,21 +865,25 @@
       "normal": {
         "boss": {
           "health": 1.48,
-          "damage": 3.0
+          "damage": 2.4,
+          "hits": 3.6
         },
         "trash": {
           "health": 1.43,
-          "damage": 2.4
+          "damage": 2.04,
+          "hits": 2.52
         }
       },
       "heroic": {
         "boss": {
           "health": 1.48,
-          "damage": 1.7
+          "damage": 1.15,
+          "hits": 3.1
         },
         "trash": {
           "health": 1.43,
-          "damage": 1.49
+          "damage": 1.42,
+          "hits": 2.17
         }
       }
     },
@@ -879,22 +891,165 @@
       "normal": {
         "boss": {
           "health": 1.6,
-          "damage": 3.5
+          "damage": 2.7,
+          "hits": 4.3
         },
         "trash": {
           "health": 1.54,
-          "damage": 2.75
+          "damage": 2.28,
+          "hits": 3.01
         }
       },
       "heroic": {
         "boss": {
           "health": 1.6,
-          "damage": 1.8
+          "damage": 1.2,
+          "hits": 3.5
         },
         "trash": {
           "health": 1.54,
-          "damage": 1.56
+          "damage": 1.46,
+          "hits": 2.45
         }
+      }
+    },
+    "bosses": {
+      "Skarde Hook-Hand": {
+        "heroic": 1.3,
+        "normal": 1.3
+      },
+      "The Ebb": {
+        "heroic": 1.3
+      },
+      "The Hand on the Rope": {
+        "heroic": 0.75
+      },
+      "Grimulf, Who Minds the Boot": {
+        "heroic": 1.3
+      },
+      "What's Nesting in His Eye": {
+        "heroic": 0.88
+      },
+      "Long-Tail and Company": {
+        "heroic": 1.3,
+        "normal": 1.3
+      },
+      "Mistress Soot, Who Sleeps on the Sacks": {
+        "heroic": 1.3
+      },
+      "The Flail That Nobody's Holding": {
+        "heroic": 1.3,
+        "normal": 1.3
+      },
+      "The First Hound": {
+        "heroic": 0.75
+      },
+      "The Green Huntsman": {
+        "heroic": 0.75,
+        "normal": 0.88
+      },
+      "Three Who Came In Together": {
+        "heroic": 0.88
+      },
+      "The Runner": {
+        "heroic": 0.88
+      },
+      "The Doorkeeper, Who Wants Your Name": {
+        "heroic": 1.3,
+        "normal": 1.3
+      },
+      "The Worm on the Grave Goods": {
+        "heroic": 0.88
+      },
+      "King Eystein, Who Said He'd Carve": {
+        "heroic": 1.3
+      },
+      "The Croc Who Lies Across the Door": {
+        "heroic": 1.3
+      },
+      "Everything Anybody Threw Away": {
+        "heroic": 1.3
+      },
+      "Brynja, Who Was Winning": {
+        "heroic": 1.3
+      },
+      "Ivar and Ingvar, Who've Forgotten What It Was": {
+        "heroic": 1.3
+      },
+      "The First Duelist": {
+        "heroic": 0.75
+      },
+      "The Chain-Master, As He'd Like to Be Remembered": {
+        "heroic": 1.3
+      },
+      "The Wheel That Nobody's Stopped": {
+        "heroic": 1.3
+      },
+      "The Quiet Afterward": {
+        "heroic": 1.3
+      },
+      "The Mast That's Had Enough": {
+        "heroic": 1.3
+      },
+      "The Recruiter, Very Well Preserved": {
+        "heroic": 0.75
+      },
+      "The Hammer, With Nobody on the End of It": {
+        "heroic": 1.3,
+        "normal": 1.3
+      },
+      "What's in the Crack": {
+        "heroic": 0.75
+      },
+      "The Moth That Ate the Lamps": {
+        "heroic": 0.75
+      },
+      "The Rope With Something on the Other End": {
+        "heroic": 1.3,
+        "normal": 1.3
+      },
+      "The Bell That Hasn't Landed Yet": {
+        "heroic": 1.3,
+        "normal": 1.3
+      },
+      "The Unpicker": {
+        "heroic": 0.75
+      },
+      "Old Hoister, the Crane That Walks": {
+        "heroic": 1.3,
+        "normal": 1.3
+      },
+      "Harborlord Edvard": {
+        "heroic": 0.88,
+        "normal": 0.88
+      },
+      "The Milewyrm": {
+        "heroic": 1.3,
+        "normal": 1.3
+      },
+      "Voltgrim, Warden of the Coils": {
+        "heroic": 0.88
+      },
+      "The Great Spur Wheel, Off Its Shaft": {
+        "normal": 1.3
+      },
+      "The Boar, Third Helping": {
+        "normal": 1.3
+      },
+      "The Footprints With Nobody in Them": {
+        "normal": 1.3
+      },
+      "The Wolf at the Back of the Line": {
+        "normal": 1.3
+      },
+      "The Guest Who Never Checked Out": {
+        "normal": 1.3
+      },
+      "The Stove That Won't Be Lit": {
+        "normal": 1.3
+      },
+      "Isgerd Red-Hand": {
+        "normal": 1.3
       }
     }
   }

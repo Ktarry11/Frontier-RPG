@@ -367,14 +367,14 @@ def _zone_rows():
 @lru_cache(maxsize=None)
 def expansion(zone, heroic, boss, what, name=None):
     """The "expansion" row's multiplier for a creature in one of Thunvald's dungeons, by what its heroic pays; 1.0 everywhere else. A boss that came
-    out a wall or a pushover beside the rest has a damage number of its own, in "bosses"."""
+    out a wall or a pushover beside the rest has a number of its own for how hard it hits, in "bosses"."""
     rows = table().get("expansion") or {}
     if not zone or not rows:
         return 1.0
     from world.heroic import HEROIC_PAYS
     from world.zone_classification import run_name
     row = (rows.get(str(HEROIC_PAYS.get(run_name(zone)))) or {}).get("heroic" if heroic else "normal") or {}
-    own = ((rows.get("bosses") or {}).get(name) or {}) if boss and row and what == "damage" else {}
+    own = ((rows.get("bosses") or {}).get(name) or {}) if boss and row and what in ("damage", "hits") else {}
     return float((row.get("boss" if boss else "trash") or {}).get(what, 1.0)) * float(own.get("heroic" if heroic else "normal", 1.0))
 
 
