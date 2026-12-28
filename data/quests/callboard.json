@@ -62,7 +62,9 @@
     "glodmark": "Glodmark",
     "nordglim": "Nordglim",
     "isbrodd": "Isbrodd",
-    "dypnatt": "Dypnatt"
+    "dypnatt": "Dypnatt",
+    "sotviken": "Sotviken",
+    "hjarteslag": "Hjarteslag"
   },
   "gear_recipes": {
     "Copper Chain Belt": "blacksmith_copper_chain_belt",
@@ -41939,6 +41941,1332 @@
       }
     },
     {
+      "quest_id": "cb_sot_fatwing",
+      "title": "Wanted: Old Fatwing",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's gravy on it, and there's half of a very large footprint: that's the third weathercock he's sat on this year. He's up there now. I can see his behind. I've got a tray of pies to get across the square, and I've been standing in this doorway since eleven, and every time that I put my foot out I can hear him *shuffle*. Signed, Magda Warm-Windows, the Lantern.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Old Fatwing",
+          "count": 1,
+          "zone": "sotviken",
+          "label": "Kill Old Fatwing on the Tenter Fields"
+        }
+      ],
+      "accept_text": "Bring some friends, and spread out. He can only land on one of you.",
+      "turn_in_text": "I got the whole tray across, and I didn't run, I *strolled*. There's a large pouch under the board, and there's a pie on top of it.",
+      "repeatable": true,
+      "reward_gold": 15360,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "sotviken",
+        "set": 0,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_sot_quay_night",
+      "title": "Things That Come Up the Side",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's in chalk, on the back of a slate, and there's a tally down the edge: they climb up out of the cloud when the big ships have gone out, and they go through the ropes. I've had four moorings cut this week. The gulls come down after them to see what's dropped, and then it's a riot. I can't count barrels in a riot. Signed, Johanna Counts-Them-In, the White Basin.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Quay Reaver",
+          "count": 7,
+          "zone": "sotviken",
+          "label": "Quay Reavers round the White Basin"
+        },
+        {
+          "type": "kill",
+          "target": "Harvest Gull",
+          "count": 5,
+          "zone": "sotviken",
+          "label": "Harvest Gulls over the White Basin"
+        },
+        {
+          "type": "kill",
+          "target": "Hunting Hook",
+          "count": 2,
+          "zone": "sotviken",
+          "label": "Hunting Hooks on the Ropewalk"
+        },
+        {
+          "type": "kill",
+          "target": "Rosehorn Hare",
+          "count": 2,
+          "zone": "sotviken",
+          "label": "Rosehorn Hares on the Lamp Road"
+        }
+      ],
+      "accept_text": "Stay away from the edge when they've got hold of something, because they'll pull.",
+      "turn_in_text": "There were four ships in, and there were four ships still there this morning. I've marked you up. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "sotviken",
+        "set": 0,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sot_wander_off",
+      "title": "They've Been at the Washing",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's written on a seed packet, and there's a petal stuck to it that's got teeth marks round the edge: I've got fourteen beds, and three of them have gone for a walk. They don't mean it. They only want something to climb. But there's a lady on Weavers' Street who's had one in her *bath*. The hares go in after they've gone, and they eat the roots. Signed, Mathilde Thorn-Tamer, the Red Gardens.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bloodrose Walker",
+          "count": 7,
+          "zone": "sotviken",
+          "label": "Bloodrose Walkers in the Red Gardens"
+        },
+        {
+          "type": "kill",
+          "target": "Rosehorn Hare",
+          "count": 5,
+          "zone": "sotviken",
+          "label": "Rosehorn Hares in the Red Gardens"
+        },
+        {
+          "type": "kill",
+          "target": "Harvest Gull",
+          "count": 2,
+          "zone": "sotviken",
+          "label": "Harvest Gulls over the Lamp Road"
+        },
+        {
+          "type": "kill",
+          "target": "Renderer's Hound",
+          "count": 2,
+          "zone": "sotviken",
+          "label": "Renderer's Hounds by the Sweepings"
+        }
+      ],
+      "accept_text": "Cut them low, and they'll come up again nicely in the spring.",
+      "turn_in_text": "They've all stopped where I've put them, and there's one that's pretending that it never went. Marks are under the board, and mind the thorns.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "sotviken",
+        "set": 0,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sot_clean_feather",
+      "title": "It Wants a Good Stiff Quill",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's in the most beautiful hand you've ever seen, and there's a blot right in the middle: I write all of the invitations. I do the menus. I'd a pen that I'd had since I was a girl, and I leaned on it. There's nothing that'll take a point like a gull's wing feather, one of the long ones from the front. They won't part with it. Signed, Augusta Good-Evening, Lysby.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_sot_clean_feather_it",
+          "count": 6,
+          "label": "Long Gull Quills from Harvest Gulls"
+        }
+      ],
+      "accept_text": "The long ones are at the front of the wing. The ones at the back are only for show.",
+      "turn_in_text": "Look at that! Look at the *tail* on that G! I've written you a thank-you. It's the envelope under the board, with the marks in it.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "sotviken",
+        "set": 0,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sot_three_views",
+      "title": "What Do You Look At?",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's soot all round the outside, and somebody's drawn a small ladder in one corner: I'm always up close to things. I only ever see them from about a foot away. I'd like to know what it's like for somebody who's just out for a walk. Would you go and stand in these, and look at whatever you'd look at, and come and tell me what it was? Signed, Ebba Lights-the-Way, Lysby.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "sotviken",
+          "radius": 8,
+          "count": 1,
+          "label": "Look at whatever you like on the Lamp Road",
+          "target_x": 123,
+          "target_y": 233
+        },
+        {
+          "type": "explore",
+          "target": "sotviken",
+          "radius": 8,
+          "count": 1,
+          "label": "Look at whatever you like in the Red Gardens",
+          "target_x": 39,
+          "target_y": 122
+        },
+        {
+          "type": "explore",
+          "target": "sotviken",
+          "radius": 8,
+          "count": 1,
+          "label": "Look at whatever you like at the Old Slip",
+          "target_x": 242,
+          "target_y": 37
+        }
+      ],
+      "accept_text": "You mustn't try to pick a good one. It's got to be what you really looked at.",
+      "turn_in_text": "You looked at the *moss*? I've never seen any moss! I'm going down there tomorrow. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "sotviken",
+        "set": 0,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sot_first_rose",
+      "title": "Wanted: The First Rose",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It smells wonderful, and you've read it twice before you notice: she's the oldest thing in the garden, and she's got very set in her ways. She's got a tendril round the gatepost. She's got another one round the gate. I went to cut her back in the spring, and she took the shears off me and she put them in a tree. I can't reach them. Signed, Mathilde Thorn-Tamer, the Red Gardens.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The First Rose",
+          "count": 1,
+          "zone": "sotviken",
+          "label": "Kill The First Rose in the Red Gardens"
+        }
+      ],
+      "accept_text": "Go in a group, and don't any of you stop to smell anything.",
+      "turn_in_text": "She's gone right down to the root, and she's sulking. She'll be up again. I've got my shears back! There's a large pouch under the board.",
+      "repeatable": true,
+      "reward_gold": 15360,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "sotviken",
+        "set": 1,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_sot_rock_clear",
+      "title": "I Can't Teach With Those About",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The writing's gone right off the edge of the page and on to the board: I've got a dozen youngsters who come up here to throw. There's a lot of old iron up on that rock that's got ideas of its own. It comes swinging in at head height, and it's *their* head height, and that's a good deal higher than yours. I'd like to get through one morning with nobody ducking. Signed, Birger Threw-the-Ninth, the Throwers' Rock.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hunting Hook",
+          "count": 8,
+          "zone": "sotviken",
+          "label": "Hunting Hooks on the Throwers' Rock"
+        },
+        {
+          "type": "kill",
+          "target": "Bloodrose Walker",
+          "count": 3,
+          "zone": "sotviken",
+          "label": "Bloodrose Walkers in the Red Gardens"
+        },
+        {
+          "type": "kill",
+          "target": "Harvest Gull",
+          "count": 3,
+          "zone": "sotviken",
+          "label": "Harvest Gulls over the Tenter Fields"
+        },
+        {
+          "type": "kill",
+          "target": "Lamplight Watchman",
+          "count": 2,
+          "zone": "sotviken",
+          "label": "Lamplight Watchmen on the Ropewalk"
+        }
+      ],
+      "accept_text": "Step inside of the swing. It's got nothing to hit you with, in there.",
+      "turn_in_text": "We had the whole morning, and there was only the one bruise, and that was mine. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "sotviken",
+        "set": 1,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sot_ash_dogs",
+      "title": "Who Let the Dogs Out?",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's a big plain hand, and there's a paw print burned into one corner: they're off the Works, and they were good dogs. They got into something that they shouldn't have. Now they're out on the heaps all night, setting fire to things, and they've had my broom. I've only got the three streets left to do, and I can hear them round the next corner. Signed, Emil Up-Before-Everybody, the Sweepings.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Renderer's Hound",
+          "count": 8,
+          "zone": "sotviken",
+          "label": "Renderer's Hounds at the Try-Works and the Sweepings"
+        },
+        {
+          "type": "kill",
+          "target": "Bloodrose Walker",
+          "count": 3,
+          "zone": "sotviken",
+          "label": "Bloodrose Walkers by the Sweepings"
+        },
+        {
+          "type": "kill",
+          "target": "Quay Reaver",
+          "count": 3,
+          "zone": "sotviken",
+          "label": "Quay Reavers on the Tenter Fields"
+        },
+        {
+          "type": "kill",
+          "target": "Rosehorn Hare",
+          "count": 2,
+          "zone": "sotviken",
+          "label": "Rosehorn Hares on the Lamp Road"
+        }
+      ],
+      "accept_text": "They go for a broom. You could throw them a broom.",
+      "turn_in_text": "I did all nine streets, and I was home by six, and I *slept*. Marks are under the board, and I've swept round it.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "sotviken",
+        "set": 1,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sot_tenter_claw",
+      "title": "They're Better Than the Pegs",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's silver, this one, and it keeps trying to come off the board: I use pegs, and the reavers bite them through. So I had a good look at what they bite them through *with*. It's as long as my arm, and it's got a hook on the end of it, and it never slips. If I pegged the cloth down with those then I'd like to see one of them try it. Signed, Klara Stretches-the-Sky, the Tenter Fields.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_sot_tenter_claw_it",
+          "count": 6,
+          "label": "Quay Reaver Pincers from Quay Reavers"
+        }
+      ],
+      "accept_text": "Get the big one, off the right-hand side. The left one's only for eating soup.",
+      "turn_in_text": "One of them came up last night, and it saw what I'd got the cloth pinned with, and it went straight back down. Marks are under the board, and hold on to it.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "sotviken",
+        "set": 1,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sot_half_a_mile",
+      "title": "What's at the Other End?",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It starts very neatly at the top and it gets farther and farther away from you: I go backward for a living. I've told a good many people what's behind them, and nobody's ever told me what's behind *me*. I'd like it if somebody would walk it the right way round. Go from the one end to the other, and out as far as the Slip. I'd like to hear about it in order. Signed, Ulrik Walks-Backward, the Ropewalk.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "sotviken",
+          "radius": 8,
+          "count": 1,
+          "label": "Start from the Throwers' Rock",
+          "target_x": 28,
+          "target_y": 55
+        },
+        {
+          "type": "explore",
+          "target": "sotviken",
+          "radius": 8,
+          "count": 1,
+          "label": "Walk along the Ropewalk",
+          "target_x": 127,
+          "target_y": 27
+        },
+        {
+          "type": "explore",
+          "target": "sotviken",
+          "radius": 8,
+          "count": 1,
+          "label": "Finish up at the Old Slip",
+          "target_x": 242,
+          "target_y": 37
+        }
+      ],
+      "accept_text": "Don't you run it. I'll know if you've missed anything, I can hear it in your voice.",
+      "turn_in_text": "There's a *bench*? How long has there been a bench? I must've gone past that bench ten thousand times. Marks are under the board, on your left. I mean on your right.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "sotviken",
+        "set": 1,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sot_ghost_ship",
+      "title": "Wanted: The Ghost Skimmer",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's frost on it, and it's the middle of the day: it doesn't answer a hail. It's got a bell on it that rings by itself. It came in alongside the Red Widow last night, and it gave her a shove, and it went off into the white again, and there was nobody at the tiller. I don't mind a wreck. I mind one that *steers*. Signed, Johanna Counts-Them-In, the White Basin.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Ghost Skimmer",
+          "count": 1,
+          "zone": "sotviken",
+          "label": "Kill The Ghost Skimmer in the White Basin"
+        }
+      ],
+      "accept_text": "You'll want five of you, and warm gloves.",
+      "turn_in_text": "The bell's stopped. I've been listening out for it all evening, and I nearly miss it. There's a large pouch under the board.",
+      "repeatable": true,
+      "reward_gold": 15360,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "sotviken",
+        "set": 2,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_sot_password",
+      "title": "What's the Word Tonight?",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's been written by somebody who's got very cross: I live here! I've lived here for fifty years! I went out in my slippers to put the cat out, and there was a great tall lad with a shield, and he said, 'Halt in the name of the Light.' I said, 'I'm in my *nightgown*.' And the hooks were coming down the street after the pair of us. He didn't have an answer for that. Signed, Frida Two-Doors-Down, Lysby.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Lamplight Watchman",
+          "count": 7,
+          "zone": "sotviken",
+          "label": "Lamplight Watchmen on the Ropewalk and at the Try-Works"
+        },
+        {
+          "type": "kill",
+          "target": "Hunting Hook",
+          "count": 5,
+          "zone": "sotviken",
+          "label": "Hunting Hooks on the Ropewalk"
+        },
+        {
+          "type": "kill",
+          "target": "Quay Reaver",
+          "count": 2,
+          "zone": "sotviken",
+          "label": "Quay Reavers round the White Basin"
+        },
+        {
+          "type": "kill",
+          "target": "Harvest Gull",
+          "count": 2,
+          "zone": "sotviken",
+          "label": "Harvest Gulls over the White Basin"
+        }
+      ],
+      "accept_text": "If one of them asks you for the word, it's 'cat.' I've made up my mind.",
+      "turn_in_text": "I walked to the end of the road and back in my slippers, and there wasn't a soul. The cat's still out. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "sotviken",
+        "set": 2,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sot_lamp_road_hares",
+      "title": "They've Got Up on Their Hind Legs",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's a trader's hand, quick and slanted, and there's a hoof mark through the date: it's the last mile that does it. You've come all the way up from Nordglim, and you can see the lights, and you've got your song ready. Then there's a hare in the road that's as tall as your horse, and it's got *roses* on it. I've lost a wheel and a whole crate of buttons. Signed, Ragna Button-Cart, the Lamp Road.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Rosehorn Hare",
+          "count": 9,
+          "zone": "sotviken",
+          "label": "Rosehorn Hares on the Lamp Road"
+        },
+        {
+          "type": "kill",
+          "target": "Harvest Gull",
+          "count": 4,
+          "zone": "sotviken",
+          "label": "Harvest Gulls over the Lamp Road"
+        },
+        {
+          "type": "kill",
+          "target": "Renderer's Hound",
+          "count": 2,
+          "zone": "sotviken",
+          "label": "Renderer's Hounds at the Try-Works"
+        },
+        {
+          "type": "kill",
+          "target": "Bloodrose Walker",
+          "count": 1,
+          "zone": "sotviken",
+          "label": "Bloodrose Walkers that's got as far as the road"
+        }
+      ],
+      "accept_text": "They jump before they gore. You've got about as long as it takes to say 'Oh.'",
+      "turn_in_text": "I came down that hill at a trot with my hat on the back of my head, and I did all of the verses. Marks are under the board, and have a button.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "sotviken",
+        "set": 2,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sot_hook_ring",
+      "title": "A Good Bit of Iron Going to Waste",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's a black thumbprint, and a scorch, and a very small drawing of a gate: I'm making something that isn't sharp. I've not done it before. It's a gate for the gardens, and I'd like it to have a bit of a curl to it. There's good iron in those hooks. I made it, so I ought to know. I only want the shank, you can leave the rest up there for the rust. Signed, Brita Barb-Setter, Lysby.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_sot_hook_ring_it",
+          "count": 6,
+          "label": "Straight Iron Shanks from Hunting Hooks"
+        }
+      ],
+      "accept_text": "Wait until it's stopped moving. Then wait a bit more.",
+      "turn_in_text": "I've put a bird on the top of it. I don't know what came over me. Marks are under the board, go and have a look at the gate.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "sotviken",
+        "set": 2,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sot_professional_interest",
+      "title": "A Matter of Professional Interest",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "sotviken",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's an old-fashioned hand, very upright, and the ink's gone brown already: I kept a light, in life. I'm told that my opinion of the arrangements here would be valued. I find that my knees aren't what they were, and they weren't my knees to begin with. I'd be obliged if you'd go and stand in each of these after dusk, and tell me if you could find your way *home* from it. Signed, Alaric Dimwell, Lysby.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "sotviken",
+          "radius": 8,
+          "count": 1,
+          "label": "See if you could find your way home from the White Basin",
+          "target_x": 190,
+          "target_y": 123
+        },
+        {
+          "type": "explore",
+          "target": "sotviken",
+          "radius": 8,
+          "count": 1,
+          "label": "See if you could find your way home from the Throwers' Rock",
+          "target_x": 28,
+          "target_y": 55
+        },
+        {
+          "type": "explore",
+          "target": "sotviken",
+          "radius": 8,
+          "count": 1,
+          "label": "See if you could find your way home from the Tenter Fields",
+          "target_x": 56,
+          "target_y": 212
+        }
+      ],
+      "accept_text": "Take your time. One always knows straight away, but one ought to look.",
+      "turn_in_text": "I see, yes. That's rather what I'd thought. I've made a note of it. Marks are under the board, and good night to you.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "sotviken",
+        "set": 2,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_hja_skarvind",
+      "title": "Wanted: Skarvind",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hjarteslag",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "One corner's missing, and there's a hole through the rest of it as wide as a talon: he's had the sign off my roof. It was a good sign. It had a barrel on it, and a bit of lightning, and my mother painted it. He's sitting up on the high wind with it in his claws, and he's *looking* at it. I think that he thinks it's a picture of him. Signed, Gyda Thunder-in-the-Cellar, Ankerfast.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Skarvind",
+          "count": 1,
+          "zone": "hjarteslag",
+          "label": "Kill Skarvind over the Rib Road"
+        }
+      ],
+      "accept_text": "Get some friends together, and leave anything that's made of iron at home. No, bring your swords. I don't know.",
+      "turn_in_text": "He dropped it! It's only got the one dent, and it's given the barrel a bit of character. There's a large pouch under the board.",
+      "repeatable": true,
+      "reward_gold": 15360,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "hjarteslag",
+        "set": 0,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_hja_links_walk",
+      "title": "I'd Like to Get to the End of It",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hjarteslag",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There are two hundred and forty small ticks down the side, and they stop at ninety-one: I walk it there and I walk it back. That's the job. It's a good job. But there are long pale things hanging off the south side by their teeth, and they let go when you're over them. I've got to ninety-one, three days running, and I've had to turn round. Signed, Grim Two-Hundred-and-Forty, the Great Links.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Sky Lamprey",
+          "count": 7,
+          "zone": "hjarteslag",
+          "label": "Sky Lampreys on the Great Links"
+        },
+        {
+          "type": "kill",
+          "target": "Pearl Ray",
+          "count": 4,
+          "zone": "hjarteslag",
+          "label": "Pearl Rays over the Pale Downs"
+        },
+        {
+          "type": "kill",
+          "target": "Lantern Mite",
+          "count": 3,
+          "zone": "hjarteslag",
+          "label": "Lantern Mites on the Gold Meres"
+        },
+        {
+          "type": "kill",
+          "target": "Chainguard",
+          "count": 2,
+          "zone": "hjarteslag",
+          "label": "Chainguards on the Great Links"
+        }
+      ],
+      "accept_text": "Tap it with your heel as you go. If it goes 'tunk' then there's something hanging on it.",
+      "turn_in_text": "Two hundred and forty, and back again, and they're all sound. Marks are under the board, next to ninety-two.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "hjarteslag",
+        "set": 0,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_hja_reef_mites",
+      "title": "Something's Eating the Lights",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hjarteslag",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's been written by the light of something blue: there's a bit of the reef that used to come on first. I'd set my supper by it. I went over to look, and it's been chewed right down, and there were six of them sitting in a ring with their mouths going. They're ever so pretty. I wish that they'd be pretty somewhere *else*. Signed, Ylfa Barefoot-on-the-Reef, the Lantern Reef.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Lantern Mite",
+          "count": 8,
+          "zone": "hjarteslag",
+          "label": "Lantern Mites on the Lantern Reef"
+        },
+        {
+          "type": "kill",
+          "target": "Cloudveil Jelly",
+          "count": 4,
+          "zone": "hjarteslag",
+          "label": "Cloudveil Jellies on the Lantern Reef"
+        },
+        {
+          "type": "kill",
+          "target": "Pearl Ray",
+          "count": 3,
+          "zone": "hjarteslag",
+          "label": "Pearl Rays over the Breathing Hill"
+        },
+        {
+          "type": "kill",
+          "target": "Sky Lamprey",
+          "count": 1,
+          "zone": "hjarteslag",
+          "label": "Sky Lampreys too near the reef"
+        }
+      ],
+      "accept_text": "If you take your shoes off then you can feel which way they've gone.",
+      "turn_in_text": "It came on, right on time! I'd not even got the pan hot. Marks are under the board, and they glow a bit.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "hjarteslag",
+        "set": 0,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_hja_ray_barb",
+      "title": "I Want One That Won't Snap",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hjarteslag",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's greasy, and you can see right through it to the notice underneath: I put a new pin in the winch every month, and every month it goes. I've tried oak, and I've tried iron. Then I sat down on one of these by mistake. I'm not going to tell you where it went in. It took two people to get it out, and it hadn't got a mark on it. Signed, Kolbein Grease-and-Rope, Ankerfast.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_hja_ray_barb_it",
+          "count": 6,
+          "label": "Pearl Ray Tail-Barbs from Pearl Rays"
+        }
+      ],
+      "accept_text": "They come out of the sun at you. Stand with your back to it.",
+      "turn_in_text": "I've had that winch going all day, and there's not been a squeak out of it. Marks are under the board. I'd put them in your pocket, and not your back pocket.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "hjarteslag",
+        "set": 0,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_hja_soft_walk",
+      "title": "Would You Look In on Three Places?",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hjarteslag",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's a gentle sort of a hand, and it's been held down by a smooth white stone: I can't get about as I used to, and I like to know how everywhere's getting on. You needn't bring me anything back. You only need to stand there for the length of a slow breath, and listen, and then come away again quietly. Put your feet down as if somebody's asleep. Signed, Old Honu Cloudhoof, the Gold Meres.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "hjarteslag",
+          "radius": 8,
+          "count": 1,
+          "label": "Listen for a while on the Breathing Hill",
+          "target_x": 98,
+          "target_y": 119
+        },
+        {
+          "type": "explore",
+          "target": "hjarteslag",
+          "radius": 8,
+          "count": 1,
+          "label": "Listen for a while on the Rib Road",
+          "target_x": 257,
+          "target_y": 166
+        },
+        {
+          "type": "explore",
+          "target": "hjarteslag",
+          "radius": 8,
+          "count": 1,
+          "label": "Listen for a while on the Sleeping Fin",
+          "target_x": 71,
+          "target_y": 196
+        }
+      ],
+      "accept_text": "There's no hurry. There's never been any hurry about it.",
+      "turn_in_text": "Yes, that's how it sounded to me, too. Thank you, little one. Marks are under the board. I've put a stone on them.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "hjarteslag",
+        "set": 0,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_hja_barnacleback",
+      "title": "Wanted: Old Barnacleback",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hjarteslag",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's gone stiff with salt, and somebody's drawn a crab on it, and they've run out of paper for the claws: I had a picnic on him. It was a very nice spot, with a view. I'd got the cloth down, and I'd got the eggs out, and then the whole hill stood up. I was on it for half a mile. I've still got the eggs. Signed, Ylfa Barefoot-on-the-Reef, the Lantern Reef.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Old Barnacleback",
+          "count": 1,
+          "zone": "hjarteslag",
+          "label": "Kill Old Barnacleback on the Lantern Reef"
+        }
+      ],
+      "accept_text": "Get a good strong group, and give the ground a kick before you sit on it.",
+      "turn_in_text": "I've been back, and I put my cloth down, and it *stayed* down. There's a large pouch under the board, and there's an egg.",
+      "repeatable": true,
+      "reward_gold": 15360,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "hjarteslag",
+        "set": 1,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_hja_thunder_loose",
+      "title": "It Got Into the Choir Stalls",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hjarteslag",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's a number at the start of every line, and none of them are in the right order: we sing the count at dusk, and we like it to be quiet. There's thunder that's come loose, and it walks about up there on two legs, and it's got no idea of *time*. It comes in on the wrong beat. It did it all the way through the evening office, and the young ones got the giggles. Signed, Sister Eirun of the Count, the Drumfield.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Loose Thunder",
+          "count": 8,
+          "zone": "hjarteslag",
+          "label": "Claps of Loose Thunder on the Drumfield"
+        },
+        {
+          "type": "kill",
+          "target": "Chainguard",
+          "count": 3,
+          "zone": "hjarteslag",
+          "label": "Chainguards on the Drumfield"
+        },
+        {
+          "type": "kill",
+          "target": "Sky Lamprey",
+          "count": 3,
+          "zone": "hjarteslag",
+          "label": "Sky Lampreys on the Rib Road"
+        },
+        {
+          "type": "kill",
+          "target": "Pearl Ray",
+          "count": 2,
+          "zone": "hjarteslag",
+          "label": "Pearl Rays over the Rib Road"
+        }
+      ],
+      "accept_text": "Take your buckles off. It'll go for the buckles.",
+      "turn_in_text": "It was quiet tonight, and we got to the end of it, and we all came in together. Marks are under the board. There are more than two of them. I've not counted.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "hjarteslag",
+        "set": 1,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_hja_downs_grazing",
+      "title": "They Won't Leave the Downs Alone",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hjarteslag",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's been signed at the bottom by eleven people, and one of them's a horse: there's a bit of good grass on the Pale Downs, and we take the ponies over on a fine day. The lampreys used to stay on the underneath. They come right up on top, now, and they're as long as a cart, and they've been after the *ponies*. Signed, Ingrid Rides-Across, Ankerfast.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Sky Lamprey",
+          "count": 6,
+          "zone": "hjarteslag",
+          "label": "Sky Lampreys on the Pale Downs"
+        },
+        {
+          "type": "kill",
+          "target": "Pearl Ray",
+          "count": 5,
+          "zone": "hjarteslag",
+          "label": "Pearl Rays over the Pale Downs"
+        },
+        {
+          "type": "kill",
+          "target": "Cloudveil Jelly",
+          "count": 3,
+          "zone": "hjarteslag",
+          "label": "Cloudveil Jellies on the Breathing Hill"
+        },
+        {
+          "type": "kill",
+          "target": "Lantern Mite",
+          "count": 2,
+          "zone": "hjarteslag",
+          "label": "Lantern Mites by the Gold Meres"
+        }
+      ],
+      "accept_text": "They don't like it if you stamp. The ponies worked that out.",
+      "turn_in_text": "They were out until sundown, and they rolled. You've never seen anybody roll like it. Marks are under the board, and one of them's been licked.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "hjarteslag",
+        "set": 1,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_hja_jelly_water",
+      "title": "It's for Burns",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hjarteslag",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's a priest's hand, and there's a small damp ring on it that's still cold: people come to us with all kinds of hurts, and there's a lot of lightning about up here. There's a water that you get out of a jelly's bell. It's as clear as glass, and it takes the sting out before you've finished saying 'ouch.' We never have enough of it. Signed, Saelith Dawnmender, the Quiet Camp.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_hja_jelly_water_it",
+          "count": 6,
+          "label": "Flasks of Bell-Water from Cloudveil Jellies"
+        }
+      ],
+      "accept_text": "Hold the flask underneath, and tip the jelly, and don't put your fingers in.",
+      "turn_in_text": "There was a Chainguard in here with both of his hands burned, and he's gone off *whistling*. Marks are under the board, and thank you.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "hjarteslag",
+        "set": 1,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_hja_best_updraft",
+      "title": "Rate My Updrafts",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hjarteslag",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's a graph on it, and there's a coffee ring that's been labeled as if it's part of the graph: it's for science! I've got a chart of every good place to fall off, and it's only got my scores on it, so it isn't rigorous. I need an independent faller. You don't have to jump. You've just got to stand there with your arms out and see how it makes you *feel*. Signed, Pip Fizzlewind, the Sleeping Fin.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "hjarteslag",
+          "radius": 8,
+          "count": 1,
+          "label": "Put your arms out on the Lantern Reef",
+          "target_x": 131,
+          "target_y": 67
+        },
+        {
+          "type": "explore",
+          "target": "hjarteslag",
+          "radius": 8,
+          "count": 1,
+          "label": "Put your arms out on the Sleeping Fin",
+          "target_x": 71,
+          "target_y": 196
+        },
+        {
+          "type": "explore",
+          "target": "hjarteslag",
+          "radius": 8,
+          "count": 1,
+          "label": "Put your arms out on the Great Links",
+          "target_x": 117,
+          "target_y": 199
+        }
+      ],
+      "accept_text": "It's marks out of ten! You can use half marks, but you've got to have a reason!",
+      "turn_in_text": "You gave the Links a *seven*? I gave the Links a seven! That means it's reproducible! Marks are under the board. I mean the other sort of marks.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "hjarteslag",
+        "set": 1,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_hja_aurelisk",
+      "title": "Wanted: Aurelisk, the Golden Ray",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hjarteslag",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's got a good many crossings out, and there's a blot at the end that might not be ink: I don't want her hurt. I want to say that first. She's gold, and she's got a whole storm stuck in her, and it makes her mean. It comes back whenever there's a lot of lightning about. If you can knock it out of her then she's herself again for days. Signed, Pip Fizzlewind, the Sleeping Fin.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Aurelisk, the Golden Ray",
+          "count": 1,
+          "zone": "hjarteslag",
+          "label": "Kill Aurelisk, the Golden Ray by the Sleeping Fin"
+        }
+      ],
+      "accept_text": "Take a group, and stop as soon as she blinks. *Please* stop as soon as she blinks.",
+      "turn_in_text": "She did a roll! She did it right over my head, she got my hat! There's a large pouch under the board, from both of us.",
+      "repeatable": true,
+      "reward_gold": 15360,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "hjarteslag",
+        "set": 2,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_hja_cut_road",
+      "title": "They Take Up the Whole Path",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hjarteslag",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's red at the edges, and you'd rather not think about it: I've got to get a cart from the Cut to the Links every day, and there's the one path. They come off shift, and they walk eight abreast, and they've still got the knives on. If you say, 'Excuse me,' then they hear, 'Come here.' There's a Chainguard at each end who thinks that it's funny. Signed, Asmund Push-Cart, the Red Cut.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Red Cutter",
+          "count": 8,
+          "zone": "hjarteslag",
+          "label": "Red Cutters at the Red Cut"
+        },
+        {
+          "type": "kill",
+          "target": "Chainguard",
+          "count": 4,
+          "zone": "hjarteslag",
+          "label": "Chainguards at the Red Cut and on the Great Links"
+        },
+        {
+          "type": "kill",
+          "target": "Lantern Mite",
+          "count": 2,
+          "zone": "hjarteslag",
+          "label": "Lantern Mites on the Gold Meres"
+        },
+        {
+          "type": "kill",
+          "target": "Cloudveil Jelly",
+          "count": 2,
+          "zone": "hjarteslag",
+          "label": "Cloudveil Jellies on the Breathing Hill"
+        }
+      ],
+      "accept_text": "They swing low. You're about the right height to go under it.",
+      "turn_in_text": "I went straight down the middle, and I rang my bell. I've had that bell for a year, and I'd never *rung* it. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "hjarteslag",
+        "set": 2,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_hja_fin_landing",
+      "title": "Clear the Landing Strip",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hjarteslag",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Somebody's done a diagram, with arrows, and a small stick person with her arms up: I come in from the left, and I touch down by the sock, and I've got to have forty yards. There are jellies on thirty of them. I hit one on Friday, and I couldn't feel my nose until Sunday. The rays think it's a game, so they join in. Signed, Pip Fizzlewind, the Sleeping Fin.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Cloudveil Jelly",
+          "count": 8,
+          "zone": "hjarteslag",
+          "label": "Cloudveil Jellies on the Sleeping Fin"
+        },
+        {
+          "type": "kill",
+          "target": "Pearl Ray",
+          "count": 5,
+          "zone": "hjarteslag",
+          "label": "Pearl Rays over the Sleeping Fin"
+        },
+        {
+          "type": "kill",
+          "target": "Sky Lamprey",
+          "count": 2,
+          "zone": "hjarteslag",
+          "label": "Sky Lampreys on the Rib Road"
+        },
+        {
+          "type": "kill",
+          "target": "Loose Thunder",
+          "count": 1,
+          "zone": "hjarteslag",
+          "label": "Claps of Loose Thunder that's wandered off the Drumfield"
+        }
+      ],
+      "accept_text": "They drift with the wind, so start at the end that it's coming from!",
+      "turn_in_text": "I came in, and I touched down by the sock, and I *stopped*! I've never stopped before! Marks are under the board, by the arrow.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "hjarteslag",
+        "set": 2,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_hja_thunder_flake",
+      "title": "I've Run Out of Lightning",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hjarteslag",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The paper's gone brown in the shape of a hammer: I use it at the forge, and I've been getting it off the roof. It's a poor sort of lightning. It's all been used. There's that loose thunder up on the Drumfield, and when you knock it down it leaves a flake behind, as white as a tooth, and it's *fresh*. One of those would close me a link by itself. Signed, Hervor, the forge, Ankerfast.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_hja_thunder_flake_it",
+          "count": 6,
+          "label": "Flakes of Fresh Thunder from Loose Thunder"
+        }
+      ],
+      "accept_text": "Use the tongs. If you haven't got any tongs then I'd not bother coming.",
+      "turn_in_text": "One tap, and it closed like an eye! I've not had a weld like that since I was a girl. Marks are under the board, and they're warm.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "hjarteslag",
+        "set": 2,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_hja_honest_rock",
+      "title": "Is It Rock, or Is It No'?",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hjarteslag",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's a wee sketch o' a hammer, an' it's been crossed oot: I'm a geologist, an' I'm havin' a crisis. I need tae ken what's stone up here an' what isnae, an' I cannae trust ma own judgment. Would ye go tae each o' these, an' knock on the ground wi' yer knuckles, an' tell me if it says 'tock'? If it says anythin' else then I dinnae want tae know. Signed, Durgan Scutestone, the Rib Road.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "hjarteslag",
+          "radius": 8,
+          "count": 1,
+          "label": "Knock on the ground at the Drumfield",
+          "target_x": 274,
+          "target_y": 55
+        },
+        {
+          "type": "explore",
+          "target": "hjarteslag",
+          "radius": 8,
+          "count": 1,
+          "label": "Knock on the ground on the Rib Road",
+          "target_x": 257,
+          "target_y": 166
+        },
+        {
+          "type": "explore",
+          "target": "hjarteslag",
+          "radius": 8,
+          "count": 1,
+          "label": "Knock on the ground on the Pale Downs",
+          "target_x": 164,
+          "target_y": 118
+        }
+      ],
+      "accept_text": "Do it gently, mind. Ye'd no' like it if somebody did it tae you.",
+      "turn_in_text": "It said *what*? Aye, that's what I got, an' all. Marks are under the board. I'm goin' tae have a wee lie-down.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "hjarteslag",
+        "set": 2,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
       "quest_id": "cbc_blacksmithing_bs_bronze_crusader_gloves",
       "title": "For the Front: Bronze Crusader Gloves",
       "giver_npc_id": "callboard",
@@ -50901,18 +52229,18 @@
       "zone": "behind_the_face",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Behind the Face has filled up again. They want The Wheel That Nobody's Stopped brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Behind the Face has filled up again. They want The First of Her brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
-          "target": "The Wheel That Nobody's Stopped",
+          "target": "The First of Her",
           "count": 1,
           "heroic": true,
-          "label": "Defeat The Wheel That Nobody's Stopped on a heroic run of Behind the Face"
+          "label": "Defeat The First of Her on a heroic run of Behind the Face"
         }
       ],
-      "accept_text": "Choose Heroic at the door of Behind the Face. Only a heroic run counts, and only The Wheel That Nobody's Stopped, at the end of it.",
-      "turn_in_text": "The Wheel That Nobody's Stopped is dead again, and Behind the Face is quiet for another day. Your marks are under the board.",
+      "accept_text": "Choose Heroic at the door of Behind the Face. Only a heroic run counts, and only The First of Her, at the end of it.",
+      "turn_in_text": "The First of Her is dead again, and Behind the Face is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 28800,
       "reward_exp": 0,
@@ -51155,14 +52483,43 @@
       }
     },
     {
+      "quest_id": "cbd_drumhold",
+      "title": "The Heart of The Drumhold",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "drumhold",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Drumhold has filled up again. They want Toralf, Master of the Drum brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Toralf, Master of the Drum",
+          "count": 1,
+          "heroic": true,
+          "label": "Defeat Toralf, Master of the Drum on a heroic run of The Drumhold"
+        }
+      ],
+      "accept_text": "Choose Heroic at the door of The Drumhold. Only a heroic run counts, and only Toralf, Master of the Drum, at the end of it.",
+      "turn_in_text": "Toralf, Master of the Drum is dead again, and The Drumhold is quiet for another day. Your marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 28800,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "dungeon",
+        "dungeon": "The Drumhold",
+        "marks": 6
+      }
+    },
+    {
       "quest_id": "cbd_festival_house",
-      "title": "The Heart of The Festival House",
+      "title": "Heroic: The Festival House",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "festival_house",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Festival House has filled up again. They want The Guest Who Brought It brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: The Guest Who Brought It has been seen at the heart of The Festival House again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -51173,7 +52530,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Festival House. Only a heroic run counts, and only The Guest Who Brought It, at the end of it.",
-      "turn_in_text": "The Guest Who Brought It is dead again, and The Festival House is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: The Guest Who Brought It is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 28800,
       "reward_exp": 0,
@@ -51301,13 +52658,13 @@
     },
     {
       "quest_id": "cbd_jar_house",
-      "title": "Heroic: The Jar House",
+      "title": "The Heart of The Jar House",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "jar_house",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: The Storm Queen, Come for Her Children has been seen at the heart of The Jar House again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Jar House has filled up again. They want The Storm Queen, Come for Her Children brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -51318,7 +52675,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Jar House. Only a heroic run counts, and only The Storm Queen, Come for Her Children, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: The Storm Queen, Come for Her Children is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "The Storm Queen, Come for Her Children is dead again, and The Jar House is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 28800,
       "reward_exp": 0,
@@ -51359,13 +52716,13 @@
     },
     {
       "quest_id": "cbd_linkworks",
-      "title": "The Heart of The Linkworks",
+      "title": "Heroic: The Linkworks",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "linkworks",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Linkworks has filled up again. They want What's in the Crack brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: What's in the Crack has been seen at the heart of The Linkworks again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -51376,7 +52733,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Linkworks. Only a heroic run counts, and only What's in the Crack, at the end of it.",
-      "turn_in_text": "What's in the Crack is dead again, and The Linkworks is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: What's in the Crack is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 28800,
       "reward_exp": 0,
@@ -51417,13 +52774,13 @@
     },
     {
       "quest_id": "cbd_long_feast",
-      "title": "Heroic: The Long Feast",
+      "title": "The Heart of The Long Feast",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "long_feast",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: Thora, Who Turns the Spit has been seen at the heart of The Long Feast again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Long Feast has filled up again. They want Thora, Who Turns the Spit brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -51434,7 +52791,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Long Feast. Only a heroic run counts, and only Thora, Who Turns the Spit, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: Thora, Who Turns the Spit is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "Thora, Who Turns the Spit is dead again, and The Long Feast is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 28800,
       "reward_exp": 0,
@@ -51445,25 +52802,54 @@
       }
     },
     {
+      "quest_id": "cbd_long_store",
+      "title": "The Heart of The Long Store",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "long_store",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Long Store has filled up again. They want The Milewyrm brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Milewyrm",
+          "count": 1,
+          "heroic": true,
+          "label": "Defeat The Milewyrm on a heroic run of The Long Store"
+        }
+      ],
+      "accept_text": "Choose Heroic at the door of The Long Store. Only a heroic run counts, and only The Milewyrm, at the end of it.",
+      "turn_in_text": "The Milewyrm is dead again, and The Long Store is quiet for another day. Your marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 28800,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "dungeon",
+        "dungeon": "The Long Store",
+        "marks": 6
+      }
+    },
+    {
       "quest_id": "cbd_losers_hall",
-      "title": "The Heart of The Losers' Hall",
+      "title": "Heroic: The Losers' Hall",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "losers_hall",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Losers' Hall has filled up again. They want The First Duelist brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: Hrolf, Who's Never Lost has been seen at the heart of The Losers' Hall again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
-          "target": "The First Duelist",
+          "target": "Hrolf, Who's Never Lost",
           "count": 1,
           "heroic": true,
-          "label": "Defeat The First Duelist on a heroic run of The Losers' Hall"
+          "label": "Defeat Hrolf, Who's Never Lost on a heroic run of The Losers' Hall"
         }
       ],
-      "accept_text": "Choose Heroic at the door of The Losers' Hall. Only a heroic run counts, and only The First Duelist, at the end of it.",
-      "turn_in_text": "The First Duelist is dead again, and The Losers' Hall is quiet for another day. Your marks are under the board.",
+      "accept_text": "Choose Heroic at the door of The Losers' Hall. Only a heroic run counts, and only Hrolf, Who's Never Lost, at the end of it.",
+      "turn_in_text": "The councils' scouts confirm it: Hrolf, Who's Never Lost is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 28800,
       "reward_exp": 0,
@@ -51475,13 +52861,13 @@
     },
     {
       "quest_id": "cbd_makers_yard",
-      "title": "The Heart of The Makers' Yard",
+      "title": "Heroic: The Makers' Yard",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "makers_yard",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Makers' Yard has filled up again. They want The First Attempt brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: The First Attempt has been seen at the heart of The Makers' Yard again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -51492,7 +52878,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Makers' Yard. Only a heroic run counts, and only The First Attempt, at the end of it.",
-      "turn_in_text": "The First Attempt is dead again, and The Makers' Yard is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: The First Attempt is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 28800,
       "reward_exp": 0,
@@ -51504,13 +52890,13 @@
     },
     {
       "quest_id": "cbd_night_hall",
-      "title": "Heroic: The Night Hall",
+      "title": "The Heart of The Night Hall",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "night_hall",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: Three Who Came In Together has been seen at the heart of The Night Hall again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Night Hall has filled up again. They want Three Who Came In Together brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -51521,7 +52907,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Night Hall. Only a heroic run counts, and only Three Who Came In Together, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: Three Who Came In Together is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "Three Who Came In Together is dead again, and The Night Hall is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 28800,
       "reward_exp": 0,
@@ -51626,18 +53012,18 @@
       "zone": "rain-wives_hall",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Rain-Wives' Hall has filled up again. They want The Serpent on the Rain Stair brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Rain-Wives' Hall has filled up again. They want Ragnfrid, Who's Still Waiting brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
-          "target": "The Serpent on the Rain Stair",
+          "target": "Ragnfrid, Who's Still Waiting",
           "count": 1,
           "heroic": true,
-          "label": "Defeat The Serpent on the Rain Stair on a heroic run of The Rain-Wives' Hall"
+          "label": "Defeat Ragnfrid, Who's Still Waiting on a heroic run of The Rain-Wives' Hall"
         }
       ],
-      "accept_text": "Choose Heroic at the door of The Rain-Wives' Hall. Only a heroic run counts, and only The Serpent on the Rain Stair, at the end of it.",
-      "turn_in_text": "The Serpent on the Rain Stair is dead again, and The Rain-Wives' Hall is quiet for another day. Your marks are under the board.",
+      "accept_text": "Choose Heroic at the door of The Rain-Wives' Hall. Only a heroic run counts, and only Ragnfrid, Who's Still Waiting, at the end of it.",
+      "turn_in_text": "Ragnfrid, Who's Still Waiting is dead again, and The Rain-Wives' Hall is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 28800,
       "reward_exp": 0,
@@ -51678,24 +53064,24 @@
     },
     {
       "quest_id": "cbd_sunk_muster",
-      "title": "The Heart of The Sunk Muster",
+      "title": "Heroic: The Sunk Muster",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "sunk_muster",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Sunk Muster has filled up again. They want The Signpost That Got In First brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: The Recruiter, Very Well Preserved has been seen at the heart of The Sunk Muster again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
-          "target": "The Signpost That Got In First",
+          "target": "The Recruiter, Very Well Preserved",
           "count": 1,
           "heroic": true,
-          "label": "Defeat The Signpost That Got In First on a heroic run of The Sunk Muster"
+          "label": "Defeat The Recruiter, Very Well Preserved on a heroic run of The Sunk Muster"
         }
       ],
-      "accept_text": "Choose Heroic at the door of The Sunk Muster. Only a heroic run counts, and only The Signpost That Got In First, at the end of it.",
-      "turn_in_text": "The Signpost That Got In First is dead again, and The Sunk Muster is quiet for another day. Your marks are under the board.",
+      "accept_text": "Choose Heroic at the door of The Sunk Muster. Only a heroic run counts, and only The Recruiter, Very Well Preserved, at the end of it.",
+      "turn_in_text": "The councils' scouts confirm it: The Recruiter, Very Well Preserved is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 28800,
       "reward_exp": 0,
@@ -51707,13 +53093,13 @@
     },
     {
       "quest_id": "cbd_tide-spire",
-      "title": "Heroic: The Tide-Spire",
+      "title": "The Heart of The Tide-Spire",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "tide-spire",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: Lady Iskarra, the Queen's Hand has been seen at the heart of The Tide-Spire again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Tide-Spire has filled up again. They want Lady Iskarra, the Queen's Hand brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -51724,7 +53110,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Tide-Spire. Only a heroic run counts, and only Lady Iskarra, the Queen's Hand, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: Lady Iskarra, the Queen's Hand is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "Lady Iskarra, the Queen's Hand is dead again, and The Tide-Spire is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 28800,
       "reward_exp": 0,
@@ -51736,13 +53122,13 @@
     },
     {
       "quest_id": "cbd_tithe_barn",
-      "title": "Heroic: The Tithe Barn",
+      "title": "The Heart of The Tithe Barn",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "tithe_barn",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: The Weevil in the Good Sack has been seen at the heart of The Tithe Barn again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Tithe Barn has filled up again. They want The Weevil in the Good Sack brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -51753,7 +53139,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Tithe Barn. Only a heroic run counts, and only The Weevil in the Good Sack, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: The Weevil in the Good Sack is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "The Weevil in the Good Sack is dead again, and The Tithe Barn is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 28800,
       "reward_exp": 0,
@@ -51771,18 +53157,18 @@
       "zone": "unlit",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Unlit has filled up again. They want What Comes In Under the Door brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Unlit has filled up again. They want The Long Night, Who's Only Sat Down brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
-          "target": "What Comes In Under the Door",
+          "target": "The Long Night, Who's Only Sat Down",
           "count": 1,
           "heroic": true,
-          "label": "Defeat What Comes In Under the Door on a heroic run of The Unlit"
+          "label": "Defeat The Long Night, Who's Only Sat Down on a heroic run of The Unlit"
         }
       ],
-      "accept_text": "Choose Heroic at the door of The Unlit. Only a heroic run counts, and only What Comes In Under the Door, at the end of it.",
-      "turn_in_text": "What Comes In Under the Door is dead again, and The Unlit is quiet for another day. Your marks are under the board.",
+      "accept_text": "Choose Heroic at the door of The Unlit. Only a heroic run counts, and only The Long Night, Who's Only Sat Down, at the end of it.",
+      "turn_in_text": "The Long Night, Who's Only Sat Down is dead again, and The Unlit is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 28800,
       "reward_exp": 0,
@@ -51794,13 +53180,13 @@
     },
     {
       "quest_id": "cbd_upturned_keel",
-      "title": "The Heart of The Upturned Keel",
+      "title": "Heroic: The Upturned Keel",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "upturned_keel",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Upturned Keel has filled up again. They want The Hand on the Rope brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: The Hand on the Rope has been seen at the heart of The Upturned Keel again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -51811,7 +53197,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Upturned Keel. Only a heroic run counts, and only The Hand on the Rope, at the end of it.",
-      "turn_in_text": "The Hand on the Rope is dead again, and The Upturned Keel is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: The Hand on the Rope is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 28800,
       "reward_exp": 0,
@@ -51823,13 +53209,13 @@
     },
     {
       "quest_id": "cbd_under_the_dropped_stitch",
-      "title": "The Heart of Under the Dropped Stitch",
+      "title": "Heroic: Under the Dropped Stitch",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "under_the_dropped_stitch",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Under the Dropped Stitch has filled up again. They want The Unpicker brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: The Unpicker has been seen at the heart of Under the Dropped Stitch again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -51840,7 +53226,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Under the Dropped Stitch. Only a heroic run counts, and only The Unpicker, at the end of it.",
-      "turn_in_text": "The Unpicker is dead again, and Under the Dropped Stitch is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: The Unpicker is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 28800,
       "reward_exp": 0,
