@@ -861,6 +861,11 @@ class ZoneManager:
                     boss_positions=heroic_boss_positions(new_zone),
                     place_trash=self.has_fixed_spawns(),
                 )
+                try:                        # what's dead stays dead until you're outside (world/dungeon_memory.py)
+                    from world.dungeon_memory import on_enter as _run_enter
+                    _run_enter(self)
+                except Exception as exc:    # noqa: BLE001
+                    print(f"WARNING: dungeon memory: {exc}")
                 # A RAID keeps the week's kills (world/raid.py): what's dead stays dead until the reset
                 try:
                     from world.raid import on_enter as _raid_enter
@@ -869,6 +874,7 @@ class ZoneManager:
                     print(f"WARNING: raid save not applied: {exc}")
             else:
                 self.cave_spawns.clear()
+                self.run_memory = None
 
             # Gathering nodes: always call populate(), overworld or cave -
             # populate() itself now decides what a zone gets (real ore
@@ -1196,7 +1202,18 @@ class ZoneManager:
         interaction = self.current_zone.get_interaction(self.player_x, self.player_y)
         if interaction not in ("portal", "boat"):
             return None
-        return self.portal_manager.get_destination(self.current_zone.name, self.player_x, self.player_y)
+        return self._portal_leads()[0]
+
+    def _portal_leads(self):
+        """((zone, x, y), what to say) of the portal underfoot. A wing's way out goes back into the dungeon while its last boss is standing (world/dungeon_memory.py)."""
+        name = self.current_zone.name
+        dest = self.portal_manager.get_destination(name, self.player_x, self.player_y)
+        try:
+            from world.dungeon_memory import onward
+            return onward(self, name, self.player_x, self.player_y, dest)
+        except Exception as exc:                            # noqa: BLE001 - a door always opens
+            print(f"WARNING: the way out of {name}: {exc}")
+            return dest, None
 
     def link_destination(self):
         """(landing x, landing y, kind) if the player stands on a link's pad (world/links.py), else None."""
@@ -1238,9 +1255,7 @@ class ZoneManager:
         if interaction not in ("portal", "boat"):
             return False
 
-        destination = self.portal_manager.get_destination(
-            self.current_zone.name, self.player_x, self.player_y
-        )
+        destination, self.portal_said = self._portal_leads()
         if destination is None:
             # Portal tile exists but has no registered destination - fail safe
             # rather than teleporting somewhere undefined.

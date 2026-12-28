@@ -455,7 +455,7 @@ class RecruitNPC:
             stat_template=None, primary_stats={}, secondary_stats={},
             armor_value=0, required_level=1, sell_price=0,
             flavor_text="",
-            icon_id=None,
+            icon_id="gear_inv_jewelry_ring_03",
         )
 
         for item in (chest, legs, weapon, ring):

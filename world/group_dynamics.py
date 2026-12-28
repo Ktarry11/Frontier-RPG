@@ -124,7 +124,7 @@ UNDO = {"slide": {"pulled_back": 3.0}, "thaw": {"friend_left": 2.0, "crew_split"
 PAIR_KEYS = {"needle_any", "bite_back", "hurt", "laugh_off", "double_down", "apologise", "tease_any",
              "tease_back", "take_it_kindly", "turn_grating", "defend", "accept", "deflect"}
 #: an ordinary group scene won't reuse a line any member has said in the last this many group lines
-RECENT_G = 14
+RECENT_G = 160         # it was 14, and a scene that mattered (a pep talk at a dungeon's door) didn't check it at all. Kyle, 27 Dec 2026: "my boys have repeated the same line 6 times now lol"
 
 
 def _hid(rid, text):
@@ -308,7 +308,7 @@ class GroupDynamics:
     def can(self, rid, key):
         return bool(self.line_opts(rid, key))
 
-    def beat(self, parts, priority=1, ask=None, pair=None):
+    def beat(self, parts, priority=1, ask=None, pair=None, again=False):
         """parts: [(rid, key)] or [(rid, key, name_of)]. Queues one scene on the pair system's queue. Every line
         must exist; the opener mustn't have been heard lately. ask: an argument the player is pulled into."""
         out, ids = [], []
@@ -330,7 +330,7 @@ class GroupDynamics:
             for k, v in self._fill.items():
                 text = text.replace("{" + k + "}", v)
             out.append((rid, self.rm.address(text, who)))
-        if priority <= 1 and ids[0] in self.recent:
+        if ids[0] in (self.recent[-90:] if again else self.recent[-14:] if priority <= 1 else ()):      # again: a moment that comes round every dungeon waits longer
             return False
         self.recent = (self.recent + ids)[-RECENT_G:]
         item = (priority, self.rm._deeds(), out) if ask is None else (priority, self.rm._deeds(), out, ask)
@@ -1266,7 +1266,7 @@ class GroupDynamics:
             return False
         o = random.choice(others)
         reply = "g_plan_yes" if self.t(o).get("humour") in ("joker", "earnest") else "g_quiet_line"
-        return self.beat([(h, "g_hype"), (o, reply)], priority=2)
+        return self.beat([(h, "g_hype"), (o, reply)], priority=2, again=True)
 
     def _toast(self, ids):
         tst = self.pick(ids, "mother_hen", need="g_toast")
@@ -1280,7 +1280,7 @@ class GroupDynamics:
         q = [x for x in ids if x not in (tst,) and self.t(x).get("talk") == "quiet" and self.can(x, "g_quiet_line")]
         if q and random.random() < 0.4:
             parts.append((q[0], "g_quiet_line"))
-        if self.beat(parts, priority=2):
+        if self.beat(parts, priority=2, again=True):
             for x in rest[:2]:
                 self.move(tst, x, 1.0)
             return True
@@ -1295,7 +1295,7 @@ class GroupDynamics:
         c = [x for x in ids if x not in (a, b)]
         if c:
             parts.append((c[0], "g_quiet_line" if self.can(c[0], "g_quiet_line") else "g_exasperated"))
-        return self.beat(parts, priority=2)
+        return self.beat(parts, priority=2, again=True)
 
     def _bicker(self, ids):
         bad = [(a, b) for a, b in self.rm.pairs_in(ids) if self.state(a, b) in BAD
@@ -1613,7 +1613,7 @@ class GroupDynamics:
         return {k: getattr(self, k) for k in ("crews", "together", "drift", "arc_state", "story", "called_back",
                                               "sore", "truce", "first_down", "admired_at", "noticed", "outings",
                                               "topics_heard", "ensembles_heard", "five_last", "inn_rest_at",
-                                              "five_unlocked")} | \
+                                              "five_unlocked", "recent")} | \
             {"sore_meta": {k: list(v) for k, v in getattr(self, "_sore_meta", {}).items()}}
 
     def load_state(self, d):
@@ -1622,6 +1622,7 @@ class GroupDynamics:
                   "admired_at"):
             setattr(self, k, dict(d.get(k) or {}))
         self.first_down = list(d.get("first_down") or [])
+        self.recent = [tuple(i) if isinstance(i, list) else i for i in d.get("recent") or []]
         self.noticed = list(d.get("noticed") or [])
         self.topics_heard = list(d.get("topics_heard") or [])
         self.ensembles_heard = list(d.get("ensembles_heard") or [])

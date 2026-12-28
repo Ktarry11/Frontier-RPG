@@ -91,7 +91,7 @@ TRIGGER_CHANCE = {
 #: given trigger, so without this you hear the same sentence on your third town and the party stops
 #: feeling alive - repetition is a far worse kind of boring than silence. Keeping the recent texts
 #: out of the running makes a small pool feel several times larger.
-LINE_MEMORY = 14
+LINE_MEMORY = 80
 
 
 class BanterLine:
@@ -122,7 +122,7 @@ class BanterBeat:
     """What the UI draws: lines with portraits, revealed one at a time, and how long it has left.
 
     Wave 3 conversations run to four, five or six lines, so each line waits for the one before it
-    to be read: a short line gives the reply about two and a half seconds, a long one up to six.
+    to be read: a short line gives the reply about two and a half seconds, a long one as long as it needs.
     The last line stays up long enough to read it too. One line on its own keeps the hold it was
     given, which is what every older caller expects."""
 
@@ -132,9 +132,9 @@ class BanterBeat:
         for _, _, text in lines[:-1]:
             self.starts.append(self.starts[-1] + read_time(text))
         if len(lines) <= 1:
-            tail = hold
+            tail = max(hold, 1.5 + read_time(lines[0][2])) if lines else hold
         else:
-            tail = max(4.0, min(9.0, 1.5 + len(lines[-1][2]) / 20))
+            tail = max(4.0, 1.5 + read_time(lines[-1][2]))
         self.remaining = self.starts[-1] + tail
         self.elapsed = 0.0
         self.revealed = 1         # each reply appears once the line before it has been read
@@ -148,7 +148,7 @@ class BanterBeat:
 
 def read_time(text):
     """Seconds before the next line appears: long enough to read this one, never a wait."""
-    return min(6.0, max(2.5, 1.0 + len(text) / 30))
+    return min(20.0, max(2.5, 1.5 + len(text) / 14))         # it was a 30th, and at most 6 seconds. Kyle, 27 Dec 2026: "i read fast and i missed half of what was said"
 
 
 class BanterManager:
@@ -259,7 +259,7 @@ class BanterManager:
     def _unheard(self, lines):
         """Drop lines the player has heard lately, unless that leaves nothing."""
         fresh = [x for x in lines if x.text not in self.recent_lines]
-        return fresh or lines
+        return fresh or [x for x in lines if x.text not in self.recent_lines[-25:]]      # nothing new to say is a reason to say nothing
 
     def _pick_speaker(self, lines):
         """Prefer whoever has not spoken lately, so the party does not get a narrator.

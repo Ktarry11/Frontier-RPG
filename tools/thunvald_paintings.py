@@ -20,6 +20,9 @@ SHEETS = {
     "TB6": ("th_milltown", "th_lastfall", "th_millroom", "th_flour"),
     "TB7": ("th_lane", "th_village", "th_birches", "th_hall"),
     "TB8": ("th_mounds", "th_speaking", "th_longbarrow", "th_hanging"),
+    # step 2 (docs/thunvald_step2_background_prompts.md)
+    "TC1": ("th_canopyfloor", "th_ropetown", "th_deepgorge", "th_drownedtemple"), "TC2": ("th_duelisle", "th_shieldcamp", "th_glasslake", "th_oathstone"), "TC3": ("th_whitedunes", "th_carversquarter", "th_sandfall", "th_insideface"),
+    "TC4": ("th_stormcoast", "th_rodtown", "th_jarhouse", "th_undercloud"), "TC5": ("th_fen", "th_ironworks", "th_stilts", "th_wrongpool"),
 }
 #: name: (the painting it's made from, turned round, how gray 0..1, color, light)
 BORROW = {

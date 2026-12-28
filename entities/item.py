@@ -125,7 +125,8 @@ class Item:
                  proc=None, use=None):
         self.item_id = item_id
         self.name = name
-        self.slot = slot  # e.g. "chest", "main_hand", "ring1", "bag1"-"bag4"
+        # a ring's a ring, whichever finger it was made for: companions' own rings were made for "ring1", so they'd never go in the second place, and they had no picture (Kyle, 27 Dec 2026)
+        self.slot = {"ring1": "ring", "ring2": "ring", "trinket1": "trinket", "trinket2": "trinket"}.get(slot, slot)
         self.item_level = item_level
         self.rarity = rarity  # "common", "uncommon", "rare", "epic", (poor/legendary reserved)
 
@@ -550,6 +551,11 @@ class Item:
             # nobody has to re-earn a piece to see it drawn.
             from world.gear_sets import icon_for
             item.icon_id = icon_for(item.set_id, item.slot, item.set_variant) or item.icon_id
+        if not item.icon_id and item.armor_type != "bag":
+            # saved without a picture: it gets one now, and it's the same one every time
+            from gear_icons import pick_armor_icon, pick_weapon_icon
+            seed = f"{item.item_id}{item.name}"
+            item.icon_id = pick_weapon_icon(item.weapon_type, seed=seed, rarity=item.rarity) if item.weapon_type else pick_armor_icon(item.slot, item.armor_type, seed=seed, rarity=item.rarity)
         return item
 
     def __repr__(self):

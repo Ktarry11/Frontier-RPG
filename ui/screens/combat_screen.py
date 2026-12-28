@@ -2804,7 +2804,11 @@ class CombatScreen(BaseScreen):
 
     def render(self, screen):
         """Draw combat screen with redesigned layout."""
+        self._affix_tip = None
         self._render_fight(screen)
+        if self._affix_tip and self._affix_tip[0].collidepoint(pygame.mouse.get_pos()):      # hover the affixes to read what they do
+            from ui.market_widgets import draw_tooltip as _tipcard
+            _tipcard(self.renderer, screen, self._affix_tip[1], pygame.mouse.get_pos(), width=420)
         self._render_choice(screen)
 
     def _render_fight(self, screen):
@@ -2914,6 +2918,9 @@ class CombatScreen(BaseScreen):
                 _txt = _txt.rsplit(",", 1)[0] + "..."
             self.renderer.draw_text(screen, _txt, (log_right_edge - _f.size(_txt)[0], center_y + 8),
                                     size="small", color=(235, 190, 150))
+            if _um.on:
+                self._affix_tip = (pygame.Rect(log_right_edge - _f.size(_txt)[0] - 4, center_y + 2, _f.size(_txt)[0] + 8, 24),
+                                   [(f"{_A.name(a)}: {_A.text(a)}", (222, 214, 196)) for a in _A.AFFIXES if a in _um.on])
         center_y += LOG_HEAD_GAP
         
         # Wrap each message to fit the available width, then take the last N

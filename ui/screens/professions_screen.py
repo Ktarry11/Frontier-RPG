@@ -713,6 +713,29 @@ class ProfessionsScreen(BaseScreen):
             recipes = self.crafting_manager.all_recipes(profession)
         return sorted(recipes.items(), key=lambda kv: kv[1].get("skill_required", 0))
 
+    def _what_it_makes(self, out):
+        """The lines of the card for a row that makes a gem, a material, something to use, or a broken-up ore."""
+        kind = out.get("kind")
+        if kind == "prospect":
+            return ["You break up the ore, and you find a stone or two in it. Better ore has better stones in it."]
+        if kind == "consumable":
+            from entities.consumable_manager import get_consumable_manager
+            c = get_consumable_manager().get_consumable(out.get("consumable_id"))
+            _icon, does = self._consumable_preview(out.get("consumable_id"))
+            lines = [does, getattr(c, "description", "") or ""]
+            if (getattr(c, "required_level", 1) or 1) > 1:
+                lines.append(f"Requires Level {c.required_level}")
+            return lines
+        mid = out.get("material_id")
+        from world import jewelcrafting as J
+        d = self.gathering_manager.get_material_def(mid) or {}
+        g = J.cut(mid)
+        if g:
+            fits = [c for c in J.COLOURS if c in J.FITS.get(g["color"], ())]
+            kind = {"orange": "an orange"}.get(g["color"], f"a {g['color']}")
+            return [J.stat_text(g["stats"]), "It goes in a socket of any color." if len(fits) == 3 else f"It's {kind} gem, and it matches a {' or a '.join(fits)} socket." if fits else f"It's {kind} gem."]
+        return [d.get("description") or "It's used in other recipes."]
+
     def _consumable_preview(self, consumable_id):
         """(icon or None, one line saying what it does) for a recipe that makes a consumable."""
         cache = self.__dict__.setdefault("_consumable_previews", {})
@@ -920,9 +943,7 @@ class ProfessionsScreen(BaseScreen):
                     effect = self.renderer.truncate(full, rect.right - 140 - (rect.x + 410), size="small")
             elif out.get("kind") == "prospect":
                 effect = "A stone or two from this ore"
-            elif out.get("kind") == "fixed":
-                effect = (out["item"].get("proc") or {}).get("describe", "")[:48]
-            elif out.get("kind") in ("armor", "weapon", "bag"):
+            elif out.get("kind") in ("armor", "weapon", "bag", "fixed"):
                 # WHAT IT MAKES, before you make it (Kyle, 14 Nov: "so you see it before you craft
                 # it"). Authored gear is the same every time, so this is the real item.
                 from world import crafted_items
@@ -937,6 +958,8 @@ class ProfessionsScreen(BaseScreen):
             if out.get("kind") == "consumable":
                 made, effect = self._consumable_preview(out.get("consumable_id"))
                 sprite = made or sprite
+            if out.get("kind") in ("material", "consumable", "prospect") and not any(r_ is rect for r_, _t, _l in hover_rows):
+                hover_rows.append((rect, recipe["name"], self._what_it_makes(out)))      # every row says what it makes (Kyle, 27 Dec 2026: "these dont even show what they do")
             if sprite is not None:
                 tile = pygame.Rect(rect.x + 12, rect.y + 3, 42, 42)
                 self._soft(screen, tile, (8, 8, 12), alpha=150, radius=8)

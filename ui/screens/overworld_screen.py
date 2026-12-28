@@ -18,6 +18,11 @@ from ui.camera import CameraManager
 DEBUG_LEVEL_BUTTON = True
 
 
+def notice_time(text):
+    """Seconds that a message stays up: time to notice it, and then a slow reader's pace."""
+    return min(40.0, 2.5 + len(text) / 11)
+
+
 class OverworldScreen(BaseScreen):
     """Overworld with tilemap visualization and camera follow."""
     
@@ -675,7 +680,8 @@ class OverworldScreen(BaseScreen):
                     elif dest and heroic.offers_choice(dest[0], here, self.state_manager.player):
                         self.heroic_door = dest
                     else:
-                        self.zone_manager.try_use_portal()
+                        if self.zone_manager.try_use_portal() and getattr(self.zone_manager, "portal_said", None):
+                            self._notify(self.zone_manager.portal_said, (230, 200, 140))
                         if self._play_pending_cutscene():       # a way in with a cutscene of its own (world/cutscenes.WAYS_IN)
                             return
         
@@ -692,6 +698,9 @@ class OverworldScreen(BaseScreen):
         
         if event.type == pygame.MOUSEBUTTONDOWN:
             mouse_pos = event.pos
+            if self.recruit_message and getattr(event, "button", 1) == 1 and getattr(self, "_notice_rect", None) and self._notice_rect.collidepoint(mouse_pos):
+                self._next_notice()                         # read it: click it away
+                return
             if self.ask_chip is not None and self.ask_chip.collidepoint(mouse_pos):
                 self._open_argument()
                 return
@@ -2077,10 +2086,33 @@ class OverworldScreen(BaseScreen):
         self.cast_button_rect = rect
 
     def _notify(self, text, color=(120, 240, 140), duration=3.0):
-        """Show a transient message over the viewport."""
+        """Show a message over the map for as long as it takes to read, and never less than `duration`. One that you haven't had time to read isn't pushed off by the next: that waits its turn.
+        Kyle, 27 Dec 2026: "it appears quickly and vanishes quickly. i read fast and i missed half of what was said"."""
+        text = str(text or "")
+        if not text:
+            return
+        waiting = self.__dict__.setdefault("_notices", [])
+        if text == self.recruit_message or any(w[0] == text for w in waiting):
+            return
+        if self.recruit_message and len(self.recruit_message) > 45 and self.recruit_message_timer > 0.5:
+            waiting.append((text, color, duration))
+            del waiting[:-4]
+            if len(waiting) > 1:                            # a short word ("Gathered 2 Icecap") doesn't hold up a queue
+                waiting[:] = [w for w in waiting if len(w[0]) > 45] or waiting[-1:]
+            return
+        self._show_notice(text, color, duration)
+
+    def _show_notice(self, text, color, duration):
         self.recruit_message = text
         self.recruit_message_color = color
-        self.recruit_message_timer = duration
+        self.recruit_message_timer = max(duration, notice_time(text))
+
+    def _next_notice(self):
+        """The one on show has been read, or clicked away."""
+        self.recruit_message, self.recruit_message_timer = None, 0.0
+        waiting = self.__dict__.get("_notices")
+        if waiting:
+            self._show_notice(*waiting.pop(0))
 
     def _gather_node(self, node):
         """Gather a node the player is standing on: consume it, award the
@@ -2301,9 +2333,11 @@ class OverworldScreen(BaseScreen):
             pass
 
         if self.recruit_message_timer > 0:
-            self.recruit_message_timer -= dt
+            _on = getattr(self, "_notice_rect", None)
+            if not (self.recruit_message and _on and _on.collidepoint(pygame.mouse.get_pos())):      # it waits while the mouse is on it
+                self.recruit_message_timer -= dt
             if self.recruit_message_timer <= 0:
-                self.recruit_message = None
+                self._next_notice()
         self._update_cast(dt)
 
         # Buffs (Fortitude, Battle Shout, Mark of the Wild, ...) run on a
@@ -3114,7 +3148,7 @@ class OverworldScreen(BaseScreen):
         _banner = zone_levels.banner(zone.name)
         # on a heroic or a mythic run the place is level 60 whatever its own level is, so it says which run you're on (24 Dec 2026)
         from world import heroic as _heroic_now, mythic as _mythic_now
-        _affixes = []
+        _affixes, _affix_tips = [], []
         if _heroic_now.active(zone.name):
             _affixes = _mythic_now.running()
             _banner = f"~ {zone.name} - {_mythic_now.label(zone.name) if _affixes else 'Heroic'} ~"
@@ -3136,6 +3170,18 @@ class OverworldScreen(BaseScreen):
             _ay = VIEWPORT_Y + 4 + _band.get_height()
             screen.blit(_strip, (_cx - _strip.get_width() // 2, _ay))
             self.renderer.draw_text_shadow(screen, _al, (_cx, _ay + _strip.get_height() // 2), _af, color=(130, 224, 140), center=True)
+            # hover one to read what it does (Kyle, 27 Dec 2026: "should be able to hover over affix or mythic things to see what they do")
+            _hx = _cx - _aw // 2
+            for _aid in _affixes:
+                _aname, _atext = _mythic_now.words_of(_aid)
+                _wd = _af.size(_aname)[0]
+                _affix_tips.append((pygame.Rect(_hx - 4, _ay, _wd + 8, _strip.get_height()), [(_aname, (130, 224, 140)), (_atext, (222, 214, 196))]))
+                _hx += _wd + _af.size("   ")[0]
+            _mk = _mythic_now.key_level(zone.name)
+            _affix_tips.append((pygame.Rect(_cx - _bw // 2, VIEWPORT_Y + 4, _bw, _band.get_height()),
+                                [(_mythic_now.label(zone.name), (232, 206, 140)), (f"The bosses drop item level {_mythic_now.item_level_for(zone.name)} gear and {_mythic_now.crowns_for(_mk)} Frontier Crowns each.", (222, 214, 196))]
+                                + [(f"{n}: {t}", (190, 214, 190)) for n, t in map(_mythic_now.words_of, _affixes)]))
+        self._affix_tips = _affix_tips
         # A HIDDEN ZONE WEARS A SKULL beside its name (world/hidden_zones.py). Kyle, 14 Nov:
         # "These new zones will still have the level range but maybe a skull next to them."
         # A FRONTIER ZONE (a hidden zone inside a hidden zone) wears two on each side.
@@ -3225,20 +3271,26 @@ class OverworldScreen(BaseScreen):
         # under the zone's name banner, on a dark band, so the two never print over each other
         if self.recruit_message:
             # wrapped to the map's width (Kyle, 18 Dec 2026: a long rest message ran off the map and over the party)
+            _down = 22 if getattr(self, "_affix_tips", None) else 0      # a mythic run's affixes are written there
             _f = self.renderer._get_font("normal", None)
             _lines = self.renderer.wrap_text(self.recruit_message, VIEWPORT_WIDTH - 72) or [self.recruit_message]
             _h = _f.get_height()
             _w = max(_f.size(_l)[0] for _l in _lines)
             _band = pygame.Surface((min(_w + 24, VIEWPORT_WIDTH - 24), _h * len(_lines) + 10), pygame.SRCALPHA)
             _band.fill((8, 8, 16, 190))
-            screen.blit(_band, (VIEWPORT_X + 12, VIEWPORT_Y + 58))
+            self._notice_rect = screen.blit(_band, (VIEWPORT_X + 12, VIEWPORT_Y + 58 + _down))
             for _i, _l in enumerate(_lines):
-                self.renderer.draw_text(screen, _l, (VIEWPORT_X + 24, VIEWPORT_Y + 63 + _i * _h),
+                self.renderer.draw_text(screen, _l, (VIEWPORT_X + 24, VIEWPORT_Y + 63 + _down + _i * _h),
                                         color=self.recruit_message_color)
 
         # Drawn last so it always sits on top of everything else on this
         # screen, same "modal is always the topmost thing" convention as
         # inventory_screen.py's destroy-confirmation.
+        for _rect, _tip in getattr(self, "_affix_tips", None) or ():
+            if _rect.collidepoint(pygame.mouse.get_pos()):
+                from ui.market_widgets import draw_tooltip as _tipcard
+                _tipcard(self.renderer, screen, _tip, pygame.mouse.get_pos(), width=360)
+                break
         if self.teleport_menu_open:
             self._render_teleport_menu(screen)
         if self.raid_door:

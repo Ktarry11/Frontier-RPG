@@ -64,6 +64,9 @@ def preview(recipe_id, recipe):
             if out.get("kind") == "bag":
                 from entities.loot_generator import LootGenerator
                 _PREVIEWS[key] = LootGenerator().generate_bag(bag_id=out["bag_id"])
+            elif out.get("kind") == "fixed":                # jewelcrafting's little figures
+                from entities.boss_loot import _item_from_def
+                _PREVIEWS[key] = _item_from_def(out["item"])
             else:
                 _PREVIEWS[key] = build(recipe)
         except Exception:

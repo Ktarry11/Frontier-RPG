@@ -164,6 +164,13 @@ def _duration(seconds):
     return f"{s} second" + ("s" if s != 1 else "")
 
 
+def _mythic_word(item):
+    """"Mythic +1" for a piece at that key's item level (Kyle, 27 Dec 2026: "Should be Mythic +1")."""
+    from world.mythic import PLUS_ITEM_LEVEL
+    k = max((k for k, lv in PLUS_ITEM_LEVEL.items() if (getattr(item, "item_level", 0) or 0) >= lv), default=0)
+    return f"Mythic +{k}" if k else "Mythic"
+
+
 def card_tags(item):
     """["Heroic"], ["Storied, Chapter 2"] or nothing: the green words under a card's name, on every screen that draws a card."""
     from world import storied
@@ -171,7 +178,7 @@ def card_tags(item):
     if getattr(item, "raid_tier", None):
         from world.raid_tiers import name
         return [name(item.raid_tier)]
-    return [t for t, _k in mark] or ([{"mythic": "Mythic"}.get(item.heroic, "Heroic")] if getattr(item, "heroic", False) else [])
+    return [t for t, _k in mark] or ([_mythic_word(item) if item.heroic == "mythic" else "Heroic"] if getattr(item, "heroic", False) else [])
 
 
 class InventoryScreen(BaseScreen):

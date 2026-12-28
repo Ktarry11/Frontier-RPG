@@ -250,6 +250,7 @@ def pick_armor_icon(slot, armor_type, seed=None, rarity=None):
     equally fixed, not re-rolled"); the armour simply never got the same treatment. Seeded off a
     local Random so it cannot disturb the global stream every other roll in the game shares.
     """
+    slot = {"ring1": "ring", "ring2": "ring", "trinket1": "trinket", "trinket2": "trinket"}.get(slot, slot)      # companions' rings had no picture (Kyle, 27 Dec 2026)
     candidates = []
     if rarity in ("epic", "legendary"):
         candidates = _epic_candidates_for(slot=slot, armor_type=armor_type)

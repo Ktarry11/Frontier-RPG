@@ -10,6 +10,12 @@ Secrets stay counts and names only here too.
 
 ## 27 Dec 2026 (Kyle's first evening as a Tideweaver)
 
+- **Messages over the map went before you could read them.** They stay up for as long as they take to read (`notice_time`), the next one waits its turn, and you can click one away or hold it with the mouse. What companions say stays longer too.
+- **A mythic wing's way out took you out of the whole dungeon**, so you'd miss a last boss that came after it. It puts you back at the wing's door while he's standing, and what's dead stays dead until you're outside (`world/dungeon_memory.py`, `tools/qa_dungeon_memory.py`).
+- **Mythic gear says which key it's from** ("Mythic +1"), and you can hover over a mythic run's name and its affixes, on the map and in a fight, to read what they do.
+- **Companions' rings** had no picture, and they'd only go in the first ring slot. Both are put right for the ones that people have already.
+- **Every recipe has a card when you hover over it**, gems and figurines too.
+- **Companions repeated a pep talk at every dungeon's door.** A moment that comes round again and again waits for about thirty other scenes, and what's been said is kept in the save.
 - **Companions aren't so "feed me".** They come with food and potions for their level, and now and then with an enchantment (about half of them) or a rune (about a third). Leave one at home for a day or more of the market's and they've filled their bags again and maybe seen to something else. They never touch what you gave them. `world/pockets.py`; `tools/qa_pockets.py`.
 - **Everybody has the stat book.** Stats on the Party screen opens the hero's own book at whoever's picked, with everybody's faces down the side to turn to. The old list of numbers that ran under the buttons is gone, and so is the gold frame.
 - **"bro got acromegaly"**: 91 of the 160 portraits aren't square, and the Party screen squashed them to fit. It takes the square of them now.
