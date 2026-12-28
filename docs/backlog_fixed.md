@@ -9,6 +9,7 @@ Secrets stay counts and names only here too.
 
 
 ## 28 Dec 2026 (morning)
+- **Party Buffs on the Party screen crashed the game,** since last night's change to the stat book. It opens again. `tools/qa_effect_tooltips.py` opens it.
 - **Every dungeon in Thunvald has its mythic wing:** sixteen maps, 32 bosses with fights of their own, 48 new creatures, 144 drops and trinkets, 32 Storied pieces, and one new trick for each of the 96 ordinary bosses (`tools/handbuilt_mythic_wings_24.py` to `_27.py`, `docs/mythic_design.md`). Locked with the rest of Thunvald.
 - **Mythic keys go up to +10,** one ladder for the whole game. The older dungeons go past +4 once the Fallen Bluff's been beaten on Unbound. The player picks the key: the door starts on the last one you ran, and any key that you've beaten anywhere is open everywhere (`world/mythic.py`, `tools/qa_mythic_keys.py`).
 - **A mythic wing can't be left off the list of dungeons any more** (`world/zone_classification.py` reads them from `world/mythic.WINGS`).

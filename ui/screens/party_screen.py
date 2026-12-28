@@ -1049,6 +1049,10 @@ class PartyScreen(BaseScreen):
             note = f"{r.outings} outing{'s' if r.outings != 1 else ''} together" if r and r.outings else ""
             y += row(f"{bm.name_of(a)} & {bm.name_of(c)}", state, r.affinity if r else 0, note, y)
 
+    #: food, drink and elixirs run in places of their own on a character, not among the effects
+    CONSUMABLE_SLOTS = (("food_buff", "Well fed"), ("drink_buff", "Drink"), ("battle_buff", "Battle elixir"), ("guardian_buff", "Guardian elixir"), ("oil_buff", "Weapon oil"),
+                        ("ammo_buff", "Ammo"), ("gadget_buff", "Gadget"))
+
     def _render_party_buffs(self, screen, party, panel, top):
         """Every member's buffs on one page, so a missing one is visible.
 
