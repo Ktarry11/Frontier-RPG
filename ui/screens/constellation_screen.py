@@ -877,7 +877,8 @@ class ConstellationScreen(BaseScreen):
             f = "small" if z < 0.3 else "normal"
             for cls in sky["ring"]:
                 g = st[f"{cls.lower().replace(' ', '_')}.gate"]
-                x, y = self._spin(g["x"] * 0.965, g["y"] * 0.965)
+                k = 1 - 150 / math.hypot(g["x"], g["y"])                 # a little nearer the middle than the way out
+                x, y = self._spin(g["x"] * k, g["y"] * k)
                 self._label(pic, cls, x * z + ox, y * z + oy, f)
             for cor in sky["corridors"]:
                 x, y = at[cor["id"] + ".cross"]

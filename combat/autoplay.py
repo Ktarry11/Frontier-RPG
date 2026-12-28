@@ -445,6 +445,12 @@ class Turn:
                 return True
         if not big and self._stun(attacks, foe):                    # a boss's stun is kept for the cast that has to be stopped
             return True
+        if self.actor.char_class == "Legionnaire":                  # what he does next goes by his Force, a draw, and what's on the ground
+            from combat.force import next_moves
+            book = {x.ability_id: x for x in self.actor.get_learned_abilities()}
+            moves = [book[i] for i in next_moves(self.actor, foes) if i in book]
+            if self.asked.get("hold") is None and self.first(moves, foe):
+                return True
         if len(foes) >= 3:                                          # a crowd: whatever hits all of them, before the biggest single hit
             crowd = [a for a in attacks if getattr(a, "target_type", None) in ("enemy_aoe", "all_enemies")]
             if self._hit(crowd, foe):

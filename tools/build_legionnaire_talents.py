@@ -51,7 +51,7 @@ REQUITAL = [
     ("never_moved_much", "Never Moved Much", 5, 2, 2, S("unmoved", "cooldown", 1), "Unmoved's cooldown is 1 turn shorter per rank."),
     ("magic_or_not", "Magic or Not", 5, 3, 3, {"magic_damage_taken_pct": -0.02}, "You take 2% less magic damage per rank."),
     ("the_last_word", "The Last Word", 6, 0, 1, A("last_word"), "Teaches The Last Word, which raises your maximum health by 30% for 3 turns."),
-    ("room_for_everybody", "Room for Everybody", 6, 1, 1, {P + "less_thin": .10}, "What you give back is spread less thin over a crowd: about 11% more for each of four enemies."),
+    ("room_for_everybody", "Room for Everybody", 6, 1, 1, {P + "less_thin": .10}, "What you give back is spread less thin over a crowd: about 10% more for each of four enemies."),
     ("holding_a_grudge", "Holding a Grudge", 6, 2, 1, {P + "held_answer": .20}, "At 100 Force, what you give back hits 20% harder still."),
     ("something_kept_back", "Something Kept Back", 6, 3, 1, {P + "keeps_back": 25}, "Everything You Gave Me leaves you 25 Force."),
 ]
@@ -166,7 +166,8 @@ def paint(tid, nodes):
         if n["icon_id"] != n["talent_id"]:
             continue
         tint = next((c for w, c in want.items() if w in n["talent_id"]), pals[i % len(pals)])
-        im = turn(Image.open(pool[(k * step) % len(pool)]).convert("RGBA"), TINT[tint], .22, 1.05)
+        src_ = {"eye_for_a_gap": "rogue_expose_armor", "came_in_running": "rogue_sprint"}.get(n["talent_id"][len(tid) + 1:])     # these two fell on pictures that were cut badly
+        im = turn(Image.open(ROOT / f"assets/icons/abilities/{src_}.png" if src_ else pool[(k * step) % len(pool)]).convert("RGBA"), TINT[tint], .22, 1.05)
         (im if isinstance(im, Image.Image) else Image.fromarray(im)).save(d / f"{n['talent_id']}.png")
         k += 1
 

@@ -648,7 +648,7 @@ class CharacterCreationScreen(BaseScreen):
         para(d["lore"], r.font_small, (182, 176, 162), 17)
         y += 16
         if d["specs"]:
-            page.blit(r.font_normal.render("Specialisations", True, (220, 195, 130)), (tx, y))
+            page.blit(r.font_normal.render("Specializations", True, (220, 195, 130)), (tx, y))
             y += 28
             for name, role, schools, text in d["specs"]:
                 t = r.font_bold.render(name, True, (240, 222, 170))

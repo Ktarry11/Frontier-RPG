@@ -19,11 +19,11 @@ P = "legionnaire_"
 # ---------------------------------------------------------------- the numbers (tuned with tools/sim_legionnaire.py)
 #: Weight of Two Worlds: this much of the armor on his gear is Attack Power too (Character._recalculate_derived_stats)
 ARMOR_TO_AP = 0.02
-#: REQUITAL. One answer, as a share of a Shield Rap, with one enemy up. With more, each one's worth 1 / (1 + THINNER for every other enemy): two of them get 59% each, four get 32%
+#: REQUITAL. One answer, as a share of a Shield Rap, with one enemy up. With more, each one's worth 1 / (1 + THINNER for every other enemy): two of them get 56% each, four get 29%
 ANSWER = 1.75
 #: and his own strikes are worth this much of what they'd be on somebody who doesn't hit back
 OWN = 0.44
-THINNER = 0.70
+THINNER = 0.80
 #: and how many a turn build Force
 BUILDING = 5
 #: Stone Temper's all Physical, so it has armor to get through
@@ -564,3 +564,33 @@ def _throw(engine, char, aid, foe, dealt):
         name, icon = GROUND[g]
         _put(char, g, name, GROUND_TURNS, char, icon=icon)
     _drop(char, "legionnaire_draw")
+
+
+# ---------------------------------------------------------------- somebody who plays their own turns (combat/autoplay.py)
+def next_moves(char, foes):
+    """What he'd reach for next, best first, as ability ids: spend a full bar, use what the last throw left, draw before a throw. Auto-Battle tries these before its usual attacks."""
+    from entities.proficiency import active_spec
+    spec, out = active_spec(char), []
+    if spec == REQUITAL:
+        if not any(_has(char, t) for t in TEMPERS):
+            out += ["stone_temper", "fire_temper"] if any(getattr(f, "is_boss", False) for f in foes) else ["storm_temper", "fire_temper"]
+        if any(_has(f, s) for f in foes for s in STATUS.values()):
+            out.append("settle_up")
+        if level(char) >= 70:
+            out.append("everything_you_gave_me")
+        if len(foes) > 1:
+            out.append("wide_of_the_shield")
+        out += ["borrowed_blow", "edge_of_the_shield"]
+    elif spec == RAVAGER:
+        if level(char) >= 85 and not _has(char, "legionnaire_follow_through"):
+            out.append("bring_it_down" if len(foes) > 2 else "executioners_fall")
+        out += ["one_after_the_other", "break_their_guard", "stave_in"]
+    elif spec == CATACLYSM:
+        ground = [g for g in GROUND if _has(char, g)]
+        if ground and level(char) >= 80:
+            out.append("drop_the_sky")
+        if draws(char) < (2 if len(foes) > 2 else 1):
+            out.append("draw_back")
+        out += (["cinderfall", "chain_discharge", "faultline"] if "legionnaire_broken_ground" in ground
+                else ["chain_discharge", "faultline"] if "legionnaire_scorched_ground" in ground else ["faultline", "cinderfall", "chain_discharge"])
+    return [P + i for i in out]
