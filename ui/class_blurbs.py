@@ -819,7 +819,7 @@ BLURBS.update({
              "Ravagers build Force with every swing and put all of it into one blow. A finisher leaves a follow-through: for the next two turns your swings carry into a second enemy and cost nothing. "
              "Use a two-hander for the heavy hits, or a weapon in each hand to keep it going longer."),
             ("Cataclysm", "Ranged damage", ["Physical", "Fire", "Nature"],
-             "Cataclysms stand behind a shield and throw what comes off it. Draw back once to hit a whole row, and twice to hit everybody. Each throw changes the ground, and the ground changes the next "
+             "Cataclysms stand in the back row with a shield and a weapon, and throw what comes off them. Draw back once to hit a whole row, and twice to hit everybody. Each throw changes the ground, and the ground changes the next "
              "one: stone, then fire, then storm."),
         ],
     },

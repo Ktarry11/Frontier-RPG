@@ -80,7 +80,7 @@ with D.quiet():
     c.toggle_tank_stance()
 check(F.in_payback(c), "Payback Stance doesn't go on")
 hits = [struck(c, en, them[0]) for _ in range(20)]
-check(all(h > 0 for h in hits), f"{sum(h <= 0 for h in hits)} blows of 20 weren't answered")
+check(sum(h > 0 for h in hits) >= 16, f"{sum(h <= 0 for h in hits)} blows of 20 weren't answered (a few get dodged)")
 for temper, school in F.TEMPERS.items():
     cast(c, en, them[0], temper[len(P):])
     F._put(c, temper, "Temper", 99, c)
@@ -89,17 +89,18 @@ for temper, school in F.TEMPERS.items():
     check(F.tempers_on(c) == [school], f"{temper}: on are {F.tempers_on(c)}")
 
 for got in (0, 1):
-    c, en, them = fight("requital", spills_over=got)
+    c, en, them = fight("requital", 4, spills_over=got)         # four of them, since any one might dodge
     with D.quiet():
         c.toggle_tank_stance()
     c.current_rage = 80
-    was = them[1].current_health
+    was = [f.current_health for f in them[1:]]
     struck(c, en, them[0])
-    check((them[1].current_health < was) == bool(got), f"Spills Over {got}: the other enemy lost {was - them[1].current_health}")
+    lost = sum(was) - sum(f.current_health for f in them[1:])
+    check((lost > 0) == bool(got), f"Spills Over {got}: the others lost {lost}")
     if got:
-        c.current_rage, was = 80, them[1].current_health
+        c.current_rage, was = 80, sum(f.current_health for f in them[1:])
         struck(c, en, them[0])
-        check(them[1].current_health == was, "Spills Over twice in a turn")
+        check(sum(f.current_health for f in them[1:]) == was, "Spills Over twice in a turn")
 
     c, en, them = fight("requital", both_ways=got * .3)
     with D.quiet():
