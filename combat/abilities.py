@@ -1745,7 +1745,8 @@ class Ability:
         if self.duration and self.effect_type in ("buff", "debuff", "dot", "spell_dot", "hot"):
             return False
         if self.effect_type in ("damage", "ranged_damage") and not self.effect_value:
-            return False        # "with your weapon" is the only place that is said
+            # "with your weapon" is the only place that is said, but the plain Attack's own words say it already
+            return self.name == "Attack"
         # Aimed somewhere other than where this kind of ability normally points? Worth saying.
         default = self.DEFAULT_TARGET_TYPE.get(self.effect_type)
         return default is not None and self.target_type == default

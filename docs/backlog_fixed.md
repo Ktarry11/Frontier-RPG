@@ -10,6 +10,9 @@ Secrets stay counts and names only here too.
 
 ## 27 Dec 2026 (Kyle's first evening as a Tideweaver)
 
+- **A plain Attack is the same thing for everybody.** Cultist, Primalist, Runemaster, Starcaller, Stormbringer, Sun Cleric and Venomancer had 42 damage of their own left in it, so a Stormbringer's staff out-hit a Tinker's polearm. Its card says one thing once too.
+- **`tools/qa_odd_one_out.py`** compares a class with all of the others: the plain Attack, what a talent point's worth, and whether a spec's own skills beat a plain swing. It found Hammer of Wrath, Exorcism and Sentinel Glaive hitting too softly (raised; Sentinel Glaive's card also claimed two things that it never did), and four talents worth far less than the same kind elsewhere (Scalding Light, Lightbreaker, Dark Ranger and Duskwood Renegade, raised).
+
 - **Last-row talents do something now** (a last-row talent worth 8 Mana a turn, another worth 2% crit). The Tideweaver had eight like that and they're all rewritten: less damage taken at the crest, a big heal the first time a hit nearly kills you, High Water setting off your currents, Mana for holding the crest, crits that lay Pressure, more damage at 5 Pressure, row spells that grow with the number of enemies, and Rogue Wave always striking critically out of a full Groundswell. Also Marked for Death (Beast Mastery), Gate of the Sun and Vindicator (Sun Cleric) and Power Engraving (Runemaster). Damage stays inside 3% of the middle of the pack (`tools/sim_dps_parity.py`). `tools/qa_capstones.py` tries each one with and without.
 - **A talent says which spells it works on.** "Your blood spells" and "your finishers" are followed by a line with their names (`combat/talent_text.affects`), on 174 talents.
 - **Current is Cleansing Current**, since Mending Current is a different spell, and every heal that counts as a current says so. "Heal once at once" is gone.

@@ -10,13 +10,13 @@
       "effect_type": "damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Deals damage to the target.",
+      "description": "Swings your weapon at an enemy.",
       "ranks": [
         {
           "rank": 1,
           "level_req": 1,
           "cost": 0,
-          "effect_value": 42
+          "effect_value": 0
         }
       ],
       "icon_id": null
@@ -2279,38 +2279,38 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "A thrown weapon dealing Arcane damage that scales with maximum mana and increases the target's resource costs.",
+      "description": "Throws your glaive at an enemy, dealing Arcane damage.",
       "_source": "CoA handoff doc confirmed: 'Thrown weapon + Arcane damage, scales with max mana; boosts target's resource costs.' Real numbers not confirmed via a dedicated screenshot.",
       "ranks": [
         {
           "rank": 1,
           "level_req": 14,
           "cost": 38,
-          "effect_value": 62
+          "effect_value": 84
         },
         {
           "rank": 2,
           "level_req": 22,
           "cost": 46,
-          "effect_value": 74
+          "effect_value": 100
         },
         {
           "rank": 3,
           "level_req": 32,
           "cost": 56,
-          "effect_value": 89
+          "effect_value": 120
         },
         {
           "rank": 4,
           "level_req": 44,
           "cost": 68,
-          "effect_value": 107
+          "effect_value": 144
         },
         {
           "rank": 5,
           "level_req": 58,
           "cost": 83,
-          "effect_value": 129
+          "effect_value": 174
         }
       ],
       "icon_id": null,

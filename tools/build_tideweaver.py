@@ -74,7 +74,7 @@ def _shift(ranks, first_level):
 # Barnacle Skin and Hadal Collapse 16, Spring Tide 18 (after Spring Rain at 14, which gets the tide there).
 SKILLS = [
     ("attack", "Attack", "mage_attack", dict(tide="none", icon_id="ability_attack",
-                                             description="Strike the target with your weapon, dealing physical damage.")),
+                                             description="Swings your weapon at an enemy.")),
     # ---------------------------------------------------------------- shared, every spec
     ("saltlash", "Saltlash", "mage_frostbolt", dict(
         damage_school="frost", tide="rises", wave=True,

@@ -131,7 +131,7 @@
     {
       "talent_id": "witch_hunter_houndmaster_dark_ranger",
       "name": "Dark Ranger",
-      "description": "Increases your hounds' damage by up to 3%.",
+      "description": "Increases your hounds' damage by 4% per rank.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -139,7 +139,7 @@
       "hex_x": -4,
       "hex_y": -4,
       "effects": {
-        "pet_damage": 0.01
+        "pet_damage": 0.04
       },
       "connected_to": [
         "witch_hunter_houndmaster_dark_mind"

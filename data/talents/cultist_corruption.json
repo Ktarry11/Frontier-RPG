@@ -47,7 +47,7 @@
     {
       "talent_id": "cultist_corruption_lightbreaker",
       "name": "Lightbreaker",
-      "description": "Increases spell critical strike damage by 4% per rank.",
+      "description": "Increases spell critical strike damage by 10% per rank.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -55,7 +55,7 @@
       "hex_x": 2,
       "hex_y": -6,
       "effects": {
-        "crit_damage_spell": 0.04
+        "crit_damage_spell": 0.1
       },
       "connected_to": []
     },
