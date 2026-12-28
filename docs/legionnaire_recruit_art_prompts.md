@@ -41,7 +41,9 @@ Row 1, left to right:
 1. DAVIT, Armenian man, 34, short black hair, thick dark eyebrows, neat short black beard, warm brown eyes, a calm look with a hint of a smile. Dented blackened steel collar and shoulders, deep apricot-orange cloth at the neck.
 2. BRODY, white Canadian man, 31, very broad, messy dark-blond hair to the ears, light stubble, slightly crooked nose, blue eyes, a cheeky grin with one small gap in his teeth. Dented steel shoulders, forest-green and cream cloth.
 3. AMADOU, Senegalese man, 29, dark brown skin, shaved head, short neat beard, a bright confident smile, a thick neck and huge shoulders. Steel over one shoulder, indigo-blue cloth, a leather charm band on the bare arm.
-4. ADNAN (row 2, first), Bosnian man, 38, wavy chestnut-brown hair swept back with a little grey at the temples, full trimmed beard, green eyes, a warm half smile. Steel shoulders with beaten-copper trim, dark red cloth.
+
+Row 2, left to right:
+4. ADNAN, Bosnian man, 38, wavy chestnut-brown hair swept back with a little grey at the temples, full trimmed beard, green eyes, a warm half smile. Steel shoulders with beaten-copper trim, dark red cloth.
 5. VIKRAM, North Indian man, 27, brown skin, thick wavy black hair held back by a plain cloth band, light stubble, sharp jaw, dark eyes, an easy proud look. Light steel shoulders, saffron and white cloth.
 6. ITZEL, Guatemalan woman, 28, warm golden-brown skin, very long glossy black hair loose over one shoulder with a woven ribbon of many colours through it, big dark eyes with long lashes, full lips, a playful smile. Elegant black steel collar and shoulders with fine glowing amber cracks, small gold earrings, a scarf of handwoven red and blue cloth.
 ```
