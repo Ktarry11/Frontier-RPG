@@ -1,0 +1,2125 @@
+{
+  "quests": [
+    {
+      "quest_id": "hlm_same_breakfast",
+      "title": "The Same Breakfast",
+      "giver_npc_id": "hlm_innkeeper",
+      "zone": "holmgang",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Don't move your chair. If you move your chair then he'll say that you've gone over to the other side. It's midsummer's eve, and I've got sixty in here, and they've every one of them got a quarrel on, and I can't have it going off before they've got out on the water. It's all in the rods. There's a hazel rod every so far round the ring, and that's the law, you don't go outside it. And the goats have been eating them! There's rings out there that are open right down the one side. I had two brothers on Tuesday who chased each other all the way back here, and it wasn't illegal, because nobody could say where the edge was. They went through the *larder*. You go along the shore and see to the Ring Goats for me. The crabs come after whatever they drop, so do them as well. And bring me whatever's left of those rods, and I'll have the lad cut some new ends on.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Ring Goat",
+          "count": 6,
+          "zone": "holmgang"
+        },
+        {
+          "type": "kill",
+          "target": "Ringside Crab",
+          "count": 4,
+          "zone": "holmgang"
+        },
+        {
+          "type": "fetch",
+          "target": "hlmq_rod",
+          "count": 5
+        }
+      ],
+      "accept_text": "They'll back up before they come at you. That's when you want to be somewhere else.",
+      "turn_in_text": "That's hardly a rod at all, that's a toothpick. We'll make do.\n\nYou'll want to know what it's all about, I expect. I just do the food. Gellir's the one, he's out there in the square, and you'll hear him before you see him. He calls the rings.\n\nHe's not had his breakfast. I put it out, and he looked at it. I've been here for thirty years, and he's never left an egg.",
+      "next_quest_id": "hlm_how_its_done",
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Long-Bench's Handguards",
+          "slot": "hands",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11
+          },
+          "secondary_stats": {
+            "attack_power": 30,
+            "haste": 9
+          },
+          "armor_value": 321,
+          "required_level": 60,
+          "sell_price": 13686,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_gauntlets_32"
+        },
+        {
+          "name": "Long-Bench's Longbow",
+          "slot": "ranged",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 25
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16844,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_08",
+          "weapon_damage_min": 85,
+          "weapon_damage_max": 115,
+          "attack_speed": 2.7,
+          "block_value": 0
+        },
+        {
+          "name": "Long-Bench's Mantle",
+          "slot": "shoulder",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 29,
+            "spell_hit_rating": 12
+          },
+          "armor_value": 81,
+          "required_level": 60,
+          "sell_price": 16844,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_shoulder_02"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hlm_how_its_done",
+      "title": "Somebody's Got to Be Right",
+      "giver_npc_id": "hlm_caller",
+      "zone": "holmgang",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You're not from here, and you've got nothing on, so you're the very person. I need to say something out loud to somebody who won't row out about it. We've not got any courts. We've got no judges, and we've got no jails, and there's nobody in the whole of this country who's been cross for more than a week. It's because of this lake! I'm proud of it, and I'll tell anybody. When there's something that two people can't agree on, then they come here, and it's settled, and it *stays* settled. I've been saying who was right for thirty-one years. I say it, and it's so. And now I've got something that I can't say. I've been walking up and down since last night. There's a girl over there, by the pump, hitting a post, and I can't look at her. You go ahead and ask me. I'm better when I've been asked.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "how",
+            "loses",
+            "hrolf"
+          ]
+        }
+      ],
+      "accept_text": "I'll try to keep it down. I haven't really got a down.",
+      "turn_in_text": "That's the whole of it, and I feel worse.\n\nGo and talk to the girl. She's Thorolf's daughter. She was only little when it was done, and she'd got to grow up as a thief's girl, and nobody was ever unkind about it. That's what makes it hard. It was *settled*.\n\nShe'll be wanting somebody to hit. I'd let her, if I were you. It's the only way that she'll talk.",
+      "next_quest_id": "hlm_nine_times",
+      "requires_quests": [
+        "hlm_same_breakfast"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Ring-Caller's Cap",
+          "slot": "head",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11
+          },
+          "secondary_stats": {
+            "attack_power": 27,
+            "crit_chance_physical": 11
+          },
+          "armor_value": 163,
+          "required_level": 60,
+          "sell_price": 16844,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_helmet_53"
+        },
+        {
+          "name": "Ring-Caller's Pendant",
+          "slot": "neck",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 29
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12633,
+          "identity": "shadow_sturdy",
+          "icon_id": "gear_inv_jewelry_necklace_10"
+        },
+        {
+          "name": "Ring-Caller's Coif",
+          "slot": "head",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11
+          },
+          "secondary_stats": {
+            "attack_power": 28,
+            "hit_rating": 11
+          },
+          "armor_value": 261,
+          "required_level": 60,
+          "sell_price": 16844,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_helmet_10"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hlm_nine_times",
+      "title": "Nine Times",
+      "giver_npc_id": "hlm_daughter",
+      "zone": "holmgang",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Put your hands up. You're not going to? Well, stand there, then, and I'll talk while I do this. I was four. I remember his apron, he used to let me put my hands in the pocket. And then there was a day when everybody was very nice to us, and he wasn't there. If you lose then you leave the islands, and they don't tell you where. I started when I was seventeen. You can fight it again, if you're blood. If I win then he never did it, that's the law, and he can come home. So I've been out there every year. I've been beaten nine times, by a man who *cuts up my food* for me at the dinner after. And I'm better now! I'm really good. I had him on one knee last summer. This year I've got it, and he's not here, and I don't know what to do with my arms. Come out to the ring. There's a lot of Duel-Sworn out there warming up, and I want to see it done by somebody who doesn't do it like us. Put some of them down for me. I'll watch your feet.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Duel-Sworn",
+          "count": 8,
+          "zone": "holmgang"
+        }
+      ],
+      "accept_text": "Don't hold back. They'd be insulted.",
+      "turn_in_text": "You just hit them wherever they are! You don't wait for them to be ready. It's awful, and I want to see you do it again.\n\nI've been out in the boat this morning. I row, when I can't sleep. I was over by the big ring, and I looked down, and I could see the *bottom*. You never can, there's always a bit of green in it. It's gone like a window.\n\nThere are hundreds of swords down there. You let go of it when you've lost. So his'll be there. I've never seen it.\n\nI couldn't look, and I rowed home. Would you do it for me?",
+      "next_quest_id": "hlm_clear_enough",
+      "requires_quests": [
+        "hlm_how_its_done"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Thorolf's Girl's Sash",
+          "slot": "waist",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "holy_spell_power": 35
+          },
+          "armor_value": 66,
+          "required_level": 60,
+          "sell_price": 11580,
+          "identity": "holy",
+          "icon_id": "gear_inv_belt_07"
+        },
+        {
+          "name": "Thorolf's Girl's Helm",
+          "slot": "head",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 25,
+            "strength": 16
+          },
+          "secondary_stats": {
+            "parry_rating": 11
+          },
+          "armor_value": 392,
+          "required_level": 60,
+          "sell_price": 16844,
+          "identity": "warden",
+          "icon_id": "gear_inv_helmet_39"
+        },
+        {
+          "name": "Thorolf's Girl's Greaves",
+          "slot": "feet",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 28
+          },
+          "armor_value": 214,
+          "required_level": 60,
+          "sell_price": 13686,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_07"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hlm_clear_enough",
+      "title": "Clear Enough to See",
+      "giver_npc_id": "hlm_daughter",
+      "zone": "holmgang",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's a plain one, it's got a gray grip, and there's a T on the end of it with a line through. I've drawn it for you. I don't know if it's any good. I was four. You'll need to lie on your front. There's the walk that goes out over the middle, where it's deepest, and it's all glass down there, and there's sky under it, so don't look any farther than you've got to. Do it along the east side, and then the west. And then there's the bit just off the ring itself. That's where it'd be. They let go, and it slides. I just want to know that it's there, and I want to know what sort of state it's in. If there's nicks all down the one edge then he fought, and he fought hard, and he only lost. I could live with that. I've been living with it. But nobody's ever been able to tell me anything about it. They all say, 'It was very quick.'",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "holmgang",
+          "label": "Look down off the walk on the east side, on the west side, and by the Hazel Ring",
+          "spots": [
+            {
+              "x": 160,
+              "y": 74,
+              "text": "You lie down on the planks. The water's so clear that you put your hand out to check. There's a long way of nothing, and then there are swords, hundreds of them, all lying the same way like fish. And under them it's bright blue, and there's a cloud going by.\n\nYou hold on to the planks for a while. There's no gray grip.",
+              "r": 3
+            },
+            {
+              "x": 112,
+              "y": 80,
+              "text": "There's a bronze one, and there's one that's been snapped in half. There's a very small one, and it's got a ribbon on it. There's something moving about down there, and it's a light. Somebody's walking along with a lamp.\n\nHe stops, and he looks up, and he waves.",
+              "r": 3
+            },
+            {
+              "x": 80,
+              "y": 118,
+              "text": "It's down here, a bit off by itself. It's plain, and it's got a gray grip, and there's a T, with a line through.\n\nIt hasn't got any nicks in it. You can't tell if it's got any nicks. It's still in its sheath. There's a cord wound round and round the hilt, and it's been tied off, very neatly, in a bow.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "Take your hat off first. I've lost a good hat that way.",
+      "turn_in_text": "In its *sheath*?\n\n(She's stopped where she is. She's got one arm up, and she's forgotten about it.)\n\nThat's a peace-knot. You tie it when you go into somebody's house, so that they know you won't. It takes ages to undo, you've got to use your teeth.\n\nHe went out to the ring with a peace-knot on? He stood in there with *Hrolf*, and he couldn't have drawn it if he'd wanted to?\n\nYou've got to say what you're there for. It's the first thing that you do, you put your hand on the stone, and you say it. Somebody'll have heard him.",
+      "next_quest_id": "hlm_what_he_swore",
+      "requires_quests": [
+        "hlm_nine_times"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Clear-Water's Boots",
+          "slot": "feet",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 28
+          },
+          "armor_value": 133,
+          "required_level": 60,
+          "sell_price": 13686,
+          "identity": "agility",
+          "icon_id": "gear_inv_boots_plate_04"
+        },
+        {
+          "name": "Clear-Water's Sabatons",
+          "slot": "feet",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9
+          },
+          "secondary_stats": {
+            "attack_power": 24,
+            "hit_rating": 9
+          },
+          "armor_value": 321,
+          "required_level": 60,
+          "sell_price": 13686,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_boots_plate_04"
+        },
+        {
+          "name": "Clear-Water's Leggings",
+          "slot": "legs",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 16,
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 48
+          },
+          "armor_value": 96,
+          "required_level": 60,
+          "sell_price": 21055,
+          "identity": "void",
+          "icon_id": "gear_inv_pants_01"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hlm_what_he_swore",
+      "title": "Say It So That I Can Hear",
+      "giver_npc_id": "hlm_stone",
+      "zone": "holmgang",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I heard him. I hear all of them. I've never been asked. It's not my place to go round telling people what somebody said. But I'm an old woman, and it's a long time ago, and I'd want to have it right. It doesn't go away, you know. What you say on the stone goes down through it, and it stays there. There's steps round the back. I used to go down with a lamp and tidy up. I can't now. They've got so *loud*. It's all the ones who swore to something that wasn't so. 'If I'm lying may I drop down dead.' And they went home, and they had their dinner. All of that's got to go somewhere, and it's got together down there, and it's grown. It's an oath that nobody kept, nine hundred years of them, and it'd have the lamp out of my hand. You put it down, and the rest will hush up. Clear out some of that muttering while you're at it. And then stand by the wall, on the left. His was very quiet. You'll have to put your ear right up against it.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Oath That Nobody Kept",
+          "count": 1,
+          "zone": "what_was_sworn"
+        },
+        {
+          "type": "kill",
+          "target": "Something That Somebody Said",
+          "count": 6,
+          "zone": "what_was_sworn"
+        }
+      ],
+      "accept_text": "Don't promise it anything. It'll hold you to it.",
+      "turn_in_text": "You heard it, then. You say it back to me, and we'll see if it's the same.\n\n*'I swear that I'll not lift a hand to my friend, and that's all that I've got to say. I don't care about the silver.'*\n\nThat's it. That's what I've got. He'd got a cold.\n\nI thought at the time, 'You silly man. You've got to say something that you can *win*.'\n\nYou'd better take it to Gellir. He'll have to call it. It's sunset tomorrow, and there'll be every boat on the lake.",
+      "next_quest_id": "hlm_call_him_out",
+      "requires_quests": [
+        "hlm_clear_enough"
+      ],
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Stone-Keeper's Rifle",
+          "slot": "ranged",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "gun",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 22
+          },
+          "secondary_stats": {
+            "attack_power": 57,
+            "crit_chance_physical": 22
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 25960,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_weapon_rifle_02",
+          "weapon_damage_min": 239,
+          "weapon_damage_max": 323,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Stone-Keeper's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 26,
+            "intellect": 20
+          },
+          "secondary_stats": {
+            "healing_power": 113
+          },
+          "armor_value": 475,
+          "required_level": 60,
+          "sell_price": 25960,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_21"
+        },
+        {
+          "name": "Stone-Keeper's Cuffs",
+          "slot": "wrist",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 18
+          },
+          "secondary_stats": {
+            "spell_power": 71,
+            "crit_chance_spell": 28
+          },
+          "armor_value": 194,
+          "required_level": 60,
+          "sell_price": 16225,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_bracer_12"
+        }
+      ],
+      "gear_reward_gear_level": 78,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hlm_call_him_out",
+      "title": "Hrolf the Champion",
+      "giver_npc_id": "hlm_caller",
+      "zone": "holmgang",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "He never fought? He stood there, and he let him? I *called* that one. I said it. I stood on the block, and I said, 'Hrolf's right, and it's over.' I remember thinking what a nice short one it was. There's nothing in the law for it. If a man won't fight then he's lost, it's all there is. But I'll tell you what I can do. I can call Hrolf. I'll call him three times, tomorrow, at the Hazel Ring, with everybody there. If he doesn't come by the time that the sun's down then he's lost by default. She'll have won. Thorolf never took a penny, and he can come home, and it'll be the first time in forty years that the champion was wrong. You see what that'll do? There are people out there who've got their *houses* from him. They'll not like it. Some of them will be bringing their seconds, and it won't be to hold their coats. So she'll need one. She hasn't got one. She's always gone out there on her own.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "hlm_call_him_out",
+          "count": 1,
+          "label": "Stand second for Ynga at the Hazel Ring on midsummer's evening"
+        }
+      ],
+      "accept_text": "Stay inside the rods. If you step out then it's all for nothing.",
+      "turn_in_text": "You heard her. 'I don't want it like that.' She'd as good as won, and I'd got the breath in!\n\n(He sits down on the edge of the block. He's got his hand on his throat.)\n\nShe's right, though. I'd have said it, and it'd have been so, and everybody would've gone home and said that Hrolf was poorly. It wouldn't have been *true*. It'd only have been settled.\n\nI'm fifty-eight years old, and I never knew that there was a difference.\n\nThere's a man who'll know where Hrolf's gone. He's up at the camp, and he's holding his coat.",
+      "next_quest_id": "hlm_hold_his_coat",
+      "requires_quests": [
+        "hlm_what_he_swore"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Midsummer's Spaulders",
+          "slot": "shoulder",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "healing_power": 43
+          },
+          "armor_value": 261,
+          "required_level": 60,
+          "sell_price": 16844,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_23"
+        },
+        {
+          "name": "Midsummer's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 17,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 22,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 392,
+          "required_level": 60,
+          "sell_price": 16844,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_shoulder_18"
+        },
+        {
+          "name": "Midsummer's Band",
+          "slot": "ring",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 29
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12633,
+          "identity": "shadow_sturdy",
+          "icon_id": "gear_inv_jewelry_ring_13"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hlm_hold_his_coat",
+      "title": "Somebody to Hold His Coat",
+      "giver_npc_id": "hlm_camp",
+      "zone": "holmgang",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I'm not to say. He said that I wasn't to say. (He's got a big gray coat over his arm, and he's brushing it, and there's nothing on it.) Forty years. You get to know a man. I know what he has for his breakfast, and I know which knee it is. I've stood behind him four hundred and six times, and I've never seen him frightened, and I've never seen him pleased. They all cheer, and he goes and he sits in the boat. I say, 'That was a good one, Hrolf.' And he says, 'Was it?' You're supposed to look after them. That's all that a second's for. You're supposed to see when they've had enough, and throw the cloth in. I've had the cloth in my pocket for eleven years. I didn't know where to throw it. If you ask me, then I'll tell you. I never said that I wouldn't *answer*.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "fight",
+            "silver",
+            "where"
+          ]
+        }
+      ],
+      "accept_text": "Let me put this down first. I don't think that I can, I'll hold it.",
+      "turn_in_text": "I've said it, and the roof's still on.\n\nIt's the ladder in the middle, where the walk goes. You'll find that there's a door. They've got a whole hall down there, everybody who ever lost, and there's a lamp in the window every night. I've seen him looking at it.\n\nYou tell him that I've got his coat.",
+      "next_quest_id": "hlm_beat_him_properly",
+      "requires_quests": [
+        "hlm_call_him_out"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Coat-Holder's Robe",
+          "slot": "chest",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 19
+          },
+          "secondary_stats": {
+            "spell_power": 40,
+            "haste": 11
+          },
+          "armor_value": 96,
+          "required_level": 60,
+          "sell_price": 21055,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_chest_cloth_36"
+        },
+        {
+          "name": "Coat-Holder's Girdle",
+          "slot": "waist",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "nature_spell_power": 31,
+            "haste": 9
+          },
+          "armor_value": 214,
+          "required_level": 60,
+          "sell_price": 11580,
+          "identity": "storm",
+          "icon_id": "gear_inv_belt_32"
+        },
+        {
+          "name": "Coat-Holder's Belt",
+          "slot": "waist",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 28
+          },
+          "armor_value": 133,
+          "required_level": 60,
+          "sell_price": 11580,
+          "identity": "feral",
+          "icon_id": "gear_inv_belt_33"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hlm_beat_him_properly",
+      "title": "Somebody's Got to Beat Him Properly",
+      "giver_npc_id": "hlm_daughter",
+      "zone": "holmgang",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "He's *known* about it for eleven years. He's put me on my back nine times, and he's picked me up nine times, and he's been looking at me as if he'd got something in his throat, and I thought that it was because he was *sorry for me*. I ought to do it. I've trained my entire life for it. And I can't. I know what I'd do, I'd get him down, and I'd see his face, and I'd say, 'Are you all right?' I did it last year. It's how my father lost, isn't it? I've got it from him. So it can't be me. You go down there. There's the first of them all in the practice ring, the First Duelist, she's the one who started it, and she doesn't let anybody through to him who can't get past her. Then it's Hrolf. He's never lost, and he's going to try. He won't be able to help it. Don't you be nice about it. Don't you dare stop. You put him down flat, and then you tell him that he's allowed to have been wrong.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The First Duelist",
+          "count": 1,
+          "zone": "losers_hall"
+        },
+        {
+          "type": "kill_boss",
+          "target": "Hrolf, Who's Never Lost",
+          "count": 1,
+          "zone": "losers_hall"
+        }
+      ],
+      "accept_text": "I'll be at the top of the ladder. I'll be holding the top of it.",
+      "turn_in_text": "What did he do?\n\nHe *laughed*, lying there?\n\nHe was lying on his back on the glass, and he laughed until he'd got tears running into his ears, and he said, 'Thank you.' And then he said, 'I was wrong. Oh, I was wrong, I was so wrong.' He just kept on saying it. Like somebody who's been let have a drink of water.\n\n(She's wiping her nose on her glove.)\n\nAnd is there anybody down there who's tall? He'd be about sixty. He'd have an apron.\n\nThere's a man who does the *cooking*?",
+      "next_quest_id": "hlm_everybody_up",
+      "requires_quests": [
+        "hlm_hold_his_coat"
+      ],
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Never-Lost's Waistguard",
+          "slot": "waist",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 31,
+            "stamina": 17
+          },
+          "secondary_stats": {
+            "attack_power": 78
+          },
+          "armor_value": 933,
+          "required_level": 60,
+          "sell_price": 17848,
+          "identity": "strength",
+          "icon_id": "gear_inv_belt_15"
+        },
+        {
+          "name": "Never-Lost's Wand",
+          "slot": "ranged",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "wand",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 32
+          },
+          "secondary_stats": {
+            "spell_power": 73
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 25960,
+          "identity": "caster",
+          "icon_id": "gear_inv_wand_08",
+          "weapon_damage_min": 239,
+          "weapon_damage_max": 323,
+          "attack_speed": 2.1,
+          "block_value": 0
+        },
+        {
+          "name": "Never-Lost's Gloves",
+          "slot": "hands",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 37
+          },
+          "secondary_stats": {
+            "nature_spell_power": 100
+          },
+          "armor_value": 194,
+          "required_level": 60,
+          "sell_price": 21093,
+          "identity": "nature",
+          "icon_id": "gear_inv_gauntlets_26"
+        }
+      ],
+      "gear_reward_gear_level": 78,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hlm_everybody_up",
+      "title": "Everybody Up",
+      "giver_npc_id": "hlm_caller",
+      "zone": "holmgang",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've done it. I've been out on the block, and I've called it. I said, 'In the matter of Thorolf. He never took it. We got it wrong.' *We got it wrong!* I've got a voice that carries four miles, and there wasn't a sound. I'd never said that before. I didn't know if it'd come out. And then somebody at the back said, 'What about my gate?' And there was somebody else, and it was a well, and then there was a cow. So I've got four thousand to go through again. I'm going to be at it until I drop. And I thought that I'd mind! But there's two hundred people down there in the dark who all went away because I told them to. They can't have *all* been wrong. They're to come up, the lot of them. I've said so. Only it's a funny thing, the water's not happy. It's had all of those faces in it for a very long time. You'd better be there when they come over the top.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "hlm_everybody_up",
+          "count": 1,
+          "label": "Stand at the top of the ladder while the losers come up"
+        }
+      ],
+      "accept_text": "One at a time, and tell them to mind the third rung, because it's loose.",
+      "turn_in_text": "I'm no good at crying, I do it too loud. They had to ask me to go and stand on another island.\n\nDid you see his face? He'd still got the ladle!\n\nI did my first one over again this morning. It was a sheep. I said, 'Don't hit him. You tell me what happened, and then he'll tell me what happened.' They looked at me as if I'd gone off my head. It took *eleven minutes*. It turns out that there were two sheep.\n\nHrolf's holding the coats. He asked if he could. He says that it's the best seat there is.\n\nAnd she's still out there. She's got nobody to fight, and she's gone out in the boat with her father, and they've been gone for five hours. I can see them from here. They're not even rowing.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "hlm_beat_him_properly"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Top of the Ladder's Breeches",
+          "slot": "legs",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 16,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 39
+          },
+          "armor_value": 193,
+          "required_level": 60,
+          "sell_price": 21055,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_06"
+        },
+        {
+          "name": "Top of the Ladder's Cloak",
+          "slot": "back",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 29
+          },
+          "armor_value": 59,
+          "required_level": 60,
+          "sell_price": 11580,
+          "identity": "shadow_sturdy",
+          "icon_id": "gear_inv_misc_cape_18"
+        },
+        {
+          "name": "Top of the Ladder's Legguards",
+          "slot": "legs",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 17,
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "attack_power": 33
+          },
+          "armor_value": 309,
+          "required_level": 60,
+          "sell_price": 21055,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_pants_03"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hlm_she_moved_house",
+      "title": "She'd Moved House",
+      "giver_npc_id": "hlm_daughter",
+      "zone": "holmgang",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Have you got a minute? It's something that I can't do, because I don't want to leave him. I keep going round the door to see if he's still in there. It's my mother. We left here when I was six. She said that she couldn't go on being bowed to by people who thought that she'd been married to a thief. She went down to the coast, to Skarhavn, she's got a net shop on the quay. She's never said his name, not once, not in twenty years. She's kept his other apron. I found it when I was twelve, and I put it back. He's written to her. He's been writing it for three days. I'm not supposed to have looked, but it's only the one line. I'd send it with a carter, only I'd want to know how she looked. You've got to tell me how she looked. She'll be on the quay, by the big anchor. She'll be the one who's not talking to anybody.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "skarhavn",
+          "label": "Take Thorolf's letter to the quay in Skarhavn",
+          "spots": [
+            {
+              "x": 129,
+              "y": 86,
+              "text": "She's mending a net, on the quay, with her back to the wind. She's got a needle in her mouth. She looks at the envelope, and she looks at the writing, and she takes the needle out.\n\nShe opens it. She reads it. It can't take long, but she goes on looking at it.\n\n*It was down the back of the chest. I've been a very good cook. Can I come home?*\n\nShe folds it up, and she puts it down the front of her dress. She picks up the net, and she does another six knots, and they're all of them perfect.\n\n\"He'll want feeding up,\" she says. \"He never eats what he's cooked.\"\n\nThen she puts the net down, and she walks off along the quay, quite fast. She's left the shop open.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "I've not told him that I asked you. He thinks that it's gone with the fish.",
+      "turn_in_text": "She left the shop *open*?\n\nShe locks that shop to go to the well.\n\n(She's grinning all over her face. She's got a black eye, and there's a tooth gone at the side, and you've never seen anybody look so pleased.)\n\nShe'll be here by tomorrow night. I'd better tell him. I'd better hide that apron, he's worn it for twenty-two years, and it could stand up by itself.\n\nWhat do you *do*, when you've not got a fight on? I've never known. Do you just go home and sit down?",
+      "next_quest_id": null,
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Letter-Carrier's Hood",
+          "slot": "head",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 9,
+            "spirit": 7
+          },
+          "secondary_stats": {
+            "healing_power": 40
+          },
+          "armor_value": 81,
+          "required_level": 60,
+          "sell_price": 16844,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_helmet_17"
+        },
+        {
+          "name": "Letter-Carrier's Legplates",
+          "slot": "legs",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 24,
+            "strength": 10
+          },
+          "secondary_stats": {
+            "defense_rating": 18,
+            "dodge_rating": 11
+          },
+          "armor_value": 463,
+          "required_level": 60,
+          "sell_price": 21055,
+          "identity": "tank",
+          "icon_id": "gear_inv_pants_09"
+        },
+        {
+          "name": "Letter-Carrier's Wristguards",
+          "slot": "wrist",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 23,
+            "crit_chance_physical": 9
+          },
+          "armor_value": 214,
+          "required_level": 60,
+          "sell_price": 10528,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_bracer_09"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hlm_rematch",
+      "title": "Everybody Down There Was Robbed",
+      "giver_npc_id": "hlm_ring",
+      "zone": "holmgang",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You see that patch? No, you don't, because I've raked it. But I know where it was. It was just there, it was about as big as a plate. I'd watered the sand. You've got to, it blows. And I did it a bit late, and I missed a bit, and there was a girl called Brynja who'd got her man on his knees with her arm up. And her foot went. That was my fault. I've not told anybody. I was nineteen, and I was the lad, and I thought that they'd throw me in. She lost her mother's house. She went down the ladder, and I've been raking this ring for forty-four years as if you could rake it out. I'd like you to go and tell her that there was a wet patch. She'll want to fight you about it, so you'd best let her. And there's two old boys at the long table, Ivar and Ingvar. They both fell over at the same time, and that was before me, but I'd feel better if somebody'd bang their heads together.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Brynja, Who Was Winning",
+          "count": 1,
+          "zone": "losers_hall"
+        },
+        {
+          "type": "kill_boss",
+          "target": "Ivar and Ingvar, Who've Forgotten What It Was",
+          "count": 1,
+          "zone": "losers_hall"
+        }
+      ],
+      "accept_text": "Say it to her quick, before she's got her shield up.",
+      "turn_in_text": "She said *what*?\n\n'I *knew* it,' and that was all? Forty-four years, and she said, 'I knew it, I've drawn a line round it,' and she kissed you on both cheeks?\n\n(He's leaning on the rake. He's got his eyes shut.)\n\nAnd it was a horse. I'll be blowed. It really was about a horse.\n\nI don't think that I'll do the ring today. I think I'll leave it how it is. Look at that. You can see where everybody's been.",
+      "next_quest_id": null,
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Sand-Raker's Bracers",
+          "slot": "wrist",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 25
+          },
+          "secondary_stats": {
+            "attack_power": 67,
+            "hit_rating": 25
+          },
+          "armor_value": 389,
+          "required_level": 60,
+          "sell_price": 16225,
+          "identity": "assassin",
+          "icon_id": "gear_inv_bracer_04"
+        },
+        {
+          "name": "Sand-Raker's Vambraces",
+          "slot": "wrist",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 24
+          },
+          "secondary_stats": {
+            "healing_power": 89,
+            "mp5": 4
+          },
+          "armor_value": 933,
+          "required_level": 60,
+          "sell_price": 16225,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_bracer_16"
+        },
+        {
+          "name": "Sand-Raker's Slippers",
+          "slot": "feet",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 18
+          },
+          "secondary_stats": {
+            "spell_power": 70,
+            "spell_hit_rating": 28
+          },
+          "armor_value": 194,
+          "required_level": 60,
+          "sell_price": 21093,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_boots_fabric_01"
+        }
+      ],
+      "gear_reward_gear_level": 78,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hlm_coat_pegs",
+      "title": "Go and Sit Down",
+      "giver_npc_id": "hlm_think",
+      "zone": "holmgang",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You look as if you've been in and out of the water all day. Come and sit down. I'm not selling anything. They call it Second Thoughts. It was only a rock, and it was on the way. My aunt put a bench on it. She'd say that the tide was wrong, and they'd have to wait ten minutes, and there'd be the two of them stuck here on the one seat with nothing to look at but the water. You'd be amazed. It's about half of them who go home. I don't *do* anything. I pour the tea. There's one due out now, I can see him from here, he's rowing like a man with a stone in his shoe. The other fellow will be along behind. I want somebody to sit on the end, so that they've got to budge up. Have your tea, and look at the water, and don't you say a word to either of them. It's harder than fighting. I've had very big men go to pieces on this bench.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "holmgang",
+          "label": "Sit on the end of the bench, and have your tea",
+          "spots": [
+            {
+              "x": 182,
+              "y": 98,
+              "text": "You sit on the end. The first one gets out of his boat, and he says, \"I'm in a hurry,\" and Hervor says that the tide's wrong. He sits down, and his hands are shaking.\n\nThe second one comes. There's only the one place left. He looks at it for a long time, and then he sits in it, and all three of you look straight ahead.",
+              "r": 3
+            },
+            {
+              "x": 180,
+              "y": 102,
+              "text": "You drink your tea. Nobody's said anything. There's an otter out there on its back, with a stone on its chest, going *tock, tock, tock*.\n\n\"Mam used to do that,\" says the one on the left. \"With the eggs.\"\n\nIt's a while before the other one answers.\n\n\"She'd have clipped both our ears,\" he says.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "Budge up a bit, that's the way.",
+      "turn_in_text": "There you are. They've gone off in the one boat. They've left the other one! I'll have to put it with the rest, I've got thirty of them round the back.\n\nI don't tell Gellir how many it is. He'd only want to call it.\n\nYou're very good at that. You didn't fidget. You can come and sit here whenever you like, and you needn't have a quarrel on.",
+      "next_quest_id": null,
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Ten Minutes' Crossbow",
+          "slot": "ranged",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "crossbow",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16844,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_crossbow_04",
+          "weapon_damage_min": 85,
+          "weapon_damage_max": 115,
+          "attack_speed": 3.1,
+          "block_value": 0
+        },
+        {
+          "name": "Ten Minutes' Jerkin",
+          "slot": "chest",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "healing_power": 43,
+            "crit_chance_spell": 10
+          },
+          "armor_value": 193,
+          "required_level": 60,
+          "sell_price": 21055,
+          "identity": "mender",
+          "icon_id": "gear_inv_chest_leather_03"
+        },
+        {
+          "name": "Ten Minutes' Mantle",
+          "slot": "shoulder",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 16
+          },
+          "secondary_stats": {
+            "holy_spell_power": 43
+          },
+          "armor_value": 81,
+          "required_level": 60,
+          "sell_price": 16844,
+          "identity": "holy",
+          "icon_id": "gear_inv_shoulder_28"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hlm_whose_sheep",
+      "title": "It's a Matter of Principle",
+      "giver_npc_id": "hlm_pairs",
+      "zone": "holmgang",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "That's Audun, over there, on the end one, with the ears. He's been looking at me. It was my mother's sheep. It had a black foot. It got through the hedge into his field, and he said that it'd got *his* mark on. So we came out here, and he won, and it was his sheep. The next year I won, and it was mine. We've done it every spring for forty years, and it's nineteen all. He's got a bad back, and I've got this hip, so we hire. We've each of us got about a dozen seconds out there now, knocking lumps off one another, and I don't know why we've come to owe them so much. I can't pay it. I bet you that he can't. You go round and put a few of the Hired Seconds off the job, and get their tabs off them. And then see what's on that end ring, where we had the first one. I've got a feeling that I left something there.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hired Second",
+          "count": 7,
+          "zone": "holmgang"
+        },
+        {
+          "type": "fetch",
+          "target": "hlmq_tab",
+          "count": 5
+        },
+        {
+          "type": "steps",
+          "zone": "holmgang",
+          "label": "See what's on the first ring",
+          "spots": [
+            {
+              "x": 98,
+              "y": 177,
+              "text": "It's a little ring, and it's nearly grown over. There's a stone by the edge of it. You move some of the grass.\n\nIt's a grave, a small one. There's a sheep cut on it, not very well, and it's got a black foot. *BUTTERCUP,* it says. *A GOOD SHEEP.* It's forty years old.\n\nThere are two bunches of flowers on it. They're both of them fresh. They've been put as far away from each other as they'd go.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "Don't let him see that I'm sitting down.",
+      "turn_in_text": "I'd clean forgotten, but that's what it was.\n\nShe died that first winter. It was ever so cold. We neither of us had the heart to say. I mean, if there isn't a *sheep*, then there's no reason to come.\n\n(She's looking over at the end ring. He's got up. He's waving, very small, with just the one hand, as if it might be a mistake.)\n\nI've been a widow for eleven years. I look forward to it from about January.\n\nWell, I'm not going to go over *there*. But I dare say that he could bring his chair as far as the middle one. It's nobody's turn.",
+      "next_quest_id": null,
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Two-Fields' Hauberk",
+          "slot": "chest",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 14,
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "attack_power": 37
+          },
+          "armor_value": 309,
+          "required_level": 60,
+          "sell_price": 21055,
+          "identity": "earthen",
+          "icon_id": "gear_inv_chest_chain_10"
+        },
+        {
+          "name": "Two-Fields' Breastplate",
+          "slot": "chest",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 16
+          },
+          "secondary_stats": {
+            "attack_power": 43,
+            "haste": 13
+          },
+          "armor_value": 463,
+          "required_level": 60,
+          "sell_price": 21055,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_chest_plate10"
+        },
+        {
+          "name": "Two-Fields' Pendant",
+          "slot": "neck",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 26
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12633,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hlm_four_thousand_and_twelve",
+      "title": "There's One Missing",
+      "giver_npc_id": "hlm_camp",
+      "zone": "holmgang",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've got a job for you, if you can keep a secret. It's not a big one. It's only a bit embarrassing. There's a cellar at the back of the camp. It's where the old shields go, when they're split, and it's my evenings, I go up there and do the straps. There's four thousand and twelve. There's four thousand and *eleven*. There's a gap on the bottom row, and there are marks on the floor, and I've been finding things knocked over. I sat up with a lamp. It came round the end of the shelf at about two in the morning, on its own legs, and it looked at me. I didn't know what to say to it. I just said, 'You did very well,' and it went for me. And now there's every loose buckler in the place getting up and following it about. I don't blame it one bit! But I can't have it loose, there'll be somebody hurt. See if you can get it to lie down.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Shield That Got Up and Left",
+          "count": 1,
+          "zone": "shield_cellar"
+        },
+        {
+          "type": "kill",
+          "target": "Loose Buckler",
+          "count": 6,
+          "zone": "shield_cellar"
+        }
+      ],
+      "accept_text": "Don't try to pick it up by the strap. It hates that.",
+      "turn_in_text": "Is it back on its shelf? Which way up?\n\nI've been thinking about it. You put them on the wall, and you say, 'That was a good shield, it stopped eleven swords.' And nobody ever thinks that there were eleven *swords*.\n\nI've taken it off the bottom row. I've put it by the window. There's a view of the lake, and there's a bit of sun in the afternoon, and there's nobody at all behind it.",
+      "next_quest_id": null,
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Strap-Oiler's Sash",
+          "slot": "waist",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 32,
+            "stamina": 21
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 98
+          },
+          "armor_value": 194,
+          "required_level": 60,
+          "sell_price": 17848,
+          "identity": "void",
+          "icon_id": "gear_inv_belt_16"
+        },
+        {
+          "name": "Strap-Oiler's Gauntlets",
+          "slot": "hands",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 25
+          },
+          "secondary_stats": {
+            "attack_power": 67,
+            "hit_rating": 25
+          },
+          "armor_value": 622,
+          "required_level": 60,
+          "sell_price": 21093,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_gauntlets_01"
+        },
+        {
+          "name": "Strap-Oiler's Grips",
+          "slot": "hands",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 24
+          },
+          "secondary_stats": {
+            "attack_power": 65,
+            "crit_chance_physical": 24
+          },
+          "armor_value": 389,
+          "required_level": 60,
+          "sell_price": 21093,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_gauntlets_20"
+        }
+      ],
+      "gear_reward_gear_level": 78,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hlm_saw_that",
+      "title": "It Saw That",
+      "giver_npc_id": "hlm_ring",
+      "zone": "holmgang",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Don't move, there's a big bird behind you. Don't look round. It's got seven heads, and it's looking at your feet with four of them. We call it the Umpire. It turned up the year that I started, and it stood on the edge of the sand, and it *watched*. If somebody put a foot out then it'd give a sort of a honk. It was right as well! We got quite fond of it. We'd hang things on it, there's a lamp, and there's somebody's watch. And then I think that it started to mind. You'd be raking, and it'd honk at you. It honked at Hrolf. It's given two people a peck this week for *talking*. And yesterday it sent somebody off, and I mean that it picked him up, and he came down on another island. There's nobody who can do anything right for it any longer. I know just how it feels, but it can't go on.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Umpire",
+          "count": 1,
+          "zone": "holmgang"
+        }
+      ],
+      "accept_text": "It'll look at you from both sides. Pick one, and stick to it.",
+      "turn_in_text": "It's gone up on the rocks. It's got all of its heads under its wing. Poor old thing.\n\nI took it some fish. I sat with it. I said, 'It's all right. You can just *watch*, you know. You don't have to say.'\n\nIt had one eye open. It looked at my shoelace. I could see that it wanted to.\n\nIt didn't, though.",
+      "next_quest_id": null,
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Umpire's Handguards",
+          "slot": "hands",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 57,
+            "strength": 36
+          },
+          "secondary_stats": {
+            "parry_rating": 26
+          },
+          "armor_value": 933,
+          "required_level": 60,
+          "sell_price": 21093,
+          "identity": "warden",
+          "icon_id": "gear_inv_gauntlets_01"
+        },
+        {
+          "name": "Umpire's Wand",
+          "slot": "ranged",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "wand",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 41
+          },
+          "secondary_stats": {
+            "spell_power": 52,
+            "crit_chance_spell": 14
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 25960,
+          "identity": "fire",
+          "icon_id": "gear_inv_wand_09",
+          "weapon_damage_min": 239,
+          "weapon_damage_max": 323,
+          "attack_speed": 2.0,
+          "block_value": 0
+        },
+        {
+          "name": "Umpire's Leggings",
+          "slot": "legs",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 27
+          },
+          "secondary_stats": {
+            "spell_power": 102,
+            "crit_chance_spell": 41
+          },
+          "armor_value": 281,
+          "required_level": 60,
+          "sell_price": 32450,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_pants_01"
+        }
+      ],
+      "gear_reward_gear_level": 78,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hlm_four_hundred_and_none",
+      "title": "Four Hundred and None",
+      "giver_npc_id": "hlm_orc",
+      "zone": "holmgang",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You there, you've got a good arm. Come here, and I'll tell you a shameful thing, and if you laugh then I'll break your jaw. I've fought in three wars. I've fought a demon. I came here, and I challenged every Duel-Sworn who'd stand still, and I've won thirty and I've lost six, and it's been the best year of my life. And there's a *goat*. It lives up by the camp. It's red, and it's got horns like a gate. It's never lost. They keep a tally on a post, and it's four hundred to nothing. I thought that they were joking with me! I went up there with my shirt off. I'm not going to tell you what happened. It didn't even *look* at me after, it looked at the crowd. I can't go home, not with that. I can't face my ancestors. If somebody else has done it, then it'll only be a goat that can be beaten, and I can live with having been beaten by one of those.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Undefeated Goat",
+          "count": 1,
+          "zone": "holmgang"
+        },
+        {
+          "type": "kill",
+          "target": "Duel-Sworn",
+          "count": 5,
+          "zone": "holmgang"
+        }
+      ],
+      "accept_text": "It backs up first. Don't be flattered. It's only getting a run at you.",
+      "turn_in_text": "So did it look at you? It looked right *at* you?\n\nThen I'm glad of it. It ought to have somebody. It's a bad thing to be the best, there's nobody to talk to.\n\nI went up there last night. I took it a turnip. We sat on the hill, and it leaned on me a bit, and it weighs as much as a house.\n\nI've changed the post. It says 'Four hundred and one,' and it says 'One.' I think that it's sleeping better.",
+      "next_quest_id": null,
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Red-Hand's Cap",
+          "slot": "head",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 37,
+            "stamina": 21
+          },
+          "secondary_stats": {
+            "attack_power": 96
+          },
+          "armor_value": 475,
+          "required_level": 60,
+          "sell_price": 25960,
+          "identity": "agility",
+          "icon_id": "gear_inv_helmet_51"
+        },
+        {
+          "name": "Red-Hand's Band",
+          "slot": "ring",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 32
+          },
+          "secondary_stats": {
+            "spell_power": 73
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 19470,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_ring_13"
+        },
+        {
+          "name": "Red-Hand's Coif",
+          "slot": "head",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 32,
+            "intellect": 27
+          },
+          "secondary_stats": {
+            "attack_power": 96
+          },
+          "armor_value": 760,
+          "required_level": 60,
+          "sell_price": 25960,
+          "identity": "hunter",
+          "icon_id": "gear_inv_helmet_50"
+        }
+      ],
+      "gear_reward_gear_level": 78,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hlm_the_one_idea",
+      "title": "They've Only Got the One Idea",
+      "giver_npc_id": "hlm_reeds",
+      "zone": "holmgang",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Would you mind getting down a bit? It isn't that I'm hiding. I'm just not where anybody'd look. It's a shoal of fish. I know how it sounds. There's about ten thousand of them, and they come up out of the water in the evening, and they go round over the reeds, all together, like smoke. It was the loveliest thing. I used to bring my lunch. But they've only got the one idea between them, and they've been over there by the rings, looking on, and I think that they've got hold of the wrong one. They all go left, and they all go right, and then they all go at *somebody*. I've had them take my hat off. I'm not going to fight ten thousand fish! I've got to my age without hitting anyone, and I'm not going to begin with something that hasn't got a chin. But it's my reeds that they're doing it in, and I've nowhere else to go.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Shoal With the One Idea",
+          "count": 1,
+          "zone": "holmgang"
+        }
+      ],
+      "accept_text": "Let them go left. It's when they've gone right that you want to duck.",
+      "turn_in_text": "They've come apart? They're all just *fish*?\n\nI can see them. There's one going over there, and there's one going the other way, and there's one that's stopped to look at a stone. They've got no idea at all, any of them. Isn't that nice?\n\nI've been thinking, though. I've always said that I don't like fighting, and I thought that it meant I was good. You did that for me. I just asked somebody else to.\n\nI'm going to have to think about that one. I'll do it while I'm cutting.",
+      "next_quest_id": null,
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Reed-Cutter's Cuffs",
+          "slot": "wrist",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 37
+          },
+          "secondary_stats": {
+            "spell_power": 83
+          },
+          "armor_value": 194,
+          "required_level": 60,
+          "sell_price": 16225,
+          "identity": "caster",
+          "icon_id": "gear_inv_bracer_08"
+        },
+        {
+          "name": "Reed-Cutter's Helm",
+          "slot": "head",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 30
+          },
+          "secondary_stats": {
+            "attack_power": 83,
+            "hit_rating": 30
+          },
+          "armor_value": 1141,
+          "required_level": 60,
+          "sell_price": 25960,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_helmet_38"
+        },
+        {
+          "name": "Reed-Cutter's Greaves",
+          "slot": "feet",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 24
+          },
+          "secondary_stats": {
+            "healing_power": 89,
+            "mp5": 4
+          },
+          "armor_value": 622,
+          "required_level": 60,
+          "sell_price": 21093,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_boots_fabric_01"
+        }
+      ],
+      "gear_reward_gear_level": 78,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hlm_with_this_ring",
+      "title": "With This Ring",
+      "giver_npc_id": "hlm_reeds",
+      "zone": "holmgang",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You see her? She's the one on her back. She's got a flat stone, and she's got a mussel, and look, she's washing her *hands*. I've got nothing against an otter. I'd sooner have them than most people. But they've started going right down to the bottom, now that it's so clear, and they've been bringing things up. It's rings, mostly. When a man goes out to the big ring, and he doesn't think that he'll be coming back in, then he'll take off his wedding band, and he drops it over the side. He'll not have somebody else pull it off him. There must be hundreds of them. And the otters like the shine. They keep them under their arms. I had a woman come down here last week, she's ninety, and she saw one of them go by with her husband's on its toe. She didn't say anything, she only asked me if I'd a chair. They'll bite you if you ask for it. They'll bite you if you don't. Get me back what you can.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Silver Otter",
+          "count": 7,
+          "zone": "holmgang"
+        },
+        {
+          "type": "fetch",
+          "target": "hlmq_ring",
+          "count": 5
+        }
+      ],
+      "accept_text": "It's under the left arm. It's nearly always the left.",
+      "turn_in_text": "That's five, and there's writing inside this one. *Home by dark.*\n\nI'll put them on a string, on the end of the jetty, where people can come and look and nobody has to ask. I've found that's the way to do it.\n\nShe came back, the old lady. It's the one with the dent. She put it on over her own, and it was much too big, and she had to hold her hand shut to keep it there.\n\nShe went all the way home like that. I watched her. She didn't open it once.",
+      "next_quest_id": null,
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Otter-Watcher's Boots",
+          "slot": "feet",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 33
+          },
+          "armor_value": 133,
+          "required_level": 60,
+          "sell_price": 13686,
+          "identity": "healer",
+          "icon_id": "gear_inv_boots_05"
+        },
+        {
+          "name": "Otter-Watcher's Sabatons",
+          "slot": "feet",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 10,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 23,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 321,
+          "required_level": 60,
+          "sell_price": 13686,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_boots_plate_01"
+        },
+        {
+          "name": "Otter-Watcher's Robe",
+          "slot": "chest",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 19
+          },
+          "secondary_stats": {
+            "nature_spell_power": 51
+          },
+          "armor_value": 96,
+          "required_level": 60,
+          "sell_price": 21055,
+          "identity": "nature",
+          "icon_id": "gear_inv_shirt_green_01"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hlm_even_edge",
+      "title": "It's Got to Be Even",
+      "giver_npc_id": "hlm_smith",
+      "zone": "holmgang",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's this one that I can't look at. He's in the red, and he's against a fellow in the blue, and the fellow in the blue's got a plume, and he hasn't. You'll say that it's only a bit of horsehair, and it *isn't*. You're standing there in the ring, and there's four hundred people looking at you, and the other man's got a foot and a half of feathers on his head and you've got a hole. He'll lose, I've seen it happen. I do both of the swords the same, I count the strokes, I weigh them. I'd lie awake if I didn't. And then a great big eagle comes down off the crags, and it has the plume off one of them, and it doesn't have it off the other one. It's for the nests. There's no malice in it. But I can't be doing with it. You go and thin those eagles out, and fetch me back as many plumes as you can find, and I'll give everybody one, or I'll give nobody one. I don't mind which.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Lake Eagle",
+          "count": 6,
+          "zone": "holmgang"
+        },
+        {
+          "type": "fetch",
+          "target": "hlmq_plume",
+          "count": 5
+        }
+      ],
+      "accept_text": "They come out of the sun, so don't look up until it's too late for them.",
+      "turn_in_text": "There's five, that'll do it, and I've got three in the drawer.\n\n(She's got them lined up on the anvil. She's trimming the ends with a pair of shears, and she's got a ruler.)\n\nI'll tell you what's been keeping me up. It's not the plumes. I've sharpened two swords a day for twenty-six years, and I've made sure that they were exactly as good as each other. And there's always been one of them who was *bigger*.\n\nI can't do anything about that with a whetstone.",
+      "next_quest_id": null,
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Even-Edge's Longbow",
+          "slot": "ranged",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 25
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16844,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_bow_07",
+          "weapon_damage_min": 85,
+          "weapon_damage_max": 115,
+          "attack_speed": 2.7,
+          "block_value": 0
+        },
+        {
+          "name": "Even-Edge's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 12,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 34
+          },
+          "armor_value": 163,
+          "required_level": 60,
+          "sell_price": 16844,
+          "identity": "feral",
+          "icon_id": "gear_inv_shoulder_26"
+        },
+        {
+          "name": "Even-Edge's Gloves",
+          "slot": "hands",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 7,
+            "spirit": 6
+          },
+          "secondary_stats": {
+            "healing_power": 33
+          },
+          "armor_value": 66,
+          "required_level": 60,
+          "sell_price": 13686,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_gauntlets_20"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hlm_fog_of_it",
+      "title": "The Fog Comes In on the Liar's Side",
+      "giver_npc_id": "hlm_human",
+      "zone": "holmgang",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Might I ask you something, in confidence? I've been keeping a table. It's a sort of a chart. I'm not supposed to have a chart. I sat through three hundred of these, and I wrote down who won, and which side he stood, and what the weather was. It's a habit. And I noticed that when there's a mist, it's nearly always the one who's lying who wins it. So I went out in a boat, and I had a look. It isn't weather! It's got paws. It comes up out of the deep part, and it goes round behind one of them, and it's always the honest one, and I think that it's because he's the one who isn't expecting it. I've told Gellir. He said, 'Then it's a very fair mist, it could've been anybody.' You see what I'm up against. I'd like you to see to some of it. And I'd like it in a bottle, if you wouldn't mind, a few of them. I'm going to put them on a table in front of him, and I'm going to take the corks out.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Mist Off the Lake",
+          "count": 7,
+          "zone": "holmgang"
+        },
+        {
+          "type": "fetch",
+          "target": "hlmq_mist",
+          "count": 4
+        }
+      ],
+      "accept_text": "If you can't see your feet, then it's behind you.",
+      "turn_in_text": "Oh, very nice. That's Exhibit A, and Exhibit B, and so on.\n\nHe's asked me to help him, you know, with the four thousand. He came to my room. He filled the doorway. He said, 'That thing that you do, where they both say their piece. How do you get them to do it one at a *time*?'\n\nI've shown him how to bang a hammer on a table. It went straight through the table. We're getting a bigger one.\n\nI was struck off at home. I expect that you'd guessed. I'd let a guilty man go because he'd cried. I've never been able to work out if I'd do it again.",
+      "next_quest_id": null,
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Counselor's Spaulders",
+          "slot": "shoulder",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 18
+          },
+          "secondary_stats": {
+            "nature_spell_power": 38,
+            "haste": 11
+          },
+          "armor_value": 261,
+          "required_level": 60,
+          "sell_price": 16844,
+          "identity": "storm",
+          "icon_id": "gear_inv_shoulder_21"
+        },
+        {
+          "name": "Counselor's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 34
+          },
+          "armor_value": 392,
+          "required_level": 60,
+          "sell_price": 16844,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_10"
+        },
+        {
+          "name": "Counselor's Cloak",
+          "slot": "back",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 26
+          },
+          "armor_value": 59,
+          "required_level": 60,
+          "sell_price": 11580,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_16"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hlm_looks_back",
+      "title": "He Keeps on Looking at Me",
+      "giver_npc_id": "hlm_nobody",
+      "zone": "holmgang",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Don't tread on that. It's only a circle, I'll rub it out. You're the first who's been over here since the spring. I don't get a lot of company. I'd got used to it. But there's somebody in the water. It's my reflection, or it's somebody's reflection. I go down to wash, and he's there, he's about my age, and I'd put my hand up, and he'd put his hand up. That's all right, that's what they're supposed to do. Only the lake's gone like glass, and he's got clearer, and he's started doing it *first*. He put his hand up this morning, and I hadn't. And he's got both of his arms. I mean that they're both straight. This one of mine never set right. He's the one who won, d'you see? There's one down there for everybody who ever lost, and they've all got their chins up. There were half a dozen of them out on the walk last night. I'd take it as a kindness if you'd make some of them go home. I don't want to have to look at him any longer.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Somebody's Reflection",
+          "count": 8,
+          "zone": "holmgang"
+        }
+      ],
+      "accept_text": "They'll do whatever you do. So do something stupid.",
+      "turn_in_text": "I went down and I had a look. He's back to normal. He's got my arm.\n\nI don't know what I'd expected. I thought that he'd look happier, the one who won. He'd got the same coat on. He looked as if he'd got nobody to talk to.\n\nI'll tell you what the fight was about, if you want. I've never told anybody how it goes. You'd have to sit on the log. It's a short log.",
+      "next_quest_id": "hlm_heavier_than_it_looks",
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Nobody's Hood",
+          "slot": "head",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 29,
+            "spell_hit_rating": 12
+          },
+          "armor_value": 81,
+          "required_level": 60,
+          "sell_price": 16844,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_helmet_01"
+        },
+        {
+          "name": "Nobody's Girdle",
+          "slot": "waist",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 12,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 23
+          },
+          "armor_value": 214,
+          "required_level": 60,
+          "sell_price": 11580,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_belt_28"
+        },
+        {
+          "name": "Nobody's Belt",
+          "slot": "waist",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 28
+          },
+          "armor_value": 133,
+          "required_level": 60,
+          "sell_price": 11580,
+          "identity": "strength",
+          "icon_id": "gear_inv_belt_17"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hlm_heavier_than_it_looks",
+      "title": "It Was Only Something That I Said",
+      "giver_npc_id": "hlm_nobody",
+      "zone": "holmgang",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Is there room? I'll move the stick. I've never had anybody on that end. It was at a dinner. I wasn't trying to start anything. You'll know what it's like when everybody's saying the same thing, and they're all laughing, and you've had a bit to drink, and you just say what you've been thinking. And there's a gap. I can still hear it. I've had thirty-four years to come up with something funny that I could've said instead. I've got a very good one now. But that's done with, and I lost, so what I said isn't so. That's how it works. I've got to believe that, or what did I break my arm for? You ask me about it, though. I'd like to hear how it sounds with somebody else asking. I'll try and not do both of the voices.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "sworn",
+            "see",
+            "wrong"
+          ]
+        }
+      ],
+      "accept_text": "There's a cushion, if you want it. I've only got the one, so I'll sit on the log.",
+      "turn_in_text": "You didn't say that I was wrong.\n\nYou didn't say that I was right, either. You just sat there. I could've gone on till it got dark.\n\nGellir's sent a boat round. He's doing them all again, he says, four thousand of them, and do I want mine heard? I've got to stand up in front of everybody, and say it.\n\n(He's looking down over the edge. It's noon, and there's no shine on it. There's a long gray line in the blue, a very long way down, and it's as tight as a string.)\n\nI think that I will. I might need somebody to hold my coat.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "hlm_looks_back"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Old Argument's Waistguard",
+          "slot": "waist",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 19,
+            "strength": 7
+          },
+          "secondary_stats": {
+            "defense_rating": 15
+          },
+          "armor_value": 321,
+          "required_level": 60,
+          "sell_price": 11580,
+          "identity": "tank",
+          "icon_id": "gear_inv_belt_15"
+        },
+        {
+          "name": "Old Argument's Staff",
+          "slot": "main_hand",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 32
+          },
+          "secondary_stats": {
+            "spell_power": 74
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 26319,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_04",
+          "weapon_damage_min": 55,
+          "weapon_damage_max": 74,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Old Argument's Slippers",
+          "slot": "feet",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "holy_spell_power": 35
+          },
+          "armor_value": 66,
+          "required_level": 60,
+          "sell_price": 13686,
+          "identity": "holy",
+          "icon_id": "gear_inv_boots_03"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}

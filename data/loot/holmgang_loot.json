@@ -1,0 +1,824 @@
+{
+  "_notes": "Holmgang's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/holmgang_data.py.",
+  "The Umpire": [
+    {
+      "name": "Whistle That Stops a War",
+      "slot": "neck",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 24,
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "spell_power": 60,
+        "spell_hit_rating": 16
+      },
+      "stat_template": "str_int_hybrid",
+      "item_id": "hlm_whistle_that_stops_a_war"
+    },
+    {
+      "name": "Fourteen-Eyed Hood",
+      "slot": "head",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 49,
+        "stamina": 49
+      },
+      "secondary_stats": {
+        "spell_power": 64
+      },
+      "armor_type": "cloth",
+      "armor_value": 252,
+      "stat_template": "int_caster",
+      "item_id": "hlm_fourteen_eyed_hood"
+    },
+    {
+      "name": "Long-Neck Glaive",
+      "slot": "two_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 85,
+        "intellect": 85
+      },
+      "secondary_stats": {
+        "attack_power": 153,
+        "crit_chance_physical": 46
+      },
+      "weapon_damage_min": 402,
+      "weapon_damage_max": 543,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "hlm_long_neck_glaive"
+    },
+    {
+      "name": "Gray-Feather Mantle",
+      "slot": "shoulder",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 117,
+        "mp5": 10
+      },
+      "armor_type": "cloth",
+      "armor_value": 252,
+      "stat_template": "spi_healer",
+      "item_id": "hlm_gray_feather_mantle"
+    }
+  ],
+  "The Undefeated Goat": [
+    {
+      "name": "Champion's Goat-Bell",
+      "slot": "neck",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 20,
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "healing_power": 88
+      },
+      "stat_template": "spi_healer",
+      "item_id": "hlm_champions_goat_bell",
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Four-Hundred-Win Greaves",
+      "slot": "legs",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 57,
+        "stamina": 73
+      },
+      "secondary_stats": {
+        "defense_rating": 43
+      },
+      "armor_type": "plate",
+      "armor_value": 1429,
+      "stat_template": "str_physical",
+      "item_id": "hlm_four_hundred_win_greaves"
+    },
+    {
+      "name": "Curled Horn of No Defeats",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "agility": 44,
+        "intellect": 44
+      },
+      "secondary_stats": {
+        "attack_power": 75
+      },
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "hlm_curled_horn_of_no_defeats"
+    },
+    {
+      "name": "Belt He Ate Half Of",
+      "slot": "waist",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 36,
+        "intellect": 36
+      },
+      "secondary_stats": {
+        "attack_power": 62
+      },
+      "armor_type": "mail",
+      "armor_value": 659,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "hlm_belt_he_ate_half_of"
+    }
+  ],
+  "The Shoal With the One Idea": [
+    {
+      "name": "Ten Thousand Small Scales",
+      "slot": "chest",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 51,
+        "intellect": 51
+      },
+      "secondary_stats": {
+        "attack_power": 92,
+        "haste": 29
+      },
+      "armor_type": "mail",
+      "armor_value": 953,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "hlm_ten_thousand_small_scales"
+    },
+    {
+      "name": "Ring That Turns With the Others",
+      "slot": "ring",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 43
+      },
+      "secondary_stats": {
+        "spell_power": 55,
+        "crit_chance_spell": 15
+      },
+      "stat_template": "int_caster",
+      "item_id": "hlm_ring_that_turns_with_the_others"
+    },
+    {
+      "name": "Glassfin Wand",
+      "slot": "ranged",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 24,
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "spell_power": 59,
+        "crit_chance_spell": 17
+      },
+      "weapon_damage_min": 253,
+      "weapon_damage_max": 342,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "hlm_glassfin_wand"
+    },
+    {
+      "name": "Slippers That All Go Left",
+      "slot": "feet",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 30,
+        "spirit": 30
+      },
+      "secondary_stats": {
+        "healing_power": 80
+      },
+      "armor_type": "cloth",
+      "armor_value": 206,
+      "stat_template": "spi_healer",
+      "item_id": "hlm_slippers_that_all_go_left"
+    }
+  ],
+  "Brynja, Who Was Winning": [
+    {
+      "name": "Shield That Nearly Had Him",
+      "slot": "off_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 68
+      },
+      "armor_value": 1851,
+      "block_value": 216,
+      "stat_template": "str_physical",
+      "item_id": "hlm_shield_that_nearly_had_him",
+      "secondary_stats": {
+        "defense_rating": 37,
+        "parry_rating": 22
+      }
+    },
+    {
+      "name": "Brynja's Best Ax, She'll Tell You",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 47,
+        "stamina": 63
+      },
+      "secondary_stats": {
+        "defense_rating": 37
+      },
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "hlm_brynjas_best_ax,_shell_tell_you"
+    },
+    {
+      "name": "Boots She Slipped In",
+      "slot": "feet",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 51,
+        "stamina": 51
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 412,
+      "stat_template": "agi_physical",
+      "item_id": "hlm_boots_she_slipped_in"
+    },
+    {
+      "name": "Rematch Bracers",
+      "slot": "wrist",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "healing_power": 92,
+        "mp5": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 989,
+      "stat_template": "spi_healer",
+      "item_id": "hlm_rematch_bracers",
+      "identity": "plate_healer",
+      "spread_role": "heal"
+    }
+  ],
+  "Every Sword That Was Ever Dropped": [
+    {
+      "name": "The Straightest of Them",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 37,
+        "stamina": 50
+      },
+      "secondary_stats": {
+        "defense_rating": 47,
+        "dodge_rating": 28
+      },
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "hlm_the_straightest_of_them"
+    },
+    {
+      "name": "The Longest of Them",
+      "slot": "two_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_2h",
+      "primary_stats": {
+        "strength": 83,
+        "stamina": 111
+      },
+      "secondary_stats": {
+        "defense_rating": 105,
+        "dodge_rating": 63
+      },
+      "weapon_damage_min": 402,
+      "weapon_damage_max": 543,
+      "attack_speed": 3.4,
+      "stat_template": "str_physical",
+      "item_id": "hlm_the_longest_of_them"
+    },
+    {
+      "name": "The Smallest of Them",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 38,
+        "agility": 38
+      },
+      "secondary_stats": {
+        "attack_power": 68,
+        "crit_chance_physical": 21
+      },
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "hlm_the_smallest_of_them"
+    },
+    {
+      "name": "Band Made of the Bits",
+      "slot": "ring",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 46,
+        "stamina": 46
+      },
+      "secondary_stats": {},
+      "stat_template": "str_int_hybrid",
+      "item_id": "hlm_band_made_of_the_bits"
+    }
+  ],
+  "Ivar and Ingvar, Who've Forgotten What It Was": [
+    {
+      "name": "Ivar's Half of the Truce",
+      "slot": "hands",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 62
+      },
+      "secondary_stats": {
+        "defense_rating": 33,
+        "dodge_rating": 20
+      },
+      "armor_type": "plate",
+      "armor_value": 989,
+      "stat_template": "str_physical",
+      "item_id": "hlm_ivars_half_of_the_truce"
+    },
+    {
+      "name": "Ingvar's Half of the Truce",
+      "slot": "hands",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 51,
+        "agility": 51
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 412,
+      "stat_template": "agi_physical",
+      "item_id": "hlm_ingvars_half_of_the_truce"
+    },
+    {
+      "name": "Bridle From Whatever It Was",
+      "slot": "waist",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 31,
+        "intellect": 31
+      },
+      "secondary_stats": {
+        "attack_power": 56,
+        "crit_chance_physical": 17
+      },
+      "armor_type": "mail",
+      "armor_value": 659,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "hlm_bridle_from_whatever_it_was"
+    },
+    {
+      "name": "Cloak They Take Turns With",
+      "slot": "back",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 85,
+        "mp5": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 183,
+      "stat_template": "spi_healer",
+      "item_id": "hlm_cloak_they_take_turns_with"
+    }
+  ],
+  "The First Duelist": [
+    {
+      "name": "Coat From Before the Rules",
+      "slot": "chest",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 74,
+        "agility": 74
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 595,
+      "stat_template": "agi_physical",
+      "item_id": "hlm_coat_from_before_the_rules"
+    },
+    {
+      "name": "Hazel Rod of the First Ring",
+      "slot": "two_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 78,
+        "spirit": 78
+      },
+      "secondary_stats": {
+        "healing_power": 225,
+        "haste": 53
+      },
+      "weapon_damage_min": 163,
+      "weapon_damage_max": 221,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "hlm_hazel_rod_of_the_first_ring"
+    },
+    {
+      "name": "Helm Without a Mark on It",
+      "slot": "head",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 76
+      },
+      "secondary_stats": {
+        "defense_rating": 41,
+        "dodge_rating": 24
+      },
+      "armor_type": "plate",
+      "armor_value": 1209,
+      "stat_template": "str_physical",
+      "item_id": "hlm_helm_without_a_mark_on_it"
+    },
+    {
+      "name": "First Blood in a Small Glass Bead",
+      "slot": "neck",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 36,
+        "stamina": 36
+      },
+      "secondary_stats": {
+        "spell_power": 47
+      },
+      "stat_template": "int_caster",
+      "item_id": "hlm_first_blood_in_a_small_glass_bead"
+    }
+  ],
+  "Hrolf, Who's Never Lost": [
+    {
+      "name": "Hrolf's Everyday Hammer",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 39,
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 37,
+        "hit_rating": 25
+      },
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "hlm_hrolfs_everyday_hammer"
+    },
+    {
+      "name": "Mantle of Forty Midsummers",
+      "slot": "shoulder",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 47,
+        "stamina": 63
+      },
+      "secondary_stats": {
+        "defense_rating": 37
+      },
+      "armor_type": "plate",
+      "armor_value": 1209,
+      "stat_template": "str_physical",
+      "item_id": "hlm_mantle_of_forty_midsummers"
+    },
+    {
+      "name": "Robe He Never Got to Wear Out",
+      "slot": "chest",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 46
+      },
+      "secondary_stats": {
+        "spell_power": 112,
+        "crit_chance_spell": 30
+      },
+      "armor_type": "cloth",
+      "armor_value": 297,
+      "stat_template": "int_caster",
+      "item_id": "hlm_robe_he_never_got_to_wear_out"
+    },
+    {
+      "name": "Peace-Strings, Untied",
+      "slot": "off_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 74,
+        "mp5": 6
+      },
+      "stat_template": "spi_healer",
+      "item_id": "hlm_peace_strings,_untied"
+    }
+  ],
+  "The Lake, Coming Back In": [
+    {
+      "name": "Hauberk Up to the Neck",
+      "slot": "chest",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 45,
+        "intellect": 45
+      },
+      "secondary_stats": {
+        "attack_power": 81,
+        "crit_chance_physical": 24
+      },
+      "armor_type": "mail",
+      "armor_value": 953,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "hlm_hauberk_up_to_the_neck"
+    },
+    {
+      "name": "Wading Leggings",
+      "slot": "legs",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 74,
+        "stamina": 74
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 595,
+      "stat_template": "agi_physical",
+      "item_id": "hlm_wading_leggings"
+    },
+    {
+      "name": "Bottle of the Clearest Water There Is",
+      "slot": "off_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 16,
+        "spirit": 16
+      },
+      "secondary_stats": {
+        "healing_power": 42
+      },
+      "stat_template": "spi_healer",
+      "item_id": "hlm_bottle_of_the_clearest_water_there_is"
+    },
+    {
+      "name": "Undertow Greathammer",
+      "slot": "two_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 83,
+        "stamina": 111
+      },
+      "secondary_stats": {
+        "defense_rating": 105,
+        "dodge_rating": 63
+      },
+      "weapon_damage_min": 402,
+      "weapon_damage_max": 543,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "hlm_undertow_greathammer"
+    }
+  ],
+  "The Oath That Nobody Kept": [
+    {
+      "name": "Crossed-Finger Ring",
+      "slot": "ring",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 50
+      },
+      "secondary_stats": {
+        "defense_rating": 33,
+        "dodge_rating": 23
+      },
+      "stat_template": "str_physical",
+      "item_id": "hlm_crossed_finger_ring",
+      "identity": "tank_any",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Gloves of the Straight Face",
+      "slot": "hands",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 40,
+        "stamina": 40
+      },
+      "secondary_stats": {
+        "spell_power": 52
+      },
+      "armor_type": "cloth",
+      "armor_value": 206,
+      "stat_template": "int_caster",
+      "item_id": "hlm_gloves_of_the_straight_face"
+    },
+    {
+      "name": "Swearing Hand",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "agility": 44,
+        "intellect": 44
+      },
+      "secondary_stats": {
+        "attack_power": 77
+      },
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 2.6,
+      "stat_template": "agi_physical",
+      "item_id": "hlm_swearing_hand"
+    },
+    {
+      "name": "Hood That Mutters",
+      "slot": "head",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 44,
+        "intellect": 44
+      },
+      "secondary_stats": {
+        "attack_power": 77
+      },
+      "armor_type": "leather",
+      "armor_value": 504,
+      "stat_template": "agi_physical",
+      "item_id": "hlm_hood_that_mutters"
+    }
+  ],
+  "The Shield That Got Up and Left": [
+    {
+      "name": "Deserter's Bulwark",
+      "slot": "off_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 82
+      },
+      "armor_value": 1851,
+      "block_value": 216,
+      "stat_template": "str_physical",
+      "item_id": "hlm_deserters_bulwark"
+    },
+    {
+      "name": "Pauldrons With Legs",
+      "slot": "shoulder",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 31
+      },
+      "secondary_stats": {
+        "healing_power": 115,
+        "mp5": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 1209,
+      "stat_template": "spi_healer",
+      "item_id": "hlm_pauldrons_with_legs",
+      "identity": "plate_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Rivet Off the Bottom Row",
+      "slot": "ring",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 35,
+        "stamina": 45
+      },
+      "secondary_stats": {
+        "defense_rating": 27
+      },
+      "stat_template": "str_physical",
+      "item_id": "hlm_rivet_off_the_bottom_row"
+    },
+    {
+      "name": "Strap Wrapped Round a Fist",
+      "slot": "wrist",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 31,
+        "agility": 31
+      },
+      "secondary_stats": {
+        "attack_power": 56,
+        "crit_chance_physical": 17
+      },
+      "armor_type": "leather",
+      "armor_value": 412,
+      "stat_template": "agi_physical",
+      "item_id": "hlm_strap_wrapped_round_a_fist"
+    }
+  ]
+}

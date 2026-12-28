@@ -1,0 +1,2167 @@
+{
+  "quests": [
+    {
+      "quest_id": "myr_youll_be_lost",
+      "title": "You'll Be Lost",
+      "giver_npc_id": "myr_reeve",
+      "zone": "myrvann",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You're still here! Well, that's my fault. I'll have said left, and I should've said the other left. I'd walk you back up to the road myself, only there's the midges. They're shocking, this time of the evening, and it's always this time of the evening. We had a party of people come through here by accident, last week, and they ran all the way to the hill with their hats off. I felt very bad about it. I'd not have wished that on them. They'd left the hats, though. The midges have still got them, they go about in them, I don't know what they think they're doing. And then there's the hogs, they've been up on the planks with their great feet, and there's a whole length of it gone in. If you were to see to a few of them, and you were to bring me the hats, then I could send them on. And then you'll be wanting to get along. It's a very long way to anywhere.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Cloud of Midges",
+          "count": 6,
+          "zone": "myrvann"
+        },
+        {
+          "type": "kill",
+          "target": "Peat Hog",
+          "count": 4,
+          "zone": "myrvann"
+        },
+        {
+          "type": "fetch",
+          "target": "myrq_hat",
+          "count": 5
+        }
+      ],
+      "accept_text": "Keep your mouth shut when you're running. It isn't manners, it's the midges.",
+      "turn_in_text": "That's all five. That's very kind of you. Now I feel *worse*.\n\n(He's turning one of the hats round and round. There's a badge on the front of it, with a crown on, and he puts his thumb over it.)\n\nThey were only asking the way. I sent them off by the third pool. I expect that they've dried out by now.\n\nYou didn't fall in anything, did you? Nobody's ever come back before. I don't know what to do with you. You'd better go and see Nanna, she's in by the lamp. She'll want to look at your hands.",
+      "next_quest_id": "myr_show_me_your_hands",
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Wrong-Turner's Waistguard",
+          "slot": "waist",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9
+          },
+          "secondary_stats": {
+            "attack_power": 23,
+            "crit_chance_physical": 9
+          },
+          "armor_value": 321,
+          "required_level": 60,
+          "sell_price": 11580,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_belt_18"
+        },
+        {
+          "name": "Wrong-Turner's Longbow",
+          "slot": "ranged",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 10,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16844,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_10",
+          "weapon_damage_min": 85,
+          "weapon_damage_max": 115,
+          "attack_speed": 2.9,
+          "block_value": 0
+        },
+        {
+          "name": "Wrong-Turner's Slippers",
+          "slot": "feet",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 34
+          },
+          "armor_value": 66,
+          "required_level": 60,
+          "sell_price": 13686,
+          "identity": "void",
+          "icon_id": "gear_inv_boots_plate_05"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "myr_show_me_your_hands",
+      "title": "Show Me Your Hands",
+      "giver_npc_id": "myr_gran",
+      "zone": "myrvann",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've been watching you. You brought back the hats. You could've kept those, there was a good one with a feather in it. I'll tell you what I think, and you can stop me. I think that you've been all round this town, and you've had eleven people tell you eleven different ways out of it. And I think you've noticed that there's nobody in bed. It's a quarter past dusk, and it's always a quarter past dusk, so I could tell you that they've only just got up. But you've been looking at their hands when they pass you the salt. I saw you do it. So we've got to decide what we're going to do about you, and Sverri'd like to have another go at the third pool, but I've been doing this for a good while, and I say that you're all right. Sit down here next to me. You ask me whatever you like, and I'll tell you the truth. You'll have to be patient with me, I'm out of practice.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "hands",
+            "lights",
+            "lost"
+          ]
+        }
+      ],
+      "accept_text": "Have another biscuit first. You'll want something in your stomach.",
+      "turn_in_text": "I've not said all of that out loud in one go since I got here. It didn't hurt as much as I thought.\n\nYou'll not tell anybody? No, I know. I looked at your hands.\n\nThere's a girl who's come to us, this autumn. She's down at the landing. She doesn't talk to anybody, and she goes out every night, and she's going to fall in, she can't steer. I'd take it kindly if you'd go out with her. You needn't say anything to her. That's what it's *for*.",
+      "next_quest_id": "myr_round_and_round",
+      "requires_quests": [
+        "myr_youll_be_lost"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Three-Lamp Breeches",
+          "slot": "legs",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 16,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 39
+          },
+          "armor_value": 193,
+          "required_level": 60,
+          "sell_price": 21055,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_12"
+        },
+        {
+          "name": "Three-Lamp Pendant",
+          "slot": "neck",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 25,
+            "hit_rating": 6
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12633,
+          "identity": "physical",
+          "icon_id": "gear_inv_jewelry_amulet_04"
+        },
+        {
+          "name": "Three-Lamp Legguards",
+          "slot": "legs",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 13,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "attack_power": 40
+          },
+          "armor_value": 309,
+          "required_level": 60,
+          "sell_price": 21055,
+          "identity": "hunter",
+          "icon_id": "gear_inv_pants_06"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "myr_round_and_round",
+      "title": "Round and Round",
+      "giver_npc_id": "myr_punt",
+      "zone": "myrvann",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Did Nanna send you? She sends somebody every night. Last night it was the man with the peat, and he sang. You can come if you want to. I'll warn you that I'm not very good at it. You're meant to push off from the side, and it's meant to go in a straight line, and it goes round. I don't mind it going round. I've got nowhere to get to. You just sit at the front there, with the lamp on your knees, and if there's another light coming then you put your hand up, and they put their hand up, and that's all you've got to do. I didn't know what it was for, the first time. I thought, 'What's the *use* of it?' And then I'd been out there for about an hour, and I must have gone by forty people, and every one of them put their hand up. It's something that you've got to do to see. We'll go by the big willow, and then we'll come round by the landing.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "myrvann",
+          "label": "Go out on the Night Water with Svanlaug, and put your hand up",
+          "spots": [
+            {
+              "x": 148,
+              "y": 115,
+              "text": "She pushes off. It goes round. It bumps into the landing, and it goes round the other way, and then you're out on it.\n\nIt's black, and there isn't a sound. There's a light coming. There's an old man behind it, with a blanket on, and he's knitting. He puts his hand up. You put your hand up.\n\nThe light goes by.",
+              "r": 3
+            },
+            {
+              "x": 120,
+              "y": 108,
+              "text": "You've lost count of them. There was a woman with a baby. There were two brothers, in the one punt, back to back. There was Sverri. He looked the other way, and then he looked back, and he put his hand up.\n\n\"I haven't got anything to say,\" says Svanlaug, after a very long time. \"Is that all right?\"\n\nYou put your hand up.\n\nShe laughs, and it's only a small one. You don't think that she'd been expecting it.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "Don't lean over that side. It isn't deep, it's only that I'm not very good at this.",
+      "turn_in_text": "That was a good one. We went nearly straight, at the end.\n\nYou didn't ask me anything. Everybody who comes is dying to ask me something, I can see them holding it in. I think that's why I don't mind telling you.\n\nI've got a thing here that I don't know what to do with. I've been sleeping with it under the pillow. Well, I've not been *sleeping*.",
+      "next_quest_id": "myr_a_good_hook",
+      "requires_quests": [
+        "myr_show_me_your_hands"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Night-Water Mantle",
+          "slot": "shoulder",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 30,
+            "crit_chance_spell": 13
+          },
+          "armor_value": 81,
+          "required_level": 60,
+          "sell_price": 16844,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_shoulder_29"
+        },
+        {
+          "name": "Night-Water Legplates",
+          "slot": "legs",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14
+          },
+          "secondary_stats": {
+            "block_value": 19,
+            "defense_rating": 11
+          },
+          "armor_value": 463,
+          "required_level": 60,
+          "sell_price": 21055,
+          "identity": "bulwark",
+          "icon_id": "gear_inv_pants_07"
+        },
+        {
+          "name": "Night-Water Wristguards",
+          "slot": "wrist",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 36
+          },
+          "armor_value": 214,
+          "required_level": 60,
+          "sell_price": 10528,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_bracer_14"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "myr_a_good_hook",
+      "title": "A Good Hook",
+      "giver_npc_id": "myr_punt",
+      "zone": "myrvann",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Look, this is it. You can hold it if you like. It's heavier than you'd think, and then you get it in your hand and it's *lighter* than you'd think. I don't want to have it here. It's no good to anybody. Gerda's asked me twice if I'd like her to melt it, and she was very nice about it, but she'd got her hand on her arm the whole time, and I couldn't make her do that. I've been thinking about the lady who made it. I bet that nobody's ever told her. She'll be sat there, she'll be thinking, 'I wonder how that girl got on.' She'll think that I'm up there now with it, singing. I'd like her to have it back, and I'd like her to know that it's never been in anything. You could say that it fitted. It did, it fitted perfectly. Her name's Ulfhild, and she's got a forge over in Regndal. I'd go, but there's men on the road. I'll tell you how I got it first, so that you'll know what to say to her.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "picked",
+            "saw",
+            "hook"
+          ]
+        },
+        {
+          "type": "steps",
+          "zone": "regndal",
+          "label": "Take the hook to Ulfhild, at her forge in Regndal",
+          "spots": [
+            {
+              "x": 88,
+              "y": 136,
+              "text": "Ulfhild sees it before she sees you. She puts down what she's holding.\n\n\"That's mine,\" she says. \"That's the girl's. What's happened to her?\"\n\nYou tell her. You tell her that it fitted, and it's never been in anything. She turns it over, and she looks along the edge of it, for a long time, in the light from the door.\n\n\"I went over there,\" says Ulfhild. \"I was going to tell her not to go. I'd got it all worked out, what I was going to say. And her mother said that she'd *gone*, and I thought that I was too late.\"\n\nShe puts it in the fire. It takes a while. She's got a very good arm, and she doesn't stop until it's the right shape, and then she drops it in the water, and it's a boat-hook.\n\n\"That's for steering with,\" says Ulfhild. \"You tell her that she wants to push off from the *back*.\"",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "You needn't make it sound better than it was. You can just say it.",
+      "turn_in_text": "She made it into a boat-hook? Oh, that's so *clever*. Look, it's the same twist in the neck, so that it won't slip when it's wet.\n\nShe went to our house? She went all that way to tell me not to? She'd never even met me.\n\n(She doesn't say anything for a bit. She's holding on to it with both hands.)\n\nFrom the back. I've been doing it from the front! It's no wonder that it went round.\n\nYou'd better go and see Sverri. He came by when you were gone. He wasn't sorry about anything, and it frightened me.",
+      "next_quest_id": "myr_only_a_notice",
+      "requires_quests": [
+        "myr_round_and_round"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Never-Used Bracers",
+          "slot": "wrist",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 33
+          },
+          "armor_value": 133,
+          "required_level": 60,
+          "sell_price": 10528,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_04"
+        },
+        {
+          "name": "Never-Used Vambraces",
+          "slot": "wrist",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 10,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 321,
+          "required_level": 60,
+          "sell_price": 10528,
+          "identity": "crusader",
+          "icon_id": "gear_inv_bracer_17"
+        },
+        {
+          "name": "Never-Used Sash",
+          "slot": "waist",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "spell_power": 29
+          },
+          "armor_value": 66,
+          "required_level": 60,
+          "sell_price": 11580,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_30"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "myr_only_a_notice",
+      "title": "It's Only a Notice",
+      "giver_npc_id": "myr_reeve",
+      "zone": "myrvann",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "They've come back. I sent them left at the third pool, and I sent them left at the *fourth* one. They've had a wash, and they've come back, and there are forty of them. It's never been more than six. They'd come along, and they'd have a paper, and I'd scratch my head and say that I'd never heard of anybody by that name, and I'd be so sorry about it. They call themselves Recall-Men. They're not bad people. They think that they're giving you a lift. But they've got some of them up at the top of the road, and there's more of them camped over by the sunk hall, and they've started pulling up the signs. They've got a map, and it's *right*. Somebody's drawn it from walking round and falling in everything. I'd not ask you, if I'd got anybody else. We none of us can lift a hand to them, it's a thing that we've all promised. Send some of them home. And bring me those notices that they've got on them, I want to see whose names they've got.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Recall-Man",
+          "count": 8,
+          "zone": "myrvann"
+        },
+        {
+          "type": "fetch",
+          "target": "myrq_notice",
+          "count": 6
+        }
+      ],
+      "accept_text": "They'll read it out to you first. You don't have to let them finish.",
+      "turn_in_text": "It's Svanlaug Hakonsdottir, on the top one. They've put her middle name on it. That's Svanlaug again. And this one's got...\n\n(He's stopped reading, and he's got the last one flat on his knee.)\n\nThat's Alfhild. She's been here for twenty-two years! And there's Gerda, and there's me. They've got every one of us. They've got Nanna on here, and she's *eighty-four*.\n\nThey're not here for the girl. She's only how they found us.\n\nI can't send them left again. I've run out of pools.",
+      "next_quest_id": "myr_asked_the_way",
+      "requires_quests": [
+        "myr_a_good_hook"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Third-Pool Rifle",
+          "slot": "ranged",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "gun",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8
+          },
+          "secondary_stats": {
+            "attack_power": 20,
+            "crit_chance_physical": 8
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16844,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_weapon_rifle_03",
+          "weapon_damage_min": 85,
+          "weapon_damage_max": 115,
+          "attack_speed": 2.7,
+          "block_value": 0
+        },
+        {
+          "name": "Third-Pool Jerkin",
+          "slot": "chest",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 19,
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "attack_power": 27,
+            "crit_chance_physical": 8
+          },
+          "armor_value": 193,
+          "required_level": 60,
+          "sell_price": 21055,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_02"
+        },
+        {
+          "name": "Third-Pool Leggings",
+          "slot": "legs",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 10,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 47
+          },
+          "armor_value": 96,
+          "required_level": 60,
+          "sell_price": 21055,
+          "identity": "healer",
+          "icon_id": "gear_inv_pants_01"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "myr_asked_the_way",
+      "title": "They Asked the Way",
+      "giver_npc_id": "myr_gran",
+      "zone": "myrvann",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Sverri's in a state. He thinks that it's never happened before. It's happened before, dear. It's how we got started. There was a girl, three hundred years ago, and she was the first who ever said no. She just put it down, and she walked out, and she walked until there wasn't any road. And the man who'd picked her got up a muster, two hundred and four of them, and he marched them in here after her. They had a hall with them, they carried it on their backs. And they stopped to ask the way. It was an old boy cutting peat, and he told them left. He didn't mean anything *by* it. He only thought that they'd get wet. They're all still down there. Nothing goes bad in Myrvann, so they've not even had the peace of that, and he's still got his sergeant calling out the roll, and he'll not let them go till she answers. I can hear it, when it's still. I should think that those men up on the road can hear it as well, and I don't want them listening to that recruiter. He's very good. You go down and tell him that she's not coming.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Sergeant Hauk, Still Calling the Roll",
+          "count": 1,
+          "zone": "sunk_muster"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Recruiter, Very Well Preserved",
+          "count": 1,
+          "zone": "sunk_muster"
+        }
+      ],
+      "accept_text": "He'll look at your hands. Everybody does it, but don't you let him *hold* them.",
+      "turn_in_text": "It's stopped, all of it. I thought that I'd gone deaf.\n\nI'll tell you what I've never told Sverri. That old boy with the peat, he was my gran's gran's father. He lived to be a hundred and ten, and he never got over it. He sat out there every night with a lamp, in case any of them came up. That's what the lamps were *for*, to begin with. The rest of us only joined in.\n\nWe've been saying sorry for three hundred years, and we've been telling people left. I don't think that you can do both.\n\nI'm going to go and have a word with Sverri.",
+      "next_quest_id": "myr_we_live_here",
+      "requires_quests": [
+        "myr_only_a_notice"
+      ],
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Roll-Call Hauberk",
+          "slot": "chest",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 47,
+            "intellect": 41
+          },
+          "secondary_stats": {
+            "attack_power": 95
+          },
+          "armor_value": 899,
+          "required_level": 60,
+          "sell_price": 32450,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_chain_13"
+        },
+        {
+          "name": "Roll-Call Breastplate",
+          "slot": "chest",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 40,
+            "intellect": 20
+          },
+          "secondary_stats": {
+            "attack_power": 94,
+            "crit_chance_physical": 27
+          },
+          "armor_value": 1348,
+          "required_level": 60,
+          "sell_price": 32450,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_chest_plate09"
+        },
+        {
+          "name": "Roll-Call Band",
+          "slot": "ring",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 18
+          },
+          "secondary_stats": {
+            "attack_power": 70,
+            "hit_rating": 18
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 19470,
+          "identity": "physical",
+          "icon_id": "gear_inv_jewelry_ring_04"
+        }
+      ],
+      "gear_reward_gear_level": 78,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "myr_we_live_here",
+      "title": "We Live Here",
+      "giver_npc_id": "myr_reeve",
+      "zone": "myrvann",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "They're at the end of the planks. Nanna's been at me. She says that I'm not to say left. I don't know what else there *is* to say! I've been telling people that there's nobody here since I was twenty-six. I'm good at it. My heart's going like a hammer. She says that if you go on telling everybody that you're not there, then in the end you'll not be. And she says there's two hundred of us, and we've all been so busy being sorry that we never thought to be cross. I'm not cross. I'm just so tired, I'm tired of the pools. We've had a meeting about it. It was a very quiet meeting, and nobody would look at anybody, and then Svanlaug stood up, and she said that she wasn't going to hide behind us, and she'd go with them. And do you know, the whole room said, 'No.' I didn't know that we'd got it in us. We can't fight them, since we've promised. But we could stand there, and you could stand in front.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "myr_we_live_here",
+          "count": 1,
+          "label": "Stand with Vakaby, in the middle of the raft, when the lamps are lit"
+        }
+      ],
+      "accept_text": "If I start to say 'left,' then you've got to kick me.",
+      "turn_in_text": "I said it! I said where we were! I thought I was going to go through the floor.\n\nHer name's Hallgerd. She's the captain. She's in with Nanna, she's having her hands looked at. Half of them have gone off home, and they've promised not to say, and I think that they mean it. And half of them asked if there was anybody using that punt.\n\nI'm going to have to do some new signs. I've never done a *true* one. How do you spell 'Vakaby'? I've never had to write it down.",
+      "next_quest_id": "myr_nobody_ever_asked",
+      "requires_quests": [
+        "myr_asked_the_way"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Vakaby Cuffs",
+          "slot": "wrist",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "fire_spell_power": 35
+          },
+          "armor_value": 66,
+          "required_level": 60,
+          "sell_price": 10528,
+          "identity": "fire",
+          "icon_id": "gear_inv_bracer_01"
+        },
+        {
+          "name": "Vakaby Gauntlets",
+          "slot": "hands",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 23,
+            "crit_chance_physical": 9
+          },
+          "armor_value": 214,
+          "required_level": 60,
+          "sell_price": 13686,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_gauntlets_09"
+        },
+        {
+          "name": "Vakaby Grips",
+          "slot": "hands",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 24,
+            "hit_rating": 9
+          },
+          "armor_value": 133,
+          "required_level": 60,
+          "sell_price": 13686,
+          "identity": "assassin",
+          "icon_id": "gear_inv_gauntlets_03"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "myr_nobody_ever_asked",
+      "title": "Nobody's Ever Asked for One",
+      "giver_npc_id": "myr_innkeeper",
+      "zone": "myrvann",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Can you make up a bed? I'm asking you because I can't. I've kept an inn for twenty-two years, and I haven't got a single one. She said, 'Is there a room?' And I said, 'Of course there is,' before I'd thought about it. There's a room, it's got the turnips in it! Nobody's ever *wanted* a bed. They come in, and they sit up, and I do them a soup at four, and they go out again. So I've had the turnips out, and Olver's cut me some dry moss, and Gyda sits with her old folk all night and she's got more blankets than anybody. I've put it by the window, so that you can see the lights. I don't know if I've done it right. Hallgerd went in there with her boots on, and she lay down on the top of it as stiff as a plank, and I pulled the door to. And I've been stood here listening ever since, and I don't dare to look. Go and put the lamps down a bit, would you? There's one on each side of the raft, they shine right in. And then come back here and tell me what you can hear.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "myrvann",
+          "label": "Turn the lamps down, on both sides of the raft",
+          "spots": [
+            {
+              "x": 124,
+              "y": 144,
+              "text": "You turn the lamp down. It goes from yellow to orange, and it stays like that.\n\nThere's somebody sitting against the post. It's Torvald, with his back to a barrel of oil, and his mouth's open. You think for a moment that there's something the matter with him.\n\nThen he starts to snore.",
+              "r": 3
+            },
+            {
+              "x": 166,
+              "y": 146,
+              "text": "You turn down the other one. It's very quiet.\n\nYou look out at the water. There aren't as many lights as there were. There's one that's stopped, out in the middle, and it's turning round very slowly, all on its own. You can see the end of a boat-hook hanging over the side.\n\nShe's curled up in the bottom of the punt with her cheek on her hand.\n\nYou put your hand up. You don't think that she'd mind.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "Go on your toes, and don't breathe on anything. It's the third plank that squeaks.",
+      "turn_in_text": "(She's got her ear against the door, and she puts up one finger.)\n\nYou hear that? In, and out. She went off as if somebody'd *dropped* her.\n\nSverri's gone, he's got his head in the soup. Not the hot one. I had to take the ladle off him. And Gerda's lying down on the anvil. I've never seen the like! I don't know where I'm going to put them all.\n\nI'm going to need more beds.\n\nI'll just sit here for a minute first. I'll only shut the one eye.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "myr_we_live_here"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Innkeeper's Handguards",
+          "slot": "hands",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 28
+          },
+          "armor_value": 321,
+          "required_level": 60,
+          "sell_price": 13686,
+          "identity": "strength",
+          "icon_id": "gear_inv_gauntlets_12"
+        },
+        {
+          "name": "Innkeeper's Wand",
+          "slot": "ranged",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "wand",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 26
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16844,
+          "identity": "caster",
+          "icon_id": "gear_inv_wand_05",
+          "weapon_damage_min": 85,
+          "weapon_damage_max": 115,
+          "attack_speed": 1.7,
+          "block_value": 0
+        },
+        {
+          "name": "Innkeeper's Robe",
+          "slot": "chest",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "spell_power": 36,
+            "spell_hit_rating": 14
+          },
+          "armor_value": 96,
+          "required_level": 60,
+          "sell_price": 21055,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_chest_cloth_02"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "myr_telling_the_truth",
+      "title": "One of Them's Telling the Truth",
+      "giver_npc_id": "myr_road",
+      "zone": "myrvann",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Have you got a good head for heights? I've done my back. I was up a ladder, and I was doing an arrow, and I thought, 'Which *way*, though?' and I went right off. I do all the signs out here. It's a trade, there's more to it than you'd think. You can't just put any old thing. If you put 'DANGER' then they'll all want to have a look. I put 'NOTHING OUT HERE,' and I put 'SORRY' underneath, and they'll turn round nine times out of ten. But they fade, it's the damp. And it's the top coat that goes first, and what's underneath it's my old dad's, and what's underneath that's *his* dad's, and he'd only been here a week and he hadn't got the idea of it. There's one down by the bend that says 'TOWN, THIS WAY, SOUP.' It's got a drawing of a bowl! It might as well have a bell on it. You take the pot, and go and do me those three. You can put what you like, so long as it isn't so.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "myrvann",
+          "label": "Repaint the three signs on the Plank Road, so that they're wrong",
+          "spots": [
+            {
+              "x": 118,
+              "y": 44,
+              "text": "It says 'PLEASE GO BACK,' and it's flaking. Somebody's written underneath, in pencil, 'I did, and I'm back here again.'\n\nYou think about it for a bit, and you paint, 'WET PAINT.' That ought to do it.",
+              "r": 3
+            },
+            {
+              "x": 144,
+              "y": 62,
+              "text": "It says 'STENHALD, 1 MILE.' You look behind it. There's a pond, and there's a duck on it.\n\nYou paint, 'BEWARE OF THE DUCK.' The duck has a look at it, and it seems quite pleased.",
+              "r": 3
+            },
+            {
+              "x": 130,
+              "y": 82,
+              "text": "'TOWN, THIS WAY, SOUP.' There's the bowl. He's done the steam, and it's coming off in three little curls, and he's put a spoon.\n\nYou get the brush all the way up to it.\n\nYou can't do it. It's too good a bowl. You turn the post round instead, so that it's pointing at the water.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "It's oil paint, so don't lean on anything.",
+      "turn_in_text": "You left the bowl! You've got a conscience, have you? I've been up that ladder with a brush every spring for thirty years, and I've never been able to do it either. I always tell them that it's the damp.\n\nHe was my great-granddad. He came in here in the snow, and he'd not eaten for four days, and somebody gave him one. So he went out in the morning and he painted it on a board. It never crossed his mind that you'd want to keep it a *secret*.",
+      "next_quest_id": null,
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Sign-Painter's Cap",
+          "slot": "head",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 20,
+            "agility": 14
+          },
+          "secondary_stats": {
+            "dodge_rating": 10
+          },
+          "armor_value": 163,
+          "required_level": 60,
+          "sell_price": 16844,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_38"
+        },
+        {
+          "name": "Sign-Painter's Cloak",
+          "slot": "back",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 25,
+            "hit_rating": 6
+          },
+          "armor_value": 59,
+          "required_level": 60,
+          "sell_price": 11580,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_18"
+        },
+        {
+          "name": "Sign-Painter's Coif",
+          "slot": "head",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "spell_power": 36,
+            "crit_chance_spell": 7
+          },
+          "armor_value": 261,
+          "required_level": 60,
+          "sell_price": 16844,
+          "identity": "mail_caster",
+          "icon_id": "gear_inv_helmet_34"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "myr_wasnt_road",
+      "title": "That Bit Wasn't Road",
+      "giver_npc_id": "myr_road",
+      "zone": "myrvann",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "How many planks is it from here to the bend? I'll tell you, it's two hundred and twelve. I know, because I laid them. I counted them this morning, and it was two hundred and sixty. I thought, 'That's nice, somebody's been helping.' So I walked on a bit, and it was good solid stuff, it was a bit slippy, and there was a sort of a *give* in it. And I got to the end, and it looked round. I've never run like it. It's an eel, it's as wide as the road, and it's laid itself down in the gap where the hogs broke it. It was keeping very still. I think that it's been there all week! I've had people come across it. I've been *saluting* it. It's not that it means any harm, I don't suppose, but we've got the soup cart coming over tonight, and it's four wheels, and it's hot. And there's midges all over it, there always are when there's something dead or something clever. You'll know which bit it is. It's the bit with no nails in.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Eel That's Nearly a Road",
+          "count": 1,
+          "zone": "myrvann"
+        },
+        {
+          "type": "kill",
+          "target": "Cloud of Midges",
+          "count": 5,
+          "zone": "myrvann"
+        }
+      ],
+      "accept_text": "If it's warm underfoot then get off it.",
+      "turn_in_text": "It went off down the ditch, and it was still going past me when I'd finished my sandwich.\n\nI've put the proper ones in. It's two hundred and twelve again. But I'll tell you something funny, I went over it just now, and I'd got quite used to that bit in the middle. It didn't squeak. It took the bend *lovely*.\n\nI might go and see if it wants a job.",
+      "next_quest_id": null,
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Plank-Counter's Gloves",
+          "slot": "hands",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 37
+          },
+          "secondary_stats": {
+            "holy_spell_power": 100
+          },
+          "armor_value": 194,
+          "required_level": 60,
+          "sell_price": 21093,
+          "identity": "holy",
+          "icon_id": "gear_inv_gauntlets_21"
+        },
+        {
+          "name": "Plank-Counter's Helm",
+          "slot": "head",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 66,
+            "strength": 26
+          },
+          "secondary_stats": {
+            "defense_rating": 53
+          },
+          "armor_value": 1141,
+          "required_level": 60,
+          "sell_price": 25960,
+          "identity": "tank",
+          "icon_id": "gear_inv_helmet_22"
+        },
+        {
+          "name": "Plank-Counter's Greaves",
+          "slot": "feet",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 27,
+            "intellect": 27
+          },
+          "secondary_stats": {
+            "attack_power": 73
+          },
+          "armor_value": 622,
+          "required_level": 60,
+          "sell_price": 21093,
+          "identity": "earthen",
+          "icon_id": "gear_inv_boots_plate_09"
+        }
+      ],
+      "gear_reward_gear_level": 78,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "myr_grandfathers_best",
+      "title": "It Was Grandfather's Best",
+      "giver_npc_id": "myr_road",
+      "zone": "myrvann",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You'll have heard about the muster. Everybody says that it was the old peat-cutter who told them left. It wasn't only him. There was a signpost. It's in my family, I don't talk about it. It was the very first one that we ever did. My granddad's granddad's father carved it. He'd got an eye for a tree, and he found one that'd never grown straight in its life, and he painted 'STENHALD' on it, and he pointed it at the deepest hole in the fen. And he was so pleased with it! He said, 'That'd fool anybody.' And it did. It fooled the lot of them, two hundred and four, and then it got down off its bank and it went in after them. I think that it wanted to see if it'd worked. It's stood in the doorway down there with its arms out ever since. It's still doing it. I've heard that it'll point you round, and round, till you drop. I'd like it to stop, now. Somebody ought to tell it that they *got* there.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Signpost That Got In First",
+          "count": 1,
+          "zone": "sunk_muster"
+        }
+      ],
+      "accept_text": "Whatever it tells you, it's the other one.",
+      "turn_in_text": "Was it angry? No, I don't suppose that it would be. It only ever knew the one thing.\n\nYou've brought me a bit of it. There's the 'S.' He did a good 'S.' Look at the tail on it.\n\nI'm going to put this up over my door. I'm not going to point it at anything.",
+      "next_quest_id": null,
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Other-Left Boots",
+          "slot": "feet",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 21
+          },
+          "secondary_stats": {
+            "healing_power": 83,
+            "crit_chance_spell": 21
+          },
+          "armor_value": 389,
+          "required_level": 60,
+          "sell_price": 21093,
+          "identity": "mender",
+          "icon_id": "gear_inv_boots_plate_02"
+        },
+        {
+          "name": "Other-Left Sabatons",
+          "slot": "feet",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 24
+          },
+          "secondary_stats": {
+            "healing_power": 89,
+            "mp5": 4
+          },
+          "armor_value": 933,
+          "required_level": 60,
+          "sell_price": 21093,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_boots_plate_02"
+        },
+        {
+          "name": "Other-Left Hood",
+          "slot": "head",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 39,
+            "stamina": 26
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 120
+          },
+          "armor_value": 237,
+          "required_level": 60,
+          "sell_price": 25960,
+          "identity": "void",
+          "icon_id": "gear_inv_helmet_27"
+        }
+      ],
+      "gear_reward_gear_level": 78,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "myr_moving_my_pegs",
+      "title": "Somebody's Been Moving My Pegs",
+      "giver_npc_id": "myr_gnome",
+      "zone": "myrvann",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You're not from here, so I'm going to assume you're sane. There are a thousand and one pools in this fen. I've numbered them. I've put a peg in every single one, with paint on. And number forty's now next to number six hundred! I thought that I'd got it wrong. I went back to my tent and I had a little cry, and then I did it all again, with string. They *move*, or else the pegs do. I sat up all night in a bush to find out, and I'd got a flask, and at about a quarter past dusk there was a lump of mud by number eleven, and it sat up. It looked at my peg, and it pulled it out, and it carried it off over the hill, very carefully, in both hands. And it put it in somewhere else! It patted it down! I don't know if somebody's told it to do that or if it's a hobby. I've got a paper to give in the spring, and it's called 'On the Pools of Myrvann,' and I've not got past the word 'the.' You go and flatten some of that mud, and get me my pegs.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Mud That Sat Up",
+          "count": 7,
+          "zone": "myrvann"
+        },
+        {
+          "type": "fetch",
+          "target": "myrq_peg",
+          "count": 6
+        }
+      ],
+      "accept_text": "Try to remember where you got each one. That's a joke. I've given up on that.",
+      "turn_in_text": "Three hundred and four, and ninety, and seven, and there's one here that's not even *mine*. It says 'Gudrun' on it.\n\nI've worked it out. I went and shouted at that Sverri, and he got so apologetic that I knew he'd done it. He's been leaving biscuits out for that mud. He doesn't want there to be a map.\n\nI've been a surveyor for twenty-six years. I've never been anywhere that would rather that I didn't.\n\nI don't know that I like it. I've been thinking about it, and I don't know that I'd have to publish.",
+      "next_quest_id": null,
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Royal Surveyor's Crossbow",
+          "slot": "ranged",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "crossbow",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 25
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16844,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_crossbow_05",
+          "weapon_damage_min": 85,
+          "weapon_damage_max": 115,
+          "attack_speed": 3.0,
+          "block_value": 0
+        },
+        {
+          "name": "Royal Surveyor's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 23
+          },
+          "secondary_stats": {
+            "attack_power": 20,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 163,
+          "required_level": 60,
+          "sell_price": 16844,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_shoulder_17"
+        },
+        {
+          "name": "Royal Surveyor's Slippers",
+          "slot": "feet",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 25,
+            "crit_chance_spell": 10
+          },
+          "armor_value": 66,
+          "required_level": 60,
+          "sell_price": 13686,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_boots_plate_07"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "myr_wont_say",
+      "title": "It Saw the Whole Thing",
+      "giver_npc_id": "myr_gnome",
+      "zone": "myrvann",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've got a witness! I was in the bush again last night, and there was an owl on the next branch, and it saw the whole thing. It looked at the mud, and it looked at me, and it *shut its beak*. You'll tell me that they're all like that, and they're not. I know owls. They've all got something to say for themselves, you can't get to sleep for it, it's 'who' this and 'who' that. There's plenty of the ordinary sort round the west side, with the big yellow eyes on them, and they'll go for your face if you so much as unfold a map. But this one's brown, and it's as big as a cupboard. It follows me about, and it knows where everything is. It goes and sits by the one pool that I've never been able to find twice, and it waits until I've seen it, and it goes off. It's *laughing* at me. I'm a member of a learned society! Get those others off my charts, and see if you can't get that big one to let something slip.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Owl Who Won't Say",
+          "count": 1,
+          "zone": "myrvann"
+        },
+        {
+          "type": "kill",
+          "target": "Lamp-Eyed Owl",
+          "count": 5,
+          "zone": "myrvann"
+        }
+      ],
+      "accept_text": "It's got a tell. It looks at whatever it doesn't want you to look at.",
+      "turn_in_text": "It didn't say a word? It let you do all that, and it *never* said anything?\n\nWell, I respect it. I've got colleagues who couldn't keep quiet about a sandwich.\n\nI've been putting it all together, since you went off. It's the hands, and it's the lamps, and it's that nice woman at the forge who won't make a knife. It took me nine months. I can do you the height of a mountain with a stick and a shadow, but I'm not very good at people.\n\nI told it. I told the owl, I mean. I said, 'I see. I won't say, either.' And it shut one eye.",
+      "next_quest_id": null,
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Bush-Sitter's Spaulders",
+          "slot": "shoulder",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 30
+          },
+          "secondary_stats": {
+            "attack_power": 83,
+            "hit_rating": 30
+          },
+          "armor_value": 760,
+          "required_level": 60,
+          "sell_price": 25960,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_shoulder_22"
+        },
+        {
+          "name": "Bush-Sitter's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 29
+          },
+          "secondary_stats": {
+            "attack_power": 80,
+            "crit_chance_physical": 29
+          },
+          "armor_value": 1141,
+          "required_level": 60,
+          "sell_price": 25960,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_shoulder_06"
+        },
+        {
+          "name": "Bush-Sitter's Pendant",
+          "slot": "neck",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 47
+          },
+          "secondary_stats": {
+            "defense_rating": 32,
+            "dodge_rating": 22
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 19470,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 78,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "myr_soup",
+      "title": "A Very Good Soup",
+      "giver_npc_id": "myr_tauren",
+      "zone": "myrvann",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You walk loudly. That's all right. I was loud when I came here. I'd been a hunter for the Warchief for eleven years, and I'd forgotten that there was any other way to put your foot down. I'm making the four o'clock soup tonight. They let me do it on the new moon. It's a thing that you've got to be asked to do. It wants the black cress, and that only grows in the still water, right in at the edge, under where the herons stand. They know that it's there. They don't eat it, they've only got it into their heads that it belongs to them, and they'll have your eye out. My uncle would say that you should ask the bird. I did ask it. It bit me. So thin out some of those herons, if you're willing, since there's too many of them for the frogs this year. And bring me as much cress as you can carry. There's a woman here who hasn't eaten anything hot since she came. I think that it might be tonight.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Long-Leg Heron",
+          "count": 6,
+          "zone": "myrvann"
+        },
+        {
+          "type": "fetch",
+          "target": "myrq_cress",
+          "count": 6
+        }
+      ],
+      "accept_text": "Go in from the side with the wind on it, and don't look at them straight.",
+      "turn_in_text": "That's good cress. It smells like the bottom of a pond, and then it smells like somewhere that you've been happy. Give it a minute.\n\nI said that I'd not tell you what this place was. I'll tell you why I'm in it. I had a bow. It was a good one, it was my mother's. I shot somebody in Ashenvale who'd got his hands up. I'd already let go of the string.\n\nThey never asked me. They could see it wasn't the *same* thing. The old woman looked at my hands, and she said, 'Can you cook?'\n\nHere you are. You have the first bowl.",
+      "next_quest_id": null,
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Soft-Stepper's Mantle",
+          "slot": "shoulder",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 16
+          },
+          "secondary_stats": {
+            "spell_power": 36
+          },
+          "armor_value": 81,
+          "required_level": 60,
+          "sell_price": 16844,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_29"
+        },
+        {
+          "name": "Soft-Stepper's Girdle",
+          "slot": "waist",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 28
+          },
+          "armor_value": 214,
+          "required_level": 60,
+          "sell_price": 11580,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_12"
+        },
+        {
+          "name": "Soft-Stepper's Belt",
+          "slot": "waist",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 28
+          },
+          "armor_value": 133,
+          "required_level": 60,
+          "sell_price": 11580,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_30"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "myr_under_the_bank",
+      "title": "Which Way He Went By",
+      "giver_npc_id": "myr_shop",
+      "zone": "myrvann",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You'll not want to buy anything. Nobody ever does, they've only come in for the oil. (He goes and has a look out of the door, and then he comes back.) I had a brother. We were on the carts together. I was on the front, and he was on the back. He was always the one with the jokes. And we said that we'd go, the pair of us, on the same night, only you can't go together, they look for two. So he went on the Tuesday, and I went on the Thursday. And when I got here I said to them, 'Is he in?' and they'd never seen him. That's sixteen years. He might have been caught, or he might have gone in a pool, or he might have thought better of it. I've never asked. It's on the *sign*. But there's a tunnel under the willows, and there's an eel in it that's older than the town. They say that she's seen everybody who ever came by, and she keeps something off each of them. I can't go. I got as far as the hole, and there were newts, and I'm not good with newts. Would you ask her for me?",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Eel Who Knows Where Everybody Went",
+          "count": 1,
+          "zone": "hollow_bank"
+        },
+        {
+          "type": "kill",
+          "target": "Blind Newt",
+          "count": 6,
+          "zone": "hollow_bank"
+        }
+      ],
+      "accept_text": "He'd got a green coat. I'd sewn the buttons on for him, he was useless.",
+      "turn_in_text": "(You put it down on the counter. It's a button. It's a bit green, and it's been sewn on with fishing line.)\n\nThat's my knot.\n\nSo he got this far. He came right by here. Which side was it on? Was it on the way in, or was it on the way *out*? It was past the town, going east? He went on by?\n\n(He's got his hand over his mouth, and his shoulders are going. It takes you a moment to see that he's laughing.)\n\nHe'd have asked somebody the way! He'd have asked Sverri! He'll have gone *left*!\n\nHe could be anywhere. He could be selling hats. I never thought of that. I'd never let myself think that he might be all right.",
+      "next_quest_id": null,
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Don't-Ask Waistguard",
+          "slot": "waist",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 28
+          },
+          "secondary_stats": {
+            "block_value": 37,
+            "defense_rating": 21
+          },
+          "armor_value": 933,
+          "required_level": 60,
+          "sell_price": 17848,
+          "identity": "bulwark",
+          "icon_id": "gear_inv_belt_21"
+        },
+        {
+          "name": "Don't-Ask Wand",
+          "slot": "ranged",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "wand",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 32
+          },
+          "secondary_stats": {
+            "fire_spell_power": 89
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 25960,
+          "identity": "fire",
+          "icon_id": "gear_inv_wand_08",
+          "weapon_damage_min": 239,
+          "weapon_damage_max": 323,
+          "attack_speed": 2.1,
+          "block_value": 0
+        },
+        {
+          "name": "Don't-Ask Sash",
+          "slot": "waist",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 21,
+            "intellect": 17
+          },
+          "secondary_stats": {
+            "healing_power": 93
+          },
+          "armor_value": 194,
+          "required_level": 60,
+          "sell_price": 17848,
+          "identity": "healer",
+          "icon_id": "gear_inv_belt_03"
+        }
+      ],
+      "gear_reward_gear_level": 78,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "myr_down_there_to_keep",
+      "title": "Put Down There to Keep",
+      "giver_npc_id": "myr_innkeeper",
+      "zone": "myrvann",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Do you like butter? I'm not being funny. I've got two hundred people to give breakfast to, and what I've got is turnips. You know that you can put it in the bog? It'll keep for as long as you like. My gran used to do it, you'd put it down at the wedding and you'd have it up for the christening. Well, the muster had half a ton with them, and they'd put it down in the larder to keep it cool, and then the whole place went under. It's still there! Olver put a rod down through the roof, and it came up *yellow*. I had a bit on a cracker. I had to sit down. But he says that it shifted, and it took the rod off him. It's been in the dark by itself for three hundred years waiting for some bread. And you'll have to go by the armory to get to it, and there's a nail in there that somebody dropped, and it's got iron on its iron, and it's as tall as you are, and it won't let anybody hang up a coat. I know that it's a lot to go through. You've not had it on a cracker.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Butter That Nobody Came Back For",
+          "count": 1,
+          "zone": "sunk_muster"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Nail That Kept On Growing",
+          "count": 1,
+          "zone": "sunk_muster"
+        }
+      ],
+      "accept_text": "Take a clean cloth with you. I'm not having it brought up in a boot.",
+      "turn_in_text": "Oh, look at the *color* of it. Put it there. No, put it there, by the window.\n\nIt had been cut with a mark on it. Did you see? It's a little hat. That'll be somebody's mam who did that, so that he'd know which was his.\n\nI don't know how I feel about it, now. I was all ready to have it on toast.\n\nI think that we'll have it on toast, and we'll all say thank you. I should think that she'd want it eaten.",
+      "next_quest_id": null,
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Larder Breeches",
+          "slot": "legs",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 31,
+            "intellect": 24
+          },
+          "secondary_stats": {
+            "healing_power": 134
+          },
+          "armor_value": 562,
+          "required_level": 60,
+          "sell_price": 32450,
+          "identity": "healer",
+          "icon_id": "gear_inv_pants_01"
+        },
+        {
+          "name": "Larder Band",
+          "slot": "ring",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 47
+          },
+          "secondary_stats": {
+            "defense_rating": 32,
+            "dodge_rating": 22
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 19470,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_jewelry_ring_26"
+        },
+        {
+          "name": "Larder Legguards",
+          "slot": "legs",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 35
+          },
+          "secondary_stats": {
+            "healing_power": 127,
+            "mp5": 7
+          },
+          "armor_value": 899,
+          "required_level": 60,
+          "sell_price": 32450,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_pants_05"
+        }
+      ],
+      "gear_reward_gear_level": 78,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "myr_mondays",
+      "title": "Monday's, and Then Tuesday's",
+      "giver_npc_id": "myr_smith",
+      "zone": "myrvann",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Do you want to see something stupid? This is Monday's iron. It's four barrows. This is Tuesday's iron, and it's off the *same bit of wall*. It's always grown back. It's bog iron, it comes out of the water, it's how my family's been digging out of the one hole for eight hundred years. It takes about a month. But since the summer it's been doing it by morning. I scraped it down to the rock, and I went home, and I went back in there with my tea still in my hand, and it was up to my knees. And there's bits of it that have started to get up off the floor and walk about, great flakes of crust, they go off down the cutting as if they were late for work. There's one at the back that I broke up on Wednesday. It had one arm. I broke it up on Thursday, and it'd got both. It isn't nasty! It said good morning to me! But I've got nowhere to *put* it all. I only wanted some hinges. Get in there and knock it back for me, before it gets round to having legs.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "What Comes Back by Morning",
+          "count": 1,
+          "zone": "where_it_grows_back"
+        },
+        {
+          "type": "kill",
+          "target": "Crust That Walked",
+          "count": 6,
+          "zone": "where_it_grows_back"
+        }
+      ],
+      "accept_text": "Don't leave any on your boots. I left a bit on my boots, and I had to get new boots.",
+      "turn_in_text": "That's the first time that I've seen the back wall since June.\n\nIt'll be there again tomorrow. I know that it will. I used to hate that about it. You do all of that work, and there's nothing to show.\n\nI made hooks for fourteen years, and every one of them's still up there, being used. I'd give anything for one of those to have been gone in the morning.\n\nI think that I'd sooner have the hinges. You can have this one. It *opens* things.",
+      "next_quest_id": null,
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Bog-Iron Leggings",
+          "slot": "legs",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 53
+          },
+          "secondary_stats": {
+            "fire_spell_power": 144
+          },
+          "armor_value": 281,
+          "required_level": 60,
+          "sell_price": 32450,
+          "identity": "fire",
+          "icon_id": "gear_inv_pants_09"
+        },
+        {
+          "name": "Bog-Iron Legplates",
+          "slot": "legs",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 40,
+            "intellect": 40
+          },
+          "secondary_stats": {
+            "attack_power": 104
+          },
+          "armor_value": 1348,
+          "required_level": 60,
+          "sell_price": 32450,
+          "identity": "crusader",
+          "icon_id": "gear_inv_pants_07"
+        },
+        {
+          "name": "Bog-Iron Wristguards",
+          "slot": "wrist",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 41
+          },
+          "secondary_stats": {
+            "nature_spell_power": 88,
+            "haste": 27
+          },
+          "armor_value": 622,
+          "required_level": 60,
+          "sell_price": 16225,
+          "identity": "storm",
+          "icon_id": "gear_inv_bracer_16"
+        }
+      ],
+      "gear_reward_gear_level": 78,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "myr_not_blood",
+      "title": "I Always Say That First",
+      "giver_npc_id": "myr_iron",
+      "zone": "myrvann",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's not blood! There, I've said it. You'd be amazed how many people come over that rise, and see me, and go straight back down it again. It's only the beds. It's bog iron, it comes up like a skin on the water, and you rake it off, and you let it dry, and you send it down to Gerda. You just have to be patient. Only I can't get *at* it. It's the hogs. They've got a taste for it, they come in and they root it all up, and they roll in it, and they go about with it all down their tusks looking like the end of the world. We had a man in here from Skarhavn, selling brushes. There was one came round the shed at him, and he left all of the brushes. I've got some lovely brushes now. If you'd clear off a few of those hogs, and you'd pick up whatever they've dug out, then I might get a load done before it's dark. That's another one that I always say. It's always just about to be dark.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Peat Hog",
+          "count": 7,
+          "zone": "myrvann"
+        },
+        {
+          "type": "fetch",
+          "target": "myrq_iron",
+          "count": 6
+        }
+      ],
+      "accept_text": "They can't turn round in a hurry. It's all neck.",
+      "turn_in_text": "That's a good heavy load. That's two dozen hinges, and a kettle.\n\nI used to come home with my hands like this, before. My little boy was three. He'd run up to the gate, and he'd stop, and he'd say, 'Is it the *bad* red?' I don't know where he got that. I'd never said anything.\n\nHe's eleven now. He helps me with the raking. He came running up to me the other night, and I'd got it all over me, right up to here, and he never even slowed down.",
+      "next_quest_id": null,
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Rust-Apron Bracers",
+          "slot": "wrist",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 28
+          },
+          "armor_value": 133,
+          "required_level": 60,
+          "sell_price": 10528,
+          "identity": "feral",
+          "icon_id": "gear_inv_bracer_17"
+        },
+        {
+          "name": "Rust-Apron Vambraces",
+          "slot": "wrist",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11
+          },
+          "secondary_stats": {
+            "attack_power": 30,
+            "haste": 9
+          },
+          "armor_value": 321,
+          "required_level": 60,
+          "sell_price": 10528,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_bracer_14"
+        },
+        {
+          "name": "Rust-Apron Cuffs",
+          "slot": "wrist",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 35
+          },
+          "armor_value": 66,
+          "required_level": 60,
+          "sell_price": 10528,
+          "identity": "shadow",
+          "icon_id": "gear_inv_bracer_08"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "myr_went_in_in_autumn",
+      "title": "She Went In in Autumn",
+      "giver_npc_id": "myr_cut",
+      "zone": "myrvann",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Have you seen a cow? She's a brown one. I ought to say that she wasn't brown when she went in. She was called Dagmar, and she was white, with a black ear. She was the best cow that I ever had. She'd come when you whistled. And she went to get a bit of grass off the edge there, it was last autumn, and it was the wrong bit of edge, and she went in up to the ears, and she gave me such a *look*. I had a rope, and I wasn't quick enough. And I thought that was the end of it. I said a few words. And then it got to be milking time, and I could hear her bell. It was coming from under the bank! She's still going about down there. She comes up for a breather, and she's got a tree growing on her, and she goes for people. She's got all of that mud following her round as if she was going to feed it. I can't have it. She was such a clean animal. Break up some of that mud, and see if you can get her to come up and stay *up*.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Cow That Went In in Autumn",
+          "count": 1,
+          "zone": "myrvann"
+        },
+        {
+          "type": "kill",
+          "target": "Mud That Sat Up",
+          "count": 4,
+          "zone": "myrvann"
+        }
+      ],
+      "accept_text": "She likes to be told what you're going to do before you do it.",
+      "turn_in_text": "Hello, old girl. Look at the *state* of you.\n\n(She's standing in the cutting with her head down, and she's dripping. She has a sniff at his sleeve. Then she puts the whole of her head under his arm, and she leaves it there.)\n\nI tried to get the tree off her, and she didn't care for it. So she's keeping it. There's a wren in it.\n\nShe's still in milk! It comes out sort of a pale tan. I had some in my tea. It tastes like *toast*.",
+      "next_quest_id": null,
+      "reward_exp": 4706,
+      "reward_gold": 18980,
+      "unique_item_defs": [
+        {
+          "name": "Peat-Cutter's Longbow",
+          "slot": "ranged",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 27,
+            "stamina": 15
+          },
+          "secondary_stats": {
+            "attack_power": 70
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 25960,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_bow_10",
+          "weapon_damage_min": 239,
+          "weapon_damage_max": 323,
+          "attack_speed": 2.7,
+          "block_value": 0
+        },
+        {
+          "name": "Peat-Cutter's Jerkin",
+          "slot": "chest",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 37
+          },
+          "secondary_stats": {
+            "attack_power": 95,
+            "hit_rating": 37
+          },
+          "armor_value": 562,
+          "required_level": 60,
+          "sell_price": 32450,
+          "identity": "assassin",
+          "icon_id": "gear_inv_chest_leather_08"
+        },
+        {
+          "name": "Peat-Cutter's Robe",
+          "slot": "chest",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 53
+          },
+          "secondary_stats": {
+            "holy_spell_power": 144
+          },
+          "armor_value": 281,
+          "required_level": 60,
+          "sell_price": 32450,
+          "identity": "holy",
+          "icon_id": "gear_inv_chest_cloth_30"
+        }
+      ],
+      "gear_reward_gear_level": 78,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "myr_ones_that_move",
+      "title": "Watch for the Ones That Move",
+      "giver_npc_id": "myr_ship",
+      "zone": "myrvann",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Can you see that one? It's over by the reeds. Now you watch it. It's not going round. It isn't coming, either. It's just *there*, and it's bobbing up and down, and it looks so friendly. That isn't one of ours. If it's somebody then it'll go along, and it'll stop for another one, and it goes up a bit when they put their hand up. You get so that you can tell who it is. That's Old Asmund, he always drifts to the left. But there's some that are only lights. There's nobody holding them! They came down off the wreck, or they came up out of the pools, I don't know. They'll sit there in the worst bit of the whole fen looking like somebody's kitchen window. That's what did for this ship. She'd two hundred people on her, and she was coming down, and she saw a light and she thought that it was somebody. I'm not having that. We've got new ones out there who don't know the difference yet. You go and put out some of the lights that are lying, and I'll shout if you go for a real one.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Light That's Lying",
+          "count": 8,
+          "zone": "myrvann"
+        }
+      ],
+      "accept_text": "Put your hand up at it. If it's a person, then they'll put theirs up.",
+      "turn_in_text": "That's better, that's only us now. There's forty-one of them out tonight. No, that's forty-two.\n\nThere'd been one that I couldn't make out. It was going round and round in the same place, and it kept on stopping. I'd nearly sent you after it. It's that new girl. She's just *awful* at it.\n\nI put my lamp up on the mast. I never thought to do that before. She looked up, and she stood there for ages. And then she waved at me with the pole, and she fell in.",
+      "next_quest_id": null,
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Mast-Sitter's Hauberk",
+          "slot": "chest",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 12
+          },
+          "secondary_stats": {
+            "attack_power": 33,
+            "crit_chance_physical": 12
+          },
+          "armor_value": 309,
+          "required_level": 60,
+          "sell_price": 21055,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_chest_chain_13"
+        },
+        {
+          "name": "Mast-Sitter's Breastplate",
+          "slot": "chest",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 19,
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "attack_power": 27,
+            "crit_chance_physical": 8
+          },
+          "armor_value": 463,
+          "required_level": 60,
+          "sell_price": 21055,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_plate04"
+        },
+        {
+          "name": "Mast-Sitter's Cloak",
+          "slot": "back",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 17
+          },
+          "secondary_stats": {
+            "defense_rating": 11,
+            "dodge_rating": 7
+          },
+          "armor_value": 59,
+          "required_level": 60,
+          "sell_price": 11580,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_misc_cape_15"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "myr_dont_like_the_look",
+      "title": "The One That I Don't Like the Look Of",
+      "giver_npc_id": "myr_pool",
+      "zone": "myrvann",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Can I borrow you? I need somebody who weighs about what you weigh. I've got a rope. No, come back, it isn't like that. There's a thousand and one. I do them all, every day, and I do them in a different order so that I don't get lazy. You look in, and there's the sky, and there's you, and there's a bit of weed, and you go on to the next. And there's one of them, and I've never written down which, since it isn't always there. You look in, and there's the sky. That's the lot. There isn't any *you* in it. I've stood there and I've waved. It took me a week to see what was wrong. The sky's not on the top of it, the way that you'd get on the rest of them. It's at the *bottom*. I've told people, and they've said, 'Hreidar, have a lie-down.' I'd only like for somebody else to have seen it. Have a look in an ordinary one first, so that you'll know. It's the one just up from here. And then go and drop a stone in the other.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "myrvann",
+          "label": "Look in an ordinary pool, and then drop a stone in the other one",
+          "spots": [
+            {
+              "x": 58,
+              "y": 128,
+              "text": "It's a pool like the rest of them. It's round, and it's black, and it's got a bit of weed in it. There's a cloud. There's you, looking down at yourself, with the evening behind your head.\n\nYou drop a stone in. It goes 'plop,' and you go all to pieces, and then you come back together again.",
+              "r": 3
+            },
+            {
+              "x": 62,
+              "y": 183,
+              "text": "It's a pool, and it's as round as a plate. There isn't any weed.\n\nThere's a cloud in it, and it's going the wrong way. You lean over a bit. You're not there.\n\nYou drop the stone.\n\nIt doesn't go 'plop.' It goes in without making any sort of a ring, and you can see it. You can still see it. It's getting smaller. It's falling, and it's turning over, and there's the sun on it. A long, long way down, on the other side of all that blue, there's something green, with a white edge to it, and there's a thread of smoke coming up off it, as fine as a hair.\n\nSomebody's got a fire going. It's morning, down there.\n\nThere's grass under your fingers, and you've got two good handfuls of it. You don't remember lying down.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "Lie down flat, and don't point at it.",
+      "turn_in_text": "You saw it. You did, you've gone a funny color! You can sit down, that bit's all right, I've sat on it.\n\nI forget, you know. You go about, and there's mud, and there's cows, and you think, 'This is the ground.' And then you look in that.\n\nWhat do you think it *is*, that green bit? Do you think that there's anybody there?\n\nYou've *been* there? You're having me on.\n\nIs it wet?",
+      "next_quest_id": null,
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Pool-Counter's Gloves",
+          "slot": "hands",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 34
+          },
+          "armor_value": 66,
+          "required_level": 60,
+          "sell_price": 13686,
+          "identity": "void",
+          "icon_id": "gear_inv_gauntlets_12"
+        },
+        {
+          "name": "Pool-Counter's Gauntlets",
+          "slot": "hands",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 30,
+            "crit_chance_spell": 6
+          },
+          "armor_value": 214,
+          "required_level": 60,
+          "sell_price": 13686,
+          "identity": "mail_caster",
+          "icon_id": "gear_inv_gauntlets_07"
+        },
+        {
+          "name": "Pool-Counter's Grips",
+          "slot": "hands",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 17,
+            "agility": 11
+          },
+          "secondary_stats": {
+            "dodge_rating": 8
+          },
+          "armor_value": 133,
+          "required_level": 60,
+          "sell_price": 13686,
+          "identity": "bear",
+          "icon_id": "gear_inv_gauntlets_09"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "myr_a_chair_each",
+      "title": "A Chair Each",
+      "giver_npc_id": "myr_brown",
+      "zone": "myrvann",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Shut the gate, would you, there's a draft gets in, and old Hrut feels it. He doesn't, of course. But you get into the way of saying it. I found him when I was digging my potatoes. I put the spade in, and there was an ear. He'd been in there for four hundred years, and he'd got every hair on his head, and he had a face on him as if he'd just that minute thought of something nice. I ran a mile. And then I thought, 'You can't leave him there with one ear out.' And after that we kept on finding them. I've got five. They all of them look so *comfortable*. I don't sleep, you know, none of us do, and I used to go round in a punt with the rest of them. But I found that I'd sooner come up here and sit. I tell them what's gone on. It's Sunday, and I like to do their hair, and I've gone and put my wrist out. You needn't be frightened of it. Go and do Hrut's, and then say good evening to the others. It's only manners.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "myrvann",
+          "label": "Do old Hrut's hair, and say good evening to the others",
+          "spots": [
+            {
+              "x": 160,
+              "y": 214,
+              "text": "He's the color of a good saddle. He's got his eyes shut, and his chin's on his chest, and there's a crease in his cheek from where he was lying on it.\n\nYou comb his hair. It's red, and it's very soft. You do the parting on the left, since that's where it wants to go.\n\nYou find that you've told him where you've been all day. You hadn't meant to. It's a good chair for it.",
+              "r": 3
+            },
+            {
+              "x": 166,
+              "y": 216,
+              "text": "You say good evening to the others. There's his sister, with her hands in her lap. There's a boy with a flute, and there's an old woman with a cat on her knee, and the cat's four hundred years old as well. There's a big man who's got one shoe.\n\nThe wind's dropped. The lights are going round, a long way off.\n\nNone of them says anything. It's nice, though. It's like when everybody's had their dinner.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "He likes it off his collar, and he doesn't like it pulled.",
+      "turn_in_text": "Oh, you've done him *nicely*. Doesn't he look well? You've got a light hand.\n\nPeople think that it's morbid. I did the red work for twenty-six years, dear, and I never knew what I was touching. We weren't to think about it. And now I've got five of them, and I know which one likes the window.\n\nThey're the first people that I ever looked after. I look at that face, and I think that somebody ought to know what he was called, and what he found so funny, and it might as well be me.\n\nYou'll come and see us again? He'll be asking.",
+      "next_quest_id": null,
+      "reward_exp": 3620,
+      "reward_gold": 14600,
+      "unique_item_defs": [
+        {
+          "name": "Sunday-Best Handguards",
+          "slot": "hands",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 17,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 13,
+            "dodge_rating": 7
+          },
+          "armor_value": 321,
+          "required_level": 60,
+          "sell_price": 13686,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_20"
+        },
+        {
+          "name": "Sunday-Best Staff",
+          "slot": "main_hand",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 44
+          },
+          "secondary_stats": {
+            "spell_power": 56,
+            "crit_chance_spell": 16
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 26319,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_32",
+          "weapon_damage_min": 55,
+          "weapon_damage_max": 74,
+          "attack_speed": 3.0,
+          "block_value": 0
+        },
+        {
+          "name": "Sunday-Best Hood",
+          "slot": "head",
+          "item_level": 77,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 30,
+            "crit_chance_spell": 13
+          },
+          "armor_value": 81,
+          "required_level": 60,
+          "sell_price": 16844,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_helmet_27"
+        }
+      ],
+      "gear_reward_gear_level": 77,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}

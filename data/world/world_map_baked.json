@@ -7794,9 +7794,181 @@
      ],
      "next": [
       {
+       "to": "Holmgang",
+       "x": 10,
+       "y": 110,
+       "continent": "thunvald"
+      },
+      {
        "to": "Stenhald",
        "x": 132,
        "y": 246,
+       "continent": "thunvald"
+      },
+      {
+       "to": "Stenmel",
+       "x": 256,
+       "y": 148,
+       "continent": "thunvald"
+      }
+     ]
+    },
+    "Holmgang": {
+     "w": 272,
+     "h": 252,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "holmgang.png",
+     "ways": [
+      {
+       "to": "What Was Sworn",
+       "x": 42,
+       "y": 44,
+       "kind": "cave"
+      },
+      {
+       "to": "The Losers' Hall",
+       "x": 136,
+       "y": 78,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Shield Cellar",
+       "x": 244,
+       "y": 26,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Tordenvik",
+       "x": 8,
+       "y": 108,
+       "continent": "thunvald"
+      },
+      {
+       "to": "Myrvann",
+       "x": 96,
+       "y": 246,
+       "continent": "thunvald"
+      },
+      {
+       "to": "Regndal",
+       "x": 264,
+       "y": 150,
+       "continent": "thunvald"
+      }
+     ]
+    },
+    "Stenmel": {
+     "w": 272,
+     "h": 260,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "stenmel.png",
+     "ways": [
+      {
+       "to": "Under the Dune",
+       "x": 30,
+       "y": 236,
+       "kind": "cave"
+      },
+      {
+       "to": "Behind the Face",
+       "x": 222,
+       "y": 84,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Reject Pile",
+       "x": 246,
+       "y": 134,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Regndal",
+       "x": 8,
+       "y": 150,
+       "continent": "thunvald"
+      }
+     ]
+    },
+    "Tordenvik": {
+     "w": 276,
+     "h": 256,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "tordenvik.png",
+     "ways": [
+      {
+       "to": "Where the Thunder Goes",
+       "x": 48,
+       "y": 176,
+       "kind": "cave"
+      },
+      {
+       "to": "The Jar House",
+       "x": 226,
+       "y": 32,
+       "kind": "dungeon"
+      },
+      {
+       "to": "Where It Went In",
+       "x": 236,
+       "y": 196,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Holmgang",
+       "x": 266,
+       "y": 150,
+       "continent": "thunvald"
+      }
+     ]
+    },
+    "Myrvann": {
+     "w": 268,
+     "h": 260,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "myrvann.png",
+     "ways": [
+      {
+       "to": "The Hollow Bank",
+       "x": 26,
+       "y": 218,
+       "kind": "cave"
+      },
+      {
+       "to": "The Sunk Muster",
+       "x": 218,
+       "y": 46,
+       "kind": "dungeon"
+      },
+      {
+       "to": "Where It Grows Back",
+       "x": 244,
+       "y": 116,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Holmgang",
+       "x": 134,
+       "y": 14,
        "continent": "thunvald"
       }
      ]
@@ -8369,6 +8541,24 @@
    "y": 146,
    "continent": "eastern_kingdoms"
   },
+  "What Was Sworn": {
+   "zone": "Holmgang",
+   "x": 42,
+   "y": 44,
+   "continent": "thunvald"
+  },
+  "The Losers' Hall": {
+   "zone": "Holmgang",
+   "x": 136,
+   "y": 78,
+   "continent": "thunvald"
+  },
+  "The Shield Cellar": {
+   "zone": "Holmgang",
+   "x": 244,
+   "y": 26,
+   "continent": "thunvald"
+  },
   "The Old Race": {
    "zone": "Kvernfoss",
    "x": 14,
@@ -8446,6 +8636,24 @@
    "x": 156,
    "y": 169,
    "continent": "kalimdor"
+  },
+  "The Hollow Bank": {
+   "zone": "Myrvann",
+   "x": 26,
+   "y": 218,
+   "continent": "thunvald"
+  },
+  "The Sunk Muster": {
+   "zone": "Myrvann",
+   "x": 218,
+   "y": 46,
+   "continent": "thunvald"
+  },
+  "Where It Grows Back": {
+   "zone": "Myrvann",
+   "x": 244,
+   "y": 116,
+   "continent": "thunvald"
   },
   "The Kodo Road": {
    "zone": "Nadir",
@@ -8679,6 +8887,24 @@
    "zone": "Stenhald",
    "x": 241,
    "y": 34,
+   "continent": "thunvald"
+  },
+  "Under the Dune": {
+   "zone": "Stenmel",
+   "x": 30,
+   "y": 236,
+   "continent": "thunvald"
+  },
+  "Behind the Face": {
+   "zone": "Stenmel",
+   "x": 222,
+   "y": 84,
+   "continent": "thunvald"
+  },
+  "The Reject Pile": {
+   "zone": "Stenmel",
+   "x": 246,
+   "y": 134,
    "continent": "thunvald"
   },
   "Sun Rock Retreat": {
@@ -9718,6 +9944,24 @@
    "x": 18,
    "y": 78,
    "continent": "kalimdor"
+  },
+  "Where the Thunder Goes": {
+   "zone": "Tordenvik",
+   "x": 48,
+   "y": 176,
+   "continent": "thunvald"
+  },
+  "The Jar House": {
+   "zone": "Tordenvik",
+   "x": 226,
+   "y": 32,
+   "continent": "thunvald"
+  },
+  "Where It Went In": {
+   "zone": "Tordenvik",
+   "x": 236,
+   "y": 196,
+   "continent": "thunvald"
   },
   "The Old Drag": {
    "zone": "Under the Drag",

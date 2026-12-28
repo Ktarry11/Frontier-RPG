@@ -644,6 +644,14 @@ ICON_PINS = {"hb_hand_of_the_queen": "gear_inv_gauntlets_15", "hb_admirals_long_
 SEA_ICON = {"The Heart Below": "gear_epic_hx_hide_of_the_oldest_herd"}
 
 HEROIC_ONLY = {
+    "The Recruiter, Very Well Preserved": ("myr_crust_from_her_kitchen", "Crust From Her Kitchen", "trinket", "accessory", None, "str_int_hybrid",
+                                           "He'd kept it in his pocket for three hundred years. It's gone brown, and it still smells of bread.", None),
+    "The Storm Queen, Come for Her Children": ("trd_audgeirs_spoon", "Audgeir's Spoon", "neck", "accessory", None, "int_caster",
+                                               "It's very small, and it's been polished until you can see your face in it. There are forty-four marks on the handle.", None),
+    "The First of Her": ("stm_first_veil", "The Sheet Off the Block", "shoulder", "armor", "cloth", "healer",
+                         "It still smells a bit of burned toast. Somebody'd kept it folded up for eight years.", None),
+    "Hrolf, Who's Never Lost": ("hlm_hrolfs_coat", "Hrolf's Gray Coat", "chest", "armor", "leather", "rogue_crit",
+                                "Ottar's been holding it for forty years. It's never had a mark on it, and it's still warm.", None),
     "Ragnfrid, Who's Still Waiting": ("rgn_ring_out_of_the_gutter", "Cloak With a Gutter Round the Hood", "back", "armor", "cloth", "int_caster",
                                       "It lets it out at the back, down a little tail. There's something stuck in it, and you can feel it with your thumb.", None),
     "King Eystein, Who Said He'd Carve": ("stn_never_sat_down", "Legplates That Never Sat Down", "legs", "armor", "plate", "str_physical",

@@ -161,11 +161,11 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 12
+            "stamina": 25
           },
           "secondary_stats": {
-            "block_value": 16,
-            "defense_rating": 9
+            "defense_rating": 14,
+            "dodge_rating": 8
           },
           "armor_value": 392,
           "required_level": 60,
@@ -182,10 +182,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 11
+            "intellect": 15
           },
           "secondary_stats": {
-            "spell_power": 26
+            "spell_power": 18,
+            "crit_chance_spell": 5
           },
           "armor_value": 59,
           "required_level": 60,
@@ -350,7 +351,8 @@
             "intellect": 10
           },
           "secondary_stats": {
-            "attack_power": 26
+            "attack_power": 19,
+            "crit_chance_physical": 6
           },
           "armor_value": 321,
           "required_level": 60,
@@ -561,11 +563,11 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 16
+            "strength": 27
           },
           "secondary_stats": {
-            "attack_power": 43,
-            "haste": 13
+            "attack_power": 24,
+            "crit_chance_physical": 7
           },
           "armor_value": 463,
           "required_level": 60,
@@ -1038,11 +1040,12 @@
           "weapon_type": "polearm",
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 30,
-            "stamina": 17
+            "agility": 36,
+            "stamina": 20
           },
           "secondary_stats": {
-            "attack_power": 76
+            "attack_power": 51,
+            "crit_chance_physical": 15
           },
           "armor_value": 0,
           "required_level": 60,
@@ -1720,11 +1723,12 @@
           "weapon_type": "sword_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 84,
-            "stamina": 47
+            "strength": 101,
+            "stamina": 57
           },
           "secondary_stats": {
-            "attack_power": 214
+            "attack_power": 144,
+            "crit_chance_physical": 43
           },
           "armor_value": 0,
           "required_level": 60,

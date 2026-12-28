@@ -75,6 +75,10 @@ ZONE_NEEDS_RAID = {z: _THUNVALD for z in (
     "Haugland", "The Long Barrow", "The Hanging Graves", "The Crowned Sett",          # docs/haugland_brief.md
     "Stenhald", "The Long Feast", "The Chimney Stair", "Under the Boards",          # docs/stenhald_brief.md
     "Regndal", "The Rain-Wives' Hall", "Where It Turns Round", "Inside Old Drip",          # docs/regndal_brief.md
+    "Holmgang", "The Losers' Hall", "What Was Sworn", "The Shield Cellar",          # docs/holmgang_brief.md
+    "Stenmel", "Behind the Face", "Under the Dune", "The Reject Pile",          # docs/stenmel_brief.md
+    "Tordenvik", "The Jar House", "Where It Went In", "Where the Thunder Goes",          # docs/tordenvik_brief.md
+    "Myrvann", "The Sunk Muster", "Where It Grows Back", "The Hollow Bank",          # docs/myrvann_brief.md
 )}
 #: what each of the ways in looks like until then
 _RAID_REFUSALS = {
@@ -114,7 +118,7 @@ _PRESTIGE_REFUSALS = {
 
 #: Where a player who is in a gated zone without the level for it (prestige) is put: outside its front door.
 ZONE_FALLBACK = {
-    **{z: ("Hinterlands West", 194, 26) for z in ("Barskog", "The Night Hall", "Inside the Grandmother", "The Winter Den", "Haugland", "The Long Barrow", "The Hanging Graves", "The Crowned Sett", "Stenhald", "The Long Feast", "The Chimney Stair", "Under the Boards", "Regndal", "The Rain-Wives' Hall", "Where It Turns Round", "Inside Old Drip")},
+    **{z: ("Hinterlands West", 194, 26) for z in ("Barskog", "The Night Hall", "Inside the Grandmother", "The Winter Den", "Haugland", "The Long Barrow", "The Hanging Graves", "The Crowned Sett", "Stenhald", "The Long Feast", "The Chimney Stair", "Under the Boards", "Regndal", "The Rain-Wives' Hall", "Where It Turns Round", "Inside Old Drip", "Holmgang", "The Losers' Hall", "What Was Sworn", "The Shield Cellar", "Stenmel", "Behind the Face", "Under the Dune", "The Reject Pile", "Tordenvik", "The Jar House", "Where It Went In", "Where the Thunder Goes", "Myrvann", "The Sunk Muster", "Where It Grows Back", "The Hollow Bank")},
     **{z: ("Durotar", 103, 42) for z in ("Sunnavang", "The Tithe Barn", "The Mole Run", "The Turnip Cellar", "Kvernfoss", "The Ninth Mill", "Behind the Last Fall", "The Old Race")},
     **{z: ("Aurelion", 222, 98) for z in ("Skarhavn", "The Upturned Keel", "The Salting Cellar", "The Bell Pool", "Vidmark", "The Hollow Reeve", "Under Her Apron", "The Short One's Quarry")},
     **{z: ("The Undelivered", 148, 16) for z in ("Erythra", "The Warmworks", "The Long Flue", "The Cold Cellar")},

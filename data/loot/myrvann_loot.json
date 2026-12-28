@@ -1,0 +1,824 @@
+{
+  "_notes": "Myrvann's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/myrvann_data.py.",
+  "The Cow That Went In in Autumn": [
+    {
+      "name": "Bell Heard Under the Water",
+      "slot": "neck",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 85,
+        "mp5": 7
+      },
+      "stat_template": "spi_healer",
+      "item_id": "myr_bell_heard_under_the_water"
+    },
+    {
+      "name": "Hide Tanned by the Bog Itself",
+      "slot": "chest",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 74,
+        "stamina": 74
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 595,
+      "stat_template": "agi_physical",
+      "item_id": "myr_hide_tanned_by_the_bog_itself"
+    },
+    {
+      "name": "Three-Hundred-Year Hoof",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 46,
+        "stamina": 62
+      },
+      "secondary_stats": {
+        "defense_rating": 40,
+        "parry_rating": 24
+      },
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "myr_three_hundred_year_hoof"
+    },
+    {
+      "name": "Milking-Stool Shield",
+      "slot": "off_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 64
+      },
+      "armor_value": 1851,
+      "block_value": 216,
+      "stat_template": "str_physical",
+      "item_id": "myr_milking_stool_shield",
+      "secondary_stats": {
+        "defense_rating": 26,
+        "hit_rating": 18
+      }
+    }
+  ],
+  "The Owl Who Won't Say": [
+    {
+      "name": "Mask of the Shut Beak",
+      "slot": "head",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 64,
+        "agility": 42
+      },
+      "secondary_stats": {
+        "dodge_rating": 32
+      },
+      "armor_type": "leather",
+      "armor_value": 504,
+      "stat_template": "agi_physical",
+      "item_id": "myr_mask_of_the_shut_beak",
+      "identity": "bear",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Feather That Makes No Sound",
+      "slot": "back",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 28,
+        "intellect": 28
+      },
+      "secondary_stats": {
+        "attack_power": 50,
+        "hit_rating": 16
+      },
+      "armor_type": "cloth",
+      "armor_value": 183,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "myr_feather_that_makes_no_sound"
+    },
+    {
+      "name": "Secret, Set in Amber",
+      "slot": "ring",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 36,
+        "stamina": 36
+      },
+      "secondary_stats": {
+        "spell_power": 47
+      },
+      "stat_template": "int_caster",
+      "item_id": "myr_secret,_set_in_amber"
+    },
+    {
+      "name": "Night-Eye Wand",
+      "slot": "ranged",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 27
+      },
+      "secondary_stats": {
+        "spell_power": 70,
+        "crit_chance_spell": 19
+      },
+      "weapon_damage_min": 253,
+      "weapon_damage_max": 342,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "myr_night_eye_wand"
+    }
+  ],
+  "The Eel That's Nearly a Road": [
+    {
+      "name": "Greaves for a Moving Road",
+      "slot": "legs",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 36
+      },
+      "secondary_stats": {
+        "healing_power": 134,
+        "mp5": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 1429,
+      "stat_template": "spi_healer",
+      "item_id": "myr_greaves_for_a_moving_road",
+      "identity": "plate_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Bend in the Road",
+      "slot": "ranged",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 32,
+        "intellect": 32
+      },
+      "secondary_stats": {
+        "attack_power": 56
+      },
+      "weapon_damage_min": 253,
+      "weapon_damage_max": 342,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "myr_bend_in_the_road"
+    },
+    {
+      "name": "Slick-Scale Cinch",
+      "slot": "waist",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 35,
+        "intellect": 35
+      },
+      "secondary_stats": {
+        "attack_power": 63,
+        "haste": 20
+      },
+      "armor_type": "mail",
+      "armor_value": 659,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "myr_slick_scale_cinch"
+    },
+    {
+      "name": "Plank With Teeth in It",
+      "slot": "two_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 106,
+        "stamina": 141
+      },
+      "secondary_stats": {
+        "defense_rating": 82
+      },
+      "weapon_damage_min": 402,
+      "weapon_damage_max": 543,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "myr_plank_with_teeth_in_it"
+    }
+  ],
+  "The Signpost That Got In First": [
+    {
+      "name": "Arm of the Lying Signpost",
+      "slot": "two_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 81,
+        "spirit": 81
+      },
+      "secondary_stats": {
+        "healing_power": 220
+      },
+      "weapon_damage_min": 163,
+      "weapon_damage_max": 221,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "myr_arm_of_the_lying_signpost"
+    },
+    {
+      "name": "Gloves That Point",
+      "slot": "hands",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 31
+      },
+      "secondary_stats": {
+        "spell_power": 78,
+        "crit_chance_spell": 21
+      },
+      "armor_type": "cloth",
+      "armor_value": 206,
+      "stat_template": "int_caster",
+      "item_id": "myr_gloves_that_point"
+    },
+    {
+      "name": "Boots That Went the Long Way",
+      "slot": "feet",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 36,
+        "intellect": 36
+      },
+      "secondary_stats": {
+        "attack_power": 62
+      },
+      "armor_type": "mail",
+      "armor_value": 659,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "myr_boots_that_went_the_long_way"
+    },
+    {
+      "name": "Ring for the Other Left",
+      "slot": "ring",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 46,
+        "stamina": 46
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "myr_ring_for_the_other_left"
+    }
+  ],
+  "The Butter That Nobody Came Back For": [
+    {
+      "name": "Butter-Paddle of Good Oak",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "intellect": 37,
+        "spirit": 37
+      },
+      "secondary_stats": {
+        "healing_power": 97
+      },
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "myr_butter_paddle_of_good_oak"
+    },
+    {
+      "name": "Smooth Leather Sleeves",
+      "slot": "wrist",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 51,
+        "agility": 51
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 412,
+      "stat_template": "agi_physical",
+      "item_id": "myr_smooth_leather_sleeves"
+    },
+    {
+      "name": "Dairy-Cold Pendant",
+      "slot": "neck",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 24,
+        "spirit": 24
+      },
+      "secondary_stats": {
+        "healing_power": 65,
+        "mp5": 5
+      },
+      "stat_template": "spi_healer",
+      "item_id": "myr_dairy_cold_pendant"
+    },
+    {
+      "name": "Larder-Door Breastplate",
+      "slot": "chest",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 75
+      },
+      "secondary_stats": {
+        "defense_rating": 58,
+        "dodge_rating": 39
+      },
+      "armor_type": "plate",
+      "armor_value": 1429,
+      "stat_template": "str_physical",
+      "item_id": "myr_larder_door_breastplate"
+    }
+  ],
+  "Sergeant Hauk, Still Calling the Roll": [
+    {
+      "name": "Hauk's Roll, Nobody Absent",
+      "slot": "off_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 74,
+        "mp5": 6
+      },
+      "stat_template": "spi_healer",
+      "item_id": "myr_hauks_roll,_nobody_absent"
+    },
+    {
+      "name": "Sergeant's Brown Pauldrons",
+      "slot": "shoulder",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 39,
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 37,
+        "hit_rating": 25
+      },
+      "armor_type": "plate",
+      "armor_value": 1209,
+      "stat_template": "str_physical",
+      "item_id": "myr_sergeants_brown_pauldrons"
+    },
+    {
+      "name": "Whistle-Cord of the Muster",
+      "slot": "neck",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 28,
+        "stamina": 36
+      },
+      "secondary_stats": {
+        "defense_rating": 34,
+        "dodge_rating": 20
+      },
+      "stat_template": "str_physical",
+      "item_id": "myr_whistle_cord_of_the_muster"
+    },
+    {
+      "name": "Drill-Hall Halberd",
+      "slot": "two_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 94,
+        "intellect": 94
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 58,
+        "hit_rating": 56
+      },
+      "weapon_damage_min": 402,
+      "weapon_damage_max": 543,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "myr_drill_hall_halberd"
+    }
+  ],
+  "The Nail That Kept On Growing": [
+    {
+      "name": "It Was a Nail Once",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 63,
+        "agility": 63
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "myr_it_was_a_nail_once"
+    },
+    {
+      "name": "Rust-Layered Helm",
+      "slot": "head",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 83
+      },
+      "secondary_stats": {
+        "defense_rating": 45,
+        "parry_rating": 27
+      },
+      "armor_type": "plate",
+      "armor_value": 1209,
+      "stat_template": "str_physical",
+      "item_id": "myr_rust_layered_helm"
+    },
+    {
+      "name": "Hammer That Was Hit Back",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 47,
+        "stamina": 63
+      },
+      "secondary_stats": {
+        "defense_rating": 37
+      },
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "myr_hammer_that_was_hit_back"
+    },
+    {
+      "name": "Ring Raked Out of the Beds",
+      "slot": "ring",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 27,
+        "stamina": 27
+      },
+      "secondary_stats": {
+        "spell_power": 67,
+        "haste": 17
+      },
+      "stat_template": "str_int_hybrid",
+      "item_id": "myr_ring_raked_out_of_the_beds"
+    }
+  ],
+  "The Recruiter, Very Well Preserved": [
+    {
+      "name": "Recruiter's Red Mantle, Gone Brown",
+      "slot": "shoulder",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 27,
+        "spirit": 22
+      },
+      "secondary_stats": {
+        "healing_power": 120
+      },
+      "armor_type": "cloth",
+      "armor_value": 252,
+      "stat_template": "spi_healer",
+      "item_id": "myr_recruiters_red_mantle,_gone_brown",
+      "identity": "high_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Chain of Office of the Muster",
+      "slot": "waist",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 40,
+        "dodge_rating": 27
+      },
+      "armor_type": "plate",
+      "armor_value": 989,
+      "stat_template": "str_physical",
+      "item_id": "myr_chain_of_office_of_the_muster"
+    },
+    {
+      "name": "Handshake That Doesn't Let Go",
+      "slot": "hands",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 40,
+        "stamina": 50
+      },
+      "secondary_stats": {
+        "defense_rating": 30
+      },
+      "armor_type": "plate",
+      "armor_value": 989,
+      "stat_template": "str_physical",
+      "item_id": "myr_handshake_that_doesnt_let_go"
+    },
+    {
+      "name": "Quill That Signs You Up",
+      "slot": "off_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "spell_power": 32,
+        "haste": 8
+      },
+      "stat_template": "int_caster",
+      "item_id": "myr_quill_that_signs_you_up"
+    }
+  ],
+  "The Wrong Pool, From Underneath": [
+    {
+      "name": "Robe With the Sky for a Lining",
+      "slot": "chest",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 70
+      },
+      "secondary_stats": {
+        "spell_power": 89,
+        "crit_chance_spell": 25
+      },
+      "armor_type": "cloth",
+      "armor_value": 297,
+      "stat_template": "int_caster",
+      "item_id": "myr_robe_with_the_sky_for_a_lining"
+    },
+    {
+      "name": "Scale of the Other Side",
+      "slot": "off_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 69
+      },
+      "armor_value": 1851,
+      "block_value": 216,
+      "stat_template": "str_physical",
+      "item_id": "myr_scale_of_the_other_side",
+      "secondary_stats": {
+        "defense_rating": 25,
+        "dodge_rating": 15
+      }
+    },
+    {
+      "name": "Leggings That Are Still Falling",
+      "slot": "legs",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 51,
+        "agility": 51
+      },
+      "secondary_stats": {
+        "attack_power": 92,
+        "haste": 29
+      },
+      "armor_type": "leather",
+      "armor_value": 595,
+      "stat_template": "agi_physical",
+      "item_id": "myr_leggings_that_are_still_falling"
+    },
+    {
+      "name": "A Long Way Down",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "agility": 63,
+        "stamina": 63
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "myr_a_long_way_down"
+    }
+  ],
+  "What Comes Back by Morning": [
+    {
+      "name": "Gauntlets, and More Gauntlets",
+      "slot": "hands",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 68
+      },
+      "secondary_stats": {
+        "dodge_rating": 27,
+        "parry_rating": 22
+      },
+      "armor_type": "plate",
+      "armor_value": 989,
+      "stat_template": "str_physical",
+      "item_id": "myr_gauntlets,_and_more_gauntlets"
+    },
+    {
+      "name": "Red-Crust Cleaver",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 42,
+        "stamina": 57
+      },
+      "secondary_stats": {
+        "defense_rating": 37,
+        "dodge_rating": 22
+      },
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "myr_red_crust_cleaver"
+    },
+    {
+      "name": "Bracelet One Size Bigger Than Yesterday",
+      "slot": "wrist",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 36,
+        "intellect": 36
+      },
+      "secondary_stats": {
+        "attack_power": 62
+      },
+      "armor_type": "mail",
+      "armor_value": 659,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "myr_bracelet_one_size_bigger_than_yesterday"
+    },
+    {
+      "name": "Hot Pebble",
+      "slot": "off_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "spell_power": 29,
+        "haste": 8
+      },
+      "stat_template": "int_caster",
+      "item_id": "myr_hot_pebble"
+    }
+  ],
+  "The Eel Who Knows Where Everybody Went": [
+    {
+      "name": "Row of Somebody's Buttons",
+      "slot": "neck",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 31,
+        "agility": 31
+      },
+      "secondary_stats": {
+        "attack_power": 57,
+        "haste": 18
+      },
+      "stat_template": "agi_physical",
+      "item_id": "myr_row_of_somebodys_buttons"
+    },
+    {
+      "name": "Cowl of the Hollow Bank",
+      "slot": "head",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 117,
+        "mp5": 10
+      },
+      "armor_type": "cloth",
+      "armor_value": 252,
+      "stat_template": "spi_healer",
+      "item_id": "myr_cowl_of_the_hollow_bank"
+    },
+    {
+      "name": "Tray-Sized Scale",
+      "slot": "back",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 46
+      },
+      "secondary_stats": {
+        "defense_rating": 35,
+        "dodge_rating": 24
+      },
+      "armor_type": "cloth",
+      "armor_value": 183,
+      "stat_template": "str_physical",
+      "item_id": "myr_tray_sized_scale"
+    },
+    {
+      "name": "Eelskin Ankle-Boots",
+      "slot": "feet",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 31,
+        "agility": 31
+      },
+      "secondary_stats": {
+        "attack_power": 56,
+        "crit_chance_physical": 17
+      },
+      "armor_type": "leather",
+      "armor_value": 412,
+      "stat_template": "agi_physical",
+      "item_id": "myr_eelskin_ankle_boots"
+    }
+  ]
+}

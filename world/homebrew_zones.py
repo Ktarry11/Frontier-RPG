@@ -202,6 +202,26 @@ ZONES = {
         open={"Regndal": "handbuilt_home_regndal"}, deeps="handbuilt_home_regndal_deeps", dungeon=("The Rain-Wives' Hall",),
         doors=[("Stenhald", (158, 36), (158, 43), "cave_entrances/ent_th_north_door", (14, 13), "Regndal", (132, 238))], biome="mythical_forest",
         backgrounds={"Regndal": "th_canopyfloor", "Hengeby": "th_ropetown", "The Rising": "th_deepgorge", "The Catching Nets": "th_deepgorge", "The Rain-Wives' Hall": "th_drownedtemple", "Where It Turns Round": "th_turnsround", "Inside Old Drip": "th_insidedrip", "The Croc Shallows": "th_shallows", "The Orchid Walk": "th_orchidwalk", "The Dry": "th_thedry"}, effects="REGNDAL"),
+    # sixty islands with a ring on every one, and whoever wins was right (docs/holmgang_brief.md; 60)
+    "Holmgang": dict(
+        open={"Holmgang": "handbuilt_home_holmgang"}, deeps="handbuilt_home_holmgang_deeps", dungeon=("The Losers' Hall",),
+        doors=[("Regndal", (10, 110), (15, 111), "cave_entrances/ent_gate_standing_stones", (9, 8), "Holmgang", (256, 150))], biome="mythical_forest",
+        backgrounds={"Holmgang": "th_duelisle", "Skjoldby": "th_shieldcamp", "The Seconds' Camp": "th_shieldcamp", "The Clear Water": "th_glasslake", "The Losers' Hall": "th_glasslake", "The Oath Stone": "th_oathstone", "What Was Sworn": "th_sworn", "The Shield Cellar": "th_shieldcellar", "The Reed Isles": "th_reedisles", "The Near Shore": "th_nearshore"}, effects="HOLMGANG"),
+    # white sand, and every grain of it was a statue of somebody (docs/stenmel_brief.md; 60)
+    "Stenmel": dict(
+        open={"Stenmel": "handbuilt_home_stenmel"}, deeps="handbuilt_home_stenmel_deeps", dungeon=("Behind the Face",),
+        doors=[("Regndal", (256, 148), (252, 150), "cave_entrances/ent_gate_stone_pillars", (9, 8), "Stenmel", (16, 150))], biome="desert",
+        backgrounds={"Stenmel": "th_whitedunes", "Meitilby": "th_carversquarter", "The Quarry Steps": "th_carversquarter", "The Sand Fall": "th_sandfall", "Behind the Face": "th_insideface", "The Avenue of Names": "th_avenue", "The Blank Field": "th_blankfield", "Under the Dune": "th_underdune", "The Reject Pile": "th_rejectpile"}, effects="STENMEL"),
+    # they farm lightning, and they put it up in jars, and this year it's coming up (docs/tordenvik_brief.md; 60)
+    "Tordenvik": dict(
+        open={"Tordenvik": "handbuilt_home_tordenvik"}, deeps="handbuilt_home_tordenvik_deeps", dungeon=("The Jar House",),
+        doors=[("Holmgang", (8, 108), (12, 110), "cave_entrances/ent_gate_standing_stones", (9, 8), "Tordenvik", (258, 150))], biome="mythical_forest",
+        backgrounds={"Tordenvik": "th_stormcoast", "Gnistby": "th_sparktown", "The Long Rods": "th_longrods", "The Struck Field": "th_longrods", "The Jar House": "th_jarhouse", "The Kettle Stacks": "th_kettlestacks", "The Cloud Stairs": "th_kettlestacks", "The Glass Wood": "th_glasswood", "Where It Went In": "th_glassroots", "Where the Thunder Goes": "th_muttercave"}, effects="TORDENVIK"),
+    # a fen with a thousand and one pools, and everybody gives you the wrong directions, and they're sorry about it (docs/myrvann_brief.md; 60)
+    "Myrvann": dict(
+        open={"Myrvann": "handbuilt_home_myrvann"}, deeps="handbuilt_home_myrvann_deeps", dungeon=("The Sunk Muster",),
+        doors=[("Holmgang", (96, 246), (96, 240), "cave_entrances/ent_gate_standing_stones", (9, 8), "Myrvann", (134, 22))], biome="mythical_forest",
+        backgrounds={"Myrvann": "th_fenroad", "Vakaby": "th_vakaby", "The Night Water": "th_vakaby", "The Iron Beds": "th_ironbeds", "The Cuttings": "th_cuttings", "The Brown Row": "th_cuttings", "The Wrong Pool": "th_skypool", "The Sunk Muster": "th_sunkhall", "Where It Grows Back": "th_rustcave", "The Hollow Bank": "th_eelbank"}, effects="MYRVANN"),
     # hills made out of evenings, one thin stripe of color for each (docs/arrebol_brief.md; off the Crownlands, 22-24, and open to anybody)
     "Arrebol": dict(
         open={"Arrebol": "handbuilt_home_arrebol"}, deeps="handbuilt_home_arrebol_deeps", dungeon=("The Long Evening",),

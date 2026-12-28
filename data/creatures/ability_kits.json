@@ -259144,7 +259144,7 @@
     ],
     "silver_otter": [
       {
-        "name": "Cracks You on Its Chest",
+        "name": "Has a Stone in Its Hand",
         "kind": "damage",
         "amount": 254,
         "cooldown": 0,
@@ -259152,7 +259152,7 @@
         "school": "physical"
       },
       {
-        "name": "Slides Into You",
+        "name": "Rolls Off With Your Glove",
         "kind": "damage",
         "amount": 218,
         "cooldown": 3,
@@ -259160,7 +259160,7 @@
         "school": "physical"
       },
       {
-        "name": "Wants to Play",
+        "name": "All Teeth, for Something So Sweet",
         "kind": "dot",
         "amount": 68,
         "cooldown": 3,
@@ -266439,6 +266439,3511 @@
         "cooldown": 99,
         "mana_cost": 0,
         "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "ringside_crab": [
+      {
+        "name": "Sideways at You",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Holds On to Your Boot",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Snaps the Stick",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "ring_goat": [
+      {
+        "name": "Head Down",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Backs Up for Another Go",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Over the Rope",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "lake_eagle": [
+      {
+        "name": "Off the Sun",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Takes Your Helmet",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Shakes the Weather Out of Its Wings",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "mist_off_the_lake": [
+      {
+        "name": "You Can't See Your Own Feet",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Goes Round Behind",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Cold, All Down One Side",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "somebodys_reflection": [
+      {
+        "name": "Does What You Did",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Does It Better",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "Left-Handed",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "duel_sworn": [
+      {
+        "name": "Three Shields, That's the Rule",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Over the Top",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Doesn't Step Back",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "hired_second": [
+      {
+        "name": "Stands in Front of Him",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Paid by the Bruise",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Holds the Line",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "the_umpire": [
+      {
+        "name": "Saw That",
+        "kind": "damage",
+        "amount": 450,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "And That",
+        "kind": "damage",
+        "amount": 360,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "Looks at You From Both Sides",
+        "kind": "damage",
+        "amount": 382,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Saw That, Again",
+        "kind": "damage",
+        "amount": 765,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Sends You Off",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 4,
+        "self_only": true,
+        "stat_mods": {},
+        "absorb": 540,
+        "authored_mechanic": "shield"
+      }
+    ],
+    "the_undefeated_goat": [
+      {
+        "name": "Four Hundred and None",
+        "kind": "damage",
+        "amount": 450,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Looks at the Crowd First",
+        "kind": "damage",
+        "amount": 360,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Both Horns",
+        "kind": "damage",
+        "amount": 382,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Four Hundred and None, Again",
+        "kind": "damage",
+        "amount": 765,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Walks Off Before You've Landed",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 67
+        }
+      }
+    ],
+    "the_shoal_with_the_one_idea": [
+      {
+        "name": "All of Them, Left",
+        "kind": "damage",
+        "amount": 450,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "All of Them, Right",
+        "kind": "damage",
+        "amount": 360,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Straight Through You",
+        "kind": "damage",
+        "amount": 382,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "All of Them, Left, Again",
+        "kind": "damage",
+        "amount": 765,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Closes Up Again",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 4,
+        "self_only": true,
+        "stat_mods": {},
+        "absorb": 540,
+        "authored_mechanic": "shield"
+      }
+    ],
+    "loser_with_a_grudge": [
+      {
+        "name": "The Sun Was in His Eyes",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Best of Three",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "And Another Thing",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "second_who_stayed": [
+      {
+        "name": "Still Holding It Up",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Took It for Him",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Puts Himself in the Way",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "sword_without_anybody": [
+      {
+        "name": "Falls the Same Way Twice",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Point First",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Rings on the Glass",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "lakebed_crab": [
+      {
+        "name": "Looks Like the Garden",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Gets You by the Lace",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Takes It Home",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "brynja,_who_was_winning": [
+      {
+        "name": "I Had Him on the Ropes",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "That One Counts",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Slips on the Same Spot",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Says That Doesn't Count",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "every_sword_that_was_ever_dropped": [
+      {
+        "name": "Eleven of Them at Once",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "All of Them, Point Down",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "They All Point the Same Way",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Rings Like a Bell",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "ivar_and_ingvar,_whove_forgotten_what_it_was": [
+      {
+        "name": "Wasn't It About a Horse?",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "It Was About a Horse",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "You Started It",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Both of Them, at You",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "the_first_duelist": [
+      {
+        "name": "Shows You How It's Done",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "The First Stroke That Ever Settled Anything",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Shows You Again, Slower",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "From Before There Were Rules",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "hrolf,_whos_never_lost": [
+      {
+        "name": "Forty Years at It",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "How He Beat Thorolf",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Waits for You to Get Up",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Come On, Then",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "the_lake,_coming_back_in": [
+      {
+        "name": "Up to Your Knees",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Over Your Head",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Wants Its Floor",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "All the Way to the Ladder",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "something_that_somebody_said": [
+      {
+        "name": "Didn't Mean It",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Did Mean It",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "Says It Again, Louder",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "dispel_type": "curse"
+      }
+    ],
+    "the_oath_that_nobody_kept": [
+      {
+        "name": "May I Drop Down Dead",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Comes Due",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "On My Mother's Life",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "dispel_type": "curse"
+      },
+      {
+        "name": "Crossed Fingers",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "loose_buckler": [
+      {
+        "name": "Rolls at Your Shins",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Shuts Up Tight",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Off the Bottom Shelf",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "the_shield_that_got_up_and_left": [
+      {
+        "name": "Done Standing in Front of People",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Edge On",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Boss First",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Won't Be Picked Up",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "marble_scorpion": [
+      {
+        "name": "Out From Under a Foot",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Tail Like a Pickax",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Clicks at You",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "bleached_jackal": [
+      {
+        "name": "Runs Off With Your Glove",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Somebody's Elbow in Its Mouth",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Laughs From Behind a Dune",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "chalk_vulture": [
+      {
+        "name": "Been Waiting for You to Sit Down",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Goes for the Nose",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Shakes Dust in Your Eyes",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "whirl_of_chips": [
+      {
+        "name": "Takes the Skin Off",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Somebody's Fingers in It",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Round, and Round Again",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "stray_camel": [
+      {
+        "name": "Spits",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Kneels on You",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Won't Be Loaded",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "statue_without_a_name": [
+      {
+        "name": "Asks You If You Knew It",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Gets Down Off Its Block",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Points at You, as It Was Carved To",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "one_that_he_didnt_finish": [
+      {
+        "name": "Won't Take Her Hands Away",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Leans Down to Look at You",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Tries Yours On",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "the_stag_that_nobody_carved": [
+      {
+        "name": "You Thought It Was Stone",
+        "kind": "damage",
+        "amount": 450,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Antlers Like a Tree in January",
+        "kind": "damage",
+        "amount": 360,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "Over the Dune Without a Mark",
+        "kind": "damage",
+        "amount": 382,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "You Thought It Was Stone, Again",
+        "kind": "damage",
+        "amount": 765,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Looks Back Once",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 4,
+        "self_only": true,
+        "stat_mods": {},
+        "absorb": 540,
+        "authored_mechanic": "shield"
+      }
+    ],
+    "the_worm_in_the_plinth": [
+      {
+        "name": "The Ground Goes Soft",
+        "kind": "damage",
+        "amount": 450,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Swallows the Shoes First",
+        "kind": "damage",
+        "amount": 360,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Comes Up Under the Statue",
+        "kind": "damage",
+        "amount": 382,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "The Ground Goes Soft, Again",
+        "kind": "damage",
+        "amount": 765,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Grinds",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 67
+        }
+      }
+    ],
+    "the_hound_at_somebodys_feet": [
+      {
+        "name": "Hasn't Been Told to Stop",
+        "kind": "damage",
+        "amount": 450,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Guards the Shoes",
+        "kind": "damage",
+        "amount": 360,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Stone Teeth",
+        "kind": "damage",
+        "amount": 382,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Hasn't Been Told to Stop, Again",
+        "kind": "damage",
+        "amount": 765,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Sits, and Then Doesn't",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 67
+        }
+      }
+    ],
+    "plaster_cast": [
+      {
+        "name": "Hasn't Quite Set",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hollow Fist",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Cracks, and Keeps On",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "passing_thought_of_the_kings": [
+      {
+        "name": "In One Ear",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Thinks Poorly of You",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "Loses the Thread",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "mason_who_never_came_out": [
+      {
+        "name": "Still on the Clock",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Swings Where the Mark Is",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "White From Head to Foot",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "one_of_the_four_hundred": [
+      {
+        "name": "Asks If It's Right",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Holds One Up to the Light",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Puts It Back on the Shelf",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "the_hand_on_the_doorstep": [
+      {
+        "name": "Drums Its Fingers",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Makes a Fist",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Turns You Over to Look",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Flicks You Off",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "the_wheel_that_nobodys_stopped": [
+      {
+        "name": "Sparks",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Down to the Bone",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Takes an Edge Off You",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Two Hundred Years of Going Round",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "the_foreman,_set_in_plaster": [
+      {
+        "name": "Told Them to Wait Till It Was Dry",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Drops the Bag on You",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Muffled Shouting",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      },
+      {
+        "name": "Both Fists, Set Hard",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "the_kings_own_opinion": [
+      {
+        "name": "Thinks Very Highly of Himself",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "I Was a Hundred and Ten Feet Tall",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "And Another Thing I Did",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Looks at You Out of His Own Eye",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "the_first_of_her": [
+      {
+        "name": "Is It This One?",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Takes Yours",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Or This One?",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Holds Your Chin, to Keep You Still",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "the_chain_master,_as_hed_like_to_be_remembered": [
+      {
+        "name": "A Good Deal Taller Than He Was",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Throws the Anchor",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "The Anchor's Real",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Chin Up",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "husk_the_wind_made": [
+      {
+        "name": "Got the Arm Right",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Blows Through You",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Falls Down, Gets Up Somewhere Else",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "what_the_wind_was_making": [
+      {
+        "name": "Nearly Somebody",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "All of It Lets Go",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "The Shoulders Are Very Good",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      },
+      {
+        "name": "Starts Again on the Face",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "chip_with_a_cross_on_it": [
+      {
+        "name": "Drops on Your Foot",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Sharp Side Out",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Rolls Downhill at You",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "the_block_that_didnt_want_to_be_anybody": [
+      {
+        "name": "Broke Eleven Chisels",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Falls On You, on Purpose",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Sits Down on the Foreman's Foot",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Would Sooner Be a Block",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "stray_spark": [
+      {
+        "name": "In Your Hair",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Jumps to the Next Thing",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "fire",
+        "is_aoe": true
+      },
+      {
+        "name": "Goes Off Under the Bed",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "lightning,_going_home": [
+      {
+        "name": "Up Through Your Boots",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Doesn't Stop for You",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Takes the Short Way",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "storm_gull": [
+      {
+        "name": "Had Your Sandwich",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Shakes a Shock Off",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Straight Down",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "thunder_ram": [
+      {
+        "name": "Rubs Its Feet on the Grass",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Touches You With One Horn",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "All of It, at a Run",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "glass_cat": [
+      {
+        "name": "You Can See the Tree Through It",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Rings When It Lands",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Splinters",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "copper_back_lizard": [
+      {
+        "name": "Been Lying on the Wire",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Tail Like a Whip, and Then Some",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Won't Get Off the Path",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "small_squall": [
+      {
+        "name": "Umbrella Inside Out",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Hail, Just on You",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Goes Round to the Other Side",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "the_ram_that_was_struck_twelve_times": [
+      {
+        "name": "Doesn't Even Look Up",
+        "kind": "damage",
+        "amount": 450,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Twelve Times, One After Another",
+        "kind": "damage",
+        "amount": 360,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Smells of Burned Wool",
+        "kind": "damage",
+        "amount": 382,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Doesn't Even Look Up, Again",
+        "kind": "damage",
+        "amount": 765,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Gives You One of His",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 67
+        }
+      }
+    ],
+    "the_bird_that_brings_the_weather": [
+      {
+        "name": "It Goes Dark",
+        "kind": "damage",
+        "amount": 450,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "One Beat of Its Wings",
+        "kind": "damage",
+        "amount": 360,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Rain, All Down One Side",
+        "kind": "damage",
+        "amount": 382,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "It Goes Dark, Again",
+        "kind": "damage",
+        "amount": 765,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Takes the Sun With It",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 4,
+        "self_only": true,
+        "stat_mods": {},
+        "absorb": 540,
+        "authored_mechanic": "shield"
+      }
+    ],
+    "the_weathercock_that_got_down": [
+      {
+        "name": "Swings Round to Point at You",
+        "kind": "damage",
+        "amount": 450,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Green Right Through",
+        "kind": "damage",
+        "amount": 360,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Been Up There for Two Hundred Years",
+        "kind": "damage",
+        "amount": 382,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Swings Round to Point at You, Again",
+        "kind": "damage",
+        "amount": 765,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Wind's From the Fist",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 67
+        }
+      }
+    ],
+    "jar_with_legs": [
+      {
+        "name": "Rattles",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Bangs on the Inside",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Lets a Bit Out at You",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "shelf_spark": [
+      {
+        "name": "Hums at You",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Out Through the Keyhole",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Lights Up Your Bones",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "labeler_on_the_night_shift": [
+      {
+        "name": "Sticks One on You",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Holds Up the Lamp",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Says You're on the Wrong Shelf",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "wire_hound": [
+      {
+        "name": "Goes Round the Shelves",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Copper Collar",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Bites, and It Goes Right Through You",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "the_bottler": [
+      {
+        "name": "Holds Out the Jar",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Puts You In One",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Gets the Lid On",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      },
+      {
+        "name": "Shakes It to See",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "old_crackle,_in_since_the_first_year": [
+      {
+        "name": "Six Hundred Years of It",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "The First One That Ever Came Down",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Tells You About the Old Days",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Pulls the Chain Tight",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "flash,_and_after": [
+      {
+        "name": "You See Her",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Both at Once",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "And Then You Hear Him",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      },
+      {
+        "name": "Count Them",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "the_mast_thats_had_enough": [
+      {
+        "name": "Struck Every Day of Its Life",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Falls Down on Purpose",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Gives It Back",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      },
+      {
+        "name": "Bolts Coming Out",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "the_storm_queen,_come_for_her_children": [
+      {
+        "name": "Puts Her Ear to a Jar",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Asks You Where They Are",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Both Spears",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      },
+      {
+        "name": "Every One of Them Knows Her",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "the_quiet_afterward": [
+      {
+        "name": "Nothing, for a Moment",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "The Bang",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "All the Lids Come Off",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "dispel_type": "curse"
+      },
+      {
+        "name": "Takes Your Breath to Fill One",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "spark_in_the_root": [
+      {
+        "name": "Looking for the Way Out",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Round Again",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Shatters, and It's Two of Them",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "the_oak_thats_all_glass": [
+      {
+        "name": "Drops a Leaf, Point First",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Comes Down in One Piece",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Lit From the Inside",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      },
+      {
+        "name": "Won't Bend",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "mutter": [
+      {
+        "name": "Says Something Behind You",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Rolls Over",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Loses Count",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "the_one_who_comes_after": [
+      {
+        "name": "You'd Thought It Had Gone",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Catches Up",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "And Again, Farther Off",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      },
+      {
+        "name": "Right Over Your Head",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "peat_hog": [
+      {
+        "name": "Rust on Its Tusks",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Out of the Ditch",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Has Your Boots Off",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "long_leg_heron": [
+      {
+        "name": "Stands Very Still First",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Beak Like a Boat-Hook",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Walks on You",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "lamp_eyed_owl": [
+      {
+        "name": "Turns Its Whole Head",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Didn't Make a Sound",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Asks Who",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "cloud_of_midges": [
+      {
+        "name": "In Your Ears",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Up Your Sleeves",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Every Bit That's Not Covered",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "mud_that_sat_up": [
+      {
+        "name": "Has Your Boot Already",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Slumps on You",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Glup",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "light_thats_lying": [
+      {
+        "name": "This Way, It's Quite Dry",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Just a Bit Farther",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "fire",
+        "is_aoe": true
+      },
+      {
+        "name": "Goes Out",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "recall_man": [
+      {
+        "name": "Reads You the Notice",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "It's Nothing Personal",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Holds You by the Arm",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "the_cow_that_went_in_in_autumn": [
+      {
+        "name": "Moos Under the Water",
+        "kind": "damage",
+        "amount": 450,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Still Chewing",
+        "kind": "damage",
+        "amount": 360,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Comes Up Right Underneath You",
+        "kind": "damage",
+        "amount": 382,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Moos Under the Water, Again",
+        "kind": "damage",
+        "amount": 765,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Wants to Be Milked",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 67
+        }
+      }
+    ],
+    "the_owl_who_wont_say": [
+      {
+        "name": "Shuts Its Beak Very Tight",
+        "kind": "damage",
+        "amount": 450,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Looks at Something Behind You",
+        "kind": "damage",
+        "amount": 360,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "Saw What You Did",
+        "kind": "damage",
+        "amount": 382,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Shuts Its Beak Very Tight, Again",
+        "kind": "damage",
+        "amount": 765,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Both Feet, From Nowhere",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 4,
+        "self_only": true,
+        "stat_mods": {},
+        "absorb": 540,
+        "authored_mechanic": "shield"
+      }
+    ],
+    "the_eel_thats_nearly_a_road": [
+      {
+        "name": "You Were Walking on It",
+        "kind": "damage",
+        "amount": 450,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Turns a Corner",
+        "kind": "damage",
+        "amount": 360,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Both Ends at Once",
+        "kind": "damage",
+        "amount": 382,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "You Were Walking on It, Again",
+        "kind": "damage",
+        "amount": 765,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Rolls Over, With You On",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 4,
+        "self_only": true,
+        "stat_mods": {},
+        "absorb": 540,
+        "authored_mechanic": "shield"
+      }
+    ],
+    "brown_soldier": [
+      {
+        "name": "Leather Right Through",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Creaks",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Been Holding That for Three Hundred Years",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "brown_drummer": [
+      {
+        "name": "One Beat",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Everybody Sits Up",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "The Skin's Gone Slack",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "dispel_type": "curse"
+      }
+    ],
+    "silt_that_got_up": [
+      {
+        "name": "Fills Your Boots",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Up to the Second Button",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Settles on You",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "muster_eel": [
+      {
+        "name": "Out of Somebody's Sleeve",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Round Your Leg",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Ate the Labels",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "the_signpost_that_got_in_first": [
+      {
+        "name": "Left",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Points Right at You",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "No, the Other Left",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      },
+      {
+        "name": "You Can't Miss It",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "the_butter_that_nobody_came_back_for": [
+      {
+        "name": "Slides",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Rolls Over You",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Three Hundred Years Old, and Still Good",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      },
+      {
+        "name": "Gets on Everything",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "sergeant_hauk,_still_calling_the_roll": [
+      {
+        "name": "Answers for Himself",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Two Hundred and Four, All Present",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Calls Your Name",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "dispel_type": "curse"
+      },
+      {
+        "name": "Marks You Absent",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "the_nail_that_kept_on_growing": [
+      {
+        "name": "It Was Only a Small One",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Hits the Hammer Back",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Another Layer",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Point First",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "the_recruiter,_very_well_preserved": [
+      {
+        "name": "You've Got the Hands for It",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Takes You by the Shoulder",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "It's an Honor",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "dispel_type": "curse"
+      },
+      {
+        "name": "Won't Hear No",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "the_wrong_pool,_from_underneath": [
+      {
+        "name": "That's the Sky, and That's You",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Straight Down",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Pulls the Floor Off",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Lets You See How Far",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "crust_that_walked": [
+      {
+        "name": "Flakes",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Heavier Than Yesterday",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Tastes Like a Nosebleed",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "what_comes_back_by_morning": [
+      {
+        "name": "You Did That One Already",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "All of It, Since Monday",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "And the Arm's Back",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Creaks, and It's Bigger",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "blind_newt": [
+      {
+        "name": "Smiles at Where You Were",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Cold Little Hands",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "All Over Your Lamp",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "the_eel_who_knows_where_everybody_went": [
+      {
+        "name": "Won't Tell You",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Turns Over in Its Sleep",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Goes Round You Twice",
+        "kind": "dot",
+        "amount": 112,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      },
+      {
+        "name": "Somebody's Buttons in Its Teeth",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
         "duration": 30,
         "self_only": true,
         "hp_below": 0.35,

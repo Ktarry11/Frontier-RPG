@@ -37,6 +37,21 @@ BORROW = {
     # Regndal
     "th_turnsround": ("ds_earth_song_falls", 1, .15, (.90, .98, 1.02), .92), "th_insidedrip": ("cb_rootmothers_hollow", 1, .30, (.98, .94, .92), .85), "th_thedry": ("cb_underhang", 1, .55, (1.10, 1.0, .88), .95),
     "th_shallows": ("th_canopyfloor", 1, .0, (.92, 1.06, .92), 1.02), "th_orchidwalk": ("th_canopyfloor", 0, .0, (1.06, 1.06, .96), 1.18),
+    # Holmgang
+    "th_sworn": ("dark_dungeon", 1, .45, (.84, .94, 1.14), .92), "th_shieldcellar": ("keep", 1, .15, (1.04, .96, .92), 1.05), "th_reedisles": ("th_duelisle", 1, .45, (.94, 1.0, 1.06), .95), "th_nearshore": ("th_shieldcamp", 1, .05, (1.05, 1.02, .95), 1.08),
+    # Stenmel
+    "th_avenue": ("th_whitedunes", 1, .10, (1.04, 1.0, .94), 1.0), "th_blankfield": ("th_whitedunes", 0, .50, (.92, .96, 1.08), .80), "th_underdune": ("bn_hollow", 1, .20, (1.04, 1.0, .92), 1.05), "th_rejectpile": ("th_carversquarter", 1, .30, (1.03, 1.0, .94), .88),
+    # Tordenvik: sheet TC4's not been painted yet, so all of these are somebody else's in another light
+    "th_stormcoast": ("coast", 1, .0, (.86, .92, 1.18), .78), "th_sparktown": ("th_ropetown", 1, .10, (.92, .96, 1.14), .92), "th_longrods": ("cb_stormreach", 1, .20, (.88, .96, 1.12), .88), "th_jarhouse": ("cb_bonded_vaults", 1, .55, (.84, .96, 1.22), .82),
+    "th_kettlestacks": ("hb_thunderhead", 1, .10, (.88, .98, 1.08), .95), "th_glasswood": ("th_birches", 1, .35, (.78, .98, 1.24), .92), "th_glassroots": ("crystal", 1, .35, (.88, .98, 1.12), .95), "th_muttercave": ("dark_dungeon", 1, .60, (.86, .92, 1.16), .74),
+    "th_tundra": ("ws_tundra_river", 1, .62, (.80, .93, 1.22), .60), "th_sledgetown": ("th_sledgeyard", 1, .10, (.86, .92, 1.14), .92), "th_greatwindow": ("ws_high_glacier", 1, .15, (.58, 1.08, 1.0), .62), "th_unlit": ("ws_ice_cavern", 1, .35, (.62, .84, 1.10), .52), "th_underdrum": ("th_den", 1, .15, (1.22, 1.0, .80), 1.05), "th_bearden": ("th_den", 0, .30, (.92, .98, 1.12), 1.0),
+    "th_chimneys": ("sg_cauldron", 1, .12, (.96, .94, .92), .90),
+    "th_alp": ("mountain", 1, .0, (1.02, 1.0, .94), 1.0), "th_highpath": ("mountain/v_cairn_ridge.png", 1, .10, (.98, 1.0, 1.05), 1.05), "th_snowline": ("ws_high_glacier", 0, .10, (1.0, 1.0, 1.03), 1.0), "th_lasthut": ("th_hall", 1, .10, (.96, .98, 1.08), .98), "th_icechimney": ("ws_ice_cavern", 0, .0, (.98, 1.02, 1.06), 1.05), "th_ledgenest": ("th_den", 1, .25, (1.12, 1.06, .90), 1.18),
+    "th_underside": ("cb_hanging_deep", 1, .25, (.62, .78, 1.22), .74), "th_rootroad": ("cb_underhang", 1, .25, (.64, .82, 1.20), .74), "th_dropped": ("widows_nest", 1, .30, (.84, .96, 1.18), .92), "th_coffinloft": ("th_hanging", 1, .10, (.78, .86, 1.16), .82), "th_kingsloft": ("th_longbarrow", 1, .15, (.92, .96, 1.10), .88), "th_hollowroot": ("cb_rootmothers_hollow", 1, .50, (.88, 1.02, 1.04), .78),
+    "th_clinker": ("th_ashheap", 1, .10, (1.02, .98, .96), 1.0), "th_linkworks": ("th_chimney", 1, .0, (1.12, .96, .84), 1.0), "th_longpour": ("th_edge", 1, .0, (1.14, .92, .80), .94), "th_warmsteps": ("ws_hot_springs", 1, .0, (1.04, .96, .88), .84), "th_ashorchard": ("aw_aspen_wilderness", 1, .0, (.90, 1.02, .78), .96), "th_blackglass": ("th_ashheap", 0, .45, (.80, .84, 1.24), .84),
+    "th_flue": ("st_ashvent", 1, .0, (1.06, 1.0, .98), 1.0), "th_cidervault": ("th_cellar", 1, .0, (1.0, 1.02, .92), 1.05),
+    "th_fenroad": ("wl_marsh", 1, .15, (.86, .96, 1.16), .84), "th_vakaby": ("wl_marsh", 0, .30, (.92, .92, 1.20), .64), "th_ironbeds": ("wl_marsh", 0, .30, (1.26, .92, .74), .84), "th_cuttings": ("wl_marsh", 1, .40, (1.10, .96, .84), .70),
+    "th_sunkhall": ("th_hall", 1, .60, (1.08, .98, .80), .72), "th_skypool": ("hb_low_sky", 1, .0, (.96, 1.0, 1.08), 1.0), "th_rustcave": ("mossy_dungeon", 0, .60, (1.46, .86, .62), .90), "th_eelbank": ("mossy_dungeon", 1, .20, (.88, 1.0, 1.02), .80),
 }
 PAINTED = {n for ns in SHEETS.values() for n in ns}
 

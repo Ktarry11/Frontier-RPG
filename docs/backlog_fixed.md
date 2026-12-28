@@ -11,6 +11,7 @@ Secrets stay counts and names only here too.
 ## 27 Dec 2026 (overnight: the North Door's open)
 
 - **Regndal**, the first country of Thunvald's step 2, still behind the lock (`docs/regndal_brief.md`): a rainforest with a town on ropes, a dungeon, two caves, 22 quests, 19 townsfolk, three rares, ten Storied pieces. Stenhald's North Door goes to it.
+- **Holmgang, Stenmel, Tordenvik and Myrvann**, and that's all of step 2 (item level 77 to 81). They go on from Regndal: a lake of duels, a white desert where the sand used to be statues, a coast where they farm the lightning, and a fen that isn't on any map. Each has a town of its own, a dungeon with a heroic-only boss, two caves, 19 to 23 quests with one chain that leaves the country, three rares and ten Storied pieces (`docs/thunvald_plan.md` has the list).
 - **The Unmapped came up empty from its second depth on.** Yesterday's rule that what's dead stays dead was remembering the last depth's. Each depth starts fresh again (`world/dungeon_memory.py`, `tools/qa_unmapped.py`).
 - **A plank at the end of Skarhavn's pier couldn't be walked on.** A door's frame is only drawn, and it doesn't hold a tile shut any longer (`world/npc_clearance.py`).
 

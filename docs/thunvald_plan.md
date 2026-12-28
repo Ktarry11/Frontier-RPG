@@ -58,10 +58,10 @@ The names are made up, and they're checked against everything in the game. No tw
 | 6 | **Haugland** | 1, old | Barrow country, green mounds with kings in them | The oldest graves are dug down so far that the coffins hang. |
 | | **Stenhald** | all | The capital, the Stone Hall, where the three roads meet | A window in the throne room floor |
 | 7 | **Regndal** | 2 | Rainforest and river gorges, always raining, always loud. The town's hung over the gorge on ropes. **Built.** | It's raining upward out of the deepest gorge. |
-| 8 | **Holmgang** | 2 | A lake of small islands, each one for a duel. Where you prove yourself. | The lake's bottom is a window. |
-| 9 | **Stenmel** | 2 | A white desert, and all of the sand used to be statues | A sand fall, like a waterfall, with no floor under it |
-| 10 | **Tordenvik** | 2 | A storm coast where they farm the lightning | The lightning's coming up. |
-| 11 | **Myrvann** | 2 | Fen, bog iron and lights on the water | You put your foot in the wrong pool. |
+| 8 | **Holmgang** | 2 | A lake of small islands, each one for a duel. Where you prove yourself. **Built.** | The lake's bottom is a window. |
+| 9 | **Stenmel** | 2 | A white desert, and all of the sand used to be statues. **Built.** | A sand fall, like a waterfall, with no floor under it |
+| 10 | **Tordenvik** | 2 | A storm coast where they farm the lightning. **Built.** | The lightning's coming up. |
+| 11 | **Myrvann** | 2 | Fen, bog iron and lights on the water. **Built.** | You put your foot in the wrong pool. |
 | 12 | **Glodmark** | 3 | Volcanoes and forges | They pour the slag off the edge, and it's how people on the ground get shooting stars. |
 | 13 | **Nordglim** | 3 | Tundra under the northern lights | The lights are under you. |
 | 14 | **Isbrodd** | 3 | The mountain spine | You get to the top, and there's another continent, a long way off. |
@@ -91,8 +91,13 @@ Kept up to date in the same commit as the work. "Built" means that its checks pa
 | Haugland, with the Long Barrow, the Hanging Graves and the Crowned Sett | Built (27 Dec) | `docs/haugland_brief.md` |
 | Stenhald, the capital, with the Long Feast, the Chimney Stair and Under the Boards. All three roads come in to it | Built (27 Dec) | `docs/stenhald_brief.md` |
 | Regndal, with the Rain-Wives' Hall, Where It Turns Round and Inside Old Drip. It's out of Stenhald's North Door | Built (27 Dec) | `docs/regndal_brief.md` |
+| Holmgang, with the Losers' Hall, What Was Sworn and the Shield Cellar. It's west of Regndal | Built (27 Dec) | `docs/holmgang_brief.md` |
+| Stenmel, with Behind the Face, Under the Dune and the Reject Pile. It's east of Regndal | Built (27 Dec) | `docs/stenmel_brief.md` |
+| Tordenvik, with the Jar House, Where It Went In and Where the Thunder Goes. It's west of Holmgang | Built (27 Dec) | `docs/tordenvik_brief.md` |
+| Myrvann, with the Sunk Muster, Where It Grows Back and the Hollow Bank. It's south of Holmgang | Built (27 Dec) | `docs/myrvann_brief.md` |
+| Battle backgrounds for step 2 (12 of Kyle's paintings). Tordenvik's and Myrvann's borrow until sheets TC4 and TC5 are painted | Part built (27 Dec) | `docs/thunvald_step2_background_prompts.md`, `tools/thunvald_paintings.py` |
 | Battle backgrounds for step 1 (32 of Kyle's paintings, and 25 that borrow one in another light) | Built (27 Dec) | `docs/thunvald_background_prompts.md`, `tools/thunvald_paintings.py` |
-| The other eleven zones | An idea: only what's in the tables above. The five of step 2 have painting prompts ready | `docs/thunvald_step2_background_prompts.md` |
+| The other seven zones: steps 3 and 4 | An idea: only what's in the tables above | |
 | The three doors from the outside | All in, and locked (27 Dec) | the lock, above |
 | A cutscene for each door (Kyle: "I want cutscenes for each") | Built (27 Dec), with Kyle's twelve paintings, and a keepsake for each that plays it again | `docs/thunvald_cutscene_prompts.md` |
 | The painted map of Thunvald, mythic wings, callboards, the raids | Not started | |

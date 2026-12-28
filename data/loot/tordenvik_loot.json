@@ -1,0 +1,814 @@
+{
+  "_notes": "Tordenvik's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/tordenvik_data.py.",
+  "The Ram That Was Struck Twelve Times": [
+    {
+      "name": "Twelve-Pin Collar",
+      "slot": "neck",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 34
+      },
+      "secondary_stats": {
+        "spell_power": 78
+      },
+      "stat_template": "int_caster",
+      "item_id": "trd_twelve_pin_collar",
+      "identity": "caster",
+      "spread_role": "cast"
+    },
+    {
+      "name": "Singed Fleece Mantle",
+      "slot": "shoulder",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 37,
+        "spirit": 37
+      },
+      "secondary_stats": {
+        "healing_power": 97
+      },
+      "armor_type": "cloth",
+      "armor_value": 252,
+      "stat_template": "spi_healer",
+      "item_id": "trd_singed_fleece_mantle"
+    },
+    {
+      "name": "Horn That Still Stings",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 42,
+        "stamina": 57
+      },
+      "secondary_stats": {
+        "defense_rating": 37,
+        "dodge_rating": 22
+      },
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "trd_horn_that_still_stings"
+    },
+    {
+      "name": "Hooves of the Dry Hill",
+      "slot": "feet",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 40,
+        "dodge_rating": 27
+      },
+      "armor_type": "plate",
+      "armor_value": 989,
+      "stat_template": "str_physical",
+      "item_id": "trd_hooves_of_the_dry_hill"
+    }
+  ],
+  "The Bird That Brings the Weather": [
+    {
+      "name": "Cloak With Its Own Weather",
+      "slot": "back",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 32,
+        "intellect": 32
+      },
+      "secondary_stats": {
+        "attack_power": 56
+      },
+      "armor_type": "cloth",
+      "armor_value": 183,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "trd_cloak_with_its_own_weather"
+    },
+    {
+      "name": "Overcast Hood",
+      "slot": "head",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 63,
+        "agility": 63
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 504,
+      "stat_template": "agi_physical",
+      "item_id": "trd_overcast_hood"
+    },
+    {
+      "name": "Quill Dipped in Rain",
+      "slot": "ranged",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 48
+      },
+      "secondary_stats": {
+        "spell_power": 60,
+        "haste": 16
+      },
+      "weapon_damage_min": 253,
+      "weapon_damage_max": 342,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "trd_quill_dipped_in_rain"
+    },
+    {
+      "name": "Low-Pressure Band",
+      "slot": "ring",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 85,
+        "mp5": 7
+      },
+      "stat_template": "spi_healer",
+      "item_id": "trd_low_pressure_band"
+    }
+  ],
+  "The Weathercock That Got Down": [
+    {
+      "name": "Verdigris Breastplate",
+      "slot": "chest",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 89
+      },
+      "secondary_stats": {
+        "defense_rating": 48,
+        "dodge_rating": 29
+      },
+      "armor_type": "plate",
+      "armor_value": 1429,
+      "stat_template": "str_physical",
+      "item_id": "trd_verdigris_breastplate"
+    },
+    {
+      "name": "Arrow Off the Vane",
+      "slot": "two_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 98,
+        "intellect": 98
+      },
+      "secondary_stats": {
+        "attack_power": 171
+      },
+      "weapon_damage_min": 402,
+      "weapon_damage_max": 543,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "trd_arrow_off_the_vane"
+    },
+    {
+      "name": "North-Pointing Ring",
+      "slot": "ring",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 20,
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "healing_power": 88
+      },
+      "stat_template": "spi_healer",
+      "item_id": "trd_north_pointing_ring",
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Gauntlets From the Steeple",
+      "slot": "hands",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 35,
+        "intellect": 35
+      },
+      "secondary_stats": {
+        "attack_power": 63,
+        "haste": 20
+      },
+      "armor_type": "mail",
+      "armor_value": 659,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "trd_gauntlets_from_the_steeple"
+    }
+  ],
+  "The Bottler": [
+    {
+      "name": "Bottler's Thick Gloves",
+      "slot": "hands",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 36,
+        "intellect": 36
+      },
+      "secondary_stats": {
+        "attack_power": 62
+      },
+      "armor_type": "mail",
+      "armor_value": 659,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "trd_bottlers_thick_gloves"
+    },
+    {
+      "name": "Lid With a Light Under It",
+      "slot": "off_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "spell_power": 29,
+        "crit_chance_spell": 8
+      },
+      "stat_template": "int_caster",
+      "item_id": "trd_lid_with_a_light_under_it"
+    },
+    {
+      "name": "Apron With a Hole Burned in It",
+      "slot": "chest",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 44,
+        "spirit": 44
+      },
+      "secondary_stats": {
+        "healing_power": 115
+      },
+      "armor_type": "cloth",
+      "armor_value": 297,
+      "stat_template": "spi_healer",
+      "item_id": "trd_apron_with_a_hole_burned_in_it"
+    },
+    {
+      "name": "Funnel-Spout Cudgel",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 63,
+        "agility": 63
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 2.6,
+      "stat_template": "agi_physical",
+      "item_id": "trd_funnel_spout_cudgel"
+    }
+  ],
+  "Old Crackle, In Since the First Year": [
+    {
+      "name": "Link of the First Chain",
+      "slot": "ring",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 20,
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "healing_power": 87
+      },
+      "stat_template": "spi_healer",
+      "item_id": "trd_link_of_the_first_chain",
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Sash the Color of an Old Storm",
+      "slot": "waist",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 31
+      },
+      "secondary_stats": {
+        "spell_power": 78,
+        "crit_chance_spell": 21
+      },
+      "armor_type": "cloth",
+      "armor_value": 206,
+      "stat_template": "int_caster",
+      "item_id": "trd_sash_the_color_of_an_old_storm"
+    },
+    {
+      "name": "Six-Hundred-Year Spark",
+      "slot": "off_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "spell_power": 32,
+        "crit_chance_spell": 9
+      },
+      "stat_template": "int_caster",
+      "item_id": "trd_six_hundred_year_spark"
+    },
+    {
+      "name": "Shackle-Iron Bracers",
+      "slot": "wrist",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 40,
+        "dodge_rating": 27
+      },
+      "armor_type": "plate",
+      "armor_value": 989,
+      "stat_template": "str_physical",
+      "item_id": "trd_shackle_iron_bracers"
+    }
+  ],
+  "Flash, and After": [
+    {
+      "name": "Flash's Slippers",
+      "slot": "feet",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 40,
+        "stamina": 40
+      },
+      "secondary_stats": {
+        "spell_power": 52
+      },
+      "armor_type": "cloth",
+      "armor_value": 206,
+      "stat_template": "int_caster",
+      "item_id": "trd_flashs_slippers"
+    },
+    {
+      "name": "After's Boots",
+      "slot": "feet",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 40,
+        "stamina": 50
+      },
+      "secondary_stats": {
+        "defense_rating": 30
+      },
+      "armor_type": "plate",
+      "armor_value": 989,
+      "stat_template": "str_physical",
+      "item_id": "trd_afters_boots"
+    },
+    {
+      "name": "Short-Count Dagger",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 63,
+        "stamina": 63
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "trd_short_count_dagger"
+    },
+    {
+      "name": "Earring of the Long Pause",
+      "slot": "neck",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 85,
+        "mp5": 7
+      },
+      "stat_template": "spi_healer",
+      "item_id": "trd_earring_of_the_long_pause"
+    }
+  ],
+  "The Mast That's Had Enough": [
+    {
+      "name": "Top Bolt of the Old Mast",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 39,
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 37,
+        "hit_rating": 25
+      },
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "trd_top_bolt_of_the_old_mast"
+    },
+    {
+      "name": "Copper-Bound Leggings",
+      "slot": "legs",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 52,
+        "intellect": 52
+      },
+      "secondary_stats": {
+        "attack_power": 89
+      },
+      "armor_type": "mail",
+      "armor_value": 953,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "trd_copper_bound_leggings"
+    },
+    {
+      "name": "Belt of Good Earthing",
+      "slot": "waist",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "healing_power": 93,
+        "mp5": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 989,
+      "stat_template": "spi_healer",
+      "item_id": "trd_belt_of_good_earthing",
+      "identity": "plate_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Wire-Strung Longbow",
+      "slot": "ranged",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 28,
+        "intellect": 28
+      },
+      "secondary_stats": {
+        "attack_power": 50,
+        "crit_chance_physical": 15
+      },
+      "weapon_damage_min": 253,
+      "weapon_damage_max": 342,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "trd_wire_strung_longbow"
+    }
+  ],
+  "The Storm Queen, Come for Her Children": [
+    {
+      "name": "The Left-Hand Spear",
+      "slot": "two_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 85,
+        "intellect": 85
+      },
+      "secondary_stats": {
+        "attack_power": 153,
+        "hit_rating": 51
+      },
+      "weapon_damage_min": 402,
+      "weapon_damage_max": 543,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "trd_the_left_hand_spear"
+    },
+    {
+      "name": "Mantle of Black Cloud",
+      "slot": "shoulder",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 49,
+        "stamina": 49
+      },
+      "secondary_stats": {
+        "spell_power": 64
+      },
+      "armor_type": "cloth",
+      "armor_value": 252,
+      "stat_template": "int_caster",
+      "item_id": "trd_mantle_of_black_cloud"
+    },
+    {
+      "name": "Storm Queen's Circlet",
+      "slot": "head",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 37,
+        "spirit": 37
+      },
+      "secondary_stats": {
+        "healing_power": 97
+      },
+      "armor_type": "cloth",
+      "armor_value": 252,
+      "stat_template": "spi_healer",
+      "item_id": "trd_storm_queens_circlet"
+    },
+    {
+      "name": "Tunic That Stands on End",
+      "slot": "chest",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 45,
+        "stamina": 45
+      },
+      "secondary_stats": {
+        "attack_power": 81,
+        "crit_chance_physical": 24
+      },
+      "armor_type": "leather",
+      "armor_value": 595,
+      "stat_template": "agi_physical",
+      "item_id": "trd_tunic_that_stands_on_end"
+    }
+  ],
+  "The Quiet Afterward": [
+    {
+      "name": "Helm of the Held Breath",
+      "slot": "head",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 47,
+        "stamina": 63
+      },
+      "secondary_stats": {
+        "defense_rating": 37
+      },
+      "armor_type": "plate",
+      "armor_value": 1209,
+      "stat_template": "str_physical",
+      "item_id": "trd_helm_of_the_held_breath"
+    },
+    {
+      "name": "Empty Jar",
+      "slot": "off_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 74,
+        "mp5": 6
+      },
+      "stat_template": "spi_healer",
+      "item_id": "trd_empty_jar"
+    },
+    {
+      "name": "Leggings of the Long Second",
+      "slot": "legs",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 45,
+        "agility": 45
+      },
+      "secondary_stats": {
+        "attack_power": 81,
+        "crit_chance_physical": 24
+      },
+      "armor_type": "leather",
+      "armor_value": 595,
+      "stat_template": "agi_physical",
+      "item_id": "trd_leggings_of_the_long_second"
+    },
+    {
+      "name": "Staff That Doesn't Echo",
+      "slot": "two_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 84
+      },
+      "secondary_stats": {
+        "spell_power": 214,
+        "crit_chance_spell": 57
+      },
+      "weapon_damage_min": 163,
+      "weapon_damage_max": 221,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "trd_staff_that_doesnt_echo"
+    }
+  ],
+  "The Oak That's All Glass": [
+    {
+      "name": "Glass-Leaf Pauldrons",
+      "slot": "shoulder",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 44,
+        "intellect": 44
+      },
+      "secondary_stats": {
+        "attack_power": 77
+      },
+      "armor_type": "mail",
+      "armor_value": 806,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "trd_glass_leaf_pauldrons"
+    },
+    {
+      "name": "Splinter as Long as Your Arm",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 63,
+        "agility": 63
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "trd_splinter_as_long_as_your_arm"
+    },
+    {
+      "name": "Acorn With a Light in It",
+      "slot": "neck",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 46,
+        "stamina": 46
+      },
+      "secondary_stats": {},
+      "stat_template": "str_int_hybrid",
+      "item_id": "trd_acorn_with_a_light_in_it"
+    },
+    {
+      "name": "Shield With the Sun Behind It",
+      "slot": "off_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 68
+      },
+      "armor_value": 1851,
+      "block_value": 216,
+      "stat_template": "str_physical",
+      "item_id": "trd_shield_with_the_sun_behind_it",
+      "secondary_stats": {
+        "dodge_rating": 27,
+        "parry_rating": 22
+      }
+    }
+  ],
+  "The One Who Comes After": [
+    {
+      "name": "Rolling-Thunder Maul",
+      "slot": "two_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 94,
+        "stamina": 125
+      },
+      "secondary_stats": {
+        "dodge_rating": 88,
+        "parry_rating": 72
+      },
+      "weapon_damage_min": 402,
+      "weapon_damage_max": 543,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "trd_rolling_thunder_maul"
+    },
+    {
+      "name": "Ear-Wool, Silver Clasp",
+      "slot": "neck",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 46,
+        "agility": 46
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "trd_ear_wool,_silver_clasp"
+    },
+    {
+      "name": "Wraps of the Second Echo",
+      "slot": "wrist",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 96,
+        "mp5": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 206,
+      "stat_template": "spi_healer",
+      "item_id": "trd_wraps_of_the_second_echo"
+    },
+    {
+      "name": "Belt That Hums a Bit",
+      "slot": "waist",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 51,
+        "stamina": 51
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 412,
+      "stat_template": "agi_physical",
+      "item_id": "trd_belt_that_hums_a_bit"
+    }
+  ]
+}

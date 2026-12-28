@@ -1,0 +1,827 @@
+{
+  "_notes": "Stenmel's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/stenmel_data.py.",
+  "The Stag That Nobody Carved": [
+    {
+      "name": "Antler-Crown of the White Dune",
+      "slot": "head",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 44,
+        "intellect": 44
+      },
+      "secondary_stats": {
+        "attack_power": 77
+      },
+      "armor_type": "mail",
+      "armor_value": 806,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "stm_antler_crown_of_the_white_dune"
+    },
+    {
+      "name": "Stride Without a Print",
+      "slot": "feet",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 35,
+        "stamina": 35
+      },
+      "secondary_stats": {
+        "attack_power": 63,
+        "haste": 20
+      },
+      "armor_type": "leather",
+      "armor_value": 412,
+      "stat_template": "agi_physical",
+      "item_id": "stm_stride_without_a_print"
+    },
+    {
+      "name": "Staff Shed in January",
+      "slot": "two_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 69,
+        "spirit": 69
+      },
+      "secondary_stats": {
+        "healing_power": 201,
+        "crit_chance_spell": 51
+      },
+      "weapon_damage_min": 163,
+      "weapon_damage_max": 221,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "stm_staff_shed_in_january"
+    },
+    {
+      "name": "Look Back, in Silver",
+      "slot": "neck",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 27,
+        "stamina": 27
+      },
+      "secondary_stats": {
+        "spell_power": 67,
+        "haste": 17
+      },
+      "stat_template": "int_caster",
+      "item_id": "stm_look_back,_in_silver"
+    }
+  ],
+  "The Worm in the Plinth": [
+    {
+      "name": "Ring Out of a Ringed Thing",
+      "slot": "ring",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 46,
+        "agility": 46
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "stm_ring_out_of_a_ringed_thing"
+    },
+    {
+      "name": "Gullet-Ground Greatsword",
+      "slot": "two_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_2h",
+      "primary_stats": {
+        "strength": 106,
+        "stamina": 141
+      },
+      "secondary_stats": {
+        "defense_rating": 82
+      },
+      "weapon_damage_min": 402,
+      "weapon_damage_max": 543,
+      "attack_speed": 3.4,
+      "stat_template": "str_physical",
+      "item_id": "stm_gullet_ground_greatsword"
+    },
+    {
+      "name": "Plinth-Dust Leggings",
+      "slot": "legs",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 46
+      },
+      "secondary_stats": {
+        "spell_power": 112,
+        "crit_chance_spell": 30
+      },
+      "armor_type": "cloth",
+      "armor_value": 297,
+      "stat_template": "int_caster",
+      "item_id": "stm_plinth_dust_leggings"
+    },
+    {
+      "name": "Girdle It Couldn't Swallow",
+      "slot": "waist",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 62
+      },
+      "secondary_stats": {
+        "defense_rating": 33,
+        "dodge_rating": 20
+      },
+      "armor_type": "plate",
+      "armor_value": 989,
+      "stat_template": "str_physical",
+      "item_id": "stm_girdle_it_couldnt_swallow"
+    }
+  ],
+  "The Hound at Somebody's Feet": [
+    {
+      "name": "Collar That Says Stay",
+      "slot": "neck",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 35,
+        "stamina": 45
+      },
+      "secondary_stats": {
+        "defense_rating": 27
+      },
+      "stat_template": "str_physical",
+      "item_id": "stm_collar_that_says_stay"
+    },
+    {
+      "name": "Stone-Tooth Knuckles",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "agility": 38,
+        "intellect": 38
+      },
+      "secondary_stats": {
+        "attack_power": 68,
+        "crit_chance_physical": 21
+      },
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "stm_stone_tooth_knuckles"
+    },
+    {
+      "name": "Gauntlets That Patted It",
+      "slot": "hands",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 68
+      },
+      "secondary_stats": {
+        "defense_rating": 37,
+        "parry_rating": 22
+      },
+      "armor_type": "plate",
+      "armor_value": 989,
+      "stat_template": "str_physical",
+      "item_id": "stm_gauntlets_that_patted_it"
+    },
+    {
+      "name": "Blanket From Under Its Chin",
+      "slot": "back",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 85,
+        "mp5": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 183,
+      "stat_template": "spi_healer",
+      "item_id": "stm_blanket_from_under_its_chin"
+    }
+  ],
+  "The Hand on the Doorstep": [
+    {
+      "name": "Thumbnail Shield",
+      "slot": "off_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 61
+      },
+      "armor_value": 1851,
+      "block_value": 216,
+      "stat_template": "str_physical",
+      "item_id": "stm_thumbnail_shield",
+      "secondary_stats": {
+        "defense_rating": 49
+      }
+    },
+    {
+      "name": "Signet Off the Third Finger",
+      "slot": "ring",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 28,
+        "stamina": 36
+      },
+      "secondary_stats": {
+        "defense_rating": 34,
+        "dodge_rating": 20
+      },
+      "stat_template": "str_physical",
+      "item_id": "stm_signet_off_the_third_finger"
+    },
+    {
+      "name": "Life-Line Wraps",
+      "slot": "wrist",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 30,
+        "spirit": 30
+      },
+      "secondary_stats": {
+        "healing_power": 80
+      },
+      "armor_type": "cloth",
+      "armor_value": 206,
+      "stat_template": "spi_healer",
+      "item_id": "stm_life_line_wraps"
+    },
+    {
+      "name": "Cuff-Link Hauberk",
+      "slot": "chest",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 52,
+        "intellect": 52
+      },
+      "secondary_stats": {
+        "attack_power": 89
+      },
+      "armor_type": "mail",
+      "armor_value": 953,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "stm_cuff_link_hauberk"
+    }
+  ],
+  "The Wheel That Nobody's Stopped": [
+    {
+      "name": "Edge That Took Two Hundred Years",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 47,
+        "stamina": 63
+      },
+      "secondary_stats": {
+        "defense_rating": 37
+      },
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "stm_edge_that_took_two_hundred_years"
+    },
+    {
+      "name": "Spark-Burned Gloves",
+      "slot": "hands",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 51,
+        "stamina": 51
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 412,
+      "stat_template": "agi_physical",
+      "item_id": "stm_spark_burned_gloves"
+    },
+    {
+      "name": "Grit-Polished Band",
+      "slot": "ring",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 24,
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "spell_power": 59,
+        "crit_chance_spell": 17
+      },
+      "stat_template": "str_int_hybrid",
+      "item_id": "stm_grit_polished_band"
+    },
+    {
+      "name": "The Thinnest Knife There Is",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 43,
+        "agility": 43
+      },
+      "secondary_stats": {
+        "attack_power": 77,
+        "haste": 24
+      },
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "stm_the_thinnest_knife_there_is"
+    }
+  ],
+  "The Foreman, Set in Plaster": [
+    {
+      "name": "Cast of the Foreman's Chest",
+      "slot": "chest",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 57,
+        "stamina": 73
+      },
+      "secondary_stats": {
+        "defense_rating": 43
+      },
+      "armor_type": "plate",
+      "armor_value": 1429,
+      "stat_template": "str_physical",
+      "item_id": "stm_cast_of_the_foremans_chest"
+    },
+    {
+      "name": "Trowel, Never Washed",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 38,
+        "agility": 38
+      },
+      "secondary_stats": {
+        "attack_power": 68,
+        "crit_chance_physical": 21
+      },
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 2.6,
+      "stat_template": "agi_physical",
+      "item_id": "stm_trowel,_never_washed"
+    },
+    {
+      "name": "Half-Set Helm",
+      "slot": "head",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 63
+      },
+      "secondary_stats": {
+        "defense_rating": 50,
+        "dodge_rating": 34
+      },
+      "armor_type": "plate",
+      "armor_value": 1209,
+      "stat_template": "str_physical",
+      "item_id": "stm_half_set_helm"
+    },
+    {
+      "name": "Foreman's Last Instructions",
+      "slot": "off_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 74,
+        "mp5": 6
+      },
+      "stat_template": "spi_healer",
+      "item_id": "stm_foremans_last_instructions"
+    }
+  ],
+  "The King's Own Opinion": [
+    {
+      "name": "Robe Fit for His Own Idea of Himself",
+      "slot": "chest",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 58,
+        "stamina": 58
+      },
+      "secondary_stats": {
+        "spell_power": 74
+      },
+      "armor_type": "cloth",
+      "armor_value": 297,
+      "stat_template": "int_caster",
+      "item_id": "stm_robe_fit_for_his_own_idea_of_himself"
+    },
+    {
+      "name": "Scepter of the Last Word",
+      "slot": "ranged",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 43
+      },
+      "secondary_stats": {
+        "spell_power": 55,
+        "crit_chance_spell": 15
+      },
+      "weapon_damage_min": 253,
+      "weapon_damage_max": 342,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "stm_scepter_of_the_last_word"
+    },
+    {
+      "name": "Mantle a Size Too Grand",
+      "slot": "shoulder",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 117,
+        "mp5": 10
+      },
+      "armor_type": "cloth",
+      "armor_value": 252,
+      "stat_template": "spi_healer",
+      "item_id": "stm_mantle_a_size_too_grand"
+    },
+    {
+      "name": "Second Thoughts, on a Chain",
+      "slot": "neck",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 49
+      },
+      "secondary_stats": {
+        "defense_rating": 32,
+        "dodge_rating": 22
+      },
+      "stat_template": "str_physical",
+      "item_id": "stm_second_thoughts,_on_a_chain",
+      "identity": "tank_any",
+      "spread_role": "tank"
+    }
+  ],
+  "The First of Her": [
+    {
+      "name": "Mask That Isn't Anybody",
+      "slot": "head",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 38,
+        "stamina": 38
+      },
+      "secondary_stats": {
+        "attack_power": 68,
+        "crit_chance_physical": 21
+      },
+      "armor_type": "leather",
+      "armor_value": 504,
+      "stat_template": "agi_physical",
+      "item_id": "stm_mask_that_isnt_anybody"
+    },
+    {
+      "name": "Hands She Won't Take Away",
+      "slot": "hands",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 96,
+        "mp5": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 206,
+      "stat_template": "spi_healer",
+      "item_id": "stm_hands_she_wont_take_away"
+    },
+    {
+      "name": "Eilif's First Chisel",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 44,
+        "intellect": 44
+      },
+      "secondary_stats": {
+        "attack_power": 75
+      },
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 1.7,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "stm_eilifs_first_chisel"
+    },
+    {
+      "name": "Shoulder He Got Right",
+      "slot": "shoulder",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 37,
+        "stamina": 50
+      },
+      "secondary_stats": {
+        "defense_rating": 47,
+        "dodge_rating": 28
+      },
+      "armor_type": "plate",
+      "armor_value": 1209,
+      "stat_template": "str_physical",
+      "item_id": "stm_shoulder_he_got_right"
+    }
+  ],
+  "The Chain-Master, As He'd Like to Be Remembered": [
+    {
+      "name": "Flattering Breastplate",
+      "slot": "chest",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 37
+      },
+      "secondary_stats": {
+        "healing_power": 134,
+        "mp5": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 1429,
+      "stat_template": "spi_healer",
+      "item_id": "stm_flattering_breastplate",
+      "identity": "plate_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Anchor He Never Lifted",
+      "slot": "two_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 106,
+        "stamina": 141
+      },
+      "secondary_stats": {
+        "defense_rating": 82
+      },
+      "weapon_damage_min": 402,
+      "weapon_damage_max": 543,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "stm_anchor_he_never_lifted"
+    },
+    {
+      "name": "Heroic Jaw-Guard",
+      "slot": "head",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 38,
+        "intellect": 38
+      },
+      "secondary_stats": {
+        "attack_power": 68,
+        "crit_chance_physical": 21
+      },
+      "armor_type": "mail",
+      "armor_value": 806,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "stm_heroic_jaw_guard"
+    },
+    {
+      "name": "Boots With Two Inches in Them",
+      "slot": "feet",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 51,
+        "agility": 51
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 412,
+      "stat_template": "agi_physical",
+      "item_id": "stm_boots_with_two_inches_in_them"
+    }
+  ],
+  "What the Wind Was Making": [
+    {
+      "name": "Nearly a Cloak",
+      "slot": "back",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 31,
+        "intellect": 31
+      },
+      "secondary_stats": {
+        "attack_power": 57,
+        "haste": 18
+      },
+      "armor_type": "cloth",
+      "armor_value": 183,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "stm_nearly_a_cloak"
+    },
+    {
+      "name": "Sword That's Mostly Breeze",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "agility": 38,
+        "stamina": 38
+      },
+      "secondary_stats": {
+        "attack_power": 68,
+        "crit_chance_physical": 21
+      },
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "stm_sword_thats_mostly_breeze"
+    },
+    {
+      "name": "Slippers Smoothed From the Inside",
+      "slot": "feet",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 31
+      },
+      "secondary_stats": {
+        "spell_power": 78,
+        "crit_chance_spell": 21
+      },
+      "armor_type": "cloth",
+      "armor_value": 206,
+      "stat_template": "int_caster",
+      "item_id": "stm_slippers_smoothed_from_the_inside"
+    },
+    {
+      "name": "Hum in a Shell",
+      "slot": "off_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 13,
+        "spirit": 13
+      },
+      "secondary_stats": {
+        "healing_power": 35,
+        "mp5": 3
+      },
+      "stat_template": "spi_healer",
+      "item_id": "stm_hum_in_a_shell"
+    }
+  ],
+  "The Block That Didn't Want to Be Anybody": [
+    {
+      "name": "Eleventh Chisel, Bent",
+      "slot": "main_hand",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 39,
+        "stamina": 52
+      },
+      "secondary_stats": {
+        "defense_rating": 37,
+        "hit_rating": 25
+      },
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "stm_eleventh_chisel,_bent"
+    },
+    {
+      "name": "Plain Square Pauldrons",
+      "slot": "shoulder",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 76
+      },
+      "secondary_stats": {
+        "defense_rating": 41,
+        "dodge_rating": 24
+      },
+      "armor_type": "plate",
+      "armor_value": 1209,
+      "stat_template": "str_physical",
+      "item_id": "stm_plain_square_pauldrons"
+    },
+    {
+      "name": "Chalk-Crossed Bracers",
+      "slot": "wrist",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 31,
+        "intellect": 31
+      },
+      "secondary_stats": {
+        "attack_power": 56,
+        "crit_chance_physical": 17
+      },
+      "armor_type": "mail",
+      "armor_value": 659,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "stm_chalk_crossed_bracers"
+    },
+    {
+      "name": "Very Small Block, on a Ring",
+      "slot": "ring",
+      "item_level": 79,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 26,
+        "spirit": 26
+      },
+      "secondary_stats": {
+        "healing_power": 72
+      },
+      "stat_template": "spi_healer",
+      "item_id": "stm_very_small_block,_on_a_ring"
+    }
+  ]
+}

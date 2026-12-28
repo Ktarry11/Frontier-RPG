@@ -146,3 +146,16 @@ def dunes(**over):
 
 DUNE_TREES = {"big": [_T("th_worn_statue", 9)], "mid": [_T("th_worn_statue", 6), _T("ent_side_standing_stones_a", 5)], "small": [_T("asp_grass_tussock", 2)], "woods": [_T("stv_palm_young", 7), _T("stv_screw_pine", 8)]}
 DUNE_CLUTTER = [(0.002, 18, "asp_grass_tussock", 2, K.where("asp_grass_tussock"))]
+
+
+def storm(**over):
+    """Tordenvik: wet black rock, and grass that's been struck so often that it's gone gold."""
+    s = dict(forest_floor=("caelora/ground/cs_storm_grass.png", .92, .70, (.90, 1.0, .96)), forest_grass=("caelora/ground/cs_storm_wet_grass.png", .94, .70, (.90, 1.0, .96)), fern_floor=g("silver_grass", .98, .8), root_earth=g("basalt", 1.30, .8), needle_mulch=g("silver_grass", .90, .8), bluebell=g("silver_grass", 1.10, .8), road_centre=g("pebble_beach", 1.06, .7), road_edge=g("basalt", 1.22, .8),
+             lake_shallow=("feralas/ground/fe_sea_mid.png", 1.0, .8), lake_deep=("feralas/ground/fe_sea_mid.png", .72, .8), stream_bed=g("river_stones", .9), lake_mud=g("basalt", 1.1), beach=g("pebble_beach", 1.02, .7), wet_sand=g("pebble_beach", .86, .7),
+             rocky_ground=g("basalt", 1.34, .8), canopy=g("silver_grass", .60, .8), cliff_a=g("basalt", 1.18, .9, (.96, 1.0, 1.10)), cliff_b=g("basalt", .92, .9))
+    s.update(over)
+    return K.sheet(**s)
+
+
+STORM_TREES = {"big": [_T("asp_snag_charred", 12), _T("ff_dead_crystal_tree", 9)], "mid": [_T("asp_snag_charred", 8), _T("th_wind_pine", 8)], "small": [_T("asp_grass_tussock", 3), _T("asp_grass_tussock", 2)], "woods": [_T("cs_crystal_tree_blue", 12), _T("cs_crystal_tree_blue", 10), _T("asp_snag_charred", 11)]}
+STORM_CLUTTER = [(0.012, 18, "asp_grass_tussock", 2, K.where("asp_grass_tussock"))]

@@ -686,6 +686,27 @@ REGNDAL = {
     "weather": [{"layer": "wx_rain_light", "strength": 0.20, "floor": 0.10, "tile": 14, "speed": (-14, 210)}, _fog("atm_waterfall_mist", 0.07, 0.30)],
     "glows": {"strength": 0.9, "kinds": [(("street_lamp", "lantern_post"), (255, 184, 96), 4.4, 0.46), (("brazier", "sc_hearth"), (255, 160, 80), 4.0, 0.42), (("small_houses", "box_houses", "stilt_house", "th_cottage"), (255, 176, 90), 3.0, 0.30)]},
 }
+#: Holmgang: a still morning, and a bit of mist lying on the water (Thunvald, 27 Dec 2026)
+HOLMGANG = {
+    "weather": [_fog("atm_waterfall_mist", 0.05, 0.25)],
+    "glows": {"strength": 0.8, "kinds": [(("street_lamp", "lantern_post"), (255, 190, 104), 4.0, 0.36), (("brazier", "fire_pit"), (255, 160, 80), 3.6, 0.38)]},
+}
+#: Stenmel: the sand never quite lies down (Thunvald, 27 Dec 2026)
+STENMEL = {
+    "weather": [{"layer": "atm_golden_motes", "strength": 0.14, "floor": 0.06, "tile": 13, "speed": (34, 6)}],
+    "glows": {"strength": 0.8, "kinds": [(("street_lamp", "lantern_post"), (255, 196, 116), 4.0, 0.34), (("brazier", "th_smithy"), (255, 164, 84), 3.4, 0.36)]},
+}
+#: Tordenvik: a bit of rain in the wind, and it lights up from underneath (Thunvald, 27 Dec 2026)
+TORDENVIK = {
+    "weather": [{"layer": "wx_rain_light", "strength": 0.12, "floor": 0.05, "tile": 15, "speed": (-60, 200)}, _fog("atm_waterfall_mist", 0.05, 0.40)],
+    "glows": {"strength": 1.0, "kinds": [(("lightning_rod", "storm_rod", "lightning_spire"), (150, 200, 255), 4.4, 0.40), (("crystal_tree_blue", "glass_blue", "crystal_torch"), (150, 200, 255), 3.2, 0.24), (("street_lamp", "mead_hall", "small_houses", "box_houses"), (255, 190, 104), 3.4, 0.32)]},
+}
+#: Myrvann: a quarter past dusk, and it always is, and there's mist on the water (Thunvald, 27 Dec 2026)
+MYRVANN = {
+    "shade": [{"layer": "shade_night", "strength": 0.16}],
+    "weather": [_fog("atm_waterfall_mist", 0.09, 0.40)],
+    "glows": {"strength": 1.0, "kinds": [(("street_lamp",), (255, 196, 104), 4.4, 0.62), (("stilt_house", "stump_house", "box_houses", "th_smithy", "soup_cauldron"), (255, 176, 92), 3.4, 0.46)]},
+}
 #: Barskog: three in the afternoon, and the snow coming straight down, and the windows (Thunvald, 27 Dec 2026)
 BARSKOG = {
     "shade": [{"layer": "shade_night", "strength": 0.34}, {"layer": "shade_cave_vignette", "strength": 0.12}],

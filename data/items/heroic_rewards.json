@@ -3,6 +3,10 @@
   "mark": "frontier_mark",
   "heroic_only_chance": 0.2,
   "heroic_only": {
+    "The Recruiter, Very Well Preserved": "myr_crust_from_her_kitchen",
+    "The Storm Queen, Come for Her Children": "trd_audgeirs_spoon",
+    "The First of Her": "stm_first_veil",
+    "Hrolf, Who's Never Lost": "hlm_hrolfs_coat",
     "Ragnfrid, Who's Still Waiting": "rgn_ring_out_of_the_gutter",
     "King Eystein, Who Said He'd Carve": "stn_never_sat_down",
     "King Skuli, Who's Got the Votes": "hgl_visiting_boots",
@@ -6939,6 +6943,101 @@
       "bound": true,
       "never_drops": true,
       "set_id": "fq_binders_covenant"
+    },
+    "myr_crust_from_her_kitchen": {
+      "name": "Crust From Her Kitchen",
+      "slot": "trinket",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 12,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "attack_power": 32
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15994,
+      "flavor_text": "He'd kept it in his pocket for three hundred years. It's gone brown, and it still smells of bread.",
+      "identity": "crusader",
+      "icon_id": "gear_inv_jewelry_talisman_03",
+      "heroic_only": "The Recruiter, Very Well Preserved",
+      "bound": true
+    },
+    "trd_audgeirs_spoon": {
+      "name": "Audgeir's Spoon",
+      "slot": "neck",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "spell_power": 36
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 13709,
+      "flavor_text": "It's very small, and it's been polished until you can see your face in it. There are forty-four marks on the handle.",
+      "identity": "caster",
+      "icon_id": "gear_inv_jewelry_necklace_10",
+      "heroic_only": "The Storm Queen, Come for Her Children",
+      "bound": true
+    },
+    "stm_first_veil": {
+      "name": "The Sheet Off the Block",
+      "slot": "shoulder",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 13,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "healing_power": 56
+      },
+      "armor_value": 118,
+      "required_level": 60,
+      "sell_price": 18279,
+      "flavor_text": "It still smells a bit of burned toast. Somebody'd kept it folded up for eight years.",
+      "identity": "healer",
+      "icon_id": "gear_inv_shoulder_28",
+      "heroic_only": "The First of Her",
+      "bound": true
+    },
+    "hlm_hrolfs_coat": {
+      "name": "Hrolf's Gray Coat",
+      "slot": "chest",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 17
+      },
+      "secondary_stats": {
+        "attack_power": 47,
+        "crit_chance_physical": 17
+      },
+      "armor_value": 279,
+      "required_level": 60,
+      "sell_price": 22849,
+      "flavor_text": "Ottar's been holding it for forty years. It's never had a mark on it, and it's still warm.",
+      "identity": "rogue_crit",
+      "icon_id": "gear_inv_chest_leather_02",
+      "heroic_only": "Hrolf, Who's Never Lost",
+      "bound": true
     },
     "rgn_ring_out_of_the_gutter": {
       "name": "Cloak With a Gutter Round the Hood",
