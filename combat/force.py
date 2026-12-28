@@ -30,8 +30,8 @@ BUILDING = 5
 STONE_WORTH = 1.95
 #: up to this much harder at a full bar
 HELD_ANSWER = 0.30
-#: the talent Spills Over: how hard, next to an answer, and what it uses
-SPILL, SPILL_USES = 2.0, 60
+#: the talent Spills Over: from how much Force, how hard next to an answer, what it uses, and how many of his turns apart
+SPILL_AT, SPILL, SPILL_USES, SPILL_EVERY = 75, 1.25, 60, 4
 #: Force for a blow, and for one that takes more than 15% of his health
 STRUCK, STRUCK_HARD, HARD_BLOW = 8, 14, 0.15
 #: over this much Force he takes this much more
@@ -165,6 +165,7 @@ def reset(char):
     char._force_last_blow = 0
     char._force_struck = True
     char._force_spent = 0
+    char._force_spill_wait = 0
     for eid in ("legionnaire_overfull", "legionnaire_draw", "legionnaire_follow_through", "legionnaire_waiting", *GROUND):
         _drop(char, eid)
 
@@ -306,7 +307,8 @@ def after_enemy_action(engine, enemy, snap):
                 answer(engine, m, enemy, 1.0 + fresh)
                 if random.random() < _t(m, "legionnaire_answer_twice"):
                     answer(engine, m, enemy, what="a second blow coming back")
-                if level(m) >= 100 and _t(m, "legionnaire_spills_over"):
+                if level(m) >= SPILL_AT and _t(m, "legionnaire_spills_over") and not getattr(m, "_force_spill_wait", 0):
+                    m._force_spill_wait = SPILL_EVERY
                     for e in _foes(engine):
                         answer(engine, m, e, SPILL, "all of it, spilling over")
                     gain(m, -SPILL_USES, "spilled over", engine)
@@ -330,6 +332,7 @@ def on_turn_start(engine, char):
             gain(char, _t(char, "legionnaire_restless_force"), "nobody's hitting him", engine)
         char._force_struck = False
         char._force_answers = 0
+        char._force_spill_wait = max(0, int(getattr(char, "_force_spill_wait", 0) or 0) - 1)
         _overfull(char)
     elif spec == RAVAGER:
         if _drop(char, "legionnaire_waiting") is not None:
@@ -352,7 +355,8 @@ def on_forced_skip(engine, char):
 # ---------------------------------------------------------------- the gates and the power
 def draws(char):
     d = _has(char, "legionnaire_draw")
-    return 0 if d is None else int(getattr(d, "stacks", 1) or 1)
+    n = 0 if d is None else int(getattr(d, "stacks", 1) or 1)
+    return max(1, n) if _has(char, "legionnaire_eye_of_it") else n          # in the Eye of It every throw's drawn back once already
 
 
 def gate(char, ability):
@@ -518,7 +522,7 @@ def after_cast(engine, char, ability, target, before=None):
         _put(char, "legionnaire_draw", "Drawn Back", 4, char, {"damage_taken_pct": -0.10}, stacks=2, most=2, icon=aid)
     elif aid in THROWS and first[0] is not None:
         _throw(engine, char, aid, first[0], first[1])
-        if getattr(ability, "_last_crit", False) and _t(char, "legionnaire_rolls_on"):
+        if getattr(ability, "_last_crit", False) and random.random() < _t(char, "legionnaire_rolls_on"):
             _put(char, "legionnaire_draw", "Drawn Back", 4, char, {"damage_taken_pct": -0.10}, stacks=1, most=2, icon="legionnaire_draw_back")
             gain(char, 20, "it keeps rolling", engine)
     elif aid == "legionnaire_the_long_throw":

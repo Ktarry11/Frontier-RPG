@@ -82,7 +82,7 @@ SKILLS = [
     ("both_boots", "Both Boots", "warrior_concussion_blow", 30, ("warrior_concussion_blow", BLOOD), dict(specs=[RAV], talent=True, cost=15, description="Deals Physical damage and stuns the enemy for 1 turn.")),
     ("red_mist", "Red Mist", "warrior_death_wish", 50, ("warrior_berserker_rage", BLOOD), dict(specs=[RAV], talent=True, cost=0, cooldown=10, duration=3, stat_mods={"crit_chance_physical": 20}, description="Your chance to strike critically is 20% higher for 3 turns.")),
     ("glass_the_field", "Glass the Field", "warrior_thunder_clap", 30, ("mage_dragons_breath", FIRE), dict(specs=[CAT], talent=True, cost=20, cooldown=4, reach="ranged", damage_school="fire", description="Deals Fire damage to every enemy in a row and leaves Scorched Ground.")),
-    ("eye_of_it", "The Eye of It", "warrior_death_wish", 50, ("shaman_thunderstorm", STORM), dict(specs=[CAT], talent=True, cost=0, cooldown=10, duration=3, stat_mods={"haste": 15, "damage_dealt_pct": 5}, description="For 3 turns your turns come sooner and you deal 5% more damage.")),
+    ("eye_of_it", "The Eye of It", "warrior_death_wish", 50, ("shaman_thunderstorm", STORM), dict(specs=[CAT], talent=True, cost=0, cooldown=10, duration=3, stat_mods={"all_ability_cost_pct": 0.2}, description="For 3 turns every throw counts as drawn back once and costs 20% less Force.")),
 ]
 DROP = ("_source", "_tuning", "_spec_source", "_design_note", "_over_time_lifted", "_implementation_note", "_resized", "_level_note", "_trim", "_spell_fix", "_rank_note", "_fix", "_balance", "_balance_2",
         "_feral_rework", "_design", "_source2", "specs", "requires_talent", "exclusive_group", "icon_id", "formula_identity", "generates", "proc", "is_stun_note")

@@ -53,7 +53,7 @@ REQUITAL = [
     ("the_last_word", "The Last Word", 6, 0, 1, A("last_word"), "Teaches The Last Word, which raises your maximum health by 30% for 3 turns."),
     ("room_for_everybody", "Room for Everybody", 6, 1, 1, {P + "less_thin": .10}, "What you give back is spread less thin over a crowd: about 10% more for each of four enemies."),
     ("holding_a_grudge", "Holding a Grudge", 6, 2, 1, {P + "held_answer": .20}, "At 100 Force, what you give back hits 20% harder still."),
-    ("spills_over", "Spills Over", 6, 3, 1, {P + "spills_over": 1}, "At 100 Force, the next blow you take spills over by itself: every enemy is hit twice as hard as you'd usually give back. It uses 60 Force."),
+    ("spills_over", "Spills Over", 6, 3, 1, {P + "spills_over": 1}, "When a blow finds you with 75 Force or more, it spills over by itself: every enemy is hit 25% harder than you'd usually give back. It uses 60 Force, and happens once every 4 turns."),
 ]
 RAVAGER = [
     ("heavy_hands", "Heavy Handed", 0, 0, 3, {"physical_damage": .02}, "Increases your Physical damage by 2% per rank."),
@@ -110,10 +110,10 @@ CATACLYSM = [
     ("through_the_plate", "Through the Plate", 5, 1, 3, {"armor_penetration_pct": 3}, "Your attacks ignore 3% of an enemy's armor per rank."),
     ("more_sky", "More Sky", 5, 2, 2, {P + "sky_per_ground": .05}, "Drop the Sky deals 5% more per rank for each kind of ground you've left."),
     ("plate_at_the_back", "Plate at the Back", 5, 3, 3, {"damage_taken_pct": -.01}, "Reduces all damage you take by 1% per rank."),
-    ("the_eye_of_it", "The Eye of It", 6, 0, 1, A("eye_of_it"), "Teaches The Eye of It. For 3 turns your turns come sooner and you deal 5% more damage."),
-    ("no_time_to_draw", "No Time to Draw", 6, 1, 1, {P + "quick_ground": 1}, "Your throws change the ground even when you haven't drawn back."),
+    ("the_eye_of_it", "The Eye of It", 6, 0, 1, A("eye_of_it"), "Teaches The Eye of It. For 3 turns every throw counts as drawn back once and costs 20% less Force."),
+    ("no_time_to_draw", "No Time to Draw", 6, 1, 1, {P + "quick_ground": 1}, "Throws change the ground even when you haven't drawn back for them."),
     ("still_smoking", "Still Smoking", 6, 2, 1, {P + "ground_stays": 1}, "Drop the Sky no longer uses up the ground."),
-    ("keeps_rolling", "It Keeps Rolling", 6, 3, 1, {P + "rolls_on": 1}, "When a throw strikes critically, you're drawn back once for the next one and get 20 Force."),
+    ("keeps_rolling", "It Keeps Rolling", 6, 3, 1, {P + "rolls_on": .3}, "When a throw strikes critically, there's a 30% chance that you're drawn back once for the next one and get 20 Force."),
 ]
 TREES = [("legionnaire_requital", "Requital", REQUITAL, "The tank. Everything you do to him, you get back. He picks what it comes back as: fire, frost, storm or stone."),
          ("legionnaire_ravager", "Ravager", RAVAGER, "Melee. He makes his own force and puts all of it into one blow, and then the follow-through takes the next one along."),

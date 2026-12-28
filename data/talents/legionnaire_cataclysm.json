@@ -439,7 +439,7 @@
     {
       "talent_id": "legionnaire_cataclysm_the_eye_of_it",
       "name": "The Eye of It",
-      "description": "Teaches The Eye of It. For 3 turns your turns come sooner and you deal 5% more damage.",
+      "description": "Teaches The Eye of It. For 3 turns every throw counts as drawn back once and costs 20% less Force.",
       "node_type": "active",
       "tier": 6,
       "max_points": 1,
@@ -457,7 +457,7 @@
     {
       "talent_id": "legionnaire_cataclysm_no_time_to_draw",
       "name": "No Time to Draw",
-      "description": "Your throws change the ground even when you haven't drawn back.",
+      "description": "Throws change the ground even when you haven't drawn back for them.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -493,7 +493,7 @@
     {
       "talent_id": "legionnaire_cataclysm_keeps_rolling",
       "name": "It Keeps Rolling",
-      "description": "When a throw strikes critically, you're drawn back once for the next one and get 20 Force.",
+      "description": "When a throw strikes critically, there's a 30% chance that you're drawn back once for the next one and get 20 Force.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -501,7 +501,7 @@
       "hex_x": 0.8,
       "hex_y": 6,
       "effects": {
-        "legionnaire_rolls_on": 1
+        "legionnaire_rolls_on": 0.3
       },
       "connected_to": [
         "legionnaire_cataclysm_plate_at_the_back"
