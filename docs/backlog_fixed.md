@@ -10,6 +10,7 @@ Secrets stay counts and names only here too.
 
 ## 27 Dec 2026 (Kyle's first evening as a Tideweaver)
 
+- **"binding second hearthstone does nothing"**: the bind worked, and the only way to use it was a button in the Collection. It has half of the Hearth button now, and Shift+H.
 - **Storied things go on past Chapter 5**: 6, 7 and 8 (item level 78, 81 and 84), for a raid cleared on Uncharted, Untamed and Unbound, 40 Waymarks each. It says "Chapter 7" and never "of" anything, and each five chapters have a color of their own (`world/storied.HUES`). The Story Book shows five at a time.
 - **Levels 1 to 9 are evened out.** The hidden evening-out of the damage specs was only ever measured from level 10, and under that 111 of 216 were more than 10% off the middle, from 0.56 to 1.77 of it. They're measured at 3, 6 and 9 now (`data/balance/spec_auras.json`), and about 30 are out, nearly all of them by under 20%. Before the first talent point you get the middle of your class's (`combat/ability_scaling._no_spec`). `tools/sim_dps_parity.py --levels 3,6,9 --turns 15`.
 - **The constellation is a galaxy**: 17,774 stars (12,768 before), on six arms and in the dark between the rings, 17 new kinds of rule, and eight ways between the arms: three snakes that look nothing like each other, two ladders, a railway, a bridge and a kite. `tools/build_constellation.py`, `tools/stars/more.py`; `tools/qa_prestige.py`.

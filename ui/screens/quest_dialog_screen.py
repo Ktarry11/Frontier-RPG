@@ -854,7 +854,7 @@ class QuestDialogScreen(QuestPage, BaseScreen):
             zm = sm._live_zone_manager()
             zone = zm.current_zone
             travel.set_bind2(zone.name, zm.player_x, zm.player_y, zone.name)
-            self.result_message = f"Your second hearthstone is now bound to {zone.name}."
+            self.result_message = f"Your second hearthstone is now bound to {zone.name}. Its button is next to the first one's, and so is its key: Shift+H."
         elif action == "auction":
             # the auction house (world/market/market.py): which book depends on who you asked
             from world.market.market import AUCTIONEER_MARKET

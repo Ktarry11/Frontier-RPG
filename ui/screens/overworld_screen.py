@@ -482,7 +482,9 @@ class OverworldScreen(BaseScreen):
             if event.key == pygame.K_r:
                 self._toggle_mount()
                 return
-            if event.key == pygame.K_h:
+            if event.key == pygame.K_h and pygame.key.get_mods() & pygame.KMOD_SHIFT and self._second_home():
+                self._go_second_home()
+            elif event.key == pygame.K_h:
                 self._use_hearth()
                 return
             if event.key == pygame.K_y:
@@ -713,6 +715,9 @@ class OverworldScreen(BaseScreen):
                 else:
                     self._toggle_mount()
                 return
+            if getattr(self, "hearth2_button_rect", None) and self.hearth2_button_rect.collidepoint(mouse_pos):
+                self._go_second_home()
+                return
             if getattr(self, "hearth_button_rect", None) and self.hearth_button_rect.collidepoint(mouse_pos):
                 self._use_hearth()
                 return
@@ -867,6 +872,17 @@ class OverworldScreen(BaseScreen):
         on_hearth(self.state_manager.get_party())
         self._release_movement_keys()
         self._go_to_town()
+
+    def _second_home(self):
+        """Where the second hearthstone's bound, or None when they haven't got one or it isn't bound."""
+        from world.travel_manager import get_travel_manager
+        travel = get_travel_manager()
+        return travel.bind2 if travel.bind2 and travel.has_second_hearth() else None
+
+    def _go_second_home(self):
+        ok, said = self.use_second_hearth()
+        if not ok:
+            self._notify(said, (230, 170, 120))
 
     def use_second_hearth(self):
         """The Collection's Hearthstone of the Second Home: the same trip to its own bind. Returns (ok, message)."""
@@ -1583,8 +1599,17 @@ class OverworldScreen(BaseScreen):
             hlabel, hcolor = f"Hearth (H): {travel.bind['name']}", (30, 90, 110)
         else:
             hlabel, hcolor = f"Hearth (H): {travel.hearth_steps_left} steps", (50, 50, 56)
-        self.hearth_button_rect = pygame.Rect(265, 630, 235, 28)
+        # the second home has half of it, once it's bound somewhere (Kyle, 27 Dec 2026: "binding second hearthstone does nothing": it could only be used from the Collection)
+        second = self._second_home()
+        self.hearth_button_rect, self.hearth2_button_rect = pygame.Rect(265, 630, 115 if second else 235, 28), pygame.Rect(385, 630, 115, 28) if second else None
+        if second:
+            left = travel.hearth2_steps_left
+            hlabel = travel.bind["name"] if travel.hearth_ready() else f"H: {travel.hearth_steps_left} steps"
+            self.renderer.draw_button(screen, self.hearth2_button_rect, f"{left} steps" if left > 0 else second["name"], color=(50, 50, 56) if left > 0 else (30, 90, 110))
         self.renderer.draw_button(screen, self.hearth_button_rect, hlabel, color=hcolor)
+        for r, bind, key in ((self.hearth_button_rect, travel.bind, "H"), (self.hearth2_button_rect, second, "Shift+H")) if second else ():
+            if r.collidepoint(pygame.mouse.get_pos()):
+                self._chip_tip(screen, r, [f"Hearth to {bind['name']} ({key})"])
 
         # the recall stone home (world/town), once there's a town to go home to
         from world.town import get_town
