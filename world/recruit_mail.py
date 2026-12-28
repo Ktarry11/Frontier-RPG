@@ -210,7 +210,8 @@ def meet(party, zone):
         b.invite = None
         bonds.on_joined(b.rid)
         where = "joins the party" if placement == "active" else "waits on the bench"
-        bonds._notify(f"{recruit.name} meets you at the inn and {where}.")
+        from world.pockets import said
+        bonds._notify(f"{recruit.name} meets you at the inn and {where}. {said(character)}".strip())
         joined.append((recruit.name, placement))
     return joined
 

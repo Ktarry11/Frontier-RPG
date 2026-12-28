@@ -10,6 +10,7 @@ Secrets stay counts and names only here too.
 
 ## 27 Dec 2026 (Kyle's first evening as a Tideweaver)
 
+- **Companions aren't so "feed me".** They come with food and potions for their level, and now and then with an enchantment (about half of them) or a rune (about a third). Leave one at home for a day or more of the market's and they've filled their bags again and maybe seen to something else. They never touch what you gave them. `world/pockets.py`; `tools/qa_pockets.py`.
 - **Everybody has the stat book.** Stats on the Party screen opens the hero's own book at whoever's picked, with everybody's faces down the side to turn to. The old list of numbers that ran under the buttons is gone, and so is the gold frame.
 - **"bro got acromegaly"**: 91 of the 160 portraits aren't square, and the Party screen squashed them to fit. It takes the square of them now.
 - **"binding second hearthstone does nothing"**: the bind worked, and the only way to use it was a button in the Collection. It has half of the Hearth button now, and Shift+H.

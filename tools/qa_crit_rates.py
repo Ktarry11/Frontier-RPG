@@ -51,6 +51,9 @@ def main():
     for rec in rm.recruits.values():
         try:
             c = rm.build_or_restore(rec, player_level=60)
+            if c is not None and any(getattr(c, "soul_runes", None) or []):       # a rune they brought can trade crit away (world/pockets.py)
+                c.soul_runes = [None] * 4
+                c._recalculate_derived_stats()
         except Exception as exc:
             check(False, f"rig: could not build {getattr(rec, 'name', rec)} ({type(exc).__name__}: {exc})")
             continue
