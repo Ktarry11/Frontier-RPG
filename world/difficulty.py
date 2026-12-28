@@ -263,6 +263,10 @@ def factor(monster, what):
     # its level climbs, on top of their row (dungeon_ramp below; tools/sim_endgame.py --content normal,normal_trash).
     if not getattr(monster, "_heroic", False) and in_normal_dungeon(monster):
         f *= dungeon_ramp(monster, what)
+    # THUNVALD (28 Dec 2026; tools/fit_expansion.py): its dungeons pay item level 76 to 85, so whoever's in there is wearing nearly that. On top of the
+    # normal or the heroic row, by what the dungeon pays. Its mythics are on the key ladder instead, like everybody's
+    if getattr(monster, "_mythic", None) is None:
+        f *= expansion(getattr(monster, "spawn_zone", None), getattr(monster, "_heroic", False), getattr(monster, "is_boss", False), what, getattr(monster, "name", None))
     # TIMEWALKING (world/timewalking.py): the dungeon's own level, a little harder for a full kit at the old numbers
     if getattr(monster, "_timewalk", False):
         from world.timewalking import monster_factor
@@ -360,11 +364,29 @@ def _zone_rows():
     return out
 
 
+@lru_cache(maxsize=None)
+def expansion(zone, heroic, boss, what, name=None):
+    """The "expansion" row's multiplier for a creature in one of Thunvald's dungeons, by what its heroic pays; 1.0 everywhere else. A boss that came
+    out a wall or a pushover beside the rest has a damage number of its own, in "bosses"."""
+    rows = table().get("expansion") or {}
+    if not zone or not rows:
+        return 1.0
+    from world.heroic import HEROIC_PAYS
+    from world.zone_classification import run_name
+    row = (rows.get(str(HEROIC_PAYS.get(run_name(zone)))) or {}).get("heroic" if heroic else "normal") or {}
+    own = ((rows.get("bosses") or {}).get(name) or {}) if boss and row and what == "damage" else {}
+    return float((row.get("boss" if boss else "trash") or {}).get(what, 1.0)) * float(own.get("heroic" if heroic else "normal", 1.0))
+
+
 def zone_factor(zone, what):
     """The "zones" row's multiplier for a creature that spawned in this zone (or one of its caves), 1.0 elsewhere."""
     if not zone:
         return 1.0
-    return float((_zone_rows().get(zone) or {}).get(what, 1.0))
+    rows = _zone_rows()
+    if zone not in rows and ":" in str(zone):         # a dungeon's second floor
+        from world.zone_classification import run_name
+        zone = run_name(zone)
+    return float((rows.get(zone) or {}).get(what, 1.0))
 
 
 def _by_level(steps, level, col):

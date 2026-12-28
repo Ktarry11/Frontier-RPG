@@ -135,11 +135,11 @@ def item_level_for(zone_name):
     if only:
         return HEROIC_ONLY[only]
     if zone_name:
-        from world.zone_classification import dungeon_name
+        from world.zone_classification import dungeon_name, run_name
         times = prestige_of(zone_name)
         if times:
             return PRESTIGE_PAYS[times]
-        pays = HEROIC_PAYS.get(zone_name) or HEROIC_PAYS.get(dungeon_name(zone_name))
+        pays = HEROIC_PAYS.get(zone_name) or HEROIC_PAYS.get(dungeon_name(zone_name)) or HEROIC_PAYS.get(run_name(zone_name))
         if pays:
             return pays
     return SPECIAL_ITEM_LEVEL.get(special_kind(zone_name), ITEM_LEVEL)

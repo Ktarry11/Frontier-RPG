@@ -447,6 +447,34 @@
       "damage": 1.01,
       "health": 1.1,
       "_why": "Thunvald, step 3 (27 Dec 2026): three item levels above step 2."
+    },
+    "Sotviken": {
+      "damage": 1.4,
+      "health": 1.56,
+      "includes": [
+        "Down the Runs",
+        "The Lamp Cellar"
+      ],
+      "_why": "Thunvald, step 4 (28 Dec 2026): three item levels above step 3."
+    },
+    "The Long Store": {
+      "damage": 1.04,
+      "health": 1.15,
+      "_why": "Thunvald, step 4 (28 Dec 2026): three item levels above step 3."
+    },
+    "Hjarteslag": {
+      "damage": 1.4,
+      "health": 1.56,
+      "includes": [
+        "Behind the Gills",
+        "The First Hook"
+      ],
+      "_why": "Thunvald, step 4 (28 Dec 2026): three item levels above step 3."
+    },
+    "The Drumhold": {
+      "damage": 1.04,
+      "health": 1.15,
+      "_why": "Thunvald, step 4 (28 Dec 2026): three item levels above step 3."
     }
   },
   "level_band": {
@@ -776,6 +804,97 @@
       "trash": {
         "health": 6.98,
         "damage": 6.03
+      }
+    }
+  },
+  "expansion": {
+    "_why": "Thunvald's dungeons (28 Dec 2026), by what the heroic pays, on top of the normal or the heroic row; its mythics are on the key ladder instead. They'd all been measured with a party in item level 66, and somebody who's got that far is wearing 71 to 83, so nothing in there could touch them. Fitted with tools/fit_expansion.py. Kyle, the same day: 'T2 dungeons are harder even on normal as it's a \"DLC\" right?' A careful party wins about nine in ten on normal and eight in ten on heroic, and the last boss is worse than that.",
+    "79": {
+      "normal": {
+        "boss": {
+          "health": 1.25,
+          "damage": 2.0
+        },
+        "trash": {
+          "health": 1.23,
+          "damage": 1.7
+        }
+      },
+      "heroic": {
+        "boss": {
+          "health": 1.25,
+          "damage": 1.5
+        },
+        "trash": {
+          "health": 1.23,
+          "damage": 1.35
+        }
+      }
+    },
+    "81": {
+      "normal": {
+        "boss": {
+          "health": 1.37,
+          "damage": 2.5
+        },
+        "trash": {
+          "health": 1.33,
+          "damage": 2.05
+        }
+      },
+      "heroic": {
+        "boss": {
+          "health": 1.37,
+          "damage": 1.6
+        },
+        "trash": {
+          "health": 1.33,
+          "damage": 1.42
+        }
+      }
+    },
+    "83": {
+      "normal": {
+        "boss": {
+          "health": 1.48,
+          "damage": 3.0
+        },
+        "trash": {
+          "health": 1.43,
+          "damage": 2.4
+        }
+      },
+      "heroic": {
+        "boss": {
+          "health": 1.48,
+          "damage": 1.7
+        },
+        "trash": {
+          "health": 1.43,
+          "damage": 1.49
+        }
+      }
+    },
+    "85": {
+      "normal": {
+        "boss": {
+          "health": 1.6,
+          "damage": 3.5
+        },
+        "trash": {
+          "health": 1.54,
+          "damage": 2.75
+        }
+      },
+      "heroic": {
+        "boss": {
+          "health": 1.6,
+          "damage": 1.8
+        },
+        "trash": {
+          "health": 1.54,
+          "damage": 1.56
+        }
       }
     }
   }

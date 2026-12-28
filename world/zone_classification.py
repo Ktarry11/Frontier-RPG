@@ -213,6 +213,14 @@ def dungeon_name(zone):
     return None
 
 
+def run_name(zone):
+    """The dungeon that a map belongs to: its own name, or for a second floor ("The Drumhold: The Drumskin") the first
+    floor's, when that's a dungeon too. A wing of Maraudon stays itself, since there's no dungeon called Maraudon."""
+    name = dungeon_name(zone)
+    first = (name or "").split(":")[0]
+    return first if first in DUNGEONS else name
+
+
 def is_dungeon_any(zone):
     """is_dungeon for a display name or a combat key."""
     if is_dungeon(zone):

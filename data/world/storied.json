@@ -47109,6 +47109,94 @@
    ],
    "how": "prop"
   },
+  "middle_c": {
+   "name": "Middle C",
+   "slot": "ring",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 8,
+    "intellect": 7
+   },
+   "secondary_stats": {
+    "healing_power": 37
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "It's a round of ivory, and it's worn down in the middle, in the shape of a thumb.",
+   "identity": "healer",
+   "icon_id": "gear_inv_jewelry_ring_13",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "mp5": 0.2
+   },
+   "does": [
+    "heal:stat",
+    "That's Where You Start From",
+    "spirit"
+   ],
+   "zone": "The Drumhold: The Pipe Loft",
+   "place": "",
+   "x": 62,
+   "y": 68,
+   "scene": "It's come off its key, and it's rolled in under the lip of the shortest pipe.",
+   "asked": [
+    "",
+    "torch",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "slippers_for_the_pedals": {
+   "name": "Slippers for the Pedals",
+   "slot": "feet",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "cloth",
+   "weapon_type": null,
+   "stat_template": "spi_healer",
+   "primary_stats": {
+    "spirit": 12,
+    "intellect": 10
+   },
+   "secondary_stats": {
+    "healing_power": 54
+   },
+   "armor_value": 88,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "They're felt, and there's a hole in the left toe. You can't make a sound in them if you try.",
+   "identity": "healer",
+   "icon_id": "gear_epic_feet_cloth_1",
+   "mix": {
+    "intellect": 0.25,
+    "spirit": 0.25,
+    "healing_power": 0.3,
+    "haste": 0.2
+   },
+   "does": [
+    "heal:linger",
+    "She'd Hear Your Boots",
+    null
+   ],
+   "zone": "The Drumhold: The Pipe Loft",
+   "place": "",
+   "x": 22,
+   "y": 42,
+   "scene": "They're side by side by the bench, with the toes pointing in.",
+   "asked": [
+    "",
+    "torch",
+    "epic"
+   ],
+   "how": "prop"
+  },
   "lap_record_straight_down": {
    "name": "Lap Record, Straight Down",
    "slot": "feet",
@@ -47904,7 +47992,7 @@
    "sell_price": 2332,
    "flavor_text": "There's a date inside, and it's a long time ago, and the name's been rubbed nearly away.",
    "identity": "healer",
-   "icon_id": "gear_inv_jewelry_ring_13",
+   "icon_id": "gear_inv_jewelry_ring_31",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -48217,7 +48305,7 @@
    "sell_price": 3484,
    "flavor_text": "It's the thin one. It was a hard winter, and everybody shared.",
    "identity": "healer",
-   "icon_id": "gear_inv_jewelry_ring_15",
+   "icon_id": "gear_inv_jewelry_ring_02",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -49951,7 +50039,7 @@
    "sell_price": 2163,
    "flavor_text": "He's bent the needle into a ring, so that he'd have it on him.",
    "identity": "caster",
-   "icon_id": "gear_inv_jewelry_ring_02",
+   "icon_id": "gear_inv_jewelry_ring_27",
    "mix": {
     "intellect": 0.3,
     "stamina": 0.2,
@@ -50450,7 +50538,7 @@
    "sell_price": 11520,
    "flavor_text": "Everybody at the table's got one. It's a very friendly game.",
    "identity": "agility",
-   "icon_id": "gear_inv_jewelry_ring_31",
+   "icon_id": "gear_inv_jewelry_ring_26",
    "mix": {
     "agility": 0.42,
     "stamina": 0.2,
@@ -50809,7 +50897,7 @@
    "sell_price": 2000,
    "flavor_text": "It's in the mortar, and it's nine thousand years old, and it's about the size of yours.",
    "identity": "tank",
-   "icon_id": "gear_inv_jewelry_ring_26",
+   "icon_id": "gear_inv_jewelry_ring_27",
    "mix": {
     "stamina": 0.5,
     "strength": 0.28,
@@ -58756,7 +58844,7 @@
    "sell_price": 11520,
    "flavor_text": "She'd been in there when they put the cork in. She's gone a very bright blue.",
    "identity": "agility",
-   "icon_id": "gear_inv_jewelry_ring_22",
+   "icon_id": "gear_inv_jewelry_ring_23",
    "mix": {
     "agility": 0.42,
     "stamina": 0.2,
@@ -60424,7 +60512,7 @@
    "sell_price": 924,
    "flavor_text": "It was the biggest one they'd ever found. Now it's the two biggest halves.",
    "identity": "caster",
-   "icon_id": "gear_inv_jewelry_ring_23",
+   "icon_id": "gear_inv_jewelry_ring_32",
    "mix": {
     "intellect": 0.3,
     "stamina": 0.2,
@@ -60555,7 +60643,7 @@
    "sell_price": 11520,
    "flavor_text": "It was the old master's. He'd marked the place with a cross, and he'd told nobody.",
    "identity": "caster",
-   "icon_id": "gear_inv_jewelry_ring_32",
+   "icon_id": "gear_inv_jewelry_ring_21",
    "mix": {
     "intellect": 0.3,
     "stamina": 0.2,
@@ -61817,7 +61905,7 @@
    "sell_price": 2880,
    "flavor_text": "There's a thumb-mark on the inside. It's the left.",
    "identity": "caster",
-   "icon_id": "gear_inv_jewelry_ring_21",
+   "icon_id": "gear_inv_jewelry_ring_13",
    "mix": {
     "intellect": 0.3,
     "stamina": 0.2,
@@ -62805,7 +62893,7 @@
    "sell_price": 5644,
    "flavor_text": "It's rolled up small and pushed through a ring. Somebody meant to ask for it back.",
    "identity": "agility",
-   "icon_id": "gear_inv_jewelry_ring_13",
+   "icon_id": "gear_inv_jewelry_ring_27",
    "mix": {
     "agility": 0.42,
     "stamina": 0.2,
@@ -63463,6 +63551,97 @@
     "The Heel",
     "totem~stones~stack",
     "rare"
+   ],
+   "how": "prop"
+  },
+  "brush_that_only_does_smiles": {
+   "name": "Brush That Only Does Smiles",
+   "slot": "main_hand",
+   "item_level": 60,
+   "rarity": "rare",
+   "armor_type": null,
+   "weapon_type": "dagger",
+   "stat_template": "int_caster",
+   "primary_stats": {
+    "intellect": 16
+   },
+   "secondary_stats": {
+    "spell_power": 35
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 11520,
+   "flavor_text": "You drew a straight line with it, and it turned up at both ends.",
+   "identity": "caster",
+   "icon_id": "gear_inv_weapon_shortblade_22",
+   "weapon_damage_min": 104,
+   "weapon_damage_max": 141,
+   "attack_speed": 1.8,
+   "block_value": 0,
+   "mix": {
+    "intellect": 0.3,
+    "stamina": 0.2,
+    "spell_power": 0.3,
+    "crit_chance_spell": 0.2
+   },
+   "does": [
+    "cast:mark",
+    "Cheer Up a Bit",
+    null
+   ],
+   "zone": "The Long Store: The Tin Room",
+   "place": "",
+   "x": 59,
+   "y": 48,
+   "scene": "It's in a pot of pink on the edge of the Handy Size.",
+   "asked": [
+    "",
+    "jar~crate~barrel~torch",
+    "rare"
+   ],
+   "how": "prop"
+  },
+  "tin_that_was_never_filled": {
+   "name": "Tin That Was Never Filled",
+   "slot": "trinket",
+   "item_level": 60,
+   "rarity": "epic",
+   "armor_type": "accessory",
+   "weapon_type": null,
+   "stat_template": "str_physical",
+   "primary_stats": {
+    "stamina": 22,
+    "strength": 9
+   },
+   "secondary_stats": {
+    "defense_rating": 17
+   },
+   "armor_value": 0,
+   "required_level": 57,
+   "sell_price": 19800,
+   "flavor_text": "It's light as anything, and there's a very small dent in the lid, in the shape of a heart.",
+   "identity": "tank",
+   "icon_id": "gear_epic_trinket_4",
+   "mix": {
+    "stamina": 0.417,
+    "strength": 0.233,
+    "defense_rating": 0.183,
+    "block_rating": 0.167
+   },
+   "does": [
+    "block:mend",
+    "Nobody Got Hurt for This One",
+    null
+   ],
+   "zone": "The Long Store: The Tin Room",
+   "place": "",
+   "x": 62,
+   "y": 121,
+   "scene": "It's at the back, behind all of the others, where somebody'd hidden it.",
+   "asked": [
+    "",
+    "jar~crate~barrel~torch",
+    "epic"
    ],
    "how": "prop"
   },
@@ -64743,7 +64922,7 @@
    "sell_price": 3075,
    "flavor_text": "It's long, it's thin, and dinner's always served in the bone.",
    "identity": "bear",
-   "icon_id": "gear_inv_weapon_shortblade_16",
+   "icon_id": "gear_inv_weapon_shortblade_18",
    "weapon_damage_min": 58,
    "weapon_damage_max": 79,
    "attack_speed": 1.8,
@@ -65618,7 +65797,7 @@
    "sell_price": 4620,
    "flavor_text": "It's stopped at dawn. It's right once in every day.",
    "identity": "hunter",
-   "icon_id": "gear_inv_jewelry_ring_08",
+   "icon_id": "gear_inv_jewelry_ring_02",
    "mix": {
     "agility": 0.3,
     "intellect": 0.167,
@@ -65749,7 +65928,7 @@
    "sell_price": 11520,
    "flavor_text": "It's worked its way round. He'd got used to it.",
    "identity": "hunter",
-   "icon_id": "gear_inv_weapon_shortblade_18",
+   "icon_id": "gear_inv_weapon_shortblade_13",
    "weapon_damage_min": 104,
    "weapon_damage_max": 141,
    "attack_speed": 1.8,
@@ -67136,7 +67315,7 @@
    "sell_price": 3276,
    "flavor_text": "It's in a ring of plaited grass, and the grass is still green.",
    "identity": "healer",
-   "icon_id": "gear_inv_jewelry_ring_02",
+   "icon_id": "gear_inv_jewelry_ring_23",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -67641,8 +67820,8 @@
    ],
    "zone": "The Open Cage",
    "place": "The Seed Dish",
-   "x": 24,
-   "y": 127,
+   "x": 42,
+   "y": 119,
    "scene": "It's leaning on the last of the good seed, and there's a white ribbon tied on it for the wedding.",
    "asked": [
     "The Seed Dish",
@@ -68027,7 +68206,7 @@
    "sell_price": 10035,
    "flavor_text": "One turn a day, or the stars stop. She had flu in the autumn, and nobody's asked about October.",
    "identity": "bear",
-   "icon_id": "gear_inv_jewelry_ring_19",
+   "icon_id": "gear_inv_jewelry_ring_04",
    "mix": {
     "stamina": 0.5,
     "agility": 0.32,
@@ -68509,7 +68688,7 @@
    "sell_price": 11520,
    "flavor_text": "He's told it nine thousand times. The anemone still laughs. That's love.",
    "identity": "bear",
-   "icon_id": "gear_inv_jewelry_ring_04",
+   "icon_id": "gear_inv_jewelry_ring_26",
    "mix": {
     "stamina": 0.5,
     "agility": 0.32,
@@ -69080,7 +69259,7 @@
    "sell_price": 11520,
    "flavor_text": "He'd never done one before. He'd heard that they were round.",
    "identity": "agility",
-   "icon_id": "gear_inv_jewelry_ring_26",
+   "icon_id": "gear_inv_jewelry_ring_27",
    "mix": {
     "agility": 0.42,
     "stamina": 0.2,
@@ -70359,7 +70538,7 @@
    "sell_price": 11520,
    "flavor_text": "He's got nine hundred needles, and he backs into you.",
    "identity": "agility",
-   "icon_id": "gear_inv_weapon_shortblade_18",
+   "icon_id": "gear_inv_weapon_shortblade_15",
    "weapon_damage_min": 104,
    "weapon_damage_max": 141,
    "attack_speed": 1.7,
@@ -71438,7 +71617,7 @@
    "sell_price": 10764,
    "flavor_text": "He's planted eleven hundred of them, and nothing's come up. Well, nothing that he planted.",
    "identity": "caster",
-   "icon_id": "gear_inv_weapon_shortblade_15",
+   "icon_id": "gear_inv_weapon_shortblade_11",
    "weapon_damage_min": 101,
    "weapon_damage_max": 137,
    "attack_speed": 1.6,
@@ -72664,7 +72843,7 @@
    "zone": "The Saltgrave",
    "place": "The Landing Bar",
    "x": 38,
-   "y": 72,
+   "y": 73,
    "scene": "It's got nine teeth, and only seven of them are the rake's.",
    "asked": [
     "The Landing Bar",
@@ -75851,7 +76030,7 @@
    "sell_price": 3699,
    "flavor_text": "She picks one up every morning before the next one makes another.",
    "identity": "caster",
-   "icon_id": "gear_inv_throwingknife_05",
+   "icon_id": "gear_inv_weapon_shortblade_09",
    "weapon_damage_min": 63,
    "weapon_damage_max": 85,
    "attack_speed": 1.8,
@@ -77752,7 +77931,7 @@
    "sell_price": 9680,
    "flavor_text": "It's a bit of amber, with a hole in it, on a string.",
    "identity": "bear",
-   "icon_id": "gear_inv_jewelry_ring_21",
+   "icon_id": "gear_inv_jewelry_ring_23",
    "mix": {
     "stamina": 0.417,
     "agility": 0.267,
@@ -78266,8 +78445,8 @@
    ],
    "zone": "The Taniwha's Deep",
    "place": "The Kaitiaki's Stone",
-   "x": 36,
-   "y": 65,
+   "x": 20,
+   "y": 74,
    "scene": "Whaea Moana says a few words to the water, and something with a very large eye holds still so that you can get it over his ear.",
    "asked": [
     "The Kaitiaki's Stone",
@@ -79316,7 +79495,7 @@
    "sell_price": 11520,
    "flavor_text": "You've got to know where to look.",
    "identity": "healer",
-   "icon_id": "gear_inv_jewelry_ring_23",
+   "icon_id": "gear_inv_jewelry_ring_32",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -80038,7 +80217,7 @@
    "sell_price": 2163,
    "flavor_text": "It's as plain as anything. It's heads on the one side, and it's heads on the other as well.",
    "identity": "healer",
-   "icon_id": "gear_inv_jewelry_ring_32",
+   "icon_id": "gear_inv_jewelry_ring_21",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -80081,7 +80260,7 @@
    "sell_price": 11520,
    "flavor_text": "There's nothing left on it to see.",
    "identity": "caster",
-   "icon_id": "gear_inv_jewelry_ring_21",
+   "icon_id": "gear_inv_jewelry_ring_13",
    "mix": {
     "intellect": 0.3,
     "stamina": 0.2,
@@ -80125,7 +80304,7 @@
    "sell_price": 11520,
    "flavor_text": "He'd keep it in his belt, and he'd sing.",
    "identity": "agility",
-   "icon_id": "gear_inv_weapon_shortblade_09",
+   "icon_id": "gear_inv_weapon_shortblade_23",
    "weapon_damage_min": 104,
    "weapon_damage_max": 141,
    "attack_speed": 1.7,
@@ -80880,7 +81059,7 @@
    "sell_price": 627,
    "flavor_text": "He was so pleased with it that he kept it. Then he lost his place and had to start again.",
    "identity": "caster",
-   "icon_id": "gear_inv_jewelry_ring_13",
+   "icon_id": "gear_inv_jewelry_ring_21",
    "mix": {
     "intellect": 0.3,
     "stamina": 0.2,
@@ -82388,7 +82567,7 @@
    "sell_price": 7372,
    "flavor_text": "It's a wooden one with a bit of felt on the inside, because somebody was kind.",
    "identity": "strength",
-   "icon_id": "gear_inv_jewelry_ring_24",
+   "icon_id": "gear_inv_jewelry_ring_02",
    "mix": {
     "strength": 0.42,
     "stamina": 0.38,
@@ -83713,7 +83892,7 @@
    "sell_price": 2000,
    "flavor_text": "It's a curl of orange peel, dried as hard as brass, and it's just the right size for a finger.",
    "identity": "healer",
-   "icon_id": "gear_inv_jewelry_ring_02",
+   "icon_id": "gear_inv_jewelry_ring_22",
    "mix": {
     "intellect": 0.25,
     "spirit": 0.25,
@@ -83894,7 +84073,7 @@
    "sell_price": 3276,
    "flavor_text": "There's a sign. There's also a bit of tongue.",
    "identity": "agility",
-   "icon_id": "gear_inv_weapon_shortblade_23",
+   "icon_id": "gear_inv_weapon_shortblade_04",
    "weapon_damage_min": 60,
    "weapon_damage_max": 81,
    "attack_speed": 1.8,
@@ -84510,7 +84689,7 @@
    "sell_price": 2163,
    "flavor_text": "It's never been wet. He'd tied it on, and then he'd sat and watched instead.",
    "identity": "agility",
-   "icon_id": "gear_inv_weapon_shortblade_04",
+   "icon_id": "gear_inv_throwingknife_01",
    "weapon_damage_min": 50,
    "weapon_damage_max": 68,
    "attack_speed": 1.8,
@@ -84858,7 +85037,7 @@
    "sell_price": 5916,
    "flavor_text": "She cut her name with it. She told everybody that she'd lost it.",
    "identity": "agility",
-   "icon_id": "gear_inv_throwingknife_01",
+   "icon_id": "gear_inv_weapon_shortblade_23",
    "weapon_damage_min": 77,
    "weapon_damage_max": 104,
    "attack_speed": 1.9,
@@ -85345,7 +85524,7 @@
    "sell_price": 427,
    "flavor_text": "She's had a bit of the plaster set in tin. She's very proud of it.",
    "identity": "agility",
-   "icon_id": "gear_inv_jewelry_ring_29",
+   "icon_id": "gear_inv_jewelry_ring_04",
    "mix": {
     "agility": 0.42,
     "stamina": 0.2,
@@ -88182,7 +88361,7 @@
    "sell_price": 11520,
    "flavor_text": "It's a loop of yellow, and it's to tell her where she'd got to.",
    "identity": "hunter",
-   "icon_id": "gear_inv_jewelry_ring_04",
+   "icon_id": "gear_inv_jewelry_ring_33",
    "mix": {
     "agility": 0.3,
     "intellect": 0.167,
@@ -88271,7 +88450,7 @@
    "sell_price": 11520,
    "flavor_text": "It's a wooden ring, off the end of a beater, and it's always about to do something.",
    "identity": "tank",
-   "icon_id": "gear_inv_jewelry_ring_33",
+   "icon_id": "gear_inv_jewelry_ring_26",
    "mix": {
     "stamina": 0.417,
     "strength": 0.233,
@@ -88762,7 +88941,7 @@
    "sell_price": 3920,
    "flavor_text": "It's an ordinary nail. It's been measured from so often that it's got a very small dent in it, just the width of a worried man's thumb.",
    "identity": "tank",
-   "icon_id": "gear_inv_weapon_shortblade_15",
+   "icon_id": "gear_inv_weapon_shortblade_08",
    "weapon_damage_min": 64,
    "weapon_damage_max": 87,
    "attack_speed": 1.7,
@@ -88989,7 +89168,7 @@
    "sell_price": 3920,
    "flavor_text": "He's hammered the point flat, and he's hammered it again to be sure.",
    "identity": "strength",
-   "icon_id": "gear_inv_weapon_shortblade_08",
+   "icon_id": "gear_inv_weapon_shortblade_01",
    "weapon_damage_min": 64,
    "weapon_damage_max": 87,
    "attack_speed": 1.9,
@@ -89358,7 +89537,7 @@
    "sell_price": 460,
    "flavor_text": "The first opinion was that you were dead.",
    "identity": "caster",
-   "icon_id": "gear_inv_jewelry_ring_26",
+   "icon_id": "gear_inv_jewelry_ring_23",
    "mix": {
     "intellect": 0.3,
     "stamina": 0.2,
@@ -89783,7 +89962,7 @@
    "sell_price": 2601,
    "flavor_text": "It took nine thousand years to get this sharp, and then it fell off.",
    "identity": "agility",
-   "icon_id": "gear_inv_weapon_shortblade_01",
+   "icon_id": "gear_inv_weapon_shortblade_18",
    "weapon_damage_min": 52,
    "weapon_damage_max": 70,
    "attack_speed": 1.8,
@@ -89830,7 +90009,7 @@
    "sell_price": 10764,
    "flavor_text": "It's got eleven pegs on it, and it's never lost a sock.",
    "identity": "agility",
-   "icon_id": "gear_inv_weapon_shortblade_21",
+   "icon_id": "gear_inv_weapon_shortblade_07",
    "weapon_damage_min": 101,
    "weapon_damage_max": 137,
    "attack_speed": 1.8,
@@ -91492,7 +91671,7 @@
    "sell_price": 760,
    "flavor_text": "He lost it on an adventurer's helmet. The helmet lost too.",
    "identity": "agility",
-   "icon_id": "gear_inv_weapon_shortblade_07",
+   "icon_id": "gear_inv_weapon_shortblade_21",
    "weapon_damage_min": 31,
    "weapon_damage_max": 42,
    "attack_speed": 1.6,
@@ -92494,7 +92673,7 @@
    "sell_price": 2163,
    "flavor_text": "The canary was fine. The canary was the only one who was fine.",
    "identity": "tank",
-   "icon_id": "gear_inv_jewelry_ring_04",
+   "icon_id": "gear_inv_jewelry_ring_23",
    "mix": {
     "stamina": 0.417,
     "strength": 0.233,
@@ -92810,7 +92989,7 @@
    "sell_price": 5337,
    "flavor_text": "It's a finger. It does fit everything.",
    "identity": "agility",
-   "icon_id": "gear_inv_weapon_shortblade_21",
+   "icon_id": "gear_inv_throwingknife_01",
    "weapon_damage_min": 71,
    "weapon_damage_max": 96,
    "attack_speed": 1.8,
@@ -94870,7 +95049,7 @@
    "sell_price": 2508,
    "flavor_text": "It's cursed. Everybody who's worn it has turned into a prawn. She says that it's worth it at parties.",
    "identity": "caster",
-   "icon_id": "gear_inv_jewelry_ring_23",
+   "icon_id": "gear_inv_jewelry_ring_21",
    "mix": {
     "intellect": 0.3,
     "stamina": 0.2,
