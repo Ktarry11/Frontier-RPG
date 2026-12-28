@@ -376,6 +376,9 @@ class PartyScreen(BaseScreen):
             self.buffs_scroll = max(0, min(int(getattr(self, "_buffs_max_scroll", 0) or 0),
                                            int(getattr(self, "buffs_scroll", 0) or 0) - 40 * event.y))
             return
+        if event.type == pygame.MOUSEWHEEL and getattr(self, "story_rect", None) and self.story_rect.collidepoint(pygame.mouse.get_pos()):
+            self.story_at = max(0, min(self.story_most, self.story_at - event.y))
+            return
         if event.type == pygame.KEYDOWN:
             if event.key in (pygame.K_ESCAPE, pygame.K_p):
                 self.state_manager.transition_to(GameState.OVERWORLD)
@@ -858,20 +861,23 @@ class PartyScreen(BaseScreen):
         y += 34
 
         # --- background, in its own card, as much as fits above the buttons
-        backstory = getattr(member, "backstory", "")
-        if backstory and btn_top - y > 60:
+        backstory, self.story_rect = getattr(member, "backstory", ""), None
+        if backstory and btn_top - y > 44:
             card = pygame.Rect(x, y, width, btn_top - y - 12)
             _card(screen, card, (22, 24, 36), (60, 62, 80))
-            font = self.renderer._get_font(font_size=14)
-            lines = self.renderer.wrap_text(backstory, width - 28, font_size=14)
-            fit = max(1, (card.height - 16) // 19)
-            if len(lines) > fit:
-                lines = lines[:fit]
-                lines[-1] = self.renderer.truncate(lines[-1] + " ...", width - 28, font_size=14)
-            for i, line in enumerate(lines):
-                self.renderer.draw_text(screen, line, (card.x + 14, card.y + 9 + i * 19), font_size=14,
-                                        color=(185, 185, 200))
-            del font
+            lines = self.renderer.wrap_text(backstory, width - 44, font_size=14)
+            fit = max(1, (card.height - 12) // 19)
+            if getattr(self, "_story_of", None) is not member:
+                self._story_of, self.story_at = member, 0
+            self.story_rect, self.story_most = card, max(0, len(lines) - fit)          # the wheel reads on (Kyle, 27 Dec 2026: "we should be able to scroll this down a bit")
+            self.story_at = max(0, min(self.story_most, self.story_at))
+            for i, line in enumerate(lines[self.story_at:self.story_at + fit]):
+                self.renderer.draw_text(screen, line, (card.x + 14, card.y + 9 + i * 19), font_size=14, color=(185, 185, 200))
+            if self.story_most:
+                bar = pygame.Rect(card.right - 13, card.y + 8, 5, card.height - 16)
+                pygame.draw.rect(screen, (40, 42, 58), bar, border_radius=3)
+                h = max(14, bar.height * fit // len(lines))
+                pygame.draw.rect(screen, (190, 160, 96), (bar.x, bar.y + (bar.height - h) * self.story_at // self.story_most, 5, h), border_radius=3)
 
         # NOTE: _render_actions is deliberately NOT called here any more. It
         # now runs once in _render_detail before the tab branches, so every
