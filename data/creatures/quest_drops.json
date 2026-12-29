@@ -18321,23 +18321,16 @@
         "chance": 0.75
       }
     ],
-    "Sky Lamprey": [
-      {
-        "item_id": "hjaq_tooth",
-        "name": "Ring of Lamprey Teeth",
-        "category": "quest",
-        "description": "They go all the way round. There's something still in them, and it glows.",
-        "chance": 0.75
-      },
-      {
-        "item_id": "hjaq_splinter",
-        "name": "Lamprey Splinter",
-        "category": "quest",
-        "description": "It broke off when it was pulled out. It's still trying to bite.",
-        "chance": 0.75
-      }
-    ],
     "Cloudveil Jelly": [
+      {
+        "item_id": "cb_hja_jelly_water_it",
+        "name": "Flask of Bell-Water",
+        "category": "quest",
+        "icon_id": "cb_sealed_jar_pale",
+        "description": "It's so cold that the flask's got frost on it.",
+        "chance": 0.75,
+        "callboard": true
+      },
       {
         "item_id": "hjaq_veil",
         "name": "Yard of Cloudveil",
@@ -18351,50 +18344,9 @@
         "category": "quest",
         "description": "It's as thick as a quilt, and it's as cool as the other side of the pillow.",
         "chance": 0.75
-      },
-      {
-        "item_id": "cb_hja_jelly_water_it",
-        "name": "Flask of Bell-Water",
-        "category": "quest",
-        "icon_id": "cb_sealed_jar_pale",
-        "description": "It's so cold that the flask's got frost on it.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Red Cutter": [
-      {
-        "item_id": "hjaq_blade",
-        "name": "Flensing Blade, Blunted",
-        "category": "quest",
-        "description": "Somebody's done this on purpose, with a stone.",
-        "chance": 0.75
-      }
-    ],
-    "Chainguard": [
-      {
-        "item_id": "hjaq_key",
-        "name": "Winch Key",
-        "category": "quest",
-        "description": "It fits the great winches. There's a tag on it that says, 'TIGHTEN ONLY.'",
-        "chance": 0.75
-      },
-      {
-        "item_id": "hjaq_mallet",
-        "name": "Tent Mallet",
-        "category": "quest",
-        "description": "It's got 'TO WAKE HER' written along the handle, in pencil.",
-        "chance": 0.75
       }
     ],
     "Pearl Ray": [
-      {
-        "item_id": "hjaq_brush",
-        "name": "Boar-Bristle Grease Brush",
-        "category": "quest",
-        "description": "It's worn down on the one side, very even.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_hja_ray_barb_it",
         "name": "Pearl Ray Tail-Barb",
@@ -18403,16 +18355,16 @@
         "description": "It's white and it's as hard as a nail, and it bends without breaking.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "hjaq_brush",
+        "name": "Boar-Bristle Grease Brush",
+        "category": "quest",
+        "description": "It's worn down on the one side, very even.",
+        "chance": 0.75
       }
     ],
     "Loose Thunder": [
-      {
-        "item_id": "hjaq_jar",
-        "name": "Storm in a Cracked Jar",
-        "category": "quest",
-        "description": "It says that it only wants some air.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_hja_thunder_flake_it",
         "name": "Flake of Fresh Thunder",
@@ -18421,14 +18373,12 @@
         "description": "It's white, and it's heavy for its size, and it grumbles.",
         "chance": 0.75,
         "callboard": true
-      }
-    ],
-    "Lantern Mite": [
+      },
       {
-        "item_id": "hjaq_finger",
-        "name": "Finger of Lit Reef",
+        "item_id": "hjaq_jar",
+        "name": "Storm in a Cracked Jar",
         "category": "quest",
-        "description": "It goes blue if you talk to it.",
+        "description": "It says that it only wants some air.",
         "chance": 0.75
       }
     ],
@@ -19852,6 +19802,56 @@
         "description": "It's gray, and it's got hold of your sleeve.",
         "chance": 0.75,
         "callboard": true
+      }
+    ],
+    "Sky Lamprey": [
+      {
+        "item_id": "hjaq_tooth",
+        "name": "Ring of Lamprey Teeth",
+        "category": "quest",
+        "description": "They go all the way round. There's something still in them, and it glows.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "hjaq_splinter",
+        "name": "Lamprey Splinter",
+        "category": "quest",
+        "description": "It broke off when it was pulled out. It's still trying to bite.",
+        "chance": 0.75
+      }
+    ],
+    "Red Cutter": [
+      {
+        "item_id": "hjaq_blade",
+        "name": "Flensing Blade, Blunted",
+        "category": "quest",
+        "description": "Somebody's done this on purpose, with a stone.",
+        "chance": 0.75
+      }
+    ],
+    "Chainguard": [
+      {
+        "item_id": "hjaq_key",
+        "name": "Winch Key",
+        "category": "quest",
+        "description": "It fits the great winches. There's a tag on it that says, 'TIGHTEN ONLY.'",
+        "chance": 0.75
+      },
+      {
+        "item_id": "hjaq_mallet",
+        "name": "Tent Mallet",
+        "category": "quest",
+        "description": "It's got 'TO WAKE HER' written along the handle, in pencil.",
+        "chance": 0.75
+      }
+    ],
+    "Lantern Mite": [
+      {
+        "item_id": "hjaq_finger",
+        "name": "Finger of Lit Reef",
+        "category": "quest",
+        "description": "It goes blue if you talk to it.",
+        "chance": 0.75
       }
     ]
   }

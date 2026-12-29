@@ -38,7 +38,7 @@ ROSTER = {
     "Monk of the Long Count": _m("humanoid_caster", "th_drum_monk", "caster", "nature", ["Six Hundred and Nine", "Low Rolling Thunder", "Doesn't Lose His Place"], DRUM),
     "Iron Thunderer": _m("elemental_bruiser", "th_iron_thunderer", "warrior", "nature", ["Piston Gauntlet", "Discharge", "Marches Straight Through"], DRUM),
     "Arcling": _m("elemental_caster", "th_arcling", "caster", "nature", ["Snapping Arc", "Jumps to Your Buckle", "Cackles"], DRUM),
-    VOLT: _m("elemental_bruiser", "th_boss_voltgrim", "boss", "nature", ["Coil Lash", "Grounded Stance", "Storm in His Beard"], DRUM, 2.6),
+    VOLT: _m("elemental_bruiser", "th_boss_voltgrim", "boss", "physical", ["Coil Lash", "Grounded Stance", "Storm in His Beard"], DRUM, 2.6),
     TWINS: _m("humanoid_warrior", "th_boss_twinstrokes", "boss", "nature", ["Half a Beat Behind", "Half a Beat Ahead", "Sparks Off the Anvil"], DRUM, 2.7),
     TEMPEST: _m("elemental_caster", "th_boss_tempest", "boss", "nature", ["Shackled Gale", "Lightning Through the Bars", "Remembers the Open Sky"], DRUM, 2.7),
     ISGERD: _m("humanoid_warrior", "th_boss_isgerd", "boss", "physical", ["Red Shield Rush", "Flensing Arc", "Wipes the Blade"], DRUM, 2.7),

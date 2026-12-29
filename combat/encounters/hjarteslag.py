@@ -18,7 +18,7 @@ from combat.encounters.patterns import M, Patterned
 @boss("Voltgrim, Warden of the Coils")
 class Voltgrim(Patterned):
     KIT = (0.62, 0.94)
-    MECHS = [M("blow", "Coil Hammer", at="tank", every=(6, 5), first=2, turns=2, power=(0.95, 2.05), spill=(0.2, 0.4), school="nature"), M("row", "Forked Current", every=(6, 5), first=3, turns=2, power=(0.42, 1.05), school="nature"), M("absorb", "Overcharge", every=(11, 9), first=5, fill=(0.12, 0.22), turns=(4, 4), burst=(0.18, 0.38), school="nature"),
+    MECHS = [M("blow", "Coil Hammer", at="tank", every=(6, 5), first=2, turns=2, power=(0.95, 1.75), spill=(0.2, 0.4)), M("row", "Forked Current", every=(6, 5), first=3, turns=2, power=(0.42, 0.85), school="nature"), M("absorb", "Overcharge", every=(11, 9), first=5, fill=(0.12, 0.17), turns=(4, 4), burst=(0.18, 0.28), school="nature"),
              M("spread", "Live Wire", heroic=True, every=(0, 5), first=4, power=(0, 0.11), dispel="magic", school="nature")]
 
 
