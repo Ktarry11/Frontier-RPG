@@ -8,6 +8,7 @@ HOW IT WORKS
   data/quests/quest_fights.json   fight id -> {zone, at: [x, y], radius, waves: [[creature, ...], ...], level,
                                    intro, between: [line per wave after the first], won}
   "tune": {health, damage} (optional) scales everything in the fight: a creature built to be met alone, with company.
+  "trial" names the rule that it's fought by (combat/encounters/trials.py), and "guest" is somebody who's in it and isn't in your party.
   A quest objective of type "fight" with target <fight id> is what arms it: step within `radius` of `at` while that
   objective is unfinished and wave 1 starts. Win it and wave 2 starts straight away, no rest, and so on. Win the last
   and the objective completes (QuestManager.record_fight_won), so it can never fire again. Lose or flee and the fight
@@ -80,6 +81,10 @@ class QuestFightRunner:
             ax, ay = f["at"]
             r = float(f.get("radius", 2))
             if (x - ax) ** 2 + (y - ay) ** 2 > r * r:
+                if self.lost_one == fid:
+                    self.lost_one = None
+                continue
+            if self.lost_one == fid:                      # you've just lost it: walk away, and come back when you're ready
                 continue
             if self._armed(fid):
                 return fid
@@ -96,7 +101,24 @@ class QuestFightRunner:
                 self.party_level = int(party_average_level(party))
             except Exception:
                 self.party_level = None
+        # "trial" is a fight's own rule (combat/encounters/trials.py), and "guest" is somebody who's in it and isn't in your party
+        if party is not None and fights()[fight_id].get("guest"):
+            from combat.encounters.trials import guest_for
+            self.party = party
+            party.join_guest(guest_for(fights()[fight_id], party))
         return self.enemies(creature_manager)
+
+    party = None
+    lost_one = None
+
+    def trial(self):
+        """The rule of the fight that's on, or None."""
+        return fights().get(self.fight_id, {}).get("trial") if self.fight_id else None
+
+    def _guest_leaves(self):
+        if self.party is not None:
+            self.party.guest_leaves()
+            self.party = None
 
     def enemies(self, creature_manager):
         f = fights()[self.fight_id]
@@ -156,6 +178,7 @@ class QuestFightRunner:
             if hunt:
                 note_beaten(hunt, self.tier)
         self.fight_id, self.wave = None, 0
+        self._guest_leaves()
         return None
 
     def lost(self, fled=False):
@@ -165,7 +188,10 @@ class QuestFightRunner:
             from world.town.raids import lost
             from world.town.works import now
             lost(now())
-        self.fight_id, self.wave = None, 0
+        fid, self.fight_id, self.wave = self.fight_id, None, 0
+        self._guest_leaves()
+        if fights().get(fid, {}).get("trial"):
+            self.lost_one = fid
 
     def won_text(self, fight_id):
         return fights().get(fight_id, {}).get("won")

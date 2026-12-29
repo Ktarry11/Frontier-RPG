@@ -153,6 +153,7 @@ class Character(StatusEffectMixin):
         #: STORIED (world/storied.py): what this character has found, {id: furthest chapter}, and the clears that open chapters
         self.storied = {}
         self.storied_deeds = []
+        self.class_weapon_tries = 0                      # bosses since the last one that might have started a class weapon (world/class_weapons.py)
         
         # Core Stats (5) - these are BASE stats only (no gear applied).
         # Equipment bonuses are layered on top in _recalculate_derived_stats()
@@ -4905,6 +4906,7 @@ class Character(StatusEffectMixin):
             "appearance_variant": self.appearance_variant,
             "storied": dict(getattr(self, "storied", None) or {}),
             "storied_deeds": list(getattr(self, "storied_deeds", None) or []),
+            "class_weapon_tries": int(getattr(self, "class_weapon_tries", 0) or 0),
             "equipment": self.equipment.to_dict(),
             "inventory": [item.to_dict() for item in self.inventory],
             "auto_sell_junk": bool(getattr(self, "auto_sell_junk", False)),
@@ -5072,6 +5074,7 @@ class Character(StatusEffectMixin):
         char.appearance_variant = data.get("appearance_variant", 0)
         char.storied = dict(data.get("storied") or {})
         char.storied_deeds = list(data.get("storied_deeds") or [])
+        char.class_weapon_tries = int(data.get("class_weapon_tries", 0) or 0)
 
         # Restore equipment/inventory BEFORE recalculating derived stats,
         # so gear bonuses are correctly folded into health/mana/armor/etc.

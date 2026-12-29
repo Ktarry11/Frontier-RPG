@@ -265,6 +265,16 @@ class Party:
         self.members.append(character)
         return True
 
+    def join_guest(self, guest):
+        """Somebody who's in one fight with you and isn't one of yours: the man in the bed (combat/encounters/trials.py). guest_leaves puts the party back as it was."""
+        self._trial_home = list(self.members)
+        self.members.append(guest)
+
+    def guest_leaves(self):
+        home, self._trial_home = getattr(self, "_trial_home", None), None
+        if home is not None:
+            self.members[:] = home
+
     def set_row(self, character, row):
         """Move a member between front and back row."""
         if row not in (FRONT_ROW, BACK_ROW):
@@ -459,7 +469,7 @@ class Party:
         """
         # A CO-OP GROUP FIGHT (coop/fight.py) puts friends' characters in `members` while it runs and keeps the
         # party's own list in _coop_home: a save in the middle of one saves the party's own people, never a friend's.
-        members = getattr(self, "_coop_home", None) or self.members
+        members = getattr(self, "_coop_home", None) or getattr(self, "_trial_home", None) or self.members
         return {
             "members": [m.to_dict() for m in members if m is not self.player and not getattr(m, "_coop_owner", None)],
             "bench": [m.to_dict() for m in self.bench],

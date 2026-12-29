@@ -1,0 +1,1765 @@
+{
+ "_notes": "Written by tools/build_class_weapons.py (world/class_weapons.py).",
+ "classes": {
+  "priest": {
+   "class": "Priest",
+   "title": "Two Sisters",
+   "first": "clw_priest_1",
+   "last": "clw_priest_8",
+   "start": {
+    "item_id": "clwq_dark_staff",
+    "name": "Darkened Staff",
+    "icon": "cb_cinder_script",
+    "description": "One side of it's white wood and the other's black, and the two halves have grown together. There used to be a light at the top."
+   },
+   "forms": [
+    {
+     "key": "first_light",
+     "label": "Holy",
+     "ranks": [
+      {
+       "name": "Solenne, Staff of First Light",
+       "slot": "main_hand",
+       "item_level": 78,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "staff",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "She used to put it in the window at night, so that people would know which house to come to.",
+       "identity": "healer",
+       "icon_id": "gear_epic_clw_priest_first_light",
+       "primary_stats": {
+        "intellect": 76,
+        "spirit": 70,
+        "stamina": 30
+       },
+       "secondary_stats": {
+        "healing_power": 288
+       },
+       "weapon_damage_min": 200,
+       "weapon_damage_max": 271,
+       "attack_speed": 2.9,
+       "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 16,
+        "icd": 4,
+        "splash_heal": {
+         "pct": 0.25,
+         "max_targets": 3
+        },
+        "apply_effect": {
+         "effect_id": "clw_first_light",
+         "name": "First Light",
+         "effect_type": "buff",
+         "duration": 3,
+         "stat_mods": {
+          "healing_power": 62
+         },
+         "on_target": false
+        },
+        "describe": "Your heals have a chance to bring First Light: up to 3 other allies are healed for 25% as much, and you gain 62 healing power for 3 turns."
+       }
+      },
+      {
+       "name": "Solenne, Staff of First Light",
+       "slot": "main_hand",
+       "item_level": 81,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "staff",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "She used to put it in the window at night, so that people would know which house to come to.",
+       "identity": "healer",
+       "icon_id": "gear_epic_clw_priest_first_light",
+       "primary_stats": {
+        "intellect": 91,
+        "spirit": 83,
+        "stamina": 36
+       },
+       "secondary_stats": {
+        "healing_power": 343
+       },
+       "weapon_damage_min": 237,
+       "weapon_damage_max": 321,
+       "attack_speed": 2.9,
+       "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 16,
+        "icd": 4,
+        "splash_heal": {
+         "pct": 0.25,
+         "max_targets": 3
+        },
+        "apply_effect": {
+         "effect_id": "clw_first_light",
+         "name": "First Light",
+         "effect_type": "buff",
+         "duration": 3,
+         "stat_mods": {
+          "healing_power": 74
+         },
+         "on_target": false
+        },
+        "describe": "Your heals have a chance to bring First Light: up to 3 other allies are healed for 25% as much, and you gain 74 healing power for 3 turns."
+       }
+      },
+      {
+       "name": "Solenne, Staff of First Light",
+       "slot": "main_hand",
+       "item_level": 84,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "staff",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "She used to put it in the window at night, so that people would know which house to come to.",
+       "identity": "healer",
+       "icon_id": "gear_epic_clw_priest_first_light",
+       "primary_stats": {
+        "intellect": 108,
+        "spirit": 99,
+        "stamina": 43
+       },
+       "secondary_stats": {
+        "healing_power": 409
+       },
+       "weapon_damage_min": 281,
+       "weapon_damage_max": 381,
+       "attack_speed": 2.9,
+       "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 16,
+        "icd": 4,
+        "splash_heal": {
+         "pct": 0.25,
+         "max_targets": 3
+        },
+        "apply_effect": {
+         "effect_id": "clw_first_light",
+         "name": "First Light",
+         "effect_type": "buff",
+         "duration": 3,
+         "stat_mods": {
+          "healing_power": 88
+         },
+         "on_target": false
+        },
+        "describe": "Your heals have a chance to bring First Light: up to 3 other allies are healed for 25% as much, and you gain 88 healing power for 3 turns."
+       }
+      },
+      {
+       "name": "Solenne, Staff of First Light",
+       "slot": "main_hand",
+       "item_level": 87,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "staff",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "She used to put it in the window at night, so that people would know which house to come to.",
+       "identity": "healer",
+       "icon_id": "gear_epic_clw_priest_first_light",
+       "primary_stats": {
+        "intellect": 129,
+        "spirit": 118,
+        "stamina": 51
+       },
+       "secondary_stats": {
+        "healing_power": 487
+       },
+       "weapon_damage_min": 333,
+       "weapon_damage_max": 452,
+       "attack_speed": 2.9,
+       "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 16,
+        "icd": 4,
+        "splash_heal": {
+         "pct": 0.25,
+         "max_targets": 3
+        },
+        "apply_effect": {
+         "effect_id": "clw_first_light",
+         "name": "First Light",
+         "effect_type": "buff",
+         "duration": 3,
+         "stat_mods": {
+          "healing_power": 105
+         },
+         "on_target": false
+        },
+        "describe": "Your heals have a chance to bring First Light: up to 3 other allies are healed for 25% as much, and you gain 105 healing power for 3 turns."
+       }
+      }
+     ]
+    },
+    {
+     "key": "unbroken_vow",
+     "label": "Discipline",
+     "ranks": [
+      {
+       "name": "Solenne, the Unbroken Vow",
+       "slot": "main_hand",
+       "item_level": 78,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "staff",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "Nobody dies alone tonight. She said it every evening for eleven years, and she kept to it.",
+       "identity": "healer",
+       "icon_id": "gear_epic_clw_priest_unbroken_vow",
+       "primary_stats": {
+        "intellect": 100,
+        "spirit": 38,
+        "stamina": 44
+       },
+       "secondary_stats": {
+        "healing_power": 262,
+        "crit_chance_spell": 30
+       },
+       "weapon_damage_min": 200,
+       "weapon_damage_max": 271,
+       "attack_speed": 2.9,
+       "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 15,
+        "icd": 4,
+        "apply_effect": {
+         "effect_id": "clw_unbroken_vow",
+         "name": "Unbroken Vow",
+         "effect_type": "buff",
+         "duration": 3,
+         "stat_mods": {},
+         "absorb_pct_max_health": 0.09,
+         "on_healed": true,
+         "on_target": false
+        },
+        "describe": "Your heals have a chance to swear the Unbroken Vow over the ally you healed: a ward that absorbs 9% of their maximum health for 3 turns."
+       }
+      },
+      {
+       "name": "Solenne, the Unbroken Vow",
+       "slot": "main_hand",
+       "item_level": 81,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "staff",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "Nobody dies alone tonight. She said it every evening for eleven years, and she kept to it.",
+       "identity": "healer",
+       "icon_id": "gear_epic_clw_priest_unbroken_vow",
+       "primary_stats": {
+        "intellect": 119,
+        "spirit": 45,
+        "stamina": 52
+       },
+       "secondary_stats": {
+        "healing_power": 312,
+        "crit_chance_spell": 36
+       },
+       "weapon_damage_min": 237,
+       "weapon_damage_max": 321,
+       "attack_speed": 2.9,
+       "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 15,
+        "icd": 4,
+        "apply_effect": {
+         "effect_id": "clw_unbroken_vow",
+         "name": "Unbroken Vow",
+         "effect_type": "buff",
+         "duration": 3,
+         "stat_mods": {},
+         "absorb_pct_max_health": 0.09,
+         "on_healed": true,
+         "on_target": false
+        },
+        "describe": "Your heals have a chance to swear the Unbroken Vow over the ally you healed: a ward that absorbs 9% of their maximum health for 3 turns."
+       }
+      },
+      {
+       "name": "Solenne, the Unbroken Vow",
+       "slot": "main_hand",
+       "item_level": 84,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "staff",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "Nobody dies alone tonight. She said it every evening for eleven years, and she kept to it.",
+       "identity": "healer",
+       "icon_id": "gear_epic_clw_priest_unbroken_vow",
+       "primary_stats": {
+        "intellect": 142,
+        "spirit": 54,
+        "stamina": 62
+       },
+       "secondary_stats": {
+        "healing_power": 372,
+        "crit_chance_spell": 43
+       },
+       "weapon_damage_min": 281,
+       "weapon_damage_max": 381,
+       "attack_speed": 2.9,
+       "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 15,
+        "icd": 4,
+        "apply_effect": {
+         "effect_id": "clw_unbroken_vow",
+         "name": "Unbroken Vow",
+         "effect_type": "buff",
+         "duration": 3,
+         "stat_mods": {},
+         "absorb_pct_max_health": 0.09,
+         "on_healed": true,
+         "on_target": false
+        },
+        "describe": "Your heals have a chance to swear the Unbroken Vow over the ally you healed: a ward that absorbs 9% of their maximum health for 3 turns."
+       }
+      },
+      {
+       "name": "Solenne, the Unbroken Vow",
+       "slot": "main_hand",
+       "item_level": 87,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "staff",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "Nobody dies alone tonight. She said it every evening for eleven years, and she kept to it.",
+       "identity": "healer",
+       "icon_id": "gear_epic_clw_priest_unbroken_vow",
+       "primary_stats": {
+        "intellect": 169,
+        "spirit": 64,
+        "stamina": 74
+       },
+       "secondary_stats": {
+        "healing_power": 443,
+        "crit_chance_spell": 51
+       },
+       "weapon_damage_min": 333,
+       "weapon_damage_max": 452,
+       "attack_speed": 2.9,
+       "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 15,
+        "icd": 4,
+        "apply_effect": {
+         "effect_id": "clw_unbroken_vow",
+         "name": "Unbroken Vow",
+         "effect_type": "buff",
+         "duration": 3,
+         "stat_mods": {},
+         "absorb_pct_max_health": 0.09,
+         "on_healed": true,
+         "on_target": false
+        },
+        "describe": "Your heals have a chance to swear the Unbroken Vow over the ally you healed: a ward that absorbs 9% of their maximum health for 3 turns."
+       }
+      }
+     ]
+    },
+    {
+     "key": "long_dark",
+     "label": "Shadow",
+     "ranks": [
+      {
+       "name": "Nocturne, Herald of the Long Dark",
+       "slot": "main_hand",
+       "item_level": 78,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "staff",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "She went into the dark so often that it learned to walk behind her.",
+       "identity": "caster",
+       "icon_id": "gear_epic_clw_priest_long_dark",
+       "primary_stats": {
+        "intellect": 102,
+        "stamina": 44
+       },
+       "secondary_stats": {
+        "spell_power": 260,
+        "crit_chance_spell": 42,
+        "haste": 32
+       },
+       "weapon_damage_min": 200,
+       "weapon_damage_max": 271,
+       "attack_speed": 2.9,
+       "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 16,
+        "icd": 5,
+        "leech_pct": 0.25,
+        "apply_effect": {
+         "effect_id": "clw_long_dark",
+         "name": "The Long Dark",
+         "effect_type": "dot",
+         "duration": 5,
+         "potency": 0,
+         "damage_school": "shadow",
+         "power_coef": 1.15,
+         "on_target": true
+        },
+        "describe": "Your damaging spells have a chance to call down the Long Dark: Shadow damage over 5 turns equal to 115% of your spell power, and 25% of the spell's damage comes back to you as health."
+       }
+      },
+      {
+       "name": "Nocturne, Herald of the Long Dark",
+       "slot": "main_hand",
+       "item_level": 81,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "staff",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "She went into the dark so often that it learned to walk behind her.",
+       "identity": "caster",
+       "icon_id": "gear_epic_clw_priest_long_dark",
+       "primary_stats": {
+        "intellect": 121,
+        "stamina": 52
+       },
+       "secondary_stats": {
+        "spell_power": 310,
+        "crit_chance_spell": 50,
+        "haste": 38
+       },
+       "weapon_damage_min": 237,
+       "weapon_damage_max": 321,
+       "attack_speed": 2.9,
+       "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 16,
+        "icd": 5,
+        "leech_pct": 0.25,
+        "apply_effect": {
+         "effect_id": "clw_long_dark",
+         "name": "The Long Dark",
+         "effect_type": "dot",
+         "duration": 5,
+         "potency": 0,
+         "damage_school": "shadow",
+         "power_coef": 1.15,
+         "on_target": true
+        },
+        "describe": "Your damaging spells have a chance to call down the Long Dark: Shadow damage over 5 turns equal to 115% of your spell power, and 25% of the spell's damage comes back to you as health."
+       }
+      },
+      {
+       "name": "Nocturne, Herald of the Long Dark",
+       "slot": "main_hand",
+       "item_level": 84,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "staff",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "She went into the dark so often that it learned to walk behind her.",
+       "identity": "caster",
+       "icon_id": "gear_epic_clw_priest_long_dark",
+       "primary_stats": {
+        "intellect": 145,
+        "stamina": 62
+       },
+       "secondary_stats": {
+        "spell_power": 369,
+        "crit_chance_spell": 60,
+        "haste": 45
+       },
+       "weapon_damage_min": 281,
+       "weapon_damage_max": 381,
+       "attack_speed": 2.9,
+       "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 16,
+        "icd": 5,
+        "leech_pct": 0.25,
+        "apply_effect": {
+         "effect_id": "clw_long_dark",
+         "name": "The Long Dark",
+         "effect_type": "dot",
+         "duration": 5,
+         "potency": 0,
+         "damage_school": "shadow",
+         "power_coef": 1.15,
+         "on_target": true
+        },
+        "describe": "Your damaging spells have a chance to call down the Long Dark: Shadow damage over 5 turns equal to 115% of your spell power, and 25% of the spell's damage comes back to you as health."
+       }
+      },
+      {
+       "name": "Nocturne, Herald of the Long Dark",
+       "slot": "main_hand",
+       "item_level": 87,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "staff",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "She went into the dark so often that it learned to walk behind her.",
+       "identity": "caster",
+       "icon_id": "gear_epic_clw_priest_long_dark",
+       "primary_stats": {
+        "intellect": 172,
+        "stamina": 74
+       },
+       "secondary_stats": {
+        "spell_power": 440,
+        "crit_chance_spell": 71,
+        "haste": 54
+       },
+       "weapon_damage_min": 333,
+       "weapon_damage_max": 452,
+       "attack_speed": 2.9,
+       "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 16,
+        "icd": 5,
+        "leech_pct": 0.25,
+        "apply_effect": {
+         "effect_id": "clw_long_dark",
+         "name": "The Long Dark",
+         "effect_type": "dot",
+         "duration": 5,
+         "potency": 0,
+         "damage_school": "shadow",
+         "power_coef": 1.15,
+         "on_target": true
+        },
+        "describe": "Your damaging spells have a chance to call down the Long Dark: Shadow damage over 5 turns equal to 115% of your spell power, and 25% of the spell's damage comes back to you as health."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "warrior": {
+   "class": "Warrior",
+   "title": "The Five at the Wall",
+   "first": "clw_warrior_1",
+   "last": "clw_warrior_8",
+   "start": {
+    "item_id": "clwq_axe_head",
+    "name": "Shattered Blade of Karghul",
+    "icon": "cb_forge_slag",
+    "description": "Half an axe head, and it's still sharp. There are five names cut into the steel, and one of them's been scratched out."
+   },
+   "forms": [
+    {
+     "key": "worldsplitter",
+     "label": "Arms",
+     "ranks": [
+      {
+       "name": "Karghul, the Worldsplitter",
+       "slot": "two_hand",
+       "item_level": 78,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "axe_2h",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "Karghul swung it once at the gate of Thoradin's Wall, and there's still a crack in the road.",
+       "identity": "melee_dps",
+       "icon_id": "gear_epic_clw_warrior_worldsplitter",
+       "primary_stats": {
+        "strength": 150,
+        "stamina": 76
+       },
+       "secondary_stats": {
+        "crit_chance_physical": 82,
+        "hit_rating": 34
+       },
+       "weapon_damage_min": 491,
+       "weapon_damage_max": 665,
+       "attack_speed": 3.5,
+       "proc": {
+        "trigger": "on_crit",
+        "chance": 22,
+        "icd": 4,
+        "splash_damage": {
+         "pct": 0.5,
+         "school": "physical",
+         "max_targets": 3
+        },
+        "apply_effect": {
+         "effect_id": "clw_worldsplitter",
+         "name": "Split Wide",
+         "effect_type": "debuff",
+         "duration": 4,
+         "stat_mods": {
+          "armor": -1100
+         },
+         "on_target": true
+        },
+        "describe": "Your critical strikes have a chance to split the ground: up to 3 other enemies take 50% as much damage, and your target loses 1100 armor for 4 turns."
+       }
+      },
+      {
+       "name": "Karghul, the Worldsplitter",
+       "slot": "two_hand",
+       "item_level": 81,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "axe_2h",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "Karghul swung it once at the gate of Thoradin's Wall, and there's still a crack in the road.",
+       "identity": "melee_dps",
+       "icon_id": "gear_epic_clw_warrior_worldsplitter",
+       "primary_stats": {
+        "strength": 179,
+        "stamina": 91
+       },
+       "secondary_stats": {
+        "crit_chance_physical": 98,
+        "hit_rating": 40
+       },
+       "weapon_damage_min": 582,
+       "weapon_damage_max": 788,
+       "attack_speed": 3.5,
+       "proc": {
+        "trigger": "on_crit",
+        "chance": 22,
+        "icd": 4,
+        "splash_damage": {
+         "pct": 0.5,
+         "school": "physical",
+         "max_targets": 3
+        },
+        "apply_effect": {
+         "effect_id": "clw_worldsplitter",
+         "name": "Split Wide",
+         "effect_type": "debuff",
+         "duration": 4,
+         "stat_mods": {
+          "armor": -1310
+         },
+         "on_target": true
+        },
+        "describe": "Your critical strikes have a chance to split the ground: up to 3 other enemies take 50% as much damage, and your target loses 1310 armor for 4 turns."
+       }
+      },
+      {
+       "name": "Karghul, the Worldsplitter",
+       "slot": "two_hand",
+       "item_level": 84,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "axe_2h",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "Karghul swung it once at the gate of Thoradin's Wall, and there's still a crack in the road.",
+       "identity": "melee_dps",
+       "icon_id": "gear_epic_clw_warrior_worldsplitter",
+       "primary_stats": {
+        "strength": 213,
+        "stamina": 108
+       },
+       "secondary_stats": {
+        "crit_chance_physical": 116,
+        "hit_rating": 48
+       },
+       "weapon_damage_min": 690,
+       "weapon_damage_max": 934,
+       "attack_speed": 3.5,
+       "proc": {
+        "trigger": "on_crit",
+        "chance": 22,
+        "icd": 4,
+        "splash_damage": {
+         "pct": 0.5,
+         "school": "physical",
+         "max_targets": 3
+        },
+        "apply_effect": {
+         "effect_id": "clw_worldsplitter",
+         "name": "Split Wide",
+         "effect_type": "debuff",
+         "duration": 4,
+         "stat_mods": {
+          "armor": -1562
+         },
+         "on_target": true
+        },
+        "describe": "Your critical strikes have a chance to split the ground: up to 3 other enemies take 50% as much damage, and your target loses 1562 armor for 4 turns."
+       }
+      },
+      {
+       "name": "Karghul, the Worldsplitter",
+       "slot": "two_hand",
+       "item_level": 87,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "axe_2h",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "Karghul swung it once at the gate of Thoradin's Wall, and there's still a crack in the road.",
+       "identity": "melee_dps",
+       "icon_id": "gear_epic_clw_warrior_worldsplitter",
+       "primary_stats": {
+        "strength": 254,
+        "stamina": 129
+       },
+       "secondary_stats": {
+        "crit_chance_physical": 139,
+        "hit_rating": 57
+       },
+       "weapon_damage_min": 819,
+       "weapon_damage_max": 1109,
+       "attack_speed": 3.5,
+       "proc": {
+        "trigger": "on_crit",
+        "chance": 22,
+        "icd": 4,
+        "splash_damage": {
+         "pct": 0.5,
+         "school": "physical",
+         "max_targets": 3
+        },
+        "apply_effect": {
+         "effect_id": "clw_worldsplitter",
+         "name": "Split Wide",
+         "effect_type": "debuff",
+         "duration": 4,
+         "stat_mods": {
+          "armor": -1860
+         },
+         "on_target": true
+        },
+        "describe": "Your critical strikes have a chance to split the ground: up to 3 other enemies take 50% as much damage, and your target loses 1860 armor for 4 turns."
+       }
+      }
+     ]
+    },
+    {
+     "key": "ironwall",
+     "label": "Protection",
+     "ranks": [
+      {
+       "name": "Karghul, the Ironwall",
+       "slot": "main_hand",
+       "item_level": 78,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "axe_1h",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "Tobin Marrow's shield-iron is folded into the edge. He'd have liked that.",
+       "identity": "tank",
+       "icon_id": "gear_epic_clw_warrior_ironwall",
+       "primary_stats": {
+        "stamina": 88,
+        "strength": 34
+       },
+       "secondary_stats": {
+        "defense_rating": 44,
+        "parry_rating": 32
+       },
+       "weapon_damage_min": 363,
+       "weapon_damage_max": 492,
+       "attack_speed": 2.8,
+       "proc": {
+        "trigger": "on_block",
+        "chance": 35,
+        "icd": 5,
+        "apply_effect": [
+         {
+          "effect_id": "clw_ironwall_ward",
+          "name": "The Gate Is Shut",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {},
+          "absorb_pct_max_health": 0.08,
+          "on_target": false
+         },
+         {
+          "effect_id": "clw_ironwall",
+          "name": "Nobody Passes",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+           "stamina": 74
+          },
+          "on_target": false
+         }
+        ],
+        "describe": "When you block, you have a chance to gain a ward that absorbs 8% of your maximum health and 74 Stamina, for 3 turns."
+       }
+      },
+      {
+       "name": "Karghul, the Ironwall",
+       "slot": "main_hand",
+       "item_level": 81,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "axe_1h",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "Tobin Marrow's shield-iron is folded into the edge. He'd have liked that.",
+       "identity": "tank",
+       "icon_id": "gear_epic_clw_warrior_ironwall",
+       "primary_stats": {
+        "stamina": 105,
+        "strength": 40
+       },
+       "secondary_stats": {
+        "defense_rating": 52,
+        "parry_rating": 38
+       },
+       "weapon_damage_min": 430,
+       "weapon_damage_max": 583,
+       "attack_speed": 2.8,
+       "proc": {
+        "trigger": "on_block",
+        "chance": 35,
+        "icd": 5,
+        "apply_effect": [
+         {
+          "effect_id": "clw_ironwall_ward",
+          "name": "The Gate Is Shut",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {},
+          "absorb_pct_max_health": 0.08,
+          "on_target": false
+         },
+         {
+          "effect_id": "clw_ironwall",
+          "name": "Nobody Passes",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+           "stamina": 88
+          },
+          "on_target": false
+         }
+        ],
+        "describe": "When you block, you have a chance to gain a ward that absorbs 8% of your maximum health and 88 Stamina, for 3 turns."
+       }
+      },
+      {
+       "name": "Karghul, the Ironwall",
+       "slot": "main_hand",
+       "item_level": 84,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "axe_1h",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "Tobin Marrow's shield-iron is folded into the edge. He'd have liked that.",
+       "identity": "tank",
+       "icon_id": "gear_epic_clw_warrior_ironwall",
+       "primary_stats": {
+        "stamina": 125,
+        "strength": 48
+       },
+       "secondary_stats": {
+        "defense_rating": 62,
+        "parry_rating": 45
+       },
+       "weapon_damage_min": 510,
+       "weapon_damage_max": 692,
+       "attack_speed": 2.8,
+       "proc": {
+        "trigger": "on_block",
+        "chance": 35,
+        "icd": 5,
+        "apply_effect": [
+         {
+          "effect_id": "clw_ironwall_ward",
+          "name": "The Gate Is Shut",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {},
+          "absorb_pct_max_health": 0.08,
+          "on_target": false
+         },
+         {
+          "effect_id": "clw_ironwall",
+          "name": "Nobody Passes",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+           "stamina": 105
+          },
+          "on_target": false
+         }
+        ],
+        "describe": "When you block, you have a chance to gain a ward that absorbs 8% of your maximum health and 105 Stamina, for 3 turns."
+       }
+      },
+      {
+       "name": "Karghul, the Ironwall",
+       "slot": "main_hand",
+       "item_level": 87,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "axe_1h",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "Tobin Marrow's shield-iron is folded into the edge. He'd have liked that.",
+       "identity": "tank",
+       "icon_id": "gear_epic_clw_warrior_ironwall",
+       "primary_stats": {
+        "stamina": 149,
+        "strength": 58
+       },
+       "secondary_stats": {
+        "defense_rating": 74,
+        "parry_rating": 54
+       },
+       "weapon_damage_min": 606,
+       "weapon_damage_max": 821,
+       "attack_speed": 2.8,
+       "proc": {
+        "trigger": "on_block",
+        "chance": 35,
+        "icd": 5,
+        "apply_effect": [
+         {
+          "effect_id": "clw_ironwall_ward",
+          "name": "The Gate Is Shut",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {},
+          "absorb_pct_max_health": 0.08,
+          "on_target": false
+         },
+         {
+          "effect_id": "clw_ironwall",
+          "name": "Nobody Passes",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+           "stamina": 125
+          },
+          "on_target": false
+         }
+        ],
+        "describe": "When you block, you have a chance to gain a ward that absorbs 8% of your maximum health and 125 Stamina, for 3 turns."
+       }
+      }
+     ]
+    },
+    {
+     "key": "red_storm",
+     "label": "Fury",
+     "ranks": [
+      {
+       "name": "Karghul, the Red Storm",
+       "slot": "main_hand",
+       "item_level": 78,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "axe_1h",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "It wants to be moving. Hold it still and you can feel it pull.",
+       "identity": "melee_dps",
+       "icon_id": "gear_epic_clw_warrior_red_storm",
+       "primary_stats": {
+        "strength": 66,
+        "stamina": 28
+       },
+       "secondary_stats": {
+        "crit_chance_physical": 40,
+        "hit_rating": 17
+       },
+       "weapon_damage_min": 363,
+       "weapon_damage_max": 492,
+       "attack_speed": 2.8,
+       "proc": {
+        "trigger": "on_crit",
+        "chance": 18,
+        "icd": 4,
+        "extra_attack": true,
+        "grant_resource": {
+         "resource": "rage",
+         "amount": 6
+        },
+        "apply_effect": {
+         "effect_id": "clw_redstorm",
+         "name": "Red Storm",
+         "effect_type": "buff",
+         "duration": 3,
+         "stat_mods": {
+          "attack_power": 96
+         },
+         "on_target": false
+        },
+        "describe": "Your critical strikes have a chance to raise the Red Storm: you attack again at once, gain 6 Rage, and gain 96 attack power for 3 turns."
+       }
+      },
+      {
+       "name": "Karghul, the Red Storm",
+       "slot": "main_hand",
+       "item_level": 81,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "axe_1h",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "It wants to be moving. Hold it still and you can feel it pull.",
+       "identity": "melee_dps",
+       "icon_id": "gear_epic_clw_warrior_red_storm",
+       "primary_stats": {
+        "strength": 78,
+        "stamina": 33
+       },
+       "secondary_stats": {
+        "crit_chance_physical": 48,
+        "hit_rating": 20
+       },
+       "weapon_damage_min": 430,
+       "weapon_damage_max": 583,
+       "attack_speed": 2.8,
+       "proc": {
+        "trigger": "on_crit",
+        "chance": 18,
+        "icd": 4,
+        "extra_attack": true,
+        "grant_resource": {
+         "resource": "rage",
+         "amount": 6
+        },
+        "apply_effect": {
+         "effect_id": "clw_redstorm",
+         "name": "Red Storm",
+         "effect_type": "buff",
+         "duration": 3,
+         "stat_mods": {
+          "attack_power": 114
+         },
+         "on_target": false
+        },
+        "describe": "Your critical strikes have a chance to raise the Red Storm: you attack again at once, gain 6 Rage, and gain 114 attack power for 3 turns."
+       }
+      },
+      {
+       "name": "Karghul, the Red Storm",
+       "slot": "main_hand",
+       "item_level": 84,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "axe_1h",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "It wants to be moving. Hold it still and you can feel it pull.",
+       "identity": "melee_dps",
+       "icon_id": "gear_epic_clw_warrior_red_storm",
+       "primary_stats": {
+        "strength": 94,
+        "stamina": 40
+       },
+       "secondary_stats": {
+        "crit_chance_physical": 57,
+        "hit_rating": 24
+       },
+       "weapon_damage_min": 510,
+       "weapon_damage_max": 692,
+       "attack_speed": 2.8,
+       "proc": {
+        "trigger": "on_crit",
+        "chance": 18,
+        "icd": 4,
+        "extra_attack": true,
+        "grant_resource": {
+         "resource": "rage",
+         "amount": 6
+        },
+        "apply_effect": {
+         "effect_id": "clw_redstorm",
+         "name": "Red Storm",
+         "effect_type": "buff",
+         "duration": 3,
+         "stat_mods": {
+          "attack_power": 136
+         },
+         "on_target": false
+        },
+        "describe": "Your critical strikes have a chance to raise the Red Storm: you attack again at once, gain 6 Rage, and gain 136 attack power for 3 turns."
+       }
+      },
+      {
+       "name": "Karghul, the Red Storm",
+       "slot": "main_hand",
+       "item_level": 87,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "axe_1h",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "It wants to be moving. Hold it still and you can feel it pull.",
+       "identity": "melee_dps",
+       "icon_id": "gear_epic_clw_warrior_red_storm",
+       "primary_stats": {
+        "strength": 112,
+        "stamina": 47
+       },
+       "secondary_stats": {
+        "crit_chance_physical": 68,
+        "hit_rating": 29
+       },
+       "weapon_damage_min": 606,
+       "weapon_damage_max": 821,
+       "attack_speed": 2.8,
+       "proc": {
+        "trigger": "on_crit",
+        "chance": 18,
+        "icd": 4,
+        "extra_attack": true,
+        "grant_resource": {
+         "resource": "rage",
+         "amount": 6
+        },
+        "apply_effect": {
+         "effect_id": "clw_redstorm",
+         "name": "Red Storm",
+         "effect_type": "buff",
+         "duration": 3,
+         "stat_mods": {
+          "attack_power": 162
+         },
+         "on_target": false
+        },
+        "describe": "Your critical strikes have a chance to raise the Red Storm: you attack again at once, gain 6 Rage, and gain 162 attack power for 3 turns."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "hunter": {
+   "class": "Hunter",
+   "title": "The Last of the Pack",
+   "first": "clw_hunter_1",
+   "last": "clw_hunter_8",
+   "start": {
+    "item_id": "clwq_silent_bow",
+    "name": "Silent Bow",
+    "icon": "cb_bone_charm",
+    "description": "A bow of white bone, and it's cracked along the grip. When you hold it to your ear you can hear something a long way off, running."
+   },
+   "forms": [
+    {
+     "key": "howl",
+     "label": "Beast Mastery",
+     "ranks": [
+      {
+       "name": "Fenrath, Howl of the Pack",
+       "slot": "ranged",
+       "item_level": 78,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "bow",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "It hums when there's an animal beside you that trusts you.",
+       "identity": "ranged_dps",
+       "icon_id": "gear_epic_clw_hunter_howl",
+       "primary_stats": {
+        "agility": 44,
+        "stamina": 26
+       },
+       "secondary_stats": {
+        "attack_power": 58,
+        "hit_rating": 16
+       },
+       "weapon_damage_min": 309,
+       "weapon_damage_max": 418,
+       "attack_speed": 2.9,
+       "proc": {
+        "trigger": "on_crit",
+        "chance": 20,
+        "icd": 5,
+        "apply_effect": [
+         {
+          "effect_id": "clw_howl",
+          "name": "Howl of the Pack",
+          "effect_type": "buff",
+          "duration": 4,
+          "stat_mods": {
+           "attack_power": 82
+          },
+          "on_target": false
+         },
+         {
+          "effect_id": "clw_hunted",
+          "name": "Hunted by the Pack",
+          "effect_type": "debuff",
+          "duration": 4,
+          "stat_mods": {
+           "damage_taken_pct": 0.05
+          },
+          "on_target": true
+         }
+        ],
+        "describe": "Your critical strikes have a chance to raise the Howl of the Pack for 4 turns: you gain 82 attack power, and your target takes 5% more damage from everybody, your pet included."
+       }
+      },
+      {
+       "name": "Fenrath, Howl of the Pack",
+       "slot": "ranged",
+       "item_level": 81,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "bow",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "It hums when there's an animal beside you that trusts you.",
+       "identity": "ranged_dps",
+       "icon_id": "gear_epic_clw_hunter_howl",
+       "primary_stats": {
+        "agility": 52,
+        "stamina": 31
+       },
+       "secondary_stats": {
+        "attack_power": 69,
+        "hit_rating": 19
+       },
+       "weapon_damage_min": 366,
+       "weapon_damage_max": 495,
+       "attack_speed": 2.9,
+       "proc": {
+        "trigger": "on_crit",
+        "chance": 20,
+        "icd": 5,
+        "apply_effect": [
+         {
+          "effect_id": "clw_howl",
+          "name": "Howl of the Pack",
+          "effect_type": "buff",
+          "duration": 4,
+          "stat_mods": {
+           "attack_power": 97
+          },
+          "on_target": false
+         },
+         {
+          "effect_id": "clw_hunted",
+          "name": "Hunted by the Pack",
+          "effect_type": "debuff",
+          "duration": 4,
+          "stat_mods": {
+           "damage_taken_pct": 0.05
+          },
+          "on_target": true
+         }
+        ],
+        "describe": "Your critical strikes have a chance to raise the Howl of the Pack for 4 turns: you gain 97 attack power, and your target takes 5% more damage from everybody, your pet included."
+       }
+      },
+      {
+       "name": "Fenrath, Howl of the Pack",
+       "slot": "ranged",
+       "item_level": 84,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "bow",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "It hums when there's an animal beside you that trusts you.",
+       "identity": "ranged_dps",
+       "icon_id": "gear_epic_clw_hunter_howl",
+       "primary_stats": {
+        "agility": 63,
+        "stamina": 37
+       },
+       "secondary_stats": {
+        "attack_power": 83,
+        "hit_rating": 23
+       },
+       "weapon_damage_min": 434,
+       "weapon_damage_max": 587,
+       "attack_speed": 2.9,
+       "proc": {
+        "trigger": "on_crit",
+        "chance": 20,
+        "icd": 5,
+        "apply_effect": [
+         {
+          "effect_id": "clw_howl",
+          "name": "Howl of the Pack",
+          "effect_type": "buff",
+          "duration": 4,
+          "stat_mods": {
+           "attack_power": 117
+          },
+          "on_target": false
+         },
+         {
+          "effect_id": "clw_hunted",
+          "name": "Hunted by the Pack",
+          "effect_type": "debuff",
+          "duration": 4,
+          "stat_mods": {
+           "damage_taken_pct": 0.05
+          },
+          "on_target": true
+         }
+        ],
+        "describe": "Your critical strikes have a chance to raise the Howl of the Pack for 4 turns: you gain 117 attack power, and your target takes 5% more damage from everybody, your pet included."
+       }
+      },
+      {
+       "name": "Fenrath, Howl of the Pack",
+       "slot": "ranged",
+       "item_level": 87,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "bow",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "It hums when there's an animal beside you that trusts you.",
+       "identity": "ranged_dps",
+       "icon_id": "gear_epic_clw_hunter_howl",
+       "primary_stats": {
+        "agility": 75,
+        "stamina": 44
+       },
+       "secondary_stats": {
+        "attack_power": 98,
+        "hit_rating": 27
+       },
+       "weapon_damage_min": 515,
+       "weapon_damage_max": 696,
+       "attack_speed": 2.9,
+       "proc": {
+        "trigger": "on_crit",
+        "chance": 20,
+        "icd": 5,
+        "apply_effect": [
+         {
+          "effect_id": "clw_howl",
+          "name": "Howl of the Pack",
+          "effect_type": "buff",
+          "duration": 4,
+          "stat_mods": {
+           "attack_power": 139
+          },
+          "on_target": false
+         },
+         {
+          "effect_id": "clw_hunted",
+          "name": "Hunted by the Pack",
+          "effect_type": "debuff",
+          "duration": 4,
+          "stat_mods": {
+           "damage_taken_pct": 0.05
+          },
+          "on_target": true
+         }
+        ],
+        "describe": "Your critical strikes have a chance to raise the Howl of the Pack for 4 turns: you gain 139 attack power, and your target takes 5% more damage from everybody, your pet included."
+       }
+      }
+     ]
+    },
+    {
+     "key": "skypiercer",
+     "label": "Marksmanship",
+     "ranks": [
+      {
+       "name": "Fenrath, the Skypiercer",
+       "slot": "ranged",
+       "item_level": 78,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "bow",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "The wolf ran down the moon once. He was very pleased with himself, and he gave it back.",
+       "identity": "ranged_dps",
+       "icon_id": "gear_epic_clw_hunter_skypiercer",
+       "primary_stats": {
+        "agility": 49,
+        "stamina": 13
+       },
+       "secondary_stats": {
+        "crit_chance_physical": 31,
+        "hit_rating": 14
+       },
+       "weapon_damage_min": 309,
+       "weapon_damage_max": 418,
+       "attack_speed": 2.9,
+       "proc": {
+        "trigger": "on_crit",
+        "chance": 18,
+        "icd": 4,
+        "extra_attack": true,
+        "damage_flat": 230,
+        "school": "arcane",
+        "power": "attack",
+        "describe": "Your critical strikes have a chance to loose a second arrow at once, and a spear of moonlight goes with it for 230 Arcane damage."
+       }
+      },
+      {
+       "name": "Fenrath, the Skypiercer",
+       "slot": "ranged",
+       "item_level": 81,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "bow",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "The wolf ran down the moon once. He was very pleased with himself, and he gave it back.",
+       "identity": "ranged_dps",
+       "icon_id": "gear_epic_clw_hunter_skypiercer",
+       "primary_stats": {
+        "agility": 58,
+        "stamina": 15
+       },
+       "secondary_stats": {
+        "crit_chance_physical": 37,
+        "hit_rating": 17
+       },
+       "weapon_damage_min": 366,
+       "weapon_damage_max": 495,
+       "attack_speed": 2.9,
+       "proc": {
+        "trigger": "on_crit",
+        "chance": 18,
+        "icd": 4,
+        "extra_attack": true,
+        "damage_flat": 273,
+        "school": "arcane",
+        "power": "attack",
+        "describe": "Your critical strikes have a chance to loose a second arrow at once, and a spear of moonlight goes with it for 273 Arcane damage."
+       }
+      },
+      {
+       "name": "Fenrath, the Skypiercer",
+       "slot": "ranged",
+       "item_level": 84,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "bow",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "The wolf ran down the moon once. He was very pleased with himself, and he gave it back.",
+       "identity": "ranged_dps",
+       "icon_id": "gear_epic_clw_hunter_skypiercer",
+       "primary_stats": {
+        "agility": 70,
+        "stamina": 19
+       },
+       "secondary_stats": {
+        "crit_chance_physical": 44,
+        "hit_rating": 20
+       },
+       "weapon_damage_min": 434,
+       "weapon_damage_max": 587,
+       "attack_speed": 2.9,
+       "proc": {
+        "trigger": "on_crit",
+        "chance": 18,
+        "icd": 4,
+        "extra_attack": true,
+        "damage_flat": 327,
+        "school": "arcane",
+        "power": "attack",
+        "describe": "Your critical strikes have a chance to loose a second arrow at once, and a spear of moonlight goes with it for 327 Arcane damage."
+       }
+      },
+      {
+       "name": "Fenrath, the Skypiercer",
+       "slot": "ranged",
+       "item_level": 87,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "bow",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "The wolf ran down the moon once. He was very pleased with himself, and he gave it back.",
+       "identity": "ranged_dps",
+       "icon_id": "gear_epic_clw_hunter_skypiercer",
+       "primary_stats": {
+        "agility": 83,
+        "stamina": 22
+       },
+       "secondary_stats": {
+        "crit_chance_physical": 53,
+        "hit_rating": 24
+       },
+       "weapon_damage_min": 515,
+       "weapon_damage_max": 696,
+       "attack_speed": 2.9,
+       "proc": {
+        "trigger": "on_crit",
+        "chance": 18,
+        "icd": 4,
+        "extra_attack": true,
+        "damage_flat": 390,
+        "school": "arcane",
+        "power": "attack",
+        "describe": "Your critical strikes have a chance to loose a second arrow at once, and a spear of moonlight goes with it for 390 Arcane damage."
+       }
+      }
+     ]
+    },
+    {
+     "key": "thorn",
+     "label": "Survival",
+     "ranks": [
+      {
+       "name": "Fenrath, the Stalking Thorn",
+       "slot": "ranged",
+       "item_level": 78,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "bow",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "There's a live shoot growing out of the bone. It turns to follow whatever you're looking at.",
+       "identity": "ranged_dps",
+       "icon_id": "gear_epic_clw_hunter_thorn",
+       "primary_stats": {
+        "agility": 56,
+        "stamina": 26
+       },
+       "secondary_stats": {
+        "crit_chance_physical": 18,
+        "hit_rating": 14
+       },
+       "weapon_damage_min": 309,
+       "weapon_damage_max": 418,
+       "attack_speed": 2.9,
+       "proc": {
+        "trigger": "on_crit",
+        "chance": 22,
+        "icd": 4,
+        "apply_effect": [
+         {
+          "effect_id": "clw_thorn",
+          "name": "Stalking Thorn",
+          "effect_type": "dot",
+          "duration": 5,
+          "potency": 0,
+          "damage_school": "nature",
+          "power_coef": 0.8,
+          "power": "attack",
+          "on_target": true
+         },
+         {
+          "effect_id": "clw_thorn_slow",
+          "name": "Rooted Step",
+          "effect_type": "debuff",
+          "duration": 2,
+          "stat_mods": {
+           "haste": -25
+          },
+          "on_target": true
+         }
+        ],
+        "describe": "Your critical strikes have a chance to plant a Stalking Thorn: Nature damage over 5 turns equal to 80% of your attack power, and the target loses 25 Haste Rating for 2 turns."
+       }
+      },
+      {
+       "name": "Fenrath, the Stalking Thorn",
+       "slot": "ranged",
+       "item_level": 81,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "bow",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "There's a live shoot growing out of the bone. It turns to follow whatever you're looking at.",
+       "identity": "ranged_dps",
+       "icon_id": "gear_epic_clw_hunter_thorn",
+       "primary_stats": {
+        "agility": 67,
+        "stamina": 31
+       },
+       "secondary_stats": {
+        "crit_chance_physical": 21,
+        "hit_rating": 17
+       },
+       "weapon_damage_min": 366,
+       "weapon_damage_max": 495,
+       "attack_speed": 2.9,
+       "proc": {
+        "trigger": "on_crit",
+        "chance": 22,
+        "icd": 4,
+        "apply_effect": [
+         {
+          "effect_id": "clw_thorn",
+          "name": "Stalking Thorn",
+          "effect_type": "dot",
+          "duration": 5,
+          "potency": 0,
+          "damage_school": "nature",
+          "power_coef": 0.8,
+          "power": "attack",
+          "on_target": true
+         },
+         {
+          "effect_id": "clw_thorn_slow",
+          "name": "Rooted Step",
+          "effect_type": "debuff",
+          "duration": 2,
+          "stat_mods": {
+           "haste": -25
+          },
+          "on_target": true
+         }
+        ],
+        "describe": "Your critical strikes have a chance to plant a Stalking Thorn: Nature damage over 5 turns equal to 80% of your attack power, and the target loses 25 Haste Rating for 2 turns."
+       }
+      },
+      {
+       "name": "Fenrath, the Stalking Thorn",
+       "slot": "ranged",
+       "item_level": 84,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "bow",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "There's a live shoot growing out of the bone. It turns to follow whatever you're looking at.",
+       "identity": "ranged_dps",
+       "icon_id": "gear_epic_clw_hunter_thorn",
+       "primary_stats": {
+        "agility": 80,
+        "stamina": 37
+       },
+       "secondary_stats": {
+        "crit_chance_physical": 26,
+        "hit_rating": 20
+       },
+       "weapon_damage_min": 434,
+       "weapon_damage_max": 587,
+       "attack_speed": 2.9,
+       "proc": {
+        "trigger": "on_crit",
+        "chance": 22,
+        "icd": 4,
+        "apply_effect": [
+         {
+          "effect_id": "clw_thorn",
+          "name": "Stalking Thorn",
+          "effect_type": "dot",
+          "duration": 5,
+          "potency": 0,
+          "damage_school": "nature",
+          "power_coef": 0.8,
+          "power": "attack",
+          "on_target": true
+         },
+         {
+          "effect_id": "clw_thorn_slow",
+          "name": "Rooted Step",
+          "effect_type": "debuff",
+          "duration": 2,
+          "stat_mods": {
+           "haste": -25
+          },
+          "on_target": true
+         }
+        ],
+        "describe": "Your critical strikes have a chance to plant a Stalking Thorn: Nature damage over 5 turns equal to 80% of your attack power, and the target loses 25 Haste Rating for 2 turns."
+       }
+      },
+      {
+       "name": "Fenrath, the Stalking Thorn",
+       "slot": "ranged",
+       "item_level": 87,
+       "rarity": "epic",
+       "armor_type": null,
+       "weapon_type": "bow",
+       "armor_value": 0,
+       "required_level": 60,
+       "sell_price": 1,
+       "flavor_text": "There's a live shoot growing out of the bone. It turns to follow whatever you're looking at.",
+       "identity": "ranged_dps",
+       "icon_id": "gear_epic_clw_hunter_thorn",
+       "primary_stats": {
+        "agility": 95,
+        "stamina": 44
+       },
+       "secondary_stats": {
+        "crit_chance_physical": 30,
+        "hit_rating": 24
+       },
+       "weapon_damage_min": 515,
+       "weapon_damage_max": 696,
+       "attack_speed": 2.9,
+       "proc": {
+        "trigger": "on_crit",
+        "chance": 22,
+        "icd": 4,
+        "apply_effect": [
+         {
+          "effect_id": "clw_thorn",
+          "name": "Stalking Thorn",
+          "effect_type": "dot",
+          "duration": 5,
+          "potency": 0,
+          "damage_school": "nature",
+          "power_coef": 0.8,
+          "power": "attack",
+          "on_target": true
+         },
+         {
+          "effect_id": "clw_thorn_slow",
+          "name": "Rooted Step",
+          "effect_type": "debuff",
+          "duration": 2,
+          "stat_mods": {
+           "haste": -25
+          },
+          "on_target": true
+         }
+        ],
+        "describe": "Your critical strikes have a chance to plant a Stalking Thorn: Nature damage over 5 turns equal to 80% of your attack power, and the target loses 25 Haste Rating for 2 turns."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -263,6 +263,10 @@ def can_equip(character, item, slot=None):
     from world.challenges import no_wear
     if no_wear(character, item):
         return False, no_wear(character, item)
+    if getattr(item, "class_weapon", None):
+        from world.class_weapons import why_not_wear
+        if why_not_wear(character, item):
+            return False, why_not_wear(character, item)
     armor_type = getattr(item, "armor_type", None)
     if not can_wear_armor_type(character.char_class, armor_type):
         display = str(armor_type).capitalize()

@@ -11883,6 +11883,269 @@
         "health": 1.25
       },
       "objective": "stn_the_asking"
+    },
+    "clw_hollow_choir": {
+      "zone": "Eastern Plaguelands East",
+      "at": [
+        34,
+        126
+      ],
+      "radius": 5,
+      "level": 60,
+      "where": "Solenne's grave at Darrowshire",
+      "tune": {
+        "health": 2.5,
+        "damage": 6.0
+      },
+      "waves": [
+        [
+          "Hollow Gravedigger",
+          "Hollow Gravedigger",
+          "Hollow Chorister"
+        ],
+        [
+          "Hollow Chorister",
+          "Hollow Gravedigger",
+          "Hollow Chorister",
+          "Hollow Gravedigger"
+        ],
+        [
+          "Canoness Maelis the Hollow",
+          "Hollow Chorister"
+        ]
+      ],
+      "intro": "They're singing, all of them, in the churchyard in the rain. There isn't any breath in it. The spades go on without stopping.",
+      "between": [
+        "The song drops by one voice at a time, and the rest of them close up to fill the gap.",
+        "The spades have stopped. A tall woman steps out from behind the headstone, and she lifts her arms like somebody leading a hymn."
+      ],
+      "won": "It's quiet, and there's only the rain. At the bottom of the open grave there's a small white light, still burning.",
+      "objective": "clw_hollow_choir"
+    },
+    "clw_long_night": {
+      "zone": "Eastern Plaguelands East",
+      "at": [
+        28,
+        130
+      ],
+      "radius": 4,
+      "level": 60,
+      "trial": "vigil",
+      "where": "Emmet Harrow's house at Darrowshire",
+      "tune": {
+        "health": 2.5,
+        "damage": 3.0
+      },
+      "guest": {
+        "name": "Emmet Harrow",
+        "class": "Warrior",
+        "health": 1.0,
+        "starts": 0.8
+      },
+      "waves": [
+        [
+          "Hollow Chorister",
+          "Hollow Gravedigger"
+        ]
+      ],
+      "comes": [
+        [
+          "Hollow Gravedigger",
+          "Hollow Chorister"
+        ],
+        [
+          "Hollow Gravedigger",
+          "Hollow Chorister",
+          "Hollow Gravedigger"
+        ]
+      ],
+      "boss": "Father Morvane, the Last Breath",
+      "intro": "You set the staff by the window. Emmet Harrow's asleep, and he's very pale. Outside, somebody's started to hum.",
+      "won": "Morvane breathes out, and he goes on breathing out. Hundreds of voices go past you and up through the hole in the roof. When it's over there's an empty robe on the floor, and it's morning, and Emmet Harrow wants to know who you all are.",
+      "trial_words": {
+        "title": "The Long Night",
+        "asleep": "Fast Asleep",
+        "lost": "Emmet Harrow's chest goes down, and it doesn't come up again.",
+        "hours": [
+          "It's midnight, and there are more of them on the stairs.",
+          "It's two o'clock. The window's gone white with frost, on the inside.",
+          "It's four o'clock. The humming stops. An old priest is standing at the foot of the bed, and he's smiling."
+        ],
+        "boss_says": "\"Let go, my son,\" says Father Morvane. \"It's all right. You can let go now.\"",
+        "breath": "The Last Breath",
+        "drawn": "Morvane breathes in, and Emmet's lips turn blue!",
+        "stopped": "Morvane chokes on it, and Emmet takes a breath of his own."
+      },
+      "objective": "clw_long_night"
+    },
+    "clw_andorhal": {
+      "zone": "Western Plaguelands South",
+      "at": [
+        57,
+        117
+      ],
+      "radius": 5,
+      "level": 60,
+      "where": "the ruins of Andorhal",
+      "tune": {
+        "health": 2.5,
+        "damage": 6.2
+      },
+      "waves": [
+        [
+          "Oathless Marcher",
+          "Oathless Hound",
+          "Oathless Marcher"
+        ],
+        [
+          "Oathless Hound",
+          "Oathless Marcher",
+          "Oathless Marcher",
+          "Oathless Hound"
+        ],
+        [
+          "Vethkar the Bonecaller",
+          "Oathless Marcher"
+        ]
+      ],
+      "intro": "Four stone tables stand in the square, and the dead are standing around them in rows. A thin man looks up from the nearest one. \"You're early,\" he says. \"I haven't finished.\"",
+      "between": [
+        "\"Get up,\" Vethkar says to the ones that you've cut down. Some of them do.",
+        "He's run out of people to stand behind. He picks up his staff."
+      ],
+      "won": "The tables crack from end to end. There's a round shield lying under the last of them, with a dent in the rim.",
+      "objective": "clw_andorhal"
+    },
+    "clw_the_gate": {
+      "zone": "Eastern Hillsbrad",
+      "at": [
+        138,
+        146
+      ],
+      "radius": 5,
+      "level": 60,
+      "trial": "gate",
+      "where": "the gate in Thoradin's Wall",
+      "tune": {
+        "health": 2.5,
+        "damage": 6.0
+      },
+      "waves": [
+        [
+          "Oathless Marcher",
+          "Oathless Hound",
+          "Oathless Marcher"
+        ]
+      ],
+      "comes": [
+        "Oathless Marcher",
+        "Oathless Hound",
+        "Oathless Marcher"
+      ],
+      "champions": [
+        "Tal'zira, Raised",
+        "Ohanu, Raised",
+        "Tobin Marrow, Raised"
+      ],
+      "boss": "Ruzgar the Oathless",
+      "intro": "The bars go down behind you, all five of them. Frost comes up the road ahead of the marching, and it stops a yard short of your boots.",
+      "won": "Ruzgar goes down on his knees in the gateway, and the frost goes out of him. The sun's on the wall. Three old soldiers lay down their weapons in the road, and there's nobody there anymore.",
+      "trial_words": {
+        "runner": "{who} breaks past your line and goes for the gate!",
+        "runs": "Going for the Gate",
+        "turned": "You've stopped it short of the gate.",
+        "bar": "A bar splits behind you with a noise like a tree coming down.",
+        "lost": "The last bar breaks, and the army of the dead goes through the gate and past you.",
+        "champion": [
+          "The frost parts for a troll with white shells in her hair. She raises her hand to bless you, and it's the wrong blessing.",
+          "Something enormous is coming up the road with its head down.",
+          "The next one has a guardsman's sword. From the top of the wall, Captain Marrow makes a sound that you've never heard a soldier make."
+        ],
+        "dawn": "There's a gray line along the hills. The marching stops, and Ruzgar walks out in front of it. \"Stand aside, brother,\" he says to the axe.",
+        "karghul": "The axe goes white in your hands. For a moment there's somebody standing next to you, very large, with his feet planted in the road.",
+        "breaks": "Ruzgar turns away from you and throws his whole weight at the gate! Hurt him, and he'll have to face you!",
+        "faced": "He staggers back from the gate and rounds on you."
+      },
+      "objective": "clw_the_gate"
+    },
+    "clw_skinning_ground": {
+      "zone": "Northern Tanaris",
+      "at": [
+        100,
+        88
+      ],
+      "radius": 5,
+      "level": 60,
+      "where": "the Bonefields",
+      "tune": {
+        "health": 2.4,
+        "damage": 7.4
+      },
+      "waves": [
+        [
+          "Hidemaster's Flayer",
+          "Hidemaster's Cur",
+          "Hidemaster's Flayer"
+        ],
+        [
+          "Hidemaster's Cur",
+          "Hidemaster's Cur",
+          "Hidemaster's Flayer",
+          "Hidemaster's Flayer"
+        ],
+        [
+          "Oskul the Hidemaster",
+          "Hidemaster's Cur"
+        ]
+      ],
+      "intro": "There are hides hanging from the giant ribs, dozens of them, moving a little in the wind. A man with a hooked knife sees you, and he whistles for the dogs.",
+      "between": [
+        "\"Leave them standing,\" somebody calls from the big tent. \"I'd like to see how they move.\"",
+        "He's enormous, and he's sewn into the skins of things that were bigger. He looks at your bow. \"So that's where the rib went,\" says Oskul."
+      ],
+      "won": "Oskul sits down against one of the great ribs. \"You won't catch it,\" he says. \"It's the best work that I ever did.\" The long table behind him's empty, and the ropes are broken.",
+      "objective": "clw_skinning_ground"
+    },
+    "clw_gorrathul": {
+      "zone": "Western Mulgore",
+      "at": [
+        160,
+        140
+      ],
+      "radius": 5,
+      "level": 60,
+      "trial": "hunt",
+      "waves": [
+        [
+          "Gorrathul, the Thousand-Hide"
+        ]
+      ],
+      "where": "Kodo Rock",
+      "tune": {
+        "health": 3,
+        "damage": 6
+      },
+      "torn": [
+        "Torn Frostsaber",
+        "Torn Jungle Queen"
+      ],
+      "intro": "There's a black dog in front of the herd, flat to the grass, and she isn't moving an inch. Gorrathul's a long way behind her. You put an arrow into it, and every one of its heads comes around to you.",
+      "won": "The seams go, all of them together, and there's nothing inside but wind. It smells of snow. A wolf that you can see the stars through shakes himself, and he runs, and a cat and a panther and a great bull kodo go after him over the rise. A small black dog watches them until they're out of sight, and then she turns around and goes home.",
+      "trial_words": {
+        "title": "Gorrathul is this many lengths off",
+        "here": "On you",
+        "bite": "It doesn't slow down. Gorrathul goes straight through all of you, and it's a while before it can turn around!",
+        "held": "Gorrathul stumbles, and it loses {n}!",
+        "torn": [
+          "A white hide tears loose from its back and lands on its feet!",
+          "Something black pulls itself out through the stitches, and it's looking at you!"
+        ],
+        "lines": [
+          "Behind you, the dog's got the whole herd on its feet.",
+          "The bow's howling now, and something inside of Gorrathul howls back."
+        ]
+      },
+      "objective": "clw_gorrathul"
     }
   }
 }

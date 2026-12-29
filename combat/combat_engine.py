@@ -693,7 +693,9 @@ class CombatEngine:
                         self.combat_log.append(f"(tide error: {type(_e).__name__}: {_e})")
                 if getattr(actor, "is_stunned", False):
                     from combat.encounters.base import is_removed
-                    if is_removed(actor):
+                    if getattr(actor, "_trial_guest", False):
+                        pass                              # he's asleep (combat/encounters/trials.py), and he's asleep every turn
+                    elif is_removed(actor):
                         self.combat_log.append(f"{actor.name} is out of the fight and can't act.")
                     else:
                         self.combat_log.append(
@@ -1640,6 +1642,18 @@ class CombatEngine:
                 cls._loot_item_drop_table = {}
         return cls._loot_item_drop_table.get(creature_name, [])
 
+    def _class_weapon_start(self, enemy):
+        """What starts this character's class weapon, if this boss left it (world/class_weapons.py)."""
+        if not getattr(enemy, "is_boss", False) or getattr(enemy, "is_summoned", False):
+            return []
+        try:
+            from world.class_weapons import roll_start
+            got = roll_start(self.player, enemy.name, bool(getattr(self, "heroic", False)), self.party)
+        except Exception as exc:                                  # noqa: BLE001
+            print(f"WARNING: class weapon: {exc}")
+            return []
+        return [got] if got else []
+
     def _no_room(self, enemy, item):
         """A drop that didn't fit in the bags. A boss's rare and epic things, and every collectable (a mount, a charm),
         go to the mailbox, because some bosses can only be fought once a week. Anything else is left behind."""
@@ -2139,7 +2153,8 @@ class CombatEngine:
             from world import set_tokens as _set_tokens
             from world import class_books as _books       # Dire Maul's books, pages and binding pieces
             for drop_def in list(self._get_loot_item_drops(enemy.name)) + _set_tokens.roll(enemy.name, raid_tier=_raid_tier) \
-                    + _books.roll(enemy.name, self.player, self.party, heroic=bool(getattr(self, "heroic", False))):
+                    + _books.roll(enemy.name, self.player, self.party, heroic=bool(getattr(self, "heroic", False))) \
+                    + self._class_weapon_start(enemy):
                 import random as _random
                 if _random.random() > drop_def.get("chance", 1.0):
                     continue

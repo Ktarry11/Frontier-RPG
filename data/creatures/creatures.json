@@ -67613,6 +67613,189 @@
       "ability_kit": "number_three,_who_asked_for_more_time",
       "boss_multiplier": 3.2,
       "mythic_only": true
+    },
+    "Father Morvane, the Last Breath": {
+      "template": "humanoid_caster",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "father_morvane,_the_last_breath",
+      "boss_multiplier": 2.4,
+      "tune": {
+        "health": 1.9,
+        "damage": 3.4
+      }
+    },
+    "Canoness Maelis the Hollow": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "canoness_maelis_the_hollow",
+      "boss_multiplier": 2.2,
+      "tune": {
+        "health": 1.8,
+        "damage": 2.1
+      }
+    },
+    "Hollow Chorister": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hollow_chorister"
+    },
+    "Hollow Gravedigger": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hollow_gravedigger"
+    },
+    "Vethkar the Bonecaller": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "vethkar_the_bonecaller",
+      "boss_multiplier": 2.2,
+      "tune": {
+        "health": 1.8,
+        "damage": 2.2
+      }
+    },
+    "Ruzgar the Oathless": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "ruzgar_the_oathless",
+      "boss_multiplier": 2.4,
+      "tune": {
+        "health": 2.0,
+        "damage": 2.2
+      }
+    },
+    "Tobin Marrow, Raised": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "tobin_marrow,_raised"
+    },
+    "Ohanu, Raised": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "ohanu,_raised"
+    },
+    "Tal'zira, Raised": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "talzira,_raised"
+    },
+    "Oathless Marcher": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "oathless_marcher"
+    },
+    "Oathless Hound": {
+      "template": "beast_basic",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "oathless_hound"
+    },
+    "Oskul the Hidemaster": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "oskul_the_hidemaster",
+      "boss_multiplier": 2.2,
+      "tune": {
+        "health": 1.7,
+        "damage": 2.2
+      }
+    },
+    "Gorrathul, the Thousand-Hide": {
+      "template": "beast_large",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "gorrathul,_the_thousand_hide",
+      "boss_multiplier": 2.4,
+      "tune": {
+        "health": 2.1,
+        "damage": 3.2
+      }
+    },
+    "Hidemaster's Flayer": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hidemasters_flayer"
+    },
+    "Hidemaster's Cur": {
+      "template": "beast_basic",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hidemasters_cur"
+    },
+    "Torn Frostsaber": {
+      "template": "beast_basic",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "torn_frostsaber"
+    },
+    "Torn Jungle Queen": {
+      "template": "beast_basic",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "torn_jungle_queen"
     }
   }
 }

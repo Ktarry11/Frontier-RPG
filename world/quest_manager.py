@@ -168,6 +168,8 @@ class QuestManager:
         # A CHOICE (Deadwind, 18 Nov 2026: the last egg goes to Morwen or to Halyna, never both). A quest listing
         # others under excludes_quests closes for good once any of them is taken, so picking one side locks the other.
         quest.prestige = int(q_def.get("prestige") or 0)             # only for somebody who's prestiged this many times
+        quest.class_weapon = q_def.get("class_weapon")               # ...and the last of it hands the weapon over
+        quest.for_class = q_def.get("for_class")                     # a class's own chain (world/class_weapons.py)
         quest.excludes_quests = list(q_def.get("excludes_quests") or [])
         # AFTER EITHER SIDE (Mulgore Act 6: the miners come home whether you spared Gazzik or not): at least one of
         # requires_any_quests must be completed
@@ -323,6 +325,10 @@ class QuestManager:
         if quest is not None:
             if getattr(quest, "prestige", 0) and _prestige_level() < quest.prestige:
                 return False
+            if getattr(quest, "for_class", None):
+                from world.class_weapons import may_take
+                if not may_take(quest):
+                    return False
             for req in quest.requires_quests:
                 other = self.quests.get(req)
                 if other is None or other.status != QuestStatus.COMPLETED:
@@ -531,6 +537,9 @@ class QuestManager:
         on_turn_in = (quest.grant_items or {}).get("on_turn_in")
         if on_turn_in:
             self._grant(player, on_turn_in, quest_id)
+        if getattr(quest, "class_weapon", None):
+            from world.class_weapons import make
+            player.inventory.append(make(quest.class_weapon))      # however full the bags are: it took all that to get
         if quest_id.startswith("ash_"):
             from world.asher import gift
             gift(quest_id, player)

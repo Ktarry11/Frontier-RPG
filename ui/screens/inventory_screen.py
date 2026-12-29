@@ -171,10 +171,19 @@ def _mythic_word(item):
     return f"Mythic +{k}" if k else "Mythic"
 
 
+def class_weapon_word(item):
+    """"Hunter Weapon, Survival" for a class weapon's card, or None."""
+    from world import class_weapons as CW
+    c = CW.of(item)
+    return f"{CW.everything()[c['id']]['class']} Weapon, {next(f['label'] for f in CW.forms(item) if f['key'] == c['form'])}" if c else None
+
+
 def card_tags(item):
     """["Heroic"], ["Storied, Chapter 2"] or nothing: the green words under a card's name, on every screen that draws a card."""
     from world import storied
     mark, _next = storied.card_lines(item)
+    if getattr(item, "class_weapon", None):
+        return [w for w in (class_weapon_word(item),) if w]
     if getattr(item, "raid_tier", None):
         from world.raid_tiers import name
         return [name(item.raid_tier)]
@@ -597,6 +606,14 @@ class InventoryScreen(BaseScreen):
             self.discard_mode = False
         subject = self._get_subject()
 
+        # A CLASS WEAPON'S PANEL (ui/class_weapon_panel.py) takes everything while it's up; a right-click on the weapon opens it
+        if getattr(self, "weapon_panel", None) is not None:
+            if self.weapon_panel.handle_event(event) == "close":
+                self.weapon_panel = None
+            return
+        if event.type == pygame.MOUSEBUTTONDOWN and getattr(event, "button", 1) == 3 and self._open_weapon(subject, event.pos):
+            return
+
         # The grid's scrollbar: dragged, or a click on its track.
         bar = getattr(self, "grid_bar", None)
         if bar is not None:
@@ -952,7 +969,28 @@ class InventoryScreen(BaseScreen):
             return True
         return False
 
+    weapon_panel = None
+
+    def _open_weapon(self, subject, pos):
+        """A right-click on a class weapon, worn or in the bags, opens its panel."""
+        from world.class_weapons import of
+        bag = self._bag_source(subject)
+        item = next((subject.equipment.get_equipped(k) for k, r in self.slot_rects.items() if r.collidepoint(pos)), None)
+        if item is None and self.active_tab == "gear":
+            shown = self._shown_inventory(bag)
+            item = next((bag.inventory[shown[i]] for i, r in enumerate(self.inventory_rects) if r.collidepoint(pos) and i < len(shown)), None)
+        if item is None or not of(item):
+            return False
+        from ui.class_weapon_panel import ClassWeaponPanel
+        self.weapon_panel = ClassWeaponPanel(self.renderer, self.state_manager, item, subject, bag)
+        return True
+
     def render(self, screen):
+        self._render_bags(screen)
+        if self.weapon_panel is not None:
+            self.weapon_panel.render(screen)
+
+    def _render_bags(self, screen):
         _bd.fill(screen, "menu_armoury", _bd_theme.SCREEN_BG)
         subject = self._get_subject()
         bag = self._bag_source(subject)
@@ -1730,6 +1768,8 @@ class InventoryScreen(BaseScreen):
         from world import storied as _storied
         _mark, _next = _storied.card_lines(item)
         story_lines = {}
+        if getattr(item, "class_weapon", None):
+            _next = [("Right-click it to change its form or make it stronger.", "class")]
         # what kind of thing it is, bold and green under the name, as WoW's cards do (Kyle, 24 Dec 2026: "Make the heroic Tag or the storied tag bold and green")
         tag_lines = card_tags(item)
         lines[1:1] = tag_lines

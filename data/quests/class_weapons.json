@@ -1,0 +1,774 @@
+{
+ "_notes": "Written by tools/build_class_weapons.py.",
+ "quests": [
+  {
+   "quest_id": "clw_priest_1",
+   "title": "The Darkened Staff",
+   "giver_npc_id": "item:clwq_dark_staff",
+   "turn_in_npc_id": "clw_corisande",
+   "zone": "lights_hope_chapel",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "It's a priest's staff, and it's really two of them. One half's white and the other half's black, and they've been joined so well that you can't find the seam. The Light won't stay in it. When you try, you can feel something on the other side, holding its breath.\n\nThe mark of the infirmary at Light's Hope is burned into the foot of it.",
+   "objectives": [
+    {
+     "type": "deliver",
+     "target": "clwq_dark_staff",
+     "count": 1,
+     "label": "Take the darkened staff to the infirmary at Light's Hope Chapel"
+    }
+   ],
+   "accept_text": "It's lighter than it looks, and it's cold on the one side.",
+   "turn_in_text": "Where did you find this?\n\nThat belonged to Solenne, and she trained me. She kept the night ward before I did, and she stayed at Darrowshire when the plague came, when all of the rest of us ran.\n\nThe white half's Solenne. The black half's her sister, Nocturne, and you won't hear anybody say that name in here. They found her kneeling over Solenne's body with her hands around that staff. She'd killed forty people in their beds that winter. That's what the Church said, and so they hunted her, and they cut her name out of the stone.",
+   "next_quest_id": "clw_priest_2",
+   "for_class": "Priest",
+   "reward_exp": 2500,
+   "reward_gold": 9000
+  },
+  {
+   "quest_id": "clw_priest_2",
+   "title": "A Name Cut Out",
+   "giver_npc_id": "clw_corisande",
+   "turn_in_npc_id": "clw_caddoc",
+   "zone": "eastern_tirisfal",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "I'll tell you what's always bothered me. I knew them both. Solenne sat with the dying and kept them warm. Nocturne sat on the other side of the bed, and she'd close her eyes and go in after them, down into the bad dreams, and lead them back up. I saw her do it. She'd come out shaking. Why would somebody like that start killing people?\n\nThey were raised at a chapel at Faol's Rest, in Tirisfal. Go and see what's left of it. There might be somebody there who remembers.",
+   "objectives": [
+    {
+     "type": "steps",
+     "zone": "eastern_tirisfal",
+     "label": "Search the graves at Faol's Rest, in Eastern Tirisfal",
+     "spots": [
+      {
+       "x": 61,
+       "y": 57,
+       "r": 4,
+       "text": "There's a roll of names cut in the chapel wall, everybody who took their vows here. Under Solenne's there's a deep square hole where somebody's taken a chisel to the stone."
+      },
+      {
+       "x": 66,
+       "y": 63,
+       "r": 4,
+       "text": "Somebody's been bringing two candles to this wall every night, for a very long time. There's one stub under Solenne's name. The other's under the hole."
+      },
+      {
+       "x": 63,
+       "y": 57,
+       "r": 4,
+       "text": "The last name on the roll belongs to the teacher who signed for them both. \"Morvane, Confessor of this House.\" The frost hasn't touched his, and there's not a speck of moss on it."
+      }
+     ]
+    }
+   ],
+   "accept_text": "If there's a grave for her, would you clear the leaves off it? Don't tell anybody that I asked.",
+   "turn_in_text": "I light them, one for each of them. They were always very strict with me about being fair.\n\nI was one of the forty. I had the plague, and I was in the fourth bed from the door. I died there, and later on I got up again, as people did. So I was there, and I'm the only witness that nobody's ever asked. I've waited nineteen years for somebody to come and ask me.\n\nShe didn't kill me. She was holding on to my hand. She was trying to pull me away from somebody else.",
+   "next_quest_id": "clw_priest_3",
+   "for_class": "Priest",
+   "reward_exp": 6000,
+   "reward_gold": 24000
+  },
+  {
+   "quest_id": "clw_priest_3",
+   "title": "What the Dying Saw",
+   "giver_npc_id": "clw_caddoc",
+   "turn_in_npc_id": "clw_caddoc",
+   "zone": "western_plaguelands_south",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "There was a man at the foot of the bed. He was dressed as a priest. When I breathed out, he breathed in.\n\nI told that to the Scarlet inquisitors, and they set me on fire, so I stopped telling people. But I wasn't the only one that it happened to. He worked his way east that winter, from farm to farm. There are ghosts in the Western Plaguelands who are still lying in those beds. Go and ask them what they saw. They'll talk to a priest.",
+   "objectives": [
+    {
+     "type": "steps",
+     "zone": "western_plaguelands_south",
+     "label": "Speak with the ghosts at Felstone Field, Dalson's Tears and the Writhing Haunt, in the Western Plaguelands",
+     "spots": [
+      {
+       "x": 39,
+       "y": 44,
+       "r": 6,
+       "text": "An old farmer's sitting on a bed that isn't there. \"The woman in black told me to hold on to her,\" he says. \"I'd have done it, too. But the Confessor said that I could let go. He said it so kindly.\""
+      },
+      {
+       "x": 89,
+       "y": 38,
+       "r": 6,
+       "text": "A girl looks up at you. \"He's got a hole in him,\" she whispers. \"It's where his breath ought to be. He puts other people's in it, and it never stays.\""
+      },
+      {
+       "x": 145,
+       "y": 62,
+       "r": 6,
+       "text": "There's a woman here with a baby in her arms. \"She fought him for the little one,\" she says. \"I heard her screaming at him. She was calling him Father. He used to be her teacher.\""
+      }
+     ]
+    }
+   ],
+   "accept_text": "Sit down with them, and let them get to it in their own time. They've got plenty.",
+   "turn_in_text": "It was Father Morvane, then.\n\nHe taught all of us. He taught me how to hold somebody's hand. He was dying himself, that last year, of something in the lungs, and then in the autumn he wasn't, and we all said that it was a miracle.\n\nShe worked it out. She went after him by herself, because who'd have believed it? Every house that she got to, she got there a bit too late, and all that anybody ever saw was a woman in black beside a dead body.",
+   "next_quest_id": "clw_priest_4",
+   "for_class": "Priest",
+   "reward_exp": 6000,
+   "reward_gold": 24000
+  },
+  {
+   "quest_id": "clw_priest_4",
+   "title": "The Doctor's Ledger",
+   "giver_npc_id": "clw_caddoc",
+   "turn_in_npc_id": "clw_caddoc",
+   "zone": "scholomance",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "Now we need proof. A Forsaken's word won't move the Church, and neither will a ghost's.\n\nMorvane couldn't have done that for nineteen years without help. He'd need the dying brought to him, and there's a doctor in Scholomance, called Krastinov, who's never short of them. He writes everything down. If he's been selling to Morvane, then it's in his ledger, with a date and a price.\n\nHe only brings the ledger out when the whole school's awake and there's business to be done.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "Doctor Theolen Krastinov",
+     "count": 1,
+     "label": "Defeat Doctor Theolen Krastinov on a heroic run of Scholomance",
+     "zone": "scholomance",
+     "heroic": true
+    },
+    {
+     "type": "fetch",
+     "target": "clwq_ledger",
+     "count": 1
+    }
+   ],
+   "accept_text": "Don't look in the side rooms. I mean it.",
+   "turn_in_text": "It's all here. \"To Father M., eleven of them, near the end, as requested.\" It goes on like that for pages and pages.\n\nThe last entry's from this month. He's asked for a particular one. \"Emmet Harrow of Darrowshire. Don't move him. I'll come for him myself.\"\n\nI know that name. He was the baby.",
+   "next_quest_id": "clw_priest_5",
+   "for_class": "Priest",
+   "reward_exp": 6000,
+   "reward_gold": 24000
+  },
+  {
+   "quest_id": "clw_priest_5",
+   "title": "The Hollow Choir",
+   "giver_npc_id": "clw_caddoc",
+   "turn_in_npc_id": "clw_corisande",
+   "zone": "eastern_plaguelands_east",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "Listen to me. Emmet Harrow was dying in his mother's arms, nineteen years ago, and Morvane had already started on him. Nocturne pulled him back. He's the only one that she ever managed to save. It cost her everything that she had left, and it meant that a breath that Morvane believed was his got away.\n\nHe'll have gone to Solenne's grave first. She's buried at Darrowshire, and her half of the staff's light was buried with her. He's got a choir of hollow people who do his digging. Take your friends and stop them. Then go straight to Corisande.",
+   "objectives": [
+    {
+     "type": "fight",
+     "target": "clw_hollow_choir",
+     "count": 1,
+     "label": "Drive the Hollow Choir away from Solenne's grave at Darrowshire, in the Eastern Plaguelands"
+    }
+   ],
+   "accept_text": "They were people that he's finished with. They'll be singing. Try not to listen to the words.",
+   "turn_in_text": "You've got her light. I can see it through your fingers.\n\nCaddoc's letter came an hour before you did. I've read it four times. I was twenty, and I was at the trial, and I heard them say that she'd killed Solenne, and I didn't stand up. I knew her, and I didn't stand up.\n\nI've got Emmet Harrow in the end bed. He came in on Tuesday with a cough. He's a farmer. He's worried about his cabbages.",
+   "next_quest_id": "clw_priest_6",
+   "for_class": "Priest",
+   "reward_exp": 6000,
+   "reward_gold": 24000
+  },
+  {
+   "quest_id": "clw_priest_6",
+   "title": "Where Nocturne Went",
+   "giver_npc_id": "clw_corisande",
+   "turn_in_npc_id": "clw_corisande",
+   "zone": "winterspring_west",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "We've got half of the staff's light. The other half was Nocturne's, and nobody knows where she died. But she wrote to me, once. It was years after. It only said, \"It's snowing, and they've been kind to me.\" There was a pressed flower in it that only grows in Winterspring.\n\nThe night elves have a village there, called Starfall. Ask them about a woman in black. And be careful in the ruins by the lake. If she hid something, then I think that's where she'd have put it.",
+   "objectives": [
+    {
+     "type": "steps",
+     "zone": "winterspring_west",
+     "label": "Ask after Nocturne at Starfall Village, and then search the Ruins of Kel'Theril, in Winterspring West",
+     "spots": [
+      {
+       "x": 60,
+       "y": 46,
+       "r": 6,
+       "text": "The village elder remembers her. \"She came over the mountains with no coat on. She sat with our sick for six winters, and she never told us her name. When she was dying she asked for the window to be left open. She said that somebody was meant to be looking for a light.\""
+      },
+      {
+       "x": 93,
+       "y": 66,
+       "r": 6,
+       "text": "There's a cairn among the broken pillars, and it's facing south, toward Darrowshire. You kneel down beside it. The dark under the stones is very quiet and very old, and it isn't unfriendly. When you hold out the staff, it gets up and comes to you."
+      }
+     ]
+    },
+    {
+     "type": "kill",
+     "target": "Winterspring Screecher",
+     "count": 8,
+     "zone": "winterspring_west"
+    }
+   ],
+   "accept_text": "Tell her that I'm sorry. I know that she can't hear it. Tell her all the same.",
+   "turn_in_text": "She gave them six winters. She'd been called a murderer in every town in Lordaeron, and she walked to the top of the world, and she sat down next to somebody who was sick.\n\nThe Church has had the ledger for a week. They've written back. They're going to put her name back on the wall at Faol's Rest, and Caddoc's asked if he can do the cutting.",
+   "next_quest_id": "clw_priest_7",
+   "for_class": "Priest",
+   "reward_exp": 6000,
+   "reward_gold": 24000
+  },
+  {
+   "quest_id": "clw_priest_7",
+   "title": "The Light That Drowned",
+   "giver_npc_id": "clw_corisande",
+   "turn_in_npc_id": "clw_corisande",
+   "zone": "the_sunless_call",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "Both halves are there now, and they won't wake up, as if they're waiting for something. Solenne used to say that you can't light a lamp in a lit room.\n\nUnder the sea there's a place called the Sunless Call, where they sing to something in the deep. There's a hand down there that drags people under, and it's kept every last thing that they saw. If there's a light anywhere that's been to the bottom of the dark and hasn't gone out, then that's where it'll be. Bring it up.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "The Drowning Hand",
+     "count": 1,
+     "label": "Defeat The Drowning Hand in The Sunless Call"
+    },
+    {
+     "type": "fetch",
+     "target": "clwq_drowned_light",
+     "count": 1
+    }
+   ],
+   "accept_text": "Come back up. All of you. I'm tired of losing people to that man.",
+   "turn_in_text": "It's so small.\n\nPut it in the top, there. Do you see that? The white side's shining, and the black side's shining as well, and I didn't know that black could.\n\nEmmet's gotten worse. He went home last night, he walked out in his nightshirt. He told the orderly that somebody very kind had been calling him from the foot of the bed.",
+   "next_quest_id": "clw_priest_8",
+   "for_class": "Priest",
+   "reward_exp": 6000,
+   "reward_gold": 24000
+  },
+  {
+   "quest_id": "clw_priest_8",
+   "title": "Nobody Dies Alone Tonight",
+   "giver_npc_id": "clw_corisande",
+   "turn_in_npc_id": "clw_corisande",
+   "zone": "eastern_plaguelands_east",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "He's at Darrowshire, in the house that he was born in, in the same bed. He'll live if he gets through the night, but Morvane's going to be there. That breath is the only one that's ever got away from him, and he's been holding his own for nineteen years, waiting to have it back.\n\nHis hollow ones will come first. Keep them off Emmet, and keep Emmet going. When Morvane starts to breathe in, stop him, whatever it takes. Hit him, silence him, knock him down. If he finishes that breath then he'll be stronger, and Emmet will be nearly gone.\n\nSolenne would have stayed by the bed. Nocturne would have gone for his throat. You've got both of them with you. You've got your friends as well, and that's more than she ever had.",
+   "objectives": [
+    {
+     "type": "fight",
+     "target": "clw_long_night",
+     "count": 1,
+     "label": "Protect Emmet Harrow through the night at Darrowshire, in the Eastern Plaguelands"
+    }
+   ],
+   "accept_text": "Put the staff where he can see it.",
+   "turn_in_text": "He's eating soup. He's eating soup and he's complaining about it.\n\nThey let me go up to Faol's Rest. It's a good clean piece of cutting. SOLENNE, and then underneath it, NOCTURNE, in the same size, and there were two candles. Caddoc didn't say anything. I don't think that he could.\n\nThe staff's yours. When you're mending somebody it'll be Solenne, and you can have her gentle, or you can have her stubborn. When there's something that has to be stopped then it'll be Nocturne, and the dark will come when you call it, because it knows that you were kind to her.\n\nI've got the night ward. Will you stay for a bit? There's somebody new in the fourth bed from the door.",
+   "next_quest_id": null,
+   "for_class": "Priest",
+   "reward_exp": 6000,
+   "reward_gold": 24000,
+   "class_weapon": "priest"
+  },
+  {
+   "quest_id": "clw_warrior_1",
+   "title": "The Shattered Blade",
+   "giver_npc_id": "item:clwq_axe_head",
+   "turn_in_npc_id": "clw_varsha",
+   "zone": "orgrimmar",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "This was a war axe once. It's been broken across the middle, and half of it's gone. Five names are cut into the steel in five different hands, and the last of them's been scratched out so hard that the metal's bent.\n\nThere's a smith's mark on the back. It belongs to a forge in Orgrimmar.",
+   "objectives": [
+    {
+     "type": "deliver",
+     "target": "clwq_axe_head",
+     "count": 1,
+     "label": "Take the shattered blade to the Forge Row in Orgrimmar"
+    }
+   ],
+   "accept_text": "The edge cuts through the cloth that you wrap it in. You find a thicker cloth.",
+   "turn_in_text": "Shut the door.\n\nThat's Karghul's axe. My mother forged it. Before I was born there was an internment camp at Durnholde, and one winter night six hundred of our people walked out of it and ran for the hills. The garrison went after them. The only way through was the gate in Thoradin's Wall, and five warriors stood in it until morning.\n\nEverybody got away except for those five. That's how it's always been told to me. But my mother cut those names herself, and she never scratched one out.",
+   "next_quest_id": "clw_warrior_2",
+   "for_class": "Warrior",
+   "reward_exp": 2500,
+   "reward_gold": 9000
+  },
+  {
+   "quest_id": "clw_warrior_2",
+   "title": "Five at the Wall",
+   "giver_npc_id": "clw_varsha",
+   "turn_in_npc_id": "clw_elspeth",
+   "zone": "eastern_hillsbrad",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "Karghul, who led them. Tal'zira, a troll, who kept them on their feet. Ohanu, a tauren, who carried the ones that couldn't run. Tobin Marrow was a human, and one of the garrison. He was on guard that night, and he opened the gate, and then he picked up his shield and stood on our side of it.\n\nThe fifth was Karghul's brother, Ruzgar. That's the name that's gone.\n\nGo to the Wall and see what's left there. Then find Tobin's daughter. She's a captain now, on the Refuge Road in Arathi.",
+   "objectives": [
+    {
+     "type": "steps",
+     "zone": "eastern_hillsbrad",
+     "label": "Search the gate in Thoradin's Wall, in the east of Eastern Hillsbrad",
+     "spots": [
+      {
+       "x": 134,
+       "y": 142,
+       "r": 4,
+       "text": "The front of the gate's all scars. They came at it with axes and with fire, and then with a ram. None of it got through. There's a crack in the road here that's as long as a cart."
+      },
+      {
+       "x": 141,
+       "y": 146,
+       "r": 4,
+       "text": "Four sets of bootprints were pressed into the mud behind the gate, and they've set hard. They're side by side, and all of them face out."
+      },
+      {
+       "x": 136,
+       "y": 148,
+       "r": 4,
+       "text": "There's a small door around the back, for the garrison's own use. It wasn't broken. Somebody lifted the bar off and leaned it against the wall, and there's a fifth set of prints beside it. Those ones are walking away."
+      }
+     ]
+    }
+   ],
+   "accept_text": "My mother used to say that a wall tells you everything if you look at both sides of it.",
+   "turn_in_text": "From the inside. You're sure of it?\n\nMy whole life I've been told that my father was a traitor. The garrison struck him off the rolls. My mother had to sell the house. And all that time it was the other one, it was his friend, who took the bar off and let them in behind him.\n\nI'm glad that you've come. I've been needing somebody to tell this to. Three weeks ago somebody dug up his grave.",
+   "next_quest_id": "clw_warrior_3",
+   "for_class": "Warrior",
+   "reward_exp": 6000,
+   "reward_gold": 24000
+  },
+  {
+   "quest_id": "clw_warrior_3",
+   "title": "The Empty Grave",
+   "giver_npc_id": "clw_elspeth",
+   "turn_in_npc_id": "clw_elspeth",
+   "zone": "arathi_east",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "He's buried at the Far Cairn, on the east coast, because it's the only ground that would have him. I went up there with flowers and I found a hole. I'm a soldier. I've seen graves robbed before, and I've never seen one with frost in it.\n\nWould you look at it for me? I haven't been able to go back. See if they left anything, and see which way they went.",
+   "objectives": [
+    {
+     "type": "steps",
+     "zone": "arathi_east",
+     "label": "Search the Far Cairn and the shore near it, in Arathi East",
+     "spots": [
+      {
+       "x": 183,
+       "y": 52,
+       "r": 5,
+       "text": "The stones have been moved one at a time and stacked. Whoever did it was careful. The earth's frozen as hard as iron, in the middle of a warm day, and there's an orcish rune cut in the bottom of the grave. It says \"Come and serve.\""
+      },
+      {
+       "x": 123,
+       "y": 112,
+       "r": 5,
+       "text": "There's a landing place here, and drag marks. A gray man's coat has caught on a rock, and there's a ferry token in the pocket, stamped with the arms of Andorhal."
+      }
+     ]
+    }
+   ],
+   "accept_text": "His shield was buried with him. If you find it, I'd like to have it back.",
+   "turn_in_text": "He wrote that in orcish?\n\nThen it's him. It's Ruzgar, and he's still alive, or he's something that's near to it. I know what they pay in Andorhal. They pay you in years, and they don't tell you what you'll be when you've had them.\n\nHe sold them once. Now he's collecting them.",
+   "next_quest_id": "clw_warrior_4",
+   "for_class": "Warrior",
+   "reward_exp": 6000,
+   "reward_gold": 24000
+  },
+  {
+   "quest_id": "clw_warrior_4",
+   "title": "The Bonecaller of Andorhal",
+   "giver_npc_id": "clw_elspeth",
+   "turn_in_npc_id": "clw_elspeth",
+   "zone": "western_plaguelands_south",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "My scouts have found the coat's owner. He works for a necromancer called Vethkar, and Vethkar's set himself up in the ruins of Andorhal. He's got four stone tables laid out. One of them has my father's shield on it.\n\nI can't take soldiers in there. I'd be asking them to die for a man they've been told to spit on. But you've carried that blade this far. Bring everybody that you trust, and break his tables.",
+   "objectives": [
+    {
+     "type": "fight",
+     "target": "clw_andorhal",
+     "count": 1,
+     "label": "Defeat Vethkar the Bonecaller in the ruins of Andorhal, in the Western Plaguelands"
+    }
+   ],
+   "accept_text": "Kill him quickly. They're very good at getting back up.",
+   "turn_in_text": "That's it, that's his shield. There's the dent from when I dropped it down the stairs.\n\nVethkar's letters say that he's already sent my father north to his master, and two more with him. There's only Karghul's own grave that they haven't found, because nobody knows where it is.\n\nHere, take this. It's the iron rim off the shield. If your smith's going to mend that axe then I want a piece of him to be in it.",
+   "next_quest_id": "clw_warrior_5",
+   "for_class": "Warrior",
+   "reward_exp": 6000,
+   "reward_gold": 24000
+  },
+  {
+   "quest_id": "clw_warrior_5",
+   "title": "What the Living Remember",
+   "giver_npc_id": "clw_elspeth",
+   "turn_in_npc_id": "clw_varsha",
+   "zone": "western_mulgore",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "Ohanu's people live in Mulgore, and Tal'zira's come from the Hinterlands coast. They ought to be told what's happened to their dead. It should come from somebody who can look them in the eye.\n\nAnd ask them about the axe. Karghul's body was never found, but somebody carried that blade away from the Wall. I think that one of the families has been keeping the rest of it.",
+   "objectives": [
+    {
+     "type": "steps",
+     "zone": "western_mulgore",
+     "label": "Visit Ohanu's resting place at Kodo Rock, in Western Mulgore",
+     "spots": [
+      {
+       "x": 160,
+       "y": 140,
+       "r": 6,
+       "text": "The burial platform's been thrown down. An old tauren is setting it up again by himself, and you help him with the heavy end. \"He carried forty people through that gate on his back,\" he says. \"He went back for the axe last of all. He gave the haft to my grandmother, and she said that somebody would come for it.\" He's got it wrapped in kodo hide."
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "zone": "hinterlands_east",
+     "label": "Visit Tal'zira's shrine on the Long Beach, in Hinterlands East",
+     "spots": [
+      {
+       "x": 208,
+       "y": 66,
+       "r": 6,
+       "text": "There's a ring of white shells around an open grave. A troll woman looks at the blade for a long time. \"She knew it was him,\" she says. \"She saw him lift the bar. She could have run. She said that if she ran, then Karghul would turn around to see why, and he'd know. She didn't want him to die knowing.\""
+      }
+     ]
+    }
+   ],
+   "accept_text": "Go gently with them. It's been thirty years, and it'll feel like this morning.",
+   "turn_in_text": "So Karghul never knew.\n\nI don't know if that's better or worse. My mother must have found out. She must have scratched that name off herself, and never told me why.\n\nPut the haft here, next to the blade, and the shield-iron next to that. I can mend this. There are two things that I haven't got, and neither one of them's going to be easy.",
+   "next_quest_id": "clw_warrior_6",
+   "for_class": "Warrior",
+   "reward_exp": 6000,
+   "reward_gold": 24000
+  },
+  {
+   "quest_id": "clw_warrior_6",
+   "title": "The Khan's Trophy",
+   "giver_npc_id": "clw_varsha",
+   "turn_in_npc_id": "clw_varsha",
+   "zone": "the_black_ordu",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "There was a red stone set into the axe where the blade meets the haft. It's a heartstone, and it's what let my mother fold the steel so that it could change its shape in the hand. She only ever had the one.\n\nThe garrison took it off the battlefield and sold it. It's been through nine owners, and the last of them is Khan Temir of the Black Ordu. He wears it on his chest and he tells people that he won it.\n\nHe only wears it for war, so you'll have to go when his whole host's in arms.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "Khan Temir of the Tenth Banner",
+     "count": 1,
+     "label": "Defeat Khan Temir of the Tenth Banner on a heroic run of The Black Ordu",
+     "zone": "black_ordu",
+     "heroic": true
+    },
+    {
+     "type": "fetch",
+     "target": "clwq_heartstone",
+     "count": 1
+    }
+   ],
+   "accept_text": "Don't let him talk. He'll tell you how he won it, and it takes an hour.",
+   "turn_in_text": "After thirty years, it's still warm.\n\nMy mother told me that it beats faster when there's a door behind you. I thought that she was telling me a story.",
+   "next_quest_id": "clw_warrior_7",
+   "for_class": "Warrior",
+   "reward_exp": 6000,
+   "reward_gold": 24000
+  },
+  {
+   "quest_id": "clw_warrior_7",
+   "title": "The Fire Under the World",
+   "giver_npc_id": "clw_varsha",
+   "turn_in_npc_id": "clw_varsha",
+   "zone": "the_underforge_of_the_first_house",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "My forge isn't hot enough. My mother had one coal that came from the Underforge, from the fire that the First House was built on, and it went out on the day that she died.\n\nForgemaster Ostra keeps that fire now. She won't give any of it away, and she'll be standing in front of it with everything that she's ever made. Bring me one coal. I'll have the bellows ready.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "Forgemaster Ilvane Ostra",
+     "count": 1,
+     "label": "Defeat Forgemaster Ilvane Ostra in The Underforge of the First House"
+    },
+    {
+     "type": "fetch",
+     "target": "clwq_coal",
+     "count": 1
+    }
+   ],
+   "accept_text": "Keep the lid on it. If it goes out then I can't light it again.",
+   "turn_in_text": "Stand well back from it.\n\nThere's the blade, and there's the haft. There's Tobin Marrow's iron in the edge, and there's the heartstone, and now there's the fire. Hold it steady for me!\n\nLook at it. It's whole, or it will be when it's cooled. I've cut a clean line where the fifth name was, and I've left it empty.\n\nWe're out of time, though. Captain Marrow's sent a rider. There are lights on the road to Thoradin's Wall, and there's frost on the ground in front of them.",
+   "next_quest_id": "clw_warrior_8",
+   "for_class": "Warrior",
+   "reward_exp": 6000,
+   "reward_gold": 24000
+  },
+  {
+   "quest_id": "clw_warrior_8",
+   "title": "Until Morning",
+   "giver_npc_id": "clw_varsha",
+   "turn_in_npc_id": "clw_varsha",
+   "zone": "eastern_hillsbrad",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "He's going back to the gate. He's got three of them walking with him, in the armor that they died in, and an army behind. There are farms on the other side of that wall now. There are eight hundred people asleep in Hillsbrad who don't know that he's coming.\n\nHe thinks that if he takes the gate this time, with his friends beside him, then he won't ever have sold it. That's what's left of his mind.\n\nMarrow's closing the bars. Take everybody that you've got. Nobody ought to have to hold that gate alone, and Karghul never did. Hold it until it's light, and don't let them past you, and when Ruzgar comes himself, finish it.",
+   "objectives": [
+    {
+     "type": "fight",
+     "target": "clw_the_gate",
+     "count": 1,
+     "label": "Hold the gate at Thoradin's Wall with your party, in Eastern Hillsbrad"
+    }
+   ],
+   "accept_text": "Leave the axe at your side until it's time. You'll know when, because it'll be hot.",
+   "turn_in_text": "Marrow was here before you. She'd ridden all night. She says that when Ruzgar fell, the other three put down their weapons, and they looked at the sun coming up, and her father saw her.\n\nHe saluted her, because she's a captain.\n\nThe garrison's putting his name back on the rolls. There's going to be a stone at the gate with four names on it.\n\nNow take it. It's called Karghul, because it's got more of him in it than any grave has. Turn the heartstone and the steel will follow you. It'll be long when you need to break a line, and short when you need a shield beside it, and quick when you've lost your temper. And there's an empty place in the metal, where the fifth name goes. I think that you ought to cut it.",
+   "next_quest_id": null,
+   "for_class": "Warrior",
+   "reward_exp": 6000,
+   "reward_gold": 24000,
+   "class_weapon": "warrior"
+  },
+  {
+   "quest_id": "clw_hunter_1",
+   "title": "The Silent Bow",
+   "giver_npc_id": "item:clwq_silent_bow",
+   "turn_in_npc_id": "clw_eleri",
+   "zone": "western_mulgore",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "It's carved out of a single rib, and there's nothing alive that's got a rib as long as that. The grip's cracked, and there's no string. A whistle's been tied to it with a piece of red wool. It's the flat metal sort that shepherds use.\n\nYou blow it. Nothing happens here. A long way to the south, on the plains of Mulgore, a dog barks once.",
+   "objectives": [
+    {
+     "type": "deliver",
+     "target": "clwq_silent_bow",
+     "count": 1,
+     "label": "Follow the whistle to the shepherd by the East Road, in Western Mulgore"
+    }
+   ],
+   "accept_text": "You hang it on your back, and every horse on the road turns its head to look.",
+   "turn_in_text": "That's my whistle.\n\nMy name's Eleri, and I'm from Wales, that's on Earth. I had four hundred sheep and one dog, and when the worlds came together I lost all of them in the one night. A wolf found me. He was as big as a barn, and you could see the stars through him. He said that his name was Fenrath, and that he was the last of his pack, and he let me sleep against his side until it was morning.\n\nHe came back every winter. This winter he didn't come, and somebody left that bow on my step. The wool's mine. I tied it around his leg, for luck.",
+   "next_quest_id": "clw_hunter_2",
+   "for_class": "Hunter",
+   "reward_exp": 2500,
+   "reward_gold": 9000
+  },
+  {
+   "quest_id": "clw_hunter_2",
+   "title": "The Dog on the Plains",
+   "giver_npc_id": "clw_eleri",
+   "turn_in_npc_id": "clw_eleri",
+   "zone": "western_mulgore",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "There's something else. My dog's alive. Fly, her name is. The tauren say that the kodo out there have started walking in straight lines, and there's only one thing in the world that would do that to a kodo.\n\nShe won't come in to me. Something's got her frightened, and she won't leave the herd. I've got a bad hip, and I can't get to her. Go and see what she's looking at. If you read the ground right, she'll show you.",
+   "objectives": [
+    {
+     "type": "steps",
+     "zone": "western_mulgore",
+     "label": "Follow the dog's trail: the Ravaged Caravan, Kodo Rock, and Wildmane Water Well, in Western Mulgore",
+     "spots": [
+      {
+       "x": 132,
+       "y": 130,
+       "r": 5,
+       "text": "Thirty kodo went through here, four abreast. There's a second set of tracks down both sides of them, small and very quick. It's one animal, and she's kept every one of them off the caravan road."
+      },
+      {
+       "x": 160,
+       "y": 140,
+       "r": 6,
+       "text": "The bull that led this herd is lying behind the rock. Somebody's taken his hide off in one piece, and they've left all the rest. The calves are standing in a ring with their backs to it, and there are paw prints all the way around the ring."
+      },
+      {
+       "x": 46,
+       "y": 130,
+       "r": 6,
+       "text": "There's a trap at the edge of the water, and it's made of iron and sinew, and it's big enough for a house. It's been sprung. There's a tuft of black fur in it, and a brass tag. \"Property of Oskul, Hidemaster.\""
+      }
+     ]
+    }
+   ],
+   "accept_text": "Don't stare at her, if you see her. It's rude, to a collie.",
+   "turn_in_text": "She got herself out of that? With that little foot?\n\nOskul, is it? The tauren have told me about him. He used to be a hunter, and he was a good one. He's stopped hunting for food and he's stopped hunting for sport. He only takes the one animal out of each country now, the greatest one, and all he wants is the skin.\n\nHe's killed Fenrath, hasn't he? That's a rib.",
+   "next_quest_id": "clw_hunter_3",
+   "for_class": "Hunter",
+   "reward_exp": 6000,
+   "reward_gold": 24000
+  },
+  {
+   "quest_id": "clw_hunter_3",
+   "title": "The Empty Rock",
+   "giver_npc_id": "clw_eleri",
+   "turn_in_npc_id": "clw_dorrin",
+   "zone": "winterspring_north",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "We've got to know what he's making. Nobody needs that many skins.\n\nThere's a dwarf up in Winterspring called Dorrin Frostpeak, who watches the frostsabers. He's written to every camp there is, asking if anybody's lost something big. Go up and see him. Have a look at Frostsaber Rock on the way there, and tell him what you see. I don't think that he'll have wanted to go and look himself.",
+   "objectives": [
+    {
+     "type": "steps",
+     "zone": "winterspring_north",
+     "label": "Search Frostsaber Rock, in Winterspring North",
+     "spots": [
+      {
+       "x": 45,
+       "y": 48,
+       "r": 6,
+       "text": "It ought to be covered in cats. There are three of them, right at the top, and they're all looking down at the same place in the snow."
+      },
+      {
+       "x": 52,
+       "y": 42,
+       "r": 6,
+       "text": "The matriarch's here. She was as long as a wagon. He's taken her hide, and he's closed her eyes afterward, very neatly. There's a chalk mark on the ice beside her. It's a list, and she's the ninth thing on it."
+      }
+     ]
+    }
+   ],
+   "accept_text": "Wrap up warm. And take the bow with you. He'd have wanted to see the snow.",
+   "turn_in_text": "Aye, I thought as much. I heard them crying on Sunday, and I couldn't make myself go up.\n\nI'd known her for twenty-six years. She stole my lunch every spring.\n\nThe ninth, you said. I've had letters about eight. There's the thunder lizard from the Barrens, and the great bear of Ashenvale, and a hydra. If he's working south, then there's only one animal left that he'd want. She's a panther, and the trolls in Stranglethorn call her the Green Queen.",
+   "next_quest_id": "clw_hunter_4",
+   "for_class": "Hunter",
+   "reward_exp": 6000,
+   "reward_gold": 24000
+  },
+  {
+   "quest_id": "clw_hunter_4",
+   "title": "The Green Queen",
+   "giver_npc_id": "clw_dorrin",
+   "turn_in_npc_id": "clw_zulkari",
+   "zone": "central_stranglethorn",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "There's a tracker down there called Zul'kari. She's looked after that panther since the both of them were small. Get to her before he does. Take this letter, so that she knows you're a friend. She's not fond of strangers with bows.\n\nAnd listen, hunter. If you get him in your sights, then don't you be thinking about the skins. You think about that old cat stealing my lunch.",
+   "objectives": [
+    {
+     "type": "steps",
+     "zone": "central_stranglethorn",
+     "label": "Follow the panther's trail from the Snapjaw Marsh to the Mosh'Ogg Shelf, in Central Stranglethorn",
+     "spots": [
+      {
+       "x": 56,
+       "y": 150,
+       "r": 6,
+       "text": "She came through here at a run, and she wasn't being careful about it. There are boots behind her, about a dozen pairs, and one that's twice the size of the others."
+      },
+      {
+       "x": 155,
+       "y": 40,
+       "r": 7,
+       "text": "There's been a fight here. Four of the boots stopped for good. The big ones went on. Under a fallen tree there's a hole with blood around it, and two very small green eyes looking out at you."
+      }
+     ]
+    }
+   ],
+   "accept_text": "You're going south, then. You'll be wanting a thinner coat.",
+   "turn_in_text": "It's all right. You can put the bow down, I know who you are.\n\nYou came a day too late, and so did I. She turned around and she fought all of them, so that he wouldn't look under that tree.\n\nThat's her daughter. She'll live, and I'm going to see to it.\n\nI put an arrow in one of his men, and he lived long enough to talk. Oskul has a skinning ground in the Tanaris desert, in the Bonefields. He's sewing them all together, hunter. He says that he's going to put the last breath of a ghost wolf in it, and then it'll get up.",
+   "next_quest_id": "clw_hunter_5",
+   "for_class": "Hunter",
+   "reward_exp": 6000,
+   "reward_gold": 24000
+  },
+  {
+   "quest_id": "clw_hunter_5",
+   "title": "The Hidemaster",
+   "giver_npc_id": "clw_zulkari",
+   "turn_in_npc_id": "clw_eleri",
+   "zone": "northern_tanaris",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "So it's Tanaris. I'd come with you, but this one has to be fed every two hours, and she bites.\n\nHe'll have his flayers with him, and he'll have his dogs. He's very strong, and he's not a coward. I'll give him that. Take your pack with you. He did all of this by himself, and I think that's how he got to be what he is.\n\nWhen it's finished, go back to the shepherd. She ought to hear it from you.",
+   "objectives": [
+    {
+     "type": "fight",
+     "target": "clw_skinning_ground",
+     "count": 1,
+     "label": "Defeat Oskul the Hidemaster at the Bonefields, in Northern Tanaris"
+    }
+   ],
+   "accept_text": "Aim for the hands. They're the only part of him that was ever any good.",
+   "turn_in_text": "He's dead, then. I'm not going to be sorry about that.\n\nWhat's the matter? What is it?\n\nIt wasn't there. The table was empty, and the ropes were broken from the inside. Oh, Lord, it got up.",
+   "next_quest_id": "clw_hunter_6",
+   "for_class": "Hunter",
+   "reward_exp": 6000,
+   "reward_gold": 24000
+  },
+  {
+   "quest_id": "clw_hunter_6",
+   "title": "Wood That Won't Bow",
+   "giver_npc_id": "clw_eleri",
+   "turn_in_npc_id": "clw_eleri",
+   "zone": "dire_maul:_the_warpwood_quarter",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "I think that Fenrath knew what was going to happen, and he had that bow made out of himself, so that there'd be something left that could stop it. But it's cracked, and it hasn't got a voice.\n\nThe tauren say that a rib like that can only be mended with wood that's never given in to anybody. There's a tree in Dire Maul. A satyr called Alzzin has been trying to break it for a thousand years, and every morning it's standing up straight again. He tries hardest when the whole quarter's stirred up. That's when it'll be putting out new wood.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "Alzzin the Wildshaper",
+     "count": 1,
+     "label": "Defeat Alzzin the Wildshaper on a heroic run of Dire Maul: The Warpwood Quarter",
+     "zone": "dire_maul:_the_warpwood_quarter",
+     "heroic": true
+    },
+    {
+     "type": "fetch",
+     "target": "clwq_unbowed_wood",
+     "count": 1
+    }
+   ],
+   "accept_text": "Ask the tree first. I always asked the hazel.",
+   "turn_in_text": "Look, it's taking. It's growing into the crack all on its own.\n\nI saw Fly last night. She came up on the ridge, and she looked at me, and I whistled for her, and she wanted to come. She shook all over with wanting to. Then she looked back over her shoulder, and she went.\n\nIt's out there. It's found the herd, and she's the only thing that's standing in front of it.",
+   "next_quest_id": "clw_hunter_7",
+   "for_class": "Hunter",
+   "reward_exp": 6000,
+   "reward_gold": 24000
+  },
+  {
+   "quest_id": "clw_hunter_7",
+   "title": "The Huntress's String",
+   "giver_npc_id": "clw_eleri",
+   "turn_in_npc_id": "clw_eleri",
+   "zone": "the_fallen_bluff",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "It needs a string. I've tried gut and I've tried wire, and it won't have either.\n\nThere was a huntress in Thunder Bluff called Nahari. They say that she'd walk for three days so as not to waste an arrow, and that she thanked every animal that she ever took. She died, and now there's something wearing her that doesn't thank anybody. But it's still her bow, and it's still her string. Go up the Bluff and let her rest, and ask her for it.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "Nahari, the Huntress Who Rises",
+     "count": 1,
+     "label": "Defeat Nahari, the Huntress Who Rises in The Fallen Bluff"
+    },
+    {
+     "type": "fetch",
+     "target": "clwq_nahari_string",
+     "count": 1
+    }
+   ],
+   "accept_text": "Say thank you to her, from me.",
+   "turn_in_text": "Go on, draw it back.\n\nDid you hear that? That was him. That was him, that's just how he sounded, coming down off the hill in the snow.\n\nAnd there, that's Fly. That's her barking. I had her for seven years, and I heard her bark twice. You've got to go now. You've got to go right now.",
+   "next_quest_id": "clw_hunter_8",
+   "for_class": "Hunter",
+   "reward_exp": 6000,
+   "reward_gold": 24000
+  },
+  {
+   "quest_id": "clw_hunter_8",
+   "title": "Gorrathul",
+   "giver_npc_id": "clw_eleri",
+   "turn_in_npc_id": "clw_eleri",
+   "zone": "western_mulgore",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "It's at Kodo Rock. The tauren have seen it, and they've got a name for it already. They're calling it Gorrathul, the Thousand-Hide. It's the bull kodo, and the frostsaber, and the great bear, and that poor panther, and it's got a wolf's breath in the middle of it that it stole.\n\nIt starts slowly, and then it doesn't stop. When it charges, it goes through everybody. So don't let it reach you. Slow it, trap it, stun it, do whatever you can to make it lose ground, all of you, and shoot it while it's coming. When the seams go, bits of it will come loose and fight on their own.\n\nThat's all a sheepdog does, you know. She makes something that's bigger than she is go where she'd like it to. She's been doing it by herself for a month. Go and help her.",
+   "objectives": [
+    {
+     "type": "fight",
+     "target": "clw_gorrathul",
+     "count": 1,
+     "label": "Defeat Gorrathul, the Thousand-Hide at Kodo Rock, in Western Mulgore"
+    }
+   ],
+   "accept_text": "Take the whistle. When it's over, and only then, it's one long note, and it goes down at the end.",
+   "turn_in_text": "She's under the cart. She came in ten minutes ahead of you, and she put her chin on my boot, and she went to sleep.\n\nI said it to her. \"That'll do, Fly.\" She let out this great long breath, as if she'd been holding on to it for four years.\n\nHe was with her, wasn't he? At the end. I saw him go over the rise, and there were others running with him. There was a big white cat, and there was a black one. He said that he was the last of his pack. I don't think that he is now.\n\nIt's your bow. That's what he left it for. He'll answer to any of the three calls. Call him for the pack, or for the long shot, or for the hunt, and he'll know what you mean.\n\nAnd write to Dorrin. Somebody's been stealing his lunch again.",
+   "next_quest_id": null,
+   "for_class": "Hunter",
+   "reward_exp": 6000,
+   "reward_gold": 24000,
+   "class_weapon": "hunter"
+  }
+ ]
+}

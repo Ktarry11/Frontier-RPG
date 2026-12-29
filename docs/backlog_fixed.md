@@ -907,3 +907,5 @@ Checked against the code on 21 Dec 2026 and taken off the open list.
 | Nothing in your bags said that it was an upgrade, only loot, quests and vendors (found by a friend, 29 Dec) | A green arrow on the item, and who it's for beside its card (`ui/gear_fit.arrow`, `under_card`) |
 | Thunvald's open country was no harder than Winterspring, and a full group never lost anybody in its scripted fights | Fitted to the gear you'd be wearing (`tools/fit_expansion_open.py`) |
 | Quests between item level 20 and 29 gave six strength shields, against 22 before that | Eight more, all for tanks (`tools/extra_quest_rewards.py`; a rebuilt zone gets its own back) |
+| Class weapons, asked for on 29 Dec: a chain of quests for one class, and a weapon that changes form and gets stronger | The system, and the first three classes with eight party quests each (`docs/class_weapons.md`) |
+| The spec list left out the Enhancement Tank, the Cryotherapist and the second Feral build | `world/builds.py` is every build of every class, 107 of them, and `tools/qa_builds.py` holds the sets and the class weapons to it |

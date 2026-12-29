@@ -319,6 +319,8 @@ class Item:
         self.waymark_bound = False
         #: STORIED (world/storied.py): {"id", "chapter"} on a thing found lying in the world
         self.storied = None
+        #: a CLASS WEAPON (world/class_weapons.py): {"id", "form", "rank", "kept"}
+        self.class_weapon = None
         #: from a heroic: the card says so (world/heroic.py heroic_def)
         self.heroic = False
         #: from a harder raid: "uncharted", "untamed" or "unbound" (world/raid_tiers.py)
@@ -456,6 +458,7 @@ class Item:
             "attachment": self.attachment,
             "recipe_id": self.recipe_id,
             "storied": getattr(self, "storied", None),
+            **({"class_weapon": self.class_weapon} if getattr(self, "class_weapon", None) else {}),
             "waymark_bound": bool(getattr(self, "waymark_bound", False)),
             **({"raid_tier": self.raid_tier} if getattr(self, "raid_tier", None) else {}),
             **({"heroic": self.heroic} if getattr(self, "heroic", False) else {}),       # True, or "mythic"
@@ -516,6 +519,7 @@ class Item:
         item.raid_tier = data.get("raid_tier")
         item.plain_effects = data.get("plain_effects")
         item.storied = data.get("storied")
+        item.class_weapon = data.get("class_weapon")
         item.rework_count = int(data.get("rework_count", 0) or 0)
         item.rework_log = list(data.get("rework_log") or [])
         item.socket_bonus = dict(data.get("socket_bonus") or {})

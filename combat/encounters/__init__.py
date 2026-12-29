@@ -213,6 +213,12 @@ def attach(engine):
             if more is not None:
                 s.learned = more
                 scripts.append(more)
+    # A CLASS WEAPON'S TRIAL (combat/encounters/trials.py): the fight's own rule, and it's the only one
+    from world.quest_fights import runner
+    trial = runner().trial()
+    if trial:
+        from combat.encounters.trials import TRIALS
+        scripts = [TRIALS[trial](engine, engine.enemies[0])]
     engine._encounters = scripts
     for s in scripts:
         s.claim_kit()
