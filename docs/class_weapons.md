@@ -56,7 +56,7 @@ Stats and effects are written by hand in the module. No suffixes, no loot genera
 | Witch Hunter | Hexenbane | the Black Vow (Black Knight), the Quiet Word (Boltslinger), and the Dog (Houndmaster), the Right Question (Inquisition) |
 
 ## Icons
-Tinted ones for now. The prompts for one picture a form are in docs/class_weapon_icon_prompts.md (four sheets, sent to Kyle on 29 Dec 2026). When the sheets come, cut them into `assets/icons/gear/gear_epic_clw_<class>_<form>.png` and point the forms at them.
+Kyle's own, one for every form, in the game on 29 Dec 2026. `tools/cut_class_weapon_icons.py` cuts them from his four sheets (prompts in docs/class_weapon_icon_prompts.md). A form that hasn't been drawn gets a tinted stand-in from its `icon` line.
 
 ## Rules Kyle set for some of them
 - **Shaman:** Enhancement is a two-hand mace. Elemental, Restoration and the Enhancement Tank hold a one-hand mace and a shield, and so do the recruits of those specs. Dugor's Fury sends out more Lightning Bolts on a crit, and each one is 15% weaker than the last.

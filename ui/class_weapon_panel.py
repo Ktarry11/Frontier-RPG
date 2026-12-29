@@ -79,8 +79,8 @@ class ClassWeaponPanel:
         gap, left = 14, b.x + 34
         w = (b.w - 68 - gap * (len(forms) - 1)) // len(forms)
         for i, f in enumerate(forms):
-            self._form(screen, pygame.Rect(left + i * (w + gap), b.y + 92, w, 372), f, f["key"] == c["form"], c["rank"])
-        self._ladder(screen, pygame.Rect(left, b.y + 476, b.w - 68, 100), c["rank"])
+            self._form(screen, pygame.Rect(left + i * (w + gap), b.y + 92, w, 412), f, f["key"] == c["form"], c["rank"])
+        self._ladder(screen, pygame.Rect(left, b.y + 514, b.w - 68, 100), c["rank"])
         if self.note:
             r.draw_text(screen, r.truncate(self.note, b.w - 80, font_size=15), (b.x + 38, b.bottom - 52), font_size=15, color=GREEN if self.good else RED)
 

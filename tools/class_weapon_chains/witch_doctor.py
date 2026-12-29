@@ -7,7 +7,7 @@ START = {"item_id": "clwq_thumb_mask", "name": "Mask for a Thumb", "icon": "cb_b
          "description": "It's carved from a peach stone. If you put it on your thumb, it clears its throat."}
 PEOPLE = [
     who("zalamae", "Old Zalamae", HE, 180, 134, "troll", "female", "troll/troll_w9", "I'm dead, as it happens. It was a lovely service. Sit down, sit down."),
-    who("roko", "Roko the Mask-Cutter", SS, 36, 14, "troll", "male", "troll/troll_m8", "I'll do you a tiger for six silver. I don't do small ones. Nobody buys the small ones."),
+    who("roko", "Roko the Mask-Cutter", SS, 36, 16, "troll", "male", "troll/troll_m8", "I'll do you a tiger for six silver. I don't do small ones. Nobody buys the small ones."),
 ]
 FORMS = [
     form("good_soup", "Brewing", "Jin'thala, Who Made the Soup", "main_hand", "mace_1h", "healer", ("gear_epic_mace_1h_3", .28, 1.1, 1.05), {"intellect": 40, "spirit": 28, "stamina": 18}, {"healing_power": 138},

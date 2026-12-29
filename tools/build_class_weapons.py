@@ -79,9 +79,12 @@ def icon_of(cid, form):
 
 
 def icons():
+    """A tinted stand-in for any form that hasn't been drawn. Kyle's own pictures (tools/cut_class_weapon_icons.py) are never written over."""
     from PIL import Image
     for m in chains():
         for f in m.FORMS:
+            if (ROOT / "assets/icons/gear" / f"{icon_of(m.ID, f)}.png").exists():
+                continue
             src, hue, sat, light = f["icon"]
             im = Image.open(ROOT / "assets/icons/gear" / f"{src}.png").convert("RGBA")
             px = im.load()
@@ -157,6 +160,9 @@ def settle():
     from world.zone_manager import ZoneManager
     with contextlib.redirect_stdout(io.StringIO()):
         zm = ZoneManager()
+    # where they're standing already: a person blocks their own tile, and without this they'd be moved along by one at every build
+    old = json.loads((ROOT / "data/npcs/ambient_npcs.json").read_text(encoding="utf-8"))
+    old = {(n["zone"], n["x"], n["y"]) for n in (old["npcs"] if isinstance(old, dict) else old) if str(n.get("npc_id", "")).startswith("clw_")}
     places = {}
     for m in chains():
         for p in m.PEOPLE:
@@ -193,7 +199,7 @@ def settle():
         ground = best
         for row, i, j in rows:
             x, y = row[i], row[j]
-            if (x, y) not in ground:
+            if (x, y) not in ground and not (isinstance(row, dict) and (row.get("zone"), x, y) in old and ground & {(x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)}):
                 row[i], row[j] = min(ground, key=lambda g: (g[0] - x) ** 2 + (g[1] - y) ** 2)
 
 

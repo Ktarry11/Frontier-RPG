@@ -6,7 +6,7 @@ AS, SF, SE, SR = "The Abyssal Sands", "The Shimmering Flats", "Stonetalon East",
 START = {"item_id": "clwq_pay_chit", "name": "Pay Chit, Ninth Column", "icon": "cb_soil_page",
          "description": "It's for six coppers and a pair of boots. It's dated last month. The Ninth Column marched out eighty years ago."}
 PEOPLE = [
-    who("tessaly", "Paymaster Tessaly Orm", AS, 70, 22, "human", "female", "human/female/earth_w6", "If you want paying, it's the left-hand queue. If you want an argument, that's the left-hand queue too."),
+    who("tessaly", "Paymaster Tessaly Orm", AS, 69, 19, "human", "female", "human/female/earth_w6", "If you want paying, it's the left-hand queue. If you want an argument, that's the left-hand queue too."),
     who("old_brannoc", "Brannoc Sill", SE, 30, 30, "dwarf", "male", "dwarf/dwarf_2", "I mend roads. The Ninth built this one. It's never needed me yet."),
 ]
 FORMS = [
