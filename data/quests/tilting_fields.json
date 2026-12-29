@@ -1344,6 +1344,31 @@
           "sell_price": 2273,
           "identity": "tank",
           "icon_id": "gear_inv_boots_04"
+        },
+        {
+          "name": "Seedvault Shield",
+          "slot": "off_hand",
+          "item_level": 27,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "defense_rating": 5,
+            "block_rating": 5
+          },
+          "armor_value": 275,
+          "required_level": 25,
+          "sell_price": 3497,
+          "identity": "tank",
+          "icon_id": "gear_inv_shield_11",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 32
         }
       ],
       "gear_reward_gear_level": 27,

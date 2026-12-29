@@ -2642,6 +2642,30 @@
           "sell_price": 1210,
           "identity": "hunter_crit",
           "icon_id": "gear_inv_boots_plate_03"
+        },
+        {
+          "name": "Hen-Wife's Shield",
+          "slot": "off_hand",
+          "item_level": 20,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 204,
+          "required_level": 16,
+          "sell_price": 1210,
+          "identity": "tank",
+          "icon_id": "gear_inv_shield_04",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 23
         }
       ],
       "gear_reward_gear_level": 20,

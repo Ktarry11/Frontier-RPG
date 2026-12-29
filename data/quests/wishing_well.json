@@ -2921,6 +2921,30 @@
           "sell_price": 1615,
           "identity": "caster",
           "icon_id": "gear_inv_bracer_08"
+        },
+        {
+          "name": "Cake-Watcher's Shield",
+          "slot": "off_hand",
+          "item_level": 26,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "dodge_rating": 5
+          },
+          "armor_value": 265,
+          "required_level": 22,
+          "sell_price": 1777,
+          "identity": "tank",
+          "icon_id": "gear_inv_shield_09",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 30
         }
       ],
       "gear_reward_gear_level": 26,

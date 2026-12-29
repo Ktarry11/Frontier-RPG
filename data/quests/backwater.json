@@ -1088,6 +1088,30 @@
           "sell_price": 1636,
           "identity": "caster",
           "icon_id": "gear_inv_belt_33"
+        },
+        {
+          "name": "Cogwright Shield",
+          "slot": "off_hand",
+          "item_level": 25,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "block_rating": 5
+          },
+          "armor_value": 255,
+          "required_level": 21,
+          "sell_price": 1488,
+          "identity": "tank",
+          "icon_id": "gear_inv_shield_06",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 29
         }
       ],
       "gear_reward_gear_level": 25,

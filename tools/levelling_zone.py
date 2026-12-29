@@ -306,6 +306,8 @@ def _talk_and_fights(D):
     raw = p.read_text(encoding="utf-8")
     doc = json.loads(raw)
     doc["fights"] = {k: v for k, v in doc["fights"].items() if not k.startswith(mine)}
+    if getattr(D, "QUEST_LIFT", 0) >= 13:           # past level 60 (Thunvald): a full group has to work for it, three can do it, one can't (29 Dec 2026, tools/sim_quest_fight.py)
+        fights = {k: dict(v, tune=v.get("tune") or {"damage": 3.2, "health": 1.25}) for k, v in fights.items()}
     doc["fights"].update({k: dict(v, objective=k) for k, v in fights.items()})
     _dump(p, doc, raw)
     return []
@@ -337,6 +339,8 @@ def quests(D):
         return ["the quests above"]
     for args in (["vary_clones.py", "--write"], ["curve_pass.py"], ["pass_leveling_variety.py", "--only", f"data/quests/{D.KEY}.json"]):
         subprocess.run([sys.executable, str(ROOT / "tools" / args[0])] + args[1:], check=True, stdout=subprocess.DEVNULL, cwd=ROOT)
+    from tools import extra_quest_rewards
+    extra_quest_rewards.apply(D.KEY)
     if getattr(D, "QUEST_LIFT", 0):                             # past level 60 there's no experience to be had, so the gold and the gear do the work
         from tools import expansion_rewards as X
         doc = json.loads(B.OUT.read_text(encoding="utf-8"))
