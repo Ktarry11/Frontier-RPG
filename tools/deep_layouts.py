@@ -261,6 +261,52 @@ LAYOUTS["The First Hook"] = [
         desc="This is where it went in. It curves away from you, down and round and back up, as wide as a road, and you're standing on the inside of the bend. It isn't cold down here. There's a slow red light, and it comes, and it goes. All the way along the wall, at about the height of a giant's shoulder, there's a row of small, careful scars. It's where something's tried to push it out."),
 ]
 
+# ============================================================================== Kongsfall
+# it's a key. You come in at the bow, and you go up the shaft, and there are two teeth, and there's a door at the end that it doesn't fit. Upstairs it's a flower, and every petal's got its own weather
+LAYOUTS["The Long Audience"] = [
+    Level((196, 244), (76, 243), (76, 235), {
+        "The Bow": (lobes((76, 198, 48, 34)), (76, 198)),
+        "The Petition Room": (rect(112, 60, 172, 94, 3), (142, 77)),
+        "The Strings": (rect(112, 114, 164, 148, 3), (138, 131)),
+        "The Doors": (lobes((76, 28, 34, 21)), (76, 28)),
+        "_shaft": (rect(66, 34, 86, 172, 1), None, "night")},
+        [([(76, 226), (76, 243)], 13, "night"), ([(80, 77), (120, 77)], 11, "night"), ([(80, 131), (120, 131)], 11, "night"), ([(140, 90), (140, 120)], 9, "night")],
+        packs=[(76, 150), (76, 112), (76, 60), (140, 104), (52, 30), (100, 30), (44, 208), (108, 208)]),
+    Level((230, 214), (115, 213), (115, 205), {
+        "The Cloakroom": (lobes((115, 112, 30, 24)), (115, 112)),
+        "The Hook for the Snow": (lobes((42, 108, 25, 20)), None, "snow"),
+        "The Hook for the Thunder": (lobes((62, 48, 25, 20)), None, "storm"),
+        "The Sunset": (lobes((132, 36, 31, 23)), (132, 36)),
+        "The Skylight": (lobes((200, 66, 25, 21)), (200, 66)),
+        "The Hook for the Rain": (lobes((186, 140, 25, 20)), None, "rain"),
+        "The Hook for the Fog": (lobes((115, 182, 27, 18)), None, "fog")},
+        [([(115, 190), (115, 213)], 12, "fog"), ([(115, 170), (115, 130)], 12, "marble"), ([(94, 110), (60, 108)], 11, "marble"), ([(98, 98), (74, 60)], 11, "marble"), ([(118, 96), (128, 54)], 12, "marble"), ([(138, 120), (170, 134)], 11, "marble"), ([(46, 94), (56, 62)], 9, "snow"), ([(156, 42), (182, 58)], 10, "sky")],
+        packs=[(115, 178), (42, 110), (62, 48), (186, 142), (100, 124), (52, 78)],
+        name="The Long Audience: The Cloakroom", stair=((94, 24), (94, 31)),
+        desc="It's a cloakroom. There are gold hooks all the way up the walls, and there's a brass number over every one. They got here, all of those kings, and there wasn't any weather, so they took theirs off and they handed it in. You can hear it before you see it. There's a snowstorm hanging up by its collar. There's a thunderhead with a ticket pinned on it, and somebody's folded a fog. A very old lady looks at you over a counter. 'Have you got your stub, dear?' she says."),
+]
+# three coins, and the purse that they fell out of
+LAYOUTS["Under the Gold"] = [
+    Level((166, 176), (40, 175), (40, 167), {
+        "The First Coin": (lobes((40, 146, 25, 19)), (40, 146)),
+        "The Second Coin": (lobes((66, 104, 24, 19)), (66, 104)),
+        "The Third Coin": (lobes((40, 62, 25, 20)), (40, 62)),
+        "The Purse": (lobes((116, 46, 34, 30), (116, 88, 24, 16)), (116, 44))},
+        [([(40, 158), (40, 175)], 12, "gold"), ([(48, 132), (58, 118)], 13, "gold"), ([(58, 90), (48, 76)], 13, "gold"), ([(60, 56), (88, 50)], 12, "honey"), ([(86, 102), (104, 96)], 11, "honey")]),
+]
+# it's a constellation: seven stars, and the lines between them
+LAYOUTS["The Cave With No Rock in It"] = [
+    Level((214, 170), (24, 169), (24, 161), {
+        "The First Star": (lobes((24, 144, 15, 11)), (24, 144)),
+        "The Second Star": (lobes((60, 104, 13, 10)), (60, 104)),
+        "The Third Star": (lobes((38, 52, 13, 10)), (38, 52)),
+        "The Fourth Star": (lobes((104, 128, 14, 11)), (104, 128)),
+        "The Fifth Star": (lobes((92, 72, 13, 10)), None, "light"),
+        "The Sixth Star": (lobes((86, 24, 13, 10)), None, "light"),
+        "The Bright One": (lobes((172, 60, 34, 26)), (172, 60))},
+        [([(24, 150), (24, 169)], 10, "light"), ([(24, 144), (60, 104)], 8, "beam"), ([(60, 104), (104, 128)], 8, "beam"), ([(60, 104), (92, 72)], 8, "beam"), ([(92, 72), (38, 52)], 8, "beam"), ([(38, 52), (86, 24)], 8, "beam"), ([(86, 24), (148, 48)], 8, "beam"), ([(104, 128), (156, 80)], 8, "beam")]),
+]
+
 # ============================================================================== Regndal
 # lily pads: the hall's hung over the gorge, and you go from one round floor to the next one along, in a long S. The rain comes down through the middle, and so do you
 LAYOUTS["The Rain-Wives' Hall"] = [
@@ -637,6 +683,7 @@ LORE = {
     "The Long Store: The Offices": "This is where they keep the books, and the best chairs. You can see the whole harbor from up here, and every lamp in Lysby, and it'd make you proud. Everybody who works up here has been told that they needn't come in this week. There's a light on, all the same. Somebody's burning a great deal of oil, for one man.",
     "The Drumhold: The Drumskin": "Nobody will tell you what the skin's made of, but they'll tell you that there was only ever the one that was big enough. It's struck from above and it's heard from below, and a very long way off to the south there's a white country that jumps. They say that if you stand in the middle when it's quiet, then it isn't the drum that you can hear.",
     "Down the Runs: The Cistern": "Whoever built it didn't write down why. It's got a brick roof, and it's got forty drains, and it's been filling up since the first lamp was lit. Whatever's in it has stopped being something that was spilled. It's had a good long time to think about being poured away.",
+    "The Long Audience: The Cloakroom": "Every one of the kings brought his own country's weather with him. It was the first thing that they were asked for at the door. It's all been hung up on a numbered hook, and it's been brushed on Sundays, and it's been eight hundred years. Nobody's ever come back with a stub. Some of it's got restless, and there's one at the end that's never been anything but a sunset.",
     "The First Hook: The Barb": "It's as far in as it ever got. They've hung a wreath on the top end of the chain every year, on the day that it was thrown. Nobody's ever been down to look at this end. It's still pulling.",
 }
 
