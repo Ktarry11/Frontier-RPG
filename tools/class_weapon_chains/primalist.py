@@ -63,7 +63,7 @@ QUESTS = [
          "It just came apart. It was so tired. And all those stones rolled down, and they stopped in a ring around her, and it was only gravel, except that it was humming. All eleven notes.\n\nAnd then the mesas answered. I've been listening to those rocks for fifty years, and I'd never heard one peep out of them. The big one went first. It was so low that my teeth hurt.\n\nIt's sixty-two now. I've painted it on the board.\n\nDobbin won't go home. He's planting things on her, and she likes it, because it tickles. And you'd better keep Terrakhan. She'll break the ground for you, or grow it, or be it, or run across it. She says that you've got good feet."),
 ]
 DROPS = {
-    "The Mountain's Heart": ("clwq_heartstone", "Slow Heartstone", "It beats about once an hour. It's worth waiting for.", 1.0, "cb_gray_stone"),
+    "The Mountain's Heart": ("clwq_heartstone", "Slow Heartstone", "It beats about once an hour. It's worth waiting for.", 1.0, "qi_heart_stone"),
     "The Choir of Elders": ("clwq_elders_footing", "The Elders' Footing", "There are nine pairs of hoofprints worn into it.", 1.0, "cb_brass_fitting"),
 }
 CREATURES = {

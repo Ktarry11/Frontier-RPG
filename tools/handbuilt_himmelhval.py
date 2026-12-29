@@ -229,7 +229,7 @@ P_HALLS = dict(
     packs=[(60, [(100, 18, "Wound Lamprey"), (96, 21, "Wound Lamprey"), (104, 21, "Wound Lamprey")]),
            (60, [(60, 64, "Broken Link"), (56, 60, "Broken Link"), (64, 68, "Broken Link"), (58, 69, "Wound Lamprey")]),
            (60, [(140, 64, "Red Droplet"), (136, 60, "Red Droplet"), (144, 60, "Red Droplet"), (140, 69, "Red Droplet")]),
-           (60, [(50, 138, "Red Current"), (46, 134, "Broken Link"), (54, 134, "Broken Link"), (52, 143, "Broken Link")]),
+           (60, [(50, 138, "Red Current"), (46, 134, "Broken Link"), (54, 134, "Wound Lamprey"), (52, 143, "Broken Link")]),
            (60, [(150, 138, "Red Current"), (146, 134, "Red Droplet"), (154, 134, "Red Droplet"), (150, 143, "Wound Lamprey")]),
            (60, [(100, 170, "Red Current"), (95, 167, "Wound Lamprey"), (105, 167, "Wound Lamprey"), (100, 176, "Red Droplet"), (104, 174, "Red Droplet")])],
     edge=[("na_pod_cluster", 4), ("ab_tube_worms", 5), ("na_closed_pod", 4), ("ab_glow_anemones", 4)], bits=[],

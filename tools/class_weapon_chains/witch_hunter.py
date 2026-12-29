@@ -64,7 +64,7 @@ QUESTS = [
 ]
 DROPS = {
     "High General Abbendis": ("clwq_hexenbane_cold", "Hexenbane, Painted Red", "It's a good deal colder on the side that she stood on.", 1.0, "cb_plank"),
-    "Shadow of Tethys": ("clwq_true_ink", "Ink That Can't Lie", "You try to write that you weren't frightened. It won't come out.", 1.0, "cb_brine"),
+    "Shadow of Tethys": ("clwq_true_ink", "Ink That Can't Lie", "You try to write that you weren't frightened. It won't come out.", 1.0, "cb_vial_dust"),
 }
 CREATURES = {
     "Mother Ottilie, Nobody's Aunt": ("humanoid_caster", 61, 2.2, "hb_pyre_abbess", "boss", "shadow", ["Boiled Sweet", "Signs Your Papers", "Breathes In a Candle"], "Nobody in the Mirror"),

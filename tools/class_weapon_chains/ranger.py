@@ -59,8 +59,8 @@ QUESTS = [
          "He read it out loud. He's seventy, and he stood on that bridge in the wind and he read it. It wasn't very long. \"Dear Toby, it's washing day. The cat's had her kittens in your good hat. Come home when you can, or don't, if it's nice there.\"\n\nHe laughed until he couldn't stand up.\n\nSylva had her back against the rail. She'd got her eyes shut, and I thought, oh no. And she said, \"I'll need a signature.\"\n\nShe's at Joss's. He's burned the chicken. I've taken the sign down, and I've given it a coat of paint, and I've put it back up again. There are a hundred thousand more of them lying all over that bridge, you see, and somebody's got to sort them.\n\nShe says that the bow's yours. It'll go a long way, or it'll go fast, and there's a knife in the grip for the short cut. You know what it means, so don't be."),
 ]
 DROPS = {
-    "Resin-Mother Vex'ith": ("clwq_queen_silk", "A Hundred Yards of Silk", "It hums if you hold it tight. It's one note, and it's a good one.", 1.0, "cb_linen_thread"),
-    "Overseer Sannoreth": ("clwq_overseers_lens", "The Overseer's Glass", "Everybody that you look at through it has got a neat little label.", 1.0, "cb_gem_chip"),
+    "Resin-Mother Vex'ith": ("clwq_queen_silk", "A Hundred Yards of Silk", "It hums if you hold it tight. It's one note, and it's a good one.", 1.0, "cb_silk_spool"),
+    "Overseer Sannoreth": ("clwq_overseers_lens", "The Overseer's Glass", "Everybody that you look at through it has got a neat little label.", 1.0, "cb_vent_glass"),
 }
 CREATURES = {
     "The Dead Letter": ("elemental_caster", 61, 2.4, "dw_book_flock", "boss", "shadow", ["Paper Cuts by the Hundred", "Not Known Here", "Reads You Aloud"], "Goes Through Everybody Like a Gale"),

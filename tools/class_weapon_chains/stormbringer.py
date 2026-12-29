@@ -59,7 +59,7 @@ QUESTS = [
          "Shh, you'll wake him.\n\nHe's on the range. No, he's not big at all, he's about the same as he was that first night. He came down the sky with his tail between his legs, and he got smaller and smaller, and he put his head right into my hand, and he was shaking. He hasn't stopped purring since. All my plates have come off the shelf.\n\nThe gentleman let the rest of them go, off those rods. There are four hundred of them. I said that they couldn't all come here. But there's a barn.\n\nPuddle wants to go out with you, sometimes, in the staff. He likes you. He'll fetch the wind, or the lightning, or he'll just rain on somebody for a week. But you bring him home before it gets dark, and there'll be a saucer for him, and a cup of tea for you."),
 ]
 DROPS = {
-    "Exarch Lucan Thessaly": ("clwq_blue_saucer", "Blue Saucer, With a Chip", "There's a label tied to it that says EXHIBIT NINE.", 1.0, "cb_blue_vial"),
+    "Exarch Lucan Thessaly": ("clwq_blue_saucer", "Blue Saucer, With a Chip", "There's a label tied to it that says EXHIBIT NINE.", 1.0, "cb_highborne_silver"),
     "The Hinge": ("clwq_still_pin", "The Pin That Doesn't Turn", "Everything else does, a little, when you're holding it.", 1.0, "cb_brass_fitting"),
 }
 CREATURES = {

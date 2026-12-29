@@ -122,7 +122,7 @@ LORE = {
                                  "they'd come to help, and they had iron in their hands, and she's never got over it.",
     "Vargrind, the Iron Warden": "The kings didn't trust a door that could make up its own mind. So they built one that couldn't, and they put it right behind hers. It's a lock, and a furnace, and a set of jaws, and it's got one order. The fire "
                                  "in it was lit in the first year, and nobody's let it out since.",
-    "The Heart of Himmelhval": "It's as big as a church. There are four bands of black iron round it, made to fit when she was half the size, and smiths to hammer them tight, and a drum to tell it when. It's never once been asked. It "
+    "The Heart of Himmelhval": "It's as big as a church. There are four bands of black iron round it, made to fit when she was half the size, and smiths to hammer them tight, and a drum to tell it when. Nobody's ever asked it. It "
                                "goes about once a minute, if you leave it be.",
     # ------------------------------------------------------------------ the leviathans
     "The Seven Leviathans": "There are seven things in the sea that are too big for a boat's crew and too old to stay dead. Kill one and it's back within the week, and "

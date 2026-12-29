@@ -59,8 +59,8 @@ QUESTS = [
          "My hole's gone! It was there when I went to bed, and now it's a temple! There's a door on it. There's a rune on the door!\n\nHakon's had letters from all over. There's a bridge in Loch Modan, and there's a hill that somebody'd been missing. And people keep writing to say that they've remembered what their gran used to call them.\n\nHe's got forty children up at Kindlewatch, and they've been singing it since the morning, with all the beats in. He's cried into his beard until it's stuck together.\n\nThe staff's yours. It'll cut a line, or it'll spell it out, or there's a blade in it for the page. And you know what your own name looks like now. It's got one more letter in it than you thought."),
 ]
 DROPS = {
-    "Azurmaw, Eldest of Mazthoril": ("clwq_dragons_claw", "Azurmaw's Writing Claw", "It's worn down on one side, the way that a pen gets.", 1.0, "cb_cured_bone"),
-    "The Mourning Mother": ("clwq_mothers_ink", "Ink From a Mother's Hand", "It's only a smear. It won't come off your fingers, and you find that you don't mind.", 1.0, "cb_brine"),
+    "Azurmaw, Eldest of Mazthoril": ("clwq_dragons_claw", "Azurmaw's Writing Claw", "It's worn down on one side, the way that a pen gets.", 1.0, "cb_jadefire_horn"),
+    "The Mourning Mother": ("clwq_mothers_ink", "Ink From a Mother's Hand", "It's only a smear. It won't come off your fingers, and you find that you don't mind.", 1.0, "cb_vial_dust"),
 }
 CREATURES = {
     "Vessarin the Editor": ("humanoid_caster", 61, 2.3, "archmage_robed", "boss", "arcane", ["A Line Straight Through You", "See Also", "A Little Soft Brush"], "Removed for Clarity"),

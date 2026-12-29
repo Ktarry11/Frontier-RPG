@@ -60,7 +60,7 @@ QUESTS = [
 ]
 DROPS = {
     "Maleki the Pallid": ("clwq_ansels_handle", "Ansel Rook's Handle", "It's ash wood. There's a small heart carved into the end, and it's been scratched out, and carved again.", 1.0, "cb_plank"),
-    "The Drowning Hand": ("clwq_kept_tears", "Tears, Finished With", "There's a thimbleful of them, and they don't weigh anything at all.", 1.0, "cb_brine"),
+    "The Drowning Hand": ("clwq_kept_tears", "Tears, Finished With", "There's a thimbleful of them, and they don't weigh anything at all.", 1.0, "cb_vial_dust"),
 }
 CREATURES = {
     "Lettice Farrow, Who Kept Them": ("demon_caster", 61, 2.3, "dh_grieving_lady", "boss", "shadow", ["Not Yet, Dear", "Smooths Your Hair Back", "The Black Scythe"], "Holds On to Everybody"),

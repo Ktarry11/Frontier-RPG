@@ -63,8 +63,8 @@ QUESTS = [
          "It's properly dark! I'd forgotten about the stars.\n\nShe came, you know, that girl. She'd been on the mainland, asleep in a barn. She'd slept for ten days. I gave her some soup, and I told her what you did. She cried a bit. She asked who was going to carry the messages now, and I said, well, nobody. They've turned back to back again, but they're holding hands. You can see it, if you know where to look. There's just that thin bright line.\n\nShe doesn't want the staff. She said it's named after her, and I ought to give it to somebody who'd make a better job of it. She's going to learn to swim.\n\nSo there you are, that's Lunareth. It's got a full side, and a dark one, and a sharp one, and there's a bit of falling sky. Come by any time. It doesn't matter what night it is."),
 ]
 DROPS = {
-    "The Moon's Dream of Itself": ("clwq_two_sided_glass", "Two-Sided Glass", "You look very tired in one side, and the other side's waving.", 1.0, "cb_gem_chip"),
-    "The Chorus of Nine": ("clwq_first_note", "The Note They Start On", "It's in a bottle. If you put your ear to it, everything goes quiet for a while.", 1.0, "cb_blue_vial"),
+    "The Moon's Dream of Itself": ("clwq_two_sided_glass", "Two-Sided Glass", "You look very tired in one side, and the other side's waving.", 1.0, "cb_vent_glass"),
+    "The Chorus of Nine": ("clwq_first_note", "The Note They Start On", "It's in a bottle. If you put your ear to it, everything goes quiet for a while.", 1.0, "cb_highborne_silver"),
 }
 CREATURES = {
     "The Bright Half": ("demon_caster", 61, 2.0, "md_boss_moondream", "boss", "holy", ["Does All the Shining", "Too Much Noon", "Never Turns Around"], "Look at Me"),

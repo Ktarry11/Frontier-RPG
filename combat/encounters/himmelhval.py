@@ -609,10 +609,10 @@ class Perlind(HvalBoss):
     MECHS = [M("blow", "Moonlight Lance", every=4, first=2, at="tank", turns=2, power=1.1, school="holy", answer="defensive cooldown"),
              M("hold", "Shield as Big as a Door", every=7, first=5, count=1, turns=1, power=0.3)]
     SHORT = {"name": "The Oath of the Door", "turns": 3, "guard": 0.99, "reward": 0.3, "open": "Lowered Shield", "job": "heal each other all the way up. She's watching how you do it"}
-    MOON, SUN, TURN, BACK, JUDGE, FULL, SHOW, RAY, YIELD = "Shield of the Moon", "Shield of the Sun", 3, 0.17, 0.62, 0.9, 0.4, 0.5, 0.12
+    MOON, SUN, TURN, BACK, JUDGE, FULL, SHOW, RAY, YIELD = "Moon Shield", "Sun Shield", 3, 0.17, 0.62, 0.9, 0.4, 0.5, 0.12
     NORMAL = {"turn": TURN, "back": BACK, "judge": JUDGE, "full": FULL, "show": SHOW, "ray": RAY, "yield": YIELD}
-    ATLAS = (("Shield of the Moon", "For {v:turn} turns, every spell cast at her comes back for {dmg:back} Arcane damage. Weapons work as usual."),
-             ("Shield of the Sun", "For {v:turn} turns, every weapon attack on her comes back for {dmg:back} Holy damage. Spells work as usual. She changes from one shield to the other all through the fight."),
+    ATLAS = (("Moon Shield", "For {v:turn} turns, every spell cast at her comes back for {dmg:back} Arcane damage. Weapons work as usual."),
+             ("Sun Shield", "For {v:turn} turns, every weapon attack on her comes back for {dmg:back} Holy damage. Spells work as usual. She changes from one shield to the other all through the fight."),
              ("Judgment", "Every 5 turns she judges whoever's done the most damage to her: {dmg:judge} Holy damage 2 turns later, halved if they're braced or shielded. Below 40% health she judges 2 people."),
              ("The Oath of the Door", "At 70% health she deals {dmg:show} Holy damage to everyone. Then, for up to 3 turns, she takes 99% less damage and waits. Get everybody over {pct:full} health and she lowers her shield, and takes 30% more damage for 2 turns. If you can't, a "
                                       "ray of light deals {dmg:ray} Holy damage to everyone."),
@@ -797,7 +797,7 @@ class Heart(HvalBoss):
     """Bound, then awake. It beats every third turn and the whole fight's built round that. You're breaking the iron, not her."""
     OPEN = "It's as big as a church, and it's lit from inside. There are four black iron bands round it, and four smiths with hammers, and one of them lifts his. The Heart beats."
     PHASES = ()
-    MECHS = [M("doom", "Thunder in the Blood", every=7, first=4, at="other", turns=3, power=0.75, spill=0.4, dispel="magic", school="nature")]
+    MECHS = [M("doom", "Thunder in the Blood", every=7, first=4, at="other", turns=3, power=0.6, spill=0.4, dispel="magic", school="nature")]
     BOUND, AWAKE = "The Heart, Bound", "The Heart, Awake"
     BANDS, BAND, GUARD, BEAT, GAP, SMITH, MENDS, SURGE, JUMP, WAKE_AT, WAKE, STORM, RACE_AT, RACE, FASTER, QUIET, HUSH = \
         4, 0.055, 0.16, 0.36, 3, 0.03, 0.012, 0.42, 0.24, 0.55, 0.45, 0.05, 0.2, 0.17, 0.02, 0.35, 2
