@@ -16,7 +16,7 @@ It's a cold working harbor in a fjord, with black beaches and longships. You've 
 | Bosses | Skarde Hook-Hand; the Hand on the Rope; the Bench That Kept Rowing; the Eel in the Mast-Step; Hraudung, Who Wouldn't Turn Back; on heroic, the Ebb |
 | Caves | The Salting Cellar (six rooms, all the same; the Cook Who Went for a Barrel); the Bell Pool (Mother of the Holt) |
 | Rares | 3, item level 76 |
-| Quests | 23, item level 74 and 75, and half of them have something to kill or gather in them |
+| Quests | 35 (12 more on 28 Dec, behind the first ones, with 4 to take when you arrive), item level 74 and 75, and half of them have something to kill or gather in them |
 
 **The law of guests.** If it's under your roof, you feed it. If you've fed it, you'd die for it. You weren't asked in, though, you were caught. The one way to settle it is to pull an oar out to the end of the sea and home again.
 **The small people.** Sixty-one of them have come up on a hook over the years. They live in the lee of a longship that somebody's put up for the winter. They've got curtains.

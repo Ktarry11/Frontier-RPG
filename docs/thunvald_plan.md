@@ -103,7 +103,7 @@ Kept up to date in the same commit as the work. "Built" means that its checks pa
 |---|---|---|
 | The art: 24 people, 24 animals, 12 bosses, the beast, 16 buildings, 30 things, 36 grounds | All painted and cut (27 Dec) | `docs/thunvald_art_prompts.md` |
 | The giants' height: 2.1 to 3 times yours, on the map and in a fight | Built (27 Dec; Kyle: "These guys should be bigger than us. 2-3x") | `ui/tilemap_renderer.py` KHARAD_TALL, `ui/sprite_loader.py` GIANT_TILES |
-| Skarhavn, with the Upturned Keel, the Salting Cellar and the Bell Pool | Built (27 Dec), and joined up to Aurelion and Vidmark | `docs/skarhavn_brief.md` |
+| Skarhavn, with the Upturned Keel, the Salting Cellar and the Bell Pool | Built (27 Dec); 35 quests and its king's stone (28 Dec), and joined up to Aurelion and Vidmark | `docs/skarhavn_brief.md` |
 | Vidmark, with the Hollow Reeve, Under Her Apron and the Short One's Quarry | Built (27 Dec) | `docs/vidmark_brief.md` |
 | Sunnavang, with the Tithe Barn, the Mole Run and the Turnip Cellar | Built (27 Dec) | `docs/sunnavang_brief.md` |
 | Barskog, with the Night Hall, Inside the Grandmother and the Winter Den | Built (27 Dec) | `docs/barskog_brief.md` |
@@ -127,8 +127,8 @@ Kept up to date in the same commit as the work. "Built" means that its checks pa
 | Hjarteslag, with the Drumhold, Behind the Gills and the First Hook | Built (28 Dec): 35 quests, its callboard, and its mythic wing, the Pipe Loft | `docs/hjarteslag_brief.md` |
 | Kongsfall, with the Long Audience, Under the Gold and the Cave With No Rock in It | Built (28 Dec): 35 quests, its callboard, and its mythic wing, Number Three. The raid isn't | `docs/kongsfall_brief.md` |
 | How hard the dungeons are | Built (28 Dec). They're fitted to the gear that you'd be wearing there, normal and heroic, and a boss's mechanics grow with it, so somebody who ignores them loses about four in ten on normal and half on heroic. The open country hasn't been looked at in the same way yet | `tools/fit_expansion.py`, "expansion" in `data/balance/monster_difficulty.json` |
-| 35 quests in the other fifteen countries and the capital, with a king's stone in each country | Not started | |
-| A king's stone in every other country (three are in: Sotviken's, Hjarteslag's and Kongsfall's) | Not started | |
+| 35 quests in the other fifteen countries and the capital, with a king's stone in each country | Skarhavn's done. Fourteen countries and the capital to go | |
+| A king's stone in every other country (four are in: Sotviken's, Hjarteslag's, Kongsfall's and Skarhavn's) | Not started | |
 | The three doors from the outside | All in, and locked (27 Dec) | the lock, above |
 | A cutscene for each door (Kyle: "I want cutscenes for each") | Built (27 Dec), with Kyle's twelve paintings, and a keepsake for each that plays it again | `docs/thunvald_cutscene_prompts.md` |
 | Callboards: one in every town, 255 notices, eighteen heroic dailies | Built (28 Dec) | `tools/callboard_zones_n.py` to `_r.py` |

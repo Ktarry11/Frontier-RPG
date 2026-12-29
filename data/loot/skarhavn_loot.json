@@ -85,11 +85,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "spirit": 34
+        "intellect": 15,
+        "stamina": 15
       },
       "secondary_stats": {
-        "healing_power": 47,
-        "mp5": 4
+        "healing_power": 43,
+        "crit_chance_spell": 11
       },
       "stat_template": "spi_healer",
       "item_id": "skv_thunderhoofs_shed_horn"
@@ -493,15 +494,15 @@
       "required_level": 60,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 52
+        "stamina": 57
       },
       "armor_value": 1554,
       "block_value": 181,
       "stat_template": "str_physical",
       "item_id": "skv_mast_step_wedge",
       "secondary_stats": {
-        "defense_rating": 28,
-        "dodge_rating": 17
+        "defense_rating": 31,
+        "parry_rating": 19
       }
     },
     {
@@ -717,15 +718,15 @@
       "required_level": 60,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 57
+        "stamina": 52
       },
       "armor_value": 1554,
       "block_value": 181,
       "stat_template": "str_physical",
       "item_id": "skv_lid_of_the_great_barrel",
       "secondary_stats": {
-        "defense_rating": 31,
-        "parry_rating": 19
+        "defense_rating": 28,
+        "dodge_rating": 17
       }
     },
     {
