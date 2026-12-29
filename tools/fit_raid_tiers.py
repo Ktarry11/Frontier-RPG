@@ -34,12 +34,20 @@ import fit_raids as F  # noqa: E402
 OUT = ROOT / "data/raids/tiers.json"
 #: difficulty -> (the gear its party comes in, the points in stars that they've spent)
 PARTY = {"normal": (69, 0), "uncharted": (75, 25), "untamed": (78, 44), "unbound": (81, 66)}
+#: tier 2 (docs/himmelhval_raid.md): each difficulty's met in what the one below it drops, and the stars are only creeping up by then
+PARTY2 = {"normal": (85, 66), "uncharted": (86, 72), "untamed": (89, 78), "unbound": (92, 84)}
+
+
+def party(tier, name=None, raid=None):
+    """(gear, points in the stars) of the group that a boss, or a raid, is fitted to on this difficulty."""
+    two = raid in F.STARS or F.GOALS.get(name, (0,))[0] >= 85
+    return (PARTY2 if two else PARTY)[tier]
 
 
 def gear(name, tier):
     """The gear they've got by the time they stand in front of this one: a raid's last bosses are met in some of what the raid drops, as Normal's are."""
-    cap = PARTY[tier][0]
-    return cap + 3 if F.GOALS.get(name, (69,))[0] >= 75 else cap
+    cap = party(tier, name)[0]
+    return cap + 3 if 75 <= F.GOALS.get(name, (69,))[0] < 85 else cap
 
 
 class Rig(F.Rig):
@@ -121,7 +129,7 @@ def goal_of(raid, bosses, i, names, tier):
 
 
 def fit(rig, zone, names, want, goal, tier, fights, guess):
-    cap, rig.stars = gear(names[0], tier), PARTY[tier][1]
+    cap, rig.stars = gear(names[0], tier), party(tier, names[0])[1]
     row = table().setdefault(tier, {}).setdefault("bosses", {})[names[0]] = dict(guess)
     keep = row["hits"]
     row["hits"] = row["kit"] = max(0.6, keep * 0.6)
@@ -153,7 +161,7 @@ def fit(rig, zone, names, want, goal, tier, fights, guess):
 
 
 def fit_trash(rig, raid, zone, tier, per):
-    cap, rig.stars = PARTY[tier]
+    cap, rig.stars = party(tier, raid=raid)
     groups = F.packs(raid)
     random.Random(7).shuffle(groups)
     groups = groups[:9]
@@ -227,7 +235,7 @@ def main():
                     continue
                 if a.report:
                     cells = []
-                    cap, stars = gear(names[0], tier), PARTY[tier][1]
+                    cap, stars = gear(names[0], tier), party(tier, names[0])[1]
                     for policy, c, s in (("careless", cap, stars), ("smart", cap, stars), ("smart", cap + 3, stars), ("smart", cap, 0)):
                         rig.stars = s
                         w, d, t = rig.many(zone, names, c, a.fights, policy, 50, tier)

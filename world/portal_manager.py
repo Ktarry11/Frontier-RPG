@@ -270,9 +270,9 @@ class PortalManager:
             },
             "The Fallen Bluff: The Black Sun": {(70, 139): ("The Fallen Bluff: The High Rise", 80, 6)},
             # HIMMELHVAL (tools/handbuilt_himmelhval.py), the first T2 raid: up the ladder in Hjarteslag, and then down, and down (raids.json "doors")
-            "Hjarteslag": {(188, 146): ("Himmelhval", 44, 137)},
-            "Himmelhval": {(44, 145): ("Hjarteslag", 188, 150), (166, 145): ("Himmelhval: The Cutting Floor", 90, 6)},
-            "Himmelhval: The Cutting Floor": {(90, 0): ("Himmelhval", 166, 137), (90, 189): ("Himmelhval: The Red Halls", 100, 6)},
+            "Hjarteslag": {(188, 146): ("Himmelhval", 44, 113)},
+            "Himmelhval": {(44, 121): ("Hjarteslag", 188, 150), (166, 121): ("Himmelhval: The Cutting Floor", 90, 6)},
+            "Himmelhval: The Cutting Floor": {(90, 0): ("Himmelhval", 166, 113), (90, 189): ("Himmelhval: The Red Halls", 100, 6)},
             "Himmelhval: The Red Halls": {(100, 0): ("Himmelhval: The Cutting Floor", 90, 181), (100, 203): ("Himmelhval: The Heart", 95, 6)},
             "Himmelhval: The Heart": {(95, 0): ("Himmelhval: The Red Halls", 100, 195)},
             # WESTERN MULGORE (Mulgore Act 6, tools/handbuilt_mulgore_west.py) and the Venture Co. Mine under it

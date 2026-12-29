@@ -380,7 +380,7 @@ PAIRS = {
     # the Aetherian skyship berth on the Undercity's zeppelin tower: a gangway, not Aurelion's ceremonial gate
     ("Undercity Zeppelin Tower", "Aurelion"): "ent_dock_ae_gangway",
     # Himmelhval (tools/handbuilt_himmelhval.py)
-    ("Himmelhval", "Hjarteslag"): "ent_exit_gangplank",
+    ("Himmelhval", "Hjarteslag"): "ent_hv_ladder",
     ("Himmelhval", "Himmelhval: The Cutting Floor"): "ent_exit_ship_hatch",
     ("Himmelhval: The Cutting Floor", "Himmelhval"): "ent_exit_mine_adit",
     ("Himmelhval: The Cutting Floor", "Himmelhval: The Red Halls"): "ent_hv_wound",

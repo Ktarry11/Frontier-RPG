@@ -221,19 +221,27 @@ def fit(rig, zone, names, want, fights):
         _w, _d, acts = rig.many(zone, names, cap, 3)
         row["health"] = max(0.5, min(90.0, row["health"] * min(2.5, max(0.4, goal / max(1.0, acts)))))
     # 2. damage: bracket it, then read the answer off a curve through every point (one lucky batch of fights doesn't pick)
-    seen = []
-    for _step in range(6):
-        x = (lo * hi) ** 0.5
-        row["hits"], row["kit"] = split(x, top)
-        w, d, acts = rig.many(zone, names, cap, fights, start=10)
-        seen.append((x, w))
-        print(f"   {name}: health x{row['health']:.2f} damage x{x:.2f}: wins {w:.0%}, {d:.1f} dead, {acts:.0f} actions", flush=True)
-        if w > want:
-            lo = x if lo < x else lo
-            hi = max(hi, x * 1.05)
-        else:
-            hi = x
-    row["hits"], row["kit"] = split(min(14.0 if cap >= 85 else 4.4, curve(seen, want)), top)
+    top_lo, top_hi = lo, hi
+    for again in range(2 if cap >= 85 else 1):
+        if again:                                          # tier 2 hits hard enough that a party spends turns on staying up: take that back off its health, and go round once more
+            acts = rig.many(zone, names, cap, fights, start=40)[2]
+            if acts < goal * 1.12:
+                break
+            row["health"] *= max(0.6, goal / acts)
+            lo, hi = max(top_lo, row["kit"] * 0.6), min(top_hi, row["kit"] * 2.2)
+        seen = []
+        for _step in range(4 if again else 6):
+            x = (lo * hi) ** 0.5
+            row["hits"], row["kit"] = split(x, top)
+            w, d, acts = rig.many(zone, names, cap, fights, start=10)
+            seen.append((x, w))
+            print(f"   {name}: health x{row['health']:.2f} damage x{x:.2f}: wins {w:.0%}, {d:.1f} dead, {acts:.0f} actions", flush=True)
+            if w > want:
+                lo = x if lo < x else lo
+                hi = max(hi, x * 1.05)
+            else:
+                hi = x
+        row["hits"], row["kit"] = split(min(14.0 if cap >= 85 else 4.4, curve(seen, want)), top)
     return row
 
 

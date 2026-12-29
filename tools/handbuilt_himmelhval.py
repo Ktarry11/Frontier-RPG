@@ -9,8 +9,8 @@ Four maps, and you only ever go down. What you'd tell a friend about each:
   THE HEART           there's a door that she grew herself, and a lock that the giants put on it afterward, and then there's the heart.
 
 HARD CONTRACTS (world/portal_manager.py, data/raids/raids.json "doors")
-  Hjarteslag, beside the seal in the Red Cut (188, 146) <-> the Night Watch's gangway (44, 145), arrive (44, 139)
-  the Night Watch's hoist (166, 145) <-> the Cutting Floor (90, 0), arrive (90, 6) or back at (166, 139)
+  Hjarteslag, beside the seal in the Red Cut (188, 146) <-> the Night Watch's gangway (44, 121), arrive (44, 115)
+  the Night Watch's hoist (166, 121) <-> the Cutting Floor (90, 0), arrive (90, 6) or back at (166, 115)
   the Cutting Floor's bottom (90, 189) <-> the Red Halls (100, 0), arrive (100, 6) or back at (90, 183)
   the Red Halls' end (100, 203) <-> the Heart (95, 0), arrive (95, 6) or back at (100, 197)
 THE BUILDING is tools/cave_kit.py.
@@ -34,6 +34,17 @@ DESC = {
     HALLS: "It's round, and it's red, and it's as high as a church. The floor lifts under your boots, and it holds, and it goes down again. You wait for it to stop doing that.",
     HEART: "It isn't red in here. It's all pearl, and it's quiet, and there's gold light coming under the door at the end. There's a sound, too. You've been hearing it for so long that you'd stopped noticing.",
 }
+
+
+def _round(bx, by, rx, ry, things, gaps=()):
+    """What's stood round a boss, in a loose ring, with a way left through it at each of the gaps (degrees, clockwise from the top). It leaves the top clear for the landmark."""
+    out, n = [], len(things)
+    free = [a for a in range(32, 330, 4) if all(abs((a - g + 180) % 360 - 180) > 24 for g in gaps)]
+    for i, (name, h) in enumerate(things):
+        a = math.radians(free[int((i + .5) * len(free) / n)])
+        k = 1 + .10 * ((i * 7) % 3 - 1)
+        out.append((name, int(round(bx + rx * k * math.sin(a))), int(round(by - ry * k * math.cos(a))), h, P))
+    return out
 
 
 def _limb(*pts):
@@ -103,45 +114,50 @@ def _rings(cx, cy, a, b, step, n, thick=.7):
 
 # ------------------------------------------------------------------------------------------------- the Night Watch
 #: the hull, bow to the west
-_HULL = [(8, 72), (20, 58), (38, 46), (62, 39), (96, 36), (134, 36), (166, 39), (190, 45), (194, 72), (190, 99), (166, 105), (134, 108), (96, 108), (62, 105), (38, 98), (20, 86)]
-_in = lambda k: [(100 + (x - 100) * k, 72 + (y - 72) * k) for x, y in _HULL]
-_LINES = [(24, 88, 2, 128), (54, 100, 30, 149), (84, 106, 72, 149), (112, 106, 118, 149), (138, 106, 146, 149), (184, 96, 205, 132), (30, 54, 8, 20), (70, 40, 56, 0), (110, 38, 112, 0), (150, 38, 166, 0), (186, 50, 205, 22)]
+CY = 60
+_HULL = [(x, CY + (y - 72) * .66) for x, y in ((8, 72), (20, 58), (38, 46), (62, 39), (96, 36), (134, 36), (166, 39), (190, 45), (194, 72), (190, 99), (166, 105), (134, 108), (96, 108), (62, 105), (38, 98), (20, 86))]
+_in = lambda k, up=1.0: [(100 + (x - 100) * k, CY + (y - CY) * k * up) for x, y in _HULL]
+#: the harpoons' lines: where each leaves the rail, and where it goes
+_LINES = [(24, 71, 2, 104), (66, 81, 58, 121), (90, 83, 88, 121), (118, 83, 122, 121), (144, 83, 150, 121), (186, 76, 205, 108), (30, 48, 8, 14), (70, 39, 56, 0), (110, 37, 112, 0), (150, 37, 166, 0), (186, 45, 205, 18)]
 P_SHIP = dict(
-    region=REGION, slug="hval_ship", baked=HV + "ship", seed=2901, size=(206, 146), door=(44, 145), start=(44, 139), more_doors=[(166, 145)], desc=DESC[SHIP],
+    region=REGION, slug="hval_ship", baked=HV + "ship", seed=2901, size=(206, 122), door=(44, 121), start=(44, 115), more_doors=[(166, 121)], desc=DESC[SHIP],
     rooms={
-        "_under_a_sky": room(rect(0, 0, 205, 145), "sky", "wall", []),
+        "_under_a_sky": room(rect(0, 0, 205, 121), "sky", "wall", []),
         # her back, a long way down, and where the harpoons went in
-        "_under_c_shade": room(poly((-4, 126), (40, 117), (100, 113), (160, 117), (210, 128), (210, 150), (-4, 150)), "hideshade", "wall", []),
-        "_under_d_back": room(poly((-4, 133), (40, 123), (100, 119), (160, 123), (210, 134), (210, 150), (-4, 150)), "hide", "wall", []),
-        "_under_e_hull": room(poly(*_in(1.05)), "hull", "wall", []),
-        "The Gangway": room(rect(37, 124, 51, 142), "planks", "wall"),
+        "_under_c_shade": room(poly((-4, 102), (40, 93), (100, 89), (160, 93), (210, 104), (210, 126), (-4, 126)), "hideshade", "wall", []),
+        "_under_d_back": room(poly((-4, 109), (40, 99), (100, 95), (160, 99), (210, 110), (210, 126), (-4, 126)), "hide", "wall", []),
+        "_under_e_hull": room(poly(*_in(1.04, 1.06)), "hull", "wall", []),
+        "The Gangway": room(rect(38, 100, 50, 118), "planks", "wall"),
         "The Night Watch": room(poly(*_HULL), "deck", "wall"),
-        "_waist": room(poly((50, 48), (134, 44), (134, 100), (50, 96)), "boards", "wall", []),
-        "_fore": room(poly((14, 72), (26, 59), (42, 50), (42, 94), (26, 85)), "boards", "wall", []),
-        "_quarter": room(poly((142, 45), (184, 50), (187, 72), (184, 94), (142, 99)), "boards", "wall", []),
-        "_hatch1": room(rect(66, 66, 76, 77), "hold", "wall", []), "_hatch2": room(rect(108, 66, 118, 77), "hold", "wall", []),
-        "The Hoist": room(rect(158, 122, 174, 142), "planks", "wall"),
+        "_waist": room(poly((50, 45), (134, 42), (134, 78), (50, 75)), "boards", "wall", []),
+        "_fore": room(poly((15, 60), (27, 51), (42, 46), (42, 74), (27, 69)), "boards", "wall", []),
+        "_quarter": room(poly((142, 43), (184, 46), (187, 60), (184, 74), (142, 77)), "boards", "wall", []),
+        "_hatch1": room(rect(68, 56, 78, 64), "hold", "wall", []), "_hatch2": room(rect(108, 56, 118, 64), "hold", "wall", []),
+        "The Hoist": room(rect(159, 98, 173, 118), "planks", "wall"),
     },
-    links=[([(44, 139), (44, 145)], 9, "planks"), ([(44, 130), (48, 92)], 9, "planks"), ([(166, 96), (166, 130)], 11, "planks"), ([(166, 134), (166, 145)], 9, "planks")],
+    links=[([(44, 115), (44, 121)], 9, "planks"), ([(44, 106), (46, 74)], 9, "planks"), ([(166, 76), (166, 106)], 11, "planks"), ([(166, 110), (166, 121)], 9, "planks")],
     floors={"sky": (TH + "dusk_sky", 1.0), "cloud": (TH + "dusk_cloud", 1.0), "hideshade": (TH + "marble_sand", .42), "hide": (TH + "marble_sand", .74), "hull": (TH + "tarred_planks", .34), "deck": ("round_road/ground/rr_floorboards", .92),
-            "boards": ("sky/ground/sk_deck_pale", .82), "hold": (TH + "basalt", .16), "planks": ("sky/ground/sk_deck_planks", .62), "rope": (TH + "rutted_path", .92), "scar": (TH + "red_clay", .92), "yard": ("sky/ground/sk_deck_planks", .74), "sail": (TH + "marble_sand", .98)},
+            "boards": ("sky/ground/sk_deck_pale", .82), "hold": (TH + "basalt", .16), "planks": ("sky/ground/sk_deck_planks", .62), "rope": (TH + "rutted_path", .92), "scar": (TH + "red_clay", .92), "yard": ("sky/ground/sk_deck_planks", .74)},
     walls={"wall": (TH + "tarred_planks", .40)}, solid_floors=("sky", "hideshade", "hide", "hull", "hold"),
-    floor_shapes={**{f"line{i}": ("rope", _line(*q, .75)) for i, q in enumerate(_LINES)}, "wounds": ("scar", _many(*[_oval(x1 + (x0 - x1) * .22, y1 + (y0 - y1) * .22, 3.4, 2.2) for x0, y0, x1, y1 in _LINES[1:5]])),
-                  "rail": ("yard", _many(_edges(_HULL, .8), _line(46, 48, 46, 96, .6), _line(138, 40, 138, 104, .6), _edges([(65, 65), (77, 65), (77, 78), (65, 78)], .5), _edges([(107, 65), (119, 65), (119, 78), (107, 78)], .5))),
-                  **contours("sky", [(34, 24, 34, 11), (150, 14, 46, 9), (4, 96, 12, 20), (200, 112, 16, 12)], [("cloud", 1.0)], .22, 4, jag=.2),
-                  "round": ("yard", _rings(162, 72, 15, 13, 5, 2, .8))},
-    glows=[("boards", (255, 180, 90), 5.0, .06)], bosses=[(162, 72, "Hrafnir Ironhook")], final="Hrafnir Ironhook", chests=[(16, 72)],
-    packs=[(60, [(52, 86, "Ironhook Harpooner"), (56, 82, "Loose Hook"), (56, 90, "Loose Hook"), (60, 86, "Carrion Gull")]),
-           (60, [(30, 72, "Ironhook Winchman"), (27, 68, "Ironhook Harpooner"), (27, 76, "Ironhook Harpooner")]),
-           (60, [(70, 54, "Loose Hook"), (74, 51, "Loose Hook"), (74, 57, "Loose Hook"), (66, 57, "Loose Hook")]),
-           (60, [(92, 72, "Ironhook Winchman"), (89, 67, "Carrion Gull"), (89, 77, "Carrion Gull"), (96, 72, "Ironhook Harpooner")]),
-           (60, [(124, 88, "Ironhook Harpooner"), (120, 91, "Ironhook Harpooner"), (128, 91, "Loose Hook"), (124, 93, "Carrion Gull")]),
-           (60, [(126, 55, "Ironhook Winchman"), (122, 52, "Loose Hook"), (130, 52, "Loose Hook"), (126, 59, "Ironhook Harpooner")])],
+    floor_shapes={**contours("sky", [(34, 18, 34, 9), (150, 10, 46, 8), (4, 74, 12, 16), (200, 92, 14, 9)], [("cloud", 1.0)], .22, 4, jag=.2), **{f"line{i}": ("rope", _line(*q, .75)) for i, q in enumerate(_LINES)},
+                  "wounds": ("scar", _many(*[_oval(x1 + (x0 - x1) * .18, y1 + (y0 - y1) * .18, 3.0, 2.0) for x0, y0, x1, y1 in _LINES[1:5]])),
+                  "rail": ("yard", _many(_edges(_HULL, .8), _line(46, 44, 46, 76, .6), _line(138, 38, 138, 82, .6), _edges([(67, 55), (79, 55), (79, 65), (67, 65)], .5), _edges([(107, 55), (119, 55), (119, 65), (107, 65)], .5))),
+                  "round": ("yard", _rings(162, 61, 14, 10.4, 5, 2, .7))},
+    glows=[("boards", (255, 180, 90), 5.0, .06)], bosses=[(162, 61, "Hrafnir Ironhook")], final="Hrafnir Ironhook", chests=[(17, 60)],
+    packs=[(60, [(50, 70, "Ironhook Harpooner"), (54, 67, "Loose Hook"), (54, 73, "Loose Hook"), (58, 70, "Carrion Gull")]),
+           (60, [(30, 60, "Ironhook Winchman"), (27, 57, "Ironhook Harpooner"), (27, 63, "Ironhook Harpooner")]),
+           (60, [(62, 50, "Loose Hook"), (66, 48, "Loose Hook"), (66, 53, "Loose Hook"), (58, 52, "Loose Hook")]),
+           (60, [(94, 62, "Ironhook Winchman"), (91, 58, "Carrion Gull"), (91, 66, "Carrion Gull"), (98, 62, "Ironhook Harpooner")]),
+           (60, [(124, 72, "Ironhook Harpooner"), (120, 74, "Ironhook Harpooner"), (128, 74, "Loose Hook"), (124, 69, "Carrion Gull")]),
+           (60, [(127, 49, "Ironhook Winchman"), (123, 47, "Loose Hook"), (131, 47, "Loose Hook"), (127, 53, "Ironhook Harpooner")])],
     edge=[("bs_cargo_net", 4), ("bs_rope_coil", 3), ("bs_barrel_cluster", 4), ("bs_crate_stack", 4), ("bs_sail_bundle", 3)], bits=[],
-    dressing=[("hv_mainmast", 162, 60, 19, P), ("hv_mainmast", 92, 60, 19, P), ("hv_mainmast", 36, 62, 15, P), ("th_winch_house", 60, 47, 8, P), ("th_winch_house", 112, 45, 8, P), ("na_cable_winch", 74, 102, 5, P), ("na_cable_winch", 104, 104, 5, P), ("na_cable_winch", 138, 104, 5, P),
-              ("hv_harpoon_gun", 56, 102, 6, P), ("hv_harpoon_gun", 88, 106, 6, P), ("hv_harpoon_gun", 120, 106, 6, P), ("hv_harpoon_gun", 178, 100, 6, P), ("hv_harpoon_gun", 82, 42, 6, P), ("hv_harpoon_gun", 134, 41, 6, P), ("sot_hook_rack", 98, 43, 6, P), ("sot_hook_rack", 176, 52, 6, P),
-              ("bs_lamp_post", 146, 58, 7, P), ("bs_lamp_post", 146, 94, 7, P), ("bs_lamp_post", 182, 62, 7, P), ("bs_lamp_post", 182, 90, 7, P), ("bs_lamp_post", 48, 60, 7, P), ("bs_lamp_post", 80, 90, 7, P), ("bs_lamp_post", 102, 54, 7, P), ("bs_ships_bell", 188, 74, 6, P), ("th_great_anchor", 24, 62, 8, P), ("th_great_anchor", 25, 86, 8, P),
-              ("th_red_jars", 114, 84, 5, P), ("th_red_jars", 72, 86, 5, P), ("sn_pulley_hoist", 156, 124, 9, P), ("sn_pulley_hoist", 177, 126, 9, P), ("cs_chain_anchor", 34, 128, 7, P), ("cs_chain_anchor", 55, 128, 7, P)])
+    dressing=[("hv_mainmast", 162, 56, 17, P), ("hv_mainmast", 93, 55, 17, P), ("hv_mainmast", 35, 54, 14, P),
+              *_round(162, 62, 12.5, 8.6, [("bs_lamp_post", 7), ("bs_barrel_cluster", 4), ("sot_hook_rack", 5), ("bs_rope_coil", 3), ("na_cable_winch", 4), ("bs_crate_stack", 4), ("bs_sail_bundle", 3), ("bs_lamp_post", 7)], (180, 270)),
+              ("th_winch_house", 60, 45, 7, P), ("th_winch_house", 112, 42, 7, P), ("na_cable_winch", 74, 77, 5, P), ("na_cable_winch", 104, 79, 5, P), ("na_cable_winch", 136, 78, 5, P),
+              ("hv_harpoon_gun", 62, 78, 5, P), ("hv_harpoon_gun", 88, 80, 5, P), ("hv_harpoon_gun", 120, 80, 5, P), ("hv_harpoon_gun", 182, 73, 5, P), ("hv_harpoon_gun", 82, 43, 5, P), ("hv_harpoon_gun", 132, 42, 5, P), ("sot_hook_rack", 100, 44, 5, P),
+              ("bs_lamp_post", 50, 56, 7, P), ("bs_lamp_post", 82, 70, 7, P), ("bs_lamp_post", 104, 54, 7, P), ("bs_lamp_post", 122, 62, 7, P), ("bs_ships_bell", 188, 62, 5, P), ("th_great_anchor", 24, 54, 7, P), ("th_great_anchor", 25, 70, 7, P),
+              ("bs_cargo_net", 72, 70, 4, P), ("bs_powder_barrels", 84, 56, 4, P), ("bs_crate_stack", 103, 68, 4, P), ("bs_rope_coil", 111, 52, 3, P), ("bs_sail_bundle", 66, 62, 3, P), ("bs_barrel_cluster", 121, 58, 4, P),
+              ("th_red_jars", 114, 70, 4, P), ("th_red_jars", 78, 50, 4, P), ("sn_pulley_hoist", 157, 101, 8, False), ("sn_pulley_hoist", 176, 101, 8, False), ("cs_chain_anchor", 36, 104, 6, False), ("cs_chain_anchor", 53, 104, 6, False)])
 
 # ------------------------------------------------------------------------------------------------- the Cutting Floor
 _PIT = [(90, 14), (124, 16), (152, 26), (168, 48), (172, 84), (166, 122), (150, 152), (124, 170), (90, 176), (56, 170), (30, 152), (14, 122), (8, 84), (12, 48), (28, 26), (56, 16)]
@@ -162,7 +178,7 @@ P_FLOOR = dict(
     },
     links=[([(90, 6), (90, 0)], 9, "planks"), ([(90, 18), (90, 80)], 11, "boards"), ([(70, 20), (36, 42), (20, 84)], 9, "boards"), ([(110, 20), (144, 42), (160, 84)], 9, "boards"), ([(20, 98), (66, 101)], 9, "boards"), ([(160, 98), (114, 101)], 9, "boards"), ([(90, 122), (90, 160)], 11, "boards"),
            ([(90, 164), (90, 189)], 9, "deep")],
-    floors={"hide": (TH + "marble_sand", .58), "iron": (TH + "iron_plates", .74), "clay1": (TH + "marble_sand", .82), "clay2": (TH + "red_clay", .80), "clay3": (G + "na_pit_membrane", .74), "red": (G + "na_blood_shallow", .92), "deep": (G + "mu_thread_mesh", .66),
+    floors={"hide": (TH + "marble_sand", .58), "iron": (TH + "iron_plates", .74), "clay1": (TH + "marble_sand", .82), "clay2": (TH + "red_clay", .80), "clay3": (G + "na_pit_membrane", .74), "red": (G + "na_blood_shallow", .92), "deep": (FG + "mu_thread_mesh", .66),
             "planks": ("round_road/ground/rr_floorboards", .92), "boards": ("sky/ground/sk_deck_planks", .66), "lip": (TH + "iron_plates", .84), "stain": (G + "na_blood_deep", 1.0), "nail": (TH + "iron_plates", .62)},
     walls={"wall": (TH + "marble_sand", .40)}, solid_floors=("hide", "iron", "red"),
     floor_shapes={"lip1": ("nail", _edges(_step(.80, 2), 1.0)), "lip2": ("lip", _edges(_step(.60, 4), 1.1)), "ring": ("nail", _many(_rings(90, 101, 21, 16, 7, 2, .9), _edges([(62, 74), (118, 74), (124, 100), (118, 128), (62, 128), (56, 100)], .7))), "run": ("stain", _many(_sinew(76, 109, 58, 122, 2.0, 1.6, .7), _sinew(104, 91, 121, 79, 1.8, 1.4, .7), _oval(82, 112, 5, 3), _oval(101, 91, 4, 2.6)))},
@@ -174,7 +190,10 @@ P_FLOOR = dict(
            (60, [(158, 116, "Deck Chainguard"), (162, 112, "Deck Foreman"), (158, 121, "Deck Flenser"), (162, 120, "Deck Flenser")]),
            (60, [(90, 148, "Deck Foreman"), (86, 145, "Deck Chainguard"), (94, 145, "Deck Chainguard"), (90, 152, "Deck Flenser")])],
     edge=[("th_flensing_rack", 5), ("th_red_jars", 5), ("sn_scaffold", 7), ("bs_barrel_cluster", 4), ("cs_chain_pile", 4)], bits=[],
-    dressing=[("hv_barrel_winch", 90, 88, 14, P), ("na_cable_winch", 66, 82, 5, P), ("na_cable_winch", 114, 82, 5, P), ("bs_powder_barrels", 64, 96, 5, P), ("bs_powder_barrels", 116, 112, 5, P), ("bs_barrel_cluster", 116, 96, 4, P), ("bs_barrel_cluster", 65, 113, 4, P), ("th_red_jars", 70, 126, 5, P), ("th_red_jars", 111, 126, 5, P),
+    dressing=[("hv_barrel_winch", 90, 97, 13, P), ("na_cable_winch", 66, 82, 5, P), ("na_cable_winch", 114, 82, 5, P),
+              *_round(90, 103, 12.5, 8.4, [("bs_powder_barrels", 4), ("th_flensing_rack", 5), ("sc_brazier", 5), ("bs_barrel_cluster", 4), ("bs_barrel_cluster", 4), ("sc_brazier", 5), ("th_red_jars", 5), ("bs_powder_barrels", 4)], (180, 90, 270)), ("bs_barrel_cluster", 64, 113, 4, P), ("bs_powder_barrels", 116, 113, 5, P),
+              ("th_red_jars", 80, 52, 5, P), ("bs_barrel_cluster", 100, 60, 4, P), ("bs_powder_barrels", 80, 66, 4, P), ("sc_brazier", 100, 40, 5, P), ("sc_brazier", 80, 34, 5, P), ("th_flensing_rack", 34, 88, 6, P), ("th_red_jars", 147, 88, 5, P), ("bs_barrel_cluster", 24, 100, 4, P), ("bs_barrel_cluster", 157, 104, 4, P),
+              ("cs_chain_pile", 60, 60, 4, P), ("cs_chain_pile", 120, 60, 4, P), ("sn_scaffold", 58, 146, 7, P), ("sn_scaffold", 122, 146, 7, P), ("th_red_jars", 100, 138, 5, P), ("bs_barrel_cluster", 80, 134, 4, P), ("th_red_jars", 70, 126, 5, P), ("th_red_jars", 111, 126, 5, P),
               ("sc_brazier", 74, 80, 5, P), ("sc_brazier", 106, 80, 5, P), ("sc_brazier", 78, 125, 5, P), ("sc_brazier", 103, 125, 5, P), ("th_flensing_rack", 76, 14, 6, P), ("th_flensing_rack", 104, 14, 6, P), ("sn_pulley_hoist", 40, 58, 9, P), ("sn_pulley_hoist", 141, 58, 9, P), ("sn_pulley_hoist", 38, 142, 9, P), ("sn_pulley_hoist", 143, 142, 9, P),
               ("cs_chain_anchor", 72, 170, 7, P), ("cs_chain_anchor", 109, 170, 7, P), ("ab_glow_anemones", 74, 160, 4, P), ("ab_tube_worms", 106, 158, 5, P)])
 
@@ -196,7 +215,7 @@ P_HALLS = dict(
     },
     links=[([(100, 12), (100, 40)], 13, "flesh"), ([(84, 54), (64, 60), (48, 82)], 13, "flesh"), ([(116, 54), (136, 60), (152, 82)], 13, "flesh"), ([(42, 118), (54, 144), (82, 164)], 13, "flesh"), ([(158, 118), (146, 144), (118, 164)], 13, "flesh"), ([(100, 180), (100, 203)], 11, "flesh")],
     pools=[(158, 72, 6, 3.4, 0), (174, 104, 5, 4, 0), (150, 114, 6, 3.6, 0)], water=(G + "na_blood_shallow", 1.1, G + "na_blood_deep", .9),
-    floors={"thin": (FG + "mu_crimson_coral", .34), "flesh": (G + "mu_thread_mesh", .72), "pale": (G + "na_pit_membrane", .80), "iron": (TH + "iron_plates", .70), "wet": (G + "na_blood_shallow", .74), "fold": (G + "mu_thread_mesh", 1.0), "tooth": (TH + "marble_sand", 1.02), "gum": (FG + "mu_crimson_coral", .52), "link": (TH + "iron_plates", 1.34),
+    floors={"thin": (FG + "mu_crimson_coral", .34), "flesh": (FG + "mu_thread_mesh", .72), "pale": (G + "na_pit_membrane", .80), "iron": (TH + "iron_plates", .70), "wet": (G + "na_blood_shallow", .74), "fold": (FG + "mu_thread_mesh", 1.0), "tooth": (TH + "marble_sand", 1.02), "gum": (FG + "mu_crimson_coral", .52), "link": (TH + "iron_plates", 1.34),
             "tide": (G + "na_blood_shallow", 1.25), "scab": (FG + "mu_scab_crust", .70)},
     walls={"wall": (FG + "mu_crimson_coral", .34)}, solid_floors=("thin",),
     floor_shapes={"folds": ("fold", lambda x, y: np.where((np.hypot((x - 38) / 30, (y - 98) / 32) > 1) & (np.hypot((x - 162) / 28, (y - 98) / 38) > 1) & (np.hypot((x - 100) / 30, (y - 48) / 22) > 1),
@@ -214,10 +233,12 @@ P_HALLS = dict(
            (60, [(150, 138, "Red Current"), (146, 134, "Red Droplet"), (154, 134, "Red Droplet"), (150, 143, "Wound Lamprey")]),
            (60, [(100, 170, "Red Current"), (95, 167, "Wound Lamprey"), (105, 167, "Wound Lamprey"), (100, 176, "Red Droplet"), (104, 174, "Red Droplet")])],
     edge=[("na_pod_cluster", 4), ("ab_tube_worms", 5), ("na_closed_pod", 4), ("ab_glow_anemones", 4)], bits=[],
-    dressing=[("hv_tooth_ring", 100, 35, 13, P), ("na_closed_pod", 78, 42, 5, P), ("na_closed_pod", 122, 42, 5, P), ("na_pod_cluster", 80, 56, 5, P), ("na_pod_cluster", 121, 56, 5, P), ("ab_tube_worms", 86, 32, 6, P), ("ab_tube_worms", 114, 32, 6, P),
-              ("hv_wall_chain", 38, 84, 15, P), ("cs_chain_pile", 24, 90, 5, P), ("cs_chain_pile", 54, 108, 5, P), ("th_chain_link", 20, 106, 6, P), ("th_chain_link", 56, 88, 6, P), ("th_chain_bollard", 26, 120, 6, P), ("th_chain_bollard", 50, 120, 6, P), ("ab_chain_coil", 48, 78, 4, P),
-              ("hv_red_fall", 164, 82, 13, P), ("ab_tube_worms", 144, 92, 5, P), ("ab_tube_worms", 178, 116, 5, P), ("na_closed_pod", 146, 104, 4, P), ("ab_glow_anemones", 178, 92, 4, P), ("na_pod_cluster", 160, 130, 5, P),
-              ("ab_glass_sponge", 78, 166, 7, P), ("ab_glass_sponge", 122, 166, 7, P), ("ab_sea_pen", 84, 182, 6, P), ("ab_sea_pen", 116, 184, 6, P)])
+    dressing=[("hv_tooth_ring", 100, 43, 12, P), *_round(100, 49, 13, 8.6, [("na_pod_cluster", 4), ("ab_tube_worms", 5), ("na_closed_pod", 4), ("na_pod_cluster", 4), ("na_closed_pod", 4), ("ab_tube_worms", 5), ("na_pod_cluster", 4)], (118, 242)),
+              ("na_closed_pod", 78, 48, 5, P), ("na_closed_pod", 122, 48, 5, P), ("ab_tube_worms", 92, 24, 5, P), ("ab_glow_anemones", 109, 28, 4, P), ("ab_tube_worms", 72, 62, 5, P), ("na_pod_cluster", 52, 62, 4, P), ("na_closed_pod", 127, 62, 4, P), ("ab_tube_worms", 146, 60, 5, P),
+              ("ab_glow_anemones", 44, 136, 4, P), ("na_pod_cluster", 60, 140, 4, P), ("ab_tube_worms", 66, 158, 5, P), ("cs_chain_pile", 52, 128, 4, P), ("ab_glow_anemones", 157, 134, 4, P), ("na_closed_pod", 140, 140, 4, P), ("ab_tube_worms", 134, 158, 5, P),
+              ("hv_wall_chain", 38, 92, 14, P), *_round(38, 99, 11.5, 8.6, [("th_chain_link", 5), ("cs_chain_pile", 4), ("ab_slag_heap", 4), ("th_chain_bollard", 5), ("ab_chain_coil", 3), ("cs_chain_pile", 4), ("th_chain_link", 5)], (180,)), ("th_chain_bollard", 26, 120, 6, P), ("th_chain_bollard", 50, 120, 6, P), ("ab_chain_coil", 48, 78, 4, P),
+              ("hv_red_fall", 162, 90, 12, P), *_round(162, 97, 11.5, 8.4, [("ab_tube_worms", 5), ("na_closed_pod", 4), ("ab_glow_anemones", 4), ("ab_tube_worms", 5), ("na_pod_cluster", 4), ("ab_glow_anemones", 4)], (180,)), ("ab_tube_worms", 178, 116, 5, P), ("na_closed_pod", 146, 104, 4, P), ("ab_glow_anemones", 178, 92, 4, P), ("na_pod_cluster", 160, 130, 5, P),
+              ("ab_glass_sponge", 78, 172, 7, P), ("ab_glass_sponge", 122, 172, 7, P), ("ab_glass_sponge", 90, 163, 6, P), ("ab_glass_sponge", 110, 163, 6, P), ("ab_glow_anemones", 92, 184, 4, P), ("ab_glow_anemones", 109, 184, 4, P), ("ab_sea_pen", 84, 182, 6, P), ("ab_sea_pen", 116, 184, 6, P)])
 
 # ------------------------------------------------------------------------------------------------- the Heart
 HX, HY = 95, 162
@@ -237,7 +258,7 @@ P_HEART = dict(
         
     },
     links=[([(95, 6), (95, 0)], 9, "pearl"), ([(95, 54), (95, 78)], 11, "pearl"), ([(95, 108), (95, 132)], 13, "iron")],
-    floors={"vein": (FG + "mu_crimson_coral", .30), "pearl": (TH + "marble_sand", .86), "moon": (TH + "veined_stone", 1.04), "iron": (TH + "iron_plates", .70), "plate": (TH + "studded_slabs", .80), "heart": (G + "na_pit_membrane", .86), "warm": (G + "mu_thread_mesh", 1.0), "band": (TH + "iron_plates", 1.02), "gold": (TH + "gold_grass", 1.5), "ring": (TH + "marble_sand", 1.24),
+    floors={"vein": (FG + "mu_crimson_coral", .30), "pearl": (TH + "marble_sand", .86), "moon": (TH + "veined_stone", 1.04), "iron": (TH + "iron_plates", .70), "plate": (TH + "studded_slabs", .80), "heart": (G + "na_pit_membrane", .86), "warm": (FG + "mu_thread_mesh", 1.0), "band": (TH + "iron_plates", 1.02), "gold": (TH + "gold_grass", 1.5), "ring": (TH + "marble_sand", 1.24),
             "hot": (TH + "lava_crust", 1.05), "fold": (FG + "mu_crimson_coral", .92)},
     walls={"wall": (FG + "mu_crimson_coral", .30)}, solid_floors=("vein",),
     floor_shapes={"moon": ("moon", _oval(95, 35, 25, 19)), "moons": ("ring", _many(_rings(95, 35, 22, 16.6, 6, 3, .8), _oval(95, 35, 3, 2.4))), 
@@ -253,10 +274,10 @@ P_HEART = dict(
            (60, [(62, 142, "Drum-Sworn"), (58, 138, "Drum-Smith"), (66, 138, "Drum-Smith"), (58, 146, "Drum-Sworn")]),
            (60, [(130, 142, "Drum-Sworn"), (126, 138, "Iron Crawler"), (134, 138, "Iron Crawler"), (134, 146, "Drum-Smith")])],
     edge=[], bits=[],
-    dressing=[("hv_pearl_gate", 95, 25, 14, P), ("pt_clam", 70, 22, 6, P), ("pt_clam", 120, 22, 6, P), ("sea_glow_clam", 66, 48, 5, P), ("sea_glow_clam", 124, 48, 5, P), ("ab_glass_sponge", 78, 14, 6, P), ("ab_glass_sponge", 112, 14, 6, P), ("ab_sea_pen", 80, 58, 6, P), ("ab_sea_pen", 110, 58, 6, P),
-              ("hv_iron_gate", 95, 84, 12, P), ("ab_furnace", 66, 88, 7, P), ("ab_furnace", 124, 88, 7, P), ("ab_rivet_bin", 64, 110, 4, P), ("ab_rivet_bin", 126, 110, 4, P), ("th_chain_bollard", 74, 78, 5, P), ("th_chain_bollard", 116, 78, 5, P), ("ab_slag_heap", 78, 110, 4, P), ("ab_slag_heap", 113, 110, 4, P),
+    dressing=[("hv_pearl_gate", 95, 31, 12, P), *_round(95, 37, 12.5, 8.4, [("pt_clam", 5), ("ab_glass_sponge", 6), ("sea_glow_clam", 4), ("ab_sea_pen", 5), ("ab_sea_pen", 5), ("sea_glow_clam", 4), ("ab_glass_sponge", 6), ("pt_clam", 5)], (180,)), ("pt_clam", 70, 26, 6, P), ("pt_clam", 120, 26, 6, P), ("sea_glow_clam", 66, 48, 5, P), ("sea_glow_clam", 124, 48, 5, P), ("ab_glass_sponge", 78, 14, 6, P), ("ab_glass_sponge", 112, 14, 6, P), ("ab_sea_pen", 80, 58, 6, P), ("ab_sea_pen", 110, 58, 6, P),
+              ("hv_iron_gate", 95, 90, 11, P), *_round(95, 96, 12.5, 8.2, [("ab_furnace", 7), ("ab_rivet_bin", 4), ("ab_slag_heap", 4), ("th_chain_bollard", 5), ("th_chain_bollard", 5), ("ab_slag_heap", 4), ("ab_rivet_bin", 4), ("ab_furnace", 7)], (180,)), ("ab_rivet_bin", 64, 110, 4, P), ("ab_rivet_bin", 126, 110, 4, P), ("th_chain_bollard", 74, 78, 5, P), ("th_chain_bollard", 116, 78, 5, P), ("ab_slag_heap", 78, 110, 4, P), ("ab_slag_heap", 113, 110, 4, P),
               ("cs_storm_rod", 66, 128, 9, P), ("cs_storm_rod", 124, 128, 9, P), ("cs_storm_rod", 50, 158, 9, P), ("cs_storm_rod", 143, 158, 9, P), ("cs_storm_rod", 74, 192, 9, P), ("cs_storm_rod", 118, 192, 9, P), ("cs_chain_anchor", 56, 148, 8, P), ("cs_chain_anchor", 138, 148, 8, P), ("cs_chain_anchor", 62, 182, 8, P), ("cs_chain_anchor", 130, 182, 8, P),
-              ("hv_great_drum", 95, 143, 13, P), ("ab_glow_anemones", 86, 196, 4, P), ("ab_glow_anemones", 106, 197, 4, P)])
+              ("hv_great_drum", 95, 155, 11, P), *_round(95, 163, 13.5, 9, [("cs_storm_rod", 9), ("ab_rivet_bin", 4), ("cs_chain_anchor", 6), ("ab_glow_anemones", 4), ("cs_storm_rod", 8), ("cs_storm_rod", 8), ("ab_glow_anemones", 4), ("cs_chain_anchor", 6), ("ab_rivet_bin", 4), ("cs_storm_rod", 9)]), ("ab_tube_worms", 60, 158, 5, P), ("ab_tube_worms", 134, 160, 5, P), ("na_pod_cluster", 70, 178, 4, P), ("na_pod_cluster", 122, 178, 4, P), ("ab_glow_anemones", 76, 132, 4, P), ("ab_glow_anemones", 114, 132, 4, P), ("ab_glow_anemones", 86, 196, 4, P), ("ab_glow_anemones", 106, 197, 4, P)])
 
 PLANS = {SHIP: P_SHIP, FLOOR: P_FLOOR, HALLS: P_HALLS, HEART: P_HEART}
 KIT = CaveKit("himmelhval", PLANS)

@@ -390,9 +390,9 @@ class Jarnkett(HvalBoss):
     PHASES = (0.55, 0.25)
     PHASE_LINES = ("Jarnkett throws his arms out, and all of the links let go of each other at once.", "He's got hold of both ends of himself, and he starts to spin.")
     MECHS = [M("blow", "Iron Slam", every=4, first=1, at="tank", turns=2, power=1.3, answer="defensive cooldown"),
-             M("stack", "Ball and Chain", every=4, first=3, at="other", cap=3, power=0.045, stat="haste", per=-12, dispel="magic")]
+             M("stack", "Ball and Chain", every=4, first=3, at="other", cap=3, power=0.07, stat="haste", per=-12, dispel="magic")]
     SHORT = {"name": "Unlinked", "turns": 5, "guard": 0.99, "reward": 0.35, "open": "In Pieces", "job": "bring all three serpents down within a turn of each other"}
-    LINKS, EACH, BREAK, LASH, BACK, SNAKE, REST, SPIN, MORE = 5, 0.11, 0.026, 0.26, 2, 0.05, 0.06, 0.13, 0.02
+    LINKS, EACH, BREAK, LASH, BACK, SNAKE, REST, SPIN, MORE = 5, 0.11, 0.026, 0.48, 2, 0.045, 0.06, 0.24, 0.04
     NORMAL = {"links": LINKS, "each": EACH, "brk": BREAK, "lash": LASH, "back": BACK, "snake": SNAKE, "rest": REST, "spin": SPIN, "more": MORE}
     ATLAS = (("Five Links", "He wears {v:links} links of armor, and each one makes him take {pct:each} less damage. Every {hp:brk} damage you deal breaks a link. It flies off and hits 1 person for {dmg:lash} damage."),
              ("Forged Back On", "Every 6 turns he starts to put {v:back} links back on. Interrupt it."),
@@ -436,7 +436,7 @@ class Jarnkett(HvalBoss):
         self.links = 0
         self._wear()
         self.first = None
-        self.snakes = self.summon("Chain Serpent", 3, role="short", hp=self.SNAKE, damage=0.55, row="front")
+        self.snakes = self.summon("Chain Serpent", 3, role="short", hp=self.SNAKE, damage=1.0, row="front")
         self.say("Unlinked, he's three long serpents of chain, and they all go in different directions.")
 
     def _serpents(self, actor):
@@ -723,10 +723,10 @@ class Vargrind(HvalBoss):
     OPEN = "There's a door behind it, and there's a lock on the door, and Vargrind's the lock. Four legs come up out of the floor, and somewhere inside a fire's lit."
     PHASES = (0.66, 0.33)
     PHASE_LINES = ("Plates slam down all over it. Vargrind's bolting itself shut.", "It bolts itself shut again, and this time the rivets are glowing.")
-    MECHS = [M("blow", "Jaws of the Lock", every=4, first=1, at="tank", turns=2, power=1.2, answer="defensive cooldown"),
+    MECHS = [M("blow", "Jaws of the Lock", every=4, first=1, at="tank", turns=2, power=1.5, answer="defensive cooldown"),
              M("row", "Steam Vent", every=5, first=3, turns=2, power=0.55, school="fire")]
     SHORT = {"name": "Bolted Shut", "turns": 3, "guard": 0.95, "reward": 0.4, "open": "Wide Open", "fights": True, "job": "knock out all four rivets"}
-    HOT, EACH, SOFT, BOIL, RIVET, CLAMP, SQUEEZE, PRESS = 6, 7, 0.05, 0.5, 0.017, 0.028, 0.1, 0.55
+    HOT, EACH, SOFT, BOIL, RIVET, CLAMP, SQUEEZE, PRESS = 6, 7, 0.05, 0.75, 0.017, 0.022, 0.15, 0.85
     NORMAL = {"hot": HOT, "each": EACH, "soft": SOFT, "boil": BOIL, "rivet": RIVET, "clamp": CLAMP, "squeeze": SQUEEZE, "press": PRESS}
     ATLAS = (("Fire in the Works", "It gets hotter every turn, to {v:hot}. Each step makes it deal {v:each}% more damage and take {pct:soft} more. At the top it boils over: {dmg:boil} Fire damage to everyone, and it starts again from 0."),
              ("Clamped Shut", "Every 7 turns a Clamp with {hp:clamp} health shuts on 1 person. They can't act, and they take {dmg:squeeze} damage a turn until it's broken. Below 33% health it uses 2."),

@@ -86,7 +86,7 @@ RAID = {
     "key_name": "The First Band", "key_text": "It's an iron band, and it's been struck off. Hold it up at the foot of the ladder, and nobody up there will ask you who you are.", "key_icon": "raid_key_himmelhval",
     "loot": "data/loot/raid_himmelhval_loot.json", "trash_epic_chance": 0.01, "material_chance": 0.15,
     "doors": {
-        "Himmelhval|166,145": {"after": HRAFNIR, "sealed": "The hoist's been locked off, and Hrafnir's got the pin for it on his belt."},
+        "Himmelhval|166,121": {"after": HRAFNIR, "sealed": "The hoist's been locked off, and Hrafnir's got the pin for it on his belt."},
         "Himmelhval: The Cutting Floor|90,189": {"after": ULFGRIM, "sealed": "You can't get down past the boards while Ulfgrim's still rolling barrels over them."},
         "Himmelhval: The Red Halls|100,203": {"after": [SLIGRA, JARNKETT, BLODVARR], "sealed": "The way on's shut tight. It opens for a moment, and it flinches, and it shuts again. There's still something in these halls that's hurting her."},
     },
