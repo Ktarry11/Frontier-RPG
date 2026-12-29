@@ -17734,13 +17734,6 @@
     ],
     "Rope-Cutter Crow": [
       {
-        "item_id": "isbq_end",
-        "name": "End of Somebody's Rope",
-        "category": "quest",
-        "description": "It's been cut through very neatly, and it's got a label on it that says 'FRODE, SPARE.'",
-        "chance": 0.75
-      },
-      {
         "item_id": "cb_isb_cut_rope_it",
         "name": "Snipped Rope-End",
         "category": "quest",
@@ -17748,16 +17741,16 @@
         "description": "It's good red rope, and it's been cut as clean as a whistle.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "isbq_end",
+        "name": "End of Somebody's Rope",
+        "category": "quest",
+        "description": "It's been cut through very neatly, and it's got a label on it that says 'FRODE, SPARE.'",
+        "chance": 0.75
       }
     ],
     "Alp Badger": [
-      {
-        "item_id": "isbq_comb",
-        "name": "Honeycomb, With Fur On",
-        "category": "quest",
-        "description": "It smells of clover, and it smells of badger.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_isb_badger_honey_it",
         "name": "Scraping of Alp Honey",
@@ -17766,16 +17759,23 @@
         "description": "It's gold, and it's very strong, and there's a hair in it.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "isbq_comb",
+        "name": "Honeycomb, With Fur On",
+        "category": "quest",
+        "description": "It smells of clover, and it smells of badger.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "isbq_cheese",
+        "name": "Wheel of Cheese, Rolled Uphill",
+        "category": "quest",
+        "description": "It's got teeth marks in it, and it's got a good deal of mountain on the outside.",
+        "chance": 0.75
       }
     ],
     "Ledge Goat": [
-      {
-        "item_id": "isbq_spike",
-        "name": "Boot Spike, Swallowed",
-        "category": "quest",
-        "description": "It's been through a goat. It's come out sharper.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_isb_goat_bells_it",
         "name": "Stolen Cow-Bell",
@@ -17784,16 +17784,16 @@
         "description": "It's brass, and it's as big as a bucket, and it's got a very nice low note.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "isbq_spike",
+        "name": "Boot Spike, Swallowed",
+        "category": "quest",
+        "description": "It's been through a goat. It's come out sharper.",
+        "chance": 0.75
       }
     ],
     "Root Spider": [
-      {
-        "item_id": "dypq_silk",
-        "name": "Skein of Spider Silk",
-        "category": "quest",
-        "description": "You could hang a cart on it. It weighs about as much as a sigh.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_dyp_spider_line_it",
         "name": "Coil of Root-Spider Line",
@@ -17805,13 +17805,6 @@
       }
     ],
     "Goat on the Ceiling": [
-      {
-        "item_id": "dypq_hat",
-        "name": "Hat, Eaten From the Top",
-        "category": "quest",
-        "description": "There's only the brim left. It was taken from above.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_dyp_ceiling_cheese_it",
         "name": "Skin of Ceiling-Goat Milk",
@@ -17892,51 +17885,6 @@
         "name": "Sword From the Bottom",
         "category": "quest",
         "description": "It's gone green, and there's a mussel on it. Somebody let go of it when he'd lost.",
-        "chance": 0.75
-      }
-    ],
-    "View-Keeper": [
-      {
-        "item_id": "isbq_page",
-        "name": "Page Out of a Book",
-        "category": "quest",
-        "description": "It's been cut out along the edge with a sharp knife, and it's been folded very small.",
-        "chance": 0.75
-      }
-    ],
-    "Small Avalanche": [
-      {
-        "item_id": "isbq_stake",
-        "name": "Red Stake, Numbered",
-        "category": "quest",
-        "description": "It's got a date on it, and a little drawing of a cup of tea.",
-        "chance": 0.75
-      }
-    ],
-    "Net Moth": [
-      {
-        "item_id": "dypq_rope",
-        "name": "Mouthful of Rope",
-        "category": "quest",
-        "description": "It's been chewed, and it's been made into a sort of a nest.",
-        "chance": 0.75
-      }
-    ],
-    "Slag on Its Way Down": [
-      {
-        "item_id": "dypq_drop",
-        "name": "Drop of Green Slag",
-        "category": "quest",
-        "description": "It's still warm, and it's gone a color that you don't get.",
-        "chance": 0.75
-      }
-    ],
-    "Sand That Missed": [
-      {
-        "item_id": "dypq_nose",
-        "name": "Very Small Stone Nose",
-        "category": "quest",
-        "description": "It's been carved with a great deal of love, and it's about as big as a pea.",
         "chance": 0.75
       }
     ],
@@ -20432,6 +20380,49 @@
         "name": "Hat, Still Going Round",
         "category": "quest",
         "description": "It takes a while to stop. It'd got as far as thinking that it was a wheel.",
+        "chance": 0.75
+      }
+    ],
+    "View-Keeper": [
+      {
+        "item_id": "isbq_page",
+        "name": "Page Out of a Book",
+        "category": "quest",
+        "description": "It's been cut out along the edge with a sharp knife, and it's been folded very small.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "isbq_key",
+        "name": "Key to a Shutter",
+        "category": "quest",
+        "description": "It's got a tag on it. 'DO NOT,' it says, and then it's been rubbed out.",
+        "chance": 0.75
+      }
+    ],
+    "Small Avalanche": [
+      {
+        "item_id": "isbq_stake",
+        "name": "Red Stake, Numbered",
+        "category": "quest",
+        "description": "It's got a date on it, and a little drawing of a cup of tea.",
+        "chance": 0.75
+      }
+    ],
+    "Cornice Cat": [
+      {
+        "item_id": "isbq_cable",
+        "name": "Yard of Good Cable",
+        "category": "quest",
+        "description": "The cat had been sharpening itself on that. It's come up lovely.",
+        "chance": 0.75
+      }
+    ],
+    "Alp Bee": [
+      {
+        "item_id": "isbq_nectar",
+        "name": "Thimble of This Morning",
+        "category": "quest",
+        "description": "It's still warm. It tastes of somebody running.",
         "chance": 0.75
       }
     ]

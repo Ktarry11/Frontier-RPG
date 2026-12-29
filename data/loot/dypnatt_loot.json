@@ -47,12 +47,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 30,
-        "spirit": 30
+        "intellect": 32,
+        "spirit": 32
       },
       "secondary_stats": {
-        "healing_power": 88,
-        "haste": 21
+        "healing_power": 84
       },
       "stat_template": "spi_healer",
       "item_id": "dyp_chip_from_the_good_vase"
@@ -158,11 +157,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 71
+        "intellect": 45
       },
       "secondary_stats": {
-        "spell_power": 89,
-        "crit_chance_spell": 25
+        "spell_power": 114,
+        "crit_chance_spell": 30
       },
       "armor_type": "cloth",
       "armor_value": 300,
@@ -359,16 +358,12 @@
       "required_level": 60,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 87
+        "stamina": 97
       },
       "armor_value": 2205,
       "block_value": 257,
       "stat_template": "str_physical",
-      "item_id": "dyp_kicked_bucket",
-      "secondary_stats": {
-        "defense_rating": 32,
-        "parry_rating": 20
-      }
+      "item_id": "dyp_kicked_bucket"
     }
   ],
   "The Bell That Hasn't Landed Yet": [
@@ -508,13 +503,10 @@
       "required_level": 60,
       "weapon_type": "bow",
       "primary_stats": {
-        "strength": 37,
-        "agility": 37
+        "strength": 54,
+        "agility": 54
       },
-      "secondary_stats": {
-        "attack_power": 67,
-        "haste": 21
-      },
+      "secondary_stats": {},
       "weapon_damage_min": 299,
       "weapon_damage_max": 405,
       "attack_speed": 2.8,
@@ -531,13 +523,10 @@
       "required_level": 60,
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "strength": 45,
-        "agility": 45
+        "strength": 75,
+        "agility": 75
       },
-      "secondary_stats": {
-        "attack_power": 82,
-        "crit_chance_physical": 25
-      },
+      "secondary_stats": {},
       "weapon_damage_min": 352,
       "weapon_damage_max": 477,
       "attack_speed": 2.4,
@@ -609,13 +598,10 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "strength": 33,
-        "agility": 33
+        "strength": 54,
+        "agility": 54
       },
-      "secondary_stats": {
-        "attack_power": 59,
-        "crit_chance_physical": 18
-      },
+      "secondary_stats": {},
       "stat_template": "agi_physical",
       "item_id": "dyp_drop,_on_a_chain"
     },
@@ -683,13 +669,10 @@
       "item_level": 82,
       "rarity": "rare",
       "required_level": 60,
-      "primary_stats": {
-        "intellect": 39,
-        "stamina": 39
-      },
+      "primary_stats": {},
       "secondary_stats": {
-        "healing_power": 106,
-        "mp5": 8
+        "healing_power": 139,
+        "mp5": 12
       },
       "armor_type": "leather",
       "armor_value": 600,
@@ -704,16 +687,12 @@
       "required_level": 60,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 87
+        "stamina": 97
       },
       "armor_value": 2205,
       "block_value": 257,
       "stat_template": "str_physical",
-      "item_id": "dyp_royal_bed_warmer",
-      "secondary_stats": {
-        "dodge_rating": 24,
-        "parry_rating": 20
-      }
+      "item_id": "dyp_royal_bed_warmer"
     },
     {
       "name": "His Left Slipper",
@@ -740,13 +719,10 @@
       "rarity": "rare",
       "required_level": 60,
       "weapon_type": "mace_1h",
-      "primary_stats": {
-        "intellect": 39,
-        "stamina": 39
-      },
+      "primary_stats": {},
       "secondary_stats": {
-        "healing_power": 106,
-        "mp5": 8
+        "healing_power": 139,
+        "mp5": 12
       },
       "weapon_damage_min": 352,
       "weapon_damage_max": 477,
@@ -779,12 +755,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "strength": 38,
-        "stamina": 47
+        "strength": 48,
+        "stamina": 60
       },
       "secondary_stats": {
-        "defense_rating": 46,
-        "dodge_rating": 27
+        "defense_rating": 36
       },
       "armor_type": "plate",
       "armor_value": 1178,
@@ -815,13 +790,10 @@
       "required_level": 60,
       "weapon_type": "dagger",
       "primary_stats": {
-        "strength": 45,
-        "agility": 45
+        "strength": 75,
+        "agility": 75
       },
-      "secondary_stats": {
-        "attack_power": 82,
-        "hit_rating": 27
-      },
+      "secondary_stats": {},
       "weapon_damage_min": 352,
       "weapon_damage_max": 477,
       "attack_speed": 1.7,

@@ -199,6 +199,32 @@ PRIZES = {
         ("Right-Hand Mitten", "s_haste", "Somebody'll be coming along behind.", "crit:stat", "The Other One", "strength"),
         ("Nine, Counted", "c_shfr", "It comes up like somebody throwing open a door.", "sp_haste", "It Was the Feet", None),
     ]),
+    "isb_sign_the_book": (0.54, [
+        ("Alpenstock of the Forty-Fifth Time", "two_hand", "polearm", "s_ap", "She's been to the top forty-five times. She looked round, on the last one."),
+        ("Knife for a Cake", "main_hand", "dagger", "a_crithit", "It was only ever meant for the cake."),
+        ("Pencil on a Bit of String", "main_hand", "wand", "c_crithaste", "You put down what you saw. You could just do the bump."),
+        ("Rug From the Last Hut", "back", "cloth", "m_mp5", "He'd tucked her up in it. He was frightened, that's all."),
+        ("Shutter Off the Balcony", "off_hand", "shield", "t_dodge", "There's nothing to see, it says. Somebody's rubbed out the first part."),
+    ]),
+    "isb_its_only_me": (0.52, [
+        ("Four Turns Round the Chain", "t_def", "You put yourself down in a good dip, and you hang on.", "tank_use", "Sit Down and Hold On", None),
+        ("One Tug", "w_crit", "It's only me.", "heal:share", "All on the One Rope", None),
+        ("Spike That's Been Through a Goat", "a_pen", "It's come out sharper. It always does.", "swing:sunder", "Six to a Foot", None),
+        ("Jar With Only the Date On", "c_spirit", "It's like when you put something down, and your arms float up.", "mana_cast", "Your Arms Float Up", None),
+    ]),
+    "dyp_which_way_up": (0.66, [
+        ("Anchor That Let Go, the Good Half", "two_hand", "axe_2h", "s_big", "It went through on Sunday. It's been very quiet about it."),
+        ("Shackle of Kettil's Own Testing", "main_hand", "fist_weapon", "a_crithit", "He's hung off that by one hand, with a sandwich in the other."),
+        ("Bowl That It Goes Up From", "off_hand", "tome", "c_haste", "It gets together in the bottom, and it has a sort of a shiver."),
+        ("Blanket That You Get Handed", "shoulder", "cloth", "w_pure", "It was put round you before you'd stopped bouncing."),
+        ("Lid From the Umbrella Yard", "off_hand", "shield", "t_block", "You can put a potato on it."),
+    ]),
+    "dyp_ill_be_under_him": (0.64, [
+        ("Glove for a Big Left Hand", "t_parry", "He'd told somebody to expect him by the Sunday.", "block:mend", "I'll Catch You", None),
+        ("Blue Bit Out of the Middle", "w_crit", "It was somebody's shawl. There's a town hung off it.", "heal:share", "Everybody on the Net", None),
+        ("Cup With a Blue Line Round It", "a_haste", "She wasn't even looking. She just put out her hand.", "dodge:stat", "Both Hands", "haste"),
+        ("Apple Number One Hundred and Thirteen", "c_pen", "It's got to hit the wall.", "spell:mark", "Out by the Wall at Ten", None),
+    ]),
     # ------------------------------------------------------------------------------ step 4
     "sot_in_the_window": (0.14, [
         ("Harpoon With No Barb", "two_hand", "polearm", "s_bighaste", "They've filed it off. It's for leaning on, now, while you look at her."),
