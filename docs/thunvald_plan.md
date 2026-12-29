@@ -119,15 +119,17 @@ Kept up to date in the same commit as the work. "Built" means that its checks pa
 | Dypnatt, with Under the Dropped Stitch, the King's Side of the Loft and Inside the Hollow Root. It's under Myrvann | Built (28 Dec) | `docs/dypnatt_brief.md` |
 | Battle backgrounds for step 3 | They borrow. The prompts are ready (28 Dec) | `docs/thunvald_step3_background_prompts.md` |
 | Battle backgrounds for step 1 (32 of Kyle's paintings, and 25 that borrow one in another light) | Built (27 Dec) | `docs/thunvald_background_prompts.md`, `tools/thunvald_paintings.py` |
-| New shapes for the dungeons and caves from Regndal on, and second floors | Drawn and in on the branch (28 Dec). `bash tools/finish_zones.sh` hasn't been run on it yet | `tools/deep_layouts.py` |
-| Sotviken, with the Long Store, Down the Runs and the Lamp Cellar | Playable on the branch (28 Dec). Still to do: its callboard, its mythic wing, the full checks | `docs/sotviken_brief.md` |
-| Hjarteslag, with the Drumhold, Behind the Gills and the First Hook | Playable on the branch (28 Dec). Still to do: the same, and its heroic bosses need fitting to item level 83 gear | `docs/hjarteslag_brief.md` |
-| Kongsfall | Not started | |
+| New shapes for the dungeons and caves from Regndal on, and second floors | Built (28 Dec) | `tools/deep_layouts.py` |
+| Sotviken, with the Long Store, Down the Runs and the Lamp Cellar | Built (28 Dec): 35 quests, its callboard, and its mythic wing, the Tin Room | `docs/sotviken_brief.md` |
+| Hjarteslag, with the Drumhold, Behind the Gills and the First Hook | Built (28 Dec): 35 quests, its callboard, and its mythic wing, the Pipe Loft | `docs/hjarteslag_brief.md` |
+| Kongsfall | Planned (28 Dec), not started | `docs/kongsfall_brief.md` |
+| How hard the dungeons are | Built (28 Dec). They're fitted to the gear that you'd be wearing there, normal and heroic, and a boss's mechanics grow with it, so somebody who ignores them loses about four in ten on normal and half on heroic. The open country hasn't been looked at in the same way yet | `tools/fit_expansion.py`, "expansion" in `data/balance/monster_difficulty.json` |
+| 35 quests in the other sixteen, with a king's stone in each | Not started | |
 | A king's stone in every other country (two are in: Sotviken's and Hjarteslag's) | Not started | |
 | The three doors from the outside | All in, and locked (27 Dec) | the lock, above |
 | A cutscene for each door (Kyle: "I want cutscenes for each") | Built (27 Dec), with Kyle's twelve paintings, and a keepsake for each that plays it again | `docs/thunvald_cutscene_prompts.md` |
-| Callboards: one in every town, 225 notices, sixteen heroic dailies | Built (28 Dec) | `tools/callboard_zones_n.py` to `_q.py` |
-| Mythic wings for the sixteen dungeons | **Done, 28 Dec.** Sixteen maps, 32 bosses, a new trick for each of the 96 ordinary bosses, 144 drops and trinkets, 32 Storied pieces. They start at +6 (item level 86) on the one key ladder (`docs/mythic_design.md`), and they're locked with the rest | `tools/handbuilt_mythic_wings_24.py` to `_27.py` |
+| Callboards: one in every town, 255 notices, eighteen heroic dailies | Built (28 Dec) | `tools/callboard_zones_n.py` to `_r.py` |
+| Mythic wings for the eighteen dungeons | **Done, 28 Dec.** Eighteen maps, 36 bosses, a new trick for each of the 108 ordinary bosses, 162 drops and trinkets, 36 Storied pieces. They start at +6 (item level 86) on the one key ladder (`docs/mythic_design.md`), and they're locked with the rest | `tools/handbuilt_mythic_wings_24.py` to `_28.py` |
 | The painted map of Thunvald, the raids | Not started | |
 
 ## What a zone has before it's called done
