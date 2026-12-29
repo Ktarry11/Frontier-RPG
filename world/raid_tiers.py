@@ -156,13 +156,14 @@ WORDS = {"normal": "The raid as it's always been.",
 
 def door_rows(raid_id):
     """[(tier, name, what it is or why it's shut, open?)] for the raid's door."""
-    from world.raid import ITEM_LEVEL
+    from world.raid import item_level
+    base = item_level(raid_id)
     out = []
     for t in TIERS:
         no = why_not(raid_id, t)
         down = _down(raid_id, t)
         hunt = str(raid_id).startswith("hunt:")
-        says = f"{HUNT_WORDS[t]} It drops item level {level(ITEM_LEVEL, t)}." if hunt else f"{WORDS[t]} Bosses drop item level {level(ITEM_LEVEL, t)}."
+        says = f"{HUNT_WORDS[t]} It drops item level {level(base, t)}." if hunt else f"{WORDS[t]} Bosses drop item level {level(base, t)}."
         out.append((t, name(t), no or says + (f" {down}" if down else ""), not no))
     return out
 

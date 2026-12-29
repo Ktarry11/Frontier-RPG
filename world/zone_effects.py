@@ -735,6 +735,18 @@ HJARTESLAG = {
     "particles": {"sprites": ["p_mote_arcane"], "count": 18, "size": 0.30, "fall": -8, "wind": 8, "sway": 12, "spin": 0},
     "glows": {"strength": 1.0, "kinds": [(("glow_fan", "glow_coral", "pillar_coral", "glass_sponge", "glow_tree", "table_coral", "glow_clam", "glow_spring"), (90, 220, 255), 4.6, 0.46), (("anemones",), (220, 130, 255), 3.6, 0.40), (("lightning_core", "storm_rod", "lightning_battery", "engine_pylon", "kh_lantern", "stormstone"), (120, 180, 255), 5.0, 0.50), (("crystal_lantern", "sledge_tent", "cauldron"), (255, 190, 110), 3.6, 0.44), (("red_jars", "sc_brazier"), (255, 90, 60), 3.6, 0.40)]},
 }
+#: inside Himmelhval: it's warm, and there's something drifting up (the first T2 raid, 29 Dec 2026)
+HIMMELHVAL = {
+    "particles": {"sprites": ["p_ember"], "count": 18, "size": 0.30, "fall": -12, "wind": 3, "sway": 12, "spin": 4},
+    "light": {"layer": "light_ember_underglow", "strength": 0.12, "breathe": 0.30},
+    "glows": {"strength": 1.0, "kinds": [(("hv_red_fall", "hv_tooth_ring", "closed_pod", "pod_cluster"), (255, 70, 60), 4.4, 0.40), (("tube_worms", "anemones"), (255, 130, 150), 3.4, 0.36), (("hv_wall_chain", "ab_furnace", "slag_heap", "hv_iron_gate", "sc_brazier"), (255, 150, 60), 4.4, 0.55),
+                                      (("hv_pearl_gate", "pt_clam", "glow_clam", "glass_sponge", "sea_pen"), (180, 220, 255), 4.4, 0.48), (("storm_rod",), (150, 200, 255), 4.4, 0.44), (("hv_great_drum",), (255, 200, 110), 5.0, 0.40)]},
+}
+HVAL_SHIP = {
+    "shade": [{"layer": "shade_night", "strength": 0.22}],
+    "particles": {"sprites": ["p_snow_rose", "p_snow_soft"], "count": 22, "size": 0.36, "fall": 18, "wind": 16, "sway": 10, "spin": 8},
+    "glows": {"strength": 1.0, "kinds": [(("lamp_post",), (255, 190, 104), 5.0, 0.66), (("red_jars",), (255, 80, 70), 3.0, 0.40)]},
+}
 #: Kongsfall: it's night at noon, and the gold does most of the lighting (Thunvald, 28 Dec 2026)
 KONGSFALL = {
     "shade": [{"layer": "shade_night", "strength": 0.12}],
@@ -846,6 +858,10 @@ HUSH = {
     "weather": [{"layer": "atm_ground_fog", "strength": 0.1, "floor": 0.2, "tile": 18, "speed": (1, 0)}],
     "glows": {"strength": 0.9, "kinds": [(("glow_stalks", "lamp_lens"), (150, 200, 255), 2.8, 0.45), (("milk_pool", "mushring", "stalagmite"), (200, 220, 255), 1.6, 0.18)]},
 }
+ZONES["Himmelhval"] = HVAL_SHIP
+ZONES["Himmelhval: The Cutting Floor"] = HIMMELHVAL
+ZONES["Himmelhval: The Red Halls"] = dict(HIMMELHVAL, shade=[{"layer": "shade_cave_vignette", "strength": 0.24}])
+ZONES["Himmelhval: The Heart"] = dict(HIMMELHVAL, shade=[{"layer": "shade_cave_vignette", "strength": 0.20}])
 from world.homebrew_zones import ZONES as _HOMEBREW  # noqa: E402
 for _z in _HOMEBREW.values():
     for _n in _z["open"]:

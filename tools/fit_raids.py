@@ -49,8 +49,16 @@ GOALS = {"The Lift-Warden": (69, 0.65, 17, 2.4), "Nahari, the Huntress Who Rises
          **{n: _RISE for n in ("The Hungering Pack", "Skorrag the Tanner", "Oroken, the Strung Shaman", "The Vision-Drinker", "The Choir of Elders",
                                "The Ancestor-Engine")},
          **{n: _HIGH for n in ("The Totem of Mouths", "Vorghast, the Butcher of the Bluff")}}
+#: TIER 2 (docs/himmelhval_raid.md) starts where tier 1 stops: Unbound's 84s and Thunvald's heroics, and the 66 points of stars that a group has by the time it's beaten Unbound (tools/fit_raid_tiers.py). By the back
+#: half of a raid they've got some of its own 86s on. Kyle, 28 Dec 2026: normal's harder than usual there
+_T2, _T2B = (85, 0.6, 18, 3.0), (86, 0.5, 19, 3.0)
+GOALS.update({"Hrafnir Ironhook": (85, 0.7, 17, 3.0), **{n: _T2 for n in ("Harvestmaster Ulfgrim", "Sligra, the Lamprey Queen", "Jarnkett, the Chain Colossus", "Blodvarr, the Red Tide")},
+              **{n: _T2B for n in ("Perlind, the Pearl Warden", "Vargrind, the Iron Warden")}, "The Heart of Himmelhval": (86, 0.4, 24, 3.0)})
+STARS = {"himmelhval": 66}
 UF, SC = "The Underforge of the First House", "The Sunless Call"
 RAIDS = {
+    "himmelhval": ("Himmelhval", [["Hrafnir Ironhook"], ["Harvestmaster Ulfgrim"], ["Sligra, the Lamprey Queen"], ["Jarnkett, the Chain Colossus"], ["Blodvarr, the Red Tide"], ["Perlind, the Pearl Warden"],
+                                  ["Vargrind, the Iron Warden"], ["The Heart of Himmelhval"]]),
     "fallen_bluff": ("The Fallen Bluff", [["The Lift-Warden"], ["The Hungering Pack"], ["Skorrag the Tanner"],
                                           ["Nahari, the Huntress Who Rises"], ["Oroken, the Strung Shaman"], ["The Vision-Drinker"],
                                           ["The Mourning Mother"], ["The Choir of Elders"], ["The Ancestor-Engine"],
@@ -173,14 +181,14 @@ def fit_trash(rig, raid, zone, per):
 
     def run(policy="smart", start=0, n=per):
         use()
-        rows = [rig.many(zone, list(g), 69, n, policy, start) for g in groups]
+        rows = [rig.many(zone, list(g), 85 if raid in STARS else 69, n, policy, start) for g in groups]
         return [st.mean(r[i] for r in rows) for i in range(3)], rows
 
     row["damage"] *= 0.6
     for _ in range(3):
         (_w, _d, acts), _r = run(n=2)
         row["health"] *= min(3.0, max(0.4, TRASH_ACTIONS / max(0.5, acts)))
-    lo, hi, seen = 0.2, 8.0, []
+    lo, hi, seen = 0.2, 16.0 if raid in STARS else 8.0, []
     for _ in range(5):
         x = (lo * hi) ** 0.5
         row["damage"], row["hits"] = x, max(1.0, x)
@@ -205,13 +213,13 @@ def fit(rig, zone, names, want, fights):
     R.scale("x", "health")
     row = dict(R._SCALE.get(name) or {"health": 4.0, "hits": 1.0, "kit": 1.0})
     R._SCALE[name] = row
-    lo, hi = 0.6, 4.4          # past that a swing that isn't physical takes half a tank at once
+    lo, hi = 0.6, 14.0 if cap >= 85 else 4.4          # past that a swing that isn't physical takes half a tank at once
     # 1. health: with its damage low enough that the party lives to finish
     keep = row["hits"], row["kit"]
     row["hits"], row["kit"] = min(1.0, keep[0]) * 0.6, min(1.0, keep[1]) * 0.6
-    for _ in range(3):
+    for _ in range(5 if cap >= 85 else 3):
         _w, _d, acts = rig.many(zone, names, cap, 3)
-        row["health"] = max(0.5, min(20.0, row["health"] * min(2.5, max(0.4, goal / max(1.0, acts)))))
+        row["health"] = max(0.5, min(90.0, row["health"] * min(2.5, max(0.4, goal / max(1.0, acts)))))
     # 2. damage: bracket it, then read the answer off a curve through every point (one lucky batch of fights doesn't pick)
     seen = []
     for _step in range(6):
@@ -225,7 +233,7 @@ def fit(rig, zone, names, want, fights):
             hi = max(hi, x * 1.05)
         else:
             hi = x
-    row["hits"], row["kit"] = split(min(4.4, curve(seen, want)), top)
+    row["hits"], row["kit"] = split(min(14.0 if cap >= 85 else 4.4, curve(seen, want)), top)
     return row
 
 
@@ -244,6 +252,10 @@ def main():
     rig = Rig()
     for raid in a.raid.split(","):
         zone, bosses = RAIDS[raid]
+        if raid in STARS:                                 # a party with prestige behind it
+            import fit_raid_tiers
+            rig = fit_raid_tiers.Rig()
+            rig.stars = STARS[raid]
         if a.trash or not (a.only or a.report or a.bosses or raid in ("leviathans", "caverns")):
             row = fit_trash(rig, raid, zone, max(2, a.fights // 3))
             if not a.dry_run:
@@ -259,7 +271,7 @@ def main():
                 continue
             if a.report:
                 cells = []
-                for policy, cap in (("careless", 69), ("smart", 69), ("smart", 72), ("smart", 75)):
+                for policy, cap in ((("careless", 85), ("smart", 85), ("smart", 86)) if raid in STARS else (("careless", 69), ("smart", 69), ("smart", 72), ("smart", 75))):
                     w, d, t = rig.many(zone, names, cap, a.fights, policy, start=50)
                     cells.append(f"{policy} {cap}: {w:4.0%} {d:.1f} dead {t:3.0f}")
                 print(f"{names[0][:28]:29s}" + "  |  ".join(cells), flush=True)

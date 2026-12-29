@@ -252,6 +252,13 @@ PRIZES = {
         ("Ulla's Tuning Fork", "a_ap", "You hit it, and it does the top part.", "ap_haste", "The Top Part", None),
         ("Half a Beat, Kept in a Tin", "c_spirit", "You open the lid, and you wait.", "spell:burn", "The Other Half", "nature"),
     ]),
+    "hja_nobodys_hands": (0.10, [                       # the first raid's own (docs/himmelhval_raid.md)
+        ("Band-Breaker's Maul", "main_hand", "mace_1h", "t_block", "There were four of them round it. This went through the last one."),
+        ("Stave Off the Long Evening", "two_hand", "staff", "c_bighaste", "She was the last of the old whalers. She's a very nice walking stick."),
+        ("Sail-Needle of the Twenty-Six", "main_hand", "dagger", "a_pen", "They sewed it all up again. It only took them the one night, this time."),
+        ("Pearl From Under the Door", "neck", ACC, "w_crit", "She rolled it out to you after you'd gone by, and she never said a word about it."),
+        ("Ring of the Quiet Drum", "ring", ACC, "s_hastecrit", "You keep on wanting to tap it on things. You don't."),
+    ]),
     "kon_eighteen_keyholes": (0.13, [
         ("Greatsword of a King's Second", "two_hand", "sword_2h", "s_bighit", "He's stood outside that door with it since they went in."),
         ("Doorkeeper's Crossbow", "ranged", "crossbow", "a_big", "It's never been loosed. He'd only have to put it down, and the line would go on by."),

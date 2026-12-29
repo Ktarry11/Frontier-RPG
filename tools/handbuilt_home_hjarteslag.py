@@ -12,6 +12,7 @@ THE PLACE. You come out on a rock with a fortress on it, and there are chains go
 
 HARD CONTRACTS (world/homebrew_zones.py)
   (154, 260) <-> Sotviken   (272, 28) <-> the Drumhold   (124, 60) <-> Behind the Gills   (232, 157) <-> the First Hook
+  (188, 146) <-> Himmelhval, the raid (world/portal_manager.py)
 """
 import math
 
@@ -23,8 +24,8 @@ BAKED_DIR = "assets/tiles/thunvald/baked_hjarteslag"
 NAME, REGION = "Hjarteslag", "Thunvald"
 W, H = 320, 268
 DRUM, GILLS, HOOK = "The Drumhold", "Behind the Gills", "The First Hook"
-DOORS = {(154, 260): ("Sotviken", (154, 252)), (272, 28): (DRUM, (272, 38)), (124, 60): (GILLS, (124, 69)), (232, 157): (HOOK, (232, 163))}
-CAVES = {(154, 260): ("ent_gate_standing_stones", 9, 8), (272, 28): ("ent_th_drum_gate", 15, 12), (124, 60): ("ent_exit_root_hollow", 9, 8), (232, 157): ("ent_exit_mine_adit", 9, 8)}
+DOORS = {(154, 260): ("Sotviken", (154, 252)), (272, 28): (DRUM, (272, 38)), (124, 60): (GILLS, (124, 69)), (232, 157): (HOOK, (232, 163)), (188, 146): ("Himmelhval", (188, 152))}
+CAVES = {(154, 260): ("ent_gate_standing_stones", 9, 8), (272, 28): ("ent_th_drum_gate", 15, 12), (124, 60): ("ent_exit_root_hollow", 9, 8), (232, 157): ("ent_exit_mine_adit", 9, 8), (188, 146): ("ent_hv_ladder", 7, 10)}
 START = (154, 248)
 _PEARL, _SEA = (.98, 1.0, 1.08), (.80, 1.04, 1.10)
 SHEET = K.sheet(forest_floor=g("silver_grass", 1.14, .55, (.92, 1.04, 1.10)), forest_grass=g("silver_grass", 1.22, .55, (.94, 1.04, 1.10)), fern_floor=g("silver_grass", 1.04, .6, _SEA), root_earth=g("marble_sand", .92, .4, _PEARL), needle_mulch=g("silver_grass", 1.0, .5, _SEA), bluebell=("sea/ground/ab_glow_coral_rock.png", 1.10, 1.0), road_centre=g("marble_sand", 1.06, .3, _PEARL), road_edge=g("marble_sand", .92, .3, _PEARL),

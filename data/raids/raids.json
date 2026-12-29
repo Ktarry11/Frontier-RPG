@@ -195,6 +195,53 @@
           "sealed": "The last stair goes up into the sun. Ixaveth's hooks are still across it."
         }
       }
+    },
+    "himmelhval": {
+      "name": "Himmelhval",
+      "item_level": 86,
+      "tier": 2,
+      "maps": [
+        "Himmelhval",
+        "Himmelhval: The Cutting Floor",
+        "Himmelhval: The Red Halls",
+        "Himmelhval: The Heart"
+      ],
+      "bosses": [
+        "Hrafnir Ironhook",
+        "Harvestmaster Ulfgrim",
+        "Sligra, the Lamprey Queen",
+        "Jarnkett, the Chain Colossus",
+        "Blodvarr, the Red Tide",
+        "Perlind, the Pearl Warden",
+        "Vargrind, the Iron Warden",
+        "The Heart of Himmelhval"
+      ],
+      "unlock_quest": "hja_the_night_watch",
+      "sealed": "There's a rope ladder let down beside the seal, and it goes up into the dark. You put a foot on it, and somebody a long way up shouts down, \"Who's that?\" You haven't got an answer that he'd like. You'd better talk to Ansgar first.",
+      "key_name": "The First Band",
+      "key_text": "It's an iron band, and it's been struck off. Hold it up at the foot of the ladder, and nobody up there will ask you who you are.",
+      "key_icon": "raid_key_himmelhval",
+      "loot": "data/loot/raid_himmelhval_loot.json",
+      "trash_epic_chance": 0.01,
+      "material_chance": 0.15,
+      "doors": {
+        "Himmelhval|166,145": {
+          "after": "Hrafnir Ironhook",
+          "sealed": "The hoist's been locked off, and Hrafnir's got the pin for it on his belt."
+        },
+        "Himmelhval: The Cutting Floor|90,189": {
+          "after": "Harvestmaster Ulfgrim",
+          "sealed": "You can't get down past the boards while Ulfgrim's still rolling barrels over them."
+        },
+        "Himmelhval: The Red Halls|100,203": {
+          "after": [
+            "Sligra, the Lamprey Queen",
+            "Jarnkett, the Chain Colossus",
+            "Blodvarr, the Red Tide"
+          ],
+          "sealed": "The way on's shut tight. It opens for a moment, and it flinches, and it shuts again. There's still something in these halls that's hurting her."
+        }
+      }
     }
   }
 }

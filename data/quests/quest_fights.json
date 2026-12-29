@@ -10768,45 +10768,6 @@
       },
       "objective": "sot_the_dark_night"
     },
-    "hja_the_long_stop": {
-      "zone": "Hjarteslag",
-      "at": [
-        116,
-        148
-      ],
-      "radius": 7,
-      "level": 60,
-      "waves": [
-        [
-          "Sky Lamprey",
-          "Sky Lamprey",
-          "Sky Lamprey"
-        ],
-        [
-          "Sky Lamprey",
-          "Sky Lamprey",
-          "Loose Thunder"
-        ],
-        [
-          "Loose Thunder",
-          "Loose Thunder",
-          "Sky Lamprey",
-          "Sky Lamprey"
-        ]
-      ],
-      "where": "the Quiet Camp, while it's stopped",
-      "intro": "You feel it go. It's like a clock stopping in a room where you'd forgotten that there was a clock.\n\nThe lights on the reef go out, one after another, all the way along. The grass lies down flat. And the whole country, from the one end to the other, starts to *sink*.\n\nSaelith's shouting for everybody to hold on to something. She isn't holding on to anything. She's on her knees, with both hands flat on the ground and her eyes shut. \"She's gone cold, and they can smell it! Don't let them near her, don't let them in, only give me a minute!\"\n\nThere are pale things coming up over the edge, dozens of them, with their mouths open.",
-      "between": [
-        "It's still going down. Your ears hurt. Over at the Drumfield they've started to shout numbers. Saelith's got her cheek on the ground now. \"Not yet, not *yet*, there's something there, it's only slow, if they'd just *wait*...\"",
-        "The sky's gone black over the Drumfield, and there's thunder running loose along the chain with nobody holding on to the other end of it. Everybody in the camp's got their hands down flat. The tauren's humming. They've all started to hum."
-      ],
-      "won": "It's quiet for just as long as it'd take you to breathe in.\n\n*Thud.*\n\nIt's very soft. It's under your boots, and it's so slow that you aren't sure. All of the healers have lifted up their heads.\n\n\"That was *her*,\" says Saelith. \"That was her, she did it by herself, they haven't even...\"\n\nThe hammer comes down.\n\nIt's white, and it goes along the chain, and it goes in. The ground leaps under you like something that's been kicked. All of the lights come on at once, far too bright. Somewhere a long way off there's a sound, and it isn't thunder, and it goes on for a long time.\n\nFrom the walls of Ankerfast you can hear them cheering.",
-      "tune": {
-        "damage": 3.2,
-        "health": 1.25
-      },
-      "objective": "hja_the_long_stop"
-    },
     "kon_nobody_let_go": {
       "zone": "Kongsfall",
       "at": [
@@ -13242,6 +13203,45 @@
         "lost": "The bell goes for the fifth time. The whole chapter's in the doorway, and she's put her spectacles back on, and she's crying. Emeric pulls you out."
       },
       "objective": "clw_mother_ottilie"
+    },
+    "hja_the_long_stop": {
+      "zone": "Hjarteslag",
+      "at": [
+        116,
+        148
+      ],
+      "radius": 7,
+      "level": 60,
+      "waves": [
+        [
+          "Sky Lamprey",
+          "Sky Lamprey",
+          "Sky Lamprey"
+        ],
+        [
+          "Sky Lamprey",
+          "Sky Lamprey",
+          "Loose Thunder"
+        ],
+        [
+          "Loose Thunder",
+          "Loose Thunder",
+          "Sky Lamprey",
+          "Sky Lamprey"
+        ]
+      ],
+      "where": "the Quiet Camp, while it's stopped",
+      "intro": "You feel it go. It's like a clock stopping in a room where you'd forgotten that there was a clock.\n\nThe lights on the reef go out, one after another, all the way along. The grass lies down flat. And the whole country, from the one end to the other, starts to *sink*.\n\nSaelith's shouting for everybody to hold on to something. She isn't holding on to anything. She's on her knees, with both hands flat on the ground and her eyes shut. \"She's gone cold, and they can smell it! Don't let them near her, don't let them in, only give me a minute!\"\n\nThere are pale things coming up over the edge, dozens of them, with their mouths open.",
+      "between": [
+        "It's still going down. Your ears hurt. Over at the Drumfield they've started to shout numbers. Saelith's got her cheek on the ground now. \"Not yet, not *yet*, there's something there, it's only slow, if they'd just *wait*...\"",
+        "The sky's gone black over the Drumfield, and there's thunder running loose along the chain with nobody holding on to the other end of it. Everybody in the camp's got their hands down flat. The tauren's humming. They've all started to hum."
+      ],
+      "won": "It's quiet for just as long as it'd take you to breathe in.\n\n*Thud.*\n\nIt's very soft. It's under your boots, and it's so slow that you aren't sure. All of the healers have lifted up their heads.\n\n\"That was *her*,\" says Saelith. \"That was her, she did it by herself, they haven't even...\"\n\nThe hammer comes down.\n\nIt's white, and it goes along the chain, and it goes in. The ground leaps under you like something that's been kicked. All of the lights come on at once, far too bright. Somewhere a long way off there's a sound, and it isn't thunder, and it goes on for a long time.\n\nFrom the walls of Ankerfast you can hear them cheering.",
+      "tune": {
+        "damage": 3.2,
+        "health": 1.25
+      },
+      "objective": "hja_the_long_stop"
     }
   }
 }

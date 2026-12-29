@@ -57,6 +57,7 @@ BORROW = {
     "th_rosegarden": ("dm_capital_gardens", 1, .30, (1.18, .82, .84), .94), "th_redrun": ("ey_works", 0, .10, (1.0, .84, .84), .70), "th_lampcellar": ("cc_vats", 1, .0, (1.20, .90, .58), .96), "th_sailfield": ("ey_white", 1, .40, (1.06, .94, 1.0), .96),
     # and so does Hjarteslag
     "th_paledowns": ("hb_salt_mirror", 1, .10, (.94, 1.0, 1.06), .94), "th_chainfort": ("th_edge", 0, .30, (.82, .94, 1.20), .94), "th_drumfield": ("st_ashvent", 1, .30, (.72, .90, 1.34), .90), "th_lanternreef": ("bn_canal", 1, .0, (.86, 1.0, 1.24), .90), "th_goldmeres": ("hb_salt_mirror", 0, .10, (1.24, 1.02, .66), .92),
+    "th_hvalship": ("th_chainfort", 1, .10, (1.02, .92, 1.14), .92), "th_hvalhalls": ("st_heartwood", 1, .25, (1.34, .60, .58), .84), "th_hvalheart": ("cb_rootmothers_hollow", 1, .55, (1.36, .58, .56), .96),      # the raid (docs/himmelhval_raid.md)
     "th_redcut": ("ey_works", 1, .10, (1.12, .86, .84), .84), "th_drumhold": ("th_hall", 0, .30, (.72, .92, 1.32), .84), "th_drumskin": ("cv_red_court", 1, .80, (.86, .98, 1.26), 1.10), "th_gills": ("bn_canal", 0, .30, (1.06, .98, 1.10), .96), "th_firsthook": ("ey_works", 0, .10, (1.10, .72, .62), .70),
     # and Kongsfall, where it's always night
     "th_crownband": ("hb_falling_star", 1, .0, (1.16, .98, .86), 1.02), "th_waiting": ("hb_dark_quarter", 1, .15, (1.30, 1.04, .66), 1.02), "th_highsteps": ("hb_falling_star", 0, .35, (.82, .90, 1.24), .78), "th_barepoint": ("hb_dark_quarter", 0, .85, (.90, .94, 1.10), .82),

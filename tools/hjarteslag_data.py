@@ -12,7 +12,7 @@ DRUM, GILLS, HOOK = TW.DRUM, TW.GILLS, TW.HOOK
 PARENT, DEEPS = LAND, "handbuilt_home_hjarteslag_deeps"
 OPEN = {LAND: "handbuilt_home_hjarteslag"}
 ZONE_LEVELS = {LAND: [60, 60], DRUM: [60, 60], GILLS: [60, 60], HOOK: [60, 60]}
-QUEST_MAPS = {"stenhald": ("tools.handbuilt_home_stenhald", "START", None)}
+QUEST_MAPS = {"stenhald": ("tools.handbuilt_home_stenhald", "START", None), "himmelhval": (None, None, ("Hjarteslag", "Himmelhval: The Heart"))}
 REWARD_START = 423
 LIFT, QUEST_LIFT = 25, 22            # rares and bosses 85, quests 83 and 84
 

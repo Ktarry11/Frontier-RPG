@@ -1039,6 +1039,9 @@ def _build_all_zones():
     from tools import handbuilt_fallen_bluff as dfb          # the Fallen Bluff, the Mulgore raid (world/raid.py), six maps
     for _n in dfb.FLOORS:
         zones[_n] = _map(_n, lambda: dfb.generate_floor(_n))
+    from tools import handbuilt_himmelhval as dhv            # Himmelhval, the first T2 raid (world/raid.py), four maps
+    for _n in dhv.FLOORS:
+        zones[_n] = _map(_n, lambda: dhv.generate_floor(_n))
     from tools import handbuilt_winterspring_dungeons as dwsd  # Mazthoril (58-60) and Darkwhisper Gorge (60), two floors each
     for _floor in dwsd.FLOORS:
         zones[_floor] = _map(_floor, lambda: dwsd.generate_floor(_floor))

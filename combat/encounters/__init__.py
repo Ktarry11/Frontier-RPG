@@ -62,6 +62,7 @@ def _load():
     from combat.encounters import sunless_call  # noqa: F401  (the Sunless Call, the Tempest raid)
     from combat.encounters import fallen_bluff  # noqa: F401  (the Fallen Bluff, the largest T1 raid)
     from combat.encounters import underforge  # noqa: F401  (the Underforge of the First House, the Celestial raid)
+    from combat.encounters import himmelhval  # noqa: F401  (Himmelhval, the first T2 raid)
     from combat.encounters import lapidary  # noqa: F401  (the Lapidary, the Shardcut's dungeon, 13-16)
     from combat.encounters import founders_deep  # noqa: F401  (the Founders' Deep, the Crownlands' dungeon, 21-25)
     from combat.encounters import caelora_route  # noqa: F401  (the route's six wings, 26-47, scripted 17 Dec 2026)

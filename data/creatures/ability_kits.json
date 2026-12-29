@@ -283804,6 +283804,662 @@
         },
         "self_only": true
       }
+    ],
+    "hv_hrafnir_ironhook": [
+      {
+        "name": "Long Iron Thrust",
+        "kind": "damage",
+        "amount": 430,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Boot Off the Deck",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hv_ironhook_harpooner": [
+      {
+        "name": "Short Harpoon",
+        "kind": "damage",
+        "amount": 310,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Two in a Row",
+        "kind": "damage",
+        "amount": 210,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Barbed Head",
+        "kind": "dot",
+        "amount": 65,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "hv_loose_hook": [
+      {
+        "name": "Swing Past",
+        "kind": "damage",
+        "amount": 290,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Snagged and Dragged",
+        "kind": "dot",
+        "amount": 60,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "hv_ironhook_winchman": [
+      {
+        "name": "Tarred Rope",
+        "kind": "damage",
+        "amount": 350,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Cable Whip",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Rolled Sleeves",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "hv_carrion_gull": [
+      {
+        "name": "Beak Full of Hooks",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Black Wings Everywhere",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "hit_rating": -40
+        }
+      }
+    ],
+    "hv_harvestmaster_ulfgrim": [
+      {
+        "name": "Long Knife",
+        "kind": "damage",
+        "amount": 430,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Short Knife",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hv_deck_flenser": [
+      {
+        "name": "Blubber Hook",
+        "kind": "damage",
+        "amount": 320,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Follow the Line",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hv_barrel_runner": [
+      {
+        "name": "Barrel to the Shins",
+        "kind": "damage",
+        "amount": 320,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Mind Your Backs",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      }
+    ],
+    "hv_deck_foreman": [
+      {
+        "name": "Whip Handle",
+        "kind": "damage",
+        "amount": 350,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "No Lunch Break",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "haste": -20
+        },
+        "is_aoe": true
+      }
+    ],
+    "hv_deck_chainguard": [
+      {
+        "name": "Fist of Chain",
+        "kind": "damage",
+        "amount": 330,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Shoulder In",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Heels Down",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "stat_mods": {},
+        "absorb": 900,
+        "authored_mechanic": "shield"
+      }
+    ],
+    "hv_sligra__the_lamprey_queen": [
+      {
+        "name": "Eleven Rings of Teeth",
+        "kind": "damage",
+        "amount": 430,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Lunge Off the Wall",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hv_jarnkett__the_chain_colossus": [
+      {
+        "name": "Fist of Links",
+        "kind": "damage",
+        "amount": 440,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Loose End",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hv_blodvarr__the_red_tide": [
+      {
+        "name": "Red Hand",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Pull of the Tide",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "frost"
+      }
+    ],
+    "hv_wound_lamprey": [
+      {
+        "name": "Sucking Bite",
+        "kind": "damage",
+        "amount": 310,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Won't Close Up",
+        "kind": "dot",
+        "amount": 65,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "hv_sligra_s_young": [
+      {
+        "name": "Little Teeth",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hv_red_droplet": [
+      {
+        "name": "Splash Up",
+        "kind": "damage",
+        "amount": 170,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Clinging Red",
+        "kind": "dot",
+        "amount": 60,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "hv_red_current": [
+      {
+        "name": "Slow Roll",
+        "kind": "damage",
+        "amount": 350,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Fold Over the Top",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "fire",
+        "is_aoe": true
+      }
+    ],
+    "hv_broken_link": [
+      {
+        "name": "Iron Drop",
+        "kind": "damage",
+        "amount": 330,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Swing by the End",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      }
+    ],
+    "hv_perlind__the_pearl_warden": [
+      {
+        "name": "Spear of the Door",
+        "kind": "damage",
+        "amount": 430,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "holy"
+      },
+      {
+        "name": "Rim of the Shield",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hv_vargrind__the_iron_warden": [
+      {
+        "name": "Iron Foot",
+        "kind": "damage",
+        "amount": 440,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Clamp Shut",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hv_the_heart_of_himmelhval": [
+      {
+        "name": "Surge of Light",
+        "kind": "damage",
+        "amount": 420,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Shaken Floor",
+        "kind": "damage",
+        "amount": 200,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      }
+    ],
+    "hv_pearl_sentinel": [
+      {
+        "name": "Pearl Halberd",
+        "kind": "damage",
+        "amount": 340,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "holy"
+      },
+      {
+        "name": "Turn You Round",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      }
+    ],
+    "hv_mother_of_pearl_ray": [
+      {
+        "name": "Cold Wing",
+        "kind": "damage",
+        "amount": 165,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Glide Through",
+        "kind": "damage",
+        "amount": 80,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      }
+    ],
+    "hv_iron_crawler": [
+      {
+        "name": "Red-Hot Pincer",
+        "kind": "damage",
+        "amount": 320,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Burned Through",
+        "kind": "dot",
+        "amount": 60,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 3
+      }
+    ],
+    "hv_drum_sworn": [
+      {
+        "name": "Padded Beater",
+        "kind": "damage",
+        "amount": 350,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Kept Time",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "hv_drum_smith": [
+      {
+        "name": "Band-Smith's Hammer",
+        "kind": "damage",
+        "amount": 320,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Rivet Off the Tongs",
+        "kind": "damage",
+        "amount": 220,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "fire"
+      }
+    ],
+    "hv_rigging_line": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hv_powder_barrel": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hv_tar_barrel": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hv_blood_barrel": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hv_winch_cable": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hv_iron_rivet": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hv_iron_clamp": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hv_iron_band": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hv_chain_serpent": [
+      {
+        "name": "Iron Coil",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hook and Eye",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hv_boiling_current": [
+      {
+        "name": "Hot Splash",
+        "kind": "damage",
+        "amount": 150,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      }
+    ],
+    "hv_frozen_current": [
+      {
+        "name": "Ice-Cold Splash",
+        "kind": "damage",
+        "amount": 150,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      }
     ]
   }
 }

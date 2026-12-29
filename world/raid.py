@@ -47,7 +47,7 @@ DATA = ROOT / "data" / "raids" / "raids.json"
 #: what every raid monster is
 LEVEL = 60
 #: raid loot (claude/raid_tier1_design.md)
-ITEM_LEVEL = 75
+ITEM_LEVEL = 75                         # a tier 1 raid's; a raid with an "item_level" of its own in raids.json has that (item_level())
 DROPS_PER_BOSS = 3          # two from the pool and the T1 token
 
 _EXTRA = {}         # raids added at run time (the QA's test raid)
@@ -69,6 +69,11 @@ def raids():
 
 def get(raid_id):
     return raids().get(raid_id)
+
+
+def item_level(raid_id):
+    """What this raid's bosses drop on Normal: 75 in tier 1, 86 and up in tier 2."""
+    return int((get(raid_id) or {}).get("item_level") or ITEM_LEVEL)
 
 
 def raid_of_zone(zone_name):

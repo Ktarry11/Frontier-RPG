@@ -13,6 +13,8 @@ best one it can wear in each slot for its role. Two caps matter:
     69   the day a group walks in: heroic epics and nothing from a raid
     75   everything the four tier 1 raids drop
     78, 81, 84   the same from Uncharted, Untamed and Unbound
+    85   the day a group walks into a tier 2 raid: Unbound's 84s, and what Thunvald's heroics give
+    86 and up    what tier 2 drops, 3 higher for each difficulty
 """
 import functools
 import glob
@@ -96,6 +98,9 @@ def dress(char, role, cap):
     if cap > 75:                                         # out of a harder raid (world/raid_tiers.py): 78, 81 and 84 are everything at 75, raised
         from world.raid_tiers import STEP, TIERS, tier_def
         rows = [tier_def(r, TIERS[min(3, (cap - 75) // STEP)]) if r["item_level"] >= 75 else r for r in rows]
+        if cap >= 85:                                    # tier 2: everything on Thunvald as well, and past 86 that's raised by its own difficulties
+            up = TIERS[min(3, max(0, (cap - 86) // STEP))]
+            rows += [tier_def(r, up) if r["item_level"] >= 86 else r for r in pool() if 75 < r["item_level"] <= min(cap, 89)]
     worn, used = {}, set()
     for slot in SLOTS:
         base = slot.rsplit("_", 1)[0] if slot[-1].isdigit() else slot

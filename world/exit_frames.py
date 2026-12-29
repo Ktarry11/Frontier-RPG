@@ -379,6 +379,14 @@ PAIRS = {
     ("Vidmark", "Skarhavn"): "ent_gate_kharad",
     # the Aetherian skyship berth on the Undercity's zeppelin tower: a gangway, not Aurelion's ceremonial gate
     ("Undercity Zeppelin Tower", "Aurelion"): "ent_dock_ae_gangway",
+    # Himmelhval (tools/handbuilt_himmelhval.py)
+    ("Himmelhval", "Hjarteslag"): "ent_exit_gangplank",
+    ("Himmelhval", "Himmelhval: The Cutting Floor"): "ent_exit_ship_hatch",
+    ("Himmelhval: The Cutting Floor", "Himmelhval"): "ent_exit_mine_adit",
+    ("Himmelhval: The Cutting Floor", "Himmelhval: The Red Halls"): "ent_hv_wound",
+    ("Himmelhval: The Red Halls", "Himmelhval: The Cutting Floor"): "ent_hv_wound",
+    ("Himmelhval: The Red Halls", "Himmelhval: The Heart"): "ent_hv_pearl",
+    ("Himmelhval: The Heart", "Himmelhval: The Red Halls"): "ent_hv_pearl",
     # the Fallen Bluff (tools/handbuilt_fallen_bluff.py): rope bridges off the Landing, tauren totems at the stair
     ("The Fallen Bluff Approach", "The Fallen Bluff"): "ent_gate_mulgore_eclipse",
     ("The Fallen Bluff", "The Fallen Bluff Approach"): "ent_gate_kodo_tusks",

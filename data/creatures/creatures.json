@@ -68532,6 +68532,618 @@
       ],
       "is_boss": false,
       "ability_kit": "sister_off_the_stairs"
+    },
+    "Hrafnir Ironhook": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "hv_hrafnir_ironhook",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "ship",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Ironhook Harpooner": {
+      "template": "humanoid_ranged",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_ironhook_harpooner",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "ship",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Loose Hook": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_loose_hook",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "ship",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Ironhook Winchman": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_ironhook_winchman",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "ship",
+      "raid_elite": true,
+      "tune": {
+        "health": 3.4,
+        "damage": 12
+      }
+    },
+    "Carrion Gull": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_carrion_gull",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "ship",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Harvestmaster Ulfgrim": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "hv_harvestmaster_ulfgrim",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "floor",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Deck Flenser": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_deck_flenser",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "floor",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Barrel Runner": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_barrel_runner",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "floor",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Deck Foreman": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_deck_foreman",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "floor",
+      "raid_elite": true,
+      "tune": {
+        "health": 3.4,
+        "damage": 12
+      }
+    },
+    "Deck Chainguard": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_deck_chainguard",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "floor",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Sligra, the Lamprey Queen": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "hv_sligra__the_lamprey_queen",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "halls",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Jarnkett, the Chain Colossus": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "hv_jarnkett__the_chain_colossus",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "halls",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Blodvarr, the Red Tide": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "hv_blodvarr__the_red_tide",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "halls",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Wound Lamprey": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_wound_lamprey",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "halls",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Sligra's Young": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_sligra_s_young",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "halls",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Red Droplet": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_red_droplet",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "halls",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Red Current": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_red_current",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "halls",
+      "raid_elite": true,
+      "tune": {
+        "health": 3.4,
+        "damage": 12
+      }
+    },
+    "Broken Link": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_broken_link",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "halls",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Perlind, the Pearl Warden": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "hv_perlind__the_pearl_warden",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "heart",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Vargrind, the Iron Warden": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "hv_vargrind__the_iron_warden",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "heart",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "The Heart of Himmelhval": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "hv_the_heart_of_himmelhval",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "heart",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Pearl Sentinel": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_pearl_sentinel",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "heart",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Mother-of-Pearl Ray": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_mother_of_pearl_ray",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "heart",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Iron Crawler": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_iron_crawler",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "heart",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Drum-Sworn": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_drum_sworn",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "heart",
+      "raid_elite": true,
+      "tune": {
+        "health": 3.4,
+        "damage": 12
+      }
+    },
+    "Drum-Smith": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_drum_smith",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "heart",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Rigging Line": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_rigging_line",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "ship",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Powder Barrel": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_powder_barrel",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "floor",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Tar Barrel": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_tar_barrel",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "floor",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Blood Barrel": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_blood_barrel",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "floor",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Winch Cable": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_winch_cable",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "floor",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Iron Rivet": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_iron_rivet",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "heart",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Iron Clamp": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_iron_clamp",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "heart",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Iron Band": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_iron_band",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "heart",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Chain Serpent": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_chain_serpent",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "halls",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Boiling Current": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_boiling_current",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "halls",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Frozen Current": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "hv_frozen_current",
+      "raid": "himmelhval",
+      "quest_only": true,
+      "where": "halls",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
     }
   }
 }

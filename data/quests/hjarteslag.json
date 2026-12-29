@@ -146,12 +146,11 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 17,
-            "stamina": 10
+            "agility": 14,
+            "stamina": 8
           },
           "secondary_stats": {
-            "attack_power": 25,
-            "crit_chance_physical": 7
+            "attack_power": 36
           },
           "armor_value": 176,
           "required_level": 60,
@@ -168,11 +167,10 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 17
+            "intellect": 12
           },
           "secondary_stats": {
-            "spell_power": 22,
-            "haste": 6
+            "spell_power": 28
           },
           "armor_value": 0,
           "required_level": 60,
@@ -189,12 +187,11 @@
           "weapon_type": null,
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 15,
-            "intellect": 13
+            "agility": 12,
+            "intellect": 10
           },
           "secondary_stats": {
-            "attack_power": 25,
-            "crit_chance_physical": 7
+            "attack_power": 37
           },
           "armor_value": 282,
           "required_level": 60,
@@ -715,12 +712,11 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 41,
-            "intellect": 41
+            "strength": 39,
+            "intellect": 39
           },
           "secondary_stats": {
-            "attack_power": 75,
-            "crit_chance_physical": 23
+            "attack_power": 103
           },
           "armor_value": 1324,
           "required_level": 60,
@@ -762,11 +758,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 65
+            "intellect": 26
           },
           "secondary_stats": {
-            "spell_power": 82,
-            "crit_chance_spell": 23
+            "spell_power": 100,
+            "crit_chance_spell": 40
           },
           "armor_value": 275,
           "required_level": 60,
@@ -3293,6 +3289,269 @@
       "gear_reward_rarity": "rare"
     },
     {
+      "quest_id": "hja_the_night_watch",
+      "title": "The Long Evening",
+      "giver_npc_id": "hja_captain",
+      "zone": "hjarteslag",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's a ship over the Red Cut. She came in after dark, and she hasn't got a lamp lit, and she didn't ask me for a berth. I know her. She's the Long Evening, and she's the last of the old whalers, and I'd thought that she'd been broken up. It's Hrafnir Ironhook who's got her. He's never been late for anything in his life, and he's heard that the Drum's stopped. All of the lamps are down by half, you see, in every country that we've got. There are people sitting in the dark who've never had to do it before. So the guilds have paid him to come up here and take whatever's left, tonight, before it goes cold. He couldn't get through the door. It wants eighteen kings, and he hasn't got one. So he's gone in next to it. I can't spare you a single giant. Half of mine would fight for you, and the other half would fight for him, and I don't know which half is which. Go and look, will you? Go to the bottom of the Cut, by the seal, and tell me what he's doing. And don't let them see you.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "hjarteslag",
+          "label": "Go to the seal at the bottom of the Red Cut, and see what's there",
+          "spots": [
+            {
+              "x": 178,
+              "y": 155,
+              "text": "Somebody's taken down the scaffolds that Hjalmar's people put up. They've thrown them in a heap. There's a new line of stitches along the edge of the Cut, as neat as a hem, and it's been slit open again from end to end.\n\nThe seal's still shut. All of the eighteen crowns are on it. There's a hole beside it, and it's got boards round the edge, and the light that's coming up out of it goes brighter, and dimmer, and brighter.\n\nThere's a rope ladder hanging down out of the sky.\n\nYou look up. She's right over you, and she's black, and she's longer than the town. There are lines coming down from her on both sides, as thick as trees, and they've all been pulled tight. You follow one of them with your eyes to see where it goes. It's got a harpoon on the end of it.\n\nThere's somebody up there with a drum. It's only a little one. It's quick, and it's out of time, and underneath your boots there's something trying very hard to keep up with it.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "Keep your head down. He's never missed anything that he threw at.",
+      "turn_in_text": "He's got a *drum* up there?\n\n(You tell him about the harpoons. You tell him about the stitches. He gets up, and he goes over to the window, and he stands there with his back to you.)\n\nThere were twenty-six people who sewed that up. My daughter held the lamp.\n\nWell, I'm the Lord of the Chain, and that's my wall, and he's come over it without asking. That makes him a trespasser. I can't put him off myself. But there's nothing in the book that says I can't lend somebody a ladder.\n\nGet everybody that you know, and get them up here. Go through him, and then go on down after the rest of them, as far as it goes. You'll hear the drum. You just keep on walking toward it.\n\nYou'll be inside her, mind. So wipe your feet.",
+      "next_quest_id": "hja_nobodys_hands",
+      "requires_quests": [
+        "hja_a_pebble",
+        "hja_nine_hundred_yards"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 80000,
+      "unique_item_defs": [
+        {
+          "name": "Night-Watcher's Rifle",
+          "slot": "ranged",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "gun",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 21,
+            "crit_chance_physical": 9
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 19719,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_weapon_rifle_09",
+          "weapon_damage_min": 91,
+          "weapon_damage_max": 124,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Night-Watcher's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 12
+          },
+          "secondary_stats": {
+            "attack_power": 30,
+            "hit_rating": 12
+          },
+          "armor_value": 176,
+          "required_level": 60,
+          "sell_price": 19719,
+          "identity": "assassin",
+          "icon_id": "gear_inv_shoulder_29"
+        },
+        {
+          "name": "Night-Watcher's Sash",
+          "slot": "waist",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 38
+          },
+          "armor_value": 72,
+          "required_level": 60,
+          "sell_price": 13557,
+          "identity": "shadow",
+          "icon_id": "gear_inv_belt_06"
+        }
+      ],
+      "gear_reward_gear_level": 83,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hja_nobodys_hands",
+      "title": "Nobody's Hands on It",
+      "giver_npc_id": "hja_listener",
+      "zone": "hjarteslag",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "She won't open her eyes. I've been singing her the low part since the moon came up, and I don't think that she can hear me for that wretched little drum. I'll tell you what frightens me. It isn't the harpoons, she's had harpoons. It's that she'd just got the hang of it. She'd gone nine nights, all on her own, and she was getting so *good* at it. And now there's somebody in there with a hammer again, telling her that she can't. They've put bands round it, Saelith says. There's four of them, and they're iron, and they were made to fit when she was half the size, and there are smiths down there who hammer them tight again as fast as they slip. See to the smiths. I don't want you to do anything clever. I want you to go down there and get that iron off the heart of Himmelhval, every bit of it. It'll hurt her, and she'll lash out. She won't know that it's you. And when it's done, I want you to do the hardest thing there is, and take your hands away.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Drum-Smith",
+          "count": 3,
+          "zone": "himmelhval"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Heart of Himmelhval",
+          "count": 1,
+          "zone": "himmelhval"
+        }
+      ],
+      "accept_text": "I'll be here. Somebody ought to be sitting with this end of her.",
+      "turn_in_text": "Hush, now, and listen to that.\n\n(You can't hear anything. You can hear the water going in and out at the edge of the mere.)\n\nThere. You felt that one, didn't you? That's got nothing on it at all. There's no iron, and there's no drum. I don't believe that she's gone about with her chest undone since before there were giants.\n\nShe can't go anywhere. She's still got a chain on, and there's only eighteen people who can take that off. But look at the *reef*.\n\n(It's all alight. It's going so fast that you can hardly follow it, blue and green and gold, down one fin and up the other. A long, long way to the north there's somebody going just as fast. They've got nearly all of it right.)\n\nShe's telling the little one all about it. I think that you're in there. There's a bit that goes *thump, thump, thump,* and I'm fairly sure that it's your boots.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "hja_the_night_watch"
+      ],
+      "reward_exp": 4706,
+      "reward_gold": 320000,
+      "unique_item_defs": [
+        {
+          "name": "Band-Breaker's Maul",
+          "slot": "main_hand",
+          "item_level": 85,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "stamina": 88,
+            "strength": 29
+          },
+          "secondary_stats": {
+            "block_value": 58,
+            "block_rating": 29
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 43350,
+          "flavor_text": "There were four of them round it. This went through the last one.",
+          "identity": "t_block",
+          "weapon_damage_min": 541,
+          "weapon_damage_max": 732,
+          "attack_speed": 2.5,
+          "icon_id": "gear_epic_band_breakers_maul"
+        },
+        {
+          "name": "Stave Off the Long Evening",
+          "slot": "main_hand",
+          "item_level": 85,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 293,
+            "stamina": 73
+          },
+          "secondary_stats": {
+            "spell_power": 147,
+            "haste": 73,
+            "spell_hit_rating": 73
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 43350,
+          "flavor_text": "She was the last of the old whalers. She's a very nice walking stick.",
+          "identity": "c_bighaste",
+          "weapon_damage_min": 297,
+          "weapon_damage_max": 403,
+          "attack_speed": 2.9,
+          "icon_id": "gear_epic_stave_off_the_long_evening"
+        },
+        {
+          "name": "Sail-Needle of the Twenty-Six",
+          "slot": "main_hand",
+          "item_level": 85,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 132,
+            "stamina": 44
+          },
+          "secondary_stats": {
+            "armor_penetration_pct": 44,
+            "attack_power": 88
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 43350,
+          "flavor_text": "They sewed it all up again. It only took them the one night, this time.",
+          "identity": "a_pen",
+          "weapon_damage_min": 541,
+          "weapon_damage_max": 732,
+          "attack_speed": 1.8,
+          "icon_id": "gear_epic_sail_needle_of_the_twenty_six"
+        },
+        {
+          "name": "Pearl From Under the Door",
+          "slot": "neck",
+          "item_level": 85,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 60,
+            "spirit": 60
+          },
+          "secondary_stats": {
+            "healing_power": 60,
+            "crit_chance_spell": 30
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 43350,
+          "flavor_text": "She rolled it out to you after you'd gone by, and she never said a word about it.",
+          "identity": "w_crit",
+          "icon_id": "gear_epic_pearl_from_under_the_door"
+        },
+        {
+          "name": "Ring of the Quiet Drum",
+          "slot": "ring",
+          "item_level": 85,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 94,
+            "stamina": 31
+          },
+          "secondary_stats": {
+            "haste": 31,
+            "crit_chance_physical": 31
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 43350,
+          "flavor_text": "You keep on wanting to tap it on things. You don't.",
+          "identity": "s_hastecrit",
+          "icon_id": "gear_epic_ring_of_the_quiet_drum"
+        }
+      ],
+      "gear_reward_gear_level": 85,
+      "gear_reward_rarity": "epic"
+    },
+    {
       "quest_id": "hja_the_whole_way_along",
       "title": "The Whole Way Along",
       "giver_npc_id": "hja_reefer",
@@ -3324,70 +3583,67 @@
       "reward_gold": 80000,
       "unique_item_defs": [
         {
-          "name": "Reef-Planter's Rifle",
-          "slot": "ranged",
-          "item_level": 83,
-          "rarity": "uncommon",
-          "armor_type": null,
-          "weapon_type": "gun",
-          "stat_template": "agi_physical",
-          "primary_stats": {
-            "agility": 9
-          },
-          "secondary_stats": {
-            "attack_power": 21,
-            "crit_chance_physical": 9
-          },
-          "armor_value": 0,
-          "required_level": 60,
-          "sell_price": 19719,
-          "identity": "hunter_crit",
-          "icon_id": "gear_inv_weapon_rifle_04",
-          "weapon_damage_min": 91,
-          "weapon_damage_max": 124,
-          "attack_speed": 2.5,
-          "block_value": 0
-        },
-        {
-          "name": "Reef-Planter's Shoulderpads",
-          "slot": "shoulder",
-          "item_level": 83,
-          "rarity": "uncommon",
-          "armor_type": "leather",
-          "weapon_type": null,
-          "stat_template": "agi_physical",
-          "primary_stats": {
-            "agility": 12
-          },
-          "secondary_stats": {
-            "attack_power": 30,
-            "hit_rating": 12
-          },
-          "armor_value": 176,
-          "required_level": 60,
-          "sell_price": 19719,
-          "identity": "assassin",
-          "icon_id": "gear_inv_shoulder_26"
-        },
-        {
-          "name": "Reef-Planter's Sash",
-          "slot": "waist",
+          "name": "Reef-Planter's Leggings",
+          "slot": "legs",
           "item_level": 83,
           "rarity": "uncommon",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 14
+            "intellect": 10
           },
           "secondary_stats": {
-            "shadow_spell_power": 38
+            "arcane_spell_power": 48,
+            "crit_chance_spell": 15
           },
-          "armor_value": 72,
+          "armor_value": 104,
+          "required_level": 60,
+          "sell_price": 24649,
+          "identity": "arcane_crit",
+          "icon_id": "gear_inv_pants_09"
+        },
+        {
+          "name": "Reef-Planter's Girdle",
+          "slot": "waist",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 33,
+            "crit_chance_spell": 6
+          },
+          "armor_value": 230,
           "required_level": 60,
           "sell_price": 13557,
-          "identity": "shadow",
-          "icon_id": "gear_inv_belt_03"
+          "identity": "mail_caster",
+          "icon_id": "gear_inv_belt_07"
+        },
+        {
+          "name": "Reef-Planter's Belt",
+          "slot": "waist",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 18,
+            "agility": 12
+          },
+          "secondary_stats": {
+            "dodge_rating": 9
+          },
+          "armor_value": 144,
+          "required_level": 60,
+          "sell_price": 13557,
+          "identity": "bear",
+          "icon_id": "gear_inv_belt_12"
         }
       ],
       "gear_reward_gear_level": 83,
@@ -3427,67 +3683,70 @@
       "reward_gold": 100000,
       "unique_item_defs": [
         {
-          "name": "North-Watcher's Spaulders",
-          "slot": "shoulder",
-          "item_level": 84,
-          "rarity": "rare",
-          "armor_type": "mail",
-          "weapon_type": null,
-          "stat_template": "agi_physical",
-          "primary_stats": {
-            "agility": 42
-          },
-          "secondary_stats": {
-            "attack_power": 112,
-            "crit_chance_physical": 42
-          },
-          "armor_value": 1079,
-          "required_level": 60,
-          "sell_price": 30332,
-          "identity": "hunter_crit",
-          "icon_id": "gear_inv_shoulder_05"
-        },
-        {
-          "name": "North-Watcher's Pauldrons",
-          "slot": "shoulder",
+          "name": "North-Watcher's Waistguard",
+          "slot": "waist",
           "item_level": 84,
           "rarity": "rare",
           "armor_type": "plate",
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 56
+            "stamina": 81,
+            "strength": 51
           },
           "secondary_stats": {
-            "attack_power": 148,
-            "haste": 47
+            "parry_rating": 37
           },
-          "armor_value": 1619,
+          "armor_value": 1324,
           "required_level": 60,
-          "sell_price": 30332,
-          "identity": "strength_haste",
-          "icon_id": "gear_inv_shoulder_24"
+          "sell_price": 20853,
+          "identity": "warden",
+          "icon_id": "gear_inv_belt_29"
         },
         {
-          "name": "North-Watcher's Band",
-          "slot": "ring",
+          "name": "North-Watcher's Wand",
+          "slot": "ranged",
           "item_level": 84,
           "rarity": "rare",
-          "armor_type": "accessory",
-          "weapon_type": null,
-          "stat_template": "spi_healer",
+          "armor_type": null,
+          "weapon_type": "wand",
+          "stat_template": "int_caster",
           "primary_stats": {
-            "spirit": 27,
-            "intellect": 21
+            "intellect": 46
           },
           "secondary_stats": {
-            "healing_power": 117
+            "spell_power": 104
           },
           "armor_value": 0,
           "required_level": 60,
-          "sell_price": 22749,
-          "identity": "healer",
-          "icon_id": "gear_inv_jewelry_ring_19"
+          "sell_price": 30332,
+          "identity": "caster",
+          "icon_id": "gear_inv_wand_06",
+          "weapon_damage_min": 336,
+          "weapon_damage_max": 454,
+          "attack_speed": 1.9,
+          "block_value": 0
+        },
+        {
+          "name": "North-Watcher's Cuffs",
+          "slot": "wrist",
+          "item_level": 84,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 40,
+            "intellect": 40
+          },
+          "secondary_stats": {
+            "healing_power": 106
+          },
+          "armor_value": 275,
+          "required_level": 60,
+          "sell_price": 18957,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_bracer_12"
         }
       ],
       "gear_reward_gear_level": 84,
@@ -3526,67 +3785,67 @@
       "reward_gold": 100000,
       "unique_item_defs": [
         {
-          "name": "Verse-Finder's Leggings",
+          "name": "Verse-Finder's Breeches",
           "slot": "legs",
-          "item_level": 84,
-          "rarity": "rare",
-          "armor_type": "cloth",
-          "weapon_type": null,
-          "stat_template": "int_caster",
-          "primary_stats": {
-            "intellect": 39
-          },
-          "secondary_stats": {
-            "arcane_spell_power": 175,
-            "crit_chance_spell": 58
-          },
-          "armor_value": 398,
-          "required_level": 60,
-          "sell_price": 37915,
-          "identity": "arcane_crit",
-          "icon_id": "gear_inv_pants_10"
-        },
-        {
-          "name": "Verse-Finder's Girdle",
-          "slot": "waist",
-          "item_level": 84,
-          "rarity": "rare",
-          "armor_type": "mail",
-          "weapon_type": null,
-          "stat_template": "int_caster",
-          "primary_stats": {
-            "intellect": 42
-          },
-          "secondary_stats": {
-            "spell_power": 113,
-            "crit_chance_spell": 21
-          },
-          "armor_value": 883,
-          "required_level": 60,
-          "sell_price": 20853,
-          "identity": "mail_caster",
-          "icon_id": "gear_inv_belt_08"
-        },
-        {
-          "name": "Verse-Finder's Belt",
-          "slot": "waist",
           "item_level": 84,
           "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
-          "stat_template": "agi_physical",
+          "stat_template": "spi_healer",
           "primary_stats": {
-            "stamina": 68,
-            "agility": 46
+            "intellect": 43
           },
           "secondary_stats": {
-            "dodge_rating": 35
+            "healing_power": 170,
+            "crit_chance_spell": 43
           },
-          "armor_value": 551,
+          "armor_value": 797,
+          "required_level": 60,
+          "sell_price": 37915,
+          "identity": "mender",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Verse-Finder's Cloak",
+          "slot": "back",
+          "item_level": 84,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 27,
+            "intellect": 21
+          },
+          "secondary_stats": {
+            "healing_power": 117
+          },
+          "armor_value": 245,
           "required_level": 60,
           "sell_price": 20853,
-          "identity": "bear",
-          "icon_id": "gear_inv_belt_05"
+          "identity": "healer",
+          "icon_id": "gear_inv_misc_cape_02"
+        },
+        {
+          "name": "Verse-Finder's Legguards",
+          "slot": "legs",
+          "item_level": 84,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 56,
+            "intellect": 56
+          },
+          "secondary_stats": {
+            "attack_power": 149
+          },
+          "armor_value": 1275,
+          "required_level": 60,
+          "sell_price": 37915,
+          "identity": "earthen",
+          "icon_id": "gear_inv_pants_03"
         }
       ],
       "gear_reward_gear_level": 84,
