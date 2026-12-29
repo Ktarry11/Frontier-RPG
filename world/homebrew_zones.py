@@ -166,35 +166,35 @@ ZONES = {
     # THUNVALD (docs/thunvald_plan.md). It's shut until you've beaten the Fallen Bluff on Unbound (world/zone_gates.ZONE_NEEDS_RAID)
     # a fjord, and the sea falls off the end of it (docs/skarhavn_brief.md; 60)
     "Skarhavn": dict(
-        open={"Skarhavn": "handbuilt_home_skarhavn"}, deeps="handbuilt_home_skarhavn_deeps", dungeon=("The Upturned Keel",),
+        open={"Skarhavn": "handbuilt_home_skarhavn"}, deeps="handbuilt_home_skarhavn_deeps", dungeon=("The Upturned Keel", "The Upturned Keel: Under the Shelf"),
         doors=[("Aurelion", (222, 95), (222, 98), "cave_entrances/ent_dock_ae_skiff_platform", (6, 6), "Skarhavn", (131, 210))], biome="nautical", backgrounds={"Skarhavn": "th_fjord", "The Shingle": "th_shingle", "The Pier's End": "th_edge", "The Quiet Fleet": "th_fell", "The High Grass": "th_fell", "The Low Fell": "th_fell", "The Upturned Keel": "th_keel", "The Salting Cellar": "th_salt", "The Bell Pool": "th_pool"}, effects="SKARHAVN"),
     # golden steppe under statues a mile high, and a town that keeps itself in the shade of one (docs/vidmark_brief.md; 60)
     "Vidmark": dict(
-        open={"Vidmark": "handbuilt_home_vidmark"}, deeps="handbuilt_home_vidmark_deeps", dungeon=("The Hollow Reeve",),
+        open={"Vidmark": "handbuilt_home_vidmark"}, deeps="handbuilt_home_vidmark_deeps", dungeon=("The Hollow Reeve", "The Hollow Reeve: Inside His Head"),
         doors=[("Skarhavn", (40, 19), (40, 23), "cave_entrances/ent_gate_pass_cairns", (8, 7), "Vidmark", (14, 114))], biome="savanna", backgrounds={"Vidmark": "th_steppe", "Langskygge": "th_shade", "The Reeve": "th_boots", "The Mother": "th_boots", "The Drummer": "th_boots", "The Short One": "th_shins", "The Bright Side": "th_shins", "The Hollow Reeve": "th_hollow", "Under Her Apron": "th_apron", "The Short One's Quarry": "th_quarry"}, effects="VIDMARK"),
     # one farm, and the barley's as tall as trees (docs/sunnavang_brief.md; 60)
     "Sunnavang": dict(
-        open={"Sunnavang": "handbuilt_home_sunnavang"}, deeps="handbuilt_home_sunnavang_deeps", dungeon=("The Tithe Barn",),
+        open={"Sunnavang": "handbuilt_home_sunnavang"}, deeps="handbuilt_home_sunnavang_deeps", dungeon=("The Tithe Barn", "The Tithe Barn: The Rafters"),
         doors=[("Durotar", (103, 38), (103, 42), "coastal_props/zeppelin_orc", (12, 8), "Sunnavang", (34, 130))], biome="savanna",
         backgrounds={"Sunnavang": "th_farm", "The Standing Barley": "th_barley", "The Lying-Down": "th_barley", "The Red Acre": "th_red", "The Cabbage Rows": "th_cabbage", "The Furrows": "th_furrows", "The Tithe Barn": "th_barn", "The Mole Run": "th_mole", "The Turnip Cellar": "th_cellar"}, effects="SUNNAVANG"),
     # nine mills on one river, and it's so loud that they talk with their hands (docs/kvernfoss_brief.md; 60)
     "Kvernfoss": dict(
-        open={"Kvernfoss": "handbuilt_home_kvernfoss"}, deeps="handbuilt_home_kvernfoss_deeps", dungeon=("The Ninth Mill",),
+        open={"Kvernfoss": "handbuilt_home_kvernfoss"}, deeps="handbuilt_home_kvernfoss_deeps", dungeon=("The Ninth Mill", "The Ninth Mill: The Wheel's Back"),
         doors=[("Sunnavang", (128, 10), (128, 14), "cave_entrances/ent_gate_kharad", (8, 7), "Kvernfoss", (24, 246))], biome="mythical_forest",
         backgrounds={"Kvernfoss": "th_gorge", "The Headrace": "th_lastfall", "The Millpond": "th_milltown", "The Drying Green": "th_washing", "The White Bank": "th_flour", "The Last Fall": "th_lastfall", "The Ninth Mill": "th_millroom", "Behind the Last Fall": "th_behind", "The Old Race": "th_dryrace"}, effects="KVERNFOSS"),
     # a winter forest that's dark by three, and there's a lamp in every window (docs/barskog_brief.md; 60)
     "Barskog": dict(
-        open={"Barskog": "handbuilt_home_barskog"}, deeps="handbuilt_home_barskog_deeps", dungeon=("The Night Hall",),
+        open={"Barskog": "handbuilt_home_barskog"}, deeps="handbuilt_home_barskog_deeps", dungeon=("The Night Hall", "The Night Hall: The Ride"),
         doors=[("Hinterlands West", (194, 22), (194, 26), "cave_entrances/ent_exit_kharad_stair", (9, 8), "Barskog", (26, 216))], biome="mythical_forest",
         backgrounds={"Barskog": "th_wood", "Kveldsro": "th_village", "Lamp Lane": "th_lane", "The Birch Rooms": "th_birches", "The Elk Ford": "th_ford", "The Stillness": "th_still", "The Night Hall": "th_hall", "Inside the Grandmother": "th_rings", "The Winter Den": "th_den"}, effects="BARSKOG"),
     # green downs full of barrows, and the dead have still got the vote (docs/haugland_brief.md; 60)
     "Haugland": dict(
-        open={"Haugland": "handbuilt_home_haugland"}, deeps="handbuilt_home_haugland_deeps", dungeon=("The Long Barrow",),
+        open={"Haugland": "handbuilt_home_haugland"}, deeps="handbuilt_home_haugland_deeps", dungeon=("The Long Barrow", "The Long Barrow: The House of Kings"),
         doors=[("Barskog", (80, 34), (80, 38), "cave_entrances/ent_gate_standing_stones", (9, 8), "Haugland", (134, 228))], biome="savanna",
         backgrounds={"Haugland": "th_mounds", "Tingstad": "th_tingstad", "The Speaking Ground": "th_speaking", "The Deep Graves": "th_deepgraves", "The Turned Stones": "th_turned", "The Long Barrow": "th_longbarrow", "The Hanging Graves": "th_hanging", "The Crowned Sett": "th_sett"}, effects="HAUGLAND"),
     # one roof, and a whole city under it, and a fire that's never been out (docs/stenhald_brief.md; 60)
     "Stenhald": dict(
-        open={"Stenhald": "handbuilt_home_stenhald"}, deeps="handbuilt_home_stenhald_deeps", dungeon=("The Long Feast",),
+        open={"Stenhald": "handbuilt_home_stenhald"}, deeps="handbuilt_home_stenhald_deeps", dungeon=("The Long Feast", "The Long Feast: The King's End"),
         doors=[("Haugland", (146, 16), (146, 20), "cave_entrances/ent_gate_standing_stones", (9, 8), "Stenhald", (132, 264)), ("Vidmark", (227, 110), (227, 114), "cave_entrances/ent_gate_standing_stones", (9, 8), "Stenhald", (16, 152)), ("Kvernfoss", (44, 12), (44, 16), "cave_entrances/ent_gate_standing_stones", (9, 8), "Stenhald", (247, 152))], biome="mythical_forest",
         backgrounds={"Stenhald": "th_longfire", "The High Seat": "th_highseat", "The Sledge Yard": "th_sledgeyard", "The Woodpile": "th_woodpile", "The Roof-Slide": "th_roofslide", "The Midden": "th_midden", "The Ash Heap": "th_ashheap", "The Long Feast": "th_feast", "The Chimney Stair": "th_chimney", "Under the Boards": "th_boards"}, effects="STENHALD"),
     # a rainforest with a town hung up in it on ropes, and at the deep end the rain's coming up (docs/regndal_brief.md; 60)

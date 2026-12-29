@@ -633,7 +633,7 @@
           "type": "kill_boss",
           "target": "King Skuli, Who's Got the Votes",
           "count": 1,
-          "zone": "long_barrow"
+          "zone": "long_barrow:_the_house_of_kings"
         }
       ],
       "accept_text": "He'll ask you how you are. You don't have to answer him, but I think that I'd find it hard not to.",
@@ -2104,12 +2104,12 @@
           "weapon_type": "tome",
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 26,
-            "intellect": 20
+            "spirit": 28,
+            "intellect": 22
           },
           "secondary_stats": {
-            "healing_power": 64,
-            "mp5": 5
+            "healing_power": 73,
+            "haste": 17
           },
           "armor_value": 0,
           "required_level": 60,
@@ -2131,11 +2131,11 @@
           "stat_template": "agi_physical",
           "primary_stats": {
             "agility": 38,
-            "stamina": 22
+            "stamina": 21
           },
           "secondary_stats": {
             "attack_power": 54,
-            "crit_chance_physical": 16
+            "hit_rating": 18
           },
           "armor_value": 399,
           "required_level": 60,
@@ -2152,11 +2152,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 38
+            "intellect": 39
           },
           "secondary_stats": {
             "spell_power": 49,
-            "crit_chance_spell": 14
+            "spell_hit_rating": 13
           },
           "armor_value": 163,
           "required_level": 60,
@@ -3143,12 +3143,12 @@
           "weapon_type": "bow",
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 24,
-            "intellect": 19
+            "agility": 27,
+            "intellect": 22
           },
           "secondary_stats": {
-            "attack_power": 40,
-            "crit_chance_physical": 12
+            "attack_power": 45,
+            "haste": 14
           },
           "armor_value": 0,
           "required_level": 60,
@@ -3169,11 +3169,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 47
+            "intellect": 52
           },
           "secondary_stats": {
-            "spell_power": 59,
-            "crit_chance_spell": 17
+            "spell_power": 66,
+            "haste": 17
           },
           "armor_value": 199,
           "required_level": 60,

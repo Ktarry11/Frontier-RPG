@@ -825,7 +825,7 @@
           "type": "kill_boss",
           "target": "Hraudung, Who Wouldn't Turn Back",
           "count": 1,
-          "zone": "upturned_keel"
+          "zone": "upturned_keel:_under_the_shelf"
         }
       ],
       "accept_text": "If the rowing stops, then stand still. They'll want to look at one another. I should think that it'll be a long time since they did.",
@@ -2927,8 +2927,8 @@
             "intellect": 43
           },
           "secondary_stats": {
-            "spell_power": 32,
-            "spell_hit_rating": 19
+            "spell_power": 54,
+            "haste": 14
           },
           "armor_value": 163,
           "required_level": 60,
@@ -2975,12 +2975,12 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 34,
-            "intellect": 34
+            "strength": 30,
+            "intellect": 30
           },
           "secondary_stats": {
-            "attack_power": 61,
-            "haste": 19
+            "attack_power": 55,
+            "crit_chance_physical": 16
           },
           "armor_value": 638,
           "required_level": 60,
@@ -3019,11 +3019,11 @@
           "stat_template": "spi_healer",
           "primary_stats": {
             "spirit": 20,
-            "intellect": 16
+            "intellect": 17
           },
           "secondary_stats": {
-            "healing_power": 52,
-            "crit_chance_spell": 13
+            "healing_power": 51,
+            "mp5": 4
           },
           "armor_value": 0,
           "required_level": 60,
@@ -3396,11 +3396,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 15
+            "intellect": 19
           },
           "secondary_stats": {
-            "spell_power": 33,
-            "haste": 9
+            "spell_power": 24,
+            "crit_chance_spell": 7
           },
           "armor_value": 78,
           "required_level": 60,
@@ -3417,11 +3417,11 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 12
+            "strength": 26
           },
           "secondary_stats": {
-            "attack_power": 34,
-            "hit_rating": 12
+            "attack_power": 23,
+            "crit_chance_physical": 7
           },
           "armor_value": 445,
           "required_level": 60,
@@ -3438,10 +3438,11 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 15
           },
           "secondary_stats": {
-            "healing_power": 34
+            "healing_power": 21,
+            "crit_chance_spell": 6
           },
           "armor_value": 205,
           "required_level": 60,

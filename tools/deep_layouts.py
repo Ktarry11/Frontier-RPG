@@ -83,6 +83,9 @@ def relay(ns):
         if not levels:
             continue
         P = ns["PLANS"][f]
+        for L in levels:
+            L.rooms = {n: (P["rooms"][n]["shape"], _mid(P["rooms"][n]["shape"])) if spec == SAME else spec for n, spec in L.rooms.items()}
+            L.links = [P["links"][ln] if isinstance(ln, int) else ln for ln in L.links]
         old = {n: _box(r["shape"]) for n, r in P["rooms"].items()}
         put = {n: (i, spec) for i, L in enumerate(levels) for n, spec in L.rooms.items() if n in old}
         lost = set(old) - set(put)
@@ -128,6 +131,10 @@ def relay(ns):
                 q["walls"] = {**q["walls"], **L.walls}
             q["seed"] = P["seed"] + 700 + i
             here = {r["floor"] for r in q["rooms"].values()} | {ln[2] for ln in q["links"]} | ({"pool"} if q["pools"] else set())
+            if "solid_floors" in q:                         # only what this floor's got
+                q["solid_floors"] = tuple(k for k in q["solid_floors"] if k in here)
+                if not q["solid_floors"]:
+                    del q["solid_floors"]
             q["glows"] = [g for g in P.get("glows", ()) if g[0] in here]
             nxt = levels[i + 1] if i + 1 < len(levels) else None
             if nxt:
@@ -162,6 +169,129 @@ def relay(ns):
 
 R = ring
 LAYOUTS = {}
+SAME = "same"           # a room that stays where it was drawn; and a number in a level's links is that link of the old plan
+# ============================================================================== the seven older dungeons, 29 Dec 2026: the ground floors stay as they were, and what's at the end of each has gone up (or down)
+# a leaf: a hull seen from above, with the keel down the middle of it
+LAYOUTS["The Upturned Keel"] = [
+    Level((244, 150), (36, 149), (36, 141), {
+        **{n: SAME for n in ("_under hatch a", "_under hatch b", "The Steering Hold", "The Rowing Deck", "_ua", "_ub", "The Mast-Step", "_ms", "The Bare Sea Bed")},
+        "The Stove-In Planks": (lobes((212, 74, 17, 14)), None, "frost", [("ashx_ice_stalagmites", 5), ("th_tarred_logs", 5), ("shipwreck_fragment", 5)])},
+        [0, 1, 2, 3, 4, 5, 7, ([(182, 74), (204, 74)], 13, "frost"), ([(212, 68), (212, 48)], 9, "frost")], packs=[(214, 78)]),
+    Level((240, 130), (26, 129), (26, 121), {
+        "The Stern-Post": (lobes((26, 66, 17, 15)), None, "frost", [("ashx_ice_stalagmites", 5), ("th_tarred_logs", 5), ("shipwreck_fragment", 5)]),
+        "The Prow": (poly((191, 38), (207, 42), (223, 54), (233, 66), (223, 78), (207, 90), (191, 94)), (212, 66))},
+        [([(26, 74), (26, 128)], 11, "deck"), ([(34, 58), (62, 36), (108, 24), (160, 28), (200, 52)], 11, "deck"), ([(34, 74), (62, 96), (108, 108), (160, 104), (200, 80)], 11, "deck"),
+         ([(36, 66), (198, 66)], 8, "frost"), ([(84, 32), (84, 66)], 8, "deck"), ([(146, 66), (146, 104)], 8, "deck")],
+        packs=[(26, 98), (58, 38), (108, 26), (160, 30), (60, 94), (108, 106), (160, 102), (84, 66), (128, 66), (168, 66)],
+        name="The Upturned Keel: Under the Shelf", stair=((212, 47), (212, 54)),
+        desc="There's a hole in her side, and you climb up through it, and you're standing on the bottom of the ship. It's all green and barnacled. The keel goes off in front of you like a road. You could reach up and touch the rock that she's caught on, and it's got ice hanging from it, and it creaks. Somebody's standing at the far end with his arms folded. He's got his back to you, and he's still looking ahead."),
+]
+# one enormous room with next to nothing in it, and two windows
+LAYOUTS["The Hollow Reeve"] = [
+    Level((172, 250), (52, 249), (52, 241), {
+        **{n: SAME for n in ("The Left Boot", "The Right Boot", "The Knee", "The Other Knee", "The Belt", "The Chest", "His Open Hand", "The Hand on the Staff")},
+        "Under His Collar": (lobes((86, 46, 24, 11)), None, "marble")},
+        [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, ([(86, 44), (86, 26)], 9, "marble")], packs=[(94, 48)]),
+    Level((204, 162), (102, 161), (102, 153), {
+        "Inside His Head": (lobes((102, 80, 60, 46)), None, "pale"),
+        "Behind the Mouth": (lobes((102, 50, 28, 18)), (102, 50)), "_mouth": (lobes((102, 40, 14, 4)), (102, 40)),
+        "The Left Eye": (lobes((174, 34, 20, 14)), (174, 34)),
+        "The Eye He Kept an Eye On": (lobes((30, 34, 20, 14)), None, "marble"), "His Good Ear": (lobes((22, 94, 14, 17)), None, "stone"), "His Bad Ear": (lobes((182, 94, 14, 17)), None, "stone")},
+        [([(102, 120), (102, 160)], 12, "marble"), ([(144, 54), (166, 42)], 11, "marble"), ([(60, 54), (38, 42)], 11, "marble"), ([(48, 90), (26, 94)], 10, "stone"), ([(156, 90), (178, 94)], 10, "stone")],
+        packs=[(102, 138), (74, 98), (130, 98), (62, 74), (142, 74), (30, 36), (22, 94), (182, 94)],
+        name="The Hollow Reeve: Inside His Head", stair=((86, 25), (86, 32)),
+        desc="It's empty. You could get the whole of Langskygge in here, and there'd be room over for the horses. There are two windows, a long way apart, and the light comes in and lies on the floor in two big rounds. When you cough it goes all the way round, and it comes back to you sounding like somebody older. There's some writing on the far wall, just behind the mouth. It's quite small, and it's low down, and you'd have to go right up to it."),
+]
+# a waffle: the beams of a roof, with a great deal of nothing in between
+LAYOUTS["The Tithe Barn"] = [
+    Level((210, 196), (30, 195), (30, 187), {
+        **{n: SAME for n in ("The Cat-Door", "Under the Boards", "The Good Sacks", "The Threshing Floor", "The Winnowing Door", "By the Stove")},
+        "The Foot of the Ladder": (lobes((46, 32, 26, 13)), None, "hay")},
+        [0, 1, 2, 5, 6, ([(36, 64), (40, 40)], 10, "sack"), ([(66, 36), (92, 48), (106, 80)], 12, "board"), ([(138, 84), (160, 60), (172, 38)], 11, "board"), ([(46, 26), (46, 11)], 9, "hay")], packs=[(52, 34), (156, 62)]),
+    Level((240, 176), (30, 175), (30, 167), {
+        "The Top of the Ladder": (lobes((30, 146, 14, 10)), None, "board"),         # the first room's the one that the door leads to (cave_kit)
+        "The Loft": (lobes((62, 32, 40, 17)), (62, 32)),
+        "The Last Bay": (lobes((206, 84, 26, 40)), (206, 84)),
+        "The Swallows' End": (lobes((186, 146, 20, 13)), None, "board")},
+        [([(30, 146), (30, 174)], 11, "board"), ([(30, 146), (176, 146)], 9, "board"), ([(30, 98), (186, 98)], 9, "board"), ([(80, 50), (186, 62)], 9, "board"),
+         ([(30, 146), (30, 40)], 9, "board"), ([(84, 146), (84, 44)], 9, "board"), ([(138, 146), (138, 56)], 9, "board")],
+        packs=[(30, 122), (30, 72), (84, 146), (138, 146), (84, 98), (138, 98), (56, 98), (112, 54), (138, 76), (188, 146), (164, 98)],
+        name="The Tithe Barn: The Rafters", stair=((46, 10), (46, 17)),
+        desc="It's all beams up here, and each one's as wide as a cart road, and in between them there isn't anything. You look over the edge. There's the threshing floor, and it's the size of a tablecloth. There's a cloud, a small one, and it's got its own swallows. Something's plaited a ribbon round every beam, all the way along to the end. They're tied in very neat bows."),
+]
+# a pair of antlers, and he's sitting in between them
+_L = [(104, 158), (72, 150), (50, 126), (46, 94), (58, 62), (92, 42)]
+LAYOUTS["The Night Hall"] = [
+    Level((196, 178), (28, 177), (28, 169), {
+        **{n: SAME for n in ("The Tracks in the Snow", "The Porch", "The Long Table", "The Dancing Floor", "The Cloakroom", "Past the Last Lamp")},
+        "The Back Door": (rect(140, 108, 176, 134, 3), None, "plank")},
+        [0, 1, 2, 3, 5, 6, ([(108, 118), (146, 120)], 13, "plank"), ([(158, 112), (158, 92)], 9, "snow")], packs=[(164, 122)]),
+    Level((224, 206), (112, 205), (112, 197), {
+        "The Edge of the Trees": (lobes((112, 166, 22, 15)), None, "snow"),
+        "The High Seat": (lobes((112, 40, 29, 26)), (112, 40)),
+        **{n: (lobes((x, y, 14, 11)), None, "snow") for n, x, y in (("The Wrong Turning", 20, 112), ("The Lamp That's Out", 17, 68), ("Somebody's Mitten", 32, 24),
+                                                                   ("The Other Wrong Turning", 204, 112), ("The Snowed-Up Cart", 207, 68), ("The Owl's Tree", 192, 24))}},
+        [([(112, 170), (112, 204)], 12, "snow"), (_L, 11, "snow"), ([(224 - x, y) for x, y in _L], 11, "snow")] +
+        [([(a if s else 224 - a, b), (c if s else 224 - c, d)], 8, "snow") for s in (1, 0) for a, b, c, d in ((62, 140, 18, 112), (46, 100, 12, 68), (54, 70, 30, 22))],
+        packs=[(112, 186), (72, 150), (152, 150), (48, 112), (176, 112), (52, 78), (172, 78), (74, 52), (150, 52), (20, 112), (210, 70), (32, 26), (204, 112)],
+        walls={"wall": ("thunvald/th_pine_needles", .36)}, name="The Night Hall: The Ride", stair=((158, 91), (158, 98)),
+        desc="It's the wood again, and it's the same snow, but there's a road cut through it, and it's been ridden on every night for a very long time. It goes two ways, and they both bend round, and they've got little paths coming off them that don't go anywhere. There's a lamp in every tree. You can hear somebody reading out names, up ahead. He gets to the end of them, and he stops, and he waits to see if anybody answers."),
+]
+# a cog: a wheel with its teeth on the outside, and the stone in the middle
+_T = [math.radians(a) for a in (0, 32, 64, 116, 148, 180, 212, 244, 270)]
+LAYOUTS["The Ninth Mill"] = [
+    Level((204, 220), (102, 219), (102, 211), {
+        **{n: SAME for n in ("The Tail-Water", "The Wheel-Pit", "The Pit Floor", "The Great Spur", "The Hopper Room", "The Bolting Loft")},
+        "The Sack Hoist": (rect(106, 32, 146, 60, 3), None, "plank")},
+        [0, 1, 2, 3, 4, 5, 6, ([(70, 40), (112, 45)], 12, "flour"), ([(116, 92), (126, 54)], 11, "plank"), ([(126, 38), (126, 16)], 9, "plank")], packs=[(130, 48)]),
+    Level((240, 214), (118, 213), (118, 205), {
+        "_axle": (lobes((118, 170, 15, 10)), None, "plank"),
+        "The Stone Floor": (lobes((118, 104, 42, 30)), (118, 104)),
+        "The Attic": (lobes((212, 36, 22, 17)), (212, 36))},
+        [([(118, 164), (118, 212)], 12, "plank"), (R(118, 104, 80, 64, n=40), 12, "plank"), ([(118, 42), (118, 82)], 12, "plank"), ([(178, 62), (204, 42)], 10, "plank")] +
+        [([(round(118 + 80 * math.cos(t)), round(104 + 64 * math.sin(t))), (round(118 + 101 * math.cos(t)), round(104 + 82 * math.sin(t)))], 14, "plank") for t in _T],
+        packs=[(118, 184), (56, 144), (180, 144), (38, 104), (198, 104), (56, 64), (118, 40), (22, 104), (214, 104), (82, 46), (150, 46)],
+        name="The Ninth Mill: The Wheel's Back", stair=((126, 15), (126, 22)),
+        desc="You're on the wheel. It's lying flat, and it's as big as a village, and it's got teeth all round the edge that you could build a house on. It's moving. You don't see it, but you look at the wall, and then you look at it again, and it's a different bit of wall. The stone's in the middle, and there's one way across to it. It's gone round so often that it's worn a path in the air, and you can feel the edge of it as you walk by."),
+]
+# a parliament: three benches bent round one chair
+LAYOUTS["The Long Barrow"] = [
+    Level((204, 172), (102, 171), (102, 163), {
+        **{n: SAME for n in ("The Passage", "The Doorkeeper's Lodge", "The Double Bed", "The Counting Room", "The Grave Goods")},
+        "The Robing Room": (rect(70, 36, 112, 62, 3), None, "flag")},
+        [0, 1, 2, 3, 4, ([(130, 54), (106, 49)], 11, "flag"), ([(91, 42), (91, 20)], 9, "flag")], packs=[(84, 50)]),
+    Level((228, 178), (176, 177), (176, 169), {
+        "The Clerk's Table": (lobes((172, 146, 24, 14)), None, "slab"),
+        "The End of the Passage": (lobes((114, 38, 30, 25)), (114, 38)),
+        "The Back Room": (lobes((24, 34, 18, 14)), (24, 34)),
+        "The Obliging Side": (lobes((56, 112, 22, 15)), None, "slab"), "The Other Side": (lobes((194, 84, 18, 20)), None, "slab")},
+        # closed at both ends and cut through by aisles, like the seats of a theater. (It mustn't look like a candlestick: it did, the first time)
+        [(R(114, 38, r, q, 14, 166), 9, "slab") for r, q in ((52, 46), (76, 72), (100, 98))] +
+        [([(round(114 + 52 * math.cos(t)), round(38 + 46 * math.sin(t))), (round(114 + 100 * math.cos(t)), round(38 + 98 * math.sin(t)))], 10, "flag") for t in map(math.radians, (14, 62, 118, 166))] +
+        [([(172, 148), (160, 120)], 12, "slab"), ([(24, 38), (20, 60)], 9, "dark"), ([(114, 84), (114, 58)], 12, "flag")],
+        packs=[(176, 158), (150, 128), (112, 134), (58, 114), (22, 74), (196, 84), (114, 110), (62, 88), (166, 88), (40, 64), (90, 78), (140, 78)],
+        name="The Long Barrow: The House of Kings", stair=((91, 19), (91, 26)),
+        desc="It's a big half-round room, and it's all benches, and they go down in steps to one chair. Every place has got a name on it, and a cushion, and a little bell. Most of them are full. They're very old kings, and some of them are asleep, and one of them's brought his own sandwiches. They all look round when you come in. There's a bit of whispering, and somebody writes something down. You've got a feeling that you've just been counted."),
+]
+# a cup with two handles: up the stem, and the king's in the bowl of it
+_H = [(72, 58), (34, 44), (18, 72), (32, 104), (78, 96)]
+LAYOUTS["The Long Feast"] = [
+    Level((212, 180), (106, 179), (106, 171), {
+        **{n: SAME for n in ("The Little Door", "The Long Board", "The Spit", "The Dish", "The Corner Table", "The Verse")},
+        "Below the Salt": (lobes((106, 46, 28, 15)), None, "cloth")},
+        [0, 1, 2, 3, 4, 5, ([(106, 78), (106, 50)], 15, "cloth"), ([(106, 40), (106, 20)], 9, "cloth")], packs=[(116, 48)]),
+    Level((220, 200), (110, 199), (110, 191), {
+        "The Children's Table": (rect(58, 166, 162, 186, 3), None, "board"),
+        "_knot": (lobes((110, 142, 20, 12)), None, "board"),
+        "The Top of the Table": (lobes((110, 72, 48, 38)), (110, 72)),
+        "The Next Morning": (lobes((24, 74, 18, 16)), (24, 74))},
+        [([(110, 180), (110, 198)], 12, "board"), ([(110, 172), (110, 102)], 13, "cloth"), (_H, 10, "board"), ([(220 - x, y) for x, y in _H], 10, "board")],
+        packs=[(76, 176), (144, 176), (110, 142), (110, 122), (186, 44), (202, 72), (188, 102), (34, 100)],
+        name="The Long Feast: The King's End", stair=((106, 19), (106, 26)),
+        desc="It's quieter at this end. The cloth's better, and so are the forks, and nobody's singing. There's a way round behind the chairs on both sides, for whoever's bringing the gravy, and it's worn right down into the stone. The king's got a carving knife in his hand. He's got a boar in front of him with an apple in its mouth, and it's still steaming. He's looking at his cup. Everybody's looking at him, and they've all got their plates held out."),
+]
+
+
 # ============================================================================== Sotviken
 # a warehouse: five long aisles between the racks, and a road across each end of them. Then up the stair to the offices, which look out over the harbor and go round with it
 LAYOUTS["The Long Store"] = [
@@ -671,6 +801,13 @@ LAYOUTS["Behind the Last Fall"] = [
 
 #: what the Atlas says about the second floors (data/atlas/lore.json)
 LORE = {
+    "The Upturned Keel: Under the Shelf": "It was the last thing that anybody on the pier saw of her, her whole bottom coming up green into the light, with the water running off. She's caught there by the keel. He was thrown clear when she turned over, and he landed on his feet, and he walked up to where the front of his ship ought to be. He's been giving orders from there. They can still hear him, down on the benches.",
+    "The Hollow Reeve: Inside His Head": "The carvers asked him what he'd like put in it, and he said that they should leave it. They thought that he was being modest. He came up here every day for fifty years, by himself, with a chair. You can see where the chair was. It's in the one place where you can't see anything of what he did.",
+    "The Tithe Barn: The Rafters": "It's a long way up, and nobody goes. There's a beam missing, and there are nine hundred years of swallows. When the last sheaf got up off her chair she didn't go out by the door. She went up the ladder, one rung at a time, with her ribbon trailing. You can see the whole farm from the end bay, and you can see what's on it, and who's had some.",
+    "The Night Hall: The Ride": "There's a road through the wood that's only there while there's somebody missing. He rides it every night, both ways round. He'll have gone by the same tree some four hundred thousand times. If you stood on top of the hall and looked down on it, and you had enough lamps, then you'd see what it was that he's been drawing. He's never seen it himself. He's always been on it.",
+    "The Ninth Mill: The Wheel's Back": "The millers go up there once a year to grease the teeth, and they hold hands. You've got to walk against it, or you'll end up where you started. Eyvind's grandfather used to do it with a tray. There's only the one way over to the stones, and it comes round every four minutes, and if you miss it then you'll have to wait.",
+    "The Long Barrow: The House of Kings": "They never had one when they were alive. A king's a king, and there's only ever the one of him. But there are sixty-one of them on the hill, and they've got all the time in the world, and it was Skuli who thought of chairs. He says that everybody's to have a turn. He's drawn up the list of whose turn it is.",
+    "The Long Feast: The King's End": "You could tell how you stood with him by how near you were to the salt. The clever ones got themselves put close, so that they'd be there when he said something. They've been sitting there with their mouths a little bit open for eight hundred and twelve years. Somebody down at the children's table asked what was taking so long, and she was told to hush.",
     "The Rain-Wives' Hall: The Low Water": "Everything that falls on Regndal comes through here in the end. The Rain-Wives built their hall over the top of it, so that they could hear it going by. There's one drop in it that Ragnfrid's been listening for since she was a bride. She'd know it if it came. She's sent away everybody who's told her that it won't.",
     "The Losers' Hall: Under the Lake": "It's the bottom of the lake at Holmgang, and somebody's put a window in it. If you lost a duel then you went down the ladder, and you hung up your coat, and you had your dinner with the rest of them. But there's one man down here who never lost. He came down by himself to see what they were all laughing about, and nobody's ever told him.",
     "Behind the Face: The Gallery": "The carver of Stenmel only ever wanted to make the one face. He got it wrong, and he'd turn it to the wall, and he'd start again. This is where they've ended up. If you walk along it from one end to the other, then you can watch somebody growing old. The last one hasn't got a sheet over it because it's finished. It's got a sheet over it because it's *right*.",

@@ -122,7 +122,7 @@ Kept up to date in the same commit as the work. "Built" means that its checks pa
 | Dypnatt, with Under the Dropped Stitch, the King's Side of the Loft and Inside the Hollow Root. It's under Myrvann | Built (28 Dec) | `docs/dypnatt_brief.md` |
 | Battle backgrounds for step 3 | They borrow. The prompts are ready (28 Dec) | `docs/thunvald_step3_background_prompts.md` |
 | Battle backgrounds for step 1 (32 of Kyle's paintings, and 25 that borrow one in another light) | Built (27 Dec) | `docs/thunvald_background_prompts.md`, `tools/thunvald_paintings.py` |
-| New shapes for the dungeons and caves from Regndal on, and second floors | Built (28 Dec) | `tools/deep_layouts.py` |
+| New shapes for the dungeons and caves from Regndal on, and a second floor for all eighteen dungeons | Built (28 Dec; the seven older ones on 29 Dec: Under the Shelf, Inside His Head, the Rafters, the Ride, the Wheel's Back, the House of Kings, the King's End) | `tools/deep_layouts.py` |
 | Sotviken, with the Long Store, Down the Runs and the Lamp Cellar | Built (28 Dec): 35 quests, its callboard, and its mythic wing, the Tin Room | `docs/sotviken_brief.md` |
 | Hjarteslag, with the Drumhold, Behind the Gills and the First Hook | Built (28 Dec): 35 quests, its callboard, and its mythic wing, the Pipe Loft | `docs/hjarteslag_brief.md` |
 | Kongsfall, with the Long Audience, Under the Gold and the Cave With No Rock in It | Built (28 Dec): 35 quests, its callboard, and its mythic wing, Number Three. The raid isn't | `docs/kongsfall_brief.md` |

@@ -17,7 +17,7 @@ LANE, GRAVE, TABLE = "The Night Hall: The Outside of the Door", "The Long Barrow
 FLOORS = (LANE, GRAVE, TABLE)
 OUTSIDE = {
     "The Night Hall": ("The Night Hall", (96, 12), (96, 17)),
-    "The Long Barrow": ("The Long Barrow", (28, 26), (28, 31)),
+    "The Long Barrow": ("The Long Barrow", (44, 88), (44, 93)),
     "The Long Feast": ("The Long Feast", (169, 115), (169, 120)),
 }
 SLUG = {LANE: "outsidedoor", GRAVE: "firstgrave", TABLE: "undertable"}

@@ -313,6 +313,7 @@ TRASH = [
     ("Huntsman's Calling Horn", "off_hand", "tome", "m_mp5", "He'd blow it once, and everybody would look at the same person.", N),
     ("Post-Hung Pelt", "back", "cloth", "h_both", "It blinked, so it was coming with you.", N),
     ("Chain for Two Hounds", "waist", "mail", "a_crithaste", "It's better with one.", N),
+    ("Stargazer's Plated Cord", "waist", "plate", "c_crithaste", "There's one notch for every night that it was clear. There are eleven.", N),
     ("Mourner's Kneeling-Straps", "legs", "plate", "t_def", "Worn through at the knees, both of them.", N),
     ("Wailer's String", "wrist", "cloth", "c_hit", "Tie one end to somebody you trust.", N),
     ("Lesson-Rod of the Elder Rise", "main_hand", "staff", "c_spirit", "He'd tap the board with it, and there wasn't a board any more.", N),

@@ -12,6 +12,7 @@ HARD CONTRACTS (world/homebrew_zones.py): DOOR, START and OUTSIDE.
 import numpy as np
 
 from tools.cave_kit import CaveKit, contours, heaps, lobes, petals, poly, rect, room
+from tools.deep_layouts import relay
 
 HALL, INSIDE, DEN = "The Night Hall", "Inside the Grandmother", "The Winter Den"
 FLOORS = (HALL, INSIDE, DEN)
@@ -98,6 +99,7 @@ def packs(name):
 
 _AIR = {HALL: dict(shade={"layer": "shade_cave_vignette", "strength": .16}, particles={"sprites": ["p_snow_soft", "p_snow_soft"], "count": 14, "size": .36, "fall": 34, "wind": 2, "sway": 10, "spin": 8}), INSIDE: dict(shade={"layer": "shade_cave_vignette", "strength": .12}, weather=[{"layer": "atm_golden_motes", "strength": .16, "floor": .06, "tile": 15, "speed": (0, -1)}]), DEN: dict(shade={"layer": "shade_cave_vignette", "strength": .18})}
 _SLUG = {HALL: "hall", INSIDE: "rings", DEN: "den"}
+relay(globals())
 for _f_, _p in PLANS.items():
     _s = _SLUG[_f_]
     _p.update(size=SIZE[_f_], door=DOOR[_f_], start=START[_f_], desc=DESC[_f_], region=REGION[_f_], slug="barskog_" + _s, baked=f"assets/tiles/thunvald/baked_{_s}", packs=packs(_f_), effects=_AIR[_f_])

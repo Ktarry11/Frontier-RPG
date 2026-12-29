@@ -37,6 +37,17 @@ Five things, his words in short. Auto-Battle, the dungeon finder, the mail, Pres
 - **Hidden levels under the homebrew dungeons.** The skull zones and frontier zones that Kyle asked for on 25 Dec 2026 are in: every homebrew zone over level 6 has one now, and the game has 48 skull and 16 frontier. What's left of that is a hidden level for some of the new dungeons (there are 9 in the game, and the first of the homebrew ones is done). Every new zone from here on gets its own as it is built. Names and counts only, never where
 - More levelling zones in Kalimdor, the Eastern Kingdoms and Caelora, homebrew like the Underdark, each with its dungeon (same brief). Thirteen are built, from 6 to 50, and Dustwallow Marsh with them (the `docs/*_brief.md` of each)
 
+## CLASS WEAPONS (Kyle, 29 Dec 2026; an idea, and not started)
+"What I think would be cool in the T1 or end game Dungeons....are actual dungeon chains or open world chains for players.... Quests that give class specific gear or
+changing weapons". He sent the Priest's staff and the Hunter's bow from Classic. Checked that day: there isn't a quest in the game that's only for one class.
+Claude's sketch, for him to change:
+- One chain for each of the 32 classes, at level 60. Something drops for you in a T1 raid or a heroic, and it isn't finished. Five or six quests through dungeons and the open world finish it.
+- The last step's on your own, with your party looking on, and it tests what your class is for: a healer keeps somebody alive, a tank holds a door, a hunter kites.
+- The weapon's bound to you, about item level 78, with an effect of its own, and it **changes**: use it out of a fight and it turns into its other self, so one weapon does two of the class's specs.
+- Our own weapons, names and stories. Nothing copied.
+- Start with three (Priest, Hunter, Warrior), let people play them, and then do the rest in batches.
+- Needs: a quest that only one class can take, a fight that your party sits out, and an item with two forms.
+
 ## 1. Next builds (Kyle, 21 Dec 2026)
 - **Asked for on 24 Dec 2026** (Kyle): "the whole multi-player aspected", tested with a host and friends in separate games: grouping, quests,
   dungeons, raids, loot, trading, and dropping out in the middle of a fight, with everything that's been built since.

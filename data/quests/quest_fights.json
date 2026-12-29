@@ -10728,236 +10728,6 @@
       "where": "the fence at the Rupture",
       "callboard": true
     },
-    "vdm_no_shade_at_noon": {
-      "zone": "Vidmark",
-      "at": [
-        145,
-        138
-      ],
-      "radius": 6,
-      "level": 60,
-      "waves": [
-        [
-          "Noon-Struck Stone",
-          "Shadeless Vulture"
-        ],
-        [
-          "Noon-Struck Stone",
-          "Noon-Struck Stone",
-          "Shadeless Vulture"
-        ],
-        [
-          "Noon-Struck Stone",
-          "Noon-Struck Stone",
-          "Noon-Struck Stone"
-        ]
-      ],
-      "where": "the Bright Side, at noon",
-      "intro": "Asa's got the little ones under the carts, and she's got everybody else round the outside, holding up blankets. There aren't enough blankets.\n\n\"It's only an hour,\" she says. \"It's the stones that you've got to watch.\"\n\nThe two stripes of shade have been getting shorter all morning. They go in between the tents, and they get as thin as a rope, and they aren't there. Out on the grass something goes *crack*.",
-      "between": [
-        "There's a chunk of somebody's knee rolling down on the camp, and it's so hot that the grass is smoking behind it. \"They were never fixed on right,\" says Asa. She's got a tent pole. \"They'd stopped, you see. Nobody ever came to do the edges.\"",
-        "Your boots are sticking to the ground. There's a very small voice from under a cart. It's counting to a hundred. It's got to fifty-one three times. \"You're doing well,\" says Asa to it. \"What comes next?\""
-      ],
-      "won": "There's a line on the grass, by your foot. It's gray, and it's as thin as a hair. You move your boot, and it's still there.\n\nNobody cheers about it. They get the babies out from under the cart, and they lay them down in it, end to end, like loaves.\n\n\"There he is,\" says Asa. \"He's always back by one o'clock.\" She puts her hand flat on the shadow of a shin. \"He's never been late in his life,\" she says.",
-      "tune": {
-        "damage": 3.2,
-        "health": 1.25
-      },
-      "objective": "vdm_no_shade_at_noon"
-    },
-    "vdm_they_stood_up": {
-      "zone": "Vidmark",
-      "at": [
-        160,
-        132
-      ],
-      "radius": 6,
-      "level": 60,
-      "waves": [
-        [
-          "Shade-Warden",
-          "Polisher of the Reeve"
-        ],
-        [
-          "Polisher of the Reeve",
-          "Shade-Warden",
-          "Polisher of the Reeve"
-        ],
-        [
-          "Noon-Struck Stone",
-          "Shade-Warden",
-          "Noon-Struck Stone",
-          "Shade-Warden"
-        ]
-      ],
-      "where": "the Bright Side, at noon",
-      "intro": "It's noon, and Langskygge ought to be moving. You can see it from here, all of the carts, and the brewhouse with its chimneys. It gives a jerk, and off it goes.\n\nIt's coming the wrong way.\n\nIt comes out over the edge of the shade, and it doesn't stop. There's a sort of groan goes up from it, three hundred wheels all together. Askild's walking in front, with his hat off. He's gone red already.\n\nThere are some who've stayed behind on the green grass. They've got spears, and they're running to cut him off.",
-      "between": [
-        "\"You'll all burn up!\" one of the wardens is shouting. \"There's the *children*, man!\"\n\n\"There've been children out here for ninety years,\" says Askild. He doesn't raise his voice. \"I never asked if they burned.\"",
-        "\"He's standing on it,\" says Runolf. He's got his thumb up at the sun. \"He's standing right in the way of it. Look at your feet.\"\n\nYou look down, and there's a shadow on the grass that wasn't there before, and it's got a big nose, and it's bald. There's another one coming up alongside of it."
-      ],
-      "won": "It's all over. The wardens have put their spears down, and they're looking at what the rest of them have done.\n\nThe whole of Langskygge's standing in a line. They're shoulder to shoulder, four hundred of them, with their backs to the sun. Nobody told them to. There's a brewer, and there's a wheelwright, and there's a very old man on a box. And their shadows have all run together, and it's as wide as a street, and it goes right over the camp from the one end to the other.\n\nUnder the cart somebody's stopped counting. A little girl with a peeling nose comes out. She looks at the shade. She puts one toe over the line.\n\n\"It's *cold!*\" she says.",
-      "tune": {
-        "damage": 3.2,
-        "health": 1.25
-      },
-      "objective": "vdm_they_stood_up"
-    },
-    "snv_first_night": {
-      "zone": "Sunnavang",
-      "at": [
-        46,
-        128
-      ],
-      "radius": 6,
-      "level": 60,
-      "waves": [
-        [
-          "Barley Mouse",
-          "Barley Mouse",
-          "Barley Mouse"
-        ],
-        [
-          "Harvest Beetle",
-          "Harvest Beetle",
-          "Barley Mouse"
-        ],
-        [
-          "Barley Mouse",
-          "Harvest Beetle",
-          "Barley Mouse",
-          "Barley Mouse"
-        ]
-      ],
-      "where": "the Lying-Down, at night",
-      "intro": "It gets dark all at once down here. The light goes up the stalks, and it goes off the top, and that's the end of it.\n\nVrakka's got everybody round the fire with their backs to it. There's a rustling in the rows. It goes along on the one side, and it stops, and then it goes along on the other.\n\n\"That's the wind,\" says Nibs.\n\n\"The wind hasn't got a *tail*, Nibs,\" says Vrakka.",
-      "between": [
-        "\"They're *mice!*\" Nibs is shouting. He sounds quite insulted. \"They're only mice! I've got mice at *home!*\"",
-        "Zenjo's hitting one of them with the stick that he was cooking on. It's as long as he is. There's a new noise out there now, a sort of a clicking, like somebody walking in very big wooden shoes."
-      ],
-      "won": "The rows have gone quiet. You can hear the fire again.\n\nThen, a long way up, and a long way off, there's a light. It's a lantern. It's swinging, the way that it does when somebody's walking, and it's as high up as a mountain. There's a voice comes down with it.\n\n\"*Hello?*\" it says. \"*Is there something in my barley?*\"\n\nNobody says anything for a bit.\n\n\"Right,\" says Vrakka, very quietly. \"Nobody bite him.\"",
-      "tune": {
-        "damage": 3.2,
-        "health": 1.25
-      },
-      "objective": "snv_first_night"
-    },
-    "snv_the_beat": {
-      "zone": "Sunnavang",
-      "at": [
-        220,
-        104
-      ],
-      "radius": 6,
-      "level": 60,
-      "waves": [
-        [
-          "Red Stalk",
-          "Red Stalk"
-        ],
-        [
-          "Red Stalk",
-          "Red Stalk",
-          "Field Raven"
-        ],
-        [
-          "Red Stalk",
-          "Red Stalk",
-          "Red Stalk",
-          "Red Stalk"
-        ]
-      ],
-      "where": "the Red Acre",
-      "intro": "You stand in the middle of it, where Sigurd told you to. It's very quiet. The ground's soft, and it's warm.\n\nIt takes you a while to notice. It's in the stalks. They're all leaning over to the north, and they're all going up and down a little bit, very slowly, together. It's like being on somebody's chest when they're asleep.\n\nThen it misses one.\n\nThe whole field stops. It holds its breath. And right at the edge of it, all along the row, some of them turn round.",
-      "between": [
-        "It's started again, and it's faster. They're pulling up their feet. They come up out of the ground with a noise like a boot out of mud.",
-        "\"I only tipped it the once!\" Sigurd's yelling from the gate. \"It was *raining!*\""
-      ],
-      "won": "That's the end of it. The last of them goes over quite gently, and it lies there with its ear to the north.\n\nThe rest of the field's going up and down again, as slow as ever. You've got your hand on your own chest. You don't know how long you've had it there.\n\nIt isn't keeping the same time. You find that you're very glad about that.",
-      "tune": {
-        "damage": 3.2,
-        "health": 1.25
-      },
-      "objective": "snv_the_beat"
-    },
-    "kvf_the_gates": {
-      "zone": "Kvernfoss",
-      "at": [
-        44,
-        30
-      ],
-      "radius": 6,
-      "level": 60,
-      "waves": [
-        [
-          "Loose Water",
-          "Loose Water"
-        ],
-        [
-          "Race Otter",
-          "Race Otter",
-          "Race Otter",
-          "Loose Water"
-        ],
-        [
-          "Loose Water",
-          "Loose Water",
-          "Loose Water",
-          "Weir Heron"
-        ]
-      ],
-      "where": "the Headrace, by the gates",
-      "intro": "There's a wheel on the gate that's as tall as a house, and it hasn't been turned since before anybody was born. It takes eight of them. There's one from every mill, and they've all got a hand on it.\n\nRuna's standing on the wall, where they can see her. She puts up one finger. She puts up two.\n\nIt goes round. It screams, and you see it, and you can't hear it. The gate comes down a foot, and the whole river stops, and it looks round to see who did that.",
-      "between": [
-        "It's piled up behind the gate, and it's getting taller. Some of it's climbing over. There are otters coming with it, and they're furious.",
-        "\"HOLD IT UP THERE!\" You can see Ulf's mouth doing it. All eight of them are leaning on that wheel with their boots sliding, and Runa's got both her hands held out flat, and that means *nearly*."
-      ],
-      "won": "The gate drops, and you feel it come up through your feet.\n\nThe water goes back from the gate a little way, and it turns round, and it lies down. Then the last of it goes by you down the channel, past the first mill, and round the bend.\n\nAll eight of them are looking at each other. You can hear somebody breathing, and it's Ulf. He's put both his hands over his mouth.",
-      "tune": {
-        "damage": 3.2,
-        "health": 1.25
-      },
-      "objective": "kvf_the_gates"
-    },
-    "kvf_white_out": {
-      "zone": "Kvernfoss",
-      "at": [
-        214,
-        144
-      ],
-      "radius": 6,
-      "level": 60,
-      "waves": [
-        [
-          "Flour Moth",
-          "Flour Moth",
-          "Flour Moth"
-        ],
-        [
-          "Heap of Flour",
-          "Flour Moth",
-          "Flour Moth"
-        ],
-        [
-          "Heap of Flour",
-          "Heap of Flour",
-          "Flour Moth",
-          "Flour Moth"
-        ]
-      ],
-      "where": "the White Bank, at dusk",
-      "intro": "The lamp's lit, and it's standing on a barrel in the middle of all that white. You sit down behind the cart, and you wait.\n\nThey come up out of the drifts one at a time. They shake themselves, and there's a puff, and they go round and round the lamp with a noise like somebody beating a rug.",
-      "between": [
-        "One of the drifts has sat up. It's looking at the lamp as well. It holds out a hand to it, and the hand falls off, and it seems surprised.",
-        "Siv's come out in her nightgown with a shovel. \"IS IT WORKING?\" she shouts, and you nod at her, and she comes down and hits one."
-      ],
-      "won": "You blow out the lamp. It's all come down, and it's settling, and it's very quiet to look at.\n\nThere's somebody at the window of the mill across the way. He's holding up a lamp of his own. He moves it up, and down, and then he stops, as if he'd lost his nerve.\n\n\"That's only Finn,\" says Siv, quite close to your ear. \"I expect that he's saying it's late.\" She stands and looks at it for a bit longer than she'd need to.",
-      "tune": {
-        "damage": 3.2,
-        "health": 1.25
-      },
-      "objective": "kvf_white_out"
-    },
     "sot_the_dark_night": {
       "zone": "Sotviken",
       "at": [
@@ -11037,124 +10807,6 @@
       },
       "objective": "hja_the_long_stop"
     },
-    "skv_nine_strokes": {
-      "zone": "Skarhavn",
-      "at": [
-        138,
-        211
-      ],
-      "radius": 6,
-      "level": 60,
-      "waves": [
-        [
-          "Skar Eagle",
-          "Skar Eagle",
-          "Skar Eagle"
-        ],
-        [
-          "Sky Ray",
-          "Skar Eagle",
-          "Sky Ray"
-        ],
-        [
-          "Sky Ray",
-          "Sky Ray",
-          "Sky Ray",
-          "Sky Ray"
-        ]
-      ],
-      "where": "the end of the pier, with your hands on an oar",
-      "intro": "They've tied a rope round the middle of an oar, so that you've got something to hold. There are thirty of them on the benches. You're standing on somebody's knee.\n\n\"It's nine strokes out,\" says Ketil. \"Anybody can do it out. It's with the water.\" He doesn't say anything about coming back.\n\n\"*Pull!*\" says Eivor, and thirty backs go over like one door shutting, and you go with them.",
-      "between": [
-        "That's three of them. The eagles have seen that there's something on the oar that's the right size for them. Nobody's stopped rowing. \"You keep on,\" says the knee that you're standing on. \"We'll sing a bit louder.\"",
-        "That's nine, and the noise has been getting up through your feet for some time. You look over the side, and you see the end of the sea.\n\nIt just goes. It goes over in one long green curve, and there are clouds down there, and there's something coming up through them with its wings out.\n\n\"Now *back!*\" roars Ketil."
-      ],
-      "won": "You don't remember all of it. There were eleven strokes on the way back, and somebody'd said that there'd be nine.\n\nYou can't open your hands. The knee that you're standing on belongs to a woman with one ear, and she takes hold of your fingers, one at a time, with two of hers, and she undoes them.\n\n\"That's an oar pulled,\" she says. \"Whose table's it eating at?\"\n\nAnd all thirty of them say, \"MINE!\"",
-      "tune": {
-        "damage": 3.2,
-        "health": 1.25
-      },
-      "objective": "skv_nine_strokes"
-    },
-    "skv_big_tide": {
-      "zone": "Skarhavn",
-      "at": [
-        129,
-        86
-      ],
-      "radius": 6,
-      "level": 60,
-      "waves": [
-        [
-          "Rower Who Got Up",
-          "Rower Who Got Up",
-          "Bailer Who Got Up"
-        ],
-        [
-          "Rower Who Got Up",
-          "Bailer Who Got Up",
-          "Rower Who Got Up",
-          "Bailer Who Got Up"
-        ],
-        [
-          "Rower Who Got Up",
-          "Rower Who Got Up",
-          "Rower Who Got Up",
-          "Rower Who Got Up"
-        ]
-      ],
-      "where": "the quay, when the tide's out",
-      "intro": "It's gone out. It went at four, and it hasn't stopped. There's no harbor. There's a wet black hill going down, with the longships lying about on it on their sides. Nobody's ever seen the bottom of it before, and somebody's found their anchor.\n\nVigdis has got her hand flat on the stone. She's got her eyes shut. \"It's stopped,\" she says. \"The Drum's stopped.\"\n\nThey're coming up the hill in rows. They're in step.",
-      "between": [
-        "\"I've got forty,\" says Vigdis. \"Forty, and nothing. They'll be running, up at Hjarteslag. They'll have the hammer up.\" She says it as if she was telling you about somebody lighting a stove.",
-        "It comes down the whole length of the sky, from the north. It's like one stroke on a drum that's as wide as the world. All of the windows ring. Every giant on the quay lets go of a breath, and a few of them laugh.\n\n\"*There* she goes,\" says Ketil. Far away down the black hill there's a white line, and it's coming back."
-      ],
-      "won": "They stop when the water gets to their knees. They all stop together, and they turn round.\n\nThere's a big one at the front with a crown on, and he hasn't got a face, but he's looking at the oars, and then he's looking at you. He puts up his hand, with the palm out flat.\n\n\"*Way enough,*\" says Hraudung.\n\nNinety oars go up. And the tide comes in over the top of them, as green as glass, right up to the third step, where it belongs.",
-      "tune": {
-        "damage": 3.2,
-        "health": 1.25
-      },
-      "objective": "skv_big_tide"
-    },
-    "skv_mind_your_head": {
-      "zone": "Skarhavn",
-      "at": [
-        138,
-        211
-      ],
-      "radius": 6,
-      "level": 60,
-      "waves": [
-        [
-          "Skar Eagle",
-          "Skar Eagle",
-          "Sky Ray"
-        ],
-        [
-          "Sky Ray",
-          "Sky Ray",
-          "Skar Eagle"
-        ],
-        [
-          "Sky Ray",
-          "Sky Ray",
-          "Skar Eagle",
-          "Skar Eagle"
-        ]
-      ],
-      "where": "the end of the pier, while the line's coming up",
-      "intro": "The rail creaks. Bersi's got the line round his back, and he's walking away down the pier with it, one great flat step after another.\n\n\"That's no haddock,\" he says.\n\nAmbrose hasn't said anything. He's got hold of the edge with both hands, and he's looking straight down. A very long way under you, coming up out of the cloud, there's a light. It's small and yellow, and it's swinging.\n\n\"That's a lamp,\" says Ambrose. \"That's *our* lamp.\"\n\nThe eagles have seen it as well.",
-      "between": [
-        "You can hear it now. It's thin, and it's a good way off, and it's somebody shouting. You can't make out the words, but you can tell that they've been at it for some time. \"She's all right,\" says Ambrose. \"She's telling them *off*.\"",
-        "There's a boat under the lamp. It's a little blue one, with a patch on it, and the hook's gone in through the ring at the front. There's a woman standing up in it, and she's hitting a ray on the nose with an oar."
-      ],
-      "won": "It bumps against the pier. It's hanging there on its nose, with everything that was in it down at the one end, and a hand comes up over the rail and puts a covered dish on the planks.\n\n\"It's Thursday,\" says the woman. She's out of breath. \"You said, 'I'll be back for my supper.' You said that on a *Thursday*, Ambrose Pell.\"\n\nHe's got both of his shoes on. He looks down at them. He looks up at her.\n\n\"It's gone cold,\" says Margaret, \"but you'll eat it.\"",
-      "tune": {
-        "damage": 3.2,
-        "health": 1.25
-      },
-      "objective": "skv_mind_your_head"
-    },
     "kon_nobody_let_go": {
       "zone": "Kongsfall",
       "at": [
@@ -11193,121 +10845,6 @@
         "health": 1.25
       },
       "objective": "kon_nobody_let_go"
-    },
-    "hgl_read_it_out": {
-      "zone": "Haugland",
-      "at": [
-        148,
-        84
-      ],
-      "radius": 6,
-      "level": 60,
-      "waves": [
-        [
-          "Thane Out of Bed",
-          "Kerbstone That Moved"
-        ],
-        [
-          "Thane Out of Bed",
-          "Thane Out of Bed",
-          "Grave-Candle"
-        ],
-        [
-          "Thane Out of Bed",
-          "Thane Out of Bed",
-          "Kerbstone That Moved",
-          "Grave-Candle"
-        ]
-      ],
-      "where": "the Speaking Ground, at dusk",
-      "intro": "Yrsa's standing on the stone in the middle, with the book open. The living are all down the one side, on the steps, with their hats in their hands. There's nobody on the other side. There's a lantern on every step.\n\n\"The motion,\" she says, \"is that it goes in the book.\"\n\nThe ground bumps, over by the road. There's a door open that wasn't. Somebody very tall's coming down the steps on the empty side, and he isn't coming to sit.",
-      "between": [
-        "\"I'll read it again,\" says Yrsa, and she does. She's got a big voice, and it only shakes the once. There are more of them on the top step. They don't look angry. They look as if they'd give anything not to have heard it.",
-        "Kettil's got a spade, and he's come to stand next to you. \"That's my great-uncle, and I shut his door for him. I'm ever so sorry, Uncle Bjarni,\" he says, and he hits him with it."
-      ],
-      "won": "They've stopped, all of them. The ones who can are sitting down. They've got their hands on their knees, and they're all on the one side, like a row of people at the dentist's.\n\n\"Three hundred and one,\" Yrsa reads, \"and three hundred and one.\"\n\nIt's so quiet that you can hear her put the stone down on the page, to keep the place.",
-      "tune": {
-        "damage": 3.2,
-        "health": 1.25
-      },
-      "objective": "hgl_read_it_out"
-    },
-    "hgl_sunday": {
-      "zone": "Haugland",
-      "at": [
-        58,
-        134
-      ],
-      "radius": 6,
-      "level": 60,
-      "waves": [
-        [
-          "Barrow Badger",
-          "Barrow Badger",
-          "Mound Owl"
-        ],
-        [
-          "Barrow Badger",
-          "Barrow Badger",
-          "Barrow Badger",
-          "Mound Owl"
-        ],
-        [
-          "Thane Out of Bed",
-          "Barrow Badger",
-          "Barrow Badger"
-        ]
-      ],
-      "where": "the third door on Kings' Row, on Sunday night",
-      "intro": "You put the plate down on the chair, and you sit down next to it. It's a cold night. There's a moon. There are plates outside all of the doors tonight, right along the hill, with a bit of steam coming off every one.\n\nThere's a rustling. There are about thirty noses.",
-      "between": [
-        "Solveig's coming up the road with a ladle. \"You leave that,\" she's saying. \"You leave that, that's *hers*.\"",
-        "The door's come open, only by about an inch. There's nobody there. The badgers have all sat down."
-      ],
-      "won": "They've gone off home. The steam's stopped.\n\nYou look at the plate, and it's empty. It's been wiped round with a bit of bread. The fork's been put straight.\n\nYou didn't see anybody. You were looking right at it.\n\nThe door's shut again. By the side of it there's a stone, and it's black on the one side, and it's white on the other. You'd have sworn that it had been the other way up.",
-      "tune": {
-        "damage": 3.2,
-        "health": 1.25
-      },
-      "objective": "hgl_sunday"
-    },
-    "stn_the_asking": {
-      "zone": "Stenhald",
-      "at": [
-        132,
-        74
-      ],
-      "radius": 6,
-      "level": 60,
-      "waves": [
-        [
-          "Guest Who's Had Enough",
-          "Guest Who's Had Enough"
-        ],
-        [
-          "Guest Who's Had Enough",
-          "Cup-Bearer",
-          "Feast-Hound"
-        ],
-        [
-          "Guest Who's Had Enough",
-          "Guest Who's Had Enough",
-          "Cup-Bearer",
-          "Cup-Bearer"
-        ]
-      ],
-      "where": "the High Seat, in front of the rug",
-      "intro": "It's very quiet. They've all come. They're standing on the benches, right down both sides, as far as you can see, and nobody's eating. You put the cup down on the bottom step, the way that Groa showed you.\n\n\"I've got a question for the Seat,\" you say.\n\nThe Queen opens her mouth. There's a bang behind you. It's the little door in the corner. Somebody's coming out of it with a napkin tucked into his beard, and he's looking for his cup.",
-      "between": [
-        "\"You'll sit *down*,\" says the Queen, and it isn't to you. She hasn't raised her voice. Two of the ones at the back sit down, on the floor, before they've thought about it.",
-        "Torfinn the steward's got hold of a candlestick. He's holding it by the wrong end. He's standing on the edge of the rug, and he's put himself in front of her."
-      ],
-      "won": "They've gone back in, and somebody's shut the door on them, and somebody else has leaned a table on it.\n\nThe cup's fallen over. It's rolled across the step, and it's stopped at the edge of the rug. There's a bit of blue light on it, from underneath.\n\nThe Queen looks at it for a while. Then she gets up out of the chair.\n\n\"Torfinn,\" she says, \"take the other end of this.\"",
-      "tune": {
-        "damage": 3.2,
-        "health": 1.25
-      },
-      "objective": "stn_the_asking"
     },
     "rgn_third_step": {
       "zone": "Regndal",
@@ -11691,83 +11228,6 @@
       },
       "objective": "dyp_here_it_comes"
     },
-    "bsk_the_quiet": {
-      "zone": "Barskog",
-      "at": [
-        120,
-        194
-      ],
-      "radius": 6,
-      "level": 60,
-      "waves": [
-        [
-          "Somebody Still Looking",
-          "Somebody Still Looking"
-        ],
-        [
-          "Rider at the Back",
-          "Somebody Still Looking",
-          "Somebody Still Looking"
-        ],
-        [
-          "Rider at the Back",
-          "Rider at the Back",
-          "Somebody Still Looking",
-          "Somebody Still Looking"
-        ]
-      ],
-      "where": "the Stillness, after dark",
-      "intro": "You're standing in the middle of the snow with Constance's candle. There aren't any tracks here but your own. The wood's creaking, and there's an owl, and somewhere a long way under your feet there's that slow *thump*.\n\nAnd then there isn't.\n\nThere isn't an owl either. You say something, and you don't hear it. You look down for your tracks, so that you'll know which way you came, and there aren't any.\n\nThere's somebody standing just on the edge of the light. He's got his hand up. He's taken you for somebody else.",
-      "between": [
-        "They're all round the edge of it now. They don't look angry. They look like people on a quay, when the boat's come in, and they're trying to see. One of them's got hold of your coat.",
-        "You can see their mouths going. It's the same thing, over and over. You can't hear it, and then you find that you can read it. \"*Which way?*\" they're saying. \"*Which way is it?*\""
-      ],
-      "won": "There's a horn. You *hear* it. It's the only thing in the world, and it goes through you like a warm drink.\n\nThey all turn round. They go, one after another, off between the trees, and the last of them looks back, and he gives you a small sort of a wave.\n\nSomething's got you by the sleeve. It's a dog. She's white, and you can see the snow through her. She doesn't pull. She only leans. She walks you a step at a time over the whole of that dark field, and she doesn't let go until you've got your hand on a gatepost, and there's a lamp.\n\nWhen you look down there's a wet patch on your cuff, and that's all.",
-      "tune": {
-        "damage": 3.2,
-        "health": 1.25
-      },
-      "objective": "bsk_the_quiet"
-    },
-    "bsk_eleven_doors": {
-      "zone": "Barskog",
-      "at": [
-        84,
-        100
-      ],
-      "radius": 6,
-      "level": 60,
-      "waves": [
-        [
-          "Three O'Clock Wolf",
-          "Three O'Clock Wolf",
-          "Wick-Moth"
-        ],
-        [
-          "Three O'Clock Wolf",
-          "Snow Lynx",
-          "Three O'Clock Wolf"
-        ],
-        [
-          "Snow Ape",
-          "Three O'Clock Wolf",
-          "Snow Lynx",
-          "Three O'Clock Wolf"
-        ]
-      ],
-      "where": "Lamp Lane, at night",
-      "intro": "It's three o'clock. The bolts ought to be going across.\n\nInstead there's a door open. It's Ingunn's, and there's a great yellow slab of light lying out over the snow. There's another one. They're coming out. They've got their coats on over their nightshirts, and every one of them's carrying a lamp.\n\nThey go down the lane, and there's somebody at every bend. They hold them up. You can see it all from here, right down through the wood, as far as the stair. It's like a string of beads.\n\n\"They'll come for the light,\" says Snorri. He means the wolves. \"They always do. You keep them off, and I'll keep it lit.\"",
-      "between": [
-        "The big sound's stopped, the one underneath. You feel it go. Everything's as quiet as wool, and at the bottom of the lane, one of the lamps goes out.\n\nYngvild's got her mouth open, and she's singing. You can't hear it. She doesn't stop.",
-        "Another one's gone. And then, very slowly, somebody walks back down the lane in the dark, and lights it again off his own. You see that it's Arnulf. His hand's shaking so much that it takes him three tries."
-      ],
-      "won": "There's the horn.\n\nNobody goes in. Nobody puts their head under a pillow. Halla's standing on her step, with her lamp in both hands, and she's as white as the snow.\n\nThey come up the lane. They're all sizes. They've got scythes with them, and there's one with a fishing rod. They look at every lamp as they go by, and they look at the faces, and now and then one of them stops.\n\nThere's a boy. He's twelve, or he was. He's got a bit of rope over his shoulder, and on the end of it there's a goat.\n\n\"I got her,\" he says. He looks up at the old woman on the step, and he frowns a little. And then he says, \"*Halla?* You've got *tall.*\"",
-      "tune": {
-        "damage": 3.2,
-        "health": 1.25
-      },
-      "objective": "bsk_eleven_doors"
-    },
     "nor_after_you": {
       "zone": "Nordglim",
       "at": [
@@ -11883,6 +11343,546 @@
         "health": 1.25
       },
       "objective": "hlm_everybody_up"
+    },
+    "skv_nine_strokes": {
+      "zone": "Skarhavn",
+      "at": [
+        138,
+        211
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Skar Eagle",
+          "Skar Eagle",
+          "Skar Eagle"
+        ],
+        [
+          "Sky Ray",
+          "Skar Eagle",
+          "Sky Ray"
+        ],
+        [
+          "Sky Ray",
+          "Sky Ray",
+          "Sky Ray",
+          "Sky Ray"
+        ]
+      ],
+      "where": "the end of the pier, with your hands on an oar",
+      "intro": "They've tied a rope round the middle of an oar, so that you've got something to hold. There are thirty of them on the benches. You're standing on somebody's knee.\n\n\"It's nine strokes out,\" says Ketil. \"Anybody can do it out. It's with the water.\" He doesn't say anything about coming back.\n\n\"*Pull!*\" says Eivor, and thirty backs go over like one door shutting, and you go with them.",
+      "between": [
+        "That's three of them. The eagles have seen that there's something on the oar that's the right size for them. Nobody's stopped rowing. \"You keep on,\" says the knee that you're standing on. \"We'll sing a bit louder.\"",
+        "That's nine, and the noise has been getting up through your feet for some time. You look over the side, and you see the end of the sea.\n\nIt just goes. It goes over in one long green curve, and there are clouds down there, and there's something coming up through them with its wings out.\n\n\"Now *back!*\" roars Ketil."
+      ],
+      "won": "You don't remember all of it. There were eleven strokes on the way back, and somebody'd said that there'd be nine.\n\nYou can't open your hands. The knee that you're standing on belongs to a woman with one ear, and she takes hold of your fingers, one at a time, with two of hers, and she undoes them.\n\n\"That's an oar pulled,\" she says. \"Whose table's it eating at?\"\n\nAnd all thirty of them say, \"MINE!\"",
+      "tune": {
+        "damage": 3.2,
+        "health": 1.25
+      },
+      "objective": "skv_nine_strokes"
+    },
+    "skv_big_tide": {
+      "zone": "Skarhavn",
+      "at": [
+        129,
+        86
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Rower Who Got Up",
+          "Rower Who Got Up",
+          "Bailer Who Got Up"
+        ],
+        [
+          "Rower Who Got Up",
+          "Bailer Who Got Up",
+          "Rower Who Got Up",
+          "Bailer Who Got Up"
+        ],
+        [
+          "Rower Who Got Up",
+          "Rower Who Got Up",
+          "Rower Who Got Up",
+          "Rower Who Got Up"
+        ]
+      ],
+      "where": "the quay, when the tide's out",
+      "intro": "It's gone out. It went at four, and it hasn't stopped. There's no harbor. There's a wet black hill going down, with the longships lying about on it on their sides. Nobody's ever seen the bottom of it before, and somebody's found their anchor.\n\nVigdis has got her hand flat on the stone. She's got her eyes shut. \"It's stopped,\" she says. \"The Drum's stopped.\"\n\nThey're coming up the hill in rows. They're in step.",
+      "between": [
+        "\"I've got forty,\" says Vigdis. \"Forty, and nothing. They'll be running, up at Hjarteslag. They'll have the hammer up.\" She says it as if she was telling you about somebody lighting a stove.",
+        "It comes down the whole length of the sky, from the north. It's like one stroke on a drum that's as wide as the world. All of the windows ring. Every giant on the quay lets go of a breath, and a few of them laugh.\n\n\"*There* she goes,\" says Ketil. Far away down the black hill there's a white line, and it's coming back."
+      ],
+      "won": "They stop when the water gets to their knees. They all stop together, and they turn round.\n\nThere's a big one at the front with a crown on, and he hasn't got a face, but he's looking at the oars, and then he's looking at you. He puts up his hand, with the palm out flat.\n\n\"*Way enough,*\" says Hraudung.\n\nNinety oars go up. And the tide comes in over the top of them, as green as glass, right up to the third step, where it belongs.",
+      "tune": {
+        "damage": 3.2,
+        "health": 1.25
+      },
+      "objective": "skv_big_tide"
+    },
+    "skv_mind_your_head": {
+      "zone": "Skarhavn",
+      "at": [
+        138,
+        211
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Skar Eagle",
+          "Skar Eagle",
+          "Sky Ray"
+        ],
+        [
+          "Sky Ray",
+          "Sky Ray",
+          "Skar Eagle"
+        ],
+        [
+          "Sky Ray",
+          "Sky Ray",
+          "Skar Eagle",
+          "Skar Eagle"
+        ]
+      ],
+      "where": "the end of the pier, while the line's coming up",
+      "intro": "The rail creaks. Bersi's got the line round his back, and he's walking away down the pier with it, one great flat step after another.\n\n\"That's no haddock,\" he says.\n\nAmbrose hasn't said anything. He's got hold of the edge with both hands, and he's looking straight down. A very long way under you, coming up out of the cloud, there's a light. It's small and yellow, and it's swinging.\n\n\"That's a lamp,\" says Ambrose. \"That's *our* lamp.\"\n\nThe eagles have seen it as well.",
+      "between": [
+        "You can hear it now. It's thin, and it's a good way off, and it's somebody shouting. You can't make out the words, but you can tell that they've been at it for some time. \"She's all right,\" says Ambrose. \"She's telling them *off*.\"",
+        "There's a boat under the lamp. It's a little blue one, with a patch on it, and the hook's gone in through the ring at the front. There's a woman standing up in it, and she's hitting a ray on the nose with an oar."
+      ],
+      "won": "It bumps against the pier. It's hanging there on its nose, with everything that was in it down at the one end, and a hand comes up over the rail and puts a covered dish on the planks.\n\n\"It's Thursday,\" says the woman. She's out of breath. \"You said, 'I'll be back for my supper.' You said that on a *Thursday*, Ambrose Pell.\"\n\nHe's got both of his shoes on. He looks down at them. He looks up at her.\n\n\"It's gone cold,\" says Margaret, \"but you'll eat it.\"",
+      "tune": {
+        "damage": 3.2,
+        "health": 1.25
+      },
+      "objective": "skv_mind_your_head"
+    },
+    "vdm_no_shade_at_noon": {
+      "zone": "Vidmark",
+      "at": [
+        145,
+        138
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Noon-Struck Stone",
+          "Shadeless Vulture"
+        ],
+        [
+          "Noon-Struck Stone",
+          "Noon-Struck Stone",
+          "Shadeless Vulture"
+        ],
+        [
+          "Noon-Struck Stone",
+          "Noon-Struck Stone",
+          "Noon-Struck Stone"
+        ]
+      ],
+      "where": "the Bright Side, at noon",
+      "intro": "Asa's got the little ones under the carts, and she's got everybody else round the outside, holding up blankets. There aren't enough blankets.\n\n\"It's only an hour,\" she says. \"It's the stones that you've got to watch.\"\n\nThe two stripes of shade have been getting shorter all morning. They go in between the tents, and they get as thin as a rope, and they aren't there. Out on the grass something goes *crack*.",
+      "between": [
+        "There's a chunk of somebody's knee rolling down on the camp, and it's so hot that the grass is smoking behind it. \"They were never fixed on right,\" says Asa. She's got a tent pole. \"They'd stopped, you see. Nobody ever came to do the edges.\"",
+        "Your boots are sticking to the ground. There's a very small voice from under a cart. It's counting to a hundred. It's got to fifty-one three times. \"You're doing well,\" says Asa to it. \"What comes next?\""
+      ],
+      "won": "There's a line on the grass, by your foot. It's gray, and it's as thin as a hair. You move your boot, and it's still there.\n\nNobody cheers about it. They get the babies out from under the cart, and they lay them down in it, end to end, like loaves.\n\n\"There he is,\" says Asa. \"He's always back by one o'clock.\" She puts her hand flat on the shadow of a shin. \"He's never been late in his life,\" she says.",
+      "tune": {
+        "damage": 3.2,
+        "health": 1.25
+      },
+      "objective": "vdm_no_shade_at_noon"
+    },
+    "vdm_they_stood_up": {
+      "zone": "Vidmark",
+      "at": [
+        160,
+        132
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Shade-Warden",
+          "Polisher of the Reeve"
+        ],
+        [
+          "Polisher of the Reeve",
+          "Shade-Warden",
+          "Polisher of the Reeve"
+        ],
+        [
+          "Noon-Struck Stone",
+          "Shade-Warden",
+          "Noon-Struck Stone",
+          "Shade-Warden"
+        ]
+      ],
+      "where": "the Bright Side, at noon",
+      "intro": "It's noon, and Langskygge ought to be moving. You can see it from here, all of the carts, and the brewhouse with its chimneys. It gives a jerk, and off it goes.\n\nIt's coming the wrong way.\n\nIt comes out over the edge of the shade, and it doesn't stop. There's a sort of groan goes up from it, three hundred wheels all together. Askild's walking in front, with his hat off. He's gone red already.\n\nThere are some who've stayed behind on the green grass. They've got spears, and they're running to cut him off.",
+      "between": [
+        "\"You'll all burn up!\" one of the wardens is shouting. \"There's the *children*, man!\"\n\n\"There've been children out here for ninety years,\" says Askild. He doesn't raise his voice. \"I never asked if they burned.\"",
+        "\"He's standing on it,\" says Runolf. He's got his thumb up at the sun. \"He's standing right in the way of it. Look at your feet.\"\n\nYou look down, and there's a shadow on the grass that wasn't there before, and it's got a big nose, and it's bald. There's another one coming up alongside of it."
+      ],
+      "won": "It's all over. The wardens have put their spears down, and they're looking at what the rest of them have done.\n\nThe whole of Langskygge's standing in a line. They're shoulder to shoulder, four hundred of them, with their backs to the sun. Nobody told them to. There's a brewer, and there's a wheelwright, and there's a very old man on a box. And their shadows have all run together, and it's as wide as a street, and it goes right over the camp from the one end to the other.\n\nUnder the cart somebody's stopped counting. A little girl with a peeling nose comes out. She looks at the shade. She puts one toe over the line.\n\n\"It's *cold!*\" she says.",
+      "tune": {
+        "damage": 3.2,
+        "health": 1.25
+      },
+      "objective": "vdm_they_stood_up"
+    },
+    "snv_first_night": {
+      "zone": "Sunnavang",
+      "at": [
+        46,
+        128
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Barley Mouse",
+          "Barley Mouse",
+          "Barley Mouse"
+        ],
+        [
+          "Harvest Beetle",
+          "Harvest Beetle",
+          "Barley Mouse"
+        ],
+        [
+          "Barley Mouse",
+          "Harvest Beetle",
+          "Barley Mouse",
+          "Barley Mouse"
+        ]
+      ],
+      "where": "the Lying-Down, at night",
+      "intro": "It gets dark all at once down here. The light goes up the stalks, and it goes off the top, and that's the end of it.\n\nVrakka's got everybody round the fire with their backs to it. There's a rustling in the rows. It goes along on the one side, and it stops, and then it goes along on the other.\n\n\"That's the wind,\" says Nibs.\n\n\"The wind hasn't got a *tail*, Nibs,\" says Vrakka.",
+      "between": [
+        "\"They're *mice!*\" Nibs is shouting. He sounds quite insulted. \"They're only mice! I've got mice at *home!*\"",
+        "Zenjo's hitting one of them with the stick that he was cooking on. It's as long as he is. There's a new noise out there now, a sort of a clicking, like somebody walking in very big wooden shoes."
+      ],
+      "won": "The rows have gone quiet. You can hear the fire again.\n\nThen, a long way up, and a long way off, there's a light. It's a lantern. It's swinging, the way that it does when somebody's walking, and it's as high up as a mountain. There's a voice comes down with it.\n\n\"*Hello?*\" it says. \"*Is there something in my barley?*\"\n\nNobody says anything for a bit.\n\n\"Right,\" says Vrakka, very quietly. \"Nobody bite him.\"",
+      "tune": {
+        "damage": 3.2,
+        "health": 1.25
+      },
+      "objective": "snv_first_night"
+    },
+    "snv_the_beat": {
+      "zone": "Sunnavang",
+      "at": [
+        220,
+        104
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Red Stalk",
+          "Red Stalk"
+        ],
+        [
+          "Red Stalk",
+          "Red Stalk",
+          "Field Raven"
+        ],
+        [
+          "Red Stalk",
+          "Red Stalk",
+          "Red Stalk",
+          "Red Stalk"
+        ]
+      ],
+      "where": "the Red Acre",
+      "intro": "You stand in the middle of it, where Sigurd told you to. It's very quiet. The ground's soft, and it's warm.\n\nIt takes you a while to notice. It's in the stalks. They're all leaning over to the north, and they're all going up and down a little bit, very slowly, together. It's like being on somebody's chest when they're asleep.\n\nThen it misses one.\n\nThe whole field stops. It holds its breath. And right at the edge of it, all along the row, some of them turn round.",
+      "between": [
+        "It's started again, and it's faster. They're pulling up their feet. They come up out of the ground with a noise like a boot out of mud.",
+        "\"I only tipped it the once!\" Sigurd's yelling from the gate. \"It was *raining!*\""
+      ],
+      "won": "That's the end of it. The last of them goes over quite gently, and it lies there with its ear to the north.\n\nThe rest of the field's going up and down again, as slow as ever. You've got your hand on your own chest. You don't know how long you've had it there.\n\nIt isn't keeping the same time. You find that you're very glad about that.",
+      "tune": {
+        "damage": 3.2,
+        "health": 1.25
+      },
+      "objective": "snv_the_beat"
+    },
+    "bsk_the_quiet": {
+      "zone": "Barskog",
+      "at": [
+        120,
+        194
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Somebody Still Looking",
+          "Somebody Still Looking"
+        ],
+        [
+          "Rider at the Back",
+          "Somebody Still Looking",
+          "Somebody Still Looking"
+        ],
+        [
+          "Rider at the Back",
+          "Rider at the Back",
+          "Somebody Still Looking",
+          "Somebody Still Looking"
+        ]
+      ],
+      "where": "the Stillness, after dark",
+      "intro": "You're standing in the middle of the snow with Constance's candle. There aren't any tracks here but your own. The wood's creaking, and there's an owl, and somewhere a long way under your feet there's that slow *thump*.\n\nAnd then there isn't.\n\nThere isn't an owl either. You say something, and you don't hear it. You look down for your tracks, so that you'll know which way you came, and there aren't any.\n\nThere's somebody standing just on the edge of the light. He's got his hand up. He's taken you for somebody else.",
+      "between": [
+        "They're all round the edge of it now. They don't look angry. They look like people on a quay, when the boat's come in, and they're trying to see. One of them's got hold of your coat.",
+        "You can see their mouths going. It's the same thing, over and over. You can't hear it, and then you find that you can read it. \"*Which way?*\" they're saying. \"*Which way is it?*\""
+      ],
+      "won": "There's a horn. You *hear* it. It's the only thing in the world, and it goes through you like a warm drink.\n\nThey all turn round. They go, one after another, off between the trees, and the last of them looks back, and he gives you a small sort of a wave.\n\nSomething's got you by the sleeve. It's a dog. She's white, and you can see the snow through her. She doesn't pull. She only leans. She walks you a step at a time over the whole of that dark field, and she doesn't let go until you've got your hand on a gatepost, and there's a lamp.\n\nWhen you look down there's a wet patch on your cuff, and that's all.",
+      "tune": {
+        "damage": 3.2,
+        "health": 1.25
+      },
+      "objective": "bsk_the_quiet"
+    },
+    "bsk_eleven_doors": {
+      "zone": "Barskog",
+      "at": [
+        84,
+        100
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Three O'Clock Wolf",
+          "Three O'Clock Wolf",
+          "Wick-Moth"
+        ],
+        [
+          "Three O'Clock Wolf",
+          "Snow Lynx",
+          "Three O'Clock Wolf"
+        ],
+        [
+          "Snow Ape",
+          "Three O'Clock Wolf",
+          "Snow Lynx",
+          "Three O'Clock Wolf"
+        ]
+      ],
+      "where": "Lamp Lane, at night",
+      "intro": "It's three o'clock. The bolts ought to be going across.\n\nInstead there's a door open. It's Ingunn's, and there's a great yellow slab of light lying out over the snow. There's another one. They're coming out. They've got their coats on over their nightshirts, and every one of them's carrying a lamp.\n\nThey go down the lane, and there's somebody at every bend. They hold them up. You can see it all from here, right down through the wood, as far as the stair. It's like a string of beads.\n\n\"They'll come for the light,\" says Snorri. He means the wolves. \"They always do. You keep them off, and I'll keep it lit.\"",
+      "between": [
+        "The big sound's stopped, the one underneath. You feel it go. Everything's as quiet as wool, and at the bottom of the lane, one of the lamps goes out.\n\nYngvild's got her mouth open, and she's singing. You can't hear it. She doesn't stop.",
+        "Another one's gone. And then, very slowly, somebody walks back down the lane in the dark, and lights it again off his own. You see that it's Arnulf. His hand's shaking so much that it takes him three tries."
+      ],
+      "won": "There's the horn.\n\nNobody goes in. Nobody puts their head under a pillow. Halla's standing on her step, with her lamp in both hands, and she's as white as the snow.\n\nThey come up the lane. They're all sizes. They've got scythes with them, and there's one with a fishing rod. They look at every lamp as they go by, and they look at the faces, and now and then one of them stops.\n\nThere's a boy. He's twelve, or he was. He's got a bit of rope over his shoulder, and on the end of it there's a goat.\n\n\"I got her,\" he says. He looks up at the old woman on the step, and he frowns a little. And then he says, \"*Halla?* You've got *tall.*\"",
+      "tune": {
+        "damage": 3.2,
+        "health": 1.25
+      },
+      "objective": "bsk_eleven_doors"
+    },
+    "kvf_the_gates": {
+      "zone": "Kvernfoss",
+      "at": [
+        44,
+        30
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Loose Water",
+          "Loose Water"
+        ],
+        [
+          "Race Otter",
+          "Race Otter",
+          "Race Otter",
+          "Loose Water"
+        ],
+        [
+          "Loose Water",
+          "Loose Water",
+          "Loose Water",
+          "Weir Heron"
+        ]
+      ],
+      "where": "the Headrace, by the gates",
+      "intro": "There's a wheel on the gate that's as tall as a house, and it hasn't been turned since before anybody was born. It takes eight of them. There's one from every mill, and they've all got a hand on it.\n\nRuna's standing on the wall, where they can see her. She puts up one finger. She puts up two.\n\nIt goes round. It screams, and you see it, and you can't hear it. The gate comes down a foot, and the whole river stops, and it looks round to see who did that.",
+      "between": [
+        "It's piled up behind the gate, and it's getting taller. Some of it's climbing over. There are otters coming with it, and they're furious.",
+        "\"HOLD IT UP THERE!\" You can see Ulf's mouth doing it. All eight of them are leaning on that wheel with their boots sliding, and Runa's got both her hands held out flat, and that means *nearly*."
+      ],
+      "won": "The gate drops, and you feel it come up through your feet.\n\nThe water goes back from the gate a little way, and it turns round, and it lies down. Then the last of it goes by you down the channel, past the first mill, and round the bend.\n\nAll eight of them are looking at each other. You can hear somebody breathing, and it's Ulf. He's put both his hands over his mouth.",
+      "tune": {
+        "damage": 3.2,
+        "health": 1.25
+      },
+      "objective": "kvf_the_gates"
+    },
+    "kvf_white_out": {
+      "zone": "Kvernfoss",
+      "at": [
+        214,
+        144
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Flour Moth",
+          "Flour Moth",
+          "Flour Moth"
+        ],
+        [
+          "Heap of Flour",
+          "Flour Moth",
+          "Flour Moth"
+        ],
+        [
+          "Heap of Flour",
+          "Heap of Flour",
+          "Flour Moth",
+          "Flour Moth"
+        ]
+      ],
+      "where": "the White Bank, at dusk",
+      "intro": "The lamp's lit, and it's standing on a barrel in the middle of all that white. You sit down behind the cart, and you wait.\n\nThey come up out of the drifts one at a time. They shake themselves, and there's a puff, and they go round and round the lamp with a noise like somebody beating a rug.",
+      "between": [
+        "One of the drifts has sat up. It's looking at the lamp as well. It holds out a hand to it, and the hand falls off, and it seems surprised.",
+        "Siv's come out in her nightgown with a shovel. \"IS IT WORKING?\" she shouts, and you nod at her, and she comes down and hits one."
+      ],
+      "won": "You blow out the lamp. It's all come down, and it's settling, and it's very quiet to look at.\n\nThere's somebody at the window of the mill across the way. He's holding up a lamp of his own. He moves it up, and down, and then he stops, as if he'd lost his nerve.\n\n\"That's only Finn,\" says Siv, quite close to your ear. \"I expect that he's saying it's late.\" She stands and looks at it for a bit longer than she'd need to.",
+      "tune": {
+        "damage": 3.2,
+        "health": 1.25
+      },
+      "objective": "kvf_white_out"
+    },
+    "hgl_read_it_out": {
+      "zone": "Haugland",
+      "at": [
+        148,
+        84
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Thane Out of Bed",
+          "Kerbstone That Moved"
+        ],
+        [
+          "Thane Out of Bed",
+          "Thane Out of Bed",
+          "Grave-Candle"
+        ],
+        [
+          "Thane Out of Bed",
+          "Thane Out of Bed",
+          "Kerbstone That Moved",
+          "Grave-Candle"
+        ]
+      ],
+      "where": "the Speaking Ground, at dusk",
+      "intro": "Yrsa's standing on the stone in the middle, with the book open. The living are all down the one side, on the steps, with their hats in their hands. There's nobody on the other side. There's a lantern on every step.\n\n\"The motion,\" she says, \"is that it goes in the book.\"\n\nThe ground bumps, over by the road. There's a door open that wasn't. Somebody very tall's coming down the steps on the empty side, and he isn't coming to sit.",
+      "between": [
+        "\"I'll read it again,\" says Yrsa, and she does. She's got a big voice, and it only shakes the once. There are more of them on the top step. They don't look angry. They look as if they'd give anything not to have heard it.",
+        "Kettil's got a spade, and he's come to stand next to you. \"That's my great-uncle, and I shut his door for him. I'm ever so sorry, Uncle Bjarni,\" he says, and he hits him with it."
+      ],
+      "won": "They've stopped, all of them. The ones who can are sitting down. They've got their hands on their knees, and they're all on the one side, like a row of people at the dentist's.\n\n\"Three hundred and one,\" Yrsa reads, \"and three hundred and one.\"\n\nIt's so quiet that you can hear her put the stone down on the page, to keep the place.",
+      "tune": {
+        "damage": 3.2,
+        "health": 1.25
+      },
+      "objective": "hgl_read_it_out"
+    },
+    "hgl_sunday": {
+      "zone": "Haugland",
+      "at": [
+        58,
+        134
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Barrow Badger",
+          "Barrow Badger",
+          "Mound Owl"
+        ],
+        [
+          "Barrow Badger",
+          "Barrow Badger",
+          "Barrow Badger",
+          "Mound Owl"
+        ],
+        [
+          "Thane Out of Bed",
+          "Barrow Badger",
+          "Barrow Badger"
+        ]
+      ],
+      "where": "the third door on Kings' Row, on Sunday night",
+      "intro": "You put the plate down on the chair, and you sit down next to it. It's a cold night. There's a moon. There are plates outside all of the doors tonight, right along the hill, with a bit of steam coming off every one.\n\nThere's a rustling. There are about thirty noses.",
+      "between": [
+        "Solveig's coming up the road with a ladle. \"You leave that,\" she's saying. \"You leave that, that's *hers*.\"",
+        "The door's come open, only by about an inch. There's nobody there. The badgers have all sat down."
+      ],
+      "won": "They've gone off home. The steam's stopped.\n\nYou look at the plate, and it's empty. It's been wiped round with a bit of bread. The fork's been put straight.\n\nYou didn't see anybody. You were looking right at it.\n\nThe door's shut again. By the side of it there's a stone, and it's black on the one side, and it's white on the other. You'd have sworn that it had been the other way up.",
+      "tune": {
+        "damage": 3.2,
+        "health": 1.25
+      },
+      "objective": "hgl_sunday"
+    },
+    "stn_the_asking": {
+      "zone": "Stenhald",
+      "at": [
+        132,
+        74
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Guest Who's Had Enough",
+          "Guest Who's Had Enough"
+        ],
+        [
+          "Guest Who's Had Enough",
+          "Cup-Bearer",
+          "Feast-Hound"
+        ],
+        [
+          "Guest Who's Had Enough",
+          "Guest Who's Had Enough",
+          "Cup-Bearer",
+          "Cup-Bearer"
+        ]
+      ],
+      "where": "the High Seat, in front of the rug",
+      "intro": "It's very quiet. They've all come. They're standing on the benches, right down both sides, as far as you can see, and nobody's eating. You put the cup down on the bottom step, the way that Groa showed you.\n\n\"I've got a question for the Seat,\" you say.\n\nThe Queen opens her mouth. There's a bang behind you. It's the little door in the corner. Somebody's coming out of it with a napkin tucked into his beard, and he's looking for his cup.",
+      "between": [
+        "\"You'll sit *down*,\" says the Queen, and it isn't to you. She hasn't raised her voice. Two of the ones at the back sit down, on the floor, before they've thought about it.",
+        "Torfinn the steward's got hold of a candlestick. He's holding it by the wrong end. He's standing on the edge of the rug, and he's put himself in front of her."
+      ],
+      "won": "They've gone back in, and somebody's shut the door on them, and somebody else has leaned a table on it.\n\nThe cup's fallen over. It's rolled across the step, and it's stopped at the edge of the rug. There's a bit of blue light on it, from underneath.\n\nThe Queen looks at it for a while. Then she gets up out of the chair.\n\n\"Torfinn,\" she says, \"take the other end of this.\"",
+      "tune": {
+        "damage": 3.2,
+        "health": 1.25
+      },
+      "objective": "stn_the_asking"
     }
   }
 }

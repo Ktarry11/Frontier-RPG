@@ -12,6 +12,7 @@ HARD CONTRACTS (world/homebrew_zones.py): DOOR, START and OUTSIDE.
 import numpy as np
 
 from tools.cave_kit import CaveKit, contours, heaps, lobes, poly, rect, room
+from tools.deep_layouts import relay
 
 KEEL, CELLAR, BELL = "The Upturned Keel", "The Salting Cellar", "The Bell Pool"
 FLOORS = (KEEL, CELLAR, BELL)
@@ -93,6 +94,7 @@ def packs(name):
 _AIR = {KEEL: dict(shade={"layer": "shade_cave_vignette", "strength": .20}, weather=[{"layer": "wx_sea_spray", "strength": .10, "floor": .04, "tile": 16, "speed": (3, 1)}]), CELLAR: dict(shade={"layer": "shade_cave_vignette", "strength": .06}, weather=[{"layer": "wx_snow_light", "strength": .16, "floor": .06, "tile": 14, "speed": (1, 2)}]),
         BELL: dict(shade={"layer": "shade_cave_vignette", "strength": .14}, weather=[{"layer": "uw_caustics_a", "strength": .16, "floor": .06, "tile": 14, "speed": (1, 1)}])}
 _SLUG = {KEEL: "keel", CELLAR: "cellar", BELL: "bell"}
+relay(globals())
 for _f_, _p in PLANS.items():
     _s = _SLUG[_f_]
     _p.update(size=SIZE[_f_], door=DOOR[_f_], start=START[_f_], desc=DESC[_f_], region=REGION[_f_], slug="skarhavn_" + _s, baked=f"assets/tiles/thunvald/baked_{_s}", packs=packs(_f_), effects=_AIR[_f_])

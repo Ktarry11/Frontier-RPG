@@ -12,6 +12,7 @@ HARD CONTRACTS (world/homebrew_zones.py): DOOR, START and OUTSIDE.
 import numpy as np
 
 from tools.cave_kit import CaveKit, contours, heaps, lobes, petals, poly, rect, room
+from tools.deep_layouts import relay
 
 FEAST, CHIMNEY, BOARDS = "The Long Feast", "The Chimney Stair", "Under the Boards"
 FLOORS = (FEAST, CHIMNEY, BOARDS)
@@ -116,6 +117,7 @@ def packs(name):
 
 _AIR = {FEAST: dict(shade={"layer": "shade_cave_vignette", "strength": .14}, weather=[{"layer": "atm_golden_motes", "strength": .14, "floor": .05, "tile": 15, "speed": (1, -1)}]), CHIMNEY: dict(shade={"layer": "shade_cave_vignette", "strength": .26}, weather=[{"layer": "shade_cloud_shadows", "strength": .22, "floor": .08, "tile": 30, "speed": (1, -2)}]), BOARDS: dict(shade={"layer": "shade_cave_vignette", "strength": .22}, weather=[{"layer": "atm_golden_motes", "strength": .20, "floor": .08, "tile": 13, "speed": (0, 1)}])}
 _SLUG = {FEAST: "feast", CHIMNEY: "chimney", BOARDS: "boards"}
+relay(globals())
 for _f_, _p in PLANS.items():
     _s = _SLUG[_f_]
     _p.update(size=SIZE[_f_], door=DOOR[_f_], start=START[_f_], desc=DESC[_f_], region=REGION[_f_], slug="stenhald_" + _s, baked=f"assets/tiles/thunvald/baked_{_s}", packs=packs(_f_), effects=_AIR[_f_])

@@ -18,7 +18,7 @@ SHIELDS = {
     "lenswold": {"lzx_the_last_astronomer": ("Venn's Shield", 0, 6, {"block_rating": 5}, "gear_inv_shield_05")},
     "backwater": {"bkw_see_pump": ("Cogwright Shield", 0, 8, {"block_rating": 5}, "gear_inv_shield_06")},
     "arrebol": {"arr_it_didnt_make_a_sound": ("Seam-Finder's Shield", 3, 7, {"defense_rating": 5}, "gear_inv_shield_07")},
-    "wishing_well": {"wsh_still_lit": ("Cake-Watcher's Shield", 0, 9, {"dodge_rating": 5}, "gear_inv_shield_09")},
+    "wishing_well": {"wsh_still_lit": ("Cake-Watcher's Shield", 0, 7, {"dodge_rating": 6}, "gear_inv_shield_09")},
     "round_road": {"rnd_hundredth_try": ("Undecided Walker's Shield", 3, 8, {"parry_rating": 5}, "gear_inv_shield_10")},
     "tilting_fields": {"tfx_the_pale_shoot": ("Seedvault Shield", 0, 8, {"defense_rating": 5, "block_rating": 5}, "gear_inv_shield_11")},
     "undelivered": {"un_red_ink": ("Fingertip Shield", 4, 7, {"defense_rating": 7}, "gear_inv_shield_12")},
