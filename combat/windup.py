@@ -62,7 +62,7 @@ def _worn(monster):
     if getattr(monster, "_mythic", None) is not None:
         return 1.0
     from world.difficulty import expansion
-    return expansion(getattr(monster, "spawn_zone", None), getattr(monster, "_heroic", False), getattr(monster, "is_boss", False), "hits")
+    return expansion(getattr(monster, "spawn_zone", None), getattr(monster, "_heroic", False), getattr(monster, "is_boss", False), "hits", getattr(monster, "name", None))
 
 
 def winding(monster):
