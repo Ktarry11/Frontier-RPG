@@ -244,10 +244,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "spirit": 19
+            "spirit": 24
           },
           "secondary_stats": {
-            "nature_spell_power": 53
+            "spell_power": 31,
+            "crit_chance_spell": 9
           },
           "armor_value": 100,
           "required_level": 60,
@@ -341,12 +342,12 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 11,
-            "intellect": 5
+            "strength": 14,
+            "intellect": 7
           },
           "secondary_stats": {
-            "attack_power": 22,
-            "crit_chance_physical": 7
+            "attack_power": 19,
+            "crit_chance_physical": 6
           },
           "armor_value": 333,
           "required_level": 60,
@@ -363,11 +364,12 @@
           "weapon_type": "tome",
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 9,
-            "intellect": 7
+            "spirit": 11,
+            "intellect": 9
           },
           "secondary_stats": {
-            "healing_power": 37
+            "healing_power": 28,
+            "crit_chance_spell": 7
           },
           "armor_value": 0,
           "required_level": 60,
@@ -388,11 +390,12 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 8,
-            "spirit": 7
+            "intellect": 9,
+            "spirit": 8
           },
           "secondary_stats": {
-            "healing_power": 33
+            "healing_power": 26,
+            "crit_chance_spell": 7
           },
           "armor_value": 69,
           "required_level": 60,
