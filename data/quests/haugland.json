@@ -31,7 +31,7 @@
       "turn_in_text": "That's Gran's, and that's old Hauk's. This one's got a tooth mark right through the roses. It'll do, he always did like a bit of character.\n\nYou'll be wanting to know about the stones by the doors, everybody does, and I'm no good at explaining it. It's Yrsa that you want, she's in the square, she's got the big book.\n\nShe hasn't eaten either. I took her a plate, and she just looked at it, and she said, 'Four hundred and *six*.'",
       "next_quest_id": "hgl_forty_to_one",
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 50000,
       "unique_item_defs": [
         {
           "name": "Sunday Best Hauberk",
@@ -42,12 +42,12 @@
           "weapon_type": null,
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 15,
-            "intellect": 13
+            "agility": 17,
+            "intellect": 15
           },
           "secondary_stats": {
-            "attack_power": 26,
-            "hit_rating": 9
+            "attack_power": 30,
+            "haste": 9
           },
           "armor_value": 297,
           "required_level": 60,
@@ -64,11 +64,11 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 26
+            "strength": 28
           },
           "secondary_stats": {
-            "attack_power": 23,
-            "hit_rating": 8
+            "attack_power": 26,
+            "haste": 8
           },
           "armor_value": 445,
           "required_level": 60,
@@ -85,12 +85,12 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 12,
-            "stamina": 6
+            "strength": 13,
+            "stamina": 7
           },
           "secondary_stats": {
-            "attack_power": 16,
-            "hit_rating": 5
+            "attack_power": 18,
+            "haste": 6
           },
           "armor_value": 0,
           "required_level": 60,
@@ -127,7 +127,7 @@
         "hgl_a_plate_on_the_chair"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 50000,
       "unique_item_defs": [
         {
           "name": "Law-Speaker's Cuffs",
@@ -138,10 +138,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 13
+            "intellect": 17
           },
           "secondary_stats": {
-            "spell_power": 28
+            "spell_power": 22,
+            "haste": 6
           },
           "armor_value": 64,
           "required_level": 60,
@@ -158,11 +159,11 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 18
+            "agility": 20
           },
           "secondary_stats": {
-            "attack_power": 16,
-            "hit_rating": 5
+            "attack_power": 18,
+            "haste": 6
           },
           "armor_value": 205,
           "required_level": 60,
@@ -179,11 +180,11 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 18
+            "agility": 20
           },
           "secondary_stats": {
-            "attack_power": 16,
-            "hit_rating": 5
+            "attack_power": 18,
+            "haste": 6
           },
           "armor_value": 128,
           "required_level": 60,
@@ -223,7 +224,7 @@
         "hgl_forty_to_one"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 50000,
       "unique_item_defs": [
         {
           "name": "True Count's Handguards",
@@ -344,7 +345,7 @@
         "hgl_ninety_five"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 50000,
       "unique_item_defs": [
         {
           "name": "Night Round's Cap",
@@ -440,7 +441,7 @@
         "hgl_who_turned_it"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 50000,
       "unique_item_defs": [
         {
           "name": "Canvasser's Gloves",
@@ -544,7 +545,7 @@
         "hgl_what_he_promised"
       ],
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 75000,
       "unique_item_defs": [
         {
           "name": "Door-Opener's Boots",
@@ -555,11 +556,11 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 18
+            "intellect": 37
           },
           "secondary_stats": {
-            "healing_power": 69,
-            "crit_chance_spell": 18
+            "healing_power": 53,
+            "crit_chance_spell": 14
           },
           "armor_value": 326,
           "required_level": 60,
@@ -576,11 +577,11 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 27
+            "strength": 48
           },
           "secondary_stats": {
-            "attack_power": 72,
-            "haste": 23
+            "attack_power": 44,
+            "haste": 14
           },
           "armor_value": 784,
           "required_level": 60,
@@ -597,10 +598,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 38
+            "intellect": 53
           },
           "secondary_stats": {
-            "frost_spell_power": 103
+            "spell_power": 39,
+            "spell_hit_rating": 22
           },
           "armor_value": 199,
           "required_level": 60,
@@ -641,7 +643,7 @@
         "hgl_give_your_name"
       ],
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 75000,
       "unique_item_defs": [
         {
           "name": "Barrow-Breaker's Spear",
@@ -737,7 +739,7 @@
         "hgl_the_man_himself"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 50000,
       "unique_item_defs": [
         {
           "name": "Sunday Visitor's Spaulders",
@@ -748,11 +750,11 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 10
+            "agility": 22
           },
           "secondary_stats": {
-            "attack_power": 28,
-            "hit_rating": 10
+            "attack_power": 20,
+            "crit_chance_physical": 6
           },
           "armor_value": 251,
           "required_level": 60,
@@ -769,11 +771,12 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 24,
-            "strength": 15
+            "stamina": 17,
+            "strength": 11
           },
           "secondary_stats": {
-            "parry_rating": 10
+            "defense_rating": 15,
+            "dodge_rating": 9
           },
           "armor_value": 377,
           "required_level": 60,
@@ -790,11 +793,12 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 5
+            "strength": 11,
+            "stamina": 6
           },
           "secondary_stats": {
-            "attack_power": 24
+            "attack_power": 16,
+            "crit_chance_physical": 5
           },
           "armor_value": 57,
           "required_level": 60,
@@ -835,7 +839,7 @@
         "hgl_sunday"
       ],
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 75000,
       "unique_item_defs": [
         {
           "name": "Rope-Minder's Mantle",
@@ -846,10 +850,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "spirit": 38
+            "spirit": 52
           },
           "secondary_stats": {
-            "nature_spell_power": 103
+            "spell_power": 66,
+            "haste": 17
           },
           "armor_value": 199,
           "required_level": 60,
@@ -866,11 +871,12 @@
           "weapon_type": null,
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 22,
-            "intellect": 19
+            "agility": 30,
+            "intellect": 26
           },
           "secondary_stats": {
-            "attack_power": 66
+            "attack_power": 50,
+            "haste": 16
           },
           "armor_value": 522,
           "required_level": 60,
@@ -887,11 +893,12 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 26,
-            "stamina": 15
+            "agility": 35,
+            "stamina": 20
           },
           "secondary_stats": {
-            "attack_power": 65
+            "attack_power": 50,
+            "haste": 16
           },
           "armor_value": 326,
           "required_level": 60,
@@ -928,7 +935,7 @@
         "hgl_at_the_ropes"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 50000,
       "unique_item_defs": [
         {
           "name": "First Page's Waistguard",
@@ -1023,7 +1030,7 @@
         "hgl_whose_hand"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 50000,
       "unique_item_defs": [
         {
           "name": "Speaking Ground's Breeches",
@@ -1034,12 +1041,12 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 13,
+            "spirit": 14,
             "intellect": 10
           },
           "secondary_stats": {
             "healing_power": 34,
-            "crit_chance_spell": 9
+            "mp5": 3
           },
           "armor_value": 185,
           "required_level": 60,
@@ -1056,12 +1063,12 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 13,
-            "stamina": 7
+            "agility": 11,
+            "stamina": 6
           },
           "secondary_stats": {
-            "attack_power": 18,
-            "haste": 6
+            "attack_power": 16,
+            "crit_chance_physical": 5
           },
           "armor_value": 0,
           "required_level": 60,
@@ -1078,11 +1085,11 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 24
+            "intellect": 22
           },
           "secondary_stats": {
-            "healing_power": 34,
-            "haste": 8
+            "healing_power": 31,
+            "crit_chance_spell": 8
           },
           "armor_value": 297,
           "required_level": 60,
@@ -1142,75 +1149,135 @@
         "hgl_read_it_out"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 200000,
       "unique_item_defs": [
         {
-          "name": "Turned Leggings",
-          "slot": "legs",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "name": "Kettil's Gran's Good Spade",
+          "slot": "main_hand",
+          "item_level": 79,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "axe_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 205,
+            "stamina": 68
+          },
+          "secondary_stats": {
+            "haste": 68,
+            "crit_chance_physical": 68
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 40289,
+          "flavor_text": "It knows where it is.",
+          "identity": "s_hastecrit",
+          "weapon_damage_min": 520,
+          "weapon_damage_max": 703,
+          "attack_speed": 3.5,
+          "icon_id": "gear_epic_kettils_grans_good_spade"
+        },
+        {
+          "name": "Long-Wool Rope Dart",
+          "slot": "ranged",
+          "item_level": 79,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "thrown",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 37,
+            "stamina": 37
+          },
+          "secondary_stats": {
+            "attack_power": 74
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 40289,
+          "flavor_text": "There's a blue thread down the middle of it, so that you know who to blame.",
+          "identity": "a_ap",
+          "weapon_damage_min": 327,
+          "weapon_damage_max": 443,
+          "attack_speed": 1.9,
+          "icon_id": "gear_epic_long_wool_rope_dart"
+        },
+        {
+          "name": "Law-Speaker's Pointer",
+          "slot": "main_hand",
+          "item_level": 79,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "wand",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 93,
+            "stamina": 31
+          },
+          "secondary_stats": {
+            "spell_power": 62,
+            "haste": 31
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 40289,
+          "flavor_text": "It goes along under the words, and it doesn't skip any.",
+          "identity": "c_haste",
+          "weapon_damage_min": 327,
+          "weapon_damage_max": 443,
+          "attack_speed": 2.1,
+          "icon_id": "gear_epic_law_speakers_pointer"
+        },
+        {
+          "name": "Shroud With a Bun in the Pocket",
+          "slot": "shoulder",
+          "item_level": 79,
+          "rarity": "epic",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 25
+            "intellect": 94,
+            "spirit": 31
           },
           "secondary_stats": {
-            "spell_power": 32,
-            "haste": 8
+            "healing_power": 62,
+            "haste": 31
           },
-          "armor_value": 92,
+          "armor_value": 326,
           "required_level": 60,
-          "sell_price": 19369,
-          "identity": "precise_caster",
-          "icon_id": "gear_inv_pants_01"
+          "sell_price": 40289,
+          "flavor_text": "There's always a bun after.",
+          "identity": "m_haste",
+          "icon_id": "gear_epic_shroud_with_a_bun_in_the_pocket"
         },
         {
-          "name": "Turned Legplates",
-          "slot": "legs",
-          "item_level": 74,
-          "rarity": "uncommon",
-          "armor_type": "plate",
-          "weapon_type": null,
+          "name": "Front Door of the Fourth King",
+          "slot": "off_hand",
+          "item_level": 79,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "shield",
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 21,
-            "intellect": 11
+            "stamina": 64,
+            "strength": 42
           },
           "secondary_stats": {
-            "attack_power": 29,
-            "haste": 9
+            "hit_rating": 21,
+            "defense_rating": 21
           },
-          "armor_value": 445,
+          "armor_value": 2396,
           "required_level": 60,
-          "sell_price": 19369,
-          "identity": "crusader_crit",
-          "icon_id": "gear_inv_pants_01"
-        },
-        {
-          "name": "Turned Wristguards",
-          "slot": "wrist",
-          "item_level": 74,
-          "rarity": "uncommon",
-          "armor_type": "mail",
-          "weapon_type": null,
-          "stat_template": "int_caster",
-          "primary_stats": {
-            "intellect": 17
-          },
-          "secondary_stats": {
-            "spell_power": 22,
-            "haste": 6
-          },
-          "armor_value": 205,
-          "required_level": 60,
-          "sell_price": 9685,
-          "identity": "storm",
-          "icon_id": "gear_inv_bracer_16"
+          "sell_price": 40289,
+          "flavor_text": "It weighs four tons. You only want your little finger.",
+          "identity": "t_hit",
+          "block_value": 279,
+          "icon_id": "gear_epic_front_door_of_the_fourth_king"
         }
       ],
-      "gear_reward_gear_level": 74,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 79,
+      "gear_reward_rarity": "epic"
     },
     {
       "quest_id": "hgl_ask_the_tree",
@@ -1238,77 +1305,79 @@
       "accept_text": "She'll be on the trunk. You can't miss her, she'll be the one talking to it.",
       "turn_in_text": "It was gold?\n\nI've got a picture of it now. I didn't have one before. It's a warm night, and it's been raining, and they're all sitting on the steps, arguing. And there's something going over. It's very high up, and it's lit up underneath. It isn't doing anything. It's only going by.\n\nAnd she looked up.\n\nI don't know if that's what happened. But she'd have had to have some reason, wouldn't she? There were three hundred and one of them who thought it was all right.",
       "next_quest_id": null,
+      "requires_quests": [
+        "hgl_backs_to_the_north"
+      ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 62500,
       "unique_item_defs": [
         {
           "name": "Ring-Reader's Bracers",
           "slot": "wrist",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 11,
-            "stamina": 10
+            "agility": 26,
+            "stamina": 23
           },
           "secondary_stats": {
-            "attack_power": 18,
-            "crit_chance_physical": 5
+            "attack_power": 44,
+            "hit_rating": 15
           },
-          "armor_value": 128,
+          "armor_value": 326,
           "required_level": 60,
-          "sell_price": 9685,
+          "sell_price": 14942,
           "identity": "feral",
           "icon_id": "gear_inv_bracer_01"
         },
         {
           "name": "Ring-Reader's Vambraces",
           "slot": "wrist",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "plate",
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 13,
-            "stamina": 8
+            "strength": 31,
+            "stamina": 18
           },
           "secondary_stats": {
-            "attack_power": 18,
-            "crit_chance_physical": 5
+            "attack_power": 44,
+            "hit_rating": 15
           },
-          "armor_value": 308,
+          "armor_value": 784,
           "required_level": 60,
-          "sell_price": 9685,
+          "sell_price": 14942,
           "identity": "strength",
           "icon_id": "gear_inv_bracer_01"
         },
         {
           "name": "Ring-Reader's Cuffs",
           "slot": "wrist",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 16
+            "intellect": 32
           },
           "secondary_stats": {
-            "spell_power": 20,
-            "spell_hit_rating": 5
+            "spell_power": 68
           },
-          "armor_value": 64,
+          "armor_value": 163,
           "required_level": 60,
-          "sell_price": 9685,
+          "sell_price": 14942,
           "identity": "holy",
           "icon_id": "gear_inv_bracer_17"
         }
       ],
-      "gear_reward_gear_level": 74,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "hgl_best_dog",
@@ -1335,78 +1404,78 @@
       "turn_in_text": "Look at that. That's got them all sat in a ring. You can't see them? You can see the grass go flat.\n\nThat's Bramble leaning on your leg, there. She'll have taken to you.\n\nYou can throw it if you like. I'll warn you, though, she doesn't give it back.",
       "next_quest_id": null,
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 62500,
       "unique_item_defs": [
         {
           "name": "Dog-Keeper's Hatchet",
           "slot": "main_hand",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": null,
           "weapon_type": "axe_1h",
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 11,
-            "intellect": 9
+            "agility": 27,
+            "intellect": 23
           },
           "secondary_stats": {
-            "attack_power": 33
+            "attack_power": 81
           },
           "armor_value": 0,
           "required_level": 60,
-          "sell_price": 18401,
+          "sell_price": 28390,
           "identity": "hunter",
           "icon_id": "gear_inv_axe_10",
-          "weapon_damage_min": 97,
-          "weapon_damage_max": 131,
+          "weapon_damage_min": 237,
+          "weapon_damage_max": 321,
           "attack_speed": 2.7,
           "block_value": 0
         },
         {
           "name": "Dog-Keeper's Jerkin",
           "slot": "chest",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 12
+            "agility": 30
           },
           "secondary_stats": {
-            "attack_power": 34,
-            "hit_rating": 12
+            "attack_power": 81,
+            "hit_rating": 30
           },
-          "armor_value": 185,
+          "armor_value": 471,
           "required_level": 60,
-          "sell_price": 19369,
+          "sell_price": 29885,
           "identity": "assassin",
           "icon_id": "gear_inv_chest_leather_02"
         },
         {
           "name": "Dog-Keeper's Robe",
           "slot": "chest",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 13,
-            "intellect": 13
+            "spirit": 34,
+            "intellect": 34
           },
           "secondary_stats": {
-            "healing_power": 38
+            "healing_power": 91
           },
-          "armor_value": 92,
+          "armor_value": 235,
           "required_level": 60,
-          "sell_price": 19369,
+          "sell_price": 29885,
           "identity": "spirit_healer",
           "icon_id": "gear_inv_chest_cloth_30"
         }
       ],
-      "gear_reward_gear_level": 74,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "hgl_long_wool",
@@ -1433,7 +1502,7 @@
       "turn_in_text": "Have a feel of that! You could hang a church off that.\n\nI'll start on it tonight. It'll go from here to the far wall and back forty times.\n\nMy mother made the ropes that are down there now, and her mother made the ones before. She told me something funny about it. She said that you weren't to ask who it was for. I never have. I've only ever thought, 'Well, it's somebody, and I'll not have them dropped.'",
       "next_quest_id": "hgl_unshorn",
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 50000,
       "unique_item_defs": [
         {
           "name": "Rope-Walker's Hauberk",
@@ -1444,11 +1513,11 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 28
+            "agility": 12
           },
           "secondary_stats": {
-            "attack_power": 26,
-            "haste": 8
+            "attack_power": 33,
+            "crit_chance_physical": 12
           },
           "armor_value": 297,
           "required_level": 60,
@@ -1465,11 +1534,11 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 32
+            "stamina": 13
           },
           "secondary_stats": {
-            "defense_rating": 17,
-            "parry_rating": 10
+            "block_value": 18,
+            "defense_rating": 10
           },
           "armor_value": 445,
           "required_level": 60,
@@ -1486,12 +1555,11 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 13,
-            "stamina": 7
+            "agility": 9,
+            "stamina": 5
           },
           "secondary_stats": {
-            "attack_power": 18,
-            "haste": 6
+            "attack_power": 24
           },
           "armor_value": 0,
           "required_level": 60,
@@ -1526,7 +1594,7 @@
         "hgl_long_wool"
       ],
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 75000,
       "unique_item_defs": [
         {
           "name": "Unshorn Gloves",
@@ -1537,10 +1605,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 31
+            "intellect": 52
           },
           "secondary_stats": {
-            "frost_spell_power": 84
+            "crit_chance_spell": 20,
+            "haste": 18
           },
           "armor_value": 163,
           "required_level": 60,
@@ -1557,11 +1626,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 24
+            "intellect": 39
           },
           "secondary_stats": {
-            "spell_power": 67,
-            "crit_chance_spell": 13
+            "spell_power": 49,
+            "spell_hit_rating": 13
           },
           "armor_value": 522,
           "required_level": 60,
@@ -1578,11 +1647,12 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "stamina": 41,
-            "agility": 27
+            "stamina": 34,
+            "agility": 22
           },
           "secondary_stats": {
-            "dodge_rating": 20
+            "defense_rating": 31,
+            "dodge_rating": 18
           },
           "armor_value": 326,
           "required_level": 60,
@@ -1632,79 +1702,82 @@
       "accept_text": "Always go with the slope. If you go against it then you'll end up in the pond.",
       "turn_in_text": "He's a picture! I'll have to take your word for it. I've never seen him, you know. I've got a bad leg, and it's too far to go to where you can.\n\nMy little girl went. She drew it for me. She said, 'Dad, why's he cross?' I said, 'He's not cross, love, he's asleep.'\n\nI've got it up in the kitchen. She's put a blanket on him.",
       "next_quest_id": null,
+      "requires_quests": [
+        "hgl_a_plate_on_the_chair"
+      ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 62500,
       "unique_item_defs": [
         {
           "name": "Chalk-Scourer's Handguards",
           "slot": "hands",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "plate",
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 10,
-            "intellect": 10
+            "strength": 23,
+            "intellect": 23
           },
           "secondary_stats": {
-            "attack_power": 24
+            "attack_power": 61
           },
-          "armor_value": 308,
+          "armor_value": 784,
           "required_level": 60,
-          "sell_price": 12590,
+          "sell_price": 19425,
           "identity": "crusader",
           "icon_id": "gear_inv_gauntlets_12"
         },
         {
           "name": "Chalk-Scourer's Shield",
           "slot": "off_hand",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": null,
           "weapon_type": "shield",
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 12,
-            "strength": 5
+            "stamina": 31,
+            "strength": 11
           },
           "secondary_stats": {
-            "block_value": 12
+            "block_value": 28
           },
-          "armor_value": 577,
+          "armor_value": 1466,
           "required_level": 60,
-          "sell_price": 15495,
+          "sell_price": 23908,
           "identity": "shield_tank",
           "icon_id": "gear_inv_shield_20",
           "weapon_damage_min": 0,
           "weapon_damage_max": 0,
           "attack_speed": 0.0,
-          "block_value": 67
+          "block_value": 171
         },
         {
           "name": "Chalk-Scourer's Hood",
           "slot": "head",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 15
+            "intellect": 28
           },
           "secondary_stats": {
-            "spell_power": 33,
-            "haste": 9
+            "spell_power": 82,
+            "haste": 23
           },
-          "armor_value": 78,
+          "armor_value": 199,
           "required_level": 60,
-          "sell_price": 15495,
+          "sell_price": 23908,
           "identity": "haste_caster",
           "icon_id": "gear_inv_helmet_22"
         }
       ],
-      "gear_reward_gear_level": 74,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "hgl_dew_pond",
@@ -1731,74 +1804,74 @@
       "turn_in_text": "That's five, and there isn't a hole in them! You can see its *eyelids*.\n\nI'll put them on the line. My aunt's going to scream.\n\nYou have a drink, since you're here. Go on, use your hands. It's always cold, and it always tastes of the same thing. I asked everybody what it was, and there isn't anybody who can tell me.\n\nI think that it tastes like when you've been let off something.",
       "next_quest_id": null,
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 62500,
       "unique_item_defs": [
         {
           "name": "Dew Pond's Cap",
           "slot": "head",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 9
+            "intellect": 22
           },
           "secondary_stats": {
-            "healing_power": 34,
-            "crit_chance_spell": 9
+            "healing_power": 84,
+            "crit_chance_spell": 22
           },
-          "armor_value": 157,
+          "armor_value": 399,
           "required_level": 60,
-          "sell_price": 15495,
+          "sell_price": 23908,
           "identity": "mender",
           "icon_id": "gear_inv_helmet_61"
         },
         {
           "name": "Dew Pond's Cloak",
           "slot": "back",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 9,
-            "stamina": 5
+            "agility": 23,
+            "stamina": 13
           },
           "secondary_stats": {
-            "attack_power": 24
+            "attack_power": 58
           },
-          "armor_value": 57,
+          "armor_value": 145,
           "required_level": 60,
-          "sell_price": 10653,
+          "sell_price": 16437,
           "identity": "agility",
           "icon_id": "gear_inv_misc_cape_22"
         },
         {
           "name": "Dew Pond's Coif",
           "slot": "head",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 11,
-            "intellect": 11
+            "strength": 28,
+            "intellect": 28
           },
           "secondary_stats": {
-            "attack_power": 30
+            "attack_power": 75
           },
-          "armor_value": 251,
+          "armor_value": 638,
           "required_level": 60,
-          "sell_price": 15495,
+          "sell_price": 23908,
           "identity": "earthen",
           "icon_id": "gear_inv_helmet_10"
         }
       ],
-      "gear_reward_gear_level": 74,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "hgl_who_crowned_him",
@@ -1825,8 +1898,11 @@
       "accept_text": "Go in on your hands and knees. He won't take you for a visitor, but he might take you for a badger.",
       "turn_in_text": "It's got a name inside. *Gudrod.* I've never heard of him.\n\nHe's not in the book. He's not on the Row. There was a whole king down there, and he's been left off the list, and there's been nobody to him for a thousand years but badgers.\n\nThere was bedding in with him, you say. It was all round him, and it was fresh.\n\nI'm going to put the crown back. Yrsa can put him in the book, and he can have a plate, and I'll tell Solveig to make it two. And that vote ought to stand. I think that it was the *badger*. I don't care. He's been sitting with him.",
       "next_quest_id": null,
+      "requires_quests": [
+        "hgl_ninety_five"
+      ],
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 75000,
       "unique_item_defs": [
         {
           "name": "Badger-King's Slippers",
@@ -1913,8 +1989,11 @@
       "accept_text": "He's called Biscuit. I'd not say it unless you've got one.",
       "turn_in_text": "Is he quiet? You poor old thing. You put your nose there, that's right. It's *this* one, it's always been this one, you daft animal.\n\n(She's opened the door, about as wide as a horse. There's nothing to see, it's very dark. There's a sound like somebody dropping a bag of sticks, quite gently, onto straw.)\n\nThere. Now he's got everybody.\n\nHe'd a sugar lump in his pocket when he went in. I put it there. I've never told anybody. I thought, 'You'll be sorry if you haven't got one.'",
       "next_quest_id": null,
+      "requires_quests": [
+        "hgl_forty_to_one"
+      ],
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 75000,
       "unique_item_defs": [
         {
           "name": "Patient Rider's Boots",
@@ -1925,11 +2004,11 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 20
+            "agility": 48
           },
           "secondary_stats": {
-            "attack_power": 54,
-            "crit_chance_physical": 20
+            "attack_power": 44,
+            "haste": 14
           },
           "armor_value": 326,
           "required_level": 60,
@@ -1946,11 +2025,12 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 48,
-            "strength": 31
+            "stamina": 38,
+            "strength": 25
           },
           "secondary_stats": {
-            "parry_rating": 22
+            "defense_rating": 34,
+            "parry_rating": 21
           },
           "armor_value": 784,
           "required_level": 60,
@@ -1967,11 +2047,12 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 22,
-            "spirit": 17
+            "intellect": 28,
+            "spirit": 21
           },
           "secondary_stats": {
-            "healing_power": 95
+            "healing_power": 71,
+            "crit_chance_spell": 18
           },
           "armor_value": 199,
           "required_level": 60,
@@ -2008,8 +2089,11 @@
       "accept_text": "He's got ever such a long stride. You'll want to be in front of him.",
       "turn_in_text": "He's sat down? He's got both of his arms down?\n\nI saw it from here. I saw him stop. He looked at his hand for a while, and then he sort of shook it out, the way that you do when you've been carrying the shopping.\n\nI've told him that he can stay up here with us. There's room at the end of the row.\n\nI said, 'You did it very well. You never dropped her.' I thought that somebody ought to have said it.",
       "next_quest_id": null,
+      "requires_quests": [
+        "hgl_who_turned_it"
+      ],
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 75000,
       "unique_item_defs": [
         {
           "name": "Twelfth Man's Tome",
@@ -2020,11 +2104,12 @@
           "weapon_type": "tome",
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 20,
-            "intellect": 16
+            "spirit": 26,
+            "intellect": 20
           },
           "secondary_stats": {
-            "healing_power": 86
+            "healing_power": 64,
+            "mp5": 5
           },
           "armor_value": 0,
           "required_level": 60,
@@ -2045,11 +2130,12 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 32,
-            "stamina": 18
+            "agility": 38,
+            "stamina": 22
           },
           "secondary_stats": {
-            "attack_power": 80
+            "attack_power": 54,
+            "crit_chance_physical": 16
           },
           "armor_value": 399,
           "required_level": 60,
@@ -2066,11 +2152,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 16
+            "intellect": 38
           },
           "secondary_stats": {
-            "spell_power": 59,
-            "spell_hit_rating": 23
+            "spell_power": 49,
+            "crit_chance_spell": 14
           },
           "armor_value": 163,
           "required_level": 60,
@@ -2107,12 +2193,457 @@
       "accept_text": "Say that you're sorry before you begin. It needn't be in any language that they know.",
       "turn_in_text": "I felt them go. There was a big one, and he said thank you. It was in the old speech, I had to ask Yrsa. He said, 'Is it still raining?'\n\nI'd like to tell you what I've learned here. I had thought that they kept them close because they loved them, and it's so. But there's another thing. If you never let anybody go, then you never have to hear what they'd have said on their way out.\n\nI'm going to stay for the summer. They've given me a hill. It's just to sit on.",
       "next_quest_id": null,
+      "requires_quests": [
+        "hgl_forty_to_one"
+      ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 62500,
       "unique_item_defs": [
         {
           "name": "Ancestor-Walker's Spaulders",
           "slot": "shoulder",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 27,
+            "intellect": 23
+          },
+          "secondary_stats": {
+            "attack_power": 81
+          },
+          "armor_value": 638,
+          "required_level": 60,
+          "sell_price": 23908,
+          "identity": "hunter",
+          "icon_id": "gear_inv_shoulder_29"
+        },
+        {
+          "name": "Ancestor-Walker's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 26
+          },
+          "secondary_stats": {
+            "attack_power": 69,
+            "hit_rating": 26
+          },
+          "armor_value": 958,
+          "required_level": 60,
+          "sell_price": 23908,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_shoulder_17"
+        },
+        {
+          "name": "Ancestor-Walker's Pendant",
+          "slot": "neck",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 27
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 74
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 17931,
+          "identity": "arcane",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        }
+      ],
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hgl_it_wants_a_pin",
+      "title": "Three Hundred and Eleven Hinges",
+      "giver_npc_id": "hgl_smith",
+      "zone": "haugland",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I'll have to ask you to hold this door. Don't let go of it. It weighs four tons, and there's nothing keeping it up but me and you. They've had the pin out! That's the ninth this week. There's one long pin goes down through a hinge, and if you've greased it right, then somebody's granny can open the whole thing with a finger. It took me eleven years to get it so. And the owls have found out that you can *pull* them. They get hold of the end, and they lean back, and it comes out like a worm. They like how it's warm, I think. They like the grease. I went up on the Row yesterday, and there was one sat on her nest with six of my best pins sticking out from under her, looking like a cat on a piano. And there's six old kings who can't get their doors shut. There's a dreadful draft. If you could have those back off them, I'd be obliged to you. You can let go now. No, I tell a lie. Hold on to it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Mound Owl",
+          "count": 7,
+          "zone": "haugland"
+        },
+        {
+          "type": "fetch",
+          "target": "hglq_pin",
+          "count": 6
+        }
+      ],
+      "accept_text": "You'll want both hands. I'll find something to prop this with. I'll use the dog.",
+      "turn_in_text": "Slide it in there, and give it a tap. Now you push it. You only want your little finger.\n\n(It's four tons of stone. It goes round without a sound, and it stops just where you'd want it to.)\n\nIsn't that lovely? I could do that all day. I *do* do it all day.\n\nPeople think that it's for us, so that we can get in and see to them. I thought so. But there was a morning, after that business with the count, and I'd come up early. And there was all this dew on the doorsteps. It was all silver, and there was one long sweep in it, by every door, clean as you like.\n\nThey'd all been *open*.\n\nIt's not for somebody's granny to get in. It's so as she can come out.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "hgl_a_plate_on_the_chair",
+        "hgl_forty_to_one"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 62500,
+      "unique_item_defs": [
+        {
+          "name": "Pin-Puller's Leggings",
+          "slot": "legs",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 62
+          },
+          "secondary_stats": {
+            "spell_power": 46,
+            "spell_hit_rating": 27
+          },
+          "armor_value": 235,
+          "required_level": 60,
+          "sell_price": 29885,
+          "identity": "holy",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Pin-Puller's Girdle",
+          "slot": "waist",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 37
+          },
+          "secondary_stats": {
+            "healing_power": 53,
+            "crit_chance_spell": 14
+          },
+          "armor_value": 522,
+          "required_level": 60,
+          "sell_price": 16437,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_belt_33"
+        },
+        {
+          "name": "Pin-Puller's Belt",
+          "slot": "waist",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 23,
+            "intellect": 18
+          },
+          "secondary_stats": {
+            "healing_power": 58,
+            "crit_chance_spell": 15
+          },
+          "armor_value": 326,
+          "required_level": 60,
+          "sell_price": 16437,
+          "identity": "healer",
+          "icon_id": "gear_inv_belt_21"
+        }
+      ],
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hgl_a_hundred_and_sixty_chairs",
+      "title": "Something to Sit On",
+      "giver_npc_id": "hgl_shop",
+      "zone": "haugland",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Solveig's been in. She'd got flour up to her eyes. She said, 'Arnfinn, I'm going to want a hundred and sixty chairs.' I said, 'What, *today?*' And she said, 'They've been stood up in there for two hundred years.' Well, you can't say no to that. I've got every chair in the shop out on the road. I've been over to the inn, and I've had the ones that people were sitting on. And I got them all up there, round the back of the long hill, and I set them out so nicely, with a cushion each, and I came home and I went to bed. And I went up this morning, and they'd every one of them fallen over. It's the badgers! They've had the *legs* off. They've each gone away with one under their arm. I've seen them out on the grass by the Chalk Man, sat in a ring, seeing who's got the longest. If you'll get me the legs, then I can peg them back in. I've got the seats. There's nothing sadder than a seat.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Barrow Badger",
+          "count": 8,
+          "zone": "haugland"
+        },
+        {
+          "type": "fetch",
+          "target": "hglq_leg",
+          "count": 8
+        }
+      ],
+      "accept_text": "It doesn't matter if they're chewed. Everybody up there likes a chair that leans back a bit.",
+      "turn_in_text": "There's eight, and that's two chairs! I'd got the rest mended already, I found a heap of them by the pond. That's the *lot*.\n\n(He's got a hundred and sixty chairs up on that hill. There's a cushion on each. He's walking up and down the line, and giving one a bit of a nudge, here and there, so that it gets the sun.)\n\nI've sold these for thirty years. I always say the same thing. I say, 'It's a good, solid, outdoor chair.' And they give me the money.\n\nI'd never sat in one. Not out here. I sat down in that end one, just to test it.\n\nThere was somebody next to me. You couldn't see them. But you know how it is, when you're on a bench, and somebody sits on the other end of it, and it *gives*?",
+      "next_quest_id": null,
+      "requires_quests": [
+        "hgl_sunday"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 62500,
+      "unique_item_defs": [
+        {
+          "name": "Chair-Seller's Waistguard",
+          "slot": "waist",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 23,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "attack_power": 54,
+            "crit_chance_physical": 15
+          },
+          "armor_value": 784,
+          "required_level": 60,
+          "sell_price": 16437,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_belt_07"
+        },
+        {
+          "name": "Chair-Seller's Shield",
+          "slot": "off_hand",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 23
+          },
+          "secondary_stats": {
+            "spell_power": 67,
+            "haste": 19
+          },
+          "armor_value": 880,
+          "required_level": 60,
+          "sell_price": 23908,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_02",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 102
+        },
+        {
+          "name": "Chair-Seller's Cuffs",
+          "slot": "wrist",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 27,
+            "stamina": 18
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 82
+          },
+          "armor_value": 163,
+          "required_level": 60,
+          "sell_price": 14942,
+          "identity": "void",
+          "icon_id": "gear_inv_bracer_14"
+        }
+      ],
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hgl_dont_get_up",
+      "title": "He'll Only Get Up",
+      "giver_npc_id": "hgl_digger",
+      "zone": "haugland",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've got a dinner here, and I don't know what to do with it. It's for Skuli. It was Solveig's idea. She put it out with all of the rest, and it said SKULI on the label, and nobody'd pick it up. They all walked round it. I thought, 'Well, I'm the gravedigger, it's my job.' And I've got as far as his door four times, and I've come home again. I *like* him. That's what's awful about it. I keep on thinking of what I'd say. You can't go in there and say, 'Thank you for sitting with me when I was six, and you've been rigging the vote.' But I don't see that he ought to go without. You've been in there. You know what he's like. If you'd carry the gravy, then I'll do the plate, and we could just put it down and go away again. We don't have to *stop*. I'd only like him not to be the one who hasn't got one.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "haugland",
+          "label": "Take King Skuli his dinner, with Kettil",
+          "spots": [
+            {
+              "x": 208,
+              "y": 100,
+              "text": "The door's shut. There's one lamp on, in behind it, right at the end. You can see it through the crack.\n\nKettil puts the plate down on the chair. He moves it to the middle. He gets out a napkin, and he folds it, and he unfolds it.\n\n\"It's lamb,\" he says to the door. He's gone red. \"It's got the mint. I don't know if you like it with the mint.\"\n\nThere's a very long silence. And then there's a creak, on the other side, as if somebody enormous had got up out of a chair, and had thought better of it, and had sat down again on the floor with his back against the stone.\n\nIt comes through the crack, right by your ear. It's a deep, slow sort of a voice, and it's a bit shy.\n\n\"And how's your gran's back?\"\n\nKettil's got his mouth open. He shuts it. He looks at you, and he looks at the door, and then he sits down on the step with his back against the other side.\n\n\"It's a lot better, thanks,\" he says. \"It's the cold that gets it.\"",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "I'll do the talking. No, you'd better do the talking. No, I will.",
+      "turn_in_text": "I was there until the bats came out. We never said one word about the vote.\n\nHe wanted to know who'd had what. He'd got it all in his head, he had everybody's *hips*. He asked me if Tove's sister ever came back from Glodmark. And I said, 'You could've just done this, you know. You could've sat with them, and not asked them for anything.'\n\nHe didn't answer me for ages.\n\nHe said, 'I was only king for the four years. I thought that they'd stop coming, if I hadn't got something for them to *do*.'\n\nSo I go up on a Wednesday now. I take a flask.\n\nI've asked Yrsa if there's a rule about it. She looked it up. She said that there isn't one against having a friend.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "hgl_a_hundred_and_sixty_chairs"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 62500,
+      "unique_item_defs": [
+        {
+          "name": "Visitor's Breeches",
+          "slot": "legs",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 39,
+            "stamina": 32
+          },
+          "secondary_stats": {
+            "attack_power": 64,
+            "crit_chance_physical": 19
+          },
+          "armor_value": 471,
+          "required_level": 60,
+          "sell_price": 29885,
+          "identity": "feral",
+          "icon_id": "gear_inv_pants_05"
+        },
+        {
+          "name": "Visitor's Band",
+          "slot": "ring",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 34
+          },
+          "secondary_stats": {
+            "spell_power": 44,
+            "crit_chance_spell": 12
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 17931,
+          "identity": "arcane",
+          "icon_id": "gear_inv_jewelry_ring_24"
+        },
+        {
+          "name": "Visitor's Legguards",
+          "slot": "legs",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 56
+          },
+          "secondary_stats": {
+            "spell_power": 70,
+            "crit_chance_spell": 20
+          },
+          "armor_value": 755,
+          "required_level": 60,
+          "sell_price": 29885,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_05"
+        }
+      ],
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hgl_a_mile_off",
+      "title": "I've Never Seen Him",
+      "giver_npc_id": "hgl_man",
+      "zone": "haugland",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've got her drawing here. I've had it up in the kitchen, and I look at it when I'm doing the potatoes. And I've started to wonder about something. She's got his *eyes* open. I asked her. I said, 'You've done him wide awake, love.' And she said, 'He is, Dad.' Well, I've told everybody who's ever come up this path that he's having a sleep. My dad told me, and his dad told him. We've none of us ever gone and *looked*. You'd have to walk a mile, and there was always the grass to do, and then it was my leg. I want to see him before I die. It sounds daft. I've washed that man's ears for fifty years. Tove's got the cart that she uses for the wool, she says that I can have a lend of it. I only want somebody to push. There's a place out on the road where it all opens up, and the little one says that you turn round, and there he is.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "haugland",
+          "label": "Push Hroald out along the road, to where he can turn round and look",
+          "spots": [
+            {
+              "x": 176,
+              "y": 140,
+              "text": "It's a long mile, with a giant in the cart. He's got his back to the hill the whole way, and he won't turn round until you say. He's put on a clean shirt.\n\nSo you tell him that he can look.\n\nThe chalk man's three hundred feet from top to toe, as white as milk, and the sun's going down on him. You can see the bits that've been done this week. He's lying on his back. He's got one arm up behind his head.\n\n\"He's not asleep,\" says Hroald.\n\nHe certainly isn't. His eyes are wide open. He's got his other hand up over them, flat, the way that you do when it's bright. He's grinning like a boy.\n\nHe's looking at something.\n\nYou follow where he's looking. It's only grass, all up the top of the hill. It's a bit greener than the rest. It's a good deal greener. It goes along in one great long curve, from the one side of the down to the other, and there's a place where it goes in, and there's a place where it goes out into two points.\n\nIt's been left. Somebody stopped scouring it, a very long time ago, and they let it grow over.\n\nIt's got a *tail*.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "I'm heavier than I look. It's my knees, they've got a lot of chalk in them.",
+      "turn_in_text": "He was watching her go *by*.\n\n(He hasn't got out of the cart. He's got the drawing on his lap. He's holding it up, and he's looking over the top of it, and he's putting it down again.)\n\nHe's lying out on the grass, on a nice evening, with his arm behind his head, and he's looking up at her. That's all that it is. That's all that it ever was. It was just somebody having a lovely time.\n\nAnd there was some year when they came along, and they did *his* ears, and they did his feet, and they looked at the other one, and they went home.\n\nWe've been keeping him so tidy. I never knew that there were two of them.\n\nI'm sixty-eight, and I've got one good leg. How long do you suppose it'd take?",
+      "next_quest_id": "hgl_a_bit_greener",
+      "requires_quests": [
+        "hgl_scour_him",
+        "hgl_ask_the_tree"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 50000,
+      "unique_item_defs": [
+        {
+          "name": "White-Knees Robe",
+          "slot": "chest",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 19
+          },
+          "secondary_stats": {
+            "spell_power": 40
+          },
+          "armor_value": 92,
+          "required_level": 60,
+          "sell_price": 19369,
+          "identity": "frost",
+          "icon_id": "gear_inv_chest_cloth_21"
+        },
+        {
+          "name": "White-Knees Legplates",
+          "slot": "legs",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 18,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "attack_power": 26,
+            "crit_chance_physical": 8
+          },
+          "armor_value": 445,
+          "required_level": 60,
+          "sell_price": 19369,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_07"
+        },
+        {
+          "name": "White-Knees Wristguards",
+          "slot": "wrist",
           "item_level": 74,
           "rarity": "uncommon",
           "armor_type": "mail",
@@ -2120,61 +2651,919 @@
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
             "agility": 11,
-            "intellect": 9
+            "intellect": 10
           },
           "secondary_stats": {
-            "attack_power": 33
+            "attack_power": 18,
+            "crit_chance_physical": 5
           },
-          "armor_value": 251,
+          "armor_value": 205,
           "required_level": 60,
-          "sell_price": 15495,
-          "identity": "hunter",
-          "icon_id": "gear_inv_shoulder_29"
+          "sell_price": 9685,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_19"
+        }
+      ],
+      "gear_reward_gear_level": 74,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hgl_a_bit_greener",
+      "title": "A Bit Greener Than the Rest",
+      "giver_npc_id": "hgl_man",
+      "zone": "haugland",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I started at six this morning, and I've got visitors. I'd only told my girl. And she told the baker, and there are eighty people up there with spades, and Yrsa's holding a string. You start from the eye. That's how it's done, I do know that much, you find the eye and you go out from there. And we had the first turf up, and it was white under it. It was as white as the day that they left it. Everybody went quiet. And then somebody screamed, and it was *adders*. They've been under there since I don't know when. It'll be nice and warm for them, on the chalk, with a good thick bit of grass over. They're all the way along. They're not being unpleasant, they've only been woken up, but there's children, and there's a lot of bare feet. You go on ahead of the line, would you, and move them along? We'll come on behind you. And when you've done that, then you can do her eye. I thought that it ought to be you.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Grass Adder",
+          "count": 7,
+          "zone": "haugland"
         },
         {
-          "name": "Ancestor-Walker's Pauldrons",
+          "type": "steps",
+          "zone": "haugland",
+          "label": "Take the turf off her eye",
+          "spots": [
+            {
+              "x": 208,
+              "y": 133,
+              "text": "It's a round of turf, about as wide as a cartwheel. You get the spade under it, and it comes up all in one piece, like the lid off a pot.\n\nIt's chalk, and it's packed down hard, and it's got the marks of somebody's heel in it. They'd danced on it, to get it flat.\n\nYou brush off the crumbs. There's a cheer, from down the hill. They've got as far as the fin.\n\nThere's a thump, a long way off in the north. Everybody hears it. They've all stopped, with the spades in their hands.\n\n\"Go on,\" says Hroald, down below you somewhere, in his cart. He isn't shouting at you. He's got his face turned up. \"You have a look, my love. We're *doing* you.\"",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "You take my good brush. I'll not need it today, I'm only doing the pointing.",
+      "turn_in_text": "She goes right over the top. She's got her tail in the next valley! They've had to move a fence.\n\n(It's dusk, and they're all lying about on the grass with their boots off. There's a barrel. There's chalk on everybody, and there's a good deal of it on the dogs.)\n\nMy girl's gone out to the mile, with a lamp, so that she can tell me. She's been waving it round in circles for ten minutes. I think that it's come out all right.\n\nIt'll want doing every seven years, the same as him. It's twice the work. There's thirty of them who've put their names down.\n\nI told them the wrong thing for fifty years. 'He's having a sleep.' I'm going to have to go round and see everybody.\n\nI thought I'd lie here for a bit first. You get a good view.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "hgl_a_mile_off"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 62500,
+      "unique_item_defs": [
+        {
+          "name": "Turf-Cutter's Bracers",
+          "slot": "wrist",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 35,
+            "stamina": 20
+          },
+          "secondary_stats": {
+            "attack_power": 50,
+            "haste": 16
+          },
+          "armor_value": 326,
+          "required_level": 60,
+          "sell_price": 14942,
+          "identity": "strength",
+          "icon_id": "gear_inv_bracer_13"
+        },
+        {
+          "name": "Turf-Cutter's Vambraces",
+          "slot": "wrist",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 44,
+            "strength": 18
+          },
+          "secondary_stats": {
+            "defense_rating": 33,
+            "parry_rating": 20
+          },
+          "armor_value": 784,
+          "required_level": 60,
+          "sell_price": 14942,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_04"
+        },
+        {
+          "name": "Turf-Cutter's Gloves",
+          "slot": "hands",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 32
+          },
+          "secondary_stats": {
+            "spell_power": 68
+          },
+          "armor_value": 163,
+          "required_level": 60,
+          "sell_price": 19425,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_gauntlets_30"
+        }
+      ],
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hgl_she_isnt_on_the_list",
+      "title": "She Isn't on the List",
+      "giver_npc_id": "hgl_dogs",
+      "zone": "haugland",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've got a wet patch on my trousers, and I can't work out who did it. I've counted them. I've got Grip, and Old Grip, and Bramble. They're all here, and they're all looking at *me*. And then I sat down, and something bit my bootlace. I could *see* it! I nearly fell off the hill. It's a dog. It's a real one. She's about as big as a bucket, and she's brown, and she's got one ear that stands up. I don't know where she's come from. She's been playing with them! You can see the grass go flat, all round in a big circle, and then you can see her going after it. She doesn't know that there's anything odd. But it's going to be dark soon, and it's those Grave-Candles. They've started going past, a bit at a time, nice and low, and she thinks that it's a game. She'll go off after them. There's a hole over there with no bottom to it! I can't watch her and shoo them off too. The others would look after her, but they can't pick her *up*.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Grave-Candle",
+          "count": 8,
+          "zone": "haugland"
+        }
+      ],
+      "accept_text": "If she comes up to you, don't give her anything. She's had my sandwich already. She's had the paper.",
+      "turn_in_text": "That's stopped them. She's come back, she's all right, she's got something in her mouth, and I'm not going to ask.\n\n(She's lying on his foot. She's gone to sleep in the middle of chewing it. There's a ring of flat places in the grass, all round the two of them, very close.)\n\nI've been up here for nineteen years, and I never had one of my own. I don't know that I'd noticed. I thought that I'd got two hundred and six.\n\nI've asked about, and she's nobody's. I think that somebody'd been and *fetched* her. I think they'd had a bit of a talk about me.\n\nI'm going to need a name. I've got to be careful, I'll have to put it on a stone, one day. But I don't have to do that now, do I?\n\nI've only got to get her to stop eating my boot.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "hgl_best_dog"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 62500,
+      "unique_item_defs": [
+        {
+          "name": "Pup-Minder's Tome",
+          "slot": "off_hand",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 47
+          },
+          "secondary_stats": {
+            "spell_power": 60,
+            "haste": 15
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 17931,
+          "identity": "caster",
+          "icon_id": "gear_inv_tome_1",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Pup-Minder's Jerkin",
+          "slot": "chest",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 55,
+            "agility": 37
+          },
+          "secondary_stats": {
+            "defense_rating": 49,
+            "parry_rating": 30
+          },
+          "armor_value": 471,
+          "required_level": 60,
+          "sell_price": 29885,
+          "identity": "bear",
+          "icon_id": "gear_inv_chest_leather_04"
+        },
+        {
+          "name": "Pup-Minder's Hood",
+          "slot": "head",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 52
+          },
+          "secondary_stats": {
+            "spell_power": 66,
+            "haste": 17
+          },
+          "armor_value": 199,
+          "required_level": 60,
+          "sell_price": 23908,
+          "identity": "nature",
+          "icon_id": "gear_inv_helmet_39"
+        }
+      ],
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hgl_four_short",
+      "title": "Four That Aren't There",
+      "giver_npc_id": "hgl_ropes",
+      "zone": "haugland",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've got it all made. It's down there, and it's holding, and Kettil says that it's lovely. And I can't sleep. There were thirty-one of those boxes, and there are twenty-seven of them now. So there were four of my family's ropes that *went*. That's never happened. My grandmother would've died of shame. We'd test it with a bull! And I thought, 'You've got to know, Tove. You've got to see how it broke, or you'll never trust another one.' You can always tell. If it's frayed, then it's whiskery, and that's age. If it's been chewed, then it's chewed. If it was a bad splice then I'll be able to see whose it was, and I'll have to go and shout at her door. The ends will still be down there. The bats have had them, for their beds, they like a bit of good wool. I want every bit of old rope that you can get off them. And don't you tell anybody that I asked. There's people been walking backward on my family's word for nine hundred years.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Coffin Bat",
+          "count": 7,
+          "zone": "hanging_graves"
+        },
+        {
+          "type": "fetch",
+          "target": "hglq_knot",
+          "count": 6
+        }
+      ],
+      "accept_text": "It'll have a blue thread down the middle. We always put one in. It's so you know who to blame.",
+      "turn_in_text": "Put them on the bench. You hold the lamp, and don't breathe on me.\n\n(She's got them all lined up. She's got her nose about an inch off them. She goes along the row, and she comes back, and she sits down on the floor.)\n\nThat isn't broken. None of these are *broken*.\n\nLook, there's the lay of it, that's as good as new. And you see that kink there, and there? That's a bowline. That's where it was tied off. It's been undone. Somebody's sat there, and they've picked it out with their fingers, ever so carefully, and they've let it go.\n\nYou can't get at that knot from up here. You'd have to be *in* the thing.\n\nThere were four of them, and they let themselves down.\n\nI wonder what was underneath. I wonder if somebody helped them out.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "hgl_unshorn",
+        "hgl_at_the_ropes"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 62500,
+      "unique_item_defs": [
+        {
+          "name": "Knot-Reader's Hauberk",
+          "slot": "chest",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 61
+          },
+          "secondary_stats": {
+            "spell_power": 78,
+            "haste": 20
+          },
+          "armor_value": 755,
+          "required_level": 60,
+          "sell_price": 29885,
+          "identity": "mail_caster",
+          "icon_id": "gear_inv_chest_chain_05"
+        },
+        {
+          "name": "Knot-Reader's Breastplate",
+          "slot": "chest",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 40,
+            "intellect": 40
+          },
+          "secondary_stats": {
+            "attack_power": 73,
+            "haste": 23
+          },
+          "armor_value": 1132,
+          "required_level": 60,
+          "sell_price": 29885,
+          "identity": "crusader",
+          "icon_id": "gear_inv_chest_plate10"
+        },
+        {
+          "name": "Knot-Reader's Cloak",
+          "slot": "back",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 38
+          },
+          "secondary_stats": {
+            "spell_power": 48,
+            "haste": 12
+          },
+          "armor_value": 145,
+          "required_level": 60,
+          "sell_price": 16437,
+          "identity": "arcane",
+          "icon_id": "gear_inv_misc_cape_22"
+        }
+      ],
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hgl_leave_to_remain",
+      "title": "Dead, but Not From Here",
+      "giver_npc_id": "hgl_dead",
+      "zone": "haugland",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've had a letter. It's from Yrsa. She's very sorry to trouble me, but there's a vote on Thursday, about a ditch, and she'd like to know which side of the hill I'm on. I told her that I'd be delighted to come and watch. And she said that no, I'd got to have a *say*. I'm dead, d'you see, and I'm here. That's all that the law wants. It doesn't mention where one's from. She'd looked it up. But I've got to have a door, and a chair, and I've got to have a stone. I said that I hadn't any of those. I had a perfectly good grave in Lordaeron, and somebody dug me out of it. I must say that I laughed. Then I found that I'd rather have to sit down. Nobody's asked me what I think about a ditch since I was alive. There are three hills going spare. I'd like you to go and have a look at them for me. I'd go myself, but I'd want all of them. You'll be sensible.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "haugland",
+          "label": "Look at the three empty hills for Edmund",
+          "spots": [
+            {
+              "x": 58,
+              "y": 134,
+              "text": "It's a big one, and it's next to a king. It's got pillars. There's a view of all of the other pillars.\n\nYou give the chair a push. It's a stone one. It'd be like sitting on somebody's opinion of you.",
+              "r": 3
+            },
+            {
+              "x": 80,
+              "y": 219,
+              "text": "It's a small round hill, and it's got the sun. There's a flat place in the grass by the door. While you're looking at it there gets to be another one, and then there are five.\n\nYou'd never want for company. You might want for slippers.",
+              "r": 3
+            },
+            {
+              "x": 92,
+              "y": 123,
+              "text": "It's right on the edge of the water. It's hardly a hill at all. It's got a low door with a bit of a porch, and somebody's planted a rose by it, and it's gone up over the top.\n\nThere's an old chair out already. It's got one short leg, and there's a flat stone been put under it.\n\nYou sit down in it. The water's quite still. You can see the clouds going by in it, and you can see the lane, and the inn, and whoever's coming.\n\nThere's a kettle, just inside the door. It's got a label tied on to it. FOR EDMUND CLAY, it says, IF HE LIKES. It's in a child's writing. The *k* is the wrong way round.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "I don't need a great deal of room. I don't think that I've got all of my ribs.",
+      "turn_in_text": "It says 'if he likes'?\n\n(He's looking out of the window. It takes him some time. He's got a handkerchief, and he hasn't got anything to use it for, and he folds it up again.)\n\nI shall want a doormat. I've always thought that you can tell a gentleman by his doormat.\n\nI did my first one this morning. It was about the ditch. I went out there at sundown in my slippers, and somebody read out the question, and I looked at that stone for a good half an hour. I'd no idea that I had such *views*.\n\nI voted for it. We lost, by nine. I was absolutely furious!\n\nI can't tell you how it feels. I walked home and I slammed the door. It was *my* door.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "hgl_sunday"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 62500,
+      "unique_item_defs": [
+        {
+          "name": "Resident's Slippers",
+          "slot": "feet",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 23,
+            "spirit": 18
+          },
+          "secondary_stats": {
+            "healing_power": 58,
+            "crit_chance_spell": 15
+          },
+          "armor_value": 163,
+          "required_level": 60,
+          "sell_price": 19425,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_boots_wolf"
+        },
+        {
+          "name": "Resident's Gauntlets",
+          "slot": "hands",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 28,
+            "intellect": 28
+          },
+          "secondary_stats": {
+            "attack_power": 50,
+            "haste": 16
+          },
+          "armor_value": 522,
+          "required_level": 60,
+          "sell_price": 19425,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_12"
+        },
+        {
+          "name": "Resident's Grips",
+          "slot": "hands",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 37
+          },
+          "secondary_stats": {
+            "healing_power": 53,
+            "crit_chance_spell": 14
+          },
+          "armor_value": 326,
+          "required_level": 60,
+          "sell_price": 19425,
+          "identity": "mender",
+          "icon_id": "gear_inv_gauntlets_07"
+        }
+      ],
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hgl_about_the_roof",
+      "title": "The One You Said You'd Fix",
+      "giver_npc_id": "hgl_row",
+      "zone": "haugland",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Mind the step, it's wet. I was just telling him. I came up here this morning with a flask, and there was a *ladder* against my house. I've been on at that man about the roof for thirty years. I had it out with him when he was alive, and I've had it out with him every Sunday since. It's the north side, and it comes in over the bed. And I open the curtains today, and there's a ladder up, and there's half of it done! It's been done *badly*. I'd know that anywhere, he never could hang a slate straight. He's come out in the night with his bad hip, and he's been up on my roof. Well, I can't have him leave it like that. He's run out. And I know why, it's those thanes. They've got themselves out of bed, and they've no shields, they were all buried with something nicer. So they've been going round and having the slates off people's houses. You get me half a dozen. I'll leave them by the door, where he'll fall over them.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Thane Out of Bed",
+          "count": 6,
+          "zone": "haugland"
+        },
+        {
+          "type": "fetch",
+          "target": "hglq_slate",
+          "count": 6
+        }
+      ],
+      "accept_text": "And if you see him, tell him to wear a hat. I know that it doesn't matter. You tell him.",
+      "turn_in_text": "That's him done it, it's finished. I had a lie-in, and it *rained*, and I lay there and looked up, and there wasn't a drop.\n\n(She's got her knitting. She isn't knitting. She's got one hand flat on the stone of the door, as if it was somebody's back.)\n\nIt's as crooked as a dog's leg. Everybody's going to see it. I'm not having anybody touch it.\n\nI came up to tell him so. I'd thought of all sorts of things to say. I've had thirty years of being in the *right*, you see, and I hadn't got anything else ready.\n\nSo I've just been sitting here. It's nice and quiet.\n\nI said, 'Thank you, Hallvor.' It's come out a bit rusty. I don't think that he's ever heard that one.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "hgl_buried_horse",
+        "hgl_backs_to_the_north"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 62500,
+      "unique_item_defs": [
+        {
+          "name": "Slate-Fetcher's Handguards",
+          "slot": "hands",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 44
+          },
+          "secondary_stats": {
+            "attack_power": 39,
+            "hit_rating": 13
+          },
+          "armor_value": 784,
+          "required_level": 60,
+          "sell_price": 19425,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_gauntlets_05"
+        },
+        {
+          "name": "Slate-Fetcher's Longbow",
+          "slot": "ranged",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 24,
+            "intellect": 19
+          },
+          "secondary_stats": {
+            "attack_power": 40,
+            "crit_chance_physical": 12
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 23908,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_09",
+          "weapon_damage_min": 202,
+          "weapon_damage_max": 273,
+          "attack_speed": 2.7,
+          "block_value": 0
+        },
+        {
+          "name": "Slate-Fetcher's Mantle",
           "slot": "shoulder",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 47
+          },
+          "secondary_stats": {
+            "spell_power": 59,
+            "crit_chance_spell": 17
+          },
+          "armor_value": 199,
+          "required_level": 60,
+          "sell_price": 23908,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_shoulder_13"
+        }
+      ],
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hgl_would_you_like_to_turn",
+      "title": "Would You Like to Turn Round?",
+      "giver_npc_id": "hgl_turned",
+      "zone": "haugland",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You'll have heard about the chairs. There were sixty-four of them, all looking north, bless them. And I went out in my nightgown, and I looked at mine. They hadn't budged. They couldn't have. They're great long stones, they're eight feet in the ground, they've not got *legs*. There's one for each of them who's down in the Deep Graves, and they were set up with their faces to the wall by somebody who was cross. I've kept the brambles off them for sixty years. I never thought to ask if they were comfortable! So I've had Orro up, and some of his friends, and we've got levers. But I'll not have anybody shoved about. They had quite enough of that. I want them to be asked. It's got to be one at a time, and it's got to be nicely, and you've got to wait. You've got a kind voice. You go down the line and put your hand on them, and you say it. And if they'd sooner stop as they are, then that's their business.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "haugland",
+          "label": "Go down the row of turned stones, and ask each of them",
+          "spots": [
+            {
+              "x": 240,
+              "y": 30,
+              "text": "They're taller than you are. They lean in together a bit, like people waiting at a gate in the rain.\n\nYou put your hand on the first one, and it's cold. You ask it.\n\nIt isn't anything that you hear. It's only that the lever goes in, and Orro takes a breath, and leans on it, and the stone goes round so lightly that he nearly falls over.\n\nThe next one goes. The one after that's going before you've finished asking.\n\nYou get to twenty-six of them. There are four who don't move, right along at the end, and it feels different when you put your hand there. It feels like a house with the furniture gone.\n\n\"They're out,\" says Sigrun. \"I always thought that they were out.\"\n\nThere's one left. It's the smallest. You ask, and you wait. You wait for a good long time. The sun goes down, and the owls start.\n\nIt doesn't turn north. It goes round the other way, a little bit at a time, all on its own. It stops when it's facing the town.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "And say please. I shouldn't have to tell you, but I've had some very rude people up here with levers.",
+      "turn_in_text": "That one'll be hers. That's the girl with the stone in her hand.\n\n(She's brought her chair round. She's put it on the new side. She's got her feet up on a root.)\n\nI thought that she'd want to look at the whale, like the others. But I don't know that it was ever about *that*, for her. She'd got something to say, and they wouldn't let her say it. I'd want to look them in the eye, too.\n\nYrsa came up this morning with the book. She sat down on the grass right in front of her. She read her the whole of it, from the front page. She stopped for a bit after every line, in case there was anything.\n\nI took them out a bun. I took two.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "hgl_backs_to_the_north",
+        "hgl_twelfth_bearer"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 62500,
+      "unique_item_defs": [
+        {
+          "name": "Stone-Turner's Cap",
+          "slot": "head",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 25
+          },
+          "secondary_stats": {
+            "attack_power": 67,
+            "crit_chance_physical": 25
+          },
+          "armor_value": 399,
+          "required_level": 60,
+          "sell_price": 23908,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_helmet_01"
+        },
+        {
+          "name": "Stone-Turner's Pendant",
+          "slot": "neck",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 31
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 69
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 17931,
+          "identity": "shadow_sturdy",
+          "icon_id": "gear_inv_jewelry_necklace_09"
+        },
+        {
+          "name": "Stone-Turner's Coif",
+          "slot": "head",
+          "item_level": 75,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 26
+          },
+          "secondary_stats": {
+            "attack_power": 69,
+            "hit_rating": 26
+          },
+          "armor_value": 638,
+          "required_level": 60,
+          "sell_price": 23908,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_helmet_56"
+        }
+      ],
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "hgl_the_seventh_step",
+      "title": "There Ought to Be Seven",
+      "giver_npc_id": "hgl_deep",
+      "zone": "haugland",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You come and sit by me. Is he all right, my grandson? He's not been eating. He's told me about it, he's told me everything, he can't help himself. And I've been lying awake with my bad back, and I've been counting *steps*. It's the Speaking Ground. There's six of them, cut in the turf, and it's where you stand to be heard. I was digging round there when I was nineteen, I'd a drain to put in. And my spade went 'tock.' It wasn't chalk. It was another one. There's a *seventh*, down under the bottom step, and it's stone, and it's got letters on. I'd just got down to look, and the Law-Speaker came by. It was old Asgaut, he'd be Yrsa's great-uncle. He went as white as a sheet. He gave me a silver, and he told me to put it back. I've dug fifty-one years of holes, and that's the only one that I was ever paid to fill in. I couldn't do it now. But you've got a good straight back on you. Take my spade. It knows where it is.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "haugland",
+          "label": "Dig under the bottom step of the Speaking Ground",
+          "spots": [
+            {
+              "x": 148,
+              "y": 84,
+              "text": "The turf comes up in a flap. It's been lifted before, you can see the cut. The spade goes 'tock.'\n\nIt's right where they'd all have to put their feet. Every Law-Speaker for eight hundred years has stood on the sixth step, and read out what everybody'd said, with this a foot down underneath her.\n\nYou clear it off with your hands. There's a round stone cut in it, half of it black, and half of it white. There's a crown.\n\nGUDROD, KING OF HAUGLAND. I'LL COUNT EVERYBODY. I'LL COUNT THE ONES WHO SAY NO.\n\nThere's something else, down at the bottom, and it isn't by the same hand. It's been scratched on with a nail. He'd have had to get down on his knees to do it.\n\nI DIDN'T, it says.\n\nThere's a light come on in Yrsa's window.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "If it's a drain, then you've gone too far to the left.",
+      "turn_in_text": "Gudrod, does it say? That's him with the badgers! That's the poor old soul who Sigrun found, with the crown.\n\nHe never was *in* there, was he? She said that there wasn't a bone in the place. It was only a bed that'd been made up, and a crown on the pillow, and the badgers had moved in to keep it warm.\n\n(She's holding on to the spade. She's got her eyes shut.)\n\nFifty-one years, I've been putting people to bed. You know who's had an easy night, and who hasn't. There's a man who couldn't lie down in it.\n\nYou take that to Yrsa. She'll want to sit down first. And you give me back that silver, Asgaut, you old goat, it's been in my drawer since I was nineteen. I never could spend it.",
+      "next_quest_id": "hgl_off_the_list",
+      "requires_quests": [
+        "hgl_who_crowned_him",
+        "hgl_backs_to_the_north"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 50000,
+      "unique_item_defs": [
+        {
+          "name": "Old Digger's Sash",
+          "slot": "waist",
+          "item_level": 74,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "holy_spell_power": 34
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10653,
+          "identity": "holy",
+          "icon_id": "gear_inv_belt_21"
+        },
+        {
+          "name": "Old Digger's Helm",
+          "slot": "head",
           "item_level": 74,
           "rarity": "uncommon",
           "armor_type": "plate",
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 10
+            "stamina": 24,
+            "strength": 15
           },
           "secondary_stats": {
-            "attack_power": 28,
-            "hit_rating": 10
+            "parry_rating": 10
           },
           "armor_value": 377,
           "required_level": 60,
           "sell_price": 15495,
-          "identity": "strength_hit",
-          "icon_id": "gear_inv_shoulder_17"
+          "identity": "warden",
+          "icon_id": "gear_inv_helmet_14"
         },
         {
-          "name": "Ancestor-Walker's Pendant",
-          "slot": "neck",
+          "name": "Old Digger's Greaves",
+          "slot": "feet",
           "item_level": 74,
           "rarity": "uncommon",
-          "armor_type": "accessory",
+          "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "int_caster",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "intellect": 11
+            "agility": 9,
+            "intellect": 8
           },
           "secondary_stats": {
-            "arcane_spell_power": 30
+            "attack_power": 26
           },
-          "armor_value": 0,
+          "armor_value": 205,
           "required_level": 60,
-          "sell_price": 11622,
-          "identity": "arcane",
-          "icon_id": "gear_inv_jewelry_necklace_07"
+          "sell_price": 12590,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_plate_05"
         }
       ],
       "gear_reward_gear_level": 74,
       "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "hgl_off_the_list",
+      "title": "Off the List",
+      "giver_npc_id": "hgl_speaker",
+      "zone": "haugland",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I saw the lantern. I was going to come out and tell you that you can't dig there, and then I thought, 'Nobody's ever *dug* there.' I've got my coat on over my nightgown. What does it say? (You tell her. You tell her the bit at the bottom, too. She sits down on the step, and she doesn't seem to notice that it's wet.) I've stood on that. I've stood right on top of that and I've said, 'It's the will of the people of Haugland.' There've been twenty-three of us. Do you think that they knew? I think that some of them did. I think Uncle Asgaut did. He'd never stand still up here, I remember that, he used to shift about from one foot to the other. I've got the book under my arm. I brought it, and I don't know why. I think I must've thought that I'd need to look something up. You ask me about him. I'd like to do this one properly.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "gudrod",
+            "crown",
+            "fingers"
+          ]
+        }
+      ],
+      "accept_text": "You hold the lantern. I'll read you what there is, and then I'll read you what there isn't.",
+      "turn_in_text": "I've put him back on. It goes Halfdan, and then it's Gudrod, and then it's Ivar. I didn't squeeze him in. I pasted in a new page.\n\nI've written down what he swore, and I've written down that he didn't do it. They're both true. That's all that a list is *for*.\n\nHe's up there now with his arms full of her chain, and he'll be counting. I know that he is. I would be. He'll be going, 'Three hundred and one. Three hundred and one.' He'll never have got any further than that.\n\nSo you tell him that it's been read out. You tell him that she's been counted, and it was *me* who did it, and it's in ink.\n\nAnd you tell him that it came out level. He'll know what you do when it's level.\n\nYou leave things the way that you found them.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "hgl_the_seventh_step"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 200000,
+      "unique_item_defs": [
+        {
+          "name": "Stone Out of Her Hand",
+          "slot": "trinket",
+          "item_level": 79,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "stamina": 67,
+            "strength": 22
+          },
+          "secondary_stats": {
+            "dodge_rating": 22,
+            "defense_rating": 22
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 40289,
+          "flavor_text": "It's black side up. It's the last one that there was to count.",
+          "identity": "t_dodge",
+          "proc": {
+            "trigger": "on_block",
+            "chance": 30,
+            "icd": 3,
+            "apply_effect": {
+              "effect_id": "item_said_no",
+              "name": "Said No",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {
+                "armor": 818
+              },
+              "on_target": false
+            },
+            "describe": "When you block, you have a chance to gain 818 armour for 3 turns."
+          },
+          "icon_id": "gear_epic_stone_out_of_her_hand"
+        },
+        {
+          "name": "Page That Was Pasted In",
+          "slot": "trinket",
+          "item_level": 79,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 42,
+            "spirit": 14
+          },
+          "secondary_stats": {
+            "healing_power": 28,
+            "mp5": 14
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 40289,
+          "flavor_text": "It goes Halfdan, and then it's Gudrod, and then it's Ivar.",
+          "identity": "m_mp5",
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 14,
+            "icd": 3,
+            "grant_resource": {
+              "resource": "mana",
+              "pct_max": 0.03
+            },
+            "describe": "Your heals have a chance to give back 3% of your mana."
+          },
+          "icon_id": "gear_epic_page_that_was_pasted_in"
+        },
+        {
+          "name": "Nail He Scratched It With",
+          "slot": "trinket",
+          "item_level": 79,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 60,
+            "stamina": 20
+          },
+          "secondary_stats": {
+            "hit_rating": 20,
+            "attack_power": 40
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 40289,
+          "flavor_text": "He'd have had to get down on his knees to do it.",
+          "identity": "a_hit",
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 18,
+            "icd": 4,
+            "apply_effect": {
+              "effect_id": "item_i_didn_t",
+              "name": "I Didn't",
+              "effect_type": "dot",
+              "duration": 4,
+              "potency": 0,
+              "damage_school": "physical",
+              "power_coef": 0.6,
+              "on_target": true,
+              "power": "attack"
+            },
+            "describe": "Your critical strikes have a chance to leave I Didn't on the enemy: Physical damage over 4 turns equal to 60% of your attack power."
+          },
+          "icon_id": "gear_epic_nail_he_scratched_it_with"
+        },
+        {
+          "name": "Three Hundred and Second",
+          "slot": "trinket",
+          "item_level": 79,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 68,
+            "stamina": 23
+          },
+          "secondary_stats": {
+            "spell_power": 45,
+            "spell_penetration": 23
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 40289,
+          "flavor_text": "It's white on the one side. It keeps on turning over when you're not looking.",
+          "identity": "c_pen",
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 12,
+            "icd": 6,
+            "apply_effect": {
+              "effect_id": "item_counted_twice",
+              "name": "Counted Twice",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {
+                "haste": 73
+              },
+              "on_target": false
+            },
+            "describe": "Your damaging spells have a chance to grant 73 Haste Rating for 3 turns."
+          },
+          "icon_id": "gear_epic_three_hundred_and_second"
+        }
+      ],
+      "gear_reward_gear_level": 79,
+      "gear_reward_rarity": "epic"
     }
   ]
 }

@@ -101,8 +101,8 @@
         "stamina": 20
       },
       "secondary_stats": {
-        "spell_power": 50,
-        "spell_hit_rating": 14
+        "spell_power": 51,
+        "crit_chance_spell": 14
       },
       "stat_template": "str_int_hybrid",
       "item_id": "snv_everything_shiny"
@@ -215,14 +215,15 @@
       "required_level": 60,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 52
+        "stamina": 57
       },
       "armor_value": 1554,
       "block_value": 181,
       "stat_template": "str_physical",
       "item_id": "snv_lily_pad_with_a_strap_on",
       "secondary_stats": {
-        "defense_rating": 41
+        "dodge_rating": 23,
+        "parry_rating": 19
       }
     }
   ],
@@ -257,8 +258,8 @@
         "stamina": 20
       },
       "secondary_stats": {
-        "spell_power": 51,
-        "crit_chance_spell": 14
+        "spell_power": 50,
+        "spell_hit_rating": 14
       },
       "stat_template": "str_int_hybrid",
       "item_id": "snv_whatever_they_agreed_on"
@@ -289,12 +290,12 @@
       "required_level": 60,
       "weapon_type": "wand",
       "primary_stats": {
-        "intellect": 20,
-        "stamina": 20
+        "intellect": 23,
+        "stamina": 23
       },
       "secondary_stats": {
-        "spell_power": 51,
-        "crit_chance_spell": 14
+        "spell_power": 57,
+        "haste": 15
       },
       "weapon_damage_min": 213,
       "weapon_damage_max": 289,
@@ -350,12 +351,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "strength": 36,
-        "stamina": 46
+        "strength": 32,
+        "stamina": 41
       },
       "secondary_stats": {
-        "defense_rating": 45,
-        "parry_rating": 27
+        "defense_rating": 39,
+        "dodge_rating": 24
       },
       "armor_type": "plate",
       "armor_value": 1015,
@@ -390,12 +391,12 @@
       "required_level": 60,
       "weapon_type": "polearm",
       "primary_stats": {
-        "strength": 71,
-        "stamina": 92
+        "strength": 81,
+        "stamina": 104
       },
       "secondary_stats": {
-        "defense_rating": 88,
-        "dodge_rating": 53
+        "defense_rating": 99,
+        "parry_rating": 61
       },
       "weapon_damage_min": 339,
       "weapon_damage_max": 459,
@@ -430,8 +431,8 @@
         "stamina": 11
       },
       "secondary_stats": {
-        "spell_power": 28,
-        "crit_chance_spell": 8
+        "spell_power": 29,
+        "haste": 7
       },
       "stat_template": "int_caster",
       "item_id": "snv_wisp_in_a_bottle"
@@ -672,7 +673,7 @@
       "stat_template": "str_physical",
       "item_id": "snv_saucer_the_size_of_a_shield",
       "secondary_stats": {
-        "dodge_rating": 30
+        "defense_rating": 41
       }
     }
   ],

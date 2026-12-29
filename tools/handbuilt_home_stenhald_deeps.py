@@ -1,7 +1,7 @@
 """
 Hand-built: Stenhald's dungeon and its two caves (docs/stenhald_brief.md, 27 Dec 2026).
 
-THE LONG FEAST (212x180), level 60 ....... it's behind the little door in the corner. They sat down four hundred and twelve years ago, and he hasn't carved yet, so it isn't over
+THE LONG FEAST (212x180), level 60 ....... it's behind the little door in the corner. They sat down eight hundred and twelve years ago, and he hasn't carved yet, so it isn't over
     The Little Door   The Spit: 1 Thora, Who Turns the Spit   The Dish: 2 The Boar, Third Helping   The Corner Table: 3 Ketil and Kol, Who Haven't Let Go   The Verse: 4 The Skald With One More Verse   The Top of the Table: 5 King Eystein, Who Said He'd Carve   The Next Morning (heroic only)
 THE CHIMNEY STAIR (124x140), 60 .......... two landings and then the rafters
 UNDER THE BOARDS (140x116), 60 ........... there's a gap between the boards, and it's a road

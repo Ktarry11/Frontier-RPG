@@ -27,11 +27,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 37
+        "intellect": 40
       },
       "secondary_stats": {
-        "spell_power": 46,
-        "spell_hit_rating": 12
+        "spell_power": 51,
+        "haste": 13
       },
       "stat_template": "int_caster",
       "item_id": "stn_ring_of_the_gold_seam"
@@ -44,12 +44,11 @@
       "required_level": 60,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 75,
-        "stamina": 96
+        "strength": 71,
+        "stamina": 91
       },
       "secondary_stats": {
-        "defense_rating": 70,
-        "hit_rating": 47
+        "dodge_rating": 95
       },
       "weapon_damage_min": 339,
       "weapon_damage_max": 459,
@@ -215,12 +214,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 29,
-        "stamina": 29
+        "intellect": 17,
+        "stamina": 17
       },
       "secondary_stats": {
-        "crit_chance_spell": 22,
-        "haste": 20
+        "spell_power": 69
       },
       "stat_template": "str_int_hybrid",
       "item_id": "stn_band_for_a_very_small_finger"
@@ -296,7 +294,8 @@
         "spirit": 12
       },
       "secondary_stats": {
-        "healing_power": 50
+        "healing_power": 33,
+        "crit_chance_spell": 9
       },
       "stat_template": "spi_healer",
       "item_id": "stn_handle_worn_to_her_hand"
@@ -361,11 +360,9 @@
       "item_level": 76,
       "rarity": "rare",
       "required_level": 60,
-      "primary_stats": {
-        "spirit": 9
-      },
+      "primary_stats": {},
       "secondary_stats": {
-        "healing_power": 58,
+        "healing_power": 71,
         "mp5": 6
       },
       "stat_template": "spi_healer",
@@ -459,11 +456,12 @@
       "required_level": 60,
       "weapon_type": "bow",
       "primary_stats": {
-        "agility": 19,
-        "intellect": 19
+        "agility": 30,
+        "intellect": 30
       },
       "secondary_stats": {
-        "attack_power": 63
+        "crit_chance_physical": 18,
+        "haste": 17
       },
       "weapon_damage_min": 213,
       "weapon_damage_max": 289,
@@ -653,12 +651,12 @@
       "required_level": 60,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 58,
-        "spirit": 58
+        "intellect": 61,
+        "spirit": 61
       },
       "secondary_stats": {
-        "healing_power": 169,
-        "crit_chance_spell": 43
+        "healing_power": 168,
+        "mp5": 13
       },
       "weapon_damage_min": 138,
       "weapon_damage_max": 187,
@@ -711,12 +709,12 @@
       "required_level": 60,
       "weapon_type": "polearm",
       "primary_stats": {
-        "agility": 80,
-        "intellect": 80
+        "agility": 71,
+        "intellect": 71
       },
       "secondary_stats": {
-        "attack_power": 146,
-        "haste": 46
+        "attack_power": 129,
+        "crit_chance_physical": 39
       },
       "weapon_damage_min": 339,
       "weapon_damage_max": 459,

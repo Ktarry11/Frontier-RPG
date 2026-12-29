@@ -597,6 +597,8 @@ def build_unique_reward_set(item_defs):
             # the name so the reward shown in the quest dialog, the one in the
             # bag and the one on the character sheet are the same picture.
             icon_id=_reward_icon(item_def),
+            proc=item_def.get("proc"),              # Thunvald's prizes do something (tools/expansion_rewards.py)
+            use=item_def.get("use"),
         )
         from world.jewelcrafting import socket_authored
         socket_authored(item)           # a quarter of the blues and epics from level 30

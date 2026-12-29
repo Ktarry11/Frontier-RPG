@@ -26,7 +26,7 @@
       "turn_in_text": "That's my bait safe for a week! You've a good arm on you, for somebody I could put in my pocket.\n\nI've had my word with Ketil. He's got the tide board, down on the quay. He didn't laugh, and he laughs at everything.\n\nHere's your hat. It'd come off on the way up.",
       "next_quest_id": "skv_what_you_are",
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 50000,
       "unique_item_defs": [
         {
           "name": "Down-Fisher's Knife",
@@ -124,7 +124,7 @@
         "skv_under_the_size"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 50000,
       "unique_item_defs": [
         {
           "name": "Tide-Keeper's Spaulders",
@@ -234,7 +234,7 @@
         "skv_what_you_are"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 50000,
       "unique_item_defs": [
         {
           "name": "Copperlatch Leggings",
@@ -325,7 +325,7 @@
         "skv_curtains"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 50000,
       "unique_item_defs": [
         {
           "name": "Oar-Puller's Waistguard",
@@ -423,7 +423,7 @@
         "skv_nine_strokes"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 50000,
       "unique_item_defs": [
         {
           "name": "Jarl's Table Breeches",
@@ -534,7 +534,7 @@
         "skv_eaten_my_bread"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 50000,
       "unique_item_defs": [
         {
           "name": "Tide-Reader's Robe",
@@ -631,7 +631,7 @@
         "skv_an_hour_late"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 50000,
       "unique_item_defs": [
         {
           "name": "Beach-Walker's Bracers",
@@ -728,7 +728,7 @@
         "skv_the_straight_course"
       ],
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 75000,
       "unique_item_defs": [
         {
           "name": "Verse-Mender's Greataxe",
@@ -835,7 +835,7 @@
         "skv_two_words"
       ],
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 75000,
       "unique_item_defs": [
         {
           "name": "Verse-Mender's Hauberk",
@@ -927,7 +927,7 @@
         "skv_way_enough"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 50000,
       "unique_item_defs": [
         {
           "name": "Drum-Listener's Slippers",
@@ -1026,77 +1026,134 @@
         "skv_big_tide"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 200000,
       "unique_item_defs": [
         {
-          "name": "Basket-Opener's Handguards",
-          "slot": "hands",
-          "item_level": 74,
-          "rarity": "uncommon",
-          "armor_type": "plate",
-          "weapon_type": null,
-          "stat_template": "spi_healer",
-          "primary_stats": {
-            "intellect": 8
-          },
-          "secondary_stats": {
-            "healing_power": 34
-          },
-          "armor_value": 308,
-          "required_level": 60,
-          "sell_price": 12590,
-          "identity": "plate_healer",
-          "icon_id": "gear_inv_gauntlets_21"
-        },
-        {
-          "name": "Basket-Opener's Spear",
+          "name": "Harbormaster's Gaff",
           "slot": "main_hand",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 79,
+          "rarity": "epic",
           "armor_type": null,
           "weapon_type": "polearm",
-          "stat_template": "agi_physical",
+          "stat_template": "str_physical",
           "primary_stats": {
-            "agility": 28,
-            "stamina": 17
+            "strength": 148,
+            "stamina": 98
           },
           "secondary_stats": {
-            "attack_power": 73
+            "crit_chance_physical": 98
           },
           "armor_value": 0,
           "required_level": 60,
-          "sell_price": 24212,
-          "identity": "agility",
-          "icon_id": "gear_inv_weapon_halberd_11",
-          "weapon_damage_min": 130,
-          "weapon_damage_max": 177,
-          "attack_speed": 3.0,
-          "block_value": 0
+          "sell_price": 40289,
+          "flavor_text": "It's for bringing things in, and for pushing them off again.",
+          "identity": "s_crit",
+          "weapon_damage_min": 520,
+          "weapon_damage_max": 703,
+          "attack_speed": 3.2,
+          "icon_id": "gear_epic_harbormasters_gaff"
         },
         {
-          "name": "Basket-Opener's Mantle",
-          "slot": "shoulder",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "name": "Gutting Knife of the Forty Places",
+          "slot": "main_hand",
+          "item_level": 79,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 107,
+            "stamina": 36
+          },
+          "secondary_stats": {
+            "haste": 71
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 40289,
+          "flavor_text": "It's been sharpened so often that it's half as wide as it was.",
+          "identity": "a_haste",
+          "weapon_damage_min": 385,
+          "weapon_damage_max": 521,
+          "attack_speed": 1.8,
+          "icon_id": "gear_epic_gutting_knife_of_the_forty_places"
+        },
+        {
+          "name": "Stem of a Very Long Pipe",
+          "slot": "main_hand",
+          "item_level": 79,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "wand",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 83,
+            "stamina": 28
+          },
+          "secondary_stats": {
+            "spell_power": 55,
+            "crit_chance_spell": 28
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 40289,
+          "flavor_text": "He never lit it. He only liked to have something to point with.",
+          "identity": "c_crit",
+          "weapon_damage_min": 327,
+          "weapon_damage_max": 443,
+          "attack_speed": 2.1,
+          "icon_id": "gear_epic_stem_of_a_very_long_pipe"
+        },
+        {
+          "name": "Pilot's Oilskin",
+          "slot": "back",
+          "item_level": 79,
+          "rarity": "epic",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 12,
-            "intellect": 12
+            "intellect": 48,
+            "spirit": 48
           },
           "secondary_stats": {
-            "healing_power": 31
+            "healing_power": 48,
+            "haste": 24
           },
-          "armor_value": 78,
+          "armor_value": 237,
           "required_level": 60,
-          "sell_price": 15495,
-          "identity": "spirit_healer",
-          "icon_id": "gear_inv_shoulder_10"
+          "sell_price": 40289,
+          "flavor_text": "There's a loaf in the pocket. It's been kept quite dry.",
+          "identity": "w_haste",
+          "icon_id": "gear_epic_pilots_oilskin"
+        },
+        {
+          "name": "Lid of the Bread Crock",
+          "slot": "off_hand",
+          "item_level": 79,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "stamina": 50,
+            "strength": 17
+          },
+          "secondary_stats": {
+            "block_value": 34,
+            "block_rating": 17
+          },
+          "armor_value": 2396,
+          "required_level": 60,
+          "sell_price": 40289,
+          "flavor_text": "If you've eaten their bread, then nobody in that harbor's allowed to hit you.",
+          "identity": "t_block",
+          "block_value": 279,
+          "icon_id": "gear_epic_lid_of_the_bread_crock"
         }
       ],
-      "gear_reward_gear_level": 74,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 79,
+      "gear_reward_rarity": "epic"
     },
     {
       "quest_id": "skv_other",
@@ -1117,74 +1174,74 @@
       "turn_in_text": "That's perfect, that's like a dart. I've written it small, so as to get it all in. I've told her about the haddock.\n\nI let it go off the end, right over the bay. I watched it until I couldn't see it.\n\nIt might be a day before it's down. She's always out on that jetty of a Thursday. I've put on both of my shoes.",
       "next_quest_id": null,
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 62500,
       "unique_item_defs": [
         {
           "name": "Pell Cap",
           "slot": "head",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 12,
-            "stamina": 7
+            "strength": 32,
+            "stamina": 18
           },
           "secondary_stats": {
-            "attack_power": 32
+            "attack_power": 80
           },
-          "armor_value": 157,
+          "armor_value": 399,
           "required_level": 60,
-          "sell_price": 15495,
+          "sell_price": 23908,
           "identity": "strength",
           "icon_id": "gear_inv_helmet_04"
         },
         {
           "name": "Pell Cloak",
           "slot": "back",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "stamina": 6
+            "stamina": 15
           },
           "secondary_stats": {
-            "attack_power": 24,
-            "hit_rating": 6
+            "attack_power": 59,
+            "hit_rating": 15
           },
-          "armor_value": 57,
+          "armor_value": 145,
           "required_level": 60,
-          "sell_price": 10653,
+          "sell_price": 16437,
           "identity": "physical",
           "icon_id": "gear_inv_misc_cape_12"
         },
         {
           "name": "Pell Coif",
           "slot": "head",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 15,
-            "intellect": 13
+            "agility": 34,
+            "intellect": 29
           },
           "secondary_stats": {
-            "attack_power": 30
+            "attack_power": 67
           },
-          "armor_value": 251,
+          "armor_value": 638,
           "required_level": 60,
-          "sell_price": 15495,
+          "sell_price": 23908,
           "identity": "wildheart",
           "icon_id": "gear_inv_helmet_38"
         }
       ],
-      "gear_reward_gear_level": 74,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "skv_four_thousand",
@@ -1206,7 +1263,7 @@
       "turn_in_text": "It's gone *quiet*. I've just heard the wind go through them. They all turn round together, look, like people in church.\n\nTake a fish. No, you'd never lift it. Take a fin.\n\nThere's one old devil who didn't come down with the rest of them. He's not a raven. You'll see the hat.",
       "next_quest_id": "skv_grandfather",
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 50000,
       "unique_item_defs": [
         {
           "name": "Split-Cod Sash",
@@ -1297,7 +1354,7 @@
         "skv_four_thousand"
       ],
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 75000,
       "unique_item_defs": [
         {
           "name": "Split-Cod Boots",
@@ -1394,7 +1451,7 @@
         "skv_curtains"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 50000,
       "unique_item_defs": [
         {
           "name": "Ram-Caller's Staff",
@@ -1489,7 +1546,7 @@
         "skv_static"
       ],
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 75000,
       "unique_item_defs": [
         {
           "name": "Ram-Caller's Spaulders",
@@ -1587,7 +1644,7 @@
         "skv_under_the_size"
       ],
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 75000,
       "unique_item_defs": [
         {
           "name": "Down-Fisher's Robe",
@@ -1681,7 +1738,7 @@
       "turn_in_text": "She'd still got the *list*? Give it here. 'Forty for dinner. Cod, turnips, the good butter.' There's a tick next to everything but the salt.\n\nI've put the pan on. It's her pan. I'm doing it tonight, just the way that it's written, and I'm laying forty places.\n\nI know that they've all been dead for a hundred years. But she did say two minutes.",
       "next_quest_id": null,
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 75000,
       "unique_item_defs": [
         {
           "name": "Fullcup Waistguard",
@@ -1782,7 +1839,7 @@
         "skv_eaten_my_bread"
       ],
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 75000,
       "unique_item_defs": [
         {
           "name": "Linkwright Breeches",
@@ -1879,74 +1936,74 @@
         "skv_nine_strokes"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 62500,
       "unique_item_defs": [
         {
           "name": "Tarbrush Hood",
           "slot": "head",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 19
           },
           "secondary_stats": {
-            "arcane_spell_power": 35,
-            "crit_chance_spell": 12
+            "arcane_spell_power": 88,
+            "crit_chance_spell": 29
           },
-          "armor_value": 78,
+          "armor_value": 199,
           "required_level": 60,
-          "sell_price": 15495,
+          "sell_price": 23908,
           "identity": "arcane_crit",
           "icon_id": "gear_inv_helmet_63"
         },
         {
           "name": "Tarbrush Legplates",
           "slot": "legs",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "plate",
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 28,
-            "strength": 18
+            "stamina": 69,
+            "strength": 44
           },
           "secondary_stats": {
-            "parry_rating": 12
+            "parry_rating": 31
           },
-          "armor_value": 445,
+          "armor_value": 1132,
           "required_level": 60,
-          "sell_price": 19369,
+          "sell_price": 29885,
           "identity": "warden",
           "icon_id": "gear_inv_pants_12"
         },
         {
           "name": "Tarbrush Wristguards",
           "slot": "wrist",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 9,
-            "intellect": 8
+            "agility": 22,
+            "intellect": 19
           },
           "secondary_stats": {
-            "attack_power": 26
+            "attack_power": 66
           },
-          "armor_value": 205,
+          "armor_value": 522,
           "required_level": 60,
-          "sell_price": 9685,
+          "sell_price": 14942,
           "identity": "hunter",
           "icon_id": "gear_inv_bracer_17"
         }
       ],
-      "gear_reward_gear_level": 74,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "skv_mothers_boat",
@@ -1990,74 +2047,74 @@
         "skv_an_hour_late"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 62500,
       "unique_item_defs": [
         {
           "name": "Boat-Bailer's Bracers",
           "slot": "wrist",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 10,
-            "stamina": 6
+            "agility": 26,
+            "stamina": 15
           },
           "secondary_stats": {
-            "attack_power": 27
+            "attack_power": 65
           },
-          "armor_value": 128,
+          "armor_value": 326,
           "required_level": 60,
-          "sell_price": 9685,
+          "sell_price": 14942,
           "identity": "agility",
           "icon_id": "gear_inv_bracer_16"
         },
         {
           "name": "Boat-Bailer's Vambraces",
           "slot": "wrist",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "plate",
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 9
+            "strength": 21
           },
           "secondary_stats": {
-            "attack_power": 22,
-            "hit_rating": 9
+            "attack_power": 56,
+            "hit_rating": 21
           },
-          "armor_value": 308,
+          "armor_value": 784,
           "required_level": 60,
-          "sell_price": 9685,
+          "sell_price": 14942,
           "identity": "strength_hit",
           "icon_id": "gear_inv_bracer_04"
         },
         {
           "name": "Boat-Bailer's Slippers",
           "slot": "feet",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 11,
-            "intellect": 11
+            "spirit": 24,
+            "intellect": 24
           },
           "secondary_stats": {
-            "healing_power": 27
+            "healing_power": 63
           },
-          "armor_value": 64,
+          "armor_value": 163,
           "required_level": 60,
-          "sell_price": 12590,
+          "sell_price": 19425,
           "identity": "spirit_healer",
           "icon_id": "gear_inv_boots_03"
         }
       ],
-      "gear_reward_gear_level": 74,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "skv_what_it_is",
@@ -2088,77 +2145,77 @@
         "skv_curtains"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 62500,
       "unique_item_defs": [
         {
           "name": "Salvage Staff",
           "slot": "main_hand",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": null,
           "weapon_type": "staff",
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 20,
-            "intellect": 16
+            "spirit": 50,
+            "intellect": 40
           },
           "secondary_stats": {
-            "healing_power": 84
+            "healing_power": 217
           },
           "armor_value": 0,
           "required_level": 60,
-          "sell_price": 24212,
+          "sell_price": 37356,
           "identity": "healer",
           "icon_id": "gear_inv_staff_18",
-          "weapon_damage_min": 53,
-          "weapon_damage_max": 72,
+          "weapon_damage_min": 130,
+          "weapon_damage_max": 176,
           "attack_speed": 3.1,
           "block_value": 0
         },
         {
           "name": "Salvage Jerkin",
           "slot": "chest",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 13,
-            "stamina": 11
+            "agility": 32,
+            "stamina": 27
           },
           "secondary_stats": {
-            "attack_power": 39
+            "attack_power": 95
           },
-          "armor_value": 185,
+          "armor_value": 471,
           "required_level": 60,
-          "sell_price": 19369,
+          "sell_price": 29885,
           "identity": "feral",
           "icon_id": "gear_inv_chest_leather_05"
         },
         {
           "name": "Salvage Mantle",
           "slot": "shoulder",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 15
+            "intellect": 38
           },
           "secondary_stats": {
-            "frost_spell_power": 42
+            "frost_spell_power": 103
           },
-          "armor_value": 78,
+          "armor_value": 199,
           "required_level": 60,
-          "sell_price": 15495,
+          "sell_price": 23908,
           "identity": "frost",
           "icon_id": "gear_inv_shoulder_08"
         }
       ],
-      "gear_reward_gear_level": 74,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "skv_a_little_hair",
@@ -2202,74 +2259,74 @@
         "skv_eaten_my_bread"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 62500,
       "unique_item_defs": [
         {
           "name": "Twice-Caught Hauberk",
           "slot": "chest",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 23
+            "intellect": 50
           },
           "secondary_stats": {
-            "spell_power": 28,
-            "crit_chance_spell": 8
+            "nature_spell_power": 105,
+            "haste": 33
           },
-          "armor_value": 297,
+          "armor_value": 755,
           "required_level": 60,
-          "sell_price": 19369,
+          "sell_price": 29885,
           "identity": "storm",
           "icon_id": "gear_inv_chest_chain_08"
         },
         {
           "name": "Twice-Caught Breastplate",
           "slot": "chest",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "plate",
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 22
+            "intellect": 29
           },
           "secondary_stats": {
-            "healing_power": 31,
-            "crit_chance_spell": 8
+            "healing_power": 106,
+            "mp5": 6
           },
-          "armor_value": 445,
+          "armor_value": 1132,
           "required_level": 60,
-          "sell_price": 19369,
+          "sell_price": 29885,
           "identity": "plate_healer",
           "icon_id": "gear_inv_chest_plate07"
         },
         {
           "name": "Twice-Caught Cloak",
           "slot": "back",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 18
+            "stamina": 40
           },
           "secondary_stats": {
-            "defense_rating": 9,
-            "dodge_rating": 6
+            "defense_rating": 27,
+            "dodge_rating": 18
           },
-          "armor_value": 57,
+          "armor_value": 145,
           "required_level": 60,
-          "sell_price": 10653,
+          "sell_price": 16437,
           "identity": "tank_any",
           "icon_id": "gear_inv_misc_cape_09"
         }
       ],
-      "gear_reward_gear_level": 74,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "skv_forty_places",
@@ -2314,76 +2371,74 @@
         "skv_eaten_my_bread"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 62500,
       "unique_item_defs": [
         {
           "name": "Table-Layer's Sash",
           "slot": "waist",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 16
+            "intellect": 23
           },
           "secondary_stats": {
-            "spell_power": 20,
-            "spell_hit_rating": 5
+            "spell_power": 67,
+            "haste": 19
           },
-          "armor_value": 64,
+          "armor_value": 163,
           "required_level": 60,
-          "sell_price": 10653,
+          "sell_price": 16437,
           "identity": "haste_caster",
           "icon_id": "gear_inv_belt_35"
         },
         {
           "name": "Table-Layer's Gauntlets",
           "slot": "hands",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 12,
-            "intellect": 11
+            "agility": 28,
+            "intellect": 24
           },
           "secondary_stats": {
-            "attack_power": 20,
-            "haste": 6
+            "attack_power": 55
           },
-          "armor_value": 205,
+          "armor_value": 522,
           "required_level": 60,
-          "sell_price": 12590,
+          "sell_price": 19425,
           "identity": "wildheart",
           "icon_id": "gear_inv_gauntlets_24"
         },
         {
           "name": "Table-Layer's Grips",
           "slot": "hands",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 14,
-            "stamina": 8
+            "strength": 26,
+            "stamina": 15
           },
           "secondary_stats": {
-            "attack_power": 21,
-            "haste": 6
+            "attack_power": 65
           },
-          "armor_value": 128,
+          "armor_value": 326,
           "required_level": 60,
-          "sell_price": 12590,
+          "sell_price": 19425,
           "identity": "strength",
           "icon_id": "gear_inv_gauntlets_30"
         }
       ],
-      "gear_reward_gear_level": 74,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "skv_its_hatched",
@@ -2413,77 +2468,77 @@
         "skv_grandfather"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 62500,
       "unique_item_defs": [
         {
           "name": "Egg-Warmer's Handguards",
           "slot": "hands",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "plate",
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 9
+            "strength": 20
           },
           "secondary_stats": {
-            "attack_power": 21,
-            "crit_chance_physical": 9
+            "attack_power": 54,
+            "crit_chance_physical": 20
           },
-          "armor_value": 308,
+          "armor_value": 784,
           "required_level": 60,
-          "sell_price": 12590,
+          "sell_price": 19425,
           "identity": "strength_crit",
           "icon_id": "gear_inv_gauntlets_12"
         },
         {
           "name": "Egg-Warmer's Hatchet",
           "slot": "main_hand",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": null,
           "weapon_type": "axe_1h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 13
+            "strength": 33
           },
           "secondary_stats": {
-            "attack_power": 35,
-            "haste": 11
+            "attack_power": 88,
+            "haste": 28
           },
           "armor_value": 0,
           "required_level": 60,
-          "sell_price": 18401,
+          "sell_price": 28390,
           "identity": "strength_haste",
           "icon_id": "gear_inv_axe_02",
-          "weapon_damage_min": 97,
-          "weapon_damage_max": 131,
+          "weapon_damage_min": 237,
+          "weapon_damage_max": 321,
           "attack_speed": 2.7,
           "block_value": 0
         },
         {
           "name": "Egg-Warmer's Leggings",
           "slot": "legs",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "spirit": 18
+            "spirit": 44
           },
           "secondary_stats": {
-            "nature_spell_power": 48
+            "nature_spell_power": 121
           },
-          "armor_value": 92,
+          "armor_value": 235,
           "required_level": 60,
-          "sell_price": 19369,
+          "sell_price": 29885,
           "identity": "nature",
           "icon_id": "gear_inv_pants_14"
         }
       ],
-      "gear_reward_gear_level": 74,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "skv_its_only_rent",
@@ -2521,75 +2576,74 @@
         "skv_its_hatched"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 62500,
       "unique_item_defs": [
         {
           "name": "Rack-Walker's Cap",
           "slot": "head",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 24
+            "agility": 26
           },
           "secondary_stats": {
-            "attack_power": 22,
-            "haste": 7
+            "attack_power": 69,
+            "hit_rating": 26
           },
-          "armor_value": 157,
+          "armor_value": 399,
           "required_level": 60,
-          "sell_price": 15495,
+          "sell_price": 23908,
           "identity": "assassin",
           "icon_id": "gear_inv_helmet_08"
         },
         {
           "name": "Rack-Walker's Pendant",
           "slot": "neck",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "accessory",
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 9,
-            "intellect": 7
+            "spirit": 16,
+            "intellect": 13
           },
           "secondary_stats": {
-            "healing_power": 24,
-            "haste": 6
+            "healing_power": 69
           },
           "armor_value": 0,
           "required_level": 60,
-          "sell_price": 11622,
+          "sell_price": 17931,
           "identity": "healer",
           "icon_id": "gear_inv_jewelry_necklace_08"
         },
         {
           "name": "Rack-Walker's Coif",
           "slot": "head",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 24
+            "agility": 25
           },
           "secondary_stats": {
-            "attack_power": 22,
-            "haste": 7
+            "attack_power": 67,
+            "crit_chance_physical": 25
           },
-          "armor_value": 251,
+          "armor_value": 638,
           "required_level": 60,
-          "sell_price": 15495,
+          "sell_price": 23908,
           "identity": "hunter_crit",
           "icon_id": "gear_inv_helmet_12"
         }
       ],
-      "gear_reward_gear_level": 74,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "skv_as_big_as_a_barn",
@@ -2619,75 +2673,74 @@
         "skv_big_tide"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 62500,
       "unique_item_defs": [
         {
           "name": "Link-Beater's Cuffs",
           "slot": "wrist",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 10,
-            "spirit": 8
+            "intellect": 18,
+            "spirit": 14
           },
           "secondary_stats": {
-            "healing_power": 27,
-            "haste": 6
+            "healing_power": 78
           },
-          "armor_value": 64,
+          "armor_value": 163,
           "required_level": 60,
-          "sell_price": 9685,
+          "sell_price": 14942,
           "identity": "high_healer",
           "icon_id": "gear_inv_bracer_19"
         },
         {
           "name": "Link-Beater's Helm",
           "slot": "head",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "plate",
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 27
+            "stamina": 28
           },
           "secondary_stats": {
-            "defense_rating": 14,
-            "parry_rating": 9
+            "block_value": 38,
+            "defense_rating": 21
           },
-          "armor_value": 377,
+          "armor_value": 958,
           "required_level": 60,
-          "sell_price": 15495,
+          "sell_price": 23908,
           "identity": "bulwark",
           "icon_id": "gear_inv_helmet_22"
         },
         {
           "name": "Link-Beater's Greaves",
           "slot": "feet",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 17
+            "intellect": 24
           },
           "secondary_stats": {
-            "spell_power": 22,
-            "haste": 6
+            "spell_power": 67,
+            "crit_chance_spell": 13
           },
-          "armor_value": 205,
+          "armor_value": 522,
           "required_level": 60,
-          "sell_price": 12590,
+          "sell_price": 19425,
           "identity": "mail_caster",
           "icon_id": "gear_inv_boots_05"
         }
       ],
-      "gear_reward_gear_level": 74,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "skv_baths_for_keelshade",
@@ -2717,75 +2770,73 @@
         "skv_big_tide"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 62500,
       "unique_item_defs": [
         {
           "name": "Bucket-Bringer's Boots",
           "slot": "feet",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "stamina": 15,
-            "agility": 11
+            "stamina": 41,
+            "agility": 27
           },
           "secondary_stats": {
-            "defense_rating": 14,
-            "parry_rating": 9
+            "dodge_rating": 20
           },
-          "armor_value": 128,
+          "armor_value": 326,
           "required_level": 60,
-          "sell_price": 12590,
+          "sell_price": 19425,
           "identity": "bear",
           "icon_id": "gear_inv_boots_08"
         },
         {
           "name": "Bucket-Bringer's Sabatons",
           "slot": "feet",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "plate",
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 11,
-            "intellect": 11
+            "strength": 23,
+            "intellect": 23
           },
           "secondary_stats": {
-            "attack_power": 21,
-            "haste": 6
+            "attack_power": 61
           },
-          "armor_value": 308,
+          "armor_value": 784,
           "required_level": 60,
-          "sell_price": 12590,
+          "sell_price": 19425,
           "identity": "crusader",
           "icon_id": "gear_inv_boots_plate_04"
         },
         {
           "name": "Bucket-Bringer's Robe",
           "slot": "chest",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 19
+            "intellect": 44
           },
           "secondary_stats": {
-            "spell_power": 40
+            "shadow_spell_power": 121
           },
-          "armor_value": 92,
+          "armor_value": 235,
           "required_level": 60,
-          "sell_price": 19369,
+          "sell_price": 29885,
           "identity": "shadow",
           "icon_id": "gear_inv_chest_cloth_35"
         }
       ],
-      "gear_reward_gear_level": 74,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "skv_somebodys_cold",
@@ -2816,78 +2867,78 @@
         "skv_static"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 62500,
       "unique_item_defs": [
         {
           "name": "Sky-Fisher's Maul",
           "slot": "main_hand",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": null,
           "weapon_type": "mace_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 49
+            "strength": 120
           },
           "secondary_stats": {
-            "attack_power": 44,
-            "crit_chance_physical": 13
+            "attack_power": 108,
+            "crit_chance_physical": 32
           },
           "armor_value": 0,
           "required_level": 60,
-          "sell_price": 24212,
+          "sell_price": 37356,
           "identity": "strength_hit",
           "icon_id": "gear_inv_hammer_03",
-          "weapon_damage_min": 130,
-          "weapon_damage_max": 177,
+          "weapon_damage_min": 321,
+          "weapon_damage_max": 434,
           "attack_speed": 3.6,
           "block_value": 0
         },
         {
           "name": "Sky-Fisher's Shoulderpads",
           "slot": "shoulder",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 18
+            "intellect": 47
           },
           "secondary_stats": {
-            "healing_power": 27,
-            "crit_chance_spell": 7
+            "healing_power": 64,
+            "mp5": 5
           },
-          "armor_value": 157,
+          "armor_value": 399,
           "required_level": 60,
-          "sell_price": 15495,
+          "sell_price": 23908,
           "identity": "mender",
           "icon_id": "gear_inv_shoulder_04"
         },
         {
           "name": "Sky-Fisher's Gloves",
           "slot": "hands",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 17
+            "intellect": 43
           },
           "secondary_stats": {
-            "spell_power": 22,
-            "haste": 6
+            "spell_power": 32,
+            "spell_hit_rating": 19
           },
-          "armor_value": 64,
+          "armor_value": 163,
           "required_level": 60,
-          "sell_price": 12590,
+          "sell_price": 19425,
           "identity": "arcane_crit",
           "icon_id": "gear_inv_gauntlets_14"
         }
       ],
-      "gear_reward_gear_level": 74,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "skv_bite",
@@ -2913,74 +2964,76 @@
         "skv_way_enough"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 62500,
       "unique_item_defs": [
         {
           "name": "Line-Holder's Spaulders",
           "slot": "shoulder",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 11,
-            "intellect": 11
+            "strength": 34,
+            "intellect": 34
           },
           "secondary_stats": {
-            "attack_power": 30
+            "attack_power": 61,
+            "haste": 19
           },
-          "armor_value": 251,
+          "armor_value": 638,
           "required_level": 60,
-          "sell_price": 15495,
+          "sell_price": 23908,
           "identity": "earthen",
           "icon_id": "gear_inv_shoulder_25"
         },
         {
           "name": "Line-Holder's Pauldrons",
           "slot": "shoulder",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "plate",
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 13
+            "strength": 59
           },
           "secondary_stats": {
-            "attack_power": 35,
-            "haste": 11
+            "crit_chance_physical": 18,
+            "hit_rating": 17
           },
-          "armor_value": 377,
+          "armor_value": 958,
           "required_level": 60,
-          "sell_price": 15495,
+          "sell_price": 23908,
           "identity": "strength_haste",
           "icon_id": "gear_inv_shoulder_05"
         },
         {
           "name": "Line-Holder's Band",
           "slot": "ring",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "accessory",
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 6,
-            "intellect": 5
+            "spirit": 20,
+            "intellect": 16
           },
           "secondary_stats": {
-            "healing_power": 28
+            "healing_power": 52,
+            "crit_chance_spell": 13
           },
           "armor_value": 0,
           "required_level": 60,
-          "sell_price": 11622,
+          "sell_price": 17931,
           "identity": "healer",
           "icon_id": "gear_inv_jewelry_ring_22"
         }
       ],
-      "gear_reward_gear_level": 74,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "skv_you_dropped_this",
@@ -3025,75 +3078,74 @@
         "skv_way_enough"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 62500,
       "unique_item_defs": [
         {
           "name": "Shopkeeper's Hood",
           "slot": "head",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 10,
-            "intellect": 10
+            "spirit": 29,
+            "intellect": 29
           },
           "secondary_stats": {
-            "healing_power": 29,
-            "crit_chance_spell": 7
+            "healing_power": 77
           },
-          "armor_value": 78,
+          "armor_value": 199,
           "required_level": 60,
-          "sell_price": 15495,
+          "sell_price": 23908,
           "identity": "spirit_healer",
           "icon_id": "gear_inv_helmet_25"
         },
         {
           "name": "Shopkeeper's Girdle",
           "slot": "waist",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 18
+            "agility": 21
           },
           "secondary_stats": {
-            "attack_power": 16,
-            "crit_chance_physical": 5
+            "attack_power": 56,
+            "hit_rating": 21
           },
-          "armor_value": 205,
+          "armor_value": 522,
           "required_level": 60,
-          "sell_price": 10653,
+          "sell_price": 16437,
           "identity": "hunter_precise",
           "icon_id": "gear_inv_belt_03"
         },
         {
           "name": "Shopkeeper's Belt",
           "slot": "waist",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 18
+            "agility": 20
           },
           "secondary_stats": {
-            "attack_power": 16,
-            "crit_chance_physical": 5
+            "attack_power": 54,
+            "crit_chance_physical": 20
           },
-          "armor_value": 128,
+          "armor_value": 326,
           "required_level": 60,
-          "sell_price": 10653,
+          "sell_price": 16437,
           "identity": "rogue_crit",
           "icon_id": "gear_inv_belt_32"
         }
       ],
-      "gear_reward_gear_level": 74,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "skv_take_your_boots_off",
@@ -3125,79 +3177,77 @@
         "skv_an_hour_late"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 62500,
       "unique_item_defs": [
         {
           "name": "Stroke-Caller's Waistguard",
           "slot": "waist",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "plate",
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 15,
-            "strength": 11
+            "stamina": 48,
+            "strength": 31
           },
           "secondary_stats": {
-            "defense_rating": 14,
-            "parry_rating": 9
+            "parry_rating": 22
           },
-          "armor_value": 308,
+          "armor_value": 784,
           "required_level": 60,
-          "sell_price": 10653,
+          "sell_price": 16437,
           "identity": "warden",
           "icon_id": "gear_inv_belt_15"
         },
         {
           "name": "Stroke-Caller's Knife",
           "slot": "main_hand",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": null,
           "weapon_type": "dagger",
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 21
+            "intellect": 19
           },
           "secondary_stats": {
-            "spell_power": 27,
-            "haste": 7
+            "spell_power": 70,
+            "crit_chance_spell": 28
           },
           "armor_value": 0,
           "required_level": 60,
-          "sell_price": 18401,
+          "sell_price": 28390,
           "identity": "caster_crit",
           "icon_id": "gear_inv_weapon_shortblade_22",
-          "weapon_damage_min": 97,
-          "weapon_damage_max": 131,
+          "weapon_damage_min": 237,
+          "weapon_damage_max": 321,
           "attack_speed": 1.8,
           "block_value": 0
         },
         {
           "name": "Stroke-Caller's Slippers",
           "slot": "feet",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 17
+            "intellect": 31
           },
           "secondary_stats": {
-            "spell_power": 22,
-            "haste": 6
+            "frost_spell_power": 84
           },
-          "armor_value": 64,
+          "armor_value": 163,
           "required_level": 60,
-          "sell_price": 12590,
+          "sell_price": 19425,
           "identity": "frost",
           "icon_id": "gear_inv_boots_plate_05"
         }
       ],
-      "gear_reward_gear_level": 74,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "skv_sixty_one",
@@ -3236,77 +3286,74 @@
         "skv_way_enough"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 62500,
       "unique_item_defs": [
         {
           "name": "Second-Helping's Breeches",
           "slot": "legs",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 21,
-            "stamina": 11
+            "agility": 37,
+            "stamina": 21
           },
           "secondary_stats": {
-            "attack_power": 29,
-            "haste": 9
+            "attack_power": 95
           },
-          "armor_value": 185,
+          "armor_value": 471,
           "required_level": 60,
-          "sell_price": 19369,
+          "sell_price": 29885,
           "identity": "agility",
           "icon_id": "gear_inv_pants_01"
         },
         {
           "name": "Second-Helping's Cloak",
           "slot": "back",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 9,
-            "intellect": 7
+            "spirit": 16,
+            "intellect": 13
           },
           "secondary_stats": {
-            "healing_power": 24,
-            "haste": 6
+            "healing_power": 69
           },
-          "armor_value": 57,
+          "armor_value": 145,
           "required_level": 60,
-          "sell_price": 10653,
+          "sell_price": 16437,
           "identity": "healer",
           "icon_id": "gear_inv_misc_cape_19"
         },
         {
           "name": "Second-Helping's Legguards",
           "slot": "legs",
-          "item_level": 74,
-          "rarity": "uncommon",
+          "item_level": 75,
+          "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 18,
-            "intellect": 15
+            "agility": 32,
+            "intellect": 27
           },
           "secondary_stats": {
-            "attack_power": 29,
-            "haste": 9
+            "attack_power": 95
           },
-          "armor_value": 297,
+          "armor_value": 755,
           "required_level": 60,
-          "sell_price": 19369,
+          "sell_price": 29885,
           "identity": "hunter",
           "icon_id": "gear_inv_pants_06"
         }
       ],
-      "gear_reward_gear_level": 74,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 75,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "skv_under_the_lichen",
@@ -3338,7 +3385,7 @@
         "skv_big_tide"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 50000,
       "unique_item_defs": [
         {
           "name": "Stone-Scraper's Mantle",
@@ -3349,11 +3396,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 21
+            "intellect": 15
           },
           "secondary_stats": {
-            "spell_power": 27,
-            "haste": 7
+            "spell_power": 33,
+            "haste": 9
           },
           "armor_value": 78,
           "required_level": 60,
@@ -3370,11 +3417,11 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 28
+            "strength": 12
           },
           "secondary_stats": {
-            "attack_power": 26,
-            "haste": 8
+            "attack_power": 34,
+            "hit_rating": 12
           },
           "armor_value": 445,
           "required_level": 60,
@@ -3391,11 +3438,10 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 17
+            "intellect": 8
           },
           "secondary_stats": {
-            "healing_power": 24,
-            "haste": 6
+            "healing_power": 34
           },
           "armor_value": 205,
           "required_level": 60,
@@ -3432,76 +3478,156 @@
         "skv_under_the_lichen"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 200000,
       "unique_item_defs": [
         {
-          "name": "Verse-Keeper's Bracers",
-          "slot": "wrist",
-          "item_level": 74,
-          "rarity": "uncommon",
-          "armor_type": "leather",
-          "weapon_type": null,
-          "stat_template": "spi_healer",
-          "primary_stats": {
-            "spirit": 13,
-            "intellect": 11
-          },
-          "secondary_stats": {
-            "healing_power": 20,
-            "haste": 9
-          },
-          "armor_value": 128,
-          "required_level": 60,
-          "sell_price": 9685,
-          "identity": "healer",
-          "icon_id": "gear_inv_bracer_16"
-        },
-        {
-          "name": "Verse-Keeper's Vambraces",
-          "slot": "wrist",
-          "item_level": 74,
-          "rarity": "uncommon",
-          "armor_type": "plate",
+          "name": "Link From Sigvat's Harbor",
+          "slot": "trinket",
+          "item_level": 79,
+          "rarity": "epic",
+          "armor_type": "accessory",
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 14,
-            "intellect": 6
+            "stamina": 62,
+            "strength": 21
           },
           "secondary_stats": {
-            "attack_power": 17,
-            "hit_rating": 6
+            "defense_rating": 21,
+            "block_value": 21
           },
-          "armor_value": 308,
+          "armor_value": 0,
           "required_level": 60,
-          "sell_price": 9685,
-          "identity": "crusader_crit",
-          "icon_id": "gear_inv_bracer_01"
+          "sell_price": 40289,
+          "flavor_text": "There ought to have been a chain across the mouth of it. This is the only one that he ever had made.",
+          "identity": "t_defblock",
+          "proc": {
+            "trigger": "on_block",
+            "chance": 30,
+            "icd": 5,
+            "apply_effect": {
+              "effect_id": "item_room_aboard",
+              "name": "Room Aboard",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {},
+              "absorb_pct_max_health": 0.06,
+              "on_target": false
+            },
+            "describe": "When you block, you have a chance to gain a ward that absorbs 6% of your maximum health for 3 turns."
+          },
+          "icon_id": "gear_epic_link_from_sigvats_harbor"
         },
         {
-          "name": "Verse-Keeper's Sash",
-          "slot": "waist",
-          "item_level": 74,
-          "rarity": "uncommon",
-          "armor_type": "cloth",
+          "name": "Lamp for Whoever's Late",
+          "slot": "trinket",
+          "item_level": 79,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 26,
+            "spirit": 39
+          },
+          "secondary_stats": {
+            "healing_power": 26,
+            "mp5": 13
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 40289,
+          "flavor_text": "Somebody's to see that there's oil in it.",
+          "identity": "w_mp5",
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 14,
+            "icd": 4,
+            "apply_effect": {
+              "effect_id": "item_left_it_lit",
+              "name": "Left It Lit",
+              "effect_type": "hot",
+              "duration": 4,
+              "heal_total": 0,
+              "heal_power_coef": 1.1,
+              "on_healed": true,
+              "on_target": false
+            },
+            "describe": "Your heals have a chance to leave Left It Lit on the ally: healing over 4 turns equal to 110% of your healing power."
+          },
+          "icon_id": "gear_epic_lamp_for_whoevers_late"
+        },
+        {
+          "name": "Oarlock, Worn Through",
+          "slot": "trinket",
+          "item_level": 79,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 37,
+            "stamina": 37
+          },
+          "secondary_stats": {
+            "attack_power": 74
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 40289,
+          "flavor_text": "You could row to the end of the world with that, and somebody nearly did.",
+          "identity": "s_ap",
+          "proc": {
+            "trigger": "on_weapon_swing",
+            "chance": 5,
+            "icd": 5,
+            "extra_attack": true,
+            "describe": "Your weapon strikes have a chance to attack again at once."
+          },
+          "icon_id": "gear_epic_oarlock_worn_through"
+        },
+        {
+          "name": "Bell From an Empty Berth",
+          "slot": "trinket",
+          "item_level": 79,
+          "rarity": "epic",
+          "armor_type": "accessory",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "spirit": 16
+            "intellect": 68,
+            "stamina": 23
           },
           "secondary_stats": {
-            "spell_power": 20,
-            "spell_hit_rating": 5
+            "spell_power": 45,
+            "haste": 23
           },
-          "armor_value": 64,
+          "armor_value": 0,
           "required_level": 60,
-          "sell_price": 10653,
-          "identity": "nature",
-          "icon_id": "gear_inv_belt_22"
+          "sell_price": 40289,
+          "flavor_text": "It rings when there's somebody coming who hasn't been asked.",
+          "identity": "c_haste",
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 12,
+            "icd": 6,
+            "apply_effect": {
+              "effect_id": "item_fair_wind_in",
+              "name": "Fair Wind In",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {
+                "haste": 73
+              },
+              "on_target": false
+            },
+            "describe": "Your damaging spells have a chance to grant 73 Haste Rating for 3 turns."
+          },
+          "icon_id": "gear_epic_bell_from_an_empty_berth"
         }
       ],
-      "gear_reward_gear_level": 74,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 79,
+      "gear_reward_rarity": "epic"
     }
   ]
 }

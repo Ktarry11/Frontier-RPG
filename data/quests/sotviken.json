@@ -31,7 +31,7 @@
       "turn_in_text": "That's five of them! And the lids are still on!\n\n(She holds one up to the lamp. There's a whale on the label, leaping clean over a moon. While she's looking at it, the light in the tin goes down. So does the one over her head. So does every window on the hill. There's a crack of thunder a long way to the north, and they all come up again.)\n\nIt's only a draft.\n\nYou've gone quite pale. You ought to go and talk to our Ebba, she lights them. She'll tell you that it's nothing. I do wish that she'd get some sleep.",
       "next_quest_id": "sot_nine_thousand",
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 80000,
       "unique_item_defs": [
         {
           "name": "Harbor-Welcome Slippers",
@@ -125,7 +125,7 @@
         "sot_good_evening"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 80000,
       "unique_item_defs": [
         {
           "name": "Lamplighter's Boots",
@@ -223,7 +223,7 @@
         "sot_nine_thousand"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 80000,
       "unique_item_defs": [
         {
           "name": "Gate-Keeper's Staff",
@@ -333,7 +333,7 @@
         "sot_one_lamp"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 80000,
       "unique_item_defs": [
         {
           "name": "Quaymaster's Spaulders",
@@ -430,7 +430,7 @@
         "sot_less_chalk"
       ],
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 120000,
       "unique_item_defs": [
         {
           "name": "Lamp-Bearer's Leggings",
@@ -522,7 +522,7 @@
         "sot_the_long_store"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 80000,
       "unique_item_defs": [
         {
           "name": "Dark-Night Waistguard",
@@ -622,7 +622,7 @@
         "sot_the_dark_night"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 80000,
       "unique_item_defs": [
         {
           "name": "Tallow-Maker's Breeches",
@@ -654,11 +654,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 17
+            "intellect": 16
           },
           "secondary_stats": {
-            "spell_power": 22,
-            "haste": 6
+            "spell_power": 20,
+            "crit_chance_spell": 5
           },
           "armor_value": 0,
           "required_level": 60,
@@ -721,73 +721,134 @@
         "sot_nine_thousand_wicks"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 320000,
       "unique_item_defs": [
         {
-          "name": "Window-Light Robe",
-          "slot": "chest",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "name": "Harpoon With No Barb",
+          "slot": "main_hand",
+          "item_level": 85,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 320,
+            "stamina": 160
+          },
+          "secondary_stats": {
+            "haste": 80,
+            "armor_penetration_pct": 80
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 43350,
+          "flavor_text": "They've filed it off. It's for leaning on, now, while you look at her.",
+          "identity": "s_bighaste",
+          "weapon_damage_min": 731,
+          "weapon_damage_max": 989,
+          "attack_speed": 3.2,
+          "icon_id": "gear_epic_harpoon_with_no_barb"
+        },
+        {
+          "name": "Lamplighter's Long Hook",
+          "slot": "main_hand",
+          "item_level": 85,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "axe_1h",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 144,
+            "stamina": 36
+          },
+          "secondary_stats": {
+            "haste": 36,
+            "hit_rating": 36
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 43350,
+          "flavor_text": "It's put out nine thousand lamps. It was very gentle about it.",
+          "identity": "a_bighaste",
+          "weapon_damage_min": 541,
+          "weapon_damage_max": 732,
+          "attack_speed": 2.8,
+          "icon_id": "gear_epic_lamplighters_long_hook"
+        },
+        {
+          "name": "Candle From the Whole Street",
+          "slot": "main_hand",
+          "item_level": 85,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 299,
+            "stamina": 100
+          },
+          "secondary_stats": {
+            "crit_chance_spell": 100,
+            "haste": 100
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 43350,
+          "flavor_text": "There's a bit of everybody's in it.",
+          "identity": "c_crithaste",
+          "weapon_damage_min": 297,
+          "weapon_damage_max": 403,
+          "attack_speed": 2.9,
+          "icon_id": "gear_epic_candle_from_the_whole_street"
+        },
+        {
+          "name": "Augusta's Doorstep Slippers",
+          "slot": "feet",
+          "item_level": 85,
+          "rarity": "epic",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "spirit": 20
+            "intellect": 109,
+            "stamina": 36
           },
           "secondary_stats": {
-            "nature_spell_power": 55
+            "spell_power": 36,
+            "healing_power": 36,
+            "holy_spell_power": 36
           },
-          "armor_value": 104,
+          "armor_value": 378,
           "required_level": 60,
-          "sell_price": 24649,
-          "identity": "nature",
-          "icon_id": "gear_inv_shirt_07"
+          "sell_price": 43350,
+          "flavor_text": "She was the first one out. She stood there in front of all of them.",
+          "identity": "m_holy",
+          "icon_id": "gear_epic_augustas_doorstep_slippers"
         },
         {
-          "name": "Window-Light Legplates",
-          "slot": "legs",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "name": "Breastplate of the Relieved Watch",
+          "slot": "chest",
+          "item_level": 85,
+          "rarity": "epic",
           "armor_type": "plate",
           "weapon_type": null,
-          "stat_template": "str_physical",
+          "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "stamina": 15
+            "stamina": 199
           },
           "secondary_stats": {
-            "block_value": 20,
-            "defense_rating": 11
+            "defense_rating": 40
           },
-          "armor_value": 499,
+          "armor_value": 2624,
           "required_level": 60,
-          "sell_price": 24649,
-          "identity": "bulwark",
-          "icon_id": "gear_inv_pants_07"
-        },
-        {
-          "name": "Window-Light Wristguards",
-          "slot": "wrist",
-          "item_level": 83,
-          "rarity": "uncommon",
-          "armor_type": "mail",
-          "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
-          "primary_stats": {
-            "agility": 13,
-            "intellect": 11
-          },
-          "secondary_stats": {
-            "attack_power": 25
-          },
-          "armor_value": 230,
-          "required_level": 60,
-          "sell_price": 12324,
-          "identity": "wildheart",
-          "icon_id": "gear_inv_bracer_17"
+          "sell_price": 43350,
+          "flavor_text": "Somebody came and told him that he could stop.",
+          "identity": "t_health",
+          "icon_id": "gear_epic_breastplate_of_the_relieved_watch"
         }
       ],
-      "gear_reward_gear_level": 83,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 85,
+      "gear_reward_rarity": "epic"
     },
     {
       "quest_id": "sot_still_beating",
@@ -818,7 +879,7 @@
         "sot_less_chalk"
       ],
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 120000,
       "unique_item_defs": [
         {
           "name": "Six-Fires Bracers",
@@ -910,7 +971,7 @@
         "sot_less_chalk"
       ],
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 120000,
       "unique_item_defs": [
         {
           "name": "Backward-Walker's Staff",
@@ -1008,7 +1069,7 @@
       "turn_in_text": "That's Halla's, and that's old Sten's. That one's my brother's.\n\n(She lays them out on the anvil in a row. They're trembling, just a little, and they're all turning to point the same way. It's north.)\n\nI'll not put any light in the next ones. They can hit it by *aiming*.\n\nThat's if there's a next one.\n\nYou take this one over to Birger, would you? You'll find him up on the Rock. It's been on my wall for thirty years. He's never asked for it back.",
       "next_quest_id": "sot_threw_the_ninth",
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 80000,
       "unique_item_defs": [
         {
           "name": "Barb-Setter's Hauberk",
@@ -1107,73 +1168,73 @@
         "sot_hooks_come_home"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 100000,
       "unique_item_defs": [
         {
           "name": "Ninth-Hook Slippers",
           "slot": "feet",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 14
+            "intellect": 52
           },
           "secondary_stats": {
-            "holy_spell_power": 38
+            "holy_spell_power": 142
           },
-          "armor_value": 72,
+          "armor_value": 275,
           "required_level": 60,
-          "sell_price": 16022,
+          "sell_price": 24644,
           "identity": "holy",
           "icon_id": "gear_inv_boots_wolf"
         },
         {
           "name": "Ninth-Hook Gauntlets",
           "slot": "hands",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 10,
-            "intellect": 10
+            "strength": 39,
+            "intellect": 39
           },
           "secondary_stats": {
-            "attack_power": 28
+            "attack_power": 103
           },
-          "armor_value": 230,
+          "armor_value": 883,
           "required_level": 60,
-          "sell_price": 16022,
+          "sell_price": 24644,
           "identity": "earthen",
           "icon_id": "gear_inv_gauntlets_09"
         },
         {
           "name": "Ninth-Hook Grips",
           "slot": "hands",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 29
           },
           "secondary_stats": {
-            "healing_power": 32,
-            "crit_chance_spell": 8
+            "healing_power": 118,
+            "crit_chance_spell": 29
           },
-          "armor_value": 144,
+          "armor_value": 551,
           "required_level": 60,
-          "sell_price": 16022,
+          "sell_price": 24644,
           "identity": "mender",
           "icon_id": "gear_inv_gauntlets_20"
         }
       ],
-      "gear_reward_gear_level": 83,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 84,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "sot_the_first_rose",
@@ -1201,7 +1262,7 @@
       "turn_in_text": "You've cut her right back. I thought for a moment that she was... Look there, by the root. There's a bud.\n\n(It's very small, and it's green. She kneels down on the gravel and she puts her face close to it.)\n\nIt's not got any thorns on it.\n\nI'm going to try it with horse manure. I know, I know, she'll sulk. She'll be about so high, and she'll have greenfly, and she'll flower for a fortnight in July, and then that'll be it till next year.\n\nMy gran used to say that about roses. 'A fortnight in July.' She said it as if it was the *point*.",
       "next_quest_id": null,
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 120000,
       "unique_item_defs": [
         {
           "name": "Thorn-Tamer's Handguards",
@@ -1304,73 +1365,73 @@
         "sot_the_first_rose"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 100000,
       "unique_item_defs": [
         {
           "name": "Rose-Reader's Cap",
           "slot": "head",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 12
+            "agility": 42
           },
           "secondary_stats": {
-            "attack_power": 29,
-            "crit_chance_physical": 12
+            "attack_power": 112,
+            "crit_chance_physical": 42
           },
-          "armor_value": 176,
+          "armor_value": 674,
           "required_level": 60,
-          "sell_price": 19719,
+          "sell_price": 30332,
           "identity": "rogue_crit",
           "icon_id": "gear_inv_helmet_15"
         },
         {
           "name": "Rose-Reader's Pendant",
           "slot": "neck",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "accessory",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "stamina": 14
+            "stamina": 53
           },
           "secondary_stats": {
-            "shadow_spell_power": 31
+            "shadow_spell_power": 117
           },
           "armor_value": 0,
           "required_level": 60,
-          "sell_price": 14789,
+          "sell_price": 22749,
           "identity": "shadow_sturdy",
           "icon_id": "gear_inv_jewelry_necklace_05"
         },
         {
           "name": "Rose-Reader's Coif",
           "slot": "head",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 12
+            "agility": 44
           },
           "secondary_stats": {
-            "attack_power": 30,
-            "hit_rating": 12
+            "attack_power": 116,
+            "hit_rating": 44
           },
-          "armor_value": 282,
+          "armor_value": 1079,
           "required_level": 60,
-          "sell_price": 19719,
+          "sell_price": 30332,
           "identity": "hunter_precise",
           "icon_id": "gear_inv_helmet_39"
         }
       ],
-      "gear_reward_gear_level": 83,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 84,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "sot_the_ghost_skimmer",
@@ -1401,7 +1462,7 @@
         "sot_less_chalk"
       ],
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 120000,
       "unique_item_defs": [
         {
           "name": "Skimmer's Bell Sash",
@@ -1496,7 +1557,7 @@
       "turn_in_text": "You *got* him? He went over? What did it sound like?\n\n(You tell her. It had been like somebody dropping a piano into a pond.)\n\nI only lost the one pie. I put it out for him, as it happens. It was on the back step. I'd got fond of the noise.\n\nThere's a little one been round, since. He's an ordinary sort of a size. He looked at the tin, and he looked at the crust, and he had the crust.\n\nHe flew off with it. I'd forgotten that they *could*.",
       "next_quest_id": null,
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 120000,
       "unique_item_defs": [
         {
           "name": "Pie-Defender's Boots",
@@ -1602,78 +1663,78 @@
       "turn_in_text": "You've got it now, haven't you? You've got that look. Everybody comes down with that look.\n\nThat's what she's *like*. I've been trying to tell them, up on the hill, they think that she's a sort of a barrel. I've been doing this for twenty years, and I could tell you when she's sad. It goes a bit gray at the edges.\n\nI had one sheet in the spring, a little one. It was gold. It was only as big as a blanket. I've never seen that before.\n\nI've not shown it to anybody. It was warm for three days. I think that she'd had a good dream.",
       "next_quest_id": null,
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 100000,
       "unique_item_defs": [
         {
           "name": "Sky-Stretcher's Maul",
           "slot": "main_hand",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": null,
           "weapon_type": "mace_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 27
+            "strength": 97
           },
           "secondary_stats": {
-            "attack_power": 67,
-            "hit_rating": 27
+            "attack_power": 259,
+            "hit_rating": 97
           },
           "armor_value": 0,
           "required_level": 60,
-          "sell_price": 30811,
+          "sell_price": 47393,
           "identity": "strength_hit",
           "icon_id": "gear_inv_hammer_23",
-          "weapon_damage_min": 145,
-          "weapon_damage_max": 197,
+          "weapon_damage_min": 533,
+          "weapon_damage_max": 722,
           "attack_speed": 3.7,
           "block_value": 0
         },
         {
           "name": "Sky-Stretcher's Shoulderpads",
           "slot": "shoulder",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 10,
-            "intellect": 8
+            "spirit": 37,
+            "intellect": 29
           },
           "secondary_stats": {
-            "healing_power": 43
+            "healing_power": 160
           },
-          "armor_value": 176,
+          "armor_value": 674,
           "required_level": 60,
-          "sell_price": 19719,
+          "sell_price": 30332,
           "identity": "healer",
           "icon_id": "gear_inv_shoulder_04"
         },
         {
           "name": "Sky-Stretcher's Cuffs",
           "slot": "wrist",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 8,
-            "intellect": 6
+            "spirit": 30,
+            "intellect": 24
           },
           "secondary_stats": {
-            "healing_power": 35
+            "healing_power": 132
           },
-          "armor_value": 72,
+          "armor_value": 275,
           "required_level": 60,
-          "sell_price": 12324,
+          "sell_price": 18957,
           "identity": "healer",
           "icon_id": "gear_inv_bracer_17"
         }
       ],
-      "gear_reward_gear_level": 83,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 84,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "sot_before_the_lamps",
@@ -1713,72 +1774,73 @@
         "sot_nine_thousand"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 100000,
       "unique_item_defs": [
         {
           "name": "Old-Slip Spaulders",
           "slot": "shoulder",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 10
+            "intellect": 42
           },
           "secondary_stats": {
-            "healing_power": 47
+            "healing_power": 152,
+            "mp5": 8
           },
-          "armor_value": 282,
+          "armor_value": 1079,
           "required_level": 60,
-          "sell_price": 19719,
+          "sell_price": 30332,
           "identity": "tide_healer",
           "icon_id": "gear_inv_shoulder_09"
         },
         {
           "name": "Old-Slip Pauldrons",
           "slot": "shoulder",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "plate",
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 12
+            "strength": 42
           },
           "secondary_stats": {
-            "attack_power": 29,
-            "crit_chance_physical": 12
+            "attack_power": 112,
+            "crit_chance_physical": 42
           },
-          "armor_value": 423,
+          "armor_value": 1619,
           "required_level": 60,
-          "sell_price": 19719,
+          "sell_price": 30332,
           "identity": "strength_crit",
           "icon_id": "gear_inv_shoulder_08"
         },
         {
           "name": "Old-Slip Band",
           "slot": "ring",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "accessory",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "stamina": 14
+            "stamina": 53
           },
           "secondary_stats": {
-            "shadow_spell_power": 31
+            "shadow_spell_power": 117
           },
           "armor_value": 0,
           "required_level": 60,
-          "sell_price": 14789,
+          "sell_price": 22749,
           "identity": "shadow_sturdy",
           "icon_id": "gear_inv_jewelry_ring_24"
         }
       ],
-      "gear_reward_gear_level": 83,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 84,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "sot_up_before_everybody",
@@ -1816,74 +1878,74 @@
         "sot_nine_thousand"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 100000,
       "unique_item_defs": [
         {
           "name": "Dawn-Sweeper's Robe",
           "slot": "chest",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 11,
-            "spirit": 9
+            "intellect": 43,
+            "spirit": 35
           },
           "secondary_stats": {
-            "healing_power": 52
+            "healing_power": 190
           },
-          "armor_value": 104,
+          "armor_value": 398,
           "required_level": 60,
-          "sell_price": 24649,
+          "sell_price": 37915,
           "identity": "high_healer",
           "icon_id": "gear_inv_shirt_orange_01"
         },
         {
           "name": "Dawn-Sweeper's Girdle",
           "slot": "waist",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 16
+            "intellect": 58
           },
           "secondary_stats": {
-            "nature_spell_power": 33,
-            "haste": 10
+            "nature_spell_power": 125,
+            "haste": 38
           },
-          "armor_value": 230,
+          "armor_value": 883,
           "required_level": 60,
-          "sell_price": 13557,
+          "sell_price": 20853,
           "identity": "storm",
           "icon_id": "gear_inv_belt_12"
         },
         {
           "name": "Dawn-Sweeper's Belt",
           "slot": "waist",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 10,
-            "stamina": 8
+            "agility": 37,
+            "stamina": 31
           },
           "secondary_stats": {
-            "attack_power": 30
+            "attack_power": 112
           },
-          "armor_value": 144,
+          "armor_value": 551,
           "required_level": 60,
-          "sell_price": 13557,
+          "sell_price": 20853,
           "identity": "feral",
           "icon_id": "gear_inv_belt_29"
         }
       ],
-      "gear_reward_gear_level": 83,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 84,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "sot_down_the_runs",
@@ -1911,7 +1973,7 @@
       "turn_in_text": "It let you go? It had you, and it let *go*?\n\n(It had been when you'd stopped fighting it. It'd had you by both arms, and it'd held you up in front of it, and turned you round to the light. Then it had put you down on the step, and it'd gone out from under you, all at once, down the far drain. It'd be falling still. It'd be on its way to somebody's fields.)\n\nI've been thinking about all the times that I said it. 'Oh, never mind, there's plenty.' I must've said it once a day.\n\nI minded the pots. I'd have told you that I was careful.",
       "next_quest_id": null,
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 120000,
       "unique_item_defs": [
         {
           "name": "Undertow Waistguard",
@@ -2010,7 +2072,7 @@
       "turn_in_text": "It went out by itself? In the end? What did you do?\n\n(You'd told it that he wasn't coming. It had got so bright then that you couldn't see your own hands. And you'd said that you were sorry, and that it'd been a good light, and that anybody would have seen it. It'd gone down to a blue bead. There'd been a sort of a sigh.)\n\nYes, I think that's what one would want to be told.\n\nMine was for a ship called the Constance. I died at the top of the stairs, with the oil can in my hand. They tell me that I got up again and I went on for another three weeks. She had gone down in the first hour.\n\nI've never said that to anybody. I expect that it's the dark. One finds that one can.\n\nThank you. Would you put that one out, by the door, as you leave? I should like to sit.",
       "next_quest_id": null,
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 120000,
       "unique_item_defs": [
         {
           "name": "Lighthouse-Keeper's Breeches",
@@ -2107,7 +2169,7 @@
         "sot_in_the_window"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 80000,
       "unique_item_defs": [
         {
           "name": "Line-Walker's Hood",
@@ -2205,7 +2267,7 @@
         "sot_facing_forward"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 80000,
       "unique_item_defs": [
         {
           "name": "Basket-Lowerer's Bracers",
@@ -2310,78 +2372,78 @@
         "sot_a_basket"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 100000,
       "unique_item_defs": [
         {
           "name": "Letter-Carrier's Mace",
           "slot": "main_hand",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": null,
           "weapon_type": "mace_1h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 14,
-            "stamina": 8
+            "strength": 53,
+            "stamina": 30
           },
           "secondary_stats": {
-            "attack_power": 36
+            "attack_power": 136
           },
           "armor_value": 0,
           "required_level": 60,
-          "sell_price": 23416,
+          "sell_price": 36019,
           "identity": "strength",
           "icon_id": "gear_inv_mace_16",
-          "weapon_damage_min": 107,
-          "weapon_damage_max": 146,
+          "weapon_damage_min": 395,
+          "weapon_damage_max": 534,
           "attack_speed": 2.8,
           "block_value": 0
         },
         {
           "name": "Letter-Carrier's Jerkin",
           "slot": "chest",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 11
+            "intellect": 43
           },
           "secondary_stats": {
-            "healing_power": 47,
-            "crit_chance_spell": 11
+            "healing_power": 170,
+            "crit_chance_spell": 43
           },
-          "armor_value": 208,
+          "armor_value": 797,
           "required_level": 60,
-          "sell_price": 24649,
+          "sell_price": 37915,
           "identity": "mender",
           "icon_id": "gear_inv_chest_leather_03"
         },
         {
           "name": "Letter-Carrier's Mantle",
           "slot": "shoulder",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 9
+            "intellect": 32
           },
           "secondary_stats": {
-            "spell_power": 32,
-            "crit_chance_spell": 13
+            "spell_power": 123,
+            "crit_chance_spell": 49
           },
-          "armor_value": 88,
+          "armor_value": 337,
           "required_level": 60,
-          "sell_price": 19719,
+          "sell_price": 30332,
           "identity": "caster_crit",
           "icon_id": "gear_inv_shoulder_05"
         }
       ],
-      "gear_reward_gear_level": 83,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 84,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "sot_please_dont_pick_them",
@@ -2412,7 +2474,7 @@
         "sot_the_long_store"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 80000,
       "unique_item_defs": [
         {
           "name": "Vase-Emptier's Hauberk",
@@ -2509,7 +2571,7 @@
         "sot_please_dont_pick_them"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 80000,
       "unique_item_defs": [
         {
           "name": "Bed-Digger's Sash",
@@ -2607,80 +2669,78 @@
         "sot_no_horses"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 100000,
       "unique_item_defs": [
         {
           "name": "Summer-Keeper's Handguards",
           "slot": "hands",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "plate",
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 18,
-            "strength": 7
+            "stamina": 77,
+            "strength": 30
           },
           "secondary_stats": {
-            "defense_rating": 14,
-            "dodge_rating": 8
+            "defense_rating": 61
           },
-          "armor_value": 346,
+          "armor_value": 1324,
           "required_level": 60,
-          "sell_price": 16022,
+          "sell_price": 24644,
           "identity": "tank",
           "icon_id": "gear_inv_gauntlets_09"
         },
         {
           "name": "Summer-Keeper's Blade",
           "slot": "main_hand",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": null,
           "weapon_type": "sword_1h",
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 24
+            "agility": 42
           },
           "secondary_stats": {
-            "attack_power": 22,
-            "crit_chance_physical": 7
+            "attack_power": 112,
+            "crit_chance_physical": 42
           },
           "armor_value": 0,
           "required_level": 60,
-          "sell_price": 23416,
+          "sell_price": 36019,
           "identity": "rogue_crit",
           "icon_id": "gear_inv_sword_42",
-          "weapon_damage_min": 107,
-          "weapon_damage_max": 146,
+          "weapon_damage_min": 395,
+          "weapon_damage_max": 534,
           "attack_speed": 2.8,
           "block_value": 0
         },
         {
           "name": "Summer-Keeper's Leggings",
           "slot": "legs",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 15,
-            "intellect": 12
+            "spirit": 43,
+            "intellect": 35
           },
           "secondary_stats": {
-            "healing_power": 38,
-            "mp5": 3
+            "healing_power": 190
           },
-          "armor_value": 104,
+          "armor_value": 398,
           "required_level": 60,
-          "sell_price": 24649,
+          "sell_price": 37915,
           "identity": "healer",
           "icon_id": "gear_inv_pants_09"
         }
       ],
-      "gear_reward_gear_level": 83,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 84,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "sot_not_in_the_book",
@@ -2714,7 +2774,7 @@
         "sot_before_the_lamps"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 80000,
       "unique_item_defs": [
         {
           "name": "Flower-Finder's Cap",
@@ -2808,7 +2868,7 @@
         "sot_not_in_the_book"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 80000,
       "unique_item_defs": [
         {
           "name": "Song-Teacher's Cuffs",
@@ -2919,75 +2979,74 @@
         "sot_who_stopped"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 100000,
       "unique_item_defs": [
         {
           "name": "Night-Walker's Boots",
           "slot": "feet",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 10,
-            "intellect": 8
+            "spirit": 30,
+            "intellect": 24
           },
           "secondary_stats": {
-            "healing_power": 27,
-            "crit_chance_spell": 7
+            "healing_power": 132
           },
-          "armor_value": 144,
+          "armor_value": 551,
           "required_level": 60,
-          "sell_price": 16022,
+          "sell_price": 24644,
           "identity": "healer",
           "icon_id": "gear_inv_boots_05"
         },
         {
           "name": "Night-Walker's Sabatons",
           "slot": "feet",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "plate",
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 20
+            "strength": 35
           },
           "secondary_stats": {
-            "attack_power": 18,
-            "crit_chance_physical": 6
+            "attack_power": 91,
+            "crit_chance_physical": 35
           },
-          "armor_value": 346,
+          "armor_value": 1324,
           "required_level": 60,
-          "sell_price": 16022,
+          "sell_price": 24644,
           "identity": "strength_crit",
           "icon_id": "gear_inv_boots_wolf"
         },
         {
           "name": "Night-Walker's Robe",
           "slot": "chest",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 25
+            "intellect": 38
           },
           "secondary_stats": {
-            "spell_power": 32,
-            "crit_chance_spell": 9
+            "spell_power": 143,
+            "spell_hit_rating": 57
           },
-          "armor_value": 104,
+          "armor_value": 398,
           "required_level": 60,
-          "sell_price": 24649,
+          "sell_price": 37915,
           "identity": "precise_caster",
           "icon_id": "gear_inv_chest_cloth_30"
         }
       ],
-      "gear_reward_gear_level": 83,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 84,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "sot_nobody_told_the_watch",
@@ -3017,7 +3076,7 @@
         "sot_in_the_window"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 80000,
       "unique_item_defs": [
         {
           "name": "Watch-Reliever's Spear",
@@ -3122,74 +3181,148 @@
         "sot_nobody_told_the_watch"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 320000,
       "unique_item_defs": [
         {
-          "name": "Ten-Pace Spaulders",
-          "slot": "shoulder",
-          "item_level": 83,
-          "rarity": "uncommon",
-          "armor_type": "mail",
+          "name": "Rib of the First Ship",
+          "slot": "trinket",
+          "item_level": 85,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "stamina": 64,
+            "strength": 21
+          },
+          "secondary_stats": {
+            "block_value": 42,
+            "block_rating": 21
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 43350,
+          "flavor_text": "She's no bigger than a barge. She went out all the same.",
+          "identity": "t_block",
+          "proc": {
+            "trigger": "on_block",
+            "chance": 30,
+            "icd": 3,
+            "apply_effect": {
+              "effect_id": "item_broke_the_ice",
+              "name": "Broke the Ice",
+              "effect_type": "debuff",
+              "duration": 4,
+              "stat_mods": {
+                "armor": -586
+              },
+              "on_target": true
+            },
+            "describe": "When you block, you have a chance to take 586 armour off the enemy for 4 turns."
+          },
+          "icon_id": "gear_epic_rib_of_the_first_ship"
+        },
+        {
+          "name": "Oil That Aurvald Wouldn't Burn",
+          "slot": "trinket",
+          "item_level": 85,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 67,
+            "spirit": 67
+          },
+          "secondary_stats": {
+            "healing_power": 67,
+            "haste": 34
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 43350,
+          "flavor_text": "It's one spoonful, in a stoppered bottle. He couldn't bring himself to.",
+          "identity": "w_haste",
+          "use": {
+            "is_instant": true,
+            "cooldown": 10,
+            "effect_type": "buff",
+            "duration": 3,
+            "stat_mods": {
+              "healing_power": 176
+            },
+            "name": "Kept for Somebody",
+            "describe": "Use: gain 176 healing power for 3 turns. A free action, every 10 turns."
+          },
+          "icon_id": "gear_epic_oil_that_aurvald_wouldnt_burn"
+        },
+        {
+          "name": "Edvard's Whistle",
+          "slot": "trinket",
+          "item_level": 85,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 94,
+            "stamina": 31
+          },
+          "secondary_stats": {
+            "crit_chance_physical": 31,
+            "haste": 31
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 43350,
+          "flavor_text": "He's blown it every night since he was seven. It's having a rest.",
+          "identity": "a_crithaste",
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 18,
+            "icd": 5,
+            "extra_attack": true,
+            "describe": "Your critical strikes have a chance to attack again at once."
+          },
+          "icon_id": "gear_epic_edvards_whistle"
+        },
+        {
+          "name": "King's Night-Light",
+          "slot": "trinket",
+          "item_level": 85,
+          "rarity": "epic",
+          "armor_type": "accessory",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 21
+            "intellect": 89,
+            "stamina": 22
           },
           "secondary_stats": {
-            "spell_power": 27,
-            "crit_chance_spell": 8
+            "spell_power": 67,
+            "crit_chance_spell": 22
           },
-          "armor_value": 282,
+          "armor_value": 0,
           "required_level": 60,
-          "sell_price": 19719,
-          "identity": "storm",
-          "icon_id": "gear_inv_shoulder_21"
-        },
-        {
-          "name": "Ten-Pace Pauldrons",
-          "slot": "shoulder",
-          "item_level": 83,
-          "rarity": "uncommon",
-          "armor_type": "plate",
-          "weapon_type": null,
-          "stat_template": "str_physical",
-          "primary_stats": {
-            "stamina": 27
+          "sell_price": 43350,
+          "flavor_text": "He'd lost all of his boys to the dark. He was never going to lose another.",
+          "identity": "c_big",
+          "use": {
+            "is_instant": true,
+            "cooldown": 10,
+            "effect_type": "buff",
+            "duration": 3,
+            "stat_mods": {
+              "spell_power": 137
+            },
+            "name": "Not Dark Now",
+            "describe": "Use: gain 137 spell power for 3 turns. A free action, every 10 turns."
           },
-          "secondary_stats": {
-            "defense_rating": 15,
-            "dodge_rating": 9
-          },
-          "armor_value": 423,
-          "required_level": 60,
-          "sell_price": 19719,
-          "identity": "bulwark",
-          "icon_id": "gear_inv_shoulder_24"
-        },
-        {
-          "name": "Ten-Pace Cloak",
-          "slot": "back",
-          "item_level": 83,
-          "rarity": "uncommon",
-          "armor_type": "cloth",
-          "weapon_type": null,
-          "stat_template": "int_caster",
-          "primary_stats": {
-            "intellect": 16
-          },
-          "secondary_stats": {
-            "spell_power": 20,
-            "crit_chance_spell": 5
-          },
-          "armor_value": 64,
-          "required_level": 60,
-          "sell_price": 13557,
-          "identity": "caster",
-          "icon_id": "gear_inv_misc_cape_15"
+          "icon_id": "gear_epic_kings_night_light"
         }
       ],
-      "gear_reward_gear_level": 83,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 85,
+      "gear_reward_rarity": "epic"
     },
     {
       "quest_id": "sot_worth_throwing",
@@ -3220,74 +3353,74 @@
         "sot_in_the_window"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 100000,
       "unique_item_defs": [
         {
           "name": "Line-Thrower's Hood",
           "slot": "head",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 15,
-            "stamina": 10
+            "intellect": 56,
+            "stamina": 37
           },
           "secondary_stats": {
-            "shadow_spell_power": 43
+            "shadow_spell_power": 169
           },
-          "armor_value": 88,
+          "armor_value": 337,
           "required_level": 60,
-          "sell_price": 19719,
+          "sell_price": 30332,
           "identity": "void",
           "icon_id": "gear_inv_helmet_21"
         },
         {
           "name": "Line-Thrower's Girdle",
           "slot": "waist",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 13,
-            "intellect": 11
+            "agility": 46,
+            "intellect": 40
           },
           "secondary_stats": {
-            "attack_power": 25
+            "attack_power": 94
           },
-          "armor_value": 230,
+          "armor_value": 883,
           "required_level": 60,
-          "sell_price": 13557,
+          "sell_price": 20853,
           "identity": "wildheart",
           "icon_id": "gear_inv_belt_29"
         },
         {
           "name": "Line-Thrower's Belt",
           "slot": "waist",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 12,
-            "stamina": 7
+            "strength": 43,
+            "stamina": 24
           },
           "secondary_stats": {
-            "attack_power": 30
+            "attack_power": 112
           },
-          "armor_value": 144,
+          "armor_value": 551,
           "required_level": 60,
-          "sell_price": 13557,
+          "sell_price": 20853,
           "identity": "strength",
           "icon_id": "gear_inv_belt_21"
         }
       ],
-      "gear_reward_gear_level": 83,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 84,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "sot_the_gold_sheet",
@@ -3326,77 +3459,77 @@
         "sot_old_fatwing"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 100000,
       "unique_item_defs": [
         {
           "name": "Gold-Sheet Waistguard",
           "slot": "waist",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "plate",
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 10,
-            "intellect": 10
+            "strength": 39,
+            "intellect": 39
           },
           "secondary_stats": {
-            "attack_power": 28
+            "attack_power": 103
           },
-          "armor_value": 346,
+          "armor_value": 1324,
           "required_level": 60,
-          "sell_price": 13557,
+          "sell_price": 20853,
           "identity": "crusader",
           "icon_id": "gear_inv_belt_27"
         },
         {
           "name": "Gold-Sheet Staff",
           "slot": "main_hand",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": null,
           "weapon_type": "staff",
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 35
+            "intellect": 134
           },
           "secondary_stats": {
-            "shadow_spell_power": 96
+            "shadow_spell_power": 366
           },
           "armor_value": 0,
           "required_level": 60,
-          "sell_price": 30811,
+          "sell_price": 47393,
           "identity": "shadow",
           "icon_id": "gear_inv_staff_18",
-          "weapon_damage_min": 59,
-          "weapon_damage_max": 80,
+          "weapon_damage_min": 217,
+          "weapon_damage_max": 294,
           "attack_speed": 3.0,
           "block_value": 0
         },
         {
           "name": "Gold-Sheet Slippers",
           "slot": "feet",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 7
+            "intellect": 26
           },
           "secondary_stats": {
-            "spell_power": 27,
-            "crit_chance_spell": 11
+            "spell_power": 100,
+            "crit_chance_spell": 40
           },
-          "armor_value": 72,
+          "armor_value": 275,
           "required_level": 60,
-          "sell_price": 16022,
+          "sell_price": 24644,
           "identity": "caster_crit",
           "icon_id": "gear_inv_boots_wolf"
         }
       ],
-      "gear_reward_gear_level": 83,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 84,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "sot_a_fair_trade",
@@ -3429,74 +3562,74 @@
         "sot_nine_thousand_wicks"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 100000,
       "unique_item_defs": [
         {
           "name": "Tallow-Trader's Breeches",
           "slot": "legs",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 29
+            "agility": 51
           },
           "secondary_stats": {
-            "attack_power": 26,
-            "crit_chance_physical": 8
+            "attack_power": 137,
+            "hit_rating": 51
           },
-          "armor_value": 208,
+          "armor_value": 797,
           "required_level": 60,
-          "sell_price": 24649,
+          "sell_price": 37915,
           "identity": "assassin",
           "icon_id": "gear_inv_pants_07"
         },
         {
           "name": "Tallow-Trader's Pendant",
           "slot": "neck",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "accessory",
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "stamina": 20
+            "stamina": 25
           },
           "secondary_stats": {
-            "defense_rating": 11,
-            "dodge_rating": 6
+            "attack_power": 100,
+            "hit_rating": 25
           },
           "armor_value": 0,
           "required_level": 60,
-          "sell_price": 14789,
+          "sell_price": 22749,
           "identity": "physical",
           "icon_id": "gear_inv_jewelry_necklace_10"
         },
         {
           "name": "Tallow-Trader's Legguards",
           "slot": "legs",
-          "item_level": 83,
-          "rarity": "uncommon",
+          "item_level": 84,
+          "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 29
+            "agility": 50
           },
           "secondary_stats": {
-            "attack_power": 26,
-            "crit_chance_physical": 8
+            "attack_power": 133,
+            "crit_chance_physical": 50
           },
-          "armor_value": 333,
+          "armor_value": 1275,
           "required_level": 60,
-          "sell_price": 24649,
+          "sell_price": 37915,
           "identity": "hunter_crit",
           "icon_id": "gear_inv_pants_14"
         }
       ],
-      "gear_reward_gear_level": 83,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 84,
+      "gear_reward_rarity": "rare"
     }
   ]
 }

@@ -50,7 +50,7 @@ class KingEystein(Patterned):
     KIT = (0.80, 0.99)
     PHASES = (0.6, 0.3)
     PHASE_LINES = ("\"There's a chair for you,\" says King Eystein. He doesn't look up from the dish. \"There was always a chair for you. Whoever it was that asked. Do sit down, and we'll say no more about it.\"",
-                   "It's gone quiet. It's the first time that it's been quiet in there in four hundred and twelve years. He's looking at the knife. \"Yes,\" he says. \"Yes, it does. I was *standing* there.\" And he picks it up, and he starts to carve.")
+                   "It's gone quiet. It's the first time that it's been quiet in there in eight hundred and twelve years. He's looking at the knife. \"Yes,\" he says. \"Yes, it does. I was *standing* there.\" And he picks it up, and he starts to carve.")
     MECHS = [M("vuln", "The Good Knife", at="tank", every=(4, 3), first=2, per=(0.07, 0.12), cap=(3, 4), power=(1.0, 1.35), spill=(0.4, 0.5)), M("summon", "More Guests", every=(9, 7), first=3, creature="Guest Who's Had Enough", count=(1, 2), hp=(0.05, 0.06), damage=(0.55, 0.5)), M("row", "Everybody Bangs the Table", every=(6, 8), first=4, turns=2, power=(0.80, 0.7)), M("hold", "Sit Down", phase=2, every=(7, 6), first=1, count=(1, 1), turns=(2, 2), power=(0.12, 0.3)),
              M("soak", "Carves", phase=3, every=(6, 5), first=1, turns=2, power=(0.85, 1.6)), M("doom", "The Question", heroic=True, every=(0, 7), first=4, turns=(0, 3), power=(0, 1.0), spill=(0, 0.5), dispel="magic", school="shadow")]
 
@@ -60,7 +60,7 @@ class TheBoarTheNextMorning(Patterned):
     KIT = (0.72, 0.84)
     PHASES = (0.5,)
     PHASE_LINES = ("It goes down. You hear all of the forks go down as well, one after another. Nobody breathes. There's a green light coming up through the bones, and it's getting up, and it isn't looking at the plates. It's looking at the *people*.",)
-    MECHS = [M("ramp", "Every Night, and Every Morning", per=(2, 2), cap=(6, 6)), M("row", "Remembers", every=(5, 5), first=2, turns=2, power=(0.42, 1.0), school="nature"), M("absorb", "Gets Up Again", phase=2, every=(9, 7), first=1, fill=(0.12, 0.24), turns=(4, 4), burst=(0.18, 0.40), school="nature"), M("spread", "Four Hundred and Twelve Years", every=(6, 5), first=4, power=(0.04, 0.10), dispel="disease", school="nature")]
+    MECHS = [M("ramp", "Every Night, and Every Morning", per=(2, 2), cap=(6, 6)), M("row", "Remembers", every=(5, 5), first=2, turns=2, power=(0.42, 1.0), school="nature"), M("absorb", "Gets Up Again", phase=2, every=(9, 7), first=1, fill=(0.12, 0.24), turns=(4, 4), burst=(0.18, 0.40), school="nature"), M("spread", "Eight Hundred and Twelve Years", every=(6, 5), first=4, power=(0.04, 0.10), dispel="disease", school="nature")]
 
 
 @boss("What Lives on the Smoke")

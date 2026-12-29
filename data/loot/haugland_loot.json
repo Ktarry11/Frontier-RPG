@@ -186,11 +186,12 @@
       "required_level": 60,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 71,
-        "stamina": 91
+        "strength": 75,
+        "stamina": 96
       },
       "secondary_stats": {
-        "dodge_rating": 95
+        "defense_rating": 70,
+        "hit_rating": 47
       },
       "weapon_damage_min": 339,
       "weapon_damage_max": 459,
@@ -311,11 +312,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 40
+        "intellect": 37
       },
       "secondary_stats": {
-        "spell_power": 51,
-        "haste": 13
+        "spell_power": 46,
+        "spell_hit_rating": 12
       },
       "stat_template": "int_caster",
       "item_id": "hgl_the_youngers_half_of_the_ring"
@@ -481,12 +482,12 @@
       "required_level": 60,
       "weapon_type": "polearm",
       "primary_stats": {
-        "agility": 71,
-        "intellect": 71
+        "agility": 80,
+        "intellect": 80
       },
       "secondary_stats": {
-        "attack_power": 129,
-        "crit_chance_physical": 39
+        "attack_power": 146,
+        "haste": 46
       },
       "weapon_damage_min": 339,
       "weapon_damage_max": 459,
@@ -501,11 +502,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 9
+        "intellect": 15,
+        "stamina": 15
       },
       "secondary_stats": {
-        "healing_power": 58,
-        "mp5": 6
+        "healing_power": 64
       },
       "stat_template": "spi_healer",
       "item_id": "hgl_cup_that_was_in_with_him"
@@ -580,8 +581,7 @@
         "spirit": 12
       },
       "secondary_stats": {
-        "healing_power": 33,
-        "crit_chance_spell": 9
+        "healing_power": 50
       },
       "stat_template": "spi_healer",
       "item_id": "hgl_lamp_he_was_left"
@@ -613,12 +613,12 @@
       "required_level": 60,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 61,
-        "spirit": 61
+        "intellect": 58,
+        "spirit": 58
       },
       "secondary_stats": {
-        "healing_power": 168,
-        "mp5": 13
+        "healing_power": 169,
+        "crit_chance_spell": 43
       },
       "weapon_damage_min": 138,
       "weapon_damage_max": 187,
@@ -710,12 +710,11 @@
       "required_level": 60,
       "weapon_type": "bow",
       "primary_stats": {
-        "agility": 30,
-        "intellect": 30
+        "agility": 19,
+        "intellect": 19
       },
       "secondary_stats": {
-        "crit_chance_physical": 18,
-        "haste": 17
+        "attack_power": 63
       },
       "weapon_damage_min": 213,
       "weapon_damage_max": 289,
@@ -806,11 +805,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 17,
-        "stamina": 17
+        "intellect": 29,
+        "stamina": 29
       },
       "secondary_stats": {
-        "spell_power": 69
+        "crit_chance_spell": 22,
+        "haste": 20
       },
       "stat_template": "str_int_hybrid",
       "item_id": "hgl_sapphire_as_big_as_an_egg"

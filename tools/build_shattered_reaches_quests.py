@@ -106,6 +106,8 @@ def author_rewards(q, used):
     import build_crafted_gear as C
     is_boss = any(o["type"] == "kill_boss" for o in q["objectives"])
     hi = q["level_max"]
+    if ILVL_LIFT and q["quest_id"] != "probe" and not q.get("next_quest_id"):     # past level 60 the end of a chain gives a blue as well (tools/expansion_rewards.py)
+        is_boss = True
     ilvl = (hi + 2 if (is_boss or q.get("elite")) else hi + 1) + ILVL_LIFT
     rarity = "rare" if (is_boss or q.get("elite")) else "uncommon"
     out, bad = [], []

@@ -45,7 +45,7 @@ TRINKETS = {
 LORE = {
     LANE: "There's a law up here that you open to anybody who knocks. They're proud of it, and they've got a right to be, because in four hundred years there were only ten doors in the lane that ever stayed shut. The Hunt keeps count of that kind of thing. It's put the ten of them together, in here, and it's left the lamps on, so that anybody can see how warm it was.",
     GRAVE: "They'll tell you that the barrow was built for the kings. It was built because there was already somebody here. There's a dip in the grass, and a ring of stones that nobody's cut, and it's older than the word for king. All the rest of them wanted to be near him. Not one of them ever asked who he was.",
-    TABLE: "They sat down to eat four hundred and twelve years ago, and they've not been able to get up. The Kharad put it down to the oath, and there's a good deal in that. But one of the servers was after a spoon, once, and she got down on her knees and had a look. She came up very quickly. She said that it wasn't only the oath.",
+    TABLE: "They sat down to eat eight hundred and twelve years ago, and they've not been able to get up. The Kharad put it down to the oath, and there's a good deal in that. But one of the servers was after a spoon, once, and she got down on her knees and had a look. She came up very quickly. She said that it wasn't only the oath.",
 }
 BOSS_LORE = {
     "The One Who Knocks": "He'd walked a long way, and he knocked ten times. He was very cold by the fifth. You can hear that it's the same knock at every door, three and then one, the way that you'd do it if you knew them. He doesn't want to hurt anybody. He's only forgotten that there's any other way of getting a door to move.",

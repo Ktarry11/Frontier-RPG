@@ -321,7 +321,7 @@ def quests(D):
     B.FACTION_BY_STARTER = {q: D.DEFAULT_FACTION for q in D.STARTER_IDS.values()}
     B.ILVL_LIFT = getattr(D, "QUEST_LIFT", 0)
     B.ID_PREFIX, B.ITEM_PREFIX = D.PREFIX + "_", D.PREFIX + "g_"
-    B.XP, B.GOLD, B.MAX_PER_GIVER, B.CAVES, B.HUB_SHARE = (lambda lv: 60 * lv + 20), (lambda lv: max(60, 250 * lv - 400)), 5, set(), 0.4
+    B.XP, B.GOLD, B.MAX_PER_GIVER, B.CAVES, B.HUB_SHARE = (lambda lv: 60 * lv + 20), (lambda lv: max(60, 250 * lv - 400)), 6, set(), 0.4
     B.MAPS = {zone_key(z): ("tools." + m, "START", (z,)) for z, m in D.OPEN.items()}
     if D.DEEPS:
         B.MAPS.update({zone_key(f): (None, None, (getattr(D, "PARENTS", {}).get(f, D.PARENT), f)) for f in importlib.import_module("tools." + D.DEEPS).FLOORS})
@@ -337,6 +337,13 @@ def quests(D):
         return ["the quests above"]
     for args in (["vary_clones.py", "--write"], ["curve_pass.py"], ["pass_leveling_variety.py", "--only", f"data/quests/{D.KEY}.json"]):
         subprocess.run([sys.executable, str(ROOT / "tools" / args[0])] + args[1:], check=True, stdout=subprocess.DEVNULL, cwd=ROOT)
+    if getattr(D, "QUEST_LIFT", 0):                             # past level 60 there's no experience to be had, so the gold and the gear do the work
+        from tools import expansion_rewards as X
+        doc = json.loads(B.OUT.read_text(encoding="utf-8"))
+        bad = X.finish(doc["quests"], D.QUEST_LIFT)
+        if bad:
+            return bad
+        B.OUT.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     return []
 
 

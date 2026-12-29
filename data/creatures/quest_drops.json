@@ -17285,13 +17285,6 @@
     ],
     "Shadeless Vulture": [
       {
-        "item_id": "vdmq_quill",
-        "name": "Broad Dusty Quill",
-        "category": "quest",
-        "description": "You could sit two people under it, if they were friends.",
-        "chance": 0.75
-      },
-      {
         "item_id": "cb_vdm_vulture_quills_it",
         "name": "Sun-Baked Quill",
         "category": "quest",
@@ -17299,16 +17292,16 @@
         "description": "It's gone as hard as horn, and it's still warm.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "vdmq_quill",
+        "name": "Broad Dusty Quill",
+        "category": "quest",
+        "description": "You could sit two people under it, if they were friends.",
+        "chance": 0.75
       }
     ],
     "Harvest Beetle": [
-      {
-        "item_id": "snvq_grain",
-        "name": "One Grain of Barley",
-        "category": "quest",
-        "description": "You've got to carry it in both arms. It smells like every loaf that you've ever had.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_snv_beetle_wings_it",
         "name": "Beetle Wing-Case",
@@ -17317,25 +17310,16 @@
         "description": "It's the size of a shield, and it's gold on the one side and green on the other.",
         "chance": 0.75,
         "callboard": true
-      }
-    ],
-    "Field Raven": [
+      },
       {
-        "item_id": "snvq_bolt",
-        "name": "Zeppelin Bolt, Pecked",
+        "item_id": "snvq_grain",
+        "name": "One Grain of Barley",
         "category": "quest",
-        "description": "It's been in a nest. Somebody's polished it.",
+        "description": "You've got to carry it in both arms. It smells like every loaf that you've ever had.",
         "chance": 0.75
       }
     ],
     "Mead-Drunk Wasp": [
-      {
-        "item_id": "snvq_honey",
-        "name": "Lump of Clover Honey",
-        "category": "quest",
-        "description": "The wasp had both arms round it, and it was singing.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_snv_mead_sacs_it",
         "name": "Drop of Wasp-Mead",
@@ -17344,16 +17328,16 @@
         "description": "It's gold, and it's thick, and it hums a bit if you hold it up to the light.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "snvq_honey",
+        "name": "Lump of Clover Honey",
+        "category": "quest",
+        "description": "The wasp had both arms round it, and it was singing.",
+        "chance": 0.75
       }
     ],
     "Walking Stook": [
-      {
-        "item_id": "snvq_straw",
-        "name": "Good Long Straw",
-        "category": "quest",
-        "description": "It's as thick as a mast, and it's as light as nothing.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_snv_stook_twine_it",
         "name": "Hank of Stook-Twine",
@@ -17362,43 +17346,23 @@
         "description": "It's rough, and it's gold, and somebody's tied it with a very good knot.",
         "chance": 0.75,
         "callboard": true
-      }
-    ],
-    "Red Stalk": [
+      },
       {
-        "item_id": "snvq_ear",
-        "name": "Red Ear",
+        "item_id": "snvq_straw",
+        "name": "Good Long Straw",
         "category": "quest",
-        "description": "You lay it down any way you like, and when you look again it's pointing north.",
+        "description": "It's as thick as a mast, and it's as light as nothing.",
         "chance": 0.75
-      }
-    ],
-    "Wick-Moth": [
+      },
       {
-        "item_id": "bskq_wick",
-        "name": "Wick With Teeth Marks",
+        "item_id": "snvq_sickle",
+        "name": "Borrowed Sickle",
         "category": "quest",
-        "description": "The moth had it rolled up very carefully. You think it was only trying to take it home.",
-        "chance": 0.75
-      }
-    ],
-    "Somebody Still Looking": [
-      {
-        "item_id": "bskq_button",
-        "name": "Coat Button, Frosted Over",
-        "category": "quest",
-        "description": "It comes off in your hand. There's a bit of thread on it, and you can see that somebody'd sewn it on with love.",
+        "description": "It's got a B on the handle, and a very old bit of string.",
         "chance": 0.75
       }
     ],
     "Walking Birch": [
-      {
-        "item_id": "bskq_sap",
-        "name": "Birch Water, Not Frozen",
-        "category": "quest",
-        "description": "It ought to be as hard as iron in this. It's running, and it's sweet.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_bsk_bark_paper_it",
         "name": "Clean Sheet of Birch Bark",
@@ -17407,16 +17371,16 @@
         "description": "It's white, and it's smooth, and nobody's written anything on it yet.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "bskq_sap",
+        "name": "Birch Water, Not Frozen",
+        "category": "quest",
+        "description": "It ought to be as hard as iron in this. It's running, and it's sweet.",
+        "chance": 0.75
       }
     ],
     "Warm Eel": [
-      {
-        "item_id": "kvfq_cup",
-        "name": "Cup of the River, Below the Ninth",
-        "category": "quest",
-        "description": "You'd have thought that somebody had been washing up in it.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_kvf_eel_fat_it",
         "name": "Pot of Eel Grease",
@@ -17425,16 +17389,16 @@
         "description": "It's yellow, and it's still warm, and the lid keeps on coming off.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "kvfq_cup",
+        "name": "Cup of the River, Below the Ninth",
+        "category": "quest",
+        "description": "You'd have thought that somebody had been washing up in it.",
+        "chance": 0.75
       }
     ],
     "Weir Heron": [
-      {
-        "item_id": "kvfq_line",
-        "name": "Trout Line, With the Hook On",
-        "category": "quest",
-        "description": "It's been swallowed, and it's been thought better of.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_kvf_heron_plumes_it",
         "name": "Long White Plume",
@@ -17443,43 +17407,16 @@
         "description": "It's as long as you are, and it's got a curl at the end.",
         "chance": 0.75,
         "callboard": true
-      }
-    ],
-    "Kerbstone That Moved": [
+      },
       {
-        "item_id": "hglq_stone",
-        "name": "Turning Stone",
+        "item_id": "kvfq_line",
+        "name": "Trout Line, With the Hook On",
         "category": "quest",
-        "description": "It's black on one side, and it's white on the other. It's worn in the middle, just where you'd put a thumb.",
-        "chance": 0.75
-      }
-    ],
-    "Down Ram": [
-      {
-        "item_id": "hglq_fleece",
-        "name": "Fleece, the Long Sort",
-        "category": "quest",
-        "description": "There's a yard of it to every curl. It's stronger than it looks.",
-        "chance": 0.75
-      }
-    ],
-    "Barrow Badger": [
-      {
-        "item_id": "hglq_plate",
-        "name": "Dinner Plate, Dragged",
-        "category": "quest",
-        "description": "It's a good one. It's got a name painted on the rim, and it's been licked.",
+        "description": "It's been swallowed, and it's been thought better of.",
         "chance": 0.75
       }
     ],
     "Grass Adder": [
-      {
-        "item_id": "hglq_skin",
-        "name": "Shed Skin, Whole",
-        "category": "quest",
-        "description": "It's all in the one piece, down to the eyes. You'd think that somebody had stepped out of it to answer the door.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_hgl_adder_skins_it",
         "name": "Shed Adder Skin",
@@ -17488,16 +17425,16 @@
         "description": "It's green, and it's gold, and it's got a zigzag down the back.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "hglq_skin",
+        "name": "Shed Skin, Whole",
+        "category": "quest",
+        "description": "It's all in the one piece, down to the eyes. You'd think that somebody had stepped out of it to answer the door.",
+        "chance": 0.75
       }
     ],
     "Grave-Candle": [
-      {
-        "item_id": "hglq_light",
-        "name": "Light, in a Jar",
-        "category": "quest",
-        "description": "It's gone in without any fuss. It's sitting at the bottom, and it's looking at you.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_hgl_candle_ends_it",
         "name": "Cold Candle-End",
@@ -17506,41 +17443,12 @@
         "description": "It's gone out, and it's as cold as a stone, and it still throws a bit of light.",
         "chance": 0.75,
         "callboard": true
-      }
-    ],
-    "Stack-Spider": [
+      },
       {
-        "item_id": "stnq_birch",
-        "name": "Good Dry Birch",
+        "item_id": "hglq_light",
+        "name": "Light, in a Jar",
         "category": "quest",
-        "description": "It's as long as you are. It rings when you knock on it, and that's how you know that it's ready.",
-        "chance": 0.75
-      }
-    ],
-    "Walking Cinder": [
-      {
-        "item_id": "stnq_ember",
-        "name": "Ember That's Still Going",
-        "category": "quest",
-        "description": "It's sitting in the bottom of the bucket, and it's humming.",
-        "chance": 0.75
-      }
-    ],
-    "Log That Got Up": [
-      {
-        "item_id": "stnq_wedge",
-        "name": "Splitting Wedge",
-        "category": "quest",
-        "description": "It's been left in for so long that the wood's grown round it. It's got 'STIG'S, HANDS OFF' on the top.",
-        "chance": 0.75
-      }
-    ],
-    "Knot of Midden Rats": [
-      {
-        "item_id": "stnq_spoon",
-        "name": "Perfectly Good Spoon",
-        "category": "quest",
-        "description": "It's as big as a shovel. There's nothing the matter with it at all.",
+        "description": "It's gone in without any fuss. It's sitting at the bottom, and it's looking at you.",
         "chance": 0.75
       }
     ],
@@ -18154,61 +18062,16 @@
         "chance": 0.75
       }
     ],
-    "Rut Boar": [
-      {
-        "item_id": "vdmq_tusk",
-        "name": "Tusk With an Edge On",
-        "category": "quest",
-        "description": "It's as long as a scythe, and it's been sharpened on ninety years of cart tracks.",
-        "chance": 0.75
-      }
-    ],
-    "Long-Grass Ox": [
-      {
-        "item_id": "vdmq_seed",
-        "name": "Pocketful of Back-Seed",
-        "category": "quest",
-        "description": "There's a whole meadow growing on him. This is what fell out of it.",
-        "chance": 0.75
-      }
-    ],
-    "Polisher of the Reeve": [
-      {
-        "item_id": "vdmq_rag",
-        "name": "Polisher's Rag",
-        "category": "quest",
-        "description": "It's gone black. You turn it over, and there's a bit of a letter come off on it, back to front.",
-        "chance": 0.75
-      }
-    ],
-    "Race Otter": [
-      {
-        "item_id": "kvfq_tag",
-        "name": "Sack Tag, Chewed",
-        "category": "quest",
-        "description": "It's got a number on it, and a mill's mark, and a good many small tooth holes.",
-        "chance": 0.75
-      }
-    ],
-    "Slipped Cog": [
-      {
-        "item_id": "kvfq_peg",
-        "name": "Oak Tooth",
-        "category": "quest",
-        "description": "It's as long as your leg. It's got a place worn in it where it met the next one, every day, for sixty years.",
-        "chance": 0.75
-      }
-    ],
-    "Wheel-Pit Crab": [
-      {
-        "item_id": "kvfq_grease",
-        "name": "Lump of Wheel Grease",
-        "category": "quest",
-        "description": "The crab was very fond of it. It had been keeping it under one arm.",
-        "chance": 0.75
-      }
-    ],
     "Harvest Gull": [
+      {
+        "item_id": "cb_sot_clean_feather_it",
+        "name": "Long Gull Quill",
+        "category": "quest",
+        "icon_id": "cb_finger_bone",
+        "description": "It's as long as you are, and it's white right up to the tip.",
+        "chance": 0.75,
+        "callboard": true
+      },
       {
         "item_id": "sotq_tin",
         "name": "Tin of Lamp Light, Dented",
@@ -18222,18 +18085,18 @@
         "category": "quest",
         "description": "It smells of tar and, a little bit, of gull.",
         "chance": 0.75
-      },
-      {
-        "item_id": "cb_sot_clean_feather_it",
-        "name": "Long Gull Quill",
-        "category": "quest",
-        "icon_id": "cb_finger_bone",
-        "description": "It's as long as you are, and it's white right up to the tip.",
-        "chance": 0.75,
-        "callboard": true
       }
     ],
     "Hunting Hook": [
+      {
+        "item_id": "cb_sot_hook_ring_it",
+        "name": "Straight Iron Shank",
+        "category": "quest",
+        "icon_id": "cb_brass_fitting",
+        "description": "It's got a maker's mark on it, and there's not a speck of rust.",
+        "chance": 0.75,
+        "callboard": true
+      },
       {
         "item_id": "sotq_barb",
         "name": "Barb With a Name Cut in It",
@@ -18247,25 +18110,9 @@
         "category": "quest",
         "description": "It's the ring at the blunt end, where the rope goes.",
         "chance": 0.75
-      },
-      {
-        "item_id": "cb_sot_hook_ring_it",
-        "name": "Straight Iron Shank",
-        "category": "quest",
-        "icon_id": "cb_brass_fitting",
-        "description": "It's got a maker's mark on it, and there's not a speck of rust.",
-        "chance": 0.75,
-        "callboard": true
       }
     ],
     "Quay Reaver": [
-      {
-        "item_id": "sotq_peg",
-        "name": "Tenter Peg, Snapped",
-        "category": "quest",
-        "description": "It's as long as your leg. Something's bitten it through.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_sot_tenter_claw_it",
         "name": "Quay Reaver Pincer",
@@ -18274,9 +18121,25 @@
         "description": "It's blue on the outside, and it's shut tight.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "sotq_peg",
+        "name": "Tenter Peg, Snapped",
+        "category": "quest",
+        "description": "It's as long as your leg. Something's bitten it through.",
+        "chance": 0.75
       }
     ],
     "Cloudveil Jelly": [
+      {
+        "item_id": "cb_hja_jelly_water_it",
+        "name": "Flask of Bell-Water",
+        "category": "quest",
+        "icon_id": "cb_sealed_jar_pale",
+        "description": "It's so cold that the flask's got frost on it.",
+        "chance": 0.75,
+        "callboard": true
+      },
       {
         "item_id": "hjaq_veil",
         "name": "Yard of Cloudveil",
@@ -18290,25 +18153,9 @@
         "category": "quest",
         "description": "It's as thick as a quilt, and it's as cool as the other side of the pillow.",
         "chance": 0.75
-      },
-      {
-        "item_id": "cb_hja_jelly_water_it",
-        "name": "Flask of Bell-Water",
-        "category": "quest",
-        "icon_id": "cb_sealed_jar_pale",
-        "description": "It's so cold that the flask's got frost on it.",
-        "chance": 0.75,
-        "callboard": true
       }
     ],
     "Pearl Ray": [
-      {
-        "item_id": "hjaq_brush",
-        "name": "Boar-Bristle Grease Brush",
-        "category": "quest",
-        "description": "It's worn down on the one side, very even.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_hja_ray_barb_it",
         "name": "Pearl Ray Tail-Barb",
@@ -18317,16 +18164,16 @@
         "description": "It's white and it's as hard as a nail, and it bends without breaking.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "hjaq_brush",
+        "name": "Boar-Bristle Grease Brush",
+        "category": "quest",
+        "description": "It's worn down on the one side, very even.",
+        "chance": 0.75
       }
     ],
     "Loose Thunder": [
-      {
-        "item_id": "hjaq_jar",
-        "name": "Storm in a Cracked Jar",
-        "category": "quest",
-        "description": "It says that it only wants some air.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_hja_thunder_flake_it",
         "name": "Flake of Fresh Thunder",
@@ -18335,96 +18182,12 @@
         "description": "It's white, and it's heavy for its size, and it grumbles.",
         "chance": 0.75,
         "callboard": true
-      }
-    ],
-    "Lamplight Watchman": [
-      {
-        "item_id": "sotq_docket",
-        "name": "Watchman's Sealed Docket",
-        "category": "quest",
-        "description": "It's an order from the Harborlord. It says, 'If anybody asks, it's full.'",
-        "chance": 0.75
       },
       {
-        "item_id": "sotq_buttonhole",
-        "name": "Watchman's Buttonhole Rose",
+        "item_id": "hjaq_jar",
+        "name": "Storm in a Cracked Jar",
         "category": "quest",
-        "description": "It's pinned to a scrap of blue cloth, and it's leaning north.",
-        "chance": 0.75
-      },
-      {
-        "item_id": "sotq_whistle",
-        "name": "Watchman's Whistle",
-        "category": "quest",
-        "description": "It's silver, and it's been blown so much that the mouthpiece has worn thin.",
-        "chance": 0.75
-      }
-    ],
-    "Rosehorn Hare": [
-      {
-        "item_id": "sotq_fat",
-        "name": "Hare Tallow",
-        "category": "quest",
-        "description": "It's gray, and it smells, and it burns.",
-        "chance": 0.75
-      }
-    ],
-    "Renderer's Hound": [
-      {
-        "item_id": "sotq_cinder",
-        "name": "Cold Cinder",
-        "category": "quest",
-        "description": "It weighs about as much as a feather does.",
-        "chance": 0.75
-      }
-    ],
-    "Sky Lamprey": [
-      {
-        "item_id": "hjaq_tooth",
-        "name": "Ring of Lamprey Teeth",
-        "category": "quest",
-        "description": "They go all the way round. There's something still in them, and it glows.",
-        "chance": 0.75
-      },
-      {
-        "item_id": "hjaq_splinter",
-        "name": "Lamprey Splinter",
-        "category": "quest",
-        "description": "It broke off when it was pulled out. It's still trying to bite.",
-        "chance": 0.75
-      }
-    ],
-    "Red Cutter": [
-      {
-        "item_id": "hjaq_blade",
-        "name": "Flensing Blade, Blunted",
-        "category": "quest",
-        "description": "Somebody's done this on purpose, with a stone.",
-        "chance": 0.75
-      }
-    ],
-    "Chainguard": [
-      {
-        "item_id": "hjaq_key",
-        "name": "Winch Key",
-        "category": "quest",
-        "description": "It fits the great winches. There's a tag on it that says, 'TIGHTEN ONLY.'",
-        "chance": 0.75
-      },
-      {
-        "item_id": "hjaq_mallet",
-        "name": "Tent Mallet",
-        "category": "quest",
-        "description": "It's got 'TO WAKE HER' written along the handle, in pencil.",
-        "chance": 0.75
-      }
-    ],
-    "Lantern Mite": [
-      {
-        "item_id": "hjaq_finger",
-        "name": "Finger of Lit Reef",
-        "category": "quest",
-        "description": "It goes blue if you talk to it.",
+        "description": "It says that it only wants some air.",
         "chance": 0.75
       }
     ],
@@ -19788,6 +19551,13 @@
         "description": "They're about as long as your hand, and they're very sharp.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "vdmq_carrot",
+        "name": "Stolen Carrot Top",
+        "category": "quest",
+        "description": "It's been eaten down to the green. There are tooth marks, and they look sorry.",
+        "chance": 0.75
       }
     ],
     "Vid Wolf": [
@@ -19799,6 +19569,13 @@
         "description": "It's soft right down at the roots, and it's the color of dry grass.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "vdmq_thimble",
+        "name": "Very Small Boot",
+        "category": "quest",
+        "description": "It's about as big as your own. The wolf had been using it as a toy.",
+        "chance": 0.75
       }
     ],
     "Flour Moth": [
@@ -19810,6 +19587,13 @@
         "description": "It's as white as anything, and there's a puff of flour every time that you move it.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "kvfq_wing",
+        "name": "White Moth Wing",
+        "category": "quest",
+        "description": "It's as tough as sailcloth. You tap it, and it says *dum*.",
+        "chance": 0.75
       }
     ],
     "Snow Lynx": [
@@ -19821,6 +19605,13 @@
         "description": "It's white and gray, and your hand goes right in up to the wrist.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "bskq_fluff",
+        "name": "Tuft of Lynx-Down",
+        "category": "quest",
+        "description": "It weighs nothing at all, and your hand's gone warm.",
+        "chance": 0.75
       }
     ],
     "Three O'Clock Wolf": [
@@ -19843,6 +19634,13 @@
         "description": "You can hardly tell that you've got hold of it.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "hglq_pin",
+        "name": "Hinge Pin, Nested In",
+        "category": "quest",
+        "description": "It's as long as your arm. It's got down stuck to the grease.",
+        "chance": 0.75
       }
     ],
     "Bough Ape": [
@@ -19911,6 +19709,330 @@
         "callboard": true
       }
     ],
+    "Rut Boar": [
+      {
+        "item_id": "vdmq_tusk",
+        "name": "Tusk With an Edge On",
+        "category": "quest",
+        "description": "It's as long as a scythe, and it's been sharpened on ninety years of cart tracks.",
+        "chance": 0.75
+      }
+    ],
+    "Long-Grass Ox": [
+      {
+        "item_id": "vdmq_seed",
+        "name": "Pocketful of Back-Seed",
+        "category": "quest",
+        "description": "There's a whole meadow growing on him. This is what fell out of it.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "vdmq_hair",
+        "name": "Hank of Ox-Beard",
+        "category": "quest",
+        "description": "It's as strong as a hawser, and it smells of clover.",
+        "chance": 0.75
+      }
+    ],
+    "Polisher of the Reeve": [
+      {
+        "item_id": "vdmq_rag",
+        "name": "Polisher's Rag",
+        "category": "quest",
+        "description": "It's gone black. You turn it over, and there's a bit of a letter come off on it, back to front.",
+        "chance": 0.75
+      }
+    ],
+    "Shade-Warden": [
+      {
+        "item_id": "vdmq_parasol",
+        "name": "Confiscated Parasol",
+        "category": "quest",
+        "description": "It's got a fringe on. Somebody's tied a label to it. 'UNAUTHORIZED DARKNESS.'",
+        "chance": 0.75
+      }
+    ],
+    "Noon-Struck Stone": [
+      {
+        "item_id": "vdmq_knee",
+        "name": "Piece of His Knee",
+        "category": "quest",
+        "description": "It's still warm on the one side. There's a chisel mark on the other.",
+        "chance": 0.75
+      }
+    ],
+    "Field Raven": [
+      {
+        "item_id": "snvq_bolt",
+        "name": "Zeppelin Bolt, Pecked",
+        "category": "quest",
+        "description": "It's been in a nest. Somebody's polished it.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "snvq_hatband",
+        "name": "Bit of Tom's Hat",
+        "category": "quest",
+        "description": "It's good black felt. It's been slept in.",
+        "chance": 0.75
+      }
+    ],
+    "Red Stalk": [
+      {
+        "item_id": "snvq_ear",
+        "name": "Red Ear",
+        "category": "quest",
+        "description": "You lay it down any way you like, and when you look again it's pointing north.",
+        "chance": 0.75
+      }
+    ],
+    "Barley Mouse": [
+      {
+        "item_id": "snvq_plain",
+        "name": "Plain Old Barleycorn",
+        "category": "quest",
+        "description": "It's no bigger than your thumb. It's been at the bottom of a nest, wrapped up in a leaf.",
+        "chance": 0.75
+      }
+    ],
+    "Cabbage Grub": [
+      {
+        "item_id": "snvq_silk",
+        "name": "Grub-Silk String",
+        "category": "quest",
+        "description": "You pluck it, and it's an A.",
+        "chance": 0.75
+      }
+    ],
+    "Hedge Boar": [
+      {
+        "item_id": "snvq_bacon",
+        "name": "Side of Hedge Bacon",
+        "category": "quest",
+        "description": "It's got crackling on it like a slate roof.",
+        "chance": 0.75
+      }
+    ],
+    "Race Otter": [
+      {
+        "item_id": "kvfq_tag",
+        "name": "Sack Tag, Chewed",
+        "category": "quest",
+        "description": "It's got a number on it, and a mill's mark, and a good many small tooth holes.",
+        "chance": 0.75
+      }
+    ],
+    "Slipped Cog": [
+      {
+        "item_id": "kvfq_peg",
+        "name": "Oak Tooth",
+        "category": "quest",
+        "description": "It's as long as your leg. It's got a place worn in it where it met the next one, every day, for sixty years.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "kvfq_leg",
+        "name": "Turned Oak Spoke",
+        "category": "quest",
+        "description": "It'd make a table leg. It's been going round for long enough to want to stand still.",
+        "chance": 0.75
+      }
+    ],
+    "Wheel-Pit Crab": [
+      {
+        "item_id": "kvfq_grease",
+        "name": "Lump of Wheel Grease",
+        "category": "quest",
+        "description": "The crab was very fond of it. It had been keeping it under one arm.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "kvfq_slate",
+        "name": "Flat Back of a Crab",
+        "category": "quest",
+        "description": "It's as smooth as a school slate. The crab's got another one under it.",
+        "chance": 0.75
+      }
+    ],
+    "Loose Water": [
+      {
+        "item_id": "kvfq_cold",
+        "name": "Skin of Cold Water",
+        "category": "quest",
+        "description": "It's off the snow. It hurts your teeth to hold it.",
+        "chance": 0.75
+      }
+    ],
+    "Wick-Moth": [
+      {
+        "item_id": "bskq_wick",
+        "name": "Wick With Teeth Marks",
+        "category": "quest",
+        "description": "The moth had it rolled up very carefully. You think it was only trying to take it home.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "bskq_dust",
+        "name": "Pinch of Moth-Shine",
+        "category": "quest",
+        "description": "It comes off on your fingers, and you can read by them.",
+        "chance": 0.75
+      }
+    ],
+    "Somebody Still Looking": [
+      {
+        "item_id": "bskq_button",
+        "name": "Coat Button, Frosted Over",
+        "category": "quest",
+        "description": "It comes off in your hand. There's a bit of thread on it, and you can see that somebody'd sewn it on with love.",
+        "chance": 0.75
+      }
+    ],
+    "Snow Ape": [
+      {
+        "item_id": "bskq_bowl",
+        "name": "Borrowed Soup Bowl",
+        "category": "quest",
+        "description": "It's been worn as a hat. It's got a chin strap.",
+        "chance": 0.75
+      }
+    ],
+    "Birch Elk": [
+      {
+        "item_id": "bskq_tine",
+        "name": "Shed Antler Tine",
+        "category": "quest",
+        "description": "It's hollow, near enough. You blow across the end, and something a long way off looks up.",
+        "chance": 0.75
+      }
+    ],
+    "Rider at the Back": [
+      {
+        "item_id": "bskq_dropped",
+        "name": "Something Somebody Dropped",
+        "category": "quest",
+        "description": "It's been carried very carefully, for a long time, by somebody who meant to give it back.",
+        "chance": 0.75
+      }
+    ],
+    "Lamplight Watchman": [
+      {
+        "item_id": "sotq_docket",
+        "name": "Watchman's Sealed Docket",
+        "category": "quest",
+        "description": "It's an order from the Harborlord. It says, 'If anybody asks, it's full.'",
+        "chance": 0.75
+      },
+      {
+        "item_id": "sotq_buttonhole",
+        "name": "Watchman's Buttonhole Rose",
+        "category": "quest",
+        "description": "It's pinned to a scrap of blue cloth, and it's leaning north.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "sotq_whistle",
+        "name": "Watchman's Whistle",
+        "category": "quest",
+        "description": "It's silver, and it's been blown so much that the mouthpiece has worn thin.",
+        "chance": 0.75
+      }
+    ],
+    "Rosehorn Hare": [
+      {
+        "item_id": "sotq_fat",
+        "name": "Hare Tallow",
+        "category": "quest",
+        "description": "It's gray, and it smells, and it burns.",
+        "chance": 0.75
+      }
+    ],
+    "Renderer's Hound": [
+      {
+        "item_id": "sotq_cinder",
+        "name": "Cold Cinder",
+        "category": "quest",
+        "description": "It weighs about as much as a feather does.",
+        "chance": 0.75
+      }
+    ],
+    "Sky Lamprey": [
+      {
+        "item_id": "hjaq_tooth",
+        "name": "Ring of Lamprey Teeth",
+        "category": "quest",
+        "description": "They go all the way round. There's something still in them, and it glows.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "hjaq_splinter",
+        "name": "Lamprey Splinter",
+        "category": "quest",
+        "description": "It broke off when it was pulled out. It's still trying to bite.",
+        "chance": 0.75
+      }
+    ],
+    "Red Cutter": [
+      {
+        "item_id": "hjaq_blade",
+        "name": "Flensing Blade, Blunted",
+        "category": "quest",
+        "description": "Somebody's done this on purpose, with a stone.",
+        "chance": 0.75
+      }
+    ],
+    "Chainguard": [
+      {
+        "item_id": "hjaq_key",
+        "name": "Winch Key",
+        "category": "quest",
+        "description": "It fits the great winches. There's a tag on it that says, 'TIGHTEN ONLY.'",
+        "chance": 0.75
+      },
+      {
+        "item_id": "hjaq_mallet",
+        "name": "Tent Mallet",
+        "category": "quest",
+        "description": "It's got 'TO WAKE HER' written along the handle, in pencil.",
+        "chance": 0.75
+      }
+    ],
+    "Lantern Mite": [
+      {
+        "item_id": "hjaq_finger",
+        "name": "Finger of Lit Reef",
+        "category": "quest",
+        "description": "It goes blue if you talk to it.",
+        "chance": 0.75
+      }
+    ],
+    "Rower Who Got Up": [
+      {
+        "item_id": "skvq_rivet",
+        "name": "Rivet Off a Keel",
+        "category": "quest",
+        "description": "It's as long as your forearm, and it's stamped with a straight line. It's so cold that it's furry.",
+        "chance": 0.75
+      }
+    ],
+    "Skar Eagle": [
+      {
+        "item_id": "skvq_feather",
+        "name": "Tail Feather, Good Length",
+        "category": "quest",
+        "description": "You could use it as a paddle. You've got to carry it over your shoulder.",
+        "chance": 0.75
+      }
+    ],
+    "Bailer Who Got Up": [
+      {
+        "item_id": "skvq_bucket",
+        "name": "Bailer's Bucket",
+        "category": "quest",
+        "description": "You could sit in it, and have room for your knees. It's bone dry.",
+        "chance": 0.75
+      }
+    ],
     "Court Herald": [
       {
         "item_id": "konq_number",
@@ -19968,30 +20090,143 @@
         "chance": 0.75
       }
     ],
-    "Rower Who Got Up": [
+    "Kerbstone That Moved": [
       {
-        "item_id": "skvq_rivet",
-        "name": "Rivet Off a Keel",
+        "item_id": "hglq_stone",
+        "name": "Turning Stone",
         "category": "quest",
-        "description": "It's as long as your forearm, and it's stamped with a straight line. It's so cold that it's furry.",
+        "description": "It's black on one side, and it's white on the other. It's worn in the middle, just where you'd put a thumb.",
         "chance": 0.75
       }
     ],
-    "Skar Eagle": [
+    "Down Ram": [
       {
-        "item_id": "skvq_feather",
-        "name": "Tail Feather, Good Length",
+        "item_id": "hglq_fleece",
+        "name": "Fleece, the Long Sort",
         "category": "quest",
-        "description": "You could use it as a paddle. You've got to carry it over your shoulder.",
+        "description": "There's a yard of it to every curl. It's stronger than it looks.",
         "chance": 0.75
       }
     ],
-    "Bailer Who Got Up": [
+    "Barrow Badger": [
       {
-        "item_id": "skvq_bucket",
-        "name": "Bailer's Bucket",
+        "item_id": "hglq_plate",
+        "name": "Dinner Plate, Dragged",
         "category": "quest",
-        "description": "You could sit in it, and have room for your knees. It's bone dry.",
+        "description": "It's a good one. It's got a name painted on the rim, and it's been licked.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "hglq_leg",
+        "name": "Gnawed Chair Leg",
+        "category": "quest",
+        "description": "It's been whittled to a point. You think that he's been making himself a toothpick.",
+        "chance": 0.75
+      }
+    ],
+    "Thane Out of Bed": [
+      {
+        "item_id": "hglq_slate",
+        "name": "Roof Slate, Used as a Shield",
+        "category": "quest",
+        "description": "There's a big flat hand-print on the one side, and moss on the other.",
+        "chance": 0.75
+      }
+    ],
+    "Coffin Bat": [
+      {
+        "item_id": "hglq_knot",
+        "name": "Old Rope's End",
+        "category": "quest",
+        "description": "The bat had made a very good bed out of it.",
+        "chance": 0.75
+      }
+    ],
+    "Stack-Spider": [
+      {
+        "item_id": "stnq_birch",
+        "name": "Good Dry Birch",
+        "category": "quest",
+        "description": "It's as long as you are. It rings when you knock on it, and that's how you know that it's ready.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "stnq_line",
+        "name": "Hank of Spider-Line",
+        "category": "quest",
+        "description": "You could moor a ship with it. It's a bit sticky at the one end.",
+        "chance": 0.75
+      }
+    ],
+    "Walking Cinder": [
+      {
+        "item_id": "stnq_ember",
+        "name": "Ember That's Still Going",
+        "category": "quest",
+        "description": "It's sitting in the bottom of the bucket, and it's humming.",
+        "chance": 0.75
+      }
+    ],
+    "Log That Got Up": [
+      {
+        "item_id": "stnq_wedge",
+        "name": "Splitting Wedge",
+        "category": "quest",
+        "description": "It's been left in for so long that the wood's grown round it. It's got 'STIG'S, HANDS OFF' on the top.",
+        "chance": 0.75
+      }
+    ],
+    "Knot of Midden Rats": [
+      {
+        "item_id": "stnq_spoon",
+        "name": "Perfectly Good Spoon",
+        "category": "quest",
+        "description": "It's as big as a shovel. There's nothing the matter with it at all.",
+        "chance": 0.75
+      }
+    ],
+    "Midden Gull": [
+      {
+        "item_id": "stnq_egg",
+        "name": "Gull's Egg",
+        "category": "quest",
+        "description": "It's as big as a barrel. You can hear somebody in there complaining.",
+        "chance": 0.75
+      }
+    ],
+    "Clinker Boar": [
+      {
+        "item_id": "stnq_grit",
+        "name": "Lump of Clinker",
+        "category": "quest",
+        "description": "It's black glass, and it'd take the skin off a door.",
+        "chance": 0.75
+      }
+    ],
+    "Snow Moth": [
+      {
+        "item_id": "stnq_bell",
+        "name": "Sledge Bell, Swallowed",
+        "category": "quest",
+        "description": "The moth had been ringing for a week. It was very embarrassed about it.",
+        "chance": 0.75
+      }
+    ],
+    "Under-Board Rat": [
+      {
+        "item_id": "stnq_token",
+        "name": "Cloakroom Token",
+        "category": "quest",
+        "description": "It's bone. It's got a number on it, and a very small picture of a hat.",
+        "chance": 0.75
+      }
+    ],
+    "Soot Swift": [
+      {
+        "item_id": "stnq_soot",
+        "name": "Cake of Hundred-Year Soot",
+        "category": "quest",
+        "description": "It's as black as the inside of a boot, and it's as fine as flour.",
         "chance": 0.75
       }
     ]

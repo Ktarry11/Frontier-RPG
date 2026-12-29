@@ -158,7 +158,7 @@ class QuestPage(Leaves):
         level = party_average_level(self.state_manager.get_party(), fallback=self.state_manager.player.level)
         out = []
         xp = quest.get_scaled_exp_reward(level) if quest.reward_exp else 0
-        if xp:
+        if xp and any(getattr(m, "level", 0) < 60 for m in self.state_manager.get_party().members + self.state_manager.get_party().bench):   # nobody at 60 has any use for it
             out.append(f"{xp} experience")
         if quest.reward_gold:
             out.append(coins(quest.reward_gold))
