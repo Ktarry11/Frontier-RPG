@@ -127,8 +127,7 @@ Kept up to date in the same commit as the work. "Built" means that its checks pa
 | Hjarteslag, with the Drumhold, Behind the Gills and the First Hook | Built (28 Dec): 35 quests, its callboard, and its mythic wing, the Pipe Loft | `docs/hjarteslag_brief.md` |
 | Kongsfall, with the Long Audience, Under the Gold and the Cave With No Rock in It | Built (28 Dec): 35 quests, its callboard, and its mythic wing, Number Three. The raid isn't | `docs/kongsfall_brief.md` |
 | How hard the dungeons are | Built (28 Dec). They're fitted to the gear that you'd be wearing there, normal and heroic, and a boss's mechanics grow with it, so somebody who ignores them loses about four in ten on normal and half on heroic. The open country hasn't been looked at in the same way yet | `tools/fit_expansion.py`, "expansion" in `data/balance/monster_difficulty.json` |
-| 35 quests in the other fifteen countries and the capital, with a king's stone in each country | Skarhavn's done. Fourteen countries and the capital to go | |
-| A king's stone in every other country (four are in: Sotviken's, Hjarteslag's, Kongsfall's and Skarhavn's) | Not started | |
+| About 35 quests in all eighteen countries and the capital, a king's stone in every country, and rewards worth the trip | Built (29 Dec): 634 quests | `tools/expansion_rewards.py`, and below |
 | The three doors from the outside | All in, and locked (27 Dec) | the lock, above |
 | A cutscene for each door (Kyle: "I want cutscenes for each") | Built (27 Dec), with Kyle's twelve paintings, and a keepsake for each that plays it again | `docs/thunvald_cutscene_prompts.md` |
 | Callboards: one in every town, 255 notices, eighteen heroic dailies | Built (28 Dec) | `tools/callboard_zones_n.py` to `_r.py` |
