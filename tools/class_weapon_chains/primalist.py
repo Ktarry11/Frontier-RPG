@@ -7,7 +7,7 @@ START = {"item_id": "clwq_warm_pebble", "name": "Warm Pebble", "icon": "cb_gray_
          "description": "It's as warm as an egg. If you put it down facing south, it's facing east when you look again."}
 PEOPLE = [
     who("hania", "Hania Stonecount", TN, 26, 66, "tauren", "female", "tauren/tauren_w5", "Mind where you put your feet. She's asleep, and she's about forty feet long."),
-    who("fettle", "Dobbin Fettle", SC, 144, 50, "goblin", "male", "goblin/goblin_11", "I used to blow things up for a living. I grow marrows now, and I'd thank you not to laugh."),
+    who("fettle", "Dobbin Fettle", SC, 144, 50, "goblin", "male", "goblin/goblin_12", "I used to blow things up for a living. I grow marrows now, and I'd thank you not to laugh."),
 ]
 FORMS = [
     form("fault_line", "Geomancy", "Terrakhan, the Fault Line", "main_hand", "mace_1h", "caster", ("gear_epic_mace_1h_3", .07, 1.1, 1.0), {"strength": 28, "intellect": 36, "stamina": 20}, {"spell_power": 88, "crit_chance_spell": 22},
@@ -74,6 +74,6 @@ FIGHTS = [
     dict(id="clw_overburden", zone=TN, at=(18, 122), radius=6, level=60, trial="shell", school="nature", where="the Anvil", tune={"health": 2.5, "damage": 5.0}, waves=[["Overburden"]],
          intro="It comes over the edge of the Anvil like a landslide that's changed its mind. There are eleven faces in it, and they're all looking past you, at a small hill with its back to the mesas.",
          won="It stops, and it leans, and it all goes quietly downhill. When the dust clears there's a ring of stones around the little hill, and she's put her head down on the nearest.",
-         trial_words={"title": "The heap", "shell_name": "Tons of Loose Rock", "soft_name": "What They Left In", "cracks": "One whole side of it slips away, and there's something soft and red in the middle! Hit it now, everybody!", "burst": "It comes down on top of everybody like a cartload of bricks!",
+         trial_words={"title": "The heap", "shell_name": "Loose Rock", "soft_name": "What They Left In", "cracks": "One whole side of it slips away, and there's something soft and red in the middle! Hit it now, everybody!", "burst": "It comes down on top of everybody like a cartload of bricks!",
                       "shut": "The rocks roll back uphill, and the red's covered over."}),
 ]

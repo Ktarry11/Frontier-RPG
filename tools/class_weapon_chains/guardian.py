@@ -72,7 +72,7 @@ CREATURES = {
 }
 TUNE = {"The Undermost": (2.0, 2.2)}
 FIGHTS = [
-    dict(id="clw_emptied_stair", zone=FF, at=(55, 148), radius=6, level=60, trial="gate", where="the Emptied Stair", tune={"health": 2.5, "damage": 5.6}, help="Bastivar's Drum",
+    dict(id="clw_emptied_stair", zone=FF, at=(55, 148), radius=6, level=60, trial="gate", where="the Emptied Stair", tune={"health": 3.0, "damage": 7.5}, help="Bastivar's Drum",
          waves=[["Stair-Shover", "Stair-Gnawer", "Stair-Shover"]], comes=["Stair-Gnawer", "Stair-Shover", "Stair-Shover"], champions=["Undermost Knuckle", "Undermost Tooth"], boss="The Undermost",
          intro="Behind you an old man in a green scarf puts his shoulder to a cellar door, and he shuts his eyes. Under your feet something knocks four times. All the lamps on the stair go out but one.",
          won="It goes back down the stair in pieces, and the last piece knocks once, not very hard. \"Can I turn around now?\" asks the old man.",

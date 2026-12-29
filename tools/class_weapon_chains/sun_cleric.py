@@ -6,7 +6,7 @@ ES, SI, HE, SCR, SM = "The Sunward Crown", "The White Expanse", "Hinterlands Eas
 START = {"item_id": "clwq_sundial_hand", "name": "Hand Off a Sundial", "icon": "cb_brass_fitting",
          "description": "It's got a shadow. You're holding it in the dark, and it's got a shadow, and it's pointing at a quarter to six."}
 PEOPLE = [
-    who("bellamy", "Bellamy Ott", SCR, 98, 46, "human", "male", "human/male/earth_m18", "Good morning to you! It isn't, but you've got to start as you mean to go on."),
+    who("bellamy", "Bellamy Ott", SCR, 98, 46, "human", "male", "human/male/earth_m2", "Good morning to you! It isn't, but you've got to start as you mean to go on."),
     who("aurenne", "Dawnkeeper Aurenne", ES, 112, 32, "aetherian", "female", "aetherian/aetherian_w6", "We count them in, up here. I've got every sunrise that there ever was, except for one."),
 ]
 FORMS = [
@@ -79,7 +79,7 @@ FIGHTS = [
          intro="Bellamy Ott puts his stool down in the middle of the field, and he pats the dark as if it was a cow, and he asks it where he'd got to. All around the edge of the field, something's taken hold of the gate.",
          won="It lifts at last. It goes up like a blanket off a bed, and there's a line of pink along the bottom of it, and all the birds in Silverpine go off at once. Bellamy's still talking. He hasn't noticed yet.",
          trial_words={"title": "Till a quarter to six", "asleep": "Telling It About the Dog", "lost": "Bellamy Ott stops in the middle of a sentence, and he doesn't start again.",
-                      "hours": ["It's two o'clock. He's on to his schooldays, and there are more of them at the gate.", "It's three o'clock. There's a gray light, and it goes out again, as if somebody'd shut a door on it.", "It's four in the morning, and all of them stand back. Something's come that looks just like the ceiling does when you can't sleep."],
+                      "hours": ["He's on to his schooldays by midnight, and there are more of them at the gate.", "It's two o'clock. There's a gray light, and it goes out again, as if somebody'd shut a door on it.", "It's four in the morning, and all of them stand back. Something's come that looks just like the ceiling does when you can't sleep."],
                       "boss_says": "\"What's the use of going on about it?\" say the Small Hours. \"It isn't going to be morning.\"",
                       "breath": "A Long Tired Sigh", "drawn": "It sighs, and Bellamy forgets what he was going to say.", "stopped": "It can't get its breath! \"As I was saying,\" says Bellamy Ott."}),
 ]

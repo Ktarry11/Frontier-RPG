@@ -6,7 +6,7 @@ TA, BN, HW = "Northern Tanaris", "Badlands North", "The High Wilderness"
 START = {"item_id": "clwq_letter_from_you", "name": "Letter in Your Own Handwriting", "icon": "qi_letter",
          "description": "You haven't written it yet. It says that you mustn't let her finish the clock, and that it's sorry about the knee."}
 PEOPLE = [
-    who("wilhelmina", "Wilhelmina Oake", BN, 104, 90, "human", "female", "human/female/earth_w17", "You're awfully early. No, sorry, I'm late. It's one of the two."),
+    who("wilhelmina", "Wilhelmina Oake", BN, 104, 90, "human", "female", "human/female/earth_w16", "You're awfully early. No, sorry, I'm late. It's one of the two."),
     who("future", "Somebody You Know", TA, 146, 62, "human", "male", "human/male/earth_m21", "I'm not going to tell you my name. You'd only be upset."),
 ]
 FORMS = [

@@ -7,7 +7,7 @@ START = {"item_id": "clwq_bitten_contract", "name": "Contract With a Bite Out of
          "description": "It's written on skin, and it's in very good order, apart from the place where the name should be. That's been bitten off."}
 PEOPLE = [
     who("harrow", "Notary Harrowgate", UC, 90, 82, "undead", "male", "forsaken/forsaken_m17", "Have you got an appointment? No, nobody ever has. Sit down, and don't touch the seal."),
-    who("vessik", "Vessik", DS, 64, 131, "goblin", "male", "goblin/goblin_15", "I know what you're thinking. I'm not an imp. I'm just short, and I've been set on fire."),
+    who("vessik", "Vessik", DS, 64, 131, "goblin", "male", "goblin/goblin_10", "I know what you're thinking. I'm not an imp. I'm just short, and I've been set on fire."),
 ]
 FORMS = [
     form("withering_word", "Affliction", "Zhul'gorath, the Withering Word", "main_hand", "staff", "caster", ("gear_epic_staff_2", .8, 1.2, .9), {"intellect": 98, "stamina": 50}, {"spell_power": 254, "haste": 30, "hit_rating": 20},

@@ -6,7 +6,7 @@ WPS, SPN, DWW, DKN, EPW = "Western Plaguelands South", "Silverpine North", "Dead
 START = {"item_id": "clwq_black_whetstone", "name": "Black Whetstone", "icon": "cb_gray_stone",
          "description": "There's a groove worn right down the middle. Something's been sharpened on it a very great many times, and then not for years."}
 PEOPLE = [
-    who("maudlin", "Sexton Perpetua Gill", WPS, 92, 122, "human", "female", "human/female/earth_w20", "Tell me who you've come to see, and I'll show you the row."),
+    who("maudlin", "Sexton Perpetua Gill", WPS, 92, 122, "human", "female", "human/female/earth_w13", "Tell me who you've come to see, and I'll show you the row."),
     who("late_husband", "Edwin Farrow", DKN, 44, 58, "undead", "male", "forsaken/forsaken_m9", "I'm waiting for my wife. She's a bit late."),
 ]
 FORMS = [

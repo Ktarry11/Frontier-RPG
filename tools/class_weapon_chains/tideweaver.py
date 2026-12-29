@@ -6,7 +6,7 @@ WR, PL, SF, BC, SS = "Where Theramore Was", "The Pearl Lagoon", "The Shimmering 
 START = {"item_id": "clwq_harbor_letter", "name": "Letter Written in Salt", "icon": "cb_brine",
          "description": "It was left on the mud, in a very old hand. \"I've gone to look for her,\" it says. \"Don't wait up.\""}
 PEOPLE = [
-    who("marrable", "Harbormaster Josiah Marrable", BC, 96, 192, "human", "male", "human/male/earth_m22", "There's no berth. There's no water. You can park on the mud, if you like."),
+    who("marrable", "Harbormaster Josiah Marrable", BC, 96, 192, "human", "male", "human/male/earth_m7", "There's no berth. There's no water. You can park on the mud, if you like."),
     who("nalo", "Nalo of the Long Pole", PL, 72, 52, "oaren", "female", "oaren/oaren_w7", "Get your head down, friend. There's a big one going over, and she's looking for something."),
 ]
 FORMS = [

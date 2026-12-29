@@ -7,7 +7,7 @@ START = {"item_id": "clwq_listening_shell", "name": "Black Shell", "icon": "cb_p
          "description": "If you hold it to your ear you can hear the Voice. If you hold it to the other ear, there's somebody else in there, whispering that you shouldn't listen."}
 PEOPLE = [
     who("ombeline", "Deacon Ombeline", DW, 100, 70, "human", "female", "human/female/earth_w17", "Hush a moment. Did you hear one, or did you hear two?"),
-    who("thaddeck", "Old Thaddeck", SD, 98, 66, "dwarf", "male", "dwarf/dwarf_11", "I used to preach. Then I started to listen to what I was saying."),
+    who("thaddeck", "Old Thaddeck", SD, 98, 66, "dwarf", "male", "dwarf/dwarf_3", "I used to preach. Then I started to listen to what I was saying."),
 ]
 FORMS = [
     form("ruinous_whisper", "Corruption", "Xul'aroth, the Ruinous Whisper", "main_hand", "mace_1h", "caster", ("gear_epic_mace_1h_3", .8, 1.2, .95), {"strength": 24, "intellect": 40, "stamina": 20}, {"spell_power": 90, "crit_chance_spell": 18},

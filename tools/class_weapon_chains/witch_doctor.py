@@ -71,6 +71,6 @@ FIGHTS = [
     dict(id="clw_volzerak", zone=BD, at=(106, 78), radius=6, level=60, trial="wards", where="Angor Fortress", tune={"health": 2.2, "damage": 4.6}, waves=[["Vol'zerak, Wearing Everybody"]], keepers=["Small Loa, Face On Wrong"] * 3,
          intro="The mask's as big as a door, and it's very hard to look at anything else. \"There's one left,\" it says, in about a thousand voices. The rattle in your hand sits up straight. \"I know every one of those,\" says Jin'thala. \"That's Omi, on the end.\"",
          won="The mask comes down on its face with a bang. Behind it there's a man in his socks. And then the air's full of warm small somethings, all of them talking, and one of them goes past your ear smelling of rain.",
-         trial_words={"title": "Faces on wrong", "ward_name": "A Coat Made of Prayers", "open_name": "Just a Man", "open_title": "Vol'zerak", "back": "He jams the mask back down on {who}!", "open": "All of the masks are off, and there's only a man in there! Now, while he's cold!",
+         trial_words={"title": "Faces on wrong", "ward_name": "Prayer Coat", "open_name": "Just a Man", "open_title": "Vol'zerak", "back": "He jams the mask back down on {who}!", "open": "All of the masks are off, and there's only a man in there! Now, while he's cold!",
                       "again": "He reaches into his coat, and he pulls out three more by the scruff of the neck."}),
 ]

@@ -7,7 +7,7 @@ START = {"item_id": "clwq_undelivered_letter", "name": "Letter, Very Late", "ico
          "description": "It's been carried a long way by somebody who kept it dry. The address has worn off, all but the word \"West.\""}
 PEOPLE = [
     who("arrowood", "Postmistress Ilse Arrowood", HW, 34, 128, "human", "female", "human/female/earth_w11", "We've been closed for thirty years. What've you got?"),
-    who("mattern", "Old Joss Mattern", AW, 62, 100, "human", "male", "human/male/earth_m24", "I'm not deaf. I heard you coming two hours ago. You walk like a cow."),
+    who("mattern", "Old Joss Mattern", AW, 62, 100, "human", "male", "human/male/earth_m14", "I'm not deaf. I heard you coming two hours ago. You walk like a cow."),
 ]
 FORMS = [
     form("far_shot", "Archery", "Sylvarris, the Far Shot", "ranged", "bow", "ranged_dps", ("gear_epic_bow_1", .4, 1.1, 1.1), {"agility": 50, "stamina": 14}, {"crit_chance_physical": 30, "hit_rating": 14},
@@ -69,7 +69,7 @@ CREATURES = {
 }
 TUNE = {"The Dead Letter": (2.1, 3.0)}
 FIGHTS = [
-    dict(id="clw_dead_letter", zone=DWE, at=(50, 44), radius=6, level=60, trial="hunt", waves=[["The Dead Letter"]], where="the Broken Bridge", tune={"health": 3, "damage": 6}, torn=["Unopened Bill", "Unsent Apology"],
+    dict(id="clw_dead_letter", zone=DWE, at=(50, 44), radius=6, level=60, trial="hunt", waves=[["The Dead Letter"]], where="the Broken Bridge", tune={"health": 3.4, "damage": 9}, torn=["Unopened Bill", "Unsent Apology"],
          intro="There's a woman with gray hair sitting against the rail with a mailbag in her arms. Around her the air's white. It isn't snowing. It's envelopes, thousands and thousands of them, and they've got a sort of a face.",
          won="The wind drops, and they all come down at once, very slowly, and they lie on the bridge like a fall of snow. One of them's landed on your boot. It's addressed in crayon.",
          trial_words={"title": "The Dead Letter's this many lengths off", "here": "On you", "bite": "It goes through everybody like a gale, and there's blood on the envelopes! It'll have to turn around!",

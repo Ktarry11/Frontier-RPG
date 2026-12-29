@@ -6,7 +6,7 @@ AW, WH, NC, EPW, WPS = "Arathi West", "Western Hillsbrad", "The Crownlands", "Ea
 START = {"item_id": "clwq_stone_finger", "name": "Stone Finger", "icon": "cb_cured_bone",
          "description": "It's off a statue. It's broken clean at the second joint, and there's dried blood inside."}
 PEOPLE = [
-    who("dame_ysolt", "Dame Ysolt Verrane", AW, 68, 98, "human", "female", "human/female/earth_w7", "I look after the statues. They're no trouble. It's the pigeons."),
+    who("dame_ysolt", "Dame Ysolt Verrane", AW, 78, 102, "human", "female", "human/female/earth_w5", "I look after the statues. They're no trouble. It's the pigeons."),
     who("old_auremond", "Ned Millward", WH, 78, 26, "undead", "male", "forsaken/forsaken_m14", "I keep sheep. I've always kept sheep. I don't know anything about any oath."),
 ]
 FORMS = [

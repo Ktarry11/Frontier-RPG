@@ -6,7 +6,7 @@ ST, TH, UB, DWE, EH = "The Stormbelt", "The Thunderhead", "The Upper Boughs", "D
 START = {"item_id": "clwq_storm_collar", "name": "Collar, Slightly Singed", "icon": "cb_hide_russet",
          "description": "There's a bell on it, and a brass tag that says PUDDLE. It gives you a shock when you read it."}
 PEOPLE = [
-    who("mrs_abernathy", "Winifred Abernathy", EH, 104, 108, "human", "female", "human/female/earth_w23", "Wipe your feet, dear. Have you seen a cat? He's gray, and about four miles across."),
+    who("mrs_abernathy", "Winifred Abernathy", EH, 104, 108, "human", "female", "human/female/earth_w14", "Wipe your feet, dear. Have you seen a cat? He's gray, and about four miles across."),
     who("corrin_vale", "Stormwarden Corrin Hale", ST, 74, 88, "aetherian", "male", "aetherian/aetherian_m4", "Hold on to the rail. No, the other rail. That one's gone."),
 ]
 FORMS = [

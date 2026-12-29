@@ -219,6 +219,7 @@ def problems():
         for f in m.FIGHTS:
             need |= {n for w in f["waves"] for n in w} | {n for w in f.get("comes") or [] for n in ([w] if isinstance(w, str) else w)} | set(f.get("champions") or ()) | set(f.get("torn") or ())
             need |= {f["boss"]} if f.get("boss") else set()
+        bad += [f"{m.ID}: {p['npc_id']} is somebody else's id too" for p in m.PEOPLE if sum(q["npc_id"] == p["npc_id"] for o in chains() for q in o.PEOPLE) > 1]
         bad += [f"{m.ID}: there's no creature called {n}" for n in need if n not in cre and n not in own]
         for n, b in m.CREATURES.items():
             bad += [f"{n}: {a} is another creature's" for a in (*b[6], b[7]) if a in taken]

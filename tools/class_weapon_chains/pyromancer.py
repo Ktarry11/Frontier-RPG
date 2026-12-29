@@ -6,7 +6,7 @@ FC, WX, SF, TE, AR = "The Forgotten Coast", "The White Expanse", "South Felwood"
 START = {"item_id": "clwq_cold_flame", "name": "Flame in a Jam Jar", "icon": "cb_fire_salt",
          "description": "It's the size of your thumb, and it's sulking. There's a label on the jar that says FEED."}
 PEOPLE = [
-    who("odalys", "Odalys Finnerty", FC, 62, 116, "human", "female", "human/female/earth_w22", "There's tea in the pot, but it's cold. Everything's cold, that's rather the trouble."),
+    who("odalys", "Odalys Finnerty", FC, 74, 114, "human", "female", "human/female/earth_w22", "There's tea in the pot, but it's cold. Everything's cold, that's rather the trouble."),
     who("bran_tallow", "Corporal Bran Ivers", TE, 92, 56, "human", "male", "human/male/earth_m13", "I'm the fire brigade. It's just me and a bucket."),
 ]
 FORMS = [

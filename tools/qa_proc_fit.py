@@ -59,7 +59,8 @@ def check(stats, proc):
         if gives & (SPELL | {"attack_power"}):
             return "a heal proc that hands out damage power"
     elif trig == "on_damage_cast":
-        if "healing_power" in has or not has & (SPELL | {"intellect"}):
+        # one that heals somebody with the damage is the Cryotherapist's, who heals by hurting, so it wants both (Hrimveil, 29 Dec 2026)
+        if ("healing_power" in has and not proc.get("smart_heal_pct")) or not has & (SPELL | {"intellect"}):
             return "a spell damage proc on an item without caster stats"
         if "healing_power" in gives:
             return "a spell damage proc that hands out healing power"

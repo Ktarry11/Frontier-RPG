@@ -6,7 +6,7 @@ LW, CA, WW, FF, ET, HW = "The Lenswold", "Central Azshara", "Winterspring West",
 START = {"item_id": "clwq_blank_page", "name": "Page With Nothing on It", "icon": "qi_page",
          "description": "It's blank, and it's humming. If you look away from it, you're sure that there was a word there."}
 PEOPLE = [
-    who("orsolya", "Orsolya Venn-Marek", LW, 100, 88, "human", "female", "human/female/earth_w17", "If you've come about the noise, that's the library. It's never done that before."),
+    who("orsolya", "Orsolya Venn-Marek", LW, 100, 88, "human", "female", "human/female/earth_w6", "If you've come about the noise, that's the library. It's never done that before."),
     who("isenvar", "Isenvar the Quiet", WW, 62, 45, "night_elf", "male", "night_elf/night_elf_1", "You can come in. Mind the ice by the door, it's holding somebody's leg together."),
 ]
 FORMS = [

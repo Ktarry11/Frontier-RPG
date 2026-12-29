@@ -37,10 +37,9 @@ Five things, his words in short. Auto-Battle, the dungeon finder, the mail, Pres
 - **Hidden levels under the homebrew dungeons.** The skull zones and frontier zones that Kyle asked for on 25 Dec 2026 are in: every homebrew zone over level 6 has one now, and the game has 48 skull and 16 frontier. What's left of that is a hidden level for some of the new dungeons (there are 9 in the game, and the first of the homebrew ones is done). Every new zone from here on gets its own as it is built. Names and counts only, never where
 - More levelling zones in Kalimdor, the Eastern Kingdoms and Caelora, homebrew like the Underdark, each with its dungeon (same brief). Thirteen are built, from 6 to 50, and Dustwallow Marsh with them (the `docs/*_brief.md` of each)
 
-## CLASS WEAPONS, the other 29 (Kyle, 29 Dec 2026)
-The Warrior's, the Priest's and the Hunter's are built. `docs/class_weapons.md` says how they work, how to make the next one and what he's asked for in the others
-(a two-handed "Rau" for Enhancement and a tank form, a Cryotherapist form, Gaiasmight on the druid's tank staff). Party quests, a true story all over the world, one form for
-every build in `world/builds.py`, everything written by hand. When all 32 are done he makes the icons.
+## CLASS WEAPONS: the icons (Kyle, 29 Dec 2026)
+All 32 are built (`docs/class_weapons.md`). They wear tinted icons until Kyle's four sheets come in: the prompts went to him on 29 Dec (`docs/class_weapon_icon_prompts.md`). T2 adds its own
+ranks to `world/class_weapons.py` when its raids are built.
 
 ## 1. Next builds (Kyle, 21 Dec 2026)
 - **Asked for on 24 Dec 2026** (Kyle): "the whole multi-player aspected", tested with a host and friends in separate games: grouping, quests,

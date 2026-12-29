@@ -6,7 +6,7 @@ RA, DR, TA, SA, GV = "Ratchet", "The Drydock Reach", "The Abyssal Sands", "Aurel
 START = {"item_id": "clwq_brass_screw", "name": "Little Brass Screw", "icon": "cb_brass_fitting",
          "description": "It came out of the boss by itself. It's crawled up your sleeve twice, and it's heading northwest."}
 PEOPLE = [
-    who("wizzlebrick", "Tansy Wizzlebrick", RA, 18, 26, "goblin", "female", "goblin/goblin_7", "If it's under warranty then I've never seen it before. If it isn't, that'll be nine silver."),
+    who("wizzlebrick", "Tansy Wizzlebrick", RA, 18, 26, "goblin", "female", "goblin/goblin_20", "If it's under warranty then I've never seen it before. If it isn't, that'll be nine silver."),
     who("fennimore", "Fennimore Cogsworth", GV, 68, 76, "gnome", "male", "gnome/gnome_3", "I'd get up, but the chair's walked off again."),
 ]
 FORMS = [
@@ -70,6 +70,6 @@ FIGHTS = [
     dict(id="clw_hollow_wyrm", zone=SA, at=(186, 54), radius=6, level=60, trial="shell", school="fire", where="the Skydocks", tune={"health": 2.5, "damage": 5.0}, waves=[["The Hollow Wyrm"]],
          intro="She fills the whole dock from end to end, all brass and gray plate, and there's a ribbon on her nose. She turns her head to look at you. There's a lamp in each of her eyes, and there's nobody behind them.",
          won="She rears up, and there's a hole in her chest the size of a hatbox. A very small old gnome in a waistcoat is climbing the scaffolding with something ticking under his arm. \"Hold still, my girl,\" says Fennimore.",
-         trial_words={"title": "The plating", "shell_name": "Ascendancy Armor Plate", "soft_name": "Where the Heart Goes", "cracks": "Every screw on her turns at once, the wrong way, and the plates drop open! Get in there, everybody!", "burst": "Loose screws go everywhere like hail!",
+         trial_words={"title": "The plating", "shell_name": "Armor Plate", "soft_name": "Where the Heart Goes", "cracks": "Every screw on her turns at once, the wrong way, and the plates drop open! Get in there, everybody!", "burst": "Loose screws go everywhere like hail!",
                       "shut": "She does herself up again, from the tail to the chin."}),
 ]

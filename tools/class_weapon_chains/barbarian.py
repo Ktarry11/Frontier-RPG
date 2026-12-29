@@ -7,7 +7,7 @@ START = {"item_id": "clwq_wolf_tooth_cord", "name": "Tooth on a Red Cord", "icon
          "description": "It's as long as your forearm, and there are nineteen knots in the cord. The last knot's been left loose."}
 PEOPLE = [
     who("yrsa", "Yrsa of the Hroth", WS, 104, 88, "human", "female", "human/female/earth_w21", "Get in by the fire or get out of the wind. I'm not holding this flap open all day."),
-    who("bergil", "Bergil One-Boot", AE, 48, 92, "dwarf", "male", "dwarf/dwarf_7", "The other one's in a troll. It's a long story, and I'm not proud of it."),
+    who("bergil", "Bergil One-Boot", AE, 58, 102, "dwarf", "male", "dwarf/dwarf_6", "The other one's in a troll. It's a long story, and I'm not proud of it."),
 ]
 FORMS = [
     form("ancestors_howl", "Ancestry", "Hrothmaw, the Ancestors' Howl", "two_hand", "axe_2h", "melee_dps", ("gear_epic_axe_2h_1", .55, .9, 1.15), {"strength": 148, "stamina": 74}, {"crit_chance_physical": 70, "hit_rating": 44},
@@ -69,6 +69,6 @@ FIGHTS = [
     dict(id="clw_kragmaw", zone=WS, at=(100, 40), radius=6, level=60, trial="shell", school="frost", where="the Moraine", tune={"health": 2.5, "damage": 5.0}, waves=[["Old Kragmaw"]],
          intro="What you'd taken for the end of the valley stands up. There are shields in it, and sleds, and hundreds of old furs with the frost on them, and it's looking at Yrsa. \"You missed one!\" she shouts up at it.",
          won="The ice goes out of it with a sound like a frozen lake in spring, and what's left is only people. Yrsa's already walking in among them with a torch.",
-         trial_words={"title": "Its shell", "shell_name": "Everybody It Ever Killed", "soft_name": "The Ice Inside", "cracks": "The shell cracks from top to bottom, and there's bare blue ice inside! Hit it now, everybody!", "burst": "It throws itself about, and splinters go everywhere!",
+         trial_words={"title": "Its shell", "shell_name": "Old Bones", "soft_name": "The Ice Inside", "cracks": "The shell cracks from top to bottom, and there's bare blue ice inside! Hit it now, everybody!", "burst": "It throws itself about, and splinters go everywhere!",
                       "shut": "The heap slides back together, and the ice is gone from sight."}),
 ]

@@ -6,8 +6,8 @@ UB, ET, SS, NC, LG = "Underbough", "Eastern Tirisfal", "Southern Stranglethorn",
 START = {"item_id": "clwq_tonic_bottle", "name": "Bottle of Fairweather's Cure-All", "icon": "cb_blue_vial",
          "description": "It cures everything, it says. It's quite empty, but when you put your finger inside, it licks it."}
 PEOPLE = [
-    who("ottoline", "Ottoline Marsh", UB, 92, 146, "human", "female", "human/female/earth_w10", "Don't mind her, she only bites on Tuesdays. It's Tuesday, though."),
-    who("fairweather", "Hubert Fairweather", NC, 64, 26, "human", "male", "human/male/earth_m11", "Step right up! No, on second thought, don't. Stay where you are, please."),
+    who("ottoline", "Ottoline Marsh", UB, 92, 146, "human", "female", "human/female/earth_w12", "Don't mind her, she only bites on Tuesdays. It's Tuesday, though."),
+    who("fairweather", "Hubert Fairweather", NC, 64, 26, "human", "male", "human/male/earth_m22", "Step right up! No, on second thought, don't. Stay where you are, please."),
 ]
 FORMS = [
     form("thick_skin", "Fortitude", "Vipraxis, the Old Thick Skin", "two_hand", "mace_2h", "tank", ("gear_epic_mace_2h_2", .3, 1.1, .95), {"agility": 104, "stamina": 150}, {"defense_rating": 82, "dodge_rating": 76},

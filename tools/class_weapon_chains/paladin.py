@@ -7,7 +7,7 @@ START = {"item_id": "clwq_hammer_shard", "name": "Shard of a White Hammer", "ico
          "description": "It's a corner of a hammer head, and it's broken outward from the inside. It gets warm when you tell the truth."}
 PEOPLE = [
     who("aldous", "Lay Brother Tiber Aldwyn", LH, 50, 44, "human", "male", "human/male/earth_m17", "I look after the hammers. Somebody's got to, and I was never any good at swinging them."),
-    who("ferren", "Old Ferren", AW, 68, 108, "human", "male", "human/male/earth_m9", "I don't mind visitors. I don't get up for them, but I don't mind them."),
+    who("ferren", "Old Ferren", AW, 80, 112, "human", "male", "human/male/earth_m9", "I don't mind visitors. I don't get up for them, but I don't mind them."),
 ]
 FORMS = [
     form("mercys_light", "Holy", "Valdorien, Mercy's Light", "main_hand", "mace_1h", "healer", ("gear_epic_mace_1h_2", .13, .8, 1.2), {"intellect": 44, "spirit": 20, "stamina": 16}, {"healing_power": 136, "crit_chance_spell": 16},

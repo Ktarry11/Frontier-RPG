@@ -7,7 +7,7 @@ START = {"item_id": "clwq_burned_bridle", "name": "Burned Bridle", "icon": "cb_h
          "description": "It's black iron and scorched leather, and it still smells of brimstone. It's been cut, from the saddle side."}
 PEOPLE = [
     who("harnmaster", "Hestra Coalhand", TS, 96, 44, "orc", "female", "orc/orc_w7", "Don't stand behind him. Don't stand in front of him either. If I were you, I'd stand over there."),
-    who("yorick", "Yorick Ashdown", ES, 152, 88, "human", "male", "human/male/earth_m9", "I used to ride. I've got a chair now, and it's never tried to bite me."),
+    who("yorick", "Yorick Ashdown", ES, 152, 88, "human", "male", "human/male/earth_m15", "I used to ride. I've got a chair now, and it's never tried to bite me."),
 ]
 FORMS = [
     form("kings_charge", "War", "Xorgrath, the King's Charge", "two_hand", "sword_2h", "melee_dps", ("gear_epic_sword_2h_2", .02, 1.2, 1.0), {"strength": 154, "stamina": 66}, {"crit_chance_physical": 70, "hit_rating": 46},

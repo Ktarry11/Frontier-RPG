@@ -69,6 +69,6 @@ FIGHTS = [
     dict(id="clw_soreth", zone=TS, at=(26, 142), radius=6, level=60, trial="shell", school="fire", where="the Scorched Road", tune={"health": 2.5, "damage": 5.0}, waves=[["Soreth, What's Left Outside"]],
          intro="It's twenty feet tall, and it's burning, and it's walking in a perfectly straight line. There's a scrap of blindfold still tied around one horn. Somebody behind you's shouting his name.",
          won="It folds up in the road, and it gets smaller, and it goes on getting smaller, until there's only a man lying there with smoke coming off him. His brother's already on his knees beside him.",
-         trial_words={"title": "The hide", "shell_name": "A Century of Temper", "soft_name": "He Can Hear You", "cracks": "The hide splits, and there's a man's face in there, looking out! Now!".replace(" Now!", " Hit it now!"), "burst": "It lashes out at everything around it!",
+         trial_words={"title": "The hide", "shell_name": "Bad Temper", "soft_name": "He Can Hear You", "cracks": "The hide splits, and there's a man's face in there, looking out! Now!".replace(" Now!", " Hit it now!"), "burst": "It lashes out at everything around it!",
                       "shut": "The rage closes over him again."}),
 ]

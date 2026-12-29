@@ -6,8 +6,8 @@ SF, BS, AW, WS, TH = "The Stonefallen", "Badlands South", "Arathi West", "Winter
 START = {"item_id": "clwq_blank_runestone", "name": "Blank Runestone", "icon": "cb_gray_stone",
          "description": "It's been carved. You can feel it under your thumb. You can't see it, though, and when you look away you can't remember the shape."}
 PEOPLE = [
-    who("hakon", "Hakon Greywhistle", SF, 136, 92, "dwarf", "male", "dwarf/dwarf_9", "There are twenty-four runes. There've always been twenty-four. Why does everybody look at me like that?"),
-    who("signy", "Signy Underhill", BS, 128, 114, "dwarf", "female", "dwarf/dwarf_4", "If you're here about the hole, it's over there. It was a word yesterday."),
+    who("hakon", "Hakon Greywhistle", SF, 146, 98, "dwarf", "male", "dwarf/dwarf_1", "There are twenty-four runes. There've always been twenty-four. Why does everybody look at me like that?"),
+    who("signy", "Signy Underhill", BS, 128, 114, "dwarf", "female", "dwarf/dwarf_8", "If you're here about the hole, it's over there. It was a word yesterday."),
 ]
 FORMS = [
     form("first_line", "Engravement", "Eldrunir, the First Line", "main_hand", "staff", "caster", ("gear_epic_staff_of_the_long_count", .58, 1.1, 1.1), {"intellect": 106, "stamina": 44}, {"spell_power": 248, "crit_chance_spell": 36, "hit_rating": 22},
