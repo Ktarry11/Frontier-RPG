@@ -362,6 +362,11 @@ class ChestManager:
             if tilemap is not None and tilemap.get_tile(x, y, "interaction") == "chest":
                 tilemap.set_tile(x, y, None, "interaction")
 
+    def fresh(self):
+        """A new character's: nothing's been opened, and the dice are its own (core/own_world.py)."""
+        self._looted, self._opens, self._next_roll = set(), {}, {}
+        self._seed, self.last_bonus = random.getrandbits(32), None
+
     def to_dict(self):
         now = self._now()
         return {"seed": self._seed,

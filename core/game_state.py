@@ -377,6 +377,8 @@ class GameStateManager:
         for part in ("travel", "world"):
             if data.get(part):
                 data[part] = put_right(data[part])
+        # a save from before 29 Dec 2026 can have another character's secrets and chests in it (core/own_world.py)
+        self._mend_finds(data, filename)
         # This slot is the one a guild bank transaction will commit alongside,
         # and the cached guild bank is dropped so switching characters re-reads
         # it from disk - otherwise the shaman would still be looking at the
@@ -483,11 +485,8 @@ class GameStateManager:
             # Opened chests, BEFORE arriving anywhere: an old save has none recorded, and a
             # different character's opened chests must not carry over from the last load.
             chests = zone_manager.chest_manager
-            for _name, _entry in zone_manager.zones.items():
-                _map = _entry["tilemap"] if isinstance(_entry, dict) else _entry
-                for (_z, _x, _y) in [k for k in chests._looted if k[0] == _name]:
-                    if _map.get_tile(_x, _y, "interaction") is None:
-                        _map.set_tile(_x, _y, "chest", "interaction")    # put back what the last game took
+            from core.own_world import put_chests_back
+            put_chests_back(zone_manager)                                # what the last game took
             chests.load_dict((world or {}).get("chests"))
             chests.apply_to_world({n: (e["tilemap"] if isinstance(e, dict) else e)
                                    for n, e in zone_manager.zones.items()})
@@ -521,6 +520,20 @@ class GameStateManager:
                       "starting from the default zone.")
 
         return True
+
+    def _mend_finds(self, data, filename):
+        try:
+            from core.own_world import mend, needs_mending
+            if not needs_mending(data):
+                return
+            saves = self._save_system()
+            others = [saves.load_full_save(s + ".json") for s in saves.get_save_files()
+                      if s + ".json" != filename and not s.startswith("account_")]
+            n = mend(data, [o for o in others if isinstance(o, dict) and isinstance(o.get("character"), dict)])
+            if n:
+                print(f"[GameState] {n} finds in this save were another character's: they're there to be found again.")
+        except Exception as exc:                                # noqa: BLE001  (never a reason not to load)
+            print(f"[GameState] finds not looked over: {exc}")
 
     def _ensure_vendor_screen(self):
         """

@@ -3,7 +3,7 @@
 "I think the next job is to build the entire Kharad sky continent, but we dont let people in it yet." "Full of diverse lands, enviornments, not just sky island on sky island on sky island. Some of the maps will be so big you forget youre on a sky island since the Kharad are giants." "I think the biggest impact of the lands would be forgetting youre in the sky until you DONT forget it and you're like "oh fuck! Right"".
 
 ## Where it's being built
-On the branch **`thunvald`** until its zones have passed their checks, and then it goes to `main` behind the lock (below). Fixes on `main` get merged in as they come. To look round it: the Testing menu's teleport (F10).
+**On `main`, behind the lock (below)**, and kept up to date there (Kyle, 29 Dec: "Also move Thunvald onto main branch. Keep it up to date yet locked behind Unbound cairne kill"). The branch `thunvald` is only where a zone waits while it's half done. To look round it: the Testing menu's teleport (F10).
 
 ## The size of it
 15 to 20 zones, a capital, about 30 dungeons, and the T2 raids: two medium, one small, a few one-offs and a large one (Kyle, 28 Dec). Every zone is level 60.

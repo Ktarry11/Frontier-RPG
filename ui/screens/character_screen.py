@@ -539,6 +539,8 @@ class CharacterCreationScreen(BaseScreen):
         _town.install(zone_manager)
         from world import speedruns as _speed      # nor any speed run times
         _speed.reset()
+        from core.own_world import fresh as _fresh  # nor any secrets found, chests opened, scenes watched or giants beaten
+        _fresh(zone_manager)
         
         # Set the player FIRST, then save through the state manager so the
         # (empty) party, recruit state and starting position are all written

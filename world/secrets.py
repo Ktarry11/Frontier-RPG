@@ -30,7 +30,7 @@ THREE THINGS HAPPEN AT RUNTIME.
      or a hidden cache. That is the lie: the map shows rock where there is a path.
   3. on_step() notices the first time the player stands on a secret's ground and says so. The map
      keeps lying even after: Kyle, 14 Nov, "Don't have map redraw. It can stay blank." Found
-     secrets are saved, so the message comes once per character.
+     secrets are saved, so the message comes once per character. (They're each character's own: core/own_world.py.)
 
 A cache opens once per character for a guaranteed good item (Grim Dawn's one-shot chests): rare at
 worst, epic about a third of the time, and it never comes back.
@@ -258,7 +258,7 @@ class Secrets:
 
     # ------------------------------------------------------------------ save
     def to_dict(self):
-        return {"found": sorted(self.found)}
+        return {"found": sorted(self.found), "own": True}      # "own": nobody else's are in it (core/own_world.py)
 
     def load_dict(self, data, zones=None):
         """Restore found secrets; with zones given, re-mask the map from scratch."""
