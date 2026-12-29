@@ -137,6 +137,7 @@ def _load():
     from combat.encounters import isbrodd  # noqa: F401  (Thunvald, step 3: The Last Hut, The Ice Chimney and The Nest Under the Ledge)
     from combat.encounters import dypnatt  # noqa: F401  (Thunvald, step 3: Under the Dropped Stitch, The King's Side of the Loft and Inside the Hollow Root)
     from combat.encounters import sotviken  # noqa: F401  (Thunvald, step 4: The Long Store, Down the Runs and The Lamp Cellar)
+    from combat.encounters import kongsfall  # noqa: F401  (Thunvald, step 4: The Long Audience, Under the Gold and the Cave With No Rock in It)
     from combat.encounters import hjarteslag  # noqa: F401  (Thunvald, step 4: The Drumhold, Behind the Gills and The First Hook)
     from combat.encounters import barskog  # noqa: F401  (Thunvald: the Night Hall, Inside the Grandmother and the Winter Den)
     from combat.encounters import vidmark  # noqa: F401  (Thunvald: the Hollow Reeve, Under Her Apron and the Short One's Quarry)

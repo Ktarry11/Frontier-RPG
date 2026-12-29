@@ -50,6 +50,7 @@ TOWNS = {
     "dypnatt": "Dypnatt",
     "sotviken": "Sotviken",
     "hjarteslag": "Hjarteslag",
+    "kongsfall": "Kongsfall",
     "skarhavn": "Skarhavn",
     "vidmark": "Vidmark",
     "sunnavang": "Sunnavang",

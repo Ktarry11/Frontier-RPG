@@ -64,7 +64,8 @@
     "isbrodd": "Isbrodd",
     "dypnatt": "Dypnatt",
     "sotviken": "Sotviken",
-    "hjarteslag": "Hjarteslag"
+    "hjarteslag": "Hjarteslag",
+    "kongsfall": "Kongsfall"
   },
   "gear_recipes": {
     "Copper Chain Belt": "blacksmith_copper_chain_belt",
@@ -43267,6 +43268,669 @@
       }
     },
     {
+      "quest_id": "cb_kon_perihel",
+      "title": "Wanted: Perihel, the Comet Hound",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "kongsfall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "One corner's been burned off, and it's still a bit warm: she goes over at a quarter past nine, every night, and she takes the tops off the pines. I'd got my washing on one. It wasn't good washing, but it was *mine*. If somebody could get her to lie down for an hour then I could at least get my socks in. Signed, Nettie Mitten, the Snow Point.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Perihel, the Comet Hound",
+          "count": 1,
+          "zone": "kongsfall",
+          "label": "Kill Perihel, the Comet Hound on the Snow Point"
+        }
+      ],
+      "accept_text": "Take a good few friends, and somebody who doesn't mind being on fire for a bit.",
+      "turn_in_text": "I got them all in, and they'd dried! There's a large pouch under the board, and I've put a pair of socks in it, still toasted.",
+      "repeatable": true,
+      "reward_gold": 15360,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "kongsfall",
+        "set": 0,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_kon_rim_peelers",
+      "title": "They Come Up Over the Edge",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "kongsfall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's been written with a hot nail on a bit o' tin: there's crabs at the rim again, an' there's beetles at ma filings, an' I've only the two hands. I dinnae want them deid particularly. I want them tae think that this is a bad place tae come for their dinner. Signed, Thaddea Goldbeater, the forge, the Waiting.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gilt Crab",
+          "count": 7,
+          "zone": "kongsfall",
+          "label": "Gilt Crabs on the Long Band"
+        },
+        {
+          "type": "kill",
+          "target": "Crown Beetle",
+          "count": 5,
+          "zone": "kongsfall",
+          "label": "Crown Beetles on the Long Band"
+        },
+        {
+          "type": "kill",
+          "target": "Court Herald",
+          "count": 2,
+          "zone": "kongsfall",
+          "label": "Court Heralds on the Long Band"
+        },
+        {
+          "type": "kill",
+          "target": "Drifting Nightbell",
+          "count": 2,
+          "zone": "kongsfall",
+          "label": "Drifting Nightbells over the Fjord Point"
+        }
+      ],
+      "accept_text": "Clear up after yersel'. If there's any gold on yer boots then I'll want it back.",
+      "turn_in_text": "It was that quiet last night, I did a whole foot an' a half. Marks are under the board, an' wipe yer feet.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "kongsfall",
+        "set": 0,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_kon_field_flock",
+      "title": "Scarecrow Required",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "kongsfall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's flour all over it, and there's a thumbprint in jam: I put my own hat on a pole, and I put my own coat on it, and I stood it in the middle of the field. They sat on it. There was one on each arm, and they'd got a third one up on the hat, looking pleased with himself. I can't get cross with a thing and get the bread in as well. Signed, Marjoram Warm-Crust, the Barley Point.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Black-Glass Raven",
+          "count": 8,
+          "zone": "kongsfall",
+          "label": "Black-Glass Ravens on the Barley Point"
+        },
+        {
+          "type": "kill",
+          "target": "Crown Beetle",
+          "count": 4,
+          "zone": "kongsfall",
+          "label": "Crown Beetles on the Barley Point and the Wood Point"
+        },
+        {
+          "type": "kill",
+          "target": "Drifting Nightbell",
+          "count": 2,
+          "zone": "kongsfall",
+          "label": "Drifting Nightbells over the Fourth Chain"
+        },
+        {
+          "type": "kill",
+          "target": "Moonlit Hound",
+          "count": 2,
+          "zone": "kongsfall",
+          "label": "Moonlit Hounds on the High Steps"
+        }
+      ],
+      "accept_text": "Go in from the far side, and drive them out toward the edge. Don't tread on the short bit, it's only just come up.",
+      "turn_in_text": "They've gone off in a sulk, and I've got my hat back. Marks are under the board, and there's a roll with butter in it.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "kongsfall",
+        "set": 0,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_kon_night_ink",
+      "title": "I'm Down to the Last Inch",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "kongsfall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's in a clerk's hand, and it gets fainter and fainter toward the bottom: I get through a great deal of ink. There's a drop in the bell of every one of those nightbells, right up at the top, as black as you like, and it doesn't fade. I'd be so grateful. I've been writing this one with t. Signed, Basil Inkwell, the desk, the Waiting.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_kon_night_ink_it",
+          "count": 6,
+          "label": "Drops of Nightbell Ink from Drifting Nightbells"
+        }
+      ],
+      "accept_text": "Tip it out gently. If you squeeze then it comes out all over your cuffs, I'm afraid.",
+      "turn_in_text": "Oh, that's a lovely black. I've done you a receipt, and I did the capitals twice, just to look at them. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "kongsfall",
+        "set": 0,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_kon_whats_the_weather",
+      "title": "What's It Doing Over There?",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "kongsfall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's been done in crayon, and the letters get bigger as they go along: MISS FINCH SAYS THERE'S WEATHER ON THE POINTS. We haven't got any. We'd like somebody to go and stand in it and tell us, and we'll put it up on the wall. PLEASE SAY IF IT'S WET. Signed, Row Nineteen, who are all under ten.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "kongsfall",
+          "radius": 8,
+          "count": 1,
+          "label": "See what the weather's doing on the Barley Point",
+          "target_x": 30,
+          "target_y": 130
+        },
+        {
+          "type": "explore",
+          "target": "kongsfall",
+          "radius": 8,
+          "count": 1,
+          "label": "See what the weather's doing on the Snow Point",
+          "target_x": 117,
+          "target_y": 121
+        },
+        {
+          "type": "explore",
+          "target": "kongsfall",
+          "radius": 8,
+          "count": 1,
+          "label": "See what the weather's doing on the Fire Point",
+          "target_x": 248,
+          "target_y": 120
+        }
+      ],
+      "accept_text": "You've got to tell us the *truth*, even if it's boring.",
+      "turn_in_text": "It was SNOW! We *said* it was snow! Wilfred's never going to stop talking about it. Marks are under the board. We drew you.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "kongsfall",
+        "set": 0,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_kon_vitrine",
+      "title": "Wanted: Vitrine, Queen of Black Glass",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "kongsfall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's been folded very small, and it's got polish on it: she's come back. She's on the ninth stud. I daren't write this any larger, I believe that she can read. I've done that stretch four times, and it's the best I've ever got it, and I know precisely what she's going to do. Signed, Pomfrey Half-Way-Round, the Long Band.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Vitrine, Queen of Black Glass",
+          "count": 1,
+          "zone": "kongsfall",
+          "label": "Kill Vitrine, Queen of Black Glass on the Long Band"
+        }
+      ],
+      "accept_text": "Go in a group, and leave anything shiny at home.",
+      "turn_in_text": "There was only the one scratch, and I've nearly got it out. There's a large pouch under the board. I've polished the buckle.",
+      "repeatable": true,
+      "reward_gold": 15360,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "kongsfall",
+        "set": 1,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_kon_changing_guard",
+      "title": "They Won't Take a Day Off",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "kongsfall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's on squared paper, and there's a small neat drawing of a suit of armor with an arrow pointing at its feet: they've worn a *groove*. I measured it. If they do another month of that then there'll be two holes. I've asked them to walk somewhere else, and I've asked them to walk more softly, and I did ask if they'd like a sit-down. Signed, Nibsy Sprocketwell, the Broken Side.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hollow Sentry",
+          "count": 8,
+          "zone": "kongsfall",
+          "label": "Hollow Sentrys on the Broken Side"
+        },
+        {
+          "type": "kill",
+          "target": "Black-Glass Raven",
+          "count": 4,
+          "zone": "kongsfall",
+          "label": "Black-Glass Ravens on the Broken Side and the Fourth Chain"
+        },
+        {
+          "type": "kill",
+          "target": "Court Herald",
+          "count": 2,
+          "zone": "kongsfall",
+          "label": "Court Heralds on the Long Band"
+        },
+        {
+          "type": "kill",
+          "target": "Gilt Crab",
+          "count": 2,
+          "zone": "kongsfall",
+          "label": "Gilt Crabs on the Long Band"
+        }
+      ],
+      "accept_text": "If one of them asks you for the password, it's not 'Nibsy.' I've tried it with an *exclamation mark*.",
+      "turn_in_text": "It's stopped getting deeper! I've put a ruler in it, with a flag on. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "kongsfall",
+        "set": 1,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_kon_no_reading_aloud",
+      "title": "Stop Them Reading at People",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "kongsfall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Every line's been underlined, and one of them's gone right through the paper: I've got an open fire here, and it's the one warm place on this whole cold lump of a crown. There's folk who come and sit down for five minutes. And there's a herald comes along, and he tells them that they're loitering, and he does it with a *trumpet*. Signed, Yevka Holds-the-Poker, the Fire Point.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Court Herald",
+          "count": 8,
+          "zone": "kongsfall",
+          "label": "Court Heralds on the Fire Point"
+        },
+        {
+          "type": "kill",
+          "target": "Hollow Sentry",
+          "count": 4,
+          "zone": "kongsfall",
+          "label": "Hollow Sentrys on the Fire Point and the Bare Point"
+        },
+        {
+          "type": "kill",
+          "target": "Moonlit Hound",
+          "count": 2,
+          "zone": "kongsfall",
+          "label": "Moonlit Hounds on the High Steps"
+        },
+        {
+          "type": "kill",
+          "target": "Crown Beetle",
+          "count": 2,
+          "zone": "kongsfall",
+          "label": "Crown Beetles on the Wood Point"
+        }
+      ],
+      "accept_text": "Wait for him to breathe in. He's got to do it some time.",
+      "turn_in_text": "There were eleven of them round it tonight, and nobody was told to move along. Marks are under the board. They're warm, I had them on the hearth.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "kongsfall",
+        "set": 1,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_kon_beetle_shine",
+      "title": "Buttons, and a Good Many of Them",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "kongsfall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's been sewn onto the board, instead of pinned: I've a hundred and six coats to finish, and I've run out of anything to do them up with. There's a round plate behind the horn on those big gold beetles, about as wide as a coin, and they grow a new one in a week. It's got the holes in it already. I've always thought that that was very considerate. Signed, Seluna Night-Needle, the Waiting.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_kon_beetle_shine_it",
+          "count": 6,
+          "label": "Beetle Buttons from Crown Beetles"
+        }
+      ],
+      "accept_text": "Twist it to the left. Everything comes off to the left, up here.",
+      "turn_in_text": "They're exactly the size. I've done one coat with them already, and he keeps on buttoning it and unbuttoning it. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "kongsfall",
+        "set": 1,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_kon_three_quiet_places",
+      "title": "A Quiet Place to Read a Letter",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "kongsfall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It isn't signed, and somebody's started it three times: I've had a letter from home. I've had it for nine days. There's always somebody at my elbow, and I don't want to open it with people looking. Would you go and see if there's anywhere that's quiet? I'll take your word for it. You needn't say who asked.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "kongsfall",
+          "radius": 8,
+          "count": 1,
+          "label": "Stand on the Wood Point, and see if it's quiet",
+          "target_x": 204,
+          "target_y": 121
+        },
+        {
+          "type": "explore",
+          "target": "kongsfall",
+          "radius": 8,
+          "count": 1,
+          "label": "Stand on the Bare Point, and see if it's quiet",
+          "target_x": 291,
+          "target_y": 120
+        },
+        {
+          "type": "explore",
+          "target": "kongsfall",
+          "radius": 8,
+          "count": 1,
+          "label": "Stand on the Fjord Point, and see if it's quiet",
+          "target_x": 70,
+          "target_y": 122
+        }
+      ],
+      "accept_text": "It doesn't have to be pretty. It's only got to be quiet.",
+      "turn_in_text": "I went to the one that you said. It was good news, mostly. Marks are under the board, and thank you for not asking.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "kongsfall",
+        "set": 1,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_kon_last_sentry",
+      "title": "Wanted: The Sentry Nobody Relieved",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "kongsfall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's a very old form, and all of the boxes have been filled in but one: he's in the way of my railing. I've got the posts, and I've got the rope, and I've got the little flags, and he's standing exactly where number six goes. He's back again. I did think that he'd *gone*. I don't believe that he quite trusts whoever's got the next shift. Signed, Nibsy Sprocketwell, the Broken Side.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Sentry Nobody Relieved",
+          "count": 1,
+          "zone": "kongsfall",
+          "label": "Kill The Sentry Nobody Relieved on the Broken Side"
+        }
+      ],
+      "accept_text": "Bring a group, and stand up straight, because he'll notice.",
+      "turn_in_text": "Number six is in! It's a bit crooked, I did it with my eyes shut, there's quite a drop there. There's a large pouch under the board.",
+      "repeatable": true,
+      "reward_gold": 15360,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "kongsfall",
+        "set": 2,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_kon_pack_on_the_steps",
+      "title": "There's Nowhere to Sit",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "kongsfall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's got a paw print on it, and another one, and then there's a long smear: dey all lyin' on de steps, mon. I got no quarrel wit' dat, dey been here longer dan me. But de old folks like to sit down dere of an evenin', and now if you so much as put a cushion down den somebody big be growlin' at it. Signed, Zanjo Cold-Toes, de Snow Point.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Moonlit Hound",
+          "count": 8,
+          "zone": "kongsfall",
+          "label": "Moonlit Hounds on the High Steps and the Snow Point"
+        },
+        {
+          "type": "kill",
+          "target": "Court Herald",
+          "count": 4,
+          "zone": "kongsfall",
+          "label": "Court Heralds on the High Steps"
+        },
+        {
+          "type": "kill",
+          "target": "Drifting Nightbell",
+          "count": 2,
+          "zone": "kongsfall",
+          "label": "Drifting Nightbells over the Fjord Point"
+        },
+        {
+          "type": "kill",
+          "target": "Gilt Crab",
+          "count": 2,
+          "zone": "kongsfall",
+          "label": "Gilt Crabs on the Fjord Point"
+        }
+      ],
+      "accept_text": "You throw a snowball first. Some of dem just wanna play, and den you know which.",
+      "turn_in_text": "Dere was fourteen cushions out dere tonight, I counted dem! Marks be under de board, mon, and watch out for de wet one.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "kongsfall",
+        "set": 2,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_kon_off_the_chain",
+      "title": "Clear the Top of the Chain",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "kongsfall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's a great big giant's fist of a hand, and it takes up the whole sheet: FOLK HAVE JUST CLIMBED FOUR MILES. They come over the last link with their legs shaking, and there's a jelly in their face. It isn't a welcome. I had a fellow go straight back down. Signed, Hauk Welcomes-the-Weary, the Fourth Chain.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Drifting Nightbell",
+          "count": 6,
+          "zone": "kongsfall",
+          "label": "Drifting Nightbells over the Fourth Chain"
+        },
+        {
+          "type": "kill",
+          "target": "Black-Glass Raven",
+          "count": 6,
+          "zone": "kongsfall",
+          "label": "Black-Glass Ravens over the Fourth Chain"
+        },
+        {
+          "type": "kill",
+          "target": "Hollow Sentry",
+          "count": 2,
+          "zone": "kongsfall",
+          "label": "Hollow Sentrys on the Bare Point"
+        },
+        {
+          "type": "kill",
+          "target": "Moonlit Hound",
+          "count": 2,
+          "zone": "kongsfall",
+          "label": "Moonlit Hounds on the High Steps"
+        }
+      ],
+      "accept_text": "Look up when you get there. That's where they'll be.",
+      "turn_in_text": "I had nine through today, and every one of them said, 'Oh, it's *lovely*.' It is, you know, and you do forget. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "kongsfall",
+        "set": 2,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_kon_sentry_gloves",
+      "title": "I've Got a Lot of Hands and No Gloves",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "kongsfall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "It's been drawn round somebody's hand, and it's all been written on the inside of the fingers: it's getting on for the cold end of the year, for them that's got one, and there's four hundred children in that line. Those empty sentries have a lining in the gauntlet, and it's good thick wool, and there's no *hand* in it. It's never been worn! Signed, Hortensia Second-Helping, the Waiting.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_kon_sentry_gloves_it",
+          "count": 6,
+          "label": "Linings of Gauntlets from Hollow Sentries"
+        }
+      ],
+      "accept_text": "Turn the glove out over your knee, and give it a slap. It'll drop straight out.",
+      "turn_in_text": "I cut each of them down into four! There's a whole row of them now holding up their hands for everybody to see. Marks are under the board, my love.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "kongsfall",
+        "set": 2,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_kon_name_on_the_wall",
+      "title": "Has Anybody Seen My Brother?",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "kongsfall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The paper's been handled so much that it's gone soft: he'd have come through about a year ago. He's tall, and he's got a way of scratching his ear. He always carves a little fish, wherever he's been, about so high. I'm not allowed to lose my place. Would you look? You don't have to say anything if there isn't one. Signed, Alwyn's friend in row six.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "kongsfall",
+          "radius": 8,
+          "count": 1,
+          "label": "Look for a small carved fish at the Fourth Chain",
+          "target_x": 160,
+          "target_y": 273
+        },
+        {
+          "type": "explore",
+          "target": "kongsfall",
+          "radius": 8,
+          "count": 1,
+          "label": "Look for a small carved fish on the High Steps",
+          "target_x": 160,
+          "target_y": 115
+        },
+        {
+          "type": "explore",
+          "target": "kongsfall",
+          "radius": 8,
+          "count": 1,
+          "label": "Look for a small carved fish on the Broken Side",
+          "target_x": 260,
+          "target_y": 205
+        }
+      ],
+      "accept_text": "It'll be low down. He'd have been sitting.",
+      "turn_in_text": "There *was* one? It was facing which way? Then he was going home. He always does them facing the way that he's going. Marks are under the board. I think I'll go home as well.",
+      "repeatable": true,
+      "reward_gold": 9600,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "kongsfall",
+        "set": 2,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
       "quest_id": "cbc_blacksmithing_bs_bronze_crusader_gloves",
       "title": "For the Front: Bronze Crusader Gloves",
       "giver_npc_id": "callboard",
@@ -52744,14 +53408,43 @@
       }
     },
     {
+      "quest_id": "cbd_long_audience",
+      "title": "Heroic: The Long Audience",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "long_audience",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A war-council notice with a capital's seal: Prince Audric, Next in Line has been seen at the heart of The Long Audience again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Prince Audric, Next in Line",
+          "count": 1,
+          "heroic": true,
+          "label": "Defeat Prince Audric, Next in Line on a heroic run of The Long Audience"
+        }
+      ],
+      "accept_text": "Choose Heroic at the door of The Long Audience. Only a heroic run counts, and only Prince Audric, Next in Line, at the end of it.",
+      "turn_in_text": "The councils' scouts confirm it: Prince Audric, Next in Line is down, on a heroic run. Well fought. The big pouch is yours.",
+      "repeatable": true,
+      "reward_gold": 28800,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "dungeon",
+        "dungeon": "The Long Audience",
+        "marks": 6
+      }
+    },
+    {
       "quest_id": "cbd_long_barrow",
-      "title": "Heroic: The Long Barrow",
+      "title": "The Heart of The Long Barrow",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "long_barrow",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: Two Kings in the One Bed has been seen at the heart of The Long Barrow again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Long Barrow has filled up again. They want Two Kings in the One Bed brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -52762,7 +53455,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Long Barrow. Only a heroic run counts, and only Two Kings in the One Bed, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: Two Kings in the One Bed is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "Two Kings in the One Bed is dead again, and The Long Barrow is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 28800,
       "reward_exp": 0,
@@ -52803,13 +53496,13 @@
     },
     {
       "quest_id": "cbd_long_store",
-      "title": "The Heart of The Long Store",
+      "title": "Heroic: The Long Store",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "long_store",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Long Store has filled up again. They want The Milewyrm brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: The Milewyrm has been seen at the heart of The Long Store again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -52820,7 +53513,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Long Store. Only a heroic run counts, and only The Milewyrm, at the end of it.",
-      "turn_in_text": "The Milewyrm is dead again, and The Long Store is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: The Milewyrm is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 28800,
       "reward_exp": 0,
@@ -52861,13 +53554,13 @@
     },
     {
       "quest_id": "cbd_makers_yard",
-      "title": "Heroic: The Makers' Yard",
+      "title": "The Heart of The Makers' Yard",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "makers_yard",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: The First Attempt has been seen at the heart of The Makers' Yard again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Makers' Yard has filled up again. They want The First Attempt brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -52878,7 +53571,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Makers' Yard. Only a heroic run counts, and only The First Attempt, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: The First Attempt is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "The First Attempt is dead again, and The Makers' Yard is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 28800,
       "reward_exp": 0,
@@ -52890,13 +53583,13 @@
     },
     {
       "quest_id": "cbd_night_hall",
-      "title": "The Heart of The Night Hall",
+      "title": "Heroic: The Night Hall",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "night_hall",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Night Hall has filled up again. They want Three Who Came In Together brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: Three Who Came In Together has been seen at the heart of The Night Hall again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -52907,7 +53600,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Night Hall. Only a heroic run counts, and only Three Who Came In Together, at the end of it.",
-      "turn_in_text": "Three Who Came In Together is dead again, and The Night Hall is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: Three Who Came In Together is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 28800,
       "reward_exp": 0,
@@ -52919,13 +53612,13 @@
     },
     {
       "quest_id": "cbd_ninth_generation",
-      "title": "Heroic: The Ninth Generation",
+      "title": "The Heart of The Ninth Generation",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "ninth_generation",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: The Valedictorian has been seen at the heart of The Ninth Generation again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Ninth Generation has filled up again. They want The Valedictorian brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -52936,7 +53629,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Ninth Generation. Only a heroic run counts, and only The Valedictorian, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: The Valedictorian is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "The Valedictorian is dead again, and The Ninth Generation is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 28800,
       "reward_exp": 0,
@@ -52948,13 +53641,13 @@
     },
     {
       "quest_id": "cbd_ninth_mill",
-      "title": "The Heart of The Ninth Mill",
+      "title": "Heroic: The Ninth Mill",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "ninth_mill",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Ninth Mill has filled up again. They want The Runner brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: The Runner has been seen at the heart of The Ninth Mill again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -52965,7 +53658,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Ninth Mill. Only a heroic run counts, and only The Runner, at the end of it.",
-      "turn_in_text": "The Runner is dead again, and The Ninth Mill is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: The Runner is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 28800,
       "reward_exp": 0,
@@ -52977,13 +53670,13 @@
     },
     {
       "quest_id": "cbd_old_drag",
-      "title": "Heroic: The Old Drag",
+      "title": "The Heart of The Old Drag",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "old_drag",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: What the City Sat On has been seen at the heart of The Old Drag again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Old Drag has filled up again. They want What the City Sat On brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -52994,7 +53687,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Old Drag. Only a heroic run counts, and only What the City Sat On, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: What the City Sat On is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "What the City Sat On is dead again, and The Old Drag is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 28800,
       "reward_exp": 0,
@@ -53006,13 +53699,13 @@
     },
     {
       "quest_id": "cbd_rain-wives_hall",
-      "title": "The Heart of The Rain-Wives' Hall",
+      "title": "Heroic: The Rain-Wives' Hall",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "rain-wives_hall",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Rain-Wives' Hall has filled up again. They want Ragnfrid, Who's Still Waiting brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: Ragnfrid, Who's Still Waiting has been seen at the heart of The Rain-Wives' Hall again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -53023,7 +53716,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Rain-Wives' Hall. Only a heroic run counts, and only Ragnfrid, Who's Still Waiting, at the end of it.",
-      "turn_in_text": "Ragnfrid, Who's Still Waiting is dead again, and The Rain-Wives' Hall is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: Ragnfrid, Who's Still Waiting is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 28800,
       "reward_exp": 0,
@@ -53064,13 +53757,13 @@
     },
     {
       "quest_id": "cbd_sunk_muster",
-      "title": "Heroic: The Sunk Muster",
+      "title": "The Heart of The Sunk Muster",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "sunk_muster",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: The Recruiter, Very Well Preserved has been seen at the heart of The Sunk Muster again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Sunk Muster has filled up again. They want The Recruiter, Very Well Preserved brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -53081,7 +53774,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Sunk Muster. Only a heroic run counts, and only The Recruiter, Very Well Preserved, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: The Recruiter, Very Well Preserved is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "The Recruiter, Very Well Preserved is dead again, and The Sunk Muster is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 28800,
       "reward_exp": 0,
@@ -53151,13 +53844,13 @@
     },
     {
       "quest_id": "cbd_unlit",
-      "title": "The Heart of The Unlit",
+      "title": "Heroic: The Unlit",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "unlit",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Unlit has filled up again. They want The Long Night, Who's Only Sat Down brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: The Long Night, Who's Only Sat Down has been seen at the heart of The Unlit again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -53168,7 +53861,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Unlit. Only a heroic run counts, and only The Long Night, Who's Only Sat Down, at the end of it.",
-      "turn_in_text": "The Long Night, Who's Only Sat Down is dead again, and The Unlit is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: The Long Night, Who's Only Sat Down is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 28800,
       "reward_exp": 0,
@@ -53209,13 +53902,13 @@
     },
     {
       "quest_id": "cbd_under_the_dropped_stitch",
-      "title": "Heroic: Under the Dropped Stitch",
+      "title": "The Heart of Under the Dropped Stitch",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "under_the_dropped_stitch",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: The Unpicker has been seen at the heart of Under the Dropped Stitch again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Under the Dropped Stitch has filled up again. They want The Unpicker brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -53226,7 +53919,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Under the Dropped Stitch. Only a heroic run counts, and only The Unpicker, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: The Unpicker is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "The Unpicker is dead again, and Under the Dropped Stitch is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 28800,
       "reward_exp": 0,

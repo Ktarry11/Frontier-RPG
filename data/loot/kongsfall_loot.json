@@ -1,0 +1,838 @@
+{
+  "_notes": "Kongsfall's rares and bosses. ONE item a kill from each one's four; item level is its level + 3. Hand-authored in tools/kongsfall_data.py.",
+  "Perihel, the Comet Hound": [
+    {
+      "name": "Perihel's Collar",
+      "slot": "neck",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 65,
+        "agility": 65
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "kon_perihels_collar"
+    },
+    {
+      "name": "Comet-Tail Cloak",
+      "slot": "back",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 50,
+        "stamina": 50
+      },
+      "secondary_stats": {
+        "spell_power": 67
+      },
+      "armor_type": "cloth",
+      "armor_value": 260,
+      "stat_template": "int_caster",
+      "item_id": "kon_comet_tail_cloak"
+    },
+    {
+      "name": "Boots of the Long Way Round",
+      "slot": "feet",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 73,
+        "agility": 73
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 585,
+      "stat_template": "agi_physical",
+      "item_id": "kon_boots_of_the_long_way_round"
+    },
+    {
+      "name": "Hound-Tooth Falchion",
+      "slot": "main_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 65,
+        "stamina": 80
+      },
+      "secondary_stats": {
+        "defense_rating": 41,
+        "hit_rating": 28
+      },
+      "weapon_damage_min": 418,
+      "weapon_damage_max": 566,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "kon_hound_tooth_falchion"
+    }
+  ],
+  "Vitrine, Queen of Black Glass": [
+    {
+      "name": "Vitrine's Talon",
+      "slot": "main_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 65,
+        "stamina": 65
+      },
+      "secondary_stats": {
+        "attack_power": 77,
+        "hit_rating": 26
+      },
+      "weapon_damage_min": 418,
+      "weapon_damage_max": 566,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "kon_vitrines_talon"
+    },
+    {
+      "name": "Mantle of Black Glass",
+      "slot": "shoulder",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 44
+      },
+      "secondary_stats": {
+        "healing_power": 162,
+        "mp5": 9
+      },
+      "armor_type": "mail",
+      "armor_value": 1144,
+      "stat_template": "spi_healer",
+      "item_id": "kon_mantle_of_black_glass",
+      "identity": "tide_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Looking-Glass That Shows Nobody",
+      "slot": "off_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 13,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "spell_power": 32,
+        "haste": 8
+      },
+      "stat_template": "int_caster",
+      "item_id": "kon_looking_glass_that_shows_nobody"
+    },
+    {
+      "name": "White-Edged Pinion",
+      "slot": "ranged",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "strength": 44,
+        "agility": 44
+      },
+      "secondary_stats": {
+        "attack_power": 80,
+        "haste": 25
+      },
+      "weapon_damage_min": 355,
+      "weapon_damage_max": 481,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "kon_white_edged_pinion"
+    }
+  ],
+  "The Sentry Nobody Relieved": [
+    {
+      "name": "Halberd of the Missing Wall",
+      "slot": "two_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 210
+      },
+      "secondary_stats": {
+        "haste": 119,
+        "crit_chance_physical": 119
+      },
+      "weapon_damage_min": 565,
+      "weapon_damage_max": 764,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "kon_halberd_of_the_missing_wall"
+    },
+    {
+      "name": "Breastplate With the Light Let In",
+      "slot": "chest",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 106
+      },
+      "secondary_stats": {
+        "defense_rating": 82,
+        "dodge_rating": 56
+      },
+      "armor_type": "plate",
+      "armor_value": 2028,
+      "stat_template": "str_physical",
+      "item_id": "kon_breastplate_with_the_light_let_in"
+    },
+    {
+      "name": "Gauntlet Still Held Up",
+      "slot": "hands",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 55,
+        "stamina": 73
+      },
+      "secondary_stats": {
+        "defense_rating": 43
+      },
+      "armor_type": "plate",
+      "armor_value": 1404,
+      "stat_template": "str_physical",
+      "item_id": "kon_gauntlet_still_held_up"
+    },
+    {
+      "name": "Last Name on the List",
+      "slot": "ring",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 34,
+        "stamina": 34
+      },
+      "secondary_stats": {
+        "spell_power": 85,
+        "spell_hit_rating": 23
+      },
+      "stat_template": "str_int_hybrid",
+      "item_id": "kon_last_name_on_the_list"
+    }
+  ],
+  "Ostiar of the Hundred Keys": [
+    {
+      "name": "Ring of the Hundredth Key",
+      "slot": "ring",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 70
+      },
+      "secondary_stats": {
+        "defense_rating": 47,
+        "dodge_rating": 32
+      },
+      "stat_template": "str_physical",
+      "item_id": "kon_ring_of_the_hundredth_key",
+      "identity": "tank_any",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Ostiar's White Gloves",
+      "slot": "hands",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 44
+      },
+      "secondary_stats": {
+        "spell_power": 110,
+        "crit_chance_spell": 29
+      },
+      "armor_type": "cloth",
+      "armor_value": 292,
+      "stat_template": "int_caster",
+      "item_id": "kon_ostiars_white_gloves"
+    },
+    {
+      "name": "Door-Warden's Tailcoat",
+      "slot": "chest",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 105,
+        "agility": 105
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 845,
+      "stat_template": "agi_physical",
+      "item_id": "kon_door_wardens_tailcoat"
+    },
+    {
+      "name": "Latch-Lifter",
+      "slot": "main_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 65,
+        "agility": 65
+      },
+      "secondary_stats": {
+        "attack_power": 78,
+        "crit_chance_physical": 23
+      },
+      "weapon_damage_min": 418,
+      "weapon_damage_max": 566,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "kon_latch_lifter"
+    }
+  ],
+  "Every Petition Ever Sent": [
+    {
+      "name": "Staff of the Unread Letter",
+      "slot": "two_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 157,
+        "stamina": 157
+      },
+      "secondary_stats": {
+        "spell_power": 200
+      },
+      "weapon_damage_min": 230,
+      "weapon_damage_max": 311,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "kon_staff_of_the_unread_letter"
+    },
+    {
+      "name": "Red-Ribbon Girdle",
+      "slot": "waist",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 43,
+        "spirit": 43
+      },
+      "secondary_stats": {
+        "healing_power": 113
+      },
+      "armor_type": "cloth",
+      "armor_value": 292,
+      "stat_template": "spi_healer",
+      "item_id": "kon_red_ribbon_girdle"
+    },
+    {
+      "name": "Greaves of Sealing Wax",
+      "slot": "legs",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 106
+      },
+      "secondary_stats": {
+        "defense_rating": 82,
+        "dodge_rating": 56
+      },
+      "armor_type": "plate",
+      "armor_value": 2028,
+      "stat_template": "str_physical",
+      "item_id": "kon_greaves_of_sealing_wax"
+    },
+    {
+      "name": "Parchment Pauldrons",
+      "slot": "shoulder",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 59,
+        "stamina": 59
+      },
+      "secondary_stats": {
+        "healing_power": 102,
+        "mp5": 8
+      },
+      "armor_type": "leather",
+      "armor_value": 715,
+      "stat_template": "spi_healer",
+      "item_id": "kon_parchment_pauldrons"
+    }
+  ],
+  "The Regent on Her Strings": [
+    {
+      "name": "Marionette's Edge",
+      "slot": "main_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 70,
+        "stamina": 86
+      },
+      "secondary_stats": {
+        "defense_rating": 38,
+        "dodge_rating": 23
+      },
+      "weapon_damage_min": 418,
+      "weapon_damage_max": 566,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "kon_marionettes_edge"
+    },
+    {
+      "name": "Painted Porcelain Mask",
+      "slot": "head",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 54
+      },
+      "secondary_stats": {
+        "spell_power": 135,
+        "crit_chance_spell": 36
+      },
+      "armor_type": "cloth",
+      "armor_value": 357,
+      "stat_template": "int_caster",
+      "item_id": "kon_painted_porcelain_mask"
+    },
+    {
+      "name": "Cuffs With the Strings Cut",
+      "slot": "wrist",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 44,
+        "agility": 44
+      },
+      "secondary_stats": {
+        "attack_power": 79,
+        "crit_chance_physical": 24
+      },
+      "armor_type": "leather",
+      "armor_value": 585,
+      "stat_template": "agi_physical",
+      "item_id": "kon_cuffs_with_the_strings_cut"
+    },
+    {
+      "name": "Brocade of the Empty Chair",
+      "slot": "chest",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 73,
+        "intellect": 73
+      },
+      "secondary_stats": {
+        "attack_power": 128
+      },
+      "armor_type": "mail",
+      "armor_value": 1352,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "kon_brocade_of_the_empty_chair"
+    }
+  ],
+  "Nimbara, Keeper of the Coats": [
+    {
+      "name": "Thunderhead With a Velvet Collar",
+      "slot": "back",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 39,
+        "intellect": 39
+      },
+      "secondary_stats": {
+        "attack_power": 71,
+        "crit_chance_physical": 21
+      },
+      "armor_type": "cloth",
+      "armor_value": 260,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "kon_thunderhead_with_a_velvet_collar"
+    },
+    {
+      "name": "Fog, Folded Twice",
+      "slot": "shoulder",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 52,
+        "spirit": 52
+      },
+      "secondary_stats": {
+        "healing_power": 139
+      },
+      "armor_type": "cloth",
+      "armor_value": 357,
+      "stat_template": "spi_healer",
+      "item_id": "kon_fog,_folded_twice"
+    },
+    {
+      "name": "Snow-Lined Treads",
+      "slot": "feet",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 55,
+        "stamina": 73
+      },
+      "secondary_stats": {
+        "defense_rating": 43
+      },
+      "armor_type": "plate",
+      "armor_value": 1404,
+      "stat_template": "str_physical",
+      "item_id": "kon_snow_lined_treads"
+    },
+    {
+      "name": "Cudgel Off the Eighteenth Hook",
+      "slot": "main_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 166,
+        "mp5": 14
+      },
+      "weapon_damage_min": 418,
+      "weapon_damage_max": 566,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "kon_cudgel_off_the_eighteenth_hook"
+    }
+  ],
+  "Prince Audric, Next in Line": [
+    {
+      "name": "Audric's Practice Scepter",
+      "slot": "main_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "intellect": 54
+      },
+      "secondary_stats": {
+        "spell_power": 135,
+        "crit_chance_spell": 36
+      },
+      "weapon_damage_min": 418,
+      "weapon_damage_max": 566,
+      "attack_speed": 2.6,
+      "stat_template": "int_caster",
+      "item_id": "kon_audrics_practice_scepter"
+    },
+    {
+      "name": "Greatsword He Was Promised",
+      "slot": "two_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_2h",
+      "primary_stats": {
+        "strength": 210
+      },
+      "secondary_stats": {
+        "haste": 119,
+        "crit_chance_physical": 119
+      },
+      "weapon_damage_min": 565,
+      "weapon_damage_max": 764,
+      "attack_speed": 3.4,
+      "stat_template": "str_physical",
+      "item_id": "kon_greatsword_he_was_promised"
+    },
+    {
+      "name": "Crown Three Sizes Too Small",
+      "slot": "head",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 70,
+        "stamina": 87
+      },
+      "secondary_stats": {
+        "defense_rating": 53
+      },
+      "armor_type": "plate",
+      "armor_value": 1716,
+      "stat_template": "str_physical",
+      "item_id": "kon_crown_three_sizes_too_small"
+    },
+    {
+      "name": "Breeches of the Eldest Son",
+      "slot": "legs",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 105,
+        "agility": 105
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 845,
+      "stat_template": "agi_physical",
+      "item_id": "kon_breeches_of_the_eldest_son"
+    }
+  ],
+  "Astravane, Who Came to the Light": [
+    {
+      "name": "Astravane's Star-Claw",
+      "slot": "main_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "strength": 89,
+        "agility": 89
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 418,
+      "weapon_damage_max": 566,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "kon_astravanes_star_claw"
+    },
+    {
+      "name": "Coil of Midnight Scale",
+      "slot": "chest",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 77,
+        "intellect": 77
+      },
+      "secondary_stats": {
+        "attack_power": 91,
+        "hit_rating": 30
+      },
+      "armor_type": "mail",
+      "armor_value": 1352,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "kon_coil_of_midnight_scale"
+    },
+    {
+      "name": "Pearl She Was Chasing",
+      "slot": "neck",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 34,
+        "stamina": 34
+      },
+      "secondary_stats": {
+        "spell_power": 85,
+        "crit_chance_spell": 24
+      },
+      "stat_template": "int_caster",
+      "item_id": "kon_pearl_she_was_chasing"
+    },
+    {
+      "name": "Wand of the Swallowed Lamp",
+      "slot": "ranged",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 34,
+        "spirit": 34
+      },
+      "secondary_stats": {
+        "healing_power": 92,
+        "mp5": 7
+      },
+      "weapon_damage_min": 355,
+      "weapon_damage_max": 481,
+      "attack_speed": 1.9,
+      "stat_template": "spi_healer",
+      "item_id": "kon_wand_of_the_swallowed_lamp"
+    }
+  ],
+  "Hollowshell, Who Wears a Crown": [
+    {
+      "name": "Hollowshell's Spare Crown",
+      "slot": "head",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 44
+      },
+      "secondary_stats": {
+        "healing_power": 162,
+        "mp5": 9
+      },
+      "armor_type": "plate",
+      "armor_value": 1716,
+      "stat_template": "spi_healer",
+      "item_id": "kon_hollowshells_spare_crown",
+      "identity": "plate_healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Bulwark of the Gilded Tenant",
+      "slot": "off_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 116
+      },
+      "armor_value": 2626,
+      "block_value": 306,
+      "stat_template": "str_physical",
+      "item_id": "kon_bulwark_of_the_gilded_tenant"
+    },
+    {
+      "name": "Filing-Dusted Belt",
+      "slot": "waist",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 44,
+        "intellect": 44
+      },
+      "secondary_stats": {
+        "attack_power": 79,
+        "crit_chance_physical": 24
+      },
+      "armor_type": "mail",
+      "armor_value": 936,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "kon_filing_dusted_belt"
+    },
+    {
+      "name": "Pincer-Hafted Axe",
+      "slot": "main_hand",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 65,
+        "stamina": 80
+      },
+      "secondary_stats": {
+        "defense_rating": 41,
+        "hit_rating": 28
+      },
+      "weapon_damage_min": 418,
+      "weapon_damage_max": 566,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "kon_pincer_hafted_axe"
+    }
+  ],
+  "Noctiluca, the Night That Swims": [
+    {
+      "name": "Gown of Ten Thousand Threads",
+      "slot": "chest",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 197,
+        "mp5": 17
+      },
+      "armor_type": "cloth",
+      "armor_value": 422,
+      "stat_template": "spi_healer",
+      "item_id": "kon_gown_of_ten_thousand_threads"
+    },
+    {
+      "name": "Noctiluca's Veil",
+      "slot": "head",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 70,
+        "stamina": 70
+      },
+      "secondary_stats": {
+        "spell_power": 89
+      },
+      "armor_type": "cloth",
+      "armor_value": 357,
+      "stat_template": "int_caster",
+      "item_id": "kon_noctilucas_veil"
+    },
+    {
+      "name": "Slippers That Leave Light",
+      "slot": "feet",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 37,
+        "spirit": 37
+      },
+      "secondary_stats": {
+        "healing_power": 104,
+        "mp5": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 292,
+      "stat_template": "spi_healer",
+      "item_id": "kon_slippers_that_leave_light"
+    },
+    {
+      "name": "Band of the Dark Between Stars",
+      "slot": "ring",
+      "item_level": 85,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 70
+      },
+      "secondary_stats": {
+        "defense_rating": 46,
+        "dodge_rating": 32
+      },
+      "stat_template": "str_physical",
+      "item_id": "kon_band_of_the_dark_between_stars",
+      "identity": "tank_any",
+      "spread_role": "tank"
+    }
+  ]
+}

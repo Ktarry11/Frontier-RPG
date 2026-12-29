@@ -3,6 +3,7 @@
   "mark": "frontier_mark",
   "heroic_only_chance": 0.2,
   "heroic_only": {
+    "Prince Audric, Next in Line": "kon_stub_with_a_name_on_it",
     "Harborlord Edvard": "sot_good_evening_bell",
     "Toralf, Master of the Drum": "hja_four_hundred_and_eleven",
     "The Unpicker": "dyp_first_stitch",
@@ -6950,6 +6951,29 @@
       "never_drops": true,
       "set_id": "fq_binders_covenant"
     },
+    "kon_stub_with_a_name_on_it": {
+      "name": "Stub With His Father's Name on It",
+      "slot": "trinket",
+      "item_level": 85,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 49
+      },
+      "secondary_stats": {
+        "spell_power": 111
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 27208,
+      "flavor_text": "It's for the sunset. He'd had it in his pocket the whole time.",
+      "identity": "caster",
+      "icon_id": "gear_inv_jewelry_talisman_03",
+      "heroic_only": "Prince Audric, Next in Line",
+      "bound": true
+    },
     "sot_good_evening_bell": {
       "name": "Bell He Rang at Every Door",
       "slot": "trinket",
@@ -7042,7 +7066,7 @@
       "sell_price": 25881,
       "flavor_text": "It's a line, right across, and there's a mountain on it. She'd shaded it.",
       "identity": "hunter",
-      "icon_id": "gear_inv_jewelry_talisman_03",
+      "icon_id": "gear_inv_jewelry_talisman_12",
       "heroic_only": "Warden Ulfar, Who Says There's Nothing to See",
       "bound": true
     },
@@ -7089,7 +7113,7 @@
       "sell_price": 25881,
       "flavor_text": "It's been in the oven for nine years. You can still tell that it was stew.",
       "identity": "caster",
-      "icon_id": "gear_inv_jewelry_talisman_12",
+      "icon_id": "gear_inv_jewelry_talisman_08",
       "heroic_only": "Brynjulf, Master of the Works",
       "bound": true
     },
@@ -7113,7 +7137,7 @@
       "sell_price": 24589,
       "flavor_text": "He'd kept it in his pocket for three hundred years. It's gone brown, and it still smells of bread.",
       "identity": "crusader",
-      "icon_id": "gear_inv_jewelry_talisman_08",
+      "icon_id": "gear_inv_jewelry_talisman_04",
       "heroic_only": "The Recruiter, Very Well Preserved",
       "bound": true
     },

@@ -1,0 +1,77 @@
+"""
+Callboard dailies, batch S: Kongsfall, the last of Thunvald's countries (tools/callboard_zones_n.py has the short hands).
+
+They're written so that they're true before and after the country's story, and none of them says how it comes out, or what's behind the doors at the top of the steps.
+"""
+from tools.callboard_content import ZONES
+from tools.callboard_zones_n import page
+
+kills, run, gather, wanted = page("cb_kon_", "Kongsfall")
+ZONES["kongsfall"] = dict(name="Kongsfall", sets=[
+    [
+        wanted("perihel", "Wanted: Perihel, the Comet Hound",
+               "One corner's been burned off, and it's still a bit warm: she goes over at a quarter past nine, every night, and she takes the tops off the pines. I'd got my washing on one. It wasn't good washing, but it was *mine*. If somebody could get her to lie down for an hour then I could at least get my socks in. Signed, Nettie Mitten, the Snow Point.",
+               "Perihel, the Comet Hound", "on the Snow Point", "Take a good few friends, and somebody who doesn't mind being on fire for a bit.",
+               "I got them all in, and they'd dried! There's a large pouch under the board, and I've put a pair of socks in it, still toasted."),
+        kills("rim_peelers", "They Come Up Over the Edge",
+              "It's been written with a hot nail on a bit o' tin: there's crabs at the rim again, an' there's beetles at ma filings, an' I've only the two hands. I dinnae want them deid particularly. I want them tae think that this is a bad place tae come for their dinner. Signed, Thaddea Goldbeater, the forge, the Waiting.",
+              [("Gilt Crab", 7, "on the Long Band"), ("Crown Beetle", 5, "on the Long Band"), ("Court Herald", 2, "on the Long Band"), ("Drifting Nightbell", 2, "over the Fjord Point")],
+              "Clear up after yersel'. If there's any gold on yer boots then I'll want it back.", "It was that quiet last night, I did a whole foot an' a half. Marks are under the board, an' wipe yer feet."),
+        kills("field_flock", "Scarecrow Required",
+              "There's flour all over it, and there's a thumbprint in jam: I put my own hat on a pole, and I put my own coat on it, and I stood it in the middle of the field. They sat on it. There was one on each arm, and they'd got a third one up on the hat, looking pleased with himself. I can't get cross with a thing and get the bread in as well. Signed, Marjoram Warm-Crust, the Barley Point.",
+              [("Black-Glass Raven", 8, "on the Barley Point"), ("Crown Beetle", 4, "on the Barley Point and the Wood Point"), ("Drifting Nightbell", 2, "over the Fourth Chain"), ("Moonlit Hound", 2, "on the High Steps")],
+              "Go in from the far side, and drive them out toward the edge. Don't tread on the short bit, it's only just come up.", "They've gone off in a sulk, and I've got my hat back. Marks are under the board, and there's a roll with butter in it."),
+        gather("night_ink", "I'm Down to the Last Inch",
+               "It's in a clerk's hand, and it gets fainter and fainter toward the bottom: I get through a great deal of ink. There's a drop in the bell of every one of those nightbells, right up at the top, as black as you like, and it doesn't fade. I'd be so grateful. I've been writing this one with t. Signed, Basil Inkwell, the desk, the Waiting.",
+               6, "Drop of Nightbell Ink", "Drops of Nightbell Ink from Drifting Nightbells", "It's perfectly black, and there's one very small star in it.", ["Drifting Nightbell"],
+               "Tip it out gently. If you squeeze then it comes out all over your cuffs, I'm afraid.", "Oh, that's a lovely black. I've done you a receipt, and I did the capitals twice, just to look at them. Marks are under the board."),
+        run("whats_the_weather", "What's It Doing Over There?",
+            "It's been done in crayon, and the letters get bigger as they go along: MISS FINCH SAYS THERE'S WEATHER ON THE POINTS. We haven't got any. We'd like somebody to go and stand in it and tell us, and we'll put it up on the wall. PLEASE SAY IF IT'S WET. Signed, Row Nineteen, who are all under ten.",
+            [("The Barley Point", "See what the weather's doing on the Barley Point"), ("The Snow Point", "See what the weather's doing on the Snow Point"), ("The Fire Point", "See what the weather's doing on the Fire Point")],
+            "You've got to tell us the *truth*, even if it's boring.", "It was SNOW! We *said* it was snow! Wilfred's never going to stop talking about it. Marks are under the board. We drew you."),
+    ],
+    [
+        wanted("vitrine", "Wanted: Vitrine, Queen of Black Glass",
+               "It's been folded very small, and it's got polish on it: she's come back. She's on the ninth stud. I daren't write this any larger, I believe that she can read. I've done that stretch four times, and it's the best I've ever got it, and I know precisely what she's going to do. Signed, Pomfrey Half-Way-Round, the Long Band.",
+               "Vitrine, Queen of Black Glass", "on the Long Band", "Go in a group, and leave anything shiny at home.",
+               "There was only the one scratch, and I've nearly got it out. There's a large pouch under the board. I've polished the buckle."),
+        kills("changing_guard", "They Won't Take a Day Off",
+              "It's on squared paper, and there's a small neat drawing of a suit of armor with an arrow pointing at its feet: they've worn a *groove*. I measured it. If they do another month of that then there'll be two holes. I've asked them to walk somewhere else, and I've asked them to walk more softly, and I did ask if they'd like a sit-down. Signed, Nibsy Sprocketwell, the Broken Side.",
+              [("Hollow Sentry", 8, "on the Broken Side"), ("Black-Glass Raven", 4, "on the Broken Side and the Fourth Chain"), ("Court Herald", 2, "on the Long Band"), ("Gilt Crab", 2, "on the Long Band")],
+              "If one of them asks you for the password, it's not 'Nibsy.' I've tried it with an *exclamation mark*.", "It's stopped getting deeper! I've put a ruler in it, with a flag on. Marks are under the board."),
+        kills("no_reading_aloud", "Stop Them Reading at People",
+              "Every line's been underlined, and one of them's gone right through the paper: I've got an open fire here, and it's the one warm place on this whole cold lump of a crown. There's folk who come and sit down for five minutes. And there's a herald comes along, and he tells them that they're loitering, and he does it with a *trumpet*. Signed, Yevka Holds-the-Poker, the Fire Point.",
+              [("Court Herald", 8, "on the Fire Point"), ("Hollow Sentry", 4, "on the Fire Point and the Bare Point"), ("Moonlit Hound", 2, "on the High Steps"), ("Crown Beetle", 2, "on the Wood Point")],
+              "Wait for him to breathe in. He's got to do it some time.", "There were eleven of them round it tonight, and nobody was told to move along. Marks are under the board. They're warm, I had them on the hearth."),
+        gather("beetle_shine", "Buttons, and a Good Many of Them",
+               "It's been sewn onto the board, instead of pinned: I've a hundred and six coats to finish, and I've run out of anything to do them up with. There's a round plate behind the horn on those big gold beetles, about as wide as a coin, and they grow a new one in a week. It's got the holes in it already. I've always thought that that was very considerate. Signed, Seluna Night-Needle, the Waiting.",
+               6, "Beetle Button", "Beetle Buttons from Crown Beetles", "It's gold, and it's got four holes in it, and nobody put them there.", ["Crown Beetle"],
+               "Twist it to the left. Everything comes off to the left, up here.", "They're exactly the size. I've done one coat with them already, and he keeps on buttoning it and unbuttoning it. Marks are under the board."),
+        run("three_quiet_places", "A Quiet Place to Read a Letter",
+            "It isn't signed, and somebody's started it three times: I've had a letter from home. I've had it for nine days. There's always somebody at my elbow, and I don't want to open it with people looking. Would you go and see if there's anywhere that's quiet? I'll take your word for it. You needn't say who asked.",
+            [("The Wood Point", "Stand on the Wood Point, and see if it's quiet"), ("The Bare Point", "Stand on the Bare Point, and see if it's quiet"), ("The Fjord Point", "Stand on the Fjord Point, and see if it's quiet")],
+            "It doesn't have to be pretty. It's only got to be quiet.", "I went to the one that you said. It was good news, mostly. Marks are under the board, and thank you for not asking."),
+    ],
+    [
+        wanted("last_sentry", "Wanted: The Sentry Nobody Relieved",
+               "It's a very old form, and all of the boxes have been filled in but one: he's in the way of my railing. I've got the posts, and I've got the rope, and I've got the little flags, and he's standing exactly where number six goes. He's back again. I did think that he'd *gone*. I don't believe that he quite trusts whoever's got the next shift. Signed, Nibsy Sprocketwell, the Broken Side.",
+               "The Sentry Nobody Relieved", "on the Broken Side", "Bring a group, and stand up straight, because he'll notice.",
+               "Number six is in! It's a bit crooked, I did it with my eyes shut, there's quite a drop there. There's a large pouch under the board."),
+        kills("pack_on_the_steps", "There's Nowhere to Sit",
+              "It's got a paw print on it, and another one, and then there's a long smear: dey all lyin' on de steps, mon. I got no quarrel wit' dat, dey been here longer dan me. But de old folks like to sit down dere of an evenin', and now if you so much as put a cushion down den somebody big be growlin' at it. Signed, Zanjo Cold-Toes, de Snow Point.",
+              [("Moonlit Hound", 8, "on the High Steps and the Snow Point"), ("Court Herald", 4, "on the High Steps"), ("Drifting Nightbell", 2, "over the Fjord Point"), ("Gilt Crab", 2, "on the Fjord Point")],
+              "You throw a snowball first. Some of dem just wanna play, and den you know which.", "Dere was fourteen cushions out dere tonight, I counted dem! Marks be under de board, mon, and watch out for de wet one."),
+        kills("off_the_chain", "Clear the Top of the Chain",
+              "It's a great big giant's fist of a hand, and it takes up the whole sheet: FOLK HAVE JUST CLIMBED FOUR MILES. They come over the last link with their legs shaking, and there's a jelly in their face. It isn't a welcome. I had a fellow go straight back down. Signed, Hauk Welcomes-the-Weary, the Fourth Chain.",
+              [("Drifting Nightbell", 6, "over the Fourth Chain"), ("Black-Glass Raven", 6, "over the Fourth Chain"), ("Hollow Sentry", 2, "on the Bare Point"), ("Moonlit Hound", 2, "on the High Steps")],
+              "Look up when you get there. That's where they'll be.", "I had nine through today, and every one of them said, 'Oh, it's *lovely*.' It is, you know, and you do forget. Marks are under the board."),
+        gather("sentry_gloves", "I've Got a Lot of Hands and No Gloves",
+               "It's been drawn round somebody's hand, and it's all been written on the inside of the fingers: it's getting on for the cold end of the year, for them that's got one, and there's four hundred children in that line. Those empty sentries have a lining in the gauntlet, and it's good thick wool, and there's no *hand* in it. It's never been worn! Signed, Hortensia Second-Helping, the Waiting.",
+               6, "Lining of a Gauntlet", "Linings of Gauntlets from Hollow Sentries", "It's good gray wool, and it's as clean as the day that it was put in.", ["Hollow Sentry"],
+               "Turn the glove out over your knee, and give it a slap. It'll drop straight out.", "I cut each of them down into four! There's a whole row of them now holding up their hands for everybody to see. Marks are under the board, my love."),
+        run("name_on_the_wall", "Has Anybody Seen My Brother?",
+            "The paper's been handled so much that it's gone soft: he'd have come through about a year ago. He's tall, and he's got a way of scratching his ear. He always carves a little fish, wherever he's been, about so high. I'm not allowed to lose my place. Would you look? You don't have to say anything if there isn't one. Signed, Alwyn's friend in row six.",
+            [("The Fourth Chain", "Look for a small carved fish at the Fourth Chain"), ("The High Steps", "Look for a small carved fish on the High Steps"), ("The Broken Side", "Look for a small carved fish on the Broken Side")],
+            "It'll be low down. He'd have been sitting.", "There *was* one? It was facing which way? Then he was going home. He always does them facing the way that he's going. Marks are under the board. I think I'll go home as well."),
+    ],
+])

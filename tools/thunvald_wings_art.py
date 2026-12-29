@@ -36,6 +36,7 @@ ROWS = {
     "tw_loose_end": ("th_loose_thread", RED, .10, 1.08, True), "tw_needle": ("th_loose_sword", SILVER, .05, 1.15, True), "tw_wool_moth": ("th_snow_moth", PINK, .15, 1.08, True), "tw_wool_cat": ("th_boss_barncat", GINGER, .10, 1.20, True), "tw_wool_ball": ("th_boss_wheel", WOOL, .10, 1.12, True),
     # and the far north's
     "tw_open_tin": ("th_loose_buckler", RED, .10, 1.25, True), "tw_labels": ("cs_bookswarm", RED, .10, 1.10, True), "tw_packer": ("th_store_hand", LINEN, .20, 1.10, True), "tw_label_painter": ("th_carver", PINK, .60, 1.05, True), "tw_label_whale": ("sk_last_whale_rare", PINK, .15, 1.15, True),
+    "tw_chair": ("../tiles/sky/props/ae_golden_throne", GOLD, .20, 1.05, True), "tw_minute": ("cv_boss_stuck_hour", GOLD, .20, 1.05, True), "tw_pause": ("dw_spectral_servant", INDIGO, .15, 1.05, True), "tw_number_two": ("cv_fever_noble", PAPER, .45, 1.05, True), "tw_number_three": ("rl_hourglass_warden", SUN, .20, 1.05, True),
     "tw_low_note": ("th_mutter", INDIGO, .10, 1.05, True), "tw_high_note": ("th_lost_word", SUN, .10, 1.15, True), "tw_bellows_man": ("th_shift_hauler", OAK, .20, 1.05, True), "tw_organist": ("th_skald", VIOLET, .60, 1.05, True), "tw_lullaby": ("dn_choir_boss", LILAC, .10, 1.15, True),
 }
 

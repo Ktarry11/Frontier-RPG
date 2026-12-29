@@ -76,6 +76,21 @@
       "slot": "trinket",
       "kind": "hp_proc"
     },
+    "Stub With His Father's Name on It": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "spell_power": 119
+        },
+        "name": "I Shan't Be Long",
+        "describe": "Use: gain 119 spell power for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_use"
+    },
     "Four Hundred and Eleven": {
       "use": {
         "is_instant": true,

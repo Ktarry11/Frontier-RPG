@@ -10,7 +10,7 @@ them's a piece of somewhere else. There's no weather. The stars are out at noon.
     The Fourth Chain .. it's how you got here (160,272)                           The Long Band .... out along the gold, both ways (50,200) (270,200)
 
 HARD CONTRACTS (world/homebrew_zones.py)
-  (160, 283) <-> Hjarteslag   (160, 17) <-> the Long Audience   (22, 208) <-> Under the Gold   (300, 78) <-> the Cave With No Rock in It
+  (160, 283) <-> Hjarteslag   (160, 17) <-> the Long Audience   (22, 208) <-> Under the Gold   (297, 83) <-> the Cave With No Rock in It
 """
 import math
 
@@ -22,8 +22,8 @@ BAKED_DIR = "assets/tiles/thunvald/baked_kongsfall"
 NAME, REGION = "Kongsfall", "Thunvald"
 W, H = 320, 290
 AUDIENCE, GOLD, NOROCK = "The Long Audience", "Under the Gold", "The Cave With No Rock in It"
-DOORS = {(160, 283): ("Hjarteslag", (160, 275)), (160, 17): (AUDIENCE, (160, 26)), (22, 208): (GOLD, (32, 206)), (300, 78): (NOROCK, (297, 86))}
-CAVES = {(160, 283): ("ent_gate_standing_stones", 9, 8), (160, 17): ("ent_exit_tower_door", 11, 10), (22, 208): ("ent_exit_mine_adit", 9, 8), (300, 78): ("ent_exit_root_hollow", 8, 7)}
+DOORS = {(160, 283): ("Hjarteslag", (160, 275)), (160, 17): (AUDIENCE, (160, 26)), (22, 208): (GOLD, (32, 206)), (297, 83): (NOROCK, (296, 89))}
+CAVES = {(160, 283): ("ent_gate_standing_stones", 9, 8), (160, 17): ("ent_exit_tower_door", 11, 10), (22, 208): ("ent_exit_mine_adit", 9, 8), (297, 83): ("ent_exit_tower_door", 8, 7)}
 START = (160, 272)
 
 
@@ -94,7 +94,7 @@ CLEARINGS = [(160, 272, 5, 5), (160, 28, 9, 4), (32, 206, 6, 4), (297, 86, 5, 3)
 BLUEBELL_PATCHES = [(60, 214, 16, 8), (258, 214, 16, 8)]
 TRODDEN = [(160, 272, 5, 5)]
 LIFT, TINT = (1.10, 1.02), (1.0, .99, 1.04)
-NPC_POSITIONS = {"kon_innkeeper": (124, 230), "kon_shop": (198, 229), "kon_smith": (204, 241), "kon_usher": (160, 218), "kon_first": (166, 228), "kon_last": (164, 256), "kon_dwarf": (116, 241)}
+NPC_POSITIONS = {"kon_innkeeper": (124, 230), "kon_shop": (198, 229), "kon_smith": (204, 241), "kon_usher": (160, 218), "kon_first": (166, 228), "kon_last": (164, 256), "kon_tailor": (116, 241)}
 SUBZONES = [("The Waiting", 100, 212, 120, 48, None), ("The Fourth Chain", 146, 260, 28, 30, None), ("The High Steps", 136, 8, 48, 204, None), ("The Barley Point", 8, 80, 40, 108, None), ("The Fjord Point", 50, 46, 42, 150, None), ("The Snow Point", 94, 24, 42, 180, None), ("The Wood Point", 184, 24, 42, 180, None), ("The Fire Point", 228, 46, 42, 150, None), ("The Bare Point", 272, 76, 46, 90, None), ("The Long Band", 4, 176, 96, 70, None), ("The Broken Side", 220, 176, 96, 70, None)]
 NO_TREES = [(160, 236, 58, 18), (160, 120, 24, 110), (27, 130, 22, 60), (70, 110, 22, 70), (246, 110, 22, 70), (290, 120, 26, 50)]
 CHEST_SPOTS = [(20, 96), (60, 56), (106, 34), (214, 34), (260, 76), (290, 112), (60, 226), (262, 226)]
@@ -105,6 +105,8 @@ SPOTS = {"line_end": [160, 262], "line_mid": [160, 236], "steps": [160, 130], "t
 def dress(L):
     # ---- the Waiting: tents that turned into houses, all of them on the way to somewhere
     K.put(L, [("ae_field_pavilion", 114, 232, 9), ("ae_refugee_pavilion", 206, 232, 9), ("ae_house_small", 104, 244, 9), ("ae_house_small", 216, 244, 9), ("cs_canopy_shop", 200, 246, 7), ("cs_bakery_cart", 122, 247, 5), ("ae_soup_table", 128, 226, 4), ("cs_washing_line", 108, 224, 5), ("ae_soldier_tent", 212, 222, 6), ("ae_bench", 194, 238, 3), ("ae_bench", 126, 238, 3), ("ae_orb_lantern", 144, 222, 7), ("ae_orb_lantern", 176, 222, 7), ("ae_belongings", 196, 224, 3), ("ae_belongings", 118, 236, 3), ("ae_lamp_post", 150, 256, 7), ("ae_lamp_post", 170, 256, 7)], road_ok=True, nudge=4)
+    # ---- and the line. It goes back and forth, and there's room to walk up the middle of it (tools/kongsfall_art.py: line)
+    K.put(L, [(f"kon_line_{1 + (j * 4 + i * 3 + j // 2) % 10}", x + (j % 2), y, (6, 3, 4, 3, 6, 4, 4, 3, 6, 3)[(j * 4 + i * 3 + j // 2) % 10]) for j, y in enumerate(_ys) for i, x in enumerate((137, 147, 174, 184))], road_ok=True, nudge=1)
     # ---- the High Steps
     K.put(L, [("ae_gold_pillar", x, y, 10) for y in (196, 168, 140, 112, 84, 62) for x in (160 - int(16 - (206 - y) * .058), 160 + int(16 - (206 - y) * .058))], road_ok=True, nudge=2)
     K.put(L, [("ae_winged_guardian", 144, 40, 11), ("ae_winged_guardian", 176, 40, 11), ("ae_ceremonial_brazier", 150, 30, 5), ("ae_ceremonial_brazier", 170, 30, 5)], road_ok=True, nudge=3)
@@ -122,6 +124,6 @@ dress_module(globals(), SPEC, rock_h=3.4, chasm_d=4.0, dark=.0, deep_col=(46, 40
                      ("high", a("moonglade/ground/mg_night_sky", 1.0, .9), INNER["high"], 4.4, .6, False), ("steps", a("sky/ground/sk_gold_sandstone", 1.3), STEPS, 5.6, .2, True), ("highg", a("sky/ground/sk_gold_cliff", 1.24), HIGHGOLD, 6.0, .2, True),
                      ("square", a("sky/ground/ae_marble_cobbles", 1.02, .9), SQUARE, 5.0, .4, True), ("spur", g("iron_plates", .84, .5), SPUR, 5.4, .3, True), ("links", g("iron_plates", 1.4, .5), LINKS, 6.0, .2, True), ("line", a("sky/ground/sk_gold_sandstone", 1.52, 1.0), LINE, 6.6, .2, True),
                      ("slab", _MAR, SLABS, 5.0, .4, False), ("jewel", g("glacier_ice", 1.5, 1.3, (.7, .94, 1.3)), JEWELS, 7.0, .2, True)],
-             floor=[("sky", a("moonglade/ground/mg_night_sky", .62, 1.0, (.86, .84, 1.0)), GONE), ("milk", a("frontier_town/interiors/floor_starfield", 1.7, 1.2), MILK), ("signs", g("glacier_ice", 1.3, .6), SIGNS), ("stars", g("marble_sand", 1.7, .1), STARS), ("chunks", a("sky/ground/sk_gold_cliff", .9), CHUNKS - LAND), ("sea", ("feralas/ground/fe_sea_mid.png", 1.9, 1.0, (.86, .98, 1.14)), SEA), ("fires", _LAVA, FIRE)],
+             floor=[("sky", a("moonglade/ground/mg_night_sky", .62, 1.0, (.86, .84, 1.0)), GONE), ("milk", a("frontier_town/interiors/floor_starfield", 1.15, 1.1), MILK), ("signs", g("glacier_ice", 1.3, .6), SIGNS), ("stars", g("marble_sand", 1.7, .1), STARS), ("chunks", a("sky/ground/sk_gold_cliff", .9), CHUNKS - LAND), ("sea", ("feralas/ground/fe_sea_mid.png", 1.9, 1.0, (.86, .98, 1.14)), SEA), ("fires", _LAVA, FIRE)],
              shades=[], glows=[(STUDS, (110, 190, 255), 2.4, .34), (JEWELS, (110, 190, 255), 5.0, .44), (FIRE, (255, 130, 60), 4.0, .34), (LINE, (255, 226, 150), 2.0, .24), (STARS, (220, 230, 255), 2.6, .40), (HIGHGOLD, (255, 220, 140), 4.0, .22)])
 D.K.install(globals(), SPEC, "You've come up the last link, and you look up to see what the weather's doing, and there isn't any. There isn't anything. It's black, and it's noon, and there are more stars than you'd thought there were. You're standing on gold. There's a woman in front of you with a folding chair, and there's a man in front of her, and it goes on like that, back and forth across the square, and away up a long flight of steps. She looks round. 'Is this the end of it?' you ask her. 'It is now,' she says, and she moves her bag.", 181013, KON_TREES, KON_CLUTTER, spacing=14, grove_keep=.55)

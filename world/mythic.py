@@ -430,6 +430,9 @@ WINGS = {
     'The Drumhold': dict(zone='The Drumhold: The Pipe Loft', art=('dungeon_props/gothic_gate', 'cave_entrances/ent_exit_tower_door'), how='door',
         shut="There's a little low door behind the altar, and it's been nailed up, with a great many more nails than you'd need. If you put your ear on it, there's a very quiet tune.",
         opened="All of the nails are lying on the floor, in a row. The door's open a crack, and there's a draft coming out of it, and the draft's in tune."),
+    'The Long Audience': dict(zone='The Long Audience: Number Three', art=('dungeon_props/gothic_gate', 'cave_entrances/ent_exit_tower_door'), how='door',
+        shut="There's a door at the back with a 3 on it, and there's a card on the handle that says 'IN USE.' The card's gone brown. There's a man's voice on the other side of it. You can't make out what he's saying, but you can tell that he isn't nearly done.",
+        opened="The door's come open by itself. There's a gold line on the floor that goes in, and it goes off round a bend. The man's still talking."),
 }
 WING_ZONES = {w["zone"]: run for run, w in WINGS.items()}
 

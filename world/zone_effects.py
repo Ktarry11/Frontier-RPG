@@ -735,6 +735,12 @@ HJARTESLAG = {
     "particles": {"sprites": ["p_mote_arcane"], "count": 18, "size": 0.30, "fall": -8, "wind": 8, "sway": 12, "spin": 0},
     "glows": {"strength": 1.0, "kinds": [(("glow_fan", "glow_coral", "pillar_coral", "glass_sponge", "glow_tree", "table_coral", "glow_clam", "glow_spring"), (90, 220, 255), 4.6, 0.46), (("anemones",), (220, 130, 255), 3.6, 0.40), (("lightning_core", "storm_rod", "lightning_battery", "engine_pylon", "kh_lantern", "stormstone"), (120, 180, 255), 5.0, 0.50), (("crystal_lantern", "sledge_tent", "cauldron"), (255, 190, 110), 3.6, 0.44), (("red_jars", "sc_brazier"), (255, 90, 60), 3.6, 0.40)]},
 }
+#: Kongsfall: it's night at noon, and the gold does most of the lighting (Thunvald, 28 Dec 2026)
+KONGSFALL = {
+    "shade": [{"layer": "shade_night", "strength": 0.12}],
+    "particles": {"sprites": ["p_mote_arcane"], "count": 14, "size": 0.24, "fall": 4, "wind": 3, "sway": 6, "spin": 0},
+    "glows": {"strength": 1.0, "kinds": [(("ceremonial_brazier", "orb_lantern", "lamp_post"), (255, 196, 110), 4.4, 0.50), (("pavilion", "ae_house_small", "canopy_shop"), (255, 190, 120), 3.6, 0.30), (("ae_star_globe", "ae_crystal_memorial"), (130, 180, 255), 4.4, 0.46)]},
+}
 #: Dypnatt: it's blue, and it's quiet, and there's a bit of something always coming down (Thunvald, 27 Dec 2026)
 DYPNATT = {
     "shade": [{"layer": "shade_night", "strength": 0.14}],

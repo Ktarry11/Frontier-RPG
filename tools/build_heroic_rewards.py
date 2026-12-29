@@ -644,6 +644,8 @@ ICON_PINS = {"hb_hand_of_the_queen": "gear_inv_gauntlets_15", "hb_admirals_long_
 SEA_ICON = {"The Heart Below": "gear_epic_hx_hide_of_the_oldest_herd"}
 
 HEROIC_ONLY = {
+    "Prince Audric, Next in Line": ("kon_stub_with_a_name_on_it", "Stub With His Father's Name on It", "trinket", "accessory", None, "int_caster",
+                                    "It's for the sunset. He'd had it in his pocket the whole time.", None),
     "Harborlord Edvard": ("sot_good_evening_bell", "Bell He Rang at Every Door", "trinket", "accessory", None, "spi_healer",
                           "It's a small silver bell. You can't hear it without wanting to say good night to somebody.", None),
     "Toralf, Master of the Drum": ("hja_four_hundred_and_eleven", "Four Hundred and Eleven", "trinket", "accessory", None, "str_physical",

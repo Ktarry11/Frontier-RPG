@@ -82,7 +82,7 @@ BOARD_TOWNS = {
     "Stenhald": "stn_innkeeper", "Skarhavn": "skv_innkeeper", "Vidmark": "vdm_innkeeper", "Sunnavang": "snv_innkeeper", "Kvernfoss": "kvf_innkeeper",
     "Barskog": "bsk_innkeeper", "Haugland": "hgl_innkeeper", "Regndal": "rgn_innkeeper", "Holmgang": "hlm_innkeeper", "Stenmel": "stm_innkeeper",
     "Tordenvik": "trd_innkeeper", "Myrvann": "myr_innkeeper", "Glodmark": "glo_innkeeper", "Nordglim": "nor_innkeeper", "Isbrodd": "isb_innkeeper",
-    "Dypnatt": "dyp_innkeeper", "Sotviken": "sot_innkeeper", "Hjarteslag": "hja_innkeeper",
+    "Dypnatt": "dyp_innkeeper", "Sotviken": "sot_innkeeper", "Hjarteslag": "hja_innkeeper", "Kongsfall": "kon_innkeeper",
 }
 #: each board's own look, by its people (the prompts: claude/callboard_art_prompts.md in the project). Until a board's picture
 #: is in assets/buildings/, it stands as the Talrendis notice board.
@@ -98,7 +98,7 @@ BOARD_ART = {
     "The Long Lodge": "warden", "First Fire": "furbolg", "Lanternwake": "druid", "The Last Open Shop": "orc",
     "Stenhald": "dwarf", "Skarhavn": "wreck", "Vidmark": "frontier", "Sunnavang": "frontier", "Kvernfoss": "wreck", "Barskog": "lastlight", "Haugland": "field",
     "Regndal": "druid", "Holmgang": "warden", "Stenmel": "argent", "Tordenvik": "liquidator", "Myrvann": "furbolg", "Glodmark": "dwarf", "Nordglim": "furbolg",
-    "Isbrodd": "frontier", "Dypnatt": "wreck", "Sotviken": "goblin", "Hjarteslag": "liquidator",
+    "Isbrodd": "frontier", "Dypnatt": "wreck", "Sotviken": "goblin", "Hjarteslag": "liquidator", "Kongsfall": "warden",
 }
 BOARD_PROP = "assets/buildings/tl_notice_board.png"
 #: each board's own last line, so no two boards read the same
@@ -150,6 +150,7 @@ BOARD_LOCAL.update({
     "Isbrodd": "It's got a rope round it, and the other end's tied to the innkeeper.",
     "Dypnatt": "It's hung by the one nail, and it turns round, so you've got to wait for the notice that you want.",
     "Sotviken": "There's a red crystal lamp on a bracket over the top of it, and somebody's dusted the frame.",
+    "Kongsfall": "There's a line for it. It's only a short one, and everybody in it's being very patient with the man who can't find his spectacles.",
     "Hjarteslag": "It hums when the chain does, so all of the pins have worked a little loose.",
 })
 BOARD_GREETING = ("The callboard: notices pinned three deep, from every town that's still standing. Today's work is "
@@ -267,6 +268,7 @@ ITEM_ICONS = {
     "cb_lt_cold_light": "wisp_jar", "cb_lt_slime_jar": "lead_jar_grey", "cb_lt_old_buckle": "gear",
 }
 ITEM_ICONS.update({      # Thunvald (28 Dec 2026)
+    "cb_kon_night_ink_it": "vial_dust", "cb_kon_beetle_shine_it": "brass_fitting", "cb_kon_sentry_gloves_it": "hide_grey",
     "cb_sot_clean_feather_it": "finger_bone", "cb_sot_tenter_claw_it": "scale_blue", "cb_sot_hook_ring_it": "brass_fitting", "cb_hja_ray_barb_it": "bone_shard", "cb_hja_jelly_water_it": "sealed_jar_pale", "cb_hja_thunder_flake_it": "storm_cell",
     "cb_skv_ram_wool_it": "silk_spool", "cb_skv_ray_skin_it": "scale_pale", "cb_skv_sorted_metal_it": "brass_fitting", "cb_vdm_vulture_quills_it": "finger_bone", "cb_vdm_shed_antler_it": "jadefire_horn", "cb_vdm_wolf_fur_it": "hide_russet", "cb_snv_beetle_wings_it": "scale", "cb_snv_mead_sacs_it": "vial_dust", "cb_snv_stook_twine_it": "silk_spool", "cb_kvf_moth_silk_it": "phantom_lace", "cb_kvf_eel_fat_it": "sealed_jar", "cb_kvf_heron_plumes_it": "phantom_lace", "cb_bsk_lynx_fur_it": "hide_grey", "cb_bsk_wolf_tallow_it": "pearl", "cb_bsk_bark_paper_it": "order_slips", "cb_hgl_candle_ends_it": "ember_tin_dim", "cb_hgl_owl_down_it": "phantom_lace", "cb_hgl_adder_skins_it": "hide_green", "cb_rgn_croc_ferns_it": "living_seed", "cb_rgn_frog_oil_it": "vial_green", "cb_rgn_ape_figs_it": "resin_sac", "cb_hlm_crab_plate_it": "scale_red", "cb_hlm_shield_rims_it": "gear", "cb_hlm_eagle_quills_it": "finger_bone", "cb_stm_scorpion_sting_it": "bone_shard", "cb_stm_jackal_powder_it": "hide_grey", "cb_stm_borrowed_face_it": "songstone", "cb_trd_ram_fleece_it": "storm_cell", "cb_trd_lizard_scales_it": "scale_red", "cb_trd_cat_whisker_it": "vent_glass", "cb_myr_owl_lamp_it": "wisp_jar", "cb_myr_midge_jars_it": "lead_jar", "cb_myr_hog_bristle_it": "hide_dark", "cb_glo_glass_shell_it": "vent_glass", "cb_glo_wasp_cider_it": "sealed_jar", "cb_glo_warm_embers_it": "ember_tin", "cb_nor_shed_antler_it": "jadefire_horn", "cb_nor_moth_dust_it": "vial_dust", "cb_nor_mammoth_wool_it": "hide", "cb_isb_cut_rope_it": "silk_spool", "cb_isb_badger_honey_it": "resin_sac", "cb_isb_goat_bells_it": "brass_fitting", "cb_dyp_bat_wool_it": "hide_grey", "cb_dyp_spider_line_it": "silk_spool", "cb_dyp_ceiling_cheese_it": "sealed_jar_pale"})
 

@@ -8,6 +8,9 @@ On the branch **`thunvald`** until its zones have passed their checks, and then 
 ## The size of it
 15 to 20 zones, a capital, about 30 dungeons, and the T2 raids: two medium, one small, a few one-offs and a large one (Kyle, 28 Dec). Every zone is level 60.
 
+**The raids, as proposed to Kyle on 28 Dec** (the list is his, the counts are Claude's, and he can change any of it): 38 bosses. Himmelhval 8 (medium), the Unwound Hours 8 (medium), the underwater one 4 (small), the dead kings' court 13 (large: the twelve kings and the Oath), and 5 one-offs.
+Trash gets real mechanics, by Kyle's word the same day ("We know raid trash also gets mechanics"): 15 to 20 kinds in a medium raid, about 8 in the small one and about 25 in the large one, a set to each wing. The court and nearly all of Himmelhval are drawn (`tools/slice_t2_boss_art.py`); about 18 bosses aren't.
+
 ## It's an expansion
 Kyle, 28 Dec 2026: "The T2 should be a "DLC" style". So it arrives as one thing, all at once, and it's finished when it does: nothing of it shows until then (the lock, below).
 It's one game, not a separate download (Kyle, the same day: "One game. But it'll be released all at once"). The lock is doing that job for now: nobody is near Cairne on Unbound, and the furthest along of his friends is level 42.

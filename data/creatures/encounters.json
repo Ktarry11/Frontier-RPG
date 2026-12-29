@@ -24727,6 +24727,155 @@
           }
         }
       }
+    },
+    "Kongsfall": {
+      "name": "Kongsfall",
+      "open_zone": {
+        "name": "Kongsfall",
+        "creatures": {
+          "Moonlit Hound": 3,
+          "Crown Beetle": 3,
+          "Black-Glass Raven": 3,
+          "Drifting Nightbell": 2
+        }
+      },
+      "subzones": {
+        "The Waiting": {
+          "name": "The Waiting",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Fourth Chain": {
+          "name": "The Fourth Chain",
+          "creatures": {
+            "Drifting Nightbell": 4,
+            "Black-Glass Raven": 4
+          }
+        },
+        "The High Steps": {
+          "name": "The High Steps",
+          "creatures": {
+            "Moonlit Hound": 6,
+            "Court Herald": 3
+          }
+        },
+        "The Barley Point": {
+          "name": "The Barley Point",
+          "creatures": {
+            "Black-Glass Raven": 7,
+            "Crown Beetle": 2
+          }
+        },
+        "The Fjord Point": {
+          "name": "The Fjord Point",
+          "creatures": {
+            "Drifting Nightbell": 6,
+            "Gilt Crab": 3
+          }
+        },
+        "The Snow Point": {
+          "name": "The Snow Point",
+          "creatures": {
+            "Moonlit Hound": 7,
+            "Drifting Nightbell": 1,
+            "Perihel, the Comet Hound": 0
+          }
+        },
+        "The Wood Point": {
+          "name": "The Wood Point",
+          "creatures": {
+            "Crown Beetle": 7,
+            "Black-Glass Raven": 2
+          }
+        },
+        "The Fire Point": {
+          "name": "The Fire Point",
+          "creatures": {
+            "Court Herald": 6,
+            "Hollow Sentry": 2
+          }
+        },
+        "The Bare Point": {
+          "name": "The Bare Point",
+          "creatures": {
+            "Hollow Sentry": 6,
+            "Drifting Nightbell": 2
+          }
+        },
+        "The Long Band": {
+          "name": "The Long Band",
+          "creatures": {
+            "Gilt Crab": 5,
+            "Court Herald": 4,
+            "Crown Beetle": 3,
+            "Vitrine, Queen of Black Glass": 0
+          }
+        },
+        "The Broken Side": {
+          "name": "The Broken Side",
+          "creatures": {
+            "Hollow Sentry": 7,
+            "Black-Glass Raven": 2,
+            "The Sentry Nobody Relieved": 0
+          }
+        }
+      },
+      "caves": {
+        "The Long Audience": {
+          "name": "The Long Audience",
+          "creatures": {
+            "Candle on the Stairs": 4,
+            "Gilded Halberd": 4,
+            "Hung-Up Hailstorm": 4,
+            "Loose Petition": 4,
+            "Under-Usher": 4,
+            "Every Petition Ever Sent": 0,
+            "Ostiar of the Hundred Keys": 0,
+            "The Regent on Her Strings": 0
+          }
+        },
+        "The Long Audience: The Cloakroom": {
+          "name": "The Long Audience: The Cloakroom",
+          "creatures": {
+            "Candle on the Stairs": 4,
+            "Gilded Halberd": 4,
+            "Hung-Up Hailstorm": 4,
+            "Under-Usher": 4,
+            "Astravane, Who Came to the Light": 0,
+            "Nimbara, Keeper of the Coats": 0,
+            "Prince Audric, Next in Line": 0
+          }
+        },
+        "Under the Gold": {
+          "name": "Under the Gold",
+          "creatures": {
+            "Gold Grub": 4,
+            "Hollowshell, Who Wears a Crown": 0
+          }
+        },
+        "The Cave With No Rock in It": {
+          "name": "The Cave With No Rock in It",
+          "creatures": {
+            "Starfry": 4,
+            "Noctiluca, the Night That Swims": 0
+          }
+        }
+      }
+    },
+    "The Long Audience": {
+      "name": "The Long Audience",
+      "caves": {
+        "The Long Audience: Number Three": {
+          "name": "The Long Audience: Number Three",
+          "creatures": {
+            "Chair You Weren't Offered": 4,
+            "Stopped Minute": 4,
+            "Long Pause": 4,
+            "Number Two, Who Hasn't Finished": 0,
+            "Number Three, Who Asked for More Time": 0
+          }
+        }
+      }
     }
   }
 }

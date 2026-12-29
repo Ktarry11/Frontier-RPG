@@ -234,11 +234,12 @@
           "weapon_type": "staff",
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 32,
-            "stamina": 19
+            "agility": 38,
+            "stamina": 23
           },
           "secondary_stats": {
-            "attack_power": 82
+            "attack_power": 55,
+            "crit_chance_physical": 16
           },
           "armor_value": 0,
           "required_level": 60,
@@ -384,10 +385,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 12
+            "intellect": 16
           },
           "secondary_stats": {
-            "arcane_spell_power": 34
+            "spell_power": 20,
+            "crit_chance_spell": 5
           },
           "armor_value": 0,
           "required_level": 60,
@@ -652,10 +654,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 12
+            "intellect": 17
           },
           "secondary_stats": {
-            "arcane_spell_power": 34
+            "spell_power": 22,
+            "haste": 6
           },
           "armor_value": 0,
           "required_level": 60,

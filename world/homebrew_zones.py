@@ -252,6 +252,11 @@ ZONES = {
         open={"Hjarteslag": "handbuilt_home_hjarteslag"}, deeps="handbuilt_home_hjarteslag_deeps", dungeon=("The Drumhold", "The Drumhold: The Drumskin"),
         doors=[("Sotviken", (240, 10), (240, 17), "cave_entrances/ent_gate_standing_stones", (9, 8), "Hjarteslag", (154, 249))], biome="mythical_forest",
         backgrounds={"Hjarteslag": "th_paledowns", "Ankerfast": "th_chainfort", "The Great Links": "th_chainfort", "The Drumfield": "th_drumfield", "The Lantern Reef": "th_lanternreef", "The Gold Meres": "th_goldmeres", "The Red Cut": "th_redcut", "The Drumhold": "th_drumhold", "The Drumhold: The Drumskin": "th_drumskin", "Behind the Gills": "th_gills", "The First Hook": "th_firsthook", "The First Hook: The Barb": "th_firsthook"}, effects="HJARTESLAG"),
+    # a gold crown as wide as a country, with nothing over it but the stars (docs/kongsfall_brief.md; 60)
+    "Kongsfall": dict(
+        open={"Kongsfall": "handbuilt_home_kongsfall"}, deeps="handbuilt_home_kongsfall_deeps", dungeon=("The Long Audience", "The Long Audience: The Cloakroom"),
+        doors=[("Hjarteslag", (297, 25), (297, 31), "cave_entrances/ent_gate_standing_stones", (9, 8), "Kongsfall", (160, 283))], biome="mythical_forest",
+        backgrounds={"Kongsfall": "th_crownband", "The Waiting": "th_waiting", "The High Steps": "th_highsteps", "The Barley Point": "th_kingsbarley", "The Fjord Point": "th_kingssea", "The Snow Point": "th_kingssnow", "The Wood Point": "th_kingswood", "The Fire Point": "th_kingsfire", "The Bare Point": "th_barepoint", "The Long Audience": "th_longaudience", "The Long Audience: The Cloakroom": "th_cloakroom", "Under the Gold": "th_underthegold", "The Cave With No Rock in It": "th_norock"}, effects="KONGSFALL"),
     # hills made out of evenings, one thin stripe of color for each (docs/arrebol_brief.md; off the Crownlands, 22-24, and open to anybody)
     "Arrebol": dict(
         open={"Arrebol": "handbuilt_home_arrebol"}, deeps="handbuilt_home_arrebol_deeps", dungeon=("The Long Evening",),

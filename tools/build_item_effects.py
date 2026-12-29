@@ -41,6 +41,7 @@ TABLE = {
     "Plate She Kept Warm": ("sp_proc", "Still Warm", None),
     "Crust From Her Kitchen": ("str_use", "Smells of Home", None),
     "Bell He Rang at Every Door": ("hp_proc", "Good Night, All", None),
+    "Stub With His Father's Name on It": ("sp_use", "I Shan't Be Long", None),
     "Four Hundred and Eleven": ("str_use", "One More Bead", None),
     "What Thirty People Walked Toward": ("sp_proc", "Pretty Light", None),
     # ---- 30s

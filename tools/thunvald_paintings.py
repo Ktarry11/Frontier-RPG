@@ -58,6 +58,10 @@ BORROW = {
     # and so does Hjarteslag
     "th_paledowns": ("hb_salt_mirror", 1, .10, (.94, 1.0, 1.06), .94), "th_chainfort": ("th_edge", 0, .30, (.82, .94, 1.20), .94), "th_drumfield": ("st_ashvent", 1, .30, (.72, .90, 1.34), .90), "th_lanternreef": ("bn_canal", 1, .0, (.86, 1.0, 1.24), .90), "th_goldmeres": ("hb_salt_mirror", 0, .10, (1.24, 1.02, .66), .92),
     "th_redcut": ("ey_works", 1, .10, (1.12, .86, .84), .84), "th_drumhold": ("th_hall", 0, .30, (.72, .92, 1.32), .84), "th_drumskin": ("cv_red_court", 1, .80, (.86, .98, 1.26), 1.10), "th_gills": ("bn_canal", 0, .30, (1.06, .98, 1.10), .96), "th_firsthook": ("ey_works", 0, .10, (1.10, .72, .62), .70),
+    # and Kongsfall, where it's always night
+    "th_crownband": ("hb_falling_star", 1, .0, (1.16, .98, .86), 1.02), "th_waiting": ("hb_dark_quarter", 1, .15, (1.30, 1.04, .66), 1.02), "th_highsteps": ("hb_falling_star", 0, .35, (.82, .90, 1.24), .78), "th_barepoint": ("hb_dark_quarter", 0, .85, (.90, .94, 1.10), .82),
+    "th_kingsbarley": ("th_barley", 1, .0, (1.0, .96, .92), .92), "th_kingssea": ("th_shingle", 1, .10, (.62, .74, 1.12), .72), "th_kingssnow": ("th_snowline", 1, .10, (.66, .76, 1.14), .74), "th_kingswood": ("th_birches", 1, .0, (1.06, .92, .74), .84), "th_kingsfire": ("th_longfire", 1, .0, (1.06, .92, .86), .92),
+    "th_longaudience": ("dm_evening_before", 1, .15, (1.02, .94, .90), .86), "th_cloakroom": ("cb_athenaeum_sealed_wing", 1, .30, (1.14, .98, .82), .96), "th_underthegold": ("cb_brightvein", 1, 1.0, (1.42, 1.06, .46), 1.0),
 }
 PAINTED = {n for ns in SHEETS.values() for n in ns}
 
@@ -71,7 +75,34 @@ def borrow(name):
     save(name, np.clip((px * (1 - gray) + g * gray) * np.array(tint, np.float32) * light, 0, 1))
 
 
+def no_rock():
+    """The cave with no rock in it: the painted night off hb_falling_star, all the way down, and one lit slab of star to stand on."""
+    from PIL import ImageFilter
+    sky = load("hb_falling_star")
+    H, W = sky.shape[:2]
+    top = Image.fromarray((np.clip(sky[: int(H * .125), int(W * .1):int(W * .62)], 0, 1) * 255).astype(np.uint8))
+    a = np.asarray(top.resize((W, int(H * .52)), Image.LANCZOS), np.float32) / 255
+    px = np.concatenate([a, a[::-1, ::-1]])[:H]
+    if len(px) < H:
+        px = np.concatenate([px, px[-(H - len(px)):][::-1]])
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    haze = np.exp(-(((xx - W * .62 + (yy - H * .3) * .9) / (W * .16)) ** 2))[..., None]
+    px = px * 1.1 + haze * np.array((.16, .13, .30), np.float32) * (.6 + px.mean(2, keepdims=True) * 2)
+    ice = np.asarray(Image.open("assets/tiles/thunvald/th_glacier_ice.png").convert("RGB"), np.float32) / 255
+    u = (xx - W / 2) / np.maximum(yy - H * .46, 1) * 300
+    v = 90000 / np.maximum(yy - H * .46, 1)
+    slab = ice[(v.astype(int)) % ice.shape[0], (u.astype(int)) % ice.shape[1]]
+    d = np.hypot((xx - W / 2) / (W * .56), (yy - H * .86) / (H * .27)) + .03 * np.sin(xx / 37) + .02 * np.sin(xx / 13 + 2)
+    m = np.clip((1 - d) * 30, 0, 1)[..., None]
+    rim = np.exp(-((d - 1) / .035) ** 2)[..., None]
+    halo = np.exp(-np.maximum(d - 1, 0) * 7)[..., None] * (1 - m)
+    px = px * (1 - m) + slab * np.array((.62, .80, 1.02), np.float32) * (1.05 - .25 * d[..., None]) * m + rim * np.array((.55, .75, 1.0), np.float32) + halo * np.array((.10, .20, .42), np.float32)
+    save("th_norock", np.clip(px, 0, 1))
+
+
 def main(argv):
+    if argv[0] == "norock":
+        return no_rock()
     if argv[0] == "sheet":
         names = SHEETS[argv[1]]
         if slice_bg_grid.main([argv[2], "2", "2", *names]):

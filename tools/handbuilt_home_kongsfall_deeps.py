@@ -21,7 +21,7 @@ REGION = {f: ABOVE for f in FLOORS}
 SIZE = {AUD: (360, 220), GOLD: (150, 140), SKY: (170, 150)}
 DOOR = {AUD: (60, 219), GOLD: (75, 139), SKY: (30, 149)}
 START = {AUD: (60, 211), GOLD: (75, 131), SKY: (30, 141)}
-OUTSIDE = {AUD: (160, 17), GOLD: (22, 208), SKY: (300, 78)}
+OUTSIDE = {AUD: (160, 17), GOLD: (22, 208), SKY: (297, 83)}
 DESC = {
     AUD: "It's so quiet that you can hear your own coat. The floor's black, and it's been polished until there are stars in it, and there's a gold carpet that goes off into the dark. There are chairs down both sides, thousands of them, and there's a hat on one. Somebody very tall is standing at a desk, with his back to you, and he's writing. He holds up one finger. You wait. You notice, after a while, that you've taken your own hat off.",
     GOLD: "The gold's only a finger thick, and it's hollow behind. You climb in over the edge of a hole that something's chewed. It's warm, and it's bright without there being a lamp, and the walls have gone soft and run down like honey. There are scratches in it. They're all about as wide as your chest, and they go in threes.",
@@ -77,7 +77,7 @@ PLANS[SKY] = dict(
     seed=18453, cfg=dict(ao=.10, depth=.5, deep_dark=.2),
     rooms={"The First Star": room(lobes((30, 122, 14, 10)), "light", edge=[]), "The Second Star": room(lobes((62, 84, 11, 9)), "light", edge=[]), "The Third Star": room(lobes((34, 44, 12, 9)), "light", edge=[]), "The Fourth Star": room(lobes((104, 104, 13, 10)), "light", edge=[]), "The Bright One": room(lobes((128, 42, 28, 20)), "light", edge=_STARS)},
     links=[([(30, 130), (30, 149)], 10, "light"), ([(34, 116), (62, 84)], 7, "beam"), ([(62, 84), (34, 44)], 7, "beam"), ([(62, 84), (104, 104)], 7, "beam"), ([(104, 104), (124, 56)], 7, "beam"), ([(34, 44), (104, 38)], 7, "beam")],
-    pools=[], water=(NIGHT, .5, NIGHT, .4), floors={"light": (TH + "glacier_ice", 1.16), "beam": (TH + "cloud_floor", 1.10), "star": (TH + "marble_sand", 1.6), "deep": ("frontier_town/interiors/floor_starfield", 1.4)}, walls={"wall": (NIGHT, .86)},
+    pools=[], water=(NIGHT, .5, NIGHT, .4), floors={"light": (TH + "glacier_ice", 1.16), "beam": (TH + "cloud_floor", .92), "star": (TH + "marble_sand", 1.16), "deep": ("frontier_town/interiors/floor_starfield", 1.4)}, walls={"wall": (NIGHT, .86)},
     floor_shapes={"n1": ("deep", _ring(128, 42, 15, 7.0)), "n2": ("star", _rays(128, 42, 0, 21, 8, .8)), **{f"t{i}": ("star", _rays(x, y, 0, 7, 5, .5)) for i, (x, y) in enumerate(((30, 122), (62, 84), (34, 44), (104, 104)))}},
     glows=[("light", (150, 200, 255), 6.0, .24), ("beam", (190, 210, 255), 5.0, .20)], bosses=[(128, 46, "Noctiluca, the Night That Swims")], final="Noctiluca, the Night That Swims", fixed_spawns=False, dressing=[], bits=[], chests=[(28, 40), (108, 110)],
 )

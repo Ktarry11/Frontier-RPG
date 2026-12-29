@@ -76,11 +76,13 @@ SHEETS = {
     'thunvald_made_13': ['th_belowdraft', 'th_boss_caughtcloud', 'th_boss_kingbed', 'th_boss_letgo', 'th_boss_longdown', 'th_boss_skycow', 'th_boss_stillfalling', 'th_boss_unpicker', 'th_boss_updownbat', 'th_ceiling_bat', 'th_loose_thread', 'th_net_moth', 'th_pallbearer', 'th_rare_moonmoth', 'th_rare_ornament', 'th_rare_yourstone', 'th_root_grub', 'th_root_spider', 'th_sand_missed', 'th_slag_drop', 'th_unclaimed', 'th_unpicker_kin', 'th_updraft', 'th_upside_goat'],
     'thunvald_made_14': ['th_arcling', 'th_barrel_roller', 'th_boss_beatjar', 'th_boss_beforechain', 'th_boss_crane', 'th_boss_firsthook', 'th_boss_gnawmother', 'th_boss_harbor', 'th_boss_isgerd', 'th_boss_milerope', 'th_boss_poured', 'th_boss_redbook', 'th_boss_silence', 'th_boss_tempest', 'th_boss_toralf', 'th_boss_twinstrokes', 'th_boss_voltgrim', 'th_boss_wick', 'th_chainguard', 'th_drum_monk', 'th_drumhold_striker', 'th_flown_hook', 'th_gill_lamprey', 'th_iron_thunderer'],
     'thunvald_made_15': ['th_lantern_mite', 'th_loose_thunder', 'th_pearl_ray', 'th_quay_crab', 'th_racked_hook', 'th_rare_barnacleback', 'th_rare_emptyboat', 'th_rare_fatgull', 'th_rare_firstrose', 'th_rare_goldray', 'th_rare_skarvind', 'th_red_cutter', 'th_red_drop', 'th_rose_hare', 'th_runs_eel', 'th_rust_barb', 'th_sky_lamprey', 'th_store_hand', 'th_store_watch', 'th_sweet_gull', 'th_veil_jelly', 'th_walking_rose', 'th_wick_moth', 'th_works_dog'],
+    'thunvald_made_16': ['th_boss_coats', 'th_boss_hollowshell', 'th_boss_nextinline', 'th_boss_noctiluca', 'th_boss_petitions', 'th_boss_regent', 'th_boss_stardragon', 'th_boss_usher', 'th_court_herald', 'th_crown_beetle', 'th_gilded_halberd', 'th_gilt_crab', 'th_glass_raven', 'th_gold_grub', 'th_hollow_sentry', 'th_hung_hail', 'th_loose_petition', 'th_moon_hound', 'th_nightbell', 'th_rare_comethound', 'th_rare_glassqueen', 'th_rare_lastsentry', 'th_stair_candle', 'th_starfry', 'th_under_usher'],
+    'thunvald_raid_bosses': ['th_boss_eighteen', 'th_boss_eighteen_breaking', 'th_boss_heart_awake', 'th_boss_heart_bound', 'th_boss_hook_flock', 'th_boss_iron_clamp', 'th_boss_king_chain', 'th_boss_king_drowned', 'th_boss_king_fen', 'th_boss_king_forest', 'th_boss_king_forge', 'th_boss_king_harvest', 'th_boss_king_lantern', 'th_boss_king_marble', 'th_boss_king_nobody', 'th_boss_king_rain', 'th_boss_king_storm', 'th_boss_king_winter', 'th_boss_lamprey_queen', 'th_boss_link_colossus', 'th_boss_pearl_warden', 'th_boss_red_flood'],
     'thunvald_wings_1': ['tw_topsail_hand', 'tw_full_sail', 'tw_gull', 'tw_lookout', 'tw_what_he_saw', 'tw_coin', 'tw_lining_moth', 'tw_crumb', 'tw_lint', 'tw_letter', 'tw_tenth_man', 'tw_tenth_sheep', 'tw_tenth_weather', 'tw_tithe_man', 'tw_everybodys', 'tw_mill_pick', 'tw_grit', 'tw_works_crab', 'tw_dresser', 'tw_old_pair'],  # the mythic wings' (tools/thunvald_wings_art.py)
     'thunvald_wings_2': ['tw_window', 'tw_stray', 'tw_step_cold', 'tw_knocker', 'tw_door', 'tw_bearer', 'tw_ringstone', 'tw_first_owl', 'tw_grave_dog', 'tw_first_in', 'tw_drumstick', 'tw_boot', 'tw_napkin_rat', 'tw_bone_hound', 'tw_ankles', 'tw_drop', 'tw_ladle', 'tw_bowl_frog', 'tw_full_bowl', 'tw_her_rain'],
     'thunvald_wings_3': ['tw_second', 'tw_lidded_cup', 'tw_bunting_moth', 'tw_cup_man', 'tw_was_right', 'tw_half_tune', 'tw_no_name', 'tw_stair_idea', 'tw_nearly_name', 'tw_came_in_for', 'tw_tingle', 'tw_fingerprint', 'tw_loose_label', 'tw_cork', 'tw_best_bolt', 'tw_uniform', 'tw_boots', 'tw_weevil', 'tw_quartermaster', 'tw_no_army'],
     'thunvald_wings_4': ['tw_compass', 'tw_offcut', 'tw_apprentice', 'tw_pattern_maker', 'tw_cracked_link', 'tw_dream_bee', 'tw_haycock', 'tw_field_bull', 'tw_counted_sheep', 'tw_summer', 'tw_break_warden', 'tw_smudge', 'tw_drawn_goat', 'tw_kept_one', 'tw_finished_drawing', 'tw_loose_end', 'tw_needle', 'tw_wool_moth', 'tw_wool_cat', 'tw_wool_ball'],
-    'thunvald_wings_5': ['tw_label_painter', 'tw_label_whale', 'tw_organist', 'tw_lullaby', 'tw_open_tin', 'tw_labels', 'tw_packer', 'tw_low_note', 'tw_high_note', 'tw_bellows_man'],
+    'thunvald_wings_5': ['tw_chair', 'tw_minute', 'tw_pause', 'tw_number_two', 'tw_number_three', 'tw_label_painter', 'tw_label_whale', 'tw_organist', 'tw_lullaby', 'tw_open_tin', 'tw_labels', 'tw_packer', 'tw_low_note', 'tw_high_note', 'tw_bellows_man'],
     'arrebol_tints': ['ar_boss_first', 'ar_boss_gang', 'ar_boss_guest', 'ar_boss_lady', 'ar_boss_night', 'ar_boss_noon', 'ar_boss_sieve', 'ar_boss_wolf', 'ar_cutter', 'ar_dark', 'ar_dust', 'ar_fox', 'ar_goat', 'ar_hare', 'ar_hound', 'ar_lizard', 'ar_loose', 'ar_owl', 'ar_rare_dust', 'ar_rare_ram', 'ar_rare_vulture', 'ar_sifter', 'ar_viper', 'ar_vulture', 'ar_wing_all', 'ar_wing_keeper', 'ar_wing_week'],  # tools/arrebol_art.py
     'erythra_tints': ['ey_bear', 'ey_beetle', 'ey_boss_foreman', 'ey_boss_january', 'ey_boss_knock', 'ey_boss_madam', 'ey_boss_shovel', 'ey_boss_soot', 'ey_boss_white', 'ey_drift', 'ey_fox', 'ey_hare', 'ey_melt', 'ey_mole', 'ey_moth', 'ey_owl', 'ey_presser', 'ey_rare_bear', 'ey_rare_engine', 'ey_rare_fox', 'ey_shoveller', 'ey_soot_mole', 'ey_soot_moth', 'ey_stag', 'ey_white_stag', 'ey_white_walker', 'ey_white_wolf', 'ey_wing_flake', 'ey_wing_quiet', 'ey_wing_still', 'ey_wolf'],  # tools/erythra_art.py
     'under_tints': ['un_boss_dark', 'un_boss_eater', 'un_boss_hand', 'un_boss_herd', 'un_boss_sergeant', 'un_boss_twins', 'un_boss_well', 'un_centaur', 'un_crocolisk', 'un_geomancer', 'un_grunt', 'un_hyena', 'un_kodo', 'un_lizard', 'un_quilboar', 'un_raptor', 'un_rare_kodo', 'un_rare_raptor', 'un_rare_roc', 'un_scorpion', 'un_snuffer', 'un_vulture', 'un_wing_feet', 'un_wing_sun'],
@@ -448,6 +450,33 @@ ALL_SPRITES = {s for v in SHEETS.values() for s in v}
 #: FIRST MATCH WINS, so order matters - the specific sits above the general. Each entry is
 #: (compiled pattern on the creature NAME, sprite id).
 _RULES = [
+    # KONGSFALL (generated by tools/levelling_zone.py; do not edit by hand)
+    (r"^Hollow\ Sentry$", "th_hollow_sentry"),
+    (r"^Court\ Herald$", "th_court_herald"),
+    (r"^Moonlit\ Hound$", "th_moon_hound"),
+    (r"^Drifting\ Nightbell$", "th_nightbell"),
+    (r"^Gilt\ Crab$", "th_gilt_crab"),
+    (r"^Crown\ Beetle$", "th_crown_beetle"),
+    (r"^Black\-Glass\ Raven$", "th_glass_raven"),
+    (r"^Perihel,\ the\ Comet\ Hound$", "th_rare_comethound"),
+    (r"^Vitrine,\ Queen\ of\ Black\ Glass$", "th_rare_glassqueen"),
+    (r"^The\ Sentry\ Nobody\ Relieved$", "th_rare_lastsentry"),
+    (r"^Under\-Usher$", "th_under_usher"),
+    (r"^Gilded\ Halberd$", "th_gilded_halberd"),
+    (r"^Loose\ Petition$", "th_loose_petition"),
+    (r"^Candle\ on\ the\ Stairs$", "th_stair_candle"),
+    (r"^Hung\-Up\ Hailstorm$", "th_hung_hail"),
+    (r"^Ostiar\ of\ the\ Hundred\ Keys$", "th_boss_usher"),
+    (r"^Every\ Petition\ Ever\ Sent$", "th_boss_petitions"),
+    (r"^The\ Regent\ on\ Her\ Strings$", "th_boss_regent"),
+    (r"^Nimbara,\ Keeper\ of\ the\ Coats$", "th_boss_coats"),
+    (r"^Prince\ Audric,\ Next\ in\ Line$", "th_boss_nextinline"),
+    (r"^Astravane,\ Who\ Came\ to\ the\ Light$", "th_boss_stardragon"),
+    (r"^Gold\ Grub$", "th_gold_grub"),
+    (r"^Hollowshell,\ Who\ Wears\ a\ Crown$", "th_boss_hollowshell"),
+    (r"^Starfry$", "th_starfry"),
+    (r"^Noctiluca,\ the\ Night\ That\ Swims$", "th_boss_noctiluca"),
+    # end of kongsfall
     # HJARTESLAG (generated by tools/levelling_zone.py; do not edit by hand)
     (r"^Sky\ Lamprey$", "th_sky_lamprey"),
     (r"^Lantern\ Mite$", "th_lantern_mite"),
@@ -2644,6 +2673,11 @@ _RULES = [
     (r"^Keeper\ of\ the\ Bellows$", "tw_bellows_man"),
     (r"^The\ Organist,\ Who\ Played\ Her\ to\ Sleep$", "tw_organist"),
     (r"^The\ Lullaby,\ Which\ Nobody\ Finished$", "tw_lullaby"),
+    (r"^Chair\ You\ Weren't\ Offered$", "tw_chair"),
+    (r"^Stopped\ Minute$", "tw_minute"),
+    (r"^Long\ Pause$", "tw_pause"),
+    (r"^Number\ Two,\ Who\ Hasn't\ Finished$", "tw_number_two"),
+    (r"^Number\ Three,\ Who\ Asked\ for\ More\ Time$", "tw_number_three"),
     # end of the mythic wings
     # THE CAVERNS OF TIME'S DUNGEONS (generated by tools/build_caverns_deeps.py; do not edit by hand)
     (r"^Pinch\-Pot\ Beast$", "golem_stone_2"),
