@@ -456,7 +456,9 @@ class LootGenerator:
         total_budget = budget_level(item_level, rarity) * self.STAT_BUDGET_BASE_MULT \
             * rarity_data["stat_budget_multiplier"] * slot_weight * budget_mult
 
-        if valid_templates:
+        # a caster's or a healer's shield rolls like the rest of what they wear (29 Dec 2026, when Elemental and Restoration Shamans took one up): only a fighter's is all Stamina
+        caster_shield = weapon_type == "shield" and stat_template in ("int_caster", "spi_healer") and rarity not in self.STATLESS_RARITIES
+        if valid_templates or caster_shield:
             primary_stats, secondary_stats, suffix_name = self._roll_stats(
                 stat_template, total_budget, rarity_data["bonus_stat_rolls"], rarity,
                 item_level, school=school
@@ -468,7 +470,7 @@ class LootGenerator:
             secondary_stats = {}
             suffix_name = None
         else:
-            # Shields: no stat_template, budget goes entirely to stamina + armor
+            # A fighter's shield: no stat_template, budget goes entirely to stamina + armor
             primary_stats = {"stamina": int(total_budget * 0.6)}
             secondary_stats = {}
             suffix_name = "of Stamina"  # closest real suffix match for a pure-stamina shield roll
@@ -603,7 +605,7 @@ class LootGenerator:
             rarity=rarity,
             armor_type=None,
             weapon_type=weapon_type,
-            stat_template=stat_template if valid_templates else None,
+            stat_template=stat_template if valid_templates or caster_shield else None,
             primary_stats=primary_stats,
             secondary_stats=secondary_stats,
             armor_value=armor_value,

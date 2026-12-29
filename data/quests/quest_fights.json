@@ -12122,8 +12122,8 @@
       ],
       "where": "Kodo Rock",
       "tune": {
-        "health": 3,
-        "damage": 6
+        "health": 3.0,
+        "damage": 6.0
       },
       "torn": [
         "Torn Frostsaber",
@@ -12146,6 +12146,1102 @@
         ]
       },
       "objective": "clw_gorrathul"
+    },
+    "clw_windfury_ridge": {
+      "zone": "Western Mulgore",
+      "at": [
+        150,
+        28
+      ],
+      "radius": 6,
+      "level": 60,
+      "where": "Windfury Ridge",
+      "tune": {
+        "health": 2.5,
+        "damage": 6.0
+      },
+      "waves": [
+        [
+          "Drogath's Ironbinder",
+          "Bound Ember",
+          "Drogath's Ironbinder"
+        ],
+        [
+          "Bound Boulder",
+          "Bound Tide",
+          "Drogath's Ironbinder"
+        ],
+        [
+          "Ironbinder Grathka",
+          "Drogath's Ironbinder"
+        ]
+      ],
+      "intro": "There's no wind on the ridge at all. A ring of shamans is standing with iron in their hands, and on the ends of the chains there are things made of fire and stone, with their heads down.",
+      "between": [
+        "The chains go slack. What was on the end of them looks at you, and it's gone.",
+        "\"He's already finished here,\" says a woman with a hammer. \"You're only cleaning up.\""
+      ],
+      "won": "The iron's in the rock, right up to the head, and there's a bare place on the top of the ridge where the grass has forgotten how to move.",
+      "objective": "clw_windfury_ridge"
+    },
+    "clw_the_taker": {
+      "zone": "Western Mulgore",
+      "at": [
+        100,
+        85
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "elements",
+      "where": "the Golden Plains",
+      "tune": {
+        "health": 3.137,
+        "damage": 4.23
+      },
+      "waves": [
+        [
+          "Drogath the Taker"
+        ]
+      ],
+      "elements": [
+        [
+          "Fire",
+          "Bound Ember",
+          "fire"
+        ],
+        [
+          "Earth",
+          "Bound Boulder",
+          "earth"
+        ],
+        [
+          "Water",
+          "Bound Tide",
+          "water"
+        ],
+        [
+          "Air",
+          "Bound Gale",
+          "air"
+        ]
+      ],
+      "intro": "He's standing in the middle of the plain with four irons burning in his armor. \"Mahgra,\" says Drogath, over your shoulder. \"You're late, and I've done what you were too scared to.\"",
+      "won": "The last iron cracks, and all four of them come out of him at once, and they go up. For a moment there's fire and rain and stone and wind in the sky together, and then it's only a fine evening.",
+      "trial_words": {
+        "title": "Drogath is wearing",
+        "open_name": "Nothing Left to Wear",
+        "open": "The chain breaks! It won't go back to him, and Drogath's standing there with nothing between him and you!",
+        "turns": [
+          "Drogath tears the fire out of his chest, and it burns everybody!",
+          "He drags the stone up over himself like a wall. You'll hardly scratch him until the chain's broken!",
+          "The water closes his wounds, and it doesn't want to!",
+          "The wind howls around his hammer. He's hitting much harder!"
+        ]
+      },
+      "objective": "clw_the_taker"
+    },
+    "clw_last_reader": {
+      "zone": "The Lenswold",
+      "at": [
+        100,
+        90
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "ritual",
+      "school": "arcane",
+      "where": "the Orrery Gardens",
+      "tune": {
+        "health": 2.5,
+        "damage": 5.6
+      },
+      "waves": [
+        [
+          "Vaelithas, the Last Reader"
+        ]
+      ],
+      "intro": "He's sitting in a high-backed chair among the brass planets, with a book open on his knee that isn't there. He holds up one finger without looking at you. \"I'm nearly at the end,\" says Vaelithas.",
+      "won": "The book shuts. Every word that he ever took goes up past you like birds off a field, and there's an old man in the chair with an empty lap. \"How did it end?\" he asks you. Then there's only the chair.",
+      "trial_words": {
+        "title": "The last page, line by line",
+        "verse": "The Closing Verse",
+        "verse_done": "He finishes the verse, and he skips ahead!",
+        "verse_stopped": "You've cut him off in the middle of the verse! He's lost his place!",
+        "hurt": "He flinches, and he has to go back a line.",
+        "ends": "Vaelithas reads the last line, and for a moment there's no such thing as light! He wets his thumb, and he turns back to read it again.",
+        "rage_name": "One More Chapter"
+      },
+      "objective": "clw_last_reader"
+    },
+    "clw_gardens_children": {
+      "zone": "Hinterlands East",
+      "at": [
+        96,
+        34
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "twins",
+      "where": "the garden at Seradane",
+      "tune": {
+        "health": 1.93,
+        "damage": 5.152
+      },
+      "waves": [
+        [
+          "Haelorn, the Grieving Stag"
+        ]
+      ],
+      "twin": "Bramble, Who Can't Find Him",
+      "intro": "They're on either side of a doorway with nothing in it. The stag's got his head down, and the bear's up on his hind legs, and neither of them has noticed that they're both crying.",
+      "won": "You put the staff back in the ground, and the door opens. There's a great deal of roaring coming out of it, about somebody hitting too early, and then a quiet, tired voice says, \"Stop fighting and just pull already.\" The bear's ears go up. The stag's already running.",
+      "trial_words": {
+        "title": "Which of them's worse hurt",
+        "left": "Bramble",
+        "even": "Even",
+        "right": "Haelorn",
+        "apart_name": "Seeing Red",
+        "apart": "{who} can see that the other one's losing, and goes wild!",
+        "down": "{who} goes down. The other one won't leave it like that. Bring them both down, quickly!",
+        "back": "{who} is dragged up onto shaking legs!"
+      },
+      "objective": "clw_gardens_children"
+    },
+    "clw_white_knight": {
+      "zone": "Eastern Plaguelands East",
+      "at": [
+        40,
+        120
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "challenge",
+      "school": "holy",
+      "where": "Darrowshire",
+      "tune": {
+        "health": 3.215,
+        "damage": 5.0
+      },
+      "waves": [
+        [
+          "Ser Isaude Varrane"
+        ]
+      ],
+      "intro": "She's waiting in the road in white armor that she's polished down to the bare steel. There's nothing in her face at all. \"I've read your letter,\" says Ser Isaude. \"Pick up your sword.\"",
+      "won": "Her sword's on the ground, with the hilt turned toward you. She's on her knees, and she's shut her eyes. Valdorien's very heavy, and then you lower it, and it isn't. After a long while she looks up.",
+      "trial_words": {
+        "title": "She's pointing at",
+        "nobody": "Nobody yet",
+        "mark_name": "Called Out",
+        "mark": "Ser Isaude levels her sword at {who}. \"You'd better defend yourself,\" she says.",
+        "met": "{who} stands and meets it! Her sword skids off, and for a moment she looks lost.",
+        "missed": "{who} isn't ready, and the blow lands like a falling wall!",
+        "stagger_name": "Remembering"
+      },
+      "objective": "clw_white_knight"
+    },
+    "clw_the_heist": {
+      "zone": "The Crownlands",
+      "at": [
+        34,
+        204
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "alarm",
+      "where": "the Valcrest Bastide",
+      "tune": {
+        "health": 1.638,
+        "damage": 6.0
+      },
+      "waves": [
+        [
+          "Regent Ismere Valcrest"
+        ]
+      ],
+      "lookout": "Bastide Lookout",
+      "guard": "Bastide House Guard",
+      "intro": "There's a very old woman in a very tall chair, with her back to a brick wall. The brick wall's giggling. \"I did wonder which of you would come back,\" says the Regent, and she puts down her knitting.",
+      "won": "Behind you there's a crash, and a great deal of dust, and three people are all shouting at once. One of them's young. On the bed in the corner an old king lets out a long breath, and the clock strikes the quarter.",
+      "trial_words": {
+        "title": "The bell",
+        "marks": [
+          "Asleep",
+          "Stirring",
+          "Lamps lit",
+          "Boots on",
+          "Awake"
+        ],
+        "lookout": "Somebody puts his head around the door, and his mouth falls open. Stop him, quickly!",
+        "rung": "The lookout gets to the rope, and the bell goes! There's another guard on the stairs!",
+        "lost": "The bell goes for the fifth time, and the whole Bastide's awake. Senna's already pushing everybody back out of the window."
+      },
+      "objective": "clw_the_heist"
+    },
+    "clw_the_hungry_one": {
+      "zone": "The Scorch",
+      "at": [
+        105,
+        145
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "feast",
+      "where": "the Bone Field",
+      "tune": {
+        "health": 1.566,
+        "damage": 5.702
+      },
+      "waves": [
+        [
+          "Zhul'gorath the Unfilled"
+        ]
+      ],
+      "plates": [
+        "Half-Eaten Imp",
+        "Half-Eaten Felguard"
+      ],
+      "intro": "He's sitting among the ribs of something enormous with a napkin tucked into his armor. He sees the staff, and he stops chewing. \"Oh, no,\" says Zhul'gorath. \"She's dead, and I checked.\"",
+      "won": "You ask him if he's full. He looks at the bones, and he looks at you, and his lip starts to shake. \"No,\" says the demon, in a very small voice, and the staff opens like a cupboard, and he goes inside.",
+      "trial_words": {
+        "title": "Until his next mouthful",
+        "eats": "Zhul'gorath picks up {who} by the leg, and swallows! He's bigger than he was!",
+        "hungry": "He reaches for his plate, and there's nothing on it. He bites his own arm, and howls!",
+        "rage_name": "Better Fed"
+      },
+      "objective": "clw_the_hungry_one"
+    },
+    "clw_kragmaw": {
+      "zone": "Winterspring South",
+      "at": [
+        100,
+        40
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "shell",
+      "school": "frost",
+      "where": "the Moraine",
+      "tune": {
+        "health": 1.907,
+        "damage": 4.23
+      },
+      "waves": [
+        [
+          "Old Kragmaw"
+        ]
+      ],
+      "intro": "What you'd taken for the end of the valley stands up. There are shields in it, and sleds, and hundreds of old furs with the frost on them, and it's looking at Yrsa. \"You missed one!\" she shouts up at it.",
+      "won": "The ice goes out of it with a sound like a frozen lake in spring, and what's left is only people. Yrsa's already walking in among them with a torch.",
+      "trial_words": {
+        "title": "Its shell",
+        "shell_name": "Everybody It Ever Killed",
+        "soft_name": "The Ice Inside",
+        "cracks": "The shell cracks from top to bottom, and there's bare blue ice inside! Hit it now, everybody!",
+        "burst": "It throws itself about, and splinters go everywhere!",
+        "shut": "The heap slides back together, and the ice is gone from sight."
+      },
+      "objective": "clw_kragmaw"
+    },
+    "clw_gravewright": {
+      "zone": "Eastern Plaguelands West",
+      "at": [
+        60,
+        128
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "feast",
+      "where": "the road by the Marris Stead",
+      "tune": {
+        "health": 1.32,
+        "damage": 4.08
+      },
+      "waves": [
+        [
+          "The Gravewright"
+        ]
+      ],
+      "plates": [
+        "Nameless Warden",
+        "Cart Horse, Reassembled"
+      ],
+      "intro": "He climbs down off a cart that's still twitching, and he wipes his hands on his apron. \"I'm looking for a Mrs. Cobb,\" says the Gravewright. \"I only need the inside.\"",
+      "won": "He looks around for another piece, and there aren't any left. Along the road, fifty-four people are standing with their arms folded. \"But how do you do it?\" he asks them, and he falls down.",
+      "trial_words": {
+        "title": "Until he needs a part",
+        "eats": "The Gravewright takes {who} apart in two quick movements, and he patches himself up with it!",
+        "hungry": "He reaches behind him for a spare part, and there's nobody there. Something important falls off him.",
+        "rage_name": "Good as New"
+      },
+      "objective": "clw_gravewright"
+    },
+    "clw_keeper_of_endings": {
+      "zone": "Badlands North",
+      "at": [
+        100,
+        94
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "ritual",
+      "school": "arcane",
+      "where": "the Slot Canyons",
+      "tune": {
+        "health": 2.5,
+        "damage": 5.2
+      },
+      "waves": [
+        [
+          "The Keeper of Endings"
+        ]
+      ],
+      "rule": {
+        "steps": 8
+      },
+      "intro": "It's folded up on top of a grandfather clock like a very large heron, and it's counting under its breath. Beyond the canyon there isn't any sky, only a place where the sky was going to be.",
+      "won": "It gets as far as seven, and it forgets what comes after that. Wilhelmina puts her shoulder to the case. The door shuts, the latch clicks, and somewhere a long way off, all at once, it's this evening.",
+      "trial_words": {
+        "title": "It's counting",
+        "verse": "The Stroke of the Hour",
+        "verse_done": "It strikes the hour, and it skips two whole numbers!",
+        "verse_stopped": "You catch the pendulum in the middle of its swing! It's lost count!",
+        "hurt": "It flinches, and it has to count that one again.",
+        "ends": "It gets to the end of the count, and for a moment there's nothing next. There's nothing at all!",
+        "rage_name": "Fewer Tomorrows"
+      },
+      "objective": "clw_keeper_of_endings"
+    },
+    "clw_family_physician": {
+      "zone": "Fenris Isle",
+      "at": [
+        82,
+        104
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "wards",
+      "where": "Bloodmoon Village",
+      "tune": {
+        "health": 2.713,
+        "damage": 5.014
+      },
+      "waves": [
+        [
+          "Doctor Radomir Sangrave"
+        ]
+      ],
+      "keepers": [
+        "Sangrave's Patient",
+        "Sangrave's Patient",
+        "Sangrave's Patient"
+      ],
+      "intro": "There's a man in a red coat at the end of the hall, rolling down his sleeves. Behind him somebody very pale's strapped to a chair. \"Visiting hours are over,\" says Doctor Sangrave. \"Gentlemen, if you wouldn't mind?\"",
+      "won": "The bottles go, all along the wall, one after another. In the yard there are six people holding up silver cups. You put the blade down in the middle of the floor, and it starts to sing.",
+      "trial_words": {
+        "title": "His patients",
+        "ward_name": "Doctor's Orders",
+        "open_name": "Nothing to Hide Behind",
+        "open_title": "The doctor",
+        "back": "The others prop {who} up, and he's on his feet again!",
+        "open": "All three of them are down, and there's nothing between you and the doctor!",
+        "again": "Sangrave snaps his fingers, and three more get up off their beds."
+      },
+      "objective": "clw_family_physician"
+    },
+    "clw_false_prophet": {
+      "zone": "The Cauldron",
+      "at": [
+        42,
+        46
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "ritual",
+      "school": "shadow",
+      "where": "the Black Crust",
+      "tune": {
+        "health": 3.225,
+        "damage": 5.45
+      },
+      "waves": [
+        [
+          "Ghul'mareth, Who Does the Voice"
+        ]
+      ],
+      "intro": "He's sitting back in the chair with his boots up. He puts the horn to his lips, and he takes a breath, and Thaddeck opens the shell. Nothing comes out. Ghul'mareth looks at the horn, and then he looks at you.",
+      "won": "The chain breaks. It's only as thick as a hair, and it makes a noise like a cathedral falling down. In the quiet afterward somebody clears its throat, for the first time in ten thousand years, and it says hello.",
+      "trial_words": {
+        "title": "The prophecy, verse by verse",
+        "verse": "The Walk Into the Sea",
+        "verse_done": "He gets the whole verse out, and your feet start to move by themselves!",
+        "verse_stopped": "You've shouted him down! He's lost the thread!",
+        "hurt": "He bites his tongue, and he has to say that part again.",
+        "ends": "The prophecy ends, and every step that you take's the wrong way!",
+        "rage_name": "Believing It Himself"
+      },
+      "objective": "clw_false_prophet"
+    },
+    "clw_soreth": {
+      "zone": "The Scorch",
+      "at": [
+        26,
+        142
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "shell",
+      "school": "fire",
+      "where": "the Scorched Road",
+      "tune": {
+        "health": 1.515,
+        "damage": 3.58
+      },
+      "waves": [
+        [
+          "Soreth, What's Left Outside"
+        ]
+      ],
+      "intro": "It's twenty feet tall, and it's burning, and it's walking in a perfectly straight line. There's a scrap of blindfold still tied around one horn. Somebody behind you's shouting his name.",
+      "won": "It folds up in the road, and it gets smaller, and it goes on getting smaller, until there's only a man lying there with smoke coming off him. His brother's already on his knees beside him.",
+      "trial_words": {
+        "title": "The hide",
+        "shell_name": "A Century of Temper",
+        "soft_name": "He Can Hear You",
+        "cracks": "The hide splits, and there's a man's face in there, looking out! Hit it now!",
+        "burst": "It lashes out at everything around it!",
+        "shut": "The rage closes over him again."
+      },
+      "objective": "clw_soreth"
+    },
+    "clw_emptied_stair": {
+      "zone": "The Fading Firmament",
+      "at": [
+        55,
+        148
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "gate",
+      "where": "the Emptied Stair",
+      "tune": {
+        "health": 2.5,
+        "damage": 13.798
+      },
+      "help": "Bastivar's Drum",
+      "waves": [
+        [
+          "Stair-Shover",
+          "Stair-Gnawer",
+          "Stair-Shover"
+        ]
+      ],
+      "comes": [
+        "Stair-Gnawer",
+        "Stair-Shover",
+        "Stair-Shover"
+      ],
+      "champions": [
+        "Undermost Knuckle",
+        "Undermost Tooth"
+      ],
+      "boss": "The Undermost",
+      "intro": "Behind you an old man in a green scarf puts his shoulder to a cellar door, and he shuts his eyes. Under your feet something knocks four times. All the lamps on the stair go out but one.",
+      "won": "It goes back down the stair in pieces, and the last piece knocks once, not very hard. \"Can I turn around now?\" asks the old man.",
+      "trial_words": {
+        "runner": "{who} squeezes past you, and goes for the cellar door!",
+        "runs": "Going for the Door",
+        "turned": "You've dragged it back into the line.",
+        "bar": "A bar cracks behind you. Perrin shouts that he's still there.",
+        "lost": "The last bar goes, and the cellar door comes open.",
+        "title": "The cellar door",
+        "until": "until the last of them's through",
+        "champion": [
+          "The landing jumps. Something like a fist's coming up the stair, one step at a time.",
+          "The next one's all teeth, and it's eating the banister."
+        ],
+        "dawn": "The stair falls in. What comes up out of the hole is as big as the landing, and it's lost its temper.",
+        "karghul": "You bang the mace on your shield, once, and it sounds as if there are ten more of them beside you.",
+        "breaks": "The Undermost turns its back on you and leans its whole weight on the cellar door! Hurt it, and make it turn around!",
+        "faced": "It lets go of the door, and comes for you."
+      },
+      "objective": "clw_emptied_stair"
+    },
+    "clw_unhorsed_king": {
+      "zone": "The Scorch",
+      "at": [
+        30,
+        140
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "hunt",
+      "waves": [
+        [
+          "The Unhorsed King"
+        ]
+      ],
+      "where": "the Scorched Road",
+      "tune": {
+        "health": 3.0,
+        "damage": 11.076
+      },
+      "torn": [
+        "Rider on the Chain",
+        "Lancer on the Chain"
+      ],
+      "intro": "He's at the other end of the road, and he fills it. Behind him there's the sound of sixty people walking in step. The King lowers his lance. He isn't in any hurry.",
+      "won": "He goes over sideways, very slowly, like a tower. For the first time in four hundred years his boots touch the ground. He looks at them. \"Oh,\" says the King, and he sits down, and then there's only the armor.",
+      "trial_words": {
+        "title": "The King's this many lengths off",
+        "here": "On you",
+        "bite": "He goes straight through all of you without slowing down! It'll take him a while to come around!",
+        "held": "He stumbles, and he loses {n}!",
+        "torn": [
+          "A link of the chain snaps, and somebody on the end of it comes at you with her eyes shut!",
+          "Another one's pulled loose! He doesn't know where he is!"
+        ],
+        "lines": [
+          "Something black and burning goes past you at a gallop. It's Cinder, and he's got hold of the chain in his teeth.",
+          "Sixty people have stopped walking. For the first time ever, he's got to pull."
+        ]
+      },
+      "objective": "clw_unhorsed_king"
+    },
+    "clw_general_vastarr": {
+      "zone": "The Salt Road",
+      "at": [
+        28,
+        36
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "challenge",
+      "waves": [
+        [
+          "General Vastarr",
+          "Vastarr's Provost",
+          "Vastarr's Provost"
+        ]
+      ],
+      "where": "the Broken Column",
+      "tune": {
+        "health": 4.113,
+        "damage": 6.72
+      },
+      "intro": "The road stops ten paces short of its own beginning. Between the two ends there's a general, twelve feet tall and covered in medals, and when he turns his head you can see that there's nobody inside the collar. \"You're late,\" says the uniform, \"so fall in!\"",
+      "won": "The medals come off one by one and roll away down the road. The coat stands there a moment longer. \"By whose order?\" it wants to know. Behind you, on top of a wagon, somebody unfolds a piece of paper.",
+      "trial_words": {
+        "title": "Called out",
+        "nobody": "He's looking along the line",
+        "mark_name": "Called Out by the General",
+        "mark": "\"One pace forward, {who}!\" He wants {who} to answer him, and nobody else will do.",
+        "met": "{who} answers him, right in the medals! General Vastarr hasn't got anything to say to that!",
+        "missed": "\"Nothing to say for yourself?\" says the General, and he takes it out on everybody!",
+        "stagger_name": "Answered Back"
+      },
+      "objective": "clw_general_vastarr"
+    },
+    "clw_overburden": {
+      "zone": "Southern Thousand Needles",
+      "at": [
+        18,
+        122
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "shell",
+      "school": "nature",
+      "where": "the Anvil",
+      "tune": {
+        "health": 1.935,
+        "damage": 3.03
+      },
+      "waves": [
+        [
+          "Overburden"
+        ]
+      ],
+      "intro": "It comes over the edge of the Anvil like a landslide that's changed its mind. There are eleven faces in it, and they're all looking past you, at a small hill with its back to the mesas.",
+      "won": "It stops, and it leans, and it all goes quietly downhill. When the dust clears there's a ring of stones around the little hill, and she's put her head down on the nearest.",
+      "trial_words": {
+        "title": "The heap",
+        "shell_name": "Tons of Loose Rock",
+        "soft_name": "What They Left In",
+        "cracks": "One whole side of it slips away, and there's something soft and red in the middle! Hit it now, everybody!",
+        "burst": "It comes down on top of everybody like a cartload of bricks!",
+        "shut": "The rocks roll back uphill, and the red's covered over."
+      },
+      "objective": "clw_overburden"
+    },
+    "clw_false_flame": {
+      "zone": "The Ashen Reach",
+      "at": [
+        108,
+        72
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "rising",
+      "school": "fire",
+      "where": "the Cinder Flats",
+      "tune": {
+        "health": 3.192,
+        "damage": 3.031
+      },
+      "waves": [
+        [
+          "The Other Cindraleth"
+        ]
+      ],
+      "spring": "Borrowed Spark",
+      "intro": "He's got a crown on, and it's too big for him. \"I'm Cindraleth,\" he roars, \"and I'm sick of you!\" The staff in your hand clears its throat.",
+      "won": "He goes down, and down, and the crown falls over his ears. At the end there's a flame no bigger than a match, standing in the middle of all that ash with its back to you. Bran Ivers takes off his helmet, and he puts down the bucket.",
+      "trial_words": {
+        "title": "How hot it is",
+        "top": "The rocks are running! It can't get any hotter than this, and he's still shouting!",
+        "spring": "A spark drops off his crown, and it starts to run back to him!",
+        "falls": "That one's out! He shrinks, and the air's a little cooler."
+      },
+      "objective": "clw_false_flame"
+    },
+    "clw_dead_letter": {
+      "zone": "Deadwind East",
+      "at": [
+        49,
+        44
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "hunt",
+      "waves": [
+        [
+          "The Dead Letter"
+        ]
+      ],
+      "where": "the Broken Bridge",
+      "tune": {
+        "health": 3.0,
+        "damage": 12.198
+      },
+      "torn": [
+        "Unopened Bill",
+        "Unsent Apology"
+      ],
+      "intro": "There's a woman with gray hair sitting against the rail with a mailbag in her arms. Around her the air's white. It isn't snowing. It's envelopes, thousands and thousands of them, and they've got a sort of a face.",
+      "won": "The wind drops, and they all come down at once, very slowly, and they lie on the bridge like a fall of snow. One of them's landed on your boot. It's addressed in crayon.",
+      "trial_words": {
+        "title": "The Dead Letter's this many lengths off",
+        "here": "On you",
+        "bite": "It goes through everybody like a gale, and there's blood on the envelopes! It'll have to turn around!",
+        "held": "You've pinned a corner of it to the bridge! It loses {n}!",
+        "torn": [
+          "A whole bundle's torn loose, and it stands up, and it's got a red stamp on it!",
+          "Something falls out of the wind, folded very small, and it starts to unfold."
+        ],
+        "lines": [
+          "\"Is that my bow?\" says the woman at the rail, without opening her eyes. \"You're dropping your elbow.\"",
+          "There's an old man running up the road, waving his hat, and shouting that it's him, he's Toby!"
+        ]
+      },
+      "objective": "clw_dead_letter"
+    },
+    "clw_lettice": {
+      "zone": "Deadwind West",
+      "at": [
+        142,
+        128
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "wards",
+      "where": "Morgan's Plot",
+      "tune": {
+        "health": 2.75,
+        "damage": 3.583
+      },
+      "waves": [
+        [
+          "Lettice Farrow, Who Kept Them"
+        ]
+      ],
+      "keepers": [
+        "One She Couldn't Lose",
+        "One She Couldn't Lose",
+        "One She Couldn't Lose"
+      ],
+      "intro": "She's a small old woman with her hair in a bun, and the thing in her arms is as black as a well. \"Oh, no,\" says Lettice Farrow. \"You're all so young. Come here to me, and nothing's ever going to happen to you.\"",
+      "won": "She's got nobody left to hold. She looks down at the scythe, and she looks up, and there's a dead man coming between the graves in a crooked tie.",
+      "trial_words": {
+        "title": "Those she's holding on to",
+        "ward_name": "Won't Let Go",
+        "open_name": "Empty Arms",
+        "open_title": "Lettice",
+        "back": "She puts her hand on {who}, and {who} opens tired eyes and gets up again.",
+        "open": "She's let go of all three of them, and there's nobody left to hold her up!",
+        "again": "\"Don't leave me,\" says Lettice, and three more of them come to her out of the dark."
+      },
+      "objective": "clw_lettice"
+    },
+    "clw_vessarin": {
+      "zone": "The Shimmering Flats",
+      "at": [
+        58,
+        28
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "ritual",
+      "school": "arcane",
+      "where": "the Crust",
+      "tune": {
+        "health": 5.92,
+        "damage": 7.2
+      },
+      "waves": [
+        [
+          "Vessarin the Editor"
+        ]
+      ],
+      "intro": "He's standing in the middle of all that white with his sleeves rolled up. He looks at each of you in turn, and he sighs. \"There are too many of you,\" he says at last. \"I think that the sense would be perfectly clear with none.\"",
+      "won": "He's lost his place. He goes back to the top, and there's a tune in the way, and he can't get past it. \"But what's it for?\" he asks you. His own name's got the rune in it. You write it out for him, and he looks at it, and he goes out like a lamp.",
+      "trial_words": {
+        "title": "He's reading you out",
+        "verse": "Reads It Aloud",
+        "verse_done": "He gets to the end of the line, and he draws his brush straight through all of you!",
+        "verse_stopped": "Somebody interrupts him! \"Do you mind?\" he snaps, and he's lost his place!",
+        "hurt": "There's a blot on his sleeve, and he can't stop looking at it.",
+        "ends": "He's got to the last line, and he turns the page. There isn't anything on the other side of it!",
+        "rage_name": "Final Draft"
+      },
+      "objective": "clw_vessarin"
+    },
+    "clw_quarrel": {
+      "zone": "The Fading Firmament",
+      "at": [
+        49,
+        51
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "twins",
+      "where": "the Last Green",
+      "tune": {
+        "health": 5.387,
+        "damage": 4.01
+      },
+      "waves": [
+        [
+          "The Bright Half"
+        ]
+      ],
+      "twin": "The Dark Half",
+      "intro": "One of them's too bright to look at, and the other you can only see because there aren't any stars there. Neither of them will look at the other. \"Oh, so she sent somebody,\" they say, at exactly the same moment.",
+      "won": "You hold up the glass between them. Each of them sees how she looks from the other side. It's a long while before anybody speaks. \"I didn't know that you were cold,\" says the bright one.",
+      "trial_words": {
+        "title": "Who's getting the worst of it",
+        "left": "The dark one",
+        "even": "Even",
+        "right": "The bright one",
+        "apart_name": "Always Me",
+        "apart": "{who} sees that she's losing, and she isn't having it!",
+        "down": "{who} falls down on the grass. Quickly, before the other one gets the last word!",
+        "back": "\"I hadn't finished!\" shouts the other, and she drags {who} back up by the hair!"
+      },
+      "objective": "clw_quarrel"
+    },
+    "clw_inspector_general": {
+      "zone": "The Thunderhead",
+      "at": [
+        92,
+        24
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "rising",
+      "school": "nature",
+      "where": "the Forecourt",
+      "tune": {
+        "health": 3.26,
+        "damage": 2.788
+      },
+      "waves": [
+        [
+          "Inspector-General Morvath"
+        ]
+      ],
+      "spring": "Frightened Little Squall",
+      "intro": "The whole sky's got its ears back. There's a man standing on it in a very clean uniform, with a leash wrapped around his fist. Behind you, somebody's tapping a saucer with a spoon.",
+      "won": "The leash parts, and the sky stands up. It turns its great black head and looks at Inspector-General Morvath for quite some time. Then it hears a spoon on a saucer, and it doesn't care about him anymore.",
+      "trial_words": {
+        "title": "How bad the storm is",
+        "top": "He's got the storm wound up as far as it'll go, and it's screaming!",
+        "spring": "Another little squall runs in to hide under the big one, and the wind gets up!",
+        "falls": "That one's blown itself out, and the wind drops a little. Mrs. Abernathy's still calling."
+      },
+      "objective": "clw_inspector_general"
+    },
+    "clw_little_ammer": {
+      "zone": "Silverpine North",
+      "at": [
+        104,
+        54
+      ],
+      "radius": 5,
+      "level": 60,
+      "trial": "vigil",
+      "where": "the Dead Field",
+      "tune": {
+        "health": 2.5,
+        "damage": 2.76
+      },
+      "guest": {
+        "name": "Bellamy Ott",
+        "class": "Paladin",
+        "health": 1.0,
+        "starts": 0.8
+      },
+      "waves": [
+        [
+          "Tries the Door Handle",
+          "Stands at the Window"
+        ]
+      ],
+      "comes": [
+        [
+          "Tries the Door Handle",
+          "Stands at the Window"
+        ],
+        [
+          "Tries the Door Handle",
+          "Stands at the Window",
+          "Tries the Door Handle"
+        ]
+      ],
+      "boss": "The Small Hours",
+      "intro": "Bellamy Ott puts his stool down in the middle of the field, and he pats the dark as if it was a cow, and he asks it where he'd got to. All around the edge of the field, something's taken hold of the gate.",
+      "won": "It lifts at last. It goes up like a blanket off a bed, and there's a line of pink along the bottom of it, and all the birds in Silverpine go off at once. Bellamy's still talking. He hasn't noticed yet.",
+      "trial_words": {
+        "title": "Till a quarter to six",
+        "asleep": "Telling It About the Dog",
+        "lost": "Bellamy Ott stops in the middle of a sentence, and he doesn't start again.",
+        "hours": [
+          "It's two o'clock. He's on to his schooldays, and there are more of them at the gate.",
+          "It's three o'clock. There's a gray light, and it goes out again, as if somebody'd shut a door on it.",
+          "It's four in the morning, and all of them stand back. Something's come that looks just like the ceiling does when you can't sleep."
+        ],
+        "boss_says": "\"What's the use of going on about it?\" say the Small Hours. \"It isn't going to be morning.\"",
+        "breath": "A Long Tired Sigh",
+        "drawn": "It sighs, and Bellamy forgets what he was going to say.",
+        "stopped": "It can't get its breath! \"As I was saying,\" says Bellamy Ott."
+      },
+      "objective": "clw_little_ammer"
+    },
+    "clw_saint_auremond": {
+      "zone": "Western Plaguelands South",
+      "at": [
+        98,
+        122
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "challenge",
+      "school": "holy",
+      "waves": [
+        [
+          "The Saint of the Bridge",
+          "Marble Squire",
+          "Marble Squire"
+        ]
+      ],
+      "where": "Sorrow Hill",
+      "tune": {
+        "health": 2.6,
+        "damage": 5.6
+      },
+      "intro": "It's nine feet tall and as white as milk, and it's standing with one foot on a grave. It hasn't got any eyes, only the place where a sculptor left them smooth. \"Have you kept your oath?\" says the Saint.",
+      "won": "An old dead shepherd walks up to it with his hands in his pockets, and he tells it something, quietly. The stone cracks from the crown to the heel. The last thing to go is the smile.",
+      "trial_words": {
+        "title": "Called to answer",
+        "nobody": "It's looking from one of you to the next",
+        "mark_name": "Asked by the Saint",
+        "mark": "It points a broken finger at {who}. \"Have you kept your oath?\" Only {who} can answer that.",
+        "met": "{who} looks it in the eye, and doesn't move! The Saint hasn't got another question!",
+        "missed": "{who} stammers, and the Saint brings the sword down!",
+        "stagger_name": "Lost for Words"
+      },
+      "objective": "clw_saint_auremond"
+    },
+    "clw_undertaker": {
+      "zone": "Where Theramore Was",
+      "at": [
+        74,
+        58
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "rising",
+      "school": "frost",
+      "where": "the Rim",
+      "tune": {
+        "health": 1.965,
+        "damage": 3.892
+      },
+      "waves": [
+        [
+          "The Undertaker of Tides"
+        ]
+      ],
+      "spring": "Stolen Stream",
+      "intro": "It gets up out of the crater with water running down it in ropes. It's got a black hat on, or something like one, and it's got a row of bottles on its belt. It holds one of them up to the light, and it looks at the bay.",
+      "won": "Every bottle on its belt goes at once. Out in the bay a man stands up in a rowing boat with a cat under his arm. The Harbormaster shouts something that might be \"now,\" and you pull out the stopper.",
+      "trial_words": {
+        "title": "How high the water is",
+        "top": "It's over your heads! It can't come up any higher than this!",
+        "spring": "Another stream comes running down the rocks to it, and the water's rising!",
+        "falls": "That's stopped one of them up! The water goes down with a gurgle."
+      },
+      "objective": "clw_undertaker"
+    },
+    "clw_hollow_wyrm": {
+      "zone": "Aurelion",
+      "at": [
+        186,
+        54
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "shell",
+      "school": "fire",
+      "where": "the Skydocks",
+      "tune": {
+        "health": 1.623,
+        "damage": 3.03
+      },
+      "waves": [
+        [
+          "The Hollow Wyrm"
+        ]
+      ],
+      "intro": "She fills the whole dock from end to end, all brass and gray plate, and there's a ribbon on her nose. She turns her head to look at you. There's a lamp in each of her eyes, and there's nobody behind them.",
+      "won": "She rears up, and there's a hole in her chest the size of a hatbox. A very small old gnome in a waistcoat is climbing the scaffolding with something ticking under his arm. \"Hold still, my girl,\" says Fennimore.",
+      "trial_words": {
+        "title": "The plating",
+        "shell_name": "Ascendancy Armor Plate",
+        "soft_name": "Where the Heart Goes",
+        "cracks": "Every screw on her turns at once, the wrong way, and the plates drop open! Get in there, everybody!",
+        "burst": "Loose screws go everywhere like hail!",
+        "shut": "She does herself up again, from the tail to the chin."
+      },
+      "objective": "clw_hollow_wyrm"
+    },
+    "clw_cure_all": {
+      "zone": "The Long Gutter",
+      "at": [
+        51,
+        46
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "feast",
+      "where": "the Dipping Yard",
+      "tune": {
+        "health": 2.2,
+        "damage": 4.8
+      },
+      "waves": [
+        [
+          "Fairweather's Cure-All"
+        ]
+      ],
+      "plates": [
+        "Satisfied Customer",
+        "Repeat Customer"
+      ],
+      "intro": "It heaps itself up out of the drains, green and shining, and every mouth on it's got the same nice smile. \"You look tired,\" it says, very kindly, with all of them. On your arm, somebody who's a hundred and six opens one eye.",
+      "won": "It's run out of things to make better. It starts on its own hand, and it finds that there's something wrong with that, and something wrong with the arm. And then there's a snake around it, twice, with her tail in her teeth, and she's pulling tight.",
+      "trial_words": {
+        "title": "Until it needs a dose",
+        "eats": "It swallows {who} with a hundred smiles, and all its cuts close up!",
+        "hungry": "It reaches for somebody, and there's nobody there. It takes a bite out of itself, and it doesn't agree with it at all!",
+        "rage_name": "Never Felt Better"
+      },
+      "objective": "clw_cure_all"
+    },
+    "clw_volzerak": {
+      "zone": "Badlands South",
+      "at": [
+        106,
+        77
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "wards",
+      "where": "Angor Fortress",
+      "tune": {
+        "health": 3.355,
+        "damage": 2.788
+      },
+      "waves": [
+        [
+          "Vol'zerak, Wearing Everybody"
+        ]
+      ],
+      "keepers": [
+        "Small Loa, Face On Wrong",
+        "Small Loa, Face On Wrong",
+        "Small Loa, Face On Wrong"
+      ],
+      "intro": "The mask's as big as a door, and it's very hard to look at anything else. \"There's one left,\" it says, in about a thousand voices. The rattle in your hand sits up straight. \"I know every one of those,\" says Jin'thala. \"That's Omi, on the end.\"",
+      "won": "The mask comes down on its face with a bang. Behind it there's a man in his socks. And then the air's full of warm small somethings, all of them talking, and one of them goes past your ear smelling of rain.",
+      "trial_words": {
+        "title": "Faces on wrong",
+        "ward_name": "A Coat Made of Prayers",
+        "open_name": "Just a Man",
+        "open_title": "Vol'zerak",
+        "back": "He jams the mask back down on {who}!",
+        "open": "All of the masks are off, and there's only a man in there! Now, while he's cold!",
+        "again": "He reaches into his coat, and he pulls out three more by the scruff of the neck."
+      },
+      "objective": "clw_volzerak"
+    },
+    "clw_mother_ottilie": {
+      "zone": "The Long Gutter",
+      "at": [
+        144,
+        135
+      ],
+      "radius": 6,
+      "level": 60,
+      "trial": "alarm",
+      "where": "the Snuffed Flame",
+      "tune": {
+        "health": 2.5,
+        "damage": 3.295
+      },
+      "waves": [
+        [
+          "Mother Ottilie, Nobody's Aunt"
+        ]
+      ],
+      "lookout": "Sister on the Watch",
+      "guard": "Sister Off the Stairs",
+      "intro": "She's at her desk with her spectacles on, and she looks up, and she smiles, and she holds out a paper bag. \"Now, which of you's going to tell me who sent you?\" says Mother Ottilie. Behind her there's a mirror with a chair in it.",
+      "won": "The frost runs up the blade, and there's a sound of eighty candles going out. In the doorway there are thirty girls in their nightgowns, and they're not looking at you. They're looking at the mirror.",
+      "trial_words": {
+        "title": "The chapter bell",
+        "marks": [
+          "All asleep",
+          "A door creaks",
+          "Candles lit",
+          "On the stairs",
+          "Everybody up"
+        ],
+        "lookout": "A sister comes around the corner with a lantern, and she stops dead. Catch her, before she gets to the rope!",
+        "rung": "The bell goes, and there are bare feet on the stairs!",
+        "lost": "The bell goes for the fifth time. The whole chapter's in the doorway, and she's put her spectacles back on, and she's crying. Emeric pulls you out."
+      },
+      "objective": "clw_mother_ottilie"
     }
   }
 }

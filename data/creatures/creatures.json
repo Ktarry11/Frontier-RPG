@@ -20222,8 +20222,8 @@
     "Bound Gale": {
       "template": "elemental_caster",
       "level_range": [
-        51,
-        51
+        60,
+        60
       ],
       "is_boss": false,
       "ability_kit": "bound_gale"
@@ -67796,6 +67796,742 @@
       ],
       "is_boss": false,
       "ability_kit": "torn_jungle_queen"
+    },
+    "Drogath the Taker": {
+      "template": "humanoid_caster",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "drogath_the_taker",
+      "boss_multiplier": 2.4,
+      "tune": {
+        "health": 2.4,
+        "damage": 1.6
+      }
+    },
+    "Ironbinder Grathka": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "ironbinder_grathka",
+      "boss_multiplier": 2.2,
+      "tune": {
+        "health": 1.8,
+        "damage": 2.0
+      }
+    },
+    "Drogath's Ironbinder": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "drogaths_ironbinder"
+    },
+    "Bound Ember": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "bound_ember"
+    },
+    "Bound Boulder": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "bound_boulder"
+    },
+    "Bound Tide": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "bound_tide"
+    },
+    "Vaelithas, the Last Reader": {
+      "template": "humanoid_caster",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "vaelithas,_the_last_reader",
+      "boss_multiplier": 2.4,
+      "tune": {
+        "health": 4.6,
+        "damage": 3.6
+      }
+    },
+    "Haelorn, the Grieving Stag": {
+      "template": "beast_large",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "haelorn,_the_grieving_stag",
+      "boss_multiplier": 2.2,
+      "tune": {
+        "health": 1.6,
+        "damage": 2.7
+      }
+    },
+    "Bramble, Who Can't Find Him": {
+      "template": "beast_large",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "bramble,_who_cant_find_him",
+      "boss_multiplier": 2.2,
+      "tune": {
+        "health": 1.6,
+        "damage": 2.7
+      }
+    },
+    "Ser Isaude Varrane": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "ser_isaude_varrane",
+      "boss_multiplier": 2.4,
+      "tune": {
+        "health": 3.0,
+        "damage": 2.0
+      }
+    },
+    "Regent Ismere Valcrest": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "regent_ismere_valcrest",
+      "boss_multiplier": 2.4,
+      "tune": {
+        "health": 3.0,
+        "damage": 2.0
+      }
+    },
+    "Bastide Lookout": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "bastide_lookout"
+    },
+    "Bastide House Guard": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "bastide_house_guard"
+    },
+    "Zhul'gorath the Unfilled": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "zhulgorath_the_unfilled",
+      "boss_multiplier": 2.4,
+      "tune": {
+        "health": 2.8,
+        "damage": 1.8
+      }
+    },
+    "Half-Eaten Imp": {
+      "template": "demon_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "half_eaten_imp"
+    },
+    "Half-Eaten Felguard": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "half_eaten_felguard"
+    },
+    "Old Kragmaw": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "old_kragmaw",
+      "boss_multiplier": 2.4,
+      "tune": {
+        "health": 2.6,
+        "damage": 2.0
+      }
+    },
+    "The Gravewright": {
+      "template": "humanoid_caster",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "the_gravewright",
+      "boss_multiplier": 2.4,
+      "tune": {
+        "health": 2.8,
+        "damage": 1.9
+      }
+    },
+    "Nameless Warden": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "nameless_warden"
+    },
+    "Cart Horse, Reassembled": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "cart_horse,_reassembled"
+    },
+    "The Keeper of Endings": {
+      "template": "elemental_caster",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "the_keeper_of_endings",
+      "boss_multiplier": 2.4,
+      "tune": {
+        "health": 4.0,
+        "damage": 3.2
+      }
+    },
+    "Doctor Radomir Sangrave": {
+      "template": "humanoid_caster",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "doctor_radomir_sangrave",
+      "boss_multiplier": 2.4,
+      "tune": {
+        "health": 2.0,
+        "damage": 2.0
+      }
+    },
+    "Sangrave's Patient": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sangraves_patient"
+    },
+    "Ghul'mareth, Who Does the Voice": {
+      "template": "humanoid_caster",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "ghulmareth,_who_does_the_voice",
+      "boss_multiplier": 2.4,
+      "tune": {
+        "health": 3.8,
+        "damage": 3.2
+      }
+    },
+    "Soreth, What's Left Outside": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "soreth,_whats_left_outside",
+      "boss_multiplier": 2.4,
+      "tune": {
+        "health": 2.6,
+        "damage": 2.0
+      }
+    },
+    "The Undermost": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "the_undermost",
+      "boss_multiplier": 2.4,
+      "tune": {
+        "health": 2.0,
+        "damage": 2.2
+      }
+    },
+    "Undermost Knuckle": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "undermost_knuckle"
+    },
+    "Undermost Tooth": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "undermost_tooth"
+    },
+    "Stair-Gnawer": {
+      "template": "beast_basic",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "stair_gnawer"
+    },
+    "Stair-Shover": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "stair_shover"
+    },
+    "The Unhorsed King": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "the_unhorsed_king",
+      "boss_multiplier": 2.4,
+      "tune": {
+        "health": 2.1,
+        "damage": 3.0
+      }
+    },
+    "Rider on the Chain": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "rider_on_the_chain"
+    },
+    "Lancer on the Chain": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "lancer_on_the_chain"
+    },
+    "General Vastarr": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "general_vastarr",
+      "boss_multiplier": 2.4,
+      "tune": {
+        "health": 2.4,
+        "damage": 2.4
+      }
+    },
+    "Vastarr's Provost": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "vastarrs_provost"
+    },
+    "Overburden": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "overburden",
+      "boss_multiplier": 2.6,
+      "tune": {
+        "health": 2.6,
+        "damage": 2.6
+      }
+    },
+    "The Other Cindraleth": {
+      "template": "elemental_caster",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "the_other_cindraleth",
+      "boss_multiplier": 2.4,
+      "tune": {
+        "health": 2.6,
+        "damage": 2.4
+      }
+    },
+    "Borrowed Spark": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "borrowed_spark"
+    },
+    "The Dead Letter": {
+      "template": "elemental_caster",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "the_dead_letter",
+      "boss_multiplier": 2.4,
+      "tune": {
+        "health": 2.1,
+        "damage": 3.0
+      }
+    },
+    "Unopened Bill": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "unopened_bill"
+    },
+    "Unsent Apology": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "unsent_apology"
+    },
+    "Lettice Farrow, Who Kept Them": {
+      "template": "demon_caster",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "lettice_farrow,_who_kept_them",
+      "boss_multiplier": 2.3,
+      "tune": {
+        "health": 2.4,
+        "damage": 2.4
+      }
+    },
+    "One She Couldn't Lose": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "one_she_couldnt_lose"
+    },
+    "Vessarin the Editor": {
+      "template": "humanoid_caster",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "vessarin_the_editor",
+      "boss_multiplier": 2.3,
+      "tune": {
+        "health": 2.6,
+        "damage": 2.4
+      }
+    },
+    "The Bright Half": {
+      "template": "demon_caster",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "the_bright_half",
+      "boss_multiplier": 2.0,
+      "tune": {
+        "health": 1.5,
+        "damage": 1.9
+      }
+    },
+    "The Dark Half": {
+      "template": "demon_caster",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "the_dark_half",
+      "boss_multiplier": 2.0,
+      "tune": {
+        "health": 1.5,
+        "damage": 1.9
+      }
+    },
+    "Inspector-General Morvath": {
+      "template": "humanoid_caster",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "inspector_general_morvath",
+      "boss_multiplier": 2.3,
+      "tune": {
+        "health": 2.6,
+        "damage": 2.4
+      }
+    },
+    "Frightened Little Squall": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "frightened_little_squall"
+    },
+    "The Small Hours": {
+      "template": "demon_caster",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "the_small_hours",
+      "boss_multiplier": 1.9,
+      "tune": {
+        "health": 2.0,
+        "damage": 2.0
+      }
+    },
+    "Tries the Door Handle": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "tries_the_door_handle"
+    },
+    "Stands at the Window": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "stands_at_the_window"
+    },
+    "The Saint of the Bridge": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "the_saint_of_the_bridge",
+      "boss_multiplier": 2.6,
+      "tune": {
+        "health": 2.4,
+        "damage": 2.4
+      }
+    },
+    "Marble Squire": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "marble_squire"
+    },
+    "The Undertaker of Tides": {
+      "template": "elemental_caster",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "the_undertaker_of_tides",
+      "boss_multiplier": 2.5,
+      "tune": {
+        "health": 2.6,
+        "damage": 2.4
+      }
+    },
+    "Stolen Stream": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "stolen_stream"
+    },
+    "The Hollow Wyrm": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "the_hollow_wyrm",
+      "boss_multiplier": 2.5,
+      "tune": {
+        "health": 2.6,
+        "damage": 2.6
+      }
+    },
+    "Fairweather's Cure-All": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "fairweathers_cure_all",
+      "boss_multiplier": 2.5,
+      "tune": {
+        "health": 2.4,
+        "damage": 2.4
+      }
+    },
+    "Satisfied Customer": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "satisfied_customer"
+    },
+    "Repeat Customer": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "repeat_customer"
+    },
+    "Vol'zerak, Wearing Everybody": {
+      "template": "humanoid_caster",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "volzerak,_wearing_everybody",
+      "boss_multiplier": 2.3,
+      "tune": {
+        "health": 2.4,
+        "damage": 2.4
+      }
+    },
+    "Small Loa, Face On Wrong": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "small_loa,_face_on_wrong"
+    },
+    "Mother Ottilie, Nobody's Aunt": {
+      "template": "humanoid_caster",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "mother_ottilie,_nobodys_aunt",
+      "boss_multiplier": 2.2,
+      "tune": {
+        "health": 2.6,
+        "damage": 2.4
+      }
+    },
+    "Sister on the Watch": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sister_on_the_watch"
+    },
+    "Sister Off the Stairs": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sister_off_the_stairs"
     }
   }
 }

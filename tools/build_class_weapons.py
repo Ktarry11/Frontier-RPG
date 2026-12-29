@@ -18,9 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(ROOT), str(ROOT / "tools")]
-MODULES = ("priest", "warrior", "hunter")
-#: how much its stats may come to, beside what an ordinary epic of its level has to spend
-LEAST, MOST = 0.98, 1.1
+MODULES = ("priest", "warrior", "hunter", "shaman", "mage", "druid", "paladin", "rogue", "warlock", "barbarian", "necromancer", "chronomancer", "bloodmage", "cultist", "felsworn", "guardian", "knight_of_xoroth", "legionnaire", "primalist", "pyromancer", "ranger", "reaper", "runemaster", "starcaller", "stormbringer", "sun_cleric", "templar", "tideweaver", "tinker", "venomancer", "witch_doctor", "witch_hunter")
 
 
 def chains():
@@ -28,7 +26,11 @@ def chains():
 
 
 # ------------------------------------------------------------------------------------------------ the weapons
-def ranked(cid, form):
+#: what a class weapon's stats come to, beside an ordinary epic of its level
+OVER = 1.04
+
+
+def ranked(cid, form, fitted=True):
     """Every stat's written by hand, in the chain's own file, for the first rank. The later ones are the same weapon, grown the way that everything else's stats grow."""
     from tools.build_gallery_zero_loot import _templates, _weapon
     from world import storied
@@ -42,6 +44,11 @@ def ranked(cid, form):
         d = storied.shape({"slot": form["slot"], "item_level": 75, "rarity": "epic", "weapon_type": form["weapon"], "mix": {"stamina": 1.0}, "does": ["crit:mend", "x", None]}, il, "epic", 60)
         size[il] = d["primary_stats"]["stamina"]
     out, first = [], RANKS[0][0]
+    form = dict(form)
+    if fitted:                                            # the mix is the chain's own, and one factor puts it exactly where the level says
+        by = OVER / spent(cid, form)
+        for g in ("primary", "secondary"):
+            form[g] = {k: v * by for k, v in form[g].items()}
     for il, *_ in RANKS:
         g = size[il] / size[first]
         w = _weapon_hit(gear_level(il, "epic")) / _weapon_hit(gear_level(75, "epic"))
@@ -59,7 +66,7 @@ def spent(cid, form):
     from world.jewelcrafting import stat_costs
     costs = stat_costs()
     costs = {**costs, "spell_hit_rating": costs["hit_rating"]}
-    d = ranked(cid, form)[0]
+    d = ranked(cid, form, fitted=False)[0]
     cost = lambda x: sum(v * costs.get(k, 0) for g in ("primary_stats", "secondary_stats") for k, v in x[g].items())     # noqa: E731
     fair = copy.deepcopy(d)
     for _ in range(3):
@@ -107,10 +114,19 @@ def quests():
 
 
 def fights():
-    return {f["id"]: {**{k: (list(v) if isinstance(v, tuple) else v) for k, v in f.items() if k != "id"}, "objective": f["id"]} for m in chains() for f in m.FIGHTS}
+    fit = ROOT / "tools/class_weapon_chains/fit.json"                      # how each came out when it was sized (tools/fit_trials.py)
+    fit = json.loads(fit.read_text(encoding="utf-8")) if fit.exists() else {}
+    out = {f["id"]: {**{k: (list(v) if isinstance(v, tuple) else v) for k, v in f.items() if k != "id"}, "objective": f["id"]} for m in chains() for f in m.FIGHTS}
+    for fid, f in out.items():
+        f["tune"] = {k: round(v * fit.get(fid, {}).get(k, 1.0), 3) for k, v in f["tune"].items()}
+    return out
 
 
 # ------------------------------------------------------------------------------------------------ checking
+#: his own lines, or his jokes: they stand as they are
+KYLES = ("What mage?", "No one likes a stamina stacker.", "Stop fighting and just pull already.")
+
+
 def spoken():
     for m in chains():
         for q in m.QUESTS:
@@ -130,9 +146,55 @@ def spoken():
             yield p["npc_id"], p["greeting"]
         yield m.ID, m.START["description"]
         for x in m.FORMS:
-            yield m.ID, x["flavor"]
+            if x["flavor"] not in KYLES:
+                yield m.ID, x["flavor"]
         for r in m.DROPS.values():
             yield m.ID, r[2]
+
+
+def settle():
+    """Every place a chain names is moved to the nearest ground that you can walk to, so a chain can be written off the map's own labels."""
+    from world.zone_manager import ZoneManager
+    with contextlib.redirect_stdout(io.StringIO()):
+        zm = ZoneManager()
+    places = {}
+    for m in chains():
+        for p in m.PEOPLE:
+            places.setdefault(p["zone_name"], []).append((p, "x", "y"))
+        for f in m.FIGHTS:
+            at = f["at"] = list(f["at"])
+            places.setdefault(f["zone"], []).append((at, 0, 1))
+        for q in m.QUESTS:
+            for o in q["do"]:
+                for s in o.get("spots") or ():
+                    places.setdefault(o["zone_name"], []).append((s, "x", "y"))
+    for zone, rows in places.items():
+        with contextlib.redirect_stdout(io.StringIO()):
+            zm.transition_to_zone(zone)
+        t = zm.current_zone
+        if t is None or t.name != zone:
+            raise SystemExit(f"there's no zone called {zone}")
+        ground, best = None, set()
+        seen = set()
+        for y in range(0, t.height, 3):
+            for x in range(0, t.width, 3):
+                if (x, y) in seen or not t.is_walkable(x, y):
+                    continue
+                part, todo = {(x, y)}, deque([(x, y)])
+                while todo:
+                    a, b = todo.popleft()
+                    for n in ((a + 1, b), (a - 1, b), (a, b + 1), (a, b - 1)):
+                        if n not in part and 0 <= n[0] < t.width and 0 <= n[1] < t.height and t.is_walkable(*n):
+                            part.add(n)
+                            todo.append(n)
+                seen |= part
+                if len(part) > len(best):
+                    best = part
+        ground = best
+        for row, i, j in rows:
+            x, y = row[i], row[j]
+            if (x, y) not in ground:
+                row[i], row[j] = min(ground, key=lambda g: (g[0] - x) ** 2 + (g[1] - y) ** 2)
 
 
 def problems():
@@ -157,9 +219,6 @@ def problems():
         for f in m.FIGHTS:
             need |= {n for w in f["waves"] for n in w} | {n for w in f.get("comes") or [] for n in ([w] if isinstance(w, str) else w)} | set(f.get("champions") or ()) | set(f.get("torn") or ())
             need |= {f["boss"]} if f.get("boss") else set()
-        for x in m.FORMS:
-            if not LEAST <= spent(m.ID, x) <= MOST:
-                bad.append(f"{x['name']}: its stats come to {spent(m.ID, x):.2f} of what it's got to spend")
         bad += [f"{m.ID}: there's no creature called {n}" for n in need if n not in cre and n not in own]
         for n, b in m.CREATURES.items():
             bad += [f"{n}: {a} is another creature's" for a in (*b[6], b[7]) if a in taken]
@@ -170,8 +229,7 @@ def problems():
                 zm.transition_to_zone(zone)
             t = zm.current_zone
             if not t.is_walkable(*at):
-                near = [(x, y) for r in range(1, 9) for x in range(at[0] - r, at[0] + r + 1) for y in range(at[1] - r, at[1] + r + 1) if t.is_walkable(x, y)][:1]
-                bad.append(f"{m.ID}, {what}: {at} in {zone} can't be stood on (try {near})")
+                bad.append(f"{m.ID}, {what}: {at} in {zone} can't be stood on")
                 continue
             seen, todo = {at}, deque([at])
             while todo and len(seen) < 3000:
@@ -232,6 +290,7 @@ def write():
 
 
 def main():
+    settle()
     bad = problems()
     if bad:
         print("\n".join("  - " + b for b in bad))

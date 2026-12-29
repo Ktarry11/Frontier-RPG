@@ -324,6 +324,10 @@ def wanted_templates(role, char_class, is_caster, templates, armor_type,
     return ["int_caster", class_default]
 
 
+#: Kyle, 29 Dec 2026, about the Shaman's: "All 3 specs use shields." (The third is the Enhancement tank, a build of its own in world/builds.py.)
+SHIELD_CASTERS = ("shaman_elemental", "shaman_restoration")
+
+
 def weapon_plan(char_class, spec, role, is_caster, weapons, may_dw, wants):
     """{main_hand, off_hand, ranged} by weapon type.
 
@@ -420,6 +424,8 @@ def weapon_plan(char_class, spec, role, is_caster, weapons, may_dw, wants):
             plan["off_hand"] = (one(["shield"]) if role == "tank" else None) \
                 or (one(CASTER_OFF_HAND) if is_caster else None)
 
+    if spec in SHIELD_CASTERS:
+        plan["main_hand"], plan["off_hand"] = one(CASTER_ONE_HAND), "shield"
     # A two-hander cannot share the hands with anything.
     mh = plan["main_hand"]
     if mh and types[mh]["hand"] == "two_hand":

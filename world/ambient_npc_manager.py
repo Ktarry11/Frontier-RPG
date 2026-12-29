@@ -253,8 +253,10 @@ class AmbientNPCManager:
         except Exception:
             return True
         for qid in npc.appears_after:
-            q = qm.quests.get(qid)
-            if q is None or q.status != QuestStatus.COMPLETED:
+            # "ready:<quest>": they're there as soon as it's done, because they're who it's handed in to (tools/class_weapon_chains/druid.py)
+            ready = qid.startswith("ready:")
+            q = qm.quests.get(qid.removeprefix("ready:"))
+            if q is None or not (q.status == QuestStatus.COMPLETED or ready and q.status == QuestStatus.READY_TO_TURN_IN):
                 return False
         for qid in getattr(npc, "gone_after", None) or ():
             q = qm.quests.get(qid)

@@ -2492,10 +2492,27 @@ class StatusEffectMixin:
                 damage_flat = int(round(damage_flat * _ws)) + (proc_power(self, proc) if _effect_is_worn(effect) else 0)
             if damage_flat and target is not None and hasattr(target, "take_damage"):
                 school = proc.get("school", effect.damage_school or "physical")
-                target.take_damage(int(damage_flat), school)
-                messages.append(
-                    f"{effect.name} deals {int(damage_flat)} {school} damage "
-                    f"to {target.name}!")
+                # volley: {"bolts": [2, 3], "most": 9, "name": "Lightning Bolt"}: that many of them, one after another, and each that crits lets off one more (Kyle, 29
+                # Dec 2026, about his Elemental Shaman in TBC: "a lightning bolt machine gun")
+                volley = proc.get("volley")
+                if volley:
+                    import random as _random
+                    left, shot, total = _random.randint(*volley["bolts"]), 0, 0
+                    crit = min(.75, max(0.0, float(getattr(self, "crit_chance_spell", 0) or 0) / 100))
+                    while left > 0 and shot < volley["most"] and target.is_alive():
+                        left, shot = left - 1, shot + 1
+                        # each bolt after the first is weaker than the one before it, so that stacking crit can't run away with it
+                        hit = max(1, int(damage_flat * (1 - volley.get("fade", 0)) ** (shot - 1)))
+                        if _random.random() < crit:
+                            hit, left = int(hit * 1.5), left + 1
+                        target.take_damage(hit, school)
+                        total += hit
+                    messages.append(f"{effect.name}: {shot} {volley['name']}{'s' if shot != 1 else ''} hit {target.name} for {total}!")
+                else:
+                    target.take_damage(int(damage_flat), school)
+                    messages.append(
+                        f"{effect.name} deals {int(damage_flat)} {school} damage "
+                        f"to {target.name}!")
                 fired_something = True
 
             # ── payloads added for the unlock_mechanic pass ───────────────

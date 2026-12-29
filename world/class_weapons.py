@@ -118,10 +118,29 @@ def turn(character, item, form, bag=None):
     c = of(item)
     if c is None or form == c["form"] or not any(f["key"] == form for f in forms(item)):
         return False, "It's already that."
-    worn = _worn_in(character, item)
+    worn, bag = _worn_in(character, item), bag or character
+    new = make(c["id"], form, c["rank"])
+    far = "ranged"
+    if worn and (worn == far) != (new.slot == far):          # from the hands to the shooting slot, or back: it comes off, changes, and goes on again
+        if len(bag.inventory) + 2 >= bag.inventory_capacity:
+            return False, "Make some room in your bags first."
+        character.equipment.slots[worn] = None
+        _become(item, form, c["rank"])
+        character.inventory.append(item)
+        if not character.equip_item(item):
+            character._recalculate_derived_stats()
+            if bag is not character:
+                character.inventory.remove(item)
+                bag.inventory.append(item)
+            return True, f"It's {item.name} now, and it's in your bags."
+        if bag is not character:                               # and whatever was there before goes in the bags that the screen's showing
+            for old in [i for i in character.inventory if getattr(i, "is_gear", True)]:
+                character.inventory.remove(old)
+                bag.inventory.append(old)
+        return True, f"It's {item.name} now."
     off = character.equipment.get_equipped("off_hand")
-    if worn == "main_hand" and off is not None and character.equipment._is_two_handed(make(c["id"], form, c["rank"])) \
-            and not character.unequip_item("off_hand", into=bag or character):
+    if worn == "main_hand" and off is not None and character.equipment._is_two_handed(new) \
+            and not character.unequip_item("off_hand", into=bag):
         return False, "Make some room in your bags first, for what's in your other hand."
     _become(item, form, c["rank"])
     if worn:

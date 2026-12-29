@@ -19,9 +19,16 @@ sys.path[:0] = [str(ROOT), str(ROOT / "tools")]
 import sim_endgame as SE                                    # noqa: E402
 import sim_viability as V                                   # noqa: E402
 
-SPECS = {"priest": [("healer", "priest_holy"), ("healer", "priest_discipline"), ("dps", "priest_shadow")],
-         "warrior": [("dps", "warrior_arms"), ("tank", "warrior_protection"), ("dps", "warrior_fury")],
-         "hunter": [("dps", "hunter_beast_mastery"), ("dps", "hunter_marksmanship"), ("dps", "hunter_survival")]}
+def specs_of(m):
+    """[(role in the party, the tree, the build)] for each of a class's builds."""
+    from world.builds import builds
+    every, out = builds(), []
+    for f in m.FORMS:
+        b = next(d for d in every.values() if d["class"] == m.CLASS and d["label"] == f["label"])
+        out.append(("tank" if b["role"] == "tank" else "healer" if b["role"] == "healer" else "dps", b["spec"], f["label"]))
+    return out
+
+
 TIERS = {"fresh": ("fresh", True, False), "h66": ("h66", True, False), "h71": ("h71", True, True), "h73": ("h73", True, True)}
 
 
@@ -108,6 +115,14 @@ def turn(engine, a, trial, kind, careless, roles, plans, ints, chars):
                 return None
         if kind == "gate":
             foe = trial.runner if trial.runner is not None and trial.runner.is_alive() else boss if trial.shove is not None and boss else foe
+        if hasattr(trial, "focus"):
+            foe = trial.focus() or foe
+        if kind == "challenge" and trial.who is a and not trial.ready(a):
+            if not use(engine, a, guards, a):
+                engine.execute_defend(a)
+            return None
+        if kind == "alarm" and foe is not None and getattr(foe, "_trial_role", None) == "lookout" and use(engine, a, ints[id(a)] or [], foe):
+            return None
         if kind == "hunt" and boss is not None and trial.gap <= 2:
             holds = [x for x in a.get_learned_abilities() if trial.held_by(x)]
             if use(engine, a, holds, boss):
@@ -160,13 +175,13 @@ def main():
                         D._TUNES[n] = {"health": h, "damage": d}
             if a.tune:
                 fights()[f["id"]]["tune"] = json.loads(a.tune)
-            for role, spec in SPECS[m.ID]:
+            for role, spec, label in specs_of(m):
                 out = []
                 for g in a.gear.split(","):
                     rows = [one(f["id"], party_with(role, spec), g, i, a.careless, gen, cm) for i in range(a.fights)]
                     w = Counter(r[2] for r in rows)
                     out.append(f"{g} {100 * w['won'] // len(rows)}% ({sum(r[1] for r in rows) / len(rows):.0f} rounds, {sum(r[3] for r in rows) / len(rows):.1f} down, wiped {w['wiped']}, rule {w['the rule']})")
-                print(f"{f['id']:20} {spec:20} " + " | ".join(out), flush=True)
+                print(f"{f['id']:20} {label:20} " + " | ".join(out), flush=True)
 
 
 if __name__ == "__main__":

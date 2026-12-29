@@ -50,6 +50,8 @@ def main():
             try:
                 qm.viewer = p
                 first = qm.quests.get(row["first"])
+                if friend and CW.for_class(lead):                        # your own comes first, so yours is done with
+                    qm.quests[CW.for_class(lead)["first"]].status = QuestStatus.COMPLETED
                 check(first is not None, f"{who}: the first quest isn't there")
                 if first is None:
                     continue
