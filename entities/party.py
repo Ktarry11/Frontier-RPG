@@ -471,7 +471,7 @@ class Party:
         # party's own list in _coop_home: a save in the middle of one saves the party's own people, never a friend's.
         members = getattr(self, "_coop_home", None) or getattr(self, "_trial_home", None) or self.members
         return {
-            "members": [m.to_dict() for m in members if m is not self.player and not getattr(m, "_coop_owner", None)],
+            "members": [m.to_dict() for m in members if m is not self.player and not getattr(m, "_coop_owner", None) and not getattr(m, "_trial_guest", False)],
             "bench": [m.to_dict() for m in self.bench],
             "rows": {m.name: getattr(m, "row", FRONT_ROW)
                      for m in [self.player] + self.all_recruits()},

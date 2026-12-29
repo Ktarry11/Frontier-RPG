@@ -151,7 +151,9 @@ class HostFight:
         """Put the fighters in the host party for the fight. Returns the names of the friends who joined."""
         from entities.character import Character
         player = party.player
-        mine = [m for m in party.members if m is not player]
+        # somebody who's in this fight and isn't anybody's (the man in the bed, combat/encounters/trials.py) stays in it, whoever else comes
+        guests = [m for m in party.members if getattr(m, "_trial_guest", False)]
+        mine = [m for m in party.members if m is not player and m not in guests]
         players = [self.co.id] + [pid for pid in self.joined if pid in self.co.peers][:SLOTS - 1]
         avail = {self.co.id: len(mine)}
         for pid in players[1:]:
@@ -175,7 +177,7 @@ class HostFight:
                 fighters.append(c)
             self.chars[pid] = got
         party._coop_home = self.home
-        party.members = fighters[:SLOTS]
+        party.members = fighters[:SLOTS] + guests
         party._coop_loadouts = dict(self.loadouts)       # each player's own blessings in the Unmapped
         from coop.levelsync import leader_level, sync
         self.sync_cap = leader_level(self.co, leader_pid, player, self.joined)
