@@ -1569,8 +1569,13 @@ class VendorScreen(BaseScreen):
                 lines.append((f"Upgrade for {m.name} (+{gain} item level)", (120, 220, 120)))
             if not users:
                 lines.append(("Nobody in your party can use this.", (230, 95, 85)))
-            elif not ups:
-                lines.append((f"{', '.join(m.name for m in users[:3])} can wear it.", (170, 170, 180)))
+            else:
+                from ui.gear_fit import SIDE, sidegrades
+                sides = sidegrades(item, users)
+                for m, why, _worn in sides[:max(0, 3 - len(ups))]:
+                    lines.append((f"Sidegrade for {m.name} ({why})", SIDE))
+                if not ups and not sides:
+                    lines.append((f"{', '.join(m.name for m in users[:3])} can wear it.", (170, 170, 180)))
         if mode == "buy":
             price = self._unit_price(item)
             lines.append(f"Price: {self._fmt(price)}")

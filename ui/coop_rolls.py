@@ -90,7 +90,7 @@ class RollFrames:
         lines = list(good_lines(good, player))
         worn = None
         try:
-            from ui.gear_fit import who_wants
+            from ui.gear_fit import sidegrades, who_wants
             item = G.unpack(good)
             party = player and getattr(self, "party_of", None)
             members = party(player) if party else [player]
@@ -101,6 +101,11 @@ class RollFrames:
                     lines.append((f"An upgrade for {m.name}: {gain} item level{'s' if gain != 1 else ''} over what "
                                   f"{'you wear' if m is player else 'they wear'} there.", (120, 230, 130)))
                 worn = (ups[0][0], ups[0][2])
+            elif sidegrades(item, users):
+                sides = sidegrades(item, users)
+                for m, why, _w in sides[:3]:
+                    lines.append((f"A sidegrade for {m.name} ({why}).", (135, 190, 240)))
+                worn = (sides[0][0], sides[0][2])
             elif users:
                 names = ", ".join(m.name for m in users[:4])
                 lines.append((f"{names} could wear it, but it isn't an upgrade.", (200, 200, 210)))
