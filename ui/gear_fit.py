@@ -147,7 +147,7 @@ def weigh(m, item, cmap=None):
     has, why = _stats(item), ""
     if row and has & TANK_STATS and "tank" not in jobs:
         why = "for tanking"
-    elif row and has & HEAL_STATS and "healer" not in jobs and theirs != "spi_healer":
+    elif row and has & HEAL_STATS - {"mp5"} and "healer" not in jobs and theirs != "spi_healer":
         why = "for healing"
     slot = eq._resolve_slot(item)
     if slot in ("main_hand", "off_hand"):
@@ -168,6 +168,8 @@ def weigh(m, item, cmap=None):
         why = "for damage"
     if not why and tmpl and theirs and tmpl != theirs and getattr(weakest, "stat_template", None) == theirs:
         why = "other stats"                                         # it would do, and what they've got there now was made for them
+    if weakest is None and slot not in ("main_hand", "off_hand"):
+        why = ""                                                    # anything they can use beats a bare wrist
     if not why and gain > 0:
         return "up", gain, weakest, ""
     if gain < -NEAR or weakest is None or (not why and _shape(item) == _shape(weakest)):
@@ -254,7 +256,34 @@ def strip(renderer, screen, item, party, x, y, w):
     return ROW * len(rows)
 
 
-def under_card(sm, screen, item, box):
+_MARKED = {}
+
+
+def arrow(screen, rect, item, party):
+    """A green arrow in the corner of a bag slot when what's in it would be better for somebody in the party (Kyle's friend, 29 Dec 2026: "I haven't seen
+    any flags yet for upgrade gear even though I have upgrades". He was looking in his bags). -> whether it drew one."""
+    import pygame
+
+    from entities.proficiency import active_spec
+    if party is None or not getattr(item, "is_gear", False) or getattr(item, "bag_capacity", 0):
+        return False
+    who = list(getattr(party, "members", None) or ())
+    now = tuple((id(m), m.level, active_spec(m), getattr(m, "party_role", None), tuple(id(w) for w in m.equipment.slots.values())) for m in who)
+    if _MARKED.get("party") != now:                         # somebody's changed what they're wearing
+        _MARKED.clear()
+        _MARKED["party"] = now
+    key = (id(item), item.name, item.item_level)
+    if key not in _MARKED:
+        _MARKED[key] = bool(who_wants(item, who)[1])
+    if not _MARKED[key]:
+        return False
+    x, y = rect.right - 15, rect.y + 13
+    pygame.draw.polygon(screen, (12, 30, 14), [(x, y - 9), (x - 10, y + 6), (x + 10, y + 6)])
+    pygame.draw.polygon(screen, BETTER, [(x, y - 6), (x - 7, y + 4), (x + 7, y + 4)])
+    return True
+
+
+def under_card(sm, screen, item, box, avoid=()):
     """The same, in a box of its own under an item's card (or over it, where there's no room under). -> the two boxes together."""
     import pygame
 
@@ -268,8 +297,11 @@ def under_card(sm, screen, item, box):
     at = pygame.Rect(box.x, box.bottom + 4, max(box.w, 210), h)
     if at.bottom > screen.get_height():
         at.bottom = box.y - 4
-    if at.y < 0:
-        return box
+    if at.y < 0 or at.collidelist(list(avoid)) >= 0:        # no room over it or under it: beside it, then
+        beside = [pygame.Rect(x, max(0, min(box.y, screen.get_height() - h)), at.w, h) for x in (box.right + 4, box.x - 4 - at.w)]
+        at = next((b for b in beside if screen.get_rect().contains(b) and b.collidelist(list(avoid)) < 0), None)
+        if at is None:
+            return box
     pygame.draw.rect(screen, (14, 14, 22), at, border_radius=6)
     kit.plate(screen, at, (22, 22, 32), (90, 90, 110), 1)
     strip(sm.states[GameState.INVENTORY].renderer, screen, item, party, at.x + 10, at.y + 8, at.w - 20)

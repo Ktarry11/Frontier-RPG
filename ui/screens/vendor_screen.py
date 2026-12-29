@@ -101,8 +101,8 @@ class VendorScreen(BaseScreen):
         self.shop_type = _shops.shop_type(vendor)
         self.gear_shop = not self.tabbed and _shops.is_gear_shop(vendor)
         if self.gear_shop:
-            self.BUY_FILTERS = [("all", "All"), ("weapons", "Weapons"), ("armour", "Armour"),
-                                ("jewellery", "Jewellery"), ("other", "Other"), ("buyback", "Buyback")]
+            self.BUY_FILTERS = [("all", "All"), ("weapons", "Weapons"), ("armour", "Armor"),
+                                ("jewellery", "Jewelry"), ("other", "Other"), ("buyback", "Buyback")]
         #: under the vendor panel of any shop that sells gear: only what someone in the party can use, and the order
         self.gear_controls = not self.tabbed and bool(getattr(vendor, "sells_gear", False))
         self.usable_only = False

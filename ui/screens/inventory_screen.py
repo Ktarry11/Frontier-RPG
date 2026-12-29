@@ -96,7 +96,7 @@ MATERIALS_BOTTOM = 652
 
 #: GEAR SUB-TABS (Kyle, 14 Nov: "Lets make sorting tabs for almost everything bro"). A row above
 #: the backpack grid. (A column down the grid's right edge sat where its scrollbar goes.)
-GEAR_SUBTABS = [("all", "All"), ("armour", "Armour"), ("weapons", "Weapons"), ("jewellery", "Jewellery"),
+GEAR_SUBTABS = [("all", "All"), ("armour", "Armor"), ("weapons", "Weapons"), ("jewellery", "Jewelry"),
                 ("bags", "Bags"), ("recipes", "Recipes"), ("other", "Other")]
 
 
@@ -1094,6 +1094,8 @@ class InventoryScreen(BaseScreen):
             self._say_over(screen, "No items yet. Creatures drop loot when you beat them.", BAG_PANEL)
         elif not shown:
             self._say_over(screen, "Nothing of this kind in your bags.", BAG_PANEL)
+        from ui.gear_fit import arrow, under_card
+        party = self.state_manager.get_party()
         for i, item in ((n, bag.inventory[j]) for n, j in enumerate(shown)):
             rect = self.inventory_rects[i]
             if rect.y < 0:
@@ -1108,6 +1110,7 @@ class InventoryScreen(BaseScreen):
                     from ui.quest_mark import stamp
                     stamp(screen, rect)
             self.renderer.draw_text_shadow(screen, corner, (rect.x + 9, rect.bottom - 23), self.renderer.bold(12), color=CREAM)
+            arrow(screen, rect, item, party)
 
         # ---- Stat comparison / detail panel (hover-based, simple version) ----
         mouse_pos = pygame.mouse.get_pos()
@@ -1168,6 +1171,7 @@ class InventoryScreen(BaseScreen):
                     prev = self.last_tooltip_rect
                     self.last_compare_rects.append(prev)
                 self.last_tooltip_rect = main
+                under_card(self.state_manager, screen, hovered_item, main, avoid=[c for c in self.last_compare_rects if c])      # and who it's for
 
         if self.pending_destroy_item is not None:
             self._render_destroy_confirmation(screen)
