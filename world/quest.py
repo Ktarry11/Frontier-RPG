@@ -426,6 +426,23 @@ class Quest:
         from world.world_buff import times as this_week         # (Kyle, 27 Dec 2026)
         return max(1, int(reward * QUEST_EXP_MULTIPLIER * player_xp_rate() * this_week("quest")))
 
+    def gold_for_experience(self, party, player_level):
+        """The copper that stands in for the experience nobody can use. Kyle, 29 Dec 2026: "Be nice if there was an exp to gold conversion for when
+        players are max level. So there's worth in questing. Includes whole game at max level."
+
+        COPPER_PER_EXP for each point, off what the quest is worth at this level, so a gray quest pays next to nothing. The player's own experience
+        rate and this week's buff don't touch it. Each of the active party at the cap turns over their share; the rest still learn from it. A quest
+        that pays no experience (every daily and callboard notice) pays nothing here either, so there's nothing to farm."""
+        if not self.reward_exp or party is None:
+            return 0
+        from config import MAX_LEVEL
+        from combat.difficulty import COPPER_PER_EXP, quest_xp_multiplier
+        active = [m for m in getattr(party, "members", []) or []]
+        capped = sum(1 for m in active if (getattr(m, "tw_saved", None) or getattr(m, "level", 0) >= MAX_LEVEL))
+        if not capped:
+            return 0
+        return int(self.reward_exp * quest_xp_multiplier(self.quest_level, player_level) * COPPER_PER_EXP * capped / len(active))
+
     @property
     def quest_level(self):
         """The level this quest cons at.

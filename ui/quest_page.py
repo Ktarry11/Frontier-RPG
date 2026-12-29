@@ -158,10 +158,12 @@ class QuestPage(Leaves):
         level = party_average_level(self.state_manager.get_party(), fallback=self.state_manager.player.level)
         out = []
         xp = quest.get_scaled_exp_reward(level) if quest.reward_exp else 0
-        if xp and any(getattr(m, "level", 0) < 60 for m in self.state_manager.get_party().members + self.state_manager.get_party().bench):   # nobody at 60 has any use for it
+        party = self.state_manager.get_party()
+        if xp and any(getattr(m, "level", 0) < 60 for m in party.members + party.bench):   # nobody at 60 has any use for it
             out.append(f"{xp} experience")
-        if quest.reward_gold:
-            out.append(coins(quest.reward_gold))
+        copper = (quest.reward_gold or 0) + quest.gold_for_experience(party, level)         # and at 60 it's paid in gold instead
+        if copper:
+            out.append(coins(copper))
         try:
             from world.faction_manager import get_faction_manager
             fm = get_faction_manager()

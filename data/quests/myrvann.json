@@ -1235,11 +1235,11 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 30
+            "agility": 64
           },
           "secondary_stats": {
-            "attack_power": 83,
-            "hit_rating": 30
+            "attack_power": 58,
+            "crit_chance_physical": 17
           },
           "armor_value": 760,
           "required_level": 60,
@@ -1803,11 +1803,12 @@
           "weapon_type": "bow",
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 27,
-            "stamina": 15
+            "agility": 33,
+            "stamina": 18
           },
           "secondary_stats": {
-            "attack_power": 70
+            "attack_power": 47,
+            "crit_chance_physical": 14
           },
           "armor_value": 0,
           "required_level": 60,
@@ -2019,10 +2020,10 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 11
+            "intellect": 16
           },
           "secondary_stats": {
-            "spell_power": 30,
+            "spell_power": 21,
             "crit_chance_spell": 6
           },
           "armor_value": 214,
@@ -2040,10 +2041,11 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "stamina": 17,
-            "agility": 11
+            "stamina": 14,
+            "agility": 9
           },
           "secondary_stats": {
+            "defense_rating": 13,
             "dodge_rating": 8
           },
           "armor_value": 133,

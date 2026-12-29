@@ -181,6 +181,10 @@ def kill_xp_multiplier(mob_level, party_level):
     return max(0.0, 1.0 - (party_level - mob_level) / float(zd))
 
 
+#: what a point of a quest's experience is worth in copper to somebody at the level cap, the same as Classic paid
+COPPER_PER_EXP = 6
+
+
 def quest_xp_multiplier(quest_level, party_level):
     """Multiplier on a quest's reward_exp.
 

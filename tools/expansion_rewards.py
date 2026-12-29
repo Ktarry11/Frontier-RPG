@@ -120,6 +120,45 @@ PRIZES = {
         ("Hundred-and-Twelfth Knot", "s_haste", "It's six hundred years of mornings, and it's all in the one rope.", "swing:strike", "All the Way Down", "nature"),
         ("Rhyme for a Skinned Knee", "c_haste", "'Who's got it?' somebody says. You flick it out of the door.", "sp_dot", "Out of the Door", "nature"),
     ]),
+    "hlm_everybody_up": (0.58, [
+        ("Half of a Fair Fight", "main_hand", "axe_1h", "s_ap", "It's exactly as good as the other one. There'd been a ruler."),
+        ("Peace-Knotted Longsword", "two_hand", "sword_2h", "p_big", "It takes ages to undo. You've got to use your teeth."),
+        ("Knuckles From Before Breakfast", "main_hand", "fist_weapon", "a_crit", "It's two hundred of those, off the left foot."),
+        ("Ring-Caller's Neckcloth", "neck", ACC, "w_haste", "It's for keeping your voice warm. It carries four miles."),
+        ("Coat Off a Champion's Peg", "chest", "cloth", "c_hit", "Somebody's held that for forty years, and brushed it, with nobody in it."),
+    ]),
+    "hlm_in_the_matter_of": (0.61, [
+        ("Hazel From the First Ring", "t_pardo", "It's gone wild. Nobody's ever fought inside of it.", "parry:ward", "Not on My Own", None),
+        ("Mord's Half of the Log", "w_pure", "There's room on it for one more.", "heal:share", "Budge Up", None),
+        ("King Bjornar's Split Lip", "s_crithit", "He lost, and he lost, and he lost. They all thought the world of him.", "crit:mend", "Got Up Again", None),
+        ("Frog in a Hood", "c_crithaste", "She's still got it. Well, it isn't that frog.", "spell:slow", "Something in Your Hood", None),
+    ]),
+    "stm_whos_that": (0.11, [
+        ("Quarryman's Long Bar", "two_hand", "mace_2h", "s_crit", "It's for when a block doesn't want to be anybody."),
+        ("Chisel for an Eyelash", "main_hand", "dagger", "a_pen", "It's got a new edge on it. Somebody'll be needing it back."),
+        ("Bench-Cloth With an E on It", "back", "cloth", "w_mp5", "She'd carried every one of them on that, so that they'd not be cold."),
+        ("Plumb-Line of the First Mason", "main_hand", "wand", "c_big", "It hangs quite straight. It's the rest of it that's crooked."),
+        ("Gauntlets of the Four Hundredth Sheet", "hands", "plate", "t_parry", "They're very good at lifting something without waking anybody."),
+    ]),
+    "stm_what_did_she_do": (0.13, [
+        ("Granite Dog's Tag", "t_health", "It says 'Stay.' He's thinking about it.", "hit:ward", "Good Dog", None),
+        ("Slate With a Smile Rubbed Out", "m_haste", "WE LOST A COMMA, it says.", "heal:mana", "Read It Out Loud", None),
+        ("Paper From King Orvar's Pocket", "a_haste", "THE BOY WITH THE BUCKET IS LEIF.", "crit:stat", "I Know Who You Are", "agility"),
+        ("Dust Off Somebody's Knees", "c_hit", "There were forty of them up there, and they'd each thought that they were the only one.", "spell:mark", "Was It You as Well", None),
+    ]),
+    "trd_open_the_lids": (0.60, [
+        ("Rod That Turned Round to Look", "two_hand", "polearm", "s_hastecrit", "You set it facing the cloud. It'd sooner be facing home."),
+        ("Spare Spoon of Audgeir's", "main_hand", "dagger", "a_bighaste", "It's very good at lids."),
+        ("Jar With Its Lid Off", "off_hand", "tome", "c_crithaste", "There's nobody in it. It's still a bit warm."),
+        ("Rubber-Legged Stool", "off_hand", "shield", "t_defblock", "You keep your feet up, and you hold on."),
+        ("Bell-Ringer's Mittens", "hands", "cloth", "m_crit", "There's a feather in the left one."),
+    ]),
+    "trd_what_the_pins_are": (0.58, [
+        ("Tenth Pin", "t_dodge", "It's a man with his arm up. He's got the other one round somebody.", "hit:strike", "Let It Be Me", "nature"),
+        ("Crumb of the Cake", "w_haste", "There's cake either way.", "heal:stat", "Either Way", "healing_power"),
+        ("Glass From Under the Bath", "a_ap", "It's gone right down into it, and it's still going.", "swing:splash", "The Rest of It", "nature"),
+        ("Small Shy Spark", "c_nafi", "It doesn't like it when it's loud.", "spell:strike", "If You'd Care To", "nature"),
+    ]),
     # ------------------------------------------------------------------------------ step 4
     "sot_in_the_window": (0.14, [
         ("Harpoon With No Barb", "two_hand", "polearm", "s_bighaste", "They've filed it off. It's for leaning on, now, while you look at her."),

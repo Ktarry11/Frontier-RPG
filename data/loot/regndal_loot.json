@@ -9,12 +9,16 @@
       "required_level": 60,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 82
+        "stamina": 62
       },
       "armor_value": 1851,
       "block_value": 216,
       "stat_template": "str_physical",
-      "item_id": "rgn_shell_with_a_path_up_it"
+      "item_id": "rgn_shell_with_a_path_up_it",
+      "secondary_stats": {
+        "defense_rating": 33,
+        "dodge_rating": 20
+      }
     },
     {
       "name": "Greaves Under Forty Years of Moss",
@@ -23,11 +27,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "strength": 57,
-        "stamina": 73
+        "strength": 48,
+        "stamina": 61
       },
       "secondary_stats": {
-        "defense_rating": 43
+        "defense_rating": 44,
+        "hit_rating": 29
       },
       "armor_type": "plate",
       "armor_value": 1429,
@@ -59,11 +64,12 @@
       "required_level": 60,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 81,
-        "spirit": 81
+        "intellect": 78,
+        "spirit": 78
       },
       "secondary_stats": {
-        "healing_power": 220
+        "healing_power": 225,
+        "haste": 53
       },
       "weapon_damage_min": 163,
       "weapon_damage_max": 221,
@@ -118,11 +124,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "spirit": 20,
-        "intellect": 16
+        "spirit": 26,
+        "intellect": 21
       },
       "secondary_stats": {
-        "healing_power": 88
+        "healing_power": 65,
+        "mp5": 5
       },
       "stat_template": "spi_healer",
       "item_id": "rgn_whisker_wire_band",
@@ -136,11 +143,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 44,
-        "intellect": 44
+        "agility": 38,
+        "intellect": 38
       },
       "secondary_stats": {
-        "attack_power": 77
+        "attack_power": 68,
+        "crit_chance_physical": 21
       },
       "armor_type": "mail",
       "armor_value": 806,
@@ -156,11 +164,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "stamina": 75
+        "stamina": 93
       },
       "secondary_stats": {
-        "defense_rating": 58,
-        "dodge_rating": 39
+        "defense_rating": 38,
+        "hit_rating": 25
       },
       "armor_type": "plate",
       "armor_value": 1429,
@@ -175,11 +183,12 @@
       "required_level": 60,
       "weapon_type": "bow",
       "primary_stats": {
-        "agility": 32,
-        "intellect": 32
+        "agility": 31,
+        "intellect": 31
       },
       "secondary_stats": {
-        "attack_power": 56
+        "attack_power": 57,
+        "haste": 18
       },
       "weapon_damage_min": 253,
       "weapon_damage_max": 342,
@@ -253,11 +262,12 @@
       "required_level": 60,
       "weapon_type": "axe_1h",
       "primary_stats": {
-        "strength": 47,
-        "stamina": 63
+        "strength": 37,
+        "stamina": 50
       },
       "secondary_stats": {
-        "defense_rating": 37
+        "defense_rating": 47,
+        "dodge_rating": 28
       },
       "weapon_damage_min": 297,
       "weapon_damage_max": 402,
@@ -272,10 +282,13 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 51,
-        "stamina": 51
+        "agility": 31,
+        "stamina": 31
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 56,
+        "crit_chance_physical": 17
+      },
       "armor_type": "leather",
       "armor_value": 412,
       "stat_template": "agi_physical",
@@ -288,10 +301,13 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "strength": 46,
-        "agility": 46
+        "strength": 28,
+        "agility": 28
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 50,
+        "crit_chance_physical": 15
+      },
       "stat_template": "agi_physical",
       "item_id": "rgn_tooth_for_a_doorknob"
     }
@@ -322,11 +338,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 40,
-        "stamina": 40
+        "intellect": 27,
+        "stamina": 27
       },
       "secondary_stats": {
-        "spell_power": 52
+        "spell_power": 67,
+        "crit_chance_spell": 19
       },
       "armor_type": "cloth",
       "armor_value": 206,
@@ -340,11 +357,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "stamina": 50
+        "stamina": 55
       },
       "secondary_stats": {
-        "defense_rating": 33,
-        "dodge_rating": 23
+        "defense_rating": 29,
+        "dodge_rating": 18
       },
       "stat_template": "str_physical",
       "item_id": "rgn_font_rim_ring",
@@ -359,10 +376,13 @@
       "required_level": 60,
       "weapon_type": "dagger",
       "primary_stats": {
-        "strength": 63,
-        "agility": 63
+        "strength": 38,
+        "agility": 38
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 68,
+        "crit_chance_physical": 21
+      },
       "weapon_damage_min": 297,
       "weapon_damage_max": 402,
       "attack_speed": 1.7,
@@ -379,11 +399,12 @@
       "required_level": 60,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "strength": 47,
-        "stamina": 63
+        "strength": 39,
+        "stamina": 52
       },
       "secondary_stats": {
-        "defense_rating": 37
+        "defense_rating": 37,
+        "hit_rating": 25
       },
       "weapon_damage_min": 297,
       "weapon_damage_max": 402,
@@ -429,10 +450,13 @@
       "item_level": 79,
       "rarity": "rare",
       "required_level": 60,
-      "primary_stats": {},
+      "primary_stats": {
+        "intellect": 15,
+        "stamina": 15
+      },
       "secondary_stats": {
-        "healing_power": 74,
-        "mp5": 6
+        "healing_power": 44,
+        "haste": 11
       },
       "stat_template": "spi_healer",
       "item_id": "rgn_hymn_sheet,_wet_through"
@@ -446,11 +470,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 52,
-        "intellect": 52
+        "agility": 45,
+        "intellect": 45
       },
       "secondary_stats": {
-        "attack_power": 89
+        "attack_power": 81,
+        "crit_chance_physical": 24
       },
       "armor_type": "mail",
       "armor_value": 953,
@@ -465,11 +490,12 @@
       "required_level": 60,
       "weapon_type": "polearm",
       "primary_stats": {
-        "agility": 98,
-        "intellect": 98
+        "agility": 85,
+        "intellect": 85
       },
       "secondary_stats": {
-        "attack_power": 171
+        "attack_power": 153,
+        "crit_chance_physical": 46
       },
       "weapon_damage_min": 402,
       "weapon_damage_max": 543,
@@ -484,11 +510,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "stamina": 52
+        "stamina": 62
       },
       "secondary_stats": {
-        "defense_rating": 40,
-        "dodge_rating": 27
+        "defense_rating": 33,
+        "dodge_rating": 20
       },
       "armor_type": "plate",
       "armor_value": 989,
@@ -557,11 +583,12 @@
       "required_level": 60,
       "weapon_type": "sword_2h",
       "primary_stats": {
-        "strength": 106,
-        "stamina": 141
+        "strength": 83,
+        "stamina": 111
       },
       "secondary_stats": {
-        "defense_rating": 82
+        "defense_rating": 105,
+        "dodge_rating": 63
       },
       "weapon_damage_min": 402,
       "weapon_damage_max": 543,
@@ -594,11 +621,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "strength": 57,
-        "stamina": 73
+        "strength": 48,
+        "stamina": 61
       },
       "secondary_stats": {
-        "defense_rating": 43
+        "defense_rating": 44,
+        "hit_rating": 29
       },
       "armor_type": "plate",
       "armor_value": 1429,
@@ -628,10 +656,13 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "strength": 51,
-        "agility": 51
+        "strength": 31,
+        "agility": 31
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 56,
+        "crit_chance_physical": 17
+      },
       "armor_type": "leather",
       "armor_value": 412,
       "stat_template": "agi_physical",
@@ -645,11 +676,12 @@
       "required_level": 60,
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 44,
-        "intellect": 44
+        "agility": 38,
+        "intellect": 38
       },
       "secondary_stats": {
-        "attack_power": 75
+        "attack_power": 68,
+        "crit_chance_physical": 21
       },
       "weapon_damage_min": 297,
       "weapon_damage_max": 402,
@@ -682,11 +714,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 32,
-        "intellect": 32
+        "agility": 28,
+        "intellect": 28
       },
       "secondary_stats": {
-        "attack_power": 56
+        "attack_power": 50,
+        "crit_chance_physical": 15
       },
       "armor_type": "cloth",
       "armor_value": 183,
@@ -718,11 +751,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 30,
-        "spirit": 30
+        "intellect": 27,
+        "spirit": 27
       },
       "secondary_stats": {
-        "healing_power": 80
+        "healing_power": 74,
+        "mp5": 5
       },
       "armor_type": "cloth",
       "armor_value": 206,
@@ -739,11 +773,12 @@
       "required_level": 60,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 106,
-        "stamina": 141
+        "strength": 83,
+        "stamina": 111
       },
       "secondary_stats": {
-        "defense_rating": 82
+        "defense_rating": 105,
+        "dodge_rating": 63
       },
       "weapon_damage_min": 402,
       "weapon_damage_max": 543,
@@ -758,11 +793,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 36,
-        "intellect": 36
+        "agility": 31,
+        "intellect": 31
       },
       "secondary_stats": {
-        "attack_power": 62
+        "attack_power": 56,
+        "crit_chance_physical": 17
       },
       "armor_type": "mail",
       "armor_value": 659,
@@ -794,11 +830,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 36,
-        "stamina": 36
+        "intellect": 24,
+        "stamina": 24
       },
       "secondary_stats": {
-        "spell_power": 47
+        "spell_power": 59,
+        "crit_chance_spell": 17
       },
       "stat_template": "int_caster",
       "item_id": "rgn_heartwood_bead"

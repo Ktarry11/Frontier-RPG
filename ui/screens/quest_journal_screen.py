@@ -583,9 +583,12 @@ class QuestJournalScreen(BaseScreen, _book.Leaves):
         level = party_average_level(self.state_manager.get_party(), fallback=player.level if player else 1)   # what it'll pay at
         self._pen(screen, "What it pays", (R.x + 4, y), size=16, bold=True)
         y += 26
-        bits = [f"{quest.get_scaled_exp_reward(level)} XP"] if quest.reward_exp else []
-        if quest.reward_gold:
-            bits.append(coins(quest.reward_gold))
+        party = self.state_manager.get_party()
+        learning = any(getattr(m, "level", 0) < 60 for m in party.members + party.bench)
+        bits = [f"{quest.get_scaled_exp_reward(level)} XP"] if quest.reward_exp and learning else []
+        copper = (quest.reward_gold or 0) + quest.gold_for_experience(party, level)         # at 60 the experience is paid in gold instead
+        if copper:
+            bits.append(coins(copper))
         marks = (getattr(quest, "callboard", None) or {}).get("marks")
         if marks:
             bits.append(f"{marks} Waymarks")

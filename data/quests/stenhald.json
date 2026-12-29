@@ -660,11 +660,12 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 32,
-            "stamina": 27
+            "agility": 39,
+            "stamina": 32
           },
           "secondary_stats": {
-            "attack_power": 95
+            "attack_power": 64,
+            "hit_rating": 21
           },
           "armor_value": 471,
           "required_level": 60,
@@ -681,10 +682,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 27
+            "intellect": 34
           },
           "secondary_stats": {
-            "arcane_spell_power": 74
+            "spell_power": 43,
+            "spell_hit_rating": 12
           },
           "armor_value": 0,
           "required_level": 60,
@@ -701,11 +703,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 50
+            "intellect": 56
           },
           "secondary_stats": {
-            "nature_spell_power": 105,
-            "haste": 33
+            "spell_power": 70,
+            "spell_hit_rating": 19
           },
           "armor_value": 755,
           "required_level": 60,
@@ -1346,11 +1348,12 @@
           "weapon_type": "bow",
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 20,
-            "intellect": 16
+            "agility": 24,
+            "intellect": 19
           },
           "secondary_stats": {
-            "attack_power": 59
+            "attack_power": 40,
+            "hit_rating": 13
           },
           "armor_value": 0,
           "required_level": 60,
@@ -1371,11 +1374,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 19
+            "intellect": 47
           },
           "secondary_stats": {
-            "spell_power": 72,
-            "spell_hit_rating": 29
+            "spell_power": 60,
+            "spell_hit_rating": 16
           },
           "armor_value": 199,
           "required_level": 60,

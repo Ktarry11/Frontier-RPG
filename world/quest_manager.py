@@ -560,9 +560,12 @@ class QuestManager:
             # pays at has to be the same one the journal drew its colour
             # from, and the journal cons against the party (Kyle, 4 Nov).
             from combat.difficulty import party_average_level
-            scaled_exp = quest.get_scaled_exp_reward(
-                party_average_level(party, fallback=player.level))
+            at_level = party_average_level(party, fallback=player.level)
+            scaled_exp = quest.get_scaled_exp_reward(at_level)
+            for_the_capped = quest.gold_for_experience(party, at_level)     # worked out first: somebody may reach the cap on this very quest
             party.award_experience(scaled_exp, source="quest", quest=quest)
+            if for_the_capped:
+                party.add_currency(for_the_capped)
         if quest.reward_gold:
             # Gold is NEVER scaled by level, per Kyle's explicit ruling -
             # only EXP adjusts for level difference (see

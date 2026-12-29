@@ -17454,13 +17454,6 @@
     ],
     "Puff-Throat Frog": [
       {
-        "item_id": "rgnq_shoe",
-        "name": "Shoe, With a Frog in It",
-        "category": "quest",
-        "description": "The frog's got out. It's a good shoe. It's a left one.",
-        "chance": 0.75
-      },
-      {
         "item_id": "cb_rgn_frog_oil_it",
         "name": "Smear of Frog-Oil",
         "category": "quest",
@@ -17468,16 +17461,16 @@
         "description": "It's green, and the rain won't go anywhere near it.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "rgnq_shoe",
+        "name": "Shoe, With a Frog in It",
+        "category": "quest",
+        "description": "The frog's got out. It's a good shoe. It's a left one.",
+        "chance": 0.75
       }
     ],
     "Fern-Backed Croc": [
-      {
-        "item_id": "rgnq_egg",
-        "name": "Croc Egg, Warm",
-        "category": "quest",
-        "description": "It's as big as a bucket. There's something in there, and it's trying the corners.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_rgn_croc_ferns_it",
         "name": "Curly Shoulder-Fern",
@@ -17486,16 +17479,16 @@
         "description": "It's bright green, and it's still got a scale on the root.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "rgnq_egg",
+        "name": "Croc Egg, Warm",
+        "category": "quest",
+        "description": "It's as big as a bucket. There's something in there, and it's trying the corners.",
+        "chance": 0.75
       }
     ],
     "Bleached Jackal": [
-      {
-        "item_id": "stmq_nose",
-        "name": "Somebody's Nose",
-        "category": "quest",
-        "description": "It's a big straight one. It's been carried about in something's mouth.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_stm_jackal_powder_it",
         "name": "Bleached Pelt",
@@ -17504,16 +17497,16 @@
         "description": "It's so pale that you keep on putting it down and losing it.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "stmq_nose",
+        "name": "Somebody's Nose",
+        "category": "quest",
+        "description": "It's a big straight one. It's been carried about in something's mouth.",
+        "chance": 0.75
       }
     ],
     "Statue Without a Name": [
-      {
-        "item_id": "stmq_plate",
-        "name": "Name-Plate, Worn Smooth",
-        "category": "quest",
-        "description": "There was something on it. If you tip it to the light you can see that there was an H.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_stm_borrowed_face_it",
         "name": "Borrowed Bit of Face",
@@ -17522,16 +17515,16 @@
         "description": "It's half of a smile, and it's beautifully done.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "stmq_plate",
+        "name": "Name-Plate, Worn Smooth",
+        "category": "quest",
+        "description": "There was something on it. If you tip it to the light you can see that there was an H.",
+        "chance": 0.75
       }
     ],
     "Marble Scorpion": [
-      {
-        "item_id": "stmq_ear",
-        "name": "Ear, Pierced",
-        "category": "quest",
-        "description": "It's for the left side. There's a hole in it, for a ring.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_stm_scorpion_sting_it",
         "name": "Marble Point",
@@ -17540,16 +17533,23 @@
         "description": "It's white, and it comes down to nothing at the tip.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "stmq_ear",
+        "name": "Ear, Pierced",
+        "category": "quest",
+        "description": "It's for the left side. There's a hole in it, for a ring.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "stmq_rose",
+        "name": "Desert Rose",
+        "category": "quest",
+        "description": "It's sand, that's all, and it's grown into petals. The scorpion had been wearing it.",
+        "chance": 0.75
       }
     ],
     "Lake Eagle": [
-      {
-        "item_id": "hlmq_plume",
-        "name": "Helmet Plume, Blue",
-        "category": "quest",
-        "description": "It's horsehair. It's been lining a nest.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_hlm_eagle_quills_it",
         "name": "Stooping-Quill",
@@ -17558,16 +17558,16 @@
         "description": "It's a wing feather, and it makes a small whistling noise if you wave it.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "hlmq_plume",
+        "name": "Helmet Plume, Blue",
+        "category": "quest",
+        "description": "It's horsehair. It's been lining a nest.",
+        "chance": 0.75
       }
     ],
     "Hired Second": [
-      {
-        "item_id": "hlmq_tab",
-        "name": "Second's Tab",
-        "category": "quest",
-        "description": "It's a strip of cloth with a name on it, and what he's owed.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_hlm_shield_rims_it",
         "name": "Iron Shield-Rim",
@@ -17576,16 +17576,16 @@
         "description": "It's a hoop, and it's got Kjartan's mark on the inside of it.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "hlmq_tab",
+        "name": "Second's Tab",
+        "category": "quest",
+        "description": "It's a strip of cloth with a name on it, and what he's owed.",
+        "chance": 0.75
       }
     ],
     "Thunder Ram": [
-      {
-        "item_id": "trdq_wool",
-        "name": "Tuft of Loud Wool",
-        "category": "quest",
-        "description": "It crackles when you squeeze it. It'd stick to the ceiling, if you let go.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_trd_ram_fleece_it",
         "name": "Well-Struck Fleece",
@@ -17594,16 +17594,16 @@
         "description": "It crackles, and all of it's pointing at your hand.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "trdq_wool",
+        "name": "Tuft of Loud Wool",
+        "category": "quest",
+        "description": "It crackles when you squeeze it. It'd stick to the ceiling, if you let go.",
+        "chance": 0.75
       }
     ],
     "Glass Cat": [
-      {
-        "item_id": "trdq_whisker",
-        "name": "Glass Whisker",
-        "category": "quest",
-        "description": "It rings if you flick it. It's the same note every time.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_trd_cat_whisker_it",
         "name": "Glass Whisker",
@@ -17612,16 +17612,23 @@
         "description": "It's as thin as a hair, and it glows a little if you're cross.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "trdq_whisker",
+        "name": "Glass Whisker",
+        "category": "quest",
+        "description": "It rings if you flick it. It's the same note every time.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "trdq_tail",
+        "name": "Tip of a Glass Tail",
+        "category": "quest",
+        "description": "It's hollow. You can see your own finger through it, only bigger.",
+        "chance": 0.75
       }
     ],
     "Copper-Back Lizard": [
-      {
-        "item_id": "trdq_wire",
-        "name": "Coil of Wire, Chewed",
-        "category": "quest",
-        "description": "It's been slept on. It's got scales in it.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_trd_lizard_scales_it",
         "name": "Copper Back-Scale",
@@ -17630,6 +17637,20 @@
         "description": "It's pink where it's new, and there's not a mark on it.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "trdq_wire",
+        "name": "Coil of Wire, Chewed",
+        "category": "quest",
+        "description": "It's been slept on. It's got scales in it.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "trdq_scale",
+        "name": "Copper Scale",
+        "category": "quest",
+        "description": "It's as thin as a leaf. It's warm on the one side.",
+        "chance": 0.75
       }
     ],
     "Peat Hog": [
@@ -17857,52 +17878,14 @@
         "chance": 0.75
       }
     ],
-    "Rain Going the Wrong Way": [
-      {
-        "item_id": "rgnq_thing",
-        "name": "Something of Somebody's",
-        "category": "quest",
-        "description": "It's been wrapped up very well, and tied with a great many knots. Somebody didn't want to have to see it go.",
-        "chance": 0.75
-      }
-    ],
-    "Strangler Vine": [
-      {
-        "item_id": "rgnq_cutting",
-        "name": "Cutting, Still Feeling About",
-        "category": "quest",
-        "description": "You've got it by the end that hasn't got any thorns. It's looking for the other one.",
-        "chance": 0.75
-      }
-    ],
-    "Snake-Eating Bird": [
-      {
-        "item_id": "rgnq_feather",
-        "name": "Long Red Feather",
-        "category": "quest",
-        "description": "It's as tall as you are. The water runs straight off it.",
-        "chance": 0.75
-      }
-    ],
-    "Rain-Caller": [
-      {
-        "item_id": "rgnq_hook",
-        "name": "Piece of an Old Hook",
-        "category": "quest",
-        "description": "It's good iron, and there's hardly any rust on it. There's part of a word cut in the side.",
-        "chance": 0.75
-      }
-    ],
-    "Ring Goat": [
-      {
-        "item_id": "hlmq_rod",
-        "name": "Hazel Rod, Chewed",
-        "category": "quest",
-        "description": "It's off the edge of somebody's ring. It's been eaten from both ends.",
-        "chance": 0.75
-      }
-    ],
     "Silver Otter": [
+      {
+        "item_id": "skvq_herring",
+        "name": "Herring, Slightly Used",
+        "category": "quest",
+        "description": "It's got teeth marks in it. It's still trying to leave.",
+        "chance": 0.75
+      },
       {
         "item_id": "hlmq_ring",
         "name": "Ring From the Bottom",
@@ -17911,55 +17894,10 @@
         "chance": 0.75
       },
       {
-        "item_id": "skvq_herring",
-        "name": "Herring, Slightly Used",
+        "item_id": "hlmq_hilt",
+        "name": "Sword From the Bottom",
         "category": "quest",
-        "description": "It's got teeth marks in it. It's still trying to leave.",
-        "chance": 0.75
-      }
-    ],
-    "Mist Off the Lake": [
-      {
-        "item_id": "hlmq_mist",
-        "name": "Bottle of the Mist",
-        "category": "quest",
-        "description": "You've got the cork in. It's going round and round in there, looking for the way out.",
-        "chance": 0.75
-      }
-    ],
-    "Whirl of Chips": [
-      {
-        "item_id": "stmq_chips",
-        "name": "Bag of Chips",
-        "category": "quest",
-        "description": "It's fingertips, mostly. They're very clean.",
-        "chance": 0.75
-      }
-    ],
-    "Chalk Vulture": [
-      {
-        "item_id": "stmq_beak",
-        "name": "Vulture's Pick of the Avenue",
-        "category": "quest",
-        "description": "It's got good taste. This is a chin.",
-        "chance": 0.75
-      }
-    ],
-    "Stray Spark": [
-      {
-        "item_id": "trdq_slipper",
-        "name": "Slipper, Singed",
-        "category": "quest",
-        "description": "It's got a hole burned in the toe, and it's still a bit warm.",
-        "chance": 0.75
-      }
-    ],
-    "Storm Gull": [
-      {
-        "item_id": "trdq_egg",
-        "name": "Gull's Egg, Quite Safe",
-        "category": "quest",
-        "description": "The feathers were lying flat. You checked twice.",
+        "description": "It's gone green, and there's a mussel on it. Somebody let go of it when he'd lost.",
         "chance": 0.75
       }
     ],
@@ -19652,6 +19590,13 @@
         "description": "They're ripe, and there's nothing wrong with them that a good wash won't see to.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "rgnq_right",
+        "name": "Right Boot, Polished",
+        "category": "quest",
+        "description": "Somebody's been looking after it. There's a leaf been put in, to keep the shape.",
+        "chance": 0.75
       }
     ],
     "Ringside Crab": [
@@ -19663,6 +19608,13 @@
         "description": "It's as thick as a door, and it's got splashes on it from both sides.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "hlmq_claw",
+        "name": "Crab Claw, for Two",
+        "category": "quest",
+        "description": "It'd feed a family. It'd feed two families, if they were speaking.",
+        "chance": 0.75
       }
     ],
     "Lamp-Eyed Owl": [
@@ -20227,6 +20179,169 @@
         "name": "Cake of Hundred-Year Soot",
         "category": "quest",
         "description": "It's as black as the inside of a boot, and it's as fine as flour.",
+        "chance": 0.75
+      }
+    ],
+    "Rain Going the Wrong Way": [
+      {
+        "item_id": "rgnq_thing",
+        "name": "Something of Somebody's",
+        "category": "quest",
+        "description": "It's been wrapped up very well, and tied with a great many knots. Somebody didn't want to have to see it go.",
+        "chance": 0.75
+      }
+    ],
+    "Strangler Vine": [
+      {
+        "item_id": "rgnq_cutting",
+        "name": "Cutting, Still Feeling About",
+        "category": "quest",
+        "description": "You've got it by the end that hasn't got any thorns. It's looking for the other one.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "rgnq_root",
+        "name": "Warm Yellow Root",
+        "category": "quest",
+        "description": "It smells of pepper and wet dog. It makes your fingers tingle.",
+        "chance": 0.75
+      }
+    ],
+    "Snake-Eating Bird": [
+      {
+        "item_id": "rgnq_feather",
+        "name": "Long Red Feather",
+        "category": "quest",
+        "description": "It's as tall as you are. The water runs straight off it.",
+        "chance": 0.75
+      }
+    ],
+    "Rain-Caller": [
+      {
+        "item_id": "rgnq_hook",
+        "name": "Piece of an Old Hook",
+        "category": "quest",
+        "description": "It's good iron, and there's hardly any rust on it. There's part of a word cut in the side.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "rgnq_bowl",
+        "name": "Rain-Bowl",
+        "category": "quest",
+        "description": "There's a very small storm going round in the bottom of it.",
+        "chance": 0.75
+      }
+    ],
+    "Moss-Coat Cat": [
+      {
+        "item_id": "rgnq_moss",
+        "name": "Tuft of Cat Moss",
+        "category": "quest",
+        "description": "You could pour a bucket on it, and it'd only purr.",
+        "chance": 0.75
+      }
+    ],
+    "Ring Goat": [
+      {
+        "item_id": "hlmq_rod",
+        "name": "Hazel Rod, Chewed",
+        "category": "quest",
+        "description": "It's off the edge of somebody's ring. It's been eaten from both ends.",
+        "chance": 0.75
+      }
+    ],
+    "Mist Off the Lake": [
+      {
+        "item_id": "hlmq_mist",
+        "name": "Bottle of the Mist",
+        "category": "quest",
+        "description": "You've got the cork in. It's going round and round in there, looking for the way out.",
+        "chance": 0.75
+      }
+    ],
+    "Somebody's Reflection": [
+      {
+        "item_id": "hlmq_glass",
+        "name": "Bit of a False Witness",
+        "category": "quest",
+        "description": "It's you, in there, only you've got a mustache, and you're shaking your head.",
+        "chance": 0.75
+      }
+    ],
+    "Loose Buckler": [
+      {
+        "item_id": "hlmq_boss",
+        "name": "Buckler, Dented on the Good Side",
+        "category": "quest",
+        "description": "It's exactly as big as a dinner plate. Nobody'd ever turned one over.",
+        "chance": 0.75
+      }
+    ],
+    "Whirl of Chips": [
+      {
+        "item_id": "stmq_chips",
+        "name": "Bag of Chips",
+        "category": "quest",
+        "description": "It's fingertips, mostly. They're very clean.",
+        "chance": 0.75
+      }
+    ],
+    "Chalk Vulture": [
+      {
+        "item_id": "stmq_beak",
+        "name": "Vulture's Pick of the Avenue",
+        "category": "quest",
+        "description": "It's got good taste. This is a chin.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "stmq_twig",
+        "name": "Beakful of Nest",
+        "category": "quest",
+        "description": "There's a chisel in it, and half a hat, and somebody's eyebrow.",
+        "chance": 0.75
+      }
+    ],
+    "Stray Camel": [
+      {
+        "item_id": "stmq_hair",
+        "name": "Handful of Soft Camel Hair",
+        "category": "quest",
+        "description": "He'd been hoping that somebody'd scratch him just there.",
+        "chance": 0.75
+      }
+    ],
+    "Husk the Wind Made": [
+      {
+        "item_id": "stmq_soft",
+        "name": "Lump of Soft White Stone",
+        "category": "quest",
+        "description": "You can mark it with your thumbnail. It doesn't seem to mind.",
+        "chance": 0.75
+      }
+    ],
+    "Stray Spark": [
+      {
+        "item_id": "trdq_slipper",
+        "name": "Slipper, Singed",
+        "category": "quest",
+        "description": "It's got a hole burned in the toe, and it's still a bit warm.",
+        "chance": 0.75
+      }
+    ],
+    "Storm Gull": [
+      {
+        "item_id": "trdq_egg",
+        "name": "Gull's Egg, Quite Safe",
+        "category": "quest",
+        "description": "The feathers were lying flat. You checked twice.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "trdq_seed",
+        "name": "Seed Potato, Pecked",
+        "category": "quest",
+        "description": "It's got an eye left. It's looking at you with it.",
         "chance": 0.75
       }
     ]
