@@ -8,7 +8,7 @@
 ## The size of it
 15 to 20 zones, a capital, about 30 dungeons, and the T2 raids: two medium, one small, a few one-offs and a large one (Kyle, 28 Dec). Every zone is level 60.
 
-**The raids, as proposed to Kyle on 28 Dec** (the list is his, the counts are Claude's, and he can change any of it): 38 bosses. Himmelhval 8 (medium), the Unwound Hours 8 (medium), the underwater one 4 (small), the dead kings' court 13 (large: the twelve kings and the Oath), and 5 one-offs.
+**The raids, agreed with Kyle on 29 Dec:** 42 bosses. Himmelhval 8 (medium), the Unwound Hours 8 (medium), the underwater one 4 (small, at the bottom of the Eastern Sea), the dead kings' court 13 (large: the twelve kings and the Oath), and 9 one-offs (Kyle: "Go for 9 bosses if you can"). The designs are in the Project's private notes.
 Trash gets real mechanics, by Kyle's word the same day ("We know raid trash also gets mechanics"): 15 to 20 kinds in a medium raid, about 8 in the small one and about 25 in the large one, a set to each wing. The court and nearly all of Himmelhval are drawn (`tools/slice_t2_boss_art.py`); about 18 bosses aren't.
 
 ## It's an expansion
@@ -92,8 +92,8 @@ Himmelhval's raid can be run again and again, like any other. How it ends is onl
 |---|---|---|
 | **Himmelhval**, the beast | Medium | Off Hjarteslag |
 | One in another time | Medium, and the Unwound Hours get bigger round it (Kyle, 28 Dec: "that extra unwound is good", "Let's expand it out") | The Unwound Hours |
-| One under the sea | Small (Claude's pick, and he's been told) | Under one of the island's own waters (not picked yet) |
-| A few one-offs, with one boss each | One boss | On the island (not picked yet) |
+| One under the sea | Small | The bottom of the Eastern Sea, below the Trench Mouth |
+| Nine one-offs | One boss each | On the island (places not picked yet) |
 | **The dead kings' court** | Large | Kongsfall |
 
 ## Where it's at
