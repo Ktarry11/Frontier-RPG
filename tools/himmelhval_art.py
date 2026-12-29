@@ -253,6 +253,21 @@ def doors():
     _prop("ent_exit_coral_arch", PEARL, .20, 1.10).save(d_ + "ent_hv_pearl.png")
 
 
+def icons():
+    """The raid's key, its material, and the mount: one of the pearl rays that live in the lee of her."""
+    from tools.haugland_art import turn
+    for src, ramp, keep, glow, out in (("ab_chain_coil", TAR, .15, (255, 150, 60), "assets/icons/quest_items/raid_key_himmelhval.png"), ("ab_slag_heap", IRON, .55, (255, 110, 50), "assets/icons/materials/cooled_iron_band.png")):
+        im = _glow(_fit(_prop(src, ramp, keep, 1.15), 220, 256, 226), glow, 10, 90)
+        im.crop(im.getbbox()).resize((96, 96), Image.LANCZOS).save(out)
+    Image.open("assets/icons/materials/cooled_iron_band.png").save("assets/gathering_nodes/mob_reagents/cooled_iron_band.png")
+    for d in ("up", "down", "left", "right"):
+        im = turn(Image.open(f"assets/mounts/oaren_glowing_manta_{d}.png").convert("RGBA"), ((70, 60, 96), (206, 196, 222), (255, 255, 255)), .22, 1.06)
+        im = im if isinstance(im, Image.Image) else Image.fromarray(im)
+        im.save(f"assets/mounts/pearl_ray_of_the_lee_{d}.png")
+        if d == "left":
+            _fit(im.crop(im.getbbox()), 236).resize((256, 256), Image.LANCZOS).save("/tmp/ray.png")
+
+
 def _barrel(ramp, keep):
     """One barrel, off the top of the heap."""
     im = _prop("bs_powder_barrels")
@@ -320,7 +335,7 @@ def main():
     for out, row in ROWS.items():
         made(*row).save(A + out + ".png")
     stand_ins()
-    for f in (mast, harpoon_gun, barrel_winch, tooth_ring, wall_chain, red_fall, gates, drum, doors):
+    for f in (mast, harpoon_gun, barrel_winch, tooth_ring, wall_chain, red_fall, gates, drum, doors, icons):
         f()
 
 

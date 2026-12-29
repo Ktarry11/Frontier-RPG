@@ -210,8 +210,11 @@ def min_prestige(zone_name):
 
 def refusal(zone_name, player):
     """The message a player gets when they're turned away from zone_name, or None if they may go in."""
-    # A RAID (world/raid.py) opens at 60, once you've unlocked it
+    # A RAID (world/raid.py) opens at 60, once you've unlocked it (and one that's in a country that's shut is shut with it)
+    shut = needs_raid(zone_name, player)
     try:
+        if shut and zone_name in ZONE_NEEDS_RAID:
+            raise LookupError
         from world.raid import refusal as _raid_refusal
         r = _raid_refusal(zone_name, player)
         if r:

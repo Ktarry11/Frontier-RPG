@@ -140,7 +140,8 @@ def raids(bad):
         for e in got:
             if not e.get("found_only"):
                 bad.append(f"5. {e['name']} comes off a raid boss and a trader can sell it")
-        for kind in ("raid_clear_", "raid_flawless_"):
+        from world.zone_gates import sealed
+        for kind in () if sealed(r["run"]) else ("raid_clear_", "raid_flawless_"):          # one that isn't open yet keeps quiet (tools/qa_thunvald_gate.py)
             if kind + A._slug(r["run"]) not in ach:
                 bad.append(f"5. {r['run']} has no {kind} achievement")
     ids = {e["id"] for r in raid_runs() for b in r["bosses"] for e in dropped.get(b, ())}

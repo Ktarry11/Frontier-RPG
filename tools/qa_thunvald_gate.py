@@ -22,6 +22,9 @@ def main():
     home = [n for n, z in H.ZONES.items() if any(o in G.ZONE_NEEDS_RAID for o in z["open"])]
     maps = {m for n in home for m in list(H.ZONES[n]["open"]) + list(H.deeps(H.ZONES[n]).FLOORS)}
     maps |= {w["zone"] for run, w in WINGS.items() if run in maps}
+    from world import raid                                      # and the raids whose way in is on one of them (docs/himmelhval_raid.md)
+    ours_r = {rid: r for rid, r in raid.raids().items() if r.get("tier") == 2}
+    maps |= {m for r in ours_r.values() for m in r["maps"]}
     bad += [f"{m} isn't behind the gate" for m in sorted(maps - set(G.ZONE_NEEDS_RAID))] + [f"{m} is behind the gate, and it isn't a map" for m in sorted(set(G.ZONE_NEEDS_RAID) - maps)]
     bad += [f"{m} has nowhere to put somebody who shouldn't be there" for m in maps if not G.fallback_for(m)]
     beaten, opened = raid_tiers.beaten, {"yes": False}
@@ -64,14 +67,14 @@ def main():
         late = set().union(*(CB.today(d) for d in range(365)))
         bad += [f"it's open, and no callboard ever has {i}" for i in sorted(ours_cb - late) if not i.startswith("cbd_")][:10]
         bad += [f"it's open, and the shop still won't show you {i}" for i in sorted(shelf) if not_yet(i, who)][:10]
-        bad += [f"{m} still won't let you in: {G.refusal(m, who)}" for m in sorted(maps) if G.refusal(m, who)]
+        bad += [f"{m} still won't let you in: {G.refusal(m, who)}" for m in sorted(maps) if G.refusal(m, who) and raid.raid_of_zone(m) not in ours_r]       # a raid wants its quest done as well
         for what, got in zip(("achievement", "page of the Atlas", "Storied piece"), said()):
             if not got:
                 bad.append(f"it's open, and there's no {what} for it")
         # and nothing that drops there turns up at the auction house, either way
         from world.market import catalog
         names = set()
-        for slug in {h.lower().replace(" ", "_") for h in home}:
+        for slug in {h.lower().replace(" ", "_") for h in home} | {f"raid_{r}" for r in ours_r}:
             for boss, rows in json.load(open(f"data/loot/{slug}_loot.json", encoding="utf-8")).items():
                 names |= {r["name"] for r in rows if isinstance(r, dict) and r.get("name")} if isinstance(rows, list) else set()
         sold = {str(getattr(e, "name", "") or getattr(getattr(e, "item", None), "name", "")) for e in catalog.entries().values()}

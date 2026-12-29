@@ -105,6 +105,25 @@ LORE = {
                          "got up and let himself in.",
     "Morrigan's Champion": "He was a king, and his people were losing a war. A lady offered him the whole of it for a price, and he read the paper twice and he thought that the price was him. They won. He's been paying it off ever "
                            "since, for everyone, and he can feel each one of the strings.",
+    # ------------------------------------------------------------------ Himmelhval, the first of tier 2
+    "Himmelhval": "The lamps are down by half, in eighteen countries, and somebody's paid a whaler to go up there and fetch what's left. He couldn't open the iron door in the Red Cut, so he's moored his ship over it, and he's dug a "
+                  "way in beside it. It goes down a very long way. There's a drum at the bottom.",
+    "Hrafnir Ironhook": "He's the captain of the Long Evening, and he's the last whaler that there is. He threw his first harpoon when he was nine. He doesn't hate anybody. He was promised a boat, and a trade, and a sky with something in it, "
+                        "and by the time he was old enough there was only the one of them left, and she was tied up.",
+    "Harvestmaster Ulfgrim": "He runs the deck. He sorts what comes up into three kinds of barrel, one that burns, one that sticks, and one that he won't tell you about, and he can roll any of them to where he wants it with the side of his "
+                             "foot. He's got a wife in Glodmark who sits in the dark with the baby, and he'd fill four hundred barrels to put her lamp back on.",
+    "Sligra, the Lamprey Queen": "The small ones only want a crumb, and they come off if you pull. She's the reason why the cut wouldn't close. She's been in there since the autumn, and she's got eleven rings of teeth, and she'll eat her own "
+                                 "young before she'll go without her supper.",
+    "Jarnkett, the Chain Colossus": "Where the great chain goes through the wall of her, the last few yards were never inspected, since nobody could get in there to do it. It had eight hundred years of being pulled on from both ends. One night "
+                                    "it stopped being a chain. It's a man, more or less, and it's got hold of itself, and it isn't going to be let go of again.",
+    "Blodvarr, the Red Tide": "It isn't her. She's never been angry with anybody, not even the kings, and it had to go somewhere. It's all gone down to the lowest hall, a drop at a time, and it's been rising. It doesn't know which of you it's "
+                              "angry with, and it's stopped asking.",
+    "Perlind, the Pearl Warden": "She was there before the giants were. The leviathans grew a door over the heart when they were young, and they grew somebody to stand at it. She let one lot by, eight hundred years ago. They'd told her that "
+                                 "they'd come to help, and they had iron in their hands, and she's never got over it.",
+    "Vargrind, the Iron Warden": "The kings didn't trust a door that could make up its own mind. So they built one that couldn't, and they put it right behind hers. It's a lock, and a furnace, and a set of jaws, and it's got one order. The fire "
+                                 "in it was lit in the first year, and nobody's let it out since.",
+    "The Heart of Himmelhval": "It's as big as a church. There are four bands of black iron round it, made to fit when she was half the size, and smiths to hammer them tight, and a drum to tell it when. It's never once been asked. It "
+                               "goes about once a minute, if you leave it be.",
     # ------------------------------------------------------------------ the leviathans
     "The Seven Leviathans": "There are seven things in the sea that are too big for a boat's crew and too old to stay dead. Kill one and it's back within the week, and "
                             "nobody's worked out how. The people who live down there have stopped asking. They pay by the week.",

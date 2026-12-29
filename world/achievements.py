@@ -649,7 +649,7 @@ def _unmapped(out):
 
 
 #: the mounts only a raid's bosses carry (tools/build_collection.py RAID_MOUNTS, the ones that don't need a heroic run)
-RAID_MOUNT_IDS = ("unhinged", "shade_of_the_hush", "caged_thunder", "eclipse_kodo", "least_coil", "red_glass_destrier",
+RAID_MOUNT_IDS = ("unhinged", "shade_of_the_hush", "caged_thunder", "eclipse_kodo", "pearl_ray_of_the_lee", "least_coil", "red_glass_destrier",
                   "wolf_that_fell_upward")
 
 
@@ -657,8 +657,9 @@ def _raid_achievements(out):
     """RAIDS (24 Dec 2026): each raid, the leviathans and the Seven Under the Lodge cleared, and cleared with nobody
     down; a few for one boss; and the mounts only they carry. A raid boss counts once, whichever week it was."""
     from world.atlas import raid_runs
+    from world.zone_gates import sealed
     try:
-        runs = [r for r in raid_runs() if r["bosses"]]
+        runs = [r for r in raid_runs() if r["bosses"] and not sealed(r["run"])]
     except Exception:          # noqa: BLE001
         runs = []
     for r in runs:
@@ -675,6 +676,7 @@ def _raid_achievements(out):
         _a(out, "raid_count_all", "Raids", "Nothing Left Standing", f"Clear all {len(runs)} raids.", "legendary", len(runs),
            ("raids_cleared",), "the Last One Standing")
     for aid, name, blurb, boss, title in (
+            *([] if sealed("Himmelhval") else [("raid_boss_himmelhval", "In Her Own Time", "Take the iron off the Heart of Himmelhval.", "The Heart of Himmelhval", "Who Let Her Sleep")]),
             ("raid_boss_cairne", "Rest Now, Old Bull", "Beat Cairne Bloodhoof on the Fallen Bluff.",
              "Cairne Bloodhoof, Unmade", "Who Climbed the Bluff"),
             ("raid_boss_champion", "She Expected More", "Beat Morrigan's Champion.", "Morrigan's Champion",

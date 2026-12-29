@@ -55,10 +55,12 @@ def check(path):
     trash = doc.get("_trash_epics") or []
     if not bosses:
         return [f"{path.name}: no bosses"]
+    two = _tier(path) == 2                       # tier 2's raids have fewer bosses, so each has more on it (tools/build_himmelhval_loot.py)
+    low, high = (14, 22) if two else (10, 14)
     for boss, defs in bosses.items():
-        if not 10 <= len(defs) <= 14:
-            bad.append(f"{path.name}: {boss} has {len(defs)} pieces (about 12)")
-    if not 1 <= len(trash) <= len(bosses) + 1:
+        if not low <= len(defs) <= high:
+            bad.append(f"{path.name}: {boss} has {len(defs)} pieces (about {(low + high) // 2})")
+    if not 1 <= len(trash) <= len(bosses) * (2 if two else 1) + 1:
         bad.append(f"{path.name}: {len(trash)} trash epics for {len(bosses)} bosses (about one a boss)")
     if not (doc.get("_material") or {}).get("item_id"):
         bad.append(f"{path.name}: no raid material")
@@ -124,12 +126,17 @@ def check(path):
     return bad
 
 
+def _tier(path):
+    from world import raid
+    return next((r.get("tier", 1) for r in raid.raids().values() if str(r.get("loot", "")).endswith(path.name)), 1)
+
+
 def _token_bosses(path):
     """Who carries this raid's T1 tokens: its last boss, or the ones raids.json names (the Fallen Bluff has three)."""
     raids = json.loads((ROOT / "data/raids/raids.json").read_text(encoding="utf-8"))["raids"]
     for r in raids.values():
         if Path(r.get("loot", "")).name == path.name and r.get("bosses"):
-            return r.get("token_bosses") or r["bosses"][-1:]
+            return r.get("token_bosses") or ([] if r.get("tier", 1) > 1 else r["bosses"][-1:])       # tier 2's sets aren't made yet
     return []
 
 

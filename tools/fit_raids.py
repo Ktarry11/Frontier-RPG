@@ -51,9 +51,9 @@ GOALS = {"The Lift-Warden": (69, 0.65, 17, 2.4), "Nahari, the Huntress Who Rises
          **{n: _HIGH for n in ("The Totem of Mouths", "Vorghast, the Butcher of the Bluff")}}
 #: TIER 2 (docs/himmelhval_raid.md) starts where tier 1 stops: Unbound's 84s and Thunvald's heroics, and the 66 points of stars that a group has by the time it's beaten Unbound (tools/fit_raid_tiers.py). By the back
 #: half of a raid they've got some of its own 86s on. Kyle, 28 Dec 2026: normal's harder than usual there
-_T2, _T2B = (85, 0.6, 18, 3.0), (86, 0.5, 19, 3.0)
-GOALS.update({"Hrafnir Ironhook": (85, 0.7, 17, 3.0), **{n: _T2 for n in ("Harvestmaster Ulfgrim", "Sligra, the Lamprey Queen", "Jarnkett, the Chain Colossus", "Blodvarr, the Red Tide")},
-              **{n: _T2B for n in ("Perlind, the Pearl Warden", "Vargrind, the Iron Warden")}, "The Heart of Himmelhval": (86, 0.4, 24, 3.0)})
+_T2, _T2B = (85, 0.6, 18, 5.0), (86, 0.5, 19, 5.0)
+GOALS.update({"Hrafnir Ironhook": (85, 0.7, 17, 5.0), **{n: _T2 for n in ("Harvestmaster Ulfgrim", "Sligra, the Lamprey Queen", "Jarnkett, the Chain Colossus", "Blodvarr, the Red Tide")},
+              **{n: _T2B for n in ("Perlind, the Pearl Warden", "Vargrind, the Iron Warden")}, "The Heart of Himmelhval": (86, 0.4, 24, 5.0)})
 STARS = {"himmelhval": 66}
 UF, SC = "The Underforge of the First House", "The Sunless Call"
 RAIDS = {
@@ -145,7 +145,7 @@ def curve(seen, want):
     import math
     best = None
     for i in range(121):
-        mid = 0.2 * 30 ** (i / 120)
+        mid = 0.2 * (90 if max(x for x, _w in seen) > 5 else 30) ** (i / 120)
         for steep in (4, 7, 11, 16):
             err = sum((w - 1 / (1 + (x / mid) ** steep)) ** 2 for x, w in seen)
             if best is None or err < best[0]:

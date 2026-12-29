@@ -184,7 +184,7 @@ class Ulfgrim(HvalBoss):
              M("cast", "Bitter Draft", every=7, first=5, effect="heal", power=0.05, window=2, punish=4)]
     SHORT = {"name": "The Deck Tips", "turns": 3, "guard": 0.5, "reward": 0.3, "open": "Under the Winch", "fights": True, "job": "break both Winch Cables before the deck goes over"}
     KINDS = {"Powder Barrel": "powder", "Tar Barrel": "tar", "Blood Barrel": "red"}
-    BARREL, FUSE, BLAST, BACK, SLOW, MENDS, CABLE, SLIDE, KNIFE = 0.032, 3, 0.52, 0.035, 35, 0.06, 0.03, 0.7, 5
+    BARREL, FUSE, BLAST, BACK, SLOW, MENDS, CABLE, SLIDE, KNIFE = 0.016, 3, 0.52, 0.035, 35, 0.06, 0.03, 0.7, 5
     NORMAL = {"barrel": BARREL, "blast": BLAST, "back": BACK, "slow": SLOW, "mends": MENDS, "cable": CABLE, "slide": SLIDE, "fuse": FUSE, "knife": KNIFE}
     ATLAS = (("Roll Out the Barrels", "Every 4 turns he rolls out a barrel with {hp:barrel} health, and 2 at a time below 65%. It opens after {v:fuse} turns. Powder deals {dmg:blast} Fire damage to everyone, Tar slows "
                                       "everyone by {v:slow}% for 3 turns, and Blood heals him for {pct:mends} of his health. Break a barrel first and he gets it instead: Powder costs him {pct:back} of his health, Tar "
