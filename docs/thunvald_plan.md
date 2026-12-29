@@ -125,10 +125,10 @@ Kept up to date in the same commit as the work. "Built" means that its checks pa
 | New shapes for the dungeons and caves from Regndal on, and second floors | Built (28 Dec) | `tools/deep_layouts.py` |
 | Sotviken, with the Long Store, Down the Runs and the Lamp Cellar | Built (28 Dec): 35 quests, its callboard, and its mythic wing, the Tin Room | `docs/sotviken_brief.md` |
 | Hjarteslag, with the Drumhold, Behind the Gills and the First Hook | Built (28 Dec): 35 quests, its callboard, and its mythic wing, the Pipe Loft | `docs/hjarteslag_brief.md` |
-| Kongsfall | Planned (28 Dec), not started | `docs/kongsfall_brief.md` |
+| Kongsfall, with the Long Audience, Under the Gold and the Cave With No Rock in It | Built (28 Dec): 35 quests, its callboard, and its mythic wing, Number Three. The raid isn't | `docs/kongsfall_brief.md` |
 | How hard the dungeons are | Built (28 Dec). They're fitted to the gear that you'd be wearing there, normal and heroic, and a boss's mechanics grow with it, so somebody who ignores them loses about four in ten on normal and half on heroic. The open country hasn't been looked at in the same way yet | `tools/fit_expansion.py`, "expansion" in `data/balance/monster_difficulty.json` |
-| 35 quests in the other sixteen, with a king's stone in each | Not started | |
-| A king's stone in every other country (two are in: Sotviken's and Hjarteslag's) | Not started | |
+| 35 quests in the other fifteen countries and the capital, with a king's stone in each country | Not started | |
+| A king's stone in every other country (three are in: Sotviken's, Hjarteslag's and Kongsfall's) | Not started | |
 | The three doors from the outside | All in, and locked (27 Dec) | the lock, above |
 | A cutscene for each door (Kyle: "I want cutscenes for each") | Built (27 Dec), with Kyle's twelve paintings, and a keepsake for each that plays it again | `docs/thunvald_cutscene_prompts.md` |
 | Callboards: one in every town, 255 notices, eighteen heroic dailies | Built (28 Dec) | `tools/callboard_zones_n.py` to `_r.py` |

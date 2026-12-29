@@ -110,7 +110,7 @@ def build(ring, grid, each):
         effects=dict(particles={"sprites": ["p_mote"], "count": 34, "size": 0.2, "fall": -4, "wind": 0, "sway": 18, "spin": 0}),
     )
     # ============================================================================================ NUMBER THREE
-    low, high = [(76 + 46 * np.cos(t), 138 + 42 * np.sin(t)) for t in np.radians(np.linspace(152, -90, 24))], [(76 + 40 * np.cos(t), 56 + 38 * np.sin(t)) for t in np.radians(np.linspace(90, -150, 24))]
+    low, high = [(76 + 46 * np.cos(t), 138 + 42 * np.sin(t)) for t in np.radians(np.linspace(152, -74, 24))], [(76 + 40 * np.cos(t), 56 + 38 * np.sin(t)) for t in np.radians(np.linspace(74, -150, 24))]
     way = [(int(round(x)), int(round(y))) for x, y in low + high]
 
     def along(w):
@@ -130,16 +130,16 @@ def build(ring, grid, each):
         return lambda x, y: w - np.abs(-g(x, y) - at)
     P[THREE] = dict(
         seed=2803,
-        rooms={"The Tail": room(lobes((36, 162, 17, 14)), "marble", edge=[]), "The Bottom Turn": room(lobes((112, 152, 15, 15)), "marble", edge=[]), "The Middle": room(lobes((62, 96, 26, 13)), "marble", edge=[]), "The Top Turn": room(lobes((112, 52, 14, 15)), "marble", edge=[]), "The Other End": room(lobes((44, 36, 28, 23)), "marble", edge=[])},
-        links=[([(36, 166), (36, 199)], 12, "marble"), (way, 21, "marble")],
+        rooms={"The Tail": room(lobes((36, 162, 17, 14)), "marble", edge=[]), "The Bottom Turn": room(lobes((112, 152, 15, 15)), "marble", edge=[]), "The Middle": room(lobes((85, 95, 10, 8)), "marble", edge=[]), "The Top Turn": room(lobes((112, 52, 14, 15)), "marble", edge=[]), "The Other End": room(lobes((44, 36, 28, 23)), "marble", edge=[])},
+        links=[([(36, 166), (36, 199)], 12, "marble"), (way, 18, "marble")],
         pools=[], water=("moonglade/ground/mg_night_sky", .5, "moonglade/ground/mg_night_sky", .4),
         floors={"marble": ("moonglade/ground/mg_night_sky", 1.0), "carpet": (TH + "red_clay", .74), "gold": ("sky/ground/sk_gold_sandstone", 1.46), "clock": (TH + "marble_sand", 1.16), "hand": (TH + "basalt", .6)}, walls={"wall": (TH + "basalt", .46)},
         floor_shapes={"carpet": ("carpet", along(4.4)), "trim": ("gold", border(4.9, .5)), "line": ("gold", along(.9)),
                       "dial": ("clock", _disc(44, 36, 17, 14)), "rim": ("gold", _ring(44, 36, 17, 14, .9)), "h1": ("hand", lambda x, y: np.minimum(.7 - np.abs(x - 44), np.minimum(y - 25, 37 - y))), "h2": ("hand", lambda x, y: np.minimum(.7 - np.abs((y - 36) - (x - 44) * .45), np.minimum(x - 43, 53 - x)))},
         glows=[("marble", (130, 140, 255), 4.0, .08)],
         dressing=[*[("ae_bench", int(round(cx + rx * np.cos(np.radians(d)))), int(round(cy + ry * np.sin(np.radians(d)))), 3, "core") for cx, cy, rx, ry, ds in ((76, 138, 54, 50, (110, 80, 45, 15, -20)), (76, 56, 48, 46, (30, 0, -30, -75, -100))) for d in ds],
-                  *each(6, ("ae_candelabra", 46, 100), ("ae_candelabra", 24, 154), ("ae_candelabra", 22, 28), ("ae_candelabra", 66, 24), ("ae_candelabra", 60, 52), ("ae_candelabra", 122, 152), ("ae_candelabra", 122, 56))],
-        chests=[(118, 160), (118, 44), (26, 46)], bosses=[(60, 96, "Number Two, Who Hasn't Finished"), (44, 36, "Number Three, Who Asked for More Time")], final="Number Three, Who Asked for More Time", bits=[],
+                  *each(6, ("ae_candelabra", 24, 154), ("ae_candelabra", 22, 28), ("ae_candelabra", 66, 24), ("ae_candelabra", 60, 52), ("ae_candelabra", 122, 152), ("ae_candelabra", 122, 56))],
+        chests=[(118, 160), (118, 44), (26, 46)], bosses=[(92, 93, "Number Two, Who Hasn't Finished"), (44, 36, "Number Three, Who Asked for More Time")], final="Number Three, Who Asked for More Time", bits=[],
     )
     return P
 

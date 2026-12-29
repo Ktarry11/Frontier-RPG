@@ -8228,6 +8228,49 @@
        "x": 154,
        "y": 260,
        "continent": "thunvald"
+      },
+      {
+       "to": "Kongsfall",
+       "x": 297,
+       "y": 25,
+       "continent": "thunvald"
+      }
+     ]
+    },
+    "Kongsfall": {
+     "w": 320,
+     "h": 290,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "kongsfall.png",
+     "ways": [
+      {
+       "to": "Under the Gold",
+       "x": 22,
+       "y": 208,
+       "kind": "cave"
+      },
+      {
+       "to": "The Long Audience",
+       "x": 160,
+       "y": 17,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Cave With No Rock in It",
+       "x": 297,
+       "y": 83,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Hjarteslag",
+       "x": 160,
+       "y": 283,
+       "continent": "thunvald"
       }
      ]
     }
@@ -8887,6 +8930,24 @@
    "zone": "Isbrodd",
    "x": 190,
    "y": 104,
+   "continent": "thunvald"
+  },
+  "Under the Gold": {
+   "zone": "Kongsfall",
+   "x": 22,
+   "y": 208,
+   "continent": "thunvald"
+  },
+  "The Long Audience": {
+   "zone": "Kongsfall",
+   "x": 160,
+   "y": 17,
+   "continent": "thunvald"
+  },
+  "The Cave With No Rock in It": {
+   "zone": "Kongsfall",
+   "x": 297,
+   "y": 83,
    "continent": "thunvald"
   },
   "The Old Race": {
@@ -11623,6 +11684,18 @@
    "zone": "Hjarteslag",
    "x": 272,
    "y": 28,
+   "continent": "thunvald"
+  },
+  "The Long Audience: Number Three": {
+   "zone": "Kongsfall",
+   "x": 160,
+   "y": 17,
+   "continent": "thunvald"
+  },
+  "The Long Audience: The Cloakroom": {
+   "zone": "Kongsfall",
+   "x": 160,
+   "y": 17,
    "continent": "thunvald"
   },
   "Down the Runs: The Cistern": {

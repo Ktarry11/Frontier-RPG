@@ -98,7 +98,7 @@ NPC_POSITIONS = {"kon_innkeeper": (124, 230), "kon_shop": (198, 229), "kon_smith
 SUBZONES = [("The Waiting", 100, 212, 120, 48, None), ("The Fourth Chain", 146, 260, 28, 30, None), ("The High Steps", 136, 8, 48, 204, None), ("The Barley Point", 8, 80, 40, 108, None), ("The Fjord Point", 50, 46, 42, 150, None), ("The Snow Point", 94, 24, 42, 180, None), ("The Wood Point", 184, 24, 42, 180, None), ("The Fire Point", 228, 46, 42, 150, None), ("The Bare Point", 272, 76, 46, 90, None), ("The Long Band", 4, 176, 96, 70, None), ("The Broken Side", 220, 176, 96, 70, None)]
 NO_TREES = [(160, 236, 58, 18), (160, 120, 24, 110), (27, 130, 22, 60), (70, 110, 22, 70), (246, 110, 22, 70), (290, 120, 26, 50)]
 CHEST_SPOTS = [(20, 96), (60, 56), (106, 34), (214, 34), (260, 76), (290, 112), (60, 226), (262, 226)]
-NPCS = {"barley": (38, 150), "fjord": (84, 128), "snow": (120, 112), "wood": (206, 92), "fire": (238, 122), "bare": (289, 116), "band": (92, 232), "broken": (240, 226)}
+NPCS = {"barley": (38, 150), "fjord": (84, 128), "snow": (120, 112), "wood": (206, 92), "fire": (238, 122), "bare": (289, 116), "band": (92, 232), "broken": (248, 222)}
 SPOTS = {"line_end": [160, 262], "line_mid": [160, 236], "steps": [160, 130], "top": [160, 44], "barley": [27, 104], "fjord": [82, 74], "snow": [114, 52], "wood": [206, 52], "fire": [242, 80], "bare": [292, 104], "slabs": [285, 152], "west": [44, 204], "east": [276, 202]}
 
 

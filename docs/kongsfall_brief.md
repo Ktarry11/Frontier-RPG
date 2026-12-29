@@ -1,6 +1,6 @@
 # Kongsfall (60, step 4): the crown with nothing over it
 
-`docs/thunvald_plan.md` has the plan for the whole land. It's shut until you've beaten the Fallen Bluff on Unbound. **Planned, 28 Dec 2026. Not built.**
+`docs/thunvald_plan.md` has the plan for the whole land. It's shut until you've beaten the Fallen Bluff on Unbound. **Built, 28 Dec 2026**, all but the raid behind its doors.
 
 **The one thing you'd tell a friend:** there's a line of people, and it's eight hundred years long, and you join the end of it.
 
@@ -24,4 +24,17 @@ It's the highest place there is. The sky's black at noon and all of the stars ar
 **The chain that leaves the zone:** you carry an answer down to somebody who's been waiting for it.
 **When you remember that you're in the sky:** you look up for the weather, and there's nothing over you at all.
 **Tone:** vast and hushed, with a good deal of dry humor in the line. It ends with the door that the big raid's behind.
+## What got built (28 Dec 2026)
+| | |
+|---|---|
+| Map | `tools/handbuilt_home_kongsfall.py`, 320x290, with a hundred people standing in the line (`tools/kongsfall_art.py`, `line`). They're scenery; the ones you can talk to stand by themselves |
+| Way in | From the north of Hjarteslag's Drum rock |
+| The Long Audience | Two floors. The first is a key (Ostiar, the petitions, the Regent), and the Cloakroom over it is a flower with a different weather on every petal (Nimbara, Audric, and the star dragon on heroic) |
+| Caves | Under the Gold (Hollowshell), and the Cave With No Rock in It, which is a constellation (Noctiluca) |
+| Quests | 35, with 6 to take when you arrive (`tools/kongsfall_quests.py`) |
+| Mythic wing | Number Three. It's a 3 |
+| Boss pictures | Kyle's own, off his sheet KB3 (`tools/slice_t2_boss_art.py`) |
+| With it | 15 callboard notices, 14 Storied pieces, 17 townsfolk |
+
+**Still to come:** the raid's doors want eighteen pieces of the oath, and there are three to be had so far.
 **Every other country has a king's stone in it.** They've got to be in before this one's story can finish.
