@@ -15,7 +15,7 @@ It's a fen, and it's always about a quarter past dusk. There are a thousand and 
 | Bosses | The Signpost That Got In First; the Butter That Nobody Came Back For; Sergeant Hauk, Still Calling the Roll; the Nail That Kept On Growing; the Recruiter, Very Well Preserved; on heroic, the Wrong Pool, From Underneath |
 | Caves | Where It Grows Back (What Comes Back by Morning); the Hollow Bank (the Eel Who Knows Where Everybody Went) |
 | Rares | 3, item level 79 |
-| Quests | 22, item level 77 and 78, and about half have something to kill or gather in them |
+| Quests | 33, and 3 of them when you arrive. 16 have something to kill or gather in them. What they pay is in `tools/expansion_rewards.py` |
 
 **The town.** Vakaby's on a raft of reeds. Nobody there will say that it's there.
 **What's going on, and how it ends** is in the quests. It isn't written down here.

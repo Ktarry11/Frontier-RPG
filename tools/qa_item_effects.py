@@ -77,11 +77,11 @@ def findings():
                 # damage_taken_pct is a fraction (entities/character: taken_mult += it, so -0.25 is a quarter less
                 # damage taken), every other _pct here a whole percent; a reduction is negative, so judge its size
                 size = abs(v) * (100 if st == "damage_taken_pct" else 1)
-                if size * stacks < 5:
+                if size * stacks < (4 if ae.get("on_target") else 5):           # 4% more damage from the whole party isn't one either
                     bad.append(f"{name} hands out a sliver: +{v}% {st}")
                 continue
             floor = il // 2 if st in POWER else (il // 5 if st in PRIMARY else (il * 3 if st == "armor" else il // 5))
-            if v < floor:
+            if (abs(v) if ae.get("on_target") else v) < floor:         # what's taken off an enemy is written as a minus
                 bad.append(f"{name} hands out a sliver: +{v} {st}")
     return bad
 

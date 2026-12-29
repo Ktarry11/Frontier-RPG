@@ -15,7 +15,7 @@ It's a mountain. It's flowers at the bottom, and rock in the middle, and snow at
 | Bosses | The Rope With Something on the Other End; the Stove That Won't Be Lit; the Guest Who Never Checked Out; the Avalanche, Held Up for Now; Warden Ulfar, Who Says There's Nothing to See; on heroic, the View |
 | Caves | The Ice Chimney (the Echo That Said It First); the Nest Under the Ledge (the Hen Who Sat on a Hill) |
 | Rares | 3, item level 82 |
-| Quests | 21, item level 80 and 81, and about half have something to kill or gather in them |
+| Quests | 31, and 3 of them when you arrive. 15 have something to kill or gather in them. What they pay is in `tools/expansion_rewards.py` |
 
 **The town.** Taubo ties you on when you get there. They've never lost anybody.
 **What this country shows you of the beast:** the Pin. It's what the first chain's fixed to. Somebody hangs his washing there, and it's been crooked since the autumn.

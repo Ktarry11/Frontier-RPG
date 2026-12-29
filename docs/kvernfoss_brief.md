@@ -16,7 +16,7 @@ It's a deep green gorge with ferns taller than you are, and a fall round every b
 | Bosses | The Eel in the Wheel-Pit; the Great Spur Wheel, Off Its Shaft; the Damsel, Who Never Stops Talking; the Dust, Waiting for a Candle; the Runner; on heroic, Nobody Said When |
 | Caves | Behind the Last Fall (Everything That Nobody Heard); the Old Race (the Old Dog Otter) |
 | Rares | 3, item level 76 |
-| Quests | 23, item level 74 and 75, and about half have something to kill or gather in them |
+| Quests | 35, and 3 of them when you arrive. 17 have something to kill or gather in them. What they pay is in `tools/expansion_rewards.py` |
 
 **What's going on.** The miller from the last mill's been gone for five weeks. He told all eight of the others where he was off to, across the water, with his hands, and there are eight different answers.
 **Runa** was born deaf, and she's the only one there who reads hands properly. Nobody's asked her. When you do, she's got it in a minute.

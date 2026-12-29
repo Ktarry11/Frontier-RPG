@@ -16,7 +16,7 @@ It's one farm, laid out like a quilt, and every patch is a different crop. The h
 | Bosses | Long-Tail and Company; the Weevil in the Good Sack; the Hay Devil in the Loft; the Flail That Nobody's Holding; the Old Woman of the Last Sheaf; on heroic, Mistress Soot, Who Sleeps on the Sacks |
 | Caves | The Mole Run (the Gentleman in the Velvet Coat); the Turnip Cellar (the Turnip That Got Up) |
 | Rares | 3, item level 76 |
-| Quests | 22, item level 74 and 75, and about half have something to kill or gather in them |
+| Quests | 35, and 3 of them when you arrive. 17 have something to kill or gather in them. What they pay is in `tools/expansion_rewards.py` |
 
 **What this road shows you.** What's in the red jars goes on the fields, a spoon to the acre, and it's why there's a crop. It feeds forty thousand people. Torkel tells you himself, on the step, and he's got a real reason. Nobody here is a villain.
 **Signy** hasn't eaten bread for six years, because of a dream. She doesn't want it stopped. She wants somebody to mind.

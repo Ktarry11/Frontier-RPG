@@ -203,6 +203,8 @@ class QuestPage(Leaves):
         draw_icon(screen, getattr(self.state_manager, "icon_ui_helper", None), item, pocket.inflate(-7 - side // 20, -7 - side // 20), getattr(item, "rarity", "common"))
         kit.rarity_edge(screen, pocket, ink)
         size, room = (17 if tall else 16 if big else 13), r.w - 24 if tall else r.right - pocket.right - 16
+        while size > 10 and max(self.renderer.bold(size).size(w)[0] for w in item.name.split()) > room:       # "Threshing-Floor" on the fifth card of five
+            size -= 1
         lines = self.renderer.wrap_text(item.name, room, font_size=size + 1)[:3]
         ty = pocket.bottom + 12 if tall else pocket.centery - len(lines) * (size + 4) // 2
         for line in lines:
@@ -215,7 +217,11 @@ class QuestPage(Leaves):
             text = self.renderer.truncate(text, r.w - 20, font_size=size)
             w = self.renderer._get_font(font_size=size).size(text)[0]
             self.renderer.draw_text(screen, text, (r.centerx - w // 2 if tall else r.x + 10, y), font_size=size, color=colour)
-        put(self._kind_line(choice), y, 13 if tall else 12, (158, 152, 166))
+        does = getattr(item, "proc", None) or getattr(item, "use", None)
+        if does and not big:                                        # the big card has room to say what it does
+            put(f"{self._kind_line(choice)}, with an effect", y, 12, (120, 214, 130))
+        else:
+            put(self._kind_line(choice), y, 13 if tall else 12, (158, 152, 166))
         y += 28 if tall else 20
         rows = [f"Armor {item.armor_value}"] if item.armor_value else []
         if getattr(item, "weapon_damage_max", None):
@@ -260,6 +266,15 @@ class QuestPage(Leaves):
                 break
             put(text, y, 15 if tall else 14 if big else 13, (232, 228, 220))
             y += 21 if tall else 19 if big else 16
+        if big and does:
+            from combat.proc_text import describe
+            who = self.state_manager.player
+            use = getattr(item, "use", None) and does is item.use
+            text = does.get("describe", "") if use else describe(does, getattr(who, "level", None), who) or ""
+            text = text if text.startswith("Use:") else f"{'Use' if use else 'Equip'}: {text}"
+            for line in self.renderer.wrap_text(text, r.w - 20, font_size=13)[: max(0, (foot - y - 4) // 16)]:
+                put(line, y + 2, 13, (120, 214, 130))
+                y += 16
         if big and getattr(item, "flavor_text", "") and foot - y > 34:
             for line in self.renderer.wrap_text(f'"{item.flavor_text}"', r.w - 20, font_size=12)[: (foot - y - 6) // 15]:
                 put(line, y + 4, 12, (214, 184, 110))
@@ -358,7 +373,7 @@ class QuestPage(Leaves):
         across = count if count <= 4 else 3
         rows, gap = (count + across - 1) // across, 14
         w = min(264, (WIDE - (across - 1) * gap) // across)
-        h = 412 if rows == 1 else 244
+        h = 446 if rows == 1 else 244
         out = []
         for i in range(count):
             row, col = divmod(i, across)

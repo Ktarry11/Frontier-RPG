@@ -344,6 +344,7 @@ def quests(D):
         if bad:
             return bad
         B.OUT.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        subprocess.run([sys.executable, str(ROOT / "tools/curve_pass.py")], check=True, stdout=subprocess.DEVNULL, cwd=ROOT)      # the prizes' armor and damage too
     return []
 
 

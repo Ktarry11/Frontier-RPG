@@ -15,7 +15,7 @@ The rain stops between one step and the next one. In front of you it's white, al
 | Bosses | The Hand on the Doorstep; the Wheel That Nobody's Stopped; the Foreman, Set in Plaster; the King's Own Opinion; the First of Her; on heroic, the Chain-Master, As He'd Like to Be Remembered |
 | Caves | Under the Dune (What the Wind Was Making); the Reject Pile (the Block That Didn't Want to Be Anybody) |
 | Rares | 3, item level 79 |
-| Quests | 23, item level 77 and 78, and about half have something to kill or gather in them |
+| Quests | 33, and 3 of them when you arrive. 16 have something to kill or gather in them. What they pay is in `tools/expansion_rewards.py` |
 
 **The custom.** Torbrand walks the Avenue every day and says good morning to all two hundred and twelve of them, by name. Everybody who only lived there is on the Reading Wall, and somebody reads it out loud.
 **What's going on.** The faces are going missing off the Avenue. It's beautiful work. Whoever it is puts a cloth over their shoulder, to catch the dust.

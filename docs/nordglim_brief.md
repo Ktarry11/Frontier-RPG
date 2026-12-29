@@ -15,7 +15,7 @@ It's tundra, and it's night, and the ice is as clear as a window. The northern l
 | Bosses | The Footprints With Nobody in Them; What Comes In Under the Door; the Moth That Ate the Lamps; the Wolf at the Back of the Line; the Long Night, Who's Only Sat Down; on heroic, What the Dark's Afraid Of |
 | Caves | Under the Drum (the Beat That Lost Its Place); Old Hibbe's Sleep (Old Hibbe, Who's Been Woken Up) |
 | Rares | 3, item level 82 |
-| Quests | 21, item level 80 and 81, and about half have something to kill or gather in them |
+| Quests | 31, and 3 of them when you arrive. 16 have something to kill or gather in them. What they pay is in `tools/expansion_rewards.py` |
 
 **The town.** Farandby's ninety sledges and a herd. It's never stopped anywhere for more than two nights, and it's been nineteen.
 **What this country shows you of the beast:** the lights. They come up, and they go down, and it's slower than it was.

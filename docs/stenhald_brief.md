@@ -16,7 +16,7 @@ You come in by a door that a ship could use, and it takes a minute before you un
 | Bosses | Thora, Who Turns the Spit; the Boar, Third Helping; Ketil and Kol, Who Haven't Let Go; the Skald With One More Verse; King Eystein, Who Said He'd Carve; on heroic, the Boar, the Next Morning |
 | Caves | The Chimney Stair (What Lives on the Smoke); Under the Boards (What Takes the Spoons) |
 | Rares | 3, item level 76 |
-| Quests | 22, item level 74 and 75, and about half have something to kill or gather in them |
+| Quests | 34, and 3 of them when you arrive. 16 have something to kill or gather in them. What they pay is in `tools/expansion_rewards.py` |
 | Services | An inn, a shop, a smith, trainers for five professions, and an auctioneer who opens the goblin book |
 
 **The custom.** There's a window in the floor in front of the High Seat. Whoever's got the Seat stands at it every morning and looks down at the chain and says "I see it," and the hall says "we see it" back. It's how they stay honest about what they've done.

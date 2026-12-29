@@ -15,7 +15,7 @@ It's the end of the land, and it's all black rock, and what's out there isn't se
 | Bosses | The Bottler; Old Crackle, In Since the First Year; Flash, and After; the Mast That's Had Enough; the Storm Queen, Come for Her Children; on heroic, the Quiet Afterward |
 | Caves | Where It Went In (the Oak That's All Glass); Where the Thunder Goes (the One Who Comes After) |
 | Rares | 3, item level 79 |
-| Quests | 19, item level 77 and 78, and about half have something to kill or gather in them |
+| Quests | 30, and 3 of them when you arrive. 15 have something to kill or gather in them. What they pay is in `tools/expansion_rewards.py` |
 
 **The custom.** You're not grown up until you've been struck. You get a pin for it, and a cake.
 **What's going on.** It's coming up this year. It isn't going for the rods, and all the hairs on your arms are pointing at the Jar House.

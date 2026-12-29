@@ -238,11 +238,11 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 18
+            "strength": 9
           },
           "secondary_stats": {
-            "attack_power": 16,
-            "crit_chance_physical": 5
+            "attack_power": 21,
+            "crit_chance_physical": 9
           },
           "armor_value": 308,
           "required_level": 60,
@@ -259,11 +259,11 @@
           "weapon_type": "axe_1h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 22
+            "strength": 13
           },
           "secondary_stats": {
-            "attack_power": 20,
-            "crit_chance_physical": 6
+            "attack_power": 35,
+            "haste": 11
           },
           "armor_value": 0,
           "required_level": 60,
@@ -284,11 +284,10 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "spirit": 23
+            "spirit": 18
           },
           "secondary_stats": {
-            "spell_power": 28,
-            "crit_chance_spell": 8
+            "nature_spell_power": 48
           },
           "armor_value": 92,
           "required_level": 60,
@@ -337,8 +336,8 @@
             "agility": 24
           },
           "secondary_stats": {
-            "crit_chance_physical": 7,
-            "hit_rating": 7
+            "attack_power": 22,
+            "haste": 7
           },
           "armor_value": 157,
           "required_level": 60,
@@ -380,8 +379,8 @@
             "agility": 24
           },
           "secondary_stats": {
-            "crit_chance_physical": 7,
-            "hit_rating": 7
+            "attack_power": 22,
+            "haste": 7
           },
           "armor_value": 251,
           "required_level": 60,
@@ -2323,7 +2322,7 @@
       "zone": "barskog",
       "level_min": 60,
       "level_max": 60,
-      "description": "Listen to that. No, keep listening. There he goes. That's one long one, and it goes up a bit at the end. I must have heard that ten thousand times, with my head under the pillow, and I never noticed that it goes *up*. Do you know what that is, when it goes up? I'm a singer, so I ought to. It's a question. He's been stood out there for all of those years with a horn, going, 'Is there anybody *there?*' And there's never been one person who's answered him! It's only polite. I can't do it with my voice, it doesn't carry. I've tried it off the roof. So I'm going to need a horn. The elk drop their antlers about now, and they don't half fuss about it. They get up on the ford and they knock them against each other until they come off. And the tips are hollow, up here, it's the cold does it. If you bring me a good few then I can find one that's got the right note in it. It's got to go *down* at the end, do you see? It's got to sound like 'yes.'",
+      "description": "Listen to that. No, keep listening. There he goes. That's one long one, and it goes up a bit at the end. I must have heard that ten thousand times, with my head under the pillow, and I never noticed that it goes *up*. Do you know what that is, when it goes up? I'm a singer, so I ought to. It's a question. He's been stood out there for all of those years with a horn, going, 'Is there anybody *there?*' And there's never been one person who's answered him! It's only manners. I can't do it with my voice, it doesn't carry. I've tried it off the roof. So I'm going to need a horn. The elk drop their antlers about now, and they don't half fuss about it. They get up on the ford and they knock them against each other until they come off. And the tips are hollow, up here, it's the cold does it. If you bring me a good few then I can find one that's got the right note in it. It's got to go *down* at the end, do you see? It's got to sound like 'yes.'",
       "objectives": [
         {
           "type": "kill",
@@ -2837,7 +2836,7 @@
       "zone": "barskog",
       "level_min": 60,
       "level_max": 60,
-      "description": "I'm in a terrible muddle, and I'm never in a muddle. There's two hundred and forty trees here. There's a name on every one, and under it there's one word. It says LOST. And I had Gudmund Tveit in here on Sunday with snow on his hat, reading his own *tree*. He was very decent. He only said, 'Well, that's not right, is it?' And it isn't right! They're not lost. They know just where they are. They're the only people in this country who do! But they're not what you'd call back, either, they won't stop past nine. So what do I put? I've never had a wrong word up in my life. I lay awake. And then I thought that I'm not the one to ask. I've left a bit of charcoal on a string, on the first few, and I've told them that they can put it themselves. I'd like you to go round and see if anybody has. I can't look. I'm that nervous about the *spelling*.",
+      "description": "I'm in a terrible muddle, and I'm never in a muddle. There's two hundred and forty trees here. There's a name on every one, and under it there's one word. It says LOST. And I had Osmund Tveit in here on Sunday with snow on his hat, reading his own *tree*. He was very decent. He only said, 'Well, that's not right, is it?' And it isn't right! They're not lost. They know just where they are. They're the only people in this country who do! But they're not what you'd call back, either, they won't stop past nine. So what do I put? I've never had a wrong word up in my life. I lay awake. And then I thought that I'm not the one to ask. I've left a bit of charcoal on a string, on the first few, and I've told them that they can put it themselves. I'd like you to go round and see if anybody has. I can't look. I'm that nervous about the *spelling*.",
       "objectives": [
         {
           "type": "steps",
@@ -2860,7 +2859,7 @@
         }
       ],
       "accept_text": "If anybody's put a rude one, you needn't tell me who.",
-      "turn_in_text": "'Busy,' is it? That'll be Gudmund's sister. She always was.\n\n(She's got it all down in a book. She's reading back over it, with her lips moving, and she keeps on having to stop.)\n\nTwo hundred and forty trees, and I'd had one word for the lot of them. I thought that I was being *exact*.\n\nI'm going to leave the charcoal up. I think that they ought to be able to change it. You wouldn't want to be stuck with whatever it was that you'd put on a Tuesday.\n\nAnd I've planted a new one. It's not for anybody who's gone. I just had the one sapling over, and it was looking at me. I've left it blank.\n\nI've put the string on, though. In case it thinks of something.",
+      "turn_in_text": "'Busy,' is it? That'll be Osmund's sister. She always was.\n\n(She's got it all down in a book. She's reading back over it, with her lips moving, and she keeps on having to stop.)\n\nTwo hundred and forty trees, and I'd had one word for the lot of them. I thought that I was being *exact*.\n\nI'm going to leave the charcoal up. I think that they ought to be able to change it. You wouldn't want to be stuck with whatever it was that you'd put on a Tuesday.\n\nAnd I've planted a new one. It's not for anybody who's gone. I just had the one sapling over, and it was looking at me. I've left it blank.\n\nI've put the string on, though. In case it thinks of something.",
       "next_quest_id": null,
       "requires_quests": [
         "bsk_eleven_lamps",

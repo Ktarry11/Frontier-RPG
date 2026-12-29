@@ -16,7 +16,7 @@ You come out from under Barskog's trees into evening sun on miles of short green
 | Bosses | The Doorkeeper, Who Wants Your Name; Two Kings in the One Bed; the Show of Hands; the Worm on the Grave Goods; King Skuli, Who's Got the Votes; on heroic, the Teller, Who's Still Counting |
 | Caves | The Hanging Graves (What's Been at the Ropes); the Crowned Sett (the Badger With the Crown On) |
 | Rares | 3, item level 76 |
-| Quests | 22, item level 74 and 75, and about half have something to kill or gather in them |
+| Quests | 34, and 4 of them when you arrive. 16 have something to kill or gather in them. What they pay is in `tools/expansion_rewards.py` |
 
 **How the vote works.** There's a stone by every door, black on one side and white on the other. You ask the question out loud at sundown, and in the morning you go round and count. Nobody's ever seen one turn. If it's level then you leave things the way that you found them.
 **What's going on.** Yrsa, who does the count, has asked twelve times if they can go down and mend the ropes on the oldest graves, and twelve times the dead have said no. This time there were ninety-five more votes than there are graves.

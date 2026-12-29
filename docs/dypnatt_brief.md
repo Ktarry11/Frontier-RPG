@@ -15,7 +15,7 @@ There's rock over your head, and there's nothing under your feet but rope. The t
 | Bosses | The Anchor That Let Go; the Cow Who Rather Liked It; the Bell That Hasn't Landed Yet; the Cloud They Caught by Mistake; the Unpicker; on heroic, How Far Down It Goes |
 | Caves | The King's Side of the Loft (the King Who Fell Out of Bed); Inside the Hollow Root (the Bat Who Says That You're Upside Down) |
 | Rares | 3, item level 82 |
-| Quests | 20, item level 80 and 81, and about half have something to kill or gather in them |
+| Quests | 30, and 3 of them when you arrive. 15 have something to kill or gather in them. What they pay is in `tools/expansion_rewards.py` |
 
 **The town.** Fangnett catches things. If it was you, then there's a blanket and there's soup.
 **It ties the others together.** The sand goes by from Stenmel, the slag from Glodmark, the rain goes up to Regndal, Haugland's oldest coffins come through the roof, and there's a field coming down out of Sunnavang.

@@ -15,7 +15,7 @@ After all that rain it's so quiet that you can hear somebody cough on the other 
 | Bosses | Brynja, Who Was Winning; Every Sword That Was Ever Dropped; Ivar and Ingvar, Who've Forgotten What It Was; the First Duelist; Hrolf, Who's Never Lost; on heroic, the Lake, Coming Back In |
 | Caves | What Was Sworn (the Oath That Nobody Kept); the Shield Cellar (the Shield That Got Up and Left) |
 | Rares | 3, item level 79 |
-| Quests | 22, item level 77 and 78, and about half have something to kill or gather in them |
+| Quests | 33, and 3 of them when you arrive. 16 have something to kill or gather in them. What they pay is in `tools/expansion_rewards.py` |
 
 **The law.** Three shields each, and a second to hold your coat, and you don't step out of the rods. If you lose, you leave the islands.
 **What's going on.** Ynga's fought the champion every midsummer for nine years, because he beat her father, and so her father was a thief. This year the champion hasn't come, and the lake's gone so clear that you can see what's lying on the bottom.

@@ -16,7 +16,7 @@ You go out by Stenhald's North Door, and it's like walking into somebody's mouth
 | Bosses | The Croc Who Lies Across the Door; the Orchid in the Font; the Frog Who Sings Bass; the Serpent on the Rain Stair; Ragnfrid, Who's Still Waiting; on heroic, Everything Anybody Threw Away |
 | Caves | Where It Turns Round (the Drop That Can't Decide); Inside Old Drip (the Ape Who Throws It Back) |
 | Rares | 3, item level 79 |
-| Quests | 22, item level 77 and 78, and about half have something to kill or gather in them |
+| Quests | 33, and 4 of them when you arrive. 16 have something to kill or gather in them. What they pay is in `tools/expansion_rewards.py` |
 
 **The custom.** If you've got a thing that you can't look at, then you take it up to the gorge after dark and let go of it. Everybody's always done it, and nobody ever says so.
 **What's going on.** The Measurer lets a line down every morning. For six hundred years it's been a hundred and twelve fathoms before the rain turns round and starts to pull up. This morning it was four.

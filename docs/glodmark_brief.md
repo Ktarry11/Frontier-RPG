@@ -15,7 +15,7 @@ It's two mountains with fire in them, and a river of it down the middle, and a t
 | Bosses | The Bellows That Never Breathed Out; the Hammer, With Nobody on the End of It; Groa, on Her Third Shift; What's in the Crack; Brynjulf, Master of the Works; on heroic, the Fire They Took From the Mountain |
 | Caves | Inside the Chimney (the Smoke That Won't Go Up); the Cider Vault (the Barrel From the Good Year) |
 | Rares | 3, item level 82 |
-| Quests | 21, item level 80 and 81, and about half have something to kill or gather in them |
+| Quests | 33, and 3 of them when you arrive. 16 have something to kill or gather in them. What they pay is in `tools/expansion_rewards.py` |
 
 **The town.** Smidjeby's proud, and it's loud, and it's very good at one thing. Nobody in it has asked what the thing's for in a long time.
 **What this country shows you of the beast:** this is where the links are made. One of them's come back.

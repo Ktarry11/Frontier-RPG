@@ -16,7 +16,7 @@ The big trees are so big that all you see of them is a wall with bark on it. It'
 | Bosses | The First Hound; the Man Who Blows the Horn; Three Who Came In Together; the Stag They've Never Caught; the Green Huntsman; on heroic, What Puts the Lamps Out |
 | Caves | Inside the Grandmother (the Worm Who's Read Every Ring); the Winter Den (the She-Bear Who Was Nearly Asleep) |
 | Rares | 3, item level 76 |
-| Quests | 19, item level 74 and 75, and about half have something to kill or gather in them |
+| Quests | 34, and 3 of them when you arrive. 16 have something to kill or gather in them. What they pay is in `tools/expansion_rewards.py` |
 
 **What's going on.** People get lost when the big sound under the ground stops, and the whole wood goes silent. Everybody bars the door against the Hunt. It isn't hunting. It's the old Warden with a dog and a horn, and everybody that he's found, trying to bring them all home, and every door's shut.
 **The fortieth.** He went out to look for forty people, and he only ever counts thirty-nine. He's never counted himself.

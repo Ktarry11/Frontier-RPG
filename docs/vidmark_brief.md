@@ -15,7 +15,7 @@ Golden steppe, flat to the horizon, with four statues on it so tall that they've
 | Bosses | Grimulf, Who Minds the Boot; the Draft in His Knee; Keeper Aldis of the Polish; the Heart They Gave Him; What He'd Rather You Didn't Know; on heroic, What's Nesting in His Eye |
 | Caves | Under Her Apron (the Bear That She Let In); the Short One's Quarry (the Stroke He Didn't Strike) |
 | Rares | 3, item level 76 |
-| Quests | 21, item level 74 and 75, and about half have something to kill or gather in them |
+| Quests | 35, and 4 of them when you arrive. 17 have something to kill or gather in them. What they pay is in `tools/expansion_rewards.py` |
 
 **When it was.** The pass at Holmgang was ninety years ago. The Reeve lived for fifty years after it. Askild's his grandson, Asa's the Short One's granddaughter, and Brokki was the mason's boy and he's a hundred and nine. Keep to that.
 **What happened.** Two of them held the pass. One ran, and it was the one with the statue. The other one stayed, and they'd carved him up to the knees when somebody told them to stop.

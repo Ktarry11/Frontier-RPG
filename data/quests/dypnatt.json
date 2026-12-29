@@ -735,8 +735,8 @@
           "sell_price": 42330,
           "flavor_text": "It went through on Sunday. It's been very quiet about it.",
           "identity": "s_big",
-          "weapon_damage_min": 415,
-          "weapon_damage_max": 562,
+          "weapon_damage_min": 652,
+          "weapon_damage_max": 882,
           "attack_speed": 3.5,
           "icon_id": "gear_epic_anchor_that_let_go_the_good_half"
         },
@@ -761,8 +761,8 @@
           "sell_price": 42330,
           "flavor_text": "He's hung off that by one hand, with a sandwich in the other.",
           "identity": "a_crithit",
-          "weapon_damage_min": 307,
-          "weapon_damage_max": 416,
+          "weapon_damage_min": 483,
+          "weapon_damage_max": 654,
           "attack_speed": 2.0,
           "icon_id": "gear_epic_shackle_of_kettils_own_testing"
         },
@@ -827,12 +827,12 @@
             "block_value": 42,
             "block_rating": 21
           },
-          "armor_value": 1898,
+          "armor_value": 3025,
           "required_level": 60,
           "sell_price": 42330,
           "flavor_text": "You can put a potato on it.",
           "identity": "t_block",
-          "block_value": 221,
+          "block_value": 352,
           "icon_id": "gear_epic_lid_from_the_umbrella_yard"
         }
       ],
@@ -915,11 +915,12 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 32,
-            "stamina": 19
+            "strength": 38,
+            "stamina": 23
           },
           "secondary_stats": {
-            "attack_power": 83
+            "attack_power": 56,
+            "crit_chance_physical": 17
           },
           "armor_value": 0,
           "required_level": 60,
@@ -1889,11 +1890,12 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 32,
-            "stamina": 19
+            "agility": 38,
+            "stamina": 23
           },
           "secondary_stats": {
-            "attack_power": 83
+            "attack_power": 56,
+            "crit_chance_physical": 17
           },
           "armor_value": 0,
           "required_level": 60,
@@ -2301,11 +2303,12 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 32,
-            "stamina": 19
+            "agility": 38,
+            "stamina": 23
           },
           "secondary_stats": {
-            "attack_power": 83
+            "attack_power": 56,
+            "crit_chance_physical": 17
           },
           "armor_value": 0,
           "required_level": 60,
@@ -2586,11 +2589,12 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 32,
-            "stamina": 19
+            "agility": 38,
+            "stamina": 23
           },
           "secondary_stats": {
-            "attack_power": 83
+            "attack_power": 56,
+            "crit_chance_physical": 17
           },
           "armor_value": 205,
           "required_level": 60,

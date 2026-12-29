@@ -16,7 +16,7 @@ It's the highest place there is. The sky's black at noon and all of the stars ar
 | Caves | One in under the gold of the band, where it's soft; and one that's got no rock in it at all, only sky |
 | Raid | The dead kings' court. Its doors are at the top of the hall, and they want the whole oath |
 | Rares | 3, item level 85 |
-| Quests | 35 from the start, 5 to 7 to take when you arrive, about half with something to kill or gather |
+| Quests | 35, and 6 of them when you arrive. 16 have something to kill or gather in them. What they pay is in `tools/expansion_rewards.py` |
 | With it | Callboard, mythic wing, Storied pieces |
 
 **The town.** The Waiting's where the line got so long that people put up a tent, and then a wall. There are orcs in it, and dwarves, and Oaren, and giants, and people who were born there because their grandmother had a place to keep. Everybody's got a number. Everybody knows what they're going to say. Hardly anybody's angry.

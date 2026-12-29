@@ -15,7 +15,7 @@ It's a harbor with no water in it. There's a round bay full of cloud, and red sk
 | Bosses | Thrumglass, the Jar That Still Beats; Old Hoister, the Crane That Walks; Hakonar, Keeper of the Red Book; the Milewyrm; Harborlord Edvard; on heroic, Himmelhval, As She Was Painted |
 | Caves | Down the Runs (the Crimson Undertow); the Lamp Cellar (Everbright, the Wick That Won't Go Down) |
 | Rares | 3, item level 85 |
-| Quests | 35 (7 to take when you arrive, and the rest come up behind them), item level 83 and 84, and about half have something to kill or gather in them |
+| Quests | 35, and 7 of them when you arrive. 18 have something to kill or gather in them. What they pay is in `tools/expansion_rewards.py` |
 
 **The town.** Lysby hasn't had a dark night in eight hundred years. The people are brave, kind and proud, and they're all frightened of the same thing.
 **What this country shows you of the beast:** where the harvest goes. Her name's on every tin.

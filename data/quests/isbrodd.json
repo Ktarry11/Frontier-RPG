@@ -2896,10 +2896,11 @@
           "weapon_type": "wand",
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 12
+            "intellect": 15
           },
           "secondary_stats": {
-            "fire_spell_power": 32
+            "spell_power": 20,
+            "crit_chance_spell": 5
           },
           "armor_value": 0,
           "required_level": 60,
@@ -2920,11 +2921,11 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 10
+            "intellect": 20
           },
           "secondary_stats": {
-            "healing_power": 37,
-            "crit_chance_spell": 10
+            "healing_power": 29,
+            "crit_chance_spell": 7
           },
           "armor_value": 169,
           "required_level": 60,
@@ -2941,10 +2942,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 13
+            "intellect": 17
           },
           "secondary_stats": {
-            "frost_spell_power": 37
+            "spell_power": 21,
+            "crit_chance_spell": 6
           },
           "armor_value": 69,
           "required_level": 60,
@@ -2992,11 +2994,12 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 12,
-            "intellect": 12
+            "strength": 14,
+            "intellect": 14
           },
           "secondary_stats": {
-            "attack_power": 33
+            "attack_power": 24,
+            "crit_chance_physical": 7
           },
           "armor_value": 271,
           "required_level": 60,
@@ -3013,11 +3016,12 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 13,
-            "stamina": 7
+            "strength": 17,
+            "stamina": 9
           },
           "secondary_stats": {
-            "attack_power": 36
+            "attack_power": 24,
+            "crit_chance_physical": 7
           },
           "armor_value": 407,
           "required_level": 60,
@@ -3034,11 +3038,12 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 7,
-            "intellect": 6
+            "spirit": 8,
+            "intellect": 7
           },
           "secondary_stats": {
-            "healing_power": 30
+            "healing_power": 23,
+            "crit_chance_spell": 6
           },
           "armor_value": 0,
           "required_level": 60,
