@@ -31,7 +31,7 @@
       "turn_in_text": "That's one of Ante's, and that's the baby's. They're all lefts. Why are they always *lefts*?\n\nI put them in a row by the stove. I've got sixty-one. I've got them in order of size. I've never had the time to do anything like it.\n\nI don't like it, though. It's like when a clock stops, and you'd never known that you could hear it.\n\nAila's outside, she'll be by the fire. She's been stood there since it got light, or since it would have, and nobody likes to go up to her. You're not from here. You could go up to her.",
       "next_quest_id": "nor_off_we_go",
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 70000,
       "unique_item_defs": [
         {
           "name": "Tent-Keeper's Hood",
@@ -124,7 +124,7 @@
         "nor_nineteen_days"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 70000,
       "unique_item_defs": [
         {
           "name": "Front-Walker's Waistguard",
@@ -238,7 +238,7 @@
         "nor_off_we_go"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 70000,
       "unique_item_defs": [
         {
           "name": "Plumbline's Breeches",
@@ -336,7 +336,7 @@
         "nor_round_to_the_left"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 70000,
       "unique_item_defs": [
         {
           "name": "Back-Walker's Mantle",
@@ -435,7 +435,7 @@
         "nor_small_mitten"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 70000,
       "unique_item_defs": [
         {
           "name": "Elk-Watcher's Bracers",
@@ -540,7 +540,7 @@
         "nor_what_does_the_elk_say"
       ],
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 105000,
       "unique_item_defs": [
         {
           "name": "Lamp-Line Knife",
@@ -635,7 +635,7 @@
         "nor_only_sat_down"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 70000,
       "unique_item_defs": [
         {
           "name": "After-You Hauberk",
@@ -733,74 +733,136 @@
         "nor_after_you"
       ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 280000,
       "unique_item_defs": [
         {
-          "name": "Unmarked-Snow Cuffs",
-          "slot": "wrist",
-          "item_level": 80,
-          "rarity": "uncommon",
-          "armor_type": "cloth",
-          "weapon_type": null,
+          "name": "Runner Off the Soup Sledge",
+          "slot": "main_hand",
+          "item_level": 83,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "axe_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 231,
+            "stamina": 77
+          },
+          "secondary_stats": {
+            "crit_chance_physical": 77,
+            "hit_rating": 77
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 42330,
+          "flavor_text": "It only turns left. You get used to it.",
+          "identity": "s_crithit",
+          "weapon_damage_min": 415,
+          "weapon_damage_max": 562,
+          "attack_speed": 3.5,
+          "icon_id": "gear_epic_runner_off_the_soup_sledge"
+        },
+        {
+          "name": "Bow Made of Two Sheds",
+          "slot": "ranged",
+          "item_level": 83,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 84,
+            "stamina": 28
+          },
+          "secondary_stats": {
+            "crit_chance_physical": 28,
+            "haste": 28
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 42330,
+          "flavor_text": "It's still green at the tips. It'll go off in about a week, and it's been saying so for years.",
+          "identity": "a_crithaste",
+          "weapon_damage_min": 261,
+          "weapon_damage_max": 353,
+          "attack_speed": 2.9,
+          "icon_id": "gear_epic_bow_made_of_two_sheds"
+        },
+        {
+          "name": "Lamplighter's Forty-First",
+          "slot": "main_hand",
+          "item_level": 83,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "staff",
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 14
+            "intellect": 282,
+            "stamina": 94
           },
           "secondary_stats": {
-            "spell_power": 28,
-            "haste": 8
+            "nature_spell_power": 94,
+            "arcane_spell_power": 94,
+            "haste": 94
           },
-          "armor_value": 69,
+          "armor_value": 0,
           "required_level": 60,
-          "sell_price": 11407,
-          "identity": "haste_caster",
-          "icon_id": "gear_inv_bracer_09"
+          "sell_price": 42330,
+          "flavor_text": "There's a hand on the glass, as plain as a leaf.",
+          "identity": "c_naarc",
+          "weapon_damage_min": 169,
+          "weapon_damage_max": 229,
+          "attack_speed": 2.9,
+          "icon_id": "gear_epic_lamplighters_forty_first"
         },
         {
-          "name": "Unmarked-Snow Gauntlets",
-          "slot": "hands",
-          "item_level": 80,
-          "rarity": "uncommon",
-          "armor_type": "mail",
+          "name": "Coat With a Child Asleep in the Pocket",
+          "slot": "chest",
+          "item_level": 83,
+          "rarity": "epic",
+          "armor_type": "cloth",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "spi_healer",
           "primary_stats": {
-            "agility": 10,
-            "intellect": 8
+            "intellect": 98,
+            "spirit": 98
           },
           "secondary_stats": {
-            "attack_power": 28
+            "healing_power": 98,
+            "haste": 49
           },
-          "armor_value": 222,
+          "armor_value": 486,
           "required_level": 60,
-          "sell_price": 14830,
-          "identity": "hunter",
-          "icon_id": "gear_inv_gauntlets_21"
+          "sell_price": 42330,
+          "flavor_text": "She's quite all right in there. She's got a spoon.",
+          "identity": "w_haste",
+          "icon_id": "gear_epic_coat_with_a_child_asleep_in_the_pocket"
         },
         {
-          "name": "Unmarked-Snow Grips",
-          "slot": "hands",
-          "item_level": 80,
-          "rarity": "uncommon",
+          "name": "Front Foot's Boot",
+          "slot": "feet",
+          "item_level": 83,
+          "rarity": "epic",
           "armor_type": "leather",
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 11,
-            "stamina": 7
+            "agility": 77,
+            "stamina": 51
           },
           "secondary_stats": {
-            "attack_power": 29
+            "dodge_rating": 26,
+            "crit_chance_physical": 26
           },
-          "armor_value": 138,
+          "armor_value": 673,
           "required_level": 60,
-          "sell_price": 14830,
-          "identity": "agility",
-          "icon_id": "gear_inv_gauntlets_30"
+          "sell_price": 42330,
+          "flavor_text": "You just do the one, and then you'll be all right after that.",
+          "identity": "bear_crit",
+          "icon_id": "gear_epic_front_foots_boot"
         }
       ],
-      "gear_reward_gear_level": 80,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 83,
+      "gear_reward_rarity": "epic"
     },
     {
       "quest_id": "nor_what_gets_left",
@@ -827,8 +889,11 @@
       "accept_text": "Don't you run. You can do whatever else you like.",
       "turn_in_text": "He's behind me again. I can tell. It's right between the shoulder blades.\n\nThat's better, I feel like myself.\n\nThe footprints have come and all. They're just there by the sledge, side by side, with the toes in. I put a pair of boots out for them. They were gone this morning, and there's a set of tracks going twice round the camp, *skipping*.\n\nYou can be too frightened of what's behind you. I've found that it mostly only wants the crusts.",
       "next_quest_id": null,
+      "requires_quests": [
+        "nor_after_you"
+      ],
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 105000,
       "unique_item_defs": [
         {
           "name": "Last-Man's Handguards",
@@ -920,8 +985,11 @@
       "accept_text": "Tuck your trousers in. I can't tell you how much I mean that.",
       "turn_in_text": "It only wanted to come in? And that was all it was?\n\nIt's never been *asked*. I suppose that you wouldn't. You just put a cushion on it.\n\nI've taken the door down. It's a table now. And I've left the flap open a bit, on that side, and I've put a stool there. It came in last night, when I'd got the stove going. It sat down. I gave it a cup of something, and it went cold straightaway, and it seemed to like it.\n\nIt keeps the milk lovely.",
       "next_quest_id": null,
+      "requires_quests": [
+        "nor_what_does_the_elk_say"
+      ],
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 105000,
       "unique_item_defs": [
         {
           "name": "Door-Hanger's Cap",
@@ -1013,74 +1081,77 @@
       "accept_text": "Hit it, and den say sorry. Dey don't forget, and I don't want dem comin' to find me.",
       "turn_in_text": "Oh, mon, just put your *face* in dat. You go on, now.\n\nI goin' to need big needles.\n\n(It takes her a night. In the morning she's sitting outside by the fire, with nothing on her feet, in the biggest and whitest coat that you've ever seen. There's a small giant asleep in one of the pockets.)\n\nDat be Ante's girl. She say it look comfy.\n\nI tell you someting. I be plannin' to go home, soon as I get dis done. And I put it on, and I sit here, and I look at dem lights. And I tink, 'Well. I just see what be over de next hill.'",
       "next_quest_id": null,
+      "requires_quests": [
+        "nor_nineteen_days"
+      ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 87500,
       "unique_item_defs": [
         {
           "name": "Three-Coat Gloves",
           "slot": "hands",
-          "item_level": 80,
-          "rarity": "uncommon",
+          "item_level": 81,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 13
+            "intellect": 43
           },
           "secondary_stats": {
-            "fire_spell_power": 37
+            "fire_spell_power": 119
           },
-          "armor_value": 69,
+          "armor_value": 231,
           "required_level": 60,
-          "sell_price": 14830,
+          "sell_price": 22832,
           "identity": "fire",
           "icon_id": "gear_inv_gauntlets_10"
         },
         {
           "name": "Three-Coat Helm",
           "slot": "head",
-          "item_level": 80,
-          "rarity": "uncommon",
+          "item_level": 81,
+          "rarity": "rare",
           "armor_type": "plate",
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 12,
-            "intellect": 12
+            "strength": 40,
+            "intellect": 40
           },
           "secondary_stats": {
-            "attack_power": 33
+            "attack_power": 106
           },
-          "armor_value": 407,
+          "armor_value": 1359,
           "required_level": 60,
-          "sell_price": 18252,
+          "sell_price": 28101,
           "identity": "crusader",
           "icon_id": "gear_inv_helmet_06"
         },
         {
           "name": "Three-Coat Greaves",
           "slot": "feet",
-          "item_level": 80,
-          "rarity": "uncommon",
+          "item_level": 81,
+          "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 17
+            "intellect": 48
           },
           "secondary_stats": {
-            "nature_spell_power": 30,
-            "haste": 10
+            "nature_spell_power": 105,
+            "haste": 32
           },
-          "armor_value": 222,
+          "armor_value": 741,
           "required_level": 60,
-          "sell_price": 14830,
+          "sell_price": 22832,
           "identity": "storm",
           "icon_id": "gear_inv_boots_plate_09"
         }
       ],
-      "gear_reward_gear_level": 80,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 81,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "nor_five_more_minutes",
@@ -1107,8 +1178,11 @@
       "accept_text": "In your socks, please! I can hear those boots from here, and he'll hear them sooner.",
       "turn_in_text": "He's had the lot? He's had the *tray*?\n\nAnd he's gone off again? Oh, well done. Did he turn round three times first? He always does. My gran told me.\n\nI've sent Kauko up there to stand on his drum, just to be going on with. It's only one, two, three, four. But it's something for him to lie there and not listen to.\n\nI could do with that myself. It's been a very long nineteen days.",
       "next_quest_id": null,
+      "requires_quests": [
+        "nor_nineteen_days"
+      ],
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 105000,
       "unique_item_defs": [
         {
           "name": "Breakfast-Tray Boots",
@@ -1209,78 +1283,78 @@
       "turn_in_text": "Did you get twelve? I made it twelve, as well.\n\nSo it isn't me, then.\n\nI wish it was.\n\n(She stays where she is, with her cheek on the ice. She's tapping on it with one finger. She does it very slowly, over and over, just a bit quicker than nine.)\n\nI don't know if it can hear me. I only thought that if it'd lost count, then somebody ought to be doing it.",
       "next_quest_id": null,
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 87500,
       "unique_item_defs": [
         {
           "name": "Ice-Reader's Blade",
           "slot": "main_hand",
-          "item_level": 80,
-          "rarity": "uncommon",
+          "item_level": 81,
+          "rarity": "rare",
           "armor_type": null,
           "weapon_type": "sword_1h",
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 11
+            "agility": 35
           },
           "secondary_stats": {
-            "attack_power": 29,
-            "crit_chance_physical": 11
+            "attack_power": 94,
+            "crit_chance_physical": 35
           },
           "armor_value": 0,
           "required_level": 60,
-          "sell_price": 21674,
+          "sell_price": 33370,
           "identity": "rogue_crit",
           "icon_id": "gear_inv_sword_42",
-          "weapon_damage_min": 104,
-          "weapon_damage_max": 141,
+          "weapon_damage_min": 333,
+          "weapon_damage_max": 451,
           "attack_speed": 2.3,
           "block_value": 0
         },
         {
           "name": "Ice-Reader's Shoulderpads",
           "slot": "shoulder",
-          "item_level": 80,
-          "rarity": "uncommon",
+          "item_level": 81,
+          "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 13,
-            "stamina": 7
+            "strength": 44,
+            "stamina": 25
           },
           "secondary_stats": {
-            "attack_power": 36
+            "attack_power": 114
           },
-          "armor_value": 169,
+          "armor_value": 566,
           "required_level": 60,
-          "sell_price": 18252,
+          "sell_price": 28101,
           "identity": "strength",
           "icon_id": "gear_inv_shoulder_24"
         },
         {
           "name": "Ice-Reader's Slippers",
           "slot": "feet",
-          "item_level": 80,
-          "rarity": "uncommon",
+          "item_level": 81,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 23
           },
           "secondary_stats": {
-            "arcane_spell_power": 33,
-            "crit_chance_spell": 12
+            "arcane_spell_power": 102,
+            "crit_chance_spell": 33
           },
-          "armor_value": 69,
+          "armor_value": 231,
           "required_level": 60,
-          "sell_price": 14830,
+          "sell_price": 22832,
           "identity": "arcane_crit",
           "icon_id": "gear_inv_boots_05"
         }
       ],
-      "gear_reward_gear_level": 80,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 81,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "nor_only_when_its_light",
@@ -1307,8 +1381,11 @@
       "accept_text": "Look at where it's going to be. It's no good looking at where it is.",
       "turn_in_text": "You *got* it? When did you do that?\n\n(There's a flicker of violet across the ice. There's an owl sitting on her shoulder. It looks extremely put out. The violet goes by, and there's nobody on her shoulder.)\n\nIt's heavy! It's still there! I can feel its *feet*!\n\nSo it was always there. It's only that you can't always see it. That's a much better sort of a mystery. I'm going to call it Now-and-Then.",
       "next_quest_id": null,
+      "requires_quests": [
+        "nor_one_to_every_nine"
+      ],
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 105000,
       "unique_item_defs": [
         {
           "name": "Violet-Hour Spaulders",
@@ -1401,74 +1478,74 @@
       "turn_in_text": "That's lunch, and that's supper, and that's lunch. That's a lovely sight. Put them just there, where I can see them.\n\nDo you know, I've been sat in this spot for nineteen days? I've never sat anywhere for two. I've got a *view*. There's a snow bunting who comes at about four. I know where the sun would be.\n\nThey'll be off again soon, I should think. I can feel it.\n\n(He looks at his lines, and he looks at the cushion.)\n\nI'll just see if I get a bite.",
       "next_quest_id": null,
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 87500,
       "unique_item_defs": [
         {
           "name": "Nine-Line Mantle",
           "slot": "shoulder",
-          "item_level": 80,
-          "rarity": "uncommon",
+          "item_level": 81,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 13,
-            "intellect": 13
+            "spirit": 41,
+            "intellect": 41
           },
           "secondary_stats": {
-            "healing_power": 34
+            "healing_power": 110
           },
-          "armor_value": 84,
+          "armor_value": 283,
           "required_level": 60,
-          "sell_price": 18252,
+          "sell_price": 28101,
           "identity": "spirit_healer",
           "icon_id": "gear_inv_shoulder_20"
         },
         {
           "name": "Nine-Line Girdle",
           "slot": "waist",
-          "item_level": 80,
-          "rarity": "uncommon",
+          "item_level": 81,
+          "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 9
+            "agility": 29
           },
           "secondary_stats": {
-            "attack_power": 23,
-            "crit_chance_physical": 9
+            "attack_power": 78,
+            "crit_chance_physical": 29
           },
-          "armor_value": 222,
+          "armor_value": 741,
           "required_level": 60,
-          "sell_price": 12548,
+          "sell_price": 19320,
           "identity": "hunter_crit",
           "icon_id": "gear_inv_belt_15"
         },
         {
           "name": "Nine-Line Belt",
           "slot": "waist",
-          "item_level": 80,
-          "rarity": "uncommon",
+          "item_level": 81,
+          "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 10
+            "agility": 29
           },
           "secondary_stats": {
-            "attack_power": 23,
-            "hit_rating": 10
+            "attack_power": 81,
+            "hit_rating": 29
           },
-          "armor_value": 138,
+          "armor_value": 463,
           "required_level": 60,
-          "sell_price": 12548,
+          "sell_price": 19320,
           "identity": "assassin",
           "icon_id": "gear_inv_belt_32"
         }
       ],
-      "gear_reward_gear_level": 80,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 81,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "nor_four_left",
@@ -1494,78 +1571,81 @@
       "accept_text": "Keep yours low, and keep your hand round it, and don't let them see that you mind.",
       "turn_in_text": "That's six of them. I can do something with six.\n\nThey're black right through, look. It won't rub off. That's not soot, that's where it touched them.\n\n(She takes the hot one out of her coat, and she holds a flame up behind a black one. You'd have thought that you wouldn't see anything. There's a shape on the glass, as plain as a leaf, and every bit of light in the lamp's coming out through the lines in it.)\n\nOh, look at that. It's a *hand*.\n\nThey weren't putting them out. They were only trying to get warm.",
       "next_quest_id": null,
+      "requires_quests": [
+        "nor_off_we_go"
+      ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 87500,
       "unique_item_defs": [
         {
           "name": "Lamp-Lighter's Waistguard",
           "slot": "waist",
-          "item_level": 80,
-          "rarity": "uncommon",
+          "item_level": 81,
+          "rarity": "rare",
           "armor_type": "plate",
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 10
+            "strength": 29
           },
           "secondary_stats": {
-            "attack_power": 23,
-            "hit_rating": 10
+            "attack_power": 81,
+            "hit_rating": 29
           },
-          "armor_value": 333,
+          "armor_value": 1112,
           "required_level": 60,
-          "sell_price": 12548,
+          "sell_price": 19320,
           "identity": "strength_hit",
           "icon_id": "gear_inv_belt_29"
         },
         {
           "name": "Lamp-Lighter's Spear",
           "slot": "main_hand",
-          "item_level": 80,
-          "rarity": "uncommon",
+          "item_level": 81,
+          "rarity": "rare",
           "armor_type": null,
           "weapon_type": "polearm",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 29,
-            "stamina": 17
+            "strength": 100,
+            "stamina": 56
           },
           "secondary_stats": {
-            "attack_power": 81
+            "attack_power": 255
           },
           "armor_value": 0,
           "required_level": 60,
-          "sell_price": 28519,
+          "sell_price": 43908,
           "identity": "strength",
           "icon_id": "gear_inv_spear_06",
-          "weapon_damage_min": 140,
-          "weapon_damage_max": 190,
+          "weapon_damage_min": 450,
+          "weapon_damage_max": 609,
           "attack_speed": 3.1,
           "block_value": 0
         },
         {
           "name": "Lamp-Lighter's Sash",
           "slot": "waist",
-          "item_level": 80,
-          "rarity": "uncommon",
+          "item_level": 81,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 13
+            "intellect": 43
           },
           "secondary_stats": {
-            "frost_spell_power": 37
+            "frost_spell_power": 119
           },
-          "armor_value": 69,
+          "armor_value": 231,
           "required_level": 60,
-          "sell_price": 12548,
+          "sell_price": 19320,
           "identity": "frost",
           "icon_id": "gear_inv_belt_21"
         }
       ],
-      "gear_reward_gear_level": 80,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 81,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "nor_shed",
@@ -1591,74 +1671,77 @@
       "accept_text": "Come at them from the side. They can't see you for the furniture.",
       "turn_in_text": "Look at the size of that! That's ninety sledge pins, and there's enough left over for a flute.\n\nDid you see its face, when it came off? They always look so surprised. They hold their heads up too high for about a day.\n\nI've been thinking about it. I think that they come here because this is where the others are. You wouldn't want to put down a thing that you'd carried all year, and just leave it by itself.\n\nI made you a spoon. It's green, it'll go off in a week. It'll still be a spoon.",
       "next_quest_id": null,
+      "requires_quests": [
+        "nor_nineteen_days"
+      ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 87500,
       "unique_item_defs": [
         {
           "name": "Horn-Gatherer's Breeches",
           "slot": "legs",
-          "item_level": 80,
-          "rarity": "uncommon",
+          "item_level": 81,
+          "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "stamina": 24,
-            "agility": 17
+            "stamina": 84,
+            "agility": 55
           },
           "secondary_stats": {
-            "dodge_rating": 13
+            "dodge_rating": 42
           },
-          "armor_value": 200,
+          "armor_value": 669,
           "required_level": 60,
-          "sell_price": 22815,
+          "sell_price": 35127,
           "identity": "bear",
           "icon_id": "gear_inv_pants_11"
         },
         {
           "name": "Horn-Gatherer's Cloak",
           "slot": "back",
-          "item_level": 80,
-          "rarity": "uncommon",
+          "item_level": 81,
+          "rarity": "rare",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "stamina": 13
+            "stamina": 44
           },
           "secondary_stats": {
-            "shadow_spell_power": 31
+            "shadow_spell_power": 98
           },
-          "armor_value": 61,
+          "armor_value": 205,
           "required_level": 60,
-          "sell_price": 12548,
+          "sell_price": 19320,
           "identity": "shadow_sturdy",
           "icon_id": "gear_inv_misc_cape_13"
         },
         {
           "name": "Horn-Gatherer's Legguards",
           "slot": "legs",
-          "item_level": 80,
-          "rarity": "uncommon",
+          "item_level": 81,
+          "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 17
+            "intellect": 50
           },
           "secondary_stats": {
-            "spell_power": 46,
-            "crit_chance_spell": 8
+            "spell_power": 137,
+            "crit_chance_spell": 25
           },
-          "armor_value": 321,
+          "armor_value": 1071,
           "required_level": 60,
-          "sell_price": 22815,
+          "sell_price": 35127,
           "identity": "mail_caster",
           "icon_id": "gear_inv_pants_03"
         }
       ],
-      "gear_reward_gear_level": 80,
-      "gear_reward_rarity": "uncommon"
+      "gear_reward_gear_level": 81,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "nor_wont_let_anybody_past",
@@ -1685,8 +1768,11 @@
       "accept_text": "You don't have to hurt her very much. You only have to get to the other side.",
       "turn_in_text": "You went by her, and you turned round, and you just stood there. I saw you do it. I saw you *wave*.\n\nShe looked at the snow, and she looked at you, and I thought that she'd charge. And she sort of *sagged*. She came and put her nose on your shoulder. I saw you nearly go over.\n\nI've been sitting with these stones for nine years. I've always thought that whoever made them was showing us the way to go.\n\nI don't think it's that, now. I think that it was only somebody who'd noticed how they stand. They're not looking for anything. They're looking to see if we're *all right*.",
       "next_quest_id": null,
+      "requires_quests": [
+        "nor_off_we_go"
+      ],
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 105000,
       "unique_item_defs": [
         {
           "name": "Stone-Sitter's Leggings",
@@ -1781,8 +1867,11 @@
       "accept_text": "It's in four. If you get lost then just come in on the one, and look as if you meant it.",
       "turn_in_text": "It goes *doom*, two, three, four, and it goes *doom*, two, three, four. Oh, that's lovely. That's gone right up my back.\n\nWhat did you do about the four? You shouted it? You stood there and you shouted 'four' at it until it did it?\n\nThat's just how my dad taught me.\n\nThey can hear that, you know, right over at the stones. Look at their ears. There's one that's lifted up her foot. She's put it down again.\n\nIt's not time yet. But they'll know it when it is.",
       "next_quest_id": null,
+      "requires_quests": [
+        "nor_off_we_go"
+      ],
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 105000,
       "unique_item_defs": [
         {
           "name": "Drum-Stander's Bracers",
@@ -1875,8 +1964,11 @@
       "accept_text": "Don't try to guess it for her. It only puts her off.",
       "turn_in_text": "She's remembered it? Did she tell you?\n\nNo, I don't suppose that she would. But you saw her face?\n\n(There's a mammoth coming down off the hill. She's coming quite fast. She goes straight by the two of you, and she stops at the woodpile, and she reaches in behind it with her trunk, and she pulls out a very old, flat, gray thing on a string. She hangs it on the end of your tent pole. It's a mitten. It'd be for the *right* hand.)\n\nWell! That's somebody's, that is. Now, who'd be missing one of those?",
       "next_quest_id": null,
+      "requires_quests": [
+        "nor_small_mitten"
+      ],
       "reward_exp": 4706,
-      "reward_gold": 18980,
+      "reward_gold": 105000,
       "unique_item_defs": [
         {
           "name": "Knot-in-a-String Staff",
@@ -1979,74 +2071,1141 @@
       "accept_text": "Don't let it see you hurrying.",
       "turn_in_text": "She sent me one back? (She takes the lid off, and she looks at it for a bit, and she tips it onto the fire.) That's just like her.\n\nIt's the same fire. I couldn't tell you which bit's which.\n\nI don't know what we do when we get there. She never said. I've always thought that we'd know, you'd come over a rise, and there'd be a hearth all swept and nobody'd ever used it.\n\nI hope it isn't too soon. I'd have nothing to sit *by*.",
       "next_quest_id": null,
+      "requires_quests": [
+        "nor_nineteen_days"
+      ],
       "reward_exp": 3620,
-      "reward_gold": 14600,
+      "reward_gold": 87500,
       "unique_item_defs": [
         {
           "name": "Ember-Runner's Hauberk",
           "slot": "chest",
-          "item_level": 80,
-          "rarity": "uncommon",
+          "item_level": 81,
+          "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 14,
-            "intellect": 12
+            "agility": 45,
+            "intellect": 37
           },
           "secondary_stats": {
-            "attack_power": 41
+            "attack_power": 136
           },
-          "armor_value": 321,
+          "armor_value": 1071,
           "required_level": 60,
-          "sell_price": 22815,
+          "sell_price": 35127,
           "identity": "hunter",
           "icon_id": "gear_inv_chest_chain_07"
         },
         {
           "name": "Ember-Runner's Breastplate",
           "slot": "chest",
-          "item_level": 80,
-          "rarity": "uncommon",
+          "item_level": 81,
+          "rarity": "rare",
           "armor_type": "plate",
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 15
+            "stamina": 47
           },
           "secondary_stats": {
-            "block_value": 20,
-            "defense_rating": 11
+            "block_value": 63,
+            "defense_rating": 35
           },
-          "armor_value": 481,
+          "armor_value": 1606,
           "required_level": 60,
-          "sell_price": 22815,
+          "sell_price": 35127,
           "identity": "bulwark",
           "icon_id": "gear_inv_chest_plate07"
         },
         {
           "name": "Ember-Runner's Pendant",
           "slot": "neck",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 38
+          },
+          "secondary_stats": {
+            "spell_power": 88
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 21076,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 81,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "nor_they_only_turn_left",
+      "title": "They Only Turn Left",
+      "giver_npc_id": "nor_smith",
+      "zone": "nordglim",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Give me a push. Go on, give it a good shove. You see that? You see where it *went?* I've had nine of them in the ditch since breakfast. I've looked after these sledges for forty years, and I thought I'd got every one of them running as straight as a string. They've been going round to the left for six hundred years! It's in the *wood*! The one side's worn down by a thumb's breadth more than the other. You'd never have noticed, if you were going round with it. And we get on to that new snow, and Aila says, 'Straight on,' and there's ninety sledges, and they all bear off like a lot of old men going to the same pub. I've got to pack up the low side. I'll want something that'll slide. It's tallow, it's got to be mammoth, it's the only stuff that won't go off like toffee. They've got a good bit of it to spare. They'll not see it that way.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "White Mammoth",
+          "count": 6,
+          "zone": "nordglim"
+        },
+        {
+          "type": "fetch",
+          "target": "norq_tallow",
+          "count": 6
+        }
+      ],
+      "accept_text": "If it's a nice old cow, with a look as if she's just come into a room, then it's not that one. Leave her be.",
+      "turn_in_text": "That's the ticket. You smear it on like butter, on the left. Now shove it.\n\n(It goes off over the snow with a hiss, and it doesn't bend at all. It goes over the hill. You both wait for a bit. There's a thump.)\n\nThat's *straight*, that is!\n\nI don't know if I like it. You'd get so as you could lean on it, you knew that it'd come round. I could set off on a sledge half asleep, and I'd end up by my own door.\n\nThis one'll only go where you point it.\n\nI've been out every night, trying to work out how you do a right. I've put it down as 'three lefts,' for the time being.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "nor_the_first_one"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 87500,
+      "unique_item_defs": [
+        {
+          "name": "Runner-Greaser's Gloves",
+          "slot": "hands",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 43
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 119
+          },
+          "armor_value": 231,
+          "required_level": 60,
+          "sell_price": 22832,
+          "identity": "shadow",
+          "icon_id": "gear_inv_gauntlets_19"
+        },
+        {
+          "name": "Runner-Greaser's Gauntlets",
+          "slot": "hands",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 28
+          },
+          "secondary_stats": {
+            "healing_power": 104,
+            "mp5": 6
+          },
+          "armor_value": 741,
+          "required_level": 60,
+          "sell_price": 22832,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_gauntlets_07"
+        },
+        {
+          "name": "Runner-Greaser's Grips",
+          "slot": "hands",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 25,
+            "intellect": 20
+          },
+          "secondary_stats": {
+            "healing_power": 110
+          },
+          "armor_value": 463,
+          "required_level": 60,
+          "sell_price": 22832,
+          "identity": "healer",
+          "icon_id": "gear_inv_gauntlets_06"
+        }
+      ],
+      "gear_reward_gear_level": 81,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "nor_it_brought_some_friends",
+      "title": "It Brought Some Friends",
+      "giver_npc_id": "nor_shop",
+      "zone": "nordglim",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You can leave that flap open, please. I've got *guests*. (There's a stool, by the gap in the flap, and there's a cup on it with ice in. There's another stool. There are nine stools.) I was only being polite. I'd asked it in, that one that came under the door, and it liked it, and it's a good sort of a thing, when you get to know it. It keeps the milk. And it must've gone and *told* somebody. I've had a queue. It's all of those winds! They've been rushing about out there, since I don't know when, and there's nobody ever said to one of them, 'Sit down, you look worn out.' But they can't sit *still*. They come in, and there goes my hat, and there goes everybody's hat, and somebody's baby. I've got room for nine, and I want it to be nine nicely behaved ones. You go out and take the puff out of the rest. And bring me those hats.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Wind With Somewhere to Be",
+          "count": 8,
+          "zone": "nordglim"
+        },
+        {
+          "type": "fetch",
+          "target": "norq_hatblown",
+          "count": 6
+        }
+      ],
+      "accept_text": "It's no good chasing them. You stand still, and you look as if you've got a hat.",
+      "turn_in_text": "That's the postman's, and that's the good one with the ears. Hang them on the elk.\n\n(It's very quiet in the tent. There's a row of cups. They're all steaming *downward*. Every now and then the candles lean over, all together, as if somebody'd said something funny.)\n\nDo you hear that? That one's *snoring*.\n\nI've never had a thing that I couldn't pick up and carry. It was my whole idea. You don't want to get fond of anything that won't go on a sledge. And there's these. You couldn't put them in a bag. They don't belong to me, and they're never in the same place for two minutes.\n\nBut they'll come with us, won't they? They'll come wherever we go. They've only got to get up.\n\nI'm going to need more stools. I've found some that fold.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "nor_under_the_door",
+        "nor_the_first_one"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 87500,
+      "unique_item_defs": [
+        {
+          "name": "Draft-Hostess Handguards",
+          "slot": "hands",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 32,
+            "intellect": 32
+          },
+          "secondary_stats": {
+            "attack_power": 88
+          },
+          "armor_value": 1112,
+          "required_level": 60,
+          "sell_price": 22832,
+          "identity": "crusader",
+          "icon_id": "gear_inv_gauntlets_19"
+        },
+        {
+          "name": "Draft-Hostess Hatchet",
+          "slot": "main_hand",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "axe_1h",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 38,
+            "intellect": 32
+          },
+          "secondary_stats": {
+            "attack_power": 115
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 33370,
+          "identity": "hunter",
+          "icon_id": "gear_inv_axe_03",
+          "weapon_damage_min": 333,
+          "weapon_damage_max": 451,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Draft-Hostess Hood",
+          "slot": "head",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 27
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 125,
+            "crit_chance_spell": 41
+          },
+          "armor_value": 283,
+          "required_level": 60,
+          "sell_price": 28101,
+          "identity": "arcane_crit",
+          "icon_id": "gear_inv_helmet_65"
+        }
+      ],
+      "gear_reward_gear_level": 81,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "nor_under_the_bed",
+      "title": "What's Under the Bed",
+      "giver_npc_id": "nor_innkeeper",
+      "zone": "nordglim",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Don't sit on that, it's got a hole in it. It's *all* got holes in it! I've been sat still for so long that I went and looked under the bed. We never do that. You're gone before you've seen what's there. Well, I've seen it. It's all moths. They'd got in when we stopped. They're big soft glowing things, and I thought, 'Aren't they pretty, it's like having the stars in.' And they've been at the blankets. They've been at the coats, and they've had every sock in this camp from the heel up. And now we're off, and it's cold out there, it's new cold, it hasn't been used. I've got four hundred people who are all going to want their feet covered. I can darn. I've got a needle, and I've got Zuri'ka. But I need the bits back. They take them off to line their beds with. You'll find them out on the Great Window, lying about in heaps, as fat as butter.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Glim Moth",
+          "count": 8,
+          "zone": "nordglim"
+        },
+        {
+          "type": "fetch",
+          "target": "norq_sock",
+          "count": 7
+        }
+      ],
+      "accept_text": "Don't let one settle on you. You'll look down, and you'll be stood there in your cuffs.",
+      "turn_in_text": "That's a toe, and that's a toe, and that's somebody's *bottom*. I'll make something of it.\n\n(They've got it all over the floor. It's like a map. Zuri'ka's got a needle as long as a sword. They're not putting it back the way that it was. They're sewing all of it together, the one bit on to the next.)\n\nWe thought, 'Why do four hundred blankets, when you could do the *one?*' It's going to go over the whole of the big tent. Look at it, it shines! It's where they've been chewing.\n\nI'd got two families who weren't speaking, on the seventeenth day. It was over a bucket. I've got the one lot sewing at that end, and I've got the other lot at this.\n\nThey'll meet in the middle by about Thursday. I'm not going to say a word.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "nor_two_coats",
+        "nor_the_first_one"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 87500,
+      "unique_item_defs": [
+        {
+          "name": "Blanket-Darner's Cap",
+          "slot": "head",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 38,
+            "stamina": 32
+          },
+          "secondary_stats": {
+            "attack_power": 115
+          },
+          "armor_value": 566,
+          "required_level": 60,
+          "sell_price": 28101,
+          "identity": "feral",
+          "icon_id": "gear_inv_helmet_63"
+        },
+        {
+          "name": "Blanket-Darner's Band",
+          "slot": "ring",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 38
+          },
+          "secondary_stats": {
+            "spell_power": 88
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 21076,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_ring_33"
+        },
+        {
+          "name": "Blanket-Darner's Coif",
+          "slot": "head",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 59
+          },
+          "secondary_stats": {
+            "nature_spell_power": 128,
+            "haste": 39
+          },
+          "armor_value": 906,
+          "required_level": 60,
+          "sell_price": 28101,
+          "identity": "storm",
+          "icon_id": "gear_inv_helmet_44"
+        }
+      ],
+      "gear_reward_gear_level": 81,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "nor_somebodys_stopping",
+      "title": "I'll Just See if I Get a Bite",
+      "giver_npc_id": "nor_holes",
+      "zone": "nordglim",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "They've all gone. Did you see them go? (He hasn't moved. He's got nine lines on his fingers, and there's one round his nose.) I said that I'd catch them up. I've said it three times. I said, 'I'll just see if I get a bite.' I'll tell you something, and you're not to pass it on. I got a bite. I got it on the *Tuesday*. I'm not coming. I like it here. I know which way that bunting's going to fly before he does. I've lived in a tent for fifty-one years, and I never knew that I didn't care for it. I'd nothing to put it next to. And there's a couple of others who've come back. There's Ante's brother, and there's a lady with a cat. We're going to put up a *wall*. But there's those wolves, they came up here behind the line, and the line's gone, and there's only us. They're not used to a thing that doesn't move. You explain it to them for me.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Line Wolf",
+          "count": 9,
+          "zone": "nordglim"
+        }
+      ],
+      "accept_text": "If you see Aila, then you'd better tell her that I'm nearly packed.",
+      "turn_in_text": "I told her myself. She came back for me. I'd got it all worked out what I was going to say, and she looked at the wall, and she looked at my cushion, and she said, 'You're not coming, are you?'\n\nI thought that she'd be hurt. She sat down, and she looked at the view. She was there for about an hour. She said, 'I never knew that you were *allowed*.'\n\nNobody's ever been the one who stopped. You'd be left behind! It's the worst thing that there is. But it isn't, if you're the one who's doing it. It's only being *somewhere*.\n\nShe's going to come by. She says that it'll be about once a year. She'll need to know where to turn.\n\nSo I've got to be here, haven't I? I'm on the *map*.\n\n(His nose twitches.)\n\nThat's lunch.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "nor_not_a_bite",
+        "nor_the_first_one"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 87500,
+      "unique_item_defs": [
+        {
+          "name": "Stays-Put Slippers",
+          "slot": "feet",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 33,
+            "intellect": 33
+          },
+          "secondary_stats": {
+            "healing_power": 91
+          },
+          "armor_value": 231,
+          "required_level": 60,
+          "sell_price": 22832,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_boots_plate_04"
+        },
+        {
+          "name": "Stays-Put Helm",
+          "slot": "head",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 47
+          },
+          "secondary_stats": {
+            "attack_power": 125,
+            "haste": 39
+          },
+          "armor_value": 1359,
+          "required_level": 60,
+          "sell_price": 28101,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_helmet_55"
+        },
+        {
+          "name": "Stays-Put Greaves",
+          "slot": "feet",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 39,
+            "intellect": 33
+          },
+          "secondary_stats": {
+            "attack_power": 79
+          },
+          "armor_value": 741,
+          "required_level": 60,
+          "sell_price": 22832,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_boots_plate_07"
+        }
+      ],
+      "gear_reward_gear_level": 81,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "nor_something_to_look_at",
+      "title": "Something to Look At",
+      "giver_npc_id": "nor_shed",
+      "zone": "nordglim",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Mind the bag, she's in it. (There's a very small giant in among the antlers. She's asleep, and she's got a spoon.) I've been given a job. It's a proper one. Aila came and asked me, and I've been thinking about it with my hands. It's that old cow, and it's the herd. They'll walk next to us now, that's all right. But there's eleven thousand of them! And there's four hundred of us. And the ones who are in the middle can't see her, and she can't see them, and they get to wandering. They've spent their entire lives looking at the lights. She says that she wants something for them to look *at*. And I thought, 'What does an elk like?' I've got sheds full of it! It's their own horns. It's that bit of green, right at the very tip. I'd put one on each of the sledges, up on a stick, so there's a long line of them. I need the freshest. You've got to have it before it goes off. You might tell them that it's for a surprise.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Glim Elk",
+          "count": 7,
+          "zone": "nordglim"
+        },
+        {
+          "type": "fetch",
+          "target": "norq_tip",
+          "count": 6
+        }
+      ],
+      "accept_text": "Go for the grumpy ones. It's only that their heads hurt. They'll thank you for it by about Friday.",
+      "turn_in_text": "That's the best that I've ever done. Hold it up. Get it higher than that.\n\n(It gets dark. There are ninety of them, going away over the snow, bobbing a little. And there's something coming along on the other side of it, as wide as a river, with thousands and thousands of green points on it, all going up and down.)\n\nThey're looking at us, and we're looking at them.\n\nI don't know which one's in front! I can't tell! It just sort of *goes*.\n\n(There's somebody sitting up in the bag. She's rubbing her eyes. She looks at the lights, one side and then the other. She points at the empty bit in the middle, where there's only snow.)\n\nShe says, 'Who's *that* for?'\n\nI hadn't thought of it. I'd left a gap. It's about as wide as you'd need, if there was somebody else coming.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "nor_shed",
+        "nor_wont_let_anybody_past",
+        "nor_the_first_one"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 87500,
+      "unique_item_defs": [
+        {
+          "name": "Lantern-Carver's Boots",
+          "slot": "feet",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 37,
+            "stamina": 21
+          },
+          "secondary_stats": {
+            "attack_power": 93
+          },
+          "armor_value": 463,
+          "required_level": 60,
+          "sell_price": 22832,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_06"
+        },
+        {
+          "name": "Lantern-Carver's Sabatons",
+          "slot": "feet",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 68,
+            "strength": 43
+          },
+          "secondary_stats": {
+            "parry_rating": 31
+          },
+          "armor_value": 1112,
+          "required_level": 60,
+          "sell_price": 22832,
+          "identity": "warden",
+          "icon_id": "gear_inv_boots_plate_06"
+        },
+        {
+          "name": "Lantern-Carver's Mantle",
+          "slot": "shoulder",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 54
+          },
+          "secondary_stats": {
+            "frost_spell_power": 145
+          },
+          "armor_value": 283,
+          "required_level": 60,
+          "sell_price": 28101,
+          "identity": "frost",
+          "icon_id": "gear_inv_shoulder_31"
+        }
+      ],
+      "gear_reward_gear_level": 81,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "nor_what_do_you_call_it",
+      "title": "What D'Ye Call It?",
+      "giver_npc_id": "nor_dwarf",
+      "zone": "nordglim",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've got a problem, an' it's a beauty. I've a clean sheet. I've got it a' ruled up, an' there's a hill on it, an' it's the first hill in six hunner years that naebody here's ever seen. An' it hasnae got a *name*. I said, 'What d'ye call that?' an' they a' looked at me like coos. They've never had tae name onythin'! It was a' named afore they were born. So I said, 'Well, it's your hill. Ye'd better think o' somethin'.' An' that was at breakfast. There's been a fight. There's a man wants it called efter his mither, an' there's a lassie wants tae ca' it Big. I cannae write *Big*. Ye'd better come up there wi' me. Ye've seen a fair few hills. I thocht that if we a' stood on the top o' it at the one time, an' naebody said a word till they'd had a richt good look, then it micht just tell us itsel'. They dae, whiles.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "nordglim",
+          "label": "Go up the new hill with everybody, and help to name it",
+          "spots": [
+            {
+              "x": 118,
+              "y": 48,
+              "text": "It isn't a very good hill. You can walk up it in about ten minutes. There are four hundred giants on the top, all holding on to each other's sleeves, and Dovrin's got his pencil out.\n\nIt's all snow. It goes on in every direction. There aren't any tracks in it but yours.\n\nThere's a good deal of breathing.\n\n\"It's a bit windy,\" says somebody.\n\n\"You can see where we were,\" says somebody else.\n\nThey all turn round. It's a gray scratch on the white, a long way off. It comes in from the one side, and it goes away on the other, and you can see that it bends.\n\nIt's quiet for quite a time.\n\nThere's a boy on his father's shoulders. \"Is that *all* of it?\" he says to him.\n\nNils has come up last. He's out of breath. He looks at that, with his hand up over his eyes. He's walked the whole of it three times and a bit.\n\n\"Well, look at us,\" he says. \"We're up *here*.\"\n\nDovrin licks the end of his pencil. He writes something down.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "An' if they come tae blows, then get roond the back o' the wife wi' the ladle.",
+      "turn_in_text": "It's 'Look-at-Us,' an' it's on the map. I've done it in the good ink.\n\n(He's got the sheet pinned out on a sledge. There's one hill, right in the middle. There's an awful lot of white.)\n\nI've been at this trade a hunner an' ten years. Ye get a bit o' country, an' ye fill it in. Ye go richt up tae the edges, an' ye're done, an' ye roll it up. I've aye thocht that was the *point*. I never could abide a gap.\n\nI was gey near hame, ye ken. I'd ma bag packed. I was goin' tae hand it in, a circle nineteen years roond, an' get a wee medal.\n\nThere's naethin' on this. There's naethin' at a' past that hill.\n\nI've sent awa' for mair paper. I've telt them, dinnae bother rulin' it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "nor_the_first_one"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 87500,
+      "unique_item_defs": [
+        {
+          "name": "Hill-Namer's Shield",
+          "slot": "off_hand",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 44,
+            "strength": 16
+          },
+          "secondary_stats": {
+            "block_value": 40
+          },
+          "armor_value": 2080,
+          "required_level": 60,
+          "sell_price": 28101,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_19",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 242
+        },
+        {
+          "name": "Hill-Namer's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 37
+          },
+          "secondary_stats": {
+            "attack_power": 97,
+            "hit_rating": 37
+          },
+          "armor_value": 566,
+          "required_level": 60,
+          "sell_price": 28101,
+          "identity": "assassin",
+          "icon_id": "gear_inv_shoulder_09"
+        },
+        {
+          "name": "Hill-Namer's Sash",
+          "slot": "waist",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 32
+          },
+          "secondary_stats": {
+            "spell_power": 96,
+            "haste": 27
+          },
+          "armor_value": 231,
+          "required_level": 60,
+          "sell_price": 19320,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_belt_33"
+        }
+      ],
+      "gear_reward_gear_level": 81,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "nor_it_was_the_feet",
+      "title": "It Was the Feet",
+      "giver_npc_id": "nor_drum",
+      "zone": "nordglim",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Shh, stand there. Bend your knees. You've got it, one, two, three, *four*. It's as steady as a rock. And it's no use! Marja's been over. She's been lying on that ice, and she's counted it, and it's still at twelve. The lights ought to come up at nine. They've got slow, and they're getting slower. She thinks that it's lost count. She's been tapping on the window with her finger, the poor soul, she's worn a hole in her glove. And I was stood on here, and old Oddvar went by with his fish, and he said, 'It was the feet that kept them biting.' And I thought, 'The *feet!*' It's four hundred giants, and it's eleven thousand elk! They've been walking over the top of that every day for six hundred years, and I've been stood here on a great big drum, keeping them all in step. It goes right down through the ground. There was somebody who could *hear* us. And then we stopped. I want everybody on that ice. I want you to be the one who tells them when.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "nordglim",
+          "label": "Get everybody out on the ice, and give them the beat",
+          "spots": [
+            {
+              "x": 180,
+              "y": 132,
+              "text": "They're all here. They're standing out on the Great Window in the pitch dark, in their boots, in rows. There's a herd behind them that goes back as far as you can see. Nobody's sure what to do with their hands.\n\nIt comes up green, a long way down. It's so slow that you find you're holding your breath for it. It gets as far as your knees, and it fades.\n\nKauko's on his hill. You can see him against the sky, with his knees bent. He's looking at you.\n\nYou put up your arm, and you drop it.\n\nIt goes *doom*. It's four hundred left feet. It's two, and three, and four. It's eleven thousand elk, and they've every one of them been doing this since they could stand. The ice jumps. It goes right up through you, and it goes right down.\n\nYou count nine.\n\nThe green comes up like somebody throwing open a door. It's violet at the edges, and it's *gold*, and it goes the whole way out to the end of the world. Everybody's face is lit up from underneath. There's an owl.\n\nMarja's lying on her front with her cheek against it, and she's laughing.\n\n\"It's *here*,\" she's saying. \"It's here, it's here. We only went round the corner.\"",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "You bring your arm down on the *one*. Don't do it on the four. We'll all fall over.",
+      "turn_in_text": "It's back at nine. She's counted it a hundred times. She's asleep out there now, with her ear on it.\n\nI thought that I was doing it for *us*. My dad told me, 'You keep them in step, lad.' And I'd look down at that line going by, and I'd think, 'That's who it's for.'\n\nThere's somebody under there who's been listening to us walk. She'd have been lying there in the dark, with goodness knows what else going on, and there'd be this sort of a *patter*. And it'd never stopped. It'd be the one nice thing. It'd be like hearing somebody moving about downstairs.\n\nWe can't stop now, can we? It's all right for Oddvar, he's got light feet.\n\nI've told Aila that she can go wherever she likes. But she's got to go in *time*.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "nor_one_to_every_nine",
+        "nor_gets_as_far_as_three",
+        "nor_the_first_one"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 87500,
+      "unique_item_defs": [
+        {
+          "name": "Step-Counter's Spaulders",
+          "slot": "shoulder",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 35
+          },
+          "secondary_stats": {
+            "attack_power": 94,
+            "crit_chance_physical": 35
+          },
+          "armor_value": 906,
+          "required_level": 60,
+          "sell_price": 28101,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_shoulder_18"
+        },
+        {
+          "name": "Step-Counter's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 37
+          },
+          "secondary_stats": {
+            "attack_power": 97,
+            "hit_rating": 37
+          },
+          "armor_value": 1359,
+          "required_level": 60,
+          "sell_price": 28101,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_shoulder_04"
+        },
+        {
+          "name": "Step-Counter's Cloak",
+          "slot": "back",
+          "item_level": 81,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 38
+          },
+          "secondary_stats": {
+            "spell_power": 88
+          },
+          "armor_value": 205,
+          "required_level": 60,
+          "sell_price": 19320,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_15"
+        }
+      ],
+      "gear_reward_gear_level": 81,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "nor_turn_round",
+      "title": "Turn Round",
+      "giver_npc_id": "nor_last",
+      "zone": "nordglim",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I want to show you something that I'm ashamed of. It's my neck. I can't turn it. (He has a try. He gets as far as his own shoulder, and he stops, and he looks at that.) It's sixty-six years. You don't look round. You *don't* look round, that's what my mam said. And we've left the track, and I thought I'd go and see it off. There's a stone, down at the South Marker, it's right by the side of the road. I've gone past it three times in my life. I know the front of it as well as I know my own hand, and there's nothing on it. It's only a stone. But I was lying there last night, and I thought, 'You're the last one, Nils. You go by, and there's nobody comes after you. If there was a thing on the *back* of that, then who'd ever have seen it?' I'd have had to turn round. I'd like to go and do it. I don't mind telling you that I'm scared stiff. You could hold my hat.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "nordglim",
+          "label": "Walk past the South Marker with Nils, and turn round",
+          "spots": [
+            {
+              "x": 70,
+              "y": 226,
+              "text": "It's a gray stone, about as high as his waist, and it's got its back to you. He does it just the way that they always did. He walks up to it, and he walks past it, looking at his feet. He gets about ten steps on.\n\nHe stands there.\n\nYou can see it start in his boots. It goes up through his knees. His whole coat comes round with him, a bit at a time, like a door that's been painted shut. He's got his eyes closed.\n\nHe opens one.\n\n\"Oh,\" says Nils.\n\nIt's cut deep, and it's cut low, just where you'd see it if you were the very last one, and you were tired, and you looked back to see if you'd dropped anything.\n\nTHORKEL, KING OF NORDGLIM. I'LL GO AS SLOWLY AS THE SLOWEST. NOBODY'S TO BE LEFT BEHIND.\n\nThere's a picture under it. It's a long line of little people. There's one on the end who's got a crown on, and he's carrying somebody's bag.\n\n\"He was at the *back*,\" says Nils.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "I'll go first. No, I'll go last. You just walk along next to me, and we'll say that it's a draw.",
+      "turn_in_text": "I always thought that it was where you put somebody who wasn't any use.\n\nI'd never say it. They're all ever so good to me. But there's Aila up at the front, with the wind in her face. And there's me, with a sack of mittens. I thought it was only that somebody'd *got* to.\n\nHe was the king! He could have gone anywhere in the line that he liked. And he went where I go. He'd have looked at all of those same backsides.\n\n(He's turning his head from the one side to the other, and it creaks. He can't stop doing it.)\n\nGranny Vesla ought to know. She's older than me, she's got it off eight others. She tends the fire, she'll be sat out by it. You go on ahead.\n\nI'm going to stop here for a minute, and look at things.",
+      "next_quest_id": "nor_till_we_get_there",
+      "requires_quests": [
+        "nor_what_gets_left",
+        "nor_only_the_one_fire",
+        "nor_it_was_the_feet"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 70000,
+      "unique_item_defs": [
+        {
+          "name": "Last-in-Line Leggings",
+          "slot": "legs",
           "item_level": 80,
           "rarity": "uncommon",
-          "armor_type": "accessory",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 19
+          },
+          "secondary_stats": {
+            "nature_spell_power": 53
+          },
+          "armor_value": 100,
+          "required_level": 60,
+          "sell_price": 22815,
+          "identity": "nature",
+          "icon_id": "gear_inv_pants_08"
+        },
+        {
+          "name": "Last-in-Line Girdle",
+          "slot": "waist",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "mail",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
             "intellect": 12
           },
           "secondary_stats": {
-            "spell_power": 27
+            "spell_power": 31,
+            "crit_chance_spell": 6
           },
-          "armor_value": 0,
+          "armor_value": 222,
           "required_level": 60,
-          "sell_price": 13689,
-          "identity": "caster",
-          "icon_id": "gear_inv_jewelry_necklace_08"
+          "sell_price": 12548,
+          "identity": "mail_caster",
+          "icon_id": "gear_inv_belt_04"
+        },
+        {
+          "name": "Last-in-Line Belt",
+          "slot": "waist",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 16,
+            "agility": 12
+          },
+          "secondary_stats": {
+            "dodge_rating": 9
+          },
+          "armor_value": 138,
+          "required_level": 60,
+          "sell_price": 12548,
+          "identity": "bear",
+          "icon_id": "gear_inv_belt_01"
         }
       ],
       "gear_reward_gear_level": 80,
       "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "nor_till_we_get_there",
+      "title": "Till We Get There",
+      "giver_npc_id": "nor_fire",
+      "zone": "nordglim",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Put a bit of wood on, would you? You can have Thursday's. I don't think that there's going to be a Thursday. (She's got a shawl round her, and she's looking at the fire, and it's looking at her.) I saw old Nils go by. He was going *backward*, and he waved. What's he seen? (You tell her. She doesn't answer you for so long that you think she's dropped off. A log goes over.) Thorkel. Now, there's a name to have lying about. My gran used to say it when she blew on the pot. I thought that it was only to get the breath right. '*Thor*-kel, *Thor*-kel.' You try it, it's a good way to do it. I've been doing that for fifty-eight years. I never thought that there was anybody on the end of it. You ask me, love. I've got eight other women in my head, and they're all sat up. I think that one of them's been trying to tell me something.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "vesla",
+            "thorkel",
+            "round"
+          ]
+        }
+      ],
+      "accept_text": "Hold the poker for me. I can't think with it in my hand, I'll only start to fiddle.",
+      "turn_in_text": "So that's where 'there' is. I'd always wondered.\n\n(She's got up. It takes her a while. She goes round behind the woodpile, and she comes back with the pot. It's black, and it's very old, and it's got a lid tied on with string.)\n\nI thought that it'd be a place. You'd come over a rise, and there'd be a hearth all swept.\n\nIt's a *person*. It'd have to be, wouldn't it? You wouldn't carry a fire for six hundred years to a *hill*.\n\nYou take this to Aila. She's sat up there on that new hill, and she's got the whole world to pick from, and it's driving her out of her wits. You tell her what it's for. You tell her that there's somebody up in the north who's been waiting for his tea.\n\nDon't let it go out. I know that you won't.",
+      "next_quest_id": "nor_he_never_left_us",
+      "requires_quests": [
+        "nor_turn_round"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 70000,
+      "unique_item_defs": [
+        {
+          "name": "Ember-Carrier's Waistguard",
+          "slot": "waist",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 11,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 333,
+          "required_level": 60,
+          "sell_price": 12548,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_belt_16"
+        },
+        {
+          "name": "Ember-Carrier's Tome",
+          "slot": "off_hand",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 9,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 37
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 13689,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_1",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Ember-Carrier's Cuffs",
+          "slot": "wrist",
+          "item_level": 80,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8,
+            "spirit": 7
+          },
+          "secondary_stats": {
+            "healing_power": 33
+          },
+          "armor_value": 69,
+          "required_level": 60,
+          "sell_price": 11407,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_bracer_04"
+        }
+      ],
+      "gear_reward_gear_level": 80,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "nor_he_never_left_us",
+      "title": "Off We Go",
+      "giver_npc_id": "nor_first",
+      "zone": "nordglim",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I can't *do* it. It's all white! I can go that way, and I can go that way. I've got up nine times to say it, and I open my mouth, and there's four hundred people all with their hoods up. It was so much easier when I didn't know that I was choosing. What's that you've got? Is that Vesla's pot? Why have you got the *pot?* (You tell her. You tell her about the stone, and about who's on the end of the line, and what he's carrying. She sits down in the snow, all of a sudden, as if somebody'd cut a string.) We were going somewhere. We were always *going* somewhere. Oh, Mam, you never knew either, did you? You had that look on you, and you didn't know what it was. (She wipes her face with her mitten.) It's Kongsfall. That's due north. That's straight up, past the lights. It's a terrible road. Would you walk down there with me? I want to say it from the front. I want to say it the way that she did.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "nordglim",
+          "label": "Go down to the front of the line with Aila",
+          "spots": [
+            {
+              "x": 170,
+              "y": 213,
+              "text": "There are ninety sledges, and there are ninety green lamps. The herd's come up close on the one side. There's frost on all their noses. It's very quiet.\n\nAila goes along to the front. She's got the pot in both of her hands.\n\nShe doesn't get in front. She stops, and she looks right down the line, to the other end of it. There's an old man there, with a sack. He's looking straight back at her.\n\n\"There's somebody that we forgot,\" says Aila. She doesn't shout it. It goes along from one to the next. \"He's up there on his own. He'd have gone at the pace of the slowest of us, and he never got to finish. So we're going to go and *get* him.\" She's got to stop for a bit. \"It's a long way, and it's uphill. We'll go as slowly as Granny Vesla wants to.\"\n\n\"I'm *quick*,\" says Granny Vesla.\n\nThe old cow's put her nose in the small of Aila's back. She gives her a push.\n\n\"Right,\" says Aila. She takes a breath. She's smiling so much that she can hardly do it. \"Off we go.\"\n\nIt goes *doom*, two, three, four.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "You go in the middle. There's a gap there. Ante left it, he didn't know what it was for.",
+      "turn_in_text": "We'll be a good while. It's about four hundred miles, and there's Hibbe to get round. But I know what I'm *looking* at.\n\nYou'll be there before us. You've got that way of getting about. So you'd better take this.\n\n(It's a small clay cup, with a lid, and it's warm. There's one coal in it, and it opens an eye at you.)\n\nIt's the same fire. You can't tell which bit's which.\n\nIf you get to him first, then you put that down where he can see it. He'll have his arms full. You tell him that it's from Vesla. Tell him that they set out the *next winter*. They'd have come straight there, only they followed the elk.\n\nTell him that he's not been left behind. We're only a bit late. We're coming as slowly as the slowest.\n\nHe'll like that.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "nor_till_we_get_there"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 280000,
+      "unique_item_defs": [
+        {
+          "name": "Bag He Was Carrying for Somebody",
+          "slot": "trinket",
+          "item_level": 83,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "stamina": 109
+          },
+          "secondary_stats": {
+            "defense_rating": 22
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 42330,
+          "flavor_text": "It isn't his. He's only at the back with it.",
+          "identity": "t_health",
+          "proc": {
+            "trigger": "on_damage_taken",
+            "chance": 12,
+            "icd": 3,
+            "heal_flat": 286,
+            "describe": "When you're hit, you have a chance to heal you for 286."
+          },
+          "icon_id": "gear_epic_bag_he_was_carrying_for_somebody"
+        },
+        {
+          "name": "Coal With One Eye Open",
+          "slot": "trinket",
+          "item_level": 83,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 33,
+            "spirit": 49
+          },
+          "secondary_stats": {
+            "healing_power": 33,
+            "mp5": 16
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 42330,
+          "flavor_text": "It's the same fire. You can't tell which bit's which.",
+          "identity": "w_mp5",
+          "use": {
+            "is_instant": true,
+            "cooldown": 10,
+            "effect_type": "buff",
+            "duration": 3,
+            "stat_mods": {
+              "healing_power": 172
+            },
+            "name": "Till We Get There",
+            "describe": "Use: gain 172 healing power for 3 turns. A free action, every 10 turns."
+          },
+          "icon_id": "gear_epic_coal_with_one_eye_open"
+        },
+        {
+          "name": "Right-Hand Mitten",
+          "slot": "trinket",
+          "item_level": 83,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 98,
+            "stamina": 33
+          },
+          "secondary_stats": {
+            "haste": 65
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 42330,
+          "flavor_text": "Somebody'll be coming along behind.",
+          "identity": "s_haste",
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 18,
+            "icd": 4,
+            "apply_effect": {
+              "effect_id": "item_the_other_one",
+              "name": "The Other One",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {
+                "strength": 67
+              },
+              "on_target": false
+            },
+            "describe": "Your critical strikes have a chance to gain 67 Strength for 3 turns."
+          },
+          "icon_id": "gear_epic_right_hand_mitten"
+        },
+        {
+          "name": "Nine, Counted",
+          "slot": "trinket",
+          "item_level": 83,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 80,
+            "stamina": 27
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 27,
+            "frost_spell_power": 27,
+            "spell_hit_rating": 27
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 42330,
+          "flavor_text": "It comes up like somebody throwing open a door.",
+          "identity": "c_shfr",
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 12,
+            "icd": 6,
+            "apply_effect": {
+              "effect_id": "item_it_was_the_feet",
+              "name": "It Was the Feet",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {
+                "haste": 76
+              },
+              "on_target": false
+            },
+            "describe": "Your damaging spells have a chance to grant 76 Haste Rating for 3 turns."
+          },
+          "icon_id": "gear_epic_nine_counted"
+        }
+      ],
+      "gear_reward_gear_level": 83,
+      "gear_reward_rarity": "epic"
     }
   ]
 }

@@ -17655,13 +17655,6 @@
     ],
     "Peat Hog": [
       {
-        "item_id": "myrq_iron",
-        "name": "Lump of Bog Iron",
-        "category": "quest",
-        "description": "It's been rooted up, and it's got a tooth-mark in it.",
-        "chance": 0.75
-      },
-      {
         "item_id": "cb_myr_hog_bristle_it",
         "name": "Tuft of Neck-Bristle",
         "category": "quest",
@@ -17669,16 +17662,16 @@
         "description": "It's stiff, and it's brown, and there's a good deal of bog in it.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "myrq_iron",
+        "name": "Lump of Bog Iron",
+        "category": "quest",
+        "description": "It's been rooted up, and it's got a tooth-mark in it.",
+        "chance": 0.75
       }
     ],
     "Cloud of Midges": [
-      {
-        "item_id": "myrq_hat",
-        "name": "Hat That Went On Ahead",
-        "category": "quest",
-        "description": "It's got a name in it, and the name's been inked out.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_myr_midge_jars_it",
         "name": "Wringing of Midge-Oil",
@@ -17687,16 +17680,16 @@
         "description": "It's black, and it's thick, and it's still buzzing a bit.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "myrq_hat",
+        "name": "Hat That Went On Ahead",
+        "category": "quest",
+        "description": "It's got a name in it, and the name's been inked out.",
+        "chance": 0.75
       }
     ],
     "Black-Glass Beetle": [
-      {
-        "item_id": "gloq_copper",
-        "name": "Copper-Green Wing Case",
-        "category": "quest",
-        "description": "If you hold it over a candle then the flame goes green.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_glo_glass_shell_it",
         "name": "Black-Glass Shell",
@@ -17705,16 +17698,23 @@
         "description": "It's a bowl, if you turn it over, and you can see your face in it.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "gloq_copper",
+        "name": "Copper-Green Wing Case",
+        "category": "quest",
+        "description": "If you hold it over a candle then the flame goes green.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "gloq_lens",
+        "name": "Round of Black Glass",
+        "category": "quest",
+        "description": "The beetle had ground it perfectly smooth. You can look straight at the river through it.",
+        "chance": 0.75
       }
     ],
     "Coal Goat": [
-      {
-        "item_id": "gloq_bell",
-        "name": "Goat Bell, No Clapper",
-        "category": "quest",
-        "description": "Something's eaten the clapper.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_glo_warm_embers_it",
         "name": "Beard-Coal",
@@ -17723,6 +17723,13 @@
         "description": "It's about as big as an egg, and it's warm all the way through, and it doesn't burn you.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "gloq_bell",
+        "name": "Goat Bell, No Clapper",
+        "category": "quest",
+        "description": "Something's eaten the clapper.",
+        "chance": 0.75
       }
     ],
     "Rope-Cutter Crow": [
@@ -17817,13 +17824,6 @@
     ],
     "White Mammoth": [
       {
-        "item_id": "norq_wool",
-        "name": "Armful of White Wool",
-        "category": "quest",
-        "description": "It's as light as anything, and it's warm already.",
-        "chance": 0.75
-      },
-      {
         "item_id": "cb_nor_mammoth_wool_it",
         "name": "Armful of Mammoth Wool",
         "category": "quest",
@@ -17831,16 +17831,23 @@
         "description": "It's white, and it's longer than you are, and it's still got snow in it.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "norq_wool",
+        "name": "Armful of White Wool",
+        "category": "quest",
+        "description": "It's as light as anything, and it's warm already.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "norq_tallow",
+        "name": "Lump of Mammoth Tallow",
+        "category": "quest",
+        "description": "It's as white as the snow. It slides out of your hand, and you've got to chase it.",
+        "chance": 0.75
       }
     ],
     "Glim Elk": [
-      {
-        "item_id": "norq_antler",
-        "name": "Shed Antler, Still Green at the Tips",
-        "category": "quest",
-        "description": "It goes on glowing for about a week.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_nor_shed_antler_it",
         "name": "Tine of Glim-Antler",
@@ -17849,32 +17856,19 @@
         "description": "It's got green in it, and the green moves.",
         "chance": 0.75,
         "callboard": true
-      }
-    ],
-    "Slag That Got Away": [
+      },
       {
-        "item_id": "gloq_rivet",
-        "name": "Works Rivet, Bent",
+        "item_id": "norq_antler",
+        "name": "Shed Antler, Still Green at the Tips",
         "category": "quest",
-        "description": "It's as long as your hand, and it's got a number stamped on it.",
+        "description": "It goes on glowing for about a week.",
         "chance": 0.75
-      }
-    ],
-    "Apple Fox": [
+      },
       {
-        "item_id": "gloq_apple",
-        "name": "Apple With a Bite Out of It",
+        "item_id": "norq_tip",
+        "name": "Green Antler Tip",
         "category": "quest",
-        "description": "It's red right the way through. It's still a very good apple.",
-        "chance": 0.75
-      }
-    ],
-    "Works-Gate Guard": [
-      {
-        "item_id": "gloq_order",
-        "name": "Work Order, Signed",
-        "category": "quest",
-        "description": "It says 'TIP IT,' and it's got a date on it, and that's tomorrow.",
+        "description": "It's about as big as your finger. It'd light up a whole tent.",
         "chance": 0.75
       }
     ],
@@ -17898,60 +17892,6 @@
         "name": "Sword From the Bottom",
         "category": "quest",
         "description": "It's gone green, and there's a mussel on it. Somebody let go of it when he'd lost.",
-        "chance": 0.75
-      }
-    ],
-    "Mud That Sat Up": [
-      {
-        "item_id": "myrq_peg",
-        "name": "Survey Peg, Number Smudged",
-        "category": "quest",
-        "description": "It's painted red at the top, and it was never put in here.",
-        "chance": 0.75
-      }
-    ],
-    "Long-Leg Heron": [
-      {
-        "item_id": "myrq_cress",
-        "name": "Bunch of Black Watercress",
-        "category": "quest",
-        "description": "The heron was standing on it, as if it'd paid for it.",
-        "chance": 0.75
-      }
-    ],
-    "Recall-Man": [
-      {
-        "item_id": "myrq_notice",
-        "name": "Notice of Recall",
-        "category": "quest",
-        "description": "It's printed. There's a gap left for the name, and somebody's filled it in very neatly.",
-        "chance": 0.75
-      }
-    ],
-    "Line Wolf": [
-      {
-        "item_id": "norq_mitten",
-        "name": "Mitten, Chewed",
-        "category": "quest",
-        "description": "It's got a name sewn in it, and it's got tooth marks all round the name.",
-        "chance": 0.75
-      }
-    ],
-    "Ice-Window Newt": [
-      {
-        "item_id": "norq_fish",
-        "name": "Somebody Else's Fish",
-        "category": "quest",
-        "description": "It's got a hook in it, and it isn't the newt's.",
-        "chance": 0.75
-      }
-    ],
-    "Dark That Got Out": [
-      {
-        "item_id": "norq_glass",
-        "name": "Lamp Glass, Gone Black",
-        "category": "quest",
-        "description": "You can rub it as much as you like. It isn't soot.",
         "chance": 0.75
       }
     ],
@@ -19626,6 +19566,13 @@
         "description": "It's pale, and there's a light in it that goes up and down, as if it were breathing.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "myrq_page",
+        "name": "Page of a Very Good Map",
+        "category": "quest",
+        "description": "It's got a hundred and six pools on it, all numbered. The owl's drawn a line through one.",
+        "chance": 0.75
       }
     ],
     "Cider Wasp": [
@@ -19648,6 +19595,13 @@
         "description": "It's green, and then it's not, and then it's green.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "norq_sock",
+        "name": "Half of a Sock",
+        "category": "quest",
+        "description": "It's glowing. It's been very thoroughly enjoyed.",
+        "chance": 0.75
       }
     ],
     "Ceiling Bat": [
@@ -20342,6 +20296,142 @@
         "name": "Seed Potato, Pecked",
         "category": "quest",
         "description": "It's got an eye left. It's looking at you with it.",
+        "chance": 0.75
+      }
+    ],
+    "Mud That Sat Up": [
+      {
+        "item_id": "myrq_peg",
+        "name": "Survey Peg, Number Smudged",
+        "category": "quest",
+        "description": "It's painted red at the top, and it was never put in here.",
+        "chance": 0.75
+      }
+    ],
+    "Long-Leg Heron": [
+      {
+        "item_id": "myrq_cress",
+        "name": "Bunch of Black Watercress",
+        "category": "quest",
+        "description": "The heron was standing on it, as if it'd paid for it.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "myrq_down",
+        "name": "Handful of Heron Down",
+        "category": "quest",
+        "description": "It's the soft stuff from underneath. The heron was sitting on it, and he'd only just got comfortable.",
+        "chance": 0.75
+      }
+    ],
+    "Recall-Man": [
+      {
+        "item_id": "myrq_notice",
+        "name": "Notice of Recall",
+        "category": "quest",
+        "description": "It's printed. There's a gap left for the name, and somebody's filled it in very neatly.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "myrq_hook2",
+        "name": "Hook, Handed Over",
+        "category": "quest",
+        "description": "It's got a number on it. It's as bright as the day that it was given to him.",
+        "chance": 0.75
+      }
+    ],
+    "Blind Newt": [
+      {
+        "item_id": "myrq_left",
+        "name": "Thing That Was Left Behind",
+        "category": "quest",
+        "description": "It's been kept dry. There's a bit of weed tied round it, in a bow.",
+        "chance": 0.75
+      }
+    ],
+    "Slag That Got Away": [
+      {
+        "item_id": "gloq_rivet",
+        "name": "Works Rivet, Bent",
+        "category": "quest",
+        "description": "It's as long as your hand, and it's got a number stamped on it.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "gloq_blue",
+        "name": "Bit of Blue Clinker",
+        "category": "quest",
+        "description": "It's the color of the sky at about teatime. Nobody knows what does that.",
+        "chance": 0.75
+      }
+    ],
+    "Apple Fox": [
+      {
+        "item_id": "gloq_apple",
+        "name": "Apple With a Bite Out of It",
+        "category": "quest",
+        "description": "It's red right the way through. It's still a very good apple.",
+        "chance": 0.75
+      }
+    ],
+    "Works-Gate Guard": [
+      {
+        "item_id": "gloq_order",
+        "name": "Work Order, Signed",
+        "category": "quest",
+        "description": "It says 'TIP IT,' and it's got a date on it, and that's tomorrow.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "gloq_shift",
+        "name": "Shift Token, Not Handed In",
+        "category": "quest",
+        "description": "It says 'NIGHTS' on it. It's been worn thin by somebody's thumb.",
+        "chance": 0.75
+      }
+    ],
+    "Hearth Salamander": [
+      {
+        "item_id": "gloq_sock",
+        "name": "Shed Salamander Skin",
+        "category": "quest",
+        "description": "It's as soft as a glove. You could hold it in a candle all day.",
+        "chance": 0.75
+      }
+    ],
+    "Line Wolf": [
+      {
+        "item_id": "norq_mitten",
+        "name": "Mitten, Chewed",
+        "category": "quest",
+        "description": "It's got a name sewn in it, and it's got tooth marks all round the name.",
+        "chance": 0.75
+      }
+    ],
+    "Ice-Window Newt": [
+      {
+        "item_id": "norq_fish",
+        "name": "Somebody Else's Fish",
+        "category": "quest",
+        "description": "It's got a hook in it, and it isn't the newt's.",
+        "chance": 0.75
+      }
+    ],
+    "Dark That Got Out": [
+      {
+        "item_id": "norq_glass",
+        "name": "Lamp Glass, Gone Black",
+        "category": "quest",
+        "description": "You can rub it as much as you like. It isn't soot.",
+        "chance": 0.75
+      }
+    ],
+    "Wind With Somewhere to Be": [
+      {
+        "item_id": "norq_hatblown",
+        "name": "Hat, Still Going Round",
+        "category": "quest",
+        "description": "It takes a while to stop. It'd got as far as thinking that it was a wheel.",
         "chance": 0.75
       }
     ]

@@ -1006,11 +1006,11 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 34
+            "stamina": 71
           },
           "secondary_stats": {
-            "block_value": 45,
-            "defense_rating": 25
+            "defense_rating": 39,
+            "dodge_rating": 23
           },
           "armor_value": 1141,
           "required_level": 60,
@@ -1027,10 +1027,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 32
+            "intellect": 41
           },
           "secondary_stats": {
-            "arcane_spell_power": 89
+            "spell_power": 52,
+            "crit_chance_spell": 14
           },
           "armor_value": 0,
           "required_level": 60,
@@ -1394,11 +1395,11 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 47
+            "strength": 75
           },
           "secondary_stats": {
-            "attack_power": 123,
-            "haste": 39
+            "attack_power": 68,
+            "crit_chance_physical": 21
           },
           "armor_value": 1348,
           "required_level": 60,

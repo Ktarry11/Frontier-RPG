@@ -62,11 +62,12 @@
           "weapon_type": null,
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 12,
-            "intellect": 10
+            "agility": 11,
+            "intellect": 9
           },
           "secondary_stats": {
-            "attack_power": 23
+            "attack_power": 19,
+            "crit_chance_physical": 6
           },
           "armor_value": 214,
           "required_level": 60,
@@ -83,11 +84,12 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 11,
-            "stamina": 6
+            "strength": 13,
+            "stamina": 7
           },
           "secondary_stats": {
-            "attack_power": 28
+            "attack_power": 19,
+            "crit_chance_physical": 6
           },
           "armor_value": 133,
           "required_level": 60,
@@ -618,11 +620,11 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 37
+            "agility": 75
           },
           "secondary_stats": {
-            "attack_power": 95,
-            "hit_rating": 37
+            "attack_power": 68,
+            "crit_chance_physical": 21
           },
           "armor_value": 899,
           "required_level": 60,
@@ -722,8 +724,8 @@
           "sell_price": 41310,
           "flavor_text": "You set it facing the cloud. It'd sooner be facing home.",
           "identity": "s_hastecrit",
-          "weapon_damage_min": 415,
-          "weapon_damage_max": 562,
+          "weapon_damage_min": 582,
+          "weapon_damage_max": 788,
           "attack_speed": 3.2,
           "icon_id": "gear_epic_rod_that_turned_round_to_look"
         },
@@ -748,8 +750,8 @@
           "sell_price": 41310,
           "flavor_text": "It's very good at lids.",
           "identity": "a_bighaste",
-          "weapon_damage_min": 307,
-          "weapon_damage_max": 416,
+          "weapon_damage_min": 431,
+          "weapon_damage_max": 583,
           "attack_speed": 1.8,
           "icon_id": "gear_epic_spare_spoon_of_audgeirs"
         },
@@ -792,12 +794,12 @@
             "defense_rating": 26,
             "block_value": 26
           },
-          "armor_value": 1898,
+          "armor_value": 2692,
           "required_level": 60,
           "sell_price": 41310,
           "flavor_text": "You keep your feet up, and you hold on.",
           "identity": "t_defblock",
-          "block_value": 221,
+          "block_value": 314,
           "icon_id": "gear_epic_rubber_legged_stool"
         },
         {
@@ -2575,12 +2577,12 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 27,
-            "intellect": 14
+            "strength": 38,
+            "intellect": 20
           },
           "secondary_stats": {
-            "attack_power": 66,
-            "crit_chance_physical": 18
+            "attack_power": 52,
+            "crit_chance_physical": 16
           },
           "armor_value": 933,
           "required_level": 60,
@@ -2778,11 +2780,12 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 37,
-            "stamina": 21
+            "strength": 45,
+            "stamina": 26
           },
           "secondary_stats": {
-            "attack_power": 96
+            "attack_power": 64,
+            "crit_chance_physical": 19
           },
           "armor_value": 1141,
           "required_level": 60,

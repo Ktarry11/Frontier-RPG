@@ -159,6 +159,46 @@ PRIZES = {
         ("Glass From Under the Bath", "a_ap", "It's gone right down into it, and it's still going.", "swing:splash", "The Rest of It", "nature"),
         ("Small Shy Spark", "c_nafi", "It doesn't like it when it's loud.", "spell:strike", "If You'd Care To", "nature"),
     ]),
+    "myr_we_live_here": (0.36, [
+        ("Hook That Got Bent Into Something Else", "two_hand", "mace_2h", "s_bighaste", "It goes down when you lean on it, and it comes up again after."),
+        ("Punt-Pole, From the Back", "two_hand", "staff", "c_bighaste", "It goes nearly straight, at the end."),
+        ("Crossbow Out of the Sunk Muster", "ranged", "crossbow", "a_penhaste", "It's been in the peat for three hundred years. It's as good as the day that it asked the way."),
+        ("Heron-Down Mantle", "shoulder", "leather", "w_mp5", "It's like being forgiven."),
+        ("Badge With the Crown Taken Off", "ring", ACC, "t_hit", "There's a round place where it used to be."),
+    ]),
+    "myr_she_tied_it_there": (0.40, [
+        ("Pin From a Gate That Was Never Hung", "t_block", "There's no wear on it at all.", "hit:slow", "Mind the Step", None),
+        ("Third Lamp of Nanna's", "m_mp5", "You go round, and there's always somebody else up.", "heal:linger", "Somebody Else Up", None),
+        ("Knot That Was Tied in the Dark", "a_crit", "She'd only have to have got as far as 'may go.'", "dodge:stat", "Let It Go", "attack_power"),
+        ("Pool Number One Thousand and Two", "c_frarc", "It's got a lovely shoreline. It isn't there.", "sp_splash", "Not There", "frost"),
+    ]),
+    # ------------------------------------------------------------------------------ step 3
+    "glo_the_pour": (0.03, [
+        ("Hallstein's Second Hammer", "two_hand", "mace_2h", "s_big", "It's worn on the left. There's nobody ever told her."),
+        ("Red-Ticket Tongs", "main_hand", "fist_weapon", "a_haste", "They've got it in for you. They've got it in for whoever you're holding, as well."),
+        ("Stoking Wand of the Night Shift", "main_hand", "wand", "c_fishadow", "It's got one end that you hold, and it's got one end that you'd better not."),
+        ("Apron With an Apple in the Pocket", "chest", "leather", "w_big", "It's Patience's. She's ever such a good keeper."),
+        ("Offcut of Number Four Hundred and Seven", "off_hand", "shield", "t_health", "That was his best. He was so proud of that."),
+    ]),
+    "glo_number_one": (0.05, [
+        ("Practice Punch of a King", "t_parry", "He's hit it a bit too lightly, and he's had another go.", "parry:strike", "Every Smith Signs It", "fire"),
+        ("Warm Stone Off the Second Step", "m_crit", "The top one's hot, and the bottom one's got somebody's brother in it.", "heal_hot", "Just Right", None),
+        ("Token That Says 'Nights'", "s_pen", "It's been worn thin by somebody's thumb.", "swing:rage", "Double Shift", None),
+        ("Spoonful of the Blue", "c_big", "Somebody asked for it.", "spell:burn", "Can You Do Blue", "fire"),
+    ]),
+    "nor_the_first_one": (0.45, [
+        ("Runner Off the Soup Sledge", "two_hand", "axe_2h", "s_crithit", "It only turns left. You get used to it."),
+        ("Bow Made of Two Sheds", "ranged", "bow", "a_crithaste", "It's still green at the tips. It'll go off in about a week, and it's been saying so for years."),
+        ("Lamplighter's Forty-First", "two_hand", "staff", "c_naarc", "There's a hand on the glass, as plain as a leaf."),
+        ("Coat With a Child Asleep in the Pocket", "chest", "cloth", "w_haste", "She's quite all right in there. She's got a spoon."),
+        ("Front Foot's Boot", "feet", "leather", "bear_crit", "You just do the one, and then you'll be all right after that."),
+    ]),
+    "nor_he_never_left_us": (0.08, [
+        ("Bag He Was Carrying for Somebody", "t_health", "It isn't his. He's only at the back with it.", "hit:mend", "Nobody Left Behind", None),
+        ("Coal With One Eye Open", "w_mp5", "It's the same fire. You can't tell which bit's which.", "hp_use", "Till We Get There", None),
+        ("Right-Hand Mitten", "s_haste", "Somebody'll be coming along behind.", "crit:stat", "The Other One", "strength"),
+        ("Nine, Counted", "c_shfr", "It comes up like somebody throwing open a door.", "sp_haste", "It Was the Feet", None),
+    ]),
     # ------------------------------------------------------------------------------ step 4
     "sot_in_the_window": (0.14, [
         ("Harpoon With No Barb", "two_hand", "polearm", "s_bighaste", "They've filed it off. It's for leaning on, now, while you look at her."),
