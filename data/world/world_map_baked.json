@@ -8105,6 +8105,12 @@
        "x": 70,
        "y": 248,
        "continent": "thunvald"
+      },
+      {
+       "to": "Sotviken",
+       "x": 218,
+       "y": 6,
+       "continent": "thunvald"
       }
      ]
     },
@@ -8141,6 +8147,86 @@
        "to": "Stenmel",
        "x": 8,
        "y": 138,
+       "continent": "thunvald"
+      }
+     ]
+    },
+    "Sotviken": {
+     "w": 284,
+     "h": 260,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "sotviken.png",
+     "ways": [
+      {
+       "to": "The Lamp Cellar",
+       "x": 16,
+       "y": 176,
+       "kind": "cave"
+      },
+      {
+       "to": "The Long Store",
+       "x": 150,
+       "y": 56,
+       "kind": "dungeon"
+      },
+      {
+       "to": "Down the Runs",
+       "x": 150,
+       "y": 212,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Nordglim",
+       "x": 124,
+       "y": 250,
+       "continent": "thunvald"
+      },
+      {
+       "to": "Hjarteslag",
+       "x": 240,
+       "y": 10,
+       "continent": "thunvald"
+      }
+     ]
+    },
+    "Hjarteslag": {
+     "w": 320,
+     "h": 268,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "hjarteslag.png",
+     "ways": [
+      {
+       "to": "Behind the Gills",
+       "x": 124,
+       "y": 60,
+       "kind": "cave"
+      },
+      {
+       "to": "The First Hook",
+       "x": 232,
+       "y": 157,
+       "kind": "cave"
+      },
+      {
+       "to": "The Drumhold",
+       "x": 272,
+       "y": 28,
+       "kind": "dungeon"
+      }
+     ],
+     "next": [
+      {
+       "to": "Sotviken",
+       "x": 154,
+       "y": 260,
        "continent": "thunvald"
       }
      ]
@@ -8749,6 +8835,24 @@
    "y": 146,
    "continent": "eastern_kingdoms"
   },
+  "Behind the Gills": {
+   "zone": "Hjarteslag",
+   "x": 124,
+   "y": 60,
+   "continent": "thunvald"
+  },
+  "The First Hook": {
+   "zone": "Hjarteslag",
+   "x": 232,
+   "y": 157,
+   "continent": "thunvald"
+  },
+  "The Drumhold": {
+   "zone": "Hjarteslag",
+   "x": 272,
+   "y": 28,
+   "continent": "thunvald"
+  },
   "What Was Sworn": {
    "zone": "Holmgang",
    "x": 42,
@@ -9077,6 +9181,24 @@
    "zone": "Skarhavn",
    "x": 232,
    "y": 112,
+   "continent": "thunvald"
+  },
+  "The Lamp Cellar": {
+   "zone": "Sotviken",
+   "x": 16,
+   "y": 176,
+   "continent": "thunvald"
+  },
+  "The Long Store": {
+   "zone": "Sotviken",
+   "x": 150,
+   "y": 56,
+   "continent": "thunvald"
+  },
+  "Down the Runs": {
+   "zone": "Sotviken",
+   "x": 150,
+   "y": 212,
    "continent": "thunvald"
   },
   "Emerald Sanctuary": {
@@ -11377,7 +11499,19 @@
    "y": 32,
    "continent": "thunvald"
   },
+  "The Rain-Wives' Hall: The Low Water": {
+   "zone": "Regndal",
+   "x": 226,
+   "y": 32,
+   "continent": "thunvald"
+  },
   "The Losers' Hall: The Winners' Room": {
+   "zone": "Holmgang",
+   "x": 136,
+   "y": 78,
+   "continent": "thunvald"
+  },
+  "The Losers' Hall: Under the Lake": {
    "zone": "Holmgang",
    "x": 136,
    "y": 78,
@@ -11389,7 +11523,19 @@
    "y": 84,
    "continent": "thunvald"
   },
+  "Behind the Face: The Gallery": {
+   "zone": "Stenmel",
+   "x": 222,
+   "y": 84,
+   "continent": "thunvald"
+  },
   "The Jar House: Inside the Big One": {
+   "zone": "Tordenvik",
+   "x": 226,
+   "y": 32,
+   "continent": "thunvald"
+  },
+  "The Jar House: The Roof": {
    "zone": "Tordenvik",
    "x": 226,
    "y": 32,
@@ -11401,7 +11547,19 @@
    "y": 46,
    "continent": "thunvald"
   },
+  "The Sunk Muster: The Officers' End": {
+   "zone": "Myrvann",
+   "x": 218,
+   "y": 46,
+   "continent": "thunvald"
+  },
   "The Linkworks: The Pattern Floor": {
+   "zone": "Glodmark",
+   "x": 238,
+   "y": 24,
+   "continent": "thunvald"
+  },
+  "The Linkworks: The Casting Floor": {
    "zone": "Glodmark",
    "x": 238,
    "y": 24,
@@ -11413,7 +11571,19 @@
    "y": 28,
    "continent": "thunvald"
   },
+  "The Unlit: Where It Sat Down": {
+   "zone": "Nordglim",
+   "x": 152,
+   "y": 28,
+   "continent": "thunvald"
+  },
   "The Last Hut: The Wardens' Room": {
+   "zone": "Isbrodd",
+   "x": 126,
+   "y": 80,
+   "continent": "thunvald"
+  },
+  "The Last Hut: The Path Outside": {
    "zone": "Isbrodd",
    "x": 126,
    "y": 80,
@@ -11423,6 +11593,48 @@
    "zone": "Dypnatt",
    "x": 236,
    "y": 190,
+   "continent": "thunvald"
+  },
+  "Under the Dropped Stitch: The Eye of the Needle": {
+   "zone": "Dypnatt",
+   "x": 236,
+   "y": 190,
+   "continent": "thunvald"
+  },
+  "The Long Store: The Tin Room": {
+   "zone": "Sotviken",
+   "x": 150,
+   "y": 56,
+   "continent": "thunvald"
+  },
+  "The Long Store: The Offices": {
+   "zone": "Sotviken",
+   "x": 150,
+   "y": 56,
+   "continent": "thunvald"
+  },
+  "The Drumhold: The Pipe Loft": {
+   "zone": "Hjarteslag",
+   "x": 272,
+   "y": 28,
+   "continent": "thunvald"
+  },
+  "The Drumhold: The Drumskin": {
+   "zone": "Hjarteslag",
+   "x": 272,
+   "y": 28,
+   "continent": "thunvald"
+  },
+  "Down the Runs: The Cistern": {
+   "zone": "Sotviken",
+   "x": 150,
+   "y": 212,
+   "continent": "thunvald"
+  },
+  "The First Hook: The Barb": {
+   "zone": "Hjarteslag",
+   "x": 232,
+   "y": 157,
    "continent": "thunvald"
   },
   "The Foundations: The Deep Moorings": {

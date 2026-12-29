@@ -3,6 +3,8 @@
   "mark": "frontier_mark",
   "heroic_only_chance": 0.2,
   "heroic_only": {
+    "Harborlord Edvard": "sot_good_evening_bell",
+    "Toralf, Master of the Drum": "hja_four_hundred_and_eleven",
     "The Unpicker": "dyp_first_stitch",
     "Warden Ulfar, Who Says There's Nothing to See": "isb_page_with_a_coffee_ring",
     "The Long Night, Who's Only Sat Down": "nor_the_first_green",
@@ -6948,6 +6950,54 @@
       "never_drops": true,
       "set_id": "fq_binders_covenant"
     },
+    "sot_good_evening_bell": {
+      "name": "Bell He Rang at Every Door",
+      "slot": "trinket",
+      "item_level": 85,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 28,
+        "intellect": 23
+      },
+      "secondary_stats": {
+        "healing_power": 124
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 27208,
+      "flavor_text": "It's a small silver bell. You can't hear it without wanting to say good night to somebody.",
+      "identity": "healer",
+      "icon_id": "gear_inv_jewelry_talisman_03",
+      "heroic_only": "Harborlord Edvard",
+      "bound": true
+    },
+    "hja_four_hundred_and_eleven": {
+      "name": "Four Hundred and Eleven",
+      "slot": "trinket",
+      "item_level": 85,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 41,
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "attack_power": 105
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 27208,
+      "flavor_text": "It's a string of counting-beads. There's one more on it than he thought, and he hadn't needed to move that one.",
+      "identity": "strength",
+      "icon_id": "gear_inv_jewelry_talisman_03",
+      "heroic_only": "Toralf, Master of the Drum",
+      "bound": true
+    },
     "dyp_first_stitch": {
       "name": "The First Stitch",
       "slot": "ring",
@@ -7039,7 +7089,7 @@
       "sell_price": 25881,
       "flavor_text": "It's been in the oven for nine years. You can still tell that it was stew.",
       "identity": "caster",
-      "icon_id": "gear_inv_jewelry_talisman_03",
+      "icon_id": "gear_inv_jewelry_talisman_12",
       "heroic_only": "Brynjulf, Master of the Works",
       "bound": true
     },
@@ -7063,7 +7113,7 @@
       "sell_price": 24589,
       "flavor_text": "He'd kept it in his pocket for three hundred years. It's gone brown, and it still smells of bread.",
       "identity": "crusader",
-      "icon_id": "gear_inv_jewelry_talisman_03",
+      "icon_id": "gear_inv_jewelry_talisman_08",
       "heroic_only": "The Recruiter, Very Well Preserved",
       "bound": true
     },

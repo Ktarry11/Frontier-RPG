@@ -18214,6 +18214,15 @@
     ],
     "Harvest Gull": [
       {
+        "item_id": "cb_sot_clean_feather_it",
+        "name": "Long Gull Quill",
+        "category": "quest",
+        "icon_id": "cb_finger_bone",
+        "description": "It's as long as you are, and it's white right up to the tip.",
+        "chance": 0.75,
+        "callboard": true
+      },
+      {
         "item_id": "sotq_tin",
         "name": "Tin of Lamp Light, Dented",
         "category": "quest",
@@ -18226,41 +18235,18 @@
         "category": "quest",
         "description": "It smells of tar and, a little bit, of gull.",
         "chance": 0.75
-      },
-      {
-        "item_id": "cb_sot_clean_feather_it",
-        "name": "Long Gull Quill",
-        "category": "quest",
-        "icon_id": "cb_finger_bone",
-        "description": "It's as long as you are, and it's white right up to the tip.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Lamplight Watchman": [
-      {
-        "item_id": "sotq_docket",
-        "name": "Watchman's Sealed Docket",
-        "category": "quest",
-        "description": "It's an order from the Harborlord. It says, 'If anybody asks, it's full.'",
-        "chance": 0.75
-      },
-      {
-        "item_id": "sotq_buttonhole",
-        "name": "Watchman's Buttonhole Rose",
-        "category": "quest",
-        "description": "It's pinned to a scrap of blue cloth, and it's leaning north.",
-        "chance": 0.75
-      },
-      {
-        "item_id": "sotq_whistle",
-        "name": "Watchman's Whistle",
-        "category": "quest",
-        "description": "It's silver, and it's been blown so much that the mouthpiece has worn thin.",
-        "chance": 0.75
       }
     ],
     "Hunting Hook": [
+      {
+        "item_id": "cb_sot_hook_ring_it",
+        "name": "Straight Iron Shank",
+        "category": "quest",
+        "icon_id": "cb_brass_fitting",
+        "description": "It's got a maker's mark on it, and there's not a speck of rust.",
+        "chance": 0.75,
+        "callboard": true
+      },
       {
         "item_id": "sotq_barb",
         "name": "Barb With a Name Cut in It",
@@ -18274,34 +18260,9 @@
         "category": "quest",
         "description": "It's the ring at the blunt end, where the rope goes.",
         "chance": 0.75
-      },
-      {
-        "item_id": "cb_sot_hook_ring_it",
-        "name": "Straight Iron Shank",
-        "category": "quest",
-        "icon_id": "cb_brass_fitting",
-        "description": "It's got a maker's mark on it, and there's not a speck of rust.",
-        "chance": 0.75,
-        "callboard": true
-      }
-    ],
-    "Rosehorn Hare": [
-      {
-        "item_id": "sotq_fat",
-        "name": "Hare Tallow",
-        "category": "quest",
-        "description": "It's gray, and it smells, and it burns.",
-        "chance": 0.75
       }
     ],
     "Quay Reaver": [
-      {
-        "item_id": "sotq_peg",
-        "name": "Tenter Peg, Snapped",
-        "category": "quest",
-        "description": "It's as long as your leg. Something's bitten it through.",
-        "chance": 0.75
-      },
       {
         "item_id": "cb_sot_tenter_claw_it",
         "name": "Quay Reaver Pincer",
@@ -18310,14 +18271,12 @@
         "description": "It's blue on the outside, and it's shut tight.",
         "chance": 0.75,
         "callboard": true
-      }
-    ],
-    "Renderer's Hound": [
+      },
       {
-        "item_id": "sotq_cinder",
-        "name": "Cold Cinder",
+        "item_id": "sotq_peg",
+        "name": "Tenter Peg, Snapped",
         "category": "quest",
-        "description": "It weighs about as much as a feather does.",
+        "description": "It's as long as your leg. Something's bitten it through.",
         "chance": 0.75
       }
     ],
@@ -19802,6 +19761,47 @@
         "description": "It's gray, and it's got hold of your sleeve.",
         "chance": 0.75,
         "callboard": true
+      }
+    ],
+    "Lamplight Watchman": [
+      {
+        "item_id": "sotq_docket",
+        "name": "Watchman's Sealed Docket",
+        "category": "quest",
+        "description": "It's an order from the Harborlord. It says, 'If anybody asks, it's full.'",
+        "chance": 0.75
+      },
+      {
+        "item_id": "sotq_buttonhole",
+        "name": "Watchman's Buttonhole Rose",
+        "category": "quest",
+        "description": "It's pinned to a scrap of blue cloth, and it's leaning north.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "sotq_whistle",
+        "name": "Watchman's Whistle",
+        "category": "quest",
+        "description": "It's silver, and it's been blown so much that the mouthpiece has worn thin.",
+        "chance": 0.75
+      }
+    ],
+    "Rosehorn Hare": [
+      {
+        "item_id": "sotq_fat",
+        "name": "Hare Tallow",
+        "category": "quest",
+        "description": "It's gray, and it smells, and it burns.",
+        "chance": 0.75
+      }
+    ],
+    "Renderer's Hound": [
+      {
+        "item_id": "sotq_cinder",
+        "name": "Cold Cinder",
+        "category": "quest",
+        "description": "It weighs about as much as a feather does.",
+        "chance": 0.75
       }
     ],
     "Sky Lamprey": [

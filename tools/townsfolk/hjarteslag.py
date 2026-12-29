@@ -33,7 +33,7 @@ PEOPLE = [
     ('hja_tf_poet', 'Solva Watches-the-Reef', 'kharad', F, 'The Lantern Reef',
      "I've been trying to write it down, the way that the lights go. I've got as far as, 'It's like.' I've been on that line since the spring."),
     ('hja_tf_guard2', 'Egil Off-Duty', 'kharad', M, 'The Pale Downs',
-     "I'm only having a walk. I'm allowed a walk. I've got my boots in my hand because they were hurting, and there's no other reason."),
+     "It's only a walk. I'm allowed a walk. I've got my boots in my hand because they were hurting, and there's no other reason."),
     ('hja_tf_winch', 'Dagrun Minds-the-Hoist', 'kharad', F, 'The Red Cut',
      "It goes up full, and it comes down empty. That's all that I look at. If you only look at the hook then it's just a hook."),
 ]

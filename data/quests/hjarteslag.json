@@ -146,11 +146,12 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 14,
-            "stamina": 8
+            "agility": 17,
+            "stamina": 10
           },
           "secondary_stats": {
-            "attack_power": 36
+            "attack_power": 25,
+            "crit_chance_physical": 7
           },
           "armor_value": 176,
           "required_level": 60,
@@ -167,10 +168,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 12
+            "intellect": 16
           },
           "secondary_stats": {
-            "spell_power": 28
+            "spell_power": 20,
+            "crit_chance_spell": 5
           },
           "armor_value": 0,
           "required_level": 60,
@@ -187,11 +189,12 @@
           "weapon_type": null,
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 12,
-            "intellect": 10
+            "agility": 15,
+            "intellect": 13
           },
           "secondary_stats": {
-            "attack_power": 37
+            "attack_power": 25,
+            "crit_chance_physical": 7
           },
           "armor_value": 282,
           "required_level": 60,
@@ -642,11 +645,12 @@
           "weapon_type": null,
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 13,
-            "intellect": 11
+            "agility": 12,
+            "intellect": 10
           },
           "secondary_stats": {
-            "attack_power": 25
+            "attack_power": 21,
+            "crit_chance_physical": 6
           },
           "armor_value": 230,
           "required_level": 60,
@@ -663,11 +667,12 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 12,
-            "stamina": 7
+            "strength": 14,
+            "stamina": 8
           },
           "secondary_stats": {
-            "attack_power": 30
+            "attack_power": 21,
+            "crit_chance_physical": 6
           },
           "armor_value": 144,
           "required_level": 60,

@@ -297,7 +297,7 @@
   ],
   "The Twin Strokes": [
     {
-      "name": "Left Stroke",
+      "name": "Hammer of the Left Stroke",
       "slot": "main_hand",
       "item_level": 85,
       "rarity": "rare",
@@ -314,10 +314,10 @@
       "weapon_damage_max": 566,
       "attack_speed": 2.6,
       "stat_template": "str_physical",
-      "item_id": "hja_left_stroke"
+      "item_id": "hja_hammer_of_the_left_stroke"
     },
     {
-      "name": "Right Stroke",
+      "name": "Hammer of the Right Stroke",
       "slot": "main_hand",
       "item_level": 85,
       "rarity": "rare",
@@ -332,7 +332,7 @@
       "weapon_damage_max": 566,
       "attack_speed": 2.6,
       "stat_template": "spi_healer",
-      "item_id": "hja_right_stroke"
+      "item_id": "hja_hammer_of_the_right_stroke"
     },
     {
       "name": "Anvil-Spark Legguards",
@@ -522,24 +522,24 @@
   ],
   "Toralf, Master of the Drum": [
     {
-      "name": "Hammer of the Drum",
+      "name": "Toralf's Drumhead Maul",
       "slot": "two_hand",
       "item_level": 85,
       "rarity": "rare",
       "required_level": 60,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 156,
-        "stamina": 195
+        "strength": 210
       },
       "secondary_stats": {
-        "defense_rating": 118
+        "haste": 119,
+        "crit_chance_physical": 119
       },
       "weapon_damage_min": 565,
       "weapon_damage_max": 764,
       "attack_speed": 3.6,
       "stat_template": "str_physical",
-      "item_id": "hja_hammer_of_the_drum"
+      "item_id": "hja_toralfs_drumhead_maul"
     },
     {
       "name": "Drummaster's Chestguard",

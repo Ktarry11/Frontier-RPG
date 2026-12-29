@@ -56,6 +56,41 @@
       "slot": "trinket",
       "kind": "str_use"
     },
+    "Bell He Rang at Every Door": {
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_good_night__all",
+          "name": "Good Night, All",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "healing_power": 94
+          },
+          "on_target": false
+        },
+        "describe": "Your heals have a chance to grant 94 healing power for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "hp_proc"
+    },
+    "Four Hundred and Eleven": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "strength": 76
+        },
+        "name": "One More Bead",
+        "describe": "Use: gain 76 strength for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "str_use"
+    },
     "What Thirty People Walked Toward": {
       "proc": {
         "trigger": "on_damage_cast",
