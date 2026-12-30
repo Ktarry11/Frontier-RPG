@@ -16,7 +16,7 @@
     {
       "talent_id": "ranger_archery_devastating_shots",
       "name": "Devastating Shots",
-      "description": "Increases your critical strike chance by 3% and your hit chance by 2%.",
+      "description": "Increases your physical critical strike chance by 1/2/3%. Increases your chance to hit by 0.7/1.3/2%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -33,7 +33,7 @@
     {
       "talent_id": "ranger_archery_improved_serrated_shot",
       "name": "Improved Serrated Shot",
-      "description": "Increases the damage of Serrated Shot by 16% and its duration by 2 turns.",
+      "description": "Serrated Shot deals 16% more damage. Serrated Shot lasts 2 turns longer.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 1,
@@ -50,7 +50,7 @@
     {
       "talent_id": "ranger_archery_studded_arrows",
       "name": "Studded Arrows",
-      "description": "Increases the damage of Quick Shot by 12% and of Skullpiercer by 9%.",
+      "description": "Quick Shot and Skullpiercer deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -59,7 +59,7 @@
       "hex_y": -6,
       "effects": {
         "ability_ranger_quick_shot_damage": 0.04,
-        "ability_ranger_skullpiercer_damage": 0.03
+        "ability_ranger_skullpiercer_damage": 0.04
       },
       "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the ranged weapon damage dealt by Quick Shot by 10%.' Doubled for the two ranks. Extended to Skullpiercer from CoA's New-Age Archery, so the node covers the spec's two filler shots rather than one. Quick Shot is the biggest Focus generator at 12, so this is the node that pays for the rotation. Was a pure scalar on our side."
@@ -67,7 +67,7 @@
     {
       "talent_id": "ranger_archery_boots_of_elvenkind",
       "name": "Boots of Elvenkind",
-      "description": "Increases your Agility by 9% and your ranged attack power by 21% of your Agility.",
+      "description": "Increases your Agility by 3/6/9%. You gain ranged Attack Power equal to 7/14/21% of your Agility.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -154,7 +154,7 @@
           "name": "Pierced",
           "effect_type": "dot",
           "duration": 3,
-          "potency": 26,
+          "potency": 34,
           "damage_school": "physical",
           "dispel_type": null,
           "on_target": true
@@ -165,7 +165,7 @@
     {
       "talent_id": "ranger_archery_skirmish",
       "name": "Skirmish",
-      "description": "Increases your critical strike chance by 6% and reduces all your ability costs by 9%.",
+      "description": "Increases your physical critical strike chance by 2/4/6%. Your skills cost 3/6/9% less.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -185,7 +185,7 @@
     {
       "talent_id": "ranger_archery_serrations",
       "name": "Serrations",
-      "description": "Increases the damage of your periodic effects by 15%.",
+      "description": "Your damage over time effects deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -204,7 +204,7 @@
     {
       "talent_id": "ranger_archery_mortal_shots",
       "name": "Mortal Shots",
-      "description": "Reduces the cooldown of Crippling Shot by 39% and of Skullpiercer by 24%.",
+      "description": "Reduces the cooldown of Crippling Shot by 1/1/2 turns. Reduces the cooldown of Skullpiercer by 0/0/1 turns.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -287,7 +287,7 @@
     {
       "talent_id": "ranger_archery_hunting_with_precision",
       "name": "Hunting with Precision",
-      "description": "Increases the damage of Hunting Shot by 18% and of Precision Shot by 15%.",
+      "description": "Hunting Shot deals 6/12/18% more damage. Precision Shot deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -306,7 +306,7 @@
     {
       "talent_id": "ranger_archery_maximum_power",
       "name": "Maximum Power",
-      "description": "Increases the damage of your ranged abilities by 9% and your critical damage by 21%.",
+      "description": "Increases your Physical damage by 3/6/9%. Your physical critical strikes deal 7/14/21% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -325,7 +325,7 @@
     {
       "talent_id": "ranger_archery_corrosive_poison",
       "name": "Corrosive Poison",
-      "description": "Increases your armor penetration by 100.",
+      "description": "Your attacks ignore 33/66/99 of an enemy's armor.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -376,7 +376,7 @@
     {
       "talent_id": "ranger_archery_one_shot_one_kill",
       "name": "One Shot, One Kill",
-      "description": "Increases the damage of Deadshot by 60% and your damage against enemies below 18% health by 18%.",
+      "description": "You deal 6/12/18% more damage to enemies below 20% health. Deadshot deals 14/28/42% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -397,7 +397,7 @@
     {
       "talent_id": "ranger_archery_pierced_quiver",
       "name": "Elven Enchantments",
-      "description": "Increases the damage of your Poison and Searing Quivers by 24% and your periodic damage by a further 9%.",
+      "description": "Your damage over time effects deal 3/6/9% more damage. Poison Quiver and Searing Quiver are 8/16/24% stronger.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -417,7 +417,7 @@
     {
       "talent_id": "ranger_archery_neurotoxin_arrow",
       "name": "Neurotoxin Arrow",
-      "description": "Increases the damage of Neurotoxin Arrow by 15% and reduces the duration of stuns against you by 24%.",
+      "description": "Stuns on you last 13/26/39% shorter. Neurotoxin Arrow deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -426,7 +426,7 @@
       "hex_y": -4,
       "effects": {
         "ability_ranger_neurotoxin_arrow_damage": 0.05,
-        "stun_duration_reduction_pct": 0.08
+        "stun_duration_reduction_pct": 0.13
       },
       "connected_to": [
         "ranger_archery_devastating_shots"

@@ -16,7 +16,7 @@
     {
       "talent_id": "tinker_demolition_incendiary_bullets",
       "name": "Incendiary Bullets",
-      "description": "Increases the damage of Scrap Shot by up to 15% and your chance to hit by\n    up to 3%.",
+      "description": "Increases your chance to hit with attacks and spells by 1/2/3%. Scrap Shot deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -37,7 +37,7 @@
     {
       "talent_id": "tinker_demolition_bomb_builder",
       "name": "Bomb Builder",
-      "description": "Increases Fire damage dealt by you and your constructs by 3%.",
+      "description": "Increases your Fire damage by 1/2/3%. Your pet deals 3/6/9% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -45,8 +45,8 @@
       "hex_x": -1,
       "hex_y": -6,
       "effects": {
-        "fire_spell_power": 0.02,
-        "pet_damage": 0.01
+        "fire_spell_damage": 0.01,
+        "pet_damage": 0.03
       },
       "connected_to": [],
       "_source": "CoA: 'Increases your and your summons Fire Damage dealt by 5%.'"
@@ -54,7 +54,7 @@
     {
       "talent_id": "tinker_demolition_boom_hour",
       "name": "Boom Hour",
-      "description": "Increases the critical strike chance of Bomb Toss by 9% and the critical damage of Rocket Launcher by 9%.",
+      "description": "Increases the critical strike chance of Bomb Toss by 4/8/12%. Critical strikes with Rocket Launcher deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -62,8 +62,8 @@
       "hex_x": 1,
       "hex_y": -6,
       "effects": {
-        "ability_tinker_bomb_toss_crit": 2.0,
-        "ability_tinker_rocket_launcher_crit_damage": 0.03
+        "ability_tinker_bomb_toss_crit": 4,
+        "ability_tinker_rocket_launcher_crit_damage": 0.04
       },
       "connected_to": [],
       "_source": "CoA has TWO near-identical nodes here - Boom Hour ('crit chance of Bomb Toss and Firepot Drone by 10%') and Buster Scope ('critical damage of Rocket Launcher by 10%'). With ~22 picks in a turn-based tree, two separate crit passives is one decision wearing two hats, so they are merged. Firepot Drone has no ability here."
@@ -95,7 +95,7 @@
     {
       "talent_id": "tinker_demolition_tank_buster",
       "name": "Tank Buster",
-      "description": "Your Scrap Shot ignores 15% of the target's armor.",
+      "description": "Your attacks ignore 5/10/15% of an enemy's armor.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -172,7 +172,7 @@
     {
       "talent_id": "tinker_demolition_i_need_more_explosions",
       "name": "I Need More Explosions!",
-      "description": "Increases the damage of Sticky Bomb by 3% per rank.",
+      "description": "Sticky Bomb deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -180,7 +180,7 @@
       "hex_x": -1,
       "hex_y": -4,
       "effects": {
-        "ability_tinker_sticky_bomb_damage": 0.03
+        "ability_tinker_sticky_bomb_damage": 0.04
       },
       "connected_to": [
         "tinker_demolition_bomb_builder"
@@ -296,7 +296,7 @@
     {
       "talent_id": "tinker_demolition_target_acquired",
       "name": "Target Acquired",
-      "description": "Your Sticky Bomb and Spider Bomb deal 15% more damage per rank to a lone target.",
+      "description": "Sticky Bomb and Build: Spider Bomb deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -315,7 +315,7 @@
     {
       "talent_id": "tinker_demolition_duobombers",
       "name": "Duobombers",
-      "description": "Build: Spider Bomb sends out a second bomb, dealing 54% more damage.",
+      "description": "Build: Spider Bomb deals 18/36/54% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -423,7 +423,7 @@
     {
       "talent_id": "tinker_demolition_surprise_launch",
       "name": "Surprise Launch!",
-      "description": "Rocket Launcher always critically strikes targets coated in napalm.",
+      "description": "Increases the critical strike chance of Rocket Launcher by 20/40/60%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -441,7 +441,7 @@
     {
       "talent_id": "tinker_demolition_gazlowes_wisdom",
       "name": "Gazlowe's Wisdom",
-      "description": "Sticky Bomb deals 12% more damage, and all of your area attacks deal 15% more.",
+      "description": "Increases your area damage by 5/10/15%. Sticky Bomb deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -460,7 +460,7 @@
     {
       "talent_id": "tinker_demolition_the_big_guns",
       "name": "The BIG Guns!",
-      "description": "Increases your attack power by up to 6%.",
+      "description": "Increases your Attack Power by 2/4/6%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -478,7 +478,7 @@
     {
       "talent_id": "tinker_demolition_bomb_squad",
       "name": "Bomb Squad",
-      "description": "Increases your spell power by 51% of your Agility.",
+      "description": "You gain spell power equal to 17/34/51% of your Agility.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -520,7 +520,7 @@
     {
       "talent_id": "tinker_demolition_rockadier",
       "name": "Rockadier",
-      "description": "Your Scrap Shot and Rocket Launcher deal 45% more damage.",
+      "description": "Scrap Shot and Rocket Launcher deal 45% more damage.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,

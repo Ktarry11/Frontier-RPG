@@ -16,7 +16,7 @@
     {
       "talent_id": "felsworn_slayer_azzinoths_rage",
       "name": "Azzinoth's Rage",
-      "description": "Increases your armor penetration by 120 and your expertise by 12.",
+      "description": "Your attacks ignore 40/80/120 of an enemy's armor. Increases your expertise by 3/6/9.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -34,7 +34,7 @@
     {
       "talent_id": "felsworn_slayer_spite",
       "name": "Spite",
-      "description": "Increases your Agility by 15% and your dodge by 6%.",
+      "description": "Increases your Agility by 5/10/15%. Increases your chance to dodge by 2/4/6%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -51,7 +51,7 @@
     {
       "talent_id": "felsworn_slayer_chaos_soldier",
       "name": "Chaos Soldier",
-      "description": "Increases the critical strike chance of Azzinoth's Assault and Sargeron Smite by 6%.",
+      "description": "Increases the critical strike chance of Azzinoth's Assault and Sargeron Smite by 4/8/12%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -59,8 +59,8 @@
       "hex_x": 2,
       "hex_y": -6,
       "effects": {
-        "ability_felsworn_azzinoths_assault_crit": 2.0,
-        "ability_felsworn_sargeron_smite_crit": 2.0
+        "ability_felsworn_azzinoths_assault_crit": 4,
+        "ability_felsworn_sargeron_smite_crit": 4
       },
       "connected_to": [],
       "_source": "CoA: 'Increases the critical strike chance of Azzinoth's Assault and Sargeron Smite by 5%.' PORTS EXACTLY, both abilities, doubled. This tree keys off crits five times (Twin Fury, Legionfall, Demonic Machinations, Oblivion, the capstone), so crit chance is its real currency. Per-ability crit keys are PERCENTAGE POINTS. Was a pure scalar on our side."
@@ -68,7 +68,7 @@
     {
       "talent_id": "felsworn_slayer_unbound",
       "name": "Unbound",
-      "description": "Increases your dodge by 15% of your Agility.",
+      "description": "You gain dodge rating equal to 5/10/15% of your Agility.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -220,7 +220,7 @@
           "name": "Demonic Machinations",
           "effect_type": "dot",
           "duration": 3,
-          "potency": 30,
+          "potency": 34,
           "damage_school": "physical",
           "dispel_type": null,
           "on_target": true
@@ -253,7 +253,7 @@
     {
       "talent_id": "felsworn_slayer_pit_lords_strength",
       "name": "Pit Lord's Strength",
-      "description": "Increases the damage of Annihilation and Annihilan Strike by 15%.",
+      "description": "Annihilation is 10/20/30% stronger. Annihilan Strike deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -331,7 +331,7 @@
     {
       "talent_id": "felsworn_slayer_you_cheat_guldan",
       "name": "You Cheat, Gul'dan!",
-      "description": "Increases your physical critical damage by 30%.",
+      "description": "Your physical critical strikes deal 10/20/30% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -350,7 +350,7 @@
     {
       "talent_id": "felsworn_slayer_burning_rage",
       "name": "Burning Rage",
-      "description": "Increases the damage of Sunder and Immolation Aura by 21% and reduces their cost by 21%.",
+      "description": "Sunder and Immolation Aura deal 4/8/12% more damage. Sunder and Immolation Aura cost 7/14/21% less.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -371,7 +371,7 @@
     {
       "talent_id": "felsworn_slayer_glaiving",
       "name": "Glaiving",
-      "description": "Increases the damage of Fury Unleashed and Glaiving by 21% and reduces Fury Unleashed's cost by 30%.",
+      "description": "Fury Unleashed and Glaiving deal 7/14/21% more damage. Fury Unleashed costs 10/20/30% less.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -391,7 +391,7 @@
     {
       "talent_id": "felsworn_slayer_reachwalker",
       "name": "Reachwalker",
-      "description": "Reduces the cooldown of Felhoof Charge, Chaos Rush and Fury of the Illidari by 36%.",
+      "description": "Reduces the cooldown of Felhoof Charge by 0/1/1 turns. Reduces the cooldown of Chaos Rush by 0/0/1 turns. Reduces the cooldown of Fury of the Illidari by 1/2/3 turns.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -411,7 +411,7 @@
     {
       "talent_id": "felsworn_slayer_felcaked_blades",
       "name": "Felcaked Blades",
-      "description": "Increases your attack power by 21% of your Agility and the damage of Twin Slice by 15%.",
+      "description": "You gain Attack Power equal to 7/14/21% of your Agility. Twin Slice deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,

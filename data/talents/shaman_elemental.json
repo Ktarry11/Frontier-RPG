@@ -15,7 +15,7 @@
     {
       "talent_id": "shaman_elemental_convection",
       "name": "Convection",
-      "description": "Reduces the cost of your Shock and Lightning spells by 2% per rank.",
+      "description": "Earth Shock, Flame Shock, Frost Shock, Lightning Bolt, Chain Lightning and Lava Burst cost 2/4/6/8/10% less.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -36,7 +36,7 @@
     {
       "talent_id": "shaman_elemental_concussion",
       "name": "Concussion",
-      "description": "Increases the damage of your Lightning and Shock spells by 1% per rank.",
+      "description": "Earth Shock, Flame Shock, Lightning Bolt, Chain Lightning and Lava Burst deal 1/2/3/4/5% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -56,7 +56,7 @@
     {
       "talent_id": "shaman_elemental_call_of_flame",
       "name": "Call of Flame",
-      "description": "Increases the damage of your Searing and Magma Totems by 5% per rank and of your Lava Burst by 2% per rank.",
+      "description": "Searing Totem and Magma Totem deal 5/10/15% more damage. Lava Burst deals 2/4/6% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -76,7 +76,7 @@
     {
       "talent_id": "shaman_elemental_reverberation",
       "name": "Reverberation",
-      "description": "Reduces the cooldown of your Shock spells by 1 turn.",
+      "description": "Reduces the cooldown of Earth Shock, Flame Shock and Frost Shock by 0/0/1/1/1 turns.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -96,7 +96,7 @@
     {
       "talent_id": "shaman_elemental_elemental_warding",
       "name": "Elemental Warding",
-      "description": "Reduces all damage you take by 2% per rank.",
+      "description": "Reduces all damage you take by 2/4/6%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -145,7 +145,7 @@
     {
       "talent_id": "shaman_elemental_elemental_fury",
       "name": "Elemental Fury",
-      "description": "Increases the critical strike damage of your spells by 20% per rank.",
+      "description": "Your spell critical strikes deal 20/40/60/80/100% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -194,7 +194,7 @@
     {
       "talent_id": "shaman_elemental_call_of_thunder",
       "name": "Call of Thunder",
-      "description": "Increases the critical chance of your Lightning Bolt and Chain Lightning by 5%.",
+      "description": "Increases the critical strike chance of Lightning Bolt and Chain Lightning by 8%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 1,
@@ -202,8 +202,8 @@
       "hex_x": -3,
       "hex_y": -2,
       "effects": {
-        "ability_shaman_lightning_bolt_crit": 5.0,
-        "ability_shaman_chain_lightning_crit": 5.0
+        "ability_shaman_lightning_bolt_crit": 8,
+        "ability_shaman_chain_lightning_crit": 8
       },
       "_source": "WotLK row 2, built verbatim: 'Increases the critical strike chance of your Lightning Bolt, Chain Lightning and Thunderstorm spells by an additional 5%.' ability_<id>_crit is PERCENTAGE POINTS. The real talent requires Elemental Focus, which connected_to reproduces, and is Elemental Mastery's prerequisite.",
       "connected_to": [
@@ -213,7 +213,7 @@
     {
       "talent_id": "shaman_elemental_eye_of_the_storm",
       "name": "Eye of the Storm",
-      "description": "Reduces the threat your spells generate by 10% per rank.",
+      "description": "You cause 10/20/30% less threat.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -231,7 +231,7 @@
     {
       "talent_id": "shaman_elemental_unrelenting_storm",
       "name": "Unrelenting Storm",
-      "description": "Restores 8 mana every 5 seconds per rank.",
+      "description": "Restores 8/16/24 Mana every turn.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -249,7 +249,7 @@
     {
       "talent_id": "shaman_elemental_elemental_precision",
       "name": "Elemental Precision",
-      "description": "Increases your chance to hit by 1% per rank.",
+      "description": "Increases your chance to hit with spells by 1/2/3%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -270,7 +270,7 @@
     {
       "talent_id": "shaman_elemental_lightning_mastery",
       "name": "Lightning Mastery",
-      "description": "Increases the damage of your Lightning Bolt, Chain Lightning and Lava Burst by 2% per rank.",
+      "description": "Lightning Bolt, Chain Lightning and Lava Burst deal 2/4/6/8/10% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 5,
@@ -290,7 +290,7 @@
     {
       "talent_id": "shaman_elemental_booming_echoes",
       "name": "Booming Echoes",
-      "description": "Reduces the cooldown of your Flame Shock and Frost Shock by 1 turn and increases their damage by 10% per rank.",
+      "description": "Reduces the cooldown of Flame Shock by 1 turn. Reduces the cooldown of Frost Shock by 1/2 turns. Flame Shock deals 10/20% more damage. Frost Shock is 10/20% stronger.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 2,
@@ -329,7 +329,7 @@
     {
       "talent_id": "shaman_elemental_elemental_oath",
       "name": "Elemental Oath",
-      "description": "Raises the spell critical strike chance of everyone in your party by 3% per rank, in every fight.",
+      "description": "Increases the spell critical strike chance of everyone in your party by 3/6%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 2,
@@ -350,7 +350,7 @@
     {
       "talent_id": "shaman_elemental_storm_earth_and_fire",
       "name": "Storm, Earth and Fire",
-      "description": "Reduces the cooldown of your Chain Lightning by 1 turn and increases your Earthbind Totem's duration by 1 turn per rank.",
+      "description": "Reduces the cooldown of Chain Lightning by 1/2/2 turns. Earthbind Totem lasts 1/2/3 turns longer.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -397,7 +397,7 @@
     {
       "talent_id": "shaman_elemental_astral_shift",
       "name": "Astral Shift",
-      "description": "While badly wounded, reduces all damage you take by 10% per rank.",
+      "description": "You take 10/20/30% less damage while below 35% health.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -436,7 +436,7 @@
     {
       "talent_id": "shaman_elemental_shamanism",
       "name": "Shamanism",
-      "description": "Increases the damage of your Lightning Bolt, Chain Lightning and Lava Burst by 4% per rank.",
+      "description": "Lightning Bolt, Chain Lightning and Lava Burst deal 4/8/12/16/20% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 5,
@@ -456,7 +456,7 @@
     {
       "talent_id": "shaman_elemental_lava_flows",
       "name": "Lava Flows",
-      "description": "Increases the critical damage of your Lava Burst by 8% per rank.",
+      "description": "Critical strikes with Lava Burst deal 12/24/36% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -464,7 +464,7 @@
       "hex_x": 3,
       "hex_y": 4,
       "effects": {
-        "ability_shaman_lava_burst_crit_damage": 0.08
+        "ability_shaman_lava_burst_crit_damage": 0.12
       },
       "_source": "WotLK row 5, NEW to our tree: 'Increases the critical strike damage bonus of your Lava Burst spell by an additional 8%-24%, and when your Flame Shock is dispelled you gain haste.' The crit-damage half is built verbatim; there is no dispel trigger. ability_<id>_crit_damage is a FRACTION - and note the key's parse must try the LONGEST suffix first, or ability_X_crit_damage reads as ability 'X_crit' plus field 'damage'.",
       "connected_to": [

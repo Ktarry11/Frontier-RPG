@@ -16,7 +16,7 @@
     {
       "talent_id": "sun_cleric_piety_piety_15",
       "name": "Piety",
-      "description": "Increases critical strike chance and hit chance from Intellect by 2% per rank.",
+      "description": "You gain critical strike rating equal to 2/4/6/8/10% of your Intellect.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -32,7 +32,7 @@
     {
       "talent_id": "sun_cleric_piety_grace_l",
       "name": "Cleanser of Sins",
-      "description": "Increases Fire spell critical strike damage by 4% per rank.",
+      "description": "Your Fire critical strikes deal 4/8/12/16/20% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -48,7 +48,7 @@
     {
       "talent_id": "sun_cleric_piety_wrath_of_god",
       "name": "Wrath of God",
-      "description": "Increases the critical strike chance of Dawnsear and Sunflare by 1% per rank.",
+      "description": "Increases the critical strike chance of Dawnsear and Sunflare by 3/6/9/12/15%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -56,8 +56,8 @@
       "hex_x": -3,
       "hex_y": -4,
       "effects": {
-        "ability_sun_cleric_dawnsear_crit": 1,
-        "ability_sun_cleric_sunflare_crit": 1
+        "ability_sun_cleric_dawnsear_crit": 3,
+        "ability_sun_cleric_sunflare_crit": 3
       },
       "connected_to": [
         "sun_cleric_piety_grace_l"
@@ -141,7 +141,7 @@
           "name": "Sunburn",
           "effect_type": "dot",
           "duration": 3,
-          "potency": 25,
+          "potency": 34,
           "damage_school": "fire",
           "on_target": true
         }
@@ -168,7 +168,7 @@
     {
       "talent_id": "sun_cleric_piety_wrathful_sun",
       "name": "Wrathful Sun",
-      "description": "Increases Rapture damage by 3% per rank.",
+      "description": "Rapture deals 3/6/9/12/15% more damage.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 5,
@@ -186,7 +186,7 @@
     {
       "talent_id": "sun_cleric_piety_struck_by_the_sun",
       "name": "Struck by the Sun",
-      "description": "Increases your spell power by 2% of your Intellect per rank, and your Holy and Fire spell damage by 1% per rank.",
+      "description": "You gain spell power equal to 2/4/6/8/10% of your Intellect. Increases your Holy and Fire damage by 1/2/3/4/5%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -233,7 +233,7 @@
           "effect_type": "buff",
           "duration": 4,
           "stat_mods": {
-            "spell_power": 50
+            "spell_power": 60
           },
           "exclusive_group": "sun_phase",
           "on_target": false,
@@ -337,7 +337,7 @@
     {
       "talent_id": "sun_cleric_piety_photosynthetic",
       "name": "Photosynthetic",
-      "description": "Increases your spell haste by 3% per rank.",
+      "description": "Increases your haste by 3/6/9/12/15%.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 5,
@@ -355,7 +355,7 @@
     {
       "talent_id": "sun_cleric_piety_grace_r",
       "name": "Grace",
-      "description": "Increases Sunflare spell damage by 2% per rank.",
+      "description": "Sunflare deals 3/6/9/12/15% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -363,7 +363,7 @@
       "hex_x": 3,
       "hex_y": -6,
       "effects": {
-        "ability_sun_cleric_sunflare_damage": 0.02
+        "ability_sun_cleric_sunflare_damage": 0.03
       },
       "connected_to": [],
       "_source": "CoA handoff doc: 'Boosts Dawnsear/Sunflare spell damage bonus.'"
@@ -450,7 +450,7 @@
     {
       "talent_id": "sun_cleric_piety_radiant_fury",
       "name": "Radiant Fury",
-      "description": "Increases Radiant Flame damage by 5% per rank, and all of your damage over time by 1% per rank.",
+      "description": "Your damage over time effects deal 1/2/3/4/5% more damage. Radiant Flame deals 3/6/9/12/15% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 5,
@@ -562,7 +562,7 @@
     {
       "talent_id": "sun_cleric_piety_scalding_light",
       "name": "Scalding Light",
-      "description": "Increases the critical strike damage of your spells by 15% per rank.",
+      "description": "Your spell critical strikes deal 15/30% more damage.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 2,

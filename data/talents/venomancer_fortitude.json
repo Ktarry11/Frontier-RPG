@@ -16,7 +16,7 @@
     {
       "talent_id": "venomancer_fortitude_magic_shell",
       "name": "Magic Shell",
-      "description": "Increases all your primary attributes by 6% and your chance to hit by 3%.",
+      "description": "Increases all your stats by 2/4/6%. Increases your chance to hit by 1/2/3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -34,7 +34,7 @@
     {
       "talent_id": "venomancer_fortitude_enchanted_chitin",
       "name": "Enchanted Chitin",
-      "description": "Increases your armour by 9%.",
+      "description": "Increases your armor by 3/6/9%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -51,7 +51,7 @@
     {
       "talent_id": "venomancer_fortitude_reinforced_exoskeleton",
       "name": "Reinforced Exoskeleton",
-      "description": "Increases your maximum health by 6% and your dodge chance by 6%.",
+      "description": "Increases your maximum health by 2/4/6%. Increases your chance to dodge by 2/4/6%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -68,7 +68,7 @@
     {
       "talent_id": "venomancer_fortitude_hardened_carapace",
       "name": "Hardened Carapace",
-      "description": "Increases your armour by a further 8%.",
+      "description": "Increases your armor by 2/4/6/8%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 4,
@@ -165,7 +165,7 @@
     {
       "talent_id": "venomancer_fortitude_vile_fury",
       "name": "Vile Fury",
-      "description": "Reduces the Rage cost of Hivebreak and Carapace Crash by 21% and increases your chance to hit by 3%.",
+      "description": "Increases your chance to hit by 1/2/3%. Hivebreak and Carapace Crash cost 7/14/21% less.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -185,7 +185,7 @@
     {
       "talent_id": "venomancer_fortitude_resilient_shell",
       "name": "Resilient Shell",
-      "description": "Reduces the physical damage you take by 6%.",
+      "description": "Reduces the Physical damage you take by 2/4/6%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -238,7 +238,7 @@
     {
       "talent_id": "venomancer_fortitude_adrenal_carapace",
       "name": "Adrenal Carapace",
-      "description": "Increases the Rage that Exposed Flesh generates by 21%.",
+      "description": "Exposed Flesh generates 7/14/21% more Rage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -256,7 +256,7 @@
     {
       "talent_id": "venomancer_fortitude_cunning",
       "name": "Cunning",
-      "description": "Increases the critical strike chance of Chitin Rush by 12% and its critical strike damage by 9%.",
+      "description": "Increases the critical strike chance of Chitin Rush by 4/8/12%. Critical strikes with Chitin Rush deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -265,7 +265,7 @@
       "hex_y": -2,
       "effects": {
         "ability_venomancer_chitin_rush_crit": 4.0,
-        "ability_venomancer_chitin_rush_crit_damage": 0.03
+        "ability_venomancer_chitin_rush_crit_damage": 0.04
       },
       "connected_to": [
         "venomancer_fortitude_barbed_stinger"
@@ -275,7 +275,7 @@
     {
       "talent_id": "venomancer_fortitude_natural_weapons",
       "name": "Natural Weapons",
-      "description": "Increases the critical strike chance of your Beetle Form strikes by 6%.",
+      "description": "Increases the critical strike chance of Hivebreak, Carapace Crash and Chitin Rush by 2/4/6%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -330,7 +330,7 @@
     {
       "talent_id": "venomancer_fortitude_stubborn_exoskeleton",
       "name": "Stubborn Exoskeleton",
-      "description": "Reduces the duration of stuns against you by 15%.",
+      "description": "Stuns on you last 13/26/39% shorter.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -338,7 +338,7 @@
       "hex_x": -5,
       "hex_y": 0,
       "effects": {
-        "stun_duration_reduction_pct": 0.05
+        "stun_duration_reduction_pct": 0.13
       },
       "connected_to": [
         "venomancer_fortitude_adrenal_carapace"
@@ -348,7 +348,7 @@
     {
       "talent_id": "venomancer_fortitude_drown_in_poison",
       "name": "Drown In Poison",
-      "description": "Increases the damage of Venomtip Poison by 15% and of Expulsion by 12%.",
+      "description": "Venomtip Poison deals 5/10/15% more damage. Expulsion deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -422,7 +422,7 @@
           "name": "Beetle Slime",
           "effect_type": "dot",
           "duration": 2,
-          "potency": 30,
+          "potency": 45,
           "damage_school": "nature",
           "on_target": true
         }
@@ -432,7 +432,7 @@
     {
       "talent_id": "venomancer_fortitude_unbreakable",
       "name": "Unbreakable",
-      "description": "While below 35% health, reduces the damage you take by 6%.",
+      "description": "You take 2/4/6% less damage while below 35% health.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -451,7 +451,7 @@
     {
       "talent_id": "venomancer_fortitude_beetle_endurance",
       "name": "Beetle Endurance",
-      "description": "Increases your maximum health by 6%.",
+      "description": "Increases your maximum health by 2/4/6%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -469,7 +469,7 @@
     {
       "talent_id": "venomancer_fortitude_charmed_plating",
       "name": "Charmed Plating",
-      "description": "Reduces all damage you take by 3% and your chance to be hit by spells by 3%.",
+      "description": "Reduces all damage you take by 1/2/3%. Reduces the magic damage you take by 1/2/3%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -488,7 +488,7 @@
     {
       "talent_id": "venomancer_fortitude_chitinous_surge",
       "name": "Chitinous Surge",
-      "description": "Reduces the cooldown of Chitin Rush by 24% and increases its damage by 9%.",
+      "description": "Reduces the cooldown of Chitin Rush by 0/0/1 turns. Chitin Rush deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -497,7 +497,7 @@
       "hex_y": 2,
       "effects": {
         "ability_venomancer_chitin_rush_cooldown_pct": 0.08,
-        "ability_venomancer_chitin_rush_damage": 0.03
+        "ability_venomancer_chitin_rush_damage": 0.04
       },
       "connected_to": [
         "venomancer_fortitude_slimy"
@@ -507,7 +507,7 @@
     {
       "talent_id": "venomancer_fortitude_unyielding_will",
       "name": "Unyielding Will",
-      "description": "You keep 9% of your threat on death.",
+      "description": "You keep 3/6/9% of your threat when you die.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -685,7 +685,7 @@
     {
       "talent_id": "venomancer_fortitude_regenerative_properties",
       "name": "Regenerative Properties",
-      "description": "Reduces the damage you take by 2% per point.",
+      "description": "Reduces all damage you take by 2/4/6%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -703,7 +703,7 @@
     {
       "talent_id": "venomancer_fortitude_empowered_sting",
       "name": "Empowered Sting",
-      "description": "Increases your physical critical strike chance by 1% per point.",
+      "description": "Increases your physical critical strike chance by 1/2/3%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,

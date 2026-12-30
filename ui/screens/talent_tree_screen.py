@@ -2,11 +2,24 @@
 TalentScreen - display and interact with talent trees.
 Shows hex grid, tier requirements, spendable points, and tooltips.
 """
+import re
+
 import pygame
 from enum import Enum
 from math import sqrt, cos, sin, pi
 from ui import kit
 from ui import backdrops as _bd
+
+#: every link in a talent's words is this one color (Kyle, 30 Dec 2026: "One uniform colour though")
+LINK = (122, 196, 255)
+#: marks round a link while its line is being wrapped, and between its words
+OPEN, CLOSE, GLUE = "\x02", "\x03", "\x1f"
+#: how long somebody has to look at a talent before its box waits for the mouse, and how long it waits, in seconds
+SETTLES, HOLD = 0.25, 0.7
+
+
+def _bare(text):
+    return text.replace(OPEN, "").replace(CLOSE, "").replace(GLUE, " ")
 
 
 
@@ -49,6 +62,8 @@ class TalentTreeScreen:
         # never passed in, so the ESC handler always found None and did
         # nothing - there was literally no way out of this screen.
         self.state_manager = state_manager
+        self.tip_node, self.tip_box, self.tip_links = None, None, []      # the box that's up, and where its links are
+        self.dwelt, self.hold = 0.0, 0.0
         # Themed fonts, not pygame's default - this screen builds its own
         # rather than using Renderer, so it would otherwise have been the one
         # screen the font swap missed. Sizes use the theme's width-matched
@@ -304,6 +319,8 @@ class TalentTreeScreen:
         
         # Find which hex was clicked (pixel-accurate, see _node_at_pixel)
         clicked_node = self._node_at_pixel(tree, mouse_x, mouse_y)
+        if clicked_node is not None and self.tip_node is not None and self.hovered_node is self.tip_node is not clicked_node and self.tip_box.collidepoint(mouse_x, mouse_y):
+            return                                          # it's under the box that's up, where nobody can see it
         
         if not clicked_node:
             self.selected_node = None
@@ -345,6 +362,8 @@ class TalentTreeScreen:
             return
 
         clicked_node = self._node_at_pixel(tree, mouse_x, mouse_y)
+        if clicked_node is not None and self.tip_node is not None and self.hovered_node is self.tip_node is not clicked_node and self.tip_box.collidepoint(mouse_x, mouse_y):
+            return                                          # it's under the box that's up, where nobody can see it
 
         if clicked_node and clicked_node.points_spent > 0:
             clicked_node.refund_point()
@@ -433,8 +452,31 @@ class TalentTreeScreen:
             self.hovered_node = None
             return
         mouse_x, mouse_y = pygame.mouse.get_pos()
-        self.hovered_node = self._node_at_pixel(tree, mouse_x, mouse_y)
-    
+        self.hovered_node = self._held(self._node_at_pixel(tree, mouse_x, mouse_y), (mouse_x, mouse_y), dt)
+
+    def _held(self, node, mouse, dt):
+        """The talent whose box is up. The box stays while the mouse goes over to a link in it, for HOLD seconds or for as long as it's on one, and
+        then a talent underneath gets its turn. Only for a talent that somebody stopped at, so sweeping across the tree still flips from one to the next."""
+        shown = self.hovered_node
+        if node is shown and node is not None:
+            self.hold = HOLD if self.dwelt >= SETTLES else 0.0
+            self.dwelt += dt
+            return node
+        if shown is not None and shown is self.tip_node and self.tip_box is not None and self.tip_links:
+            sx, sy = self._hex_to_screen(shown.hex_x, shown.hex_y)
+            half = self._node_half()
+            way = self.tip_box.union(pygame.Rect(sx - half, sy - half, 2 * half, 2 * half))
+            if any(r.inflate(6, 4).collidepoint(mouse) for r, _ in self.tip_links):
+                self.hold = HOLD
+                return shown
+            if way.collidepoint(mouse) and self.hold > 0:
+                self.hold -= dt
+                return shown
+            if self.tip_box.collidepoint(mouse) and node is None:
+                return shown
+        self.dwelt = 0.0
+        return node
+
     def render(self, surface):
         """Draw the talent tree screen."""
         tree = self.get_current_tree()
@@ -587,7 +629,7 @@ class TalentTreeScreen:
             self._draw_tooltip(surface, tooltip_node, tree)
         
         # Draw footer
-        footer = "Left-click a talent to put a point in it. Right-click takes one back."
+        footer = "Left-click adds a point, right-click takes one back. Point at a blue name to see it."
         footer_text = self.font_small.render(footer, True, (150, 150, 150))
         surface.blit(footer_text, (self.screen_width - 24 - footer_text.get_width(), 88))
     
@@ -598,11 +640,11 @@ class TalentTreeScreen:
         so it cannot use Renderer.wrap_text - measuring with a font you are not
         drawing with is how tooltips end up running off their boxes.
         """
-        words = (text or "").split()
+        words = [w for w in (text or "").split(" ") if w]          # a skill's name is held together with GLUE, so it's never cut in two
         lines, cur = [], ""
         for w in words:
-            trial = f"{cur} {w}".strip()
-            if self.font_small.size(trial)[0] <= max_width:
+            trial = f"{cur} {w}".strip(" ")
+            if self.font_small.size(_bare(trial))[0] <= max_width:
                 cur = trial
             else:
                 if cur:
@@ -612,9 +654,37 @@ class TalentTreeScreen:
             lines.append(cur)
         return lines or [""]
 
-    def _row_of(self, line, ink, node):
-        """A line of the description. In 5/10/15% the rank you have is gold, and what you'd get next is as bright as the rest."""
+    def _glued(self, line, but=()):
+        """The line with every link in it (combat/talent_links.py) held together, so that a wrap can't split one."""
+        from combat.talent_links import find
+        for a, b, name in reversed(find(line, self.character, but)):
+            line = line[:a] + OPEN + name.replace(" ", GLUE) + CLOSE + line[b:]
+        return line
+
+    def _row_of(self, line, ink, node, links=None):
+        """A line of the description. In 5/10/15% the rank you have is gold, and what you'd get next is as bright as the rest. A skill or an effect that
+        it names is a link (30 Dec 2026): LINK, underlined, and its place in the row goes in `links`."""
         from combat.talent_text import SLASHED
+        out_bits = []
+        for part in re.split(f"({OPEN}[^{CLOSE}]+{CLOSE})", line):
+            if part.startswith(OPEN):
+                out_bits.append((_bare(part), True))
+            elif part:
+                out_bits.append((part, False))
+        if any(l for _, l in out_bits):
+            drawn, x = [], 0
+            for text, linked in out_bits:
+                pic = self.font_small.render(text, True, LINK) if linked else self._row_of(text, ink, node)
+                if linked:
+                    pygame.draw.line(pic, LINK, (0, pic.get_height() - 2), (pic.get_width(), pic.get_height() - 2))
+                    if links is not None:
+                        links.append((pygame.Rect(x, 0, pic.get_width(), pic.get_height()), text))
+                drawn.append((pic, x))
+                x += pic.get_width()
+            out = pygame.Surface((x, max(p.get_height() for p, _ in drawn)), pygame.SRCALPHA)
+            for pic, at in drawn:
+                out.blit(pic, (at, 0))
+            return out
         bits, at = [], 0
         for m in SLASHED.finditer(line):
             steps = m[0].rstrip("%").split("/")
@@ -661,14 +731,20 @@ class TalentTreeScreen:
             # The authored line on these nodes was a mood ("a wound that will not close") or a stale copy of the skill's own text.
             tooltip_lines.append(f"Teaches {taught.name}:")
             for line in taught.get_tooltip_lines(self.character)[1:]:
-                tooltip_lines.extend(self._wrap(line, TOOLTIP_BODY_W))
+                tooltip_lines.extend(self._wrap(self._glued(line, (taught.name,)), TOOLTIP_BODY_W))
+            from combat.talent_text import besides
+            more = besides(node, self.character)
+            if more:
+                tooltip_lines.append("The talent also does this:")
+                for line in more:
+                    tooltip_lines.extend(self._wrap(self._glued(line), TOOLTIP_BODY_W))
         else:
             # said once, with every rank's number in it (combat/talent_text.py; Kyle, 24 Dec 2026, on Blood Craze giving its chance
             # four times: "How can we deal with this redundancy")
             from combat.talent_text import affects, lines as talent_says
             for line in [*talent_says(node, self.character), affects(node, self.character)]:
                 if line:
-                    tooltip_lines.extend(self._wrap(line, TOOLTIP_BODY_W))
+                    tooltip_lines.extend(self._wrap(self._glued(line), TOOLTIP_BODY_W))
         required, current = tree.tier_requirements.get(node.tier, 0), tree.total_points_spent()
         locked = current < required
         if locked:
@@ -679,7 +755,8 @@ class TalentTreeScreen:
         title = self.renderer.bold(16)
         texts = [title.render(tooltip_lines[0], True, kit.GILT)]
         rows = tooltip_lines[1:]
-        texts += [self._row_of(line, kit.WARN if locked and n == len(rows) - 1 else kit.CREAM_DIM if n == 0 else kit.CREAM, node)
+        found = [[] for _ in rows]
+        texts += [self._row_of(line, kit.WARN if locked and n == len(rows) - 1 else kit.CREAM_DIM if n == 0 else kit.CREAM, node, found[n])
                   for n, line in enumerate(rows)]
         box = pygame.Rect(0, 0, max(t.get_width() for t in texts) + 26, sum(t.get_height() for t in texts) + 22)
         x, y = self._hex_to_screen(node.hex_x, node.hex_y)
@@ -690,6 +767,32 @@ class TalentTreeScreen:
         box.clamp_ip(pygame.Rect(12, 12, self.screen_width - 24, self.screen_height - 24))
         kit.tip(self.renderer, surface, box)
         y = box.y + 10
-        for text_surface in texts:
+        self.tip_node, self.tip_box, self.tip_links = node, box, []
+        for n, text_surface in enumerate(texts):
             surface.blit(text_surface, (box.x + 13, y))
+            if n:
+                self.tip_links += [(r.move(box.x + 13, y), name) for r, name in found[n - 1]]
             y += text_surface.get_height()
+        name = next((name for r, name in self.tip_links if r.inflate(4, 2).collidepoint(pygame.mouse.get_pos())), None)
+        if name:
+            self._draw_card(surface, name, box)
+
+    def _draw_card(self, surface, name, beside):
+        """The card of the skill or effect under the mouse, next to the talent's own box."""
+        from combat.talent_links import card
+        said = card(name, self.character)
+        texts = [self.renderer.bold(16).render(said[0], True, LINK)]
+        for line in said[1:]:
+            texts += [self.font_small.render(row, True, kit.CREAM) for row in self._wrap(line, 340)]
+        box = pygame.Rect(0, 0, max(t.get_width() for t in texts) + 26, sum(t.get_height() for t in texts) + 22)
+        box.topleft = (beside.right + 8, beside.y)
+        if box.right > self.screen_width - 12:
+            box.right = beside.x - 8
+        if box.x < 12:                                      # no room on either side: under it, or over it
+            box.topleft = (beside.x, beside.bottom + 8 if beside.bottom + 8 + box.h < self.screen_height - 12 else beside.y - box.h - 8)
+        box.clamp_ip(pygame.Rect(12, 12, self.screen_width - 24, self.screen_height - 24))
+        kit.tip(self.renderer, surface, box)
+        y = box.y + 10
+        for t in texts:
+            surface.blit(t, (box.x + 13, y))
+            y += t.get_height()

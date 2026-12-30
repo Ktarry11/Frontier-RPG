@@ -16,7 +16,7 @@
     {
       "talent_id": "tinker_invention_scientific_nature",
       "name": "Scientific Nature",
-      "description": "Increases your healing power by 12% of your Intellect and your spell critical strike chance by 15% of your Intellect.",
+      "description": "You gain Healing Power equal to 4/8/12% of your Intellect. You gain spell critical strike rating equal to 5/10/15% of your Intellect.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -33,7 +33,7 @@
     {
       "talent_id": "tinker_invention_over_repaired",
       "name": "Over-Repaired",
-      "description": "Increases the healing done by Repair Shot by 15% per rank.",
+      "description": "Repair Shot heals for 5/10/15% more.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -49,7 +49,7 @@
     {
       "talent_id": "tinker_invention_field_medic",
       "name": "Field Medic",
-      "description": "Increases your spell critical strike chance by 6%.",
+      "description": "Increases your spell critical strike chance by 2/4/6%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -65,7 +65,7 @@
     {
       "talent_id": "tinker_invention_technician",
       "name": "Technician",
-      "description": "Increases the critical strike damage of your spells by 20% per rank.",
+      "description": "Your spell critical strikes deal 20/40/60/80/100% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -162,7 +162,7 @@
     {
       "talent_id": "tinker_invention_triage_protocol",
       "name": "Triage Protocol",
-      "description": "Your healing is 9% stronger on allies below 35% health.",
+      "description": "You heal allies below 35% health for 3/6/9% more.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -216,7 +216,7 @@
     {
       "talent_id": "tinker_invention_fine_tuning",
       "name": "Fine Tuning",
-      "description": "Increases your spell critical strike chance by 3%.",
+      "description": "Increases your spell critical strike chance by 1/2/3%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -234,7 +234,7 @@
     {
       "talent_id": "tinker_invention_macro_designer",
       "name": "Macro Designer",
-      "description": "Increases the duration of Med Pack by 1 turn.",
+      "description": "Med Pack lasts 1 turn longer.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 1,
@@ -345,7 +345,7 @@
     {
       "talent_id": "tinker_invention_stim_shots",
       "name": "Stim Shots",
-      "description": "Increases the healing done by Repair Shot and Emergency Heal by 6%.",
+      "description": "Repair Shot and Emergency Heal heal for 4/8/12% more.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -353,8 +353,8 @@
       "hex_x": 3,
       "hex_y": 0,
       "effects": {
-        "ability_tinker_repair_shot_healing": 0.02,
-        "ability_tinker_emergency_heal_healing": 0.02
+        "ability_tinker_repair_shot_healing": 0.04,
+        "ability_tinker_emergency_heal_healing": 0.04
       },
       "connected_to": [
         "tinker_invention_fine_tuning"
@@ -400,7 +400,7 @@
     {
       "talent_id": "tinker_invention_trust_the_science",
       "name": "Trust the Science!",
-      "description": "Reduces the cooldown of Zap! by 12%.",
+      "description": "Zap! heals for 4/8/12% more.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -418,7 +418,7 @@
     {
       "talent_id": "tinker_invention_resourceful_tech",
       "name": "Resourceful Tech",
-      "description": "Increases the critical strike chance of Zap! by 21%.",
+      "description": "Increases the critical strike chance of Zap! by 7/14/21%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -459,7 +459,7 @@
           "name": "Rejuvenating Gas",
           "effect_type": "hot",
           "duration": 3,
-          "potency": 24,
+          "potency": 34,
           "on_target": true
         }
       },
@@ -516,7 +516,7 @@
     {
       "talent_id": "tinker_invention_emergency_circumvented",
       "name": "Emergency Circumvented",
-      "description": "Increases the critical strike chance of Emergency Heal by 9%.",
+      "description": "Increases the critical strike chance of Emergency Heal by 4/8/12%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -524,7 +524,7 @@
       "hex_x": -1,
       "hex_y": 4,
       "effects": {
-        "ability_tinker_emergency_heal_crit": 3.0
+        "ability_tinker_emergency_heal_crit": 4
       },
       "connected_to": [
         "tinker_invention_trust_the_science"
@@ -559,7 +559,7 @@
     {
       "talent_id": "tinker_invention_surge_protector",
       "name": "Surge Protector",
-      "description": "While above 65% mana, your healing is 3% stronger.",
+      "description": "You heal for 1/2/3% more while above 65% Mana.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -640,7 +640,7 @@
     {
       "talent_id": "tinker_invention_silent_servos",
       "name": "Silent Servos",
-      "description": "Reduces the threat your healing generates by 10% per rank.",
+      "description": "Your healing causes 10/20/30% less threat.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,

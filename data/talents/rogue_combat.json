@@ -15,7 +15,7 @@
     {
       "talent_id": "rogue_combat_improved_gouge",
       "name": "Improved Gouge",
-      "description": "Increases the duration of your Gouge by 1 turn per rank.",
+      "description": "Gouge lasts 1/2/3 turns longer.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -31,7 +31,7 @@
     {
       "talent_id": "rogue_combat_improved_sinister_strike",
       "name": "Improved Sinister Strike",
-      "description": "Reduces the Energy cost of your Sinister Strike by 3 per rank.",
+      "description": "Sinister Strike costs 3/6 less Energy.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 2,
@@ -47,7 +47,7 @@
     {
       "talent_id": "rogue_combat_dual_wield_specialization",
       "name": "Dual Wield Specialization",
-      "description": "Increases the damage of your off-hand weapon by 10% per rank.",
+      "description": "Your off-hand weapon deals 10/20/30/40/50% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -66,7 +66,7 @@
     {
       "talent_id": "rogue_combat_improved_slice_and_dice",
       "name": "Improved Slice and Dice",
-      "description": "Increases the duration of your Slice and Dice by 1 turn per rank.",
+      "description": "Slice and Dice lasts 1/2 turns longer.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -84,7 +84,7 @@
     {
       "talent_id": "rogue_combat_endurance",
       "name": "Endurance",
-      "description": "Reduces the cooldown of your Sprint and Evasion by 1 turn per rank and increases your Stamina by 2% per rank.",
+      "description": "Increases your Stamina by 2/4%. Reduces the cooldown of Sprint and Evasion by 1/2 turns.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -104,7 +104,7 @@
     {
       "talent_id": "rogue_combat_deflection",
       "name": "Deflection",
-      "description": "Increases your parry chance by 2% per rank.",
+      "description": "Increases your chance to parry by 2/4/6%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -143,7 +143,7 @@
     {
       "talent_id": "rogue_combat_close_quarters_combat",
       "name": "Close Quarters Combat",
-      "description": "Increases your critical strike chance by 1% per rank.",
+      "description": "Increases your physical critical strike chance by 1/2/3/4/5%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -161,7 +161,7 @@
     {
       "talent_id": "rogue_combat_precision",
       "name": "Precision",
-      "description": "Increases your chance to hit by 1% per rank.",
+      "description": "Increases your chance to hit by 1/2/3/4/5%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -179,7 +179,7 @@
     {
       "talent_id": "rogue_combat_improved_kick",
       "name": "Improved Kick",
-      "description": "Your Kick deals 15% more damage per rank.",
+      "description": "Kick is 15/30% stronger.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -197,7 +197,7 @@
     {
       "talent_id": "rogue_combat_mace_specialization",
       "name": "Mace Specialization",
-      "description": "Your attacks ignore 3% of your target's armor per rank.",
+      "description": "Your attacks ignore 3/6/9/12/15% of an enemy's armor.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 5,
@@ -215,7 +215,7 @@
     {
       "talent_id": "rogue_combat_improved_sprint",
       "name": "Improved Sprint",
-      "description": "Reduces the cooldown of your Sprint by 1 turn per rank.",
+      "description": "Reduces the cooldown of Sprint by 1/2 turns.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -251,7 +251,7 @@
     {
       "talent_id": "rogue_combat_lightning_reflexes",
       "name": "Lightning Reflexes",
-      "description": "Increases your dodge by 2% per rank and your haste by 3% per rank.",
+      "description": "Increases your chance to dodge by 2/4/6%. Increases your haste by 3/6/9%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -292,7 +292,7 @@
     {
       "talent_id": "rogue_combat_aggression",
       "name": "Aggression",
-      "description": "Increases the damage of your Sinister Strike, Backstab and Eviscerate by 3% per rank.",
+      "description": "Sinister Strike, Backstab and Eviscerate deal 3/6/9/12/15% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 5,
@@ -312,7 +312,7 @@
     {
       "talent_id": "rogue_combat_weapon_expertise",
       "name": "Weapon Expertise",
-      "description": "Increases your expertise by 5 per rank.",
+      "description": "Increases your expertise by 5/10.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 2,
@@ -388,7 +388,7 @@
     {
       "talent_id": "rogue_combat_throwing_specialization",
       "name": "Throwing Specialization",
-      "description": "Increases the damage of your Shiv by 10% per rank.",
+      "description": "Shiv deals 10/20% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 2,
@@ -424,7 +424,7 @@
     {
       "talent_id": "rogue_combat_nerves_of_steel",
       "name": "Nerves of Steel",
-      "description": "Reduces all damage you take by 1% per rank.",
+      "description": "Reduces all damage you take by 1/2%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 2,
@@ -489,7 +489,7 @@
     {
       "talent_id": "rogue_combat_surprise_attacks",
       "name": "Suprise Attacks",
-      "description": "Increases the damage of your Sinister Strike, Backstab, Shiv and Gouge by 10%.",
+      "description": "Sinister Strike, Backstab and Shiv deal 10% more damage. Gouge lasts 1 turn longer.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 1,
@@ -513,7 +513,7 @@
     {
       "talent_id": "rogue_combat_prey_on_the_weak",
       "name": "Prey on the Weak",
-      "description": "Increases your damage by 3% per rank against targets below 35% health.",
+      "description": "You deal 3/6/9/12/15% more damage to enemies below 35% health.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 5,
@@ -531,7 +531,7 @@
     {
       "talent_id": "rogue_combat_savage_combat",
       "name": "Savage Combat",
-      "description": "Increases your attack power by 2% per rank.",
+      "description": "Increases your Attack Power by 2/4%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 2,

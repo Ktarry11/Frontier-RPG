@@ -15,7 +15,7 @@
     {
       "talent_id": "shaman_enhancement_enhancing_totems",
       "name": "Enhancing Totems",
-      "description": "Increases the effect of your Strength of Earth Totem by 5% per rank.",
+      "description": "Strength of Earth Totem is 5/10/15% stronger.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -31,7 +31,7 @@
     {
       "talent_id": "shaman_enhancement_ancestral_knowledge",
       "name": "Ancestral Knowledge",
-      "description": "Increases your Intellect by 2% per rank.",
+      "description": "Increases your Intellect by 2/4/6/8/10%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -75,7 +75,7 @@
     {
       "talent_id": "shaman_enhancement_guardian_totems",
       "name": "Guardian Totems",
-      "description": "Increases the armor your Stoneskin Totem grants by 10% per rank and reduces the cooldown of your Grounding Totem by 1 turn per rank.",
+      "description": "Stoneskin Totem is 10/20% stronger. Reduces the cooldown of Grounding Totem by 1/2 turns.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -94,7 +94,7 @@
     {
       "talent_id": "shaman_enhancement_elemental_weapons",
       "name": "Elemental Weapons",
-      "description": "Increases the effect of your weapon imbues by 13% per rank: Flametongue's fire and Spell Power, Windfury's and Frostbrand's strikes, Rockbiter and Earthliving.",
+      "description": "Your weapon imbues are 13/26/39% stronger.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -115,7 +115,7 @@
     {
       "talent_id": "shaman_enhancement_thundering_strikes",
       "name": "Thundering Strikes",
-      "description": "Increases your critical strike chance with attacks and spells by 1% per rank.",
+      "description": "Increases your critical strike chance with attacks and spells by 1/2/3/4/5%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -137,7 +137,7 @@
     {
       "talent_id": "shaman_enhancement_shamanistic_focus",
       "name": "Shamanistic Focus",
-      "description": "Reduces the cost of your Shock spells by 45%.",
+      "description": "Earth Shock, Flame Shock and Frost Shock cost 45% less.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 1,
@@ -157,7 +157,7 @@
     {
       "talent_id": "shaman_enhancement_anticipation",
       "name": "Anticipation",
-      "description": "Increases your dodge chance by 1% per rank.",
+      "description": "Increases your chance to dodge by 1/2/3%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -175,7 +175,7 @@
     {
       "talent_id": "shaman_enhancement_improved_windfury_totem",
       "name": "Improved Windfury Totem",
-      "description": "Your Windfury Totem lasts 1 turn longer per rank.",
+      "description": "Windfury Totem lasts 1/2 turns longer.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -224,7 +224,7 @@
     {
       "talent_id": "shaman_enhancement_spirit_weapons",
       "name": "Spirit Weapons",
-      "description": "Grants a chance to parry and reduces your threat by 30%.",
+      "description": "Increases your chance to parry by 5%. You cause 30% less threat.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 1,
@@ -243,7 +243,7 @@
     {
       "talent_id": "shaman_enhancement_toughness",
       "name": "Toughness",
-      "description": "Increases your Stamina by 2% per rank.",
+      "description": "Increases your Stamina by 2/4/6/8/10%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 5,
@@ -261,7 +261,7 @@
     {
       "talent_id": "shaman_enhancement_mental_dexterity",
       "name": "Mental Dexterity",
-      "description": "Increases your attack power by 33% of your Intellect per rank.",
+      "description": "You gain Attack Power equal to 33/66/99% of your Intellect.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -279,7 +279,7 @@
     {
       "talent_id": "shaman_enhancement_unleashed_rage",
       "name": "Unleashed Rage",
-      "description": "Increases your expertise by 3 per rank and your attack power by 3% per rank.",
+      "description": "Increases your expertise by 3/6/9. Increases your Attack Power by 3/6/9%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -298,7 +298,7 @@
     {
       "talent_id": "shaman_enhancement_weapon_mastery",
       "name": "Weapon Mastery",
-      "description": "Increases your physical damage by 2% per rank.",
+      "description": "Increases your Physical damage by 2/4/6%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -316,7 +316,7 @@
     {
       "talent_id": "shaman_enhancement_frozen_power",
       "name": "Frozen Power",
-      "description": "Increases the damage of your Lightning Bolt, Chain Lightning and Shock spells by 5% per rank.",
+      "description": "Lightning Bolt, Chain Lightning and Earth Shock deal 5/10% more damage. Frost Shock is 5/10% stronger.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 2,
@@ -353,7 +353,7 @@
         "trigger": "on_weapon_swing",
         "chance": 6,
         "icd": 0,
-        "damage_flat": 45,
+        "damage_flat": 90,
         "school": "nature"
       }
     },
@@ -379,7 +379,7 @@
     {
       "talent_id": "shaman_enhancement_improved_stormstrike",
       "name": "Improved Stormstrike",
-      "description": "Your Stormstrike restores 4% of your maximum mana and strikes 15% harder per rank.",
+      "description": "Your Stormstrike deals 15% more damage per rank.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 2,
@@ -410,7 +410,7 @@
     {
       "talent_id": "shaman_enhancement_mental_quickness",
       "name": "Mental Quickness",
-      "description": "Reduces the cost of your abilities by 2% per rank and increases your spell power by 10% of your attack power per rank.",
+      "description": "Your skills cost 2/4/6% less. You gain spell power equal to 10/20/30% of your Attack Power.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -496,7 +496,7 @@
     {
       "talent_id": "shaman_tank_toughness",
       "name": "Stoneblood",
-      "description": "Increases your maximum Health by 2% per rank.",
+      "description": "Increases your maximum health by 2/4/6/8/10%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -514,7 +514,7 @@
     {
       "talent_id": "shaman_tank_guardian_totems",
       "name": "Stoneskin Mastery",
-      "description": "Increases the potency of your Stoneskin Totem by 10% per rank and reduces the cooldown of Grounding Totem by 1 turn per rank.",
+      "description": "Stoneskin Totem is 10/20% stronger. Reduces the cooldown of Grounding Totem by 1/2 turns.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -533,7 +533,7 @@
     {
       "talent_id": "shaman_tank_earthen_attunement",
       "name": "Earthen Attunement",
-      "description": "While Earthen Guardian is active, you take 2% less physical and 3% less Magic damage per rank, and shred 19 Attack Power from your target per rank.",
+      "description": "While Earthen Guardian is active, you take 2% less Physical damage per rank and 3% less magic damage per rank, and your hits lower the target's Attack Power by 19 per rank.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -584,7 +584,7 @@
     {
       "talent_id": "shaman_tank_shield_specialization",
       "name": "Shieldwarden",
-      "description": "Increases the Armor your shield provides by 10% and reduces the chance you are critically struck by 2%.",
+      "description": "Your shield gives you 10/20/30% more armor. Reduces the chance that enemies strike you critically by 2/4/6%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -603,7 +603,7 @@
     {
       "talent_id": "shaman_tank_spirit_guard",
       "name": "Spirit Guard",
-      "description": "Converts 33% of your Agility into Block value and reduces the Block value enemies gain against you by 5%.",
+      "description": "You gain block value equal to 33% of your Agility per rank. Your blocks stop another 5% of the damage per rank.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,

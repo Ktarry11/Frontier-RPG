@@ -151,7 +151,7 @@
     {
       "talent_id": "legionnaire_ravager_all_the_way_through",
       "name": "All the Way Through",
-      "description": "Your follow-through carries 8% more of the swing per rank.",
+      "description": "During Follow-Through, your swings deal another 8% of their damage per rank to the second enemy.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -169,7 +169,7 @@
     {
       "talent_id": "legionnaire_ravager_something_left",
       "name": "Something Left",
-      "description": "Your finishers leave you 8 Force per rank.",
+      "description": "After a finisher, you keep 8 Force per rank.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -187,7 +187,7 @@
     {
       "talent_id": "legionnaire_ravager_thought_so",
       "name": "Thought So",
-      "description": "What Counterstroke hits back with is 10% stronger per rank.",
+      "description": "The damage that Counterstroke deals back is increased by 10% per rank.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -241,7 +241,7 @@
     {
       "talent_id": "legionnaire_ravager_cant_be_cooled",
       "name": "Can't Be Cooled",
-      "description": "You no longer lose Force above 75.",
+      "description": "You no longer lose Force at the start of your turn while above 75.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 1,
@@ -259,7 +259,7 @@
     {
       "talent_id": "legionnaire_ravager_knows_when",
       "name": "Knows When",
-      "description": "Executioner's Fall hits harder on enemies 5% healthier per rank, up to 30% health.",
+      "description": "Executioner's Fall deals its extra damage to enemies below 25% health at one rank, and below 30% at two. Without this it's 20%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 2,
@@ -457,7 +457,7 @@
     {
       "talent_id": "legionnaire_ravager_keeps_on_going",
       "name": "Keeps On Going",
-      "description": "Your follow-through lasts 1 turn longer.",
+      "description": "Follow-Through lasts 1 turn longer.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -475,7 +475,7 @@
     {
       "talent_id": "legionnaire_ravager_and_the_next_one",
       "name": "And the Next One",
-      "description": "When a finisher kills its target, you get the Force you spent on it back.",
+      "description": "When a finisher kills its target, you get back all the Force you spent on it.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,

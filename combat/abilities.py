@@ -2122,12 +2122,12 @@ class Ability:
             from combat.status_effects import proc_power
             return proc_power(caster, proc, heal=heal) if caster is not None else 0
 
-        def names(ids):
+        def names(ids, word="and"):
             from combat.abilities import get_class_abilities
             book = get_class_abilities(getattr(caster, "char_class", "")).abilities if caster is not None else {}
-            out = [book[i].name if i in book else str(i).split("_", 1)[-1].replace("_", " ").title() for i in ids]
+            out = [book[i].name if i in book else str(i).split("_", 1)[-1].replace("_", " ").title().replace(" Of ", " of ").replace(" The ", " the ") for i in ids]
             out = list(dict.fromkeys(out))
-            return out[0] if len(out) == 1 else ", ".join(out[:-1]) + " and " + out[-1]
+            return out[0] if len(out) == 1 else ", ".join(out[:-1]) + f" {word} " + out[-1]
         try:
             from combat.world_curve import world_scale
             ws = world_scale(getattr(caster, "level", 1) if caster is not None else 1)
@@ -2136,9 +2136,16 @@ class Ability:
         chance = proc.get("chance", 100)
         when = self._PROC_WHEN.get(proc.get("trigger"), "when it triggers")
         only = proc.get("ability_filter")
-        if only and len(only) <= 4 and proc.get("trigger") in ("on_cast", "on_damage_cast", "on_heal_cast", "on_crit", "on_damage_or_heal_cast"):
+        if only and len(only) <= 8 and proc.get("trigger") in ("on_cast", "on_damage_cast", "on_heal_cast", "on_crit", "on_damage_or_heal_cast"):
             when = {"on_crit": "on a critical strike with ", "on_damage_cast": "when you deal damage with ",
-                    "on_heal_cast": "when you heal with "}.get(proc["trigger"], "when you cast ") + names(only)
+                    "on_heal_cast": "when you heal with "}.get(proc["trigger"], "when you cast ") + names(only, "or")
+        if proc.get("crit_only"):
+            when = when.replace("when you heal", "when you critically heal").replace("when you deal damage", "when you strike critically")
+        form = proc.get("require_form")
+        if form:
+            when += " in " + " or ".join(dict.fromkeys(str(f).replace("dire_bear", "bear").replace("_", " ").title() + " Form" for f in (form if isinstance(form, list) else [form])))
+        if proc.get("require_mechsuit"):
+            when += " in your Mechsuit"
         head = (f"{int(chance)}% chance {when}" if chance < 100 else when[0].upper() + when[1:])
         if proc.get("crit_chance_mult"):
             head += f" (x{proc['crit_chance_mult']:g} on a crit)"
@@ -2151,10 +2158,11 @@ class Ability:
         if proc.get("bonus_pct"):
             bits.append(f"adds {int(round(proc['bonus_pct'] * 100))}% of the hit as extra damage")
         if proc.get("extra_attack"):
-            bits.append("grants an extra attack")
+            bits.append("you strike an extra time")
         gr = proc.get("grant_resource")
         if isinstance(gr, dict) and gr.get("amount"):
-            bits.append(f"restores {gr['amount']} {str(gr.get('resource', '')).replace('_', ' ').title()}")
+            what = str(gr.get("resource", "")).replace("_", " ").title()
+            bits.append(f"restores {gr['amount']} {what[:-1] if gr['amount'] == 1 and what in ('Runes', 'Souls') else what}")
         if isinstance(gr, dict) and gr.get("pct_max"):
             bits.append(f"restores {round(gr['pct_max'] * 100, 1):g}% of your maximum {str(gr.get('resource', '')).replace('_', ' ').title()}")
         if proc.get("smart_heal_pct"):
@@ -2178,20 +2186,21 @@ class Ability:
         if proc.get("leech_pct"):
             lp = proc["leech_pct"]
             pct = lp.get("pct", 0) if isinstance(lp, dict) else lp
-            bits.append(f"heals for {int(round(pct * 100))}% of the damage")
+            bits.append(f"heals you for {int(round(pct * 100))}% of the damage")
         for key, what, who in (("splash_heal", "healing", "allies"), ("splash_damage", "damage", "enemies")):
             sp = proc.get(key)
             if sp:
                 sp = sp if isinstance(sp, dict) else {"pct": sp}
-                bits.append(f"splashes {int(round(sp.get('pct', 0) * 100))}% of the {what} to up to "
-                            f"{sp.get('max_targets', 3)} other {who}")
+                most = sp.get("max_targets", 3)
+                bits.append(f"splashes {int(round(sp.get('pct', 0) * 100))}% of the {what} to "
+                            + (f"1 other {who[:-3] + 'y'}" if most == 1 else f"up to {most} other {who}"))
         if proc.get("smart_heal"):
             bits.append(f"heals the most wounded ally for {int(round(proc['smart_heal'] * ws))}")
         spec = proc.get("apply_effect")
         for e in ([] if not spec else spec if isinstance(spec, list) else [spec]):
             name = e.get("name") or "an effect"
             dur = e.get("duration")
-            tail = f" for {dur} turns" if dur else ""
+            tail = f" for {dur} turn{'s' if dur != 1 else ''}" if dur else ""
             et = e.get("effect_type")
             if et in ("dot", "hot") and (e.get("potency") or e.get("heal_total")):
                 if e.get("heal_total") or e.get("heal_power_coef"):
@@ -2208,8 +2217,9 @@ class Ability:
                     txt += f", stacking up to {e['max_stacks']} times"
                 bits.append(txt)
             elif e.get("stat_mods"):
-                mods = ", ".join(self._stat_mod_text(k, v) for k, v in e["stat_mods"].items())
-                txt = f"{name}: {mods}{tail}"
+                from combat.talent_words import feels
+                whose = "that ally" if e.get("on_healed") else "the target" if e.get("on_target", True) and proc.get("trigger") not in ("on_damage_taken", "on_dodge", "on_parry", "on_avoid", "on_block") else "the attacker" if e.get("on_target", True) else "you"
+                txt = f"{name}: {feels(e['stat_mods'], whose)}{tail}"
                 if (e.get("max_stacks") or 1) > 1:
                     txt += f", stacking up to {e['max_stacks']} times"
                 bits.append(txt)

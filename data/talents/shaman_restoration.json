@@ -15,7 +15,7 @@
     {
       "talent_id": "shaman_restoration_improved_healing_wave",
       "name": "Improved Healing Wave",
-      "description": "Increases the healing of your Healing Wave by 3% per rank.",
+      "description": "Healing Wave heals for 3/6/9/12/15% more.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -31,7 +31,7 @@
     {
       "talent_id": "shaman_restoration_totemic_focus",
       "name": "Totemic Focus",
-      "description": "Reduces the mana cost of your totems by 5% per rank.",
+      "description": "Strength of Earth Totem, Stoneclaw Totem, Stoneskin Totem, Earthbind Totem, Searing Totem, Magma Totem, Frost Resistance Totem, Mana Spring Totem, Fire Resistance Totem, Grounding Totem and Nature Resistance Totem cost 5/10/15/20/25% less.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -82,7 +82,7 @@
     {
       "talent_id": "shaman_restoration_healing_grace",
       "name": "Healing Grace",
-      "description": "Reduces the threat your healing generates by 5% per rank.",
+      "description": "You cause 5/10/15% less threat.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -100,7 +100,7 @@
     {
       "talent_id": "shaman_restoration_tidal_focus",
       "name": "Tidal Focus",
-      "description": "Reduces the cost of your healing spells by 2% per rank.",
+      "description": "Healing Wave, Riptide and Earth Shield cost 2/4/6/8/10% less.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -178,7 +178,7 @@
     {
       "talent_id": "shaman_restoration_healing_way",
       "name": "Healing Way",
-      "description": "Increases the healing of your Healing Wave by 8% per rank.",
+      "description": "Healing Wave heals for 8/16/24% more.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -196,7 +196,7 @@
     {
       "talent_id": "shaman_restoration_restorative_totems",
       "name": "Restorative Totems",
-      "description": "Increases the effect of your Mana Spring and Mana Tide Totems by 7% per rank.",
+      "description": "Mana Spring Totem and Mana Tide Totem are 7/14/21% stronger.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -215,7 +215,7 @@
     {
       "talent_id": "shaman_restoration_tidal_mastery",
       "name": "Tidal Mastery",
-      "description": "Increases your spell critical chance by 1% per rank.",
+      "description": "Increases your spell critical strike chance by 1/2/3/4/5%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 5,
@@ -251,7 +251,7 @@
     {
       "talent_id": "shaman_restoration_focused_mind",
       "name": "Focused Mind",
-      "description": "Reduces the duration of Stun effects against you by 10% per rank.",
+      "description": "Stuns on you last 10/20/30% shorter.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -269,7 +269,7 @@
     {
       "talent_id": "shaman_restoration_purification",
       "name": "Purification",
-      "description": "Increases all your healing by 2% per rank.",
+      "description": "Increases your healing by 2/4/6/8/10%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 5,
@@ -305,7 +305,7 @@
     {
       "talent_id": "shaman_restoration_natures_guardian",
       "name": "Nature's Guardian",
-      "description": "While badly wounded, increases healing you receive by 6% per rank and reduces damage taken by 3% per rank.",
+      "description": "You heal allies below 35% health for 6/12/18/24/30% more. You take 3/6/9/12/15% less damage while below 35% health.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 5,
@@ -324,7 +324,7 @@
     {
       "talent_id": "shaman_restoration_blessing_of_the_eternals",
       "name": "Blessing of the Eternals",
-      "description": "Increases your spell critical chance by 2% per rank.",
+      "description": "Increases your spell critical strike chance by 2/4%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 2,
@@ -360,7 +360,7 @@
     {
       "talent_id": "shaman_restoration_natures_blessing",
       "name": "Nature's Blessing",
-      "description": "Increases your healing power by 5% of your Intellect per rank.",
+      "description": "You gain Healing Power equal to 5/10/15% of your Intellect.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -436,7 +436,7 @@
     {
       "talent_id": "shaman_restoration_improved_earth_shield",
       "name": "Improved Earth Shield",
-      "description": "Reduces the cooldown of your Earth Shield by 1 turn per rank.",
+      "description": "Reduces the cooldown of Earth Shield by 1/2 turns.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 2,

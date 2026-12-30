@@ -89,19 +89,22 @@ def fires(node, character):
                 return ""
             return ladder(one, ranks, "%", 100) + " chance"
         line = re.sub(r"^" + NUM + r"% chance per rank \([^)]*\)", odds, line).strip()
-        line = line.replace(f"{node.name}: ", "", 1)
-        line = re.sub(r"^At (\d+)/(\d+): ", lambda m: f"At rank {m[1]} of {m[2]}: ", line)
+        line = re.sub(r"(?<=[:;] )" + re.escape(node.name) + ": ", "", line)          # not the skill of the same name before the colon
         out.append(line[:1].upper() + line[1:])
     return out
 
 
 def lines(node, character):
+    from combat.abilities import get_class_abilities
+    from combat.talent_words import say
     own, wrote = sentence(node)
     said = fires(node, character)
-    if not said:
+    # straight from the code (30 Dec 2026), or its own sentence when there are no words for what it does
+    plain = say(node.effects, node.max_points or 1, getattr(get_class_abilities(character.char_class), "abilities", {}))
+    if plain is not None and (plain or said):
+        return ([plain] if plain else []) + said
+    if not said or (node.max_points or 1) == 1:
         return [own] if own else []
-    if any(x.startswith("At rank") for x in said) and wrote:
-        return [own]                                        # it grows with its ranks, and the sentence already shows how
     if not any(isinstance(v, (int, float)) and not isinstance(v, bool) and v for v in (node.effects or {}).values()):
         return said
     # it adds something and sets something off: keep the half of the sentence that the line below doesn't say again
@@ -112,6 +115,15 @@ def lines(node, character):
     if not keep:
         return said if not own or "% chance" in own else [own] + said
     return [" ".join(k[:1].upper() + k[1:] for k in keep)] + said
+
+
+def besides(node, character):
+    """What a talent that teaches a skill does on top of teaching it (30 Dec 2026: 60-odd of them raise something too, and only the skill's card was shown)."""
+    from combat.abilities import get_class_abilities
+    from combat.talent_words import say
+    rest = {k: v for k, v in (node.effects or {}).items() if k != "unlock_ability"}
+    plain = say(rest, node.max_points or 1, getattr(get_class_abilities(character.char_class), "abilities", {}))
+    return ([plain] if plain else []) + fires(node, character)
 
 
 def affects(node, character):
@@ -129,9 +141,12 @@ def affects(node, character):
                 ids.append(max(hit, key=len))
     if isinstance(proc, dict):
         ids += [a for a in (proc.get("ability_filter") or []) if a in book]
+    sets_off = [a for a in ((proc or {}).get("ability_filter") or []) if a in book] if isinstance(proc, dict) else []
+    if sets_off:
+        ids = sets_off                                      # its other half names its own
     names = list(dict.fromkeys(book[a].name for a in ids))
 
-    def said(name, text=" ".join((node.description or "").lower().replace("the ", "").split())):
+    def said(name, text=" ".join(" ".join(lines(node, character)).lower().replace("the ", "").split())):
         short = name.split(": ")[-1].lower().replace("the ", "").rstrip("!")
         return short in text
     if not names or all(said(n) for n in names):

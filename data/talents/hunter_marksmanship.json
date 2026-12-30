@@ -15,7 +15,7 @@
     {
       "talent_id": "hunter_marksmanship_improved_concussive_shot",
       "name": "Improved Concussive Shot",
-      "description": "Increases the duration of your Concussive Shot by 1 turn per rank.",
+      "description": "Concussive Shot lasts 1/2 turns longer.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 2,
@@ -31,7 +31,7 @@
     {
       "talent_id": "hunter_marksmanship_focused_aim",
       "name": "Focused Aim",
-      "description": "Increases your chance to hit by 1% per rank.",
+      "description": "Increases your chance to hit by 1/2/3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -47,7 +47,7 @@
     {
       "talent_id": "hunter_marksmanship_lethal_shots",
       "name": "Lethal Shots",
-      "description": "Increases your critical strike chance by 1% per rank.",
+      "description": "Increases your physical critical strike chance by 1/2/3/4/5%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -63,7 +63,7 @@
     {
       "talent_id": "hunter_marksmanship_careful_aim",
       "name": "Careful Aim",
-      "description": "Increases your ranged attack power by 33% of your Intellect per rank.",
+      "description": "You gain ranged Attack Power equal to 33/66/99% of your Intellect.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -112,7 +112,7 @@
     {
       "talent_id": "hunter_marksmanship_improved_hunters_mark",
       "name": "Improved Hunter's Mark",
-      "description": "Increases the effect of your Hunter's Mark by 10% per rank.",
+      "description": "Hunter's Mark is 10/20/30% stronger.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -130,7 +130,7 @@
     {
       "talent_id": "hunter_marksmanship_improved_arcane_shot",
       "name": "Improved Arcane Shot",
-      "description": "Increases the damage of your Arcane Shot by 5% per rank.",
+      "description": "Arcane Shot deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -148,7 +148,7 @@
     {
       "talent_id": "hunter_marksmanship_mortal_shots",
       "name": "Mortal Shots",
-      "description": "Increases the critical damage of your abilities by 6% per rank.",
+      "description": "Your physical critical strikes deal 6/12/18/24/30% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -200,7 +200,7 @@
     {
       "talent_id": "hunter_marksmanship_improved_stings",
       "name": "Improved Stings",
-      "description": "Increases the damage of your Serpent Sting by 10% per rank.",
+      "description": "Serpent Sting deals 10/20/30% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -242,7 +242,7 @@
     {
       "talent_id": "hunter_marksmanship_efficiency",
       "name": "Efficiency",
-      "description": "Reduces the cost of your shots and stings by 3% per rank.",
+      "description": "Steady Shot, Arcane Shot, Aimed Shot, Multi-Shot and Serpent Sting cost 3/6/9/12/15% less.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 5,
@@ -264,7 +264,7 @@
     {
       "talent_id": "hunter_marksmanship_barrage",
       "name": "Barrage",
-      "description": "Increases the damage of your Multi-Shot and Aimed Shot by 4% per rank.",
+      "description": "Multi-Shot and Aimed Shot deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -283,7 +283,7 @@
     {
       "talent_id": "hunter_marksmanship_combat_experience",
       "name": "Combat Experience",
-      "description": "Increases your Agility and Intellect by 2% per rank.",
+      "description": "Increases your Agility and Intellect by 2/4%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 2,
@@ -302,7 +302,7 @@
     {
       "talent_id": "hunter_marksmanship_ranged_weapon_specialization",
       "name": "Ranged Weapon Specialization",
-      "description": "Increases your physical damage by 2% per rank.",
+      "description": "Increases your Physical damage by 2/4/6%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -370,7 +370,7 @@
     {
       "talent_id": "hunter_marksmanship_master_marksman",
       "name": "Master Marksman",
-      "description": "Increases your critical strike chance by 1% per rank and reduces the cost of your shots by 2% per rank.",
+      "description": "Increases your physical critical strike chance by 1/2/3/4/5%. Steady Shot, Arcane Shot, Aimed Shot and Multi-Shot cost 2/4/6/8/10% less.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 5,
@@ -392,7 +392,7 @@
     {
       "talent_id": "hunter_marksmanship_improved_barrage",
       "name": "Improved Barrage",
-      "description": "Increases the critical chance of your Multi-Shot and Aimed Shot by 4% per rank.",
+      "description": "Increases the critical strike chance of Multi-Shot and Aimed Shot by 4/8/12%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -440,7 +440,7 @@
     {
       "talent_id": "hunter_marksmanship_marked_for_death",
       "name": "Marked for Death",
-      "description": "Increases the damage of your shots by 1% per rank and your pet's damage by 1% per rank.",
+      "description": "Your pet deals 3/6/9/12/15% more damage. Steady Shot, Arcane Shot, Aimed Shot and Multi-Shot deal 1/2/3/4/5% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 5,
@@ -452,7 +452,7 @@
         "ability_hunter_arcane_shot_damage": 0.01,
         "ability_hunter_aimed_shot_damage": 0.01,
         "ability_hunter_multi_shot_damage": 0.01,
-        "pet_damage": 0.01
+        "pet_damage": 0.03
       },
       "_source": "WotLK row 5, built verbatim with both halves: 'Increases your damage done by your shots and the damage done by your pet's special abilities by 1%-5%.' pet_damage is a FRACTION read at pet.py:139 - one of only three pet keys that work. NOTE this talent also appears as Beast Mastery's capstone, where it takes the slot the unbuildable Beast Mastery talent would have had; the duplication is deliberate and recorded in both builders.",
       "connected_to": [

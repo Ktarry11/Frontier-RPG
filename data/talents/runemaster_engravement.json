@@ -16,7 +16,7 @@
     {
       "talent_id": "runemaster_engravement_primordial_strength",
       "name": "Primordial Strength",
-      "description": "Increases spell damage scaling from Attack Power by 3% per rank.",
+      "description": "You gain spell power equal to 3/6/9/12/15% of your Attack Power.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -53,7 +53,7 @@
     {
       "talent_id": "runemaster_engravement_ley_focus",
       "name": "Ley Focus",
-      "description": "Increases haste and critical strike chance by 1% per rank.",
+      "description": "Increases your haste by 1/2/3/4/5%. Increases your physical critical strike chance by 1/2/3/4/5%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -69,7 +69,7 @@
     {
       "talent_id": "runemaster_engravement_engravement_15",
       "name": "Attuned Efficiency",
-      "description": "Reduces the Mana cost of your Runic Tattoos by 3% per rank.",
+      "description": "Runic Tattoos: Earth and Runic Tattoos: Water cost 5/10/15/20/25% less.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -77,8 +77,8 @@
       "hex_x": 5,
       "hex_y": -6,
       "effects": {
-        "ability_runemaster_runic_tattoos_earth_cost_pct": 0.03,
-        "ability_runemaster_runic_tattoos_water_cost_pct": 0.03
+        "ability_runemaster_runic_tattoos_earth_cost_pct": 0.05,
+        "ability_runemaster_runic_tattoos_water_cost_pct": 0.05
       },
       "connected_to": [],
       "_source": "CoA handoff doc: 'Engravement Level 15 Passive - Reduces Runic Tattoo mana cost; boosts Runic Tattoos: Water's mana restore.'"
@@ -86,7 +86,7 @@
     {
       "talent_id": "runemaster_engravement_elementalist",
       "name": "Elementalist",
-      "description": "Increases the damage of Fist of the Ancients and Runic Brand by 2% per rank.",
+      "description": "Fist of the Ancients and Runic Brand deal 3/6/9/12/15% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -94,8 +94,8 @@
       "hex_x": -3,
       "hex_y": -4,
       "effects": {
-        "ability_runemaster_fist_of_the_ancients_damage": 0.02,
-        "ability_runemaster_runic_brand_damage": 0.02
+        "ability_runemaster_fist_of_the_ancients_damage": 0.03,
+        "ability_runemaster_runic_brand_damage": 0.03
       },
       "connected_to": [
         "runemaster_engravement_primordial_strength"
@@ -129,7 +129,7 @@
     {
       "talent_id": "runemaster_engravement_focusing_crystals",
       "name": "Focusing Crystals",
-      "description": "Increases the damage of your attuned school - Frost, Fire or Arcane - by 2% per rank.",
+      "description": "Increases your Frost, Fire and Arcane damage by 2/4/6/8/10%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -315,7 +315,7 @@
     {
       "talent_id": "runemaster_engravement_runic_tempest",
       "name": "Ancient Momentum",
-      "description": "Fist of the Ancients' cooldown is 1 turn shorter.",
+      "description": "Reduces the cooldown of Fist of the Ancients by 1 turn.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 1,
@@ -368,7 +368,7 @@
     {
       "talent_id": "runemaster_engravement_leyline_disturbance_boost",
       "name": "Quickened Leylines",
-      "description": "Increases your haste by 2.",
+      "description": "Increases your haste by 2%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 1,
@@ -477,7 +477,7 @@
     {
       "talent_id": "runemaster_engravement_resonance_rune",
       "name": "Resonant Wards",
-      "description": "Guarding Rune's cooldown is 20% shorter.",
+      "description": "Reduces the cooldown of Guarding Rune by 1 turn.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 1,
@@ -496,7 +496,7 @@
     {
       "talent_id": "runemaster_engravement_rune_of_the_elder_magus",
       "name": "Rune of the Elder Magus",
-      "description": "Increases the critical strike damage of your spells by 20% per rank.",
+      "description": "Your spell critical strikes deal 20/40/60/80/100% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 5,

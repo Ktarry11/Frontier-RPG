@@ -16,7 +16,7 @@
     {
       "talent_id": "pyromancer_incineration_lighting_the_fuse",
       "name": "Lighting the Fuse",
-      "description": "Increases your spell critical strike chance by 15% of your Intellect.",
+      "description": "You gain spell critical strike rating equal to 5/10/15% of your Intellect.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -32,7 +32,7 @@
     {
       "talent_id": "pyromancer_incineration_magnitude_10",
       "name": "Magnitude 10",
-      "description": "Increases the critical strike chance of Flare Bolt by 6%.",
+      "description": "Increases the critical strike chance of Flare Bolt by 4/8/12%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -40,7 +40,7 @@
       "hex_x": -3,
       "hex_y": -6,
       "effects": {
-        "ability_pyromancer_flare_bolt_crit": 2.0
+        "ability_pyromancer_flare_bolt_crit": 4
       },
       "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the critical strike chance of Flare Bolt by 5%.' Doubled for the two ranks. Flare Bolt is the spec's filler nuke. ability_*_crit is a PERCENT."
@@ -48,7 +48,7 @@
     {
       "talent_id": "pyromancer_incineration_searing_power",
       "name": "Searing Power",
-      "description": "Increases the damage of Flare Bolt by 12%.",
+      "description": "Flare Bolt deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -64,7 +64,7 @@
     {
       "talent_id": "pyromancer_incineration_embrace_the_fire",
       "name": "Embrace the Fire",
-      "description": "Increases the damage of Blaze and Ignite by 12%.",
+      "description": "Ignite and Blaze deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -81,7 +81,7 @@
     {
       "talent_id": "pyromancer_incineration_arsonist",
       "name": "Arsonist",
-      "description": "Increases the critical strike damage of your spells by 20% per rank.",
+      "description": "Your spell critical strikes deal 20/40/60/80/100% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -97,7 +97,7 @@
     {
       "talent_id": "pyromancer_incineration_cataclysmic_power",
       "name": "Cataclysmic Power",
-      "description": "Increases the damage of Flare Bolt by 15%.",
+      "description": "Flare Bolt deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -115,7 +115,7 @@
     {
       "talent_id": "pyromancer_incineration_combustion",
       "name": "Combustion",
-      "description": "Increases the damage of Explode by 24%.",
+      "description": "Explode deals 8/16/24% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -197,7 +197,7 @@
     {
       "talent_id": "pyromancer_incineration_explosive",
       "name": "Explosive",
-      "description": "Increases the damage your damage-over-time spells deal by 15%.",
+      "description": "Your damage over time effects deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -248,7 +248,7 @@
     {
       "talent_id": "pyromancer_incineration_flames_of_focus",
       "name": "Flames of Focus",
-      "description": "Increases your haste by 6%.",
+      "description": "Increases your haste by 2/4/6%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -292,7 +292,7 @@
     {
       "talent_id": "pyromancer_incineration_pyromaniac",
       "name": "Pyromaniac",
-      "description": "Increases the critical strike chance of Explode, Flames of Neltharion and Lava Shard by 3%.",
+      "description": "Increases the critical strike chance of Explode, Flames of Neltharion and Lava Shard by 1/2/3%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -312,7 +312,7 @@
     {
       "talent_id": "pyromancer_incineration_pyromantic_accelerants",
       "name": "Pyromantic Accelerants",
-      "description": "Increases the damage of Flames of Neltharion and Explode by 9%.",
+      "description": "Flames of Neltharion and Explode deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -320,8 +320,8 @@
       "hex_x": -5,
       "hex_y": 0,
       "effects": {
-        "ability_pyromancer_flames_of_neltharion_damage": 0.03,
-        "ability_pyromancer_explode_damage": 0.03
+        "ability_pyromancer_flames_of_neltharion_damage": 0.04,
+        "ability_pyromancer_explode_damage": 0.04
       },
       "connected_to": [
         "pyromancer_incineration_wreath_of_flames"
@@ -331,7 +331,7 @@
     {
       "talent_id": "pyromancer_incineration_fiery_passion",
       "name": "Fiery Passion",
-      "description": "Increases your haste by 6%.",
+      "description": "Increases your haste by 2/4/6%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -349,7 +349,7 @@
     {
       "talent_id": "pyromancer_incineration_rapid_incineration",
       "name": "Rapid Incineration",
-      "description": "Reduces the cooldown of Lava Shard and Pillar of Flame by 21%.",
+      "description": "Lava Shard deals 4/8/12% more damage. Reduces the cooldown of Pillar of Flame by 0/1/1 turns.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -357,7 +357,7 @@
       "hex_x": -1,
       "hex_y": 0,
       "effects": {
-        "ability_pyromancer_lava_shard_cooldown_pct": 0.07,
+        "ability_pyromancer_lava_shard_damage": 0.04,
         "ability_pyromancer_pillar_of_flame_cooldown_pct": 0.07
       },
       "connected_to": [
@@ -412,7 +412,7 @@
     {
       "talent_id": "pyromancer_incineration_incinerator",
       "name": "Incinerator",
-      "description": "Increases your spell penetration by 30.",
+      "description": "Your spells ignore 10/20/30 of an enemy's resistance.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -430,7 +430,7 @@
     {
       "talent_id": "pyromancer_incineration_roasted_alive",
       "name": "Roasted Alive",
-      "description": "Reduces the cooldown of Fired Up! by 24%.",
+      "description": "Reduces the cooldown of Fired Up! by 1/2/2 turns.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -493,7 +493,7 @@
     {
       "talent_id": "pyromancer_incineration_residual_power",
       "name": "Residual Power",
-      "description": "Reduces the mana cost of Explode, Flames of Neltharion and Lava Shard by 21%.",
+      "description": "Explode, Flames of Neltharion and Lava Shard cost 7/14/21% less.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -513,7 +513,7 @@
     {
       "talent_id": "pyromancer_incineration_magmatic",
       "name": "Magmatic",
-      "description": "Increases all damage you deal by 6%.",
+      "description": "Increases all the damage you deal by 2/4/6%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,

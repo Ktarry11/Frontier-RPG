@@ -16,7 +16,7 @@
     {
       "talent_id": "stormbringer_maelstrom_whirling_maelstrom",
       "name": "Whirling Maelstrom",
-      "description": "Increases your spell haste by 21% of your Intellect.",
+      "description": "You gain haste equal to 7/14/21% of your Intellect.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -32,7 +32,7 @@
     {
       "talent_id": "stormbringer_maelstrom_cloudsurfer",
       "name": "Cloudsurfer",
-      "description": "Increases the damage of Shock by 12%.",
+      "description": "Shock deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -48,7 +48,7 @@
     {
       "talent_id": "stormbringer_maelstrom_torrential_rage",
       "name": "Torrential Rage",
-      "description": "Increases the damage of Torrential Wrath and Stormflow by 15%.",
+      "description": "Torrential Wrath and Stormflow deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -65,7 +65,7 @@
     {
       "talent_id": "stormbringer_maelstrom_disciple_of_thorim",
       "name": "Disciple of Thorim",
-      "description": "Increases your chance to hit by 3%.",
+      "description": "Increases your chance to hit with spells by 1/2/3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -85,7 +85,7 @@
     {
       "talent_id": "stormbringer_maelstrom_hydro_powered",
       "name": "Hydro Powered",
-      "description": "Increases the critical strike damage of your spells by 20% per rank.",
+      "description": "Your spell critical strikes deal 20/40/60/80/100% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -101,7 +101,7 @@
     {
       "talent_id": "stormbringer_maelstrom_prodigy_of_lei_shen",
       "name": "Prodigy of Lei Shen",
-      "description": "Increases the critical strike chance of Stormflow by 15%.",
+      "description": "Increases the critical strike chance of Stormflow by 5/10/15%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -146,7 +146,7 @@
     {
       "talent_id": "stormbringer_maelstrom_undertow",
       "name": "Undertow",
-      "description": "Increases the critical strike chance of Drown by 30%.",
+      "description": "Increases the critical strike chance of Drown by 10/20/30%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -164,7 +164,7 @@
     {
       "talent_id": "stormbringer_maelstrom_raining_and_pouring",
       "name": "Raining and Pouring",
-      "description": "Increases the critical strike damage of Torrential Wrath and Electrocute by 30%.",
+      "description": "Critical strikes with Torrential Wrath and Electrocute deal 10/20/30% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -221,7 +221,7 @@
     {
       "talent_id": "stormbringer_maelstrom_washed_away",
       "name": "Washed Away",
-      "description": "Reduces the cooldown of Drown by 36%.",
+      "description": "Reduces the cooldown of Drown by 1/1/2 turns.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -239,7 +239,7 @@
     {
       "talent_id": "stormbringer_maelstrom_flow_of_wrath",
       "name": "Flow of Wrath",
-      "description": "Increases your spell critical strike chance by 6%.",
+      "description": "Increases your spell critical strike chance by 2/4/6%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -258,7 +258,7 @@
     {
       "talent_id": "stormbringer_maelstrom_voltaic_mastery",
       "name": "Voltaic Mastery",
-      "description": "Increases the damage of Deluge by 15%.",
+      "description": "Deluge deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -308,7 +308,7 @@
     {
       "talent_id": "stormbringer_maelstrom_lethal_current",
       "name": "Lethal Current",
-      "description": "Increases the critical strike chance of Electrocute by 15%.",
+      "description": "Increases the critical strike chance of Electrocute by 5/10/15%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -326,7 +326,7 @@
     {
       "talent_id": "stormbringer_maelstrom_bursting",
       "name": "Bursting",
-      "description": "Increases the damage of Drown by 15%.",
+      "description": "Drown deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -344,7 +344,7 @@
     {
       "talent_id": "stormbringer_maelstrom_unbridled_flow",
       "name": "Unbridled Flow",
-      "description": "Increases the damage of Shock by a further 9%.",
+      "description": "Shock deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -352,7 +352,7 @@
       "hex_x": 2,
       "hex_y": 0,
       "effects": {
-        "ability_stormbringer_shock_damage": 0.03
+        "ability_stormbringer_shock_damage": 0.04
       },
       "connected_to": [
         "stormbringer_maelstrom_kinetic_energy"
@@ -461,7 +461,7 @@
     {
       "talent_id": "stormbringer_maelstrom_hydromatic",
       "name": "Hydromatic",
-      "description": "Increases the damage of Electrocute by 27%.",
+      "description": "Electrocute deals 9/18/27% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -479,7 +479,7 @@
     {
       "talent_id": "stormbringer_maelstrom_conductor_in_charge",
       "name": "Conductor In Charge",
-      "description": "Increases all damage you deal by 3%.",
+      "description": "Increases all the damage you deal by 1/2/3%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -550,7 +550,7 @@
     {
       "talent_id": "stormbringer_maelstrom_mystic_thunder",
       "name": "Mystic Thunder",
-      "description": "Increases the damage of Torrential Wrath by 21%.",
+      "description": "Torrential Wrath deals 7/14/21% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,

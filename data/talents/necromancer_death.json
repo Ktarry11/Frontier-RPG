@@ -16,7 +16,7 @@
     {
       "talent_id": "necromancer_death_cycle_of_death",
       "name": "Cycle of Death",
-      "description": "Increases your haste by 9% and your Shadow damage by 3%.",
+      "description": "Increases your haste by 3/6/9%. Increases your Shadow damage by 1/2/3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -33,7 +33,7 @@
     {
       "talent_id": "necromancer_death_damnation",
       "name": "Damnation",
-      "description": "Increases your Shadow damage by 9%, and your damage against enemies below 18% health by a further 18%.",
+      "description": "Increases your Shadow damage by 3/6/9%. You deal 6/12/18% more damage to enemies below 20% health.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -52,7 +52,7 @@
     {
       "talent_id": "necromancer_death_necrosis",
       "name": "Necrosis",
-      "description": "Increases the duration of your diseases by 24%.",
+      "description": "Your damage over time effects last 8/16/24% longer.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -68,7 +68,7 @@
     {
       "talent_id": "necromancer_death_dark_harvester",
       "name": "Dark Harvester",
-      "description": "Increases your critical strike chance by 3% and your hit chance by 3%.",
+      "description": "Increases your spell critical strike chance by 2/4/6%. Increases your chance to hit with spells by 1/2/3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -114,7 +114,7 @@
     {
       "talent_id": "necromancer_death_plague_science",
       "name": "Plague Science",
-      "description": "Increases the damage of your periodic effects by 15%.",
+      "description": "Your damage over time effects deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -198,7 +198,7 @@
     {
       "talent_id": "necromancer_death_foul_contagion",
       "name": "Foul Contagion",
-      "description": "Increases the duration of Flesh to Worms and Plague of Undeath by 2 turns.",
+      "description": "Flesh to Worms and Plague of Undeath last 1 turn longer.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 1,
@@ -252,7 +252,7 @@
     {
       "talent_id": "necromancer_death_unholy_runes",
       "name": "Unholy Runes",
-      "description": "Increases the damage of Crypt Swarm by 12% and of Corpse Explosion by 9%.",
+      "description": "Crypt Swarm and Corpse Explosion deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -261,7 +261,7 @@
       "hex_y": 2,
       "effects": {
         "ability_necromancer_crypt_swarm_damage": 0.04,
-        "ability_necromancer_corpse_explosion_damage": 0.03
+        "ability_necromancer_corpse_explosion_damage": 0.04
       },
       "connected_to": [
         "necromancer_death_foul_contagion"
@@ -303,7 +303,7 @@
     {
       "talent_id": "necromancer_death_unholy_erosion",
       "name": "Unholy Erosion",
-      "description": "Increases your spell penetration by 50.",
+      "description": "Your spells ignore 17/34/51 of an enemy's resistance.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -321,7 +321,7 @@
     {
       "talent_id": "necromancer_death_apothecarys_cauldron",
       "name": "Apothecary's Cauldron",
-      "description": "Increases your Shadow damage by a further 9% and reduces the cooldown of Apothecary's Cauldron by 30%.",
+      "description": "Increases your Shadow damage by 3/6/9%. Reduces the cooldown of Apothecary's Cauldron by 1/2/4 turns.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -394,7 +394,7 @@
     {
       "talent_id": "necromancer_death_creeping_crypt",
       "name": "Creeping Crypt",
-      "description": "Increases the critical strike chance of Flesh to Worms and Lichplague by 15%.",
+      "description": "Increases the critical strike chance of Flesh to Worms and Lichplague by 5/10/15%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -413,7 +413,7 @@
     {
       "talent_id": "necromancer_death_fiend",
       "name": "Fiend",
-      "description": "Increases the critical strike damage of your spells by 20% per rank.",
+      "description": "Your spell critical strikes deal 20/40/60/80/100% more damage. Lichfrost deals 5/10/15/20/25% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 5,
@@ -432,7 +432,7 @@
     {
       "talent_id": "necromancer_death_master_of_death",
       "name": "Master of Death",
-      "description": "Increases the damage of Harvest Plague by 12% and its healing by 15%.",
+      "description": "Harvest Plague deals 5/10/15% more damage. Harvest Plague heals for 4/8/12% more.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -451,7 +451,7 @@
     {
       "talent_id": "necromancer_death_mutation",
       "name": "Mutation",
-      "description": "Increases the damage of your periodic effects by a further 15%.",
+      "description": "Your damage over time effects deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -470,7 +470,7 @@
     {
       "talent_id": "necromancer_death_fleshcrafting",
       "name": "Fleshcrafting",
-      "description": "Increases the duration of Unholy Frenzy by 2 turns and reduces its cooldown by 35%.",
+      "description": "Unholy Frenzy lasts 2 turns longer. Reduces the cooldown of Unholy Frenzy by 4 turns.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 1,
@@ -489,7 +489,7 @@
     {
       "talent_id": "necromancer_death_waking_crypts",
       "name": "Waking Crypts",
-      "description": "Increases the damage of your periodic effects by a further 15% and your Shadow damage by 10%.",
+      "description": "Your damage over time effects deal 15% more damage. Increases your Shadow damage by 10%.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -585,7 +585,7 @@
     {
       "talent_id": "necromancer_death_sower_of_sickness",
       "name": "Sower of Sickness",
-      "description": "Increases the damage of your periodic effects by 2% per point.",
+      "description": "Your damage over time effects deal 2/4/6% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,

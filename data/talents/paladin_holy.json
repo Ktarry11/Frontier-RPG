@@ -15,7 +15,7 @@
     {
       "talent_id": "paladin_holy_spiritual_focus",
       "name": "Spiritual Focus",
-      "description": "Restores 5 mana every 5 seconds per rank.",
+      "description": "Restores 5/10/15/20/25 Mana every turn.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -31,7 +31,7 @@
     {
       "talent_id": "paladin_holy_seals_of_the_pure",
       "name": "Seals of the Pure",
-      "description": "Increases the duration of your Seal of Righteousness by 1 turn per rank.",
+      "description": "Seal of Righteousness lasts 1/2/3/4/5 turns longer.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -47,7 +47,7 @@
     {
       "talent_id": "paladin_holy_healing_light",
       "name": "Healing Light",
-      "description": "Increases the healing of your Holy Light, Flash of Light and Holy Shock by 4% per rank.",
+      "description": "Holy Light, Flash of Light and Holy Shock heal for 4/8/12% more.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -88,7 +88,7 @@
     {
       "talent_id": "paladin_holy_divine_intellect",
       "name": "Divine Intellect",
-      "description": "Increases your Intellect by 2% per rank.",
+      "description": "Increases your Intellect by 2/4/6/8/10%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -132,7 +132,7 @@
     {
       "talent_id": "paladin_holy_unyielding_faith",
       "name": "Unyielding Faith",
-      "description": "Reduces the duration of Stun effects against you by 15% per rank.",
+      "description": "Stuns on you last 15/30% shorter.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -150,7 +150,7 @@
     {
       "talent_id": "paladin_holy_improved_lay_on_hands",
       "name": "Improved Lay on Hands",
-      "description": "Reduces the cooldown of your Lay on Hands by 3 turns per rank.",
+      "description": "Reduces the cooldown of Lay on Hands by 3/6 turns.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -168,7 +168,7 @@
     {
       "talent_id": "paladin_holy_improved_concentration_aura",
       "name": "Improved Concentration Aura",
-      "description": "Reduces magic damage taken by 2% per rank.",
+      "description": "Reduces the magic damage you take by 2/4/6%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -186,7 +186,7 @@
     {
       "talent_id": "paladin_holy_pure_of_heart",
       "name": "Pure of Heart",
-      "description": "Increases all healing you receive by 5% per rank.",
+      "description": "Increases the healing you receive by 5/10%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -225,7 +225,7 @@
     {
       "talent_id": "paladin_holy_improved_blessing_of_wisdom",
       "name": "Improved Blessing of Wisdom",
-      "description": "Increases the effect of your Blessing of Wisdom by 10% per rank.",
+      "description": "Blessing of Wisdom is 10/20% stronger.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -243,7 +243,7 @@
     {
       "talent_id": "paladin_holy_sanctified_light",
       "name": "Sanctified Light",
-      "description": "Increases the critical chance of your Holy Light and Holy Shock by 2% per rank.",
+      "description": "Increases the critical strike chance of Holy Light and Holy Shock by 4/8/12%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -251,8 +251,8 @@
       "hex_x": 3,
       "hex_y": -2,
       "effects": {
-        "ability_paladin_holy_light_crit": 2.0,
-        "ability_paladin_holy_shock_crit": 2.0
+        "ability_paladin_holy_light_crit": 4,
+        "ability_paladin_holy_shock_crit": 4
       },
       "_source": "WotLK row 2, built verbatim across both real spells: 'Increases the critical effect chance of your Holy Light and Holy Shock spells by 2%/4%/6%.' The outgoing version was 4% per rank on Holy Light alone. ability_<id>_crit is PERCENTAGE POINTS.",
       "connected_to": [
@@ -262,7 +262,7 @@
     {
       "talent_id": "paladin_holy_blessed_hands",
       "name": "Blessed Hands",
-      "description": "Reduces the mana cost of your Cleanse by 10 per rank.",
+      "description": "Cleanse costs 10/20 less Mana.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -280,7 +280,7 @@
     {
       "talent_id": "paladin_holy_purifying_power",
       "name": "Purifying Power",
-      "description": "Reduces the mana cost of your Cleanse and Consecration by 5% per rank and the cooldown of your Exorcism by 1 turn per rank.",
+      "description": "Cleanse and Consecration cost 5/10% less. Reduces the cooldown of Exorcism by 1 turn.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 2,
@@ -300,7 +300,7 @@
     {
       "talent_id": "paladin_holy_holy_power",
       "name": "Holy Power",
-      "description": "Increases your spell critical strike chance by 1% per rank.",
+      "description": "Increases your spell critical strike chance by 1/2/3/4/5%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 5,
@@ -318,7 +318,7 @@
     {
       "talent_id": "paladin_holy_lights_grace",
       "name": "Light's Grace",
-      "description": "Reduces the mana cost of your Holy Light by 5 per rank.",
+      "description": "Holy Light costs 5/10/15 less Mana.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -389,7 +389,7 @@
     {
       "talent_id": "paladin_holy_blessed_life",
       "name": "Blessed Life",
-      "description": "Reduces all damage you take by 2% per rank.",
+      "description": "Reduces all damage you take by 2/4/6%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -407,7 +407,7 @@
     {
       "talent_id": "paladin_holy_holy_guidance",
       "name": "Holy Guidance",
-      "description": "Increases your spell power by 4% of your Intellect per rank.",
+      "description": "You gain spell power equal to 4/8/12/16/20% of your Intellect.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 5,
@@ -516,7 +516,7 @@
     {
       "talent_id": "paladin_holy_enlightened_judgements",
       "name": "Enlightened Judgements",
-      "description": "Increases your chance to hit by 2% per rank.",
+      "description": "Increases your chance to hit with spells by 2/4%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 2,
@@ -558,7 +558,7 @@
     {
       "talent_id": "paladin_holy_lights_fury",
       "name": "Light's Fury",
-      "description": "Increases the critical strike damage of your spells by 20% per rank.",
+      "description": "Your spell critical strikes deal 20/40/60/80/100% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 5,
@@ -576,7 +576,7 @@
     {
       "talent_id": "paladin_holy_gentle_light",
       "name": "Gentle Light",
-      "description": "Reduces the threat your healing generates by 10% per rank.",
+      "description": "Your healing causes 10/20/30% less threat.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,

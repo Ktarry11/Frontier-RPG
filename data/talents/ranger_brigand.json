@@ -16,7 +16,7 @@
     {
       "talent_id": "ranger_brigand_banditry",
       "name": "Banditry",
-      "description": "Increases your critical strike chance by 3% and reduces all your ability costs by 9%.",
+      "description": "Increases your physical critical strike chance by 1/2/3%. Your skills cost 3/6/9% less.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -33,7 +33,7 @@
     {
       "talent_id": "ranger_brigand_close_quarters",
       "name": "Close Quarters",
-      "description": "Increases your attack power by 6% and your Agility by 6%.",
+      "description": "Increases your Attack Power by 2/4/6%. Increases your Agility by 2/4/6%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -50,7 +50,7 @@
     {
       "talent_id": "ranger_brigand_jagged_cuts",
       "name": "Jagged Cuts",
-      "description": "Increases the damage of Toxic Dart and Ravage by 14% and their duration by 2 turns.",
+      "description": "Toxic Dart and Ravage deal 14% more damage. Toxic Dart and Ravage last 2 turns longer.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 1,
@@ -69,7 +69,7 @@
     {
       "talent_id": "ranger_brigand_dice_games",
       "name": "Dice Games",
-      "description": "Increases the critical strike chance of Wild Strike and Assault by 6%.",
+      "description": "Increases the critical strike chance of Wild Strike and Assault by 4/8/12%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -77,8 +77,8 @@
       "hex_x": 4,
       "hex_y": -6,
       "effects": {
-        "ability_ranger_wild_strike_crit": 2.0,
-        "ability_ranger_assault_crit": 2.0
+        "ability_ranger_wild_strike_crit": 4,
+        "ability_ranger_assault_crit": 4
       },
       "connected_to": [],
       "_source": "CoA: 'Increases the critical strike chance of Wild Strike and Assault by 5%.' PORTS EXACTLY, both abilities, doubled. Wild Strike generates 14 Focus - the second-biggest generator - so this feeds Archery Master's crit-to-Focus loop too. Per-ability crit keys are PERCENTAGE POINTS. Was a pure scalar on our side."
@@ -134,7 +134,7 @@
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-            "attack_power": 70
+            "attack_power": 110
           },
           "dispel_type": null,
           "on_target": false
@@ -145,7 +145,7 @@
     {
       "talent_id": "ranger_brigand_excessive_but_necessary",
       "name": "Excessive But Necessary",
-      "description": "Reduces the cooldown of Elude and Knockout by 36%.",
+      "description": "Reduces the cooldown of Elude and Knockout by 1/1/2 turns.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -228,7 +228,7 @@
     {
       "talent_id": "ranger_brigand_ambuscade",
       "name": "Ambuscade",
-      "description": "Increases the damage of Skullpiercer and Flank by 18% and your physical damage by 3%.",
+      "description": "Increases your Physical damage by 1/2/3%. Skullpiercer and Flank deal 6/12/18% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -248,7 +248,7 @@
     {
       "talent_id": "ranger_brigand_focused_fighter",
       "name": "Focused Fighter",
-      "description": "Reduces the cost of Flank, Wild Strike and Assault by 12%.",
+      "description": "Flank and Assault cost 7/14/21% less. Wild Strike deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -348,7 +348,7 @@
     {
       "talent_id": "ranger_brigand_marked_for_death",
       "name": "Marked for Death",
-      "description": "Increases your damage against enemies below 18% health by 18%.",
+      "description": "You deal 6/12/18% more damage to enemies below 35% health.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -399,7 +399,7 @@
     {
       "talent_id": "ranger_brigand_assassin",
       "name": "Assassin",
-      "description": "Increases the duration of Knockout, Crippling Shot and Throatpunch by 1 turn, and the healing of Survival Potion by 13%.",
+      "description": "Knockout, Crippling Shot and Throatpunch last 1 turn longer. Survival Potion heals for 13% more.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 1,
@@ -420,7 +420,7 @@
     {
       "talent_id": "ranger_brigand_wild_man",
       "name": "Wild Man",
-      "description": "Increases the damage of Wild Strike by 15% and of Quills by 15%.",
+      "description": "Wild Strike and Quills deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -439,7 +439,7 @@
     {
       "talent_id": "ranger_brigand_lacerations",
       "name": "Lacerations",
-      "description": "Increases the damage of your periodic effects by 15%.",
+      "description": "Your damage over time effects deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -458,7 +458,7 @@
     {
       "talent_id": "ranger_brigand_underhanded",
       "name": "Underhanded",
-      "description": "Increases your attack power by 15% of your Agility.",
+      "description": "You gain Attack Power equal to 5/10/15% of your Agility.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -476,7 +476,7 @@
     {
       "talent_id": "ranger_brigand_dastardly",
       "name": "Dastardly",
-      "description": "Increases your critical damage by 20%, your damage against enemies below 20% health by a further 20%, and your periodic damage by 15%.",
+      "description": "Your physical critical strikes deal 20% more damage. You deal 20% more damage to enemies below 35% health. Your damage over time effects deal 15% more damage.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,

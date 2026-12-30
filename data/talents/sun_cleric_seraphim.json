@@ -16,7 +16,7 @@
     {
       "talent_id": "sun_cleric_seraphim_sun_touched_armor",
       "name": "Sun-Touched Armor",
-      "description": "Grants Armor from Strength and Intellect, and increases total Stamina by 2% per rank.",
+      "description": "You gain armor equal to 2/4/6/8/10% of your Strength and Intellect. Increases your Stamina by 2/4/6/8/10%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -33,7 +33,7 @@
     {
       "talent_id": "sun_cleric_seraphim_battle_priest",
       "name": "Battle Priest",
-      "description": "Grants Armor contribution from Spirit, increases block value, and reduces Magic damage taken by 1% per rank.",
+      "description": "You gain armor equal to 2/4/6/8/10% of your Spirit. Reduces the magic damage you take by 1/2/3/4/5%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -51,7 +51,7 @@
     {
       "talent_id": "sun_cleric_seraphim_holy_strength",
       "name": "Holy Strength",
-      "description": "Increases spell power from Strength by 3% per rank.",
+      "description": "You gain spell power equal to 3/6/9/12/15% of your Strength.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -85,7 +85,7 @@
     {
       "talent_id": "sun_cleric_seraphim_bulwark_of_the_sun",
       "name": "Bulwark of the Sun",
-      "description": "Increases block value by 4% per rank, and teaches Sun Shield.",
+      "description": "Your shield blocks 4/8/12/16/20% more damage. Increases your chance to block by 3/6/9/12/15%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 5,
@@ -122,7 +122,7 @@
     {
       "talent_id": "sun_cleric_seraphim_clarity_of_the_heavens",
       "name": "Clarity of the Heavens",
-      "description": "Increases block value from Intellect by 3% per rank.",
+      "description": "You gain block value equal to 3/6/9/12/15% of your Intellect.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 5,
@@ -140,7 +140,7 @@
     {
       "talent_id": "sun_cleric_seraphim_stand_against_darkness",
       "name": "Stand Against Darkness",
-      "description": "Reduces spell damage taken by 1% per rank.",
+      "description": "Reduces the magic damage you take by 1/2/3/4/5%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 5,
@@ -339,7 +339,7 @@
     {
       "talent_id": "sun_cleric_seraphim_seraphim_20",
       "name": "Seraphim",
-      "description": "Reduces the cooldown of Gavel of Light and Dawnbreak by 4% per rank.",
+      "description": "Reduces the cooldown of Gavel of Light by 0/0/0/1/1 turns. Reduces the cooldown of Dawnbreak by 1/1/2/2/3 turns.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -376,7 +376,7 @@
     {
       "talent_id": "sun_cleric_seraphim_sol_invictus",
       "name": "Sol Invictus",
-      "description": "Increases the threat you generate by 20%.",
+      "description": "Increases the threat you cause by 20%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 1,
@@ -503,7 +503,7 @@
     {
       "talent_id": "sun_cleric_seraphim_gleaming_armor",
       "name": "Gleaming Armor",
-      "description": "Reduces spell damage taken by 1% per rank, with an additional reduction above 80% health.",
+      "description": "Reduces the magic damage you take by 1/2/3/4/5%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 5,
@@ -565,7 +565,7 @@
         "trigger": "on_damage_taken",
         "chance": 10,
         "icd": 1,
-        "heal_flat": 45
+        "heal_flat": 90
       }
     },
     {

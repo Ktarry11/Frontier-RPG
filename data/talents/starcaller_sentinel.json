@@ -16,7 +16,7 @@
     {
       "talent_id": "starcaller_sentinel_sentinel_15",
       "name": "Keen Sight",
-      "description": "Increases your ranged Attack Power by 19% of your Intellect per rank.",
+      "description": "You gain ranged Attack Power equal to 19/38/57/76/95% of your Intellect.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -33,7 +33,7 @@
     {
       "talent_id": "starcaller_sentinel_huntress_training",
       "name": "Huntress Training",
-      "description": "Grants haste rating from Intellect at 2% per rank.",
+      "description": "You gain haste equal to 2/4/6/8/10% of your Intellect.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -48,7 +48,7 @@
     {
       "talent_id": "starcaller_sentinel_eye_of_elune",
       "name": "Eye of Elune",
-      "description": "Increases critical strike chance by 1% per rank.",
+      "description": "Increases your critical strike chance with attacks and spells by 1/2/3/4/5%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -64,7 +64,7 @@
     {
       "talent_id": "starcaller_sentinel_lunar_focus",
       "name": "Lunar Focus",
-      "description": "Increases Hit rating by 2 per rank.",
+      "description": "Increases your chance to hit by 1/2/3/4/5%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -115,7 +115,7 @@
     {
       "talent_id": "starcaller_sentinel_true_aim",
       "name": "True Aim",
-      "description": "Reduces the Energy cost of Moon Arrow by 3% per rank.",
+      "description": "Moon Arrow costs 5/10/15/20/25% less.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -123,7 +123,7 @@
       "hex_x": -1,
       "hex_y": -4,
       "effects": {
-        "ability_starcaller_moon_arrow_cost_pct": 0.03
+        "ability_starcaller_moon_arrow_cost_pct": 0.05
       },
       "connected_to": [
         "starcaller_sentinel_huntress_training"
@@ -159,7 +159,7 @@
     {
       "talent_id": "starcaller_sentinel_starfury",
       "name": "Starfury",
-      "description": "Increases the critical strike damage of your spells by 20% per rank.",
+      "description": "Your spell critical strikes deal 20/40/60/80/100% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -220,7 +220,7 @@
     {
       "talent_id": "starcaller_sentinel_lunar_splinters",
       "name": "Lunar Splinters",
-      "description": "Increases Starfire Shot, Lunar Lance and Trueshot damage by 3% per rank.",
+      "description": "Starfire Shot, Lunar Lance and Trueshot deal 3/6/9/12/15% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 5,
@@ -449,7 +449,7 @@
     {
       "talent_id": "starcaller_sentinel_stellar_drift",
       "name": "Stellar Fury",
-      "description": "Starcall deals 15% more damage.",
+      "description": "Starcall deals 3/6/9/12/15% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 5,

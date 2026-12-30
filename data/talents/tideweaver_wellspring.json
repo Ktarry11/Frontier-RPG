@@ -115,7 +115,7 @@
     {
       "talent_id": "tideweaver_wellspring_high_water_mark",
       "name": "High-Water Mark",
-      "description": "High Water's chance to heal critically is 2% higher per rank.",
+      "description": "High Water's chance to heal critically is 5% higher per rank.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -123,7 +123,7 @@
       "hex_x": 0.0,
       "hex_y": -4,
       "effects": {
-        "ability_tideweaver_high_water_crit": 2
+        "ability_tideweaver_high_water_crit": 5
       },
       "connected_to": [
         "tideweaver_wellspring_spring_fed"
@@ -133,7 +133,7 @@
     {
       "talent_id": "tideweaver_wellspring_clean_blood",
       "name": "Clean Blood",
-      "description": "Cleanse the Blood costs half as much Mana.",
+      "description": "Cleanse the Blood costs 50% less Mana.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 1,
@@ -151,7 +151,7 @@
     {
       "talent_id": "tideweaver_wellspring_two_rivers",
       "name": "Two Rivers",
-      "description": "The tide rises by itself each turn with your currents on two allies instead of three.",
+      "description": "The tide rises by itself each turn while your currents are on 2 allies, instead of 3.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 1,
@@ -223,7 +223,7 @@
     {
       "talent_id": "tideweaver_wellspring_spring_shield",
       "name": "Spring Shield",
-      "description": "The shield from Spring Tide is 50% larger per rank, still up to 15% of an ally's maximum health.",
+      "description": "The shield from Spring Tide absorbs 50% more per rank, up to 15% of an ally's maximum health.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 2,
@@ -313,7 +313,7 @@
     {
       "talent_id": "tideweaver_wellspring_brimming_spring",
       "name": "Brimming Spring",
-      "description": "Holding Full Spring, your currents grow 3% more each turn per rank.",
+      "description": "Full Spring makes your currents grow another 3% each turn per rank.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -385,7 +385,7 @@
     {
       "talent_id": "tideweaver_wellspring_spring_eternal",
       "name": "Spring Eternal",
-      "description": "Spring's Return no longer ends the currents it pays for, but gives back half as much.",
+      "description": "Spring's Return no longer ends your currents, but restores half as much Mana.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 1,
@@ -457,7 +457,7 @@
     {
       "talent_id": "tideweaver_wellspring_endless_spring",
       "name": "Endless Spring",
-      "description": "Currents ended by Spring Tide come back, healing for half as much.",
+      "description": "Currents ended by Spring Tide are applied again, healing for 50% as much.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -475,7 +475,7 @@
     {
       "talent_id": "tideweaver_wellspring_golden_pulse",
       "name": "Golden Pulse",
-      "description": "High Water also makes every current you have on that ally heal right away. The currents keep the turns they had left.",
+      "description": "High Water also makes each of your currents on that ally heal once right away, without shortening them.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -493,7 +493,7 @@
     {
       "talent_id": "tideweaver_wellspring_mothers_patience",
       "name": "Mother's Patience",
-      "description": "Each turn that starts with your tide at its crest gives you back 3% of your maximum Mana.",
+      "description": "Each turn that you start with your tide at its crest restores 3% of your maximum Mana.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,

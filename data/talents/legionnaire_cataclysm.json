@@ -15,7 +15,7 @@
     {
       "talent_id": "legionnaire_cataclysm_good_arm",
       "name": "Good Arm",
-      "description": "Increases the damage of your strikes and throws by 2% per rank, whatever they turn into.",
+      "description": "Increases the damage of your strikes and throws by 2% per rank, whatever kind of damage they deal.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -133,7 +133,7 @@
     {
       "talent_id": "legionnaire_cataclysm_full_stretch",
       "name": "Full Stretch",
-      "description": "Draw Back builds 5 more Force per rank.",
+      "description": "Draw Back gives you 5 more Force per rank.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -151,7 +151,7 @@
     {
       "talent_id": "legionnaire_cataclysm_quick_wrist",
       "name": "Quick Wrist",
-      "description": "Force Bolt builds 4 more Force per rank.",
+      "description": "Force Bolt gives you 4 more Force per rank.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -169,7 +169,7 @@
     {
       "talent_id": "legionnaire_cataclysm_set_his_feet",
       "name": "Set His Feet",
-      "description": "A hit no longer knocks your Force away, and a stun no longer costs you a draw.",
+      "description": "Being hit no longer costs you Force, and being stunned no longer cancels Draw Back.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 1,
@@ -187,7 +187,7 @@
     {
       "talent_id": "legionnaire_cataclysm_fills_the_room",
       "name": "Fills the Room",
-      "description": "A drawn throw hits the others for 4% more per rank.",
+      "description": "After Draw Back, your throws deal another 4% of their damage per rank to the other enemies they hit.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -223,7 +223,7 @@
     {
       "talent_id": "legionnaire_cataclysm_drawn_to_the_ear",
       "name": "Drawn to the Ear",
-      "description": "Each draw makes your next throw 5% stronger per rank.",
+      "description": "Each Draw Back increases the damage of your next throw by another 5% per rank.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -259,7 +259,7 @@
     {
       "talent_id": "legionnaire_cataclysm_comes_down_twice",
       "name": "Comes Down Twice",
-      "description": "Over Live Air, Faultline's second hit is 10% stronger per rank.",
+      "description": "On Live Air, the second hit of Faultline deals 10% more damage per rank.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 2,
@@ -313,7 +313,7 @@
     {
       "talent_id": "legionnaire_cataclysm_always_comes_back",
       "name": "Always Comes Back",
-      "description": "After Hurl the Shield, your shield's back at once and you can draw right away.",
+      "description": "You can use Draw Back right after Hurl the Shield, without waiting a turn for your shield.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 1,
@@ -403,7 +403,7 @@
     {
       "talent_id": "legionnaire_cataclysm_more_sky",
       "name": "More Sky",
-      "description": "Drop the Sky deals 5% more per rank for each kind of ground you've left.",
+      "description": "Drop the Sky deals another 5% damage per rank for each of Broken Ground, Scorched Ground and Live Air you have active.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 2,
@@ -457,7 +457,7 @@
     {
       "talent_id": "legionnaire_cataclysm_no_time_to_draw",
       "name": "No Time to Draw",
-      "description": "Throws change the ground even when you haven't drawn back for them.",
+      "description": "Faultline, Cinderfall and Chain Discharge leave their ground effect even without Draw Back.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -475,7 +475,7 @@
     {
       "talent_id": "legionnaire_cataclysm_still_smoking",
       "name": "Still Smoking",
-      "description": "Drop the Sky no longer uses up the ground.",
+      "description": "Drop the Sky no longer removes your ground effects.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -493,7 +493,7 @@
     {
       "talent_id": "legionnaire_cataclysm_keeps_rolling",
       "name": "It Keeps Rolling",
-      "description": "When a throw strikes critically, there's a 30% chance that you're drawn back once for the next one and get 20 Force.",
+      "description": "When a throw strikes critically, you have a 30% chance to gain one Draw Back for free and 20 Force.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,

@@ -16,7 +16,7 @@
     {
       "talent_id": "cultist_godblade_void_strength",
       "name": "Void Strength",
-      "description": "Increases Shadow spell damage and spell hit scaling from Strength by 2% per rank.",
+      "description": "You gain spell power equal to 2/4/6/8/10% of your Strength.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -32,7 +32,7 @@
     {
       "talent_id": "cultist_godblade_voidguard",
       "name": "Voidguard",
-      "description": "Grants parry rating from Intellect and hit rating from Strength, at 2% per rank.",
+      "description": "You gain parry rating equal to 2/4/6/8/10% of your Intellect.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -70,7 +70,7 @@
     {
       "talent_id": "cultist_godblade_maker_of_miseries",
       "name": "Maker of Miseries",
-      "description": "Reduces all spell and ability Mana costs by 2% per rank.",
+      "description": "Your skills cost 2/4/6/8/10% less.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -566,7 +566,7 @@
     {
       "talent_id": "cultist_godblade_broken_mind",
       "name": "Broken Mind",
-      "description": "Stuns used against you are 5% shorter per rank.",
+      "description": "Stuns on you last 10/20/30/40% shorter.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 4,
@@ -574,7 +574,7 @@
       "hex_x": -1,
       "hex_y": -4,
       "effects": {
-        "stun_duration_reduction_pct": 0.05
+        "stun_duration_reduction_pct": 0.1
       },
       "connected_to": [
         "cultist_godblade_voidguard"

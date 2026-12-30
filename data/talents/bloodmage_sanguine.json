@@ -16,7 +16,7 @@
     {
       "talent_id": "bloodmage_sanguine_atheranns_wickedness",
       "name": "Atherann's Wickedness",
-      "description": "Increases your Shadow spell damage by up to 9% and your chance to hit by up to 3%.",
+      "description": "Increases your chance to hit with attacks and spells by 1/2/3%. Increases your Shadow damage by 3/6/9%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -38,7 +38,7 @@
     {
       "talent_id": "bloodmage_sanguine_cunning_of_atherann",
       "name": "Cunning of Atherann",
-      "description": "Increases your spell damage by 12% of your Stamina and 12% of your Spirit.",
+      "description": "You gain spell power equal to 4/8/12% of your Stamina. You gain spell power equal to 8/16/24% of your Spirit.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -56,7 +56,7 @@
     {
       "talent_id": "bloodmage_sanguine_darkfallens_embrace",
       "name": "Darkfallen's Embrace",
-      "description": "Increases your haste by up to 6%.",
+      "description": "Increases your haste by 2/4/6%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -72,7 +72,7 @@
     {
       "talent_id": "bloodmage_sanguine_blood_banquet",
       "name": "Blood Banquet",
-      "description": "Increases the damage of Valanar's Vengeance and Taldaram's Torment by up to 15%.",
+      "description": "Valanar's Vengeance and Taldaram's Torment deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -89,7 +89,7 @@
     {
       "talent_id": "bloodmage_sanguine_night_feast",
       "name": "Night Feast",
-      "description": "Increases the damage of Bloodbolt by 21%.",
+      "description": "Bloodbolt deals 7/14/21% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -165,7 +165,7 @@
     {
       "talent_id": "bloodmage_sanguine_the_cup_runneth_over",
       "name": "The Cup Runneth Over",
-      "description": "Increases the damage of Bloodmoon Blast, Taldaram's Torment and Bloodbolt by 12%.",
+      "description": "Bloodmoon Blast, Taldaram's Torment and Bloodbolt deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -224,7 +224,7 @@
     {
       "talent_id": "bloodmage_sanguine_blood_princes_command",
       "name": "Blood Prince's Command",
-      "description": "Increases the critical strike chance of Bloodbolt by 15%.",
+      "description": "Increases the critical strike chance of Bloodbolt by 5/10/15%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -274,7 +274,7 @@
     {
       "talent_id": "bloodmage_sanguine_lifedrinker",
       "name": "Lifedrinker",
-      "description": "Increases the damage of Vampiric Fang by 15%.",
+      "description": "Vampiric Fang deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -292,7 +292,7 @@
     {
       "talent_id": "bloodmage_sanguine_dominion_of_blood",
       "name": "Dominion of Blood",
-      "description": "Vampiric Fang heals you for 27% more.",
+      "description": "Vampiric Fang heals for 9/18/27% more.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -347,7 +347,7 @@
     {
       "talent_id": "bloodmage_sanguine_enthraller",
       "name": "Enthraller",
-      "description": "Increases the critical strike chance of Valanar's Vengeance and Keleseth's Calamity by 6%.",
+      "description": "Increases the critical strike chance of Valanar's Vengeance and Keleseth's Calamity by 4/8/12%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -355,8 +355,8 @@
       "hex_x": 2,
       "hex_y": -2,
       "effects": {
-        "ability_bloodmage_valanars_vengeance_crit": 2.0,
-        "ability_bloodmage_keleseths_calamity_crit": 2.0
+        "ability_bloodmage_valanars_vengeance_crit": 4,
+        "ability_bloodmage_keleseths_calamity_crit": 4
       },
       "connected_to": [
         "bloodmage_sanguine_blood_princes_command"
@@ -534,7 +534,7 @@
     {
       "talent_id": "bloodmage_sanguine_fearmonger",
       "name": "Fearmonger",
-      "description": "Increases the damage your damage-over-time spells deal by 15%.",
+      "description": "Your damage over time effects deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -553,7 +553,7 @@
     {
       "talent_id": "bloodmage_sanguine_dark_presence",
       "name": "Dark Presence",
-      "description": "Increases your haste by 3%.",
+      "description": "Increases your haste by 1/2/3%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -638,7 +638,7 @@
     {
       "talent_id": "bloodmage_sanguine_reckless_abandon",
       "name": "Reckless Abandon",
-      "description": "Increases your spell critical strike chance by 6%.",
+      "description": "Increases your spell critical strike chance by 2/4/6%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -657,7 +657,7 @@
     {
       "talent_id": "bloodmage_sanguine_blood_lord",
       "name": "Blood Lord",
-      "description": "Increases your spell damage by up to 9%.",
+      "description": "Increases your spell damage by 3/6/9%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -675,7 +675,7 @@
     {
       "talent_id": "bloodmage_sanguine_vampyr_lord",
       "name": "Vampyr Lord",
-      "description": "Increases the damage of Keleseth's Calamity by 18%.",
+      "description": "Keleseth's Calamity deals 6/12/18% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,

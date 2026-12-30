@@ -32,7 +32,7 @@
     {
       "talent_id": "stormbringer_wind_power_the_elements",
       "name": "Power the Elements",
-      "description": "Increases the damage your Air Elemental deals by 9% and your spell damage by 3%.",
+      "description": "Your pet deals 3/6/9% more damage. Increases your spell damage by 1/2/3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -49,7 +49,7 @@
     {
       "talent_id": "stormbringer_wind_master_elementalist",
       "name": "Master Elementalist",
-      "description": "Increases the damage of Shock by 6% and Aeroblast by 12%.",
+      "description": "Shock and Aeroblast deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -57,7 +57,7 @@
       "hex_x": -1,
       "hex_y": -6,
       "effects": {
-        "ability_stormbringer_shock_damage": 0.02,
+        "ability_stormbringer_shock_damage": 0.04,
         "ability_stormbringer_aeroblast_damage": 0.04
       },
       "connected_to": [],
@@ -66,7 +66,7 @@
     {
       "talent_id": "stormbringer_wind_air_flow",
       "name": "Air Flow",
-      "description": "Reduces the mana cost of Aeroblast by 21%.",
+      "description": "Aeroblast costs 7/14/21% less.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -110,7 +110,7 @@
     {
       "talent_id": "stormbringer_wind_invigoration",
       "name": "Invigoration",
-      "description": "Increases the damage your Air Elemental deals by a further 12%.",
+      "description": "Your pet deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -146,7 +146,7 @@
     {
       "talent_id": "stormbringer_wind_unrelenting_winds",
       "name": "Unrelenting Winds",
-      "description": "Increases the critical strike chance of your wind spells by 9%.",
+      "description": "Increases the critical strike chance of Freewind by 4/8/12%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -154,7 +154,7 @@
       "hex_x": -1,
       "hex_y": -4,
       "effects": {
-        "ability_stormbringer_freewind_crit": 3.0
+        "ability_stormbringer_freewind_crit": 4
       },
       "connected_to": [
         "stormbringer_wind_master_elementalist"
@@ -164,7 +164,7 @@
     {
       "talent_id": "stormbringer_wind_quickdraft",
       "name": "Quickdraft",
-      "description": "Increases the duration of Gust of Wind by 1 turn and the damage of your wind spells by 9%.",
+      "description": "Gust of Wind lasts 1 turn longer. Freewind deals 9% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 1,
@@ -233,7 +233,7 @@
     {
       "talent_id": "stormbringer_wind_cyclones_embrace",
       "name": "Cyclone's Embrace",
-      "description": "Increases the amount Kiss of the Clouds absorbs by 99%.",
+      "description": "Kiss of the Clouds is 33/66/99% stronger.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -283,7 +283,7 @@
     {
       "talent_id": "stormbringer_wind_focal_point",
       "name": "Focal Point",
-      "description": "Your Tailwind and Clear Skies last a turn longer, and your spell critical strike chance rises by 5%.",
+      "description": "Increases your spell critical strike chance by 5%. Tailwind and Clear Skies last 1 turn longer.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 1,
@@ -321,7 +321,7 @@
     {
       "talent_id": "stormbringer_wind_flow",
       "name": "Flow",
-      "description": "Increases the healing of Invigorating Surge by 21%.",
+      "description": "Invigorating Surge heals for 7/14/21% more.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -339,7 +339,7 @@
     {
       "talent_id": "stormbringer_wind_everlasting_invigoration",
       "name": "Everlasting Invigoration",
-      "description": "Increases the health and armour of your Air Elemental by 15%.",
+      "description": "Your pet has 5/10/15% more health. Your pet has 10/20/30% more armor.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -359,7 +359,7 @@
     {
       "talent_id": "stormbringer_wind_hurricanes",
       "name": "Hurricanes",
-      "description": "Increases all damage you deal by 9%.",
+      "description": "Increases all the damage you deal by 3/6/9%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -463,7 +463,7 @@
     {
       "talent_id": "stormbringer_wind_child_of_the_storm",
       "name": "Child of the Storm",
-      "description": "Reduces the cooldown of Razorwind and Gust of Wind by 21%.",
+      "description": "Reduces the cooldown of Razorwind and Gust of Wind by 0/1/1 turns.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -482,7 +482,7 @@
     {
       "talent_id": "stormbringer_wind_unbound_elementalist",
       "name": "Unbound Elementalist",
-      "description": "Increases the damage your Air Elemental deals by a further 15%.",
+      "description": "Your pet deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -522,7 +522,7 @@
     {
       "talent_id": "stormbringer_wind_aeromancy",
       "name": "Aeromancy",
-      "description": "Increases the healing of Invigorating Surge by a further 15% and your spell critical strike chance by 6%.",
+      "description": "Increases your spell critical strike chance by 2/4/6%. Invigorating Surge heals for 5/10/15% more.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -541,7 +541,7 @@
     {
       "talent_id": "stormbringer_wind_surge_of_might",
       "name": "Surge of Might",
-      "description": "Every one of your party buffs lasts a turn longer, and your spell damage rises by 10%.",
+      "description": "Increases your spell damage by 10%. Clear Skies, Tailwind, Aerodynamics and Kiss of the Clouds last 1 turn longer.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -564,7 +564,7 @@
     {
       "talent_id": "stormbringer_wind_gale_force",
       "name": "Gale Force",
-      "description": "Increases the critical strike damage of your spells by 20% per rank.",
+      "description": "Your spell critical strikes deal 20/40/60/80/100% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 5,

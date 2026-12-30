@@ -53,7 +53,7 @@
     {
       "talent_id": "primalist_geomancy_stoneskin",
       "name": "Stoneskin",
-      "description": "Increases your Armor by up to 150% of your Intellect.",
+      "description": "You gain armor equal to 50/100/150% of your Intellect.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -96,7 +96,7 @@
     {
       "talent_id": "primalist_geomancy_molten_fervor",
       "name": "Molten Fervor",
-      "description": "Increases your haste by up to 6%.",
+      "description": "Increases your haste by 2/4/6%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -226,7 +226,7 @@
     {
       "talent_id": "primalist_geomancy_everlasting_rage",
       "name": "Everlasting Rage",
-      "description": "Increases the duration of Seismic Tremor by 1 turn per rank.",
+      "description": "Seismic Tremor lasts 1/2 turns longer.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -344,7 +344,7 @@
     {
       "talent_id": "primalist_geomancy_therazanes_might",
       "name": "Therazane's Might",
-      "description": "Increases the critical strike chance of Terrasurge by 8% per rank.",
+      "description": "Increases the critical strike chance of Terrasurge by 8/16/24%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -362,7 +362,7 @@
     {
       "talent_id": "primalist_geomancy_stone_tosser",
       "name": "Stone Tosser",
-      "description": "Increases your spell power by up to 18% of your Intellect.",
+      "description": "You gain spell power equal to 6/12/18% of your Intellect.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -416,7 +416,7 @@
     {
       "talent_id": "primalist_geomancy_magmatism",
       "name": "Magmatism",
-      "description": "Increases the damage of Magma Fissure by 12%.",
+      "description": "Magma Fissure deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -452,7 +452,7 @@
     {
       "talent_id": "primalist_geomancy_cave_dweller",
       "name": "Cave Dweller",
-      "description": "Increases your maximum mana by up to 6%.",
+      "description": "Increases your maximum Mana by 3/6/9%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -460,7 +460,7 @@
       "hex_x": -2,
       "hex_y": 2,
       "effects": {
-        "max_mana_pct": 0.02
+        "max_mana_pct": 0.03
       },
       "connected_to": [
         "primalist_geomancy_stone_tosser"
@@ -505,7 +505,7 @@
     {
       "talent_id": "primalist_geomancy_seismic_tremor",
       "name": "Improved Seismic Tremor",
-      "description": "Increases the damage of your Seismic Tremor by 20%.",
+      "description": "Seismic Tremor deals 20% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 1,
@@ -526,7 +526,7 @@
     {
       "talent_id": "primalist_geomancy_therazanes_blessing",
       "name": "Therazane's Blessing",
-      "description": "Increases the damage your damage-over-time effects deal by up to 9%.",
+      "description": "Your damage over time effects deal 3/6/9% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,

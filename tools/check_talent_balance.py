@@ -180,7 +180,7 @@ def main():
                 # from its extra ranks unless its `effects` scale too - the
                 # player pays for ranks that cannot do anything.
                 if (proc["chance"] >= 100 and node.max_points > 1
-                        and not node.effects):
+                        and not node.effects and not proc.get("rank_scale")):
                     failures.append(
                         f"{cls}: {node.name} is {node.max_points} ranks but its proc is "
                         f"already 100% at rank 1 and it has no scaling effects - "

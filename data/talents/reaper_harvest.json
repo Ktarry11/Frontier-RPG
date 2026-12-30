@@ -16,7 +16,7 @@
     {
       "talent_id": "reaper_harvest_bountiful_harvest",
       "name": "Bountiful Harvest",
-      "description": "Increases the damage of Reap and Murder by 15%.",
+      "description": "Reap and Murder deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -33,7 +33,7 @@
     {
       "talent_id": "reaper_harvest_maw_knight",
       "name": "Maw Knight",
-      "description": "Increases the critical strike chance of Doomrend by 6%.",
+      "description": "Increases the critical strike chance of Doomrend by 4/8/12%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -41,7 +41,7 @@
       "hex_x": -2,
       "hex_y": -6,
       "effects": {
-        "ability_reaper_doomrend_crit": 2.0
+        "ability_reaper_doomrend_crit": 4
       },
       "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the critical strike chance of Doomrend by 5%.' PORTS EXACTLY, doubled for the two ranks. Doomrend generates 15 souls and is the opener this tree keeps coming back to - three later nodes read it. Was a pure scalar on our side. Per-ability crit keys are PERCENTAGE POINTS, unlike the damage keys above, which are fractions; the two sit side by side all over this project and read opposite ways."
@@ -49,7 +49,7 @@
     {
       "talent_id": "reaper_harvest_sanguine_harvester",
       "name": "Sanguine Harvester",
-      "description": "Increases your haste by 18%.",
+      "description": "Increases your haste by 6/12/18%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -66,7 +66,7 @@
     {
       "talent_id": "reaper_harvest_dark_fate",
       "name": "Dark Fate",
-      "description": "Reduces the mana cost of Crow's Harvest and Wraithblade by 21%.",
+      "description": "Crow's Harvest and Wraithblade cost 7/14/21% less.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -83,7 +83,7 @@
     {
       "talent_id": "reaper_harvest_crimson_wraith",
       "name": "Crimson Wraith",
-      "description": "Increases your physical critical damage by 21%.",
+      "description": "Your physical critical strikes deal 7/14/21% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -124,7 +124,7 @@
     {
       "talent_id": "reaper_harvest_hemorrhage",
       "name": "Hemorrhage",
-      "description": "Increases your damage against enemies below 35% health by 15%.",
+      "description": "You deal 5/10/15% more damage to enemies below 35% health.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -182,7 +182,7 @@
     {
       "talent_id": "reaper_harvest_genocide",
       "name": "Genocide",
-      "description": "Increases the damage and critical damage of Slaughter by 21%.",
+      "description": "Slaughter deals 4/8/12% more damage. Critical strikes with Slaughter deal 7/14/21% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -355,7 +355,7 @@
     {
       "talent_id": "reaper_harvest_doomer",
       "name": "Doomer",
-      "description": "Increases the damage of Doomrend and Slaughter by 15%.",
+      "description": "Doomrend and Slaughter deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -392,7 +392,7 @@
     {
       "talent_id": "reaper_harvest_executioner",
       "name": "Executioner",
-      "description": "Increases your critical strike chance by 18% of your Strength, and your damage against enemies below 35% health by a further 18%.",
+      "description": "You gain critical strike rating equal to 7/14/21% of your Strength. You deal 6/12/18% more damage to enemies below 35% health.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -413,7 +413,7 @@
     {
       "talent_id": "reaper_harvest_unbound",
       "name": "Unbound",
-      "description": "Increases the damage of Reliquary of the Lost by 21% and your physical critical damage by a further 15%.",
+      "description": "Your physical critical strikes deal 5/10/15% more damage. Reliquary of the Lost deals 7/14/21% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -432,7 +432,7 @@
     {
       "talent_id": "reaper_harvest_callous_soul",
       "name": "Callous Soul",
-      "description": "Increases your armor penetration by 60.",
+      "description": "Your attacks ignore 20/40/60 of an enemy's armor.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -450,7 +450,7 @@
     {
       "talent_id": "reaper_harvest_blood_wraith",
       "name": "Blood Wraith",
-      "description": "Increases the damage of Wraithblade by 27% and reduces its mana cost by a further 15%.",
+      "description": "Wraithblade deals 9/18/27% more damage. Wraithblade costs 5/10/15% less.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,

@@ -16,7 +16,7 @@
     {
       "talent_id": "chronomancer_time_sands_of_life",
       "name": "Sands of Life",
-      "description": "Increases your healing power by 12% of your Spirit.",
+      "description": "You gain Healing Power equal to 4/8/12% of your Spirit.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -32,7 +32,7 @@
     {
       "talent_id": "chronomancer_time_patient_mending",
       "name": "Patient Mending",
-      "description": "Increases the duration of your heal over time effects by 21%.",
+      "description": "Your heal over time effects last 7/14/21% longer.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -48,7 +48,7 @@
     {
       "talent_id": "chronomancer_time_time_wizard",
       "name": "Time Wizard",
-      "description": "Increases the critical strike chance of Reverse Wound, Epoch and Correct the Mistake by 6%.",
+      "description": "Increases the critical strike chance of Reverse Wound, Epoch and Correct the Mistake by 2/4/6%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -66,7 +66,7 @@
     {
       "talent_id": "chronomancer_time_timeless",
       "name": "Timeless",
-      "description": "Reduces the mana cost of your healing spells by 9%.",
+      "description": "Your healing skills cost 3/6/9% less.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -82,7 +82,7 @@
     {
       "talent_id": "chronomancer_time_carbon_dating",
       "name": "Carbon Dating",
-      "description": "Increases the healing of Epoch by 12%.",
+      "description": "Epoch heals for 4/8/12% more.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -234,7 +234,7 @@
     {
       "talent_id": "chronomancer_time_time_beacon",
       "name": "Time Beacon",
-      "description": "Increases the duration of Accelerated Recovery by 3 turns.",
+      "description": "Accelerated Recovery lasts 3 turns longer.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 1,
@@ -328,7 +328,7 @@
     {
       "talent_id": "chronomancer_time_chronicler",
       "name": "Chronicler",
-      "description": "Increases the duration of your heal over time effects by a further 24% and their healing by 9%.",
+      "description": "Your heal over time effects last 8/16/24% longer. Increases your Healing Power by 3/6/9%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -381,7 +381,7 @@
     {
       "talent_id": "chronomancer_time_cycling_aeons",
       "name": "Cycling Aeons",
-      "description": "Reduces the cooldown of your Aeons by 39%.",
+      "description": "Reduces the cooldown of Aeon of Protection, Aeon of Renewal and Aeon of Oblivion by 0/1/1 turns.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -428,7 +428,7 @@
     {
       "talent_id": "chronomancer_time_mark_of_order",
       "name": "Mark of Order",
-      "description": "Increases your healing done by 6% and the healing of Reverse Wound by a further 12%.",
+      "description": "Increases your Healing Power by 2/4/6%. Reverse Wound heals for 4/8/12% more.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -467,7 +467,7 @@
           "name": "Overcorrection",
           "effect_type": "hot",
           "duration": 4,
-          "potency": 18,
+          "potency": 45,
           "dispel_type": null,
           "on_target": false
         }
@@ -477,7 +477,7 @@
     {
       "talent_id": "chronomancer_time_titans_gaze",
       "name": "Titan's Gaze",
-      "description": "Reduces all damage you take by 6% and increases your maximum health by 6%.",
+      "description": "Reduces all damage you take by 2/4/6%. Increases your maximum health by 2/4/6%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -521,7 +521,7 @@
     {
       "talent_id": "chronomancer_time_compounded_moment",
       "name": "Compounded Moment",
-      "description": "Increases the critical strike damage of your spells by 20% per rank.",
+      "description": "Your spell critical strikes deal 20/40/60/80/100% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 5,
@@ -558,7 +558,7 @@
     {
       "talent_id": "chronomancer_time_rippling_power",
       "name": "Rippling Power",
-      "description": "Increases your Spirit by 2% per point.",
+      "description": "Increases your Spirit by 4/8/12%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -566,7 +566,7 @@
       "hex_x": 3,
       "hex_y": 4,
       "effects": {
-        "spirit_pct": 2.0
+        "spirit_pct": 4
       },
       "connected_to": [
         "chronomancer_time_compounded_moment"
@@ -576,7 +576,7 @@
     {
       "talent_id": "chronomancer_time_empowered_restoration",
       "name": "Empowered Restoration",
-      "description": "Increases your healing done by 2% per point.",
+      "description": "Increases your healing by 2/4/6%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -594,7 +594,7 @@
     {
       "talent_id": "chronomancer_time_unnoticed_moments",
       "name": "Unnoticed Moments",
-      "description": "Reduces the threat your healing generates by 10% per rank.",
+      "description": "Your healing causes 10/20/30% less threat.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,

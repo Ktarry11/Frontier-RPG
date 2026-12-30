@@ -16,7 +16,7 @@
     {
       "talent_id": "primalist_wildwalker_wild_rampage",
       "name": "Wild Rampage",
-      "description": "Increases your attack power by up to 9% and your chance to hit by up to 3%.",
+      "description": "Increases your Attack Power by 3/6/9%. Increases your chance to hit by 1/2/3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -33,7 +33,7 @@
     {
       "talent_id": "primalist_wildwalker_raptor_talons_passive",
       "name": "Raptor Talons",
-      "description": "Increases your Strength by up to 9%.",
+      "description": "Increases your Strength by 3/6/9%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -49,7 +49,7 @@
     {
       "talent_id": "primalist_wildwalker_rending_claws",
       "name": "Rending Claws",
-      "description": "Increases the damage your damage-over-time effects deal by 4% per rank.",
+      "description": "Your damage over time effects deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -65,7 +65,7 @@
     {
       "talent_id": "primalist_wildwalker_pulverize",
       "name": "Pulverize",
-      "description": "Increases the critical strike chance of Totemic Smash by 4% per rank.",
+      "description": "Increases the critical strike chance of Totemic Smash by 4/8/12%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -81,7 +81,7 @@
     {
       "talent_id": "primalist_wildwalker_wild_rage",
       "name": "Wild Rage",
-      "description": "Rylak's Bite no longer costs Rage.",
+      "description": "Rylak's Bite costs 33/66/99% less.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -246,7 +246,7 @@
           "name": "Rent Flesh",
           "effect_type": "dot",
           "duration": 4,
-          "potency": 18,
+          "potency": 34,
           "max_stacks": 2,
           "damage_school": "physical",
           "on_target": true
@@ -275,7 +275,7 @@
     {
       "talent_id": "primalist_wildwalker_earthshaker",
       "name": "Earthshaker",
-      "description": "Increases the damage dealt by your Seismic abilities by 6%.",
+      "description": "Seismic Crash, Seismic Tremor and Seismic Wave deal 2/4/6% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -295,7 +295,7 @@
     {
       "talent_id": "primalist_wildwalker_packmaster",
       "name": "Packmaster",
-      "description": "Increases your pet's damage by 5% and its health by 5% per rank.",
+      "description": "Your pet deals 3/6/9% more damage. Your pet has 5/10/15% more health.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -303,7 +303,7 @@
       "hex_x": 2,
       "hex_y": -2,
       "effects": {
-        "pet_damage": 0.02,
+        "pet_damage": 0.03,
         "pet_health": 0.05
       },
       "connected_to": [
@@ -315,7 +315,7 @@
     {
       "talent_id": "primalist_wildwalker_primal_rush",
       "name": "Improved Primal Rush",
-      "description": "Increases the damage of your Primal Rush by 20%.",
+      "description": "Primal Rush deals 20% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 1,
@@ -395,7 +395,7 @@
     {
       "talent_id": "primalist_wildwalker_wild_vigor",
       "name": "Wild Vigor",
-      "description": "Increases your maximum health by 2% per rank.",
+      "description": "Increases your maximum health by 2/4/6%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -550,7 +550,7 @@
     {
       "talent_id": "primalist_wildwalker_primal_instincts",
       "name": "Primal Instincts",
-      "description": "Increases your physical critical strike chance by 1% per rank.",
+      "description": "Increases your physical critical strike chance by 1/2/3%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -568,7 +568,7 @@
     {
       "talent_id": "primalist_wildwalker_elemental_berserker",
       "name": "Elemental Berserker",
-      "description": "Increases the area damage dealt by Totemic Smash and Primal Shred by 30%.",
+      "description": "Increases your area damage by 30%.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,

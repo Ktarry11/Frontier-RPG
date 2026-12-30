@@ -15,7 +15,7 @@
     {
       "talent_id": "druid_feral_ferocity",
       "name": "Ferocity",
-      "description": "Reduces the cost of your Maul, Swipe, Claw, Rake and Mangle by 1 per rank.",
+      "description": "Maul, Swipe, Claw, Rake and Mangle cost 1/2/3/4/5 less Rage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -36,7 +36,7 @@
     {
       "talent_id": "druid_feral_feral_aggression",
       "name": "Feral Aggression",
-      "description": "Increases the damage of your Ferocious Bite by 3% per rank.",
+      "description": "Ferocious Bite deals 3/6/9/12/15% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -52,7 +52,7 @@
     {
       "talent_id": "druid_feral_feral_instinct",
       "name": "Feral Instinct",
-      "description": "Increases the damage of your Swipe by 10% per rank.",
+      "description": "Swipe deal 10/20/30% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -71,7 +71,7 @@
     {
       "talent_id": "druid_feral_savage_fury",
       "name": "Savage Fury",
-      "description": "Increases the damage of your Claw, Rake, Mangle and Maul by 10% per rank.",
+      "description": "Claw, Rake, Mangle and Maul deal 10/20% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -92,7 +92,7 @@
     {
       "talent_id": "druid_feral_thick_hide",
       "name": "Thick Hide",
-      "description": "Increases your armor by 3% per rank, and a further 4% of your Agility per rank.",
+      "description": "Increases your armor by 3/6/9%. You gain armor equal to 4/8/12% of your Agility.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -111,7 +111,7 @@
     {
       "talent_id": "druid_feral_feral_swiftness",
       "name": "Feral Swiftness",
-      "description": "Increases your dodge by 2% per rank.",
+      "description": "Increases your chance to dodge by 2/4%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -150,7 +150,7 @@
     {
       "talent_id": "druid_feral_sharpened_claws",
       "name": "Sharpened Claws",
-      "description": "Increases your critical strike chance by 2% per rank.",
+      "description": "Increases your chance to strike critically by 2/4/6%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -168,7 +168,7 @@
     {
       "talent_id": "druid_feral_shredding_attacks",
       "name": "Shredding Attacks",
-      "description": "Reduces the cost of your Shred by 9 per rank.",
+      "description": "Shred costs 9/18 less Energy.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -186,7 +186,7 @@
     {
       "talent_id": "druid_feral_predatory_strikes",
       "name": "Predatory Strikes",
-      "description": "Increases your attack power by 4% per rank.",
+      "description": "Increases your Attack Power by 4/8/12%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -233,7 +233,7 @@
     {
       "talent_id": "druid_feral_primal_precision",
       "name": "Primal Precision",
-      "description": "Increases your chance to hit by 2% per rank.",
+      "description": "Increases your chance to hit by 2/4%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -251,7 +251,7 @@
     {
       "talent_id": "druid_feral_brutal_impact",
       "name": "Brutal Impact",
-      "description": "Increases the duration of your Bash by 1 turn and reduces its cooldown by 1 turn per rank.",
+      "description": "Bash lasts 1/2 turns longer. Reduces the cooldown of Bash by 1/2 turns.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -270,7 +270,7 @@
     {
       "talent_id": "druid_feral_nurturing_instinct",
       "name": "Nurturing Instinct",
-      "description": "You gain healing power equal to 15% of your Agility per rank.",
+      "description": "You gain Healing Power equal to 15/30% of your Agility.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -319,7 +319,7 @@
     {
       "talent_id": "druid_feral_heart_of_the_wild",
       "name": "Heart of the Wild",
-      "description": "Increases your Intellect by 4% per rank and your Agility by 2% per rank.",
+      "description": "Increases your Intellect by 4/8/12/16/20%. Increases your Agility by 2/4/6/8/10%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 5,
@@ -338,7 +338,7 @@
     {
       "talent_id": "druid_feral_survival_of_the_fittest",
       "name": "Survival of the Fittest",
-      "description": "Increases all your attributes by 2% per rank and your armor by 2% per rank.",
+      "description": "Increases all your stats by 2/4/6%. Increases your armor by 2/4/6%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -357,7 +357,7 @@
     {
       "talent_id": "druid_feral_leader_of_the_pack",
       "name": "Leader of the Pack",
-      "description": "Increases your critical strike chance by 5%.",
+      "description": "Increases your chance to strike critically by 5%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 1,
@@ -397,7 +397,7 @@
     {
       "talent_id": "druid_feral_primal_tenacity",
       "name": "Primal Tenacity",
-      "description": "Reduces the duration of stuns by 10% per rank and the damage you take by 2% per rank.",
+      "description": "Stuns on you last 10/20/30% shorter. Reduces all damage you take by 2/4/6%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -416,7 +416,7 @@
     {
       "talent_id": "druid_feral_protector_of_the_pack",
       "name": "Protector of the Pack",
-      "description": "In bear form, increases your attack power by 2% per rank and reduces damage taken by 4% per rank.",
+      "description": "Increases your Attack Power by 2/4/6%. Reduces all damage you take by 4/8/12%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -439,7 +439,7 @@
     {
       "talent_id": "druid_feral_predatory_instincts",
       "name": "Predatory Instincts",
-      "description": "In cat form, increases your critical strike damage by 10% per rank.",
+      "description": "Your physical critical strikes deal 10/20/30% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -476,7 +476,7 @@
     {
       "talent_id": "druid_feral_king_of_the_jungle",
       "name": "King of the Jungle",
-      "description": "In bear form, increases your damage by 5% per rank.",
+      "description": "Increases your Physical damage by 5/10/15%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -516,7 +516,7 @@
     {
       "talent_id": "druid_feral_improved_mangle",
       "name": "Improved Mangle",
-      "description": "Reduces the cost of your Mangle by 3 per rank.",
+      "description": "Mangle costs 3/6/9 less Rage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -534,7 +534,7 @@
     {
       "talent_id": "druid_feral_rend_and_tear",
       "name": "Rend and Tear",
-      "description": "Increases the damage of your Maul and Shred by 4% per rank.",
+      "description": "Maul and Shred deal 4/8/12/16/20% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 5,
@@ -553,7 +553,7 @@
     {
       "talent_id": "druid_feral_primal_gore",
       "name": "Primal Gore",
-      "description": "Increases the damage of your bleeds by 15%.",
+      "description": "Your damage over time effects deal 15% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 1,

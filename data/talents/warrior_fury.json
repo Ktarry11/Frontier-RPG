@@ -15,7 +15,7 @@
     {
       "talent_id": "warrior_fury_armored_to_the_teeth",
       "name": "Armored to the Teeth",
-      "description": "Increases your attack power by 1% per rank.",
+      "description": "Increases your Attack Power by 2/4/6%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -23,7 +23,7 @@
       "hex_x": -2,
       "hex_y": -6,
       "effects": {
-        "attack_power_pct": 1.0
+        "attack_power_pct": 2
       },
       "_source": "WotLK row 0: 'Increases your attack power by 1/2/3 for every 108 armor value you have.' DEPARTURE - armour is not a STAT_CONVERSION_SOURCE, so attack power cannot be derived from it; the sources are strength, agility, intellect, spirit, stamina, ap, attack_power, spell_power, weapon and str_int. Delivered as flat attack power instead. The outgoing version was armor_pct, which is the input side of the real talent rather than its output.",
       "connected_to": []
@@ -31,7 +31,7 @@
     {
       "talent_id": "warrior_fury_booming_voice",
       "name": "Booming Voice",
-      "description": "Increases the duration of your Battle Shout and Demoralizing Shout by 1 turn per rank.",
+      "description": "Battle Shout and Demoralizing Shout last 1/2 turns longer.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 2,
@@ -48,7 +48,7 @@
     {
       "talent_id": "warrior_fury_cruelty",
       "name": "Cruelty",
-      "description": "Increases your critical strike chance by 1% per rank.",
+      "description": "Increases your physical critical strike chance by 1/2/3/4/5%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -64,7 +64,7 @@
     {
       "talent_id": "warrior_fury_improved_cleave",
       "name": "Improved Cleave",
-      "description": "Increases the damage of your Cleave by 15% per rank.",
+      "description": "Cleave deals 15/30/45% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -82,7 +82,7 @@
     {
       "talent_id": "warrior_fury_improved_demoralizing_shout",
       "name": "Improved Demoralizing Shout",
-      "description": "Increases the attack-power reduction of your Demoralizing Shout by 8% per rank.",
+      "description": "Demoralizing Shout is 8/16/24/32/40% stronger.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -100,7 +100,7 @@
     {
       "talent_id": "warrior_fury_piercing_howl",
       "name": "Piercing Howl",
-      "description": "Increases the duration of your Intimidating Shout by 1 turn.",
+      "description": "Intimidating Shout lasts 1 turn longer.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 1,
@@ -164,7 +164,7 @@
           "name": "Blood Craze",
           "effect_type": "hot",
           "duration": 3,
-          "potency": 25,
+          "potency": 34,
           "on_target": false
         }
       }
@@ -172,7 +172,7 @@
     {
       "talent_id": "warrior_fury_commanding_presence",
       "name": "Commanding Presence",
-      "description": "Increases the attack power your Battle Shout grants by 5% per rank.",
+      "description": "Battle Shout is 5/10/15/20/25% stronger.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -190,7 +190,7 @@
     {
       "talent_id": "warrior_fury_dual_wield_specialization",
       "name": "Dual Wield Specialization",
-      "description": "Increases the damage of your off-hand weapon by 5% per rank.",
+      "description": "Your off-hand weapon deals 5/10/15/20/25% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 5,
@@ -211,7 +211,7 @@
     {
       "talent_id": "warrior_fury_precision",
       "name": "Precision",
-      "description": "Increases your chance to hit by 1% per rank.",
+      "description": "Increases your chance to hit by 1/2/3%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -229,7 +229,7 @@
     {
       "talent_id": "warrior_fury_improved_execute",
       "name": "Improved Execute",
-      "description": "Reduces the Rage cost of your Execute by 2 per rank.",
+      "description": "Execute costs 2/4 less Rage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -300,7 +300,7 @@
     {
       "talent_id": "warrior_fury_improved_intercept",
       "name": "Improved Intercept",
-      "description": "Reduces the cooldown of your Intercept by 1 turn per rank.",
+      "description": "Reduces the cooldown of Intercept by 1/2 turns.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -377,7 +377,7 @@
     {
       "talent_id": "warrior_fury_intensify_rage",
       "name": "Intensify Rage",
-      "description": "Reduces the cooldown of your Bloodrage, Berserker Rage and Recklessness by 1 turn per rank.",
+      "description": "Reduces the cooldown of Bloodrage, Berserker Rage and Recklessness by 1/2/3 turns.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -445,7 +445,7 @@
     {
       "talent_id": "warrior_fury_improved_whirlwind",
       "name": "Improved Whirlwind",
-      "description": "Increases the damage of your Whirlwind by 10% per rank.",
+      "description": "Whirlwind deals 10/20% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 2,
@@ -463,7 +463,7 @@
     {
       "talent_id": "warrior_fury_improved_berserker_stance",
       "name": "Improved Berserker Stance",
-      "description": "While in Berserker Stance, increases your Strength by 4% per rank and reduces your threat by 2% per rank.",
+      "description": "Increases your Strength by 4/8/12/16/20%. You cause 2/4/6/8/10% less threat.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 5,
@@ -505,7 +505,7 @@
     {
       "talent_id": "warrior_fury_rampage",
       "name": "Rampage",
-      "description": "Increases your critical strike chance by 5%.",
+      "description": "Increases your physical critical strike chance by 5%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 1,
@@ -523,7 +523,7 @@
     {
       "talent_id": "warrior_fury_unending_fury",
       "name": "Unending Fury",
-      "description": "Increases the damage of your Whirlwind and Bloodthirst by 2% per rank.",
+      "description": "Whirlwind and Bloodthirst deal 3/6/9/12/15% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 5,
@@ -531,8 +531,8 @@
       "hex_x": 1,
       "hex_y": 4,
       "effects": {
-        "ability_warrior_whirlwind_damage": 0.02,
-        "ability_warrior_bloodthirst_damage": 0.02
+        "ability_warrior_whirlwind_damage": 0.03,
+        "ability_warrior_bloodthirst_damage": 0.03
       },
       "_source": "WotLK row 5, NEW to our tree: 'Increases the damage done by your Slam, Whirlwind and Bloodthirst abilities by 2%-10%.' Slam does not exist; the other two are built verbatim at the real 2% per rank.",
       "connected_to": [
@@ -569,7 +569,7 @@
     {
       "talent_id": "warrior_fury_titans_grip",
       "name": "Titan's Grip",
-      "description": "Increases your attack power by 8%.",
+      "description": "Increases your Attack Power by 8%.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,

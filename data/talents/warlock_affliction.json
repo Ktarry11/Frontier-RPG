@@ -15,7 +15,7 @@
     {
       "talent_id": "warlock_affliction_improved_curse_of_agony",
       "name": "Improved Curse of Agony",
-      "description": "Increases the damage of your Curse of Agony by 5% per rank.",
+      "description": "Curse of Agony deals 5/10% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 2,
@@ -31,7 +31,7 @@
     {
       "talent_id": "warlock_affliction_suppression",
       "name": "Suppression",
-      "description": "Increases your chance to hit by 1% per rank and reduces the cost of your curses by 2% per rank.",
+      "description": "Increases your chance to hit with spells by 1/2/3%. Curse of Agony, Curse of Weakness and Curse of Recklessness cost 2/4/6% less.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -53,7 +53,7 @@
     {
       "talent_id": "warlock_affliction_improved_corruption",
       "name": "Improved Corruption",
-      "description": "Increases the damage of your Corruption by 2% per rank.",
+      "description": "Corruption deals 3/6/9/12/15% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -61,7 +61,7 @@
       "hex_x": 2,
       "hex_y": -6,
       "effects": {
-        "ability_warlock_corruption_damage": 0.02
+        "ability_warlock_corruption_damage": 0.03
       },
       "_source": "WotLK row 0: 'Increases the damage done by your Corruption by 2%-10%, and increases the critical strike chance of your Corruption.' The damage half is verbatim; the crit half cannot be built because DOTS NEVER ROLL CRIT in this engine. Kept from the outgoing tree, corrected from 6% to the real 2% per rank.",
       "connected_to": []
@@ -69,7 +69,7 @@
     {
       "talent_id": "warlock_affliction_improved_curse_of_weakness",
       "name": "Improved Curse of Weakness",
-      "description": "Increases the effect of your Curse of Weakness by 10% per rank.",
+      "description": "Curse of Weakness is 10/20% stronger.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -87,7 +87,7 @@
     {
       "talent_id": "warlock_affliction_improved_fear",
       "name": "Improved Fear",
-      "description": "Increases the duration of your Fear by 1 turn per rank.",
+      "description": "Fear lasts 1/2 turns longer.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -105,7 +105,7 @@
     {
       "talent_id": "warlock_affliction_fel_concentration",
       "name": "Fel Concentration",
-      "description": "Reduces the cost of your Drain Life and Corruption by 5% per rank.",
+      "description": "Drain Life and Corruption cost 5/10/15% less.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -124,7 +124,7 @@
     {
       "talent_id": "warlock_affliction_improved_life_tap",
       "name": "Improved Life Tap",
-      "description": "Reduces the cooldown of your Life Tap by 1 turn per rank.",
+      "description": "Reduces the cooldown of Life Tap by 1/2 turns.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -142,7 +142,7 @@
     {
       "talent_id": "warlock_affliction_amplify_curse",
       "name": "Amplify Curse",
-      "description": "Reduces the cooldown of your Curse of Weakness by 1 turn and the cost of all your curses by 10%.",
+      "description": "Reduces the cooldown of Curse of Weakness by 1 turn. Curse of Agony, Curse of Weakness and Curse of Recklessness cost 10% less.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 1,
@@ -163,7 +163,7 @@
     {
       "talent_id": "warlock_affliction_soul_siphon",
       "name": "Soul Siphon",
-      "description": "Increases the amount your Drain Life returns by 10% per rank.",
+      "description": "Drain Life deals 10/20% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -303,7 +303,7 @@
     {
       "talent_id": "warlock_affliction_empowered_corruption",
       "name": "Empowered Corruption",
-      "description": "Increases the damage of your Corruption by 4% per rank.",
+      "description": "Corruption deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -321,7 +321,7 @@
     {
       "talent_id": "warlock_affliction_shadow_mastery",
       "name": "Shadow Mastery",
-      "description": "Increases your Shadow spell damage by 2% per rank.",
+      "description": "Increases your Shadow damage by 2/4/6/8/10%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 5,
@@ -339,7 +339,7 @@
     {
       "talent_id": "warlock_affliction_improved_felhunter",
       "name": "Improved Felhunter",
-      "description": "Increases your demon's damage by 5% per rank.",
+      "description": "Your pet deals 5/10% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 2,
@@ -357,7 +357,7 @@
     {
       "talent_id": "warlock_affliction_malediction",
       "name": "Malediction",
-      "description": "Increases your spell damage by 1% per rank.",
+      "description": "Increases your spell damage by 1/2/3%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -409,7 +409,7 @@
     {
       "talent_id": "warlock_affliction_contagion",
       "name": "Contagion",
-      "description": "Increases the damage of your Curse of Agony and Corruption by 1% per rank.",
+      "description": "Curse of Agony and Corruption deal 3/6/9/12/15% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 5,
@@ -417,8 +417,8 @@
       "hex_x": -2,
       "hex_y": 2,
       "effects": {
-        "ability_warlock_curse_of_agony_damage": 0.01,
-        "ability_warlock_corruption_damage": 0.01
+        "ability_warlock_curse_of_agony_damage": 0.03,
+        "ability_warlock_corruption_damage": 0.03
       },
       "_source": "WotLK row 4, built verbatim for the two that exist: 'Increases the damage of Curse of Agony, Corruption and Seed of Corruption by 1%-5%.' Seed of Corruption does not exist. It is Unstable Affliction's prerequisite, preserved below. Kept from the outgoing tree.",
       "connected_to": [
@@ -446,7 +446,7 @@
     {
       "talent_id": "warlock_affliction_deaths_embrace",
       "name": "Death's Embrace",
-      "description": "While below half health, your Drain Life returns 10% more per rank and you take 3% less damage per rank.",
+      "description": "You take 3/6/9% less damage while below 35% health. Drain Life deals 10/20/30% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -483,7 +483,7 @@
     {
       "talent_id": "warlock_affliction_everlasting_affliction",
       "name": "Everlasting Affliction",
-      "description": "Increases the damage of your Corruption and Unstable Affliction by 2% per rank.",
+      "description": "Corruption and Unstable Affliction deal 3/6/9/12/15% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 5,
@@ -491,8 +491,8 @@
       "hex_x": 0,
       "hex_y": 4,
       "effects": {
-        "ability_warlock_corruption_damage": 0.02,
-        "ability_warlock_unstable_affliction_damage": 0.02
+        "ability_warlock_corruption_damage": 0.03,
+        "ability_warlock_unstable_affliction_damage": 0.03
       },
       "_source": "WotLK row 5: 'Your Corruption and Unstable Affliction spells gain an additional 1%-5% of your bonus spell damage, and your Drain Life has a chance to refresh Corruption.' Spell-power coefficients are not exposed to talents, so it is direct damage. The refresh clause cannot be built - nothing can refresh another effect's duration from a proc; cast_ability re-casting Corruption was considered and rejected because it would stack with Contagion and Improved Corruption into an unreadable pile on one dot. The outgoing version was Shadow Bolt damage.",
       "connected_to": [
@@ -502,7 +502,7 @@
     {
       "talent_id": "warlock_affliction_pandemic",
       "name": "Pandemic",
-      "description": "Increases the damage of your dots by 10%.",
+      "description": "Your damage over time effects deal 10% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 1,
@@ -541,7 +541,7 @@
     {
       "talent_id": "warlock_affliction_withering_agony",
       "name": "Withering Agony",
-      "description": "Increases the critical strike damage of your spells by 20% per rank.",
+      "description": "Your spell critical strikes deal 20/40/60/80/100% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 5,

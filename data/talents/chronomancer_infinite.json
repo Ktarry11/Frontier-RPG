@@ -16,7 +16,7 @@
     {
       "talent_id": "chronomancer_infinite_gift_of_the_infinite_dragonflight",
       "name": "Gift of the Infinite Dragonflight",
-      "description": "Increases your spell damage by 39% of your Spirit.",
+      "description": "You gain spell power equal to 13/26/39% of your Spirit.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -32,7 +32,7 @@
     {
       "talent_id": "chronomancer_infinite_temporal_decay",
       "name": "Temporal Decay",
-      "description": "Increases the damage of your periodic effects by 12%.",
+      "description": "Your damage over time effects deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -48,7 +48,7 @@
     {
       "talent_id": "chronomancer_infinite_warpstriker",
       "name": "Warpstriker",
-      "description": "Reduces the mana cost of your spells by 6%.",
+      "description": "Your skills cost 2/4/6% less.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -64,7 +64,7 @@
     {
       "talent_id": "chronomancer_infinite_deconstruction",
       "name": "Deconstruction",
-      "description": "Increases the critical strike chance of Unmake by 3%.",
+      "description": "Increases the critical strike chance of Unmake by 4/8/12%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -72,7 +72,7 @@
       "hex_x": 3,
       "hex_y": -6,
       "effects": {
-        "ability_chronomancer_unmake_crit": 1.0
+        "ability_chronomancer_unmake_crit": 4
       },
       "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the critical strike chance of Unmake by 5%.' Ports exactly. Per-ability crit keys are in PERCENTAGE POINTS. Was a pure scalar on our side."
@@ -80,7 +80,7 @@
     {
       "talent_id": "chronomancer_infinite_time_means_nothing",
       "name": "Time Means Nothing",
-      "description": "Increases your Arcane damage by 6%.",
+      "description": "Increases your Arcane damage by 2/4/6%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -154,7 +154,7 @@
     {
       "talent_id": "chronomancer_infinite_erosion",
       "name": "Erosion",
-      "description": "Increases the damage of your Anomaly Spikes by 12% and your periodic damage by 9%.",
+      "description": "Your damage over time effects deal 3/6/9% more damage. Anomaly Spike deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -238,7 +238,7 @@
     {
       "talent_id": "chronomancer_infinite_distorted_time",
       "name": "Distorted Time",
-      "description": "Increases the duration of your periodic effects by 21%.",
+      "description": "Your damage over time effects last 7/14/21% longer.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -308,7 +308,7 @@
     {
       "talent_id": "chronomancer_infinite_infinity_crash",
       "name": "Infinity Crash",
-      "description": "Increases the critical strike damage of your spells by 20% per rank.",
+      "description": "Your spell critical strikes deal 20/40/60/80/100% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 5,
@@ -326,7 +326,7 @@
     {
       "talent_id": "chronomancer_infinite_crown_of_power",
       "name": "Crown of Power",
-      "description": "Increases the damage of Melt Reality by 15%.",
+      "description": "Melt Reality deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -344,7 +344,7 @@
     {
       "talent_id": "chronomancer_infinite_black_hole",
       "name": "Black Hole",
-      "description": "Increases the damage of your periodic effects by 15%.",
+      "description": "Your damage over time effects deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -439,7 +439,7 @@
     {
       "talent_id": "chronomancer_infinite_timelost_power",
       "name": "Timelost Power",
-      "description": "Increases the damage of Discordance by 15% and your spell damage by 3%.",
+      "description": "Increases your spell damage by 1/2/3%. Discordance deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -458,7 +458,7 @@
     {
       "talent_id": "chronomancer_infinite_eternity",
       "name": "Eternity",
-      "description": "While a target is rooted by your Clasp of Infinity, your damage against them is increased. Increases all damage you deal by 3%.",
+      "description": "Increases all the damage you deal by 1/2/3%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -476,7 +476,7 @@
     {
       "talent_id": "chronomancer_infinite_end_of_time",
       "name": "End of Time",
-      "description": "Increases the damage of your periodic effects by 15% and your spell critical strike chance by 3%.",
+      "description": "Your damage over time effects deal 5/10/15% more damage. Increases your spell critical strike chance by 1/2/3%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -496,7 +496,7 @@
     {
       "talent_id": "chronomancer_infinite_infinite_horizon",
       "name": "Infinite Horizon",
-      "description": "Increases your spell damage by 9%.",
+      "description": "Increases your spell damage by 3/6/9%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,

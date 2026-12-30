@@ -16,7 +16,7 @@
     {
       "talent_id": "templar_crusader_lights_chosen",
       "name": "Light's Chosen",
-      "description": "Increases your spell power by 30% of your Agility and your spell critical strike chance by 15% of your Intellect.",
+      "description": "You gain spell power equal to 10/20/30% of your Agility. You gain spell critical strike rating equal to 5/10/15% of your Intellect.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -33,7 +33,7 @@
     {
       "talent_id": "templar_crusader_aggramars_rage",
       "name": "Aggramar's Rage",
-      "description": "Increases your spell critical strike chance by 6% and your expertise by 10.",
+      "description": "Increases your spell critical strike chance by 2/4/6%. Increases your expertise by 3/6/9.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -50,7 +50,7 @@
     {
       "talent_id": "templar_crusader_pure_focus",
       "name": "Pure Focus",
-      "description": "Increases your chance to hit by 3% and the damage of Chastise by 6%.",
+      "description": "Increases your chance to hit with attacks and spells by 1/2/3%. Chastise deals 2/4/6% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -71,7 +71,7 @@
     {
       "talent_id": "templar_crusader_chivalric",
       "name": "Chivalric",
-      "description": "Increases your critical strike damage by 15%.",
+      "description": "Your physical critical strikes deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -87,7 +87,7 @@
     {
       "talent_id": "templar_crusader_paladin_training",
       "name": "Paladin Training",
-      "description": "Increases the damage of Righteous Lunge and Argent Blade by 12%.",
+      "description": "Righteous Lunge and Argent Blade deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -199,7 +199,7 @@
     {
       "talent_id": "templar_crusader_scourge_defense_training",
       "name": "Scourge-Defense Training",
-      "description": "Increases the damage of Argent Blade by 12% and its critical strike chance by 12%.",
+      "description": "Argent Blade deals 4/8/12% more damage. Increases the critical strike chance of Argent Blade by 4/8/12%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -253,7 +253,7 @@
     {
       "talent_id": "templar_crusader_teachings_of_the_cathedral",
       "name": "Teachings of the Cathedral",
-      "description": "Increases your critical strike chance by 6%.",
+      "description": "Increases your physical critical strike chance by 2/4/6%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -271,7 +271,7 @@
     {
       "talent_id": "templar_crusader_tyrs_blessing",
       "name": "Tyr's Blessing",
-      "description": "Increases the damage of Condemn by 15%.",
+      "description": "Condemn deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -289,7 +289,7 @@
     {
       "talent_id": "templar_crusader_templars_might",
       "name": "Templar's Might",
-      "description": "Increases the damage of Righteous Lunge and Chastise by 15%.",
+      "description": "Righteous Lunge and Chastise deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -340,7 +340,7 @@
     {
       "talent_id": "templar_crusader_focused",
       "name": "Focused",
-      "description": "Increases the damage of Blade of Faith and Righteous Tempest by 15%.",
+      "description": "Blade of Faith and Righteous Tempest deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -388,7 +388,7 @@
     {
       "talent_id": "templar_crusader_judgement",
       "name": "Judgement",
-      "description": "Increases the damage of Scarlet Hammer and Titanstrike by 15%.",
+      "description": "Scarlet Hammer and Titanstrike deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -466,7 +466,7 @@
     {
       "talent_id": "templar_crusader_whirling_tempest",
       "name": "Whirling Tempest",
-      "description": "Increases your haste by 9%.",
+      "description": "Increases your haste by 3/6/9%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -484,7 +484,7 @@
     {
       "talent_id": "templar_crusader_scarlet_training",
       "name": "Scarlet Training",
-      "description": "Increases all damage you deal by 6%.",
+      "description": "Increases all the damage you deal by 2/4/6%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -529,7 +529,7 @@
     {
       "talent_id": "templar_crusader_templar_zeal",
       "name": "Templar's Zeal",
-      "description": "Increases the critical strike chance of your strikes by 6%.",
+      "description": "Increases the critical strike chance of Righteous Lunge, Condemn, Holy Cleave, Vindication, Sacred Swing and Argent Blade by 2/4/6%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -583,7 +583,7 @@
     {
       "talent_id": "templar_crusader_titanstrike_mastery",
       "name": "Titanstrike",
-      "description": "Increases the damage of Titanstrike and Scarlet Hammer by 27%, and all damage you deal by 5%.",
+      "description": "Increases all the damage you deal by 5%. Scarlet Hammer and Titanstrike deal 27% more damage.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -641,7 +641,7 @@
     {
       "talent_id": "templar_crusader_decisive_strikes",
       "name": "Decisive Strikes",
-      "description": "Increases your physical critical strike chance by 1% per point.",
+      "description": "Increases your physical critical strike chance by 1/2/3%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,

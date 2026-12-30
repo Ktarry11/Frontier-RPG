@@ -16,7 +16,7 @@
     {
       "talent_id": "cultist_dreadnought_strength_of_the_sha",
       "name": "Strength of the Sha",
-      "description": "Increases spell damage scaling from Strength and spell hit from Intellect by 2% per rank.",
+      "description": "You gain spell power equal to 2/4/6/8/10% of your Strength.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -32,7 +32,7 @@
     {
       "talent_id": "cultist_dreadnought_thick_skin",
       "name": "Thick Skin",
-      "description": "Increases Armor and Stamina by 2% per rank.",
+      "description": "Increases your armor by 2/4/6/8/10%. Increases your Stamina by 2/4/6/8/10%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -48,7 +48,7 @@
     {
       "talent_id": "cultist_dreadnought_dreadnought_passive",
       "name": "Dreadnought",
-      "description": "Your mind endures what it holds. Dreadnought lasts 1 turn longer, and stuns used against you are 20% shorter.",
+      "description": "Stuns on you last 40% shorter. Dreadnought lasts 1 turn longer.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 1,
@@ -57,7 +57,7 @@
       "hex_y": -6,
       "effects": {
         "ability_cultist_dreadnought_shield_duration": 1,
-        "stun_duration_reduction_pct": 0.2
+        "stun_duration_reduction_pct": 0.4
       },
       "connected_to": [],
       "_source": "CoA handoff doc confirmed: 'Reaching 100 Insanity no longer causes Total Madness. Teaches Dreadnought.' Removes the class-wide overload risk for the tank spec that naturally sits high on Insanity."
@@ -114,7 +114,7 @@
           "effect_type": "buff",
           "duration": 2,
           "stat_mods": {
-            "attack_power": 50
+            "attack_power": 110
           },
           "on_target": false
         }
@@ -156,7 +156,7 @@
       "hex_x": 3,
       "hex_y": -4,
       "effects": {
-        "threat_generation_pct": 0.04
+        "threat_generation_pct": 0.06
       },
       "connected_to": [
         "cultist_dreadnought_dreadnought_passive"
@@ -180,7 +180,7 @@
     {
       "talent_id": "cultist_dreadnought_void_resilience",
       "name": "Void Resilience",
-      "description": "Increases your Shadow resistance by 2% per rank.",
+      "description": "Reduces the Shadow damage you take by 2/4/6%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -473,7 +473,7 @@
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-            "spell_power": 40
+            "spell_power": 60
           },
           "on_target": false
         }
@@ -609,7 +609,7 @@
     {
       "talent_id": "cultist_dreadnought_writhing_mass",
       "name": "Writhing Mass",
-      "description": "Reduces the spell damage you take by 2% per point.",
+      "description": "Reduces the magic damage you take by 2/4/6%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,

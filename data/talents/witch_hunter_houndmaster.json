@@ -16,7 +16,7 @@
     {
       "talent_id": "witch_hunter_houndmaster_expert_shot",
       "name": "Expert Shot",
-      "description": "Increases the damage of Shadowblast by up to 12% and your chance to hit by up to 3%.",
+      "description": "Increases your chance to hit with attacks and spells by 1/2/3%. Shadowblast deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -37,7 +37,7 @@
     {
       "talent_id": "witch_hunter_houndmaster_dark_mind",
       "name": "Dark Mind",
-      "description": "Increases your critical strike chance by 24% of your Intellect.",
+      "description": "You gain critical strike rating equal to 8/16/24% of your Intellect.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -53,7 +53,7 @@
     {
       "talent_id": "witch_hunter_houndmaster_houndfeeder",
       "name": "Houndfeeder",
-      "description": "Increases your critical strike chance by 3% and your hounds' damage by 3%.",
+      "description": "Increases your physical critical strike chance by 1/2/3%. Your pet deals 3/6/9% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -62,7 +62,7 @@
       "hex_y": -6,
       "effects": {
         "crit_chance_physical": 1,
-        "pet_damage": 0.01
+        "pet_damage": 0.03
       },
       "connected_to": [],
       "_source": "CoA: 'Increases the critical strike chance of you and your Shadow Hound by 4%.' A pet's crit is not one of the three keys entities/pet.py reads off its owner, so the hound half becomes pet_damage - the closest thing to 'your hound hits harder' that the engine will actually apply. crit_chance_physical is a PERCENT and pet_damage is a FRACTION, in the same effects block."
@@ -70,7 +70,7 @@
     {
       "talent_id": "witch_hunter_houndmaster_trapper",
       "name": "Trapper",
-      "description": "Reduces the cooldown of your Trap spells by 24%.",
+      "description": "Reduces the cooldown of Inquisitor's Trap by 0/1/1 turns. Reduces the cooldown of Shadow Trap by 1/1/2 turns.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -87,7 +87,7 @@
     {
       "talent_id": "witch_hunter_houndmaster_hail_of_gunfire",
       "name": "Hail of Gunfire",
-      "description": "Increases your haste by 9%.",
+      "description": "Increases your haste by 3/6/9%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -131,7 +131,7 @@
     {
       "talent_id": "witch_hunter_houndmaster_dark_ranger",
       "name": "Dark Ranger",
-      "description": "Increases your hounds' damage by 4% per rank.",
+      "description": "Your pet deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -179,7 +179,7 @@
     {
       "talent_id": "witch_hunter_houndmaster_reload",
       "name": "Reload",
-      "description": "Reduces the cooldown of Quickdraw by 36%.",
+      "description": "Reduces the cooldown of Quickdraw by 0/0/1 turns.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -197,7 +197,7 @@
     {
       "talent_id": "witch_hunter_houndmaster_pure_agony",
       "name": "Pure Agony",
-      "description": "Increases the critical strike damage of Quickdraw by 51%.",
+      "description": "Critical strikes with Quickdraw deal 17/34/51% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -250,7 +250,7 @@
     {
       "talent_id": "witch_hunter_houndmaster_kennel_master",
       "name": "Kennel Master",
-      "description": "Increases your hounds' damage and health by up to 12%.",
+      "description": "Your pet deals 3/6/9% more damage. Your pet has 4/8/12% more health.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -258,7 +258,7 @@
       "hex_x": -4,
       "hex_y": -2,
       "effects": {
-        "pet_damage": 0.02,
+        "pet_damage": 0.03,
         "pet_health": 0.04
       },
       "connected_to": [
@@ -269,7 +269,7 @@
     {
       "talent_id": "witch_hunter_houndmaster_darkrider",
       "name": "Darkrider",
-      "description": "Reduces the Focus cost of Shadowblast, Vault and Unleash the Hounds by 15%.",
+      "description": "Shadowblast deals 3/6/9% more damage. Vault is 5/10/15% stronger. Unleash the Hounds costs 5/10/15% less.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -351,7 +351,7 @@
     {
       "talent_id": "witch_hunter_houndmaster_decimate",
       "name": "Decimate",
-      "description": "Increases your hounds' damage by 6% and your armor penetration by 9%.",
+      "description": "Your pet deals 3/6/9% more damage. Your attacks ignore 3/6/9% of an enemy's armor.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -359,7 +359,7 @@
       "hex_x": -6,
       "hex_y": 0,
       "effects": {
-        "pet_damage": 0.02,
+        "pet_damage": 0.03,
         "armor_penetration_pct": 3
       },
       "connected_to": [
@@ -370,7 +370,7 @@
     {
       "talent_id": "witch_hunter_houndmaster_silver_bullets",
       "name": "Silver Bullets",
-      "description": "Increases the damage of Darkslayer by up to 15%.",
+      "description": "Darkslayer deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -388,7 +388,7 @@
     {
       "talent_id": "witch_hunter_houndmaster_rampaging_hounds",
       "name": "Rampaging Hounds",
-      "description": "Increases your hounds' damage and health by 9%.",
+      "description": "Your pet deals 3/6/9% more damage and has 3/6/9% more health.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -396,7 +396,7 @@
       "hex_x": -2,
       "hex_y": 0,
       "effects": {
-        "pet_damage": 0.01,
+        "pet_damage": 0.03,
         "pet_health": 0.03
       },
       "connected_to": [
@@ -494,7 +494,7 @@
     {
       "talent_id": "witch_hunter_houndmaster_veiled_in_darkness",
       "name": "Veiled in Darkness",
-      "description": "Increases your attack power by 6%.",
+      "description": "Increases your Attack Power by 2/4/6%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -512,7 +512,7 @@
     {
       "talent_id": "witch_hunter_houndmaster_loksey_journal",
       "name": "Loksey's Journal",
-      "description": "Increases the damage your damage-over-time effects deal by 9%.",
+      "description": "Your damage over time effects deal 3/6/9% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -530,7 +530,7 @@
     {
       "talent_id": "witch_hunter_houndmaster_rearmament",
       "name": "Rearmament",
-      "description": "Reduces the cooldown of your Traps by a further 21%.",
+      "description": "Reduces the cooldown of Inquisitor's Trap by 0/1/1 turns. Reduces the cooldown of Shadow Trap by 1/1/2 turns.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -584,7 +584,7 @@
     {
       "talent_id": "witch_hunter_houndmaster_deal_with_the_devil",
       "name": "Deal With The Devil",
-      "description": "Increases your shadow critical strike damage by 51%.",
+      "description": "Your Shadow critical strikes deal 17/34/51% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -602,7 +602,7 @@
     {
       "talent_id": "witch_hunter_houndmaster_lethal_pursuit",
       "name": "Lethal Pursuit",
-      "description": "Increases your hounds' damage by 6%.",
+      "description": "Your pet deals 3/6/9% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -610,7 +610,7 @@
       "hex_x": 2,
       "hex_y": 4,
       "effects": {
-        "pet_damage": 0.02
+        "pet_damage": 0.03
       },
       "connected_to": [
         "witch_hunter_houndmaster_hunter_dark_regeneration_unlock"

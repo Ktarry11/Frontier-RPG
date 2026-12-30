@@ -16,7 +16,7 @@
     {
       "talent_id": "necromancer_rime_runic_reservoir",
       "name": "Runic Reservoir",
-      "description": "Increases your Frost damage by 6%.",
+      "description": "Increases your Frost damage by 2/4/6%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -35,7 +35,7 @@
     {
       "talent_id": "necromancer_rime_piercing_icicles",
       "name": "Piercing Icicles",
-      "description": "Increases the damage of Ice Barrage by 6% and of Lichfrost by 6%.",
+      "description": "Ice Barrage and Lichfrost deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -43,8 +43,8 @@
       "hex_x": -2,
       "hex_y": -6,
       "effects": {
-        "ability_necromancer_ice_barrage_damage": 0.02,
-        "ability_necromancer_lichfrost_damage": 0.02
+        "ability_necromancer_ice_barrage_damage": 0.04,
+        "ability_necromancer_lichfrost_damage": 0.04
       },
       "connected_to": [],
       "_source": "CoA: 'Increases the damage of Ice Barrage by 20%.' PORTS EXACTLY (raised to 25%), extended to Lichfrost from CoA's Bone Legion so the node covers the spec's two main frost spells. Lichfrost generates 12 Life Force, so this pays for the rotation. Both FRACTIONS. Was a pure scalar on our side.",
@@ -55,7 +55,7 @@
     {
       "talent_id": "necromancer_rime_bone_legion",
       "name": "Bone Legion",
-      "description": "Increases the damage of Lichfrost by a further 6% and your spell critical strike chance by 3%.",
+      "description": "Increases your spell critical strike chance by 1/2/3%. Lichfrost deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -63,7 +63,7 @@
       "hex_x": 2,
       "hex_y": -6,
       "effects": {
-        "ability_necromancer_lichfrost_damage": 0.02,
+        "ability_necromancer_lichfrost_damage": 0.04,
         "crit_chance_spell": 1
       },
       "connected_to": [],
@@ -75,7 +75,7 @@
     {
       "talent_id": "necromancer_rime_hoarfrost_hands",
       "name": "Hoarfrost Hands",
-      "description": "Increases your hit chance by 4% and the duration of Ice Barrage by 2 turns.",
+      "description": "Increases your chance to hit with spells by 4%. Ice Barrage lasts 2 turns longer.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 1,
@@ -121,7 +121,7 @@
     {
       "talent_id": "necromancer_rime_frigid_death",
       "name": "Frigid Death",
-      "description": "Increases the damage of Glacial Impact by 12%.",
+      "description": "Glacial Impact deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -167,7 +167,7 @@
     {
       "talent_id": "necromancer_rime_frozen_power",
       "name": "Frozen Power",
-      "description": "Increases the critical strike damage of your spells by 20% per rank.",
+      "description": "Your spell critical strikes deal 20/40/60/80/100% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 5,
@@ -251,7 +251,7 @@
     {
       "talent_id": "necromancer_rime_raising_the_kirin_tor",
       "name": "Raising the Kirin Tor",
-      "description": "Reduces the cost of your spells by 9% and the cooldown of Ice Barrage by 30%.",
+      "description": "Your skills cost 3/6/9% less. Reduces the cooldown of Ice Barrage by 0/1/1 turns.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -304,7 +304,7 @@
     {
       "talent_id": "necromancer_rime_chilling_presence",
       "name": "Chilling Presence",
-      "description": "Increases your Frost damage by a further 6% and reduces the cooldown of Chilling Presence by 36%.",
+      "description": "Increases your Frost damage by 2/4/6%. Reduces the cooldown of Chilling Presence by 1/2/4 turns.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -326,7 +326,7 @@
     {
       "talent_id": "necromancer_rime_command_bonefreeze",
       "name": "Command: Bonefreeze",
-      "description": "Increases the damage of Animate: Frost Wyrm by 12% and reduces the cooldown of Command: Bonefreeze by 30%.",
+      "description": "Animate: Frost Wyrm deals 4/8/12% more damage. Reduces the cooldown of Command: Bonefreeze by 1/1/2 turns.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -348,7 +348,7 @@
     {
       "talent_id": "necromancer_rime_curse_of_the_lich",
       "name": "Curse of the Lich",
-      "description": "Increases your spell critical strike chance by a further 6% and your Frost critical damage by 6%.",
+      "description": "Increases your spell critical strike chance by 2/4/6%. Your Frost critical strikes deal 2/4/6% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -370,7 +370,7 @@
     {
       "talent_id": "necromancer_rime_harrowing_winds",
       "name": "Harrowing Winds",
-      "description": "Increases the damage of Glacial Impact by a further 6% and your area damage by 12%.",
+      "description": "Increases your area damage by 4/8/12%. Glacial Impact deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -378,7 +378,7 @@
       "hex_x": -6,
       "hex_y": -2,
       "effects": {
-        "ability_necromancer_glacial_impact_damage": 0.02,
+        "ability_necromancer_glacial_impact_damage": 0.04,
         "aoe_damage": 0.04
       },
       "connected_to": [
@@ -392,7 +392,7 @@
     {
       "talent_id": "necromancer_rime_champion_of_kelthuzad",
       "name": "Champion of Kel'Thuzad",
-      "description": "Reduces the cost of Raise: Skeletal Mage by 39% and increases your pets' damage by 25%.",
+      "description": "Your pet deals 3/6/9% more damage. Raise: Skeletal Mage costs 13/26/39% less.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -411,7 +411,7 @@
     {
       "talent_id": "necromancer_rime_crowns_call",
       "name": "Crown's Call",
-      "description": "Increases your Intellect by 9% and your pets' health by 15%.",
+      "description": "Increases your Intellect by 3/6/9%. Your pet has 5/10/15% more health.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -431,7 +431,7 @@
     {
       "talent_id": "necromancer_rime_permafrost",
       "name": "Permafrost",
-      "description": "Reduces the cooldown of Glacial Impact and Animate: Frost Wyrm by 30%.",
+      "description": "Reduces the cooldown of Glacial Impact by 0/1/1 turns. Reduces the cooldown of Animate: Frost Wyrm by 1/2/3 turns.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -450,7 +450,7 @@
     {
       "talent_id": "necromancer_rime_ice_mastery",
       "name": "Ice Mastery",
-      "description": "Increases your spell power by 15% of your Intellect, your Frost damage by a further 6%, and your Frost critical damage by 12%.",
+      "description": "You gain spell power equal to 15% of your Intellect. Increases your Frost damage by 6%. Your Frost critical strikes deal 12% more damage.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -551,7 +551,7 @@
     {
       "talent_id": "necromancer_rime_shard_of_true_ice",
       "name": "Shard of True Ice",
-      "description": "Increases your Frost spell damage by 2% per point.",
+      "description": "Increases your Frost damage by 2/4/6%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,

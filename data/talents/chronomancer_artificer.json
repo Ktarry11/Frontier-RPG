@@ -16,7 +16,7 @@
     {
       "talent_id": "chronomancer_artificer_artificers_empowerment",
       "name": "Artificer's Empowerment",
-      "description": "Increases your Spirit by 15%.",
+      "description": "Increases your Spirit by 5/10/15%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -33,7 +33,7 @@
     {
       "talent_id": "chronomancer_artificer_wand_master",
       "name": "Wand Master",
-      "description": "Increases the damage of Wand of Time and Artificer's Wand by 12%.",
+      "description": "Wand of Time and Artificer's Wand deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -50,7 +50,7 @@
     {
       "talent_id": "chronomancer_artificer_wand_expert",
       "name": "Wand Expert",
-      "description": "Increases your ranged attack power by 99% of your Spirit.",
+      "description": "You gain ranged Attack Power equal to 33/66/99% of your Spirit.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -66,7 +66,7 @@
     {
       "talent_id": "chronomancer_artificer_hyperwand",
       "name": "Hyperwand",
-      "description": "Increases the damage of Shatter Echo by 15% and your critical damage by 15%.",
+      "description": "Your critical strikes deal 5/10/15% more damage. Shatter Echo deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -178,7 +178,7 @@
         "trigger": "on_weapon_swing",
         "chance": 10,
         "icd": 0,
-        "damage_flat": 40,
+        "damage_flat": 90,
         "school": "arcane",
         "grant_resource": {
           "resource": "mana",
@@ -342,7 +342,7 @@
     {
       "talent_id": "chronomancer_artificer_intuition",
       "name": "Intuition",
-      "description": "Increases the critical strike damage of your spells by 20% per rank.",
+      "description": "Increases your physical critical strike chance by 1/2/3/4/5%. Your spell critical strikes deal 20/40/60/80/100% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 5,
@@ -428,7 +428,7 @@
     {
       "talent_id": "chronomancer_artificer_fate_twister",
       "name": "Fate Twister",
-      "description": "Reduces the cooldown of Unstable Chronoglass by 51%.",
+      "description": "Reduces the cooldown of Unstable Chronoglass by 2/3/5 turns.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -446,7 +446,7 @@
     {
       "talent_id": "chronomancer_artificer_conduction_burst",
       "name": "Conduction Burst",
-      "description": "Increases the damage of Shatter Echo by a further 15% and of Crystal Cannon by 12%.",
+      "description": "Shatter Echo deals 5/10/15% more damage. Crystal Cannon deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -465,7 +465,7 @@
     {
       "talent_id": "chronomancer_artificer_concentrated_fate",
       "name": "Concentrated Fate",
-      "description": "Increases your spell damage by 9% and your ranged attack power by a further 15% of your Spirit.",
+      "description": "Increases your spell damage by 3/6/9%. You gain ranged Attack Power equal to 5/10/15% of your Spirit.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -484,7 +484,7 @@
     {
       "talent_id": "chronomancer_artificer_timemage",
       "name": "Timemage",
-      "description": "Reduces the duration of stuns against you by 30% and increases your maximum health by 6%.",
+      "description": "Stuns on you last 10/20/30% shorter. Increases your maximum health by 2/4/6%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,

@@ -15,7 +15,7 @@
     {
       "talent_id": "hunter_beast_mastery_improved_aspect_of_the_hawk",
       "name": "Improved Aspect of the Hawk",
-      "description": "Increases the effect of your Aspect of the Hawk by 10% per rank.",
+      "description": "Aspect of the Hawk is 10/20/30/40/50% stronger.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -31,7 +31,7 @@
     {
       "talent_id": "hunter_beast_mastery_endurance_training",
       "name": "Endurance Training",
-      "description": "Increases your pet's health by 2% per rank and your own by 1% per rank.",
+      "description": "Your pet has 2/4/6/8/10% more health. Increases your maximum health by 1/2/3/4/5%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -48,7 +48,7 @@
     {
       "talent_id": "hunter_beast_mastery_focused_fire",
       "name": "Focused Fire",
-      "description": "Increases all your damage by 2% per rank.",
+      "description": "Increases all the damage you deal by 2/4%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -66,7 +66,7 @@
     {
       "talent_id": "hunter_beast_mastery_thick_hide",
       "name": "Thick Hide",
-      "description": "Increases your pet's armor by 13% per rank and your own by 3% per rank.",
+      "description": "Your pet has 13/26/39% more armor. Increases your armor by 3/6/9%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -85,7 +85,7 @@
     {
       "talent_id": "hunter_beast_mastery_unleashed_fury",
       "name": "Unleashed Fury",
-      "description": "Increases your pet's damage by 3% per rank.",
+      "description": "Your pet deals 3/6/9/12/15% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -103,7 +103,7 @@
     {
       "talent_id": "hunter_beast_mastery_improved_revive_pet",
       "name": "Improved Revive Pet",
-      "description": "Reduces the cooldown and cost of your Revive Pet by 1 turn and 20% per rank.",
+      "description": "Reduces the cooldown of Revive Pet by 1/2 turns. Revive Pet costs 20/40% less.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -122,7 +122,7 @@
     {
       "talent_id": "hunter_beast_mastery_spirit_bond",
       "name": "Spirit Bond",
-      "description": "You and your pet regenerate health over time.",
+      "description": "Dealing damage heals you over 3 turns, and more with each rank.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -143,15 +143,18 @@
           "name": "Spirit Bond",
           "effect_type": "hot",
           "duration": 3,
-          "potency": 30,
+          "potency": 20,
           "on_target": false
-        }
+        },
+        "rank_scale": [
+          "potency"
+        ]
       }
     },
     {
       "talent_id": "hunter_beast_mastery_improved_mend_pet",
       "name": "Improved Mend Pet",
-      "description": "Increases the healing of your Mend Pet by 10% per rank and reduces its cost by 20% per rank.",
+      "description": "Mend Pet heals for 10/20% more. Mend Pet costs 20/40% less.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -170,7 +173,7 @@
     {
       "talent_id": "hunter_beast_mastery_ferocity",
       "name": "Ferocity",
-      "description": "Increases your pet's damage by 2% per rank.",
+      "description": "Your pet deals 3/6/9/12/15% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 5,
@@ -178,7 +181,7 @@
       "hex_x": -1,
       "hex_y": -2,
       "effects": {
-        "pet_damage": 0.02
+        "pet_damage": 0.03
       },
       "_source": "WotLK row 2: 'Increases the critical strike chance of your pet by 2%-10%.' DEPARTURE - pet_crit IS DEAD DATA. Probed: it reaches the talent bus and has zero read sites, and entities/pet.py reads only pet_damage, pet_health and pet_armor from its owner. A pet's crit chance cannot be raised at all, so the talent delivers the same thing crit delivers - more pet damage. Stacks with Unleashed Fury. It is Frenzy's prerequisite, preserved below. The outgoing node had an EMPTY effects dict.",
       "connected_to": [
@@ -188,7 +191,7 @@
     {
       "talent_id": "hunter_beast_mastery_bestial_discipline",
       "name": "Bestial Discipline",
-      "description": "Increases your pet's damage by 3% per rank.",
+      "description": "Your pet deals 3/6% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -206,7 +209,7 @@
     {
       "talent_id": "hunter_beast_mastery_animal_handler",
       "name": "Animal Handler",
-      "description": "Increases your pet's damage by 5% per rank.",
+      "description": "Your pet deals 5/10% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 2,
@@ -224,7 +227,7 @@
     {
       "talent_id": "hunter_beast_mastery_frenzy",
       "name": "Frenzy",
-      "description": "Increases your pet's damage by 4% per rank.",
+      "description": "Your pet deals 4/8/12/16/20% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 5,
@@ -242,7 +245,7 @@
     {
       "talent_id": "hunter_beast_mastery_catlike_reflexes",
       "name": "Catlike Reflexes",
-      "description": "Increases your dodge by 1% per rank and your pet's armor by 3% per rank.",
+      "description": "Increases your chance to dodge by 1/2/3%. Your pet has 3/6/9% more armor.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -261,7 +264,7 @@
     {
       "talent_id": "hunter_beast_mastery_ferocious_inspiration",
       "name": "Ferocious Inspiration",
-      "description": "Increases all your damage by 1% per rank.",
+      "description": "Increases all the damage you deal by 1/2/3%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -305,7 +308,7 @@
     {
       "talent_id": "hunter_beast_mastery_serpents_swiftness",
       "name": "Serpent's Swiftness",
-      "description": "Increases your haste by 4% per rank and your pet's damage by 4% per rank.",
+      "description": "Increases your haste by 4/8/12/16/20%. Your pet deals 4/8/12/16/20% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 5,
@@ -324,7 +327,7 @@
     {
       "talent_id": "hunter_beast_mastery_longevity",
       "name": "Longevity",
-      "description": "Reduces the cooldown of your Aspect of the Hawk and Aspect of the Wild by 1 turn per rank.",
+      "description": "Reduces the cooldown of Aspect of the Hawk and Aspect of the Wild by 1/2/3 turns.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -343,7 +346,7 @@
     {
       "talent_id": "hunter_beast_mastery_the_beast_within",
       "name": "The Beast Within",
-      "description": "Increases all your damage by 10%.",
+      "description": "Increases all the damage you deal by 10%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 1,
@@ -361,7 +364,7 @@
     {
       "talent_id": "hunter_beast_mastery_kindred_spirits",
       "name": "Kindred Spirits",
-      "description": "Increases your pet's damage by 4% per rank.",
+      "description": "Your pet deals 4/8/12/16/20% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 5,

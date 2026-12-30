@@ -16,7 +16,7 @@
     {
       "talent_id": "cultist_corruption_corruption_15",
       "name": "Shadow Focus",
-      "description": "Increases spell damage and spell haste rating from Intellect by 2% per rank.",
+      "description": "You gain spell power equal to 2/4/6/8/10% of your Intellect.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -32,7 +32,7 @@
     {
       "talent_id": "cultist_corruption_terror",
       "name": "Terror",
-      "description": "Increases Horrorbolt and Wrath of the Black Empire damage by 2% per rank.",
+      "description": "Horrorbolt deals 3/6/9/12/15% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -40,14 +40,14 @@
       "hex_x": -2,
       "hex_y": -6,
       "effects": {
-        "ability_cultist_horrorbolt_damage": 0.02
+        "ability_cultist_horrorbolt_damage": 0.03
       },
       "connected_to": []
     },
     {
       "talent_id": "cultist_corruption_lightbreaker",
       "name": "Lightbreaker",
-      "description": "Increases spell critical strike damage by 10% per rank.",
+      "description": "Your spell critical strikes deal 10/20/30/40/50% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -62,7 +62,7 @@
     {
       "talent_id": "cultist_corruption_writhing_mass",
       "name": "Writhing Mass",
-      "description": "Reduces Shadow damage taken by 2% per rank.",
+      "description": "Reduces the Shadow damage you take by 2/4/6%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -131,7 +131,7 @@
     {
       "talent_id": "cultist_corruption_occultism",
       "name": "Occultism",
-      "description": "Increases Wrath of the Black Empire critical strike chance by 1% per rank.",
+      "description": "Increases the critical strike chance of Wrath of the Black Empire by 3/6/9/12/15%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -139,7 +139,7 @@
       "hex_x": 2,
       "hex_y": -4,
       "effects": {
-        "ability_cultist_wrath_of_the_black_empire_crit": 1
+        "ability_cultist_wrath_of_the_black_empire_crit": 3
       },
       "connected_to": [
         "cultist_corruption_lightbreaker"
@@ -148,7 +148,7 @@
     {
       "talent_id": "cultist_corruption_voidborn_affliction",
       "name": "Voidborn Affliction",
-      "description": "Your periodic damage effects deal 15% more damage, and your Haste is increased by 3%.",
+      "description": "Your damage over time effects deal 15% more damage. Increases your haste by 3%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 1,
@@ -471,7 +471,7 @@
     {
       "talent_id": "cultist_corruption_swift_blasts",
       "name": "Swift Blasts",
-      "description": "Reduces the Mana cost of Horrorbolt and Twilight Shieldtoss by 4% per rank.",
+      "description": "Horrorbolt and Twilight Shieldtoss cost 5/10/15/20% less.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 4,
@@ -479,8 +479,8 @@
       "hex_x": -2,
       "hex_y": -4,
       "effects": {
-        "ability_cultist_horrorbolt_cost_pct": 0.04,
-        "ability_cultist_twilight_shieldtoss_cost_pct": 0.04
+        "ability_cultist_horrorbolt_cost_pct": 0.05,
+        "ability_cultist_twilight_shieldtoss_cost_pct": 0.05
       },
       "connected_to": [
         "cultist_corruption_terror"

@@ -63,6 +63,31 @@ def with_odds(text, proc):
     return text
 
 
+def at_rank(proc, rank):
+    """A "rank_scale" proc with this many points in it: each field it lists is per point. "stat_mods.<stat>" and plain names are its apply_effect's, and
+    "proc.<name>" is the proc's own (30 Dec 2026: six talents were at their full size with one point, and the rest of the points bought nothing)."""
+    import copy
+    out = copy.deepcopy(proc)
+    for field in proc.get("rank_scale") or ():
+        holder, _, key = field.rpartition(".")
+        spec = out.get("apply_effect") or {}
+        box = out if holder == "proc" else spec.get(holder) if holder else spec
+        if isinstance(box, dict) and isinstance(box.get(key), (int, float)):
+            box[key] = box[key] * rank
+    return out
+
+
+_ONE = re.compile(r"\d+(?:\.\d+)?")
+
+
+def _ladder_of(texts):
+    """The same sentence at each rank, as one: "absorbs 4% ..." and "absorbs 8% ..." are "absorbs 4/8% ..."."""
+    if len({_ONE.sub("#", t) for t in texts}) != 1:
+        return texts[-1]
+    sizes = iter([one[0] if len(set(one)) == 1 else "/".join(one) for one in zip(*(_ONE.findall(t) for t in texts))])
+    return _ONE.sub(lambda m: next(sizes), texts[0])
+
+
 def talent_lines(node, character):
     """What a proc talent does, in numbers, from the proc itself (Kyle, 23 Dec 2026: "Also values. Like what % increase?"): 55 of them said
     "restores some mana" or "heals you", and a three-rank talent that only fires a third of the time at one point didn't say so."""
@@ -76,25 +101,13 @@ def talent_lines(node, character):
         # three ranks of 33% are a sure thing in the game's own rounding, and read as one
         top = 100 if chance * ranks >= 98.5 else chance * ranks
         lead = f"{chance:g}% chance per rank ({top:g}% at {ranks}/{ranks})"
-    elif proc.get("rank_scale"):
-        import copy
-        shown = copy.deepcopy(proc)
-        spec = shown.get("apply_effect") or {}
-        for field in proc["rank_scale"]:
-            holder, _, key = field.rpartition(".")
-            box = spec.get(holder) if holder else spec
-            if isinstance(box, dict) and isinstance(box.get(key), (int, float)):
-                box[key] = box[key] * spent
-        lead = f"At {spent}/{ranks}:"
     book = getattr(character, "ability_book", None)
     any_skill = next(iter(book.get_all_abilities()), None) if book is not None else None
     text = any_skill.proc_summary(character, proc=shown) if any_skill is not None else ""
+    if proc.get("rank_scale") and any_skill is not None:
+        text = _ladder_of([any_skill.proc_summary(character, proc=at_rank(proc, r)) for r in range(1, ranks + 1)])
     if not text or text.split(": ", 1)[-1].startswith("applies "):
         return []                       # "applies Extinction for 3 turns" says less than the talent's own sentence
-    if not lead and re.search(r"\d", node.description or ""):
-        return []                       # one rank, and its sentence already has the numbers
-    if lead.startswith("At "):
-        return [f"{lead} {text}"]
     if lead:
         text = lead + " " + re.sub(r"^\d+% chance ", "", text[0].lower() + text[1:] if not text[0].isdigit() else text)
     return [text]

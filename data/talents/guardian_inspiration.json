@@ -16,7 +16,7 @@
     {
       "talent_id": "guardian_inspiration_a_heros_tale",
       "name": "A Hero's Tale",
-      "description": "Reduces the Energy cost of your songs and presences by 21%.",
+      "description": "Song of Steel, Inspiring Presence, Standard of Valiance and Champion's Presence cost 7/14/21% less.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -35,7 +35,7 @@
     {
       "talent_id": "guardian_inspiration_leading_the_march",
       "name": "Leading the March",
-      "description": "Increases your attack power and armour by 9%.",
+      "description": "Increases your Attack Power by 3/6/9%. Increases your armor by 3/6/9%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -52,7 +52,7 @@
     {
       "talent_id": "guardian_inspiration_dragonslayer",
       "name": "Dragonslayer",
-      "description": "Increases your Agility by 6%.",
+      "description": "Increases your Agility by 2/4/6%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -68,7 +68,7 @@
     {
       "talent_id": "guardian_inspiration_wars_muse",
       "name": "War's Muse",
-      "description": "Increases your critical strike damage by 21%.",
+      "description": "Your physical critical strikes deal 7/14/21% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -84,7 +84,7 @@
     {
       "talent_id": "guardian_inspiration_spirit_of_battle",
       "name": "Spirit of Battle",
-      "description": "Increases your chance to hit with all attacks by 3%.",
+      "description": "Increases your chance to hit by 1/2/3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -100,7 +100,7 @@
     {
       "talent_id": "guardian_inspiration_battle_bard",
       "name": "Battle Bard",
-      "description": "Increases the damage of your Ballads by 9%.",
+      "description": "Ballad of Steel and Song of Battle deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -108,8 +108,8 @@
       "hex_x": -5,
       "hex_y": -4,
       "effects": {
-        "ability_guardian_ballad_of_steel_damage": 0.03,
-        "ability_guardian_song_of_battle_damage": 0.03
+        "ability_guardian_ballad_of_steel_damage": 0.04,
+        "ability_guardian_song_of_battle_damage": 0.04
       },
       "connected_to": [
         "guardian_inspiration_a_heros_tale"
@@ -119,7 +119,7 @@
     {
       "talent_id": "guardian_inspiration_soundwave",
       "name": "Soundwave",
-      "description": "Increases the damage of Sound of War by 9%.",
+      "description": "Sound of War deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -127,7 +127,7 @@
       "hex_x": -3,
       "hex_y": -4,
       "effects": {
-        "ability_guardian_sound_of_war_damage": 0.03
+        "ability_guardian_sound_of_war_damage": 0.04
       },
       "connected_to": [
         "guardian_inspiration_leading_the_march"
@@ -137,7 +137,7 @@
     {
       "talent_id": "guardian_inspiration_powerful_voice",
       "name": "Powerful Voice",
-      "description": "Increases the critical strike chance of your Ballads by 6%.",
+      "description": "Increases the critical strike chance of Ballad of Steel and Song of Battle by 4/8/12%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -145,8 +145,8 @@
       "hex_x": -1,
       "hex_y": -4,
       "effects": {
-        "ability_guardian_ballad_of_steel_crit": 2.0,
-        "ability_guardian_song_of_battle_crit": 2.0
+        "ability_guardian_ballad_of_steel_crit": 4,
+        "ability_guardian_song_of_battle_crit": 4
       },
       "connected_to": [
         "guardian_inspiration_dragonslayer"
@@ -239,7 +239,7 @@
     {
       "talent_id": "guardian_inspiration_pied_piper",
       "name": "Pied Piper",
-      "description": "Increases the damage of Ram by 12%.",
+      "description": "Ram deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -257,7 +257,7 @@
     {
       "talent_id": "guardian_inspiration_knights_song",
       "name": "Knight's Song",
-      "description": "Your Song of Steel rings a turn longer and raises your armour by 10%.",
+      "description": "Increases your armor by 10%. Song of Steel lasts 1 turn longer.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 1,
@@ -312,7 +312,7 @@
     {
       "talent_id": "guardian_inspiration_banner_of_conquest",
       "name": "Banner of Conquest",
-      "description": "Your Champion's Presence lasts a turn longer, and your critical strike chance rises by 5%.",
+      "description": "Increases your physical critical strike chance by 5%. Champion's Presence lasts 1 turn longer.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 1,
@@ -331,7 +331,7 @@
     {
       "talent_id": "guardian_inspiration_banner_of_swiftness",
       "name": "Banner of Swiftness",
-      "description": "Your Song of Steel lasts a turn longer, and your haste rises by 5%.",
+      "description": "Increases your haste by 5%. Song of Steel lasts 1 turn longer.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 1,
@@ -373,7 +373,7 @@
           "name": "Reverberations",
           "effect_type": "dot",
           "duration": 2,
-          "potency": 30,
+          "potency": 34,
           "damage_school": "arcane",
           "on_target": true
         }
@@ -411,7 +411,7 @@
     {
       "talent_id": "guardian_inspiration_stand_your_ground",
       "name": "Stand Your Ground!",
-      "description": "Your Standard of Valiance stands a turn longer, and you take 6% less physical damage.",
+      "description": "Reduces the Physical damage you take by 6%. Standard of Valiance lasts 1 turn longer.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 1,
@@ -458,7 +458,7 @@
     {
       "talent_id": "guardian_inspiration_bards_manuscript",
       "name": "Bard's Manuscript",
-      "description": "Reduces the cooldown of Hero's March by 39%.",
+      "description": "Reduces the cooldown of Hero's March by 1/3/4 turns.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -502,7 +502,7 @@
     {
       "talent_id": "guardian_inspiration_legion_commander",
       "name": "Legion Commander",
-      "description": "Increases the damage of Harrowing Melody by 51% and of your Ballads by 15%.",
+      "description": "Harrowing Melody is 17/34/51% stronger. Ballad of Steel and Song of Battle deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -548,7 +548,7 @@
     {
       "talent_id": "guardian_inspiration_field_commander",
       "name": "Field Commander",
-      "description": "Your Song of Steel and Inspiring Presence each last a turn longer, and all your damage rises by 4%.",
+      "description": "Increases all the damage you deal by 4%. Song of Steel and Inspiring Presence last 1 turn longer.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 1,

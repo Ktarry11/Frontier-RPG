@@ -66,7 +66,7 @@
     {
       "talent_id": "warrior_protection_improved_thunder_clap",
       "name": "Improved Thunder Clap",
-      "description": "Reduces the Rage cost of your Thunder Clap by 1 per rank and increases its damage by 10% per rank.",
+      "description": "Thunder Clap costs 1/2/3 less Rage. Thunder Clap deals 10/20/30% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -104,7 +104,7 @@
     {
       "talent_id": "warrior_protection_incite",
       "name": "Incite",
-      "description": "Increases the critical strike chance of your Heroic Strike, Thunder Clap and Cleave by 5% per rank.",
+      "description": "Increases the critical strike chance of Heroic Strike, Thunder Clap and Cleave by 5/10/15%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -124,7 +124,7 @@
     {
       "talent_id": "warrior_protection_anticipation",
       "name": "Anticipation",
-      "description": "Increases your dodge chance by 1% per rank.",
+      "description": "Increases your chance to dodge by 1/2/3/4/5%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -142,7 +142,7 @@
     {
       "talent_id": "warrior_protection_shield_mastery",
       "name": "Shield Mastery",
-      "description": "Increases your block chance by 3% per rank.",
+      "description": "Increases your chance to block by 3/6%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -160,7 +160,7 @@
     {
       "talent_id": "warrior_protection_toughness",
       "name": "Toughness",
-      "description": "Increases your armor by 2% per rank.",
+      "description": "Increases your armor by 2/4/6/8/10%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -178,7 +178,7 @@
     {
       "talent_id": "warrior_protection_improved_spell_reflection",
       "name": "Improved Spell Reflection",
-      "description": "Reduces magic damage taken by 2% per rank.",
+      "description": "Reduces the magic damage you take by 2/4%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -196,7 +196,7 @@
     {
       "talent_id": "warrior_protection_improved_disciplines",
       "name": "Improved Disciplines",
-      "description": "Reduces the cooldown of your Shield Wall, Retaliation and Recklessness by 1 turn per rank.",
+      "description": "Reduces the cooldown of Shield Wall, Retaliation and Recklessness by 1/2 turns.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -216,7 +216,7 @@
     {
       "talent_id": "warrior_protection_improved_disarm",
       "name": "Improved Disarm",
-      "description": "Reduces the cooldown of your Disarm by 1 turn per rank.",
+      "description": "Reduces the cooldown of Disarm by 1/2 turns.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -252,7 +252,7 @@
     {
       "talent_id": "warrior_protection_puncture",
       "name": "Puncture",
-      "description": "Reduces the Rage cost of your Sunder Armor and Devastate by 1 per rank.",
+      "description": "Sunder Armor and Devastate cost 1/2/3 less Rage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -271,7 +271,7 @@
     {
       "talent_id": "warrior_protection_gag_order",
       "name": "Gag Order",
-      "description": "Increases the damage of your Pummel by 10% per rank.",
+      "description": "Pummel is 10/20% stronger.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -289,7 +289,7 @@
     {
       "talent_id": "warrior_protection_one_handed_weapon_specialization",
       "name": "One-Handed Weapon Specialization",
-      "description": "Increases your physical damage by 2% per rank.",
+      "description": "Increases your Physical damage by 2/4/6/8/10%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 5,
@@ -307,7 +307,7 @@
     {
       "talent_id": "warrior_protection_improved_defensive_stance",
       "name": "Improved Defensive Stance",
-      "description": "While in Defensive Stance, reduces spell damage taken by 3% per rank.",
+      "description": "Reduces the magic damage you take by 3/6%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 2,
@@ -347,7 +347,7 @@
     {
       "talent_id": "warrior_protection_vitality",
       "name": "Vitality",
-      "description": "Increases your Strength by 2% per rank, your Stamina by 3% per rank and your expertise by 2 per rank.",
+      "description": "Increases your Strength by 2/4/6%. Increases your Stamina by 3/6/9%. Increases your expertise by 2/4/6.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -367,7 +367,7 @@
     {
       "talent_id": "warrior_protection_focused_rage",
       "name": "Focused Rage",
-      "description": "Reduces the Rage cost of your abilities by 3% per rank.",
+      "description": "Your skills cost 3/6/9% less.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -385,7 +385,7 @@
     {
       "talent_id": "warrior_protection_safeguard",
       "name": "Safeguard",
-      "description": "Reduces all damage you take by 2% per rank.",
+      "description": "Reduces all damage you take by 2/4%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 2,
@@ -403,7 +403,7 @@
     {
       "talent_id": "warrior_protection_warbringer",
       "name": "Warbringer",
-      "description": "Reduces the cooldown of your Charge and Intercept by 1 turn.",
+      "description": "Reduces the cooldown of Charge and Intercept by 1 turn.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 1,
@@ -467,7 +467,7 @@
     {
       "talent_id": "warrior_protection_critical_block",
       "name": "Critical Block",
-      "description": "Increases your block chance by 2% per rank.",
+      "description": "Increases your chance to block by 2/4/6%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -485,7 +485,7 @@
     {
       "talent_id": "warrior_protection_damage_shield",
       "name": "Damage Shield",
-      "description": "Blocking an attack deals damage back to your attacker.",
+      "description": "Blocking an attack deals Physical damage to the attacker, and more with each rank.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 2,
@@ -501,8 +501,11 @@
         "trigger": "on_block",
         "chance": 100,
         "icd": 0,
-        "damage_flat": 30,
-        "school": "physical"
+        "damage_flat": 25,
+        "school": "physical",
+        "rank_scale": [
+          "proc.damage_flat"
+        ]
       }
     },
     {

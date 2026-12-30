@@ -45,7 +45,7 @@
     {
       "talent_id": "mage_arcane_arcane_focus",
       "name": "Arcane Focus",
-      "description": "Increases your chance to hit by 1% per rank and reduces your spell costs by 1% per rank.",
+      "description": "Your skills cost 1/2/3% less. Increases your chance to hit with spells by 1/2/3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -65,7 +65,7 @@
     {
       "talent_id": "mage_arcane_arcane_stability",
       "name": "Arcane Stability",
-      "description": "Increases the damage of your Arcane Missiles and Arcane Explosion by 3% per rank.",
+      "description": "Arcane Explosion and Arcane Missiles deal 3/6/9/12/15% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -85,7 +85,7 @@
     {
       "talent_id": "mage_arcane_arcane_fortitude",
       "name": "Arcane Fortitude",
-      "description": "Increases your armor by 50% of your Intellect per rank.",
+      "description": "You gain armor equal to 50/100/150% of your Intellect.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -103,7 +103,7 @@
     {
       "talent_id": "mage_arcane_magic_absorption",
       "name": "Magic Absorption",
-      "description": "Increases all your resistances by 10 per rank.",
+      "description": "Increases all your resistances by 10/20.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -126,7 +126,7 @@
     {
       "talent_id": "mage_arcane_spell_impact",
       "name": "Spell Impact",
-      "description": "Increases the damage of your Arcane Explosion, Fire Blast and Fireball by 2% per rank.",
+      "description": "Arcane Explosion, Fire Blast and Fireball deal 2/4/6% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -177,7 +177,7 @@
     {
       "talent_id": "mage_arcane_student_of_the_mind",
       "name": "Student of the Mind",
-      "description": "Increases your Spirit by 3% per rank.",
+      "description": "Increases your Spirit by 4/8/12%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -185,7 +185,7 @@
       "hex_x": 4,
       "hex_y": -4,
       "effects": {
-        "spirit_pct": 3.0
+        "spirit_pct": 4
       },
       "_source": "WotLK row 1, NEW to our tree, built verbatim: 'Increases your total Spirit by 4%/7%/10%.' spirit_pct is PERCENTAGE POINTS, read off `bonuses` at character.py and divided by 100.",
       "connected_to": [
@@ -216,7 +216,7 @@
     {
       "talent_id": "mage_arcane_arcane_shielding",
       "name": "Arcane Shielding",
-      "description": "Increases the absorption of your Mana Shield by 15% per rank.",
+      "description": "Mana Shield is 15/30% stronger.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -234,7 +234,7 @@
     {
       "talent_id": "mage_arcane_improved_counterspell",
       "name": "Improved Counterspell",
-      "description": "Reduces the cooldown of your Counterspell by 1 turn per rank.",
+      "description": "Reduces the cooldown of Counterspell by 1/2 turns.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -270,7 +270,7 @@
     {
       "talent_id": "mage_arcane_arcane_meditation",
       "name": "Arcane Meditation",
-      "description": "Lets 17% of your Spirit mana regeneration continue while casting, per rank (51% at 3 ranks).",
+      "description": "17/34/51% of the Mana that your Spirit restores keeps coming while you cast.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -289,7 +289,7 @@
     {
       "talent_id": "mage_arcane_torment_the_weak",
       "name": "Torment the Weak",
-      "description": "Increases your damage by 4% per rank against targets below 35% health.",
+      "description": "You deal 4/8/12% more damage to enemies below 35% health.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -307,7 +307,7 @@
     {
       "talent_id": "mage_arcane_arcane_mind",
       "name": "Arcane Mind",
-      "description": "Increases your Intellect by 3% per rank.",
+      "description": "Increases your Intellect by 3/6/9/12/15%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 5,
@@ -325,7 +325,7 @@
     {
       "talent_id": "mage_arcane_prismatic_cloak",
       "name": "Prismatic Cloak",
-      "description": "Reduces all damage you take by 2% per rank.",
+      "description": "Reduces all damage you take by 2/4/6%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -343,7 +343,7 @@
     {
       "talent_id": "mage_arcane_arcane_instability",
       "name": "Arcane Instability",
-      "description": "Increases your spell damage and critical chance by 1% per rank.",
+      "description": "Increases your spell damage by 1/2/3%. Increases your spell critical strike chance by 1/2/3%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -362,7 +362,7 @@
     {
       "talent_id": "mage_arcane_arcane_potency",
       "name": "Arcane Potency",
-      "description": "Casting Presence of Mind sharpens your spells, granting 15% spell critical chance per rank for 2 turns.",
+      "description": "Presence of Mind increases your spell critical strike chance by 15% per rank for 2 turns.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 2,
@@ -387,10 +387,13 @@
           "effect_type": "buff",
           "duration": 2,
           "stat_mods": {
-            "crit_chance_spell": 30
+            "crit_chance_spell": 15
           },
           "on_target": false
-        }
+        },
+        "rank_scale": [
+          "stat_mods.crit_chance_spell"
+        ]
       }
     },
     {
@@ -433,7 +436,7 @@
     {
       "talent_id": "mage_arcane_mind_mastery",
       "name": "Mind Mastery",
-      "description": "Increases your spell power by 3% of your Intellect per rank.",
+      "description": "You gain spell power equal to 3/6/9/12/15% of your Intellect.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 5,
@@ -451,7 +454,7 @@
     {
       "talent_id": "mage_arcane_netherwind_presence",
       "name": "Netherwind Presence",
-      "description": "Increases your haste by 2% per rank.",
+      "description": "Increases your haste by 2/4/6%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -498,7 +501,7 @@
     {
       "talent_id": "mage_arcane_spell_power",
       "name": "Spell Power",
-      "description": "Increases the critical strike damage of your spells by 20% per rank.",
+      "description": "Your spell critical strikes deal 20/40/60/80/100% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 5,

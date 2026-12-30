@@ -16,7 +16,7 @@
     {
       "talent_id": "witch_hunter_boltslinger_mechanized_crossbows",
       "name": "Mechanized Crossbows",
-      "description": "Increases your ranged attack power by 9% of your Agility.",
+      "description": "You gain ranged Attack Power equal to 3/6/9% of your Agility.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -32,7 +32,7 @@
     {
       "talent_id": "witch_hunter_boltslinger_rapid_reload",
       "name": "Rapid Reload",
-      "description": "Increases your haste by 9%.",
+      "description": "Increases your haste by 3/6/9%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -48,7 +48,7 @@
     {
       "talent_id": "witch_hunter_boltslinger_my_trusty_arbalest",
       "name": "My Trusty Arbalest",
-      "description": "Reduces the Focus cost of Witchbane and Shadowblast by up to 21% and increases your chance to hit by up to 3%.",
+      "description": "Increases your chance to hit with attacks and spells by 1/2/3%. Witchbane costs 7/14/21% less. Shadowblast deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -70,7 +70,7 @@
     {
       "talent_id": "witch_hunter_boltslinger_heartless",
       "name": "Heartless",
-      "description": "Increases your physical critical strike damage by up to 30%.",
+      "description": "Your physical critical strikes deal 10/20/30% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -86,7 +86,7 @@
     {
       "talent_id": "witch_hunter_boltslinger_arbalist",
       "name": "Arbalist",
-      "description": "Increases your attack power by 99% of your Intellect.",
+      "description": "You gain Attack Power equal to 33/66/99% of your Intellect.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -137,7 +137,7 @@
     {
       "talent_id": "witch_hunter_boltslinger_one_shot",
       "name": "One Shot",
-      "description": "Increases the critical strike chance of Heartseeking Bolt by 12%.",
+      "description": "Increases the critical strike chance of Heartseeking Bolt by 4/8/12%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -155,7 +155,7 @@
     {
       "talent_id": "witch_hunter_boltslinger_crossbow_expert",
       "name": "Crossbow Expert",
-      "description": "Increases the damage of Shadowblast by 6% and Witchbane by 5%.",
+      "description": "Shadowblast and Witchbane deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -164,7 +164,7 @@
       "hex_y": -4,
       "effects": {
         "ability_witch_hunter_shadowblast_damage": 0.04,
-        "ability_witch_hunter_witchbane_damage": 0.02
+        "ability_witch_hunter_witchbane_damage": 0.04
       },
       "connected_to": [
         "witch_hunter_boltslinger_my_trusty_arbalest"
@@ -263,7 +263,7 @@
     {
       "talent_id": "witch_hunter_boltslinger_silver_bolts",
       "name": "Silver Bolts",
-      "description": "Increases the damage of Heartseeking Bolt and Damnation by 9%.",
+      "description": "Heartseeking Bolt and Damnation deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -271,8 +271,8 @@
       "hex_x": -3,
       "hex_y": -2,
       "effects": {
-        "ability_witch_hunter_heartseeking_bolt_damage": 0.03,
-        "ability_witch_hunter_damnation_damage": 0.03
+        "ability_witch_hunter_heartseeking_bolt_damage": 0.04,
+        "ability_witch_hunter_damnation_damage": 0.04
       },
       "connected_to": [
         "witch_hunter_boltslinger_one_shot"
@@ -282,7 +282,7 @@
     {
       "talent_id": "witch_hunter_boltslinger_tormenting_the_tormented",
       "name": "Tormenting the Tormented",
-      "description": "Increases the critical strike chance of Tormentor by 9%.",
+      "description": "Increases the critical strike chance of Tormentor by 4/8/12%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -290,7 +290,7 @@
       "hex_x": -1,
       "hex_y": -2,
       "effects": {
-        "ability_witch_hunter_tormentor_crit": 3.0
+        "ability_witch_hunter_tormentor_crit": 4
       },
       "connected_to": [
         "witch_hunter_boltslinger_crossbow_expert"
@@ -300,7 +300,7 @@
     {
       "talent_id": "witch_hunter_boltslinger_witching_bolt",
       "name": "Witching Bolt",
-      "description": "Increases the critical strike chance of Damnation by 9%.",
+      "description": "Increases the critical strike chance of Damnation by 4/8/12%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -308,7 +308,7 @@
       "hex_x": 1,
       "hex_y": -2,
       "effects": {
-        "ability_witch_hunter_damnation_crit": 3.0
+        "ability_witch_hunter_damnation_crit": 4
       },
       "connected_to": [
         "witch_hunter_boltslinger_crossbow_expert"
@@ -318,7 +318,7 @@
     {
       "talent_id": "witch_hunter_boltslinger_enchanted_bolts",
       "name": "Enchanted Bolts",
-      "description": "Increases your spell damage by 6% and your armor penetration by 9%.",
+      "description": "Increases your spell damage by 2/4/6%. Your attacks ignore 3/6/9% of an enemy's armor.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -372,7 +372,7 @@
     {
       "talent_id": "witch_hunter_boltslinger_relentless",
       "name": "Relentless",
-      "description": "Increases the damage of Witchbane by 12%.",
+      "description": "Witchbane deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -390,7 +390,7 @@
     {
       "talent_id": "witch_hunter_boltslinger_resourceful_pursuit",
       "name": "Resourceful Pursuit",
-      "description": "Reduces the Focus cost of Tormentor and Damnation by 21%.",
+      "description": "Tormentor and Damnation cost 7/14/21% less.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -409,7 +409,7 @@
     {
       "talent_id": "witch_hunter_boltslinger_bringing_the_law",
       "name": "Bringing the Law",
-      "description": "Increases the critical strike chance of Shadowblast by 6%.",
+      "description": "Increases the critical strike chance of Shadowblast by 4/8/12%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -417,7 +417,7 @@
       "hex_x": 1,
       "hex_y": 0,
       "effects": {
-        "ability_witch_hunter_shadowblast_crit": 2.0
+        "ability_witch_hunter_shadowblast_crit": 4
       },
       "connected_to": [
         "witch_hunter_boltslinger_witching_bolt"
@@ -501,7 +501,7 @@
     {
       "talent_id": "witch_hunter_boltslinger_escape_artist",
       "name": "Escape Artist",
-      "description": "Vault's cooldown is 1 turn shorter.",
+      "description": "Reduces the cooldown of Vault by 0/1/1 turns.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -520,7 +520,7 @@
     {
       "talent_id": "witch_hunter_boltslinger_crossbow_frenzy",
       "name": "Crossbow Frenzy",
-      "description": "Increases your haste by 6% and your dodge by 6%.",
+      "description": "Increases your haste by 2/4/6%. Increases your chance to dodge by 2/4/6%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -539,7 +539,7 @@
     {
       "talent_id": "witch_hunter_boltslinger_witchbane_mastery",
       "name": "Hunter's Cadence",
-      "description": "Increases the damage your damage-over-time effects deal by 9%.",
+      "description": "Your damage over time effects deal 3/6/9% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -557,7 +557,7 @@
     {
       "talent_id": "witch_hunter_boltslinger_contract_killing",
       "name": "Contract Killing",
-      "description": "Increases all damage you deal by 6%.",
+      "description": "Increases all the damage you deal by 2/4/6%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -603,7 +603,7 @@
     {
       "talent_id": "witch_hunter_boltslinger_dead_and_gone",
       "name": "Dead and Gone",
-      "description": "Increases the duration of Pavise by 1 turn and reduces its cooldown by 30%.",
+      "description": "Pavise lasts 1/2 turns longer. Reduces the cooldown of Pavise by 2/4 turns.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 2,
@@ -622,7 +622,7 @@
     {
       "talent_id": "witch_hunter_boltslinger_slayer",
       "name": "Slayer",
-      "description": "Increases your critical strike chance by 3%.",
+      "description": "Increases your physical critical strike chance by 1/2/3%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,

@@ -16,7 +16,7 @@
     {
       "talent_id": "tinker_mechanics_slam_the_cogs",
       "name": "Slam the Cogs!",
-      "description": "Increases the damage you and your constructs deal by up to 3%.",
+      "description": "Increases all the damage you deal by 1/2/3%. Your pet deals 3/6/9% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -25,7 +25,7 @@
       "hex_y": -6,
       "effects": {
         "all_damage": 0.01,
-        "pet_damage": 0.01
+        "pet_damage": 0.03
       },
       "connected_to": [],
       "_source": "CoA: 'Increases the damage dealt by you and your summons by 4%.' 2 ranks, kept as stated - one of the few CoA Mechanics talents that genuinely is a flat number."
@@ -33,7 +33,7 @@
     {
       "talent_id": "tinker_mechanics_fine_tuned",
       "name": "Fine Tuned",
-      "description": "Increases your critical strike chance by 3% and your constructs' damage by 3%.",
+      "description": "Increases your physical critical strike chance by 1/2/3%. Your pet deals 3/6/9% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -42,7 +42,7 @@
       "hex_y": -6,
       "effects": {
         "crit_chance_physical": 1,
-        "pet_damage": 0.01
+        "pet_damage": 0.03
       },
       "connected_to": [],
       "_source": "CoA: 'Increases the critical strike and hit chance of you and your summons by 4%.' Pets have no crit key in this engine (pet_damage/pet_health/pet_armor only), so the pet half is expressed as damage; hit is dropped rather than faked."
@@ -110,7 +110,7 @@
     {
       "talent_id": "tinker_mechanics_master_builder",
       "name": "Master Builder",
-      "description": "Your Build abilities cost 30% less mana.",
+      "description": "Build: Sentry Turret, Build: Rusthound and Build: Battle Turret X-13 cost 10/20/30% less.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -128,7 +128,7 @@
     {
       "talent_id": "tinker_mechanics_mechanical_synergy",
       "name": "Mechanical Synergy",
-      "description": "Increases the damage of Sticky Bomb and your Mechsuit abilities by 5% per rank.",
+      "description": "Sticky Bomb, Mechsuit: Laser Beam and Mechsuit: Combustion deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -206,7 +206,7 @@
     {
       "talent_id": "tinker_mechanics_arclight_adept",
       "name": "Arclight Adept",
-      "description": "Increases the critical damage of your Mechsuit abilities by 15%.",
+      "description": "Critical strikes with Mechsuit: Laser Beam and Mechsuit: Combustion deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -225,7 +225,7 @@
     {
       "talent_id": "tinker_mechanics_defensive_utility",
       "name": "Defensive Utility",
-      "description": "Your Mechsuit increases your armor by an additional 9%.",
+      "description": "Increases your armor by 3/6/9%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -244,7 +244,7 @@
     {
       "talent_id": "tinker_mechanics_turbo_guns",
       "name": "Turbo Guns",
-      "description": "Increases the damage of Mechsuit: Combustion by 3% per rank.",
+      "description": "Mechsuit: Combustion deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -252,7 +252,7 @@
       "hex_x": 5,
       "hex_y": 0,
       "effects": {
-        "ability_tinker_mechsuit_combustion_damage": 0.03
+        "ability_tinker_mechsuit_combustion_damage": 0.04
       },
       "connected_to": [
         "tinker_mechanics_makeshift_dynamite"
@@ -265,7 +265,7 @@
     {
       "talent_id": "tinker_mechanics_flak_guns",
       "name": "Flak Guns",
-      "description": "Mechsuit: Combustion deals 6% more damage and 15% more critical damage.",
+      "description": "Critical strikes with Mechsuit: Combustion deal 5/10/15% more damage. Mechsuit: Combustion deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -274,7 +274,7 @@
       "hex_y": -2,
       "effects": {
         "ability_tinker_mechsuit_combustion_crit_damage": 0.05,
-        "ability_tinker_mechsuit_combustion_damage": 0.02
+        "ability_tinker_mechsuit_combustion_damage": 0.04
       },
       "connected_to": [
         "tinker_mechanics_sprocket_loaded"
@@ -310,7 +310,7 @@
     {
       "talent_id": "tinker_mechanics_augmentor",
       "name": "Augmentor",
-      "description": "While an Augmentation is active, your haste is increased by 9%.",
+      "description": "Increases your haste by 3/6/9%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -328,7 +328,7 @@
     {
       "talent_id": "tinker_mechanics_bombs_bombs",
       "name": "Bombs? BOMBS!",
-      "description": "Reduces the cooldown of Sticky Bomb by 12% per rank.",
+      "description": "Reduces the cooldown of Sticky Bomb by 0/1/1 turns.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -406,7 +406,7 @@
           "max_stacks": 1,
           "damage_school": "fire",
           "effect_type": "dot",
-          "potency": 30
+          "potency": 34
         }
       },
       "_source": "CoA: 'Makeshift Dynamite now marks enemies for 6 sec. The next damaging ability used on this target by your pet consumes the mark to deal Fire damage.' 6 sec -> 2 turns. The pet-consumes-the-mark half is NOT ported: it would need a new proc payload, and an invented key reads as working while doing nothing. Shipped as the burn it becomes; the consume is in the handoff list. || FIXED 6 Nov 2026: this apply_effect passed `school`, which StatusEffect.__init__ does not accept, so the proc raised TypeError and CRASHED COMBAT the moment it fired. The field is `damage_school`. Found by tools/sim_class_balance.py, which plays real fights - no static check in the project could see it, because the key is only passed to the constructor at proc time. Six Tinker nodes across two trees had it. Also carried `dot_damage`, which StatusEffect does not accept either and which is a TALENT key, not a status-effect field: a proc-applied dot states its per-turn damage as `potency` and must declare effect_type 'dot' or it is not a dot at all. Both corrected, so the description's 'damage over N turns' is now true."
@@ -441,7 +441,7 @@
     {
       "talent_id": "tinker_mechanics_augmechtation",
       "name": "Augmechtation",
-      "description": "Your Mechsuit increases your damage by an additional 6% while active.",
+      "description": "Increases all the damage you deal by 2/4/6%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -459,7 +459,7 @@
     {
       "talent_id": "tinker_mechanics_nano_repair_tech",
       "name": "Nano-Repair Tech",
-      "description": "Your attacks patch you up, healing you for a little each time you strike.",
+      "description": "Increases your pet's health by 1% per rank.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -467,7 +467,7 @@
       "hex_x": -1,
       "hex_y": 2,
       "effects": {
-        "pet_health": 0.01
+        "pet_health": 0.1
       },
       "connected_to": [
         "tinker_mechanics_flame_jets"
@@ -476,7 +476,7 @@
         "trigger": "on_damage_cast",
         "chance": 33,
         "icd": 1,
-        "heal_flat": 24
+        "heal_flat": 60
       },
       "_source": "CoA: 'You and your pet now regenerate 3% of your maximum health every 8 sec.' There is NO health-regen effect key in this engine - health_regen_pct is read by nothing - so the self-heal is a live heal_flat proc on a 1-turn internal cooldown instead, and only the pet half stays a stat."
     },
@@ -545,7 +545,7 @@
     {
       "talent_id": "tinker_mechanics_turbo_upgrade",
       "name": "Turbo Upgrade!",
-      "description": "Increases the damage of your Mechsuit abilities by 40% and your Mechsuit lasts 1 turn longer.",
+      "description": "Mechsuit: Laser Beam and Mechsuit: Combustion deal 40% more damage. Build: Mechsuit lasts 1 turn longer.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,

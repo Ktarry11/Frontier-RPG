@@ -16,7 +16,7 @@
     {
       "talent_id": "runemaster_riftblade_elemental_assassin",
       "name": "Elemental Assassin",
-      "description": "Increases spell damage, spell critical strike chance, and hit rating scaling from Agility by 2% per rank.",
+      "description": "You gain spell power equal to 2/4/6/8/10% of your Agility.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -31,7 +31,7 @@
     {
       "talent_id": "runemaster_riftblade_tempo",
       "name": "Tempo",
-      "description": "Increases Runeblade damage by 2% per rank.",
+      "description": "Runeblade deals 3/6/9/12/15% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -39,7 +39,7 @@
       "hex_x": -4,
       "hex_y": -6,
       "effects": {
-        "ability_runemaster_runeblade_damage": 0.02
+        "ability_runemaster_runeblade_damage": 0.03
       },
       "connected_to": []
     },
@@ -82,7 +82,7 @@
     {
       "talent_id": "runemaster_riftblade_augurs_shield_passive",
       "name": "Mana Ward",
-      "description": "Increases maximum Mana by 2% per rank.",
+      "description": "Increases your maximum Mana by 3/6/9/12/15%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -90,14 +90,14 @@
       "hex_x": 6,
       "hex_y": -6,
       "effects": {
-        "max_mana_pct": 0.02
+        "max_mana_pct": 0.03
       },
       "connected_to": []
     },
     {
       "talent_id": "runemaster_riftblade_frost_spectre",
       "name": "Frost Spectre",
-      "description": "Increases the critical strike chance of Smolder and Primordial Blast by 3% per rank, and your Frost damage by 3% per rank.",
+      "description": "Increases your Frost damage by 3/6/9/12/15%. Increases the critical strike chance of Smolder and Primordial Blast by 2/4/6/8/10%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -239,7 +239,7 @@
     {
       "talent_id": "runemaster_riftblade_echo_rune",
       "name": "Echoing Ward",
-      "description": "Augur's Shield's cooldown is 20% shorter.",
+      "description": "Reduces the cooldown of Augur's Shield by 1 turn.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 1,
@@ -372,7 +372,7 @@
     {
       "talent_id": "runemaster_riftblade_windsage",
       "name": "Windsage",
-      "description": "Smolder wraps you in wind for 3 turns. While Windsage holds, every Runeblade strikes an extra time.",
+      "description": "Smolder gives you Windsage for 3 turns. During Windsage, each Runeblade strikes 1 extra time.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 1,
@@ -490,7 +490,7 @@
     {
       "talent_id": "runemaster_riftblade_ley_power",
       "name": "Riftborn Fury",
-      "description": "Your attacks have 2% more critical strike chance.",
+      "description": "Increases your physical critical strike chance by 2%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 1,
@@ -509,7 +509,7 @@
     {
       "talent_id": "runemaster_riftblade_pierce_resistances",
       "name": "Pierce Resistances",
-      "description": "Your runes bite past elemental wards, increasing your Arcane, Fire, Frost and Nature damage by 3% per rank.",
+      "description": "Increases your Arcane, Fire, Frost and Nature damage by 3/6/9%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -632,7 +632,7 @@
     {
       "talent_id": "runemaster_riftblade_runecarve",
       "name": "Carved Edge",
-      "description": "Your attacks have 1% more critical strike chance.",
+      "description": "Increases your physical critical strike chance by 4%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 1,
@@ -640,7 +640,7 @@
       "hex_x": -2,
       "hex_y": -6,
       "effects": {
-        "crit_chance_physical": 1.0
+        "crit_chance_physical": 4
       },
       "connected_to": [],
       "_source": "CoA handoff doc: 'Clears active Sigils. Doesn't break Runeshroud.' Utility reset tool.",
@@ -667,7 +667,7 @@
     {
       "talent_id": "runemaster_riftblade_runic_knowledge",
       "name": "Runic Knowledge",
-      "description": "Increases spell power scaling from Intellect by 3% per rank.",
+      "description": "You gain spell power equal to 3/6/9/12/15% of your Intellect.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -682,7 +682,7 @@
     {
       "talent_id": "runemaster_riftblade_rift_resonance",
       "name": "Rift Resonance",
-      "description": "Increases the critical strike damage of your spells by 20% per rank.",
+      "description": "Your spell critical strikes deal 20/40/60/80/100% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 5,

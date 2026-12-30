@@ -16,7 +16,7 @@
     {
       "talent_id": "venomancer_vizier_spiritual_healing",
       "name": "Spiritual Healing",
-      "description": "Increases your spell critical strike chance by 21% of your Intellect and your healing power by 21% of your Intellect.",
+      "description": "You gain spell critical strike rating equal to 7/14/21% of your Intellect. You gain Healing Power equal to 4/8/12% of your Intellect.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -33,7 +33,7 @@
     {
       "talent_id": "venomancer_vizier_fang_blessing",
       "name": "Fang Blessing",
-      "description": "Increases your spell critical strike chance by 6%.",
+      "description": "Increases your spell critical strike chance by 2/4/6%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -49,7 +49,7 @@
     {
       "talent_id": "venomancer_vizier_bountiful_gifts",
       "name": "Bountiful Gifts",
-      "description": "Increases the healing of Shadra's Prayer, Green Salve and Alkahest by 12%.",
+      "description": "Shadra's Prayer, Green Salve and Alkahest heal for 4/8/12% more.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -67,7 +67,7 @@
     {
       "talent_id": "venomancer_vizier_advisors_perfidy",
       "name": "Advisor's Perfidy",
-      "description": "Increases the healing of Serpent's Fang, Mending Mist and Shadra's Balm by 12%.",
+      "description": "Serpent's Fang, Mending Mist and Shadra's Balm heal for 4/8/12% more.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -85,7 +85,7 @@
     {
       "talent_id": "venomancer_vizier_venom_glands",
       "name": "Venom Glands",
-      "description": "Increases your healing done by 9%.",
+      "description": "Increases your Healing Power by 3/6/9%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -101,7 +101,7 @@
     {
       "talent_id": "venomancer_vizier_fangbinder",
       "name": "Fangbinder",
-      "description": "Increases the healing of Serpent's Fang by 27%.",
+      "description": "Serpent's Fang heals for 9/18/27% more.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -151,7 +151,7 @@
     {
       "talent_id": "venomancer_vizier_soothing_venoms",
       "name": "Soothing Venoms",
-      "description": "Increases the critical healing of Shadra's Prayer by 27%.",
+      "description": "Shadra's Prayer heals for 9/18/27% more.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -169,7 +169,7 @@
     {
       "talent_id": "venomancer_vizier_the_antidote",
       "name": "The Antidote",
-      "description": "Increases the duration of Rejuvenating Venom by 1 turn.",
+      "description": "Rejuvenating Venom lasts 1 turn longer.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 1,
@@ -216,7 +216,7 @@
     {
       "talent_id": "venomancer_vizier_alkahest_mastery",
       "name": "Alkahest",
-      "description": "Increases the healing of Alkahest by 21% and reduces its cooldown by 24%.",
+      "description": "Alkahest heals for 7/14/21% more. Reduces the cooldown of Alkahest by 0/0/1 turns.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -295,7 +295,7 @@
     {
       "talent_id": "venomancer_vizier_shadras_presence",
       "name": "Shadra's Presence",
-      "description": "Increases the healing you receive by 3%.",
+      "description": "Increases the healing you receive by 3/6/9%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -303,7 +303,7 @@
       "hex_x": 2,
       "hex_y": -2,
       "effects": {
-        "healing_taken_pct": 0.01
+        "healing_taken_pct": 0.03
       },
       "connected_to": [
         "venomancer_vizier_the_antidote"
@@ -368,7 +368,7 @@
     {
       "talent_id": "venomancer_vizier_venomcult_scrolls",
       "name": "Venomcult Scrolls",
-      "description": "Increases the healing of Green Salve by 12%.",
+      "description": "Green Salve heals for 4/8/12% more.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -386,7 +386,7 @@
     {
       "talent_id": "venomancer_vizier_widows_watch",
       "name": "Widow's Watch",
-      "description": "Increases the healing of Mending Mist by 21%.",
+      "description": "Mending Mist heals for 7/14/21% more.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -432,7 +432,7 @@
     {
       "talent_id": "venomancer_vizier_toxic_communion",
       "name": "Toxic Communion",
-      "description": "Increases the duration of Shadra's Balm and Mending Mist by 1 turn.",
+      "description": "Shadra's Balm and Mending Mist last 1 turn longer.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 1,
@@ -590,7 +590,7 @@
     {
       "talent_id": "venomancer_vizier_shadras_aid",
       "name": "Shadra's Aid",
-      "description": "Reduces all damage you take by 12%.",
+      "description": "Reduces all damage you take by 4/8/12%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -643,7 +643,7 @@
     {
       "talent_id": "venomancer_vizier_virulent_insight",
       "name": "Virulent Insight",
-      "description": "Increases the critical strike damage of your spells by 20% per rank.",
+      "description": "Your spell critical strikes deal 20/40/60/80/100% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 5,
@@ -756,7 +756,7 @@
     {
       "talent_id": "venomancer_vizier_quiet_remedies",
       "name": "Quiet Remedies",
-      "description": "Reduces the threat your healing generates by 10% per rank.",
+      "description": "Your healing causes 10/20/30% less threat.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,

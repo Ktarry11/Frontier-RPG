@@ -16,7 +16,7 @@
     {
       "talent_id": "reaper_soul_spirit_render",
       "name": "Spirit Render",
-      "description": "Increases your spell penetration by 20.",
+      "description": "Your spells ignore 7/14/21 of an enemy's resistance.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -32,7 +32,7 @@
     {
       "talent_id": "reaper_soul_mark_of_death",
       "name": "Mark of Death",
-      "description": "Increases the damage of Deathchaser by 9% and your hit chance by 3%.",
+      "description": "Increases your chance to hit with attacks and spells by 1/2/3%. Deathchaser deals 3/6/9% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -53,7 +53,7 @@
     {
       "talent_id": "reaper_soul_ghostly_magic",
       "name": "Ghostly Magic",
-      "description": "Increases the damage of Reap, Dirge and Reliquary of the Lost by 12%.",
+      "description": "Reap, Dirge and Reliquary of the Lost deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -71,7 +71,7 @@
     {
       "talent_id": "reaper_soul_deathwail",
       "name": "Deathwail",
-      "description": "Reduces the mana cost of Wraithblade by 51% and of Ghastly Screech by 21%.",
+      "description": "Wraithblade costs 17/34/51% less. Ghastly Screech costs 7/14/21% less.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -88,7 +88,7 @@
     {
       "talent_id": "reaper_soul_spectres_call",
       "name": "Spectre's Call",
-      "description": "Increases the damage of Murder and Soul Strike by 15% and the healing of Deathwind by 12%.",
+      "description": "Murder and Soul Strike deal 5/10/15% more damage. Deathwind heals for 4/8/12% more.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -153,7 +153,7 @@
     {
       "talent_id": "reaper_soul_death_dealer",
       "name": "Death Dealer",
-      "description": "Increases the duration of Ghostly Weapon and Soulrend by 2 turns.",
+      "description": "Ghostly Weapon and Soulrend last 2 turns longer.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 1,
@@ -172,7 +172,7 @@
     {
       "talent_id": "reaper_soul_spirit_chaser",
       "name": "Spirit Chaser",
-      "description": "Increases the critical strike chance of Reap, Deathchaser and Wraithblade by 6% and your physical critical damage by 15%.",
+      "description": "Your physical critical strikes deal 5/10/15% more damage. Increases the critical strike chance of Reap, Deathchaser and Wraithblade by 2/4/6%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -213,7 +213,7 @@
           "name": "Anima Ambusher",
           "effect_type": "dot",
           "duration": 3,
-          "potency": 30,
+          "potency": 45,
           "damage_school": "shadow",
           "dispel_type": "magic",
           "on_target": true
@@ -257,7 +257,7 @@
     {
       "talent_id": "reaper_soul_reaver",
       "name": "Reaver",
-      "description": "Reduces the cooldown of Soulslam, Spectre Stride and Requiem by 39%.",
+      "description": "Reduces the cooldown of Soulslam, Spectre Stride and Requiem by 1/1/2 turns.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -322,7 +322,7 @@
     {
       "talent_id": "reaper_soul_the_jailers_call",
       "name": "The Jailer's Call",
-      "description": "Increases your damage against enemies below 35% health by 18%.",
+      "description": "You deal 6/12/18% more damage to enemies below 35% health.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -341,7 +341,7 @@
     {
       "talent_id": "reaper_soul_soulforged_weaponry",
       "name": "Soulforged Weaponry",
-      "description": "Increases your physical damage by 12%.",
+      "description": "Increases your Physical damage by 4/8/12%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -359,7 +359,7 @@
     {
       "talent_id": "reaper_soul_shattered_souls",
       "name": "Shattered Souls",
-      "description": "Increases the damage of Wraithblade by 21%.",
+      "description": "Wraithblade deals 7/14/21% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -377,7 +377,7 @@
     {
       "talent_id": "reaper_soul_apparition",
       "name": "Apparition",
-      "description": "Increases the damage of Spectre Stride by 15% and of Deathchaser by 9%.",
+      "description": "Spectre Stride deals 5/10/15% more damage. Deathchaser deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -386,7 +386,7 @@
       "hex_y": 0,
       "effects": {
         "ability_reaper_spectre_stride_damage": 0.05,
-        "ability_reaper_deathchaser_damage": 0.03
+        "ability_reaper_deathchaser_damage": 0.04
       },
       "connected_to": [
         "reaper_soul_shadow_wraith"
@@ -396,7 +396,7 @@
     {
       "talent_id": "reaper_soul_soul_bane",
       "name": "Soul Bane",
-      "description": "Reduces the cooldown of Reliquary of the Lost and Ghastly Screech by 30%.",
+      "description": "Reduces the cooldown of Reliquary of the Lost by 0/1/1 turns. Reduces the cooldown of Ghastly Screech by 1/1/2 turns.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -541,7 +541,7 @@
     {
       "talent_id": "reaper_soul_shadow_wraith",
       "name": "Shadow Wraith",
-      "description": "Increases your physical critical strike chance by 1% per point.",
+      "description": "Increases your physical critical strike chance by 1/2/3%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,

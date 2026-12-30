@@ -15,7 +15,7 @@
     {
       "talent_id": "priest_discipline_unbreakable_will",
       "name": "Unbreakable Will",
-      "description": "Reduces the duration of Stun effects against you by 6% per rank.",
+      "description": "Stuns on you last 6/12/18/24/30% shorter.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -31,7 +31,7 @@
     {
       "talent_id": "priest_discipline_twin_disciplines",
       "name": "Twin Disciplines",
-      "description": "Increases your spell damage and healing by 1% per rank.",
+      "description": "Increases your spell damage by 1/2/3/4/5%. Increases your healing by 1/2/3/4/5%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -48,7 +48,7 @@
     {
       "talent_id": "priest_discipline_silent_resolve",
       "name": "Silent Resolve",
-      "description": "Reduces the threat your healing generates by 10% per rank.",
+      "description": "Your healing causes 10/20/30% less threat.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -66,7 +66,7 @@
     {
       "talent_id": "priest_discipline_meditation",
       "name": "Meditation",
-      "description": "Lets 17% of your Spirit mana regeneration continue while casting, per rank (51% at 3 ranks).",
+      "description": "17/34/51% of the Mana that your Spirit restores keeps coming while you cast.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -85,7 +85,7 @@
     {
       "talent_id": "priest_discipline_improved_inner_fire",
       "name": "Improved Inner Fire",
-      "description": "Increases the effect of your Inner Fire by 15% per rank.",
+      "description": "Inner Fire is 15/30/45% stronger.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -124,7 +124,7 @@
     {
       "talent_id": "priest_discipline_improved_power_word_fortitude",
       "name": "Improved Power Word: Fortitude",
-      "description": "Increases the effect of your Power Word: Fortitude by 15% per rank and your Stamina by 2% per rank.",
+      "description": "Increases your Stamina by 2/4%. Power Word: Fortitude is 15/30% stronger.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -143,7 +143,7 @@
     {
       "talent_id": "priest_discipline_improved_power_word_shield",
       "name": "Improved Power Word: Shield",
-      "description": "Increases the damage absorbed by your Power Word: Shield by 5% per rank.",
+      "description": "Power Word: Shield is 5/10/15% stronger.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -192,7 +192,7 @@
     {
       "talent_id": "priest_discipline_absolution",
       "name": "Absolution",
-      "description": "Reduces the mana cost of your Dispel Magic and Abolish Disease by 5% per rank.",
+      "description": "Dispel Magic and Abolish Disease cost 5/10/15% less.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -211,7 +211,7 @@
     {
       "talent_id": "priest_discipline_reflective_shield",
       "name": "Reflective Shield",
-      "description": "Your shield lashes back, dealing damage to those who strike you.",
+      "description": "When you are hit, the attacker takes Holy damage, and more with each rank.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -227,14 +227,17 @@
         "trigger": "on_damage_taken",
         "chance": 100,
         "icd": 1,
-        "damage_flat": 35,
-        "school": "holy"
+        "damage_flat": 25,
+        "school": "holy",
+        "rank_scale": [
+          "proc.damage_flat"
+        ]
       }
     },
     {
       "talent_id": "priest_discipline_mental_agility",
       "name": "Mental Agility",
-      "description": "Reduces the cost of your abilities by 3% per rank.",
+      "description": "Your skills cost 3/6/9% less.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -252,7 +255,7 @@
     {
       "talent_id": "priest_discipline_mental_strength",
       "name": "Mental Strength",
-      "description": "Increases your Intellect by 3% per rank.",
+      "description": "Increases your Intellect by 3/6/9/12/15%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 5,
@@ -270,7 +273,7 @@
     {
       "talent_id": "priest_discipline_soul_warding",
       "name": "Soul Warding",
-      "description": "Reduces the cooldown of your Power Word: Shield by 1 turn and its cost by 15%.",
+      "description": "Reduces the cooldown of Power Word: Shield by 1 turn. Power Word: Shield costs 15% less.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 1,
@@ -289,7 +292,7 @@
     {
       "talent_id": "priest_discipline_focused_power",
       "name": "Focused Power",
-      "description": "Increases your spell damage and healing by 2% per rank.",
+      "description": "Increases your spell damage by 2/4%. Increases your healing by 2/4%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 2,
@@ -308,7 +311,7 @@
     {
       "talent_id": "priest_discipline_enlightenment",
       "name": "Enlightenment",
-      "description": "Increases your Spirit by 2% per rank and your haste by 2% per rank.",
+      "description": "Increases your Spirit by 2/4/6%. Increases your haste by 2/4/6%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -327,7 +330,7 @@
     {
       "talent_id": "priest_discipline_focused_will",
       "name": "Focused Will",
-      "description": "Increases your spell critical chance by 1% per rank and reduces damage taken by 1% per rank.",
+      "description": "Increases your spell critical strike chance by 1/2/3%. Reduces all damage you take by 1/2/3%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -346,7 +349,7 @@
     {
       "talent_id": "priest_discipline_renewed_hope",
       "name": "Renewed Hope",
-      "description": "Increases the critical chance of your Heal and Penance by 2% per rank.",
+      "description": "Increases the critical strike chance of Heal and Penance by 6/12%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 2,
@@ -354,8 +357,8 @@
       "hex_x": -3,
       "hex_y": 2,
       "effects": {
-        "ability_priest_heal_crit": 2.0,
-        "ability_priest_penance_crit": 2.0
+        "ability_priest_heal_crit": 6,
+        "ability_priest_penance_crit": 6
       },
       "_source": "WotLK row 4: 'Increases the critical effect chance of your Flash Heal, Greater Heal and Penance (Heal) spells by 2%/4% on targets afflicted by Weakened Soul.' Flash Heal and Greater Heal do not exist; priest_heal stands in. The Weakened Soul condition cannot be read - nothing reads a debuff on the target - so the crit is unconditional. ability_<id>_crit is PERCENTAGE POINTS. This talent was in our HOLY tree; the real game puts it in Discipline.",
       "connected_to": [
@@ -412,7 +415,7 @@
     {
       "talent_id": "priest_discipline_improved_flash_heal",
       "name": "Improved Flash Heal",
-      "description": "Reduces the cost of your Heal by 5% per rank and increases its critical chance by 3% per rank.",
+      "description": "Heal costs 5/10/15% less. Increases the critical strike chance of Heal by 4/8/12%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -421,7 +424,7 @@
       "hex_y": 2,
       "effects": {
         "ability_priest_heal_cost_pct": 0.05,
-        "ability_priest_heal_crit": 3.0
+        "ability_priest_heal_crit": 4
       },
       "_source": "WotLK row 4: 'Reduces the mana cost of your Flash Heal by 5%-15%, and increases the critical effect chance of your Flash Heal by 10% on friendly targets below 50% health.' Flash Heal does not exist, so both clauses land on priest_heal. The health condition cannot be read for a FRIENDLY target - low_health_damage_pct reads an enemy and low_health_healing_pct exists but is not ability-scoped - so the crit is unconditional and smaller. Kept from the outgoing tree, which was a proc with a flat cost cut.",
       "connected_to": [
@@ -431,7 +434,7 @@
     {
       "talent_id": "priest_discipline_aspiration",
       "name": "Aspiration",
-      "description": "Reduces the cooldown of your Penance and Power Word: Shield by 1 turn per rank.",
+      "description": "Reduces the cooldown of Penance by 1 turn. Reduces the cooldown of Power Word: Shield by 1/2 turns.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 2,
@@ -596,7 +599,7 @@
     {
       "talent_id": "priest_discipline_exalted_grace",
       "name": "Exalted Grace",
-      "description": "Increases the critical strike damage of your spells by 20% per rank.",
+      "description": "Your spell critical strikes deal 20/40/60/80/100% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 5,

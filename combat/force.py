@@ -246,7 +246,7 @@ def _mark(engine, char, foe, temper, hit):
         _put(foe, STATUS["stone"], "Crushed", 4, char, {"armor_pct": -(10.0 + _t(char, "legionnaire_crush_armor"))}, debuff=True, icon="legionnaire_status_crushed")
 
 
-def answer(engine, char, foe, share=1.0, what="the blow coming back"):
+def answer(engine, char, foe, share=1.0, what="Retaliation"):
     """He gives a blow back. Half of it's turned by his temper to begin with; talents turn the rest."""
     base = _rap(char) * ANSWER * share * (1.0 + _t(char, "legionnaire_answer_pct")) * (1.0 + (HELD_ANSWER + _t(char, "legionnaire_held_answer")) * level(char) / 100.0)
     base /= 1.0 + max(0.0, THINNER - _t(char, "legionnaire_less_thin")) * max(0, len(_foes(engine)) - 1)
@@ -313,11 +313,11 @@ def after_enemy_action(engine, enemy, snap):
                 m._force_fresh = False
                 answer(engine, m, enemy, 1.0 + fresh)
                 if random.random() < _t(m, "legionnaire_answer_twice"):
-                    answer(engine, m, enemy, what="a second blow coming back")
+                    answer(engine, m, enemy, what="a second Retaliation")
                 if level(m) >= SPILL_AT and _t(m, "legionnaire_spills_over") and not getattr(m, "_force_spill_wait", 0):
                     m._force_spill_wait = SPILL_EVERY
                     for e in _foes(engine):
-                        answer(engine, m, e, SPILL, "all of it, spilling over")
+                        answer(engine, m, e, SPILL, "Retaliation on every enemy")
                     gain(m, -SPILL_USES, "spilled over", engine)
         elif spec == RAVAGER:
             if _drop(m, "legionnaire_waiting") is not None and enemy is not None and enemy.is_alive():
@@ -477,7 +477,7 @@ def after_cast(engine, char, ability, target, before=None):
     if aid in ("legionnaire_edge_of_the_shield", "legionnaire_wide_of_the_shield") and _t(char, "legionnaire_both_ways") and in_payback(char):
         for e, _d in hit:
             if e.is_alive():
-                answer(engine, char, e, _t(char, "legionnaire_both_ways"), "what's behind the shield")
+                answer(engine, char, e, _t(char, "legionnaire_both_ways"), "Retaliation")
     if aid == "legionnaire_drum_the_shield":
         gain(char, 20 * (2 if getattr(char, "_force_restless", False) else 1), "drumming", engine)
         char._force_restless = False

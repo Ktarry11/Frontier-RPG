@@ -63,7 +63,7 @@
     {
       "talent_id": "tideweaver_abyss_lightless",
       "name": "Lightless",
-      "description": "Increases your spell hit rating by 10 per rank.",
+      "description": "Increases your chance to hit with spells by 3% per rank.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 2,
@@ -71,7 +71,7 @@
       "hex_x": 0.4,
       "hex_y": -6,
       "effects": {
-        "spell_hit_rating": 10
+        "spell_hit_rating": 3
       },
       "connected_to": [],
       "icon_id": "tideweaver_abyss_lightless"
@@ -133,7 +133,7 @@
     {
       "talent_id": "tideweaver_abyss_sinking_fast",
       "name": "Sinking Fast",
-      "description": "Sinking Field lays a second stack of Pressure on the first enemy it hits.",
+      "description": "Sinking Field applies a second stack of Pressure to the first enemy it hits.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 1,
@@ -169,7 +169,7 @@
     {
       "talent_id": "tideweaver_abyss_surface_tension",
       "name": "Surface Tension",
-      "description": "Surface also pushes back the next turn of the enemy with the most Pressure by a quarter.",
+      "description": "Surface also delays the next turn of the enemy with the most Pressure by 25%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 1,
@@ -223,7 +223,7 @@
     {
       "talent_id": "tideweaver_abyss_patient_crush",
       "name": "Patient Crush",
-      "description": "The Crush hits 5% harder per rank for every turn you've held it.",
+      "description": "The Crush deals 5% more damage per rank for each turn you've held it.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -277,7 +277,7 @@
     {
       "talent_id": "tideweaver_abyss_darker_still",
       "name": "Darker Still",
-      "description": "Cold Dark also lays a stack of Pressure on your target.",
+      "description": "Cold Dark also applies 1 stack of Pressure to your target.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 1,
@@ -403,7 +403,7 @@
     {
       "talent_id": "tideweaver_abyss_long_breath",
       "name": "Long Breath",
-      "description": "Surface gives back 1% more of your maximum Mana for every point you let go.",
+      "description": "Surface restores another 1% of your maximum Mana for each point of tide you let go.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 1,
@@ -421,7 +421,7 @@
     {
       "talent_id": "tideweaver_abyss_rime_of_the_trench",
       "name": "Rime of the Trench",
-      "description": "Blackwater Lance's chance to strike critically is 2% higher per rank.",
+      "description": "Blackwater Lance's chance to strike critically is 5% higher per rank.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 2,
@@ -429,7 +429,7 @@
       "hex_x": 0.8,
       "hex_y": 4,
       "effects": {
-        "ability_tideweaver_blackwater_lance_crit": 2
+        "ability_tideweaver_blackwater_lance_crit": 5
       },
       "connected_to": [
         "tideweaver_abyss_black_glass_shell"
@@ -457,7 +457,7 @@
     {
       "talent_id": "tideweaver_abyss_pressure_without_end",
       "name": "Pressure Without End",
-      "description": "Hadal Collapse leaves a stack of Pressure on every enemy.",
+      "description": "Hadal Collapse applies 1 stack of Pressure to every enemy.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -475,7 +475,7 @@
     {
       "talent_id": "tideweaver_abyss_glass_heart",
       "name": "Glass Heart",
-      "description": "Your critical strikes lay an extra stack of Pressure on their target.",
+      "description": "Your critical strikes apply 1 extra stack of Pressure to their target.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,

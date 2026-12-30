@@ -16,7 +16,7 @@
     {
       "talent_id": "knight_of_xoroth_hellfire_burning_power",
       "name": "Burning Power",
-      "description": "Increases your attack power by 99% of your Intellect and your spell damage by 51% of your Strength.",
+      "description": "You gain Attack Power equal to 33/66/99% of your Intellect. You gain spell power equal to 17/34/51% of your Strength.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -33,7 +33,7 @@
     {
       "talent_id": "knight_of_xoroth_hellfire_cinderblade",
       "name": "Cinderblade",
-      "description": "Increases your spell critical strike chance by 21% of your Intellect and your chance to hit by 3%.",
+      "description": "Increases your chance to hit with attacks and spells by 1/2/3%. You gain spell critical strike rating equal to 7/14/21% of your Intellect.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -55,7 +55,7 @@
     {
       "talent_id": "knight_of_xoroth_hellfire_combusting_blade",
       "name": "Combusting Blade",
-      "description": "Increases your Intellect by 9% and reduces the Rage cost of Infernal Strike by 21%.",
+      "description": "Increases your Intellect by 3/6/9%. Infernal Strike costs 7/14/21% less.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -72,7 +72,7 @@
     {
       "talent_id": "knight_of_xoroth_hellfire_to_ashes",
       "name": "To Ashes",
-      "description": "Increases the critical strike chance of Skulltaker, Warbringer and Meatsaw by 3%.",
+      "description": "Increases the critical strike chance of Skulltaker, Warbringer and Meatsaw by 1/2/3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -90,7 +90,7 @@
     {
       "talent_id": "knight_of_xoroth_hellfire_flamewrath",
       "name": "Flamewrath",
-      "description": "Increases the critical strike chance of Seeking Flame by 12%.",
+      "description": "Increases the critical strike chance of Seeking Flame by 4/8/12%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -124,7 +124,7 @@
     {
       "talent_id": "knight_of_xoroth_hellfire_invasion",
       "name": "Invasion",
-      "description": "Increases all damage you deal by 9%.",
+      "description": "Increases all the damage you deal by 3/6/9%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -179,7 +179,7 @@
     {
       "talent_id": "knight_of_xoroth_hellfire_seeking_flame",
       "name": "Seeking Flame",
-      "description": "Increases the damage of Seeking Flame by 30% and reduces its cooldown by 30%.",
+      "description": "Seeking Flame deals 7/14/21% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -187,8 +187,7 @@
       "hex_x": 2,
       "hex_y": -4,
       "effects": {
-        "ability_knight_of_xoroth_seeking_flame_damage": 0.05,
-        "ability_knight_of_xoroth_seeking_flame_cooldown_pct": 0.1
+        "ability_knight_of_xoroth_seeking_flame_damage": 0.07
       },
       "connected_to": [
         "knight_of_xoroth_hellfire_to_ashes"
@@ -198,7 +197,7 @@
     {
       "talent_id": "knight_of_xoroth_hellfire_hellfire_embers",
       "name": "Hellfire Embers",
-      "description": "Increases the damage your Hellfire Imp deals by 12%.",
+      "description": "Your pet deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -216,7 +215,7 @@
     {
       "talent_id": "knight_of_xoroth_hellfire_calamity",
       "name": "Calamity",
-      "description": "Increases the damage of Unleash Pestilence by 15%.",
+      "description": "Unleash Pestilence deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -234,7 +233,7 @@
     {
       "talent_id": "knight_of_xoroth_hellfire_claws_of_hell",
       "name": "Claws of Hell",
-      "description": "Increases the damage of your Deathfire spenders by 12%.",
+      "description": "Skulltaker, Warbringer and Meatsaw deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -291,7 +290,7 @@
     {
       "talent_id": "knight_of_xoroth_hellfire_inferno_blast",
       "name": "Inferno Blast",
-      "description": "Increases your critical strike damage by 30%.",
+      "description": "Your physical critical strikes deal 10/20/30% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -378,7 +377,7 @@
     {
       "talent_id": "knight_of_xoroth_hellfire_hellfire_rituals",
       "name": "Hellfire Rituals",
-      "description": "Increases the health and armour of your demons by 15%.",
+      "description": "Your pet has 5/10/15% more health. Your pet has 10/20/30% more armor.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -427,7 +426,7 @@
     {
       "talent_id": "knight_of_xoroth_hellfire_doom",
       "name": "Doom",
-      "description": "Increases the damage your demons deal by a further 15%.",
+      "description": "Your pet deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -445,7 +444,7 @@
     {
       "talent_id": "knight_of_xoroth_hellfire_hellbringer",
       "name": "Hellbringer",
-      "description": "Increases all damage you deal by a further 6%.",
+      "description": "Increases all the damage you deal by 2/4/6%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -493,7 +492,7 @@
     {
       "talent_id": "knight_of_xoroth_hellfire_hellfire_form",
       "name": "Hellfire Form",
-      "description": "Increases your spell damage by 9% and your spell critical strike chance by 6%.",
+      "description": "Increases your spell damage by 3/6/9%. Increases your spell critical strike chance by 2/4/6%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -541,7 +540,7 @@
     {
       "talent_id": "knight_of_xoroth_hellfire_hellstorm",
       "name": "Hellstorm",
-      "description": "Increases the damage of Hellstorm and your fire strikes by 22%, and your damage-over-time spells by 15%.",
+      "description": "Your damage over time effects deal 15% more damage. Hellstorm, Hellmaw, Seeking Flame and Flames of Xoroth deal 22% more damage.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,

@@ -15,7 +15,7 @@
     {
       "talent_id": "priest_holy_healing_focus",
       "name": "Healing Focus",
-      "description": "Reduces the cost of your Heal by 5% per rank.",
+      "description": "Heal costs 5/10% less.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 2,
@@ -31,7 +31,7 @@
     {
       "talent_id": "priest_holy_improved_renew",
       "name": "Improved Renew",
-      "description": "Increases the healing of your Renew by 5% per rank.",
+      "description": "Renew heals for 5/10/15% more.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -47,7 +47,7 @@
     {
       "talent_id": "priest_holy_holy_specialization",
       "name": "Holy Specialization",
-      "description": "Increases your spell critical chance by 1% per rank.",
+      "description": "Increases your spell critical strike chance by 1/2/3/4/5%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -82,7 +82,7 @@
     {
       "talent_id": "priest_holy_spell_warding",
       "name": "Spell Warding",
-      "description": "Reduces all spell damage taken by 2% per rank.",
+      "description": "Reduces the magic damage you take by 2/4/6/8/10%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -129,7 +129,7 @@
     {
       "talent_id": "priest_holy_divine_fury",
       "name": "Divine Fury",
-      "description": "Increases the damage of your Smite and Holy Fire and the healing of your Heal by 3% per rank.",
+      "description": "Smite and Holy Fire deal 3/6/9/12/15% more damage. Heal heals for 3/6/9/12/15% more.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -186,7 +186,7 @@
     {
       "talent_id": "priest_holy_holy_reach",
       "name": "Holy Reach",
-      "description": "Increases the healing of your Circle of Healing and Prayer of Healing by 5% per rank.",
+      "description": "Circle of Healing and Prayer of Healing heal for 5/10% more.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -205,7 +205,7 @@
     {
       "talent_id": "priest_holy_healing_prayers",
       "name": "Healing Prayers",
-      "description": "Reduces the cost of your Prayer of Healing by 10% per rank.",
+      "description": "Prayer of Healing costs 10/20% less.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -223,7 +223,7 @@
     {
       "talent_id": "priest_holy_improved_healing",
       "name": "Improved Healing",
-      "description": "Reduces the cost of your Heal and Greater Heal by 5% per rank.",
+      "description": "Heal and Greater Heal cost 5/10/15% less.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -263,7 +263,7 @@
     {
       "talent_id": "priest_holy_searing_light",
       "name": "Searing Light",
-      "description": "Increases the damage of your Smite and Holy Fire by 5% per rank.",
+      "description": "Smite and Holy Fire deal 5/10% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -285,7 +285,7 @@
     {
       "talent_id": "priest_holy_spiritual_guidance",
       "name": "Spiritual Guidance",
-      "description": "Increases your spell power by 5% of your Spirit per rank.",
+      "description": "You gain spell power equal to 5/10/15/20/25% of your Spirit.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 5,
@@ -334,7 +334,7 @@
     {
       "talent_id": "priest_holy_spiritual_healing",
       "name": "Spiritual Healing",
-      "description": "Increases all your healing by 2% per rank.",
+      "description": "Increases your healing by 2/4/6/8/10%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 5,
@@ -378,7 +378,7 @@
     {
       "talent_id": "priest_holy_body_and_soul",
       "name": "Body and Soul",
-      "description": "Increases the duration of your Power Word: Shield by 1 turn per rank.",
+      "description": "Power Word: Shield lasts 1/2 turns longer.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 2,
@@ -396,7 +396,7 @@
     {
       "talent_id": "priest_holy_empowered_healing",
       "name": "Empowered Healing",
-      "description": "Increases the healing of your Heal by 4% per rank.",
+      "description": "Heal heals for 4/8/12/16/20% more.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 5,
@@ -414,7 +414,7 @@
     {
       "talent_id": "priest_holy_blessed_resilience",
       "name": "Blessed Resilience",
-      "description": "Increases your healing by 1% per rank and reduces the chance you are critically hit by 2% per rank.",
+      "description": "Increases your healing by 1/2/3%. Reduces the chance that enemies strike you critically by 2/4/6%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -464,7 +464,7 @@
     {
       "talent_id": "priest_holy_empowered_renew",
       "name": "Empowered Renew",
-      "description": "Increases the healing of your Renew by 5% per rank.",
+      "description": "Renew heals for 5/10/15% more.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -500,7 +500,7 @@
     {
       "talent_id": "priest_holy_divine_providence",
       "name": "Divine Providence",
-      "description": "Increases the healing of your Circle of Healing and Prayer of Healing by 2% per rank.",
+      "description": "Circle of Healing and Prayer of Healing heal for 3/6/9/12/15% more.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 5,
@@ -508,8 +508,8 @@
       "hex_x": 1,
       "hex_y": 4,
       "effects": {
-        "ability_priest_circle_of_healing_healing": 0.02,
-        "ability_priest_prayer_of_healing_healing": 0.02
+        "ability_priest_circle_of_healing_healing": 0.03,
+        "ability_priest_prayer_of_healing_healing": 0.03
       },
       "_source": "WotLK row 5: 'Increases the amount healed by Circle of Healing, Binding Heal, Holy Nova, Prayer of Healing, Divine Hymn and Prayer of Mending by 2%-10%.' Built verbatim for the two that exist. Stacks with Holy Reach. Kept from the outgoing tree.",
       "connected_to": [
@@ -519,7 +519,7 @@
     {
       "talent_id": "priest_holy_test_of_faith",
       "name": "Test of Faith",
-      "description": "Increases your healing by 4% per rank on targets below half health.",
+      "description": "You heal allies below 35% health for 4/8/12% more.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -558,7 +558,7 @@
     {
       "talent_id": "priest_holy_holy_power",
       "name": "Holy Power",
-      "description": "Increases the critical strike damage of your spells by 20% per rank.",
+      "description": "Your spell critical strikes deal 20/40/60/80/100% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 5,
@@ -576,7 +576,7 @@
     {
       "talent_id": "priest_holy_quiet_prayers",
       "name": "Quiet Prayers",
-      "description": "Reduces the threat your healing generates by 10% per rank.",
+      "description": "Your healing causes 10/20/30% less threat.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,

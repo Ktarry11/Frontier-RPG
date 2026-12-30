@@ -62,7 +62,7 @@
     {
       "talent_id": "primalist_grovekeeper_tranquil_mind",
       "name": "Tranquil Mind",
-      "description": "Increases your damage and healing done by up to 3%.",
+      "description": "Increases all the damage you deal by 1/2/3%. Increases your healing by 1/2/3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -79,7 +79,7 @@
     {
       "talent_id": "primalist_grovekeeper_ancient_power",
       "name": "Ancient Power",
-      "description": "Increases your Strength by up to 6% and your chance to hit by up to 3%.",
+      "description": "Increases your Strength by 2/4/6%. Increases your chance to hit by 1/2/3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -170,7 +170,7 @@
     {
       "talent_id": "primalist_grovekeeper_hand_of_a_god",
       "name": "Hand of a God",
-      "description": "Reduces the Rage cost of Hand of the Earthmother by 24%.",
+      "description": "Hand of the Earthmother costs 8/16/24% less.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -188,7 +188,7 @@
     {
       "talent_id": "primalist_grovekeeper_verdant_warrior",
       "name": "Verdant Warrior",
-      "description": "Increases the damage of Wildclaw by 3% per rank.",
+      "description": "Wildclaw deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -196,7 +196,7 @@
       "hex_x": 3,
       "hex_y": -4,
       "effects": {
-        "ability_primalist_wildclaw_damage": 0.03
+        "ability_primalist_wildclaw_damage": 0.04
       },
       "connected_to": [
         "primalist_grovekeeper_ancient_power"
@@ -224,7 +224,7 @@
     {
       "talent_id": "primalist_grovekeeper_seismic_wave",
       "name": "Improved Seismic Wave",
-      "description": "Increases the damage and healing of your Seismic Wave by 20%.",
+      "description": "Seismic Wave deals 20% more damage. Seismic Wave heals for 20% more.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 1,
@@ -280,7 +280,7 @@
     {
       "talent_id": "primalist_grovekeeper_resilient_roots",
       "name": "Resilient Roots",
-      "description": "Reduces the cost of your healing by 4% per rank.",
+      "description": "Your healing skills cost 4/8/12% less.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -321,7 +321,7 @@
           "name": "Nature's Blessing",
           "effect_type": "hot",
           "duration": 3,
-          "potency": 28,
+          "potency": 34,
           "on_target": true
         }
       },
@@ -330,7 +330,7 @@
     {
       "talent_id": "primalist_grovekeeper_crashing_out",
       "name": "Crashing Out",
-      "description": "Increases the damage of Seismic Crash by 15%.",
+      "description": "Seismic Crash deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -411,7 +411,7 @@
           "primalist_seismic_tremor",
           "primalist_seismic_wave"
         ],
-        "damage_flat": 40,
+        "damage_flat": 45,
         "school": "frost",
         "apply_effect": {
           "effect_id": "primalist_douse",
@@ -497,7 +497,7 @@
     {
       "talent_id": "primalist_grovekeeper_ring_of_life",
       "name": "Ring of Life",
-      "description": "Reduces the magic damage you take by 6% and increases your healing done by 2%.",
+      "description": "Reduces the magic damage you take by 2/4/6%. Increases your healing by 1/2/3%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -584,7 +584,7 @@
     {
       "talent_id": "primalist_grovekeeper_ancient_of_lore",
       "name": "Ancient of Lore",
-      "description": "While below 35% mana, your healing is up to 6% stronger.",
+      "description": "You heal for 2/4/6% more while below 35% Mana.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -602,7 +602,7 @@
     {
       "talent_id": "primalist_grovekeeper_earthmothers_warden",
       "name": "Earthmother's Warden",
-      "description": "Reduces the cooldown of your Seismic spells by 15% per rank.",
+      "description": "Seismic Crash, Seismic Tremor and Seismic Wave deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -652,7 +652,7 @@
     {
       "talent_id": "primalist_grovekeeper_verdant_fury",
       "name": "Verdant Fury",
-      "description": "Increases the critical strike damage of your spells by 20% per rank.",
+      "description": "Your spell critical strikes deal 20/40/60/80/100% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 5,
@@ -708,7 +708,7 @@
     {
       "talent_id": "primalist_grovekeeper_still_grove",
       "name": "Still Grove",
-      "description": "Reduces the threat your healing generates by 10% per rank.",
+      "description": "Your healing causes 10/20/30% less threat.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,

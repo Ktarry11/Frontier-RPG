@@ -16,7 +16,7 @@
     {
       "talent_id": "bloodmage_fleshweaver_gift_of_lanathel",
       "name": "Gift of Lana'thel",
-      "description": "Increases your spell power by 30% of your Spirit.",
+      "description": "You gain spell power equal to 10/20/30% of your Spirit.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -33,7 +33,7 @@
     {
       "talent_id": "bloodmage_fleshweaver_consolidation",
       "name": "Consolidation",
-      "description": "Increases your haste by 6%.",
+      "description": "Increases your haste by 2/4/6%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -49,7 +49,7 @@
     {
       "talent_id": "bloodmage_fleshweaver_organ_orbs",
       "name": "Organ Orbs",
-      "description": "Increases your healing power by 6%.",
+      "description": "Increases your Healing Power by 2/4/6%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -65,7 +65,7 @@
     {
       "talent_id": "bloodmage_fleshweaver_heart_rupturer",
       "name": "Heart Rupturer",
-      "description": "Increases the damage of Claw Sweep, Sanguine Rupture, Ravenous Strike and Bloodmoon Blast by 12%.",
+      "description": "Claw Sweep, Sanguine Rupture, Ravenous Strike and Bloodmoon Blast deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -84,7 +84,7 @@
     {
       "talent_id": "bloodmage_fleshweaver_blood_redistribution",
       "name": "Blood Redistribution",
-      "description": "Increases the healing done by Fleshcraft by 12%.",
+      "description": "Fleshcraft heals for 4/8/12% more.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -159,7 +159,7 @@
     {
       "talent_id": "bloodmage_fleshweaver_dissipation",
       "name": "Dissipation",
-      "description": "Reduces the cooldown of Fleshcraft by up to 51%.",
+      "description": "Reduces the cooldown of Fleshcraft by 2/3/5 turns.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -177,7 +177,7 @@
     {
       "talent_id": "bloodmage_fleshweaver_sanguine_scion",
       "name": "Sanguine Scion",
-      "description": "Increases the critical strike chance of Sanguine Mend and Bloodbolt by 6%.",
+      "description": "Increases the critical strike chance of Sanguine Mend and Bloodbolt by 4/8/12%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -185,8 +185,8 @@
       "hex_x": 0,
       "hex_y": -4,
       "effects": {
-        "ability_bloodmage_sanguine_mend_crit": 2.0,
-        "ability_bloodmage_bloodbolt_crit": 2.0
+        "ability_bloodmage_sanguine_mend_crit": 4,
+        "ability_bloodmage_bloodbolt_crit": 4
       },
       "connected_to": [
         "bloodmage_fleshweaver_organ_orbs"
@@ -351,7 +351,7 @@
     {
       "talent_id": "bloodmage_fleshweaver_flesh_foundry",
       "name": "Flesh Foundry",
-      "description": "Increases your spell critical strike chance by 15% of your Spirit.",
+      "description": "You gain spell critical strike rating equal to 5/10/15% of your Spirit.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -497,7 +497,7 @@
     {
       "talent_id": "bloodmage_fleshweaver_gruesome_rituals",
       "name": "Gruesome Rituals",
-      "description": "Increases all damage you deal by 6% and all healing you do by 6%.",
+      "description": "Increases all the damage you deal by 2/4/6%. Increases your healing by 2/4/6%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -577,7 +577,7 @@
     {
       "talent_id": "bloodmage_fleshweaver_dark_blood",
       "name": "Dark Blood",
-      "description": "Reduces the cost of your heals by up to 30%.",
+      "description": "Your healing skills cost 10/20/30% less.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -689,7 +689,7 @@
     {
       "talent_id": "bloodmage_fleshweaver_infuse",
       "name": "Infuse",
-      "description": "Increases the damage your damage-over-time effects deal by 15% and your healing power by 6%.",
+      "description": "Your damage over time effects deal 5/10/15% more damage. Increases your Healing Power by 2/4/6%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -738,7 +738,7 @@
     {
       "talent_id": "bloodmage_fleshweaver_hemorrhagic_shock",
       "name": "Hemorrhagic Shock",
-      "description": "Increases the critical strike damage of your spells by 20% per rank.",
+      "description": "Your spell critical strikes deal 20/40/60/80/100% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 5,
@@ -870,7 +870,7 @@
     {
       "talent_id": "bloodmage_fleshweaver_quiet_pulse",
       "name": "Quiet Pulse",
-      "description": "Reduces the threat your healing generates by 10% per rank.",
+      "description": "Your healing causes 10/20/30% less threat.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,

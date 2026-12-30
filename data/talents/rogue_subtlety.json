@@ -46,7 +46,7 @@
     {
       "talent_id": "rogue_subtlety_master_of_deception",
       "name": "Master of Deception",
-      "description": "Increases the damage of your Ambush, Garrote and Cheap Shot by 7% per rank.",
+      "description": "Ambush and Garrote deal 7/14/21% more damage. Cheap Shot lasts 1/2/3 turns longer.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -64,7 +64,7 @@
     {
       "talent_id": "rogue_subtlety_opportunity",
       "name": "Opportunity",
-      "description": "Increases the damage dealt by your Backstab, Garrote and Ambush abilities by 10% per rank.",
+      "description": "Backstab, Garrote and Ambush deal 10/20% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 2,
@@ -85,7 +85,7 @@
     {
       "talent_id": "rogue_subtlety_sleight_of_hand",
       "name": "Sleight of Hand",
-      "description": "Reduces the chance you are critically hit by 1% per rank.",
+      "description": "Reduces the chance that enemies strike you critically by 1/2%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -103,7 +103,7 @@
     {
       "talent_id": "rogue_subtlety_elusiveness",
       "name": "Elusiveness",
-      "description": "Reduces the cooldown of your Vanish and Blind by 2 turns per rank.",
+      "description": "Reduces the cooldown of Vanish and Blind by 2/4 turns.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -122,7 +122,7 @@
     {
       "talent_id": "rogue_subtlety_dirty_tricks",
       "name": "Dirty Tricks",
-      "description": "Reduces the Energy cost of your Blind and Sap by 25% per rank.",
+      "description": "Blind and Sap cost 25/50% less.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -162,7 +162,7 @@
     {
       "talent_id": "rogue_subtlety_camouflage",
       "name": "Camouflage",
-      "description": "Reduces the cooldown of your Vanish and Sprint by 1 turn per rank.",
+      "description": "Reduces the cooldown of Vanish and Sprint by 1/2/3 turns.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -181,7 +181,7 @@
     {
       "talent_id": "rogue_subtlety_serrated_blades",
       "name": "Serrated Blades",
-      "description": "Your attacks ignore 3% of your target's armor per rank, and your Rupture deals 10% more damage per rank.",
+      "description": "Your attacks ignore 3/6/9% of an enemy's armor. Rupture deals 10/20/30% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -225,7 +225,7 @@
     {
       "talent_id": "rogue_subtlety_heightened_senses",
       "name": "Heightened Senses",
-      "description": "Reduces magic damage taken by 2% per rank.",
+      "description": "Reduces the magic damage you take by 2/4%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -291,7 +291,7 @@
     {
       "talent_id": "rogue_subtlety_improved_ambush",
       "name": "Improved Ambush",
-      "description": "Increases the critical strike chance of your Ambush by 25% per rank.",
+      "description": "Increases the critical strike chance of Ambush by 25/50%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -309,7 +309,7 @@
     {
       "talent_id": "rogue_subtlety_dirty_deeds",
       "name": "Dirty Deeds",
-      "description": "Reduces the Energy cost of your Cheap Shot and Garrote by 10 per rank, and your abilities deal 10% more damage per rank to targets below 35% health.",
+      "description": "You deal 10/20% more damage to enemies below 35% health. Cheap Shot and Garrote cost 10/20 less Energy.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -383,7 +383,7 @@
     {
       "talent_id": "rogue_subtlety_deadliness",
       "name": "Deadliness",
-      "description": "Increases your attack power by 2% per rank.",
+      "description": "Increases your Attack Power by 2/4/6/8/10%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 5,
@@ -401,7 +401,7 @@
     {
       "talent_id": "rogue_subtlety_enveloping_shadows",
       "name": "Enveloping Shadows",
-      "description": "Shadows cling to you, increasing dodge by 1% per rank.",
+      "description": "Increases your chance to dodge by 1/2/3%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -440,7 +440,7 @@
     {
       "talent_id": "rogue_subtlety_sinister_calling",
       "name": "Sinister Calling",
-      "description": "Increases your Agility by 3% per rank and the damage of your Backstab and Hemorrhage by 2% per rank.",
+      "description": "Increases your Agility by 3/6/9/12/15%. Backstab and Hemorrhage deal 2/4/6/8/10% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 5,
@@ -460,7 +460,7 @@
     {
       "talent_id": "rogue_subtlety_cheat_death",
       "name": "Cheat Death",
-      "description": "While below half health, all damage you take is reduced by 10% per rank.",
+      "description": "You take 10/20/30% less damage while below 35% health.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -558,7 +558,7 @@
     {
       "talent_id": "rogue_subtlety_slaughter_from_the_shadows",
       "name": "Slaughter from the Shadows",
-      "description": "Reduces the Energy cost of your Backstab and Ambush by 4 per rank, and increases all your damage by 1% per rank.",
+      "description": "Increases all the damage you deal by 1/2/3/4/5%. Backstab and Ambush cost 4/8/12/16/20 less Energy.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 5,
@@ -578,7 +578,7 @@
     {
       "talent_id": "rogue_subtlety_filthy_tricks",
       "name": "Filthy Tricks",
-      "description": "Reduces the cooldown of your Kick and Sap by 1 turn per rank, and of Preparation by 3 turns per rank.",
+      "description": "Reduces the cooldown of Kick and Sap by 1/2 turns. Reduces the cooldown of Preparation by 3/6 turns.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 2,

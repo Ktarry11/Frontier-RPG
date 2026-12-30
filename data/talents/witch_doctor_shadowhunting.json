@@ -16,7 +16,7 @@
     {
       "talent_id": "witch_doctor_shadowhunting_senjins_apprentice",
       "name": "Sen'jin's Apprentice",
-      "description": "Increases your ranged attack power by 99% of your Intellect, and your ranged attack power and spell power by 24% of your Agility.",
+      "description": "You gain ranged Attack Power equal to 33/66/99% of your Intellect. You gain ranged Attack Power equal to 8/16/24% of your Agility. You gain spell power equal to 8/16/24% of your Agility.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -34,7 +34,7 @@
     {
       "talent_id": "witch_doctor_shadowhunting_loas_strength",
       "name": "Loa's Strength",
-      "description": "Increases your Agility by 6% and all damage you deal by 6%.",
+      "description": "Increases your Agility by 2/4/6%. Increases all the damage you deal by 1/2/3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -51,7 +51,7 @@
     {
       "talent_id": "witch_doctor_shadowhunting_village_wisdom",
       "name": "Village Wisdom",
-      "description": "Increases your chance to hit by 3% and the damage of Reclamation by 9%.",
+      "description": "Increases your chance to hit with attacks and spells by 1/2/3%. Reclamation deals 3/6/9% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -73,7 +73,7 @@
     {
       "talent_id": "witch_doctor_shadowhunting_improved_malefic_arrow",
       "name": "Improved Malefic Arrow",
-      "description": "Reduces the cooldown of Malefic Arrow by 21%.",
+      "description": "Malefic Arrow deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -81,7 +81,7 @@
       "hex_x": 3,
       "hex_y": -6,
       "effects": {
-        "ability_witch_doctor_malefic_arrow_cooldown_pct": 0.07
+        "ability_witch_doctor_malefic_arrow_damage": 0.04
       },
       "connected_to": [],
       "_source": "CoA over 2 ranks: 'Reduces the cooldown of Malefic Arrow by -2 sec.' Expressed as a percentage because a flat second is below a turn; 20% is the two ranks' worth against the ability's own cooldown. POSITIVE reduces, so CoA's minus sign is dropped - authoring -0.20 would have LENGTHENED the cooldown."
@@ -89,7 +89,7 @@
     {
       "talent_id": "witch_doctor_shadowhunting_shadow_enchantments",
       "name": "Shadow Enchantments",
-      "description": "Increases the duration of your Jinxes by 1 turn and the damage of Hex of Malice by 27%.",
+      "description": "Shrinking Jinx, Lethargy Jinx and Malignant Jinx last 1 turn longer. Hex of Malice deals 27% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 1,
@@ -108,7 +108,7 @@
     {
       "talent_id": "witch_doctor_shadowhunting_soul_feeder",
       "name": "Soul Feeder",
-      "description": "Increases the damage of Malefic Arrow by 15%.",
+      "description": "Malefic Arrow deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -155,7 +155,7 @@
     {
       "talent_id": "witch_doctor_shadowhunting_umbral_glaive",
       "name": "Umbral Glaive",
-      "description": "Increases the damage of Spirit Glaive by 12%.",
+      "description": "Spirit Glaive deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -347,7 +347,7 @@
     {
       "talent_id": "witch_doctor_shadowhunting_dambalas_lethality",
       "name": "Dambala's Lethality",
-      "description": "Increases the damage of Shadowflare by 27%.",
+      "description": "Shadowflare deals 9/18/27% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -394,7 +394,7 @@
     {
       "talent_id": "witch_doctor_shadowhunting_bwonsamdis_edge",
       "name": "Bwonsamdi's Edge",
-      "description": "Increases the damage of Spirit Eclipse by 21%.",
+      "description": "Spirit Eclipse deals 7/14/21% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -412,7 +412,7 @@
     {
       "talent_id": "witch_doctor_shadowhunting_the_true_spirit",
       "name": "The True Spirit",
-      "description": "Increases the damage of Spirit Glaive and Spirit Eclipse by 15%.",
+      "description": "Spirit Glaive and Spirit Eclipse deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -460,7 +460,7 @@
     {
       "talent_id": "witch_doctor_shadowhunting_residual_energy",
       "name": "Residual Energy",
-      "description": "Increases your spell damage by 9% and reduces the cooldown of Spirit Glaive by 21%.",
+      "description": "Increases your spell damage by 3/6/9%. Reduces the cooldown of Spirit Glaive by 0/0/1 turns.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -515,7 +515,7 @@
     {
       "talent_id": "witch_doctor_shadowhunting_strength_of_da_loa",
       "name": "Strength of Da Loa",
-      "description": "Increases your attack power by 6% and your Spirit by 9%.",
+      "description": "Increases your Attack Power by 2/4/6%. Increases your Spirit by 3/6/9%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -633,7 +633,7 @@
     {
       "talent_id": "witch_doctor_shadowhunting_serpent_handler",
       "name": "Serpent Handler",
-      "description": "Increases the damage of Call of Sseratus by 21% and the damage your damage-over-time spells deal by 15%.",
+      "description": "Your damage over time effects deal 5/10/15% more damage. Call of Sseratus deals 7/14/21% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,

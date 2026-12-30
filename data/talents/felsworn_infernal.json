@@ -16,7 +16,7 @@
     {
       "talent_id": "felsworn_infernal_wrath_of_sargeras",
       "name": "Wrath of Sargeras",
-      "description": "Increases your Shadow and Fire damage by 6% and your hit chance by 3%.",
+      "description": "Increases your Shadow and Fire damage by 2/4/6%. Increases your chance to hit by 1/2/3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -34,7 +34,7 @@
     {
       "talent_id": "felsworn_infernal_felfire_adept",
       "name": "Felfire Adept",
-      "description": "Increases the critical strike chance of Sargeron Smite and Fel Fireball by 6%.",
+      "description": "Increases the critical strike chance of Sargeron Smite and Fel Fireball by 4/8/12%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -42,8 +42,8 @@
       "hex_x": -1,
       "hex_y": -6,
       "effects": {
-        "ability_felsworn_sargeron_smite_crit": 2.0,
-        "ability_felsworn_fel_fireball_crit": 2.0
+        "ability_felsworn_sargeron_smite_crit": 4,
+        "ability_felsworn_fel_fireball_crit": 4
       },
       "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the critical strike chance of Sargeron Smite by 10%.' PORTS EXACTLY, extended to Fel Fireball, which four other nodes in this tree read. This spec keys off crits six times, so crit chance is its real currency. Per-ability crit keys are PERCENTAGE POINTS. Was a pure scalar on our side."
@@ -51,7 +51,7 @@
     {
       "talent_id": "felsworn_infernal_hidden_power",
       "name": "Hidden Power",
-      "description": "Increases your spell damage by 15% of your Intellect and 15% of your Spirit.",
+      "description": "You gain spell power equal to 5/10/15% of your Intellect. You gain spell power equal to 5/10/15% of your Spirit.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -68,7 +68,7 @@
     {
       "talent_id": "felsworn_infernal_black_magic",
       "name": "Black Magic",
-      "description": "Increases the damage of Bane of Chaos and Ruin by 12%.",
+      "description": "Bane of Chaos and Ruin deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -110,7 +110,7 @@
     {
       "talent_id": "felsworn_infernal_nether_spirit",
       "name": "Nether Spirit",
-      "description": "Increases your spell critical strike chance by 21% of your Spirit.",
+      "description": "You gain spell critical strike rating equal to 7/14/21% of your Spirit.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -277,7 +277,7 @@
     {
       "talent_id": "felsworn_infernal_unphased",
       "name": "Unphased",
-      "description": "Increases your spell penetration by 21 and your Shadow and Fire damage by a further 6%.",
+      "description": "Increases your Shadow and Fire damage by 2/4/6%. Your spells ignore 7/14/21 of an enemy's resistance.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -297,7 +297,7 @@
     {
       "talent_id": "felsworn_infernal_fel_infusion",
       "name": "Fel Infusion",
-      "description": "Increases your spell critical strike chance by 3% and reduces the cooldown of Fel Infusion by 36%.",
+      "description": "Increases your spell critical strike chance by 1/2/3%. Reduces the cooldown of Fel Infusion by 1/2/4 turns.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -336,7 +336,7 @@
     {
       "talent_id": "felsworn_infernal_guldans_prodigy",
       "name": "Gul'dan's Prodigy",
-      "description": "Reduces the cost of Fel Fireball and Felwrath by 24% and increases Felwrath's damage by 24%.",
+      "description": "Fel Fireball and Felwrath deal 5/10/15% more damage. Felwrath costs 8/16/24% less.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -356,7 +356,7 @@
     {
       "talent_id": "felsworn_infernal_fel_cannon",
       "name": "Fel Cannon",
-      "description": "Increases the critical strike chance of Ruin and Felwrath by 9%.",
+      "description": "Increases the critical strike chance of Ruin and Felwrath by 4/8/12%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -364,8 +364,8 @@
       "hex_x": -3,
       "hex_y": -2,
       "effects": {
-        "ability_felsworn_ruin_crit": 3.0,
-        "ability_felsworn_felwrath_crit": 3.0
+        "ability_felsworn_ruin_crit": 4,
+        "ability_felsworn_felwrath_crit": 4
       },
       "connected_to": [
         "felsworn_infernal_felfire_adept"
@@ -375,7 +375,7 @@
     {
       "talent_id": "felsworn_infernal_shadow_magi",
       "name": "Shadow Magi",
-      "description": "Reduces the cooldown of Annihilation, Sunder and Ruin by 18%.",
+      "description": "Reduces the cooldown of Annihilation by 1/2/3 turns. Sunder deals 6/12/18% more damage. Reduces the cooldown of Ruin by 0/0/1 turns.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -395,7 +395,7 @@
     {
       "talent_id": "felsworn_infernal_withering",
       "name": "Withering",
-      "description": "Increases the damage of Fel Fireball by 15% and your spell damage by 6%.",
+      "description": "Increases your spell damage by 2/4/6%. Fel Fireball deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -446,7 +446,7 @@
     {
       "talent_id": "felsworn_infernal_mannari_teachings",
       "name": "Man'ari Teachings",
-      "description": "Increases your critical damage by 100% and your Shadow and Fire damage by a further 10%.",
+      "description": "Increases your Shadow and Fire damage by 10%. Your critical strikes deal 100% more damage.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,

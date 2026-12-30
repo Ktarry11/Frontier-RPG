@@ -16,7 +16,7 @@
     {
       "talent_id": "barbarian_ancestry_trip_to_the_alehouse",
       "name": "Trip to the Alehouse",
-      "description": "Increases the damage of Keg Smash by 12% and your area damage by 15%.",
+      "description": "Increases your area damage by 5/10/15%. Keg Smash deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -33,7 +33,7 @@
     {
       "talent_id": "barbarian_ancestry_drinking_frenzy",
       "name": "Drinking Frenzy",
-      "description": "Increases your hit chance by 3% and your pets' damage by 9%.",
+      "description": "Increases your chance to hit by 1/2/3%. Your pet deals 3/6/9% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -51,7 +51,7 @@
     {
       "talent_id": "barbarian_ancestry_uniting_voice",
       "name": "Uniting Voice",
-      "description": "Reduces the cooldown of Ancestral Roar and Warband by 36% and increases Ancestral Roar's healing by 25%.",
+      "description": "Reduces the cooldown of Ancestral Roar by 1/1/2 turns. Reduces the cooldown of Warband by 1/2/4 turns. Ancestral Roar heals for 4/8/12% more.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -69,7 +69,7 @@
     {
       "talent_id": "barbarian_ancestry_frost_giants_fury",
       "name": "Frost Giant's Fury",
-      "description": "Increases your Frost damage by 6% and your haste by 9%.",
+      "description": "Increases your Frost damage by 2/4/6%. Increases your haste by 3/6/9%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -87,7 +87,7 @@
     {
       "talent_id": "barbarian_ancestry_ancestral_wisdom",
       "name": "Ancestral Wisdom",
-      "description": "Reduces the cooldown of your party auras by 36%.",
+      "description": "Ancestral Fury and Frozen Blades are 12/24/36% stronger. Reduces the cooldown of Splash Zone and Clanlord's Totem by 1/3/4 turns.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -108,7 +108,7 @@
     {
       "talent_id": "barbarian_ancestry_icebound_ancestry",
       "name": "Icebound Ancestry",
-      "description": "Increases the critical strike chance of your Frost abilities by 9%.",
+      "description": "Increases the critical strike chance of Breath of the North, Hodir's Wrath and Frozen Tankard by 3/6/9%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -153,7 +153,7 @@
     {
       "talent_id": "barbarian_ancestry_the_spins",
       "name": "The Spins",
-      "description": "Increases your pets' damage by a further 12% and their health by 15%.",
+      "description": "Your pet deals 4/8/12% more damage. Your pet has 5/10/15% more health.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -173,7 +173,7 @@
     {
       "talent_id": "barbarian_ancestry_liquid_courage",
       "name": "Liquid Courage",
-      "description": "Reduces all damage you take by 6% and increases your maximum health by 9%.",
+      "description": "Reduces all damage you take by 2/4/6%. Increases your maximum health by 3/6/9%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -244,7 +244,7 @@
           "name": "Frostbite",
           "effect_type": "dot",
           "duration": 3,
-          "potency": 26,
+          "potency": 45,
           "damage_school": "frost",
           "dispel_type": "magic",
           "on_target": true
@@ -255,7 +255,7 @@
     {
       "talent_id": "barbarian_ancestry_unified_rage",
       "name": "Unified Rage",
-      "description": "Reduces the cooldown of Unbridled Rage by 36% and increases your physical damage by 6%.",
+      "description": "Increases your Physical damage by 2/4/6%. Reduces the cooldown of Unbridled Rage by 1/2/3 turns.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -296,7 +296,7 @@
     {
       "talent_id": "barbarian_ancestry_war_cry",
       "name": "War Cry",
-      "description": "Reduces the cooldown of War Cry and Tavern Brawl by 39% and increases your attack power by 9%.",
+      "description": "Increases your Attack Power by 3/6/9%. Reduces the cooldown of War Cry by 2/3/5 turns. Reduces the cooldown of Tavern Brawl! by 2/4/6 turns.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -316,7 +316,7 @@
     {
       "talent_id": "barbarian_ancestry_crystal_enhancements",
       "name": "Crystal Enhancements",
-      "description": "Increases your armor by 9% and reduces the cooldown of Clanlord's Totem and Frozen Blades by 30%.",
+      "description": "Increases your armor by 3/6/9%. Reduces the cooldown of Clanlord's Totem by 1/2/4 turns. Frozen Blades is 10/20/30% stronger.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -337,7 +337,7 @@
     {
       "talent_id": "barbarian_ancestry_ice_cold_bubbles",
       "name": "Ice Cold Bubbles",
-      "description": "Increases your Frost damage by a further 6% and the damage of Frozen Tankard by 15%.",
+      "description": "Increases your Frost damage by 2/4/6%. Frozen Tankard deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -401,7 +401,7 @@
     {
       "talent_id": "barbarian_ancestry_the_finest_ale",
       "name": "The Finest Ale",
-      "description": "Increases the healing of Savage Revelry by 18% and reduces its cooldown by 30%.",
+      "description": "Savage Revelry heals for 6/12/18% more. Reduces the cooldown of Savage Revelry by 1/2/2 turns.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,

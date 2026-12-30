@@ -16,7 +16,7 @@
     {
       "talent_id": "witch_doctor_voodoo_voodoo_power",
       "name": "Voodoo Power",
-      "description": "Increases your spell damage by 30% of your Spirit.",
+      "description": "You gain spell power equal to 10/20/30% of your Spirit.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -33,7 +33,7 @@
     {
       "talent_id": "witch_doctor_voodoo_staff_of_the_coven",
       "name": "Staff of the Coven",
-      "description": "Increases your Spirit by up to 15% and your chance to hit by up to 3%.",
+      "description": "Increases your chance to hit with attacks and spells by 1/2/3%. Increases your Spirit by 5/10/15%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -55,7 +55,7 @@
     {
       "talent_id": "witch_doctor_voodoo_stranglethorn_style",
       "name": "Stranglethorn Style",
-      "description": "Increases your spell critical strike chance by 3% and reduces your threat generation by 21%.",
+      "description": "Increases your spell critical strike chance by 1/2/3%. You cause 7/14/21% less threat.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -72,7 +72,7 @@
     {
       "talent_id": "witch_doctor_voodoo_zalazanes_malice",
       "name": "Zalazane's Malice",
-      "description": "Increases the damage of Hex of Malice by 8% and the duration of your Jinxes by 1 turn.",
+      "description": "Hex of Malice deals 8% more damage. Shrinking Jinx, Lethargy Jinx and Malignant Jinx last 1 turn longer.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 1,
@@ -91,7 +91,7 @@
     {
       "talent_id": "witch_doctor_voodoo_its_da_voodoo",
       "name": "It's Da Voodoo",
-      "description": "Increases the damage of Shadowflare by 15%.",
+      "description": "Shadowflare deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -135,7 +135,7 @@
           "name": "Puppeteer's Threads",
           "effect_type": "dot",
           "duration": 3,
-          "potency": 26,
+          "potency": 34,
           "damage_school": "shadow",
           "on_target": true
         }
@@ -178,7 +178,7 @@
     {
       "talent_id": "witch_doctor_voodoo_overflowing_juju",
       "name": "Overflowing Juju",
-      "description": "Increases the damage of Malefic Wrath, Shadowflare and Bad Juju by 12%.",
+      "description": "Malefic Wrath, Shadowflare and Bad Juju deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -198,7 +198,7 @@
     {
       "talent_id": "witch_doctor_voodoo_jindos_wrath",
       "name": "Jin'do's Wrath",
-      "description": "Increases the critical strike chance of Hexfire by 24% and its critical damage by 24%.",
+      "description": "Increases the critical strike chance of Hexfire by 5/10/15%. Critical strikes with Hexfire deal 8/16/24% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -253,7 +253,7 @@
     {
       "talent_id": "witch_doctor_voodoo_ritual_hexing",
       "name": "Ritual Hexing",
-      "description": "Increases the damage of Bad Juju, Malefic Wrath and Hexfire by up to 12%.",
+      "description": "Bad Juju, Malefic Wrath and Hexfire deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -273,7 +273,7 @@
     {
       "talent_id": "witch_doctor_voodoo_growing_malice",
       "name": "Growing Malice",
-      "description": "Increases the damage your damage-over-time spells deal by 15%.",
+      "description": "Your damage over time effects deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -324,7 +324,7 @@
     {
       "talent_id": "witch_doctor_voodoo_dark_magic",
       "name": "Dark Magic",
-      "description": "Reduces the mana cost of Malefic Wrath and Bad Juju by 21%.",
+      "description": "Malefic Wrath and Bad Juju cost 7/14/21% less.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -343,7 +343,7 @@
     {
       "talent_id": "witch_doctor_voodoo_beware_da_voodoo",
       "name": "Beware Da Voodoo",
-      "description": "Increases the duration of Mimic Ward by 1 turn.",
+      "description": "Mimic Ward lasts 1 turn longer.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 1,
@@ -530,7 +530,7 @@
     {
       "talent_id": "witch_doctor_voodoo_prolonged_malice",
       "name": "Prolonged Malice",
-      "description": "Increases the duration of Hex of Malice by 2 turns.",
+      "description": "Hex of Malice lasts 2 turns longer.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 1,
@@ -577,7 +577,7 @@
     {
       "talent_id": "witch_doctor_voodoo_dark_loas_blessing",
       "name": "Dark Loa's Blessing",
-      "description": "Increases all damage you deal by 3%.",
+      "description": "Increases all the damage you deal by 1/2/3%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -662,7 +662,7 @@
     {
       "talent_id": "witch_doctor_voodoo_the_price_of_power",
       "name": "The Price of Power",
-      "description": "Increases your Spirit by 15% and your spell damage by 9%.",
+      "description": "Increases your Spirit by 5/10/15%. Increases your spell damage by 3/6/9%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -780,7 +780,7 @@
     {
       "talent_id": "witch_doctor_voodoo_encroaching_night",
       "name": "Encroaching Night",
-      "description": "Increases your spell critical strike chance by 1% per point.",
+      "description": "Increases your spell critical strike chance by 1/2/3%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,

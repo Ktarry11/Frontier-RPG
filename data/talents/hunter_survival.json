@@ -15,7 +15,7 @@
     {
       "talent_id": "hunter_survival_improved_tracking",
       "name": "Improved Tracking",
-      "description": "Increases all your damage by 1% per rank.",
+      "description": "Increases all the damage you deal by 1/2/3/4/5%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -31,7 +31,7 @@
     {
       "talent_id": "hunter_survival_surefooted",
       "name": "Surefooted",
-      "description": "Increases your chance to hit by 1% per rank.",
+      "description": "Increases your chance to hit with attacks and spells by 1/2/3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -51,7 +51,7 @@
     {
       "talent_id": "hunter_survival_survivalist",
       "name": "Survivalist",
-      "description": "Increases your Stamina by 2% per rank.",
+      "description": "Increases your Stamina by 2/4/6/8/10%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -99,7 +99,7 @@
     {
       "talent_id": "hunter_survival_trap_mastery",
       "name": "Trap Mastery",
-      "description": "Increases the damage of your Explosive Trap by 10% per rank and the duration of your Freezing Trap by 1 turn per rank.",
+      "description": "Explosive Trap deals 10/20/30% more damage. Freezing Trap lasts 1/2/3 turns longer.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -118,7 +118,7 @@
     {
       "talent_id": "hunter_survival_deflection",
       "name": "Deflection",
-      "description": "Increases your parry chance by 1% per rank.",
+      "description": "Increases your chance to parry by 1/2/3%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -136,7 +136,7 @@
     {
       "talent_id": "hunter_survival_survival_instincts",
       "name": "Survival Instincts",
-      "description": "Reduces all damage you take by 2% per rank and increases the critical chance of your shots by 2% per rank.",
+      "description": "Reduces all damage you take by 2/4%. Increases the critical strike chance of Arcane Shot and Steady Shot by 2/4%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -156,7 +156,7 @@
     {
       "talent_id": "hunter_survival_hunter_vs_wild",
       "name": "Hunter vs. Wild",
-      "description": "Increases your attack power by 10% of your Stamina per rank.",
+      "description": "You gain Attack Power equal to 10/20/30% of your Stamina.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -174,7 +174,7 @@
     {
       "talent_id": "hunter_survival_tnt",
       "name": "T.N.T",
-      "description": "Increases the damage of your Explosive Trap, Explosive Shot and Black Arrow by 5% per rank.",
+      "description": "Explosive Trap, Explosive Shot and Black Arrow deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -194,7 +194,7 @@
     {
       "talent_id": "hunter_survival_killer_instinct",
       "name": "Killer Instinct",
-      "description": "Increases your critical strike chance by 1% per rank.",
+      "description": "Increases your physical critical strike chance by 1/2/3%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -238,7 +238,7 @@
     {
       "talent_id": "hunter_survival_lightning_reflexes",
       "name": "Lightning Reflexes",
-      "description": "Increases your Agility by 3% per rank.",
+      "description": "Increases your Agility by 3/6/9/12/15%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 5,
@@ -256,7 +256,7 @@
     {
       "talent_id": "hunter_survival_resourcefulness",
       "name": "Resourcefulness",
-      "description": "Reduces the cost of your traps and Black Arrow by 20% per rank and their cooldown by 1 turn per rank.",
+      "description": "Explosive Trap, Freezing Trap and Black Arrow cost 20/40/60% less. Reduces the cooldown of Explosive Trap by 1/2/2 turns.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -357,7 +357,7 @@
     {
       "talent_id": "hunter_survival_noxious_stings",
       "name": "Noxious Stings",
-      "description": "Increases the damage of your Serpent Sting and Wyvern Sting by 5% per rank, and reduces your Wyvern Sting cooldown by 1 turn per rank.",
+      "description": "Serpent Sting deals 5/10/15% more damage. Reduces the cooldown of Wyvern Sting by 1/2/3 turns.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -402,7 +402,7 @@
     {
       "talent_id": "hunter_survival_point_of_no_escape",
       "name": "Point of No Escape",
-      "description": "Increases your critical strike chance by 2% per rank.",
+      "description": "Increases your physical critical strike chance by 2/4%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 2,
@@ -438,7 +438,7 @@
     {
       "talent_id": "hunter_survival_hunting_party",
       "name": "Hunting Party",
-      "description": "Increases your Agility by 1% per rank and your haste by 1% per rank.",
+      "description": "Increases your Agility by 1/2/3%. Increases your haste by 1/2/3%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -457,7 +457,7 @@
     {
       "talent_id": "hunter_survival_sniper_training",
       "name": "Sniper Training",
-      "description": "Increases the critical chance of your Aimed Shot by 5% per rank and its damage by 3% per rank.",
+      "description": "Increases the critical strike chance of Aimed Shot by 5/10/15%. Aimed Shot deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -466,7 +466,7 @@
       "hex_y": 4,
       "effects": {
         "ability_hunter_aimed_shot_crit": 5.0,
-        "ability_hunter_aimed_shot_damage": 0.03
+        "ability_hunter_aimed_shot_damage": 0.04
       },
       "_source": "WotLK row 5: 'Increases the critical strike chance of your Kill Shot ability by 5%/10%/15%, and while standing still for 6 seconds increases the damage of your Steady Shot.' Kill Shot does not exist and there is no standing-still state, so both clauses land on Aimed Shot, the tree's remaining heavy shot. Kept from the outgoing tree.",
       "connected_to": [

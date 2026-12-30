@@ -16,7 +16,7 @@
     {
       "talent_id": "stormbringer_lightning_thunderous",
       "name": "Thunderous",
-      "description": "Increases the critical strike damage of your spells by 60%.",
+      "description": "Your spell critical strikes deal 20/40/60% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -32,7 +32,7 @@
     {
       "talent_id": "stormbringer_lightning_electric_energy",
       "name": "Electric Energy",
-      "description": "Increases the damage of Shock, Conjure Storm and Arm of Thorim by 12%.",
+      "description": "Shock, Conjure Storm and Arm of Thorim deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -50,7 +50,7 @@
     {
       "talent_id": "stormbringer_lightning_wicked_storms",
       "name": "Wicked Storms",
-      "description": "Increases your spell damage by 9%.",
+      "description": "Increases your spell damage by 3/6/9%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -66,7 +66,7 @@
     {
       "talent_id": "stormbringer_lightning_tome_of_lightning",
       "name": "Tome of Lightning",
-      "description": "Increases your spell critical strike chance by 3%.",
+      "description": "Increases your spell critical strike chance by 1/2/3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -82,7 +82,7 @@
     {
       "talent_id": "stormbringer_lightning_titanic_thunderbolt",
       "name": "Titanic Thunderbolt",
-      "description": "Increases the critical strike chance of Shock, Conjure Storm and Arm of Thorim by 6%.",
+      "description": "Increases the critical strike chance of Shock, Conjure Storm and Arm of Thorim by 2/4/6%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -100,7 +100,7 @@
     {
       "talent_id": "stormbringer_lightning_invoking_storms",
       "name": "Invoking Storms",
-      "description": "Increases the damage of Shock, Conjure Storm and Arm of Thorim by a further 15%.",
+      "description": "Shock, Conjure Storm and Arm of Thorim deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -120,7 +120,7 @@
     {
       "talent_id": "stormbringer_lightning_superconductor",
       "name": "Superconductor",
-      "description": "Increases the damage of Arm of Thorim by 21%.",
+      "description": "Arm of Thorim deals 7/14/21% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -138,7 +138,7 @@
     {
       "talent_id": "stormbringer_lightning_voltaic_bursts",
       "name": "Voltaic Bursts",
-      "description": "Increases the damage your damage-over-time spells deal by 15%.",
+      "description": "Your damage over time effects deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -157,7 +157,7 @@
     {
       "talent_id": "stormbringer_lightning_jolt",
       "name": "Jolt",
-      "description": "Increases the damage of Electrocute by 12% and its critical strike chance by 12%.",
+      "description": "Electrocute deals 4/8/12% more damage. Increases the critical strike chance of Electrocute by 4/8/12%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -353,7 +353,7 @@
     {
       "talent_id": "stormbringer_lightning_fulmination",
       "name": "Fulmination",
-      "description": "Increases the critical strike chance of Arm of Thorim by 18%.",
+      "description": "Increases the critical strike chance of Arm of Thorim by 6/12/18%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -404,7 +404,7 @@
     {
       "talent_id": "stormbringer_lightning_stormy_days",
       "name": "Stormy Days",
-      "description": "Increases the damage of Conjure Storm by 15%.",
+      "description": "Conjure Storm deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -477,7 +477,7 @@
     {
       "talent_id": "stormbringer_lightning_crackling_devastation",
       "name": "Crackling Devastation",
-      "description": "Increases the critical strike damage of Electrocute by 30%.",
+      "description": "Critical strikes with Electrocute deal 12/24/36% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -485,7 +485,7 @@
       "hex_x": -1,
       "hex_y": 2,
       "effects": {
-        "ability_stormbringer_electrocute_crit_damage": 0.1
+        "ability_stormbringer_electrocute_crit_damage": 0.12
       },
       "connected_to": [
         "stormbringer_lightning_fulmination"
@@ -577,7 +577,7 @@
     {
       "talent_id": "stormbringer_lightning_storm_barrier",
       "name": "Storm Barrier",
-      "description": "Reduces the magic damage you take by 6%.",
+      "description": "Reduces the magic damage you take by 2/4/6%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,

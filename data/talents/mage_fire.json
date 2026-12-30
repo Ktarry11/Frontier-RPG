@@ -15,7 +15,7 @@
     {
       "talent_id": "mage_fire_improved_fire_blast",
       "name": "Improved Fire Blast",
-      "description": "Reduces the cooldown of your Fire Blast by 1 turn per rank.",
+      "description": "Reduces the cooldown of Fire Blast by 1/2 turns.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 2,
@@ -31,7 +31,7 @@
     {
       "talent_id": "mage_fire_incineration",
       "name": "Incineration",
-      "description": "Increases the critical chance of your Fire Blast and Cone of Cold by 2% per rank.",
+      "description": "Increases the critical strike chance of Fire Blast and Cone of Cold by 4/8/12%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -39,8 +39,8 @@
       "hex_x": 0,
       "hex_y": -6,
       "effects": {
-        "ability_mage_fire_blast_crit": 2.0,
-        "ability_mage_cone_of_cold_crit": 2.0
+        "ability_mage_fire_blast_crit": 4,
+        "ability_mage_cone_of_cold_crit": 4
       },
       "_source": "WotLK row 0: 'Increases the critical strike chance of your Fire Blast, Scorch, Arcane Blast and Cone of Cold spells by 2%/4%/6%.' Built verbatim for the two that exist. ability_<id>_crit is PERCENTAGE POINTS.",
       "connected_to": []
@@ -48,7 +48,7 @@
     {
       "talent_id": "mage_fire_improved_fireball",
       "name": "Improved Fireball",
-      "description": "Increases the damage of your Fireball by 3% per rank.",
+      "description": "Fireball deals 3/6/9/12/15% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -121,7 +121,7 @@
     {
       "talent_id": "mage_fire_world_in_flames",
       "name": "World in Flames",
-      "description": "Increases the critical chance of your Pyroblast, Blast Wave and Living Flame by 2% per rank.",
+      "description": "Increases the critical strike chance of Pyroblast, Blast Wave and Living Flame by 2/4/6%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -159,7 +159,7 @@
     {
       "talent_id": "mage_fire_burning_soul",
       "name": "Burning Soul",
-      "description": "Reduces the threat your spells generate by 10% per rank.",
+      "description": "You cause 10/20% less threat.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -177,7 +177,7 @@
     {
       "talent_id": "mage_fire_burning_determination",
       "name": "Burning Determination",
-      "description": "Reduces the duration of Stun effects against you by 15% per rank.",
+      "description": "Stuns on you last 15/30% shorter.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -195,7 +195,7 @@
     {
       "talent_id": "mage_fire_playing_with_fire",
       "name": "Playing with Fire",
-      "description": "Increases all your spell damage by 1% per rank, and all spell damage you take by 1% per rank.",
+      "description": "Increases your spell damage by 1/2/3%. Increases the magic damage you take by 1/2/3%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -214,7 +214,7 @@
     {
       "talent_id": "mage_fire_critical_mass",
       "name": "Critical Mass",
-      "description": "Increases your spell critical chance by 2% per rank.",
+      "description": "Increases your spell critical strike chance by 2/4/6%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -307,7 +307,7 @@
     {
       "talent_id": "mage_fire_fire_power",
       "name": "Fire Power",
-      "description": "Increases your Fire spell damage by 2% per rank.",
+      "description": "Increases your Fire damage by 2/4/6/8/10%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 5,
@@ -325,7 +325,7 @@
     {
       "talent_id": "mage_fire_pyromaniac",
       "name": "Pyromaniac",
-      "description": "Increases your spell critical chance by 1% per rank and restores 5 mana every 5 seconds per rank.",
+      "description": "Increases your spell critical strike chance by 1/2/3%. Restores 5/10/15 Mana every turn.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -344,7 +344,7 @@
     {
       "talent_id": "mage_fire_fiery_payback",
       "name": "Fiery Payback",
-      "description": "While below half health, reduces all damage you take by 10% per rank.",
+      "description": "You take 10/20% less damage while below 35% health.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 2,
@@ -380,7 +380,7 @@
     {
       "talent_id": "mage_fire_molten_fury",
       "name": "Molten Fury",
-      "description": "Increases your damage by 6% per rank against targets below 35% health.",
+      "description": "You deal 6/12% more damage to enemies below 35% health.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 2,
@@ -398,7 +398,7 @@
     {
       "talent_id": "mage_fire_empowered_fire",
       "name": "Empowered Fire",
-      "description": "Increases the damage of your Fireball and Pyroblast by 3% per rank.",
+      "description": "Fireball and Pyroblast deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -406,8 +406,8 @@
       "hex_x": 4,
       "hex_y": 2,
       "effects": {
-        "ability_mage_fireball_damage": 0.03,
-        "ability_mage_pyroblast_damage": 0.03
+        "ability_mage_fireball_damage": 0.04,
+        "ability_mage_pyroblast_damage": 0.04
       },
       "_source": "WotLK row 4: 'Increases the damage of your Fireball, Frostfire Bolt and Pyroblast spells by an amount equal to 5%/10%/15% of your spell power.' Spell-power coefficients are not exposed to talents, so it is direct damage. Frostfire Bolt does not exist.",
       "connected_to": [
@@ -417,7 +417,7 @@
     {
       "talent_id": "mage_fire_burnout",
       "name": "Burnout",
-      "description": "Increases the critical strike damage of your spells by 20% per rank.",
+      "description": "Your spell critical strikes deal 20/40/60/80/100% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 5,

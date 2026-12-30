@@ -42,7 +42,7 @@
     {
       "talent_id": "reaper_domination_dark_soldier",
       "name": "Dark Soldier",
-      "description": "Increases your hit chance by 3% and reduces magic damage taken by 3%.",
+      "description": "Increases your chance to hit by 1/2/3%. Reduces the magic damage you take by 2/4/6%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -60,7 +60,7 @@
     {
       "talent_id": "reaper_domination_behemoth",
       "name": "Behemoth",
-      "description": "Increases your Stamina by 9% and your armor penetration by 80.",
+      "description": "Increases your Stamina by 3/6/9%. Your attacks ignore 27/54/81 of an enemy's armor.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -78,7 +78,7 @@
     {
       "talent_id": "reaper_domination_dominator",
       "name": "Dominator",
-      "description": "Reduces the mana cost of Soul Strike by 24% and of Dreadwake by 15%.",
+      "description": "Soul Strike costs 8/16/24% less. Dreadwake costs 5/10/15% less.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -95,7 +95,7 @@
     {
       "talent_id": "reaper_domination_dreadknight",
       "name": "Dreadknight",
-      "description": "Increases your armor by 9% and your maximum health by 9%.",
+      "description": "Increases your armor by 3/6/9%. Increases your maximum health by 3/6/9%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -138,7 +138,7 @@
     {
       "talent_id": "reaper_domination_lifestealer",
       "name": "Lifestealer",
-      "description": "Increases the healing of Soul Strike by 15%.",
+      "description": "Soul Strike heals for 5/10/15% more.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -183,7 +183,7 @@
     {
       "talent_id": "reaper_domination_jailers_will",
       "name": "Jailer's Will",
-      "description": "Increases the damage of Soul Strike by 15% and your attack power by 15% of your Strength.",
+      "description": "You gain Attack Power equal to 5/10/15% of your Strength. Soul Strike deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -324,7 +324,7 @@
     {
       "talent_id": "reaper_domination_spirit_army",
       "name": "Spirit Army",
-      "description": "Increases your pets' damage by 15% and their health by 15%.",
+      "description": "Your pet deals 5/10/15% more damage and has 5/10/15% more health.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -344,7 +344,7 @@
     {
       "talent_id": "reaper_domination_final_requiem",
       "name": "Final Requiem",
-      "description": "Increases your damage against enemies below 35% health by 18%.",
+      "description": "You deal 6/12/18% more damage to enemies below 35% health.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -395,7 +395,7 @@
     {
       "talent_id": "reaper_domination_spectral_scythe",
       "name": "Spectral Scythe",
-      "description": "Reduces the soul cost of Spectral Scythe by 24% and increases your pets' armor by 30%.",
+      "description": "Your pet has 10/20/30% more armor. Spectral Scythe costs 8/16/24% less.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -414,7 +414,7 @@
     {
       "talent_id": "reaper_domination_dark_soul",
       "name": "Dark Soul",
-      "description": "Increases your Stamina by a further 9% and your armor penetration by 60.",
+      "description": "Increases your Stamina by 3/6/9%. Your attacks ignore 20/40/60 of an enemy's armor.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -466,7 +466,7 @@
     {
       "talent_id": "reaper_domination_spirit_realm",
       "name": "Spirit Realm",
-      "description": "Increases the healing of Deathwind by 15% and all healing you receive by 3%.",
+      "description": "Increases the healing you receive by 2/4/6%. Deathwind heals for 5/10/15% more.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -475,7 +475,7 @@
       "hex_y": 2,
       "effects": {
         "ability_reaper_deathwind_healing": 0.05,
-        "healing_taken_pct": 0.01
+        "healing_taken_pct": 0.02
       },
       "connected_to": [
         "reaper_domination_soul_knight"
@@ -624,7 +624,7 @@
     {
       "talent_id": "reaper_domination_mawdrinker",
       "name": "Mawdrinker",
-      "description": "Reduces the damage you take by 2% per point.",
+      "description": "Reduces all damage you take by 2/4/6%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,

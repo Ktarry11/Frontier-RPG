@@ -2627,14 +2627,8 @@ class Character(StatusEffectMixin):
                     # every Sacred Swing mostly didn't). Each listed apply_effect field, "stat_mods.<stat>" for a stat,
                     # is authored per rank and multiplied by the points spent.
                     if proc.get("rank_scale") and node.points_spent > 1:
-                        import copy as _copy
-                        effective_proc = _copy.deepcopy(effective_proc)
-                        spec = effective_proc.get("apply_effect") or {}
-                        for field in proc["rank_scale"]:
-                            holder, _, key = field.rpartition(".")
-                            box = spec.get(holder) if holder else spec
-                            if isinstance(box, dict) and isinstance(box.get(key), (int, float)):
-                                box[key] = box[key] * node.points_spent
+                        from combat.proc_text import at_rank
+                        effective_proc = at_rank(proc, node.points_spent)
 
                     # DROP ANY EXISTING COPY FIRST. Without this, the
                     # rank-scaled chance computed just above never actually

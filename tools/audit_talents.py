@@ -418,6 +418,8 @@ def live_effect_keys():
     for py in ROOT.rglob("*.py"):
         if "tools/" in str(py.relative_to(ROOT)):
             continue  # the tools name keys in their own doc/comments
+        if py.name == "talent_words.py":
+            continue  # it only has words for them
         try:
             src = py.read_text(errors="ignore")
         except OSError:

@@ -16,7 +16,7 @@
     {
       "talent_id": "bloodmage_eternal_heightened_reflexes",
       "name": "Heightened Reflexes",
-      "description": "Increases your chance to dodge by up to 6%.",
+      "description": "Increases your chance to dodge by 2/4/6%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -33,7 +33,7 @@
     {
       "talent_id": "bloodmage_eternal_eternal_hunt",
       "name": "Eternal Hunt",
-      "description": "Increases your maximum health by 6% and reduces the cost of your abilities by 6%.",
+      "description": "Increases your maximum health by 2/4/6%. Your skills cost 2/4/6% less.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -50,7 +50,7 @@
     {
       "talent_id": "bloodmage_eternal_shadows_in_the_night",
       "name": "Shadows In The Night",
-      "description": "Reduces the physical damage you take by 6%.",
+      "description": "Reduces the Physical damage you take by 2/4/6%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -66,7 +66,7 @@
     {
       "talent_id": "bloodmage_eternal_vitality_talent",
       "name": "Vitality",
-      "description": "Increases your Stamina by 9%.",
+      "description": "Increases your Stamina by 3/6/9%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -82,7 +82,7 @@
     {
       "talent_id": "bloodmage_eternal_uncanny_speed",
       "name": "Uncanny Speed",
-      "description": "Increases your haste by 6%.",
+      "description": "Increases your haste by 2/4/6%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -186,7 +186,7 @@
           "name": "Infected Wound",
           "effect_type": "dot",
           "duration": 3,
-          "potency": 30,
+          "potency": 34,
           "damage_school": "shadow",
           "on_target": true
         }
@@ -197,7 +197,7 @@
     {
       "talent_id": "bloodmage_eternal_rabid",
       "name": "Rabid",
-      "description": "Reduces the cooldown of your Howl spells by 24%.",
+      "description": "Reduces the cooldown of Blood Howl by 1/1/2 turns. Reduces the cooldown of Night Hunter's Howl by 0/1/1 turns.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -216,7 +216,7 @@
     {
       "talent_id": "bloodmage_eternal_enduring",
       "name": "Enduring",
-      "description": "Increases the damage of Bloodbolt by 15%.",
+      "description": "Bloodbolt deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -265,7 +265,7 @@
     {
       "talent_id": "bloodmage_eternal_coated_in_blood",
       "name": "Coated In Blood",
-      "description": "Increases your armor by 9%.",
+      "description": "Increases your armor by 3/6/9%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -351,7 +351,7 @@
     {
       "talent_id": "bloodmage_eternal_blood_mark",
       "name": "Blood Mark",
-      "description": "Increases your threat generation by 15% and all damage you deal by 5%.",
+      "description": "Increases the threat you cause by 5/10/15%. Increases all the damage you deal by 1/2/3%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -428,7 +428,7 @@
     {
       "talent_id": "bloodmage_eternal_appetite_for_blood",
       "name": "Appetite for Blood",
-      "description": "Increases the damage of Bloodfang Bite and Claw Sweep by 12%.",
+      "description": "Bloodfang Bite and Claw Sweep deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -447,7 +447,7 @@
     {
       "talent_id": "bloodmage_eternal_blood_plague_eternal",
       "name": "Blood Plague",
-      "description": "Increases the damage your damage-over-time effects deal by 15%.",
+      "description": "Your damage over time effects deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -466,7 +466,7 @@
     {
       "talent_id": "bloodmage_eternal_eternal_resolve",
       "name": "Eternal Resolve",
-      "description": "Increases your maximum health by 9% and the healing you receive by 9%.",
+      "description": "Increases your maximum health by 3/6/9%. Increases the healing you receive by 3/6/9%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -548,7 +548,7 @@
     {
       "talent_id": "bloodmage_eternal_no_mercy",
       "name": "No Mercy",
-      "description": "Reduces the physical damage you take by a further 6%.",
+      "description": "Reduces the Physical damage you take by 2/4/6%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -567,7 +567,7 @@
     {
       "talent_id": "bloodmage_eternal_blood_howl_mastery",
       "name": "Blood Howl",
-      "description": "Reduces the cooldown of your Howls by a further 24% and increases your threat generation by 21%.",
+      "description": "Increases the threat you cause by 7/14/21%. Reduces the cooldown of Blood Howl by 1/1/2 turns. Reduces the cooldown of Night Hunter's Howl by 0/1/1 turns.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -614,7 +614,7 @@
     {
       "talent_id": "bloodmage_eternal_cursed_strikes",
       "name": "Cursed Strikes",
-      "description": "Increases the damage of Rotclaw by up to 27%.",
+      "description": "Rotclaw deals 9/18/27% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,

@@ -16,7 +16,7 @@
     {
       "talent_id": "barbarian_brutality_pure_power",
       "name": "Pure Power",
-      "description": "Increases the damage of Smash by 15% and your expertise by 10.",
+      "description": "Increases your expertise by 3/6/9. Smash deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -33,7 +33,7 @@
     {
       "talent_id": "barbarian_brutality_reckless_movements",
       "name": "Reckless Movements",
-      "description": "Increases the damage of Ancestral Strike and Barbaric Whirl by 12%.",
+      "description": "Ancestral Strike and Barbaric Whirl deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -50,7 +50,7 @@
     {
       "talent_id": "barbarian_brutality_bloody_fighter",
       "name": "Bloody Fighter",
-      "description": "Increases the critical strike chance of Brutal Swing and Smash by 6%.",
+      "description": "Increases the critical strike chance of Brutal Swing and Smash by 4/8/12%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -58,8 +58,8 @@
       "hex_x": 2,
       "hex_y": -6,
       "effects": {
-        "ability_barbarian_brutal_swing_crit": 2.0,
-        "ability_barbarian_smash_crit": 2.0
+        "ability_barbarian_brutal_swing_crit": 4,
+        "ability_barbarian_smash_crit": 4
       },
       "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the critical strike chance of Brutal Swing and Smash by 5%.' PORTS EXACTLY, doubled. This tree keys off crits six times (Relentless, Headlopper, Anger Issues, Sustaining Swings, Spiked Weapons, the capstone), so crit chance is its real currency. Per-ability crit keys are PERCENTAGE POINTS, unlike the damage keys above, which are fractions. Was a pure scalar on our side."
@@ -67,7 +67,7 @@
     {
       "talent_id": "barbarian_brutality_efficient_killer",
       "name": "Efficient Killer",
-      "description": "Reduces the cost of all your abilities by 9%.",
+      "description": "Your skills cost 3/6/9% less.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -158,7 +158,7 @@
     {
       "talent_id": "barbarian_brutality_spiked_weapons",
       "name": "Spiked Weapons",
-      "description": "Increases your physical critical damage by 21% and your armor penetration by 100.",
+      "description": "Your physical critical strikes deal 7/14/21% more damage. Your attacks ignore 33/66/99 of an enemy's armor.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -269,7 +269,7 @@
     {
       "talent_id": "barbarian_brutality_ancestral_trauma",
       "name": "Ancestral Trauma",
-      "description": "Increases your attack power by 24% of your Strength.",
+      "description": "You gain Attack Power equal to 8/16/24% of your Strength.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -287,7 +287,7 @@
     {
       "talent_id": "barbarian_brutality_overkill",
       "name": "Overkill",
-      "description": "Increases the critical strike chance of Decapitate and Headhunter's Spear by 18%, and your damage against enemies below 35% health by 18%.",
+      "description": "You deal 6/12/18% more damage to enemies below 35% health. Increases the critical strike chance of Decapitate and Headhunter's Spear by 6/12/18%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -309,7 +309,7 @@
     {
       "talent_id": "barbarian_brutality_ogres_strength",
       "name": "Ogre's Strength",
-      "description": "Increases your Strength by 18%.",
+      "description": "Increases your Strength by 6/12/18%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -328,7 +328,7 @@
     {
       "talent_id": "barbarian_brutality_whirling_assault",
       "name": "Whirling Assault",
-      "description": "Increases the damage of Barbaric Whirl by 15%.",
+      "description": "Barbaric Whirl deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -346,7 +346,7 @@
     {
       "talent_id": "barbarian_brutality_killing_spree",
       "name": "Killing Spree",
-      "description": "Increases the damage of Killing Spree and Berserker Rush by 18%.",
+      "description": "Killing Spree and Berserker Rush deal 6/12/18% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -365,7 +365,7 @@
     {
       "talent_id": "barbarian_brutality_storm_of_steel",
       "name": "Storm of Steel",
-      "description": "Increases the damage of Storm of Steel by 22% and its duration by 2 turns.",
+      "description": "Storm of Steel deals 22% more damage. Storm of Steel lasts 2 turns longer.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 1,
@@ -384,7 +384,7 @@
     {
       "talent_id": "barbarian_brutality_maximum_carnage",
       "name": "Maximum Carnage",
-      "description": "Increases the damage of Unbridled Rage's follow-up by 30% and your area damage by 21%.",
+      "description": "Increases your area damage by 7/14/21%. Unbridled Rage is 10/20/30% stronger.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -403,7 +403,7 @@
     {
       "talent_id": "barbarian_brutality_skullseeker",
       "name": "Skullseeker",
-      "description": "Increases your critical strike chance by 6% and your physical damage by 6%.",
+      "description": "Increases your physical critical strike chance by 2/4/6%. Increases your Physical damage by 2/4/6%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,

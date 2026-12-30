@@ -15,7 +15,7 @@
     {
       "talent_id": "paladin_retribution_deflection",
       "name": "Deflection",
-      "description": "Increases your parry chance by 1% per rank.",
+      "description": "Increases your chance to parry by 1/2/3/4/5%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -31,7 +31,7 @@
     {
       "talent_id": "paladin_retribution_benediction",
       "name": "Benediction",
-      "description": "Reduces the cost of your abilities by 2% per rank.",
+      "description": "Your skills cost 2/4/6/8/10% less.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -47,7 +47,7 @@
     {
       "talent_id": "paladin_retribution_improved_judgements",
       "name": "Improved Judgements",
-      "description": "Reduces the cooldown of your Judgement by 1 turn per rank.",
+      "description": "Judgement deals 8/16% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -55,7 +55,7 @@
       "hex_x": -5,
       "hex_y": -4,
       "effects": {
-        "ability_paladin_judgement_cooldown": 1
+        "ability_paladin_judgement_damage": 0.08
       },
       "_source": "WotLK row 1: 'Decreases the cooldown of your Judgement spells by 1/2 sec.' Built as cooldown, which is what the real talent does. The outgoing version increased Judgement DAMAGE instead, which is The Art of War's job.",
       "connected_to": [
@@ -87,7 +87,7 @@
           "effect_type": "debuff",
           "duration": 3,
           "stat_mods": {
-            "attack_power": -46
+            "attack_power": -90
           }
         }
       }
@@ -95,7 +95,7 @@
     {
       "talent_id": "paladin_retribution_heart_of_the_crusader",
       "name": "Heart of the Crusader",
-      "description": "Increases your critical strike chance by 1% per rank.",
+      "description": "Increases your physical critical strike chance by 1/2/3%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -113,7 +113,7 @@
     {
       "talent_id": "paladin_retribution_conviction",
       "name": "Conviction",
-      "description": "Increases your critical strike chance by 1% per rank.",
+      "description": "Increases your physical critical strike chance by 1/2/3/4/5%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -131,7 +131,7 @@
     {
       "talent_id": "paladin_retribution_improved_blessing_of_might",
       "name": "Improved Blessing of Might",
-      "description": "Increases the attack power your Blessing of Might grants by 12% per rank.",
+      "description": "Blessing of Might is 12/24% stronger.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -167,7 +167,7 @@
     {
       "talent_id": "paladin_retribution_pursuit_of_justice",
       "name": "Pursuit of Justice",
-      "description": "Increases your chance to hit by 1% per rank.",
+      "description": "Increases your chance to hit by 1/2%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -201,14 +201,14 @@
         "trigger": "on_damage_taken",
         "chance": 50,
         "icd": 1,
-        "damage_flat": 30,
+        "damage_flat": 45,
         "school": "holy"
       }
     },
     {
       "talent_id": "paladin_retribution_two_handed_weapon_specialization",
       "name": "Two-Handed Weapon Specialization",
-      "description": "Increases your physical damage by 2% per rank.",
+      "description": "Increases your Physical damage by 2/4/6%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -226,7 +226,7 @@
     {
       "talent_id": "paladin_retribution_sanctity_of_battle",
       "name": "Sanctity of Battle",
-      "description": "Increases your critical strike chance by 1% per rank and the damage of your Exorcism and Crusader Strike by 5% per rank.",
+      "description": "Increases your physical critical strike chance by 1/2/3%. Exorcism and Crusader Strike deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -246,7 +246,7 @@
     {
       "talent_id": "paladin_retribution_sanctified_retribution",
       "name": "Sanctified Retribution",
-      "description": "Increases all damage you deal by 3%.",
+      "description": "Increases all the damage you deal by 3%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 1,
@@ -264,7 +264,7 @@
     {
       "talent_id": "paladin_retribution_crusade",
       "name": "Crusade",
-      "description": "Increases all damage you deal by 1% per rank.",
+      "description": "Increases all the damage you deal by 1/2/3%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -304,7 +304,7 @@
           "effect_type": "buff",
           "duration": 4,
           "stat_mods": {
-            "damage_dealt_pct": 3.0
+            "damage_dealt_pct": 6.0
           },
           "on_target": false
         }
@@ -313,7 +313,7 @@
     {
       "talent_id": "paladin_retribution_divine_purpose",
       "name": "Divine Purpose",
-      "description": "Reduces the duration of Stun effects against you by 15% per rank.",
+      "description": "Stuns on you last 15/30% shorter.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 2,
@@ -331,7 +331,7 @@
     {
       "talent_id": "paladin_retribution_the_art_of_war",
       "name": "The Art of War",
-      "description": "Increases the damage of your Judgement, Crusader Strike and Divine Storm by 5% per rank.",
+      "description": "Judgement, Crusader Strike and Divine Storm deal 5/10% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 2,
@@ -369,7 +369,7 @@
     {
       "talent_id": "paladin_retribution_fanaticism",
       "name": "Fanaticism",
-      "description": "Increases the critical strike chance of your Judgement by 6% per rank and reduces your threat by 10% per rank.",
+      "description": "You cause 10/20/30% less threat. Increases the critical strike chance of Judgement by 6/12/18%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -417,7 +417,7 @@
     {
       "talent_id": "paladin_retribution_sanctified_wrath",
       "name": "Sanctified Wrath",
-      "description": "Increases the critical strike chance of your Hammer of Wrath by 25% per rank.",
+      "description": "Increases the critical strike chance of Hammer of Wrath by 25/50%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 2,
@@ -435,7 +435,7 @@
     {
       "talent_id": "paladin_retribution_swift_retribution",
       "name": "Swift Retribution",
-      "description": "Increases your haste by 1% per rank.",
+      "description": "Increases your haste by 1/2/3%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -482,7 +482,7 @@
     {
       "talent_id": "paladin_retribution_sheath_of_light",
       "name": "Sheath of Light",
-      "description": "Increases your spell power by 10% of your attack power per rank.",
+      "description": "You gain spell power equal to 10/20/30% of your Attack Power.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,

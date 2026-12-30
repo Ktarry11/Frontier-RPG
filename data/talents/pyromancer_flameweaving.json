@@ -16,7 +16,7 @@
     {
       "talent_id": "pyromancer_flameweaving_fiery_faith",
       "name": "Fiery Faith",
-      "description": "Increases your spell critical strike chance by 15% of your Spirit.",
+      "description": "You gain spell critical strike rating equal to 5/10/15% of your Spirit.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -32,7 +32,7 @@
     {
       "talent_id": "pyromancer_flameweaving_scorching_spirit",
       "name": "Scorching Spirit",
-      "description": "Increases your Spirit by 15%.",
+      "description": "Increases your Spirit by 5/10/15%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -49,7 +49,7 @@
     {
       "talent_id": "pyromancer_flameweaving_ember_charm",
       "name": "Ember Charm",
-      "description": "Reduces the mana cost of Kindle and Cinderheart by 15%.",
+      "description": "Kindle and Cinderheart cost 5/10/15% less.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -83,7 +83,7 @@
     {
       "talent_id": "pyromancer_flameweaving_from_the_ashes",
       "name": "From The Ashes",
-      "description": "Increases your healing power by 12%.",
+      "description": "Increases your Healing Power by 4/8/12%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -167,7 +167,7 @@
     {
       "talent_id": "pyromancer_flameweaving_concentrated_fire",
       "name": "Concentrated Fire",
-      "description": "Increases the damage and healing of Cleansing Flames by 12%.",
+      "description": "Cleansing Flames heals for 4/8/12% more. Cleansing Flames deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -215,7 +215,7 @@
     {
       "talent_id": "pyromancer_flameweaving_living_flame",
       "name": "Living Flame",
-      "description": "Increases the critical strike chance of Ember Touch by 6%.",
+      "description": "Increases the critical strike chance of Ember Touch by 4/8/12%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -223,7 +223,7 @@
       "hex_x": 3,
       "hex_y": -4,
       "effects": {
-        "ability_pyromancer_ember_touch_crit": 2.0
+        "ability_pyromancer_ember_touch_crit": 4
       },
       "connected_to": [
         "pyromancer_flameweaving_spirit_of_fire"
@@ -233,7 +233,7 @@
     {
       "talent_id": "pyromancer_flameweaving_flame_bonding",
       "name": "Flame Bonding",
-      "description": "Reduces the cooldown of Inferno Barrier by 30%.",
+      "description": "Reduces the cooldown of Inferno Barrier by 1 turn.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -309,7 +309,7 @@
     {
       "talent_id": "pyromancer_flameweaving_sageweaving",
       "name": "Sageweaving",
-      "description": "Reduces the mana cost of Kindle and Cinderheart by a further 21%.",
+      "description": "Kindle and Cinderheart cost 7/14/21% less.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -328,7 +328,7 @@
     {
       "talent_id": "pyromancer_flameweaving_burning_crescendo",
       "name": "Burning Crescendo",
-      "description": "Increases the healing of Phoenix Egg by 21%.",
+      "description": "Phoenix Egg heals for 7/14/21% more.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -346,7 +346,7 @@
     {
       "talent_id": "pyromancer_flameweaving_phoenix_dive_mastery",
       "name": "Phoenix Dive",
-      "description": "Phoenix Dive's shield lasts 1 turn longer.",
+      "description": "Phoenix Dive lasts 1 turn longer.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 1,
@@ -364,7 +364,7 @@
     {
       "talent_id": "pyromancer_flameweaving_lucifrons_rage",
       "name": "Lucifron's Rage",
-      "description": "Your heals leave allies burning hotter, raising your own fire damage by 9%.",
+      "description": "Increases your spell damage by 3/6/9%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -429,7 +429,7 @@
     {
       "talent_id": "pyromancer_flameweaving_neltharions_resolve",
       "name": "Neltharion's Resolve",
-      "description": "Reduces the duration of stuns against you by 24%.",
+      "description": "Stuns on you last 13/26/39% shorter.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -437,7 +437,7 @@
       "hex_x": -3,
       "hex_y": 2,
       "effects": {
-        "stun_duration_reduction_pct": 0.08
+        "stun_duration_reduction_pct": 0.13
       },
       "connected_to": [
         "pyromancer_flameweaving_burning_crescendo"
@@ -447,7 +447,7 @@
     {
       "talent_id": "pyromancer_flameweaving_unfathomably_hot",
       "name": "Unfathomably Hot!",
-      "description": "Increases the healing of Cleansing Flames by 15%.",
+      "description": "Cleansing Flames heals for 5/10/15% more.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -528,7 +528,7 @@
     {
       "talent_id": "pyromancer_flameweaving_conflagration",
       "name": "Conflagration",
-      "description": "Increases the critical strike damage of your spells by 20% per rank.",
+      "description": "Your spell critical strikes deal 20/40/60/80/100% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 5,
@@ -603,7 +603,7 @@
     {
       "talent_id": "pyromancer_flameweaving_banked_embers",
       "name": "Banked Embers",
-      "description": "Reduces the threat your healing generates by 10% per rank.",
+      "description": "Your healing causes 10/20/30% less threat.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,

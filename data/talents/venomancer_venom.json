@@ -16,7 +16,7 @@
     {
       "talent_id": "venomancer_venom_shadras_gift",
       "name": "Shadra's Gift",
-      "description": "Increases your spell damage by 24% of your Intellect and your haste by 21% of your Intellect.",
+      "description": "You gain spell power equal to 8/16/24% of your Intellect. You gain haste equal to 7/14/21% of your Intellect.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -33,7 +33,7 @@
     {
       "talent_id": "venomancer_venom_acid_bolt",
       "name": "Acid Bolt",
-      "description": "Increases the damage of Venom Bolt by 15% and its critical strike chance by 3%.",
+      "description": "Venom Bolt deals 5/10/15% more damage. Increases the critical strike chance of Venom Bolt by 4/8/12%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -42,7 +42,7 @@
       "hex_y": -6,
       "effects": {
         "ability_venomancer_venom_bolt_damage": 0.05,
-        "ability_venomancer_venom_bolt_crit": 1
+        "ability_venomancer_venom_bolt_crit": 4
       },
       "connected_to": [],
       "_source": "CoA over 3 ranks: 'Increases the damage of Venom Bolt by 10% and its critical strike chance by 2%.' Authored at CoA's own PER-RANK values with CoA's 3 ranks, so get_effective_effects() multiplies by points spent to reach 30% and 6% - the description states the ceiling. Authoring the ceiling here with ranks=3 would have delivered 90% and 18%, the bug that shipped on Guardian Vanguard's Iron Guardian. Note the two keys differ in unit: ability_*_damage is a FRACTION, ability_*_crit a PERCENT."
@@ -50,7 +50,7 @@
     {
       "talent_id": "venomancer_venom_rotpriest",
       "name": "Rotpriest",
-      "description": "Increases the critical strike damage of your spells by 51%.",
+      "description": "Your spell critical strikes deal 17/34/51% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -66,7 +66,7 @@
     {
       "talent_id": "venomancer_venom_protraction",
       "name": "Protraction",
-      "description": "Increases the duration of Wilt and Spore by 1 turn.",
+      "description": "Wilt and Spore last 1 turn longer.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 1,
@@ -83,7 +83,7 @@
     {
       "talent_id": "venomancer_venom_serpents_embrace",
       "name": "Serpent's Embrace",
-      "description": "Increases the damage of Serpent's Fang by 15%.",
+      "description": "Serpent's Fang deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -186,7 +186,7 @@
     {
       "talent_id": "venomancer_venom_envenom",
       "name": "Envenom",
-      "description": "Reduces the mana cost of Venom Bolt by 21%.",
+      "description": "Venom Bolt costs 7/14/21% less.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -204,7 +204,7 @@
     {
       "talent_id": "venomancer_venom_necessary_preparations",
       "name": "Necessary Preparations",
-      "description": "Increases the damage of Wilt by 12% and your chance to hit by 3%.",
+      "description": "Increases your chance to hit with attacks and spells by 1/2/3%. Wilt deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -247,7 +247,7 @@
     {
       "talent_id": "venomancer_venom_captivation",
       "name": "Captivation",
-      "description": "Increases the damage of Mycosis by a further 15%.",
+      "description": "Mycosis deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -365,7 +365,7 @@
     {
       "talent_id": "venomancer_venom_venom_saturation",
       "name": "Venom Saturation",
-      "description": "Increases the damage your damage-over-time spells deal by 15%.",
+      "description": "Your damage over time effects deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -384,7 +384,7 @@
     {
       "talent_id": "venomancer_venom_septic_trauma",
       "name": "Septic Trauma",
-      "description": "Increases the duration of Wilt by a further 1 turn.",
+      "description": "Wilt lasts 1 turn longer.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 1,
@@ -426,7 +426,7 @@
     {
       "talent_id": "venomancer_venom_decay_mastery",
       "name": "Decay",
-      "description": "Increases the damage of Decay by 21% and reduces its cooldown by 24%.",
+      "description": "Decay deals 7/14/21% more damage. Reduces the cooldown of Decay by 0/1/1 turns.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -509,7 +509,7 @@
     {
       "talent_id": "venomancer_venom_fungal_link",
       "name": "Fungal Link",
-      "description": "Increases your haste by 3% and reduces the threat your spells generate by 21%.",
+      "description": "Increases your haste by 1/2/3%. You cause 7/14/21% less threat.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -642,7 +642,7 @@
     {
       "talent_id": "venomancer_venom_rot_lich",
       "name": "Rot Lich",
-      "description": "Your damage-over-time spells deal 15% more, and Wilt and Spore hit 27% harder.",
+      "description": "Your damage over time effects deal 15% more damage. Wilt and Spore deal 27% more damage.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -720,7 +720,7 @@
     {
       "talent_id": "venomancer_venom_serpents_cunning",
       "name": "Serpent's Cunning",
-      "description": "Increases your spell critical strike chance by 1% per point.",
+      "description": "Increases your spell critical strike chance by 1/2/3%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -738,7 +738,7 @@
     {
       "talent_id": "venomancer_venom_venomancy_expert",
       "name": "Venomancy Expert",
-      "description": "Reduces the cost of your spells and abilities by 3% per point.",
+      "description": "Your skills cost 3/6/9% less.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 3,

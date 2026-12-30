@@ -16,7 +16,7 @@
     {
       "talent_id": "sun_cleric_valkyrie_valorous_champion",
       "name": "Valorous Champion",
-      "description": "Grants Attack Power and spell hit rating from Strength at 2% per rank.",
+      "description": "You gain Attack Power equal to 2/4/6/8/10% of your Strength.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -32,7 +32,7 @@
     {
       "talent_id": "sun_cleric_valkyrie_angelic",
       "name": "Angelic",
-      "description": "Increases your chance to dodge by 1% per rank and reduces the duration of stuns against you by 5% per rank.",
+      "description": "Increases your chance to dodge by 1/2/3/4/5%. Stuns on you last 10/20/30/40/50% shorter.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -41,7 +41,7 @@
       "hex_y": -6,
       "effects": {
         "dodge": 1.0,
-        "stun_duration_reduction_pct": 0.05
+        "stun_duration_reduction_pct": 0.1
       },
       "connected_to": []
     },
@@ -76,7 +76,7 @@
     {
       "talent_id": "sun_cleric_valkyrie_valkyrs_grip",
       "name": "Valkyr's Grip",
-      "description": "Increases your hit chance by 3% and your Attack Power by 3%.",
+      "description": "Increases your chance to hit with attacks and spells by 3%. Increases your Attack Power by 3%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 1,
@@ -382,7 +382,7 @@
     {
       "talent_id": "sun_cleric_valkyrie_solar_might",
       "name": "Solar Might",
-      "description": "Increases Strength and Intellect by 2% per rank.",
+      "description": "Increases your Strength and Intellect by 2/4/6/8/10%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -401,7 +401,7 @@
     {
       "talent_id": "sun_cleric_valkyrie_warriors_light",
       "name": "Warrior's Light",
-      "description": "Increases Sunflare and Justice damage by 2% per rank.",
+      "description": "Justice deals 3/6/9/12/15% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 5,
@@ -409,7 +409,7 @@
       "hex_x": -4,
       "hex_y": -2,
       "effects": {
-        "ability_sun_cleric_justice_damage": 0.02
+        "ability_sun_cleric_justice_damage": 0.03
       },
       "connected_to": [
         "sun_cleric_valkyrie_valkyrs_grip"
@@ -419,7 +419,7 @@
     {
       "talent_id": "sun_cleric_valkyrie_path_to_glory",
       "name": "Path To Glory",
-      "description": "Reduces the cooldown of Justice and Glorious Execution by 4% per rank.",
+      "description": "Reduces the cooldown of Justice by 0/0/0/0/1 turns. Glorious Execution deals 3/6/9/12/15% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 5,
@@ -428,7 +428,7 @@
       "hex_y": 0,
       "effects": {
         "ability_sun_cleric_justice_cooldown_pct": 0.04,
-        "ability_sun_cleric_glorious_execution_cooldown_pct": 0.04
+        "ability_sun_cleric_glorious_execution_damage": 0.03
       },
       "connected_to": [
         "sun_cleric_valkyrie_glorious_execution"
@@ -479,7 +479,7 @@
         "trigger": "on_damage_taken",
         "chance": 15,
         "icd": 1,
-        "heal_flat": 30,
+        "heal_flat": 60,
         "apply_effect": {
           "effect_id": "sun_cleric_light_of_the_sun",
           "name": "Light of the Sun",
@@ -521,7 +521,7 @@
     {
       "talent_id": "sun_cleric_valkyrie_impartial",
       "name": "Impartial",
-      "description": "Increases Strength, maximum Mana, and expertise by 2% per rank.",
+      "description": "Increases your Strength by 2/4/6/8/10%. Increases your maximum Mana by 2/4/6/8/10%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -557,7 +557,7 @@
     {
       "talent_id": "sun_cleric_valkyrie_valkyries_watch",
       "name": "Valkyrie's Watch",
-      "description": "Reduces damage that would drop you below 35% health, and reduces damage taken while below it, by 3%.",
+      "description": "You take 3/6/9% less damage while below 35% health.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 3,
@@ -665,7 +665,7 @@
     {
       "talent_id": "sun_cleric_valkyrie_blade_of_the_sun",
       "name": "Blade of the Sun",
-      "description": "Increases all your damage by 2% per point.",
+      "description": "Increases all the damage you deal by 2/4%.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 2,

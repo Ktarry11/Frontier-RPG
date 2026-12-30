@@ -16,7 +16,7 @@
     {
       "talent_id": "templar_oathkeeper_graceful_fighter",
       "name": "Graceful Fighter",
-      "description": "Increases your parry chance by 21% of your Agility and your dodge chance by 21% of your Intellect.",
+      "description": "You gain parry rating equal to 7/14/21% of your Agility. You gain dodge rating equal to 7/14/21% of your Intellect.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -33,7 +33,7 @@
     {
       "talent_id": "templar_oathkeeper_paragon",
       "name": "Paragon",
-      "description": "Increases your Stamina by 9% and your Agility by 9%.",
+      "description": "Increases your Stamina by 3/6/9%. Increases your Agility by 3/6/9%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -50,7 +50,7 @@
     {
       "talent_id": "templar_oathkeeper_bells_of_light",
       "name": "Bells of Light",
-      "description": "Increases your Agility, Intellect and chance to hit by 3%.",
+      "description": "Increases your Agility and Intellect by 2/4/6%. Increases your chance to hit by 1/2/3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -69,7 +69,7 @@
     {
       "talent_id": "templar_oathkeeper_graceful_oath",
       "name": "Sacred Oath",
-      "description": "Reduces the physical damage you take by 6%.",
+      "description": "Reduces the Physical damage you take by 2/4/6%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -86,7 +86,7 @@
     {
       "talent_id": "templar_oathkeeper_grace_of_amanthul",
       "name": "Grace of Aman'thul",
-      "description": "Reduces the cost of Righteous Lunge and Sacred Swing by 12%.",
+      "description": "Righteous Lunge and Sacred Swing deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -210,7 +210,7 @@
     {
       "talent_id": "templar_oathkeeper_holy_warstaff",
       "name": "Holy Warstaff",
-      "description": "Increases the damage of Reckoning by 12%.",
+      "description": "Reckoning deals 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -260,7 +260,7 @@
     {
       "talent_id": "templar_oathkeeper_disciplined_mind",
       "name": "Disciplined Mind",
-      "description": "Increases the healing of Benediction by 15%.",
+      "description": "Benediction heals for 5/10/15% more.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -278,7 +278,7 @@
     {
       "talent_id": "templar_oathkeeper_justicar_of_the_light",
       "name": "Justicar of the Light",
-      "description": "Reduces the cooldown of Benediction by 51%.",
+      "description": "Reduces the cooldown of Benediction by 0/1/1 turns.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -296,7 +296,7 @@
     {
       "talent_id": "templar_oathkeeper_guardian_of_the_light",
       "name": "Guardian of the Light",
-      "description": "Reduces the cost of Temple Guardian by 27%.",
+      "description": "Temple Guardian heals for 9/18/27% more.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -350,7 +350,7 @@
     {
       "talent_id": "templar_oathkeeper_fortified_body",
       "name": "Fortified Body",
-      "description": "Increases your maximum health by 6% and the healing you receive by 6%.",
+      "description": "Increases your maximum health by 2/4/6%. Increases the healing you receive by 2/4/6%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -359,7 +359,7 @@
       "hex_y": 0,
       "effects": {
         "max_health_pct": 0.02,
-        "healing_taken_pct": 0.01
+        "healing_taken_pct": 0.02
       },
       "connected_to": [
         "templar_oathkeeper_disciplined_mind"
@@ -369,7 +369,7 @@
     {
       "talent_id": "templar_oathkeeper_call_of_the_monastery",
       "name": "Call of the Monastery",
-      "description": "Increases your attack power by 9%.",
+      "description": "Increases your Attack Power by 3/6/9%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -387,7 +387,7 @@
     {
       "talent_id": "templar_oathkeeper_faith_guard",
       "name": "Faith Guard",
-      "description": "Increases the damage of Chastise by 15% and the threat you\ngenerate by 21%.",
+      "description": "Increases the threat you cause by 7/14/21%. Chastise deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -429,7 +429,7 @@
     {
       "talent_id": "templar_oathkeeper_absolution",
       "name": "Absolution",
-      "description": "Increases the threat you generate by 30% and your armour by 9%.",
+      "description": "Increases the threat you cause by 10/20/30%. Increases your armor by 3/6/9%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -448,7 +448,7 @@
     {
       "talent_id": "templar_oathkeeper_holy_books",
       "name": "Holy Books",
-      "description": "Reduces all damage you take by 6%.",
+      "description": "Reduces all damage you take by 2/4/6%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -506,7 +506,7 @@
     {
       "talent_id": "templar_oathkeeper_barrier_of_light",
       "name": "Barrier of Light",
-      "description": "Increases the healing you receive by 12% and reduces the cooldown of Barrier of Light by 30%.",
+      "description": "Increases the healing you receive by 4/8/12%. Reduces the cooldown of Barrier of Light by 1/2/3 turns.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -525,7 +525,7 @@
     {
       "talent_id": "templar_oathkeeper_sacred_swing_mastery",
       "name": "Sacred Swing",
-      "description": "Increases the damage of Sacred Swing by 21% and the threat you\ngenerate by 15%.",
+      "description": "Increases the threat you cause by 5/10/15%. Sacred Swing deals 7/14/21% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -544,7 +544,7 @@
     {
       "talent_id": "templar_oathkeeper_paragon_of_light",
       "name": "Paragon of Light",
-      "description": "Increases your dodge and parry chance by 3% each.",
+      "description": "Increases your chance to dodge by 1/2/3%. Increases your chance to parry by 1/2/3%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -582,7 +582,7 @@
     {
       "talent_id": "templar_oathkeeper_staffplay",
       "name": "Staffplay",
-      "description": "Increases your armor by 3% per point.",
+      "description": "Increases your armor by 3/6/9%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,

@@ -16,7 +16,7 @@
     {
       "talent_id": "starcaller_moon_guard_moon_guard_passive",
       "name": "Moon Guard",
-      "description": "Grants Spell Power equal to 50% of your Strength.",
+      "description": "You gain spell power equal to 50% of your Strength.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 1,
@@ -32,7 +32,7 @@
     {
       "talent_id": "starcaller_moon_guard_virtue",
       "name": "Virtue",
-      "description": "Increases Attack Power scaling from Agility by 3% per rank.",
+      "description": "You gain Attack Power equal to 3/6/9/12/15% of your Agility.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -73,7 +73,7 @@
     {
       "talent_id": "starcaller_moon_guard_endless_sky",
       "name": "Endless Sky",
-      "description": "Increases Stamina and maximum Mana by 2% per rank.",
+      "description": "Increases your Stamina by 2/4/6/8/10%. Increases your maximum Mana by 2/4/6/8/10%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -89,7 +89,7 @@
     {
       "talent_id": "starcaller_moon_guard_crystal_shield",
       "name": "Crystal Shield",
-      "description": "Increases your Stamina by 2% and grants Spell Power equal to 5% of your Attack Power, per rank.",
+      "description": "Increases your Stamina by 2/4/6/8/10%. You gain spell power equal to 5/10/15/20/25% of your Attack Power.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -108,7 +108,7 @@
     {
       "talent_id": "starcaller_moon_guard_moonflares",
       "name": "Moonflares",
-      "description": "Avoiding an attack calls down a Moonflare on the attacker for 18 Arcane damage per rank. No more than once per turn.",
+      "description": "Avoiding an attack deals Arcane damage to the attacker, and more with each rank.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -124,7 +124,10 @@
         "chance": 100,
         "icd": 1,
         "damage_flat": 18,
-        "school": "arcane"
+        "school": "arcane",
+        "rank_scale": [
+          "proc.damage_flat"
+        ]
       },
       "_source": "Was 'Starlord's Mandate', an invented node. Replaced with CoA's real Moonflares: 'Avoiding melee attacks will call down a Moonflare at the attacker, dealing 66 Arcane damage. Can occur only once per second.'\n\nThis is the signature node of the whole spec and it was missing entirely. CoA's Moon Guard is a tank whose DAMAGE comes from its avoidance - 'Avoiding an attack calls down a Moonflare, an unavoidable Arcane nuke'; 'Tanking well is how you deal damage' - and its stat priority runs Defense > Stamina > Hit/Expertise > PARRY > DODGE > BLOCK. Without this, parry and dodge bought the spec nothing but the avoided hit itself.\n\nOnly implementable since the on_avoid trigger was added today: the engine's sole defensive hook was on_damage_taken, which fires when a hit LANDS - the exact opposite event. Per rank rather than CoA's single point, to fit Frontier's tier budget."
     },
@@ -200,7 +203,7 @@
     {
       "talent_id": "starcaller_moon_guard_blanket_of_stars",
       "name": "Blanket of Stars",
-      "description": "Increases Block chance by 1% and Block value by 3% per rank.",
+      "description": "Increases your chance to block by 1/2/3/4/5%. Your shield blocks 3/6/9/12/15% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 5,
@@ -354,7 +357,7 @@
     {
       "talent_id": "starcaller_moon_guard_coalesced_resilience",
       "name": "Coalesced Resilience",
-      "description": "The moon's own weight settles over you, reducing all damage you take by 12%.",
+      "description": "Reduces all damage you take by 12%. Increases your maximum Mana by 10%.",
       "node_type": "active",
       "tier": 6,
       "max_points": 1,

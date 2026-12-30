@@ -50,7 +50,7 @@
     {
       "talent_id": "witch_hunter_inquisition_sermon_of_flame",
       "name": "Sermon of Flame",
-      "description": "Increases your Fire spell damage by up to 9%.",
+      "description": "Increases your Fire damage by 3/6/9%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -66,7 +66,7 @@
     {
       "talent_id": "witch_hunter_inquisition_flexible_fighter",
       "name": "Flexible Fighter",
-      "description": "Increases your Agility by 6%.",
+      "description": "Increases your Agility by 2/4/6%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -82,7 +82,7 @@
     {
       "talent_id": "witch_hunter_inquisition_brooding_hatred",
       "name": "Brooding Hatred",
-      "description": "Increases your attack power by up to 9% and your chance to hit by up to 3%.",
+      "description": "Increases your chance to hit with attacks and spells by 1/2/3%. Increases your Attack Power by 3/6/9%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -104,7 +104,7 @@
     {
       "talent_id": "witch_hunter_inquisition_refined_combatant",
       "name": "Refined Combatant",
-      "description": "Increases your physical critical strike chance by 3%.",
+      "description": "Increases your physical critical strike chance by 1/2/3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -169,7 +169,7 @@
     {
       "talent_id": "witch_hunter_inquisition_malice",
       "name": "Malice",
-      "description": "Increases your Fire spell damage by 51% of your Agility and your attack power by 99% of your Intellect.",
+      "description": "You gain spell power equal to 17/34/51% of your Agility. You gain Attack Power equal to 33/66/99% of your Intellect.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -188,7 +188,7 @@
     {
       "talent_id": "witch_hunter_inquisition_holy_frenzy",
       "name": "Holy Frenzy",
-      "description": "Increases your haste by 15%.",
+      "description": "Increases your haste by 5/10/15%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -206,7 +206,7 @@
     {
       "talent_id": "witch_hunter_inquisition_protector_of_darkshire",
       "name": "Protector of Darkshire",
-      "description": "Increases the damage of Dawn Blade and Dusk Blade by 9%.",
+      "description": "Dawn Blade and Dusk Blade deal 4/8/12% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -214,8 +214,8 @@
       "hex_x": 2,
       "hex_y": -4,
       "effects": {
-        "ability_witch_hunter_dawn_blade_damage": 0.03,
-        "ability_witch_hunter_dusk_blade_damage": 0.03
+        "ability_witch_hunter_dawn_blade_damage": 0.04,
+        "ability_witch_hunter_dusk_blade_damage": 0.04
       },
       "connected_to": [
         "witch_hunter_inquisition_brooding_hatred"
@@ -225,7 +225,7 @@
     {
       "talent_id": "witch_hunter_inquisition_the_hunt_continues",
       "name": "The Hunt Continues",
-      "description": "Purifier's Edge costs 15% less Focus.",
+      "description": "Purifier's Edge costs 5/10/15% less.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -354,7 +354,7 @@
     {
       "talent_id": "witch_hunter_inquisition_cinder_and_ashes",
       "name": "Cinder and Ashes",
-      "description": "Increases the damage of Purifier's Edge and Fiery Judgement by 15%.",
+      "description": "Purifier's Edge and Fiery Judgement deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -373,7 +373,7 @@
     {
       "talent_id": "witch_hunter_inquisition_scarlet_inquisitor",
       "name": "Scarlet Inquisitor",
-      "description": "Reduces the Focus cost of your Traps and Brands by 51%.",
+      "description": "Inquisitor's Trap, Shadow Trap and Shadow Brand cost 17/34/51% less.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -436,7 +436,7 @@
     {
       "talent_id": "witch_hunter_inquisition_sinner",
       "name": "Sinner",
-      "description": "Increases the damage of Torchlight by 54%.",
+      "description": "Torchlight deals 18/36/54% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -454,7 +454,7 @@
     {
       "talent_id": "witch_hunter_inquisition_duskwood_renegade",
       "name": "Duskwood Renegade",
-      "description": "Increases Shadowblast damage by 5% per rank.",
+      "description": "Shadowblast deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -536,7 +536,7 @@
     {
       "talent_id": "witch_hunter_inquisition_burned_alive",
       "name": "Burned Alive",
-      "description": "Increases your physical critical strike chance by 6% and your critical strike damage by 15%.",
+      "description": "Increases your physical critical strike chance by 2/4/6%. Your physical critical strikes deal 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -595,7 +595,7 @@
     {
       "talent_id": "witch_hunter_inquisition_monster_hunting",
       "name": "Monster Hunting",
-      "description": "Increases your haste by 9% and all damage you deal by 9%.",
+      "description": "Increases your haste by 3/6/9%. Increases all the damage you deal by 2/4/6%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -614,7 +614,7 @@
     {
       "talent_id": "witch_hunter_inquisition_heartstopper",
       "name": "Heartstopper",
-      "description": "Increases the critical strike chance of Stake by 18%.",
+      "description": "Increases the critical strike chance of Stake by 6/12/18%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -632,7 +632,7 @@
     {
       "talent_id": "witch_hunter_inquisition_lightbringer",
       "name": "Lightbringer",
-      "description": "Reduces the Focus cost of Purifier's Edge by 39%.",
+      "description": "Purifier's Edge costs 13/26/39% less.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -650,7 +650,7 @@
     {
       "talent_id": "witch_hunter_inquisition_cycle_of_despair",
       "name": "Cycle of Despair",
-      "description": "Increases all damage you deal by 9% and your haste by 9%.",
+      "description": "Increases all the damage you deal by 2/4/6%. Increases your haste by 3/6/9%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -697,7 +697,7 @@
     {
       "talent_id": "witch_hunter_inquisition_pyro_tonic",
       "name": "Pyro Tonic",
-      "description": "Increases your Fire spell damage by 9% and your critical strike damage by 9%.",
+      "description": "Increases your Fire damage by 3/6/9%. Your physical critical strikes deal 3/6/9% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -863,7 +863,7 @@
     {
       "talent_id": "witch_hunter_inquisition_witchmail",
       "name": "Witchmail",
-      "description": "Increases your armor by 2% per point.",
+      "description": "Increases your armor by 2/4/6/8/10%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 5,

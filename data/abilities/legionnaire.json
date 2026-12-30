@@ -418,7 +418,7 @@
       "effect_type": "tank_stance",
       "duration": 0,
       "stat_mods": {},
-      "description": "Every enemy that hits you takes damage at once, up to 30% more the more Force you have. It's spread thinner over a crowd. You take 10% less damage, with 15% more armor and 10% more chance to block. Threat x3, damage dealt -15%. Stays on until you cast it again.",
+      "description": "Retaliation: every enemy that hits you takes damage at once, up to 30% more at 100 Force. Each one takes less the more enemies there are. You take 10% less damage, with 15% more armor and 10% more chance to block. Threat x3, damage dealt -15%. Stays on until you cast it again.",
       "target_type": "self",
       "ranks": [
         {
@@ -598,7 +598,7 @@
       "effect_type": "buff",
       "duration": 0,
       "stat_mods": {},
-      "description": "Half of what you give back becomes Fire damage and leaves the enemy Scorched, burning for 3 turns. Best against a crowd.",
+      "description": "Half of your Retaliation becomes Fire damage and leaves the enemy Scorched, burning for 3 turns. Best against a crowd.",
       "ranks": [
         {
           "rank": 1,
@@ -625,7 +625,7 @@
       "effect_type": "buff",
       "duration": 0,
       "stat_mods": {},
-      "description": "What you give back leaves the enemy Crushed: 10% less armor for 4 turns, whoever's hitting it. Best in a long fight.",
+      "description": "Your Retaliation leaves the enemy Crushed: 10% less armor for 4 turns, whoever's hitting it. Best in a long fight.",
       "ranks": [
         {
           "rank": 1,
@@ -708,7 +708,7 @@
       "effect_type": "buff",
       "duration": 0,
       "stat_mods": {},
-      "description": "Half of what you give back becomes Frost damage and leaves the enemy Frostbitten: it deals 8% less damage for 2 turns, and its next turn comes later. Best against one that hits hard.",
+      "description": "Half of your Retaliation becomes Frost damage and leaves the enemy Frostbitten: it deals 8% less damage for 2 turns, and its next turn comes later. Best against one that hits hard.",
       "ranks": [
         {
           "rank": 1,
@@ -785,7 +785,7 @@
       "effect_type": "buff",
       "duration": 0,
       "stat_mods": {},
-      "description": "Half of what you give back becomes Nature damage and leaves the enemy Conductive, taking 5% more Nature damage. A spark jumps to 2 more enemies. Best when they're spread out.",
+      "description": "Half of your Retaliation becomes Nature damage and leaves the enemy Conductive, taking 5% more Nature damage. A spark jumps to 2 more enemies. Best when they're spread out.",
       "ranks": [
         {
           "rank": 1,
@@ -891,7 +891,7 @@
       "stat_mods": {
         "taunt": 1
       },
-      "description": "Taunt. Forces every enemy in a row to attack you. You give back 25% more for 2 turns.",
+      "description": "Taunt. Forces every enemy in a row to attack you. Your Retaliation deals 25% more damage for 2 turns.",
       "target_type": "enemy_aoe",
       "ranks": [
         {

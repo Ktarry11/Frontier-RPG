@@ -16,7 +16,7 @@
     {
       "talent_id": "runemaster_glyphic_wizardry",
       "name": "Wizardry",
-      "description": "Increases Intellect by 3 per rank, and increases Mana gained per point of Intellect.",
+      "description": "Increases your Intellect by 3/6/9/12/15.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -31,7 +31,7 @@
     {
       "talent_id": "runemaster_glyphic_cosmic_impact",
       "name": "Cosmic Impact",
-      "description": "Increases spell critical strike chance and spell haste by 1% per rank.",
+      "description": "Increases your spell critical strike chance by 1/2/3/4/5%. Increases your haste by 1/2/3/4/5%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -47,7 +47,7 @@
     {
       "talent_id": "runemaster_glyphic_well_educated",
       "name": "Well Educated",
-      "description": "Increases maximum Mana by 2% per rank.",
+      "description": "Increases your maximum Mana by 3/6/9/12/15%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -55,14 +55,14 @@
       "hex_x": 2,
       "hex_y": -6,
       "effects": {
-        "max_mana_pct": 0.02
+        "max_mana_pct": 0.03
       },
       "connected_to": []
     },
     {
       "talent_id": "runemaster_glyphic_ley_magician",
       "name": "Ley Magician",
-      "description": "Increases spell damage scaling from Spirit by 2% per rank.",
+      "description": "You gain spell power equal to 2/4/6% of your Spirit.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -77,7 +77,7 @@
     {
       "talent_id": "runemaster_glyphic_expert_elementalist",
       "name": "Expert Elementalist",
-      "description": "Reduces the cooldown of Elemental Burst and Glyphic Ruin by 6% per rank.",
+      "description": "Reduces the cooldown of Elemental Burst and Glyphic Ruin by 0/0/1/1/1 turns.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -95,7 +95,7 @@
     {
       "talent_id": "runemaster_glyphic_glyph_seeker",
       "name": "Glyph Seeker",
-      "description": "Increases Primordial Blast and Thaumaturgy damage by 2% per rank.",
+      "description": "Primordial Blast deals 3/6/9/12/15% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -103,7 +103,7 @@
       "hex_x": 0,
       "hex_y": -4,
       "effects": {
-        "ability_runemaster_primordial_blast_damage": 0.02
+        "ability_runemaster_primordial_blast_damage": 0.03
       },
       "connected_to": [
         "runemaster_glyphic_cosmic_impact"
@@ -112,7 +112,7 @@
     {
       "talent_id": "runemaster_glyphic_concentrated_magic",
       "name": "Concentrated Magic",
-      "description": "Increases Spirit by 2% per rank and reduces cast pushback taken.",
+      "description": "Increases your Spirit by 4/8/12/16/20%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -120,7 +120,7 @@
       "hex_x": 2,
       "hex_y": -4,
       "effects": {
-        "spirit_pct": 2.0
+        "spirit_pct": 4
       },
       "connected_to": [
         "runemaster_glyphic_well_educated"
@@ -129,7 +129,7 @@
     {
       "talent_id": "runemaster_glyphic_mana_runes",
       "name": "Mana Runes",
-      "description": "Increases maximum Mana and spell critical strike chance by 1% per rank.",
+      "description": "Increases your maximum Mana by 1/2/3/4/5%. Increases your spell critical strike chance by 1/2/3/4/5%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -217,7 +217,7 @@
     {
       "talent_id": "runemaster_glyphic_unleashed_power",
       "name": "Unleashed Power",
-      "description": "Increases the damage of Glyphic Ruin and Thaumaturgy by 2% per rank.",
+      "description": "Glyphic Ruin and Thaumaturgy deal 3/6/9/12/15% more damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 5,
@@ -225,8 +225,8 @@
       "hex_x": -4,
       "hex_y": 2,
       "effects": {
-        "ability_runemaster_glyphic_ruin_damage": 0.02,
-        "ability_runemaster_thaumaturgy_damage": 0.02
+        "ability_runemaster_glyphic_ruin_damage": 0.03,
+        "ability_runemaster_thaumaturgy_damage": 0.03
       },
       "connected_to": [
         "runemaster_glyphic_glyphic_ruin"
@@ -397,7 +397,7 @@
     {
       "talent_id": "runemaster_glyphic_kirin_tor_adept",
       "name": "Kirin Tor Adept",
-      "description": "Increases the effectiveness of Eye of the Beholder by 8% per rank.",
+      "description": "Eye of the Beholder is 8/16/24/32/40% stronger.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 5,
@@ -432,7 +432,7 @@
     {
       "talent_id": "runemaster_glyphic_silencing_rune",
       "name": "Silent Script",
-      "description": "Ley Lock's cooldown is 1 turn shorter.",
+      "description": "Reduces the cooldown of Ley Lock by 1 turn.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 1,
@@ -451,7 +451,7 @@
     {
       "talent_id": "runemaster_glyphic_rune_master",
       "name": "Rune Master",
-      "description": "Your spells have 3% more critical strike chance.",
+      "description": "Increases your spell critical strike chance by 3%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 1,
@@ -762,7 +762,7 @@
     {
       "talent_id": "runemaster_glyphic_frost_glyph",
       "name": "Frost Glyph",
-      "description": "Elemental Burst, Primordial Blast and Runic Obliteration etch a Frost Glyph onto you. Glyphic Ruin and Thaumaturgy unleash it, striking for Frost damage and chilling the target so it acts less often.",
+      "description": "Elemental Burst, Primordial Blast and Runic Obliteration give you a Frost Glyph for 4 turns. While you have one, Glyphic Ruin and Thaumaturgy also deal Frost damage and lower the target's haste by 20% for 2 turns.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 1,
@@ -815,7 +815,7 @@
     {
       "talent_id": "runemaster_glyphic_flame_glyph",
       "name": "Flame Glyph",
-      "description": "With a Frost Glyph already on you, your next Elemental Burst, Primordial Blast or Runic Obliteration adds a Flame Glyph. Unleashing it burns the target on the spot and leaves the burn smouldering.",
+      "description": "While you have a Frost Glyph, Elemental Burst, Primordial Blast and Runic Obliteration also give you a Flame Glyph. While you have one, Glyphic Ruin and Thaumaturgy also deal Fire damage at once and over time.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 1,
@@ -887,7 +887,7 @@
     {
       "talent_id": "runemaster_glyphic_arcane_glyph",
       "name": "Arcane Glyph",
-      "description": "With a Flame Glyph already on you, another Elemental Burst, Primordial Blast or Runic Obliteration adds an Arcane Glyph. Unleashing it throws the blast outward onto everything crowded around your target.",
+      "description": "While you have a Flame Glyph, Elemental Burst, Primordial Blast and Runic Obliteration also give you an Arcane Glyph. While you have one, Glyphic Ruin and Thaumaturgy also splash damage to the enemies around the target.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 1,

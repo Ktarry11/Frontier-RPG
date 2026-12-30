@@ -47,7 +47,7 @@
     {
       "talent_id": "tideweaver_tempest_rolling_swell",
       "name": "Rolling Swell",
-      "description": "Each step of Groundswell is worth 1% more damage.",
+      "description": "Each stack of Groundswell raises your damage by another 1%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 1,
@@ -63,7 +63,7 @@
     {
       "talent_id": "tideweaver_tempest_rolling_deck",
       "name": "Rolling Deck",
-      "description": "Increases your spell hit rating by 10 per rank.",
+      "description": "Increases your chance to hit with spells by 3% per rank.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 2,
@@ -71,7 +71,7 @@
       "hex_x": 0.8,
       "hex_y": -6,
       "effects": {
-        "spell_hit_rating": 10
+        "spell_hit_rating": 3
       },
       "connected_to": [],
       "icon_id": "tideweaver_tempest_rolling_deck"
@@ -169,7 +169,7 @@
     {
       "talent_id": "tideweaver_tempest_flood_surge",
       "name": "Flood Surge",
-      "description": "Your single-target spells deal 3% more per rank while the tide is flooding.",
+      "description": "Your single-target spells deal 3% more damage per rank while the tide is flooding.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -187,7 +187,7 @@
     {
       "talent_id": "tideweaver_tempest_breakers_falling",
       "name": "Breakers Falling",
-      "description": "Your row spells deal 3% more per rank while the tide is ebbing.",
+      "description": "Your row spells deal 3% more damage per rank while the tide is ebbing.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -349,7 +349,7 @@
     {
       "talent_id": "tideweaver_tempest_gathered_swell",
       "name": "Gathered Swell",
-      "description": "Rogue Wave deals 2% more per rank for each stack of Groundswell it spends.",
+      "description": "Rogue Wave deals 2% more damage per rank for each stack of Groundswell it spends.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 2,
@@ -367,7 +367,7 @@
     {
       "talent_id": "tideweaver_tempest_slack_before_the_turn",
       "name": "Slack Before the Turn",
-      "description": "After you Turn the Tide, your next spell deals 5% more per rank.",
+      "description": "After you cast Turn the Tide, your next spell deals 5% more damage per rank.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -457,7 +457,7 @@
     {
       "talent_id": "tideweaver_tempest_endless_wave",
       "name": "Endless Wave",
-      "description": "Rogue Wave can also be cast at the bottom of the ebb, dealing half damage.",
+      "description": "Rogue Wave can also be cast at the bottom of the ebb, for 50% damage.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,

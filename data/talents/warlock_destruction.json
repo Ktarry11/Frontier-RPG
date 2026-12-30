@@ -46,7 +46,7 @@
     {
       "talent_id": "warlock_destruction_bane",
       "name": "Bane",
-      "description": "Increases the damage of your Shadow Bolt, Immolate and Chaos Bolt by 2% per rank.",
+      "description": "Shadow Bolt, Immolate and Chaos Bolt deal 2/4/6/8/10% more damage.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -64,7 +64,7 @@
     {
       "talent_id": "warlock_destruction_aftermath",
       "name": "Aftermath",
-      "description": "Increases the periodic damage of your Immolate by 3% per rank.",
+      "description": "Immolate deals 5/10% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -72,7 +72,7 @@
       "hex_x": -6,
       "hex_y": -4,
       "effects": {
-        "ability_warlock_immolate_damage": 0.03
+        "ability_warlock_immolate_damage": 0.05
       },
       "_source": "WotLK row 1: 'Increases the periodic damage done by your Immolate by 3%/6%, and your Conflagrate has a 100% chance to daze the target for 5 sec.' The Immolate half is VERBATIM. The daze is unbuildable - there is no movement speed, and no snare or root system of any kind - and a daze is not a stun, so is_stun would be the wrong substitute rather than a near one. Rank text read from the reference before authoring; the name alone would not have revealed either half.",
       "connected_to": [
@@ -82,7 +82,7 @@
     {
       "talent_id": "warlock_destruction_molten_skin",
       "name": "Molten Skin",
-      "description": "Reduces physical damage taken by 2% per rank.",
+      "description": "Reduces the Physical damage you take by 2/4/6%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -100,7 +100,7 @@
     {
       "talent_id": "warlock_destruction_cataclysm",
       "name": "Cataclysm",
-      "description": "Reduces the cost of your direct damage spells by 4% per rank.",
+      "description": "Shadow Bolt, Immolate and Searing Pain cost 4/8/12% less.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -120,7 +120,7 @@
     {
       "talent_id": "warlock_destruction_demonic_power",
       "name": "Demonic Power",
-      "description": "Increases your demon's damage by 5% per rank.",
+      "description": "Your pet deals 5/10% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 2,
@@ -156,7 +156,7 @@
     {
       "talent_id": "warlock_destruction_ruin",
       "name": "Ruin",
-      "description": "Increases the critical strike damage of your spells by 20% per rank.",
+      "description": "Your spell critical strikes deal 20/40/60/80/100% more damage.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -174,7 +174,7 @@
     {
       "talent_id": "warlock_destruction_intensity",
       "name": "Intensity",
-      "description": "Reduces the cost of your Immolate and Searing Pain by 5% per rank.",
+      "description": "Immolate and Searing Pain cost 5/10% less.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -193,7 +193,7 @@
     {
       "talent_id": "warlock_destruction_destructive_reach",
       "name": "Destructive Reach",
-      "description": "Reduces the threat your spells generate by 10% per rank.",
+      "description": "You cause 10/20% less threat.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 2,
@@ -201,7 +201,7 @@
       "hex_x": -4,
       "hex_y": -2,
       "effects": {
-        "threat_multiplier": -0.1
+        "threat_generation_pct": -0.1
       },
       "_source": "WotLK row 3, built for the half that works: 'Increases the range of your Destruction spells by 10%/20% and reduces threat caused by 5%/10%.' THERE IS NO RANGE OR POSITIONING in this engine at all, so only the threat half survives, at the doubled rate to keep the node worth two points. threat_multiplier is TALENT-CHANNEL ONLY - it would be SILENT DEAD DATA inside a proc's stat_mods, which is the single most common bug class in this project.",
       "connected_to": [
@@ -211,7 +211,7 @@
     {
       "talent_id": "warlock_destruction_improved_searing_pain",
       "name": "Improved Searing Pain",
-      "description": "Increases the critical strike chance of your Searing Pain by 4% per rank.",
+      "description": "Increases the critical strike chance of Searing Pain by 4/8/12%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -262,7 +262,7 @@
     {
       "talent_id": "warlock_destruction_improved_immolate",
       "name": "Improved Immolate",
-      "description": "Increases the damage of your Immolate by 5% per rank.",
+      "description": "Immolate deals 5/10/15% more damage.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -329,7 +329,7 @@
     {
       "talent_id": "warlock_destruction_emberstorm",
       "name": "Emberstorm",
-      "description": "Increases your Fire spell damage by 2% per rank.",
+      "description": "Increases your Fire damage by 2/4/6/8/10%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 5,
@@ -546,7 +546,7 @@
     {
       "talent_id": "warlock_destruction_empowered_imp",
       "name": "Empowered Imp",
-      "description": "Increases your demon's damage by 10% per rank.",
+      "description": "Your pet deals 10/20/30% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -564,7 +564,7 @@
     {
       "talent_id": "warlock_destruction_fire_and_brimstone",
       "name": "Fire and Brimstone",
-      "description": "Increases the damage of your Chaos Bolt and Conflagrate by 3% per rank.",
+      "description": "Chaos Bolt and Conflagrate deal 3/6/9/12/15% more damage.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 5,
