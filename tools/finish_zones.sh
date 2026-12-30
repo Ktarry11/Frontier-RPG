@@ -18,6 +18,6 @@ for t in qa_atlas qa_every_slot_fits qa_callboard qa_boss_loot qa_boss_loot_spre
          qa_exits_framed qa_faction_rewards qa_heroic qa_heroic_rewards qa_item_effects qa_map_next_door qa_mythic qa_mythic_keys qa_npc_appearance qa_npc_tiles \
          qa_npcs_clear_of_props qa_portals qa_prop_overlap qa_quest_givers qa_quest_lore qa_quest_target_levels qa_rating_stats qa_secrets \
          qa_shops qa_storied qa_thunvald_gate qa_town_safe qa_townsfolk qa_vendor_stock qa_vendors qa_whole_number_gear qa_worn_words \
-         qa_quest_overhaul qa_exp_to_gold qa_proc_fit qa_gear_fit qa_builds qa_class_weapons qa_raid_loot_for_everybody qa_trinket_procs qa_mana_curve qa_xp_rate qa_short_ends qa_daylight qa_talent_words qa_talent_numbers qa_capstones qa_factions qa_faction_lore qa_faction_enchants qa_rep_weapon_variety qa_collection qa_jewelcrafting qa_recipe_sources; do run "$t"; done
+         qa_quest_overhaul qa_exp_to_gold qa_proc_fit qa_gear_fit qa_builds qa_class_weapons qa_raid_loot_for_everybody qa_trinket_procs qa_mana_curve qa_xp_rate qa_short_ends qa_door_looks qa_daylight qa_talent_words qa_talent_numbers qa_capstones qa_factions qa_faction_lore qa_faction_enchants qa_rep_weapon_variety qa_collection qa_jewelcrafting qa_recipe_sources; do run "$t"; done
 [ $bad = 0 ] && echo "ALL CLEAN"
 exit $bad

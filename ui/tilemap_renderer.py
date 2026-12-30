@@ -2222,9 +2222,9 @@ class TilemapRenderer:
         (("void_crystal",), (170, 100, 255), 2.4, 0.5),
         (("crystal_blue", "crystal_cyan", "crystal_spire", "crystal_float", "lattice", "crystal_1", "crystal_2",
           "crystal_3", "crystal_shard", "crystal_pillar", "ice_crystal"), (120, 200, 255), 2.2, 0.5),
-        (("lantern", "lamp_post", "lamppost", "sconce", "candle", "candelabra", "lamp", "harbour_lamp"),
+        (("lantern", "lamp_post", "lamppost", "channel_marker", "sconce", "candle", "candelabra", "lamp", "harbour_lamp"),
          (255, 180, 90), 2.6, 0.25),
-        (("brazier", "bonfire", "campfire", "fire_pit", "firepit", "pyre", "torch", "hearth", "forge", "beacon"),
+        (("brazier", "bonfire", "campfire", "fire_basket", "fire_pit", "firepit", "pyre", "torch", "hearth", "forge", "beacon"),
          (255, 140, 50), 3.4, 0.55),
     )
     #: a word in the name that recolours whatever kind of light it is: a spirit brazier burns blue, a fel torch green

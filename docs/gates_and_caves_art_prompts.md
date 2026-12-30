@@ -1,4 +1,4 @@
-# Gates, caves and docks: five sheets of 24 (EG-A to EG-E)
+# Gates, caves and docks: seven sheets of 24 (EG-A to EG-G)
 
 Kyle, 30 Dec 2026: "These are weird ass places. Like in the middle of nowhere? Also these are the best gates we got??? We should improve our cave / gate / transition things. I notice a lot of redundancy", then "How about you get prompts. 24 and 24 caves", then "We can do way better. Go up to 4 sheets if 24 transitions".
 
@@ -14,7 +14,7 @@ Counted the same day, over all 2,064 doors in the game:
 
 So most roads between two countries go through two posts and a beam. On EG-A and EG-B the country itself makes the way through, and the last row of each is single pieces for roads that leave at the side of a map. EG-D is the ways out, and they show pale light and no sky, because it can be night outside now.
 
-When they're in: hand them out by country, let no picture do more than about 40 doors, and move the gates that stand in open ground to somewhere that a road would really leave (46 of the 693 doors between open maps are well inside the map; secrets stay where they are).
+All seven are in the game (30 Dec 2026): `tools/build_door_looks.py`.
 
 ## SHEET EG-A: 24 gates for hot, dry and green country
 Attach `reference_gates.png`.
@@ -220,4 +220,90 @@ Row 4, things on a shore:
 22. a net loft: a tall drying rack with brown nets and cork floats
 23. a striped channel marker pole with a cage lantern on top and rope wound round its foot
 24. a wrecked ship's stern standing up out of the shore, windows broken, weed hanging off it
+```
+
+## SHEET EG-F: 24 gateposts, for roads that leave east or west
+Kyle, 30 Dec 2026: "Also we can do posts, so that way you can make vertical gates rather than horizontal". Attach `reference_posts.png`.
+
+```
+Generate ONE sprite sheet image, 1536x1024, a strict 6 columns x 4 rows grid = 24 separate props, each in its own equal square cell of 256x256. Flat pure #FF00FF magenta background everywhere. Each prop is centered in its own cell and fills about 85% of it, with an empty margin on every side: nothing touches a neighbor or the image edge. Match the attached reference sprites in outline, angle and finish, and go further than they do in detail, scale and character: painterly World of Warcraft Classic style, seen from the front and slightly above as on a top-down RPG map, soft light from the upper left, a soft dark outline, chunky readable shapes, rich believable materials. No ground plane, no cast shadow, no text, no letters, no labels, no grid lines, no frames, no people and no living animals. Never use pink or magenta on a prop.
+
+These are GATEPOSTS for roads that leave to the left or the right. Each prop is ONE single free-standing post or pillar, about twice as tall as it is wide, with its foot at the bottom of its cell. It is NOT a gate and NOT an arch: no crossbeam, no opening, no rope or chain reaching out to the side. They come in 12 pairs, two next to each other in the row. The two in a pair are clearly made by the same people out of the same things, and they're not copies of each other: one stands on the near side of the road and the other on the far side. Every pair belongs to its own country and has its own silhouette. Keep every foot irregular, with stones, roots or drifts, so that it sits naturally on the ground.
+
+Row 1:
+1. red desert country: a pillar of stacked red sandstone slabs with a horned skull on top
+2. its partner: the same red slabs, leaning, with a torn orange cloth tied round the middle
+3. an orc border: a thick black iron-banded log with a spiked iron crown and a red war pennant hanging straight down
+4. its partner: the same kind of iron-banded log with a round shield nailed on and a burning fire pot on top
+5. sand country: a worn sandstone obelisk with its tip broken off and sand drifted round it
+6. its partner: the same sandstone, carved into a sitting jackal on a tall square plinth
+
+Row 2:
+7. jungle: a mossy stone pillar with a carved serpent wound round it, head up
+8. its partner: the same mossy stone with a carved frowning face, vines and orange flowers
+9. an elven forest: a slim pale wooden post carved like a growing branch, with a blue lantern in its curl
+10. its partner: the same pale carved wood ending in a silver crescent moon, purple leaves at the foot
+11. farmland: a square dry-stone pillar with a flat cap and a warm iron lantern standing on it
+12. its partner: the same dry-stone pillar with a flowerpot on top and a wooden bucket at its foot
+
+Row 3:
+13. graveyard country: a tall weathered stone pillar with a hooded stone mourner on top
+14. its partner: the same stone pillar, cracked, with an iron spike and a green-flamed lantern
+15. snow country: a tall pine log carved with knotwork, capped with snow, a string of small bells down its side
+16. its partner: the same carved pine log with a ram's skull on it and icicles
+17. marsh: a crooked tarred post with a heron carved on top and reeds at the foot
+18. its partner: the same crooked tarred post with a hooded fish-oil lamp and old rope wound round it
+
+Row 4:
+19. fire country: a twisted pillar of black volcanic glass with glowing orange cracks
+20. its partner: the same black glass holding an iron basket of coals on top
+21. sky country: a white marble pillar with a gold capital and a glowing sky-blue crystal floating just above it
+22. its partner: the same white marble with a gold bird, wings folded, and a short blue cloth hanging straight down
+23. giants' country: a huge rough gray standing stone with blue runes and a bronze ring through it
+24. its partner: the same gray stone, carved into a bearded giant's head on a thick column
+```
+
+## SHEET EG-G: 24 doors inside dungeons
+Attach `reference_caves.png`.
+
+```
+Generate ONE sprite sheet image, 1536x1024, a strict 6 columns x 4 rows grid = 24 separate props, each in its own equal square cell of 256x256. Flat pure #FF00FF magenta background everywhere. Each prop is centered in its own cell and fills about 85% of it, with an empty margin on every side: nothing touches a neighbor or the image edge. Match the attached reference sprites in outline, angle and finish, and go further than they do in detail, scale and character: painterly World of Warcraft Classic style, seen from the front and slightly above as on a top-down RPG map, soft light from the upper left, a soft dark outline, chunky readable shapes, rich believable materials. No ground plane, no cast shadow, no text, no letters, no labels, no grid lines, no frames, no people and no living animals. Never use pink or magenta on a prop.
+
+These are doors INSIDE dungeons, castles, temples and giants' halls. Each one is a piece of the inner wall with ONE clear opening at ground level in the middle, at least a third as wide as the prop. Every wall and every opening has its own shape, and the outer edge of each prop is rough and irregular, not a neat frame.
+
+Rows 1 and 2 are ways OUT. The opening is filled with soft pale light that goes from warm cream at the bottom to cool blue-white at the top. There is ONLY light in it: NO sky, NO clouds, NO sun, NO landscape and NO buildings, because it has to work by day and by night.
+
+Row 1, ways out:
+1. a feasting hall's timber wall with a great curved-beam doorway and a shield hung on each side
+2. a chapel wall with a tall pointed doorway and two candle stands
+3. a kitchen's back door in a brick wall, half open, with copper pans hanging beside it
+4. a library wall of old bookshelves with a narrow doorway between them
+5. a wine cellar's sloping hatch with a short ramp and barrels on both sides
+6. a prison wall with a barred iron door standing open and a ring of keys on a hook
+
+Row 2, ways out:
+7. a red canyon tunnel of wind-smoothed stone with a wide low mouth
+8. a cave of pale limestone with thick stone columns on both sides of the opening
+9. a hole smashed through dark brick by something big, bricks lying on the floor
+10. a giants' doorway of huge gray blocks, with a small person-sized gap left at the foot of the giant door
+11. a sandy tomb wall with painted columns and a square doorway
+12. a bone wall with the opening between two enormous ribs
+
+Rows 3 and 4 are ways DEEPER IN. Their openings are dark, with just a hint of the first step or the first few feet of floor.
+
+Row 3, ways deeper:
+13. a spiral stair going down through a round hole in a flagstone floor, with a low iron rail
+14. a carved stone face as tall as the wall, its open mouth the doorway
+15. a heavy bronze vault door rolled to one side in its track
+16. a castle portcullis, raised, with chains and a torch on each side
+17. a purple-curtained archway with gold tassels, one curtain drawn back
+18. a ragged tunnel dug through a neat brick wall, with a pick and a lantern left beside it
+
+Row 4, ways deeper:
+19. a cage lift of iron and rope over a dark shaft, with its gate open
+20. an ice-crusted stone doorway with frost creeping out over the wall
+21. a doorway choked with thick black roots, pulled apart in the middle
+22. a flooded stair going down into dark green water
+23. a temple door between two stone lions, with a blue flame in a bowl on each side
+24. a blackened furnace mouth big enough to walk into, dull red at the back
 ```
