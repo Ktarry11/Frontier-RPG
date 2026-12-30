@@ -55,7 +55,6 @@ Everything's built and shut (`docs/thunvald_plan.md`). What's left before openin
 - **The Gilded Vale** (a skull zone) leading to **the Emberwild** (its frontier). Neither name is in the game yet.
 
 ## 4. Waiting on Kyle's call
-- **Day and night in the open world** (Kyle to a friend, 30 Dec 2026: "I could likely implement a day/night in open world. But it won't be to the same level as the self build town"). The town's clock and its tint (`world/town/night.py`) and the light round every lantern (`world/zone_effects.py`) are both there to build on.
 - **Azshara's quest count** sits at 81; the plan floated a few Silvermoon and Undercity chains to reach about 90.
 - **Pack Mule** is +12 backpack spaces, not a fifth bag slot.
 - **Primalist talents**: 18 talents point at abilities from another tree. Kyle: "hold off on for now."

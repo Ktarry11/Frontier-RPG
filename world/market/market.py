@@ -388,7 +388,7 @@ _POOL_OF = {}
 # ================================================================== the market
 class Market:
     def __init__(self, seed=None):
-        self.clock = 0.0
+        self.clock = 8.0                    # a new game opens in the morning (world/daylight.py), not at midnight
         self.play_seconds = 0.0
         self.next_id = 1
         self.books = {m: {} for m in MARKETS}

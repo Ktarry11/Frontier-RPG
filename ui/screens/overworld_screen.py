@@ -3162,6 +3162,9 @@ class OverworldScreen(BaseScreen):
         # draw_text already takes center=True, which measures the surface.
         # Centred on the MAP, not the screen (it sat 220px right of the map's middle), on a soft dark band inside
         # the map's top edge rather than over its frame (Kyle, 27 Nov 2026, UI pass).
+        from ui.sky_light import clock_chip
+        if not getattr(zone, "is_player_town", False):
+            clock_chip(self.renderer, screen, zone.name, VIEWPORT_X + 8, VIEWPORT_Y + 40)
         _banner = zone_levels.banner(zone.name)
         # on a heroic or a mythic run the place is level 60 whatever its own level is, so it says which run you're on (24 Dec 2026)
         from world import heroic as _heroic_now, mythic as _mythic_now

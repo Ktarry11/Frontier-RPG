@@ -401,6 +401,14 @@ class CombatScreen(BaseScreen):
     #: how long one painting takes to turn into the next, in milliseconds
     SCENE_FADE = 1400
 
+    def _draw_backdrop(self, screen):
+        """Behind everybody: the painting, and whatever's coming down out of the sky there (world/daylight.py), except where a boss has a painting of its own."""
+        screen.blit(self._backdrop(), (0, 0))
+        zm = getattr(self.state_manager, "zone_manager", None)
+        if zm is not None and zm.current_zone and not getattr(self.combat_engine, "backdrop", None):
+            from ui.sky_light import falling
+            falling(screen, zm.current_zone.name, pygame.Rect(0, 0, SCREEN_WIDTH, SCREEN_HEIGHT))
+
     def _backdrop(self):
         """What to draw behind the fight this frame: wherever it is, or what the boss has turned it into (RaidBoss.SCENES), fading from the one to the other."""
         want = getattr(self.combat_engine, "backdrop", None)
@@ -447,6 +455,8 @@ class CombatScreen(BaseScreen):
             self.combat_background = get_background_for_zone(
                 zone_name, is_cave=is_cave, size=(SCREEN_WIDTH, SCREEN_HEIGHT),
                 subzone_name=None if place == zone_name else place)
+            from ui.sky_light import dress
+            self.combat_background = dress(self.combat_background, zone_name)          # the hour, and the weather
             # Same slug normalization every other NPC/quest lookup uses
             # (VendorManager._zone_key, race_registry.get_zone_default_race)
             # - current_zone.name is already the RIGHT specific location
@@ -2879,7 +2889,7 @@ class CombatScreen(BaseScreen):
         # upstream) if no background resolved - a missing/corrupt art file
         # degrades quietly rather than crashing combat.
         if self.combat_background:
-            screen.blit(self._backdrop(), (0, 0))
+            self._draw_backdrop(screen)
 
         # ===== TOP: ENEMY STRIP (horizontal, centered - FF Mythic Quest style) =====
         # Enemies sit side by side across the top of the screen instead of
@@ -3541,7 +3551,7 @@ class CombatScreen(BaseScreen):
         """Render the targeting UI: highlight valid targets, store rects for hit-testing."""
         # over the battlefield, dimmed, in the same navy and gold as everything else. (It was a black page: 26 Dec 2026.)
         if self.combat_background:
-            screen.blit(self._backdrop(), (0, 0))
+            self._draw_backdrop(screen)
         dim = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.SRCALPHA)
         dim.fill((6, 9, 22, 150))
         screen.blit(dim, (0, 0))

@@ -214,6 +214,7 @@ class TilemapRenderer:
         """
         if not indicator:
             return
+        self.__dict__.setdefault("_marked", []).append((indicator, sprite_x, sprite_top_y))
         is_gold = indicator.startswith("gold")
         glyph = "!" if indicator.endswith("exclaim") else "?"
         # "green_exclaim" = flight master (see OverworldScreen / travel_manager); gold/grey are quest markers.
@@ -1177,6 +1178,7 @@ class TilemapRenderer:
         # "landmark" collision tile's flat-color fallback underneath it.
         # See Tilemap.add_landmark's docstring for why these aren't routed
         # through the normal per-tile texture pipeline.
+        self._marked = []
         from world.cutscenes import get_cutscenes
         _cs = get_cutscenes()
         if getattr(tilemap, "sky", None):
@@ -1264,9 +1266,10 @@ class TilemapRenderer:
         # and a few zones of the wider world with their own, like Winterspring's snow
         from world.town import weather as _weather
         _is_town = getattr(tilemap, "is_player_town", False)
+        from world import daylight as _day
         _wx = _weather.for_zone(getattr(tilemap, "name", None), _is_town)
         if _wx:
-            self._draw_town_weather(screen, camera, viewport_rect, _dark, _wx[0], _wx[1], _is_town)
+            self._draw_town_weather(screen, camera, viewport_rect, _dark if _is_town else _day.dark(tilemap.name), _wx[0], _wx[1], _is_town)
 
         # WAY-OUT MARKERS, ON TOP OF THE ART. A portal or boat tile is drawn as a purple square in
         # the per-tile pass above - and then the landmark pass just above this draws the
@@ -1715,6 +1718,19 @@ class TilemapRenderer:
         self._draw_pathfinder_light(screen, camera, viewport_rect, tilemap, player_pos, player)
         # ENVIRONMENT EFFECTS (docs/archive/environment_effects_art_prompts.md): shade first (multiplied), then the scrolling
         # weather and fog layers and the drifting particles, then light over everything
+        # DAY, NIGHT AND WEATHER (world/daylight.py): the hour's color over everything, and the lamps and the windows that come up out of it
+        from world import daylight as _daylight
+        _out = _daylight.outdoors(getattr(tilemap, "name", None)) and not getattr(tilemap, "is_player_town", False)
+        _night = _daylight.dark(tilemap.name) if _out else 0.0
+        _spell, _much = _daylight.weather(tilemap.name) if _out else (None, 0.0)
+        if _out and any(w["layer"].startswith("wx_") and w["layer"] not in ("wx_sea_spray", "wx_leaf_drift") for w in getattr(tilemap, "weather", None) or ()) and _spell not in ("snow", "blizzard"):
+            _spell = None                                       # it's got a weather of its own
+        if _night > 0:
+            self._draw_night(screen, camera, viewport_rect, tilemap, player_draw_pos or player_pos, _night)
+        if _spell and _much > 0:
+            _c = int(255 * (1.0 - _daylight.KINDS[_spell].get("dim", 0.0) * _much))
+            screen.fill((_c, _c, min(255, _c + 8)), viewport_rect, special_flags=pygame.BLEND_RGB_MULT)
+            self._draw_shade(screen, camera, viewport_rect, dict(zip(("layer", "strength"), (_daylight.KINDS[_spell]["shade"][0], _daylight.KINDS[_spell]["shade"][1] * _much))))
         # THE VIOLET CAST of the deep Unmapped (world/unmapped/weird.py): multiplied over the world, under the effects
         _tint = getattr(tilemap, "tint", None)
         if _tint:
@@ -1723,19 +1739,32 @@ class TilemapRenderer:
         for _s in (_shade if isinstance(_shade, list) else [_shade] if _shade else ()):
             self._draw_shade(screen, camera, viewport_rect, _s)
         for _layer in getattr(tilemap, "weather", None) or ():
+            if _layer["layer"] == "sky_heat_shimmer" and (_night > 0 or _spell):
+                continue                                        # nothing shimmers in the dark or the wet
             self._draw_weather(screen, camera, viewport_rect, _layer)
-        if getattr(tilemap, "glows", None):
-            self._draw_glows(screen, camera, viewport_rect, tilemap)
+        if _spell and _much > 0:
+            for _layer in _daylight.KINDS[_spell].get("layers", ()):
+                self._draw_weather(screen, camera, viewport_rect, dict(_layer, strength=round(_layer["strength"] * _much * (1.0 - .35 * _night), 2)))
+        if getattr(tilemap, "glows", None) or _night > 0:
+            self._draw_glows(screen, camera, viewport_rect, tilemap, _night)
         if getattr(tilemap, "particles", None):
             self._draw_particles(screen, viewport_rect, tilemap)
         if getattr(tilemap, "life", None):
             self._draw_life(screen, viewport_rect, tilemap)
         if getattr(tilemap, "events", None):
             self._draw_events(screen, viewport_rect, tilemap)
+        if _spell and _daylight.KINDS[_spell].get("flash") and _much > .6:
+            self._draw_events(screen, viewport_rect, self.LIGHTNING)
         if _sky:
             self._draw_sun(screen, viewport_rect, _sky)
         elif getattr(tilemap, "light", None):
-            self._draw_light(screen, viewport_rect, tilemap.light)
+            _k = 1.0 if not _out else (.75 + .5 * _night if "moon" in tilemap.light.get("layer", "") else 1.0 - _night) * (1.0 - .8 * _much if _spell else 1.0)
+            if _k > .05:
+                self._draw_light(screen, viewport_rect, tilemap.light if _k == 1.0 else dict(tilemap.light, strength=tilemap.light.get("strength", .35) * _k))
+        if _out and not _spell:
+            _low = _daylight.low_sun()
+            if _low:
+                self._draw_light(screen, viewport_rect, {"layer": _low[0], "strength": .30 * _low[1], "breathe": 0.0})
         if getattr(tilemap, "overhead", None):
             self._draw_overhead(screen, viewport_rect, tilemap)
 
@@ -2270,12 +2299,83 @@ class TilemapRenderer:
         except Exception:
             return fallback
 
-    def _draw_glows(self, screen, camera, viewport_rect, tilemap):
+    class LIGHTNING:
+        """A thunderstorm's own flashes, for _draw_events."""
+        name = "a thunderstorm"
+        events = [{"layer": "sky_lightning_flash", "every": (12, 30), "dur": .7, "strength": .2, "flash": True}, {"layer": "sky_lightning_a", "every": (30, 70), "dur": .6, "strength": .5, "flash": True},
+                  {"layer": "sky_lightning_b", "every": (40, 90), "dur": .6, "strength": .5, "flash": True}]
+
+    def _lit_windows(self, art, lit, w, h, mul, dark):
+        """What a building adds to the night, or None. With lit art it's whatever's brighter in that than in the dark one: the windows, the lamps and what
+        they fall on. Without, it's the panes that were painted yellow to begin with, and a little of them spilling out."""
+        day = get_landmark_sprite(art, w, h)
+        if day is None:
+            return None
+        glow = pygame.Surface((w, h))
+        k = int(255 * dark)
+        if lit:
+            glow.blit(get_landmark_sprite(lit, w, h), (0, 0))
+            under = pygame.Surface((w, h))
+            under.blit(day, (0, 0))
+            under.fill(tuple(min(255, c + 45) for c in mul), special_flags=pygame.BLEND_MULT)
+            glow.blit(under, (0, 0), special_flags=pygame.BLEND_SUB)
+            glow.fill((k, int(k * .92), int(k * .72)), special_flags=pygame.BLEND_MULT)
+            return glow
+        import numpy as np
+        glow.blit(day, (0, 0))
+        px = pygame.surfarray.array3d(glow).astype(np.float32)
+        r, g, b = px[..., 0], px[..., 1], px[..., 2]
+        pane = np.clip((r - 205) / 30, 0, 1) * np.clip((g - 125) / 30, 0, 1) * np.clip((r - b - 90) / 40, 0, 1)
+        if not .002 < pane.mean() < .10:                    # none, or it's a yellow building
+            return None
+        pygame.surfarray.blit_array(glow, (px * pane[..., None] * dark * .8).astype(np.uint8))
+        small = pygame.transform.smoothscale(glow, (max(1, w // 14), max(1, h // 14)))
+        halo = pygame.transform.smoothscale(small, (w, h))
+        glow.blit(halo, (0, 0), special_flags=pygame.BLEND_ADD)
+        return glow
+
+    def _draw_night(self, screen, camera, viewport_rect, tilemap, hero, dark):
+        """The open world after dark (world/daylight.py): everything goes night blue, then the lit windows of whatever's been painted with some
+        (assets/buildings/*_night.png) come up over it, and a little light goes round with you."""
+        from world import daylight
+        from world.town.night import night_art
+        mul = daylight.multiply(dark)
+        screen.fill(mul, viewport_rect, special_flags=pygame.BLEND_RGB_MULT)
+        clip = screen.get_clip()
+        screen.set_clip(viewport_rect)
+        cache = self.__dict__.setdefault("_windows", {})
+        for lm in getattr(tilemap, "landmarks", ()):
+            art = lm.get("sprite_key", "")
+            if lm.get("rotation") or not art.startswith("assets/buildings/") or lm["width_tiles"] < 3:
+                continue
+            sx, sy = camera.world_to_screen(lm["anchor_x"], lm["anchor_y"], self.tile_size)
+            w, h = int(lm["width_tiles"] * self.tile_size), int(lm["height_tiles"] * self.tile_size)
+            at = pygame.Rect(viewport_rect.x + sx, viewport_rect.y + sy, w, h)
+            if not at.colliderect(viewport_rect):
+                continue
+            key = (art, w, h, dark)
+            if key not in cache:
+                if len(cache) > 200:
+                    cache.clear()
+                cache[key] = self._lit_windows(art, night_art(art), w, h, mul, dark)
+            glow = cache[key]
+            if glow is None:
+                continue
+            screen.blit(glow, at.topleft, special_flags=pygame.BLEND_ADD)
+        for mark in list(self.__dict__.get("_marked", ())):          # who's got work for you is as plain at midnight as at noon
+            self._draw_quest_indicator(screen, *mark)
+        if hero:
+            sx, sy = camera.world_to_screen(hero[0] + .5, hero[1] + .5, self.tile_size)
+            r = int(self.tile_size * 4.5)
+            screen.blit(self._glow_surface((150, 116, 70), r, round(.34 * dark, 1)), (viewport_rect.x + sx - r, viewport_rect.y + sy - r), special_flags=pygame.BLEND_ADD)
+        screen.set_clip(clip)
+
+    def _draw_glows(self, screen, camera, viewport_rect, tilemap, dark=0.0):
         spots = getattr(tilemap, "_glow_spots", None)
         if spots is None:
             spots = []
             for lm in getattr(tilemap, "landmarks", []):
-                spec = self._glow_spec(lm.get("sprite_key", ""), tilemap.glows.get("kinds", ()))
+                spec = self._glow_spec(lm.get("sprite_key", ""), (getattr(tilemap, "glows", None) or {}).get("kinds", ()))
                 if spec:
                     colour, radius, height = spec
                     gx, gy = self._glow_centre(lm, height)
@@ -2283,7 +2383,7 @@ class TilemapRenderer:
             tilemap._glow_spots = spots
         if not spots:
             return
-        k = float(tilemap.glows.get("strength", 0.8))
+        k = float((getattr(tilemap, "glows", None) or {}).get("strength", 0.8 if dark else 0.0)) + round(.35 * dark, 1)
         clip = screen.get_clip()
         screen.set_clip(viewport_rect)
         for gx, gy, colour, radius in spots:
