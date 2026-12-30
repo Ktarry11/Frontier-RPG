@@ -2,6 +2,7 @@
 """Kyle's three sheets of T2 bosses (28 Dec 2026), cut off their magenta and put where they go.
 
     PYTHONPATH=. python3 tools/slice_t2_boss_art.py KB1.png KB2.png KB3.png
+    PYTHONPATH=. python3 tools/slice_t2_boss_art.py --two KC1.png KC2.png KC3.png        the second round, 29 Dec 2026
 
 KB1 is the twelve kings and KB2 the four enormous ones: they're waiting for their raid. KB3's first two rows are Kongsfall's (tools/kongsfall_art.py had other pictures standing in under
 the same names) and its last row is for Himmelhval's raid. A crown or a gauntlet that floats by itself goes with whoever's cell its middle is in.
@@ -20,6 +21,15 @@ SHEETS = [((4, 3), 340, [f"th_boss_king_{k}" for k in KINGS]),
           ((6, 3), 300, ["th_boss_usher", "th_boss_nextinline", "th_boss_regent", "th_boss_stardragon", "th_boss_coats", "th_boss_petitions",
                          "th_hollow_sentry", "th_court_herald", "th_boss_hollowshell", "th_boss_noctiluca", "th_moon_hound", "th_rare_glassqueen",
                          "th_boss_lamprey_queen", "th_boss_link_colossus", "th_boss_red_flood", "th_boss_pearl_warden", "th_boss_iron_clamp", "th_boss_hook_flock"])]
+#: the second round: everybody else in tier 2
+SECOND = [((4, 3), 340, ["th_boss_hrafnir", "th_boss_ulfgrim", "t2_boss_young_king", "t2_boss_champion_harpoon", "t2_boss_champion_flail", "t2_boss_champion_storm", "t2_boss_high_king", "t2_boss_last_giant",
+                         "t2_boss_dark_lantern", "t2_boss_night_lord", "t2_boss_siren", "t2_boss_warlord"]),
+          ((4, 3), 360, ["t2_boss_masked_auctioneer", "t2_boss_moonlit_blade", "t2_boss_moonlit_blade_final", "t2_boss_hive_queen", "t2_boss_thunderbird", "t2_boss_comet_drake", "t2_boss_lava_brother", "t2_boss_ash_brother",
+                         "t2_boss_war_elephant", "t2_boss_shellbreaker", "t2_boss_lurker", "t2_boss_deep_king"]),
+          ((2, 2), 560, ["t2_boss_walking_mountain", "t2_boss_kraken", "t2_boss_house_eater", "t2_boss_himmelhval_raging"])]
+#: what the sheet's magenta has bled into a pale or a fiery edge, and the color that it ought to be
+BLED = {"t2_boss_thunderbird": (1.0, .97, .88), "t2_boss_masked_auctioneer": (1.12, .98, .74), "t2_boss_young_king": (1.35, .92, .45), "t2_boss_ash_brother": (1.35, .80, .50), "t2_boss_hive_queen": (1.08, 1.0, .84), "t2_boss_champion_flail": (1, 1, 1),
+        "th_boss_hrafnir": (1, 1, 1), "th_boss_ulfgrim": (1.1, .95, .85), "t2_boss_lava_brother": (1.35, .72, .40), "t2_boss_kraken": (1.25, .82, .80)}
 SMALL = {"th_hollow_sentry": 230, "th_court_herald": 230, "th_moon_hound": 200}
 
 
@@ -66,6 +76,13 @@ def cut(path, grid, side, names):
         box = (slice(ys.min(), ys.max() + 1), slice(xs.min(), xs.max() + 1))
         rgba = np.dstack([c[box], mine[box] * 255]).round().astype(np.uint8)
         rgba[rgba[..., 3] == 0] = 0
+        if name in BLED:
+            v = rgba[..., :3].astype(float)
+            r, g, b = v[..., 0], v[..., 1], v[..., 2]
+            pink = np.clip((np.minimum(r, b) - g - 14) / 40, 0, 1) * (r > b * .92)
+            pink = pink[..., None]
+            v = v * (1 - pink) + (v.mean(axis=2, keepdims=True) * np.array(BLED[name])) * pink
+            rgba[..., :3] = v.clip(0, 255)
         im = Image.fromarray(rgba, "RGBA")
         k = SMALL.get(name, side) / max(im.size)
         if k < 1:
@@ -75,5 +92,6 @@ def cut(path, grid, side, names):
 
 
 if __name__ == "__main__":
-    for path, sheet in zip(sys.argv[1:4], SHEETS):
+    two = "--two" in sys.argv
+    for path, sheet in zip([a for a in sys.argv[1:] if a != "--two"], SECOND if two else SHEETS):
         cut(path, *sheet)

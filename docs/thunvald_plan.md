@@ -9,7 +9,7 @@
 15 to 20 zones, a capital, about 30 dungeons, and the T2 raids: two medium, one small, a few one-offs and a large one (Kyle, 28 Dec). Every zone is level 60.
 
 **The raids, agreed with Kyle on 29 Dec:** 42 bosses. Himmelhval 8 (medium), the Unwound Hours 8 (medium), the underwater one 4 (small, at the bottom of the Eastern Sea), the dead kings' court 13 (large: the twelve kings and the Oath), and 9 one-offs (Kyle: "Go for 9 bosses if you can"). The designs are in the Project's private notes.
-Trash gets real mechanics, by Kyle's word the same day ("We know raid trash also gets mechanics"): 15 to 20 kinds in a medium raid, about 8 in the small one and about 25 in the large one, a set to each wing. The court and nearly all of Himmelhval are drawn (`tools/slice_t2_boss_art.py`); about 18 bosses aren't.
+Trash gets real mechanics, by Kyle's word the same day ("We know raid trash also gets mechanics"): 15 to 20 kinds in a medium raid, about 8 in the small one and about 25 in the large one, a set to each wing. The court and nearly all of Himmelhval are drawn (`tools/slice_t2_boss_art.py`); the rest came on 29 Dec, so every T2 boss has a picture.
 
 ## It's an expansion
 Kyle, 28 Dec 2026: "The T2 should be a "DLC" style". So it arrives as one thing, all at once, and it's finished when it does: nothing of it shows until then (the lock, below).
@@ -133,7 +133,7 @@ Kept up to date in the same commit as the work. "Built" means that its checks pa
 | A cutscene for each door (Kyle: "I want cutscenes for each") | Built (27 Dec), with Kyle's twelve paintings, and a keepsake for each that plays it again | `docs/thunvald_cutscene_prompts.md` |
 | Callboards: one in every town, 255 notices, eighteen heroic dailies | Built (28 Dec) | `tools/callboard_zones_n.py` to `_r.py` |
 | Mythic wings for the eighteen dungeons | **Done, 28 Dec.** Eighteen maps, 36 bosses, a new trick for each of the 108 ordinary bosses, 162 drops and trinkets, 36 Storied pieces. They start at +6 (item level 86) on the one key ladder (`docs/mythic_design.md`), and they're locked with the rest | `tools/handbuilt_mythic_wings_24.py` to `_28.py` |
-| Himmelhval, the first T2 raid | Built (29 Dec): 8 bosses, 4 maps, 18 kinds of trash, 158 pieces of loot. Two of its bosses are waiting on pictures | `docs/himmelhval_raid.md` |
+| Himmelhval, the first T2 raid | Built (29 Dec): 8 bosses, 4 maps, 18 kinds of trash, 158 pieces of loot. All of its bosses are drawn | `docs/himmelhval_raid.md` |
 | The painted map of Thunvald, and the other raids | Not started | |
 
 ## What a zone has before it's called done

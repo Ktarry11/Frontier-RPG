@@ -34,8 +34,8 @@ On Unbound the Heart doesn't stop when it should (`combat/encounters/raid_tiers.
 ## Where everything is
 - Fights: `combat/encounters/himmelhval.py`. Creatures, kits and the raid's own entry: `tools/build_himmelhval.py`. Maps: `tools/handbuilt_himmelhval.py` (bake: `tools/cave_kit.py bake tools.handbuilt_himmelhval`).
 - Loot: `tools/build_himmelhval_loot.py`, 158 pieces. The Heart's are 89. It has a mount, a key and a material (Splinter of the Iron Bands, for crafting 325 to 350).
-- Pictures: `tools/himmelhval_art.py`. Hrafnir and Ulfgrim are stand-ins until Kyle's art of them comes: save it as `th_boss_hrafnir` and `th_boss_ulfgrim`, and run the art tool and `tools/build_himmelhval.py` again.
+- Pictures: `tools/himmelhval_art.py`. All eight bosses are Kyle's own (`tools/slice_t2_boss_art.py`).
 - Numbers: `tools/fit_raids.py --raid himmelhval`, against a party in Unbound's 84s and Thunvald's heroics with 66 points in the stars, and then `tools/fit_raid_tiers.py --raid himmelhval` for the harder three.
 
 ## Still to come
-T2 class sets and their tokens, and Kyle's pictures of Hrafnir and Ulfgrim.
+T2 class sets and their tokens.
