@@ -35,5 +35,4 @@ On Unbound she doesn't stop when she should (`combat/encounters/raid_tiers.LAST`
 - Pictures: `tools/three_nights_art.py`. All eight bosses are Kyle's own (`tools/slice_t2_boss_art.py`).
 - Numbers: `tools/fit_raids.py --raid three_nights`, and then `tools/fit_raid_tiers.py --raid three_nights` for the harder three.
 
-## Still to come
-T2 class sets and their tokens.
+The T2 class sets' shoulders come off Himmelhval, the Broken Chain (`docs/t2_class_sets.md`).

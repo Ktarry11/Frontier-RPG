@@ -91,10 +91,10 @@ Himmelhval's raid can be run again and again, like any other. How it ends is onl
 | Raid | Size | Where |
 |---|---|---|
 | **Himmelhval**, the beast | Medium, 8 bosses. **Built, 29 Dec** (`docs/himmelhval_raid.md`) | Off Hjarteslag, by the seal in the Red Cut |
-| One in another time | Medium, and the Unwound Hours get bigger round it (Kyle, 28 Dec: "that extra unwound is good", "Let's expand it out") | The Unwound Hours |
-| One under the sea | Small | The bottom of the Eastern Sea, below the Trench Mouth |
-| Nine one-offs | One boss each | On the island (places not picked yet) |
-| **The dead kings' court** | Large | Kongsfall |
+| **The Three Nights** | Medium, 8 bosses. **Built, 29 Dec** (`docs/three_nights_raid.md`), and the Unwound Hours get bigger round it (Kyle, 28 Dec: "that extra unwound is good", "Let's expand it out") | The Unwound Hours |
+| **Longfall** | Small, 4 bosses. **Built, 29 Dec** (`docs/longfall_raid.md`) | The bottom of the Eastern Sea, below the Trench Mouth |
+| **The Nine of Thunvald** | One boss each. **Built, 29 Dec** (`docs/t2_hunts.md`) | Out in the open, in nine of the countries |
+| **The Eighteen Thrones** | Large, 13 bosses. **Built, 29 Dec** (`docs/eighteen_thrones_raid.md`) | Kongsfall |
 
 ## Where it's at
 Kept up to date in the same commit as the work. "Built" means that its checks pass on the branch.
@@ -125,7 +125,7 @@ Kept up to date in the same commit as the work. "Built" means that its checks pa
 | New shapes for the dungeons and caves from Regndal on, and a second floor for all eighteen dungeons | Built (28 Dec; the seven older ones on 29 Dec: Under the Shelf, Inside His Head, the Rafters, the Ride, the Wheel's Back, the House of Kings, the King's End) | `tools/deep_layouts.py` |
 | Sotviken, with the Long Store, Down the Runs and the Lamp Cellar | Built (28 Dec): 35 quests, its callboard, and its mythic wing, the Tin Room | `docs/sotviken_brief.md` |
 | Hjarteslag, with the Drumhold, Behind the Gills and the First Hook | Built (28 Dec): 35 quests, its callboard, and its mythic wing, the Pipe Loft | `docs/hjarteslag_brief.md` |
-| Kongsfall, with the Long Audience, Under the Gold and the Cave With No Rock in It | Built (28 Dec): 35 quests, its callboard, and its mythic wing, Number Three. The raid isn't | `docs/kongsfall_brief.md` |
+| Kongsfall, with the Long Audience, Under the Gold and the Cave With No Rock in It | Built (28 Dec): 35 quests, its callboard, and its mythic wing, Number Three | `docs/kongsfall_brief.md` |
 | How hard the dungeons are | Built (28 Dec). They're fitted to the gear that you'd be wearing there, normal and heroic, and a boss's mechanics grow with it, so somebody who ignores them loses about four in ten on normal and half on heroic. | `tools/fit_expansion.py`, "expansion" in `data/balance/monster_difficulty.json` |
 | How hard the open country is | Built (29 Dec). On your own, in the gear that you'd be wearing there, one creature's easy, two are a fight, three beat you about one time in five, and a rare beats you about one time in ten. The 30 scripted quest fights are built for a group: five have to work for it, three win nine in ten, two win one in three | `tools/fit_expansion_open.py`, "zones" in `data/balance/monster_difficulty.json`; `tune` in `data/quests/quest_fights.json` |
 | About 35 quests in all eighteen countries and the capital, a king's stone in every country, and rewards worth the trip | Built (29 Dec): 634 quests | `tools/expansion_rewards.py`, and below |
@@ -134,7 +134,10 @@ Kept up to date in the same commit as the work. "Built" means that its checks pa
 | Callboards: one in every town, 255 notices, eighteen heroic dailies | Built (28 Dec) | `tools/callboard_zones_n.py` to `_r.py` |
 | Mythic wings for the eighteen dungeons | **Done, 28 Dec.** Eighteen maps, 36 bosses, a new trick for each of the 108 ordinary bosses, 162 drops and trinkets, 36 Storied pieces. They start at +6 (item level 86) on the one key ladder (`docs/mythic_design.md`), and they're locked with the rest | `tools/handbuilt_mythic_wings_24.py` to `_28.py` |
 | Himmelhval, the first T2 raid | Built (29 Dec): 8 bosses, 4 maps, 18 kinds of trash, 158 pieces of loot. All of its bosses are drawn | `docs/himmelhval_raid.md` |
-| The painted map of Thunvald, and the other raids | Not started | |
+| The Three Nights, Longfall, the Eighteen Thrones, and the nine out in the open | Built (29 Dec): 34 more bosses, 10 maps, and 495 pieces of loot. Every fight's painting changes with its phases | the table above |
+| The T2 class sets, and four more ranks for the class weapons | Built (29 Dec): 32 sets, 85 versions, 510 pieces | `docs/t2_class_sets.md` |
+| Crafting from 325 to 350 | Built (29 Dec): four new materials, a new rank and 55 recipes | `docs/thunvald_crafting.md` |
+| The painted map of Thunvald | Not started | |
 
 ## What a zone has before it's called done
 A brief, a map (240 wide or more), a town, about 35 quests with one chain that leaves the zone, three rares, at least one dungeon with four to six bosses and a heroic-only one, a cave, gathering, Storied pieces and backgrounds. For step 4, its mythic wings and callboards go in with it.
@@ -144,11 +147,10 @@ A brief, a map (240 wide or more), a town, about 35 quests with one chain that l
 **The king's stones are all in** (29 Dec): every country but the capital has one, with its king's name and what he swore, and the last quest about him says what you'd want to tell him when you get to Kongsfall. Stenhald has the eighteen pegs where their swords hung.
 **When new zones are in, run `bash tools/finish_zones.sh`, and don't push until it says ALL CLEAN.**
 
-## Crafting, 325 to 350 (after the maps and raids are drawn and done)
-Kyle, 28 Dec 2026: "with T2 after everything is drawn and done we need to expand crafting from 325 to 350 for T2. So new gatherables, crafting, every profession. Raid crafting etc".
-New ore, herbs, leather, cloth, fish and gems on the island; recipes up to 350 for every profession; the T2 raids' own materials and patterns; and the crafted epics' next steps up.
+## Crafting, 325 to 350
+Built on 29 Dec (`docs/thunvald_crafting.md`). Kyle kept it small: "Not every country. Too much. Treat it like a few new materials max."
 
 ## Not decided (ask Kyle)
-- Which one-offs there are, and where.
+- The banner's words, and the day it opens.
 
 Decided on 28 Dec: the beast's name, what can happen to it, and the large raid. What happens is in the Project's private notes.

@@ -8,6 +8,15 @@ seems broken again, the guard named beside it is the first place to look.
 Secrets stay counts and names only here too.
 
 
+## 29 Dec 2026 (the rest of T2, and it's all shut with Thunvald)
+
+- **The Three Nights** (8 bosses), **Longfall** (4), **the Eighteen Thrones** (13) and **the Nine of Thunvald**: `docs/three_nights_raid.md`, `docs/longfall_raid.md`, `docs/eighteen_thrones_raid.md`, `docs/t2_hunts.md`. With Himmelhval that's the 42 bosses that Kyle agreed. Checked by `tools/qa_raid.py`, `qa_raid_tiers.py`, `qa_raid_loot.py` and `qa_t2_hunts.py`.
+- **A fight's painting changes with its phases**, in every T2 raid (`tools/raid_scenes.py`).
+- **The T2 class sets**, one for every class and a version for every spec (`docs/t2_class_sets.md`, `tools/qa_t2_sets.py`), and four more ranks for the class weapons.
+- **Crafting goes to 350** (`docs/thunvald_crafting.md`, `tools/qa_thunvald_crafting.py`; `tools/qa_craft_walk.py` walks it).
+- **Sixteen countries were asking for an herb that doesn't exist**, so those spots were empty. The new herb's there now, and the check looks at every zone's list.
+- **A material's tooltip could name a country that hasn't opened** ("Gathered in ..."). It leaves them out (`world/material_sources.py`).
+
 ## 29 Dec 2026 (the first T2 raid)
 
 - **Himmelhval is built,** and it's shut with the rest of Thunvald (`docs/himmelhval_raid.md`). Eight bosses in three phases or so each, and no two ask for the same thing; four maps; eighteen kinds of trash, and each one does a small version of what its map's boss does. 158 pieces of loot at item level 86 (89 off the last), a mount, a key and two quests. All four difficulties are fitted, against a party in what they'd really have on.

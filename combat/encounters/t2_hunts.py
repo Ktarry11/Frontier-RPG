@@ -363,7 +363,7 @@ class Amberis(Hunt):
     MECHS = [M("blow", "Length of the Sting", every=4, first=2, at="tank", turns=2, power=1.1, school="nature", answer="defensive cooldown"), M("stack", "Venom, Honeyed", every=4, first=3, at="tank", cap=4, power=0.035, school="nature", dispel="poison")]
     EGG, HATCH, DRONE, STUCK, DRIP, POLLEN, RAGE = 0.018, 3, 0.02, 0.022, 0.06, 0.07, 8
     NORMAL = {"egg": EGG, "hatch": HATCH, "drone": DRONE, "stuck": STUCK, "drip": DRIP, "pollen": POLLEN, "rage": RAGE}
-    ATLAS = (("Knocking From Inside", "Every 6 turns she lays 3 Nest Eggs with {hp:egg} health each. Any that are left after {v:hatch} turns hatch into Drone of Amberiss, with {hp:drone} health each."),
+    ATLAS = (("Knocking From Inside", "Every 6 turns she lays 3 Nest Eggs with {hp:egg} health each. Any that are left after {v:hatch} turns hatch into Drones of Amberis, with {hp:drone} health each."),
              ("Stuck Fast in Honey", "Every 7 turns 1 person's stuck. They can't act, and they take {dmg:drip} Nature damage a turn, until the party's done {hp:stuck} damage to her or 3 turns have gone."),
              ("Covered in Pollen", "1 person's always got the pollen on, and every drone goes for them for {dmg:pollen} damage a turn. It moves on to somebody else every 4 turns."),
              ("Royal Rage", "Below 30% health she deals {v:rage}% more damage for every drone that's alive, and she lays every 4 turns."))

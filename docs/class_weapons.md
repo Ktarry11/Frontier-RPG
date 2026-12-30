@@ -6,7 +6,7 @@ Kyle, 29 Dec 2026: "Quests that give class specific gear or changing weapons", "
 - **Start:** at 60, the last boss of a heroic (1 in 5) or any raid boss (1 in 3) may leave an unfinished thing for your class, or for a recruit who's with you. It's never more than 6 such kills away.
 - **The chain:** six to eight party quests: open world on several continents, a scripted party fight at the end, a heroic's boss, and a raid boss. The last fight has a rule about what the class is for (combat/encounters/trials.py), and everybody helps with it.
 - **Forms:** one for every build of the class (world/builds.py is the list; tools/qa_builds.py fails if one's missing). Right-click the weapon to change it, any time out of combat. Each form keeps its own enchantment and gems.
-- **Ranks:** 78, then 81 / 84 / 87 for clearing a raid on Uncharted / Untamed / Unbound and 6 / 9 / 12 raid materials of any kind. T2 adds rows to RANKS.
+- **Ranks:** 78, then 81 / 84 / 87 for clearing a raid on Uncharted / Untamed / Unbound and 6 / 9 / 12 raid materials of any kind. T2's four ranks are 90 / 93 / 96 / 99, for clearing one of its raids on each difficulty, and 12 / 15 / 18 / 21 raid materials. They don't show until Thunvald's open.
 - **More than one:** a recruit's class opens its own chain, and once a weapon's been earned another can be forged for 8 raid materials.
 - Bound: never on the auction house.
 
