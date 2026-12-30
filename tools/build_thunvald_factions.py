@@ -21,6 +21,7 @@ import build_thunvald_crafting as TC  # noqa: E402
 from thunvald_factions_data import ROWS  # noqa: E402
 
 GATE = "Skarhavn"
+TC_JEWELS = "jewelcrafting"
 #: whose dungeons pay whom: a boss is 75, the way it is everywhere, and the raids' are 250
 DUNGEONS = {"seaward_bench": ("The Upturned Keel", "The Hollow Reeve"), "barley_bench": ("The Tithe Barn", "The Ninth Mill"), "elder_bench": ("The Night Hall", "The Long Barrow"), "small_table": ("The Long Feast",),
             "hazel_ring": ("The Losers' Hall", "Behind the Face"), "the_struck": ("The Jar House", "The Linkworks"), "the_catchers": ("The Rain-Wives' Hall", "The Sunk Muster", "Under the Dropped Stitch"),
@@ -155,6 +156,8 @@ def patterns(R):
         skill = 345 if top else 335
         r.update(inputs={m: max(1, round(k * SP.SHARE.get(slot, .8))) for m, k in base.items()}, skill_required=skill, skill_range=[skill, skill + 5, skill + 10, skill + 15], needs_zone=GATE)
         r.pop("_rare_ingredients_todo", None)
+        if trade == TC_JEWELS:
+            r["tool"] = "jewelers_kit"
         r["output"]["material_tier"] = "endgame"
         path.write_text(json.dumps(d, indent=1 if path.read_text(encoding="utf-8")[2:4] != "  " else 2, ensure_ascii=False) + "\n", encoding="utf-8")
         n += 1

@@ -415,7 +415,7 @@ def _cuts():
         for i, cid in enumerate(k for k, c in g["cut_gems"].items() if c["raw"] == raw):
             s = first + step * i
             r["recipes"]["jc_" + cid] = {"name": g["cut_gems"][cid]["name"], "inputs": {raw: 1}, "skill_required": s, "output": {"kind": "material", "material_id": cid}, "tool": "jewelers_kit",
-                                         "skill_range": [s, s + 5, s + 10, s + 15], "source": "trainer", "needs_zone": "Skarhavn"}
+                                         "skill_range": [s, s + 5, s + 10, s + 15], "source": "drop" if "jc_" + cid in MORE.FOUND else "trainer", "needs_zone": "Skarhavn"}
             n += 1
     _save("data/jewelcrafting/recipes.json", r)
     return n

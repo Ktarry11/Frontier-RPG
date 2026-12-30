@@ -231,6 +231,20 @@ class RaidBoss(Patterned):
         super().tick(actor)
         if self.short is not None and self.boss.is_alive() and self.short_done():
             self._end_short(True)
+        if self.short is not None and not self.boss.is_alive():
+            self._drop_short()
+
+    def _drop_short(self):
+        """The boss died in the middle of it (a bleed will do that), so nobody's going to end it: whatever it brought in goes with it, and anybody it was holding on to is let go. Before this, whoever was inside the Mourning
+        Mother's cloak had to finish off something with five times her health, by themselves (30 Dec 2026)."""
+        self.short = None
+        unwarn(self.engine, "raid_short")
+        self.clear_adds_of("short")
+        for c in self.engine.combatants:
+            if getattr(c, "_enc_place", None):
+                if c in self.engine.enemies and c is not self.boss:
+                    c.current_health = 0
+                self.put(c, None)
 
     def boss_turn(self):
         if self.short is not None:

@@ -32,7 +32,7 @@ sys.path.insert(0, str(ROOT))
 
 
 def main():
-    from entities.recipe_drops import eligible
+    from entities.recipe_drops import _thunvald, eligible
     from world.recipe_manager import _load_all_recipes, make_recipe_scroll
 
     recipes = _load_all_recipes()
@@ -56,7 +56,7 @@ def main():
     # level 70 is not a route while nothing is level 70.
     creatures = json.loads((ROOT / "data/creatures/creatures.json").read_text(encoding="utf-8"))["creatures"]
     top_level = max((max(c.get("level_range") or [1]) for c in creatures.values()), default=1)
-    droppable = set(eligible(top_level))
+    droppable = set(eligible(top_level)) | set(_thunvald())          # (Thunvald's own come off anything up there)
 
     fails, routes = [], {"trainer": 0, "vendor": 0, "drop": 0, "quest": 0, "heroic": 0, "find": 0}
     # a rare's, a boss's or a hidden cache's own pattern (world/recipe_finds.py), and the holder has to exist
