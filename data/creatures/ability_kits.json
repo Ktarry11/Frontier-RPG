@@ -285513,6 +285513,887 @@
         "mana_cost": 0,
         "school": "physical"
       }
+    ],
+    "et_vemund__the_marble_king": [
+      {
+        "name": "Marble Knuckles",
+        "kind": "damage",
+        "amount": 450,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Butt of the Long Spear",
+        "kind": "damage",
+        "amount": 255,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_footman_of_the_eighteen": [
+      {
+        "name": "White Glove, Closed",
+        "kind": "damage",
+        "amount": 325,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Shown the Door, Firmly",
+        "kind": "damage",
+        "amount": 215,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      }
+    ],
+    "et_marble_courtier": [
+      {
+        "name": "Fan Like a Slate",
+        "kind": "damage",
+        "amount": 320,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Looked Up and Down",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "attack_power": -60
+        }
+      }
+    ],
+    "et_tapestry_lion": [
+      {
+        "name": "Woolen Teeth",
+        "kind": "damage",
+        "amount": 330,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Pulled Thread",
+        "kind": "dot",
+        "amount": 9,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "et_lady_of_the_long_wait": [
+      {
+        "name": "Darning Needle",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Sewn to the Chair",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "haste": -20
+        }
+      }
+    ],
+    "et_halberdier_of_the_long_hall": [
+      {
+        "name": "Wrong End of the Halberd",
+        "kind": "damage",
+        "amount": 365,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Present Arms",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_sigvat__the_drowned_king": [
+      {
+        "name": "Fist Like a Wet Rope",
+        "kind": "damage",
+        "amount": 450,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Fluke of the Anchor",
+        "kind": "damage",
+        "amount": 255,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_sverker__the_weeping_king": [
+      {
+        "name": "Curved Sword, Dripping",
+        "kind": "damage",
+        "amount": 440,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Leans His Head on You",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_arnbjorn__the_mire_king": [
+      {
+        "name": "Stick With a Stone In",
+        "kind": "damage",
+        "amount": 440,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Mud to the Elbow",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_roald__the_harvest_king": [
+      {
+        "name": "Flail, Short End",
+        "kind": "damage",
+        "amount": 450,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Back of the Ladle",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_drowned_harbormaster": [
+      {
+        "name": "Wet Ledger",
+        "kind": "damage",
+        "amount": 325,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Mooring Fee",
+        "kind": "damage",
+        "amount": 22,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost"
+      }
+    ],
+    "et_rain_sodden_mourner": [
+      {
+        "name": "Handkerchief Full of Pebbles",
+        "kind": "damage",
+        "amount": 305,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "So Very Sorry",
+        "kind": "damage",
+        "amount": 30,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost"
+      }
+    ],
+    "et_bog_candle": [
+      {
+        "name": "Hot to the Touch",
+        "kind": "damage",
+        "amount": 30,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Come This Way",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "hit_rating": -40
+        }
+      }
+    ],
+    "et_mire_ox": [
+      {
+        "name": "Horn With a Primrose On",
+        "kind": "damage",
+        "amount": 370,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Leans on You, Slowly",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_straw_reaper": [
+      {
+        "name": "Pitchfork, All Three",
+        "kind": "damage",
+        "amount": 330,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Handful of Chaff",
+        "kind": "damage",
+        "amount": 210,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_eirvind_hartsblood": [
+      {
+        "name": "Bow Across the Chin",
+        "kind": "damage",
+        "amount": 440,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Two on the String",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_hrodgar_stormcrown": [
+      {
+        "name": "Empty Gauntlet",
+        "kind": "damage",
+        "amount": 450,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Shoulder With Nobody In",
+        "kind": "damage",
+        "amount": 255,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_thorkel__the_winter_king": [
+      {
+        "name": "Flat of the Winter Sword",
+        "kind": "damage",
+        "amount": 455,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Snow Off the Sleeve",
+        "kind": "damage",
+        "amount": 255,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_huntress_of_the_red_wood": [
+      {
+        "name": "Arrow You Never Heard",
+        "kind": "damage",
+        "amount": 320,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Knife for the Finishing",
+        "kind": "damage",
+        "amount": 220,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_stag_of_four_seasons": [
+      {
+        "name": "Blossom Side First",
+        "kind": "damage",
+        "amount": 325,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Then the Snow Side",
+        "kind": "damage",
+        "amount": 24,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost"
+      }
+    ],
+    "et_stormcrown_lancer": [
+      {
+        "name": "Blue Spur",
+        "kind": "damage",
+        "amount": 365,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Crackles When He Walks",
+        "kind": "damage",
+        "amount": 14,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      }
+    ],
+    "et_straggler_from_the_ring": [
+      {
+        "name": "Ice Spear, Used as a Stick",
+        "kind": "damage",
+        "amount": 330,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Stamps His Feet",
+        "kind": "damage",
+        "amount": 22,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost"
+      }
+    ],
+    "et_white_owl_of_the_watch": [
+      {
+        "name": "Never Heard Her Coming",
+        "kind": "damage",
+        "amount": 315,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "White Feather in the Ear",
+        "kind": "damage",
+        "amount": 210,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_haldan_emberhand": [
+      {
+        "name": "Small Hammer, for Now",
+        "kind": "damage",
+        "amount": 455,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Tongs Round the Wrist",
+        "kind": "damage",
+        "amount": 255,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_aurvald__light_of_lysby": [
+      {
+        "name": "Hot Brass",
+        "kind": "damage",
+        "amount": 440,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Swings the Whole String of Them",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_vardulf_chainbearer": [
+      {
+        "name": "Fist and a Yard of Chain",
+        "kind": "damage",
+        "amount": 460,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Head Down, and Pushes",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_emberhand_smith": [
+      {
+        "name": "Anvil, Lifted",
+        "kind": "damage",
+        "amount": 370,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Sparks in Your Beard",
+        "kind": "damage",
+        "amount": 14,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "fire",
+        "is_aoe": true
+      }
+    ],
+    "et_lamp_that_won_t_go_out": [
+      {
+        "name": "Spits Hot Oil",
+        "kind": "damage",
+        "amount": 28,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Spots Before Your Eyes",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "hit_rating": -40
+        }
+      }
+    ],
+    "et_wax_chamberlain": [
+      {
+        "name": "Candlestick in the Hall",
+        "kind": "damage",
+        "amount": 325,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Wax Down the Collar",
+        "kind": "dot",
+        "amount": 9,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 3
+      }
+    ],
+    "et_loose_length_of_chain": [
+      {
+        "name": "Swings Round Again",
+        "kind": "damage",
+        "amount": 325,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Clinks, and Then Hits You",
+        "kind": "damage",
+        "amount": 215,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_hauler_of_the_fourth_chain": [
+      {
+        "name": "Hard Hands",
+        "kind": "damage",
+        "amount": 335,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Heave, and Again",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "et_nobody_s_king": [
+      {
+        "name": "One of the Two Hands",
+        "kind": "damage",
+        "amount": 455,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "And the Left One",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_the_oath_of_eighteen": [
+      {
+        "name": "Bound to Hit You",
+        "kind": "damage",
+        "amount": 465,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Edge of a Hard Promise",
+        "kind": "damage",
+        "amount": 265,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_guard_in_a_coat_of_stars": [
+      {
+        "name": "Small Hard Star",
+        "kind": "damage",
+        "amount": 370,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Shield With the Moon On",
+        "kind": "damage",
+        "amount": 235,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_promise_with_nobody_in_it": [
+      {
+        "name": "Cross My Heart",
+        "kind": "damage",
+        "amount": 30,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Hope to Die",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_one_of_eighteen_voices": [
+      {
+        "name": "Loud in One Ear",
+        "kind": "damage",
+        "amount": 30,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Word That Won't Bend",
+        "kind": "damage",
+        "amount": 305,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_splinter_of_the_crown": [
+      {
+        "name": "Gold Edge",
+        "kind": "damage",
+        "amount": 330,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "The Other Edge",
+        "kind": "damage",
+        "amount": 215,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_weigher_of_oaths": [
+      {
+        "name": "Brass Weight, Dropped",
+        "kind": "damage",
+        "amount": 340,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Thumb on the Scales",
+        "kind": "damage",
+        "amount": 225,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_marble_kingsman": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_sluice_of_the_low_hall": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_marsh_light": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_kind_light": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_marsh_hands": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_standing_sheaf": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_thicket_of_thorns": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_ball_of_lightning": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_block_of_old_ice": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_new_link": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_lamp_of_lysby": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_chain_hand": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_facet_of_the_oath": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_crewman_of_the_low_hall": [
+      {
+        "name": "Boarding Pike, Rusted Through",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Makes Room for Himself",
+        "kind": "damage",
+        "amount": 200,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "et_hartsblood_hound": [
+      {
+        "name": "Bite With Leaves In",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Has You by the Hem",
+        "kind": "damage",
+        "amount": 200,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
     ]
   }
 }

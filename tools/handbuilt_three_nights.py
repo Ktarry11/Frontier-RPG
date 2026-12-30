@@ -47,7 +47,7 @@ P_ONE = dict(
     },
     links=[([(24, 113), (24, 119)], 9, "road"), ([(24, 106), (26, 84), (34, 70)], 9, "road"), ([(60, 62), (90, 62)], 13, "stone"), ([(120, 62), (152, 62)], 13, "stone"), ([(190, 90), (190, 119)], 11, "wood")],
     floors={"sky": (TH + "dusk_sky", .78), "cloud": (TH + "dusk_cloud", .80), "cliff": (TH + "basalt", .34), "turf": (TH + "gold_grass", .50), "road": (CV + "06", .66), "slab": (TH + "studded_slabs", .54), "hot": (TH + "lava_crust", 1.0),
-            "stone": (TH + "block_wall", .74), "pale": ("khaz_varun/ground/kh_gold_marble", .66), "wood": (CV + "02", 1.0), "rug": (TH + "red_clay", .70), "band": (TH + "iron_plates", .66), "gild": ("sky/ground/ae_bronze_floor", .86), "ash": (TH + "ember_ash", .72)},
+            "stone": (TH + "block_wall", .74), "pale": ("sky/ground/kh_gold_marble", .66), "wood": (CV + "02", 1.0), "rug": (TH + "red_clay", .70), "band": (TH + "iron_plates", .66), "gild": ("sky/ground/ae_bronze_floor", .86), "ash": (TH + "ember_ash", .72)},
     walls={"wall": (TH + "block_wall", .55)}, solid_floors=("sky", "cliff"),
     floor_shapes={**contours("sky", [(96, 14, 20, 3), (118, 22, 15, 2.6), (90, 100, 17, 3), (118, 108, 22, 3), (8, 10, 12, 2.6), (120, 34, 9, 2)], [("cloud", 1.0)], .22, 4, jag=.2), "ash": ("ash", _oval(43, 60, 17, 12)), "anvil": ("band", _rings(43, 60, 19, 14, 4, 2, .8)),
                   "round": ("gild", _rings(108, 62, 17, 13, 5, 3, .7)), "kerb": ("band", _many(_line(66, 54, 92, 54, .7), _line(66, 70, 92, 70, .7), _line(124, 54, 146, 54, .7), _line(124, 70, 146, 70, .7))),

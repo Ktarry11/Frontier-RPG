@@ -771,6 +771,19 @@ LONGFALL = {
     "glows": {"strength": 1.0, "kinds": [(("lf_fallen_house",), (255, 190, 100), 6.0, 0.55), (("glow_fan", "glass_sponge", "sea_pen", "dark_lightpost", "harp_stage", "giant_clam", "deep_clam"), (100, 210, 255), 4.4, 0.42), (("anemones", "black_coral", "dead_veil"), (190, 120, 255), 3.8, 0.36), (("tube_worms",), (255, 110, 130), 3.2, 0.32),
                                       (("lf_rope",), (160, 200, 255), 3.6, 0.30)]},
 }
+#: the Eighteen Thrones, T2's large raid: gold dust in the hall, and then whatever each of them's got for weather
+def _thrones(night, sprites, n, fall, wind, *kinds):
+    return {"shade": [{"layer": "shade_night", "strength": night}, {"layer": "shade_cave_vignette", "strength": 0.16}], "particles": {"sprites": sprites, "count": n, "size": 0.24, "fall": fall, "wind": wind, "sway": 8, "spin": 4},
+            "glows": {"strength": 1.0, "kinds": [*kinds, (("kh_brazier", "kh_lantern", "lantern_post", "elven_lamp_post", "lantern_pillar"), (255, 200, 120), 4.6, 0.52), (("throne_marble", "eighteen_chairs", "crystal_lantern"), (255, 220, 150), 5.4, 0.30)]}}
+
+
+THRONES = {
+    "The Eighteen Thrones": _thrones(.14, ["p_mote_arcane"], 14, 4, 2), "The Eighteen Thrones: The Low Thrones": _thrones(.18, ["p_mote_arcane"], 14, 5, 2, (("throne_harbor", "throne_rain"), (120, 220, 230), 5.4, .34), (("throne_harvest", "th_fire_pit"), (255, 196, 100), 5.4, .40),
+                                                                                                                            (("throne_mire", "toadstools"), (180, 230, 110), 4.6, .30)),
+    "The Eighteen Thrones: The High Thrones": _thrones(.16, ["p_snow_soft", "p_leaf_dry"], 26, 22, 6, (("throne_storm", "lightning_spire", "lightning_rod"), (170, 150, 255), 5.4, .44), (("throne_winter",), (190, 220, 255), 5.0, .32), (("throne_wood", "th_fire_pit"), (255, 170, 90), 5.0, .32)),
+    "The Eighteen Thrones: The Lit Thrones": _thrones(.08, ["p_mote_arcane"], 16, -6, 2, (("throne_forge", "crucible", "di_brazier", "th_smithy"), (255, 130, 50), 5.4, .52), (("throne_lamps",), (255, 230, 160), 9.0, .62)),
+    "The Eighteen Thrones: The Last Throne": _thrones(.22, ["p_mote_arcane"], 26, 3, 2, (("throne_stars",), (170, 140, 255), 6.4, .46)),
+}
 #: Kongsfall: it's night at noon, and the gold does most of the lighting (Thunvald, 28 Dec 2026)
 KONGSFALL = {
     "shade": [{"layer": "shade_night", "strength": 0.12}],
@@ -883,6 +896,7 @@ HUSH = {
     "glows": {"strength": 0.9, "kinds": [(("glow_stalks", "lamp_lens"), (150, 200, 255), 2.8, 0.45), (("milk_pool", "mushring", "stalagmite"), (200, 220, 255), 1.6, 0.18)]},
 }
 ZONES["Himmelhval"] = HVAL_SHIP
+ZONES.update(THRONES)
 ZONES["Longfall"] = ZONES["Longfall: The Ship on Her Side"] = LONGFALL
 ZONES["The Three Nights"], ZONES["The Three Nights: No Lamps Lit"], ZONES["The Three Nights: The Last of the Ground"] = NIGHTS_ONE, NIGHTS_TWO, NIGHTS_THREE
 ZONES["Himmelhval: The Cutting Floor"] = HIMMELHVAL

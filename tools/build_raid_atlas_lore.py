@@ -151,6 +151,29 @@ LORE = {
                          "have sounded like.",
     "Uthgar, King of the Deep": "He was thrown over the edge of the sky for theft. It's four miles to the water and four more to the bottom, and when he got there he stood up, and he looked round at everything that had come down before him, and he said "
                                 "that it was his. Then he found the end of a chain. It goes up a very long way, and there's a harbor tied to it.",
+    # ------------------------------------------------------------------ the Eighteen Thrones
+    "The Eighteen Thrones": "Eighteen kings went in through those doors, eight hundred years ago, to hold on to something. They each had a hall built to look like home. They'd told their children that they wouldn't be long. They're all still in there, and "
+                            "they're still holding on.",
+    "Vemund, the Marble King": "He swore that he'd know everybody's name, and that nobody was ever to be called \"you there\". He's stood at the door ever since, so that he'd be the first to meet them. Nobody came. He's gone to marble, from the feet up, and it's "
+                               "got as far as the names.",
+    "Sigvat, the Drowned King": "Skarhavn's harbor has never had a gate, since he wouldn't hear of one. Whoever asks to come aboard, he'd make room. The water asked. He's been standing in it for a very long time, and he'll shove up for you as well.",
+    "Sverker, the Weeping King": "He'd do the crying for anybody who couldn't. It started with a widow, and then it was her street, and then it was the whole of Regndal. Nobody's had to cry there for eight hundred years. It's all in here with him, and it's up to the "
+                                 "windowsills.",
+    "Arnbjorn, the Mire King": "Anybody who wants to go may go, and he'll never ask them why. He's held the gate for the whole of Myrvann, one at a time. It never came into his head that he was one of the people it was for. He's in up to the beard.",
+    "Roald, the Harvest King": "There'd be enough for everybody, and he'd sit down last. He's laid the table every night. He goes round and round it with the ladle, and he's counting, and he's never once got to the end. He's quite sure that there's somebody who hasn't had "
+                               "any.",
+    "Eirvind Hartsblood": "He'd take what was down, and he'd never lay a hand on what was standing. He was a good king, and he was a very good shot. Then one day the others told him that a thing had fallen, and he put a rope on it. He's never looked round to see if it had.",
+    "Hrodgar Stormcrown": "If it's got to come down on somebody, then let it be him. It has. It's come down on him every night for eight hundred years, and there's nothing left in the armor but the weather. He's still got his arms out.",
+    "Thorkel, the Winter King": "He'll go as slowly as the slowest, and nobody's to be left behind. His people set out after him with a lamp, the winter after, and he never saw them come. He's been walking round and round in the snow, so that they'll have a track to follow.",
+    "Haldan Emberhand": "He made the first link, and he left a flaw in it as big as a thumbnail, in case. If it ever did any harm then he'd be the one to break it. They put four hundred more round the outside. He's been hitting it since, and he can't get at his own.",
+    "Aurvald, Light of Lysby": "A light in every window, and he'd answer for it. A little girl told him once that it was very bright, and he thought that she was only being polite. He's lit another one for her every night. He'd turn them down, if he could see where the "
+                               "switch was.",
+    "Vardulf Chainbearer": "He took the first link, and he said that he'd not let go. He can feel her heart down the chain. He's never told the others. He scratched a verse on the bottom of a stone, where nobody'd see, to say that somebody would have to tell him that he "
+                           "could.",
+    "Nobody's King": "He'd got no country left, so he said that he'd hold whatever anybody else let go of. The rest of them have been putting things down in front of him for a very long time. He's got a coat, and a crown, and two hands, and he's forgotten that there was ever "
+                     "anybody in it.",
+    "The Oath of Eighteen": "They all said it at once, and they meant it, every word. It was the best thing that any of them ever did. They used it to hold on to a chain, and they've been keeping it for so long that it's learned to keep itself. It doesn't need them now. "
+                            "It'd go on forever.",
     # ------------------------------------------------------------------ the nine out in the open (tools/build_t2_hunts.py)
     "The Nine of Thunvald": "Somebody in Thunvald's got something the size of a house at the bottom of the garden. There are nine of them, in nine countries, and not one of them's from the same place. People there don't make a fuss about it. They'd just "
                             "like to have one quiet week.",

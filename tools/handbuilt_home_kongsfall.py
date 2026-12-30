@@ -10,7 +10,7 @@ them's a piece of somewhere else. There's no weather. The stars are out at noon.
     The Fourth Chain .. it's how you got here (160,272)                           The Long Band .... out along the gold, both ways (50,200) (270,200)
 
 HARD CONTRACTS (world/homebrew_zones.py)
-  (160, 283) <-> Hjarteslag   (160, 17) <-> the Long Audience   (22, 208) <-> Under the Gold   (297, 83) <-> the Cave With No Rock in It
+  (160, 283) <-> Hjarteslag   (160, 17) <-> the Long Audience   (22, 208) <-> Under the Gold   (297, 83) <-> the Cave With No Rock in It   (171, 30) <-> the Eighteen Thrones, the raid
 """
 import math
 
@@ -22,8 +22,8 @@ BAKED_DIR = "assets/tiles/thunvald/baked_kongsfall"
 NAME, REGION = "Kongsfall", "Thunvald"
 W, H = 320, 290
 AUDIENCE, GOLD, NOROCK = "The Long Audience", "Under the Gold", "The Cave With No Rock in It"
-DOORS = {(160, 283): ("Hjarteslag", (160, 275)), (160, 17): (AUDIENCE, (160, 26)), (22, 208): (GOLD, (32, 206)), (297, 83): (NOROCK, (296, 89))}
-CAVES = {(160, 283): ("ent_gate_standing_stones", 9, 8), (160, 17): ("ent_exit_tower_door", 11, 10), (22, 208): ("ent_exit_mine_adit", 9, 8), (297, 83): ("ent_exit_tower_door", 8, 7)}
+DOORS = {(160, 283): ("Hjarteslag", (160, 275)), (160, 17): (AUDIENCE, (160, 26)), (22, 208): (GOLD, (32, 206)), (297, 83): (NOROCK, (296, 89)), (171, 30): ("The Eighteen Thrones", (171, 35))}
+CAVES = {(160, 283): ("ent_gate_standing_stones", 9, 8), (160, 17): ("ent_exit_tower_door", 11, 10), (22, 208): ("ent_exit_mine_adit", 9, 8), (297, 83): ("ent_exit_tower_door", 8, 7), (171, 30): ("ent_et_kings_doors", 11, 11)}
 START = (160, 272)
 
 
@@ -90,7 +90,7 @@ ROADS = {"up": ([(160, 284), (160, 262), (160, 248)], 2.6), "band_w": ([(110, _b
 WOOD = S.many([S.ell(x, y, p, q, 0, 1.2, 240 + i) for i, (x, y, p, q) in enumerate(((196, 60, 3.4, 5), (216, 58, 3.4, 5), (196, 40, 3.4, 5), (216, 38, 3.4, 5), (194, 176, 3, 7), (211, 170, 3, 8), (197, 130, 2.6, 7), (212, 120, 2.4, 7)))])
 KNOBS = S.many([S.ell(x, y, p, q, 0, 1.0, 260 + i) for i, (x, y, p, q) in enumerate(((104, 46, 4, 3), (125, 40, 4, 3), (110, 160, 3, 4), (128, 176, 3, 4), (240, 52, 3.4, 2.6), (262, 58, 3, 3), (252, 170, 3, 4), (302, 104, 3, 3), (284, 100, 3, 2.6), (56, 196, 4, 2.4), (264, 196, 4, 2.4)))])
 SPEC = ZoneSpec(NAME, W, H, ROADS, rivers=[], lakes={}, deep_shrink={}, mesas=[], ridges=[], woods=[], belts=[], clearings=[], rim={}, rock_rim={}, gaps=[], fords=[], thicket=None, chasm=S.many([GONE, SEA, FIRE]), water=None, water_deep=2.4, wood=WOOD, clear=S.many([SQUARE, SPUR, SLABS, LINE.grow(1.5)]), rock=KNOBS)
-CLEARINGS = [(160, 272, 5, 5), (160, 28, 9, 4), (32, 206, 6, 4), (297, 86, 5, 3), (160, 236, 30, 12)]
+CLEARINGS = [(171, 35, 4, 3), (160, 272, 5, 5), (160, 28, 9, 4), (32, 206, 6, 4), (297, 86, 5, 3), (160, 236, 30, 12)]
 BLUEBELL_PATCHES = [(60, 214, 16, 8), (258, 214, 16, 8)]
 TRODDEN = [(160, 272, 5, 5)]
 LIFT, TINT = (1.10, 1.02), (1.0, .99, 1.04)

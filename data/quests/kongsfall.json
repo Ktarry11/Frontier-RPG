@@ -3537,11 +3537,10 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "stamina": 73
+            "stamina": 53
           },
           "secondary_stats": {
-            "defense_rating": 40,
-            "dodge_rating": 24
+            "shadow_spell_power": 117
           },
           "armor_value": 0,
           "required_level": 60,
@@ -3573,6 +3572,288 @@
       ],
       "gear_reward_gear_level": 84,
       "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "kon_the_whole_of_it",
+      "title": "From One End to the Other",
+      "giver_npc_id": "kon_usher",
+      "zone": "kongsfall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "That's fifteen, and there are the three from before. Would you check my adding? I've done it eleven times, and I keep on getting eighteen, and I daren't believe it. I've written it up fair. I used the good paper, and I've ruled a margin. It looks like nothing at all, does it? It'd fit on a tea towel. There's a man who said that he'd do the crying for people, and there's one who said that he'd go as slowly as the slowest. I had to stop, over that one, I got a drop on the ink. They *meant* it, you know. There isn't a line in there that I'd not have been proud to say. And then somebody put a chain on the end of it, and they've stood there in the dark ever since, keeping their word. I'd like you to take it up. You'll have to say it to them. You can't mumble, and you mustn't leave any out. I'm told that I've got a good reading voice, but it ought to be somebody who's been to see all of the stones.",
+      "objectives": [
+        {
+          "type": "steps",
+          "zone": "kongsfall",
+          "label": "Say the whole of the oath to the doors at the top of the High Steps",
+          "spots": [
+            {
+              "x": 160,
+              "y": 44,
+              "text": "You say it from the one end to the other. It takes a good while.\n\n\"Whoever asks to come aboard, I'll make room.\" There's a click, and a light. \"If I'm frightened, I'll say so. I'll come anyway.\" There's the second. The line's stopped shuffling, down there. You can hear it go quiet, all the way back along the band.\n\nThey start to join in at about the ninth. They're saying it with you, from the other side, in very old voices, and one or two of them have forgotten how it goes, and they're a word behind.\n\n\"If you fall,\" says somebody, and he can't finish it.\n\n\"I'll catch you,\" you say.\n\nThere are eighteen lights. The doors don't creak. They just come open, by about the width of a cart, and there's a warm wind, and it smells of dust, and the sea, and somebody's dinner.",
+              "r": 3
+            }
+          ]
+        }
+      ],
+      "accept_text": "Take a breath before the long one. And stand up straight. They'll be looking at you through the holes.",
+      "turn_in_text": "I heard it. We *all* heard it, right back to the dwarf.\n\n(He's standing on his chair. He's got ink all down his front.)\n\nThey're open. I never put down what I'd do if they were open! There isn't a form.\n\nYou'd better have this back. It's the whole of it, and I've ticked them off. You'll want it in there. I don't think that they're going to be themselves. You hold on to a thing for that long, and there gets to be a good deal more of the holding on than of you.",
+      "next_quest_id": "kon_let_go_now",
+      "requires_quests": [
+        "kon_eighteen_keyholes",
+        "skv_verse_one",
+        "vdm_verse_sixty_one",
+        "snv_the_empty_chair",
+        "kvf_the_sign_for_it",
+        "bsk_the_making_of_us",
+        "hgl_off_the_list",
+        "rgn_he_said_hed_do_it",
+        "hlm_in_the_matter_of",
+        "stm_what_did_she_do",
+        "trd_what_the_pins_are",
+        "myr_she_tied_it_there",
+        "glo_number_one",
+        "nor_till_we_get_there",
+        "isb_its_only_me",
+        "dyp_ill_be_under_him"
+      ],
+      "reward_exp": 3620,
+      "reward_gold": 80000,
+      "unique_item_defs": [
+        {
+          "name": "Oath-Speaker's Gloves",
+          "slot": "hands",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 38
+          },
+          "armor_value": 72,
+          "required_level": 60,
+          "sell_price": 16022,
+          "identity": "shadow",
+          "icon_id": "gear_inv_gauntlets_21"
+        },
+        {
+          "name": "Oath-Speaker's Helm",
+          "slot": "head",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 27,
+            "strength": 17
+          },
+          "secondary_stats": {
+            "parry_rating": 12
+          },
+          "armor_value": 423,
+          "required_level": 60,
+          "sell_price": 19719,
+          "identity": "warden",
+          "icon_id": "gear_inv_helmet_13"
+        },
+        {
+          "name": "Oath-Speaker's Greaves",
+          "slot": "feet",
+          "item_level": 83,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 10,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 28
+          },
+          "armor_value": 230,
+          "required_level": 60,
+          "sell_price": 16022,
+          "identity": "earthen",
+          "icon_id": "gear_inv_boots_04"
+        }
+      ],
+      "gear_reward_gear_level": 83,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kon_let_go_now",
+      "title": "Somebody Will Have to Tell Them",
+      "giver_npc_id": "kon_first",
+      "zone": "kongsfall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I'd come myself. I've got a stool now, though, and I've found out about sitting down. I've been thinking about it, dear. You'd go in there cross, wouldn't you? I would have, last month. But I've had a letter from them. I don't believe that there's one of those old men who wants to be holding on to that chain. They *said* that they would. They said it in front of everybody, and nobody's ever gone in and told them that they could stop. I know what that is. My mother stood in a line for sixty years since *her* mother had. You've been to all of their countries. You've got a word for each of them, from home. So you'll have to get hold of them first, and I daresay that they'll fight you, and then you tell them. It'll be Vemund on the door, the one with all of the names. Vardulf's got the chain, he took the first link, and he'll be the last one to let go. And then there's the oath itself, right at the back. I think that it's got up. I think it's walking about in there. You can hear it at night, it's a voice, and it's eighteen of them, and there isn't anybody in it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "One of Eighteen Voices",
+          "count": 4,
+          "zone": "the_eighteen_thrones:_the_last_throne"
+        },
+        {
+          "type": "kill_boss",
+          "target": "Vemund, the Marble King",
+          "count": 1,
+          "zone": "the_eighteen_thrones"
+        },
+        {
+          "type": "kill_boss",
+          "target": "Vardulf Chainbearer",
+          "count": 1,
+          "zone": "the_eighteen_thrones:_the_lit_thrones"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Oath of Eighteen",
+          "count": 1,
+          "zone": "the_eighteen_thrones:_the_last_throne"
+        }
+      ],
+      "accept_text": "Say it kindly. You can hit them as hard as you like, I don't mind that, but say it kindly.",
+      "turn_in_text": "Can you hear that?\n\n(They're all standing up, right down the line. Nobody's saying anything. There's a sort of a hum that you'd never noticed, and it isn't there.)\n\nThat's been going since before my family got here. I'd thought that it was my *ears.*\n\nHe came out, you know, the one with the lamps. He came down the steps on Basil's arm, in his socks, with a net all over him, and he stopped by me, and he said, \"Are you Number Four? I'm so sorry to have kept you.\"\n\nShe's still got it on. I know, dear. It's iron, and it'll be years. But there isn't anybody on the other end of it now. She can go to sleep, and nobody'll pull.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "kon_the_whole_of_it"
+      ],
+      "reward_exp": 4706,
+      "reward_gold": 320000,
+      "unique_item_defs": [
+        {
+          "name": "Socks of the Lantern King",
+          "slot": "feet",
+          "item_level": 85,
+          "rarity": "epic",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 109,
+            "stamina": 36
+          },
+          "secondary_stats": {
+            "spell_power": 36,
+            "healing_power": 36,
+            "holy_spell_power": 36
+          },
+          "armor_value": 378,
+          "required_level": 60,
+          "sell_price": 43350,
+          "flavor_text": "He came out in them. He says that he won't be needing them where he's going, and it's bed.",
+          "identity": "m_holy",
+          "icon_id": "gear_epic_socks_of_the_lantern_king"
+        },
+        {
+          "name": "Word From Home",
+          "slot": "main_hand",
+          "item_level": 85,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 133,
+            "stamina": 44
+          },
+          "secondary_stats": {
+            "spell_power": 89,
+            "spell_penetration": 44
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 43350,
+          "flavor_text": "You'd got one for each of them. You said it kindly.",
+          "identity": "c_pen",
+          "weapon_damage_min": 541,
+          "weapon_damage_max": 732,
+          "attack_speed": 2.5,
+          "icon_id": "gear_epic_word_from_home"
+        },
+        {
+          "name": "Net That Caught a King",
+          "slot": "back",
+          "item_level": 85,
+          "rarity": "epic",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 96,
+            "stamina": 32
+          },
+          "secondary_stats": {
+            "armor_penetration_pct": 32,
+            "attack_power": 64
+          },
+          "armor_value": 336,
+          "required_level": 60,
+          "sell_price": 43350,
+          "flavor_text": "Dypnatt sent it with their love. There's a crown-shaped hole in it.",
+          "identity": "a_pen",
+          "icon_id": "gear_epic_net_that_caught_a_king"
+        },
+        {
+          "name": "Ring of the Other End",
+          "slot": "ring",
+          "item_level": 85,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 53,
+            "stamina": 53
+          },
+          "secondary_stats": {
+            "attack_power": 105
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 43350,
+          "flavor_text": "Nobody's pulling.",
+          "identity": "s_ap",
+          "icon_id": "gear_epic_ring_of_the_other_end"
+        },
+        {
+          "name": "Chain-Weight, Set Down",
+          "slot": "main_hand",
+          "item_level": 85,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "mace_2h",
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 180,
+            "intellect": 180,
+            "stamina": 90
+          },
+          "secondary_stats": {
+            "crit_chance_physical": 90,
+            "spell_power": 90
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 43350,
+          "flavor_text": "It took four of you to get it off his arm.",
+          "identity": "p_crit",
+          "weapon_damage_min": 731,
+          "weapon_damage_max": 989,
+          "attack_speed": 3.6,
+          "icon_id": "gear_epic_chain_weight_set_down"
+        }
+      ],
+      "gear_reward_gear_level": 85,
+      "gear_reward_rarity": "epic"
     }
   ]
 }

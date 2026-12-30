@@ -10768,45 +10768,6 @@
       },
       "objective": "sot_the_dark_night"
     },
-    "kon_nobody_let_go": {
-      "zone": "Kongsfall",
-      "at": [
-        160,
-        236
-      ],
-      "radius": 8,
-      "level": 60,
-      "waves": [
-        [
-          "Drifting Nightbell",
-          "Drifting Nightbell",
-          "Black-Glass Raven"
-        ],
-        [
-          "Moonlit Hound",
-          "Moonlit Hound",
-          "Black-Glass Raven"
-        ],
-        [
-          "Hollow Sentry",
-          "Hollow Sentry",
-          "Drifting Nightbell",
-          "Drifting Nightbell"
-        ]
-      ],
-      "where": "the middle of the line, in the Waiting",
-      "intro": "All of the lamps go out together, from the top of the steps down to the chain.\n\nIt isn't dark. It's never dark up here, there are the stars. But some of them are moving.\n\n\"They've come for the light,\" says Karguk. \"There's been a light under that door for one night, and everything out there's seen it.\" He puts out a hand behind him, without looking, and somebody takes it. You see it go along. The dwarf's got hold of the orc, and the orc's got hold of a woman with a baby, and she's got hold of a giant by the thumb. It goes back and forth, and back and forth, all the way up to the front.\n\nIt's the first time in eight hundred years that nobody in the line's facing forward.\n\n\"We're not losing our *place*,\" shouts Karguk.",
-      "between": [
-        "A long cold ribbon of stars comes down over the tents and it feels about for a gap. There isn't one. Somebody near the front has started to call out the numbers, just for something to shout, and they're all answering to them. \"Nine thousand and six!\" \"I'm still *here*!\"",
-        "The gold's ringing under your feet. There are things coming along the band with nothing inside their armor, and they're in step. \"Budge up,\" says Hortensia, and she takes a hand on either side of her. She's still got the ladle."
-      ],
-      "won": "The last one folds up like a dropped coat. It's quiet, and the lamps come back on, a few at a time.\n\nNobody lets go. It seems to have come as a surprise to them. They stand there, and they look along at who they've got hold of. There's a man in the third row who's been behind the same hat for thirty-four years, and it's turned round, and there's a face under it.\n\n\"Hello,\" he says to it. \"My name's Edmund.\"\n\nIt's Karguk who starts to laugh.",
-      "tune": {
-        "damage": 3.2,
-        "health": 1.25
-      },
-      "objective": "kon_nobody_let_go"
-    },
     "rgn_third_step": {
       "zone": "Regndal",
       "at": [
@@ -13422,6 +13383,45 @@
         "health": 1.25
       },
       "objective": "skv_mind_your_head"
+    },
+    "kon_nobody_let_go": {
+      "zone": "Kongsfall",
+      "at": [
+        160,
+        236
+      ],
+      "radius": 8,
+      "level": 60,
+      "waves": [
+        [
+          "Drifting Nightbell",
+          "Drifting Nightbell",
+          "Black-Glass Raven"
+        ],
+        [
+          "Moonlit Hound",
+          "Moonlit Hound",
+          "Black-Glass Raven"
+        ],
+        [
+          "Hollow Sentry",
+          "Hollow Sentry",
+          "Drifting Nightbell",
+          "Drifting Nightbell"
+        ]
+      ],
+      "where": "the middle of the line, in the Waiting",
+      "intro": "All of the lamps go out together, from the top of the steps down to the chain.\n\nIt isn't dark. It's never dark up here, there are the stars. But some of them are moving.\n\n\"They've come for the light,\" says Karguk. \"There's been a light under that door for one night, and everything out there's seen it.\" He puts out a hand behind him, without looking, and somebody takes it. You see it go along. The dwarf's got hold of the orc, and the orc's got hold of a woman with a baby, and she's got hold of a giant by the thumb. It goes back and forth, and back and forth, all the way up to the front.\n\nIt's the first time in eight hundred years that nobody in the line's facing forward.\n\n\"We're not losing our *place*,\" shouts Karguk.",
+      "between": [
+        "A long cold ribbon of stars comes down over the tents and it feels about for a gap. There isn't one. Somebody near the front has started to call out the numbers, just for something to shout, and they're all answering to them. \"Nine thousand and six!\" \"I'm still *here*!\"",
+        "The gold's ringing under your feet. There are things coming along the band with nothing inside their armor, and they're in step. \"Budge up,\" says Hortensia, and she takes a hand on either side of her. She's still got the ladle."
+      ],
+      "won": "The last one folds up like a dropped coat. It's quiet, and the lamps come back on, a few at a time.\n\nNobody lets go. It seems to have come as a surprise to them. They stand there, and they look along at who they've got hold of. There's a man in the third row who's been behind the same hat for thirty-four years, and it's turned round, and there's a face under it.\n\n\"Hello,\" he says to it. \"My name's Edmund.\"\n\nIt's Karguk who starts to laugh.",
+      "tune": {
+        "damage": 3.2,
+        "health": 1.25
+      },
+      "objective": "kon_nobody_let_go"
     }
   }
 }

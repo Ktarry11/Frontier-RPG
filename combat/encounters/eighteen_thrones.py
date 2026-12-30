@@ -20,7 +20,7 @@ THE LAST THRONE     NOBODY'S KING   picks up what the others have put down
 import random
 
 from combat.encounters import boss
-from combat.encounters.base import braced, unwarn, warn
+from combat.encounters.base import braced, tank_of, unwarn, warn
 from combat.encounters.himmelhval import HvalBoss, HvalTrash
 from combat.encounters.longfall import swap
 from combat.encounters.patterns import M, _row
@@ -47,13 +47,13 @@ def _at(boss_, target):
     return boss_ in (target if isinstance(target, (list, tuple)) else [target])
 
 
-# ====================================================================== 1. Orvar, the Marble King
-@boss("Orvar, the Marble King")
-class Orvar(King):
+# ====================================================================== 1. Vemund, the Marble King
+@boss("Vemund, the Marble King")
+class Vemund(King):
     """He's kept the door for eight hundred years, and he's stood so still at it that it took."""
-    OPEN = "The statue by the door turns its head, and there's a noise like a millstone. \"One moment,\" says Orvar. \"Don't tell me. I'll have it. I know *everybody's.*\" He can't find it, and he brings the spear down."
+    OPEN = "The statue by the door turns its head, and there's a noise like a millstone. \"One moment,\" says Vemund. \"Don't tell me. I'll have it. I know *everybody's.*\" He can't find it, and he brings the spear down."
     PHASES = (0.65, 0.3)
-    PHASE_LINES = ("\"You there!\" says Orvar, and he stops, and he looks as though somebody's hit him. \"No. No, I never say that.\" Down both sides of the hall, the statues put a foot off the plinth.",
+    PHASE_LINES = ("\"You there!\" says Vemund, and he stops, and he looks as though somebody's hit him. \"No. No, I never say that.\" Down both sides of the hall, the statues put a foot off the plinth.",
                    "There's a crack from his crown to his belt. You can hear him in there, a very long way in, going through all of the names.")
     SCENES = {1: "et_door", 2: "et_door_cold", 3: "et_door_cracked"}
     MECHS = [M("blow", "Spear Through the Shield", every=4, first=2, at="tank", turns=2, power=1.25, answer="defensive cooldown"), M("row", "Marble Comes Off the Roof", every=5, first=4, turns=2, power=0.45)]
@@ -62,7 +62,7 @@ class Orvar(King):
     ATLAS = (("Stood Still Too Long", "He's got {v:plates} plates of marble on, and each one's {pct:each} less damage to him. Everybody who attacks him knocks 1 off, once a turn each, and he grows {v:back} back on each of his own."),
              ("You There", "Every 3 turns he forgets 1 person's name, and they start to go the way that he did: {dmg:named} damage a turn, and 30% less haste, until somebody heals them."),
              ("Off the Plinth", "At 65% and 30% health 2 Marble Kingsmen step down, with {hp:kin} health each. He takes {pct:guard} less damage while either one's standing. Each of them goes with a bang, for {dmg:shatter} damage to everyone, halved if they're braced."))
-    HEARD = "\"Himmelhval,\" you tell him. \"She's on the wall. She came back every spring.\" Orvar doesn't say anything. Then he says it, very carefully, to get it right. \"Himmelhval,\" says the king. \"Of course it is. *Himmelhval.*\" He sits down on the step, and he's a statue."
+    HEARD = "\"Himmelhval,\" you tell him. \"She's on the wall. She came back every spring.\" Vemund doesn't say anything. Then he says it, very carefully, to get it right. \"Himmelhval,\" says the king. \"Of course it is. *Himmelhval.*\" He sits down on the step, and he's a statue."
 
     def begin(self):
         self.plates, self.tapped, self.named = self.PLATES, set(), None
@@ -120,7 +120,7 @@ class Orvar(King):
             if t is not None:
                 self.effect_on(t, "et_named", "Turning to Stone", 99, stat_mods={"haste": -30})
                 self.named = (t, t.current_health)
-                self.say_next("who", f"\"You there,\" says Orvar, and {t.name}'s boots go white.", f"\"And you're, ah. You're,\" says Orvar. {t.name} can't feel their feet.", f"He's forgotten {t.name}.")
+                self.say_next("who", f"\"You there,\" says Vemund, and {t.name}'s boots go white.", f"\"And you're, ah. You're,\" says Vemund. {t.name} can't feel their feet.", f"He's forgotten {t.name}.")
         return False
 
     def hint(self, out):
@@ -141,7 +141,7 @@ class Sigvat(King):
     MECHS = [M("blow", "Anchor, Overarm", every=4, first=2, at="tank", turns=2, power=1.3, answer="defensive cooldown")]
     DEEP, SLUICE, UNDER, DRAG, CREW, PULL, TIED = 6, 0.045, 0.3, 0.4, 0.022, 0.06, 4
     NORMAL = {"deep": DEEP, "sluice": SLUICE, "under": UNDER, "drag": DRAG, "crew": CREW, "pull": PULL, "tied": TIED}
-    ATLAS = (("Up the Stairs", "The water comes up a step every turn. At {v:deep} steps it's over your heads, and everyone takes {dmg:under} Frost damage every turn. Break the sluice, with {hp:sluice} health, and it all runs out."),
+    ATLAS = (("Water on the Steps", "The water comes up a step every turn. At {v:deep} steps it's over your heads, and everyone takes {dmg:under} Frost damage every turn. Break the sluice, with {hp:sluice} health, and it all runs out."),
              ("Made Fast", "Every 5 turns he ties 1 person to the anchor. They take {dmg:pull} damage a turn, and double for each step past 3 that the water's on, for {v:tied} turns."),
              ("Come Aboard", "From 60% health, every 6 turns 2 of the Drowned Crew climb in, with {hp:crew} health each, and they stand on the sluice: it takes half damage while they're there."),
              ("Undertow on the Stairs", "Every 6 turns 2 people are pulled into the other row, for {dmg:drag} damage, halved if they're braced."))
@@ -192,9 +192,9 @@ class Sigvat(King):
         if self.every(6, 3):
             for a in random.sample(self.people(), min(2, len(self.people()))):
                 swap(self, a, 2, "Undertow")
-                self.strike(a, self.DRAG / (2 if braced(a) else 1), "frost")
+                self.strike(a, self.DRAG, "frost")
         if self.phase >= 2 and self.every(6, 0) and len(self.adds("crew")) < 3:
-            self.summon("Drowned Crewman", 2, role="crew", hp=self.CREW, damage=0.5, row="front")
+            self.summon("Crewman of the Low Hall", 2, role="crew", hp=self.CREW, damage=0.5, row="front")
             self.say_next("crew", "\"Make room there!\" says Sigvat. Two of them climb in over the rail, and they stand on the sluice to see better.", "\"Room for two more!\"")
         if self.gate is not None:
             self._strip(self.gate, "et_stood")
@@ -220,7 +220,7 @@ class Sverker(King):
     TEARS, GROW, WET, SOBS, TAKE, FLOOD = 0.06, 0.05, 6, 0.2, 0.35, 0.34
     NORMAL = {"tears": TEARS, "grow": GROW, "wet": WET, "sobs": SOBS, "take": TAKE, "flood": FLOOD}
     ATLAS = (("Somebody Has To", "1 person's always crying. It's {dmg:tears} Frost damage, and {dmg:grow} more each turn that it's stayed with the same one. A heal on them passes it to somebody else. From 66% health there are 2 of them."),
-             ("Wet Through", "Every turn everyone's healing taken goes down by {v:wet}%, up to 48%. Bracing wrings it out."),
+             ("Wet to the Skin", "Every turn everyone's healing taken goes down by {v:wet}%, up to 48%. Bracing wrings it out."),
              ("Give It Here", "If anybody's below {pct:take} health on his turn he takes it off them: he heals for 1% of his own, and they get a hug, for {dmg:sobs} damage."),
              ("Dry Eyes", "Below 33% health, every 4 turns it all comes out at once: {dmg:flood} Frost damage to everyone, halved if they're braced."))
     HEARD = "\"Bergljot's got her own, thank you,\" you tell him. \"She'd like to do it herself.\" \"Oh,\" says Sverker. \"Can she manage?\" She can. He looks at his hands. He puts it down, all of it, and it stops raining, and there's only a tired old man, blinking."
@@ -261,7 +261,7 @@ class Sverker(King):
             self.wet[a] = 0 if braced(a) else min(48, self.wet.get(a, 0) + self.WET)
             self._strip(a, "et_wet")
             if self.wet[a]:
-                self.effect_on(a, "et_wet", f"Wet Through {self.wet[a]}%", 99, stat_mods={"healing_taken_pct": -self.wet[a]})
+                self.effect_on(a, "et_wet", f"Wet to the Skin {self.wet[a]}%", 99, stat_mods={"healing_taken_pct": -self.wet[a]})
         low = self.low()
         if low is not None and low.current_health < low.health * self.TAKE and self.turns % 2:
             self.boss.current_health = min(self.boss.max_health, self.boss.current_health + int(self.boss.max_health * 0.01))
@@ -365,7 +365,7 @@ class Roald(King):
     ATLAS = (("Another Helping", "Every 2 turns he fills everybody's plate. A helping's {v:help}% more damage done, and {v:help}% more damage taken, and it stays. Brace, and you've said no, and you put 2 back."),
              ("Couldn't Manage It", "At {v:over} helpings you burst: {dmg:burst} damage, and a good deal of it goes on whoever's next to you."),
              ("The Sheaves Stand Up", "From 66% health, every 6 turns 2 Standing Sheaves get up, with {hp:sheaf} health each. Any that's still up {v:in} turns later is brought in, and he heals for {pct:feed} of his health."),
-             ("Clears the Table", "Below 33% health he serves every turn."))
+             ("Nobody Leaves Hungry", "Below 33% health he serves every turn."))
     HEARD = "\"They've all had some,\" you tell him. \"Everyone has. And there's a chair.\" \"Everyone?\" says Roald. He counts you. He looks at the chair for a long time. Then he sits down in it, last of all, and somebody passes him a spoon."
 
     def begin(self):
@@ -427,7 +427,7 @@ class Eirvind(King):
     ATLAS = (("Quarry", "He hunts 1 person at a time, for {dmg:arrow} damage a turn, and {dmg:more} more with each arrow. If anybody in front of them's braced, they take {pct:cover} less of it. He picks somebody new every 4 turns."),
              ("What's Down", "Anybody who drops below 30% health is what he's been waiting for, and he turns his bow on them for {dmg:fell} damage."),
              ("Into the Trees", "At 70% and 35% health he's gone, and he takes {pct:hid} less damage, until you've cut down 3 Thickets with {hp:thick} health each. 2 Hartsblood Hounds come out of the wood, with {hp:hound} health each."),
-             ("Head Down", "Below 35% health he charges the tank every 3 turns for {dmg:gore} damage, and throws somebody out of the back row into the front."))
+             ("Antlers First", "Below 35% health he charges the tank every 3 turns for {dmg:gore} damage, and throws somebody out of the back row into the front."))
     HEARD = "\"They've pulled the nails out,\" you tell him. \"Out of the feast tree. It isn't too late to let go.\" There's a leaf coming down, very slowly, and he puts out his hand and it lands there. \"She's *standing,*\" says Eirvind. \"She was standing the whole time, wasn't she?\" He unstrings the bow."
 
     def begin(self):
@@ -466,13 +466,13 @@ class Eirvind(King):
             self.strike(low, self.FELL)
             self.say_next("down", f"\"That's down,\" says Eirvind, and he's looking at {low.name}.", f"He's seen {low.name} on one knee.")
         if self.phase >= 3 and not self.trees and self.every(3, 1):
-            t = self.boss_held()
+            t = tank_of(self.engine)
             if t is not None:
-                self.strike(t, self.GORE / (2 if braced(t) else 1))
+                self.strike(t, self.GORE)
             back = [a for a in self.people() if _row(a) == "back"]
             if back:
                 swap(self, random.choice(back), 2, "Tossed")
-            self.say_next("gore", "Head Down, and here he comes.", "He's coming round again. Mind the points!")
+            self.say_next("gore", "Antlers First, and here he comes.", "He's coming round again. Mind the points!")
         return False
 
     def hint(self, out):
@@ -516,11 +516,11 @@ class Hrodgar(King):
         if self.roll:
             row, self.roll = self.roll, None
             for a in [a for a in self.people() if _row(a) == row]:
-                self.strike(a, self.ROLL / (2 if braced(a) else 1))
+                self.strike(a, self.ROLL)
             self.say_next("roll", f"And Then the Thunder comes, all along the {row} row.", "There's the thunder.")
         first = sorted((a for a in self.done if a.is_alive()), key=self.done.get, reverse=True)[:2 if self.phase >= 3 else 1]
         for t in first:
-            self.strike(t, self.BOLT / (2 if braced(t) else 1), "nature")
+            self.strike(t, self.BOLT, "nature")
             near = [a for a in self.people() if a not in first]
             if near:
                 self.strike(random.choice(near), self.BOLT * self.NEXT, "nature")
@@ -560,14 +560,14 @@ class Thorkel(King):
     MECHS = [M("blow", "Sword as Long as a Boat", every=4, first=2, at="tank", turns=2, power=1.35, school="frost", answer="defensive cooldown")]
     BEHIND, LEFT, COLD, STIFF, ICE, SOLID, GUST = 0.45, 0.4, 7, 5, 0.03, 0.05, 0.13
     NORMAL = {"behind": BEHIND, "left": LEFT, "cold": COLD, "stiff": STIFF, "ice": ICE, "solid": SOLID, "gust": GUST}
-    ATLAS = (("Left Behind", "On each of his turns, if anybody's below {pct:left} health then everyone takes {dmg:behind} Frost damage. He won't have it. Nobody's to fall back."),
+    ATLAS = (("Left Behind", "If anybody's below {pct:left} health on his turn then everyone takes {dmg:behind} Frost damage, no more than every other turn. He won't have it. Nobody's to fall back."),
              ("It Gets In Your Boots", "Everyone's {v:cold}% slower for each turn that they don't brace. At {v:stiff} turns they stop, and there's a Block of Old Ice round them with {hp:ice} health, and they take {dmg:solid} damage a turn in it."),
-             ("The Wind Gets Up", "From 66% health everyone takes {dmg:gust} Frost damage a turn."),
+             ("A Wind With Teeth", "From 66% health everyone takes {dmg:gust} Frost damage a turn."),
              ("One Short", "Below 33% health it's twice as quick to get in your boots."))
     HEARD = "You've got a coal in a cup. It's come all the way from Nordglim, and it's still lit. \"They got turned round,\" you tell him. \"They're on their way now. They're only slow.\" Thorkel takes it in both hands. There's water running out of his beard. \"I'll wait, then,\" says the king, and he sits down in the snow."
 
     def begin(self):
-        self.cold, self.ice = {}, {}
+        self.cold, self.ice, self.waited = {}, {}, -9
 
     def tick(self, actor):
         super().tick(actor)
@@ -578,7 +578,8 @@ class Thorkel(King):
 
     def sig(self):
         low = self.low()
-        if low is not None and low.current_health < low.health * self.LEFT:
+        if low is not None and low.current_health < low.health * self.LEFT and self.turns - self.waited >= 2:          # he gives you a turn to pick them up
+            self.waited = self.turns
             self.hit_all(self.BEHIND, "frost")
             self.say_next("left", f"\"*Wait!*\" roars Thorkel. {low.name}'s being Left Behind.", f"He's stopped the whole column for {low.name}.", f"\"Pick {low.name} up!\"")
         if self.phase >= 2:
@@ -649,7 +650,7 @@ class HaldanOld(King):
             t = due["target"] if isinstance(due, dict) else getattr(due, "target", None)
             t = t if t is not None and t.is_alive() else self.holder
             if t is not None and t.is_alive():
-                self.strike(t, self.HAMMER / (2 if braced(t) else 1), "fire")
+                self.strike(t, self.HAMMER, "fire")
                 if t.is_alive():
                     self.cracks += 1
                     self.say_next("crack", f"{t.name}'s still standing, and there's a crack in the link.", "There's another crack in it.", "It's going!")
@@ -701,7 +702,7 @@ class AurvaldOld(King):
     PHASES = (0.66, 0.33)
     PHASE_LINES = ("\"You can't see,\" says Aurvald. He's got that the wrong way round. He lights the ones on the ceiling.", "\"I can't make them stop,\" he says. Every one of the lamps on him has started to scream, very high up, like a kettle.")
     SCENES = {1: "et_lamps", 2: "et_lamps_bright", 3: "et_lamps_white"}
-    MECHS = [M("blow", "Lamp on a Long Chain", every=4, first=2, at="tank", turns=2, power=1.2, school="holy", answer="defensive cooldown"), M("cast", "Look at Me", every=6, first=4, effect="aoe", power=0.42, school="holy", window=2)]
+    MECHS = [M("blow", "Lamp on a Long Chain", every=4, first=2, at="tank", turns=2, power=1.2, school="holy", answer="defensive cooldown"), M("cast", "Look Straight at It", every=6, first=4, effect="aoe", power=0.42, school="holy", window=2)]
     GLARE, LAMP, DIM, DARK, TWICE, TOP = 0.05, 0.022, 2, 0.5, 40, 8
     NORMAL = {"glare": GLARE, "lamp": LAMP, "dim": DIM, "dark": DARK, "twice": TWICE, "top": TOP}
     ATLAS = (("One in Every Window", "It gets brighter every turn. Everyone takes {dmg:glare} Holy damage a turn for every step that it's at past 2. Every 3 turns he lights another Lamp of Lysby, with {hp:lamp} health, and it's a step brighter for each that's up."),
@@ -868,14 +869,14 @@ class Nobody(King):
     PHASE_LINES = ("He puts the anchor down, very gently, and there's a lamp on the floor, and he picks that up. \"I'll have that,\" he says.", "He's dropped the lamp. He's on his knees, feeling about for it, and what he finds is the hammer. \"I've got it.\"",
                    "There's nothing else on the floor. He feels for it. There's nothing left to hold, and he doesn't know who he is without it. He comes at you with his hands.")
     SCENES = {1: "et_last", 2: "et_last_lamp", 3: "et_last_forge", 4: "et_last_dark"}
-    MECHS = [M("stack", "Heavier Than It Looks", every=3, first=2, at="tank", cap=6, power=0.03, school="shadow", dispel="curse")]
+    MECHS = [M("stack", "Take This for Me", every=3, first=2, at="tank", cap=6, power=0.03, school="shadow", dispel="curse")]
     ANCHOR, DRAG, LAMP, OUT, HAMMER, SPLASH, BARE, TAKES, HOLDS = 0.5, 2, 0.08, 0.06, 1.35, 0.35, 0.2, 2, 6
     NORMAL = {"anchor": ANCHOR, "lamp": LAMP, "out": OUT, "hammer": HAMMER, "splash": SPLASH, "bare": BARE, "holds": HOLDS}
     ATLAS = (("Sigvat's Anchor", "Down to 75% health he throws it at a row every 3 turns, for {dmg:anchor} Frost damage, halved if they're braced, and it drags 1 of them into the other one."),
              ("Aurvald's Lamp", "From 75% health it burns everyone for {dmg:lamp} Holy damage a turn, and more every turn. Do {hp:out} damage to him in a turn and it goes out, and he has to light it again."),
              ("Haldan's Hammer", "From 50% health he brings it down on whoever's got the most health left, for {dmg:hammer} Fire damage, halved if they're braced, and {dmg:splash} to everybody next to them. He says who."),
              ("Whatever You Let Go Of", "All the way through, whenever a good thing wears off one of you, he's got it: {v:holds}% more damage for 3 turns, up to 5 times."),
-             ("Empty Hands", "Below 25% health he hits 2 people every turn for {dmg:bare} Shadow damage, and he's 25% quicker."))
+             ("Nothing Left to Hold", "Below 25% health he hits 2 people every turn for {dmg:bare} Shadow damage, and he's 25% quicker."))
     HEARD = "\"Whatever anybody else lets go of,\" you say to him. \"They've let go. You can as well.\" The hands turn over, and they're empty. \"Then who's got it?\" says Nobody's King. You don't know what to say. Somebody puts a hand in his. After a moment, it holds on."
 
     def begin(self):
@@ -910,7 +911,7 @@ class Nobody(King):
         self.burn = 0
         self.lost_since("lamp")
         if phase == 4:
-            self.effect_on(self.boss, "et_bare", "Empty Hands", 999, kind="buff", stat_mods={"haste": 25})
+            self.effect_on(self.boss, "et_bare", "Nothing Left to Hold", 999, kind="buff", stat_mods={"haste": 25})
         unwarn(self.engine, "et_aim")
 
     def sig(self):
@@ -920,7 +921,7 @@ class Nobody(King):
             if self.tele_due("anchor") if self.telegraphed("anchor") else None:
                 there = [a for a in self.people() if _row(a) == self.way]
                 for a in there:
-                    self.strike(a, self.ANCHOR / (2 if braced(a) else 1), "frost")
+                    self.strike(a, self.ANCHOR, "frost")
                 if there:
                     swap(self, random.choice(there), self.DRAG, "Dragged")
                 self.say_next("anchor", f"Sigvat's Anchor goes through the {self.way} row, and it brings somebody back with it.", "There it goes again.")
@@ -937,7 +938,7 @@ class Nobody(King):
                 self.hit_all(self.LAMP * self.burn, "holy")
         elif self.phase == 3:
             if self.aim is not None and self.aim.is_alive():
-                self.strike(self.aim, self.HAMMER / (2 if braced(self.aim) else 1), "fire")
+                self.strike(self.aim, self.HAMMER, "fire")
                 for a in [a for a in self.people() if a is not self.aim and _row(a) == _row(self.aim)]:
                     self.strike(a, self.SPLASH, "fire")
                 self.aim = None
@@ -1084,7 +1085,7 @@ class Footman(Courtier):
 
 @boss("Marble Courtier")
 class MarbleCourtier(Courtier):
-    """A small one of Orvar's: it's got plates on, and it takes several of you to get them off."""
+    """A small one of Vemund's: it's got plates on, and it takes several of you to get them off."""
     HELLO = ("There's a statue of a lady with a fan. She shuts it.",)
 
     def start(self):
@@ -1120,7 +1121,7 @@ class TapestryLion(Courtier):
         return super().boss_turn()
 
 
-@boss("Lady-in-Waiting")
+@boss("Lady of the Long Wait")
 class LadyInWaiting(Courtier):
     """She's been waiting. She mends the others while she does it."""
     HELLO = ("\"They won't be long,\" says the lady-in-waiting. She's got a needle in her hand, and she's been sewing the same cuff since before your country had a name.",)
@@ -1463,7 +1464,7 @@ class Weigher(Courtier):
 
 
 # ---------------------------------------------------------------------- the ones that the kings call in
-@boss("Drowned Crewman")
+@boss("Crewman of the Low Hall")
 class Crewman(Courtier):
     """There's room for him. There was always room."""
 

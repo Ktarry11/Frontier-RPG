@@ -47,6 +47,8 @@ def party(tier, name=None, raid=None):
 def gear(name, tier):
     """The gear they've got by the time they stand in front of this one: a raid's last bosses are met in some of what the raid drops, as Normal's are."""
     cap = party(tier, name)[0]
+    if [name] in F.RAIDS["eighteen_thrones"][1]:                       # the large one comes after the other three on every difficulty
+        return cap + 3
     return cap + 3 if 75 <= F.GOALS.get(name, (69,))[0] < 85 else cap
 
 

@@ -269,6 +269,12 @@ class PortalManager:
                 (80, 0): ("The Fallen Bluff: The Black Sun", 70, 133),
             },
             "The Fallen Bluff: The Black Sun": {(70, 139): ("The Fallen Bluff: The High Rise", 80, 6)},
+            # THE EIGHTEEN THRONES (tools/handbuilt_eighteen_thrones.py), T2's large raid: a hall with four doors at the end of it (raids.json "doors")
+            "Kongsfall": {(171, 30): ("The Eighteen Thrones", 88, 6)},
+            "The Eighteen Thrones": {(88, 0): ("Kongsfall", 171, 35), (24, 195): ("The Eighteen Thrones: The Low Thrones", 98, 6), (66, 195): ("The Eighteen Thrones: The High Thrones", 95, 6),
+                                     (110, 195): ("The Eighteen Thrones: The Lit Thrones", 90, 6), (152, 195): ("The Eighteen Thrones: The Last Throne", 85, 6)},
+            "The Eighteen Thrones: The Low Thrones": {(98, 0): ("The Eighteen Thrones", 24, 187)}, "The Eighteen Thrones: The High Thrones": {(95, 0): ("The Eighteen Thrones", 66, 187)},
+            "The Eighteen Thrones: The Lit Thrones": {(90, 0): ("The Eighteen Thrones", 110, 187)}, "The Eighteen Thrones: The Last Throne": {(85, 0): ("The Eighteen Thrones", 152, 187)},
             # HIMMELHVAL (tools/handbuilt_himmelhval.py), the first T2 raid: up the ladder in Hjarteslag, and then down, and down (raids.json "doors")
             "Hjarteslag": {(188, 146): ("Himmelhval", 44, 113)},
             "Himmelhval": {(44, 121): ("Hjarteslag", 188, 150), (166, 121): ("Himmelhval: The Cutting Floor", 90, 6)},

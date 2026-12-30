@@ -387,6 +387,17 @@ PAIRS = {
     ("Himmelhval: The Red Halls", "Himmelhval: The Cutting Floor"): "ent_hv_wound",
     ("Himmelhval: The Red Halls", "Himmelhval: The Heart"): "ent_hv_pearl",
     ("Himmelhval: The Heart", "Himmelhval: The Red Halls"): "ent_hv_pearl",
+    # the Eighteen Thrones (tools/handbuilt_eighteen_thrones.py)
+    ("Kongsfall", "The Eighteen Thrones"): "ent_et_kings_doors",
+    ("The Eighteen Thrones", "Kongsfall"): "ent_et_kings_doors",
+    ("The Eighteen Thrones", "The Eighteen Thrones: The Low Thrones"): "ent_sea_lastglow_gate",
+    ("The Eighteen Thrones: The Low Thrones", "The Eighteen Thrones"): "ent_sea_lastglow_gate",
+    ("The Eighteen Thrones", "The Eighteen Thrones: The High Thrones"): "ent_gate_ae_marble_arch",
+    ("The Eighteen Thrones: The High Thrones", "The Eighteen Thrones"): "ent_gate_ae_marble_arch",
+    ("The Eighteen Thrones", "The Eighteen Thrones: The Lit Thrones"): "ent_town_ae_ceremonial_gate",
+    ("The Eighteen Thrones: The Lit Thrones", "The Eighteen Thrones"): "ent_town_ae_ceremonial_gate",
+    ("The Eighteen Thrones", "The Eighteen Thrones: The Last Throne"): "ent_gate_firmament",
+    ("The Eighteen Thrones: The Last Throne", "The Eighteen Thrones"): "ent_gate_firmament",
     # Longfall (tools/handbuilt_longfall.py)
     ("The Lantern Trench", "Longfall"): "ent_lf_rope",
     ("Longfall", "The Lantern Trench"): "ent_lf_rope",

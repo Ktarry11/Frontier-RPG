@@ -62,6 +62,7 @@ def _load():
     from combat.encounters import sunless_call  # noqa: F401  (the Sunless Call, the Tempest raid)
     from combat.encounters import fallen_bluff  # noqa: F401  (the Fallen Bluff, the largest T1 raid)
     from combat.encounters import underforge  # noqa: F401  (the Underforge of the First House, the Celestial raid)
+    from combat.encounters import eighteen_thrones  # noqa: F401  (the Eighteen Thrones, T2's large raid)
     from combat.encounters import t2_hunts  # noqa: F401  (the nine of Thunvald, out in the open, tier 2)
     from combat.encounters import longfall  # noqa: F401  (Longfall, the third T2 raid)
     from combat.encounters import three_nights  # noqa: F401  (the Three Nights, the second T2 raid)

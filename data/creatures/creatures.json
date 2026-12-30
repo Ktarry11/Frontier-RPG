@@ -70188,6 +70188,885 @@
         "health": 1.0,
         "damage": 10
       }
+    },
+    "Vemund, the Marble King": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "et_vemund__the_marble_king",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "hall",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Footman of the Eighteen": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_footman_of_the_eighteen",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "hall",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Marble Courtier": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_marble_courtier",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "hall",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Tapestry Lion": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_tapestry_lion",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "hall",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Lady of the Long Wait": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_lady_of_the_long_wait",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "hall",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Halberdier of the Long Hall": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_halberdier_of_the_long_hall",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "hall",
+      "raid_elite": true,
+      "tune": {
+        "health": 3.4,
+        "damage": 12
+      }
+    },
+    "Sigvat, the Drowned King": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "et_sigvat__the_drowned_king",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "low",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Sverker, the Weeping King": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "et_sverker__the_weeping_king",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "low",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Arnbjorn, the Mire King": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "et_arnbjorn__the_mire_king",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "low",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Roald, the Harvest King": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "et_roald__the_harvest_king",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "low",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Drowned Harbormaster": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_drowned_harbormaster",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "low",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Rain-Sodden Mourner": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_rain_sodden_mourner",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "low",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Bog Candle": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_bog_candle",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "low",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Mire Ox": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_mire_ox",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "low",
+      "raid_elite": true,
+      "tune": {
+        "health": 3.4,
+        "damage": 12
+      }
+    },
+    "Straw Reaper": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_straw_reaper",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "low",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Eirvind Hartsblood": {
+      "template": "humanoid_ranged",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "et_eirvind_hartsblood",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "high",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Hrodgar Stormcrown": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "et_hrodgar_stormcrown",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "high",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Thorkel, the Winter King": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "et_thorkel__the_winter_king",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "high",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Huntress of the Red Wood": {
+      "template": "humanoid_ranged",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_huntress_of_the_red_wood",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "high",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Stag of Four Seasons": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_stag_of_four_seasons",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "high",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Stormcrown Lancer": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_stormcrown_lancer",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "high",
+      "raid_elite": true,
+      "tune": {
+        "health": 3.4,
+        "damage": 12
+      }
+    },
+    "Straggler From the Ring": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_straggler_from_the_ring",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "high",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "White Owl of the Watch": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_white_owl_of_the_watch",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "high",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Haldan Emberhand": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "et_haldan_emberhand",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "lit",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Aurvald, Light of Lysby": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "et_aurvald__light_of_lysby",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "lit",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Vardulf Chainbearer": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "et_vardulf_chainbearer",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "lit",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Emberhand Smith": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_emberhand_smith",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "lit",
+      "raid_elite": true,
+      "tune": {
+        "health": 3.4,
+        "damage": 12
+      }
+    },
+    "Lamp That Won't Go Out": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_lamp_that_won_t_go_out",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "lit",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Wax Chamberlain": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_wax_chamberlain",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "lit",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Loose Length of Chain": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_loose_length_of_chain",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "lit",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Hauler of the Fourth Chain": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_hauler_of_the_fourth_chain",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "lit",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Nobody's King": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "et_nobody_s_king",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "last",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "The Oath of Eighteen": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "et_the_oath_of_eighteen",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "last",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Guard in a Coat of Stars": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_guard_in_a_coat_of_stars",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "last",
+      "raid_elite": true,
+      "tune": {
+        "health": 3.4,
+        "damage": 12
+      }
+    },
+    "Promise With Nobody In It": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_promise_with_nobody_in_it",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "last",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "One of Eighteen Voices": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_one_of_eighteen_voices",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "last",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Splinter of the Crown": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_splinter_of_the_crown",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "last",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Weigher of Oaths": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_weigher_of_oaths",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "last",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Marble Kingsman": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_marble_kingsman",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "hall",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Sluice of the Low Hall": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_sluice_of_the_low_hall",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "low",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Marsh Light": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_marsh_light",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "low",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Kind Light": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_kind_light",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "low",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Marsh Hands": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_marsh_hands",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "low",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Standing Sheaf": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_standing_sheaf",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "low",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Thicket of Thorns": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_thicket_of_thorns",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "high",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Ball of Lightning": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_ball_of_lightning",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "high",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Block of Old Ice": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_block_of_old_ice",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "high",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "New Link": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_new_link",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "lit",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Lamp of Lysby": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_lamp_of_lysby",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "lit",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Chain Hand": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_chain_hand",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "lit",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Facet of the Oath": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_facet_of_the_oath",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "last",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Crewman of the Low Hall": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_crewman_of_the_low_hall",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "low",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Hartsblood Hound": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "et_hartsblood_hound",
+      "raid": "eighteen_thrones",
+      "quest_only": true,
+      "where": "high",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
     }
   }
 }

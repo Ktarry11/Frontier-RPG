@@ -242,7 +242,7 @@ def audit(quests, drop_rows):
             elif qid not in (next(x for x in quests if x["quest_id"] == nx).get("excludes_quests") or []):
                 bad.append(f"{qid} excludes {nx}, but not the other way round")
         for nx in [q.get("next_quest_id")] + list(q.get("requires_quests") or []):
-            if nx and nx not in ids:
+            if nx and nx not in ids and not any(f'"quest_id": "{nx}"' in p.read_text(encoding="utf-8") for p in (ROOT / "data/quests").glob("*.json")):          # one zone's quest can wait on another's
                 bad.append(f"{qid}: refers to {nx}, which this pass doesn't define")
         if re.search(r"\b(two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\d+)\s+"
                      r"(haunch\w*|pelt\w*|snare\w*|hide\w*|scroll\w*|resin|lump\w*|cut\w*|fur|relic\w*|page\w*|"

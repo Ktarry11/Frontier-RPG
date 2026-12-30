@@ -59,9 +59,14 @@ GOALS.update({"Haldan, the Forge King": (85, 0.7, 17, 5.0), **{n: _T2 for n in (
 GOALS.update({"Gholm Shellbreaker": (85, 0.7, 17, 5.0), **{n: _T2 for n in ("Moragh the Lurker", "Velissa Blacktide")}, "Uthgar, King of the Deep": (86, 0.4, 23, 5.0)})
 GOALS.update({n: _T2 for n in ("Steingrund, the Walking Mountain", "Valkra, the Thunderbird", "Azhar of the Golden Mask", "Kagemori, the Moonlit Blade", "Amberis, the Hive Queen", "Cindrak, the Comet Drake",
                                "Brannok of the Lava", "Mahagan the War Elephant", "Skagrath the Kraken")})
-STARS = {"t2_hunts": 66, "himmelhval": 66, "three_nights": 66, "longfall": 66}
+#: the large raid of tier 2 (item level 89) is met in what the three before it drop
+_T89 = (86, 0.6, 18, 5.0)
+GOALS.update({"Vemund, the Marble King": (86, 0.7, 17, 5.0), **{n: _T89 for n in ("Sigvat, the Drowned King", "Sverker, the Weeping King", "Arnbjorn, the Mire King", "Roald, the Harvest King", "Eirvind Hartsblood", "Hrodgar Stormcrown", "Thorkel, the Winter King",
+                                                                          "Haldan Emberhand", "Aurvald, Light of Lysby", "Vardulf Chainbearer")}, "Nobody's King": (86, 0.5, 20, 5.0), "The Oath of Eighteen": (89, 0.45, 24, 5.0)})
+STARS = {"eighteen_thrones": 66, "t2_hunts": 66, "himmelhval": 66, "three_nights": 66, "longfall": 66}
 UF, SC = "The Underforge of the First House", "The Sunless Call"
 RAIDS = {
+    "eighteen_thrones": ("The Eighteen Thrones", [["Vemund, the Marble King"], ["Sigvat, the Drowned King"], ["Sverker, the Weeping King"], ["Arnbjorn, the Mire King"], ["Roald, the Harvest King"], ["Eirvind Hartsblood"], ["Hrodgar Stormcrown"], ["Thorkel, the Winter King"], ["Haldan Emberhand"], ["Aurvald, Light of Lysby"], ["Vardulf Chainbearer"], ["Nobody's King"], ["The Oath of Eighteen"]]),
     "longfall": ("Longfall", [["Gholm Shellbreaker"], ["Moragh the Lurker"], ["Velissa Blacktide"], ["Uthgar, King of the Deep"]]),
     "three_nights": ("The Three Nights", [["Haldan, the Forge King"], ["The Kings' Champions"], ["High King Eystein"], ["Nidgrim, the House-Eater"], ["Aurvald, the Lantern King"], ["Morkvind, the Night Lord"],
                                           ["Vigmar, the Last Giant"], ["Himmelhval, the Broken Chain"]]),
@@ -191,7 +196,7 @@ def fit_trash(rig, raid, zone, per):
 
     def run(policy="smart", start=0, n=per):
         use()
-        rows = [rig.many(zone, list(g), 85 if raid in STARS else 69, n, policy, start) for g in groups]
+        rows = [rig.many(zone, list(g), 86 if raid == "eighteen_thrones" else 85 if raid in STARS else 69, n, policy, start) for g in groups]
         return [st.mean(r[i] for r in rows) for i in range(3)], rows
 
     row["damage"] *= 0.6
@@ -289,7 +294,7 @@ def main():
                 continue
             if a.report:
                 cells = []
-                for policy, cap in ((("careless", 85), ("smart", 85), ("smart", 86)) if raid in STARS else (("careless", 69), ("smart", 69), ("smart", 72), ("smart", 75))):
+                for policy, cap in ((("careless", 86), ("smart", 86), ("smart", 89)) if raid == "eighteen_thrones" else (("careless", 85), ("smart", 85), ("smart", 86)) if raid in STARS else (("careless", 69), ("smart", 69), ("smart", 72), ("smart", 75))):
                     w, d, t = rig.many(zone, names, cap, a.fights, policy, start=50)
                     cells.append(f"{policy} {cap}: {w:4.0%} {d:.1f} dead {t:3.0f}")
                 print(f"{names[0][:28]:29s}" + "  |  ".join(cells), flush=True)

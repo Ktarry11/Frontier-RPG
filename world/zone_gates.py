@@ -89,6 +89,7 @@ ZONE_NEEDS_RAID = {z: _THUNVALD for z in (
     "Himmelhval", "Himmelhval: The Cutting Floor", "Himmelhval: The Red Halls", "Himmelhval: The Heart",          # the first T2 raid (docs/himmelhval_raid.md)
     "The Three Nights", "The Three Nights: No Lamps Lit", "The Three Nights: The Last of the Ground",          # and the second
     "Longfall", "Longfall: The Ship on Her Side",          # and the third
+    "The Eighteen Thrones", "The Eighteen Thrones: The Low Thrones", "The Eighteen Thrones: The High Thrones", "The Eighteen Thrones: The Lit Thrones", "The Eighteen Thrones: The Last Throne",          # the large one
     "The Nine of Thunvald",          # not a map: the Atlas's page for the nine who stand out in the open (docs/t2_hunts.md)
     # the mythic wings (docs/mythic_design.md)
     "The Upturned Keel: The Crow's Nest", "The Hollow Reeve: The Right-Hand Pocket", "The Tithe Barn: The Tenth Part", "The Ninth Mill: The Old Pair",
@@ -99,6 +100,7 @@ ZONE_NEEDS_RAID = {z: _THUNVALD for z in (
 )}
 #: what each of the ways in looks like until then
 _RAID_REFUSALS = {
+    "The Eighteen Thrones": "They're as high as a mast, and they're shut. There isn't a handle. You put your ear against the gold, and there are people breathing, right on the other side.",
     "Barskog": "It's a stair. It goes up the side of the mountain, and every step's taller than you are. You get your fingers over the edge of the first one, and you hang there for a bit, and you drop off again. You'd want to be a good deal stronger than this. There's a long scratch in the stone, up at the top, where somebody else gave up.",
     "Sunnavang": "There's a zeppelin tied up here that hasn't got a number on it. You get as far as the ladder, and a goblin leans out. \"We go at noon,\" he says. You wait until noon. \"We go when it *clears,*\" he says, and he looks at the sky, and he pulls up the ladder. There's one very big cloud up there, and it hasn't moved all day.",
     "The Three Nights": "There's a crack in the wall back here, and there are two more inside it. They won't hold still. You put your hand out, and it's cold, and then it's warm, and then somebody pulls you back by the collar. \"Not that one,\" they say. \"Not yet.\"",
@@ -167,6 +169,7 @@ ZONE_FALLBACK = {
     "The Brine Marches": ("Booty Bay", 97, 36),
     "The Glow Plains": ("Booty Bay", 97, 36),
     "The Lantern Trench": ("Booty Bay", 97, 36),
+    **{z: ("Kongsfall", 171, 35) for z in ("The Eighteen Thrones", "The Eighteen Thrones: The Low Thrones", "The Eighteen Thrones: The High Thrones", "The Eighteen Thrones: The Lit Thrones", "The Eighteen Thrones: The Last Throne")},
     **{z: ("The Lantern Trench", 90, 134) for z in ("Longfall", "Longfall: The Ship on Her Side")},
     "Bellmoor": ("Booty Bay", 97, 36),
     "Tidelight": ("Booty Bay", 97, 36),

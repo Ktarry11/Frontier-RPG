@@ -273,6 +273,13 @@ PRIZES = {
         ("Handkerchief of a Very Old Druid", "back", "cloth", "w_big", "He says that it was the pollen."),
         ("Ring of Getting to the End", "ring", ACC, "t_parry", "There's a bad bit in the middle. You go round it, and you come out by the light."),
     ]),
+    "kon_let_go_now": (0.12, [                         # the Eighteen Thrones'
+        ("Socks of the Lantern King", "feet", "cloth", "m_holy", "He came out in them. He says that he won't be needing them where he's going, and it's bed."),
+        ("Word From Home", "main_hand", "mace_1h", "c_pen", "You'd got one for each of them. You said it kindly."),
+        ("Net That Caught a King", "back", "cloth", "a_pen", "Dypnatt sent it with their love. There's a crown-shaped hole in it."),
+        ("Ring of the Other End", "ring", ACC, "s_ap", "Nobody's pulling."),
+        ("Chain-Weight, Set Down", "two_hand", "mace_2h", "p_crit", "It took four of you to get it off his arm."),
+    ]),
     "kon_eighteen_keyholes": (0.13, [
         ("Greatsword of a King's Second", "two_hand", "sword_2h", "s_bighit", "He's stood outside that door with it since they went in."),
         ("Doorkeeper's Crossbow", "ranged", "crossbow", "a_big", "It's never been loosed. He'd only have to put it down, and the line would go on by."),

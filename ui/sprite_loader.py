@@ -391,7 +391,7 @@ MOUNT_LENGTH_TILES = {
     "bone_white_kodo": 5.0, "steamwheedle_runabout": 3.4, "tidecaller_sea_turtle": 4.6, "dread_elk_of_felwood": 4.0,
     "sunreach_hawkstrider": 3.8, "ashen_nightmare": 4.1,
     # the raids' (sheets RM1 and RM2, 24 Dec 2026): bigger than most, because of where they come from
-    "unhinged": 4.2, "shade_of_the_hush": 4.4, "caged_thunder": 4.6, "eclipse_kodo": 5.0, "pearl_ray_of_the_lee": 4.2, "elk_of_every_window": 4.4, "anchor_backed_turtle": 4.0, "least_coil": 3.7,
+    "unhinged": 4.2, "shade_of_the_hush": 4.4, "caged_thunder": 4.6, "eclipse_kodo": 5.0, "pearl_ray_of_the_lee": 4.2, "elk_of_every_window": 4.4, "anchor_backed_turtle": 4.0, "marble_destrier": 4.3, "least_coil": 3.7,
     "red_glass_destrier": 4.0, "wolf_that_fell_upward": 4.5, "festival_fox": 4.1, "moon_drowned_moth": 4.3,
     "freewater_oryx": 3.8, "unjoined_own_camel": 3.8, "long_hunt_smoke_stag": 4.1,
 }

@@ -1042,6 +1042,9 @@ def _build_all_zones():
     from tools import handbuilt_himmelhval as dhv            # Himmelhval, the first T2 raid (world/raid.py), four maps
     for _n in dhv.FLOORS:
         zones[_n] = _map(_n, lambda: dhv.generate_floor(_n))
+    from tools import handbuilt_eighteen_thrones as det     # the Eighteen Thrones, T2's large raid, five maps
+    for _n in det.FLOORS:
+        zones[_n] = _map(_n, lambda: det.generate_floor(_n))
     from tools import handbuilt_longfall as dlf              # Longfall, the third T2 raid, two maps
     for _n in dlf.FLOORS:
         zones[_n] = _map(_n, lambda: dlf.generate_floor(_n))

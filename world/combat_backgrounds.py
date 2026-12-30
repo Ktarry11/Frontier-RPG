@@ -327,6 +327,7 @@ ZONE_BACKGROUND = {
     "The Survivors' Cave": "cave_warm",
     "Western Mulgore": "mulgore",
     "The Venture Co. Mine": "cave_warm",
+    "The Eighteen Thrones": "et_door", "The Eighteen Thrones: The Low Thrones": "et_rain", "The Eighteen Thrones: The High Thrones": "et_wood", "The Eighteen Thrones: The Lit Thrones": "et_forge", "The Eighteen Thrones: The Last Throne": "et_last",          # the large one
     "Longfall": "lf_field", "Longfall: The Ship on Her Side": "lf_hall",
     "The Three Nights": "tn_causeway", "The Three Nights: No Lamps Lit": "tn_street", "The Three Nights: The Last of the Ground": "tn_step",          # the second (tools/raid_scenes.py)
     "Himmelhval": "th_hvalship",                     # the first T2 raid (docs/himmelhval_raid.md)

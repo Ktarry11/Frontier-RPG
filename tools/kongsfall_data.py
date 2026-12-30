@@ -12,7 +12,8 @@ AUD, GOLD, SKY = TW.AUDIENCE, TW.GOLD, TW.NOROCK
 PARENT, DEEPS = LAND, "handbuilt_home_kongsfall_deeps"
 OPEN = {LAND: "handbuilt_home_kongsfall"}
 ZONE_LEVELS = {LAND: [60, 60], AUD: [60, 60], GOLD: [60, 60], SKY: [60, 60]}
-QUEST_MAPS = {"sotviken": ("tools.handbuilt_home_sotviken", "START", None)}
+QUEST_MAPS = {"sotviken": ("tools.handbuilt_home_sotviken", "START", None), "the_eighteen_thrones": (None, None, ("Kongsfall", "The Eighteen Thrones")),
+              "the_eighteen_thrones:_the_lit_thrones": (None, None, ("Kongsfall", "The Eighteen Thrones: The Lit Thrones")), "the_eighteen_thrones:_the_last_throne": (None, None, ("Kongsfall", "The Eighteen Thrones: The Last Throne"))}
 REWARD_START = 460
 LIFT, QUEST_LIFT = 25, 22            # rares and bosses 85, quests 83 and 84
 
