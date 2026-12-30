@@ -75,6 +75,50 @@
       "armor_value": 173,
       "identity": "storm",
       "stat_template": "int_caster"
+    },
+    {
+      "name": "Bloodsand Hauberk",
+      "slot": "chest",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "agility": 8
+      },
+      "secondary_stats": {
+        "attack_power": 20,
+        "crit_chance_physical": 8
+      },
+      "armor_value": 204,
+      "stat_template": "agi_physical",
+      "identity": "hunter_crit",
+      "armor_type": "mail",
+      "set_id": "rs_bloodsand",
+      "icon_id": "gear_road_bloodsand_hauberk"
+    },
+    {
+      "name": "Right Hand of the Crowd",
+      "slot": "main_hand",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "strength": 8,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "attack_power": 22
+      },
+      "armor_value": 0,
+      "stat_template": "str_physical",
+      "identity": "strength",
+      "weapon_type": "axe_1h",
+      "weapon_damage_min": 71,
+      "weapon_damage_max": 96,
+      "attack_speed": 2.6,
+      "flavor_text": "There's half of a hinge along the back of the blade.",
+      "set_id": "rs_crowdhands",
+      "icon_id": "gear_road_right_hand_of_the_crowd"
     }
   ],
   "Grateward Mok'tal": [
@@ -151,6 +195,26 @@
       "armor_value": 88,
       "identity": "feral",
       "stat_template": "agi_physical"
+    },
+    {
+      "name": "Bloodsand Greaves",
+      "slot": "feet",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "agility": 5
+      },
+      "secondary_stats": {
+        "attack_power": 15,
+        "crit_chance_physical": 5
+      },
+      "armor_value": 141,
+      "stat_template": "agi_physical",
+      "identity": "hunter_crit",
+      "armor_type": "mail",
+      "set_id": "rs_bloodsand",
+      "icon_id": "gear_road_bloodsand_greaves"
     }
   ],
   "Rakjan the Ribcracker": [
@@ -227,6 +291,50 @@
       "armor_value": 0,
       "identity": "high_healer",
       "stat_template": "spi_healer"
+    },
+    {
+      "name": "Bloodsand Grips",
+      "slot": "hands",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "agility": 6
+      },
+      "secondary_stats": {
+        "attack_power": 14,
+        "crit_chance_physical": 6
+      },
+      "armor_value": 145,
+      "stat_template": "agi_physical",
+      "identity": "hunter_crit",
+      "armor_type": "mail",
+      "set_id": "rs_bloodsand",
+      "icon_id": "gear_road_bloodsand_grips"
+    },
+    {
+      "name": "Left Hand of the Crowd",
+      "slot": "main_hand",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "strength": 9,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "attack_power": 22
+      },
+      "armor_value": 0,
+      "stat_template": "str_physical",
+      "identity": "strength",
+      "weapon_type": "axe_1h",
+      "weapon_damage_min": 72,
+      "weapon_damage_max": 98,
+      "attack_speed": 2.6,
+      "flavor_text": "There's half of a hinge along the back of the blade.",
+      "set_id": "rs_crowdhands",
+      "icon_id": "gear_road_left_hand_of_the_crowd"
     }
   ],
   "Zul'gar Hammerfall": [
@@ -298,6 +406,26 @@
       },
       "secondary_stats": {},
       "armor_value": 25
+    },
+    {
+      "name": "Bloodsand Spaulders",
+      "slot": "shoulder",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "agility": 7
+      },
+      "secondary_stats": {
+        "attack_power": 19,
+        "crit_chance_physical": 7
+      },
+      "armor_value": 177,
+      "stat_template": "agi_physical",
+      "identity": "hunter_crit",
+      "armor_type": "mail",
+      "set_id": "rs_bloodsand",
+      "icon_id": "gear_road_bloodsand_spaulders"
     }
   ],
   "Jen'shala, the House Favourite": [
@@ -371,6 +499,26 @@
       "secondary_stats": {
         "healing_power": 18
       }
+    },
+    {
+      "name": "Bloodsand Legguards",
+      "slot": "legs",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "agility": 8
+      },
+      "secondary_stats": {
+        "attack_power": 23,
+        "crit_chance_physical": 8
+      },
+      "armor_value": 215,
+      "stat_template": "agi_physical",
+      "identity": "hunter_crit",
+      "armor_type": "mail",
+      "set_id": "rs_bloodsand",
+      "icon_id": "gear_road_bloodsand_legguards"
     }
   ]
 }

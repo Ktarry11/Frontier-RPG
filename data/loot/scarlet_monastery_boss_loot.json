@@ -776,6 +776,31 @@
       "item_id": "sm_armoury_chain_coif",
       "identity": "agility",
       "set_id": "ds_sm_chain"
+    },
+    {
+      "name": "Standard of the Crusade",
+      "slot": "off_hand",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "stamina": 9,
+        "strength": 3
+      },
+      "secondary_stats": {
+        "block_value": 8
+      },
+      "armor_value": 408,
+      "stat_template": "str_physical",
+      "identity": "shield_tank",
+      "weapon_type": "shield",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 47,
+      "flavor_text": "He'd written it down as lost.",
+      "set_id": "rs_colors",
+      "icon_id": "gear_road_standard_of_the_crusade"
     }
   ],
   "Smithmaster Corra Bellweather": [
@@ -839,6 +864,30 @@
       "stat_template": "spi_healer",
       "item_id": "sm_quenching_gloves",
       "identity": "spirit_healer"
+    },
+    {
+      "name": "Crusade-Forged Blade",
+      "slot": "main_hand",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "hit_rating": 6,
+        "defense_rating": 7
+      },
+      "armor_value": 18,
+      "stat_template": "str_physical",
+      "identity": "tank_weapon",
+      "weapon_type": "sword_1h",
+      "weapon_damage_min": 72,
+      "weapon_damage_max": 98,
+      "attack_speed": 2.6,
+      "flavor_text": "She made two hundred, and she signed this one.",
+      "set_id": "rs_colors",
+      "icon_id": "gear_road_crusade_forged_blade"
     }
   ],
   "Master-at-Arms Dorran Pike": [
@@ -1027,6 +1076,30 @@
       "item_id": "sm_signet_of_the_chapel_gardens",
       "armor_value": 0,
       "identity": "healer"
+    },
+    {
+      "name": "Matins",
+      "slot": "main_hand",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "intellect": 6,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 28
+      },
+      "armor_value": 0,
+      "stat_template": "spi_healer",
+      "identity": "high_healer",
+      "weapon_type": "mace_1h",
+      "weapon_damage_min": 76,
+      "weapon_damage_max": 102,
+      "attack_speed": 2.8,
+      "flavor_text": "It's rung a good many people awake.",
+      "set_id": "rs_matins",
+      "icon_id": "gear_road_matins"
     }
   ],
   "Captain Elric Stane": [
@@ -1214,6 +1287,30 @@
       "item_id": "sm_pew_worn_boots",
       "identity": "bear",
       "spread_role": "tank"
+    },
+    {
+      "name": "Evensong",
+      "slot": "off_hand",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "intellect": 6,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 26
+      },
+      "armor_value": 0,
+      "stat_template": "spi_healer",
+      "identity": "high_healer",
+      "weapon_type": "tome",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "flavor_text": "The last page is a lullaby.",
+      "set_id": "rs_matins",
+      "icon_id": "gear_road_evensong"
     }
   ],
   "High Inquisitor Whitemane": [

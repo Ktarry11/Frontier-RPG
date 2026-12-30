@@ -972,13 +972,18 @@ class InventoryScreen(BaseScreen):
     weapon_panel = None
 
     def _open_weapon(self, subject, pos):
-        """A right-click on a class weapon, worn or in the bags, opens its panel."""
+        """A right-click on a class weapon, worn or in the bags, opens its panel. On half of a weapon it joins it to the other half, and on a joined one it takes it apart (world/joined_weapons.py)."""
         from world.class_weapons import of
         bag = self._bag_source(subject)
         item = next((subject.equipment.get_equipped(k) for k, r in self.slot_rects.items() if r.collidepoint(pos)), None)
         if item is None and self.active_tab == "gear":
             shown = self._shown_inventory(bag)
             item = next((bag.inventory[shown[i]] for i, r in enumerate(self.inventory_rects) if r.collidepoint(pos) and i < len(shown)), None)
+        from world import joined_weapons as JW
+        if item is not None and (JW.is_joined(item) or JW.whole_of(item)):
+            _ok, words = (JW.part if JW.is_joined(item) else JW.join)(subject, item, bag)
+            self.equip_error, self.equip_error_timer, self.selected_item = words, 4.0, None
+            return True
         if item is None or not of(item):
             return False
         from ui.class_weapon_panel import ClassWeaponPanel
@@ -1763,6 +1768,9 @@ class InventoryScreen(BaseScreen):
         story_lines = {}
         if getattr(item, "class_weapon", None):
             _next = [("Right-click it to change its form or make it stronger.", "class")]
+        from world.joined_weapons import card_line as _join_line
+        if _join_line(item):
+            _next = [(_join_line(item), "class")]
         # what kind of thing it is, bold and green under the name, as WoW's cards do (Kyle, 24 Dec 2026: "Make the heroic Tag or the storied tag bold and green")
         tag_lines = card_tags(item)
         lines[1:1] = tag_lines

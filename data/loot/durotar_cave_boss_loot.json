@@ -484,6 +484,26 @@
       },
       "label": "Tome (Int)",
       "attack_speed": 0.0
+    },
+    {
+      "name": "Shrinekeeper's Sandals",
+      "slot": "feet",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "primary_stats": {
+        "intellect": 4,
+        "stamina": 3
+      },
+      "secondary_stats": {
+        "spell_power": 5
+      },
+      "armor_value": 18,
+      "stat_template": "int_caster",
+      "identity": "starter_caster",
+      "armor_type": "cloth",
+      "set_id": "rs_shrinekeeper",
+      "icon_id": "gear_road_shrinekeepers_sandals"
     }
   ],
   "Captain Silas Blackwake": [
@@ -550,6 +570,26 @@
       "secondary_stats": {
         "spell_power": 4
       }
+    },
+    {
+      "name": "Shrinekeeper's Cord",
+      "slot": "waist",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "primary_stats": {
+        "intellect": 4,
+        "stamina": 3
+      },
+      "secondary_stats": {
+        "spell_power": 5
+      },
+      "armor_value": 18,
+      "stat_template": "int_caster",
+      "identity": "starter_caster",
+      "armor_type": "cloth",
+      "set_id": "rs_shrinekeeper",
+      "icon_id": "gear_road_shrinekeepers_cord"
     }
   ],
   "Ves'thalla the Shrinekeeper": [
@@ -615,6 +655,26 @@
       },
       "armor_type": "leather",
       "armor_value": 36
+    },
+    {
+      "name": "Shrinekeeper's Robe",
+      "slot": "chest",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "primary_stats": {
+        "intellect": 6,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "spell_power": 7
+      },
+      "armor_value": 26,
+      "stat_template": "int_caster",
+      "identity": "starter_caster",
+      "armor_type": "cloth",
+      "set_id": "rs_shrinekeeper",
+      "icon_id": "gear_road_shrinekeepers_robe"
     }
   ]
 }

@@ -2477,6 +2477,1439 @@
           }
         }
       }
+    },
+    "rs_shrinekeeper": {
+      "name": "The Shrinekeeper's Vestments",
+      "road": true,
+      "pieces": {
+        "feet": "Shrinekeeper's Sandals",
+        "waist": "Shrinekeeper's Cord",
+        "chest": "Shrinekeeper's Robe"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "intellect": 2
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 14,
+            "icd": 4,
+            "describe": "Your damaging spells have a 14% chance to strike up to 1 other enemies for 30% as much Frost damage. Can't happen again for 4 turns.",
+            "splash_damage": {
+              "pct": 0.3,
+              "school": "frost",
+              "max_targets": 1
+            }
+          }
+        }
+      }
+    },
+    "rs_galewing": {
+      "name": "Galewing's Plumage",
+      "road": true,
+      "pieces": {
+        "hands": "Galewing Grips",
+        "shoulder": "Galewing Mantle",
+        "feet": "Galewing Treads",
+        "waist": "Galewing Cinch",
+        "chest": "Galewing Jerkin"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "agility": 2
+          }
+        },
+        "3": {
+          "stats": {
+            "dodge_rating": 2
+          }
+        },
+        "5": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 16,
+            "icd": 5,
+            "describe": "Your critical strikes have a 16% chance to give you 5% more haste for 3 turns. Can't happen again for 5 turns.",
+            "apply_effect": {
+              "effect_id": "set_updraft",
+              "name": "Updraft",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {
+                "haste": 50
+              },
+              "on_target": false
+            }
+          }
+        }
+      }
+    },
+    "rs_cinderlink": {
+      "name": "Cinderlink Battlegear",
+      "road": true,
+      "pieces": {
+        "feet": "Cinderlink Boots",
+        "waist": "Cinderlink Belt",
+        "hands": "Cinderlink Gauntlets",
+        "legs": "Cinderlink Leggings",
+        "chest": "Cinderlink Hauberk"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "strength": 3
+          }
+        },
+        "3": {
+          "stats": {
+            "stamina": 3
+          }
+        },
+        "5": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 14,
+            "icd": 4,
+            "describe": "Your damaging abilities have a 14% chance to deal Fire damage equal to 50% of your attack power over 3 turns. Can't happen again for 4 turns.",
+            "apply_effect": {
+              "effect_id": "set_cinderlink",
+              "name": "Cinderlink",
+              "effect_type": "dot",
+              "duration": 3,
+              "potency": 0,
+              "damage_school": "fire",
+              "power": "attack",
+              "power_coef": 0.5,
+              "on_target": true
+            }
+          }
+        }
+      }
+    },
+    "rs_greenmouth": {
+      "name": "Greenmouth Harness",
+      "road": true,
+      "pieces": {
+        "waist": "Greenmouth Belt",
+        "legs": "Greenmouth Leggings",
+        "chest": "Greenmouth Jerkin",
+        "feet": "Greenmouth Footpads",
+        "hands": "Greenmouth Gloves"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "agility": 4
+          }
+        },
+        "3": {
+          "stats": {
+            "stamina": 4
+          }
+        },
+        "5": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 16,
+            "icd": 4,
+            "describe": "Your damaging abilities have a 16% chance to deal Nature damage equal to 60% of your attack power over 3 turns. Can't happen again for 4 turns.",
+            "apply_effect": {
+              "effect_id": "set_green_venom",
+              "name": "Green Venom",
+              "effect_type": "dot",
+              "duration": 3,
+              "potency": 0,
+              "damage_school": "nature",
+              "power": "attack",
+              "power_coef": 0.6,
+              "on_target": true
+            }
+          }
+        }
+      }
+    },
+    "rs_broodshell": {
+      "name": "Carapace of the Broodspiral",
+      "road": true,
+      "pieces": {
+        "feet": "Broodshell Sabatons",
+        "legs": "Broodshell Legguards",
+        "hands": "Broodshell Gauntlets",
+        "waist": "Broodshell Girdle",
+        "chest": "Broodshell Breastplate"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "stamina": 4
+          }
+        },
+        "3": {
+          "stats": {
+            "defense_rating": 5
+          }
+        },
+        "5": {
+          "proc": {
+            "trigger": "on_damage_taken",
+            "chance": 12,
+            "icd": 6,
+            "describe": "When you're struck you have a 12% chance to absorb damage equal to 7% of your maximum health for 3 turns. Can't happen again for 6 turns.",
+            "apply_effect": {
+              "effect_id": "set_hardened_shell",
+              "name": "Hardened Shell",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {},
+              "absorb_pct_max_health": 0.07,
+              "on_target": false
+            }
+          }
+        }
+      }
+    },
+    "rs_moonsworn": {
+      "name": "Moonsworn Regalia",
+      "road": true,
+      "pieces": {
+        "feet": "Moonsworn Slippers",
+        "hands": "Moonsworn Handwraps",
+        "waist": "Moonsworn Cord",
+        "shoulder": "Moonsworn Mantle",
+        "chest": "Moonsworn Robe"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 8
+          }
+        },
+        "3": {
+          "stats": {
+            "intellect": 5
+          }
+        },
+        "5": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 14,
+            "icd": 4,
+            "describe": "Your damaging spells have a 14% chance to make the enemy deal 8% less damage for 2 turns. Can't happen again for 4 turns.",
+            "apply_effect": {
+              "effect_id": "set_arugal_s_whisper",
+              "name": "Arugal's Whisper",
+              "effect_type": "debuff",
+              "duration": 2,
+              "stat_mods": {
+                "damage_dealt_pct": -8
+              },
+              "on_target": true
+            }
+          }
+        }
+      }
+    },
+    "rs_jailer": {
+      "name": "The Jailer's Harness",
+      "road": true,
+      "pieces": {
+        "feet": "Jailer's Greaves",
+        "wrist": "Jailer's Vambraces",
+        "hands": "Jailer's Grips",
+        "waist": "Jailer's Keyring Belt",
+        "chest": "Jailer's Breastplate"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "strength": 7
+          }
+        },
+        "3": {
+          "stats": {
+            "attack_power": 14
+          }
+        },
+        "5": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 16,
+            "icd": 5,
+            "describe": "Your critical strikes have a 16% chance to make the enemy take 4% more damage for 3 turns. Can't happen again for 5 turns.",
+            "apply_effect": {
+              "effect_id": "set_under_lock_and_key",
+              "name": "Under Lock and Key",
+              "effect_type": "debuff",
+              "duration": 3,
+              "stat_mods": {
+                "damage_taken_pct": 0.04
+              },
+              "on_target": true
+            }
+          }
+        }
+      }
+    },
+    "rs_stormdusk": {
+      "name": "Stormdusk Chain",
+      "road": true,
+      "pieces": {
+        "feet": "Stormdusk Boots",
+        "wrist": "Stormdusk Bracers",
+        "shoulder": "Stormdusk Spaulders",
+        "legs": "Stormdusk Kilt",
+        "chest": "Stormdusk Hauberk"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 12
+          }
+        },
+        "3": {
+          "stats": {
+            "crit_chance_spell": 7
+          }
+        },
+        "5": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 16,
+            "icd": 4,
+            "describe": "Your damaging spells have a 16% chance to strike up to 2 other enemies for 40% as much Nature damage. Can't happen again for 4 turns.",
+            "splash_damage": {
+              "pct": 0.4,
+              "school": "nature",
+              "max_targets": 2
+            }
+          }
+        }
+      }
+    },
+    "rs_plaguewarden": {
+      "name": "Vigil of the Last Ward",
+      "road": true,
+      "pieces": {
+        "feet": "Plaguewarden's Sabatons",
+        "waist": "Plaguewarden's Girdle",
+        "hands": "Plaguewarden's Gauntlets",
+        "legs": "Plaguewarden's Legplates",
+        "chest": "Plaguewarden's Breastplate"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "healing_power": 20
+          }
+        },
+        "3": {
+          "stats": {
+            "intellect": 8
+          }
+        },
+        "5": {
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 14,
+            "icd": 5,
+            "describe": "Your heals have a 14% chance to shield the ally, absorbing 6% of their maximum health for 3 turns. Can't happen again for 5 turns.",
+            "apply_effect": {
+              "effect_id": "set_held_the_ward",
+              "name": "Held the Ward",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {},
+              "absorb_pct_max_health": 0.06,
+              "on_healed": true,
+              "on_target": false
+            }
+          }
+        }
+      }
+    },
+    "rs_crownleaf": {
+      "name": "Crownleaf Raiment",
+      "road": true,
+      "pieces": {
+        "feet": "Crownleaf Treads",
+        "hands": "Crownleaf Gloves",
+        "waist": "Crownleaf Belt",
+        "shoulder": "Crownleaf Mantle",
+        "chest": "Crownleaf Tunic"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "healing_power": 19
+          }
+        },
+        "3": {
+          "stats": {
+            "spirit": 8
+          }
+        },
+        "5": {
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 16,
+            "icd": 4,
+            "describe": "Your heals have a 16% chance to heal up to 2 other allies for 30% as much. Can't happen again for 4 turns.",
+            "splash_heal": {
+              "pct": 0.3,
+              "max_targets": 2
+            }
+          }
+        }
+      }
+    },
+    "rs_upperhall": {
+      "name": "Watch of the Upper Hall",
+      "road": true,
+      "pieces": {
+        "feet": "Hallwarden's Sabatons",
+        "wrist": "Hallwarden's Vambraces",
+        "legs": "Hallwarden's Legguards",
+        "chest": "Hallwarden's Breastplate"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "stamina": 8
+          }
+        },
+        "3": {
+          "stats": {
+            "parry_rating": 8
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_damage_taken",
+            "chance": 14,
+            "icd": 5,
+            "describe": "When you're struck you have a 14% chance to make the enemy deal 8% less damage for 3 turns. Can't happen again for 5 turns.",
+            "apply_effect": {
+              "effect_id": "set_cold_shoulder",
+              "name": "Cold Shoulder",
+              "effect_type": "debuff",
+              "duration": 3,
+              "stat_mods": {
+                "damage_dealt_pct": -8
+              },
+              "on_target": true
+            }
+          }
+        }
+      }
+    },
+    "rs_bloodsand": {
+      "name": "Champion of the Blood Sand",
+      "road": true,
+      "pieces": {
+        "feet": "Bloodsand Greaves",
+        "hands": "Bloodsand Grips",
+        "shoulder": "Bloodsand Spaulders",
+        "legs": "Bloodsand Legguards",
+        "chest": "Bloodsand Hauberk"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "agility": 10
+          }
+        },
+        "3": {
+          "stats": {
+            "crit_chance_physical": 9
+          }
+        },
+        "5": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 16,
+            "icd": 6,
+            "describe": "Your critical strikes have a 16% chance to give you 6% more damage for 3 turns. Can't happen again for 6 turns.",
+            "apply_effect": {
+              "effect_id": "set_roar_of_the_crowd",
+              "name": "Roar of the Crowd",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {
+                "damage_dealt_pct": 6
+              },
+              "on_target": false
+            }
+          }
+        }
+      }
+    },
+    "rs_unwritten": {
+      "name": "Regalia of the Unwritten",
+      "road": true,
+      "pieces": {
+        "feet": "Unwritten Slippers",
+        "wrist": "Unwritten Cuffs",
+        "hands": "Unwritten Gloves",
+        "waist": "Unwritten Sash",
+        "chest": "Unwritten Robe"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 16
+          }
+        },
+        "3": {
+          "stats": {
+            "crit_chance_spell": 9
+          }
+        },
+        "5": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 12,
+            "icd": 5,
+            "describe": "Your damaging spells have a 12% chance to give you 6% more damage for 3 turns. Can't happen again for 5 turns.",
+            "apply_effect": {
+              "effect_id": "set_ink_still_wet",
+              "name": "Ink Still Wet",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {
+                "damage_dealt_pct": 6
+              },
+              "on_target": false
+            }
+          }
+        }
+      }
+    },
+    "rs_blackflag": {
+      "name": "The Black Flag",
+      "road": true,
+      "pieces": {
+        "feet": "Black Flag Boots",
+        "hands": "Black Flag Gloves",
+        "legs": "Black Flag Breeches",
+        "chest": "Black Flag Coat"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 21
+          }
+        },
+        "3": {
+          "stats": {
+            "crit_chance_physical": 10
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 14,
+            "icd": 4,
+            "describe": "Your critical strikes have a 14% chance to strike again at once with a free attack. Can't happen again for 4 turns.",
+            "extra_attack": true
+          }
+        }
+      }
+    },
+    "rs_stormrigged": {
+      "name": "Storm-Rigged Mail",
+      "road": true,
+      "pieces": {
+        "feet": "Storm-Rigged Boots",
+        "waist": "Storm-Rigged Girdle",
+        "hands": "Storm-Rigged Gauntlets",
+        "legs": "Storm-Rigged Legguards",
+        "chest": "Storm-Rigged Hauberk"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 26
+          }
+        },
+        "3": {
+          "stats": {
+            "haste": 11
+          }
+        },
+        "5": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 18,
+            "icd": 4,
+            "describe": "Your critical strikes have an 18% chance to strike up to 2 other enemies for 40% as much Nature damage. Can't happen again for 4 turns.",
+            "splash_damage": {
+              "pct": 0.4,
+              "school": "nature",
+              "max_targets": 2
+            }
+          }
+        }
+      }
+    },
+    "rs_starcounter": {
+      "name": "The Star-Counter's Vestments",
+      "road": true,
+      "pieces": {
+        "feet": "Star-Counter's Slippers",
+        "wrist": "Star-Counter's Cuffs",
+        "waist": "Star-Counter's Sash",
+        "head": "Star-Counter's Cowl",
+        "chest": "Star-Counter's Robe"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "healing_power": 35
+          }
+        },
+        "3": {
+          "stats": {
+            "mp5": 5
+          }
+        },
+        "5": {
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 18,
+            "icd": 4,
+            "describe": "Your heals have an 18% chance to heal the ally again for 180% of your healing power over 3 turns. Can't happen again for 4 turns.",
+            "apply_effect": {
+              "effect_id": "set_starlight",
+              "name": "Starlight",
+              "effect_type": "hot",
+              "duration": 3,
+              "heal_total": 0,
+              "heal_power_coef": 1.8,
+              "on_healed": true,
+              "on_target": false
+            }
+          }
+        }
+      }
+    },
+    "rs_resonant": {
+      "name": "Resonant Regalia",
+      "road": true,
+      "pieces": {
+        "feet": "Resonant Sandals",
+        "hands": "Resonant Gloves",
+        "shoulder": "Resonant Mantle",
+        "legs": "Resonant Leggings",
+        "chest": "Resonant Robe"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 24
+          }
+        },
+        "3": {
+          "stats": {
+            "haste": 13
+          }
+        },
+        "5": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 12,
+            "icd": 4,
+            "describe": "Your damaging spells have a 12% chance to restore 4% of your maximum mana. Can't happen again for 4 turns.",
+            "grant_resource": {
+              "resource": "mana",
+              "pct_max": 0.04
+            }
+          }
+        }
+      }
+    },
+    "rs_stonehide": {
+      "name": "Stonehide Harness",
+      "road": true,
+      "pieces": {
+        "feet": "Stonehide Footguards",
+        "hands": "Stonehide Grips",
+        "waist": "Stonehide Belt",
+        "shoulder": "Stonehide Shoulderguards",
+        "chest": "Stonehide Tunic"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "stamina": 12
+          }
+        },
+        "3": {
+          "stats": {
+            "dodge_rating": 12
+          }
+        },
+        "5": {
+          "proc": {
+            "trigger": "on_damage_taken",
+            "chance": 12,
+            "icd": 6,
+            "describe": "When you're struck you have a 12% chance to absorb damage equal to 8% of your maximum health for 3 turns. Can't happen again for 6 turns.",
+            "apply_effect": {
+              "effect_id": "set_stone_skin",
+              "name": "Stone Skin",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {},
+              "absorb_pct_max_health": 0.08,
+              "on_target": false
+            }
+          }
+        }
+      }
+    },
+    "rs_oathburnt": {
+      "name": "Oathburnt Regalia",
+      "road": true,
+      "pieces": {
+        "feet": "Oathburnt Slippers",
+        "hands": "Oathburnt Wraps",
+        "waist": "Oathburnt Sash",
+        "shoulder": "Oathburnt Mantle",
+        "chest": "Oathburnt Robe"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 25
+          }
+        },
+        "3": {
+          "stats": {
+            "stamina": 13
+          }
+        },
+        "5": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 16,
+            "icd": 3,
+            "describe": "Your damaging spells have a 16% chance to heal you for 35% of the damage. Can't happen again for 3 turns.",
+            "leech_pct": 0.35
+          }
+        }
+      }
+    },
+    "rs_ashforged": {
+      "name": "Ashforged Warplate",
+      "road": true,
+      "pieces": {
+        "feet": "Ashforged Sabatons",
+        "hands": "Ashforged Gauntlets",
+        "waist": "Ashforged Girdle",
+        "head": "Ashforged Helm",
+        "chest": "Ashforged Breastplate"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "strength": 16
+          }
+        },
+        "3": {
+          "stats": {
+            "crit_chance_physical": 14
+          }
+        },
+        "5": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 18,
+            "icd": 4,
+            "describe": "Your critical strikes have an 18% chance to strike up to 3 other enemies for 45% as much Fire damage. Can't happen again for 4 turns.",
+            "splash_damage": {
+              "pct": 0.45,
+              "school": "fire",
+              "max_targets": 3
+            }
+          }
+        }
+      }
+    },
+    "rs_thunderbeak": {
+      "name": "Thunderbeak's Quarry",
+      "road": true,
+      "pieces": {
+        "feet": "Quarry-Runner's Boots",
+        "shoulder": "Quarry-Runner's Mantle",
+        "waist": "Quarry-Runner's Links"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "strength": 2
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 12,
+            "icd": 5,
+            "describe": "Your damaging abilities have a 12% chance to give you 4% more haste for 3 turns. Can't happen again for 5 turns.",
+            "apply_effect": {
+              "effect_id": "set_on_the_wind",
+              "name": "On the Wind",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {
+                "haste": 40
+              },
+              "on_target": false
+            }
+          }
+        }
+      }
+    },
+    "rs_hedgecourt": {
+      "name": "The Hedge Court",
+      "road": true,
+      "pieces": {
+        "head": "Hedge Court Crown",
+        "hands": "Hedge Court Gloves",
+        "chest": "Hedge Court Gown"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 7
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 14,
+            "icd": 4,
+            "describe": "Your damaging spells have a 14% chance to deal Nature damage equal to 180% of your spell power over 3 turns. Can't happen again for 4 turns.",
+            "apply_effect": {
+              "effect_id": "set_bramble",
+              "name": "Bramble",
+              "effect_type": "dot",
+              "duration": 3,
+              "potency": 0,
+              "damage_school": "nature",
+              "power": "spell",
+              "power_coef": 1.8,
+              "on_target": true
+            }
+          }
+        }
+      }
+    },
+    "rs_moonstalker": {
+      "name": "Moonstalker's Garb",
+      "road": true,
+      "pieces": {
+        "feet": "Moonstalker's Boots",
+        "wrist": "Moonstalker's Bracers",
+        "chest": "Moonstalker's Tunic"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "agility": 6
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 16,
+            "icd": 5,
+            "describe": "Your critical strikes have a 16% chance to give you 5% more critical strike chance for 3 turns. Can't happen again for 5 turns.",
+            "apply_effect": {
+              "effect_id": "set_moonstalker",
+              "name": "Moonstalker",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {
+                "crit_chance_physical": 50
+              },
+              "on_target": false
+            }
+          }
+        }
+      }
+    },
+    "rs_craghunter": {
+      "name": "The Crag Hunter",
+      "road": true,
+      "pieces": {
+        "hands": "Crag Hunter's Grips",
+        "waist": "Crag Hunter's Belt",
+        "shoulder": "Crag Hunter's Shoulders"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 15
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 16,
+            "icd": 5,
+            "describe": "Your critical strikes have a 16% chance to make the enemy take 4% more damage for 3 turns. Can't happen again for 5 turns.",
+            "apply_effect": {
+              "effect_id": "set_crag_hunter_s_mark",
+              "name": "Crag Hunter's Mark",
+              "effect_type": "debuff",
+              "duration": 3,
+              "stat_mods": {
+                "damage_taken_pct": 0.04
+              },
+              "on_target": true
+            }
+          }
+        }
+      }
+    },
+    "rs_drownedthane": {
+      "name": "The Drowned Thane's Plate",
+      "road": true,
+      "pieces": {
+        "hands": "Drowned Thane's Gauntlets",
+        "head": "Drowned Thane's Helm",
+        "legs": "Drowned Thane's Legplates"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "stamina": 8
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_taken",
+            "chance": 14,
+            "icd": 5,
+            "describe": "When you're struck you have a 14% chance to make the enemy deal 8% less damage for 3 turns. Can't happen again for 5 turns.",
+            "apply_effect": {
+              "effect_id": "set_bog_cold",
+              "name": "Bog Cold",
+              "effect_type": "debuff",
+              "duration": 3,
+              "stat_mods": {
+                "damage_dealt_pct": -8
+              },
+              "on_target": true
+            }
+          }
+        }
+      }
+    },
+    "rs_threekhans": {
+      "name": "The Three Khans",
+      "road": true,
+      "pieces": {
+        "wrist": "Hratha's War-Bracers",
+        "waist": "Shaka's War-Belt",
+        "shoulder": "Jehn's War-Mantle"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "strength": 9
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 12,
+            "icd": 5,
+            "describe": "Your damaging abilities have a 12% chance to give you 6% more damage for 3 turns. Can't happen again for 5 turns.",
+            "apply_effect": {
+              "effect_id": "set_three_hooves",
+              "name": "Three Hooves",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {
+                "damage_dealt_pct": 6
+              },
+              "on_target": false
+            }
+          }
+        }
+      }
+    },
+    "rs_bellmourning": {
+      "name": "Mourning for the Drownbell",
+      "road": true,
+      "pieces": {
+        "wrist": "Mourner's Cuffs",
+        "waist": "Mourner's Sash",
+        "head": "Mourner's Veil"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "healing_power": 29
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 14,
+            "icd": 5,
+            "describe": "Your heals have a 14% chance to shield the ally, absorbing 6% of their maximum health for 3 turns. Can't happen again for 5 turns.",
+            "apply_effect": {
+              "effect_id": "set_one_last_toll",
+              "name": "One Last Toll",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {},
+              "absorb_pct_max_health": 0.06,
+              "on_healed": true,
+              "on_target": false
+            }
+          }
+        }
+      }
+    },
+    "rs_hematos": {
+      "name": "Heart of Hematos",
+      "road": true,
+      "pieces": {
+        "hands": "Hematite Gloves",
+        "shoulder": "Hematite Mantle",
+        "chest": "Hematite Robe"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 20
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 16,
+            "icd": 4,
+            "describe": "Your damaging spells have a 16% chance to strike up to 3 other enemies for 45% as much Fire damage. Can't happen again for 4 turns.",
+            "splash_damage": {
+              "pct": 0.45,
+              "school": "fire",
+              "max_targets": 3
+            }
+          }
+        }
+      }
+    },
+    "rs_wildcourt": {
+      "name": "The Wild Court",
+      "road": true,
+      "pieces": {
+        "hands": "Wild Court Paws",
+        "feet": "Wild Court Treads",
+        "chest": "Wild Court Hide"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "agility": 13
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 14,
+            "icd": 4,
+            "describe": "Your critical strikes have a 14% chance to strike again at once with a free attack. Can't happen again for 4 turns.",
+            "extra_attack": true
+          }
+        }
+      }
+    },
+    "rs_onetwo": {
+      "name": "The Old One-Two",
+      "road": true,
+      "pieces": {
+        "main_hand": "Pitbreaker's Left",
+        "off_hand": "Pitbreaker's Right"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "strength": 3
+          },
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 12,
+            "icd": 5,
+            "describe": "Your critical strikes have a 12% chance to strike again at once with a free attack. Can't happen again for 5 turns.",
+            "extra_attack": true
+          }
+        }
+      }
+    },
+    "rs_spinners": {
+      "name": "The Two Spinners",
+      "road": true,
+      "pieces": {
+        "main_hand": "Skitter's Needle",
+        "off_hand": "Silka's Needle"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "agility": 3
+          },
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 16,
+            "icd": 4,
+            "describe": "Your damaging abilities have a 16% chance to deal Nature damage equal to 60% of your attack power over 3 turns. Can't happen again for 4 turns.",
+            "apply_effect": {
+              "effect_id": "set_spinner_s_venom",
+              "name": "Spinner's Venom",
+              "effect_type": "dot",
+              "duration": 3,
+              "potency": 0,
+              "damage_school": "nature",
+              "power": "attack",
+              "power_coef": 0.6,
+              "on_target": true
+            }
+          }
+        }
+      }
+    },
+    "rs_overdue": {
+      "name": "Long Overdue",
+      "road": true,
+      "pieces": {
+        "ranged": "The Proctor's Pointer",
+        "off_hand": "Book Nobody Brought Back"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 6
+          },
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 12,
+            "icd": 5,
+            "describe": "Your damaging spells have a 12% chance to give you 5% more spell critical strike chance for 3 turns. Can't happen again for 5 turns.",
+            "apply_effect": {
+              "effect_id": "set_late_fee",
+              "name": "Late Fee",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {
+                "crit_chance_spell": 50
+              },
+              "on_target": false
+            }
+          }
+        }
+      }
+    },
+    "rs_colors": {
+      "name": "Colors of the Crusade",
+      "road": true,
+      "pieces": {
+        "main_hand": "Crusade-Forged Blade",
+        "off_hand": "Standard of the Crusade"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "stamina": 8
+          },
+          "proc": {
+            "trigger": "on_damage_taken",
+            "chance": 12,
+            "icd": 6,
+            "describe": "When you're struck you have a 12% chance to absorb damage equal to 8% of your maximum health for 3 turns. Can't happen again for 6 turns.",
+            "apply_effect": {
+              "effect_id": "set_hold_the_line",
+              "name": "Hold the Line",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {},
+              "absorb_pct_max_health": 0.08,
+              "on_target": false
+            }
+          }
+        }
+      }
+    },
+    "rs_portstarboard": {
+      "name": "Port and Starboard",
+      "road": true,
+      "pieces": {
+        "main_hand": "Port",
+        "off_hand": "Starboard"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 20
+          },
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 16,
+            "icd": 5,
+            "describe": "Your critical strikes have a 16% chance to give you 6% more haste for 3 turns. Can't happen again for 5 turns.",
+            "apply_effect": {
+              "effect_id": "set_sea_legs",
+              "name": "Sea Legs",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {
+                "haste": 60
+              },
+              "on_target": false
+            }
+          }
+        }
+      }
+    },
+    "rs_matins": {
+      "name": "Matins and Evensong",
+      "road": true,
+      "pieces": {
+        "main_hand": "Matins",
+        "off_hand": "Evensong"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "healing_power": 26
+          },
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 18,
+            "icd": 4,
+            "describe": "Your heals have an 18% chance to heal the ally again for 160% of your healing power over 3 turns. Can't happen again for 4 turns.",
+            "apply_effect": {
+              "effect_id": "set_office_of_the_day",
+              "name": "Office of the Day",
+              "effect_type": "hot",
+              "duration": 3,
+              "heal_total": 0,
+              "heal_power_coef": 1.6,
+              "on_healed": true,
+              "on_target": false
+            }
+          }
+        }
+      }
+    },
+    "rs_tilldeath": {
+      "name": "Till Death",
+      "road": true,
+      "pieces": {
+        "ranged": "Vyletongue's Proposal",
+        "ring1": "Thessala's Answer"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "agility": 12
+          },
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 16,
+            "icd": 5,
+            "describe": "Your critical strikes have a 16% chance to make the enemy take 5% more damage for 3 turns. Can't happen again for 5 turns.",
+            "apply_effect": {
+              "effect_id": "set_thorn_wed",
+              "name": "Thorn-Wed",
+              "effect_type": "debuff",
+              "duration": 3,
+              "stat_mods": {
+                "damage_taken_pct": 0.05
+              },
+              "on_target": true
+            }
+          }
+        }
+      }
+    },
+    "rs_palemoon": {
+      "name": "Two Halves of the Pale Moon",
+      "road": true,
+      "pieces": {
+        "main_hand": "Crescent of the Pale Moon",
+        "off_hand": "Eye of the Pale Moon"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 8
+          },
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 14,
+            "icd": 4,
+            "describe": "Your damaging spells have a 14% chance to make the enemy deal 6% less damage for 2 turns. Can't happen again for 4 turns.",
+            "apply_effect": {
+              "effect_id": "set_moonstruck",
+              "name": "Moonstruck",
+              "effect_type": "debuff",
+              "duration": 2,
+              "stat_mods": {
+                "damage_dealt_pct": -6
+              },
+              "on_target": true
+            }
+          }
+        }
+      }
+    },
+    "rs_tusks": {
+      "name": "The Tusks of Agamaggan",
+      "road": true,
+      "pieces": {
+        "main_hand": "Agamaggan's Left Tusk",
+        "off_hand": "Agamaggan's Right Tusk"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "agility": 8
+          },
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 14,
+            "icd": 4,
+            "describe": "Your damaging abilities have a 14% chance to deal Nature damage equal to 60% of your attack power over 3 turns. Can't happen again for 4 turns.",
+            "apply_effect": {
+              "effect_id": "set_agamaggan_s_anger",
+              "name": "Agamaggan's Anger",
+              "effect_type": "dot",
+              "duration": 3,
+              "potency": 0,
+              "damage_school": "nature",
+              "power": "attack",
+              "power_coef": 0.6,
+              "on_target": true
+            }
+          }
+        }
+      }
+    },
+    "rs_crowdhands": {
+      "name": "The Hands of the Crowd",
+      "road": true,
+      "pieces": {
+        "main_hand": "Left Hand of the Crowd",
+        "off_hand": "Right Hand of the Crowd"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "strength": 9
+          },
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 16,
+            "icd": 5,
+            "describe": "Your critical strikes have a 16% chance to give you 5% more damage for 3 turns. Can't happen again for 5 turns.",
+            "apply_effect": {
+              "effect_id": "set_again__again_",
+              "name": "Again! Again!",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {
+                "damage_dealt_pct": 5
+              },
+              "on_target": false
+            }
+          }
+        }
+      }
+    },
+    "rs_firstkeeper": {
+      "name": "The First Keeper's Key",
+      "road": true,
+      "pieces": {
+        "main_hand": "Shaft of the First Keeper",
+        "off_hand": "Disc of the First Keeper"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "healing_power": 27
+          },
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 16,
+            "icd": 4,
+            "describe": "Your heals have a 16% chance to heal up to 2 other allies for 25% as much. Can't happen again for 4 turns.",
+            "splash_heal": {
+              "pct": 0.25,
+              "max_targets": 2
+            }
+          }
+        }
+      }
+    },
+    "rs_brothers": {
+      "name": "The Two Brothers",
+      "road": true,
+      "pieces": {
+        "main_hand": "Zuvali, the Elder Brother",
+        "off_hand": "Tamjuk, the Younger Brother"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 29
+          },
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 14,
+            "icd": 3,
+            "describe": "Your damaging abilities have a 14% chance to heal you for 25% of the damage. Can't happen again for 3 turns.",
+            "leech_pct": 0.25
+          }
+        }
+      }
+    },
+    "rs_morrun": {
+      "name": "Morrun's Hammer and Anvil",
+      "road": true,
+      "pieces": {
+        "main_hand": "Morrun's Hammer",
+        "off_hand": "Morrun's Anvil"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "stamina": 13
+          },
+          "proc": {
+            "trigger": "on_damage_taken",
+            "chance": 12,
+            "icd": 6,
+            "describe": "When you're struck you have a 12% chance to absorb damage equal to 8% of your maximum health for 3 turns. Can't happen again for 6 turns.",
+            "apply_effect": {
+              "effect_id": "set_tempered",
+              "name": "Tempered",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {},
+              "absorb_pct_max_health": 0.08,
+              "on_target": false
+            }
+          }
+        }
+      }
     }
   }
 }

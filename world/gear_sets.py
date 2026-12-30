@@ -60,8 +60,12 @@ def get(set_id):
 def worn_slots(character, set_id):
     """The slots in which this character is wearing a piece of the set."""
     slots = getattr(getattr(character, "equipment", None), "slots", None) or {}
-    return [slot for slot, item in slots.items()
-            if item is not None and getattr(item, "set_id", None) == set_id]
+    out = [slot for slot, item in slots.items()
+           if item is not None and getattr(item, "set_id", None) == set_id]
+    if (get(set_id) or {}).get("road"):            # a pair's two weapons go in either hand, and two of the same one isn't a pair (tools/build_road_sets.py)
+        seen = set()
+        out = [s for s in out if not (slots[s].name in seen or seen.add(slots[s].name))]
+    return out
 
 
 def count(character, set_id):
@@ -289,7 +293,7 @@ def tooltip_lines(item, character=None):
         title += f" - {kinds[shown].get('label', shown.title())}"
     lines = [(f"{title} ({len(worn)}/{len(pieces)})", "title")]
     for slot, name in pieces.items():
-        lines.append((f"  {name}", "have" if slot in worn else "missing"))
+        lines.append((f"  {name}", "have" if slot in worn and kinds or any(slots[w].name == name for w in worn) else "missing"))          # by name: a ring or a blade can be on either hand
     # what the bonus gives: at the strength it has now for one that's earned, and at this piece's for one that isn't yet
     from world.raid_tiers import TIERS, index, scaled_bonus
     tiers = sorted((index(getattr(slots[slot], "raid_tier", None)) for slot in worn), reverse=True)

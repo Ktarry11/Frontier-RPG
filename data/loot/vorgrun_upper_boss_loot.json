@@ -77,6 +77,26 @@
       "stat_template": "int_caster",
       "item_id": "vhu_frozen_post_sash",
       "identity": "frost"
+    },
+    {
+      "name": "Hallwarden's Sabatons",
+      "slot": "feet",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "stamina": 8,
+        "strength": 3
+      },
+      "secondary_stats": {
+        "block_value": 7
+      },
+      "armor_value": 207,
+      "stat_template": "str_physical",
+      "identity": "shield_tank",
+      "armor_type": "plate",
+      "set_id": "rs_upperhall",
+      "icon_id": "gear_road_hallwardens_sabatons"
     }
   ],
   "The Tomb-Choir": [
@@ -157,6 +177,26 @@
       "stat_template": "str_physical",
       "item_id": "vhu_wrong_note_girdle",
       "identity": "strength"
+    },
+    {
+      "name": "Hallwarden's Vambraces",
+      "slot": "wrist",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "stamina": 8,
+        "strength": 3
+      },
+      "secondary_stats": {
+        "block_value": 8
+      },
+      "armor_value": 212,
+      "stat_template": "str_physical",
+      "identity": "shield_tank",
+      "armor_type": "plate",
+      "set_id": "rs_upperhall",
+      "icon_id": "gear_road_hallwardens_vambraces"
     }
   ],
   "Keeper Saldrun": [
@@ -240,6 +280,26 @@
       "stat_template": "spi_healer",
       "item_id": "vhu_chain_smiths_gloves",
       "identity": "high_healer"
+    },
+    {
+      "name": "Hallwarden's Legguards",
+      "slot": "legs",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "stamina": 12,
+        "strength": 4
+      },
+      "secondary_stats": {
+        "block_value": 11
+      },
+      "armor_value": 307,
+      "stat_template": "str_physical",
+      "identity": "shield_tank",
+      "armor_type": "plate",
+      "set_id": "rs_upperhall",
+      "icon_id": "gear_road_hallwardens_legguards"
     }
   ],
   "Queen Asvra the Frostcrowned": [
@@ -343,6 +403,26 @@
       "attack_speed": 3.6,
       "identity": "crusader",
       "stat_template": "str_int_hybrid"
+    },
+    {
+      "name": "Hallwarden's Breastplate",
+      "slot": "chest",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "stamina": 13,
+        "strength": 4
+      },
+      "secondary_stats": {
+        "block_value": 11
+      },
+      "armor_value": 315,
+      "stat_template": "str_physical",
+      "identity": "shield_tank",
+      "armor_type": "plate",
+      "set_id": "rs_upperhall",
+      "icon_id": "gear_road_hallwardens_breastplate"
     }
   ]
 }

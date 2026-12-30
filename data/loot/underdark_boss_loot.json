@@ -1030,6 +1030,26 @@
       "identity": "tank",
       "stat_template": "str_physical",
       "spread_role": "tank"
+    },
+    {
+      "name": "Unwritten Slippers",
+      "slot": "feet",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 20,
+        "crit_chance_spell": 7
+      },
+      "armor_value": 46,
+      "stat_template": "int_caster",
+      "identity": "arcane_crit",
+      "armor_type": "cloth",
+      "set_id": "rs_unwritten",
+      "icon_id": "gear_road_unwritten_slippers"
     }
   ],
   "The Second Copy": [
@@ -1108,6 +1128,26 @@
       "armor_value": 0,
       "identity": "strength_crit",
       "stat_template": "str_physical"
+    },
+    {
+      "name": "Unwritten Cuffs",
+      "slot": "wrist",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 20,
+        "crit_chance_spell": 7
+      },
+      "armor_value": 46,
+      "stat_template": "int_caster",
+      "identity": "arcane_crit",
+      "armor_type": "cloth",
+      "set_id": "rs_unwritten",
+      "icon_id": "gear_road_unwritten_cuffs"
     }
   ],
   "The Scriptor": [
@@ -1186,6 +1226,26 @@
       "armor_value": 152,
       "identity": "assassin",
       "stat_template": "agi_physical"
+    },
+    {
+      "name": "Unwritten Gloves",
+      "slot": "hands",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 21,
+        "crit_chance_spell": 7
+      },
+      "armor_value": 47,
+      "stat_template": "int_caster",
+      "identity": "arcane_crit",
+      "armor_type": "cloth",
+      "set_id": "rs_unwritten",
+      "icon_id": "gear_road_unwritten_gloves"
     }
   ],
   "Errata": [
@@ -1262,6 +1322,26 @@
       "armor_value": 0,
       "identity": "caster_crit",
       "stat_template": "int_caster"
+    },
+    {
+      "name": "Unwritten Sash",
+      "slot": "waist",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 21,
+        "crit_chance_spell": 7
+      },
+      "armor_value": 47,
+      "stat_template": "int_caster",
+      "identity": "arcane_crit",
+      "armor_type": "cloth",
+      "set_id": "rs_unwritten",
+      "icon_id": "gear_road_unwritten_sash"
     }
   ],
   "The Deep Bloom": [
@@ -1331,6 +1411,26 @@
       "secondary_stats": {
         "healing_power": 18
       }
+    },
+    {
+      "name": "Unwritten Robe",
+      "slot": "chest",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "primary_stats": {
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 30,
+        "crit_chance_spell": 10
+      },
+      "armor_value": 70,
+      "stat_template": "int_caster",
+      "identity": "arcane_crit",
+      "armor_type": "cloth",
+      "set_id": "rs_unwritten",
+      "icon_id": "gear_road_unwritten_robe"
     }
   ]
 }

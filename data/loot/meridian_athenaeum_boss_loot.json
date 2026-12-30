@@ -79,6 +79,29 @@
       "stat_template": "agi_physical",
       "item_id": "mai_hall_pass_bracers",
       "identity": "assassin"
+    },
+    {
+      "name": "The Proctor's Pointer",
+      "slot": "ranged",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "primary_stats": {
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "spell_power": 9
+      },
+      "armor_value": 0,
+      "stat_template": "int_caster",
+      "identity": "caster",
+      "weapon_type": "wand",
+      "weapon_damage_min": 36,
+      "weapon_damage_max": 49,
+      "attack_speed": 2.0,
+      "flavor_text": "It's tapped a great many desks.",
+      "set_id": "rs_overdue",
+      "icon_id": "gear_road_the_proctors_pointer"
     }
   ],
   "Astronomer Venn's Echo": [
@@ -235,6 +258,29 @@
       "item_id": "mai_bookbinders_mallet",
       "armor_value": 0,
       "identity": "strength"
+    },
+    {
+      "name": "Book Nobody Brought Back",
+      "slot": "off_hand",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 20,
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "spell_power": 13
+      },
+      "armor_value": 0,
+      "stat_template": "int_caster",
+      "identity": "caster",
+      "weapon_type": "tome",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "flavor_text": "Due the ninth of spring, four hundred years ago.",
+      "set_id": "rs_overdue",
+      "icon_id": "gear_road_book_nobody_brought_back"
     }
   ],
   "The Masterwork": [

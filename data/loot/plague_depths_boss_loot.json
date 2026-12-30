@@ -100,6 +100,25 @@
       "armor_value": 0,
       "identity": "strength",
       "stat_template": "str_physical"
+    },
+    {
+      "name": "Plaguewarden's Sabatons",
+      "slot": "feet",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "healing_power": 20
+      },
+      "armor_value": 185,
+      "stat_template": "spi_healer",
+      "identity": "plate_healer",
+      "armor_type": "plate",
+      "set_id": "rs_plaguewarden",
+      "icon_id": "gear_road_plaguewardens_sabatons"
     }
   ],
   "The Infected Noble": [
@@ -195,6 +214,25 @@
       "armor_value": 0,
       "identity": "spirit_healer",
       "stat_template": "spi_healer"
+    },
+    {
+      "name": "Plaguewarden's Girdle",
+      "slot": "waist",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "healing_power": 20
+      },
+      "armor_value": 190,
+      "stat_template": "spi_healer",
+      "identity": "plate_healer",
+      "armor_type": "plate",
+      "set_id": "rs_plaguewarden",
+      "icon_id": "gear_road_plaguewardens_girdle"
     }
   ],
   "Plague Keeper Voss": [
@@ -291,6 +329,25 @@
       "armor_value": 39,
       "identity": "caster",
       "stat_template": "spi_healer"
+    },
+    {
+      "name": "Plaguewarden's Gauntlets",
+      "slot": "hands",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "healing_power": 20
+      },
+      "armor_value": 190,
+      "stat_template": "spi_healer",
+      "identity": "plate_healer",
+      "armor_type": "plate",
+      "set_id": "rs_plaguewarden",
+      "icon_id": "gear_road_plaguewardens_gauntlets"
     }
   ],
   "Vile Plague Abomination": [
@@ -361,6 +418,25 @@
       },
       "armor_value": 367,
       "block_value": 42
+    },
+    {
+      "name": "Plaguewarden's Legplates",
+      "slot": "legs",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "healing_power": 30
+      },
+      "armor_value": 283,
+      "stat_template": "spi_healer",
+      "identity": "plate_healer",
+      "armor_type": "plate",
+      "set_id": "rs_plaguewarden",
+      "icon_id": "gear_road_plaguewardens_legplates"
     }
   ],
   "Dark Sorcerer Zul'keth": [
@@ -438,6 +514,25 @@
       "armor_value": 291,
       "identity": "strength_haste",
       "stat_template": "str_physical"
+    },
+    {
+      "name": "Plaguewarden's Breastplate",
+      "slot": "chest",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "healing_power": 31
+      },
+      "armor_value": 291,
+      "stat_template": "spi_healer",
+      "identity": "plate_healer",
+      "armor_type": "plate",
+      "set_id": "rs_plaguewarden",
+      "icon_id": "gear_road_plaguewardens_breastplate"
     }
   ]
 }

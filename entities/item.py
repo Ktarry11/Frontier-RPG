@@ -321,6 +321,10 @@ class Item:
         self.storied = None
         #: a CLASS WEAPON (world/class_weapons.py): {"id", "form", "rank", "kept"}
         self.class_weapon = None
+        #: two halves put together (world/joined_weapons.py): [the one half's own save, the other's]
+        self.joined = None
+        #: what had been put into the whole weapon before it was taken apart; one of the halves keeps it
+        self.whole = None
         #: from a heroic: the card says so (world/heroic.py heroic_def)
         self.heroic = False
         #: from a harder raid: "uncharted", "untamed" or "unbound" (world/raid_tiers.py)
@@ -459,6 +463,8 @@ class Item:
             "recipe_id": self.recipe_id,
             "storied": getattr(self, "storied", None),
             **({"class_weapon": self.class_weapon} if getattr(self, "class_weapon", None) else {}),
+            **({"joined": self.joined} if getattr(self, "joined", None) else {}),
+            **({"whole": self.whole} if getattr(self, "whole", None) else {}),
             "waymark_bound": bool(getattr(self, "waymark_bound", False)),
             **({"raid_tier": self.raid_tier} if getattr(self, "raid_tier", None) else {}),
             **({"heroic": self.heroic} if getattr(self, "heroic", False) else {}),       # True, or "mythic"
@@ -520,6 +526,8 @@ class Item:
         item.plain_effects = data.get("plain_effects")
         item.storied = data.get("storied")
         item.class_weapon = data.get("class_weapon")
+        item.joined = data.get("joined")
+        item.whole = data.get("whole")
         item.rework_count = int(data.get("rework_count", 0) or 0)
         item.rework_log = list(data.get("rework_log") or [])
         item.socket_bonus = dict(data.get("socket_bonus") or {})

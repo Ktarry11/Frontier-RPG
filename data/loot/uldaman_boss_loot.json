@@ -79,6 +79,30 @@
       "item_id": "uld_stonevault_fetish",
       "armor_value": 0,
       "identity": "agility"
+    },
+    {
+      "name": "Shaft of the First Keeper",
+      "slot": "main_hand",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "primary_stats": {
+        "intellect": 6,
+        "spirit": 6
+      },
+      "secondary_stats": {
+        "healing_power": 28
+      },
+      "armor_value": 0,
+      "stat_template": "spi_healer",
+      "identity": "high_healer",
+      "weapon_type": "mace_1h",
+      "weapon_damage_min": 77,
+      "weapon_damage_max": 104,
+      "attack_speed": 2.4,
+      "flavor_text": "It's a short staff with a slot cut in the top.",
+      "set_id": "rs_firstkeeper",
+      "icon_id": "gear_road_shaft_of_the_first_keeper"
     }
   ],
   "Galgann Firehammer": [
@@ -239,6 +263,30 @@
       "stat_template": "str_int_hybrid",
       "item_id": "uld_verdict_plate_legguards",
       "identity": "crusader"
+    },
+    {
+      "name": "Disc of the First Keeper",
+      "slot": "off_hand",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "primary_stats": {
+        "intellect": 6,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 27
+      },
+      "armor_value": 0,
+      "stat_template": "spi_healer",
+      "identity": "high_healer",
+      "weapon_type": "tome",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "flavor_text": "It's stone, and it hums when it's near the shaft.",
+      "set_id": "rs_firstkeeper",
+      "icon_id": "gear_road_disc_of_the_first_keeper"
     }
   ],
   "The Obsidian Sentinel": [

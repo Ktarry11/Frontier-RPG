@@ -75,6 +75,26 @@
       "armor_value": 0,
       "identity": "battlemage",
       "stat_template": "int_caster"
+    },
+    {
+      "name": "Moonstalker's Boots",
+      "slot": "feet",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "primary_stats": {
+        "agility": 4,
+        "stamina": 2
+      },
+      "secondary_stats": {
+        "attack_power": 12
+      },
+      "armor_value": 76,
+      "stat_template": "agi_physical",
+      "identity": "agility",
+      "armor_type": "leather",
+      "set_id": "rs_moonstalker",
+      "icon_id": "gear_road_moonstalkers_boots"
     }
   ],
   "Lord Malgan": [
@@ -401,6 +421,26 @@
       },
       "identity": "spirit_healer",
       "stat_template": "spi_healer"
+    },
+    {
+      "name": "Moonstalker's Bracers",
+      "slot": "wrist",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "agility": 5,
+        "stamina": 3
+      },
+      "secondary_stats": {
+        "attack_power": 13
+      },
+      "armor_value": 63,
+      "stat_template": "agi_physical",
+      "identity": "agility",
+      "armor_type": "leather",
+      "set_id": "rs_moonstalker",
+      "icon_id": "gear_road_moonstalkers_bracers"
     }
   ],
   "Ursal the Mauler": [
@@ -479,6 +519,26 @@
       "armor_value": 133,
       "identity": "assassin",
       "stat_template": "agi_physical"
+    },
+    {
+      "name": "Moonstalker's Tunic",
+      "slot": "chest",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {
+        "agility": 8,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "attack_power": 20
+      },
+      "armor_value": 146,
+      "stat_template": "agi_physical",
+      "identity": "agility",
+      "armor_type": "leather",
+      "set_id": "rs_moonstalker",
+      "icon_id": "gear_road_moonstalkers_tunic"
     }
   ],
   "Keeper Rustveil": [

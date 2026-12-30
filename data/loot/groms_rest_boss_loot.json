@@ -76,6 +76,25 @@
       "armor_value": 0,
       "identity": "assassin",
       "stat_template": "agi_physical"
+    },
+    {
+      "name": "Stormdusk Boots",
+      "slot": "feet",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "spell_power": 17
+      },
+      "armor_value": 112,
+      "stat_template": "int_caster",
+      "identity": "mail_caster",
+      "armor_type": "mail",
+      "set_id": "rs_stormdusk",
+      "icon_id": "gear_road_stormdusk_boots"
     }
   ],
   "Void Handmaiden": [
@@ -153,6 +172,26 @@
       "armor_value": 0,
       "identity": "caster_crit",
       "stat_template": "int_caster"
+    },
+    {
+      "name": "Stormdusk Bracers",
+      "slot": "wrist",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "spell_power": 13,
+        "crit_chance_spell": 5
+      },
+      "armor_value": 116,
+      "stat_template": "int_caster",
+      "identity": "mail_caster",
+      "armor_type": "mail",
+      "set_id": "rs_stormdusk",
+      "icon_id": "gear_road_stormdusk_bracers"
     }
   ],
   "Doomguard Sentinel": [
@@ -320,6 +359,26 @@
       "armor_value": 91,
       "identity": "spirit_healer",
       "stat_template": "spi_healer"
+    },
+    {
+      "name": "Stormdusk Spaulders",
+      "slot": "shoulder",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "spell_power": 18,
+        "crit_chance_spell": 5
+      },
+      "armor_value": 146,
+      "stat_template": "int_caster",
+      "identity": "mail_caster",
+      "armor_type": "mail",
+      "set_id": "rs_stormdusk",
+      "icon_id": "gear_road_stormdusk_spaulders"
     }
   ],
   "Felguard Overseer": [
@@ -414,6 +473,26 @@
       "armor_value": 47,
       "identity": "caster",
       "stat_template": "int_caster"
+    },
+    {
+      "name": "Stormdusk Kilt",
+      "slot": "legs",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "spell_power": 23,
+        "crit_chance_spell": 5
+      },
+      "armor_value": 178,
+      "stat_template": "int_caster",
+      "identity": "mail_caster",
+      "armor_type": "mail",
+      "set_id": "rs_stormdusk",
+      "icon_id": "gear_road_stormdusk_kilt"
     }
   ],
   "Lord Nightmare": [
@@ -495,6 +574,26 @@
       "armor_value": 0,
       "identity": "agility",
       "stat_template": "agi_physical"
+    },
+    {
+      "name": "Stormdusk Hauberk",
+      "slot": "chest",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "spell_power": 23,
+        "crit_chance_spell": 5
+      },
+      "armor_value": 183,
+      "stat_template": "int_caster",
+      "identity": "mail_caster",
+      "armor_type": "mail",
+      "set_id": "rs_stormdusk",
+      "icon_id": "gear_road_stormdusk_hauberk"
     }
   ]
 }

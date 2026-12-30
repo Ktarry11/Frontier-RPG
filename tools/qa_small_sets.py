@@ -43,7 +43,7 @@ def main():
     sets = json.loads((ROOT / "data/items/small_sets.json").read_text(encoding="utf-8"))["sets"]
     for sid, s in sets.items():
         names, got = set(s["pieces"].values()), have.get(sid, {})
-        if not 2 <= len(s["pieces"]) <= 3:
+        if not 2 <= len(s["pieces"]) <= (5 if s.get("road") else 3):
             bad.append(f"{s['name']}: {len(s['pieces'])} pieces")
         for n in names - set(got):
             bad.append(f"{s['name']}: {n} isn't an item anybody can get")

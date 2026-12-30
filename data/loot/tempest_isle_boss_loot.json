@@ -57,6 +57,26 @@
         "heal_flat": 150,
         "describe": "When you are hit, you have a chance to heal for 150."
       }
+    },
+    {
+      "name": "Ashforged Sabatons",
+      "slot": "feet",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "strength": 8
+      },
+      "secondary_stats": {
+        "attack_power": 21,
+        "crit_chance_physical": 8
+      },
+      "armor_value": 299,
+      "stat_template": "str_physical",
+      "identity": "strength_crit",
+      "armor_type": "plate",
+      "set_id": "rs_ashforged",
+      "icon_id": "gear_road_ashforged_sabatons"
     }
   ],
   "The Crusher": [
@@ -119,6 +139,26 @@
       "identity": "sturdy_caster",
       "stat_template": "int_caster",
       "set_id": "ds_kv_choir"
+    },
+    {
+      "name": "Ashforged Gauntlets",
+      "slot": "hands",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "strength": 8
+      },
+      "secondary_stats": {
+        "attack_power": 21,
+        "crit_chance_physical": 8
+      },
+      "armor_value": 299,
+      "stat_template": "str_physical",
+      "identity": "strength_crit",
+      "armor_type": "plate",
+      "set_id": "rs_ashforged",
+      "icon_id": "gear_road_ashforged_gauntlets"
     }
   ],
   "Smelter-Master Vaud": [
@@ -178,6 +218,30 @@
       "armor_value": 203,
       "identity": "hunter",
       "stat_template": "agi_int_hybrid"
+    },
+    {
+      "name": "Morrun's Hammer",
+      "slot": "main_hand",
+      "item_level": 56,
+      "rarity": "rare",
+      "required_level": 53,
+      "primary_stats": {
+        "stamina": 21
+      },
+      "secondary_stats": {
+        "hit_rating": 9,
+        "defense_rating": 10
+      },
+      "armor_value": 101,
+      "stat_template": "str_physical",
+      "identity": "tank_weapon",
+      "weapon_type": "mace_1h",
+      "weapon_damage_min": 98,
+      "weapon_damage_max": 132,
+      "attack_speed": 2.5,
+      "flavor_text": "There isn't a mark on the face of it.",
+      "set_id": "rs_morrun",
+      "icon_id": "gear_road_morruns_hammer"
     }
   ],
   "Powderkeg Nix": [
@@ -239,6 +303,26 @@
       "stat_template": "spi_healer",
       "spread_role": "heal",
       "set_id": "ds_kv_caldera"
+    },
+    {
+      "name": "Ashforged Girdle",
+      "slot": "waist",
+      "item_level": 56,
+      "rarity": "rare",
+      "required_level": 53,
+      "primary_stats": {
+        "strength": 8
+      },
+      "secondary_stats": {
+        "attack_power": 20,
+        "crit_chance_physical": 8
+      },
+      "armor_value": 305,
+      "stat_template": "str_physical",
+      "identity": "strength_crit",
+      "armor_type": "plate",
+      "set_id": "rs_ashforged",
+      "icon_id": "gear_road_ashforged_girdle"
     }
   ],
   "Overseer Grall": [
@@ -356,6 +440,31 @@
       "armor_value": 0,
       "identity": "caster",
       "stat_template": "int_caster"
+    },
+    {
+      "name": "Morrun's Anvil",
+      "slot": "off_hand",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "block_value": 12,
+        "defense_rating": 7
+      },
+      "armor_value": 581,
+      "stat_template": "str_physical",
+      "identity": "bulwark",
+      "weapon_type": "shield",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 67,
+      "flavor_text": "It's a shield, but somebody's been hitting it from the other side.",
+      "set_id": "rs_morrun",
+      "icon_id": "gear_road_morruns_anvil"
     }
   ],
   "The Iron Mask": [
@@ -416,6 +525,26 @@
       "identity": "spirit_healer",
       "stat_template": "spi_healer",
       "spread_role": "heal"
+    },
+    {
+      "name": "Ashforged Helm",
+      "slot": "head",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {
+        "strength": 10
+      },
+      "secondary_stats": {
+        "attack_power": 27,
+        "crit_chance_physical": 10
+      },
+      "armor_value": 379,
+      "stat_template": "str_physical",
+      "identity": "strength_crit",
+      "armor_type": "plate",
+      "set_id": "rs_ashforged",
+      "icon_id": "gear_road_ashforged_helm"
     }
   ],
   "The Ashwretch Brood": [
@@ -728,6 +857,26 @@
       "armor_value": 0,
       "identity": "tank_any",
       "stat_template": "str_physical"
+    },
+    {
+      "name": "Ashforged Breastplate",
+      "slot": "chest",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {
+        "strength": 11
+      },
+      "secondary_stats": {
+        "attack_power": 32,
+        "crit_chance_physical": 11
+      },
+      "armor_value": 448,
+      "stat_template": "str_physical",
+      "identity": "strength_crit",
+      "armor_type": "plate",
+      "set_id": "rs_ashforged",
+      "icon_id": "gear_road_ashforged_breastplate"
     }
   ],
   "Pack-Alpha Cinderhound": [
@@ -1630,6 +1779,25 @@
       "identity": "healer",
       "stat_template": "spi_healer",
       "spread_role": "heal"
+    },
+    {
+      "name": "Oathburnt Slippers",
+      "slot": "feet",
+      "item_level": 56,
+      "rarity": "rare",
+      "required_level": 53,
+      "primary_stats": {
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 30
+      },
+      "armor_value": 63,
+      "stat_template": "int_caster",
+      "identity": "shadow_sturdy",
+      "armor_type": "cloth",
+      "set_id": "rs_oathburnt",
+      "icon_id": "gear_road_oathburnt_slippers"
     }
   ],
   "Inquisitor Xel'thas": [
@@ -1689,6 +1857,25 @@
       "armor_value": 183,
       "identity": "assassin",
       "stat_template": "agi_physical"
+    },
+    {
+      "name": "Oathburnt Wraps",
+      "slot": "hands",
+      "item_level": 56,
+      "rarity": "rare",
+      "required_level": 53,
+      "primary_stats": {
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 30
+      },
+      "armor_value": 63,
+      "stat_template": "int_caster",
+      "identity": "shadow_sturdy",
+      "armor_type": "cloth",
+      "set_id": "rs_oathburnt",
+      "icon_id": "gear_road_oathburnt_wraps"
     }
   ],
   "The Duskwhisper Sisters": [
@@ -1932,6 +2119,25 @@
       "identity": "tank",
       "stat_template": "str_physical",
       "spread_role": "tank"
+    },
+    {
+      "name": "Oathburnt Sash",
+      "slot": "waist",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 31
+      },
+      "armor_value": 64,
+      "stat_template": "int_caster",
+      "identity": "shadow_sturdy",
+      "armor_type": "cloth",
+      "set_id": "rs_oathburnt",
+      "icon_id": "gear_road_oathburnt_sash"
     }
   ],
   "The Entropic Horror": [
@@ -2060,6 +2266,25 @@
       "identity": "high_healer",
       "stat_template": "spi_healer",
       "spread_role": "heal"
+    },
+    {
+      "name": "Oathburnt Mantle",
+      "slot": "shoulder",
+      "item_level": 58,
+      "rarity": "rare",
+      "required_level": 55,
+      "primary_stats": {
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 38
+      },
+      "armor_value": 80,
+      "stat_template": "int_caster",
+      "identity": "shadow_sturdy",
+      "armor_type": "cloth",
+      "set_id": "rs_oathburnt",
+      "icon_id": "gear_road_oathburnt_mantle"
     }
   ],
   "Grimbark the Chained": [
@@ -2191,6 +2416,25 @@
         },
         "describe": "Your critical strikes have a chance to grant 56 attack power for 3 turns."
       }
+    },
+    {
+      "name": "Oathburnt Robe",
+      "slot": "chest",
+      "item_level": 58,
+      "rarity": "rare",
+      "required_level": 55,
+      "primary_stats": {
+        "stamina": 21
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 45
+      },
+      "armor_value": 95,
+      "stat_template": "int_caster",
+      "identity": "shadow_sturdy",
+      "armor_type": "cloth",
+      "set_id": "rs_oathburnt",
+      "icon_id": "gear_road_oathburnt_robe"
     }
   ]
 }

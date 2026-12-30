@@ -76,6 +76,26 @@
       "armor_value": 174,
       "identity": "agility",
       "stat_template": "agi_physical"
+    },
+    {
+      "name": "Storm-Rigged Boots",
+      "slot": "feet",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "primary_stats": {
+        "strength": 9
+      },
+      "secondary_stats": {
+        "attack_power": 24,
+        "haste": 8
+      },
+      "armor_value": 204,
+      "stat_template": "str_physical",
+      "identity": "strength_haste",
+      "armor_type": "mail",
+      "set_id": "rs_stormrigged",
+      "icon_id": "gear_road_storm_rigged_boots"
     }
   ],
   "Sailmaker Oona Flay": [
@@ -154,6 +174,26 @@
       "armor_value": 66,
       "identity": "haste_caster",
       "stat_template": "int_caster"
+    },
+    {
+      "name": "Storm-Rigged Girdle",
+      "slot": "waist",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "primary_stats": {
+        "strength": 9
+      },
+      "secondary_stats": {
+        "attack_power": 24,
+        "haste": 8
+      },
+      "armor_value": 174,
+      "stat_template": "str_physical",
+      "identity": "strength_haste",
+      "armor_type": "mail",
+      "set_id": "rs_stormrigged",
+      "icon_id": "gear_road_storm_rigged_girdle"
     }
   ],
   "Powder-Master Juss Wick": [
@@ -231,6 +271,26 @@
       "armor_value": 68,
       "identity": "caster",
       "stat_template": "int_caster"
+    },
+    {
+      "name": "Storm-Rigged Gauntlets",
+      "slot": "hands",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "strength": 9
+      },
+      "secondary_stats": {
+        "attack_power": 25,
+        "haste": 8
+      },
+      "armor_value": 178,
+      "stat_template": "str_physical",
+      "identity": "strength_haste",
+      "armor_type": "mail",
+      "set_id": "rs_stormrigged",
+      "icon_id": "gear_road_storm_rigged_gauntlets"
     }
   ],
   "Quartermaster Nadd Kell": [
@@ -309,6 +369,26 @@
       "armor_value": 178,
       "identity": "rogue_crit",
       "stat_template": "agi_physical"
+    },
+    {
+      "name": "Storm-Rigged Legguards",
+      "slot": "legs",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "strength": 13
+      },
+      "secondary_stats": {
+        "attack_power": 36,
+        "haste": 11
+      },
+      "armor_value": 257,
+      "stat_template": "str_physical",
+      "identity": "strength_haste",
+      "armor_type": "mail",
+      "set_id": "rs_stormrigged",
+      "icon_id": "gear_road_storm_rigged_legguards"
     }
   ],
   "Captain Ardessa Rake": [
@@ -410,6 +490,26 @@
       "armor_value": 273,
       "identity": "tank_any",
       "stat_template": "spi_healer"
+    },
+    {
+      "name": "Storm-Rigged Hauberk",
+      "slot": "chest",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 48,
+      "primary_stats": {
+        "strength": 14
+      },
+      "secondary_stats": {
+        "attack_power": 36,
+        "haste": 12
+      },
+      "armor_value": 267,
+      "stat_template": "str_physical",
+      "identity": "strength_haste",
+      "armor_type": "mail",
+      "set_id": "rs_stormrigged",
+      "icon_id": "gear_road_storm_rigged_hauberk"
     }
   ]
 }

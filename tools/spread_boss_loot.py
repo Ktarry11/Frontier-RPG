@@ -61,7 +61,7 @@ def _equip(i):
 
 
 def leans(items):
-    eq = [i for i in items if _equip(i)]
+    eq = [i for i in items if _equip(i) and not str(i.get("set_id") or "").startswith("rs_")]          # a set from the road is one role's all through, and it's on top of the boss's own loot
     n = len(eq)
     if n < 2:
         return False

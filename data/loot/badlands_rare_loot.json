@@ -79,6 +79,25 @@
       "stat_template": "agi_physical",
       "item_id": "bad_scavengers_mail_boots",
       "identity": "hunter_precise"
+    },
+    {
+      "name": "Hematite Gloves",
+      "slot": "hands",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "fire_spell_power": 23
+      },
+      "armor_value": 45,
+      "stat_template": "int_caster",
+      "identity": "fire",
+      "armor_type": "cloth",
+      "set_id": "rs_hematos",
+      "icon_id": "gear_road_hematite_gloves"
     }
   ],
   "Rumbler": [
@@ -497,6 +516,25 @@
       "stat_template": "str_int_hybrid",
       "item_id": "bad_sandstone_giants_bracers",
       "identity": "crusader"
+    },
+    {
+      "name": "Hematite Mantle",
+      "slot": "shoulder",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "fire_spell_power": 35
+      },
+      "armor_value": 68,
+      "stat_template": "int_caster",
+      "identity": "fire",
+      "armor_type": "cloth",
+      "set_id": "rs_hematos",
+      "icon_id": "gear_road_hematite_mantle"
     }
   ],
   "Hematos": [
@@ -578,6 +616,25 @@
       "stat_template": "spi_healer",
       "item_id": "bad_scar_burned_gauntlets",
       "identity": "healer"
+    },
+    {
+      "name": "Hematite Robe",
+      "slot": "chest",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "fire_spell_power": 42
+      },
+      "armor_value": 82,
+      "stat_template": "int_caster",
+      "identity": "fire",
+      "armor_type": "cloth",
+      "set_id": "rs_hematos",
+      "icon_id": "gear_road_hematite_robe"
     }
   ]
 }

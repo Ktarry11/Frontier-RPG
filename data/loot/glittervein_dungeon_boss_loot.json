@@ -70,6 +70,26 @@
       "armor_value": 60,
       "identity": "haste_caster",
       "stat_template": "int_caster"
+    },
+    {
+      "name": "Resonant Sandals",
+      "slot": "feet",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "spell_power": 28,
+        "haste": 8
+      },
+      "armor_value": 60,
+      "stat_template": "int_caster",
+      "identity": "haste_caster",
+      "armor_type": "cloth",
+      "set_id": "rs_resonant",
+      "icon_id": "gear_road_resonant_sandals"
     }
   ],
   "The Sump": [
@@ -144,6 +164,26 @@
       "armor_value": 60,
       "identity": "spirit_healer",
       "stat_template": "spi_healer"
+    },
+    {
+      "name": "Resonant Gloves",
+      "slot": "hands",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "spell_power": 28,
+        "haste": 8
+      },
+      "armor_value": 60,
+      "stat_template": "int_caster",
+      "identity": "haste_caster",
+      "armor_type": "cloth",
+      "set_id": "rs_resonant",
+      "icon_id": "gear_road_resonant_gloves"
     }
   ],
   "Glassmaw": [
@@ -316,6 +356,26 @@
         "defense_rating": 11,
         "parry_rating": 7
       }
+    },
+    {
+      "name": "Resonant Mantle",
+      "slot": "shoulder",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "spell_power": 34,
+        "haste": 10
+      },
+      "armor_value": 76,
+      "stat_template": "int_caster",
+      "identity": "haste_caster",
+      "armor_type": "cloth",
+      "set_id": "rs_resonant",
+      "icon_id": "gear_road_resonant_mantle"
     }
   ],
   "The Siphon": [
@@ -406,6 +466,26 @@
         "describe": "When struck, you have a chance to gain a shield absorbing damage equal to 8% of your maximum health for 3 turns."
       },
       "flavor_text": "The Siphon drank the vein down to the rock. This is the last mouthful it never got to."
+    },
+    {
+      "name": "Resonant Leggings",
+      "slot": "legs",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "spell_power": 39,
+        "haste": 10
+      },
+      "armor_value": 90,
+      "stat_template": "int_caster",
+      "identity": "haste_caster",
+      "armor_type": "cloth",
+      "set_id": "rs_resonant",
+      "icon_id": "gear_road_resonant_leggings"
     }
   ],
   "The Standing Wave": [
@@ -480,6 +560,26 @@
       },
       "armor_type": "plate",
       "armor_value": 373
+    },
+    {
+      "name": "Resonant Robe",
+      "slot": "chest",
+      "item_level": 56,
+      "rarity": "rare",
+      "required_level": 53,
+      "primary_stats": {
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "spell_power": 41,
+        "haste": 12
+      },
+      "armor_value": 91,
+      "stat_template": "int_caster",
+      "identity": "haste_caster",
+      "armor_type": "cloth",
+      "set_id": "rs_resonant",
+      "icon_id": "gear_road_resonant_robe"
     }
   ],
   "The Thirst": [

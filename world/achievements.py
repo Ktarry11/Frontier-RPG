@@ -46,11 +46,16 @@ def setpieces():
     out = []
     counts = _zone_counts()
     for slug, pieces in zone_data().get("setpieces", {}).items():
-        if not counts.get(slug):
+        if not counts.get(_zk(slug)):
             continue                       # no quests to earn it with
         for i, p in enumerate(pieces[:2]):
             out.append(dict(p, achievement=(f"zone_{slug}" if i == 0 else f"zone_all_{slug}")))
     return out
+
+
+def _zk(slug):
+    from world.zone_keys import zone_key
+    return zone_key(slug)
 
 
 # ---------------------------------------------------------------------- the list
@@ -76,7 +81,7 @@ def all_achievements():
     for slug, zname in sorted(zd.get("zones", {}).items(), key=lambda kv: kv[1]):
         if sealed(zname):
             continue                       # a country that hasn't opened (world/zone_gates.ZONE_NEEDS_RAID)
-        n = counts.get(slug, 0)
+        n = counts.get(_zk(slug), 0)
         p = pieces.get(slug) or []
         if n < ZONE_MIN and not (p and n):
             continue                       # a zone with a set piece counts however few quests it has
@@ -104,8 +109,8 @@ def all_achievements():
         profs = []
     for prof in profs:
         pn = prof.replace("_", " ").title()
-        for rank, (label, rar) in zip((75, 150, 225, 300), (("Apprentice", "common"), ("Journeyman", "common"),
-                                                          ("Expert", "uncommon"), ("Artisan", "rare"))):
+        for rank, (label, rar) in zip((75, 150, 225, 300, 325, 350)[:4 + _past_300(prof)], (("Apprentice", "common"), ("Journeyman", "common"),
+                                                          ("Expert", "uncommon"), ("Artisan", "rare"), ("Master", "epic"), ("Grandmaster", "legendary"))):
             _a(out, f"prof_{prof}_{rank}", "Professions", f"{label} {pn}", f"Reach {rank} skill in {pn}.", rar,
                rank, ("prof", prof), f"the Master {pn}" if rank == 300 else None)
     _a(out, "prof_any_three_300", "Professions", "Jack of Three Trades",
@@ -250,6 +255,7 @@ def all_achievements():
     _more(out)
     _unmapped(out)
     _prestige(out)
+    _lately(out)
     _LIST = out
     return out
 
@@ -419,6 +425,77 @@ def _more(out):
     for g, title in ((100, None), (1000, None), (10000, "the Wealthy"), (50000, "Who Owns the Auction House")):
         _a(out, f"gold_{g}", "Character", f"{g:,} Gold", f"Hold {g:,} gold at once.",
            "uncommon" if g < 10000 else "epic", g, ("gold",), title)
+
+
+def _past_300(prof):
+    """How many of the two ranks past 300 this trade has anything to make at: 325 (Master), and 350 once Thunvald's open."""
+    try:
+        from world.recipe_manager import _load_all_recipes, shut
+        most = {}
+        for _rid, (trade, r) in _load_all_recipes().items():
+            if not shut(r):
+                most[trade] = max(most.get(trade, 0), int(r.get("skill_required", 0) or 0))
+        from world.zone_gates import sealed
+        return (most.get(prof, 0) > 300) + (most.get(prof, 0) > 325 and not sealed("Kongsfall"))
+    except Exception:          # noqa: BLE001
+        return 0
+
+
+#: the last quest about each country's old king (tools/expansion_rewards.py)
+KINGS = ("skv_verse_one", "vdm_verse_sixty_one", "snv_the_empty_chair", "kvf_the_sign_for_it", "bsk_the_making_of_us", "hgl_off_the_list", "rgn_he_said_hed_do_it", "hlm_in_the_matter_of", "stm_what_did_she_do", "trd_what_the_pins_are", "myr_she_tied_it_there",
+         "glo_number_one", "nor_he_never_left_us", "isb_its_only_me", "dyp_ill_be_under_him", "sot_ten_paces", "hja_first_of_the_kings", "kon_what_he_swore")
+
+
+def _road_sets():
+    from world import gear_sets
+    return {k: v for k, v in gear_sets.all_sets().items() if v.get("road")}
+
+
+def _lately(out):
+    """What the newer systems never had (30 Dec 2026, Kyle: "We also need to ensure achievements haven't fallen behind, we have reps, mounts, everything etc"): the raids' difficulties, keystones, Storied
+    finds, the sets from the road, class weapons, and the kings of Thunvald."""
+    from world import mythic, raid, raid_tiers
+    from world.zone_gates import sealed
+    tiers = raid_tiers.TIERS[1:]
+    open_raids = [(rid, r["name"]) for rid, r in raid.raids().items() if not sealed(r["name"])]
+    for rid, name in open_raids:
+        for tier, rar in zip(tiers, ("epic", "legendary", "legendary")):
+            _a(out, f"raid_tier_{rid}_{tier}", "Raids", f"{raid_tiers.name(tier)}: {name}", f"Beat {raid_tiers.last_boss(rid)} on {raid_tiers.name(tier)}.", rar, 1, ("raid_tier", rid, tier))
+    for tier, title in zip(tiers, ("the Uncharted", "the Untamed", "the Unbound")):
+        _a(out, f"raid_tier_all_{tier}", "Raids", f"Every Raid, {raid_tiers.name(tier)}", f"Beat the last boss of all {len(open_raids)} raids on {raid_tiers.name(tier)}.", "legendary", len(open_raids), ("raid_tiers", tier), title)
+    top = mythic.MAX_KEY if not sealed("Kongsfall") else mythic.EARLY_KEY
+    for n, title in ((2, None), (4, "the Keyholder"), (8, None), (12, "the Keymaster"), (mythic.MAX_KEY, "Who Ran Out of Keys")):
+        if n <= top and not any(x["id"] == f"mythic_key_{n}" for x in out):
+            _a(out, f"mythic_key_{n}", "Dungeons", f"Mythic +{n}", f"Beat any dungeon on Mythic +{n}.", "epic" if n < 8 else "legendary", n, ("mythic_key",), title)
+    for n, title in ((1, None), (10, None), (25, None), (50, "the Collector of Stories"), (100, None), (250, "Who Picks Things Up"), (500, "Keeper of Every Chapter")):
+        _a(out, f"storied_{n}", "Collection", f"{n} Storied {'Find' if n == 1 else 'Finds'}", f"Find {n} Storied {'thing' if n == 1 else 'things'} on one character.", "uncommon" if n < 25 else "rare" if n < 100 else "epic" if n < 500 else "legendary", n, ("storied",), title)
+    sets = _road_sets()
+    for sid, s in sorted(sets.items(), key=lambda kv: kv[1]["name"]):
+        n = len(s["pieces"])
+        _a(out, f"suit_{sid}", "Collection", s["name"], f"Have somebody in your party wear {'both pieces' if n == 2 else f'all {n} pieces'} of {s['name'][0].lower() + s['name'][1:] if s['name'].startswith('The ') else s['name']} at the same time.", "uncommon" if n < 4 else "rare", 1, ("tally", f"suit:{sid}"))
+    for n, title in ((5, "the Well Dressed"), (15, None), (len(sets), "Who Has a Thing for Every Occasion")):
+        if sets:
+            _a(out, f"suits_{n if n < len(sets) else 'all'}", "Collection", f"{n} Sets From the Road" if n < len(sets) else "Every Set From the Road", f"Wear {n if n < len(sets) else f'all {n}'} different sets that you find on the way to 60.", "rare" if n < 15 else "epic" if n < len(sets) else "legendary", n, ("suits",), title)
+    from world.joined_weapons import everything
+    joins = everything()
+    for n, title in ((1, None), (len(joins), "the Joiner")):
+        if joins:
+            _a(out, f"joined_{n if n < len(joins) else 'all'}", "Collection", "It Was Two All Along" if n == 1 else "Nothing Left in Halves", "Join two halves into one weapon." if n == 1 else f"Join all {n} of the weapons that come in halves.", "rare" if n == 1 else "epic", n, ("joined",), title)
+    if not sealed("Kongsfall"):
+        for n, title in ((1, None), (6, None), (12, None), (18, "Who Knew All Their Names")):
+            _a(out, f"kings_{n}", "Quest Chains", "One of the Eighteen" if n == 1 else f"{n} of the Eighteen" if n < 18 else "All Eighteen", f"Find out what {'one' if n == 1 else n if n < 18 else 'all eighteen'} of Thunvald's old kings swore.", _r(n, (1, 6, 12, 18)), n, ("kings",), title)
+
+
+def _note_suits(player, party):
+    """Whose set is whole, told to the account's record once each."""
+    from world import gear_sets
+    from world.atlas import record
+    rec, sets = record(), _road_sets()
+    for c in [player] + list(getattr(party, "members", []) or []):
+        slots = getattr(getattr(c, "equipment", None), "slots", None) or {}
+        for sid in {getattr(i, "set_id", None) for i in slots.values() if i is not None} & set(sets):
+            if not rec.count(f"suit:{sid}") and gear_sets.count(c, sid) >= len(sets[sid]["pieces"]):
+                rec.bump(f"suit:{sid}")
 
 
 def _r(n, steps):
@@ -761,9 +838,10 @@ def _slug(s):
 def _zone_counts():
     try:
         from world.quest_manager import get_quest_manager
+        from world.zone_keys import zone_key
         out = {}
         for q in get_quest_manager().quests.values():
-            z = getattr(q, "zone", None)
+            z = zone_key(getattr(q, "zone", None) or "")          # "the_abyssal_sands" and "abyssal_sands" are one place
             if z:
                 out[z] = out.get(z, 0) + 1
         return out
@@ -843,13 +921,14 @@ def _zone_done_counts():
     world (Kyle, 16 Dec 2026: "a lot of zones are stuttering badly")."""
     from world.quest_manager import get_quest_manager
     from world.quest import Quest, QuestStatus
+    from world.zone_keys import zone_key
     qm = get_quest_manager()
     key = (id(qm), len(qm.quests), Quest.STATUS_VERSION)
     if _ZONE_DONE["key"] != key:
         counts = {}
         for q in qm.quests.values():
             if q.ever_done:
-                z = getattr(q, "zone", None)
+                z = zone_key(getattr(q, "zone", None) or "")
                 counts[z] = counts.get(z, 0) + 1
         _ZONE_DONE["key"], _ZONE_DONE["counts"] = key, counts
     return _ZONE_DONE["counts"]
@@ -881,7 +960,7 @@ def progress(a, player=None, party=None):
     k = m[0]
     try:
         if k == "zone":
-            return _zone_done_counts().get(m[1], 0)
+            return _zone_done_counts().get(_zk(m[1]), 0)
         if k == "stories":
             return sum(1 for aid in _ids_with("zone_", "zone_all_") if done(aid))
         if k in ("prestige", "stars", "borrowed", "sky_classes", "disciplines", "crew_prestige", "challenge", "challenges", "challenge_stack"):
@@ -963,7 +1042,30 @@ def progress(a, player=None, party=None):
             return sum(1 for aid in _ids_with("chain_") if done(aid))
         if k == "tally":
             from world.atlas import record
+            if m[1].startswith("suit:"):
+                _note_suits(player, party)
             return record().count(m[1])
+        if k == "suits":
+            from world.atlas import record
+            return sum(1 for sid in _road_sets() if record().count(f"suit:{sid}"))
+        if k == "joined":
+            from world.atlas import record
+            from world.joined_weapons import everything
+            return sum(1 for w in everything() if record().count(f"joined:{w}"))
+        if k == "raid_tier":
+            from world.raid_tiers import beaten
+            return int(beaten(m[1], m[2]))
+        if k == "raid_tiers":
+            return sum(1 for x in all_achievements() if x["measure"][0] == "raid_tier" and x["measure"][2] == m[1] and done(x["id"]))
+        if k == "mythic_key":
+            from world.mythic import highest_key
+            return highest_key()
+        if k == "storied":
+            return len(getattr(player, "storied", None) or {})
+        if k == "kings":
+            from world.quest_manager import get_quest_manager
+            quests = get_quest_manager().quests
+            return sum(1 for q in KINGS if q in quests and quests[q].ever_done)
         if k == "bosses":
             from world.atlas import record, run_of_boss
             rec = record()
@@ -1178,7 +1280,8 @@ ART = {"zone": "ip_map_table", "stories": "ip_book_stall", "level": "ip_armour_d
        "found": "ip_shard_case", "killed": "ip_dragon_skull", "sworn_one": "ip_tea_table", "recipes": "ip_book_stall",
        "gold": "ip_gold_table", "tally": "ip_notice_board", "bosses": "ip_weapon_rack",
        "stat": "ip_armour_stand",
-       "quest_done": "ip_map_table", "chains_done": "ip_map_table"}
+       "quest_done": "ip_map_table", "chains_done": "ip_map_table", "raid_tier": "ip_dragon_skull", "raid_tiers": "ip_weapon_mount", "mythic_key": "ip_weapon_mount", "storied": "ip_book_stall",
+       "suits": "ip_armour_display", "joined": "ip_weapon_rack", "kings": "ip_tapestry"}
 GAME_ART = {"race": "assets/icons/quest_items/qi_pennant.png", "archery": "assets/icons/coa/archery_master.png",
             "cooking": "assets/icons/consumables/high_table_feast.png", "lanterns": "assets/props/interiors/ip_crystal_lamp.png"}
 PROF_ART = {"alchemy": "ip_alchemy_table", "blacksmithing": "ip_anvil", "enchanting": "ip_enchant_table",

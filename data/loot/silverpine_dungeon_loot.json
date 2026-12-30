@@ -74,6 +74,30 @@
       "armor_value": 0,
       "identity": "high_healer",
       "stat_template": "spi_healer"
+    },
+    {
+      "name": "Silka's Needle",
+      "slot": "main_hand",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "agility": 5,
+        "stamina": 3
+      },
+      "secondary_stats": {
+        "attack_power": 10
+      },
+      "armor_value": 0,
+      "stat_template": "agi_physical",
+      "identity": "agility",
+      "weapon_type": "dagger",
+      "weapon_damage_min": 41,
+      "weapon_damage_max": 55,
+      "attack_speed": 1.9,
+      "flavor_text": "There's a bit of thread hanging off it. It goes to the other one.",
+      "set_id": "rs_spinners",
+      "icon_id": "gear_road_silkas_needle"
     }
   ],
   "Weaver Skitter": [
@@ -150,6 +174,30 @@
       "armor_value": 0,
       "identity": "strength",
       "stat_template": "str_physical"
+    },
+    {
+      "name": "Skitter's Needle",
+      "slot": "main_hand",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "primary_stats": {
+        "agility": 5,
+        "stamina": 3
+      },
+      "secondary_stats": {
+        "attack_power": 12
+      },
+      "armor_value": 0,
+      "stat_template": "agi_physical",
+      "identity": "agility",
+      "weapon_type": "dagger",
+      "weapon_damage_min": 42,
+      "weapon_damage_max": 57,
+      "attack_speed": 1.7,
+      "flavor_text": "It still has a bit of thread through the eye.",
+      "set_id": "rs_spinners",
+      "icon_id": "gear_road_skitters_needle"
     }
   ],
   "Matriarch Velaxis": [
@@ -551,6 +599,25 @@
       "armor_value": 130,
       "identity": "tank_any",
       "stat_template": "str_physical"
+    },
+    {
+      "name": "Moonsworn Slippers",
+      "slot": "feet",
+      "item_level": 24,
+      "rarity": "rare",
+      "required_level": 21,
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 14
+      },
+      "armor_value": 27,
+      "stat_template": "int_caster",
+      "identity": "shadow",
+      "armor_type": "cloth",
+      "set_id": "rs_moonsworn",
+      "icon_id": "gear_road_moonsworn_slippers"
     }
   ],
   "Razorclaw the Butcher": [
@@ -623,6 +690,25 @@
       "identity": "spirit_healer",
       "stat_template": "spi_healer",
       "spread_role": "heal"
+    },
+    {
+      "name": "Moonsworn Handwraps",
+      "slot": "hands",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 15
+      },
+      "armor_value": 28,
+      "stat_template": "int_caster",
+      "identity": "shadow",
+      "armor_type": "cloth",
+      "set_id": "rs_moonsworn",
+      "icon_id": "gear_road_moonsworn_handwraps"
     }
   ],
   "Baron Silverlaine": [
@@ -694,6 +780,48 @@
       "armor_value": 0,
       "identity": "caster",
       "stat_template": "int_caster"
+    },
+    {
+      "name": "Moonsworn Cord",
+      "slot": "waist",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 15
+      },
+      "armor_value": 29,
+      "stat_template": "int_caster",
+      "identity": "shadow",
+      "armor_type": "cloth",
+      "set_id": "rs_moonsworn",
+      "icon_id": "gear_road_moonsworn_cord"
+    },
+    {
+      "name": "Crescent of the Pale Moon",
+      "slot": "main_hand",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 18
+      },
+      "armor_value": 0,
+      "stat_template": "int_caster",
+      "identity": "shadow",
+      "weapon_type": "dagger",
+      "weapon_damage_min": 50,
+      "weapon_damage_max": 68,
+      "attack_speed": 1.7,
+      "flavor_text": "There's a socket in the end of the hilt, and nothing in it.",
+      "set_id": "rs_palemoon",
+      "icon_id": "gear_road_crescent_of_the_pale_moon"
     }
   ],
   "Fenrus the Devourer": [
@@ -769,6 +897,25 @@
       "armor_value": 27,
       "identity": "battlemage",
       "stat_template": "int_caster"
+    },
+    {
+      "name": "Moonsworn Mantle",
+      "slot": "shoulder",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 20
+      },
+      "armor_value": 37,
+      "stat_template": "int_caster",
+      "identity": "shadow",
+      "armor_type": "cloth",
+      "set_id": "rs_moonsworn",
+      "icon_id": "gear_road_moonsworn_mantle"
     }
   ],
   "Archmage Arugal": [
@@ -845,6 +992,48 @@
       "armor_value": 0,
       "identity": "physical",
       "stat_template": "agi_physical"
+    },
+    {
+      "name": "Moonsworn Robe",
+      "slot": "chest",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 24
+      },
+      "armor_value": 45,
+      "stat_template": "int_caster",
+      "identity": "shadow",
+      "armor_type": "cloth",
+      "set_id": "rs_moonsworn",
+      "icon_id": "gear_road_moonsworn_robe"
+    },
+    {
+      "name": "Eye of the Pale Moon",
+      "slot": "off_hand",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 18
+      },
+      "armor_value": 0,
+      "stat_template": "int_caster",
+      "identity": "shadow",
+      "weapon_type": "tome",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "flavor_text": "It's round and it's cold, and it was made to sit on the end of something.",
+      "set_id": "rs_palemoon",
+      "icon_id": "gear_road_eye_of_the_pale_moon"
     }
   ]
 }

@@ -66,6 +66,24 @@
       "armor_value": 24,
       "stat_template": "agi_physical",
       "item_id": "sri_lowmere_rubble_boots"
+    },
+    {
+      "name": "Quarry-Runner's Boots",
+      "slot": "feet",
+      "item_level": 11,
+      "rarity": "rare",
+      "required_level": 8,
+      "primary_stats": {
+        "strength": 4,
+        "stamina": 2
+      },
+      "secondary_stats": {},
+      "armor_value": 39,
+      "stat_template": "str_physical",
+      "identity": "melee_starter",
+      "armor_type": "mail",
+      "set_id": "rs_thunderbeak",
+      "icon_id": "gear_road_quarry_runners_boots"
     }
   ],
   "Mother Thunderbeak": [
@@ -139,6 +157,26 @@
       "item_id": "sri_shriek_scarred_hauberk",
       "identity": "tide_healer",
       "spread_role": "heal"
+    },
+    {
+      "name": "Quarry-Runner's Mantle",
+      "slot": "shoulder",
+      "item_level": 12,
+      "rarity": "rare",
+      "required_level": 9,
+      "primary_stats": {
+        "strength": 3,
+        "stamina": 3
+      },
+      "secondary_stats": {
+        "attack_power": 5
+      },
+      "armor_value": 53,
+      "stat_template": "str_physical",
+      "identity": "melee_starter",
+      "armor_type": "mail",
+      "set_id": "rs_thunderbeak",
+      "icon_id": "gear_road_quarry_runners_mantle"
     }
   ],
   "The Sundered Warden": [
@@ -275,6 +313,26 @@
       "secondary_stats": {},
       "stat_template": "int_caster",
       "item_id": "sri_undercloud_cloak"
+    },
+    {
+      "name": "Quarry-Runner's Links",
+      "slot": "waist",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "primary_stats": {
+        "strength": 3,
+        "stamina": 3
+      },
+      "secondary_stats": {
+        "attack_power": 5
+      },
+      "armor_value": 50,
+      "stat_template": "str_physical",
+      "identity": "melee_starter",
+      "armor_type": "mail",
+      "set_id": "rs_thunderbeak",
+      "icon_id": "gear_road_quarry_runners_links"
     }
   ]
 }

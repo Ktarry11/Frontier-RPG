@@ -225,6 +225,27 @@
       "armor_value": 267,
       "stat_template": "str_physical",
       "item_id": "mar_felhound_leash_gauntlets"
+    },
+    {
+      "name": "Thessala's Answer",
+      "slot": "ring",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "agility": 8,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "attack_power": 20
+      },
+      "armor_value": 0,
+      "stat_template": "agi_physical",
+      "identity": "agility",
+      "armor_type": "accessory",
+      "flavor_text": "It's made of briar, and it doesn't come off easily.",
+      "set_id": "rs_tilldeath",
+      "icon_id": "gear_road_thessalas_answer"
     }
   ],
   "Meshlok the Harvester": [
@@ -368,6 +389,30 @@
       },
       "stat_template": "spi_healer",
       "item_id": "mar_lying_silver_chain"
+    },
+    {
+      "name": "Vyletongue's Proposal",
+      "slot": "ranged",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "agility": 6
+      },
+      "secondary_stats": {
+        "attack_power": 17,
+        "crit_chance_physical": 6
+      },
+      "armor_value": 0,
+      "stat_template": "agi_physical",
+      "identity": "hunter_crit",
+      "weapon_type": "bow",
+      "weapon_damage_min": 74,
+      "weapon_damage_max": 100,
+      "attack_speed": 2.8,
+      "flavor_text": "He asked her nine times. She kept the arrows.",
+      "set_id": "rs_tilldeath",
+      "icon_id": "gear_road_vyletongues_proposal"
     }
   ],
   "Celebras the Cursed": [
@@ -1227,6 +1272,26 @@
       "armor_value": 60,
       "stat_template": "spi_healer",
       "item_id": "mar_glimmering_sandals"
+    },
+    {
+      "name": "Stonehide Footguards",
+      "slot": "feet",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "stamina": 14,
+        "agility": 10
+      },
+      "secondary_stats": {
+        "dodge_rating": 8
+      },
+      "armor_value": 120,
+      "stat_template": "agi_physical",
+      "identity": "bear",
+      "armor_type": "leather",
+      "set_id": "rs_stonehide",
+      "icon_id": "gear_road_stonehide_footguards"
     }
   ],
   "Meliora, Daughter of the Falls": [
@@ -1301,6 +1366,26 @@
       },
       "stat_template": "agi_physical",
       "item_id": "mar_dryads_woven_cloak"
+    },
+    {
+      "name": "Stonehide Belt",
+      "slot": "waist",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {
+        "stamina": 15,
+        "agility": 10
+      },
+      "secondary_stats": {
+        "dodge_rating": 8
+      },
+      "armor_value": 122,
+      "stat_template": "agi_physical",
+      "identity": "bear",
+      "armor_type": "leather",
+      "set_id": "rs_stonehide",
+      "icon_id": "gear_road_stonehide_belt"
     }
   ],
   "Landslide": [
@@ -1375,6 +1460,26 @@
       "armor_value": 278,
       "stat_template": "spi_healer",
       "item_id": "mar_gravel_packed_vest"
+    },
+    {
+      "name": "Stonehide Shoulderguards",
+      "slot": "shoulder",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "stamina": 19,
+        "agility": 12
+      },
+      "secondary_stats": {
+        "dodge_rating": 9
+      },
+      "armor_value": 198,
+      "stat_template": "agi_physical",
+      "identity": "bear",
+      "armor_type": "leather",
+      "set_id": "rs_stonehide",
+      "icon_id": "gear_road_stonehide_shoulderguards"
     }
   ],
   "Rotgrip": [
@@ -1449,6 +1554,26 @@
       },
       "stat_template": "spi_healer",
       "item_id": "mar_muddied_water_pendant"
+    },
+    {
+      "name": "Stonehide Grips",
+      "slot": "hands",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {
+        "stamina": 15,
+        "agility": 10
+      },
+      "secondary_stats": {
+        "dodge_rating": 8
+      },
+      "armor_value": 122,
+      "stat_template": "agi_physical",
+      "identity": "bear",
+      "armor_type": "leather",
+      "set_id": "rs_stonehide",
+      "icon_id": "gear_road_stonehide_grips"
     }
   ],
   "Princess Theradras": [
@@ -1523,6 +1648,26 @@
       },
       "stat_template": "agi_physical",
       "item_id": "mar_zaetars_bloodstone_band"
+    },
+    {
+      "name": "Stonehide Tunic",
+      "slot": "chest",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "stamina": 23,
+        "agility": 15
+      },
+      "secondary_stats": {
+        "dodge_rating": 11
+      },
+      "armor_value": 180,
+      "stat_template": "agi_physical",
+      "identity": "bear",
+      "armor_type": "leather",
+      "set_id": "rs_stonehide",
+      "icon_id": "gear_road_stonehide_tunic"
     }
   ],
   "The Echo of Zaetar": [

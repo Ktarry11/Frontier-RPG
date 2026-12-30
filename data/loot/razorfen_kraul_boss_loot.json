@@ -189,6 +189,30 @@
       "attack_speed": 1.7,
       "identity": "assassin",
       "stat_template": "agi_physical"
+    },
+    {
+      "name": "Agamaggan's Left Tusk",
+      "slot": "main_hand",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "agility": 8,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "attack_power": 19
+      },
+      "armor_value": 0,
+      "stat_template": "agi_physical",
+      "identity": "agility",
+      "weapon_type": "fist_weapon",
+      "weapon_damage_min": 61,
+      "weapon_damage_max": 83,
+      "attack_speed": 2.0,
+      "flavor_text": "It's longer than your arm, and it's one of two.",
+      "set_id": "rs_tusks",
+      "icon_id": "gear_road_agamaggans_left_tusk"
     }
   ],
   "Death Speaker Jargba": [
@@ -510,6 +534,30 @@
       "armor_value": 0,
       "identity": "tank_weapon",
       "stat_template": "str_physical"
+    },
+    {
+      "name": "Agamaggan's Right Tusk",
+      "slot": "main_hand",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "agility": 8,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "attack_power": 22
+      },
+      "armor_value": 0,
+      "stat_template": "agi_physical",
+      "identity": "agility",
+      "weapon_type": "fist_weapon",
+      "weapon_damage_min": 68,
+      "weapon_damage_max": 92,
+      "attack_speed": 2.1,
+      "flavor_text": "She wore it round her neck. The other one's here somewhere.",
+      "set_id": "rs_tusks",
+      "icon_id": "gear_road_agamaggans_right_tusk"
     }
   ],
   "Blind Hunter": [

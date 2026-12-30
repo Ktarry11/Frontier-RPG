@@ -1,0 +1,247 @@
+{
+ "_about": "Two halves that make one weapon (tools/build_road_sets.py, world/joined_weapons.py).",
+ "joins": {
+  "Palemoon, Staff of the Wolfcaller": {
+   "halves": [
+    "Crescent of the Pale Moon",
+    "Eye of the Pale Moon"
+   ],
+   "item": {
+    "name": "Palemoon, Staff of the Wolfcaller",
+    "slot": "two_hand",
+    "item_level": 31,
+    "rarity": "epic",
+    "required_level": 25,
+    "primary_stats": {
+     "intellect": 22
+    },
+    "secondary_stats": {
+     "shadow_spell_power": 60
+    },
+    "armor_value": 0,
+    "stat_template": "int_caster",
+    "identity": "shadow",
+    "weapon_type": "staff",
+    "weapon_damage_min": 41,
+    "weapon_damage_max": 56,
+    "attack_speed": 3.2,
+    "flavor_text": "It's whole again, and something out in the pines has just sat up.",
+    "proc": {
+     "trigger": "on_damage_cast",
+     "chance": 16,
+     "icd": 4,
+     "describe": "Your damaging spells have a 16% chance to make the enemy deal 10% less damage for 3 turns. Can't happen again for 4 turns.",
+     "apply_effect": {
+      "effect_id": "set_full_moon",
+      "name": "Full Moon",
+      "effect_type": "debuff",
+      "duration": 3,
+      "stat_mods": {
+       "damage_dealt_pct": -10
+      },
+      "on_target": true
+     }
+    },
+    "icon_id": "gear_epic_road_palemoon_staff_of_the_wolfcaller"
+   }
+  },
+  "Agamaggan's Bite": {
+   "halves": [
+    "Agamaggan's Left Tusk",
+    "Agamaggan's Right Tusk"
+   ],
+   "item": {
+    "name": "Agamaggan's Bite",
+    "slot": "two_hand",
+    "item_level": 40,
+    "rarity": "epic",
+    "required_level": 34,
+    "primary_stats": {
+     "agility": 24,
+     "stamina": 14
+    },
+    "secondary_stats": {
+     "attack_power": 62
+    },
+    "armor_value": 0,
+    "stat_template": "agi_physical",
+    "identity": "agility",
+    "weapon_type": "polearm",
+    "weapon_damage_min": 127,
+    "weapon_damage_max": 172,
+    "attack_speed": 3.2,
+    "flavor_text": "Every quillboar in the kraul can tell that you're holding it.",
+    "proc": {
+     "trigger": "on_damage_cast",
+     "chance": 18,
+     "icd": 4,
+     "describe": "Your damaging abilities have an 18% chance to deal Nature damage equal to 100% of your attack power over 3 turns. Can't happen again for 4 turns.",
+     "apply_effect": {
+      "effect_id": "set_the_boar_god_s_bite",
+      "name": "The Boar God's Bite",
+      "effect_type": "dot",
+      "duration": 3,
+      "potency": 0,
+      "damage_school": "nature",
+      "power": "attack",
+      "power_coef": 1.0,
+      "on_target": true
+     }
+    },
+    "icon_id": "gear_epic_road_agamaggans_bite"
+   }
+  },
+  "Applause": {
+   "halves": [
+    "Left Hand of the Crowd",
+    "Right Hand of the Crowd"
+   ],
+   "item": {
+    "name": "Applause",
+    "slot": "two_hand",
+    "item_level": 43,
+    "rarity": "epic",
+    "required_level": 37,
+    "primary_stats": {
+     "strength": 26,
+     "stamina": 16
+    },
+    "secondary_stats": {
+     "attack_power": 66
+    },
+    "armor_value": 0,
+    "stat_template": "str_physical",
+    "identity": "strength",
+    "weapon_type": "axe_2h",
+    "weapon_damage_min": 135,
+    "weapon_damage_max": 183,
+    "attack_speed": 3.3,
+    "flavor_text": "The hinge shuts with a clap.",
+    "proc": {
+     "trigger": "on_crit",
+     "chance": 20,
+     "icd": 4,
+     "describe": "Your critical strikes have a 20% chance to strike again at once with a free attack. Can't happen again for 4 turns.",
+     "extra_attack": true
+    },
+    "icon_id": "gear_epic_road_applause"
+   }
+  },
+  "Staff of the First Keeper": {
+   "halves": [
+    "Shaft of the First Keeper",
+    "Disc of the First Keeper"
+   ],
+   "item": {
+    "name": "Staff of the First Keeper",
+    "slot": "two_hand",
+    "item_level": 48,
+    "rarity": "epic",
+    "required_level": 42,
+    "primary_stats": {
+     "intellect": 21,
+     "spirit": 17
+    },
+    "secondary_stats": {
+     "healing_power": 95
+    },
+    "armor_value": 0,
+    "stat_template": "spi_healer",
+    "identity": "high_healer",
+    "weapon_type": "staff",
+    "weapon_damage_min": 60,
+    "weapon_damage_max": 82,
+    "attack_speed": 3.3,
+    "flavor_text": "It's warm in the middle, right where the two halves meet.",
+    "proc": {
+     "trigger": "on_heal_cast",
+     "chance": 20,
+     "icd": 4,
+     "describe": "Your heals have a 20% chance to heal up to 2 other allies for 40% as much. Can't happen again for 4 turns.",
+     "splash_heal": {
+      "pct": 0.4,
+      "max_targets": 2
+     }
+    },
+    "icon_id": "gear_epic_road_staff_of_the_first_keeper"
+   }
+  },
+  "The Brothers' Quarrel": {
+   "halves": [
+    "Zuvali, the Elder Brother",
+    "Tamjuk, the Younger Brother"
+   ],
+   "item": {
+    "name": "The Brothers' Quarrel",
+    "slot": "two_hand",
+    "item_level": 57,
+    "rarity": "epic",
+    "required_level": 51,
+    "primary_stats": {
+     "strength": 24
+    },
+    "secondary_stats": {
+     "attack_power": 81,
+     "crit_chance_physical": 19,
+     "hit_rating": 14
+    },
+    "armor_value": 71,
+    "stat_template": "str_physical",
+    "identity": "warblade",
+    "weapon_type": "sword_2h",
+    "weapon_damage_min": 174,
+    "weapon_damage_max": 236,
+    "attack_speed": 3.2,
+    "flavor_text": "They've stopped arguing about it.",
+    "proc": {
+     "trigger": "on_damage_cast",
+     "chance": 18,
+     "icd": 3,
+     "describe": "Your damaging abilities have an 18% chance to heal you for 45% of the damage. Can't happen again for 3 turns.",
+     "leech_pct": 0.45
+    },
+    "icon_id": "gear_epic_road_the_brothers_quarrel"
+   }
+  },
+  "The Unmade Thane's Hammer": {
+   "halves": [
+    "Morrun's Hammer",
+    "Morrun's Anvil"
+   ],
+   "item": {
+    "name": "The Unmade Thane's Hammer",
+    "slot": "two_hand",
+    "item_level": 60,
+    "rarity": "epic",
+    "required_level": 54,
+    "primary_stats": {
+     "strength": 29
+    },
+    "secondary_stats": {
+     "attack_power": 77,
+     "crit_chance_physical": 29
+    },
+    "armor_value": 0,
+    "stat_template": "str_physical",
+    "identity": "strength_crit",
+    "weapon_type": "mace_2h",
+    "weapon_damage_min": 182,
+    "weapon_damage_max": 247,
+    "attack_speed": 3.6,
+    "flavor_text": "He never did put them down. He just got heavier.",
+    "proc": {
+     "trigger": "on_crit",
+     "chance": 22,
+     "icd": 4,
+     "describe": "Your critical strikes have a 22% chance to strike up to 3 other enemies for 60% as much Fire damage. Can't happen again for 4 turns.",
+     "splash_damage": {
+      "pct": 0.6,
+      "school": "fire",
+      "max_targets": 3
+     }
+    },
+    "icon_id": "gear_epic_road_the_unmade_thanes_hammer"
+   }
+  }
+ }
+}

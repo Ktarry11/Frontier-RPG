@@ -180,6 +180,26 @@
       "stat_template": "int_caster",
       "item_id": "wet_sawgrass_walkers_robe",
       "identity": "haste_caster"
+    },
+    {
+      "name": "Drowned Thane's Gauntlets",
+      "slot": "hands",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "stamina": 11,
+        "strength": 4
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "armor_value": 190,
+      "stat_template": "str_physical",
+      "identity": "tank",
+      "armor_type": "plate",
+      "set_id": "rs_drownedthane",
+      "icon_id": "gear_road_drowned_thanes_gauntlets"
     }
   ],
   "Thane Grakkus the Squatter": [
@@ -259,6 +279,26 @@
       "stat_template": "agi_physical",
       "item_id": "wet_stolen_thanes_girdle",
       "identity": "rogue_crit"
+    },
+    {
+      "name": "Drowned Thane's Helm",
+      "slot": "head",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "stamina": 13,
+        "strength": 6
+      },
+      "secondary_stats": {
+        "defense_rating": 11
+      },
+      "armor_value": 267,
+      "stat_template": "str_physical",
+      "identity": "tank",
+      "armor_type": "plate",
+      "set_id": "rs_drownedthane",
+      "icon_id": "gear_road_drowned_thanes_helm"
     }
   ],
   "Old Bonnie": [
@@ -583,6 +623,26 @@
       "stat_template": "spi_healer",
       "item_id": "wet_nest_wardens_gloves",
       "identity": "healer"
+    },
+    {
+      "name": "Drowned Thane's Legplates",
+      "slot": "legs",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "stamina": 19,
+        "strength": 7
+      },
+      "secondary_stats": {
+        "defense_rating": 14
+      },
+      "armor_value": 315,
+      "stat_template": "str_physical",
+      "identity": "tank",
+      "armor_type": "plate",
+      "set_id": "rs_drownedthane",
+      "icon_id": "gear_road_drowned_thanes_legplates"
     }
   ]
 }

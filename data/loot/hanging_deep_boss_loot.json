@@ -63,6 +63,26 @@
       "secondary_stats": {},
       "stat_template": "int_caster",
       "item_id": "hdl_ashs_ledger"
+    },
+    {
+      "name": "Galewing Grips",
+      "slot": "hands",
+      "item_level": 13,
+      "rarity": "rare",
+      "required_level": 10,
+      "primary_stats": {
+        "agility": 3,
+        "stamina": 2
+      },
+      "secondary_stats": {
+        "attack_power": 4
+      },
+      "armor_value": 29,
+      "stat_template": "agi_physical",
+      "identity": "agi_starter",
+      "armor_type": "leather",
+      "set_id": "rs_galewing",
+      "icon_id": "gear_road_galewing_grips"
     }
   ],
   "Old Galewing": [
@@ -129,6 +149,26 @@
       },
       "stat_template": "spi_healer",
       "item_id": "hdl_thunderbeak_totem"
+    },
+    {
+      "name": "Galewing Mantle",
+      "slot": "shoulder",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "primary_stats": {
+        "agility": 4,
+        "stamina": 3
+      },
+      "secondary_stats": {
+        "attack_power": 5
+      },
+      "armor_value": 49,
+      "stat_template": "agi_physical",
+      "identity": "agi_starter",
+      "armor_type": "leather",
+      "set_id": "rs_galewing",
+      "icon_id": "gear_road_galewing_mantle"
     }
   ],
   "The Anchor-Warden": [
@@ -202,6 +242,26 @@
       "armor_value": 50,
       "stat_template": "str_int_hybrid",
       "item_id": "hdl_keepers_linked_belt"
+    },
+    {
+      "name": "Galewing Treads",
+      "slot": "feet",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "primary_stats": {
+        "agility": 3,
+        "stamina": 3
+      },
+      "secondary_stats": {
+        "attack_power": 5
+      },
+      "armor_value": 31,
+      "stat_template": "agi_physical",
+      "identity": "agi_starter",
+      "armor_type": "leather",
+      "set_id": "rs_galewing",
+      "icon_id": "gear_road_galewing_treads"
     }
   ],
   "Brood-Mother Skarn": [
@@ -274,6 +334,26 @@
       },
       "stat_template": "int_caster",
       "item_id": "hdl_vein_crystal_signet"
+    },
+    {
+      "name": "Galewing Cinch",
+      "slot": "waist",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "agility": 3,
+        "stamina": 3
+      },
+      "secondary_stats": {
+        "attack_power": 6
+      },
+      "armor_value": 34,
+      "stat_template": "agi_physical",
+      "identity": "agi_starter",
+      "armor_type": "leather",
+      "set_id": "rs_galewing",
+      "icon_id": "gear_road_galewing_cinch"
     }
   ],
   "The Underjaw": [
@@ -348,6 +428,26 @@
       "armor_value": 54,
       "stat_template": "agi_physical",
       "item_id": "hdl_grip_of_the_below_gauntlets"
+    },
+    {
+      "name": "Galewing Jerkin",
+      "slot": "chest",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "agility": 5,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "attack_power": 7
+      },
+      "armor_value": 49,
+      "stat_template": "agi_physical",
+      "identity": "agi_starter",
+      "armor_type": "leather",
+      "set_id": "rs_galewing",
+      "icon_id": "gear_road_galewing_jerkin"
     }
   ]
 }

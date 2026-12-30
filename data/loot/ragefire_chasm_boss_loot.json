@@ -56,6 +56,26 @@
         "agility": 2
       },
       "secondary_stats": {}
+    },
+    {
+      "name": "Cinderlink Boots",
+      "slot": "feet",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "strength": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "attack_power": 6
+      },
+      "armor_value": 65,
+      "stat_template": "str_physical",
+      "identity": "melee_starter",
+      "armor_type": "mail",
+      "set_id": "rs_cinderlink",
+      "icon_id": "gear_road_cinderlink_boots"
     }
   ],
   "Taragaman the Hungerer": [
@@ -116,6 +136,26 @@
       "secondary_stats": {},
       "armor_type": "plate",
       "armor_value": 149
+    },
+    {
+      "name": "Cinderlink Hauberk",
+      "slot": "chest",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "strength": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "attack_power": 9
+      },
+      "armor_value": 142,
+      "stat_template": "str_physical",
+      "identity": "melee_starter",
+      "armor_type": "mail",
+      "set_id": "rs_cinderlink",
+      "icon_id": "gear_road_cinderlink_hauberk"
     }
   ],
   "Jergosh the Invoker": [
@@ -185,6 +225,26 @@
       "identity": "agility",
       "stat_template": "agi_physical",
       "spread_role": "phys"
+    },
+    {
+      "name": "Cinderlink Gauntlets",
+      "slot": "hands",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "strength": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "attack_power": 7
+      },
+      "armor_value": 69,
+      "stat_template": "str_physical",
+      "identity": "melee_starter",
+      "armor_type": "mail",
+      "set_id": "rs_cinderlink",
+      "icon_id": "gear_road_cinderlink_gauntlets"
     }
   ],
   "Bazzalan": [
@@ -281,6 +341,26 @@
       "armor_value": 0,
       "identity": "strength_haste",
       "stat_template": "str_physical"
+    },
+    {
+      "name": "Cinderlink Leggings",
+      "slot": "legs",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "strength": 6,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "attack_power": 10
+      },
+      "armor_value": 105,
+      "stat_template": "str_physical",
+      "identity": "melee_starter",
+      "armor_type": "mail",
+      "set_id": "rs_cinderlink",
+      "icon_id": "gear_road_cinderlink_leggings"
     }
   ],
   "Grulgash the Pitbreaker": [
@@ -333,6 +413,30 @@
       "secondary_stats": {},
       "armor_type": "mail",
       "armor_value": 75
+    },
+    {
+      "name": "Pitbreaker's Left",
+      "slot": "main_hand",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "primary_stats": {
+        "strength": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "attack_power": 7
+      },
+      "armor_value": 0,
+      "stat_template": "str_physical",
+      "identity": "melee_starter",
+      "weapon_type": "fist_weapon",
+      "weapon_damage_min": 36,
+      "weapon_damage_max": 49,
+      "attack_speed": 1.7,
+      "flavor_text": "The one you see coming.",
+      "set_id": "rs_onetwo",
+      "icon_id": "gear_road_pitbreakers_left"
     }
   ],
   "Acolyte Zhurra Bloodhex": [
@@ -398,6 +502,26 @@
       "weapon_damage_min": 37,
       "weapon_damage_max": 51,
       "attack_speed": 1.7
+    },
+    {
+      "name": "Cinderlink Belt",
+      "slot": "waist",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "strength": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "attack_power": 6
+      },
+      "armor_value": 65,
+      "stat_template": "str_physical",
+      "identity": "melee_starter",
+      "armor_type": "mail",
+      "set_id": "rs_cinderlink",
+      "icon_id": "gear_road_cinderlink_belt"
     }
   ],
   "Cinderfang": [
@@ -481,6 +605,30 @@
       "weapon_damage_max": 45,
       "attack_speed": 1.8,
       "label": "Thrown (Agi)"
+    },
+    {
+      "name": "Pitbreaker's Right",
+      "slot": "main_hand",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "strength": 5,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "attack_power": 7
+      },
+      "armor_value": 0,
+      "stat_template": "str_physical",
+      "identity": "melee_starter",
+      "weapon_type": "fist_weapon",
+      "weapon_damage_min": 39,
+      "weapon_damage_max": 53,
+      "attack_speed": 1.8,
+      "flavor_text": "The one you don't.",
+      "set_id": "rs_onetwo",
+      "icon_id": "gear_road_pitbreakers_right"
     }
   ]
 }
