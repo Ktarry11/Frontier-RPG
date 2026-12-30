@@ -41,7 +41,7 @@ Five things, his words in short. Auto-Battle, the dungeon finder, the mail, Pres
 Everything's built and shut (`docs/thunvald_plan.md`). What's left before opening day: a full run of the checks, one big compression pass over the art, somebody playing it from one end to the other, the title screen's new parallax and the banner, and turning the lock off.
 
 ## 1. Next builds (Kyle, 21 Dec 2026)
-- **Better gates and caves** (Kyle, 30 Dec 2026: "We should improve our cave / gate / transition things. I notice a lot of redundancy"). One cave picture does 411 of the game's 2,064 doors. Two sheets of 24 are written (`docs/entrance_art_prompts.md`); once they're painted, share them out by country, and move the gates that stand in the middle of nowhere.
+- **Better gates and caves** (Kyle, 30 Dec 2026: "We should improve our cave / gate / transition things. I notice a lot of redundancy"). One cave picture does 411 of the game's 2,064 doors. Four sheets of 24 are written (`docs/gates_and_caves_art_prompts.md`); once they're painted, share them out by country, and move the gates that stand in the middle of nowhere.
 - **Asked for on 24 Dec 2026** (Kyle): "the whole multi-player aspected", tested with a host and friends in separate games: grouping, quests,
   dungeons, raids, loot, trading, and dropping out in the middle of a fight, with everything that's been built since.
 - **Asked for on 23 Dec 2026:** "look over smoke tests, class balance, skills etc." Done on 23 and 24 Dec, and one thing's left to watch:
