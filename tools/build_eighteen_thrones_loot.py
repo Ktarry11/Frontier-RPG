@@ -29,7 +29,7 @@ LOOT = {
         ("Vemund's Long Spear", "two_hand", "polearm", "s_crithit", "It's marble as far as the end, and then it isn't.", N),
         ("Chisel He Was Finished With", "main_hand", "dagger", "a_pen", "There's always one more bit that wants doing.", N),
         ("Signet of You There", "ring", ACC, "m_crit", "It hasn't got a name on. He'd be mortified.", N),
-        ("Name on a Folded Paper", "trinket", ACC, "m_holy", "HALLGRIM, HAS A BAD EAR, it says.",
+        ("Name on a Folded Paper", "trinket", ACC, "m_crit", "HALLGRIM, HAS A BAD EAR, it says.",
          pct("on_heal_cast", 14, 5, "et_name", "Remembered", 4, {"armor_pct": 10}, "Your heals have a 14% chance to leave the ally Remembered: 10% more armor and a ward that absorbs 8% of their health for 4 turns. Can't happen again for 5 turns.", on_healed=True, absorb_pct_max_health=0.08)),
     ],
     SIGVAT: [
@@ -52,7 +52,7 @@ LOOT = {
         ("Downpipe Bracers", "wrist", "mail", "m_haste", "It goes in at the elbow, and it comes out over your fingers.", N),
         ("Sverker's Curved Sword", "main_hand", "sword_1h", "s_haste", "There's a groove down the middle, for the water.", N),
         ("Cup for Somebody Else's Tears", "off_hand", "tome", "m_mp5", "It's got a lid on, and it's got a name on the lid, and it isn't his.", N),
-        ("Libram of There, There", "ranged", "libram", "m_holy", "It's only got the one word in it. It's got it twice.",
+        ("Libram of There, There", "ranged", "libram", "m_haste", "It's only got the one word in it. It's got it twice.",
          proc("on_heal_cast", 14, 4, "Your heals have a 14% chance to be shared, returning 5% of your mana. Can't happen again for 4 turns.", grant_resource={"resource": "mana", "pct_max": 0.05})),
         ("Good Cry, Bottled", "trinket", ACC, "w_pure", "You'll feel ever so much better.",
          hot("on_heal_cast", 15, 3, "et_cry_hot", "All Out Now", 4, 2.4, "Your heals have a 15% chance to get it All Out Now, healing them again over 4 turns, growing with your healing power. Can't happen again for 3 turns.")),

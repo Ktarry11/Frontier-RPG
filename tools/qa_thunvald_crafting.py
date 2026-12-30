@@ -37,7 +37,7 @@ def main():
     raid_tiers.beaten = lambda *a, **k: False
     every = R._load_all_recipes()
     ours = {rid: v for rid, v in every.items() if v[1].get("needs_zone") == "Skarhavn"}
-    check(len(ours) == len(B.GEAR) + len(B.PROCESS) + len(B.ENCHANTS) + len(B.RECIPES) + len(B.RUNES), f"{len(ours)} recipes marked as Thunvald's")
+    check(len(ours) == len(B.GEAR) + len(B.PROCESS) + len(B.ENCHANTS) + len(B.RECIPES) + len(B.RUNES) + 4, f"{len(ours)} recipes marked as Thunvald's")
     trades = sorted({p for p, _r in ours.values()})
     with contextlib.redirect_stdout(io.StringIO()):
         who = Character(name="QA", char_class="Warrior", level=60)

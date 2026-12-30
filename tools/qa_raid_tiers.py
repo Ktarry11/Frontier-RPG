@@ -46,7 +46,7 @@ def main():
     raids = {r: raid.get(r) for r in raids}
     from world.quest_fights import fights
     hunts = {f: T.hunt_of(f)[5:] for f in fights() if T.hunt_of(f)}
-    check(len(hunts) == 14, f"{len(hunts)} hunts, and there should be 14")
+    check(len(hunts) == 23, f"{len(hunts)} hunts, and there should be 23")
     bosses = [b for r in raids.values() for b in r["bosses"]] + list(hunts.values())
     # 1
     names = {}

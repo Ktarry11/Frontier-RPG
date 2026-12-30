@@ -113,6 +113,20 @@ LEARNED = {
     "Morkvind, the Night Lord": _steal("Your Own Shadow's Got Up"),
     "Vigmar, the Last Giant": _soak("The Ground Goes Too"),
     "Himmelhval, the Broken Chain": _spread("Ringing in the Bones", school="nature"),
+    # ---------------------------------------------------------------- the Eighteen Thrones
+    "Vemund, the Marble King": _reflect("So Well Polished"),
+    "Sigvat, the Drowned King": _slow("Wet Rope", school="frost"),
+    "Sverker, the Weeping King": _doom("About to Set You Off", school="frost"),
+    "Arnbjorn, the Mire King": _spread("Midges", school="nature", dispel="disease"),
+    "Roald, the Harvest King": _soak("The Big Pot, Between You", school="fire"),
+    "Eirvind Hartsblood": _vuln("He Knows Where It'll Go In"),
+    "Hrodgar Stormcrown": _absorb("Fills Up Again", school="nature"),
+    "Thorkel, the Winter King": _doom("Frost on Your Eyelashes", school="frost"),
+    "Haldan Emberhand": _steal("Borrows Your Tongs"),
+    "Aurvald, Light of Lysby": _spread("Afterglow", school="holy"),
+    "Vardulf Chainbearer": _wall("Three Turns Round His Middle"),
+    "Nobody's King": _slow("Forgets What You Came For", school="shadow"),
+    "The Oath of Eighteen": _stack("And So Say You", school="arcane"),
     # ---------------------------------------------------------------- the nine of Thunvald, out in the open
     "Steingrund, the Walking Mountain": _slow("Stuck in the Footprint"),
     "Valkra, the Thunderbird": _vuln("Hair on End"),
@@ -144,6 +158,9 @@ LEARNED = {
 #: how much of its health it gets back, what's said as it gets up and what's said at the end, what it's called, and what each turn does to everybody: a share of a set hit, and how
 #: much more every turn after
 LAST = {
+    "The Oath of Eighteen": dict(health=0.14, name="Everybody Said It", school="arcane", power=0.10, more=0.03,
+                                 up="It comes apart, very quietly, and there are seventeen lights going up through the roof. You count them again. One of them's come back. \"But we *said,*\" says the Oath of Eighteen, in only the one voice, and it puts itself together again round that.",
+                                 job="there's one of them who won't be let off: tell him again"),
     "Uthgar, King of the Deep": dict(health=0.15, name="Down Comes the Sky", school="frost", power=0.10, more=0.03,
                                      up="He's down, and the chain's gone. Then there's a jerk, a long way up, and it all comes back through the roof at once, and he's caught hold of the end. \"*Mine,*\" says Uthgar, and he pulls with everything that he's got left.",
                                      job="he's pulling the whole of it down on top of you: make him let go"),

@@ -22,10 +22,11 @@ Each T2 raid's own material (`cooled_iron_band`, `unforged_link`, `drowned_iron`
 Grandmaster: 325 to 350, level 60, 300 gold, from the same trainers.
 
 ## What there is to make
-55 recipes in ten trades. 32 of them are taught, and 23 are off a raid's boss, one each.
+59 recipes in ten trades. 36 of them are taught, and 23 are off a raid's boss, one each.
 
 - **Gear at 328 (item level 80) and 338 (83)**: 16 rares, taught.
 - **Gear at 350 (item level 86)**: 19 epics, one to a raid's boss, and 12 of them do something. Embers raise them the way they raise T1's, to 89, 92 and 95, but it takes a Grandmaster and twice as many (`world/raid_craft.py`).
 - **Enchantments**: three taught (bracer, chest, ring), and three for weapons off raid bosses.
 - **Brews and meals**: two potions, two elixirs, a flask (off a boss), and four meals.
+- **Cuts**: Stormglass's four, which nobody had ever been able to mine a stone for.
 - **Runes**: a fourth rank for Focus, Serenity, the Bulwark and Rupture, with twice the good and twice the cost, the way the T1 raids' go.

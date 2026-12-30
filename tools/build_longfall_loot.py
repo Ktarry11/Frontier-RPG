@@ -65,7 +65,7 @@ LOOT = {
         ("Lure on a Long Stick", "two_hand", "staff", "c_haste", "Hold it out in front of you, and something'll come and look.", N),
         ("Bone of a Previous Visitor", "main_hand", "mace_1h", "c_nafi", "He'd got quite a long way in.", N),
         ("Wand of the Nice Light", "ranged", "wand", "c_big", "Everybody turns round when you lift it. Then you've got them.", N),
-        ("Idol of the Little Lamp", "ranged", "idol", "c_spirit", "It's a fish, holding up a light, and looking the other way.",
+        ("Idol of the Little Lamp", "ranged", "idol", "w_mp5", "It's a fish, holding up a light, and looking the other way.",
          proc("on_heal_cast", 14, 4, "Your heals have a 14% chance to shine on up to 2 other allies for 42% as much. Can't happen again for 4 turns.", splash_heal={"pct": 0.42, "max_targets": 2})),
         ("Moragh's Third Eye", "trinket", ACC, "a_haste", "She'd two for looking, and this one was for knowing where you were.",
          pct("on_weapon_swing", 13, 5, "lf_third_eye", "Seen You", 3, {"damage_dealt_pct": 6}, "Your attacks have a 13% chance to have Seen You: 6% more damage for 3 turns. Can't happen again for 5 turns.")),

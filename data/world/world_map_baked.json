@@ -6774,7 +6774,14 @@
       60
      ],
      "thumb": "the_long_lodge.png",
-     "ways": [],
+     "ways": [
+      {
+       "to": "The Three Nights",
+       "x": 118,
+       "y": 42,
+       "kind": "cave"
+      }
+     ],
      "next": [
       {
        "to": "The Unnamed Shore",
@@ -7435,6 +7442,12 @@
        "to": "The Whale Fall",
        "x": 87,
        "y": 105,
+       "kind": "cave"
+      },
+      {
+       "to": "Longfall",
+       "x": 97,
+       "y": 131,
        "kind": "cave"
       }
      ],
@@ -8265,6 +8278,12 @@
        "kind": "dungeon"
       },
       {
+       "to": "The Eighteen Thrones",
+       "x": 171,
+       "y": 30,
+       "kind": "cave"
+      },
+      {
        "to": "The Cave With No Rock in It",
        "x": 297,
        "y": 83,
@@ -8954,6 +8973,12 @@
    "zone": "Kongsfall",
    "x": 160,
    "y": 17,
+   "continent": "thunvald"
+  },
+  "The Eighteen Thrones": {
+   "zone": "Kongsfall",
+   "x": 171,
+   "y": 30,
    "continent": "thunvald"
   },
   "The Cave With No Rock in It": {
@@ -9832,6 +9857,12 @@
    "y": 105,
    "continent": "far_shores"
   },
+  "Longfall": {
+   "zone": "The Lantern Trench",
+   "x": 97,
+   "y": 131,
+   "continent": "far_shores"
+  },
   "The Specimen Vaults": {
    "zone": "The Lenswold",
    "x": 22,
@@ -9879,6 +9910,12 @@
    "x": 62,
    "y": 44,
    "continent": "eastern_kingdoms"
+  },
+  "The Three Nights": {
+   "zone": "The Long Lodge",
+   "x": 118,
+   "y": 42,
+   "continent": "caverns"
   },
   "The Lambing Cave": {
    "zone": "The Long Shadow",
@@ -10672,6 +10709,30 @@
    "y": 43,
    "continent": "kalimdor"
   },
+  "The Eighteen Thrones: The Low Thrones": {
+   "zone": "Kongsfall",
+   "x": 171,
+   "y": 30,
+   "continent": "thunvald"
+  },
+  "The Eighteen Thrones: The High Thrones": {
+   "zone": "Kongsfall",
+   "x": 171,
+   "y": 30,
+   "continent": "thunvald"
+  },
+  "The Eighteen Thrones: The Lit Thrones": {
+   "zone": "Kongsfall",
+   "x": 171,
+   "y": 30,
+   "continent": "thunvald"
+  },
+  "The Eighteen Thrones: The Last Throne": {
+   "zone": "Kongsfall",
+   "x": 171,
+   "y": 30,
+   "continent": "thunvald"
+  },
   "Himmelhval: The Cutting Floor": {
    "zone": "Hjarteslag",
    "x": 188,
@@ -10736,6 +10797,12 @@
    "zone": "The Lantern Trench",
    "x": 70,
    "y": 148,
+   "continent": "far_shores"
+  },
+  "Longfall: The Ship on Her Side": {
+   "zone": "The Lantern Trench",
+   "x": 97,
+   "y": 131,
    "continent": "far_shores"
   },
   "The Lashings: The Tenth Hull": {
@@ -10893,6 +10960,18 @@
    "x": 165,
    "y": 175,
    "continent": "kalimdor"
+  },
+  "The Three Nights: No Lamps Lit": {
+   "zone": "The Long Lodge",
+   "x": 118,
+   "y": 42,
+   "continent": "caverns"
+  },
+  "The Three Nights: The Last of the Ground": {
+   "zone": "The Long Lodge",
+   "x": 118,
+   "y": 42,
+   "continent": "caverns"
   },
   "The Makers' Yard: The Clay Pit": {
    "zone": "The Unfinished Hills",

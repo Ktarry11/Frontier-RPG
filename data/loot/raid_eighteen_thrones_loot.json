@@ -129,8 +129,8 @@
       "sell_price": 45389,
       "flavor_text": "It's marble as far as the end, and then it isn't.",
       "identity": "s_crithit",
-      "weapon_damage_min": 415,
-      "weapon_damage_max": 562,
+      "weapon_damage_min": 918,
+      "weapon_damage_max": 1243,
       "attack_speed": 3.2
     },
     {
@@ -154,8 +154,8 @@
       "sell_price": 45389,
       "flavor_text": "There's always one more bit that wants doing.",
       "identity": "a_pen",
-      "weapon_damage_min": 307,
-      "weapon_damage_max": 416,
+      "weapon_damage_min": 680,
+      "weapon_damage_max": 920,
       "attack_speed": 1.8
     },
     {
@@ -189,19 +189,18 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 123,
-        "stamina": 41
+        "intellect": 109,
+        "stamina": 36
       },
       "secondary_stats": {
-        "spell_power": 41,
-        "healing_power": 41,
-        "holy_spell_power": 41
+        "healing_power": 73,
+        "crit_chance_spell": 36
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 45389,
       "flavor_text": "HALLGRIM, HAS A BAD EAR, it says.",
-      "identity": "m_holy",
+      "identity": "m_crit",
       "proc": {
         "trigger": "on_heal_cast",
         "chance": 14,
@@ -355,8 +354,8 @@
       "sell_price": 45389,
       "flavor_text": "He'd use this one for dinghies.",
       "identity": "s_big",
-      "weapon_damage_min": 415,
-      "weapon_damage_max": 562,
+      "weapon_damage_min": 918,
+      "weapon_damage_max": 1243,
       "attack_speed": 3.6
     },
     {
@@ -380,8 +379,8 @@
       "sell_price": 45389,
       "flavor_text": "She'd set it on the quay, very carefully, so as not to scratch anything.",
       "identity": "w_mp5",
-      "weapon_damage_min": 169,
-      "weapon_damage_max": 229,
+      "weapon_damage_min": 374,
+      "weapon_damage_max": 506,
       "attack_speed": 2.9
     },
     {
@@ -447,20 +446,20 @@
       "rarity": "epic",
       "armor_type": "cloth",
       "weapon_type": null,
-      "stat_template": "spi_healer",
+      "stat_template": "str_physical",
       "primary_stats": {
-        "intellect": 47,
-        "spirit": 70
+        "stamina": 109
       },
       "secondary_stats": {
-        "healing_power": 47,
-        "mp5": 23
+        "defense_rating": 73,
+        "dodge_rating": 49
       },
       "armor_value": 424,
       "required_level": 60,
       "sell_price": 45389,
       "flavor_text": "It's four yards across, and it's never been dry.",
-      "identity": "w_mp5"
+      "identity": "tank_any",
+      "spread_role": "tank"
     },
     {
       "name": "Weeping King's Mantle",
@@ -471,18 +470,17 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 103,
-        "spirit": 34
+        "intellect": 105
       },
       "secondary_stats": {
-        "healing_power": 69,
-        "mp5": 34
+        "spell_power": 235
       },
       "armor_value": 584,
       "required_level": 60,
       "sell_price": 45389,
       "flavor_text": "It fits you better if you've had a bad week.",
-      "identity": "m_mp5"
+      "identity": "caster",
+      "spread_role": "cast"
     },
     {
       "name": "Slippers for a Wet Floor",
@@ -571,8 +569,8 @@
       "sell_price": 45389,
       "flavor_text": "There's a groove down the middle, for the water.",
       "identity": "s_haste",
-      "weapon_damage_min": 307,
-      "weapon_damage_max": 416,
+      "weapon_damage_min": 680,
+      "weapon_damage_max": 920,
       "attack_speed": 2.7
     },
     {
@@ -606,19 +604,18 @@
       "weapon_type": "libram",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 123,
-        "stamina": 41
+        "intellect": 122,
+        "spirit": 41
       },
       "secondary_stats": {
-        "spell_power": 41,
-        "healing_power": 41,
-        "holy_spell_power": 41
+        "healing_power": 81,
+        "haste": 41
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 45389,
       "flavor_text": "It's only got the one word in it. It's got it twice.",
-      "identity": "m_holy",
+      "identity": "m_haste",
       "proc": {
         "trigger": "on_heal_cast",
         "chance": 14,
@@ -802,8 +799,8 @@
       "sell_price": 45389,
       "flavor_text": "It'd fetch back a sheep. It'd never fetch back a person. He'd not have used it for that.",
       "identity": "c_nafi",
-      "weapon_damage_min": 169,
-      "weapon_damage_max": 229,
+      "weapon_damage_min": 374,
+      "weapon_damage_max": 506,
       "attack_speed": 2.9
     },
     {
@@ -827,8 +824,8 @@
       "sell_price": 45389,
       "flavor_text": "You feel quite well. You feel *extremely* well.",
       "identity": "c_crit",
-      "weapon_damage_min": 307,
-      "weapon_damage_max": 416,
+      "weapon_damage_min": 680,
+      "weapon_damage_max": 920,
       "attack_speed": 1.8
     },
     {
@@ -895,19 +892,20 @@
       "rarity": "epic",
       "armor_type": "leather",
       "weapon_type": null,
-      "stat_template": "agi_physical",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "agility": 226,
-        "stamina": 75
+        "spirit": 72,
+        "intellect": 57
       },
       "secondary_stats": {
-        "haste": 151
+        "healing_power": 315
       },
       "armor_value": 1380,
       "required_level": 60,
       "sell_price": 45389,
       "flavor_text": "It rustles, and it's the warmest thing that you've ever had on.",
-      "identity": "a_haste"
+      "identity": "healer",
+      "spread_role": "heal"
     },
     {
       "name": "Napkin of the King's Own Table",
@@ -1039,8 +1037,8 @@
       "sell_price": 45389,
       "flavor_text": "He'd hung it up. He'd only got it down for you.",
       "identity": "s_big",
-      "weapon_damage_min": 307,
-      "weapon_damage_max": 416,
+      "weapon_damage_min": 680,
+      "weapon_damage_max": 920,
       "attack_speed": 2.5
     },
     {
@@ -1059,12 +1057,12 @@
         "defense_rating": 42,
         "block_value": 42
       },
-      "armor_value": 1898,
+      "armor_value": 4291,
       "required_level": 60,
       "sell_price": 45389,
       "flavor_text": "It keeps things in, and it keeps things out.",
       "identity": "t_defblock",
-      "block_value": 221
+      "block_value": 500
     },
     {
       "name": "Ring Baked in a Loaf",
@@ -1134,19 +1132,20 @@
       "rarity": "epic",
       "armor_type": "cloth",
       "weapon_type": null,
-      "stat_template": "agi_physical",
+      "stat_template": "str_physical",
       "primary_stats": {
-        "agility": 139,
-        "stamina": 46
+        "stamina": 109
       },
       "secondary_stats": {
-        "haste": 93
+        "defense_rating": 73,
+        "dodge_rating": 50
       },
       "armor_value": 424,
       "required_level": 60,
       "sell_price": 45389,
       "flavor_text": "It's April by the collar, and by the hem you'd want a scarf.",
-      "identity": "a_haste"
+      "identity": "tank_any",
+      "spread_role": "tank"
     },
     {
       "name": "Wreath of the Turning Year",
@@ -1177,20 +1176,20 @@
       "rarity": "epic",
       "armor_type": "leather",
       "weapon_type": null,
-      "stat_template": "agi_physical",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "agility": 164,
-        "stamina": 55
+        "spirit": 61,
+        "intellect": 49
       },
       "secondary_stats": {
-        "crit_chance_physical": 55,
-        "haste": 55
+        "healing_power": 268
       },
       "armor_value": 1168,
       "required_level": 60,
       "sell_price": 45389,
       "flavor_text": "There are two holes in the top. You don't need them yet.",
-      "identity": "a_crithaste"
+      "identity": "healer",
+      "spread_role": "heal"
     },
     {
       "name": "Leaf-Fall Leggings",
@@ -1201,18 +1200,18 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 176,
-        "stamina": 88
+        "stamina": 166,
+        "agility": 111
       },
       "secondary_stats": {
-        "crit_chance_physical": 44,
-        "attack_power": 88
+        "dodge_rating": 84
       },
       "armor_value": 1380,
       "required_level": 60,
       "sell_price": 45389,
       "flavor_text": "They come down every autumn. Wear something under.",
-      "identity": "a_big"
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Shoulders of the Quiet Wood",
@@ -1221,19 +1220,20 @@
       "rarity": "epic",
       "armor_type": "mail",
       "weapon_type": null,
-      "stat_template": "agi_physical",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "agility": 130,
-        "stamina": 43
+        "intellect": 69
       },
       "secondary_stats": {
-        "crit_chance_physical": 87
+        "healing_power": 252,
+        "mp5": 14
       },
       "armor_value": 1869,
       "required_level": 60,
       "sell_price": 45389,
       "flavor_text": "Nothing's called out since you put them on.",
-      "identity": "a_crit"
+      "identity": "tide_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Bark-Hard Grips",
@@ -1278,8 +1278,8 @@
       "sell_price": 45389,
       "flavor_text": "You've put a string on it. It's thinking about whether to let you.",
       "identity": "a_crit",
-      "weapon_damage_min": 261,
-      "weapon_damage_max": 353,
+      "weapon_damage_min": 578,
+      "weapon_damage_max": 782,
       "attack_speed": 2.9
     },
     {
@@ -1302,8 +1302,8 @@
       "sell_price": 45389,
       "flavor_text": "He'd left it by a tree, so that somebody could use it.",
       "identity": "a_haste",
-      "weapon_damage_min": 307,
-      "weapon_damage_max": 416,
+      "weapon_damage_min": 680,
+      "weapon_damage_max": 920,
       "attack_speed": 2.8
     },
     {
@@ -1458,18 +1458,18 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 146,
-        "stamina": 49
+        "stamina": 150,
+        "strength": 60
       },
       "secondary_stats": {
-        "crit_chance_physical": 49,
-        "hit_rating": 49
+        "defense_rating": 120
       },
       "armor_value": 2803,
       "required_level": 60,
       "sell_price": 45389,
       "flavor_text": "It's brightening up by the left ear.",
-      "identity": "s_crithit"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Hrodgar's Other Gauntlets",
@@ -1514,8 +1514,8 @@
       "sell_price": 45389,
       "flavor_text": "He'd got in the way.",
       "identity": "s_hastecrit",
-      "weapon_damage_min": 415,
-      "weapon_damage_max": 562,
+      "weapon_damage_min": 918,
+      "weapon_damage_max": 1243,
       "attack_speed": 3.5
     },
     {
@@ -1539,8 +1539,8 @@
       "sell_price": 45389,
       "flavor_text": "You can smell burning. It's all right, it's you.",
       "identity": "a_crithit",
-      "weapon_damage_min": 307,
-      "weapon_damage_max": 416,
+      "weapon_damage_min": 680,
+      "weapon_damage_max": 920,
       "attack_speed": 2.0
     },
     {
@@ -1748,8 +1748,8 @@
       "sell_price": 45389,
       "flavor_text": "It's as long as a boat, and it's about as easy to turn.",
       "identity": "s_big",
-      "weapon_damage_min": 415,
-      "weapon_damage_max": 562,
+      "weapon_damage_min": 918,
+      "weapon_damage_max": 1243,
       "attack_speed": 3.4
     },
     {
@@ -1774,8 +1774,8 @@
       "sell_price": 45389,
       "flavor_text": "It ought to have melted by now.",
       "identity": "c_shfr",
-      "weapon_damage_min": 261,
-      "weapon_damage_max": 353,
+      "weapon_damage_min": 578,
+      "weapon_damage_max": 782,
       "attack_speed": 2.1
     },
     {
@@ -1887,18 +1887,18 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 119,
-        "stamina": 40
+        "stamina": 123,
+        "strength": 49
       },
       "secondary_stats": {
-        "crit_chance_physical": 40,
-        "hit_rating": 40
+        "defense_rating": 98
       },
       "armor_value": 2294,
       "required_level": 60,
       "sell_price": 45389,
       "flavor_text": "He'd grabbed hold of the wrong thing.",
-      "identity": "s_crithit"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Smith-King's Burned Gloves",
@@ -1907,20 +1907,20 @@
       "rarity": "epic",
       "armor_type": "leather",
       "weapon_type": null,
-      "stat_template": "agi_physical",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "agility": 137,
-        "stamina": 46
+        "spirit": 50,
+        "intellect": 40
       },
       "secondary_stats": {
-        "armor_penetration_pct": 46,
-        "attack_power": 91
+        "healing_power": 219
       },
       "armor_value": 955,
       "required_level": 60,
       "sell_price": 45389,
       "flavor_text": "He's got small, clever hands. You've had to let these out.",
-      "identity": "a_pen"
+      "identity": "healer",
+      "spread_role": "heal"
     },
     {
       "name": "Hammerman's Hide",
@@ -1987,8 +1987,8 @@
       "sell_price": 45389,
       "flavor_text": "He looked as if he'd like it back, and he looked as if he wouldn't.",
       "identity": "s_hit",
-      "weapon_damage_min": 307,
-      "weapon_damage_max": 416,
+      "weapon_damage_min": 680,
+      "weapon_damage_max": 920,
       "attack_speed": 2.5
     },
     {
@@ -2013,8 +2013,8 @@
       "sell_price": 45389,
       "flavor_text": "It rings for a long time after you've stopped.",
       "identity": "p_big",
-      "weapon_damage_min": 415,
-      "weapon_damage_max": 562,
+      "weapon_damage_min": 918,
+      "weapon_damage_max": 1243,
       "attack_speed": 3.6
     },
     {
@@ -2213,8 +2213,8 @@
       "sell_price": 45389,
       "flavor_text": "It swings by itself, a bit, on a still evening.",
       "identity": "m_crit",
-      "weapon_damage_min": 307,
-      "weapon_damage_max": 416,
+      "weapon_damage_min": 680,
+      "weapon_damage_max": 920,
       "attack_speed": 2.5
     },
     {
@@ -2309,20 +2309,20 @@
       "rarity": "epic",
       "armor_type": "mail",
       "weapon_type": null,
-      "stat_template": "agi_physical",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "agility": 176,
-        "stamina": 88
+        "intellect": 81
       },
       "secondary_stats": {
-        "crit_chance_physical": 44,
-        "attack_power": 88
+        "healing_power": 298,
+        "mp5": 16
       },
       "armor_value": 2209,
       "required_level": 60,
       "sell_price": 45389,
       "flavor_text": "It's worn through on the one shoulder. It's always the same shoulder.",
-      "identity": "a_big"
+      "identity": "tide_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Heel-Dug Boots",
@@ -2433,8 +2433,8 @@
       "sell_price": 45389,
       "flavor_text": "It took him a very long time, a finger at a time.",
       "identity": "a_big",
-      "weapon_damage_min": 307,
-      "weapon_damage_max": 416,
+      "weapon_damage_min": 680,
+      "weapon_damage_max": 920,
       "attack_speed": 2.0
     },
     {
@@ -2458,8 +2458,8 @@
       "sell_price": 45389,
       "flavor_text": "It used to have something on the end of it.",
       "identity": "a_bighaste",
-      "weapon_damage_min": 415,
-      "weapon_damage_max": 562,
+      "weapon_damage_min": 918,
+      "weapon_damage_max": 1243,
       "attack_speed": 3.2
     },
     {
@@ -2469,20 +2469,19 @@
       "rarity": "epic",
       "armor_type": "accessory",
       "weapon_type": null,
-      "stat_template": "agi_physical",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "agility": 142,
-        "stamina": 47
+        "intellect": 77
       },
       "secondary_stats": {
-        "armor_penetration_pct": 47,
-        "haste": 47
+        "spell_power": 173
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 45389,
       "flavor_text": "There isn't any weight on it now.",
-      "identity": "a_penhaste"
+      "identity": "caster",
+      "spread_role": "cast"
     },
     {
       "name": "Tenth Verse",
@@ -2676,8 +2675,8 @@
       "sell_price": 45389,
       "flavor_text": "It isn't there, until it is.",
       "identity": "a_haste",
-      "weapon_damage_min": 307,
-      "weapon_damage_max": 416,
+      "weapon_damage_min": 680,
+      "weapon_damage_max": 920,
       "attack_speed": 2.7
     },
     {
@@ -2909,8 +2908,8 @@
       "sell_price": 46920,
       "flavor_text": "There's a crack in it, all the way down, and the light comes out.",
       "identity": "s_bighaste",
-      "weapon_damage_min": 415,
-      "weapon_damage_max": 562,
+      "weapon_damage_min": 1091,
+      "weapon_damage_max": 1476,
       "attack_speed": 3.4
     },
     {
@@ -2934,8 +2933,8 @@
       "sell_price": 46920,
       "flavor_text": "He's stopped shouting. He's got quite a nice voice.",
       "identity": "c_big",
-      "weapon_damage_min": 169,
-      "weapon_damage_max": 229,
+      "weapon_damage_min": 444,
+      "weapon_damage_max": 601,
       "attack_speed": 2.9
     },
     {
@@ -2959,8 +2958,8 @@
       "sell_price": 46920,
       "flavor_text": "It's two words, and it's got two edges.",
       "identity": "s_bighaste",
-      "weapon_damage_min": 307,
-      "weapon_damage_max": 416,
+      "weapon_damage_min": 808,
+      "weapon_damage_max": 1093,
       "attack_speed": 2.8
     },
     {
@@ -2984,8 +2983,8 @@
       "sell_price": 46920,
       "flavor_text": "A very long way down, something as big as a country breathed out.",
       "identity": "a_big",
-      "weapon_damage_min": 307,
-      "weapon_damage_max": 416,
+      "weapon_damage_min": 808,
+      "weapon_damage_max": 1093,
       "attack_speed": 1.8
     },
     {
@@ -3009,8 +3008,8 @@
       "sell_price": 46920,
       "flavor_text": "\"If you fall,\" it says round the handle, \"I'll catch you.\"",
       "identity": "w_big",
-      "weapon_damage_min": 307,
-      "weapon_damage_max": 416,
+      "weapon_damage_min": 808,
+      "weapon_damage_max": 1093,
       "attack_speed": 2.5
     },
     {
@@ -3027,12 +3026,12 @@
       "secondary_stats": {
         "defense_rating": 41
       },
-      "armor_value": 1898,
+      "armor_value": 5111,
       "required_level": 60,
       "sell_price": 46920,
       "flavor_text": "Every one of them put his shoulder to it.",
       "identity": "t_health",
-      "block_value": 221
+      "block_value": 596
     },
     {
       "name": "Crown, Let Go Of",
@@ -3273,8 +3272,8 @@
       "sell_price": 45389,
       "flavor_text": "Snap.",
       "identity": "a_hit",
-      "weapon_damage_min": 307,
-      "weapon_damage_max": 416,
+      "weapon_damage_min": 680,
+      "weapon_damage_max": 920,
       "attack_speed": 1.8
     },
     {

@@ -80,8 +80,8 @@ LOOT = {
         ("Six-Sided Ring", "ring", ACC, "m_crit", "It fits in with all of the others. There aren't any others.", N),
         ("Idol of the Drone Who Stayed Home", "ranged", "idol", "w_haste", "He's asleep in a flower, with his feet in the air.",
          hot("on_heal_cast", 15, 3, "hu_honey", "Honey on It", 4, 2.2, "Your heals have a 15% chance to put Honey on It, healing them again over 4 turns, growing with your healing power. Can't happen again for 3 turns.")),
-        ("Comb, Still Full", "trinket", ACC, "m_holy", "You've got it on your fingers. You've got it on everything.",
-         pct("on_heal_cast", 14, 5, "hu_comb", "Sticky Fingers", 3, {}, "Your heals have a 14% chance to leave a coat of honey on the ally: a ward that absorbs 9% of their health for 3 turns. Can't happen again for 5 turns.", on_healed=True, absorb_pct_max_health=0.09)),
+        ("Comb, Still Full", "trinket", ACC, "c_spirit", "You've got it on your fingers. You've got it on everything.",
+         pct("on_damage_cast", 14, 5, "hu_comb", "Sticky Fingers", 4, {"haste_rating": 60}, "Your damaging spells have a 14% chance to stick to your fingers: 60 Haste Rating for 4 turns. Can't happen again for 5 turns.")),
     ],
     CINDRAK: [
         ("Mantle of the Long Way Round", "shoulder", "cloth", "c_big", "He's back every seventy-six years. You're early.", N),

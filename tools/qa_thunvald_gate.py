@@ -25,7 +25,7 @@ def main():
     from world import raid                                      # and the raids whose way in is on one of them (docs/himmelhval_raid.md)
     ours_r = {rid: r for rid, r in raid.raids().items() if r.get("tier") == 2}
     maps |= {m for r in ours_r.values() for m in r["maps"]}
-    bad += [f"{m} isn't behind the gate" for m in sorted(maps - set(G.ZONE_NEEDS_RAID))] + [f"{m} is behind the gate, and it isn't a map" for m in sorted(set(G.ZONE_NEEDS_RAID) - maps)]
+    bad += [f"{m} isn't behind the gate" for m in sorted(maps - set(G.ZONE_NEEDS_RAID))] + [f"{m} is behind the gate, and it isn't a map" for m in sorted(set(G.ZONE_NEEDS_RAID) - maps - {"The Nine of Thunvald"})]          # (the nine have a page in the Atlas, and no map)
     bad += [f"{m} has nowhere to put somebody who shouldn't be there" for m in maps if not G.fallback_for(m)]
     beaten, opened = raid_tiers.beaten, {"yes": False}
     raid_tiers.beaten = lambda rid, tier: opened["yes"] if (rid, tier) == G._THUNVALD else beaten(rid, tier)

@@ -12688,6 +12688,86 @@
       "found_on": "Thorkel, the Winter King",
       "needs_zone": "Skarhavn",
       "tool": "jewelers_kit"
+    },
+    "jc_cut_solid_stormglass": {
+      "name": "Solid Stormglass",
+      "inputs": {
+        "gem_stormglass": 1
+      },
+      "skill_required": 326,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_solid_stormglass"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        326,
+        331,
+        336,
+        341
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_sparkling_stormglass": {
+      "name": "Sparkling Stormglass",
+      "inputs": {
+        "gem_stormglass": 1
+      },
+      "skill_required": 331,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_sparkling_stormglass"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        331,
+        336,
+        341,
+        346
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_lustrous_stormglass": {
+      "name": "Lustrous Stormglass",
+      "inputs": {
+        "gem_stormglass": 1
+      },
+      "skill_required": 336,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_lustrous_stormglass"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        336,
+        341,
+        346,
+        351
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "jc_cut_stormy_stormglass": {
+      "name": "Stormy Stormglass",
+      "inputs": {
+        "gem_stormglass": 1
+      },
+      "skill_required": 341,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_stormy_stormglass"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        341,
+        346,
+        351,
+        356
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
     }
   }
 }

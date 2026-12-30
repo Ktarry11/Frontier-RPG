@@ -54,17 +54,18 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 89,
-        "stamina": 30
+        "stamina": 97,
+        "agility": 65
       },
       "secondary_stats": {
-        "crit_chance_physical": 60
+        "dodge_rating": 49
       },
       "armor_value": 802,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "There are forty giants on that ship, and you couldn't hear one of them.",
-      "identity": "a_crit"
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Belt of the Man on the Rail",
@@ -73,20 +74,20 @@
       "rarity": "epic",
       "armor_type": "leather",
       "weapon_type": null,
-      "stat_template": "agi_physical",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "agility": 92,
-        "stamina": 61
+        "spirit": 42,
+        "intellect": 33
       },
       "secondary_stats": {
-        "dodge_rating": 31,
-        "crit_chance_physical": 31
+        "healing_power": 184
       },
       "armor_value": 802,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "It's got a hook on the back, so that somebody can pull you in again.",
-      "identity": "bear_crit"
+      "identity": "healer",
+      "spread_role": "heal"
     },
     {
       "name": "Reel-Minder's Grips",
@@ -95,20 +96,20 @@
       "rarity": "epic",
       "armor_type": "mail",
       "weapon_type": null,
-      "stat_template": "agi_physical",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "agility": 134,
-        "stamina": 45
+        "intellect": 58
       },
       "secondary_stats": {
-        "armor_penetration_pct": 45,
-        "haste": 45
+        "spell_power": 158,
+        "crit_chance_spell": 29
       },
       "armor_value": 1284,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "Keep your thumbs out of it. It says so, on the thumbs.",
-      "identity": "a_penhaste"
+      "identity": "mail_caster",
+      "spread_role": "cast"
     },
     {
       "name": "Lookout's Wristguards",
@@ -2304,20 +2305,20 @@
       "rarity": "epic",
       "armor_type": "cloth",
       "weapon_type": null,
-      "stat_template": "int_caster",
+      "stat_template": "str_physical",
       "primary_stats": {
-        "intellect": 91,
-        "stamina": 30
+        "stamina": 91
       },
       "secondary_stats": {
-        "healing_power": 61,
-        "crit_chance_spell": 30
+        "defense_rating": 61,
+        "dodge_rating": 42
       },
       "armor_value": 356,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "It's a different color for everybody. She says that yours is the best.",
-      "identity": "m_crit"
+      "identity": "tank_any",
+      "spread_role": "tank"
     },
     {
       "name": "Moon on a Thread",
@@ -2633,20 +2634,20 @@
       "rarity": "epic",
       "armor_type": "leather",
       "weapon_type": null,
-      "stat_template": "agi_physical",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "agility": 133,
-        "stamina": 88
+        "spirit": 60,
+        "intellect": 48
       },
       "secondary_stats": {
-        "dodge_rating": 44,
-        "crit_chance_physical": 44
+        "healing_power": 264
       },
       "armor_value": 1159,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "You could stand in a door in these until somebody asked you nicely.",
-      "identity": "bear_crit"
+      "identity": "healer",
+      "spread_role": "heal"
     },
     {
       "name": "Lock-Picker's Cuffs",
@@ -2655,19 +2656,20 @@
       "rarity": "epic",
       "armor_type": "leather",
       "weapon_type": null,
-      "stat_template": "agi_physical",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "agility": 89,
-        "stamina": 30
+        "spirit": 42,
+        "intellect": 33
       },
       "secondary_stats": {
-        "crit_chance_physical": 60
+        "healing_power": 184
       },
       "armor_value": 802,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "There are nine picks sewn into the lining. None of them worked. The hammer did.",
-      "identity": "a_crit"
+      "identity": "healer",
+      "spread_role": "heal"
     },
     {
       "name": "Boiler-Room Vest",

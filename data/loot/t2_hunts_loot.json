@@ -131,8 +131,8 @@
       "sell_price": 43860,
       "flavor_text": "He's got nine more. He'll not miss it until the winter.",
       "identity": "s_bighit",
-      "weapon_damage_min": 415,
-      "weapon_damage_max": 562,
+      "weapon_damage_min": 774,
+      "weapon_damage_max": 1047,
       "attack_speed": 3.6
     },
     {
@@ -260,17 +260,18 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 131,
-        "stamina": 44
+        "stamina": 97,
+        "agility": 64
       },
       "secondary_stats": {
-        "haste": 88
+        "dodge_rating": 49
       },
       "armor_value": 802,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "One's for the tiller, and one's for hanging on.",
-      "identity": "a_haste"
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Stormquill Bracers",
@@ -279,19 +280,20 @@
       "rarity": "epic",
       "armor_type": "mail",
       "weapon_type": null,
-      "stat_template": "agi_physical",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "agility": 131,
-        "stamina": 44
+        "intellect": 47
       },
       "secondary_stats": {
-        "haste": 88
+        "healing_power": 173,
+        "mp5": 9
       },
       "armor_value": 1284,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "You could write a very angry letter with them.",
-      "identity": "a_haste"
+      "identity": "tide_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Helm With the Feather In",
@@ -336,8 +338,8 @@
       "sell_price": 43860,
       "flavor_text": "It'd go right round a horse.",
       "identity": "a_hit",
-      "weapon_damage_min": 307,
-      "weapon_damage_max": 416,
+      "weapon_damage_min": 573,
+      "weapon_damage_max": 775,
       "attack_speed": 2.0
     },
     {
@@ -360,8 +362,8 @@
       "sell_price": 43860,
       "flavor_text": "The arrows go up, and they think about it, and they come down somewhere else.",
       "identity": "a_ap",
-      "weapon_damage_min": 261,
-      "weapon_damage_max": 353,
+      "weapon_damage_min": 487,
+      "weapon_damage_max": 659,
       "attack_speed": 2.9
     },
     {
@@ -386,8 +388,8 @@
       "sell_price": 43860,
       "flavor_text": "That's the one that burned. This was all that was left standing.",
       "identity": "c_nafi",
-      "weapon_damage_min": 169,
-      "weapon_damage_max": 229,
+      "weapon_damage_min": 315,
+      "weapon_damage_max": 426,
       "attack_speed": 2.9
     },
     {
@@ -600,8 +602,8 @@
       "sell_price": 43860,
       "flavor_text": "Everybody stops talking.",
       "identity": "s_crithit",
-      "weapon_damage_min": 307,
-      "weapon_damage_max": 416,
+      "weapon_damage_min": 573,
+      "weapon_damage_max": 775,
       "attack_speed": 2.5
     },
     {
@@ -611,21 +613,20 @@
       "rarity": "epic",
       "armor_type": "accessory",
       "weapon_type": null,
-      "stat_template": "str_int_hybrid",
+      "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 75,
-        "intellect": 50,
-        "stamina": 25
+        "stamina": 92
       },
       "secondary_stats": {
-        "crit_chance_physical": 25,
-        "spell_power": 50
+        "defense_rating": 61,
+        "dodge_rating": 42
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "You'd have gone higher.",
-      "identity": "p_big"
+      "identity": "tank_any",
+      "spread_role": "tank"
     },
     {
       "name": "Paddle Number Seventeen",
@@ -676,17 +677,18 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 161,
-        "stamina": 54
+        "stamina": 119,
+        "agility": 79
       },
       "secondary_stats": {
-        "haste": 107
+        "dodge_rating": 60
       },
       "armor_value": 980,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "It's only ever just stopped raining.",
-      "identity": "a_haste"
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Wraps of the Four Hundredth",
@@ -695,20 +697,20 @@
       "rarity": "epic",
       "armor_type": "leather",
       "weapon_type": null,
-      "stat_template": "agi_physical",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "agility": 101,
-        "stamina": 34
+        "spirit": 42,
+        "intellect": 33
       },
       "secondary_stats": {
-        "hit_rating": 34,
-        "attack_power": 67
+        "healing_power": 183
       },
       "armor_value": 802,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "He'd put on clean ones, in case.",
-      "identity": "a_hit"
+      "identity": "healer",
+      "spread_role": "heal"
     },
     {
       "name": "Sash of the Best of Friends",
@@ -719,18 +721,18 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 115,
-        "stamina": 38
+        "stamina": 97,
+        "agility": 65
       },
       "secondary_stats": {
-        "armor_penetration_pct": 38,
-        "attack_power": 76
+        "dodge_rating": 49
       },
       "armor_value": 802,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "He'd tie it, and he'd bow, and he'd ask after your mother.",
-      "identity": "a_pen"
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Quiet Sandals",
@@ -774,8 +776,8 @@
       "sell_price": 43860,
       "flavor_text": "He told you that you'd be needing it more than he would.",
       "identity": "s_haste",
-      "weapon_damage_min": 415,
-      "weapon_damage_max": 562,
+      "weapon_damage_min": 774,
+      "weapon_damage_max": 1047,
       "attack_speed": 3.4
     },
     {
@@ -785,22 +787,22 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "sword_1h",
-      "stat_template": "agi_physical",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "agility": 109,
-        "stamina": 36
+        "intellect": 89
       },
       "secondary_stats": {
-        "crit_chance_physical": 73
+        "spell_power": 199
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "It's for indoors.",
-      "identity": "a_crit",
-      "weapon_damage_min": 307,
-      "weapon_damage_max": 416,
-      "attack_speed": 2.7
+      "identity": "caster",
+      "weapon_damage_min": 573,
+      "weapon_damage_max": 775,
+      "attack_speed": 2.7,
+      "spread_role": "cast"
     },
     {
       "name": "Bead for Every One of Them",
@@ -959,20 +961,20 @@
       "rarity": "epic",
       "armor_type": "plate",
       "weapon_type": null,
-      "stat_template": "int_caster",
+      "stat_template": "str_physical",
       "primary_stats": {
-        "intellect": 149,
-        "stamina": 50
+        "stamina": 149,
+        "strength": 60
       },
       "secondary_stats": {
-        "healing_power": 99,
-        "crit_chance_spell": 50
+        "defense_rating": 119
       },
       "armor_value": 2782,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "You could lose them in a field, and you'd be sorry.",
-      "identity": "m_crit"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Amberis's Own Sting",
@@ -995,8 +997,8 @@
       "sell_price": 43860,
       "flavor_text": "She can grow another one. She's got one in already.",
       "identity": "a_hit",
-      "weapon_damage_min": 415,
-      "weapon_damage_max": 562,
+      "weapon_damage_min": 774,
+      "weapon_damage_max": 1047,
       "attack_speed": 3.2
     },
     {
@@ -1028,20 +1030,20 @@
       "rarity": "epic",
       "armor_type": "accessory",
       "weapon_type": null,
-      "stat_template": "int_caster",
+      "stat_template": "str_physical",
       "primary_stats": {
-        "intellect": 91,
-        "stamina": 30
+        "stamina": 91
       },
       "secondary_stats": {
-        "healing_power": 61,
-        "crit_chance_spell": 30
+        "defense_rating": 61,
+        "dodge_rating": 42
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "It fits in with all of the others. There aren't any others.",
-      "identity": "m_crit"
+      "identity": "tank_any",
+      "spread_role": "tank"
     },
     {
       "name": "Idol of the Drone Who Stayed Home",
@@ -1090,34 +1092,32 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 103,
-        "stamina": 34
+        "intellect": 64,
+        "spirit": 64
       },
       "secondary_stats": {
-        "spell_power": 34,
-        "healing_power": 34,
-        "holy_spell_power": 34
+        "spell_power": 95
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "You've got it on your fingers. You've got it on everything.",
-      "identity": "m_holy",
+      "identity": "c_spirit",
       "proc": {
-        "trigger": "on_heal_cast",
+        "trigger": "on_damage_cast",
         "chance": 14,
         "icd": 5,
         "apply_effect": {
           "effect_id": "hu_comb",
           "name": "Sticky Fingers",
           "effect_type": "buff",
-          "duration": 3,
-          "stat_mods": {},
-          "on_target": false,
-          "on_healed": true,
-          "absorb_pct_max_health": 0.09
+          "duration": 4,
+          "stat_mods": {
+            "haste_rating": 60
+          },
+          "on_target": false
         },
-        "describe": "Your heals have a 14% chance to leave a coat of honey on the ally: a ward that absorbs 9% of their health for 3 turns. Can't happen again for 5 turns."
+        "describe": "Your damaging spells have a 14% chance to stick to your fingers: 60 Haste Rating for 4 turns. Can't happen again for 5 turns."
       }
     }
   ],
@@ -1129,20 +1129,20 @@
       "rarity": "epic",
       "armor_type": "cloth",
       "weapon_type": null,
-      "stat_template": "int_caster",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 130,
-        "stamina": 33
+        "intellect": 51,
+        "spirit": 41
       },
       "secondary_stats": {
-        "spell_power": 98,
-        "crit_chance_spell": 33
+        "healing_power": 225
       },
       "armor_value": 490,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "He's back every seventy-six years. You're early.",
-      "identity": "c_big"
+      "identity": "high_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Gloves Scorched on the One Side",
@@ -1173,21 +1173,20 @@
       "rarity": "epic",
       "armor_type": "cloth",
       "weapon_type": null,
-      "stat_template": "int_caster",
+      "stat_template": "str_physical",
       "primary_stats": {
-        "intellect": 109,
-        "spirit": 36
+        "stamina": 92
       },
       "secondary_stats": {
-        "frost_spell_power": 36,
-        "arcane_spell_power": 36,
-        "haste": 36
+        "defense_rating": 61,
+        "dodge_rating": 42
       },
       "armor_value": 356,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "It goes on for some time after you've left the room.",
-      "identity": "c_frarc"
+      "identity": "tank_any",
+      "spread_role": "tank"
     },
     {
       "name": "Starfall Spaulders",
@@ -1253,8 +1252,8 @@
       "sell_price": 43860,
       "flavor_text": "It was the first thing to get here.",
       "identity": "c_big",
-      "weapon_damage_min": 307,
-      "weapon_damage_max": 416,
+      "weapon_damage_min": 573,
+      "weapon_damage_max": 775,
       "attack_speed": 1.8
     },
     {
@@ -1278,8 +1277,8 @@
       "sell_price": 43860,
       "flavor_text": "You'd used up the first one on not being where it landed.",
       "identity": "c_crithaste",
-      "weapon_damage_min": 261,
-      "weapon_damage_max": 353,
+      "weapon_damage_min": 487,
+      "weapon_damage_max": 659,
       "attack_speed": 2.1
     },
     {
@@ -1289,21 +1288,20 @@
       "rarity": "epic",
       "armor_type": "accessory",
       "weapon_type": null,
-      "stat_template": "int_caster",
+      "stat_template": "str_physical",
       "primary_stats": {
-        "intellect": 109,
-        "spirit": 36
+        "stamina": 92
       },
       "secondary_stats": {
-        "frost_spell_power": 36,
-        "arcane_spell_power": 36,
-        "haste": 36
+        "defense_rating": 61,
+        "dodge_rating": 42
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "There's a very great deal of nothing in it.",
-      "identity": "c_frarc"
+      "identity": "tank_any",
+      "spread_role": "tank"
     },
     {
       "name": "Cinder That Came the Whole Way",
@@ -1370,20 +1368,20 @@
       "rarity": "epic",
       "armor_type": "plate",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "strength": 124,
-        "stamina": 62
+        "intellect": 47
       },
       "secondary_stats": {
-        "haste": 31,
-        "armor_penetration_pct": 31
+        "healing_power": 174,
+        "mp5": 9
       },
       "armor_value": 1926,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "It's still soft on the inside. Breathe out.",
-      "identity": "s_bighaste"
+      "identity": "plate_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Brannok's Side of the Argument",
@@ -1471,8 +1469,8 @@
       "sell_price": 43860,
       "flavor_text": "He leaned on it for a thousand years, and pretended not to look over.",
       "identity": "s_crit",
-      "weapon_damage_min": 307,
-      "weapon_damage_max": 416,
+      "weapon_damage_min": 573,
+      "weapon_damage_max": 775,
       "attack_speed": 2.7
     },
     {
@@ -1489,12 +1487,12 @@
       "secondary_stats": {
         "defense_rating": 29
       },
-      "armor_value": 1898,
+      "armor_value": 3603,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "It's to keep things in.",
       "identity": "t_health",
-      "block_value": 221
+      "block_value": 420
     },
     {
       "name": "Ring They Both Wanted",
@@ -1565,20 +1563,20 @@
       "rarity": "epic",
       "armor_type": "cloth",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "strength": 90,
-        "stamina": 30
+        "spirit": 37,
+        "intellect": 30
       },
       "secondary_stats": {
-        "hit_rating": 30,
-        "attack_power": 60
+        "healing_power": 163
       },
       "armor_value": 356,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "It's red, and it's got gold on the edges, and it smells very strongly of elephant.",
-      "identity": "s_hit"
+      "identity": "healer",
+      "spread_role": "heal"
     },
     {
       "name": "Archer's Perch-Harness",
@@ -1688,8 +1686,8 @@
       "sell_price": 43860,
       "flavor_text": "He'd put it a good way off, and you went and found it.",
       "identity": "s_big",
-      "weapon_damage_min": 415,
-      "weapon_damage_max": 562,
+      "weapon_damage_min": 774,
+      "weapon_damage_max": 1047,
       "attack_speed": 3.2
     },
     {
@@ -1712,8 +1710,8 @@
       "sell_price": 43860,
       "flavor_text": "The other one's still on. He's rather proud of it.",
       "identity": "s_crit",
-      "weapon_damage_min": 307,
-      "weapon_damage_max": 416,
+      "weapon_damage_min": 573,
+      "weapon_damage_max": 775,
       "attack_speed": 2.5
     },
     {
@@ -1732,12 +1730,12 @@
         "dodge_rating": 38,
         "defense_rating": 38
       },
-      "armor_value": 1898,
+      "armor_value": 3603,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "It was one side of it. The other sides are still up there.",
       "identity": "t_dodge",
-      "block_value": 221
+      "block_value": 420
     },
     {
       "name": "Bag of Very Good Peanuts",
@@ -1804,18 +1802,18 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 133,
-        "stamina": 88
+        "stamina": 140,
+        "agility": 93
       },
       "secondary_stats": {
-        "dodge_rating": 44,
-        "crit_chance_physical": 44
+        "dodge_rating": 71
       },
       "armor_value": 1159,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "They're all exactly round, and they go all the way up.",
-      "identity": "bear_crit"
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Rigger's Shoulders",
@@ -1903,8 +1901,8 @@
       "sell_price": 43860,
       "flavor_text": "It opens nuts, and crabs, and ships.",
       "identity": "a_pen",
-      "weapon_damage_min": 307,
-      "weapon_damage_max": 416,
+      "weapon_damage_min": 573,
+      "weapon_damage_max": 775,
       "attack_speed": 2.8
     },
     {
@@ -1928,8 +1926,8 @@
       "sell_price": 43860,
       "flavor_text": "It's not very clear who's got hold of whom.",
       "identity": "a_crithaste",
-      "weapon_damage_min": 261,
-      "weapon_damage_max": 353,
+      "weapon_damage_min": 487,
+      "weapon_damage_max": 659,
       "attack_speed": 2.7
     },
     {

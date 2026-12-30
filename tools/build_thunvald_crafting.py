@@ -185,6 +185,17 @@ def nodes(table):
     return {**kept, "ore_stormveined": 4, "herb_starpetal_bloom": 3}
 
 
+def _cuts():
+    """Stormglass has four cuts, and nobody had ever been able to mine one."""
+    g, r = SR.load("data/jewelcrafting/gems.json"), SR.load("data/jewelcrafting/recipes.json")
+    for i, cid in enumerate(k for k, c in g["cut_gems"].items() if c["raw"] == GLASS):
+        s = 326 + 5 * i
+        r["recipes"]["jc_" + cid] = {"name": g["cut_gems"][cid]["name"], "inputs": {GLASS: 1}, "skill_required": s, "output": {"kind": "material", "material_id": cid}, "tool": "jewelers_kit",
+                                     "skill_range": [s, s + 5, s + 10, s + 15], "source": "trainer", "needs_zone": "Skarhavn"}
+    _save("data/jewelcrafting/recipes.json", r)
+    return i + 1
+
+
 def _runes():
     from PIL import Image
     from slice_rune_sheets import tint
@@ -308,6 +319,7 @@ def main():
     rf["exclusive"] = sorted(set(rf["exclusive"]) | set(found.values()))
     _save("data/professions/recipe_finds.json", rf)
     _runes()
+    n += _cuts()
     print(f"Thunvald's crafting: 4 materials in {len(COUNTRIES)} countries, {n + len(RUNES)} recipes, {len(found)} of them on a raid's boss")
     return 0
 

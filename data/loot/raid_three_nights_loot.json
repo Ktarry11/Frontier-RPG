@@ -52,19 +52,20 @@
       "rarity": "epic",
       "armor_type": "leather",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "agi_physical",
       "primary_stats": {
-        "strength": 131,
-        "stamina": 44
+        "stamina": 97,
+        "agility": 64
       },
       "secondary_stats": {
-        "haste": 88
+        "dodge_rating": 49
       },
       "armor_value": 802,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "It goes round him once. By the end it wouldn't have gone round him at all.",
-      "identity": "s_haste"
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Bellows-Boy's Boots",
@@ -75,17 +76,18 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 131,
-        "stamina": 44
+        "stamina": 97,
+        "agility": 64
       },
       "secondary_stats": {
-        "haste": 88
+        "dodge_rating": 49
       },
       "armor_value": 802,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "You're up on one, and then you're up on the other one, and it's morning.",
-      "identity": "a_haste"
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Scale-Brusher's Gloves",
@@ -94,20 +96,20 @@
       "rarity": "epic",
       "armor_type": "mail",
       "weapon_type": null,
-      "stat_template": "agi_physical",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "agility": 101,
-        "stamina": 34
+        "intellect": 47
       },
       "secondary_stats": {
-        "hit_rating": 34,
-        "attack_power": 67
+        "healing_power": 174,
+        "mp5": 9
       },
       "armor_value": 1284,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "You've got about four seconds before it's too hot to brush.",
-      "identity": "a_hit"
+      "identity": "tide_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Belt of the Quenching Trough",
@@ -462,20 +464,20 @@
       "rarity": "epic",
       "armor_type": "leather",
       "weapon_type": null,
-      "stat_template": "agi_physical",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "agility": 123,
-        "stamina": 41
+        "spirit": 51,
+        "intellect": 41
       },
       "secondary_stats": {
-        "crit_chance_physical": 41,
-        "hit_rating": 41
+        "healing_power": 225
       },
       "armor_value": 980,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "Everybody ducks for the first one.",
-      "identity": "a_crithit"
+      "identity": "healer",
+      "spread_role": "heal"
     },
     {
       "name": "Lot-Drawer's Bracers",
@@ -2383,21 +2385,21 @@
       "rarity": "epic",
       "armor_type": "leather",
       "weapon_type": null,
-      "stat_template": "agi_int_hybrid",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "agility": 94,
-        "intellect": 94,
-        "stamina": 47
+        "spirit": 128,
+        "intellect": 103
       },
       "secondary_stats": {
-        "crit_chance_physical": 47,
-        "crit_chance_spell": 47
+        "healing_power": 82,
+        "mp5": 12
       },
       "armor_value": 1159,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "If you say \"All's well\" often enough, it's sometimes true.",
-      "identity": "h_crit"
+      "identity": "healer",
+      "spread_role": "heal"
     },
     {
       "name": "Antlered Hood",
@@ -2921,19 +2923,20 @@
       "rarity": "epic",
       "armor_type": "mail",
       "weapon_type": null,
-      "stat_template": "agi_physical",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "agility": 129,
-        "stamina": 43
+        "intellect": 83
       },
       "secondary_stats": {
-        "crit_chance_physical": 86
+        "spell_power": 228,
+        "crit_chance_spell": 41
       },
       "armor_value": 1854,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "He never did get promoted. He'd have had to stop shouting.",
-      "identity": "a_crit"
+      "identity": "mail_caster",
+      "spread_role": "cast"
     },
     {
       "name": "Girdle of Rope and Wire",
@@ -2942,19 +2945,20 @@
       "rarity": "epic",
       "armor_type": "mail",
       "weapon_type": null,
-      "stat_template": "agi_physical",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "agility": 63,
-        "stamina": 63
+        "intellect": 58
       },
       "secondary_stats": {
-        "attack_power": 126
+        "spell_power": 159,
+        "crit_chance_spell": 29
       },
       "armor_value": 1284,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "That's the last of the rope, and that's the last of the wire.",
-      "identity": "a_ap"
+      "identity": "mail_caster",
+      "spread_role": "cast"
     },
     {
       "name": "Marching Boots, Resoled",
