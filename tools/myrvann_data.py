@@ -125,7 +125,7 @@ ELSEWHERE = {
     "myr_brown": ("myrvann", TW.NPCS["brown"], ("Gyda Sits-With-Them", "kharad", "female", 45, "up", "Come in, they don't mind company. This is Old Hrut, he was a cooper. That's his sister. They went in about four hundred years ago, and they came up when we were digging, and they were as good as new. You couldn't put them *back*. So they've got a chair each. I do their hair on a Sunday.")),
 }
 FACTIONS = {}
-DEFAULT_FACTION = "orgrimmar"
+DEFAULT_FACTION = "the_catchers"
 CACHES = {LAND: (5, 60)}
 FOUND = {
     "glade": ["It's a dry bit, about as big as a bed, with reeds all round it. Somebody's lain here. There's a lamp, and it's been left burning, and there's a card that says 'Take it if you're lost.'", "There's a row of little boats in here, made out of bark, with a candle stuck in each. There must be sixty of them.", "Somebody's planted a garden. It's all white flowers, so that you could see it at night."],

@@ -125,7 +125,7 @@ ELSEWHERE = {
     "stm_fall": ("stenmel", TW.NPCS["fall"], ("Old Finnvard", "kharad", "male", 7, "right", "Come and stand here. It makes a hiss, can you hear it? It goes over there, and it just goes. It's been going since I was a lad, it's about a cartload in a day. My son says that it must be coming down on somebody. I said, 'Well, then they've got a bit of all of us.'")),
 }
 FACTIONS = {}
-DEFAULT_FACTION = "orgrimmar"
+DEFAULT_FACTION = "hazel_ring"
 CACHES = {LAND: (5, 60)}
 FOUND = {
     "glade": ["There's a very small statue in here, no higher than your knee. It's of a cat. Somebody's written 'GOOD' on it, and they've run out of room.", "It's a hollow between two dunes, and it's out of the wind. Somebody's drawn round their own two feet in the sand. They've not been blown away.", "There's a stool, and there's a half-done face on a block, and it isn't very good. There's a note. It says 'Don't tell Eilif that I'm having a go.'"],

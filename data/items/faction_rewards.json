@@ -8761,6 +8761,2791 @@
       "block_value": 0,
       "price": 2850000,
       "faction": "the_fold"
+    },
+    "sea_two_notch_charm": {
+      "name": "Charm With Two Notches",
+      "slot": "neck",
+      "item_level": 76,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 25
+      },
+      "secondary_stats": {
+        "attack_power": 70,
+        "haste": 21
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 50000,
+      "flavor_text": "It's a bit of the rail off the end of the pier. You're the lower one.",
+      "identity": "marksman",
+      "icon_id": "gear_craft_faction_sea_two_notch_charm",
+      "price": 400000,
+      "faction": "seaward_bench"
+    },
+    "sea_ray_catchers_mitts": {
+      "name": "Ray-Catcher's Mitts",
+      "slot": "hands",
+      "item_level": 76,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 25,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "attack_power": 66,
+        "hit_rating": 12
+      },
+      "armor_value": 346,
+      "required_level": 60,
+      "sell_price": 77500,
+      "flavor_text": "They've got a good grip on them, and they need it. It pulls back.",
+      "identity": "skirmisher",
+      "icon_id": "gear_craft_faction_sea_ray_catchers_mitts",
+      "price": 620000,
+      "faction": "seaward_bench"
+    },
+    "sea_keel_plank_breastplate": {
+      "name": "Keel-Plank Breastplate",
+      "slot": "chest",
+      "item_level": 76,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 28
+      },
+      "secondary_stats": {
+        "attack_power": 87,
+        "crit_chance_physical": 23,
+        "hit_rating": 17
+      },
+      "armor_value": 1200,
+      "required_level": 60,
+      "sell_price": 87500,
+      "flavor_text": "It was the bottom of a boat. It's used to things coming at it from underneath.",
+      "identity": "warblade",
+      "icon_id": "gear_craft_faction_sea_keel_plank_breastplate",
+      "price": 700000,
+      "faction": "seaward_bench"
+    },
+    "sea_curtain_shawl": {
+      "name": "Shawl Made Out of a Curtain",
+      "slot": "shoulder",
+      "item_level": 76,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 22
+      },
+      "secondary_stats": {
+        "healing_power": 91,
+        "crit_chance_spell": 22
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 77500,
+      "flavor_text": "They'd one over, in Keelshade. It's still got a ring on.",
+      "identity": "mender",
+      "icon_id": "gear_craft_faction_sea_curtain_shawl",
+      "price": 620000,
+      "faction": "seaward_bench"
+    },
+    "sea_wheelwrights_leggings": {
+      "name": "Leggings of the Moving Town",
+      "slot": "legs",
+      "item_level": 76,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 42,
+        "intellect": 36
+      },
+      "secondary_stats": {
+        "attack_power": 86
+      },
+      "armor_value": 800,
+      "required_level": 60,
+      "sell_price": 82500,
+      "flavor_text": "You'll find that you're a little bit farther along than you were.",
+      "identity": "wildheart",
+      "icon_id": "gear_craft_faction_sea_wheelwrights_leggings",
+      "price": 660000,
+      "faction": "seaward_bench"
+    },
+    "sea_salt_stiff_hood": {
+      "name": "Hood That Stands Up by Itself",
+      "slot": "head",
+      "item_level": 76,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "spell_power": 76,
+        "spell_hit_rating": 30
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 80000,
+      "flavor_text": "It's been out on the end of the pier for eleven winters. It doesn't need you in it.",
+      "identity": "precise_caster",
+      "icon_id": "gear_craft_faction_sea_salt_stiff_hood",
+      "price": 640000,
+      "faction": "seaward_bench"
+    },
+    "sea_long_shade_girdle": {
+      "name": "Girdle of the Long Shade",
+      "slot": "waist",
+      "item_level": 76,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 48,
+        "strength": 19
+      },
+      "secondary_stats": {
+        "defense_rating": 38
+      },
+      "armor_value": 831,
+      "required_level": 60,
+      "sell_price": 75000,
+      "flavor_text": "Stand still about four in the afternoon, and it'll cover a family of six.",
+      "identity": "tank",
+      "icon_id": "gear_craft_faction_sea_long_shade_girdle",
+      "price": 600000,
+      "faction": "seaward_bench"
+    },
+    "sea_tenth_oar": {
+      "name": "The Tenth Oar",
+      "slot": "main_hand",
+      "item_level": 80,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "polearm",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 157,
+        "stamina": 129
+      },
+      "secondary_stats": {
+        "attack_power": 134,
+        "crit_chance_physical": 38
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 343750,
+      "flavor_text": "He's kept it dry, all this time. He says that it was only ever lent, and that you've got the look of somebody who'd bring it back.",
+      "identity": "trailblazer",
+      "icon_id": "gear_epic_faction_sea_tenth_oar",
+      "weapon_damage_min": 550,
+      "weapon_damage_max": 744,
+      "attack_speed": 3.0,
+      "block_value": 0,
+      "price": 2750000,
+      "faction": "seaward_bench"
+    },
+    "sea_grandfathers_thumb": {
+      "name": "Grandfather's Thumb",
+      "slot": "off_hand",
+      "item_level": 80,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 52,
+        "strength": 19
+      },
+      "secondary_stats": {
+        "block_value": 47
+      },
+      "armor_value": 2540,
+      "required_level": 60,
+      "sell_price": 325000,
+      "flavor_text": "It came off the statue in the night. It's as big as a door, and he'd want it to be of use.",
+      "identity": "shield_tank",
+      "icon_id": "gear_epic_faction_sea_grandfathers_thumb",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 296,
+      "price": 2600000,
+      "faction": "seaward_bench"
+    },
+    "sea_what_she_heard": {
+      "name": "What Vigdis Heard",
+      "slot": "main_hand",
+      "item_level": 80,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "dagger",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 32
+      },
+      "secondary_stats": {
+        "spell_power": 122,
+        "crit_chance_spell": 49
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 312500,
+      "flavor_text": "Hold it against your ear, and it's the sea. There isn't one. That's what's so interesting about it.",
+      "identity": "caster_crit",
+      "icon_id": "gear_epic_faction_sea_what_she_heard",
+      "weapon_damage_min": 407,
+      "weapon_damage_max": 551,
+      "attack_speed": 1.8,
+      "block_value": 0,
+      "price": 2500000,
+      "faction": "seaward_bench"
+    },
+    "bar_good_seed_locket": {
+      "name": "Locket With a Seed in It",
+      "slot": "neck",
+      "item_level": 76,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "healing_power": 66,
+        "crit_chance_spell": 16
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 50000,
+      "flavor_text": "It's a plain one. Don't plant it until you've got somewhere that you mean to stay.",
+      "identity": "mender",
+      "icon_id": "gear_craft_faction_bar_good_seed_locket",
+      "price": 400000,
+      "faction": "barley_bench"
+    },
+    "bar_oven_door_gauntlets": {
+      "name": "Oven-Door Gauntlets",
+      "slot": "hands",
+      "item_level": 76,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 22
+      },
+      "secondary_stats": {
+        "healing_power": 77,
+        "mp5": 4
+      },
+      "armor_value": 831,
+      "required_level": 60,
+      "sell_price": 77500,
+      "flavor_text": "They'll take a loaf out at any hour of the night, and they won't let you hurry it.",
+      "identity": "plate_healer",
+      "icon_id": "gear_craft_faction_bar_oven_door_gauntlets",
+      "price": 620000,
+      "faction": "barley_bench"
+    },
+    "bar_threshers_vest": {
+      "name": "Thresher's Vest",
+      "slot": "chest",
+      "item_level": 76,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "stamina": 63,
+        "agility": 41
+      },
+      "secondary_stats": {
+        "dodge_rating": 31
+      },
+      "armor_value": 500,
+      "required_level": 60,
+      "sell_price": 87500,
+      "flavor_text": "There's chaff in the lining, and it'll be there when your grandchildren have it.",
+      "identity": "bear",
+      "icon_id": "gear_craft_faction_bar_threshers_vest",
+      "price": 700000,
+      "faction": "barley_bench"
+    },
+    "bar_millstone_mantle": {
+      "name": "Mantle of the Ninth Stone",
+      "slot": "shoulder",
+      "item_level": 76,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 31,
+        "stamina": 21
+      },
+      "secondary_stats": {
+        "attack_power": 73,
+        "hit_rating": 16
+      },
+      "armor_value": 1015,
+      "required_level": 60,
+      "sell_price": 80000,
+      "flavor_text": "It's half a millstone each side. Whoever thought of it was very strong, and a bit cross.",
+      "identity": "vanguard",
+      "icon_id": "gear_craft_faction_bar_millstone_mantle",
+      "price": 640000,
+      "faction": "barley_bench"
+    },
+    "bar_flour_sack_robe": {
+      "name": "Robe That Was Eight Flour Sacks",
+      "slot": "chest",
+      "item_level": 76,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 28,
+        "intellect": 22
+      },
+      "secondary_stats": {
+        "healing_power": 118
+      },
+      "armor_value": 250,
+      "required_level": 60,
+      "sell_price": 87500,
+      "flavor_text": "If you clap your hands then nobody can see you for a minute.",
+      "identity": "healer",
+      "icon_id": "gear_craft_faction_bar_flour_sack_robe",
+      "price": 700000,
+      "faction": "barley_bench"
+    },
+    "bar_scarecrows_boots": {
+      "name": "Tall Tom's Second-Best Boots",
+      "slot": "feet",
+      "item_level": 76,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 22
+      },
+      "secondary_stats": {
+        "attack_power": 57,
+        "crit_chance_physical": 22
+      },
+      "armor_value": 346,
+      "required_level": 60,
+      "sell_price": 77500,
+      "flavor_text": "He hasn't got any feet. He's kept them nice for somebody who has.",
+      "identity": "rogue_crit",
+      "icon_id": "gear_craft_faction_bar_scarecrows_boots",
+      "price": 620000,
+      "faction": "barley_bench"
+    },
+    "bar_washing_line_coif": {
+      "name": "Coif of the Third Line",
+      "slot": "head",
+      "item_level": 76,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 26
+      },
+      "secondary_stats": {
+        "healing_power": 96,
+        "mp5": 5
+      },
+      "armor_value": 677,
+      "required_level": 60,
+      "sell_price": 80000,
+      "flavor_text": "It says that somebody's got a new baby, or else that you're drowning.",
+      "identity": "tide_healer",
+      "icon_id": "gear_craft_faction_bar_washing_line_coif",
+      "price": 640000,
+      "faction": "barley_bench"
+    },
+    "bar_last_sheaf_scythe": {
+      "name": "The Knife for the Last Sheaf",
+      "slot": "main_hand",
+      "item_level": 80,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "sword_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 200
+      },
+      "secondary_stats": {
+        "attack_power": 153,
+        "crit_chance_physical": 57
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 343750,
+      "flavor_text": "It's only ever out for an hour a year. They've decided that you count as weather.",
+      "identity": "strength_crit",
+      "icon_id": "gear_epic_faction_bar_last_sheaf_scythe",
+      "weapon_damage_min": 550,
+      "weapon_damage_max": 744,
+      "attack_speed": 3.4,
+      "block_value": 0,
+      "price": 2750000,
+      "faction": "barley_bench"
+    },
+    "bar_damsel_that_talks": {
+      "name": "The Damsel, Still Talking",
+      "slot": "main_hand",
+      "item_level": 80,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 40
+      },
+      "secondary_stats": {
+        "healing_power": 151,
+        "mp5": 8
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 325000,
+      "flavor_text": "It's the bit of the mill that never stops rattling. You'll get very fond of it, and you'll miss half of what everybody says.",
+      "identity": "plate_healer",
+      "icon_id": "gear_epic_faction_bar_damsel_that_talks",
+      "weapon_damage_min": 407,
+      "weapon_damage_max": 551,
+      "attack_speed": 2.8,
+      "block_value": 0,
+      "price": 2600000,
+      "faction": "barley_bench"
+    },
+    "bar_spoon_to_the_acre": {
+      "name": "A Spoon to the Acre",
+      "slot": "off_hand",
+      "item_level": 80,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 44,
+        "intellect": 44
+      },
+      "secondary_stats": {
+        "healing_power": 117
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 312500,
+      "flavor_text": "It's been scrubbed until it's thin. She did it herself, and she wouldn't let anybody help.",
+      "identity": "spirit_healer",
+      "icon_id": "gear_epic_faction_bar_spoon_to_the_acre",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "price": 2500000,
+      "faction": "barley_bench"
+    },
+    "eld_ring_with_the_black_line": {
+      "name": "Tree-Ring Pendant",
+      "slot": "neck",
+      "item_level": 76,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "spell_power": 56,
+        "crit_chance_spell": 22
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 50000,
+      "flavor_text": "It's a slice off a twig, and it's two hundred years across. Don't count in from the edge too far.",
+      "identity": "caster_crit",
+      "icon_id": "gear_craft_faction_eld_ring_with_the_black_line",
+      "price": 400000,
+      "faction": "elder_bench"
+    },
+    "eld_lamplit_cowl": {
+      "name": "Cowl of the Lit Window",
+      "slot": "head",
+      "item_level": 76,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 23,
+        "spirit": 18
+      },
+      "secondary_stats": {
+        "healing_power": 101
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 80000,
+      "flavor_text": "Whoever sees you coming will think that it's somebody they know.",
+      "identity": "high_healer",
+      "icon_id": "gear_craft_faction_eld_lamplit_cowl",
+      "price": 640000,
+      "faction": "elder_bench"
+    },
+    "eld_dog_keepers_jerkin": {
+      "name": "Dog-Keeper's Jerkin",
+      "slot": "chest",
+      "item_level": 76,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 32
+      },
+      "secondary_stats": {
+        "attack_power": 87,
+        "hit_rating": 32
+      },
+      "armor_value": 500,
+      "required_level": 60,
+      "sell_price": 87500,
+      "flavor_text": "It's covered in hair, and none of the dogs have been alive since the old king.",
+      "identity": "assassin",
+      "icon_id": "gear_craft_faction_eld_dog_keepers_jerkin",
+      "price": 700000,
+      "faction": "elder_bench"
+    },
+    "eld_kerbstone_pauldrons": {
+      "name": "Kerbstone Pauldrons",
+      "slot": "shoulder",
+      "item_level": 76,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 30
+      },
+      "secondary_stats": {
+        "block_value": 40,
+        "defense_rating": 22
+      },
+      "armor_value": 1015,
+      "required_level": 60,
+      "sell_price": 80000,
+      "flavor_text": "Nobody's shifted these in nine hundred years. Nobody's going to do it now.",
+      "identity": "bulwark",
+      "icon_id": "gear_craft_faction_eld_kerbstone_pauldrons",
+      "price": 640000,
+      "faction": "elder_bench"
+    },
+    "eld_snow_walkers_boots": {
+      "name": "Boots for Going Out to Look",
+      "slot": "feet",
+      "item_level": 76,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 29
+      },
+      "secondary_stats": {
+        "attack_power": 76,
+        "haste": 24
+      },
+      "armor_value": 554,
+      "required_level": 60,
+      "sell_price": 77500,
+      "flavor_text": "They're by the door in every house in the wood, and they're always dry.",
+      "identity": "marksman",
+      "icon_id": "gear_craft_faction_eld_snow_walkers_boots",
+      "price": 620000,
+      "faction": "elder_bench"
+    },
+    "eld_ringbark_gloves": {
+      "name": "Bark-Peeler's Gloves",
+      "slot": "hands",
+      "item_level": 76,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 18
+      },
+      "secondary_stats": {
+        "healing_power": 74,
+        "crit_chance_spell": 18
+      },
+      "armor_value": 346,
+      "required_level": 60,
+      "sell_price": 77500,
+      "flavor_text": "You can feel which way it wants to come off. It's the same with bandages.",
+      "identity": "mender",
+      "icon_id": "gear_craft_faction_eld_ringbark_gloves",
+      "price": 620000,
+      "faction": "elder_bench"
+    },
+    "eld_grave_goods_ring": {
+      "name": "Ring He Said You Could Have",
+      "slot": "ring",
+      "item_level": 76,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "spell_power": 56,
+        "crit_chance_spell": 22
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 77500,
+      "flavor_text": "They asked him at sundown, and it was white in the morning. It was nearly unanimous.",
+      "identity": "caster_crit",
+      "icon_id": "gear_craft_faction_eld_grave_goods_ring",
+      "price": 620000,
+      "faction": "elder_bench"
+    },
+    "eld_lamp_for_a_brother": {
+      "name": "Lamp for Somebody Late",
+      "slot": "main_hand",
+      "item_level": 80,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 86,
+        "intellect": 69
+      },
+      "secondary_stats": {
+        "healing_power": 378
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 343750,
+      "flavor_text": "It's hung on the end of a good long stick, so that you can go down to the gate with it.",
+      "identity": "healer",
+      "icon_id": "gear_epic_faction_eld_lamp_for_a_brother",
+      "weapon_damage_min": 224,
+      "weapon_damage_max": 303,
+      "attack_speed": 3.2,
+      "block_value": 0,
+      "price": 2750000,
+      "faction": "elder_bench"
+    },
+    "eld_vote_against": {
+      "name": "The Vote Against",
+      "slot": "main_hand",
+      "item_level": 80,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 95
+      },
+      "secondary_stats": {
+        "hit_rating": 38,
+        "defense_rating": 46
+      },
+      "armor_value": 573,
+      "required_level": 60,
+      "sell_price": 325000,
+      "flavor_text": "It's a stone, on a handle, and it's black on both sides.",
+      "identity": "tank_weapon",
+      "icon_id": "gear_epic_faction_eld_vote_against",
+      "weapon_damage_min": 407,
+      "weapon_damage_max": 551,
+      "attack_speed": 2.8,
+      "block_value": 0,
+      "price": 2600000,
+      "faction": "elder_bench"
+    },
+    "eld_hunts_spare_horn_bow": {
+      "name": "The Hunt's Spare Bow",
+      "slot": "ranged",
+      "item_level": 80,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "bow",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 25
+      },
+      "secondary_stats": {
+        "attack_power": 89,
+        "hit_rating": 30
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 325000,
+      "flavor_text": "Nobody's ever seen him shoot it. He only carries it so that his hands have something to do.",
+      "identity": "deadeye",
+      "icon_id": "gear_epic_faction_eld_hunts_spare_horn_bow",
+      "weapon_damage_min": 346,
+      "weapon_damage_max": 468,
+      "attack_speed": 2.5,
+      "block_value": 0,
+      "price": 2600000,
+      "faction": "elder_bench"
+    },
+    "sml_crumb_on_a_chain": {
+      "name": "Crumb on a Chain",
+      "slot": "neck",
+      "item_level": 78,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 47
+      },
+      "secondary_stats": {
+        "defense_rating": 32,
+        "dodge_rating": 22
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 52500,
+      "flavor_text": "It's off a feast, and it's been varnished. It's saved two people's lives, and dented one.",
+      "identity": "tank_any",
+      "icon_id": "gear_craft_faction_sml_crumb_on_a_chain",
+      "price": 420000,
+      "faction": "small_table"
+    },
+    "sml_thimble_helm": {
+      "name": "Thimble Helm",
+      "slot": "head",
+      "item_level": 78,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 69,
+        "strength": 44
+      },
+      "secondary_stats": {
+        "parry_rating": 32
+      },
+      "armor_value": 1141,
+      "required_level": 60,
+      "sell_price": 82500,
+      "flavor_text": "It's a real one. She'd nine more, and she says that you'd be surprised what comes off that table.",
+      "identity": "warden",
+      "icon_id": "gear_craft_faction_sml_thimble_helm",
+      "price": 660000,
+      "faction": "small_table"
+    },
+    "sml_hem_tailors_robe": {
+      "name": "Hem-Tailor's Good Robe",
+      "slot": "chest",
+      "item_level": 78,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 39
+      },
+      "secondary_stats": {
+        "spell_power": 116,
+        "haste": 32
+      },
+      "armor_value": 281,
+      "required_level": 60,
+      "sell_price": 90000,
+      "flavor_text": "It's one corner of a napkin. It's got part of a swan on it.",
+      "identity": "haste_caster",
+      "icon_id": "gear_craft_faction_sml_hem_tailors_robe",
+      "price": 720000,
+      "faction": "small_table"
+    },
+    "sml_boot_watchers_leggings": {
+      "name": "Boot-Watcher's Leggings",
+      "slot": "legs",
+      "item_level": 78,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 40,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "attack_power": 94,
+        "crit_chance_physical": 27
+      },
+      "armor_value": 562,
+      "required_level": 60,
+      "sell_price": 85000,
+      "flavor_text": "They're quick off the mark. The slow ones never got as far as a second pair.",
+      "identity": "trailblazer",
+      "icon_id": "gear_craft_faction_sml_boot_watchers_leggings",
+      "price": 680000,
+      "faction": "small_table"
+    },
+    "sml_soup_ladle_spaulders": {
+      "name": "Soup-Ladle Spaulders",
+      "slot": "shoulder",
+      "item_level": 78,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 35
+      },
+      "secondary_stats": {
+        "spell_power": 98,
+        "crit_chance_spell": 18
+      },
+      "armor_value": 760,
+      "required_level": 60,
+      "sell_price": 82500,
+      "flavor_text": "There's a bowl on either side. In the rain, you can stop and have a drink.",
+      "identity": "mail_caster",
+      "icon_id": "gear_craft_faction_sml_soup_ladle_spaulders",
+      "price": 660000,
+      "faction": "small_table"
+    },
+    "sml_needle_menders_gloves": {
+      "name": "Splinter-Drawer's Gloves",
+      "slot": "hands",
+      "item_level": 78,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "healing_power": 83,
+        "crit_chance_spell": 21
+      },
+      "armor_value": 194,
+      "required_level": 60,
+      "sell_price": 80000,
+      "flavor_text": "They've been up to the elbow in some very important thumbs.",
+      "identity": "mender",
+      "icon_id": "gear_craft_faction_sml_needle_menders_gloves",
+      "price": 640000,
+      "faction": "small_table"
+    },
+    "sml_bankers_signet": {
+      "name": "Signet of the Tureen",
+      "slot": "ring",
+      "item_level": 78,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 24
+      },
+      "secondary_stats": {
+        "spell_power": 71,
+        "haste": 20
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 82500,
+      "flavor_text": "It says that you're good for it. He's looked into it, and he's as surprised as you are.",
+      "identity": "haste_caster",
+      "icon_id": "gear_craft_faction_sml_bankers_signet",
+      "price": 660000,
+      "faction": "small_table"
+    },
+    "sml_needle": {
+      "name": "One of Her Needles",
+      "slot": "main_hand",
+      "item_level": 81,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "polearm",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 251
+      },
+      "secondary_stats": {
+        "attack_power": 160,
+        "haste": 51
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 362500,
+      "flavor_text": "It'd hold up a roof, and it has. They've put a broom handle there for now.",
+      "identity": "strength_haste",
+      "icon_id": "gear_epic_faction_sml_needle",
+      "weapon_damage_min": 582,
+      "weapon_damage_max": 788,
+      "attack_speed": 3.1,
+      "block_value": 0,
+      "price": 2900000,
+      "faction": "small_table"
+    },
+    "sml_butter_knife": {
+      "name": "The Butter Knife",
+      "slot": "main_hand",
+      "item_level": 81,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "sword_1h",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 39
+      },
+      "secondary_stats": {
+        "attack_power": 125,
+        "crit_chance_physical": 31,
+        "hit_rating": 23
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 343750,
+      "flavor_text": "It fell off the high table, and it stuck in the floor, and there was a man either side of it. They're best friends now.",
+      "identity": "sharpshooter",
+      "icon_id": "gear_epic_faction_sml_butter_knife",
+      "weapon_damage_min": 431,
+      "weapon_damage_max": 583,
+      "attack_speed": 2.7,
+      "block_value": 0,
+      "price": 2750000,
+      "faction": "small_table"
+    },
+    "sml_salt_cellar": {
+      "name": "A Pinch From the Salt Cellar",
+      "slot": "off_hand",
+      "item_level": 81,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "stamina": 48
+      },
+      "secondary_stats": {
+        "spell_power": 97,
+        "crit_chance_spell": 48
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 325000,
+      "flavor_text": "Throw it over your left shoulder. No, *you* look first. There's a street there.",
+      "identity": "battlemage",
+      "icon_id": "gear_epic_faction_sml_salt_cellar",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "price": 2600000,
+      "faction": "small_table"
+    },
+    "hzl_third_shield_boss": {
+      "name": "Boss Off Your Third Shield",
+      "slot": "neck",
+      "item_level": 79,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 27,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "attack_power": 64,
+        "hit_rating": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 55000,
+      "flavor_text": "You only get three. You kept this one, so it must have gone all right.",
+      "identity": "vanguard",
+      "icon_id": "gear_craft_faction_hzl_third_shield_boss",
+      "price": 440000,
+      "faction": "hazel_ring"
+    },
+    "hzl_coat_holders_cloak": {
+      "name": "Coat Nobody Came Back For",
+      "slot": "back",
+      "item_level": 79,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 50
+      },
+      "secondary_stats": {
+        "defense_rating": 34,
+        "dodge_rating": 23
+      },
+      "armor_value": 183,
+      "required_level": 60,
+      "sell_price": 82500,
+      "flavor_text": "Ottar's brushed it. There's a letter in the pocket, and he'd sooner that you didn't.",
+      "identity": "tank_any",
+      "icon_id": "gear_craft_faction_hzl_coat_holders_cloak",
+      "price": 660000,
+      "faction": "hazel_ring"
+    },
+    "hzl_sand_rakers_boots": {
+      "name": "Sand-Raker's Boots",
+      "slot": "feet",
+      "item_level": 79,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 34
+      },
+      "secondary_stats": {
+        "attack_power": 92,
+        "haste": 28
+      },
+      "armor_value": 989,
+      "required_level": 60,
+      "sell_price": 85000,
+      "flavor_text": "They leave a very even sort of footprint.",
+      "identity": "strength_haste",
+      "icon_id": "gear_craft_faction_hzl_sand_rakers_boots",
+      "price": 680000,
+      "faction": "hazel_ring"
+    },
+    "hzl_marble_dust_gloves": {
+      "name": "Marble-Dust Gloves",
+      "slot": "hands",
+      "item_level": 79,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "spell_power": 75,
+        "crit_chance_spell": 30
+      },
+      "armor_value": 206,
+      "required_level": 60,
+      "sell_price": 82500,
+      "flavor_text": "They're white, and so's everything that you've touched since.",
+      "identity": "caster_crit",
+      "icon_id": "gear_craft_faction_hzl_marble_dust_gloves",
+      "price": 660000,
+      "faction": "hazel_ring"
+    },
+    "hzl_seconds_waistcoat": {
+      "name": "Second's Waistcoat",
+      "slot": "chest",
+      "item_level": 79,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 38
+      },
+      "secondary_stats": {
+        "attack_power": 103,
+        "hit_rating": 38
+      },
+      "armor_value": 595,
+      "required_level": 60,
+      "sell_price": 92500,
+      "flavor_text": "It's got a watch, a flask and a clean handkerchief. That's the whole of the job.",
+      "identity": "hunter_precise",
+      "icon_id": "gear_craft_faction_hzl_seconds_waistcoat",
+      "price": 740000,
+      "faction": "hazel_ring"
+    },
+    "hzl_good_likeness_crown": {
+      "name": "Helm of the Good Likeness",
+      "slot": "head",
+      "item_level": 79,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 36,
+        "intellect": 18
+      },
+      "secondary_stats": {
+        "attack_power": 83,
+        "crit_chance_physical": 24
+      },
+      "armor_value": 1209,
+      "required_level": 60,
+      "sell_price": 87500,
+      "flavor_text": "He's done the eyebrows. You didn't know that you did that.",
+      "identity": "crusader_crit",
+      "icon_id": "gear_craft_faction_hzl_good_likeness_crown",
+      "price": 700000,
+      "faction": "hazel_ring"
+    },
+    "hzl_lake_mail_leggings": {
+      "name": "Leggings of Clear Water",
+      "slot": "legs",
+      "item_level": 79,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 36
+      },
+      "secondary_stats": {
+        "healing_power": 134,
+        "mp5": 7
+      },
+      "armor_value": 953,
+      "required_level": 60,
+      "sell_price": 87500,
+      "flavor_text": "You can see right down to the bottom of it. There's a sword there.",
+      "identity": "tide_healer",
+      "icon_id": "gear_craft_faction_hzl_lake_mail_leggings",
+      "price": 700000,
+      "faction": "hazel_ring"
+    },
+    "hzl_whoever_was_right": {
+      "name": "Whoever Was Right",
+      "slot": "main_hand",
+      "item_level": 83,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "sword_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 245
+      },
+      "secondary_stats": {
+        "attack_power": 182,
+        "crit_chance_physical": 45,
+        "hit_rating": 34
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 375000,
+      "flavor_text": "It's never been wrong. It's been on both sides of the same argument, and it wasn't wrong then.",
+      "identity": "warblade",
+      "icon_id": "gear_epic_faction_hzl_whoever_was_right",
+      "weapon_damage_min": 652,
+      "weapon_damage_max": 882,
+      "attack_speed": 3.6,
+      "block_value": 0,
+      "price": 3000000,
+      "faction": "hazel_ring"
+    },
+    "hzl_hazel_rod": {
+      "name": "The Fourth Rod",
+      "slot": "main_hand",
+      "item_level": 83,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 94
+      },
+      "secondary_stats": {
+        "spell_power": 306,
+        "crit_chance_spell": 123
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 362500,
+      "flavor_text": "There are four of them round a ring. You're holding one, so it isn't a ring anymore, and nobody knows what the rule is.",
+      "identity": "caster_crit",
+      "icon_id": "gear_epic_faction_hzl_hazel_rod",
+      "weapon_damage_min": 265,
+      "weapon_damage_max": 359,
+      "attack_speed": 2.9,
+      "block_value": 0,
+      "price": 2900000,
+      "faction": "hazel_ring"
+    },
+    "hzl_the_soft_chisel": {
+      "name": "The Chisel He Does the Faces With",
+      "slot": "main_hand",
+      "item_level": 83,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "dagger",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 49
+      },
+      "secondary_stats": {
+        "attack_power": 132,
+        "crit_chance_physical": 49
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 362500,
+      "flavor_text": "It's for the corner of the mouth. He says that you've got to know when to stop, and that most people don't.",
+      "identity": "rogue_crit",
+      "icon_id": "gear_epic_faction_hzl_the_soft_chisel",
+      "weapon_damage_min": 483,
+      "weapon_damage_max": 654,
+      "attack_speed": 1.8,
+      "block_value": 0,
+      "price": 2900000,
+      "faction": "hazel_ring"
+    },
+    "stk_brass_pin": {
+      "name": "Pin for Having Been Struck",
+      "slot": "neck",
+      "item_level": 79,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 30
+      },
+      "secondary_stats": {
+        "attack_power": 82,
+        "haste": 25
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 55000,
+      "flavor_text": "Your hair'll go down again by the weekend.",
+      "identity": "strength_haste",
+      "icon_id": "gear_craft_faction_stk_brass_pin",
+      "price": 440000,
+      "faction": "the_struck"
+    },
+    "stk_rod_walkers_boots": {
+      "name": "Rubber Boots",
+      "slot": "feet",
+      "item_level": 79,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 28
+      },
+      "secondary_stats": {
+        "spell_power": 85,
+        "haste": 24
+      },
+      "armor_value": 206,
+      "required_level": 60,
+      "sell_price": 82500,
+      "flavor_text": "They're the only pair in Gnistby. People think that it's a bit like cheating.",
+      "identity": "haste_caster",
+      "icon_id": "gear_craft_faction_stk_rod_walkers_boots",
+      "price": 660000,
+      "faction": "the_struck"
+    },
+    "stk_third_shift_apron": {
+      "name": "Third-Shift Apron",
+      "slot": "chest",
+      "item_level": 79,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 37
+      },
+      "secondary_stats": {
+        "attack_power": 100,
+        "crit_chance_physical": 37
+      },
+      "armor_value": 1429,
+      "required_level": 60,
+      "sell_price": 92500,
+      "flavor_text": "It's been on somebody or other for thirty years, and it's never had the chance to cool down.",
+      "identity": "strength_crit",
+      "icon_id": "gear_craft_faction_stk_third_shift_apron",
+      "price": 740000,
+      "faction": "the_struck"
+    },
+    "stk_jar_keepers_mitts": {
+      "name": "Jar-Keeper's Mitts",
+      "slot": "hands",
+      "item_level": 79,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 31
+      },
+      "secondary_stats": {
+        "spell_power": 85,
+        "crit_chance_spell": 15
+      },
+      "armor_value": 659,
+      "required_level": 60,
+      "sell_price": 82500,
+      "flavor_text": "Lift from the bottom. Don't shake it. If it knocks, then don't let it in.",
+      "identity": "mail_caster",
+      "icon_id": "gear_craft_faction_stk_jar_keepers_mitts",
+      "price": 660000,
+      "faction": "the_struck"
+    },
+    "stk_slag_tippers_leggings": {
+      "name": "Slag-Tipper's Leggings",
+      "slot": "legs",
+      "item_level": 79,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 82,
+        "strength": 33
+      },
+      "secondary_stats": {
+        "defense_rating": 66
+      },
+      "armor_value": 1429,
+      "required_level": 60,
+      "sell_price": 87500,
+      "flavor_text": "There's a line round them at about the knee. It's how close you ought to stand.",
+      "identity": "tank",
+      "icon_id": "gear_craft_faction_stk_slag_tippers_leggings",
+      "price": 700000,
+      "faction": "the_struck"
+    },
+    "stk_ram_combers_vest": {
+      "name": "Ram-Comber's Vest",
+      "slot": "waist",
+      "item_level": 79,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 29,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "attack_power": 78,
+        "hit_rating": 15
+      },
+      "armor_value": 412,
+      "required_level": 60,
+      "sell_price": 80000,
+      "flavor_text": "It's thunder-ram wool. You can hear it if you stroke it backward.",
+      "identity": "skirmisher",
+      "icon_id": "gear_craft_faction_stk_ram_combers_vest",
+      "price": 640000,
+      "faction": "the_struck"
+    },
+    "stk_ash_orchard_hood": {
+      "name": "Hood From the Ash Orchard",
+      "slot": "head",
+      "item_level": 79,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 27
+      },
+      "secondary_stats": {
+        "healing_power": 107,
+        "crit_chance_spell": 27
+      },
+      "armor_value": 504,
+      "required_level": 60,
+      "sell_price": 85000,
+      "flavor_text": "It smells of apples, and a bit of smoke, and of somebody having the afternoon off.",
+      "identity": "mender",
+      "icon_id": "gear_craft_faction_stk_ash_orchard_hood",
+      "price": 680000,
+      "faction": "the_struck"
+    },
+    "stk_first_year": {
+      "name": "The First Year",
+      "slot": "main_hand",
+      "item_level": 83,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 59
+      },
+      "secondary_stats": {
+        "spell_power": 163,
+        "crit_chance_spell": 29
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 375000,
+      "flavor_text": "It's hardly a flicker. They'd sooner that it saw a bit of the world.",
+      "identity": "mail_caster",
+      "icon_id": "gear_epic_faction_stk_first_year",
+      "weapon_damage_min": 483,
+      "weapon_damage_max": 654,
+      "attack_speed": 2.6,
+      "block_value": 0,
+      "price": 3000000,
+      "faction": "the_struck"
+    },
+    "stk_spare_rod": {
+      "name": "The Rod That It Always Hits",
+      "slot": "main_hand",
+      "item_level": 83,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "polearm",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 238
+      },
+      "secondary_stats": {
+        "attack_power": 182,
+        "crit_chance_physical": 68
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 375000,
+      "flavor_text": "They'd forty of them in that row. Every single time, it was this one.",
+      "identity": "strength_crit",
+      "icon_id": "gear_epic_faction_stk_spare_rod",
+      "weapon_damage_min": 652,
+      "weapon_damage_max": 882,
+      "attack_speed": 3.3,
+      "block_value": 0,
+      "price": 3000000,
+      "faction": "the_struck"
+    },
+    "stk_half_a_link": {
+      "name": "Four and a Half Years' Work",
+      "slot": "main_hand",
+      "item_level": 83,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "axe_1h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 44
+      },
+      "secondary_stats": {
+        "attack_power": 141,
+        "crit_chance_physical": 35,
+        "hit_rating": 26
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 362500,
+      "flavor_text": "It's half of a link. Somebody changed their mind.",
+      "identity": "warblade",
+      "icon_id": "gear_epic_faction_stk_half_a_link",
+      "weapon_damage_min": 483,
+      "weapon_damage_max": 654,
+      "attack_speed": 2.4,
+      "block_value": 0,
+      "price": 2900000,
+      "faction": "the_struck"
+    },
+    "cat_line_with_a_note": {
+      "name": "Line With a Note on It",
+      "slot": "neck",
+      "item_level": 79,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 26,
+        "intellect": 26
+      },
+      "secondary_stats": {
+        "healing_power": 72
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 55000,
+      "flavor_text": "It says, 'HELLO? IS THERE ANYBODY.' Somebody's written 'YES' on the back.",
+      "identity": "spirit_healer",
+      "icon_id": "gear_craft_faction_cat_line_with_a_note",
+      "price": 440000,
+      "faction": "the_catchers"
+    },
+    "cat_umbrella_crown": {
+      "name": "Hat Made From an Umbrella",
+      "slot": "head",
+      "item_level": 79,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "spirit": 55
+      },
+      "secondary_stats": {
+        "spell_power": 99
+      },
+      "armor_value": 252,
+      "required_level": 60,
+      "sell_price": 85000,
+      "flavor_text": "It keeps the rain off, whichever way it's going.",
+      "identity": "spirit_caster",
+      "icon_id": "gear_craft_faction_cat_umbrella_crown",
+      "price": 680000,
+      "faction": "the_catchers"
+    },
+    "cat_net_tiers_gloves": {
+      "name": "Net-Tier's Gloves",
+      "slot": "hands",
+      "item_level": 79,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 27
+      },
+      "secondary_stats": {
+        "attack_power": 71,
+        "hit_rating": 27
+      },
+      "armor_value": 412,
+      "required_level": 60,
+      "sell_price": 82500,
+      "flavor_text": "Every knot that she's ever tied has held. These helped.",
+      "identity": "assassin",
+      "icon_id": "gear_craft_faction_cat_net_tiers_gloves",
+      "price": 660000,
+      "faction": "the_catchers"
+    },
+    "cat_croc_shallows_leggings": {
+      "name": "Croc-Shallows Leggings",
+      "slot": "legs",
+      "item_level": 79,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 36
+      },
+      "secondary_stats": {
+        "healing_power": 134,
+        "mp5": 7
+      },
+      "armor_value": 953,
+      "required_level": 60,
+      "sell_price": 87500,
+      "flavor_text": "They've got a tail. You're supposed to tuck it in.",
+      "identity": "tide_healer",
+      "icon_id": "gear_craft_faction_cat_croc_shallows_leggings",
+      "price": 700000,
+      "faction": "the_catchers"
+    },
+    "cat_peat_cutters_cuirass": {
+      "name": "Two Hundred Years in the Peat",
+      "slot": "chest",
+      "item_level": 79,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 82,
+        "strength": 33
+      },
+      "secondary_stats": {
+        "defense_rating": 66
+      },
+      "armor_value": 1429,
+      "required_level": 60,
+      "sell_price": 92500,
+      "flavor_text": "It came up as good as new. He'd be so pleased, if he was the sort who said.",
+      "identity": "tank",
+      "icon_id": "gear_craft_faction_cat_peat_cutters_cuirass",
+      "price": 740000,
+      "faction": "the_catchers"
+    },
+    "cat_lost_gloves": {
+      "name": "Mantle of Single Gloves",
+      "slot": "shoulder",
+      "item_level": 79,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 27,
+        "intellect": 22
+      },
+      "secondary_stats": {
+        "healing_power": 120
+      },
+      "armor_value": 252,
+      "required_level": 60,
+      "sell_price": 85000,
+      "flavor_text": "There are forty, and they're all left ones. You'll feel as if you were being patted.",
+      "identity": "healer",
+      "icon_id": "gear_craft_faction_cat_lost_gloves",
+      "price": 680000,
+      "faction": "the_catchers"
+    },
+    "cat_plank_road_boots": {
+      "name": "Boots for the Right Pool",
+      "slot": "feet",
+      "item_level": 79,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 29,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "attack_power": 69,
+        "crit_chance_physical": 20
+      },
+      "armor_value": 412,
+      "required_level": 60,
+      "sell_price": 82500,
+      "flavor_text": "They've turned round by themselves twice now, and you've been glad of it both times.",
+      "identity": "trailblazer",
+      "icon_id": "gear_craft_faction_cat_plank_road_boots",
+      "price": 660000,
+      "faction": "the_catchers"
+    },
+    "cat_both_hands": {
+      "name": "Got You",
+      "slot": "main_hand",
+      "item_level": 83,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "fist_weapon",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 49
+      },
+      "secondary_stats": {
+        "attack_power": 132,
+        "crit_chance_physical": 49
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 375000,
+      "flavor_text": "It's a grip, and that's all it is. It's never let go of anybody that it meant to keep.",
+      "identity": "rogue_crit",
+      "icon_id": "gear_epic_faction_cat_both_hands",
+      "weapon_damage_min": 483,
+      "weapon_damage_max": 654,
+      "attack_speed": 1.8,
+      "block_value": 0,
+      "price": 3000000,
+      "faction": "the_catchers"
+    },
+    "cat_hundred_and_twelve": {
+      "name": "A Hundred and Twelve Fathoms",
+      "slot": "main_hand",
+      "item_level": 83,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 128,
+        "intellect": 128
+      },
+      "secondary_stats": {
+        "healing_power": 327
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 375000,
+      "flavor_text": "It's the plumb line, wound on its stick. It's wet as far as four.",
+      "identity": "spirit_healer",
+      "icon_id": "gear_epic_faction_cat_hundred_and_twelve",
+      "weapon_damage_min": 265,
+      "weapon_damage_max": 359,
+      "attack_speed": 3.3,
+      "block_value": 0,
+      "price": 3000000,
+      "faction": "the_catchers"
+    },
+    "cat_lamp_that_isnt_lying": {
+      "name": "The One Light That Isn't Lying",
+      "slot": "off_hand",
+      "item_level": 83,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 34
+      },
+      "secondary_stats": {
+        "spell_power": 129,
+        "spell_hit_rating": 52
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 362500,
+      "flavor_text": "There are a great many out there, and they're all so sure. This one says that it doesn't know, but that it'll come with you.",
+      "identity": "precise_caster",
+      "icon_id": "gear_epic_faction_cat_lamp_that_isnt_lying",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "price": 2900000,
+      "faction": "the_catchers"
+    },
+    "rop_bowline_choker": {
+      "name": "Bowline of Your Own",
+      "slot": "neck",
+      "item_level": 82,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 24
+      },
+      "secondary_stats": {
+        "attack_power": 78,
+        "crit_chance_physical": 19,
+        "hit_rating": 14
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 57500,
+      "flavor_text": "It doesn't slip, and it doesn't jam, and there's always somebody on the other end.",
+      "identity": "sharpshooter",
+      "icon_id": "gear_craft_faction_rop_bowline_choker",
+      "price": 460000,
+      "faction": "the_one_rope"
+    },
+    "rop_bell_cow_collar": {
+      "name": "Collar Off the Bell Cow",
+      "slot": "shoulder",
+      "item_level": 82,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 88,
+        "strength": 54
+      },
+      "secondary_stats": {
+        "parry_rating": 40
+      },
+      "armor_value": 1440,
+      "required_level": 60,
+      "sell_price": 87500,
+      "flavor_text": "Everybody'll know where you are. That's what it's for, so don't sulk.",
+      "identity": "warden",
+      "icon_id": "gear_craft_faction_rop_bell_cow_collar",
+      "price": 700000,
+      "faction": "the_one_rope"
+    },
+    "rop_ledge_goats_boots": {
+      "name": "Ledge-Goat Boots",
+      "slot": "feet",
+      "item_level": 82,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 31
+      },
+      "secondary_stats": {
+        "attack_power": 81,
+        "crit_chance_physical": 31
+      },
+      "armor_value": 491,
+      "required_level": 60,
+      "sell_price": 85000,
+      "flavor_text": "They'll stand on anything. You'll be halfway up a wall before you've noticed.",
+      "identity": "rogue_crit",
+      "icon_id": "gear_craft_faction_rop_ledge_goats_boots",
+      "price": 680000,
+      "faction": "the_one_rope"
+    },
+    "rop_two_coats": {
+      "name": "Both of Zuri'ka's Coats",
+      "slot": "chest",
+      "item_level": 82,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "spirit": 76
+      },
+      "secondary_stats": {
+        "spell_power": 140
+      },
+      "armor_value": 354,
+      "required_level": 60,
+      "sell_price": 95000,
+      "flavor_text": "She wore the one on top of the other. She's from somewhere warm, and she's found somebody to keep her the right side of the stove.",
+      "identity": "spirit_caster",
+      "icon_id": "gear_craft_faction_rop_two_coats",
+      "price": 760000,
+      "faction": "the_one_rope"
+    },
+    "rop_herders_mitts": {
+      "name": "Mittens on a String",
+      "slot": "hands",
+      "item_level": 82,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 30
+      },
+      "secondary_stats": {
+        "healing_power": 111,
+        "mp5": 6
+      },
+      "armor_value": 785,
+      "required_level": 60,
+      "sell_price": 85000,
+      "flavor_text": "It goes up the one sleeve and down the other. Old Nils insists.",
+      "identity": "tide_healer",
+      "icon_id": "gear_craft_faction_rop_herders_mitts",
+      "price": 680000,
+      "faction": "the_one_rope"
+    },
+    "rop_last_sledge_leggings": {
+      "name": "Leggings of the Last Sledge",
+      "slot": "legs",
+      "item_level": 82,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "stamina": 87,
+        "agility": 59
+      },
+      "secondary_stats": {
+        "dodge_rating": 45
+      },
+      "armor_value": 709,
+      "required_level": 60,
+      "sell_price": 90000,
+      "flavor_text": "Whoever's in these is between the wolves and everybody else. They're very well made.",
+      "identity": "bear",
+      "icon_id": "gear_craft_faction_rop_last_sledge_leggings",
+      "price": 720000,
+      "faction": "the_one_rope"
+    },
+    "rop_ice_window_circlet": {
+      "name": "Circlet of Window-Ice",
+      "slot": "head",
+      "item_level": 82,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 45
+      },
+      "secondary_stats": {
+        "spell_power": 123,
+        "crit_chance_spell": 23
+      },
+      "armor_value": 960,
+      "required_level": 60,
+      "sell_price": 87500,
+      "flavor_text": "You can see something moving in it. Wave.",
+      "identity": "mail_caster",
+      "icon_id": "gear_craft_faction_rop_ice_window_circlet",
+      "price": 700000,
+      "faction": "the_one_rope"
+    },
+    "rop_the_pin": {
+      "name": "The Baker's Ice Axe",
+      "slot": "main_hand",
+      "item_level": 84,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "axe_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 297
+      },
+      "secondary_stats": {
+        "attack_power": 193,
+        "haste": 60
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 387500,
+      "flavor_text": "He's never been up. He's only ever sat down hard at the right moment, and there are nineteen people walking about because of it.",
+      "identity": "strength_haste",
+      "icon_id": "gear_epic_faction_rop_the_pin",
+      "weapon_damage_min": 690,
+      "weapon_damage_max": 934,
+      "attack_speed": 3.6,
+      "block_value": 0,
+      "price": 3100000,
+      "faction": "the_one_rope"
+    },
+    "rop_light_ahead": {
+      "name": "The Light Ahead",
+      "slot": "main_hand",
+      "item_level": 84,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 90
+      },
+      "secondary_stats": {
+        "spell_power": 325,
+        "spell_hit_rating": 130
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 387500,
+      "flavor_text": "It's always about forty paces off. You'll not catch it up, and you'll not be lost.",
+      "identity": "precise_caster",
+      "icon_id": "gear_epic_faction_rop_light_ahead",
+      "weapon_damage_min": 281,
+      "weapon_damage_max": 380,
+      "attack_speed": 2.9,
+      "block_value": 0,
+      "price": 3100000,
+      "faction": "the_one_rope"
+    },
+    "rop_ninth_hole_spear": {
+      "name": "The Ninth Hole",
+      "slot": "main_hand",
+      "item_level": 84,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "polearm",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 297
+      },
+      "secondary_stats": {
+        "attack_power": 193,
+        "haste": 60
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 375000,
+      "flavor_text": "Oddvar sat over it for eleven years. He'd never had a bite. He says that you've got to like the sitting.",
+      "identity": "marksman",
+      "icon_id": "gear_epic_faction_rop_ninth_hole_spear",
+      "weapon_damage_min": 690,
+      "weapon_damage_max": 934,
+      "attack_speed": 3.5,
+      "block_value": 0,
+      "price": 3000000,
+      "faction": "the_one_rope"
+    },
+    "lmp_wick_trimmers_pendant": {
+      "name": "Wick-Trimmer's Pendant",
+      "slot": "neck",
+      "item_level": 84,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 24
+      },
+      "secondary_stats": {
+        "spell_power": 89,
+        "crit_chance_spell": 36
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 60000,
+      "flavor_text": "It's a very small pair of scissors. It's all right, you'll only ever need them the once a day.",
+      "identity": "caster_crit",
+      "icon_id": "gear_craft_faction_lmp_wick_trimmers_pendant",
+      "price": 480000,
+      "faction": "the_lamplighters"
+    },
+    "lmp_soft_shoes": {
+      "name": "Lamplighter's Soft Shoes",
+      "slot": "feet",
+      "item_level": 84,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 29
+      },
+      "secondary_stats": {
+        "healing_power": 118,
+        "crit_chance_spell": 29
+      },
+      "armor_value": 275,
+      "required_level": 60,
+      "sell_price": 87500,
+      "flavor_text": "They've been past every door in Lysby, twice a day, and nobody's ever woken up.",
+      "identity": "mender",
+      "icon_id": "gear_craft_faction_lmp_soft_shoes",
+      "price": 700000,
+      "faction": "the_lamplighters"
+    },
+    "lmp_throwers_jacket": {
+      "name": "Jacket of the Ninth Throw",
+      "slot": "chest",
+      "item_level": 84,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 66
+      },
+      "secondary_stats": {
+        "attack_power": 176,
+        "haste": 55
+      },
+      "armor_value": 1275,
+      "required_level": 60,
+      "sell_price": 97500,
+      "flavor_text": "He'd like it to go to somebody. He'd like not to be asked.",
+      "identity": "marksman",
+      "icon_id": "gear_craft_faction_lmp_throwers_jacket",
+      "price": 780000,
+      "faction": "the_lamplighters"
+    },
+    "lmp_try_works_greaves": {
+      "name": "Try-Works Greaves",
+      "slot": "legs",
+      "item_level": 84,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 51
+      },
+      "secondary_stats": {
+        "attack_power": 137,
+        "hit_rating": 51
+      },
+      "armor_value": 1913,
+      "required_level": 60,
+      "sell_price": 92500,
+      "flavor_text": "You could wade in anything in these. They've had to.",
+      "identity": "strength_hit",
+      "icon_id": "gear_craft_faction_lmp_try_works_greaves",
+      "price": 740000,
+      "faction": "the_lamplighters"
+    },
+    "lmp_rose_gardeners_gloves": {
+      "name": "Thorn-Tamer's Gloves",
+      "slot": "hands",
+      "item_level": 84,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 29
+      },
+      "secondary_stats": {
+        "healing_power": 118,
+        "crit_chance_spell": 29
+      },
+      "armor_value": 551,
+      "required_level": 60,
+      "sell_price": 87500,
+      "flavor_text": "They go up to the elbow, and there's not a scratch on the inside.",
+      "identity": "mender",
+      "icon_id": "gear_craft_faction_lmp_rose_gardeners_gloves",
+      "price": 700000,
+      "faction": "the_lamplighters"
+    },
+    "lmp_ropewalkers_belt": {
+      "name": "Belt From the Ropewalk",
+      "slot": "waist",
+      "item_level": 84,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 36
+      },
+      "secondary_stats": {
+        "attack_power": 94,
+        "hit_rating": 36
+      },
+      "armor_value": 551,
+      "required_level": 60,
+      "sell_price": 85000,
+      "flavor_text": "He made it walking backward. He makes everything walking backward, and he's got a bruise from the one post.",
+      "identity": "hunter_precise",
+      "icon_id": "gear_craft_faction_lmp_ropewalkers_belt",
+      "price": 680000,
+      "faction": "the_lamplighters"
+    },
+    "lmp_watchmans_helm": {
+      "name": "Night Watchman's Helm",
+      "slot": "head",
+      "item_level": 84,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 93
+      },
+      "secondary_stats": {
+        "defense_rating": 62,
+        "dodge_rating": 42
+      },
+      "armor_value": 1619,
+      "required_level": 60,
+      "sell_price": 90000,
+      "flavor_text": "There isn't a night. He's very conscientious about it.",
+      "identity": "tank_any",
+      "icon_id": "gear_craft_faction_lmp_watchmans_helm",
+      "price": 720000,
+      "faction": "the_lamplighters"
+    },
+    "lmp_long_pole": {
+      "name": "Ebba's Long Pole",
+      "slot": "main_hand",
+      "item_level": 85,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 115
+      },
+      "secondary_stats": {
+        "healing_power": 460,
+        "crit_chance_spell": 115
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 406250,
+      "flavor_text": "It's got a hook, and it's got a wick. It'll reach the highest one there is, and you don't even have to stretch.",
+      "identity": "mender",
+      "icon_id": "gear_epic_faction_lmp_long_pole",
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 403,
+      "attack_speed": 3.3,
+      "block_value": 0,
+      "price": 3250000,
+      "faction": "the_lamplighters"
+    },
+    "lmp_ninth_harpoon": {
+      "name": "The One He Didn't Throw",
+      "slot": "main_hand",
+      "item_level": 85,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "polearm",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 294,
+        "stamina": 38
+      },
+      "secondary_stats": {
+        "attack_power": 204,
+        "hit_rating": 38
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 406250,
+      "flavor_text": "There'd have been a tenth mark on that rock. He stood there with it for a long time, and then he went home.",
+      "identity": "skirmisher",
+      "icon_id": "gear_epic_faction_lmp_ninth_harpoon",
+      "weapon_damage_min": 731,
+      "weapon_damage_max": 989,
+      "attack_speed": 3.1,
+      "block_value": 0,
+      "price": 3250000,
+      "faction": "the_lamplighters"
+    },
+    "lmp_rain_barrel_rose": {
+      "name": "Rose Off the Other Bed",
+      "slot": "off_hand",
+      "item_level": 85,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 44,
+        "intellect": 35
+      },
+      "secondary_stats": {
+        "healing_power": 192
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 387500,
+      "flavor_text": "It's hardly pink. It's the first one that she's grown that smells of anything.",
+      "identity": "healer",
+      "icon_id": "gear_epic_faction_lmp_rain_barrel_rose",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "price": 3100000,
+      "faction": "the_lamplighters"
+    },
+    "qui_smooth_stone": {
+      "name": "Stone That's Gone Smooth",
+      "slot": "neck",
+      "item_level": 84,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 27,
+        "spirit": 21
+      },
+      "secondary_stats": {
+        "healing_power": 117
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 60000,
+      "flavor_text": "You hold it, and you don't do anything. It's harder than it looks.",
+      "identity": "high_healer",
+      "icon_id": "gear_craft_faction_qui_smooth_stone",
+      "price": 480000,
+      "faction": "the_quiet_camp"
+    },
+    "qui_nineteen_patch_robe": {
+      "name": "Robe With Nineteen Patches",
+      "slot": "chest",
+      "item_level": 84,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 43,
+        "intellect": 35
+      },
+      "secondary_stats": {
+        "healing_power": 190
+      },
+      "armor_value": 398,
+      "required_level": 60,
+      "sell_price": 97500,
+      "flavor_text": "They each sewed one on. You can tell which was the orc's, it's the neat one.",
+      "identity": "healer",
+      "icon_id": "gear_craft_faction_qui_nineteen_patch_robe",
+      "price": 780000,
+      "faction": "the_quiet_camp"
+    },
+    "qui_bare_foot_wraps": {
+      "name": "Wraps for Going Barefoot",
+      "slot": "feet",
+      "item_level": 84,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 29
+      },
+      "secondary_stats": {
+        "healing_power": 118,
+        "crit_chance_spell": 29
+      },
+      "armor_value": 551,
+      "required_level": 60,
+      "sell_price": 87500,
+      "flavor_text": "You'll hear better. Don't ask with what.",
+      "identity": "mender",
+      "icon_id": "gear_craft_faction_qui_bare_foot_wraps",
+      "price": 700000,
+      "faction": "the_quiet_camp"
+    },
+    "qui_reef_shell_mail": {
+      "name": "Lantern-Reef Hauberk",
+      "slot": "chest",
+      "item_level": 84,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 49
+      },
+      "secondary_stats": {
+        "healing_power": 180,
+        "mp5": 10
+      },
+      "armor_value": 1275,
+      "required_level": 60,
+      "sell_price": 97500,
+      "flavor_text": "It glows at dusk, for an hour or so, and then it settles down.",
+      "identity": "tide_healer",
+      "icon_id": "gear_craft_faction_qui_reef_shell_mail",
+      "price": 780000,
+      "faction": "the_quiet_camp"
+    },
+    "qui_chainguards_apology": {
+      "name": "Chainguard's Apology",
+      "slot": "hands",
+      "item_level": 84,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 34
+      },
+      "secondary_stats": {
+        "healing_power": 125,
+        "mp5": 7
+      },
+      "armor_value": 1324,
+      "required_level": 60,
+      "sell_price": 90000,
+      "flavor_text": "He'd only come over about his ankle. He left these on the step, and he's not been back to the wall.",
+      "identity": "plate_healer",
+      "icon_id": "gear_craft_faction_qui_chainguards_apology",
+      "price": 720000,
+      "faction": "the_quiet_camp"
+    },
+    "qui_steady_hands_bracers": {
+      "name": "Bracers of the Two-Hour Watch",
+      "slot": "wrist",
+      "item_level": 84,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "spirit": 60
+      },
+      "secondary_stats": {
+        "spell_power": 108
+      },
+      "armor_value": 275,
+      "required_level": 60,
+      "sell_price": 85000,
+      "flavor_text": "There's a mark on them for every time you didn't get up.",
+      "identity": "spirit_caster",
+      "icon_id": "gear_craft_faction_qui_steady_hands_bracers",
+      "price": 680000,
+      "faction": "the_quiet_camp"
+    },
+    "qui_doorway_shield_belt": {
+      "name": "Belt of Whoever's in the Doorway",
+      "slot": "waist",
+      "item_level": 84,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 77,
+        "strength": 30
+      },
+      "secondary_stats": {
+        "defense_rating": 61
+      },
+      "armor_value": 1324,
+      "required_level": 60,
+      "sell_price": 87500,
+      "flavor_text": "Somebody's got to stand there, while they're working, and not turn around.",
+      "identity": "tank",
+      "icon_id": "gear_craft_faction_qui_doorway_shield_belt",
+      "price": 700000,
+      "faction": "the_quiet_camp"
+    },
+    "qui_hum": {
+      "name": "The Bit That They All Hum",
+      "slot": "main_hand",
+      "item_level": 85,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 48
+      },
+      "secondary_stats": {
+        "healing_power": 189,
+        "crit_chance_spell": 48
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 406250,
+      "flavor_text": "It's a tuning fork. They'd each brought one, and nobody had mentioned it, and they're all the same.",
+      "identity": "mender",
+      "icon_id": "gear_epic_faction_qui_hum",
+      "weapon_damage_min": 541,
+      "weapon_damage_max": 732,
+      "attack_speed": 2.9,
+      "block_value": 0,
+      "price": 3250000,
+      "faction": "the_quiet_camp"
+    },
+    "qui_captains_doubt": {
+      "name": "What the Captain Put Down",
+      "slot": "main_hand",
+      "item_level": 85,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "sword_1h",
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 63,
+        "intellect": 63
+      },
+      "secondary_stats": {
+        "attack_power": 165
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 406250,
+      "flavor_text": "He'd come to clear the camp out. He stood there for a bit. He said that he'd come back for it.",
+      "identity": "crusader",
+      "icon_id": "gear_epic_faction_qui_captains_doubt",
+      "weapon_damage_min": 541,
+      "weapon_damage_max": 732,
+      "attack_speed": 2.5,
+      "block_value": 0,
+      "price": 3250000,
+      "faction": "the_quiet_camp"
+    },
+    "qui_eiruns_page": {
+      "name": "The Page She Rubbed Out",
+      "slot": "off_hand",
+      "item_level": 85,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 44,
+        "spirit": 35
+      },
+      "secondary_stats": {
+        "healing_power": 192
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 387500,
+      "flavor_text": "You can still see it, if you tip it to the light. It's a question mark, and then it isn't.",
+      "identity": "high_healer",
+      "icon_id": "gear_epic_faction_qui_eiruns_page",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "price": 3100000,
+      "faction": "the_quiet_camp"
+    },
+    "wai_your_number": {
+      "name": "Your Number",
+      "slot": "neck",
+      "item_level": 85,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 32
+      },
+      "secondary_stats": {
+        "attack_power": 87,
+        "crit_chance_physical": 32
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 62500,
+      "flavor_text": "It's a very high one. Hold it up now and then, so that they'll know that you're keen.",
+      "identity": "strength_crit",
+      "icon_id": "gear_craft_faction_wai_your_number",
+      "price": 500000,
+      "faction": "the_waiting"
+    },
+    "wai_bench_polished_leggings": {
+      "name": "Leggings Polished by a Bench",
+      "slot": "legs",
+      "item_level": 85,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 41
+      },
+      "secondary_stats": {
+        "spell_power": 153,
+        "crit_chance_spell": 61
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 95000,
+      "flavor_text": "You could skate on them. It took four generations.",
+      "identity": "caster_crit",
+      "icon_id": "gear_craft_faction_wai_bench_polished_leggings",
+      "price": 760000,
+      "faction": "the_waiting"
+    },
+    "wai_cloak_with_threads": {
+      "name": "Cloak With Everybody in It",
+      "slot": "back",
+      "item_level": 85,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 37,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "attack_power": 97,
+        "hit_rating": 19
+      },
+      "armor_value": 260,
+      "required_level": 60,
+      "sell_price": 90000,
+      "flavor_text": "It's heavier than it looks. That's only fair.",
+      "identity": "skirmisher",
+      "icon_id": "gear_craft_faction_wai_cloak_with_threads",
+      "price": 720000,
+      "faction": "the_waiting"
+    },
+    "wai_hat_on_a_chair": {
+      "name": "The Hat Off the Chair",
+      "slot": "head",
+      "item_level": 85,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 51,
+        "stamina": 26
+      },
+      "secondary_stats": {
+        "attack_power": 119,
+        "crit_chance_physical": 34
+      },
+      "armor_value": 715,
+      "required_level": 60,
+      "sell_price": 92500,
+      "flavor_text": "They called her number. You stood up. You said it word for word.",
+      "identity": "trailblazer",
+      "icon_id": "gear_craft_faction_wai_hat_on_a_chair",
+      "price": 740000,
+      "faction": "the_waiting"
+    },
+    "wai_gilt_sentrys_plate": {
+      "name": "Plate of a Sentry Who's Been Relieved",
+      "slot": "chest",
+      "item_level": 85,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 124,
+        "strength": 77
+      },
+      "secondary_stats": {
+        "parry_rating": 56
+      },
+      "armor_value": 2028,
+      "required_level": 60,
+      "sell_price": 100000,
+      "flavor_text": "Nobody'd told him that he could go. He took it off, and he folded it, and he asked which way was down.",
+      "identity": "warden",
+      "icon_id": "gear_craft_faction_wai_gilt_sentrys_plate",
+      "price": 800000,
+      "faction": "the_waiting"
+    },
+    "wai_star_watchers_gloves": {
+      "name": "Gloves for Holding On to the Ground",
+      "slot": "hands",
+      "item_level": 85,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 36
+      },
+      "secondary_stats": {
+        "attack_power": 99,
+        "crit_chance_physical": 36
+      },
+      "armor_value": 936,
+      "required_level": 60,
+      "sell_price": 90000,
+      "flavor_text": "There's nothing up there. You'll want to have hold of something.",
+      "identity": "hunter_crit",
+      "icon_id": "gear_craft_faction_wai_star_watchers_gloves",
+      "price": 720000,
+      "faction": "the_waiting"
+    },
+    "wai_ushers_ring": {
+      "name": "Ring With a Little Bell on It",
+      "slot": "ring",
+      "item_level": 85,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "spell_power": 93,
+        "spell_hit_rating": 37
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 90000,
+      "flavor_text": "Everybody looks up. It isn't for them. It never is, and they've all been very nice about it.",
+      "identity": "precise_caster",
+      "icon_id": "gear_craft_faction_wai_ushers_ring",
+      "price": 720000,
+      "faction": "the_waiting"
+    },
+    "wai_quick_question": {
+      "name": "Just a Quick Question",
+      "slot": "main_hand",
+      "item_level": 86,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "sword_1h",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 46
+      },
+      "secondary_stats": {
+        "spell_power": 171,
+        "crit_chance_spell": 68
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 437500,
+      "flavor_text": "It's been sharpened for eight hundred years. It'll only take a second.",
+      "identity": "caster_crit",
+      "icon_id": "gear_epic_faction_wai_quick_question",
+      "weapon_damage_min": 573,
+      "weapon_damage_max": 775,
+      "attack_speed": 2.7,
+      "block_value": 0,
+      "price": 3500000,
+      "faction": "the_waiting"
+    },
+    "wai_eighteen_knocks": {
+      "name": "The Eighteenth Knock",
+      "slot": "main_hand",
+      "item_level": 86,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 283
+      },
+      "secondary_stats": {
+        "attack_power": 217,
+        "crit_chance_physical": 81
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 437500,
+      "flavor_text": "They've knocked seventeen times. It isn't done to be seen to be impatient.",
+      "identity": "strength_crit",
+      "icon_id": "gear_epic_faction_wai_eighteen_knocks",
+      "weapon_damage_min": 774,
+      "weapon_damage_max": 1047,
+      "attack_speed": 3.6,
+      "block_value": 0,
+      "price": 3500000,
+      "faction": "the_waiting"
+    },
+    "wai_first_page": {
+      "name": "The Page That Was Left Blank",
+      "slot": "off_hand",
+      "item_level": 86,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 47
+      },
+      "secondary_stats": {
+        "healing_power": 175,
+        "mp5": 9
+      },
+      "armor_value": 2161,
+      "required_level": 60,
+      "sell_price": 425000,
+      "flavor_text": "It's the front board of the book, and it's gilt, and it's got your name inside of it.",
+      "identity": "plate_healer",
+      "icon_id": "gear_epic_faction_wai_first_page",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 252,
+      "price": 3400000,
+      "faction": "the_waiting"
     }
   }
 }

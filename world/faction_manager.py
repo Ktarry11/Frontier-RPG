@@ -99,10 +99,24 @@ class Faction:
         self.rewards = d.get("rewards", {})
         #: A SECRET FACTION ("????", tools/build_unnamed_faction.py). The journal shows only its standing's name,
         #: combat never announces its gains, and nothing says where they come from.
-        self.secret = bool(d.get("secret"))
+        self._secret = bool(d.get("secret"))
+        #: the country it belongs to, when that isn't open yet: until it is, nothing lists this faction or says its name
+        self.needs_zone = d.get("needs_zone")
         #: Standing for ANY boss killed inside a frontier zone (world/hidden_zones.kind == "frontier").
         self.frontier_boss_rep = int(d.get("frontier_boss_rep", 0))
         self.standing = 0
+
+    @property
+    def shut(self):
+        """Its country hasn't opened (Thunvald, world/zone_gates.sealed)."""
+        if not self.needs_zone:
+            return False
+        from world.zone_gates import sealed
+        return sealed(self.needs_zone)
+
+    @property
+    def secret(self):
+        return self._secret or self.shut
 
     # ---------------------------------------------------------------- tiers
     @property
@@ -202,7 +216,7 @@ class FactionManager:
         Right now that is all of them - there is one - but the single reputation tab is going to hold a
         lot of factions, so the ordering the player reads lives here rather than in the screen.
         """
-        return sorted(self.factions.values(), key=lambda f: (-f.standing, f.name))
+        return sorted((f for f in self.factions.values() if not f.shut), key=lambda f: (-f.standing, f.name))
 
     # ---------------------------------------------------------------- earning
     def award(self, faction_id, amount, reason=""):

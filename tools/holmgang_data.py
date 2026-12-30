@@ -126,7 +126,7 @@ ELSEWHERE = {
     "hlm_nobody": ("holmgang", TW.NPCS["nobody"], ("Old Mord", "kharad", "male", 9, "down", "Nobody's ever fought over this one. I like it for that. It's got a tree, and it's got a log, and I've got the log. I lost, you see. It's a long time ago. You're supposed to go away. But I thought, if it isn't anybody's island, then there's nobody to tell me to get off it.")),
 }
 FACTIONS = {}
-DEFAULT_FACTION = "orgrimmar"
+DEFAULT_FACTION = "hazel_ring"
 CACHES = {LAND: (5, 60)}
 FOUND = {
     "glade": ["It's a ring, a very small one, about as big as a tea tray. The rods are twigs. Somebody's two wooden soldiers are standing in it, and one of them's lying down.", "There's a patch of flat grass in here, out of sight of the water. There's two cups, and there's two different sets of initials, and there's a line drawn between them that's been rubbed out.", "Somebody's written 'SORRY' in white stones. It's facing the wrong way. You'd only be able to read it from the other side."],

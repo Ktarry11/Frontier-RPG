@@ -124,7 +124,7 @@ ELSEWHERE = {
     "hgl_deep": ("haugland", TW.NPCS["deep"], ("Kettil's Gran", "kharad", "female", 24, "right", "I dug for fifty-one years, and then it was my back. I can still tell you what's under your feet. That's clay, and that's chalk, and then that's *nothing*. You listen at the edge there. You can hear it whistle.")),
 }
 FACTIONS = {}
-DEFAULT_FACTION = "orgrimmar"
+DEFAULT_FACTION = "elder_bench"
 CACHES = {LAND: (5, 60)}
 FOUND = {
     "glade": ["There's a very small mound in here, about as big as a loaf. There's a stone on it that's got 'Mouse' on it. Somebody's put down a crumb.", "It's all cowslips. There's a chair in the middle of it, and there isn't a door anywhere. It looks as if somebody just likes it here.", "Somebody's laid a table in the grass, for two. It's been out for years. There's a bird's nest in one of the cups."],

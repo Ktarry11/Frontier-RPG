@@ -37,6 +37,10 @@ def main():
     raid_tiers.beaten = lambda *a, **k: False
     every = R._load_all_recipes()
     ours = {rid: v for rid, v in every.items() if v[1].get("needs_zone") == "Skarhavn"}
+    # the eleven factions' own patterns (tools/build_thunvald_factions.py, held to qa_faction_rewards): only their quartermasters have those
+    for rid in [r for r in ours if r.startswith("rep_")]:
+        check(rid not in recipe_drops._thunvald() and rid not in recipe_drops.eligible(60), f"{rid}: a quartermaster's pattern drops off something")
+        ours.pop(rid)
     check(len(ours) == len(B.GEAR) + len(B.PROCESS) + 1 + len(B.ENCHANTS) + len(B.RECIPES) + len(B.RUNES) + 12 + 40, f"{len(ours)} recipes marked as Thunvald's")
     trades = sorted({p for p, _r in ours.values()})
     with contextlib.redirect_stdout(io.StringIO()):

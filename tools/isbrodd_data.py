@@ -125,7 +125,7 @@ ELSEWHERE = {
     "isb_bees": ("isbrodd", TW.NPCS["bees"], ("Halla Hums-Back", "kharad", "female", 32, "down", "Mmmm. No, you've got to do it lower. They like it if you join in. They're a good size, these, they're from up here. You get about a barrel off each hive, and it tastes of whatever was out that week. I've got one that tastes of a *Tuesday*. I'm not making it up, I'll let you try it.")),
 }
 FACTIONS = {}
-DEFAULT_FACTION = "orgrimmar"
+DEFAULT_FACTION = "the_one_rope"
 CACHES = {LAND: (5, 60)}
 FOUND = {
     "glade": ["It's a little lawn, tucked in under the rock, and it's full of blue flowers. Somebody's left a cup here, upside down on a stone. It says 'TAKE A DRINK, IT'S A LONG WAY' on the bottom.", "There's a row of walking sticks, stood up in the grass. There must be fifty. They've each got a tag with a name on, and a date, and the word 'DONE.'", "There's a picnic. There's a rug, and there's a basket, and there are two plates. They've been here for years. There are flowers coming up through the rug."],

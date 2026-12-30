@@ -123,7 +123,7 @@ ELSEWHERE = {
     "kvf_eyvind": ("behind_the_last_fall", (52, 96), ("Eyvind Ninth-Mill", "kharad", "male", 42, "right", "Say it again. Go on, say anything. I haven't heard anybody say something for five weeks, and before that I hadn't heard anybody say something for sixty-eight years. You've got a lovely voice. I'd got no idea that they all sounded *different*.")),
 }
 FACTIONS = {}
-DEFAULT_FACTION = "orgrimmar"
+DEFAULT_FACTION = "barley_bench"
 CACHES = {LAND: (5, 60)}
 FOUND = {
     "glade": ["The ferns are taller than you are in here, and they're all dripping, and there's a rainbow about as big as a dinner plate. You put your hand through it, and it's on your hand.", "Somebody's hung up a swing. It's made out of a wagon wheel, and the grass has grown up underneath of it.", "It's a very small mill, about as high as your waist, with its own very small stream. There's a doll in it. She's got a sack."],

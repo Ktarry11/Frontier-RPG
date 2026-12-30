@@ -61,6 +61,9 @@ COLOURS = {
     "deepcallers": ((30, 120, 140), (235, 225, 190)),       # the lagoon's turquoise with pearl-white trim
     "oaren": ((25, 45, 95), (120, 220, 230)),               # the deep's midnight blue with the Oaren's cyan light
 }
+sys.path.insert(0, str(ROOT / "tools"))
+from thunvald_factions_data import ROWS as _TH  # noqa: E402
+COLOURS.update({fid: R["colours"] for fid, R in _TH.items()})
 #: keys a tabard's own builder sets that this one must keep (the Horn's is guild-only, tools/build_unbroken_horn.py)
 KEEP = ("guild_only", "guild_rate", "flavor_text", "name")
 
@@ -85,7 +88,7 @@ def build():
         qms = list(((f.get("rewards") or {}).get("vendor_stock") or {}).keys())
         if not qms:
             raise SystemExit(f"{fid} has no quartermaster to sell its tabard")
-        name = f["name"][4:] if f["name"].startswith("The ") else f["name"]
+        name = "the " + f["name"][4:] if f["name"].startswith("The ") else f["name"]
         items[tabard_id(fid)] = {
             "name": f"Tabard of {name}", "slot": "tabard", "item_level": 1, "rarity": "common",
             "armor_type": None, "weapon_type": None, "primary_stats": {}, "secondary_stats": {},

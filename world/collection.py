@@ -67,7 +67,24 @@ def data():
 
 
 def entries():
-    return list(data()["collectables"])
+    shut = _shut_factions()
+    return [e for e in data()["collectables"] if not (shut and _of_faction(e) in shut)]
+
+
+def _of_faction(e):
+    """The faction that a mount or a title comes from, if it's one of those."""
+    fid = (e.get("effect") or {}).get("exalted_mount_of")
+    src = str(e.get("source") or "")
+    return fid or (src.split(":")[1] if src.startswith(("exalted:", "rep:")) else None)
+
+
+def _shut_factions():
+    """The factions of a country that hasn't opened. Nothing they give is in the book until it has."""
+    try:
+        from world.faction_manager import get_faction_manager
+        return {fid for fid, f in get_faction_manager().factions.items() if getattr(f, "shut", False)}
+    except Exception:                  # noqa: BLE001
+        return set()
 
 
 def get_entry(cid):

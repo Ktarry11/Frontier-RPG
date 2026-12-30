@@ -5336,6 +5336,218 @@
         "spirit": 32,
         "stamina": 32
       }
+    },
+    {
+      "consumable_id": "sea_ladle_of_fish_soup",
+      "name": "Ladle of Guest Soup",
+      "consumable_type": "elixir",
+      "description": "Once you've eaten it, somebody's got to die for you. +26 Strength and +26 Stamina for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 9600,
+      "sell_price": 120,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "strength": 26,
+        "stamina": 26
+      }
+    },
+    {
+      "consumable_id": "bar_heel_of_the_loaf",
+      "name": "Heel of the Loaf",
+      "consumable_type": "elixir",
+      "description": "It's the best bit, and she's saved it. +40 Healing and +20 Stamina for 30 minutes. Guardian elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 9600,
+      "sell_price": 120,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "healing_power": 40,
+        "stamina": 20
+      }
+    },
+    {
+      "consumable_id": "eld_plate_for_somebody",
+      "name": "Plate for Whoever Comes",
+      "consumable_type": "elixir",
+      "description": "It's still warm. She'd thought that you might. +30 Agility and +20 Stamina for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 9600,
+      "sell_price": 120,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "agility": 30,
+        "stamina": 20
+      }
+    },
+    {
+      "consumable_id": "sml_drip_off_the_table",
+      "name": "Drip Off the High Table",
+      "consumable_type": "elixir",
+      "description": "It's the good mead, and it's come down forty feet, and somebody held out a hat. +28 Intellect and +28 Spell Power for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 9600,
+      "sell_price": 120,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "intellect": 28,
+        "spell_power": 28
+      }
+    },
+    {
+      "consumable_id": "hzl_hervors_tea",
+      "name": "Hervor's Tea",
+      "consumable_type": "elixir",
+      "description": "It's got two sugars in, and you've time to finish it. +40 Attack Power and +20 Critical Strike Rating for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 9600,
+      "sell_price": 120,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "attack_power": 40,
+        "crit_rating": 20
+      }
+    },
+    {
+      "consumable_id": "stk_slice_of_the_cake",
+      "name": "Slice of the Cake",
+      "consumable_type": "elixir",
+      "description": "You'll have it when you've stopped smoking. +45 Haste Rating and +14 Stamina for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 9600,
+      "sell_price": 120,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "haste_rating": 45,
+        "stamina": 14
+      }
+    },
+    {
+      "consumable_id": "cat_thursday_soup",
+      "name": "Thursday Soup",
+      "consumable_type": "elixir",
+      "description": "It's the good one. There's a blanket goes with it. +36 Stamina and +10 Mana every 5 seconds for 30 minutes. Guardian elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 9600,
+      "sell_price": 120,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "stamina": 36,
+        "mp5": 10
+      }
+    },
+    {
+      "consumable_id": "rop_flask_off_the_dog",
+      "name": "Hot Drop From the Halfway Stone",
+      "consumable_type": "elixir",
+      "description": "Sturla says that he didn't make it. +40 Spell Power and +20 Haste Rating for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 9600,
+      "sell_price": 120,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "spell_power": 40,
+        "haste_rating": 20
+      }
+    },
+    {
+      "consumable_id": "lmp_end_of_shift_cup",
+      "name": "The Cup at the End of the Shift",
+      "consumable_type": "elixir",
+      "description": "It's hot, and somebody's put a drop in it. +50 Healing and +30 Spell Power for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 9600,
+      "sell_price": 120,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "healing_power": 50,
+        "spell_power": 30
+      }
+    },
+    {
+      "consumable_id": "qui_nothing_much",
+      "name": "Cup of Nothing Much",
+      "consumable_type": "elixir",
+      "description": "It's hot water. They ran out of tea in the winter, and they found that they'd got to like it. +18 Mana every 5 seconds and +20 Spirit for 30 minutes. Guardian elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 9600,
+      "sell_price": 120,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "mp5": 18,
+        "spirit": 20
+      }
+    },
+    {
+      "consumable_id": "wai_marjorams_end_crust",
+      "name": "Marjoram's Warm Crust",
+      "consumable_type": "elixir",
+      "description": "It's for while you're waiting. +22 to all five stats for 30 minutes. Guardian elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 9600,
+      "sell_price": 120,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "strength": 22,
+        "agility": 22,
+        "intellect": 22,
+        "spirit": 22,
+        "stamina": 22
+      }
     }
   ],
   "food": [

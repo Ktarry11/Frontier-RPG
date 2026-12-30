@@ -14735,6 +14735,370 @@
       ],
       "source": "trainer",
       "needs_zone": "Skarhavn"
+    },
+    "rep_sea_storm_lantern_ring": {
+      "name": "Pier-Light Signet",
+      "inputs": {
+        "bar_stormveined": 5,
+        "gem_stormglass": 2
+      },
+      "skill_required": 345,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "spi_healer",
+        "item_level": 80,
+        "rarity": "epic",
+        "material_tier": "endgame",
+        "identity": "healer",
+        "flavor": "It's the light on the end of the pier, only smaller. Somebody'll see it.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Pier-Light Signet",
+          "slot": "ring",
+          "item_level": 80,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 26,
+            "intellect": 21
+          },
+          "secondary_stats": {
+            "healing_power": 115
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 35591,
+          "flavor_text": "It's the light on the end of the pier, only smaller. Somebody'll see it.",
+          "identity": "healer",
+          "icon_id": "gear_epic_faction_sea_storm_lantern_ring"
+        }
+      },
+      "skill_range": [
+        345,
+        350,
+        355,
+        360
+      ],
+      "source": "vendor",
+      "faction": "seaward_bench",
+      "needs_zone": "Skarhavn"
+    },
+    "rep_sml_crumb_band": {
+      "name": "Crumb-Diamond Band",
+      "inputs": {
+        "bar_stormveined": 4,
+        "gem_stormglass": 2
+      },
+      "skill_required": 335,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "agi_physical",
+        "item_level": 78,
+        "rarity": "rare",
+        "material_tier": "endgame",
+        "identity": "deadeye",
+        "flavor": "It isn't a diamond. It's sugar, and it's very old, and it'll cut glass.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Crumb-Diamond Band",
+          "slot": "ring",
+          "item_level": 78,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 18
+          },
+          "secondary_stats": {
+            "attack_power": 64,
+            "hit_rating": 22
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 19470,
+          "flavor_text": "It isn't a diamond. It's sugar, and it's very old, and it'll cut glass.",
+          "identity": "deadeye",
+          "icon_id": "gear_craft_faction_sml_crumb_band"
+        }
+      },
+      "skill_range": [
+        335,
+        340,
+        345,
+        350
+      ],
+      "source": "vendor",
+      "faction": "small_table",
+      "needs_zone": "Skarhavn"
+    },
+    "rep_hzl_duelists_band": {
+      "name": "Hazel-Knot Band",
+      "inputs": {
+        "bar_stormveined": 5,
+        "gem_stormglass": 2
+      },
+      "skill_required": 345,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "agi_physical",
+        "item_level": 83,
+        "rarity": "epic",
+        "material_tier": "endgame",
+        "identity": "rogue_crit",
+        "flavor": "It's tied, and then it's cast, and you can't get it off until you've made it up with somebody.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Hazel-Knot Band",
+          "slot": "ring",
+          "item_level": 83,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 36
+          },
+          "secondary_stats": {
+            "attack_power": 95,
+            "crit_chance_physical": 36
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 38452,
+          "flavor_text": "It's tied, and then it's cast, and you can't get it off until you've made it up with somebody.",
+          "identity": "rogue_crit",
+          "icon_id": "gear_epic_faction_hzl_duelists_band"
+        }
+      },
+      "skill_range": [
+        345,
+        350,
+        355,
+        360
+      ],
+      "source": "vendor",
+      "faction": "hazel_ring",
+      "needs_zone": "Skarhavn"
+    },
+    "rep_rop_antler_ring": {
+      "name": "Shed-Horn Ring",
+      "inputs": {
+        "bar_stormveined": 4,
+        "gem_stormglass": 2
+      },
+      "skill_required": 335,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "spi_healer",
+        "item_level": 82,
+        "rarity": "rare",
+        "material_tier": "endgame",
+        "identity": "mender",
+        "flavor": "He left it on the path, so he can't have wanted it. Say thank you anyway.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Shed-Horn Ring",
+          "slot": "ring",
+          "item_level": 82,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 23
+          },
+          "secondary_stats": {
+            "healing_power": 94,
+            "crit_chance_spell": 23
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 21626,
+          "flavor_text": "He left it on the path, so he can't have wanted it. Say thank you anyway.",
+          "identity": "mender",
+          "icon_id": "gear_craft_faction_rop_antler_ring"
+        }
+      },
+      "skill_range": [
+        335,
+        340,
+        345,
+        350
+      ],
+      "source": "vendor",
+      "faction": "the_one_rope",
+      "needs_zone": "Skarhavn"
+    },
+    "rep_lmp_lens_wand": {
+      "name": "Lens-Grinder's Eye",
+      "inputs": {
+        "bar_stormveined": 5,
+        "gem_stormglass": 2
+      },
+      "skill_required": 345,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "int_caster",
+        "item_level": 85,
+        "rarity": "epic",
+        "material_tier": "endgame",
+        "identity": "caster_crit",
+        "flavor": "You grind it until you can't see it, and then you've got to find where you put it down.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Lens-Grinder's Eye",
+          "slot": "neck",
+          "item_level": 85,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 31
+          },
+          "secondary_stats": {
+            "spell_power": 117,
+            "crit_chance_spell": 47
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 40423,
+          "flavor_text": "You grind it until you can't see it, and then you've got to find where you put it down.",
+          "identity": "caster_crit",
+          "icon_id": "gear_epic_faction_lmp_lens_wand"
+        }
+      },
+      "skill_range": [
+        345,
+        350,
+        355,
+        360
+      ],
+      "source": "vendor",
+      "faction": "the_lamplighters",
+      "needs_zone": "Skarhavn"
+    },
+    "rep_qui_pearl_drop": {
+      "name": "Pearl for Somebody Else",
+      "inputs": {
+        "bar_stormveined": 4,
+        "gem_stormglass": 2
+      },
+      "skill_required": 335,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "spi_healer",
+        "item_level": 84,
+        "rarity": "rare",
+        "material_tier": "endgame",
+        "identity": "mender",
+        "flavor": "It's no good to you at all. That's how you know that you've done it right.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Pearl for Somebody Else",
+          "slot": "neck",
+          "item_level": 84,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 26
+          },
+          "secondary_stats": {
+            "healing_power": 105,
+            "crit_chance_spell": 26
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 22749,
+          "flavor_text": "It's no good to you at all. That's how you know that you've done it right.",
+          "identity": "mender",
+          "icon_id": "gear_craft_faction_qui_pearl_drop"
+        }
+      },
+      "skill_range": [
+        335,
+        340,
+        345,
+        350
+      ],
+      "source": "vendor",
+      "faction": "the_quiet_camp",
+      "needs_zone": "Skarhavn"
+    },
+    "rep_wai_star_sapphire_ring": {
+      "name": "Ring of the Next in Line",
+      "inputs": {
+        "bar_stormveined": 4,
+        "gem_stormglass": 2
+      },
+      "skill_required": 335,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "str_physical",
+        "item_level": 85,
+        "rarity": "rare",
+        "material_tier": "endgame",
+        "identity": "tank_any",
+        "flavor": "It's very plain. You've got to have been standing there for a while to see it.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Ring of the Next in Line",
+          "slot": "ring",
+          "item_level": 85,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 71
+          },
+          "secondary_stats": {
+            "defense_rating": 48,
+            "dodge_rating": 33
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 23321,
+          "flavor_text": "It's very plain. You've got to have been standing there for a while to see it.",
+          "identity": "tank_any",
+          "icon_id": "gear_craft_faction_wai_star_sapphire_ring"
+        }
+      },
+      "skill_range": [
+        335,
+        340,
+        345,
+        350
+      ],
+      "source": "vendor",
+      "faction": "the_waiting",
+      "needs_zone": "Skarhavn"
     }
   }
 }

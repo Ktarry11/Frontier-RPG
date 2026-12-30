@@ -128,7 +128,7 @@ ELSEWHERE = {
     "hja_rib": ("hjarteslag", TW.NPCS["rib"], ("Durgan Scutestone", "dwarf", "male", None, "right", "I'm a geologist. I came up here tae date the rock. (He's sitting on the ground, with a wee hammer in his lap, and he isn't using it.) I took a core. I took it doon tae the tent, and I put it under the glass, and it had a *pulse* in it. I've no' written that up yet.")),
 }
 FACTIONS = {}
-DEFAULT_FACTION = "orgrimmar"
+DEFAULT_FACTION = "the_quiet_camp"
 CACHES = {LAND: (5, 60)}
 FOUND = {
     "glade": ["There's a dip in the ground here, out of the wind, and it's just the shape of somebody lying down. It's warm. The grass has been stroked all the one way.", "It's a small heap of white stones. Somebody's written on every one of them, very neatly. They all say, 'Sorry.'", "The reef's grown up in a ring, and it's all lit, blue and green, and there's nothing in the middle but one old boot, a giant's, with flowers in it."],

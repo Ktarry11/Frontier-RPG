@@ -33,6 +33,8 @@ def findings():
         bad.append(f"only {len(d.get('creatures', {}))} creatures and {len(d.get('caches', {}))} caches hold a pattern")
     real = {(k, h[1]) for h in holders() for k in [h[0]]}
     keys = {key for _k, key in real}
+    # Thunvald's hunts stand out in the open and every one of them carries a pattern (tools/build_thunvald_crafting.py)
+    keys |= {n for i, f in json.loads((ROOT / "data/quests/quest_fights.json").read_text(encoding="utf-8"))["fights"].items() if i.startswith("thf_") for n in (f.get("waves") or [[]])[0]}
     for who, rid in list(d["creatures"].items()) + list(d["caches"].items()):
         if who not in keys:
             bad.append(f"{who} holds a pattern but isn't a holder (gone, hidden, or left alone)")

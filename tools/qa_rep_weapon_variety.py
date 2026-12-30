@@ -26,7 +26,8 @@ def findings():
     by_mix = collections.defaultdict(set)
     by_roll = collections.defaultdict(set)
     per_faction = collections.defaultdict(list)
-    strong = []
+    strong, strong_sky = [], []          # Thunvald's eleven are counted by themselves: half of the shelves up there at most
+    facs = json.loads((ROOT / "data/factions/factions.json").read_text(encoding="utf-8"))["factions"]
     for k, v in weapons:
         mix = (v["weapon_type"], v.get("identity"))
         by_mix[mix].add(v["faction"])
@@ -35,13 +36,15 @@ def findings():
         by_roll[roll].add(v["faction"])
         per_faction[v["faction"]].append(v.get("identity"))
         if v["weapon_type"] in TWO_HANDED and v.get("identity") in STRENGTH:
-            strong.append(k)
+            (strong_sky if facs.get(v["faction"], {}).get("needs_zone") else strong).append(k)
     for mix, fs in sorted(by_mix.items(), key=str):
-        if len(fs) > 2:
+        if len(fs) > (4 if mix[1] == "shield_tank" else 2):         # (build_crafted_gear.weapon_identity gives every fighting shield the one mix)
             bad.append(f"{mix[0]} with {mix[1]} stats is sold by {len(fs)} factions: {sorted(fs)}")
     for roll, fs in by_roll.items():
         if len(fs) > 1:
             bad.append(f"the same {roll[0]} roll at item level {roll[1]} is sold by {sorted(fs)}")
+    if len(strong_sky) > 5:
+        bad.append(f"{len(strong_sky)} strength two-handers on Thunvald's shelves: {sorted(strong_sky)}")
     if len(strong) > 6:
         bad.append(f"{len(strong)} strength two-handers on rep shelves: {sorted(strong)}")
     for f, ids in per_faction.items():

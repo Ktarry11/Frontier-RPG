@@ -130,7 +130,7 @@ ELSEWHERE = {
     "snv_stook": ("sunnavang", TW.NPCS["stook"], ("Tahu Stubblefoot", "tauren", "male", 9, "right", "I was the tallest man on that zeppelin. I'd been the tallest man in every room that I've ever stood in. I've been here for a week, and I've been picked up twice, and one of them called me 'little fella.' I'll tell you something, though. It's a great rest.")),
 }
 FACTIONS = {}
-DEFAULT_FACTION = "orgrimmar"
+DEFAULT_FACTION = "barley_bench"
 CACHES = {LAND: (5, 60)}
 FOUND = {
     "glade": ["The barley closes up behind you, and there's a place where something's been lying down. It's still warm. It was about as big as a house.", "Somebody's cut a door in the bottom of a stalk, and hung a curtain over it. There's a chair in there, and a book.", "It's a bird's nest that's come down, and it's as big as a market square, and the grass has grown up through it."],

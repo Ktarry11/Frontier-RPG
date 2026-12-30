@@ -8,6 +8,16 @@ seems broken again, the guard named beside it is the first place to look.
 Secrets stay counts and names only here too.
 
 
+## 30 Dec 2026 (Thunvald's factions, a lot more crafting, mana, and high keys)
+
+- **Eleven factions for Thunvald** (`docs/thunvald_factions.md`): 110 pieces of gear, 44 patterns, 88 scrolls, eleven mounts, tabards and titles. Shut with the rest.
+- **Every quest in Thunvald was paying Orgrimmar or the Forsaken** (642 of them). They pay the people who asked (`tools/build_thunvald_factions.py`, `tools/qa_factions.py`).
+- **"Tabard of Small Table"**: a faction with "The" in its name keeps it on its tabard now, all 27 of them.
+- **Thunvald's crafting is 339 recipes** in eleven trades, up from 150 (`docs/thunvald_crafting.md`, `tools/qa_thunvald_crafting.py`).
+- **The mechanics on high Mythic keys hardly hurt.** They grow with the key, and all ten keys are fitted again (`docs/mythic_keys.md`, `tools/qa_mythic_keys.py`).
+- **Healers stopped being able to run out of mana** somewhere in T1. Intellect and Spirit still give all of their power and crit, but past a point they give less mana (`entities/mana_curve.py`, `tools/qa_mana_curve.py`). No spell costs more than it did.
+- **The T2 sets, weapons and armor have their own icons**, off Kyle's thirteen sheets (`tools/t2_loot_icons.py`, and `--check`).
+
 ## 29 Dec 2026 (the rest of T2, and it's all shut with Thunvald)
 
 - **The Three Nights** (8 bosses), **Longfall** (4), **the Eighteen Thrones** (13) and **the Nine of Thunvald**: `docs/three_nights_raid.md`, `docs/longfall_raid.md`, `docs/eighteen_thrones_raid.md`, `docs/t2_hunts.md`. With Himmelhval that's the 42 bosses that Kyle agreed. Checked by `tools/qa_raid.py`, `qa_raid_tiers.py`, `qa_raid_loot.py` and `qa_t2_hunts.py`.

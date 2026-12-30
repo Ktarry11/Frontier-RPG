@@ -34580,6 +34580,544 @@
       "source": "trainer",
       "sea": true,
       "needs_zone": "Skarhavn"
+    },
+    "rep_sea_deckhand_boots": {
+      "name": "Deckhand's Iron Boots",
+      "inputs": {
+        "bar_stormveined": 11,
+        "gem_stormglass": 1
+      },
+      "skill_required": 335,
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "stat_template": "str_physical",
+        "item_level": 76,
+        "rarity": "rare",
+        "material_tier": "endgame",
+        "identity": "strength_hit",
+        "flavor": "They're heavy on purpose. You'd understand, if you'd ever been on that deck.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Deckhand's Iron Boots",
+          "slot": "feet",
+          "item_level": 76,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 23
+          },
+          "secondary_stats": {
+            "attack_power": 59,
+            "hit_rating": 23
+          },
+          "armor_value": 831,
+          "required_level": 60,
+          "sell_price": 19973,
+          "flavor_text": "They're heavy on purpose. You'd understand, if you'd ever been on that deck.",
+          "identity": "strength_hit",
+          "icon_id": "gear_craft_faction_sea_deckhand_boots"
+        }
+      },
+      "skill_range": [
+        335,
+        340,
+        345,
+        350
+      ],
+      "source": "vendor",
+      "faction": "seaward_bench",
+      "needs_zone": "Skarhavn"
+    },
+    "rep_bar_cog_shoulders": {
+      "name": "Pit-Wheel Spaulders",
+      "inputs": {
+        "bar_stormveined": 12,
+        "gem_stormglass": 1
+      },
+      "skill_required": 335,
+      "output": {
+        "kind": "armor",
+        "slot": "shoulder",
+        "stat_template": "str_int_hybrid",
+        "item_level": 76,
+        "rarity": "rare",
+        "material_tier": "endgame",
+        "identity": "crusader_crit",
+        "flavor": "They go round, if you oil them. You're not supposed to oil them.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Pit-Wheel Spaulders",
+          "slot": "shoulder",
+          "item_level": 76,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 30,
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "attack_power": 71,
+            "crit_chance_physical": 20
+          },
+          "armor_value": 1015,
+          "required_level": 60,
+          "sell_price": 24582,
+          "flavor_text": "They go round, if you oil them. You're not supposed to oil them.",
+          "identity": "crusader_crit",
+          "icon_id": "gear_craft_faction_bar_cog_shoulders"
+        }
+      },
+      "skill_range": [
+        335,
+        340,
+        345,
+        350
+      ],
+      "source": "vendor",
+      "faction": "barley_bench",
+      "needs_zone": "Skarhavn"
+    },
+    "rep_eld_chalk_man_mail": {
+      "name": "Chalk Man's Breastplate",
+      "inputs": {
+        "bar_stormveined": 20,
+        "gem_stormglass": 2
+      },
+      "skill_required": 345,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "str_physical",
+        "item_level": 80,
+        "rarity": "epic",
+        "material_tier": "endgame",
+        "identity": "tank",
+        "flavor": "Draw round yourself on the hill, and lie very still while somebody fills it in.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Chalk Man's Breastplate",
+          "slot": "chest",
+          "item_level": 80,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 113,
+            "strength": 45
+          },
+          "secondary_stats": {
+            "defense_rating": 90
+          },
+          "armor_value": 1961,
+          "required_level": 60,
+          "sell_price": 59318,
+          "flavor_text": "Draw round yourself on the hill, and lie very still while somebody fills it in.",
+          "identity": "tank",
+          "icon_id": "gear_epic_faction_eld_chalk_man_mail"
+        }
+      },
+      "skill_range": [
+        345,
+        350,
+        355,
+        360
+      ],
+      "source": "vendor",
+      "faction": "elder_bench",
+      "needs_zone": "Skarhavn"
+    },
+    "rep_sml_button_shield": {
+      "name": "Coat-Button Bulwark",
+      "inputs": {
+        "bar_stormveined": 16,
+        "gem_stormglass": 2
+      },
+      "skill_required": 345,
+      "output": {
+        "kind": "weapon",
+        "slot": "off_hand",
+        "stat_template": "str_physical",
+        "item_level": 81,
+        "rarity": "epic",
+        "material_tier": "endgame",
+        "identity": "shield_tank",
+        "flavor": "There are four holes in it. You can see through them, and so can everybody else, so keep moving.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "shield",
+        "item": {
+          "name": "Coat-Button Bulwark",
+          "slot": "off_hand",
+          "item_level": 81,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 55,
+            "strength": 20
+          },
+          "secondary_stats": {
+            "block_value": 50
+          },
+          "armor_value": 2692,
+          "required_level": 60,
+          "sell_price": 48709,
+          "flavor_text": "There are four holes in it. You can see through them, and so can everybody else, so keep moving.",
+          "identity": "shield_tank",
+          "icon_id": "gear_epic_faction_sml_button_shield",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 314
+        }
+      },
+      "skill_range": [
+        345,
+        350,
+        355,
+        360
+      ],
+      "source": "vendor",
+      "faction": "small_table",
+      "needs_zone": "Skarhavn"
+    },
+    "rep_hzl_plinth_greaves": {
+      "name": "Plinth Greaves",
+      "inputs": {
+        "bar_stormveined": 20,
+        "gem_stormglass": 2
+      },
+      "skill_required": 345,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "str_physical",
+        "item_level": 83,
+        "rarity": "epic",
+        "material_tier": "endgame",
+        "identity": "bulwark",
+        "flavor": "You carve the feet first. It's so that they'll know where they stand.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Plinth Greaves",
+          "slot": "legs",
+          "item_level": 83,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 66
+          },
+          "secondary_stats": {
+            "block_value": 88,
+            "defense_rating": 49
+          },
+          "armor_value": 2336,
+          "required_level": 60,
+          "sell_price": 64086,
+          "flavor_text": "You carve the feet first. It's so that they'll know where they stand.",
+          "identity": "bulwark",
+          "icon_id": "gear_epic_faction_hzl_plinth_greaves"
+        }
+      },
+      "skill_range": [
+        345,
+        350,
+        355,
+        360
+      ],
+      "source": "vendor",
+      "faction": "hazel_ring",
+      "needs_zone": "Skarhavn"
+    },
+    "rep_stk_smiths_mask": {
+      "name": "Pour-Master's Mask",
+      "inputs": {
+        "bar_stormveined": 17,
+        "gem_stormglass": 2
+      },
+      "skill_required": 345,
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "stat_template": "str_physical",
+        "item_level": 83,
+        "rarity": "epic",
+        "material_tier": "endgame",
+        "identity": "warblade",
+        "flavor": "There's a bit of black glass in it. You can look straight at the sun, and it'll look away first.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Pour-Master's Mask",
+          "slot": "head",
+          "item_level": 83,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 44
+          },
+          "secondary_stats": {
+            "attack_power": 141,
+            "crit_chance_physical": 35,
+            "hit_rating": 26
+          },
+          "armor_value": 1976,
+          "required_level": 60,
+          "sell_price": 51269,
+          "flavor_text": "There's a bit of black glass in it. You can look straight at the sun, and it'll look away first.",
+          "identity": "warblade",
+          "icon_id": "gear_epic_faction_stk_smiths_mask"
+        }
+      },
+      "skill_range": [
+        345,
+        350,
+        355,
+        360
+      ],
+      "source": "vendor",
+      "faction": "the_struck",
+      "needs_zone": "Skarhavn"
+    },
+    "rep_cat_bog_iron_belt": {
+      "name": "Bog-Iron Girdle",
+      "inputs": {
+        "bar_stormveined": 10,
+        "gem_stormglass": 1
+      },
+      "skill_required": 335,
+      "output": {
+        "kind": "armor",
+        "slot": "waist",
+        "stat_template": "spi_healer",
+        "item_level": 79,
+        "rarity": "rare",
+        "material_tier": "endgame",
+        "identity": "plate_healer",
+        "flavor": "You don't dig it, it grows back. Say thank you to the bed when you've done.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Bog-Iron Girdle",
+          "slot": "waist",
+          "item_level": 79,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 25
+          },
+          "secondary_stats": {
+            "healing_power": 93,
+            "mp5": 5
+          },
+          "armor_value": 989,
+          "required_level": 60,
+          "sell_price": 18332,
+          "flavor_text": "You don't dig it, it grows back. Say thank you to the bed when you've done.",
+          "identity": "plate_healer",
+          "icon_id": "gear_craft_faction_cat_bog_iron_belt"
+        }
+      },
+      "skill_range": [
+        335,
+        340,
+        345,
+        350
+      ],
+      "source": "vendor",
+      "faction": "the_catchers",
+      "needs_zone": "Skarhavn"
+    },
+    "rep_rop_avalanche_shield": {
+      "name": "Avalanche, Held Up",
+      "inputs": {
+        "bar_stormveined": 16,
+        "gem_stormglass": 2
+      },
+      "skill_required": 345,
+      "output": {
+        "kind": "weapon",
+        "slot": "off_hand",
+        "stat_template": "str_physical",
+        "item_level": 84,
+        "rarity": "epic",
+        "material_tier": "endgame",
+        "identity": "shield_tank",
+        "flavor": "Pack it down hard, and don't shout until it's set.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "shield",
+        "item": {
+          "name": "Avalanche, Held Up",
+          "slot": "off_hand",
+          "item_level": 84,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 65,
+            "strength": 23
+          },
+          "secondary_stats": {
+            "block_value": 59
+          },
+          "armor_value": 3206,
+          "required_level": 60,
+          "sell_price": 52575,
+          "flavor_text": "Pack it down hard, and don't shout until it's set.",
+          "identity": "shield_tank",
+          "icon_id": "gear_epic_faction_rop_avalanche_shield",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 374
+        }
+      },
+      "skill_range": [
+        345,
+        350,
+        355,
+        360
+      ],
+      "source": "vendor",
+      "faction": "the_one_rope",
+      "needs_zone": "Skarhavn"
+    },
+    "rep_lmp_crane_hook": {
+      "name": "Crane-Hook Warblade",
+      "inputs": {
+        "bar_stormveined": 16,
+        "gem_stormglass": 1
+      },
+      "skill_required": 335,
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "stat_template": "str_physical",
+        "item_level": 84,
+        "rarity": "rare",
+        "material_tier": "endgame",
+        "identity": "strength_haste",
+        "flavor": "It's lifted heavier things than whatever you've got in mind.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "axe_1h",
+        "item": {
+          "name": "Crane-Hook Warblade",
+          "slot": "main_hand",
+          "item_level": 84,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "axe_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 56
+          },
+          "secondary_stats": {
+            "attack_power": 148,
+            "haste": 47
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 36019,
+          "flavor_text": "It's lifted heavier things than whatever you've got in mind.",
+          "identity": "strength_haste",
+          "icon_id": "gear_craft_faction_lmp_crane_hook",
+          "weapon_damage_min": 395,
+          "weapon_damage_max": 534,
+          "attack_speed": 2.6,
+          "block_value": 0
+        }
+      },
+      "skill_range": [
+        335,
+        340,
+        345,
+        350
+      ],
+      "source": "vendor",
+      "faction": "the_lamplighters",
+      "needs_zone": "Skarhavn"
+    },
+    "rep_wai_black_glass_blade": {
+      "name": "Black-Glass Greatsword",
+      "inputs": {
+        "bar_stormveined": 20,
+        "gem_stormglass": 2
+      },
+      "skill_required": 345,
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "stat_template": "str_physical",
+        "item_level": 86,
+        "rarity": "epic",
+        "material_tier": "endgame",
+        "identity": "strength_crit",
+        "flavor": "You can see the stars in it, and they're the right way round, which means that you're in there too.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "sword_2h",
+        "item": {
+          "name": "Black-Glass Greatsword",
+          "slot": "main_hand",
+          "item_level": 86,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 283
+          },
+          "secondary_stats": {
+            "attack_power": 217,
+            "crit_chance_physical": 81
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 86309,
+          "flavor_text": "You can see the stars in it, and they're the right way round, which means that you're in there too.",
+          "identity": "strength_crit",
+          "icon_id": "gear_epic_faction_wai_black_glass_blade",
+          "weapon_damage_min": 774,
+          "weapon_damage_max": 1047,
+          "attack_speed": 3.2,
+          "block_value": 0
+        }
+      },
+      "skill_range": [
+        345,
+        350,
+        355,
+        360
+      ],
+      "source": "vendor",
+      "faction": "the_waiting",
+      "needs_zone": "Skarhavn"
     }
   }
 }

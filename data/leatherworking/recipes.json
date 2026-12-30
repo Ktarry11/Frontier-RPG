@@ -34553,6 +34553,529 @@
       "source": "trainer",
       "sea": true,
       "needs_zone": "Skarhavn"
+    },
+    "rep_sea_hook_mail": {
+      "name": "Hauberk of a Thousand Hooks",
+      "inputs": {
+        "leather_behemoth": 22,
+        "bar_stormveined": 4,
+        "gem_stormglass": 1
+      },
+      "skill_required": 345,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "agi_physical",
+        "item_level": 80,
+        "rarity": "epic",
+        "material_tier": "endgame",
+        "identity": "hunter_crit",
+        "flavor": "Every one of them has caught something. They're all facing outward now, which took a while.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Hauberk of a Thousand Hooks",
+          "slot": "chest",
+          "item_level": 80,
+          "rarity": "epic",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 49
+          },
+          "secondary_stats": {
+            "attack_power": 130,
+            "crit_chance_physical": 49
+          },
+          "armor_value": 1307,
+          "required_level": 60,
+          "sell_price": 59318,
+          "flavor_text": "Every one of them has caught something. They're all facing outward now, which took a while.",
+          "identity": "hunter_crit",
+          "icon_id": "gear_epic_faction_sea_hook_mail"
+        }
+      },
+      "skill_range": [
+        345,
+        350,
+        355,
+        360
+      ],
+      "source": "vendor",
+      "faction": "seaward_bench",
+      "needs_zone": "Skarhavn"
+    },
+    "rep_bar_harness_belt": {
+      "name": "Plow-Harness Belt",
+      "inputs": {
+        "leather_behemoth": 11,
+        "bar_stormveined": 2
+      },
+      "skill_required": 335,
+      "output": {
+        "kind": "armor",
+        "slot": "waist",
+        "stat_template": "agi_physical",
+        "item_level": 76,
+        "rarity": "rare",
+        "material_tier": "endgame",
+        "identity": "skirmisher",
+        "flavor": "It's off a very small ox. It goes round you three times.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Plow-Harness Belt",
+          "slot": "waist",
+          "item_level": 76,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 25,
+            "stamina": 12
+          },
+          "secondary_stats": {
+            "attack_power": 66,
+            "hit_rating": 12
+          },
+          "armor_value": 346,
+          "required_level": 60,
+          "sell_price": 16900,
+          "flavor_text": "It's off a very small ox. It goes round you three times.",
+          "identity": "skirmisher",
+          "icon_id": "gear_craft_faction_bar_harness_belt"
+        }
+      },
+      "skill_range": [
+        335,
+        340,
+        345,
+        350
+      ],
+      "source": "vendor",
+      "faction": "barley_bench",
+      "needs_zone": "Skarhavn"
+    },
+    "rep_eld_first_hound_hide": {
+      "name": "Hound-Collar Leggings",
+      "inputs": {
+        "leather_behemoth": 22,
+        "bar_stormveined": 4,
+        "gem_stormglass": 1
+      },
+      "skill_required": 345,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "agi_physical",
+        "item_level": 80,
+        "rarity": "epic",
+        "material_tier": "endgame",
+        "identity": "rogue_crit",
+        "flavor": "It takes forty collars. They were all handed in, and nobody'd lost any.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Hound-Collar Leggings",
+          "slot": "legs",
+          "item_level": 80,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 49
+          },
+          "secondary_stats": {
+            "attack_power": 130,
+            "crit_chance_physical": 49
+          },
+          "armor_value": 817,
+          "required_level": 60,
+          "sell_price": 59318,
+          "flavor_text": "It takes forty collars. They were all handed in, and nobody'd lost any.",
+          "identity": "rogue_crit",
+          "icon_id": "gear_epic_faction_eld_first_hound_hide"
+        }
+      },
+      "skill_range": [
+        345,
+        350,
+        355,
+        360
+      ],
+      "source": "vendor",
+      "faction": "elder_bench",
+      "needs_zone": "Skarhavn"
+    },
+    "rep_hzl_wrapped_grips": {
+      "name": "Three-Shield Grips",
+      "inputs": {
+        "leather_behemoth": 13,
+        "bar_stormveined": 2
+      },
+      "skill_required": 335,
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "stat_template": "agi_physical",
+        "item_level": 79,
+        "rarity": "rare",
+        "material_tier": "endgame",
+        "identity": "feral",
+        "flavor": "There's a strap for each of them, and the last one's hardly worn.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Three-Shield Grips",
+          "slot": "hands",
+          "item_level": 79,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 28,
+            "stamina": 23
+          },
+          "secondary_stats": {
+            "attack_power": 84
+          },
+          "armor_value": 412,
+          "required_level": 60,
+          "sell_price": 21665,
+          "flavor_text": "There's a strap for each of them, and the last one's hardly worn.",
+          "identity": "feral",
+          "icon_id": "gear_craft_faction_hzl_wrapped_grips"
+        }
+      },
+      "skill_range": [
+        335,
+        340,
+        345,
+        350
+      ],
+      "source": "vendor",
+      "faction": "hazel_ring",
+      "needs_zone": "Skarhavn"
+    },
+    "rep_stk_coal_goat_boots": {
+      "name": "Coal-Goat Boots",
+      "inputs": {
+        "leather_behemoth": 13,
+        "bar_stormveined": 2
+      },
+      "skill_required": 335,
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "stat_template": "agi_physical",
+        "item_level": 79,
+        "rarity": "rare",
+        "material_tier": "endgame",
+        "identity": "bear",
+        "flavor": "He walks about on it when it's still soft. He's never said what he thinks he's doing.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Coal-Goat Boots",
+          "slot": "feet",
+          "item_level": 79,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 51,
+            "agility": 34
+          },
+          "secondary_stats": {
+            "dodge_rating": 26
+          },
+          "armor_value": 412,
+          "required_level": 60,
+          "sell_price": 21665,
+          "flavor_text": "He walks about on it when it's still soft. He's never said what he thinks he's doing.",
+          "identity": "bear",
+          "icon_id": "gear_craft_faction_stk_coal_goat_boots"
+        }
+      },
+      "skill_range": [
+        335,
+        340,
+        345,
+        350
+      ],
+      "source": "vendor",
+      "faction": "the_struck",
+      "needs_zone": "Skarhavn"
+    },
+    "rep_cat_bat_wing_grips": {
+      "name": "Ceiling-Bat Hauberk",
+      "inputs": {
+        "leather_behemoth": 18,
+        "bar_stormveined": 3
+      },
+      "skill_required": 335,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "agi_physical",
+        "item_level": 79,
+        "rarity": "rare",
+        "material_tier": "endgame",
+        "identity": "marksman",
+        "flavor": "You'll have to cut it out upside down. He did.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Ceiling-Bat Hauberk",
+          "slot": "chest",
+          "item_level": 79,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 49
+          },
+          "secondary_stats": {
+            "attack_power": 132,
+            "haste": 41
+          },
+          "armor_value": 953,
+          "required_level": 60,
+          "sell_price": 33330,
+          "flavor_text": "You'll have to cut it out upside down. He did.",
+          "identity": "marksman",
+          "icon_id": "gear_craft_faction_cat_bat_wing_grips"
+        }
+      },
+      "skill_range": [
+        335,
+        340,
+        345,
+        350
+      ],
+      "source": "vendor",
+      "faction": "the_catchers",
+      "needs_zone": "Skarhavn"
+    },
+    "rep_rop_rope_belt": {
+      "name": "Forty Fathoms, Worn Round the Middle",
+      "inputs": {
+        "leather_behemoth": 11,
+        "bar_stormveined": 2
+      },
+      "skill_required": 335,
+      "output": {
+        "kind": "armor",
+        "slot": "waist",
+        "stat_template": "agi_physical",
+        "item_level": 82,
+        "rarity": "rare",
+        "material_tier": "endgame",
+        "identity": "assassin",
+        "flavor": "You'll need the one hand for it, and somebody else's.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Forty Fathoms, Worn Round the Middle",
+          "slot": "waist",
+          "item_level": 82,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 32
+          },
+          "secondary_stats": {
+            "attack_power": 84,
+            "hit_rating": 32
+          },
+          "armor_value": 491,
+          "required_level": 60,
+          "sell_price": 19824,
+          "flavor_text": "You'll need the one hand for it, and somebody else's.",
+          "identity": "assassin",
+          "icon_id": "gear_craft_faction_rop_rope_belt"
+        }
+      },
+      "skill_range": [
+        335,
+        340,
+        345,
+        350
+      ],
+      "source": "vendor",
+      "faction": "the_one_rope",
+      "needs_zone": "Skarhavn"
+    },
+    "rep_lmp_lamp_oil_leather": {
+      "name": "Lamp-Oiled Leggings",
+      "inputs": {
+        "leather_behemoth": 18,
+        "bar_stormveined": 3
+      },
+      "skill_required": 335,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "agi_physical",
+        "item_level": 84,
+        "rarity": "rare",
+        "material_tier": "endgame",
+        "identity": "assassin",
+        "flavor": "They'll shed anything. Water, tar, people.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Lamp-Oiled Leggings",
+          "slot": "legs",
+          "item_level": 84,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 51
+          },
+          "secondary_stats": {
+            "attack_power": 137,
+            "hit_rating": 51
+          },
+          "armor_value": 797,
+          "required_level": 60,
+          "sell_price": 37915,
+          "flavor_text": "They'll shed anything. Water, tar, people.",
+          "identity": "assassin",
+          "icon_id": "gear_craft_faction_lmp_lamp_oil_leather"
+        }
+      },
+      "skill_range": [
+        335,
+        340,
+        345,
+        350
+      ],
+      "source": "vendor",
+      "faction": "the_lamplighters",
+      "needs_zone": "Skarhavn"
+    },
+    "rep_qui_shepherds_boots": {
+      "name": "Boots Left Outside the Tent",
+      "inputs": {
+        "leather_behemoth": 13,
+        "bar_stormveined": 2
+      },
+      "skill_required": 335,
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "stat_template": "spi_healer",
+        "item_level": 84,
+        "rarity": "rare",
+        "material_tier": "endgame",
+        "identity": "tide_healer",
+        "flavor": "There are nineteen pair, in a row. Yours are the ones on the end.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Boots Left Outside the Tent",
+          "slot": "feet",
+          "item_level": 84,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 34
+          },
+          "secondary_stats": {
+            "healing_power": 125,
+            "mp5": 7
+          },
+          "armor_value": 883,
+          "required_level": 60,
+          "sell_price": 24644,
+          "flavor_text": "There are nineteen pair, in a row. Yours are the ones on the end.",
+          "identity": "tide_healer",
+          "icon_id": "gear_craft_faction_qui_shepherds_boots"
+        }
+      },
+      "skill_range": [
+        335,
+        340,
+        345,
+        350
+      ],
+      "source": "vendor",
+      "faction": "the_quiet_camp",
+      "needs_zone": "Skarhavn"
+    },
+    "rep_wai_queue_rope_belt": {
+      "name": "Velvet-Rope Belt",
+      "inputs": {
+        "leather_behemoth": 11,
+        "bar_stormveined": 2
+      },
+      "skill_required": 335,
+      "output": {
+        "kind": "armor",
+        "slot": "waist",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 85,
+        "rarity": "rare",
+        "material_tier": "endgame",
+        "identity": "wildheart",
+        "flavor": "It's got a brass hook at each end. You'd be surprised what people won't step over.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Velvet-Rope Belt",
+          "slot": "waist",
+          "item_level": 85,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 50,
+            "intellect": 42
+          },
+          "secondary_stats": {
+            "attack_power": 99
+          },
+          "armor_value": 936,
+          "required_level": 60,
+          "sell_price": 21378,
+          "flavor_text": "It's got a brass hook at each end. You'd be surprised what people won't step over.",
+          "identity": "wildheart",
+          "icon_id": "gear_craft_faction_wai_queue_rope_belt"
+        }
+      },
+      "skill_range": [
+        335,
+        340,
+        345,
+        350
+      ],
+      "source": "vendor",
+      "faction": "the_waiting",
+      "needs_zone": "Skarhavn"
     }
   }
 }

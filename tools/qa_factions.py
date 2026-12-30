@@ -58,6 +58,8 @@ def _exalted_at(fm, rows):
 #: higher rate. The Wakened have 11 quests at 250, which is 2,750 of the 3,000 Friendly needs; they get two or three
 #: more written with the quest fill (task list), and then come off this list.
 #: The Unjoined have six quests on purpose: the rest of the way is the hive's own two dungeons and their kills.
+#: Thunvald opens once, after the last raid, and its factions are all there together (30 Dec 2026)
+THUNVALD = {z for f in json.loads(Path("data/factions/factions.json").read_text(encoding="utf-8"))["factions"].values() if f.get("needs_zone") for z in f["quest_rep"]["zones"]}
 SHORT_OF_QUESTS = {"the_wakened", "the_unjoined"}
 
 
@@ -104,7 +106,7 @@ def main():
         # (mail_starters.json and quest_fights.json live here too and aren't quest lists)
         for q in (qd.get("quests") or [] if isinstance(qd, dict) else qd):
             all_zones.add(q["zone"])
-            if q.get("prestige"):                    # a quest you can't see on a first climb isn't part of the road to Exalted
+            if q.get("prestige") and not str(q["zone"]) in THUNVALD:                    # a quest you can't see on a first climb isn't part of the road to Exalted
                 continue
             fid, amt = fm.quest_reward(q)
             if fid:

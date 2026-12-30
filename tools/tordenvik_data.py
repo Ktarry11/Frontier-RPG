@@ -125,7 +125,7 @@ ELSEWHERE = {
     "trd_bath": ("tordenvik", TW.NPCS["bath"], ("Mother Thorbjorg", "kharad", "female", 24, "up", "Boots off, and in up to the ankle. It's what you do when you've been struck, dear, you come here and you let the rest of it out. Some of them cry, and some of them can't stop laughing. I had one who could tell me what I'd be having for dinner. It'll pass, dear. There's a biscuit.")),
 }
 FACTIONS = {}
-DEFAULT_FACTION = "orgrimmar"
+DEFAULT_FACTION = "the_struck"
 CACHES = {LAND: (5, 60)}
 FOUND = {
     "glade": ["The grass is all lying flat in here, in a ring, and it's all pointing out from the middle. It's warm. Something came down here and had a little rest.", "There's a glass thing in the grass, like a root, as long as your arm. It's got a bubble in it, and there's a bit of light in the bubble.", "Somebody's hung up a row of spoons on a string. They're pointing north, all of them, and so's your belt buckle."],

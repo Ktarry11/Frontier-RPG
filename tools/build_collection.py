@@ -548,6 +548,10 @@ EXALTED_TITLES = {
     "the_fold": "{name}, Counted In",
 }
 _FACTIONS = json.loads((ROOT / "data/factions/factions.json").read_text(encoding="utf-8"))["factions"]
+# Thunvald's (30 Dec 2026, tools/thunvald_factions_data.py)
+sys.path.insert(0, str(ROOT / "tools"))
+from thunvald_factions_data import ROWS as _TH  # noqa: E402
+EXALTED_TITLES.update({fid: R["title"] for fid, R in _TH.items() if fid in _FACTIONS})
 for _fid, _fmt in EXALTED_TITLES.items():
     _shown = _fmt.replace("{name}", "").lstrip(", ").strip()
     add(f"title_exalted_{_fid}", f"Title: {_shown}", "title", 750, "epic",
@@ -799,7 +803,7 @@ EXALTED_MOUNTS = (
     ("nine_banners", "nine_banners_steppe_horse", "Nine Banners Steppe Horse",
      "A short, tough dun horse under a red and gold wooden saddle, a blue silk scarf tied at the bridle."),
 )
-for fid, cid, name, blurb in EXALTED_MOUNTS:
+for fid, cid, name, blurb in (*EXALTED_MOUNTS, *((fid, *R["mount"][:3]) for fid, R in _TH.items() if fid in _FACTIONS)):
     add(cid, f"Reins of the {name}", "mount", 100, "epic", f"{blurb} Sold at Exalted with {_FACTIONS[fid]['name']}.",
         {"mount_id": cid, "mount_name": name, "tier": 1, "exalted_mount_of": fid},
         f"col_reins_{cid}" if (ROOT / f"assets/icons/collection/col_reins_{cid}.png").exists() else "qi_trophy_cord",

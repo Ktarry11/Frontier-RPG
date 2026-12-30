@@ -170,6 +170,9 @@ BANNERS["the_revantusk"] = "assets/buildings/fb_the_revantusk.png"
 BANNERS["the_long_table"] = "assets/buildings/fb_the_long_table.png"
 BANNERS["the_kept_flame"] = "assets/buildings/fb_the_kept_flame.png"
 BANNERS["the_fold"] = "assets/buildings/fb_the_fold.png"
+# Thunvald's eleven (30 Dec 2026, tools/build_thunvald_factions.py)
+for _fid in ("seaward_bench", "barley_bench", "elder_bench", "small_table", "hazel_ring", "the_struck", "the_catchers", "the_one_rope", "the_lamplighters", "the_quiet_camp", "the_waiting"):
+    BANNERS[_fid] = f"assets/buildings/fb_{_fid}.png"
 BANNER_HEIGHT = 3.2
 
 

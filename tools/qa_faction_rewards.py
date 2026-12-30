@@ -97,18 +97,19 @@ def main():
     import build_nine_banners as NB             # the Nine Banners (Dec 2026)
     import build_unclaimed_shelf as UNC         # Desolace's Unclaimed (20 Dec 2026)
     import build_town_factions as TF            # the homebrew towns' own (25 Dec 2026)
+    from thunvald_factions_data import ROWS as THV   # Thunvald's eleven (30 Dec 2026)
     import build_unjoined_shelf as UNJ          # Silithus's Unjoined (22 Dec 2026)
     NEW = (EVL, TPB, NB)
     # shelves of a different shape, each held to its own check: the sea's two (tools/qa_sea_factions.py) and the
     # Unbroken Horn (tools/qa_unbroken_horn.py)
     OWN_CHECK = {"deepcallers", "oaren", "unbroken_horn", "the_long_hunt"}
-    QMS = {**B.QM, **PR.QM, TM.FID: TM.QM_ID, SC.FID: SC.QM, LQ.FID: LQ.QM, **MGF.QM, **FMS.QM, **HBT.QM, **AET.QM, **UNJ.QM, **UNC.QM, **{m.FID: m.QM for m in NEW}, **{f: r["qm"] for f, r in TF.ROWS.items()}}
+    QMS = {**B.QM, **PR.QM, TM.FID: TM.QM_ID, SC.FID: SC.QM, LQ.FID: LQ.QM, **MGF.QM, **FMS.QM, **HBT.QM, **AET.QM, **UNJ.QM, **UNC.QM, **{m.FID: m.QM for m in NEW}, **{f: r["qm"] for f, r in TF.ROWS.items()}, **{f: r["qm"] for f, r in THV.items()}}
     REVERED = {**B.REVERED, **PR.REVERED, TM.FID: TM.REVERED, SC.FID: SC.REVERED, LQ.FID: LQ.REVERED,
                **MGF.REVERED, **FMS.REVERED, **HBT.REVERED, **AET.REVERED, **UNJ.REVERED, **UNC.REVERED,
-                **{m.FID: m.REVERED for m in NEW}, **{f: r["revered"] for f, r in TF.ROWS.items()}}
+                **{m.FID: m.REVERED for m in NEW}, **{f: r["revered"] for f, r in TF.ROWS.items()}, **{f: r["blues"] for f, r in THV.items()}}
     EXALTED = {**B.EXALTED, **PR.EXALTED, TM.FID: TM.EXALTED, SC.FID: SC.EXALTED, LQ.FID: LQ.EXALTED,
                **MGF.EXALTED, **FMS.EXALTED, **HBT.EXALTED, **AET.EXALTED, **UNJ.EXALTED, **UNC.EXALTED,
-               **{m.FID: m.EXALTED for m in NEW}, **{f: r["exalted"] for f, r in TF.ROWS.items()}}
+               **{m.FID: m.EXALTED for m in NEW}, **{f: r["exalted"] for f, r in TF.ROWS.items()}, **{f: r["epics"] for f, r in THV.items()}}
     EXALTED_RECIPES = {**B.EXALTED_RECIPES, **PR.EXALTED_RECIPES, TM.FID: TM.EXALTED_RECIPES,
                        SC.FID: [r[:8] for r in SC.EXALTED_RECIPES], LQ.FID: [r[:8] for r in LQ.EXALTED_RECIPES],
                        **{f: [r[:8] for r in v] for f, v in MGF.EXALTED_RECIPES.items()},
@@ -118,7 +119,7 @@ def main():
                        **{f: [r[:8] for r in v] for f, v in UNC.EXALTED_RECIPES.items()},
                        **{f: [r[:8] for r in v] for f, v in UNJ.EXALTED_RECIPES.items()},
                        **{m.FID: [r[:8] for r in m.EXALTED_RECIPES] for m in NEW},
-                       **{f: [x[:8] for x in r["exalted_recipes"]] for f, r in TF.ROWS.items()}}
+                       **{f: [x[:8] for x in r["exalted_recipes"]] for f, r in TF.ROWS.items()}, **{f: r["recipes"] for f, r in THV.items()}}
     shelved = {fid for fid, f in fd.items() if not f.get("secret") and (f.get("rewards") or {}).get("vendor_stock")}
     check(shelved <= set(QMS) | OWN_CHECK, f"factions with a shelf this check doesn't know: {sorted(shelved - set(QMS) - OWN_CHECK)}")
     totals = {"blue": 0, "epic": 0, "recipes": 0}
@@ -137,7 +138,8 @@ def main():
             check(d is not None, f"{fid}: {uid} isn't in faction_rewards.json")
             if d is None:
                 continue
-            want = ("rare", 66) if uid in rev else ("epic", 68)
+            lv = THV[fid]["ilvl"] if fid in THV else (66, 68)          # (Thunvald's climb with its countries)
+            want = ("rare", lv[0]) if uid in rev else ("epic", lv[1])
             check((d["rarity"], d["item_level"]) == want, f"{d['name']}: {d['rarity']} ilvl {d['item_level']}, "
                                                            f"wanted {want}")
             check(d["required_level"] == 60, f"{d['name']}: worn at {d['required_level']}, not 60")
@@ -159,7 +161,7 @@ def main():
         for rid in pats["exalted"]:
             out = recipes[rid][1].get("output") or {}
             it = out.get("item") or {}
-            check(it.get("rarity") == "epic" and it.get("item_level") == 68 and it.get("required_level") == 60,
+            check(it.get("rarity") == "epic" and it.get("item_level") == (THV[fid]["ilvl"][1] if fid in THV else 68) and it.get("required_level") == 60,
                   f"{rid}: makes {it.get('rarity')} ilvl {it.get('item_level')} worn at {it.get('required_level')}")
         for tier, ids in pats.items():
             for rid in ids:
@@ -190,7 +192,7 @@ def main():
     # A DIRECTION, NOT A CAGE (Kyle, 15 Nov 2026: "DONT tunnel people... Don't pigeon hole!!!"): every faction
     # serves tanks, healers, casters and fighters, and single-school spell power is a rare exception
     import build_crafted_gear as C
-    ROLE = {"tank": "tank", "shield_tank": "tank", "bear": "tank", "tank_any": "tank", "bulwark": "tank", "bear_weapon": "tank", "tank_weapon": "tank", "healer": "healer", "high_healer": "healer",
+    ROLE = {"tank": "tank", "warden": "tank", "mender": "healer", "shield_tank": "tank", "bear": "tank", "tank_any": "tank", "bulwark": "tank", "bear_weapon": "tank", "tank_weapon": "tank", "healer": "healer", "high_healer": "healer",
             "tide_healer": "healer", "spirit_healer": "healer", "plate_healer": "healer"}
     SCHOOL = {"fire", "frost", "nature", "shadow", "arcane", "holy"}
     one_school = []

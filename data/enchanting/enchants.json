@@ -11413,6 +11413,2036 @@
         },
         "describe": "12% chance on each spell to bring up a full bucket: 140 mana. Can't happen again for 2 turns."
       }
+    },
+    "inscription_seaward_bench_tenth_oar": {
+      "name": "Inscription of the Tenth Oar",
+      "title": "Tenth Oar",
+      "group": "shoulder",
+      "family": "rep_seaward_bench_tenth_oar",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "attack_power": 10,
+        "strength": 5,
+        "haste": 4,
+        "stamina": 5
+      },
+      "hybrid": false,
+      "faction": "seaward_bench",
+      "quality": "rare",
+      "for": [
+        "str_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_seaward_bench_tenth_oar_greater": {
+      "name": "Greater Inscription of the Tenth Oar",
+      "title": "Tenth Oar",
+      "group": "shoulder",
+      "family": "rep_seaward_bench_tenth_oar",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "attack_power": 12,
+        "strength": 6,
+        "haste": 5,
+        "stamina": 6,
+        "crit_chance_physical": 5
+      },
+      "hybrid": false,
+      "faction": "seaward_bench",
+      "quality": "epic",
+      "for": [
+        "str_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_seaward_bench_tide_book": {
+      "name": "Inscription of the Tide Book",
+      "title": "Tide Book",
+      "group": "shoulder",
+      "family": "rep_seaward_bench_tide_book",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "frost_spell_power": 17,
+        "intellect": 5,
+        "hit_rating": 5
+      },
+      "hybrid": false,
+      "faction": "seaward_bench",
+      "quality": "rare",
+      "for": [
+        "caster",
+        "int_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_seaward_bench_tide_book_greater": {
+      "name": "Greater Inscription of the Tide Book",
+      "title": "Tide Book",
+      "group": "shoulder",
+      "family": "rep_seaward_bench_tide_book",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "frost_spell_power": 21,
+        "intellect": 6,
+        "hit_rating": 6,
+        "crit_chance_spell": 5
+      },
+      "hybrid": false,
+      "faction": "seaward_bench",
+      "quality": "epic",
+      "for": [
+        "caster",
+        "int_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_seaward_bench_upturned_keel": {
+      "name": "Runic Legwrap of the Upturned Keel",
+      "title": "Upturned Keel",
+      "group": "legs",
+      "family": "rep_seaward_bench_upturned_keel",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "stamina": 12,
+        "strength": 6,
+        "block_value": 12
+      },
+      "hybrid": false,
+      "faction": "seaward_bench",
+      "quality": "rare",
+      "for": [
+        "str_tank"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_seaward_bench_upturned_keel_greater": {
+      "name": "Greater Runic Legwrap of the Upturned Keel",
+      "title": "Upturned Keel",
+      "group": "legs",
+      "family": "rep_seaward_bench_upturned_keel",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "stamina": 15,
+        "strength": 8,
+        "block_value": 15,
+        "parry_rating": 5
+      },
+      "hybrid": false,
+      "faction": "seaward_bench",
+      "quality": "epic",
+      "for": [
+        "str_tank"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_seaward_bench_moving_town": {
+      "name": "Runic Legwrap of the Moving Town",
+      "title": "Moving Town",
+      "group": "legs",
+      "family": "rep_seaward_bench_moving_town",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "agility": 12,
+        "haste": 5,
+        "crit_chance_physical": 6
+      },
+      "hybrid": false,
+      "faction": "seaward_bench",
+      "quality": "rare",
+      "for": [
+        "agi_melee",
+        "agi_ranged"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_seaward_bench_moving_town_greater": {
+      "name": "Greater Runic Legwrap of the Moving Town",
+      "title": "Moving Town",
+      "group": "legs",
+      "family": "rep_seaward_bench_moving_town",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "agility": 15,
+        "haste": 6,
+        "crit_chance_physical": 8,
+        "hit_rating": 7
+      },
+      "hybrid": false,
+      "faction": "seaward_bench",
+      "quality": "epic",
+      "for": [
+        "agi_melee",
+        "agi_ranged"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_barley_bench_last_sheaf": {
+      "name": "Inscription of the Last Sheaf",
+      "title": "Last Sheaf",
+      "group": "shoulder",
+      "family": "rep_barley_bench_last_sheaf",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "strength": 10,
+        "crit_chance_physical": 5,
+        "stamina": 5
+      },
+      "hybrid": false,
+      "faction": "barley_bench",
+      "quality": "rare",
+      "for": [
+        "str_melee",
+        "str_tank"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_barley_bench_last_sheaf_greater": {
+      "name": "Greater Inscription of the Last Sheaf",
+      "title": "Last Sheaf",
+      "group": "shoulder",
+      "family": "rep_barley_bench_last_sheaf",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "strength": 12,
+        "crit_chance_physical": 6,
+        "stamina": 6,
+        "haste": 4
+      },
+      "hybrid": false,
+      "faction": "barley_bench",
+      "quality": "epic",
+      "for": [
+        "str_melee",
+        "str_tank"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_barley_bench_warm_kitchen": {
+      "name": "Inscription of the Warm Kitchen",
+      "title": "Warm Kitchen",
+      "group": "shoulder",
+      "family": "rep_barley_bench_warm_kitchen",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 13,
+        "spirit": 6,
+        "intellect": 6
+      },
+      "hybrid": false,
+      "faction": "barley_bench",
+      "quality": "rare",
+      "for": [
+        "healer"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_barley_bench_warm_kitchen_greater": {
+      "name": "Greater Inscription of the Warm Kitchen",
+      "title": "Warm Kitchen",
+      "group": "shoulder",
+      "family": "rep_barley_bench_warm_kitchen",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 16,
+        "spirit": 8,
+        "intellect": 8,
+        "mp5": 2
+      },
+      "hybrid": false,
+      "faction": "barley_bench",
+      "quality": "epic",
+      "for": [
+        "healer"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_barley_bench_straight_furrow": {
+      "name": "Runic Legwrap of the Straight Furrow",
+      "title": "Straight Furrow",
+      "group": "legs",
+      "family": "rep_barley_bench_straight_furrow",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "spell_power": 12,
+        "hit_rating": 8,
+        "intellect": 8
+      },
+      "hybrid": false,
+      "faction": "barley_bench",
+      "quality": "rare",
+      "for": [
+        "caster",
+        "int_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_barley_bench_straight_furrow_greater": {
+      "name": "Greater Runic Legwrap of the Straight Furrow",
+      "title": "Straight Furrow",
+      "group": "legs",
+      "family": "rep_barley_bench_straight_furrow",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "spell_power": 15,
+        "hit_rating": 10,
+        "intellect": 10,
+        "crit_chance_spell": 7
+      },
+      "hybrid": false,
+      "faction": "barley_bench",
+      "quality": "epic",
+      "for": [
+        "caster",
+        "int_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_barley_bench_harness": {
+      "name": "Runic Legwrap of the Harness",
+      "title": "Harness",
+      "group": "legs",
+      "family": "rep_barley_bench_harness",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "agility": 6,
+        "stamina": 6,
+        "armor": 496
+      },
+      "hybrid": false,
+      "faction": "barley_bench",
+      "quality": "rare",
+      "for": [
+        "agi_tank"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_barley_bench_harness_greater": {
+      "name": "Greater Runic Legwrap of the Harness",
+      "title": "Harness",
+      "group": "legs",
+      "family": "rep_barley_bench_harness",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "agility": 8,
+        "stamina": 8,
+        "armor": 596,
+        "dodge_rating": 6
+      },
+      "hybrid": false,
+      "faction": "barley_bench",
+      "quality": "epic",
+      "for": [
+        "agi_tank"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_elder_bench_lit_window": {
+      "name": "Inscription of the Lit Window",
+      "title": "Lit Window",
+      "group": "shoulder",
+      "family": "rep_elder_bench_lit_window",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 13,
+        "intellect": 6,
+        "haste": 5
+      },
+      "hybrid": false,
+      "faction": "elder_bench",
+      "quality": "rare",
+      "for": [
+        "healer"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_elder_bench_lit_window_greater": {
+      "name": "Greater Inscription of the Lit Window",
+      "title": "Lit Window",
+      "group": "shoulder",
+      "family": "rep_elder_bench_lit_window",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 16,
+        "intellect": 8,
+        "haste": 6,
+        "crit_chance_spell": 5
+      },
+      "hybrid": false,
+      "faction": "elder_bench",
+      "quality": "epic",
+      "for": [
+        "healer"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_elder_bench_dogs_mounds": {
+      "name": "Inscription of the Dogs' Mounds",
+      "title": "Dogs' Mounds",
+      "group": "shoulder",
+      "family": "rep_elder_bench_dogs_mounds",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "agility": 10,
+        "crit_chance_physical": 5,
+        "stamina": 5
+      },
+      "hybrid": false,
+      "faction": "elder_bench",
+      "quality": "rare",
+      "for": [
+        "agi_melee",
+        "agi_ranged"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_elder_bench_dogs_mounds_greater": {
+      "name": "Greater Inscription of the Dogs' Mounds",
+      "title": "Dogs' Mounds",
+      "group": "shoulder",
+      "family": "rep_elder_bench_dogs_mounds",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "agility": 12,
+        "crit_chance_physical": 6,
+        "stamina": 6,
+        "haste": 4
+      },
+      "hybrid": false,
+      "faction": "elder_bench",
+      "quality": "epic",
+      "for": [
+        "agi_melee",
+        "agi_ranged"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_elder_bench_kerbstone": {
+      "name": "Runic Legwrap of the Kerbstone",
+      "title": "Kerbstone",
+      "group": "legs",
+      "family": "rep_elder_bench_kerbstone",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "armor": 496,
+        "stamina": 6,
+        "defense_rating": 8
+      },
+      "hybrid": false,
+      "faction": "elder_bench",
+      "quality": "rare",
+      "for": [
+        "str_tank"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_elder_bench_kerbstone_greater": {
+      "name": "Greater Runic Legwrap of the Kerbstone",
+      "title": "Kerbstone",
+      "group": "legs",
+      "family": "rep_elder_bench_kerbstone",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "armor": 596,
+        "stamina": 8,
+        "defense_rating": 10,
+        "block_value": 14
+      },
+      "hybrid": false,
+      "faction": "elder_bench",
+      "quality": "epic",
+      "for": [
+        "str_tank"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_elder_bench_black_ring": {
+      "name": "Runic Legwrap of the Black Ring",
+      "title": "Black Ring",
+      "group": "legs",
+      "family": "rep_elder_bench_black_ring",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "shadow_spell_power": 23,
+        "intellect": 6,
+        "haste": 5
+      },
+      "hybrid": false,
+      "faction": "elder_bench",
+      "quality": "rare",
+      "for": [
+        "caster",
+        "int_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_elder_bench_black_ring_greater": {
+      "name": "Greater Runic Legwrap of the Black Ring",
+      "title": "Black Ring",
+      "group": "legs",
+      "family": "rep_elder_bench_black_ring",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "shadow_spell_power": 28,
+        "intellect": 8,
+        "haste": 6,
+        "spirit": 7
+      },
+      "hybrid": false,
+      "faction": "elder_bench",
+      "quality": "epic",
+      "for": [
+        "caster",
+        "int_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_small_table_dropped_fork": {
+      "name": "Inscription of the Dropped Fork",
+      "title": "Dropped Fork",
+      "group": "shoulder",
+      "family": "rep_small_table_dropped_fork",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "agility": 5,
+        "crit_chance_physical": 10,
+        "hit_rating": 5
+      },
+      "hybrid": false,
+      "faction": "small_table",
+      "quality": "rare",
+      "for": [
+        "agi_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_small_table_dropped_fork_greater": {
+      "name": "Greater Inscription of the Dropped Fork",
+      "title": "Dropped Fork",
+      "group": "shoulder",
+      "family": "rep_small_table_dropped_fork",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "agility": 6,
+        "crit_chance_physical": 12,
+        "hit_rating": 6,
+        "attack_power": 11
+      },
+      "hybrid": false,
+      "faction": "small_table",
+      "quality": "epic",
+      "for": [
+        "agi_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_small_table_tureen": {
+      "name": "Inscription of the Tureen",
+      "title": "Tureen",
+      "group": "shoulder",
+      "family": "rep_small_table_tureen",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "stamina": 10,
+        "parry_rating": 4,
+        "intellect": 5
+      },
+      "hybrid": false,
+      "faction": "small_table",
+      "quality": "rare",
+      "for": [
+        "str_int_tank",
+        "str_tank"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_small_table_tureen_greater": {
+      "name": "Greater Inscription of the Tureen",
+      "title": "Tureen",
+      "group": "shoulder",
+      "family": "rep_small_table_tureen",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "stamina": 12,
+        "parry_rating": 5,
+        "intellect": 6,
+        "block_value": 11
+      },
+      "hybrid": false,
+      "faction": "small_table",
+      "quality": "epic",
+      "for": [
+        "str_int_tank",
+        "str_tank"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_small_table_hem": {
+      "name": "Runic Legwrap of the Hem",
+      "title": "Hem",
+      "group": "legs",
+      "family": "rep_small_table_hem",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "arcane_spell_power": 23,
+        "intellect": 6,
+        "crit_chance_spell": 6
+      },
+      "hybrid": false,
+      "faction": "small_table",
+      "quality": "rare",
+      "for": [
+        "caster"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_small_table_hem_greater": {
+      "name": "Greater Runic Legwrap of the Hem",
+      "title": "Hem",
+      "group": "legs",
+      "family": "rep_small_table_hem",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "arcane_spell_power": 27,
+        "intellect": 8,
+        "crit_chance_spell": 8,
+        "haste": 6
+      },
+      "hybrid": false,
+      "faction": "small_table",
+      "quality": "epic",
+      "for": [
+        "caster"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_small_table_splinter_drawn": {
+      "name": "Runic Legwrap of the Splinter Drawn",
+      "title": "Splinter Drawn",
+      "group": "legs",
+      "family": "rep_small_table_splinter_drawn",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 13,
+        "intellect": 6,
+        "mp5": 5
+      },
+      "hybrid": false,
+      "faction": "small_table",
+      "quality": "rare",
+      "for": [
+        "healer"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_small_table_splinter_drawn_greater": {
+      "name": "Greater Runic Legwrap of the Splinter Drawn",
+      "title": "Splinter Drawn",
+      "group": "legs",
+      "family": "rep_small_table_splinter_drawn",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 16,
+        "intellect": 8,
+        "mp5": 6,
+        "spirit": 7
+      },
+      "hybrid": false,
+      "faction": "small_table",
+      "quality": "epic",
+      "for": [
+        "healer"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_hazel_ring_first_shield": {
+      "name": "Inscription of the First Shield",
+      "title": "First Shield",
+      "group": "shoulder",
+      "family": "rep_hazel_ring_first_shield",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "strength": 10,
+        "hit_rating": 5,
+        "parry_rating": 4
+      },
+      "hybrid": false,
+      "faction": "hazel_ring",
+      "quality": "rare",
+      "for": [
+        "str_melee",
+        "str_tank"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_hazel_ring_first_shield_greater": {
+      "name": "Greater Inscription of the First Shield",
+      "title": "First Shield",
+      "group": "shoulder",
+      "family": "rep_hazel_ring_first_shield",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "strength": 12,
+        "hit_rating": 6,
+        "parry_rating": 5,
+        "attack_power": 13
+      },
+      "hybrid": false,
+      "faction": "hazel_ring",
+      "quality": "epic",
+      "for": [
+        "str_melee",
+        "str_tank"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_hazel_ring_steady_hand": {
+      "name": "Inscription of the Steady Hand",
+      "title": "Steady Hand",
+      "group": "shoulder",
+      "family": "rep_hazel_ring_steady_hand",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "spell_power": 15,
+        "crit_chance_spell": 10
+      },
+      "hybrid": false,
+      "faction": "hazel_ring",
+      "quality": "rare",
+      "for": [
+        "caster",
+        "int_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_hazel_ring_steady_hand_greater": {
+      "name": "Greater Inscription of the Steady Hand",
+      "title": "Steady Hand",
+      "group": "shoulder",
+      "family": "rep_hazel_ring_steady_hand",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "spell_power": 18,
+        "crit_chance_spell": 12,
+        "intellect": 7
+      },
+      "hybrid": false,
+      "faction": "hazel_ring",
+      "quality": "epic",
+      "for": [
+        "caster",
+        "int_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_hazel_ring_held_coat": {
+      "name": "Runic Legwrap of the Held Coat",
+      "title": "Held Coat",
+      "group": "legs",
+      "family": "rep_hazel_ring_held_coat",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "attack_power": 18,
+        "hit_rating": 9,
+        "crit_chance_physical": 9
+      },
+      "hybrid": false,
+      "faction": "hazel_ring",
+      "quality": "rare",
+      "for": [
+        "agi_melee",
+        "agi_ranged"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_hazel_ring_held_coat_greater": {
+      "name": "Greater Runic Legwrap of the Held Coat",
+      "title": "Held Coat",
+      "group": "legs",
+      "family": "rep_hazel_ring_held_coat",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "attack_power": 22,
+        "hit_rating": 11,
+        "crit_chance_physical": 11,
+        "agility": 7
+      },
+      "hybrid": false,
+      "faction": "hazel_ring",
+      "quality": "epic",
+      "for": [
+        "agi_melee",
+        "agi_ranged"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_hazel_ring_good_morning": {
+      "name": "Runic Legwrap of the Good Morning",
+      "title": "Good Morning",
+      "group": "legs",
+      "family": "rep_hazel_ring_good_morning",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 18,
+        "spirit": 9,
+        "crit_chance_spell": 9
+      },
+      "hybrid": false,
+      "faction": "hazel_ring",
+      "quality": "rare",
+      "for": [
+        "healer"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_hazel_ring_good_morning_greater": {
+      "name": "Greater Runic Legwrap of the Good Morning",
+      "title": "Good Morning",
+      "group": "legs",
+      "family": "rep_hazel_ring_good_morning",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 21,
+        "spirit": 11,
+        "crit_chance_spell": 11,
+        "mp5": 3
+      },
+      "hybrid": false,
+      "faction": "hazel_ring",
+      "quality": "epic",
+      "for": [
+        "healer"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_the_struck_ninth_time": {
+      "name": "Inscription of the Ninth Time",
+      "title": "Ninth Time",
+      "group": "shoulder",
+      "family": "rep_the_struck_ninth_time",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "nature_spell_power": 19,
+        "intellect": 5,
+        "haste": 4
+      },
+      "hybrid": false,
+      "faction": "the_struck",
+      "quality": "rare",
+      "for": [
+        "caster",
+        "int_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_the_struck_ninth_time_greater": {
+      "name": "Greater Inscription of the Ninth Time",
+      "title": "Ninth Time",
+      "group": "shoulder",
+      "family": "rep_the_struck_ninth_time",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "nature_spell_power": 23,
+        "intellect": 6,
+        "haste": 5,
+        "crit_chance_spell": 6
+      },
+      "hybrid": false,
+      "faction": "the_struck",
+      "quality": "epic",
+      "for": [
+        "caster",
+        "int_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_the_struck_long_rods": {
+      "name": "Inscription of the Long Rods",
+      "title": "Long Rods",
+      "group": "shoulder",
+      "family": "rep_the_struck_long_rods",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "strength": 5,
+        "haste": 8,
+        "attack_power": 10
+      },
+      "hybrid": false,
+      "faction": "the_struck",
+      "quality": "rare",
+      "for": [
+        "str_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_the_struck_long_rods_greater": {
+      "name": "Greater Inscription of the Long Rods",
+      "title": "Long Rods",
+      "group": "shoulder",
+      "family": "rep_the_struck_long_rods",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "strength": 6,
+        "haste": 10,
+        "attack_power": 12,
+        "crit_chance_physical": 7
+      },
+      "hybrid": false,
+      "faction": "the_struck",
+      "quality": "epic",
+      "for": [
+        "str_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_the_struck_third_shift": {
+      "name": "Runic Legwrap of the Third Shift",
+      "title": "Third Shift",
+      "group": "legs",
+      "family": "rep_the_struck_third_shift",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "stamina": 13,
+        "strength": 13
+      },
+      "hybrid": false,
+      "faction": "the_struck",
+      "quality": "rare",
+      "for": [
+        "str_tank",
+        "str_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_the_struck_third_shift_greater": {
+      "name": "Greater Runic Legwrap of the Third Shift",
+      "title": "Third Shift",
+      "group": "legs",
+      "family": "rep_the_struck_third_shift",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "stamina": 16,
+        "strength": 16,
+        "defense_rating": 10
+      },
+      "hybrid": false,
+      "faction": "the_struck",
+      "quality": "epic",
+      "for": [
+        "str_tank",
+        "str_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_the_struck_copper_back": {
+      "name": "Runic Legwrap of the Copper Back",
+      "title": "Copper Back",
+      "group": "legs",
+      "family": "rep_the_struck_copper_back",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "agility": 7,
+        "crit_chance_physical": 7,
+        "haste": 11
+      },
+      "hybrid": false,
+      "faction": "the_struck",
+      "quality": "rare",
+      "for": [
+        "agi_ranged",
+        "agi_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_the_struck_copper_back_greater": {
+      "name": "Greater Runic Legwrap of the Copper Back",
+      "title": "Copper Back",
+      "group": "legs",
+      "family": "rep_the_struck_copper_back",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "agility": 9,
+        "crit_chance_physical": 9,
+        "haste": 12,
+        "attack_power": 14
+      },
+      "hybrid": false,
+      "faction": "the_struck",
+      "quality": "epic",
+      "for": [
+        "agi_ranged",
+        "agi_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_the_catchers_both_hands": {
+      "name": "Inscription of the Both Hands",
+      "title": "Both Hands",
+      "group": "shoulder",
+      "family": "rep_the_catchers_both_hands",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 14,
+        "mp5": 3,
+        "stamina": 7
+      },
+      "hybrid": false,
+      "faction": "the_catchers",
+      "quality": "rare",
+      "for": [
+        "healer"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_the_catchers_both_hands_greater": {
+      "name": "Greater Inscription of the Both Hands",
+      "title": "Both Hands",
+      "group": "shoulder",
+      "family": "rep_the_catchers_both_hands",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 15,
+        "mp5": 4,
+        "stamina": 8,
+        "haste": 5
+      },
+      "hybrid": false,
+      "faction": "the_catchers",
+      "quality": "epic",
+      "for": [
+        "healer"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_the_catchers_wet_night": {
+      "name": "Inscription of the Wet Night",
+      "title": "Wet Night",
+      "group": "shoulder",
+      "family": "rep_the_catchers_wet_night",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "agility": 5,
+        "attack_power": 10,
+        "intellect": 5,
+        "haste": 4
+      },
+      "hybrid": true,
+      "faction": "the_catchers",
+      "quality": "rare",
+      "for": [
+        "agi_melee",
+        "agi_int_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_the_catchers_wet_night_greater": {
+      "name": "Greater Inscription of the Wet Night",
+      "title": "Wet Night",
+      "group": "shoulder",
+      "family": "rep_the_catchers_wet_night",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "agility": 6,
+        "attack_power": 12,
+        "intellect": 6,
+        "haste": 5,
+        "crit_chance_physical": 7
+      },
+      "hybrid": true,
+      "faction": "the_catchers",
+      "quality": "epic",
+      "for": [
+        "agi_melee",
+        "agi_int_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_the_catchers_net": {
+      "name": "Runic Legwrap of the Net",
+      "title": "Net",
+      "group": "legs",
+      "family": "rep_the_catchers_net",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "stamina": 13,
+        "dodge_rating": 6,
+        "defense_rating": 9
+      },
+      "hybrid": false,
+      "faction": "the_catchers",
+      "quality": "rare",
+      "for": [
+        "agi_tank",
+        "str_tank"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_the_catchers_net_greater": {
+      "name": "Greater Runic Legwrap of the Net",
+      "title": "Net",
+      "group": "legs",
+      "family": "rep_the_catchers_net",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "stamina": 15,
+        "dodge_rating": 8,
+        "defense_rating": 11,
+        "armor": 286
+      },
+      "hybrid": false,
+      "faction": "the_catchers",
+      "quality": "epic",
+      "for": [
+        "agi_tank",
+        "str_tank"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_the_catchers_wrong_pool": {
+      "name": "Runic Legwrap of the Wrong Pool",
+      "title": "Wrong Pool",
+      "group": "legs",
+      "family": "rep_the_catchers_wrong_pool",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "shadow_spell_power": 12,
+        "frost_spell_power": 12,
+        "intellect": 7,
+        "hit_rating": 7
+      },
+      "hybrid": false,
+      "faction": "the_catchers",
+      "quality": "rare",
+      "for": [
+        "caster"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_the_catchers_wrong_pool_greater": {
+      "name": "Greater Runic Legwrap of the Wrong Pool",
+      "title": "Wrong Pool",
+      "group": "legs",
+      "family": "rep_the_catchers_wrong_pool",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "shadow_spell_power": 15,
+        "frost_spell_power": 15,
+        "intellect": 8,
+        "hit_rating": 8,
+        "crit_chance_spell": 7
+      },
+      "hybrid": false,
+      "faction": "the_catchers",
+      "quality": "epic",
+      "for": [
+        "caster"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_the_one_rope_slack": {
+      "name": "Inscription of the Slack",
+      "title": "Slack",
+      "group": "shoulder",
+      "family": "rep_the_one_rope_slack",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "agility": 10,
+        "hit_rating": 10
+      },
+      "hybrid": false,
+      "faction": "the_one_rope",
+      "quality": "rare",
+      "for": [
+        "agi_melee",
+        "agi_ranged"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_the_one_rope_slack_greater": {
+      "name": "Greater Inscription of the Slack",
+      "title": "Slack",
+      "group": "shoulder",
+      "family": "rep_the_one_rope_slack",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "agility": 12,
+        "hit_rating": 12,
+        "crit_chance_physical": 7
+      },
+      "hybrid": false,
+      "faction": "the_one_rope",
+      "quality": "epic",
+      "for": [
+        "agi_melee",
+        "agi_ranged"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_the_one_rope_light_ahead": {
+      "name": "Inscription of the Light Ahead",
+      "title": "Light Ahead",
+      "group": "shoulder",
+      "family": "rep_the_one_rope_light_ahead",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "spell_power": 8,
+        "haste": 9,
+        "intellect": 5
+      },
+      "hybrid": false,
+      "faction": "the_one_rope",
+      "quality": "rare",
+      "for": [
+        "caster",
+        "int_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_the_one_rope_light_ahead_greater": {
+      "name": "Greater Inscription of the Light Ahead",
+      "title": "Light Ahead",
+      "group": "shoulder",
+      "family": "rep_the_one_rope_light_ahead",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "spell_power": 10,
+        "haste": 10,
+        "intellect": 6,
+        "hit_rating": 6
+      },
+      "hybrid": false,
+      "faction": "the_one_rope",
+      "quality": "epic",
+      "for": [
+        "caster",
+        "int_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_the_one_rope_last_sledge": {
+      "name": "Runic Legwrap of the Last Sledge",
+      "title": "Last Sledge",
+      "group": "legs",
+      "family": "rep_the_one_rope_last_sledge",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "stamina": 9,
+        "agility": 9,
+        "dodge_rating": 8
+      },
+      "hybrid": false,
+      "faction": "the_one_rope",
+      "quality": "rare",
+      "for": [
+        "agi_tank"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_the_one_rope_last_sledge_greater": {
+      "name": "Greater Runic Legwrap of the Last Sledge",
+      "title": "Last Sledge",
+      "group": "legs",
+      "family": "rep_the_one_rope_last_sledge",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "stamina": 11,
+        "agility": 11,
+        "dodge_rating": 10,
+        "armor": 301
+      },
+      "hybrid": false,
+      "faction": "the_one_rope",
+      "quality": "epic",
+      "for": [
+        "agi_tank"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_the_one_rope_never_let_go": {
+      "name": "Runic Legwrap of the Never Let Go",
+      "title": "Never Let Go",
+      "group": "legs",
+      "family": "rep_the_one_rope_never_let_go",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 14,
+        "haste": 11,
+        "intellect": 7
+      },
+      "hybrid": false,
+      "faction": "the_one_rope",
+      "quality": "rare",
+      "for": [
+        "healer"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_the_one_rope_never_let_go_greater": {
+      "name": "Greater Runic Legwrap of the Never Let Go",
+      "title": "Never Let Go",
+      "group": "legs",
+      "family": "rep_the_one_rope_never_let_go",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 17,
+        "haste": 13,
+        "intellect": 9,
+        "crit_chance_spell": 7
+      },
+      "hybrid": false,
+      "faction": "the_one_rope",
+      "quality": "epic",
+      "for": [
+        "healer"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_the_lamplighters_lamp_road": {
+      "name": "Inscription of the Lamp Road",
+      "title": "Lamp Road",
+      "group": "shoulder",
+      "family": "rep_the_lamplighters_lamp_road",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 17,
+        "haste": 4,
+        "crit_chance_spell": 4,
+        "intellect": 4
+      },
+      "hybrid": false,
+      "faction": "the_lamplighters",
+      "quality": "rare",
+      "for": [
+        "healer"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_the_lamplighters_lamp_road_greater": {
+      "name": "Greater Inscription of the Lamp Road",
+      "title": "Lamp Road",
+      "group": "shoulder",
+      "family": "rep_the_lamplighters_lamp_road",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 21,
+        "haste": 5,
+        "crit_chance_spell": 5,
+        "intellect": 5,
+        "mp5": 2
+      },
+      "hybrid": false,
+      "faction": "the_lamplighters",
+      "quality": "epic",
+      "for": [
+        "healer"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_the_lamplighters_ninth_throw": {
+      "name": "Inscription of the Ninth Throw",
+      "title": "Ninth Throw",
+      "group": "shoulder",
+      "family": "rep_the_lamplighters_ninth_throw",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "attack_power": 21,
+        "crit_chance_physical": 11
+      },
+      "hybrid": false,
+      "faction": "the_lamplighters",
+      "quality": "rare",
+      "for": [
+        "agi_ranged",
+        "agi_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_the_lamplighters_ninth_throw_greater": {
+      "name": "Greater Inscription of the Ninth Throw",
+      "title": "Ninth Throw",
+      "group": "shoulder",
+      "family": "rep_the_lamplighters_ninth_throw",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "attack_power": 26,
+        "crit_chance_physical": 13,
+        "hit_rating": 6
+      },
+      "hybrid": false,
+      "faction": "the_lamplighters",
+      "quality": "epic",
+      "for": [
+        "agi_ranged",
+        "agi_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_the_lamplighters_night_watch": {
+      "name": "Runic Legwrap of the Night Watch",
+      "title": "Night Watch",
+      "group": "legs",
+      "family": "rep_the_lamplighters_night_watch",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "stamina": 7,
+        "armor": 276,
+        "block_value": 28
+      },
+      "hybrid": false,
+      "faction": "the_lamplighters",
+      "quality": "rare",
+      "for": [
+        "str_tank",
+        "str_int_tank"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_the_lamplighters_night_watch_greater": {
+      "name": "Greater Runic Legwrap of the Night Watch",
+      "title": "Night Watch",
+      "group": "legs",
+      "family": "rep_the_lamplighters_night_watch",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "stamina": 9,
+        "armor": 332,
+        "block_value": 34,
+        "defense_rating": 10
+      },
+      "hybrid": false,
+      "faction": "the_lamplighters",
+      "quality": "epic",
+      "for": [
+        "str_tank",
+        "str_int_tank"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_the_lamplighters_red_sail": {
+      "name": "Runic Legwrap of the Red Sail",
+      "title": "Red Sail",
+      "group": "legs",
+      "family": "rep_the_lamplighters_red_sail",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "fire_spell_power": 25,
+        "intellect": 7,
+        "crit_chance_spell": 7
+      },
+      "hybrid": false,
+      "faction": "the_lamplighters",
+      "quality": "rare",
+      "for": [
+        "caster",
+        "int_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_the_lamplighters_red_sail_greater": {
+      "name": "Greater Runic Legwrap of the Red Sail",
+      "title": "Red Sail",
+      "group": "legs",
+      "family": "rep_the_lamplighters_red_sail",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "fire_spell_power": 30,
+        "intellect": 9,
+        "crit_chance_spell": 9,
+        "haste": 6
+      },
+      "hybrid": false,
+      "faction": "the_lamplighters",
+      "quality": "epic",
+      "for": [
+        "caster",
+        "int_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_the_quiet_camp_two_hour_watch": {
+      "name": "Inscription of the Two-Hour Watch",
+      "title": "Two-Hour Watch",
+      "group": "shoulder",
+      "family": "rep_the_quiet_camp_two_hour_watch",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 11,
+        "spirit": 11,
+        "intellect": 5
+      },
+      "hybrid": false,
+      "faction": "the_quiet_camp",
+      "quality": "rare",
+      "for": [
+        "healer"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_the_quiet_camp_two_hour_watch_greater": {
+      "name": "Greater Inscription of the Two-Hour Watch",
+      "title": "Two-Hour Watch",
+      "group": "shoulder",
+      "family": "rep_the_quiet_camp_two_hour_watch",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 14,
+        "spirit": 14,
+        "intellect": 6,
+        "mp5": 2
+      },
+      "hybrid": false,
+      "faction": "the_quiet_camp",
+      "quality": "epic",
+      "for": [
+        "healer"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_the_quiet_camp_doorway": {
+      "name": "Inscription of the Doorway",
+      "title": "Doorway",
+      "group": "shoulder",
+      "family": "rep_the_quiet_camp_doorway",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "stamina": 11,
+        "parry_rating": 8
+      },
+      "hybrid": false,
+      "faction": "the_quiet_camp",
+      "quality": "rare",
+      "for": [
+        "str_tank"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_the_quiet_camp_doorway_greater": {
+      "name": "Greater Inscription of the Doorway",
+      "title": "Doorway",
+      "group": "shoulder",
+      "family": "rep_the_quiet_camp_doorway",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "stamina": 14,
+        "parry_rating": 10,
+        "armor": 229
+      },
+      "hybrid": false,
+      "faction": "the_quiet_camp",
+      "quality": "epic",
+      "for": [
+        "str_tank"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_the_quiet_camp_same_dream": {
+      "name": "Runic Legwrap of the Same Dream",
+      "title": "Same Dream",
+      "group": "legs",
+      "family": "rep_the_quiet_camp_same_dream",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "spell_power": 21,
+        "spirit": 7,
+        "intellect": 7
+      },
+      "hybrid": false,
+      "faction": "the_quiet_camp",
+      "quality": "rare",
+      "for": [
+        "caster",
+        "int_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_the_quiet_camp_same_dream_greater": {
+      "name": "Greater Runic Legwrap of the Same Dream",
+      "title": "Same Dream",
+      "group": "legs",
+      "family": "rep_the_quiet_camp_same_dream",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "spell_power": 25,
+        "spirit": 9,
+        "intellect": 9,
+        "hit_rating": 7
+      },
+      "hybrid": false,
+      "faction": "the_quiet_camp",
+      "quality": "epic",
+      "for": [
+        "caster",
+        "int_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_the_quiet_camp_quiet_step": {
+      "name": "Runic Legwrap of the Quiet Step",
+      "title": "Quiet Step",
+      "group": "legs",
+      "family": "rep_the_quiet_camp_quiet_step",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "agility": 14,
+        "dodge_rating": 6,
+        "hit_rating": 7
+      },
+      "hybrid": false,
+      "faction": "the_quiet_camp",
+      "quality": "rare",
+      "for": [
+        "agi_melee",
+        "agi_tank"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_the_quiet_camp_quiet_step_greater": {
+      "name": "Greater Runic Legwrap of the Quiet Step",
+      "title": "Quiet Step",
+      "group": "legs",
+      "family": "rep_the_quiet_camp_quiet_step",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "agility": 17,
+        "dodge_rating": 8,
+        "hit_rating": 9,
+        "stamina": 7
+      },
+      "hybrid": false,
+      "faction": "the_quiet_camp",
+      "quality": "epic",
+      "for": [
+        "agi_melee",
+        "agi_tank"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_the_waiting_long_line": {
+      "name": "Inscription of the Long Line",
+      "title": "Long Line",
+      "group": "shoulder",
+      "family": "rep_the_waiting_long_line",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "strength": 11,
+        "haste": 5,
+        "hit_rating": 5
+      },
+      "hybrid": false,
+      "faction": "the_waiting",
+      "quality": "rare",
+      "for": [
+        "str_melee",
+        "str_tank"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_the_waiting_long_line_greater": {
+      "name": "Greater Inscription of the Long Line",
+      "title": "Long Line",
+      "group": "shoulder",
+      "family": "rep_the_waiting_long_line",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "strength": 13,
+        "haste": 6,
+        "hit_rating": 6,
+        "crit_chance_physical": 6
+      },
+      "hybrid": false,
+      "faction": "the_waiting",
+      "quality": "epic",
+      "for": [
+        "str_melee",
+        "str_tank"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_the_waiting_black_noon": {
+      "name": "Inscription of the Black Noon",
+      "title": "Black Noon",
+      "group": "shoulder",
+      "family": "rep_the_waiting_black_noon",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "spell_power": 16,
+        "haste": 5,
+        "crit_chance_spell": 5
+      },
+      "hybrid": false,
+      "faction": "the_waiting",
+      "quality": "rare",
+      "for": [
+        "caster",
+        "int_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "inscription_the_waiting_black_noon_greater": {
+      "name": "Greater Inscription of the Black Noon",
+      "title": "Black Noon",
+      "group": "shoulder",
+      "family": "rep_the_waiting_black_noon",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "spell_power": 20,
+        "haste": 6,
+        "crit_chance_spell": 6,
+        "intellect": 6
+      },
+      "hybrid": false,
+      "faction": "the_waiting",
+      "quality": "epic",
+      "for": [
+        "caster",
+        "int_melee"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_the_waiting_kept_place": {
+      "name": "Runic Legwrap of the Kept Place",
+      "title": "Kept Place",
+      "group": "legs",
+      "family": "rep_the_waiting_kept_place",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 28,
+        "crit_chance_spell": 7,
+        "intellect": 7
+      },
+      "hybrid": false,
+      "faction": "the_waiting",
+      "quality": "rare",
+      "for": [
+        "healer"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_the_waiting_kept_place_greater": {
+      "name": "Greater Runic Legwrap of the Kept Place",
+      "title": "Kept Place",
+      "group": "legs",
+      "family": "rep_the_waiting_kept_place",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 33,
+        "crit_chance_spell": 9,
+        "intellect": 9,
+        "spirit": 8
+      },
+      "hybrid": false,
+      "faction": "the_waiting",
+      "quality": "epic",
+      "for": [
+        "healer"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_the_waiting_quick_question": {
+      "name": "Runic Legwrap of the Quick Question",
+      "title": "Quick Question",
+      "group": "legs",
+      "family": "rep_the_waiting_quick_question",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "agility": 7,
+        "attack_power": 14,
+        "haste": 6,
+        "crit_chance_physical": 7
+      },
+      "hybrid": false,
+      "faction": "the_waiting",
+      "quality": "rare",
+      "for": [
+        "agi_melee",
+        "agi_ranged"
+      ],
+      "needs_zone": "Skarhavn"
+    },
+    "legwrap_the_waiting_quick_question_greater": {
+      "name": "Greater Runic Legwrap of the Quick Question",
+      "title": "Quick Question",
+      "group": "legs",
+      "family": "rep_the_waiting_quick_question",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "agility": 8,
+        "attack_power": 17,
+        "haste": 7,
+        "crit_chance_physical": 9,
+        "hit_rating": 8
+      },
+      "hybrid": false,
+      "faction": "the_waiting",
+      "quality": "epic",
+      "for": [
+        "agi_melee",
+        "agi_ranged"
+      ],
+      "needs_zone": "Skarhavn"
     }
   },
   "disenchant": [

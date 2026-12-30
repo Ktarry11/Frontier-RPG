@@ -124,7 +124,7 @@ ELSEWHERE = {
     "nor_fire": ("nordglim", TW.NPCS["fire"], ("Granny Vesla", "kharad", "female", 28, "right", "I keep the fire in. It's been going since before we started walking. One of us always stops behind with it, and there's one who runs ahead and lights the next, and that way it's only ever the one fire. I'm supposed to put this one out when the last of them's gone by. They've not gone *by*.")),
 }
 FACTIONS = {}
-DEFAULT_FACTION = "orgrimmar"
+DEFAULT_FACTION = "the_one_rope"
 CACHES = {LAND: (5, 60)}
 FOUND = {
     "glade": ["There's a ring of small boots, all pointing in, and a black patch in the middle where there was a fire. There's a biscuit left on a stone. It's rock hard. It's got a bite out of it, and the teeth are very small.", "Somebody's built a wall of snow here, as high as your chest, and they've lain down on the soft side of it. You can see the shape. There's another shape, right up next to it, and it's a dog.", "It's a tent, about up to your knee. It's been made for a doll, and it's got a little sledge outside."],

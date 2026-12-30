@@ -29,6 +29,7 @@ old Revered inscriptions stay in enchants.json (gear already wearing one keeps i
 """
 import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -284,6 +285,12 @@ DESIGNS = {
          P("on_damage_cast", 10, 4, "Lightspeak", {"spell_power": 70})),
     ]),
 }
+#: Thunvald's eleven (30 Dec 2026, tools/thunvald_factions_data.py), and how much more their scrolls are worth: they go on gear ten to twenty item levels up
+if str(ROOT / "tools") not in sys.path:
+    sys.path.insert(0, str(ROOT / "tools"))
+from thunvald_factions_data import ROWS as _TH  # noqa: E402
+DESIGNS.update({fid: R["scrolls"] for fid, R in _TH.items()})
+STEP_UP = {fid: 1.0 + (R["ilvl"][1] - 68) * 0.03 for fid, R in _TH.items()}
 WORDS = {fid: fid for fid in DESIGNS}
 
 
@@ -318,12 +325,12 @@ def mix(weights):
     return {k: w / tot for k, w in weights.items()}
 
 
-def stats_for(slot, weights, purple, quality, costs=None):
+def stats_for(slot, weights, purple, quality, costs=None, up=1.0):
     """Whole-number stats worth the slot's points. A purple is worth 1.5 times its blue, and every stat the blue has
     grows (at least a point, about 20%); what's left buys the purple's extra stat (Kyle: "purple
     will give more stats than blue and sometimes even an additional stat"), or the proc, or more of the same."""
     costs = costs or _costs()
-    pts = LEVEL * 0.36 * 1.3 * SHARES[slot]
+    pts = LEVEL * 0.36 * 1.3 * SHARES[slot] * up
     m = mix(weights)
     blue = {k: max(1, round(pts * sh / costs.get(k, 1.0))) for k, sh in m.items()}
     if quality != "epic":
@@ -410,10 +417,12 @@ def install():
             rec = {"name": scroll_name(slot, title, q), "title": title[4:] if title.startswith("the ") else title,
                    "group": slot, "family": f"rep_{fid}_{slug(title)}", "tier": 6 if q == "epic" else 5,
                    "rank": 2 if q == "epic" else 1, "level": LEVEL, "skill": 1,
-                   "stats": stats_for(slot, weights, purple, q, costs),
+                   "stats": stats_for(slot, weights, purple, q, costs, STEP_UP.get(fid, 1.0)),
                    "hybrid": len({"attack_power", "spell_power"} & set(weights)) == 2 or
                              ("intellect" in weights and ("strength" in weights or "agility" in weights)),
                    "faction": fid, "quality": q, "for": list(for_)}
+            if fid in _TH:
+                rec["needs_zone"] = "Skarhavn"
             if q == "epic" and isinstance(purple, tuple):
                 rec["proc"] = _proc(fid, title, purple)
             d["enchants"][sid] = rec

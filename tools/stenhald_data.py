@@ -127,7 +127,7 @@ ELSEWHERE = {
     "stn_yard": ("stenhald", TW.NPCS["yard"], ("Frode Sledge-Master", "kharad", "male", 35, "down", "Mind your backs! That's the salt come up from Vidmark way, it's two days late, and there's a sheep asleep on it. You want to get in out of the cold. It's straight on. You can't miss it, it's the only one that there is.")),
 }
 FACTIONS = {}
-DEFAULT_FACTION = "orgrimmar"
+DEFAULT_FACTION = "small_table"
 CACHES = {LAND: (5, 60)}
 FOUND = {
     "glade": ["There's a gap in the middle of the stack, and somebody's got a chair in there, and a lamp, and half of a pie. There's a sign on the chair, and it says 'STIG'S BREAK.'", "It's a snowman. He's sixty feet tall. He's got a real hat on."],

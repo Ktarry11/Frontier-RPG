@@ -125,7 +125,7 @@ ELSEWHERE = {
     "dyp_stitch": ("dypnatt", TW.NPCS["stitch"], ("Runolf Ties-the-Knots", "kharad", "male", 35, "left", "It's come undone. Look at it! It's not been cut, I'd understand it if it'd been cut. Somebody's sat here, and they've taken out four thousand of my knots. They've done it *properly*. They've not even left a kink. I'm not angry. I'd like to shake them by the hand, and then I'd like to throttle them.")),
 }
 FACTIONS = {}
-DEFAULT_FACTION = "orgrimmar"
+DEFAULT_FACTION = "the_catchers"
 CACHES = {LAND: (5, 60)}
 FOUND = {
     "glade": ["It's a hammock, slung in the crook of a root, and there's a book in it, face down, to keep the place. It's been rained on, from underneath.", "Somebody's hung up a row of little bells here, all different. If you breathe on them they go.", "It's a bird's nest, and it's the wrong way up. The eggs don't seem to mind."],

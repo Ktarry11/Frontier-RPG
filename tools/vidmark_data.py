@@ -130,7 +130,7 @@ ELSEWHERE = {
     "vdm_mother": ("vidmark", TW.NPCS["mother"], ("Hild Apron-String", "kharad", "female", 17, "left", "Are you hungry? You're hungry. She'd never forgive me. That's her, up there. She never fought anybody. There was a bad winter, and she had a big pot. They asked the masons for somebody with a sword, and all of the children stood in front of the quarry gate until they'd carved her instead.")),
 }
 FACTIONS = {}
-DEFAULT_FACTION = "the_forsaken"
+DEFAULT_FACTION = "seaward_bench"
 CACHES = {LAND: (5, 60)}
 FOUND = {
     "glade": ["The grass closes up behind you, and there's a ring that's been trodden flat. There are a great many hares sitting in it, and they all stop talking.", "It's the end of somebody's finger, and it's hollow, and it's been fitted out with a bed.", "There's a room under the turf, as cool as a dairy. Somebody from the Bright Side's been coming here to sleep, and they've swept it."],

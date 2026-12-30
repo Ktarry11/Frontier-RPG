@@ -4,8 +4,8 @@
     PYTHONPATH=. python3 tools/fit_raids.py --raid gallery_zero|sunless_call|underforge|leviathans [--only NAME] [--trash]
     PYTHONPATH=. python3 tools/fit_raids.py --report [--raid ...]      the table: careful and careless, at 69, 72 and 75
 
-Kyle, 23 Dec 2026: "scaled for peak T1 raiding. The players should have ilvl 69-75 gear", and his bar for any boss is 15 to
-20 actions a member. Two steps a boss, with the party of tools/sim_endgame.py in tools/raid_gear.py's gear, buffed, fed and
+Kyle, 23 Dec 2026: "scaled for peak T1 raiding. The players should have ilvl 69-75 gear", and his bar for any boss was 15 to
+20 actions a member, and on 30 Dec, "A raid boss should be about 20+ turns, no?". Two steps a boss, with the party of tools/sim_endgame.py in tools/raid_gear.py's gear, buffed, fed and
 enchanted, playing carefully (it interrupts, dispels, braces and kills what it's told to):
     1. health, until a careful party at 69 takes ACTIONS actions a member
     2. hits and kit together, until that party wins WIN[place] of its fights: most of them on a raid's first boss, about
@@ -28,7 +28,7 @@ os.chdir(ROOT)
 os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
 os.environ.setdefault("SDL_AUDIODRIVER", "dummy")
 OUT = ROOT / "data/raids/scale.json"
-ACTIONS = 17
+ACTIONS = 20
 #: where a boss stands in its raid (first ... last) -> the share of fights a careful item level 69 party should win
 WIN_FIRST, WIN_LAST = 0.75, 0.35
 #: a raid's gatekeeper, half a boss: shorter, and most parties get past it
@@ -40,9 +40,9 @@ TRASH_ACTIONS, TRASH_WIN = 5, 0.95
 #: THE FALLEN BLUFF IS A STEP ABOVE (docs/fallen_bluff_raid_design.md): a careful party in 69s gets past the Lift-Warden and not much
 #: else, the rises want 72, the High Rise wants 75, and Cairne wins half his fights with a party in full 75s. {boss: (the item level
 #: it's fitted at, the share that party wins, actions a member, the most its scripted hits are scaled)}
-_RISE, _HIGH = (72, 0.6, 18, 2.6), (75, 0.6, 18, 3.0)
-GOALS = {"The Lift-Warden": (69, 0.65, 17, 2.4), "Nahari, the Huntress Who Rises": (72, 0.5, 20, 2.6), "The Mourning Mother": (72, 0.5, 20, 2.6),
-         "Neyani Gloomwalker, the Unbloomed": (72, 0.5, 20, 2.6), "Ixaveth, Mother of Hooks": (75, 0.55, 20, 3.0),
+_RISE, _HIGH = (72, 0.6, 20, 2.6), (75, 0.6, 21, 3.0)
+GOALS = {"The Lift-Warden": (69, 0.65, 19, 2.4), "Nahari, the Huntress Who Rises": (72, 0.5, 22, 2.6), "The Mourning Mother": (72, 0.5, 22, 2.6),
+         "Neyani Gloomwalker, the Unbloomed": (72, 0.5, 22, 2.6), "Ixaveth, Mother of Hooks": (75, 0.55, 22, 3.0),
          "Cairne Bloodhoof, Unmade": (75, 0.5, 28, 3.0),
          # the Unwound Hours' hardest (Kyle, 23 Dec 2026: "Morrigan champion can be the hardest boss")
          "Morrigan's Champion": (75, 0.5, 24, 3.0),
@@ -51,18 +51,18 @@ GOALS = {"The Lift-Warden": (69, 0.65, 17, 2.4), "Nahari, the Huntress Who Rises
          **{n: _HIGH for n in ("The Totem of Mouths", "Vorghast, the Butcher of the Bluff")}}
 #: TIER 2 (docs/himmelhval_raid.md) starts where tier 1 stops: Unbound's 84s and Thunvald's heroics, and the 66 points of stars that a group has by the time it's beaten Unbound (tools/fit_raid_tiers.py). By the back
 #: half of a raid they've got some of its own 86s on. Kyle, 28 Dec 2026: normal's harder than usual there
-_T2, _T2B = (85, 0.6, 18, 5.0), (86, 0.5, 19, 5.0)
-GOALS.update({"Hrafnir Ironhook": (85, 0.7, 17, 5.0), **{n: _T2 for n in ("Harvestmaster Ulfgrim", "Sligra, the Lamprey Queen", "Jarnkett, the Chain Colossus", "Blodvarr, the Red Tide")},
-              **{n: _T2B for n in ("Perlind, the Pearl Warden", "Vargrind, the Iron Warden")}, "The Heart of Himmelhval": (86, 0.4, 24, 5.0)})
-GOALS.update({"Haldan, the Forge King": (85, 0.7, 17, 5.0), **{n: _T2 for n in ("The Kings' Champions", "High King Eystein", "Nidgrim, the House-Eater", "Aurvald, the Lantern King")},
-              **{n: _T2B for n in ("Morkvind, the Night Lord", "Vigmar, the Last Giant")}, "Himmelhval, the Broken Chain": (86, 0.4, 24, 5.0)})
-GOALS.update({"Gholm Shellbreaker": (85, 0.7, 17, 5.0), **{n: _T2 for n in ("Moragh the Lurker", "Velissa Blacktide")}, "Uthgar, King of the Deep": (86, 0.4, 23, 5.0)})
+_T2, _T2B = (85, 0.6, 20, 5.0), (86, 0.5, 21, 5.0)
+GOALS.update({"Hrafnir Ironhook": (85, 0.7, 20, 5.0), **{n: _T2 for n in ("Harvestmaster Ulfgrim", "Sligra, the Lamprey Queen", "Jarnkett, the Chain Colossus", "Blodvarr, the Red Tide")},
+              **{n: _T2B for n in ("Perlind, the Pearl Warden", "Vargrind, the Iron Warden")}, "The Heart of Himmelhval": (86, 0.4, 26, 5.0)})
+GOALS.update({"Haldan, the Forge King": (85, 0.7, 20, 5.0), **{n: _T2 for n in ("The Kings' Champions", "High King Eystein", "Nidgrim, the House-Eater", "Aurvald, the Lantern King")},
+              **{n: _T2B for n in ("Morkvind, the Night Lord", "Vigmar, the Last Giant")}, "Himmelhval, the Broken Chain": (86, 0.4, 26, 5.0)})
+GOALS.update({"Gholm Shellbreaker": (85, 0.7, 20, 5.0), **{n: _T2 for n in ("Moragh the Lurker", "Velissa Blacktide")}, "Uthgar, King of the Deep": (86, 0.4, 26, 5.0)})
 GOALS.update({n: _T2 for n in ("Steingrund, the Walking Mountain", "Valkra, the Thunderbird", "Azhar of the Golden Mask", "Kagemori, the Moonlit Blade", "Amberis, the Hive Queen", "Cindrak, the Comet Drake",
                                "Brannok of the Lava", "Mahagan the War Elephant", "Skagrath the Kraken")})
 #: the large raid of tier 2 (item level 89) is met in what the three before it drop
-_T89 = (86, 0.6, 18, 5.0)
-GOALS.update({"Vemund, the Marble King": (86, 0.7, 17, 5.0), **{n: _T89 for n in ("Sigvat, the Drowned King", "Sverker, the Weeping King", "Arnbjorn, the Mire King", "Roald, the Harvest King", "Eirvind Hartsblood", "Hrodgar Stormcrown", "Thorkel, the Winter King",
-                                                                          "Haldan Emberhand", "Aurvald, Light of Lysby", "Vardulf Chainbearer")}, "Nobody's King": (86, 0.5, 20, 5.0), "The Oath of Eighteen": (89, 0.45, 24, 5.0)})
+_T89 = (86, 0.6, 20, 5.0)
+GOALS.update({"Vemund, the Marble King": (86, 0.7, 20, 5.0), **{n: _T89 for n in ("Sigvat, the Drowned King", "Sverker, the Weeping King", "Arnbjorn, the Mire King", "Roald, the Harvest King", "Eirvind Hartsblood", "Hrodgar Stormcrown", "Thorkel, the Winter King",
+                                                                          "Haldan Emberhand", "Aurvald, Light of Lysby", "Vardulf Chainbearer")}, "Nobody's King": (86, 0.5, 22, 5.0), "The Oath of Eighteen": (89, 0.45, 26, 5.0)})
 STARS = {"eighteen_thrones": 66, "t2_hunts": 66, "himmelhval": 66, "three_nights": 66, "longfall": 66}
 UF, SC = "The Underforge of the First House", "The Sunless Call"
 RAIDS = {

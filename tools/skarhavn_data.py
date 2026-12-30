@@ -135,7 +135,7 @@ ELSEWHERE = {
     "skv_yard": ("skarhavn", TW.NPCS["yard"], ("Liv, Who Quit Skarde", "kharad", "female", 43, "left", "I sorted for him for nine years. You've got a table, and you've got three baskets, and it's 'metal,' and it's 'wood,' and it's 'other.' There was one in 'other' last month that looked up at me. It said, 'Excuse me.' I put my knife down. I've been trying to think of what I'd say to it ever since.")),
 }
 FACTIONS = {}
-DEFAULT_FACTION = "the_forsaken"
+DEFAULT_FACTION = "seaward_bench"
 CACHES = {LAND: (5, 60)}
 FOUND = {
     "glade": ["It's somebody's workshop, and all the tools are your size. There's a kettle on, and there isn't anybody here.", "It's the inside of a boot. It's been here for a good long time, and there's moss on the laces, and a small round window's been cut in the toe.", "The rock's hollow, and you can hear the Drum in here, much closer than you could outside."],

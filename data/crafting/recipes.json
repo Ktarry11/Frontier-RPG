@@ -26409,6 +26409,579 @@
           "source": "trainer",
           "sea": true,
           "needs_zone": "Skarhavn"
+        },
+        "rep_sea_net_belt": {
+          "name": "Net-Knot Cord",
+          "inputs": {
+            "bolt_stormweave": 7,
+            "herb_starpetal_bloom": 2
+          },
+          "skill_required": 335,
+          "output": {
+            "kind": "armor",
+            "slot": "waist",
+            "stat_template": "int_caster",
+            "item_level": 76,
+            "rarity": "rare",
+            "material_tier": "endgame",
+            "identity": "haste_caster",
+            "flavor": "There are forty knots, and one of them holds up all of the others. Bersi won't tell you which.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Net-Knot Cord",
+              "slot": "waist",
+              "item_level": 76,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 24
+              },
+              "secondary_stats": {
+                "spell_power": 72,
+                "haste": 20
+              },
+              "armor_value": 173,
+              "required_level": 60,
+              "sell_price": 16900,
+              "flavor_text": "There are forty knots, and one of them holds up all of the others. Bersi won't tell you which.",
+              "identity": "haste_caster",
+              "icon_id": "gear_craft_faction_sea_net_belt"
+            }
+          },
+          "skill_range": [
+            335,
+            340,
+            345,
+            350
+          ],
+          "source": "vendor",
+          "faction": "seaward_bench",
+          "needs_zone": "Skarhavn"
+        },
+        "rep_bar_barley_robe": {
+          "name": "Robe of Barley Silk",
+          "inputs": {
+            "bolt_stormweave": 14,
+            "herb_starpetal_bloom": 6,
+            "gem_stormglass": 1
+          },
+          "skill_required": 345,
+          "output": {
+            "kind": "armor",
+            "slot": "legs",
+            "stat_template": "int_caster",
+            "item_level": 80,
+            "rarity": "epic",
+            "material_tier": "endgame",
+            "identity": "spirit_caster",
+            "flavor": "It's the hair off the ears, and there's a field of it in one leg.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Robe of Barley Silk",
+              "slot": "legs",
+              "item_level": 80,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "spirit": 84
+              },
+              "secondary_stats": {
+                "spell_power": 154
+              },
+              "armor_value": 408,
+              "required_level": 60,
+              "sell_price": 59318,
+              "flavor_text": "It's the hair off the ears, and there's a field of it in one leg.",
+              "identity": "spirit_caster",
+              "icon_id": "gear_epic_faction_bar_barley_robe"
+            }
+          },
+          "skill_range": [
+            345,
+            350,
+            355,
+            360
+          ],
+          "source": "vendor",
+          "faction": "barley_bench",
+          "needs_zone": "Skarhavn"
+        },
+        "rep_eld_mourning_gloves": {
+          "name": "Sunday-Best Gloves",
+          "inputs": {
+            "bolt_stormweave": 8,
+            "herb_starpetal_bloom": 2
+          },
+          "skill_required": 335,
+          "output": {
+            "kind": "armor",
+            "slot": "hands",
+            "stat_template": "int_caster",
+            "item_level": 76,
+            "rarity": "rare",
+            "material_tier": "endgame",
+            "identity": "shadow",
+            "flavor": "They're for visiting in. They're black, and there's a mint in the left one.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Sunday-Best Gloves",
+              "slot": "hands",
+              "item_level": 76,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 33
+              },
+              "secondary_stats": {
+                "shadow_spell_power": 89
+              },
+              "armor_value": 173,
+              "required_level": 60,
+              "sell_price": 19973,
+              "flavor_text": "They're for visiting in. They're black, and there's a mint in the left one.",
+              "identity": "shadow",
+              "icon_id": "gear_craft_faction_eld_mourning_gloves"
+            }
+          },
+          "skill_range": [
+            335,
+            340,
+            345,
+            350
+          ],
+          "source": "vendor",
+          "faction": "elder_bench",
+          "needs_zone": "Skarhavn"
+        },
+        "rep_sml_napkin_cuffs": {
+          "name": "Swan's-Wing Cuffs",
+          "inputs": {
+            "bolt_stormweave": 9,
+            "herb_starpetal_bloom": 2
+          },
+          "skill_required": 335,
+          "output": {
+            "kind": "armor",
+            "slot": "wrist",
+            "stat_template": "int_caster",
+            "item_level": 78,
+            "rarity": "rare",
+            "material_tier": "endgame",
+            "identity": "spirit_caster",
+            "flavor": "It's the other bit of the napkin.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Swan's-Wing Cuffs",
+              "slot": "wrist",
+              "item_level": 78,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "spirit": 41
+              },
+              "secondary_stats": {
+                "spell_power": 77
+              },
+              "armor_value": 194,
+              "required_level": 60,
+              "sell_price": 16225,
+              "flavor_text": "It's the other bit of the napkin.",
+              "identity": "spirit_caster",
+              "icon_id": "gear_craft_faction_sml_napkin_cuffs"
+            }
+          },
+          "skill_range": [
+            335,
+            340,
+            345,
+            350
+          ],
+          "source": "vendor",
+          "faction": "small_table",
+          "needs_zone": "Skarhavn"
+        },
+        "rep_hzl_dust_sheet_mantle": {
+          "name": "Dust-Sheet Mantle",
+          "inputs": {
+            "bolt_stormweave": 8,
+            "herb_starpetal_bloom": 2
+          },
+          "skill_required": 335,
+          "output": {
+            "kind": "armor",
+            "slot": "shoulder",
+            "stat_template": "int_caster",
+            "item_level": 79,
+            "rarity": "rare",
+            "material_tier": "endgame",
+            "identity": "arcane_crit",
+            "flavor": "There was somebody under it. He's got up.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Dust-Sheet Mantle",
+              "slot": "shoulder",
+              "item_level": 79,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 25
+              },
+              "secondary_stats": {
+                "arcane_spell_power": 110,
+                "crit_chance_spell": 37
+              },
+              "armor_value": 252,
+              "required_level": 60,
+              "sell_price": 26664,
+              "flavor_text": "There was somebody under it. He's got up.",
+              "identity": "arcane_crit",
+              "icon_id": "gear_craft_faction_hzl_dust_sheet_mantle"
+            }
+          },
+          "skill_range": [
+            335,
+            340,
+            345,
+            350
+          ],
+          "source": "vendor",
+          "faction": "hazel_ring",
+          "needs_zone": "Skarhavn"
+        },
+        "rep_stk_static_robe": {
+          "name": "Static-Wool Robe",
+          "inputs": {
+            "bolt_stormweave": 11,
+            "herb_starpetal_bloom": 3
+          },
+          "skill_required": 335,
+          "output": {
+            "kind": "armor",
+            "slot": "chest",
+            "stat_template": "int_caster",
+            "item_level": 79,
+            "rarity": "rare",
+            "material_tier": "endgame",
+            "identity": "fire",
+            "flavor": "Do the last seam with a wooden needle. It's written on there twice.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Static-Wool Robe",
+              "slot": "chest",
+              "item_level": 79,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 56
+              },
+              "secondary_stats": {
+                "fire_spell_power": 153
+              },
+              "armor_value": 297,
+              "required_level": 60,
+              "sell_price": 33330,
+              "flavor_text": "Do the last seam with a wooden needle. It's written on there twice.",
+              "identity": "fire",
+              "icon_id": "gear_craft_faction_stk_static_robe"
+            }
+          },
+          "skill_range": [
+            335,
+            340,
+            345,
+            350
+          ],
+          "source": "vendor",
+          "faction": "the_struck",
+          "needs_zone": "Skarhavn"
+        },
+        "rep_cat_rain_catchers_cloak": {
+          "name": "Rain-Wife's Cloak",
+          "inputs": {
+            "bolt_stormweave": 11,
+            "herb_starpetal_bloom": 5,
+            "gem_stormglass": 1
+          },
+          "skill_required": 345,
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "stat_template": "spi_healer",
+            "item_level": 83,
+            "rarity": "epic",
+            "material_tier": "endgame",
+            "identity": "spirit_healer",
+            "flavor": "Hang it up wet, and leave it. It'll drip upward for a day or so, and then it's finished.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Rain-Wife's Cloak",
+              "slot": "back",
+              "item_level": 83,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 42,
+                "intellect": 42
+              },
+              "secondary_stats": {
+                "healing_power": 111
+              },
+              "armor_value": 299,
+              "required_level": 60,
+              "sell_price": 35247,
+              "flavor_text": "Hang it up wet, and leave it. It'll drip upward for a day or so, and then it's finished.",
+              "identity": "spirit_healer",
+              "icon_id": "gear_epic_faction_cat_rain_catchers_cloak"
+            }
+          },
+          "skill_range": [
+            345,
+            350,
+            355,
+            360
+          ],
+          "source": "vendor",
+          "faction": "the_catchers",
+          "needs_zone": "Skarhavn"
+        },
+        "rep_rop_glim_moth_silk": {
+          "name": "Glim-Moth Slippers",
+          "inputs": {
+            "bolt_stormweave": 10,
+            "herb_starpetal_bloom": 4,
+            "gem_stormglass": 1
+          },
+          "skill_required": 345,
+          "output": {
+            "kind": "armor",
+            "slot": "feet",
+            "stat_template": "spi_healer",
+            "item_level": 84,
+            "rarity": "epic",
+            "material_tier": "endgame",
+            "identity": "high_healer",
+            "flavor": "They light up when you're walking toward somebody. Nobody's worked out how they know.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Glim-Moth Slippers",
+              "slot": "feet",
+              "item_level": 84,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 37,
+                "spirit": 29
+              },
+              "secondary_stats": {
+                "healing_power": 164
+              },
+              "armor_value": 357,
+              "required_level": 60,
+              "sell_price": 42717,
+              "flavor_text": "They light up when you're walking toward somebody. Nobody's worked out how they know.",
+              "identity": "high_healer",
+              "icon_id": "gear_epic_faction_rop_glim_moth_silk"
+            }
+          },
+          "skill_range": [
+            345,
+            350,
+            355,
+            360
+          ],
+          "source": "vendor",
+          "faction": "the_one_rope",
+          "needs_zone": "Skarhavn"
+        },
+        "rep_lmp_sailmakers_robe": {
+          "name": "Red-Sail Robe",
+          "inputs": {
+            "bolt_stormweave": 14,
+            "herb_starpetal_bloom": 6,
+            "gem_stormglass": 1
+          },
+          "skill_required": 345,
+          "output": {
+            "kind": "armor",
+            "slot": "chest",
+            "stat_template": "int_caster",
+            "item_level": 85,
+            "rarity": "epic",
+            "material_tier": "endgame",
+            "identity": "haste_caster",
+            "flavor": "It comes in one piece, and it's got a wind in it. Shut the window first.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Red-Sail Robe",
+              "slot": "chest",
+              "item_level": 85,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 82
+              },
+              "secondary_stats": {
+                "spell_power": 227,
+                "haste": 63
+              },
+              "armor_value": 546,
+              "required_level": 60,
+              "sell_price": 67372,
+              "flavor_text": "It comes in one piece, and it's got a wind in it. Shut the window first.",
+              "identity": "haste_caster",
+              "icon_id": "gear_epic_faction_lmp_sailmakers_robe"
+            }
+          },
+          "skill_range": [
+            345,
+            350,
+            355,
+            360
+          ],
+          "source": "vendor",
+          "faction": "the_lamplighters",
+          "needs_zone": "Skarhavn"
+        },
+        "rep_qui_bandage_mantle": {
+          "name": "Mantle of Clean Bandage",
+          "inputs": {
+            "bolt_stormweave": 10,
+            "herb_starpetal_bloom": 4,
+            "gem_stormglass": 1
+          },
+          "skill_required": 345,
+          "output": {
+            "kind": "armor",
+            "slot": "shoulder",
+            "stat_template": "spi_healer",
+            "item_level": 85,
+            "rarity": "epic",
+            "material_tier": "endgame",
+            "identity": "high_healer",
+            "flavor": "You roll it, and you roll it, and you don't stop when you've got enough.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Mantle of Clean Bandage",
+              "slot": "shoulder",
+              "item_level": 85,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 48,
+                "spirit": 38
+              },
+              "secondary_stats": {
+                "healing_power": 211
+              },
+              "armor_value": 462,
+              "required_level": 60,
+              "sell_price": 53898,
+              "flavor_text": "You roll it, and you roll it, and you don't stop when you've got enough.",
+              "identity": "high_healer",
+              "icon_id": "gear_epic_faction_qui_bandage_mantle"
+            }
+          },
+          "skill_range": [
+            345,
+            350,
+            355,
+            360
+          ],
+          "source": "vendor",
+          "faction": "the_quiet_camp",
+          "needs_zone": "Skarhavn"
+        },
+        "rep_wai_comet_tail": {
+          "name": "Night-Needle Mantle",
+          "inputs": {
+            "bolt_stormweave": 10,
+            "herb_starpetal_bloom": 4,
+            "gem_stormglass": 1
+          },
+          "skill_required": 345,
+          "output": {
+            "kind": "armor",
+            "slot": "shoulder",
+            "stat_template": "int_caster",
+            "item_level": 86,
+            "rarity": "epic",
+            "material_tier": "endgame",
+            "identity": "spirit_caster",
+            "flavor": "You'll need a thread from everybody who's behind you. Ask. They've all got time.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Night-Needle Mantle",
+              "slot": "shoulder",
+              "item_level": 86,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "spirit": 101
+              },
+              "secondary_stats": {
+                "spell_power": 185
+              },
+              "armor_value": 490,
+              "required_level": 60,
+              "sell_price": 55238,
+              "flavor_text": "You'll need a thread from everybody who's behind you. Ask. They've all got time.",
+              "identity": "spirit_caster",
+              "icon_id": "gear_epic_faction_wai_comet_tail"
+            }
+          },
+          "skill_range": [
+            345,
+            350,
+            355,
+            360
+          ],
+          "source": "vendor",
+          "faction": "the_waiting",
+          "needs_zone": "Skarhavn"
         }
       }
     },
@@ -46903,6 +47476,234 @@
           "source": "trainer",
           "sea": true,
           "needs_zone": "Skarhavn"
+        },
+        "rep_bar_spur_wheel_shield": {
+          "name": "Spur-Wheel Roundshield",
+          "inputs": {
+            "plank_sylvanheart": 14,
+            "bar_stormveined": 8,
+            "gem_stormglass": 1
+          },
+          "skill_required": 345,
+          "output": {
+            "kind": "weapon",
+            "slot": "off_hand",
+            "stat_template": "spi_healer",
+            "item_level": 80,
+            "rarity": "epic",
+            "material_tier": "endgame",
+            "identity": "plate_healer",
+            "flavor": "You take the teeth off first. Ask anybody who didn't.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "shield",
+            "item": {
+              "name": "Spur-Wheel Roundshield",
+              "slot": "off_hand",
+              "item_level": 80,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "shield",
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 33
+              },
+              "secondary_stats": {
+                "healing_power": 123,
+                "mp5": 6
+              },
+              "armor_value": 1524,
+              "required_level": 60,
+              "sell_price": 47455,
+              "flavor_text": "You take the teeth off first. Ask anybody who didn't.",
+              "identity": "plate_healer",
+              "icon_id": "gear_epic_faction_bar_spur_wheel_shield",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 177
+            }
+          },
+          "skill_range": [
+            345,
+            350,
+            355,
+            360
+          ],
+          "source": "vendor",
+          "faction": "barley_bench",
+          "needs_zone": "Skarhavn"
+        },
+        "rep_eld_birch_wand": {
+          "name": "Birch-Bark Wand",
+          "inputs": {
+            "plank_sylvanheart": 13,
+            "bar_stormveined": 5
+          },
+          "skill_required": 335,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "int_caster",
+            "item_level": 76,
+            "rarity": "rare",
+            "material_tier": "endgame",
+            "identity": "caster_crit",
+            "flavor": "It peels, and there's always another one underneath.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "wand",
+            "item": {
+              "name": "Birch-Bark Wand",
+              "slot": "ranged",
+              "item_level": 76,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "wand",
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 15
+              },
+              "secondary_stats": {
+                "spell_power": 56,
+                "crit_chance_spell": 22
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 24582,
+              "flavor_text": "It peels, and there's always another one underneath.",
+              "identity": "caster_crit",
+              "icon_id": "gear_craft_faction_eld_birch_wand",
+              "weapon_damage_min": 213,
+              "weapon_damage_max": 289,
+              "attack_speed": 1.8,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            335,
+            340,
+            345,
+            350
+          ],
+          "source": "vendor",
+          "faction": "elder_bench",
+          "needs_zone": "Skarhavn"
+        },
+        "rep_cat_root_bow": {
+          "name": "Down-Grown Bow",
+          "inputs": {
+            "plank_sylvanheart": 14,
+            "bar_stormveined": 8,
+            "gem_stormglass": 1
+          },
+          "skill_required": 345,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_physical",
+            "item_level": 83,
+            "rarity": "epic",
+            "material_tier": "endgame",
+            "identity": "sharpshooter",
+            "flavor": "The tree grew toward the ground, and it couldn't find it. It's been trying to get to things ever since.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "crossbow",
+            "item": {
+              "name": "Down-Grown Bow",
+              "slot": "ranged",
+              "item_level": 83,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "crossbow",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 32
+              },
+              "secondary_stats": {
+                "attack_power": 102,
+                "crit_chance_physical": 26,
+                "hit_rating": 19
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 51269,
+              "flavor_text": "The tree grew toward the ground, and it couldn't find it. It's been trying to get to things ever since.",
+              "identity": "sharpshooter",
+              "icon_id": "gear_epic_faction_cat_root_bow",
+              "weapon_damage_min": 410,
+              "weapon_damage_max": 555,
+              "attack_speed": 3.2,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            345,
+            350,
+            355,
+            360
+          ],
+          "source": "vendor",
+          "faction": "the_catchers",
+          "needs_zone": "Skarhavn"
+        },
+        "rep_qui_lantern_libram": {
+          "name": "Reef-Lantern Staff",
+          "inputs": {
+            "plank_sylvanheart": 18,
+            "bar_stormveined": 10,
+            "gem_stormglass": 1
+          },
+          "skill_required": 345,
+          "output": {
+            "kind": "weapon",
+            "slot": "main_hand",
+            "stat_template": "spi_healer",
+            "item_level": 85,
+            "rarity": "epic",
+            "material_tier": "endgame",
+            "identity": "mender",
+            "flavor": "It only lights when it's needed. Leave it be, the rest of the time.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "staff",
+            "item": {
+              "name": "Reef-Lantern Staff",
+              "slot": "main_hand",
+              "item_level": 85,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "staff",
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 115
+              },
+              "secondary_stats": {
+                "healing_power": 460,
+                "crit_chance_spell": 115
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 84215,
+              "flavor_text": "It only lights when it's needed. Leave it be, the rest of the time.",
+              "identity": "mender",
+              "icon_id": "gear_epic_faction_qui_lantern_libram",
+              "weapon_damage_min": 297,
+              "weapon_damage_max": 403,
+              "attack_speed": 3.0,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            345,
+            350,
+            355,
+            360
+          ],
+          "source": "vendor",
+          "faction": "the_quiet_camp",
+          "needs_zone": "Skarhavn"
         }
       }
     },
@@ -58645,6 +59446,116 @@
           ],
           "source": "trainer",
           "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "rep_sml_periscope": {
+          "name": "Table-Edge Periscope",
+          "inputs": {
+            "bar_stormveined": 14,
+            "part_pressure_valve": 3,
+            "gem_stormglass": 2
+          },
+          "skill_required": 345,
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "stat_template": "agi_physical",
+            "item_level": 81,
+            "rarity": "epic",
+            "material_tier": "endgame",
+            "identity": "assassin",
+            "flavor": "You put it up past the edge, and you turn it slowly, and if it's an eye then you run.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "leather",
+            "item": {
+              "name": "Table-Edge Periscope",
+              "slot": "head",
+              "item_level": 81,
+              "rarity": "epic",
+              "armor_type": "leather",
+              "weapon_type": null,
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 46
+              },
+              "secondary_stats": {
+                "attack_power": 120,
+                "hit_rating": 46
+              },
+              "armor_value": 733,
+              "required_level": 60,
+              "sell_price": 48709,
+              "flavor_text": "You put it up past the edge, and you turn it slowly, and if it's an eye then you run.",
+              "identity": "assassin",
+              "icon_id": "gear_epic_faction_sml_periscope"
+            }
+          },
+          "skill_range": [
+            345,
+            350,
+            355,
+            360
+          ],
+          "source": "vendor",
+          "faction": "small_table",
+          "needs_zone": "Skarhavn"
+        },
+        "rep_stk_lightning_glass": {
+          "name": "Bottled-Lightning Rifle",
+          "inputs": {
+            "bar_stormveined": 13,
+            "part_pressure_valve": 3,
+            "gem_stormglass": 2
+          },
+          "skill_required": 345,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_physical",
+            "item_level": 83,
+            "rarity": "epic",
+            "material_tier": "endgame",
+            "identity": "deadeye",
+            "flavor": "Don't look down the barrel. It isn't a matter of whether it's loaded.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "gun",
+            "item": {
+              "name": "Bottled-Lightning Rifle",
+              "slot": "ranged",
+              "item_level": 83,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "gun",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 29
+              },
+              "secondary_stats": {
+                "attack_power": 107,
+                "hit_rating": 36
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 51269,
+              "flavor_text": "Don't look down the barrel. It isn't a matter of whether it's loaded.",
+              "identity": "deadeye",
+              "icon_id": "gear_epic_faction_stk_lightning_glass",
+              "weapon_damage_min": 410,
+              "weapon_damage_max": 555,
+              "attack_speed": 2.5,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            345,
+            350,
+            355,
+            360
+          ],
+          "source": "vendor",
+          "faction": "the_struck",
           "needs_zone": "Skarhavn"
         }
       }

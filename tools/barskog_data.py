@@ -130,7 +130,7 @@ ELSEWHERE = {
     "bsk_trunk": ("barskog", TW.NPCS["trunk"], ("Una Ring-Counter", "kharad", "female", 24, "up", "I've got as far as four hundred. You start at the outside, and you go in, and you say what happened. That's the year that I was married. That's the dry one. There's a black one, do you see, all the way round? I've asked everybody, and nobody knows what that was. Every tree in the wood's got it.")),
 }
 FACTIONS = {}
-DEFAULT_FACTION = "the_forsaken"
+DEFAULT_FACTION = "elder_bench"
 CACHES = {LAND: (5, 60)}
 FOUND = {
     "glade": ["There's a ring in the snow where something big has slept, and it's got a small ring next to it.", "It's a very little house, with a very little window, and there's a lamp in it, and it's lit. You can't see who'd have lit it.", "The birches have all got names on. You read a few. There's one that only says, 'The Goat.'"],

@@ -128,7 +128,7 @@ ELSEWHERE = {
     "kon_broken": ("kongsfall", TW.NPCS["broken"], ("Nibsy Sprocketwell", "gnome", "female", None, "right", "Stop! You're fine. You're *just* fine. I've put chalk marks where it's safe, and I've put chalk marks where it isn't, and then I dropped the box and I can't remember which was which. It's a very exciting job!")),
 }
 FACTIONS = {}
-DEFAULT_FACTION = "orgrimmar"
+DEFAULT_FACTION = "the_waiting"
 CACHES = {LAND: (5, 60)}
 FOUND = {
     "glade": ["It's a round hollow in the gold, where a jewel's come out. Somebody's put a cushion in it, and a book, and they've turned down the corner of page nine.", "It's a ring of folded stools, all facing in. There's a chalk mark in the middle, and there are the scores of a game that you don't know, and it's been going for sixty years.", "Somebody's had a birthday here. The paper hats are still in a pile, and there's one that would've fitted a giant."],

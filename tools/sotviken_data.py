@@ -130,7 +130,7 @@ ELSEWHERE = {
     "sot_sweep": ("sotviken", TW.NPCS["sweep"], ("Emil Up-Before-Everybody", "kharad", "male", 44, "down", "You weren't supposed to see this. It comes down in the night, in big warm flakes, and I've got it all off the streets by the time that anybody's up. I get paid to. They told me, 'It upsets people.' It's off the ships, you see. It's off the hooks.")),
 }
 FACTIONS = {}
-DEFAULT_FACTION = "orgrimmar"
+DEFAULT_FACTION = "the_lamplighters"
 CACHES = {LAND: (5, 60)}
 FOUND = {
     "glade": ["There's a ring of bare ground in the snow, and it's warm. Somebody's buried something here, and they've set a very small lamp on top of it, and it's lit.", "It's one old harpoon, standing up in the ground on its point. There are ribbons tied on it, hundreds of them, and they've all gone gray.", "Somebody's built a little harbor here out of pebbles, with ships made from bark. They've all got their sails up, and they're all sailing out."],

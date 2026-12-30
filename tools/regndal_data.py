@@ -127,7 +127,7 @@ ELSEWHERE = {
     "rgn_sister": ("regndal", TW.NPCS["sister"], ("Old Bergljot", "kharad", "female", 24, "left", "I bring her a dinner. She's up there, in the top room, she's my sister. She doesn't come down. I leave it on the third step, and in the morning the plate's washed. It's sixty years. We've not had what you'd call a chat. She always did wash up nicely.")),
 }
 FACTIONS = {}
-DEFAULT_FACTION = "orgrimmar"
+DEFAULT_FACTION = "the_catchers"
 CACHES = {LAND: (5, 60)}
 FOUND = {
     "glade": ["It's a hollow with a leaf over it, and the leaf's as big as a barn roof. Somebody's put a stool in here. It's worn, and it's just the one.", "The rain doesn't get in here. You can hear it on every side, and there's one dry patch of moss, and it's the shape of somebody lying down.", "There's a shoe hung up on a branch by its lace, and there's a wren in it. There's a card, and it says 'Whose is this?' Nobody's written anything."],

@@ -125,7 +125,7 @@ ELSEWHERE = {
     "glo_ridge": ("glodmark", TW.NPCS["ridge"], ("Orm Looks-at-It", "kharad", "male", 31, "down", "I'm on watch. It's a very important job. If it does anything, then I'm to run down and tell them. (You both look at the mountain. There's a big red glow, and a bang, and about a ton of rock goes by.) No, that's normal. It does that.")),
 }
 FACTIONS = {}
-DEFAULT_FACTION = "orgrimmar"
+DEFAULT_FACTION = "the_struck"
 CACHES = {LAND: (5, 60)}
 FOUND = {
     "glade": ["Somebody's kept a bit of the ash clear, and there's one very small green shoot in the middle of it, with a jam jar over the top.", "There's a ring of stones, and they're warm, and there's a kettle on them. It's just coming up to the boil. There's nobody here.", "It's a heap of horseshoes, or it's something like a horseshoe. There must be four hundred of them. Every one's a little bit better than the one underneath."],

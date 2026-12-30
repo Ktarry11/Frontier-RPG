@@ -136,6 +136,7 @@ Kept up to date in the same commit as the work. "Built" means that its checks pa
 | Himmelhval, the first T2 raid | Built (29 Dec): 8 bosses, 4 maps, 18 kinds of trash, 158 pieces of loot. All of its bosses are drawn | `docs/himmelhval_raid.md` |
 | The Three Nights, Longfall, the Eighteen Thrones, and the nine out in the open | Built (29 Dec): 34 more bosses, 10 maps, and 495 pieces of loot. Every fight's painting changes with its phases | the table above |
 | The T2 class sets, and four more ranks for the class weapons | Built (29 Dec): 32 sets, 85 versions, 510 pieces | `docs/t2_class_sets.md` |
+| The island's own factions | **Done, 30 Dec.** Eleven, each with its shelf, mount, tabard and title, and locked with the rest | `docs/thunvald_factions.md` |
 | Crafting from 325 to 350 | Built (30 Dec): thirteen new materials, a new rank and 339 recipes | `docs/thunvald_crafting.md` |
 | The painted map of Thunvald | Not started | |
 
