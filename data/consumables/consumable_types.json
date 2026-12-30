@@ -351,6 +351,21 @@
       "vendor_price": 9875,
       "sell_price": 800,
       "buff_category": null
+    },
+    {
+      "consumable_id": "thc_potion_big_swig",
+      "name": "Giant's Swig",
+      "consumable_type": "health_potion",
+      "description": "It's one swallow, for a giant. You'll want both hands.",
+      "effect_value": 2500,
+      "effect_duration": 0,
+      "level_multiplier": 2.6,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 9875,
+      "sell_price": 1100,
+      "buff_category": null
     }
   ],
   "mana_potions": [
@@ -704,6 +719,21 @@
       "stack_limit": 20,
       "vendor_price": 9875,
       "sell_price": 800,
+      "buff_category": null
+    },
+    {
+      "consumable_id": "thc_potion_clear_night",
+      "name": "Bottle of a Clear Night",
+      "consumable_type": "mana_potion",
+      "description": "There's nothing in it but dark, and it's very refreshing.",
+      "effect_value": 2500,
+      "effect_duration": 0,
+      "level_multiplier": 2.4,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 9875,
+      "sell_price": 1100,
       "buff_category": null
     }
   ],
@@ -5016,6 +5046,63 @@
       "stat_bonuses": {
         "agility": 20,
         "stamina": 10
+      }
+    },
+    {
+      "consumable_id": "thc_elixir_long_arm",
+      "name": "Elixir of the Long Arm",
+      "consumable_type": "elixir",
+      "description": "+60 Attack Power and +25 Critical Strike Rating for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 13875,
+      "sell_price": 320,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "attack_power": 60,
+        "crit_rating": 25
+      }
+    },
+    {
+      "consumable_id": "thc_elixir_starpetal",
+      "name": "Starpetal Elixir",
+      "consumable_type": "elixir",
+      "description": "+45 Spell Power and +20 Haste Rating for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 13875,
+      "sell_price": 320,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "spell_power": 45,
+        "haste_rating": 20
+      }
+    },
+    {
+      "consumable_id": "thc_flask_standing_ground",
+      "name": "Flask of the Standing Ground",
+      "consumable_type": "elixir",
+      "description": "+60 Stamina and +300 Armor for 1 hour. Flask (guardian).",
+      "effect_value": 0,
+      "effect_duration": 3600,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 39750,
+      "sell_price": 2600,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "stamina": 60,
+        "armor": 300
       }
     }
   ],
@@ -11194,6 +11281,86 @@
       "stat_bonuses": {
         "spell_power": 32,
         "intellect": 10
+      },
+      "buff_duration": 3600
+    },
+    {
+      "consumable_id": "thc_meal_behemoth_rib",
+      "name": "A Rib, Between Six",
+      "consumable_type": "meal",
+      "description": "You'd need a cart for a whole one. Restores health over 30 seconds while you rest, and leaves you well fed (+31 Strength, +31 Stamina) for 1 hour.",
+      "effect_value": 3000,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 170,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "strength": 31,
+        "stamina": 31
+      },
+      "buff_duration": 3600
+    },
+    {
+      "consumable_id": "thc_meal_ladder_stew",
+      "name": "Ladder Stew",
+      "consumable_type": "meal",
+      "description": "You can't reach the pot without one. Restores health over 30 seconds while you rest, and leaves you well fed (+31 Agility, +31 Stamina) for 1 hour.",
+      "effect_value": 3000,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 170,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "agility": 31,
+        "stamina": 31
+      },
+      "buff_duration": 3600
+    },
+    {
+      "consumable_id": "thc_meal_starpetal_roll",
+      "name": "Starpetal Roll",
+      "consumable_type": "meal",
+      "description": "It's as big as a cartwheel, and it glows. Start from the outside. Restores health over 30 seconds while you rest, and leaves you well fed (+47 Spell Power, +17 Intellect) for 1 hour.",
+      "effect_value": 3000,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 170,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "spell_power": 47,
+        "intellect": 17
+      },
+      "buff_duration": 3600
+    },
+    {
+      "consumable_id": "thc_meal_grandmothers_porridge",
+      "name": "Porridge With the Spoon Standing Up",
+      "consumable_type": "meal",
+      "description": "If the spoon falls over, you've got to start again. Restores health over 30 seconds while you rest, and leaves you well fed (+57 Healing Power, +17 Spirit) for 1 hour.",
+      "effect_value": 3000,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 170,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "healing_power": 57,
+        "spirit": 17
       },
       "buff_duration": 3600
     }

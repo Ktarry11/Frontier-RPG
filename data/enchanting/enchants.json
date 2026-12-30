@@ -10766,6 +10766,121 @@
         "caster",
         "int_melee"
       ]
+    },
+    "enchant_bracer_storm_grip": {
+      "name": "Enchant Bracer: Grip of the Storm",
+      "title": "Grip of the Storm",
+      "group": "bracer",
+      "family": "thc_storm_grip",
+      "tier": 7,
+      "rank": 1,
+      "level": 60,
+      "skill": 330,
+      "stats": {
+        "attack_power": 13,
+        "crit_rating": 4
+      },
+      "hybrid": true
+    },
+    "enchant_chest_giants_breath": {
+      "name": "Enchant Chest: Giant's Breath",
+      "title": "Giant's Breath",
+      "group": "chest",
+      "family": "thc_giants_breath",
+      "tier": 7,
+      "rank": 1,
+      "level": 60,
+      "skill": 338,
+      "stats": {
+        "stamina": 14
+      },
+      "hybrid": true
+    },
+    "enchant_ring_starpetal": {
+      "name": "Enchant Ring: Starpetal",
+      "title": "Starpetal",
+      "group": "ring",
+      "family": "thc_starpetal",
+      "tier": 7,
+      "rank": 1,
+      "level": 60,
+      "skill": 344,
+      "stats": {
+        "spell_power": 7,
+        "haste_rating": 2
+      },
+      "hybrid": true
+    },
+    "enchant_weapon_held_breath": {
+      "name": "Enchant Weapon: The Space Before the Thunder",
+      "title": "The Space Before the Thunder",
+      "group": "weapon",
+      "family": "thc_before_the_thunder",
+      "tier": 7,
+      "rank": 1,
+      "level": 60,
+      "skill": 350,
+      "stats": {},
+      "hybrid": false,
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 8,
+        "icd": 4,
+        "splash_damage": {
+          "pct": 0.5,
+          "school": "nature",
+          "max_targets": 2
+        },
+        "describe": "8% chance on each attack for the thunder to catch up with it, striking up to 2 other enemies for half as much nature damage. Can't happen again for 4 turns."
+      }
+    },
+    "enchant_weapon_her_song": {
+      "name": "Enchant Weapon: What She Was Singing",
+      "title": "What She Was Singing",
+      "group": "weapon",
+      "family": "thc_her_song",
+      "tier": 7,
+      "rank": 1,
+      "level": 60,
+      "skill": 350,
+      "stats": {},
+      "hybrid": false,
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 12,
+        "icd": 4,
+        "smart_heal_pct": 30,
+        "describe": "12% chance on each heal for somebody else to hear it: your most wounded ally is healed for 30% as much. Can't happen again for 4 turns."
+      }
+    },
+    "enchant_weapon_every_window": {
+      "name": "Enchant Weapon: A Light in Every Window",
+      "title": "A Light in Every Window",
+      "group": "weapon",
+      "family": "thc_every_window",
+      "tier": 7,
+      "rank": 1,
+      "level": 60,
+      "skill": 350,
+      "stats": {},
+      "hybrid": false,
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 12,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "thc_window",
+          "name": "A Light in Every Window",
+          "effect_type": "buff",
+          "duration": 3,
+          "potency": 0,
+          "stat_mods": {
+            "damage_dealt_pct": 6
+          },
+          "on_target": false
+        },
+        "describe": "12% chance on each damaging spell to light a window: 6% more damage for 3 turns. Can't happen again for 5 turns."
+      }
     }
   },
   "disenchant": [

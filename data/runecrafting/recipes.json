@@ -4850,6 +4850,102 @@
       ],
       "source": "drop",
       "raid": "fallen_bluff"
+    },
+    "rc_rune_focus_4": {
+      "name": "Storm-Cut Rune of Focus",
+      "inputs": {
+        "rune_ink_illusion": 2,
+        "greater_eternal_essence": 5,
+        "nexus_crystal": 1,
+        "gem_stormglass": 1,
+        "herb_starpetal_bloom": 4
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "material",
+        "material_id": "rune_focus_4"
+      },
+      "count": 1,
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "rc_rune_serenity_4": {
+      "name": "Storm-Cut Rune of Serenity",
+      "inputs": {
+        "rune_ink_illusion": 2,
+        "greater_eternal_essence": 5,
+        "nexus_crystal": 1,
+        "gem_stormglass": 1,
+        "herb_starpetal_bloom": 4
+      },
+      "skill_required": 333,
+      "output": {
+        "kind": "material",
+        "material_id": "rune_serenity_4"
+      },
+      "count": 1,
+      "skill_range": [
+        333,
+        338,
+        343,
+        348
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "rc_rune_bulwark_4": {
+      "name": "Storm-Cut Rune of Bulwark",
+      "inputs": {
+        "rune_ink_illusion": 2,
+        "greater_eternal_essence": 5,
+        "nexus_crystal": 1,
+        "gem_stormglass": 1,
+        "herb_starpetal_bloom": 4
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "material",
+        "material_id": "rune_bulwark_4"
+      },
+      "count": 1,
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
+    },
+    "rc_rune_rupture_4": {
+      "name": "Storm-Cut Rune of Rupture",
+      "inputs": {
+        "rune_ink_illusion": 2,
+        "greater_eternal_essence": 5,
+        "nexus_crystal": 1,
+        "gem_stormglass": 1,
+        "herb_starpetal_bloom": 4
+      },
+      "skill_required": 344,
+      "output": {
+        "kind": "material",
+        "material_id": "rune_rupture_4"
+      },
+      "count": 1,
+      "skill_range": [
+        344,
+        349,
+        354,
+        359
+      ],
+      "source": "trainer",
+      "needs_zone": "Skarhavn"
     }
   }
 }

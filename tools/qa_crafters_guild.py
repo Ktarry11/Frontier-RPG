@@ -198,7 +198,7 @@ def _play():
     prices = (v.get("barter") or {}).get("prices") or {}
     toks = json.loads((ROOT / "data/items/set_tokens.json").read_text(encoding="utf-8"))["tokens"]
     for tid in toks:
-        if f"token:{tid}" not in prices:
+        if not tid.startswith("t2_") and f"token:{tid}" not in prices:          # (Thunvald's are off its raids' bosses, and that's all)
             bad.append(f"the shelf doesn't sell {tid}")
     if not any(ln == "heroic" for ln in lines.values()):
         bad.append("the shelf has no heroic line")

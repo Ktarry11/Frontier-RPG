@@ -3537,10 +3537,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "stamina": 53
+            "stamina": 73
           },
           "secondary_stats": {
-            "shadow_spell_power": 117
+            "defense_rating": 40,
+            "dodge_rating": 24
           },
           "armor_value": 0,
           "required_level": 60,
@@ -3738,13 +3739,12 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 109,
-            "stamina": 36
+            "intellect": 88,
+            "stamina": 29
           },
           "secondary_stats": {
-            "spell_power": 36,
-            "healing_power": 36,
-            "holy_spell_power": 36
+            "healing_power": 101,
+            "mp5": 8
           },
           "armor_value": 378,
           "required_level": 60,

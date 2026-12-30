@@ -3,7 +3,8 @@ Profession training (Oct 2026): learn a profession from its trainer, then train 
 
   * A character can know MAX_PRIMARY (3) professions.  Learning one costs the Apprentice price (skill cap 75).
   * When the skill reaches the tier cap, the trainer sells the next tier (Journeyman 150, Expert 225, Artisan 300, and
-    Master 325 at level 60, added 18 Nov 2026 for the first two level-60 material tiers) - needs a
+    Master 325 at level 60, added 18 Nov 2026 for the first two level-60 material tiers, and Grandmaster 350, which
+    nobody mentions until Thunvald's open: tools/build_thunvald_crafting.py) - needs a
     minimum character level and gold.
   * Unlearning forgets the profession and resets its skill to 0 (so re-learning starts over).
   * Gathering without the profession still picks things up, but never skills up; crafting needs the profession.
@@ -29,7 +30,13 @@ def professions():
 
 
 def tiers():
-    return data()["tiers"]
+    """Every rank there is to be had. One that belongs to a country that hasn't opened yet isn't in it."""
+    from world.recipe_manager import shut
+    return [t for t in data()["tiers"] if not shut(t)]
+
+
+def top_cap():
+    return tiers()[-1]["cap"]
 
 
 def max_primary(character=None):
@@ -205,11 +212,11 @@ def recipe_offers(character, profession):
     cheapest first. -> [dict(recipe_id, name, skill, cost)]."""
     if not character.knows_profession(profession):
         return []
-    from world.recipe_manager import trainer_recipe_book
+    from world.recipe_manager import shut, trainer_recipe_book
     skill = character.profession_skills.get(profession, 0)
     out = []
     for rid, r in trainer_recipe_book(profession).items():
-        if r.get("source", "trainer") != "trainer" or rid in character.known_recipes:
+        if r.get("source", "trainer") != "trainer" or rid in character.known_recipes or shut(r):
             continue
         if r.get("skill_required", 0) > skill:
             continue

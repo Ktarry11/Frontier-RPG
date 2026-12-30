@@ -59,10 +59,11 @@ def _zone(slug):
 
 
 def _places(zones):
+    from world.zone_gates import sealed
     seen = []
     for z in zones:
         n = _zone(z)
-        if n and n not in seen:
+        if n and n not in seen and not sealed(n):          # (a country that hasn't opened yet isn't somewhere to send anybody)
             seen.append(n)
     if not seen:
         return ""

@@ -56,7 +56,7 @@ TABLES = {
         "Tingstad": None, "The Chalk Road": {"Barrow Badger": 4, "Mound Owl": 4, "Down Ram": 2}, "Kings' Row": {"Barrow Badger": 4, "Mound Owl": 3, "Thane Out of Bed": 3, "Kerbstone That Moved": 2, "The Horse He Was Buried With": 0}, "The Speaking Ground": {"Kerbstone That Moved": 4, "Mound Owl": 3, "Thane Out of Bed": 2, "The Ram That Nobody's Shorn": 0}, "The Long Barrow": {"Thane Out of Bed": 6, "Kerbstone That Moved": 3},
         "The Chalk Man": {"Barrow Badger": 4, "Down Ram": 4, "Mound Owl": 2}, "The Dogs' Mounds": {"Grave-Candle": 5, "Barrow Badger": 2}, "The Rope Sheds": {"Down Ram": 4, "Barrow Badger": 2}, "The Deep Graves": {"Grave-Candle": 5, "Kerbstone That Moved": 3}, "The Turned Stones": {"Thane Out of Bed": 4, "Mound Owl": 3, "The Twelfth Bearer": 0}, "The Dew Pond": {"Grass Adder": 7, "Mound Owl": 2}}},
 }
-_N = {"herb_dreamfoil": 3, "herb_mountain_silversage": 3, "herb_golden_sansam": 4, "ore_thorium": 4}
+_N = {"herb_dreamfoil": 3, "herb_starpetal_bloom": 3, "herb_golden_sansam": 4, "ore_thorium": 4}
 NODES = {"haugland": {"slots": 32, "active_percent": 0.42, "table": _N}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 

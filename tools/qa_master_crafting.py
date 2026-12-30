@@ -50,9 +50,12 @@ def main():
 
     # 1
     tiers = json.loads((ROOT / "data/professions/professions.json").read_text(encoding="utf-8"))["tiers"]
+    check(tiers[-1]["name"] == "Grandmaster" and tiers[-1]["cap"] == 350 and tiers[-1].get("needs_zone"), "the last rank isn't Thunvald's")
+    check(PM.tiers()[-1]["name"] == "Master" and PM.top_cap() == 325, "a trainer's talking about Grandmaster before Thunvald's open")
+    tiers = tiers[:-1]
     check(tiers[-1]["name"] == "Master" and tiers[-1]["cap"] == 325 and tiers[-1]["required_level"] == 60
           and tiers[-2]["name"] == "Artisan", f"the tiers end {[(t['name'], t['cap']) for t in tiers[-2:]]}")
-    check(Character.PROFESSION_TIER_CAPS[-1] == 325, "a character's caps stop short of Master")
+    check(Character.PROFESSION_TIER_CAPS[-2:] == (325, 350), "a character's caps stop short of Master")
     for lvl, want in ((60, True), (59, False)):
         with contextlib.redirect_stdout(io.StringIO()):
             ch = Character(name="QA", char_class="Warrior", level=lvl)

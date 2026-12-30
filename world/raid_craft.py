@@ -8,6 +8,8 @@ sold and mailed like any other material.
 from world.raid_tiers import NAMES, STEP, TIERS, index, raise_item
 
 SKILL = 325
+#: Thunvald's crafted epics (tools/build_thunvald_crafting.py) start at item level 86, and they take a Grandmaster and twice as many embers
+TIER_TWO, TIER_TWO_SKILL = 80, 350
 #: the lowest item level that can be raised: tier one's own crafted epics
 LOWEST = 72
 EMBER = {"uncharted": "uncharted_ember", "untamed": "untamed_ember", "unbound": "unbound_ember"}
@@ -31,7 +33,7 @@ def next_tier(item):
 def can_be_raised(item):
     """Is this a piece that embers work on at all?"""
     return (bool(getattr(item, "is_crafted", False)) and getattr(item, "rarity", "") == "epic" and next_tier(item) is not None
-            and int(getattr(item, "item_level", 0) or 0) - STEP * index(tier_of(item)) >= LOWEST and trade(item) is not None)
+            and base_level(item) >= LOWEST and trade(item) is not None)
 
 
 def trade(item):
@@ -39,11 +41,19 @@ def trade(item):
     return trade_of(item)
 
 
+def base_level(item):
+    return int(getattr(item, "item_level", 0) or 0) - STEP * index(tier_of(item))
+
+
+def skill_for(item):
+    return TIER_TWO_SKILL if base_level(item) >= TIER_TWO else SKILL
+
+
 def cost(item):
     """(the ember's material id, how many)"""
     wt = getattr(item, "weapon_type", None) or ""
     slot = "two_hand" if "_2h" in wt or wt in ("staff", "polearm") else str(getattr(item, "slot", "")).rstrip("12").rstrip("_")
-    return EMBER[next_tier(item)], COST.get(slot, SMALL)
+    return EMBER[next_tier(item)], COST.get(slot, SMALL) * (2 if base_level(item) >= TIER_TWO else 1)
 
 
 def why_not(character, item):
@@ -52,8 +62,8 @@ def why_not(character, item):
         return "Embers can't raise this one."
     t = trade(item)
     have = (getattr(character, "profession_skills", None) or {}).get(t, 0)
-    if have < SKILL:
-        return f"It takes {t.title()} {SKILL}, and you have {have}."
+    if have < skill_for(item):
+        return f"It takes {t.title()} {skill_for(item)}, and you have {have}."
     mat, n = cost(item)
     got = character.get_material_quantity(mat)
     if got < n:

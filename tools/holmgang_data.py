@@ -58,7 +58,7 @@ TABLES = {
         "Skjoldby": None, "The Near Shore": {"Ring Goat": 4, "Ringside Crab": 3, "Silver Otter": 3}, "The Hazel Ring": {"Duel-Sworn": 6, "Hired Second": 3, "The Umpire": 0}, "The Oath Stone": {"Mist Off the Lake": 5, "Duel-Sworn": 3}, "Second Thoughts": None, "The Seconds' Camp": {"Hired Second": 6, "Duel-Sworn": 3, "The Undefeated Goat": 0},
         "The Clear Water": {"Somebody's Reflection": 7, "Lake Eagle": 2}, "The Pairs": {"Duel-Sworn": 3, "Hired Second": 3, "Ringside Crab": 3, "Mist Off the Lake": 2}, "The Reed Isles": {"Silver Otter": 5, "Mist Off the Lake": 3, "The Shoal With the One Idea": 0}, "Nobody's Island": {"Lake Eagle": 3, "Ring Goat": 3, "Somebody's Reflection": 2}}},
 }
-_N = {"herb_dreamfoil": 3, "herb_golden_sansam": 3, "herb_mountain_silversage": 4, "ore_thorium": 4}
+_N = {"herb_dreamfoil": 3, "herb_golden_sansam": 3, "herb_starpetal_bloom": 4, "ore_thorium": 4}
 NODES = {"holmgang": {"slots": 32, "active_percent": 0.42, "table": _N}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 

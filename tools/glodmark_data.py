@@ -57,7 +57,7 @@ TABLES = {
         "Smidjeby": None, "The Clinker Road": {"Coal Goat": 5, "Hearth Salamander": 3}, "The Two Chimneys": {"Coal Goat": 5, "Hearth Salamander": 4, "The Goat Who Ate the Coals": 0}, "The Warm Steps": {"Hearth Salamander": 6, "Coal Goat": 2}, "The Ash Orchard": {"Cider Wasp": 5, "Apple Fox": 5, "The Fox With the Gold One": 0}, "The Linkyard": {"Works-Gate Guard": 6, "Slag That Got Away": 2},
         "The Black Glass": {"Black-Glass Beetle": 7, "Coal Goat": 1}, "The Long Pour": {"Works-Gate Guard": 5, "Slag That Got Away": 4}, "The Tip": {"Slag That Got Away": 7, "Hearth Salamander": 2, "The Star That Didn't Go Out": 0}, "The Red River": {"Slag That Got Away": 5, "Hearth Salamander": 4}}},
 }
-_N = {"herb_dreamfoil": 3, "herb_golden_sansam": 2, "herb_mountain_silversage": 3, "ore_thorium": 8}
+_N = {"herb_dreamfoil": 3, "herb_golden_sansam": 2, "herb_starpetal_bloom": 3, "ore_thorium": 8}
 NODES = {"glodmark": {"slots": 34, "active_percent": 0.42, "table": _N}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 

@@ -59,7 +59,7 @@ TABLES = {
         "Ankerfast": None, "The Quiet Camp": None, "The Great Links": {"Chainguard": 5, "Sky Lamprey": 4}, "The Pale Downs": {"Sky Lamprey": 5, "Pearl Ray": 4}, "The Gold Meres": {"Pearl Ray": 5, "Lantern Mite": 3}, "The Breathing Hill": {"Pearl Ray": 5, "Cloudveil Jelly": 4}, "The Lantern Reef": {"Lantern Mite": 6, "Cloudveil Jelly": 5, "Old Barnacleback": 0},
         "The Rib Road": {"Sky Lamprey": 5, "Pearl Ray": 3, "Skarvind": 0}, "The Red Cut": {"Red Cutter": 7, "Chainguard": 2}, "The Sleeping Fin": {"Cloudveil Jelly": 5, "Pearl Ray": 4, "Aurelisk, the Golden Ray": 0}, "The Drumfield": {"Loose Thunder": 7, "Chainguard": 2}}},
 }
-_N = {"herb_dreamfoil": 3, "herb_golden_sansam": 3, "herb_mountain_silversage": 4, "ore_thorium": 6}
+_N = {"herb_dreamfoil": 3, "herb_golden_sansam": 3, "herb_starpetal_bloom": 4, "ore_thorium": 6}
 NODES = {"hjarteslag": {"slots": 34, "active_percent": 0.42, "table": _N}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 

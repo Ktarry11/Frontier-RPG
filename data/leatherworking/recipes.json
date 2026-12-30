@@ -31880,6 +31880,488 @@
       ],
       "source": "vendor",
       "faction": "the_fold"
+    },
+    "thc_behemoth_boots": {
+      "name": "Behemoth-Hide Boots",
+      "inputs": {
+        "leather_behemoth": 10,
+        "bar_stormveined": 1
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "stat_template": "agi_physical",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "agility",
+        "flavor": "They've left some very deep footprints, and not by themselves.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Behemoth-Hide Boots",
+          "slot": "feet",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 34,
+            "stamina": 19
+          },
+          "secondary_stats": {
+            "attack_power": 88
+          },
+          "armor_value": 437,
+          "required_level": 60,
+          "sell_price": 22244,
+          "flavor_text": "They've left some very deep footprints, and not by themselves.",
+          "identity": "agility",
+          "icon_id": "gear_inv_boots_08"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_behemoth_coif": {
+      "name": "Behemoth-Hide Coif",
+      "inputs": {
+        "leather_behemoth": 12,
+        "bar_stormveined": 2
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "stat_template": "agi_physical",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "hunter_crit",
+        "flavor": "It's got an ear on. It isn't yours.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Behemoth-Hide Coif",
+          "slot": "head",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 33
+          },
+          "secondary_stats": {
+            "attack_power": 89,
+            "crit_chance_physical": 33
+          },
+          "armor_value": 854,
+          "required_level": 60,
+          "sell_price": 27378,
+          "flavor_text": "It's got an ear on. It isn't yours.",
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_helmet_19"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_behemoth_wraps": {
+      "name": "Behemoth-Hide Wraps",
+      "inputs": {
+        "leather_behemoth": 14,
+        "bar_stormveined": 2
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "wrist",
+        "stat_template": "int_caster",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "arcane_crit",
+        "flavor": "The runes had to be put on with a chisel.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Behemoth-Hide Wraps",
+          "slot": "wrist",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 25
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 115,
+            "crit_chance_spell": 38
+          },
+          "armor_value": 520,
+          "required_level": 60,
+          "sell_price": 18486,
+          "flavor_text": "The runes had to be put on with a chisel.",
+          "identity": "arcane_crit",
+          "icon_id": "gear_inv_bracer_10"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_behemoth_harness": {
+      "name": "Behemoth-Hide Harness",
+      "inputs": {
+        "leather_behemoth": 18,
+        "bar_stormveined": 3
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "agi_physical",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "bear",
+        "flavor": "You could be sat on, in that, and you'd only be annoyed.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Behemoth-Hide Harness",
+          "slot": "chest",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 95,
+            "agility": 63
+          },
+          "secondary_stats": {
+            "dodge_rating": 48
+          },
+          "armor_value": 752,
+          "required_level": 60,
+          "sell_price": 36973,
+          "flavor_text": "You could be sat on, in that, and you'd only be annoyed.",
+          "identity": "bear",
+          "icon_id": "gear_inv_chest_leather_02"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_drowned_jerkin": {
+      "name": "Four-Mile Jerkin",
+      "inputs": {
+        "leather_behemoth": 22,
+        "bar_stormveined": 4,
+        "gem_stormglass": 1,
+        "drowned_iron": 5
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "agi_physical",
+        "item_level": 86,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "rogue_crit",
+        "flavor": "Nothing's as quiet as four miles down.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Four-Mile Jerkin",
+          "slot": "chest",
+          "item_level": 86,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 70
+          },
+          "secondary_stats": {
+            "attack_power": 185,
+            "crit_chance_physical": 70
+          },
+          "armor_value": 1159,
+          "required_level": 60,
+          "sell_price": 69047,
+          "flavor_text": "Nothing's as quiet as four miles down.",
+          "identity": "rogue_crit",
+          "icon_id": "gear_epic_four_mile_jerkin",
+          "proc": {
+            "trigger": "on_weapon_swing",
+            "chance": 25,
+            "icd": 0,
+            "describe": "Your attacks have a 25% chance to take you a bit further down: 30 Attack Power for 8 turns, stacking up to 6 times.",
+            "apply_effect": {
+              "effect_id": "thc_four_miles",
+              "name": "Four Miles Down",
+              "effect_type": "buff",
+              "duration": 8,
+              "potency": 0,
+              "stat_mods": {
+                "attack_power": 30
+              },
+              "on_target": false,
+              "max_stacks": 6
+            }
+          }
+        }
+      },
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Moragh the Lurker",
+      "needs_zone": "Skarhavn"
+    },
+    "thc_hart_king_leggings": {
+      "name": "Leggings of the Hart-King",
+      "inputs": {
+        "leather_behemoth": 22,
+        "bar_stormveined": 4,
+        "gem_stormglass": 1,
+        "crown_gold": 5
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "int_caster",
+        "item_level": 86,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "arcane_crit",
+        "flavor": "There's a different month down each leg.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Leggings of the Hart-King",
+          "slot": "legs",
+          "item_level": 86,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 54
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 245,
+            "crit_chance_spell": 81
+          },
+          "armor_value": 1159,
+          "required_level": 60,
+          "sell_price": 69047,
+          "flavor_text": "There's a different month down each leg.",
+          "identity": "arcane_crit",
+          "icon_id": "gear_epic_leggings_of_the_hart_king",
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 25,
+            "icd": 0,
+            "describe": "Your damaging spells have a 25% chance to turn the month over: 12 Spell Power for 8 turns, stacking up to 6 times.",
+            "apply_effect": {
+              "effect_id": "thc_months",
+              "name": "Another Month",
+              "effect_type": "buff",
+              "duration": 8,
+              "potency": 0,
+              "stat_mods": {
+                "spell_power": 12
+              },
+              "on_target": false,
+              "max_stacks": 6
+            }
+          }
+        }
+      },
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Eirvind Hartsblood",
+      "needs_zone": "Skarhavn"
+    },
+    "thc_heartsong_hauberk": {
+      "name": "Heartsong Hauberk",
+      "inputs": {
+        "leather_behemoth": 22,
+        "bar_stormveined": 4,
+        "gem_stormglass": 1,
+        "cooled_iron_band": 5
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "spi_healer",
+        "item_level": 86,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "tide_healer",
+        "flavor": "It goes about once a minute, if you leave it be.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Heartsong Hauberk",
+          "slot": "chest",
+          "item_level": 86,
+          "rarity": "epic",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 68
+          },
+          "secondary_stats": {
+            "healing_power": 251,
+            "mp5": 14
+          },
+          "armor_value": 1854,
+          "required_level": 60,
+          "sell_price": 69047,
+          "flavor_text": "It goes about once a minute, if you leave it be.",
+          "identity": "tide_healer",
+          "icon_id": "gear_epic_heartsong_hauberk",
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 25,
+            "icd": 0,
+            "describe": "Your heals have a 25% chance to fall in with the heartbeat: 18 Healing Power for 8 turns, stacking up to 6 times.",
+            "apply_effect": {
+              "effect_id": "thc_heartbeat",
+              "name": "Once a Minute",
+              "effect_type": "buff",
+              "duration": 8,
+              "potency": 0,
+              "stat_mods": {
+                "healing_power": 18
+              },
+              "on_target": false,
+              "max_stacks": 6
+            }
+          }
+        }
+      },
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Perlind, the Pearl Warden",
+      "needs_zone": "Skarhavn"
+    },
+    "thc_black_tide_leggings": {
+      "name": "Blacktide Mail Leggings",
+      "inputs": {
+        "leather_behemoth": 22,
+        "bar_stormveined": 4,
+        "gem_stormglass": 1,
+        "drowned_iron": 5
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "agi_physical",
+        "item_level": 86,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "hunter_crit",
+        "flavor": "Four hundred voices, and they're all holding their breath.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Blacktide Mail Leggings",
+          "slot": "legs",
+          "item_level": 86,
+          "rarity": "epic",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 70
+          },
+          "secondary_stats": {
+            "attack_power": 185,
+            "crit_chance_physical": 70
+          },
+          "armor_value": 1854,
+          "required_level": 60,
+          "sell_price": 69047,
+          "flavor_text": "Four hundred voices, and they're all holding their breath.",
+          "identity": "hunter_crit",
+          "icon_id": "gear_epic_blacktide_mail_leggings"
+        }
+      },
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Velissa Blacktide",
+      "needs_zone": "Skarhavn"
     }
   }
 }

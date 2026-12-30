@@ -32105,6 +32105,479 @@
       ],
       "source": "vendor",
       "faction": "the_fold"
+    },
+    "thc_stormveined_greaves": {
+      "name": "Stormveined Greaves",
+      "inputs": {
+        "bar_stormveined": 8
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "stat_template": "str_physical",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "strength_hit",
+        "flavor": "They spark when you're in a hurry.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Stormveined Greaves",
+          "slot": "feet",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 28
+          },
+          "secondary_stats": {
+            "attack_power": 75,
+            "hit_rating": 28
+          },
+          "armor_value": 1049,
+          "required_level": 60,
+          "sell_price": 22244,
+          "flavor_text": "They spark when you're in a hurry.",
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_boots_plate_05"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_stormveined_girdle": {
+      "name": "Stormveined Girdle",
+      "inputs": {
+        "bar_stormveined": 7
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "waist",
+        "stat_template": "str_physical",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "tank",
+        "flavor": "It hums against your ribs. You'll miss it when it's off.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Stormveined Girdle",
+          "slot": "waist",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 59,
+            "strength": 23
+          },
+          "secondary_stats": {
+            "defense_rating": 46
+          },
+          "armor_value": 1049,
+          "required_level": 60,
+          "sell_price": 18822,
+          "flavor_text": "It hums against your ribs. You'll miss it when it's off.",
+          "identity": "tank",
+          "icon_id": "gear_inv_belt_10"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_stormveined_warhelm": {
+      "name": "Stormveined Warhelm",
+      "inputs": {
+        "bar_stormveined": 14,
+        "gem_stormglass": 1
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "stat_template": "str_int_hybrid",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "crusader",
+        "flavor": "It's a good helm, in any weather, and it's usually brought some.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Stormveined Warhelm",
+          "slot": "head",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 45,
+            "intellect": 45
+          },
+          "secondary_stats": {
+            "attack_power": 118
+          },
+          "armor_value": 1527,
+          "required_level": 60,
+          "sell_price": 29578,
+          "flavor_text": "It's a good helm, in any weather, and it's usually brought some.",
+          "identity": "crusader",
+          "icon_id": "gear_inv_helmet_61"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_stormveined_longblade": {
+      "name": "Stormveined Longblade",
+      "inputs": {
+        "bar_stormveined": 16,
+        "gem_stormglass": 1
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "stat_template": "str_physical",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "strength_haste",
+        "flavor": "There's a flash, and then there's the sword.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "sword_1h",
+        "item": {
+          "name": "Stormveined Longblade",
+          "slot": "main_hand",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "sword_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 52
+          },
+          "secondary_stats": {
+            "attack_power": 137,
+            "haste": 43
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 35124,
+          "flavor_text": "There's a flash, and then there's the sword.",
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_sword_29",
+          "weapon_damage_min": 373,
+          "weapon_damage_max": 505,
+          "attack_speed": 2.5,
+          "block_value": 0
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "thc_band_breaker_plate": {
+      "name": "Breastplate of the Broken Bands",
+      "inputs": {
+        "bar_stormveined": 20,
+        "gem_stormglass": 2,
+        "cooled_iron_band": 5
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "str_physical",
+        "item_level": 86,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "strength_crit",
+        "flavor": "There used to be four of them, and they'd gone round something. Now they go round you.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Breastplate of the Broken Bands",
+          "slot": "chest",
+          "item_level": 86,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 70
+          },
+          "secondary_stats": {
+            "attack_power": 185,
+            "crit_chance_physical": 70
+          },
+          "armor_value": 2782,
+          "required_level": 60,
+          "sell_price": 69047,
+          "flavor_text": "There used to be four of them, and they'd gone round something. Now they go round you.",
+          "identity": "strength_crit",
+          "icon_id": "gear_epic_breastplate_of_the_broken_bands",
+          "proc": {
+            "trigger": "on_weapon_swing",
+            "chance": 15,
+            "icd": 4,
+            "describe": "Your attacks have a 15% chance to break a band: 12% critical strike for 4 turns. Can't happen again for 4 turns.",
+            "apply_effect": {
+              "effect_id": "thc_a_band_goes",
+              "name": "A Band Goes",
+              "effect_type": "buff",
+              "duration": 4,
+              "potency": 0,
+              "stat_mods": {
+                "crit_rating": 120
+              },
+              "on_target": false,
+              "max_stacks": 1
+            }
+          }
+        }
+      },
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Vargrind, the Iron Warden",
+      "needs_zone": "Skarhavn"
+    },
+    "thc_oath_iron_legguards": {
+      "name": "Oath-Iron Legguards",
+      "inputs": {
+        "bar_stormveined": 20,
+        "gem_stormglass": 2,
+        "crown_gold": 5
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "str_physical",
+        "item_level": 86,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "tank",
+        "flavor": "They'd never let anybody by. They've promised.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Oath-Iron Legguards",
+          "slot": "legs",
+          "item_level": 86,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 149,
+            "strength": 59
+          },
+          "secondary_stats": {
+            "defense_rating": 119
+          },
+          "armor_value": 2782,
+          "required_level": 60,
+          "sell_price": 69047,
+          "flavor_text": "They'd never let anybody by. They've promised.",
+          "identity": "tank",
+          "icon_id": "gear_epic_oath_iron_legguards",
+          "proc": {
+            "trigger": "on_damage_taken",
+            "chance": 20,
+            "icd": 5,
+            "describe": "When you're struck you have a 20% chance to keep your promise: 8% less damage taken for 4 turns. Can't happen again for 5 turns.",
+            "apply_effect": {
+              "effect_id": "thc_promised",
+              "name": "I Promised",
+              "effect_type": "buff",
+              "duration": 4,
+              "potency": 0,
+              "stat_mods": {
+                "damage_taken_pct": -0.08
+              },
+              "on_target": false,
+              "max_stacks": 1
+            }
+          }
+        }
+      },
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Vardulf Chainbearer",
+      "needs_zone": "Skarhavn"
+    },
+    "thc_unforged_blade": {
+      "name": "The Blade That Wasn't",
+      "inputs": {
+        "bar_stormveined": 20,
+        "gem_stormglass": 2,
+        "unforged_link": 5
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "stat_template": "str_physical",
+        "item_level": 86,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "strength_hit",
+        "flavor": "Look at it from the one side, and you're only holding a handle.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "sword_2h",
+        "item": {
+          "name": "The Blade That Wasn't",
+          "slot": "main_hand",
+          "item_level": 86,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 136
+          },
+          "secondary_stats": {
+            "attack_power": 363,
+            "hit_rating": 136
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 86309,
+          "flavor_text": "Look at it from the one side, and you're only holding a handle.",
+          "identity": "strength_hit",
+          "icon_id": "gear_epic_the_blade_that_wasnt",
+          "weapon_damage_min": 774,
+          "weapon_damage_max": 1047,
+          "attack_speed": 3.3,
+          "block_value": 0,
+          "proc": {
+            "trigger": "on_weapon_swing",
+            "chance": 12,
+            "icd": 3,
+            "extra_attack": true,
+            "describe": "12% chance on each attack for the side that isn't there to land as well, and you attack again at once. Can't happen again for 3 turns."
+          }
+        }
+      },
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Haldan, the Forge King",
+      "needs_zone": "Skarhavn"
+    },
+    "thc_dawn_warden_helm": {
+      "name": "Helm of the Open Window",
+      "inputs": {
+        "bar_stormveined": 17,
+        "gem_stormglass": 2,
+        "crown_gold": 5
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "stat_template": "spi_healer",
+        "item_level": 86,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "plate_healer",
+        "flavor": "Somebody's left a light on in it.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Helm of the Open Window",
+          "slot": "head",
+          "item_level": 86,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 58
+          },
+          "secondary_stats": {
+            "healing_power": 213,
+            "mp5": 11
+          },
+          "armor_value": 2354,
+          "required_level": 60,
+          "sell_price": 55238,
+          "flavor_text": "Somebody's left a light on in it.",
+          "identity": "plate_healer",
+          "icon_id": "gear_epic_helm_of_the_open_window"
+        }
+      },
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Aurvald, Light of Lysby",
+      "needs_zone": "Skarhavn"
     }
   }
 }

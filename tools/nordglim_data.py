@@ -56,7 +56,7 @@ TABLES = {
         "Farandby": None, "The South Marker": {"Line Wolf": 5, "Glim Elk": 3}, "The Great Window": {"Ice-Window Newt": 5, "Glim Moth": 5, "The Owl That's Only There When It's Light": 0}, "The Dark Patch": {"Dark That Got Out": 7, "Line Wolf": 1}, "The Standing Herd": {"Glim Elk": 4, "Line Wolf": 3, "The Elk at the Very Front": 0},
         "The Shed Wood": {"Glim Elk": 5, "Glim Moth": 3}, "The Breathing Holes": {"Ice-Window Newt": 7, "Wind With Somewhere to Be": 1}, "The Drum Hills": {"White Mammoth": 5, "Wind With Somewhere to Be": 4, "The Mammoth Who Forgot One Thing": 0}, "The Last Fire": {"Wind With Somewhere to Be": 5, "Line Wolf": 3}, "The Long Track": {"Glim Elk": 4, "Line Wolf": 4, "Wind With Somewhere to Be": 2}}},
 }
-_N = {"herb_dreamfoil": 3, "herb_golden_sansam": 3, "herb_mountain_silversage": 5, "ore_thorium": 4}
+_N = {"herb_dreamfoil": 3, "herb_golden_sansam": 3, "herb_starpetal_bloom": 5, "ore_thorium": 4}
 NODES = {"nordglim": {"slots": 34, "active_percent": 0.42, "table": _N}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 

@@ -1309,16 +1309,17 @@
       "material_type": "cloth",
       "tier": "endgame",
       "skill_range": [
+        325,
         340,
-        365,
-        385,
-        415
+        355,
+        370
       ],
-      "sell_price": 577,
+      "sell_price": 420,
       "stack_limit": 20,
       "profession": "tailoring",
       "icon_id": "cloth_stormweave",
-      "description": "Slate-grey cloth threaded with blue lightning."
+      "description": "Slate-grey cloth threaded with blue lightning.",
+      "needs_zone": "Skarhavn"
     },
     "cloth_lightwoven": {
       "name": "Lightwoven Cloth",
@@ -1885,16 +1886,17 @@
       "material_type": "leather",
       "tier": "endgame",
       "skill_range": [
-        360,
-        380,
-        395,
-        410
+        325,
+        340,
+        355,
+        370
       ],
-      "sell_price": 646,
+      "sell_price": 460,
       "stack_limit": 20,
       "profession": "leatherworking",
       "icon_id": "leather_behemoth",
-      "description": "Huge thick grey-brown wrinkled leather from a behemoth."
+      "description": "It's off something as big as a barn. It's as thick as your hand, and it's been rained on by experts.",
+      "needs_zone": "Skarhavn"
     },
     "leather_manticore": {
       "name": "Manticore Leather",
@@ -2541,16 +2543,17 @@
       "material_type": "bolt",
       "tier": "endgame",
       "skill_range": [
-        350,
-        375,
-        395,
-        425
+        330,
+        345,
+        360,
+        375
       ],
-      "sell_price": 1357,
+      "sell_price": 1300,
       "stack_limit": 20,
       "profession": "tailoring",
       "icon_id": "bolt_stormweave",
-      "description": "Stormweave Cloth woven into a tight bolt ready for tailoring."
+      "description": "Stormweave Cloth woven into a tight bolt ready for tailoring.",
+      "needs_zone": "Skarhavn"
     },
     "bolt_lightwoven": {
       "name": "Bolt of Lightwoven Cloth",
@@ -4372,32 +4375,34 @@
       "material_type": "ore",
       "tier": "endgame",
       "skill_range": [
-        345,
-        365,
-        380,
-        395
+        325,
+        340,
+        355,
+        370
       ],
-      "sell_price": 660,
+      "sell_price": 460,
       "stack_limit": 20,
       "profession": "mining",
       "icon_id": "stormveined",
-      "description": "Hums faintly. Nobody leaves it near a compass."
+      "description": "Blue-gray rock with a vein of lightning down the middle, and it's still going. It hums. Thunvald's full of it, and nobody leaves it near a compass.",
+      "needs_zone": "Skarhavn"
     },
     "bar_stormveined": {
       "name": "Stormveined Bar",
       "material_type": "bar",
       "tier": "endgame",
       "skill_range": [
-        345,
-        365,
-        380,
-        395
+        325,
+        340,
+        355,
+        370
       ],
-      "sell_price": 1319,
+      "sell_price": 920,
       "stack_limit": 20,
       "profession": "mining",
       "icon_id": "stormveined",
-      "description": "Refined stormveined."
+      "description": "You've got to pour it in between the flashes. It's lighter than steel, and your hair stands up.",
+      "needs_zone": "Skarhavn"
     },
     "ore_sylvanite": {
       "name": "Sylvanite Ore",
@@ -25134,6 +25139,127 @@
       "icon_id": "cooled_iron_band",
       "source": "raid",
       "description": "Black iron that's been bent back and forth once a minute for eight hundred years. It's still warm on the inside."
+    },
+    "herb_starpetal_bloom": {
+      "name": "Starpetal Bloom",
+      "material_type": "herb",
+      "profession": "herbalism",
+      "tier": "endgame",
+      "skill_range": [
+        325,
+        340,
+        355,
+        370
+      ],
+      "sell_price": 560,
+      "stack_limit": 20,
+      "icon_id": "starpetal_bloom",
+      "description": "It only opens above the clouds, and it shuts if you talk to it. There's a bit of light left on your fingers afterward.",
+      "needs_zone": "Skarhavn"
+    },
+    "enchant_bracer_storm_grip": {
+      "name": "Enchant Bracer: Grip of the Storm",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "stack_limit": 20,
+      "sell_price": 2400,
+      "icon_id": "enchant_scroll_bracer_agi_greater",
+      "description": "A scroll holding an enchantment for bracers. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_chest_giants_breath": {
+      "name": "Enchant Chest: Giant's Breath",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "stack_limit": 20,
+      "sell_price": 2400,
+      "icon_id": "enchant_scroll_chest_devotion_greater",
+      "description": "A scroll holding an enchantment for chests. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_ring_starpetal": {
+      "name": "Enchant Ring: Starpetal",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "stack_limit": 20,
+      "sell_price": 2400,
+      "icon_id": "enchant_scroll_gloves_agi_greater",
+      "description": "A scroll holding an enchantment for rings. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_weapon_held_breath": {
+      "name": "Enchant Weapon: The Space Before the Thunder",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "stack_limit": 20,
+      "sell_price": 2400,
+      "icon_id": "enchant_scroll_weapon_agi_greater",
+      "description": "A scroll holding an enchantment for weapons. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_weapon_her_song": {
+      "name": "Enchant Weapon: What She Was Singing",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "stack_limit": 20,
+      "sell_price": 2400,
+      "icon_id": "enchant_scroll_weapon_agi_greater",
+      "description": "A scroll holding an enchantment for weapons. Read it onto gear with the Enchant button in your bags."
+    },
+    "enchant_weapon_every_window": {
+      "name": "Enchant Weapon: A Light in Every Window",
+      "material_type": "enchant_scroll",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "stack_limit": 20,
+      "sell_price": 2400,
+      "icon_id": "enchant_scroll_weapon_agi_greater",
+      "description": "A scroll holding an enchantment for weapons. Read it onto gear with the Enchant button in your bags."
+    },
+    "rune_focus_4": {
+      "name": "Storm-Cut Rune of Focus",
+      "material_type": "rune",
+      "profession": "runecrafting",
+      "tier": "endgame",
+      "description": "You deal 14% more damage. But your area attacks do 40% less. Imprint it on a soul (level 60) from the Soul screen.",
+      "stack_limit": 5,
+      "sell_price": 2600,
+      "icon_id": "rune_focus_4",
+      "needs_zone": "Skarhavn"
+    },
+    "rune_serenity_4": {
+      "name": "Storm-Cut Rune of Serenity",
+      "material_type": "rune",
+      "profession": "runecrafting",
+      "tier": "endgame",
+      "description": "Your heals cost 24% less. But your heals are 11% weaker. Imprint it on a soul (level 60) from the Soul screen.",
+      "stack_limit": 5,
+      "sell_price": 2600,
+      "icon_id": "rune_serenity_4",
+      "needs_zone": "Skarhavn"
+    },
+    "rune_bulwark_4": {
+      "name": "Storm-Cut Rune of Bulwark",
+      "material_type": "rune",
+      "profession": "runecrafting",
+      "tier": "endgame",
+      "description": "You take 15% less physical damage. But you take 10% more magic damage. Imprint it on a soul (level 60) from the Soul screen.",
+      "stack_limit": 5,
+      "sell_price": 2600,
+      "icon_id": "rune_bulwark_4",
+      "needs_zone": "Skarhavn"
+    },
+    "rune_rupture_4": {
+      "name": "Storm-Cut Rune of Rupture",
+      "material_type": "rune",
+      "profession": "runecrafting",
+      "tier": "endgame",
+      "description": "Your attacks have a chance to tear for 220 more damage. But abilities cost 12% more. Imprint it on a soul (level 60) from the Soul screen.",
+      "stack_limit": 5,
+      "sell_price": 2600,
+      "icon_id": "rune_rupture_4",
+      "needs_zone": "Skarhavn"
     }
   }
 }

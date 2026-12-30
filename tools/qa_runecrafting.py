@@ -84,8 +84,8 @@ def main():
             check(rows[0]["level"] == 60, f"{fam}: a dungeon's own rune below level 60")
             continue
         check([r["rank"] for r in rows] in ([1, 2, 3], [1, 2, 3, 4]), f"{fam}: ranks {[r['rank'] for r in rows]}")
-        check(all(r.get("raid") and r["level"] == 60 and not r["capstone"] for r in four),
-              f"{fam}: a rank four that isn't a raid's level 60 rune")
+        check(all((r.get("raid") or mats[f"rune_{fam}_4"].get("needs_zone")) and r["level"] == 60 and not r["capstone"] for r in four),
+              f"{fam}: a rank four that isn't a raid's, or Thunvald's, level 60 rune")
         check(all(a["level"] < b["level"] for a, b in zip(rows, rows[1:])), f"{fam}: levels don't rise")
         if rows[0]["capstone"]:
             ce = [r["capstone_effect"] for r in rows]

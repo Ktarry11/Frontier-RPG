@@ -57,7 +57,7 @@ TABLES = {
         "Fangnett": None, "The Bottom of the Pool": {"Ceiling Bat": 4, "Net Moth": 4}, "The Found Shelf": {"Net Moth": 5, "Root Spider": 2, "The Stone That You Dropped": 0}, "The Coffin Loft": {"Ceiling Bat": 6, "Net Moth": 2}, "The Umbrella Yard": {"Slag on Its Way Down": 8}, "The White Curtain": {"Sand That Missed": 8},
         "The Down-Growing Wood": {"Root Spider": 5, "Goat on the Ceiling": 5, "The Moth They Took for the Moon": 0}, "Where the Rain Starts": {"Wind From Underneath": 6, "Goat on the Ceiling": 2, "The Ornament That Nobody Owned Up To": 0}, "The Dropped Stitch": {"Net Moth": 5, "Root Spider": 5}, "The Hollow Root": {"Root Spider": 5, "Ceiling Bat": 3}}},
 }
-_N = {"herb_dreamfoil": 6, "herb_golden_sansam": 4, "herb_mountain_silversage": 3, "ore_thorium": 3}
+_N = {"herb_dreamfoil": 6, "herb_golden_sansam": 4, "herb_starpetal_bloom": 3, "ore_thorium": 3}
 NODES = {"dypnatt": {"slots": 28, "active_percent": 0.42, "table": _N}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 

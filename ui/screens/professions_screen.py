@@ -26,9 +26,8 @@ from world.gathering_manager import TIER_SKILL_CAPS, MATERIAL_TYPE_FOLDERS, get_
 
 
 def _top_cap():
-    """The highest skill cap a trainer sells (Master, 325, since 18 Nov 2026)."""
-    from entities.character import Character
-    return Character.PROFESSION_TIER_CAPS[-1]
+    """The highest skill cap a trainer sells (Master, 325, and Grandmaster, 350, once Thunvald's open)."""
+    return profession_manager.top_cap()
 from world.smelting_manager import get_smelting_manager
 from world.blacksmithing_manager import get_blacksmithing_manager
 from world.crafting_manager import get_crafting_manager
@@ -711,7 +710,9 @@ class ProfessionsScreen(BaseScreen):
             recipes = self.own_managers[profession].recipes
         else:
             recipes = self.crafting_manager.all_recipes(profession)
-        return sorted(recipes.items(), key=lambda kv: kv[1].get("skill_required", 0))
+        from world.recipe_manager import shut
+        known = getattr(self.state_manager.player, "known_recipes", ())
+        return sorted(((k, r) for k, r in recipes.items() if k in known or not shut(r)), key=lambda kv: kv[1].get("skill_required", 0))
 
     def _what_it_makes(self, out):
         """The lines of the card for a row that makes a gem, a material, something to use, or a broken-up ore."""

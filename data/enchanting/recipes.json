@@ -8581,6 +8581,157 @@
       "source": "drop",
       "sea": true,
       "found_on": "The Guest Who Brought It"
+    },
+    "sea_enchant_bracer_storm_grip": {
+      "name": "Enchant Bracer: Grip of the Storm",
+      "inputs": {
+        "eclipse_essence": 8,
+        "herb_starpetal_bloom": 4
+      },
+      "skill_required": 330,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_bracer_storm_grip"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        330,
+        335,
+        340,
+        345
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_chest_giants_breath": {
+      "name": "Enchant Chest: Giant's Breath",
+      "inputs": {
+        "eclipse_essence": 10,
+        "herb_starpetal_bloom": 6
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_chest_giants_breath"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_ring_starpetal": {
+      "name": "Enchant Ring: Starpetal",
+      "inputs": {
+        "eclipse_essence": 10,
+        "herb_starpetal_bloom": 8,
+        "gem_stormglass": 1
+      },
+      "skill_required": 344,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_starpetal"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        344,
+        349,
+        354,
+        359
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_weapon_held_breath": {
+      "name": "Enchant Weapon: The Space Before the Thunder",
+      "inputs": {
+        "eclipse_essence": 16,
+        "gem_stormglass": 3,
+        "unforged_link": 5
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_held_breath"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "High King Eystein",
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_weapon_her_song": {
+      "name": "Enchant Weapon: What She Was Singing",
+      "inputs": {
+        "eclipse_essence": 16,
+        "gem_stormglass": 3,
+        "cooled_iron_band": 5
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_her_song"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Blodvarr, the Red Tide",
+      "needs_zone": "Skarhavn"
+    },
+    "sea_enchant_weapon_every_window": {
+      "name": "Enchant Weapon: A Light in Every Window",
+      "inputs": {
+        "eclipse_essence": 16,
+        "gem_stormglass": 3,
+        "crown_gold": 5
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_every_window"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Aurvald, the Lantern King",
+      "needs_zone": "Skarhavn"
     }
   }
 }

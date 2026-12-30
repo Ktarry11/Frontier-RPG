@@ -57,7 +57,7 @@ TABLES = {
         "Taubo": None, "The Flower Alp": {"Alp Bee": 5, "Alp Badger": 4, "Ledge Goat": 2, "The Goat on the Ledge That Isn't There": 0}, "The Switchbacks": {"Ledge Goat": 4, "Rope-Cutter Crow": 5, "Small Avalanche": 1}, "The Halfway Stone": {"Rope-Cutter Crow": 4, "Cornice Cat": 3}, "The Pin": {"Rope-Cutter Crow": 5, "Ledge Goat": 3, "The Eagle Who Lives Underneath You": 0},
         "The Blue Fall": {"Small Avalanche": 6, "Cornice Cat": 3}, "The Cold Shoulder": {"Cornice Cat": 5, "Small Avalanche": 4, "The Snowman Nobody Built": 0}, "The Last Hut": {"View-Keeper": 7, "Small Avalanche": 1}, "The Knife": {"View-Keeper": 4, "Small Avalanche": 3}, "The Top": None}},
 }
-_N = {"herb_dreamfoil": 4, "herb_golden_sansam": 3, "herb_mountain_silversage": 6, "ore_thorium": 5}
+_N = {"herb_dreamfoil": 4, "herb_golden_sansam": 3, "herb_starpetal_bloom": 6, "ore_thorium": 5}
 NODES = {"isbrodd": {"slots": 34, "active_percent": 0.42, "table": _N}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 

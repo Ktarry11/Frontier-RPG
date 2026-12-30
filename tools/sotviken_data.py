@@ -59,7 +59,7 @@ TABLES = {
         "Lysby": None, "The Lamp Road": {"Rosehorn Hare": 5, "Harvest Gull": 3}, "The White Basin": {"Quay Reaver": 5, "Harvest Gull": 5, "The Ghost Skimmer": 0}, "The Ropewalk": {"Lamplight Watchman": 5, "Hunting Hook": 3}, "The Try-Works": {"Renderer's Hound": 6, "Lamplight Watchman": 3},
         "The Tenter Fields": {"Quay Reaver": 5, "Harvest Gull": 4, "Old Fatwing": 0}, "The Red Gardens": {"Bloodrose Walker": 7, "Rosehorn Hare": 3, "The First Rose": 0}, "The Throwers' Rock": {"Hunting Hook": 8}, "The Old Slip": {"Quay Reaver": 5, "Harvest Gull": 3}, "The Sweepings": {"Renderer's Hound": 5, "Bloodrose Walker": 3}}},
 }
-_N = {"herb_dreamfoil": 3, "herb_golden_sansam": 3, "herb_mountain_silversage": 3, "ore_thorium": 7}
+_N = {"herb_dreamfoil": 3, "herb_golden_sansam": 3, "herb_starpetal_bloom": 3, "ore_thorium": 7}
 NODES = {"sotviken": {"slots": 34, "active_percent": 0.42, "table": _N}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 

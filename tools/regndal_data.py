@@ -59,7 +59,7 @@ TABLES = {
         "The Fern Stair": {"Moss-Coat Cat": 4, "Rain-Caller": 3, "Strangler Vine": 2, "The Cat That's Gone to Seed": 0}, "The Dry": None, "Old Drip": {"Bough Ape": 5, "Strangler Vine": 3, "The Fig That Ate Its Tree": 0}, "The Croc Shallows": {"Fern-Backed Croc": 5, "Snake-Eating Bird": 3, "Puff-Throat Frog": 2, "The Hill That Went for a Drink": 0},
         "The Gutter": {"Puff-Throat Frog": 5, "Snake-Eating Bird": 2, "Bough Ape": 2}, "The Orchid Walk": {"Strangler Vine": 5, "Snake-Eating Bird": 3, "Moss-Coat Cat": 2}}},
 }
-_N = {"herb_dreamfoil": 4, "herb_golden_sansam": 5, "herb_mountain_silversage": 2, "ore_thorium": 3}
+_N = {"herb_dreamfoil": 4, "herb_golden_sansam": 5, "herb_starpetal_bloom": 2, "ore_thorium": 3}
 NODES = {"regndal": {"slots": 34, "active_percent": 0.42, "table": _N}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 

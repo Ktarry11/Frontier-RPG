@@ -3853,6 +3853,70 @@
       "procs": [],
       "text": "Your pets and summons do 30% more damage. But you deal 8% less yourself.",
       "raid": "fallen_bluff"
+    },
+    "rune_focus_4": {
+      "name": "Storm-Cut Rune of Focus",
+      "family": "focus",
+      "rank": 4,
+      "capstone": false,
+      "role": "damage",
+      "level": 60,
+      "effects": {
+        "all_damage": 0.14,
+        "aoe_damage": -0.4
+      },
+      "procs": [],
+      "text": "You deal 14% more damage. But your area attacks do 40% less."
+    },
+    "rune_serenity_4": {
+      "name": "Storm-Cut Rune of Serenity",
+      "family": "serenity",
+      "rank": 4,
+      "capstone": false,
+      "role": "healing",
+      "level": 60,
+      "effects": {
+        "heal_cost_pct": 0.24,
+        "healing_done": -0.11
+      },
+      "procs": [],
+      "text": "Your heals cost 24% less. But your heals are 11% weaker."
+    },
+    "rune_bulwark_4": {
+      "name": "Storm-Cut Rune of Bulwark",
+      "family": "bulwark",
+      "rank": 4,
+      "capstone": false,
+      "role": "tank",
+      "level": 60,
+      "effects": {
+        "physical_damage_taken_pct": -0.15,
+        "magic_damage_taken_pct": 0.1
+      },
+      "procs": [],
+      "text": "You take 15% less physical damage. But you take 10% more magic damage."
+    },
+    "rune_rupture_4": {
+      "name": "Storm-Cut Rune of Rupture",
+      "family": "rupture",
+      "rank": 4,
+      "capstone": false,
+      "role": "damage",
+      "level": 60,
+      "effects": {
+        "all_ability_cost_pct": -0.12
+      },
+      "procs": [
+        {
+          "trigger": "on_damage_cast",
+          "chance": 15,
+          "icd": 0,
+          "describe": "Your attacks can tear the target for 220 more damage.",
+          "damage_flat": 220,
+          "school": "physical"
+        }
+      ],
+      "text": "Your attacks have a chance to tear for 220 more damage. But abilities cost 12% more."
     }
   }
 }

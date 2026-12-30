@@ -105,7 +105,7 @@ WEEKLIES = {
         "There's all of them! There's Ivar, there's my thumb, there's a foot that I've never seen before. He'd *polished* them. I'll say that for him, he'd kept them lovely.\n\nHe'll be back. That sort always is, there's always another carpet. I've put a "
         "ticket on my own drawers. It says, 'Not for sale,' and I've underlined it twice."),
     "thw_the_last_of_them": (
-        "He Was Very Polite", "thf_kagemori", "hlm_nobody", "hlm_the_other_end_of_the_log",
+        "He Bowed First", "thf_kagemori", "hlm_nobody", "hlm_the_other_end_of_the_log",
         "Sit down, sit down, I've had a visitor. I had *two* in one year. He asked if the seat was taken. I said that it wasn't, and he sat on the other end, and we had a very nice evening. I told him what I'd said at the dinner. And he laughed, and nobody's ever laughed at it before. He's come from "
         "a long way off, and he's had four hundred fights, and he's won all of them, and he's so tired of it that he can hardly pick up his cup. He thought that he'd find somebody here. I said that I'd ask. I'd do it myself, only I lost the one that I had. He's "
         "out on the grass. I think that he'd like you.",

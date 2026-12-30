@@ -126,6 +126,7 @@ def _slug(name):
 def recipes():
     """[(profession, recipe_id, recipe)] for every recipe the open world can teach. Secret recipes (a hidden
     seller's, or anything marked secret), faction-locked hidden ones and content staged past 60 are left out."""
+    from world.recipe_manager import shut
     out = []
     nested = _load("data/crafting/recipes.json").get("professions", {})
     for prof, g in nested.items():
@@ -138,7 +139,7 @@ def recipes():
     for prof, rid, r in out:
         if rid.startswith("_") or rid.startswith("secret") or r.get("secret") or r.get("sold_by"):
             continue
-        if r.get("staged_post_60"):
+        if r.get("staged_post_60") or shut(r):
             continue
         keep.append((prof, rid, r))
     return keep
@@ -200,7 +201,8 @@ def _hidden_zone_slugs():
 def _raw_sources():
     """Material ids the open world hands out raw (gathered, fished, dropped, skinned, prospected)."""
     ok = set()
-    hidden = _hidden_zone_slugs()
+    from world.zone_gates import ZONE_NEEDS_RAID, sealed
+    hidden = _hidden_zone_slugs() | {_slug(z) for z in ZONE_NEEDS_RAID if sealed(z)}
     for zone, z in (_load("data/gathering/node_pools.json").get("zones") or {}).items():
         if _slug(zone) in hidden:
             continue
@@ -227,7 +229,7 @@ def _raw_sources():
     ok.update((_load("data/creatures/sea_mob_materials.json").get("materials") or {}).keys())
     try:
         from entities.material_tiers import SEA_POOLS, MULGORE_POOLS
-        for pools in list(SEA_POOLS.values()) + [MULGORE_POOLS]:
+        for pools in [p for k, p in SEA_POOLS.items() if k != "sky" or not sealed("Skarhavn")] + [MULGORE_POOLS]:
             for table in pools.values():
                 ok.update(table.keys())
     except Exception:
@@ -705,6 +707,7 @@ def warm():
 
 def _entries_job():
     from world.market import goods as G
+    from world.recipe_manager import shut
     out = {}
     vendor = _vendor_stock()
     yield
@@ -713,7 +716,7 @@ def _entries_job():
     mats = materials()
     for mid, m in mats.items():
         yield
-        if mid not in ok or mid in vendor or m.get("secret"):
+        if mid not in ok or mid in vendor or m.get("secret") or shut(m):
             continue
         from world.rep_items import is_rep_key
         if is_rep_key(mid):

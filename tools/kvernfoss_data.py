@@ -55,7 +55,7 @@ TABLES = {
         "Kvernfoss": None, "Courting Rock": None, "The Headrace": {"Race Otter": 5, "Loose Water": 3, "Wheel-Pit Crab": 3}, "The Millpond": {"Weir Heron": 4, "Wheel-Pit Crab": 4, "Race Otter": 2, "The Pike That Nobody Mentions": 0}, "The Drying Green": {"Flour Moth": 4, "Spray Toad": 3}, "The White Bank": {"Heap of Flour": 6, "Flour Moth": 4},
         "The Trout Stair": {"Weir Heron": 6, "Spray Toad": 3, "Loose Water": 2, "The One-Legged Heron": 0}, "The Water Meadows": {"Spray Toad": 6, "Weir Heron": 3, "The Tenth Mill": 0}, "The Ninth Mill's Yard": {"Slipped Cog": 7, "Wheel-Pit Crab": 2}, "The Last Fall": {"Warm Eel": 6, "Loose Water": 4}}},
 }
-_N = {"herb_dreamfoil": 3, "herb_mountain_silversage": 4, "herb_golden_sansam": 3, "ore_thorium": 4}
+_N = {"herb_dreamfoil": 3, "herb_starpetal_bloom": 4, "herb_golden_sansam": 3, "ore_thorium": 4}
 NODES = {"kvernfoss": {"slots": 32, "active_percent": 0.42, "table": _N}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 

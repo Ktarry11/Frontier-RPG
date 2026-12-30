@@ -45,7 +45,7 @@ LOOT = {
          proc("on_damage_cast", 14, 4, "Your damaging spells have a 14% chance to bring the Tide in, striking up to 3 other enemies for 45% as much as frost damage. Can't happen again for 4 turns.", splash_damage={"pct": 0.45, "school": "frost", "max_targets": 3})),
     ],
     SVERKER: [
-        ("Handkerchief of State", "back", "cloth", "w_mp5", "It's four yards across, and it's never once been dry.", N),
+        ("Handkerchief of State", "back", "cloth", "w_mp5", "It's four yards across, and it's never been dry.", N),
         ("Weeping King's Mantle", "shoulder", "cloth", "m_mp5", "It fits you better if you've had a bad week.", N),
         ("Puddle-Walkers", "feet", "leather", "h_mana", "They squeak. It's quite cheering.", N),
         ("Rain-Rung Gauntlets", "hands", "plate", "m_crit", "It sounds lovely on them, at night.", N),

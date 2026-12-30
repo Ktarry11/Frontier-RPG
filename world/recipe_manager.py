@@ -65,6 +65,15 @@ def _load_all_recipes() -> dict:
     return _RECIPE_SOURCES
 
 
+def shut(recipe) -> bool:
+    """Is this out of a country that hasn't opened yet (world/zone_gates.sealed)? A trainer doesn't mention it, and it isn't in a list or on the auction house."""
+    need = (recipe or {}).get("needs_zone")
+    if not need:
+        return False
+    from world.zone_gates import sealed
+    return sealed(need)
+
+
 def all_recipes_by_source(source: str) -> dict:
     """{recipe_id: (profession, recipe)} for every recipe whose `source` field matches.
 

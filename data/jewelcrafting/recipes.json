@@ -12399,6 +12399,295 @@
       ],
       "source": "vendor",
       "faction": "the_revantusk"
+    },
+    "thc_stormglass_band": {
+      "name": "Stormglass Band",
+      "inputs": {
+        "bar_stormveined": 3,
+        "gem_stormglass": 1
+      },
+      "skill_required": 328,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "str_physical",
+        "item_level": 80,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "strength_crit",
+        "flavor": "The fork of lightning in it's pointing at somebody.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Stormglass Band",
+          "slot": "ring",
+          "item_level": 80,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 24
+          },
+          "secondary_stats": {
+            "attack_power": 65,
+            "crit_chance_physical": 24
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 20533,
+          "flavor_text": "The fork of lightning in it's pointing at somebody.",
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_jewelry_ring_28"
+        }
+      },
+      "skill_range": [
+        328,
+        333,
+        338,
+        343
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn",
+      "tool": "jewelers_kit"
+    },
+    "thc_stormglass_pendant": {
+      "name": "Stormglass Pendant",
+      "inputs": {
+        "bar_stormveined": 4,
+        "gem_stormglass": 2
+      },
+      "skill_required": 338,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "spi_healer",
+        "item_level": 83,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "high_healer",
+        "flavor": "It gets warm a minute or so before you're needed.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Stormglass Pendant",
+          "slot": "neck",
+          "item_level": 83,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 25,
+            "spirit": 21
+          },
+          "secondary_stats": {
+            "healing_power": 110
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 22184,
+          "flavor_text": "It gets warm a minute or so before you're needed.",
+          "identity": "high_healer",
+          "icon_id": "gear_inv_jewelry_necklace_09"
+        }
+      },
+      "skill_range": [
+        338,
+        343,
+        348,
+        353
+      ],
+      "source": "trainer",
+      "sea": true,
+      "needs_zone": "Skarhavn",
+      "tool": "jewelers_kit"
+    },
+    "thc_link_number_two": {
+      "name": "Link Number Two",
+      "inputs": {
+        "bar_stormveined": 5,
+        "gem_stormglass": 2,
+        "unforged_link": 5
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "str_physical",
+        "item_level": 86,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "strength_haste",
+        "flavor": "They never made another. You did.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Link Number Two",
+          "slot": "ring",
+          "item_level": 86,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 55
+          },
+          "secondary_stats": {
+            "attack_power": 148,
+            "haste": 46
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 41428,
+          "flavor_text": "They never made another. You did.",
+          "identity": "strength_haste",
+          "icon_id": "gear_epic_link_number_two",
+          "proc": {
+            "trigger": "on_weapon_swing",
+            "chance": 12,
+            "icd": 5,
+            "describe": "Your attacks have a 12% chance to add a link: 170 Attack Power for 5 turns. Can't happen again for 5 turns.",
+            "apply_effect": {
+              "effect_id": "thc_and_another",
+              "name": "And Another",
+              "effect_type": "buff",
+              "duration": 5,
+              "potency": 0,
+              "stat_mods": {
+                "attack_power": 170
+              },
+              "on_target": false,
+              "max_stacks": 1
+            }
+          }
+        }
+      },
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "The Kings' Champions",
+      "needs_zone": "Skarhavn",
+      "tool": "jewelers_kit"
+    },
+    "thc_moonburn_choker": {
+      "name": "Moonburn Choker",
+      "inputs": {
+        "bar_stormveined": 5,
+        "gem_stormglass": 2,
+        "cooled_iron_band": 5
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "int_caster",
+        "item_level": 86,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "arcane_crit",
+        "flavor": "She rolled a pearl out under the door for you, and you cut a stone to go with it.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Moonburn Choker",
+          "slot": "neck",
+          "item_level": 86,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 33
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 151,
+            "crit_chance_spell": 50
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 41428,
+          "flavor_text": "She rolled a pearl out under the door for you, and you cut a stone to go with it.",
+          "identity": "arcane_crit",
+          "icon_id": "gear_epic_moonburn_choker"
+        }
+      },
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Sligra, the Lamprey Queen",
+      "needs_zone": "Skarhavn",
+      "tool": "jewelers_kit"
+    },
+    "thc_eighteen_signet": {
+      "name": "Signet of the Eighteen",
+      "inputs": {
+        "bar_stormveined": 5,
+        "gem_stormglass": 2,
+        "crown_gold": 5
+      },
+      "skill_required": 350,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "spi_healer",
+        "item_level": 86,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "high_healer",
+        "flavor": "There's a small crown cut in it, and it's got a dent.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Signet of the Eighteen",
+          "slot": "ring",
+          "item_level": 86,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 37,
+            "spirit": 29
+          },
+          "secondary_stats": {
+            "healing_power": 163
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 41428,
+          "flavor_text": "There's a small crown cut in it, and it's got a dent.",
+          "identity": "high_healer",
+          "icon_id": "gear_epic_signet_of_the_eighteen"
+        }
+      },
+      "skill_range": [
+        350,
+        355,
+        360,
+        365
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Thorkel, the Winter King",
+      "needs_zone": "Skarhavn",
+      "tool": "jewelers_kit"
     }
   }
 }

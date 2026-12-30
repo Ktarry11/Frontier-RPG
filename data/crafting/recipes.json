@@ -6168,6 +6168,118 @@
           ],
           "source": "trainer",
           "sea": true
+        },
+        "thc_brew_big_swig": {
+          "name": "Giant's Swig",
+          "inputs": {
+            "herb_starpetal_bloom": 2,
+            "herb_golden_sansam": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 328,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_potion_big_swig"
+          },
+          "skill_range": [
+            328,
+            333,
+            338,
+            343
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_brew_clear_night": {
+          "name": "Bottle of a Clear Night",
+          "inputs": {
+            "herb_starpetal_bloom": 2,
+            "herb_dreamfoil": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 330,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_potion_clear_night"
+          },
+          "skill_range": [
+            330,
+            335,
+            340,
+            345
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_brew_long_arm": {
+          "name": "Elixir of the Long Arm",
+          "inputs": {
+            "herb_starpetal_bloom": 3,
+            "herb_golden_sansam": 2,
+            "vial_crystal": 1
+          },
+          "skill_required": 335,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_elixir_long_arm"
+          },
+          "skill_range": [
+            335,
+            340,
+            345,
+            350
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_brew_starpetal": {
+          "name": "Starpetal Elixir",
+          "inputs": {
+            "herb_starpetal_bloom": 4,
+            "herb_dreamfoil": 2,
+            "vial_crystal": 1
+          },
+          "skill_required": 340,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_elixir_starpetal"
+          },
+          "skill_range": [
+            340,
+            345,
+            350,
+            355
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_brew_standing_ground": {
+          "name": "Flask of the Standing Ground",
+          "inputs": {
+            "herb_starpetal_bloom": 10,
+            "gem_stormglass": 1,
+            "drowned_iron": 2,
+            "vial_crystal": 1
+          },
+          "skill_required": 350,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_flask_standing_ground"
+          },
+          "skill_range": [
+            350,
+            355,
+            360,
+            365
+          ],
+          "source": "drop",
+          "sea": true,
+          "needs_zone": "Skarhavn",
+          "found_on": "The Heart of Himmelhval"
         }
       }
     },
@@ -24426,6 +24538,370 @@
           ],
           "source": "vendor",
           "faction": "the_fold"
+        },
+        "thc_stormweave_sash": {
+          "name": "Stormweave Sash",
+          "inputs": {
+            "bolt_stormweave": 5
+          },
+          "skill_required": 328,
+          "output": {
+            "kind": "armor",
+            "slot": "waist",
+            "stat_template": "int_caster",
+            "item_level": 80,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "haste_caster",
+            "flavor": "It ties itself. You've got to hold still.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Stormweave Sash",
+              "slot": "waist",
+              "item_level": 80,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 33
+              },
+              "secondary_stats": {
+                "spell_power": 100,
+                "haste": 27
+              },
+              "armor_value": 218,
+              "required_level": 60,
+              "sell_price": 18822,
+              "flavor_text": "It ties itself. You've got to hold still.",
+              "identity": "haste_caster",
+              "icon_id": "gear_inv_belt_33"
+            }
+          },
+          "skill_range": [
+            328,
+            333,
+            338,
+            343
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_stormweave_mitts": {
+          "name": "Stormweave Mitts",
+          "inputs": {
+            "bolt_stormweave": 6
+          },
+          "skill_required": 328,
+          "output": {
+            "kind": "armor",
+            "slot": "hands",
+            "stat_template": "spi_healer",
+            "item_level": 80,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "healer",
+            "flavor": "They tingle. Whoever you've got hold of says so as well.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Stormweave Mitts",
+              "slot": "hands",
+              "item_level": 80,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 24,
+                "intellect": 19
+              },
+              "secondary_stats": {
+                "healing_power": 104
+              },
+              "armor_value": 218,
+              "required_level": 60,
+              "sell_price": 22244,
+              "flavor_text": "They tingle. Whoever you've got hold of says so as well.",
+              "identity": "healer",
+              "icon_id": "gear_inv_gauntlets_30"
+            }
+          },
+          "skill_range": [
+            328,
+            333,
+            338,
+            343
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_stormweave_cowl": {
+          "name": "Stormweave Cowl",
+          "inputs": {
+            "bolt_stormweave": 9,
+            "herb_starpetal_bloom": 3
+          },
+          "skill_required": 338,
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "stat_template": "int_caster",
+            "item_level": 83,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "caster_crit",
+            "flavor": "It's always just about to rain in there.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Stormweave Cowl",
+              "slot": "head",
+              "item_level": 83,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 31
+              },
+              "secondary_stats": {
+                "spell_power": 116,
+                "crit_chance_spell": 46
+              },
+              "armor_value": 318,
+              "required_level": 60,
+              "sell_price": 29578,
+              "flavor_text": "It's always just about to rain in there.",
+              "identity": "caster_crit",
+              "icon_id": "gear_inv_helmet_61"
+            }
+          },
+          "skill_range": [
+            338,
+            343,
+            348,
+            353
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_three_nights_robe": {
+          "name": "Robe of the Three Nights",
+          "inputs": {
+            "bolt_stormweave": 14,
+            "herb_starpetal_bloom": 6,
+            "gem_stormglass": 1,
+            "unforged_link": 5
+          },
+          "skill_required": 350,
+          "output": {
+            "kind": "armor",
+            "slot": "chest",
+            "stat_template": "int_caster",
+            "item_level": 86,
+            "rarity": "epic",
+            "material_tier": "chronoweave",
+            "identity": "haste_caster",
+            "flavor": "It's gold, and it's violet, and it's red, and it depends on what you've been dreaming about.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Robe of the Three Nights",
+              "slot": "chest",
+              "item_level": 86,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 84
+              },
+              "secondary_stats": {
+                "spell_power": 253,
+                "haste": 71
+              },
+              "armor_value": 579,
+              "required_level": 60,
+              "sell_price": 69047,
+              "flavor_text": "It's gold, and it's violet, and it's red, and it depends on what you've been dreaming about.",
+              "identity": "haste_caster",
+              "icon_id": "gear_epic_robe_of_the_three_nights",
+              "proc": {
+                "trigger": "on_damage_cast",
+                "chance": 15,
+                "icd": 5,
+                "describe": "Your damaging spells have a 15% chance to bring on the Third Night: 150 Haste Rating for 4 turns. Can't happen again for 5 turns.",
+                "apply_effect": {
+                  "effect_id": "thc_third_night",
+                  "name": "The Third Night",
+                  "effect_type": "buff",
+                  "duration": 4,
+                  "potency": 0,
+                  "stat_mods": {
+                    "haste_rating": 150
+                  },
+                  "on_target": false,
+                  "max_stacks": 1
+                }
+              }
+            }
+          },
+          "skill_range": [
+            350,
+            355,
+            360,
+            365
+          ],
+          "source": "drop",
+          "sea": true,
+          "found_on": "Morkvind, the Night Lord",
+          "needs_zone": "Skarhavn"
+        },
+        "thc_net_menders_raiment": {
+          "name": "Net-Mender's Raiment",
+          "inputs": {
+            "bolt_stormweave": 14,
+            "herb_starpetal_bloom": 6,
+            "gem_stormglass": 1,
+            "crown_gold": 5
+          },
+          "skill_required": 350,
+          "output": {
+            "kind": "armor",
+            "slot": "chest",
+            "stat_template": "spi_healer",
+            "item_level": 86,
+            "rarity": "epic",
+            "material_tier": "chronoweave",
+            "identity": "high_healer",
+            "flavor": "\"If you fall,\" it says round the hem.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Net-Mender's Raiment",
+              "slot": "chest",
+              "item_level": 86,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 60,
+                "spirit": 48
+              },
+              "secondary_stats": {
+                "healing_power": 265
+              },
+              "armor_value": 579,
+              "required_level": 60,
+              "sell_price": 69047,
+              "flavor_text": "\"If you fall,\" it says round the hem.",
+              "identity": "high_healer",
+              "icon_id": "gear_epic_net_menders_raiment",
+              "proc": {
+                "trigger": "on_heal_cast",
+                "chance": 20,
+                "icd": 3,
+                "smart_heal_pct": 35,
+                "describe": "20% chance on each heal to catch somebody else: your most wounded ally is healed for 35% as much. Can't happen again for 3 turns."
+              }
+            }
+          },
+          "skill_range": [
+            350,
+            355,
+            360,
+            365
+          ],
+          "source": "drop",
+          "sea": true,
+          "found_on": "Nobody's King",
+          "needs_zone": "Skarhavn"
+        },
+        "thc_long_evening_cloak": {
+          "name": "Cloak of the Long Evening",
+          "inputs": {
+            "bolt_stormweave": 11,
+            "herb_starpetal_bloom": 5,
+            "gem_stormglass": 1,
+            "cooled_iron_band": 5
+          },
+          "skill_required": 350,
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "stat_template": "int_caster",
+            "item_level": 86,
+            "rarity": "epic",
+            "material_tier": "chronoweave",
+            "identity": "caster_crit",
+            "flavor": "It was a sail. It's been a good way up.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Cloak of the Long Evening",
+              "slot": "back",
+              "item_level": 86,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 33
+              },
+              "secondary_stats": {
+                "spell_power": 125,
+                "crit_chance_spell": 50
+              },
+              "armor_value": 356,
+              "required_level": 60,
+              "sell_price": 37976,
+              "flavor_text": "It was a sail. It's been a good way up.",
+              "identity": "caster_crit",
+              "icon_id": "gear_epic_cloak_of_the_long_evening"
+            }
+          },
+          "skill_range": [
+            350,
+            355,
+            360,
+            365
+          ],
+          "source": "drop",
+          "sea": true,
+          "found_on": "Hrafnir Ironhook",
+          "needs_zone": "Skarhavn"
+        },
+        "thc_bolt_stormweave": {
+          "name": "Bolt of Stormweave",
+          "inputs": {
+            "cloth_stormweave": 3
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "material",
+            "material_id": "bolt_stormweave"
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
         }
       }
     },
@@ -43680,6 +44156,342 @@
           ],
           "source": "trainer",
           "sea": true
+        },
+        "thc_storm_strung_bow": {
+          "name": "Storm-Strung Longbow",
+          "inputs": {
+            "plank_dreamwillow": 10,
+            "bar_stormveined": 3
+          },
+          "skill_required": 328,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_physical",
+            "item_level": 80,
+            "rarity": "rare",
+            "material_tier": "dreamwillow",
+            "identity": "hunter_crit",
+            "flavor": "The string's a bit of the vein, drawn out. Don't pluck it for fun.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "bow",
+            "item": {
+              "name": "Storm-Strung Longbow",
+              "slot": "ranged",
+              "item_level": 80,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "bow",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 24
+              },
+              "secondary_stats": {
+                "attack_power": 65,
+                "crit_chance_physical": 24
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 27378,
+              "flavor_text": "The string's a bit of the vein, drawn out. Don't pluck it for fun.",
+              "identity": "hunter_crit",
+              "icon_id": "gear_inv_weapon_bow_01",
+              "weapon_damage_min": 267,
+              "weapon_damage_max": 362,
+              "attack_speed": 2.7,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            328,
+            333,
+            338,
+            343
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_storm_shod_staff": {
+          "name": "Storm-Shod Staff",
+          "inputs": {
+            "plank_dreamwillow": 16,
+            "bar_stormveined": 6
+          },
+          "skill_required": 338,
+          "output": {
+            "kind": "weapon",
+            "slot": "main_hand",
+            "stat_template": "int_caster",
+            "item_level": 83,
+            "rarity": "rare",
+            "material_tier": "dreamwillow",
+            "identity": "caster_crit",
+            "flavor": "It's got an iron foot on, so you're always holding on to one end of it.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "staff",
+            "item": {
+              "name": "Storm-Shod Staff",
+              "slot": "main_hand",
+              "item_level": 83,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "staff",
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 69
+              },
+              "secondary_stats": {
+                "spell_power": 259,
+                "crit_chance_spell": 104
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 46216,
+              "flavor_text": "It's got an iron foot on, so you're always holding on to one end of it.",
+              "identity": "caster_crit",
+              "icon_id": "gear_inv_staff_21",
+              "weapon_damage_min": 205,
+              "weapon_damage_max": 277,
+              "attack_speed": 3.2,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            338,
+            343,
+            348,
+            353
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_last_giant_shield": {
+          "name": "The Last Giant's Door",
+          "inputs": {
+            "plank_dreamwillow": 14,
+            "bar_stormveined": 8,
+            "gem_stormglass": 1,
+            "unforged_link": 5
+          },
+          "skill_required": 350,
+          "output": {
+            "kind": "weapon",
+            "slot": "off_hand",
+            "stat_template": "str_physical",
+            "item_level": 86,
+            "rarity": "epic",
+            "material_tier": "dreamwillow",
+            "identity": "shield_tank",
+            "flavor": "He'd held the bridge with it, until there wasn't a bridge.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "shield",
+            "item": {
+              "name": "The Last Giant's Door",
+              "slot": "off_hand",
+              "item_level": 86,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "shield",
+              "stat_template": "str_physical",
+              "primary_stats": {
+                "stamina": 73,
+                "strength": 26
+              },
+              "secondary_stats": {
+                "block_value": 67
+              },
+              "armor_value": 3603,
+              "required_level": 60,
+              "sell_price": 55238,
+              "flavor_text": "He'd held the bridge with it, until there wasn't a bridge.",
+              "identity": "shield_tank",
+              "icon_id": "gear_epic_the_last_giants_door",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 420,
+              "proc": {
+                "trigger": "on_damage_taken",
+                "chance": 15,
+                "icd": 5,
+                "describe": "When you're struck you have a 15% chance to hold the bridge: 200 Block Rating and 10% more armor for 3 turns. Can't happen again for 5 turns.",
+                "apply_effect": {
+                  "effect_id": "thc_holds_the_bridge",
+                  "name": "Holding the Bridge",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "potency": 0,
+                  "stat_mods": {
+                    "block_rating": 200,
+                    "armor_pct": 10
+                  },
+                  "on_target": false,
+                  "max_stacks": 1
+                }
+              }
+            }
+          },
+          "skill_range": [
+            350,
+            355,
+            360,
+            365
+          ],
+          "source": "drop",
+          "sea": true,
+          "found_on": "Vigmar, the Last Giant",
+          "needs_zone": "Skarhavn"
+        },
+        "thc_storm_crown_staff": {
+          "name": "Staff of the Struck Oak",
+          "inputs": {
+            "plank_dreamwillow": 18,
+            "bar_stormveined": 10,
+            "gem_stormglass": 1,
+            "crown_gold": 5
+          },
+          "skill_required": 350,
+          "output": {
+            "kind": "weapon",
+            "slot": "main_hand",
+            "stat_template": "int_caster",
+            "item_level": 86,
+            "rarity": "epic",
+            "material_tier": "dreamwillow",
+            "identity": "caster",
+            "flavor": "Nine times. It's still got its leaves on.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "staff",
+            "item": {
+              "name": "Staff of the Struck Oak",
+              "slot": "main_hand",
+              "item_level": 86,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "staff",
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 199
+              },
+              "secondary_stats": {
+                "spell_power": 447
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 86309,
+              "flavor_text": "Nine times. It's still got its leaves on.",
+              "identity": "caster",
+              "icon_id": "gear_epic_staff_of_the_struck_oak",
+              "weapon_damage_min": 315,
+              "weapon_damage_max": 426,
+              "attack_speed": 3.1,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_damage_cast",
+                "chance": 12,
+                "icd": 4,
+                "splash_damage": {
+                  "pct": 0.5,
+                  "school": "nature",
+                  "max_targets": 2
+                },
+                "describe": "12% chance on each damaging spell for the oak to be struck again, hitting up to 2 other enemies for half as much nature damage. Can't happen again for 4 turns."
+              }
+            }
+          },
+          "skill_range": [
+            350,
+            355,
+            360,
+            365
+          ],
+          "source": "drop",
+          "sea": true,
+          "found_on": "Hrodgar Stormcrown",
+          "needs_zone": "Skarhavn"
+        },
+        "thc_long_fall_bow": {
+          "name": "The Long Fall",
+          "inputs": {
+            "plank_dreamwillow": 14,
+            "bar_stormveined": 8,
+            "gem_stormglass": 1,
+            "drowned_iron": 5
+          },
+          "skill_required": 350,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_physical",
+            "item_level": 86,
+            "rarity": "epic",
+            "material_tier": "dreamwillow",
+            "identity": "deadeye",
+            "flavor": "You let go, and you count, and a good while later something lands.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "bow",
+            "item": {
+              "name": "The Long Fall",
+              "slot": "ranged",
+              "item_level": 86,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "bow",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 35
+              },
+              "secondary_stats": {
+                "attack_power": 128,
+                "hit_rating": 43
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 55238,
+              "flavor_text": "You let go, and you count, and a good while later something lands.",
+              "identity": "deadeye",
+              "icon_id": "gear_epic_the_long_fall",
+              "weapon_damage_min": 487,
+              "weapon_damage_max": 659,
+              "attack_speed": 2.9,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_weapon_swing",
+                "chance": 15,
+                "icd": 4,
+                "describe": "Your attacks have a 15% chance to still be falling: 6% more damage for 4 turns. Can't happen again for 4 turns.",
+                "apply_effect": {
+                  "effect_id": "thc_still_falling",
+                  "name": "Still Falling",
+                  "effect_type": "buff",
+                  "duration": 4,
+                  "potency": 0,
+                  "stat_mods": {
+                    "damage_dealt_pct": 6
+                  },
+                  "on_target": false,
+                  "max_stacks": 1
+                }
+              }
+            }
+          },
+          "skill_range": [
+            350,
+            355,
+            360,
+            365
+          ],
+          "source": "drop",
+          "sea": true,
+          "found_on": "Uthgar, King of the Deep",
+          "needs_zone": "Skarhavn"
         }
       }
     },
@@ -54683,6 +55495,178 @@
           ],
           "source": "trainer",
           "sea": true
+        },
+        "thc_storm_coil_rifle": {
+          "name": "Storm-Coil Rifle",
+          "inputs": {
+            "bar_stormveined": 10,
+            "part_pressure_valve": 2,
+            "gem_stormglass": 1
+          },
+          "skill_required": 338,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_physical",
+            "item_level": 83,
+            "rarity": "rare",
+            "material_tier": "sylvanite",
+            "identity": "marksman",
+            "flavor": "You don't pull the trigger. You let go of it.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "gun",
+            "item": {
+              "name": "Storm-Coil Rifle",
+              "slot": "ranged",
+              "item_level": 83,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "gun",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 37
+              },
+              "secondary_stats": {
+                "attack_power": 100,
+                "haste": 31
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 29578,
+              "flavor_text": "You don't pull the trigger. You let go of it.",
+              "identity": "marksman",
+              "icon_id": "gear_inv_weapon_rifle_09",
+              "weapon_damage_min": 317,
+              "weapon_damage_max": 429,
+              "attack_speed": 2.7,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            338,
+            343,
+            348,
+            353
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_shell_cracker": {
+          "name": "Gholm's Tower Gun",
+          "inputs": {
+            "bar_stormveined": 13,
+            "part_pressure_valve": 3,
+            "gem_stormglass": 2,
+            "drowned_iron": 5
+          },
+          "skill_required": 350,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_physical",
+            "item_level": 86,
+            "rarity": "epic",
+            "material_tier": "sylvanite",
+            "identity": "sharpshooter",
+            "flavor": "\"Something moved,\" it says on the stock, in somebody's best handwriting.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "gun",
+            "item": {
+              "name": "Gholm's Tower Gun",
+              "slot": "ranged",
+              "item_level": 86,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "gun",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 38
+              },
+              "secondary_stats": {
+                "attack_power": 122,
+                "crit_chance_physical": 30,
+                "hit_rating": 23
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 55238,
+              "flavor_text": "\"Something moved,\" it says on the stock, in somebody's best handwriting.",
+              "identity": "sharpshooter",
+              "icon_id": "gear_epic_gholms_tower_gun",
+              "weapon_damage_min": 487,
+              "weapon_damage_max": 659,
+              "attack_speed": 2.9,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            350,
+            355,
+            360,
+            365
+          ],
+          "source": "drop",
+          "sea": true,
+          "found_on": "Gholm Shellbreaker",
+          "needs_zone": "Skarhavn"
+        },
+        "thc_house_eaters_goggles": {
+          "name": "Goggles for Seeing Under the Bed",
+          "inputs": {
+            "bar_stormveined": 14,
+            "part_pressure_valve": 3,
+            "gem_stormglass": 2,
+            "unforged_link": 5
+          },
+          "skill_required": 350,
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "stat_template": "agi_physical",
+            "item_level": 86,
+            "rarity": "epic",
+            "material_tier": "sylvanite",
+            "identity": "agility",
+            "flavor": "There's nothing there. That's what they're for. You can go to sleep.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "leather",
+            "item": {
+              "name": "Goggles for Seeing Under the Bed",
+              "slot": "head",
+              "item_level": 86,
+              "rarity": "epic",
+              "armor_type": "leather",
+              "weapon_type": null,
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 74,
+                "stamina": 42
+              },
+              "secondary_stats": {
+                "attack_power": 189
+              },
+              "armor_value": 980,
+              "required_level": 60,
+              "sell_price": 55238,
+              "flavor_text": "There's nothing there. That's what they're for. You can go to sleep.",
+              "identity": "agility",
+              "icon_id": "gear_epic_goggles_for_seeing_under_the_bed"
+            }
+          },
+          "skill_range": [
+            350,
+            355,
+            360,
+            365
+          ],
+          "source": "drop",
+          "sea": true,
+          "found_on": "Nidgrim, the House-Eater",
+          "needs_zone": "Skarhavn"
         }
       }
     },
@@ -59508,6 +60492,98 @@
           ],
           "source": "trainer",
           "sea": true
+        },
+        "thc_cook_rib": {
+          "name": "A Rib, Between Six",
+          "inputs": {
+            "meat_select": 3,
+            "cook_spice": 1
+          },
+          "skill_required": 328,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_meal_behemoth_rib",
+            "count": 2
+          },
+          "skill_range": [
+            328,
+            333,
+            338,
+            343
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_cook_ladder_stew": {
+          "name": "Ladder Stew",
+          "inputs": {
+            "meat_aged": 3,
+            "herb_golden_sansam": 1,
+            "cook_water": 1
+          },
+          "skill_required": 333,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_meal_ladder_stew",
+            "count": 2
+          },
+          "skill_range": [
+            333,
+            338,
+            343,
+            348
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_cook_porridge": {
+          "name": "Porridge With the Spoon Standing Up",
+          "inputs": {
+            "meat_marbled": 2,
+            "herb_starpetal_bloom": 1,
+            "cook_water": 1,
+            "salt": 1
+          },
+          "skill_required": 344,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_meal_grandmothers_porridge",
+            "count": 2
+          },
+          "skill_range": [
+            344,
+            349,
+            354,
+            359
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
+        },
+        "thc_cook_starpetal_roll": {
+          "name": "Starpetal Roll",
+          "inputs": {
+            "egg_giant": 2,
+            "herb_starpetal_bloom": 1,
+            "salt": 1
+          },
+          "skill_required": 339,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "thc_meal_starpetal_roll",
+            "count": 2
+          },
+          "skill_range": [
+            339,
+            344,
+            349,
+            354
+          ],
+          "source": "trainer",
+          "sea": true,
+          "needs_zone": "Skarhavn"
         }
       }
     }

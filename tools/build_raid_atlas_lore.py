@@ -160,13 +160,13 @@ LORE = {
     "Sverker, the Weeping King": "He'd do the crying for anybody who couldn't. It started with a widow, and then it was her street, and then it was the whole of Regndal. Nobody's had to cry there for eight hundred years. It's all in here with him, and it's up to the "
                                  "windowsills.",
     "Arnbjorn, the Mire King": "Anybody who wants to go may go, and he'll never ask them why. He's held the gate for the whole of Myrvann, one at a time. It never came into his head that he was one of the people it was for. He's in up to the beard.",
-    "Roald, the Harvest King": "There'd be enough for everybody, and he'd sit down last. He's laid the table every night. He goes round and round it with the ladle, and he's counting, and he's never once got to the end. He's quite sure that there's somebody who hasn't had "
+    "Roald, the Harvest King": "There'd be enough for everybody, and he'd sit down last. He's laid the table every night. He goes round and round it with the ladle, and he's counting, and he hasn't got to the end yet. He's quite sure that there's somebody who hasn't had "
                                "any.",
     "Eirvind Hartsblood": "He'd take what was down, and he'd never lay a hand on what was standing. He was a good king, and he was a very good shot. Then one day the others told him that a thing had fallen, and he put a rope on it. He's never looked round to see if it had.",
     "Hrodgar Stormcrown": "If it's got to come down on somebody, then let it be him. It has. It's come down on him every night for eight hundred years, and there's nothing left in the armor but the weather. He's still got his arms out.",
     "Thorkel, the Winter King": "He'll go as slowly as the slowest, and nobody's to be left behind. His people set out after him with a lamp, the winter after, and he never saw them come. He's been walking round and round in the snow, so that they'll have a track to follow.",
     "Haldan Emberhand": "He made the first link, and he left a flaw in it as big as a thumbnail, in case. If it ever did any harm then he'd be the one to break it. They put four hundred more round the outside. He's been hitting it since, and he can't get at his own.",
-    "Aurvald, Light of Lysby": "A light in every window, and he'd answer for it. A little girl told him once that it was very bright, and he thought that she was only being polite. He's lit another one for her every night. He'd turn them down, if he could see where the "
+    "Aurvald, Light of Lysby": "A light in every window, and he'd answer for it. A little girl told him once that it was very bright, and he thought that she was only being nice. He's lit another one for her every night. He'd turn them down, if he could see where the "
                                "switch was.",
     "Vardulf Chainbearer": "He took the first link, and he said that he'd not let go. He can feel her heart down the chain. He's never told the others. He scratched a verse on the bottom of a stone, where nobody'd see, to say that somebody would have to tell him that he "
                            "could.",
@@ -181,7 +181,7 @@ LORE = {
                                         "he's no idea about any of you.",
     "Valkra, the Thunderbird": "She's at the front of every storm that comes up the coast, looking for something, and she gets to the end of the land and she turns round. Kuruk used to think that thunder was somebody being called in for their dinner. "
                                "There isn't anybody calling her.",
-    "Azhar of the Golden Mask": "He'll sell you anything, and it's never his. He's got a carpet, and a hammer, and forty empty chairs, and he's never once been seen without the mask. Somebody did see under it. They said that it was another mask, and that "
+    "Azhar of the Golden Mask": "He'll sell you anything, and it's never his. He's got a carpet, and a hammer, and forty empty chairs, and nobody's seen him without the mask. Somebody did see under it. They said that it was another mask, and that "
                                 "it looked surprised.",
     "Kagemori, the Moonlit Blade": "He's fought four hundred of the best that there are, in more countries than he can remember the names of, and he's been hoping every time. He bows, and he asks after your family, and he shows you what he's going to do before "
                                    "he does it. He'd so like somebody to stop him.",

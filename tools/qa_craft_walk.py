@@ -6,7 +6,7 @@
 
 At each point there has to be something to make that still teaches you (not grey), that a trainer or a vendor sells (never a
 lucky drop), from materials that can be had, and none of them from places much too high for somebody at that skill.
-Green-only stretches are listed, and none may be longer than TEN points.
+Green-only stretches are listed, and none may be longer than TEN points. And then the same again with Thunvald open, from 325 to 350.
 """
 import contextlib
 import io
@@ -34,7 +34,7 @@ def runs(points):
     return out
 
 
-def main():
+def main(first=1, last=325):
     with contextlib.redirect_stdout(io.StringIO()):
         from world.market import catalog as C
         ok, mats = C.obtainable(), C.materials()
@@ -48,7 +48,7 @@ def main():
     bad = []
     for prof, rows in sorted(by.items()):
         stuck, green, far = [], [], []
-        for s in range(1, 325):
+        for s in range(first, last):
             can = [x for x in rows if x[0] <= s < x[1][3]]
             if not can:
                 stuck.append(s)
@@ -64,11 +64,24 @@ def main():
                     bad.append(f"{prof} {a}-{b}: {what}")
         print(f"  {prof:<15}{len(rows):4d} recipes from trainers and vendors; green only at "
               f"{', '.join(f'{a}-{b}' for a, b in runs(green)) or 'nowhere'}")
-    print("FAIL" if bad else "PASS: every profession climbs from 1 to 325 with no gap")
+    print("FAIL" if bad else f"PASS: every profession climbs from {first} to {last} with no gap")
     for b in bad:
         print("  - " + b)
     return 1 if bad else 0
 
 
+def opened():
+    """The last twenty-five points, with Thunvald's raid beaten."""
+    with contextlib.redirect_stdout(io.StringIO()):
+        from world import raid_tiers
+        from world.market import catalog as C
+    raid_tiers.beaten = lambda *a, **k: True
+    for f in vars(C).values():
+        if hasattr(f, "cache_clear"):
+            f.cache_clear()
+    return main(325, 350)
+
+
 if __name__ == "__main__":
-    sys.exit(main())
+    a = main()
+    sys.exit(opened() or a)

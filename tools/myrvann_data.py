@@ -57,7 +57,7 @@ TABLES = {
         "Vakaby": None, "The Brown Row": None, "The Plank Road": {"Recall-Man": 5, "Cloud of Midges": 3, "The Eel That's Nearly a Road": 0}, "The Night Water": {"Light That's Lying": 6, "Long-Leg Heron": 3}, "The Sunk Muster": {"Recall-Man": 4, "Mud That Sat Up": 4}, "The Iron Beds": {"Peat Hog": 6, "Mud That Sat Up": 2}, "The Cuttings": {"Mud That Sat Up": 6, "Peat Hog": 2, "The Cow That Went In in Autumn": 0},
         "The Sunk Longship": {"Light That's Lying": 5, "Long-Leg Heron": 3}, "The Wrong Pool": {"Lamp-Eyed Owl": 4, "Light That's Lying": 4}, "The Thousand Pools": {"Long-Leg Heron": 4, "Cloud of Midges": 3, "Lamp-Eyed Owl": 3, "The Owl Who Won't Say": 0}}},
 }
-_N = {"herb_dreamfoil": 4, "herb_golden_sansam": 4, "herb_mountain_silversage": 2, "ore_thorium": 4}
+_N = {"herb_dreamfoil": 4, "herb_golden_sansam": 4, "herb_starpetal_bloom": 2, "ore_thorium": 4}
 NODES = {"myrvann": {"slots": 34, "active_percent": 0.42, "table": _N}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 

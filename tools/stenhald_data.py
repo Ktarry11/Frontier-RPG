@@ -57,7 +57,7 @@ TABLES = {
         "The Long Fire": None, "The High Seat": None, "The Seaward Bench": None, "The Barley Bench": None, "The Elder Bench": None, "The Weapon Wall": None, "The Small Table": None, "The Sledge Yard": None,
         "The Woodpile": {"Stack-Spider": 5, "Log That Got Up": 5, "The Log That Wouldn't Burn": 0}, "The Roof-Slide": {"Icicle That Let Go": 5, "Snow Moth": 4, "Grandfather Icicle": 0}, "The Midden": {"Midden Gull": 5, "Knot of Midden Rats": 5, "The Gull With the Queen's Spoon": 0}, "The Ash Heap": {"Walking Cinder": 5, "Clinker Boar": 5}}},
 }
-_N = {"herb_dreamfoil": 2, "herb_mountain_silversage": 2, "herb_icecap": 5, "ore_thorium": 5}
+_N = {"herb_dreamfoil": 2, "herb_starpetal_bloom": 2, "herb_icecap": 5, "ore_thorium": 5}
 NODES = {"stenhald": {"slots": 26, "active_percent": 0.42, "table": _N}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 

@@ -57,7 +57,7 @@ TABLES = {
         "Meitilby": None, "The Avenue of Names": {"Statue Without a Name": 4, "Chalk Vulture": 4, "The Hound at Somebody's Feet": 0}, "The Quarry Steps": {"Whirl of Chips": 6, "Marble Scorpion": 3}, "The Blank Field": {"One That He Didn't Finish": 6, "Statue Without a Name": 2}, "The King's Face": {"One That He Didn't Finish": 5, "Chalk Vulture": 2, "Bleached Jackal": 2, "The Stag That Nobody Carved": 0},
         "The Reading Wall": {"Statue Without a Name": 6, "Bleached Jackal": 2}, "The Cupped Hand": {"Stray Camel": 5, "Bleached Jackal": 3}, "The Grinding Dunes": {"Marble Scorpion": 4, "Whirl of Chips": 3, "Stray Camel": 2, "The Worm in the Plinth": 0}, "The Sand Fall": {"Whirl of Chips": 5, "Chalk Vulture": 3}}},
 }
-_N = {"herb_dreamfoil": 2, "herb_golden_sansam": 3, "herb_mountain_silversage": 3, "ore_thorium": 6}
+_N = {"herb_dreamfoil": 2, "herb_golden_sansam": 3, "herb_starpetal_bloom": 3, "ore_thorium": 6}
 NODES = {"stenmel": {"slots": 34, "active_percent": 0.42, "table": _N}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 

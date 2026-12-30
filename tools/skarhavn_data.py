@@ -62,7 +62,7 @@ TABLES = {
         "Skarhavn": None, "Keelshade": None, "The Drying Racks": {"Rack Raven": 6, "Skar Eagle": 3, "Grandfather Herring-Thief": 0}, "The Shingle": {"Rower Who Got Up": 6, "Bailer Who Got Up": 4}, "The Oar": {"Silver Otter": 5, "Skar Eagle": 2}, "The Catch Yard": {"Hookman of Skarde's": 5, "Gutter of Skarde's": 4},
         "The Quiet Fleet": {"Rower Who Got Up": 4, "Bailer Who Got Up": 5}, "The Pier's End": {"Sky Ray": 6, "Skar Eagle": 3, "The One He Told Them About": 0}, "The High Grass": {"Fell Ram": 6, "Skar Eagle": 2, "Old Thunderhoof": 0}, "The Low Fell": {"Fell Ram": 5, "Rack Raven": 3}}},
 }
-_N = {"herb_dreamfoil": 4, "herb_mountain_silversage": 3, "ore_thorium": 5}
+_N = {"herb_dreamfoil": 4, "herb_starpetal_bloom": 3, "ore_thorium": 5}
 NODES = {"skarhavn": {"slots": 30, "active_percent": 0.42, "table": _N}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 

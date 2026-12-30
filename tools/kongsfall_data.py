@@ -59,7 +59,7 @@ TABLES = {
         "The Waiting": None, "The Fourth Chain": {"Drifting Nightbell": 4, "Black-Glass Raven": 4}, "The High Steps": {"Moonlit Hound": 6, "Court Herald": 3}, "The Barley Point": {"Black-Glass Raven": 7, "Crown Beetle": 2}, "The Fjord Point": {"Drifting Nightbell": 6, "Gilt Crab": 3}, "The Snow Point": {"Moonlit Hound": 7, "Drifting Nightbell": 1, "Perihel, the Comet Hound": 0},
         "The Wood Point": {"Crown Beetle": 7, "Black-Glass Raven": 2}, "The Fire Point": {"Court Herald": 6, "Hollow Sentry": 2}, "The Bare Point": {"Hollow Sentry": 6, "Drifting Nightbell": 2}, "The Long Band": {"Gilt Crab": 5, "Court Herald": 4, "Crown Beetle": 3, "Vitrine, Queen of Black Glass": 0}, "The Broken Side": {"Hollow Sentry": 7, "Black-Glass Raven": 2, "The Sentry Nobody Relieved": 0}}},
 }
-_N = {"herb_dreamfoil": 3, "herb_golden_sansam": 3, "herb_mountain_silversage": 4, "ore_thorium": 6}
+_N = {"herb_dreamfoil": 3, "herb_golden_sansam": 3, "herb_starpetal_bloom": 4, "ore_thorium": 6}
 NODES = {"kongsfall": {"slots": 34, "active_percent": 0.42, "table": _N}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 

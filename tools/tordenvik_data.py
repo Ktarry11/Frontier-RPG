@@ -57,7 +57,7 @@ TABLES = {
         "Gnistby": None, "The Down": {"Thunder Ram": 7, "Storm Gull": 2, "The Ram That Was Struck Twelve Times": 0}, "The Long Rods": {"Lightning, Going Home": 5, "Copper-Back Lizard": 4}, "The Struck Field": {"Lightning, Going Home": 6, "Stray Spark": 3}, "The Jar House": {"Stray Spark": 5, "Copper-Back Lizard": 3}, "The Bell Cape": {"Small Squall": 4, "Storm Gull": 4, "The Bird That Brings the Weather": 0},
         "The Kettle Stacks": {"Storm Gull": 5, "Small Squall": 4}, "The Cloud Stairs": {"Small Squall": 5, "Lightning, Going Home": 3}, "The Glass Wood": {"Glass Cat": 7, "Stray Spark": 2}, "The Earthing House": {"Stray Spark": 4, "Storm Gull": 2, "The Weathercock That Got Down": 0}}},
 }
-_N = {"herb_dreamfoil": 2, "herb_golden_sansam": 3, "herb_mountain_silversage": 4, "ore_thorium": 5}
+_N = {"herb_dreamfoil": 2, "herb_golden_sansam": 3, "herb_starpetal_bloom": 4, "ore_thorium": 5}
 NODES = {"tordenvik": {"slots": 32, "active_percent": 0.42, "table": _N}}
 S, A, I, H, X, Y = "str_physical", "agi_physical", "int_caster", "spi_healer", "str_int_hybrid", "agi_int_hybrid"
 

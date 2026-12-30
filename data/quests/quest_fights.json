@@ -11688,6 +11688,382 @@
       },
       "objective": "stn_the_asking"
     },
+    "hja_the_long_stop": {
+      "zone": "Hjarteslag",
+      "at": [
+        116,
+        148
+      ],
+      "radius": 7,
+      "level": 60,
+      "waves": [
+        [
+          "Sky Lamprey",
+          "Sky Lamprey",
+          "Sky Lamprey"
+        ],
+        [
+          "Sky Lamprey",
+          "Sky Lamprey",
+          "Loose Thunder"
+        ],
+        [
+          "Loose Thunder",
+          "Loose Thunder",
+          "Sky Lamprey",
+          "Sky Lamprey"
+        ]
+      ],
+      "where": "the Quiet Camp, while it's stopped",
+      "intro": "You feel it go. It's like a clock stopping in a room where you'd forgotten that there was a clock.\n\nThe lights on the reef go out, one after another, all the way along. The grass lies down flat. And the whole country, from the one end to the other, starts to *sink*.\n\nSaelith's shouting for everybody to hold on to something. She isn't holding on to anything. She's on her knees, with both hands flat on the ground and her eyes shut. \"She's gone cold, and they can smell it! Don't let them near her, don't let them in, only give me a minute!\"\n\nThere are pale things coming up over the edge, dozens of them, with their mouths open.",
+      "between": [
+        "It's still going down. Your ears hurt. Over at the Drumfield they've started to shout numbers. Saelith's got her cheek on the ground now. \"Not yet, not *yet*, there's something there, it's only slow, if they'd just *wait*...\"",
+        "The sky's gone black over the Drumfield, and there's thunder running loose along the chain with nobody holding on to the other end of it. Everybody in the camp's got their hands down flat. The tauren's humming. They've all started to hum."
+      ],
+      "won": "It's quiet for just as long as it'd take you to breathe in.\n\n*Thud.*\n\nIt's very soft. It's under your boots, and it's so slow that you aren't sure. All of the healers have lifted up their heads.\n\n\"That was *her*,\" says Saelith. \"That was her, she did it by herself, they haven't even...\"\n\nThe hammer comes down.\n\nIt's white, and it goes along the chain, and it goes in. The ground leaps under you like something that's been kicked. All of the lights come on at once, far too bright. Somewhere a long way off there's a sound, and it isn't thunder, and it goes on for a long time.\n\nFrom the walls of Ankerfast you can hear them cheering.",
+      "tune": {
+        "damage": 3.2,
+        "health": 1.25
+      },
+      "objective": "hja_the_long_stop"
+    },
+    "thf_steingrund": {
+      "zone": "Haugland",
+      "at": [
+        176,
+        140
+      ],
+      "radius": 3,
+      "level": 60,
+      "waves": [
+        [
+          "Steingrund, the Walking Mountain"
+        ]
+      ],
+      "intro": "The grass is trembling. Every blade of it's going, and it stops, and then it goes again. There's a great shadow coming over the mounds, with a wood on top of it.",
+      "between": [],
+      "won": "He's gone to sleep. He puts his cheek down on the grass, and he sighs, and it blows all of your hats off. He'll be a very nice hill, for a week. The heron walks up him until she gets to the shoulder, and she looks for her pond.",
+      "objective": "thf_steingrund",
+      "where": "the wide ground south of the chalk man",
+      "scales": false
+    },
+    "thf_valkra": {
+      "zone": "Tordenvik",
+      "at": [
+        94,
+        90
+      ],
+      "radius": 3,
+      "level": 60,
+      "waves": [
+        [
+          "Valkra, the Thunderbird"
+        ]
+      ],
+      "intro": "They're three skiffs, and they're lashed together with rope, and somebody's hung a bell on the front one. You cast off. The whole sky goes white, and in the middle of it there's a wing.",
+      "between": [],
+      "won": "She lets go of the mast. She sits down on the front of the skiff, all of her, with her feathers smoking, and she looks at you with one eye and then the other. Then she shakes herself, and everybody's hair stands up, and she drops off the side and she's gone. The thunder comes a good while after.",
+      "objective": "thf_valkra",
+      "where": "the three skiffs at the edge",
+      "scales": false
+    },
+    "thf_azhar": {
+      "zone": "Stenmel",
+      "at": [
+        92,
+        228
+      ],
+      "radius": 3,
+      "level": 60,
+      "waves": [
+        [
+          "Azhar of the Golden Mask"
+        ]
+      ],
+      "intro": "Somebody's unrolled a carpet. It's a very good one. There's a man at the end of it in a gold mask, with a little hammer, and behind him there are crates, and there's a stone hand sticking up out of one of them.",
+      "between": [],
+      "won": "\"Withdrawn,\" says Azhar, on one knee. \"The lot's withdrawn.\" He takes his mask off, and there's another one, and it's smiling. He folds himself up in the carpet, and the carpet folds itself up in the sand. He's left the crates.",
+      "objective": "thf_azhar",
+      "where": "the carpet in the dunes",
+      "scales": false
+    },
+    "thf_kagemori": {
+      "zone": "Holmgang",
+      "at": [
+        224,
+        214
+      ],
+      "radius": 3,
+      "level": 60,
+      "waves": [
+        [
+          "Kagemori, the Moonlit Blade"
+        ]
+      ],
+      "intro": "There's a man on the grass with a straw hat on, and he's got his back to you. He's looking at the two ends of the long stone seat. \"Would you mind if we used this one?\" says the man. \"It seems a shame that nobody has.\"",
+      "between": [],
+      "won": "You go to help him up. There's nobody in the coat. There's only the hat, on the grass, with the inside of it facing up, and a sword standing next to it, and the moon's in the lake where it ought to be.",
+      "objective": "thf_kagemori",
+      "where": "the island that's nobody's",
+      "scales": false
+    },
+    "thf_amberis": {
+      "zone": "Sunnavang",
+      "at": [
+        244,
+        200
+      ],
+      "radius": 3,
+      "level": 60,
+      "waves": [
+        [
+          "Amberis, the Hive Queen"
+        ]
+      ],
+      "intro": "There's gold all over the plain field. It's got wings. Every bee in Sunnavang's come over the hedge, and they're going round, and round, and something's getting up in the middle of them.",
+      "between": [],
+      "won": "She lies down in the furrow, very carefully, so as not to bend anything. The rest of them settle on her, one at a time, until there's only a gold heap, breathing. By the evening they've all gone home. There's a jar's worth of honey left in every hoofprint.",
+      "objective": "thf_amberis",
+      "where": "the middle of the Fallow",
+      "scales": false
+    },
+    "thf_cindrak": {
+      "zone": "Kongsfall",
+      "at": [
+        292,
+        104
+      ],
+      "radius": 3,
+      "level": 60,
+      "waves": [
+        [
+          "Cindrak, the Comet Drake"
+        ]
+      ],
+      "intro": "Signe's gone in. She's left the broom leaning on the air. There's a star right over the end of the point, and it wasn't there a moment ago, and it's got wings.",
+      "between": [],
+      "won": "He gets up off the stone, a bit at a time. He isn't angry. He's got a long way to go. He walks to the end of the point, and he looks back at all of you, once, and he steps off, and he falls *up.* You can see him for the rest of the night. He's left the most terrible mess.",
+      "objective": "thf_cindrak",
+      "where": "the end of the Bare Point",
+      "scales": false
+    },
+    "thf_the_brothers": {
+      "zone": "Glodmark",
+      "at": [
+        112,
+        104
+      ],
+      "radius": 3,
+      "level": 60,
+      "waves": [
+        [
+          "Brannok of the Lava"
+        ]
+      ],
+      "intro": "Both of the chimneys have stopped. It's the first time in anybody's life that there hasn't been any smoke, and it's so quiet that you can hear the snow landing on the clinker.",
+      "between": [],
+      "won": "It's just a heap of slag, and a heap of ash. They've gone down side by side. Then there's a rumble in the one chimney, and a sort of a cough in the other, and two lines of smoke go up, quite straight, and they lean over at the top, and they go off toward Skarhavn together.",
+      "objective": "thf_the_brothers",
+      "where": "the ground between the two chimneys",
+      "scales": false
+    },
+    "thf_mahagan": {
+      "zone": "Vidmark",
+      "at": [
+        170,
+        116
+      ],
+      "radius": 3,
+      "level": 60,
+      "waves": [
+        [
+          "Mahagan the War Elephant"
+        ]
+      ],
+      "intro": "There's red coming through the long grass, a good way up. It's a castle. There's a drum, and there's a trumpet, and the trumpet turns out to be the elephant.",
+      "between": [],
+      "won": "She gets up on his back again by herself. It takes her three goes. He doesn't help, and then he does. \"I'll be back,\" says Kesara, \"with a bigger one.\" The elephant shuts his eyes. They go off into the grass very slowly, and he's going round all of the flowers.",
+      "objective": "thf_mahagan",
+      "where": "the open grass, out in the sun",
+      "scales": false
+    },
+    "thf_skagrath": {
+      "zone": "Sotviken",
+      "at": [
+        164,
+        152
+      ],
+      "radius": 3,
+      "level": 60,
+      "waves": [
+        [
+          "Skagrath the Kraken"
+        ]
+      ],
+      "intro": "You take the white skimmer out as far as the end of the lamps. Her bell's ringing. Something comes up from under the harbor and has a look at the bottom of her, and the bell stops.",
+      "between": [],
+      "won": "All eight of the arms let go, one after another, and the last one puts the lid back on the soup. He goes down past the lamps, and past the ropes, and there's a big slow eye, and then there isn't. You row her in. You've got to bail the whole way.",
+      "objective": "thf_skagrath",
+      "where": "the white skimmer on the quay",
+      "scales": false
+    },
+    "skv_nine_strokes": {
+      "zone": "Skarhavn",
+      "at": [
+        138,
+        211
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Skar Eagle",
+          "Skar Eagle",
+          "Skar Eagle"
+        ],
+        [
+          "Sky Ray",
+          "Skar Eagle",
+          "Sky Ray"
+        ],
+        [
+          "Sky Ray",
+          "Sky Ray",
+          "Sky Ray",
+          "Sky Ray"
+        ]
+      ],
+      "where": "the end of the pier, with your hands on an oar",
+      "intro": "They've tied a rope round the middle of an oar, so that you've got something to hold. There are thirty of them on the benches. You're standing on somebody's knee.\n\n\"It's nine strokes out,\" says Ketil. \"Anybody can do it out. It's with the water.\" He doesn't say anything about coming back.\n\n\"*Pull!*\" says Eivor, and thirty backs go over like one door shutting, and you go with them.",
+      "between": [
+        "That's three of them. The eagles have seen that there's something on the oar that's the right size for them. Nobody's stopped rowing. \"You keep on,\" says the knee that you're standing on. \"We'll sing a bit louder.\"",
+        "That's nine, and the noise has been getting up through your feet for some time. You look over the side, and you see the end of the sea.\n\nIt just goes. It goes over in one long green curve, and there are clouds down there, and there's something coming up through them with its wings out.\n\n\"Now *back!*\" roars Ketil."
+      ],
+      "won": "You don't remember all of it. There were eleven strokes on the way back, and somebody'd said that there'd be nine.\n\nYou can't open your hands. The knee that you're standing on belongs to a woman with one ear, and she takes hold of your fingers, one at a time, with two of hers, and she undoes them.\n\n\"That's an oar pulled,\" she says. \"Whose table's it eating at?\"\n\nAnd all thirty of them say, \"MINE!\"",
+      "tune": {
+        "damage": 3.2,
+        "health": 1.25
+      },
+      "objective": "skv_nine_strokes"
+    },
+    "skv_big_tide": {
+      "zone": "Skarhavn",
+      "at": [
+        129,
+        86
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Rower Who Got Up",
+          "Rower Who Got Up",
+          "Bailer Who Got Up"
+        ],
+        [
+          "Rower Who Got Up",
+          "Bailer Who Got Up",
+          "Rower Who Got Up",
+          "Bailer Who Got Up"
+        ],
+        [
+          "Rower Who Got Up",
+          "Rower Who Got Up",
+          "Rower Who Got Up",
+          "Rower Who Got Up"
+        ]
+      ],
+      "where": "the quay, when the tide's out",
+      "intro": "It's gone out. It went at four, and it hasn't stopped. There's no harbor. There's a wet black hill going down, with the longships lying about on it on their sides. Nobody's ever seen the bottom of it before, and somebody's found their anchor.\n\nVigdis has got her hand flat on the stone. She's got her eyes shut. \"It's stopped,\" she says. \"The Drum's stopped.\"\n\nThey're coming up the hill in rows. They're in step.",
+      "between": [
+        "\"I've got forty,\" says Vigdis. \"Forty, and nothing. They'll be running, up at Hjarteslag. They'll have the hammer up.\" She says it as if she was telling you about somebody lighting a stove.",
+        "It comes down the whole length of the sky, from the north. It's like one stroke on a drum that's as wide as the world. All of the windows ring. Every giant on the quay lets go of a breath, and a few of them laugh.\n\n\"*There* she goes,\" says Ketil. Far away down the black hill there's a white line, and it's coming back."
+      ],
+      "won": "They stop when the water gets to their knees. They all stop together, and they turn round.\n\nThere's a big one at the front with a crown on, and he hasn't got a face, but he's looking at the oars, and then he's looking at you. He puts up his hand, with the palm out flat.\n\n\"*Way enough,*\" says Hraudung.\n\nNinety oars go up. And the tide comes in over the top of them, as green as glass, right up to the third step, where it belongs.",
+      "tune": {
+        "damage": 3.2,
+        "health": 1.25
+      },
+      "objective": "skv_big_tide"
+    },
+    "skv_mind_your_head": {
+      "zone": "Skarhavn",
+      "at": [
+        138,
+        211
+      ],
+      "radius": 6,
+      "level": 60,
+      "waves": [
+        [
+          "Skar Eagle",
+          "Skar Eagle",
+          "Sky Ray"
+        ],
+        [
+          "Sky Ray",
+          "Sky Ray",
+          "Skar Eagle"
+        ],
+        [
+          "Sky Ray",
+          "Sky Ray",
+          "Skar Eagle",
+          "Skar Eagle"
+        ]
+      ],
+      "where": "the end of the pier, while the line's coming up",
+      "intro": "The rail creaks. Bersi's got the line round his back, and he's walking away down the pier with it, one great flat step after another.\n\n\"That's no haddock,\" he says.\n\nAmbrose hasn't said anything. He's got hold of the edge with both hands, and he's looking straight down. A very long way under you, coming up out of the cloud, there's a light. It's small and yellow, and it's swinging.\n\n\"That's a lamp,\" says Ambrose. \"That's *our* lamp.\"\n\nThe eagles have seen it as well.",
+      "between": [
+        "You can hear it now. It's thin, and it's a good way off, and it's somebody shouting. You can't make out the words, but you can tell that they've been at it for some time. \"She's all right,\" says Ambrose. \"She's telling them *off*.\"",
+        "There's a boat under the lamp. It's a little blue one, with a patch on it, and the hook's gone in through the ring at the front. There's a woman standing up in it, and she's hitting a ray on the nose with an oar."
+      ],
+      "won": "It bumps against the pier. It's hanging there on its nose, with everything that was in it down at the one end, and a hand comes up over the rail and puts a covered dish on the planks.\n\n\"It's Thursday,\" says the woman. She's out of breath. \"You said, 'I'll be back for my supper.' You said that on a *Thursday*, Ambrose Pell.\"\n\nHe's got both of his shoes on. He looks down at them. He looks up at her.\n\n\"It's gone cold,\" says Margaret, \"but you'll eat it.\"",
+      "tune": {
+        "damage": 3.2,
+        "health": 1.25
+      },
+      "objective": "skv_mind_your_head"
+    },
+    "kon_nobody_let_go": {
+      "zone": "Kongsfall",
+      "at": [
+        160,
+        236
+      ],
+      "radius": 8,
+      "level": 60,
+      "waves": [
+        [
+          "Drifting Nightbell",
+          "Drifting Nightbell",
+          "Black-Glass Raven"
+        ],
+        [
+          "Moonlit Hound",
+          "Moonlit Hound",
+          "Black-Glass Raven"
+        ],
+        [
+          "Hollow Sentry",
+          "Hollow Sentry",
+          "Drifting Nightbell",
+          "Drifting Nightbell"
+        ]
+      ],
+      "where": "the middle of the line, in the Waiting",
+      "intro": "All of the lamps go out together, from the top of the steps down to the chain.\n\nIt isn't dark. It's never dark up here, there are the stars. But some of them are moving.\n\n\"They've come for the light,\" says Karguk. \"There's been a light under that door for one night, and everything out there's seen it.\" He puts out a hand behind him, without looking, and somebody takes it. You see it go along. The dwarf's got hold of the orc, and the orc's got hold of a woman with a baby, and she's got hold of a giant by the thumb. It goes back and forth, and back and forth, all the way up to the front.\n\nIt's the first time in eight hundred years that nobody in the line's facing forward.\n\n\"We're not losing our *place*,\" shouts Karguk.",
+      "between": [
+        "A long cold ribbon of stars comes down over the tents and it feels about for a gap. There isn't one. Somebody near the front has started to call out the numbers, just for something to shout, and they're all answering to them. \"Nine thousand and six!\" \"I'm still *here*!\"",
+        "The gold's ringing under your feet. There are things coming along the band with nothing inside their armor, and they're in step. \"Budge up,\" says Hortensia, and she takes a hand on either side of her. She's still got the ladle."
+      ],
+      "won": "The last one folds up like a dropped coat. It's quiet, and the lamps come back on, a few at a time.\n\nNobody lets go. It seems to have come as a surprise to them. They stand there, and they look along at who they've got hold of. There's a man in the third row who's been behind the same hat for thirty-four years, and it's turned round, and there's a face under it.\n\n\"Hello,\" he says to it. \"My name's Edmund.\"\n\nIt's Karguk who starts to laugh.",
+      "tune": {
+        "damage": 3.2,
+        "health": 1.25
+      },
+      "objective": "kon_nobody_let_go"
+    },
     "clw_hollow_choir": {
       "zone": "Eastern Plaguelands East",
       "at": [
@@ -13046,382 +13422,6 @@
         "lost": "The bell goes for the fifth time. The whole chapter's in the doorway, and she's put her spectacles back on, and she's crying. Emeric pulls you out."
       },
       "objective": "clw_mother_ottilie"
-    },
-    "hja_the_long_stop": {
-      "zone": "Hjarteslag",
-      "at": [
-        116,
-        148
-      ],
-      "radius": 7,
-      "level": 60,
-      "waves": [
-        [
-          "Sky Lamprey",
-          "Sky Lamprey",
-          "Sky Lamprey"
-        ],
-        [
-          "Sky Lamprey",
-          "Sky Lamprey",
-          "Loose Thunder"
-        ],
-        [
-          "Loose Thunder",
-          "Loose Thunder",
-          "Sky Lamprey",
-          "Sky Lamprey"
-        ]
-      ],
-      "where": "the Quiet Camp, while it's stopped",
-      "intro": "You feel it go. It's like a clock stopping in a room where you'd forgotten that there was a clock.\n\nThe lights on the reef go out, one after another, all the way along. The grass lies down flat. And the whole country, from the one end to the other, starts to *sink*.\n\nSaelith's shouting for everybody to hold on to something. She isn't holding on to anything. She's on her knees, with both hands flat on the ground and her eyes shut. \"She's gone cold, and they can smell it! Don't let them near her, don't let them in, only give me a minute!\"\n\nThere are pale things coming up over the edge, dozens of them, with their mouths open.",
-      "between": [
-        "It's still going down. Your ears hurt. Over at the Drumfield they've started to shout numbers. Saelith's got her cheek on the ground now. \"Not yet, not *yet*, there's something there, it's only slow, if they'd just *wait*...\"",
-        "The sky's gone black over the Drumfield, and there's thunder running loose along the chain with nobody holding on to the other end of it. Everybody in the camp's got their hands down flat. The tauren's humming. They've all started to hum."
-      ],
-      "won": "It's quiet for just as long as it'd take you to breathe in.\n\n*Thud.*\n\nIt's very soft. It's under your boots, and it's so slow that you aren't sure. All of the healers have lifted up their heads.\n\n\"That was *her*,\" says Saelith. \"That was her, she did it by herself, they haven't even...\"\n\nThe hammer comes down.\n\nIt's white, and it goes along the chain, and it goes in. The ground leaps under you like something that's been kicked. All of the lights come on at once, far too bright. Somewhere a long way off there's a sound, and it isn't thunder, and it goes on for a long time.\n\nFrom the walls of Ankerfast you can hear them cheering.",
-      "tune": {
-        "damage": 3.2,
-        "health": 1.25
-      },
-      "objective": "hja_the_long_stop"
-    },
-    "thf_steingrund": {
-      "zone": "Haugland",
-      "at": [
-        176,
-        140
-      ],
-      "radius": 3,
-      "level": 60,
-      "waves": [
-        [
-          "Steingrund, the Walking Mountain"
-        ]
-      ],
-      "intro": "The grass is trembling. Every blade of it's going, and it stops, and then it goes again. There's a great shadow coming over the mounds, with a wood on top of it.",
-      "between": [],
-      "won": "He's gone to sleep. He puts his cheek down on the grass, and he sighs, and it blows all of your hats off. He'll be a very nice hill, for a week. The heron walks up him until she gets to the shoulder, and she looks for her pond.",
-      "objective": "thf_steingrund",
-      "where": "the wide ground south of the chalk man",
-      "scales": false
-    },
-    "thf_valkra": {
-      "zone": "Tordenvik",
-      "at": [
-        94,
-        90
-      ],
-      "radius": 3,
-      "level": 60,
-      "waves": [
-        [
-          "Valkra, the Thunderbird"
-        ]
-      ],
-      "intro": "They're three skiffs, and they're lashed together with rope, and somebody's hung a bell on the front one. You cast off. The whole sky goes white, and in the middle of it there's a wing.",
-      "between": [],
-      "won": "She lets go of the mast. She sits down on the front of the skiff, all of her, with her feathers smoking, and she looks at you with one eye and then the other. Then she shakes herself, and everybody's hair stands up, and she drops off the side and she's gone. The thunder comes a good while after.",
-      "objective": "thf_valkra",
-      "where": "the three skiffs at the edge",
-      "scales": false
-    },
-    "thf_azhar": {
-      "zone": "Stenmel",
-      "at": [
-        92,
-        228
-      ],
-      "radius": 3,
-      "level": 60,
-      "waves": [
-        [
-          "Azhar of the Golden Mask"
-        ]
-      ],
-      "intro": "Somebody's unrolled a carpet. It's a very good one. There's a man at the end of it in a gold mask, with a little hammer, and behind him there are crates, and there's a stone hand sticking up out of one of them.",
-      "between": [],
-      "won": "\"Withdrawn,\" says Azhar, on one knee. \"The lot's withdrawn.\" He takes his mask off, and there's another one, and it's smiling. He folds himself up in the carpet, and the carpet folds itself up in the sand. He's left the crates.",
-      "objective": "thf_azhar",
-      "where": "the carpet in the dunes",
-      "scales": false
-    },
-    "thf_kagemori": {
-      "zone": "Holmgang",
-      "at": [
-        224,
-        214
-      ],
-      "radius": 3,
-      "level": 60,
-      "waves": [
-        [
-          "Kagemori, the Moonlit Blade"
-        ]
-      ],
-      "intro": "There's a man on the grass with a straw hat on, and he's got his back to you. He's looking at the two ends of the long stone seat. \"Would you mind if we used this one?\" says the man. \"It seems a shame that nobody has.\"",
-      "between": [],
-      "won": "You go to help him up. There's nobody in the coat. There's only the hat, on the grass, with the inside of it facing up, and a sword standing next to it, and the moon's in the lake where it ought to be.",
-      "objective": "thf_kagemori",
-      "where": "the island that's nobody's",
-      "scales": false
-    },
-    "thf_amberis": {
-      "zone": "Sunnavang",
-      "at": [
-        244,
-        200
-      ],
-      "radius": 3,
-      "level": 60,
-      "waves": [
-        [
-          "Amberis, the Hive Queen"
-        ]
-      ],
-      "intro": "There's gold all over the plain field. It's got wings. Every bee in Sunnavang's come over the hedge, and they're going round, and round, and something's getting up in the middle of them.",
-      "between": [],
-      "won": "She lies down in the furrow, very carefully, so as not to bend anything. The rest of them settle on her, one at a time, until there's only a gold heap, breathing. By the evening they've all gone home. There's a jar's worth of honey left in every hoofprint.",
-      "objective": "thf_amberis",
-      "where": "the middle of the Fallow",
-      "scales": false
-    },
-    "thf_cindrak": {
-      "zone": "Kongsfall",
-      "at": [
-        292,
-        104
-      ],
-      "radius": 3,
-      "level": 60,
-      "waves": [
-        [
-          "Cindrak, the Comet Drake"
-        ]
-      ],
-      "intro": "Signe's gone in. She's left the broom leaning on the air. There's a star right over the end of the point, and it wasn't there a moment ago, and it's got wings.",
-      "between": [],
-      "won": "He gets up off the stone, a bit at a time. He isn't angry. He's got a long way to go. He walks to the end of the point, and he looks back at all of you, once, and he steps off, and he falls *up.* You can see him for the rest of the night. He's left the most terrible mess.",
-      "objective": "thf_cindrak",
-      "where": "the end of the Bare Point",
-      "scales": false
-    },
-    "thf_the_brothers": {
-      "zone": "Glodmark",
-      "at": [
-        112,
-        104
-      ],
-      "radius": 3,
-      "level": 60,
-      "waves": [
-        [
-          "Brannok of the Lava"
-        ]
-      ],
-      "intro": "Both of the chimneys have stopped. It's the first time in anybody's life that there hasn't been any smoke, and it's so quiet that you can hear the snow landing on the clinker.",
-      "between": [],
-      "won": "It's just a heap of slag, and a heap of ash. They've gone down side by side. Then there's a rumble in the one chimney, and a sort of a cough in the other, and two lines of smoke go up, quite straight, and they lean over at the top, and they go off toward Skarhavn together.",
-      "objective": "thf_the_brothers",
-      "where": "the ground between the two chimneys",
-      "scales": false
-    },
-    "thf_mahagan": {
-      "zone": "Vidmark",
-      "at": [
-        170,
-        116
-      ],
-      "radius": 3,
-      "level": 60,
-      "waves": [
-        [
-          "Mahagan the War Elephant"
-        ]
-      ],
-      "intro": "There's red coming through the long grass, a good way up. It's a castle. There's a drum, and there's a trumpet, and the trumpet turns out to be the elephant.",
-      "between": [],
-      "won": "She gets up on his back again by herself. It takes her three goes. He doesn't help, and then he does. \"I'll be back,\" says Kesara, \"with a bigger one.\" The elephant shuts his eyes. They go off into the grass very slowly, and he's going round all of the flowers.",
-      "objective": "thf_mahagan",
-      "where": "the open grass, out in the sun",
-      "scales": false
-    },
-    "thf_skagrath": {
-      "zone": "Sotviken",
-      "at": [
-        164,
-        152
-      ],
-      "radius": 3,
-      "level": 60,
-      "waves": [
-        [
-          "Skagrath the Kraken"
-        ]
-      ],
-      "intro": "You take the white skimmer out as far as the end of the lamps. Her bell's ringing. Something comes up from under the harbor and has a look at the bottom of her, and the bell stops.",
-      "between": [],
-      "won": "All eight of the arms let go, one after another, and the last one puts the lid back on the soup. He goes down past the lamps, and past the ropes, and there's a big slow eye, and then there isn't. You row her in. You've got to bail the whole way.",
-      "objective": "thf_skagrath",
-      "where": "the white skimmer on the quay",
-      "scales": false
-    },
-    "skv_nine_strokes": {
-      "zone": "Skarhavn",
-      "at": [
-        138,
-        211
-      ],
-      "radius": 6,
-      "level": 60,
-      "waves": [
-        [
-          "Skar Eagle",
-          "Skar Eagle",
-          "Skar Eagle"
-        ],
-        [
-          "Sky Ray",
-          "Skar Eagle",
-          "Sky Ray"
-        ],
-        [
-          "Sky Ray",
-          "Sky Ray",
-          "Sky Ray",
-          "Sky Ray"
-        ]
-      ],
-      "where": "the end of the pier, with your hands on an oar",
-      "intro": "They've tied a rope round the middle of an oar, so that you've got something to hold. There are thirty of them on the benches. You're standing on somebody's knee.\n\n\"It's nine strokes out,\" says Ketil. \"Anybody can do it out. It's with the water.\" He doesn't say anything about coming back.\n\n\"*Pull!*\" says Eivor, and thirty backs go over like one door shutting, and you go with them.",
-      "between": [
-        "That's three of them. The eagles have seen that there's something on the oar that's the right size for them. Nobody's stopped rowing. \"You keep on,\" says the knee that you're standing on. \"We'll sing a bit louder.\"",
-        "That's nine, and the noise has been getting up through your feet for some time. You look over the side, and you see the end of the sea.\n\nIt just goes. It goes over in one long green curve, and there are clouds down there, and there's something coming up through them with its wings out.\n\n\"Now *back!*\" roars Ketil."
-      ],
-      "won": "You don't remember all of it. There were eleven strokes on the way back, and somebody'd said that there'd be nine.\n\nYou can't open your hands. The knee that you're standing on belongs to a woman with one ear, and she takes hold of your fingers, one at a time, with two of hers, and she undoes them.\n\n\"That's an oar pulled,\" she says. \"Whose table's it eating at?\"\n\nAnd all thirty of them say, \"MINE!\"",
-      "tune": {
-        "damage": 3.2,
-        "health": 1.25
-      },
-      "objective": "skv_nine_strokes"
-    },
-    "skv_big_tide": {
-      "zone": "Skarhavn",
-      "at": [
-        129,
-        86
-      ],
-      "radius": 6,
-      "level": 60,
-      "waves": [
-        [
-          "Rower Who Got Up",
-          "Rower Who Got Up",
-          "Bailer Who Got Up"
-        ],
-        [
-          "Rower Who Got Up",
-          "Bailer Who Got Up",
-          "Rower Who Got Up",
-          "Bailer Who Got Up"
-        ],
-        [
-          "Rower Who Got Up",
-          "Rower Who Got Up",
-          "Rower Who Got Up",
-          "Rower Who Got Up"
-        ]
-      ],
-      "where": "the quay, when the tide's out",
-      "intro": "It's gone out. It went at four, and it hasn't stopped. There's no harbor. There's a wet black hill going down, with the longships lying about on it on their sides. Nobody's ever seen the bottom of it before, and somebody's found their anchor.\n\nVigdis has got her hand flat on the stone. She's got her eyes shut. \"It's stopped,\" she says. \"The Drum's stopped.\"\n\nThey're coming up the hill in rows. They're in step.",
-      "between": [
-        "\"I've got forty,\" says Vigdis. \"Forty, and nothing. They'll be running, up at Hjarteslag. They'll have the hammer up.\" She says it as if she was telling you about somebody lighting a stove.",
-        "It comes down the whole length of the sky, from the north. It's like one stroke on a drum that's as wide as the world. All of the windows ring. Every giant on the quay lets go of a breath, and a few of them laugh.\n\n\"*There* she goes,\" says Ketil. Far away down the black hill there's a white line, and it's coming back."
-      ],
-      "won": "They stop when the water gets to their knees. They all stop together, and they turn round.\n\nThere's a big one at the front with a crown on, and he hasn't got a face, but he's looking at the oars, and then he's looking at you. He puts up his hand, with the palm out flat.\n\n\"*Way enough,*\" says Hraudung.\n\nNinety oars go up. And the tide comes in over the top of them, as green as glass, right up to the third step, where it belongs.",
-      "tune": {
-        "damage": 3.2,
-        "health": 1.25
-      },
-      "objective": "skv_big_tide"
-    },
-    "skv_mind_your_head": {
-      "zone": "Skarhavn",
-      "at": [
-        138,
-        211
-      ],
-      "radius": 6,
-      "level": 60,
-      "waves": [
-        [
-          "Skar Eagle",
-          "Skar Eagle",
-          "Sky Ray"
-        ],
-        [
-          "Sky Ray",
-          "Sky Ray",
-          "Skar Eagle"
-        ],
-        [
-          "Sky Ray",
-          "Sky Ray",
-          "Skar Eagle",
-          "Skar Eagle"
-        ]
-      ],
-      "where": "the end of the pier, while the line's coming up",
-      "intro": "The rail creaks. Bersi's got the line round his back, and he's walking away down the pier with it, one great flat step after another.\n\n\"That's no haddock,\" he says.\n\nAmbrose hasn't said anything. He's got hold of the edge with both hands, and he's looking straight down. A very long way under you, coming up out of the cloud, there's a light. It's small and yellow, and it's swinging.\n\n\"That's a lamp,\" says Ambrose. \"That's *our* lamp.\"\n\nThe eagles have seen it as well.",
-      "between": [
-        "You can hear it now. It's thin, and it's a good way off, and it's somebody shouting. You can't make out the words, but you can tell that they've been at it for some time. \"She's all right,\" says Ambrose. \"She's telling them *off*.\"",
-        "There's a boat under the lamp. It's a little blue one, with a patch on it, and the hook's gone in through the ring at the front. There's a woman standing up in it, and she's hitting a ray on the nose with an oar."
-      ],
-      "won": "It bumps against the pier. It's hanging there on its nose, with everything that was in it down at the one end, and a hand comes up over the rail and puts a covered dish on the planks.\n\n\"It's Thursday,\" says the woman. She's out of breath. \"You said, 'I'll be back for my supper.' You said that on a *Thursday*, Ambrose Pell.\"\n\nHe's got both of his shoes on. He looks down at them. He looks up at her.\n\n\"It's gone cold,\" says Margaret, \"but you'll eat it.\"",
-      "tune": {
-        "damage": 3.2,
-        "health": 1.25
-      },
-      "objective": "skv_mind_your_head"
-    },
-    "kon_nobody_let_go": {
-      "zone": "Kongsfall",
-      "at": [
-        160,
-        236
-      ],
-      "radius": 8,
-      "level": 60,
-      "waves": [
-        [
-          "Drifting Nightbell",
-          "Drifting Nightbell",
-          "Black-Glass Raven"
-        ],
-        [
-          "Moonlit Hound",
-          "Moonlit Hound",
-          "Black-Glass Raven"
-        ],
-        [
-          "Hollow Sentry",
-          "Hollow Sentry",
-          "Drifting Nightbell",
-          "Drifting Nightbell"
-        ]
-      ],
-      "where": "the middle of the line, in the Waiting",
-      "intro": "All of the lamps go out together, from the top of the steps down to the chain.\n\nIt isn't dark. It's never dark up here, there are the stars. But some of them are moving.\n\n\"They've come for the light,\" says Karguk. \"There's been a light under that door for one night, and everything out there's seen it.\" He puts out a hand behind him, without looking, and somebody takes it. You see it go along. The dwarf's got hold of the orc, and the orc's got hold of a woman with a baby, and she's got hold of a giant by the thumb. It goes back and forth, and back and forth, all the way up to the front.\n\nIt's the first time in eight hundred years that nobody in the line's facing forward.\n\n\"We're not losing our *place*,\" shouts Karguk.",
-      "between": [
-        "A long cold ribbon of stars comes down over the tents and it feels about for a gap. There isn't one. Somebody near the front has started to call out the numbers, just for something to shout, and they're all answering to them. \"Nine thousand and six!\" \"I'm still *here*!\"",
-        "The gold's ringing under your feet. There are things coming along the band with nothing inside their armor, and they're in step. \"Budge up,\" says Hortensia, and she takes a hand on either side of her. She's still got the ladle."
-      ],
-      "won": "The last one folds up like a dropped coat. It's quiet, and the lamps come back on, a few at a time.\n\nNobody lets go. It seems to have come as a surprise to them. They stand there, and they look along at who they've got hold of. There's a man in the third row who's been behind the same hat for thirty-four years, and it's turned round, and there's a face under it.\n\n\"Hello,\" he says to it. \"My name's Edmund.\"\n\nIt's Karguk who starts to laugh.",
-      "tune": {
-        "damage": 3.2,
-        "health": 1.25
-      },
-      "objective": "kon_nobody_let_go"
     }
   }
 }

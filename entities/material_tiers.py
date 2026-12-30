@@ -163,11 +163,13 @@ SEA_POOLS = {
     "abyss": {"cloth": {"cloth_sea_silk": 1}, "leather": {"leather_reefshark_hide": 1, "leather_stingray_hide": 3}},
     "first_ages": {"cloth": {"cloth_evening_silk": 1}, "leather": {"leather_dapple_hide": 4, "leather_moss_hide": 1}},
     "under_ages": {"cloth": {"cloth_evening_silk": 1}, "leather": {"leather_dapple_hide": 1, "leather_moss_hide": 3}},
+    # Thunvald, all of it (tools/build_thunvald_crafting.py)
+    "sky": {"cloth": {"cloth_stormweave": 3, "cloth_chronoweave": 1}, "leather": {"leather_behemoth": 3, "leather_chimera": 1}},
 }
 
 
 def sea_tier(zone_name=None):
-    """'shallows', 'kelp', 'coral' or 'abyss' for a sea map, else None."""
+    """'shallows', 'kelp', 'coral' or 'abyss' for a sea map, 'sky' for Thunvald's, else None."""
     z = zone_name if zone_name is not None else _ACTIVE_ZONE
     if not z:
         return None
@@ -176,7 +178,8 @@ def sea_tier(zone_name=None):
     for tier, maps in SEA_TIERS.items():
         if k in {zone_key(m) for m in maps}:
             return tier
-    return None
+    from world.zone_gates import ZONE_NEEDS_RAID
+    return "sky" if k in {zone_key(m) for m in ZONE_NEEDS_RAID} else None
 
 
 def sea_pool(kind, zone_name=None):
