@@ -56,8 +56,8 @@ class Vemund(King):
     PHASE_LINES = ("\"You there!\" says Vemund, and he stops, and he looks as though somebody's hit him. \"No. No, I never say that.\" Down both sides of the hall, the statues put a foot off the plinth.",
                    "There's a crack from his crown to his belt. You can hear him in there, a very long way in, going through all of the names.")
     SCENES = {1: "et_door", 2: "et_door_cold", 3: "et_door_cracked"}
-    MECHS = [M("blow", "Spear Through the Shield", every=4, first=2, at="tank", turns=2, power=1.25, answer="defensive cooldown"), M("row", "Marble Comes Off the Roof", every=5, first=4, turns=2, power=0.45)]
-    PLATES, EACH, BACK, NAMED, GUARD, KIN, SHATTER = 10, 0.06, 2, 0.14, 0.4, 0.045, 0.22
+    MECHS = [M("blow", "Spear Through the Shield", every=4, first=2, at="tank", turns=2, power=1.25, answer="defensive cooldown"), M("row", "Marble Comes Off the Roof", every=4, first=3, turns=2, power=0.8)]
+    PLATES, EACH, BACK, NAMED, GUARD, KIN, SHATTER = 10, 0.06, 2, 0.3, 0.4, 0.045, 0.5
     NORMAL = {"plates": PLATES, "each": EACH, "back": BACK, "named": NAMED, "guard": GUARD, "kin": KIN, "shatter": SHATTER}
     ATLAS = (("Stood Still Too Long", "He's got {v:plates} plates of marble on, and each one's {pct:each} less damage to him. Everybody who attacks him knocks 1 off, once a turn each, and he grows {v:back} back on each of his own."),
              ("You There", "Every 3 turns he forgets 1 person's name, and they start to go the way that he did: {dmg:named} damage a turn, and 30% less haste, until somebody heals them."),

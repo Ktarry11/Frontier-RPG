@@ -120,14 +120,14 @@ def main():
                     check(ok and w.equipment.slots["off_hand"] is None and any(i.name == "QA Shield" for i in p.inventory), f"{who}: a shield's still up behind a two-hander ({words})")
                 # ------------------------------------------------------ making it stronger
                 check(not CW.strengthen(p, item, w)[0], f"{who}: it got stronger for nothing")
-                p.storied_deeds = ["uncharted", "untamed", "unbound"]
+                p.storied_deeds = ["uncharted", "untamed", "unbound", "t2_normal", "t2_uncharted", "t2_untamed", "t2_unbound"]
                 have = {"n": 200}
                 p.get_material_quantity = lambda m, h=have: h["n"] if m == CW.PAYS[0] else 0
                 p.consume_material = lambda m, n, h=have: h.update(n=h["n"] - n)
-                for il, _d, _w, _c in CW.RANKS[1:]:
+                for il, _d, _w, _c in CW.ranks()[1:]:
                     ok, words = CW.strengthen(p, item, w)
                     check(ok and item.item_level == il, f"{who}: rank {il}: {words}")
-                check(have["n"] == 200 - sum(r[3] for r in CW.RANKS), f"{who}: paid {200 - have['n']}")
+                check(have["n"] == 200 - sum(r[3] for r in CW.ranks()), f"{who}: paid {200 - have['n']}")
                 check(CW.next_rank(p, item) is None, f"{who}: there's a rank past the last")
                 # ------------------------------------------------------ saving it, and another one
                 back = Item.from_dict(item.to_dict())

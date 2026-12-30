@@ -56,7 +56,7 @@ def check(path):
     if not bosses:
         return [f"{path.name}: no bosses"]
     two = _tier(path) == 2                       # tier 2's raids have fewer bosses, so each has more on it (tools/build_himmelhval_loot.py)
-    low, high = (14, 22) if two else (10, 14)
+    low, high = (9, 14) if two and len(bosses) > 10 else (14, 26 if len(bosses) < 5 else 22) if two else (10, 14)          # the small one's four have more each, and the large one has a boss for each king
     for boss, defs in bosses.items():
         if not low <= len(defs) <= high:
             bad.append(f"{path.name}: {boss} has {len(defs)} pieces (about {(low + high) // 2})")
@@ -119,8 +119,8 @@ def check(path):
     for boss in bosses:
         spec = tok.get(boss) or {}
         if boss in last:
-            if spec.get("tier") != "T1" or len(spec.get("slots") or []) != 1 or not spec.get("guaranteed"):
-                bad.append(f"{path.name}: {boss}, the last boss, should carry one guaranteed T1 token slot")
+            if spec.get("tier") != f"T{_tier(path)}" or len(spec.get("slots") or []) != 1 or not spec.get("guaranteed"):
+                bad.append(f"{path.name}: {boss}, the last boss, should carry one guaranteed token slot of its own tier")
         elif spec:
             bad.append(f"{path.name}: {boss} carries a token, and only the raid's last boss should")
     return bad
@@ -136,7 +136,7 @@ def _token_bosses(path):
     raids = json.loads((ROOT / "data/raids/raids.json").read_text(encoding="utf-8"))["raids"]
     for r in raids.values():
         if Path(r.get("loot", "")).name == path.name and r.get("bosses"):
-            return r.get("token_bosses") or ([] if r.get("tier", 1) > 1 else r["bosses"][-1:])       # tier 2's sets aren't made yet
+            return r.get("token_bosses") or r["bosses"][-1:]
     return []
 
 
@@ -156,16 +156,16 @@ def findings():
         for boss in (k for k, v in doc.items() if isinstance(v, list) and not k.startswith("_")):
             for seed in range(6):
                 got = set_tokens.roll(boss, random.Random(seed))
-                if boss in last and (len(got) != 1 or not got[0]["item_id"].startswith("t1_token_")):
-                    bad.append(f"{boss} rolled {got and got[0]['item_id']}, not a T1 token")
+                if boss in last and (len(got) != 1 or not got[0]["item_id"].startswith(f"t{_tier(path)}_token_")):
+                    bad.append(f"{boss} rolled {got and got[0]['item_id']}, not a token of its own tier")
                     break
                 if boss not in last and got:
                     bad.append(f"{boss} dropped {got[0]['item_id']}, and only the raid's last boss should")
                     break
             if boss in last:
-                for sl in (tok.get(boss) or {}).get("slots") or []:
+                for sl in (f"T{_tier(path)} {x}" for x in (tok.get(boss) or {}).get("slots") or []):
                     if sl in slots_seen:
-                        bad.append(f"{boss} and {slots_seen[sl]} both carry the T1 {sl} token")
+                        bad.append(f"{boss} and {slots_seen[sl]} both carry the {sl} token")
                     slots_seen[sl] = boss
     return bad
 

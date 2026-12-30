@@ -131,12 +131,12 @@ class ClassWeaponPanel:
         kit.plate(screen, at, (16, 20, 40), (74, 82, 116))
         x = at.x + 16
         r.draw_text_shadow(screen, "Strength", (x, at.y + 10), r.bold(16), color=kit.GILT)
-        for i, (il, *_rest) in enumerate(CW.RANKS):
+        for i, (il, *_rest) in enumerate(CW.ranks()):
             cell = pygame.Rect(x + i * 62, at.y + 36, 54, 28)
             kit.plate(screen, cell, (52, 66, 120) if i < rank else (22, 26, 46), (226, 190, 104) if i == rank - 1 else (74, 82, 116))
             r.draw_text_shadow(screen, str(il), cell.center, r.bold(15), color=kit.CREAM if i < rank else GREY, center=True)
         ask = CW.next_rank(p, self.item)
-        tx, have = x + len(CW.RANKS) * 62 + 14, CW.paid(p)
+        tx, have = x + len(CW.ranks()) * 62 + 14, CW.paid(p)
         if ask is None:
             r.draw_text(screen, "It's as strong as it gets, for now.", (tx, at.y + 41), font_size=15, color=kit.CREAM)
         else:

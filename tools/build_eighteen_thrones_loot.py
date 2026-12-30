@@ -18,7 +18,7 @@ from tools.build_eighteen_thrones import ARNBJORN, AURVALD, BOSSES, EIRVIND, HAL
 from tools.build_underforge_loot import dot, hot, pct, proc  # noqa: E402
 
 N, ACC = None, "accessory"
-MATERIAL = "crown_gold"
+MATERIAL = {"item_id": "crown_gold", "name": "Gold From Eighteen Crowns", "rarity": "rare", "sell_price": 2600, "icon_id": "crown_gold", "description": "There's a dent in it, from the inside. It's a good deal lighter than it was."}
 LOOT = {
     VEMUND: [
         ("Collar of Every Name", "shoulder", "cloth", "c_crit", "They're all in there, in very small letters. Yours is by the left ear.", N),
@@ -74,6 +74,7 @@ LOOT = {
         ("Napkin of the King's Own Table", "waist", "cloth", "c_haste", "You tuck it in at the front.", N),
         ("Helping Hands", "hands", "cloth", "w_big", "They keep on passing things to people.", N),
         ("Threshing-Floor Sabatons", "feet", "plate", "s_haste", "You could dance in them, if there was a barn.", N),
+        ("Reaping-Belt of the Long Row", "waist", "leather", "s_big", "You could swing something from that, and never feel it.", N),
         ("Barn-Door Legguards", "legs", "plate", "t_block", "There's a cat asleep behind the left one.", N),
         ("Roald's Flail", "main_hand", "mace_1h", "s_big", "He'd hung it up. He'd only got it down for you.", N),
         ("Lid of the Big Pot", "off_hand", "shield", "t_defblock", "It keeps things in, and it keeps things out.", N),
@@ -83,6 +84,7 @@ LOOT = {
     ],
     EIRVIND: [
         ("Cloak of Every Month", "back", "cloth", "a_haste", "It's April by the collar, and by the hem you'd want a scarf.", N),
+        ("Wreath of the Turning Year", "head", "leather", "c_big", "It's in bud on the one side.", N),
         ("Hartsblood Hood", "head", "leather", "a_crithaste", "There are two holes in the top. You don't need them yet.", N),
         ("Leaf-Fall Leggings", "legs", "leather", "a_big", "They come down every autumn. Wear something under.", N),
         ("Shoulders of the Quiet Wood", "shoulder", "mail", "a_crit", "Nothing's called out since you put them on.", N),
@@ -95,6 +97,7 @@ LOOT = {
     ],
     HRODGAR: [
         ("Stormcrown Hauberk", "chest", "mail", "a_penhaste", "Don't touch the doorknob.", N),
+        ("Storm-Rider's Jerkin", "chest", "leather", "c_crithaste", "There's a scorch on it the shape of a tree.", N),
         ("Lightning-Struck Leggings", "legs", "mail", "c_naarc", "Nine times. She never minded, after the sixth.", N),
         ("Static Wraps", "wrist", "cloth", "c_naarc", "Every cat in Tordenvik's following you.", N),
         ("Helm With the Weather In", "head", "plate", "s_crithit", "It's brightening up by the left ear.", N),
@@ -104,7 +107,7 @@ LOOT = {
         ("Totem of the Count to Three", "ranged", "totem", "c_nafi", "One. Two.",
          proc("on_damage_cast", 14, 4, "Your damaging spells have a 14% chance to be heard a moment later, striking up to 2 other enemies for 50% as much as nature damage. Can't happen again for 4 turns.", splash_damage={"pct": 0.5, "school": "nature", "max_targets": 2})),
         ("Nine Pins on a Card", "trinket", ACC, "c_naarc", "They're Sigga's. She said that you'd earned the lend of them.",
-         pct("on_damage_cast", 13, 5, "et_pins", "Struck, and Didn't Mind", 3, {"haste": 40}, "Your damaging spells have a 13% chance to leave you Struck, and Didn't Mind: 40 haste rating for 3 turns. Can't happen again for 5 turns.")),
+         pct("on_damage_cast", 13, 5, "et_pins", "Struck, and Didn't Mind", 3, {"damage_dealt_pct": 8}, "Your damaging spells have a 13% chance to leave you Struck, and Didn't Mind: 8% more damage for 3 turns. Can't happen again for 5 turns.")),
     ],
     THORKEL: [
         ("Snow King's Furs", "back", "cloth", "t_def", "There's somebody's footprint on the hem. They were right behind him.", N),
@@ -123,6 +126,7 @@ LOOT = {
         ("Scorched Work Shirt", "chest", "cloth", "c_fishadow", "It's more hole than shirt. It's his good one.", N),
         ("Tong-Marked Bracers", "wrist", "plate", "s_crithit", "He'd grabbed hold of the wrong thing.", N),
         ("Smith-King's Burned Gloves", "hands", "leather", "a_pen", "He's got small, clever hands. You've had to let these out.", N),
+        ("Hammerman's Hide", "chest", "leather", "s_crithit", "It's seen a good many hammers.", N),
         ("Bellows-Boy's Breeches", "legs", "leather", "bear_crit", "They puff.", N),
         ("Hammer You Took Off Him", "main_hand", "mace_1h", "s_hit", "He looked as if he'd like it back, and he looked as if he wouldn't.", N),
         ("Haldan's Anvil Hammer", "two_hand", "mace_2h", "p_big", "It rings for a long time after you've stopped.", N),
@@ -139,7 +143,7 @@ LOOT = {
         ("Aurvald's Lamp on a Chain", "main_hand", "mace_1h", "m_crit", "It swings by itself, a bit, on a still evening.", N),
         ("Lens Off the Big One", "off_hand", "tome", "c_crithaste", "You could light a town with it. He did.", N),
         ("Ring That's Always On", "ring", ACC, "c_crithaste", "You've tried it under the pillow.", N),
-        ("Snuffer", "trinket", ACC, "w_big", "He'd never been able to find it. It was in his other pocket.",
+        ("Lamp-Snuffer on a Long Handle", "trinket", ACC, "w_big", "He'd never been able to find it. It was in his other pocket.",
          pct("on_heal_cast", 14, 5, "et_snuff", "Sleep Now", 3, {"damage_taken_pct": -0.06}, "Your heals have a 14% chance to turn it down for the ally: 6% less damage taken for 3 turns. Can't happen again for 5 turns.", on_healed=True)),
     ],
     VARDULF: [
@@ -161,7 +165,7 @@ LOOT = {
         ("Hollow King's Bracers", "wrist", "leather", "a_crit", "They fit you. They'd fit anybody.", N),
         ("Belt of What Was Dropped", "waist", "mail", "c_bighaste", "There's a button on it, and a key, and somebody's front tooth. He'd kept all of it.", N),
         ("Iron-Under-Gold Helm", "head", "leather", "bear_crit", "It's plain, on the inside. It says HOME.", N),
-        ("Dark Between Two Stars", "main_hand", "sword_1h", "a_haste", "It isn't there, until it is.", N),
+        ("Night Between Two Stars", "main_hand", "sword_1h", "a_haste", "It isn't there, until it is.", N),
         ("Idol of the Coat With Nobody In", "ranged", "idol", "a_haste", "It looks up at you, or it would.",
          pct("on_weapon_swing", 13, 5, "et_idol", "I've Got It", 3, {"damage_dealt_pct": 7}, "Your attacks have a 13% chance for somebody to say \"I've got it\": 7% more damage for 3 turns. Can't happen again for 5 turns.")),
         ("One Hand to Hold", "trinket", ACC, "t_pardo", "After a moment, it holds on.",
@@ -196,6 +200,11 @@ TRASH = [
     ("Hauler's Shoulder Pad", "shoulder", "plate", "s_crit", "There's only the one. He only ever used the one side.", N),
     ("Courtier's Marble Fan", "main_hand", "dagger", "a_hit", "Snap.", N),
     ("Weigher's Brass Thumb", "ring", ACC, "a_big", "It's heavier than it ought to be. That's the point of it.", N),
+    ("Lamp-Imp's Belt of Sparks", "waist", "leather", "c_crit", "It's put three of your shirts out.", N),
+    ("Mourner's Wet Sash", "waist", "leather", "c_hit", "She'd wrung it out for you.", N),
+    ("Owl-Watcher's Girdle", "waist", "plate", "c_crit", "There's a feather in the buckle, and it always points at whoever's talking.", N),
+    ("Voice-Rung Vambraces", "wrist", "plate", "c_haste", "They hum the one word.", N),
+    ("Straggler's Frozen Cuffs", "wrist", "leather", "s_crit", "He says that you'll want to keep moving.", N),
     ("Star-Guard's Wristplates", "wrist", "plate", "t_defblock", "He'd nobody to guard. He's got you.", N),
 ]
 

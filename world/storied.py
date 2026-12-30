@@ -361,6 +361,10 @@ def has_done(player, deed):
     from world.raid_tiers import TIERS, index
     if deed in deeds(player):
         return True
+    if str(deed).startswith("t2_"):                            # one of tier 2's raids, on this difficulty or a harder one
+        from world import raid
+        from world.raid_tiers import beaten
+        return any(beaten(i, t) for i, r in raid._load().items() if r.get("tier") == 2 for t in TIERS if index(t) >= index(deed[3:]))
     if deed not in TIERS:
         return False
     from world import atlas

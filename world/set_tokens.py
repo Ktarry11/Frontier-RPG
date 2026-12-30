@@ -43,7 +43,7 @@ def _all_tokens():
     from world.raid_tiers import TIERS
     for token_id, t in data()["tokens"].items():
         yield token_id, t
-        if t.get("tier") == "T1":
+        if t.get("tier") in ("T1", "T2"):
             for tier in TIERS[1:]:
                 yield f"{token_id}@{tier}", token(f"{token_id}@{tier}")
 

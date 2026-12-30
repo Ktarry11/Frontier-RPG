@@ -85,7 +85,7 @@ SPRITE = {
 _WINGS = [SIGVAT, SVERKER, ARNBJORN, ROALD, EIRVIND, HRODGAR, THORKEL, HALDAN, AURVALD, VARDULF]
 _SHUT = "The doors on this side don't have a handle. \"One moment,\" says somebody behind you, in a voice like a millstone. He'd like to know who you are first."
 RAID = {
-    "name": "The Eighteen Thrones", "item_level": 89, "tier": 2, "maps": list(MAPS.values()), "bosses": BOSSES,
+    "name": "The Eighteen Thrones", "item_level": 89, "tier": 2, "maps": list(MAPS.values()), "bosses": BOSSES, "token_bosses": [THORKEL, VARDULF, OATH],
     "unlock_quest": "kon_the_whole_of_it",
     "sealed": "They're as high as a mast, and there are eighteen holes round the edge, and they're all dark but three. You put your ear against the gold. There are people breathing, right on the other side. They're waiting for you to say the rest of it.",
     "key_name": "The Whole of the Promise", "key_text": "It's in Basil's best hand, with a ruled margin. There are eighteen lines, and there's a name by each of them. He's put a small tick next to every one.", "key_icon": "raid_key_eighteen_thrones",

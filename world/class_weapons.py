@@ -30,9 +30,16 @@ RANKS = [
     (81, "uncharted", "Clear a raid on Uncharted", 6),
     (84, "untamed", "Clear a raid on Untamed", 9),
     (87, "unbound", "Clear a raid on Unbound", 12),
+    # tier 2's raids (30 Dec 2026): the same four clears, over again, in Thunvald
+    (90, "t2_normal", "Clear a raid in Thunvald", 12),
+    (93, "t2_uncharted", "Clear a raid in Thunvald on Uncharted", 15),
+    (96, "t2_untamed", "Clear a raid in Thunvald on Untamed", 18),
+    (99, "t2_unbound", "Clear a raid in Thunvald on Unbound", 21),
 ]
-#: what the four T1 raids leave behind. Any of them will do, and in any mix
-PAYS = ("zero_glass", "stormtide_pearl", "storm_forged_ingot", "eclipse_ember")
+#: what the raids leave behind. Any of them will do, and in any mix
+#: how many of them are tier 1's
+TIER_ONE = 4
+PAYS = ("zero_glass", "stormtide_pearl", "storm_forged_ingot", "eclipse_ember", "cooled_iron_band", "unforged_link", "drowned_iron", "crown_gold")
 #: one in this many, for the last boss of a heroic and for a raid's bosses, and the most that anybody has to kill
 HEROIC_ODDS, RAID_ODDS, TRIES = 5, 3, 6
 _KEEP = ("enchant_id", "sockets", "socket_bonus", "attachment")
@@ -149,6 +156,12 @@ def turn(character, item, form, bag=None):
 
 
 # ------------------------------------------------------------------------------------------------ making it stronger
+def ranks():
+    """The ranks that there are to be had. Tier 2's stay out of sight until Thunvald's open (world/zone_gates.py)."""
+    from world.zone_gates import sealed
+    return RANKS[:TIER_ONE] if sealed("Skarhavn") else RANKS
+
+
 def paid(player):
     return sum(int(player.get_material_quantity(m) or 0) for m in PAYS)
 
@@ -156,7 +169,7 @@ def paid(player):
 def next_rank(player, item):
     """What the next rank asks for: {rank, item_level, needs, met, cost, have}, or None when there's no more."""
     c = of(item)
-    if c is None or c["rank"] >= len(RANKS):
+    if c is None or c["rank"] >= len(ranks()):
         return None
     from world.storied import has_done
     il, deed, words, cost = RANKS[c["rank"]]

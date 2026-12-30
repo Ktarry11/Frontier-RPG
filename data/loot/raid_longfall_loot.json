@@ -351,8 +351,8 @@
       "sell_price": 43860,
       "flavor_text": "It still shuts by itself. Mind where you put it down.",
       "identity": "s_big",
-      "weapon_damage_min": 573,
-      "weapon_damage_max": 775,
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
       "attack_speed": 2.8
     },
     {
@@ -376,8 +376,8 @@
       "sell_price": 43860,
       "flavor_text": "They'd eight hundred years to get the sights right.",
       "identity": "a_big",
-      "weapon_damage_min": 487,
-      "weapon_damage_max": 659,
+      "weapon_damage_min": 261,
+      "weapon_damage_max": 353,
       "attack_speed": 2.7
     },
     {
@@ -401,8 +401,8 @@
       "sell_price": 43860,
       "flavor_text": "There's no flag. There's a very old eel.",
       "identity": "s_hit",
-      "weapon_damage_min": 774,
-      "weapon_damage_max": 1047,
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
       "attack_speed": 3.2
     },
     {
@@ -420,12 +420,12 @@
       "secondary_stats": {
         "defense_rating": 74
       },
-      "armor_value": 3603,
+      "armor_value": 1898,
       "required_level": 60,
       "sell_price": 43860,
       "flavor_text": "Somebody's written on it, \"Knock, and wait to be told.\"",
       "identity": "t_def",
-      "block_value": 420
+      "block_value": 221
     },
     {
       "name": "Crack in the Shell",
@@ -497,6 +497,51 @@
           "duration": 3
         }
       }
+    },
+    {
+      "name": "Drowned Champion's Straps",
+      "slot": "chest",
+      "item_level": 86,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 145,
+        "stamina": 48
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 48,
+        "hit_rating": 48
+      },
+      "armor_value": 1159,
+      "required_level": 60,
+      "sell_price": 43860,
+      "flavor_text": "He'd been the strongest man in Vesterby, and the anchor had been stronger.",
+      "identity": "s_crithit"
+    },
+    {
+      "name": "Trench-Runner's Leggings",
+      "slot": "legs",
+      "item_level": 86,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 111,
+        "intellect": 111,
+        "stamina": 56
+      },
+      "secondary_stats": {
+        "attack_power": 56,
+        "spell_power": 56
+      },
+      "armor_value": 1159,
+      "required_level": 60,
+      "sell_price": 43860,
+      "flavor_text": "They've got the lamp-grease on the knees. You could find your way home by it.",
+      "identity": "h_both"
     }
   ],
   "Moragh the Lurker": [
@@ -700,7 +745,7 @@
       "identity": "m_mp5"
     },
     {
-      "name": "Jawbone Pauldrons",
+      "name": "Shoulders Out of a Jawbone",
       "slot": "shoulder",
       "item_level": 86,
       "rarity": "epic",
@@ -853,8 +898,8 @@
       "sell_price": 43860,
       "flavor_text": "It leans to one side, and so does the wound.",
       "identity": "a_big",
-      "weapon_damage_min": 573,
-      "weapon_damage_max": 775,
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
       "attack_speed": 1.8
     },
     {
@@ -878,8 +923,8 @@
       "sell_price": 43860,
       "flavor_text": "Hold it out in front of you, and something'll come and look.",
       "identity": "c_haste",
-      "weapon_damage_min": 315,
-      "weapon_damage_max": 426,
+      "weapon_damage_min": 169,
+      "weapon_damage_max": 229,
       "attack_speed": 2.9
     },
     {
@@ -904,8 +949,8 @@
       "sell_price": 43860,
       "flavor_text": "He'd got quite a long way in.",
       "identity": "c_nafi",
-      "weapon_damage_min": 573,
-      "weapon_damage_max": 775,
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
       "attack_speed": 2.5
     },
     {
@@ -929,8 +974,8 @@
       "sell_price": 43860,
       "flavor_text": "Everybody turns round when you lift it. Then you've got them.",
       "identity": "c_big",
-      "weapon_damage_min": 487,
-      "weapon_damage_max": 659,
+      "weapon_damage_min": 261,
+      "weapon_damage_max": 353,
       "attack_speed": 2.1
     },
     {
@@ -1393,8 +1438,8 @@
       "sell_price": 43860,
       "flavor_text": "It's got the lowest string of all on it. They hear it, and they stop to listen.",
       "identity": "a_pen",
-      "weapon_damage_min": 487,
-      "weapon_damage_max": 659,
+      "weapon_damage_min": 261,
+      "weapon_damage_max": 353,
       "attack_speed": 2.9
     },
     {
@@ -1418,8 +1463,8 @@
       "sell_price": 43860,
       "flavor_text": "Everything in the room hums, and some of it breaks.",
       "identity": "m_haste",
-      "weapon_damage_min": 573,
-      "weapon_damage_max": 775,
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
       "attack_speed": 2.5
     },
     {
@@ -1443,8 +1488,8 @@
       "sell_price": 43860,
       "flavor_text": "And two, and three, and *now.*",
       "identity": "c_crit",
-      "weapon_damage_min": 573,
-      "weapon_damage_max": 775,
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
       "attack_speed": 2.7
     },
     {
@@ -1490,8 +1535,8 @@
       "sell_price": 43860,
       "flavor_text": "It's what the harp was hung on. It's still got a bit of a tune in it.",
       "identity": "m_haste",
-      "weapon_damage_min": 315,
-      "weapon_damage_max": 426,
+      "weapon_damage_min": 169,
+      "weapon_damage_max": 229,
       "attack_speed": 2.9
     },
     {
@@ -1962,8 +2007,8 @@
       "sell_price": 45389,
       "flavor_text": "You can see where it broke. It's the strongest bit of it, now.",
       "identity": "a_crithit",
-      "weapon_damage_min": 918,
-      "weapon_damage_max": 1243,
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
       "attack_speed": 3.2
     },
     {
@@ -1987,8 +2032,8 @@
       "sell_price": 45389,
       "flavor_text": "It was somebody's, once, and then it was everybody's.",
       "identity": "s_pen",
-      "weapon_damage_min": 918,
-      "weapon_damage_max": 1243,
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
       "attack_speed": 3.4
     },
     {
@@ -2012,8 +2057,8 @@
       "sell_price": 45389,
       "flavor_text": "It's for when there isn't the time to untie it.",
       "identity": "s_crithit",
-      "weapon_damage_min": 918,
-      "weapon_damage_max": 1243,
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
       "attack_speed": 3.5
     },
     {
@@ -2037,8 +2082,8 @@
       "sell_price": 45389,
       "flavor_text": "Whatever comes down, it's already closing on it.",
       "identity": "s_big",
-      "weapon_damage_min": 680,
-      "weapon_damage_max": 920,
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
       "attack_speed": 2.0
     },
     {
@@ -2056,12 +2101,12 @@
       "secondary_stats": {
         "parry_rating": 89
       },
-      "armor_value": 4291,
+      "armor_value": 1898,
       "required_level": 60,
       "sell_price": 45389,
       "flavor_text": "He'd sit in it when nobody was looking.",
       "identity": "t_parry",
-      "block_value": 500
+      "block_value": 221
     },
     {
       "name": "Blade of the Turned Tide",
@@ -2084,8 +2129,8 @@
       "sell_price": 45389,
       "flavor_text": "It's always on its way back to you.",
       "identity": "t_block",
-      "weapon_damage_min": 680,
-      "weapon_damage_max": 920,
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
       "attack_speed": 2.7
     },
     {
@@ -2222,8 +2267,8 @@
       "sell_price": 43860,
       "flavor_text": "It'd been using it as a front door.",
       "identity": "s_hit",
-      "weapon_damage_min": 573,
-      "weapon_damage_max": 775,
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
       "attack_speed": 2.5
     },
     {
@@ -2316,7 +2361,7 @@
       "identity": "c_crithaste"
     },
     {
-      "name": "Undertow Treads",
+      "name": "Treads of the Loose Undertow",
       "slot": "feet",
       "item_level": 86,
       "rarity": "epic",

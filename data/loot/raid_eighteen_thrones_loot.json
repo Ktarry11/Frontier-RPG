@@ -129,8 +129,8 @@
       "sell_price": 45389,
       "flavor_text": "It's marble as far as the end, and then it isn't.",
       "identity": "s_crithit",
-      "weapon_damage_min": 918,
-      "weapon_damage_max": 1243,
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
       "attack_speed": 3.2
     },
     {
@@ -154,8 +154,8 @@
       "sell_price": 45389,
       "flavor_text": "There's always one more bit that wants doing.",
       "identity": "a_pen",
-      "weapon_damage_min": 680,
-      "weapon_damage_max": 920,
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
       "attack_speed": 1.8
     },
     {
@@ -355,8 +355,8 @@
       "sell_price": 45389,
       "flavor_text": "He'd use this one for dinghies.",
       "identity": "s_big",
-      "weapon_damage_min": 918,
-      "weapon_damage_max": 1243,
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
       "attack_speed": 3.6
     },
     {
@@ -380,8 +380,8 @@
       "sell_price": 45389,
       "flavor_text": "She'd set it on the quay, very carefully, so as not to scratch anything.",
       "identity": "w_mp5",
-      "weapon_damage_min": 374,
-      "weapon_damage_max": 506,
+      "weapon_damage_min": 169,
+      "weapon_damage_max": 229,
       "attack_speed": 2.9
     },
     {
@@ -571,8 +571,8 @@
       "sell_price": 45389,
       "flavor_text": "There's a groove down the middle, for the water.",
       "identity": "s_haste",
-      "weapon_damage_min": 680,
-      "weapon_damage_max": 920,
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
       "attack_speed": 2.7
     },
     {
@@ -802,8 +802,8 @@
       "sell_price": 45389,
       "flavor_text": "It'd fetch back a sheep. It'd never fetch back a person. He'd not have used it for that.",
       "identity": "c_nafi",
-      "weapon_damage_min": 374,
-      "weapon_damage_max": 506,
+      "weapon_damage_min": 169,
+      "weapon_damage_max": 229,
       "attack_speed": 2.9
     },
     {
@@ -827,8 +827,8 @@
       "sell_price": 45389,
       "flavor_text": "You feel quite well. You feel *extremely* well.",
       "identity": "c_crit",
-      "weapon_damage_min": 680,
-      "weapon_damage_max": 920,
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
       "attack_speed": 1.8
     },
     {
@@ -975,6 +975,28 @@
       "identity": "s_haste"
     },
     {
+      "name": "Reaping-Belt of the Long Row",
+      "slot": "waist",
+      "item_level": 89,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 111,
+        "stamina": 55
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 55,
+        "attack_power": 28
+      },
+      "armor_value": 955,
+      "required_level": 60,
+      "sell_price": 45389,
+      "flavor_text": "You could swing something from that, and never feel it.",
+      "identity": "s_big"
+    },
+    {
       "name": "Barn-Door Legguards",
       "slot": "legs",
       "item_level": 89,
@@ -1017,8 +1039,8 @@
       "sell_price": 45389,
       "flavor_text": "He'd hung it up. He'd only got it down for you.",
       "identity": "s_big",
-      "weapon_damage_min": 680,
-      "weapon_damage_max": 920,
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
       "attack_speed": 2.5
     },
     {
@@ -1037,12 +1059,12 @@
         "defense_rating": 42,
         "block_value": 42
       },
-      "armor_value": 4291,
+      "armor_value": 1898,
       "required_level": 60,
       "sell_price": 45389,
       "flavor_text": "It keeps things in, and it keeps things out.",
       "identity": "t_defblock",
-      "block_value": 500
+      "block_value": 221
     },
     {
       "name": "Ring Baked in a Loaf",
@@ -1125,6 +1147,28 @@
       "sell_price": 45389,
       "flavor_text": "It's April by the collar, and by the hem you'd want a scarf.",
       "identity": "a_haste"
+    },
+    {
+      "name": "Wreath of the Turning Year",
+      "slot": "head",
+      "item_level": 89,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 155,
+        "stamina": 39
+      },
+      "secondary_stats": {
+        "spell_power": 116,
+        "crit_chance_spell": 39
+      },
+      "armor_value": 1168,
+      "required_level": 60,
+      "sell_price": 45389,
+      "flavor_text": "It's in bud on the one side.",
+      "identity": "c_big"
     },
     {
       "name": "Hartsblood Hood",
@@ -1234,8 +1278,8 @@
       "sell_price": 45389,
       "flavor_text": "You've put a string on it. It's thinking about whether to let you.",
       "identity": "a_crit",
-      "weapon_damage_min": 578,
-      "weapon_damage_max": 782,
+      "weapon_damage_min": 261,
+      "weapon_damage_max": 353,
       "attack_speed": 2.9
     },
     {
@@ -1258,8 +1302,8 @@
       "sell_price": 45389,
       "flavor_text": "He'd left it by a tree, so that somebody could use it.",
       "identity": "a_haste",
-      "weapon_damage_min": 680,
-      "weapon_damage_max": 920,
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
       "attack_speed": 2.8
     },
     {
@@ -1336,6 +1380,28 @@
       "sell_price": 45389,
       "flavor_text": "Don't touch the doorknob.",
       "identity": "a_penhaste"
+    },
+    {
+      "name": "Storm-Rider's Jerkin",
+      "slot": "chest",
+      "item_level": 89,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 199,
+        "stamina": 66
+      },
+      "secondary_stats": {
+        "crit_chance_spell": 66,
+        "haste": 66
+      },
+      "armor_value": 1380,
+      "required_level": 60,
+      "sell_price": 45389,
+      "flavor_text": "There's a scorch on it the shape of a tree.",
+      "identity": "c_crithaste"
     },
     {
       "name": "Lightning-Struck Leggings",
@@ -1448,8 +1514,8 @@
       "sell_price": 45389,
       "flavor_text": "He'd got in the way.",
       "identity": "s_hastecrit",
-      "weapon_damage_min": 918,
-      "weapon_damage_max": 1243,
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
       "attack_speed": 3.5
     },
     {
@@ -1473,8 +1539,8 @@
       "sell_price": 45389,
       "flavor_text": "You can smell burning. It's all right, it's you.",
       "identity": "a_crithit",
-      "weapon_damage_min": 680,
-      "weapon_damage_max": 920,
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
       "attack_speed": 2.0
     },
     {
@@ -1543,11 +1609,11 @@
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-            "haste": 40
+            "damage_dealt_pct": 8
           },
           "on_target": false
         },
-        "describe": "Your damaging spells have a 13% chance to leave you Struck, and Didn't Mind: 40 haste rating for 3 turns. Can't happen again for 5 turns."
+        "describe": "Your damaging spells have a 13% chance to leave you Struck, and Didn't Mind: 8% more damage for 3 turns. Can't happen again for 5 turns."
       }
     }
   ],
@@ -1682,8 +1748,8 @@
       "sell_price": 45389,
       "flavor_text": "It's as long as a boat, and it's about as easy to turn.",
       "identity": "s_big",
-      "weapon_damage_min": 918,
-      "weapon_damage_max": 1243,
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
       "attack_speed": 3.4
     },
     {
@@ -1708,8 +1774,8 @@
       "sell_price": 45389,
       "flavor_text": "It ought to have melted by now.",
       "identity": "c_shfr",
-      "weapon_damage_min": 578,
-      "weapon_damage_max": 782,
+      "weapon_damage_min": 261,
+      "weapon_damage_max": 353,
       "attack_speed": 2.1
     },
     {
@@ -1857,6 +1923,28 @@
       "identity": "a_pen"
     },
     {
+      "name": "Hammerman's Hide",
+      "slot": "chest",
+      "item_level": 89,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 173,
+        "stamina": 58
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 58,
+        "hit_rating": 58
+      },
+      "armor_value": 1380,
+      "required_level": 60,
+      "sell_price": 45389,
+      "flavor_text": "It's seen a good many hammers.",
+      "identity": "s_crithit"
+    },
+    {
       "name": "Bellows-Boy's Breeches",
       "slot": "legs",
       "item_level": 89,
@@ -1899,8 +1987,8 @@
       "sell_price": 45389,
       "flavor_text": "He looked as if he'd like it back, and he looked as if he wouldn't.",
       "identity": "s_hit",
-      "weapon_damage_min": 680,
-      "weapon_damage_max": 920,
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
       "attack_speed": 2.5
     },
     {
@@ -1925,8 +2013,8 @@
       "sell_price": 45389,
       "flavor_text": "It rings for a long time after you've stopped.",
       "identity": "p_big",
-      "weapon_damage_min": 918,
-      "weapon_damage_max": 1243,
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
       "attack_speed": 3.6
     },
     {
@@ -2125,8 +2213,8 @@
       "sell_price": 45389,
       "flavor_text": "It swings by itself, a bit, on a still evening.",
       "identity": "m_crit",
-      "weapon_damage_min": 680,
-      "weapon_damage_max": 920,
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
       "attack_speed": 2.5
     },
     {
@@ -2174,7 +2262,7 @@
       "identity": "c_crithaste"
     },
     {
-      "name": "Snuffer",
+      "name": "Lamp-Snuffer on a Long Handle",
       "slot": "trinket",
       "item_level": 89,
       "rarity": "epic",
@@ -2345,8 +2433,8 @@
       "sell_price": 45389,
       "flavor_text": "It took him a very long time, a finger at a time.",
       "identity": "a_big",
-      "weapon_damage_min": 680,
-      "weapon_damage_max": 920,
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
       "attack_speed": 2.0
     },
     {
@@ -2370,8 +2458,8 @@
       "sell_price": 45389,
       "flavor_text": "It used to have something on the end of it.",
       "identity": "a_bighaste",
-      "weapon_damage_min": 918,
-      "weapon_damage_max": 1243,
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
       "attack_speed": 3.2
     },
     {
@@ -2569,7 +2657,7 @@
       "identity": "bear_crit"
     },
     {
-      "name": "Dark Between Two Stars",
+      "name": "Night Between Two Stars",
       "slot": "main_hand",
       "item_level": 89,
       "rarity": "epic",
@@ -2588,8 +2676,8 @@
       "sell_price": 45389,
       "flavor_text": "It isn't there, until it is.",
       "identity": "a_haste",
-      "weapon_damage_min": 680,
-      "weapon_damage_max": 920,
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
       "attack_speed": 2.7
     },
     {
@@ -2821,8 +2909,8 @@
       "sell_price": 46920,
       "flavor_text": "There's a crack in it, all the way down, and the light comes out.",
       "identity": "s_bighaste",
-      "weapon_damage_min": 1091,
-      "weapon_damage_max": 1476,
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
       "attack_speed": 3.4
     },
     {
@@ -2846,8 +2934,8 @@
       "sell_price": 46920,
       "flavor_text": "He's stopped shouting. He's got quite a nice voice.",
       "identity": "c_big",
-      "weapon_damage_min": 444,
-      "weapon_damage_max": 601,
+      "weapon_damage_min": 169,
+      "weapon_damage_max": 229,
       "attack_speed": 2.9
     },
     {
@@ -2871,8 +2959,8 @@
       "sell_price": 46920,
       "flavor_text": "It's two words, and it's got two edges.",
       "identity": "s_bighaste",
-      "weapon_damage_min": 808,
-      "weapon_damage_max": 1093,
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
       "attack_speed": 2.8
     },
     {
@@ -2896,8 +2984,8 @@
       "sell_price": 46920,
       "flavor_text": "A very long way down, something as big as a country breathed out.",
       "identity": "a_big",
-      "weapon_damage_min": 808,
-      "weapon_damage_max": 1093,
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
       "attack_speed": 1.8
     },
     {
@@ -2921,8 +3009,8 @@
       "sell_price": 46920,
       "flavor_text": "\"If you fall,\" it says round the handle, \"I'll catch you.\"",
       "identity": "w_big",
-      "weapon_damage_min": 808,
-      "weapon_damage_max": 1093,
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
       "attack_speed": 2.5
     },
     {
@@ -2939,12 +3027,12 @@
       "secondary_stats": {
         "defense_rating": 41
       },
-      "armor_value": 5111,
+      "armor_value": 1898,
       "required_level": 60,
       "sell_price": 46920,
       "flavor_text": "Every one of them put his shoulder to it.",
       "identity": "t_health",
-      "block_value": 596
+      "block_value": 221
     },
     {
       "name": "Crown, Let Go Of",
@@ -3185,8 +3273,8 @@
       "sell_price": 45389,
       "flavor_text": "Snap.",
       "identity": "a_hit",
-      "weapon_damage_min": 680,
-      "weapon_damage_max": 920,
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
       "attack_speed": 1.8
     },
     {
@@ -3198,18 +3286,127 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 98,
-        "stamina": 48
+        "agility": 109,
+        "stamina": 54
       },
       "secondary_stats": {
-        "attack_power": 87,
-        "crit_chance_physical": 26
+        "crit_chance_physical": 27,
+        "attack_power": 54
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 45389,
       "flavor_text": "It's heavier than it ought to be. That's the point of it.",
       "identity": "a_big"
+    },
+    {
+      "name": "Lamp-Imp's Belt of Sparks",
+      "slot": "waist",
+      "item_level": 89,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 122,
+        "stamina": 41
+      },
+      "secondary_stats": {
+        "spell_power": 81,
+        "crit_chance_spell": 41
+      },
+      "armor_value": 955,
+      "required_level": 60,
+      "sell_price": 45389,
+      "flavor_text": "It's put three of your shirts out.",
+      "identity": "c_crit"
+    },
+    {
+      "name": "Mourner's Wet Sash",
+      "slot": "waist",
+      "item_level": 89,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 121,
+        "stamina": 40
+      },
+      "secondary_stats": {
+        "spell_power": 81,
+        "spell_hit_rating": 40
+      },
+      "armor_value": 955,
+      "required_level": 60,
+      "sell_price": 45389,
+      "flavor_text": "She'd wrung it out for you.",
+      "identity": "c_hit"
+    },
+    {
+      "name": "Owl-Watcher's Girdle",
+      "slot": "waist",
+      "item_level": 89,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 122,
+        "stamina": 41
+      },
+      "secondary_stats": {
+        "spell_power": 81,
+        "crit_chance_spell": 41
+      },
+      "armor_value": 2294,
+      "required_level": 60,
+      "sell_price": 45389,
+      "flavor_text": "There's a feather in the buckle, and it always points at whoever's talking.",
+      "identity": "c_crit"
+    },
+    {
+      "name": "Voice-Rung Vambraces",
+      "slot": "wrist",
+      "item_level": 89,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 136,
+        "stamina": 45
+      },
+      "secondary_stats": {
+        "spell_power": 91,
+        "haste": 45
+      },
+      "armor_value": 2294,
+      "required_level": 60,
+      "sell_price": 45389,
+      "flavor_text": "They hum the one word.",
+      "identity": "c_haste"
+    },
+    {
+      "name": "Straggler's Frozen Cuffs",
+      "slot": "wrist",
+      "item_level": 89,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 97,
+        "stamina": 64
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 64
+      },
+      "armor_value": 955,
+      "required_level": 60,
+      "sell_price": 45389,
+      "flavor_text": "He says that you'll want to keep moving.",
+      "identity": "s_crit"
     },
     {
       "name": "Star-Guard's Wristplates",
@@ -3234,5 +3431,12 @@
       "identity": "t_defblock"
     }
   ],
-  "_material": "crown_gold"
+  "_material": {
+    "item_id": "crown_gold",
+    "name": "Gold From Eighteen Crowns",
+    "rarity": "rare",
+    "sell_price": 2600,
+    "icon_id": "crown_gold",
+    "description": "There's a dent in it, from the inside. It's a good deal lighter than it was."
+  }
 }

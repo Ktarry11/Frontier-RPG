@@ -16,7 +16,8 @@ from entities.proficiency import ARMOR_LADDER, _load_class_armor_map, _load_clas
 from ui.gear_fit import HEAL_STATS, TANK_STATS, USES, spec_weapons
 from world.spec_gear_needs import SPEC_GEAR
 
-TIERS = {"T1": ("raid_gallery_zero", "raid_sunless_call", "raid_underforge", "raid_fallen_bluff")}
+TIERS = {"T1": ("raid_gallery_zero", "raid_sunless_call", "raid_underforge", "raid_fallen_bluff"),
+         "T2": ("raid_himmelhval", "raid_three_nights", "raid_longfall", "t2_hunts", "raid_eighteen_thrones")}
 SET = ("head", "shoulder", "chest", "hands", "legs", "feet")
 NEED = {"neck": 1, "back": 1, "wrist": 1, "waist": 1, "ring": 2, "trinket": 2, "main_hand": 2}
 
