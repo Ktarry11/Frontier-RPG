@@ -158,7 +158,7 @@ def patterns(R):
         r.pop("_rare_ingredients_todo", None)
         if trade == TC_JEWELS:
             r["tool"] = "jewelers_kit"
-        r["output"]["material_tier"] = "endgame"
+        r["output"]["material_tier"] = {"leatherworking": "chimera", "tailoring": "chronoweave", "woodworking": "dreamwillow"}.get(trade, "sylvanite")          # it has an upgrade kit (tools/qa_upgrade_kits.py)
         path.write_text(json.dumps(d, indent=1 if path.read_text(encoding="utf-8")[2:4] != "  " else 2, ensure_ascii=False) + "\n", encoding="utf-8")
         n += 1
     return n
@@ -173,7 +173,7 @@ def main():
         BFR.BLUE_ILVL, BFR.EPIC_ILVL = R["ilvl"]
         cid, cname, cdesc, ccat, cstats, _b = R["supply"]
         supply = ("elixirs", {"consumable_id": cid, "name": cname, "consumable_type": "elixir", "description": cdesc, "effect_value": 0, "effect_duration": 1800, "level_multiplier": 0.0, "required_level": 60, "cooldown_seconds": 5, "stack_limit": 20,
-                              "vendor_price": 9600, "sell_price": 120, "buff_category": ccat, "stat_bonuses": cstats})
+                              "vendor_price": 11100, "sell_price": 120, "buff_category": ccat, "stat_bonuses": cstats})
         art(fid, R)
         fd = BM.load("data/factions/factions.json")
         rec = record(fid, R)

@@ -31,6 +31,9 @@ ALLOW = {
     **{i: TIDE for i in (
         "tideweaver_brinebreak", "tideweaver_barnacle_skin", "tideweaver_bleed_the_tide", "tideweaver_spring_tide", "tideweaver_springs_return",
         "tideweaver_blackwater_lance", "tideweaver_hadal_collapse", "tideweaver_surface", "tideweaver_rogue_wave", "tideweaver_call_of_the_trench_ghost")},
+    "legionnaire_requital_holding_a_grudge": "combat/force.py HELD_ANSWER is the usual 30%",
+    "mage_cryotherapist_cryolance": "combat/abilities.py CRYO_HEAL_SHARE",
+    **{i: TIDE for i in ("tideweaver_abyss_surface_tension", "tideweaver_tempest_endless_wave", "tideweaver_wellspring_endless_spring")},
     "starcaller_aspect_of_the_goddess": "combat/class_riders.py GODDESS_HEAL",
     "tideweaver_wellspring_spring_shield": TIDE,
     "mage_arcane_arcane_potency": "30 at both points: 15 a point",

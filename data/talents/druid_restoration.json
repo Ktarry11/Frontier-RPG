@@ -31,7 +31,7 @@
     {
       "talent_id": "druid_restoration_natures_focus",
       "name": "Nature's Focus",
-      "description": "Healing Touch and Regrowth cost 5/10/15% less.",
+      "description": "Healing Touch and Regrowth cost 4/8/12% less.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -39,8 +39,8 @@
       "hex_x": 0,
       "hex_y": -6,
       "effects": {
-        "ability_druid_healing_touch_cost_pct": 0.05,
-        "ability_druid_regrowth_cost_pct": 0.05
+        "ability_druid_healing_touch_cost_pct": 0.04,
+        "ability_druid_regrowth_cost_pct": 0.04
       },
       "_source": "WotLK row 0: 'Reduces the pushback suffered from damaging attacks while casting your Healing Touch, Regrowth, Nourish, Tranquility and Cyclone spells by 70%.' DEPARTURE - no cast times means NO PUSHBACK to reduce. Being able to keep casting under fire becomes being able to afford it, the same translation used for Fel Concentration and Intensity in the Warlock trees, deliberately, so the pattern is legible rather than ad-hoc. _cost_pct is a FRACTION and POSITIVE IS A REDUCTION.",
       "connected_to": []
@@ -187,7 +187,7 @@
     {
       "talent_id": "druid_restoration_tranquil_spirit",
       "name": "Tranquil Spirit",
-      "description": "Healing Touch costs 5/10/15/20/25% less.",
+      "description": "Healing Touch costs 2/4/6/8/10% less and heals for 2/4/6/8/10% more.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 5,
@@ -195,7 +195,8 @@
       "hex_x": -4,
       "hex_y": -2,
       "effects": {
-        "ability_druid_healing_touch_cost_pct": 0.05
+        "ability_druid_healing_touch_cost_pct": 0.02,
+        "ability_druid_healing_touch_healing": 0.02
       },
       "_source": "WotLK row 3, built verbatim for the spell we have: 'Reduces the mana cost of your Healing Touch, Nourish and Tranquility spells by 2%-10%.' Nourish and Tranquility do not exist. Stacks with Nature's Focus, as the real pair does.",
       "connected_to": [

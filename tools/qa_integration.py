@@ -100,7 +100,7 @@ def factions(bad):
     from world import collection as C
     fac = load("data/factions/factions.json")["factions"]
     tab = load("data/items/tabards.json")["items"]
-    entries = list(C.entries())
+    entries = C.data()["collectables"]                      # with what a country that hasn't opened gives (C.entries leaves that out)
     mounts = {(e.get("effect") or {}).get("exalted_mount_of") for e in entries if e["kind"] == "mount"}
     mounts |= {str(e.get("source") or "").split(":")[1] for e in entries
                if e["kind"] == "mount" and str(e.get("source") or "").startswith(("rep:", "exalted:"))}
