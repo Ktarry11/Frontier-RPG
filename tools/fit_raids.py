@@ -151,7 +151,7 @@ def curve(seen, want):
             if best is None or err < best[0]:
                 best = (err, mid, steep)
     _e, mid, steep = best
-    return mid * math.exp(math.log(1 / want - 1) / steep)
+    return min(mid * math.exp(math.log(1 / want - 1) / steep), 1.1 * max(x for x, _w in seen))        # and no further than it's been tried
 
 
 def packs(raid):
@@ -191,13 +191,13 @@ def fit_trash(rig, raid, zone, per):
     lo, hi, seen = 0.2, 16.0 if raid in STARS else 8.0, []
     for _ in range(5):
         x = (lo * hi) ** 0.5
-        row["damage"], row["hits"] = x, max(1.0, x)
+        row["damage"], row["hits"] = x, max(1.0, min(5.0, x))
         (w, d, acts), _r = run(start=10)
         seen.append((x, w))
         print(f"   {raid} trash: health x{row['health']:.2f} damage x{x:.2f}: wins {w:.0%}, {d:.1f} dead, {acts:.1f} actions", flush=True)
         lo, hi = (x, hi) if w >= TRASH_WIN else (lo, x)
     row["damage"] = curve(seen, TRASH_WIN)
-    row["hits"] = max(1.0, row["damage"])
+    row["hits"] = max(1.0, min(5.0, row["damage"]))
     for policy in ("careless", "smart"):
         (w, d, acts), rows = run(policy, start=40)
         print(f"   {raid} trash, {policy}: {w:.0%}, {d:.1f} dead, {acts:.1f} actions; "

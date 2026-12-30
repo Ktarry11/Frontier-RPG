@@ -90,7 +90,7 @@ Himmelhval's raid can be run again and again, like any other. How it ends is onl
 
 | Raid | Size | Where |
 |---|---|---|
-| **Himmelhval**, the beast | Medium | Off Hjarteslag |
+| **Himmelhval**, the beast | Medium, 8 bosses. **Built, 29 Dec** (`docs/himmelhval_raid.md`) | Off Hjarteslag, by the seal in the Red Cut |
 | One in another time | Medium, and the Unwound Hours get bigger round it (Kyle, 28 Dec: "that extra unwound is good", "Let's expand it out") | The Unwound Hours |
 | One under the sea | Small | The bottom of the Eastern Sea, below the Trench Mouth |
 | Nine one-offs | One boss each | On the island (places not picked yet) |
@@ -133,7 +133,8 @@ Kept up to date in the same commit as the work. "Built" means that its checks pa
 | A cutscene for each door (Kyle: "I want cutscenes for each") | Built (27 Dec), with Kyle's twelve paintings, and a keepsake for each that plays it again | `docs/thunvald_cutscene_prompts.md` |
 | Callboards: one in every town, 255 notices, eighteen heroic dailies | Built (28 Dec) | `tools/callboard_zones_n.py` to `_r.py` |
 | Mythic wings for the eighteen dungeons | **Done, 28 Dec.** Eighteen maps, 36 bosses, a new trick for each of the 108 ordinary bosses, 162 drops and trinkets, 36 Storied pieces. They start at +6 (item level 86) on the one key ladder (`docs/mythic_design.md`), and they're locked with the rest | `tools/handbuilt_mythic_wings_24.py` to `_28.py` |
-| The painted map of Thunvald, the raids | Not started | |
+| Himmelhval, the first T2 raid | Built (29 Dec): 8 bosses, 4 maps, 18 kinds of trash, 158 pieces of loot. Two of its bosses are waiting on pictures | `docs/himmelhval_raid.md` |
+| The painted map of Thunvald, and the other raids | Not started | |
 
 ## What a zone has before it's called done
 A brief, a map (240 wide or more), a town, about 35 quests with one chain that leaves the zone, three rares, at least one dungeon with four to six bosses and a heroic-only one, a cave, gathering, Storied pieces and backgrounds. For step 4, its mythic wings and callboards go in with it.

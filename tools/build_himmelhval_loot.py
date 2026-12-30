@@ -216,7 +216,7 @@ TRASH = [
     ("Winchman's Neckerchief", "neck", ACC, "h_crit", "It's got a map of a harbor on it, and the harbor's been crossed out.", N),
     ("Feather From the Wrong Gull", "back", "cloth", "h_crit", "The others won't sit with it.", N),
     ("Cable-Splicer's Spike", "main_hand", "dagger", "a_hit", "You can join any two things with it, and they'll stay joined.", N),
-    ("Foreman's Lunch Whistle", "trinket", ACC, "h_haste", "Nobody's ever heard it.",
+    ("Whistle for a Lunch That Never Came", "trinket", ACC, "h_haste", "Nobody's ever heard it.",
      pct("on_weapon_swing", 12, 6, "hv_lunch", "Lunch Break", 3, {"damage_dealt_pct": 5}, "Your attacks have a 12% chance to call a Lunch Break: 5% more damage for 3 turns. Can't happen again for 6 turns.")),
     ("Barrel Lid", "off_hand", "shield", "t_hit", "It says \"THIS SIDE UP\" on both sides.", N),
     ("Runner's Lucky Socks", "feet", "cloth", "c_haste", "They were lucky the once.", N),

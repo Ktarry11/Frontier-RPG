@@ -32,7 +32,7 @@ def main():
     with SE.quiet():
         cm, gen = CreatureManager(), LootGenerator()
         Monster._creature_manager = cm
-    kept = json.loads(FIT.read_text()) if FIT.exists() else {}
+    kept = json.loads(FIT.read_text(encoding="utf-8")) if FIT.exists() else {}
     for m in chains():
         for f in m.FIGHTS:
             fid = f["id"]
@@ -63,7 +63,7 @@ def main():
                 if good:
                     break
             kept[fid] = {k: round(v, 3) for k, v in fit.items()}
-            FIT.write_text(json.dumps(dict(sorted(kept.items())), indent=1) + "\n")
+            FIT.write_text(json.dumps(dict(sorted(kept.items())), indent=1) + "\n", encoding="utf-8")
     print("now run tools/build_class_weapons.py")
 
 

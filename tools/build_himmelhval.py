@@ -29,13 +29,14 @@ BOSSES = [HRAFNIR, ULFGRIM, SLIGRA, JARNKETT, BLODVARR, PERLIND, VARGRIND, HEART
 ADDS = ("Rigging Line", "Powder Barrel", "Tar Barrel", "Blood Barrel", "Winch Cable", "Sligra's Young", "Chain Serpent", "Boiling Current", "Frozen Current", "Iron Rivet", "Iron Clamp", "Iron Band")
 MAPS = {"ship": "Himmelhval", "floor": "Himmelhval: The Cutting Floor", "halls": "Himmelhval: The Red Halls", "heart": "Himmelhval: The Heart"}
 STILL = [dmg("Groan", 1)]
+#: at item level 86 armor takes nearly all of a plain blow, and nothing takes much off a burn, a chill or a bleed. So the ordinary creatures' are a good deal smaller than their blows are
 
 #: name -> (template, kit, elite, the map it walks)
 ROWS = {
     # ------------------------------------------------------------------ the Night Watch
     HRAFNIR: ("humanoid_warrior", [dmg("Long Iron Thrust", 430), dmg("Boot Off the Deck", 250, 5)], False, "ship"),
-    "Ironhook Harpooner": ("humanoid_ranged", [dmg("Short Harpoon", 310), dmg("Two in a Row", 210, 5, is_aoe=True), dot("Barbed Head", 65, 4, "physical", 3)], False, "ship"),
-    "Loose Hook": ("beast_fast", [dmg("Swing Past", 290), dot("Snagged and Dragged", 60, 4, "physical", 3)], False, "ship"),
+    "Ironhook Harpooner": ("humanoid_ranged", [dmg("Short Harpoon", 310), dmg("Two in a Row", 210, 5, is_aoe=True), dot("Barbed Head", 9, 4, "physical", 3)], False, "ship"),
+    "Loose Hook": ("beast_fast", [dmg("Swing Past", 290), dot("Snagged and Dragged", 9, 4, "physical", 3)], False, "ship"),
     "Ironhook Winchman": ("humanoid_warrior", [dmg("Tarred Rope", 350), dmg("Cable Whip", 240, 5, is_aoe=True), buff("Rolled Sleeves", 6, {"attack_power": 90}, 3)], True, "ship"),
     "Carrion Gull": ("beast_fast", [dmg("Beak Full of Hooks", 300), debuff("Black Wings Everywhere", 5, {"hit_rating": -40}, 3)], False, "ship"),
     # ------------------------------------------------------------------ the Cutting Floor
@@ -48,20 +49,20 @@ ROWS = {
     SLIGRA: ("beast_fast", [dmg("Eleven Rings of Teeth", 430), dmg("Lunge Off the Wall", 260, 5)], False, "halls"),
     JARNKETT: ("elemental_bruiser", [dmg("Fist of Links", 440), dmg("Loose End", 250, 5)], False, "halls"),
     BLODVARR: ("elemental_caster", [dmg("Red Hand", 410, 0, "frost"), dmg("Pull of the Tide", 240, 6, "frost")], False, "halls"),
-    "Wound Lamprey": ("beast_fast", [dmg("Sucking Bite", 310), dot("Won't Close Up", 65, 4, "physical", 3)], False, "halls"),
+    "Wound Lamprey": ("beast_fast", [dmg("Sucking Bite", 310), dot("Won't Close Up", 9, 4, "physical", 3)], False, "halls"),
     "Sligra's Young": ("beast_fast", [dmg("Little Teeth", 260)], False, "halls"),
-    "Red Droplet": ("elemental_caster", [dmg("Splash Up", 170, 0, "frost"), dot("Clinging Red", 60, 4, "frost", 3, "magic")], False, "halls"),
-    "Red Current": ("elemental_bruiser", [dmg("Slow Roll", 105, 0, "fire"), dmg("Fold Over the Top", 75, 5, "fire", is_aoe=True)], True, "halls"),
+    "Red Droplet": ("elemental_caster", [dmg("Splash Up", 41, 0, "frost"), dot("Clinging Red", 9, 4, "frost", 3, "magic")], False, "halls"),
+    "Red Current": ("elemental_bruiser", [dmg("Slow Roll", 25, 0, "fire"), dmg("Fold Over the Top", 14, 5, "fire", is_aoe=True)], True, "halls"),
     "Broken Link": ("elemental_bruiser", [dmg("Iron Drop", 330), dmg("Swing by the End", 230, 5, is_aoe=True)], False, "halls"),
     # ------------------------------------------------------------------ the Heart
     PERLIND: ("humanoid_warrior", [dmg("Spear of the Door", 430, 0, "holy"), dmg("Rim of the Shield", 250, 5)], False, "heart"),
     VARGRIND: ("elemental_bruiser", [dmg("Iron Foot", 440), dmg("Clamp Shut", 260, 5)], False, "heart"),
     HEART: ("elemental_bruiser", [dmg("Surge of Light", 420, 0, "nature"), dmg("Shaken Floor", 200, 5, "nature", is_aoe=True)], False, "heart"),
-    "Pearl Sentinel": ("humanoid_warrior", [dmg("Pearl Halberd", 115, 0, "holy"), dmg("Turn You Round", 230, 5, rider=STUN)], False, "heart"),
-    "Mother-of-Pearl Ray": ("elemental_caster", [dmg("Cold Wing", 165, 0, "arcane"), dmg("Glide Through", 80, 5, "arcane", is_aoe=True)], False, "heart"),
-    "Iron Crawler": ("elemental_bruiser", [dmg("Red-Hot Pincer", 105, 0, "fire"), dot("Burned Through", 60, 4, "fire", 3)], False, "heart"),
+    "Pearl Sentinel": ("humanoid_warrior", [dmg("Pearl Halberd", 28, 0, "holy"), dmg("Turn You Round", 230, 5, rider=STUN)], False, "heart"),
+    "Mother-of-Pearl Ray": ("elemental_caster", [dmg("Cold Wing", 40, 0, "arcane"), dmg("Glide Through", 14, 5, "arcane", is_aoe=True)], False, "heart"),
+    "Iron Crawler": ("elemental_bruiser", [dmg("Red-Hot Pincer", 25, 0, "fire"), dot("Burned Through", 9, 4, "fire", 3)], False, "heart"),
     "Drum-Sworn": ("humanoid_warrior", [dmg("Padded Beater", 350), buff("Kept Time", 6, {"attack_power": 90}, 3)], True, "heart"),
-    "Drum-Smith": ("humanoid_warrior", [dmg("Band-Smith's Hammer", 320), dmg("Rivet Off the Tongs", 90, 5, "fire")], False, "heart"),
+    "Drum-Smith": ("humanoid_warrior", [dmg("Band-Smith's Hammer", 320), dmg("Rivet Off the Tongs", 22, 5, "fire")], False, "heart"),
 }
 for _n, _w in (("Rigging Line", "ship"), ("Powder Barrel", "floor"), ("Tar Barrel", "floor"), ("Blood Barrel", "floor"), ("Winch Cable", "floor"), ("Iron Rivet", "heart"), ("Iron Clamp", "heart"), ("Iron Band", "heart")):
     ROWS[_n] = ("elemental_bruiser", STILL, False, _w)

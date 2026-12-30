@@ -8,6 +8,13 @@ seems broken again, the guard named beside it is the first place to look.
 Secrets stay counts and names only here too.
 
 
+## 29 Dec 2026 (the first T2 raid)
+
+- **Himmelhval is built,** and it's shut with the rest of Thunvald (`docs/himmelhval_raid.md`). Eight bosses in three phases or so each, and no two ask for the same thing; four maps; eighteen kinds of trash, and each one does a small version of what its map's boss does. 158 pieces of loot at item level 86 (89 off the last), a mount, a key and two quests. All four difficulties are fitted, against a party in what they'd really have on.
+- **A tier 2 raid says its own item level at the door** (`item_level` in `data/raids/raids.json`, `world/raid.item_level`). They'd all have said 75.
+- **A raid in a country that's shut keeps quiet too:** nothing in the achievements or the Atlas until it opens (`tools/qa_thunvald_gate.py` checks the raids as well now).
+- **Nine things from the class weapon quests had no picture.** They've got one (`tools/qa_item_icons_present.py`).
+
 ## 28 Dec 2026 (a new class)
 
 - **The Legionnaire, class 32,** from an idea by a friend of Kyle's. Plate, and physical underneath, and he runs on Force: one bar that every spec fills its own way. **Requital** is a tank who hits back at whatever hits him, always, in fire, frost, storm or stone, and it's about 60% of his damage. **Ravager** builds Force by swinging and spends all of it on one blow, and the next swings carry on into a second enemy. **Cataclysm** draws back and throws, and what a throw leaves on the ground changes the next one. 55 skills, 84 talents, a T0 and a T1 set with a version for each spec, a class book with three trinkets, and a place of his own in the Constellation. The rules are all in `combat/force.py`; `tools/build_legionnaire.py`, `_talents.py`, `_sets.py`; `tools/sim_legionnaire.py` plays him, and `tools/qa_legionnaire.py` checks that he does what he says. Kyle: "Remember this tank is a retaliation tank before anything else! So it will have an element of passive play. With elemental complexity." So he does about half to nine tenths of his damage with only his shield up, and the last row plays itself: his bar spills over at everybody, his own blows carry the element too, and he picks himself up when he's nearly down. Kyle painted all of his pictures the same day: 143 icons, both sets, the class icon, the stamp in the spellbook and the helmet behind his stars (`tools/slice_legionnaire_art.py`).

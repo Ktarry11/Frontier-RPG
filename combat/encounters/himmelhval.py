@@ -1004,7 +1004,7 @@ class DeckFlenser(HvalTrash):
 class BarrelRunner(HvalTrash):
     """There's powder in it. Kill him last, or stand well back."""
     HELLO = ("He's running flat out with a barrel on his shoulder, and he's got the look of somebody who's only just seen that it's lit.",)
-    BLAST = 0.3
+    BLAST = 0.22
 
     def last_words(self):
         near = [e for e in self.engine.living_enemies()]
