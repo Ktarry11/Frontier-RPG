@@ -27,7 +27,7 @@ Secrets stay counts and names only here too.
 - **More than half of jewelcrafting was taught by a trainer.** Twenty of Thunvald's cuts turn up on people up there instead (`tools/qa_recipe_sources.py`, which knows about Thunvald's own drops now).
 - **Thunvald's mythic gear cost what T1's does.** Fifty Crowns would've bought an item level 86 chest, so whoever had been saving could've had a set on opening day. It costs what raising an old one that far would, and its heroic pieces are three times the Marks (`world/shelf_prices.py`, `tools/qa_thunvald_gate.py`).
 - **Thunvald's one solid island on the world map** (Kyle: "So why is the entire T2 island not one complete map and it has gaps bro?"), and it's got his painting. The countries had been put down as loose squares while they were being built.
-- **Sotviken, Hjarteslag and Kongsfall have battle paintings of their own**, and so do the raid fights that were borrowing them.
+- **Every country in Thunvald has battle paintings of its own**, all off Kyle's sheets, and so do the raid fights that were borrowing them.
 - **The T2 sets, weapons and armor have their own icons**, off Kyle's thirteen sheets (`tools/t2_loot_icons.py`, and `--check`).
 
 ## 29 Dec 2026 (the rest of T2, and it's all shut with Thunvald)

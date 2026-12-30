@@ -38,7 +38,7 @@ Five things, his words in short. Auto-Battle, the dungeon finder, the mail, Pres
 - More levelling zones in Kalimdor, the Eastern Kingdoms and Caelora, homebrew like the Underdark, each with its dungeon (same brief). Thirteen are built, from 6 to 50, and Dustwallow Marsh with them (the `docs/*_brief.md` of each)
 
 ## THUNVALD, before it opens
-Everything's built and shut (`docs/thunvald_plan.md`). What's left before opening day: the battle paintings that still borrow (sheets TC4 and TC5, and step 3), the title screen's new parallax and the banner, and turning the lock off.
+Everything's built and shut (`docs/thunvald_plan.md`). What's left before opening day: a full run of the checks, one big compression pass over the art, somebody playing it from one end to the other, the title screen's new parallax and the banner, and turning the lock off.
 
 ## 1. Next builds (Kyle, 21 Dec 2026)
 - **Asked for on 24 Dec 2026** (Kyle): "the whole multi-player aspected", tested with a host and friends in separate games: grouping, quests,
@@ -55,6 +55,7 @@ Everything's built and shut (`docs/thunvald_plan.md`). What's left before openin
 - **The Gilded Vale** (a skull zone) leading to **the Emberwild** (its frontier). Neither name is in the game yet.
 
 ## 4. Waiting on Kyle's call
+- **Day and night in the open world** (Kyle to a friend, 30 Dec 2026: "I could likely implement a day/night in open world. But it won't be to the same level as the self build town"). The town's clock and its tint (`world/town/night.py`) and the light round every lantern (`world/zone_effects.py`) are both there to build on.
 - **Azshara's quest count** sits at 81; the plan floated a few Silvermoon and Undercity chains to reach about 90.
 - **Pack Mule** is +12 backpack spaces, not a fifth bag slot.
 - **Primalist talents**: 18 talents point at abilities from another tree. Kyle: "hold off on for now."

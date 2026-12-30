@@ -115,12 +115,12 @@ Kept up to date in the same commit as the work. "Built" means that its checks pa
 | Stenmel, with Behind the Face, Under the Dune and the Reject Pile. It's east of Regndal | Built (27 Dec) | `docs/stenmel_brief.md` |
 | Tordenvik, with the Jar House, Where It Went In and Where the Thunder Goes. It's west of Holmgang | Built (27 Dec) | `docs/tordenvik_brief.md` |
 | Myrvann, with the Sunk Muster, Where It Grows Back and the Hollow Bank. It's south of Holmgang | Built (27 Dec) | `docs/myrvann_brief.md` |
-| Battle backgrounds for step 2 (12 of Kyle's paintings). Tordenvik's and Myrvann's borrow until sheets TC4 and TC5 are painted | Part built (27 Dec) | `docs/thunvald_step2_background_prompts.md`, `tools/thunvald_paintings.py` |
+| Battle backgrounds for step 2 (20 of Kyle's paintings) | **Done, 30 Dec** | `docs/thunvald_step2_background_prompts.md`, `tools/thunvald_paintings.py` |
 | Glodmark, with the Linkworks, Inside the Chimney and the Cider Vault. It's east of Stenmel | Built (28 Dec) | `docs/glodmark_brief.md` |
 | Nordglim, with the Unlit, Under the Drum and Old Hibbe's Sleep. It's north of Tordenvik | Built (28 Dec) | `docs/nordglim_brief.md` |
 | Isbrodd, with the Last Hut, the Ice Chimney and the Nest Under the Ledge. It's north of Regndal | Built (28 Dec) | `docs/isbrodd_brief.md` |
 | Dypnatt, with Under the Dropped Stitch, the King's Side of the Loft and Inside the Hollow Root. It's under Myrvann | Built (28 Dec) | `docs/dypnatt_brief.md` |
-| Battle backgrounds for step 3 | They borrow. The prompts are ready (28 Dec) | `docs/thunvald_step3_background_prompts.md` |
+| Battle backgrounds for step 3 (16 of Kyle's paintings) | **Done, 30 Dec** | `docs/thunvald_step3_background_prompts.md` |
 | Battle backgrounds for step 1 (32 of Kyle's paintings, and 25 that borrow one in another light) | Built (27 Dec) | `docs/thunvald_background_prompts.md`, `tools/thunvald_paintings.py` |
 | New shapes for the dungeons and caves from Regndal on, and a second floor for all eighteen dungeons | Built (28 Dec; the seven older ones on 29 Dec: Under the Shelf, Inside His Head, the Rafters, the Ride, the Wheel's Back, the House of Kings, the King's End) | `tools/deep_layouts.py` |
 | Sotviken, with the Long Store, Down the Runs and the Lamp Cellar | Built (28 Dec): 35 quests, its callboard, and its mythic wing, the Tin Room | `docs/sotviken_brief.md` |
