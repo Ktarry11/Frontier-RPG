@@ -1,4 +1,4 @@
-# Gates and caves: four sheets of 24 (EG-A to EG-D)
+# Gates, caves and docks: five sheets of 24 (EG-A to EG-E)
 
 Kyle, 30 Dec 2026: "These are weird ass places. Like in the middle of nowhere? Also these are the best gates we got??? We should improve our cave / gate / transition things. I notice a lot of redundancy", then "How about you get prompts. 24 and 24 caves", then "We can do way better. Go up to 4 sheets if 24 transitions".
 
@@ -178,4 +178,46 @@ Row 4, odd places:
 22. a white marble doorway with gold trim and a cracked step
 23. a brass and iron hatch, standing open, with pipes on both sides and a drip of steam
 24. a tent-like opening of stitched hides held back with a rope, bone poles on both sides
+```
+
+## SHEET EG-E: 24 docks, boats and harbor things
+Kyle, 30 Dec 2026: "Like a lot of reused dock ones....". Counted: one rowing boat stands 72 times on 42 maps, one dock lantern 55 times, one ship's bell 48 times and one boat wreck 41 times, and nearly all of the twelve landings are the same short ramp.
+Attach `reference_docks.png`.
+
+```
+Generate ONE sprite sheet image, 1536x1024, a strict 6 columns x 4 rows grid = 24 separate props, each in its own equal square cell of 256x256. Flat pure #FF00FF magenta background everywhere. Each prop is centered in its own cell and fills about 85% of it, with an empty margin on every side: nothing touches a neighbor or the image edge. Match the attached reference sprites in outline, angle and finish, and go further than they do in detail, scale and character: painterly World of Warcraft Classic style, seen from the front and slightly above as on a top-down RPG map, soft light from the upper left, a soft dark outline, chunky readable shapes, rich believable materials. No water, no ground plane, no cast shadow, no text, no letters, no labels, no grid lines, no frames, no people and no living animals. Never use pink or magenta on a prop.
+
+These are docks, boats and harbor things for many different coasts. Rows 1 and 2 are landings: each has a clear, wide, walkable way up the middle that starts at the bottom edge of the prop. They must NOT all be a short plank ramp with a post at each corner and a lantern on one side. Every silhouette is different, so that you could tell all of them apart in solid black: some are long, some are wide, some are crooked, some have a roof or something big standing on one side. Row 3 is boats with nobody in them. Row 4 is single things that stand on a shore or a dock.
+
+Row 1, working and wild coasts:
+1. a long crooked fishing pier on thin mismatched stilts, with nets drying on one rail
+2. a jungle landing of lashed bamboo rafts, with a palm-thatch roof over half of it
+3. an orcish war dock of iron-shod timber, with a spiked prow ram mounted on each side
+4. a goblin dock patched from ship plates and pipes, with a big smoking crane on the left
+5. a natural landing: a flat shelf of worn black rock with steps cut in it and iron rings hammered into the side
+6. a broken pier with its middle planks gone and a single board laid across the gap
+
+Row 2, cold, old and far coasts:
+7. a northern stone quay under snow, with an open timber boathouse roof and a sledge on one side
+8. a marsh landing of tarred planks between two leaning willow trunks, with crab pots piled up
+9. an elven landing shaped like a long curled leaf of pale living wood
+10. a ruined stone harbor stair, half of it slid sideways, with a fallen column lying across one edge
+11. a whalebone jetty, with great ribs for posts and hide stretched for the deck
+12. a pirate landing made of a ship's deck cut off and dragged ashore, with its wheel still on it
+
+Row 3, boats:
+13. a tarred black rowing boat with its oars shipped, a coil of rope and a bucket
+14. a painted outrigger canoe with a woven sail rolled up along its mast
+15. a flat-bottomed marsh punt with a pole and a covered lamp at the bow
+16. a small fishing smack with a patched tan sail and fish barrels
+17. a rowing boat turned upside down on two trestles, half its hull freshly painted
+18. an old rowing boat sunk to its rails in sand, with grass growing in it
+
+Row 4, things on a shore:
+19. a harbor bell in a heavy driftwood frame
+20. an iron fire basket on a tall tripod, burning, for ships to steer by
+21. a stack of lobster pots with floats and a gaff leaning on it
+22. a net loft: a tall drying rack with brown nets and cork floats
+23. a striped channel marker pole with a cage lantern on top and rope wound round its foot
+24. a wrecked ship's stern standing up out of the shore, windows broken, weed hanging off it
 ```
