@@ -10,6 +10,7 @@ Secrets stay counts and names only here too.
 
 ## 30 Dec 2026 (Thunvald's factions, a lot more crafting, mana, and high keys)
 
+- **A T2 raid boss lasts about 20 turns on every difficulty** (Kyle: "A raid boss should be about 20+ turns, no?"). Normal was fitted first, and Uncharted, Untamed and Unbound after it, 126 fights in all (`tools/fit_raid_tiers.py`, `data/raids/tiers.json`).
 - **What you're wearing, next to what you could buy or pick** (a friend of Kyle's, at the auction house: "they don't show me a comparison of what I am wearing currently"). The auction house, the vendors and the quest rewards have a face for everybody in the party to compare with, what it'd change, and damage per second on every weapon (`ui/compare_cards.py`). A green arrow in the auction house's list means that it's an upgrade for somebody.
 - **A recipe says who knows it already**, at the top of its card, and "Known" beside its name in the auction house's list (`ui/recipe_tooltip.py`).
 - **What a recruit brings to eat and drink is in your bags** (a friend: "They have been but I can't access it"). It had stayed in the recruit's own, and no screen shows those. An old save's comes over when it's loaded (`world/pockets.py share()`, `tools/qa_pockets.py`).
