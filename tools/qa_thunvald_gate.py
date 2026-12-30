@@ -81,6 +81,14 @@ def main():
         if len(sold) < 1000:
             bad.append("this check can't read the auction house's names any more")
         bad += [f"the auction house sells {n}" for n in sorted(names & sold)]
+        # what the Frontier Quartermasters want for a piece from up there (world/shelf_prices.py): never what they'd ask for one from down here
+        from world.shelf_prices import in_thunvald
+        fq = next(v for v in json.load(open("data/npcs/vendors.json", encoding="utf-8"))["vendors"] if v["vendor_id"] == "fq_orgrimmar")["barter"]
+        for label, prices, least in (("Crowns", fq["by_line"]["mythic"]["prices"], 90), ("Marks", fq["prices"], 36)):
+            up = {k: n for k, n in prices.items() if k.startswith(("mythicdrop:", "heroicdrop:")) and in_thunvald(k.split(":", 1)[1].split("|")[0])}
+            cheap = [k for k, n in up.items() if n < least]
+            if not up or cheap:
+                bad.append(f"{len(cheap)} of {len(up)} of Thunvald's pieces go for under {least} {label}: {cheap[:3]}")
     finally:
         raid_tiers.beaten = beaten
         achievements._LIST = None

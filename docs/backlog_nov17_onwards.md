@@ -38,7 +38,7 @@ Five things, his words in short. Auto-Battle, the dungeon finder, the mail, Pres
 - More levelling zones in Kalimdor, the Eastern Kingdoms and Caelora, homebrew like the Underdark, each with its dungeon (same brief). Thirteen are built, from 6 to 50, and Dustwallow Marsh with them (the `docs/*_brief.md` of each)
 
 ## THUNVALD, before it opens
-Everything's built and shut (`docs/thunvald_plan.md`). What's left before opening day: its painted map, the battle paintings that still borrow (steps 3 and 4), the prices on the crown shelves, the title screen's new parallax and the banner, and turning the lock off.
+Everything's built and shut (`docs/thunvald_plan.md`). What's left before opening day: its painted map, the battle paintings that still borrow (steps 3 and 4), the title screen's new parallax and the banner, and turning the lock off.
 
 ## 1. Next builds (Kyle, 21 Dec 2026)
 - **Asked for on 24 Dec 2026** (Kyle): "the whole multi-player aspected", tested with a host and friends in separate games: grouping, quests,

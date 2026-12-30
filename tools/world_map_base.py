@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The underpaintings for the continent paintings: every zone's own map laid in its place, joined up into one land with a coast, so that a painter can go over the top of it and everything stays where it is.
 
-    PYTHONPATH=. python3 tools/world_map_base.py [kalimdor|eastern_kingdoms|caelora|caverns|far_shores]
+    PYTHONPATH=. python3 tools/world_map_base.py [kalimdor|eastern_kingdoms|caelora|caverns|far_shores|thunvald]
 
 Kyle, 27 Dec 2026: "Now that the maps are all in....I think we should get the real continental maps. As art". The old guides (tools/world_map_guides.py) laid the zones down as blocks with their cliff frames on, and a painter copies the blocks. Here:
   - the frame round each map's cut off and what's inside is spread to its edges, and neighbors run into one another
@@ -25,13 +25,13 @@ LONG = 2048
 ALONE = {"Echo Isles", "Duskfall Woods", "Amberleaf Glade", "Zeppelin Tower", "Malachar", "Wendway", "The Old Herd", "Madderfell", "Ossara", "The Ashen Reach", "Tempest Shallows", "Rootwater Isle", "The Lower Boughs", "The Middle Boughs", "The Upper Boughs", "The Cloudbreak", "The Crossing", "The Bloodsail Anchorage",
          "Under the Wave", "The Standing Sea", "Grom'gol Zeppelin Tower", "Undercity Zeppelin Tower", "Vespermere", "The Quiet Kingdom", "The Winter Ground", "Fenris Isle"}
 #: the ones that are all of one piece, water and all
-WHOLE = {"Malachar", "The Standing Sea", "Vespermere", "The Winter Ground", "The Wandering Wood"}
+WHOLE = {"Barskog", "Nordglim", "Hjarteslag", "Holmgang", "Tordenvik", "Dypnatt", "Isbrodd", "Malachar", "The Standing Sea", "Vespermere", "The Winter Ground", "The Wandering Wood"}
 #: country that nobody's built yet, so that a continent's one piece: (x, y) on the map's own canvas
 UNBUILT = {"eastern_kingdoms": [[(1010, 1350), (1140, 1470), (1350, 1500), (1350, 2270), (1190, 2340), (1050, 2270), (950, 2040), (815, 1870), (720, 1680), (750, 1560), (900, 1470)]]}
-JOIN = {"kalimdor": 62, "eastern_kingdoms": 64}
+JOIN = {"kalimdor": 62, "eastern_kingdoms": 64, "thunvald": 70}
 #: the sea floor: Pearlwatch is the only dry land there is, and it goes down from there. (x, y, how dark) on the map's own canvas
 DEPTHS = ((90, 70, 1.12), (240, 200, 1.04), (430, 210, .92), (540, 340, .80), (560, 480, .70), (590, 620, .62), (750, 610, .60), (580, 760, .50), (850, 800, .34), (874, 960, .22), (1080, 1050, .16), (0, 1050, .34), (1080, 0, .62), (0, 400, .74))
-SEA = {"kalimdor": ((24, 58, 92), (52, 116, 142)), "eastern_kingdoms": ((24, 54, 88), (50, 108, 136)), "caelora": ((206, 214, 228), (238, 232, 218)), "caverns": ((14, 14, 34), (50, 44, 92)), "far_shores": ((16, 78, 104), (44, 140, 152))}
+SEA = {"thunvald": ((196, 208, 226), (236, 236, 232)), "kalimdor": ((24, 58, 92), (52, 116, 142)), "eastern_kingdoms": ((24, 54, 88), (50, 108, 136)), "caelora": ((206, 214, 228), (238, 232, 218)), "caverns": ((14, 14, 34), (50, 44, 92)), "far_shores": ((16, 78, 104), (44, 140, 152))}
 
 
 def wobble(h, w, seed, size, power):

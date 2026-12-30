@@ -139,6 +139,7 @@ def shelf():
     """[(sells id, price)]: every drop of every boss of a mythic dungeon, the wings' own first."""
     from entities.boss_loot import _load_boss_loot_tables, shares_hoard
     from world import atlas, mythic
+    from world.shelf_prices import mythic_price
     tables, out, seen = _load_boss_loot_tables(), [], set()
     for run in mythic.WINGS:
         d = next(r for r in atlas.catalogue() if r["run"] == run)
@@ -150,7 +151,7 @@ def shelf():
                     continue
                 seen.add(it["name"])
                 key = "two_hand" if it.get("weapon_type") in TWO_HANDED else it["slot"]
-                out.append((f"mythicdrop:{boss}|{it['name']}", PRICE.get(key, 40)))
+                out.append((f"mythicdrop:{boss}|{it['name']}", mythic_price(boss, key, PRICE.get(key, 40))))
     return out
 
 

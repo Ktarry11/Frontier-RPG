@@ -1155,6 +1155,7 @@ def heroic_shelf(items):
     """The Heroic line: [(sells id, price)] - every drop of every heroic dungeon's bosses as heroicdrop:<boss>|<name>
     (world/vendor_stock resolves it through world/atlas.drop_item, so it's always the piece as it drops), then each
     dungeon's heroic-only item. Hidden levels are left out, and so is anything that isn't a plain piece of gear."""
+    from world.shelf_prices import heroic_price
     sys.path.insert(0, str(ROOT))
     from world.atlas import catalogue
     from entities.boss_loot import _load_boss_loot_tables, shares_hoard
@@ -1171,10 +1172,10 @@ def heroic_shelf(items):
                     continue
                 seen.add(d["name"])
                 key = "two_hand" if d.get("weapon_type") in TWO_HANDED or d.get("slot") == "two_hand" else d["slot"]
-                out.append((f"heroicdrop:{boss}|{d['name']}", HEROIC_PRICE.get(key, 20)))
+                out.append((f"heroicdrop:{boss}|{d['name']}", heroic_price(boss, HEROIC_PRICE.get(key, 20))))
     for boss, (iid, name, slot, kind, typ, mix, flav, icon) in HEROIC_ONLY.items():
         key = "two_hand" if typ in TWO_HANDED else slot
-        out.append((f"unique:{iid}", HEROIC_PRICE.get(key, 20) + 10))     # the one-in-five piece costs a little more
+        out.append((f"unique:{iid}", heroic_price(boss, HEROIC_PRICE.get(key, 20) + 10)))     # the one-in-five piece costs a little more
     return out
 
 

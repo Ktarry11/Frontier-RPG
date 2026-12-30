@@ -18,6 +18,8 @@ Secrets stay counts and names only here too.
 - **Healers stopped being able to run out of mana** somewhere in T1. Intellect and Spirit still give all of their power and crit, but past a point they give less mana (`entities/mana_curve.py`, `tools/qa_mana_curve.py`). No spell costs more than it did.
 - **A raid boss who bled out in the middle of its short phase left the phase behind.** Whoever was in the Mourning Mother's cloak had to finish what was in there alone, at five times her health. The phase goes when the boss does (`combat/encounters/raid.py`; `tools/qa_short_ends.py` kills all 56 raid bosses that have one in the middle of it).
 - **More than half of jewelcrafting was taught by a trainer.** Twenty of Thunvald's cuts turn up on people up there instead (`tools/qa_recipe_sources.py`, which knows about Thunvald's own drops now).
+- **Thunvald's mythic gear cost what T1's does.** Fifty Crowns would've bought an item level 86 chest, so whoever had been saving could've had a set on opening day. It costs what raising an old one that far would, and its heroic pieces are three times the Marks (`world/shelf_prices.py`, `tools/qa_thunvald_gate.py`).
+- **Thunvald has a layout for its painted map** (`tools/world_map_base.py thunvald`). The painting's still to come.
 - **The T2 sets, weapons and armor have their own icons**, off Kyle's thirteen sheets (`tools/t2_loot_icons.py`, and `--check`).
 
 ## 29 Dec 2026 (the rest of T2, and it's all shut with Thunvald)
