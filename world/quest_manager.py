@@ -30,6 +30,12 @@ def same_zone(target, zone):
     from world.zone_keys import zone_key
     return target == zone or zone_key(target) == zone_key(zone)
 
+def kill_counts_in(target, zone):
+    """Does a kill in `zone` count for a quest that names `target`? A quest that names a dungeon means the whole of it: "scholomance" counts in "scholomance:_lower_halls". (Four class weapon chains and Himmelhval's own
+    quest sent you after somebody on a lower floor, and never noticed when you'd beaten him: 29 Dec 2026.)"""
+    return same_zone(target, zone) or (":" in str(zone) and same_zone(target, str(zone).split(":")[0]))
+
+
 def _prestige_level():
     """How many times the player's prestiged (for quests and people that are only there afterward)."""
     from world.player_difficulty import _PARTY
@@ -723,7 +729,7 @@ class QuestManager:
                     from world import timewalking as _tw
                     if not _tw.active():
                         continue    # a callboard timewalking daily: only the timewalking run counts
-                if objective.zone and not same_zone(objective.zone, zone):
+                if objective.zone and not kill_counts_in(objective.zone, zone):
                     continue
                 if objective.is_complete():
                     continue
