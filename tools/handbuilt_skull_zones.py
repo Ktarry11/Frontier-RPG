@@ -498,8 +498,8 @@ SPECS["The Ashen Orchard"] = dict(
     subzones=[("The Orchard Gate", 32, 62, 28, 18), ("The Grey Rows", 8, 14, 36, 46),
               ("The Cider House", 56, 24, 32, 38), ("The Old Tree", 40, 6, 22, 16)],
     props=[
-        ("farmhouse_ruin", UF, 72, 46, 6, "core"), ("ek_plague_cauldron", EK, 64, 52, 3, "core"),
-        ("hay_bale_rotted", UF, 80, 52, 3, False), ("ek_farm_cart", EK, 40, 66, 3, "core"),
+        ("burned_house_ruin", "assets/tiles/haunted_forest/props/", 72, 46, 6, "core"), ("ek_plague_cauldron", EK, 64, 52, 3, "core"),
+        ("ek_haystack", EK, 80, 52, 3, False), ("ek_farm_cart", EK, 40, 66, 3, "core"),
         ("ek_scarecrow", EK, 54, 60, 4, "core"), ("ek_willow", EK, 52, 16, 7, "core"),
         ("gravestone_cluster", UF, 44, 14, 3, False), ("ek_farm_well", EK, 66, 34, 3, "core"),
         ("ek_farm_fence", EK, 82, 44, 3, False),

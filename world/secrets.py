@@ -172,6 +172,8 @@ class Secrets:
             s = self._caches.get((zone_name, x, y)) or self._doors.get((zone_name, x, y))
         if s is None:
             return True
+        if s.get("door") and s["id"] in self.found and (x, y) == (s["door"]["x"], s["door"]["y"]):
+            return True             # a way in that you've found stays lit (30 Dec 2026: "when I walk over them they vanish")
         if not player_pos:
             return False
         px, py = player_pos[0], player_pos[1]

@@ -10,6 +10,7 @@ Secrets stay counts and names only here too.
 
 ## 30 Dec 2026 (Thunvald's factions, a lot more crafting, mana, and high keys)
 
+- **Four things a friend of Kyle's found playing** (30 Dec): Roasted Meat and the other six plain foods only gave their stats, so they weren't in the Eat (F) slot and didn't heal. They do both now, and Spiced Wine is a drink. A ruined farmhouse and a hay bale had a white box painted round them, and both pictures are gone. A hidden way in went dark again as soon as you'd walked over it: once it's found it stays lit, and standing on any way through says "Press Space to go through".
 - **Eleven factions for Thunvald** (`docs/thunvald_factions.md`): 110 pieces of gear, 44 patterns, 88 scrolls, eleven mounts, tabards and titles. Shut with the rest.
 - **Every quest in Thunvald was paying Orgrimmar or the Forsaken** (642 of them). They pay the people who asked (`tools/build_thunvald_factions.py`, `tools/qa_factions.py`).
 - **"Tabard of Small Table"**: a faction with "The" in its name keeps it on its tabard now, all 27 of them.

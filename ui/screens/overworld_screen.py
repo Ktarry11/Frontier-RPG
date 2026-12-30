@@ -1651,6 +1651,23 @@ class OverworldScreen(BaseScreen):
     BUFF_SLOTS = (("food_buff", "Well fed"), ("drink_buff", "Refreshed"), ("guardian_buff", "Guardian"),
                   ("battle_buff", "Battle"), ("oil_buff", "Oil"), ("gadget_buff", "Gadget"))
 
+    def _render_way_through(self, screen):
+        """Standing on a way through (the round purple glow), say which key takes it. A friend of Kyle's walked over two of them and never knew that they were doors (30 Dec 2026)."""
+        zm = self.zone_manager
+        zone = zm.current_zone
+        if zone is None or zone.get_interaction(zm.player_x, zm.player_y) not in ("portal", "boat"):
+            return
+        from world.mythic import door_refusal
+        if door_refusal(zone.name, zm.player_x, zm.player_y):
+            return
+        text = "Press Space to go through"
+        font = self.renderer._get_font(font_size=16)
+        w = font.size(text)[0] + 28
+        r = pygame.Rect((SCREEN_WIDTH - w) // 2, 592, w, 30)
+        pygame.draw.rect(screen, (22, 28, 52), r, border_radius=8)
+        pygame.draw.rect(screen, (190, 160, 90), r, 1, border_radius=8)
+        self.renderer.draw_text(screen, text, (r.x + 14, r.y + 6), font_size=16, color=(240, 230, 200))
+
     def _render_buff_chips(self, screen):
         """The leader's running consumable buffs as small chips (icon, time left), food and drink first; hover one
         for what it gives and who else in the party has it (Kyle, 16 Nov 2026: "we need to have a way to see our
@@ -3206,6 +3223,7 @@ class OverworldScreen(BaseScreen):
         self._render_xp_toggle(screen)
         self._render_travel_hud(screen)
         self._render_buff_chips(screen)
+        self._render_way_through(screen)
         
         # Right-edge tab column - replaces the old flat Inventory/Character/
         # Menu buttons. Cast is included here too (transitions to

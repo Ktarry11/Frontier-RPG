@@ -508,7 +508,7 @@ def archery_score(dx, dy):
 def dishes(hero):
     """The food in your bags you could put before the judges: [consumable]."""
     return [c for c in (getattr(hero, "consumables", None) or [])
-            if getattr(c, "consumable_type", None) == "food" and int(getattr(c, "quantity", 0) or 0) > 0]
+            if (getattr(c, "consumable_type", None) == "food" or (getattr(c, "consumable_type", None) in ("meal", "drink") and getattr(c, "stat_bonuses", None))) and int(getattr(c, "quantity", 0) or 0) > 0]
 
 
 def dish_hardness(dish):
