@@ -387,6 +387,17 @@ PAIRS = {
     ("Himmelhval: The Red Halls", "Himmelhval: The Cutting Floor"): "ent_hv_wound",
     ("Himmelhval: The Red Halls", "Himmelhval: The Heart"): "ent_hv_pearl",
     ("Himmelhval: The Heart", "Himmelhval: The Red Halls"): "ent_hv_pearl",
+    # Longfall (tools/handbuilt_longfall.py)
+    ("The Lantern Trench", "Longfall"): "ent_lf_rope",
+    ("Longfall", "The Lantern Trench"): "ent_lf_rope",
+    ("Longfall", "Longfall: The Ship on Her Side"): "ent_exit_wreck_hull",
+    ("Longfall: The Ship on Her Side", "Longfall"): "ent_exit_wreck_hull_b",
+    # the Three Nights (tools/handbuilt_three_nights.py): it's a crack every time
+    ("The Three Nights", "The Long Lodge"): "ent_tn_three_cracks",
+    ("The Three Nights", "The Three Nights: No Lamps Lit"): "ent_cv_crack_violet",
+    ("The Three Nights: No Lamps Lit", "The Three Nights"): "ent_cv_crack_gold",
+    ("The Three Nights: No Lamps Lit", "The Three Nights: The Last of the Ground"): "ent_cv_crack_red",
+    ("The Three Nights: The Last of the Ground", "The Three Nights: No Lamps Lit"): "ent_cv_crack_violet",
     # the Fallen Bluff (tools/handbuilt_fallen_bluff.py): rope bridges off the Landing, tauren totems at the stair
     ("The Fallen Bluff Approach", "The Fallen Bluff"): "ent_gate_mulgore_eclipse",
     ("The Fallen Bluff", "The Fallen Bluff Approach"): "ent_gate_kodo_tusks",

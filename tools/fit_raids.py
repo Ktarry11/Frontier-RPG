@@ -54,9 +54,15 @@ GOALS = {"The Lift-Warden": (69, 0.65, 17, 2.4), "Nahari, the Huntress Who Rises
 _T2, _T2B = (85, 0.6, 18, 5.0), (86, 0.5, 19, 5.0)
 GOALS.update({"Hrafnir Ironhook": (85, 0.7, 17, 5.0), **{n: _T2 for n in ("Harvestmaster Ulfgrim", "Sligra, the Lamprey Queen", "Jarnkett, the Chain Colossus", "Blodvarr, the Red Tide")},
               **{n: _T2B for n in ("Perlind, the Pearl Warden", "Vargrind, the Iron Warden")}, "The Heart of Himmelhval": (86, 0.4, 24, 5.0)})
-STARS = {"himmelhval": 66}
+GOALS.update({"Haldan, the Forge King": (85, 0.7, 17, 5.0), **{n: _T2 for n in ("The Kings' Champions", "High King Eystein", "Nidgrim, the House-Eater", "Aurvald, the Lantern King")},
+              **{n: _T2B for n in ("Morkvind, the Night Lord", "Vigmar, the Last Giant")}, "Himmelhval, the Broken Chain": (86, 0.4, 24, 5.0)})
+GOALS.update({"Gholm Shellbreaker": (85, 0.7, 17, 5.0), **{n: _T2 for n in ("Moragh the Lurker", "Velissa Blacktide")}, "Uthgar, King of the Deep": (86, 0.4, 23, 5.0)})
+STARS = {"himmelhval": 66, "three_nights": 66, "longfall": 66}
 UF, SC = "The Underforge of the First House", "The Sunless Call"
 RAIDS = {
+    "longfall": ("Longfall", [["Gholm Shellbreaker"], ["Moragh the Lurker"], ["Velissa Blacktide"], ["Uthgar, King of the Deep"]]),
+    "three_nights": ("The Three Nights", [["Haldan, the Forge King"], ["The Kings' Champions"], ["High King Eystein"], ["Nidgrim, the House-Eater"], ["Aurvald, the Lantern King"], ["Morkvind, the Night Lord"],
+                                          ["Vigmar, the Last Giant"], ["Himmelhval, the Broken Chain"]]),
     "himmelhval": ("Himmelhval", [["Hrafnir Ironhook"], ["Harvestmaster Ulfgrim"], ["Sligra, the Lamprey Queen"], ["Jarnkett, the Chain Colossus"], ["Blodvarr, the Red Tide"], ["Perlind, the Pearl Warden"],
                                   ["Vargrind, the Iron Warden"], ["The Heart of Himmelhval"]]),
     "fallen_bluff": ("The Fallen Bluff", [["The Lift-Warden"], ["The Hungering Pack"], ["Skorrag the Tanner"],

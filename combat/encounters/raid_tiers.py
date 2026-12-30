@@ -99,6 +99,20 @@ LEARNED = {
     "Perlind, the Pearl Warden": _spread("Moonburn", school="holy"),
     "Vargrind, the Iron Warden": _vuln("Stripped Thread"),
     "The Heart of Himmelhval": _soak("Every Light on the Reef", school="nature"),
+    # ---------------------------------------------------------------- Longfall
+    "Gholm Shellbreaker": _slow("Up to Your Knees in Silt", school="physical"),
+    "Moragh the Lurker": _doom("She's Had a Taste", school="physical", dispel="bleed"),
+    "Velissa Blacktide": _steal("Does You, Doing Her"),
+    "Uthgar, King of the Deep": _absorb("What Falls Is Mine", school="frost"),
+    # ---------------------------------------------------------------- the Three Nights
+    "Haldan, the Forge King": _wall("Leather Apron"),
+    "The Kings' Champions": _doom("Whose Turn Next", school="physical", dispel=None),
+    "High King Eystein": _slow("Out of Respect"),
+    "Nidgrim, the House-Eater": _absorb("Still Got the Door Key In"),
+    "Aurvald, the Lantern King": _vuln("Spots in Front of Your Eyes"),
+    "Morkvind, the Night Lord": _steal("Your Own Shadow's Got Up"),
+    "Vigmar, the Last Giant": _soak("The Ground Goes Too"),
+    "Himmelhval, the Broken Chain": _spread("Ringing in the Bones", school="nature"),
     # ---------------------------------------------------------------- the sea's seven, out by the Far Shores
     "Grandmother Coil": _slow("Wound Round You", dispel="poison", school="nature"),
     "The Pale Shark": _doom("She's Picked You Out", school="physical", dispel="bleed"),
@@ -120,6 +134,12 @@ LEARNED = {
 #: how much of its health it gets back, what's said as it gets up and what's said at the end, what it's called, and what each turn does to everybody: a share of a set hit, and how
 #: much more every turn after
 LAST = {
+    "Uthgar, King of the Deep": dict(health=0.15, name="Down Comes the Sky", school="frost", power=0.10, more=0.03,
+                                     up="He's down, and the chain's gone. Then there's a jerk, a long way up, and it all comes back through the roof at once, and he's caught hold of the end. \"*Mine,*\" says Uthgar, and he pulls with everything that he's got left.",
+                                     job="he's pulling the whole of it down on top of you: make him let go"),
+    "Himmelhval, the Broken Chain": dict(health=0.14, name="She Can't Hear It", school="nature", power=0.10, more=0.03,
+                                         up="The light's there, right down at the bottom of the north, and it's going as fast as it can. But she's got her eyes shut. She's singing too loudly to hear anything at all, and she isn't ever going to stop.",
+                                         job="she hasn't seen the light yet: hold on until she does"),
     "The Hinge": dict(health=0.18, name="The Door on Its Back", school="arcane", power=0.10, more=0.035,
                       up="The Hinge goes down, and the door that it's been holding up all this time comes down on top of it. Then the door moves. It gets up with the whole of it on its back.",
                       job="the door's open and there's nobody holding it: finish it"),

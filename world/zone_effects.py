@@ -747,6 +747,30 @@ HVAL_SHIP = {
     "particles": {"sprites": ["p_snow_rose", "p_snow_soft"], "count": 22, "size": 0.36, "fall": 18, "wind": 16, "sway": 10, "spin": 8},
     "glows": {"strength": 1.0, "kinds": [(("lamp_post",), (255, 190, 104), 5.0, 0.66), (("red_jars",), (255, 80, 70), 3.0, 0.40)]},
 }
+#: the Three Nights, the second T2 raid: every lamp's lit, then none of them are, and then it's all storm (30 Dec 2026)
+_CRACKS = (("crack_gold", "crack_violet", "crack_red", "three_cracks"), (255, 200, 120), 4.0, 0.40)
+NIGHTS_ONE = {
+    "shade": [{"layer": "shade_night", "strength": 0.14}],
+    "particles": {"sprites": ["p_ember"], "count": 16, "size": 0.28, "fall": -10, "wind": 3, "sway": 12, "spin": 4},
+    "glows": {"strength": 1.0, "kinds": [(("kh_lantern", "crystal_torch"), (150, 200, 255), 4.6, 0.52), (("kh_brazier", "di_brazier", "fire_pit", "feast_table", "high_table"), (255, 190, 104), 4.4, 0.52), (("first_link", "ab_crucible", "di_crucible", "th_smithy"), (255, 130, 50), 5.0, 0.55), _CRACKS]},
+}
+NIGHTS_TWO = {
+    "shade": [{"layer": "shade_night", "strength": 0.34}, {"layer": "shade_cave_vignette", "strength": 0.24}],
+    "particles": {"sprites": ["p_snow_soft"], "count": 14, "size": 0.26, "fall": 8, "wind": 4, "sway": 14, "spin": 3},
+    "glows": {"strength": 1.0, "kinds": [(("dw_iron_lamp",), (255, 206, 120), 5.4, 0.62), (("tn_dead_lamp", "night_tree"), (170, 130, 255), 5.0, 0.34), _CRACKS]},
+}
+NIGHTS_THREE = {
+    "shade": [{"layer": "shade_night", "strength": 0.18}],
+    "particles": {"sprites": ["p_snow_soft"], "count": 26, "size": 0.30, "fall": 26, "wind": 34, "sway": 8, "spin": 8},
+    "glows": {"strength": 1.0, "kinds": [(("torn_chain", "last_step", "th_chain_link"), (140, 160, 255), 4.6, 0.36), _CRACKS]},
+}
+#: Longfall, the third T2 raid: four miles down, and it's still coming
+LONGFALL = {
+    "shade": [{"layer": "shade_night", "strength": 0.22}, {"layer": "shade_cave_vignette", "strength": 0.22}],
+    "particles": {"sprites": ["p_snow_soft"], "count": 30, "size": 0.24, "fall": 9, "wind": 2, "sway": 16, "spin": 3},
+    "glows": {"strength": 1.0, "kinds": [(("lf_fallen_house",), (255, 190, 100), 6.0, 0.55), (("glow_fan", "glass_sponge", "sea_pen", "dark_lightpost", "harp_stage", "giant_clam", "deep_clam"), (100, 210, 255), 4.4, 0.42), (("anemones", "black_coral", "dead_veil"), (190, 120, 255), 3.8, 0.36), (("tube_worms",), (255, 110, 130), 3.2, 0.32),
+                                      (("lf_rope",), (160, 200, 255), 3.6, 0.30)]},
+}
 #: Kongsfall: it's night at noon, and the gold does most of the lighting (Thunvald, 28 Dec 2026)
 KONGSFALL = {
     "shade": [{"layer": "shade_night", "strength": 0.12}],
@@ -859,6 +883,8 @@ HUSH = {
     "glows": {"strength": 0.9, "kinds": [(("glow_stalks", "lamp_lens"), (150, 200, 255), 2.8, 0.45), (("milk_pool", "mushring", "stalagmite"), (200, 220, 255), 1.6, 0.18)]},
 }
 ZONES["Himmelhval"] = HVAL_SHIP
+ZONES["Longfall"] = ZONES["Longfall: The Ship on Her Side"] = LONGFALL
+ZONES["The Three Nights"], ZONES["The Three Nights: No Lamps Lit"], ZONES["The Three Nights: The Last of the Ground"] = NIGHTS_ONE, NIGHTS_TWO, NIGHTS_THREE
 ZONES["Himmelhval: The Cutting Floor"] = HIMMELHVAL
 ZONES["Himmelhval: The Red Halls"] = dict(HIMMELHVAL, shade=[{"layer": "shade_cave_vignette", "strength": 0.24}])
 ZONES["Himmelhval: The Heart"] = dict(HIMMELHVAL, shade=[{"layer": "shade_cave_vignette", "strength": 0.20}])

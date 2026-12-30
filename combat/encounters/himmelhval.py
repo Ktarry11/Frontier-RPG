@@ -113,6 +113,7 @@ class HvalTrash(RaidTrash):
 @boss("Hrafnir Ironhook")
 class Hrafnir(HvalBoss):
     """P1 on the deck with a harpoon. At 66% he's up in the rigging and you cut his lines. P2 with the hooks flying. At 33% two harpoons at a time, and the broadside."""
+    SCENES = {2: "hv_ship_wind", 3: "hv_ship_storm"}
     OPEN = "\"Down from there!\" shouts Hrafnir Ironhook, and he's already thrown. \"That's a working ship you're standing on!\""
     PHASE_LINES = ("Hrafnir puts a boot in the ropes, and he's twenty feet up the mast before you've turned round.",
                    "He kicks the brake off the big harpoon guns, all down the rail. \"Load them all!\" shouts Hrafnir.")
@@ -176,6 +177,7 @@ class Hrafnir(HvalBoss):
 @boss("Harvestmaster Ulfgrim")
 class Ulfgrim(HvalBoss):
     """Barrels. Each one's got a fuse, and it goes off on whoever has it. Break it first, and it goes off on him."""
+    SCENES = {2: "hv_cut_smoke", 3: "hv_cut_fire"}
     OPEN = "\"You've come about the noise,\" says Ulfgrim. He wipes both his knives. \"Everybody does, once.\""
     PHASES = (0.65, 0.3)
     PHASE_LINES = ("\"Two at a time!\" Ulfgrim shouts up at the winch, and the whole deck starts to tip.",
@@ -285,6 +287,7 @@ class Ulfgrim(HvalBoss):
 @boss("Sligra, the Lamprey Queen")
 class Sligra(HvalBoss):
     """She feeds. On you, and on her own brood. Twice she goes down into the wall and leaves them to it."""
+    SCENES = {2: "hv_mouth_tight", 3: "hv_mouth_dark"}
     OPEN = "The end of the hall is all teeth, ring inside ring of them. They turn, one ring at a time, and Sligra lets go of the wall."
     PHASES = (0.6, 0.3)
     PHASE_LINES = ("Sligra folds up and goes backward into the wall, and the wall starts to move.", "She's gone again, and this time there are more of them.")
@@ -386,6 +389,7 @@ class Sligra(HvalBoss):
 @boss("Jarnkett, the Chain Colossus")
 class Jarnkett(HvalBoss):
     """Armor you can count. Halfway through he comes apart into three, and they have to go down together."""
+    SCENES = {2: "hv_iron_warm", 3: "hv_iron_red"}
     OPEN = "The chain that runs through the wall goes tight, and it pulls itself out by the roots and stands up. Every step Jarnkett takes is a ton of iron being dropped."
     PHASES = (0.55, 0.25)
     PHASE_LINES = ("Jarnkett throws his arms out, and all of the links let go of each other at once.", "He's got hold of both ends of himself, and he starts to spin.")
@@ -509,6 +513,7 @@ class Jarnkett(HvalBoss):
 @boss("Blodvarr, the Red Tide")
 class Blodvarr(HvalBoss):
     """The hall fills. How deep it is decides how hard everything hits, and only damage lets it out."""
+    SCENES = {2: "hv_flood_boil", 3: "hv_flood_ice"}
     OPEN = "It's been running past your ankles since you came in. Now all of it runs the other way, up the hall, and it stands up. It's got a face, and it's furious."
     PHASES = (0.66, 0.33)
     PHASE_LINES = ("Blodvarr comes down like a wall, and there are two of him when he gets up.", "The hall shuts behind you. There's nowhere for it to go now but up.")
@@ -603,6 +608,7 @@ class Blodvarr(HvalBoss):
 @boss("Perlind, the Pearl Warden")
 class Perlind(HvalBoss):
     """Two shields. One sends spells back and the other sends steel back, so half of you stops while the other half goes. She doesn't die: she lets you by."""
+    SCENES = {1: "hv_door_moon", 3: "hv_door_shut"}
     OPEN = "She's been on this door since before there were giants. \"No further,\" says Perlind, and she lifts a shield as big as the moon."
     PHASES = (0.7, 0.4)
     PHASE_LINES = ("\"You fight as if you mean it,\" says Perlind. She puts down the spear, and there's light in both her hands.", "Both of the shields come up together, one inside the other.")
@@ -720,6 +726,7 @@ class Perlind(HvalBoss):
 @boss("Vargrind, the Iron Warden")
 class Vargrind(HvalBoss):
     """An engine. The hotter it runs the harder it hits, and the softer it gets. Twice it bolts itself shut."""
+    SCENES = {1: "hv_lock_hot", 3: "hv_lock_white"}
     OPEN = "There's a door behind it, and there's a lock on the door, and Vargrind's the lock. Four legs come up out of the floor, and somewhere inside a fire's lit."
     PHASES = (0.66, 0.33)
     PHASE_LINES = ("Plates slam down all over it. Vargrind's bolting itself shut.", "It bolts itself shut again, and this time the rivets are glowing.")
@@ -871,6 +878,7 @@ class Heart(HvalBoss):
             m.current_health = 0
         self._hold()
         self.boss._looks_like = self.AWAKE
+        self.scene("hv_heart_free")
         self.hit_all(self.WAKE, "nature", braced_halves=True)
         self.say("The Heart Awake. All of the iron goes at the same moment, and what was red is gold. Two great wings of blue light open out from the sides of it, and the smiths have dropped their hammers.")
 

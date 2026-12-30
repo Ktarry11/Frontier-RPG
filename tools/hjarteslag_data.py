@@ -12,7 +12,9 @@ DRUM, GILLS, HOOK = TW.DRUM, TW.GILLS, TW.HOOK
 PARENT, DEEPS = LAND, "handbuilt_home_hjarteslag_deeps"
 OPEN = {LAND: "handbuilt_home_hjarteslag"}
 ZONE_LEVELS = {LAND: [60, 60], DRUM: [60, 60], GILLS: [60, 60], HOOK: [60, 60]}
-QUEST_MAPS = {"stenhald": ("tools.handbuilt_home_stenhald", "START", None), "himmelhval": (None, None, ("Hjarteslag", "Himmelhval: The Heart"))}
+QUEST_MAPS = {"stenhald": ("tools.handbuilt_home_stenhald", "START", None), "himmelhval:_the_heart": (None, None, ("Hjarteslag", "Himmelhval: The Heart")),
+              "long_lodge": ("tools.handbuilt_caverns_lodge", "START", None), "the_three_nights": (None, None, ("The Long Lodge", "The Three Nights")), "the_three_nights:_no_lamps_lit": (None, None, ("The Long Lodge", "The Three Nights: No Lamps Lit")),
+              "the_three_nights:_the_last_of_the_ground": (None, None, ("The Long Lodge", "The Three Nights: The Last of the Ground"))}
 REWARD_START = 423
 LIFT, QUEST_LIFT = 25, 22            # rares and bosses 85, quests 83 and 84
 

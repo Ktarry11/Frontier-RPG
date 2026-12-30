@@ -398,9 +398,40 @@ class CombatScreen(BaseScreen):
                 self.renderer.draw_text(screen, ab.name if ab is not None else tid, (tx, rect.y + 7), font_size=13,
                                         color=COLOR_GOLD if chosen else COLOR_WHITE)
 
+    #: how long one painting takes to turn into the next, in milliseconds
+    SCENE_FADE = 1400
+
+    def _backdrop(self):
+        """What to draw behind the fight this frame: wherever it is, or what the boss has turned it into (RaidBoss.SCENES), fading from the one to the other."""
+        want = getattr(self.combat_engine, "backdrop", None)
+        was = getattr(self, "_scene", None)
+        if was is None or was["home"] is not self.combat_background:                         # a new fight, or a new place
+            was = self._scene = {"home": self.combat_background, "name": None, "now": self.combat_background, "old": None, "at": 0}
+        if want != was["name"]:
+            from ui.combat_background_loader import get_scene
+            new = (get_scene(want, (SCREEN_WIDTH, SCREEN_HEIGHT)) if want else None) or self.combat_background
+            fresh = was["name"] is None and self.combat_engine is not was.get("engine")       # it opens on its own painting, with nothing to fade from
+            was.update(name=want, old=None if fresh else self._backdrop_now(was), now=new, at=pygame.time.get_ticks())
+        was["engine"] = self.combat_engine
+        return self._backdrop_now(was)
+
+    def _backdrop_now(self, scene):
+        if scene["old"] is None:
+            return scene["now"]
+        k = (pygame.time.get_ticks() - scene["at"]) / self.SCENE_FADE
+        if k >= 1:
+            scene["old"] = None
+            return scene["now"]
+        out = scene["old"].copy()
+        top = scene["now"].copy()
+        top.set_alpha(int(255 * k * k * (3 - 2 * k)))
+        out.blit(top, (0, 0))
+        return out
+
     def _resolve_background(self):
         """The combat backdrop for wherever the fight is (sets self.combat_background); returns the zone key."""
         self.combat_background = None
+        self._scene = None
         zone_manager = getattr(self.state_manager, "zone_manager", None)
         combat_zone_key = None
         if zone_manager and zone_manager.current_zone:
@@ -2738,6 +2769,10 @@ class CombatScreen(BaseScreen):
         w = title.get_width() + 14 + sum(c.get_width() + 18 for c in cells)
         x = 40 + max(0, (self._log_right() - 40 - w) // 2)
         y = top + 4
+        if self.combat_background:                       # on a dark strip, or it's lost on a bright painting
+            back = pygame.Surface((title.get_width() + 14, title.get_height() + 4), pygame.SRCALPHA)
+            back.fill((14, 12, 18, 190))
+            screen.blit(back, (x - 7, y))
         screen.blit(title, (x, y + 2))
         x += title.get_width() + 14
         for i, c in enumerate(cells):
@@ -2844,7 +2879,7 @@ class CombatScreen(BaseScreen):
         # upstream) if no background resolved - a missing/corrupt art file
         # degrades quietly rather than crashing combat.
         if self.combat_background:
-            screen.blit(self.combat_background, (0, 0))
+            screen.blit(self._backdrop(), (0, 0))
 
         # ===== TOP: ENEMY STRIP (horizontal, centered - FF Mythic Quest style) =====
         # Enemies sit side by side across the top of the screen instead of
@@ -3506,7 +3541,7 @@ class CombatScreen(BaseScreen):
         """Render the targeting UI: highlight valid targets, store rects for hit-testing."""
         # over the battlefield, dimmed, in the same navy and gold as everything else. (It was a black page: 26 Dec 2026.)
         if self.combat_background:
-            screen.blit(self.combat_background, (0, 0))
+            screen.blit(self._backdrop(), (0, 0))
         dim = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.SRCALPHA)
         dim.fill((6, 9, 22, 150))
         screen.blit(dim, (0, 0))

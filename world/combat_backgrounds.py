@@ -327,6 +327,8 @@ ZONE_BACKGROUND = {
     "The Survivors' Cave": "cave_warm",
     "Western Mulgore": "mulgore",
     "The Venture Co. Mine": "cave_warm",
+    "Longfall": "lf_field", "Longfall: The Ship on Her Side": "lf_hall",
+    "The Three Nights": "tn_causeway", "The Three Nights: No Lamps Lit": "tn_street", "The Three Nights: The Last of the Ground": "tn_step",          # the second (tools/raid_scenes.py)
     "Himmelhval": "th_hvalship",                     # the first T2 raid (docs/himmelhval_raid.md)
     "Himmelhval: The Cutting Floor": "th_redcut",
     "Himmelhval: The Red Halls": "th_hvalhalls",

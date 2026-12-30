@@ -140,6 +140,7 @@ def apply(eng, snap):
     eng.encounter_warnings = {k: dict(w, target=objs.get(w.get("target")))
                               for k, w in (snap.get("warns") or {}).items()}
     eng.encounter_track = snap.get("track")
+    eng.backdrop = snap.get("scene")
     cur = snap.get("cur")
     eng.current_actor = objs.get(cur) if cur is not None else None
     tables = {}

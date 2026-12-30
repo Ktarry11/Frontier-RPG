@@ -495,7 +495,10 @@ class PortalManager:
             "Bellmoor": {
                 (55, 82): ("The Sunlit Canopy", 14, 48),         # down the Landing Strand to the canopy
             },
+            "Longfall": {(96, 0): ("The Lantern Trench", 90, 134), (96, 169): ("Longfall: The Ship on Her Side", 85, 6)},
+            "Longfall: The Ship on Her Side": {(85, 0): ("Longfall", 96, 161)},
             "The Lantern Trench": {
+                (97, 131): ("Longfall", 96, 6),                   # over the edge of the floor, down a very long rope (raids.json "doors")
                 (87, 105): ("The Whale Fall", 6, 58),            # in through the whale's tail: a cave
                 (70, 1): ("The Glow Plains", 110, 122),          # back up to the plains
                 (70, 148): ("The Drowned Lantern", 95, 183),     # through the sealed door: the heroic-only dungeon
@@ -1013,7 +1016,11 @@ class PortalManager:
                 (16, 18): ("The Unnamed Shore", 12, 148),         # the First Door
                 (134, 18): ("The Lantern Provinces", 10, 96),     # the Second Door
                 (75, 5): ("The Quiet Azeroth", 104, 169),         # the Third Door
+                (118, 42): ("The Three Nights", 24, 111),         # at the back of the Late Camp (tools/handbuilt_three_nights.py, raids.json "doors")
             },
+            "The Three Nights": {(24, 119): ("The Long Lodge", 118, 47), (190, 119): ("The Three Nights: No Lamps Lit", 95, 6)},
+            "The Three Nights: No Lamps Lit": {(95, 0): ("The Three Nights", 190, 111), (95, 199): ("The Three Nights: The Last of the Ground", 30, 175)},
+            "The Three Nights: The Last of the Ground": {(30, 183): ("The Three Nights: No Lamps Lit", 95, 191)},
             "The Unnamed Shore": {(6, 148): ("The Long Lodge", 21, 21), (196, 18): ("The Unfinished Hills", 10, 150), (9, 94): ("First Fire", 115, 54)},
             "The Unfinished Hills": {(4, 150): ("The Unnamed Shore", 191, 19), (150, 176): ("The Stopped Sea", 10, 90), (176, 14): ("The Makers' Yard", 110, 191)},
             "The Lantern Provinces": {(13, 40): ("Lanternwake", 123, 60), (4, 96): ("The Long Lodge", 129, 21), (206, 70): ("The Moon Road", 10, 96)},

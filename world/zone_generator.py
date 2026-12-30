@@ -1042,6 +1042,12 @@ def _build_all_zones():
     from tools import handbuilt_himmelhval as dhv            # Himmelhval, the first T2 raid (world/raid.py), four maps
     for _n in dhv.FLOORS:
         zones[_n] = _map(_n, lambda: dhv.generate_floor(_n))
+    from tools import handbuilt_longfall as dlf              # Longfall, the third T2 raid, two maps
+    for _n in dlf.FLOORS:
+        zones[_n] = _map(_n, lambda: dlf.generate_floor(_n))
+    from tools import handbuilt_three_nights as dtn          # the Three Nights, the second T2 raid, three maps
+    for _n in dtn.FLOORS:
+        zones[_n] = _map(_n, lambda: dtn.generate_floor(_n))
     from tools import handbuilt_winterspring_dungeons as dwsd  # Mazthoril (58-60) and Darkwhisper Gorge (60), two floors each
     for _floor in dwsd.FLOORS:
         zones[_floor] = _map(_floor, lambda: dwsd.generate_floor(_floor))

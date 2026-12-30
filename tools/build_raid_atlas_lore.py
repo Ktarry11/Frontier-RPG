@@ -124,6 +124,33 @@ LORE = {
                                  "in it was lit in the first year, and nobody's let it out since.",
     "The Heart of Himmelhval": "It's as big as a church. There are four bands of black iron round it, made to fit when she was half the size, and smiths to hammer them tight, and a drum to tell it when. Nobody's ever asked it. It "
                                "goes about once a minute, if you leave it be.",
+    # ------------------------------------------------------------------ the Three Nights
+    "The Three Nights": "There's a crack at the back of the Long Lodge, and two more inside it. Behind the first it's the night that they put the chain on her. Behind the second they never did. Behind the third she got loose. Only one of "
+                        "them ever happened, and everybody on Himmelhval's back has been dreaming about all three.",
+    "Haldan, the Forge King": "He made the first link, and he made it well, and he's sworn that if it ever does any harm then he'll be the one who breaks it. He's twenty-six. His wife's asleep upstairs. He told her that it was a gate.",
+    "The Kings' Champions": "Ingvild throws, Torgeir stands in front, and Eldrun brings the weather. They've fought together since they were children, and they've got one rule, and it's that everybody gets a turn. They were told to keep the "
+                            "causeway until the oath was sworn. Nobody told them what the oath was. Ingvild's asked twice.",
+    "High King Eystein": "He's never raised his voice in his life. He's lost people to the dark, like everyone at that table has, and he's found a way to stop it, and there's only one thing wrong with it. He's said so. He's said that it's "
+                         "a terrible thing, and that somebody will have to carry it. Then he looks round for somebody.",
+    "Nidgrim, the House-Eater": "There are things out in the cloud that don't like the light. When there wasn't any, they'd come in as far as the street. Nidgrim takes the whole house, since it's less trouble than getting people out of it. He isn't "
+                                "cruel. He's hungry, and it's warm inside.",
+    "Aurvald, the Lantern King": "\"Let there be a light in every window,\" he said, \"and I'll answer for it.\" In this one there was never anything to light them with. He went from door to door with what he had until it was down to four lamps, "
+                                "and then he started to use himself.",
+    "Morkvind, the Night Lord": "Nobody'd ever seen him, on account of the lamps. He lives on being afraid of, and there's been no shortage of it lately. He's got very good manners. He'll always wait until you've looked under the bed.",
+    "Vigmar, the Last Giant": "He was sixty years in the wars, and he never got further than sergeant. When she came back he held the bridge so that everyone could get over it. Then she took the place that they'd got over to. He doesn't "
+                              "blame her. He was one of the ones who used to pull on that chain.",
+    "Himmelhval, the Broken Chain": "She pulled, one day, and it broke. It'd been so long, and it'd hurt so much, that she didn't know how to stop pulling. There were eighteen countries tied to the other end. She isn't angry with you. She "
+                                    "can't see you. She's got her eyes shut, and she's calling for somebody.",
+    # ------------------------------------------------------------------ Longfall
+    "Longfall": "Everything that's ever gone over the edge of Thunvald has come down in the one place, four miles under the Eastern Sea: carts, and ships, and a good half of a town. It used to be that things only fell. Lately somebody down there's been "
+                "pulling.",
+    "Gholm Shellbreaker": "He was an ordinary crab, and he wanted a bigger shell. He's had a barrel, and a longboat, and somebody's smithy. Then one night the watchtower of Vesterby came down, with the watch still in it, and it was a perfect fit. "
+                          "Nobody up there's noticed that they've moved.",
+    "Moragh the Lurker": "It's a very good lamp. It looks like the one that your grandmother had in her kitchen, whoever your grandmother was. She's lived behind it for so long that she's forgotten she's not very nice.",
+    "Velissa Blacktide": "She was born without a voice. The first one that she ever took was a cabin boy's, and he'd only been singing to keep his spirits up. She's got four hundred now. She does them all beautifully, and not one of them's what she'd "
+                         "have sounded like.",
+    "Uthgar, King of the Deep": "He was thrown over the edge of the sky for theft. It's four miles to the water and four more to the bottom, and when he got there he stood up, and he looked round at everything that had come down before him, and he said "
+                                "that it was his. Then he found the end of a chain. It goes up a very long way, and there's a harbor tied to it.",
     # ------------------------------------------------------------------ the leviathans
     "The Seven Leviathans": "There are seven things in the sea that are too big for a boat's crew and too old to stay dead. Kill one and it's back within the week, and "
                             "nobody's worked out how. The people who live down there have stopped asking. They pay by the week.",

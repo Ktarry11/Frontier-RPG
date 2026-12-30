@@ -3,6 +3,7 @@
 
     PYTHONPATH=. python3 tools/compress_art.py            what it would save
     PYTHONPATH=. python3 tools/compress_art.py --write    do it, and print anything it left alone
+    PYTHONPATH=. python3 tools/compress_art.py --write --new    only the ones that git hasn't got yet: what you've just made
     PYTHONPATH=. python3 tools/compress_art.py --check    fail if a lot of new big pictures haven't been through it
 
 Every picture over 24 KB is stored again as WebP, UNDER THE SAME NAME. The file still ends in .png and has WebP inside, which pygame
@@ -25,7 +26,8 @@ FLOOR, WANT = 24 * 1024, 30.0
 
 
 def pictures():
-    out = subprocess.run(["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard", "assets"], cwd=ROOT, capture_output=True, text=True).stdout
+    which = ["--others"] if "--new" in sys.argv else ["--cached", "--others"]
+    out = subprocess.run(["git", "ls-files", "-z", *which, "--exclude-standard", "assets"], cwd=ROOT, capture_output=True, text=True).stdout
     import json
     wrapped = set(json.loads((ROOT / "tools/fix_water_seams.done.json").read_text(encoding="utf-8")))     # water that has to meet itself exactly
     for f in out.split("\0"):

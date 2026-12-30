@@ -180,6 +180,17 @@ class Encounter:
         takes it down."""
         self.engine.encounter_track = {"title": title, "steps": list(steps), "at": at, "bad": set(bad)} if title else None
 
+    def say_next(self, key, *lines):
+        """One of several ways of saying the same thing, taken in turn, for something that happens all through a fight. (Kyle, 27 Dec 2026: "my boys have repeated the same line 6 times now lol")"""
+        turn = self.__dict__.setdefault("_said", {})
+        n = turn.get(key, 0)
+        turn[key] = n + 1
+        self.say(lines[0] if n == 0 else lines[1 + (n - 1) % (len(lines) - 1)] if len(lines) > 1 else lines[0])
+
+    def scene(self, name=None):
+        """What the fight's being fought in front of, from here on (tools/raid_scenes.py paints them). None is wherever it really is."""
+        self.engine.backdrop = name
+
     def end(self, victory):
         pass
 

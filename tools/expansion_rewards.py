@@ -259,6 +259,20 @@ PRIZES = {
         ("Pearl From Under the Door", "neck", ACC, "w_crit", "She rolled it out to you after you'd gone by, and she never said a word about it."),
         ("Ring of the Quiet Drum", "ring", ACC, "s_hastecrit", "You keep on wanting to tap it on things. You don't."),
     ]),
+    "skv_let_go_of_it": (0.55, [                       # Longfall's
+        ("Every Bit of Rope in Skarhavn", "waist", "cloth", "c_bighaste", "It goes round you eleven times. The knots are numbered."),
+        ("Kettle That Went Over the End", "off_hand", "tome", "m_mp5", "You did bring it up. You haven't told him yet."),
+        ("Harbormaster's Level", "main_hand", "mace_1h", "t_defblock", "It's got a bubble in it, and it's exactly in the middle, and he'd like you to notice."),
+        ("Ring He'd Had Off Somebody", "ring", ACC, "a_bighaste", "It's got a name on the inside. There's nobody left who'd answer to it."),
+        ("Pier-End Greataxe", "two_hand", "axe_2h", "s_hit", "It was there in case. It's been there in case for four hundred years."),
+    ]),
+    "hja_somebody_ought_to_tell_her": (0.72, [          # and the second's
+        ("Jug From Somebody Else's Feast", "off_hand", "tome", "c_bighaste", "It's got a map of the hall scratched on the bottom, and a very small whale."),
+        ("Moor-Watcher's Longbow", "ranged", "bow", "a_crit", "There were only the two of them up there all night, it and whoever was holding it."),
+        ("Crown-Tipper", "two_hand", "mace_2h", "s_hit", "Up, and to the left. It made a lovely noise on the stairs."),
+        ("Handkerchief of a Very Old Druid", "back", "cloth", "w_big", "He says that it was the pollen."),
+        ("Ring of Getting to the End", "ring", ACC, "t_parry", "There's a bad bit in the middle. You go round it, and you come out by the light."),
+    ]),
     "kon_eighteen_keyholes": (0.13, [
         ("Greatsword of a King's Second", "two_hand", "sword_2h", "s_bighit", "He's stood outside that door with it since they went in."),
         ("Doorkeeper's Crossbow", "ranged", "crossbow", "a_big", "It's never been loosed. He'd only have to put it down, and the line would go on by."),

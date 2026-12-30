@@ -284460,6 +284460,783 @@
         "mana_cost": 0,
         "school": "frost"
       }
+    ],
+    "tn_haldan__the_forge_king": [
+      {
+        "name": "Swing From the Anvil",
+        "kind": "damage",
+        "amount": 430,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Shoulder Into It",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "tn_the_kings__champions": [
+      {
+        "name": "Whoever's in Front",
+        "kind": "damage",
+        "amount": 430,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Quick Second One",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "tn_high_king_eystein": [
+      {
+        "name": "Sword With a Chain On",
+        "kind": "damage",
+        "amount": 440,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Royal Elbow",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "tn_prentice_of_the_first_link": [
+      {
+        "name": "Tongs to the Ribs",
+        "kind": "damage",
+        "amount": 310,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Bucket of Clinker",
+        "kind": "damage",
+        "amount": 22,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "fire",
+        "is_aoe": true
+      }
+    ],
+    "tn_oath_night_hauler": [
+      {
+        "name": "Haul Him In",
+        "kind": "damage",
+        "amount": 320,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Rope Round the Ankles",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      }
+    ],
+    "tn_guest_at_the_wrong_feast": [
+      {
+        "name": "Knife Off the Table",
+        "kind": "damage",
+        "amount": 310,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Awkward Toast",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "hit_rating": -40
+        }
+      }
+    ],
+    "tn_second_to_the_champions": [
+      {
+        "name": "Practiced Cut",
+        "kind": "damage",
+        "amount": 350,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Next in Line",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "tn_kingsguard_of_the_feast": [
+      {
+        "name": "Halberd at Rest",
+        "kind": "damage",
+        "amount": 330,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Mind the King",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "tn_nidgrim__the_house_eater": [
+      {
+        "name": "Teeth Like Rafters",
+        "kind": "damage",
+        "amount": 430,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Wing Through a Wall",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "tn_aurvald__the_lantern_king": [
+      {
+        "name": "Swing of the Lanterns",
+        "kind": "damage",
+        "amount": 420,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Reach for the Light",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "tn_morkvind__the_night_lord": [
+      {
+        "name": "Long Slow Scythe",
+        "kind": "damage",
+        "amount": 440,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Point of the Antler",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "tn_gloom_hound": [
+      {
+        "name": "Bite You Don't See",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Teeth Left In",
+        "kind": "dot",
+        "amount": 9,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "tn_lamp_sitter": [
+      {
+        "name": "Lean on It",
+        "kind": "damage",
+        "amount": 310,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Out Like That",
+        "kind": "damage",
+        "amount": 28,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow"
+      }
+    ],
+    "tn_neighbor_with_the_lamp_out": [
+      {
+        "name": "Kitchen Poker",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hold Onto Your Sleeve",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "haste": -20
+        }
+      }
+    ],
+    "tn_cloud_whelp": [
+      {
+        "name": "Mouthful of Gutter",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "tn_thing_from_under_the_stairs": [
+      {
+        "name": "Hand Out of the Cupboard",
+        "kind": "damage",
+        "amount": 340,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "All the Coats at Once",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      }
+    ],
+    "tn_vigmar__the_last_giant": [
+      {
+        "name": "Old Soldier's Cut",
+        "kind": "damage",
+        "amount": 440,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Boot, Then Knee",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "tn_himmelhval__the_broken_chain": [
+      {
+        "name": "Side of Her",
+        "kind": "damage",
+        "amount": 440,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Links Coming Down",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "tn_giant_with_nowhere_to_stand": [
+      {
+        "name": "Doorpost",
+        "kind": "damage",
+        "amount": 350,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Lean on You",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "tn_lightning_off_her_back": [
+      {
+        "name": "Little White Fork",
+        "kind": "damage",
+        "amount": 34,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "All the Hair Up",
+        "kind": "damage",
+        "amount": 14,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      }
+    ],
+    "tn_harpooner_who_can_t_stop": [
+      {
+        "name": "Another Harpoon",
+        "kind": "damage",
+        "amount": 310,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "And Another",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "tn_echo_of_the_song": [
+      {
+        "name": "Half a Bar",
+        "kind": "damage",
+        "amount": 34,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      }
+    ],
+    "tn_rubble_that_used_to_be_a_town": [
+      {
+        "name": "Kitchen Wall",
+        "kind": "damage",
+        "amount": 320,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Chimney Pot",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "tn_great_bellows": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "tn_swallowed_house": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "tn_king_s_lamp": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "tn_shape_in_the_dark": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "lf_gholm_shellbreaker": [
+      {
+        "name": "Elbow the Size of a Cart",
+        "kind": "damage",
+        "amount": 430,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Sideways Into You",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "lf_moragh_the_lurker": [
+      {
+        "name": "Teeth Before the Rest of Her",
+        "kind": "damage",
+        "amount": 430,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Brush of a Fin",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "lf_hermit_in_a_longboat": [
+      {
+        "name": "Pinch From Under the Seat",
+        "kind": "damage",
+        "amount": 310,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Charge, Sideways",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      }
+    ],
+    "lf_tower_gunner": [
+      {
+        "name": "Old Shot, Still Good",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Two From the Window",
+        "kind": "damage",
+        "amount": 210,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      }
+    ],
+    "lf_little_kitchen_light": [
+      {
+        "name": "Small Quick Teeth",
+        "kind": "damage",
+        "amount": 290,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hangs On by the Lip",
+        "kind": "dot",
+        "amount": 9,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "lf_long_gulper": [
+      {
+        "name": "Tent Flap Shuts",
+        "kind": "damage",
+        "amount": 350,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Tail Comes Round Later",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "lf_deckhand_who_went_over": [
+      {
+        "name": "Boathook, Bent",
+        "kind": "damage",
+        "amount": 320,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Don't Let Go",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "hit_rating": -40
+        }
+      }
+    ],
+    "lf_velissa_blacktide": [
+      {
+        "name": "Long Black Nails",
+        "kind": "damage",
+        "amount": 420,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "One Low String",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "lf_uthgar__king_of_the_deep": [
+      {
+        "name": "Butt of the Trident",
+        "kind": "damage",
+        "amount": 440,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Coral Knuckles",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "lf_somebody_s_lost_voice": [
+      {
+        "name": "Said It in Your Ear",
+        "kind": "damage",
+        "amount": 32,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Everybody's Name but Yours",
+        "kind": "damage",
+        "amount": 14,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      }
+    ],
+    "lf_velissa_s_understudy": [
+      {
+        "name": "Scales in More Than One Sense",
+        "kind": "damage",
+        "amount": 330,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Stage Whisper",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "haste": -20
+        }
+      }
+    ],
+    "lf_loose_undertow": [
+      {
+        "name": "Pulls the Floor Along",
+        "kind": "damage",
+        "amount": 310,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Cold as Far as the Knees",
+        "kind": "damage",
+        "amount": 22,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost"
+      }
+    ],
+    "lf_drowned_huscarl": [
+      {
+        "name": "Coral-Edged Axe",
+        "kind": "damage",
+        "amount": 330,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Heave, All of You",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      }
+    ],
+    "lf_shell_he_got_out_of": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "lf_lure_of_moragh": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "lf_harp_of_drowned_hair": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "lf_trident__stuck_fast": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "lf_stolen_voice": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "lf_drowned_hand": [
+      {
+        "name": "Groan",
+        "kind": "damage",
+        "amount": 1,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      }
     ]
   }
 }

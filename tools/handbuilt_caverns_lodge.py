@@ -21,6 +21,7 @@ at the far end, and what's behind each has leaked out onto the floor in front of
 HARD CONTRACTS (world/portal_manager.py)
   (75, 126) <-> The Abyssal Sands
   (16, 18)  <-> The Unnamed Shore      (134, 18) <-> The Lantern Provinces      (75, 5) <-> The Quiet Azeroth
+  (118, 42) <-> The Three Nights, shut until its country is (world/zone_gates.py)
 """
 import sys
 
@@ -32,7 +33,7 @@ NAME = "The Long Lodge"
 W, H = 150, 130
 
 DOORS = {(75, 126): ("The Abyssal Sands", (75, 121)), (16, 18): ("The Unnamed Shore", (21, 21)),
-         (134, 18): ("The Lantern Provinces", (129, 21)), (75, 5): ("The Quiet Azeroth", (75, 10))}
+         (134, 18): ("The Lantern Provinces", (129, 21)), (75, 5): ("The Quiet Azeroth", (75, 10)), (118, 42): ("The Three Nights", (118, 47))}
 PORTALS = {xy: dest for xy, (dest, _a) in DOORS.items()}
 ARRIVALS = [a for _d, a in DOORS.values()]
 START = (75, 121)
@@ -102,7 +103,7 @@ NPC_POSITIONS = {
     # ---- the doors
     "cvl_door_first": (28, 22), "cvl_door_second": (122, 22), "cvl_door_third": (78, 17), "cvl_reader": (66, 116),
 }
-CAVES = {(16, 18): ("ent_cv_crack_gold", 9, 11), (134, 18): ("ent_cv_crack_violet", 9, 11), (75, 5): ("ent_cv_crack_red", 9, 10)}
+CAVES = {(16, 18): ("ent_cv_crack_gold", 9, 11), (134, 18): ("ent_cv_crack_violet", 9, 11), (75, 5): ("ent_cv_crack_red", 9, 10), (118, 42): ("ent_tn_three_cracks", 8, 9)}
 SUBZONES = [
     ("The Stair", 52, 104, 46, 26, None), ("The Long Hall", 58, 30, 34, 74, None), ("The First Fire", 8, 40, 48, 32, None),
     ("The Silver Camp", 8, 74, 48, 34, None), ("The Late Camp", 94, 40, 48, 32, None), ("The Quiet Troll's", 94, 74, 48, 34, None),

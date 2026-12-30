@@ -12,7 +12,8 @@ KEEL, CELLAR, BELL = "The Upturned Keel", "The Salting Cellar", "The Bell Pool"
 PARENT, DEEPS = LAND, "handbuilt_home_skarhavn_deeps"
 OPEN = {LAND: "handbuilt_home_skarhavn"}
 ZONE_LEVELS = {LAND: [60, 60], KEEL: [60, 60], CELLAR: [60, 60], BELL: [60, 60]}
-QUEST_MAPS = {}
+QUEST_MAPS = {"lantern_trench": ("tools.handbuilt_sea_lantern_trench", "START", None), "longfall": (None, None, ("The Lantern Trench", "Longfall")),
+              "longfall:_the_ship_on_her_side": (None, None, ("The Lantern Trench", "Longfall: The Ship on Her Side"))}
 REWARD_START = 7
 LIFT, QUEST_LIFT = 16, 13            # rares and bosses 76, quests 74 and 75
 

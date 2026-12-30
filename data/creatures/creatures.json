@@ -69144,6 +69144,771 @@
         "health": 1.0,
         "damage": 10
       }
+    },
+    "Haldan, the Forge King": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "tn_haldan__the_forge_king",
+      "raid": "three_nights",
+      "quest_only": true,
+      "where": "one",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "The Kings' Champions": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "tn_the_kings__champions",
+      "raid": "three_nights",
+      "quest_only": true,
+      "where": "one",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "High King Eystein": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "tn_high_king_eystein",
+      "raid": "three_nights",
+      "quest_only": true,
+      "where": "one",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Prentice of the First Link": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "tn_prentice_of_the_first_link",
+      "raid": "three_nights",
+      "quest_only": true,
+      "where": "one",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Oath-Night Hauler": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "tn_oath_night_hauler",
+      "raid": "three_nights",
+      "quest_only": true,
+      "where": "one",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Guest at the Wrong Feast": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "tn_guest_at_the_wrong_feast",
+      "raid": "three_nights",
+      "quest_only": true,
+      "where": "one",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Second to the Champions": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "tn_second_to_the_champions",
+      "raid": "three_nights",
+      "quest_only": true,
+      "where": "one",
+      "raid_elite": true,
+      "tune": {
+        "health": 3.4,
+        "damage": 12
+      }
+    },
+    "Kingsguard of the Feast": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "tn_kingsguard_of_the_feast",
+      "raid": "three_nights",
+      "quest_only": true,
+      "where": "one",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Nidgrim, the House-Eater": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "tn_nidgrim__the_house_eater",
+      "raid": "three_nights",
+      "quest_only": true,
+      "where": "two",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Aurvald, the Lantern King": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "tn_aurvald__the_lantern_king",
+      "raid": "three_nights",
+      "quest_only": true,
+      "where": "two",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Morkvind, the Night Lord": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "tn_morkvind__the_night_lord",
+      "raid": "three_nights",
+      "quest_only": true,
+      "where": "two",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Gloom Hound": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "tn_gloom_hound",
+      "raid": "three_nights",
+      "quest_only": true,
+      "where": "two",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Lamp-Sitter": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "tn_lamp_sitter",
+      "raid": "three_nights",
+      "quest_only": true,
+      "where": "two",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Neighbor With the Lamp Out": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "tn_neighbor_with_the_lamp_out",
+      "raid": "three_nights",
+      "quest_only": true,
+      "where": "two",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Cloud Whelp": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "tn_cloud_whelp",
+      "raid": "three_nights",
+      "quest_only": true,
+      "where": "two",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Thing From Under the Stairs": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "tn_thing_from_under_the_stairs",
+      "raid": "three_nights",
+      "quest_only": true,
+      "where": "two",
+      "raid_elite": true,
+      "tune": {
+        "health": 3.4,
+        "damage": 12
+      }
+    },
+    "Vigmar, the Last Giant": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "tn_vigmar__the_last_giant",
+      "raid": "three_nights",
+      "quest_only": true,
+      "where": "three",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Himmelhval, the Broken Chain": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "tn_himmelhval__the_broken_chain",
+      "raid": "three_nights",
+      "quest_only": true,
+      "where": "three",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Giant With Nowhere to Stand": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "tn_giant_with_nowhere_to_stand",
+      "raid": "three_nights",
+      "quest_only": true,
+      "where": "three",
+      "raid_elite": true,
+      "tune": {
+        "health": 3.4,
+        "damage": 12
+      }
+    },
+    "Lightning Off Her Back": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "tn_lightning_off_her_back",
+      "raid": "three_nights",
+      "quest_only": true,
+      "where": "three",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Harpooner Who Can't Stop": {
+      "template": "humanoid_ranged",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "tn_harpooner_who_can_t_stop",
+      "raid": "three_nights",
+      "quest_only": true,
+      "where": "three",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Echo of the Song": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "tn_echo_of_the_song",
+      "raid": "three_nights",
+      "quest_only": true,
+      "where": "three",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Rubble That Used to Be a Town": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "tn_rubble_that_used_to_be_a_town",
+      "raid": "three_nights",
+      "quest_only": true,
+      "where": "three",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Great Bellows": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "tn_great_bellows",
+      "raid": "three_nights",
+      "quest_only": true,
+      "where": "one",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Swallowed House": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "tn_swallowed_house",
+      "raid": "three_nights",
+      "quest_only": true,
+      "where": "two",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "King's Lamp": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "tn_king_s_lamp",
+      "raid": "three_nights",
+      "quest_only": true,
+      "where": "two",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Shape in the Dark": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "tn_shape_in_the_dark",
+      "raid": "three_nights",
+      "quest_only": true,
+      "where": "two",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Gholm Shellbreaker": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "lf_gholm_shellbreaker",
+      "raid": "longfall",
+      "quest_only": true,
+      "where": "field",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Moragh the Lurker": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "lf_moragh_the_lurker",
+      "raid": "longfall",
+      "quest_only": true,
+      "where": "field",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Hermit in a Longboat": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "lf_hermit_in_a_longboat",
+      "raid": "longfall",
+      "quest_only": true,
+      "where": "field",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Tower Gunner": {
+      "template": "humanoid_ranged",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "lf_tower_gunner",
+      "raid": "longfall",
+      "quest_only": true,
+      "where": "field",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Little Kitchen Light": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "lf_little_kitchen_light",
+      "raid": "longfall",
+      "quest_only": true,
+      "where": "field",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Long Gulper": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "lf_long_gulper",
+      "raid": "longfall",
+      "quest_only": true,
+      "where": "field",
+      "raid_elite": true,
+      "tune": {
+        "health": 3.4,
+        "damage": 12
+      }
+    },
+    "Deckhand Who Went Over": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "lf_deckhand_who_went_over",
+      "raid": "longfall",
+      "quest_only": true,
+      "where": "field",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Velissa Blacktide": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "lf_velissa_blacktide",
+      "raid": "longfall",
+      "quest_only": true,
+      "where": "ship",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Uthgar, King of the Deep": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "lf_uthgar__king_of_the_deep",
+      "raid": "longfall",
+      "quest_only": true,
+      "where": "ship",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Somebody's Lost Voice": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "lf_somebody_s_lost_voice",
+      "raid": "longfall",
+      "quest_only": true,
+      "where": "ship",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Velissa's Understudy": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "lf_velissa_s_understudy",
+      "raid": "longfall",
+      "quest_only": true,
+      "where": "ship",
+      "raid_elite": true,
+      "tune": {
+        "health": 3.4,
+        "damage": 12
+      }
+    },
+    "Loose Undertow": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "lf_loose_undertow",
+      "raid": "longfall",
+      "quest_only": true,
+      "where": "ship",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Drowned Huscarl": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "lf_drowned_huscarl",
+      "raid": "longfall",
+      "quest_only": true,
+      "where": "ship",
+      "tune": {
+        "health": 2.3,
+        "damage": 10
+      }
+    },
+    "Shell He Got Out Of": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "lf_shell_he_got_out_of",
+      "raid": "longfall",
+      "quest_only": true,
+      "where": "field",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Lure of Moragh": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "lf_lure_of_moragh",
+      "raid": "longfall",
+      "quest_only": true,
+      "where": "field",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Harp of Drowned Hair": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "lf_harp_of_drowned_hair",
+      "raid": "longfall",
+      "quest_only": true,
+      "where": "ship",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Trident, Stuck Fast": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "lf_trident__stuck_fast",
+      "raid": "longfall",
+      "quest_only": true,
+      "where": "ship",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Stolen Voice": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "lf_stolen_voice",
+      "raid": "longfall",
+      "quest_only": true,
+      "where": "ship",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Drowned Hand": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "lf_drowned_hand",
+      "raid": "longfall",
+      "quest_only": true,
+      "where": "ship",
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
     }
   }
 }

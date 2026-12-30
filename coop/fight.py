@@ -283,7 +283,7 @@ class HostFight:
                  for k, w in (getattr(eng, "encounter_warnings", None) or {}).items()}
         track = getattr(eng, "encounter_track", None)
         track = dict(track, bad=sorted(track["bad"])) if track else None
-        return {"t": "f_snap", "fid": self.fid, "warns": warns, "track": track, "who": out, "cur": self.num(cur) if cur is not None else None,
+        return {"t": "f_snap", "fid": self.fid, "warns": warns, "track": track, "scene": getattr(eng, "backdrop", None), "who": out, "cur": self.num(cur) if cur is not None else None,
                 "turn": self.turn, "log": [str(x)[:200] for x in message_log[-80:]], "threat": threat,
                 "aggro": aggro, "active": bool(eng.is_active)}
 

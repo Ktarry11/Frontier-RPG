@@ -649,7 +649,7 @@ def _unmapped(out):
 
 
 #: the mounts only a raid's bosses carry (tools/build_collection.py RAID_MOUNTS, the ones that don't need a heroic run)
-RAID_MOUNT_IDS = ("unhinged", "shade_of_the_hush", "caged_thunder", "eclipse_kodo", "pearl_ray_of_the_lee", "least_coil", "red_glass_destrier",
+RAID_MOUNT_IDS = ("unhinged", "shade_of_the_hush", "caged_thunder", "eclipse_kodo", "pearl_ray_of_the_lee", "elk_of_every_window", "anchor_backed_turtle", "least_coil", "red_glass_destrier",
                   "wolf_that_fell_upward")
 
 
@@ -677,6 +677,8 @@ def _raid_achievements(out):
            ("raids_cleared",), "the Last One Standing")
     for aid, name, blurb, boss, title in (
             *([] if sealed("Himmelhval") else [("raid_boss_himmelhval", "In Her Own Time", "Take the iron off the Heart of Himmelhval.", "The Heart of Himmelhval", "Who Let Her Sleep")]),
+            *([] if sealed("Longfall") else [("raid_boss_longfall", "Four Miles Down", "Make Uthgar let go.", "Uthgar, King of the Deep", "Who Went Over the Edge")]),
+            *([] if sealed("The Three Nights") else [("raid_boss_three_nights", "All the Way to the End", "Get to the end of the third night.", "Himmelhval, the Broken Chain", "Who Sang It Back")]),
             ("raid_boss_cairne", "Rest Now, Old Bull", "Beat Cairne Bloodhoof on the Fallen Bluff.",
              "Cairne Bloodhoof, Unmade", "Who Climbed the Bluff"),
             ("raid_boss_champion", "She Expected More", "Beat Morrigan's Champion.", "Morrigan's Champion",

@@ -65,6 +65,8 @@ class RaidBoss(Patterned):
     PHASES = (0.66, 0.33)
     RAID_BOSS = True
     OPEN = ""
+    #: phase: the painting behind it (Kyle, 29 Dec 2026: "We should have backgrounds change in different phases"). A phase that isn't here keeps the last one, and scene() changes it any other time. The battle screen fades between.
+    SCENES = {}
     #: THE SHORT PHASE (Kyle: "Gimmicks are fun in small phases ... not a whole fight like that"). A boss that has one
     #: starts it in on_phase() with start_short(): for SHORT["turns"] of its turns it does nothing itself and takes
     #: SHORT["guard"] less damage, and the party has one plain job. short_done() says when the job's finished, which
@@ -160,6 +162,8 @@ class RaidBoss(Patterned):
         super().start()
         if self.OPEN:
             self.say(self.OPEN)
+        if 1 in self.SCENES:
+            self.scene(self.SCENES[1])
         self.begin()
 
     def begin(self):
@@ -246,6 +250,8 @@ class RaidBoss(Patterned):
                 self.phase = i + 2
                 if i < len(self.PHASE_LINES):
                     self.say(self.PHASE_LINES[i])
+                if self.phase in self.SCENES:
+                    self.scene(self.SCENES[self.phase])
                 self.on_phase(self.phase)
                 break                                 # one at a time: a burst past two lines gets both, in order
         if self.short is not None:

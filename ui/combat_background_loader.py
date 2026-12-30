@@ -157,6 +157,18 @@ def get_background_for_zone(zone_name, is_cave=False, variant=None,
         if cache_key:
             _zone_choice[cache_key] = path
 
+    return _scaled(path, size)
+
+
+def get_scene(name, size):
+    """A painting by its own name: what a raid boss's fight turns into (tools/raid_scenes.py). None if there isn't one."""
+    folder = os.path.join(BACKGROUNDS_ROOT, name)
+    images = sorted(_list_images(folder))
+    return _scaled(os.path.join(folder, images[0]), size) if images else None
+
+
+def _scaled(path, size):
+    """One painting, filling the screen."""
     scale_key = (path, size)
     if scale_key in _scaled_cache:
         return _scaled_cache[scale_key]

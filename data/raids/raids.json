@@ -242,6 +242,84 @@
           "sealed": "The way on's shut tight. It opens for a moment, and it flinches, and it shuts again. There's still something in these halls that's hurting her."
         }
       }
+    },
+    "three_nights": {
+      "name": "The Three Nights",
+      "item_level": 86,
+      "tier": 2,
+      "maps": [
+        "The Three Nights",
+        "The Three Nights: No Lamps Lit",
+        "The Three Nights: The Last of the Ground"
+      ],
+      "bosses": [
+        "Haldan, the Forge King",
+        "The Kings' Champions",
+        "High King Eystein",
+        "Nidgrim, the House-Eater",
+        "Aurvald, the Lantern King",
+        "Morkvind, the Night Lord",
+        "Vigmar, the Last Giant",
+        "Himmelhval, the Broken Chain"
+      ],
+      "unlock_quest": "hja_three_dreams",
+      "sealed": "It's three cracks, one inside another, and they won't hold still. You put your hand out, and you're holding a cup at somebody's feast, and then there's no feast, and then there's no floor. You'd better ask at the Lodge which one's safe.",
+      "key_name": "The Lamp That Stays Lit",
+      "key_text": "It's a small green lamp, and it's burning in all three of them. Hold it up, and the cracks stand still for long enough to walk through.",
+      "key_icon": "raid_key_three_nights",
+      "loot": "data/loot/raid_three_nights_loot.json",
+      "trash_epic_chance": 0.01,
+      "material_chance": 0.15,
+      "doors": {
+        "The Three Nights|190,119": {
+          "after": [
+            "Haldan, the Forge King",
+            "The Kings' Champions",
+            "High King Eystein"
+          ],
+          "sealed": "The feast isn't over. The crack at the end of the hall won't open until there's nobody left who'll give the order."
+        },
+        "The Three Nights: No Lamps Lit|95,199": {
+          "after": [
+            "Nidgrim, the House-Eater",
+            "Aurvald, the Lantern King",
+            "Morkvind, the Night Lord"
+          ],
+          "sealed": "You can't find the crack. It's too dark, and there's still something out here that likes it that way."
+        }
+      }
+    },
+    "longfall": {
+      "name": "Longfall",
+      "item_level": 86,
+      "tier": 2,
+      "maps": [
+        "Longfall",
+        "Longfall: The Ship on Her Side"
+      ],
+      "bosses": [
+        "Gholm Shellbreaker",
+        "Moragh the Lurker",
+        "Velissa Blacktide",
+        "Uthgar, King of the Deep"
+      ],
+      "unlock_quest": "skv_a_hand_lower",
+      "sealed": "There's a place here where the floor of the trench stops. Things keep coming down past you in the dark, quite slowly: a chair, and a bucket, and somebody's hat. You drop a stone after them, and you never hear it land. You'd want a much longer rope, and somebody who could tell you what's at the bottom.",
+      "key_name": "A Very Long Rope",
+      "key_text": "There's four miles of it, and it's got a knot every yard, and somebody in Skarhavn's written a number on every knot. It goes all the way down.",
+      "key_icon": "raid_key_longfall",
+      "loot": "data/loot/raid_longfall_loot.json",
+      "trash_epic_chance": 0.01,
+      "material_chance": 0.15,
+      "doors": {
+        "Longfall|96,169": {
+          "after": [
+            "Gholm Shellbreaker",
+            "Moragh the Lurker"
+          ],
+          "sealed": "You can see the ship from here, down in the last of the dark. You can't get to her. There's something between you and it that hasn't finished with you yet."
+        }
+      }
     }
   }
 }

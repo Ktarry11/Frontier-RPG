@@ -6410,6 +6410,9 @@ for _sid in ('abomination_1 abomination_2 banshee ghoul_1 ghoul_gaunt hg_boss_ar
 # Kyle's three sheets of T2 bosses (28 Dec 2026, tools/slice_t2_boss_art.py): these wait for their raids. Each comes off this list when its boss is written.
 for _sid in SHEETS["thunvald_raid_bosses"] + [x for x in SHEETS["t2_bosses_second"] if x.startswith("t2_")]:
     SPARE.setdefault(_sid, "a T2 raid boss of Kyle's, waiting for its raid")
+for _sid in ("young_king champion_harpoon champion_flail champion_storm high_king house_eater dark_lantern night_lord last_giant himmelhval_raging "          # the Three Nights (tools/build_three_nights.py)
+             "shellbreaker lurker siren deep_king").split():          # and Longfall (tools/build_longfall.py)
+    SPARE.pop("t2_boss_" + _sid, None)
 
 # Kyle's sheet 10 (17 Nov 2026): the hidden places' creatures and three of their people wear it. These have nobody
 # to wear them yet: a camp, a fisherwoman, wildlife and set dressing for when the hidden places get more people.
